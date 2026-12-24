@@ -417,6 +417,8 @@ function currentLocationId(): string {
 }
 function renderTownMap(): void {
   const current = currentLocationId();
+  const beat = story[state.beatId];
+  const presence = getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
   const selected = townLocations.find(location => location.id === selectedMapLocation) ?? townLocations[0];
   const pins = $('#town-map-pins');
   const directory = $('#map-directory');
@@ -430,7 +432,10 @@ function renderTownMap(): void {
     pin.style.left = location.x + '%';
     pin.style.top = location.y + '%';
     pin.textContent = String(townLocations.indexOf(location) + 1);
-    pin.setAttribute('aria-label', location.name + (isCurrent ? ', current location' : ''));
+    const peopleHere = presence.filter(person => person.locationId === location.id);
+    if (peopleHere.length) pin.classList.add('has-neighbour');
+    const presenceLabel = peopleHere.map(person => person.name + ', ' + (person.status === 'with-you' ? 'with you' : person.status === 'busy' ? 'busy' : 'around')).join('; ');
+    pin.setAttribute('aria-label', location.name + (isCurrent ? ', current location' : '') + (presenceLabel ? ', ' + presenceLabel : ''));
     pin.addEventListener('click', () => { selectedMapLocation = location.id; renderTownMap(); });
     pins.append(pin);
     const item = document.createElement('button');
@@ -438,7 +443,10 @@ function renderTownMap(): void {
     item.className = 'map-directory-item' + (location.id === selected.id ? ' is-selected' : '') + (isCurrent ? ' is-current' : '');
     const name = document.createElement('strong'); name.textContent = location.name;
     const type = document.createElement('span'); type.textContent = location.type;
-    const status = document.createElement('small'); status.textContent = isCurrent ? 'YOU ARE HERE' : 'FIRST-WEEK LOCATION';
+    const status = document.createElement('small');
+    status.textContent = peopleHere.length
+      ? peopleHere.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND')).join(' / ')
+      : isCurrent ? 'YOU ARE HERE' : 'FIRST-WEEK LOCATION';
     item.append(name, type, status);
     item.addEventListener('click', () => { selectedMapLocation = location.id; renderTownMap(); });
     directory.append(item);
@@ -446,7 +454,11 @@ function renderTownMap(): void {
   $('#map-location-name').textContent = selected.name;
   $('#map-location-type').textContent = selected.type;
   $('#map-location-description').textContent = selected.description;
-  $('#map-current-note').textContent = selected.id === current ? 'YOU ARE HERE' : 'A PLACE IN YOUR TOWN';
+  const selectedPeople = presence.filter(person => person.locationId === selected.id);
+  const selectedPresence = selectedPeople.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND'));
+  $('#map-current-note').textContent = selectedPresence.length
+    ? selectedPresence.join(' / ') + (selected.id === current ? ' · YOU ARE HERE' : '')
+    : selected.id === current ? 'YOU ARE HERE' : 'A PLACE IN YOUR TOWN';
   $('#map-current-note').classList.toggle('is-away', selected.id !== current);
   const visitButton = $<HTMLButtonElement>('#visit-location-button');
   const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
