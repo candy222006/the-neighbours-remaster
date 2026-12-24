@@ -50,6 +50,18 @@ Each character rig should support:
 
 Walking, full turns, seated poses and complex object handling are later work and require additional source artwork.
 
+## First in-game animation experiment
+
+A portrait-motion layer has now been implemented for the three approved master images. It is deliberately a lightweight proof of concept rather than a claim of full skeletal animation.
+
+- Each portrait has its own calibrated eye and mouth anchor coordinates.
+- Blinks are scheduled at irregular intervals, pause while the page is hidden, and respect the system reduced-motion preference.
+- The eyelid overlays close over the existing eyes; the speaking overlay animates only while a character is delivering a line. Characters with visible choices enter a listening state.
+- The portrait image has a very small breathing-scale/position cycle. This remains whole-image motion, not a separated torso rig.
+- All artwork and animation logic are local, so the feature does not require a network connection.
+
+The eyelid and mouth shapes are procedural overlays, not replacement facial artwork. They must be visually reviewed at the actual dialogue size. If an overlay looks misaligned or artificial on any portrait, adjust that character's profile or disable the relevant overlay; do not force a bad effect into production. Proper facial deformation, expressive mouth shapes, independent head/arm movement and skeletal posing still require separated layers or purpose-made expression frames. OpenBone remains the candidate for that later rigging stage.
+
 ## Required source-art structure
 
 Keep the approved master face as the identity reference. Generate or prepare transparent PNG layers from that exact identity; do not redesign the characters during rig production.
