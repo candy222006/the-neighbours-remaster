@@ -197,9 +197,6 @@ test('Sunday callbacks are unlocked only by the matching Saturday contribution',
     ['saturday-contribution-ananya', 'sunday-callback-ananya'],
     ['saturday-contribution-meera', 'sunday-callback-meera'],
     ['saturday-contribution-devika', 'sunday-callback-devika'],
-    ['saturday-contribution-rota', 'sunday-callback-rota'],
-    ['saturday-contribution-listened', 'sunday-callback-listened'],
-    ['saturday-contribution-tools', 'sunday-callback-tools'],
     ['saturday-contribution-rota', 'sunday-rota-devika'],
     ['saturday-contribution-listened', 'sunday-listened-ananya'],
     ['saturday-contribution-tools', 'sunday-tools-meera']
@@ -659,6 +656,7 @@ test('Saturday contribution choices create distinct relationship consequences an
     assert.equal(state.memories[scenario.character].length, 1);
     const available = progression.getAvailableChoices(sundayChoices, state);
     assert.ok(available.some(candidate => candidate.next === scenario.sunday), scenario.sunday + ' should unlock from its matching contribution');
+    assert.equal(available.filter(candidate => candidate.requiresFlag === scenario.flag).length, 1, 'one contribution should expose exactly one matching Sunday callback');
     for (const other of cases.filter(candidate => candidate !== scenario)) {
       assert.ok(!available.some(candidate => candidate.next === other.sunday), other.sunday + ' must not unlock from an unrelated contribution');
     }
