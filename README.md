@@ -15,8 +15,8 @@ This repository is the sole home of the game. It is an independent project desig
 ## Technology
 - Vite for development and production builds.
 - TypeScript for story and interface logic.
-- Lightweight DOM/CSS scene rendering.
-- Browser-first development, with Android WebView as the intended app host.
+- Lightweight DOM/CSS scene rendering, with Anime.js for scene choreography.
+- Browser-first development; Android WebView is the intended app host.
 
 ## Run locally
 Requires Node.js 20.19+ or 22.12+.
@@ -29,27 +29,49 @@ npm run dev
 Open the local URL printed by Vite. For a production build:
 
 ```bash
+npm run test
+npm run typecheck
 npm run build
 npm run preview
 ```
+
+## Current implementation
+
+The playable first-week story runs from Candy's Monday arrival through the Sunday close. Its current systems include:
+
+- Branching dialogue, conditional choices, persistent relationship dimensions, memories and event flags.
+- Versioned local saves with migration support, save/continue and dialogue history.
+- A people journal, phone contacts and neighbourhood messages that unlock through story encounters.
+- A town map and LIFE panel that share authored neighbour-presence data.
+- Two enterable locations: Ravi Stores and the tea stall, each with interactions and purchase flows.
+- A wallet, inventory and transaction history.
+- Optional scene observations, character presentation metadata, portrait motion and animated scene entrances.
+- Reduced-motion support and an automated story/relationship test suite.
+
+The current experience is still a story-driven prototype, not a finished life simulator. The map is a location directory rather than free-roaming travel; only two locations have enterable interiors; neighbour routines are authored availability windows rather than a fully simulated world; and the economy does not yet provide a complete job or income loop.
+
+## Validation and delivery status
+
+The automated test suite, TypeScript checks and production build are verified in GitHub Actions. This confirms the browser build, not Android delivery.
+
+Final environmental artwork and a complete background/time-of-day set are still in progress. There is no verified installable Android build or real-device playtest yet. Android packaging, device UX, offline interruption testing, audio and final visual polish remain part of the roadmap.
 
 ## Documentation
 - [Game design](docs/GAME-DESIGN.md)
 - [World bible](docs/WORLD-BIBLE.md)
 - [Character bible](docs/CHARACTER-BIBLE.md)
 - [Development roadmap](docs/DEVELOPMENT-ROADMAP.md)
+- [Narrative expansion tracker](docs/NARRATIVE-EXPANSION-TRACKER.md)
 - [Technical decisions](docs/TECHNICAL-DECISIONS.md)
 - [Art bible](art-bible/README.md)
 
 ## Structure
 ```text
-docs/             Design, world, character and technical documentation
+docs/             Design, world, narrative and technical documentation
 art-bible/        Approved visual references and art direction
 public/           Runtime images, audio and fonts
 src/              Game application and story code
-android/          Android WebView wrapper and build configuration
+android/          Android delivery notes and future wrapper plan
 .github/          Automation and build workflows
+tests/            Automated story and system regression tests
 ```
-
-## Current status
-**Phase 1 — First playable visual-novel slice.** The previous 3D greybox has been replaced with a lightweight 2D VN shell. It includes an opening scene, dialogue, choices, history, text-size settings and local save/continue. Temporary scene artwork is a composition placeholder, not final character or background art. Build and Android-device validation are still pending.
