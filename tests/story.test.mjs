@@ -175,7 +175,8 @@ test('Saturday contains a shared ensemble sequence with distinct neighbour voice
   assert.equal(story['saturday-chat'].next, 'saturday-chat-meera');
   assert.equal(story['saturday-chat-meera'].next, 'saturday-chat-devika');
   assert.equal(story['saturday-chat-devika'].next, 'saturday-end');
-  assert.equal(story['saturday-home'].next, 'saturday-home-later', 'declining the event should retain a complete home route');
+  assert.ok(story['saturday-home'].choices?.length, 'declining the event should open a complete home route');
+  assert.equal(story['saturday-home'].choices.every(choice => story[choice.next].next === 'saturday-home-later'), true);
 });
 
 test('Sunday family and solo outings get distinct scenes before converging at the lake', () => {
