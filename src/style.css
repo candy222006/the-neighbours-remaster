@@ -419,3 +419,28 @@
 /* The map shares the authored NPC presence layer with the LIFE panel. */
 .map-pin.has-neighbour:after{content:'';position:absolute;right:-3px;top:-3px;width:9px;height:9px;border:2px solid #f4ead8;border-radius:50%;background:#b6c58b;box-shadow:0 0 0 2px #34483b}
 .map-directory-item small{line-height:1.5}
+
+/* Enterable tea stall: a warmer, more social counterpart to the provision shop. */
+.tea-stall-modal{z-index:10;background:#090f0cce;backdrop-filter:blur(5px)}
+.tea-stall-interior{width:min(760px,100%);max-height:92%;overflow:auto;padding:clamp(16px,3vw,26px);border:1px solid #c7a77a77;background:linear-gradient(155deg,#4a392b,#292b23 65%,#1e2923);box-shadow:0 22px 70px #000a}
+.tea-stall-header{display:flex;justify-content:space-between;gap:18px;padding-bottom:15px;border-bottom:1px solid #ffffff22}
+.tea-stall-header h2{margin:6px 0;color:#f0d0a8;font:400 clamp(24px,4vw,36px) Georgia,serif}
+.tea-stall-header p{max-width:520px;margin:0;color:#d3c4ae;font:13px/1.6 Georgia,serif}
+.tea-stall-header>button{border:0;color:#f1e4d1;background:none;font-size:27px}
+.tea-stall-scene{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.tea-stall-counter,.tea-stall-regulars,.tea-stall-menu,.tea-stall-seat{padding:15px;border:1px solid #f1d8b32b;background:linear-gradient(145deg,#77583caa,#322f27dd)}
+.tea-stall-sign{display:block;margin-bottom:12px;color:#edcf9e;font-size:8px;font-weight:800;letter-spacing:.16em}
+.tea-stall-counter{display:flex;flex-direction:column;justify-content:space-between;min-height:170px}
+.tea-kettle{align-self:center;color:#f0c58e;font-size:46px;line-height:1.1;text-shadow:0 0 22px #e7b66a66}
+.tea-stall-counter strong{color:#fff0d8;font:17px Georgia,serif}
+.tea-stall-counter p,.tea-stall-regulars p,.tea-stall-seat p{color:#e6d9c7;font:13px/1.55 Georgia,serif}
+.tea-stall-regulars button,.tea-stall-seat button{margin:6px 7px 0 0;padding:9px 10px;border:1px solid #d8b78a66;color:#f2d9b5;background:#ffffff0a;font-size:8px;font-weight:800;letter-spacing:.1em}
+.tea-stall-menu{display:flex;flex-direction:column;gap:8px}
+.tea-stall-menu button{display:flex;justify-content:space-between;gap:12px;padding:11px;border:1px solid #ffffff24;color:#f5e8d7;background:#ffffff0b;text-align:left}
+.tea-stall-menu button:disabled{opacity:.4;cursor:not-allowed}
+.tea-stall-menu button span{color:#f1c88f;font-weight:800}
+.tea-stall-wallet{display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px 14px;border:1px solid #d7b88733;background:#ffffff0a}
+.tea-stall-wallet>span:first-child{color:#cdbb9e;font-size:8px;font-weight:800;letter-spacing:.13em}
+.tea-stall-wallet strong{color:#f5d7a8;font:20px Georgia,serif}
+.tea-stall-wallet>span:last-child{margin-left:auto;color:#bdb4a4;font-size:9px}
+@media(max-width:560px){.tea-stall-scene{grid-template-columns:1fr}.tea-stall-interior{max-height:94%}.tea-stall-wallet{flex-wrap:wrap}.tea-stall-wallet>span:last-child{width:100%;margin-left:0}}
