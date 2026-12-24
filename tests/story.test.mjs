@@ -208,6 +208,6 @@ test('Sunday callbacks are unlocked only by the matching Saturday contribution',
 
 test('renderer filters conditional choices using saved story flags', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(source, /choice\\.requiresFlag\\s*\\|\\|\\s*state\\.flags\\.includes\\(choice\\.requiresFlag\\)/);
-  assert.match(source, /availableChoices\\.length\\s*>\\s*0/);
+  assert.ok(source.includes('choice.requiresFlag || state.flags.includes(choice.requiresFlag)'));
+  assert.ok(source.includes('availableChoices.length > 0'));
 });
