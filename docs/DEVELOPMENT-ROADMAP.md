@@ -37,7 +37,7 @@ Build a coherent, polished character-driven visual novel rather than many discon
 - [x] Add an enterable tea stall with regulars, owner interactions, a small menu, wallet checks and persistent purchase history.
 - [ ] Add other location-specific interaction scenes.
 - [x] Relationship-gated dialogue choices with threshold checks and authored payoff scenes.
-- [ ] Broader meaningful choices with continuity and consequences.
+- [x] Broader meaningful choices with continuity and consequences: Saturday volunteer contributions now shape relationship dimensions and unlock distinct Sunday family conversations.
 - [ ] Chapter state and save recovery tests.
 
 ## Phase 4 — Chapter 1
