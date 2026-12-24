@@ -300,11 +300,11 @@ export const chapterOneStory: Story = {
     text: "'ನೀನು ಇಲ್ಲಿ ಕೆಲವು ದಿನ ಇರ್ತೀಯಾ? Then we’ll probably run into each other again.' It is not a promise or an invitation, just the practical confidence of someone who knows the paths cross. She lifts the camera in a small goodbye. 'ಸರಿ, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
   },
   "wednesday-evening-detail": {
-    speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-end",
+    speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
     text: "He listens while I describe the path and the square. 'ಅಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಜಾಸ್ತಿ ಇರುತ್ತಾರೆ. Evening ಹೊತ್ತಿಗೆ ಮಕ್ಕಳು ಆಟ ಆಡ್ತಾರೆ.' I mention the photographer. 'ಮೀರಾ ಇರಬೇಕು. ಅವಳು ಬೆಳಕನ್ನೇ ಹಿಂಬಾಲಿಸುತ್ತಾಳೆ,' he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. 'ಅದು ಒಳ್ಳೆಯದು. ಮೊದಲ ದಿನವೇ ಎಲ್ಲವನ್ನೂ ತಿಳ್ಕೊಳ್ಳಬೇಕಿಲ್ಲ.' He returns to his newspaper, then asks whether I found the bakery."
   },
   "wednesday-evening-quiet-extra": {
-    speaker: "Saraswathi", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-end",
+    speaker: "Saraswathi", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-quiet",
     text: "'ಸರಿ, ಸ್ವಲ್ಪ ನಡೆದಾಡಿದರೆ ಸಾಕು. ಊರು ನಿಧಾನವಾಗಿ ಪರಿಚಯ ಆಗುತ್ತೆ.' She asks whether the sun was too strong and whether I remembered to carry water. When I say yes, she looks satisfied. 'ನಾಳೆ ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗಬೇಕು. If you’re free, you can come with me.' She says it as an option, not an assignment, then turns to ask Ajja whether the coriander seeds have arrived."
   },
   'tuesday-later': {
