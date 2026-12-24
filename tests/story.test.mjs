@@ -1,0 +1,73 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createServer } from 'vite';
+
+const server = await createServer({ configFile: './vite.config.ts', server: { middlewareMode: true }, appType: 'custom' });
+const { chapterOneStory } = await server.ssrLoadModule('/src/story/chapter-1.ts');
+await server.close();
+
+const story = chapterOneStory;
+const ids = Object.keys(story);
+
+test('every story beat has the required content', () => {
+  assert.ok(ids.includes('arrival'), 'the opening beat must be named arrival');
+  for (const [id, beat] of Object.entries(story)) {
+    assert.ok(beat.speaker?.trim(), id + ' is missing a speaker');
+    assert.ok(beat.text?.trim(), id + ' is missing dialogue or narration');
+    assert.ok(beat.background, id + ' is missing a background');
+  }
+});
+
+test('all next and choice destinations exist', () => {
+  for (const [id, beat] of Object.entries(story)) {
+    if (beat.next) assert.ok(story[beat.next], id + ' points to missing next beat ' + beat.next);
+    for (const choice of beat.choices ?? []) {
+      assert.ok(story[choice.next], id + ' has a choice pointing to missing beat ' + choice.next);
+    }
+  }
+});
+
+test('every authored beat can be reached from the opening', () => {
+  const visited = new Set();
+  const pending = ['arrival'];
+  while (pending.length) {
+    const id = pending.pop();
+    if (visited.has(id)) continue;
+    visited.add(id);
+    const beat = story[id];
+    if (beat.next) pending.push(beat.next);
+    for (const choice of beat.choices ?? []) pending.push(choice.next);
+  }
+  assert.deepEqual([...ids].filter(id => !visited.has(id)), [], 'unreachable story beats were found');
+});
+
+test('all story routes finish at the chapter ending without loops', () => {
+  const active = new Set();
+  const completed = new Set();
+  function visit(id) {
+    if (completed.has(id)) return;
+    assert.ok(!active.has(id), 'story loop detected at ' + id);
+    active.add(id);
+    const beat = story[id];
+    const destinations = [...(beat.next ? [beat.next] : []), ...(beat.choices ?? []).map(choice => choice.next)];
+    if (destinations.length === 0) assert.equal(id, 'sunday-end', 'unexpected terminal beat: ' + id);
+    for (const destination of destinations) visit(destination);
+    active.delete(id);
+    completed.add(id);
+  }
+  visit('arrival');
+  assert.equal(completed.size, ids.length);
+});
+
+test('relationship effects contain finite, bounded changes', () => {
+  for (const [id, beat] of Object.entries(story)) {
+    for (const choice of beat.choices ?? []) {
+      for (const effect of choice.effects ?? []) {
+        assert.ok(['ananya', 'meera', 'devika'].includes(effect.character), id + ' has an unknown character effect');
+        for (const value of Object.values(effect.changes ?? {})) {
+          assert.ok(Number.isFinite(value) && value >= -10 && value <= 10, id + ' has an invalid relationship change');
+        }
+      }
+    }
+  }
+});
