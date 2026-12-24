@@ -5,7 +5,8 @@ import { chapterOneStory } from './story/chapter-1';
 import { characterPresentations } from './story/presentation';
 import { sceneInteractions } from './story/interactions';
 import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-motion';
-import type { Beat, CharacterKey, ChoiceEffect, RelationshipStats, SceneInteraction } from './story/types';
+import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
+import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 
 const story: Record<string, Beat> = chapterOneStory;
 
@@ -103,20 +104,7 @@ function save(quiet = false): void {
     if (!quiet) toast('Progress saved.');
   } catch { if (!quiet) toast('Saving is unavailable in this browser.'); }
 }
-function applyEffects(effects: ChoiceEffect[] = []): void {
-  for (const effect of effects) {
-    const stats = state.relationships[effect.character];
-    if (effect.changes) {
-      for (const [key, amount] of Object.entries(effect.changes) as [keyof RelationshipStats, number][]) {
-        stats[key] = Math.max(0, Math.min(10, stats[key] + amount));
-      }
-    }
-    if (effect.memory && !state.memories[effect.character].includes(effect.memory)) {
-      state.memories[effect.character].push(effect.memory);
-    }
-    if (effect.flag && !state.flags.includes(effect.flag)) state.flags.push(effect.flag);
-  }
-}
+
 function load(): boolean {
   try {
     const current = localStorage.getItem(SAVE_KEY);
@@ -332,10 +320,7 @@ function render(): void {
   dialogue.textContent = beat.text;
   dialogue.style.fontSize = 'calc(1rem * ' + textScale + ')';
   const character = $('#character');
-  const availableChoices = (beat.choices || []).filter(choice =>
-    (!choice.requiresFlag || state.flags.includes(choice.requiresFlag)) &&
-    (!choice.requiresRelationship || state.relationships[choice.requiresRelationship.character][choice.requiresRelationship.stat] >= choice.requiresRelationship.minimum)
-  );
+  const availableChoices = getAvailableChoices(beat.choices, state);
   // Candy is always represented through first-person narration, never as an on-screen avatar.
   character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
   if (character.hidden) {
@@ -388,7 +373,7 @@ function render(): void {
     button.addEventListener('click', () => {
       state.history.push(beat.speaker + ': ' + beat.text);
       state.history.push('You chose: ' + choice.label);
-      applyEffects(choice.effects);
+      applyChoiceEffects(state, choice.effects);
       state.beatId = choice.next;
       save(true);
       render();
