@@ -277,8 +277,10 @@ function renderSceneInteractions(): void {
 }
 
 function currentLocationId(): string {
-  const background = story[state.beatId].background;
-  return townLocations.find(location => location.backgrounds.includes(background))?.id ?? 'home';
+  const beat = story[state.beatId];
+  // Explicit scene location wins when one visual background represents multiple places.
+  if (beat.locationId) return beat.locationId;
+  return townLocations.find(location => location.backgrounds.includes(beat.background))?.id ?? 'home';
 }
 function renderTownMap(): void {
   const current = currentLocationId();
