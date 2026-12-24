@@ -881,9 +881,9 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     text: 'Candy! Good timing. We’re splitting into small groups. ಯಾವ group ಸೇರ್ತೀಯಾ?',
     choices: [
-      { label: 'Help Ananya sort and label the saplings.', next: 'saturday-ananya', effects: [{ character: 'ananya', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Ananya organise and label the saplings during the neighbourhood morning.' }] },
-      { label: 'Help Meera take a few before-and-after photographs.', next: 'saturday-meera', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Candy helped Meera document the neighbourhood clean-up.' }] },
-      { label: 'Help Devika organise the residents’ sign-up table.', next: 'saturday-devika', effects: [{ character: 'devika', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Devika organise the residents’ sign-up table.' }] }
+      { label: 'Help Ananya sort and label the saplings.', next: 'saturday-ananya', effects: [{ character: 'ananya', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Ananya organise and label the saplings during the neighbourhood morning.', flag: 'saturday-contribution-ananya' }] },
+      { label: 'Help Meera take a few before-and-after photographs.', next: 'saturday-meera', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Candy helped Meera document the neighbourhood clean-up.', flag: 'saturday-contribution-meera' }] },
+      { label: 'Help Devika organise the residents’ sign-up table.', next: 'saturday-devika', effects: [{ character: 'devika', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Devika organise the residents’ sign-up table.', flag: 'saturday-contribution-devika' }] }
     ]
   },
   'saturday-ananya': {
@@ -1012,8 +1012,38 @@ export const chapterOneStory: Story = {
     choices: [
       { label: '“I’m starting to recognise the place—and the people.”', next: 'sunday-close-people' },
       { label: '“I liked having a few quiet days.”', next: 'sunday-close-quiet' },
-      { label: '“There’s still a lot I haven’t seen.”', next: 'sunday-close-town' }
+      { label: '“There’s still a lot I haven’t seen.”', next: 'sunday-close-town' },
+      { label: 'Mention helping Ananya with the saplings.', next: 'sunday-callback-ananya', requiresFlag: 'saturday-contribution-ananya' },
+      { label: 'Mention helping Meera document the morning.', next: 'sunday-callback-meera', requiresFlag: 'saturday-contribution-meera' },
+      { label: 'Mention helping Devika organise the work.', next: 'sunday-callback-devika', requiresFlag: 'saturday-contribution-devika' },
+      { label: 'Mention the watering rota and the neighbours’ plans.', next: 'sunday-callback-rota', requiresFlag: 'saturday-contribution-rota' },
+      { label: 'Mention listening while everyone worked things out.', next: 'sunday-callback-listened', requiresFlag: 'saturday-contribution-listened' },
+      { label: 'Mention helping carry the tools.', next: 'sunday-callback-tools', requiresFlag: 'saturday-contribution-tools' }
     ]
+  },
+  'sunday-callback-ananya': {
+    speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'ಅನನ್ಯ ಜೊತೆ ಸಸಿಗಳನ್ನು ಜೋಡಿಸಿದ್ದೀಯಲ್ಲ? She mentioned that the labels finally stayed in the right order. Ajja says the useful part was that nobody had to redo the work. It sounds like a small thing, but the lane will see those plants every day.'
+  },
+  'sunday-callback-meera': {
+    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'Meera got her photographs, then? Good. She has been talking about taking a proper before-and-after picture for weeks. He asks whether she managed to keep the camera away from the soil this time.'
+  },
+  'sunday-callback-devika': {
+    speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'Devika likes things organised, ಅಲ್ವಾ? Ajja says the tools would probably still be scattered if she had not made that list. He sounds amused, but there is real appreciation in it.'
+  },
+  'sunday-callback-rota': {
+    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'ಅದು ಒಳ್ಳೆಯದು. A rota only works if people remember it exists. He asks whether the days looked manageable, then says the residents will probably start swapping them before the first week is over.'
+  },
+  'sunday-callback-listened': {
+    speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'Sometimes listening is also helping, ಕಣೋ. She says the neighbours already know how to work together; the important thing was giving everyone room to say what they needed.'
+  },
+  'sunday-callback-tools': {
+    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'The tools made it back, then. He nods with approval. “ಒಳ್ಳೆಯದು.” He says the borrowed things always seem to multiply when nobody is counting them.'
   },
   'sunday-close-people': {
     speaker: 'Saraswathi',
@@ -1097,15 +1127,15 @@ export const chapterOneStory: Story = {
     "choices": [
       {
         "label": "Help write the watering rota clearly.",
-        "next": "saturday-team-rota"
+        "next": "saturday-team-rota", "effects": [{ "character": "devika", "memory": "Candy helped Devika write the watering rota.", "flag": "saturday-contribution-rota" }]
       },
       {
         "label": "Listen as the neighbours settle the remaining details.",
-        "next": "saturday-team-listen"
+        "next": "saturday-team-listen", "effects": [{ "character": "ananya", "memory": "Candy listened while the neighbours settled the garden plans together.", "flag": "saturday-contribution-listened" }]
       },
       {
         "label": "Offer to carry the remaining tools back.",
-        "next": "saturday-team-tools"
+        "next": "saturday-team-tools", "effects": [{ "character": "meera", "memory": "Candy helped carry the tools after the planting work.", "flag": "saturday-contribution-tools" }]
       }
     ]
   },
