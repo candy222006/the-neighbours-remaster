@@ -39,18 +39,20 @@ if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <main class="vn-shell">
-  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="settings-button">SETTINGS</button></nav></header>
+  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
   <section class="stage">
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <button class="explore-toggle" id="explore-toggle" type="button" hidden aria-expanded="false" aria-controls="scene-hotspots">LOOK AROUND</button>
-    <div class="title-screen" id="title-screen"><div class="eyebrow">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</div><h1>THE<br><em>NEIGHBOURS</em></h1><p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p><button class="primary-button" id="start-button">BEGIN STORY <span>→</span></button><button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY</button></div>
+    <div class="title-screen" id="title-screen"><div class="eyebrow">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</div><h1>THE<br><em>NEIGHBOURS</em></h1><p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p><div class="title-actions"><button class="primary-button" id="start-button">NEW GAME <span>→</span></button><button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY</button><button class="title-link" id="title-settings-button">SETTINGS</button><button class="title-link" id="credits-button">CREDITS</button></div></div>
     <div class="character" id="character" hidden><div class="portrait-placeholder"><span id="portrait-initial">S</span></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span></div></div></div>
     <div class="modal inspection-modal" id="interaction-modal" hidden><article class="inspection-card" role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-kicker">A CLOSER LOOK</div><header><h2 id="inspection-title"></h2><button type="button" data-close="interaction-modal" aria-label="Close inspection">×</button></header><p id="inspection-detail"></p><div class="inspection-footer"><span>THE NEIGHBOURS · FIELD NOTES</span><button type="button" class="inspection-done" data-close="interaction-modal">BACK TO SCENE</button></div></article></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
     <div class="modal" id="settings-modal" hidden><div class="modal-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><button id="save-button" class="secondary-button">SAVE PROGRESS</button><p class="small-note">Progress is stored on this device. The opening story is designed to work offline.</p></div></div>
+    <div class="modal menu-modal" id="menu-modal" hidden><div class="modal-card menu-card" role="dialog" aria-modal="true" aria-labelledby="menu-title"><header><h2 id="menu-title">The Neighbours</h2><button data-close="menu-modal" aria-label="Close menu">×</button></header><p class="small-note">Take a moment. Your story is saved on this device.</p><div class="menu-actions"><button id="resume-button" class="menu-action primary-menu-action">RESUME STORY <span>→</span></button><button id="menu-save-button" class="menu-action">SAVE PROGRESS</button><button id="menu-settings-button" class="menu-action">SETTINGS</button><button id="return-title-button" class="menu-action">RETURN TO TITLE</button></div></div></div>
+    <div class="modal" id="credits-modal" hidden><div class="modal-card credits-card"><header><h2>Credits</h2><button data-close="credits-modal" aria-label="Close credits">×</button></header><p><strong>THE NEIGHBOURS</strong><br>A quiet, character-driven story about familiar places and the people who make them feel like home.</p><p class="small-note">An independent original project. Story, interface and implementation are being developed for this game.</p></div></div>
     <div class="toast" id="toast" role="status"></div>
   </section>
   <footer class="bottom-bar"><span>CHAPTER 01</span><span>A PLACE TO STAY</span><span id="progress">NEW STORY</span></footer>
@@ -305,6 +307,20 @@ function advance(): void {
   render();
 }
 $('#start-button').addEventListener('click', () => begin(false));
+$('#title-settings-button').addEventListener('click', () => { $('#settings-modal').hidden = false; });
+$('#credits-button').addEventListener('click', () => { $('#credits-modal').hidden = false; });
+$('#menu-button').addEventListener('click', () => { if (!$('#dialogue-wrap').hidden) $('#menu-modal').hidden = false; });
+$('#resume-button').addEventListener('click', () => { $('#menu-modal').hidden = true; });
+$('#menu-save-button').addEventListener('click', () => save());
+$('#menu-settings-button').addEventListener('click', () => { $('#menu-modal').hidden = true; $('#settings-modal').hidden = false; });
+$('#return-title-button').addEventListener('click', () => {
+  save(true);
+  $('#menu-modal').hidden = true;
+  $('#dialogue-wrap').hidden = true;
+  $('#title-screen').hidden = false;
+  $('#continue-button').hidden = false;
+  $('#progress').textContent = 'SAVED';
+});
 $('#continue-button').addEventListener('click', () => begin(true));
 $('#next-button').addEventListener('click', advance);
 $('#explore-toggle').addEventListener('click', () => {
@@ -334,6 +350,7 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
     const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
     if (openModal) { openModal.hidden = true; if (openModal.id === 'interaction-modal') lastInspectionTrigger?.focus(); }
+    else if (!$('#dialogue-wrap').hidden) $('#menu-modal').hidden = false;
   }
 });
 if (load()) $('#continue-button').hidden = false;
