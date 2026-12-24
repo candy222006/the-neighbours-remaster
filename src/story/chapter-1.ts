@@ -78,14 +78,108 @@ export const chapterOneStory: Story = {
   'settle-room': {
     speaker: 'Narration',
     background: 'living-room',
-    next: 'veranda-evening',
+    next: 'arrival-unpack',
     text: 'I leave my bag in the guest room. The bed has fresh sheets, and the desk has been moved closer to the window. Someone has made the room ready without making it feel like a hotel.'
   },
   'coffee-first': {
     speaker: 'Saraswathi',
     background: 'living-room',
-    next: 'veranda-evening',
+    next: 'arrival-unpack',
     text: 'ಅಯ್ಯೋ, ಮೊದಲು ಕಾಫಿನಾ? ಸರಿ, ಬಾ. (Oh, coffee first? Fine, come.) She laughs and reaches for the cups.'
+  },
+  "arrival-unpack": {
+    "speaker": "Narration",
+    "background": "living-room",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "next": "arrival-window",
+    "text": "I carry my bag upstairs and leave it beside the wardrobe. The room has been prepared with the particular care of someone who knows my habits but has not seen them up close in a while: a clean towel folded over the chair, a spare phone charger near the desk, the curtains drawn just enough to keep the afternoon heat out. I open the window. From here I can see the back garden, the neighbour's tiled roof and a strip of sky caught between coconut leaves. A pressure cooker whistles somewhere nearby. A dog answers it as if the two of them have an arrangement."
+  },
+  "arrival-window": {
+    "speaker": "Narration",
+    "background": "living-room",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "next": "arrival-kitchen",
+    "text": "I unpack only what I need. The rest can wait. There is a small stack of old books on the lower shelf, most of them Ajja's, and a notebook with a few blank pages left. I recognise the desk lamp but not the little ceramic bowl beside it. When I turn it over, there is a price sticker from a shop I have never heard of. The room is familiar in outline, unfamiliar in its details. Maybe that is what staying somewhere does: it makes you notice all the things a short visit lets you ignore."
+  },
+  "arrival-kitchen": {
+    "speaker": "Saraswathi",
+    "background": "living-room",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "text": "ಕಾಫಿ ಮಾಡ್ತೀನಿ. Before that, ಊಟಕ್ಕೆ ಏನಾದರೂ ಬೇಕಾ? You must be hungry by now. I made rice, saaru and beans palya. Nothing fancy, just proper home food. She looks at the bag I have brought downstairs. 'ಅದನ್ನೆಲ್ಲಾ ಆಮೇಲೆ ನೋಡಬಹುದು. First eat.'",
+    "choices": [
+      {
+        "label": "Offer to help her in the kitchen.",
+        "next": "arrival-help"
+      },
+      {
+        "label": "Tell her you'll unpack later and sit with her.",
+        "next": "arrival-rest"
+      }
+    ]
+  },
+  "arrival-help": {
+    "speaker": "Candy",
+    "background": "living-room",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "next": "arrival-coffee-chat",
+    "text": "ನಾನು help ಮಾಡ್ತೀನಿ, ಅಜ್ಜಿ. She gives me a look that says she had not expected the offer but is pleased by it. There is no grand task waiting: just carrying the steel bowls to the table, rinsing a few curry leaves and moving a vessel away from the edge of the counter. She tells me not to touch the hot pan, then immediately asks me to pass the spoon beside it. 'ಅಲ್ಲಿ ಇದೆ, careful.' I do as I'm told. It feels good to be useful without having to make a whole thing of it."
+  },
+  "arrival-rest": {
+    "speaker": "Saraswathi",
+    "background": "living-room",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "next": "arrival-coffee-chat",
+    "text": "ಸರಿ, ಕೂತ್ಕೋ. You have time. She brings a glass of water and places it within reach before returning to the kitchen. I hear the tap run, a vessel scrape against the counter, and her quiet commentary to herself as she checks what is ready. Every so often she asks a question from the kitchen—whether the room is comfortable, whether the fan works, whether I found the extra bedsheet. The questions are practical, but each one carries the same message: she has been thinking about my arrival for days."
+  },
+  "arrival-coffee-chat": {
+    "speaker": "Srinivasa",
+    "background": "veranda",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "text": "Coffee ಆಯ್ತಾ? Come sit outside for a bit. The sun is still strong, but the veranda stays cool. He moves the newspaper aside and makes room on the bench. 'ನಿನ್ನ trip ಹೇಗಿತ್ತು ಅಂತ ಕೇಳಿದೆ. But you haven't told us what you've been doing lately.' He says it casually, without turning the question into an interview. Ajji calls from inside that the coffee will get cold. 'ಅವಳಿಗೆ ಎಲ್ಲವೂ timeಗೆ ಬೇಕು,' he murmurs, smiling into his cup.",
+    "choices": [
+      {
+        "label": "Tell him about the ordinary things you've been doing.",
+        "next": "arrival-family-chat"
+      },
+      {
+        "label": "Ask what has changed around town since your last visit.",
+        "next": "arrival-town-chat"
+      },
+      {
+        "label": "Admit you're still settling in and enjoy the quiet.",
+        "next": "arrival-quiet-chat"
+      }
+    ]
+  },
+  "arrival-family-chat": {
+    "speaker": "Srinivasa",
+    "background": "veranda",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "next": "veranda-evening",
+    "text": "I tell him a little about the last few months—not a polished summary, just the small things that come to mind. He listens without interrupting, except to ask one or two questions when a detail catches his attention. 'ಹೌದಾ? ಹಾಗಾದ್ರೆ ದಿನಗಳು busy ಆಗಿದ್ದವಲ್ಲ.' He tells me that the house has been quieter on weekdays lately. Ajji has started keeping a list of small repairs she wants done, while he has become the unofficial person everyone asks about the road, the water supply and whose tree is dropping leaves over whose wall. 'Retirement ಅಂದ್ರೆ ಕೆಲಸ ಮುಗಿಯಿತು ಅಂತಲ್ಲ,' he says. 'ಕೆಲಸ ಮಾತ್ರ ಬೇರೆ ತರ ಆಗುತ್ತೆ.'"
+  },
+  "arrival-town-chat": {
+    "speaker": "Srinivasa",
+    "background": "veranda",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "next": "veranda-evening",
+    "text": "He points beyond the gate with his newspaper. The old bakery changed owners, the pharmacy has expanded, and the bus stop has a proper shelter now. A small café opened near the square, though he insists the tea stall still makes better tea. 'ಹೊಸದು ಬಂದರೆ ಎಲ್ಲರೂ ಅಲ್ಲಿ ಹೋಗ್ತಾರೆ. ಎರಡು ತಿಂಗಳ ನಂತರ ಮತ್ತೆ ಹಳೆಯ ಜಾಗಕ್ಕೆ ಬರುತ್ತಾರೆ.' He tells me the main road gets crowded near school closing time and that the lane is quieter if I take the path behind the houses. It is useful information, but he gives it in fragments, remembering one thing only after the previous one has led him somewhere else."
+  },
+  "arrival-quiet-chat": {
+    "speaker": "Narration",
+    "background": "veranda",
+    "day": "MONDAY",
+    "period": "AFTERNOON",
+    "next": "veranda-evening",
+    "text": "I tell him I am still getting used to being here. He nods as though that is a complete answer. For a while we watch the lane. A delivery rider checks his phone beneath the rain tree; a woman across the road shakes a doormat over her wall; somewhere a child practises the same three notes on a keyboard. Ajja does not fill the silence with advice. After a while he asks whether I want another coffee. I say maybe later. 'ಸರಿ. ಇಲ್ಲಿ ಯಾರೂ ಓಡಿಸುತ್ತಿಲ್ಲ,' he says. Nobody is rushing me."
   },
   'veranda-evening': {
     speaker: 'Srinivasa',
@@ -102,19 +196,19 @@ export const chapterOneStory: Story = {
     speaker: 'Srinivasa',
     background: 'veranda',
     next: 'dinner',
-    text: 'ಕೆಲವು ಮನೆಗಳು ಬದಲಾಗಿವೆ, ಅಂಗಡಿಗಳೂ ಹೊಸದಾಗಿವೆ. ಹಳೆಯ ಬೇಕರಿ ಮಾತ್ರ ಮುಚ್ಚಿಬಿಟ್ಟರು. (A few houses and shops have changed. The old bakery has closed.) You ask him about it, and he gives you a look. “ಅದನ್ನ ಬಿಟ್ಟು ಬೇರೆ ಏನಾದರೂ ಕೇಳು. (Ask me something else.)”'
+    text: "ಕೆಲವು ಮನೆಗಳು ಬದಲಾಗಿವೆ, ಅಂಗಡಿಗಳೂ ಹೊಸದಾಗಿವೆ. ಹಳೆಯ ಬೇಕರಿ ಮಾತ್ರ ಮುಚ್ಚಿಬಿಟ್ಟರು. Ajja tells me the new owner kept the old signboard for a few weeks before replacing it. He had complained about it at the tea stall, apparently, because one of the regulars said the sign was older than both of them. 'ಅದನ್ನ ಬಿಟ್ಟು ಬೇರೆ ಏನಾದರೂ ಕೇಳು,' he says, catching my smile. I ask whether the neighbourhood is still mostly the same people. 'Same people, different knees,' he replies. 'ಮನೆಗಳು ಬದಲಾಗುತ್ತವೆ, ಜನರು ನಿಧಾನವಾಗಿ ಬದಲಾಗುತ್ತಾರೆ. But the evening noise is almost the same.'"
   },
   neighbours: {
     speaker: 'Srinivasa',
     background: 'veranda',
     next: 'dinner',
-    text: 'ಕೆಲವರು ತುಂಬಾ ವರ್ಷಗಳಿಂದ ಇಲ್ಲಿದ್ದಾರೆ. ಇನ್ನೂ ಕೆಲವರು ಹೊಸದಾಗಿ ಬಂದಿದ್ದಾರೆ. ನಿಧಾನವಾಗಿ ಪರಿಚಯ ಆಗುತ್ತೆ. (Some have lived here for years; others are newer. You’ll get to know them gradually.)'
+    text: "ಕೆಲವರು ತುಂಬಾ ವರ್ಷಗಳಿಂದ ಇಲ್ಲಿದ್ದಾರೆ. ಇನ್ನೂ ಕೆಲವರು ಹೊಸದಾಗಿ ಬಂದಿದ್ದಾರೆ. ನಿಧಾನವಾಗಿ ಪರಿಚಯ ಆಗುತ್ತೆ. He names a few houses, then stops himself before turning the whole lane into a directory. One family moved closer to their daughter's school; another house is being renovated room by room. 'ಮುಂದಿನ ಮನೆ ಯಾರದ್ದು ಅಂತ ತಿಳ್ಕೊಂಡರೆ ಸಾಕಾಗಲ್ಲ. ಅವರು ಯಾವಾಗ ಹೊರಗೆ ಬರುತ್ತಾರೆ, ಯಾವಾಗ ಕೆಲಸಕ್ಕೆ ಹೋಗುತ್ತಾರೆ, ಅದನ್ನೂ ನಿಧಾನವಾಗಿ ಗೊತ್ತಾಗುತ್ತೆ.' He says the best way to know a neighbourhood is to let it become ordinary. I ask whether he knows everyone. He looks at me over his glasses. 'ನನಗೆ ಗೊತ್ತಿಲ್ಲ ಅಂತ ಹೇಳಿದ್ರೆ ನಾಳೆ ಎಲ್ಲರೂ ಬೇಸರ ಮಾಡ್ಕೊಳ್ತಾರೆ.'"
   },
   'quiet-evening': {
     speaker: 'Narration',
     background: 'veranda',
     next: 'dinner',
-    text: 'We sit without saying much. A scooter passes, a gate clicks shut farther down the lane, and the evening settles around the house. I don’t feel the need to fill the silence.'
+    text: "We sit without saying much. A scooter passes, a gate clicks shut farther down the lane, and the evening settles around the house. Ajja turns a page of the newspaper but does not seem to be reading. From the kitchen, Ajji asks whether we want the fan on. He says no, then changes his mind when the air goes still. I watch a small moth circle the veranda light. There is something reassuring about being allowed to sit without performing interest or inventing conversation. After a while he points out a bird settling in the rain tree. 'ನಾಳೆ ಬೆಳಗ್ಗೆ ಇದಕ್ಕಿಂತ ಜಾಸ್ತಿ ಸದ್ದು ಮಾಡುತ್ತೆ,' he says. I believe him."
   },
   dinner: {
     speaker: 'Saraswathi',
@@ -129,19 +223,19 @@ export const chapterOneStory: Story = {
     speaker: 'Srinivasa',
     background: 'living-room',
     next: 'day-end',
-    text: 'ಅವಳ ಜೊತೆ ವಾದ ಮಾಡಬೇಡ. ಕೊನೆಗೆ ಇನ್ನೂ ಜಾಸ್ತಿ ಹಾಕ್ತಾಳೆ. (Don’t argue with her. She’ll only serve you more.)'
+    text: "ಅವಳ ಜೊತೆ ವಾದ ಮಾಡಬೇಡ. ಕೊನೆಗೆ ಇನ್ನೂ ಜಾಸ್ತಿ ಹಾಕ್ತಾಳೆ. I tell him I can hear that. Ajji pretends not to notice us talking about her and asks whether the sambar needs more salt. Ajja says it is perfect; she says he says that about everything. The argument lasts exactly long enough for her to add one more spoon to his plate. 'ನೋಡು,' he says quietly. I laugh, and Ajji catches us both. 'ಏನದು? ಇಬ್ಬರೂ ಸೇರಿ ಏನು planning ಮಾಡ್ತಿದ್ದೀರಾ?' Neither of us answers quickly enough."
   },
   'dinner-more': {
     speaker: 'Saraswathi',
     background: 'living-room',
     next: 'day-end',
-    text: 'ಹೀಗೆ ಹೇಳಬೇಕು! ಇನ್ನೊಂದು ಸ್ವಲ್ಪ. (That’s more like it! Just a little more.)'
+    text: "ಹೀಗೆ ಹೇಳಬೇಕು! ಇನ್ನೊಂದು ಸ್ವಲ್ಪ. She serves a little more, then sits down at last. The conversation drifts to the rain, the price of vegetables and a small leak near the back step that Ajja says he has already fixed. Ajji disagrees with the word fixed. 'ನೀವು ಒಂದು ಬಟ್ಟೆ ಕಟ್ಟಿದ್ರೆ repair ಆಯ್ತಾ?' He says it is holding perfectly well. She gives me a look as if asking me to judge. I stay diplomatically quiet. 'ಸರಿ, ನೀನು ಹೊಸದಾಗಿ ಬಂದಿದ್ದೀಯ. ಇನ್ನೂ ನಮ್ಮ ಜಗಳಕ್ಕೆ judge ಆಗಬೇಡ,' she says, smiling."
   },
   'day-end': {
     speaker: 'Narration',
     background: 'living-room',
     next: 'tuesday-breakfast',
-    text: 'The house settles slowly. A tap runs somewhere near the back. A television murmurs behind a closed door. I know this house from visits, but waking up here every day might feel different.'
+    text: "The house settles slowly. A tap runs somewhere near the back. A television murmurs behind a closed door. I know this house from visits, but waking up here every day might feel different. Before going upstairs, Ajji checks whether I have kept my phone charger near the bed and reminds me where the extra towel is. Ajja turns off the veranda light, then turns it back on because he has forgotten his newspaper. From the landing I hear them exchange a few quiet words in Kannada about tomorrow's breakfast. The sounds are small and familiar, and I realise I have not once checked how late it is."
   },
   'tuesday-breakfast': {
     speaker: 'Saraswathi',
