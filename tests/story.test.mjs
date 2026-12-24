@@ -468,6 +468,15 @@ test('economy purchases validate funds, update inventory and preserve a transact
 
   assert.equal(economy.purchaseStoreItem(state, 'unknown', 1).reason, 'unknown-item');
   assert.equal(economy.purchaseStoreItem(state, 'soap', 0).reason, 'invalid-quantity');
+  const tea = economy.recordExpense(state, 15, 'Ginger tea at the tea stall');
+  assert.equal(tea.ok, true);
+  state = tea.state;
+  assert.equal(state.wallet, 65);
+  assert.equal(state.inventory['parle-g'], 2);
+  assert.equal(state.transactions.at(-1).amount, -15);
+  assert.equal(state.transactions.at(-1).balanceAfter, 65);
+  assert.equal(economy.recordExpense(state, 100, 'Large order').reason, 'insufficient-funds');
+  assert.equal(economy.recordExpense(state, 0, 'Invalid order').reason, 'invalid-amount');
   state = economy.recordIncome(state, 50, 'Neighbourhood errand');
   assert.equal(state.wallet, 130);
   assert.equal(state.transactions.at(-1).amount, 50);
@@ -580,4 +589,20 @@ test('town map derives neighbour markers from the same authored presence data as
   assert.equal(meera.find(person => person.locationId === 'green-path')?.character, 'meera');
   assert.equal(devika.find(person => person.locationId === 'market')?.character, 'devika');
   assert.deepEqual(saturday.filter(person => person.locationId === 'square').map(person => person.character), ['ananya', 'meera', 'devika']);
+});
+
+
+test('tea stall becomes enterable after the first visit and its orders affect the saved wallet ledger', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="tea-stall-modal"/);
+  assert.match(main, /data-tea-order="tea"/);
+  assert.match(main, /data-tea-order="coffee"/);
+  assert.match(main, /data-tea-order="bajji"/);
+  assert.match(main, /state.flags.includes('visited-tea-stall')/);
+  assert.match(main, /recordExpense(state.economy, item.price, item.name + ' at the tea stall')/);
+  assert.match(main, /renderTeaStallWallet()/);
+  assert.match(main, /state.history.push('Tea stall — '/);
+  const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.match(css, /.tea-stall-scene/);
+  assert.match(css, /.tea-stall-menu/);
 });
