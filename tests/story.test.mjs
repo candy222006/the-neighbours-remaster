@@ -607,3 +607,16 @@ test('tea stall becomes enterable after the first visit and its orders affect th
   assert.match(css, /.tea-stall-scene/);
   assert.match(css, /.tea-stall-menu/);
 });
+
+
+test('scene entrance choreography uses the shared Anime.js motion module and respects reduced motion', async () => {
+  const motion = await readFile(new URL('../src/animation/scene-motion.ts', import.meta.url), 'utf8');
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(motion, /from 'animejs'/);
+  assert.match(motion, /prefers-reduced-motion: reduce/);
+  assert.match(motion, /stagger\(55\)/);
+  assert.match(motion, /\.cancel\(\)/);
+  assert.match(main, /animateSceneEntrance\(character\.hidden \? null : character, panel, dialogue, choices\)/);
+  const packageJson = JSON.parse(await readFile(new URL('../package.json', import.meta.url), 'utf8'));
+  assert.equal(packageJson.dependencies.animejs, '4.5.0');
+});
