@@ -6,14 +6,15 @@ Build a coherent playable foundation rather than many disconnected features. Thi
 - [x] Create the private remaster repository.
 - [x] Establish initial design, world and character documentation.
 - [x] Define the project as an independent clean-slate implementation.
-- [ ] Decide and document the production tech stack.
+- [x] Decide the production stack: Vite, TypeScript and Three.js.
 - [ ] Establish code and asset naming conventions.
 
 ## Phase 1 — First playable environment
 - [ ] Create the application shell and development run workflow.
 - [ ] Implement first-person camera and movement.
 - [ ] Greybox the grandparents' house interior and veranda.
-- [ ] Add doors, room transitions and basic object interaction.
+- [ ] Add collision, room navigation and contextual object interaction.
+- [ ] Add desktop and Android touch controls.
 - [ ] Test controls and performance on Android-sized screens.
 - [ ] Establish the visual rendering direction before producing large quantities of art.
 
