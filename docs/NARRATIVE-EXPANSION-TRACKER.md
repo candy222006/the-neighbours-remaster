@@ -116,3 +116,13 @@ The current length test is an early floor, not the final acceptance target. Befo
 - Kept the social-event route unchanged. The new material is additive and uses the existing dialogue, save and choice systems.
 
 - Verification note: the first CI run caught one outdated regression assertion that still expected the old direct home-route transition. The test now validates the new three-way branch and convergence instead; the story data itself passed the new branch tests.
+
+## New pass — Week two begins with a consequential neighbourhood task
+
+- Extended the playable story beyond its original Sunday-night stopping point. The player can now continue into a second Monday rather than reaching a hard terminal ending after the first week.
+- Opened week two with a grounded follow-through from the neighbourhood: rainwater collecting near the square after overnight rain.
+- Added three genuinely different ways to contribute: help Ananya assess the waterline, help Devika organise resident consultation, or help Meera compare photographs.
+- Each approach has its own scene, persistent event flag, character memory and distinct relationship consequence. All routes converge on a shared, low-key next-step scene without pretending the player chose all three.
+- Kept the issue appropriately small and communal: the characters gather information first rather than turning an ordinary maintenance concern into a dramatic crisis.
+- Added automated coverage for the new transition, Monday route, all three effects and branch convergence.
+- Next narrative step: build out the second week with the same attention to independent character lives, meaningful optional encounters and consequences that carry forward.
