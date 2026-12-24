@@ -91,3 +91,12 @@ test('character presentation metadata uses supported visual states and valid sto
     if (presentation.pose) assert.ok(poses.includes(presentation.pose), id + ' has an unsupported pose');
   }
 });
+
+
+test('Kannada-English code-switching appears naturally throughout character dialogue', () => {
+  const dialogue = Object.values(story).filter(beat => beat.speaker !== 'Narration');
+  const mixed = dialogue.filter(beat => /[\u0C80-\u0CFF]/.test(beat.text) && /[A-Za-z]/.test(beat.text));
+  const Kannada = dialogue.filter(beat => /[\u0C80-\u0CFF]/.test(beat.text));
+  assert.ok(Kannada.length >= 35, 'the first week should retain frequent Kannada dialogue');
+  assert.ok(mixed.length >= 20, 'English-Kannada code-switching should be a regular voice, not just translated blocks');
+});
