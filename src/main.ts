@@ -7,7 +7,7 @@ import { sceneInteractions } from './story/interactions';
 import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-motion';
 import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
-import { createEconomyState, normalizeEconomyState, purchaseStoreItem, raviStoreItems } from './story/economy';
+import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
 import { getTownPresence } from './story/routines';
 import type { EconomyState } from './story/types';
 
