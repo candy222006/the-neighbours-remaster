@@ -102,7 +102,16 @@ function toast(message: string): void {
   window.clearTimeout(toastTimer);
   toastTimer = window.setTimeout(() => el.classList.remove('visible'), 1800);
 }
-function renderStoreEconomy(): void {\n  $('#store-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');\n  const entries = Object.entries(state.economy.inventory).filter(([, count]) => count > 0);\n  $('#store-inventory').textContent = entries.length ? entries.map(([id, count]) => { const item = raviStoreItems.find(candidate => candidate.id === id); return (item?.name ?? id) + ' × ' + count; }).join(' · ') : 'Empty';\n}\n\nfunction save(quiet = false): void {
+function renderStoreEconomy(): void {
+  $('#store-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const entries = Object.entries(state.economy.inventory).filter(([, count]) => count > 0);
+  $('#store-inventory').textContent = entries.length ? entries.map(([id, count]) => {
+    const item = raviStoreItems.find(candidate => candidate.id === id);
+    return (item?.name ?? id) + ' × ' + count;
+  }).join(' · ') : 'Empty';
+}
+
+function save(quiet = false): void {
   try {
     localStorage.setItem(SAVE_KEY, JSON.stringify(state));
     $('#progress').textContent = 'SAVED';
@@ -432,7 +441,10 @@ $('#visit-location-button').addEventListener('click', () => {
   if (!canVisitStore) { toast('You have not met Ravi uncle yet.'); return; }
   $('#town-map-modal').hidden = true;
   $('#store-modal').hidden = false;
-  selectedStoreItem = null;\n  $('#store-buy-button').hidden = true;\n  renderStoreEconomy();\n  $('#store-detail-text').textContent = 'The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.';
+  selectedStoreItem = null;
+  $('#store-buy-button').hidden = true;
+  renderStoreEconomy();
+  $('#store-detail-text').textContent = 'The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.';
 });
 document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(button => button.addEventListener('click', () => {
   const action = button.dataset.storeAction ?? '';
@@ -447,6 +459,14 @@ document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(butt
   };
   const item = details[action];
   if (!item) return;
+  const catalogueItem = raviStoreItems.find(candidate => candidate.id === action);
+  selectedStoreItem = catalogueItem?.id ?? null;
+  const buyButton = $('#store-buy-button');
+  buyButton.hidden = !catalogueItem;
+  if (catalogueItem) {
+    buyButton.textContent = 'BUY FOR ₹' + catalogueItem.price;
+    buyButton.disabled = state.economy.wallet < catalogueItem.price;
+  }
   const flag = 'store-inspected:' + action;
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
@@ -456,7 +476,21 @@ document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(butt
   $('#store-detail-text').textContent = item.detail;
   document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(control => control.classList.toggle('is-inspected', control === button));
 }));
-$('#store-buy-button').addEventListener('click', () => {\n  if (!selectedStoreItem) return;\n  const result = purchaseStoreItem(state.economy, selectedStoreItem);\n  if (!result.ok) { toast(result.reason === 'insufficient-funds' ? 'Not enough cash for that.': 'That item cannot be purchased.'); return; }\n  state.economy = result.state;\n  const item = raviStoreItems.find(candidate => candidate.id === selectedStoreItem)!;\n  state.history.push('Ravi Stores — Bought ' + item.name + ' for ₹' + item.price + '. Wallet: ₹' + state.economy.wallet + '.');\n  save(true);\n  renderStoreEconomy();\n  toast(item.name + ' added to your bag.');\n});\n$('#history-button').addEventListener('click', () => {
+$('#store-buy-button').addEventListener('click', () => {
+  if (!selectedStoreItem) return;
+  const result = purchaseStoreItem(state.economy, selectedStoreItem);
+  if (!result.ok) {
+    toast(result.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item cannot be purchased.');
+    return;
+  }
+  state.economy = result.state;
+  const item = raviStoreItems.find(candidate => candidate.id === selectedStoreItem)!;
+  state.history.push('Ravi Stores — Bought ' + item.name + ' for ₹' + item.price + '. Wallet: ₹' + state.economy.wallet + '.');
+  save(true);
+  renderStoreEconomy();
+  $('#store-buy-button').disabled = state.economy.wallet < item.price;
+  toast(item.name + ' added to your bag.');
+});\n$('#history-button').addEventListener('click', () => {
   const content = $('#history-content');
   content.innerHTML = '';
   state.history.forEach((line) => { const p = document.createElement('p'); p.textContent = line; content.append(p); });
