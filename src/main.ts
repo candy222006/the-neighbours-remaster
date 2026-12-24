@@ -336,7 +336,6 @@ $('#history-button').addEventListener('click', () => {
   $('#history-modal').hidden = false;
 });
 $('#people-button').addEventListener('click', () => { renderPeople(); $('#people-modal').hidden = false; });
-$('#settings-button').addEventListener('click', () => { $('#settings-modal').hidden = false; });
 $('#text-size').addEventListener('change', (event) => { textScale = Number((event.target as HTMLSelectElement).value); if (!$('#dialogue-wrap').hidden) render(); });
 $('#save-button').addEventListener('click', () => save());
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
