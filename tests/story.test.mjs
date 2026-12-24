@@ -1,10 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createServer } from 'vite';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
 
-const server = await createServer({ configFile: false, server: { middlewareMode: true }, appType: 'custom' });
-const { chapterOneStory } = await server.ssrLoadModule('/src/story/chapter-1.ts');
-await server.close();
+const source = await readFile(new URL('../src/story/chapter-1.ts', import.meta.url), 'utf8');
+const javascript = ts.transpileModule(source, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText;
+const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
 const story = chapterOneStory;
 const ids = Object.keys(story);
