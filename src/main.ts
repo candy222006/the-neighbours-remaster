@@ -1,8 +1,5 @@
 import './style.css';
 
-import ananyaPortrait from '../art-bible/characters/ananya.png';
-import meeraPortrait from '../art-bible/characters/meera.png';
-import devikaPortrait from '../art-bible/characters/devika.png';
 
 import { chapterOneStory } from './story/chapter-1';
 import { characterPresentations } from './story/presentation';
@@ -30,7 +27,11 @@ const characters: { key: CharacterKey; name: string; role: string }[] = [
   { key: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer' },
   { key: 'devika', name: 'Devika Menon', role: 'Neighbour · Legal consultant' }
 ];
-const portraitAssets: Record<CharacterKey, string> = { ananya: ananyaPortrait, meera: meeraPortrait, devika: devikaPortrait };
+const portraitAssets: Record<CharacterKey, string> = {
+  ananya: new URL('../art-bible/characters/ananya.png', import.meta.url).href,
+  meera: new URL('../art-bible/characters/meera.png', import.meta.url).href,
+  devika: new URL('../art-bible/characters/devika.png', import.meta.url).href
+};
 const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 });
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [] });
@@ -309,7 +310,7 @@ function renderTownMap(): void {
   $('#map-location-description').textContent = selected.description;
   $('#map-current-note').textContent = selected.id === current ? 'YOU ARE HERE' : 'A PLACE IN YOUR TOWN';
   $('#map-current-note').classList.toggle('is-away', selected.id !== current);
-  const visitButton = $('#visit-location-button');
+  const visitButton = $<HTMLButtonElement>('#visit-location-button');
   const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   visitButton.hidden = selected.id !== 'provision';
   visitButton.disabled = !canVisitStore;
