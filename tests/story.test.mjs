@@ -664,3 +664,45 @@ test('Saturday contribution choices create distinct relationship consequences an
   const noContribution = progression.getAvailableChoices(sundayChoices, blank());
   assert.ok(!noContribution.some(candidate => cases.some(scenario => scenario.sunday === candidate.next)));
 });
+
+test('week two opens with a playable neighbourhood task and three consequential approaches', async () => {
+  const progressionSource = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(progressionSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { CharacterKey, Choice, ChoiceEffect, RelationshipStats } from './types';", '');
+  const progression = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+
+  assert.equal(story['sunday-end'].choices[0].next, 'monday-week-two-start');
+  const route = ['monday-week-two-start', 'monday-week-two-breakfast', 'monday-week-two-lane', 'monday-week-two-square'];
+  for (const id of route) {
+    assert.ok(story[id], 'missing week-two opening beat: ' + id);
+    assert.equal(story[id].day, 'MONDAY');
+  }
+  assert.equal(story['monday-week-two-square'].locationId, 'square');
+
+  const cases = [
+    { next: 'monday-week-two-measure', character: 'ananya', stat: 'familiarity', flag: 'week-two-measured-path' },
+    { next: 'monday-week-two-organise', character: 'devika', stat: 'respect', flag: 'week-two-organised-followup' },
+    { next: 'monday-week-two-document', character: 'meera', stat: 'trust', flag: 'week-two-documented-drainage' }
+  ];
+  for (const scenario of cases) {
+    const choice = story['monday-week-two-square'].choices.find(candidate => candidate.next === scenario.next);
+    assert.ok(choice, 'missing week-two approach: ' + scenario.next);
+    const state = {
+      relationships: {
+        ananya: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 },
+        meera: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 },
+        devika: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 }
+      },
+      memories: { ananya: [], meera: [], devika: [] },
+      flags: []
+    };
+    progression.applyChoiceEffects(state, choice.effects);
+    assert.equal(state.relationships[scenario.character][scenario.stat], 1);
+    assert.ok(state.flags.includes(scenario.flag));
+    assert.equal(state.memories[scenario.character].length, 1);
+    assert.equal(story[scenario.next].next, 'monday-week-two-wrap');
+  }
+  assert.equal(story['monday-week-two-wrap'].next, 'monday-week-two-close');
+  assert.equal(story['monday-week-two-close'].day, 'MONDAY');
+});
