@@ -206,9 +206,8 @@ test('Sunday callbacks are unlocked only by the matching Saturday contribution',
   ];
   assert.equal(callbacks.length, expected.length);
   for (const [flag, destination] of expected) {
-    const choice = callbacks.find(item => item.requiresFlag === flag);
-    assert.ok(choice, 'missing callback choice for ' + flag);
-    assert.equal(choice.next, destination);
+    const choice = callbacks.find(item => item.requiresFlag === flag && item.next === destination);
+    assert.ok(choice, 'missing callback choice for ' + flag + ' -> ' + destination);
     assert.equal(story[destination].next, 'sunday-end');
   }
 });
