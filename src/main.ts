@@ -8,7 +8,7 @@ import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-mot
 import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, raviStoreItems } from './story/economy';
-import { getScenePresence } from './story/routines';
+import { getTownPresence } from './story/routines';
 import type { EconomyState } from './story/types';
 
 const story: Record<string, Beat> = chapterOneStory;
@@ -458,7 +458,7 @@ function renderTownLife(): void {
   const beat = story[state.beatId];
   const container = $('#town-life-presence');
   container.innerHTML = '';
-  const presence = getScenePresence(state.beatId, beat.speaker);
+  const presence = getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
   if (!presence.length) {
     const empty = document.createElement('div');
     empty.className = 'town-life-empty';
@@ -479,7 +479,7 @@ function renderTownLife(): void {
     name.textContent = person.name;
     const status = document.createElement('span');
     status.className = 'town-life-status ' + person.status;
-    status.textContent = person.status === 'with-you' ? 'WITH YOU' : 'HERE TOO';
+    status.textContent = person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY ELSEWHERE' : 'AROUND';
     top.append(name, status);
     const role = document.createElement('span');
     role.className = 'town-life-role';
