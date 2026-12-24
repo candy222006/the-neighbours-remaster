@@ -1,55 +1,51 @@
 # Development Roadmap
 
-Build a coherent playable foundation rather than many disconnected features. This is a clean implementation: all production work is created for this repository.
+Build a coherent, polished character-driven visual novel rather than many disconnected features. All production work is created specifically for this repository.
 
 ## Phase 0 — Foundation
 - [x] Create the private remaster repository.
-- [x] Establish initial design, world and character documentation.
-- [x] Define the project as an independent clean-slate implementation.
-- [x] Decide the production stack: Vite, TypeScript and Three.js.
-- [ ] Establish code and asset naming conventions.
+- [x] Establish the independent clean-slate project.
+- [x] Choose Android-first, offline-capable delivery.
+- [x] Choose 2D visual novel presentation.
+- [x] Establish Vite and TypeScript application foundation.
 
-## Phase 1 — First playable environment
-- [ ] Create the application shell and development run workflow.
-- [ ] Implement first-person camera and movement.
-- [ ] Greybox the grandparents' house interior and veranda.
-- [ ] Add collision, room navigation and contextual object interaction.
-- [ ] Add desktop and Android touch controls.
-- [ ] Test controls and performance on Android-sized screens.
-- [ ] Establish the visual rendering direction before producing large quantities of art.
+## Phase 1 — First playable visual-novel slice
+- [x] Replace the 3D greybox with a 2D VN shell.
+- [x] Add title screen, dialogue panel and scene presentation.
+- [x] Add branching choices and dialogue history.
+- [x] Add local save/continue and basic text-size settings.
+- [ ] Verify production build and typecheck in CI.
+- [ ] Review the first slice on a real Android-sized screen.
+- [ ] Replace temporary scene placeholders with approved art.
 
-## Phase 2 — Living neighbourhood foundation
-- [ ] Build the first street and a small explorable outdoor area.
-- [ ] Add time of day, lighting and ambient sound.
-- [ ] Add one NPC with a basic schedule and interaction.
-- [ ] Add dialogue and a minimal relationship state.
-- [ ] Add persistent save/load and offline operation.
+## Phase 2 — Story and presentation foundation
+- [ ] Organize dialogue and branching story data into chapter files.
+- [ ] Establish character portrait, expression and pose system.
+- [ ] Establish illustrated background and time/weather variants.
+- [ ] Add music, ambient sound and subtle transitions.
+- [ ] Add robust versioned save data and autosave.
 
-## Phase 3 — Core simulation
-- [ ] NPC profiles, schedules and independent routines.
-- [ ] Location availability and contextual interactions.
-- [ ] Relationship dimensions and memory events.
-- [ ] Economy and activity costs.
-- [ ] Weather and calendar events.
-- [ ] Phone, messages and contacts.
-- [ ] Save/load, autosave and recovery tests.
+## Phase 3 — Relationship and life-simulation layer
+- [ ] Relationship dimensions and event flags.
+- [ ] Character routines and availability represented through authored scenes.
+- [ ] Phone, messages, contacts and calendar where story requires them.
+- [ ] Meaningful choices with continuity and consequences.
+- [ ] Chapter state and save recovery tests.
 
 ## Phase 4 — Chapter 1
-- [ ] Shape the opening around the grandparents' home and the town.
-- [ ] Introduce the neighbourhood through exploration.
-- [ ] Introduce neighbours gradually and organically.
-- [ ] Add meaningful scenes and recurring events.
-- [ ] Prevent schedule/story contradictions.
-- [ ] Complete a full chapter playthrough.
+- [ ] Complete the arrival and settling-in sequence.
+- [ ] Introduce the grandparents and neighbourhood naturally.
+- [ ] Introduce neighbours gradually.
+- [ ] Build recurring scenes, events and relationship arcs.
+- [ ] Complete a full chapter playthrough and continuity review.
 
 ## Phase 5 — Polish and validation
-- [ ] Art consistency and image optimization.
+- [ ] Approve consistent character identities and art.
 - [ ] Dialogue and localization review.
-- [ ] Android UI/UX pass.
-- [ ] Save corruption and interruption testing.
-- [ ] Performance and memory testing.
-- [ ] Accessibility and readability review.
-- [ ] Verify build workflow and install on a real device.
+- [ ] Android readability and touch UX pass.
+- [ ] Offline and save interruption testing.
+- [ ] Performance, memory and accessibility review.
+- [ ] Verify install and play on a real device.
 
 ## Working rule
-A phase is not complete because files exist. It is complete when the result has been reviewed and works in the game. Avoid arbitrary prototype counts; build only what answers a real design or technical question.
+A phase is complete only when its result has been reviewed and works in the game. Keep scope intentional: story and character quality over feature count.
