@@ -86,7 +86,7 @@ export function normalizeEconomyState(value: unknown): EconomyState {
       !Number.isSafeInteger(row.balanceAfter) || row.balanceAfter < 0) return [];
     return [{
       id: typeof row.id === 'string' ? row.id.slice(0, 80) : 'transaction-' + index,
-      kind: row.kind,
+      kind: row.kind as 'purchase' | 'income',
       amount: row.amount,
       description: row.description.slice(0, 120),
       ...(typeof row.itemId === 'string' && raviStoreItems.some(item => item.id === row.itemId) ? { itemId: row.itemId } : {}),
