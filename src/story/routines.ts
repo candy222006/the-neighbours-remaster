@@ -6,85 +6,118 @@ export type ScenePresence = {
   role: string;
   activity: string;
   location: string;
-  status: 'with-you' | 'nearby';
+  status: 'with-you' | 'around' | 'busy';
 };
 
-/**
- * Authored appearances, not a simulated GPS tracker. Each entry is tied to
- * scenes that explicitly place the character there; their activity changes
- * when the chapter gives them a different reason to be in the same place.
- */
-const sceneRoutines: Array<{
+type RoutineWindow = {
   character: CharacterKey;
   name: string;
   role: string;
+  day: string;
+  period: string;
   activity: string;
   location: string;
-  beats: string[];
-}> = [
+  availability: 'around' | 'busy';
+  requiresFlag?: string;
+  beatIds?: string[];
+};
+
+/**
+ * Authored routine windows, not a simulated GPS tracker. Availability only
+ * appears when the story has established the character or the current scene
+ * introduces them. Exact scene appearances override the unlock requirement.
+ */
+const routines: RoutineWindow[] = [
   {
     character: 'ananya',
     name: 'Ananya Rao',
     role: 'Interior designer',
+    day: 'TUESDAY',
+    period: 'LATE MORNING',
     activity: 'Taking a breather in the garden between client calls',
     location: 'Ananya’s garden',
-    beats: ['tuesday-ananya-open']
-  },
-  {
-    character: 'meera',
-    name: 'Meera Iyer',
-    role: 'Freelance photographer',
-    activity: 'Looking for local details and a good patch of natural light',
-    location: 'Green path',
-    beats: ['wednesday-meera-hello', 'wednesday-meera-intro', 'wednesday-meera-photo']
-  },
-  {
-    character: 'devika',
-    name: 'Devika Menon',
-    role: 'Legal consultant',
-    activity: 'Returning a folder before heading back to work',
-    location: 'Market street',
-    beats: ['thursday-devika-return', 'thursday-devika-hello', 'thursday-devika-intro', 'thursday-devika-chat', 'thursday-devika-help']
+    availability: 'around',
+    requiresFlag: 'met-ananya',
+    beatIds: ['tuesday-ananya-open']
   },
   {
     character: 'ananya',
     name: 'Ananya Rao',
     role: 'Interior designer',
-    activity: 'Coordinating the planting work and the watering rota',
-    location: 'Town square',
-    beats: ['saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
+    day: 'TUESDAY',
+    period: 'AFTERNOON',
+    activity: 'On school pickup duty; unlikely to be free for a visit',
+    location: 'School run',
+    availability: 'busy',
+    requiresFlag: 'met-ananya'
   },
   {
     character: 'meera',
     name: 'Meera Iyer',
     role: 'Freelance photographer',
-    activity: 'Documenting the community work while checking that everyone is comfortable being photographed',
-    location: 'Town square',
-    beats: ['saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    activity: 'Looking for local details and a good patch of natural light',
+    location: 'Green path',
+    availability: 'around',
+    requiresFlag: 'met-meera',
+    beatIds: ['wednesday-meera-hello', 'wednesday-meera-intro', 'wednesday-meera-photo']
   },
   {
     character: 'devika',
     name: 'Devika Menon',
     role: 'Legal consultant',
-    activity: 'Reviewing the volunteer list and helping settle the watering rota',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    activity: 'Finishing an errand before returning to a document she needs to complete',
+    location: 'Market street',
+    availability: 'busy',
+    requiresFlag: 'returned-devika-folder',
+    beatIds: ['thursday-devika-return', 'thursday-devika-hello', 'thursday-devika-intro', 'thursday-devika-chat', 'thursday-devika-help']
+  },
+  ...(['ananya', 'meera', 'devika'] as const).map((character): RoutineWindow => ({
+    character,
+    name: character === 'ananya' ? 'Ananya Rao' : character === 'meera' ? 'Meera Iyer' : 'Devika Menon',
+    role: character === 'ananya' ? 'Interior designer' : character === 'meera' ? 'Freelance photographer' : 'Legal consultant',
+    day: 'SATURDAY',
+    period: 'LATE MORNING',
+    activity: character === 'ananya'
+      ? 'Coordinating the planting work and the watering rota'
+      : character === 'meera'
+        ? 'Documenting the community work while checking that everyone is comfortable being photographed'
+        : 'Reviewing the volunteer list and helping settle the watering rota',
     location: 'Town square',
-    beats: ['saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
-  }
+    availability: 'around',
+    beatIds: ['saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
+  }))
 ];
 
-export function getScenePresence(beatId: string, speaker: string): ScenePresence[] {
+export function getTownPresence(
+  day: string,
+  period: string,
+  beatId: string,
+  speaker: string,
+  flags: string[]
+): ScenePresence[] {
   const currentSpeaker = speaker.trim().toLowerCase();
-  return sceneRoutines
-    .filter(routine => routine.beats.includes(beatId))
+  return routines
+    .filter(routine => routine.day === day && routine.period === period)
+    .filter(routine => {
+      const isInScene = routine.beatIds?.includes(beatId) ?? false;
+      return isInScene || !routine.requiresFlag || flags.includes(routine.requiresFlag);
+    })
     .map(routine => {
-      const status: ScenePresence['status'] = currentSpeaker.includes(routine.character) ? 'with-you' : 'nearby';
+      const isInScene = routine.beatIds?.includes(beatId) ?? false;
+      const status: ScenePresence['status'] = currentSpeaker.includes(routine.character) && isInScene
+        ? 'with-you'
+        : routine.availability;
       return {
-      character: routine.character,
-      name: routine.name,
-      role: routine.role,
-      activity: routine.activity,
-      location: routine.location,
-      status
-    };
+        character: routine.character,
+        name: routine.name,
+        role: routine.role,
+        activity: routine.activity,
+        location: routine.location,
+        status
+      };
     });
 }
