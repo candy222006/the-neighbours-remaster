@@ -30,6 +30,7 @@ Build a coherent, polished character-driven visual novel rather than many discon
 - [ ] Character routines and availability represented through authored scenes.
 - [x] Economy rules foundation: validated wallet balances, Ravi Stores catalogue, purchases, inventory counts, income entries and a bounded transaction ledger (integration into the playable shop UI remains a separate task).
 - [ ] Phone, messages, contacts and calendar where story requires them.
+- [x] Persistent player bag with saved item quantities, wallet balance and newest-first transaction history.
 - [x] First enterable town location: Ravi Stores, with shelf browsing, product details, shopkeeper dialogue and saved discoveries.
 - [ ] Add enterable tea stall and other location-specific interaction scenes.
 - [x] Relationship-gated dialogue choices with threshold checks and authored payoff scenes.
@@ -51,5 +52,9 @@ Build a coherent, polished character-driven visual novel rather than many discon
 - [ ] Performance, memory and accessibility review.
 - [ ] Verify install and play on a real device.
 
-- [x] Add persistent first-meeting callbacks: Wednesday's photography conversation, Thursday's returned folder and Tuesday's Ananya introduction can now resurface as optional Saturday interactions before the player chooses a task.\n\n- [x] Add persistent first-meeting callbacks: Wednesday's photography conversation, Thursday's returned folder and Tuesday's Ananya introduction can resurface as optional Saturday interactions before the player chooses a task.\n\n## Working rule
+- [x] Add persistent first-meeting callbacks: Wednesday's photography conversation, Thursday's returned folder and Tuesday's Ananya introduction can now resurface as optional Saturday interactions before the player chooses a task.
+
+- [x] Add persistent first-meeting callbacks: Wednesday's photography conversation, Thursday's returned folder and Tuesday's Ananya introduction can resurface as optional Saturday interactions before the player chooses a task.
+
+## Working rule
 A phase is complete only when its result has been reviewed and works in the game. Keep scope intentional: story and character quality over feature count.
