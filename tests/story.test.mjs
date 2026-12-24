@@ -129,13 +129,15 @@ test('scene interactions reference real beats and have valid, unique hotspot dat
   assert.ok(count >= 30, 'the first week should offer a substantial set of optional observations');
 });
 
-test('save system migrates previous versions to version five', async () => {
+test('save system migrates previous versions to version six', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(source, /neighbours-remaster-save-v6/);
   assert.match(source, /neighbours-remaster-save-v5/);
   assert.match(source, /neighbours-remaster-save-v4/);
   assert.match(source, /neighbours-remaster-save-v3/);
   assert.match(source, /neighbours-remaster-save-v2/);
-  assert.match(source, /version: 5/);
+  assert.match(source, /version: 6/);
+  assert.match(source, /readMessages: Array\.isArray\(candidate\.readMessages\)/);
 });
 
 
@@ -504,4 +506,21 @@ test('player bag exposes saved inventory, wallet and newest-first transaction hi
   const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
   assert.match(css, /\.inventory-balance/);
   assert.match(css, /\.inventory-transaction/);
+});
+
+
+test('phone messages and contacts unlock from authored story encounters and persist read state', async () => {
+  const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const storySource = await readFile(new URL('../src/story/chapter-1.ts', import.meta.url), 'utf8');
+  assert.match(source, /id="phone-button">PHONE/);
+  assert.match(source, /id="phone-modal"/);
+  assert.match(source, /function unlockedPhoneMessages\(\)/);
+  assert.match(source, /requiresFlag: 'met-ananya'/);
+  assert.match(source, /requiresFlag: 'asked-meera-about-photography'/);
+  assert.match(source, /requiresFlag: 'returned-devika-folder'/);
+  assert.match(source, /state\.readMessages = \[\.\.\.new Set/);
+  assert.match(source, /updatePhoneBadge\(\)/);
+  assert.match(source, /function renderPhone\(\): void/);
+  assert.match(source, /contact\.flag/);
+  assert.match(storySource, /I’ll add you to the lane WhatsApp group/);
 });
