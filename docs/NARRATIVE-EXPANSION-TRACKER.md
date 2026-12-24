@@ -98,8 +98,8 @@ The current length test is an early floor, not the final acceptance target. Befo
 
 - Added named persistent flags for the six distinct Saturday contributions.
 - Sunday evening now offers a specific callback only when the player made the matching contribution. These are optional conversational choices, not automatic recaps.
-- Added six initial short, character-led callback scenes for the original Saturday contribution routes.
-- Added three further contribution outcomes: writing the watering rota, listening while the group settles its plans, and carrying Meera's equipment. Each has a distinct relationship effect, a persistent flag and a matching Sunday conversation.
+- Added six distinct Saturday contribution outcomes across the community task and its follow-up. The watering rota, listening and equipment routes each have a distinct relationship effect and a matching Sunday conversation.
+- Each contribution has one corresponding Sunday callback; duplicate alternatives for the same flag were removed so the evening conversation stays clear and does not offer two versions of the same follow-up.
 - Sunday callbacks are shown only when the player made the corresponding contribution; the ordinary Sunday responses remain available to every player.
 - Existing saves remain compatible because the new flags are additive; older saves simply see the Sunday choices available to them.
 - Added regression coverage for the contribution effects, saved flags, relationship gates and exact flag-to-scene destinations.
