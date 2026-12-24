@@ -65,6 +65,7 @@ app.innerHTML = `
     <div class="modal inspection-modal" id="interaction-modal" hidden><article class="inspection-card" role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-kicker">A CLOSER LOOK</div><header><h2 id="inspection-title"></h2><button type="button" data-close="interaction-modal" aria-label="Close inspection">×</button></header><p id="inspection-detail"></p><div class="inspection-footer"><span>THE NEIGHBOURS · FIELD NOTES</span><button type="button" class="inspection-done" data-close="interaction-modal">BACK TO SCENE</button></div></article></div>
     <div class="modal town-map-modal" id="town-map-modal" hidden><div class="modal-card town-map-card" role="dialog" aria-modal="true" aria-labelledby="town-map-title"><header><div><span class="map-eyebrow">COASTAL KARNATAKA · FIELD GUIDE</span><h2 id="town-map-title">Around the neighbourhood</h2></div><button data-close="town-map-modal" aria-label="Close map">×</button></header><p class="small-note map-intro">A growing map of familiar corners and places mentioned during the first week.</p><div class="town-map-layout"><div class="town-map-art" id="town-map-art" aria-label="Illustrated neighbourhood map"><div class="map-water"></div><div class="map-greenbelt"></div><div class="map-road map-road-main"></div><div class="map-road map-road-side"></div><div class="map-road map-road-lane"></div><span class="map-label map-label-north">NORTH</span><span class="map-label map-label-water">LAKE & GREENBELT</span><div id="town-map-pins"></div></div><aside class="map-location-panel"><span class="map-eyebrow">PLACE DETAILS</span><h3 id="map-location-name">Grandparents’ home</h3><span id="map-location-type" class="map-location-type">HOME</span><p id="map-location-description"></p><div class="map-current-note" id="map-current-note">YOU ARE HERE</div><button class="visit-location-button" id="visit-location-button" type="button" hidden>ENTER PLACE <span>→</span></button></aside></div><div class="map-directory-heading"><strong>PLACES IN THE FIRST WEEK</strong><span>Select a pin to learn more</span></div><div class="map-directory" id="map-directory"></div><p class="map-footnote">This is the first layer of the town map. Independent travel, enterable interiors and shop browsing will be built on top of this location system.</p></div></div>
     <div class="modal store-modal" id="store-modal" hidden><section class="store-interior" role="dialog" aria-modal="true" aria-labelledby="store-title"><header class="store-header"><div><span class="map-eyebrow">RAVI STORES · EST. 1998</span><h2 id="store-title">A little bit of everything</h2><p>Ceiling fan hums overhead. Somewhere behind the counter, a radio plays an old Kannada song.</p></div><button type="button" data-close="store-modal" aria-label="Leave Ravi Stores">×</button></header><div class="store-room"><div class="store-shelf"><span class="store-sign">BISCUITS · SNACKS</span><div class="store-goods"><button data-store-action="parle-g" type="button"><span class="goods-packet packet-yellow">PARLE-G</span><strong>Parle-G</strong><small>₹10 · biscuit</small></button><button data-store-action="good-day" type="button"><span class="goods-packet packet-brown">GOOD DAY</span><strong>Good Day</strong><small>₹20 · cookies</small></button><button data-store-action="mixture" type="button"><span class="goods-packet packet-red">MIXTURE</span><strong>Spicy mixture</strong><small>₹15 · savoury</small></button></div></div><div class="store-counter"><div class="counter-note">A small bell rests beside the weighing scale.</div><div class="counter-owner"><div class="owner-avatar">R</div><div><strong>Ravi uncle</strong><span>Shopkeeper · always in the middle of three things</span></div></div><button class="store-talk" data-store-action="talk-ravi" type="button">SAY HELLO <span>→</span></button></div><div class="store-shelf household-shelf"><span class="store-sign">HOUSEHOLD ESSENTIALS</span><div class="household-goods"><button data-store-action="soap" type="button">Soap <small>₹28</small></button><button data-store-action="tea-powder" type="button">Tea powder <small>₹65</small></button><button data-store-action="notebook" type="button">Ruled notebook <small>₹35</small></button></div></div></div><div class="store-finances"><div><span>YOUR WALLET</span><strong id="store-wallet">₹500</strong></div><div><span>YOUR BAG</span><strong id="store-inventory">Empty</strong></div></div><div class="store-detail" aria-live="polite"><span class="map-eyebrow">A CLOSER LOOK</span><p id="store-detail-text">The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.</p><button id="store-buy-button" class="store-buy-button" type="button" hidden>BUY ITEM</button></div><footer class="store-footer"><span>OPEN MOST DAYS · MORNING TO EVENING</span><button type="button" data-close="store-modal">BACK TO TOWN MAP</button></footer></section></div>
+    <div class="modal tea-stall-modal" id="tea-stall-modal" hidden><section class="tea-stall-interior" role="dialog" aria-modal="true" aria-labelledby="tea-stall-title"><header class="tea-stall-header"><div><span class="map-eyebrow">THE OLD JUNCTION · EST. 1987</span><h2 id="tea-stall-title">A cup before the road</h2><p>The kettle hisses behind the counter. Rain taps the blue tarpaulin roof while two regulars argue over the morning paper.</p></div><button type="button" data-close="tea-stall-modal" aria-label="Leave the tea stall">×</button></header><div class="tea-stall-scene"><div class="tea-stall-counter"><span class="tea-stall-sign">HOT TEA · COFFEE · TIFFIN</span><div class="tea-kettle" aria-hidden="true">♨</div><div><strong>The tea-stall owner</strong><p>“ಬನ್ನಿ, ಕೂತ್ಕೊಳ್ಳಿ. Tea ಬೇಕಾ? Fresh batch just now.”</p></div></div><div class="tea-stall-regulars"><span class="tea-stall-sign">THE REGULAR TABLE</span><p>“ಅದು road repair ಅಲ್ಲ, patchwork ಅಷ್ಟೇ.”</p><p>“ಸರಿ ಬಿಡು. At least scooter suspension ಉಳಿಯುತ್ತೆ!”</p><button type="button" data-tea-talk="regulars">LISTEN IN</button></div><div class="tea-stall-menu"><span class="tea-stall-sign">TODAY’S CHALK MENU</span><button type="button" data-tea-order="tea" data-price="15"><strong>Ginger tea</strong><span>₹15</span></button><button type="button" data-tea-order="coffee" data-price="20"><strong>Filter coffee</strong><span>₹20</span></button><button type="button" data-tea-order="bajji" data-price="25"><strong>Onion bajji</strong><span>₹25</span></button></div><div class="tea-stall-seat"><span class="tea-stall-sign">A MOMENT TO YOURSELF</span><p id="tea-stall-detail" aria-live="polite">A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.</p><button type="button" data-tea-talk="owner">ASK WHAT’S FRESH</button><button type="button" data-tea-talk="seat">TAKE THE WINDOW SEAT</button></div></div><div class="tea-stall-wallet"><span>YOUR WALLET</span><strong id="tea-stall-wallet">₹500</strong><span id="tea-stall-wallet-note">Orders are recorded as purchases, not added to your bag.</span></div><footer class="store-footer"><span>A SMALL PLACE WITH A LONG MEMORY</span><button type="button" data-close="tea-stall-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal inventory-modal" id="inventory-modal" hidden><div class="modal-card inventory-card" role="dialog" aria-modal="true" aria-labelledby="inventory-title"><header><div><span class="map-eyebrow">PERSONAL BELONGINGS</span><h2 id="inventory-title">My bag</h2></div><button data-close="inventory-modal" aria-label="Close inventory">×</button></header><section class="inventory-balance"><span>WALLET BALANCE</span><strong id="inventory-wallet">₹500</strong></section><section class="inventory-section"><h3>WHAT I'M CARRYING</h3><div id="inventory-items" class="inventory-items"><p class="inventory-empty">Your bag is empty. Nothing wrong with travelling light.</p></div></section><section class="inventory-section"><h3>RECENT TRANSACTIONS</h3><div id="inventory-transactions" class="inventory-transactions"><p class="inventory-empty">No purchases or income recorded yet.</p></div></section><footer class="inventory-footer"><span>YOUR BELONGINGS ARE SAVED WITH YOUR STORY</span><button type="button" data-close="inventory-modal">CLOSE BAG</button></footer></div></div>
     <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Messages</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><div class="phone-layout"><section class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></section><aside class="phone-contacts"><span class="map-eyebrow">CONTACTS</span><div id="phone-contact-list"><p class="phone-empty">People you meet will appear here.</p></div><p class="phone-privacy-note">Only people you've actually met appear here. Private numbers are not shared unless the story establishes an exchange.</p></aside></div><footer class="phone-footer"><span>GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
@@ -462,9 +463,15 @@ function renderTownMap(): void {
   $('#map-current-note').classList.toggle('is-away', selected.id !== current);
   const visitButton = $<HTMLButtonElement>('#visit-location-button');
   const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
-  visitButton.hidden = selected.id !== 'provision';
-  visitButton.disabled = !canVisitStore;
-  visitButton.textContent = canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
+  const canVisitTeaStall = state.flags.includes('visited-tea-stall');
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall);
+  if (selected.id === 'tea') {
+    visitButton.disabled = !canVisitTeaStall;
+    visitButton.textContent = 'ENTER THE TEA STALL  →';
+  } else {
+    visitButton.disabled = !canVisitStore;
+    visitButton.textContent = canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
+  }
 }
 function renderTownLife(): void {
   const beat = story[state.beatId];
@@ -623,6 +630,14 @@ $('#explore-toggle').addEventListener('click', () => {
 $('#map-button').addEventListener('click', () => { selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
+  if (selectedMapLocation === 'tea') {
+    if (!state.flags.includes('visited-tea-stall')) { toast('You have not stopped here yet.'); return; }
+    $('#town-map-modal').hidden = true;
+    $('#tea-stall-modal').hidden = false;
+    renderTeaStallWallet();
+    $('#tea-stall-detail').textContent = 'A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.';
+    return;
+  }
   const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   if (!canVisitStore) { toast('You have not met Ravi uncle yet.'); return; }
   $('#town-map-modal').hidden = true;
@@ -632,6 +647,50 @@ $('#visit-location-button').addEventListener('click', () => {
   renderStoreEconomy();
   $('#store-detail-text').textContent = 'The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.';
 });
+function renderTeaStallWallet(): void {
+  $('#tea-stall-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  document.querySelectorAll<HTMLButtonElement>('[data-tea-order]').forEach(button => {
+    const price = Number(button.dataset.price);
+    button.disabled = !Number.isSafeInteger(price) || state.economy.wallet < price;
+  });
+}
+document.querySelectorAll<HTMLButtonElement>('[data-tea-order]').forEach(button => button.addEventListener('click', () => {
+  const menu: Record<string, { name: string; price: number }> = {
+    tea: { name: 'Ginger tea', price: 15 },
+    coffee: { name: 'Filter coffee', price: 20 },
+    bajji: { name: 'Onion bajji', price: 25 }
+  };
+  const item = menu[button.dataset.teaOrder ?? ''];
+  if (!item || Number(button.dataset.price) !== item.price) return;
+  const result = recordExpense(state.economy, item.price, item.name + ' at the tea stall');
+  if (!result.ok) {
+    toast(result.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That order is unavailable.');
+    renderTeaStallWallet();
+    return;
+  }
+  state.economy = result.state;
+  state.history.push('Tea stall — ' + item.name + ' for ₹' + item.price + '. Wallet: ₹' + state.economy.wallet + '.');
+  $('#tea-stall-detail').textContent = item.name + ' arrives warm, with a little curl of steam. The owner gives a quick nod before turning to the next customer.';
+  save(true);
+  renderTeaStallWallet();
+  toast(item.name + ' · ₹' + item.price);
+}));
+document.querySelectorAll<HTMLButtonElement>('[data-tea-talk]').forEach(button => button.addEventListener('click', () => {
+  const details: Record<string, string> = {
+    regulars: '“ನಿನ್ನೆ ಕೂಡ ಇದೇ ಹೇಳಿದ್ದೆ!” one man says. His friend taps the newspaper. “At least the pothole has a name now. Everybody knows it.” The owner shakes his head, smiling, and keeps pouring tea.',
+    owner: '“ಇವತ್ತು onion bajji ಚೆನ್ನಾಗಿದೆ. Rain ಬಂದರೆ ಇನ್ನೂ ಚೆನ್ನಾಗಿರುತ್ತೆ.” He lifts the lid from a steel container; the smell of fried curry leaves and onion drifts across the counter.',
+    seat: 'You take the window seat. From here, the junction looks unhurried: a scooter passes, someone calls out across the road, and the kettle starts its familiar hiss again.'
+  };
+  const detail = details[button.dataset.teaTalk ?? ''];
+  if (!detail) return;
+  $('#tea-stall-detail').textContent = detail;
+  const flag = 'tea-stall-interaction:' + (button.dataset.teaTalk ?? '');
+  if (!state.flags.includes(flag)) {
+    state.flags.push(flag);
+    state.history.push('Tea stall — ' + detail);
+    save(true);
+  }
+}));
 document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(button => button.addEventListener('click', () => {
   const action = button.dataset.storeAction ?? '';
   const details: Record<string, {title:string; detail:string}> = {
