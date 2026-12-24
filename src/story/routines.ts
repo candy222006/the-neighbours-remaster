@@ -104,7 +104,7 @@ export function getTownPresence(
     .filter(routine => routine.day === day && routine.period === period)
     .filter(routine => {
       const isInScene = routine.beatIds?.includes(beatId) ?? false;
-      return isInScene || !routine.requiresFlag || flags.includes(routine.requiresFlag);
+      return isInScene || (routine.requiresFlag ? flags.includes(routine.requiresFlag) : !routine.beatIds);
     })
     .map(routine => {
       const isInScene = routine.beatIds?.includes(beatId) ?? false;
