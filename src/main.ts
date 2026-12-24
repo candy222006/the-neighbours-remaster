@@ -1,18 +1,42 @@
 import './style.css';
 
 import { chapterOneStory } from './story/chapter-1';
-import type { Beat } from './story/types';
+import type { Beat, CharacterKey, ChoiceEffect, RelationshipStats } from './story/types';
 
 const story: Record<string, Beat> = chapterOneStory;
 
-type SaveData = { beatId: string; history: string[] };
-const SAVE_KEY = 'neighbours-remaster-save-v2';
+type RelationshipBook = Record<CharacterKey, RelationshipStats>;
+type MemoryBook = Record<CharacterKey, string[]>;
+type SaveData = {
+  version: 3;
+  beatId: string;
+  history: string[];
+  relationships: RelationshipBook;
+  memories: MemoryBook;
+  flags: string[];
+};
+
+const SAVE_KEY = 'neighbours-remaster-save-v3';
+const LEGACY_SAVE_KEY = 'neighbours-remaster-save-v2';
+const characters: { key: CharacterKey; name: string; role: string }[] = [
+  { key: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer' },
+  { key: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer' },
+  { key: 'devika', name: 'Devika Menon', role: 'Neighbour · Legal consultant' }
+];
+const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 });
+const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats() });
+const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [] });
+const freshState = (): SaveData => ({
+  version: 3, beatId: 'arrival', history: [],
+  relationships: emptyRelationships(), memories: emptyMemories(), flags: []
+});
+
 const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <main class="vn-shell">
-  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="history-button">LOG</button><button id="settings-button">SETTINGS</button></nav></header>
+  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="settings-button">SETTINGS</button></nav></header>
   <section class="stage">
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div></div>
     <div class="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
@@ -20,6 +44,7 @@ app.innerHTML = `
     <div class="character" id="character" hidden><div class="portrait-placeholder"><span id="portrait-initial">S</span></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
+    <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
     <div class="modal" id="settings-modal" hidden><div class="modal-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><button id="save-button" class="secondary-button">SAVE PROGRESS</button><p class="small-note">Progress is stored on this device. The opening story is designed to work offline.</p></div></div>
     <div class="toast" id="toast" role="status"></div>
   </section>
@@ -27,7 +52,7 @@ app.innerHTML = `
 </main>`;
 
 const $ = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
-let state: SaveData = { beatId: 'arrival', history: [] };
+let state: SaveData = freshState();
 let textScale = 1;
 let toastTimer = 0;
 
@@ -45,15 +70,83 @@ function save(quiet = false): void {
     if (!quiet) toast('Progress saved.');
   } catch { if (!quiet) toast('Saving is unavailable in this browser.'); }
 }
+function applyEffects(effects: ChoiceEffect[] = []): void {
+  for (const effect of effects) {
+    const stats = state.relationships[effect.character];
+    if (effect.changes) {
+      for (const [key, amount] of Object.entries(effect.changes) as [keyof RelationshipStats, number][]) {
+        stats[key] = Math.max(0, Math.min(10, stats[key] + amount));
+      }
+    }
+    if (effect.memory && !state.memories[effect.character].includes(effect.memory)) {
+      state.memories[effect.character].push(effect.memory);
+    }
+    if (effect.flag && !state.flags.includes(effect.flag)) state.flags.push(effect.flag);
+  }
+}
 function load(): boolean {
   try {
-    const raw = localStorage.getItem(SAVE_KEY);
+    const current = localStorage.getItem(SAVE_KEY);
+    const legacy = current ? null : localStorage.getItem(LEGACY_SAVE_KEY);
+    const raw = current || legacy;
     if (!raw) return false;
-    const parsed = JSON.parse(raw) as SaveData;
-    if (!parsed || !story[parsed.beatId] || !Array.isArray(parsed.history)) return false;
-    state = parsed;
+    const parsed = JSON.parse(raw) as Partial<SaveData>;
+    if (!parsed || typeof parsed.beatId !== 'string' || !story[parsed.beatId] || !Array.isArray(parsed.history)) return false;
+    const defaults = freshState();
+    state = {
+      ...defaults,
+      beatId: parsed.beatId,
+      history: parsed.history.filter((line): line is string => typeof line === 'string'),
+      relationships: parsed.relationships || defaults.relationships,
+      memories: parsed.memories || defaults.memories,
+      flags: Array.isArray(parsed.flags) ? parsed.flags : []
+    };
+    save(true);
     return true;
   } catch { return false; }
+}
+function relationshipLabel(key: CharacterKey): string {
+  const stats = state.relationships[key];
+  if (stats.familiarity >= 5) return 'Growing familiar';
+  if (stats.familiarity >= 2) return 'Recognise each other';
+  if (stats.familiarity >= 1) return 'First introductions';
+  return 'Not met yet';
+}
+function renderPeople(): void {
+  const content = $('#people-content');
+  content.innerHTML = '';
+  for (const person of characters) {
+    const card = document.createElement('section');
+    card.className = 'person-entry';
+    const heading = document.createElement('div');
+    heading.className = 'person-heading';
+    const name = document.createElement('strong');
+    name.textContent = person.name;
+    const status = document.createElement('span');
+    status.textContent = relationshipLabel(person.key);
+    heading.append(name, status);
+    const role = document.createElement('p');
+    role.className = 'small-note';
+    role.textContent = person.role;
+    card.append(heading, role);
+    const memories = state.memories[person.key];
+    if (memories.length) {
+      const list = document.createElement('ul');
+      list.className = 'memory-list';
+      for (const memory of memories) {
+        const item = document.createElement('li');
+        item.textContent = memory;
+        list.append(item);
+      }
+      card.append(list);
+    } else {
+      const empty = document.createElement('p');
+      empty.className = 'memory-empty';
+      empty.textContent = 'No shared moments recorded yet.';
+      card.append(empty);
+    }
+    content.append(card);
+  }
 }
 function render(): void {
   const beat = story[state.beatId];
@@ -78,6 +171,7 @@ function render(): void {
     button.textContent = choice.label;
     button.addEventListener('click', () => {
       state.history.push(beat.speaker + ': ' + beat.text);
+      applyEffects(choice.effects);
       state.beatId = choice.next;
       save(true);
       render();
@@ -87,7 +181,7 @@ function render(): void {
   $('#progress').textContent = 'SCENE ' + (state.history.length + 1);
 }
 function begin(resume: boolean): void {
-  if (!resume) state = { beatId: 'arrival', history: [] };
+  if (!resume) state = freshState();
   $('#title-screen').hidden = true;
   $('#dialogue-wrap').hidden = false;
   render();
@@ -109,6 +203,7 @@ $('#history-button').addEventListener('click', () => {
   state.history.forEach((line) => { const p = document.createElement('p'); p.textContent = line; content.append(p); });
   $('#history-modal').hidden = false;
 });
+$('#people-button').addEventListener('click', () => { renderPeople(); $('#people-modal').hidden = false; });
 $('#settings-button').addEventListener('click', () => { $('#settings-modal').hidden = false; });
 $('#text-size').addEventListener('change', (event) => { textScale = Number((event.target as HTMLSelectElement).value); if (!$('#dialogue-wrap').hidden) render(); });
 $('#save-button').addEventListener('click', () => save());
