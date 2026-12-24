@@ -275,3 +275,16 @@ test('Ravi Stores is an enterable, browsable location with gated access and pers
   assert.match(source, /state\.history\.push\('Ravi Stores — '/);
   assert.match(source, /aria-live="polite"/);
 });
+
+
+test('approved neighbour portraits are wired into dialogue and the people journal', async () => {
+  const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  for (const key of ['ananya', 'meera', 'devika']) {
+    assert.match(source, new RegExp("import " + key + "Portrait from '../art-bible/characters/" + key + "\\.png'"));
+    assert.ok(source.includes(key + ': ' + key + 'Portrait'), key + ' portrait must be registered');
+  }
+  assert.match(source, /id="character-portrait"/);
+  assert.match(source, /portraitImage\.src = portraitAssets\[activePerson\.key\]/);
+  assert.match(source, /className = 'person-portrait'/);
+  assert.match(source, /portrait\.src = portraitAssets\[person\.key\]/);
+});
