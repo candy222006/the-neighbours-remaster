@@ -400,10 +400,10 @@ document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(butt
   const details: Record<string, {title:string; detail:string}> = {
     'parle-g': {title:'Parle-G biscuits · ₹10',detail:'The familiar yellow packet sits in a glass jar near the counter. The edges of the stack are perfectly aligned. Ravi uncle keeps the small packets within easy reach of children.'},
     'good-day': {title:'Good Day cookies · ₹20',detail:'A row of buttery cookies is visible through the packet window. A few packets are tucked behind the front row, probably to keep the display looking full.'},
-    mixture: {title:'Spicy mixture · ₹15',detail:'A large transparent jar holds a crunchy mixture of sev, peanuts and fried curry leaves. The lid has a handwritten label, and the smell is faintly peppery.'},
-    soap: {title:'Bathing soap · ₹28',detail:'The soaps are stacked by brand and fragrance. Their cardboard boxes have softened slightly in the coastal humidity.'},
+    'mixture': {title:'Spicy mixture · ₹15',detail:'A large transparent jar holds a crunchy mixture of sev, peanuts and fried curry leaves. The lid has a handwritten label, and the smell is faintly peppery.'},
+    'soap': {title:'Bathing soap · ₹28',detail:'The soaps are stacked by brand and fragrance. Their cardboard boxes have softened slightly in the coastal humidity.'},
     'tea-powder': {title:'Tea powder · ₹65',detail:'A few familiar tea brands share one shelf. Ravi uncle has written the prices in blue pen on small strips of white card.'},
-    notebook: {title:'Ruled notebook · ₹35',detail:'The notebooks have plain covers in blue, green and maroon. Their pages are ruled in pale blue, with a red margin.'},
+    'notebook': {title:'Ruled notebook · ₹35',detail:'The notebooks have plain covers in blue, green and maroon. Their pages are ruled in pale blue, with a red margin.'},
     'talk-ravi': {title:'A familiar greeting',detail:'“ಏನ್ ಸಮಾಚಾರ, ಮಗಾ? How is Ajja and Ajji? ಬಹಳ ದಿನ ಆಯ್ತು ನಿಮ್ಮನ್ನ ನೋಡಿದ್ದು.” Ravi uncle smiles, then reaches for a packet someone has asked him to weigh. “Take your time. ಏನಾದ್ರೂ ಬೇಕಿದ್ರೆ ಹೇಳು.”'}
   };
   const item = details[action];
