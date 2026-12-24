@@ -245,7 +245,7 @@ test('relationship-gated choices unlock only when the saved relationship stat re
   const types = await readFile(new URL('../src/story/types.ts', import.meta.url), 'utf8');
   assert.match(types, /requiresRelationship\?: \{ character: CharacterKey; stat: keyof RelationshipStats; minimum: number \}/);
   const renderer = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(renderer, /state\.relationships\[choice\.requiresRelationship\.character\]\[choice\.requiresRelationship\.stat\] >= choice\.requiresRelationship\.minimum/);
+  assert.match(renderer, /getAvailableChoices\(beat\.choices, state\)/);
   const choices = story['sunday-evening'].choices;
   const gated = choices.filter(choice => choice.requiresRelationship);
   assert.deepEqual(gated.map(choice => [choice.requiresRelationship.character, choice.requiresRelationship.stat, choice.requiresRelationship.minimum, choice.next]), [
