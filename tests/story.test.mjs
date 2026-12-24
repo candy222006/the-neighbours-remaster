@@ -568,6 +568,13 @@ test('neighbour availability follows authored weekday routines and story knowled
 
   const devika = routines.getTownPresence('THURSDAY', 'LATE MORNING', 'thursday-devika-intro', 'Devika', []);
   assert.equal(devika[0].status, 'with-you');
+  const monday = routines.getTownPresence('MONDAY', 'LATE MORNING', 'monday-week-two-square', 'Narration', []);
+  assert.deepEqual(monday.map(person => person.character), ['ananya', 'meera', 'devika']);
+  assert.ok(monday.every(person => person.locationId === 'square'));
+  assert.ok(monday.every(person => person.status === 'around'));
+  const mondayAnanya = routines.getTownPresence('MONDAY', 'LATE MORNING', 'monday-week-two-measure', 'Ananya', []);
+  assert.equal(mondayAnanya.find(person => person.character === 'ananya')?.status, 'with-you');
+  assert.equal(mondayAnanya.find(person => person.character === 'ananya')?.activity, 'Checking the path edge and measuring where rainwater has collected');
   const saturday = routines.getTownPresence('SATURDAY', 'LATE MORNING', 'saturday-team-meera', 'Meera', []);
   assert.deepEqual(saturday.map(person => person.character), ['ananya', 'meera', 'devika']);
   assert.equal(saturday.filter(person => person.status === 'with-you').length, 1);
