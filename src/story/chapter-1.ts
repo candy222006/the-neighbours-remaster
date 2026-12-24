@@ -1104,6 +1104,9 @@ export const chapterOneStory: Story = {
       { label: 'Ask Ajja what Ananya has been working on lately.', next: 'sunday-relationship-ananya', requiresRelationship: { character: 'ananya', stat: 'familiarity', minimum: 2 } },
       { label: 'Ask whether Meera has lived here long.', next: 'sunday-relationship-meera', requiresRelationship: { character: 'meera', stat: 'familiarity', minimum: 2 } },
       { label: 'Ask Ajji how Devika became involved in the neighbourhood.', next: 'sunday-relationship-devika', requiresRelationship: { character: 'devika', stat: 'familiarity', minimum: 2 } },
+      { label: 'Ask Ajji whether Devika was relieved to have the rota organised.', next: 'sunday-rota-devika', requiresFlag: 'saturday-contribution-rota', requiresRelationship: { character: 'devika', stat: 'respect', minimum: 1 } },
+      { label: 'Ask Ajja whether Ananya appreciated having time to hear everyone out.', next: 'sunday-listened-ananya', requiresFlag: 'saturday-contribution-listened', requiresRelationship: { character: 'ananya', stat: 'trust', minimum: 1 } },
+      { label: 'Ask Ajji whether Meera got her camera gear back in one piece.', next: 'sunday-tools-meera', requiresFlag: 'saturday-contribution-tools', requiresRelationship: { character: 'meera', stat: 'familiarity', minimum: 1 } },
       { label: 'Mention helping Ananya with the saplings.', next: 'sunday-callback-ananya', requiresFlag: 'saturday-contribution-ananya' },
       { label: 'Mention helping Meera document the morning.', next: 'sunday-callback-meera', requiresFlag: 'saturday-contribution-meera' },
       { label: 'Mention helping Devika organise the work.', next: 'sunday-callback-devika', requiresFlag: 'saturday-contribution-devika' },
@@ -1123,6 +1126,18 @@ export const chapterOneStory: Story = {
   'sunday-relationship-devika': {
     speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
     text: 'Devika started helping with the residents’ paperwork after the association had trouble keeping its records straight. She is careful about what she takes on, and that is probably wise. He says she does not talk much about herself, but she is dependable when she agrees to help.'
+  },
+  'sunday-rota-devika': {
+    speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'ಅವಳಿಗೆ ಅದು ಇಷ್ಟ ಆಯ್ತು. Devika sent a message to the residents’ group after she got home, just to make sure everyone had the same version of the rota. Ajji says Devika is careful with shared responsibilities because she knows how quickly a small misunderstanding can become somebody else’s extra work. “You made that part easier for her.”'
+  },
+  'sunday-listened-ananya': {
+    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'ಅನನ್ಯ ಎಲ್ಲರ ಮಾತನ್ನೂ ಕೇಳ್ತಾಳೆ, but she does not always get the chance to step back and let somebody else take the lead. He says she seemed pleased that the group reached its own decision. “Sometimes helping is not adding another idea. It is giving the others enough room to finish theirs.”'
+  },
+  'sunday-tools-meera': {
+    speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'Meera came by after lunch to return the spare cloth she had used to wrap the camera bag. Apparently the tools were heavier than she expected, and she has decided that next time she will bring a proper shoulder strap. Ajji laughs. “ಅವಳು photo ತೆಗೆದರೆ ಎಲ್ಲವೂ interesting ಆಗುತ್ತೆ. Even carrying tools, it seems.”'
   },
   'sunday-callback-ananya': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
@@ -1230,15 +1245,15 @@ export const chapterOneStory: Story = {
     "choices": [
       {
         "label": "Help write the watering rota clearly.",
-        "next": "saturday-team-rota", "effects": [{ "character": "devika", "memory": "Candy helped Devika write the watering rota.", "flag": "saturday-contribution-rota" }]
+        "next": "saturday-team-rota", "effects": [{ "character": "devika", "changes": { "respect": 1 }, "memory": "Candy helped Devika write the watering rota.", "flag": "saturday-contribution-rota" }]
       },
       {
         "label": "Listen as the neighbours settle the remaining details.",
-        "next": "saturday-team-listen", "effects": [{ "character": "ananya", "memory": "Candy listened while the neighbours settled the garden plans together.", "flag": "saturday-contribution-listened" }]
+        "next": "saturday-team-listen", "effects": [{ "character": "ananya", "changes": { "trust": 1 }, "memory": "Candy listened while the neighbours settled the garden plans together.", "flag": "saturday-contribution-listened" }]
       },
       {
         "label": "Offer to carry the remaining tools back.",
-        "next": "saturday-team-tools", "effects": [{ "character": "meera", "memory": "Candy helped carry the tools after the planting work.", "flag": "saturday-contribution-tools" }]
+        "next": "saturday-team-tools", "effects": [{ "character": "meera", "changes": { "familiarity": 1 }, "memory": "Candy helped carry the tools after the planting work.", "flag": "saturday-contribution-tools" }]
       }
     ]
   },
