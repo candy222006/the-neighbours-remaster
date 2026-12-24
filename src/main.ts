@@ -15,8 +15,9 @@ const story: Record<string, Beat> = chapterOneStory;
 type RelationshipBook = Record<CharacterKey, RelationshipStats>;
 type MemoryBook = Record<CharacterKey, string[]>;
 type SaveData = {
-  version: 5;
+  version: 6;
   economy: EconomyState;
+  readMessages: string[];
   beatId: string;
   history: string[];
   relationships: RelationshipBook;
@@ -24,10 +25,11 @@ type SaveData = {
   flags: string[];
 };
 
-const SAVE_KEY = 'neighbours-remaster-save-v5';
-const LEGACY_SAVE_KEY = 'neighbours-remaster-save-v4';
-const OLDER_SAVE_KEY = 'neighbours-remaster-save-v3';
-const OLDEST_SAVE_KEY = 'neighbours-remaster-save-v2';
+const SAVE_KEY = 'neighbours-remaster-save-v6';
+const LEGACY_SAVE_KEY = 'neighbours-remaster-save-v5';
+const OLDER_SAVE_KEY = 'neighbours-remaster-save-v4';
+const OLDEST_SAVE_KEY = 'neighbours-remaster-save-v3';
+const OLDESTEST_SAVE_KEY = 'neighbours-remaster-save-v2';
 const characters: { key: CharacterKey; name: string; role: string }[] = [
   { key: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer' },
   { key: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer' },
@@ -42,7 +44,7 @@ const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemist
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [] });
 const freshState = (): SaveData => ({
-  version: 5, beatId: 'arrival', history: [], economy: createEconomyState(),
+  version: 6, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [],
   relationships: emptyRelationships(), memories: emptyMemories(), flags: []
 });
 
@@ -51,7 +53,7 @@ if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <main class="vn-shell">
-  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="map-button">MAP</button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
+  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="map-button">MAP</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
   <section class="stage">
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
@@ -63,6 +65,7 @@ app.innerHTML = `
     <div class="modal town-map-modal" id="town-map-modal" hidden><div class="modal-card town-map-card" role="dialog" aria-modal="true" aria-labelledby="town-map-title"><header><div><span class="map-eyebrow">COASTAL KARNATAKA · FIELD GUIDE</span><h2 id="town-map-title">Around the neighbourhood</h2></div><button data-close="town-map-modal" aria-label="Close map">×</button></header><p class="small-note map-intro">A growing map of familiar corners and places mentioned during the first week.</p><div class="town-map-layout"><div class="town-map-art" id="town-map-art" aria-label="Illustrated neighbourhood map"><div class="map-water"></div><div class="map-greenbelt"></div><div class="map-road map-road-main"></div><div class="map-road map-road-side"></div><div class="map-road map-road-lane"></div><span class="map-label map-label-north">NORTH</span><span class="map-label map-label-water">LAKE & GREENBELT</span><div id="town-map-pins"></div></div><aside class="map-location-panel"><span class="map-eyebrow">PLACE DETAILS</span><h3 id="map-location-name">Grandparents’ home</h3><span id="map-location-type" class="map-location-type">HOME</span><p id="map-location-description"></p><div class="map-current-note" id="map-current-note">YOU ARE HERE</div><button class="visit-location-button" id="visit-location-button" type="button" hidden>ENTER PLACE <span>→</span></button></aside></div><div class="map-directory-heading"><strong>PLACES IN THE FIRST WEEK</strong><span>Select a pin to learn more</span></div><div class="map-directory" id="map-directory"></div><p class="map-footnote">This is the first layer of the town map. Independent travel, enterable interiors and shop browsing will be built on top of this location system.</p></div></div>
     <div class="modal store-modal" id="store-modal" hidden><section class="store-interior" role="dialog" aria-modal="true" aria-labelledby="store-title"><header class="store-header"><div><span class="map-eyebrow">RAVI STORES · EST. 1998</span><h2 id="store-title">A little bit of everything</h2><p>Ceiling fan hums overhead. Somewhere behind the counter, a radio plays an old Kannada song.</p></div><button type="button" data-close="store-modal" aria-label="Leave Ravi Stores">×</button></header><div class="store-room"><div class="store-shelf"><span class="store-sign">BISCUITS · SNACKS</span><div class="store-goods"><button data-store-action="parle-g" type="button"><span class="goods-packet packet-yellow">PARLE-G</span><strong>Parle-G</strong><small>₹10 · biscuit</small></button><button data-store-action="good-day" type="button"><span class="goods-packet packet-brown">GOOD DAY</span><strong>Good Day</strong><small>₹20 · cookies</small></button><button data-store-action="mixture" type="button"><span class="goods-packet packet-red">MIXTURE</span><strong>Spicy mixture</strong><small>₹15 · savoury</small></button></div></div><div class="store-counter"><div class="counter-note">A small bell rests beside the weighing scale.</div><div class="counter-owner"><div class="owner-avatar">R</div><div><strong>Ravi uncle</strong><span>Shopkeeper · always in the middle of three things</span></div></div><button class="store-talk" data-store-action="talk-ravi" type="button">SAY HELLO <span>→</span></button></div><div class="store-shelf household-shelf"><span class="store-sign">HOUSEHOLD ESSENTIALS</span><div class="household-goods"><button data-store-action="soap" type="button">Soap <small>₹28</small></button><button data-store-action="tea-powder" type="button">Tea powder <small>₹65</small></button><button data-store-action="notebook" type="button">Ruled notebook <small>₹35</small></button></div></div></div><div class="store-finances"><div><span>YOUR WALLET</span><strong id="store-wallet">₹500</strong></div><div><span>YOUR BAG</span><strong id="store-inventory">Empty</strong></div></div><div class="store-detail" aria-live="polite"><span class="map-eyebrow">A CLOSER LOOK</span><p id="store-detail-text">The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.</p><button id="store-buy-button" class="store-buy-button" type="button" hidden>BUY ITEM</button></div><footer class="store-footer"><span>OPEN MOST DAYS · MORNING TO EVENING</span><button type="button" data-close="store-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal inventory-modal" id="inventory-modal" hidden><div class="modal-card inventory-card" role="dialog" aria-modal="true" aria-labelledby="inventory-title"><header><div><span class="map-eyebrow">PERSONAL BELONGINGS</span><h2 id="inventory-title">My bag</h2></div><button data-close="inventory-modal" aria-label="Close inventory">×</button></header><section class="inventory-balance"><span>WALLET BALANCE</span><strong id="inventory-wallet">₹500</strong></section><section class="inventory-section"><h3>WHAT I'M CARRYING</h3><div id="inventory-items" class="inventory-items"><p class="inventory-empty">Your bag is empty. Nothing wrong with travelling light.</p></div></section><section class="inventory-section"><h3>RECENT TRANSACTIONS</h3><div id="inventory-transactions" class="inventory-transactions"><p class="inventory-empty">No purchases or income recorded yet.</p></div></section><footer class="inventory-footer"><span>YOUR BELONGINGS ARE SAVED WITH YOUR STORY</span><button type="button" data-close="inventory-modal">CLOSE BAG</button></footer></div></div>
+    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Messages</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><div class="phone-layout"><section class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></section><aside class="phone-contacts"><span class="map-eyebrow">CONTACTS</span><div id="phone-contact-list"><p class="phone-empty">People you meet will appear here.</p></div><p class="phone-privacy-note">Only people you've actually met appear here. Private numbers are not shared unless the story establishes an exchange.</p></aside></div><footer class="phone-footer"><span>GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
     <div class="modal" id="settings-modal" hidden><div class="modal-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><button id="save-button" class="secondary-button">SAVE PROGRESS</button><p class="small-note">Progress is stored on this device. The opening story is designed to work offline.</p></div></div>
@@ -103,6 +106,79 @@ function toast(message: string): void {
   window.clearTimeout(toastTimer);
   toastTimer = window.setTimeout(() => el.classList.remove('visible'), 1800);
 }
+type PhoneMessage = { id: string; sender: string; body: string; day: string; requiresFlag: string };
+const phoneMessages: PhoneMessage[] = [
+  { id: 'lane-welcome', sender: 'Ananya Rao', day: 'TUESDAY', requiresFlag: 'met-ananya', body: 'Welcome to the group, Candy! Don’t worry if the notifications get noisy. Most of us mute it anyway 😄' },
+  { id: 'meera-photo-update', sender: 'Meera Iyer', day: 'WEDNESDAY', requiresFlag: 'asked-meera-about-photography', body: 'Tiny update: got the rain-on-leaves shot in the end. ಬೆಳಕು finally cooperated.' },
+  { id: 'devika-noticeboard', sender: 'Devika Menon', day: 'THURSDAY', requiresFlag: 'returned-devika-folder', body: 'For anyone heading to the square: the noticeboard has the revised water-supply schedule. Please use the latest sheet, not the old photo circulating here.' }
+];
+const phoneContacts = [
+  { name: 'Ananya Rao', role: 'Neighbour · Interior designer', flag: 'met-ananya' },
+  { name: 'Meera Iyer', role: 'Neighbour · Photographer', flag: 'met-meera' },
+  { name: 'Devika Menon', role: 'Neighbour · Legal consultant', flag: 'returned-devika-folder' }
+];
+
+function unlockedPhoneMessages(): PhoneMessage[] {
+  return phoneMessages.filter(message => state.flags.includes(message.requiresFlag));
+}
+function updatePhoneBadge(): void {
+  const unread = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
+  const badge = $('#phone-unread');
+  badge.hidden = unread === 0;
+  badge.textContent = unread > 9 ? '9+' : String(unread);
+}
+function renderPhone(): void {
+  const messages = $('#phone-messages');
+  messages.innerHTML = '';
+  const available = unlockedPhoneMessages();
+  if (!available.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = 'No messages yet. The neighbourhood is quiet for now.';
+    messages.append(empty);
+  } else {
+    for (const message of available) {
+      const bubble = document.createElement('article');
+      bubble.className = 'phone-message';
+      const meta = document.createElement('div');
+      meta.className = 'phone-message-meta';
+      const sender = document.createElement('strong');
+      sender.textContent = message.sender;
+      const day = document.createElement('span');
+      day.textContent = message.day;
+      meta.append(sender, day);
+      const body = document.createElement('p');
+      body.textContent = message.body;
+      bubble.append(meta, body);
+      messages.append(bubble);
+    }
+  }
+
+  const contacts = $('#phone-contact-list');
+  contacts.innerHTML = '';
+  const known = phoneContacts.filter(contact => state.flags.includes(contact.flag));
+  if (!known.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = 'People you meet will appear here.';
+    contacts.append(empty);
+  } else {
+    for (const contact of known) {
+      const card = document.createElement('div');
+      card.className = 'phone-contact';
+      const name = document.createElement('strong');
+      name.textContent = contact.name;
+      const role = document.createElement('span');
+      role.textContent = contact.role;
+      card.append(name, role);
+      contacts.append(card);
+    }
+  }
+  state.readMessages = [...new Set([...state.readMessages, ...available.map(message => message.id)])].slice(-100);
+  save(true);
+  updatePhoneBadge();
+}
+
 function renderStoreEconomy(): void {
   $('#store-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
   const entries = Object.entries(state.economy.inventory).filter(([, count]) => count > 0);
@@ -174,7 +250,8 @@ function load(): boolean {
     const legacy = current ? null : localStorage.getItem(LEGACY_SAVE_KEY);
     const older = current || legacy ? null : localStorage.getItem(OLDER_SAVE_KEY);
     const oldest = current || legacy || older ? null : localStorage.getItem(OLDEST_SAVE_KEY);
-    const raw = current || legacy || older || oldest;
+    const oldestest = current || legacy || older || oldest ? null : localStorage.getItem(OLDESTEST_SAVE_KEY);
+    const raw = current || legacy || older || oldest || oldestest;
     if (!raw) return false;
     const parsed: unknown = JSON.parse(raw);
     if (!parsed || typeof parsed !== 'object') return false;
@@ -204,9 +281,10 @@ function load(): boolean {
     };
 
     state = {
-      version: 5,
+      version: 6,
       beatId: candidate.beatId,
       economy: normalizeEconomyState(candidate.economy),
+      readMessages: Array.isArray(candidate.readMessages) ? [...new Set(candidate.readMessages.filter((id): id is string => typeof id === 'string').map(id => id.slice(0, 100)))].slice(-100) : [],
       history: candidate.history.filter((line): line is string => typeof line === 'string').slice(-500).map(line => line.slice(0, 2000)),
       relationships: {
         ananya: relationshipFor('ananya'),
@@ -446,6 +524,7 @@ function render(): void {
     choices.append(button);
   }
   $('#progress').textContent = 'SCENE ' + (state.history.length + 1);
+  updatePhoneBadge();
 }
 function begin(resume: boolean): void {
   if (!resume) state = freshState();
@@ -540,6 +619,7 @@ $('#store-buy-button').addEventListener('click', () => {
   $<HTMLButtonElement>('#store-buy-button').disabled = state.economy.wallet < item.price;
   toast(item.name + ' added to your bag.');
 });
+$('#phone-button').addEventListener('click', () => { renderPhone(); $('#phone-modal').hidden = false; });
 $('#inventory-button').addEventListener('click', () => { renderInventory(); $('#inventory-modal').hidden = false; });
 $('#history-button').addEventListener('click', () => {
   const content = $('#history-content');
