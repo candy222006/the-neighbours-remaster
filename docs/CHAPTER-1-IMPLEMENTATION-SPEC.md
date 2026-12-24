@@ -247,13 +247,38 @@ English remains the primary language for overall readability, but the player sho
 - Dialogue should support speaker name, portrait/expression and readable text.
 - Choices should be large, clear touch targets.
 - Scene backgrounds should change with location and time; use temporary CSS placeholders only until approved artwork exists.
+- Keep background, character sprites and ambient effects as independent visual layers.
 - Portraits should be optional for narration and environmental beats.
 - Provide dialogue history and accessible text-size settings.
 - Keep transitions short; do not turn every walk into a loading screen.
 - The title screen should lead into the actual Chapter 1 arrival sequence.
 - Do not introduce a phone UI or map system unless a scene genuinely needs it.
 
-## 8. Save and recovery requirements
+## 8. Animation and visual-layer contract
+
+Animation is part of the 2D visual-novel direction from the beginning. Keep it lightweight, layered and independent from authored background artwork.
+
+### Scene composition layers
+
+1. **Background artwork:** static location illustration with no characters baked into it.
+2. **Character sprites:** transparent character images positioned independently over the background. The first-person player character is never shown.
+3. **Ambient effects:** CSS or lightweight canvas effects such as rain, drifting leaves, steam, dust motes and soft light movement.
+4. **UI and transitions:** short fades and restrained portrait entrance/idle motion.
+
+### Implementation rules
+
+- Scene data may request a named ambient effect; the renderer maps it to a visual layer.
+- Effects must never be required for scene readability or story progression.
+- Prefer CSS for simple loops; reserve canvas or a dedicated animation library for effects that genuinely need it.
+- Character entrance and idle motion should be subtle. Avoid constant bobbing, exaggerated bounce or distracting movement while dialogue is being read.
+- Future portrait animation (blink/talking/expression swaps) requires aligned variants from the approved character art. Do not fake mouth movement with arbitrary scaling.
+- Keep backgrounds character-free and prepare character art as transparent PNG/WebP assets.
+- Respect `prefers-reduced-motion`; provide a user-facing motion setting before adding elaborate effects.
+- Keep performance suitable for mid-range Android devices and avoid large video loops for ordinary scenes.
+
+The current implementation uses CSS ambient layers and a restrained portrait entrance/idle treatment as a first technical proof. It does not yet include approved character art or facial animation.
+
+## 9. Save and recovery requirements
 
 - Save current scene ID, chapter version, flags, memories and dialogue history.
 - Autosave after meaningful scene transitions and choices.
@@ -262,7 +287,7 @@ English remains the primary language for overall readability, but the player sho
 - If the save is from an older version or invalid, show a clear recovery message and offer a new chapter start; do not silently crash.
 - Do not store transient UI state such as an open settings modal in the narrative save.
 
-## 9. Implementation order
+## 10. Implementation order
 
 1. Finalise this scene-routing and state contract against the screenplay.
 2. Define typed story data and the initial chapter state.
@@ -275,7 +300,7 @@ English remains the primary language for overall readability, but the player sho
 9. Replace placeholders with approved backgrounds and portraits as art becomes available.
 10. Run typecheck/build and test the full chapter on a narrow Android viewport.
 
-## 10. Acceptance criteria
+## 11. Acceptance criteria
 
 Chapter 1 is ready for art/content integration when:
 - Every required scene is reachable.
@@ -284,6 +309,7 @@ Chapter 1 is ready for art/content integration when:
 - No neighbour is introduced twice.
 - No branch traps the player or requires a relationship score.
 - Kannada appears frequently and naturally across all seven days.
+- Ambient effects respect reduced-motion preferences and do not block offline play.
 - The chapter can be completed offline.
 - Save/load works before and after choices and scene transitions.
 - The ending is reachable whether or not the player visits the tea stall, café, market, green path, Saturday event or lakeside.
