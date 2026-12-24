@@ -2,14 +2,15 @@ import './style.css';
 
 import { chapterOneStory } from './story/chapter-1';
 import { characterPresentations } from './story/presentation';
-import type { Beat, CharacterKey, ChoiceEffect, RelationshipStats } from './story/types';
+import { sceneInteractions } from './story/interactions';
+import type { Beat, CharacterKey, ChoiceEffect, RelationshipStats, SceneInteraction } from './story/types';
 
 const story: Record<string, Beat> = chapterOneStory;
 
 type RelationshipBook = Record<CharacterKey, RelationshipStats>;
 type MemoryBook = Record<CharacterKey, string[]>;
 type SaveData = {
-  version: 3;
+  version: 4;
   beatId: string;
   history: string[];
   relationships: RelationshipBook;
@@ -17,8 +18,9 @@ type SaveData = {
   flags: string[];
 };
 
-const SAVE_KEY = 'neighbours-remaster-save-v3';
-const LEGACY_SAVE_KEY = 'neighbours-remaster-save-v2';
+const SAVE_KEY = 'neighbours-remaster-save-v4';
+const LEGACY_SAVE_KEY = 'neighbours-remaster-save-v3';
+const OLDER_SAVE_KEY = 'neighbours-remaster-save-v2';
 const characters: { key: CharacterKey; name: string; role: string }[] = [
   { key: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer' },
   { key: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer' },
@@ -28,7 +30,7 @@ const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemist
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [] });
 const freshState = (): SaveData => ({
-  version: 3, beatId: 'arrival', history: [],
+  version: 4, beatId: 'arrival', history: [],
   relationships: emptyRelationships(), memories: emptyMemories(), flags: []
 });
 
@@ -39,11 +41,13 @@ app.innerHTML = `
 <main class="vn-shell">
   <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="settings-button">SETTINGS</button></nav></header>
   <section class="stage">
-    <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div></div>
+    <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
+    <button class="explore-toggle" id="explore-toggle" type="button" hidden aria-expanded="false" aria-controls="scene-hotspots">LOOK AROUND</button>
     <div class="title-screen" id="title-screen"><div class="eyebrow">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</div><h1>THE<br><em>NEIGHBOURS</em></h1><p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p><button class="primary-button" id="start-button">BEGIN STORY <span>→</span></button><button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY</button></div>
     <div class="character" id="character" hidden><div class="portrait-placeholder"><span id="portrait-initial">S</span></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span></div></div></div>
+    <div class="modal inspection-modal" id="interaction-modal" hidden><article class="inspection-card" role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-kicker">A CLOSER LOOK</div><header><h2 id="inspection-title"></h2><button type="button" data-close="interaction-modal" aria-label="Close inspection">×</button></header><p id="inspection-detail"></p><div class="inspection-footer"><span>THE NEIGHBOURS · FIELD NOTES</span><button type="button" class="inspection-done" data-close="interaction-modal">BACK TO SCENE</button></div></article></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
     <div class="modal" id="settings-modal" hidden><div class="modal-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><button id="save-button" class="secondary-button">SAVE PROGRESS</button><p class="small-note">Progress is stored on this device. The opening story is designed to work offline.</p></div></div>
@@ -56,6 +60,8 @@ const $ = <T extends HTMLElement>(selector: string) => document.querySelector<T>
 let state: SaveData = freshState();
 let textScale = 1;
 let toastTimer = 0;
+let exploring = false;
+let lastInspectionTrigger: HTMLButtonElement | null = null;
 
 function toast(message: string): void {
   const el = $('#toast');
@@ -89,7 +95,8 @@ function load(): boolean {
   try {
     const current = localStorage.getItem(SAVE_KEY);
     const legacy = current ? null : localStorage.getItem(LEGACY_SAVE_KEY);
-    const raw = current || legacy;
+    const older = current || legacy ? null : localStorage.getItem(OLDER_SAVE_KEY);
+    const raw = current || legacy || older;
     if (!raw) return false;
     const parsed: unknown = JSON.parse(raw);
     if (!parsed || typeof parsed !== 'object') return false;
@@ -119,7 +126,7 @@ function load(): boolean {
     };
 
     state = {
-      version: 3,
+      version: 4,
       beatId: candidate.beatId,
       history: candidate.history.filter((line): line is string => typeof line === 'string').slice(-500).map(line => line.slice(0, 2000)),
       relationships: {
@@ -183,9 +190,63 @@ function renderPeople(): void {
     content.append(card);
   }
 }
+
+function interactionFlag(id: string): string {
+  return 'inspected:' + state.beatId + ':' + id;
+}
+function openInspection(interaction: SceneInteraction, trigger: HTMLButtonElement): void {
+  lastInspectionTrigger = trigger;
+  const flag = interactionFlag(interaction.id);
+  if (!state.flags.includes(flag)) {
+    state.flags.push(flag);
+    state.history.push('Looked closer — ' + interaction.title + ': ' + interaction.detail);
+    save(true);
+    trigger.classList.add('is-seen');
+    trigger.textContent = '✓';
+    const label = document.createElement('span');
+    label.className = 'hotspot-label';
+    label.textContent = interaction.label;
+    trigger.append(label);
+  }
+  $('#inspection-title').textContent = interaction.title;
+  $('#inspection-detail').textContent = interaction.detail;
+  $('#interaction-modal').hidden = false;
+  window.requestAnimationFrame(() => $('#interaction-modal button[data-close]').focus());
+}
+function renderSceneInteractions(): void {
+  const interactions = sceneInteractions[state.beatId] ?? [];
+  const toggle = $('#explore-toggle');
+  const layer = $('#scene-hotspots');
+  exploring = false;
+  toggle.hidden = interactions.length === 0;
+  toggle.textContent = 'LOOK AROUND' + (interactions.length ? ' · ' + interactions.length : '');
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.classList.remove('is-active');
+  layer.hidden = true;
+  layer.innerHTML = '';
+  for (const interaction of interactions) {
+    const flag = interactionFlag(interaction.id);
+    const seen = state.flags.includes(flag);
+    const marker = document.createElement('button');
+    marker.type = 'button';
+    marker.className = 'scene-hotspot' + (seen ? ' is-seen' : '');
+    marker.style.left = interaction.x + '%';
+    marker.style.top = interaction.y + '%';
+    marker.setAttribute('aria-label', 'Inspect ' + interaction.title);
+    marker.textContent = seen ? '✓' : '+';
+    const label = document.createElement('span');
+    label.className = 'hotspot-label';
+    label.textContent = interaction.label;
+    marker.append(label);
+    marker.addEventListener('click', () => openInspection(interaction, marker));
+    layer.append(marker);
+  }
+}
+
 function render(): void {
   const beat = story[state.beatId];
-  $('#scene-art').className = 'scene-art scene-' + beat.background + ' time-' + (beat.period || 'morning').toLowerCase().replace(/\\s+/g, '-') + ' effect-' + (beat.effect || 'none');
+  $('#scene-art').className = 'scene-art scene-' + beat.background + ' time-' + (beat.period || 'morning').toLowerCase().replace(/\\s+/g, '-') + ' effect-' + (beat.effect || 'none') + ' scene-enter';
+  renderSceneInteractions();
   $('#chapter-tag').textContent = 'CHAPTER 01' + (beat.day ? ' · ' + beat.day : '') + (beat.period ? ' · ' + beat.period : '');
   $('#speaker').textContent = beat.speaker;
   $('#scene-period').textContent = beat.day ? beat.day + ' · ' + (beat.period || '') : (beat.period || '');
@@ -202,7 +263,12 @@ function render(): void {
     character.dataset.speaker = beat.speaker.toLowerCase().replace(/[^a-z0-9]+/g, '-');
     $('#character-name').textContent = beat.speaker;
     $('#portrait-initial').textContent = beat.speaker.charAt(0);
+    character.classList.remove('character-enter');
+    void character.offsetWidth;
+    character.classList.add('character-enter');
   }
+  const panel = document.querySelector<HTMLElement>('.dialogue-panel');
+  if (panel) { panel.classList.remove('dialogue-enter'); void panel.offsetWidth; panel.classList.add('dialogue-enter'); }
   const choices = $('#choices');
   choices.innerHTML = '';
   $('#next-button').hidden = !!beat.choices || !beat.next;
@@ -240,6 +306,12 @@ function advance(): void {
 $('#start-button').addEventListener('click', () => begin(false));
 $('#continue-button').addEventListener('click', () => begin(true));
 $('#next-button').addEventListener('click', advance);
+$('#explore-toggle').addEventListener('click', () => {
+  exploring = !exploring;
+  $('#scene-hotspots').hidden = !exploring;
+  $('#explore-toggle').setAttribute('aria-expanded', String(exploring));
+  $('#explore-toggle').classList.toggle('is-active', exploring);
+});
 $('#history-button').addEventListener('click', () => {
   const content = $('#history-content');
   content.innerHTML = '';
@@ -250,5 +322,17 @@ $('#people-button').addEventListener('click', () => { renderPeople(); $('#people
 $('#settings-button').addEventListener('click', () => { $('#settings-modal').hidden = false; });
 $('#text-size').addEventListener('change', (event) => { textScale = Number((event.target as HTMLSelectElement).value); if (!$('#dialogue-wrap').hidden) render(); });
 $('#save-button').addEventListener('click', () => save());
-document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => { $('#' + button.dataset.close).hidden = true; }));
+document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
+  $('#' + button.dataset.close).hidden = true;
+  if (button.dataset.close === 'interaction-modal') lastInspectionTrigger?.focus();
+}));
+document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
+  if (event.target === modal) { modal.hidden = true; if (modal.id === 'interaction-modal') lastInspectionTrigger?.focus(); }
+}));
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
+    if (openModal) { openModal.hidden = true; if (openModal.id === 'interaction-modal') lastInspectionTrigger?.focus(); }
+  }
+});
 if (load()) $('#continue-button').hidden = false;

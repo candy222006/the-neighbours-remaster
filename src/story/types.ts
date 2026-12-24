@@ -8,6 +8,15 @@ export type CharacterExpression = 'neutral' | 'warm' | 'amused' | 'focused' | 't
 export type CharacterPose = 'standing' | 'seated' | 'working' | 'holding-camera' | 'leaning';
 export type CharacterPresentation = { expression?: CharacterExpression; pose?: CharacterPose };
 
+export type SceneInteraction = {
+  id: string;
+  label: string;
+  title: string;
+  detail: string;
+  x: number;
+  y: number;
+};
+
 export type RelationshipStats = {
   familiarity: number;
   trust: number;
@@ -34,6 +43,7 @@ export type Beat = {
   text: string;
   background: BackgroundKey;
   effect?: AmbientEffect;
+  interactions?: SceneInteraction[];
   day?: string;
   period?: string;
   next?: string;

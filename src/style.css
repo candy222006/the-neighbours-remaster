@@ -119,3 +119,50 @@
 .character[data-pose="leaning"]{transform:translateX(-50%) rotate(-2deg);transform-origin:bottom center}
 @media(max-width:600px){.character[data-pose="seated"]{bottom:31%}}
 @media(prefers-reduced-motion:reduce){.character,.portrait-placeholder{transition:none}}
+
+
+/* Optional scene inspection: markers live on the artwork layer, never on the dialogue panel. */
+.explore-toggle{position:absolute;z-index:6;top:20px;right:24px;border:1px solid #f0d0a877;border-radius:2px;padding:9px 13px;color:#f6e8d5;background:#1b2922c9;backdrop-filter:blur(12px);font-size:9px;font-weight:800;letter-spacing:.13em;box-shadow:0 5px 18px #0b171333;transition:background .2s,border-color .2s,transform .2s}
+.explore-toggle:hover,.explore-toggle.is-active{border-color:#f0d0a8;background:#334538ed;transform:translateY(-1px)}
+.explore-toggle:before{content:"⌕";margin-right:8px;color:#e5c49b;font-size:15px;vertical-align:-1px}
+.scene-hotspots{position:absolute;z-index:3;inset:0;pointer-events:none}
+.scene-hotspot{position:absolute;display:grid;place-items:center;width:34px;height:34px;border:1px solid #fff0d9;border-radius:50%;color:#26352b;background:#f0d0a8;box-shadow:0 0 0 5px #f0d0a822,0 5px 18px #0b171355;font-size:19px;font-weight:500;pointer-events:auto;transform:translate(-50%,-50%);animation:hotspot-arrive .45s cubic-bezier(.2,.8,.2,1) both;transition:background .18s,box-shadow .18s,scale .18s}
+.scene-hotspot:nth-child(2n){animation-delay:.07s}.scene-hotspot:nth-child(3n){animation-delay:.14s}
+.scene-hotspot:before{content:"";position:absolute;inset:-7px;border:1px solid #f0d0a899;border-radius:50%;animation:hotspot-pulse 2.4s ease-out infinite}
+.scene-hotspot:hover,.scene-hotspot:focus-visible{scale:1.1;background:#fff0d9;box-shadow:0 0 0 7px #f0d0a833,0 8px 24px #0b171377}
+.scene-hotspot.is-seen{color:#e9e1d4;background:#526c5b;border-color:#d6e0cf;box-shadow:0 0 0 4px #d6e0cf22,0 5px 18px #0b171355}
+.scene-hotspot.is-seen:before{animation:none;border-color:#d6e0cf55}
+.hotspot-label{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);padding:5px 8px;border:1px solid #ffffff35;border-radius:2px;color:#f5ecdf;background:#18231edb;font-size:9px;font-weight:700;letter-spacing:.04em;white-space:nowrap;box-shadow:0 4px 12px #07100b44;pointer-events:none}
+.inspection-modal{z-index:9;backdrop-filter:blur(5px)}
+.inspection-card{width:min(470px,100%);padding:24px 25px 19px;border:1px solid #e8c99d88;background:linear-gradient(145deg,#26372e,#18241e);box-shadow:0 24px 80px #050b08aa;animation:inspection-enter .28s cubic-bezier(.2,.8,.2,1) both}
+.inspection-kicker{margin-bottom:12px;color:#d4b48b;font-size:8px;font-weight:800;letter-spacing:.2em}
+.inspection-card header{display:flex;align-items:center;justify-content:space-between;gap:15px;padding-bottom:13px;border-bottom:1px solid #ffffff20}
+.inspection-card h2{margin:0;color:#f1d4ae;font-family:Georgia,serif;font-size:clamp(21px,4vw,28px);font-weight:400}
+.inspection-card header button{border:0;color:#e9dfd1;background:transparent;font-size:27px}
+.inspection-card p{margin:17px 0 24px;color:#eee8dc;font-family:Georgia,serif;font-size:15px;line-height:1.75}
+.inspection-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;border-top:1px solid #ffffff1a}
+.inspection-footer span{color:#9da99d;font-size:7px;letter-spacing:.14em}
+.inspection-done{border:1px solid #cda77d88;padding:8px 10px;color:#efd7b7;background:#d8b58d12;font-size:8px;font-weight:800;letter-spacing:.12em}
+@keyframes hotspot-arrive{from{opacity:0;scale:.45}to{opacity:1;scale:1}}
+@keyframes hotspot-pulse{0%{transform:scale(.75);opacity:.8}100%{transform:scale(1.65);opacity:0}}
+@keyframes inspection-enter{from{opacity:0;transform:translateY(13px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes scene-settle{from{opacity:.72;filter:blur(2px);transform:scale(1.012)}to{opacity:1;filter:blur(0);transform:scale(1)}}
+@keyframes dialogue-rise{from{opacity:.65;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes choice-arrive{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.scene-art.scene-enter{animation:scene-settle .55s ease-out both}
+.dialogue-panel.dialogue-enter{animation:dialogue-rise .35s ease-out both}
+.character.character-enter{animation:character-enter .55s ease-out both}
+.choice-button{animation:choice-arrive .3s ease-out both}
+.choice-button:nth-child(2){animation-delay:.05s}.choice-button:nth-child(3){animation-delay:.1s}.choice-button:nth-child(4){animation-delay:.15s}
+@media(max-width:600px){
+  .explore-toggle{top:12px;right:12px;padding:8px 10px;font-size:8px}
+  .scene-hotspot{width:32px;height:32px}
+  .hotspot-label{font-size:8px;padding:4px 6px}
+  .inspection-card{padding:20px 18px 16px}
+  .inspection-card p{font-size:14px;line-height:1.65}
+  .inspection-footer span{max-width:110px;line-height:1.4}
+}
+@media(prefers-reduced-motion:reduce){
+  .scene-art.scene-enter,.dialogue-panel.dialogue-enter,.character.character-enter,.choice-button,.scene-hotspot,.scene-hotspot:before,.inspection-card{animation:none!important}
+  .explore-toggle,.scene-hotspot{transition:none}
+}

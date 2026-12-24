@@ -100,3 +100,39 @@ test('Kannada-English code-switching appears naturally throughout character dial
   assert.ok(Kannada.length >= 35, 'the first week should retain frequent Kannada dialogue');
   assert.ok(mixed.length >= 20, 'English-Kannada code-switching should be a regular voice, not just translated blocks');
 });
+
+
+test('scene interactions reference real beats and have valid, unique hotspot data', async () => {
+  const source = await readFile(new URL('../src/story/interactions.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const { sceneInteractions } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const keys = Object.keys(sceneInteractions);
+  assert.ok(keys.length >= 15, 'exploration should appear across a broad range of locations');
+  let count = 0;
+  const unique = new Set();
+  for (const [beatId, interactions] of Object.entries(sceneInteractions)) {
+    assert.ok(story[beatId], 'interactions reference missing beat ' + beatId);
+    assert.ok(Array.isArray(interactions) && interactions.length > 0, beatId + ' has no interaction list');
+    for (const item of interactions) {
+      count++;
+      assert.ok(item.id && item.label && item.title && item.detail, beatId + ' contains incomplete interaction copy');
+      assert.ok(item.detail.length >= 60, beatId + '/' + item.id + ' needs a meaningful observation');
+      assert.ok(Number.isFinite(item.x) && item.x >= 5 && item.x <= 95, beatId + '/' + item.id + ' has invalid horizontal placement');
+      assert.ok(Number.isFinite(item.y) && item.y >= 10 && item.y <= 78, beatId + '/' + item.id + ' overlaps the lower dialogue area');
+      const identity = beatId + ':' + item.id;
+      assert.ok(!unique.has(identity), 'duplicate interaction ' + identity);
+      unique.add(identity);
+    }
+  }
+  assert.ok(count >= 30, 'the first week should offer a substantial set of optional observations');
+});
+
+test('save system migrates previous versions to version four', async () => {
+  const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(source, /neighbours-remaster-save-v4/);
+  assert.match(source, /neighbours-remaster-save-v3/);
+  assert.match(source, /neighbours-remaster-save-v2/);
+  assert.match(source, /version: 4/);
+});
