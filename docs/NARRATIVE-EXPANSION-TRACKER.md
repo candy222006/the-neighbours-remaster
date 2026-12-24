@@ -92,3 +92,13 @@ A short route chosen by declining an activity should still feel complete and sub
 The story test suite validates route destinations, reachability, loop-free endings, relationship effects, character presentation metadata, exploration interactions, Kannada-English coverage, key Thursday–Sunday branch continuity and a growing minimum narrative length.
 
 The current length test is an early floor, not the final acceptance target. Before calling Chapter 1 complete, calculate the longest and shortest complete routes, review a representative route manually, and test the chapter on a device for actual pacing.
+
+
+## Completed pass — Meaningful Saturday-to-Sunday continuity
+
+- Added named persistent flags for the six distinct Saturday contributions.
+- Sunday evening now offers a specific callback only when the player made the matching contribution. These are optional conversational choices, not automatic recaps.
+- Added six short, character-led callback scenes that acknowledge what Candy actually did while keeping the grandparents' perspective natural.
+- Added renderer support for flag-gated choices. Unavailable callbacks are hidden, while the ordinary Sunday responses remain available to every player.
+- Existing saves remain compatible: the new flags are additive, and older saves simply see the original Sunday choices.
+- Added regression tests for each flag-to-callback link and the conditional-choice renderer.
