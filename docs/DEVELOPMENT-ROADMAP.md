@@ -27,9 +27,10 @@ Build a coherent, polished character-driven visual novel rather than many discon
 
 ## Phase 3 — Relationship and life-simulation layer
 - [x] Relationship dimensions and event flags, with progression logic extracted into independently tested pure functions.
-- [ ] Character routines and availability represented through authored scenes.
+- [x] First authored routine layer: scene-specific neighbour presence for the first meetings and Saturday community work, with explicit activity, location and whether someone is with Candy.
 - [x] Economy rules foundation: validated wallet balances, Ravi Stores catalogue, purchases, inventory counts, income entries and a bounded transaction ledger (integration into the playable shop UI remains a separate task).
-- [x] First phone layer: neighbourhood group messages and met-character contacts unlock from authored story flags, with persistent read state and save migration.\n- [ ] Calendar and scheduled reminders when authored events need them.
+- [x] First phone layer: neighbourhood group messages and met-character contacts unlock from authored story flags, with persistent read state and save migration.
+- [ ] Calendar and scheduled reminders when authored events need them.
 - [x] Persistent player bag with saved item quantities, wallet balance and newest-first transaction history.
 - [x] First enterable town location: Ravi Stores, with shelf browsing, product details, shopkeeper dialogue and saved discoveries.
 - [ ] Add enterable tea stall and other location-specific interaction scenes.
