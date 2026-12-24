@@ -890,7 +890,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    next: 'saturday-team-ananya',
+    next: 'saturday-team',
     text: 'ಈ ಹೆಸರುಗಳನ್ನು ಸರಿಯಾಗಿ ಅಂಟಿಸು. ಇಲ್ಲದಿದ್ದರೆ ಯಾರಾದರೂ ತುಳಸಿಗೆ ಬದನೆಕಾಯಿ ಅಂತ ಹೆಸರಿಡ್ತಾರೆ. (Stick these labels on properly. Otherwise someone will call a tulsi plant an aubergine.) She checks the list while I sort the small pots. “ನಿನ್ನ ಅಜ್ಜಿ ಹೇಳಿದ್ರು ನೀನು ಸಹಾಯ ಮಾಡ್ತೀಯ ಅಂತ. Thanks for coming.”'
   },
   'saturday-meera': {
@@ -898,7 +898,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    next: 'saturday-team-ananya',
+    next: 'saturday-team',
     text: 'ಸ್ವಲ್ಪ ಹಿಂದೆ ನಿಲ್ಲು, ಬೆಳಕು ಚೆನ್ನಾಗಿದೆ. (Stand a little further back; the light is good.) She takes a photograph of the volunteers at work, then shows me how the same corner looked in an older picture. “It used to be almost hidden by weeds. This will look different by next month.”'
   },
   'saturday-devika': {
@@ -906,7 +906,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    next: 'saturday-team-ananya',
+    next: 'saturday-team',
     text: 'ಈ ಹೆಸರುಗಳನ್ನ ಒಮ್ಮೆ ಪರಿಶೀಲಿಸಬಹುದಾ? ಎರಡು ಮನೆಗಳ ವಿಳಾಸ ಒಂದೇ ತರ ಕಾಣುತ್ತಿದೆ. (Could you check these names once? Two house addresses look similar.) She hands me the sheet. “Nothing complicated. Just making sure the plants go to the people who asked for them.”'
   },
   'saturday-team': {
