@@ -42,3 +42,9 @@ A short opening sequence at the grandparents' home, with scene transitions, dial
 **Trade-off:** Less free-roam exploration. The neighbourhood will be presented through authored illustrated scenes and scene choices.
 
 **Migration:** Remove the 3D runtime and controls; retain this repository as the sole clean-slate home for all future game work.
+
+
+### 2026-12-25 — Adopt Anime.js for coordinated scene motion
+**Decision:** Use the MIT-licensed Anime.js 4.5.0 runtime for coordinated DOM entrance choreography while retaining CSS for ambient loops and the existing portrait blink system.
+**Reason:** The game is DOM/CSS-rendered; Anime.js targets DOM and CSS directly, supports TypeScript-friendly ESM imports and staggered motion, and avoids introducing a canvas engine or replacing the current presentation stack.
+**Boundaries:** Do not migrate all CSS motion into JavaScript. Keep motion subtle, cancel previous scene animations, and respect the user's reduced-motion preference. Re-evaluate skeletal character animation separately when the portrait art pipeline is ready.
