@@ -263,3 +263,40 @@
 .map-footnote{margin:14px 0 0;color:#999b8f;font-size:10px;line-height:1.5}
 @media(max-width:640px){.topbar nav{gap:10px}.topbar nav button{font-size:8px}.town-map-card{max-height:92vh}.town-map-layout{grid-template-columns:1fr}.town-map-art{min-height:250px}.map-location-panel{padding:13px}.map-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.map-directory-heading{flex-direction:column;gap:4px}}
 @media(prefers-reduced-motion:reduce){.map-pin{transition:none}}
+
+
+/* A first enterable location: Ravi Stores. The shop is a small, tactile browsing scene. */
+.store-modal{z-index:9;background:#090f0cce;backdrop-filter:blur(5px)}
+.store-interior{width:min(760px,100%);max-height:92%;overflow:auto;padding:clamp(16px,3vw,26px);border:1px solid #d9bd9366;background:linear-gradient(145deg,#29352d,#1c2822 72%);box-shadow:0 22px 70px #0009}
+.store-header{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;padding-bottom:16px;border-bottom:1px solid #ffffff20}
+.store-header h2{margin:6px 0;color:#f0d0a8;font:400 clamp(23px,4vw,34px) Georgia,serif}
+.store-header p{max-width:520px;margin:0;color:#c4c2b3;font:13px/1.5 Georgia,serif}
+.store-header>button{border:0;color:#e8ddcf;background:none;font-size:27px}
+.store-room{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.store-shelf,.store-counter{min-height:155px;padding:13px;border:1px solid #d7c19b30;background:linear-gradient(145deg,#72573b,#4b4031)}
+.store-sign{display:block;margin-bottom:12px;color:#f1dfbf;font-size:8px;font-weight:800;letter-spacing:.16em}
+.store-goods{display:flex;justify-content:space-around;gap:8px}
+.store-goods button{display:flex;flex:1;min-width:0;flex-direction:column;align-items:center;gap:6px;border:1px solid #ffffff25;padding:8px 4px;color:#f7ead7;background:#ffffff0b}
+.store-goods button strong{font-size:10px}.store-goods button small{color:#d8c5a9;font-size:9px}
+.goods-packet{display:grid;place-items:center;width:48px;height:58px;border:2px solid #f5e6ca;border-radius:4px;color:#453421;background:#f1d778;font-size:7px;font-weight:900;box-shadow:2px 3px 0 #211a13}
+.packet-brown{background:#c98b54}.packet-red{background:#c85c43;color:#fff1d7}
+.store-counter{display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(155deg,#806b4e,#514333)}
+.counter-note{color:#ead9bd;font:italic 12px Georgia,serif}
+.counter-owner{display:flex;align-items:center;gap:10px;margin-top:12px}
+.owner-avatar{display:grid;place-items:center;width:42px;height:42px;border:1px solid #e2c49a;border-radius:50%;color:#f6e4c9;background:#7c6044;font:24px Georgia,serif}
+.counter-owner strong,.counter-owner span{display:block}.counter-owner strong{color:#fff0da;font:16px Georgia,serif}.counter-owner span{margin-top:4px;color:#d0c1a8;font-size:9px}
+.store-talk{align-self:flex-start;border:1px solid #e3c49a;padding:9px 12px;color:#f5e3c9;background:#ffffff0b;font-size:8px;font-weight:800;letter-spacing:.14em}
+.store-talk span{margin-left:16px}
+.household-shelf{grid-column:1/-1;min-height:105px;background:linear-gradient(120deg,#69513a,#8a6a48)}
+.household-goods{display:flex;gap:8px;flex-wrap:wrap}
+.household-goods button{display:flex;flex:1;justify-content:space-between;gap:10px;min-width:120px;border:1px solid #ffffff28;padding:10px;color:#f7ead7;background:#ffffff0b;font:13px Georgia,serif}
+.household-goods small{color:#e8c99e;font:10px system-ui}
+.store-goods button:hover,.household-goods button:hover,.store-goods button.is-inspected,.household-goods button.is-inspected{border-color:#f0d0a8;background:#f0d0a822}
+.store-detail{margin-top:12px;padding:14px 16px;border-left:2px solid #c99c70;background:#ffffff08}
+.store-detail p{margin:7px 0 0;color:#eee5d8;font:14px/1.65 Georgia,serif}
+.store-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:15px;color:#9ca99b;font-size:8px;letter-spacing:.12em}
+.store-footer button,.visit-location-button{border:1px solid #cda77d;padding:10px 12px;color:#f0d0a8;background:#cda77d12;font-size:8px;font-weight:800;letter-spacing:.12em}
+.visit-location-button{width:100%;margin-top:16px;padding:13px}
+.visit-location-button:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:560px){.store-room{grid-template-columns:1fr}.household-shelf{grid-column:auto}.store-footer{align-items:flex-start;flex-direction:column}.store-interior{max-height:94%}.store-header p{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.store-goods button,.household-goods button{transition:none}}
