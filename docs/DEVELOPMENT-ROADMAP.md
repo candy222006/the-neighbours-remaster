@@ -50,5 +50,5 @@ Build a coherent, polished character-driven visual novel rather than many discon
 - [ ] Performance, memory and accessibility review.
 - [ ] Verify install and play on a real device.
 
-- [x] Add persistent first-meeting callbacks: Wednesday's photography conversation, Thursday's returned folder and Tuesday's Ananya introduction can now resurface as optional Saturday interactions before the player chooses a task.\n\n## Working rule
+- [x] Add persistent first-meeting callbacks: Wednesday's photography conversation, Thursday's returned folder and Tuesday's Ananya introduction can now resurface as optional Saturday interactions before the player chooses a task.\n\n- [x] Add persistent first-meeting callbacks: Wednesday's photography conversation, Thursday's returned folder and Tuesday's Ananya introduction can resurface as optional Saturday interactions before the player chooses a task.\n\n## Working rule
 A phase is complete only when its result has been reviewed and works in the game. Keep scope intentional: story and character quality over feature count.
