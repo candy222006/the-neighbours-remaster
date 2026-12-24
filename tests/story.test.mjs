@@ -426,3 +426,17 @@ test('early neighbour encounters create optional Saturday callbacks', () => {
     assert.ok(story[beat].text.length > 300, beat + ' should add a substantive callback');
   }
 });
+
+
+test('Tuesday tea-stall visit can resurface as a Saturday community callback', () => {
+  const flag = Object.values(story).some(beat => (beat.choices ?? []).some(choice =>
+    (choice.effects ?? []).some(effect => effect.flag === 'visited-tea-stall')
+  ));
+  assert.ok(flag, 'buying tea on Tuesday should record the visit');
+  const callback = story['saturday-task-choice'].choices.find(choice => choice.requiresFlag === 'visited-tea-stall');
+  assert.ok(callback, 'the Saturday task choice should offer the remembered tea-stall encounter');
+  assert.equal(callback.next, 'saturday-tea-stall-callback');
+  assert.equal(story['saturday-tea-stall-callback'].speaker, 'Tea-stall owner');
+  assert.equal(story['saturday-tea-stall-callback'].next, 'saturday-team');
+  assert.ok(story['saturday-tea-stall-callback'].text.length > 400, 'the callback should be a substantive scene');
+});
