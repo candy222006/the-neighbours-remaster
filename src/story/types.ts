@@ -68,3 +68,8 @@ export type Beat = {
 };
 
 export type Story = Record<string, Beat>;
+
+// Persistent personal economy used by the playable shop and future activities.
+export type StoreItem = { id: string; name: string; price: number; category: 'snack' | 'household' | 'stationery' };
+export type EconomyTransaction = { id: string; kind: 'purchase' | 'income'; amount: number; description: string; itemId?: string; quantity?: number; balanceAfter: number };
+export type EconomyState = { wallet: number; inventory: Record<string, number>; transactions: EconomyTransaction[] };
