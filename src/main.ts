@@ -95,7 +95,6 @@ function load(): boolean {
     const candidate = parsed as Record<string, unknown>;
     if (typeof candidate.beatId !== 'string' || !story[candidate.beatId] || !Array.isArray(candidate.history)) return false;
 
-    const defaults = freshState();
     const validNumber = (value: unknown): number =>
       typeof value === 'number' && Number.isFinite(value) ? Math.max(0, Math.min(10, value)) : 0;
     const relationshipFor = (key: CharacterKey): RelationshipStats => {
