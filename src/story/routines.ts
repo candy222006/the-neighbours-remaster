@@ -76,12 +76,15 @@ export function getScenePresence(beatId: string, speaker: string): ScenePresence
   const currentSpeaker = speaker.trim().toLowerCase();
   return sceneRoutines
     .filter(routine => routine.beats.includes(beatId))
-    .map(routine => ({
+    .map(routine => {
+      const status: ScenePresence['status'] = currentSpeaker.includes(routine.character) ? 'with-you' : 'nearby';
+      return {
       character: routine.character,
       name: routine.name,
       role: routine.role,
       activity: routine.activity,
       location: routine.location,
-      status: currentSpeaker.includes(routine.character) ? 'with-you' : 'nearby'
-    }));
+      status
+    };
+    });
 }
