@@ -104,3 +104,12 @@ The current length test is an early floor, not the final acceptance target. Befo
 - Added regression tests for each flag-to-callback link and the conditional-choice renderer.
 
 - Follow-up verification: the first CI attempt exposed an over-escaped test regex (the game logic and 14 other tests passed); the assertion has been simplified to exact source-string checks and committed for a fresh full run.
+
+
+## Completed pass — Saturday at home becomes a full alternative route
+
+- Replaced the single short stay-home beat with three distinct morning choices: help Ajji prepare a snack tin, help Ajja check and repair borrowed garden tools, or spend the morning quietly on the veranda.
+- Added a return-home conversation with three follow-up tones: ask about the practical work, hear about the neighbours who came, or simply share tea while the grandparents talk.
+- The home route remains self-contained and rejoins the existing Saturday ending. It does not pretend Candy attended the gathering, and it does not punish the player for opting out.
+- Added route tests for all six branch destinations and their convergence.
+- Kept the social-event route unchanged. The new material is additive and uses the existing dialogue, save and choice systems.
