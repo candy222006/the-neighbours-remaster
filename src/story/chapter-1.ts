@@ -1110,9 +1110,9 @@ export const chapterOneStory: Story = {
       { label: 'Mention helping Ananya with the saplings.', next: 'sunday-callback-ananya', requiresFlag: 'saturday-contribution-ananya' },
       { label: 'Mention helping Meera document the morning.', next: 'sunday-callback-meera', requiresFlag: 'saturday-contribution-meera' },
       { label: 'Mention helping Devika organise the work.', next: 'sunday-callback-devika', requiresFlag: 'saturday-contribution-devika' },
-      { label: 'Mention the watering rota and the neighbours’ plans.', next: 'sunday-callback-rota', requiresFlag: 'saturday-contribution-rota' },
-      { label: 'Mention listening while everyone worked things out.', next: 'sunday-callback-listened', requiresFlag: 'saturday-contribution-listened' },
-      { label: 'Mention helping carry the tools.', next: 'sunday-callback-tools', requiresFlag: 'saturday-contribution-tools' }
+
+
+
     ]
   },
   'sunday-relationship-ananya': {
@@ -1150,18 +1150,6 @@ export const chapterOneStory: Story = {
   'sunday-callback-devika': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
     text: 'Devika likes things organised, ಅಲ್ವಾ? Ajja says the tools would probably still be scattered if she had not made that list. He sounds amused, but there is real appreciation in it.'
-  },
-  'sunday-callback-rota': {
-    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
-    text: 'ಅದು ಒಳ್ಳೆಯದು. A rota only works if people remember it exists. He asks whether the days looked manageable, then says the residents will probably start swapping them before the first week is over.'
-  },
-  'sunday-callback-listened': {
-    speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
-    text: 'Sometimes listening is also helping, ಕಣೋ. She says the neighbours already know how to work together; the important thing was giving everyone room to say what they needed.'
-  },
-  'sunday-callback-tools': {
-    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
-    text: 'The tools made it back, then. He nods with approval. “ಒಳ್ಳೆಯದು.” He says the borrowed things always seem to multiply when nobody is counting them.'
   },
   'sunday-close-people': {
     speaker: 'Saraswathi',
