@@ -103,7 +103,7 @@ These are provisional rhythms, not minute-by-minute schedules. Exact hours shoul
 - Outgoing, but not an instant best friend.
 - Plans depend on work and can change at short notice.
 
-### Devika Menon, 38
+### Devika Menon, 34
 - Legal consulting brings calls, document review, meetings and deadlines.
 - Keeps a deliberate boundary between work and private time.
 - May be unavailable during a busy day and more open during a quiet evening.
