@@ -551,5 +551,346 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     next: 'friday-morning',
     text: 'By Thursday night, the town has begun to acquire faces as well as landmarks. I still know very little about the people I have met, and that feels about right.'
+  },
+  'friday-morning': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'MORNING',
+    text: 'ಇವತ್ತು ಯಾವ ಪ್ಲಾನ್ ಇಲ್ಲವಾ? ಹಾಗಿದ್ರೆ ಆರಾಮಾಗಿ ಇರು. ಆದರೆ ಬೆಳಗ್ಗೆಯೇ ಫೋನ್ ಹಿಡ್ಕೊಂಡು ಮಲಗಬೇಡ. (No plans today? Then take it easy. But don’t spend the whole morning lying around with your phone.)',
+    choices: [
+      { label: 'Spend some time reading with Ajja.', next: 'friday-reading' },
+      { label: 'Help Ajji with the garden.', next: 'friday-garden' },
+      { label: 'Go for a walk along the green path.', next: 'friday-path' }
+    ]
+  },
+  'friday-reading': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'FRIDAY',
+    period: 'MORNING',
+    next: 'friday-noticeboard',
+    text: 'ಓದಲು ಪುಸ್ತಕ ಬೇಕಾ, ಇಲ್ಲಾ ನನ್ನ ಪೇಪರ್ ಓದ್ತೀಯಾ? ಎರಡೂ ಸ್ವಲ್ಪ ಬೋರ್ ಆಗಬಹುದು. (Want a book, or will you read my newspaper? Both might be a little boring.) He shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline.'
+  },
+  'friday-garden': {
+    speaker: 'Saraswathi',
+    background: 'ananya-garden',
+    day: 'FRIDAY',
+    period: 'MORNING',
+    next: 'friday-noticeboard',
+    text: 'ಆ ಕುಂಡಿಗೆ ಸ್ವಲ್ಪ ನೀರು ಹಾಕು. ಜಾಸ್ತಿ ಬೇಡ, ಬೇರು ಕೊಳೆಯುತ್ತೆ. (Give that pot a little water. Not too much, or the roots will rot.) She shows me which plants need attention and which ones are fine. The work is simple, and she talks as she goes—about a neighbour’s new plant, the rain, and a shop that has changed owners.'
+  },
+  'friday-path': {
+    speaker: 'Narration',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'FRIDAY',
+    period: 'LATE MORNING',
+    next: 'friday-path-pause',
+    text: 'The green path is quieter than the main road. The ground is still dark from last night’s rain, and tiny drops cling to the leaves. A cyclist passes with a small bell-ring and a polite nod. Nobody seems to be in a hurry.'
+  },
+  'friday-path-pause': {
+    speaker: 'Narration',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'FRIDAY',
+    period: 'LATE MORNING',
+    text: 'Near the bend, the path opens beside a narrow stream. Water moves slowly beneath the plants, carrying a few fallen leaves. I stop at the railing for a moment. It is not a spectacular view. That might be why I like it.',
+    choices: [
+      { label: 'Stay a little longer and enjoy the quiet.', next: 'friday-path-stay', effects: [{ character: 'meera', flag: 'noticed-green-path' }] },
+      { label: 'Continue towards the neighbourhood corner.', next: 'friday-noticeboard' }
+    ]
+  },
+  'friday-path-stay': {
+    speaker: 'Narration',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'FRIDAY',
+    period: 'LATE MORNING',
+    next: 'friday-noticeboard',
+    text: 'I let the morning pass without checking the time. A pair of older walkers discuss the price of vegetables in Kannada as they pass. Their conversation fades around the bend, leaving the soft sound of water and leaves.'
+  },
+  'friday-noticeboard': {
+    speaker: 'Narration',
+    background: 'morning-lane',
+    day: 'FRIDAY',
+    period: 'AFTERNOON',
+    text: 'At the neighbourhood corner, someone has pinned a fresh notice beneath the shade tree. Saturday morning: a small clean-up and planting activity, followed by tea. Residents are asked to bring gloves if they have them. A handwritten note at the bottom says, “ಬಂದರೆ ಸಾಕು. ಕೆಲಸ ಹಂಚಿಕೊಳ್ಳೋಣ.” (Just come if you can. We’ll share the work.)',
+    choices: [
+      { label: 'Read the details and consider joining.', next: 'friday-notice-read' },
+      { label: 'Take a quick look and head home.', next: 'friday-home' }
+    ]
+  },
+  'friday-notice-read': {
+    speaker: 'Narration',
+    background: 'morning-lane',
+    day: 'FRIDAY',
+    period: 'AFTERNOON',
+    next: 'friday-home',
+    text: 'It is not a formal event. A few residents want to clear the overgrown edge near the shared path, add some hardy plants and tidy the corner. Tea afterwards. No speeches, no grand plans—just a couple of hours of work.'
+  },
+  'friday-home': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'EVENING',
+    text: 'ನೋಟಿಸ್ ನೋಡಿದಿಯಾ? ನಾಳೆ ಹೋಗೋಣ ಅಂತ ಯೋಚನೆ ಇದೆಯಾ? (Did you see the notice? Thinking of going tomorrow?)',
+    choices: [
+      { label: '“I’ll go for a while. Could be nice.”', next: 'friday-prepare' },
+      { label: '“Maybe. I’ll decide in the morning.”', next: 'friday-undecided' },
+      { label: '“I think I’ll stay home tomorrow.”', next: 'friday-decline' }
+    ]
+  },
+  'friday-prepare': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'EVENING',
+    next: 'friday-end',
+    text: 'ಸರಿ. ಹಳೆಯ ಗ್ಲೌವ್ಸ್ ಎಲ್ಲಿವೆ ಅಂತ ನೋಡ್ತೀನಿ. ಚಹಾ ಕುಡಿದು ಬಾ, ಆಮೇಲೆ ತೋರಿಸ್ತೀನಿ. (All right. I’ll find the old gloves. Come have tea, and I’ll show you where they are.) She says it casually, already thinking about what needs to be done at home.'
+  },
+  'friday-undecided': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'FRIDAY',
+    period: 'EVENING',
+    next: 'friday-end',
+    text: 'ಪರವಾಗಿಲ್ಲ. ಬೆಳಗ್ಗೆ ನೋಡೋಣ. ಹೋಗಲೇಬೇಕು ಅಂತ ಏನಿಲ್ಲ. (That’s fine. We’ll see in the morning. It’s not compulsory.) He returns to his newspaper, leaving the decision where it belongs—with me.'
+  },
+  'friday-decline': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'EVENING',
+    next: 'friday-end',
+    text: 'ಸರಿ ಕಣೋ. ಮನಸ್ಸಿಲ್ಲ ಅಂದ್ರೆ ಬೇಡ. ನಾನು ಮತ್ತು ಅಜ್ಜ ಹೋಗಿ ಬರುತ್ತೇವೆ. (All right. If you don’t feel like it, you don’t have to. Your grandfather and I will go.) She asks whether I want coffee, as if the subject is settled.'
+  },
+  'friday-end': {
+    speaker: 'Narration',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: 'Friday ends without anything especially remarkable happening. A little reading, a walk, a few household jobs. Still, the week feels less like a visit and more like a routine I am beginning to understand.'
+  },
+  'saturday-morning': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    text: 'ಚಹಾ ಕುಡಿ. ಹೊರಗೆ ಜನ ಸೇರುತ್ತಿದ್ದಾರೆ. ಹೋಗಬೇಕು ಅನಿಸಿದರೆ ಈಗ ಹೋಗಬಹುದು. (Have your tea. People are gathering outside. If you feel like joining, you can go now.)',
+    choices: [
+      { label: 'Go early and see what needs doing.', next: 'saturday-arrival' },
+      { label: 'Help Ajji pack the supplies first.', next: 'saturday-supplies' },
+      { label: 'Stay home and enjoy a quiet morning.', next: 'saturday-home' }
+    ]
+  },
+  'saturday-supplies': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-arrival',
+    text: 'ಈ ಚಿಕ್ಕ ಡಬ್ಬಿಯಲ್ಲಿ ನೀರು, ಇನ್ನೊಂದರಲ್ಲಿ ಬಿಸ್ಕತ್. ಗ್ಲೌವ್ಸ್ ಮರೆತ್ಬೇಡ. (Water in this small container, biscuits in the other. Don’t forget the gloves.) We pack a few practical things. She adds extra cups, then removes half of them after deciding someone else will bring cups.'
+  },
+  'saturday-home': {
+    speaker: 'Narration',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-home-later',
+    text: 'I decide to stay back. Through the open veranda, I can hear people talking near the corner and the occasional scrape of a garden tool. The house is peaceful. There is no particular reason to feel guilty about choosing it.'
+  },
+  'saturday-home-later': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'SATURDAY',
+    period: 'AFTERNOON',
+    next: 'saturday-end',
+    text: 'ಚೆನ್ನಾಗಿತ್ತು. ಸ್ವಲ್ಪ ಕೆಲಸ ಆಯ್ತು, ಸ್ವಲ್ಪ ಜನರ ಜೊತೆ ಮಾತಾಡಿದೆವು. (It was nice. We got a little work done and spoke with a few people.) He sets a small packet of biscuits on the table. “ಚಹಾ ಉಳಿದಿತ್ತು. ನಿನಗೂ ತಂದಿದ್ದೇವೆ.” (There was tea left. We brought some for you too.)'
+  },
+  'saturday-arrival': {
+    speaker: 'Narration',
+    background: 'town-square',
+    effect: 'breeze',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-task-choice',
+    text: 'The shared corner has become a small work site. A few residents are clearing weeds near the path while others sort saplings, gloves and bags. Someone has brought a steel flask of coffee. Nobody is wearing matching shirts or holding a microphone. It feels like a neighbourhood doing a practical thing together.'
+  },
+  'saturday-task-choice': {
+    speaker: 'Ananya',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    text: 'Candy! Good timing. We’re splitting into small groups. ಏನು ಮಾಡ್ತೀಯಾ? (What would you like to do?)',
+    choices: [
+      { label: 'Help Ananya sort and label the saplings.', next: 'saturday-ananya', effects: [{ character: 'ananya', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Ananya organise and label the saplings during the neighbourhood morning.' }] },
+      { label: 'Help Meera take a few before-and-after photographs.', next: 'saturday-meera', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Candy helped Meera document the neighbourhood clean-up.' }] },
+      { label: 'Help Devika organise the residents’ sign-up table.', next: 'saturday-devika', effects: [{ character: 'devika', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Devika organise the residents’ sign-up table.' }] }
+    ]
+  },
+  'saturday-ananya': {
+    speaker: 'Ananya',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-team',
+    text: 'ಈ ಹೆಸರುಗಳನ್ನು ಸರಿಯಾಗಿ ಅಂಟಿಸು. ಇಲ್ಲದಿದ್ದರೆ ಯಾರಾದರೂ ತುಳಸಿಗೆ ಬದನೆಕಾಯಿ ಅಂತ ಹೆಸರಿಡ್ತಾರೆ. (Stick these labels on properly. Otherwise someone will call a tulsi plant an aubergine.) She checks the list while I sort the small pots. “ನಿನ್ನ ಅಜ್ಜಿ ಹೇಳಿದ್ರು ನೀನು ಸಹಾಯ ಮಾಡ್ತೀಯ ಅಂತ. Thanks for coming.”'
+  },
+  'saturday-meera': {
+    speaker: 'Meera',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-team',
+    text: 'ಸ್ವಲ್ಪ ಹಿಂದೆ ನಿಲ್ಲು, ಬೆಳಕು ಚೆನ್ನಾಗಿದೆ. (Stand a little further back; the light is good.) She takes a photograph of the volunteers at work, then shows me how the same corner looked in an older picture. “It used to be almost hidden by weeds. This will look different by next month.”'
+  },
+  'saturday-devika': {
+    speaker: 'Devika',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-team',
+    text: 'ಈ ಹೆಸರುಗಳನ್ನ ಒಮ್ಮೆ ಪರಿಶೀಲಿಸಬಹುದಾ? ಎರಡು ಮನೆಗಳ ವಿಳಾಸ ಒಂದೇ ತರ ಕಾಣುತ್ತಿದೆ. (Could you check these names once? Two house addresses look similar.) She hands me the sheet. “Nothing complicated. Just making sure the plants go to the people who asked for them.”'
+  },
+  'saturday-team': {
+    speaker: 'Narration',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'LATE MORNING',
+    next: 'saturday-tea',
+    text: 'The work moves along in fits and starts. Ananya negotiates over where the flowering shrubs should go. Meera steps around a muddy patch to get a better photograph. Devika quietly resolves a disagreement about who borrowed the spare tools. They know one another well enough to disagree without making a performance of it. I spend more time listening than talking, and nobody seems to mind.'
+  },
+  'saturday-tea': {
+    speaker: 'Srinivasa',
+    background: 'town-square',
+    effect: 'steam',
+    day: 'SATURDAY',
+    period: 'AFTERNOON',
+    text: 'ಆಯ್ತು, ಈಗ ಕೆಲಸ ಸಾಕು. ಮೊದಲು ಚಹಾ ಕುಡಿ. (All right, that’s enough work. Have some tea first.)',
+    choices: [
+      { label: 'Join the group and listen to the conversation.', next: 'saturday-chat' },
+      { label: 'Find a quieter spot with a cup of tea.', next: 'saturday-quiet' }
+    ]
+  },
+  'saturday-chat': {
+    speaker: 'Ananya',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'AFTERNOON',
+    next: 'saturday-end',
+    text: 'ಮುಂದಿನ ತಿಂಗಳು ಮತ್ತೆ ಮಾಡೋಣ ಅಂತ ಮಾತಾಡ್ತಿದ್ದಾರೆ. (They’re talking about doing this again next month.) Meera says the corner needs more colour. Devika points out that someone will have to water the plants after the first week. “That,” Ananya says, “is how every good idea becomes a committee.” A few people laugh.'
+  },
+  'saturday-quiet': {
+    speaker: 'Narration',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'AFTERNOON',
+    next: 'saturday-end',
+    text: 'I take my tea to the low wall beside the tree. The conversations overlap: Kannada, English, a little of both. A child is trying to convince someone that the smallest sapling should be planted in the biggest pot. For a while, I am content to watch.'
+  },
+  'saturday-end': {
+    speaker: 'Narration',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'SATURDAY',
+    period: 'EVENING',
+    next: 'sunday-morning',
+    text: 'The afternoon leaves a little soil on my shoes and the smell of tea on my hands. It was not a big event. That is probably why it felt real. By the time I reach home, the new plants are already part of the corner.'
+  },
+  'sunday-morning': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'SUNDAY',
+    period: 'MORNING',
+    text: 'ಇವತ್ತು ಭಾನುವಾರ. ಬೆಳಗ್ಗೆ ಏನಾದರೂ ಹೊರಗೆ ಹೋಗೋಣವಾ? ಕೆರೆಯ ಕಡೆ ಚೆನ್ನಾಗಿರುತ್ತೆ. (It’s Sunday. Shall we go out somewhere this morning? It’s nice by the lake.)',
+    choices: [
+      { label: 'Go to the lake with Ajja and Ajji.', next: 'sunday-family' },
+      { label: 'Go on your own and take your time.', next: 'sunday-solo' },
+      { label: 'Stay home and enjoy a slow Sunday.', next: 'sunday-home' }
+    ]
+  },
+  'sunday-family': {
+    speaker: 'Srinivasa',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'SUNDAY',
+    period: 'LATE MORNING',
+    next: 'sunday-lakeside',
+    text: 'ಬಾ, ನಿಧಾನವಾಗಿ ನಡೆಯೋಣ. ಇಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಕಡಿಮೆ. (Come, let’s walk slowly. There are fewer people here in the morning.) He points out a bend where the water widens. Saraswathi has brought a small packet of snacks, naturally.'
+  },
+  'sunday-solo': {
+    speaker: 'Narration',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'SUNDAY',
+    period: 'LATE MORNING',
+    next: 'sunday-lakeside',
+    text: 'I take the quieter route towards the lake. The town gradually falls behind the trees. A couple of walkers pass, and a fisherman is checking a net near the far bank. I find a place to sit without getting in anyone’s way.'
+  },
+  'sunday-home': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'SUNDAY',
+    period: 'LATE MORNING',
+    next: 'sunday-evening',
+    text: 'ಸರಿ, ಆರಾಮಾಗಿ ಇರು. ಮಧ್ಯಾಹ್ನ ಏನಾದರೂ ಬೇಕಾದರೆ ಹೇಳು. (All right, take it easy. Tell me if you need anything for lunch.) She returns to the kitchen. The house moves through its Sunday rhythm: a little cleaning, a radio programme, and the sound of someone watering the plants.'
+  },
+  'sunday-lakeside': {
+    speaker: 'Narration',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'SUNDAY',
+    period: 'LATE MORNING',
+    next: 'sunday-evening',
+    text: 'The lake is wider than it looked from the path. The water catches the pale morning light, and the hills sit low beyond the far bank. Nothing dramatic happens. I watch a bird skim the surface and disappear among the reeds. For once, I do not feel the need to reach for my phone.'
+  },
+  'sunday-evening': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    text: 'ಹಾಗಾದರೆ, ಈ ವಾರ ಹೇಗಿತ್ತು? ಊರು ಸ್ವಲ್ಪ ಪರಿಚಯ ಆಯ್ತಾ? (So, how was this week? Is the town feeling a little more familiar?)',
+    choices: [
+      { label: '“I’m starting to recognise the place—and the people.”', next: 'sunday-close-people' },
+      { label: '“I liked having a few quiet days.”', next: 'sunday-close-quiet' },
+      { label: '“There’s still a lot I haven’t seen.”', next: 'sunday-close-town' }
+    ]
+  },
+  'sunday-close-people': {
+    speaker: 'Saraswathi',
+    background: 'veranda',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    next: 'sunday-end',
+    text: 'ಅದು ಒಳ್ಳೆಯದು. ಎಲ್ಲರನ್ನೂ ಒಂದೇ ದಿನದಲ್ಲಿ ತಿಳ್ಕೊಳ್ಳೋಕೆ ಆಗಲ್ಲ. ನಿಧಾನವಾಗಿ ಆಗುತ್ತೆ. (That’s good. You can’t get to know everyone in one day. It happens gradually.) She smiles and asks whether I want coffee.'
+  },
+  'sunday-close-quiet': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    next: 'sunday-end',
+    text: 'ಅದೂ ಮುಖ್ಯ. ಯಾವಾಗಲೂ ಏನಾದರೂ ಮಾಡ್ತಿರಬೇಕು ಅಂತಿಲ್ಲ. (That matters too. You don’t always have to be doing something.) He folds the newspaper and settles back into his chair.'
+  },
+  'sunday-close-town': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    next: 'sunday-end',
+    text: 'ಹೌದು, ಇನ್ನೂ ತುಂಬಾ ಇದೆ. ಮುಂದಿನ ವಾರ ನೋಡೋಣ. (There’s plenty more, yes. We’ll see next week.) He points towards the road beyond the gate. “ಒಂದು ಊರು ಅಂದ್ರೆ ಅಂಗಡಿಗಳ ಪಟ್ಟಿ ಮಾತ್ರ ಅಲ್ಲ. ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡು.” (A town is more than a list of shops. Give it a little time.)'
+  },
+  'sunday-end': {
+    speaker: 'Narration',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'SUNDAY',
+    period: 'NIGHT',
+    text: 'At the start of the week, this house was familiar mostly because I remembered visiting it. Now I know which floorboard creaks, when the tea stall gets busy, where the path bends beside the stream, and how the people here fill an ordinary afternoon. It is still only the beginning. But it feels like a beginning.'
   }
 };
