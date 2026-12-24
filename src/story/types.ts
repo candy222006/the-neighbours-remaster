@@ -19,6 +19,18 @@ export type SceneInteraction = {
   y: number;
 };
 
+export type StoreItem = { id: string; name: string; price: number; category: 'snack' | 'household' | 'stationery' };
+export type EconomyTransaction = {
+  id: string;
+  kind: 'purchase' | 'income';
+  amount: number;
+  description: string;
+  itemId?: string;
+  quantity?: number;
+  balanceAfter: number;
+};
+export type EconomyState = { wallet: number; inventory: Record<string, number>; transactions: EconomyTransaction[] };
+
 export type RelationshipStats = {
   familiarity: number;
   trust: number;
