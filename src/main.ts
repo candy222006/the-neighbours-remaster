@@ -1,5 +1,9 @@
 import './style.css';
 
+import ananyaPortrait from '../art-bible/characters/ananya.png';
+import meeraPortrait from '../art-bible/characters/meera.png';
+import devikaPortrait from '../art-bible/characters/devika.png';
+
 import { chapterOneStory } from './story/chapter-1';
 import { characterPresentations } from './story/presentation';
 import { sceneInteractions } from './story/interactions';
@@ -26,6 +30,7 @@ const characters: { key: CharacterKey; name: string; role: string }[] = [
   { key: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer' },
   { key: 'devika', name: 'Devika Menon', role: 'Neighbour · Legal consultant' }
 ];
+const portraitAssets: Record<CharacterKey, string> = { ananya: ananyaPortrait, meera: meeraPortrait, devika: devikaPortrait };
 const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 });
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [] });
@@ -45,7 +50,7 @@ app.innerHTML = `
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <button class="explore-toggle" id="explore-toggle" type="button" hidden aria-expanded="false" aria-controls="scene-hotspots">LOOK AROUND</button>
     <div class="title-screen" id="title-screen"><div class="eyebrow">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</div><h1>THE<br><em>NEIGHBOURS</em></h1><p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p><div class="title-actions"><button class="primary-button" id="start-button">NEW GAME <span>→</span></button><button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY</button><button class="title-link" id="title-settings-button">SETTINGS</button><button class="title-link" id="credits-button">CREDITS</button></div></div>
-    <div class="character" id="character" hidden><div class="portrait-placeholder"><span id="portrait-initial">S</span></div><div id="character-name"></div></div>
+    <div class="character" id="character" hidden><div class="portrait-placeholder"><img id="character-portrait" alt="" hidden><span id="portrait-initial">S</span></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span></div></div></div>
     <div class="modal inspection-modal" id="interaction-modal" hidden><article class="inspection-card" role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-kicker">A CLOSER LOOK</div><header><h2 id="inspection-title"></h2><button type="button" data-close="interaction-modal" aria-label="Close inspection">×</button></header><p id="inspection-detail"></p><div class="inspection-footer"><span>THE NEIGHBOURS · FIELD NOTES</span><button type="button" class="inspection-done" data-close="interaction-modal">BACK TO SCENE</button></div></article></div>
     <div class="modal town-map-modal" id="town-map-modal" hidden><div class="modal-card town-map-card" role="dialog" aria-modal="true" aria-labelledby="town-map-title"><header><div><span class="map-eyebrow">COASTAL KARNATAKA · FIELD GUIDE</span><h2 id="town-map-title">Around the neighbourhood</h2></div><button data-close="town-map-modal" aria-label="Close map">×</button></header><p class="small-note map-intro">A growing map of familiar corners and places mentioned during the first week.</p><div class="town-map-layout"><div class="town-map-art" id="town-map-art" aria-label="Illustrated neighbourhood map"><div class="map-water"></div><div class="map-greenbelt"></div><div class="map-road map-road-main"></div><div class="map-road map-road-side"></div><div class="map-road map-road-lane"></div><span class="map-label map-label-north">NORTH</span><span class="map-label map-label-water">LAKE & GREENBELT</span><div id="town-map-pins"></div></div><aside class="map-location-panel"><span class="map-eyebrow">PLACE DETAILS</span><h3 id="map-location-name">Grandparents’ home</h3><span id="map-location-type" class="map-location-type">HOME</span><p id="map-location-description"></p><div class="map-current-note" id="map-current-note">YOU ARE HERE</div><button class="visit-location-button" id="visit-location-button" type="button" hidden>ENTER PLACE <span>→</span></button></aside></div><div class="map-directory-heading"><strong>PLACES IN THE FIRST WEEK</strong><span>Select a pin to learn more</span></div><div class="map-directory" id="map-directory"></div><p class="map-footnote">This is the first layer of the town map. Independent travel, enterable interiors and shop browsing will be built on top of this location system.</p></div></div>
@@ -179,11 +184,18 @@ function renderPeople(): void {
     card.className = 'person-entry';
     const heading = document.createElement('div');
     heading.className = 'person-heading';
+    const identity = document.createElement('div');
+    identity.className = 'person-identity';
+    const portrait = document.createElement('img');
+    portrait.className = 'person-portrait';
+    portrait.src = portraitAssets[person.key];
+    portrait.alt = person.name + ' portrait';
     const name = document.createElement('strong');
     name.textContent = person.name;
+    identity.append(portrait, name);
     const status = document.createElement('span');
     status.textContent = relationshipLabel(person.key);
-    heading.append(name, status);
+    heading.append(identity, status);
     const role = document.createElement('p');
     role.className = 'small-note';
     role.textContent = person.role;
@@ -322,7 +334,14 @@ function render(): void {
     character.dataset.pose = presentation.pose ?? 'standing';
     character.dataset.speaker = beat.speaker.toLowerCase().replace(/[^a-z0-9]+/g, '-');
     $('#character-name').textContent = beat.speaker;
+    const activePerson = characters.find(person => beat.speaker.toLowerCase().includes(person.key));
+    const portraitImage = $('#character-portrait') as HTMLImageElement;
+    portraitImage.hidden = !activePerson;
+    portraitImage.alt = activePerson ? activePerson.name + ' portrait' : '';
+    $('#portrait-initial').hidden = !!activePerson;
     $('#portrait-initial').textContent = beat.speaker.charAt(0);
+    if (activePerson) portraitImage.src = portraitAssets[activePerson.key];
+    character.classList.toggle('has-portrait', !!activePerson);
     character.classList.remove('character-enter');
     void character.offsetWidth;
     character.classList.add('character-enter');
