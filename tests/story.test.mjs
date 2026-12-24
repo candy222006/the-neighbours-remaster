@@ -523,4 +523,6 @@ test('phone messages and contacts unlock from authored story encounters and pers
   assert.match(source, /function renderPhone\(\): void/);
   assert.match(source, /contact\.flag/);
   assert.match(storySource, /I’ll add you to the lane WhatsApp group/);
+  assert.match(storySource, /enterFlags: \["joined-lane-group"\]/);
+  assert.match(source, /requiresFlag: 'joined-lane-group'/);
 });
