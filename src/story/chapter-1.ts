@@ -21,7 +21,7 @@ export const chapterOneStory: Story = {
   grandmother: {
     speaker: 'Saraswathi',
     background: 'veranda',
-    text: 'ಅಯ್ಯೋ, ಬಂದ್ಯಾ! ಬಾ ಕಣೋ, ಒಳಗೆ ಬಾ. ತುಂಬಾ ಸುಸ್ತಾಗಿರಬೇಕು. (There you are! Come inside, you must be tired.)',
+    text: 'ಅಯ್ಯೋ, ಬಂದ್ಯಾ! ಬಾ ಕಣೋ, ಒಳಗೆ ಬಾ. You must be ತುಂಬಾ ಸುಸ್ತಾಗಿರಬೇಕು after that journey.',
     choices: [
       { label: 'Smile and greet her warmly.', next: 'warm-reply' },
       { label: 'Tease her about worrying.', next: 'tease-reply' }
@@ -31,7 +31,7 @@ export const chapterOneStory: Story = {
     speaker: 'Candy',
     background: 'veranda',
     next: 'grandfather',
-    text: 'ನಿಮ್ಮನ್ನ ನೋಡಿದ್ದು ತುಂಬಾ ಖುಷಿಯಾಯ್ತು, ಅಜ್ಜಿ. (It’s really good to see you, Ajji.) I give her a quick hug.'
+    text: 'ನಿಮ್ಮನ್ನ ನೋಡಿದ್ದು ತುಂಬಾ ಖುಷಿಯಾಯ್ತು, ಅಜ್ಜಿ. Really missed this place. I give her a quick hug.'
   },
   'tease-reply': {
     speaker: 'Candy',
@@ -42,7 +42,7 @@ export const chapterOneStory: Story = {
   grandfather: {
     speaker: 'Srinivasa',
     background: 'veranda',
-    text: 'ಹೌದಾ, ಮಹಾರಾಯ ಬಂದಿದ್ದಾನೆ! ಪ್ರಯಾಣ ಹೇಗಿತ್ತು? (Ah, the important man has arrived! How was the journey?)',
+    text: 'ಹೌದಾ, ಮಹಾರಾಯ ಬಂದಿದ್ದಾನೆ! ದೊಡ್ಡ ಮನುಷ್ಯ ಬಂದ ಹಾಗೆ ಇದೆ. How was the journey, maga?',
     choices: [
       { label: '“Not bad, Ajja. The roads were busy.”', next: 'road-reply' },
       { label: '“ಸ್ವಲ್ಪ ಟ್ರಾಫಿಕ್ ಇತ್ತು. Otherwise, fine.”', next: 'traffic-reply' }
@@ -52,7 +52,7 @@ export const chapterOneStory: Story = {
     speaker: 'Srinivasa',
     background: 'living-room',
     next: 'inside',
-    text: 'ರಸ್ತೆ ಚೆನ್ನಾಗಿದೆ ಈಗ. ಜನರ ಡ್ರೈವಿಂಗ್ ಮಾತ್ರ ಸುಧಾರಿಸಿಲ್ಲ. (The road is better now. The driving hasn’t improved.) He folds his newspaper and steps aside.'
+    text: 'ರಸ್ತೆ ಚೆನ್ನಾಗಿದೆ ಈಗ. Road is better, but ಜನರ driving ಮಾತ್ರ ಇನ್ನೂ ಸುಧಾರಿಸಿಲ್ಲ. He folds his newspaper and steps aside.'
   },
   'traffic-reply': {
     speaker: 'Srinivasa',
@@ -69,7 +69,7 @@ export const chapterOneStory: Story = {
   room: {
     speaker: 'Saraswathi',
     background: 'living-room',
-    text: 'ನಿನ್ನ ರೂಮ್ ಮೇಲ್ಗಡೆ ಇದೆ. ಹೋಗಿ ಫ್ರೆಶ್ ಆಗು. ಆಮೇಲೆ ಕಾಫಿ ಕುಡಿಯೋಣ. (Your room is upstairs. Go freshen up; then we’ll have coffee.)',
+    text: 'ನಿನ್ನ room ಮೇಲ್ಗಡೆ ಇದೆ. Go freshen up, ಆಮೇಲೆ ಕಾಫಿ ಕುಡಿಯೋಣ.',
     choices: [
       { label: '“ಸರಿ ಅಜ್ಜಿ, ಐದು ನಿಮಿಷ.”', next: 'settle-room' },
       { label: '“ಮೊದಲು ಕಾಫಿ, ಆಮೇಲೆ ರೂಮ್!”', next: 'coffee-first' }
@@ -91,7 +91,7 @@ export const chapterOneStory: Story = {
     speaker: 'Srinivasa',
     background: 'veranda',
     effect: 'breeze',
-    text: 'ಇಲ್ಲಿ ಕೂತ್ಕೋ. ಸಂಜೆ ಹೊತ್ತಿಗೆ ಈ ಜಾಗ ಚೆನ್ನಾಗಿರುತ್ತೆ. (Sit here. This place is lovely in the evening.)',
+    text: 'ಇಲ್ಲಿ ಕೂತ್ಕೋ. Evening ಹೊತ್ತಿಗೆ ಈ ಜಾಗ ತುಂಬಾ ಚೆನ್ನಾಗಿರುತ್ತೆ.',
     choices: [
       { label: 'Ask what has changed in the neighbourhood.', next: 'town-changes' },
       { label: 'Ask about the people living nearby.', next: 'neighbours' },
@@ -119,7 +119,7 @@ export const chapterOneStory: Story = {
   dinner: {
     speaker: 'Saraswathi',
     background: 'living-room',
-    text: 'ಇನ್ನೂ ಸ್ವಲ್ಪ ತಗೋ. ಇಷ್ಟು ಕಡಿಮೆ ತಿಂದರೆ ಹೇಗೆ? (Take a little more. How can you eat so little?)',
+    text: 'ಇನ್ನೂ ಸ್ವಲ್ಪ ತಗೋ. ಇಷ್ಟು ಕಡಿಮೆ ತಿಂದರೆ ಹೇಗೆ? You barely touched the sambar!',
     choices: [
       { label: '“ಅಜ್ಜಿ, ಸಾಕು! ಹೊಟ್ಟೆ ತುಂಬಿದೆ.”', next: 'dinner-full' },
       { label: '“ಸ್ವಲ್ಪ ಇನ್ನೂ ಹಾಕಿ.”', next: 'dinner-more' }
@@ -146,7 +146,7 @@ export const chapterOneStory: Story = {
   'tuesday-breakfast': {
     speaker: 'Saraswathi',
     background: 'living-room',
-    text: 'ಎದ್ದೆಯಾ? ಬಾ, ತಿಂಡಿ ತಿನ್ನು. ಅಂಗಡಿಯಿಂದ ಎರಡು ವಸ್ತು ತರಬೇಕು. (You’re up? Come have breakfast. I need two things from the shop.)',
+    text: 'ಎದ್ದೆಯಾ? ಬಾ, ತಿಂಡಿ ತಿನ್ನು. Breakfast ಮಾಡ್ಕೊಂಡು ಅಂಗಡಿಯಿಂದ ಎರಡು ವಸ್ತು ತರಬೇಕು.',
     choices: [
       { label: 'Take the shopping list.', next: 'tuesday-lane' },
       { label: 'Offer to go without the list.', next: 'tuesday-lane' },
@@ -169,7 +169,7 @@ export const chapterOneStory: Story = {
   'tuesday-shop': {
     speaker: 'Shopkeeper',
     background: 'shop',
-    text: 'ಓಹೋ, ರಾವ್ ಅವರ ಮೊಮ್ಮಗನಾ? ಚಿಕ್ಕವನಿದ್ದಾಗ ಬಿಸ್ಕತ್ ಡಬ್ಬಿಗಳನ್ನೇ ನೋಡ್ತಿದ್ದೆ! (Oh, Srinivasa’s grandson? When you were little, you only looked at the biscuit jars!)',
+    text: 'ಓಹೋ, ರಾವ್ ಅವರ ಮೊಮ್ಮಗನಾ? ಚಿಕ್ಕವನಿದ್ದಾಗ biscuit ಡಬ್ಬಿಗಳನ್ನೇ ನೋಡ್ತಿದ್ದೆ! Still the same, ah?',
     choices: [
       { label: '“That still sounds like me.”', next: 'tuesday-shop-chat' },
       { label: '“ನಿಮಗೆ ಇನ್ನೂ ನೆನಪಿದೆಯಾ?” (You still remember?)', next: 'tuesday-shop-chat' }
@@ -185,7 +185,7 @@ export const chapterOneStory: Story = {
     speaker: 'Tea-stall owner',
     background: 'tea-stall',
     effect: 'steam',
-    text: 'ಚಹಾ ಬೇಕಾ? ಸಕ್ಕರೆ ಕಡಿಮೆಯಾ? (Tea? Less sugar?)',
+    text: 'ಚಹಾ ಬೇಕಾ? Sugar ಕಡಿಮೆಯಾ, ಜಾಸ್ತಿಯಾ?',
     choices: [
       { label: '“ಹೌದು, ಒಂದು ಚಹಾ. ಸಕ್ಕರೆ ಸ್ವಲ್ಪ ಕಡಿಮೆ.”', next: 'tuesday-regulars' },
       { label: '“ಬೇಡ, ಧನ್ಯವಾದ. ಮನೆಗೆ ಹೋಗಬೇಕು.”', next: 'tuesday-ananya' }
@@ -202,7 +202,7 @@ export const chapterOneStory: Story = {
     speaker: 'Ananya',
     background: 'ananya-garden',
     effect: 'breeze',
-    text: 'ಹಾಯ್! ನೀನು ಶ್ರೀನಿವಾಸ ಅಂಕಲ್ ಅವರ ಮೊಮ್ಮಗ ಅಲ್ವಾ? ನಾನು ಅನನ್ಯ. (Hi! You’re Srinivasa uncle’s grandson, right? I’m Ananya.)',
+    text: 'ಹಾಯ್! ನೀನು Srinivasa uncle ಅವರ ಮೊಮ್ಮಗ ಅಲ್ವಾ? I'm Ananya. ನಿನ್ನ ಹೆಸರು?',
     choices: [
       { label: '“Yeah. Candy. Still getting used to the place.”', next: 'tuesday-ananya-bye', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Their first proper introduction in the neighbourhood.' }] },
       { label: '“ಹೌದು. ನಿಮ್ಮನ್ನು ಹಿಂದೆ ನೋಡಿದ ನೆನಪಿದೆ.” (Yes. I think I’ve seen you before.)', next: 'tuesday-ananya-bye', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.' }] }
@@ -212,7 +212,7 @@ export const chapterOneStory: Story = {
     speaker: 'Ananya',
     background: 'ananya-garden',
     next: 'tuesday-end',
-    text: 'ಚೆನ್ನಾಗಿದೆ. ಆರಾಮಾಗಿ ಹೊಂದಿಕೊಳ್ಳು. ಈಗ ಸ್ವಲ್ಪ ಕೆಲಸ ಇದೆ, ಮತ್ತೆ ಸಿಗೋಣ. (That’s nice. Settle in at your own pace. I have a little work to finish; see you around.) She shifts the parcel in her arms and gives me a friendly smile. No long introduction, no awkward attempt to keep me there.'
+    text: 'ಚೆನ್ನಾಗಿದೆ. ಆರಾಮಾಗಿ ಹೊಂದಿಕೊಳ್ಳು. Take your time, okay? ಈಗ ಸ್ವಲ್ಪ ಕೆಲಸ ಇದೆ, ಮತ್ತೆ ಸಿಗೋಣ. She shifts the parcel in her arms and gives me a friendly smile. No long introduction, no awkward attempt to keep me there.'
   },
   'tuesday-end': {
     speaker: 'Narration',
@@ -228,7 +228,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'WEDNESDAY',
     period: 'MORNING',
-    text: 'ಇವತ್ತು ಸ್ವಲ್ಪ ಬಿಡುವಿದೆಯಾ? ಮನೆಲ್ಲೇ ಕೂತಿರಬೇಡ. ಹೊರಗೆ ಹೋಗಿ ಬಾ. (Are you free today? Don’t sit indoors all day. Go out for a bit.)',
+    text: 'ಇವತ್ತು ಸ್ವಲ್ಪ free ಇದೆಯಾ? ಮನೆಲ್ಲೇ ಕೂತಿರಬೇಡ. Go out, ಸ್ವಲ್ಪ walk ಮಾಡಿ ಬಾ.',
     choices: [
       { label: 'Take a walk along the green path.', next: 'wednesday-path' },
       { label: 'Head towards the small town square.', next: 'wednesday-square' },
@@ -279,7 +279,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'WEDNESDAY',
     period: 'LATE MORNING',
-    text: 'ಹಾಯ್. ನೀನು ಹೊಸದಾಗಿ ಬಂದಿದ್ದೀಯಾ? ಈ ಕಡೆ ಮೊದಲು ನೋಡಿದ ನೆನಪಿಲ್ಲ. (Hi. Are you new around here? I don’t remember seeing you here before.)',
+    text: 'ಹಾಯ್. ನೀನು ಹೊಸದಾಗಿ ಬಂದಿದ್ದೀಯಾ? ಈ ಕಡೆ ಮೊದಲು ನೋಡಿದ ನೆನಪಿಲ್ಲ. I don't think we've met.',
     choices: [
       { label: '“I’m staying with Srinivasa and Saraswathi.”', next: 'wednesday-meera-intro' },
       { label: '“ಹೌದು, ಕೆಲವು ದಿನಗಳ ಹಿಂದೆ ಬಂದೆ.” (Yes, I arrived a few days ago.)', next: 'wednesday-meera-intro' }
@@ -299,7 +299,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     day: 'WEDNESDAY',
     period: 'LATE MORNING',
-    text: 'ನಾನು ಮೀರಾ. ಇಲ್ಲೇ ಹತ್ತಿರ ಇರುತ್ತೇನೆ. ಫೋಟೋಗ್ರಫಿ ಕೆಲಸ ಮಾಡ್ತೀನಿ. (I’m Meera. I live nearby. I work in photography.)',
+    text: 'ನಾನು ಮೀರಾ. I live just nearby. Photography ಕೆಲಸ ಮಾಡ್ತೀನಿ, mostly freelance.',
     choices: [
       { label: 'Ask what she was photographing.', next: 'wednesday-meera-photo', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Meera shares a photograph of flowers caught in a patch of afternoon light.' }] },
       { label: 'Introduce yourself and keep it brief.', next: 'wednesday-meera-brief', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'A brief introduction before Meera heads back to work.' }] }
@@ -319,7 +319,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'LATE MORNING',
     next: 'wednesday-meera-close',
-    text: 'ಸರಿ, ಮತ್ತೆ ಸಿಗೋಣ. ಈ ದಾರಿ ಸಂಜೆ ಹೊತ್ತಿಗೆ ಇನ್ನೂ ಚೆನ್ನಾಗಿರುತ್ತೆ. (All right, see you around. This path is even nicer in the evening.) She slips the camera strap over her shoulder.'
+    text: 'ಸರಿ, ಮತ್ತೆ ಸಿಗೋಣ. Evening ಹೊತ್ತಿಗೆ ಈ ದಾರಿ ಇನ್ನೂ ಚೆನ್ನಾಗಿರುತ್ತೆ. The light is lovely then. She slips the camera strap over her shoulder.'
   },
   'wednesday-meera-close': {
     speaker: 'Meera',
@@ -386,7 +386,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'Candy, ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗ್ತೀಯಾ? ಕಾಫಿ ಪುಡಿ ಮುಗಿದಿದೆ. ಇನ್ನೂ ಎರಡು ಸಾಮಾನು ಬೇಕು. (Would you go to the market? We’re out of coffee powder, and there are two other things.)',
+    text: 'Candy, ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗ್ತೀಯಾ? Coffee powder ಮುಗಿದಿದೆ. ಇನ್ನೂ ಎರಡು ಸಾಮಾನು ಬೇಕು, list ಮಾಡಿಕೊಡ್ತೀನಿ.',
     choices: [
       { label: 'Offer to go now.', next: 'thursday-market' },
       { label: 'Ask Ajji to write everything down first.', next: 'thursday-list' },
@@ -399,7 +399,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market',
-    text: 'ಅಯ್ಯೋ, ಬರೀತೀನಿ ಬಿಡು. ಕಾಫಿ ಪುಡಿ, ಬೆಲ್ಲ, ಸಾಸಿವೆ. ಮರೆತ್ಬಿಡಬೇಡ! (All right, I’ll write it down. Coffee powder, jaggery, mustard seeds. Don’t forget!) She adds one more item after handing me the list.'
+    text: 'ಅಯ್ಯೋ, ಬರೀತೀನಿ ಬಿಡು. Coffee powder, ಬೆಲ್ಲ, ಸಾಸಿವೆ. Don't forget, ಆಯ್ತಾ? She adds one more item after handing me the list.'
   },
   'thursday-route': {
     speaker: 'Srinivasa',
@@ -556,7 +556,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'MORNING',
-    text: 'ಇವತ್ತು ಯಾವ ಪ್ಲಾನ್ ಇಲ್ಲವಾ? ಹಾಗಿದ್ರೆ ಆರಾಮಾಗಿ ಇರು. ಆದರೆ ಬೆಳಗ್ಗೆಯೇ ಫೋನ್ ಹಿಡ್ಕೊಂಡು ಮಲಗಬೇಡ. (No plans today? Then take it easy. But don’t spend the whole morning lying around with your phone.)',
+    text: 'ಇವತ್ತು ಯಾವ plan ಇಲ್ಲವಾ? ಹಾಗಿದ್ರೆ ಆರಾಮಾಗಿ ಇರು. But ಬೆಳಗ್ಗೆಯೇ phone ಹಿಡ್ಕೊಂಡು ಮಲಗಬೇಡ, ಸ್ವಲ್ಪ ಹೊರಗೆ ಹೋಗು.',
     choices: [
       { label: 'Spend some time reading with Ajja.', next: 'friday-reading' },
       { label: 'Help Ajji with the garden.', next: 'friday-garden' },
@@ -678,7 +678,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: 'ಚಹಾ ಕುಡಿ. ಹೊರಗೆ ಜನ ಸೇರುತ್ತಿದ್ದಾರೆ. ಹೋಗಬೇಕು ಅನಿಸಿದರೆ ಈಗ ಹೋಗಬಹುದು. (Have your tea. People are gathering outside. If you feel like joining, you can go now.)',
+    text: 'ಚಹಾ ಕುಡಿ. ಹೊರಗೆ ಜನ ಸೇರುತ್ತಿದ್ದಾರೆ. Feel like joining ಅಂದ್ರೆ ಈಗ ಹೋಗಬಹುದು.',
     choices: [
       { label: 'Go early and see what needs doing.', next: 'saturday-arrival' },
       { label: 'Help Ajji pack the supplies first.', next: 'saturday-supplies' },
@@ -724,7 +724,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: 'Candy! Good timing. We’re splitting into small groups. ಏನು ಮಾಡ್ತೀಯಾ? (What would you like to do?)',
+    text: 'Candy! Good timing. We’re splitting into small groups. ಯಾವ group ಸೇರ್ತೀಯಾ?',
     choices: [
       { label: 'Help Ananya sort and label the saplings.', next: 'saturday-ananya', effects: [{ character: 'ananya', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Ananya organise and label the saplings during the neighbourhood morning.' }] },
       { label: 'Help Meera take a few before-and-after photographs.', next: 'saturday-meera', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Candy helped Meera document the neighbourhood clean-up.' }] },
@@ -769,7 +769,7 @@ export const chapterOneStory: Story = {
     effect: 'steam',
     day: 'SATURDAY',
     period: 'AFTERNOON',
-    text: 'ಆಯ್ತು, ಈಗ ಕೆಲಸ ಸಾಕು. ಮೊದಲು ಚಹಾ ಕುಡಿ. (All right, that’s enough work. Have some tea first.)',
+    text: 'ಆಯ್ತು, ಈಗ ಕೆಲಸ ಸಾಕು. First things first—ಚಹಾ ಕುಡಿ.',
     choices: [
       { label: 'Join the group and listen to the conversation.', next: 'saturday-chat' },
       { label: 'Find a quieter spot with a cup of tea.', next: 'saturday-quiet' }
@@ -805,7 +805,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'SUNDAY',
     period: 'MORNING',
-    text: 'ಇವತ್ತು ಭಾನುವಾರ. ಬೆಳಗ್ಗೆ ಏನಾದರೂ ಹೊರಗೆ ಹೋಗೋಣವಾ? ಕೆರೆಯ ಕಡೆ ಚೆನ್ನಾಗಿರುತ್ತೆ. (It’s Sunday. Shall we go out somewhere this morning? It’s nice by the lake.)',
+    text: 'ಇವತ್ತು Sunday. ಬೆಳಗ್ಗೆ ಏನಾದರೂ ಹೊರಗೆ ಹೋಗೋಣವಾ? ಕೆರೆಯ ಕಡೆ ಚೆನ್ನಾಗಿರುತ್ತೆ, weather ಕೂಡ ಒಳ್ಳೆಯಾಗಿದೆ.',
     choices: [
       { label: 'Go to the lake with Ajja and Ajji.', next: 'sunday-family' },
       { label: 'Go on your own and take your time.', next: 'sunday-solo' },
@@ -853,7 +853,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'EVENING',
-    text: 'ಹಾಗಾದರೆ, ಈ ವಾರ ಹೇಗಿತ್ತು? ಊರು ಸ್ವಲ್ಪ ಪರಿಚಯ ಆಯ್ತಾ? (So, how was this week? Is the town feeling a little more familiar?)',
+    text: 'ಹಾಗಾದರೆ, ಈ ವಾರ ಹೇಗಿತ್ತು? ಊರು ಸ್ವಲ್ಪ familiar ಆಯ್ತಾ? Slowly ಎಲ್ಲವೂ ಪರಿಚಯ ಆಗ್ತಿದೆಯಾ?',
     choices: [
       { label: '“I’m starting to recognise the place—and the people.”', next: 'sunday-close-people' },
       { label: '“I liked having a few quiet days.”', next: 'sunday-close-quiet' },
