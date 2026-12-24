@@ -440,3 +440,37 @@ test('Tuesday tea-stall visit can resurface as a Saturday community callback', (
   assert.equal(story['saturday-tea-stall-callback'].next, 'saturday-team');
   assert.ok(story['saturday-tea-stall-callback'].text.length > 400, 'the callback should be a substantive scene');
 });
+
+test('economy purchases validate funds, update inventory and preserve a transaction ledger', async () => {
+  const source = await readFile(new URL('../src/story/economy.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { EconomyState, StoreItem } from './types';", '');
+  const economy = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  let state = economy.createEconomyState(100);
+  const purchase = economy.purchaseStoreItem(state, 'parle-g', 2);
+  assert.equal(purchase.ok, true);
+  state = purchase.state;
+  assert.equal(state.wallet, 80);
+  assert.equal(state.inventory['parle-g'], 2);
+  assert.equal(state.transactions.length, 1);
+  assert.equal(state.transactions[0].amount, -20);
+  assert.equal(state.transactions[0].balanceAfter, 80);
+
+  const tooExpensive = economy.purchaseStoreItem(state, 'tea-powder', 2);
+  assert.equal(tooExpensive.ok, false);
+  assert.equal(tooExpensive.reason, 'insufficient-funds');
+  assert.equal(tooExpensive.state, state);
+  assert.equal(state.wallet, 80);
+
+  assert.equal(economy.purchaseStoreItem(state, 'unknown', 1).reason, 'unknown-item');
+  assert.equal(economy.purchaseStoreItem(state, 'soap', 0).reason, 'invalid-quantity');
+  state = economy.recordIncome(state, 50, 'Neighbourhood errand');
+  assert.equal(state.wallet, 130);
+  assert.equal(state.transactions.at(-1).amount, 50);
+
+  const restored = economy.normalizeEconomyState(state);
+  assert.deepEqual(restored, state);
+  assert.equal(economy.normalizeEconomyState({ wallet: -500, inventory: { 'fake-item': 900, soap: -1 } }).wallet, 0);
+  assert.deepEqual(economy.normalizeEconomyState({ wallet: 10, inventory: { 'fake-item': 900 } }).inventory, {});
+});
