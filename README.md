@@ -1,8 +1,8 @@
-# THE NEIGHBOURS
+# THE NEIGHBOURS REMASTER
 
-A contemporary life simulation and visual-novel RPG set in a fictional coastal Karnataka town.
+A contemporary life simulation and character-driven RPG set in a fictional coastal Karnataka town.
 
-This is the clean production home for the remaster. The original `the-neighbours` repository remains untouched as a legacy reference; useful systems and assets may be reviewed and selectively carried forward.
+This repository is the sole home of the new game. It is an independent project being designed and implemented from scratch. All code, story, systems, art direction and assets created for this game belong here.
 
 ## Principles
 - Android-first, portrait-friendly and offline-capable.
@@ -11,6 +11,7 @@ This is the clean production home for the remaster. The original `the-neighbours
 - Character-led storytelling and relationships that develop gradually.
 - NPCs have independent routines, responsibilities and relationships.
 - Cohesive visual direction, maintainable systems and quality over arbitrary quotas.
+- No inherited implementation or assets: build and approve each part for this project.
 
 ## Documentation
 - [Game design](docs/GAME-DESIGN.md)
@@ -30,7 +31,5 @@ android/          Android WebView wrapper and build configuration
 .github/          Automation and build workflows
 ```
 
-The production stack will be finalized after a focused audit of the legacy repository. No legacy files are copied blindly.
-
 ## Status
-**Phase 0 — Foundation.** Repository and design documentation are being established. No playable build is claimed yet.
+**Phase 0 — Foundation.** The repository and initial design documentation exist. The application and playable game have not been implemented yet.
