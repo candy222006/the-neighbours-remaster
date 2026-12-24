@@ -489,3 +489,19 @@ test('Ravi Stores connects the tested economy to purchases, wallet, inventory an
   assert.match(main, /neighbours-remaster-save-v4/);
   assert.match(main, /store-buy-button/);
 });
+
+
+test('player bag exposes saved inventory, wallet and newest-first transaction history', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="inventory-button">BAG/);
+  assert.match(main, /id="inventory-modal"/);
+  assert.match(main, /function renderInventory\(\): void/);
+  assert.match(main, /state\.economy\.wallet\.toLocaleString\('en-IN'\)/);
+  assert.match(main, /Object\.entries\(state\.economy\.inventory\)/);
+  assert.match(main, /\[\.\.\.state\.economy\.transactions\]\.reverse\(\)/);
+  assert.match(main, /transaction\.balanceAfter\.toLocaleString\('en-IN'\)/);
+  assert.match(main, /\$\('#inventory-button'\)\.addEventListener\('click'/);
+  const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.match(css, /\.inventory-balance/);
+  assert.match(css, /\.inventory-transaction/);
+});
