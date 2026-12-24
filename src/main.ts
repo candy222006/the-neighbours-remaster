@@ -171,6 +171,7 @@ function render(): void {
     button.textContent = choice.label;
     button.addEventListener('click', () => {
       state.history.push(beat.speaker + ': ' + beat.text);
+      state.history.push('You chose: ' + choice.label);
       applyEffects(choice.effects);
       state.beatId = choice.next;
       save(true);
