@@ -272,7 +272,7 @@ export const chapterOneStory: Story = {
     text: "'Candy, okay. Nice to meet you properly.' She gives a quick nod, keeping one hand on the parcel so it does not slide. 'I’m in the middle of a small garden emergency, so forgive me if I’m not very sociable today. ಈ ಗಿಡಗಳಿಗೆ timing sense ಇಲ್ಲ.' A leaf has caught on her sleeve; she notices it and brushes it away."
   },
   "tuesday-ananya-task": {
-    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING", next: "tuesday-end",
+    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING", next: "tuesday-end", enterFlags: ["joined-lane-group"],
     text: "She sets the parcel down and checks the soil near a row of pots. 'ಇದಕ್ಕೆ ನೀರು ಹಾಕಿದ್ರೆ ಸಾಕು ಅಂತ ಅನಿಸ್ತು, but apparently I nearly drowned it.' Her phone lights up on the veranda table. She glances at the message, smiles to herself and turns it face down again. 'I’ll add you to the lane WhatsApp group, okay? Mostly water-supply notices and parcels delivered to the wrong house. Useful, occasionally noisy.' She taps out a quick invitation. 'Anyway, welcome back to the lane. If you need directions, ask Ajja. If you need the actual current version, ask someone under forty.' She laughs, then returns to the plants."
   },
   "wednesday-path-detail": {
