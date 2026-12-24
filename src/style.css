@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f4f0e7;
+  background: #17251f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+* { box-sizing: border-box; }
+html, body, #app { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { background: #17251f; }
+button { font: inherit; }
+
+.game-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  background: #17251f;
+}
+
+.topbar, .bottom-bar {
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  padding: 13px 20px;
+  background: rgba(20, 34, 28, 0.96);
+  letter-spacing: 0.11em;
+  font-size: 10px;
+  font-weight: 700;
+}
+.topbar { min-height: 48px; }
+.brand { font-family: Manrope, sans-serif; font-size: 12px; letter-spacing: 0.16em; }
+.brand span { color: #cda77d; }
+.location { display: flex; align-items: center; gap: 8px; color: #d6c9b6; }
+.live-dot { width: 6px; height: 6px; border-radius: 50%; background: #9ab18b; box-shadow: 0 0 9px #9ab18b; }
+.viewport { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; touch-action: none; }
+.game-canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.bottom-bar { min-height: 34px; color: #a7b1a5; font-size: 9px; }
+.crosshair {
+  position: absolute; z-index: 2; left: 50%; top: 50%; width: 5px; height: 5px;
+  border: 1px solid rgba(255,255,255,.8); border-radius: 50%; transform: translate(-50%, -50%);
+  pointer-events: none; opacity: .72;
+}
+.look-hint, .start-hint {
+  position: absolute; z-index: 3; left: 50%; bottom: 22px; transform: translateX(-50%);
+  padding: 9px 13px; border: 1px solid rgba(255,255,255,.16); border-radius: 30px;
+  color: #f1eadf; background: rgba(20,30,25,.72); font-size: 11px; white-space: nowrap;
+  pointer-events: none; transition: opacity .2s;
+}
+.hidden { opacity: 0; }
+.interaction {
+  position: absolute; z-index: 4; left: 50%; bottom: 62px; transform: translateX(-50%);
+  display: flex; align-items: center; gap: 18px; width: min(440px, calc(100% - 30px));
+  padding: 12px 14px; border: 1px solid rgba(245,230,207,.2); border-radius: 12px;
+  background: rgba(24,35,29,.91); box-shadow: 0 12px 34px rgba(0,0,0,.2);
+}
+.interaction[hidden] { display: none; }
+.interaction-copy { display: flex; flex: 1; flex-direction: column; gap: 4px; min-width: 0; }
+.interaction-copy strong { font-size: 12px; color: #f2d9b7; }
+.interaction-copy span { font-size: 11px; line-height: 1.4; color: #d5d7cc; }
+.interaction button, .mobile-interact {
+  border: 0; border-radius: 8px; padding: 10px 12px; background: #c69b70; color: #1e211c;
+  font-size: 10px; font-weight: 800; letter-spacing: .08em; white-space: nowrap;
+}
+.toast {
+  position: absolute; z-index: 5; top: 18px; left: 50%; transform: translate(-50%, -8px);
+  width: min(420px, calc(100% - 32px)); padding: 13px 16px; border-radius: 10px;
+  color: #f5eee2; background: rgba(24,35,29,.94); border: 1px solid rgba(245,230,207,.16);
+  font-size: 12px; line-height: 1.5; text-align: center; opacity: 0; pointer-events: none;
+  transition: opacity .2s, transform .2s;
+}
+.toast.visible { opacity: 1; transform: translate(-50%, 0); }
+.mobile-controls { display: none; }
+.mobile-controls.visible { display: block; }
+.movement-pad { position: absolute; z-index: 4; left: 17px; bottom: 18px; display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.movement-row { display: flex; gap: 5px; }
+.movement-pad button {
+  width: 43px; height: 43px; border: 1px solid rgba(255,255,255,.2); border-radius: 12px;
+  color: #f4eadb; background: rgba(27,42,34,.72); font-size: 15px; touch-action: none;
+}
+.mobile-interact { position: absolute; z-index: 4; right: 20px; bottom: 30px; min-width: 58px; min-height: 48px; }
+@media (max-width: 600px) {
+  .topbar { padding: 11px 13px; }
+  .brand { font-size: 10px; }
+  .location { font-size: 9px; }
+  .bottom-bar { padding: 10px 12px; font-size: 8px; }
+  .interaction { bottom: 91px; gap: 8px; padding: 10px; }
+  .interaction-copy span { font-size: 10px; }
+  .interaction button { padding: 10px 9px; }
+  .look-hint { bottom: 10px; font-size: 10px; }
+}
