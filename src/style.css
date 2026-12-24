@@ -339,3 +339,25 @@
 .store-finances strong{color:#f4d9ae;font:16px Georgia,serif;overflow-wrap:anywhere}
 .store-buy-button{margin-top:12px;padding:11px 16px;border:1px solid #e5c28f;color:#2d261b;background:#e5c28f;font-size:10px;font-weight:900;letter-spacing:.12em}
 .store-buy-button[hidden]{display:none}
+
+
+/* Persistent player bag and economy ledger. */
+.inventory-card{max-width:620px}
+.inventory-balance{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:16px 0;padding:15px 17px;background:#16231c;border:1px solid #cda77d55}
+.inventory-balance span,.inventory-section h3{color:#c4b49a;font-size:9px;font-weight:800;letter-spacing:.15em}
+.inventory-balance strong{color:#f4d9ae;font:26px Georgia,serif}
+.inventory-section{margin-top:18px}
+.inventory-section h3{margin:0 0 9px}
+.inventory-items,.inventory-transactions{display:grid;gap:7px}
+.inventory-item,.inventory-transaction{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;padding:11px 13px;background:#ffffff08;border:1px solid #ffffff12;color:#eee5d8}
+.inventory-item strong,.inventory-transaction strong{font:14px Georgia,serif}
+.inventory-item span{color:#e5c28f;font-weight:800}
+.inventory-transaction span{align-self:center;font-size:12px}
+.inventory-transaction strong{text-align:right}
+.inventory-transaction small{grid-column:1/-1;color:#9ca99b;font-size:10px}
+.inventory-transaction .is-income{color:#a9d2a9}
+.inventory-transaction .is-expense{color:#e8b48f}
+.inventory-empty{margin:0;padding:14px;color:#b9ad96;font:13px/1.6 Georgia,serif}
+.inventory-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;color:#9ca99b;font-size:8px;letter-spacing:.12em}
+.inventory-footer button{border:1px solid #cda77d;padding:10px 12px;color:#f0d0a8;background:#cda77d12;font-size:8px;font-weight:800;letter-spacing:.12em}
+@media(max-width:560px){.inventory-footer{align-items:flex-start;flex-direction:column}}
