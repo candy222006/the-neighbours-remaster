@@ -1,22 +1,21 @@
 # THE NEIGHBOURS REMASTER
 
-A contemporary life simulation and character-driven RPG set in a fictional coastal Karnataka town.
+A contemporary, character-driven 2D visual novel set in a fictional coastal Karnataka town.
 
-This repository is the sole home of the game. It is an independent project being designed and implemented from scratch. All code, story, systems, art direction and assets created for this game belong here.
+This repository is the sole home of the game. It is an independent project designed and implemented from scratch. All code, story, systems, art direction and assets created for this game belong here.
 
 ## Principles
 - Android-first, portrait-friendly and offline-capable.
-- A living, explorable neighbourhood rather than a menu-driven choice game.
-- Full 3D, first-person perspective; never show Candy as a third-person avatar.
+- 2D visual novel presentation: illustrated scenes, expressive character portraits, dialogue and meaningful choices.
 - Character-led storytelling and relationships that develop gradually.
-- NPCs have independent routines, responsibilities and relationships.
-- Cohesive visual direction, maintainable systems and quality over arbitrary quotas.
-- No inherited implementation or assets: build and approve each part for this project.
+- Characters have independent lives, responsibilities and boundaries.
+- Cohesive art direction, readable dialogue and quality over feature count.
+- No inherited implementation or assets.
 
 ## Technology
 - Vite for development and production builds.
-- TypeScript for application code.
-- Three.js for 3D rendering.
+- TypeScript for story and interface logic.
+- Lightweight DOM/CSS scene rendering.
 - Browser-first development, with Android WebView as the intended app host.
 
 ## Run locally
@@ -47,10 +46,10 @@ npm run preview
 docs/             Design, world, character and technical documentation
 art-bible/        Approved visual references and art direction
 public/           Runtime images, audio and fonts
-src/              Game application and simulation code
+src/              Game application and story code
 android/          Android WebView wrapper and build configuration
 .github/          Automation and build workflows
 ```
 
-## Status
-**Phase 1 — First playable environment.** The Vite/TypeScript/Three.js application shell and an initial greybox house scene are in the repository. This is an early development build; it has not yet been run through a verified production build or tested on a physical Android device.
+## Current status
+**Phase 1 — First playable visual-novel slice.** The previous 3D greybox has been replaced with a lightweight 2D VN shell. It includes an opening scene, dialogue, choices, history, text-size settings and local save/continue. Temporary scene artwork is a composition placeholder, not final character or background art. Build and Android-device validation are still pending.
