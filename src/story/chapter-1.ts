@@ -219,6 +219,166 @@ export const chapterOneStory: Story = {
     speaker: 'Narration',
     background: 'morning-lane',
     effect: 'breeze',
+    day: 'TUESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-morning',
     text: 'The walk back feels shorter. I have a shopping list in my hand, tea in my system, and one new name to remember. This neighbourhood is beginning to look less like a place I visit and more like somewhere I might actually stay.'
+  },
+  'wednesday-morning': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'WEDNESDAY',
+    period: 'MORNING',
+    text: 'ಇವತ್ತು ಸ್ವಲ್ಪ ಬಿಡುವಿದೆಯಾ? ಮನೆಲ್ಲೇ ಕೂತಿರಬೇಡ. ಹೊರಗೆ ಹೋಗಿ ಬಾ. (Are you free today? Don’t sit indoors all day. Go out for a bit.)',
+    choices: [
+      { label: 'Take a walk along the green path.', next: 'wednesday-path' },
+      { label: 'Head towards the small town square.', next: 'wednesday-square' },
+      { label: 'Ask Ajja what is nearby.', next: 'wednesday-ask' }
+    ]
+  },
+  'wednesday-ask': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'WEDNESDAY',
+    period: 'MORNING',
+    next: 'wednesday-path',
+    text: 'ಹಸಿರು ದಾರಿ ಹಿಡಿದು ಹೋಗು. ಕೆರೆಯ ಕಡೆ ಹೋಗುವ ಮೊದಲು ಒಂದು ಚಿಕ್ಕ ದಾರಿ ಬರುತ್ತೆ. ಅಲ್ಲಿ ಶಾಂತಿಯಾಗಿರುತ್ತೆ. (Take the green path. There’s a small lane before the route towards the lake. It’s quiet there.)'
+  },
+  'wednesday-path': {
+    speaker: 'Narration',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-meera',
+    text: 'The path follows the edge of a broad green strip behind the houses. A few people walk dogs; a woman waters potted plants near a low wall. The town is close enough to hear, but the trees soften the noise.'
+  },
+  'wednesday-square': {
+    speaker: 'Narration',
+    background: 'town-square',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-meera',
+    text: 'The small town square is more practical than picturesque: a bus stop, a pharmacy, a bakery, a photocopy shop and a few shaded benches. People cross it without making an occasion of it.'
+  },
+  'wednesday-meera': {
+    speaker: 'Narration',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    text: 'A woman crouches near the flowering hedge, adjusting the angle of a camera. She takes two photographs, checks the screen and notices me looking.',
+    choices: [
+      { label: 'Offer a small greeting.', next: 'wednesday-meera-hello' },
+      { label: 'Wait until she finishes.', next: 'wednesday-meera-wait' },
+      { label: 'Keep walking; maybe another time.', next: 'wednesday-meera-missed' }
+    ]
+  },
+  'wednesday-meera-hello': {
+    speaker: 'Meera',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    text: 'ಹಾಯ್. ನೀನು ಹೊಸದಾಗಿ ಬಂದಿದ್ದೀಯಾ? ಈ ಕಡೆ ಮೊದಲು ನೋಡಿದ ನೆನಪಿಲ್ಲ. (Hi. Are you new around here? I don’t remember seeing you here before.)',
+    choices: [
+      { label: '“I’m staying with Srinivasa and Saraswathi.”', next: 'wednesday-meera-intro' },
+      { label: '“ಹೌದು, ಕೆಲವು ದಿನಗಳ ಹಿಂದೆ ಬಂದೆ.” (Yes, I arrived a few days ago.)', next: 'wednesday-meera-intro' }
+    ]
+  },
+  'wednesday-meera-wait': {
+    speaker: 'Meera',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-meera-intro',
+    text: 'She lowers the camera and gives me an easy smile. “ಒಂದು ನಿಮಿಷ ಆಯ್ತಾ? ಸಾರಿ, ಬೆಳಕು ಬದಲಾಗ್ತಿತ್ತು.” (Was that a minute? Sorry, the light was changing.)'
+  },
+  'wednesday-meera-intro': {
+    speaker: 'Meera',
+    background: 'green-path',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    text: 'ನಾನು ಮೀರಾ. ಇಲ್ಲೇ ಹತ್ತಿರ ಇರುತ್ತೇನೆ. ಫೋಟೋಗ್ರಫಿ ಕೆಲಸ ಮಾಡ್ತೀನಿ. (I’m Meera. I live nearby. I work in photography.)',
+    choices: [
+      { label: 'Ask what she was photographing.', next: 'wednesday-meera-photo' },
+      { label: 'Introduce yourself and keep it brief.', next: 'wednesday-meera-brief' }
+    ]
+  },
+  'wednesday-meera-photo': {
+    speaker: 'Meera',
+    background: 'green-path',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-meera-close',
+    text: 'ಈ ಹೂವಿನ ಮೇಲೆ ಬೆಳಕು ಬೀಳೋ ರೀತಿ ಚೆನ್ನಾಗಿತ್ತು. ಸ್ವಲ್ಪ ಹೊತ್ತು ಮಾತ್ರ ಇರುತ್ತೆ. (The way the light falls on these flowers was lovely. It only lasts a little while.) She shows me the picture. It is mostly light and colour, with the flowers barely in focus.'
+  },
+  'wednesday-meera-brief': {
+    speaker: 'Meera',
+    background: 'green-path',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-meera-close',
+    text: 'ಸರಿ, ಮತ್ತೆ ಸಿಗೋಣ. ಈ ದಾರಿ ಸಂಜೆ ಹೊತ್ತಿಗೆ ಇನ್ನೂ ಚೆನ್ನಾಗಿರುತ್ತೆ. (All right, see you around. This path is even nicer in the evening.) She slips the camera strap over her shoulder.'
+  },
+  'wednesday-meera-close': {
+    speaker: 'Meera',
+    background: 'green-path',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-afternoon',
+    text: 'ನಿನ್ನ ಹೆಸರು? Candy? ಸರಿ, ನೆನಪಿಟ್ಟುಕೊಳ್ತೀನಿ. (Your name? Candy? All right, I’ll remember.) She checks the time on her phone. “ನಾನು ಹೋಗಬೇಕು. ಫೋಟೋ ಕಳಿಸಬೇಕು.” (I should go. I have to send these photos.) The conversation ends naturally, with no attempt to stretch it.'
+  },
+  'wednesday-meera-missed': {
+    speaker: 'Narration',
+    background: 'green-path',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-afternoon',
+    text: 'I leave her to her photographs. There will be other chances to say hello. The path bends towards the main road, where the town is beginning to get busy.'
+  },
+  'wednesday-afternoon': {
+    speaker: 'Narration',
+    background: 'town-square',
+    day: 'WEDNESDAY',
+    period: 'AFTERNOON',
+    next: 'wednesday-evening',
+    text: 'The afternoon passes without a plan. I pick up a few things, walk past the bus stop and recognise the turn towards the tea stall. Small landmarks are starting to stick.'
+  },
+  'wednesday-evening': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'WEDNESDAY',
+    period: 'EVENING',
+    text: 'ಇವತ್ತು ಹೊರಗೆ ಹೋಗಿದ್ದೆಯಾ? ಏನಾದರೂ ಹೊಸದಾಗಿ ನೋಡಿದಿಯಾ? (You went out today? See anything new?)',
+    choices: [
+      { label: 'Tell him about Meera.', next: 'wednesday-tell-meera' },
+      { label: 'Just say you explored a little.', next: 'wednesday-quiet' }
+    ]
+  },
+  'wednesday-tell-meera': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'WEDNESDAY',
+    period: 'EVENING',
+    next: 'wednesday-end',
+    text: 'ಅವಳಾ? ಮೀರಾ ಒಳ್ಳೆಯ ಹುಡುಗಿ. ಯಾವಾಗಲೂ ಕ್ಯಾಮೆರಾ ಹಿಡ್ಕೊಂಡೇ ಓಡಾಡ್ತಿರ್ತಾಳೆ. (Her? Meera’s a good person. She’s always walking around with that camera.) He says it as a passing observation, not a biography.'
+  },
+  'wednesday-quiet': {
+    speaker: 'Saraswathi',
+    background: 'veranda',
+    day: 'WEDNESDAY',
+    period: 'EVENING',
+    next: 'wednesday-end',
+    text: 'ಚೆನ್ನಾಗಿದೆ. ನಿಧಾನವಾಗಿ ಊರು ಪರಿಚಯ ಆಗುತ್ತೆ. (That’s good. You’ll get to know the town gradually.) She asks whether I want coffee.'
+  },
+  'wednesday-end': {
+    speaker: 'Narration',
+    background: 'living-room',
+    day: 'WEDNESDAY',
+    period: 'NIGHT',
+    text: 'By the third evening, I have a few more landmarks in my head. A quiet path, a small square, and a photographer who seems to notice details most people walk past.'
   }
 };
