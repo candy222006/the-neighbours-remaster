@@ -1,26 +1,9 @@
 import './style.css';
 
-type Choice = { label: string; next: string };
-type Beat = {
-  speaker: string;
-  text: string;
-  background: 'arrival' | 'veranda' | 'living-room';
-  next?: string;
-  choices?: Choice[];
-};
+import { chapterOneStory } from './story/chapter-1';
+import type { Beat } from './story/types';
 
-const story: Record<string, Beat> = {
-  arrival: { speaker: 'Narration', background: 'arrival', next: 'gate', text: 'The last stretch of road is narrower than you remember. Rain trees lean over the quiet lane, their leaves still dripping from an afternoon shower. Somewhere nearby, a pressure cooker whistles. A scooter passes, then the neighbourhood settles again.' },
-  gate: { speaker: 'Narration', background: 'arrival', next: 'grandmother', text: 'Your grandparents’ house appears behind its low compound wall: familiar red roof tiles, a shaded veranda, and the same old mango tree. You have visited before, of course. But usually only for a few days. This time, you are staying.' },
-  grandmother: { speaker: 'Saraswathi', background: 'veranda', text: 'There you are! I was beginning to think the driver had taken the scenic route. Come inside, kanna. You must be hungry.', choices: [{ label: 'Smile and take her hand.', next: 'warm-reply' }, { label: '“I just got here, Paati. Give me a minute!”', next: 'tease-reply' }] },
-  'warm-reply': { speaker: 'Saraswathi', background: 'veranda', next: 'inside', text: 'She gives your hand a fond squeeze, then looks you over as if checking that you have arrived in one piece. “Good. Your room is ready. I changed the bedsheets this morning.”' },
-  'tease-reply': { speaker: 'Saraswathi', background: 'veranda', next: 'inside', text: '“A minute, he says!” She laughs and steps aside. “You can have your minute after coffee. Come, come.”' },
-  inside: { speaker: 'Narration', background: 'living-room', next: 'grandfather', text: 'The house smells of filter coffee, sandalwood soap and the faint dampness that follows the monsoon. The furniture is familiar, but the little details have changed. A new calendar hangs beside the kitchen. Your grandfather’s walking stick rests near the door.' },
-  grandfather: { speaker: 'Srinivasa', background: 'living-room', text: '“Ah, the city fellow has arrived.” Your grandfather lowers his newspaper, peering over his glasses. “Come sit. Tell me how things are.”', choices: [{ label: 'Sit beside him and catch up.', next: 'sit' }, { label: 'Ask where you can put your bags first.', next: 'bags' }] },
-  sit: { speaker: 'Srinivasa', background: 'living-room', next: 'settle', text: 'He folds the newspaper and makes room beside him. The conversation begins with the usual questions, but soon wanders into stories about the town and people you barely remember.' },
-  bags: { speaker: 'Saraswathi', background: 'living-room', next: 'settle', text: '“Your room, of course. Upstairs, at the end of the corridor. Leave the bags there and come back down before the coffee gets cold.”' },
-  settle: { speaker: 'Narration', background: 'living-room', text: 'For the first time in a long while, there is no rush to leave again in two or three days. Outside, the evening light slips through the mango leaves. You have a whole new routine to discover — and a neighbourhood that has carried on without you.' }
-};
+const story: Record<string, Beat> = chapterOneStory;
 
 type SaveData = { beatId: string; history: string[] };
 const SAVE_KEY = 'neighbours-remaster-save-v1';
