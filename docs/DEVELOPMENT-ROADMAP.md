@@ -34,7 +34,8 @@ Build a coherent, polished character-driven visual novel rather than many discon
 - [ ] Calendar and scheduled reminders when authored events need them.
 - [x] Persistent player bag with saved item quantities, wallet balance and newest-first transaction history.
 - [x] First enterable town location: Ravi Stores, with shelf browsing, product details, shopkeeper dialogue and saved discoveries.
-- [ ] Add enterable tea stall and other location-specific interaction scenes.
+- [x] Add an enterable tea stall with regulars, owner interactions, a small menu, wallet checks and persistent purchase history.
+- [ ] Add other location-specific interaction scenes.
 - [x] Relationship-gated dialogue choices with threshold checks and authored payoff scenes.
 - [ ] Broader meaningful choices with continuity and consequences.
 - [ ] Chapter state and save recovery tests.
