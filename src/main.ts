@@ -490,7 +490,8 @@ $('#store-buy-button').addEventListener('click', () => {
   renderStoreEconomy();
   $('#store-buy-button').disabled = state.economy.wallet < item.price;
   toast(item.name + ' added to your bag.');
-});\n$('#history-button').addEventListener('click', () => {
+});
+$('#history-button').addEventListener('click', () => {
   const content = $('#history-content');
   content.innerHTML = '';
   state.history.forEach((line) => { const p = document.createElement('p'); p.textContent = line; content.append(p); });
