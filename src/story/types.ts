@@ -1,3 +1,5 @@
+export type LocationId = 'home' | 'lane' | 'provision' | 'tea' | 'ananya' | 'green-path' | 'square' | 'market' | 'lake';
+
 export type BackgroundKey = 'arrival' | 'veranda' | 'living-room' | 'morning-lane' | 'shop' | 'tea-stall' | 'ananya-garden' | 'green-path' | 'town-square' | 'meera-studio' | 'market-street';
 
 export type AmbientEffect = 'none' | 'breeze' | 'rain' | 'steam';
@@ -43,6 +45,7 @@ export type Beat = {
   speaker: string;
   text: string;
   background: BackgroundKey;
+  locationId?: LocationId;
   effect?: AmbientEffect;
   interactions?: SceneInteraction[];
   day?: string;
