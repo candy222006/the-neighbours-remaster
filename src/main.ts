@@ -271,9 +271,10 @@ function render(): void {
   if (panel) { panel.classList.remove('dialogue-enter'); void panel.offsetWidth; panel.classList.add('dialogue-enter'); }
   const choices = $('#choices');
   choices.innerHTML = '';
-  $('#next-button').hidden = !!beat.choices || !beat.next;
-  $('#chapter-complete').hidden = !!beat.choices || !!beat.next;
-  for (const choice of beat.choices || []) {
+  const availableChoices = (beat.choices || []).filter(choice => !choice.requiresFlag || state.flags.includes(choice.requiresFlag));
+  $('#next-button').hidden = availableChoices.length > 0 || !beat.next;
+  $('#chapter-complete').hidden = availableChoices.length > 0 || !!beat.next;
+  for (const choice of availableChoices) {
     const button = document.createElement('button');
     button.className = 'choice-button';
     button.textContent = choice.label;
