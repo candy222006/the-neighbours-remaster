@@ -102,3 +102,5 @@ The current length test is an early floor, not the final acceptance target. Befo
 - Added renderer support for flag-gated choices. Unavailable callbacks are hidden, while the ordinary Sunday responses remain available to every player.
 - Existing saves remain compatible: the new flags are additive, and older saves simply see the original Sunday choices.
 - Added regression tests for each flag-to-callback link and the conditional-choice renderer.
+
+- Follow-up verification: the first CI attempt exposed an over-escaped test regex (the game logic and 14 other tests passed); the assertion has been simplified to exact source-string checks and committed for a fresh full run.
