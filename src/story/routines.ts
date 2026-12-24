@@ -10,8 +10,9 @@ export type ScenePresence = {
 };
 
 /**
- * Authored appearances, not a simulated GPS tracker. A person appears here only
- * in story beats where the chapter explicitly places them in the scene.
+ * Authored appearances, not a simulated GPS tracker. Each entry is tied to
+ * scenes that explicitly place the character there; their activity changes
+ * when the chapter gives them a different reason to be in the same place.
  */
 const sceneRoutines: Array<{
   character: CharacterKey;
@@ -25,25 +26,49 @@ const sceneRoutines: Array<{
     character: 'ananya',
     name: 'Ananya Rao',
     role: 'Interior designer',
-    activity: 'Checking the garden between work calls',
+    activity: 'Taking a breather in the garden between client calls',
     location: 'Ananya’s garden',
-    beats: ['tuesday-ananya-open', 'saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
+    beats: ['tuesday-ananya-open']
   },
   {
     character: 'meera',
     name: 'Meera Iyer',
     role: 'Freelance photographer',
-    activity: 'Out with her camera, looking for a good patch of light',
-    location: 'Town square and green path',
-    beats: ['wednesday-meera-hello', 'wednesday-meera-intro', 'wednesday-meera-photo', 'saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
+    activity: 'Looking for local details and a good patch of natural light',
+    location: 'Green path',
+    beats: ['wednesday-meera-hello', 'wednesday-meera-intro', 'wednesday-meera-photo']
   },
   {
     character: 'devika',
     name: 'Devika Menon',
     role: 'Legal consultant',
-    activity: 'Finishing an errand before returning to work',
+    activity: 'Returning a folder before heading back to work',
     location: 'Market street',
-    beats: ['thursday-devika-return', 'thursday-devika-hello', 'thursday-devika-intro', 'thursday-devika-chat', 'thursday-devika-help', 'saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
+    beats: ['thursday-devika-return', 'thursday-devika-hello', 'thursday-devika-intro', 'thursday-devika-chat', 'thursday-devika-help']
+  },
+  {
+    character: 'ananya',
+    name: 'Ananya Rao',
+    role: 'Interior designer',
+    activity: 'Coordinating the planting work and the watering rota',
+    location: 'Town square',
+    beats: ['saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
+  },
+  {
+    character: 'meera',
+    name: 'Meera Iyer',
+    role: 'Freelance photographer',
+    activity: 'Documenting the community work while checking that everyone is comfortable being photographed',
+    location: 'Town square',
+    beats: ['saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
+  },
+  {
+    character: 'devika',
+    name: 'Devika Menon',
+    role: 'Legal consultant',
+    activity: 'Reviewing the volunteer list and helping settle the watering rota',
+    location: 'Town square',
+    beats: ['saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
   }
 ];
 
