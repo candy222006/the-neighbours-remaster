@@ -35,7 +35,7 @@ const sceneRoutines: Array<{
     role: 'Freelance photographer',
     activity: 'Out with her camera, looking for a good patch of light',
     location: 'Town square and green path',
-    beats: ['wednesday-meera-intro', 'saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
+    beats: ['wednesday-meera-hello', 'wednesday-meera-intro', 'wednesday-meera-photo', 'saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
   },
   {
     character: 'devika',
@@ -43,7 +43,7 @@ const sceneRoutines: Array<{
     role: 'Legal consultant',
     activity: 'Finishing an errand before returning to work',
     location: 'Market street',
-    beats: ['thursday-devika-intro', 'saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
+    beats: ['thursday-devika-return', 'thursday-devika-hello', 'thursday-devika-intro', 'thursday-devika-chat', 'thursday-devika-help', 'saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
   }
 ];
 
