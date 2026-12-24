@@ -403,3 +403,26 @@ test('early neighbour encounters create optional Saturday callbacks', () => {
     assert.ok(story[beat].text.length > 300, beat + ' should add a substantive callback');
   }
 });
+
+
+test('early neighbour encounters create optional Saturday callbacks', () => {
+  const expected = [
+    ['met-ananya', 'saturday-ananya-callback', 'saturday-ananya'],
+    ['asked-meera-about-photography', 'saturday-meera-callback', 'saturday-meera'],
+    ['returned-devika-folder', 'saturday-devika-callback', 'saturday-devika']
+  ];
+  const beats = Object.values(story);
+  for (const [flag, callback, workScene] of expected) {
+    assert.ok(beats.some(beat => (beat.choices ?? []).some(choice =>
+      (choice.effects ?? []).some(effect => effect.flag === flag)
+    )), 'missing early encounter flag: ' + flag);
+    assert.ok(story[callback], 'missing Saturday callback: ' + callback);
+    assert.equal(story[callback].next, workScene);
+    assert.ok(story['saturday-task-choice'].choices.some(choice =>
+      choice.requiresFlag === flag && choice.next === callback
+    ));
+  }
+  for (const beat of ['saturday-meera-callback', 'saturday-devika-callback', 'saturday-ananya-callback']) {
+    assert.ok(story[beat].text.length > 300, beat + ' should add a substantive callback');
+  }
+});
