@@ -361,3 +361,34 @@
 .inventory-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;color:#9ca99b;font-size:8px;letter-spacing:.12em}
 .inventory-footer button{border:1px solid #cda77d;padding:10px 12px;color:#f0d0a8;background:#cda77d12;font-size:8px;font-weight:800;letter-spacing:.12em}
 @media(max-width:560px){.inventory-footer{align-items:flex-start;flex-direction:column}}
+
+
+/* Phone: a small neighbourhood group that fills in only as the player meets people. */
+.phone-card{width:min(900px,94vw);max-height:min(84vh,820px);overflow:auto}
+.phone-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(190px,.85fr);gap:18px;margin-top:16px}
+.phone-thread,.phone-contacts{min-width:0;border:1px solid #ffffff18;background:#111c18}
+.phone-thread-heading{display:flex;align-items:center;gap:11px;padding:13px 15px;border-bottom:1px solid #ffffff18;background:#1b2a22}
+.group-avatar{display:grid;place-items:center;width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:#b7a17c;color:#17231c;font:18px Georgia,serif}
+.phone-thread-heading strong,.phone-thread-heading span{display:block}
+.phone-thread-heading strong{color:#f1e5d2;font:16px Georgia,serif}
+.phone-thread-heading div:nth-child(2) span{margin-top:3px;color:#9ca99b;font-size:10px}
+.phone-thread-heading .group-status{margin-left:auto;color:#cbb18a;font-size:8px;font-weight:800;letter-spacing:.15em}
+.phone-messages{display:flex;flex-direction:column;gap:10px;min-height:230px;max-height:48vh;overflow:auto;padding:14px;background:radial-gradient(ellipse at top,#26382d 0%,#142019 70%)}
+.phone-message{align-self:flex-start;width:min(92%,520px);padding:11px 13px;border:1px solid #ffffff16;border-radius:3px 12px 12px 12px;background:#29372e;color:#e9e2d5}
+.phone-message-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:7px}
+.phone-message-meta strong{color:#e3c39b;font-size:11px}
+.phone-message-meta span{color:#a7ae9f;font-size:8px;letter-spacing:.12em}
+.phone-message p{margin:0;font:13px/1.55 Georgia,serif;white-space:pre-wrap}
+.phone-contacts{padding:14px}
+.phone-contacts>.map-eyebrow{display:block;margin-bottom:12px}
+.phone-contact{display:grid;gap:4px;padding:10px 0;border-bottom:1px solid #ffffff16}
+.phone-contact strong{color:#eee2d0;font:14px Georgia,serif}
+.phone-contact span{color:#9eaa9d;font-size:10px;line-height:1.4}
+.phone-empty{margin:0;padding:18px;color:#b8ad99;font:13px/1.6 Georgia,serif}
+.phone-privacy-note{margin:15px 0 0;padding-top:12px;border-top:1px solid #ffffff16;color:#929e91;font-size:10px;line-height:1.55}
+.phone-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:15px;color:#9ca99b;font-size:8px;letter-spacing:.12em}
+.phone-footer button{border:1px solid #cda77d;padding:10px 12px;color:#f0d0a8;background:#cda77d12;font-size:8px;font-weight:800;letter-spacing:.12em}
+#phone-button{position:relative}
+#phone-unread{display:inline-grid;place-items:center;min-width:15px;height:15px;margin-left:3px;padding:0 4px;border-radius:10px;background:#c58d5b;color:#1d211b;font-size:8px;font-weight:900;vertical-align:middle}
+#phone-unread[hidden]{display:none}
+@media(max-width:650px){.phone-layout{grid-template-columns:1fr}.phone-messages{max-height:38vh;min-height:180px}.phone-contacts{padding:12px}.phone-contacts #phone-contact-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}.phone-privacy-note{margin-top:10px}.phone-footer{align-items:flex-start;flex-direction:column}}
