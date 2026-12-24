@@ -713,3 +713,34 @@ test('week two opens with a playable neighbourhood task and three consequential 
   assert.equal(story['monday-week-two-wrap'].next, 'monday-week-two-close');
   assert.equal(story['monday-week-two-close'].day, 'MONDAY');
 });
+
+test('week two Tuesday carries Monday choices forward and gives Meera an independent work scene', async () => {
+  const progressionSource = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(progressionSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { CharacterKey, Choice, ChoiceEffect, RelationshipStats } from './types';", '');
+  const progression = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const cases = [
+    { flag: 'week-two-measured-path', next: 'tuesday-week-two-ananya' },
+    { flag: 'week-two-organised-followup', next: 'tuesday-week-two-devika' },
+    { flag: 'week-two-documented-drainage', next: 'tuesday-week-two-meera-callback' }
+  ];
+  const choices = story['tuesday-week-two-followup'].choices;
+  for (const scenario of cases) {
+    const available = progression.getAvailableChoices(choices, { flags: [scenario.flag] });
+    assert.deepEqual(available.map(choice => choice.next), [scenario.next]);
+    assert.equal(story[scenario.next].next, 'tuesday-week-two-green-path');
+  }
+  assert.equal(story['monday-week-two-close'].choices[0].next, 'tuesday-week-two-start');
+  assert.equal(story['tuesday-week-two-start'].day, 'TUESDAY');
+  assert.equal(story['tuesday-week-two-breakfast'].speaker, 'Srinivasa');
+  assert.equal(story['tuesday-week-two-meera'].locationId, 'green-path');
+  assert.deepEqual(story['tuesday-week-two-meera'].choices.map(choice => choice.next), ['tuesday-week-two-meera-talk', 'tuesday-week-two-meera-space']);
+  assert.equal(story['tuesday-week-two-meera-talk'].next, 'tuesday-week-two-meera-close');
+  assert.equal(story['tuesday-week-two-meera-space'].next, 'tuesday-week-two-meera-close');
+  const presence = routines.getTownPresence('TUESDAY', 'AFTERNOON', 'tuesday-week-two-meera', 'Meera', []);
+  assert.equal(presence.length, 1);
+  assert.equal(presence[0].character, 'meera');
+  assert.equal(presence[0].status, 'with-you');
+  assert.equal(presence[0].locationId, 'green-path');
+});
