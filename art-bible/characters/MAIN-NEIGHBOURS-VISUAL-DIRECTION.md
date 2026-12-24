@@ -44,7 +44,7 @@
 
 ## Devika Menon
 
-**Age:** 38  
+**Age:** 34  
 **Work:** Senior legal consultant  
 **Core read:** Composed, intelligent, self-possessed and guarded at first; dry humour appears in small, precise reactions.
 
