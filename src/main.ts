@@ -332,7 +332,10 @@ function render(): void {
   dialogue.textContent = beat.text;
   dialogue.style.fontSize = 'calc(1rem * ' + textScale + ')';
   const character = $('#character');
-  const availableChoices = (beat.choices || []).filter(choice => !choice.requiresFlag || state.flags.includes(choice.requiresFlag));
+  const availableChoices = (beat.choices || []).filter(choice =>
+    (!choice.requiresFlag || state.flags.includes(choice.requiresFlag)) &&
+    (!choice.requiresRelationship || state.relationships[choice.requiresRelationship.character][choice.requiresRelationship.stat] >= choice.requiresRelationship.minimum)
+  );
   // Candy is always represented through first-person narration, never as an on-screen avatar.
   character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
   if (character.hidden) {
