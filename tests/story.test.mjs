@@ -381,3 +381,25 @@ test('story beats can override shared background mapping with an explicit town l
   assert.match(renderer, /if \(beat\.locationId\) return beat\.locationId/);
   assert.match(renderer, /townLocations\.find\(location => location\.backgrounds\.includes\(beat\.background\)\)/);
 });
+
+
+test('early neighbour encounters create optional Saturday callbacks', () => {
+  const expected = [
+    ['met-ananya', 'saturday-ananya-callback', 'saturday-ananya'],
+    ['asked-meera-about-photography', 'saturday-meera-callback', 'saturday-meera'],
+    ['returned-devika-folder', 'saturday-devika-callback', 'saturday-devika']
+  ];
+  const source = Object.values(story);
+  for (const [flag, callback, workScene] of expected) {
+    const authored = source.some(beat => (beat.choices ?? []).some(choice =>
+      (choice.effects ?? []).some(effect => effect.flag === flag)
+    ));
+    assert.ok(authored, 'missing early encounter flag: ' + flag);
+    assert.ok(story[callback], 'missing Saturday callback: ' + callback);
+    assert.equal(story[callback].next, workScene);
+    assert.ok(story['saturday-task-choice'].choices.some(choice => choice.requiresFlag === flag && choice.next === callback));
+  }
+  for (const beat of ['saturday-meera-callback', 'saturday-devika-callback', 'saturday-ananya-callback']) {
+    assert.ok(story[beat].text.length > 300, beat + ' should add a substantive callback');
+  }
+});
