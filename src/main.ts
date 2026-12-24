@@ -75,6 +75,7 @@ let exploring = false;
 let lastInspectionTrigger: HTMLButtonElement | null = null;
 let selectedMapLocation = 'home';
 let stopPortraitBlink: (() => void) | null = null;
+let activeBlinkCharacter: CharacterKey | null = null;
 
 const townLocations = [
   { id: 'home', name: 'Grandparents’ home', type: 'HOME', description: 'A familiar house with a shaded veranda, a lived-in kitchen and a garden that has quietly grown since your last visit.', x: 19, y: 63, backgrounds: ['arrival', 'veranda', 'living-room'] },
@@ -319,8 +320,6 @@ function renderTownMap(): void {
   visitButton.textContent = canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
 }
 function render(): void {
-  stopPortraitBlink?.();
-  stopPortraitBlink = null;
   const beat = story[state.beatId];
   $('#scene-art').className = 'scene-art scene-' + beat.background + ' time-' + (beat.period || 'morning').toLowerCase().replace(/\\s+/g, '-') + ' effect-' + (beat.effect || 'none') + ' scene-enter';
   renderSceneInteractions();
@@ -334,6 +333,11 @@ function render(): void {
   const availableChoices = (beat.choices || []).filter(choice => !choice.requiresFlag || state.flags.includes(choice.requiresFlag));
   // Candy is always represented through first-person narration, never as an on-screen avatar.
   character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
+  if (character.hidden) {
+    stopPortraitBlink?.();
+    stopPortraitBlink = null;
+    activeBlinkCharacter = null;
+  }
   if (!character.hidden) {
     const presentation = characterPresentations[state.beatId] ?? {};
     character.dataset.expression = presentation.expression ?? 'neutral';
@@ -349,9 +353,17 @@ function render(): void {
     $('#portrait-initial').textContent = beat.speaker.charAt(0);
     if (activePerson) {
       portraitImage.src = portraitAssets[activePerson.key];
-      const portraitFrame = $('.portrait-placeholder');
-      applyPortraitMotion(portraitFrame, activePerson.key);
-      stopPortraitBlink = startNaturalBlink(portraitFrame);
+      if (activeBlinkCharacter !== activePerson.key) {
+        stopPortraitBlink?.();
+        const portraitFrame = $('.portrait-placeholder');
+        applyPortraitMotion(portraitFrame, activePerson.key);
+        stopPortraitBlink = startNaturalBlink(portraitFrame);
+        activeBlinkCharacter = activePerson.key;
+      }
+    } else {
+      stopPortraitBlink?.();
+      stopPortraitBlink = null;
+      activeBlinkCharacter = null;
     }
     character.classList.toggle('has-portrait', !!activePerson);
     character.classList.remove('character-enter');
