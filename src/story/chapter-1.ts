@@ -273,7 +273,7 @@ export const chapterOneStory: Story = {
   },
   "tuesday-ananya-task": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING", next: "tuesday-end",
-    text: "She sets the parcel down and checks the soil near a row of pots. 'ಇದಕ್ಕೆ ನೀರು ಹಾಕಿದ್ರೆ ಸಾಕು ಅಂತ ಅನಿಸ್ತು, but apparently I nearly drowned it.' Her phone lights up on the veranda table. She glances at the message, smiles to herself and turns it face down again. 'Anyway, welcome back to the lane. If you need directions, ask Ajja. If you need the actual current version, ask someone under forty.' She laughs, then returns to the plants."
+    text: "She sets the parcel down and checks the soil near a row of pots. 'ಇದಕ್ಕೆ ನೀರು ಹಾಕಿದ್ರೆ ಸಾಕು ಅಂತ ಅನಿಸ್ತು, but apparently I nearly drowned it.' Her phone lights up on the veranda table. She glances at the message, smiles to herself and turns it face down again. 'I’ll add you to the lane WhatsApp group, okay? Mostly water-supply notices and parcels delivered to the wrong house. Useful, occasionally noisy.' She taps out a quick invitation. 'Anyway, welcome back to the lane. If you need directions, ask Ajja. If you need the actual current version, ask someone under forty.' She laughs, then returns to the plants."
   },
   "wednesday-path-detail": {
     speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera",
