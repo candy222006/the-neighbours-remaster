@@ -415,3 +415,7 @@
 @media(max-width:640px){.topbar{gap:8px}.wordmark{flex:0 0 auto;font-size:8px}.topbar nav{flex:1;min-width:0;max-width:78%;overflow-x:auto;scrollbar-width:none;gap:8px}.topbar nav::-webkit-scrollbar{display:none}.topbar nav button{flex:0 0 auto;white-space:nowrap;font-size:7px;letter-spacing:.08em}}
 
 .town-life-status.busy{color:#d8a28b;border-color:#d8a28b66;background:#d8a28b10}
+
+/* The map shares the authored NPC presence layer with the LIFE panel. */
+.map-pin.has-neighbour:after{content:'';position:absolute;right:-3px;top:-3px;width:9px;height:9px;border:2px solid #f4ead8;border-radius:50%;background:#b6c58b;box-shadow:0 0 0 2px #34483b}
+.map-directory-item small{line-height:1.5}
