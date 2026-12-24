@@ -14,12 +14,12 @@ if (!app) throw new Error('App root was not found.');
 app.innerHTML = `
   <main class="game-shell">
     <div class="topbar">
-      <div class="brand">THE NEIGHBOURS <span>REM​​ASTER</span></div>
+      <div class="brand">THE NEIGHBOURS <span>REMASTER</span></div>
       <div class="location"><span class="live-dot"></span><span id="room-name">LIVING ROOM</span></div>
     </div>
     <div id="viewport" class="viewport">
       <div class="crosshair" aria-hidden="true"></div>
-      <div class="look-hint" id="look-hint">Drag to look around</div>
+      <div class="look-hint hidden" id="look-hint">Drag to look around</div>
       <div class="interaction" id="interaction" hidden>
         <div class="interaction-copy"><strong id="interaction-title"></strong><span id="interaction-description"></span></div>
         <button id="interact-button" type="button">INTERACT</button>
