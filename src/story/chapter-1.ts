@@ -1328,8 +1328,7 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     text: 'At the start of the week, this house was familiar mostly because I remembered visiting it. Now I know which floorboard creaks, when the tea stall gets busy, where the path bends beside the stream, and how the people here fill an ordinary afternoon. It is still only the beginning. But it feels like a beginning.',
     choices: [
-      { label: 'See what the next week brings.', next: 'monday-week-two-start' },
-      { label: 'Stay a little longer on the veranda.', next: 'monday-week-two-start' }
+      { label: 'Continue into the next week.', next: 'monday-week-two-start' }
     ]
   },
   'monday-week-two-start': {
