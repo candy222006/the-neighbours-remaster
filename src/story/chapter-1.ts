@@ -341,7 +341,7 @@ export const chapterOneStory: Story = {
     effect: 'steam',
     text: 'ಚಹಾ ಬೇಕಾ? Sugar ಕಡಿಮೆಯಾ, ಜಾಸ್ತಿಯಾ?',
     choices: [
-      { label: '“ಹೌದು, ಒಂದು ಚಹಾ. ಸಕ್ಕರೆ ಸ್ವಲ್ಪ ಕಡಿಮೆ.”', next: 'tuesday-regulars' },
+      { label: '“ಹೌದು, ಒಂದು ಚಹಾ. ಸಕ್ಕರೆ ಸ್ವಲ್ಪ ಕಡಿಮೆ.”', next: 'tuesday-regulars', effects: [{ character: 'ananya', memory: 'Candy stopped at the tea stall and heard the regulars recognise his grandfather.', flag: 'visited-tea-stall' }] },
       { label: '“ಬೇಡ, ಧನ್ಯವಾದ. ಮನೆಗೆ ಹೋಗಬೇಕು.”', next: 'tuesday-ananya' }
     ]
   },
@@ -358,8 +358,8 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     text: 'ಹಾಯ್! ನೀನು Srinivasa uncle ಅವರ ಮೊಮ್ಮಗ ಅಲ್ವಾ? I’m Ananya. ನಿನ್ನ ಹೆಸರು?',
     choices: [
-      { label: '“Yeah. Candy. Still getting used to the place.”', next: 'tuesday-ananya-open', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Their first proper introduction in the neighbourhood.' }] },
-      { label: '“ಹೌದು. ನಿಮ್ಮನ್ನು ಹಿಂದೆ ನೋಡಿದ ನೆನಪಿದೆ.” (Yes. I think I’ve seen you before.)', next: 'tuesday-ananya-brief', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.' }] }
+      { label: '“Yeah. Candy. Still getting used to the place.”', next: 'tuesday-ananya-open', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Their first proper introduction in the neighbourhood.', flag: 'met-ananya' }] },
+      { label: '“ಹೌದು. ನಿಮ್ಮನ್ನು ಹಿಂದೆ ನೋಡಿದ ನೆನಪಿದೆ.” (Yes. I think I’ve seen you before.)', next: 'tuesday-ananya-brief', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.', flag: 'met-ananya' }] }
     ]
   },
   'tuesday-ananya-bye': {
@@ -422,8 +422,8 @@ export const chapterOneStory: Story = {
     period: 'LATE MORNING',
     text: 'A woman crouches near the flowering hedge, adjusting the angle of a camera. She takes two photographs, checks the screen and notices me looking.',
     choices: [
-      { label: 'Offer a small greeting.', next: 'wednesday-meera-hello', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'A first greeting on the green path.' }] },
-      { label: 'Wait until she finishes.', next: 'wednesday-meera-wait', effects: [{ character: 'meera', changes: { respect: 1 }, memory: 'Candy gives Meera space to finish taking photographs.' }] },
+      { label: 'Offer a small greeting.', next: 'wednesday-meera-hello', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'A first greeting on the green path.', flag: 'met-meera' }] },
+      { label: 'Wait until she finishes.', next: 'wednesday-meera-wait', effects: [{ character: 'meera', changes: { respect: 1 }, memory: 'Candy gives Meera space to finish taking photographs.', flag: 'met-meera' }] },
       { label: 'Keep walking; maybe another time.', next: 'wednesday-meera-missed' }
     ]
   },
@@ -455,7 +455,7 @@ export const chapterOneStory: Story = {
     period: 'LATE MORNING',
     text: 'ನಾನು ಮೀರಾ. I live just nearby. Photography ಕೆಲಸ ಮಾಡ್ತೀನಿ, mostly freelance.',
     choices: [
-      { label: 'Ask what she was photographing.', next: 'wednesday-meera-photo', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Meera shares a photograph of flowers caught in a patch of afternoon light.' }] },
+      { label: 'Ask what she was photographing.', next: 'wednesday-meera-photo', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Meera shares a photograph of flowers caught in a patch of afternoon light.', flag: 'asked-meera-about-photography' }] },
       { label: 'Introduce yourself and keep it brief.', next: 'wednesday-meera-brief', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'A brief introduction before Meera heads back to work.' }] }
     ]
   },
@@ -599,8 +599,8 @@ export const chapterOneStory: Story = {
     period: 'LATE MORNING',
     text: 'A slim folder slips from a woman’s open tote and lands near the edge of the pavement. She has already taken two steps before noticing. I pick it up before the passing scooters can splash it.',
     choices: [
-      { label: 'Call out and hand it back.', next: 'thursday-devika-hello', effects: [{ character: 'devika', changes: { familiarity: 1, trust: 1 }, memory: 'Candy returns Devika’s folder before it gets caught in the rain.' }] },
-      { label: 'Walk over and return it quietly.', next: 'thursday-devika-return', effects: [{ character: 'devika', changes: { familiarity: 1, respect: 1 }, memory: 'Candy quietly returns Devika’s folder in the market.' }] }
+      { label: 'Call out and hand it back.', next: 'thursday-devika-hello', effects: [{ character: 'devika', changes: { familiarity: 1, trust: 1 }, memory: 'Candy returns Devika’s folder before it gets caught in the rain.', flag: 'returned-devika-folder' }] },
+      { label: 'Walk over and return it quietly.', next: 'thursday-devika-return', effects: [{ character: 'devika', changes: { familiarity: 1, respect: 1 }, memory: 'Candy quietly returns Devika’s folder in the market.', flag: 'returned-devika-folder' }] }
     ]
   },
   'thursday-devika-hello': {
@@ -941,7 +941,10 @@ export const chapterOneStory: Story = {
     choices: [
       { label: 'Help Ananya sort and label the saplings.', next: 'saturday-ananya', effects: [{ character: 'ananya', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Ananya organise and label the saplings during the neighbourhood morning.', flag: 'saturday-contribution-ananya' }] },
       { label: 'Help Meera take a few before-and-after photographs.', next: 'saturday-meera', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Candy helped Meera document the neighbourhood clean-up.', flag: 'saturday-contribution-meera' }] },
-      { label: 'Help Devika organise the residents’ sign-up table.', next: 'saturday-devika', effects: [{ character: 'devika', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Devika organise the residents’ sign-up table.', flag: 'saturday-contribution-devika' }] }
+      { label: 'Help Devika organise the residents’ sign-up table.', next: 'saturday-devika', effects: [{ character: 'devika', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Devika organise the residents’ sign-up table.', flag: 'saturday-contribution-devika' }] },
+      { label: 'Ask Meera how the photographs turned out.', next: 'saturday-meera-callback', requiresFlag: 'asked-meera-about-photography' },
+      { label: 'Check whether Devika’s papers survived the rain.', next: 'saturday-devika-callback', requiresFlag: 'returned-devika-folder' },
+      { label: 'Greet Ananya again before joining the work.', next: 'saturday-ananya-callback', requiresFlag: 'met-ananya' }
     ]
   },
   'saturday-ananya': {
@@ -967,6 +970,21 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     next: 'saturday-team',
     text: 'ಈ ಹೆಸರುಗಳನ್ನ ಒಮ್ಮೆ ಪರಿಶೀಲಿಸಬಹುದಾ? ಎರಡು ಮನೆಗಳ ವಿಳಾಸ ಒಂದೇ ತರ ಕಾಣುತ್ತಿದೆ. (Could you check these names once? Two house addresses look similar.) She hands me the sheet. “Nothing complicated. Just making sure the plants go to the people who asked for them.”'
+  },
+  'saturday-meera-callback': {
+    speaker: 'Meera', background: 'town-square', day: 'SATURDAY', period: 'MORNING',
+    next: 'saturday-meera',
+    text: '“You asked about that photograph on Wednesday, right?” Meera unlocks her phone and shows me the finished frame. The rain marks are still visible on the leaves, but the light has shifted since then. “Client liked this one. Said it felt like an actual place instead of a brochure.” She pockets the phone and nods towards the camera in her hand. “Today I’m documenting what changes when people actually do something here. Want to help me get the before-and-after shots?”'
+  },
+  'saturday-devika-callback': {
+    speaker: 'Devika', background: 'town-square', day: 'SATURDAY', period: 'MORNING',
+    next: 'saturday-devika',
+    text: '“You were the one who picked up my folder in the market.” Devika checks the papers clipped to her board. “Everything survived, thankfully. I have learned to close that tote properly.” Her tone is dry, but the small smile is genuine. She points to the sign-up sheets. “Since you have already rescued one set of papers, would you mind helping me keep these in order?”'
+  },
+  'saturday-ananya-callback': {
+    speaker: 'Ananya', background: 'town-square', day: 'SATURDAY', period: 'MORNING',
+    next: 'saturday-ananya',
+    text: '“Candy, hello again. Settling in a little better?” Ananya is sorting a tray of small labels beside the saplings. She remembers that I am staying with Srinivasa and Saraswathi, but does not pretend we know each other well. “We’re trying to match each plant to the right corner. If you don’t mind helping, I could use another pair of eyes.”'
   },
   'saturday-team': {
     speaker: 'Narration',
