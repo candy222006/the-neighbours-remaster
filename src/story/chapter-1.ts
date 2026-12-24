@@ -854,16 +854,74 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SATURDAY',
     period: 'MORNING',
+    text: 'I decide to stay back. Through the open veranda, I can hear people talking near the corner and the occasional scrape of a garden tool. The house is peaceful. There is no particular reason to feel guilty about choosing it. Ajji and Ajja are still getting ready to leave, and neither makes a production of my decision.',
+    choices: [
+      { label: 'Help Ajji prepare a small snack tin before she goes.', next: 'saturday-home-kitchen' },
+      { label: 'Help Ajja check the tools he is lending to the neighbours.', next: 'saturday-home-tools' },
+      { label: 'Make yourself comfortable on the veranda and let the morning stay quiet.', next: 'saturday-home-quiet' }
+    ]
+  },
+  'saturday-home-kitchen': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'SATURDAY',
+    period: 'MORNING',
     next: 'saturday-home-later',
-    text: 'I decide to stay back. Through the open veranda, I can hear people talking near the corner and the occasional scrape of a garden tool. The house is peaceful. There is no particular reason to feel guilty about choosing it.'
+    text: '“ಇಲ್ಲಿ ಬಾ, ಸ್ವಲ್ಪ ಸಹಾಯ ಮಾಡು.” Ajji has set out a small steel box, a bowl of sliced cucumber and a plate of avalakki. She is making something simple for the volunteers to share if the work runs long. “ಈರುಳ್ಳಿ ಸ್ವಲ್ಪ. ಮೆಣಸಿನಕಾಯಿ ಜಾಸ್ತಿ ಬೇಡ. Last time everyone drank water for ten minutes.” She hands me the curry leaves. The kitchen fills with the smell of warm oil, mustard seeds and roasted peanuts.\n\nI ask whether she always makes extra food when people come over. “ಯಾರಾದರೂ ಬಂದರೆ ಏನಾದರೂ ಕೊಡಬೇಕು. That is not a special occasion,” she says, as though the question itself is slightly strange. She shows me how to fold the banana leaf lining into the tin so the snack does not turn soggy. My first attempt slips loose. She fixes it without taking over the whole job.\n\n“ನೀನು ಚಿಕ್ಕವನಿದ್ದಾಗ ಅಡುಗೆಮನೆ ಬಾಗಿಲಲ್ಲಿ ನಿಂತು ಏನು ಮಾಡ್ತಿದ್ದೀವಿ ಅಂತ ಕೇಳ್ತಿದ್ದೆ,” she says. I cannot remember it clearly, but her certainty makes the picture easy to imagine: a smaller version of me waiting for an answer and probably getting in the way. She closes the lid, checks the latch, and puts the tin beside her bag. “ಆಯ್ತು. ಈಗ ನಾನು ಹೋಗಿ ಬರುತ್ತೇನೆ. You can have the rest of the morning exactly as you planned.”'
+  },
+  'saturday-home-tools': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-home-later',
+    text: 'Ajja has gathered a few tools near the veranda steps: a hand trowel, pruning shears and a small spanner. “ಇದನ್ನೆಲ್ಲಾ ಕೊಡುವ ಮೊದಲು ನೋಡಬೇಕು. Returned tools are not always the same tools,” he says. One of the shears sticks when he opens it. He asks me to hold the handle steady while he loosens the hinge and adds a drop of oil.\n\nThe repair takes less than a minute. The conversation lasts longer. He tells me the neighbours have borrowed things from one another for years—ladders, spare chairs, a pump during the dry months. “ಒಬ್ಬರಿಗೊಬ್ಬರು ಸಹಾಯ ಮಾಡೋದು ದೊಡ್ಡ ವಿಷಯ ಅಲ್ಲ. But you must return what you borrow.” He checks each item and ties the tools together with a length of cord.\n\nI ask whether he is going to supervise the whole activity. “ನಾನುನಾ? I will stand around and give unnecessary advice,” he says, completely serious. Then his smile gives him away. He puts the bundle beside the gate, ready to carry when he leaves. “You stay. There is no shortage of people to tell me what to do already.”'
+  },
+  'saturday-home-quiet': {
+    speaker: 'Narration',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-home-later',
+    text: 'I take a book outside and settle into the chair nearest the open side of the veranda. The ceiling fan turns lazily overhead. From the lane comes the uneven rhythm of a broom against the pavement, then a burst of laughter, then the soft clink of someone setting down a steel vessel.\n\nI read the same paragraph twice before realising I have been listening to the neighbourhood instead. A scooter starts and fades away. Somewhere beyond the houses, a pressure cooker whistles. The breeze carries the smell of wet earth from the garden. I do not need to turn any of it into an activity. For a while, being here is enough.'
   },
   'saturday-home-later': {
     speaker: 'Srinivasa',
     background: 'veranda',
     day: 'SATURDAY',
     period: 'AFTERNOON',
+    text: 'Ajja and Ajji return with the unhurried look of people who have done a little work and spoken to twice as many people as they expected. Ajja sets a small packet of biscuits on the table. “ಚಹಾ ಉಳಿದಿತ್ತು. ನಿನಗೂ ತಂದಿದ್ದೇವೆ.” There is a faint streak of soil near his wrist. Ajji puts her bag down and asks whether the house was too quiet without them.\n\n“ಚೆನ್ನಾಗಿತ್ತು. ಸ್ವಲ್ಪ ಕೆಲಸ ಆಯ್ತು, ಸ್ವಲ್ಪ ಜನರ ಜೊತೆ ಮಾತಾಡಿದೆವು,” Ajja says. The corner has been cleared, the new plants are in, and somebody has already volunteered to water them next week. The account is interrupted twice by small corrections from Ajji, who remembers which neighbour brought the extra gloves and who forgot to take their umbrella home.',
+    choices: [
+      { label: 'Ask what changed at the shared corner.', next: 'saturday-home-return-work' },
+      { label: 'Ask who came by and what everyone talked about.', next: 'saturday-home-return-people' },
+      { label: 'Pour the tea and enjoy the story without asking for details.', next: 'saturday-home-return-quiet' }
+    ]
+  },
+  'saturday-home-return-work': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'SATURDAY',
+    period: 'AFTERNOON',
     next: 'saturday-end',
-    text: 'ಚೆನ್ನಾಗಿತ್ತು. ಸ್ವಲ್ಪ ಕೆಲಸ ಆಯ್ತು, ಸ್ವಲ್ಪ ಜನರ ಜೊತೆ ಮಾತಾಡಿದೆವು. (It was nice. We got a little work done and spoke with a few people.) He sets a small packet of biscuits on the table. “ಚಹಾ ಉಳಿದಿತ್ತು. ನಿನಗೂ ತಂದಿದ್ದೇವೆ.” (There was tea left. We brought some for you too.)'
+    text: '“ಮೊದಲು ಅಲ್ಲಿ ಕಸ ತುಂಬಿಕೊಂಡಿತ್ತು. ಈಗ ಸ್ವಲ್ಪ ಜಾಗ ಕಾಣುತ್ತಿದೆ.” Ajja describes how the residents moved the stones away from the path before planting anything. One sapling had to be shifted because its roots would have been too close to the drain. “Small things matter. If water cannot escape when it rains, all the nice planting becomes a problem.” He taps the arm of his chair. The corner is not transformed, he says. It is simply easier to walk past without stepping around a pile of leaves.'
+  },
+  'saturday-home-return-people': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'SATURDAY',
+    period: 'AFTERNOON',
+    next: 'saturday-end',
+    text: '“ಎಲ್ಲರೂ ಬಂದಿದ್ದರು ಅಂತಲ್ಲ. But enough people came, and the work got shared.” Ajji lists a few ordinary moments: one child kept counting the plants, a neighbour arrived late with a flask, and two people who usually only waved from their gates ended up talking over the same bag of soil. She laughs about a disagreement over where to put a pot. “ಅಂತೂ ಎಲ್ಲರೂ ಒಪ್ಪಿಕೊಂಡರು. Nobody needed to win.”'
+  },
+  'saturday-home-return-quiet': {
+    speaker: 'Narration',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'SATURDAY',
+    period: 'AFTERNOON',
+    next: 'saturday-end',
+    text: 'I pour the tea into the steel tumbler and let Ajja and Ajji talk around me. Their account drifts from the planting to the price of vegetables, then to whether the rain will hold off tomorrow. I do not have to keep the conversation moving. The biscuits are a little soft from the packet, the tea is still warm, and the veranda feels like a place I know how to spend an afternoon.'
   },
   'saturday-arrival': {
     speaker: 'Narration',
