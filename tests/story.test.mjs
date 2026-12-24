@@ -474,3 +474,17 @@ test('economy purchases validate funds, update inventory and preserve a transact
   assert.equal(economy.normalizeEconomyState({ wallet: -500, inventory: { 'fake-item': 900, soap: -1 } }).wallet, 0);
   assert.deepEqual(economy.normalizeEconomyState({ wallet: 10, inventory: { 'fake-item': 900 } }).inventory, {});
 });
+
+
+test('Ravi Stores connects the tested economy to purchases, wallet, inventory and version-five saves', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /purchaseStoreItem\(state\.economy, selectedStoreItem\)/);
+  assert.match(main, /state\.economy = result\.state/);
+  assert.match(main, /renderStoreEconomy\(\)/);
+  assert.match(main, /store-wallet/);
+  assert.match(main, /store-inventory/);
+  assert.match(main, /version: 5/);
+  assert.match(main, /normalizeEconomyState\(candidate\.economy\)/);
+  assert.match(main, /neighbours-remaster-save-v4/);
+  assert.match(main, /store-buy-button/);
+});
