@@ -136,3 +136,21 @@ test('save system migrates previous versions to version four', async () => {
   assert.match(source, /neighbours-remaster-save-v2/);
   assert.match(source, /version: 4/);
 });
+
+
+test('chapter one maintains a growing minimum narrative length', () => {
+  const countWords = (value) => (value.match(/[\\p{L}\\p{N}’'-]+/gu) ?? []).length;
+  const memo = new Map();
+  function longestRoute(id) {
+    if (memo.has(id)) return memo.get(id);
+    const beat = story[id];
+    const own = countWords(beat.text) + (beat.choices ?? []).reduce((sum, choice) => sum + countWords(choice.label), 0);
+    const destinations = [...(beat.next ? [beat.next] : []), ...(beat.choices ?? []).map(choice => choice.next)];
+    const result = own + (destinations.length ? Math.max(...destinations.map(longestRoute)) : 0);
+    memo.set(id, result);
+    return result;
+  }
+  const totalWords = Object.values(story).reduce((sum, beat) => sum + countWords(beat.text), 0);
+  assert.ok(totalWords >= 5500, 'the chapter needs continued expansion beyond the initial short draft');
+  assert.ok(longestRoute('arrival') >= 4500, 'a representative route should have substantial playable dialogue');
+});
