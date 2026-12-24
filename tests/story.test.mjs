@@ -515,7 +515,7 @@ test('phone messages and contacts unlock from authored story encounters and pers
   assert.match(source, /id="phone-button">PHONE/);
   assert.match(source, /id="phone-modal"/);
   assert.match(source, /function unlockedPhoneMessages\(\)/);
-  assert.match(source, /requiresFlag: 'met-ananya'/);
+  assert.match(source, /flag: 'met-ananya'/);
   assert.match(source, /requiresFlag: 'asked-meera-about-photography'/);
   assert.match(source, /requiresFlag: 'returned-devika-folder'/);
   assert.match(source, /state\.readMessages = \[\.\.\.new Set/);
