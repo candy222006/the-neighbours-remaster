@@ -1326,6 +1326,106 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'NIGHT',
-    text: 'At the start of the week, this house was familiar mostly because I remembered visiting it. Now I know which floorboard creaks, when the tea stall gets busy, where the path bends beside the stream, and how the people here fill an ordinary afternoon. It is still only the beginning. But it feels like a beginning.'
+    text: 'At the start of the week, this house was familiar mostly because I remembered visiting it. Now I know which floorboard creaks, when the tea stall gets busy, where the path bends beside the stream, and how the people here fill an ordinary afternoon. It is still only the beginning. But it feels like a beginning.',
+    choices: [
+      { label: 'See what the next week brings.', next: 'monday-week-two-start' },
+      { label: 'Stay a little longer on the veranda.', next: 'monday-week-two-start' }
+    ]
+  },
+  'monday-week-two-start': {
+    speaker: 'Narration',
+    background: 'living-room',
+    effect: 'breeze',
+    day: 'MONDAY',
+    period: 'MORNING',
+    next: 'monday-week-two-breakfast',
+    text: 'Monday arrives without ceremony. The ceiling fan turns above the dining table, sunlight settles across the newspaper, and Ajji is already planning lunch while the pressure cooker warms in the kitchen. A week ago, I would have needed to ask where everything was. This morning I know where the tumblers are kept.'
+  },
+  'monday-week-two-breakfast': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'MONDAY',
+    period: 'MORNING',
+    next: 'monday-week-two-lane',
+    text: '“ಇವತ್ತು ಬೇಗ ಎದ್ದಿದ್ದೀಯಾ?” Ajji asks, setting down breakfast. She mentions that last night’s rain left water gathered near the square. Ananya noticed it on her way back and sent a message to the residents’ group. “Nothing urgent. They are just checking whether the drain cover has shifted again.”'
+  },
+  'monday-week-two-lane': {
+    speaker: 'Narration',
+    background: 'morning-lane',
+    effect: 'rain',
+    day: 'MONDAY',
+    period: 'LATE MORNING',
+    next: 'monday-week-two-square',
+    text: 'The lane smells of wet earth and washed leaves. A few shallow puddles reflect the power lines overhead. Near the square, water has collected along one edge of the path. It is not a crisis, just the sort of small problem that becomes everyone’s problem if nobody takes a look. Ananya, Meera and Devika are there, discussing what can reasonably be done.'
+  },
+  'monday-week-two-square': {
+    speaker: 'Narration',
+    background: 'town-square',
+    locationId: 'square',
+    day: 'MONDAY',
+    period: 'LATE MORNING',
+    text: 'Ananya crouches beside the edge of the path without stepping into the water. Devika has opened a note on her phone. Meera is checking yesterday’s photographs to see whether the pooling was already there. They have not turned it into a committee meeting; they are simply trying to understand the problem before asking anyone else to do something.',
+    choices: [
+      {
+        label: 'Help Ananya compare the waterline with the path edge.',
+        next: 'monday-week-two-measure',
+        effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Candy helped Ananya check where rainwater was collecting near the square.', flag: 'week-two-measured-path' }]
+      },
+      {
+        label: 'Help Devika note which residents should be asked before work begins.',
+        next: 'monday-week-two-organise',
+        effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy helped Devika prepare a careful list of residents to consult about the drain.', flag: 'week-two-organised-followup' }]
+      },
+      {
+        label: 'Ask Meera to compare her photographs from before and after the rain.',
+        next: 'monday-week-two-document',
+        effects: [{ character: 'meera', changes: { trust: 1 }, memory: 'Candy helped Meera compare photographs to understand the rainwater near the square.', flag: 'week-two-documented-drainage' }]
+      }
+    ]
+  },
+  'monday-week-two-measure': {
+    speaker: 'Ananya',
+    background: 'town-square',
+    locationId: 'square',
+    day: 'MONDAY',
+    period: 'LATE MORNING',
+    next: 'monday-week-two-wrap',
+    text: '“Could you hold the end there?” Ananya asks, passing me a short measuring tape. She marks the shallowest part with the tip of her shoe, then checks the slope towards the drain. “It is probably just leaves caught under the cover. Still, I would rather know before somebody trips.” She writes down the measurements instead of guessing.'
+  },
+  'monday-week-two-organise': {
+    speaker: 'Devika',
+    background: 'town-square',
+    locationId: 'square',
+    day: 'MONDAY',
+    period: 'LATE MORNING',
+    next: 'monday-week-two-wrap',
+    text: 'Devika reads the names on her screen twice. “We should ask the houses closest to this stretch first. No point announcing a plan before we know who is affected.” I help her separate the immediate neighbours from the people who only use the path occasionally. She nods. “That is clearer. Thank you for not turning a simple list into a grand project.”'
+  },
+  'monday-week-two-document': {
+    speaker: 'Meera',
+    background: 'town-square',
+    locationId: 'square',
+    day: 'MONDAY',
+    period: 'LATE MORNING',
+    next: 'monday-week-two-wrap',
+    text: 'Meera holds her phone beside the older photograph, matching the angle carefully. “See that dark line? It was already there last week. The water makes it look worse, but the edge has not moved.” She takes one new picture with a familiar tree in the frame so the next comparison will be useful. “A photo is only helpful when you can tell where it was taken.”'
+  },
+  'monday-week-two-wrap': {
+    speaker: 'Narration',
+    background: 'town-square',
+    locationId: 'square',
+    effect: 'breeze',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
+    next: 'monday-week-two-close',
+    text: 'Nobody announces a solution. Ananya has a few measurements, Devika knows whom to consult, and Meera has a pair of photographs that make the change easier to judge. They agree to check the drain cover properly before deciding whether the residents’ association needs to arrange anything. The conversation moves on to lunch plans, school pickup and a client call. Ordinary life resumes around the small task.'
+  },
+  'monday-week-two-close': {
+    speaker: 'Narration',
+    background: 'morning-lane',
+    effect: 'breeze',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
+    text: 'On the walk back, the lane looks a little different because I know what people are paying attention to. Not every neighbourly moment has to become a big event. Sometimes it is enough to notice something, ask the right people, and leave the place a little easier to live in.'
   }
 };
