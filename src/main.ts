@@ -108,7 +108,7 @@ function toast(message: string): void {
 }
 type PhoneMessage = { id: string; sender: string; body: string; day: string; requiresFlag: string };
 const phoneMessages: PhoneMessage[] = [
-  { id: 'lane-welcome', sender: 'Ananya Rao', day: 'TUESDAY', requiresFlag: 'met-ananya', body: 'Welcome to the group, Candy! Don’t worry if the notifications get noisy. Most of us mute it anyway 😄' },
+  { id: 'lane-welcome', sender: 'Ananya Rao', day: 'TUESDAY', requiresFlag: 'joined-lane-group', body: 'Welcome to the group, Candy! Don’t worry if the notifications get noisy. Most of us mute it anyway 😄' },
   { id: 'meera-photo-update', sender: 'Meera Iyer', day: 'WEDNESDAY', requiresFlag: 'asked-meera-about-photography', body: 'Tiny update: got the rain-on-leaves shot in the end. ಬೆಳಕು finally cooperated.' },
   { id: 'devika-noticeboard', sender: 'Devika Menon', day: 'THURSDAY', requiresFlag: 'returned-devika-folder', body: 'For anyone heading to the square: the noticeboard has the revised water-supply schedule. Please use the latest sheet, not the old photo circulating here.' }
 ];
@@ -454,6 +454,11 @@ function renderTownMap(): void {
 }
 function render(): void {
   const beat = story[state.beatId];
+  let enteredFlags = false;
+  for (const flag of beat.enterFlags ?? []) {
+    if (!state.flags.includes(flag)) { state.flags.push(flag); enteredFlags = true; }
+  }
+  if (enteredFlags) save(true);
   $('#scene-art').className = 'scene-art scene-' + beat.background + ' time-' + (beat.period || 'morning').toLowerCase().replace(/\\s+/g, '-') + ' effect-' + (beat.effect || 'none') + ' scene-enter';
   renderSceneInteractions();
   $('#chapter-tag').textContent = 'CHAPTER 01' + (beat.day ? ' · ' + beat.day : '') + (beat.period ? ' · ' + beat.period : '');
