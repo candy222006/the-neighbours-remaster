@@ -26,7 +26,7 @@ Build a coherent, polished character-driven visual novel rather than many discon
 - [ ] Add robust versioned save data and autosave.
 
 ## Phase 3 — Relationship and life-simulation layer
-- [ ] Relationship dimensions and event flags.
+- [x] Relationship dimensions and event flags, with progression logic extracted into independently tested pure functions.
 - [ ] Character routines and availability represented through authored scenes.
 - [ ] Phone, messages, contacts and calendar where story requires them.
 - [x] First enterable town location: Ravi Stores, with shelf browsing, product details, shopkeeper dialogue and saved discoveries.
