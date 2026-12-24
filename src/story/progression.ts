@@ -1,0 +1,33 @@
+import type { CharacterKey, Choice, ChoiceEffect, RelationshipStats } from './types';
+
+export type RelationshipBook = Record<CharacterKey, RelationshipStats>;
+export type MemoryBook = Record<CharacterKey, string[]>;
+
+export type ProgressionState = {
+  relationships: RelationshipBook;
+  memories: MemoryBook;
+  flags: string[];
+};
+
+export function getAvailableChoices(choices: Choice[] = [], state: ProgressionState): Choice[] {
+  return choices.filter(choice =>
+    (!choice.requiresFlag || state.flags.includes(choice.requiresFlag)) &&
+    (!choice.requiresRelationship ||
+      state.relationships[choice.requiresRelationship.character][choice.requiresRelationship.stat] >= choice.requiresRelationship.minimum)
+  );
+}
+
+export function applyChoiceEffects(state: ProgressionState, effects: ChoiceEffect[] = []): void {
+  for (const effect of effects) {
+    const stats = state.relationships[effect.character];
+    if (effect.changes) {
+      for (const [key, amount] of Object.entries(effect.changes) as [keyof RelationshipStats, number][]) {
+        stats[key] = Math.max(0, Math.min(10, stats[key] + amount));
+      }
+    }
+    if (effect.memory && !state.memories[effect.character].includes(effect.memory)) {
+      state.memories[effect.character].push(effect.memory);
+    }
+    if (effect.flag && !state.flags.includes(effect.flag)) state.flags.push(effect.flag);
+  }
+}
