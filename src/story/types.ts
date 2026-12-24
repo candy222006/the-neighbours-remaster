@@ -36,6 +36,7 @@ export type Choice = {
   label: string;
   next: string;
   effects?: ChoiceEffect[];
+  requiresFlag?: string;
 };
 
 export type Beat = {
