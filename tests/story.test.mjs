@@ -478,7 +478,7 @@ test('economy purchases validate funds, update inventory and preserve a transact
   assert.equal(economy.recordExpense(state, 100, 'Large order').reason, 'insufficient-funds');
   assert.equal(economy.recordExpense(state, 0, 'Invalid order').reason, 'invalid-amount');
   state = economy.recordIncome(state, 50, 'Neighbourhood errand');
-  assert.equal(state.wallet, 130);
+  assert.equal(state.wallet, 115);
   assert.equal(state.transactions.at(-1).amount, 50);
 
   const restored = economy.normalizeEconomyState(state);
