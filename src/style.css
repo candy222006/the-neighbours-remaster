@@ -312,3 +312,23 @@
 .person-identity strong{min-width:0}
 @media(max-width:600px){.person-portrait{width:42px;height:52px}.person-identity{gap:8px}}
 @media(prefers-reduced-motion:reduce){.portrait-placeholder img{animation:none}}
+
+
+/* Character motion 1.0: face anchors are calibrated per approved portrait. */
+.portrait-placeholder{isolation:isolate}
+.portrait-placeholder img{position:relative;z-index:0;transform-origin:50% 42%;animation:portrait-breathe 6.8s ease-in-out infinite}
+.portrait-motion{position:absolute;z-index:2;inset:0;overflow:hidden;pointer-events:none}
+.portrait-eyelid{position:absolute;top:var(--eye-top);width:var(--eye-width);height:var(--eye-height);border-radius:48% 48% 55% 55%;background:linear-gradient(180deg,color-mix(in srgb,var(--skin-tone),#fff 12%),var(--skin-tone) 72%,color-mix(in srgb,var(--skin-tone),#684638 16%));box-shadow:0 -1px 1px #4a302b33 inset;opacity:.98;transform:translateX(-50%) scaleY(0);transform-origin:center top;transition:transform 65ms ease-out}
+.portrait-eyelid-left{left:var(--eye-left)}
+.portrait-eyelid-right{left:var(--eye-right)}
+.portrait-placeholder.is-blinking .portrait-eyelid{transform:translateX(-50%) scaleY(1)}
+.portrait-mouth{position:absolute;top:var(--mouth-top);left:var(--mouth-left);width:var(--mouth-width);height:var(--mouth-height);border-radius:48% 48% 55% 55%;background:linear-gradient(180deg,#a95d62 0%,#71343a 34%,#351c20 76%,#9b565a 100%);box-shadow:0 1px 0 #f2b0a0 inset;opacity:0;transform:translate(-50%,-50%) scaleY(.08);transform-origin:center center}
+.character[data-state="speaking"] .portrait-mouth{animation:portrait-speaking 510ms ease-in-out infinite}
+.character[data-state="listening"] .portrait-mouth{animation:none;opacity:0}
+@keyframes portrait-breathe{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(.35px,-1px,0) scale(1.002,1.006)}}
+@keyframes portrait-speaking{0%,100%{opacity:0;transform:translate(-50%,-50%) scaleY(.08)}18%{opacity:.92;transform:translate(-50%,-50%) scaleY(.55)}34%{opacity:.96;transform:translate(-50%,-50%) scaleY(1)}55%{opacity:.86;transform:translate(-50%,-50%) scaleY(.35)}73%{opacity:.94;transform:translate(-50%,-50%) scaleY(.78)}}
+@media(prefers-reduced-motion:reduce){
+  .portrait-placeholder img{animation:none!important}
+  .portrait-eyelid{transition:none}
+  .character[data-state="speaking"] .portrait-mouth{animation:none;opacity:0}
+}
