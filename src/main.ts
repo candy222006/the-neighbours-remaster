@@ -90,16 +90,51 @@ function load(): boolean {
     const legacy = current ? null : localStorage.getItem(LEGACY_SAVE_KEY);
     const raw = current || legacy;
     if (!raw) return false;
-    const parsed = JSON.parse(raw) as Partial<SaveData>;
-    if (!parsed || typeof parsed.beatId !== 'string' || !story[parsed.beatId] || !Array.isArray(parsed.history)) return false;
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== 'object') return false;
+    const candidate = parsed as Record<string, unknown>;
+    if (typeof candidate.beatId !== 'string' || !story[candidate.beatId] || !Array.isArray(candidate.history)) return false;
+
     const defaults = freshState();
+    const validNumber = (value: unknown): number =>
+      typeof value === 'number' && Number.isFinite(value) ? Math.max(0, Math.min(10, value)) : 0;
+    const relationshipFor = (key: CharacterKey): RelationshipStats => {
+      const rawStats = candidate.relationships && typeof candidate.relationships === 'object'
+        ? (candidate.relationships as Record<string, unknown>)[key] : undefined;
+      const stats = rawStats && typeof rawStats === 'object' ? rawStats as Record<string, unknown> : {};
+      return {
+        familiarity: validNumber(stats.familiarity),
+        trust: validNumber(stats.trust),
+        chemistry: validNumber(stats.chemistry),
+        affection: validNumber(stats.affection),
+        respect: validNumber(stats.respect)
+      };
+    };
+    const memoriesFor = (key: CharacterKey): string[] => {
+      const rawMemories = candidate.memories && typeof candidate.memories === 'object'
+        ? (candidate.memories as Record<string, unknown>)[key] : undefined;
+      return Array.isArray(rawMemories)
+        ? [...new Set(rawMemories.filter((item): item is string => typeof item === 'string').map(item => item.slice(0, 240)))].slice(0, 80)
+        : [];
+    };
+
     state = {
-      ...defaults,
-      beatId: parsed.beatId,
-      history: parsed.history.filter((line): line is string => typeof line === 'string'),
-      relationships: parsed.relationships || defaults.relationships,
-      memories: parsed.memories || defaults.memories,
-      flags: Array.isArray(parsed.flags) ? parsed.flags : []
+      version: 3,
+      beatId: candidate.beatId,
+      history: candidate.history.filter((line): line is string => typeof line === 'string').slice(-500).map(line => line.slice(0, 2000)),
+      relationships: {
+        ananya: relationshipFor('ananya'),
+        meera: relationshipFor('meera'),
+        devika: relationshipFor('devika')
+      },
+      memories: {
+        ananya: memoriesFor('ananya'),
+        meera: memoriesFor('meera'),
+        devika: memoriesFor('devika')
+      },
+      flags: Array.isArray(candidate.flags)
+        ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))].slice(0, 200)
+        : []
     };
     save(true);
     return true;
