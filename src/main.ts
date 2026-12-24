@@ -461,7 +461,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(butt
   if (!item) return;
   const catalogueItem = raviStoreItems.find(candidate => candidate.id === action);
   selectedStoreItem = catalogueItem?.id ?? null;
-  const buyButton = $('#store-buy-button');
+  const buyButton = $<HTMLButtonElement>('#store-buy-button');
   buyButton.hidden = !catalogueItem;
   if (catalogueItem) {
     buyButton.textContent = 'BUY FOR ₹' + catalogueItem.price;
@@ -488,7 +488,7 @@ $('#store-buy-button').addEventListener('click', () => {
   state.history.push('Ravi Stores — Bought ' + item.name + ' for ₹' + item.price + '. Wallet: ₹' + state.economy.wallet + '.');
   save(true);
   renderStoreEconomy();
-  $('#store-buy-button').disabled = state.economy.wallet < item.price;
+  $<HTMLButtonElement>('#store-buy-button').disabled = state.economy.wallet < item.price;
   toast(item.name + ' added to your bag.');
 });
 $('#history-button').addEventListener('click', () => {
