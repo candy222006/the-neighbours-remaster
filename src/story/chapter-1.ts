@@ -944,7 +944,8 @@ export const chapterOneStory: Story = {
       { label: 'Help Devika organise the residents’ sign-up table.', next: 'saturday-devika', effects: [{ character: 'devika', changes: { familiarity: 1, respect: 1 }, memory: 'Candy helped Devika organise the residents’ sign-up table.', flag: 'saturday-contribution-devika' }] },
       { label: 'Ask Meera how the photographs turned out.', next: 'saturday-meera-callback', requiresFlag: 'asked-meera-about-photography' },
       { label: 'Check whether Devika’s papers survived the rain.', next: 'saturday-devika-callback', requiresFlag: 'returned-devika-folder' },
-      { label: 'Greet Ananya again before joining the work.', next: 'saturday-ananya-callback', requiresFlag: 'met-ananya' }
+      { label: 'Greet Ananya again before joining the work.', next: 'saturday-ananya-callback', requiresFlag: 'met-ananya' },
+      { label: 'Mention the tea-stall regulars who recognised Ajja.', next: 'saturday-tea-stall-callback', requiresFlag: 'visited-tea-stall' }
     ]
   },
   'saturday-ananya': {
@@ -985,6 +986,14 @@ export const chapterOneStory: Story = {
     speaker: 'Ananya', background: 'town-square', day: 'SATURDAY', period: 'MORNING',
     next: 'saturday-ananya',
     text: '“Candy, hello again. Settling in a little better?” Ananya is sorting a tray of small labels beside the saplings. She remembers that I am staying with Srinivasa and Saraswathi, but does not pretend we know each other well. “We’re trying to match each plant to the right corner. If you don’t mind helping, I could use another pair of eyes.”'
+  },
+  'saturday-tea-stall-callback': {
+    speaker: 'Tea-stall owner',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-team',
+    text: '“ಅಯ್ಯೋ, Srinivasa avara ಮೊಮ್ಮಗ!” The tea-stall owner calls from beside the flask table, recognising me from Tuesday. “That day you had one tea with less sugar, remember?” One of the regulars leans over to ask whether Ajja still reads the newspaper from cover to cover. I tell them he does. “ಹಾಗಾದ್ರೆ ಅವರಿಗೆ ಹೇಳು, next time tea ನಮ್ಮಿಂದ,” the owner says. He has brought a flask for the volunteers and is already pouring small paper cups. The little exchange makes the gathering feel less like a room full of strangers and more like the same neighbourhood seen from another corner. “ಹೋಗು, ಕೆಲಸ ಮಾಡು. Tea ಮುಗಿದ ಮೇಲೆ ಇನ್ನೊಂದು ಸಿಗುತ್ತೆ,” he adds, waving me towards the saplings.'
   },
   'saturday-team': {
     speaker: 'Narration',
