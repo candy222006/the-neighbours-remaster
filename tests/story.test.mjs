@@ -528,28 +528,35 @@ test('phone messages and contacts unlock from authored story encounters and pers
 });
 
 
-test('neighbour presence follows authored scene appearances instead of inventing a live tracker', async () => {
+test('neighbour availability follows authored weekday routines and story knowledge', async () => {
   const source = await readFile(new URL('../src/story/routines.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText.replace("import type { CharacterKey } from './types';", '');
   const routines = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
-  const ananya = routines.getScenePresence('tuesday-ananya-open', 'Ananya');
-  assert.equal(ananya.length, 1);
-  assert.equal(ananya[0].status, 'with-you');
-  assert.equal(ananya[0].location, 'Ananya’s garden');
 
-  const meera = routines.getScenePresence('wednesday-meera-intro', 'Meera');
+  const firstMeeting = routines.getTownPresence('TUESDAY', 'LATE MORNING', 'tuesday-ananya-open', 'Ananya', []);
+  assert.equal(firstMeeting.length, 1);
+  assert.equal(firstMeeting[0].status, 'with-you');
+  assert.equal(firstMeeting[0].location, 'Ananya’s garden');
+
+  const knownAnanya = routines.getTownPresence('TUESDAY', 'AFTERNOON', 'tuesday-later', 'Narration', ['met-ananya']);
+  assert.equal(knownAnanya.length, 1);
+  assert.equal(knownAnanya[0].status, 'busy');
+  assert.match(knownAnanya[0].activity, /school pickup/);
+  assert.deepEqual(routines.getTownPresence('TUESDAY', 'AFTERNOON', 'tuesday-later', 'Narration', []), []);
+
+  const meera = routines.getTownPresence('WEDNESDAY', 'LATE MORNING', 'wednesday-meera-intro', 'Meera', []);
   assert.equal(meera.length, 1);
-  assert.equal(meera[0].character, 'meera');
   assert.equal(meera[0].status, 'with-you');
+  const knownMeeraElsewhere = routines.getTownPresence('WEDNESDAY', 'LATE MORNING', 'wednesday-square-detail', 'Narration', ['met-meera']);
+  assert.equal(knownMeeraElsewhere[0].status, 'around');
+  assert.equal(knownMeeraElsewhere[0].location, 'Green path');
 
-  const devika = routines.getScenePresence('thursday-devika-intro', 'Devika');
-  assert.equal(devika.length, 1);
+  const devika = routines.getTownPresence('THURSDAY', 'LATE MORNING', 'thursday-devika-intro', 'Devika', []);
   assert.equal(devika[0].status, 'with-you');
-
-  const saturday = routines.getScenePresence('saturday-team-meera', 'Meera');
+  const saturday = routines.getTownPresence('SATURDAY', 'LATE MORNING', 'saturday-team-meera', 'Meera', []);
   assert.deepEqual(saturday.map(person => person.character), ['ananya', 'meera', 'devika']);
   assert.equal(saturday.filter(person => person.status === 'with-you').length, 1);
-  assert.deepEqual(routines.getScenePresence('sunday-solo', 'Narration'), []);
+  assert.deepEqual(routines.getTownPresence('SUNDAY', 'LATE MORNING', 'sunday-solo', 'Narration', []), []);
 });
