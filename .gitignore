@@ -6,6 +6,9 @@ dist/
 build/
 out/
 
+# TypeScript
+*.tsbuildinfo
+
 # Local environment
 .env
 .env.*
