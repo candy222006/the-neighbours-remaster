@@ -558,5 +558,6 @@ test('neighbour availability follows authored weekday routines and story knowled
   const saturday = routines.getTownPresence('SATURDAY', 'LATE MORNING', 'saturday-team-meera', 'Meera', []);
   assert.deepEqual(saturday.map(person => person.character), ['ananya', 'meera', 'devika']);
   assert.equal(saturday.filter(person => person.status === 'with-you').length, 1);
+  assert.deepEqual(routines.getTownPresence('SATURDAY', 'LATE MORNING', 'saturday-home', 'Narration', []), []);
   assert.deepEqual(routines.getTownPresence('SUNDAY', 'LATE MORNING', 'sunday-solo', 'Narration', []), []);
 });
