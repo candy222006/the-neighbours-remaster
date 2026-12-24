@@ -1,0 +1,98 @@
+import type { EconomyState, StoreItem } from './types';
+
+export const raviStoreItems: StoreItem[] = [
+  { id: 'parle-g', name: 'Parle-G biscuits', price: 10, category: 'snack' },
+  { id: 'good-day', name: 'Good Day cookies', price: 20, category: 'snack' },
+  { id: 'mixture', name: 'Spicy mixture', price: 15, category: 'snack' },
+  { id: 'soap', name: 'Bathing soap', price: 28, category: 'household' },
+  { id: 'tea-powder', name: 'Tea powder', price: 65, category: 'household' },
+  { id: 'notebook', name: 'Ruled notebook', price: 35, category: 'stationery' }
+];
+
+export const STARTING_CASH = 500;
+const MAX_TRANSACTIONS = 100;
+
+export function createEconomyState(startingCash = STARTING_CASH): EconomyState {
+  return {
+    wallet: Math.max(0, Math.floor(Number.isFinite(startingCash) ? startingCash : STARTING_CASH)),
+    inventory: {},
+    transactions: []
+  };
+}
+
+export function purchaseStoreItem(
+  state: EconomyState,
+  itemId: string,
+  quantity = 1
+): { ok: true; state: EconomyState } | { ok: false; reason: 'unknown-item' | 'invalid-quantity' | 'insufficient-funds'; state: EconomyState } {
+  const item = raviStoreItems.find(candidate => candidate.id === itemId);
+  if (!item) return { ok: false, reason: 'unknown-item', state };
+  if (!Number.isSafeInteger(quantity) || quantity < 1 || quantity > 99) {
+    return { ok: false, reason: 'invalid-quantity', state };
+  }
+  const total = item.price * quantity;
+  if (state.wallet < total) return { ok: false, reason: 'insufficient-funds', state };
+
+  const wallet = state.wallet - total;
+  const inventory = { ...state.inventory, [item.id]: (state.inventory[item.id] ?? 0) + quantity };
+  const transaction = {
+    id: 'purchase-' + (state.transactions.length + 1),
+    kind: 'purchase' as const,
+    amount: -total,
+    description: quantity === 1 ? item.name : quantity + ' × ' + item.name,
+    itemId: item.id,
+    quantity,
+    balanceAfter: wallet
+  };
+  return {
+    ok: true,
+    state: { wallet, inventory, transactions: [...state.transactions, transaction].slice(-MAX_TRANSACTIONS) }
+  };
+}
+
+export function recordIncome(state: EconomyState, amount: number, description: string): EconomyState {
+  if (!Number.isSafeInteger(amount) || amount <= 0 || !description.trim()) return state;
+  const wallet = state.wallet + amount;
+  if (!Number.isSafeInteger(wallet)) return state;
+  const transaction = {
+    id: 'income-' + (state.transactions.length + 1),
+    kind: 'income' as const,
+    amount,
+    description: description.trim().slice(0, 120),
+    balanceAfter: wallet
+  };
+  return { ...state, wallet, transactions: [...state.transactions, transaction].slice(-MAX_TRANSACTIONS) };
+}
+
+export function normalizeEconomyState(value: unknown): EconomyState {
+  if (!value || typeof value !== 'object') return createEconomyState();
+  const candidate = value as Record<string, unknown>;
+  const wallet = typeof candidate.wallet === 'number' && Number.isSafeInteger(candidate.wallet)
+    ? Math.max(0, candidate.wallet) : STARTING_CASH;
+  const rawInventory = candidate.inventory && typeof candidate.inventory === 'object'
+    ? candidate.inventory as Record<string, unknown> : {};
+  const inventory: Record<string, number> = {};
+  for (const item of raviStoreItems) {
+    const count = rawInventory[item.id];
+    if (typeof count === 'number' && Number.isSafeInteger(count) && count > 0) inventory[item.id] = Math.min(count, 999);
+  }
+  const rawTransactions = Array.isArray(candidate.transactions) ? candidate.transactions : [];
+  const transactions = rawTransactions.slice(-MAX_TRANSACTIONS).flatMap((entry, index) => {
+    if (!entry || typeof entry !== 'object') return [];
+    const row = entry as Record<string, unknown>;
+    if ((row.kind !== 'purchase' && row.kind !== 'income') ||
+      typeof row.amount !== 'number' || !Number.isSafeInteger(row.amount) ||
+      typeof row.description !== 'string' || typeof row.balanceAfter !== 'number' ||
+      !Number.isSafeInteger(row.balanceAfter) || row.balanceAfter < 0) return [];
+    return [{
+      id: typeof row.id === 'string' ? row.id.slice(0, 80) : 'transaction-' + index,
+      kind: row.kind,
+      amount: row.amount,
+      description: row.description.slice(0, 120),
+      ...(typeof row.itemId === 'string' && raviStoreItems.some(item => item.id === row.itemId) ? { itemId: row.itemId } : {}),
+      ...(typeof row.quantity === 'number' && Number.isSafeInteger(row.quantity) && row.quantity > 0 ? { quantity: Math.min(row.quantity, 99) } : {}),
+      balanceAfter: row.balanceAfter
+    }];
+  });
+  return { wallet, inventory, transactions };
+}
