@@ -244,3 +244,18 @@ test('title and in-game menus expose functional navigation without replacing the
   assert.match(source, /save\(true\);\s*\$\('#menu-modal'\)\.hidden = true;\s*\$\('#dialogue-wrap'\)\.hidden = true;/);
   assert.match(source, /else if \(!\$\('#dialogue-wrap'\)\.hidden\) \$\('#menu-modal'\)\.hidden = false/);
 });
+
+
+test('town map contains grounded first-week locations and maps the active story background', async () => {
+  const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  for (const place of ['Grandparents’ home', 'Ravi Stores', 'The tea stall', 'Ananya’s garden', 'The green walking path', 'Town square', 'Morning market', 'The lakeside']) {
+    assert.ok(source.includes(place), 'missing map location: ' + place);
+  }
+  assert.match(source, /function currentLocationId\(\): string/);
+  assert.match(source, /backgrounds\.includes\(background\)/);
+  assert.match(source, /id="map-button"/);
+  assert.match(source, /id="town-map-modal"/);
+  assert.match(source, /renderTownMap\(\)/);
+  assert.match(source, /map-location-description/);
+  assert.match(source, /Independent travel, enterable interiors and shop browsing/);
+});
