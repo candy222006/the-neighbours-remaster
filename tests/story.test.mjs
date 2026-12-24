@@ -601,7 +601,7 @@ test('tea stall becomes enterable after the first visit and its orders affect th
   assert.match(main, /state.flags.includes('visited-tea-stall')/);
   assert.match(main, /recordExpense(state.economy, item.price, item.name + ' at the tea stall')/);
   assert.match(main, /renderTeaStallWallet()/);
-  assert.match(main, /state.history.push('Tea stall — '/);
+  assert.ok(main.includes("state.history.push('Tea stall — '"));
   const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
   assert.match(css, /.tea-stall-scene/);
   assert.match(css, /.tea-stall-menu/);
