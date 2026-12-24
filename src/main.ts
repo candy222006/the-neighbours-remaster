@@ -39,7 +39,7 @@ if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <main class="vn-shell">
-  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
+  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="map-button">MAP</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
   <section class="stage">
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
@@ -48,6 +48,7 @@ app.innerHTML = `
     <div class="character" id="character" hidden><div class="portrait-placeholder"><span id="portrait-initial">S</span></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span></div></div></div>
     <div class="modal inspection-modal" id="interaction-modal" hidden><article class="inspection-card" role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-kicker">A CLOSER LOOK</div><header><h2 id="inspection-title"></h2><button type="button" data-close="interaction-modal" aria-label="Close inspection">×</button></header><p id="inspection-detail"></p><div class="inspection-footer"><span>THE NEIGHBOURS · FIELD NOTES</span><button type="button" class="inspection-done" data-close="interaction-modal">BACK TO SCENE</button></div></article></div>
+    <div class="modal town-map-modal" id="town-map-modal" hidden><div class="modal-card town-map-card" role="dialog" aria-modal="true" aria-labelledby="town-map-title"><header><div><span class="map-eyebrow">COASTAL KARNATAKA · FIELD GUIDE</span><h2 id="town-map-title">Around the neighbourhood</h2></div><button data-close="town-map-modal" aria-label="Close map">×</button></header><p class="small-note map-intro">A growing map of familiar corners and places mentioned during the first week.</p><div class="town-map-layout"><div class="town-map-art" id="town-map-art" aria-label="Illustrated neighbourhood map"><div class="map-water"></div><div class="map-greenbelt"></div><div class="map-road map-road-main"></div><div class="map-road map-road-side"></div><div class="map-road map-road-lane"></div><span class="map-label map-label-north">NORTH</span><span class="map-label map-label-water">LAKE & GREENBELT</span><div id="town-map-pins"></div></div><aside class="map-location-panel"><span class="map-eyebrow">PLACE DETAILS</span><h3 id="map-location-name">Grandparents’ home</h3><span id="map-location-type" class="map-location-type">HOME</span><p id="map-location-description"></p><div class="map-current-note" id="map-current-note">YOU ARE HERE</div></aside></div><div class="map-directory-heading"><strong>PLACES IN THE FIRST WEEK</strong><span>Select a pin to learn more</span></div><div class="map-directory" id="map-directory"></div><p class="map-footnote">This is the first layer of the town map. Independent travel, enterable interiors and shop browsing will be built on top of this location system.</p></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
     <div class="modal" id="settings-modal" hidden><div class="modal-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><button id="save-button" class="secondary-button">SAVE PROGRESS</button><p class="small-note">Progress is stored on this device. The opening story is designed to work offline.</p></div></div>
@@ -64,6 +65,19 @@ let textScale = 1;
 let toastTimer = 0;
 let exploring = false;
 let lastInspectionTrigger: HTMLButtonElement | null = null;
+let selectedMapLocation = 'home';
+
+const townLocations = [
+  { id: 'home', name: 'Grandparents’ home', type: 'HOME', description: 'A familiar house with a shaded veranda, a lived-in kitchen and a garden that has quietly grown since your last visit.', x: 19, y: 63, backgrounds: ['arrival', 'veranda', 'living-room'] },
+  { id: 'lane', name: 'The neighbourhood lane', type: 'STREET', description: 'Rain trees shade the road between independent homes. Mornings bring milk deliveries, scooters, familiar greetings and the sound of gates opening.', x: 43, y: 49, backgrounds: ['morning-lane'] },
+  { id: 'provision', name: 'Ravi Stores', type: 'PROVISION SHOP', description: 'A small local shop with biscuit jars, household essentials, a weighing scale and a shopkeeper who remembers the families on this street.', x: 63, y: 39, backgrounds: ['shop'] },
+  { id: 'tea', name: 'The tea stall', type: 'TEA & TIFFIN', description: 'Steel tumblers, a chalk menu and a steady stream of regulars. Conversations here move easily between local news and friendly teasing.', x: 77, y: 56, backgrounds: ['tea-stall'] },
+  { id: 'ananya', name: 'Ananya’s garden', type: 'NEIGHBOUR’S HOME', description: 'A welcoming garden beside the lane, with jasmine near the wall and small signs of a busy family home.', x: 38, y: 73, backgrounds: ['ananya-garden'] },
+  { id: 'green-path', name: 'The green walking path', type: 'WALKING TRAIL', description: 'An uneven stone path beneath trees, with a narrow rainwater channel and glimpses of the low green ridge beyond town.', x: 56, y: 82, backgrounds: ['green-path'] },
+  { id: 'square', name: 'Town square', type: 'COMMUNITY SPACE', description: 'A shaded public corner with a noticeboard, benches and room for small neighbourhood gatherings and weekend activities.', x: 83, y: 27, backgrounds: ['town-square'] },
+  { id: 'market', name: 'Morning market', type: 'MARKET', description: 'Vegetable crates, canvas awnings and the lively rhythm of a town getting its day started. Rain can turn the whole place fragrant.', x: 28, y: 28, backgrounds: ['market-street'] },
+  { id: 'lake', name: 'The lakeside', type: 'OUTDOORS', description: 'A quiet stretch of water edged with reeds. The surface catches the sky and the hills beyond the trees.', x: 9, y: 15, backgrounds: [] }
+];
 
 function toast(message: string): void {
   const el = $('#toast');
@@ -245,6 +259,44 @@ function renderSceneInteractions(): void {
   }
 }
 
+function currentLocationId(): string {
+  const background = story[state.beatId].background;
+  return townLocations.find(location => location.backgrounds.includes(background))?.id ?? 'home';
+}
+function renderTownMap(): void {
+  const current = currentLocationId();
+  const selected = townLocations.find(location => location.id === selectedMapLocation) ?? townLocations[0];
+  const pins = $('#town-map-pins');
+  const directory = $('#map-directory');
+  pins.innerHTML = '';
+  directory.innerHTML = '';
+  for (const location of townLocations) {
+    const isCurrent = location.id === current;
+    const pin = document.createElement('button');
+    pin.type = 'button';
+    pin.className = 'map-pin' + (location.id === selected.id ? ' is-selected' : '') + (isCurrent ? ' is-current' : '');
+    pin.style.left = location.x + '%';
+    pin.style.top = location.y + '%';
+    pin.textContent = String(townLocations.indexOf(location) + 1);
+    pin.setAttribute('aria-label', location.name + (isCurrent ? ', current location' : ''));
+    pin.addEventListener('click', () => { selectedMapLocation = location.id; renderTownMap(); });
+    pins.append(pin);
+    const item = document.createElement('button');
+    item.type = 'button';
+    item.className = 'map-directory-item' + (location.id === selected.id ? ' is-selected' : '') + (isCurrent ? ' is-current' : '');
+    const name = document.createElement('strong'); name.textContent = location.name;
+    const type = document.createElement('span'); type.textContent = location.type;
+    const status = document.createElement('small'); status.textContent = isCurrent ? 'YOU ARE HERE' : 'FIRST-WEEK LOCATION';
+    item.append(name, type, status);
+    item.addEventListener('click', () => { selectedMapLocation = location.id; renderTownMap(); });
+    directory.append(item);
+  }
+  $('#map-location-name').textContent = selected.name;
+  $('#map-location-type').textContent = selected.type;
+  $('#map-location-description').textContent = selected.description;
+  $('#map-current-note').textContent = selected.id === current ? 'YOU ARE HERE' : 'A PLACE IN YOUR TOWN';
+  $('#map-current-note').classList.toggle('is-away', selected.id !== current);
+}
 function render(): void {
   const beat = story[state.beatId];
   $('#scene-art').className = 'scene-art scene-' + beat.background + ' time-' + (beat.period || 'morning').toLowerCase().replace(/\\s+/g, '-') + ' effect-' + (beat.effect || 'none') + ' scene-enter';
@@ -329,6 +381,7 @@ $('#explore-toggle').addEventListener('click', () => {
   $('#explore-toggle').setAttribute('aria-expanded', String(exploring));
   $('#explore-toggle').classList.toggle('is-active', exploring);
 });
+$('#map-button').addEventListener('click', () => { selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#history-button').addEventListener('click', () => {
   const content = $('#history-content');
   content.innerHTML = '';
