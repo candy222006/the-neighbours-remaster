@@ -641,6 +641,7 @@ export const chapterOneStory: Story = {
     text: 'ಸರಿ, Candy. ಮತ್ತೆ ಸಿಗೋಣ. (All right, Candy. See you around.) Her phone vibrates. She glances at the screen and exhales. “Work has found me even here. Enjoy the rest of your morning.”',
     choices: [
       { label: 'Wish her a good day and let her go.', next: 'thursday-devika-close' },
+      { label: 'Ask what kind of work she does nearby.', next: 'thursday-devika-work', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika briefly explains her legal consulting work before returning to a deadline.' }] },
       { label: 'Ask if she needs help with anything else.', next: 'thursday-devika-help', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy offers further help, and Devika politely declines.' }] }
     ]
   },
@@ -730,7 +731,7 @@ export const chapterOneStory: Story = {
     background: 'veranda',
     day: 'FRIDAY',
     period: 'MORNING',
-    next: 'friday-noticeboard',
+    next: 'friday-garden-ananya',
     text: 'ಆ ಕುಂಡಿಗೆ ಸ್ವಲ್ಪ ನೀರು ಹಾಕು. ಜಾಸ್ತಿ ಬೇಡ, ಬೇರು ಕೊಳೆಯುತ್ತೆ. (Give that pot a little water. Not too much, or the roots will rot.) She shows me which plants need attention and which ones are fine. The work is simple, and she talks as she goes—about a neighbour’s new plant, the rain, and a shop that has changed owners.'
   },
   'friday-path': {
@@ -1165,6 +1166,23 @@ export const chapterOneStory: Story = {
     "period": "LATE MORNING",
     "next": "sunday-lakeside",
     "text": "I take the last stretch alone. The path is damp under the trees, and the occasional sound of a bicycle bell carries from behind. At the water, a fisherman is untangling a line while two walkers compare the weather forecast on a phone. Nobody pays me much attention. I find that oddly comforting; I can be part of the morning without needing to join every conversation."
+  },
+  "thursday-devika-work": {
+    "speaker": "Devika",
+    "background": "market-street",
+    "day": "THURSDAY",
+    "period": "LATE MORNING",
+    "next": "thursday-devika-close",
+    "text": "'Legal consulting,' she says, shifting the folder beneath her arm. 'Mostly reviewing agreements and helping people understand what they are signing. The work is less dramatic than people imagine.' Her phone vibrates again. 'Today I have a document to finish before lunch, which is why I should stop talking and actually go.' She gives a small, almost apologetic smile. 'It was nice meeting you, Candy. See you around.'"
+  },
+  "friday-garden-ananya": {
+    "speaker": "Ananya",
+    "background": "ananya-garden",
+    "effect": "breeze",
+    "day": "FRIDAY",
+    "period": "LATE MORNING",
+    "next": "friday-noticeboard",
+    "text": "A gate clicks open next door. Ananya comes through carrying a cloth tote and a folded umbrella, speaking into her phone in a low voice. 'Yes, I saw the drawings. I'll send the revised measurements after lunch.' She ends the call when she notices us. 'Morning. School pickup done, one client call survived. Now I have exactly twelve minutes before somebody remembers they need a chart for Monday.' She glances at the plants Ajji is watering. 'ಅಯ್ಯೋ, ಈ ಗಿಡ ಇನ್ನೂ ಬದುಕಿದೆಯಾ? Good work.' She asks Ajji about the rain, exchanges two quick neighbourhood updates, then heads inside. The visit is brief because her day is already moving."
   },
   'sunday-end': {
     speaker: 'Narration',
