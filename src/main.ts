@@ -1,4 +1,5 @@
 import './style.css';
+import { animateSceneEntrance } from './animation/scene-motion';
 
 
 import { chapterOneStory } from './story/chapter-1';
@@ -563,12 +564,8 @@ function render(): void {
       activeBlinkCharacter = null;
     }
     character.classList.toggle('has-portrait', !!activePerson);
-    character.classList.remove('character-enter');
-    void character.offsetWidth;
-    character.classList.add('character-enter');
   }
   const panel = document.querySelector<HTMLElement>('.dialogue-panel');
-  if (panel) { panel.classList.remove('dialogue-enter'); void panel.offsetWidth; panel.classList.add('dialogue-enter'); }
   const choices = $('#choices');
   choices.innerHTML = '';
   $('#next-button').hidden = availableChoices.length > 0 || !beat.next;
@@ -587,6 +584,7 @@ function render(): void {
     });
     choices.append(button);
   }
+  animateSceneEntrance(character.hidden ? null : character, panel, dialogue, choices);
   $('#progress').textContent = 'SCENE ' + (state.history.length + 1);
   updatePhoneBadge();
 }
