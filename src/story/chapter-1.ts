@@ -205,8 +205,8 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     text: 'ಹಾಯ್! ನೀನು ಶ್ರೀನಿವಾಸ ಅಂಕಲ್ ಅವರ ಮೊಮ್ಮಗ ಅಲ್ವಾ? ನಾನು ಅನನ್ಯ. (Hi! You’re Srinivasa uncle’s grandson, right? I’m Ananya.)',
     choices: [
-      { label: '“Yeah. Candy. Still getting used to the place.”', next: 'tuesday-ananya-bye' },
-      { label: '“ಹೌದು. ನಿಮ್ಮನ್ನು ಹಿಂದೆ ನೋಡಿದ ನೆನಪಿದೆ.” (Yes. I think I’ve seen you before.)', next: 'tuesday-ananya-bye' }
+      { label: '“Yeah. Candy. Still getting used to the place.”', next: 'tuesday-ananya-bye', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Their first proper introduction in the neighbourhood.' }] },
+      { label: '“ಹೌದು. ನಿಮ್ಮನ್ನು ಹಿಂದೆ ನೋಡಿದ ನೆನಪಿದೆ.” (Yes. I think I’ve seen you before.)', next: 'tuesday-ananya-bye', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.' }] }
     ]
   },
   'tuesday-ananya-bye': {
@@ -269,8 +269,8 @@ export const chapterOneStory: Story = {
     period: 'LATE MORNING',
     text: 'A woman crouches near the flowering hedge, adjusting the angle of a camera. She takes two photographs, checks the screen and notices me looking.',
     choices: [
-      { label: 'Offer a small greeting.', next: 'wednesday-meera-hello' },
-      { label: 'Wait until she finishes.', next: 'wednesday-meera-wait' },
+      { label: 'Offer a small greeting.', next: 'wednesday-meera-hello', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'A first greeting on the green path.' }] },
+      { label: 'Wait until she finishes.', next: 'wednesday-meera-wait', effects: [{ character: 'meera', changes: { respect: 1 }, memory: 'Candy gives Meera space to finish taking photographs.' }] },
       { label: 'Keep walking; maybe another time.', next: 'wednesday-meera-missed' }
     ]
   },
@@ -302,8 +302,8 @@ export const chapterOneStory: Story = {
     period: 'LATE MORNING',
     text: 'ನಾನು ಮೀರಾ. ಇಲ್ಲೇ ಹತ್ತಿರ ಇರುತ್ತೇನೆ. ಫೋಟೋಗ್ರಫಿ ಕೆಲಸ ಮಾಡ್ತೀನಿ. (I’m Meera. I live nearby. I work in photography.)',
     choices: [
-      { label: 'Ask what she was photographing.', next: 'wednesday-meera-photo' },
-      { label: 'Introduce yourself and keep it brief.', next: 'wednesday-meera-brief' }
+      { label: 'Ask what she was photographing.', next: 'wednesday-meera-photo', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Meera shares a photograph of flowers caught in a patch of afternoon light.' }] },
+      { label: 'Introduce yourself and keep it brief.', next: 'wednesday-meera-brief', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'A brief introduction before Meera heads back to work.' }] }
     ]
   },
   'wednesday-meera-photo': {
@@ -446,8 +446,8 @@ export const chapterOneStory: Story = {
     period: 'LATE MORNING',
     text: 'A slim folder slips from a woman’s open tote and lands near the edge of the pavement. She has already taken two steps before noticing. I pick it up before the passing scooters can splash it.',
     choices: [
-      { label: 'Call out and hand it back.', next: 'thursday-devika-hello' },
-      { label: 'Walk over and return it quietly.', next: 'thursday-devika-return' }
+      { label: 'Call out and hand it back.', next: 'thursday-devika-hello', effects: [{ character: 'devika', changes: { familiarity: 1, trust: 1 }, memory: 'Candy returns Devika’s folder before it gets caught in the rain.' }] },
+      { label: 'Walk over and return it quietly.', next: 'thursday-devika-return', effects: [{ character: 'devika', changes: { familiarity: 1, respect: 1 }, memory: 'Candy quietly returns Devika’s folder in the market.' }] }
     ]
   },
   'thursday-devika-hello': {
@@ -476,8 +476,8 @@ export const chapterOneStory: Story = {
     period: 'LATE MORNING',
     text: 'ನಾನು ದೇವಿಕಾ ಮೆನನ್. ಇಲ್ಲೇ ಹತ್ತಿರ ಕೆಲಸ ಇದೆ. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.”',
     choices: [
-      { label: '“Candy. I’m staying with my grandparents for a while.”', next: 'thursday-devika-chat' },
-      { label: '“ಹೌದು, ಅವರ ಮನೆಯಲ್ಲೇ ಇದ್ದೀನಿ. (Yes, I’m staying at their house.)”', next: 'thursday-devika-chat' }
+      { label: '“Candy. I’m staying with my grandparents for a while.”', next: 'thursday-devika-chat', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika learns Candy is staying with Srinivasa and Saraswathi.' }] },
+      { label: '“ಹೌದು, ಅವರ ಮನೆಯಲ್ಲೇ ಇದ್ದೀನಿ. (Yes, I’m staying at their house.)”', next: 'thursday-devika-chat', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika learns Candy is staying with Srinivasa and Saraswathi.' }] }
     ]
   },
   'thursday-devika-chat': {
@@ -488,7 +488,7 @@ export const chapterOneStory: Story = {
     text: 'ಸರಿ, Candy. ಮತ್ತೆ ಸಿಗೋಣ. (All right, Candy. See you around.) Her phone vibrates. She glances at the screen and exhales. “Work has found me even here. Enjoy the rest of your morning.”',
     choices: [
       { label: 'Wish her a good day and let her go.', next: 'thursday-devika-close' },
-      { label: 'Ask if she needs help with anything else.', next: 'thursday-devika-help' }
+      { label: 'Ask if she needs help with anything else.', next: 'thursday-devika-help', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy offers further help, and Devika politely declines.' }] }
     ]
   },
   'thursday-devika-help': {
