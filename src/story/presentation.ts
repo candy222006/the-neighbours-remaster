@@ -38,5 +38,11 @@ export const characterPresentations: Record<string, CharacterPresentation> = {
   'sunday-close-town': { expression: 'amused', pose: 'seated' },
   'monday-week-two-measure': { expression: 'focused', pose: 'working' },
   'monday-week-two-organise': { expression: 'focused', pose: 'working' },
-  'monday-week-two-document': { expression: 'focused', pose: 'holding-camera' }
+  'monday-week-two-document': { expression: 'focused', pose: 'holding-camera' },
+  'tuesday-week-two-ananya': { expression: 'warm', pose: 'working' },
+  'tuesday-week-two-devika': { expression: 'focused', pose: 'working' },
+  'tuesday-week-two-meera-callback': { expression: 'thoughtful', pose: 'holding-camera' },
+  'tuesday-week-two-meera': { expression: 'focused', pose: 'holding-camera' },
+  'tuesday-week-two-meera-talk': { expression: 'warm', pose: 'holding-camera' },
+  'tuesday-week-two-meera-space': { expression: 'amused', pose: 'holding-camera' }
 };
