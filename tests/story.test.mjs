@@ -185,3 +185,29 @@ test('Sunday family and solo outings get distinct scenes before converging at th
   assert.equal(story['sunday-solo-stop'].next, 'sunday-lakeside');
   assert.equal(story['sunday-home'].next, 'sunday-evening');
 });
+
+
+test('Sunday callbacks are unlocked only by the matching Saturday contribution', () => {
+  const callbacks = story['sunday-evening'].choices.filter(choice => choice.requiresFlag);
+  const expected = [
+    ['saturday-contribution-ananya', 'sunday-callback-ananya'],
+    ['saturday-contribution-meera', 'sunday-callback-meera'],
+    ['saturday-contribution-devika', 'sunday-callback-devika'],
+    ['saturday-contribution-rota', 'sunday-callback-rota'],
+    ['saturday-contribution-listened', 'sunday-callback-listened'],
+    ['saturday-contribution-tools', 'sunday-callback-tools']
+  ];
+  assert.equal(callbacks.length, expected.length);
+  for (const [flag, destination] of expected) {
+    const choice = callbacks.find(item => item.requiresFlag === flag);
+    assert.ok(choice, 'missing callback choice for ' + flag);
+    assert.equal(choice.next, destination);
+    assert.equal(story[destination].next, 'sunday-end');
+  }
+});
+
+test('renderer filters conditional choices using saved story flags', async () => {
+  const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(source, /choice\\.requiresFlag\\s*\\|\\|\\s*state\\.flags\\.includes\\(choice\\.requiresFlag\\)/);
+  assert.match(source, /availableChoices\\.length\\s*>\\s*0/);
+});
