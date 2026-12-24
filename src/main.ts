@@ -54,7 +54,7 @@ if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <main class="vn-shell">
-  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="map-button">MAP</button><button id="town-life-button">TOWN LIFE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
+  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
   <section class="stage">
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
