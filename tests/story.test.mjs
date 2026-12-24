@@ -539,6 +539,7 @@ test('neighbour availability follows authored weekday routines and story knowled
   assert.equal(firstMeeting.length, 1);
   assert.equal(firstMeeting[0].status, 'with-you');
   assert.equal(firstMeeting[0].location, 'Ananya’s garden');
+  assert.equal(firstMeeting[0].locationId, 'ananya');
 
   const knownAnanya = routines.getTownPresence('TUESDAY', 'AFTERNOON', 'tuesday-later', 'Narration', ['met-ananya']);
   assert.equal(knownAnanya.length, 1);
@@ -549,6 +550,7 @@ test('neighbour availability follows authored weekday routines and story knowled
   const meera = routines.getTownPresence('WEDNESDAY', 'LATE MORNING', 'wednesday-meera-intro', 'Meera', []);
   assert.equal(meera.length, 1);
   assert.equal(meera[0].status, 'with-you');
+  assert.equal(meera[0].locationId, 'green-path');
   const knownMeeraElsewhere = routines.getTownPresence('WEDNESDAY', 'LATE MORNING', 'wednesday-square-detail', 'Narration', ['met-meera']);
   assert.equal(knownMeeraElsewhere[0].status, 'around');
   assert.equal(knownMeeraElsewhere[0].location, 'Green path');
@@ -558,6 +560,24 @@ test('neighbour availability follows authored weekday routines and story knowled
   const saturday = routines.getTownPresence('SATURDAY', 'LATE MORNING', 'saturday-team-meera', 'Meera', []);
   assert.deepEqual(saturday.map(person => person.character), ['ananya', 'meera', 'devika']);
   assert.equal(saturday.filter(person => person.status === 'with-you').length, 1);
+  assert.ok(saturday.every(person => person.locationId === 'square'));
   assert.deepEqual(routines.getTownPresence('SATURDAY', 'LATE MORNING', 'saturday-home', 'Narration', []), []);
   assert.deepEqual(routines.getTownPresence('SUNDAY', 'LATE MORNING', 'sunday-solo', 'Narration', []), []);
+});
+
+
+test('town map derives neighbour markers from the same authored presence data as LIFE', async () => {
+  const source = await readFile(new URL('../src/story/routines.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { CharacterKey, LocationId } from './types';", '');
+  const routines = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const ananya = routines.getTownPresence('TUESDAY', 'LATE MORNING', 'tuesday-ananya-open', 'Ananya', []);
+  const meera = routines.getTownPresence('WEDNESDAY', 'LATE MORNING', 'wednesday-meera-intro', 'Meera', []);
+  const devika = routines.getTownPresence('THURSDAY', 'LATE MORNING', 'thursday-devika-intro', 'Devika', []);
+  const saturday = routines.getTownPresence('SATURDAY', 'LATE MORNING', 'saturday-team-meera', 'Meera', []);
+  assert.equal(ananya.find(person => person.locationId === 'ananya')?.character, 'ananya');
+  assert.equal(meera.find(person => person.locationId === 'green-path')?.character, 'meera');
+  assert.equal(devika.find(person => person.locationId === 'market')?.character, 'devika');
+  assert.deepEqual(saturday.filter(person => person.locationId === 'square').map(person => person.character), ['ananya', 'meera', 'devika']);
 });
