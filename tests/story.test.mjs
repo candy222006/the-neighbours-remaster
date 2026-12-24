@@ -234,3 +234,13 @@ test('the quiet Saturday route offers three complete, distinct domestic alternat
   assert.match(story['saturday-home-tools'].text, /tools|ಉಪಕರಣ|borrow/i);
   assert.match(story['saturday-home-quiet'].text, /book|veranda/i);
 });
+
+
+test('title and in-game menus expose functional navigation without replacing the story state', async () => {
+  const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  for (const id of ['start-button', 'continue-button', 'title-settings-button', 'credits-button', 'menu-button', 'resume-button', 'menu-save-button', 'menu-settings-button', 'return-title-button']) {
+    assert.ok(source.includes('id="'+id+'"') || source.includes("id='"+id+"'"), 'missing menu control: ' + id);
+  }
+  assert.match(source, /save\(true\);\s*\$\('#menu-modal'\)\.hidden = true;\s*\$\('#dialogue-wrap'\)\.hidden = true;/);
+  assert.match(source, /else if \(!\$\('#dialogue-wrap'\)\.hidden\) \$\('#menu-modal'\)\.hidden = false/);
+});
