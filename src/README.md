@@ -1,9 +1,11 @@
-# Source Code
+# Game source
 
-The production application structure will be added after the technical audit and stack decision.
+The application entry point is `main.ts`; global presentation and responsive touch controls live in `style.css`.
 
-Planned areas:
-- `engine/` — time, persistence, navigation and core runtime.
+The first environment slice establishes the Three.js scene, first-person camera, desktop and touch movement, basic wall collision, room labels and proximity-based object inspection.
+
+Planned modules as the game grows:
+- `engine/` — runtime, time, navigation and persistence.
 - `systems/` — NPC schedules, relationships, economy, weather and events.
 - `story/` — chapter content and authored scenes.
 - `characters/` — character definitions and dialogue data.
