@@ -61,6 +61,7 @@ export type Beat = {
   locationId?: LocationId;
   effect?: AmbientEffect;
   interactions?: SceneInteraction[];
+  enterFlags?: string[];
   day?: string;
   period?: string;
   next?: string;
