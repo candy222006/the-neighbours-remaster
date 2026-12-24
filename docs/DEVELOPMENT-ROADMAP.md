@@ -29,6 +29,8 @@ Build a coherent, polished character-driven visual novel rather than many discon
 - [ ] Relationship dimensions and event flags.
 - [ ] Character routines and availability represented through authored scenes.
 - [ ] Phone, messages, contacts and calendar where story requires them.
+- [x] First enterable town location: Ravi Stores, with shelf browsing, product details, shopkeeper dialogue and saved discoveries.
+- [ ] Add enterable tea stall and other location-specific interaction scenes.
 - [ ] Meaningful choices with continuity and consequences.
 - [ ] Chapter state and save recovery tests.
 
