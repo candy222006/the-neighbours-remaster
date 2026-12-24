@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createServer } from 'vite';
 
-const server = await createServer({ configFile: './vite.config.ts', server: { middlewareMode: true }, appType: 'custom' });
+const server = await createServer({ configFile: false, server: { middlewareMode: true }, appType: 'custom' });
 const { chapterOneStory } = await server.ssrLoadModule('/src/story/chapter-1.ts');
 await server.close();
 
