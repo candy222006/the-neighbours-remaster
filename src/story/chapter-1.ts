@@ -1074,6 +1074,9 @@ export const chapterOneStory: Story = {
       { label: '“I’m starting to recognise the place—and the people.”', next: 'sunday-close-people' },
       { label: '“I liked having a few quiet days.”', next: 'sunday-close-quiet' },
       { label: '“There’s still a lot I haven’t seen.”', next: 'sunday-close-town' },
+      { label: 'Ask Ajja what Ananya has been working on lately.', next: 'sunday-relationship-ananya', requiresRelationship: { character: 'ananya', stat: 'familiarity', minimum: 2 } },
+      { label: 'Ask whether Meera has lived here long.', next: 'sunday-relationship-meera', requiresRelationship: { character: 'meera', stat: 'familiarity', minimum: 2 } },
+      { label: 'Ask Ajji how Devika became involved in the neighbourhood.', next: 'sunday-relationship-devika', requiresRelationship: { character: 'devika', stat: 'familiarity', minimum: 2 } },
       { label: 'Mention helping Ananya with the saplings.', next: 'sunday-callback-ananya', requiresFlag: 'saturday-contribution-ananya' },
       { label: 'Mention helping Meera document the morning.', next: 'sunday-callback-meera', requiresFlag: 'saturday-contribution-meera' },
       { label: 'Mention helping Devika organise the work.', next: 'sunday-callback-devika', requiresFlag: 'saturday-contribution-devika' },
@@ -1081,6 +1084,18 @@ export const chapterOneStory: Story = {
       { label: 'Mention listening while everyone worked things out.', next: 'sunday-callback-listened', requiresFlag: 'saturday-contribution-listened' },
       { label: 'Mention helping carry the tools.', next: 'sunday-callback-tools', requiresFlag: 'saturday-contribution-tools' }
     ]
+  },
+  'sunday-relationship-ananya': {
+    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'ಅನನ್ಯನಾ? She has been doing interior work for a few families around town, and somehow still finds time to keep an eye on that garden. She likes things to feel lived-in, not just look finished. He pauses, then adds that she has a good way of getting people to help without making them feel ordered around.'
+  },
+  'sunday-relationship-meera': {
+    speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'Meera has been here for a few years now. ಮೊದಲು ಸ್ವಲ್ಪ quiet ಆಗಿದ್ದಳು, I think, but once she knows someone she can talk for ten minutes without noticing the time. She takes photographs of ordinary things most people walk past. Ajji says the town looks different when Meera shows her the pictures.'
+  },
+  'sunday-relationship-devika': {
+    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'Devika started helping with the residents’ paperwork after the association had trouble keeping its records straight. She is careful about what she takes on, and that is probably wise. He says she does not talk much about herself, but she is dependable when she agrees to help.'
   },
   'sunday-callback-ananya': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
