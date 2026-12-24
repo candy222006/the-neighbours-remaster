@@ -539,10 +539,10 @@ test('neighbour presence follows authored scene appearances instead of inventing
   assert.equal(ananya[0].status, 'with-you');
   assert.equal(ananya[0].location, 'Ananya’s garden');
 
-  const meera = routines.getScenePresence('wednesday-meera-intro', 'Narration');
+  const meera = routines.getScenePresence('wednesday-meera-intro', 'Meera');
   assert.equal(meera.length, 1);
   assert.equal(meera[0].character, 'meera');
-  assert.equal(meera[0].status, 'nearby');
+  assert.equal(meera[0].status, 'with-you');
 
   const devika = routines.getScenePresence('thursday-devika-intro', 'Devika');
   assert.equal(devika.length, 1);
@@ -551,5 +551,5 @@ test('neighbour presence follows authored scene appearances instead of inventing
   const saturday = routines.getScenePresence('saturday-team-meera', 'Meera');
   assert.deepEqual(saturday.map(person => person.character), ['ananya', 'meera', 'devika']);
   assert.equal(saturday.filter(person => person.status === 'with-you').length, 1);
-  assert.deepEqual(routines.getScenePresence('sunday-solo-stop', 'Narration'), []);
+  assert.deepEqual(routines.getScenePresence('sunday-solo', 'Narration'), []);
 });
