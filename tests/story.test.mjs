@@ -598,7 +598,7 @@ test('tea stall becomes enterable after the first visit and its orders affect th
   assert.match(main, /data-tea-order="tea"/);
   assert.match(main, /data-tea-order="coffee"/);
   assert.match(main, /data-tea-order="bajji"/);
-  assert.match(main, /state.flags.includes('visited-tea-stall')/);
+  assert.ok(main.includes("state.flags.includes('visited-tea-stall')"));
   assert.match(main, /recordExpense(state.economy, item.price, item.name + ' at the tea stall')/);
   assert.match(main, /renderTeaStallWallet()/);
   assert.ok(main.includes("state.history.push('Tea stall — '"));
