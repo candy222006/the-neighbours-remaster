@@ -74,3 +74,20 @@ test('relationship effects contain finite, bounded changes', () => {
     }
   }
 });
+
+
+test('character presentation metadata uses supported visual states and valid story beats', async () => {
+  const source = await readFile(new URL('../src/story/presentation.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const { characterPresentations } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const expressions = ['neutral', 'warm', 'amused', 'focused', 'thoughtful', 'concerned'];
+  const poses = ['standing', 'seated', 'working', 'holding-camera', 'leaning'];
+  for (const [id, presentation] of Object.entries(characterPresentations)) {
+    assert.ok(story[id], 'presentation references missing beat ' + id);
+    assert.ok(['Ananya', 'Meera', 'Devika', 'Saraswathi', 'Srinivasa', 'Shopkeeper', 'Tea-stall owner', 'Regular 1'].includes(story[id].speaker), id + ' assigns a portrait to a non-character beat');
+    if (presentation.expression) assert.ok(expressions.includes(presentation.expression), id + ' has an unsupported expression');
+    if (presentation.pose) assert.ok(poses.includes(presentation.pose), id + ' has an unsupported pose');
+  }
+});
