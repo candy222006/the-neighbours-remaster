@@ -96,7 +96,7 @@ These are provisional rhythms, not minute-by-minute schedules. Exact hours shoul
 - Conversations can move from practical topics and humour to more personal thoughts as familiarity grows.
 - Her boundaries and commitments matter. Kindness is not a signal of romantic interest.
 
-### Meera Iyer, 36
+### Meera Iyer, 28
 - Freelance photography creates variable hours: editing, client communication, shoots and spontaneous free time.
 - May be seen carrying a camera, sorting prints or returning from an assignment.
 - Notices visual details and local changes.
