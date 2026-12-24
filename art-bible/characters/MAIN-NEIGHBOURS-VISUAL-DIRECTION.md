@@ -30,7 +30,7 @@
 
 ## Meera Iyer
 
-**Age:** 36  
+**Age:** 28  
 **Work:** Freelance photographer  
 **Core read:** Curious, outgoing, playful and observant; energetic without becoming a caricature.
 
