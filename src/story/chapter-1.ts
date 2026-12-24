@@ -1026,6 +1026,7 @@ export const chapterOneStory: Story = {
     ]
   },
   'sunday-family': {
+    locationId: 'lake',
     speaker: 'Srinivasa',
     background: 'green-path',
     effect: 'breeze',
@@ -1035,6 +1036,7 @@ export const chapterOneStory: Story = {
     text: 'ಬಾ, ನಿಧಾನವಾಗಿ ನಡೆಯೋಣ. ಇಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಕಡಿಮೆ. (Come, let’s walk slowly. There are fewer people here in the morning.) He points out a bend where the water widens. Saraswathi has brought a small packet of snacks, naturally.'
   },
   'sunday-solo': {
+    locationId: 'lake',
     speaker: 'Narration',
     background: 'green-path',
     effect: 'breeze',
@@ -1052,6 +1054,7 @@ export const chapterOneStory: Story = {
     text: 'ಸರಿ, ಆರಾಮಾಗಿ ಇರು. ಮಧ್ಯಾಹ್ನ ಏನಾದರೂ ಬೇಕಾದರೆ ಹೇಳು. (All right, take it easy. Tell me if you need anything for lunch.) She returns to the kitchen. The house moves through its Sunday rhythm: a little cleaning, a radio programme, and the sound of someone watering the plants.'
   },
   'sunday-lakeside': {
+    locationId: 'lake',
     speaker: 'Narration',
     background: 'green-path',
     effect: 'breeze',
