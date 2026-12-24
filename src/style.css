@@ -33,3 +33,16 @@
 .scene-town-square .ground{background:linear-gradient(#b4a98e,#777d70)}
 .scene-town-square .house{width:76%;height:38%;left:12%;bottom:25%;background:linear-gradient(90deg,#b58f69,#e2c79e,#a27a5a)}
 .scene-town-square .house:after{width:35%;height:42%;left:32%;background:#5b5145;border:6px solid #94704e}
+
+
+/* People journal: compact, readable and scroll-safe on phones. */
+.person-entry{padding:13px 0;border-bottom:1px solid #ffffff18}
+.person-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.person-heading strong{color:#f0d0a8;font-family:Georgia,serif;font-size:16px;font-weight:400}
+.person-heading span{color:#c4a987;font-size:9px;letter-spacing:.08em;text-align:right;text-transform:uppercase}
+.person-entry .small-note{margin:5px 0 8px;padding:0;border:0}
+.memory-list{margin:8px 0 0;padding-left:17px;color:#e2d9cc;font-family:Georgia,serif;font-size:12px;line-height:1.5}
+.memory-list li{padding:3px 0}
+.memory-empty{margin:7px 0 0!important;padding:0!important;border:0!important;color:#9ca69b!important;font-size:11px!important}
+#people-content{max-height:52vh;overflow:auto;padding-right:4px}
+@media(max-width:600px){.person-heading strong{font-size:15px}.person-heading span{font-size:8px}}
