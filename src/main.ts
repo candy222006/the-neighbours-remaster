@@ -6,7 +6,7 @@ import type { Beat } from './story/types';
 const story: Record<string, Beat> = chapterOneStory;
 
 type SaveData = { beatId: string; history: string[] };
-const SAVE_KEY = 'neighbours-remaster-save-v1';
+const SAVE_KEY = 'neighbours-remaster-save-v2';
 const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) throw new Error('App root was not found.');
 
