@@ -260,10 +260,10 @@ test('relationship-gated choices unlock only when the saved relationship stat re
   }
 });
 
-test('renderer filters conditional choices using saved story flags', async () => {
+test('renderer delegates conditional choice availability to the tested progression engine', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.ok(source.includes('choice.requiresFlag || state.flags.includes(choice.requiresFlag)'));
-  assert.ok(source.includes('availableChoices.length > 0'));
+  assert.match(source, /getAvailableChoices\(beat\.choices, state\)/);
+  assert.match(source, /availableChoices\.length > 0/);
 });
 
 
