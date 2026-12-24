@@ -124,5 +124,7 @@ The current length test is an early floor, not the final acceptance target. Befo
 - Added three genuinely different ways to contribute: help Ananya assess the waterline, help Devika organise resident consultation, or help Meera compare photographs.
 - Each approach has its own scene, persistent event flag, character memory and distinct relationship consequence. All routes converge on a shared, low-key next-step scene without pretending the player chose all three.
 - Kept the issue appropriately small and communal: the characters gather information first rather than turning an ordinary maintenance concern into a dramatic crisis.
-- Added automated coverage for the new transition, Monday route, all three effects and branch convergence.
+- Connected Ananya, Meera and Devika's Monday activities to the same authored town-presence source used by the LIFE panel and map; the active character is shown as with-you while the others remain around the square.
+- Added focused character-presentation cues for the three branch scenes so the new interactions use the existing expression and pose system.
+- Added automated coverage for the new transition, Monday route, all three effects, branch convergence and shared map/LIFE presence.
 - Next narrative step: build out the second week with the same attention to independent character lives, meaningful optional encounters and consequences that carry forward.
