@@ -4,8 +4,8 @@ Record meaningful architecture and tooling choices here so the project does not 
 
 ## Confirmed
 
-### Repository separation
-The remaster lives in `candy222006/the-neighbours-remaster`. The original `candy222006/the-neighbours` repository remains untouched as a legacy reference. Useful systems and assets may be reviewed and selectively reused.
+### Independent implementation
+THE NEIGHBOURS REMASTER is a standalone project. Its code, story implementation, systems, art direction and assets are created specifically for this repository. No existing project implementation or assets are carried into it.
 
 ### Target platform
 Android first, using a web technology stack suitable for packaging inside an Android WebView. Requirements: portrait-friendly, offline-capable, responsive and testable in a desktop browser.
@@ -16,7 +16,7 @@ First-person player perspective. Do not render a third-person Candy avatar.
 ## Pending
 - Application framework and build tool.
 - JavaScript versus TypeScript.
-- Rendering approach for locations and character scenes.
+- 2D, 2.5D or 3D rendering approach.
 - State management and save schema.
 - Android wrapper and Gradle integration.
 - Automated checks and build workflow.
