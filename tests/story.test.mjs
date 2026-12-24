@@ -199,7 +199,10 @@ test('Sunday callbacks are unlocked only by the matching Saturday contribution',
     ['saturday-contribution-devika', 'sunday-callback-devika'],
     ['saturday-contribution-rota', 'sunday-callback-rota'],
     ['saturday-contribution-listened', 'sunday-callback-listened'],
-    ['saturday-contribution-tools', 'sunday-callback-tools']
+    ['saturday-contribution-tools', 'sunday-callback-tools'],
+    ['saturday-contribution-rota', 'sunday-rota-devika'],
+    ['saturday-contribution-listened', 'sunday-listened-ananya'],
+    ['saturday-contribution-tools', 'sunday-tools-meera']
   ];
   assert.equal(callbacks.length, expected.length);
   for (const [flag, destination] of expected) {
@@ -254,7 +257,10 @@ test('relationship-gated choices unlock only when the saved relationship stat re
   assert.deepEqual(gated.map(choice => [choice.requiresRelationship.character, choice.requiresRelationship.stat, choice.requiresRelationship.minimum, choice.next]), [
     ['ananya', 'familiarity', 2, 'sunday-relationship-ananya'],
     ['meera', 'familiarity', 2, 'sunday-relationship-meera'],
-    ['devika', 'familiarity', 2, 'sunday-relationship-devika']
+    ['devika', 'familiarity', 2, 'sunday-relationship-devika'],
+    ['devika', 'respect', 1, 'sunday-rota-devika'],
+    ['ananya', 'trust', 1, 'sunday-listened-ananya'],
+    ['meera', 'familiarity', 1, 'sunday-tools-meera']
   ]);
   for (const choice of gated) {
     assert.ok(story[choice.next], 'relationship reward scene must exist');
