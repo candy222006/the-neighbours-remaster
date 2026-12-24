@@ -4,7 +4,7 @@
 **Status:** Draft for review; not locked canon  
 **Scope:** Monday–Sunday, first week at the grandparents' home  
 **Perspective:** First-person Candy POV  
-**Language:** English-led, with occasional contextual Kannada  
+**Language:** English-led, with frequent, natural Kannada-English code-switching throughout the chapter. Kannada should be heard regularly in family talk, neighbour banter, greetings, teasing, everyday instructions and local conversations—not confined to the tea stall.  
 **Production note:** This is a screenplay and branching reference, not final engine data. Stage directions describe what the player sees or hears; they do not imply a third-person view of Candy.
 
 ---
@@ -92,27 +92,27 @@ The gate opens before I can reach for the latch.
 
 [PORTRAIT: Saraswathi — bright, affectionate]
 
-**Saraswathi:** "Don't listen to him. Come inside. You must be tired."
+**Saraswathi:** "ಅವನ ಮಾತು ಕೇಳಬೇಡ. ಬಾ, ಒಳಗೆ ಬಾ. ತುಂಬಾ ಸುಸ್ತಾಗಿರಬೇಕು." (Don't listen to him. Come in. You must be tired.)
 
-**Candy:** "It's good to see you both."
+**Candy:** "ನಿಮ್ಮನ್ನಿಬ್ಬರನ್ನೂ ನೋಡಿ ಖುಷಿಯಾಯ್ತು. It's good to see you both."
 
-**Srinivasa:** "Good. Then you can tell us whether the drive was good or terrible. Your grandmother has already decided it was terrible."
+**Srinivasa:** "ಆಯ್ತು, ಹಾಗಾದರೆ ಪ್ರಯಾಣ ಹೇಗಿತ್ತು ಹೇಳು. ಒಳ್ಳೆಯದಾ, ಕೆಟ್ಟದಾ? ನಿನ್ನ ಅಜ್ಜಿ ಈಗಾಗಲೇ ಕೆಟ್ಟದ್ದೇ ಅಂತ ತೀರ್ಮಾನ ಮಾಡಿದ್ದಾಳೆ." (So, tell us how the journey was. Good or bad? Your grandmother has already decided it was bad.)
 
-**Saraswathi:** "Because you kept asking me every ten minutes whether the car had called."
+**Saraswathi:** "ಅಯ್ಯೋ, ಹತ್ತು ನಿಮಿಷಕ್ಕೊಮ್ಮೆ ಕಾರಿನಿಂದ ಫೋನ್ ಬಂದಿದೆಯಾ ಅಂತ ಕೇಳ್ತಿದ್ರಲ್ಲ!" (You kept asking every ten minutes whether the car had called!)
 
-**Srinivasa:** "I asked twice."
+**Srinivasa:** "ಎರಡು ಸಲ ಕೇಳಿದೆ ಅಷ್ಟೇ." (I only asked twice.)
 
-**Saraswathi:** "At least six times."
+**Saraswathi:** "ಆರು ಸಲಕ್ಕಿಂತ ಕಡಿಮೆ ಇಲ್ಲ." (At least six times.)
 
 A small, familiar argument. Neither of them seems particularly interested in winning it.
 
 [CHOICE]
 1. **"I missed this place."**  
-   **Saraswathi:** "Then we'll make sure you don't spend the whole week sitting in your room."  
+   **Saraswathi:** "ಹಾಗಾದರೆ ಈ ವಾರವೆಲ್ಲಾ ಕೋಣೆಯಲ್ಲೇ ಕೂತಿರೋಕೆ ಬಿಡಲ್ಲ. ಸ್ವಲ್ಪ ಹೊರಗೆ ಹೋಗಿ ಬಾ." (Then we won't let you sit in your room all week. Go out a little.)  
    **Srinivasa:** "Let him put his bag down first."  
    [FLAG] arrival_style = affectionate
 2. **"The drive wasn't too bad."**  
-   **Srinivasa:** "Good. The road has improved. The drivers haven't."  
+   **Srinivasa:** "ಒಳ್ಳೆಯದು. ರಸ್ತೆ ಸ್ವಲ್ಪ ಚೆನ್ನಾಗಿದೆ. ಆದರೆ ಡ್ರೈವರ್‌ಗಳು ಮಾತ್ರ ಇನ್ನೂ ಹಾಗೆಯೇ ಇದ್ದಾರೆ." (The road has improved a little. The drivers haven't.)  
    [FLAG] arrival_style = practical
 3. **"You two haven't changed."**  
    **Saraswathi:** "We have. Your grandfather has become even more stubborn."  
@@ -127,11 +127,11 @@ A small, familiar argument. Neither of them seems particularly interested in win
 
 [BG] A comfortable guest room. Clean bedding, a desk, a cupboard and a window facing the garden. A few older objects remain, but the room has been kept usable.
 
-**Saraswathi:** "I put fresh sheets on the bed. The cupboard is empty except for the extra blankets."
+**Saraswathi:** "ಹಾಸಿಗೆಗೆ ಹೊಸ ಬೆಡ್‌ಶೀಟ್ ಹಾಕಿದ್ದೀನಿ. ಕಪಾಟಿನಲ್ಲಿ ಕಂಬಳಿ ಬಿಟ್ಟರೆ ಬೇರೆ ಏನೂ ಇಲ್ಲ." (I've put fresh sheets on the bed. The cupboard is empty except for blankets.)
 
 **Candy:** "You didn't have to do all that."
 
-**Saraswathi:** "I know. I wanted to."
+**Saraswathi:** "ಗೊತ್ತು ಕಣೋ. ನನಗೆ ಮಾಡಬೇಕು ಅನಿಸ್ತು, ಅಷ್ಟೇ." (I know. I wanted to, that's all.)
 
 She places a bottle of water on the desk.
 
@@ -161,7 +161,7 @@ She leaves the door partly open.
 
 Srinivasa sits with a newspaper folded beside him.
 
-**Srinivasa:** "Come. The light is better out here."
+**Srinivasa:** "ಬಾ, ಇಲ್ಲಿ ಕೂತ್ಕೋ. ಹೊರಗೆ ಬೆಳಕು ಚೆನ್ನಾಗಿದೆ." (Come, sit here. The light is nice outside.)
 
 **Candy:** "You still sit here every evening?"
 
@@ -171,7 +171,7 @@ He gestures toward the lane.
 
 **Srinivasa:** "That corner used to be a little less overgrown. The tree has taken over the place."
 
-**Candy:** "I remember the tree."
+**Candy:** "ಆ ಮರ ನೆನಪಿದೆ ನನಗೆ." (I remember that tree.)
 
 **Srinivasa:** "You remember climbing the low wall and getting scolded. The tree was already here."
 
@@ -185,7 +185,7 @@ A comfortable pause. A gate clicks shut farther down the road.
 
 **Candy:** "I might have a look around tomorrow."
 
-**Srinivasa:** "Good. Don't try to learn the whole town in one afternoon."
+**Srinivasa:** "ಸರಿ. ಒಂದೇ ಮಧ್ಯಾಹ್ನದಲ್ಲಿ ಇಡೀ ಊರು ಕಲಿತುಬಿಡಬೇಕು ಅಂತ ಹೊರಡಬೇಡ." (Don't set out thinking you'll learn the whole town in one afternoon.)
 
 [CHOICE]
 1. **Ask what has changed nearby.**
@@ -209,13 +209,13 @@ A comfortable pause. A gate clicks shut farther down the road.
 
 [SFX] Ceiling fan, plates, distant television from another house.
 
-**Saraswathi:** "Take more."
+**Saraswathi:** "ಇನ್ನೂ ಸ್ವಲ್ಪ ಹಾಕಲಾ? ತಗೋ, ತಗೋ." (Shall I serve you a little more? Go on.)
 
-**Candy:** "I've barely finished what's on my plate."
+**Candy:** "ಅಯ್ಯೋ, ತಟ್ಟೆಯಲ್ಲಿರೋದೇ ಇನ್ನೂ ಮುಗಿದಿಲ್ಲ." (I haven't even finished what's on my plate.)
 
 **Saraswathi:** "Then finish it first."
 
-**Srinivasa:** "That is her compromise."
+**Srinivasa:** "ಅವಳ ಜೊತೆ ಮಾತಾಡಿ ಗೆಲ್ಲೋಕೆ ಆಗಲ್ಲ." (You can't win an argument with her.)
 
 **Saraswathi:** "You can serve yourself."
 
@@ -266,11 +266,11 @@ But knowing a place from visits is different from waking up in it every day.
 
 [BG] Morning light. The house is already awake. Saraswathi is moving between the kitchen and dining area; Srinivasa reads the newspaper.
 
-**Saraswathi:** "You're up."
+**Saraswathi:** "ಎದ್ದೆಯಾ? ಬಾ, ತಿಂಡಿ ತಿನ್ನು." (You're up? Come, have breakfast.)
 
 **Candy:** "Looks like it."
 
-**Srinivasa:** "An achievement."
+**Srinivasa:** "ಇವತ್ತು ಸೂರ್ಯ ಪಶ್ಚಿಮದಲ್ಲಿ ಉದಯಿಸಿದ್ದಾನೇನೋ." (Looks like the sun rose in the west today.)
 
 **Candy:** "Good morning to you too."
 
@@ -280,7 +280,7 @@ She names two ordinary items from the pantry. Keep the list short and practical.
 
 **Candy:** "Sure."
 
-**Saraswathi:** "I'll write it down. Don't trust your memory when you're hungry."
+**Saraswathi:** "ಬರೆದು ಕೊಡ್ತೀನಿ. ಹಸಿವಾದಾಗ ನಿನ್ನ ನೆನಪಿನ ಮೇಲೆ ನಂಬಿಕೆ ಇಡೋಕೆ ಆಗಲ್ಲ." (I'll write it down. Can't trust your memory when you're hungry.)
 
 **Srinivasa:** "He gets that from your side."
 
@@ -333,11 +333,11 @@ The shopkeeper gathers the items, then looks up.
 
 **Candy:** "Yes. My grandparents are Srinivasa and Saraswathi."
 
-**Shopkeeper:** "Ah. Their grandson. You used to come here when you were small, no?"
+**Shopkeeper:** "ಓಹೋ, ಅವರ ಮೊಮ್ಮಗನಾ? ಚಿಕ್ಕವನಿದ್ದಾಗ ಇಲ್ಲಿ ಬರ್ತಿದ್ದೆ ಅಲ್ವಾ?" (Oh, their grandson? You used to come here when you were little, right?)
 
 **Candy:** "I think so. I don't remember the shop very well."
 
-**Shopkeeper:** "You were more interested in the biscuit jars."
+**Shopkeeper:** "ಆಗ ಬಿಸ್ಕತ್ ಡಬ್ಬಿಗಳೇ ನಿನ್ನ ಕಣ್ಣಿಗೆ ಬೀಳ್ತಿದ್ದವು!" (Back then, you only had eyes for the biscuit jars!)
 
 **Candy:** "That sounds believable."
 
@@ -377,15 +377,15 @@ Two older men are talking in Kannada. Their tone is animated but friendly.
 
 They laugh. The owner notices Candy waiting.
 
-**Tea-stall owner:** "Tea?"
+**Tea-stall owner:** "ಚಹಾ ಬೇಕಾ? ಸಕ್ಕರೆ ಕಡಿಮೆಯಾ, ಜಾಸ್ತಿಯಾ?" (Tea? Less sugar or more?)
 
-**Candy:** "Yes, please."
+**Candy:** "ಹೌದು, ಒಂದು ಚಹಾ ಕೊಡಿ. ಸಕ್ಕರೆ ಸ್ವಲ್ಪ ಕಡಿಮೆ." (Yes, one tea please. A little less sugar.)
 
 **Tea-stall owner:** "First time here?"
 
 **Candy:** "I've been in town before. Just haven't been around much recently."
 
-**Tea-stall owner:** "Rao house?"
+**Tea-stall owner:** "ರಾವ್ ಅವರ ಮನೆಯವರಾ?" (Are you from the Rao household?)
 
 **Candy:** "Yes."
 
@@ -397,20 +397,17 @@ They laugh. The owner notices Candy waiting.
 
 The regulars glance over.
 
-**Regular 1:** "Srinivasa avara mane huduga?"  
-*(The boy from Srinivasa's house?)*
+**Regular 1:** "ಶ್ರೀನಿವಾಸರ ಮನೆಯ ಹುಡುಗನಾ?" (The boy from Srinivasa's house?)
 
-**Regular 2:** "ಹೌದು ಅನ್ಸುತ್ತೆ."  
-*(Looks like it.)*
+**Regular 2:** "ಹೌದು, ಹಾಗೇ ಕಾಣ್ತಾನೆ." (Yes, looks like him.)
 
 The owner gives a small nod toward them.
 
 **Tea-stall owner:** "They're asking if you're from Srinivasa's house."
 
-**Candy:** "I am."
+**Candy:** "ಹೌದು, ಅವರ ಮೊಮ್ಮಗ ನಾನು." (Yes, I'm their grandson.)
 
-**Regular 1:** "ಚೆನ್ನಾಗಿದೆ. ಮನೆಗೆ ನಮ್ಮ ನಮಸ್ಕಾರ ಹೇಳು."  
-*(Good. Give our greetings to the family.)*
+**Regular 1:** "ಅದ್ಭುತ. ಮನೆಗೆ ನಮ್ಮ ನಮಸ್ಕಾರ ಹೇಳಪ್ಪ." (Good. Give our regards to the family.)
 
 **Candy:** "I will."
 
@@ -426,7 +423,7 @@ The tea arrives.
    - Candy: *They seem to have had this argument before. Probably many times.*
    - [FLAG] stayed_at_tea_stall = true
 2. **Thank the owner and head back.**
-   - **Tea-stall owner:** "Careful crossing. People come around that bend too fast."
+   - **Tea-stall owner:** "ರಸ್ತೆ ದಾಟುವಾಗ ಹುಷಾರು. ಆ ತಿರುವಿನಲ್ಲಿ ಗಾಡಿಗಳು ಜೋರಾಗಿ ಬರ್ತವೆ." (Be careful crossing. Vehicles come fast around that bend.)
    - [FLAG] stayed_at_tea_stall = false
 
 [FLAG] visited_tea_stall = true  
@@ -444,7 +441,7 @@ Candy approaches the gate. Ananya looks up.
 
 [PORTRAIT: Ananya — friendly, slightly occupied]
 
-**Ananya:** "Hi. You're Srinivasa uncle's grandson, aren't you?"
+**Ananya:** "ಹಾಯ್! ನೀನು ಶ್ರೀನಿವಾಸ ಅಂಕಲ್ ಅವರ ಮೊಮ್ಮಗ ಅಲ್ವಾ?" (Hi! You're Srinivasa uncle's grandson, right?)
 
 **Candy:** "Yeah. Candy."
 
@@ -452,7 +449,7 @@ Candy approaches the gate. Ananya looks up.
 
 **Candy:** "It's what everyone calls me."
 
-**Ananya:** "I'm Ananya. We haven't properly met. I think I saw you once when you were much shorter."
+**Ananya:** "ನಾನು ಅನನ್ಯ. ಸರಿಯಾಗಿ ಪರಿಚಯ ಆಗಿರಲಿಲ್ಲ. ಹಿಂದೆ ಒಮ್ಮೆ ನೋಡಿದ ನೆನಪು—ಆಗ ನೀನು ತುಂಬಾ ಚಿಕ್ಕವನಿದ್ದೆ." (I'm Ananya. We haven't properly met. I think I saw you once when you were much younger.)
 
 **Candy:** "That was probably a while ago."
 
@@ -462,7 +459,7 @@ Candy approaches the gate. Ananya looks up.
 
 She shifts the parcel to her other hand. Her phone lights up.
 
-**Ananya:** "Sorry, I'm in the middle of sorting something out. Are you settling in all right?"
+**Ananya:** "ಸಾರಿ, ಸ್ವಲ್ಪ ಕೆಲಸದಲ್ಲಿ ಇದ್ದೀನಿ. ನೀನು ಆರಾಮಾಗಿ ಹೊಂದಿಕೊಳ್ಳುತ್ತಿದ್ದೀಯಾ?" (Sorry, I'm in the middle of something. Are you settling in all right?)
 
 [CHOICE]
 1. **"Still getting used to the place."**
@@ -476,7 +473,7 @@ She shifts the parcel to her other hand. Her phone lights up.
 
 Her phone lights again.
 
-**Ananya:** "I should take this. I'll see you around, Candy."
+**Ananya:** "ಈ ಫೋನ್ ತಗೊಳ್ಳಬೇಕು. ಮತ್ತೆ ಸಿಗೋಣ, Candy. ಚೆನ್ನಾಗಿರು." (I should take this call. See you around, Candy. Take care.)
 
 **Candy:** "Sure. See you."
 
@@ -540,7 +537,7 @@ Candy steps outside. Meera notices him looking.
 
 [PORTRAIT: Meera — curious, easy smile]
 
-**Meera:** "You're the new arrival."
+**Meera:** "ಓಹ್, ಹೊಸಬರು ಬಂದಿದ್ದಾರಲ್ಲ! ನೀನೇನಾ?" (Oh, we have a newcomer! Is that you?)
 
 **Candy:** "Am I that obvious?"
 
@@ -548,7 +545,7 @@ Candy steps outside. Meera notices him looking.
 
 **Candy:** "Candy."
 
-**Meera:** "That's a good name. Easy to remember."
+**Meera:** "ಚೆನ್ನಾಗಿದೆ ಹೆಸರು. ನೆನಪಿಟ್ಟುಕೊಳ್ಳೋಕೆ ಸುಲಭ." (Nice name. Easy to remember.)
 
 **Candy:** "Convenient."
 
@@ -573,7 +570,7 @@ She lifts her camera, checks the screen and lowers it again.
    - [FLAG] meera_topic = photography
 2. **Comment on the garden.**
    - **Candy:** "You have a lot of plants."
-   - **Meera:** "I keep acquiring them. It's becoming a problem."
+   - **Meera:** "ಗಿಡಗಳನ್ನ ತಗೊಳ್ತಾನೇ ಇದ್ದೀನಿ. ಈಗ ಸ್ವಲ್ಪ ಜಾಸ್ತಿಯೇ ಆಗಿದೆ ಅನ್ಸುತ್ತೆ." (I keep buying plants. I think it's getting a bit much.)
    - **Candy:** "You could stop buying them."
    - **Meera:** "That's a very practical suggestion. I won't be following it."
    - [FLAG] meera_topic = garden
@@ -726,7 +723,7 @@ If Candy is with Srinivasa:
 If Candy is alone:
 **Candy:** "Hello. I'm Candy. I live with Srinivasa and Saraswathi Rao for a while."
 
-**Devika:** "Ah. Welcome. I'm Devika. I live a few houses down."
+**Devika:** "ಓಹ್, ಸ್ವಾಗತ. ನಾನು ದೇವಿಕಾ. ಇಲ್ಲೇ ನಾಲ್ಕು ಮನೆ ಮುಂದೆ ಇರುತ್ತೇನೆ." (Oh, welcome. I'm Devika. I live a few houses down.)
 
 **Candy:** "Nice to meet you."
 
@@ -738,13 +735,13 @@ If Candy is alone:
 2. **"It's been good so far."**
    - **Devika:** "Good. Your grandparents are well known here."
 3. **Ask what she does.**
-   - **Devika:** "I work in legal consulting. Mostly advice, reviews, and more paperwork than anyone should have to read."
+   - **Devika:** "ನಾನು legal consulting ಮಾಡುತ್ತೇನೆ. ಸಲಹೆ, ಡಾಕ್ಯುಮೆಂಟ್‌ಗಳ review—ಓದೋಕೆ ಯಾರಿಗೂ ಆಸೆ ಬರದಷ್ಟು paperwork ಇರುತ್ತೆ." (I work in legal consulting: advice, document reviews, and too much paperwork.)
    - **Candy:** "Sounds relaxing."
    - **Devika:** "It is not."
 
 Her phone vibrates with a reminder.
 
-**Devika:** "I need to get back to work. It was nice meeting you."
+**Devika:** "ನಾನು ಈಗ ಕೆಲಸಕ್ಕೆ ಹಿಂತಿರುಗಬೇಕು. ಪರಿಚಯವಾಗಿ ಸಂತೋಷವಾಯಿತು. ಮತ್ತೆ ಸಿಗೋಣ." (I need to get back to work. It was nice meeting you. See you again.)
 
 **Candy:** "You too."
 
@@ -806,7 +803,7 @@ If market skipped:
 
 [BG] Overcast light. The house is quiet. A newspaper rests on the table; a few plants need watering.
 
-**Saraswathi:** "I'm going to the back for a while. There's tea if you want."
+**Saraswathi:** "ನಾನು ಹಿಂದುಗಡೆ ಸ್ವಲ್ಪ ಕೆಲಸ ನೋಡ್ಕೊಂಡು ಬರ್ತೀನಿ. ಚಹಾ ಬೇಕಿದ್ರೆ ಇದೆ, ಹಾಕಿಕೋ." (I'll be at the back for a bit. Tea is there if you want some; help yourself.)
 
 **Candy:** "All right."
 
@@ -835,12 +832,12 @@ Candy: *The air is cooler here. The road noise is mostly gone.*
 
 Optional encounter selection should depend on availability and avoid guaranteeing a specific character:
 - **Meera, if available:** She is taking a few photographs of the light through the trees.
-  - **Meera:** "You found the quiet side of town."
+  - **Meera:** "ಊರಿನ ಶಾಂತವಾದ ಜಾಗ ಹುಡುಕಿಕೊಂಡು ಬಂದಿದ್ದೀಯಾ ಅನ್ಸುತ್ತೆ." (Looks like you've found the quiet side of town.)
   - **Candy:** "I was looking for somewhere to walk."
   - **Meera:** "Good choice. The light is better after rain."
   - [CHOICE] Ask what she's photographing / say hello and continue.
 - **Ananya, if available:** She is walking briskly while taking a short break from errands.
-  - **Ananya:** "Taking a break?"
+  - **Ananya:** "ಸ್ವಲ್ಪ ವಿರಾಮ ತಗೊಳ್ತಿದ್ದೀಯಾ?" (Taking a little break?)
   - **Candy:** "Something like that."
   - **Ananya:** "Good. I keep telling myself I should do this more often."
   - Her phone rings; she excuses herself naturally.
@@ -867,7 +864,7 @@ If he already read it:
 - Candy: *The paper is still pinned crookedly. Someone has added a time beside the heading.*
 
 Optional line from Srinivasa if present:
-**Srinivasa:** "A few of us are going tomorrow. Nothing complicated. Clear the path a little, put in a few plants, have tea."
+**Srinivasa:** "ನಾಳೆ ಒಂದಷ್ಟು ಜನ ಹೋಗ್ತೀವಿ. ದೊಡ್ಡದೇನಿಲ್ಲ—ದಾರಿಯಲ್ಲಿರೋ ಕಸ, ಒಣ ಎಲೆ ಸ್ವಲ್ಪ ತೆಗೆಯೋದು, ಒಂದೆರಡು ಗಿಡ ನೆಡೋದು. ಆಮೇಲೆ ಚಹಾ ಕುಡಿದು ಬರೋದು." (A few of us are going tomorrow. Nothing big: clear some litter and leaves, plant a few things, then have tea.)
 
 **Candy:** "Do you need help?"
 
@@ -875,7 +872,7 @@ Optional line from Srinivasa if present:
 
 [CHOICE]
 1. **"I'll come along."**
-   - **Srinivasa:** "Good. Wear something you don't mind getting dirty."
+   - **Srinivasa:** "ಒಳ್ಳೆಯದು. ಮಣ್ಣು ತಾಗಿದ್ರೂ ಪರವಾಗಿಲ್ಲ ಅನ್ನೋ ಬಟ್ಟೆ ಹಾಕ್ಕೊಂಡು ಬಾ." (Good. Wear something you don't mind getting dirty.)
    - [FLAG] saturday_intent = join
 2. **"I'll see how I feel."**
    - **Srinivasa:** "Fair enough."
@@ -932,7 +929,7 @@ If joining:
 
 Saraswathi hands over an old towel or a pair of gloves.
 
-**Saraswathi:** "Use these. And drink water."
+**Saraswathi:** "ಇದನ್ನ ಹಾಕ್ಕೋ. ನೀರು ಕುಡಿಯೋದನ್ನ ಮರೀಬೇಡ, ಆಯ್ತಾ?" (Use these. Don't forget to drink water, all right?)
 
 **Candy:** "I will."
 
@@ -942,11 +939,11 @@ Ananya is helping organise a small pile of supplies. Meera is photographing the 
 
 The three neighbours greet each other naturally before turning to Candy.
 
-**Ananya:** "You made it."
+**Ananya:** "ಬಂದೇ ಬಿಟ್ಟೆಯಲ್ಲ!" (You made it!)
 
-**Meera:** "Good. We need another pair of hands."
+**Meera:** "ಚೆನ್ನಾಯ್ತು. ಇನ್ನೊಂದು ಜೊತೆ ಕೈಗಳು ಸಿಕ್ಕಿದವು." (Good. One more pair of hands.)
 
-**Devika:** "Only if he wants to help. We have enough people to manage."
+**Devika:** "ಅವನಿಗೆ ಇಷ್ಟ ಇದ್ದರೆ ಮಾತ್ರ. ಈಗಿರುವವರಿಂದಲೂ ಕೆಲಸ ಆಗುತ್ತದೆ." (Only if he wants to. We have enough people.)
 
 **Candy:** "I can help."
 
@@ -959,20 +956,20 @@ The three neighbours greet each other naturally before turning to Candy.
    - [FLAG] gathering_contribution = path
 2. **Help with the plants.**
    - Ananya is arranging small plants near the edge.
-   - **Ananya:** "Could you hold that one steady while I fill the soil?"
+   - **Ananya:** "ಈ ಗಿಡ ಸ್ವಲ್ಪ ಹಿಡಿದುಕೊಳ್ತೀಯಾ? ನಾನು ಮಣ್ಣು ಹಾಕ್ತೀನಿ." (Could you hold this plant while I add the soil?)
    - **Candy:** "Like this?"
-   - **Ananya:** "Exactly. Don't pack it too tightly."
+   - **Ananya:** "ಹೌದು, ಹಾಗೇ. ಮಣ್ಣನ್ನ ತುಂಬಾ ಒತ್ತಬೇಡ." (Yes, just like that. Don't press the soil too hard.)
    - [FLAG] gathering_contribution = planting
 3. **Help carry water and supplies.**
    - Meera hands Candy an empty watering can.
-   - **Meera:** "Water station. Very glamorous."
+   - **Meera:** "ನಿನಗೆ ಇವತ್ತಿನ ಕೆಲಸ ನೀರು ಹಂಚೋದು. ತುಂಬಾ ದೊಡ್ಡ ಹುದ್ದೆ ಅಲ್ವಾ!" (Your job today is handing out water. Very prestigious, isn't it?)
    - **Candy:** "I was hoping for something with a title."
    - **Meera:** "Chief Water Officer."
    - [FLAG] gathering_contribution = supplies
 4. **Observe first, then decide.**
    - Candy watches the residents coordinate for a short while.
    - Devika notices.
-   - **Devika:** "You can join whenever you're ready. No one is timing you."
+   - **Devika:** "ನಿನಗೆ ಅನುಕೂಲವಾದಾಗ ಸೇರಿಕೋ. ಯಾರೂ ಸಮಯ ನೋಡ್ತಾ ಇಲ್ಲ." (Join whenever you're comfortable. Nobody is timing you.)
    - Player can then choose one of the three tasks.
 
 [FLAG] helped_at_gathering = true
@@ -1026,7 +1023,7 @@ Tea and simple snacks are set out. People sit or stand in small groups. Do not f
 
 [CHOICE]
 1. **Sit near Srinivasa.**
-   - **Srinivasa:** "Not bad for a morning's work."
+   - **Srinivasa:** "ಬೆಳಿಗ್ಗೆ ಮಾಡಿದ ಕೆಲಸಕ್ಕೆ ಚೆನ್ನಾಗಿದೆ." (Not bad for a morning's work.)
    - **Candy:** "You make it sound like we built a bridge."
    - **Srinivasa:** "Give us time."
 2. **Join Meera's conversation.**
@@ -1038,7 +1035,7 @@ Tea and simple snacks are set out. People sit or stand in small groups. Do not f
    - **Candy:** "Barely."
    - **Devika:** "You'll recover."
 4. **Speak with Ananya.**
-   - **Ananya:** "Thanks for helping. It makes these things easier when more people turn up."
+   - **Ananya:** "ಸಹಾಯ ಮಾಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದ. ಹೆಚ್ಚು ಜನ ಬಂದರೆ ಇಂಥ ಕೆಲಸ ಸ್ವಲ್ಪ ಸುಲಭ ಆಗುತ್ತೆ." (Thanks for helping. These things are easier when more people show up.)
    - **Candy:** "It was a small job."
    - **Ananya:** "Small jobs are usually the ones that get left for someone else."
 
@@ -1171,7 +1168,7 @@ Candy: *A week ago, these houses were just houses. Now I know a few names, a few
 **Location:** Dining area  
 **Characters:** Srinivasa, Saraswathi
 
-**Saraswathi:** "So. How was your first week?"
+**Saraswathi:** "ಹಾಗಾದರೆ, ಮೊದಲ ವಾರ ಹೇಗಿತ್ತು? ಊರು ಸ್ವಲ್ಪ ಪರಿಚಯ ಆಯ್ತಾ?" (So, how was your first week? Getting to know the town?)
 
 [CHOICE]
 1. **"Quiet, in a good way."**
@@ -1192,7 +1189,7 @@ Candy: *A week ago, these houses were just houses. Now I know a few names, a few
 
 Keep callbacks to one or two per playthrough. Do not turn dinner into a checklist of everything the player did.
 
-**Saraswathi:** "You can take your time here."
+**Saraswathi:** "ಇಲ್ಲಿ ಆರಾಮಾಗಿ ಇರು. ಏನೂ ಆತುರ ಇಲ್ಲ." (Take it easy here. There's no hurry.)
 
 **Candy:** "I know."
 
@@ -1256,9 +1253,21 @@ Do not assign numerical increases to every line. Suggested effects, only when im
 - A brief friendly exchange should not create an affection or chemistry spike.
 - Declining an activity politely should not reduce trust or affection.
 
-## Kannada review notes
+## Kannada dialogue standard — important production rule
 
-The Kannada lines are intentionally short and context-supported. Before recording or final implementation, have a fluent Kannada speaker review spelling, register and naturalness. Keep the English context line or reaction so players who do not know Kannada can follow the emotional meaning.
+Kannada is a regular part of the spoken world, not a rare garnish. The target is frequent, natural Kannada-English code-switching across the entire chapter:
+
+- Grandparents and family should naturally mix Kannada into ordinary conversation, affectionate instructions, teasing, mild complaints and household talk.
+- Neighbours should use Kannada phrases and short clauses where they would plausibly do so, while retaining their distinct voices. Ananya's warmth, Meera's playful spontaneity and Devika's measured precision should remain recognisable.
+- Candy should also use Kannada naturally when replying to locals and family. Do not make him speak unnaturally formal textbook Kannada or force Kannada into every sentence.
+- Shopkeepers, vendors, tea-stall regulars and residents can use more Kannada than the central cast, especially among people who already know one another.
+- Use Kannada in greetings, reactions, fillers and everyday expressions (for example: ಅಯ್ಯೋ, ಹೌದಾ, ಸರಿ, ಪರವಾಗಿಲ್ಲ, ಸ್ವಲ್ಪ, ಬಾ, ನೋಡೋಣ, ಏನಪ್ಪಾ, ಆಯ್ತಾ?) as well as complete short sentences.
+- Avoid the opposite mistake: do not turn every character into the same voice or make every line bilingual. Code-switching should reflect relationship, age, context and comfort.
+- English remains the main reading language. For less obvious Kannada lines, convey meaning through the reply, action or occasional concise parenthetical gloss. Do not translate every familiar phrase; let the player absorb recurring expressions.
+- Keep Kannada script in the authored source. Do not replace it with romanised Kannada.
+- Have a fluent Kannada speaker review spelling, colloquial register, dialect fit and naturalness before voice recording or final release. These lines are a stronger direction pass, not a claim that every expression is final.
+
+**Frequency target:** In ordinary family/local conversations, Kannada should appear in most exchanges, often as a phrase or clause within an English sentence. Across a full chapter, the player should hear Kannada repeatedly on every day, not only at the tea stall or community event.
 
 ## Production checklist
 
