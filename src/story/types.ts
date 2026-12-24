@@ -4,6 +4,10 @@ export type AmbientEffect = 'none' | 'breeze' | 'rain' | 'steam';
 
 export type CharacterKey = 'ananya' | 'meera' | 'devika';
 
+export type CharacterExpression = 'neutral' | 'warm' | 'amused' | 'focused' | 'thoughtful' | 'concerned';
+export type CharacterPose = 'standing' | 'seated' | 'working' | 'holding-camera' | 'leaning';
+export type CharacterPresentation = { expression?: CharacterExpression; pose?: CharacterPose };
+
 export type RelationshipStats = {
   familiarity: number;
   trust: number;
