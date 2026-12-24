@@ -271,7 +271,7 @@ test('town map contains grounded first-week locations and maps the active story 
     assert.ok(source.includes(place), 'missing map location: ' + place);
   }
   assert.match(source, /function currentLocationId\(\): string/);
-  assert.match(source, /backgrounds\.includes\(background\)/);
+  assert.match(source, /townLocations\.find\(location => location\.backgrounds\.includes\(beat\.background\)\)/);
   assert.match(source, /id="map-button"/);
   assert.match(source, /id="town-map-modal"/);
   assert.match(source, /renderTownMap\(\)/);
