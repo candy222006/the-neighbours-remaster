@@ -14,16 +14,16 @@ Build a coherent, polished character-driven visual novel rather than many discon
 - [x] Add title screen, dialogue panel and scene presentation.
 - [x] Add branching choices and dialogue history.
 - [x] Add local save/continue and basic text-size settings.
-- [ ] Verify production build and typecheck in CI.
+- [x] Verify production build, TypeScript checks and automated tests in CI.
 - [ ] Review the first slice on a real Android-sized screen.
 - [ ] Replace temporary scene placeholders with approved art.
 
 ## Phase 2 — Story and presentation foundation
-- [ ] Organize dialogue and branching story data into chapter files.
+- [x] Organize dialogue and branching story data into chapter files.
 - [ ] Establish character portrait, expression and pose system.
 - [ ] Establish illustrated background and time/weather variants.
 - [ ] Add music, ambient sound and subtle transitions.
-- [ ] Add robust versioned save data and autosave.
+- [x] Add versioned local save data, migration support and autosave.
 
 ## Phase 3 — Relationship and life-simulation layer
 - [x] Relationship dimensions and event flags, with progression logic extracted into independently tested pure functions.
@@ -55,9 +55,6 @@ Build a coherent, polished character-driven visual novel rather than many discon
 - [ ] Performance, memory and accessibility review.
 - [ ] Verify install and play on a real device.
 
-- [x] Add persistent first-meeting callbacks: Wednesday's photography conversation, Thursday's returned folder and Tuesday's Ananya introduction can now resurface as optional Saturday interactions before the player chooses a task.
-
-- [x] Add persistent first-meeting callbacks: Wednesday's photography conversation, Thursday's returned folder and Tuesday's Ananya introduction can resurface as optional Saturday interactions before the player chooses a task.
 
 ## Working rule
 A phase is complete only when its result has been reviewed and works in the game. Keep scope intentional: story and character quality over feature count.
