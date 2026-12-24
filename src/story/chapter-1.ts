@@ -580,7 +580,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'LATE MORNING',
-    next: 'thursday-encounter',
+    next: 'thursday-market-chat',
     text: 'ಕಾಫಿ ಪುಡಿ ಯಾವದು ಬೇಕು? ಅದೇ ಹಳೆಯ ಬ್ರ್ಯಾಂಡಾ? (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “ಬೆಲ್ಲ ಇಲ್ಲಿ ಇದೆ. ಸಾಸಿವೆ ಮಾತ್ರ ಪಕ್ಕದ ಅಂಗಡಿಯಲ್ಲಿ ಸಿಗುತ್ತೆ.” (Jaggery is here. You’ll get mustard seeds at the next shop.)'
   },
   'thursday-awning': {
@@ -779,7 +779,7 @@ export const chapterOneStory: Story = {
     background: 'morning-lane',
     day: 'FRIDAY',
     period: 'AFTERNOON',
-    next: 'friday-home',
+    next: 'friday-neighbour-note',
     text: 'It is not a formal event. A few residents want to clear the overgrown edge near the shared path, add some hardy plants and tidy the corner. Tea afterwards. No speeches, no grand plans—just a couple of hours of work.'
   },
   'friday-home': {
@@ -799,7 +799,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'EVENING',
-    next: 'friday-end',
+    next: 'friday-gloves',
     text: 'ಸರಿ. ಹಳೆಯ ಗ್ಲೌವ್ಸ್ ಎಲ್ಲಿವೆ ಅಂತ ನೋಡ್ತೀನಿ. ಚಹಾ ಕುಡಿದು ಬಾ, ಆಮೇಲೆ ತೋರಿಸ್ತೀನಿ. (All right. I’ll find the old gloves. Come have tea, and I’ll show you where they are.) She says it casually, already thinking about what needs to be done at home.'
   },
   'friday-undecided': {
@@ -890,7 +890,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    next: 'saturday-team',
+    next: 'saturday-team-ananya',
     text: 'ಈ ಹೆಸರುಗಳನ್ನು ಸರಿಯಾಗಿ ಅಂಟಿಸು. ಇಲ್ಲದಿದ್ದರೆ ಯಾರಾದರೂ ತುಳಸಿಗೆ ಬದನೆಕಾಯಿ ಅಂತ ಹೆಸರಿಡ್ತಾರೆ. (Stick these labels on properly. Otherwise someone will call a tulsi plant an aubergine.) She checks the list while I sort the small pots. “ನಿನ್ನ ಅಜ್ಜಿ ಹೇಳಿದ್ರು ನೀನು ಸಹಾಯ ಮಾಡ್ತೀಯ ಅಂತ. Thanks for coming.”'
   },
   'saturday-meera': {
@@ -898,7 +898,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    next: 'saturday-team',
+    next: 'saturday-team-ananya',
     text: 'ಸ್ವಲ್ಪ ಹಿಂದೆ ನಿಲ್ಲು, ಬೆಳಕು ಚೆನ್ನಾಗಿದೆ. (Stand a little further back; the light is good.) She takes a photograph of the volunteers at work, then shows me how the same corner looked in an older picture. “It used to be almost hidden by weeds. This will look different by next month.”'
   },
   'saturday-devika': {
@@ -906,7 +906,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    next: 'saturday-team',
+    next: 'saturday-team-ananya',
     text: 'ಈ ಹೆಸರುಗಳನ್ನ ಒಮ್ಮೆ ಪರಿಶೀಲಿಸಬಹುದಾ? ಎರಡು ಮನೆಗಳ ವಿಳಾಸ ಒಂದೇ ತರ ಕಾಣುತ್ತಿದೆ. (Could you check these names once? Two house addresses look similar.) She hands me the sheet. “Nothing complicated. Just making sure the plants go to the people who asked for them.”'
   },
   'saturday-team': {
@@ -914,7 +914,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'LATE MORNING',
-    next: 'saturday-tea',
+    next: 'saturday-team-ananya',
     text: 'The work moves along in fits and starts. Ananya negotiates over where the flowering shrubs should go. Meera steps around a muddy patch to get a better photograph. Devika quietly resolves a disagreement about who borrowed the spare tools. They know one another well enough to disagree without making a performance of it. I spend more time listening than talking, and nobody seems to mind.'
   },
   'saturday-tea': {
@@ -934,7 +934,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'AFTERNOON',
-    next: 'saturday-end',
+    next: 'saturday-chat-meera',
     text: 'ಮುಂದಿನ ತಿಂಗಳು ಮತ್ತೆ ಮಾಡೋಣ ಅಂತ ಮಾತಾಡ್ತಿದ್ದಾರೆ. (They’re talking about doing this again next month.) Meera says the corner needs more colour. Devika points out that someone will have to water the plants after the first week. “That,” Ananya says, “is how every good idea becomes a committee.” A few people laugh.'
   },
   'saturday-quiet': {
@@ -972,7 +972,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'LATE MORNING',
-    next: 'sunday-lakeside',
+    next: 'sunday-family-chat',
     text: 'ಬಾ, ನಿಧಾನವಾಗಿ ನಡೆಯೋಣ. ಇಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಕಡಿಮೆ. (Come, let’s walk slowly. There are fewer people here in the morning.) He points out a bend where the water widens. Saraswathi has brought a small packet of snacks, naturally.'
   },
   'sunday-solo': {
@@ -981,7 +981,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'LATE MORNING',
-    next: 'sunday-lakeside',
+    next: 'sunday-solo-stop',
     text: 'I take the quieter route towards the lake. The town gradually falls behind the trees. A couple of walkers pass, and a fisherman is checking a net near the far bank. I find a place to sit without getting in anyone’s way.'
   },
   'sunday-home': {
@@ -1037,6 +1037,134 @@ export const chapterOneStory: Story = {
     period: 'EVENING',
     next: 'sunday-end',
     text: 'ಹೌದು, ಇನ್ನೂ ತುಂಬಾ ಇದೆ. ಮುಂದಿನ ವಾರ ನೋಡೋಣ. (There’s plenty more, yes. We’ll see next week.) He points towards the road beyond the gate. “ಒಂದು ಊರು ಅಂದ್ರೆ ಅಂಗಡಿಗಳ ಪಟ್ಟಿ ಮಾತ್ರ ಅಲ್ಲ. ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡು.” (A town is more than a list of shops. Give it a little time.)'
+  },
+  "thursday-market-chat": {
+    "speaker": "Shopkeeper",
+    "background": "market-street",
+    "day": "THURSDAY",
+    "period": "LATE MORNING",
+    "next": "thursday-encounter",
+    "text": "He folds the empty paper bag and glances towards the road. 'ಮಳೆ ಬಂದರೆ ಈ ರಸ್ತೆ ಸ್ವಲ್ಪ ಗೊಂದಲ ಆಗುತ್ತೆ. The drain near the bakery always takes its time.' I ask whether the market is usually this busy. 'ಇವತ್ತು ಕಡಿಮೆ. Friday ಬಂದರೆ ನೋಡಬೇಕು.' He points out the shop where I can find mustard seeds, then refuses the extra coin I offer for the coriander. 'ನಿಮ್ಮ ಅಜ್ಜಿ ಲೆಕ್ಕ ಸರಿಯಾಗಿ ಇಡ್ತಾರೆ. You don't need to pay twice.'"
+  },
+  "friday-neighbour-note": {
+    "speaker": "Narration",
+    "background": "morning-lane",
+    "day": "FRIDAY",
+    "period": "AFTERNOON",
+    "next": "friday-home",
+    "text": "I read the smaller note beneath the main notice. Ananya has written a list of plants that should tolerate the rain and the afternoon sun. Someone else has added, in a different handwriting, that the corner needs a proper watering rota. A third person has circled the words 'tea afterwards' twice. The plan is already being edited by people who have not yet arrived. It feels less like an organised event and more like the neighbourhood slowly agreeing to do something."
+  },
+  "friday-gloves": {
+    "speaker": "Saraswathi",
+    "background": "living-room",
+    "day": "FRIDAY",
+    "period": "EVENING",
+    "next": "friday-end",
+    "text": "She finds a pair of old gardening gloves in the utility cupboard, checks the seams and puts them aside. 'ಇವು ಸ್ವಲ್ಪ ದೊಡ್ಡದಾಗಿರಬಹುದು. But they'll do.' She adds a small towel and a bottle of water, then remembers the soil near the corner can be sticky after rain. 'Shoes ಹಳೆಯದು ಹಾಕು. New ones spoil ಆಗುತ್ತವೆ.' It is a simple list of practical advice, delivered with the seriousness of a field briefing."
+  },
+  "saturday-team-ananya": {
+    "speaker": "Ananya",
+    "background": "town-square",
+    "day": "SATURDAY",
+    "period": "LATE MORNING",
+    "next": "saturday-team-meera",
+    "text": "'No, not right beside the drain. The roots will sit in water,' Ananya says, moving one pot a little further along the wall. Meera lowers her camera. 'ನಾನು photo ತೆಗೆದ ಮೇಲೆ ನೀನು ಮತ್ತೆ move ಮಾಡಬಹುದು. I need one picture before everything gets muddy.' 'You said that ten minutes ago.' 'And the light was good ten minutes ago.' Neither sounds annoyed. Ananya shifts the pot back, then leaves it there while Meera takes the photograph."
+  },
+  "saturday-team-meera": {
+    "speaker": "Meera",
+    "background": "town-square",
+    "day": "SATURDAY",
+    "period": "LATE MORNING",
+    "next": "saturday-team-devika",
+    "text": "Meera checks the photograph and turns the screen towards Devika. 'Look, you can actually see the old wall behind the weeds.' Devika studies it for a moment. 'That might be useful for the residents' update. Do we have permission to share faces?' Meera nods. 'I’m taking mostly hands, tools and the corner. ಯಾರಿಗೂ awkward ಆಗಬಾರದು.' Devika relaxes and points out a resident who asked not to be photographed. Meera adjusts her angle without making a fuss."
+  },
+  "saturday-team-devika": {
+    "speaker": "Devika",
+    "background": "town-square",
+    "day": "SATURDAY",
+    "period": "LATE MORNING",
+    "next": "saturday-team-choice",
+    "text": "Devika looks at the handwritten list. 'The plants are the easy part. Who is watering them next week?' Ananya raises a muddy glove. 'I can do Monday and Wednesday. Not every day, though.' Meera offers Friday if the light is good. Devika gives her a look. 'Watering does not require good light.' 'It helps morale,' Meera replies. A nearby resident volunteers for Tuesday. The rota fills in through small negotiations rather than one person taking charge."
+  },
+  "saturday-team-choice": {
+    "speaker": "Narration",
+    "background": "town-square",
+    "day": "SATURDAY",
+    "period": "LATE MORNING",
+    "next": "saturday-tea",
+    "text": "The work is nearly finished, but the group has not quite settled what to do with the last few minutes.",
+    "choices": [
+      {
+        "label": "Help write the watering rota clearly.",
+        "next": "saturday-team-rota"
+      },
+      {
+        "label": "Listen as the neighbours settle the remaining details.",
+        "next": "saturday-team-listen"
+      },
+      {
+        "label": "Offer to carry the remaining tools back.",
+        "next": "saturday-team-tools"
+      }
+    ]
+  },
+  "saturday-team-rota": {
+    "speaker": "Devika",
+    "background": "town-square",
+    "day": "SATURDAY",
+    "period": "LATE MORNING",
+    "next": "saturday-tea",
+    "text": "'That’s readable. Thank you.' She checks the names once more and passes the sheet to Ananya. 'I’ll take a photograph of this and send it to the residents’ group.' Ananya adds one small correction. 'ಮಂಗಳವಾರ ಅಲ್ಲ, ಬುಧವಾರ. Tuesday I have school pickup.' The list is fixed before anyone has time to forget."
+  },
+  "saturday-team-listen": {
+    "speaker": "Narration",
+    "background": "town-square",
+    "day": "SATURDAY",
+    "period": "LATE MORNING",
+    "next": "saturday-tea",
+    "text": "I stay near the wall while the conversation moves around me. Ananya and a neighbour debate whether the flowering shrub will block the path. Meera is already thinking about a second photograph next month. Devika checks that the borrowed tools have been counted. Their familiarity shows in the little interruptions: nobody waits for a formal turn to speak, and nobody seems to take offence."
+  },
+  "saturday-team-tools": {
+    "speaker": "Ananya",
+    "background": "town-square",
+    "day": "SATURDAY",
+    "period": "LATE MORNING",
+    "next": "saturday-tea",
+    "text": "'Careful, that handle is loose,' Ananya says as I pick up the spade. Devika reaches for the other end. 'I’ll take this one. The store room is closer from that side.' Meera lifts the empty seedling tray. 'ನನಗೆ ಇದು ಕೊಡಿ. At least I can carry something without getting soil on the camera.' Ananya laughs. 'You already have soil on the camera strap.'"
+  },
+  "saturday-chat-meera": {
+    "speaker": "Meera",
+    "background": "town-square",
+    "day": "SATURDAY",
+    "period": "AFTERNOON",
+    "next": "saturday-chat-devika",
+    "text": "Meera leans her camera against the bench and accepts a steel tumbler of tea. 'Next month I want a picture from exactly the same spot. Same angle, same time if possible.' Ananya says the plants may have other plans. 'ಅವುಗಳಿಗೆ schedule ಕೊಡಬೇಕು ಅನ್ಸುತ್ತೆ,' Meera replies. Devika asks whether the photograph can be shared in the residents' group. Meera says yes, once she has checked that nobody is caught in an unflattering expression."
+  },
+  "saturday-chat-devika": {
+    "speaker": "Devika",
+    "background": "town-square",
+    "day": "SATURDAY",
+    "period": "AFTERNOON",
+    "next": "saturday-end",
+    "text": "Devika sets her cup down beside the sign-up sheet. 'I’ll send the rota tonight. If anyone wants to swap days, tell me before Monday.' Ananya groans theatrically. 'ಇವತ್ತು Saturday. Please don't say Monday yet.' Meera laughs into her tea. Devika's expression barely changes, but the corner of her mouth lifts. 'That is precisely why I’m saying it now.' The conversation drifts to ordinary plans for the rest of the weekend."
+  },
+  "sunday-family-chat": {
+    "speaker": "Saraswathi",
+    "background": "green-path",
+    "effect": "breeze",
+    "day": "SUNDAY",
+    "period": "LATE MORNING",
+    "next": "sunday-lakeside",
+    "text": "She walks a little ahead, then waits when the path narrows. 'ನಿಧಾನವಾಗಿ ಬಾ. ಇಲ್ಲಿ ಕಲ್ಲು ಜಾರಬಹುದು.' Ajja points towards the far bank, where a small tea cart is being set up. They disagree about whether it has always been there. 'Last year ಇರಲಿಲ್ಲ,' Ajji says. 'ಇತ್ತು, ನೀನು ಗಮನ ಕೊಡಲಿಲ್ಲ,' he replies. Their argument is so familiar that neither of them bothers to look at the other."
+  },
+  "sunday-solo-stop": {
+    "speaker": "Narration",
+    "background": "green-path",
+    "effect": "breeze",
+    "day": "SUNDAY",
+    "period": "LATE MORNING",
+    "next": "sunday-lakeside",
+    "text": "I take the last stretch alone. The path is damp under the trees, and the occasional sound of a bicycle bell carries from behind. At the water, a fisherman is untangling a line while two walkers compare the weather forecast on a phone. Nobody pays me much attention. I find that oddly comforting; I can be part of the morning without needing to join every conversation."
   },
   'sunday-end': {
     speaker: 'Narration',
