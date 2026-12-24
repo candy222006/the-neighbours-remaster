@@ -1425,6 +1425,107 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'MONDAY',
     period: 'AFTERNOON',
-    text: 'On the walk back, the lane looks a little different because I know what people are paying attention to. Not every neighbourly moment has to become a big event. Sometimes it is enough to notice something, ask the right people, and leave the place a little easier to live in.'
+    text: 'On the walk back, the lane looks a little different because I know what people are paying attention to. Not every neighbourly moment has to become a big event. Sometimes it is enough to notice something, ask the right people, and leave the place a little easier to live in.',
+    choices: [{ label: 'See how the week unfolds tomorrow.', next: 'tuesday-week-two-start' }]
+  },
+  'tuesday-week-two-start': {
+    speaker: 'Narration',
+    background: 'living-room',
+    effect: 'breeze',
+    day: 'TUESDAY',
+    period: 'MORNING',
+    next: 'tuesday-week-two-breakfast',
+    text: 'Tuesday begins with the familiar clatter of vessels from the kitchen and Ajja reading the paper near the window. The rain has moved inland for now. A strip of sunlight has reached the opposite wall, and the house feels less like somewhere I am visiting and more like somewhere whose mornings I am beginning to recognise.'
+  },
+  'tuesday-week-two-breakfast': {
+    speaker: 'Srinivasa',
+    background: 'living-room',
+    day: 'TUESDAY',
+    period: 'MORNING',
+    next: 'tuesday-week-two-followup',
+    text: 'Ajja folds the newspaper. “They checked the drain cover yesterday evening. Nothing dangerous, but the leaves need clearing before the next heavy rain.” He says the residents closest to the square will decide whether to organise a small cleanup. “Good that people looked first instead of arguing from a distance.”'
+  },
+  'tuesday-week-two-followup': {
+    speaker: 'Narration',
+    background: 'morning-lane',
+    day: 'TUESDAY',
+    period: 'LATE MORNING',
+    text: 'By the time I step outside, the lane is busy again. Yesterday’s small task has not become the centre of anyone’s life. People have work, school runs and errands to get through. Still, one of the conversations from the square comes back to me.',
+    choices: [
+      { label: 'Remember the measurements Ananya helped record.', next: 'tuesday-week-two-ananya', requiresFlag: 'week-two-measured-path' },
+      { label: 'Remember the residents Devika wanted to consult.', next: 'tuesday-week-two-devika', requiresFlag: 'week-two-organised-followup' },
+      { label: 'Remember Meera’s careful photo comparison.', next: 'tuesday-week-two-meera-callback', requiresFlag: 'week-two-documented-drainage' }
+    ]
+  },
+  'tuesday-week-two-ananya': {
+    speaker: 'Ananya',
+    background: 'ananya-garden',
+    day: 'TUESDAY',
+    period: 'LATE MORNING',
+    next: 'tuesday-week-two-green-path',
+    text: 'Ananya is watering the pots near her gate when I pass. “I sent the measurements to the group. One of the older residents knew the drain cover had been replaced last monsoon.” She glances at her phone as it rings. “I have a client call in two minutes, so I will tell you the rest later.” The conversation ends naturally; she has a day to get on with.'
+  },
+  'tuesday-week-two-devika': {
+    speaker: 'Devika',
+    background: 'market-street',
+    day: 'TUESDAY',
+    period: 'LATE MORNING',
+    next: 'tuesday-week-two-green-path',
+    text: 'Devika is outside the small stationery shop, checking a message before she heads back to work. “The residents closest to the square have been contacted. One of them remembers the last repair, which is more useful than a dozen guesses.” She slips her phone away. “I have a call with a client now. We can leave the drain to the people who are actually handling it.”'
+  },
+  'tuesday-week-two-meera-callback': {
+    speaker: 'Meera',
+    background: 'green-path',
+    day: 'TUESDAY',
+    period: 'LATE MORNING',
+    next: 'tuesday-week-two-green-path',
+    text: 'Meera sends the comparison to the residents’ group, then lowers her phone. “That is enough evidence for now. I still have an actual photography deadline today.” She laughs softly, as if she has caught herself turning a tiny neighbourhood task into another assignment. “I should get back to the pictures I am being paid for.”'
+  },
+  'tuesday-week-two-green-path': {
+    speaker: 'Narration',
+    background: 'green-path',
+    locationId: 'green-path',
+    day: 'TUESDAY',
+    period: 'AFTERNOON',
+    next: 'tuesday-week-two-meera',
+    text: 'The green path is quieter after lunch. Near the bend, Meera has arranged a small collection of photographs on her camera screen: roof tiles, moss along a compound wall, and the shadow of a window grille. She is comparing them with a client brief, not simply taking pictures for the sake of it.'
+  },
+  'tuesday-week-two-meera': {
+    speaker: 'Meera',
+    background: 'green-path',
+    locationId: 'green-path',
+    day: 'TUESDAY',
+    period: 'AFTERNOON',
+    text: '“I am putting together a set of textures and details for an interiors client,” Meera explains, zooming in on a photograph of an old tiled roof. “They want something that feels local without looking like a travel brochure.” Her phone buzzes with a client message. She reads it, makes a small adjustment to the order of the images, and turns the screen towards me.',
+    choices: [
+      { label: 'Ask what makes a photograph feel local to her.', next: 'tuesday-week-two-meera-talk', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'Meera explained how she looks for ordinary local details in her photography.' }] },
+      { label: 'Let her finish the client work without keeping her.', next: 'tuesday-week-two-meera-space', effects: [{ character: 'meera', changes: { respect: 1 }, memory: 'Candy gave Meera room to finish a client deadline instead of extending the conversation.' }] }
+    ]
+  },
+  'tuesday-week-two-meera-talk': {
+    speaker: 'Meera',
+    background: 'green-path',
+    locationId: 'green-path',
+    day: 'TUESDAY',
+    period: 'AFTERNOON',
+    next: 'tuesday-week-two-meera-close',
+    text: '“It is usually something people stop noticing,” she says. “A worn doorstep, the colour left by rain on a wall, how a house keeps the afternoon cool. You cannot manufacture that feeling. You have to pay attention long enough to find it.” She saves the sequence and checks the time. “Okay. Now I really have to send this.”'
+  },
+  'tuesday-week-two-meera-space': {
+    speaker: 'Meera',
+    background: 'green-path',
+    locationId: 'green-path',
+    day: 'TUESDAY',
+    period: 'AFTERNOON',
+    next: 'tuesday-week-two-meera-close',
+    text: '“Thanks. I only need ten more minutes to sort these.” Meera gives me a quick, appreciative smile and returns to the screen. I continue along the path without making her deadline into my conversation. Behind me, the faint click of her camera case closes around the afternoon.'
+  },
+  'tuesday-week-two-meera-close': {
+    speaker: 'Narration',
+    background: 'green-path',
+    locationId: 'green-path',
+    day: 'TUESDAY',
+    period: 'AFTERNOON',
+    text: 'By the time I reach the end of the path, the town has settled into its ordinary afternoon rhythm. Yesterday’s work is moving along without needing me to supervise it, and Meera has her own work to finish. It is a small thing to learn about a place: people can let you into a moment without rearranging their whole day around you.'
   }
 };
