@@ -207,6 +207,40 @@ test('Sunday callbacks are unlocked only by the matching Saturday contribution',
   }
 });
 
+
+test('progression engine applies effects, clamps stats, deduplicates memories and flags', async () => {
+  const source = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
+  const { applyChoiceEffects } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const stats = () => ({ familiarity: 9, trust: 0, chemistry: 0, affection: 0, respect: 0 });
+  const state = { relationships: { ananya: stats(), meera: stats(), devika: stats() }, memories: { ananya: [], meera: [], devika: [] }, flags: [] };
+  const effects = [
+    { character: 'ananya', changes: { familiarity: 4, trust: 2 }, memory: 'Shared the garden task', flag: 'garden-helped' },
+    { character: 'ananya', changes: { familiarity: -20 }, memory: 'Shared the garden task', flag: 'garden-helped' }
+  ];
+  applyChoiceEffects(state, effects);
+  assert.equal(state.relationships.ananya.familiarity, 0);
+  assert.equal(state.relationships.ananya.trust, 2);
+  assert.deepEqual(state.memories.ananya, ['Shared the garden task']);
+  assert.deepEqual(state.flags, ['garden-helped']);
+});
+
+test('progression engine filters choices against both flags and relationship thresholds', async () => {
+  const source = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
+  const { getAvailableChoices } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const stats = (familiarity) => ({ familiarity, trust: 0, chemistry: 0, affection: 0, respect: 0 });
+  const state = { relationships: { ananya: stats(2), meera: stats(1), devika: stats(0) }, memories: { ananya: [], meera: [], devika: [] }, flags: ['helped-meera'] };
+  const choices = [
+    { label: 'Always available', next: 'a' },
+    { label: 'Flag route', next: 'b', requiresFlag: 'helped-meera' },
+    { label: 'Missing flag', next: 'c', requiresFlag: 'unknown' },
+    { label: 'Ananya conversation', next: 'd', requiresRelationship: { character: 'ananya', stat: 'familiarity', minimum: 2 } },
+    { label: 'Meera conversation', next: 'e', requiresRelationship: { character: 'meera', stat: 'familiarity', minimum: 2 } }
+  ];
+  assert.deepEqual(getAvailableChoices(choices, state).map(choice => choice.next), ['a', 'b', 'd']);
+});
+
 test('relationship-gated choices unlock only when the saved relationship stat reaches its threshold', async () => {
   const types = await readFile(new URL('../src/story/types.ts', import.meta.url), 'utf8');
   assert.match(types, /requiresRelationship\?: \{ character: CharacterKey; stat: keyof RelationshipStats; minimum: number \}/);
