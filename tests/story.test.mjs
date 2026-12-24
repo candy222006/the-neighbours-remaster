@@ -154,3 +154,34 @@ test('chapter one maintains a growing minimum narrative length', () => {
   assert.ok(totalWords >= 5400, 'the chapter needs continued expansion beyond the initial short draft');
   assert.ok(longestRoute('arrival') >= 4200, 'a representative route should have substantial playable dialogue');
 });
+
+
+test('Thursday and Friday optional conversations preserve believable neighbour boundaries', () => {
+  assert.ok(story['thursday-devika-work'], 'Devika should have an optional work conversation');
+  assert.equal(story['thursday-devika-work'].next, 'thursday-devika-close');
+  assert.ok(story['friday-garden-ananya'], 'the Friday garden route should include a brief independent neighbour beat');
+  assert.equal(story['friday-garden-ananya'].next, 'friday-noticeboard');
+});
+
+test('Saturday contains a shared ensemble sequence with distinct neighbour voices', () => {
+  assert.equal(story['saturday-team'].next, 'saturday-team-ananya');
+  assert.equal(story['saturday-team-ananya'].speaker, 'Ananya');
+  assert.equal(story['saturday-team-meera'].speaker, 'Meera');
+  assert.equal(story['saturday-team-devika'].speaker, 'Devika');
+  assert.equal(story['saturday-team-choice'].choices.length, 3);
+  for (const choice of story['saturday-team-choice'].choices) {
+    assert.equal(story[choice.next].next, 'saturday-tea', choice.label + ' should rejoin the gathering');
+  }
+  assert.equal(story['saturday-chat'].next, 'saturday-chat-meera');
+  assert.equal(story['saturday-chat-meera'].next, 'saturday-chat-devika');
+  assert.equal(story['saturday-chat-devika'].next, 'saturday-end');
+  assert.equal(story['saturday-home'].next, 'saturday-home-later', 'declining the event should retain a complete home route');
+});
+
+test('Sunday family and solo outings get distinct scenes before converging at the lake', () => {
+  assert.equal(story['sunday-family'].next, 'sunday-family-chat');
+  assert.equal(story['sunday-family-chat'].next, 'sunday-lakeside');
+  assert.equal(story['sunday-solo'].next, 'sunday-solo-stop');
+  assert.equal(story['sunday-solo-stop'].next, 'sunday-lakeside');
+  assert.equal(story['sunday-home'].next, 'sunday-evening');
+});
