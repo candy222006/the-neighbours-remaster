@@ -151,8 +151,8 @@ test('chapter one maintains a growing minimum narrative length', () => {
     return result;
   }
   const totalWords = Object.values(story).reduce((sum, beat) => sum + countWords(beat.text), 0);
-  assert.ok(totalWords >= 5400, 'the chapter needs continued expansion beyond the initial short draft');
-  assert.ok(longestRoute('arrival') >= 4200, 'a representative route should have substantial playable dialogue');
+  assert.ok(totalWords >= 7600, 'the chapter needs continued expansion beyond the initial short draft');
+  assert.ok(longestRoute('arrival') >= 5800, 'a representative route should have substantial playable dialogue');
 });
 
 
