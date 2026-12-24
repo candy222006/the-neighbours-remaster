@@ -1,8 +1,7 @@
 import type { Story } from './types';
 
 /**
- * Chapter 1 opening vertical slice.
- * Monday arrival and Tuesday's first local outing form the current playable slice.
+ * Chapter 1's first-week story, from Monday's arrival through Sunday's closing scene.
  * Scene effects are deliberately lightweight CSS layers, independent of artwork.
  */
 export const chapterOneStory: Story = {
@@ -574,7 +573,7 @@ export const chapterOneStory: Story = {
   },
   'friday-garden': {
     speaker: 'Saraswathi',
-    background: 'ananya-garden',
+    background: 'veranda',
     day: 'FRIDAY',
     period: 'MORNING',
     next: 'friday-noticeboard',
@@ -597,7 +596,7 @@ export const chapterOneStory: Story = {
     period: 'LATE MORNING',
     text: 'Near the bend, the path opens beside a narrow stream. Water moves slowly beneath the plants, carrying a few fallen leaves. I stop at the railing for a moment. It is not a spectacular view. That might be why I like it.',
     choices: [
-      { label: 'Stay a little longer and enjoy the quiet.', next: 'friday-path-stay', effects: [{ character: 'meera', flag: 'noticed-green-path' }] },
+      { label: 'Stay a little longer and enjoy the quiet.', next: 'friday-path-stay' },
       { label: 'Continue towards the neighbourhood corner.', next: 'friday-noticeboard' }
     ]
   },
@@ -799,7 +798,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'EVENING',
     next: 'sunday-morning',
-    text: 'The afternoon leaves a little soil on my shoes and the smell of tea on my hands. It was not a big event. That is probably why it felt real. By the time I reach home, the new plants are already part of the corner.'
+    text: 'By evening, the corner looks a little different. The new plants are in place, and the last of the conversations has drifted back towards the houses. It was not a big event. That is probably why it felt real.'
   },
   'sunday-morning': {
     speaker: 'Saraswathi',
