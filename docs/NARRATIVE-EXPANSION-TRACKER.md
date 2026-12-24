@@ -4,7 +4,7 @@
 **Current source:** `src/story/chapter-1.ts`  
 **Purpose:** Expand the playable story itself—not inflate the beat count or count mutually exclusive branches as if one player sees all of them.
 
-## Measured baseline
+## Measured progress
 
 The first audit of the original 102-beat implementation found:
 
@@ -12,15 +12,22 @@ The first audit of the original 102-beat implementation found:
 - Approximately 3,425 words on the longest single route.
 - About 23 minutes of reading on that route at 150 words per minute.
 
-After the Monday, Tuesday and Wednesday narrative passes:
+After the Monday–Wednesday passes:
 
 - 126 story beats.
 - 6,735 words across all beat text.
 - Approximately 5,139 words on the longest single route.
-- About 34 minutes of reading on that route at 150 words per minute.
-- All 126 beats are reachable from the opening, with every route still converging on the chapter ending.
+- All 126 beats reachable from the opening.
 
-These counts are automated estimates. They include narration as well as spoken dialogue; they do not include inspection text or time spent considering choices. They are not a claim that the chapter is close to finished.
+After the Thursday–Sunday pass:
+
+- **142 story beats.**
+- **7,947 words across all beat text.**
+- **Approximately 6,098 words on the longest single route.**
+- **About 41 minutes of reading** on that route at 150 words per minute.
+- All 142 beats are reachable from the opening, with every route converging on the Sunday ending.
+
+These are automated estimates. They include narration and choice labels as well as dialogue; they do not include optional inspection text or time spent considering choices. They are not a claim that the chapter is finished or already meets its intended playtime.
 
 ## Chapter-length target
 
@@ -35,16 +42,38 @@ A short route chosen by declining an activity should still feel complete and sub
 - Added a longer veranda conversation with Ajja, with different routes for talking about recent life, changes around town, or simply settling in quietly.
 - Expanded the neighbourhood conversation, the quiet veranda scene and the family dinner exchanges.
 - Preserved the low-key tone: no forced emotional confession, no instant transformation and no exposition dump.
-- Kept first-person narration and natural Kannada-English code-switching.
+
+## Completed pass — Tuesday and Wednesday: local rhythm and first neighbour encounters
+
+- Added distinct breakfast branches with Ajji before the first walk through the neighbourhood.
+- Expanded the provision-shop exchange with the shopkeeper's family history and everyday observations.
+- Added a fuller tea-stall exchange with older regulars whose argument continues independently of Candy.
+- Gave Ananya two different introduction tones, depending on the player's response, and a follow-up beat that shows her balancing garden work and family responsibilities.
+- Expanded both the green-path and town-square routes with distinct everyday details before they converge on Meera.
+- Gave Meera a work-focused introduction, a more substantial photography conversation for curious players, and a separate brief route that respects her deadline.
+- Added evening callbacks with the grandparents while preserving the original follow-up scenes.
+- Kept the missed-Meera encounter available; skipping her still leads cleanly into the afternoon.
+
+## Completed pass — Thursday through Sunday: work, community and a first-week close
+
+- Expanded the market shopping route with a shopkeeper exchange about the town's daily rhythm and the practicalities of the rainy season.
+- Added an optional conversation in which Devika briefly explains her legal consulting work while maintaining her deadline and personal boundaries.
+- Added a Friday garden cameo that shows Ananya balancing school pickup, a client call and ordinary neighbourly conversation; it is brief because she has other responsibilities.
+- Expanded the Friday noticeboard moment and added practical preparation with Ajji for the next morning.
+- Rebuilt Saturday's central sequence as an ensemble scene: Ananya, Meera and Devika discuss planting, photography permissions and the watering rota with one another, not only through Candy.
+- Added three player responses to the final shared task: help write the rota, listen to the neighbours, or carry tools. Each rejoins the tea gathering cleanly.
+- Extended the optional group-tea conversation so the three neighbours continue discussing the event and its follow-up plans.
+- Preserved the quiet Saturday-at-home route for players who decline the gathering.
+- Added distinct family and solo scenes on Sunday's lakeside outing before the routes converge. The home route still reaches the complete Sunday close.
+- Added regression tests for these Thursday–Sunday branches and raised the narrative-length floor.
 
 ## Remaining narrative work
 
-1. **Tuesday — The local rhythm:** Expand the household morning, provision-shop exchange, tea-stall regulars and Ananya's first encounter. Give the shopkeeper and regulars their own conversational rhythm; make Ananya's introduction warm but brief for a believable reason.
-2. **Wednesday — Meera's independent day:** Give Meera a fuller conversation rooted in her photography and work, plus a glimpse of her life that does not revolve around Candy. Preserve a valid missed-encounter route.
-3. **Thursday — Devika and the market:** Expand the market's everyday activity and Devika's first conversation without turning a returned folder into instant closeness. Give her professional life and boundaries texture.
-4. **Friday — A day with room to breathe:** Add substantial domestic and optional scenes, including a meaningful interaction with the grandparents and a small independent neighbour beat.
-5. **Saturday — Community morning:** Make the event the first substantial ensemble scene. Let Ananya, Meera and Devika interact with one another, disagree naturally and follow through on their own responsibilities. Player choices should shape which conversations happen.
-6. **Sunday — A real close to the week:** Deepen the family outing / solo outing / home routes and add callbacks that reflect the player's actual choices.
+1. **Deepen the representative route:** The longest route is now about 6,100 words, still well below the 12,000–16,000 target. Expand through meaningful character-led scenes, not repeated descriptions or filler.
+2. **Strengthen continuity:** Make later scenes reflect whether Candy met Meera, what he chose to do at the gathering, and the tone of his conversations. Use only a small number of relevant callbacks at a time.
+3. **Give the neighbours more independent life:** Add selective glimpses of Ananya's family and work, Meera's photography commitments and Devika's professional responsibilities without making every scene a visit from a neighbour.
+4. **Review the short routes:** Declining the tea stall, Meera encounter, Saturday event or Sunday outing must remain satisfying and coherent.
+5. **Manual pacing review:** Read a representative route end-to-end, calculate both longest and shortest complete routes, then test actual playtime on an Android device.
 
 ## Writing and quality rules
 
@@ -60,6 +89,6 @@ A short route chosen by declining an activity should still feel complete and sub
 
 ## Automated guardrails
 
-The story test suite validates route destinations, reachability, loop-free endings, relationship effects, character presentation metadata, exploration interactions, Kannada-English coverage and a growing minimum narrative length.
+The story test suite validates route destinations, reachability, loop-free endings, relationship effects, character presentation metadata, exploration interactions, Kannada-English coverage, key Thursday–Sunday branch continuity and a growing minimum narrative length.
 
-The current length test is an early floor, not the final acceptance target. Raise it as each narrative pass is completed. Before calling Chapter 1 complete, calculate the longest and shortest complete routes, review a representative route manually, and test the chapter on a device for actual pacing.
+The current length test is an early floor, not the final acceptance target. Before calling Chapter 1 complete, calculate the longest and shortest complete routes, review a representative route manually, and test the chapter on a device for actual pacing.
