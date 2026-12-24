@@ -211,3 +211,25 @@ test('renderer filters conditional choices using saved story flags', async () =>
   assert.ok(source.includes('choice.requiresFlag || state.flags.includes(choice.requiresFlag)'));
   assert.ok(source.includes('availableChoices.length > 0'));
 });
+
+
+test('the quiet Saturday route offers three complete, distinct domestic alternatives', () => {
+  const home = story['saturday-home'];
+  assert.equal(home.choices.length, 3);
+  const destinations = home.choices.map(choice => choice.next);
+  assert.deepEqual(destinations, [
+    'saturday-home-kitchen',
+    'saturday-home-tools',
+    'saturday-home-quiet'
+  ]);
+  for (const destination of destinations) {
+    assert.equal(story[destination].next, 'saturday-home-later');
+  }
+  assert.equal(story['saturday-home-later'].choices.length, 3);
+  for (const choice of story['saturday-home-later'].choices) {
+    assert.equal(story[choice.next].next, 'saturday-end');
+  }
+  assert.match(story['saturday-home-kitchen'].text, /ಅಡುಗೆಮನೆ|curry leaves/);
+  assert.match(story['saturday-home-tools'].text, /tools|ಉಪಕರಣ|borrow/i);
+  assert.match(story['saturday-home-quiet'].text, /book|veranda/i);
+});
