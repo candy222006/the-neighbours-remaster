@@ -64,6 +64,29 @@ export function recordIncome(state: EconomyState, amount: number, description: s
   return { ...state, wallet, transactions: [...state.transactions, transaction].slice(-MAX_TRANSACTIONS) };
 }
 
+export function recordExpense(
+  state: EconomyState,
+  amount: number,
+  description: string
+): { ok: true; state: EconomyState } | { ok: false; reason: 'invalid-amount' | 'insufficient-funds'; state: EconomyState } {
+  if (!Number.isSafeInteger(amount) || amount <= 0 || !description.trim()) {
+    return { ok: false, reason: 'invalid-amount', state };
+  }
+  if (state.wallet < amount) return { ok: false, reason: 'insufficient-funds', state };
+  const wallet = state.wallet - amount;
+  const transaction = {
+    id: 'purchase-' + (state.transactions.length + 1),
+    kind: 'purchase' as const,
+    amount: -amount,
+    description: description.trim().slice(0, 120),
+    balanceAfter: wallet
+  };
+  return {
+    ok: true,
+    state: { ...state, wallet, transactions: [...state.transactions, transaction].slice(-MAX_TRANSACTIONS) }
+  };
+}
+
 export function normalizeEconomyState(value: unknown): EconomyState {
   if (!value || typeof value !== 'object') return createEconomyState();
   const candidate = value as Record<string, unknown>;
