@@ -620,3 +620,44 @@ test('scene entrance choreography uses the shared Anime.js motion module and res
   const packageJson = JSON.parse(await readFile(new URL('../package.json', import.meta.url), 'utf8'));
   assert.equal(packageJson.dependencies.animejs, '4.5.0');
 });
+
+
+test('Saturday contribution choices create distinct relationship consequences and unlock matching Sunday conversations', async () => {
+  const progressionSource = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(progressionSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { CharacterKey, Choice, ChoiceEffect, RelationshipStats } from './types';", '');
+  const progression = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const blank = () => ({
+    relationships: {
+      ananya: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 },
+      meera: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 },
+      devika: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 }
+    },
+    memories: { ananya: [], meera: [], devika: [] },
+    flags: []
+  });
+  const contributionChoices = story['saturday-team-choice'].choices;
+  const sundayChoices = story['sunday-evening'].choices;
+  const cases = [
+    { next: 'saturday-team-rota', character: 'devika', stat: 'respect', flag: 'saturday-contribution-rota', sunday: 'sunday-rota-devika' },
+    { next: 'saturday-team-listen', character: 'ananya', stat: 'trust', flag: 'saturday-contribution-listened', sunday: 'sunday-listened-ananya' },
+    { next: 'saturday-team-tools', character: 'meera', stat: 'familiarity', flag: 'saturday-contribution-tools', sunday: 'sunday-tools-meera' }
+  ];
+  for (const scenario of cases) {
+    const choice = contributionChoices.find(candidate => candidate.next === scenario.next);
+    assert.ok(choice, 'missing contribution route ' + scenario.next);
+    const state = blank();
+    progression.applyChoiceEffects(state, choice.effects);
+    assert.equal(state.relationships[scenario.character][scenario.stat], 1);
+    assert.ok(state.flags.includes(scenario.flag));
+    assert.equal(state.memories[scenario.character].length, 1);
+    const available = progression.getAvailableChoices(sundayChoices, state);
+    assert.ok(available.some(candidate => candidate.next === scenario.sunday), scenario.sunday + ' should unlock from its matching contribution');
+    for (const other of cases.filter(candidate => candidate !== scenario)) {
+      assert.ok(!available.some(candidate => candidate.next === other.sunday), other.sunday + ' must not unlock from an unrelated contribution');
+    }
+  }
+  const noContribution = progression.getAvailableChoices(sundayChoices, blank());
+  assert.ok(!noContribution.some(candidate => cases.some(scenario => scenario.sunday === candidate.next)));
+});
