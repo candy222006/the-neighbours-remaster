@@ -289,3 +289,29 @@ test('approved neighbour portraits are wired into dialogue and the people journa
   assert.match(source, /portrait\.src = portraitAssets\[person\.key\]/);
   assert.match(source, /\$<HTMLButtonElement>\('#visit-location-button'\)/);
 });
+
+
+test('portrait motion profiles are character-specific and wired into the dialogue renderer', async () => {
+  const source = await readFile(new URL('../src/animation/portrait-motion.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const { portraitMotionProfiles } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  assert.deepEqual(Object.keys(portraitMotionProfiles).sort(), ['ananya', 'devika', 'meera']);
+  for (const [name, profile] of Object.entries(portraitMotionProfiles)) {
+    for (const key of ['eyeLeft', 'eyeRight', 'eyeTop', 'eyeWidth', 'eyeHeight', 'mouthLeft', 'mouthTop', 'mouthWidth', 'mouthHeight']) {
+      assert.ok(Number.isFinite(profile[key]), name + ' has an invalid ' + key + ' anchor');
+      assert.ok(profile[key] > 0 && profile[key] < 100, name + ' has an out-of-frame ' + key + ' anchor');
+    }
+    assert.match(profile.skinTone, /^#[0-9a-f]{6}$/i);
+  }
+  const renderer = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(renderer, /applyPortraitMotion\(portraitFrame, activePerson\.key\)/);
+  assert.match(renderer, /startNaturalBlink\(portraitFrame\)/);
+  assert.match(renderer, /availableChoices\.length > 0 \? 'listening' : 'speaking'/);
+  assert.match(renderer, /portrait-eyelid-left/);
+  const styles = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.match(styles, /portrait-placeholder\.is-blinking \.portrait-eyelid/);
+  assert.match(styles, /character\[data-state="speaking"\] \.portrait-mouth/);
+  assert.match(styles, /prefers-reduced-motion:reduce/);
+});
