@@ -315,3 +315,16 @@ test('portrait motion profiles are character-specific and wired into the dialogu
   assert.match(styles, /character\[data-state="speaking"\] \.portrait-mouth/);
   assert.match(styles, /prefers-reduced-motion:reduce/);
 });
+
+
+test('story beats can override shared background mapping with an explicit town location', async () => {
+  const types = await readFile(new URL('../src/story/types.ts', import.meta.url), 'utf8');
+  assert.match(types, /export type LocationId = .*'lake'/);
+  assert.match(types, /locationId\?: LocationId/);
+  for (const id of ['sunday-family', 'sunday-solo', 'sunday-lakeside']) {
+    assert.equal(story[id].locationId, 'lake', id + ' should identify the lakeside rather than the green walking path');
+  }
+  const renderer = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(renderer, /if \(beat\.locationId\) return beat\.locationId/);
+  assert.match(renderer, /townLocations\.find\(location => location\.backgrounds\.includes\(beat\.background\)\)/);
+});
