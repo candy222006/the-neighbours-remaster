@@ -259,3 +259,19 @@ test('town map contains grounded first-week locations and maps the active story 
   assert.match(source, /map-location-description/);
   assert.match(source, /Independent travel, enterable interiors and shop browsing/);
 });
+
+
+test('Ravi Stores is an enterable, browsable location with gated access and persistent discoveries', async () => {
+  const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(source, /id="store-modal"/);
+  assert.match(source, /id="visit-location-button"/);
+  assert.match(source, /selected\.id !== 'provision'/);
+  assert.match(source, /state\.beatId === 'tuesday-shop' \|\| state\.history\.some\(line => line\.startsWith\('Shopkeeper:'\)\)/);
+  for (const item of ['parle-g', 'good-day', 'mixture', 'soap', 'tea-powder', 'notebook', 'talk-ravi']) {
+    assert.ok(source.includes('data-store-action="' + item + '"'), 'missing shop interaction: ' + item);
+    assert.ok(source.includes("'" + item + "'"), 'missing detail copy for ' + item);
+  }
+  assert.match(source, /store-inspected:' \+ action/);
+  assert.match(source, /state\.history\.push\('Ravi Stores — '/);
+  assert.match(source, /aria-live="polite"/);
+});
