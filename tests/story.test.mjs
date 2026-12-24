@@ -281,7 +281,7 @@ test('approved neighbour portraits are wired into dialogue and the people journa
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   for (const key of ['ananya', 'meera', 'devika']) {
     assert.ok(source.includes("../art-bible/characters/" + key + ".png"), key + ' portrait asset path is missing');
-    assert.match(source, new RegExp(key + ": new URL\\('\\.\\./art-bible/characters/" + key + "\\\\.png'"));
+    assert.ok(source.includes(key + ": new URL('../art-bible/characters/" + key + ".png', import.meta.url).href"), key + ' portrait must use a bundled local asset URL');
   }
   assert.match(source, /id="character-portrait"/);
   assert.match(source, /portraitImage\.src = portraitAssets\[activePerson\.key\]/);
