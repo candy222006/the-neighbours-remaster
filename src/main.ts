@@ -57,7 +57,7 @@ function load(): boolean {
 }
 function render(): void {
   const beat = story[state.beatId];
-  $('#scene-art').className = 'scene-art scene-' + beat.background;
+  $('#scene-art').className = 'scene-art scene-' + beat.background + ' effect-' + (beat.effect || 'none');
   $('#speaker').textContent = beat.speaker;
   const dialogue = $('#dialogue');
   dialogue.textContent = beat.text;
