@@ -37,7 +37,7 @@ npm run preview
 
 ## Current implementation
 
-The playable first-week story runs from Candy's Monday arrival through the Sunday close. Its current systems include:
+The playable story follows Candy's first week in town and now continues into a second Monday, opening a new branching neighbourhood task. Its current systems include:
 
 - Branching dialogue, conditional choices, persistent relationship dimensions, memories and event flags.
 - Versioned local saves with migration support, save/continue and dialogue history.
