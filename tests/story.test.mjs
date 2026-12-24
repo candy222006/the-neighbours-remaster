@@ -526,3 +526,30 @@ test('phone messages and contacts unlock from authored story encounters and pers
   assert.match(storySource, /enterFlags: \["joined-lane-group"\]/);
   assert.match(source, /requiresFlag: 'joined-lane-group'/);
 });
+
+
+test('neighbour presence follows authored scene appearances instead of inventing a live tracker', async () => {
+  const source = await readFile(new URL('../src/story/routines.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { CharacterKey } from './types';", '');
+  const routines = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const ananya = routines.getScenePresence('tuesday-ananya-open', 'Ananya');
+  assert.equal(ananya.length, 1);
+  assert.equal(ananya[0].status, 'with-you');
+  assert.equal(ananya[0].location, 'Ananya’s garden');
+
+  const meera = routines.getScenePresence('wednesday-meera-intro', 'Narration');
+  assert.equal(meera.length, 1);
+  assert.equal(meera[0].character, 'meera');
+  assert.equal(meera[0].status, 'nearby');
+
+  const devika = routines.getScenePresence('thursday-devika-intro', 'Devika');
+  assert.equal(devika.length, 1);
+  assert.equal(devika[0].status, 'with-you');
+
+  const saturday = routines.getScenePresence('saturday-team-meera', 'Meera');
+  assert.deepEqual(saturday.map(person => person.character), ['ananya', 'meera', 'devika']);
+  assert.equal(saturday.filter(person => person.status === 'with-you').length, 1);
+  assert.deepEqual(routines.getScenePresence('sunday-solo-stop', 'Narration'), []);
+});
