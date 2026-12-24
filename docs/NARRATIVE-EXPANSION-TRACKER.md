@@ -12,12 +12,13 @@ The first audit of the original 102-beat implementation found:
 - Approximately 3,425 words on the longest single route.
 - About 23 minutes of reading on that route at 150 words per minute.
 
-After the first narrative expansion pass:
+After the Monday, Tuesday and Wednesday narrative passes:
 
-- 111 story beats.
-- 5,487 words across all beat text.
-- Approximately 4,304 words on the longest single route.
-- About 29 minutes of reading on that route at 150 words per minute.
+- 126 story beats.
+- 6,735 words across all beat text.
+- Approximately 5,139 words on the longest single route.
+- About 34 minutes of reading on that route at 150 words per minute.
+- All 126 beats are reachable from the opening, with every route still converging on the chapter ending.
 
 These counts are automated estimates. They include narration as well as spoken dialogue; they do not include inspection text or time spent considering choices. They are not a claim that the chapter is close to finished.
 
