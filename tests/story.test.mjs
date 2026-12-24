@@ -53,7 +53,7 @@ test('all story routes finish at the chapter ending without loops', () => {
     active.add(id);
     const beat = story[id];
     const destinations = [...(beat.next ? [beat.next] : []), ...(beat.choices ?? []).map(choice => choice.next)];
-    if (destinations.length === 0) assert.equal(id, 'sunday-end', 'unexpected terminal beat: ' + id);
+    if (destinations.length === 0) assert.equal(id, 'monday-week-two-close', 'unexpected terminal beat: ' + id);
     for (const destination of destinations) visit(destination);
     active.delete(id);
     completed.add(id);
