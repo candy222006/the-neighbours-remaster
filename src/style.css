@@ -413,3 +413,5 @@
 @media(max-width:650px){.town-life-presence{grid-template-columns:1fr}.town-life-person p{min-height:0}}
 
 @media(max-width:640px){.topbar{gap:8px}.wordmark{flex:0 0 auto;font-size:8px}.topbar nav{flex:1;min-width:0;max-width:78%;overflow-x:auto;scrollbar-width:none;gap:8px}.topbar nav::-webkit-scrollbar{display:none}.topbar nav button{flex:0 0 auto;white-space:nowrap;font-size:7px;letter-spacing:.08em}}
+
+.town-life-status.busy{color:#d8a28b;border-color:#d8a28b66;background:#d8a28b10}
