@@ -29,7 +29,7 @@ export const sceneInteractions: Record<string, SceneInteraction[]> = {
   ],
   'tuesday-lane': [
     { id: 'scooter', label: 'Passing scooter', title: 'The morning rhythm', detail: 'A scooter rattles past, followed by the soft ring of a bicycle bell. The lane is waking up in layers rather than all at once.', x: 76, y: 55 },
-    { id: 'rangoli', label: 'Front step', title: 'A fresh kolam', detail: 'A neat kolam brightens the front step. The white powder is already smudged at one corner by someone carrying in the milk.', x: 24, y: 62 }
+    { id: 'rangoli', label: 'Front step', title: 'A fresh kolam', detail: 'A neat kolam brightens the front step. The white powder is already smudged at one corner by someone carrying in the milk.', x: 24, y: 58 }
   ],
   'tuesday-shop': [
     { id: 'biscuit-jars', label: 'Biscuit jars', title: 'The familiar biscuit jars', detail: 'The glass jars are arranged by colour and size. A faded sticker on one lid is still crooked, just as it was when you were a child.', x: 29, y: 43 },
@@ -44,7 +44,7 @@ export const sceneInteractions: Record<string, SceneInteraction[]> = {
     { id: 'parcel', label: 'Parcel', title: 'A parcel waiting to go in', detail: 'The parcel is wrapped neatly in brown paper. A strip of masking tape has a small handwritten room name on it.', x: 72, y: 58 }
   ],
   'wednesday-path': [
-    { id: 'path-stones', label: 'Path stones', title: 'The old walking path', detail: 'The stones are uneven where tree roots have pushed them up. Someone has swept the edges clear, leaving a narrow line of fallen yellow leaves.', x: 38, y: 62 },
+    { id: 'path-stones', label: 'Path stones', title: 'The old walking path', detail: 'The stones are uneven where tree roots have pushed them up. Someone has swept the edges clear, leaving a narrow line of fallen yellow leaves.', x: 38, y: 58 },
     { id: 'dragonfly', label: 'Dragonfly', title: 'A brief visitor', detail: 'A dragonfly rests on a blade of grass, its wings catching blue for a second before it lifts and disappears over the hedge.', x: 78, y: 39 }
   ],
   'wednesday-square': [
@@ -60,12 +60,12 @@ export const sceneInteractions: Record<string, SceneInteraction[]> = {
     { id: 'awning-drips', label: 'Awning', title: 'Rain on the awning', detail: 'Water gathers along the edge of the canvas before falling in uneven drops. The market sounds softer under the brief shower.', x: 77, y: 33 }
   ],
   'thursday-awning': [
-    { id: 'puddle', label: 'Puddle', title: 'A little mirror', detail: 'A shallow puddle reflects a strip of awning and the feet of people passing by. Each new raindrop breaks the reflection into rings.', x: 27, y: 66 },
+    { id: 'puddle', label: 'Puddle', title: 'A little mirror', detail: 'A shallow puddle reflects a strip of awning and the feet of people passing by. Each new raindrop breaks the reflection into rings.', x: 27, y: 59 },
     { id: 'folder', label: 'Folder', title: 'The fallen folder', detail: 'The folder’s corners have softened from use. A few pages are carefully clipped together, their edges protected from the drizzle.', x: 73, y: 56 }
   ],
   'friday-path': [
     { id: 'birdsong', label: 'Birdsong', title: 'Somewhere in the canopy', detail: 'A bird calls twice from the trees and then goes quiet. The path feels farther from the road than it really is.', x: 77, y: 35 },
-    { id: 'stream-edge', label: 'Water channel', title: 'Water beside the path', detail: 'A narrow channel carries rainwater along the path. Tiny leaves turn slowly where the current catches them.', x: 28, y: 63 }
+    { id: 'stream-edge', label: 'Water channel', title: 'Water beside the path', detail: 'A narrow channel carries rainwater along the path. Tiny leaves turn slowly where the current catches them.', x: 28, y: 59 }
   ],
   'friday-noticeboard': [
     { id: 'weekend-poster', label: 'Weekend poster', title: 'A community morning', detail: 'The poster invites residents to help with a small planting and clean-up morning. The lettering is cheerful, and the paper has curled in the afternoon humidity.', x: 70, y: 44 },
@@ -76,7 +76,7 @@ export const sceneInteractions: Record<string, SceneInteraction[]> = {
     { id: 'community-table', label: 'Refreshments', title: 'The refreshments table', detail: 'A steel kettle, paper cups and a plate of banana buns are arranged beneath the shade. Someone has already written “ಚಹಾ” on a cardboard sign.', x: 77, y: 44 }
   ],
   'saturday-team': [
-    { id: 'fresh-soil', label: 'Fresh soil', title: 'The turned earth', detail: 'The soil is dark and damp. It clings to the spade in heavy pieces, releasing that deep earthy smell when it falls back into the bed.', x: 32, y: 63 },
+    { id: 'fresh-soil', label: 'Fresh soil', title: 'The turned earth', detail: 'The soil is dark and damp. It clings to the spade in heavy pieces, releasing that deep earthy smell when it falls back into the bed.', x: 32, y: 59 },
     { id: 'watering-can', label: 'Watering can', title: 'A borrowed watering can', detail: 'The green watering can has a dent near its handle. Water taps softly against the metal as someone carries it across the square.', x: 74, y: 52 }
   ],
   'sunday-lakeside': [

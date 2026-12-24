@@ -120,7 +120,7 @@ test('scene interactions reference real beats and have valid, unique hotspot dat
       assert.ok(item.id && item.label && item.title && item.detail, beatId + ' contains incomplete interaction copy');
       assert.ok(item.detail.length >= 60, beatId + '/' + item.id + ' needs a meaningful observation');
       assert.ok(Number.isFinite(item.x) && item.x >= 5 && item.x <= 95, beatId + '/' + item.id + ' has invalid horizontal placement');
-      assert.ok(Number.isFinite(item.y) && item.y >= 10 && item.y <= 78, beatId + '/' + item.id + ' overlaps the lower dialogue area');
+      assert.ok(Number.isFinite(item.y) && item.y >= 10 && item.y <= 60, beatId + '/' + item.id + ' overlaps the lower dialogue area');
       const identity = beatId + ':' + item.id;
       assert.ok(!unique.has(identity), 'duplicate interaction ' + identity);
       unique.add(identity);
