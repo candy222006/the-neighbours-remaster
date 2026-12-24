@@ -184,7 +184,7 @@ function renderPeople(): void {
 }
 function render(): void {
   const beat = story[state.beatId];
-  $('#scene-art').className = 'scene-art scene-' + beat.background + ' time-' + (beat.period || 'morning').toLowerCase() + ' effect-' + (beat.effect || 'none');
+  $('#scene-art').className = 'scene-art scene-' + beat.background + ' time-' + (beat.period || 'morning').toLowerCase().replace(/\\s+/g, '-') + ' effect-' + (beat.effect || 'none');
   $('#chapter-tag').textContent = 'CHAPTER 01' + (beat.day ? ' · ' + beat.day : '') + (beat.period ? ' · ' + beat.period : '');
   $('#speaker').textContent = beat.speaker;
   $('#scene-period').textContent = beat.day ? beat.day + ' · ' + (beat.period || '') : (beat.period || '');
