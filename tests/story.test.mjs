@@ -207,6 +207,25 @@ test('Sunday callbacks are unlocked only by the matching Saturday contribution',
   }
 });
 
+test('relationship-gated choices unlock only when the saved relationship stat reaches its threshold', async () => {
+  const types = await readFile(new URL('../src/story/types.ts', import.meta.url), 'utf8');
+  assert.match(types, /requiresRelationship\?: \{ character: CharacterKey; stat: keyof RelationshipStats; minimum: number \}/);
+  const renderer = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(renderer, /state\.relationships\[choice\.requiresRelationship\.character\]\[choice\.requiresRelationship\.stat\] >= choice\.requiresRelationship\.minimum/);
+  const choices = story['sunday-evening'].choices;
+  const gated = choices.filter(choice => choice.requiresRelationship);
+  assert.deepEqual(gated.map(choice => [choice.requiresRelationship.character, choice.requiresRelationship.stat, choice.requiresRelationship.minimum, choice.next]), [
+    ['ananya', 'familiarity', 2, 'sunday-relationship-ananya'],
+    ['meera', 'familiarity', 2, 'sunday-relationship-meera'],
+    ['devika', 'familiarity', 2, 'sunday-relationship-devika']
+  ]);
+  for (const choice of gated) {
+    assert.ok(story[choice.next], 'relationship reward scene must exist');
+    assert.equal(story[choice.next].next, 'sunday-end');
+    assert.ok(choices.some(option => !option.requiresRelationship && !option.requiresFlag), 'a general route must remain available');
+  }
+});
+
 test('renderer filters conditional choices using saved story flags', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.ok(source.includes('choice.requiresFlag || state.flags.includes(choice.requiresFlag)'));
