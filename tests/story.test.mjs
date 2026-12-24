@@ -313,7 +313,7 @@ test('town map contains grounded first-week locations and maps the active story 
   assert.match(source, /id="town-map-modal"/);
   assert.match(source, /renderTownMap\(\)/);
   assert.match(source, /map-location-description/);
-  assert.match(source, /Independent travel, enterable interiors and shop browsing/);
+  assert.ok(source.includes('Ravi Stores and the tea stall have enterable interiors'));
 });
 
 
