@@ -113,3 +113,5 @@ The current length test is an early floor, not the final acceptance target. Befo
 - The home route remains self-contained and rejoins the existing Saturday ending. It does not pretend Candy attended the gathering, and it does not punish the player for opting out.
 - Added route tests for all six branch destinations and their convergence.
 - Kept the social-event route unchanged. The new material is additive and uses the existing dialogue, save and choice systems.
+
+- Verification note: the first CI run caught one outdated regression assertion that still expected the old direct home-route transition. The test now validates the new three-way branch and convergence instead; the story data itself passed the new branch tests.
