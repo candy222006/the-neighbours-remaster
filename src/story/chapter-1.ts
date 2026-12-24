@@ -379,6 +379,177 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'WEDNESDAY',
     period: 'NIGHT',
+    next: 'thursday-morning',
     text: 'By the third evening, I have a few more landmarks in my head. A quiet path, a small square, and a photographer who seems to notice details most people walk past.'
+  },
+  'thursday-morning': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'THURSDAY',
+    period: 'MORNING',
+    text: 'Candy, ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗ್ತೀಯಾ? ಕಾಫಿ ಪುಡಿ ಮುಗಿದಿದೆ. ಇನ್ನೂ ಎರಡು ಸಾಮಾನು ಬೇಕು. (Would you go to the market? We’re out of coffee powder, and there are two other things.)',
+    choices: [
+      { label: 'Offer to go now.', next: 'thursday-market' },
+      { label: 'Ask Ajji to write everything down first.', next: 'thursday-list' },
+      { label: 'Ask Ajja which route is easiest.', next: 'thursday-route' }
+    ]
+  },
+  'thursday-list': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'THURSDAY',
+    period: 'MORNING',
+    next: 'thursday-market',
+    text: 'ಅಯ್ಯೋ, ಬರೀತೀನಿ ಬಿಡು. ಕಾಫಿ ಪುಡಿ, ಬೆಲ್ಲ, ಸಾಸಿವೆ. ಮರೆತ್ಬಿಡಬೇಡ! (All right, I’ll write it down. Coffee powder, jaggery, mustard seeds. Don’t forget!) She adds one more item after handing me the list.'
+  },
+  'thursday-route': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'THURSDAY',
+    period: 'MORNING',
+    next: 'thursday-market',
+    text: 'ಮುಖ್ಯ ರಸ್ತೆಯಲ್ಲಿ ಹೋಗು. ಮಳೆ ಬಂದರೆ ಹಳೆಯ ಬಸ್ ನಿಲ್ದಾಣದ ಶೆಡ್ ಕೆಳಗೆ ನಿಲ್ಲಬಹುದು. (Take the main road. If it rains, you can wait under the old bus-stop shelter.) He folds his newspaper. “ಮತ್ತೆ ದಾರಿ ತಪ್ಪಿದ್ರೆ ಯಾರನ್ನಾದರೂ ಕೇಳು. ನಕ್ಷೆಗಿಂತ ಜನ ಒಳ್ಳೆಯದು.” (If you get lost, ask someone. People are better than maps.)'
+  },
+  'thursday-market': {
+    speaker: 'Narration',
+    background: 'market-street',
+    effect: 'breeze',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    text: 'The market street is busier than the square. A vegetable cart is being unloaded, two scooters wait behind a delivery van, and the bakery has propped its side door open. I check Ajji’s list before stepping around a puddle.',
+    choices: [
+      { label: 'Finish the shopping first.', next: 'thursday-shopping' },
+      { label: 'Stop beneath the awning while the drizzle passes.', next: 'thursday-awning' }
+    ]
+  },
+  'thursday-shopping': {
+    speaker: 'Shopkeeper',
+    background: 'market-street',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    next: 'thursday-encounter',
+    text: 'ಕಾಫಿ ಪುಡಿ ಯಾವದು ಬೇಕು? ಅದೇ ಹಳೆಯ ಬ್ರ್ಯಾಂಡಾ? (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “ಬೆಲ್ಲ ಇಲ್ಲಿ ಇದೆ. ಸಾಸಿವೆ ಮಾತ್ರ ಪಕ್ಕದ ಅಂಗಡಿಯಲ್ಲಿ ಸಿಗುತ್ತೆ.” (Jaggery is here. You’ll get mustard seeds at the next shop.)'
+  },
+  'thursday-awning': {
+    speaker: 'Narration',
+    background: 'market-street',
+    effect: 'rain',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    next: 'thursday-encounter',
+    text: 'The drizzle gathers into a proper shower for a minute. A few people squeeze beneath the awning, making room without much conversation. When it eases, I step back onto the pavement.'
+  },
+  'thursday-encounter': {
+    speaker: 'Narration',
+    background: 'market-street',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    text: 'A slim folder slips from a woman’s open tote and lands near the edge of the pavement. She has already taken two steps before noticing. I pick it up before the passing scooters can splash it.',
+    choices: [
+      { label: 'Call out and hand it back.', next: 'thursday-devika-hello' },
+      { label: 'Walk over and return it quietly.', next: 'thursday-devika-return' }
+    ]
+  },
+  'thursday-devika-hello': {
+    speaker: 'Devika',
+    background: 'market-street',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    text: 'ಅಯ್ಯೋ, ನನ್ನ ಫೈಲ್! Thank you. I was wondering where I’d put it. (Oh, my file!) She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.”',
+    choices: [
+      { label: '“It looked important. I didn’t want the rain to get to it.”', next: 'thursday-devika-intro' },
+      { label: '“ನಿಮ್ಮದು ಅಂತ ಅನಿಸಿತು. (I thought it was yours.)”', next: 'thursday-devika-intro' }
+    ]
+  },
+  'thursday-devika-return': {
+    speaker: 'Devika',
+    background: 'market-street',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    next: 'thursday-devika-intro',
+    text: 'Thank you. ನಿಜವಾಗಿಯೂ ಉಪಕಾರ ಆಯ್ತು. (That was genuinely helpful.) She takes the folder, checks that the papers are still inside, and gives you a brief, appreciative nod.'
+  },
+  'thursday-devika-intro': {
+    speaker: 'Devika',
+    background: 'market-street',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    text: 'ನಾನು ದೇವಿಕಾ ಮೆನನ್. ಇಲ್ಲೇ ಹತ್ತಿರ ಕೆಲಸ ಇದೆ. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.”',
+    choices: [
+      { label: '“Candy. I’m staying with my grandparents for a while.”', next: 'thursday-devika-chat' },
+      { label: '“ಹೌದು, ಅವರ ಮನೆಯಲ್ಲೇ ಇದ್ದೀನಿ. (Yes, I’m staying at their house.)”', next: 'thursday-devika-chat' }
+    ]
+  },
+  'thursday-devika-chat': {
+    speaker: 'Devika',
+    background: 'market-street',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    text: 'ಸರಿ, Candy. ಮತ್ತೆ ಸಿಗೋಣ. (All right, Candy. See you around.) Her phone vibrates. She glances at the screen and exhales. “Work has found me even here. Enjoy the rest of your morning.”',
+    choices: [
+      { label: 'Wish her a good day and let her go.', next: 'thursday-devika-close' },
+      { label: 'Ask if she needs help with anything else.', next: 'thursday-devika-help' }
+    ]
+  },
+  'thursday-devika-help': {
+    speaker: 'Devika',
+    background: 'market-street',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    next: 'thursday-devika-close',
+    text: 'That’s kind of you, but I’m all right. ಧನ್ಯವಾದ. (Thank you.) She gives a small smile, already composing a reply as she walks towards the parked scooters.'
+  },
+  'thursday-devika-close': {
+    speaker: 'Narration',
+    background: 'market-street',
+    day: 'THURSDAY',
+    period: 'LATE MORNING',
+    next: 'thursday-home',
+    text: 'The exchange is brief. Devika seems polite, observant, and a little preoccupied—not unfriendly, just carrying a day that was already in motion before I arrived.'
+  },
+  'thursday-home': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'THURSDAY',
+    period: 'AFTERNOON',
+    text: 'ಎಲ್ಲಾ ತಂದೆಯಾ? ಮಳೆ ಜಾಸ್ತಿ ಆಯ್ತಾ? (Did you get everything? Was the rain heavy?)',
+    choices: [
+      { label: 'Tell her about the brief delay in the rain.', next: 'thursday-rain-story' },
+      { label: 'Mention returning someone’s folder.', next: 'thursday-devika-story' },
+      { label: 'Just hand over the shopping and sit down.', next: 'thursday-quiet' }
+    ]
+  },
+  'thursday-rain-story': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'THURSDAY',
+    period: 'AFTERNOON',
+    next: 'thursday-end',
+    text: 'ಮಳೆ ಬಂದರೆ ಸ್ವಲ್ಪ ಕಾಯಬೇಕು ಅಷ್ಟೇ. ಬಟ್ಟೆ ಒದ್ದೆ ಮಾಡ್ಕೊಂಡು ಬರೋದು ಬೇಡ. (When it rains, you just wait a little. No need to come home drenched.) She checks the groceries and immediately notices the extra jaggery she had not asked for.'
+  },
+  'thursday-devika-story': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'THURSDAY',
+    period: 'AFTERNOON',
+    next: 'thursday-end',
+    text: 'ದೇವಿಕಾ ಮೆನನ್ ಅಲ್ವಾ? ಕೆಲಸದಲ್ಲಿ ತುಂಬಾ ಕಟ್ಟುನಿಟ್ಟು, ಆದರೆ ಒಳ್ಳೆಯವರು. (Devika Menon, is it? Very particular about her work, but a good person.) He returns to his newspaper before the comment can become a full explanation.'
+  },
+  'thursday-quiet': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'THURSDAY',
+    period: 'AFTERNOON',
+    next: 'thursday-end',
+    text: 'ಸರಿ, ಮೊದಲು ಕೈ ತೊಳೆದು ಬಾ. ಕಾಫಿ ಮಾಡ್ತೀನಿ. (All right, wash your hands first. I’ll make coffee.) The familiar rhythm of the house resumes around the kitchen.'
+  },
+  'thursday-end': {
+    speaker: 'Narration',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'THURSDAY',
+    period: 'NIGHT',
+    next: 'friday-morning',
+    text: 'By Thursday night, the town has begun to acquire faces as well as landmarks. I still know very little about the people I have met, and that feels about right.'
   }
 };
