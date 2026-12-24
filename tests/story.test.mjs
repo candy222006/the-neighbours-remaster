@@ -280,11 +280,12 @@ test('Ravi Stores is an enterable, browsable location with gated access and pers
 test('approved neighbour portraits are wired into dialogue and the people journal', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   for (const key of ['ananya', 'meera', 'devika']) {
-    assert.match(source, new RegExp("import " + key + "Portrait from '../art-bible/characters/" + key + "\\.png'"));
-    assert.ok(source.includes(key + ': ' + key + 'Portrait'), key + ' portrait must be registered');
+    assert.ok(source.includes("../art-bible/characters/" + key + ".png"), key + ' portrait asset path is missing');
+    assert.match(source, new RegExp(key + ": new URL\\('\\.\\./art-bible/characters/" + key + "\\\\.png'"));
   }
   assert.match(source, /id="character-portrait"/);
   assert.match(source, /portraitImage\.src = portraitAssets\[activePerson\.key\]/);
   assert.match(source, /className = 'person-portrait'/);
   assert.match(source, /portrait\.src = portraitAssets\[person\.key\]/);
+  assert.match(source, /\$<HTMLButtonElement>\('#visit-location-button'\)/);
 });
