@@ -392,3 +392,22 @@
 #phone-unread{display:inline-grid;place-items:center;min-width:15px;height:15px;margin-left:3px;padding:0 4px;border-radius:10px;background:#c58d5b;color:#1d211b;font-size:8px;font-weight:900;vertical-align:middle}
 #phone-unread[hidden]{display:none}
 @media(max-width:650px){.phone-layout{grid-template-columns:1fr}.phone-messages{max-height:38vh;min-height:180px}.phone-contacts{padding:12px}.phone-contacts #phone-contact-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}.phone-privacy-note{margin-top:10px}.phone-footer{align-items:flex-start;flex-direction:column}}
+
+
+/* Authored town-life panel: a small, honest view of who shares this story moment. */
+.town-life-card{width:min(760px,93vw);max-height:min(82vh,760px);overflow:auto}
+.town-life-card>.small-note{margin:10px 0 18px;color:#b6b7a9;font:13px/1.6 Georgia,serif}
+.town-life-presence{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.town-life-person{min-width:0;padding:15px;border:1px solid #ffffff1a;background:linear-gradient(145deg,#26382e,#1a2721)}
+.town-life-person-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.town-life-person-top strong{color:#f0e2d0;font:17px Georgia,serif}
+.town-life-status{flex:0 0 auto;padding:4px 6px;border:1px solid #c7a57a55;color:#d5b88e;font-size:8px;font-weight:800;letter-spacing:.1em}
+.town-life-status.with-you{background:#c7a57a20;color:#f0d0a6}
+.town-life-status.nearby{color:#b9c7ad;border-color:#a9b99a55}
+.town-life-role{display:block;margin-top:7px;color:#b9a78f;font-size:10px;letter-spacing:.05em}
+.town-life-person p{min-height:42px;margin:12px 0 9px;color:#e2e0d4;font:13px/1.5 Georgia,serif}
+.town-life-person small{color:#9ca99b;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.town-life-empty{grid-column:1/-1;padding:24px;border:1px solid #ffffff18;background:#1b2922}
+.town-life-empty strong{color:#eddfcb;font:19px Georgia,serif}
+.town-life-empty p{max-width:480px;margin:9px 0 0;color:#b8b7a9;font:14px/1.6 Georgia,serif}
+@media(max-width:650px){.town-life-presence{grid-template-columns:1fr}.town-life-person p{min-height:0}}
