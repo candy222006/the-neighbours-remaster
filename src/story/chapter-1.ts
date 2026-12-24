@@ -202,7 +202,7 @@ export const chapterOneStory: Story = {
     speaker: 'Ananya',
     background: 'ananya-garden',
     effect: 'breeze',
-    text: 'ಹಾಯ್! ನೀನು Srinivasa uncle ಅವರ ಮೊಮ್ಮಗ ಅಲ್ವಾ? I'm Ananya. ನಿನ್ನ ಹೆಸರು?',
+    text: 'ಹಾಯ್! ನೀನು Srinivasa uncle ಅವರ ಮೊಮ್ಮಗ ಅಲ್ವಾ? I’m Ananya. ನಿನ್ನ ಹೆಸರು?',
     choices: [
       { label: '“Yeah. Candy. Still getting used to the place.”', next: 'tuesday-ananya-bye', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Their first proper introduction in the neighbourhood.' }] },
       { label: '“ಹೌದು. ನಿಮ್ಮನ್ನು ಹಿಂದೆ ನೋಡಿದ ನೆನಪಿದೆ.” (Yes. I think I’ve seen you before.)', next: 'tuesday-ananya-bye', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.' }] }
@@ -279,7 +279,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'WEDNESDAY',
     period: 'LATE MORNING',
-    text: 'ಹಾಯ್. ನೀನು ಹೊಸದಾಗಿ ಬಂದಿದ್ದೀಯಾ? ಈ ಕಡೆ ಮೊದಲು ನೋಡಿದ ನೆನಪಿಲ್ಲ. I don't think we've met.',
+    text: 'ಹಾಯ್. ನೀನು ಹೊಸದಾಗಿ ಬಂದಿದ್ದೀಯಾ? ಈ ಕಡೆ ಮೊದಲು ನೋಡಿದ ನೆನಪಿಲ್ಲ. I don’t think we’ve met.',
     choices: [
       { label: '“I’m staying with Srinivasa and Saraswathi.”', next: 'wednesday-meera-intro' },
       { label: '“ಹೌದು, ಕೆಲವು ದಿನಗಳ ಹಿಂದೆ ಬಂದೆ.” (Yes, I arrived a few days ago.)', next: 'wednesday-meera-intro' }
@@ -399,7 +399,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market',
-    text: 'ಅಯ್ಯೋ, ಬರೀತೀನಿ ಬಿಡು. Coffee powder, ಬೆಲ್ಲ, ಸಾಸಿವೆ. Don't forget, ಆಯ್ತಾ? She adds one more item after handing me the list.'
+    text: 'ಅಯ್ಯೋ, ಬರೀತೀನಿ ಬಿಡು. Coffee powder, ಬೆಲ್ಲ, ಸಾಸಿವೆ. Don’t forget, ಆಯ್ತಾ? She adds one more item after handing me the list.'
   },
   'thursday-route': {
     speaker: 'Srinivasa',
