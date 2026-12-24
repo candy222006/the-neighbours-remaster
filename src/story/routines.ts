@@ -1,4 +1,4 @@
-import type { CharacterKey } from './types';
+import type { CharacterKey, LocationId } from './types';
 
 export type ScenePresence = {
   character: CharacterKey;
@@ -6,6 +6,7 @@ export type ScenePresence = {
   role: string;
   activity: string;
   location: string;
+  locationId?: LocationId;
   status: 'with-you' | 'around' | 'busy';
 };
 
@@ -17,6 +18,7 @@ type RoutineWindow = {
   period: string;
   activity: string;
   location: string;
+  locationId?: LocationId;
   availability: 'around' | 'busy';
   requiresFlag?: string;
   beatIds?: string[];
@@ -36,6 +38,7 @@ const routines: RoutineWindow[] = [
     period: 'LATE MORNING',
     activity: 'Taking a breather in the garden between client calls',
     location: 'Ananya’s garden',
+    locationId: 'ananya',
     availability: 'around',
     requiresFlag: 'met-ananya',
     beatIds: ['tuesday-ananya-open']
@@ -59,6 +62,7 @@ const routines: RoutineWindow[] = [
     period: 'LATE MORNING',
     activity: 'Looking for local details and a good patch of natural light',
     location: 'Green path',
+    locationId: 'green-path',
     availability: 'around',
     requiresFlag: 'met-meera',
     beatIds: ['wednesday-meera-hello', 'wednesday-meera-intro', 'wednesday-meera-photo']
@@ -71,6 +75,7 @@ const routines: RoutineWindow[] = [
     period: 'LATE MORNING',
     activity: 'Finishing an errand before returning to a document she needs to complete',
     location: 'Market street',
+    locationId: 'market',
     availability: 'busy',
     requiresFlag: 'returned-devika-folder',
     beatIds: ['thursday-devika-return', 'thursday-devika-hello', 'thursday-devika-intro', 'thursday-devika-chat', 'thursday-devika-help']
@@ -87,6 +92,7 @@ const routines: RoutineWindow[] = [
         ? 'Documenting the community work while checking that everyone is comfortable being photographed'
         : 'Reviewing the volunteer list and helping settle the watering rota',
     location: 'Town square',
+    locationId: 'square',
     availability: 'around',
     beatIds: ['saturday-team-ananya', 'saturday-team-meera', 'saturday-team-devika', 'saturday-team-choice', 'saturday-team-rota', 'saturday-team-listen', 'saturday-team-tools']
   }))
@@ -117,6 +123,7 @@ export function getTownPresence(
         role: routine.role,
         activity: routine.activity,
         location: routine.location,
+        locationId: routine.locationId,
         status
       };
     });
