@@ -35,5 +35,8 @@ export const characterPresentations: Record<string, CharacterPresentation> = {
   'sunday-evening': { expression: 'thoughtful', pose: 'seated' },
   'sunday-close-people': { expression: 'warm', pose: 'leaning' },
   'sunday-close-quiet': { expression: 'thoughtful', pose: 'seated' },
-  'sunday-close-town': { expression: 'amused', pose: 'seated' }
+  'sunday-close-town': { expression: 'amused', pose: 'seated' },
+  'monday-week-two-measure': { expression: 'focused', pose: 'working' },
+  'monday-week-two-organise': { expression: 'focused', pose: 'working' },
+  'monday-week-two-document': { expression: 'focused', pose: 'holding-camera' }
 };
