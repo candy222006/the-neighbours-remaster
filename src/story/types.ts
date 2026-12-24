@@ -2,9 +2,27 @@ export type BackgroundKey = 'arrival' | 'veranda' | 'living-room' | 'morning-lan
 
 export type AmbientEffect = 'none' | 'breeze' | 'rain' | 'steam';
 
+export type CharacterKey = 'ananya' | 'meera' | 'devika';
+
+export type RelationshipStats = {
+  familiarity: number;
+  trust: number;
+  chemistry: number;
+  affection: number;
+  respect: number;
+};
+
+export type ChoiceEffect = {
+  character: CharacterKey;
+  changes?: Partial<RelationshipStats>;
+  memory?: string;
+  flag?: string;
+};
+
 export type Choice = {
   label: string;
   next: string;
+  effects?: ChoiceEffect[];
 };
 
 export type Beat = {
