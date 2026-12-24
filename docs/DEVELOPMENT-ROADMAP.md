@@ -28,6 +28,7 @@ Build a coherent, polished character-driven visual novel rather than many discon
 ## Phase 3 — Relationship and life-simulation layer
 - [x] Relationship dimensions and event flags, with progression logic extracted into independently tested pure functions.
 - [ ] Character routines and availability represented through authored scenes.
+- [x] Economy rules foundation: validated wallet balances, Ravi Stores catalogue, purchases, inventory counts, income entries and a bounded transaction ledger (integration into the playable shop UI remains a separate task).
 - [ ] Phone, messages, contacts and calendar where story requires them.
 - [x] First enterable town location: Ravi Stores, with shelf browsing, product details, shopkeeper dialogue and saved discoveries.
 - [ ] Add enterable tea stall and other location-specific interaction scenes.
