@@ -4,6 +4,7 @@ import './style.css';
 import { chapterOneStory } from './story/chapter-1';
 import { characterPresentations } from './story/presentation';
 import { sceneInteractions } from './story/interactions';
+import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-motion';
 import type { Beat, CharacterKey, ChoiceEffect, RelationshipStats, SceneInteraction } from './story/types';
 
 const story: Record<string, Beat> = chapterOneStory;
@@ -51,7 +52,7 @@ app.innerHTML = `
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <button class="explore-toggle" id="explore-toggle" type="button" hidden aria-expanded="false" aria-controls="scene-hotspots">LOOK AROUND</button>
     <div class="title-screen" id="title-screen"><div class="eyebrow">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</div><h1>THE<br><em>NEIGHBOURS</em></h1><p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p><div class="title-actions"><button class="primary-button" id="start-button">NEW GAME <span>→</span></button><button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY</button><button class="title-link" id="title-settings-button">SETTINGS</button><button class="title-link" id="credits-button">CREDITS</button></div></div>
-    <div class="character" id="character" hidden><div class="portrait-placeholder"><img id="character-portrait" alt="" hidden><span id="portrait-initial">S</span></div><div id="character-name"></div></div>
+    <div class="character" id="character" hidden><div class="portrait-placeholder"><img id="character-portrait" alt="" hidden><span id="portrait-initial">S</span><div class="portrait-motion" aria-hidden="true"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span><span class="portrait-mouth"></span></div></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span></div></div></div>
     <div class="modal inspection-modal" id="interaction-modal" hidden><article class="inspection-card" role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-kicker">A CLOSER LOOK</div><header><h2 id="inspection-title"></h2><button type="button" data-close="interaction-modal" aria-label="Close inspection">×</button></header><p id="inspection-detail"></p><div class="inspection-footer"><span>THE NEIGHBOURS · FIELD NOTES</span><button type="button" class="inspection-done" data-close="interaction-modal">BACK TO SCENE</button></div></article></div>
     <div class="modal town-map-modal" id="town-map-modal" hidden><div class="modal-card town-map-card" role="dialog" aria-modal="true" aria-labelledby="town-map-title"><header><div><span class="map-eyebrow">COASTAL KARNATAKA · FIELD GUIDE</span><h2 id="town-map-title">Around the neighbourhood</h2></div><button data-close="town-map-modal" aria-label="Close map">×</button></header><p class="small-note map-intro">A growing map of familiar corners and places mentioned during the first week.</p><div class="town-map-layout"><div class="town-map-art" id="town-map-art" aria-label="Illustrated neighbourhood map"><div class="map-water"></div><div class="map-greenbelt"></div><div class="map-road map-road-main"></div><div class="map-road map-road-side"></div><div class="map-road map-road-lane"></div><span class="map-label map-label-north">NORTH</span><span class="map-label map-label-water">LAKE & GREENBELT</span><div id="town-map-pins"></div></div><aside class="map-location-panel"><span class="map-eyebrow">PLACE DETAILS</span><h3 id="map-location-name">Grandparents’ home</h3><span id="map-location-type" class="map-location-type">HOME</span><p id="map-location-description"></p><div class="map-current-note" id="map-current-note">YOU ARE HERE</div><button class="visit-location-button" id="visit-location-button" type="button" hidden>ENTER PLACE <span>→</span></button></aside></div><div class="map-directory-heading"><strong>PLACES IN THE FIRST WEEK</strong><span>Select a pin to learn more</span></div><div class="map-directory" id="map-directory"></div><p class="map-footnote">This is the first layer of the town map. Independent travel, enterable interiors and shop browsing will be built on top of this location system.</p></div></div>
@@ -73,6 +74,7 @@ let toastTimer = 0;
 let exploring = false;
 let lastInspectionTrigger: HTMLButtonElement | null = null;
 let selectedMapLocation = 'home';
+let stopPortraitBlink: (() => void) | null = null;
 
 const townLocations = [
   { id: 'home', name: 'Grandparents’ home', type: 'HOME', description: 'A familiar house with a shaded veranda, a lived-in kitchen and a garden that has quietly grown since your last visit.', x: 19, y: 63, backgrounds: ['arrival', 'veranda', 'living-room'] },
@@ -317,6 +319,8 @@ function renderTownMap(): void {
   visitButton.textContent = canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
 }
 function render(): void {
+  stopPortraitBlink?.();
+  stopPortraitBlink = null;
   const beat = story[state.beatId];
   $('#scene-art').className = 'scene-art scene-' + beat.background + ' time-' + (beat.period || 'morning').toLowerCase().replace(/\\s+/g, '-') + ' effect-' + (beat.effect || 'none') + ' scene-enter';
   renderSceneInteractions();
@@ -327,6 +331,7 @@ function render(): void {
   dialogue.textContent = beat.text;
   dialogue.style.fontSize = 'calc(1rem * ' + textScale + ')';
   const character = $('#character');
+  const availableChoices = (beat.choices || []).filter(choice => !choice.requiresFlag || state.flags.includes(choice.requiresFlag));
   // Candy is always represented through first-person narration, never as an on-screen avatar.
   character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
   if (!character.hidden) {
@@ -334,6 +339,7 @@ function render(): void {
     character.dataset.expression = presentation.expression ?? 'neutral';
     character.dataset.pose = presentation.pose ?? 'standing';
     character.dataset.speaker = beat.speaker.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    character.dataset.state = availableChoices.length > 0 ? 'listening' : 'speaking';
     $('#character-name').textContent = beat.speaker;
     const activePerson = characters.find(person => beat.speaker.toLowerCase().includes(person.key));
     const portraitImage = $('#character-portrait') as HTMLImageElement;
@@ -341,7 +347,12 @@ function render(): void {
     portraitImage.alt = activePerson ? activePerson.name + ' portrait' : '';
     $('#portrait-initial').hidden = !!activePerson;
     $('#portrait-initial').textContent = beat.speaker.charAt(0);
-    if (activePerson) portraitImage.src = portraitAssets[activePerson.key];
+    if (activePerson) {
+      portraitImage.src = portraitAssets[activePerson.key];
+      const portraitFrame = $('.portrait-placeholder');
+      applyPortraitMotion(portraitFrame, activePerson.key);
+      stopPortraitBlink = startNaturalBlink(portraitFrame);
+    }
     character.classList.toggle('has-portrait', !!activePerson);
     character.classList.remove('character-enter');
     void character.offsetWidth;
@@ -351,7 +362,6 @@ function render(): void {
   if (panel) { panel.classList.remove('dialogue-enter'); void panel.offsetWidth; panel.classList.add('dialogue-enter'); }
   const choices = $('#choices');
   choices.innerHTML = '';
-  const availableChoices = (beat.choices || []).filter(choice => !choice.requiresFlag || state.flags.includes(choice.requiresFlag));
   $('#next-button').hidden = availableChoices.length > 0 || !beat.next;
   $('#chapter-complete').hidden = availableChoices.length > 0 || !!beat.next;
   for (const choice of availableChoices) {
