@@ -1,6 +1,7 @@
 import './style.css';
 
 import { chapterOneStory } from './story/chapter-1';
+import { characterPresentations } from './story/presentation';
 import type { Beat, CharacterKey, ChoiceEffect, RelationshipStats } from './story/types';
 
 const story: Record<string, Beat> = chapterOneStory;
@@ -192,8 +193,13 @@ function render(): void {
   dialogue.textContent = beat.text;
   dialogue.style.fontSize = 'calc(1rem * ' + textScale + ')';
   const character = $('#character');
-  character.hidden = beat.speaker === 'Narration';
+  // Candy is always represented through first-person narration, never as an on-screen avatar.
+  character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
   if (!character.hidden) {
+    const presentation = characterPresentations[state.beatId] ?? {};
+    character.dataset.expression = presentation.expression ?? 'neutral';
+    character.dataset.pose = presentation.pose ?? 'standing';
+    character.dataset.speaker = beat.speaker.toLowerCase().replace(/[^a-z0-9]+/g, '-');
     $('#character-name').textContent = beat.speaker;
     $('#portrait-initial').textContent = beat.speaker.charAt(0);
   }
