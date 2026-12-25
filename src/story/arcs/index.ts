@@ -1,0 +1,20 @@
+import type { CharacterKey, LocationId, RelationshipStats } from '../types';
+import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
+import { getAnanyaArcEvent } from './ananya';
+import { getMeeraArcEvent } from './meera';
+import { getDevikaArcEvent } from './devika';
+import type { CharacterArcEvent } from './types';
+
+export type CharacterRelationships = Record<CharacterKey, RelationshipStats>;
+
+export function getCharacterArcEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  relationships: CharacterRelationships
+): CharacterArcEvent | null {
+  return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya)
+    ?? getMeeraArcEvent(day, period, locationId, flags, relationships.meera)
+    ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika);
+}
