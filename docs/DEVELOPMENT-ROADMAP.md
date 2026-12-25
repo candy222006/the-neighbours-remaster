@@ -1,48 +1,72 @@
 # Development Roadmap
 
-This is the complete intended scope of THE NEIGHBOURS: an Android-first, offline-capable, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, exploring rooms, using personal devices, meeting people in context and seeing the world respond.
+This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline-capable, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, exploring rooms, using personal devices, meeting people in context and seeing the world respond.
+
+This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification.
 
 ## Status language
 
-- [x] Complete first version: implemented and verified in the playable build.
-- [~] Partial: a real first version exists, but it does not yet meet the full acceptance criteria.
-- [ ] Not started or still outstanding.
-- Art production and asset integration remain separate. Do not modify or replace user-uploaded assets until the user confirms the upload batch is complete and the asset hold is lifted.
+- [x] First version implemented and covered by repository tests where applicable.
+- [~] A real first version exists, but meaningful parts of the intended experience remain incomplete or have not been fully validated.
+- [ ] Not implemented or still outstanding.
+- Asset production and integration remain on hold. Do not inspect, modify, replace, generate or integrate user-uploaded artwork until the user confirms the upload batch is complete and lifts the hold.
+- Android packaging is the final milestone. Do not spend current development time building APKs or validating release packaging.
 
-## Verified baseline
+## Verified current baseline
 
-- [x] Vite + TypeScript application foundation and browser test surface.
-- [x] Android-first, offline-capable direction established; native Android wrapper is still pending.
+### Core game and persistence
+- [x] Vite + TypeScript application foundation, browser test surface, typecheck and production build scripts.
 - [x] First-person Candy POV and chapter/story data separation.
-- [x] Title screen, dialogue, branching choices, history, settings, local save/continue and autosave.
+- [x] Title screen, branching dialogue, choices, history, settings, save slots, continue and autosave.
 - [x] Relationship dimensions, story flags, memories and authored consequences.
+- [x] Five save slots and save migration paths; current save schema is version 9.
+- [x] Week One story expansion and free-roam transition.
+- [ ] Timed representative playthrough and continuity review. Word-count estimates are not a substitute for playtesting.
+
+### World and activities
 - [x] Daily-life loop with four day periods, authored NPC schedules, weather/calendar and travel between registered destinations.
-- [x] Persistent wallet, inventory and transaction ledger.
 - [x] Shared typed registry for town destinations and background mapping.
-- [x] First enterable Ravi Stores and tea-stall interiors.
-- [x] Enterable Kavya’s Bakery with a scheduled baker, product menu, wallet-checked order, time advance and persistent collection.
-- [x] Enterable Sahana Pharmacy with a scheduled pharmacist, general product information, wallet-checked purchases and bag inventory updates.
-- [x] Interactive open-air morning market with two scheduled vendors, six produce/spice products, vendor dialogue and persistent bag purchases.
-- [~] Home explorer with living room, kitchen, veranda and bedroom; touch hotspots, object descriptions, journal discoveries and time-advancing actions. Final room art, more rooms and deeper household simulation remain outstanding.
-- [~] Phone app shell with group messages, private neighbour threads, reply choices, neighbourhood feed, saved reactions and contacts. Gallery, calls, notifications, calendar and family threads remain outstanding.
-- [~] Bedroom computer desktop with project tasks, offline browser articles, local files and a games entry point. Notes editing, email, media player and a richer desktop ecosystem remain outstanding.
+- [x] Persistent wallet, inventory and transaction ledger.
+- [x] First version of daily activities and personal activity events, including computer time, gaming, cooking, family calls, walks and festival activities.
+- [~] Activity availability and execution exist, but there is no unified player-facing commitment/objective tracker connecting invitations, optional activities, longer-running goals and their outcomes.
+
+### Destinations
+- [x] Enterable Ravi Stores and Old Junction tea stall.
+- [x] Enterable Kavya’s Bakery with scheduled baker, product menu, wallet-checked ordering, time advance and persistent collection.
+- [x] Enterable Sahana Pharmacy with scheduled pharmacist, general product information, wallet-checked purchases and bag inventory updates.
+- [x] Interactive morning market with scheduled vendors, produce/spice products, dialogue and persistent purchases.
+- [x] Enterable Corner Café with owner interaction, menu, wallet-checked orders, preparation/collection, seating choices and time/journal outcomes.
+- [~] Destinations have working first-version loops; richer stock, crowds, opening hours, repeat-visit variation and more public spaces remain outstanding.
+
+### Home and devices
+- [~] Home explorer with living room, kitchen, veranda and Candy’s bedroom; touch hotspots, object descriptions, journal discoveries and time-advancing actions. Connected-room navigation, more rooms and deeper household simulation remain outstanding.
+- [~] Phone with group messages, private neighbour threads, neighbourhood feed, contacts, calendar, notification centre, camera and gallery. Calls, family threads, editable reminders and broader utility features remain outstanding.
+- [~] Bedroom computer desktop with project tasks, offline browser articles, local files, games entry point and editable persistent Notes app. Email, richer file management, multiple notebooks and more substantial game/media activities remain outstanding.
+
+### Presentation and content
 - [x] Deterministic cutscene state engine and skippable playback controller.
 - [x] First integrated arrival cinematic with captions, ambient presentation, camera drift, Skip/Escape and reduced-motion handling.
-- [x] Week One story expansion merged to main in PR #2.
-- [ ] Timed representative playthrough and continuity review. Word-count estimates are not a substitute for playtesting.
+- [~] Character portrait/expression data, natural blinking, entrance motion and staged cutscene foundations exist; reusable multi-character scene staging and richer animation remain outstanding.
+- [ ] Full playtest from clean and migrated saves.
+- [ ] Audio implementation and audiovisual polish.
+- [ ] Asset integration (explicitly on hold until the user finishes uploading and lifts the hold).
+
+### Android
+- [~] An Android WebView wrapper foundation exists on the separate `android/webview-wrapper` branch. It is not considered merged into `main`, device-tested or release-ready.
+- [ ] Android packaging and release validation remain the final milestone, after game systems, story, assets and playtesting are complete.
 
 ## Phase 1 — Interaction and world architecture
 
-**Goal:** replace one-off location screens with reusable systems that support a coherent, explorable world.
+**Goal:** make places, rooms and actions behave consistently instead of relying on one-off screens.
 
-- [x] Centralise the current town destinations in a typed location registry with access classification and background lookup.
+- [x] Centralise town destinations in a typed location registry with access classification and background lookup.
 - [x] Add a pure contextual-action engine with requirements, costs, effects, repeat policies and atomic validation tests.
 - [~] Use room-specific hotspots and actions in the home explorer.
-- [ ] Migrate the existing shop, tea stall, bakery, pharmacy and personal-device actions onto shared interaction definitions where this reduces duplicated logic.
+- [ ] Migrate shop, tea stall, bakery, pharmacy, café and personal-device actions onto shared interaction definitions where this reduces duplicated logic.
 - [ ] Define a general place/room/scene model with stable IDs, parent-child relationships, exits, entry requirements and presentation keys.
 - [ ] Make map, travel, scene presentation, NPC presence and place availability consume one source of truth.
 - [ ] Add common interaction feedback and accessibility behavior across every location.
-- [ ] Add save/load and migration tests for all persistent interaction outcomes.
+- [ ] Add save/load and migration tests for persistent interaction outcomes.
 
 **Acceptance:** places can be entered, explored, interacted with, exited and revisited without bespoke duplicated state logic. Failed actions never partially charge money, advance time or apply effects.
 
@@ -56,7 +80,7 @@ This is the complete intended scope of THE NEIGHBOURS: an Android-first, offline
 - [ ] Replace the current room navigation with clear connected-room/doorway movement while preserving touch accessibility.
 - [ ] Add meaningful interactions with Ajja and Ajji inside rooms based on their schedules and activities.
 - [ ] Add persistent room changes, keepsakes and room customisation where appropriate.
-- [~] Bedroom desk opens the in-world computer; bedroom phone opens the phone interface.
+- [x] Bedroom desk opens the in-world computer; bedroom phone opens the phone interface.
 - [ ] Expand rest/sleep behavior and connect it to day transitions and household continuity.
 - [ ] Add more room-specific actions, objects and time-sensitive details.
 
@@ -70,10 +94,11 @@ This is the complete intended scope of THE NEIGHBOURS: an Android-first, offline
 - [x] Old Junction tea stall — menu, owner/regular interactions, ordering and seating interaction.
 - [x] Kavya’s Bakery — product browsing, staff interaction, purchase, waiting/time advance and collection.
 - [x] Sahana Pharmacy — everyday essentials, pharmacist questions, wallet-checked purchases and inventory updates.
+- [x] Morning market — interactive stalls, scheduled vendors, dialogue and bag purchases.
+- [x] The Corner Café — enterable destination, menu, owner dialogue, wallet-checked ordering, collection, seating and persistent outcomes.
 - [ ] Improve bakery with eat-in/take-away choices, seating, customer presence, stock and repeat-visit callbacks.
 - [ ] Improve pharmacy with stock/availability, more useful everyday product interactions and repeat visits.
-- [x] Build the morning market as an interactive set of vendors and stalls with produce/spice stalls, scheduled vendors and bag purchases.
-- [ ] Add a café/eatery and other story-relevant destinations.
+- [ ] Improve café with fuller customer activity, opening/closing variation, stock and repeat-visit callbacks.
 - [ ] Add more public spaces and meaningful outdoor interactions at the square, park and lakeside.
 - [ ] Make opening hours, stock, prices, crowd levels and NPC presence respond to day and time.
 - [ ] Ensure each new destination has a distinct activity loop, staff/regulars and a reason to revisit.
@@ -85,84 +110,134 @@ This is the complete intended scope of THE NEIGHBOURS: an Android-first, offline
 **Goal:** devices are interactive places within the game, not static menus or narrative placeholders.
 
 ### Phone
-- [~] App navigation shell with Messages, Private, Neighbourhood and Contacts.
+- [~] App navigation shell and core phone views.
 - [x] Neighbourhood group messages with persistent read state.
 - [x] Private neighbour threads with authored reply choices and saved history/journal outcomes.
-- [x] Neighbourhood feed with story-unlocked posts and persistent likes.
-- [ ] Full home screen, notification centre and actionable notification history.
+- [x] Neighbourhood feed with story-unlocked posts and persistent reactions.
+- [x] Contacts unlocked through encounters.
+- [x] Calendar with in-game dates, authored events, weather and NPC schedule information.
+- [x] Notification centre with unread message/feed indicators and routes into relevant apps.
+- [x] Camera view that captures the current authored scene context as an in-game photo-memory record.
+- [x] Gallery that restores saved in-game photo moments across sessions.
 - [ ] Family message threads and richer private conversation history.
-- [ ] Gallery with discovered/taken photographs and captions.
-- [ ] Calls and authored video-call experiences with call history.
-- [ ] Calendar, reminders and event notifications.
-- [ ] More utility apps, settings and media features when they have real interactions.
+- [ ] Calls and authored voice/video-call experiences with call history.
+- [ ] Editable reminders and actionable player-created calendar entries.
+- [ ] More utility apps and media features only when they have meaningful interactions.
 - [ ] Keep message, event and contact availability consistent with story/world progression.
 
 ### Computer
-- [~] In-world desktop opened from Candy’s bedroom.
+- [x] In-world desktop opened from Candy’s bedroom.
 - [x] Projects workspace with saved task completion.
 - [x] Offline browser with authored reference articles and read-state progression.
 - [x] Local files with story-unlocked documents.
-- [~] Games entry point reuses the current gaming activity flow.
-- [ ] Editable notes and personal documents.
-- [ ] Email/messaging, richer file management and a proper personal-project workspace.
-- [ ] Media player and more substantial game activities.
+- [x] Games entry point reuses the current gaming activity flow.
+- [x] Editable Notes app with persistent text.
+- [ ] Multiple notes/notebooks, richer file management and a proper personal-project workspace.
+- [ ] Email/messaging and more substantial computer-based activities.
+- [ ] Media player and additional game activities where they support the life-simulation experience.
 - [ ] Share relevant fictional content between computer and phone where it makes narrative sense.
 
 **Acceptance:** device activity can be entered and exited, state persists, content evolves over time, and important messages/events/files can be revisited.
 
-## Phase 5 — Character presentation, animation and cutscenes
+## Phase 5 — Activity, invitation and objective tracking
 
-**Goal:** scenes feel directed and alive while remaining deterministic, skippable and performant on Android.
+**Goal:** unify the existing daily, personal and festival activity systems into a natural way to remember commitments and longer-running goals, without turning the game into a generic RPG checklist.
+
+### Existing foundation
+- [x] Daily activity definitions and period/location availability.
+- [x] Personal activity events with player choices and persistent outcome flags.
+- [x] Festival activity events with authored choices and completion flags.
+- [x] Story progression, journal entries, messages, calendar events and relationship memories already provide connected sources of narrative state.
+
+### Work still required
+- [ ] Audit existing activity entry points and outcome flags before adding new abstractions; reuse existing definitions wherever possible.
+- [ ] Define a small typed objective/commitment model with stable IDs, source, category, status, availability conditions, completion conditions and optional expiry.
+- [ ] Support a small number of meaningful categories: story objectives, personal plans, neighbourhood invitations and optional discoveries.
+- [ ] Distinguish a commitment/invitation from an activity that is merely available. Do not turn every free-roam action into a tracked task.
+- [ ] Connect phone messages and notifications to invitations when authored content calls for it.
+- [ ] Connect scheduled events and deadlines to the in-game calendar.
+- [ ] Connect objective completion to existing activity/story flags, journal memories, relationship changes, inventory/economy and world outcomes without duplicating state.
+- [ ] Add a restrained player-facing view of current commitments and next steps; keep the journal as a record of what happened, not a second task list.
+- [ ] Support optional, missed, declined, expired and completed outcomes. A missed invitation should not silently break the main story.
+- [ ] Add tests for unlock conditions, duplicate prevention, completion, expiry, save/load and migrated saves.
+- [ ] Add authored examples that demonstrate a message/invitation → calendar or commitment → visit/interaction → consequence → later callback.
+
+**Design rules**
+1. Activities should emerge from people’s lives: messages, conversations, plans, household routines and discoveries.
+2. Do not show a marker for every possible interaction.
+3. Do not require the player to complete every optional activity.
+4. A journal memory and an objective are different things: one records the past; the other helps the player remember an open commitment.
+5. Prefer authored, character-specific consequences over generic rewards and repetitive fetch tasks.
+
+**Acceptance:** a player can receive an optional invitation, understand when and where it matters, accept/decline or miss it, complete the associated interaction and later see a believable consequence. Existing daily/personal/festival activities continue to work and no parallel duplicate state is introduced.
+
+## Phase 6 — Living-world simulation and continuity
+
+**Goal:** make the same world state apply consistently across the map, people, rooms, devices and activities.
+
+- [~] Shared daily periods, travel, authored NPC schedules, weather/calendar and location presence.
+- [ ] Unify time, room/place availability, travel, schedules and event scheduling.
+- [ ] Make NPCs perform authored activities independently of the player’s current scene.
+- [ ] Add contextual encounters, recurring routines and revisits with memory.
+- [ ] Connect devices, shops, household spaces, journal, economy, activity commitments and story progression.
+- [ ] Ensure consequences are visible later through dialogue, availability, messages, inventory, journal or world state.
+- [ ] Add robust save migration and recovery tests for every new persistent system.
+- [ ] Audit time advancement so an activity, travel, wait or event changes the day consistently and never double-advances it.
+
+**Acceptance:** the same day and world state are respected across map, rooms, scenes, devices, shops, schedules, story and save/load.
+
+## Phase 7 — Character presentation, animation and cutscenes
+
+**Goal:** scenes feel directed and alive while remaining deterministic, skippable and performant. This phase is dependent on the user's asset-upload hold being lifted before any asset inspection or integration.
 
 - [x] Deterministic cutscene timeline state reducer.
 - [x] Skippable playback controller; natural completion and Skip resolve to the same final state.
 - [x] First integrated arrival cinematic with captions, ambience, camera drift, Skip/Escape and reduced-motion handling.
-- [~] Existing character portraits, expression/pose data, natural blinking and entrance motion foundations.
+- [~] Character portrait/expression data, natural blinking and entrance motion foundations.
 - [ ] Reusable character staging: identity, expression, pose, position, layering and entrance/exit.
 - [ ] Expression and pose changes triggered by dialogue, context and character state.
-- [ ] Subtle idle animation: blinking, breathing, posture shifts and contextual gestures where assets support them.
+- [ ] Subtle idle animation: blinking, breathing, posture shifts and contextual gestures where approved assets support them.
 - [ ] Scene staging for multiple characters and foreground/background layers.
 - [ ] Character movement and camera/framing choreography in representative social cutscenes.
 - [ ] Ambient animation for rain, wind, steam, foliage, lighting and time-of-day changes.
 - [ ] Audio system for music, ambience, dialogue cues and UI feedback, with volume controls and missing-asset handling.
 - [ ] Reduced-motion and mute settings applied consistently.
 
-**Acceptance:** an arrival sequence and representative social scene work end-to-end, can be skipped safely, and remain smooth at Android target sizes.
+**Acceptance:** an arrival sequence and representative social scene work end-to-end, can be skipped safely, and remain smooth at target mobile sizes.
 
-## Phase 6 — Living-world simulation and continuity
+## Phase 8 — Story, content and balance
 
-- [~] Shared daily periods, travel, authored NPC schedules, weather/calendar and location presence.
-- [ ] Unify time, room/place availability, travel, schedules and event scheduling.
-- [ ] Make NPCs perform authored activities independently of the player’s current scene.
-- [ ] Add contextual encounters, recurring routines and revisits with memory.
-- [ ] Connect devices, shops, household spaces, journal, economy and story progression.
-- [ ] Add calendar reminders and event invitations when authored content needs them.
-- [ ] Ensure consequences are visible later through dialogue, availability, messages, inventory, journal or world state.
-- [ ] Add robust save migration and recovery tests for every new persistent system.
-
-**Acceptance:** the same day and world state are respected across map, rooms, scenes, devices, shops, schedules, story and save/load.
-
-## Phase 7 — Story, content and balance
+**Goal:** validate the authored experience before expanding the amount of content.
 
 - [x] Week One story expansion merged.
 - [ ] Playtest Week One from a clean save and from a migrated save; record actual duration, dead ends, repetition and missed context.
 - [ ] Fix continuity and pacing issues found in playtesting rather than adding words to meet an estimate.
+- [ ] Ensure free-roam activities and optional encounters do not contradict the authored Week One timeline.
 - [ ] Expand later weeks in response to working systems and character arcs.
 - [ ] Preserve equal narrative importance for Ananya, Meera and Devika; keep their lives distinct and grounded.
 - [ ] Review natural Kannada-English code-switching, character voice and localization consistency.
 
-## Phase 8 — Art integration and audiovisual polish
+## Phase 9 — Art integration and audiovisual polish
 
-- [ ] Resume asset integration only when the user confirms the upload batch is complete and the asset hold is lifted.
+**Goal:** integrate the user's approved art as a coherent visual production pipeline, not as a collection of static slideshow images.
+
+- [ ] Resume asset work only when the user confirms the upload batch is complete and the asset hold is lifted.
+- [ ] Catalogue approved assets by character, location, background, pose, expression, outfit and intended use.
 - [ ] Validate character identity consistency, scale, camera perspective and scene continuity against approved references.
+- [ ] Establish reusable character presentation with expression, pose, outfit and scene-state selection.
+- [ ] Use layered environments, foreground elements, parallax and ambient motion where the supplied artwork supports them.
+- [ ] Ensure outfit changes follow authored time, location, schedule and event context rather than random swaps.
 - [ ] Replace temporary scene compositions and CSS environment placeholders with approved art.
 - [ ] Ensure every hotspot aligns with the environment and has clear touch feedback.
 - [ ] Add sound and visual effects with performance budgets and fallback behavior.
 - [ ] Review typography, hierarchy, spacing, transitions, empty states and error states across every screen.
 
-## Phase 9 — Android delivery and release validation
+## Phase 10 — Android delivery and release validation (last)
 
-- [ ] Create and verify the Android wrapper/WebView host.
+**Goal:** package and verify the finished game only after the browser game, content, approved assets and playtesting are complete.
+
+- [~] WebView wrapper foundation exists on the separate `android/webview-wrapper` branch; keep it separate from current game-system work.
+- [ ] Reconcile the wrapper with the final `main` branch when packaging begins.
 - [ ] Verify offline launch, local asset loading, back-button behavior, safe areas, orientation and persistent saves.
 - [ ] Test interruptions: backgrounding, app termination, low storage and interrupted saves.
 - [ ] Check touch target sizes, text scaling, contrast, reduced motion and accessibility labels.
@@ -179,3 +254,5 @@ This is the complete intended scope of THE NEIGHBOURS: an Android-first, offline
 5. Keep story, simulation, UI and content data separated where practical.
 6. Keep the project offline-capable and asset-agnostic until approved assets are ready.
 7. Finish a coherent vertical slice, test it, then expand it. Prefer a few rich systems over many hollow menus.
+8. Android packaging is explicitly last; do not build an APK during the current game-development phases.
+9. Preserve user-uploaded assets and honour the upload hold.
