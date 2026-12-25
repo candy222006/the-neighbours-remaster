@@ -479,7 +479,7 @@ function capturePhonePhoto(): void {
   }
   state.flags.push(flag);
   state.history.push('Phone camera — Saved a photo of ' + context.title + '.');
-  recordJournalEntry('discovery', 'Photo saved · ' + context.title, context.caption);
+  recordJournalEntry('personal', 'Photo saved · ' + context.title, context.caption);
   save(true);
   renderPhone();
   toast('Photo saved to your gallery.');
