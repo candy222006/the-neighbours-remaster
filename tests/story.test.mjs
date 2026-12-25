@@ -53,7 +53,7 @@ test('all story routes finish at the chapter ending without loops', () => {
     active.add(id);
     const beat = story[id];
     const destinations = [...(beat.next ? [beat.next] : []), ...(beat.choices ?? []).map(choice => choice.next)];
-    if (destinations.length === 0) assert.equal(id, 'tuesday-week-two-meera-close', 'unexpected terminal beat: ' + id);
+    if (destinations.length === 0) assert.equal(id, 'wednesday-week-two-close', 'unexpected terminal beat: ' + id);
     for (const destination of destinations) visit(destination);
     active.delete(id);
     completed.add(id);
@@ -748,4 +748,25 @@ test('week two Tuesday carries Monday choices forward and gives Meera an indepen
   assert.equal(presence[0].character, 'meera');
   assert.equal(presence[0].status, 'with-you');
   assert.equal(presence[0].locationId, 'green-path');
+});
+
+test('week two Wednesday gives Ananya an independent design-work scene with optional observation', async () => {
+  const routinesSource = await readFile(new URL('../src/story/routines.ts', import.meta.url), 'utf8');
+  const routinesJavascript = ts.transpileModule(routinesSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { CharacterKey, LocationId } from './types';", '');
+  const routines = await import('data:text/javascript;base64,' + Buffer.from(routinesJavascript).toString('base64'));
+  assert.equal(story['tuesday-week-two-meera-close'].choices[0].next, 'wednesday-week-two-start');
+  assert.equal(story['wednesday-week-two-start'].day, 'WEDNESDAY');
+  assert.equal(story['wednesday-week-two-breakfast'].speaker, 'Saraswathi');
+  assert.equal(story['wednesday-week-two-ananya-work'].locationId, 'ananya');
+  assert.deepEqual(story['wednesday-week-two-ananya-work'].choices.map(choice => choice.next), ['wednesday-week-two-ananya-opinion', 'wednesday-week-two-ananya-process']);
+  assert.ok(story['wednesday-week-two-ananya-opinion'].text.includes('fresh eyes'));
+  assert.ok(story['wednesday-week-two-ananya-process'].text.includes('Light first'));
+  assert.equal(story['wednesday-week-two-ananya-close'].next, 'wednesday-week-two-wrap');
+  const presence = routines.getTownPresence('WEDNESDAY', 'LATE MORNING', 'wednesday-week-two-ananya-work', 'Ananya', []);
+  assert.equal(presence.length, 1);
+  assert.equal(presence[0].character, 'ananya');
+  assert.equal(presence[0].status, 'with-you');
+  assert.equal(presence[0].locationId, 'ananya');
 });
