@@ -119,6 +119,21 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
   { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Finishing a market errand and collecting a late lunch', locationId: 'market', status: 'busy', days: weekdays, periods: ['AFTERNOON'], requiresFlag: 'returned-devika-folder' },
   { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Taking a short break at the tea stall', locationId: 'tea', status: 'around', days: ['WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['EVENING'], requiresFlag: 'returned-devika-folder' },
   { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Checking the volunteer rota at the town square', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'returned-devika-folder' }
+
+  // Neighbour-home residents are visible only in the periods authored for their household.
+  // Their presence is a visit-availability signal, not an automatic friendship or introduction.
+  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'At home between work and family routines', locationId: 'ananya', status: 'around', days: ['TUESDAY', 'FRIDAY'], periods: ['MORNING'], requiresFlag: 'met-ananya' },
+  { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Sorting photographs and taking a break at home', locationId: 'meera-home', status: 'around', days: ['TUESDAY', 'THURSDAY'], periods: ['AFTERNOON'], requiresFlag: 'met-meera' },
+  { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'At home between professional commitments', locationId: 'devika-home', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY'], periods: ['EVENING'], requiresFlag: 'returned-devika-folder' },
+  { id: 'kiran-shetty', name: 'Kiran Shetty', role: 'Civil engineering consultant', activity: 'Reviewing plans at home after returning from a site visit', locationId: 'shetty-home', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY'], periods: ['EVENING'] },
+  { id: 'deepa-shetty', name: 'Deepa Shetty', role: 'School administrator', activity: 'Tending the veranda plants and keeping an eye on the household', locationId: 'shetty-home', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'isha-shetty', name: 'Isha Shetty', role: 'Visual communication student', activity: 'Working on a college project at home', locationId: 'shetty-home', status: 'around', days: weekdays, periods: ['AFTERNOON'] },
+  { id: 'kabir-shetty', name: 'Kabir Shetty', role: 'School student', activity: 'At home with a game or building project', locationId: 'shetty-home', status: 'busy', days: weekdays, periods: ['AFTERNOON'] },
+  { id: 'sandeep-nayak', name: 'Sandeep Nayak', role: 'Logistics manager', activity: 'Checking a few work messages after returning home', locationId: 'nayak-home', status: 'busy', days: weekdays, periods: ['EVENING'] },
+  { id: 'kavitha-nayak', name: 'Kavitha Nayak', role: 'Biology teacher', activity: 'Reading or preparing lessons at home', locationId: 'nayak-home', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'rohan-nayak', name: 'Rohan Nayak', role: 'College student', activity: 'Unwinding at home with music or a game', locationId: 'nayak-home', status: 'around', days: allDays, periods: ['EVENING'] },
+  { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Back from campus and catching up on her own interests', locationId: 'nayak-home', status: 'around', days: weekdays, periods: ['AFTERNOON'] }
+
 ];
 
 export function normalizeWorldState(value: unknown): WorldState {
@@ -129,7 +144,7 @@ export function normalizeWorldState(value: unknown): WorldState {
     dayIndex: Number.isSafeInteger(candidate.dayIndex) && (candidate.dayIndex as number) >= 0 ? candidate.dayIndex as number : 0,
     week: Number.isSafeInteger(candidate.week) && (candidate.week as number) > 0 ? candidate.week as number : 1,
     periodIndex: Number.isSafeInteger(candidate.periodIndex) && (candidate.periodIndex as number) >= 0 && (candidate.periodIndex as number) < WORLD_PERIODS.length ? candidate.periodIndex as number : 0,
-    locationId: validLocation ? candidate.locationId as LocationId : 'home',
+    locationId: validLocation || ['ananya', 'meera-home', 'devika-home', 'shetty-home', 'nayak-home'].includes(String(candidate.locationId)) ? candidate.locationId as LocationId : 'home',
     started: candidate.started === true
   };
 }
