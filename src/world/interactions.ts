@@ -107,7 +107,10 @@ export function canPerformInteraction(
     if (requirement.objectState && state.objectStates[requirement.objectState.id] !== requirement.objectState.equals) {
       return { allowed: false, reason: 'Something needs to change before you can do that.' };
     }
-    if (requirement.inventory && (!Number.isSafeInteger(requirement.inventory.quantity) || requirement.inventory.quantity < 1)) {\n      return { allowed: false, reason: 'This action has an invalid item requirement.' };\n    }\n    if (requirement.inventory && (state.inventory[requirement.inventory.itemId] ?? 0) < requirement.inventory.quantity) {
+    if (requirement.inventory && (!Number.isSafeInteger(requirement.inventory.quantity) || requirement.inventory.quantity < 1)) {
+      return { allowed: false, reason: 'This action has an invalid item requirement.' };
+    }
+    if (requirement.inventory && (state.inventory[requirement.inventory.itemId] ?? 0) < requirement.inventory.quantity) {
       return { allowed: false, reason: 'You do not have the required item.' };
     }
   }
