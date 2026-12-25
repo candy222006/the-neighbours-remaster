@@ -746,3 +746,16 @@ test('Saturday contribution choices create distinct relationship consequences an
   const noContribution = progression.getAvailableChoices(sundayChoices, blank());
   assert.ok(!noContribution.some(candidate => cases.some(scenario => scenario.sunday === candidate.next)));
 });
+
+test('Sunday at home offers three distinct family and quiet-time routes', () => {
+  const home = story['sunday-home'];
+  const expected = ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-rest'];
+  assert.deepEqual(home.choices.map(choice => choice.next), expected);
+  for (const id of expected) {
+    assert.equal(story[id].next, 'sunday-evening');
+    assert.ok(story[id].text.length > 350, id + ' should be a complete optional scene');
+  }
+  assert.match(story['sunday-home-kitchen'].text, /coriander|vegetables/i);
+  assert.match(story['sunday-home-radio'].text, /radio|programme/i);
+  assert.match(story['sunday-home-rest'].text, /Nobody comes looking/i);
+});
