@@ -11,7 +11,6 @@ async function loadModule(source) {
 }
 
 const interactionSource = await readFile(new URL('../src/world/interactions.ts', import.meta.url), 'utf8');
-const interactionModule = await loadModule(interactionSource);
 const interactionUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(interactionSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText).toString('base64');
