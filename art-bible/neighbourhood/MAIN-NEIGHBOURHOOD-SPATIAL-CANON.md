@@ -23,11 +23,11 @@ These are the constraints supported by the project canon and the user's correcti
 - The notice board belongs at the entrance-side shared corner. Do not create a second notice board in the central green.
 - Character ages and household identities must follow the current Character Bible and the user's latest corrections. The two reserved supporting households remain unnamed.
 
-These constraints do not establish exact plot coordinates, road bearings, measured distances, or the final shape of the loop.
+These constraints do not establish exact plot coordinates, road bearings, measured distances, connector count, or the final shape of the road.
 
 ## Proposed spatial arrangement — not locked geography
 
-A loose crescent or loop around a planted green swale is one workable blocking proposal. In that proposal, a local road enters from a town connector, bends through the residential pocket and reconnects toward the town. The six plots are staggered along the route, with planted buffers and no continuous opposing row of façades.
+A loose crescent or loop around a planted green swale is one workable blocking proposal. In that proposal, a local road enters from a town connector, bends through the residential pocket and may reconnect toward the town. The six plots are staggered along the route, with planted buffers and no continuous opposing row of façades.
 
 This arrangement is a production hypothesis, not a surveyed or approved map. It may be revised when the existing environment images and user-uploaded assets are reviewed. Do not use compass directions or precise plot positions as canon until a coherent base view or authoritative project reference establishes them.
 
@@ -89,13 +89,12 @@ These IDs are useful production labels, not proof that the proposed map exists i
 
 | Scene ID | Intended view | Current status |
 |---|---|---|
-| `neighbourhood-entry-southwest` | From a town connector toward the residential entrance | Entrance concept supported; compass bearing and exact geometry unresolved |
-| `neighbourhood-loop-west` | Along a proposed western residential road | Proposed only |
+| `neighbourhood-residential-entry` | From the town road toward the residential entrance | Entrance concept supported; compass bearing and exact geometry unresolved |
+| `neighbourhood-residential-road` | Human-height view along the gently curving residential road | Broad road character supported; exact camera position open |
 | `neighbourhood-green-path` | On the pedestrian route beside the green edge | General route supported; existing `bg07` relationship unverified |
-| `neighbourhood-swale-crossing` | At a proposed crossing over the swale | Proposed only; crossing itself not established |
-| `neighbourhood-loop-east` | Along a proposed eastern residential curve | Proposed only |
-| `neighbourhood-town-exit` | At a proposed reconnection to the town road | Proposed only |
 | `neighbourhood-overview` | Broad elevated establishing view of the green residential tract | No approved image; previous overview experiments rejected |
+
+Directional labels and the proposed loop-west/loop-east/swale-crossing camera IDs from earlier drafts are withdrawn. They must not be used as if the road geometry or crossing were established.
 
 ## Property approach scenes
 
