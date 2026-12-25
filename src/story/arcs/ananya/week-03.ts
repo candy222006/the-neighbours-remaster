@@ -28,22 +28,22 @@ export function getAnanyaWeekThree(c: ArcContext): AnanyaEvent | null {
 
   if (!has(f, 'ananya-ch1-w3-rain-complete')) {
     if (!sceneReady(c, 3, 'SATURDAY', 'MORNING', 'square')) return null;
-    const callback = has(f, 'ananya-ch1-w3-list-help')
-      ? 'She hands you the revised list, with the household shopping crossed off in blue ink.'
+    const scene = has(f, 'ananya-ch1-w3-list-help')
+      ? 'Ananya is kneeling beside the board with a folded grocery list tucked into her back pocket. “I crossed off everything we bought. I have never felt so victorious over coriander.” A resident calls her over to look at the wet paving. She puts the list away and studies the ground with you.\\n\\nAnanya: “The rain has shown us where the water wants to go. We should probably listen.”'
       : has(f, 'ananya-ch1-w3-family-talk')
-        ? 'She has a small paper waterfall model tucked beside the drawings. “The bridge survived. Barely.”'
-        : 'She spots you and raises the cloth bag. “No bananas were harmed in the making of this design.”';
+        ? 'A small paper bridge sits on the bench, protected beneath a clear plastic folder. Ananya has brought it to show the residents’ children. “They wanted to test it in the rain. I said no. They heard ‘not yet’.” She smiles, then notices the water gathering beside the planting bed. “Well. Here is a real engineering problem.”'
+        : 'Ananya arrives with a paper cup balanced on the folded plan. “I bought the bananas. The household committee has been appeased.” A sudden shower sends two residents under the awning. She watches the water cross the chalk line, then crouches beside the shallow pool. “There. That is the bit I was worried about.”';
     const layout = has(f, 'ananya-ch1-w2-listened')
-      ? 'The path is marked wider near the turn, where the parent with the stroller struggled.'
+      ? 'The stroller turn has been widened, but the water is now collecting at the edge of the new paving.'
       : has(f, 'ananya-ch1-w2-principle')
-        ? 'The bench line curves around the rain tree roots, leaving the old trunk untouched.'
-        : 'The chalk plan has been redrawn after residents tried walking it with a bicycle and a pushchair.';
+        ? 'The bench curves around the rain tree roots. The old trunk is untouched, but the roots have redirected the runoff.'
+        : 'The chalk test helped everyone agree on the route. The rain has exposed a low point nobody noticed while the ground was dry.';
     return makeEvent(
       'ananya-ch1-w3-rain',
       'The rain finds the weak point',
       'square',
       'ananya-ch1-w3-rain-complete',
-      'A night of heavy rain has left the square smelling of wet earth. The temporary chalk lines are blurred, but the layout is still visible. ' + callback + '\n\n' + layout + '\n\nAnanya crouches beside a shallow pool near the planting bed. “There. That is the bit I was worried about.”\nYou: “Could the water run towards the lane?”\nAnanya: “It could. And then the shopkeeper gets a new problem because we wanted a dry bench. I am not doing that.”\n\nA resident suggests raising the whole path. Ananya shakes her head. “That sends the water somewhere else. We need to follow it, not bully it.” She looks up at you. “Will you help me check the slope, or would you rather ask the people who use this turn to walk it once more?”',
+      'A night of heavy rain has left the square smelling of wet earth. The temporary chalk lines are blurred, but the layout is still visible. ' + scene + '\n\n' + layout + '\n\nYou: “Could the water run towards the lane?”\nAnanya: “It could. And then the shopkeeper gets a new problem because we wanted a dry bench. I am not doing that.”\n\nA resident suggests raising the whole path. Ananya shakes her head. “That sends the water somewhere else. We need to follow it, not bully it.” She looks up at you. “Will you help me check the slope, or would you rather ask the people who use this turn to walk it once more?”',
       [
         makeChoice('Follow the water line with her before changing the paving.', '“That is what I wanted to do. Come on—watch where it slips under the edge. There is a smaller fix here.”', { trust: 1, respect: 1 }, 'Candy helped Ananya trace the drainage before choosing a repair.', 'ananya-ch1-w3-drainage'),
         makeChoice('Ask a parent to test the turn with the stroller again.', '“Yes. The drawing is not the test. The person pushing the stroller is. I will ask her to come back after lunch.”', { trust: 1, familiarity: 1 }, 'Candy helped Ananya keep the design grounded in residents’ actual use.', 'ananya-ch1-w3-user-test'),
