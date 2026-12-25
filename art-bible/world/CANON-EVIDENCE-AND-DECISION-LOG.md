@@ -10,7 +10,7 @@ Use the following order when making production decisions:
 1. **The user's latest explicit direction or correction.** A newer direct correction overrides older project notes.
 2. **Established project canon** in `docs/GAME-DESIGN.md`, `docs/WORLD-BIBLE.md` and `docs/CHARACTER-BIBLE.md`. The Chapter One story bible explicitly says these documents remain authoritative for existing facts.
 3. **Chapter One story bible and script.** These provide the first-week plan and detailed scene material, but are marked first-pass/proposal material where they introduce new layouts, beats or routines.
-4. **Art-bible location and spatial records.** These organize production proposals and continuity requirements. A proposed floor plan, camera angle or distance does not become approved canon merely by being written down.
+4. **Art-bible location and spatial records.** These organize production proposals and continuity requirements. A proposed floor plan, camera angle or map position does not become approved canon merely by being written down.
 5. **Generated visual studies and unreviewed repository artwork.** These are references for review, not authoritative facts. Repository presence alone is not approval.
 
 If two sources conflict, record the conflict and preserve the known facts. Do not silently choose whichever version is easier to draw.
@@ -21,7 +21,7 @@ If two sources conflict, record the conflict and preserve the known facts. Do no
 - The town name is not final. “Niravara” is an exploratory working name only.
 - The setting is a fictional inland town in coastal Karnataka between the Udupi and Mangaluru regions; nearby beaches are roughly 30–45 minutes away by road.
 - The main residential area has approximately six detached homes with gardens and meaningful planted separation. Do not compress them into a row of houses.
-- Environment source artwork is horizontal landscape composition; current environment production target is 16:9.
+- **Environment asset composition is horizontal landscape, targeting 16:9, following the user's later explicit direction.** The older `docs/GAME-DESIGN.md` description of a “portrait-friendly” presentation concerns the Android-facing game/interface and does not override the later environment-art direction. Keep these as separate decisions: horizontal scene plates may be displayed within a portrait-oriented game UI if the eventual layout requires it. Do not crop or recompose source artwork without checking the scene's important anchors and dialogue-safe area.
 - Character faces, portraits and expressions are user-owned. Do not generate replacement character faces or overwrite their images.
 - The project is presented as a 2D illustrated visual novel with connected camera views and explicit interactions, not a 3D free-roam world.
 - Coding is paused during this art/environment phase. Documentation and environment reference work must not be used as a pretext to change runtime code.
