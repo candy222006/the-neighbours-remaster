@@ -1027,7 +1027,7 @@ function renderDailyLife(): void {
     $('#daily-festival-title').textContent = festival.name;
     $('#daily-festival-description').textContent = festival.description;
     const festivalAction = $<HTMLButtonElement>('#daily-festival-action');
-    const visitedFlag = 'festival-' + festival.id + '-visited';
+    const visitedFlag = 'festival-' + festival.id + '-' + currentDate.getFullYear() + '-visited';
     const alreadyVisited = state.flags.includes(visitedFlag);
     festivalAction.disabled = alreadyVisited;
     festivalAction.textContent = alreadyVisited ? 'EVENT RECORDED' : state.world.locationId === festival.locationId ? 'TAKE PART' : 'GO TO EVENT';
@@ -1039,7 +1039,7 @@ function renderDailyLife(): void {
         renderDailyLife();
         return;
       }
-      openPersonalActivity(getFestivalActivityEvent(festival));
+      openPersonalActivity(getFestivalActivityEvent(festival, currentDate.getFullYear()));
     };
   }
   const clock = $('#daily-clock-track');
