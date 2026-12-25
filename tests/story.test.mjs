@@ -264,18 +264,39 @@ test('Saturday contains a shared ensemble sequence with distinct neighbour voice
   assert.equal(story['saturday-home'].choices.every(choice => story[choice.next].next === 'saturday-home-later'), true);
 });
 
-test('Sunday family and solo outings get distinct scenes before converging at the lake', () => {
+test('Sunday family and solo outings offer distinct lake scenes before converging', () => {
   assert.equal(story['sunday-family'].next, 'sunday-family-chat');
-  assert.equal(story['sunday-family-chat'].next, 'sunday-lakeside');
+  assert.deepEqual(story['sunday-family-chat'].choices.map(choice => choice.next), [
+    'sunday-family-changes',
+    'sunday-family-tea',
+    'sunday-family-listen'
+  ]);
   assert.equal(story['sunday-solo'].next, 'sunday-solo-stop');
-  assert.equal(story['sunday-solo-stop'].next, 'sunday-lakeside');
+  assert.deepEqual(story['sunday-solo-stop'].choices.map(choice => choice.next), [
+    'sunday-solo-reeds',
+    'sunday-solo-walkers',
+    'sunday-solo-quiet'
+  ]);
+
+  const lakeRoutes = [
+    'sunday-family-changes',
+    'sunday-family-tea',
+    'sunday-family-listen',
+    'sunday-solo-reeds',
+    'sunday-solo-walkers',
+    'sunday-solo-quiet'
+  ];
+  for (const id of lakeRoutes) {
+    assert.equal(story[id].next, 'sunday-lakeside', id + ' should converge at the lake');
+    assert.ok(story[id].text.length > 350, id + ' should be a substantive optional scene');
+  }
+
   const home = story['sunday-home'];
   assert.deepEqual(home.choices.map(choice => choice.next), [
     'sunday-home-kitchen',
     'sunday-home-radio',
     'sunday-home-rest'
   ]);
-
   for (const id of ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-rest']) {
     assert.equal(story[id].next, 'sunday-evening');
   }
