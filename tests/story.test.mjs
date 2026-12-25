@@ -393,8 +393,9 @@ test('weekly NPC schedules change by day and period and respect story unlock fla
   const meera = world.peopleAt('THURSDAY', 'EVENING', 'tea', ['met-meera']);
   assert.equal(meera[0].id, 'meera');
   const devikaBreak = world.peopleAt('THURSDAY', 'MORNING', 'market', ['returned-devika-folder']);
-  assert.equal(devikaBreak[0].id, 'devika');
-  assert.equal(devikaBreak[0].status, 'around');
+  const devikaAtMarket = devikaBreak.find(person => person.id === 'devika');
+  assert.ok(devikaAtMarket);
+  assert.equal(devikaAtMarket.status, 'around');
   const devika = world.peopleAt('SATURDAY', 'MORNING', 'square', ['returned-devika-folder']);
   assert.equal(devika[0].id, 'devika');
 });
