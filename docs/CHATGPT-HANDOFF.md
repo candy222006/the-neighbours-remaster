@@ -249,3 +249,14 @@ The first complete test step on run [#51858130573](https://github.com/candy22200
 - `NeighbourHome` content does not own a town `locationId`; the in-home story button now resolves its location through the existing `NEIGHBOUR_HOME_LOCATIONS` registry.
 
 The portrait placeholder regression was also aligned with the safe typed portrait registry. These fixes are on the current branch; verify the latest head with a fresh full Actions run before merge.
+
+
+## 11. Grandparent story milestone — implementation in progress
+
+**Work branch:** `feat/grandparent-character-arcs`, based on the verified younger-resident story milestone.
+
+The next content slice adds two independent four-event arcs:
+- **Srinivasa (Ajja):** a lakeside walking habit, the weight of being the neighbour everyone asks for help, deciding which small responsibilities can wait, and keeping time for his own interests.
+- **Saraswathi (Ajji):** a small plant-cutting exchange, sharing gardening knowledge without taking responsibility for everyone else's plants, and keeping a personal corner of the veranda.
+
+Both use existing schedule locations (lake, home, market), character-specific saved memories and relationship records, and friendship/family-appropriate effects only. They are optional and do not replace the arrival-week story. No art assets or Android packaging are touched. CI and PR status pending.

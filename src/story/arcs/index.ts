@@ -4,6 +4,7 @@ import { getAnanyaArcEvent } from './ananya';
 import { getMeeraArcEvent } from './meera';
 import { getDevikaArcEvent } from './devika';
 import { getYouthCharacterArcEvent } from './youth';
+import { getGrandparentCharacterArcEvent } from './grandparents';
 import type { CharacterArcEvent } from './types';
 
 export type CharacterRelationships = Record<CharacterKey, RelationshipStats>;
@@ -19,5 +20,6 @@ export function getCharacterArcEvent(
   return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
     ?? getMeeraArcEvent(day, period, locationId, flags, relationships.meera)
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika)
-    ?? getYouthCharacterArcEvent(day, period, locationId, flags);
+    ?? getYouthCharacterArcEvent(day, period, locationId, flags)
+    ?? getGrandparentCharacterArcEvent(day, period, locationId, flags);
 }

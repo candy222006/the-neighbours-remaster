@@ -49,7 +49,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 ### Character stories
 - [~] Ananya, Meera and Devika have established character-specific arcs; the first independent multi-stage arcs for Isha, Kabir, Rohan and Tara are now integrated into the same optional story-event system. Each has a first meeting and three follow-up moments, with schedule gating, persistent memories/flags and friendship-appropriate relationship effects. Broader later-week development and full playtesting remain outstanding.
-- [ ] Expand the grandparents’ independent recurring story and household interactions beyond the existing Week One scenes and callbacks.
+- [~] Expand Srinivasa and Saraswathi's independent recurring stories beyond Week One: first optional multi-stage arcs now cover Ajja's relationship with retirement, neighbourhood responsibility and walking, and Ajji's gardening, plant exchange and personal space. Further later-week callbacks and full playtesting remain outstanding.
 
 ### Presentation and content
 - [x] Deterministic cutscene state engine and skippable playback controller.
