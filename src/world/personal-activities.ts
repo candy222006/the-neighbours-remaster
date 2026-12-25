@@ -7,12 +7,24 @@ export type PersonalActivityChoice = {
 export type PersonalActivityEvent = {
   id: string;
   title: string;
+  category?: 'personal' | 'activity' | 'festival';
   completeFlag?: string;
   text: string;
   choices: PersonalActivityChoice[];
 };
 
 const activities: Record<string, PersonalActivityEvent> = {
+  'ananya-lane-cleanup': {
+    id: 'ananya-lane-cleanup',
+    title: 'A Saturday morning with the neighbours',
+    category: 'activity',
+    completeFlag: 'ananya-lane-cleanup-complete',
+    text: 'A few neighbours have gathered along the lane with gloves, bags and a crate of drinking water. Ananya is helping organise the work, while two residents clear the edges near the older gates. It is not a formal event, just a small effort to make the shared path easier for everyone.',
+    choices: [
+      { label: 'Help clear the path and gather the fallen branches.', response: 'You work along the edge of the lane, moving fallen branches and collecting the leaves that have gathered near the drains. Ananya checks in once, then leaves you to it. By the time the sun climbs higher, the path looks noticeably tidier.', flag: 'ananya-lane-cleanup-path' },
+      { label: 'Help organise the supplies and water for everyone.', response: 'You sort the gloves, bags and drinking water so people can take what they need without interrupting the work. A neighbour brings an extra crate from home, and the small group settles into an easy rhythm.', flag: 'ananya-lane-cleanup-supplies' }
+    ]
+  },
   'computer-time': {
     id: 'computer-time',
     title: 'A little time at the computer',
