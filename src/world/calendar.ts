@@ -213,12 +213,12 @@ const festivalChoices: Record<string, PersonalActivityEvent['choices']> = {
   ]
 };
 
-export function getFestivalActivityEvent(festival: TownFestival): PersonalActivityEvent {
+export function getFestivalActivityEvent(festival: TownFestival, year = WORLD_START_DATE.getFullYear()): PersonalActivityEvent {
   return {
     id: 'festival-' + festival.id,
     title: festival.name,
     text: festival.description,
-    completeFlag: 'festival-' + festival.id + '-visited',
+    completeFlag: 'festival-' + festival.id + '-' + year + '-visited',
     choices: festivalChoices[festival.id] ?? [
       { label: 'Join the gathering.', response: 'You spend some time with the neighbours and enjoy the day’s programme.', flag: 'festival-' + festival.id + '-joined' },
       { label: 'Help with a small task.', response: 'You lend a hand and make the gathering a little easier for everyone.', flag: 'festival-' + festival.id + '-helped' }
