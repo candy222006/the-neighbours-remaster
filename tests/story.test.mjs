@@ -1207,7 +1207,7 @@ test('Ananya’s weekly story files contain multi-exchange scenes and multiple p
   assert.match(weekThree, /ananya-ch1-w3-family-talk/);
   assert.match(weekFour, /ananya-ch1-w3-drainage/);
   assert.match(weekFour, /ananya-ch1-w3-user-test/);
-  assert.match(weekFour, /ananya-ch1-w3-rushed/);
+  assert.match(weekThree, /ananya-ch1-w3-rushed/);
   assert.match(weekFive, /ananya-ch1-w4-hobby/);
   assert.match(weekFive, /ananya-ch1-w4-free-time/);
   assert.match(weekFive, /ananya-ch1-w4-time/);
