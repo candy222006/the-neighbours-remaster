@@ -1547,3 +1547,25 @@ test('daily-life home opens a room explorer with contextual object actions', asy
     assert.ok(rooms.includes(room), 'missing home room: ' + room);
   }
 });
+
+
+test('phone has functional private threads, a neighbour feed and persistent reactions', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  for (const view of ['phone-app-tabs', 'phone-messages-view', 'phone-private-view', 'phone-feed-view', 'phone-contacts-view']) {
+    assert.ok(main.includes('id="' + view + '"'), 'missing phone view: ' + view);
+  }
+  for (const fn of ['renderPhoneTabs', 'renderPrivatePhoneThreads', 'renderNeighbourhoodFeed', 'renderPhoneContacts']) {
+    assert.match(main, new RegExp('function ' + fn + '\\('));
+  }
+  for (const person of ['Ananya Rao', 'Meera Iyer', 'Devika Menon']) {
+    assert.ok(main.includes(person + '’s post') || main.includes(person + '’s'));
+  }
+  assert.match(main, /phone-replied:' \+ thread\.id \+ ':' \+ reply\.id/);
+  assert.match(main, /phone-liked:' \+ post\.id/);
+  assert.match(main, /recordJournalEntry\('people', 'Message with '/);
+  assert.match(main, /recordJournalEntry\('people', 'Neighbourhood feed'/);
+  assert.match(css, /\.phone-app-tabs/);
+  assert.match(css, /\.phone-private-thread/);
+  assert.match(css, /\.phone-feed-post/);
+});
