@@ -45,16 +45,16 @@ The playable story follows Candy's first week in town, Monday through Sunday. Ch
 - Adjustable dialogue speed and automatic skipping of previously read passages while preserving choice scenes.
 - A calendar, seasonal in-game weather, recurring town festivals with playable activities and a persistent journal.
 - Personal activities for Candy: computer time, gaming, cooking, walks and calls with family.
-- Phone contacts and neighbourhood messages that unlock through story encounters.
+- Phone contacts, private/group neighbourhood messages, a neighbourhood feed, calendar, notifications, camera/gallery memories and a first My Plans invitation tracker.
 - A town map and LIFE panel that share authored neighbour-presence data.
-- Two enterable locations: Ravi Stores and the tea stall, each with interactions and purchase flows.
+- Six enterable destinations: Ravi Stores, Old Junction tea stall, Kavya's Bakery, Sahana Pharmacy, the morning market and Corner Café.
 - A wallet, inventory and transaction history.
 - Optional scene observations, character presentation metadata, portrait motion and animated scene entrances.
 - Reduced-motion support and an automated story/relationship/system test suite.
 
 The calendar begins on Monday, 8 June 2026; free-roam begins on Monday, 15 June 2026. Weather is a deterministic in-game seasonal forecast, not a live weather service. Calendar, weather and journal features use native TypeScript and browser APIs; no additional library dependency was needed.
 
-The current experience is still a story-driven prototype, not a finished life simulator. The map is a location directory rather than free-roaming travel; only two locations have enterable interiors; neighbour routines are authored availability windows rather than a fully simulated world; and the economy does not yet provide a complete job or income loop.
+The current experience is still a story-driven prototype, not a finished life simulator. The map is a location directory rather than free-roaming travel; destinations have first-version interaction loops rather than fully simulated businesses; neighbour routines are authored availability windows rather than a fully simulated world; and the economy does not yet provide a complete job or income loop.
 
 ## Validation and delivery status
 
