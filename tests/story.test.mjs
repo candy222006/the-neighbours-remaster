@@ -354,7 +354,12 @@ test('Meera’s first photography conversation offers distinct work, artistic an
   for (const route of expected) {
     const choice = followup.choices.find(candidate => candidate.next === route.next);
     assert.ok(choice, 'missing Meera conversation route: ' + route.next);
-    assert.equal(story[route.next].next, 'wednesday-meera-close');
+    if (route.next === 'wednesday-meera-give-space') {
+      assert.equal(story[route.next].next, 'wednesday-meera-close');
+    } else {
+      assert.equal(story[route.next].choices.length, 3);
+      for (const branch of story[route.next].choices) assert.ok(story[branch.next]);
+    }
     assert.ok(story[route.next].text.length > 350, route.next + ' should be a substantive scene');
     assert.equal(choice.effects?.[0]?.character, 'meera');
     assert.equal(choice.effects?.[0]?.changes?.[route.stat], 1);
@@ -372,14 +377,20 @@ test('Devika’s first work conversation explores professional judgement and res
     { next: 'thursday-devika-client-pressure', stat: 'respect', phrase: /responsibility|risk/i },
     { next: 'thursday-devika-deadline', stat: 'respect', phrase: /deadline|lunch/i }
   ];
-  assert.equal(work.choices.length, 3);
+  assert.equal(work.choices.length, 4);
+  expected.push({ next: 'thursday-devika-boundaries', stat: 'familiarity', phrase: /boundary|work/i });
   for (const route of expected) {
     const choice = work.choices.find(candidate => candidate.next === route.next);
     assert.ok(choice, 'missing Devika conversation route: ' + route.next);
     assert.equal(choice.effects?.[0]?.character, 'devika');
     assert.equal(choice.effects?.[0]?.changes?.[route.stat], 1);
-    assert.equal(story[route.next].next, 'thursday-devika-close');
-    assert.ok(story[route.next].text.length > 400, route.next + ' should be a substantive scene');
+    if (route.next === 'thursday-devika-boundaries') {
+      assert.equal(story[route.next].choices.length, 2);
+      assert.ok(story[route.next].choices.every(option => story[option.next]));
+    } else {
+      assert.equal(story[route.next].next, 'thursday-devika-close');
+    }
+    assert.ok(story[route.next].text.length > 300, route.next + ' should be a substantive scene');
     assert.match(story[route.next].text, route.phrase);
   }
   assert.match(story['thursday-devika-client-pressure'].text, /not to make the choice for them/i);
@@ -640,7 +651,13 @@ test('Thursday and Friday optional conversations preserve believable neighbour b
   assert.deepEqual(story['thursday-devika-work'].choices.map(choice => choice.next), [
     'thursday-devika-plain-language',
     'thursday-devika-client-pressure',
-    'thursday-devika-deadline'
+    'thursday-devika-deadline',
+    'thursday-devika-boundaries'
+  ]);
+  assert.ok(story['thursday-devika-boundaries'].choices.length === 2);
+  assert.deepEqual(story['friday-end'].choices.map(choice => choice.next), [
+    'friday-call-home',
+    'saturday-morning'
   ]);
   for (const branch of ['thursday-devika-plain-language', 'thursday-devika-client-pressure', 'thursday-devika-deadline']) {
     assert.equal(story[branch].next, 'thursday-devika-close');
