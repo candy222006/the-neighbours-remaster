@@ -1,0 +1,163 @@
+export type PersonalActivityChoice = {
+  label: string;
+  response: string;
+  flag: string;
+};
+
+export type PersonalActivityEvent = {
+  id: string;
+  title: string;
+  text: string;
+  choices: PersonalActivityChoice[];
+};
+
+const activities: Record<string, PersonalActivityEvent> = {
+  'computer-time': {
+    id: 'computer-time',
+    title: 'A little time at the computer',
+    text: 'The computer takes a moment to wake. The room is quiet apart from the fan and the soft click of the keyboard. There are several things you could do, none of them urgent. For once, nobody is waiting for an answer from you.',
+    choices: [
+      {
+        label: 'Work on a small personal project.',
+        response: 'You open the project you have been meaning to return to. One small piece finally comes together. It is not finished, but it feels good to have moved it forward.',
+        flag: 'personal-computer-project'
+      },
+      {
+        label: 'Watch a long-form technology or science video.',
+        response: 'One video leads to a second, and you end up following an idea much further than you expected. You close the tabs with a few things still on your mind.',
+        flag: 'personal-computer-learning'
+      },
+      {
+        label: 'Organise files, bookmarks and the desktop.',
+        response: 'It is not exciting work, but the folders make sense again. You find an old file you had forgotten about and put it somewhere you can actually find it.',
+        flag: 'personal-computer-organised'
+      }
+    ]
+  },
+  'gaming-time': {
+    id: 'gaming-time',
+    title: 'A game before the day ends',
+    text: 'You settle into your chair and start a game. The first few minutes are familiar: the menu music, the loading screen, the small ritual of getting comfortable. You can make this a short break or give the evening a little more room.',
+    choices: [
+      {
+        label: 'Play a couple of matches and stop there.',
+        response: 'The matches are close enough to be interesting. You leave the game while you are still enjoying it, rather than waiting until the fun has worn thin.',
+        flag: 'personal-gaming-balanced'
+      },
+      {
+        label: 'Try a mode or game you have not played before.',
+        response: 'The unfamiliar controls take a little getting used to. You make a few mistakes, learn something, and find yourself curious about trying again another day.',
+        flag: 'personal-gaming-explored'
+      },
+      {
+        label: 'Play casually and see where the evening goes.',
+        response: 'You stop checking the time for a while. The session becomes a comfortable stretch of play, and eventually you save, shut down and let the room go quiet.',
+        flag: 'personal-gaming-long-session'
+      }
+    ]
+  },
+  'cook-something': {
+    id: 'cook-something',
+    title: 'Make something for yourself',
+    text: 'The kitchen is quieter now. You wash your hands, check what is already in the fridge and decide not to make a production out of it. Nobody has asked you to cook. You just feel like making something yourself.',
+    choices: [
+      {
+        label: 'Make a simple omelette and toast.',
+        response: 'You keep the heat low, fold the omelette before it gets dry and toast the bread while the pan cools. It is simple, warm and entirely your own effort.',
+        flag: 'personal-cooking-omelette'
+      },
+      {
+        label: 'Prepare a small batch of upma.',
+        response: 'You take your time with the tempering and add the vegetables you can find. The kitchen smells familiar by the time you sit down with a bowl.',
+        flag: 'personal-cooking-upma'
+      },
+      {
+        label: 'Improvise with whatever is already available.',
+        response: 'The result is not quite a recipe, but it works. You clean the counter as you go and leave the kitchen a little tidier than you found it.',
+        flag: 'personal-cooking-improvised'
+      }
+    ]
+  },
+  'family-call': {
+    id: 'family-call',
+    title: 'Call home',
+    text: 'You pick up your phone and look at the family contacts. It has been a little while since you spoke properly. The call does not need a reason; sometimes it is enough to hear a familiar voice.',
+    choices: [
+      {
+        label: 'Call Amma — Lakshmi.',
+        response: 'She asks whether you have eaten, whether Ajji is making you rest enough, and whether you are going outside. Before you can answer the last question, she reminds you to drink water. You can hear the television in the background.',
+        flag: 'personal-call-lakshmi'
+      },
+      {
+        label: 'Call Appa — Raghav.',
+        response: 'He asks how the grandparents are doing and whether the town is treating you well. The conversation moves from practical details to a small story about something that happened at home. He says to call again when you have time.',
+        flag: 'personal-call-raghav'
+      },
+      {
+        label: 'Call Nandini.',
+        response: 'She answers with a question about what you have been doing all day. You tell her a little about the neighbourhood, and she asks for a photograph of the lake. She makes you promise not to send a blurry one.',
+        flag: 'personal-call-nandini'
+      },
+      {
+        label: 'Call Arjun.',
+        response: 'He is between things but stays on the call. He asks whether the old house still has the same stubborn gate, then tells you to send a picture if you find anything interesting. The conversation ends with an easy promise to talk again.',
+        flag: 'personal-call-arjun'
+      }
+    ]
+  },
+  'walk-lane': {
+    id: 'walk-lane',
+    title: 'A walk without an errand',
+    text: 'You step out onto the neighbourhood lane without deciding where to go. The walk has no task attached to it, and nobody is expecting you at the other end.',
+    choices: [
+      {
+        label: 'Take the longer loop past the older houses.',
+        response: 'You notice small changes you would normally pass: a freshly painted gate, a plant moved into the shade, a bicycle that has been repaired rather than replaced.',
+        flag: 'personal-walk-lane-long-loop'
+      },
+      {
+        label: 'Keep your phone in your pocket and look around.',
+        response: 'Without a screen in your hand, the lane feels busier than it did from the veranda. A delivery scooter passes, someone calls across a gate, and a dog chooses the warmest patch of road.',
+        flag: 'personal-walk-lane-present'
+      }
+    ]
+  },
+  'green-walk': {
+    id: 'green-walk',
+    title: 'A quiet walk beneath the trees',
+    text: 'The green path is cooler than the road. Water moves slowly through the narrow channel, and the leaves make a soft, uneven shade across the path.',
+    choices: [
+      {
+        label: 'Follow the water channel a little further.',
+        response: 'The channel bends behind a cluster of trees. You follow it until the path opens again, taking the longer way back without checking how far you have gone.',
+        flag: 'personal-walk-green-channel'
+      },
+      {
+        label: 'Stop and watch the light move through the leaves.',
+        response: 'You stand still long enough to notice the light shifting across the water. Nothing important happens. That is rather the point.',
+        flag: 'personal-walk-green-pause'
+      }
+    ]
+  },
+  'lake-walk': {
+    id: 'lake-walk',
+    title: 'A walk beside the lake',
+    text: 'The lake is quieter at this hour. A few people follow the path around the bank, while the water carries the changing colour of the sky.',
+    choices: [
+      {
+        label: 'Walk the longer stretch along the bank.',
+        response: 'You keep going past the usual turning point. The breeze picks up near the reeds, and by the time you turn back the walk has taken longer than you planned.',
+        flag: 'personal-walk-lake-long'
+      },
+      {
+        label: 'Sit for a while and watch the water.',
+        response: 'You find a place to sit and watch the small movements on the surface. The day does not suddenly become different, but you return to the path feeling a little less hurried.',
+        flag: 'personal-walk-lake-pause'
+      }
+    ]
+  }
+};
+
+export function getPersonalActivityEvent(activityId: string): PersonalActivityEvent | null {
+  return activities[activityId] ?? null;
+}
