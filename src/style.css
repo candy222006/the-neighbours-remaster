@@ -720,3 +720,37 @@
 .bakery-wallet strong{color:#f2d3a9;font:22px Georgia,serif}
 @media(max-width:680px){.bakery-scene{grid-template-columns:1fr}.bakery-menu{grid-template-columns:1fr 1fr}.bakery-counter{min-height:190px}}
 @media(max-width:420px){.bakery-menu{grid-template-columns:1fr}}
+
+
+/* Sahana Pharmacy: ordinary essentials, general product information and bag purchases. */
+.scene-pharmacy{background:linear-gradient(180deg,#b7c9c3 0%,#d6d7c6 56%,#8c9b8b 56%,#4b5c4e 100%)}
+.scene-pharmacy:before{content:"";position:absolute;left:17%;right:17%;bottom:25%;height:40%;border:8px solid #4d604f;background:repeating-linear-gradient(180deg,#b6c5a9 0 18%,#536e59 18% 21%,#c9d3b7 21% 39%,#536e59 39% 42%,#b6c5a9 42% 60%);box-shadow:0 14px 30px #0005}
+.pharmacy-modal{padding:clamp(8px,2vw,22px)}
+.pharmacy-interior{width:min(1040px,100%);max-height:92%;overflow:auto;padding:clamp(15px,2.5vw,25px);border:1px solid #b9d3b56b;background:linear-gradient(145deg,#25332c,#344238 58%,#202b25);box-shadow:0 22px 70px #0009;color:#e9ecdf}
+.pharmacy-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid #ffffff20}
+.pharmacy-header h2{margin:6px 0;color:#dce8d4;font:400 clamp(23px,3vw,34px) Georgia,serif}
+.pharmacy-header p{max-width:65ch;margin:0;color:#c4d0c0;font:13px/1.55 Georgia,serif}
+.pharmacy-header>button{border:0;background:none;color:#eee1d0;font-size:28px}
+.pharmacy-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(230px,.8fr);gap:14px;padding:16px 0}
+.pharmacy-shelves{padding:15px;border:1px solid #d6e1c744;background:linear-gradient(180deg,#8eaa91,#58755e 65%,#394d40 65%)}
+.pharmacy-shelf-label{display:block;margin-bottom:12px;padding:8px;border:1px solid #e0e8d4aa;background:#293b30;color:#e5ecd9;font-size:9px;font-weight:900;letter-spacing:.14em;text-align:center}
+.pharmacy-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.pharmacy-product{display:grid;gap:7px;align-content:start;padding:12px;border:1px solid #748c73;background:linear-gradient(145deg,#e6ead9,#cbd7c1);color:#344438;box-shadow:0 5px 12px #0003}
+.pharmacy-product>small{color:#648066;font-size:8px;font-weight:900;letter-spacing:.12em}
+.pharmacy-product>strong{font:16px Georgia,serif}
+.pharmacy-product>p{margin:0;color:#586d5a;font:11px/1.5 Georgia,serif}
+.pharmacy-product>button{padding:9px 8px;border:1px solid #4f6a55;background:#405c48;color:#eff5e7;font-size:8px;font-weight:900;letter-spacing:.1em}
+.pharmacy-product>button:disabled{opacity:.45}
+.pharmacy-counter{display:flex;flex-direction:column;gap:12px;padding:14px;border:1px solid #ffffff20;background:#ffffff08}
+.pharmacist-profile{display:flex;align-items:center;gap:11px}
+.pharmacist-avatar{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#8da98d;color:#f2f6e9;font:23px Georgia,serif}
+.pharmacist-profile strong{display:block;color:#dce8d4;font:17px Georgia,serif}
+.pharmacist-profile span{display:block;margin-top:3px;color:#becbb9;font-size:9px}
+.pharmacy-counter>p{margin:0;color:#d2ddcd;font:12px/1.6 Georgia,serif}
+.pharmacy-questions{display:grid;gap:7px;margin-top:auto}
+.pharmacy-questions button{padding:10px;border:1px solid #b4c9a977;background:#b4c9a90e;color:#e0ebd8;font-size:9px;text-align:left}
+.pharmacy-wallet{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid #ffffff20;background:#0002}
+.pharmacy-wallet span{color:#c1cfbd;font-size:8px;font-weight:900;letter-spacing:.12em}
+.pharmacy-wallet strong{color:#dce8d4;font:22px Georgia,serif}
+@media(max-width:680px){.pharmacy-layout{grid-template-columns:1fr}.pharmacy-menu{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.pharmacy-menu{grid-template-columns:1fr}.pharmacy-wallet{align-items:flex-start;flex-direction:column}}

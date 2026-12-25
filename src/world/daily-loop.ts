@@ -57,6 +57,7 @@ export const WORLD_ACTIVITIES: DailyActivity[] = [
   { id: 'browse-market', label: 'Browse the morning market', description: 'Vegetable sellers call out their prices beneath canvas awnings. You take your time looking through the seasonal produce.', locationId: 'market', periods: ['MORNING'] },
   { id: 'visit-store', label: 'Stop at Ravi Stores', description: 'The ceiling fan hums above the biscuit jars. Ravi uncle recognises you and asks how the grandparents are doing.', locationId: 'provision', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'visit-bakery', label: 'Stop at Kavya’s Bakery', description: 'Fresh trays are being brought out behind the glass counter. The smell of warm buns reaches the pavement.', locationId: 'bakery', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
+  { id: 'visit-pharmacy', label: 'Stop at Sahana Pharmacy', description: 'A quick stop for everyday essentials. Sahana is behind the counter and the shelves are neatly labelled.', locationId: 'pharmacy', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'tea-break', label: 'Have tea at the old junction', description: 'A steel tumbler arrives warm. The regulars are halfway through a discussion that began before you got there.', locationId: 'tea', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'green-walk', label: 'Walk beneath the trees', description: 'The green path follows a narrow water channel. The shade changes as the breeze moves through the branches.', locationId: 'green-path', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'square-visit', label: 'Spend time at the town square', description: 'A few people occupy the benches. The noticeboard carries fresh paper among older, sun-faded announcements.', locationId: 'square', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
@@ -68,6 +69,9 @@ const weekdays = WORLD_DAYS.slice(0, 5);
 const allDays = [...WORLD_DAYS];
 
 export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
+  { id: 'sahana-pharmacist', name: 'Sahana', role: 'Pharmacist', activity: 'Arranging everyday essentials and checking the shelves', locationId: 'pharmacy', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'sahana-pharmacist', name: 'Sahana', role: 'Pharmacist', activity: 'Helping customers find products and read packaging', locationId: 'pharmacy', status: 'around', days: allDays, periods: ['AFTERNOON'] },
+  { id: 'sahana-pharmacist', name: 'Sahana', role: 'Pharmacist', activity: 'Checking stock and preparing to close the counter', locationId: 'pharmacy', status: 'busy', days: allDays, periods: ['EVENING'] },
   { id: 'kavya-baker', name: 'Kavya', role: 'Baker', activity: 'Arranging the fresh morning trays and checking the ovens', locationId: 'bakery', status: 'around', days: allDays, periods: ['MORNING'] },
   { id: 'kavya-baker', name: 'Kavya', role: 'Baker', activity: 'Serving customers and preparing the next small batch', locationId: 'bakery', status: 'around', days: allDays, periods: ['AFTERNOON'] },
   { id: 'kavya-baker', name: 'Kavya', role: 'Baker', activity: 'Wiping down the counter and packing the last orders', locationId: 'bakery', status: 'busy', days: allDays, periods: ['EVENING'] },
