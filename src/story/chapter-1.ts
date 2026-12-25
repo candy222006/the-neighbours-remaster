@@ -1527,6 +1527,87 @@ export const chapterOneStory: Story = {
     locationId: 'green-path',
     day: 'TUESDAY',
     period: 'AFTERNOON',
-    text: 'By the time I reach the end of the path, the town has settled into its ordinary afternoon rhythm. Yesterday’s work is moving along without needing me to supervise it, and Meera has her own work to finish. It is a small thing to learn about a place: people can let you into a moment without rearranging their whole day around you.'
+    text: 'By the time I reach the end of the path, the town has settled into its ordinary afternoon rhythm. Yesterday’s work is moving along without needing me to supervise it, and Meera has her own work to finish. It is a small thing to learn about a place: people can let you into a moment without rearranging their whole day around you.',
+    choices: [{ label: 'Let Tuesday settle and see what tomorrow brings.', next: 'wednesday-week-two-start' }]
+  },
+  'wednesday-week-two-start': {
+    speaker: 'Narration',
+    background: 'living-room',
+    effect: 'breeze',
+    day: 'WEDNESDAY',
+    period: 'MORNING',
+    next: 'wednesday-week-two-breakfast',
+    text: 'Wednesday arrives quietly. The ceiling fan turns above the breakfast table, and Ajji has already put out coffee. I am beginning to recognise the small sounds of the house: Ajja folding his newspaper, the gate latch outside, and the pressure cooker settling in the kitchen.'
+  },
+  'wednesday-week-two-breakfast': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'WEDNESDAY',
+    period: 'MORNING',
+    next: 'wednesday-week-two-walk',
+    text: '“Ananya was here yesterday evening,” Ajji says while clearing the cups. “She had some work to finish, but she stopped for a minute. Very busy these days, apparently.” Ajja looks over his paper. “Interior design work. Clients keep changing their minds after choosing everything.” He says it with the calm certainty of someone who has never had to present a colour palette.'
+  },
+  'wednesday-week-two-walk': {
+    speaker: 'Narration',
+    background: 'morning-lane',
+    effect: 'breeze',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-week-two-ananya-work',
+    text: 'Later, I take the lane towards the quieter end of the neighbourhood. A delivery scooter passes, someone is rinsing a front step, and the smell of fresh paint drifts from a house being renovated. At Ananya’s gate, a few large sample boards are propped safely against the wall.'
+  },
+  'wednesday-week-two-ananya-work': {
+    speaker: 'Ananya',
+    background: 'ananya-garden',
+    locationId: 'ananya',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    text: 'Ananya is on the veranda with a folded floor plan and several tile samples spread across a low table. “Morning. I’m trying to make a decision before the client changes the brief again.” She holds two samples side by side, one pale and cool, the other warmer with a faint grain. “I have looked at these for so long that they have started looking identical.”',
+    choices: [
+      { label: 'Give her an honest first impression of the two samples.', next: 'wednesday-week-two-ananya-opinion', effects: [{ character: 'ananya', changes: { trust: 1 }, memory: 'Candy gave Ananya an honest first impression of two material samples.' }] },
+      { label: 'Ask how she decides what will work in a room.', next: 'wednesday-week-two-ananya-process', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Ananya explained how she considers light, use and texture when choosing materials.' }] }
+    ]
+  },
+  'wednesday-week-two-ananya-opinion': {
+    speaker: 'Ananya',
+    background: 'ananya-garden',
+    locationId: 'ananya',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-week-two-ananya-close',
+    text: 'She studies the samples again after hearing me out. “That is useful, actually. The warmer one looks better on its own, but the room gets very little direct sunlight. I need to test it there before I decide.” She sets it aside rather than treating my opinion as a verdict. “Thanks. Fresh eyes, as advertised.”'
+  },
+  'wednesday-week-two-ananya-process': {
+    speaker: 'Ananya',
+    background: 'ananya-garden',
+    locationId: 'ananya',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-week-two-ananya-close',
+    text: '“Light first, then how the room is actually used, then texture,” she says. “A beautiful surface that becomes a headache to maintain is not a good choice for a family. And a sample under this veranda light can look completely different inside.” She taps the floor plan. “The job is less about picking pretty things and more about making them work together.”'
+  },
+  'wednesday-week-two-ananya-close': {
+    speaker: 'Ananya',
+    background: 'ananya-garden',
+    locationId: 'ananya',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    next: 'wednesday-week-two-wrap',
+    text: 'Ananya stacks the samples and checks a message. “I should get back to this before the client calls again. See you around, Candy.” It is an easy goodbye, not a promise to meet later. Her attention returns to the floor plan as I step back through the gate.'
+  },
+  'wednesday-week-two-wrap': {
+    speaker: 'Narration',
+    background: 'morning-lane',
+    day: 'WEDNESDAY',
+    period: 'AFTERNOON',
+    next: 'wednesday-week-two-close',
+    text: 'The rest of the afternoon is mine. Ananya has her client to think about, Meera has photographs to deliver, and Devika has her own work waiting. Their lives keep moving whether I happen to cross their paths or not. Somehow that makes each conversation feel more real.'
+  },
+  'wednesday-week-two-close': {
+    speaker: 'Narration',
+    background: 'living-room',
+    day: 'WEDNESDAY',
+    period: 'NIGHT',
+    text: 'At dinner, Ajji asks whether I went out. I tell her I ran into Ananya and saw the samples she was working with. “ಅವಳ ಕೆಲಸ ಚೆನ್ನಾಗಿರುತ್ತೆ,” Ajji says. “She takes it seriously.” The house settles around us, and another ordinary day becomes part of what I know about this place.'
   }
 };
