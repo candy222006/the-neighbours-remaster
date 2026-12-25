@@ -55,7 +55,7 @@ test('Meera’s photo essay storyline carries privacy choices into its final out
   assert.match(third.text, /replaced the uncertain portrait/);
   assert.match(third.choices.find(choice => choice.effects.some(effect => effect.flag === 'meera-arc-crossed-boundary')).response, /I would notice/);
 
-  const endingFlags = [...thirdFlags, 'meera-arc-3-complete', 'meera-arc-consent-first'];
+  const endingFlags = [...thirdFlags.filter(flag => flag !== 'meera-arc-location-help' && flag !== 'saturday-contribution-meera'), 'meera-arc-3-complete', 'meera-arc-consent-first'];
   const ending = arc.getMeeraArcEvent('THURSDAY', 'EVENING', 'tea', endingFlags, stats);
   assert.equal(ending.id, 'meera-arc-ending');
   assert.equal(ending.ending, 'trusted-friend');
