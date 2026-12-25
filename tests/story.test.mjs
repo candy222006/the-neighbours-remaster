@@ -165,6 +165,55 @@ test('Ananya’s free-roam storyline remembers earlier choices and reaches disti
   assert.equal(arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-complete'], stats), null);
 });
 
+test('Candy can spend personal time on the computer, games, cooking, walks and family calls', async () => {
+  const source = await readFile(new URL('../src/world/personal-activities.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const personal = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const ids = ['computer-time', 'gaming-time', 'cook-something', 'family-call', 'walk-lane', 'green-walk', 'lake-walk'];
+  for (const id of ids) {
+    const event = personal.getPersonalActivityEvent(id);
+    assert.ok(event, 'missing personal activity ' + id);
+    assert.ok(event.text.length > 100, id + ' should have a complete scene');
+    assert.ok(event.choices.length >= 2, id + ' should offer meaningful options');
+    assert.ok(event.choices.every(choice => choice.response.length > 35 && choice.flag));
+  }
+  const calls = personal.getPersonalActivityEvent('family-call');
+  assert.deepEqual(calls.choices.map(choice => choice.flag), [
+    'personal-call-lakshmi', 'personal-call-raghav', 'personal-call-nandini', 'personal-call-arjun'
+  ]);
+  assert.match(calls.choices[0].response, /Ajji/);
+  assert.match(calls.choices[2].response, /lake/);
+});
+
+test('personal activities are available only at sensible places and times', async () => {
+  const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { LocationId } from '../story/types';", '');
+  const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const afternoonHome = world.activitiesAt('home', 'AFTERNOON', []);
+  assert.ok(afternoonHome.some(activity => activity.id === 'computer-time'));
+  assert.ok(afternoonHome.some(activity => activity.id === 'cook-something'));
+  assert.ok(!afternoonHome.some(activity => activity.id === 'gaming-time'));
+  const eveningHome = world.activitiesAt('home', 'EVENING', []);
+  assert.ok(eveningHome.some(activity => activity.id === 'gaming-time'));
+  assert.ok(eveningHome.some(activity => activity.id === 'family-call'));
+  assert.ok(world.activitiesAt('home', 'MORNING', []).every(activity => !['computer-time', 'gaming-time', 'family-call'].includes(activity.id)));
+  assert.ok(world.activitiesAt('green-path', 'MORNING', []).some(activity => activity.id === 'green-walk'));
+});
+
+test('personal activity choices save their result and advance the daily clock', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getPersonalActivityEvent\(activity\.id\)/);
+  assert.match(main, /openPersonalActivity\(personalEvent\)/);
+  assert.match(main, /id="personal-activity-modal"/);
+  assert.match(main, /state\.flags\.push\(choice\.flag\)/);
+  assert.match(main, /state\.history\.push\(choice\.response\)/);
+  assert.match(main, /state\.world = advanceWorldTime\(state\.world\)/);
+});
+
 test('daily life engine cycles through four periods and rolls into a new week', async () => {
   const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
