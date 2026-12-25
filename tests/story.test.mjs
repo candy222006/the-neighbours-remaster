@@ -178,7 +178,8 @@ test('Thursday and Friday optional conversations preserve believable neighbour b
   assert.ok(story['thursday-devika-work'], 'Devika should have an optional work conversation');
   assert.equal(story['thursday-devika-work'].next, 'thursday-devika-close');
   assert.ok(story['friday-garden-ananya'], 'the Friday garden route should include a brief independent neighbour beat');
-  assert.equal(story['friday-garden-ananya'].next, 'friday-noticeboard');
+  assert.ok(story['friday-garden-ananya'].choices?.some(choice => choice.next === 'friday-ananya-work'));
+  assert.equal(story['friday-ananya-work'].next, 'friday-noticeboard');
 });
 
 test('Friday Ananya work conversation carries a specific Sunday callback', () => {
@@ -223,7 +224,7 @@ test('Sunday family and solo outings get distinct scenes before converging at th
 
 
 test('Sunday callbacks are unlocked only by the matching Saturday contribution', () => {
-  const callbacks = story['sunday-evening'].choices.filter(choice => choice.requiresFlag);
+  const callbacks = story['sunday-evening'].choices.filter(choice => choice.requiresFlag?.startsWith('saturday-contribution-'));
   const expected = [
     ['saturday-contribution-ananya', 'sunday-callback-ananya'],
     ['saturday-contribution-meera', 'sunday-callback-meera'],
