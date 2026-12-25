@@ -1196,7 +1196,10 @@ $('#menu-save-slots-button').addEventListener('click', () => {
 $('#title-settings-button').addEventListener('click', () => { $('#settings-modal').hidden = false; });
 $('#credits-button').addEventListener('click', () => { $('#credits-modal').hidden = false; });
 $('#menu-button').addEventListener('click', () => {
-  if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) $('#menu-modal').hidden = false;
+  if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
+    if (isTyping) finishDialogueText();
+    $('#menu-modal').hidden = false;
+  }
 });
 $('#resume-button').addEventListener('click', () => { $('#menu-modal').hidden = true; });
 $('#menu-save-button').addEventListener('click', () => save());
@@ -1382,7 +1385,10 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
     const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
     if (openModal) { openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
-    else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) $('#menu-modal').hidden = false;
+    else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
+      if (isTyping) finishDialogueText();
+      $('#menu-modal').hidden = false;
+    }
   }
 });
 loadUserSettings();
