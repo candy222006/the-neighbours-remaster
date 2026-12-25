@@ -454,7 +454,7 @@ function renderPhoneCamera(): void {
   container.innerHTML = '';
   const context = getCurrentPhonePhotoContext();
   const preview = document.createElement('div');
-  preview.className = 'phone-camera-preview scene-' + context.background;
+  preview.className = 'phone-camera-preview scene-art scene-' + context.background;
   const label = document.createElement('span');
   label.textContent = 'LIVE VIEW · ' + context.title.toUpperCase();
   preview.append(label);
@@ -512,7 +512,7 @@ function renderPhoneGallery(): void {
     const card = document.createElement('article');
     card.className = 'phone-gallery-card';
     const image = document.createElement('div');
-    image.className = 'phone-gallery-image scene-' + photo.background;
+    image.className = 'phone-gallery-image scene-art scene-' + photo.background;
     const title = document.createElement('strong');
     title.textContent = photo.title;
     const caption = document.createElement('p');
