@@ -34,8 +34,8 @@ export type InteractionAction = {
 };
 
 export type InteractionContext = {
-  day: WorldDay;
-  period: WorldPeriod;
+  day?: WorldDay;
+  period?: WorldPeriod;
   flags: string[];
 };
 

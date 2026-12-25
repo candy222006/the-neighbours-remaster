@@ -1,4 +1,5 @@
 import type { EconomyState, StoreItem } from './types';
+import { performInteraction } from '../world/interactions';
 
 export const raviStoreItems: StoreItem[] = [
   { id: 'parle-g', name: 'Parle-G biscuits', price: 10, category: 'snack' },
@@ -24,17 +25,42 @@ export function purchaseStoreItem(
   state: EconomyState,
   itemId: string,
   quantity = 1
-): { ok: true; state: EconomyState } | { ok: false; reason: 'unknown-item' | 'invalid-quantity' | 'insufficient-funds'; state: EconomyState } {
+): { ok: true; state: EconomyState } | { ok: false; reason: 'unknown-item' | 'invalid-quantity' | 'insufficient-funds' | 'invalid-state'; state: EconomyState } {
   const item = raviStoreItems.find(candidate => candidate.id === itemId);
   if (!item) return { ok: false, reason: 'unknown-item', state };
   if (!Number.isSafeInteger(quantity) || quantity < 1 || quantity > 99) {
     return { ok: false, reason: 'invalid-quantity', state };
   }
-  const total = item.price * quantity;
-  if (state.wallet < total) return { ok: false, reason: 'insufficient-funds', state };
 
-  const wallet = state.wallet - total;
-  const inventory = { ...state.inventory, [item.id]: (state.inventory[item.id] ?? 0) + quantity };
+  const total = item.price * quantity;
+  const interaction = performInteraction(
+    {
+      id: 'ravi-store-purchase:' + item.id,
+      kind: 'buy',
+      label: 'Buy ' + item.name,
+      moneyCost: total,
+      effects: [{ inventory: { itemId: item.id, delta: quantity } }],
+      resultText: quantity === 1 ? item.name + ' added to your bag.' : quantity + ' × ' + item.name + ' added to your bag.'
+    },
+    { flags: [] },
+    {
+      wallet: state.wallet,
+      timeUnits: 0,
+      inventory: state.inventory,
+      flags: [],
+      objectStates: {},
+      completedActions: []
+    }
+  );
+
+  if (!interaction.ok) {
+    return {
+      ok: false,
+      reason: interaction.reason === 'You do not have enough money.' ? 'insufficient-funds' : 'invalid-state',
+      state
+    };
+  }
+
   const transaction = {
     id: 'purchase-' + (state.transactions.length + 1),
     kind: 'purchase' as const,
@@ -42,11 +68,15 @@ export function purchaseStoreItem(
     description: quantity === 1 ? item.name : quantity + ' × ' + item.name,
     itemId: item.id,
     quantity,
-    balanceAfter: wallet
+    balanceAfter: interaction.state.wallet
   };
   return {
     ok: true,
-    state: { wallet, inventory, transactions: [...state.transactions, transaction].slice(-MAX_TRANSACTIONS) }
+    state: {
+      wallet: interaction.state.wallet,
+      inventory: interaction.state.inventory,
+      transactions: [...state.transactions, transaction].slice(-MAX_TRANSACTIONS)
+    }
   };
 }
 
