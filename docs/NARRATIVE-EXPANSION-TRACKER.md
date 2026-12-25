@@ -137,3 +137,19 @@ The current length test is an early floor, not the final acceptance target. Befo
 - Added restrained, distinct relationship effects and a persistent memory for the client-work conversation; no branch forces intimacy or makes Meera's work secondary to Candy.
 - Added regression coverage for the three routes, their destinations, content depth and relationship effects.
 - Verification: GitHub Actions run [51770384508](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51770384508) completed successfully: **40 tests passed**, TypeScript/build checks passed, and the production build completed.
+
+
+## Long-form campaign planning — 26 December 2026
+
+A new production proposal is under review in [PR #41 — Plan the long-form Neighbours narrative campaign](https://github.com/candy222006/the-neighbours-remaster/pull/41), in `docs/LONGFORM-NARRATIVE-CAMPAIGN.md`. It establishes a multi-chapter direction beyond the existing seven-day Chapter One, a two-week Chapter Two concept, independent ensemble trajectories, cross-character continuity rules, honest playtime accounting and production gates. This is a proposal only; no new chapter is playable and no new canon is locked.
+
+### Measurement reconciliation required
+
+This tracker still contains the earlier 142-beat / 7,947-total-word / 6,098-longest-route snapshot. The current Chapter One script separately reports approximately 23,170 authored words across branches and a 12,144-word longest route. These figures conflict and must not be blended or selectively quoted. The script's figures are the newer stated snapshot, but both need to be reproduced from the current executable scene graph and route-analysis tests before either is treated as verified. Preserve the older figures as historical context; replace the current headline metrics only after a fresh reproducible audit.
+
+### Next work
+
+1. Recalculate Chapter One route counts from current source and reconcile this tracker with the script's measurement note.
+2. Review and reconcile open PR #26 (Ananya's six-room home) against current main; do not assume it is merged or safe to merge without inspecting the full diff and CI.
+3. Complete the outstanding clean-save and migrated-save manual checks for Lakshmi/Nandini calls.
+4. Write Chapter Two as a separate script and implementation plan after the above gates; do not extend Chapter One's seven-day route.
