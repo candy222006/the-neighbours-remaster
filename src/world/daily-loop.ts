@@ -10,6 +10,7 @@ export type WorldState = {
   week: number;
   periodIndex: number;
   locationId: LocationId;
+  started: boolean;
 };
 
 export type DailyActivity = {
@@ -39,7 +40,8 @@ export const DEFAULT_WORLD_STATE: WorldState = {
   dayIndex: 0,
   week: 1,
   periodIndex: 0,
-  locationId: 'home'
+  locationId: 'home',
+  started: false
 };
 
 export const WORLD_ACTIVITIES: DailyActivity[] = [
@@ -94,7 +96,8 @@ export function normalizeWorldState(value: unknown): WorldState {
     dayIndex: Number.isSafeInteger(candidate.dayIndex) && (candidate.dayIndex as number) >= 0 ? candidate.dayIndex as number : 0,
     week: Number.isSafeInteger(candidate.week) && (candidate.week as number) > 0 ? candidate.week as number : 1,
     periodIndex: Number.isSafeInteger(candidate.periodIndex) && (candidate.periodIndex as number) >= 0 && (candidate.periodIndex as number) < WORLD_PERIODS.length ? candidate.periodIndex as number : 0,
-    locationId: validLocation ? candidate.locationId as LocationId : 'home'
+    locationId: validLocation ? candidate.locationId as LocationId : 'home',
+    started: candidate.started === true
   };
 }
 
