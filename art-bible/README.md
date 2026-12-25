@@ -1,8 +1,9 @@
 # Art Bible
 
-Store approved visual references and the records needed to keep the game's art consistent.
+Store visual references and the records needed to keep the game's art consistent. Source-quality artwork lives here; only approved, optimized runtime copies belong in `public/images/`.
 
 ## Categories
+
 - `world/` — world style anchor, geography and landscape.
 - `town/` — town overview, streets and public spaces.
 - `neighbourhood/` — six-home layout, roads, gardens and shared spaces.
@@ -11,7 +12,16 @@ Store approved visual references and the records needed to keep the game's art c
 - `characters/` — identity, proportions, wardrobe, expressions and poses.
 - `atmosphere/` — weather, time of day, lighting and seasonal variation.
 
+Existing legacy background files currently remain in this directory's root to avoid breaking references. Do not move or rename them until all code and documentation references have been checked.
+
+## Production records
+
+- [Asset register](ASSET-REGISTER.md) — existing files, ownership, review status and upload conventions.
+- [Neighbourhood continuity and scene map](neighbourhood/CONTINUITY-AND-SCENE-MAP.md) — persistent location rules, connected views and interaction contract.
+- [Grandparents' home location record](locations/RAO-GRANDPARENTS-HOME.md) — proposed layout, fixed orientation and required camera views.
+
 ## Asset record
+
 Every approved asset should have a stable asset ID and filename, subject/category, reference source, visual specification and continuity notes, generation model or production method, approval status, and intended in-game use/target dimensions.
 
-Do not treat a generated image as canon until it has been reviewed and approved.
+Do not treat a generated image as canon until it has been reviewed and approved. An image being present in the repository is not the same as approval for runtime use.
