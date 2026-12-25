@@ -1354,3 +1354,15 @@ The current executable scene graph contains approximately **23,170 authored scen
 
 **Executable scene source:** `src/story/chapter-1.ts`  
 **Status:** Expanded draft; not yet playtested or locked.
+
+
+### Reproducible source audit — 26 December 2026
+
+A route-measurement test was added to the project test suite in PR #41 and passed GitHub Actions run [51865834704](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51865834704). Its explicit counting definition is: all beat text, all choice labels and all choice responses; route lengths follow the executable graph's `next` and choice destinations.
+
+- 258 story beats.
+- 23,302 words across all branches.
+- 5,486 words on the shortest complete route.
+- 10,283 words on the longest complete route.
+
+This replaces the earlier approximate 23,170 / 12,144 note as the current reproducible measurement. The earlier values are retained above as historical estimates. The audit excludes exploration copy, interface time and free-roam activity. At 150 words per minute, the longest graph route is about 69 minutes of reading; this is not a measured playthrough duration. Chapter One remains the seven-day opening, not the full campaign.
