@@ -1331,6 +1331,15 @@ The first-pass screenplay above has been expanded in the executable scene graph.
 - Each neighbour's Sunday visit can branch into a second personal conversation, with choices that return to the shared closing scene.
 - These scenes return naturally to the Sunday closing conversation; they do not create a separate ending.
 
+
+### Additional family and homecoming scenes — 26 December 2026
+
+- Friday's individual video calls with Nandini and Lakshmi now have fuller follow-up scenes. Nandini's course conversation can branch into her reasons for wanting a project of her own or a practical first step; her lighter sibling-banter route also has its own room-tour scene.
+- Lakshmi's call can continue into her evening walks and friendship with a neighbour, or into a closer look at the guest room and its small family memories.
+- Tuesday, Wednesday and Thursday now return to the grandparents' home with distinct conversations about local routines, Meera's photography, the old walking path, small household repairs, cooking and what makes a considerate neighbour.
+- Saturday's gathering now has a family dinner follow-up, with separate routes into the grandparents' garden memories or their observations of Ananya, Meera and Devika.
+- These additions remain ordinary, character-led moments. They do not create a crisis or turn the family into exposition devices.
+
 ### Continuity and presentation corrections
 
 - Ananya's Week Three and Week Four dialogue no longer contains double-escaped newline sequences that could display as literal `\\n` text.
@@ -1341,7 +1350,7 @@ The first-pass screenplay above has been expanded in the executable scene graph.
 
 The target remains **2–3 hours for a normal first playthrough of Week One**, with **5–6 hours** for a player who explores thoroughly, follows optional conversations and revisits branches.
 
-The current executable scene graph contains approximately **19,600 authored scene words across all branches**. The longest first-playthrough route is about **10,100 words**, before counting choice responses, UI pacing, scene transitions and exploration. At 150–100 words per minute, that is roughly 67–101 minutes of uninterrupted reading on that route. This is not a playtest result, but it gives us a defensible content baseline for the 2–3 hour target once dialogue pacing and choices are included. A measured playthrough is still needed to establish the real duration.
+The current executable scene graph contains approximately **23,170 authored scene words across all branches**. Automated route analysis measures the longest first-playthrough path at approximately **12,144 words**, including the selected choice labels but not interface time or free exploration. At 100 words per minute, that route represents about two hours of reading; at 150 words per minute, about 81 minutes. Scene transitions, character schedules, optional interactions and player pacing add time, but the actual 2–3 hour duration remains unverified until a representative playthrough is timed. The 5–6 hour exploration target is still a stretch goal, not a measured result.
 
 **Executable scene source:** `src/story/chapter-1.ts`  
 **Status:** Expanded draft; not yet playtested or locked.
