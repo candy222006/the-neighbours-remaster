@@ -2360,6 +2360,21 @@ function renderHomeExploration(): void {
   $('#home-room-title').textContent = room.title;
   $('#home-room-subtitle').textContent = room.subtitle;
   $('#home-room-description').textContent = room.description;
+  const homeStory = $('#neighbour-home-story');
+  homeStory.innerHTML = '';
+  const day = currentWorldDay(state.world);
+  const period = currentWorldPeriod(state.world);
+  const residentsHere = peopleAt(day, period, 'home', state.flags, state.world.dayIndex);
+  const storyEvent = getCharacterArcEvent(day, period, 'home', state.flags, state.relationships, state.world.week);
+  if (storyEvent && residentsHere.some(person => person.id === storyEvent.character && person.status === 'around')) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'home-story-button';
+    storyButton.textContent = 'STORY MOMENT · ' + storyEvent.speaker.toUpperCase() + ' — ' + storyEvent.title;
+    storyButton.addEventListener('click', () => openCharacterArc(storyEvent));
+    homeStory.append(storyButton);
+    homeStory.hidden = false;
+  } else homeStory.hidden = true;
   const navigation = $('#home-room-nav');
   navigation.innerHTML = '';
   for (const candidate of HOME_ROOMS) {
@@ -2895,6 +2910,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
         save(true);
         renderDailyLife();
         if (activeNeighbourVisit) renderNeighbourHomeExploration();
+        else if (!$('#home-exploration-modal').hidden) renderHomeExploration();
       });
       choices.append(continueButton);
     });
