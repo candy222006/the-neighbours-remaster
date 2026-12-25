@@ -1528,3 +1528,22 @@ test('every Week One scene target exists and every authored scene is reachable',
   const unreachable = Object.keys(story).filter(id => !visited.has(id));
   assert.deepEqual(unreachable, [], 'Week One contains scenes that cannot be reached from arrival: ' + unreachable.join(', '));
 });
+
+
+test('daily-life home opens a room explorer with contextual object actions', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const rooms = await readFile(new URL('../src/world/home-rooms.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="home-exploration-modal"/);
+  assert.match(main, /id="home-room-nav"/);
+  assert.match(main, /id="home-room-hotspots"/);
+  assert.match(main, /function openHomeExploration\(/);
+  assert.match(main, /function renderHomeExploration\(/);
+  assert.match(main, /function performHomeAction\(/);
+  assert.match(main, /EXPLORE THE HOUSE/);
+  assert.match(main, /openPersonalActivity\(event\)/);
+  assert.match(main, /renderPhone\(\)/);
+  assert.match(main, /state\.world = advanceWorldTime\(state\.world\)/);
+  for (const room of ['The living room', 'The kitchen', 'The veranda', 'Candy’s bedroom']) {
+    assert.ok(rooms.includes(room), 'missing home room: ' + room);
+  }
+});
