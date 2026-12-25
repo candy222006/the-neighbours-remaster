@@ -71,7 +71,7 @@ Implemented or partially implemented foundations include:
 
 Use current source and roadmap for exact details. This list is a compact orientation, not a complete inventory.
 
-## 5. Current blocker — first task
+## 5. Resolved CI issue — retained as debugging history
 
 ### Latest known CI failure
 
@@ -105,7 +105,7 @@ The next CI attempt passed `tests/neighbour-homes.test.mjs` but still failed `te
 - The same workflow completed the TypeScript/Vite production build successfully.
 - The PR added `AGENTS.md`, this handoff file, a README pointer, the neighbour-home source string corrections and robust Base64 module loading in both neighbour-home test files.
 
-The push-triggered verification for the merge commit should still be checked during the next startup; the PR verification is already green.
+The push-triggered verification for the merge commit `6b35488e983e2e677604dc01c9f1e93d1cda49b8` also completed successfully. The handoff-only follow-up commit should be checked normally on the next startup.
 
 ## 6. Next substantive development task — current priority
 
@@ -135,11 +135,11 @@ Before editing, search all uses of `NeighbourHouseId`, home IDs, the six-home as
 
 ## 7. Pull requests and branches — last checked
 
-Open PRs at last audit:
-- PR #26 — `Add Ananya’s enterable six-room home`, branch `feat/ananya-enterable-home-v2`, base `main`. Not merged at last check; inspect its latest state and diff before touching overlapping files.
-- Draft PR #1 — `Add environment continuity and asset production records`, branch `art/environment-continuity`. Not merged at last check; asset hold still applies.
+Open PRs confirmed on 26 December 2026:
+- PR #26 — `Add Ananya’s enterable six-room home`, branch `feat/ananya-enterable-home-v2`, base `main`. Still open, but based on an older main SHA and incompatible with the newer seven-room home-content/visit model. Do not merge as-is; port its useful runtime visit-gate/journal ideas into current architecture, then supersede/close it after review.
+- Draft PR #1 — `Add environment continuity and asset production records`, branch `art/environment-continuity`. Still open as draft; do not inspect or integrate user artwork while the asset hold remains active.
 
-PRs #27, #28 and #29 were previously reported merged into main. Reconfirm against current GitHub state.
+PR #30 (handoff + CI repair) is merged. PRs #27, #28 and #29 (home registry foundation, visit lifecycle, test-loader fix) are also confirmed merged. PR #25 is closed and unmerged; it is an earlier superseded attempt at the same Ananya-home work.
 
 ## 8. Asset hold and Android boundary
 
