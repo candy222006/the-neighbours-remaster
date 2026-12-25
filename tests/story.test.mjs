@@ -12,6 +12,21 @@ const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer
 const story = chapterOneStory;
 const ids = Object.keys(story);
 
+test('Monday family conversations and Friday personal time are fully connected', () => {
+  assert.ok(story['arrival-coffee-chat'].choices.some(choice => choice.next === 'arrival-grandfather-memory'));
+  assert.ok(story['arrival-kitchen'].choices.some(choice => choice.next === 'arrival-grandmother-memory'));
+  assert.equal(story['arrival-grandfather-memory'].choices.length, 2);
+  assert.equal(story['arrival-grandmother-memory'].choices.length, 2);
+  for (const id of ['arrival-grandfather-house', 'arrival-grandfather-family', 'arrival-grandmother-routine', 'arrival-grandmother-help']) {
+    assert.equal(story[id].next, 'veranda-evening');
+    assert.ok(story[id].text.length > 350);
+  }
+  assert.equal(story['friday-end'].choices[1].next, 'friday-personal-evening');
+  assert.equal(story['friday-personal-evening'].choices.length, 2);
+  assert.equal(story['friday-personal-notebook'].next, 'saturday-morning');
+  assert.equal(story['friday-personal-veranda'].next, 'saturday-morning');
+});
+
 test('Week One gives Ananya, Meera and Devika optional personal scenes', () => {
   const required = [
     'tuesday-ananya-garden-chat', 'tuesday-ananya-work-chat', 'tuesday-ananya-personal-life',
