@@ -1602,3 +1602,19 @@ test('bakery is enterable from daily life and town map with a persistent order a
   assert.ok(registry.includes('Kavya’s Bakery'));
   assert.match(registry, /id: 'bakery'.*access: 'enterable'/);
 });
+
+
+test('pharmacy is enterable from daily life and town map with wallet-checked bag purchases', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const registry = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="pharmacy-modal"/);
+  assert.match(main, /function renderPharmacy\(/);
+  assert.match(main, /function answerPharmacyQuestion\(/);
+  assert.match(main, /result\.activity\.id === 'visit-pharmacy'/);
+  assert.match(main, /selectedMapLocation === 'pharmacy'/);
+  assert.match(main, /recordExpense\(state\.economy, product\.price/);
+  assert.match(main, /inventory:\s*\{[\s\S]*\[product\.id\]/);
+  assert.match(main, /PHARMACY_PRODUCTS\.find\(candidate => candidate\.id === id\)/);
+  assert.ok(registry.includes('Sahana Pharmacy'));
+  assert.match(registry, /id: 'pharmacy'.*access: 'enterable'/);
+});
