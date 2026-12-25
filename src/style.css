@@ -884,3 +884,5 @@
 .phone-gallery-card>p{margin:0;color:#bfc8b8;font:11px/1.45 Georgia,serif}
 .phone-gallery-card>small{color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.1em}
 @media(max-width:540px){.phone-gallery-grid{grid-template-columns:1fr}.phone-camera-preview{min-height:200px}}
+
+.phone-camera-preview.scene-art,.phone-gallery-image.scene-art{position:relative;inset:auto;width:100%;height:auto;pointer-events:auto;transform:none;animation:none}
