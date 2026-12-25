@@ -177,7 +177,7 @@ const ananyaHome: NeighbourHome = {
       hotspots: [
         {
           id: 'children-toys',
-          label: 'The children's things',
+          label: 'The children’s things',
           description:
             'Toys, books or a half-finished activity that suggest what the children have been doing recently.',
           actions: ['look', 'play']
