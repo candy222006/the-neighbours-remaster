@@ -19,7 +19,7 @@ The opening establishes the arrival, home, town and residents naturally. Backgro
 ## Core pillars
 ### Exploration
 - Move between meaningful neighbourhood locations.
-- Inspect environmental details and interactive objects.
+- Inspect environmental details and interactive objects. Objects have no permanent hotspot markers; a touch gives restrained visual feedback, such as a soft tint or brief highlight, before the contextual interaction opens.
 - Discover shops, paths, parks, gathering places and homes as access becomes available.
 - Let locations change with time, weather and local activity.
 
@@ -43,6 +43,13 @@ The opening establishes the arrival, home, town and residents naturally. Backgro
 
 ### Character-led narrative
 Chapter 1 introduces the home, neighbourhood and core cast over seven days, Monday through Sunday. This is a planning framework, not a requirement to force a major event into every day.
+
+### Chapter 1 act structure
+- **Act I — Arrival (Monday):** settle into the grandparents’ home, establish family rhythms and begin noticing the neighbourhood.
+- **Act II — Familiar Faces (Tuesday–Thursday):** discover everyday town spaces and meet neighbours gradually, with optional encounters that respect their independent schedules.
+- **Act III — A Place in the Neighbourhood (Friday–Sunday):** encounter the community activity, choose whether and how to participate, and close the first week with a satisfying sense of belonging without forcing instant intimacy.
+
+Chapter 1 ends on Sunday night. No second-week scenes are part of its playable route.
 
 ## Relationship model
 Track distinct dimensions where useful:
