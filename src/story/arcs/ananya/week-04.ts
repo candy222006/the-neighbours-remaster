@@ -28,17 +28,17 @@ export function getAnanyaWeekFour(c: ArcContext): AnanyaEvent | null {
 
   if (!has(f, 'ananya-ch1-w4-tea-complete')) {
     if (!sceneReady(c, 4, 'FRIDAY', 'EVENING', 'tea')) return null;
-    const callback = has(f, 'ananya-ch1-w4-hobby')
-      ? 'She has a tiny thread bracelet tied around her wrist. “The sun is finished. I am not showing you the bird yet.”'
+    const scene = has(f, 'ananya-ch1-w4-hobby')
+      ? 'She has a tiny thread bracelet tied around her wrist. “The sun is finished. I am not showing you the bird yet.”\\n\\nYou: “There is a bird?”\\nAnanya: “There is an attempt. It may become a cloud. I have not decided.” She turns the bracelet around her wrist, pleased with it in spite of herself.'
       : has(f, 'ananya-ch1-w4-listened')
-        ? '“I complained for thirty seconds and you did not turn it into a life plan. That was unexpectedly pleasant.”'
-        : '“I did not need rescuing this week. But it was nice to know I could ask.”';
+        ? 'She slides into the space beside the counter and exhales. “I complained for thirty seconds and you did not turn it into a life plan. Unexpectedly pleasant.”\\n\\nYou: “I was saving the life plan for the second cup.”\\nAnanya: “Then I am leaving before you get ideas.” She laughs and asks whether your week has been any less chaotic.'
+        : 'She notices you and lifts the paper cup. “I did not need rescuing this week. The school group found the chart paper, the contractor found the drain and I found ten minutes.”\\n\\nYou: “A productive week.”\\nAnanya: “Do not say that too loudly. Someone will give me another task.” She looks genuinely relieved to have reached the tea stall on her own time.';
     return makeEvent(
       'ananya-ch1-w4-tea',
       'One cup before going home',
       'tea',
       'ananya-ch1-w4-tea-complete',
-      'The tea stall is quieter than usual. Ananya stands at the counter with her phone in one hand and a paper cup in the other. A school pickup bag rests by her feet.\n\nAnanya: “I have exactly twelve minutes before I need to be home. If I sit down, I will start telling you about the science project, and then it will become twenty.”\nYou: “You could tell me the short version.”\nAnanya: “There is no short version. It has a bridge now.”\n\n' + callback + '\n\nA message appears. She reads it, smiles at the screen, and sends a voice note: “Yes, I bought the chart paper. It is in the blue folder. Please do not build the waterfall on the sofa.”\n\nShe slips the phone away. “I like this place because nobody expects me to be efficient for five minutes. The owner gives you tea and the regulars give you three opinions you did not ask for.” She glances at you. “You have become one of the regulars, apparently. How tragic.”',
+      'The tea stall is quieter than usual. Ananya stands at the counter with her phone in one hand and a paper cup in the other. A school pickup bag rests by her feet.\n\nAnanya: “I have exactly twelve minutes before I need to be home. If I sit down, I will start telling you about the science project, and then it will become twenty.”\nYou: “You could tell me the short version.”\nAnanya: “There is no short version. It has a bridge now.”\n\n' + scene + '\n\nA message appears. She reads it, smiles at the screen, and sends a voice note: “Yes, I bought the chart paper. It is in the blue folder. Please do not build the waterfall on the sofa.”\n\nShe slips the phone away. “I like this place because nobody expects me to be efficient for five minutes. The owner gives you tea and the regulars give you three opinions you did not ask for.” She glances at you. “You have become one of the regulars, apparently. How tragic.”',
       [
         makeChoice('Sit with her for the few minutes she has, keeping the conversation light.', '“Good. Tell me something completely unimportant.” She looks pleased that you did not ask her to explain the week again.', { familiarity: 1, affection: 1 }, 'Candy shared a brief, easy tea break with Ananya before she went home.', 'ananya-ch1-w4-tea-light'),
         makeChoice('Ask what she would do with a free afternoon that belonged only to her.', '“A bookshop, maybe. Then lunch somewhere with no children’s menu. I would buy a ridiculous notebook and not justify it to anyone.”', { familiarity: 1, trust: 1 }, 'Candy asked Ananya about a small wish of her own, apart from work and family.', 'ananya-ch1-w4-free-time'),
