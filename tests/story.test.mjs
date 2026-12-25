@@ -1763,7 +1763,7 @@ test('neighbour-home explorer expands its content panel instead of leaving the g
 
 
 test('Chapter One exposes reproducible narrative length and route metrics', () => {
-  const wordCount = (value) => value.trim().split(/\\s+/).filter(Boolean).length;
+  const wordCount = (value) => value.trim().split(/\s+/).filter(Boolean).length;
   const totalWords = Object.values(story).reduce((total, beat) => {
     return total + wordCount(beat.text ?? '') + (beat.choices ?? []).reduce((sum, choice) => {
       return sum + wordCount(choice.label ?? '') + wordCount(choice.response ?? '');
