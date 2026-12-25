@@ -19,19 +19,19 @@ This orientation is a production proposal, not a real-world map coordinate.
 
 ## Architectural identity
 
-A comfortable, established, two-storey contemporary tropical family home. It should feel affluent and well cared for without looking like a hotel, resort or extravagant mansion.
+A comfortable, established contemporary tropical family home. The floor count is unresolved: the current two-storey arrangement is only an earlier production proposal. The Chapter One story bible says an upper floor is conditional, not mandatory. Do not lock the exterior to two storeys until the existing exterior source and the story bible have been reconciled. The home should feel affluent and well cared for without looking like a hotel, resort or extravagant mansion.
 
 Proposed recurring exterior anchors:
 - Broad, practical sloping terracotta roof with generous rain overhangs.
 - Warm off-white plaster, restrained natural-stone accents and dark timber window/door frames.
-- Shaded ground-floor veranda/porch and a modest upper balcony.
-- A consistent window rhythm; the upper front balcony aligns with the front living-space facade.
+- Shaded veranda/porch and a consistent window rhythm.
+- A modest upper balcony is optional only if the final approved design establishes an upper floor; do not add one just to satisfy this draft.
 - A dark metal sliding gate between solid masonry piers.
 - Low boundary wall sections softened by planting; no tall fortress wall.
 - One large established shade tree on the west/front garden side.
 - Tropical planting, lawn and natural garden edges rather than a perfectly manicured resort lawn.
 
-Do not change the roof silhouette, number of floors, gate position, balcony, window rhythm or major tree placement between exterior views.
+Once the exterior source or a new design is approved, keep its roof silhouette, floor count, gate position, any established balcony, window rhythm and major tree placement fixed between exterior views. Until then, these remain proposed anchors, not approved facts.
 
 ## Ground floor — proposed room graph
 
@@ -41,19 +41,15 @@ The ground floor is the shared household level and should be easy to navigate.
 2. **Foyer** — small transition space with a clear view toward the living room; connects to the staircase and main hall.
 3. **Living room** — front/west side, with the main front-facing windows. It is the primary family gathering space and connects to the dining area.
 4. **Dining area** — central, directly connected to living room and kitchen; rear opening leads toward the veranda.
-5. **Kitchen** — east side, connected to dining; includes counter, sink, stove, refrigerator and a practical service exit.
+5. **Kitchen** — connected to dining; the exact compass side and service access are unresolved. The existing source establishes an L-shaped counter, sink beneath the left-side windows, rear cooking counter and a right-side opening to a covered exterior space. Do not assign the covered space a final name or add unseen appliances/doors until the full plan is reconciled.
 6. **Grandparents' bedroom** — quiet ground-floor rear/east wing, with an attached bathroom. This avoids requiring elderly residents to use stairs daily.
 7. **Common bathroom** — accessible from the hall without opening directly into the dining or kitchen.
 8. **Covered rear veranda** — accessed from dining/rear hall and overlooking the private garden.
-9. **Staircase** — beside the foyer/main hall, with a consistent visible direction and landing; never relocate it between views.
+9. **Staircase (conditional)** — required only if the final approved home design has an upper floor. Its position and direction are not established by the existing interior sources.
 
-## Upper floor — proposed room graph
+## Upper floor — conditional proposal only
 
-1. **Landing / small family lounge** — reached from the fixed staircase.
-2. **Candy's bedroom** — front/west side, with a window/balcony relationship that remains consistent in exterior shots. Private personal space; not a separate apartment.
-3. **Guest / flexible room** — upper east side, available for visiting family or future story use.
-4. **Shared bathroom** — off the upper landing.
-5. **Front balcony** — reached from the upper lounge or Candy's room, depending on the final door/window composition. Choose one arrangement before generating the matching interior and exterior views; do not vary it between images.
+The Chapter One story bible does not require an upper floor. If the final house design includes one, the story bible suggests a family storage room with old albums, a small balcony or terrace, and one flexible room that is usually unused. These are optional spaces, not confirmed rooms. Do not assign Candy's bedroom to the upper floor based on this draft.
 
 ## Room-to-room connection graph
 
@@ -65,9 +61,11 @@ The ground floor is the shared household level and should be easy to navigate.
 
 `foyer/main hall ↔ grandparents' bedroom`
 
-`foyer ↔ staircase ↔ upper landing ↔ Candy's bedroom / guest room / upper bathroom`
+`foyer ↔ Candy's guest bedroom` (exact doorway and floor position unresolved)
 
-These connections are fixed for the proposed layout. A scene transition must follow an actual doorway or passage in this graph. Do not create a direct transition between rooms that do not physically connect.
+`foyer/main hall ↔ optional staircase ↔ optional upper landing / flexible room / storage / balcony`
+
+These are planning relationships only. The existing Chapter One story bible establishes a guest bedroom for Candy during his stay, but does not assign its floor or doorway. A scene transition must follow an actual doorway or passage once the plan is reconciled. Do not create a direct transition between rooms that do not physically connect.
 
 ## Persistent objects and state
 
@@ -93,12 +91,12 @@ Create these as connected views of this one property, not as independent redesig
 | `rao-home-gate` | Just outside/inside the gate | Gate construction, driveway, front garden, facade |
 | `rao-home-driveway` | On driveway looking toward porch | Main entrance, porch columns, front windows |
 | `rao-home-porch` | At the covered entrance | Main door, foyer sightline, porch materials |
-| `rao-home-foyer` | Just inside main door | Staircase position, living-room opening, hall |
-| `rao-home-living` | Inside living room | Front windows, dining opening, fixed furniture plan |
+| `rao-home-foyer` | Just inside main door | Main hall and living-room opening; staircase only if confirmed |
+| `rao-home-living` | Inside living room | Left-side window, rear family-photo wall, sofa/seating, display cabinet and rear-right opening from existing source |
 | `rao-home-dining` | Dining area looking toward kitchen/veranda | Kitchen doorway, rear opening and garden sightline |
-| `rao-home-kitchen` | Kitchen interior | Service exit, counters, sink/stove/fridge positions |
+| `rao-home-kitchen` | Kitchen interior | L-shaped counter, sink/window relationship, rear cooking counter and right-side covered exterior opening |
 | `rao-home-veranda` | Covered rear veranda | Rear garden, dining opening, garden boundary |
-| `rao-home-candy-bedroom` | Candy's upper-floor room | Window/balcony direction and fixed room layout |
+| `rao-home-guest-bedroom` | Candy's guest bedroom for the stay | Exact floor, doorway, window direction and room layout remain unresolved |
 
 Additional angles and weather/time variants should be derived from these after the base set is visually consistent.
 
@@ -146,6 +144,6 @@ The room graph earlier in this document is a proposed layout. Where it conflicts
 
 ## First-pass approval gates
 
-Before runtime integration, compare every view against this record and its approved references. Reject any image that changes the house's roof, floor count, door/window placement, garden boundaries, staircase, room adjacency or outdoor sightlines without a deliberate revision to this location record.
+Before runtime integration, compare every view against the approved source references and the reconciled room graph. Do not treat the proposed two-storey layout, staircase, upper-floor bedroom or compass-side room assignments as locked. Reject any image that changes an approved roof, floor count, door/window placement, garden boundary, fixed furniture anchor, room adjacency or outdoor sightline without a deliberate revision to this location record.
 
 The exterior image generated during the initial art discussion is a visual study only. It does not yet prove the floor plan or interior continuity and must not be treated as approved final artwork.
