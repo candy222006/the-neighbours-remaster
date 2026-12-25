@@ -3,7 +3,8 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Working branch for current repair + handoff docs:** `chore/project-handoff-and-ci-repair`
+**Working branch for current repair + handoff docs:** `chore/project-handoff-and-ci-repair`  
+**Pull request:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (open; not merged)
 
 > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
 
@@ -83,26 +84,25 @@ Test summary: 136 tests total, 134 passed, 2 failed:
 - `tests/neighbour-home-visits.test.mjs`
 - `tests/neighbour-homes.test.mjs`
 
-Root cause identified from the job logs: `src/world/neighbour-homes.ts` contains apostrophes inside single-quoted descriptions (notably `family's`), which terminate the string and make the generated JavaScript invalid. The two tests import/transpile that module, so both fail with syntax errors.
+Root cause identified from the job logs: `src/world/neighbour-homes.ts` contains straight apostrophes inside single-quoted strings (including `family's` and `children's`), which terminate the string and make generated JavaScript invalid. The two tests import/transpile that module, so both fail with syntax errors.
 
 ### Repair already made on the current working branch
 
-On `chore/project-handoff-and-ci-repair`, commit:
-`eff770a0254943aa60086230514a15075b0b7f06`
+On `chore/project-handoff-and-ci-repair`:
+- Commit `eff770a0254943aa60086230514a15075b0b7f06` corrected the two `family's` string literals.
+- The next CI run exposed a third invalid literal, `The children's things`; commit `c27f57954f5ede5f3f1514cdc487838ed0d46be2` corrected it.
+- A source scan now finds no straight apostrophe embedded in single-quoted text in this module; remaining apostrophes occur inside double-quoted or template strings.
 
-Changed `src/world/neighbour-homes.ts`:
-- Replaced the invalid straight apostrophe in `the family's private space` with a typographic apostrophe.
-- Replaced the invalid straight apostrophe in `The family's shared space` with a typographic apostrophe.
-
-This is a targeted syntax correction; no home content or canon was removed.
+These are targeted syntax corrections; no home content or canon was removed.
 
 ### Immediate next action
 
 1. Re-read the changed source from the working branch and inspect the diff.
-2. Run the test suite via a pull request / GitHub Actions. Confirm the two previously failing tests now pass.
-3. If tests pass, confirm `npm run build` completes in the same workflow.
-4. If any other failure appears, diagnose it from the actual log and fix only the root cause.
-5. Update this handoff with the new commit, PR and verified result. Do not mark the repair complete until CI is green.
+2. Check the newest GitHub Actions run for PR #30 (the first PR run still failed because the third apostrophe literal was missed by the first patch).
+3. Confirm both previously failing test modules pass.
+4. If tests pass, confirm `npm run build` completes in the same workflow.
+5. If another failure appears, diagnose it from the actual log and fix only the root cause.
+6. Update this handoff with the newest commit, PR and verified result. Do not mark the repair complete until CI is green.
 
 ## 6. Next substantive development task after CI is green
 
