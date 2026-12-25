@@ -1243,10 +1243,21 @@ test('Saturday contribution choices create distinct relationship consequences an
 test('Sunday at home offers three distinct family and quiet-time routes', () => {
   const home = story['sunday-home'];
   const expected = ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-rest'];
-  assert.deepEqual(home.choices.map(choice => choice.next), expected);
+  assert.deepEqual(home.choices.slice(0, 3).map(choice => choice.next), expected);
+  assert.deepEqual(home.choices.slice(3).map(choice => choice.next), ['sunday-neighbour-walk', 'sunday-family-video-call']);
   for (const id of expected) {
     assert.equal(story[id].next, 'sunday-evening');
     assert.ok(story[id].text.length > 350, id + ' should be a complete optional scene');
+  }
+  assert.equal(story['sunday-family-video-call'].next, 'sunday-family-call-nandini');
+  assert.equal(story['sunday-family-call-nandini'].next, 'sunday-family-call-arjun');
+  assert.equal(story['sunday-family-call-arjun'].next, 'sunday-family-call-amma');
+  assert.equal(story['sunday-family-call-amma'].next, 'sunday-family-call-appa');
+  assert.equal(story['sunday-family-call-appa'].next, 'sunday-family-call-close');
+  assert.equal(story['sunday-family-call-close'].next, 'sunday-evening');
+  for (const id of ['sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal']) {
+    assert.equal(story[id].choices.length, 2);
+    assert.ok(story[id].choices.every(choice => choice.next === 'sunday-evening'));
   }
   assert.match(story['sunday-home-kitchen'].text, /coriander|vegetables/i);
   assert.match(story['sunday-home-radio'].text, /radio|programme/i);
