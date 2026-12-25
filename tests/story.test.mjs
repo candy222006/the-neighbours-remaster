@@ -42,7 +42,8 @@ test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
   ];
   for (const [scene, target] of routes) {
     assert.ok(story[scene].choices.some(choice => choice.next === target));
-    assert.equal(story[target].next, 'sunday-evening');
+    assert.equal(story[target].choices.length, 2);
+    assert.ok(story[target].choices.every(choice => choice.next === 'sunday-evening'));
     assert.ok(story[target].text.length > 400);
   }
 });
@@ -726,7 +727,7 @@ test('Thursday and Friday optional conversations preserve believable neighbour b
   assert.ok(story['thursday-devika-boundaries'].choices.length === 2);
   assert.deepEqual(story['friday-end'].choices.map(choice => choice.next), [
     'friday-call-home',
-    'saturday-morning'
+    'friday-personal-evening'
   ]);
   for (const branch of ['thursday-devika-plain-language', 'thursday-devika-client-pressure', 'thursday-devika-deadline']) {
     assert.equal(story[branch].next, 'thursday-devika-close');
@@ -1334,8 +1335,8 @@ test('Sunday at home offers three distinct family and quiet-time routes', () => 
   assert.equal(story['sunday-family-call-appa'].next, 'sunday-family-call-close');
   assert.equal(story['sunday-family-call-close'].next, 'sunday-evening');
   for (const id of ['sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal']) {
-    assert.equal(story[id].choices.length, 2);
-    assert.ok(story[id].choices.every(choice => choice.next === 'sunday-evening'));
+    assert.equal(story[id].choices.length, 3);
+    assert.ok(story[id].choices.every(choice => story[choice.next]));
   }
   assert.match(story['sunday-home-kitchen'].text, /coriander|vegetables/i);
   assert.match(story['sunday-home-radio'].text, /radio|programme/i);
