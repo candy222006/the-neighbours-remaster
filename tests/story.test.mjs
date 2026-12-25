@@ -688,9 +688,14 @@ test('Saturday contains a shared ensemble sequence with distinct neighbour voice
   assert.equal(story['saturday-team-ananya'].speaker, 'Ananya');
   assert.equal(story['saturday-team-meera'].speaker, 'Meera');
   assert.equal(story['saturday-team-devika'].speaker, 'Devika');
-  assert.equal(story['saturday-team-choice'].choices.length, 3);
-  for (const choice of story['saturday-team-choice'].choices) {
+  assert.equal(story['saturday-team-choice'].choices.length, 4);
+  for (const choice of story['saturday-team-choice'].choices.slice(0, 3)) {
     assert.equal(story[choice.next].next, 'saturday-tea', choice.label + ' should rejoin the gathering');
+  }
+  assert.equal(story['saturday-team-choice'].choices[3].next, 'saturday-team-maintenance');
+  assert.equal(story['saturday-team-maintenance'].choices.length, 3);
+  for (const choice of story['saturday-team-maintenance'].choices) {
+    assert.equal(story[choice.next].next, 'saturday-tea');
   }
   assert.equal(story['saturday-chat'].next, 'saturday-chat-meera');
   assert.equal(story['saturday-chat-meera'].next, 'saturday-chat-devika');
