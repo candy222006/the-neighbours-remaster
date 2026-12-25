@@ -10,11 +10,11 @@ This register tracks files currently present in `art-bible/`. Presence in the re
 | `bg02_grandparents_living_room.png` | Grandparents' living room | Continuity review pending | Must be reconciled with the final foyer, dining and room adjacency plan. |
 | `bg03_grandparents_kitchen.png` | Grandparents' kitchen | Continuity review pending | Check kitchen access, service exit and sightlines against the ground-floor plan. |
 | `bg05_provision_shop.png` | Provision shop | Continuity review pending | Existing playable location; retain as source art while checking its relationship to the town. |
-| `bg06_tea_stall.png` | Tea stall | Continuity review pending | Existing playable location; retain as source art while checking its relationship to the town. |
+| `bg06_tea_stall.png` | Tea stall | Continuity review pending | Visually inspected: open-air metal counter, simple roof, roadside tree, stools/table and opposite-road view. See `town/TEA-STALL-LOCATION.md`. |
 | `bg07_green_walking_path.png` | Green walking path | Continuity review pending | Check landscape and path geography against the neighbourhood/town map. |
 | `bg08_town_square.png` | Town square | Continuity review pending | Check town scale, architecture and regional identity. |
 | `bg09_market_street.png` | Market street | Continuity review pending | Check low-rise town scale and street character. |
-| `bg10_lakeside.png` | Lakeside | Continuity review pending | Check lake/shore geography and landscape continuity. |
+| `bg10_lakeside.png` | Lakeside | Continuity review pending | Visually inspected: lake, near-shore promenade/rail, opposite-shore low-rise buildings and forested hill. Map placement remains open; see `town/LAKESIDE-LOCATION.md`. |
 
 The numbering gap at `bg04` is intentional until the missing subject is identified. Do not renumber existing files or assume a missing asset should be generated.
 
