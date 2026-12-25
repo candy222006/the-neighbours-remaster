@@ -685,3 +685,38 @@
 .computer-shell>footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:13px;padding-top:12px;border-top:1px solid #ffffff20;color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.12em}
 .computer-shell>footer button{padding:9px 12px;border:1px solid #ffffff2b;background:transparent;color:#d8e2d3;font-size:8px;font-weight:800;letter-spacing:.1em}
 @media(max-width:560px){.computer-desktop{grid-template-columns:repeat(2,minmax(0,1fr));min-height:250px}.computer-app-view{max-height:64vh}.computer-shell>footer{align-items:flex-start;flex-direction:column}}
+
+
+/* Kavya’s Bakery: a small enterable shop with a persistent order/collection loop. */
+.scene-bakery{background:linear-gradient(180deg,#b6c6c1 0%,#d7c9ae 56%,#92785a 56%,#5c4635 100%)}
+.scene-bakery:before{content:"";position:absolute;left:18%;right:18%;bottom:26%;height:38%;border:9px solid #684a32;background:linear-gradient(90deg,#8c6b4c 0 15%,#c5a77f 15% 18%,#8d6546 18% 82%,#c5a77f 82% 85%,#8c6b4c 85%);box-shadow:0 15px 30px #0005}
+.bakery-modal{padding:clamp(8px,2vw,22px)}
+.bakery-interior{width:min(1040px,100%);max-height:92%;overflow:auto;padding:clamp(15px,2.5vw,25px);border:1px solid #d7b98e66;background:linear-gradient(145deg,#2c2923,#3c3329 58%,#29251f);box-shadow:0 22px 70px #0009;color:#f0e7d7}
+.bakery-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid #ffffff20}
+.bakery-header h2{margin:6px 0;color:#f1d2a7;font:400 clamp(23px,3vw,34px) Georgia,serif}
+.bakery-header p{max-width:65ch;margin:0;color:#d0c2ad;font:13px/1.55 Georgia,serif}
+.bakery-header>button{border:0;background:none;color:#eee1d0;font-size:28px}
+.bakery-scene{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(230px,.8fr);gap:14px;padding:16px 0}
+.bakery-display{padding:15px;border:1px solid #e0c59b44;background:linear-gradient(180deg,#a98a63 0%,#c4a47b 54%,#73533a 54%,#4d3829 100%)}
+.bakery-sign{display:block;margin-bottom:12px;padding:8px;border:1px solid #f4d8a9aa;background:#3d2d20;color:#f6dfba;font:10px Georgia,serif;letter-spacing:.18em;text-align:center}
+.bakery-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.bakery-product{display:grid;gap:7px;align-content:start;padding:12px;border:1px solid #5d432d;background:linear-gradient(145deg,#f1dfc2,#d7bd97);color:#493629;box-shadow:0 5px 12px #0003}
+.bakery-product>small{color:#8b6441;font-size:8px;font-weight:900;letter-spacing:.12em}
+.bakery-product>strong{font:17px Georgia,serif}
+.bakery-product>p{margin:0;color:#72583f;font:11px/1.5 Georgia,serif}
+.bakery-product>button{padding:9px 8px;border:1px solid #725339;background:#6a4c32;color:#fff0d5;font-size:8px;font-weight:900;letter-spacing:.1em}
+.bakery-product>button:disabled{opacity:.45}
+.bakery-counter{display:flex;flex-direction:column;gap:13px;padding:14px;border:1px solid #ffffff20;background:#ffffff08}
+.bakery-owner{display:flex;align-items:center;gap:11px}
+.bakery-owner-avatar{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#b88b5c;color:#fff1db;font:23px Georgia,serif}
+.bakery-owner strong{display:block;color:#f0d2a9;font:17px Georgia,serif}
+.bakery-owner span{display:block;margin-top:3px;color:#c1b7a8;font-size:9px}
+.bakery-counter>button{padding:10px;border:1px solid #d5b58a88;background:#d5b58a12;color:#f1d7b5;font-size:8px;font-weight:900;letter-spacing:.1em}
+.bakery-detail{margin-top:auto;padding:13px;border:1px solid #ffffff20;background:#0002}
+.bakery-detail p{margin:8px 0;color:#d8cdbb;font:12px/1.6 Georgia,serif}
+.bakery-detail button{width:100%;padding:10px;border:1px solid #e2c18f;background:#d5b58a1a;color:#f2d6b0;font-size:8px;font-weight:900;letter-spacing:.1em}
+.bakery-wallet{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border:1px solid #ffffff20;background:#0002}
+.bakery-wallet span{color:#c2b49f;font-size:8px;font-weight:900;letter-spacing:.13em}
+.bakery-wallet strong{color:#f2d3a9;font:22px Georgia,serif}
+@media(max-width:680px){.bakery-scene{grid-template-columns:1fr}.bakery-menu{grid-template-columns:1fr 1fr}.bakery-counter{min-height:190px}}
+@media(max-width:420px){.bakery-menu{grid-template-columns:1fr}}
