@@ -952,7 +952,7 @@ test('town map uses the shared grounded location registry and maps the active st
   assert.match(source, /id="town-map-modal"/);
   assert.match(source, /renderTownMap\(\)/);
   assert.match(source, /map-location-description/);
-  assert.ok(source.includes('Ravi Stores and the tea stall have enterable interiors'));
+  assert.ok(source.includes('Neighbour homes can be visited when a resident is home and free'));
 });
 
 
@@ -1213,7 +1213,7 @@ test('neighbour availability follows authored weekday routines and story knowled
   const firstMeeting = routines.getTownPresence('TUESDAY', 'LATE MORNING', 'tuesday-ananya-open', 'Ananya', []);
   assert.equal(firstMeeting.length, 1);
   assert.equal(firstMeeting[0].status, 'with-you');
-  assert.equal(firstMeeting[0].location, 'Ananya’s home');
+  assert.equal(firstMeeting[0].location, 'Ananya’s garden');
   assert.equal(firstMeeting[0].locationId, 'ananya');
 
   const knownAnanya = routines.getTownPresence('TUESDAY', 'AFTERNOON', 'tuesday-later', 'Narration', ['met-ananya']);
@@ -1265,7 +1265,7 @@ test('tea stall becomes enterable after the first visit and its orders affect th
   assert.match(main, /data-tea-order="coffee"/);
   assert.match(main, /data-tea-order="bajji"/);
   assert.ok(main.includes("state.flags.includes('visited-tea-stall')"));
-  assert.ok(main.includes('Ravi Stores and the tea stall have enterable interiors'));
+  assert.ok(main.includes('Neighbour homes can be visited when a resident is home and free'));
   assert.ok(main.includes("recordExpense(state.economy, item.price, item.name + ' at the tea stall')"));
   assert.match(main, /renderTeaStallWallet()/);
   assert.ok(main.includes("state.history.push('Tea stall — '"));
@@ -1414,7 +1414,7 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
   const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
-  const locationIds = new Set(world.WORLD_ACTIVITIES.map(activity => activity.locationId));
+  const locationIds = new Set([...world.WORLD_ACTIVITIES.map(activity => activity.locationId), 'ananya', 'meera-home', 'devika-home', 'shetty-home', 'nayak-home']);
   const seen = new Map();
   for (const person of world.WEEKLY_SCHEDULE) {
     assert.ok(locationIds.has(person.locationId), person.name + ' is scheduled at an unknown place');
