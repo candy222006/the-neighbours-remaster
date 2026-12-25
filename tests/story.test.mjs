@@ -1638,7 +1638,7 @@ test('pharmacy is enterable from daily life and town map with wallet-checked bag
   assert.match(main, /result\.activity\.id === 'visit-pharmacy'/);
   assert.match(main, /selectedMapLocation === 'pharmacy'/);
   assert.match(main, /recordExpense\(state\.economy, product\.price/);
-  assert.match(main, /inventory:\s*\{[\s\S]*\[product\.id\]/);
+  assert.match(main, /recordExpense\(state\.economy, product\.price, product\.name \+ ' at Sahana Pharmacy', \{ itemId: product\.id \}\)/);
   assert.match(main, /PHARMACY_PRODUCTS\.find\(candidate => candidate\.id === id\)/);
   assert.ok(registry.includes('Sahana Pharmacy'));
   assert.match(registry, /id: 'pharmacy'.*access: 'enterable'/);
