@@ -27,6 +27,96 @@ test('scene inspection targets stay invisible until pressed and do not use hotsp
   assert.ok(!styles.includes('@keyframes hotspot-pulse'));
 });
 
+test('Meera’s photo essay storyline carries privacy choices into its final outcome', async () => {
+  const source = await readFile(new URL('../src/story/arcs/meera.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const arc = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const stats = { familiarity: 2, trust: 1, chemistry: 1, affection: 0, respect: 2 };
+  assert.equal(arc.getMeeraArcEvent('WEDNESDAY', 'MORNING', 'green-path', [], stats), null);
+
+  const firstFlags = ['met-meera', 'asked-meera-about-photography', 'meera-client-work-talk', 'saturday-contribution-meera'];
+  const first = arc.getMeeraArcEvent('WEDNESDAY', 'MORNING', 'green-path', firstFlags, stats);
+  assert.equal(first.id, 'meera-arc-path');
+  assert.match(first.text, /client accepted her suggestion/);
+  assert.match(first.text, /before-and-after frame/);
+  assert.ok(first.choices.every(choice => choice.response.length > 40));
+
+  const secondFlags = [...firstFlags, 'meera-arc-1-complete', 'meera-arc-location-help'];
+  const second = arc.getMeeraArcEvent('TUESDAY', 'EVENING', 'tea', secondFlags, stats);
+  assert.equal(second.id, 'meera-arc-consent');
+  assert.match(second.text, /places from the route I suggested/);
+  assert.ok(second.choices.some(choice => choice.effects.some(effect => effect.flag === 'meera-arc-consent-first')));
+
+  const thirdFlags = [...secondFlags, 'meera-arc-2-complete', 'meera-arc-privacy-first'];
+  const third = arc.getMeeraArcEvent('FRIDAY', 'MORNING', 'green-path', thirdFlags, stats);
+  assert.equal(third.id, 'meera-arc-client-pressure');
+  assert.match(third.text, /replaced the uncertain portrait/);
+  assert.match(third.choices.find(choice => choice.effects.some(effect => effect.flag === 'meera-arc-crossed-boundary')).response, /I would notice/);
+
+  const endingFlags = [...thirdFlags, 'meera-arc-3-complete', 'meera-arc-consent-first'];
+  const ending = arc.getMeeraArcEvent('THURSDAY', 'EVENING', 'tea', endingFlags, stats);
+  assert.equal(ending.id, 'meera-arc-ending');
+  assert.equal(ending.ending, 'trusted-friend');
+  assert.match(ending.text, /small studio afternoon/);
+  const boundary = arc.getMeeraArcEvent('THURSDAY', 'EVENING', 'tea', [...endingFlags, 'meera-arc-crossed-boundary'], { ...stats, respect: 0 });
+  assert.equal(boundary.ending, 'cordial-distance');
+  assert.equal(arc.getMeeraArcEvent('THURSDAY', 'EVENING', 'tea', [...endingFlags, 'meera-arc-complete'], stats), null);
+});
+
+test('Devika’s residents-agreement storyline remembers practical help and respects personal boundaries', async () => {
+  const source = await readFile(new URL('../src/story/arcs/devika.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const arc = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const stats = { familiarity: 2, trust: 1, chemistry: 0, affection: 0, respect: 2 };
+  assert.equal(arc.getDevikaArcEvent('WEDNESDAY', 'EVENING', 'tea', [], stats), null);
+
+  const firstFlags = ['returned-devika-folder', 'devika-plain-language-talk', 'saturday-contribution-rota'];
+  const first = arc.getDevikaArcEvent('WEDNESDAY', 'EVENING', 'tea', firstFlags, stats);
+  assert.equal(first.id, 'devika-arc-tea');
+  assert.match(first.text, /plain-language summary/);
+  assert.match(first.text, /clear copy of the watering rota/);
+
+  const secondFlags = [...firstFlags, 'devika-arc-1-complete', 'devika-arc-organised-questions'];
+  const second = arc.getDevikaArcEvent('THURSDAY', 'MORNING', 'market', secondFlags, stats);
+  assert.equal(second.id, 'devika-arc-market');
+  assert.match(second.text, /residents’ questions/);
+  assert.ok(second.choices.some(choice => choice.effects.some(effect => effect.flag === 'devika-arc-respected-autonomy')));
+
+  const thirdFlags = [...secondFlags, 'devika-arc-2-complete', 'devika-arc-respected-autonomy'];
+  const third = arc.getDevikaArcEvent('FRIDAY', 'EVENING', 'tea', thirdFlags, stats);
+  assert.equal(third.id, 'devika-arc-boundaries');
+  assert.match(third.text, /After my divorce/);
+  assert.match(third.choices.find(choice => choice.effects.some(effect => effect.flag === 'devika-arc-crossed-boundary')).response, /leave the details there/);
+
+  const endingFlags = [...thirdFlags, 'devika-arc-3-complete', 'devika-arc-practical-support'];
+  const ending = arc.getDevikaArcEvent('SUNDAY', 'EVENING', 'tea', endingFlags, stats);
+  assert.equal(ending.id, 'devika-arc-ending');
+  assert.equal(ending.ending, 'trusted-ally');
+  assert.match(ending.text, /noticeboard updated/);
+  const boundary = arc.getDevikaArcEvent('SUNDAY', 'EVENING', 'tea', [...endingFlags, 'devika-arc-crossed-boundary'], { ...stats, respect: 0 });
+  assert.equal(boundary.ending, 'cordial-distance');
+});
+
+test('shared character arc selector follows each neighbour’s scheduled story window', async () => {
+  const source = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const arcs = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const relationships = {
+    ananya: { familiarity: 2, trust: 1, chemistry: 0, affection: 0, respect: 2 },
+    meera: { familiarity: 2, trust: 1, chemistry: 1, affection: 0, respect: 2 },
+    devika: { familiarity: 2, trust: 1, chemistry: 0, affection: 0, respect: 2 }
+  };
+  assert.equal(arcs.getCharacterArcEvent('TUESDAY', 'MORNING', 'ananya', ['met-ananya'], relationships).character, 'ananya');
+  assert.equal(arcs.getCharacterArcEvent('WEDNESDAY', 'MORNING', 'green-path', ['met-meera'], relationships).character, 'meera');
+  assert.equal(arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'tea', ['returned-devika-folder'], relationships).character, 'devika');
+});
+
 test('Ananya’s free-roam storyline remembers earlier choices and reaches distinct endings', async () => {
   const source = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
