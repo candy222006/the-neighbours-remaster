@@ -63,8 +63,10 @@ export function getAnanyaArcEvent(
         label: has('ananya-work-talk') ? 'Ask how the old-house project turned out.' : 'Ask what she is sketching for the town square.',
         effects: effect(
           { familiarity: 1, respect: 1 },
-          'Candy showed interest in Ananya’s design work without treating it as small talk.',
-          'ananya-arc-work-interest'
+          has('ananya-work-talk')
+            ? 'Candy followed up on the old-house design project Ananya had mentioned earlier.'
+            : 'Candy asked Ananya about the shared-space design she is preparing for the town square.',
+          has('ananya-work-talk') ? 'ananya-arc-old-house-followup' : 'ananya-arc-design-interest'
         )
       },
       {
@@ -96,11 +98,15 @@ export function getAnanyaArcEvent(
 
   if (!has('ananya-arc-2-complete')) {
     if (!atSquare) return null;
-    const callback = has('ananya-arc-work-interest')
+    const callback = has('ananya-arc-old-house-followup')
       ? 'She brings up the way the old-house family disagreed about their kitchen, then smiles. “Same problem, smaller scale. A space belongs to the people who use it.”'
-      : has('ananya-arc-practical-interest')
-        ? 'She hands me the resident feedback sheet, remembering that I offered to help with the practical details.'
-        : 'She gives me the sketch and asks me to look at the corner as someone who might simply come here to sit.';
+      : has('ananya-arc-design-interest')
+        ? 'She remembers that I asked about the square sketch and points out how the bench and noticeboard fit together.'
+        : has('ananya-arc-practical-interest')
+          ? 'She hands me the resident feedback sheet, remembering that I offered to help with the practical details.'
+          : has('ananya-arc-respected-time')
+            ? 'She thanks me for not turning every conversation into another task, then shows me the latest sketch.'
+            : 'She gives me the sketch and asks me to look at the corner as someone who might simply come here to sit.';
     return {
       id: 'ananya-arc-residents',
       title: 'Whose idea of a good space?',
@@ -188,7 +194,7 @@ export function getAnanyaArcEvent(
   } else if (has('ananya-arc-offered-help') || (has('saturday-contribution-ananya') && stats.trust >= 1)) {
     ending = 'trusted-neighbour';
     endingText = 'The corner is finished, and the first few residents are already using it. Ananya’s children arrive with her, carrying a school project between them. She introduces me as someone who helped make the space work, not just someone who happened to be standing nearby. “You were useful without taking over,” she says with a small smile. She asks whether I would be willing to take one watering turn when I am around. It is an ordinary invitation, but it means she trusts me with something that will continue after today.';
-  } else if (has('ananya-arc-work-interest') || has('ananya-arc-plan-shade') || has('ananya-arc-plan-access') || stats.respect >= 3) {
+  } else if (has('ananya-arc-old-house-followup') || has('ananya-arc-design-interest') || has('ananya-arc-plan-shade') || has('ananya-arc-plan-access')) {
     ending = 'creative-collaborator';
     endingText = 'The corner is finished, and the layout has kept the things the residents cared about: shade, access and a noticeboard that can actually be read. Ananya shows me the final drawing beside the real space. “You noticed how people use it, not just how it looks. That is the part I keep trying to explain to clients.” She mentions another small project she is considering and says she would value an honest opinion when the time comes. It is not a promise of constant access to her life; it is a genuine invitation to keep exchanging ideas.';
   }
