@@ -998,7 +998,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-task-choice',
-    text: 'The shared corner has become a small work site. A few residents are clearing weeds near the path while others sort saplings, gloves and bags. Someone has brought a steel flask of coffee. Nobody is wearing matching shirts or holding a microphone. It feels like a neighbourhood doing a practical thing together.'
+    text: 'The shared corner has become a small work site. A few residents are clearing weeds near the path while others sort saplings, gloves and bags. Someone has brought a steel flask of coffee. Nobody is wearing matching shirts or holding a microphone. A resident asks where the spare gloves went; another points towards the wall. Ananya is checking the plant labels, Meera is framing a photograph around the moving hands, and Devika is trying to keep the sign-up sheet away from the damp ground.'
   },
   'saturday-task-choice': {
     speaker: 'Ananya',
@@ -1115,7 +1115,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'EVENING',
     next: 'sunday-morning',
-    text: 'By evening, the corner looks a little different. The new plants are in place, and the last of the conversations has drifted back towards the houses. It was not a big event. That is probably why it felt real.'
+    text: 'By evening, the corner looks a little different. The new plants are in place, and the last of the conversations has drifted back towards the houses. A glove is still on the wall. Someone has left a steel tumbler beside the bench. Devika folds the watering rota into her bag, and Meera checks one last photograph before she leaves. I walk home with a little soil caught in the tread of my shoes.'
   },
   'sunday-morning': {
     speaker: 'Saraswathi',
@@ -1553,7 +1553,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'NIGHT',
-    text: 'At the start of the week, this house was familiar mostly because I remembered visiting it. Now I know which floorboard creaks, when the tea stall gets busy, where the path bends beside the stream, and how the people here fill an ordinary afternoon. It is still only the beginning. But it feels like a beginning.'
+    text: 'The fan turns slowly above the living room. Ajji has left a steel tumbler near the sink; Ajja’s newspaper is folded on the armrest. Outside, a scooter passes the gate and the rain tree moves once in the evening breeze. I can hear the tea stall closing somewhere down the road. Tomorrow the lane will start again without waiting for me. I set my phone down and leave the curtain open.'
   }
   'tuesday-ananya-garden-chat': {
     speaker: 'Ananya',
