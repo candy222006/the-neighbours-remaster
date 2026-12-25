@@ -14,7 +14,8 @@ test('the first authored invitation connects Ananya’s existing phone message t
   assert.ok(objective);
   assert.equal(objective.source, 'phone-private:ananya');
   assert.equal(objective.requiresAcceptance, true);
-  assert.equal(objective.availableFromDay, 7);
+  assert.equal(objective.availableFromDay, 1);
   assert.equal(objective.expiresAfterDay, 12);
+  assert.match(objective.timing, /NEXT SATURDAY MORNING/);
   assert.deepEqual(objective.completeWhen.anyFlags, ['ananya-lane-cleanup-complete']);
 });
