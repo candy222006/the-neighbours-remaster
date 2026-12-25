@@ -1415,14 +1415,27 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
   }).outputText;
   const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
   const locationIds = new Set(world.WORLD_ACTIVITIES.map(activity => activity.locationId));
-  const seen = new Set();
+  const seen = new Map();
   for (const person of world.WEEKLY_SCHEDULE) {
     assert.ok(locationIds.has(person.locationId), person.name + ' is scheduled at an unknown place');
     assert.ok(person.days.length > 0 && person.periods.length > 0, person.name + ' needs an actual routine window');
     for (const day of person.days) for (const period of person.periods) {
       const key = [person.id, day, period].join(':');
-      assert.ok(!seen.has(key), person.name + ' has overlapping locations or statuses at ' + day + ' ' + period);
-      seen.add(key);
+      const previous = seen.get(key);
+      if (previous) {
+        const mutuallyExclusive =
+          (person.availableOnDayIndex !== undefined &&
+            previous.blockedOnDayIndex === person.availableOnDayIndex &&
+            person.requiresFlag !== undefined &&
+            previous.blockedByFlag === person.requiresFlag) ||
+          (previous.availableOnDayIndex !== undefined &&
+            person.blockedOnDayIndex === previous.availableOnDayIndex &&
+            previous.requiresFlag !== undefined &&
+            person.blockedByFlag === previous.requiresFlag);
+        assert.ok(mutuallyExclusive, person.name + ' has overlapping locations or statuses at ' + day + ' ' + period);
+      } else {
+        seen.set(key, person);
+      }
     }
   }
   const ananyaMarket = world.WEEKLY_SCHEDULE.find(person => person.id === 'ananya' && person.days.includes('THURSDAY') && person.periods.includes('MORNING'));
