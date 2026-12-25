@@ -1443,6 +1443,31 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
   }
 });
 
+test('Friday family video calls give Lakshmi and Nandini distinct optional follow-up scenes', () => {
+  const routes = [
+    ['friday-nandini-course', 'friday-nandini-course-talk'],
+    ['friday-nandini-banter', 'friday-nandini-room-tour'],
+    ['friday-amma-her-day', 'friday-amma-walk'],
+    ['friday-amma-room', 'friday-amma-room-detail']
+  ];
+  for (const [scene, target] of routes) {
+    assert.equal(story[scene].next, target);
+    assert.ok(story[target].text.length > 450, target + ' should be a substantial personal scene');
+    assert.equal(story[target].day, 'FRIDAY');
+    assert.equal(story[target].period, 'NIGHT');
+  }
+  assert.equal(story['friday-nandini-course-talk'].choices.length, 2);
+  assert.deepEqual(
+    story['friday-nandini-course-talk'].choices.map(choice => choice.next),
+    ['friday-nandini-course-interest', 'friday-nandini-course-plan']
+  );
+  for (const id of ['friday-nandini-course-interest', 'friday-nandini-course-plan', 'friday-nandini-room-tour', 'friday-amma-walk', 'friday-amma-room-detail']) {
+    assert.equal(story[id].next, 'saturday-morning');
+  }
+  assert.match(story['friday-amma-walk'].text, /evening walk/);
+  assert.match(story['friday-nandini-course-interest'].text, /small project/);
+});
+
 test('every Week One scene target exists and every authored scene is reachable', () => {
   for (const [id, beat] of Object.entries(story)) {
     if (beat.next) assert.ok(story[beat.next], id + ' points to missing next scene ' + beat.next);
