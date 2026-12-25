@@ -80,66 +80,6 @@ const routines: RoutineWindow[] = [
     requiresFlag: 'returned-devika-folder',
     beatIds: ['thursday-devika-return', 'thursday-devika-hello', 'thursday-devika-intro', 'thursday-devika-chat', 'thursday-devika-help']
   },
-  {
-    character: 'ananya',
-    name: 'Ananya Rao',
-    role: 'Interior designer',
-    day: 'WEDNESDAY',
-    period: 'LATE MORNING',
-    activity: 'Reviewing tile samples and a client floor plan on her veranda',
-    location: 'Ananya’s garden',
-    locationId: 'ananya',
-    availability: 'around',
-    beatIds: ['wednesday-week-two-ananya-work', 'wednesday-week-two-ananya-opinion', 'wednesday-week-two-ananya-process', 'wednesday-week-two-ananya-close']
-  },
-  {
-    character: 'meera',
-    name: 'Meera Iyer',
-    role: 'Freelance photographer',
-    day: 'TUESDAY',
-    period: 'AFTERNOON',
-    activity: 'Preparing a client photography sequence along the green path',
-    location: 'Green path',
-    locationId: 'green-path',
-    availability: 'around',
-    beatIds: ['tuesday-week-two-green-path', 'tuesday-week-two-meera', 'tuesday-week-two-meera-talk', 'tuesday-week-two-meera-space']
-  },
-  {
-    character: 'ananya',
-    name: 'Ananya Rao',
-    role: 'Interior designer',
-    day: 'MONDAY',
-    period: 'LATE MORNING',
-    activity: 'Checking the path edge and measuring where rainwater has collected',
-    location: 'Town square',
-    locationId: 'square',
-    availability: 'around',
-    beatIds: ['monday-week-two-square', 'monday-week-two-measure']
-  },
-  {
-    character: 'meera',
-    name: 'Meera Iyer',
-    role: 'Freelance photographer',
-    day: 'MONDAY',
-    period: 'LATE MORNING',
-    activity: 'Comparing photographs to see how the rainwater has changed the path',
-    location: 'Town square',
-    locationId: 'square',
-    availability: 'around',
-    beatIds: ['monday-week-two-square', 'monday-week-two-document']
-  },
-  {
-    character: 'devika',
-    name: 'Devika Menon',
-    role: 'Legal consultant',
-    day: 'MONDAY',
-    period: 'LATE MORNING',
-    activity: 'Working out which nearby residents should be consulted before any repair',
-    location: 'Town square',
-    locationId: 'square',
-    availability: 'around',
-    beatIds: ['monday-week-two-square', 'monday-week-two-organise']
-  },
   ...(['ananya', 'meera', 'devika'] as const).map((character): RoutineWindow => ({
     character,
     name: character === 'ananya' ? 'Ananya Rao' : character === 'meera' ? 'Meera Iyer' : 'Devika Menon',
