@@ -1226,6 +1226,9 @@ test('Ananya Chapter One outcomes are provisional, saved and gated by trust and 
   assert.match(registry, /ananya-ch1-complete/);
   assert.match(registry, /ananya-ch1-outcome-/);
   assert.match(registry, /ananya-arc-1-complete/);
+  assert.match(registry, /ananya-arc-crossed-boundary/);
+  assert.match(registry, /ananya-ch1-boundary-respected/);
+  assert.match(source, /ananya-ch1-boundary/);
   assert.match(main, /migrateAnanyaChapterFlags/);
   assert.match(main, /ananya-ch1-outcome-/);
   assert.match(main, /ananya-ch1-complete/);
