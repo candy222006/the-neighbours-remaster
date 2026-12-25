@@ -1,0 +1,48 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import ts from 'typescript';
+import { readFile } from 'node:fs/promises';
+
+async function loadTypeScript(path) {
+  const source = await readFile(new URL(path, import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+}
+
+const places = await loadTypeScript('../src/world/places.ts');
+const world = await loadTypeScript('../src/world/daily-loop.ts');
+
+test('town registry has unique stable IDs and identifies only the two implemented interiors', () => {
+  const ids = places.townLocations.map(place => place.id);
+  assert.equal(new Set(ids).size, ids.length);
+  assert.deepEqual(places.getEnterableTownLocations().map(place => place.id), ['provision', 'tea']);
+  assert.equal(places.getTownLocation('home').access, 'scene-only');
+  assert.equal(places.getTownLocation('bakery'), undefined);
+  assert.equal(places.isKnownTownLocation('lake'), true);
+  assert.equal(places.isKnownTownLocation('bakery'), false);
+});
+
+test('every scheduled person and daily activity references a registered town location', () => {
+  const known = new Set(places.townLocations.map(place => place.id));
+  for (const activity of world.WORLD_ACTIVITIES) {
+    assert.ok(known.has(activity.locationId), 'unknown activity location: ' + activity.id);
+  }
+  for (const scheduled of world.WEEKLY_SCHEDULE) {
+    assert.ok(known.has(scheduled.locationId), 'unknown schedule location: ' + scheduled.id);
+  }
+});
+
+test('scene background lookup remains unambiguous for mapped story backgrounds', () => {
+  const backgroundOwners = new Map();
+  for (const place of places.townLocations) {
+    for (const background of place.backgrounds) {
+      const existing = backgroundOwners.get(background);
+      assert.equal(existing, undefined, 'background is assigned to multiple places: ' + background);
+      backgroundOwners.set(background, place.id);
+    }
+  }
+  assert.equal(backgroundOwners.get('shop'), 'provision');
+  assert.equal(backgroundOwners.get('tea-stall'), 'tea');
+});
