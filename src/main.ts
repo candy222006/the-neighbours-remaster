@@ -1494,9 +1494,14 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
     return;
   }
 
-  if (actionId === 'computer' || actionId === 'cook') {
+  if (actionId === 'computer') {
     $('#home-exploration-modal').hidden = true;
-    const event = getPersonalActivityEvent(actionId === 'computer' ? 'computer-time' : 'cook-something');
+    openComputer();
+    return;
+  }
+  if (actionId === 'cook') {
+    $('#home-exploration-modal').hidden = true;
+    const event = getPersonalActivityEvent('cook-something');
     if (event) openPersonalActivity(event);
     return;
   }
@@ -1527,6 +1532,208 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
   save(true);
   renderDailyLife();
   renderHomeExploration();
+}
+
+function openComputer(): void {
+  activeComputerApp = 'desktop';
+  renderComputerDesktop();
+  $('#computer-modal').hidden = false;
+}
+
+function renderComputerDesktop(): void {
+  activeComputerApp = 'desktop';
+  $('#computer-app-view').hidden = true;
+  $('#computer-desktop').hidden = false;
+  $('#computer-back-button').hidden = true;
+  $('#computer-status').textContent = 'DESKTOP · ' + currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world);
+  const desktop = $('#computer-desktop');
+  desktop.innerHTML = '';
+  const apps = [
+    { id: 'projects', title: 'PROJECTS', detail: 'Personal work and saved tasks', icon: '▤' },
+    { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
+    { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' }
+  ] as const;
+  for (const app of apps) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'computer-desktop-icon';
+    const icon = document.createElement('strong');
+    icon.textContent = app.icon;
+    const title = document.createElement('span');
+    title.textContent = app.title;
+    const detail = document.createElement('small');
+    detail.textContent = app.detail;
+    button.append(icon, title, detail);
+    button.addEventListener('click', () => openComputerApp(app.id));
+    desktop.append(button);
+  }
+  const games = document.createElement('button');
+  games.type = 'button';
+  games.className = 'computer-desktop-icon';
+  const gameIcon = document.createElement('strong');
+  gameIcon.textContent = '▷';
+  const gameTitle = document.createElement('span');
+  gameTitle.textContent = 'GAMES';
+  const gameDetail = document.createElement('small');
+  gameDetail.textContent = 'Take a break';
+  games.append(gameIcon, gameTitle, gameDetail);
+  games.addEventListener('click', () => {
+    $('#computer-modal').hidden = true;
+    const event = getPersonalActivityEvent('gaming-time');
+    if (event) openPersonalActivity(event);
+  });
+  desktop.append(games);
+}
+
+function openComputerApp(appId: 'projects' | 'browser' | 'files'): void {
+  activeComputerApp = appId;
+  $('#computer-desktop').hidden = true;
+  $('#computer-app-view').hidden = false;
+  $('#computer-back-button').hidden = false;
+  $('#computer-back-button').onclick = () => renderComputerDesktop();
+  renderComputerApp();
+}
+
+function renderComputerApp(): void {
+  const content = $('#computer-app-content');
+  content.innerHTML = '';
+  $('#computer-status').textContent = activeComputerApp.toUpperCase() + ' · ' + currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world);
+  if (activeComputerApp === 'projects') renderComputerProjects(content);
+  else if (activeComputerApp === 'browser') renderComputerBrowser(content);
+  else if (activeComputerApp === 'files') renderComputerFiles(content);
+}
+
+function renderComputerProjects(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Personal projects';
+  const intro = document.createElement('p');
+  intro.textContent = 'Small things you can return to when you have a little time. Finished tasks stay finished.';
+  container.append(heading, intro);
+  for (const task of COMPUTER_TASKS.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const title = document.createElement('strong');
+    title.textContent = task.title;
+    const detail = document.createElement('p');
+    detail.textContent = task.description;
+    const done = state.flags.includes(task.completionFlag);
+    const action = document.createElement('button');
+    action.type = 'button';
+    action.textContent = done ? 'COMPLETED' : 'WORK ON THIS · USES THIS PART OF THE DAY';
+    action.disabled = done;
+    action.addEventListener('click', () => {
+      if (state.flags.includes(task.completionFlag)) return;
+      state.flags.push(task.completionFlag);
+      state.history.push('Computer — ' + task.title + '.');
+      recordJournalEntry('personal', task.title, task.description);
+      state.world = advanceWorldTime(state.world);
+      save(true);
+      renderComputerApp();
+    });
+    card.append(title, detail, action);
+    container.append(card);
+  }
+}
+
+function renderComputerBrowser(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Offline reading';
+  const intro = document.createElement('p');
+  intro.textContent = 'A small collection of saved articles and reference notes. No network connection is needed.';
+  container.append(heading, intro);
+  for (const article of COMPUTER_ARTICLES.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const title = document.createElement('strong');
+    title.textContent = article.title;
+    const category = document.createElement('small');
+    category.textContent = article.category;
+    const teaser = document.createElement('p');
+    teaser.textContent = article.teaser;
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = state.flags.includes('computer-browser-read:' + article.id) ? 'OPEN AGAIN' : 'READ ARTICLE';
+    open.addEventListener('click', () => renderComputerArticle(container, article));
+    card.append(title, category, teaser, open);
+    container.append(card);
+  }
+}
+
+function renderComputerArticle(container: HTMLElement, article: typeof COMPUTER_ARTICLES[number]): void {
+  container.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = article.title;
+  const category = document.createElement('small');
+  category.textContent = article.category;
+  const body = document.createElement('p');
+  body.className = 'computer-reading-text';
+  body.textContent = article.body;
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'BACK TO ARTICLES';
+  back.addEventListener('click', () => renderComputerBrowser(container));
+  const readFlag = 'computer-browser-read:' + article.id;
+  const finish = document.createElement('button');
+  finish.type = 'button';
+  finish.textContent = state.flags.includes(readFlag) ? 'ALREADY READ' : 'FINISH READING · USES THIS PART OF THE DAY';
+  finish.disabled = state.flags.includes(readFlag);
+  finish.addEventListener('click', () => {
+    if (state.flags.includes(readFlag)) return;
+    state.flags.push(readFlag);
+    state.history.push('Computer browser — Read “' + article.title + '”.');
+    recordJournalEntry('personal', article.title, article.body);
+    state.world = advanceWorldTime(state.world);
+    save(true);
+    renderComputerApp();
+  });
+  container.append(heading, category, body, finish, back);
+}
+
+function renderComputerFiles(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Local files';
+  const intro = document.createElement('p');
+  intro.textContent = 'Documents stored on this computer. Some files appear after you meet people and collect new experiences.';
+  container.append(heading, intro);
+  for (const file of COMPUTER_FILES.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const title = document.createElement('strong');
+    title.textContent = file.name;
+    const kind = document.createElement('small');
+    kind.textContent = file.kind;
+    const detail = document.createElement('p');
+    detail.textContent = file.description;
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = 'OPEN FILE';
+    open.addEventListener('click', () => renderComputerFile(container, file));
+    card.append(title, kind, detail, open);
+    container.append(card);
+  }
+}
+
+function renderComputerFile(container: HTMLElement, file: typeof COMPUTER_FILES[number]): void {
+  container.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = file.name;
+  const detail = document.createElement('p');
+  detail.textContent = file.description;
+  const body = document.createElement('pre');
+  body.className = 'computer-file-content';
+  body.textContent = file.content;
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'BACK TO FILES';
+  back.addEventListener('click', () => renderComputerFiles(container));
+  const viewedFlag = 'computer-file-viewed:' + file.id;
+  if (!state.flags.includes(viewedFlag)) {
+    state.flags.push(viewedFlag);
+    state.history.push('Computer — Opened ' + file.name + '.');
+    recordJournalEntry('personal', file.name, file.description);
+    save(true);
+  }
+  container.append(heading, detail, body, back);
 }
 
 function openPersonalActivity(event: PersonalActivityEvent): void {
