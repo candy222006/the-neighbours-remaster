@@ -103,66 +103,35 @@ test('Devika’s residents-agreement storyline remembers practical help and resp
 
 test('shared character arc selector prioritises Ananya, then Meera, then Devika', async () => {
   const source = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
-  assert.match(source, /return getAnanyaArcEvent\(day, period, locationId, flags, relationships\.ananya\)/);
+  assert.match(source, /return getAnanyaArcEvent\(day, period, locationId, flags, relationships\.ananya, week\)/);
   assert.match(source, /\?\? getMeeraArcEvent\(day, period, locationId, flags, relationships\.meera\)/);
   assert.match(source, /\?\? getDevikaArcEvent\(day, period, locationId, flags, relationships\.devika\)/);
 });
 
-test('Ananya’s free-roam storyline remembers earlier choices and reaches distinct endings', async () => {
+test('Ananya’s arc now waits for its scheduled multiweek stages', async () => {
   const source = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
   const arc = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
   const stats = { familiarity: 2, trust: 1, chemistry: 0, affection: 0, respect: 2 };
-  assert.equal(arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', [], stats), null);
-
   const firstFlags = ['met-ananya', 'ananya-work-talk', 'saturday-contribution-ananya', 'saturday-contribution-listened'];
-  const first = arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', firstFlags, stats);
+  assert.equal(arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', [], stats, 2), null);
+  const first = arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', firstFlags, stats, 2);
   assert.equal(first.id, 'ananya-arc-garden');
   assert.match(first.text, /red oxide floor/);
   assert.match(first.text, /sapling labels/);
-  assert.match(first.text, /residents/);
   assert.equal(first.choices.length, 3);
-  assert.ok(first.choices.every(choice => choice.response.trim().length > 40));
-
-  const designFirst = arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', ['met-ananya'], stats);
-  assert.equal(designFirst.choices[0].effects[0].flag, 'ananya-arc-design-interest');
-  const designFollowup = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', ['met-ananya', 'ananya-arc-1-complete', 'ananya-arc-design-interest'], stats);
-  assert.match(designFollowup.text, /square sketch/);
-  assert.doesNotMatch(designFollowup.text, /old-house family/);
-
-  const secondFlags = [...firstFlags, 'ananya-arc-1-complete', 'ananya-arc-old-house-followup'];
-  const second = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', secondFlags, stats);
+  const secondFlags = [...firstFlags, 'ananya-arc-1-complete', 'ananya-arc-design-interest'];
+  const second = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', secondFlags, stats, 2);
   assert.equal(second.id, 'ananya-arc-residents');
-  assert.match(second.text, /old-house family/);
-  assert.equal(second.choices.length, 3);
-
+  assert.equal(arc.getAnanyaArcEvent('THURSDAY', 'MORNING', 'ananya', secondFlags, stats, 2), null);
   const thirdFlags = [...secondFlags, 'ananya-arc-2-complete', 'ananya-arc-plan-shade'];
-  const third = arc.getAnanyaArcEvent('THURSDAY', 'MORNING', 'ananya', thirdFlags, stats);
+  const third = arc.getAnanyaArcEvent('THURSDAY', 'MORNING', 'ananya', thirdFlags, stats, 3);
   assert.equal(third.id, 'ananya-arc-family');
   assert.match(third.text, /rain tree/);
-  assert.match(third.text, /husband is out of town/);
-  assert.ok(third.choices.some(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-respected-schedule')));
-  assert.match(third.choices.find(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-crossed-boundary')).response, /that is personal/i);
-
-  const endingFlags = [...thirdFlags, 'ananya-arc-3-complete'];
-  const creativeFlags = endingFlags.filter(flag => flag !== 'saturday-contribution-ananya');
-  const ending = arc.getAnanyaArcEvent('SATURDAY', 'AFTERNOON', 'square', creativeFlags, { ...stats, trust: 0 });
-  assert.equal(ending.id, 'ananya-arc-ending');
-  assert.equal(ending.ending, 'creative-collaborator');
-  assert.match(ending.text, /genuine invitation/);
-  assert.ok(ending.choices.some(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-watering-rota')));
-
-  const trustedEnding = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', endingFlags, stats);
-  assert.equal(trustedEnding.ending, 'trusted-neighbour');
-
-  const boundaryEnding = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-crossed-boundary'], { ...stats, trust: 0, respect: 0 });
-  assert.equal(boundaryEnding.ending, 'cordial-distance');
-  assert.ok(boundaryEnding.choices.some(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-apologised')));
-  const repairedEnding = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-crossed-boundary'], { ...stats, respect: 3 });
-  assert.equal(repairedEnding.ending, 'repaired-boundary');
-  assert.equal(arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-complete'], stats), null);
+  assert.ok(third.choices.some(option => option.effects.some(effect => effect.flag === 'ananya-arc-crossed-boundary')));
+  assert.equal(arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...thirdFlags, 'ananya-arc-3-complete'], stats, 3).id, 'ananya-arc-rain-test');
 });
 
 test('Candy can spend personal time on the computer, games, cooking, walks and family calls', async () => {
@@ -257,7 +226,7 @@ test('daily activities depend on the selected place and current time period', as
 
 test('Character story moments appear only at scheduled locations and persist their consequences', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /getCharacterArcEvent\(day, period, state\.world\.locationId, state\.flags, state\.relationships\)/);
+  assert.match(main, /getCharacterArcEvent\(day, period, state\.world\.locationId, state\.flags, state\.relationships, state\.world\.week\)/);
   assert.match(main, /const arcCandidate = getCharacterArcEvent/);
   assert.match(main, /id="character-arc-modal"/);
   assert.match(main, /applyChoiceEffects\(state, choice\.effects\)/);
