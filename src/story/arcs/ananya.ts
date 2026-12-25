@@ -21,6 +21,8 @@ export function migrateAnanyaChapterFlags(flags: string[], stats: RelationshipSt
     ['ananya-arc-7-complete', 'ananya-ch1-w5-garden-complete']
   ];
   for (const [oldFlag, newFlag] of aliases) if (next.includes(oldFlag) && !next.includes(newFlag)) next.push(newFlag);
+  if (next.includes('ananya-arc-crossed-boundary') && !next.includes('ananya-ch1-boundary')) next.push('ananya-ch1-boundary');
+  if ((next.includes('ananya-arc-apologised') || next.includes('ananya-arc-accepted-boundary')) && !next.includes('ananya-ch1-boundary-respected')) next.push('ananya-ch1-boundary-respected');
 
   if (next.includes('ananya-arc-complete')) {
     if (!next.includes('ananya-ch1-complete')) next.push('ananya-ch1-complete');
