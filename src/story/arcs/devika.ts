@@ -1,4 +1,4 @@
-import type { ChoiceEffect, RelationshipStats } from '../types';
+import type { ChoiceEffect, LocationId, RelationshipStats } from '../types';
 import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
 import type { CharacterArcChoice, CharacterArcEvent } from './types';
 
@@ -13,7 +13,7 @@ function effect(changes: Partial<RelationshipStats>, memory: string, flag: strin
 export function getDevikaArcEvent(
   day: WorldDay,
   period: WorldPeriod,
-  locationId: 'home' | 'lane' | 'provision' | 'tea' | 'ananya' | 'green-path' | 'square' | 'market' | 'lake',
+  locationId: LocationId,
   flags: string[],
   stats: RelationshipStats
 ): DevikaArcEvent | null {
