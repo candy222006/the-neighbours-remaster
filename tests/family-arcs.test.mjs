@@ -69,6 +69,23 @@ test('Lakshmi and Nandini each have five substantial, distinct stages across Wee
   }
 });
 
+
+test('family arc openings remain understandable when optional Week One calls are skipped', () => {
+  const lakshmiFirst = family.getFamilyCharacterArcEvent('lakshmi', [], 2);
+  const nandiniFirst = family.getFamilyCharacterArcEvent('nandini', [], 2);
+  assert.doesNotMatch(lakshmiFirst.text, /mentioned last week/i);
+  assert.match(nandiniFirst.text, /weekend design course/i);
+  const laterFlags = [
+    'nandini-arc-1-complete',
+    'nandini-arc-2-complete',
+    'nandini-arc-3-complete',
+    'nandini-arc-4-complete'
+  ];
+  const nandiniLast = family.getFamilyCharacterArcEvent('nandini', laterFlags, 6);
+  assert.match(nandiniLast.text, /how close she came to postponing the course/i);
+  assert.doesNotMatch(nandiniLast.text, /remember the first call/i);
+});
+
 test('missed family-call stages remain available later instead of becoming permanently missable', () => {
   for (const plan of plans) {
     const missed = family.getFamilyCharacterArcEvent(plan.key, [], 6);
