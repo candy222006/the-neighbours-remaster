@@ -45,6 +45,28 @@ test('all next and choice destinations exist', () => {
   }
 });
 
+test('Meera’s first photography conversation offers distinct work, artistic and boundary-respecting branches', () => {
+  const followup = story['wednesday-meera-photo-followup'];
+  const expected = [
+    { next: 'wednesday-meera-client-work', stat: 'familiarity', flag: 'meera-client-work-talk' },
+    { next: 'wednesday-meera-photo-eye', stat: 'chemistry' },
+    { next: 'wednesday-meera-give-space', stat: 'respect' }
+  ];
+  assert.equal(followup.choices.length, 3);
+  for (const route of expected) {
+    const choice = followup.choices.find(candidate => candidate.next === route.next);
+    assert.ok(choice, 'missing Meera conversation route: ' + route.next);
+    assert.equal(story[route.next].next, 'wednesday-meera-close');
+    assert.ok(story[route.next].text.length > 350, route.next + ' should be a substantive scene');
+    assert.equal(choice.effects?.[0]?.character, 'meera');
+    assert.equal(choice.effects?.[0]?.changes?.[route.stat], 1);
+    if (route.flag) assert.equal(choice.effects?.[0]?.flag, route.flag);
+  }
+  assert.match(story['wednesday-meera-client-work'].text, /client|brief/i);
+  assert.match(story['wednesday-meera-photo-eye'].text, /ordinary|photograph/i);
+  assert.match(story['wednesday-meera-give-space'].text, /deadline/i);
+});
+
 test('every authored beat can be reached from the opening', () => {
   const visited = new Set();
   const pending = ['arrival'];
