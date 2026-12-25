@@ -866,3 +866,23 @@
 .phone-notification>strong{color:#f0d2a9;font:15px Georgia,serif}
 .phone-notification>p{margin:0;color:#c8cfc1;font:12px/1.5 Georgia,serif}
 .phone-notification>button{justify-self:start;padding:8px 12px;border:1px solid #d5b58a66;background:#d5b58a0d;color:#f0d7b5;font-size:8px;font-weight:900;letter-spacing:.12em}
+
+
+/* Phone camera and saved-moment gallery. */
+.phone-camera-content{display:grid;gap:12px}
+.phone-camera-preview{position:relative;isolation:isolate;min-height:240px;overflow:hidden;border:1px solid #d5b58a66;background-color:#27362e;background-size:cover;background-position:center;box-shadow:inset 0 0 0 8px #101713,0 12px 28px #0005}
+.phone-camera-preview:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(180deg,#08110b22 20%,#08110b00 45%,#08110bc9 100%)}
+.phone-camera-preview>span{position:absolute;left:14px;bottom:13px;color:#f4e4c9;font-size:8px;font-weight:900;letter-spacing:.16em;text-shadow:0 2px 8px #000}
+.phone-camera-capture{justify-self:center;min-width:180px;padding:12px 18px;border:1px solid #d5b58a;background:#d5b58a1a;color:#f3d9b8;font-size:9px;font-weight:900;letter-spacing:.16em}
+.phone-camera-capture:disabled{opacity:.5}
+.phone-camera-content>p{margin:0;color:#aeb8aa;font:11px/1.5 Georgia,serif;text-align:center}
+.phone-gallery-content h3{margin:0 0 12px;color:#f0d2a9;font:22px Georgia,serif}
+.phone-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.phone-gallery-card{display:grid;gap:7px;padding:9px;border:1px solid #ffffff1c;background:#ffffff07}
+.phone-gallery-image{aspect-ratio:4/3;overflow:hidden;border:1px solid #ffffff20;background-color:#26352c;background-size:cover;background-position:center}
+.phone-gallery-card>strong{color:#e9d9bd;font:14px Georgia,serif}
+.phone-gallery-card>p{margin:0;color:#bfc8b8;font:11px/1.45 Georgia,serif}
+.phone-gallery-card>small{color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.1em}
+@media(max-width:540px){.phone-gallery-grid{grid-template-columns:1fr}.phone-camera-preview{min-height:200px}}
+
+.phone-camera-preview.scene-art,.phone-gallery-image.scene-art{position:relative;inset:auto;width:100%;height:auto;pointer-events:auto;transform:none;animation:none}
