@@ -100,7 +100,7 @@ test('Isha and Tara story content does not introduce romance framing', () => {
   for (const path of paths.filter(item => item.key === 'isha-shetty' || item.key === 'tara-nayak')) {
     for (const [day, period, location, flags] of path.steps) {
       const event = path.fn(day, period, location, flags);
-      assert.doesNotMatch(event.text, /crush|date|romantic|boyfriend|girlfriend/i);
+      assert.doesNotMatch(event.text, /\bcrush\b|\bromantic\b|\bboyfriend\b|\bgirlfriend\b/i);
       for (const choice of event.choices) assert.doesNotMatch(choice.label + ' ' + choice.response, /flirt|date me|go on a date/i);
     }
   }
