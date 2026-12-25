@@ -224,7 +224,10 @@ function unlockedPhoneMessages(): PhoneMessage[] {
   return phoneMessages.filter(message => state.flags.includes(message.requiresFlag));
 }
 function updatePhoneBadge(): void {
-  const unread = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
+  const unreadGroup = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
+  const unreadPrivate = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
+  const unseenPosts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
+  const unread = unreadGroup + unreadPrivate + unseenPosts;
   const badge = $('#phone-unread');
   badge.hidden = unread === 0;
   badge.textContent = unread > 9 ? '9+' : String(unread);
@@ -236,7 +239,9 @@ function renderPhoneTabs(): void {
     { id: 'messages', label: 'MESSAGES' },
     { id: 'private', label: 'PRIVATE' },
     { id: 'feed', label: 'NEIGHBOURHOOD' },
-    { id: 'contacts', label: 'CONTACTS' }
+    { id: 'contacts', label: 'CONTACTS' },
+    { id: 'calendar', label: 'CALENDAR' },
+    { id: 'notifications', label: 'ALERTS' }
   ] as const;
   for (const tab of definitions) {
     const button = document.createElement('button');
@@ -257,6 +262,8 @@ function renderPhone(): void {
   $('#phone-private-view').hidden = activePhoneTab !== 'private';
   $('#phone-feed-view').hidden = activePhoneTab !== 'feed';
   $('#phone-contacts-view').hidden = activePhoneTab !== 'contacts';
+  $('#phone-calendar-view').hidden = activePhoneTab !== 'calendar';
+  $('#phone-notifications-view').hidden = activePhoneTab !== 'notifications';
   const footer = $('#phone-footer-note');
 
   if (activePhoneTab === 'messages') {
@@ -294,9 +301,15 @@ function renderPhone(): void {
   } else if (activePhoneTab === 'feed') {
     footer.textContent = 'NEIGHBOURHOOD POSTS · PEOPLE YOU HAVE MET';
     renderNeighbourhoodFeed();
-  } else {
+  } else if (activePhoneTab === 'contacts') {
     footer.textContent = 'CONTACTS UNLOCK AS YOU GET TO KNOW PEOPLE';
     renderPhoneContacts();
+  } else if (activePhoneTab === 'calendar') {
+    footer.textContent = 'TOWN RHYTHM · PEOPLE AND PLACES BY DAY';
+    renderPhoneCalendar();
+  } else {
+    footer.textContent = 'NEW MESSAGES, POSTS AND STORY UPDATES';
+    renderPhoneNotifications();
   }
   updatePhoneBadge();
 }
@@ -304,6 +317,12 @@ function renderPrivatePhoneThreads(): void {
   const container = $('#phone-private-threads');
   container.innerHTML = '';
   const available = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag));
+  let markedRead = false;
+  for (const thread of available) {
+    const readFlag = 'phone-thread-read:' + thread.id;
+    if (!state.flags.includes(readFlag)) { state.flags.push(readFlag); markedRead = true; }
+  }
+  if (markedRead) save(true);
   if (!available.length) {
     const empty = document.createElement('p');
     empty.className = 'phone-empty';
@@ -359,6 +378,12 @@ function renderNeighbourhoodFeed(): void {
   const container = $('#phone-feed-posts');
   container.innerHTML = '';
   const available = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag));
+  let markedSeen = false;
+  for (const post of available) {
+    const seenFlag = 'phone-feed-seen:' + post.id;
+    if (!state.flags.includes(seenFlag)) { state.flags.push(seenFlag); markedSeen = true; }
+  }
+  if (markedSeen) save(true);
   if (!available.length) {
     const empty = document.createElement('p');
     empty.className = 'phone-empty';
