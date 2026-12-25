@@ -111,6 +111,17 @@ test('daily activities depend on the selected place and current time period', as
   assert.equal(world.performDailyActivity(state, 'tea-break', []), null);
 });
 
+test('Ananya story moments appear only at her scheduled location and persist their consequences', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getAnanyaArcEvent\(day, period, state\.world\.locationId, state\.flags, state\.relationships\.ananya\)/);
+  assert.match(main, /const ananyaIsAround = localPeople\.some/);
+  assert.match(main, /id="ananya-arc-modal"/);
+  assert.match(main, /applyChoiceEffects\(state, choice\.effects\)/);
+  assert.match(main, /state\.flags\.push\(event\.completeFlag\)/);
+  assert.match(main, /state\.world = advanceWorldTime\(state\.world\)/);
+  assert.match(main, /You chose: ' \+ choice\.label/);
+});
+
 test('daily life is unlocked at the first-week ending and resumes from its saved clock', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /id="daily-life-screen"/);
