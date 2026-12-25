@@ -58,11 +58,15 @@ test('Ananya’s free-roam storyline remembers earlier choices and reaches disti
   assert.ok(third.choices.some(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-respected-schedule')));
 
   const endingFlags = [...thirdFlags, 'ananya-arc-3-complete'];
-  const ending = arc.getAnanyaArcEvent('SATURDAY', 'AFTERNOON', 'square', endingFlags, stats);
+  const creativeFlags = endingFlags.filter(flag => flag !== 'saturday-contribution-ananya');
+  const ending = arc.getAnanyaArcEvent('SATURDAY', 'AFTERNOON', 'square', creativeFlags, { ...stats, trust: 0 });
   assert.equal(ending.id, 'ananya-arc-ending');
   assert.equal(ending.ending, 'creative-collaborator');
   assert.match(ending.text, /genuine invitation/);
   assert.ok(ending.choices.some(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-watering-rota')));
+
+  const trustedEnding = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', endingFlags, stats);
+  assert.equal(trustedEnding.ending, 'trusted-neighbour');
 
   const boundaryEnding = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-crossed-boundary'], { ...stats, trust: 0, respect: 0 });
   assert.equal(boundaryEnding.ending, 'cordial-distance');
