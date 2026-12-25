@@ -11,7 +11,7 @@
 
 ## Current handoff override — 26 December 2026
 
-Current main is `abcfb83f5ba5a89d7943920761b497374f743294`. PR #34 (younger resident story arcs) and PR #35 (grandparent recurring stories) are merged. The old Section 6 task to wire neighbour homes into the runtime was completed by PRs #32 and #33; do not repeat it. The latest state and next milestone are recorded in Sections 10 and 11. The next content focus is callback-aware everyday social dialogue for the younger residents and grandparents, building on their new recurring arcs.
+Current main is `b22db0cbec612c8d43b1da2c951940e767c2e96f`. PRs #34 (younger resident story arcs), #35 (grandparent recurring stories) and #36 (everyday social dialogue) are merged. The old Section 6 task to wire neighbour homes into the runtime was completed by PRs #32 and #33; do not repeat it. The latest state and next milestone are recorded in Sections 10–12. The next content focus is deeper later-week progression and cross-character continuity for the younger residents and grandparents, with full playtesting when a browser/device test environment is available.
 
 ## 1. What to read first in a fresh chat
 
@@ -266,10 +266,12 @@ Both use existing schedule locations (lake, home, market), character-specific sa
 **Next milestone:** replace the generic daily-social fallback for Isha, Kabir, Rohan and Tara with character-specific, callback-aware ordinary conversations. Enrich Ajja and Ajji's everyday exchanges too, without making every interaction a major story beat. Keep the existing optional arcs, friendship-only boundaries and age-appropriate interactions.
 
 
-## 12. Everyday social dialogue milestone — implementation in progress
+## 12. Everyday social dialogue milestone — merged
 
-**Work branch:** `feat/character-social-dialogue`, based on the merged grandparent story milestone.
+**Merged PR:** [#36 — Add everyday social dialogue and story callbacks](https://github.com/candy222006/the-neighbours-remaster/pull/36)  
+**Merge commit / current main:** `b22db0cbec612c8d43b1da2c951940e767c2e96f`  
+**Work branch:** `feat/character-social-dialogue`.
 
 The current branch replaces the generic daily-social fallback for Isha, Kabir, Rohan, Tara, Ajja and Ajji with character-specific exchanges. Each character has multiple deterministic lines selected by day and period, plus callbacks after their story arcs complete. The existing social action still consumes time and records the exchange in the People journal. The other established neighbour exchanges remain intact.
 
-Tests cover dialogue variety, callbacks, friendship-only boundaries for Isha/Tara, age-appropriate Kabir dialogue and integration with the existing time-costing interaction. No artwork or Android packaging is touched. CI/PR status pending.
+Tests cover dialogue variety, callbacks, friendship-only boundaries for Isha/Tara, age-appropriate Kabir dialogue and integration with the existing time-costing interaction. No artwork or Android packaging is touched. **Verification passed:** [PR verification run #51859305610](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51859305610) passed **169 tests, 0 failures**, TypeScript and production build. PR #36 was squash-merged as `b22db0cbec612c8d43b1da2c951940e767c2e96f`. [Post-merge main verification #51859428123](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51859428123) also succeeded.
