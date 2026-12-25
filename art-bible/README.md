@@ -21,7 +21,7 @@ Existing legacy background files currently remain in this directory's root to av
 - [Environment interaction candidates](ENVIRONMENT-INTERACTION-CANDIDATES.md) — evidence-backed Chapter One interaction targets, cautions against false hotspots and the handoff to runtime implementation.
 - [Neighbourhood continuity and scene map](neighbourhood/CONTINUITY-AND-SCENE-MAP.md) — persistent location rules, connected views and interaction contract.
 - [Main neighbourhood spatial canon](neighbourhood/MAIN-NEIGHBOURHOOD-SPATIAL-CANON.md) — six plot identities, road/path topology, spatial relationships and recurring geography.
-- [Grandparents' home location record](locations/RAO-GRANDPARENTS-HOME.md) — proposed layout, fixed orientation and required camera views.
+- [Grandparents' home location record](locations/RAO-GRANDPARENTS-HOME.md) — observed room anchors, provisional layout and unresolved camera/room connections.
 - [Ananya's family home](locations/ANANYA-FAMILY-HOME.md) — distinct family-home architecture, room graph and camera set.
 - [Devika's home](locations/DEVIKA-HOME.md) — private, tree-screened residence and connected interior plan.
 - [Meera's home](locations/MEERA-HOME.md) — creative home, garden/studio continuity and camera set.
