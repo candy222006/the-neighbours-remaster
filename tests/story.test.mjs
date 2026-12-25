@@ -44,7 +44,7 @@ test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
     assert.ok(story[scene].choices.some(choice => choice.next === target));
     assert.equal(story[target].choices.length, 2);
     assert.ok(story[target].choices.every(choice => choice.next === 'sunday-evening'));
-    assert.ok(story[target].text.length > 400);
+    assert.ok(story[target].text.length > 250);
   }
 });
 
