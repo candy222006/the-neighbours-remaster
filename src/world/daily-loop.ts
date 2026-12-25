@@ -126,12 +126,21 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
   { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'At home between professional commitments', locationId: 'devika-home', status: 'around', days: ['TUESDAY', 'THURSDAY'], periods: ['EVENING'], requiresFlag: 'returned-devika-folder' },
   { id: 'kiran-shetty', name: 'Kiran Shetty', role: 'Civil engineering consultant', activity: 'Reviewing plans at home after returning from a site visit', locationId: 'shetty-home', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY'], periods: ['EVENING'] },
   { id: 'deepa-shetty', name: 'Deepa Shetty', role: 'School administrator', activity: 'Tending the veranda plants and keeping an eye on the household', locationId: 'shetty-home', status: 'around', days: allDays, periods: ['MORNING'] },
-  { id: 'isha-shetty', name: 'Isha Shetty', role: 'Visual communication student', activity: 'Working on a college project at home', locationId: 'shetty-home', status: 'around', days: weekdays, periods: ['AFTERNOON'] },
-  { id: 'kabir-shetty', name: 'Kabir Shetty', role: 'School student', activity: 'At home with a game or building project', locationId: 'shetty-home', status: 'busy', days: weekdays, periods: ['AFTERNOON'] },
+  { id: 'isha-shetty', name: 'Isha Shetty', role: 'Visual communication student', activity: 'Working on a college visual communication brief', locationId: 'shetty-home', status: 'around', days: ['TUESDAY', 'THURSDAY'], periods: ['AFTERNOON'] },
+  { id: 'isha-shetty', name: 'Isha Shetty', role: 'Visual communication student', activity: 'Checking a printed layout at the dining table', locationId: 'shetty-home', status: 'around', days: ['SATURDAY'], periods: ['MORNING'] },
+  { id: 'kabir-shetty', name: 'Kabir Shetty', role: 'School student', activity: 'Building and testing his cardboard town', locationId: 'shetty-home', status: 'around', days: ['SATURDAY'], periods: ['AFTERNOON'] },
+  { id: 'kabir-shetty', name: 'Kabir Shetty', role: 'School student', activity: 'Showing someone the latest version of his model', locationId: 'shetty-home', status: 'around', days: ['SUNDAY'], periods: ['MORNING'] },
+  { id: 'kabir-shetty', name: 'Kabir Shetty', role: 'School student', activity: 'Playing with the model after finishing his homework', locationId: 'shetty-home', status: 'around', days: ['WEDNESDAY'], periods: ['EVENING'] },
+  { id: 'kabir-shetty', name: 'Kabir Shetty', role: 'School student', activity: 'Showing the finished cardboard town to the household', locationId: 'shetty-home', status: 'around', days: ['SATURDAY'], periods: ['EVENING'] },
   { id: 'sandeep-nayak', name: 'Sandeep Nayak', role: 'Logistics manager', activity: 'Checking a few work messages after returning home', locationId: 'nayak-home', status: 'busy', days: weekdays, periods: ['EVENING'] },
   { id: 'kavitha-nayak', name: 'Kavitha Nayak', role: 'Biology teacher', activity: 'Reading or preparing lessons at home', locationId: 'nayak-home', status: 'around', days: allDays, periods: ['MORNING'] },
   { id: 'rohan-nayak', name: 'Rohan Nayak', role: 'College student', activity: 'Unwinding at home with music or a game', locationId: 'nayak-home', status: 'around', days: allDays, periods: ['EVENING'] },
-  { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Back from campus and catching up on her own interests', locationId: 'nayak-home', status: 'around', days: weekdays, periods: ['AFTERNOON'] }
+  { id: 'rohan-nayak', name: 'Rohan Nayak', role: 'College student', activity: 'Checking the game-night setup with friends', locationId: 'cafe', status: 'around', days: ['WEDNESDAY'], periods: ['EVENING'] },
+  { id: 'rohan-nayak', name: 'Rohan Nayak', role: 'College student', activity: 'Walking back from the bus stop after a college errand', locationId: 'green-path', status: 'around', days: ['FRIDAY'], periods: ['AFTERNOON'] },
+  { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Back from campus and catching up on her own interests', locationId: 'nayak-home', status: 'around', days: weekdays, periods: ['AFTERNOON'] },
+  { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Taking a break after music-group rehearsal', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['EVENING'] },
+  { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Meeting a friend after rehearsal', locationId: 'cafe', status: 'around', days: ['TUESDAY'], periods: ['EVENING'] },
+  { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Back home after the campus performance', locationId: 'nayak-home', status: 'around', days: ['FRIDAY'], periods: ['EVENING'] }
 
 ];
 
