@@ -911,3 +911,5 @@
 .neighbour-home-hotspot-button{width:100%;padding:10px 12px;border:1px solid #ffffff25;background:#ffffff08;color:#d9d5c8;font:12px Georgia,serif;text-align:left}
 .neighbour-home-hotspot-button.is-selected{border-color:#d5b58a;color:#f5d7ae;background:#d5b58a18}
 .home-room-nav button:disabled{opacity:.38;cursor:not-allowed}
+
+.home-room-layout.is-neighbour-home{grid-template-columns:minmax(0,1fr)}
