@@ -67,6 +67,27 @@ test('Meera’s first photography conversation offers distinct work, artistic an
   assert.match(story['wednesday-meera-give-space'].text, /deadline/i);
 });
 
+test('Devika’s first work conversation explores professional judgement and respects her deadline', () => {
+  const work = story['thursday-devika-work'];
+  const expected = [
+    { next: 'thursday-devika-plain-language', stat: 'familiarity', phrase: /plain language|ordinary word/i },
+    { next: 'thursday-devika-client-pressure', stat: 'respect', phrase: /responsibility|risk/i },
+    { next: 'thursday-devika-deadline', stat: 'respect', phrase: /deadline|lunch/i }
+  ];
+  assert.equal(work.choices.length, 3);
+  for (const route of expected) {
+    const choice = work.choices.find(candidate => candidate.next === route.next);
+    assert.ok(choice, 'missing Devika conversation route: ' + route.next);
+    assert.equal(choice.effects?.[0]?.character, 'devika');
+    assert.equal(choice.effects?.[0]?.changes?.[route.stat], 1);
+    assert.equal(story[route.next].next, 'thursday-devika-close');
+    assert.ok(story[route.next].text.length > 400, route.next + ' should be a substantive scene');
+    assert.match(story[route.next].text, route.phrase);
+  }
+  assert.match(story['thursday-devika-client-pressure'].text, /cannot make the choice for them/i);
+  assert.match(story['thursday-devika-deadline'].text, /without a promise/i);
+});
+
 test('every authored beat can be reached from the opening', () => {
   const visited = new Set();
   const pending = ['arrival'];
