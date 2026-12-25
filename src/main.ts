@@ -596,7 +596,7 @@ function renderPhoneCalendar(): void {
     const title = document.createElement('strong');
     title.textContent = period;
     section.append(title);
-    const people = allScheduledPeople(selectedPhoneCalendarDay as typeof WORLD_DAYS[number], period, state.flags);
+    const people = allScheduledPeople(selectedPhoneCalendarDay as typeof WORLD_DAYS[number], period, state.flags, Math.floor(state.world.dayIndex / WORLD_DAYS.length) * WORLD_DAYS.length + WORLD_DAYS.indexOf(selectedPhoneCalendarDay as typeof WORLD_DAYS[number]));
     if (!people.length) {
       const empty = document.createElement('p');
       empty.textContent = 'No scheduled neighbourhood activity.';
@@ -2082,12 +2082,12 @@ function renderDailyLife(): void {
 
   const activities = $('#daily-activities');
   activities.innerHTML = '';
-  const localPeople = peopleAt(day, period, state.world.locationId, state.flags);
+  const localPeople = peopleAt(day, period, state.world.locationId, state.flags, state.world.dayIndex);
   const arcCandidate = getCharacterArcEvent(day, period, state.world.locationId, state.flags, state.relationships, state.world.week);
   const characterArc = arcCandidate && localPeople.some(person => person.id === arcCandidate.character && person.status === 'around')
     ? arcCandidate
     : null;
-  const availableActivities = activitiesAt(state.world.locationId, period, state.flags, day)
+  const availableActivities = activitiesAt(state.world.locationId, period, state.flags, day, state.world.dayIndex)
     .filter(activity => activity.id !== 'ananya-garden' || localPeople.some(person => person.id === 'ananya' && person.status === 'around'));
   if (!availableActivities.length) {
     const empty = document.createElement('p');
