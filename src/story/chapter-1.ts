@@ -807,9 +807,9 @@ export const chapterOneStory: Story = {
     period: 'EVENING',
     text: 'ನೋಟಿಸ್ ನೋಡಿದಿಯಾ? ನಾಳೆ ಹೋಗೋಣ ಅಂತ ಯೋಚನೆ ಇದೆಯಾ? (Did you see the notice? Thinking of going tomorrow?)',
     choices: [
-      { label: '“I’ll go for a while. Could be nice.”', next: 'friday-prepare' },
-      { label: '“Maybe. I’ll decide in the morning.”', next: 'friday-undecided' },
-      { label: '“I think I’ll stay home tomorrow.”', next: 'friday-decline' }
+      { label: '“I’ll go for a while. Could be nice.”', next: 'friday-prepare', effects: [{ flag: 'saturday-plan-accepted' }] },
+      { label: '“Maybe. I’ll decide in the morning.”', next: 'friday-undecided', effects: [{ flag: 'saturday-plan-undecided' }] },
+      { label: '“I think I’ll stay home tomorrow.”', next: 'friday-decline', effects: [{ flag: 'saturday-plan-declined' }] }
     ]
   },
   'friday-prepare': {
@@ -852,10 +852,36 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     text: 'ಚಹಾ ಕುಡಿ. ಹೊರಗೆ ಜನ ಸೇರುತ್ತಿದ್ದಾರೆ. Feel like joining ಅಂದ್ರೆ ಈಗ ಹೋಗಬಹುದು.',
     choices: [
-      { label: 'Go early and see what needs doing.', next: 'saturday-arrival' },
+      { label: 'Join Ajja and Ajji early, as you said you would.', next: 'saturday-arrival-accepted', requiresFlag: 'saturday-plan-accepted' },
+      { label: 'Make your decision now and join them.', next: 'saturday-arrival-undecided', requiresFlag: 'saturday-plan-undecided' },
+      { label: 'Change your mind and join them after all.', next: 'saturday-arrival-reconsidered', requiresFlag: 'saturday-plan-declined' },
       { label: 'Help Ajji pack the supplies first.', next: 'saturday-supplies' },
       { label: 'Stay home and enjoy a quiet morning.', next: 'saturday-home' }
     ]
+  },
+  'saturday-arrival-accepted': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-arrival',
+    text: 'You said yesterday that you might come, so I kept the spare gloves near the door. ಅಷ್ಟೇ, no special preparation. He hands me the pair with a small smile. “ಬಾ, ಹೋಗೋಣ. We can see what needs doing when we get there.” It feels less like being recruited and more like following through on an ordinary plan.'
+  },
+  'saturday-arrival-undecided': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-arrival',
+    text: '“ನಿನ್ನೆ decide ಮಾಡ್ತೀನಿ ಅಂದಿದ್ದೆ ಅಲ್ವಾ?” Ajji asks, tying the cloth bag closed. I tell her I feel like going now. “ಸರಿ, ಹಾಗಿದ್ರೆ ಬಾ. There is no need to hurry.” She gives me a small pair of gloves and reminds me that we can come home whenever we have had enough. The decision is mine; the morning can take care of itself.'
+  },
+  'saturday-arrival-reconsidered': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'SATURDAY',
+    period: 'MORNING',
+    next: 'saturday-arrival',
+    text: '“ಅಯ್ಯೋ, ಮನಸ್ಸು ಬದಲಾಯಿತಾ?” Ajja asks when I come downstairs. There is no disappointment in his voice, only mild amusement. I say I thought I would rather get out of the house after all. “ಒಳ್ಳೆಯದೇ. But don’t come because you think you have to.” He waits while I find my shoes, then we leave together without making the change of plan into a big announcement.'
   },
   'saturday-supplies': {
     speaker: 'Saraswathi',
