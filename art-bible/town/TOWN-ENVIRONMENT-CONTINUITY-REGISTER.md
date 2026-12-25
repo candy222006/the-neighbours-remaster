@@ -9,21 +9,21 @@ This document does not approve, relocate, rename or redesign any existing image.
 - The story town is fictional and inland in coastal Karnataka, between Udupi and Mangaluru.
 - It is a modern, low-rise town. It must not read as a remote village, a resort settlement, a dense Bengaluru imitation or a skyline of high-rise buildings.
 - The wider landscape is tropical and green, with Western Ghats-inspired ridgelines. The Arabian Sea coast is a reachable day-to-day regional destination, not the immediate setting of the residential neighbourhood.
-- The main six-house neighbourhood connects to ordinary town facilities by a local road. Its south-west and south-east connectors are already described in the neighbourhood spatial canon, but their exact relationship to individual town locations is not established.
+- The main six-house neighbourhood connects to ordinary town facilities by a local road. The existence of the residential entrance and a gently curving internal road is established at a broad level; exact compass bearings, connector count and road topology remain unresolved.
 - Public locations should feel like parts of one functioning town, not isolated interchangeable backdrops.
 
 ## Existing town-facing image files
 
-The current repository register identifies these files by filename. Their actual visual content, camera direction, architectural details and runtime usage still require direct image review; filenames alone are not sufficient evidence to describe those details.
+The table distinguishes direct visual observations from items still awaiting inspection. Repository presence and filenames alone are not sufficient evidence.
 
-| Existing file | Filename-level subject only | What remains to be checked |
+| Existing file | Current visual evidence | What remains to be checked |
 |---|---|---|
-| `bg05_provision_shop.png` | Provision shop | Building frontage, shop interior/exterior status, road context, signage/text, nearby landmarks and camera direction |
-| `bg06_tea_stall.png` | Tea stall | Stall/building form, seating, street relationship, nearby landmarks and camera direction |
-| `bg08_town_square.png` | Town square | Actual scale, edges, access roads, planting, surrounding building heights and camera direction |
-| `bg09_market_street.png` | Market street | Street width, shop continuity, traffic space, building rhythm and connection to the square |
-| `bg10_lakeside.png` | Lakeside | Whether this is a lake, reservoir or other waterbody in the source image; shoreline form, access, vegetation and town relationship |
-| `bg07_green_walking_path.png` | Green walking path | Whether it depicts the neighbourhood's western path, a separate public walking route, or another location; surface, route direction and landscape anchors |
+| `bg05_provision_shop.png` | Visually inspected: compact open-front shop interior, shelves, hanging packaged goods, jars, front counter, produce crates and sacks; entrance reveals a narrow paved road and low-rise tiled-roof property with a parked scooter. | Full exterior/frontage, exact street, signage and nearby landmarks. |
+| `bg06_tea_stall.png` | Visually inspected: open-air tea counter beneath a simple roof, metal counter, kettle, tea vessels, jars, glasses, stools and small table; large roadside tree, modest road, scooter and low-rise building opposite. | Exact junction, road direction, frontage details and relationship to other businesses. |
+| `bg08_town_square.png` | Filename-level subject only; image not yet visually verified. | Actual scale, edges, access roads, planting, surrounding building heights and camera direction. |
+| `bg09_market_street.png` | Filename-level subject only; image not yet visually verified. | Street width, shop continuity, traffic space, building rhythm and connection to the square. |
+| `bg10_lakeside.png` | Visually inspected: broad lake, near-shore paved promenade with low posts and dark rails, large shade tree in the left foreground, low-rise buildings across the water and a forested hill behind them. | Lake name, exact shoreline/access layout, map position and route from town. The source depicts a lake, not a river. |
+| `bg07_green_walking_path.png` | Filename-level subject only; image not yet visually verified. | Whether it depicts the neighbourhood's green-edge route or another public walking route; surface, route direction and landscape anchors. |
 
 Do not infer the missing `bg04` subject. The numbering gap is explicitly unresolved in the asset register.
 
@@ -34,7 +34,7 @@ The available written environment canon does not yet establish:
 - Whether the tea stall is beside the provision shop, near the market, or elsewhere.
 - Whether the market street directly opens into the town square.
 - Whether the lakeside is inside town limits, on the town edge, or a short trip outside town.
-- Whether the green walking path is the same route as the neighbourhood's western path.
+- Whether the green walking path is the same route as the neighbourhood's green-edge path.
 - The exact route, distance or travel time between the neighbourhood and any of these individual locations.
 - The orientation, camera direction or exact surrounding landmarks visible from each existing background.
 
@@ -56,7 +56,7 @@ Compare related views before declaring two backgrounds adjacent. A shop image an
 ## Rules for future town environment artwork
 
 - Preserve the low-rise coastal-Karnataka town identity and realistic everyday infrastructure.
-- Use one consistent architectural and landscape language across connected public locations, while allowing individual businesses to have distinct façades.
+- Use one consistent architectural and landscape language across connected locations, while allowing individual businesses to have distinct façades.
 - Keep roads and public spaces proportionate; do not turn every location into a broad boulevard or pedestrian plaza.
 - Avoid baked-in readable text, logos, watermarks and invented business names.
 - Do not add a landmark, waterbody, road junction or building to a view unless its position is supported by the established map or a reviewed reference.
@@ -65,4 +65,4 @@ Compare related views before declaring two backgrounds adjacent. A shop image an
 
 ## Next evidence needed
 
-The next reliable step is to inspect the actual existing town images and compare them with any explicit town-location descriptions in the master project source. Only after that review should a town map or connected town camera set be authored.
+After the user explicitly confirms that the current upload batch is complete, inspect the remaining environment references and compare them with explicit town-location descriptions in the master project source. Until then, do not inspect or alter any incoming uploads. Only after the existing evidence is reconciled should a town map or connected town camera set be authored.
