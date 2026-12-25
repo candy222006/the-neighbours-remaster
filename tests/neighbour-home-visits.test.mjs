@@ -7,14 +7,14 @@ const homeSource = await readFile(new URL('../src/world/neighbour-homes.ts', imp
 const homeJavascript = ts.transpileModule(homeSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
-const homeModuleUrl = 'data:text/javascript,' + encodeURIComponent(homeJavascript);
+const homeModuleUrl = 'data:text/javascript;base64,' + Buffer.from(homeJavascript, 'utf8').toString('base64');
 
 const visitsSource = (await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8'))
   .replace("from './neighbour-homes';", "from '" + homeModuleUrl + "';");
 const visitsJavascript = ts.transpileModule(visitsSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
-const visitsModuleUrl = 'data:text/javascript,' + encodeURIComponent(visitsJavascript);
+const visitsModuleUrl = 'data:text/javascript;base64,' + Buffer.from(visitsJavascript, 'utf8').toString('base64');
 const visits = await import(visitsModuleUrl);
 
 test('a visit begins at the authored arrival room and increments its visit number', () => {
