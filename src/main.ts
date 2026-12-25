@@ -1187,7 +1187,12 @@ function advance(): void {
   save(true);
   render();
 }
-$('#start-button').addEventListener('click', () => begin(false));
+$('#start-button').addEventListener('click', () => openSaveSlots('new'));
+$('#save-slots-button').addEventListener('click', () => openSaveSlots('load'));
+$('#menu-save-slots-button').addEventListener('click', () => {
+  $('#menu-modal').hidden = true;
+  openSaveSlots('save');
+});
 $('#title-settings-button').addEventListener('click', () => { $('#settings-modal').hidden = false; });
 $('#credits-button').addEventListener('click', () => { $('#credits-modal').hidden = false; });
 $('#menu-button').addEventListener('click', () => {
@@ -1351,7 +1356,20 @@ $('#history-button').addEventListener('click', () => {
   $('#history-modal').hidden = false;
 });
 $('#people-button').addEventListener('click', () => { renderPeople(); $('#people-modal').hidden = false; });
-$('#text-size').addEventListener('change', (event) => { textScale = Number((event.target as HTMLSelectElement).value); if (!$('#dialogue-wrap').hidden) render(); });
+$('#text-size').addEventListener('change', (event) => {
+  textScale = Number((event.target as HTMLSelectElement).value);
+  $('#dialogue').style.fontSize = 'calc(1rem * ' + textScale + ')';
+  saveUserSettings();
+});
+$('#text-speed').addEventListener('change', (event) => {
+  textSpeed = (event.target as HTMLSelectElement).value as TextSpeed;
+  saveUserSettings();
+  if (textSpeed === 'instant' && isTyping) finishDialogueText();
+});
+$('#skip-read-text').addEventListener('change', (event) => {
+  skipReadText = (event.target as HTMLInputElement).checked;
+  saveUserSettings();
+});
 $('#save-button').addEventListener('click', () => save());
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
   $('#' + button.dataset.close).hidden = true;
@@ -1367,4 +1385,5 @@ document.addEventListener('keydown', (event) => {
     else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) $('#menu-modal').hidden = false;
   }
 });
+loadUserSettings();
 if (load()) $('#continue-button').hidden = false;
