@@ -78,7 +78,8 @@ const LEGACY_SAVE_KEYS = [
   'neighbours-remaster-save-v2'
 ];
 const SETTINGS_KEY = 'neighbours-remaster-settings-v1';
-const characters: { key: CharacterKey; name: string; role: string }[] = [
+type PortraitCharacterKey = 'ananya' | 'meera' | 'devika';
+const characters: { key: PortraitCharacterKey; name: string; role: string }[] = [
   { key: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer' },
   { key: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer' },
   { key: 'devika', name: 'Devika Menon', role: 'Neighbour · Legal consultant' }
@@ -90,7 +91,7 @@ const peopleDirectory: { key: CharacterKey; name: string; role: string }[] = [
   { key: 'rohan-nayak', name: 'Rohan Nayak', role: 'Neighbour · College student' },
   { key: 'tara-nayak', name: 'Tara Nayak', role: 'Neighbour · College student' }
 ];
-const portraitAssets: Partial<Record<CharacterKey, string>> = {
+const portraitAssets: Record<PortraitCharacterKey, string> = {
   ananya: new URL('../art-bible/characters/ananya.png', import.meta.url).href,
   meera: new URL('../art-bible/characters/meera.png', import.meta.url).href,
   devika: new URL('../art-bible/characters/devika.png', import.meta.url).href
