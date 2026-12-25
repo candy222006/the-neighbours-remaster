@@ -1821,7 +1821,7 @@ function renderPeople(): void {
     heading.className = 'person-heading';
     const identity = document.createElement('div');
     identity.className = 'person-identity';
-    const portraitPath = portraitAssets[person.key];
+    const portraitPath = person.key in portraitAssets ? portraitAssets[person.key as PortraitCharacterKey] : undefined;
     if (portraitPath) {
       const portrait = document.createElement('img');
       portrait.className = 'person-portrait';
