@@ -128,6 +128,8 @@ let skipReadText = true;
 let isTyping = false;
 let typingTimer: number | null = null;
 let dialogueFullText = '';
+let calendarMonthOffset = 0;
+let selectedCalendarDate: Date | null = null;
 let toastTimer = 0;
 let lastInspectionTrigger: HTMLButtonElement | null = null;
 let selectedMapLocation = 'home';
@@ -520,6 +522,153 @@ function getSaveSlotDetails(id: string): SaveSlotDetails | null {
   } catch {
     return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE' };
   }
+}
+
+function recordJournalEntry(category: JournalCategory, title: string, body: string): void {
+  const beat = state.mode === 'story' ? story[state.beatId] : null;
+  const date = beat?.day
+    ? 'CHAPTER ONE · ' + beat.day
+    : state.mode === 'story'
+      ? 'CHAPTER ONE'
+      : formatWorldDate(getWorldDate(state.world));
+  const period = beat?.period ?? (state.mode === 'story' ? 'STORY' : currentWorldPeriod(state.world));
+  const entry: JournalEntry = {
+    id: Date.now() + '-' + state.journal.length,
+    date,
+    period,
+    category,
+    title: title.slice(0, 120),
+    body: body.slice(0, 800)
+  };
+  state.journal.push(entry);
+  if (state.journal.length > 300) state.journal = state.journal.slice(-300);
+}
+
+function renderJournal(): void {
+  const filter = $<HTMLSelectElement>('#journal-filter').value as 'all' | JournalCategory;
+  const entries = [...state.journal].reverse().filter(entry => filter === 'all' || entry.category === filter);
+  const list = $('#journal-entry-list');
+  list.innerHTML = '';
+  $('#journal-count').textContent = entries.length + (entries.length === 1 ? ' ENTRY' : ' ENTRIES');
+  if (entries.length === 0) {
+    const empty = document.createElement('p');
+    empty.className = 'journal-empty';
+    empty.textContent = state.journal.length === 0
+      ? 'Your journal is still empty. Conversations, activities and days worth remembering will appear here.'
+      : 'There are no entries in this category yet.';
+    list.append(empty);
+    return;
+  }
+  for (const entry of entries) {
+    const card = document.createElement('article');
+    card.className = 'journal-entry journal-' + entry.category;
+    const meta = document.createElement('div');
+    meta.className = 'journal-entry-meta';
+    const date = document.createElement('span');
+    date.textContent = entry.date + ' · ' + entry.period;
+    const category = document.createElement('small');
+    category.textContent = entry.category.toUpperCase();
+    meta.append(date, category);
+    const title = document.createElement('h3');
+    title.textContent = entry.title;
+    const body = document.createElement('p');
+    body.textContent = entry.body;
+    card.append(meta, title, body);
+    list.append(card);
+  }
+}
+
+function renderCalendar(): void {
+  const currentDate = getWorldDate(state.world);
+  const monthDate = new Date(currentDate.getFullYear(), currentDate.getMonth() + calendarMonthOffset, 1);
+  $('#calendar-month-title').textContent = formatWorldMonth(monthDate);
+  $('#calendar-current-date').textContent = 'TODAY · ' + formatWorldDate(currentDate);
+  const grid = $('#calendar-grid');
+  grid.innerHTML = '';
+  const firstWeekday = (monthDate.getDay() + 6) % 7;
+  const daysInMonth = new Date(monthDate.getFullYear(), monthDate.getMonth() + 1, 0).getDate();
+  for (let blank = 0; blank < firstWeekday; blank++) {
+    const spacer = document.createElement('span');
+    spacer.className = 'calendar-blank';
+    grid.append(spacer);
+  }
+  for (let day = 1; day <= daysInMonth; day++) {
+    const date = new Date(monthDate.getFullYear(), monthDate.getMonth(), day);
+    const festivals = getFestivalsForDate(date);
+    const weather = getWeatherForDate(date);
+    const isToday = date.toDateString() === currentDate.toDateString();
+    const isSelected = !!selectedCalendarDate && date.toDateString() === selectedCalendarDate.toDateString();
+    const cell = document.createElement('button');
+    cell.type = 'button';
+    cell.className = 'calendar-day' + (isToday ? ' is-today' : '') + (isSelected ? ' is-selected' : '') + (festivals.length ? ' has-event' : '');
+    cell.dataset.weather = weather.condition;
+    cell.textContent = String(day);
+    cell.title = weather.label + (festivals.length ? ' · ' + festivals.map(event => event.name).join(', ') : '');
+    cell.addEventListener('click', () => {
+      selectedCalendarDate = date;
+      renderCalendar();
+    });
+    grid.append(cell);
+  }
+
+  const selected = selectedCalendarDate ?? currentDate;
+  const weather = getWeatherForDate(selected);
+  const festivals = getFestivalsForDate(selected);
+  const detail = $('#calendar-day-detail');
+  detail.innerHTML = '';
+  const dateTitle = document.createElement('h3');
+  dateTitle.textContent = formatWorldDate(selected);
+  const weatherLine = document.createElement('p');
+  weatherLine.className = 'calendar-weather-line';
+  weatherLine.textContent = weather.icon + '  ' + weather.label + ' · ' + weather.temperature + '°C';
+  const weatherDescription = document.createElement('p');
+  weatherDescription.textContent = weather.description;
+  detail.append(dateTitle, weatherLine, weatherDescription);
+  if (festivals.length) {
+    for (const festival of festivals) {
+      const event = document.createElement('article');
+      event.className = 'calendar-festival-detail';
+      const name = document.createElement('strong');
+      name.textContent = festival.name;
+      const description = document.createElement('p');
+      description.textContent = festival.description;
+      event.append(name, description);
+      detail.append(event);
+    }
+  } else {
+    const noEvent = document.createElement('small');
+    noEvent.textContent = 'No festival is scheduled for this date.';
+    detail.append(noEvent);
+  }
+
+  const upcoming = $('#calendar-upcoming');
+  upcoming.innerHTML = '';
+  const upcomingTitle = document.createElement('span');
+  upcomingTitle.className = 'map-eyebrow';
+  upcomingTitle.textContent = 'UPCOMING IN TOWN';
+  upcoming.append(upcomingTitle);
+  for (const item of getUpcomingFestivals(currentDate, 4)) {
+    const row = document.createElement('div');
+    row.className = 'calendar-upcoming-row';
+    const name = document.createElement('strong');
+    name.textContent = item.festival.name;
+    const dateLabel = document.createElement('small');
+    dateLabel.textContent = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short' }).format(item.date);
+    row.append(name, dateLabel);
+    upcoming.append(row);
+  }
+}
+
+function openCalendar(): void {
+  calendarMonthOffset = 0;
+  selectedCalendarDate = getWorldDate(state.world);
+  renderCalendar();
+  $('#calendar-modal').hidden = false;
+}
+
+function openJournal(): void {
+  renderJournal();
+  $('#journal-modal').hidden = false;
 }
 
 function renderSaveSlots(): void {
