@@ -1279,3 +1279,67 @@ Kannada is a regular part of the spoken world, not a rare garnish. The target is
 - [ ] Convert scenes to structured game data only after script approval.
 - [ ] Test all optional-scene and missed-scene paths.
 - [ ] Ensure no branch requires a relationship score to continue the chapter.
+
+
+---
+
+## Runtime story expansion addendum — 25 December 2026
+
+The first-pass screenplay above has been expanded in the executable scene graph. The following additions are now part of the Week One draft. They are optional where noted and use the existing scene, choice, flag and relationship-effect model; no new gameplay systems or save fields are required.
+
+### Monday — More of the family home
+
+- The first veranda conversation can branch into Srinivasa's memories of the house and family life.
+- Saraswathi can explain the small practical changes she has made to the house and guest room.
+- These are ordinary memories, not a dramatic family-history reveal. Both grandparents remember the past with affection while acknowledging that the house and people have changed.
+
+### Tuesday — Ananya beyond the introduction
+
+- Candy can ask about Ananya's garden, interior-design work or the routines she protects for herself.
+- Her work is framed around how people actually use a home, not simply how a room photographs.
+- Her family life appears through ordinary interruptions and practical compromises. Her marriage and children remain real parts of her life, not obstacles or props.
+
+### Wednesday — Meera beyond the camera
+
+- Meera can discuss the difference between client work and photographs she takes for herself.
+- Optional branches let Candy see a personal photograph or walk a short stretch of the green path with her.
+- The emphasis is on her visual curiosity and independent creative life, not instant intimacy.
+
+### Thursday — Devika's boundaries
+
+- Devika can explain how she protects the line between professional availability and private time.
+- Candy can respect that boundary or let her return to her day.
+- Her composure is not treated as coldness, and her private history is not used as an exposition shortcut.
+
+### Friday — Candy's own evening and family contact
+
+- Candy may call Nandini, Arjun, Lakshmi or Raghav, with distinct conversations rather than one generic family message.
+- The alternative is a quiet personal evening: writing down moments from the week or sitting with the grandparents and listening to the radio.
+- The family call is optional; declining it does not imply conflict or neglect.
+
+### Saturday — The neighbours as a group
+
+- Each of the three neighbours receives a personal follow-up after the chosen contribution.
+- The shared work now includes a discussion about maintenance, realistic commitments, consent in photography and designing a space people can actually use.
+- The player can respond through Ananya's practical design perspective, Meera's documentary perspective or Devika's shared-responsibility perspective.
+
+### Sunday — Personal connections and family
+
+- The player can take an unhurried walk and visit Ananya, Meera or Devika if the earlier relationship flags permit it.
+- A separate optional group call brings Nandini, Arjun, Lakshmi and Raghav into the first week together.
+- These scenes return naturally to the Sunday closing conversation; they do not create a separate ending.
+
+### Continuity and presentation corrections
+
+- Ananya's Week Three and Week Four dialogue no longer contains double-escaped newline sequences that could display as literal `\\n` text.
+- Ananya's final Week Five scene now offers different choices for strained outcomes. A player who crossed a boundary is not offered an intimate tea invitation as though the relationship were warm.
+- The new branches preserve the existing save structure. They use existing flags and relationship effects only.
+
+### Playtime target and current estimate
+
+The target remains **2–3 hours for a normal first playthrough of Week One**, with **5–6 hours** for a player who explores thoroughly, follows optional conversations and revisits branches.
+
+The current executable scene text is approximately **11,400 words** before choice labels, UI pacing, scene transitions and exploration. At 150 words per minute, that is about 76 minutes of uninterrupted reading. This is not a playtest result and does not yet prove the target. The next story pass should add depth where it creates new character understanding or consequences, then a measured playthrough should establish the real duration.
+
+**Executable scene source:** `src/story/chapter-1.ts`  
+**Status:** Expanded draft; not yet playtested or locked.
