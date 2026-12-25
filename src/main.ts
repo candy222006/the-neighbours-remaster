@@ -465,6 +465,12 @@ function load(): boolean {
   try {
     const storedActive = localStorage.getItem(ACTIVE_SLOT_KEY);
     if (isValidSlotId(storedActive)) activeSlotId = storedActive;
+    for (const id of slotIds) {
+      const previousSlot = localStorage.getItem(PREVIOUS_SLOT_KEY_PREFIX + id);
+      if (previousSlot && !localStorage.getItem(slotStorageKey(id))) {
+        localStorage.setItem(slotStorageKey(id), previousSlot);
+      }
+    }
     const legacy = LEGACY_SAVE_KEYS.map(key => localStorage.getItem(key)).find((value): value is string => !!value);
     if (legacy && !localStorage.getItem(slotStorageKey('slot-1'))) {
       localStorage.setItem(slotStorageKey('slot-1'), legacy);
