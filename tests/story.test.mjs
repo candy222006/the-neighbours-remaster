@@ -1559,8 +1559,9 @@ test('phone has functional private threads, a neighbour feed and persistent reac
     assert.match(main, new RegExp('function ' + fn + '\\('));
   }
   for (const person of ['Ananya Rao', 'Meera Iyer', 'Devika Menon']) {
-    assert.ok(main.includes(person + '’s post') || main.includes(person + '’s'));
+    assert.ok(main.includes(person), 'missing phone character: ' + person);
   }
+  for (const postId of ['ananya-plants', 'meera-light', 'devika-notice']) assert.ok(main.includes(postId));
   assert.match(main, /phone-replied:' \+ thread\.id \+ ':' \+ reply\.id/);
   assert.match(main, /phone-liked:' \+ post\.id/);
   assert.match(main, /recordJournalEntry\('people', 'Message with '/);
