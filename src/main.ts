@@ -1012,8 +1012,36 @@ function renderTownLife(): void {
 function renderDailyLife(): void {
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
-  $('#daily-date').textContent = 'WEEK ' + state.world.week + ' · ' + day;
+  const currentDate = getWorldDate(state.world);
+  const weather = getWeatherForDate(currentDate);
+  $('#daily-date').textContent = 'WEEK ' + state.world.week + ' · ' + formatWorldDate(currentDate).toUpperCase();
   $('#daily-time').textContent = period;
+  $('#daily-weather-card').dataset.condition = weather.condition;
+  $('#daily-weather-icon').textContent = weather.icon;
+  $('#daily-weather-label').textContent = weather.label.toUpperCase() + ' · ' + weather.temperature + '°C';
+  $('#daily-weather-detail').textContent = weather.description;
+  const festival = getFestivalsForDate(currentDate)[0] ?? null;
+  const festivalBanner = $('#daily-festival-banner');
+  festivalBanner.hidden = !festival;
+  if (festival) {
+    $('#daily-festival-title').textContent = festival.name;
+    $('#daily-festival-description').textContent = festival.description;
+    const festivalAction = $<HTMLButtonElement>('#daily-festival-action');
+    const visitedFlag = 'festival-' + festival.id + '-visited';
+    const alreadyVisited = state.flags.includes(visitedFlag);
+    festivalAction.disabled = alreadyVisited;
+    festivalAction.textContent = alreadyVisited ? 'EVENT RECORDED' : state.world.locationId === festival.locationId ? 'TAKE PART' : 'GO TO EVENT';
+    festivalAction.onclick = () => {
+      if (alreadyVisited) return;
+      if (state.world.locationId !== festival.locationId) {
+        state.world = travelToPlace(state.world, festival.locationId);
+        save(true);
+        renderDailyLife();
+        return;
+      }
+      openPersonalActivity(getFestivalActivityEvent(festival));
+    };
+  }
   const clock = $('#daily-clock-track');
   clock.innerHTML = '';
   for (const slot of ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT']) {
