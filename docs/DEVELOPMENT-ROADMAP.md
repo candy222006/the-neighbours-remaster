@@ -40,6 +40,10 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 ### Home and devices
 - [~] Home explorer with living room, kitchen, veranda and Candy’s bedroom; touch hotspots, object descriptions, journal discoveries and time-advancing actions. Connected-room navigation, more rooms and deeper household simulation remain outstanding.
+- [x] Canonical six-house directory: the grandparents’ existing home plus the Ananya, Devika, Meera, Shetty and Nayak homes. The grandparents’ interior remains in `home-rooms.ts`; the five neighbour interiors are in `neighbour-homes.ts`.
+- [x] Five named neighbour-home content blueprints replace the three generic placeholders. Ananya has her established seven-room layout; Meera, Devika, Shetty and Nayak now have distinct authored room/access/hotspot foundations.
+- [x] Tested neighbour-home visit lifecycle with guest, invitation and family-only room access, per-day action limits, visit snapshots and explicit unknown-home rejection.
+- [~] The neighbour-home registry and visit lifecycle are data/runtime foundations only. They are not yet wired into the town map, daily-life home explorer, resident schedules or story encounter flow. Shetty/Nayak characters are canonised in the character bible but are not yet playable/scheduled residents.
 - [~] Phone with group messages, private neighbour threads, neighbourhood feed, contacts, calendar, notification centre, camera, gallery and the first My Plans commitment view. Calls, family threads, editable reminders and broader utility features remain outstanding.
 - [~] Bedroom computer desktop with project tasks, offline browser articles, local files, games entry point and editable persistent Notes app. Email, richer file management, multiple notebooks and more substantial game/media activities remain outstanding.
 
