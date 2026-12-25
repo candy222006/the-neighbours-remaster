@@ -23,7 +23,7 @@ This is the complete intended scope of THE NEIGHBOURS: an Android-first, offline
 - [x] Enterable Kavya’s Bakery with a scheduled baker, product menu, wallet-checked order, time advance and persistent collection.
 - [x] Enterable Sahana Pharmacy with a scheduled pharmacist, general product information, wallet-checked purchases and bag inventory updates.
 - [x] Interactive open-air morning market with two scheduled vendors, six produce/spice products, vendor dialogue and persistent bag purchases.
-- [~] Home explorer with living room, kitchen, veranda and bedroom; touch hotspots, object descriptions, journal discoveries and time-advancing actions. Final room art, more rooms and deeper household simulation remain outstanding.
+- [~] Home explorers for the grandparents’ house (four rooms) and Ananya’s home (six rooms), with touch hotspots, object descriptions, journal discoveries and time-advancing actions. Connected-room movement, household-member interactions and deeper home simulation remain outstanding.
 - [~] Phone app shell with group messages, private neighbour threads, reply choices, neighbourhood feed, saved reactions and contacts. Gallery, calls, notifications, calendar and family threads remain outstanding.
 - [~] Bedroom computer desktop with project tasks, offline browser articles, local files and a games entry point. Notes editing, email, media player and a richer desktop ecosystem remain outstanding.
 - [x] Deterministic cutscene state engine and skippable playback controller.
@@ -74,6 +74,8 @@ This is the complete intended scope of THE NEIGHBOURS: an Android-first, offline
 - [ ] Improve pharmacy with stock/availability, more useful everyday product interactions and repeat visits.
 - [x] Build the morning market as an interactive set of vendors and stalls with produce/spice stalls, scheduled vendors and bag purchases.
 - [ ] Add a café/eatery and other story-relevant destinations.
+- [~] Ananya’s home is enterable when she is available, with six distinct first-version rooms: living room, dining area, kitchen, design workroom, children’s room and garden. Interactions currently focus on observation and brief time use; character/family interactions and persistent household changes remain outstanding.
+- [ ] Add the remaining neighbour homes as distinct, enterable places after their household canon and schedules are established.
 - [ ] Add more public spaces and meaningful outdoor interactions at the square, park and lakeside.
 - [ ] Make opening hours, stock, prices, crowd levels and NPC presence respond to day and time.
 - [ ] Ensure each new destination has a distinct activity loop, staff/regulars and a reason to revisit.
