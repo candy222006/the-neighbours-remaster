@@ -1,5 +1,9 @@
 import './style.css';
 import { animateSceneEntrance } from './animation/scene-motion';
+import { EMPTY_CUTSCENE_STATE } from './animation/cutscene';
+import { playCutscene } from './animation/cutscene-player';
+import { ARRIVAL_CUTSCENE } from './animation/cutscenes';
+import type { CutscenePlayback } from './animation/cutscene-player';
 
 
 import { chapterOneStory } from './story/chapter-1';
@@ -149,6 +153,7 @@ let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' = 'messages';
 let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' = 'desktop';
+let activeCutscene: CutscenePlayback | null = null;
 let stopPortraitBlink: (() => void) | null = null;
 let activeBlinkCharacter: CharacterKey | null = null;
 
@@ -2005,6 +2010,62 @@ function showDailyLife(): void {
   renderDailyLife();
 }
 
+function ensureCutsceneOverlay(): HTMLElement {
+  let overlay = document.getElementById('cutscene-overlay');
+  if (overlay) return overlay;
+  overlay = document.createElement('div');
+  overlay.id = 'cutscene-overlay';
+  overlay.className = 'cutscene-overlay';
+  overlay.hidden = true;
+  const frame = document.createElement('div');
+  frame.className = 'cutscene-frame';
+  const kicker = document.createElement('span');
+  kicker.className = 'cutscene-kicker';
+  kicker.textContent = 'THE NEIGHBOURS · ARRIVAL';
+  const caption = document.createElement('p');
+  caption.id = 'cutscene-caption';
+  caption.className = 'cutscene-caption';
+  const skip = document.createElement('button');
+  skip.type = 'button';
+  skip.id = 'cutscene-skip';
+  skip.className = 'cutscene-skip';
+  skip.textContent = 'SKIP  →';
+  skip.addEventListener('click', () => activeCutscene?.skip());
+  frame.append(kicker, caption, skip);
+  overlay.append(frame);
+  document.body.append(overlay);
+  return overlay;
+}
+
+function startArrivalCutscene(): void {
+  if (state.beatId !== 'arrival' || state.flags.includes('arrival-cutscene-seen') || activeCutscene) return;
+  const overlay = ensureCutsceneOverlay();
+  const caption = overlay.querySelector<HTMLElement>('#cutscene-caption');
+  if (!caption) return;
+  overlay.hidden = false;
+  const period = (story[state.beatId].period || 'morning').toLowerCase();
+  const playback = playCutscene(ARRIVAL_CUTSCENE, {
+    render: cutsceneState => {
+      if (cutsceneState.background) {
+        $('#scene-art').className = 'scene-art scene-' + cutsceneState.background + ' time-' + period + ' effect-' + (cutsceneState.ambient || 'none') + ' cutscene-scene';
+      }
+      caption.textContent = cutsceneState.captions[cutsceneState.captions.length - 1] ?? '';
+      overlay.classList.toggle('has-caption', caption.textContent.length > 0);
+    }
+  }, EMPTY_CUTSCENE_STATE);
+  activeCutscene = playback;
+  void playback.done.then(finalState => {
+    for (const flag of finalState.flags) {
+      if (!state.flags.includes(flag)) state.flags.push(flag);
+    }
+    overlay.hidden = true;
+    overlay.classList.remove('has-caption');
+    activeCutscene = null;
+    save(true);
+    render();
+  });
+}
+
 function render(): void {
   const beat = story[state.beatId];
   let enteredFlags = false;
@@ -2080,6 +2141,7 @@ function render(): void {
     choices.append(button);
   }
   animateSceneEntrance(character.hidden ? null : character, panel, dialogue, choices);
+  startArrivalCutscene();
   $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
   updatePhoneBadge();
 }
@@ -2350,6 +2412,7 @@ document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEve
   if (event.target === modal) { modal.hidden = true; if (modal.id === 'interaction-modal') restoreInspectionTarget(); }
 }));
 document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && activeCutscene) { activeCutscene.skip(); return; }
   if (event.key === 'Escape') {
     const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
     if (openModal) { openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
