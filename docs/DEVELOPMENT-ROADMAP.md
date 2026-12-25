@@ -71,7 +71,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [x] Centralise town destinations in a typed location registry with access classification and background lookup.
 - [x] Add a pure contextual-action engine with requirements, costs, effects, repeat policies and atomic validation tests.
 - [~] Use room-specific hotspots and actions in the home explorer.
-- [~] First runtime migration complete: Ravi Stores purchases now use the shared atomic interaction engine for wallet/inventory validation and effects while retaining the economy transaction ledger. Other shop, tea stall, bakery, pharmacy, café and personal-device actions remain to be migrated selectively where this reduces duplicated logic.
+- [~] Purchase/order runtime migration: Ravi Stores purchases and the shared `recordExpense` path now use the atomic interaction engine. The engine handles wallet validation and effects for tea-stall, café, bakery, market and pharmacy purchases; market/pharmacy inventory additions are applied atomically with payment, while the economy module retains transaction history. Non-purchase interactions and personal-device actions remain to be migrated selectively.
 - [ ] Define a general place/room/scene model with stable IDs, parent-child relationships, exits, entry requirements and presentation keys.
 - [ ] Make map, travel, scene presentation, NPC presence and place availability consume one source of truth.
 - [ ] Add common interaction feedback and accessibility behavior across every location.

@@ -23,11 +23,11 @@ A location is not considered interactive merely because it has a background, a m
 | Story presentation | Playable dialogue/choice shell, expanded Week One and first integrated arrival cinematic | Needs more scene staging, social cutscenes, full playtesting and later chapter content |
 | World time | Four periods per day, authored NPC schedules, weather/calendar and travel | Needs unified room/place travel and stronger persistent simulation |
 | Map and places | Typed shared registry with home, lane, public spaces, Ravi Stores, tea stall, bakery, pharmacy and interactive open-air market | Needs more destinations and shared room/place interaction rules |
-| Ravi Stores | Enterable shop, products, shopkeeper and purchases; purchase validation/effects now use the shared atomic interaction engine with the economy ledger preserved | Needs deeper repeat visits, stock behavior and richer interaction coverage |
-| Tea stall | Enterable stall, menu, owner/regular interactions and purchases | Needs richer repeat visits, seating/service states and migration to shared action definitions |
-| Bakery | Enterable bakery, scheduled baker, menu, wallet-checked order, time advance and collection | Needs eat-in/take-away choices, seating, stock and customer variation |
-| Pharmacy | Enterable pharmacy, scheduled pharmacist, everyday essentials, general product questions and bag purchases | Needs stock/availability and richer repeat-visit interactions |
-| Morning market | Two scheduled vendors, produce/spice stalls, fresh-today dialogue and bag purchases | Needs bargaining, variable stock, crowd simulation and freshness changes over time |
+| Ravi Stores | Enterable shop, products, shopkeeper and purchases; purchase validation/effects use the shared atomic interaction engine with the economy ledger preserved | Needs deeper repeat visits, stock behavior and richer interaction coverage |
+| Tea stall | Enterable stall, menu, owner/regular interactions and purchases; wallet/order validation uses the shared atomic interaction engine | Needs richer repeat visits, seating/service states and shared interaction definitions for non-purchase actions |
+| Bakery | Enterable bakery, scheduled baker, menu, wallet-checked order through the shared atomic interaction engine, time advance and collection | Needs eat-in/take-away choices, seating, stock and customer variation |
+| Pharmacy | Enterable pharmacy, scheduled pharmacist, everyday essentials, general product questions and bag purchases; wallet and inventory changes are atomic through the shared interaction engine | Needs stock/availability and richer repeat-visit interactions |
+| Morning market | Two scheduled vendors, produce/spice stalls, fresh-today dialogue and bag purchases; wallet and inventory changes are atomic through the shared interaction engine | Needs bargaining, variable stock, crowd simulation and freshness changes over time |
 | Home | Grandparents’ four-room explorer; canonical six-house directory; five authored neighbour-home interiors; tested visit/access lifecycle; neighbour homes connected to map/daily-life UI and schedule-backed visit entry | Character-specific youth story moments are now available inside the home explorer; deeper persistence, final art and connected-doorway navigation remain outstanding |
 | Phone | App shell with group messages, private neighbour threads, saved replies, neighbourhood feed, likes and contacts | Needs home screen, notifications, gallery, calls, calendar, family threads and richer social features |
 | Computer | In-world desktop with projects, offline browser, local files and games entry point | Needs editable notes, email, media, richer apps and cross-device continuity |
@@ -35,7 +35,7 @@ A location is not considered interactive merely because it has a background, a m
 | Animation/cutscenes | Deterministic timeline engine and playback controller; first skippable arrival cinematic is integrated | Needs character movement, expression choreography, social cutscenes, ambient layers and audio |
 | Android | Browser/Vite foundation | Native wrapper, real-device testing and release package remain pending |
 
-**Implementation boundary:** the shared interaction engine and cutscene player are real, tested modules. The interaction engine is not yet the single runtime path for every shop/device action; Ravi Stores purchases are the first integrated runtime slice. The home explorer, phone, computer, bakery and pharmacy are first playable versions with deliberate gaps listed above.
+**Implementation boundary:** the shared interaction engine and cutscene player are real, tested modules. The interaction engine now handles purchase/order wallet effects across Ravi Stores and the shared expense flows for tea stall, café, bakery, market and pharmacy; market/pharmacy inventory effects are atomic too. Other action types and personal-device actions remain bespoke. The home explorer, phone, computer, bakery and pharmacy are first playable versions with deliberate gaps listed above.
 
 ## Shared domain model
 

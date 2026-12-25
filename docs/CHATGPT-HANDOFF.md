@@ -3,18 +3,19 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Latest main code revision audited:** `42b7150183fd71d635d08db3ecde4360fa5c7727` (PR #39 first shared-interaction runtime migration merged)  
+**Latest main code revision audited:** `f1c0f0521fd27d730b858f2b464d029c31c8828e` (PR #40 shared service-purchase actions merged)  
 **Merged PR:** [#31 — Replace placeholder homes with the canonical six-house neighbourhood](https://github.com/candy222006/the-neighbours-remaster/pull/31)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 **Merged PR:** [#37 — Add independent long-term stories for Lakshmi and Nandini](https://github.com/candy222006/the-neighbours-remaster/pull/37)
 **Merged PR:** [#38 — Centralise family-call routing and reconcile implementation docs](https://github.com/candy222006/the-neighbours-remaster/pull/38)
 **Merged PR:** [#39 — Migrate Ravi Stores purchases to shared interactions](https://github.com/candy222006/the-neighbours-remaster/pull/39)
+**Merged PR:** [#40 — Make service purchases atomic across wallet and inventory](https://github.com/candy222006/the-neighbours-remaster/pull/40)
 
  > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
 
 ## Current handoff override — 26 December 2026
 
-Latest audited code main is 42b7150183fd71d635d08db3ecde4360fa5c7727. PRs #34–#39 are merged. PR #39 migrated Ravi Stores purchase validation and wallet/inventory effects to the shared atomic interaction engine while preserving transaction history and the existing save shape. Its PR verification run #51862905667 passed 184 tests, TypeScript and production build; refresh the post-merge main verification status before further edits. PR #38 corrected stale implementation documentation and centralized the family-call resolver. Neighbour-home runtime integration was completed by PRs #32 and #33. Manual browser playthrough remains outstanding and is not claimed. The next safe interaction-engine slice is to migrate the shared `recordExpense` purchase path and pass market/pharmacy inventory effects into the engine so wallet, inventory and ledger changes remain atomic across service purchases; audit all callers and preserve the existing user-facing messages and save shape.
+Latest audited code main is f1c0f0521fd27d730b858f2b464d029c31c8828e. PRs #34–#40 are merged. PR #39 migrated Ravi Stores purchases to the shared atomic interaction engine; PR #40 migrated `recordExpense` and its service-purchase callers. Wallet and inventory changes are now applied atomically for market/pharmacy purchases; tea-stall, café and bakery payments use the same engine path. PR #40 verification run #51863288394 passed 187 tests, TypeScript and production build. Post-merge main verification run #51863363458 is queued at the time of this handoff update; refresh its status before further edits. The transaction ledger, journal outcomes and version-nine save shape are preserved. PR #38 centralized family-call routing and corrected stale docs. Neighbour-home runtime integration was completed by PRs #32/#33. Manual browser playthrough remains outstanding and is not claimed. Next safe work: audit and migrate non-purchase service actions (inspection, talk, seating, collect/wait) only where the shared engine can represent their consequences without duplicating relationship, journal or order state; then reassess connected-room navigation and manual playtesting availability.
 
 ## 1. What to read first in a fresh chat
 
@@ -59,7 +60,7 @@ Latest audited code main is 42b7150183fd71d635d08db3ecde4360fa5c7727. PRs #34–
 
 ## 4. Current implementation baseline (last inspected main)
 
-Main includes PRs #30–#39. Latest audited main: 42b7150183fd71d635d08db3ecde4360fa5c7727. Refresh this value at the start of the next session.
+Main includes PRs #30–#40. Latest audited main: f1c0f0521fd27d730b858f2b464d029c31c8828e. Refresh this value at the start of the next session.
 
 Implemented or partially implemented foundations include:
 
@@ -376,3 +377,30 @@ No canon or master-plan material was removed. No art was inspected, generated, m
 No other shop or device action was migrated in this PR. No art, canon or Android packaging was touched.
 
 **Next exact task:** extend the same atomic action path to \`recordExpense\` and its callers. Include market and pharmacy inventory additions as interaction effects rather than applying them after the wallet transaction; preserve café, bakery and tea-stall order semantics, transaction descriptions and journal/save behavior. Add regression tests for wallet + inventory + ledger atomicity and failure immutability before migrating any more screens.
+
+
+## 16. Shared service-purchase actions — merged
+
+**Merged PR:** [#40 — Make service purchases atomic across wallet and inventory](https://github.com/candy222006/the-neighbours-remaster/pull/40)  
+**Merge commit:** \`f1c0f0521fd27d730b858f2b464d029c31c8828e\`  
+**Work branch:** \`feat/shared-service-purchase-actions\`  
+**PR verification:** [Verify game #51863288394](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51863288394) — **187 tests passed, 0 failed**, TypeScript and production build succeeded. Post-merge main verification run #51863363458 was queued at the time of this handoff update; refresh before claiming it passed.
+
+### Implementation
+
+- \`recordExpense\` now uses the shared atomic interaction engine for all service purchase/order wallet validation and effects.
+- Tea stall, Corner Café, Kavya’s Bakery, morning market and Sahana Pharmacy continue to use the same economy transaction ledger and existing order/payment/journal behavior.
+- Market and pharmacy pass inventory additions into \`recordExpense\` as action effects; wallet deduction and inventory addition now succeed or fail together. The UI no longer applies a second, separate inventory mutation after payment.
+- Invalid amounts, invalid inventory additions, insufficient funds and malformed state fail without mutating the original economy state.
+- Save schema remains version 9; no new persistent state was introduced.
+
+### Files changed
+
+- \`src/story/economy.ts\` — atomic \`recordExpense\` action and optional inventory effect.
+- \`src/main.ts\` — market/pharmacy inventory effects now flow through the economy action.
+- \`tests/economy-interactions.test.mjs\` — atomic service purchase, quantity, insufficient-funds and no-inventory expense coverage.
+- \`tests/story.test.mjs\` — existing UI integration assertions aligned to the new action boundary.
+
+No artwork, canon, Android packaging or device testing was touched. No manual browser playthrough is claimed.
+
+**Next exact task:** audit non-purchase service interactions (inspection, talk, seating, waiting and collection) and identify one bounded action that can use the shared engine without duplicating story flags, relationship state, order state or journal behavior. Keep connected-room navigation and clean/migrated-save manual playtesting on the roadmap; do not claim those have been completed.
