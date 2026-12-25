@@ -112,7 +112,7 @@ test('family-call activity still lets the player choose who to contact', () => {
 });
 
 test('only Amma and Nandini are assigned continuing family arcs', async () => {
-  assert.deepEqual(Object.keys(family).filter(key => key.startsWith('get')), ['getFamilyCharacterArcEvent']);
+  assert.deepEqual(Object.keys(family).filter(key => key.startsWith('get')).sort(), ['getFamilyCallArcEvent', 'getFamilyCharacterArcEvent'].sort());
   assert.equal(family.getFamilyCharacterArcEvent('lakshmi', [], 2).speaker, 'Lakshmi');
   assert.equal(family.getFamilyCharacterArcEvent('nandini', [], 2).speaker, 'Nandini');
   const types = await readFile(new URL('../src/story/arcs/family.ts', import.meta.url), 'utf8');
@@ -121,10 +121,11 @@ test('only Amma and Nandini are assigned continuing family arcs', async () => {
 
 test('family arcs are connected to the family-call choice and People journal with version-nine save compatibility', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const familySource = await readFile(new URL('../src/story/arcs/family.ts', import.meta.url), 'utf8');
   const types = await readFile(new URL('../src/story/types.ts', import.meta.url), 'utf8');
-  assert.match(main, /getFamilyCharacterArcEvent\(familyCharacter, state\.flags, state\.world\.week\)/);
-  assert.match(main, /personal-call-lakshmi/);
-  assert.match(main, /personal-call-nandini/);
+  assert.match(main, /getFamilyCallArcEvent\(choice\.flag, state\.flags, state\.world\.week\)/);
+  assert.match(familySource, /personal-call-lakshmi/);
+  assert.match(familySource, /personal-call-nandini/);
   for (const key of ['lakshmi', 'raghav', 'nandini', 'arjun']) {
     assert.match(main, new RegExp(key + ': emptyStats\\(\\)'));
     assert.match(main, new RegExp(key + ': \\[\\]'));
@@ -162,4 +163,16 @@ test('family arcs preserve the established Week One scenes and keep supporting f
     'sunday-family-video-call', 'sunday-family-call-nandini',
     'sunday-family-call-amma', 'sunday-family-call-close'
   ]) assert.match(chapter, new RegExp("'" + id + "'"));
+});
+
+test('family-call routing sends only Amma and Nandini into their continuing arcs', () => {
+  assert.equal(family.getFamilyCallArcEvent('personal-call-lakshmi', [], 2).id, 'lakshmi-arc-w2-walk');
+  assert.equal(family.getFamilyCallArcEvent('personal-call-nandini', [], 2).id, 'nandini-arc-w2-course');
+  assert.equal(family.getFamilyCallArcEvent('personal-call-raghav', [], 6), null);
+  assert.equal(family.getFamilyCallArcEvent('personal-call-arjun', [], 6), null);
+  assert.equal(family.getFamilyCallArcEvent('unknown-family-choice', [], 6), null);
+
+  const lakshmiFlags = ['lakshmi-arc-1-complete'];
+  assert.equal(family.getFamilyCallArcEvent('personal-call-lakshmi', lakshmiFlags, 2), null);
+  assert.equal(family.getFamilyCallArcEvent('personal-call-lakshmi', lakshmiFlags, 3).id, 'lakshmi-arc-w3-recipe');
 });

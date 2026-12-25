@@ -105,7 +105,7 @@ Connected room navigation should be spatially legible: doorway/room transitions,
 
 Bedroom is a hub rather than a menu. The desk opens the computer, the phone is a device, the bed supports rest/sleep, wardrobe and keepsakes support inspection/customisation, and the window reflects time/weather. These actions share time and save state.
 
-Neighbour homes are described by the five-entry `NEIGHBOUR_HOMES` content registry. `PRINCIPAL_HOUSES` is the canonical six-house directory: it includes the grandparents’ existing home (whose room content remains in `home-rooms.ts`) and the five neighbour households. The pure visit lifecycle validates room access and action repeat limits, but the current main UI has not yet integrated that lifecycle. Do not confuse the existence of a content blueprint with a playable, enterable home.
+Neighbour homes are described by the five-entry `NEIGHBOUR_HOMES` content registry. `PRINCIPAL_HOUSES` is the canonical six-house directory: it includes the grandparents’ existing home (whose room content remains in `home-rooms.ts`) and the five neighbour households. The visit lifecycle is integrated into the town map and daily-life explorer: entry is schedule-gated, invitation rooms unlock through an authored household conversation, family-only rooms remain private, and room/hotspot actions use the shared visit snapshot and per-day limits. The grandparents’ four-room explorer remains a separate implementation. The outstanding home work is connected-room navigation and deeper household simulation, not basic neighbour-home entry.
 
 ### Shops and service places
 Each shop uses the same interaction engine but owns its own service content:
@@ -123,13 +123,13 @@ Each destination needs a distinctive activity loop, staff/regulars and at least 
 The phone should have a home screen and a consistent app shell. Apps open as in-world screens and return to the home screen without losing state.
 
 First functional app set:
-1. Messages — private threads and group conversations, replies and persistent read state.
-2. Neighbourhood feed — authored posts, comments/reactions and time-based updates.
-3. Contacts — discovered people, contact details and available contact actions.
-4. Gallery — photographs and images unlocked through story/world events.
-5. Calls — authored call/video-call scenes and call history.
-6. Calendar — dates, events and reminders.
-7. Notifications — actionable links back to messages, events or places.
+1. Messages — private neighbour threads and group conversations, replies and persistent read state are implemented; family-specific threads remain outstanding.
+2. Neighbourhood feed — authored posts and persistent reactions are implemented; richer comments/time-based updates remain outstanding.
+3. Contacts — discovered people and contact actions are implemented.
+4. Gallery — saved in-game photo memories are implemented.
+5. Calls — the family-call activity and authored Week One/follow-up call scenes exist; a dedicated phone Calls app, call history and broader voice/video-call experiences remain outstanding.
+6. Calendar — in-game dates, authored events, weather and schedule information are implemented; editable player reminders remain outstanding.
+7. Notifications — the notification centre and routes into relevant apps are implemented.
 
 Do not create decorative empty icons for apps that have no interactions. Share message/event sources with the world and story rather than duplicating their content.
 
