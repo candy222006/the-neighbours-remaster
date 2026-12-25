@@ -31,7 +31,7 @@ test('everyday dialogue remembers the completed story arcs', () => {
     ['rohan-nayak', 'rohan-arc-3-complete', 'game night'],
     ['tara-nayak', 'tara-arc-3-complete', 'campus performance'],
     ['ajja', 'ajja-arc-4-complete', 'afternoon free'],
-    ['ajji', 'ajji-arc-4-complete', 'plant exchange']
+    ['ajji', 'ajji-arc-4-complete', 'exchange went well']
   ];
   for (const [character, flag, expected] of callbacks) {
     const line = social.getDailySocialExchange(character, 'MONDAY', 'MORNING', 0, 0, [flag]);
