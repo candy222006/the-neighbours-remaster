@@ -288,8 +288,25 @@ export const chapterOneStory: Story = {
     text: "'I’m trying to finish a small set of photographs before the light changes. Client wants something that feels local, not like a travel brochure.' She checks the camera screen, then looks back at the hedge. 'ಎಲ್ಲರೂ ಹೂವನ್ನೇ photo ತೆಗೀತಾರೆ. I’m trying to get the rain marks on the leaves without making the whole thing look staged.' She says it lightly, but her attention has already returned to the frame."
   },
   "wednesday-meera-photo-followup": {
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING",
+    text: "'See the corner here? It’s not technically perfect. The focus slips a little, but I like that the background is still alive.' She zooms in, then out again. 'ಕೆಲವೊಮ್ಮೆ perfect photo ಬೇಡ. It should feel like you were standing there.' She asks whether I take pictures often. Before I can give a proper answer, a cyclist rings a bell behind us and she steps aside to let him pass.",
+    choices: [
+      { label: "Ask how she balances a client's brief with her own eye.", next: "wednesday-meera-client-work", effects: [{ character: "meera", changes: { familiarity: 1 }, memory: "Meera explained how she balances a client's brief with her own photographic judgement.", flag: "meera-client-work-talk" }] },
+      { label: "Ask what makes an ordinary place worth photographing.", next: "wednesday-meera-photo-eye", effects: [{ character: "meera", changes: { chemistry: 1 }, memory: "Meera shared what draws her to overlooked details in familiar places." }] },
+      { label: "Let her get back to the deadline.", next: "wednesday-meera-give-space", effects: [{ character: "meera", changes: { respect: 1 }, memory: "Candy let Meera return to her deadline without extending the conversation." }] }
+    ]
+  },
+  "wednesday-meera-client-work": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-close",
-    text: "'See the corner here? It’s not technically perfect. The focus slips a little, but I like that the background is still alive.' She zooms in, then out again. 'ಕೆಲವೊಮ್ಮೆ perfect photo ಬೇಡ. It should feel like you were standing there.' She asks whether I take pictures often. Before I can give a proper answer, a cyclist rings a bell behind us and she steps aside to let him pass."
+    text: "She glances at the message preview on her phone. 'The client wants the place to look welcoming, but they keep sending examples where nobody lives there. No wires, no laundry, no people crossing the frame.' She laughs softly. 'ನಮ್ಮ ಊರು ಹಾಗೆ ಇಲ್ಲ. A real place has all those things. I can make the picture clean without pretending the town is empty.' She says the client is not difficult, exactly; they are trying to imagine what will make someone book a stay. Her job is to understand that and still make something honest. 'Sometimes the brief gets better after you ask what they actually mean.'",
+  },
+  "wednesday-meera-photo-eye": {
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-close",
+    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'ನಾನು peopleನ್ನ pose ಮಾಡಿಸೋದಕ್ಕಿಂತ, ಅವರು ತಮ್ಮ ಕೆಲಸ ಮಾಡ್ತಿರೋದು capture ಮಾಡೋದು ಇಷ್ಟ.' She says a photograph can be beautiful without turning its subject into decoration. Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
+  },
+  "wednesday-meera-give-space": {
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-close",
+    text: "I tell her I should let her finish before the light changes again. 'ಅಯ್ಯೋ, thanks. I was trying not to look at the time every ten seconds.' She checks the preview once more and slips the phone into her pocket. 'Freelance work has flexible hours, which is a polite way of saying the deadline follows you everywhere.' She smiles, not asking me to stay. 'Next time, if you see me taking a picture, you can tell me whether it looks like the place you remember.' It is an easy invitation, not an appointment.",
   },
   "wednesday-meera-brief-followup": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-close",
