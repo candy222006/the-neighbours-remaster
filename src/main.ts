@@ -17,6 +17,7 @@ import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople
 import { getPersonalActivityEvent } from './world/personal-activities';
 import { townLocations } from './world/places';
 import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
+import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
@@ -97,6 +98,7 @@ app.innerHTML = `
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span><button id="start-free-roam" type="button">CONTINUE INTO DAILY LIFE →</button></div></div></div>
     <section class="daily-life-screen" id="daily-life-screen" hidden aria-label="Daily life in the neighbourhood"><div class="daily-life-shell"><header class="daily-life-header"><div><span class="map-eyebrow">THE NEIGHBOURHOOD · DAILY LIFE</span><h2 id="daily-date">WEEK 2 · MONDAY</h2><p id="daily-time">MORNING</p></div><div class="daily-clock-track" id="daily-clock-track"><span class="is-current">MORNING</span><span>AFTERNOON</span><span>EVENING</span><span>NIGHT</span></div></header><div class="daily-weather-card" id="daily-weather-card"><span id="daily-weather-icon">🌦️</span><div><strong id="daily-weather-label">LOCAL WEATHER</strong><small id="daily-weather-detail"></small></div></div><section class="daily-festival-banner" id="daily-festival-banner" hidden><div><span class="map-eyebrow">HAPPENING TODAY</span><strong id="daily-festival-title"></strong><p id="daily-festival-description"></p></div><button id="daily-festival-action" type="button">GO TO EVENT</button></section><div class="daily-life-grid"><section class="daily-places-panel"><span class="map-eyebrow">PLACES</span><div id="daily-places" class="daily-place-list"></div></section><section class="daily-current-panel"><div id="daily-current-place" class="daily-current-place"></div><div class="daily-section-heading"><span class="map-eyebrow">WHAT TO DO</span><small>Activities take time</small></div><div id="daily-activities" class="daily-activity-list"></div><div class="daily-section-heading daily-people-heading"><span class="map-eyebrow">AT THIS PLACE</span><small>People have their own plans</small></div><div id="daily-people" class="daily-people-list"></div></section><aside class="daily-schedule-panel"><span class="map-eyebrow">AROUND TOWN RIGHT NOW</span><div id="daily-schedule" class="daily-schedule-list"></div></aside></div><footer class="daily-life-footer"><span>TIME MOVES WHEN YOU SPEND IT · THE TOWN DOESN’T WAIT</span><div><button id="daily-wait-button" type="button">WAIT FOR NEXT PERIOD</button><button id="daily-return-story" type="button">BACK TO CHAPTER ONE ENDING</button></div></footer></div></section>
     <div class="modal home-exploration-modal" id="home-exploration-modal" hidden><section class="home-exploration-card" role="dialog" aria-modal="true" aria-labelledby="home-room-title"><header><div><span class="map-eyebrow">GRANDPARENTS’ HOME · ROOM EXPLORATION</span><h2 id="home-room-title">The living room</h2><p id="home-room-subtitle">THE HEART OF THE HOUSE</p></div><button type="button" data-close="home-exploration-modal" aria-label="Leave the house exploration">×</button></header><nav class="home-room-nav" id="home-room-nav" aria-label="Rooms in the house"></nav><div class="home-room-layout"><div class="home-room-art room-living-room" id="home-room-art" role="group" aria-label="Interactive room illustration"><div class="home-room-hotspots" id="home-room-hotspots"></div></div><aside class="home-room-info"><span class="map-eyebrow">THIS ROOM</span><p id="home-room-description"></p><div class="home-object-detail"><span class="map-eyebrow">OBJECT / AREA</span><h3 id="home-hotspot-name">Choose something to look at</h3><p id="home-hotspot-detail">Select an object in the room to see what catches your attention.</p><div id="home-hotspot-actions" class="home-hotspot-actions"></div></div></aside></div><footer><span>TAKE YOUR TIME · THE HOUSE REMEMBERS</span><button type="button" data-close="home-exploration-modal">BACK TO THE DAY</button></footer></section></div>
+    <div class="modal computer-modal" id="computer-modal" hidden><section class="computer-shell" role="dialog" aria-modal="true" aria-labelledby="computer-title"><header><div><span class="map-eyebrow">CANDY’S DESKTOP · OFFLINE WORKSPACE</span><h2 id="computer-title">Personal computer</h2></div><button type="button" data-close="computer-modal" aria-label="Close computer">×</button></header><div class="computer-toolbar"><span id="computer-status">DESKTOP · READY</span><button type="button" id="computer-back-button" hidden>← DESKTOP</button></div><div class="computer-desktop" id="computer-desktop"></div><section class="computer-app-view" id="computer-app-view" hidden><div id="computer-app-content"></div></section><footer><span>LOCAL FILES · NO INTERNET CONNECTION REQUIRED</span><button type="button" data-close="computer-modal">CLOSE COMPUTER</button></footer></section></div>
     <div class="modal personal-activity-modal" id="personal-activity-modal" hidden><section class="modal-card personal-activity-card" role="dialog" aria-modal="true" aria-labelledby="personal-activity-title"><header><div><span class="map-eyebrow">CANDY · PERSONAL TIME</span><h2 id="personal-activity-title"></h2></div><button type="button" data-close="personal-activity-modal" aria-label="Close personal activity">×</button></header><p id="personal-activity-text"></p><div id="personal-activity-choices" class="personal-activity-choices"></div><footer>YOUR TIME · YOUR CHOICE</footer></section></div>
     <div class="modal character-arc-modal" id="character-arc-modal" hidden><section class="modal-card character-arc-card" role="dialog" aria-modal="true" aria-labelledby="character-arc-title"><header><div><span class="map-eyebrow" id="character-arc-speaker">A NEIGHBOURHOOD STORY</span><h2 id="character-arc-title"></h2></div><button type="button" data-close="character-arc-modal" aria-label="Close story moment">×</button></header><p id="character-arc-text"></p><div id="character-arc-choices" class="character-arc-choices"></div><footer>YOUR CHOICE WILL BE REMEMBERED</footer></section></div>
     <div class="modal inspection-modal" id="interaction-modal" hidden><article class="inspection-card" role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-kicker">A CLOSER LOOK</div><header><h2 id="inspection-title"></h2><button type="button" data-close="interaction-modal" aria-label="Close inspection">×</button></header><p id="inspection-detail"></p><div class="inspection-footer"><span>THE NEIGHBOURS · FIELD NOTES</span><button type="button" class="inspection-done" data-close="interaction-modal">BACK TO SCENE</button></div></article></div>
@@ -142,6 +144,7 @@ let selectedStoreItem: string | null = null;
 let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' = 'messages';
+let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' = 'desktop';
 let stopPortraitBlink: (() => void) | null = null;
 let activeBlinkCharacter: CharacterKey | null = null;
 
@@ -1491,9 +1494,14 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
     return;
   }
 
-  if (actionId === 'computer' || actionId === 'cook') {
+  if (actionId === 'computer') {
     $('#home-exploration-modal').hidden = true;
-    const event = getPersonalActivityEvent(actionId === 'computer' ? 'computer-time' : 'cook-something');
+    openComputer();
+    return;
+  }
+  if (actionId === 'cook') {
+    $('#home-exploration-modal').hidden = true;
+    const event = getPersonalActivityEvent('cook-something');
     if (event) openPersonalActivity(event);
     return;
   }
@@ -1524,6 +1532,208 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
   save(true);
   renderDailyLife();
   renderHomeExploration();
+}
+
+function openComputer(): void {
+  activeComputerApp = 'desktop';
+  renderComputerDesktop();
+  $('#computer-modal').hidden = false;
+}
+
+function renderComputerDesktop(): void {
+  activeComputerApp = 'desktop';
+  $('#computer-app-view').hidden = true;
+  $('#computer-desktop').hidden = false;
+  $('#computer-back-button').hidden = true;
+  $('#computer-status').textContent = 'DESKTOP · ' + currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world);
+  const desktop = $('#computer-desktop');
+  desktop.innerHTML = '';
+  const apps = [
+    { id: 'projects', title: 'PROJECTS', detail: 'Personal work and saved tasks', icon: '▤' },
+    { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
+    { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' }
+  ] as const;
+  for (const app of apps) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'computer-desktop-icon';
+    const icon = document.createElement('strong');
+    icon.textContent = app.icon;
+    const title = document.createElement('span');
+    title.textContent = app.title;
+    const detail = document.createElement('small');
+    detail.textContent = app.detail;
+    button.append(icon, title, detail);
+    button.addEventListener('click', () => openComputerApp(app.id));
+    desktop.append(button);
+  }
+  const games = document.createElement('button');
+  games.type = 'button';
+  games.className = 'computer-desktop-icon';
+  const gameIcon = document.createElement('strong');
+  gameIcon.textContent = '▷';
+  const gameTitle = document.createElement('span');
+  gameTitle.textContent = 'GAMES';
+  const gameDetail = document.createElement('small');
+  gameDetail.textContent = 'Take a break';
+  games.append(gameIcon, gameTitle, gameDetail);
+  games.addEventListener('click', () => {
+    $('#computer-modal').hidden = true;
+    const event = getPersonalActivityEvent('gaming-time');
+    if (event) openPersonalActivity(event);
+  });
+  desktop.append(games);
+}
+
+function openComputerApp(appId: 'projects' | 'browser' | 'files'): void {
+  activeComputerApp = appId;
+  $('#computer-desktop').hidden = true;
+  $('#computer-app-view').hidden = false;
+  $('#computer-back-button').hidden = false;
+  $('#computer-back-button').onclick = () => renderComputerDesktop();
+  renderComputerApp();
+}
+
+function renderComputerApp(): void {
+  const content = $('#computer-app-content');
+  content.innerHTML = '';
+  $('#computer-status').textContent = activeComputerApp.toUpperCase() + ' · ' + currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world);
+  if (activeComputerApp === 'projects') renderComputerProjects(content);
+  else if (activeComputerApp === 'browser') renderComputerBrowser(content);
+  else if (activeComputerApp === 'files') renderComputerFiles(content);
+}
+
+function renderComputerProjects(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Personal projects';
+  const intro = document.createElement('p');
+  intro.textContent = 'Small things you can return to when you have a little time. Finished tasks stay finished.';
+  container.append(heading, intro);
+  for (const task of COMPUTER_TASKS.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const title = document.createElement('strong');
+    title.textContent = task.title;
+    const detail = document.createElement('p');
+    detail.textContent = task.description;
+    const done = state.flags.includes(task.completionFlag);
+    const action = document.createElement('button');
+    action.type = 'button';
+    action.textContent = done ? 'COMPLETED' : 'WORK ON THIS · USES THIS PART OF THE DAY';
+    action.disabled = done;
+    action.addEventListener('click', () => {
+      if (state.flags.includes(task.completionFlag)) return;
+      state.flags.push(task.completionFlag);
+      state.history.push('Computer — ' + task.title + '.');
+      recordJournalEntry('personal', task.title, task.description);
+      state.world = advanceWorldTime(state.world);
+      save(true);
+      renderComputerApp();
+    });
+    card.append(title, detail, action);
+    container.append(card);
+  }
+}
+
+function renderComputerBrowser(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Offline reading';
+  const intro = document.createElement('p');
+  intro.textContent = 'A small collection of saved articles and reference notes. No network connection is needed.';
+  container.append(heading, intro);
+  for (const article of COMPUTER_ARTICLES.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const title = document.createElement('strong');
+    title.textContent = article.title;
+    const category = document.createElement('small');
+    category.textContent = article.category;
+    const teaser = document.createElement('p');
+    teaser.textContent = article.teaser;
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = state.flags.includes('computer-browser-read:' + article.id) ? 'OPEN AGAIN' : 'READ ARTICLE';
+    open.addEventListener('click', () => renderComputerArticle(container, article));
+    card.append(title, category, teaser, open);
+    container.append(card);
+  }
+}
+
+function renderComputerArticle(container: HTMLElement, article: typeof COMPUTER_ARTICLES[number]): void {
+  container.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = article.title;
+  const category = document.createElement('small');
+  category.textContent = article.category;
+  const body = document.createElement('p');
+  body.className = 'computer-reading-text';
+  body.textContent = article.body;
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'BACK TO ARTICLES';
+  back.addEventListener('click', () => renderComputerBrowser(container));
+  const readFlag = 'computer-browser-read:' + article.id;
+  const finish = document.createElement('button');
+  finish.type = 'button';
+  finish.textContent = state.flags.includes(readFlag) ? 'ALREADY READ' : 'FINISH READING · USES THIS PART OF THE DAY';
+  finish.disabled = state.flags.includes(readFlag);
+  finish.addEventListener('click', () => {
+    if (state.flags.includes(readFlag)) return;
+    state.flags.push(readFlag);
+    state.history.push('Computer browser — Read “' + article.title + '”.');
+    recordJournalEntry('personal', article.title, article.body);
+    state.world = advanceWorldTime(state.world);
+    save(true);
+    renderComputerApp();
+  });
+  container.append(heading, category, body, finish, back);
+}
+
+function renderComputerFiles(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Local files';
+  const intro = document.createElement('p');
+  intro.textContent = 'Documents stored on this computer. Some files appear after you meet people and collect new experiences.';
+  container.append(heading, intro);
+  for (const file of COMPUTER_FILES.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const title = document.createElement('strong');
+    title.textContent = file.name;
+    const kind = document.createElement('small');
+    kind.textContent = file.kind;
+    const detail = document.createElement('p');
+    detail.textContent = file.description;
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = 'OPEN FILE';
+    open.addEventListener('click', () => renderComputerFile(container, file));
+    card.append(title, kind, detail, open);
+    container.append(card);
+  }
+}
+
+function renderComputerFile(container: HTMLElement, file: typeof COMPUTER_FILES[number]): void {
+  container.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = file.name;
+  const detail = document.createElement('p');
+  detail.textContent = file.description;
+  const body = document.createElement('pre');
+  body.className = 'computer-file-content';
+  body.textContent = file.content;
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'BACK TO FILES';
+  back.addEventListener('click', () => renderComputerFiles(container));
+  const viewedFlag = 'computer-file-viewed:' + file.id;
+  if (!state.flags.includes(viewedFlag)) {
+    state.flags.push(viewedFlag);
+    state.history.push('Computer — Opened ' + file.name + '.');
+    recordJournalEntry('personal', file.name, file.description);
+    save(true);
+  }
+  container.append(heading, detail, body, back);
 }
 
 function openPersonalActivity(event: PersonalActivityEvent): void {

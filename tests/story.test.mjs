@@ -1570,3 +1570,18 @@ test('phone has functional private threads, a neighbour feed and persistent reac
   assert.match(css, /\.phone-private-thread/);
   assert.match(css, /\.phone-feed-post/);
 });
+
+
+test('bedroom computer opens a working desktop with projects, offline browser and files', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="computer-modal"/);
+  assert.match(main, /id="computer-desktop"/);
+  assert.match(main, /id="computer-app-view"/);
+  for (const fn of ['openComputer', 'renderComputerDesktop', 'openComputerApp', 'renderComputerProjects', 'renderComputerBrowser', 'renderComputerFiles']) {
+    assert.match(main, new RegExp('function ' + fn + '\\('));
+  }
+  assert.match(main, /actionId === 'computer'[\s\S]*?openComputer\(\)/);
+  assert.match(main, /computer-browser-read:/);
+  assert.match(main, /computer-file-viewed:/);
+  assert.match(main, /import \{ COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS \} from '\.\/world\/computer'/);
+});
