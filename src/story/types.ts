@@ -40,7 +40,7 @@ export type RelationshipStats = {
 };
 
 export type ChoiceEffect = {
-  character: CharacterKey;
+  character?: CharacterKey;
   changes?: Partial<RelationshipStats>;
   memory?: string;
   flag?: string;
