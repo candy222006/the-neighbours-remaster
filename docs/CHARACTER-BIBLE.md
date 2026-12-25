@@ -27,10 +27,10 @@ The grandparents' home is an established family property with its own rhythms. F
 ### Ananya Rao — 34
 Interior designer, married with children; her husband often travels. Warm, affectionate, perceptive, playful, confident and sometimes stubborn. Emotionally complicated. Her home is warm, elegant and family-oriented. Her storyline develops gradually through believable encounters; she is not instantly romantically interested in Candy.
 
-### Meera Iyer — 36
+### Meera Iyer — 28
 Freelance photographer, single, outgoing, curious, playful and spontaneous. Her home has an artistic atmosphere.
 
-### Devika Menon — 38
+### Devika Menon — 34
 Senior legal consultant, divorced, intelligent, composed, guarded and dryly humorous. Her home is refined, with books, a neutral palette and a balcony garden.
 
 ## Character design rules
