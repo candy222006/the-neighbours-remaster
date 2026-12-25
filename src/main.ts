@@ -59,7 +59,6 @@ app.innerHTML = `
   <section class="stage">
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
-    <button class="explore-toggle" id="explore-toggle" type="button" hidden aria-expanded="false" aria-controls="scene-hotspots">LOOK AROUND</button>
     <div class="title-screen" id="title-screen"><div class="eyebrow">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</div><h1>THE<br><em>NEIGHBOURS</em></h1><p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p><div class="title-actions"><button class="primary-button" id="start-button">NEW GAME <span>→</span></button><button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY</button><button class="title-link" id="title-settings-button">SETTINGS</button><button class="title-link" id="credits-button">CREDITS</button></div></div>
     <div class="character" id="character" hidden><div class="portrait-placeholder"><img id="character-portrait" alt="" hidden><span id="portrait-initial">S</span><div class="portrait-motion" aria-hidden="true"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span><span class="portrait-mouth"></span></div></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span></div></div></div>
@@ -84,7 +83,6 @@ const $ = <T extends HTMLElement>(selector: string) => document.querySelector<T>
 let state: SaveData = freshState();
 let textScale = 1;
 let toastTimer = 0;
-let exploring = false;
 let lastInspectionTrigger: HTMLButtonElement | null = null;
 let selectedMapLocation = 'home';
 let selectedStoreItem: string | null = null;
@@ -364,50 +362,42 @@ function interactionFlag(id: string): string {
 }
 function openInspection(interaction: SceneInteraction, trigger: HTMLButtonElement): void {
   lastInspectionTrigger = trigger;
+  trigger.classList.add('is-pressed');
   const flag = interactionFlag(interaction.id);
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
     state.history.push('Looked closer — ' + interaction.title + ': ' + interaction.detail);
     save(true);
-    trigger.classList.add('is-seen');
-    trigger.textContent = '✓';
-    const label = document.createElement('span');
-    label.className = 'hotspot-label';
-    label.textContent = interaction.label;
-    trigger.append(label);
   }
-  $('#inspection-title').textContent = interaction.title;
-  $('#inspection-detail').textContent = interaction.detail;
-  $('#interaction-modal').hidden = false;
-  window.requestAnimationFrame(() => $('#interaction-modal button[data-close]').focus());
+  const reveal = () => {
+    trigger.disabled = false;
+    $('#inspection-title').textContent = interaction.title;
+    $('#inspection-detail').textContent = interaction.detail;
+    $('#interaction-modal').hidden = false;
+    window.requestAnimationFrame(() => $('#interaction-modal button[data-close]').focus());
+  };
+  trigger.disabled = true;
+  window.setTimeout(reveal, window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 130);
+}
+function restoreInspectionTarget(): void {
+  if (!lastInspectionTrigger) return;
+  lastInspectionTrigger.classList.remove('is-pressed');
+  lastInspectionTrigger.focus();
 }
 function renderSceneInteractions(): void {
   const interactions = sceneInteractions[state.beatId] ?? [];
-  const toggle = $('#explore-toggle');
   const layer = $('#scene-hotspots');
-  exploring = false;
-  toggle.hidden = interactions.length === 0;
-  toggle.textContent = 'LOOK AROUND' + (interactions.length ? ' · ' + interactions.length : '');
-  toggle.setAttribute('aria-expanded', 'false');
-  toggle.classList.remove('is-active');
-  layer.hidden = true;
+  layer.hidden = interactions.length === 0;
   layer.innerHTML = '';
   for (const interaction of interactions) {
-    const flag = interactionFlag(interaction.id);
-    const seen = state.flags.includes(flag);
-    const marker = document.createElement('button');
-    marker.type = 'button';
-    marker.className = 'scene-hotspot' + (seen ? ' is-seen' : '');
-    marker.style.left = interaction.x + '%';
-    marker.style.top = interaction.y + '%';
-    marker.setAttribute('aria-label', 'Inspect ' + interaction.title);
-    marker.textContent = seen ? '✓' : '+';
-    const label = document.createElement('span');
-    label.className = 'hotspot-label';
-    label.textContent = interaction.label;
-    marker.append(label);
-    marker.addEventListener('click', () => openInspection(interaction, marker));
-    layer.append(marker);
+    const target = document.createElement('button');
+    target.type = 'button';
+    target.className = 'scene-object-target';
+    target.style.left = interaction.x + '%';
+    target.style.top = interaction.y + '%';
+    target.setAttribute('aria-label', 'Inspect ' + interaction.title);
+    target.addEventListener('click', () => openInspection(interaction, target));
+    layer.append(target);
   }
 }
 
@@ -619,12 +609,6 @@ $('#return-title-button').addEventListener('click', () => {
 });
 $('#continue-button').addEventListener('click', () => begin(true));
 $('#next-button').addEventListener('click', advance);
-$('#explore-toggle').addEventListener('click', () => {
-  exploring = !exploring;
-  $('#scene-hotspots').hidden = !exploring;
-  $('#explore-toggle').setAttribute('aria-expanded', String(exploring));
-  $('#explore-toggle').classList.toggle('is-active', exploring);
-});
 $('#map-button').addEventListener('click', () => { selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
@@ -747,15 +731,15 @@ $('#text-size').addEventListener('change', (event) => { textScale = Number((even
 $('#save-button').addEventListener('click', () => save());
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
   $('#' + button.dataset.close).hidden = true;
-  if (button.dataset.close === 'interaction-modal') lastInspectionTrigger?.focus();
+  if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
 }));
 document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
-  if (event.target === modal) { modal.hidden = true; if (modal.id === 'interaction-modal') lastInspectionTrigger?.focus(); }
+  if (event.target === modal) { modal.hidden = true; if (modal.id === 'interaction-modal') restoreInspectionTarget(); }
 }));
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
     const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
-    if (openModal) { openModal.hidden = true; if (openModal.id === 'interaction-modal') lastInspectionTrigger?.focus(); }
+    if (openModal) { openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
     else if (!$('#dialogue-wrap').hidden) $('#menu-modal').hidden = false;
   }
 });
