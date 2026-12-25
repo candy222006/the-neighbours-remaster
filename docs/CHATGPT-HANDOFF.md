@@ -209,3 +209,27 @@ The playable neighbour-home integration now connects the five authored homes to 
 ### CI feedback and corrections
 
 The first PR #32 verification attempt on `3be79deaa0ec84b7cc131b2ab070e684bb3e158f` ran 147 tests: 143 passed and four failed. Failures were test expectations that still named the old map footnote/Ananya garden label, plus the schedule test's hard-coded activity-only location set. The schedule data also needed a separator correction and non-overlapping home periods for Meera and Devika. These corrections are on the current branch; the next CI run must verify the latest head before merge.
+
+
+## 10. Younger resident story milestone — implementation in progress
+
+**Current audited base:** `main` at `d93a5a3fb73b940db27f22b2b04b24bd543c329c`.  
+**Work branch:** `feat/young-neighbour-character-arcs`.
+
+The user's direction is explicit: Isha, Kabir, Rohan and Tara must have meaningful independent stories comparable in care and continuity to the established neighbours and grandparents. Their parents are not the centre of these four arcs.
+
+The current branch adds:
+- A first meeting plus three follow-up story moments for each of the four younger residents (16 authored events total).
+- Isha: visual-communication studio project, feedback, print legibility and creative ownership.
+- Kabir: an age-appropriate cardboard town/bridge/waterway project and school show-and-tell.
+- Rohan: a college-friends game night, shared responsibility and gradual friendship with Candy.
+- Tara: a college music-group arrangement, owning a rehearsal mistake and collaborative confidence.
+- Schedule-backed events across the authored home/public locations. Events remain optional and recur at the next authored availability if missed.
+- Four new relationship/memory identities, with backward-compatible empty defaults for existing version-nine saves.
+- People-directory entries using neutral initials while portraits remain under the asset-upload hold.
+- A story-moment button inside the neighbour-home explorer so first meetings and home follow-ups are actually reachable without leaving the house.
+- Tests for all 16 events, schedule availability, progression order, non-romantic effects, save compatibility and in-home UI access.
+
+No parent-centric story has been substituted for the four younger residents' own arcs. No new art was inspected, generated or integrated. No APK packaging has started.
+
+**Verification and PR status:** pending. Recheck latest branch head, CI and open PR before merge. No manual browser playthrough or Android device test is claimed.
