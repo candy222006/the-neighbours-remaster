@@ -79,7 +79,7 @@ export function getIshaArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
       [
         { label: 'Tell her being able to explain her choices is part of the achievement.', response: '“I think so too. I can change a design without feeling like I have surrendered it.”', effects: effect(key, { trust: 1, respect: 1 }, 'Candy recognised Isha’s growing confidence in explaining and owning her creative decisions.', 'isha-arc-confidence') },
         { label: 'Ask what she wants to make when nobody has given her a brief.', response: '“I have a few ideas. I might show you one when it is less embarrassing to look at.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy showed interest in the creative work Isha wants to pursue independently.', 'isha-arc-personal-work') }
-      ], has(flags, 'isha-arc-confidence') ? 'confident-creator' : 'growing-voice');
+      ], has(flags, 'isha-arc-legibility') ? 'clear-communicator' : has(flags, 'isha-arc-voice') ? 'distinctive-voice' : 'independent-designer');
   }
   return null;
 }
