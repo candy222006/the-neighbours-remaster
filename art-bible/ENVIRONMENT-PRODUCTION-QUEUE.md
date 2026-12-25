@@ -29,7 +29,7 @@ A binary-image retrieval attempt for the remaining four references failed in the
 - Reconciled the Chapter One shared-corner description with the entrance-only notice-board rule.
 - Corrected the Rao home record so the upper floor and Candy's guest-room floor are not treated as established.
 - Aligned `docs/CHARACTER-BIBLE.md` ages with the current Chapter One story bible: Ananya 34, Meera 28, Devika 34.
-- Clarified the character-art handoff: Ananya is complete; only Meera and Devika remain in the user's portrait-generation batch. Existing Meera/Devika files are retained as references until the new versions arrive.
+- Refreshed the asset register after the latest upload batch: family and Nandini artwork are accounted for, Devika/Meera legacy references are retained pending their proper sets, and Ananya's duplicate expression index was corrected without changing image blobs.
 - Added the canon/evidence hierarchy so observed, proposed, unresolved and approved details are not confused.
 - Separated Android UI orientation from environment-source composition: the UI may be portrait-friendly while environment source plates remain horizontal 16:9, following the user's later direction.
 - Audited the neighbourhood spatial records and withdrew unsupported exact inter-house distance bands.
