@@ -1454,7 +1454,7 @@ export const chapterOneStory: Story = {
     choices: [
       { label: 'Remember the measurements Ananya helped record.', next: 'tuesday-week-two-ananya', requiresFlag: 'week-two-measured-path' },
       { label: 'Remember the residents Devika wanted to consult.', next: 'tuesday-week-two-devika', requiresFlag: 'week-two-organised-followup' },
-      { label: 'Remember Meera’s careful photo comparison.', next: 'tuesday-week-two-meera-callback', requiresFlag: 'week-two-documented-drainage' }
+      { label: 'Remember Meera’s careful photo comparison.', next: 'tuesday-week-two-meera-callback', requiresFlag: 'week-two-documented-drainage' },
       { label: 'Head towards the green path and let everyone get on with their day.', next: 'tuesday-week-two-green-path' }
     ]
   },
