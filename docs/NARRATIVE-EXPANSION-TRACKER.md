@@ -153,3 +153,19 @@ This tracker still contains the earlier 142-beat / 7,947-total-word / 6,098-long
 2. Review and reconcile open PR #26 (Ananya's six-room home) against current main; do not assume it is merged or safe to merge without inspecting the full diff and CI.
 3. Complete the outstanding clean-save and migrated-save manual checks for Lakshmi/Nandini calls.
 4. Write Chapter Two as a separate script and implementation plan after the above gates; do not extend Chapter One's seven-day route.
+
+## Reproducible source audit — 26 December 2026
+
+The new route-measurement test in PR #41 runs against the current `src/story/chapter-1.ts` graph and passed in GitHub Actions run [51865834704](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51865834704).
+
+- **258 story beats**
+- **23,302 words across all branches**, counting beat text, all choice labels and all choice responses
+- **5,486 words on the shortest complete route**
+- **10,283 words on the longest complete route**
+- **42,488,519,175,438,336,000 complete graph routes**, calculated using exact integer arithmetic
+
+The route figures count only the executable story graph and the stated text fields. They exclude exploration copy, UI time, travel, time spent choosing and any optional interactions outside the chapter graph. The route count is a mathematical graph count, not a realistic number of distinct player experiences.
+
+This reproducible measurement supersedes the older 142-beat / 7,947-word / 6,098-longest-route snapshot above. It also does not reproduce the previous screenplay note's approximate 12,144-word longest route; that older estimate is retained as historical context, not a current verified figure. The current route test is the source for future comparisons unless its counting definition changes.
+
+At 150 words per minute, the longest route is about 69 minutes of reading and the shortest about 37 minutes. This is not a measured playtime. A real playthrough still needs to be timed, and Chapter One remains a first-week opening rather than the whole game.
