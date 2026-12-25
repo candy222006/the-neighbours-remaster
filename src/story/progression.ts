@@ -19,13 +19,13 @@ export function getAvailableChoices(choices: Choice[] = [], state: ProgressionSt
 
 export function applyChoiceEffects(state: ProgressionState, effects: ChoiceEffect[] = []): void {
   for (const effect of effects) {
-    const stats = state.relationships[effect.character];
-    if (effect.changes) {
+    const stats = effect.character ? state.relationships[effect.character] : undefined;
+    if (effect.changes && stats) {
       for (const [key, amount] of Object.entries(effect.changes) as [keyof RelationshipStats, number][]) {
-        stats[key] = Math.max(0, Math.min(10, stats[key] + amount));
+        stats[key] = Math.max(0, Math.min(10, stats[key] + amount);
       }
     }
-    if (effect.memory && !state.memories[effect.character].includes(effect.memory)) {
+    if (effect.memory && effect.character && !state.memories[effect.character].includes(effect.memory)) {
       state.memories[effect.character].push(effect.memory);
     }
     if (effect.flag && !state.flags.includes(effect.flag)) state.flags.push(effect.flag);
