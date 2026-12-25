@@ -273,7 +273,7 @@ test('daily life is unlocked at the first-week ending and resumes from its saved
   assert.match(main, /id="daily-life-screen"/);
   assert.match(main, /id="start-free-roam"/);
   assert.match(main, /id="explore-button" hidden/);
-  assert.match(main, /version: 7/);
+  assert.match(main, /version: 8/);
   assert.match(main, /mode: 'story' \| 'free-roam'/);
   assert.match(main, /world: normalizeWorldState\(candidate\.world\)/);
   assert.match(main, /if \(state\.beatId !== 'sunday-end'\) return/);
@@ -474,17 +474,60 @@ test('scene interactions reference real beats and have valid, unique hotspot dat
   assert.ok(count >= 30, 'the first week should offer a substantial set of optional observations');
 });
 
-test('save system migrates previous versions to version seven', async () => {
+test('save system migrates previous versions to version eight', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(source, /neighbours-remaster-save-v7/);
   assert.match(source, /neighbours-remaster-save-v6/);
   assert.match(source, /neighbours-remaster-save-v5/);
   assert.match(source, /neighbours-remaster-save-v4/);
   assert.match(source, /neighbours-remaster-save-v3/);
   assert.match(source, /neighbours-remaster-save-v2/);
-  assert.match(source, /version: 7/);
+  assert.match(source, /neighbours-remaster-slot-v8-/);
+  assert.match(source, /const SLOT_COUNT = 5/);
+  assert.match(source, /version: 8/);
   assert.match(source, /readMessages: Array\.isArray\(candidate\.readMessages\)/);
+  assert.match(source, /readBeats: Array\.isArray\(candidate\.readBeats\)/);
+  assert.match(source, /savedAt:/);
 });
 
+
+test('five save slots can load, copy current progress and require confirmation before overwriting', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /const SLOT_COUNT = 5/);
+  assert.match(main, /function openSaveSlots\(mode: SaveSlotMode\)/);
+  assert.match(main, /function saveToSlot\(id: string\)/);
+  assert.match(main, /function loadSlot\(id: string\)/);
+  assert.match(main, /function startNewGameInSlot\(id: string\)/);
+  assert.match(main, /CONFIRM OVERWRITE/);
+  assert.match(main, /CONFIRM SAVE HERE/);
+  assert.match(main, /localStorage\.setItem\(ACTIVE_SLOT_KEY, activeSlotId\)/);
+  assert.match(main, /id="save-slots-modal"/);
+  assert.match(main, /id="save-slot-list"/);
+  assert.match(main, /id="save-slots-button"/);
+  assert.match(main, /id="menu-save-slots-button"/);
+});
+
+test('autosave writes the active slot after choices, activities and completed dialogue', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /localStorage\.setItem\(slotStorageKey\(activeSlotId\), JSON\.stringify\(state\)\)/);
+  assert.match(main, /function finishDialogueText\(\): void/);
+  assert.match(main, /save\(true\)/);
+  assert.match(main, /state\.savedAt = Date\.now\(\)/);
+  assert.match(main, /AUTOSAVED · ' \+ activeSlotId\.toUpperCase\(\)/);
+});
+
+test('text speed and skip-already-read settings persist independently of save slots', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="text-speed"/);
+  assert.match(main, /id="skip-read-text"/);
+  assert.match(main, /const SETTINGS_KEY = 'neighbours-remaster-settings-v1'/);
+  assert.match(main, /function loadUserSettings\(\): void/);
+  assert.match(main, /function saveUserSettings\(\): void/);
+  assert.match(main, /const delays: Record<TextSpeed, number> = \{ slow: 34, normal: 16, fast: 5, instant: 0 \}/);
+  assert.match(main, /skipReadText && state\.readBeats\.includes\(beatId\)/);
+  assert.match(main, /$('#next-button').textContent = isTyping \? 'SKIP TEXT/);
+  assert.match(main, /state\.readBeats\.push\(state\.beatId\)/);
+});
 
 test('chapter one maintains a growing minimum narrative length', () => {
   const countWords = (value) => (value.match(/[\p{L}\p{N}’'-]+/gu) ?? []).length;
@@ -916,14 +959,14 @@ test('economy purchases validate funds, update inventory and preserve a transact
 });
 
 
-test('Ravi Stores connects the tested economy to purchases, wallet, inventory and version-seven saves', async () => {
+test('Ravi Stores connects the tested economy to purchases, wallet, inventory and version-eight saves', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /purchaseStoreItem\(state\.economy, selectedStoreItem\)/);
   assert.match(main, /state\.economy = result\.state/);
   assert.match(main, /renderStoreEconomy\(\)/);
   assert.match(main, /store-wallet/);
   assert.match(main, /store-inventory/);
-  assert.match(main, /version: 7/);
+  assert.match(main, /version: 8/);
   assert.match(main, /normalizeEconomyState\(candidate\.economy\)/);
   assert.match(main, /neighbours-remaster-save-v5/);
   assert.match(main, /store-buy-button/);
