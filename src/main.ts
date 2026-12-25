@@ -1470,6 +1470,21 @@ $('#daily-return-story').addEventListener('click', () => {
   $('#dialogue-wrap').hidden = false;
   render();
 });
+$('#calendar-button').addEventListener('click', openCalendar);
+$('#journal-button').addEventListener('click', openJournal);
+$('#calendar-prev').addEventListener('click', () => {
+  calendarMonthOffset -= 1;
+  const current = getCurrentGameDate();
+  selectedCalendarDate = new Date(current.getFullYear(), current.getMonth() + calendarMonthOffset, 1);
+  renderCalendar();
+});
+$('#calendar-next').addEventListener('click', () => {
+  calendarMonthOffset += 1;
+  const current = getCurrentGameDate();
+  selectedCalendarDate = new Date(current.getFullYear(), current.getMonth() + calendarMonthOffset, 1);
+  renderCalendar();
+});
+$('#journal-filter').addEventListener('change', renderJournal);
 $('#map-button').addEventListener('click', () => { selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
