@@ -915,4 +915,4 @@
 .home-room-layout.is-neighbour-home{grid-template-columns:minmax(0,1fr)}
 
 .person-portrait-initial{display:grid;place-items:center;color:#f5ead9;font:600 1.25rem Georgia,serif;background:linear-gradient(145deg,#6c766c,#3d514d);border-radius:24px 24px 7px 7px}
-.home-story-button{width:100%;margin:.6rem 0;padding:.8rem 1rem;text-align:left;border:1px solid #b68b5c;background:#f6eddf;color:#473a2e;border-radius:10px;font:600 .78rem/1.4 inherit;letter-spacing:.04em}
+.home-story-button{width:100%;margin:.6rem 0;padding:.8rem 1rem;text-align:left;border:1px solid #b68b5c;background:#f6eddf;color:#473a2e;border-radius:10px;font:600 .78rem/1.4 system-ui,sans-serif;letter-spacing:.04em}
