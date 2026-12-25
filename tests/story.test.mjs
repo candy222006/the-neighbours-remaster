@@ -273,9 +273,9 @@ test('daily life is unlocked at the first-week ending and resumes from its saved
   assert.match(main, /id="daily-life-screen"/);
   assert.match(main, /id="start-free-roam"/);
   assert.match(main, /id="explore-button" hidden/);
-  assert.match(main, /version: 8/);
+  assert.match(main, /version: 9/);
   assert.match(main, /mode: 'story' \| 'free-roam'/);
-  assert.match(main, /world: normalizeWorldState\(candidate\.world\)/);
+  assert.match(main, /world: restoredWorld/);
   assert.match(main, /if \(state\.beatId !== 'sunday-end'\) return/);
   assert.match(main, /if \(!state\.world\.started\)/);
   assert.match(main, /state\.mode === 'free-roam'\) \{\s*showDailyLife\(\)/);
@@ -965,7 +965,7 @@ test('economy purchases validate funds, update inventory and preserve a transact
 });
 
 
-test('Ravi Stores connects the tested economy to purchases, wallet, inventory and version-eight saves', async () => {
+test('Ravi Stores connects the tested economy to purchases, wallet, inventory and version-nine saves', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /purchaseStoreItem\(state\.economy, selectedStoreItem\)/);
   assert.match(main, /state\.economy = result\.state/);
