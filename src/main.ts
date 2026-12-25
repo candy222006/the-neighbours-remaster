@@ -371,7 +371,7 @@ function save(quiet = false): void {
     localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
     $('#active-slot-indicator').textContent = activeSlotId.toUpperCase();
     $('#settings-slot-note').textContent = 'ACTIVE SAVE · ' + activeSlotId.toUpperCase();
-    $('#progress').textContent = 'AUTOSAVED · ' + activeSlotId.toUpperCase();
+    $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
     if (!quiet) toast('Saved to ' + activeSlotId.toUpperCase() + '.');
   } catch {
     if (!quiet) toast('Saving is unavailable in this browser.');
@@ -986,7 +986,7 @@ function renderDailyLife(): void {
   const currentBackground = place.backgrounds[0] ?? (place.id === 'lake' ? 'green-path' : 'morning-lane');
   $('#scene-art').className = 'scene-art scene-' + currentBackground + ' time-' + period.toLowerCase() + ' effect-none';
   $('#chapter-tag').textContent = 'DAILY LIFE · WEEK ' + state.world.week + ' · ' + day;
-  $('#progress').textContent = 'WEEK ' + state.world.week + ' · ' + period;
+  $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
   $('#explore-button').hidden = false;
 }
 
@@ -1161,7 +1161,7 @@ function render(): void {
     choices.append(button);
   }
   animateSceneEntrance(character.hidden ? null : character, panel, dialogue, choices);
-  $('#progress').textContent = 'SCENE ' + (state.history.length + 1);
+  $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
   updatePhoneBadge();
 }
 function begin(resume: boolean): void {
@@ -1209,7 +1209,7 @@ $('#return-title-button').addEventListener('click', () => {
   $('#explore-button').hidden = true;
   $('#title-screen').hidden = false;
   $('#continue-button').hidden = false;
-  $('#progress').textContent = 'SAVED';
+  $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
 });
 $('#continue-button').addEventListener('click', () => begin(true));
 $('#next-button').addEventListener('click', advance);
