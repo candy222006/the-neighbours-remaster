@@ -95,11 +95,13 @@ On `chore/project-handoff-and-ci-repair`:
 
 These are targeted syntax corrections; no home content or canon was removed.
 
+The next CI attempt passed `tests/neighbour-homes.test.mjs` but still failed `tests/neighbour-home-visits.test.mjs`. The remaining issue was the test harness: `encodeURIComponent` leaves apostrophes unescaped, so embedding a nested `data:text/javascript` URL inside a quoted import breaks when the source contains apostrophes in double-quoted/template strings. Both neighbour-home test modules now build their temporary module URLs with base64 (`data:text/javascript;base64,...`) to avoid nested quoting/encoding corruption. Commits: `e59ba5de3f6a1bdece223af91e7f0e4d5e9aef4a` and `b78459f443b1a97609fbe8c82e3845c2fa090d50`.
+
 ### Immediate next action
 
 1. Re-read the changed source from the working branch and inspect the diff.
-2. Check the newest GitHub Actions run for PR #30 (the first PR run still failed because the third apostrophe literal was missed by the first patch).
-3. Confirm both previously failing test modules pass.
+2. Check the newest GitHub Actions run for PR #30. Earlier runs exposed both invalid source apostrophes and the nested data-URL quoting issue; both have now been addressed.
+3. Confirm both neighbour-home test modules pass, along with the complete test suite.
 4. If tests pass, confirm `npm run build` completes in the same workflow.
 5. If another failure appears, diagnose it from the actual log and fix only the root cause.
 6. Update this handoff with the newest commit, PR and verified result. Do not mark the repair complete until CI is green.
