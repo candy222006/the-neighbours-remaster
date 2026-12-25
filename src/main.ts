@@ -371,6 +371,13 @@ function renderPrivatePhoneThreads(): void {
       const response = document.createElement('p');
       response.className = 'phone-thread-response';
       response.textContent = thread.name + ': ' + savedReply.response;
+      if (linkedStatus === 'active' && savedReply.id !== 'available') {
+        response.textContent += ' You later decided you could make time for it; the commitment is saved in My Plans.';
+      } else if (linkedStatus === 'declined' && savedReply.id !== 'cant-make-it') {
+        response.textContent += ' You later let Ananya know you could not make it this time.';
+      } else if (linkedStatus === 'completed' && savedReply.id !== 'available') {
+        response.textContent += ' You eventually joined the neighbours, and the morning is recorded in your journal.';
+      }
       card.append(outgoing, response);
     } else if (linkedStatus === 'active' || linkedStatus === 'declined' || linkedStatus === 'completed' || linkedStatus === 'missed') {
       const outcome = document.createElement('p');
