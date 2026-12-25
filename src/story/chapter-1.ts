@@ -1327,12 +1327,28 @@ export const chapterOneStory: Story = {
     "text": "I take the last stretch alone. The path is damp under the trees, and the occasional sound of a bicycle bell carries from behind. At the water, a fisherman is untangling a line while two walkers compare the weather forecast on a phone. Nobody pays me much attention. I find that oddly comforting; I can be part of the morning without needing to join every conversation."
   },
   "thursday-devika-work": {
-    "speaker": "Devika",
-    "background": "market-street",
-    "day": "THURSDAY",
-    "period": "LATE MORNING",
-    "next": "thursday-devika-close",
-    "text": "'Legal consulting,' she says, shifting the folder beneath her arm. 'Mostly reviewing agreements and helping people understand what they are signing. The work is less dramatic than people imagine.' Her phone vibrates again. 'Today I have a document to finish before lunch, which is why I should stop talking and actually go.' She gives a small, almost apologetic smile. 'It was nice meeting you, Candy. See you around.'"
+    speaker: "Devika",
+    background: "market-street",
+    day: "THURSDAY",
+    period: "LATE MORNING",
+    text: "'Legal consulting,' she says, shifting the folder beneath her arm. 'Mostly reviewing agreements and helping people understand what they are signing. The work is less dramatic than people imagine.' Her phone vibrates again. 'Today I have a document to finish before lunch, which is why I should stop talking and actually go.' She gives a small, almost apologetic smile. 'It was nice meeting you, Candy. See you around.'",
+    choices: [
+      { label: "Ask what makes an agreement difficult to explain.", next: "thursday-devika-plain-language", effects: [{ character: "devika", changes: { familiarity: 1 }, memory: "Devika explained why clear language matters in legal agreements." }] },
+      { label: "Ask whether people usually listen when she points out a problem.", next: "thursday-devika-client-pressure", effects: [{ character: "devika", changes: { respect: 1 }, memory: "Candy heard Devika describe the responsibility of giving clients advice they may not want to hear." }] },
+      { label: "Wish her luck with the deadline and let her leave.", next: "thursday-devika-deadline", effects: [{ character: "devika", changes: { respect: 1 }, memory: "Candy respected Devika's deadline instead of extending their first conversation." }] }
+    ]
+  },
+  "thursday-devika-plain-language": {
+    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "LATE MORNING", next: "thursday-devika-close",
+    text: "She considers the question for a moment. 'Usually, the difficult part isn't the law itself. It's that two people use the same ordinary word and assume it means the same thing.' She taps the folder lightly. 'A sentence can look harmless until you ask who has to do what, by when, and what happens if they don't.' She says she often rewrites a paragraph in plain language before discussing it with a client. 'If I cannot explain a clause without hiding behind five technical words, I probably haven't understood the problem well enough.' A scooter passes through the wet street, its tyres whispering over the road. Devika steps back from the edge of the awning. 'Anyway, that is enough free legal philosophy for one morning. I really should finish that document.'",
+  },
+  "thursday-devika-client-pressure": {
+    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "LATE MORNING", next: "thursday-devika-close",
+    text: "A brief, humourless smile crosses her face. 'Sometimes. People come to me after they have already decided what they want the document to say. They are hoping I will find a sentence that makes the decision safe.' She adjusts the folder against her side. 'If I see a risk, I have to say so. I can explain it clearly, offer another way to write the agreement, and answer every question. I cannot make someone hear it.' She does not sound bitter; more like someone who has learned where her responsibility ends. 'The work is to give them a fair picture, not to make the choice for them.' Her phone vibrates again. She glances at it, then pockets it without replying. 'That sounded more serious than I intended. The rain does that to conversations.'",
+  },
+  "thursday-devika-deadline": {
+    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "LATE MORNING", next: "thursday-devika-close",
+    text: "She gives a small nod, and the tension around her eyes eases. 'Thank you. I have a habit of saying I can finish one more thing before lunch, and then lunch becomes a theoretical concept.' She checks that the folder is properly closed this time. 'It was nice meeting you, Candy. Maybe we will have a less hurried conversation another day.' She starts towards the row of parked scooters, already looking over the notes in her head. The meeting ends without a promise or an awkward attempt to keep her there; just a neighbour returning to the day she had planned.",
   },
   "friday-garden-ananya": {
     "speaker": "Ananya",
