@@ -1468,6 +1468,39 @@ test('Friday family video calls give Lakshmi and Nandini distinct optional follo
   assert.match(story['friday-nandini-course-interest'].text, /small project/);
 });
 
+test('Week One includes substantial family homecoming scenes after the town and gathering days', () => {
+  const routes = [
+    ['tuesday-end', 'tuesday-homecoming'],
+    ['wednesday-end', 'wednesday-homecoming'],
+    ['thursday-end', 'thursday-homecoming'],
+    ['saturday-end', 'saturday-evening-home']
+  ];
+  for (const [source, target] of routes) {
+    assert.equal(story[source].next, target);
+    assert.ok(story[target].text.length > 500, target + ' should be a complete homecoming scene');
+  }
+  assert.deepEqual(story['tuesday-homecoming'].choices.map(choice => choice.next), [
+    'tuesday-homecoming-kitchen', 'tuesday-homecoming-veranda'
+  ]);
+  assert.deepEqual(story['wednesday-homecoming'].choices.map(choice => choice.next), [
+    'wednesday-homecoming-memory', 'wednesday-homecoming-gate'
+  ]);
+  assert.deepEqual(story['thursday-homecoming'].choices.map(choice => choice.next), [
+    'thursday-homecoming-kitchen', 'thursday-homecoming-neighbour'
+  ]);
+  assert.deepEqual(story['saturday-evening-home'].choices.map(choice => choice.next), [
+    'saturday-evening-garden', 'saturday-evening-neighbours'
+  ]);
+  for (const id of [
+    'tuesday-homecoming-kitchen', 'tuesday-homecoming-veranda',
+    'wednesday-homecoming-memory', 'wednesday-homecoming-gate',
+    'thursday-homecoming-kitchen', 'thursday-homecoming-neighbour',
+    'saturday-evening-garden', 'saturday-evening-neighbours'
+  ]) {
+    assert.ok(story[id].text.length > 400, id + ' should add a distinct family exchange');
+  }
+});
+
 test('every Week One scene target exists and every authored scene is reachable', () => {
   for (const [id, beat] of Object.entries(story)) {
     if (beat.next) assert.ok(story[beat.next], id + ' points to missing next scene ' + beat.next);
