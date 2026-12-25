@@ -886,3 +886,9 @@
 @media(max-width:540px){.phone-gallery-grid{grid-template-columns:1fr}.phone-camera-preview{min-height:200px}}
 
 .phone-camera-preview.scene-art,.phone-gallery-image.scene-art{position:relative;inset:auto;width:100%;height:auto;pointer-events:auto;transform:none;animation:none}
+
+
+.computer-notes-editor{width:100%;min-height:190px;resize:vertical;margin:12px 0;padding:14px;border:1px solid #a9c1aa55;background:#0e1815;color:#e3e9dc;font:14px/1.65 Georgia,serif;outline:none}
+.computer-notes-editor:focus{border-color:#a9c1aa}
+.computer-notes-editor::placeholder{color:#829282}
+.computer-notes-status{display:block;margin:0 0 8px;color:#a9c1aa;font-size:8px;font-weight:900;letter-spacing:.12em}
