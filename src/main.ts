@@ -863,6 +863,7 @@ function openInspection(interaction: SceneInteraction, trigger: HTMLButtonElemen
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
     state.history.push('Looked closer — ' + interaction.title + ': ' + interaction.detail);
+    recordJournalEntry('activity', interaction.title, interaction.detail);
     save(true);
   }
   const reveal = () => {
@@ -1528,6 +1529,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-tea-order]').forEach(button 
   }
   state.economy = result.state;
   state.history.push('Tea stall — ' + item.name + ' for ₹' + item.price + '. Wallet: ₹' + state.economy.wallet + '.');
+  recordJournalEntry('activity', 'Tea stall · ' + item.name, 'Bought ' + item.name + ' for ₹' + item.price + '. Wallet remaining: ₹' + state.economy.wallet + '.');
   $('#tea-stall-detail').textContent = item.name + ' arrives warm, with a little curl of steam. The owner gives a quick nod before turning to the next customer.';
   save(true);
   renderTeaStallWallet();
@@ -1546,6 +1548,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-tea-talk]').forEach(button =
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
     state.history.push('Tea stall — ' + detail);
+    recordJournalEntry('activity', 'A moment at the tea stall', detail);
     save(true);
   }
 }));
@@ -1574,6 +1577,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(butt
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
     state.history.push('Ravi Stores — ' + item.title + ': ' + item.detail);
+    recordJournalEntry('activity', item.title, item.detail);
     save(true);
   }
   $('#store-detail-text').textContent = item.detail;
@@ -1589,6 +1593,7 @@ $('#store-buy-button').addEventListener('click', () => {
   state.economy = result.state;
   const item = raviStoreItems.find(candidate => candidate.id === selectedStoreItem)!;
   state.history.push('Ravi Stores — Bought ' + item.name + ' for ₹' + item.price + '. Wallet: ₹' + state.economy.wallet + '.');
+  recordJournalEntry('activity', 'Bought ' + item.name, 'Paid ₹' + item.price + '. Wallet remaining: ₹' + state.economy.wallet + '.');
   save(true);
   renderStoreEconomy();
   $<HTMLButtonElement>('#store-buy-button').disabled = state.economy.wallet < item.price;
