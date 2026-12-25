@@ -413,7 +413,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'TUESDAY',
     period: 'LATE MORNING',
-    next: 'wednesday-morning',
+    next: 'tuesday-homecoming',
     text: 'The walk back feels shorter. I have a shopping list in my hand, tea in my system, and one new name to remember. This neighbourhood is beginning to look less like a place I visit and more like somewhere I might actually stay.'
   },
   'wednesday-morning': {
@@ -571,7 +571,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'WEDNESDAY',
     period: 'NIGHT',
-    next: 'thursday-morning',
+    next: 'wednesday-homecoming',
     text: 'By the third evening, I have a few more landmarks in my head. A quiet path, a small square, and a photographer who seems to notice details most people walk past.'
   },
   'thursday-morning': {
@@ -742,7 +742,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'THURSDAY',
     period: 'NIGHT',
-    next: 'friday-morning',
+    next: 'thursday-homecoming',
     text: 'By Thursday night, the town has begun to acquire faces as well as landmarks. I still know very little about the people I have met, and that feels about right.'
   },
   'friday-morning': {
@@ -1114,7 +1114,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SATURDAY',
     period: 'EVENING',
-    next: 'sunday-morning',
+    next: 'saturday-evening-home',
     text: 'By evening, the corner looks a little different. The new plants are in place, and the last of the conversations has drifted back towards the houses. A glove is still on the wall. Someone has left a steel tumbler beside the bench. Devika folds the watering rota into her bag, and Meera checks one last photograph before she leaves. I walk home with a little soil caught in the tread of my shoes.'
   },
   'sunday-morning': {
@@ -2221,5 +2221,71 @@ export const chapterOneStory: Story = {
     text: `She asks me to move the camera slowly, taking in the desk, the cupboard and the window. “Ajji has kept that little brass lamp, hasn't she?” I find it on the shelf. Amma says it used to sit in the old room before the furniture was moved. She remembers helping Ajji clean it during one of our visits, though I barely remember the day. Then she notices a book on the desk and asks whether I have started reading again. I say I have been meaning to. “Meaning to is not the same as doing it,” she says, with the familiar gentleness of someone who has used that line before. She does not turn it into a lecture. Instead, she asks what the garden looks like in the morning and listens while I describe the light through the leaves. “I am glad you can see that from your window,” she says. “It is a good thing to wake up to.”`
   },
 
+
+
+  'tuesday-homecoming': {
+    speaker: 'Saraswathi', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON',
+    text: `By the time I get back, the sun has shifted behind the house. Ajji is sorting vegetables on a wide steel plate, separating the good leaves from the ones that need trimming. She looks up when the gate clicks. “ಬಂದೆಯಾ? ಅಂಗಡಿಯಲ್ಲಿ ಎಲ್ಲ ಸಿಕ್ಕಿತಾ?” I tell her the shopkeeper remembered her usual brand and complained about the price before I had even asked. She laughs. “ಅವನು ಹಾಗೇ. Every time he says the packet has become smaller. Every time he sells it to me anyway.” Ajja calls from the veranda that the shopkeeper has been saying the same thing since before the packets became small. Ajji tells him that at least the shopkeeper notices things. I put the shopping bag on the table and help her arrange the vegetables. She asks what the town felt like on foot. I describe the tea stall, the regulars and the road that bends behind the junction. She listens without turning it into a quiz. “ಒಳ್ಳೆಯದು. Slowly learn the place. You don't have to remember every road today.”`,
+    choices: [
+      { label: 'Help Ajji finish sorting the vegetables.', next: 'tuesday-homecoming-kitchen' },
+      { label: 'Sit with Ajja and tell him about the tea stall.', next: 'tuesday-homecoming-veranda' }
+    ]
+  },
+  'tuesday-homecoming-kitchen': {
+    speaker: 'Saraswathi', background: 'living-room', day: 'TUESDAY', period: 'AFTERNOON', next: 'wednesday-morning',
+    text: `She moves the plate closer and shows me which leaves can still be used. The work is simple, but she has a particular order: wash first, trim after, keep the stems separate. I ask whether she always did it this way. “Not always. Your great-grandmother had a different method, and I spent years insisting mine was faster.” She smiles at the memory. “Then I realised I had copied half of hers without noticing.” She tells me that some habits arrive so gradually that a person only recognises them when someone younger asks why they do it. A little later she asks whether I remember helping her with this when I was small. I remember sitting on the floor and being trusted with the easiest pieces. “You were very serious about it,” she says. “You thought every leaf had to be perfect.” She taps the plate. “Now you can be less serious. This is only lunch.”`
+  },
+  'tuesday-homecoming-veranda': {
+    speaker: 'Srinivasa', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON', next: 'wednesday-morning',
+    text: `Ajja listens while I describe the tea stall and the men arguing over the road repairs. He recognises one of them from the sound of his complaints. “He has been predicting the end of that road for fifteen years.” I ask whether he goes there every morning. “Not every morning. Some mornings I go to the other stall.” He says this as though he has revealed a complicated secret. I ask what the difference is. “At one place they make stronger tea. At the other, people mind their own business.” He considers the question again. “Actually, the people are the same. It depends on what mood I am in.” He tells me the stall used to have a wooden bench outside, before the owner replaced it with plastic chairs. He still prefers standing near the counter. “You learn a place by returning to it. One visit only tells you where the door is.”`
+  },
+  'wednesday-homecoming': {
+    speaker: 'Srinivasa', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT',
+    text: `Dinner is nearly finished when Ajja asks whether I found the green path as quiet as people say. I tell him about the watercourse and the photographer I met there. Ajji looks up from serving the last of the rice. “Meera? She is always carrying that camera.” I say she seems to notice small things most people miss. Ajja nods. “She photographs the rain tree every year. Says it looks different every time.” Ajji adds that Meera once helped her take a picture of a plant that refused to flower for months. “The plant flowered the next week. I told her it was because I had threatened it.” I ask whether they know her well. “We know her as a neighbour,” Ajja says. “That is a beginning, not a complete biography.” He asks what I thought of the path itself. I tell him I liked that people used it without making a big occasion of it. “ಅದೇ ಚೆನ್ನಾಗಿದೆ. A place should be useful on an ordinary day.” The conversation moves to the weather, then to whether the back gate needs oiling. Nothing is announced as important, but I find myself listening more carefully than I expected.`,
+    choices: [
+      { label: 'Ask Ajji about the old path she used to walk.', next: 'wednesday-homecoming-memory' },
+      { label: 'Offer to oil the back gate tomorrow.', next: 'wednesday-homecoming-gate' }
+    ]
+  },
+  'wednesday-homecoming-memory': {
+    speaker: 'Saraswathi', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT', next: 'thursday-morning',
+    text: `Ajji says the path was narrower when she first started walking there. A few houses had not been built, and the trees made the route feel farther from town than it really was. She used to walk with a neighbour after the morning chores, sometimes carrying a small cloth bag in case someone needed something from the market. “We did not call it exercise. We were going somewhere, or coming back.” She remembers the places where the ground used to flood and the tree whose branches made a natural shelter. Some things have changed; some have simply grown older. “You should go again when it rains lightly. The smell is different.” She does not insist that I do it. She just returns to clearing the plates, leaving the suggestion where it can stay until I want it.`
+  },
+  'wednesday-homecoming-gate': {
+    speaker: 'Srinivasa', background: 'veranda', day: 'WEDNESDAY', period: 'NIGHT', next: 'thursday-morning',
+    text: `Ajja looks towards the back of the house as if he has forgotten the gate until this moment. “It has been making that sound for a week.” I ask why he has not fixed it. “Because it still opens.” Ajji calls from the kitchen that this is his answer to everything. He says he will bring the oil in the morning, but I can help if I want to. We agree to look at it after breakfast, without turning it into a project. He explains which hinge catches when the weather is damp and how the latch needs to be lifted slightly. I realise he has been noticing the sound every time someone comes through, even if he has not done anything about it. “Small repairs are easier before they become large repairs,” he says, then adds that this is advice he rarely follows himself.`
+  },
+  'thursday-homecoming': {
+    speaker: 'Saraswathi', background: 'living-room', day: 'THURSDAY', period: 'NIGHT',
+    text: `The market bag is on the counter, and Ajji is checking the coffee powder before putting it away. She asks whether I found everything on the list. I tell her the vendor had to check the back shelf for one item, and that Devika helped explain which stall had the better quality. “She is very particular,” Ajji says, not unkindly. I mention that Devika seemed to have a full day and was trying to get back to work. Ajja, reading the newspaper, says that she is usually organised about her time. “Some people have to be. If they don't protect their hours, someone else will fill them.” Ajji agrees, then asks whether I was polite and let her go. I say I did. “Good. A person can be friendly without keeping someone standing there.” She puts the coffee tin away and asks whether I want to help make dosa batter tomorrow. The question is so ordinary that I answer before thinking about it.`,
+    choices: [
+      { label: 'Ask Ajji to show you how she checks the batter.', next: 'thursday-homecoming-kitchen' },
+      { label: 'Ask Ajja what he thinks makes a good neighbour.', next: 'thursday-homecoming-neighbour' }
+    ]
+  },
+  'thursday-homecoming-kitchen': {
+    speaker: 'Saraswathi', background: 'living-room', day: 'THURSDAY', period: 'NIGHT', next: 'friday-morning',
+    text: `She explains that the batter should be thick enough to hold its shape but loose enough to spread without a fight. I ask whether she measures anything. “ಅನುಭವದಿಂದ ಗೊತ್ತಾಗುತ್ತೆ. You learn by doing it.” She tells me that the first time she made it after marriage, she added too much water and tried to fix it by adding more rice flour. The result was heavy enough to qualify as a building material. Ajja, without looking up, says he remembers. “You ate it,” she replies. “I was being supportive.” She laughs and tells me not to use him as a reliable witness. Then she gives me a small container to hold while she finishes the preparation. It is not a lesson with a beginning and an end. It is simply how the kitchen works when someone is willing to stand nearby.`
+  },
+  'thursday-homecoming-neighbour': {
+    speaker: 'Srinivasa', background: 'veranda', day: 'THURSDAY', period: 'NIGHT', next: 'friday-morning',
+    text: `Ajja folds the newspaper and thinks about the question. “A good neighbour is not somebody who is always available. It is somebody you can ask for help without feeling that you have bought a debt.” He gives the example of a man who once watched the house during a long trip and refused payment, but accepted a bag of mangoes later. “You should be considerate, but don't keep score over every small thing.” He says that living close to people means learning when to speak, when to offer help and when to leave them alone. I ask whether he has always been good at that. He gives me a look. “No. Your grandmother has corrected me for decades.” From the kitchen, Ajji says she is still working on it. The conversation ends with all three of us laughing, and the newspaper returns to his lap.`
+  },
+  'saturday-evening-home': {
+    speaker: 'Saraswathi', background: 'dining-room', day: 'SATURDAY', period: 'EVENING',
+    text: `The house is quieter than the square was. Ajji has kept dinner simple, and Ajja is washing the last of the soil from his hands at the back tap. She asks how the gathering went. I tell her about the plants, the tools, the rota and the different ways the neighbours approached the work. Ajja says that a shared space is easy to start and harder to maintain. Ajji asks whether everyone seemed willing to take responsibility. I tell her nobody promised to do everything, which probably made the promises more believable. She nods. “ಅದು ಮುಖ್ಯ. People should say what they can actually do.” Ajja says the best part of a community activity is usually the conversation that happens after the work is finished. I tell him there was plenty of that. He asks whether I enjoyed being part of it. I say I did, although I still feel like I am learning where to stand and when to speak. “That is normal,” he says. “You don't have to become familiar with everyone in one day.” Ajji puts another serving bowl on the table and asks whether I remember the last time we all worked in the garden together. I remember only a small part of it: a watering can that was too heavy and someone laughing when I spilled half of it. She says that was enough to count.`,
+    choices: [
+      { label: 'Ask what the family garden used to look like.', next: 'saturday-evening-garden' },
+      { label: 'Tell them which neighbour made the strongest impression today.', next: 'saturday-evening-neighbours' }
+    ]
+  },
+  'saturday-evening-garden': {
+    speaker: 'Saraswathi', background: 'dining-room', day: 'SATURDAY', period: 'EVENING', next: 'sunday-morning',
+    text: `Ajji describes a small patch near the old wall where she grew curry leaves, jasmine and a few vegetables. The children used to treat the watering can as a toy until somebody explained that the plants needed a little water, not a flood. Ajja remembers moving a stone border twice because the first version made it difficult to reach the tap. Their memories disagree about who suggested the change. “You did,” Ajji says. “You said the plants should be easy to water.” Ajja says he only agreed after seeing the first arrangement fail. They both look at me as if I might settle the matter. I refuse to take sides. Ajji says that is probably wise. The old patch is smaller now, but a few plants remain. She offers to show me the corner in the morning if I want.`
+  },
+  'saturday-evening-neighbours': {
+    speaker: 'Srinivasa', background: 'dining-room', day: 'SATURDAY', period: 'EVENING', next: 'sunday-morning',
+    text: `I tell them that each of the three neighbours approached the gathering differently. Ananya kept thinking about how the space would be used after the work was done. Meera noticed what people were doing and asked before taking photographs. Devika made sure the jobs were clear and nobody was quietly assigned more than they had agreed to do. Ajja says those are three useful qualities, though they do not always fit neatly together. Ajji says the neighbourhood needs all three. I ask whether they have known the women for long. They describe small moments rather than giving me a list of biographies: Ananya bringing food to a neighbour after an illness, Meera helping someone recover a lost photograph, Devika reading through a confusing notice before a meeting. None of the stories is dramatic. They are the kinds of things people remember because they made an ordinary day easier.`
+  },
 
 };
