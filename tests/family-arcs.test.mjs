@@ -121,10 +121,11 @@ test('only Amma and Nandini are assigned continuing family arcs', async () => {
 
 test('family arcs are connected to the family-call choice and People journal with version-nine save compatibility', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const familySource = await readFile(new URL('../src/story/arcs/family.ts', import.meta.url), 'utf8');
   const types = await readFile(new URL('../src/story/types.ts', import.meta.url), 'utf8');
   assert.match(main, /getFamilyCallArcEvent\(choice\.flag, state\.flags, state\.world\.week\)/);
-  assert.match(main, /personal-call-lakshmi/);
-  assert.match(main, /personal-call-nandini/);
+  assert.match(familySource, /personal-call-lakshmi/);
+  assert.match(familySource, /personal-call-nandini/);
   for (const key of ['lakshmi', 'raghav', 'nandini', 'arjun']) {
     assert.match(main, new RegExp(key + ': emptyStats\\(\\)'));
     assert.match(main, new RegExp(key + ': \\[\\]'));
