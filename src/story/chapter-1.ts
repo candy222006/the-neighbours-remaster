@@ -1102,6 +1102,7 @@ export const chapterOneStory: Story = {
       { label: '“I liked having a few quiet days.”', next: 'sunday-close-quiet' },
       { label: '“There’s still a lot I haven’t seen.”', next: 'sunday-close-town' },
       { label: 'Ask Ajja what Ananya has been working on lately.', next: 'sunday-relationship-ananya', requiresRelationship: { character: 'ananya', stat: 'familiarity', minimum: 2 } },
+      { label: 'Ask whether Ananya finished the kitchen drawings.', next: 'sunday-ananya-work-callback', requiresFlag: 'ananya-work-talk' },
       { label: 'Ask whether Meera has lived here long.', next: 'sunday-relationship-meera', requiresRelationship: { character: 'meera', stat: 'familiarity', minimum: 2 } },
       { label: 'Ask Ajji how Devika became involved in the neighbourhood.', next: 'sunday-relationship-devika', requiresRelationship: { character: 'devika', stat: 'familiarity', minimum: 2 } },
       { label: 'Ask Ajji whether Devika was relieved to have the rota organised.', next: 'sunday-rota-devika', requiresFlag: 'saturday-contribution-rota', requiresRelationship: { character: 'devika', stat: 'respect', minimum: 1 } },
@@ -1118,6 +1119,11 @@ export const chapterOneStory: Story = {
   'sunday-relationship-ananya': {
     speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
     text: 'ಅನನ್ಯನಾ? She has been doing interior work for a few families around town, and somehow still finds time to keep an eye on that garden. She likes things to feel lived-in, not just look finished. He pauses, then adds that she has a good way of getting people to help without making them feel ordered around.'
+  },
+
+  'sunday-ananya-work-callback': {
+    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
+    text: 'ಹೌದು, ಅದನ್ನೇ ಹೇಳ್ತಿದ್ದಳು. The family agreed to keep the old floor and change only what needed changing. She was pleased about that. Apparently the grandmother had been worried they would remove it without asking her. Ajja folds the corner of his newspaper. “ಒಂದು ಮನೆ ಅಂದ್ರೆ ಗೋಡೆ ಮಾತ್ರ ಅಲ್ಲ. People have their habits.” He says Ananya understands that part of the work. I remember the way she spoke about the shelves and the washing machine—not as a design problem, but as a family trying to fit their lives into one room.'
   },
   'sunday-relationship-meera': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
@@ -1317,8 +1323,34 @@ export const chapterOneStory: Story = {
     "effect": "breeze",
     "day": "FRIDAY",
     "period": "LATE MORNING",
+    "text": "A gate clicks open next door. Ananya comes through carrying a cloth tote and a folded umbrella, speaking into her phone in a low voice. 'Yes, I saw the drawings. I'll send the revised measurements after lunch.' She ends the call when she notices us. 'Morning. School pickup done, one client call survived. Now I have exactly twelve minutes before somebody remembers they need a chart for Monday.' She glances at the plants Ajji is watering. 'ಅಯ್ಯೋ, ಈ ಗಿಡ ಇನ್ನೂ ಬದುಕಿದೆಯಾ? Good work.' She asks Ajji about the rain, exchanges two quick neighbourhood updates, then turns to leave. Her day is already moving, but she has a moment before going inside.",
+    "choices": [
+      {
+        "label": "Ask what she is working on.",
+        "next": "friday-ananya-work",
+        "effects": [
+          {
+            "character": "ananya",
+            "changes": { "familiarity": 1, "respect": 1 },
+            "memory": "Candy hears Ananya explain how she balances client work with family routines.",
+            "flag": "ananya-work-talk"
+          }
+        ]
+      },
+      {
+        "label": "Wish her luck with the Monday chart and let her go.",
+        "next": "friday-noticeboard"
+      }
+    ]
+  },
+
+  "friday-ananya-work": {
+    "speaker": "Ananya",
+    "background": "ananya-garden",
+    "day": "FRIDAY",
+    "period": "LATE MORNING",
     "next": "friday-noticeboard",
-    "text": "A gate clicks open next door. Ananya comes through carrying a cloth tote and a folded umbrella, speaking into her phone in a low voice. 'Yes, I saw the drawings. I'll send the revised measurements after lunch.' She ends the call when she notices us. 'Morning. School pickup done, one client call survived. Now I have exactly twelve minutes before somebody remembers they need a chart for Monday.' She glances at the plants Ajji is watering. 'ಅಯ್ಯೋ, ಈ ಗಿಡ ಇನ್ನೂ ಬದುಕಿದೆಯಾ? Good work.' She asks Ajji about the rain, exchanges two quick neighbourhood updates, then heads inside. The visit is brief because her day is already moving."
+    "text": "I ask about the drawings she mentioned on the phone. 'An old house near the bus stand. The family wants to redo the kitchen, but they want to keep the red oxide floor.' She opens the folder just enough to show a few measured lines. 'The difficult part isn't choosing tiles. It's finding out how people actually use a room. The grandmother wants the shelves lower, her son wants an open kitchen, and everyone has a different idea of where the washing machine should go.' She smiles at the page. 'If I only make it look pretty, I've done half the job.' A phone notification lights up. She glances at it, then turns the screen face down. 'My daughter has a chart due Monday. Apparently it needs more glitter. So that's the second project today.' I ask whether she ever gets a quiet hour. 'Sometimes. I have to protect it, otherwise the day fills itself.' She folds the drawings away. 'Anyway, I promised myself I'd finish the measurements before lunch. Nice talking to you, Candy. See you tomorrow, maybe.'"
   },
   'sunday-end': {
     speaker: 'Narration',
