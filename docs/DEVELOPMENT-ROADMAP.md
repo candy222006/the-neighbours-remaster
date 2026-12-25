@@ -39,7 +39,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [~] Destinations have working first-version loops; richer stock, crowds, opening hours, repeat-visit variation and more public spaces remain outstanding.
 
 ### Home and devices
-- [~] Home explorer with living room, kitchen, veranda and Candy’s bedroom; touch hotspots, object descriptions, journal discoveries and time-advancing actions. Connected-room navigation, more rooms and deeper household simulation remain outstanding.
+- [~] Home explorers for the grandparents’ house (four rooms) and Ananya’s home (six rooms), with touch hotspots, object descriptions, journal discoveries and time-advancing actions. Connected-room movement, household-member interactions and deeper home simulation remain outstanding.
 - [~] Phone with group messages, private neighbour threads, neighbourhood feed, contacts, calendar, notification centre, camera, gallery and the first My Plans commitment view. Calls, family threads, editable reminders and broader utility features remain outstanding.
 - [~] Bedroom computer desktop with project tasks, offline browser articles, local files, games entry point and editable persistent Notes app. Email, richer file management, multiple notebooks and more substantial game/media activities remain outstanding.
 
@@ -99,6 +99,8 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [ ] Improve bakery with eat-in/take-away choices, seating, customer presence, stock and repeat-visit callbacks.
 - [ ] Improve pharmacy with stock/availability, more useful everyday product interactions and repeat visits.
 - [ ] Improve café with fuller customer activity, opening/closing variation, stock and repeat-visit callbacks.
+- [~] Ananya’s home is enterable when she is available, with six distinct first-version rooms: living room, dining area, kitchen, design workroom, children’s room and garden. Interactions currently focus on observation and brief time use; character/family interactions and persistent household changes remain outstanding.
+- [ ] Add the remaining neighbour homes as distinct, enterable places after their household canon and schedules are established.
 - [ ] Add more public spaces and meaningful outdoor interactions at the square, park and lakeside.
 - [ ] Make opening hours, stock, prices, crowd levels and NPC presence respond to day and time.
 - [ ] Ensure each new destination has a distinct activity loop, staff/regulars and a reason to revisit.
