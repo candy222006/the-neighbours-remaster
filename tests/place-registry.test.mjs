@@ -14,7 +14,7 @@ async function loadTypeScript(path) {
 const places = await loadTypeScript('../src/world/places.ts');
 const world = await loadTypeScript('../src/world/daily-loop.ts');
 
-test('town registry has unique stable IDs and identifies only the two implemented interiors', () => {
+test('town registry has unique stable IDs and identifies all five current enterable destinations', () => {
   const ids = places.townLocations.map(place => place.id);
   assert.equal(new Set(ids).size, ids.length);
   assert.deepEqual(places.getEnterableTownLocations().map(place => place.id), ['provision', 'tea', 'bakery', 'market', 'pharmacy']);
