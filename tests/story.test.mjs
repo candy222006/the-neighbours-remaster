@@ -44,7 +44,13 @@ test('Ananya’s free-roam storyline remembers earlier choices and reaches disti
   assert.match(first.text, /residents/);
   assert.equal(first.choices.length, 3);
 
-  const secondFlags = [...firstFlags, 'ananya-arc-1-complete', 'ananya-arc-work-interest'];
+  const designFirst = arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', ['met-ananya'], stats);
+  assert.equal(designFirst.choices[0].effects[0].flag, 'ananya-arc-design-interest');
+  const designFollowup = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', ['met-ananya', 'ananya-arc-1-complete', 'ananya-arc-design-interest'], stats);
+  assert.match(designFollowup.text, /square sketch/);
+  assert.doesNotMatch(designFollowup.text, /old-house family/);
+
+  const secondFlags = [...firstFlags, 'ananya-arc-1-complete', 'ananya-arc-old-house-followup'];
   const second = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', secondFlags, stats);
   assert.equal(second.id, 'ananya-arc-residents');
   assert.match(second.text, /old-house family/);
