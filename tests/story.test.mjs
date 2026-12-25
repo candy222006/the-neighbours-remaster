@@ -181,6 +181,22 @@ test('Thursday and Friday optional conversations preserve believable neighbour b
   assert.equal(story['friday-garden-ananya'].next, 'friday-noticeboard');
 });
 
+test('Friday Ananya work conversation carries a specific Sunday callback', () => {
+  const conversation = story['friday-garden-ananya'];
+  assert.ok(conversation.choices?.some(choice =>
+    choice.next === 'friday-ananya-work' &&
+    choice.effects?.some(effect => effect.flag === 'ananya-work-talk')
+  ), 'the optional work conversation should record its own continuity flag');
+  assert.equal(story['friday-ananya-work'].next, 'friday-noticeboard');
+  const callback = story['sunday-evening'].choices.find(choice =>
+    choice.requiresFlag === 'ananya-work-talk' &&
+    choice.next === 'sunday-ananya-work-callback'
+  );
+  assert.ok(callback, 'Sunday should offer the callback only after the Friday conversation');
+  assert.equal(story['sunday-ananya-work-callback'].next, 'sunday-end');
+  assert.match(story['sunday-ananya-work-callback'].text, /old floor/i);
+});
+
 test('Saturday contains a shared ensemble sequence with distinct neighbour voices', () => {
   assert.equal(story['saturday-team'].next, 'saturday-team-ananya');
   assert.equal(story['saturday-team-ananya'].speaker, 'Ananya');
