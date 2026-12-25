@@ -1738,3 +1738,17 @@ test('computer includes a persistent editable notes application', async () => {
   assert.match(main, /editor\.maxLength = 1000/);
   assert.match(css, /\.computer-notes-editor/);
 });
+
+
+test('Ananya’s home is a distinct six-room, visit-gated neighbour home', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const homes = await readFile(new URL('../src/world/neighbour-homes.ts', import.meta.url), 'utf8');
+  const places = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  assert.match(main, /function canEnterAnanyaHome\(/);
+  assert.match(main, /function enterAnanyaHome\(/);
+  assert.match(main, /visited-ananya-home/);
+  assert.match(main, /ANANYA_HOME\.rooms/);
+  for (const room of ['ananya-living-room', 'ananya-dining-room', 'ananya-kitchen', 'ananya-design-studio', 'ananya-children-room', 'ananya-garden']) assert.match(homes, new RegExp("id:'" + room + "'"));
+  assert.match(places, /name: 'Ananya’s home & garden'.*access: 'enterable'/);
+  assert.match(main, /peopleAt\(currentWorldDay\(state\.world\), currentWorldPeriod\(state\.world\), 'ananya'/);
+});
