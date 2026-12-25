@@ -3,11 +3,15 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Latest main revision audited:** `b33940d49add9bc9f3ad81558963d67c23788c20` (includes the merged six-house foundation)  
+**Latest main revision audited:** `6e0d1011bae48936b891cea7dd50bcf0b3b43e62` (includes the merged youth character-arc milestone)  
 **Merged PR:** [#31 — Replace placeholder homes with the canonical six-house neighbourhood](https://github.com/candy222006/the-neighbours-remaster/pull/31)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 
-> This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
+ > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
+
+## Current handoff override — 26 December 2026
+
+Current main is `6e0d1011bae48936b891cea7dd50bcf0b3b43e62`. PR #34 (younger resident story arcs) is merged. The old Section 6 task to wire neighbour homes into the runtime was completed by PRs #32 and #33; do not repeat it. The latest task and next milestone are recorded in Section 10. The next content focus is to give Srinivasa and Saraswathi recurring, independent stories beyond their existing Week One family scenes, while preserving the four new youth arcs and their optional progression.
 
 ## 1. What to read first in a fresh chat
 
@@ -211,9 +215,10 @@ The playable neighbour-home integration now connects the five authored homes to 
 The first PR #32 verification attempt on `3be79deaa0ec84b7cc131b2ab070e684bb3e158f` ran 147 tests: 143 passed and four failed. Failures were test expectations that still named the old map footnote/Ananya garden label, plus the schedule test's hard-coded activity-only location set. The schedule data also needed a separator correction and non-overlapping home periods for Meera and Devika. These corrections are on the current branch; the next CI run must verify the latest head before merge.
 
 
-## 10. Younger resident story milestone — implementation in progress
+## 10. Younger resident story milestone — merged
 
-**Current audited base:** `main` at `d93a5a3fb73b940db27f22b2b04b24bd543c329c`.  
+**Merged PR:** [#34 — Give the younger neighbours independent story arcs](https://github.com/candy222006/the-neighbours-remaster/pull/34)  
+**Merge commit / current main:** `6e0d1011bae48936b891cea7dd50bcf0b3b43e62`  
 **Work branch:** `feat/young-neighbour-character-arcs`.
 
 The user's direction is explicit: Isha, Kabir, Rohan and Tara must have meaningful independent stories comparable in care and continuity to the established neighbours and grandparents. Their parents are not the centre of these four arcs.
@@ -232,7 +237,9 @@ The current branch adds:
 
 No parent-centric story has been substituted for the four younger residents' own arcs. No new art was inspected, generated or integrated. No APK packaging has started.
 
-**Verification and PR status:** pending. Recheck latest branch head, CI and open PR before merge. No manual browser playthrough or Android device test is claimed.
+**Verification passed:** [PR verification run #51858365338](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51858365338) passed **156 tests, 0 failures**, TypeScript and production build. PR #34 was squash-merged as `6e0d1011bae48936b891cea7dd50bcf0b3b43e62`. Post-merge `main` verification is queued as run `51858447098` at the time of this update. No manual browser playthrough or Android device test is claimed.
+
+**Next milestone:** add recurring, character-led stories for Srinivasa and Saraswathi beyond the existing Week One family scenes and callbacks. Keep both grandparents autonomous, distinct and grounded; do not reduce them to exposition or generic daily greetings. In parallel, preserve the optional youth arcs and later deepen their callbacks rather than making them mandatory.
 
 
 ### CI feedback — youth arc integration
