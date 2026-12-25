@@ -68,6 +68,21 @@ test('daily activities depend on the selected place and current time period', as
   assert.equal(world.performDailyActivity(state, 'tea-break', []), null);
 });
 
+test('daily life is unlocked at the first-week ending and resumes from its saved clock', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="daily-life-screen"/);
+  assert.match(main, /id="start-free-roam"/);
+  assert.match(main, /id="explore-button" hidden/);
+  assert.match(main, /version: 7/);
+  assert.match(main, /mode: 'story' \| 'free-roam'/);
+  assert.match(main, /world: normalizeWorldState\(candidate\.world\)/);
+  assert.match(main, /if \(state\.beatId !== 'sunday-end'\) return/);
+  assert.match(main, /if \(!state\.flags\.includes\('daily-life-started'\)\)/);
+  assert.match(main, /state\.mode === 'free-roam'\) \{\s*showDailyLife\(\)/);
+  assert.match(main, /state\.world = advanceWorldTime\(state\.world\)/);
+  assert.match(main, /peopleAt\(day, period, state\.world\.locationId, state\.flags\)/);
+});
+
 test('weekly NPC schedules change by day and period and respect story unlock flags', async () => {
   const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
@@ -82,6 +97,8 @@ test('weekly NPC schedules change by day and period and respect story unlock fla
   assert.equal(ananya.length, 1);
   assert.equal(ananya[0].name, 'Ananya Rao');
   assert.deepEqual(world.peopleAt('TUESDAY', 'MORNING', 'ananya', []), []);
+  const night = world.allScheduledPeople('MONDAY', 'NIGHT', []);
+  assert.deepEqual(night.map(person => person.id), ['ajja', 'ajji']);
   const meera = world.peopleAt('THURSDAY', 'EVENING', 'tea', ['met-meera']);
   assert.equal(meera[0].id, 'meera');
   const devika = world.peopleAt('SATURDAY', 'MORNING', 'square', ['returned-devika-folder']);
