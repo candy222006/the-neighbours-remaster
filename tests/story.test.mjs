@@ -1696,3 +1696,19 @@ test('phone calendar and notification centre use persistent story/world state', 
   assert.match(css, /\.phone-calendar-days/);
   assert.match(css, /\.phone-notification/);
 });
+
+
+test('phone camera captures the current scene and gallery restores saved moments', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.match(main, /id="phone-camera-view"/);
+  assert.match(main, /id="phone-gallery-view"/);
+  assert.match(main, /function getCurrentPhonePhotoContext\(/);
+  assert.match(main, /function capturePhonePhoto\(/);
+  assert.match(main, /function renderPhoneGallery\(/);
+  assert.match(main, /phone-photo:/);
+  assert.match(main, /encodeURIComponent\(context\.title\)/);
+  assert.match(main, /decodeURIComponent\(parts\[3\]/);
+  assert.match(css, /\.phone-camera-preview/);
+  assert.match(css, /\.phone-gallery-grid/);
+});
