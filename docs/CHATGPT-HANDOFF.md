@@ -3,15 +3,16 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Latest main revision audited:** `effe5e8b6cca1a769e09b944d4d93f64bfc81d12` (includes the merged story, social-dialogue and handoff milestones)  
+**Latest main revision audited:** `eb102d58de3114d973cd4480fa4bbba8fdc576ba` (PR #37 immediate-family story milestone merged)  
 **Merged PR:** [#31 — Replace placeholder homes with the canonical six-house neighbourhood](https://github.com/candy222006/the-neighbours-remaster/pull/31)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
+**Merged PR:** [#37 — Add independent long-term stories for Lakshmi and Nandini](https://github.com/candy222006/the-neighbours-remaster/pull/37)
 
  > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
 
 ## Current handoff override — 26 December 2026
 
-Current main was last audited at `ebe5d27091b89de9a39eb3015e5a6aa4618209d6`; the commits after the PR #36 code merge update handoff documentation only. PRs #34 (younger resident story arcs), #35 (grandparent recurring stories) and #36 (everyday social dialogue) are merged. The old Section 6 task to wire neighbour homes into the runtime was completed by PRs #32 and #33; do not repeat it. The latest state and next milestone are recorded in Sections 10–12. The next content focus is deeper later-week progression and cross-character continuity for the younger residents and grandparents, with full playtesting when a browser/device test environment is available.
+Current main is eb102d58de3114d973cd4480fa4bbba8fdc576ba. PRs #34 (younger resident arcs), #35 (grandparent arcs), #36 (everyday social dialogue) and #37 (Lakshmi/Nandini long-term family stories) are merged. Neighbour-home runtime integration was completed by PRs #32 and #33; do not repeat the old Section 6 task. The latest immediate-family milestone is recorded in Section 13. The next recommended work is a clean-save and migrated-save browser playthrough of family-call progression and People-journal memory, followed by deeper later-week callbacks across the existing character arcs. Do not claim browser or device playtesting unless actually performed.
 
 ## 1. What to read first in a fresh chat
 
@@ -56,7 +57,7 @@ Current main was last audited at `ebe5d27091b89de9a39eb3015e5a6aa4618209d6`; the
 
 ## 4. Current implementation baseline (last inspected main)
 
-Main includes PR #30 (handoff/CI repair) and PR #31 (canonical six-house foundation): `b33940d49add9bc9f3ad81558963d67c23788c20`. Refresh this value at the start of the next session.
+Main includes PRs #30–#37. Latest audited main: eb102d58de3114d973cd4480fa4bbba8fdc576ba. Refresh this value at the start of the next session.
 
 Implemented or partially implemented foundations include:
 
@@ -72,7 +73,7 @@ Implemented or partially implemented foundations include:
 - In-world bedroom computer: projects workspace, offline browser/reference articles, story-unlocked local files, games entry point and persistent Notes.
 - Pure contextual-action engine with requirements, costs, effects, repeat policies and atomic validation; not all screens have migrated to it.
 - Deterministic cutscene state reducer/playback controller; first skippable arrival cinematic; portrait/expression metadata, blink and entrance-motion foundations.
-- Neighbour-home registry and visit lifecycle foundation: entry, room navigation, access checks, hotspot actions, per-day action limits and serialisable visit snapshot. Full integration/content remains incomplete.
+- Neighbour-home registry and visit lifecycle: the five authored neighbour homes are connected to the town map and daily-life explorer; resident availability uses period-based schedules; entry, room navigation, guest/invitation/family-only access, hotspot actions, per-day action limits and serialisable visit snapshots use the shared lifecycle. The grandparents' four-room explorer remains a separate path.
 
 Use current source and roadmap for exact details. This list is a compact orientation, not a complete inventory.
 
@@ -112,7 +113,9 @@ The next CI attempt passed `tests/neighbour-homes.test.mjs` but still failed `te
 
 The push-triggered verification for the handoff-status refresh commit `8c54ea61786afaee8a8e9dfa269e00134706c600` also completed successfully: run `51854716194` — success.
 
-## 6. Current development task — runtime integration
+## 6. Historical task record — runtime integration (completed by PRs #32 and #33)
+
+**Status:** Completed. The playable neighbour-home integration is recorded in the later runtime milestone section. The checklist below is retained as historical context only; do not repeat this task.
 
 ### Completed foundation — PR #31
 
@@ -126,7 +129,9 @@ PR #31 was squash-merged into `main` as `b33940d49add9bc9f3ad81558963d67c23788c2
 - Added tests for the exact six-house list, the five neighbour homes, all eight new resident IDs, unknown-home handling and starting visits at the Shetty/Nayak homes.
 - Verification: [Verify game #51855162908](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51855162908) succeeded — **146 tests passed, 0 failed**, TypeScript checks and production build passed.
 
-### Next exact task
+### Original exact task checklist — completed
+
+The following checklist described the work later completed by PRs #32 and #33:
 
 **Wire the canonical neighbour-home system into the playable daily-life/map UI without reviving the obsolete PR #26 implementation.**
 
@@ -141,16 +146,11 @@ PR #31 was squash-merged into `main` as `b33940d49add9bc9f3ad81558963d67c23788c2
 
 Do not merge PR #26 as-is. It is based on an older main SHA and its six-room `NeighbourHomeBlueprint` is incompatible with the current seven-room Ananya content model and visit lifecycle. Its useful runtime concepts (availability gate, map entry, first-visit journal record) are captured above and should be reimplemented against current main.
 
-At the last main-branch inspection, `src/world/neighbour-homes.ts` had:
-- Ananya's authored multi-room home.
-- Minimal entry-only foundations for Meera and Devika.
-- Three generic placeholders: `neighbour-home-04`, `-05`, `-06`.
-
-The grandparents' home is implemented separately as a town location/home explorer, so the registry currently does not represent the six principal homes as one coherent set. The Shetty and Nayak households are not yet integrated into this registry.
+At the pre-PR #32 integration inspection, src/world/neighbour-homes.ts had Ananya's authored multi-room home, minimal Meera/Devika foundations and three generic placeholders. PRs #32 and #33 subsequently connected the five authored neighbour homes to the playable map and daily-life explorer. The grandparents' home remains a separate town location/home explorer by design. This paragraph is retained as historical context, not a description of current main.
 
 Open PR #26 (`feat/ananya-enterable-home-v2`) is based on an older main SHA and uses an earlier, incompatible six-room `NeighbourHomeBlueprint` shape. It adds a runtime UI integration for Ananya, but that branch's `ANANYA_HOME` model does not match the current seven-room `NeighbourHome` content schema and current access/visit lifecycle. Do not merge PR #26 as-is. Preserve the useful runtime idea (map visit gate, enter/leave flow, first-visit journal record) and re-implement it against the current main architecture; then close or supersede the stale PR after confirming no unique needed changes are lost.
 
-Required design outcome:
+Original required design outcome — now implemented and retained as regression constraints:
 - Exactly six principal homes, including the grandparents' existing home.
 - Keep Ananya, Devika and Meera as distinct existing homes.
 - Replace the extra generic placeholders with Shetty and Nayak homes.
@@ -163,13 +163,13 @@ Required design outcome:
 
 Before editing, search all uses of `NeighbourHouseId`, home IDs, the six-home assumptions, map/place registries, visit lifecycle and save references. Check open PR #26 for overlap/conflicts before choosing integration strategy.
 
-## 7. Pull requests and branches — last checked
+## 7. Pull requests and branches — last checked (26 December 2026)
 
 Open PRs confirmed on 26 December 2026:
 - PR #26 — `Add Ananya’s enterable six-room home`, branch `feat/ananya-enterable-home-v2`, base `main`. Still open, but based on an older main SHA and incompatible with the newer seven-room home-content/visit model. Do not merge as-is; its useful runtime visit-gate/journal ideas are captured in Section 6 for reimplementation.
 - Draft PR #1 — `Add environment continuity and asset production records`, branch `art/environment-continuity`. Still open as draft; do not inspect or integrate user artwork while the asset hold remains active.
 
-PR #31 (six-house content foundation) and PR #30 (handoff + CI repair) are merged. PRs #27, #28 and #29 (initial home registry, visit lifecycle, test-loader fix) are also confirmed merged. PR #25 is closed and unmerged; it is an earlier superseded attempt at the same Ananya-home work.
+PR #37 (immediate-family long-term stories), PR #36 (everyday social dialogue), PR #35 (grandparent arcs), PR #34 (younger resident arcs), PR #33/#32 (playable neighbour-home integration), PR #31 (six-house content foundation) and PR #30 (handoff + CI repair) are merged. PRs #27, #28 and #29 (initial home registry, visit lifecycle, test-loader fix) are also confirmed merged. PR #25 is closed and unmerged; it is an earlier superseded attempt at the same Ananya-home work.
 
 ## 8. Asset hold and Android boundary
 
@@ -275,3 +275,50 @@ Both use existing schedule locations (lake, home, market), character-specific sa
 The current branch replaces the generic daily-social fallback for Isha, Kabir, Rohan, Tara, Ajja and Ajji with character-specific exchanges. Each character has multiple deterministic lines selected by day and period, plus callbacks after their story arcs complete. The existing social action still consumes time and records the exchange in the People journal. The other established neighbour exchanges remain intact.
 
 Tests cover dialogue variety, callbacks, friendship-only boundaries for Isha/Tara, age-appropriate Kabir dialogue and integration with the existing time-costing interaction. No artwork or Android packaging is touched. **Verification passed:** [PR verification run #51859305610](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51859305610) passed **169 tests, 0 failures**, TypeScript and production build. PR #36 was squash-merged as `b22db0cbec612c8d43b1da2c951940e767c2e96f`. [Post-merge main verification #51859428123](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51859428123) also succeeded.
+
+
+## 13. Immediate-family story milestone — merged
+
+**Merged PR:** [#37 — Add independent long-term stories for Lakshmi and Nandini](https://github.com/candy222006/the-neighbours-remaster/pull/37)  
+**Merge commit / audited main:** eb102d58de3114d973cd4480fa4bbba8fdc576ba  
+**Work branch:** story/lakshmi-nandini-long-arcs  
+**PR verification:** [Verify game #51861608141](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51861608141) — **177 tests passed, 0 failed**, TypeScript and production build succeeded. Post-merge main verification run #51861704554 was queued at the time of this handoff update; refresh its status before further edits.
+
+The user explicitly corrected the story balance:
+- **Lakshmi (Amma, 48)** and **Nandini (older sister, 24)** are the two major immediate-family story characters and must receive substantial, independent storylines.
+- **Raghav (Appa, 52)** and **Arjun (older brother, 27)** remain supporting roles with a few meaningful moments, not equivalent multi-week arcs.
+
+The implementation preserves the existing Week One screenplay and adds continuity:
+- Friday individual calls for Nandini, Arjun, Lakshmi and Raghav remain intact, including the distinct optional follow-up branches for Nandini and Lakshmi.
+- Sunday still offers the optional family group video call with all four members.
+- Individual Friday calls now add a memory for the chosen family member; the Sunday group call records a memory for all four.
+- All four immediate family members appear in the People journal with the correct **Immediate family** status. Version-nine saves gain default relationship/memory records without a schema bump.
+
+### Lakshmi — five optional stages, Weeks Two–Six
+
+Her arc is delivered through the family-call activity and develops her own life beyond caretaking: the evening walk she chooses for herself, the neighbour friendship that grows through ordinary repeated conversations, her cooking experiments and recipe notes, memories of the grandparents' home, and a sustainable weekly rhythm with room for her own plans. Her walking companion remains unnamed; do not invent a name without user approval.
+
+### Nandini — five optional stages, Weeks Two–Six
+
+Her arc follows the weekend design course she had been postponing, her small room-corner creative project, balancing interests with a busy week, finishing a useful but imperfect result, and choosing what she wants to explore next. Keep her self-directed and retain the natural teasing/sibling dynamic. Candy can listen, ask questions and offer feedback; he is not her rescuer or project manager.
+
+### Runtime and relationship rules
+
+- The player explicitly chooses whom to call. If an unfinished Lakshmi/Nandini stage is available, that call opens the next stage for that character; otherwise the existing short call remains available.
+- Stages are gated by Weeks Two–Six, but an unfinished stage remains available later if a week is missed. Later stages cannot leapfrog unfinished earlier stages.
+- Family conversations are remote calls, not physical NPC schedule entries at the grandparents' home.
+- Family story effects use familiarity, trust and respect plus named memories/flags only. They never change chemistry or affection.
+- Only Lakshmi and Nandini are assigned continuing multi-week family arcs. Raghav and Arjun keep the existing supporting calls and group-call presence.
+
+### Files changed in PR #37
+
+- src/story/arcs/family.ts — ten authored multi-stage family-call events and progression resolver.
+- src/main.ts — family-call routing, People-directory entries, immediate-family labels, relationship/memory defaults and version-nine save restoration.
+- src/story/types.ts — family keys added to CharacterKey.
+- src/story/chapter-1.ts — Week One individual/group call memory effects; existing scene text and routes preserved.
+- tests/family-arcs.test.mjs and tests/story.test.mjs — progression, optional-call continuity, memory effects, family-only relationship effects, save compatibility and character-effect validation.
+- docs/CHARACTER-BIBLE.md and docs/DEVELOPMENT-ROADMAP.md — additive story direction and milestone status.
+
+No artwork was inspected, generated, modified or integrated. The asset hold remains active. No APK packaging or Android device validation was started. No manual browser playthrough is claimed.
+
+**Next exact task:** use an available browser environment to play through the family-call flow from both a clean save and a migrated version-nine save. Verify: Friday branch choices, Sunday group-call memories, Week Two–Six stage order, missed-week catch-up, People-journal entries, and that Raghav/Arjun remain supporting-only. Record any actual UI issues before expanding later-week cross-character callbacks for the youth and grandparents.
