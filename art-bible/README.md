@@ -27,6 +27,7 @@ Existing legacy background files currently remain in this directory's root to av
 - [Environment visual standard](world/ENVIRONMENT-VISUAL-STANDARD.md) — landscape framing, regional materials, continuity rules and asset status vocabulary.
 - [Environment asset production workflow](world/ENVIRONMENT-ASSET-PRODUCTION-WORKFLOW.md) — scene cards, connected-view generation order, rejection checklist and approval lifecycle.
 - [Town environment continuity register](town/TOWN-ENVIRONMENT-CONTINUITY-REGISTER.md) — existing town-facing backgrounds, known facts and geographic relationships deliberately left unresolved pending evidence.
+- [Town route and location canon](town/TOWN-ROUTE-AND-LOCATION-CANON.md) — first-week destination network, supported route relationships, inspected provision-shop/tea-stall references and unresolved map decisions.
 
 ## Asset record
 
