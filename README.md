@@ -40,13 +40,19 @@ npm run preview
 The playable story follows Candy's first week in town, Monday through Sunday. Chapter One is a self-contained seven-day arc; Chapter Two begins only after Chapter One is complete. Its current systems include:
 
 - Branching dialogue, conditional choices, persistent relationship dimensions, memories and event flags.
-- Versioned local saves with migration support, save/continue and dialogue history.
-- A people journal, phone contacts and neighbourhood messages that unlock through story encounters.
+- A four-period daily loop (morning, afternoon, evening and night), with time-cost activities, place access and authored NPC schedules.
+- Five independent local save slots, autosave, migration from older save formats and per-slot read-text tracking.
+- Adjustable dialogue speed and automatic skipping of previously read passages while preserving choice scenes.
+- A calendar, seasonal in-game weather, recurring town festivals with playable activities and a persistent journal.
+- Personal activities for Candy: computer time, gaming, cooking, walks and calls with family.
+- Phone contacts and neighbourhood messages that unlock through story encounters.
 - A town map and LIFE panel that share authored neighbour-presence data.
 - Two enterable locations: Ravi Stores and the tea stall, each with interactions and purchase flows.
 - A wallet, inventory and transaction history.
 - Optional scene observations, character presentation metadata, portrait motion and animated scene entrances.
-- Reduced-motion support and an automated story/relationship test suite.
+- Reduced-motion support and an automated story/relationship/system test suite.
+
+The calendar begins on Monday, 8 June 2026; free-roam begins on Monday, 15 June 2026. Weather is a deterministic in-game seasonal forecast, not a live weather service. Calendar, weather and journal features use native TypeScript and browser APIs; no additional library dependency was needed.
 
 The current experience is still a story-driven prototype, not a finished life simulator. The map is a location directory rather than free-roaming travel; only two locations have enterable interiors; neighbour routines are authored availability windows rather than a fully simulated world; and the economy does not yet provide a complete job or income loop.
 
@@ -54,7 +60,7 @@ The current experience is still a story-driven prototype, not a finished life si
 
 The automated test suite, TypeScript checks and production build are verified in GitHub Actions. This confirms the browser build, not Android delivery.
 
-Final environmental artwork and a complete background/time-of-day set are still in progress. There is no verified installable Android build or real-device playtest yet. Android packaging, device UX, offline interruption testing, audio and final visual polish remain part of the roadmap.
+The environmental artwork phase is deliberately deferred until the non-art game systems and Chapter One are complete. There is no verified installable Android build or real-device playtest yet. Android packaging, device UX, offline interruption testing, audio and final visual polish remain part of the roadmap.
 
 ## Documentation
 - [Game design](docs/GAME-DESIGN.md)
