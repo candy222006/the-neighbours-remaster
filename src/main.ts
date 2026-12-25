@@ -414,6 +414,87 @@ function renderPhoneContacts(): void {
   }
 }
 
+type PendingBakeryOrder = { flag: string; orderKey: string; productId: string };
+function getPendingBakeryOrder(): PendingBakeryOrder | null {
+  const flag = state.flags.find(value => value.startsWith('bakery-order-pending:'));
+  if (!flag) return null;
+  const match = flag.match(/^bakery-order-pending:([^:]+):(.+)$/);
+  return match ? { flag, orderKey: match[1], productId: match[2] } : null;
+}
+function renderBakery(): void {
+  $('#bakery-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const menu = $('#bakery-menu');
+  menu.innerHTML = '';
+  const pending = getPendingBakeryOrder();
+  for (const product of BAKERY_PRODUCTS) {
+    const card = document.createElement('article');
+    card.className = 'bakery-product';
+    const category = document.createElement('small');
+    category.textContent = product.category;
+    const name = document.createElement('strong');
+    name.textContent = product.name;
+    const detail = document.createElement('p');
+    detail.textContent = product.description;
+    const order = document.createElement('button');
+    order.type = 'button';
+    order.textContent = 'ORDER · ₹' + product.price;
+    order.disabled = !!pending || state.economy.wallet < product.price;
+    order.addEventListener('click', () => {
+      if (getPendingBakeryOrder()) { toast('Collect your current order first.'); return; }
+      const purchase = recordExpense(state.economy, product.price, product.name + ' at Kavya’s Bakery');
+      if (!purchase.ok) {
+        toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
+        renderBakery();
+        return;
+      }
+      state.economy = purchase.state;
+      const orderKey = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex;
+      state.flags.push('bakery-order-pending:' + orderKey + ':' + product.id);
+      state.history.push('Kavya’s Bakery — Ordered ' + product.name + ' for ₹' + product.price + '.');
+      recordJournalEntry('activity', 'Bakery order · ' + product.name, 'You paid ₹' + product.price + ' and waited while Kavya prepared your order.');
+      state.world = advanceWorldTime(state.world);
+      save(true);
+      renderDailyLife();
+      renderBakery();
+      $('#bakery-detail-text').textContent = 'Kavya has your ' + product.name.toLowerCase() + ' in the oven. It is ready to collect from the counter.';
+      $('#bakery-collect-button').hidden = false;
+    });
+    card.append(category, name, detail, order);
+    menu.append(card);
+  }
+  $('#bakery-collect-button').hidden = !pending;
+  if (pending) {
+    const product = getBakeryProduct(pending.productId);
+    $('#bakery-detail-text').textContent = product
+      ? 'Your ' + product.name.toLowerCase() + ' is ready. Kavya has packed it beside the counter.'
+      : 'Your order is ready at the counter.';
+  }
+}
+function finishBakeryOrder(): void {
+  const pending = getPendingBakeryOrder();
+  if (!pending) return;
+  const product = getBakeryProduct(pending.productId);
+  state.flags = state.flags.filter(flag => flag !== pending.flag);
+  state.flags.push('bakery-order-collected:' + pending.orderKey + ':' + pending.productId);
+  const name = product?.name ?? 'your order';
+  state.history.push('Kavya’s Bakery — Collected ' + name + '.');
+  recordJournalEntry('activity', 'Collected bakery order', name + ' was packed and ready at the counter.');
+  save(true);
+  renderBakery();
+  $('#bakery-detail-text').textContent = 'Your ' + name.toLowerCase() + ' is packed and ready to take with you. Kavya gives you a small smile as she turns back to the next tray.';
+  $('#bakery-collect-button').hidden = true;
+}
+function talkToKavya(): void {
+  const flag = 'bakery-talked-to-kavya';
+  if (!state.flags.includes(flag)) {
+    state.flags.push(flag);
+    state.history.push('Kavya’s Bakery — Asked Kavya what was fresh.');
+    recordJournalEntry('people', 'A word with Kavya', 'Kavya recommends the banana bun while a fresh tray cools behind the counter.');
+    save(true);
+  }
+  $('#bakery-detail-text').textContent = 'Kavya wipes her hands on a clean towel. “Banana buns just came out. The coconut ones are good too, if you like something a little sweeter.”';
+}
+
 function renderStoreEconomy(): void {
   $('#store-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
   const entries = Object.entries(state.economy.inventory).filter(([, count]) => count > 0);
