@@ -20,6 +20,8 @@ export type DailyActivity = {
   locationId: LocationId;
   periods: WorldPeriod[];
   requiresFlag?: string;
+  blockedByFlag?: string;
+  availableOnDayIndex?: number;
   days?: WorldDay[];
 };
 
@@ -31,11 +33,14 @@ export type ScheduledPerson = {
   locationId: LocationId;
   status: 'around' | 'busy';
   requiresFlag?: string;
+  blockedByFlag?: string;
+  availableOnDayIndex?: number;
+  blockedOnDayIndex?: number;
   days: WorldDay[];
   periods: WorldPeriod[];
 };
 
-export type VisiblePerson = Omit<ScheduledPerson, 'days' | 'periods' | 'requiresFlag'>;
+export type VisiblePerson = Omit<ScheduledPerson, 'days' | 'periods' | 'requiresFlag' | 'blockedByFlag' | 'availableOnDayIndex' | 'blockedOnDayIndex'>;
 
 export const DEFAULT_WORLD_STATE: WorldState = {
   dayIndex: 0,
@@ -66,7 +71,7 @@ export const WORLD_ACTIVITIES: DailyActivity[] = [
   { id: 'square-visit', label: 'Spend time at the town square', description: 'A few people occupy the benches. The noticeboard carries fresh paper among older, sun-faded announcements.', locationId: 'square', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'lake-walk', label: 'Walk beside the lake', description: 'The water shifts between green and grey beneath the trees. A few walkers follow the path around the bank.', locationId: 'lake', periods: ['MORNING', 'EVENING'] },
   { id: 'ananya-garden', label: 'Visit the garden next door', description: 'You stop by the garden gate. A visit is welcome when Ananya is around; otherwise, you leave the family to its day.', locationId: 'ananya', periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'met-ananya' },
-  { id: 'ananya-lane-cleanup', label: 'Join the neighbours for the lane clean-up', description: 'A few neighbours have gathered with gloves, bags and drinking water. Ananya is there, helping organise the morning.', locationId: 'lane', periods: ['MORNING'], days: ['SATURDAY'], requiresFlag: 'objective:ananya-lane-cleanup:accepted' }
+  { id: 'ananya-lane-cleanup', label: 'Join the neighbours for the lane clean-up', description: 'A few neighbours have gathered with gloves, bags and drinking water. Ananya is there, helping organise the morning.', locationId: 'lane', periods: ['MORNING'], days: ['SATURDAY'], requiresFlag: 'objective:ananya-lane-cleanup:accepted', availableOnDayIndex: 12, blockedByFlag: 'ananya-lane-cleanup-complete' }
 ];
 
 const weekdays = WORLD_DAYS.slice(0, 5);
@@ -101,7 +106,8 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Collecting samples and supplies for a client project', locationId: 'market', status: 'busy', days: weekdays, periods: ['AFTERNOON'], requiresFlag: 'met-ananya' },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Back home with her family', locationId: 'ananya', status: 'busy', days: ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY'], periods: ['EVENING'], requiresFlag: 'met-ananya' },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Stopping for a quick tea after school pickup before heading home', locationId: 'tea', status: 'around', days: ['FRIDAY'], periods: ['EVENING'], requiresFlag: 'met-ananya' },
-  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Helping coordinate the weekend community work', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'met-ananya' },
+  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Helping coordinate the weekend community work', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'met-ananya', blockedOnDayIndex: 12, blockedByFlag: 'objective:ananya-lane-cleanup:accepted' },
+  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Organising the lane clean-up and keeping the supplies moving', locationId: 'lane', status: 'around', days: ['SATURDAY'], periods: ['MORNING'], requiresFlag: 'objective:ananya-lane-cleanup:accepted', availableOnDayIndex: 12, blockedByFlag: 'ananya-lane-cleanup-complete' },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Keeping Sunday for home and family', locationId: 'ananya', status: 'busy', days: ['SUNDAY'], periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'met-ananya' },
   { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Looking for details and good natural light', locationId: 'green-path', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['MORNING'], requiresFlag: 'met-meera' },
   { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Photographing the footbridge while the afternoon light is soft', locationId: 'green-path', status: 'busy', days: weekdays, periods: ['AFTERNOON'], requiresFlag: 'met-meera' },
@@ -145,31 +151,41 @@ export function advanceWorldTime(state: WorldState): WorldState {
   return next;
 }
 
-export function activitiesAt(locationId: LocationId, period: WorldPeriod, flags: string[], day?: WorldDay): DailyActivity[] {
+export function activitiesAt(locationId: LocationId, period: WorldPeriod, flags: string[], day?: WorldDay, dayIndex?: number): DailyActivity[] {
   return WORLD_ACTIVITIES.filter(activity =>
     activity.locationId === locationId &&
     activity.periods.includes(period) &&
     (!activity.days || (!!day && activity.days.includes(day))) &&
-    (!activity.requiresFlag || flags.includes(activity.requiresFlag))
+    (activity.availableOnDayIndex === undefined || activity.availableOnDayIndex === dayIndex) &&
+    (!activity.requiresFlag || flags.includes(activity.requiresFlag)) &&
+    (!activity.blockedByFlag || !flags.includes(activity.blockedByFlag))
   );
 }
 
-export function peopleAt(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): VisiblePerson[] {
-  return WEEKLY_SCHEDULE
-    .filter(person => person.locationId === locationId && person.days.includes(day) && person.periods.includes(period))
-    .filter(person => !person.requiresFlag || flags.includes(person.requiresFlag))
-    .map(({ days: _days, periods: _periods, requiresFlag: _requiresFlag, ...person }) => person);
+function isScheduledPersonAvailable(person: ScheduledPerson, flags: string[], dayIndex?: number): boolean {
+  if (person.availableOnDayIndex !== undefined && person.availableOnDayIndex !== dayIndex) return false;
+  if (person.blockedOnDayIndex !== undefined && person.blockedOnDayIndex === dayIndex && person.blockedByFlag && flags.includes(person.blockedByFlag)) return false;
+  if (person.requiresFlag && !flags.includes(person.requiresFlag)) return false;
+  if (person.blockedByFlag && flags.includes(person.blockedByFlag)) return false;
+  return true;
 }
 
-export function allScheduledPeople(day: WorldDay, period: WorldPeriod, flags: string[]): VisiblePerson[] {
+export function peopleAt(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[], dayIndex?: number): VisiblePerson[] {
+  return WEEKLY_SCHEDULE
+    .filter(person => person.locationId === locationId && person.days.includes(day) && person.periods.includes(period))
+    .filter(person => isScheduledPersonAvailable(person, flags, dayIndex))
+    .map(({ days: _days, periods: _periods, requiresFlag: _requiresFlag, blockedByFlag: _blockedByFlag, availableOnDayIndex: _availableOnDayIndex, blockedOnDayIndex: _blockedOnDayIndex, ...person }) => person);
+}
+
+export function allScheduledPeople(day: WorldDay, period: WorldPeriod, flags: string[], dayIndex?: number): VisiblePerson[] {
   return WEEKLY_SCHEDULE
     .filter(person => person.days.includes(day) && person.periods.includes(period))
-    .filter(person => !person.requiresFlag || flags.includes(person.requiresFlag))
-    .map(({ days: _days, periods: _periods, requiresFlag: _requiresFlag, ...person }) => person);
+    .filter(person => isScheduledPersonAvailable(person, flags, dayIndex))
+    .map(({ days: _days, periods: _periods, requiresFlag: _requiresFlag, blockedByFlag: _blockedByFlag, availableOnDayIndex: _availableOnDayIndex, blockedOnDayIndex: _blockedOnDayIndex, ...person }) => person);
 }
 
 export function performDailyActivity(state: WorldState, activityId: string, flags: string[]): { state: WorldState; activity: DailyActivity } | null {
-  const activity = activitiesAt(state.locationId, currentWorldPeriod(state), flags, currentWorldDay(state)).find(item => item.id === activityId);
+  const activity = activitiesAt(state.locationId, currentWorldPeriod(state), flags, currentWorldDay(state), state.dayIndex).find(item => item.id === activityId);
   if (!activity) return null;
   return { state: advanceWorldTime(state), activity };
 }
