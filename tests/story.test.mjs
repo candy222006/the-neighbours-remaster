@@ -87,7 +87,7 @@ test('Week One gives Ananya, Meera and Devika optional personal scenes', () => {
     'tuesday-ananya-garden-chat', 'tuesday-ananya-work-chat', 'tuesday-ananya-personal-life',
     'wednesday-meera-personal-work', 'wednesday-meera-personal-photo', 'wednesday-meera-path-walk',
     'thursday-devika-boundaries', 'thursday-devika-personal',
-    'friday-call-home', 'friday-call-nandini', 'friday-call-arjun', 'friday-call-amma', 'friday-call-appa',
+    'friday-call-home', 'friday-call-nandini', 'friday-nandini-course', 'friday-nandini-banter', 'friday-call-arjun', 'friday-call-amma', 'friday-amma-her-day', 'friday-amma-room', 'friday-call-appa',
     'saturday-ananya-personal', 'saturday-meera-personal', 'saturday-devika-personal'
   ];
   for (const id of required) assert.ok(story[id], 'missing Week One scene: ' + id);
@@ -98,6 +98,10 @@ test('Week One gives Ananya, Meera and Devika optional personal scenes', () => {
   assert.equal(story['tuesday-ananya-open'].choices.length, 3);
   assert.equal(story['tuesday-ananya-brief'].choices.length, 3);
   assert.equal(story['friday-call-home'].choices.length, 4);
+  assert.equal(story['friday-call-nandini'].choices.length, 2);
+  assert.equal(story['friday-call-amma'].choices.length, 2);
+  assert.match(story['friday-call-nandini'].text, /video-call icon/);
+  assert.match(story['friday-call-amma'].text, /video call/);
   assert.equal(story['saturday-ananya'].choices.length, 2);
   assert.equal(story['saturday-meera'].choices.length, 2);
   assert.equal(story['saturday-devika'].choices.length, 2);
