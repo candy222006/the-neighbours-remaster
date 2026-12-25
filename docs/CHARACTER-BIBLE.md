@@ -107,3 +107,18 @@ Tara's first arc follows a music-group set being prepared for a campus performan
 - New relationship and memory records are added compatibly to existing version-nine saves; missing fields normalise to empty records. No save-schema bump is needed for these optional fields.
 - Parents retain their own routines and presence. These four storylines are about the younger residents' own interests, decisions and relationships.
 - No new portraits or artwork are generated or integrated. The asset-upload hold remains active.
+
+
+## Grandparent recurring story arcs — approved direction
+
+Srinivasa Rao (Ajja) and Saraswathi Rao (Ajji) receive independent, recurring storylines beyond the arrival-week family conversations. Their stories are about their present lives and choices, not only their history with Candy or their role in the household.
+
+### Srinivasa (Ajja) — usefulness, time and the town
+
+His first recurring arc follows his habit of noticing small problems around the neighbourhood and writing them down. He enjoys being useful, but is learning not to let every walk become an unpaid list of responsibilities. A lakeside route becomes a way to explore pace, accessibility and the value of keeping time for himself. His choices should respect his experience without treating him as infallible or making Candy solve the town for him.
+
+### Saraswathi (Ajji) — gardening, sharing and personal space
+
+Her first recurring arc follows a small exchange of plant cuttings at the market. She enjoys growing and sharing plants, but does not want a pleasant interest to become another responsibility for everyone else. The arc explores choosing what to grow for herself, sharing knowledge without taking over other people's plants, and making a small corner of the veranda feel personally hers. Do not reduce her to cooking, caretaking or giving advice.
+
+Both arcs are optional, schedule-gated, remembered in the People journal and friendship/family appropriate. Their choices change familiarity, trust or respect only; they do not alter chemistry or affection.
