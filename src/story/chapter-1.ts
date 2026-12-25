@@ -1146,8 +1146,12 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'LATE MORNING',
-    next: 'sunday-lakeside',
-    text: `Saraswathi catches up beside us and opens the snack packet she has been carrying. “ನಿಧಾನವಾಗಿ ತಿನ್ನು. We have not even reached the quiet part yet.” Ajja says the quiet part keeps moving because she stops whenever she sees somebody she knows. She points out a couple walking along the far side of the lake and tells me they have been coming here for years. Their routine changed after the road was repaired, but they still arrive on Sunday mornings. I ask whether Ajja and Ajji used to come here when my father and his siblings were young. “Sometimes,” Ajja says. “Not every week. There were mornings when everyone wanted to sleep, and mornings when we came because the house was too noisy.” Ajji says the children complained about the walk until they reached the snack stall. Ajja remembers that they always asked for something different and then wanted a bite of everybody else's food. “That part has not changed,” he says, glancing at the packet in her hand. She tells him to stop making the snacks sound like a family investigation. We continue at an easy pace, with the conversation drifting between old routines and the small things they notice now.`
+    text: `Saraswathi catches up beside us and opens the snack packet she has been carrying. “ನಿಧಾನವಾಗಿ ತಿನ್ನು. We have not even reached the quiet part yet.” Ajja says the quiet part keeps moving because she stops whenever she sees somebody she knows. She points out a couple walking along the far side of the lake and tells me they have been coming here for years. Their routine changed after the road was repaired, but they still arrive on Sunday mornings. I ask whether Ajja and Ajji used to come here when my father and his siblings were young. “Sometimes,” Ajja says. “Not every week. There were mornings when everyone wanted to sleep, and mornings when we came because the house was too noisy.” Ajji says the children complained about the walk until they reached the snack stall. Ajja remembers that they always asked for something different and then wanted a bite of everybody else's food. “That part has not changed,” he says, glancing at the packet in her hand. She tells him to stop making the snacks sound like a family investigation. We continue at an easy pace, with the conversation drifting between old routines and the small things they notice now.`,
+    choices: [
+      { label: 'Ask Ajja about the changes he has noticed around the lake.', next: 'sunday-family-changes' },
+      { label: 'Go with Ajji to see what the tea cart is serving.', next: 'sunday-family-tea' },
+      { label: 'Let them talk and walk beside them quietly.', next: 'sunday-family-listen' }
+    ]
   },
 
   'sunday-solo': {
@@ -1415,19 +1419,6 @@ export const chapterOneStory: Story = {
     "next": "saturday-end",
     "text": "Devika sets her cup down beside the sign-up sheet. 'I’ll send the rota tonight. If anyone wants to swap days, tell me before Monday.' Ananya groans theatrically. 'ಇವತ್ತು Saturday. Please don't say Monday yet.' Meera laughs into her tea. Devika's expression barely changes, but the corner of her mouth lifts. 'That is precisely why I’m saying it now.' The conversation drifts to ordinary plans for the rest of the weekend."
   },
-    "sunday-family-chat": {
-    "speaker": "Saraswathi",
-    "background": "green-path",
-    "effect": "breeze",
-    "day": "SUNDAY",
-    "period": "LATE MORNING",
-    "text": `She walks a little ahead, then waits when the path narrows. 'ನಿಧಾನವಾಗಿ ಬಾ. ಇಲ್ಲಿ ಕಲ್ಲು ಜಾರಬಹುದು.' Ajja points towards the far bank, where a small tea cart is being set up. They disagree about whether it has always been there. 'Last year ಇರಲಿಲ್ಲ,' Ajji says. 'ಇತ್ತು, ನೀನು ಗಮನ ಕೊಡಲಿಲ್ಲ,' he replies. Their argument is so familiar that neither bothers to look at the other. At the next bend, the path opens towards the water. Ajji adjusts the strap of her snack bag and asks whether we should sit for a while.`,
-    "choices": [
-      { "label": "Ask Ajja about the changes he has noticed around the lake.", "next": "sunday-family-changes" },
-      { "label": "Go with Ajji to see what the tea cart is serving.", "next": "sunday-family-tea" },
-      { "label": "Let them talk and walk beside them quietly.", "next": "sunday-family-listen" }
-    ]
-  },
   "sunday-family-changes": {
     "speaker": "Srinivasa",
     "background": "green-path",
@@ -1661,9 +1652,9 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     text: `The house is quieter after dinner. Ajji has gone to put away the last of the dishes, and Ajja is listening to the radio at a low volume. I sit near the window with my phone and scroll through the family chat. There are a few messages I have not answered, a photograph of something on the dining table and a reminder from Amma to call when I have time. I could send one message to everyone. Instead, I decide to call someone properly.`,
     choices: [
-      { label: 'Call Nandini.', next: 'friday-call-nandini' },
+      { label: 'Video call Nandini.', next: 'friday-call-nandini' },
       { label: 'Call Arjun.', next: 'friday-call-arjun' },
-      { label: 'Call Amma.', next: 'friday-call-amma' },
+      { label: 'Video call Amma.', next: 'friday-call-amma' },
       { label: 'Call Appa.', next: 'friday-call-appa' }
     ]
   },
@@ -1673,11 +1664,27 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
-    text: `“Oh, look who remembered that phones can make calls.” Nandini sounds amused rather than annoyed. There is background noise on her end, followed by a door closing. She asks whether Ajji has already started feeding me as though I have returned from a month at sea. I tell her the food is good and that Ajja has been giving me updates about every road in town. “That sounds like him. Did he tell you the bakery closed? He told me three times.” She asks what the house feels like now that I am staying there rather than visiting. I say it is familiar, but the days are slower. “Good,” she says. “You always leave before you get used to the place.” She pauses, then asks me to send a photograph of the garden when it rains.`,
+    text: `I tap the video-call icon. Nandini answers with the camera pointed at the ceiling, then her face fills the screen. “Wait, don't judge the room. I was in the middle of cleaning.” A pile of folded clothes is visible behind her. She asks whether Ajji has already started feeding me as though I have returned from a month at sea. I turn the camera towards the veranda. “That corner bench is still there!” she says. “I thought Ajja was going to replace it.” I tell her he has probably decided it has another twenty years in it. She laughs, then props her phone against something and tells me she has been trying to make time for a weekend course she signed up for. The first session is tomorrow, but she is already tempted to postpone it. “I keep saying I'll do things when the week is less busy. The week has not agreed.” Her expression softens when she asks what the house feels like now that I am staying there rather than visiting. I say it is familiar, but the days are slower. “Good. You always leave before you get used to the place.”`,
     choices: [
-      { label: 'Promise to send her a picture when the rain comes.', next: 'saturday-morning' },
-      { label: 'Tell her you will call again when you have more to report.', next: 'saturday-morning' }
+      { label: 'Ask what is making her hesitate about the course.', next: 'friday-nandini-course' },
+      { label: 'Tease her about the ambitious cleaning operation behind her.', next: 'friday-nandini-banter' }
     ]
+  },
+  'friday-nandini-course': {
+    speaker: 'Nandini',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `“Nothing dramatic. I just signed up because I was interested, and now the actual Saturday has arrived.” She explains that she has been putting off a short design course because work and family errands keep taking the available hours. I tell her she could try one session before deciding whether it deserves a place in her routine. “Look at you giving sensible advice from Ajji's house. Must be the atmosphere.” She does not promise to go, but she opens the course reminder on her phone before the call ends.`
+  },
+  'friday-nandini-banter': {
+    speaker: 'Nandini',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `“This is not cleaning. This is moving the same three things from one chair to another until I feel productive.” She turns the camera towards the room to prove her point, then catches sight of a cushion on the floor and quietly puts it back. I ask whether the cushion is part of the cleaning plan. “It is now. Don't interfere with the process.” She grins and asks me to send a photograph of the garden when it rains.`
   },
 
   'friday-call-arjun': {
@@ -1697,11 +1704,27 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
-    text: `“Finally. I was going to call you tomorrow.” Amma asks whether the journey was tiring, whether the room is comfortable and whether Ajji is making me eat on time. I answer each question, then ask how things are at home. She tells me about a small household problem that has already been solved, a delivery that arrived late and something Nandini said that made everyone laugh. Nothing important, but I can picture the kitchen while she talks. Before ending the call, she asks whether I have had a chance to go outside and see the neighbourhood. “Don't spend the whole week inside. You came all this way.”`,
+    text: `I start a video call. Amma answers from the dining table, where a steel bowl and a half-folded kitchen towel sit beside her. “There you are. I wanted to see your face, not just get a thumbs-up in the family group.” She asks whether the journey was tiring and whether the room is comfortable, but she watches me while I answer. Behind her, someone moves through the kitchen and asks where the coriander has gone. Amma turns to answer without taking the phone away. She tells me about the delivery that arrived late, a small repair that Appa keeps saying he will arrange, and something Nandini said that made everyone laugh. Then she asks whether I have been eating properly. I point the camera towards the veranda and tell her Ajji is feeding me very well. “Good. Then I don't have to worry about that one.” Her voice softens as she asks whether I am settling in. “You don't have to make every day busy just because you're somewhere new. Go outside, meet people, and call when you feel like talking. Not only when something is wrong.”`,
     choices: [
-      { label: 'Tell her you have started getting to know the neighbours.', next: 'saturday-morning' },
-      { label: 'Tell her you are taking the week slowly.', next: 'saturday-morning' }
+      { label: 'Ask Amma what she has been doing for herself lately.', next: 'friday-amma-her-day' },
+      { label: 'Show her the room and tell her what has started to feel familiar.', next: 'friday-amma-room' }
     ]
+  },
+  'friday-amma-her-day': {
+    speaker: 'Lakshmi',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `Amma looks briefly surprised by the question. “What I have been doing? Same things, mostly.” She tells me she has started taking a short evening walk with a neighbour when the weather allows, though she still finds reasons to skip it. She has also been trying a new recipe that Nandini keeps rating like a television judge. “Apparently the first attempt was a six. The second was a seven and a half. I told her she can cook next time.” She laughs, and for a moment the call feels less like a check-in and more like sitting at the dining table together.`
+  },
+  'friday-amma-room': {
+    speaker: 'Lakshmi',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `I turn the camera towards the room, the old desk and the window that looks onto the garden. Amma recognises the curtains and says Ajji must have kept them because she liked the pattern. She asks whether the desk lamp still flickers. I say it does. “Tell Ajja. He will say it is working perfectly until the day it stops working completely.” She smiles at the familiar view. “It is nice seeing you there. That house has always felt full, even when it is quiet.”`
   },
 
   'friday-call-appa': {
