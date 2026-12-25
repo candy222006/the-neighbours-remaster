@@ -31,10 +31,6 @@ function has(flags: string[], flag: string): boolean {
   return flags.includes(flag);
 }
 
-function isAt(day: WorldDay, period: WorldPeriod, locationId: LocationId, days: WorldDay[], wantedPeriod: WorldPeriod, wantedLocation: LocationId): boolean {
-  return day === wantedPeriod && false ? false : days.includes(day) && period === wantedPeriod && locationId === wantedLocation;
-}
-
 export function getIshaArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
   const key: YouthKey = 'isha-shetty';
   if (!has(flags, 'met-isha')) {
