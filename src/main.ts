@@ -407,6 +407,7 @@ function renderSceneInteractions(): void {
 }
 
 function currentLocationId(): string {
+  if (state.mode === 'free-roam') return state.world.locationId;
   const beat = story[state.beatId];
   // Explicit scene location wins when one visual background represents multiple places.
   if (beat.locationId) return beat.locationId;
@@ -584,8 +585,20 @@ function renderDailyLife(): void {
       if (!result) return;
       state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + result.activity.description);
       state.world = result.state;
+      if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
       save(true);
       renderDailyLife();
+      if (result.activity.id === 'visit-store') {
+        selectedStoreItem = null;
+        $('#store-buy-button').hidden = true;
+        renderStoreEconomy();
+        $('#store-detail-text').textContent = 'The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.';
+        $('#store-modal').hidden = false;
+      } else if (result.activity.id === 'tea-break') {
+        renderTeaStallWallet();
+        $('#tea-stall-detail').textContent = 'A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.';
+        $('#tea-stall-modal').hidden = false;
+      }
     });
     activities.append(button);
   }
@@ -653,6 +666,7 @@ function renderDailyLife(): void {
   const currentBackground = place.backgrounds[0] ?? (place.id === 'lake' ? 'green-path' : 'morning-lane');
   $('#scene-art').className = 'scene-art scene-' + currentBackground + ' time-' + period.toLowerCase() + ' effect-none';
   $('#chapter-tag').textContent = 'DAILY LIFE · WEEK ' + state.world.week + ' · ' + day;
+  $('#progress').textContent = 'WEEK ' + state.world.week + ' · ' + period;
   $('#explore-button').hidden = false;
 }
 
