@@ -53,6 +53,12 @@ If two sources conflict, record the conflict and preserve the known facts. Do no
 
 The visual evidence ledger should be updated only after an image has actually been inspected. Do not mark uninspected images as reviewed.
 
+## Rejected visual experiments
+
+A set of neighbourhood-overview image experiments generated during the current art pass drifted into a compact circular subdivision with a central landscaped park/pond, tightly grouped façades, prominent labels/UI and a distant city skyline. Those features conflict with the established spatial canon and the user's preference for detached homes embedded in a broad tropical landscape.
+
+**Do not use, upload, trace or treat those overview experiments as references.** No neighbourhood-overview artwork is approved. A future overview must show the broad green tract, a gently curving local road, the seasonal swale and planted buffers; only two or three homes should be clearly visible, with the remaining plots implied by geography rather than compressed into one frame. It must contain no title, labels, map panels, compass, city skyline, central plaza, playground or resort-style park.
+
 ## Required decision record format
 
 For a new visual decision, label it as one of:
