@@ -43,6 +43,7 @@ test('Ananya’s free-roam storyline remembers earlier choices and reaches disti
   assert.match(first.text, /sapling labels/);
   assert.match(first.text, /residents/);
   assert.equal(first.choices.length, 3);
+  assert.ok(first.choices.every(choice => choice.response.trim().length > 40));
 
   const designFirst = arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', ['met-ananya'], stats);
   assert.equal(designFirst.choices[0].effects[0].flag, 'ananya-arc-design-interest');
@@ -62,6 +63,7 @@ test('Ananya’s free-roam storyline remembers earlier choices and reaches disti
   assert.match(third.text, /rain tree/);
   assert.match(third.text, /husband is out of town/);
   assert.ok(third.choices.some(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-respected-schedule')));
+  assert.match(third.choices.find(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-crossed-boundary')).response, /that is personal/i);
 
   const endingFlags = [...thirdFlags, 'ananya-arc-3-complete'];
   const creativeFlags = endingFlags.filter(flag => flag !== 'saturday-contribution-ananya');
@@ -129,6 +131,8 @@ test('Ananya story moments appear only at her scheduled location and persist the
   assert.match(main, /const ananyaIsAround = localPeople\.some/);
   assert.match(main, /id="ananya-arc-modal"/);
   assert.match(main, /applyChoiceEffects\(state, choice\.effects\)/);
+  assert.match(main, /Ananya: ' \+ choice\.response/);
+  assert.match(main, /continueButton\.textContent = 'CONTINUE'/);
   assert.match(main, /state\.flags\.push\(event\.completeFlag\)/);
   assert.match(main, /state\.world = advanceWorldTime\(state\.world\)/);
   assert.match(main, /You chose: ' \+ choice\.label/);
