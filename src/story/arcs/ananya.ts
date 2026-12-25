@@ -1,21 +1,9 @@
-import type { ChoiceEffect, LocationId, RelationshipStats } from '../types';
+import type { ChoiceEffect, RelationshipStats } from '../types';
+import type { CharacterArcChoice, CharacterArcEvent } from './types';
 import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
 
-export type AnanyaArcChoice = {
-  label: string;
-  response: string;
-  effects: ChoiceEffect[];
-};
-
-export type AnanyaArcEvent = {
-  id: string;
-  title: string;
-  locationId: LocationId;
-  completeFlag: string;
-  text: string;
-  ending?: 'trusted-neighbour' | 'creative-collaborator' | 'warm-familiarity' | 'repaired-boundary' | 'cordial-distance';
-  choices: AnanyaArcChoice[];
-};
+export type AnanyaArcChoice = CharacterArcChoice;
+export type AnanyaArcEvent = CharacterArcEvent;
 
 const gardenDays: WorldDay[] = ['TUESDAY', 'THURSDAY', 'FRIDAY'];
 const squarePeriods: WorldPeriod[] = ['MORNING', 'AFTERNOON'];
@@ -94,6 +82,8 @@ export function getAnanyaArcEvent(
     ];
     return {
       id: 'ananya-arc-garden',
+      character: 'ananya',
+      speaker: 'Ananya',
       title: 'A corner that belongs to everyone',
       locationId: 'ananya',
       completeFlag: 'ananya-arc-1-complete',
@@ -115,6 +105,8 @@ export function getAnanyaArcEvent(
             : 'She gives me the sketch and asks me to look at the corner as someone who might simply come here to sit.';
     return {
       id: 'ananya-arc-residents',
+      character: 'ananya',
+      speaker: 'Ananya',
       title: 'Whose idea of a good space?',
       locationId: 'square',
       completeFlag: 'ananya-arc-2-complete',
@@ -160,6 +152,8 @@ export function getAnanyaArcEvent(
         : 'She has added the residents’ ranked suggestions to the drawing, with notes beside the compromises they agreed to.';
     return {
       id: 'ananya-arc-family',
+      character: 'ananya',
+      speaker: 'Ananya',
       title: 'The shape of a busy week',
       locationId: 'ananya',
       completeFlag: 'ananya-arc-3-complete',
@@ -243,6 +237,8 @@ export function getAnanyaArcEvent(
       ];
   return {
     id: 'ananya-arc-ending',
+    character: 'ananya',
+    speaker: 'Ananya',
     title: 'A place people will use',
     locationId: 'square',
     completeFlag: 'ananya-arc-complete',
