@@ -11,7 +11,7 @@
 
 ## Current handoff override — 26 December 2026
 
-Current main is `6e0d1011bae48936b891cea7dd50bcf0b3b43e62`. PR #34 (younger resident story arcs) is merged. The old Section 6 task to wire neighbour homes into the runtime was completed by PRs #32 and #33; do not repeat it. The latest task and next milestone are recorded in Section 10. The next content focus is to give Srinivasa and Saraswathi recurring, independent stories beyond their existing Week One family scenes, while preserving the four new youth arcs and their optional progression.
+Current main is `abcfb83f5ba5a89d7943920761b497374f743294`. PR #34 (younger resident story arcs) and PR #35 (grandparent recurring stories) are merged. The old Section 6 task to wire neighbour homes into the runtime was completed by PRs #32 and #33; do not repeat it. The latest state and next milestone are recorded in Sections 10 and 11. The next content focus is callback-aware everyday social dialogue for the younger residents and grandparents, building on their new recurring arcs.
 
 ## 1. What to read first in a fresh chat
 
@@ -251,12 +251,16 @@ The first complete test step on run [#51858130573](https://github.com/candy22200
 The portrait placeholder regression was also aligned with the safe typed portrait registry. These fixes are on the current branch; verify the latest head with a fresh full Actions run before merge.
 
 
-## 11. Grandparent story milestone — implementation in progress
+## 11. Grandparent story milestone — merged
 
-**Work branch:** `feat/grandparent-character-arcs`, based on the verified younger-resident story milestone.
+**Merged PR:** [#35 — Give the grandparents independent recurring stories](https://github.com/candy222006/the-neighbours-remaster/pull/35)  
+**Merge commit / current main:** `abcfb83f5ba5a89d7943920761b497374f743294`  
+**Work branch:** `feat/grandparent-character-arcs`.
 
 The next content slice adds two independent four-event arcs:
 - **Srinivasa (Ajja):** a lakeside walking habit, the weight of being the neighbour everyone asks for help, deciding which small responsibilities can wait, and keeping time for his own interests.
 - **Saraswathi (Ajji):** a small plant-cutting exchange, sharing gardening knowledge without taking responsibility for everyone else's plants, and keeping a personal corner of the veranda.
 
-Both use existing schedule locations (lake, home, market), character-specific saved memories and relationship records, and friendship/family-appropriate effects only. They are optional and do not replace the arrival-week story. No art assets or Android packaging are touched. CI and PR status pending.
+Both use existing schedule locations (lake, home, market), character-specific saved memories and relationship records, and friendship/family-appropriate effects only. They are optional and do not replace the arrival-week story. No art assets or Android packaging are touched. **Verification passed:** [PR verification run #51858948267](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51858948267) passed **163 tests, 0 failures**, TypeScript and production build. PR #35 was squash-merged as `abcfb83f5ba5a89d7943920761b497374f743294`. [Post-merge main verification #51859042476](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51859042476) also succeeded. No manual browser playthrough or Android device test is claimed.
+
+**Next milestone:** replace the generic daily-social fallback for Isha, Kabir, Rohan and Tara with character-specific, callback-aware ordinary conversations. Enrich Ajja and Ajji's everyday exchanges too, without making every interaction a major story beat. Keep the existing optional arcs, friendship-only boundaries and age-appropriate interactions.
