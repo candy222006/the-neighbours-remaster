@@ -439,10 +439,10 @@ function getCurrentPhonePhotoContext(): PhonePhotoContext {
   const beat = story[state.beatId];
   const place = townLocations.find(item => item.id === state.world.locationId);
   const background = state.mode === 'free-roam' ? (place?.backgrounds[0] ?? beat.background) : beat.background;
-  const title = state.mode === 'free-roam' ? (place?.name ?? beat.title) : beat.title;
+  const title = state.mode === 'free-roam' ? (place?.name ?? 'A moment in town') : (beat.speaker === 'Narration' ? 'A moment in town' : beat.speaker);
   const caption = state.mode === 'free-roam'
     ? 'A small moment at ' + title + '.'
-    : 'A moment from ' + title + '.';
+    : beat.speaker === 'Narration' ? 'A quiet moment from the story.' : 'A moment with ' + beat.speaker + '.';
   const id = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex + '-' + background;
   return { id, background, title, caption };
 }
