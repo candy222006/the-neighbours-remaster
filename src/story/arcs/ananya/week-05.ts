@@ -1,0 +1,80 @@
+import type { ArcContext, AnanyaEvent } from './shared';
+import { has, makeChoice, makeEvent, sceneReady } from './shared';
+
+function outcome(c: ArcContext): { id: string; text: string } {
+  const f = c.flags;
+  if ((has(f, 'ananya-ch1-pressed-romance') || has(f, 'ananya-ch1-w3-rushed')) && c.stats.respect < 3) {
+    return { id: 'distance', text: 'The square is busy when you arrive. Ananya is speaking with the residents, checking the last few details and making sure the children stay clear of the work area. She thanks you for coming, but keeps the conversation practical. “We got it finished. That matters.” She turns back to the noticeboard before the silence can become a question.' };
+  }
+  if (has(f, 'ananya-ch1-boundary') && !has(f, 'ananya-ch1-boundary-respected')) {
+    return { id: 'careful-distance', text: 'Ananya is warm with the residents and careful with you. When you greet her, she answers kindly, then returns to her family. There is no scene, no public rebuke. The ease between you has simply not returned.' };
+  }
+  if (c.stats.trust <= 1 || c.stats.respect <= 1) {
+    return { id: 'cordial', text: 'Ananya thanks you for the help you gave and introduces you to a resident who has a question about the noticeboard. You speak easily enough about the work. When her children call her over, she goes without looking back. You are neighbours who know each other; the rest is still unwritten.' };
+  }
+  if (c.stats.trust >= 4 && c.stats.respect >= 4 && (has(f, 'ananya-ch1-w3-list-help') || has(f, 'ananya-ch1-w4-offer') || has(f, 'ananya-ch1-w3-drainage'))) {
+    return { id: 'trusted-neighbour', text: 'Ananya asks you to stay for a moment after the residents leave. “I am going to ask you something terribly ordinary. Would you take one watering turn when I am away next week? I trust you not to turn it into a grand project.” She hands you the spare key to the tap cabinet, then calls her daughter over to show you the paper waterfall. The invitation is small, practical and unmistakably personal.' };
+  }
+  if (c.stats.trust >= 3 && c.stats.respect >= 3 && c.stats.familiarity >= 3 && has(f, 'ananya-ch1-mutual-spark')) {
+    return { id: 'unresolved-spark', text: 'Ananya stands beside the rain tree after the others have gone. For a moment neither of you fills the quiet. “I like talking to you,” she says. “And I know there are things I need to be honest with myself about. I will not make a secret of my marriage, and I will not ask you to wait for an answer I do not have.” Her fingers brush the edge of the folded drawing. “For now, let us not pretend this is simpler than it is.”' };
+  }
+  if (c.stats.trust >= 2 && c.stats.respect >= 3 && c.stats.familiarity >= 3) {
+    return { id: 'warm-neighbour', text: 'The children have claimed the bench, the older residents have claimed the shade, and Ananya is trying to stop a paper notice from peeling at one corner. “You have become part of the furniture,” she says. “Not the ugly furniture. The useful kind.” She smiles, then calls her daughter over to help with the noticeboard. There is ease between you now, built from small days rather than one grand moment.' };
+  }
+  return { id: 'cordial', text: 'Ananya thanks you for being there. You share a few ordinary words while the residents begin to leave. The conversation is pleasant, but it does not reach beyond the square. There is time for that, if both of you want it.' };
+}
+
+export function getAnanyaWeekFive(c: ArcContext): AnanyaEvent | null {
+  const f = c.flags;
+  if (!has(f, 'ananya-ch1-w4-tea-complete') || has(f, 'ananya-ch1-complete')) return null;
+
+  if (!has(f, 'ananya-ch1-w5-garden-complete')) {
+    if (!sceneReady(c, 5, 'THURSDAY', 'MORNING', 'ananya')) return null;
+    const callback = has(f, 'ananya-ch1-w4-hobby')
+      ? 'She is finishing the embroidery, a small blue cloth folded over her knee.'
+      : has(f, 'ananya-ch1-w4-free-time')
+        ? 'A second-hand book rests beside her tea. “I went to the bookshop. I bought the ridiculous notebook too.”'
+        : has(f, 'ananya-ch1-w4-time')
+          ? '“You were right to leave me to the school run. I was late anyway, but at least I was late for the right reason.”'
+          : 'The little paper model from the school project is drying on the veranda rail.';
+    return makeEvent(
+      'ananya-ch1-w5-garden',
+      'The conversation we do not have to rush',
+      'ananya',
+      'ananya-ch1-w5-garden-complete',
+      'Ananya is sitting on the veranda step, one foot tucked beneath her. The garden is quiet except for a pressure cooker whistle from somewhere down the lane. ' + callback + '\n\nAnanya: “The square is nearly done. I thought I would be relieved. Instead I keep noticing little things I want to change.”\nYou: “That sounds like you.”\nAnanya: “Careful. I might take that as a compliment.”\n\nShe laughs, then looks at you properly. “You have been around for a few weeks now. I know what you think about the tree and the paving. I know you make jokes when you are not sure what to say. I do not know much about what you want from being here.”\n\nA pause. She folds the cloth in her lap. “And I should say this plainly. I am married. My husband is away more than either of us would like, but he is not a blank space in my life. The children are not background noise. I can enjoy talking to you and still have a life I am responsible for.”',
+      [
+        makeChoice('Tell her you enjoy her company, and you do not expect anything from her.', '“That is a kind answer. I enjoy your company too. I do not want either of us to make promises just because a conversation feels good.”', { trust: 1, respect: 1, affection: 1 }, 'Candy acknowledged his warmth toward Ananya without asking her to cross a boundary.', 'ananya-ch1-warmth-respected'),
+        makeChoice('Admit there is a spark, but leave the next step entirely to her and her own life.', 'She looks at you for a long moment. “I have felt it sometimes. I am not going to pretend otherwise. But I need to understand my own marriage honestly, without turning you into an escape hatch. If that ever changes, it has to be because I have dealt with my life first.”', { chemistry: 1, trust: 1, respect: 1 }, 'Candy and Ananya acknowledged a mutual spark while keeping her marriage and choices intact.', 'ananya-ch1-mutual-spark'),
+        makeChoice('Tell her she should stop worrying about the marriage and follow what she feels.', 'Her expression closes. “No. You do not get to make that decision sound simple for me. I have a family, and I have responsibilities. Do not put me in that position again.”', { trust: -2, respect: -2 }, 'Candy pressured Ananya to disregard her marriage and family commitments.', 'ananya-ch1-pressed-romance')
+      ]
+    );
+  }
+
+  if (!has(f, 'ananya-ch1-w5-close-complete')) {
+    if (!sceneReady(c, 5, 'SATURDAY', 'MORNING', 'square')) return null;
+    const result = outcome(c);
+    const callback = has(f, 'ananya-ch1-w3-drainage')
+      ? 'The channel follows the low point you helped trace. The paving stayed dry through the last shower.'
+      : has(f, 'ananya-ch1-w3-user-test')
+        ? 'The widened turn was tested again by the parent who first raised the problem.'
+        : 'The residents have kept the final list beside the noticeboard, including the maintenance jobs they agreed to share.';
+    const family = has(f, 'ananya-ch1-w3-family-talk')
+      ? 'Her daughter arrives carrying the paper waterfall, now with a crooked bridge. Ananya pretends to inspect it like a building inspector.'
+      : 'Her children arrive arguing about who gets to put the first notice on the board. Ananya settles the argument by handing them both a marker.';
+    return makeEvent(
+      'ananya-ch1-w5-close',
+      'The first chapter of a longer story',
+      'square',
+      'ananya-ch1-close-complete',
+      'The square is open to the residents. Nobody has arranged a ribbon or a speech. Someone has brought steel tumblers of tea; the bench is already occupied. ' + callback + '\n\n' + result.text + '\n\n' + family + '\n\nAnanya turns back to you. “I am glad you were around for this. Not every day, and not always in the same way. That is probably how neighbours become part of each other’s lives.” She folds the last copy of the plan and slips it into her bag. “There will be other things to do around here. There always are.”',
+      [
+        makeChoice('Tell her you would like to keep showing up, without assuming what comes next.', '“Then keep showing up as yourself. We will see what the next few weeks bring.”', { familiarity: 1, respect: 1 }, 'Candy chose to continue building a connection with Ananya without assuming its future.', 'ananya-ch1-outro-continue'),
+        makeChoice('Thank her and leave her with the residents and her children.', '“Go on. They are waiting for you.” She gives you a warm, grateful look before turning back to them.', { respect: 1 }, 'Candy gave Ananya space to enjoy the opening with her family.', 'ananya-ch1-outro-family'),
+        makeChoice('Ask if she would like to meet for tea another day, only if she is comfortable.', '“Perhaps. Let us see what the week looks like first.” Her smile is genuine, but she makes no promise.', { familiarity: 1, chemistry: 1 }, 'Candy left a low-pressure invitation open for a future neighbourly conversation.', 'ananya-ch1-outro-tea')
+      ],
+      result.id
+    );
+  }
+  return null;
+}
