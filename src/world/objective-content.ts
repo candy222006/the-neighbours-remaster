@@ -7,10 +7,10 @@ export const OBJECTIVES: ObjectiveDefinition[] = [
     title: 'Saturday lane clean-up',
     description: 'Ananya and a few neighbours are organising a small clean-up along the shared lane. She asked whether you could spare a little time.',
     source: 'phone-private:ananya',
-    timing: 'SATURDAY MORNING · THE NEIGHBOURHOOD LANE',
+    timing: 'NEXT SATURDAY MORNING · THE NEIGHBOURHOOD LANE',
     nextStep: 'Go to the lane on Saturday morning and join the neighbours.',
     requiredFlags: ['met-ananya'],
-    availableFromDay: 7,
+    availableFromDay: 1,
     expiresAfterDay: 12,
     requiresAcceptance: true,
     completeWhen: { anyFlags: ['ananya-lane-cleanup-complete'] }
