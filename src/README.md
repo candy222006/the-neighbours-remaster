@@ -1,19 +1,31 @@
 # Game source
 
-The application entry point is `main.ts`; responsive visual-novel presentation lives in `style.css`.
+The application entry point is main.ts; responsive visual-novel presentation lives in style.css.
 
-The current slice contains:
-- A title screen and opening arrival sequence.
+## Current playable foundation
+
+- Title screen, opening arrival sequence, dialogue and branching choices.
 - Illustrated CSS scene compositions as temporary art placeholders.
-- Dialogue presentation and branching choices.
-- Dialogue history and text-size settings.
-- Local save and continue using browser storage.
+- Dialogue history, text-size settings, local save/continue and autosave.
+- Relationship, story progression, daily schedule, calendar, weather and economy modules.
+- Enterable first-version Ravi Stores and tea-stall interiors.
+- First phone layer with neighbourhood group messages and unlocked contacts.
 
-Planned modules as the game grows:
-- `story/` — chapter content, dialogue and choice data.
-- `characters/` — character definitions, portraits, expressions and dialogue voice.
-- `scenes/` — illustrated backgrounds, staging and transitions.
-- `systems/` — relationships, calendar, events and save data.
-- `ui/` — reusable visual-novel screens and interaction components.
+## Shared systems under development
 
-Keep authored story content separate from interface logic and game-state systems wherever practical. Final character and background art must use approved, consistent references rather than temporary placeholders.
+- world/interactions.ts — pure contextual-action validation and atomic state effects. It supports requirements, time/money costs, inventory/object state, flags and once-only actions. It is a foundation module; existing screens are not yet all migrated to it.
+- animation/cutscene.ts — deterministic timeline state reducer. Natural completion and skip resolve to the same authored final state.
+- animation/cutscene-player.ts — skippable playback controller with an adapter boundary for visual rendering and animation. It is not yet wired into the story renderer.
+
+The broader implementation plan and acceptance criteria live in docs/DEVELOPMENT-ROADMAP.md and docs/INTERACTIVE-WORLD-ARCHITECTURE.md.
+
+## Planned modules
+
+- story/ — chapter content, dialogue, choices and authored consequences.
+- characters/ — character definitions, portraits, expressions and dialogue voice.
+- scenes/ — connected places, rooms, hotspots and presentation.
+- world/ — schedules, time, travel, interactions and persistent simulation.
+- animation/ — reusable character motion, scene transitions and cutscene playback.
+- ui/ — reusable screens and interaction components.
+
+Keep authored story content separate from interface logic and game-state systems wherever practical. Do not replace temporary art with new assets until the approved asset batch is confirmed complete.
