@@ -708,7 +708,7 @@ function openPersonalActivity(event: PersonalActivityEvent): void {
     button.textContent = choice.label;
     button.addEventListener('click', () => {
       choices.innerHTML = '';
-      $('#personal-activity-text').textContent = event.text + '\\n\\n' + choice.response;
+      $('#personal-activity-text').textContent = event.text + '\n\n' + choice.response;
       const continueButton = document.createElement('button');
       continueButton.type = 'button';
       continueButton.className = 'choice-button';
