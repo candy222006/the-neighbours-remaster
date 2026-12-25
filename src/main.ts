@@ -537,7 +537,8 @@ function getCurrentGameDate(): Date {
   return getWorldDate(state.world);
 }
 
-function recordJournalEntry(category: JournalCategory, title: string, body: string): void {
+function recordJournalEntry(category: JournalCategory, title: string, body: string, sourceId?: string): void {
+  if (sourceId && state.journal.some(entry => entry.id === sourceId)) return;
   const beat = state.mode === 'story' ? story[state.beatId] : null;
   const date = beat?.day
     ? 'CHAPTER ONE · ' + beat.day
@@ -546,7 +547,7 @@ function recordJournalEntry(category: JournalCategory, title: string, body: stri
       : formatWorldDate(getWorldDate(state.world));
   const period = beat?.period ?? (state.mode === 'story' ? 'STORY' : currentWorldPeriod(state.world));
   const entry: JournalEntry = {
-    id: Date.now() + '-' + state.journal.length,
+    id: sourceId ?? Date.now() + '-' + state.journal.length,
     date,
     period,
     category,
@@ -1233,7 +1234,7 @@ function openPersonalActivity(event: PersonalActivityEvent): void {
         state.history.push(choice.response);
         if (!state.flags.includes(choice.flag)) state.flags.push(choice.flag);
         if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
-        recordJournalEntry(event.completeFlag ? 'festival' : 'personal', event.title, choice.response);
+        recordJournalEntry(event.completeFlag ? 'festival' : 'personal', event.title, choice.response, event.completeFlag ? 'festival:' + event.completeFlag : undefined);
         state.world = advanceWorldTime(state.world);
         $('#personal-activity-modal').hidden = true;
         save(true);
@@ -1268,7 +1269,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
         state.history.push(event.speaker + ' — ' + event.title + ': ' + event.text);
         state.history.push('You chose: ' + choice.label);
         state.history.push(event.speaker + ': ' + choice.response);
-        recordJournalEntry('people', event.speaker + ' · ' + event.title, choice.response);
+        recordJournalEntry('people', event.speaker + ' · ' + event.title, choice.response, 'arc:' + event.id);
         applyChoiceEffects(state, choice.effects);
         if (!state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
         state.world = advanceWorldTime(state.world);
@@ -1378,7 +1379,7 @@ function render(): void {
     button.addEventListener('click', () => {
       state.history.push(beat.speaker + ': ' + beat.text);
       state.history.push('You chose: ' + choice.label);
-      recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, choice.label + ' — ' + beat.text.slice(0, 360));
+      recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, choice.label + ' — ' + beat.text.slice(0, 360), 'story:' + state.beatId);
       applyChoiceEffects(state, choice.effects);
       state.beatId = choice.next;
       save(true);
@@ -1409,7 +1410,7 @@ function advance(): void {
   const beat = story[state.beatId];
   if (!beat.next) { toast('You have reached the end of this opening scene.'); return; }
   state.history.push(beat.speaker + ': ' + beat.text);
-  recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, beat.text.slice(0, 520));
+  recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, beat.text.slice(0, 520), 'story:' + state.beatId);
   state.beatId = beat.next;
   save(true);
   render();
@@ -1627,6 +1628,7 @@ $('#text-speed').addEventListener('change', (event) => {
 });
 $('#skip-read-text').addEventListener('change', (event) => {
   skipReadText = (event.target as HTMLInputElement).checked;
+  if (!skipReadText) clearAutoSkipTimer();
   saveUserSettings();
 });
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
