@@ -1,6 +1,6 @@
 # Main Neighbourhood — Spatial Canon
 
-Status: proposed spatial canon for environment production; not yet approved by artwork.
+Status: proposed spatial framework for environment production; no complete map or artwork has been approved.
 Stable area ID: `main-neighbourhood`
 Setting: fictional inland coastal-Karnataka town, between Udupi and Mangaluru.
 
@@ -10,117 +10,114 @@ A small modern residential community embedded in a broad, lush tropical landscap
 
 The neighbourhood should feel lived in and connected to the town. Residents can walk between homes, reach a small local road and continue toward ordinary town facilities. The surrounding vegetation is part of the neighbourhood's identity, not decorative strips squeezed between buildings.
 
-## Fixed spatial principles
+## Established constraints
 
-- Six principal detached residential properties, each with a distinct house, private garden and outdoor space.
-- Target roughly 20–35 metres of visible planted separation between neighbouring building footprints where the terrain allows. Plot boundaries may be closer than the buildings; use trees, hedges, lawns and changes in ground level to preserve privacy.
-- Avoid long uninterrupted rows of façades. Houses should be staggered, turned slightly toward their own gardens and screened by vegetation.
-- No single street-level camera should reveal all six houses. Most views should show one property and perhaps a distant glimpse of another.
-- The neighbourhood road is a quiet, narrow two-way local road, not a broad boulevard. It bends gently around the terrain rather than forming a straight housing corridor.
-- A short shared walking path links the residential plots to a green public path. It is a pedestrian connection, not a shortcut through private gardens.
-- Keep mature trees, a small drainage swale/seasonal watercourse and planted buffers as recurring geographical anchors.
-- No imposing perimeter wall or resort-style gatehouse. Individual properties have their own boundaries; the wider neighbourhood remains open and connected.
-- The road surface, drainage, utility poles and lighting should feel like a maintained modern town edge in coastal Karnataka.
+These are the constraints supported by the project canon and the user's corrections:
 
-## Spatial arrangement
+- Approximately six detached homes, each with its own garden and meaningful planted separation.
+- The neighbourhood is spacious and green; it should feel like a small modern residential community built within a lush tropical landscape.
+- Do not compress the properties into a row, place houses directly opposite one another across a narrow road, or make all homes visible together in a tight frame.
+- A street-level view should normally reveal one home and perhaps a distant glimpse of another. A broad overview may imply other plots through landscape and road continuity rather than displaying every façade at once.
+- The area remains part of a functioning modern low-rise town in coastal Karnataka, not a remote village, gated resort or dense city suburb.
+- The Chapter One story bible describes a gently curving residential road, a shared corner with a shade tree, bench and notice board, and a green edge with a pedestrian route beside a drainage channel or seasonal stream.
+- The notice board belongs at the entrance-side shared corner. Do not create a second notice board in the central green.
+- Character ages and household identities must follow the current Character Bible and the user's latest corrections. The two reserved supporting households remain unnamed.
 
-Use a loose crescent/loop arrangement around a central green swale. The local access road enters from the south-west, bends north along the western side, then curves east and south-east before reconnecting to the town connector road. It should read as one coherent route, not a cul-de-sac that traps the neighbourhood.
+These constraints do not establish exact plot coordinates, road bearings, measured distances, or the final shape of the loop.
 
-The six plots are staggered on both sides of this bend and are separated by planted buffers. They are not directly opposite one another in a continuous line.
+## Proposed spatial arrangement — not locked geography
+
+A loose crescent or loop around a planted green swale is one workable blocking proposal. In that proposal, a local road enters from a town connector, bends through the residential pocket and reconnects toward the town. The six plots are staggered along the route, with planted buffers and no continuous opposing row of façades.
+
+This arrangement is a production hypothesis, not a surveyed or approved map. It may be revised when the existing environment images and user-uploaded assets are reviewed. Do not use compass directions or precise plot positions as canon until a coherent base view or authoritative project reference establishes them.
 
 ### Plot identities and resident allocation
 
-| Plot ID | Canonical household | Placement | Character of property |
+| Planning ID | Household | Current evidence / constraint | Placement status |
 |---|---|---|---|
-| `plot-rao` | Srinivasa Rao, Saraswathi Rao and Candy | South-west inner bend, set back from the road | Established two-storey family home; the first fully developed location |
-| `plot-ananya` | Ananya Rao and her family | A short walk north-east of the Rao home, across a planted buffer | Warm, welcoming family property with a generous garden and outdoor family space |
-| `plot-devika` | Devika Menon | North-east side, more screened by mature trees | Refined, private home with a quieter garden and balcony planting |
-| `plot-meera` | Meera Iyer | West/north-west side, near the pedestrian green path but not directly on the road | Relaxed creative home with a garden suited to plants and outdoor work |
-| `plot-four` | Supporting household — resident identity reserved | South/east outer curve | Distinct detached home; do not assign a named character until the supporting cast is final |
-| `plot-five` | Supporting household — resident identity reserved | North/central edge beyond the swale | Distinct detached home; do not assign a named character until the supporting cast is final |
+| `plot-rao` | Srinivasa Rao, Saraswathi Rao and Candy | Existing family home; Candy stays with his paternal grandparents | Exact position and orientation are proposals pending exterior review |
+| `plot-ananya` | Ananya Rao and her family | Established neighbour household | Exact position unresolved |
+| `plot-meera` | Meera Iyer | Established neighbour household | Exact position unresolved |
+| `plot-devika` | Devika Menon | Established neighbour household | Exact position unresolved |
+| `plot-four` | Supporting household — identity reserved | Do not invent a resident or relationship | Plot position unresolved |
+| `plot-five` | Supporting household — identity reserved | Do not invent a resident or relationship | Plot position unresolved |
 
-The supporting plots are intentional world capacity, not empty placeholder buildings. Their households can be introduced when the supporting cast and user-created portraits are ready. Do not invent a major resident or relationship merely to fill a slot.
+The table records household allocation only. It does not establish an order along the road, adjacency, distance, sightline or compass placement.
 
-## Approximate walking relationships
+## Property spacing and walking scale
 
-Distances below are planning bands between plot entrances, not survey measurements. Preserve the relative sense of closeness and separation in scene design.
+No exact inter-house distances have been established by the authoritative world or story documents. Earlier numerical distance bands in this working record were unsupported planning estimates and are withdrawn; do not use them as map measurements, travel-time calculations or image-prompt requirements.
 
-- Rao home ↔ Ananya home: approximately 90–130 m; a comfortable short walk, close enough for casual visits without looking like adjoining properties.
-- Rao home ↔ Meera home: approximately 140–190 m; reached by the western bend or the green pedestrian path.
-- Ananya home ↔ Devika home: approximately 130–180 m; connected by the eastern curve, with vegetation screening direct views.
-- Rao home ↔ Devika home: approximately 220–280 m; a noticeable but ordinary neighbourhood walk.
-- Meera home ↔ Devika home: approximately 250–330 m; opposite sides of the green swale/loop.
-- The two supporting plots should be reachable from the same local loop without passing through another property's land.
-
-The neighbourhood should feel walkable. These distances are not intended to make the player spend several minutes crossing a tiny residential area.
+The visual requirement is qualitative: houses must have enough open planted space between their building footprints to read as separate properties, with privacy created by setbacks, trees, shrubs, garden edges and terrain. Keep walking between homes plausible and comfortable. Exact distances can be set only after the road layout is grounded in approved references.
 
 ## Road and path topology
 
-1. **South-west town connector:** the approach from the wider town; modest roadside planting and ordinary utility infrastructure.
-2. **Neighbourhood entry bend:** the local road leaves the connector and curves into the residential pocket. No grand entrance feature.
-3. **Rao home spur/approach:** a short private driveway branches from the road to the grandparents' gate.
-4. **Western green path:** a pedestrian route runs through planted land toward Meera's side and a public walking path. It does not cross private yards.
-5. **Central swale crossing:** a small practical footbridge or culvert crossing connects the two sides. The swale may carry water during/after rain and be partly dry in hotter periods.
-6. **Eastern residential curve:** the road bends past the Ananya and Devika approaches, with the homes staggered behind trees and garden boundaries.
-7. **South-east reconnection:** the road returns toward the town connector and ordinary local facilities.
+The Chapter One material supports the following broad relationships:
 
-The loop gives the player more than one way to walk between familiar places while keeping navigation legible. The road is continuous; the pedestrian path is a secondary shortcut.
+1. An ordinary town road connects to the residential pocket.
+2. A gently curving residential road serves the detached homes.
+3. The entrance-side shared corner has a shade tree, bench and notice board.
+4. A green edge at the residential boundary provides access to a pedestrian route beside a drainage channel or seasonal stream.
+5. The neighbourhood remains connected to ordinary town roads and facilities.
+
+A continuous loop, western/eastern road branches, a central swale crossing, a footbridge, culvert positions, and specific south-west/south-east reconnections are still proposals from earlier blocking work. They are not confirmed by the master world bible or the Chapter One story bible. Do not draw them as fixed geography until image evidence or a later user decision supports them.
+
+The pedestrian route must not pass through private gardens. If a bridge, culvert, crossing or shortcut is eventually established, its design and approach directions must remain consistent across every view.
 
 ## Shared corner placement
 
-The Chapter One story bible specifies a shared corner with a shade tree, bench and notice board. Reconcile this with the entrance-only notice-board rule by placing the shared corner at or just inside the south-west town connector, where the residential road begins. It is an entrance-side pause point, not a formal park and not a second central-green plaza.
+The Chapter One story bible specifies a shared corner with a shade tree, bench and notice board. The current reconciliation places it at or just inside the residential entrance, as a natural pause point rather than a formal plaza.
 
-Use `neighbourhood-shared-corner` as its scene ID. Keep its exact camera bearing and the identity of its shade tree provisional until a visual reference is approved. The western rain-tree cluster and central swale remain separate fixed anchors unless later evidence establishes otherwise.
+Use `neighbourhood-shared-corner` as its scene ID. The entrance-side identity is the working interpretation; exact camera bearing, tree identity, road geometry and materials remain provisional until an approved visual reference exists. The western rain-tree cluster and any central swale are separate proposed anchors, not assumed to be the same tree or feature.
 
-## Shared environmental anchors
+## Environmental anchors
 
-These anchors must recur consistently whenever the same area is shown:
+The following are useful design candidates, but only the broad green edge, shade-tree corner and planted residential character are presently supported by the story/world material:
 
-- The broad central green swale with seasonal water and dense bankside planting.
-- A distinctive cluster of mature rain trees on the western side.
-- A gentle rise toward the north/north-east, with distant Western Ghats-inspired green ridgelines visible only through selected openings.
-- A low, practical roadside drain and culverts at road crossings.
-- A small timber/stone pedestrian crossing over the swale.
-- A modest local notice board or bus-stop shelter only at the south-west connector, not inside the quiet residential core. Any readable text is added in-game, not baked into background art.
-- Tropical planting appropriate to a humid coastal-Karnataka climate: areca and coconut palms in suitable plots, rain trees, flowering shrubs, broad-leaf plants, hedges and natural grass.
+- Mature tropical shade trees and layered planting.
+- A drainage swale or seasonal watercourse near the green edge.
+- A practical roadside drain where appropriate.
+- A pedestrian path that connects the residential edge to a larger walking area.
+- Low Western Ghats-inspired ridgelines visible through selected landscape openings.
+- Regionally plausible vegetation such as areca and coconut palms where appropriate, rain trees, flowering shrubs, broad-leaf plants, hedges and natural grass.
 
-Do not place every anchor in every image. Each camera view should reveal only the landmarks that its position could physically see.
+A central swale, distinctive western rain-tree cluster, timber/stone footbridge, north/north-east rise and exact ridge sightlines are proposals until confirmed. Do not force every candidate anchor into every image. A camera view should reveal only what its actual position could see.
 
 ## Camera geography and scene IDs
 
-Use stable scene IDs so future images can be commissioned as connected views:
+These IDs are useful production labels, not proof that the proposed map exists in final form. Keep them provisional until their positions are reconciled:
 
-| Scene ID | Camera position | Continuity requirements |
+| Scene ID | Intended view | Current status |
 |---|---|---|
-| `neighbourhood-entry-southwest` | From the town connector looking into the bend | Road curvature, roadside drain, western tree cluster; only one or two distant roofs at most |
-| `neighbourhood-loop-west` | Walking north along western road | Meera-side green path junction; swale vegetation visible through gaps |
-| `neighbourhood-green-path` | On pedestrian path | Path surface, tree cluster, swale and footbridge direction remain fixed |
-| `neighbourhood-swale-crossing` | At the small crossing | Same swale banks, crossing design and approach paths from both directions |
-| `neighbourhood-loop-east` | Along eastern road curve | Staggered garden boundaries; Ananya/Devika plots remain screened from one another |
-| `neighbourhood-town-exit` | At south-east reconnection | Road continues naturally toward town; no sudden change in road width or terrain |
-| `neighbourhood-overview` | Elevated oblique establishing view | Show the broad green tract and separated plots; do not compress homes into a neat cluster or reveal all façades equally |
+| `neighbourhood-entry-southwest` | From a town connector toward the residential entrance | Entrance concept supported; compass bearing and exact geometry unresolved |
+| `neighbourhood-loop-west` | Along a proposed western residential road | Proposed only |
+| `neighbourhood-green-path` | On the pedestrian route beside the green edge | General route supported; existing `bg07` relationship unverified |
+| `neighbourhood-swale-crossing` | At a proposed crossing over the swale | Proposed only; crossing itself not established |
+| `neighbourhood-loop-east` | Along a proposed eastern residential curve | Proposed only |
+| `neighbourhood-town-exit` | At a proposed reconnection to the town road | Proposed only |
+| `neighbourhood-overview` | Broad elevated establishing view of the green residential tract | No approved image; previous overview experiments rejected |
 
 ## Property approach scenes
 
-Each property gets its own approach view derived from the same road geometry:
+Each established household can receive its own approach view after the shared road geometry and property locations are reconciled:
 
-- `rao-home-road-approach` — defined in the Rao grandparents' home record.
-- `ananya-home-road-approach` — approach from the eastern curve; family garden and warm domestic character.
-- `devika-home-road-approach` — more screened approach from the north-east; restrained planting and privacy.
-- `meera-home-road-approach` — approach from the western side near the green path; creative, relaxed garden character.
-- `plot-four-road-approach` and `plot-five-road-approach` — keep resident identity flexible until those households are authored.
+- `rao-home-road-approach` — defined in the Rao grandparents' home record; existing exterior source still requires visual review.
+- `ananya-home-road-approach` — household identity established; exact plot position and approach unresolved.
+- `devika-home-road-approach` — household identity established; exact plot position and approach unresolved.
+- `meera-home-road-approach` — household identity established; exact plot position and approach unresolved.
+- `plot-four-road-approach` and `plot-five-road-approach` — reserve until the supporting households and actual plot positions are authored.
 
-A home's façade, gate, driveway and garden must not be visible from an impossible angle in another property's approach view. Use distance, vegetation and road bends to control sightlines.
+A home's façade, gate, driveway and garden must not be visible from an impossible angle in another property's approach view. Use approved geography and vegetation to control sightlines; do not invent a view merely to fill a scene list.
 
 ## Scene and gameplay use
 
-- The neighbourhood map should represent the loop, six plot entrances, green path and swale as distinct navigable nodes.
-- Walking from one plot to another follows the road or pedestrian path; never teleport through a private garden.
-- Travel time can be short and context-sensitive. The approximate distances are for spatial believability, not a demand for slow walking simulation.
+- The neighbourhood map should eventually represent the confirmed home entrances, road connections and green pedestrian route as distinct navigable nodes.
+- Walking between homes follows established public/private access routes; never teleport through a private garden.
+- Travel time should feel short and plausible for a small residential pocket. Do not derive exact travel time from the withdrawn distance estimates.
 - Ambient life is sparse on ordinary days: occasional residents, distant traffic, birds, garden activity and weather. Avoid crowds in residential views.
 - The green path can support walks, chance encounters and optional events without becoming a theme-park attraction.
-- Rain changes puddles, swale level, foliage and road sheen, not the underlying layout.
-- Time-of-day variants preserve all fixed geometry, house silhouettes, tree locations and road connections.
+- Rain changes puddles, water level, foliage and road sheen, not the underlying layout.
+- Time-of-day variants preserve all approved geometry, house silhouettes, tree locations and road connections.
 
 ## Artwork acceptance rules
 
@@ -128,9 +125,10 @@ Reject a neighbourhood image if it:
 - Places detached homes close together like row houses.
 - Shows a continuous line of façades across a narrow road.
 - Makes the area look like a luxury resort, gated compound or dense city suburb.
-- Moves the swale, road bend, bridge or tree cluster between connected views.
+- Moves an approved road bend, watercourse, crossing or tree between connected views.
 - Shows all six houses as equally prominent in a street-level composition.
 - Uses generic dry inland vegetation or a mismatched climate.
 - Adds people, character portraits, logos or baked-in signage to an environment-only plate.
+- Treats a proposed map detail or unsupported measurement as established fact.
 
-This record establishes spatial relationships, not final architectural designs for every household. Each property receives its own location record before its interiors and connected views are produced.
+This record defines the spatial constraints and current hypotheses, not a final surveyed map or final architectural designs for every household. Each property receives its own location record before its interiors and connected views are produced.
