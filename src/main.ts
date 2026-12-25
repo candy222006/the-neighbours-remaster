@@ -193,7 +193,7 @@ const phoneContacts = [
 const phoneThreads: PhoneThread[] = [
   {
     id: 'ananya', name: 'Ananya Rao', day: 'TUESDAY', requiresFlag: 'met-ananya',
-    prompt: 'We’re thinking of getting the lane cleaned up next Saturday. Are you free to help for a little while?',
+    prompt: 'We’re thinking of getting the lane cleaned up Saturday next week. Are you free to help for a little while?',
     replies: [
       { id: 'available', label: 'I can come by for a bit.', response: 'That would be lovely. No pressure about the whole morning; even a little help matters.', objectiveAction: 'accept' },
       { id: 'unsure', label: 'I’m not sure yet. I’ll let you know.', response: 'Of course. We’ll work it out when the weekend gets closer.' },
