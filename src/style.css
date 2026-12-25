@@ -491,3 +491,35 @@
 .personal-activity-choices{display:grid;gap:9px}
 .personal-activity-choices .choice-button{margin:0;padding:13px 15px;font-size:13px;line-height:1.45}
 .personal-activity-card footer{margin-top:17px;color:#9ca99b;font-size:8px;font-weight:800;letter-spacing:.14em}
+
+
+/* Multiple local saves and dialogue playback preferences. */
+.slot-indicator{display:inline-flex;align-items:center;padding:0 8px;color:#c8b28f;font-size:8px;font-weight:800;letter-spacing:.12em;white-space:nowrap}
+.save-slots-modal{z-index:14;background:#090f0cdd;backdrop-filter:blur(7px)}
+.save-slots-card{width:min(720px,94vw);max-height:min(88vh,850px);overflow:auto;padding:clamp(16px,3vw,26px)}
+.save-slots-card h2{margin-top:7px;font:400 clamp(24px,3vw,32px) Georgia,serif}
+.save-slot-list{display:grid;gap:10px;margin:16px 0}
+.save-slot-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:14px;border:1px solid #ffffff20;border-radius:8px;background:#ffffff06}
+.save-slot-card.is-active{border-color:#c9a77c88;background:#c9a77c0c}
+.save-slot-heading{display:flex;align-items:center;gap:10px}
+.save-slot-heading strong{font-size:12px;letter-spacing:.1em}
+.save-slot-heading small{color:#b8c4b5;font-size:8px;letter-spacing:.12em}
+.save-slot-card p{margin:0;color:#e3ddd1;font-size:12px}
+.save-slot-card>span{grid-column:1;color:#929f91;font-size:9px}
+.save-slot-actions{grid-column:2;grid-row:1 / span 3;display:flex;flex-direction:column;gap:7px;min-width:145px}
+.save-slot-actions button{padding:10px 12px;border:1px solid #c5b08d77;border-radius:5px;background:#c5b08d14;color:#eadcc4;font-size:9px;font-weight:800;letter-spacing:.08em}
+.save-slot-actions .save-slot-secondary{border-color:#ffffff24;background:transparent;color:#b9c3b7}
+.save-slots-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;border-top:1px solid #ffffff20;color:#a8b3a4;font-size:8px;letter-spacing:.12em}
+.save-slots-footer button{border:1px solid #ffffff28;background:transparent;color:#e4dfd4;padding:8px 12px;font-size:9px}
+.settings-card label{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:14px 0;color:#e5e0d7;font-size:12px}
+.settings-card label select{min-width:130px;padding:8px 10px;border:1px solid #ffffff2b;border-radius:4px;background:#17231d;color:#f2eee5}
+.settings-card .settings-checkbox{justify-content:flex-start}
+.settings-checkbox input{width:16px;height:16px;accent-color:#c4a67f}
+.settings-slot-note{margin:16px 0;color:#c8b28f;font-size:9px;font-weight:800;letter-spacing:.12em}
+@media(max-width:560px){
+  .slot-indicator{padding:0 3px;font-size:7px}
+  .save-slot-card{grid-template-columns:1fr}
+  .save-slot-actions{grid-column:1;grid-row:auto;flex-direction:row;flex-wrap:wrap;min-width:0}
+  .save-slot-actions button{flex:1;min-width:125px}
+  .save-slots-footer{align-items:flex-start}
+}
