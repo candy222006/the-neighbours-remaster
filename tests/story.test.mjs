@@ -12,6 +12,21 @@ const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer
 const story = chapterOneStory;
 const ids = Object.keys(story);
 
+test('scene inspection targets stay invisible until pressed and do not use hotspot markers', async () => {
+  const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const styles = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.ok(source.includes("className = 'scene-object-target'"));
+  assert.ok(source.includes("target.addEventListener('click'"));
+  assert.ok(source.includes("trigger.classList.add('is-pressed')"));
+  assert.ok(!source.includes('LOOK AROUND'));
+  assert.ok(!source.includes('explore-toggle'));
+  assert.ok(!source.includes('hotspot-label'));
+  assert.ok(styles.includes('.scene-object-target{'));
+  assert.ok(styles.includes('.scene-object-target:active,.scene-object-target.is-pressed'));
+  assert.ok(!styles.includes('.scene-hotspot{'));
+  assert.ok(!styles.includes('@keyframes hotspot-pulse'));
+});
+
 test('every story beat has the required content', () => {
   assert.ok(ids.includes('arrival'), 'the opening beat must be named arrival');
   for (const [id, beat] of Object.entries(story)) {
