@@ -27,6 +27,67 @@ test('scene inspection targets stay invisible until pressed and do not use hotsp
   assert.ok(!styles.includes('@keyframes hotspot-pulse'));
 });
 
+test('daily life engine cycles through four periods and rolls into a new week', async () => {
+  const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { LocationId } from '../story/types';", '');
+  const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  let state = { ...world.DEFAULT_WORLD_STATE };
+  assert.equal(world.currentWorldDay(state), 'MONDAY');
+  assert.equal(world.currentWorldPeriod(state), 'MORNING');
+  for (const expected of ['AFTERNOON', 'EVENING', 'NIGHT']) {
+    state = world.advanceWorldTime(state);
+    assert.equal(world.currentWorldPeriod(state), expected);
+  }
+  state = world.advanceWorldTime(state);
+  assert.equal(world.currentWorldDay(state), 'TUESDAY');
+  assert.equal(world.currentWorldPeriod(state), 'MORNING');
+  state = { ...state, dayIndex: 6, week: 1, periodIndex: 3 };
+  state = world.advanceWorldTime(state);
+  assert.equal(world.currentWorldDay(state), 'MONDAY');
+  assert.equal(state.week, 2);
+});
+
+test('daily activities depend on the selected place and current time period', async () => {
+  const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { LocationId } from '../story/types';", '');
+  const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const morningHome = world.activitiesAt('home', 'MORNING', []);
+  assert.ok(morningHome.some(activity => activity.id === 'veranda-morning'));
+  assert.ok(morningHome.some(activity => activity.id === 'help-house'));
+  assert.deepEqual(world.activitiesAt('market', 'NIGHT', []), []);
+  assert.deepEqual(world.activitiesAt('ananya', 'MORNING', []), []);
+  assert.ok(world.activitiesAt('ananya', 'MORNING', ['met-ananya']).some(activity => activity.id === 'ananya-garden'));
+  const state = { ...world.DEFAULT_WORLD_STATE };
+  const performed = world.performDailyActivity(state, 'veranda-morning', []);
+  assert.equal(performed?.activity.id, 'veranda-morning');
+  assert.equal(world.currentWorldPeriod(performed.state), 'AFTERNOON');
+  assert.equal(world.performDailyActivity(state, 'tea-break', []), null);
+});
+
+test('weekly NPC schedules change by day and period and respect story unlock flags', async () => {
+  const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { LocationId } from '../story/types';", '');
+  const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const mondayMorning = world.allScheduledPeople('MONDAY', 'MORNING', []);
+  assert.ok(mondayMorning.some(person => person.id === 'ajja' && person.locationId === 'home'));
+  assert.ok(mondayMorning.some(person => person.id === 'ajji' && person.locationId === 'home'));
+  assert.ok(!mondayMorning.some(person => ['ananya', 'meera', 'devika'].includes(person.id)));
+  const ananya = world.peopleAt('TUESDAY', 'MORNING', 'ananya', ['met-ananya']);
+  assert.equal(ananya.length, 1);
+  assert.equal(ananya[0].name, 'Ananya Rao');
+  assert.deepEqual(world.peopleAt('TUESDAY', 'MORNING', 'ananya', []), []);
+  const meera = world.peopleAt('THURSDAY', 'EVENING', 'tea', ['met-meera']);
+  assert.equal(meera[0].id, 'meera');
+  const devika = world.peopleAt('SATURDAY', 'MORNING', 'square', ['returned-devika-folder']);
+  assert.equal(devika[0].id, 'devika');
+});
+
 test('every story beat has the required content', () => {
   assert.ok(ids.includes('arrival'), 'the opening beat must be named arrival');
   for (const [id, beat] of Object.entries(story)) {
