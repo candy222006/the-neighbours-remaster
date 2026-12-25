@@ -1618,3 +1618,18 @@ test('pharmacy is enterable from daily life and town map with wallet-checked bag
   assert.ok(registry.includes('Sahana Pharmacy'));
   assert.match(registry, /id: 'pharmacy'.*access: 'enterable'/);
 });
+
+
+test('arrival cutscene is integrated into the story renderer with a working skip path', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.match(main, /function startArrivalCutscene\(/);
+  assert.match(main, /playCutscene\(ARRIVAL_CUTSCENE/);
+  assert.match(main, /startArrivalCutscene\(\);/);
+  assert.match(main, /activeCutscene\.skip\(\)/);
+  assert.match(main, /arrival-cutscene-seen/);
+  assert.match(main, /id = 'cutscene-overlay'/);
+  assert.match(css, /\.cutscene-overlay/);
+  assert.match(css, /arrival-camera-drift/);
+  assert.match(css, /prefers-reduced-motion:reduce/);
+});
