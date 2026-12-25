@@ -22,8 +22,8 @@ import { getPersonalActivityEvent } from './world/personal-activities';
 import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
-import { canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type NeighbourHouseId } from './world/neighbour-homes';
-import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
+import { canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
+import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
 import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
 import { BAKERY_PRODUCTS, getBakeryProduct } from './world/bakery';
@@ -2440,7 +2440,7 @@ function renderNeighbourHomeExploration(): void {
   }
 }
 
-function performNeighbourHomeAction(action: import('./world/neighbour-homes').NeighbourHomeAction): void {
+function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   if (!activeNeighbourVisit) return;
   if (action === 'leave') { leaveNeighbourHomeVisit(); return; }
   const home = getNeighbourHome(activeNeighbourVisit.homeId);
@@ -2449,7 +2449,7 @@ function performNeighbourHomeAction(action: import('./world/neighbour-homes').Ne
   if (!home || !room || !hotspot) return;
   const actionFlag = ['neighbour-home-action', state.world.dayIndex, home.id, room.id, hotspot.id, action].join(':');
   if (state.flags.includes(actionFlag)) { toast('You have already done that today.'); return; }
-  const result = performNeighbourHomeAction(activeNeighbourVisit, room.id, hotspot.id, action);
+  const result = applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action);
   if (!result.ok) {
     toast(result.reason === 'already-done' ? 'You have already spent time on that here.' : 'That action is not available here.');
     return;
