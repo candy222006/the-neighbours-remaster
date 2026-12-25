@@ -19,7 +19,7 @@ test('town registry has unique stable IDs and identifies only the two implemente
   assert.equal(new Set(ids).size, ids.length);
   assert.deepEqual(places.getEnterableTownLocations().map(place => place.id), ['provision', 'tea', 'bakery']);
   assert.equal(places.getTownLocation('home').access, 'scene-only');
-  assert.equal(places.getTownLocation('bakery'), undefined);
+  assert.equal(places.getTownLocation('bakery').access, 'enterable');
   assert.equal(places.isKnownTownLocation('lake'), true);
   assert.equal(places.isKnownTownLocation('bakery'), false);
 });
