@@ -699,14 +699,24 @@ function openAnanyaArc(event: AnanyaArcEvent): void {
     button.className = 'choice-button';
     button.textContent = choice.label;
     button.addEventListener('click', () => {
-      state.history.push('Ananya — ' + event.title + ': ' + event.text);
-      state.history.push('You chose: ' + choice.label);
-      applyChoiceEffects(state, choice.effects);
-      if (!state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
-      state.world = advanceWorldTime(state.world);
-      $('#ananya-arc-modal').hidden = true;
-      save(true);
-      renderDailyLife();
+      choices.innerHTML = '';
+      $('#ananya-arc-text').textContent = event.text + '\\n\\nAnanya: ' + choice.response;
+      const continueButton = document.createElement('button');
+      continueButton.type = 'button';
+      continueButton.className = 'choice-button';
+      continueButton.textContent = 'CONTINUE';
+      continueButton.addEventListener('click', () => {
+        state.history.push('Ananya — ' + event.title + ': ' + event.text);
+        state.history.push('You chose: ' + choice.label);
+        state.history.push('Ananya: ' + choice.response);
+        applyChoiceEffects(state, choice.effects);
+        if (!state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
+        state.world = advanceWorldTime(state.world);
+        $('#ananya-arc-modal').hidden = true;
+        save(true);
+        renderDailyLife();
+      });
+      choices.append(continueButton);
     });
     choices.append(button);
   }
