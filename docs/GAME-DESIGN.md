@@ -76,6 +76,24 @@ Contemporary, grounded, warm and observant. Mature without relying on melodrama.
 
 English is the main language. Kannada appears occasionally and naturally, especially in local interactions and familiar banter. Older tea-stall regulars may speak mostly Kannada when context makes that believable. Main characters code-switch sparingly and correctly.
 
+## Implemented daily-world systems
+
+The current daily-life loop divides each day into morning, afternoon, evening and night. Activities consume a period, while travel changes location and the LIFE panel shows authored NPC availability for the current period. This is a scheduled daily loop rather than continuous real-time simulation or free movement through a rendered 3D town.
+
+The in-game calendar starts on Monday, 8 June 2026. The first free-roam day is Monday, 15 June 2026. The calendar supports month navigation, selected-day details, daily weather and upcoming town events. Weather is deterministic and season-aware for the coastal setting; it is an authored in-game forecast, not a live weather feed.
+
+Recurring calendar events include the Monsoon Welcome Market, Lake Lights Evening, Independence Day, Teachers’ Day, Neighbourhood Service Day, Karnataka Rajyotsava, Kambala Weekend, Christmas Community Lunch and Republic Day. Festival days offer location-based activities and record completion by year.
+
+Candy’s personal-time activities include computer use, gaming, cooking, walking and calls with family. These are interactive narrative activities with choices and saved outcomes, not standalone embedded minigames.
+
+The journal records story moments, neighbour conversations, personal activities, daily activities, discoveries, purchases and festival participation. Entries are stored with each save slot and can be filtered by category.
+
+## Save and reading systems
+
+The game provides five independent local save slots. New games can use empty slots; overwriting an occupied slot requires a second confirmation. Autosave records meaningful progression to the active slot, and older single-save and version-eight slot data migrate without intentionally replacing another occupied slot.
+
+Dialogue settings include slow, normal, fast and instant text speeds. Previously read non-choice passages can be skipped automatically when the setting is enabled; scenes with choices and chapter endings remain interactive. Read-beat tracking is stored per slot, while reading preferences are stored globally on the device.
+
 ## Product requirements
 - Android-first, portrait-friendly interface.
 - Offline play as a core requirement.
