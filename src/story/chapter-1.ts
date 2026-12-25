@@ -1337,14 +1337,45 @@ export const chapterOneStory: Story = {
     "next": "saturday-end",
     "text": "Devika sets her cup down beside the sign-up sheet. 'I’ll send the rota tonight. If anyone wants to swap days, tell me before Monday.' Ananya groans theatrically. 'ಇವತ್ತು Saturday. Please don't say Monday yet.' Meera laughs into her tea. Devika's expression barely changes, but the corner of her mouth lifts. 'That is precisely why I’m saying it now.' The conversation drifts to ordinary plans for the rest of the weekend."
   },
-  "sunday-family-chat": {
+    "sunday-family-chat": {
+    "speaker": "Saraswathi",
+    "background": "green-path",
+    "effect": "breeze",
+    "day": "SUNDAY",
+    "period": "LATE MORNING",
+    "text": `She walks a little ahead, then waits when the path narrows. 'ನಿಧಾನವಾಗಿ ಬಾ. ಇಲ್ಲಿ ಕಲ್ಲು ಜಾರಬಹುದು.' Ajja points towards the far bank, where a small tea cart is being set up. They disagree about whether it has always been there. 'Last year ಇರಲಿಲ್ಲ,' Ajji says. 'ಇತ್ತು, ನೀನು ಗಮನ ಕೊಡಲಿಲ್ಲ,' he replies. Their argument is so familiar that neither bothers to look at the other. At the next bend, the path opens towards the water. Ajji adjusts the strap of her snack bag and asks whether we should sit for a while.`,
+    "choices": [
+      { "label": "Ask Ajja about the changes he has noticed around the lake.", "next": "sunday-family-changes" },
+      { "label": "Go with Ajji to see what the tea cart is serving.", "next": "sunday-family-tea" },
+      { "label": "Let them talk and walk beside them quietly.", "next": "sunday-family-listen" }
+    ]
+  },
+  "sunday-family-changes": {
+    "speaker": "Srinivasa",
+    "background": "green-path",
+    "effect": "breeze",
+    "day": "SUNDAY",
+    "period": "LATE MORNING",
+    "next": "sunday-lakeside",
+    "text": `Ajja points across the water rather than answering immediately. A low stone step has been repaired near the reeds, and the path on the opposite bank looks wider than he remembers. 'ಇದು ಹೊಸದು. ಮೊದಲು ಮಳೆ ಬಂದರೆ ಇಲ್ಲಿ ನೀರು ನಿಂತುಕೊಳ್ಳುತ್ತಿತ್ತು.' He explains that residents asked the local council to clear the blocked drain after several monsoon seasons. It was not a grand project: a few complaints, a site visit, and a repair that took longer than anyone expected. I ask whether he misses the older, quieter version of the place. 'ಸ್ವಲ್ಪ. But people use it more now. A place should belong to the people who live around it.' He does not sound entirely convinced by his own answer. Then he points out a familiar tree and tells me it has survived two storms that brought down younger ones nearby.`
+  },
+  "sunday-family-tea": {
     "speaker": "Saraswathi",
     "background": "green-path",
     "effect": "breeze",
     "day": "SUNDAY",
     "period": "LATE MORNING",
     "next": "sunday-lakeside",
-    "text": "She walks a little ahead, then waits when the path narrows. 'ನಿಧಾನವಾಗಿ ಬಾ. ಇಲ್ಲಿ ಕಲ್ಲು ಜಾರಬಹುದು.' Ajja points towards the far bank, where a small tea cart is being set up. They disagree about whether it has always been there. 'Last year ಇರಲಿಲ್ಲ,' Ajji says. 'ಇತ್ತು, ನೀನು ಗಮನ ಕೊಡಲಿಲ್ಲ,' he replies. Their argument is so familiar that neither of them bothers to look at the other."
+    "text": `The cart has tea, coffee and a tin of small banana fritters. Ajji asks for three teas, then changes one to coffee because Ajja has been complaining about the strength of tea all week. The vendor recognises them and asks whether the house repairs are finally finished. 'ಅಯ್ಯೋ, ಇನ್ನೂ ಸ್ವಲ್ಪ ಕೆಲಸ ಇದೆ,' Ajji says. Their conversation moves through a leaking tap, a cousin visiting next month and the price of coconuts. I stand beside the cart holding the paper cups while Ajja searches for exact change. He eventually gives the vendor a note and waves away the coins. 'Keep it. Next time you can charge me correctly.' Ajji gives him a look that suggests this is not how exact change works. We carry the drinks towards the shade, careful not to spill them.`
+  },
+  "sunday-family-listen": {
+    "speaker": "Narration",
+    "background": "green-path",
+    "effect": "breeze",
+    "day": "SUNDAY",
+    "period": "LATE MORNING",
+    "next": "sunday-lakeside",
+    "text": `I walk between them while their conversation wanders. Ajji asks whether the neighbour near the old bus stop has found someone to repair the gate. Ajja says he offered to look at it, but she insists on finding a professional. They disagree about whether the gate is actually broken or simply difficult to close. Neither asks me to take a side. Their voices rise and fall with the path, sometimes slipping into Kannada too quickly for me to follow every word. I catch the names, the occasional complaint and the familiar rhythm of two people who have had this conversation in several different forms. When they finally notice I have fallen a step behind, Ajja slows down without announcing it.`
   },
   "sunday-solo-stop": {
     "speaker": "Narration",
@@ -1352,8 +1383,39 @@ export const chapterOneStory: Story = {
     "effect": "breeze",
     "day": "SUNDAY",
     "period": "LATE MORNING",
+    "text": `I take the last stretch alone. The path is damp under the trees, and the occasional sound of a bicycle bell carries from behind. At the water, a fisherman is untangling a line while two walkers compare the weather forecast on a phone. Nobody pays me much attention. I find that oddly comforting; I can be part of the morning without needing to join every conversation. The bank curves in two directions, one towards the reeds and another towards a row of old trees. I have enough time to take either route.`,
+    "choices": [
+      { "label": "Follow the path beside the reeds and watch the water.", "next": "sunday-solo-reeds" },
+      { "label": "Stay near the old trees and observe the morning walkers.", "next": "sunday-solo-walkers" },
+      { "label": "Find a quiet place to sit and leave the phone in your pocket.", "next": "sunday-solo-quiet" }
+    ]
+  },
+  "sunday-solo-reeds": {
+    "speaker": "Narration",
+    "background": "green-path",
+    "effect": "breeze",
+    "day": "SUNDAY",
+    "period": "LATE MORNING",
     "next": "sunday-lakeside",
-    "text": "I take the last stretch alone. The path is damp under the trees, and the occasional sound of a bicycle bell carries from behind. At the water, a fisherman is untangling a line while two walkers compare the weather forecast on a phone. Nobody pays me much attention. I find that oddly comforting; I can be part of the morning without needing to join every conversation."
+    "text": `The path narrows beside the reeds. A dragonfly hovers above the water, then darts away when a small fish breaks the surface. I stop near a rough wooden post where someone has tied a faded strip of cloth. It might be a marker for the fishing nets; I cannot tell. Further along, an older man rinses mud from a pair of sandals and nods when he notices me looking. We exchange the kind of greeting that asks for nothing more. The lake is not silent, exactly. There are insects in the grass, distant traffic beyond the trees and water touching the bank in small, irregular movements. I follow the curve until the reeds thin out.`
+  },
+  "sunday-solo-walkers": {
+    "speaker": "Narration",
+    "background": "green-path",
+    "effect": "breeze",
+    "day": "SUNDAY",
+    "period": "LATE MORNING",
+    "next": "sunday-lakeside",
+    "text": `The old trees cast a broken pattern of shade across the path. Two women walk side by side, discussing a school timetable; a man jogs past them, slows down to answer a call and then gives up pretending he is still exercising. Near a bench, a child tries to convince his father that a fallen branch is a walking stick worth keeping. Nobody seems to be performing a perfect Sunday morning. They are simply using the place in their own ways. I sit on the far end of the bench for a minute, leaving enough room between myself and the family. Their small argument about the branch follows them down the path, and I continue towards the water.`
+  },
+  "sunday-solo-quiet": {
+    "speaker": "Narration",
+    "background": "green-path",
+    "effect": "breeze",
+    "day": "SUNDAY",
+    "period": "LATE MORNING",
+    "next": "sunday-lakeside",
+    "text": `I choose a low stone wall beneath the trees and sit with my hands resting on my knees. My phone stays in my pocket. At first I keep noticing the things I could check: messages, the time, the weather, whatever has accumulated since breakfast. Then the list loses its urgency. A cyclist passes twice, which probably means he has taken the loop around the far bank. Somewhere behind me, a steel tumbler clinks against a railing. I do not feel transformed by the quiet, and there is no sudden answer waiting in it. It is just a little space in the morning that belongs to nobody in particular.`
   },
   "thursday-devika-work": {
     speaker: "Devika",
