@@ -13,7 +13,7 @@ import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-mot
 import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
-import { getFamilyCharacterArcEvent } from './story/arcs/family';
+import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getDailySocialExchange } from './world/social-dialogue';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
@@ -2863,12 +2863,7 @@ function openPersonalActivity(event: PersonalActivityEvent): void {
     button.textContent = choice.label;
     button.addEventListener('click', () => {
       if (event.id === 'family-call') {
-        const familyCharacter = choice.flag === 'personal-call-lakshmi' ? 'lakshmi'
-          : choice.flag === 'personal-call-nandini' ? 'nandini'
-          : null;
-        const familyArc = familyCharacter
-          ? getFamilyCharacterArcEvent(familyCharacter, state.flags, state.world.week)
-          : null;
+        const familyArc = getFamilyCallArcEvent(choice.flag, state.flags, state.world.week);
         if (familyArc) {
           $('#personal-activity-modal').hidden = true;
           openCharacterArc(familyArc);

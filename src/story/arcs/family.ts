@@ -225,3 +225,22 @@ export function getFamilyCharacterArcEvent(
 function has(flags: string[], flag: string): boolean {
   return flags.includes(flag);
 }
+
+/**
+ * Resolves a family-call choice to the continuing story, if that family member
+ * has an active multi-week arc. Raghav and Arjun intentionally remain short
+ * supporting calls and therefore resolve to null.
+ */
+export function getFamilyCallArcEvent(
+  choiceFlag: string,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  if (choiceFlag === 'personal-call-lakshmi') {
+    return getFamilyCharacterArcEvent('lakshmi', flags, week);
+  }
+  if (choiceFlag === 'personal-call-nandini') {
+    return getFamilyCharacterArcEvent('nandini', flags, week);
+  }
+  return null;
+}
