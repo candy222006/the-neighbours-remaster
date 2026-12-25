@@ -126,7 +126,7 @@ const ananyaHome: NeighbourHome = {
           label: 'The sofa',
           description:
             'The natural place for a longer conversation when the family has time.',
-          actions: ['sit']
+          actions: ['sit', 'talk']
         }
       ]
     },
@@ -315,7 +315,7 @@ const devikaHome: NeighbourHome = {
       'The room is quiet and orderly. Books occupy a full wall, while a few personal objects and a comfortable chair keep the space from feeling like a waiting room.',
       [
         hotspot('library-shelves', 'The bookshelves', 'Legal references sit alongside novels, essays and books that have clearly been read more than once.', ['look', 'browse']),
-        hotspot('reading-chair', 'The reading chair', 'A neatly placed throw rests over the arm. The chair is angled towards the light rather than the television.', ['sit']),
+        hotspot('reading-chair', 'The reading chair', 'A neatly placed throw rests over the arm. The chair is angled towards the light rather than the television.', ['sit', 'talk']),
         hotspot('framed-print', 'The framed print', 'A restrained print hangs above a low cabinet. Its placement feels deliberate, not decorative for its own sake.', ['look'])
       ]),
     room('dining-area', 'Dining area', 'invitation',
