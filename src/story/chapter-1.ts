@@ -1354,7 +1354,8 @@ export const chapterOneStory: Story = {
       {
         "label": "Offer to carry the remaining tools back.",
         "next": "saturday-team-tools", "effects": [{ "character": "meera", "changes": { "familiarity": 1 }, "memory": "Candy helped carry the tools after the planting work.", "flag": "saturday-contribution-tools" }]
-      }
+      },
+      { label: 'Ask how the group will keep the corner cared for after today.', next: 'saturday-team-maintenance' }
     ]
   },
   "saturday-team-rota": {
@@ -1840,4 +1841,43 @@ export const chapterOneStory: Story = {
     text: `The call ends in the usual disorder: somebody forgets to say goodbye, somebody else remembers one last thing, and Ajji insists that everyone should visit when they can. Ajja returns the phone to the table. “There. Whole family accounted for.” I sit with them for another minute while the radio continues in the background. The house feels connected to the one I left, not separated from it.`
   },
 
+  'saturday-team-maintenance': {
+    speaker: 'Narration',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'LATE MORNING',
+    text: `I look at the new plants, the tools and the people already beginning to drift towards the tea stall. “What happens after today?” I ask. “Who makes sure this does not look exactly the same in two weeks?” Ananya wipes soil from her fingers. “The design can make it easier, but it cannot make people care. If the path is awkward or the plants are in the way, nobody will use the space properly.” Meera lifts the camera strap off her shoulder. “I can take another set of photographs next month. Not to prove that everything is perfect. Just to show what changed and what did not.” Devika folds the rota once, then opens it again to check the names. “And the schedule only works if people tell us when they cannot make it. Silence is not a substitute for volunteering.” A resident nearby says the group is making a simple garden sound like a municipal department. Ananya laughs. “It is a garden. It is also six households, three opinions and one tap that leaks.” The others laugh with her. Nobody has solved the future. They have made it a little easier to talk about.`,
+    choices: [
+      { label: 'Agree with Ananya that the space has to be practical to use.', next: 'saturday-team-maintenance-ananya', effects: [{ character: 'ananya', changes: { respect: 1 }, memory: 'Candy agreed with Ananya that good design must work in everyday use.' }] },
+      { label: 'Support Meera documenting changes without making the place look staged.', next: 'saturday-team-maintenance-meera', effects: [{ character: 'meera', changes: { trust: 1 }, memory: 'Candy supported Meera’s honest record of how the neighbourhood changes.' }] },
+      { label: 'Tell Devika the rota is only fair if people can be honest about availability.', next: 'saturday-team-maintenance-devika', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy supported Devika’s practical approach to shared responsibility.' }] }
+    ]
+  },
+
+  'saturday-team-maintenance-ananya': {
+    speaker: 'Ananya',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'LATE MORNING',
+    next: 'saturday-tea',
+    text: `“Exactly. A bench that nobody can reach is just an expensive object,” Ananya says. She points towards the turn beside the rain tree. “I want people to be able to sit here without blocking someone who is walking through. And I want the plants to survive without somebody having to become a full-time gardener.” She looks at the layout again, then at the residents. “We can make the place nicer. We cannot make everyone use it in the same way. That is not the goal.” She asks me whether I think the bench should face the lane or the green edge. I tell her I would rather sit where I can see both. “That is an irritatingly reasonable answer,” she says, smiling. “I will have to draw it again.”`
+  },
+
+  'saturday-team-maintenance-meera': {
+    speaker: 'Meera',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'LATE MORNING',
+    next: 'saturday-tea',
+    text: `“I do not want a before-and-after picture where the after looks like a brochure,” Meera says. “If the plants grow unevenly, that is what I want to photograph. If somebody leaves a watering can beside the bench, that belongs in the picture too.” She checks the camera battery and slips it into the side pocket. “The place should still look like people live around it.” She asks whether I would recognise the corner in a photograph six months from now. I say probably, but the tree will give it away before the bench does. “Good,” she says. “Then I will make sure the tree gets a proper portrait.”`
+  },
+
+  'saturday-team-maintenance-devika': {
+    speaker: 'Devika',
+    background: 'town-square',
+    day: 'SATURDAY',
+    period: 'LATE MORNING',
+    next: 'saturday-tea',
+    text: `Devika nods. “That is the part people avoid saying. They agree to help because everyone is standing here and it feels easy to say yes. Then Monday arrives.” She does not sound cynical. She sounds like someone who has seen a plan fail for a very ordinary reason. “I would rather have three people volunteer for one day each than ten people promise to do everything.” She writes a small note at the bottom of the rota: if someone cannot make their turn, they should tell the group early. “It is not a punishment. It is just information the others need.” She hands me the sheet to hold while she takes a photograph of it. “There. Now the paper has a record of what we actually agreed.”`
+  },
 };
