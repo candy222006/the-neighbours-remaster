@@ -71,6 +71,8 @@ test('Ananya’s free-roam storyline remembers earlier choices and reaches disti
   const boundaryEnding = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-crossed-boundary'], { ...stats, trust: 0, respect: 0 });
   assert.equal(boundaryEnding.ending, 'cordial-distance');
   assert.ok(boundaryEnding.choices.some(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-apologised')));
+  const repairedEnding = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-crossed-boundary'], { ...stats, respect: 3 });
+  assert.equal(repairedEnding.ending, 'repaired-boundary');
   assert.equal(arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-complete'], stats), null);
 });
 
