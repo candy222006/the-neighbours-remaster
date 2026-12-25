@@ -134,7 +134,7 @@ test('the People directory includes the four younger residents and uses placehol
 test('home-based story moments are reachable from inside the neighbour-home explorer', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /id="neighbour-home-story"/);
-  assert.match(main, /const storyEvent = getCharacterArcEvent\(day, period, home\.locationId/);
+  assert.match(main, /const storyEvent = homeLocationId \? getCharacterArcEvent\(day, period, homeLocationId/);
   assert.match(main, /storyButton\.addEventListener\('click', \(\) => openCharacterArc\(storyEvent\)\)/);
   assert.match(main, /if \(activeNeighbourVisit\) renderNeighbourHomeExploration\(\)/);
 });
