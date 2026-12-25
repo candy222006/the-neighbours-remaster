@@ -30,19 +30,19 @@ export function getAnanyaWeekFive(c: ArcContext): AnanyaEvent | null {
 
   if (!has(f, 'ananya-ch1-w5-garden-complete')) {
     if (!sceneReady(c, 5, 'FRIDAY', 'MORNING', 'ananya')) return null;
-    const callback = has(f, 'ananya-ch1-w4-hobby')
-      ? 'She is finishing the embroidery, a small blue cloth folded over her knee.'
+    const scene = has(f, 'ananya-ch1-w4-hobby')
+      ? 'The embroidery is finished. The little yellow sun sits above a crooked blue line. Ananya turns it over in her hands. “I used to make these for my sister. She still has one that looks like a potato wearing a crown.” She laughs, then folds the cloth carefully and puts it away.'
       : has(f, 'ananya-ch1-w4-free-time')
-        ? 'A second-hand book rests beside her tea. “I went to the bookshop. I bought the ridiculous notebook too.”'
+        ? 'A second-hand book and a ridiculous yellow notebook rest beside her tea. “I went to the bookshop. I bought the notebook too. I have written exactly one thing in it: ‘Do not buy more notebooks.’” She looks pleased with herself.'
         : has(f, 'ananya-ch1-w4-time')
-          ? '“You were right to leave me to the school run. I was late anyway, but at least I was late for the right reason.”'
-          : 'The little paper model from the school project is drying on the veranda rail.';
+          ? 'The veranda is busy with school things. Ananya is sorting two bags while a voice message plays from the family group. “I was late anyway,” she says, “but at least I was late for the right reason. They got to finish the bridge before class.”'
+          : 'The little paper model from the school project is drying on the veranda rail. Ananya checks the bridge with one finger. “It survived the night. I am beginning to think the children are better engineers than the contractor.”';
     return makeEvent(
       'ananya-ch1-w5-garden',
       'The conversation we do not have to rush',
       'ananya',
       'ananya-ch1-w5-garden-complete',
-      'Ananya is sitting on the veranda step, one foot tucked beneath her. The garden is quiet except for a pressure cooker whistle from somewhere down the lane. ' + callback + '\n\nAnanya: “The square is nearly done. I thought I would be relieved. Instead I keep noticing little things I want to change.”\nYou: “That sounds like you.”\nAnanya: “Careful. I might take that as a compliment.”\n\nShe laughs, then looks at you properly. “You have been around for a few weeks now. I know what you think about the tree and the paving. I know you make jokes when you are not sure what to say. I do not know much about what you want from being here.”\n\nA pause. She folds the cloth in her lap. “And I should say this plainly. I am married. My husband is away more than either of us would like, but he is not a blank space in my life. The children are not background noise. I can enjoy talking to you and still have a life I am responsible for.”',
+      'Ananya is sitting on the veranda step, one foot tucked beneath her. The garden is quiet except for a pressure cooker whistle from somewhere down the lane. ' + scene + '\n\nAnanya: “The square is nearly done. I thought I would be relieved. Instead I keep noticing little things I want to change.”\nYou: “That sounds like you.”\nAnanya: “Careful. I might take that as a compliment.”\n\nShe laughs, then looks at you properly. “You have been around for a few weeks now. I know what you think about the tree and the paving. I know you make jokes when you are not sure what to say. I do not know much about what you want from being here.”\n\nA pause. She folds the cloth in her lap. “And I should say this plainly. I am married. My husband is away more than either of us would like, but he is not a blank space in my life. The children are not background noise. I can enjoy talking to you and still have a life I am responsible for.”',
       [
         makeChoice('Tell her you enjoy her company, and you do not expect anything from her.', '“That is a kind answer. I enjoy your company too. I do not want either of us to make promises just because a conversation feels good.”', { trust: 1, respect: 1, affection: 1 }, 'Candy acknowledged his warmth toward Ananya without asking her to cross a boundary.', 'ananya-ch1-warmth-respected'),
         makeChoice('Admit there is a spark, but leave the next step entirely to her and her own life.', 'She looks at you for a long moment. “I have felt it sometimes. I am not going to pretend otherwise. But I need to understand my own marriage honestly, without turning you into an escape hatch. If that ever changes, it has to be because I have dealt with my life first.”', { chemistry: 1, trust: 1, respect: 1 }, 'Candy and Ananya acknowledged a mutual spark while keeping her marriage and choices intact.', 'ananya-ch1-mutual-spark'),
