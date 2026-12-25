@@ -241,7 +241,9 @@ function renderPhoneTabs(): void {
     { id: 'feed', label: 'NEIGHBOURHOOD' },
     { id: 'contacts', label: 'CONTACTS' },
     { id: 'calendar', label: 'CALENDAR' },
-    { id: 'notifications', label: 'ALERTS' }
+    { id: 'notifications', label: 'ALERTS' },
+    { id: 'camera', label: 'CAMERA' },
+    { id: 'gallery', label: 'GALLERY' }
   ] as const;
   for (const tab of definitions) {
     const button = document.createElement('button');
@@ -264,6 +266,8 @@ function renderPhone(): void {
   $('#phone-contacts-view').hidden = activePhoneTab !== 'contacts';
   $('#phone-calendar-view').hidden = activePhoneTab !== 'calendar';
   $('#phone-notifications-view').hidden = activePhoneTab !== 'notifications';
+  $('#phone-camera-view').hidden = activePhoneTab !== 'camera';
+  $('#phone-gallery-view').hidden = activePhoneTab !== 'gallery';
   const footer = $('#phone-footer-note');
 
   if (activePhoneTab === 'messages') {
@@ -307,9 +311,15 @@ function renderPhone(): void {
   } else if (activePhoneTab === 'calendar') {
     footer.textContent = 'TOWN RHYTHM · PEOPLE AND PLACES BY DAY';
     renderPhoneCalendar();
-  } else {
+  } else if (activePhoneTab === 'notifications') {
     footer.textContent = 'NEW MESSAGES, POSTS AND STORY UPDATES';
     renderPhoneNotifications();
+  } else if (activePhoneTab === 'camera') {
+    footer.textContent = 'CAMERA · SAVE A MOMENT FROM THE CURRENT PLACE';
+    renderPhoneCamera();
+  } else {
+    footer.textContent = 'GALLERY · MOMENTS YOU HAVE SAVED';
+    renderPhoneGallery();
   }
   updatePhoneBadge();
 }
@@ -424,6 +434,97 @@ function renderNeighbourhoodFeed(): void {
     container.append(card);
   }
 }
+type PhonePhotoContext = { id: string; background: string; title: string; caption: string };
+function getCurrentPhonePhotoContext(): PhonePhotoContext {
+  const beat = story[state.beatId];
+  const place = townLocations.find(item => item.id === state.world.locationId);
+  const background = state.mode === 'free-roam' ? (place?.backgrounds[0] ?? beat.background) : beat.background;
+  const title = state.mode === 'free-roam' ? (place?.name ?? beat.title) : beat.title;
+  const caption = state.mode === 'free-roam'
+    ? 'A small moment at ' + title + '.'
+    : 'A moment from ' + title + '.';
+  const id = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex + '-' + background;
+  return { id, background, title, caption };
+}
+function getPhonePhotoFlag(context: PhonePhotoContext): string {
+  return 'phone-photo:' + context.id + ':' + context.background + ':' + encodeURIComponent(context.title) + ':' + encodeURIComponent(context.caption);
+}
+function renderPhoneCamera(): void {
+  const container = $('#phone-camera-content');
+  container.innerHTML = '';
+  const context = getCurrentPhonePhotoContext();
+  const preview = document.createElement('div');
+  preview.className = 'phone-camera-preview scene-' + context.background;
+  const label = document.createElement('span');
+  label.textContent = 'LIVE VIEW · ' + context.title.toUpperCase();
+  preview.append(label);
+  const capture = document.createElement('button');
+  capture.type = 'button';
+  capture.className = 'phone-camera-capture';
+  const alreadyCaptured = state.flags.includes(getPhonePhotoFlag(context));
+  capture.textContent = alreadyCaptured ? 'PHOTO SAVED FOR THIS MOMENT' : 'TAKE PHOTO';
+  capture.disabled = alreadyCaptured;
+  capture.addEventListener('click', capturePhonePhoto);
+  container.append(preview, capture);
+  const note = document.createElement('p');
+  note.textContent = 'The camera saves a small memory of the place and moment you are currently in.';
+  container.append(note);
+}
+function capturePhonePhoto(): void {
+  const context = getCurrentPhonePhotoContext();
+  const flag = getPhonePhotoFlag(context);
+  if (state.flags.includes(flag)) {
+    toast('You have already saved this moment.');
+    return;
+  }
+  state.flags.push(flag);
+  state.history.push('Phone camera — Saved a photo of ' + context.title + '.');
+  recordJournalEntry('discovery', 'Photo saved · ' + context.title, context.caption);
+  save(true);
+  renderPhone();
+  toast('Photo saved to your gallery.');
+}
+function renderPhoneGallery(): void {
+  const container = $('#phone-gallery-content');
+  container.innerHTML = '';
+  const photos = state.flags.filter(flag => flag.startsWith('phone-photo:')).map(flag => {
+    const parts = flag.split(':');
+    return {
+      id: parts[1] ?? '',
+      background: parts[2] ?? 'arrival',
+      title: decodeURIComponent(parts[3] ?? 'Saved moment'),
+      caption: decodeURIComponent(parts[4] ?? '')
+    };
+  });
+  const heading = document.createElement('h3');
+  heading.textContent = 'Saved moments';
+  container.append(heading);
+  if (!photos.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = 'Your gallery is empty. Open Camera somewhere in town and save a moment to keep it here.';
+    container.append(empty);
+    return;
+  }
+  const grid = document.createElement('div');
+  grid.className = 'phone-gallery-grid';
+  for (const photo of photos) {
+    const card = document.createElement('article');
+    card.className = 'phone-gallery-card';
+    const image = document.createElement('div');
+    image.className = 'phone-gallery-image scene-' + photo.background;
+    const title = document.createElement('strong');
+    title.textContent = photo.title;
+    const caption = document.createElement('p');
+    caption.textContent = photo.caption;
+    const date = document.createElement('small');
+    date.textContent = 'WEEK ' + photo.id.split('-')[0] + ' · SAVED MOMENT';
+    card.append(image, title, caption, date);
+    grid.append(card);
+  }
+  container.append(grid);
+}
+
 function renderPhoneCalendar(): void {
   const container = $('#phone-calendar-content');
   container.innerHTML = '';
