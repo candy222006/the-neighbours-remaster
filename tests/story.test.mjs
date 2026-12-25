@@ -496,6 +496,70 @@ test('save system migrates previous versions and older slots to version nine', a
 });
 
 
+test('the in-game calendar follows the story and free-roam dates', async () => {
+  const source = await readFile(new URL('../src/world/calendar.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const calendar = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const weekOne = calendar.getWorldDate({ dayIndex: 0, week: 1, periodIndex: 0, locationId: 'home', started: false });
+  const weekTwo = calendar.getWorldDate({ dayIndex: 7, week: 2, periodIndex: 0, locationId: 'home', started: true });
+  assert.equal(calendar.formatWorldDate(weekOne), 'Monday, 8 June 2026');
+  assert.equal(calendar.formatWorldDate(weekTwo), 'Monday, 15 June 2026');
+  assert.deepEqual(calendar.getWeatherForDate(weekTwo), calendar.getWeatherForDate(new Date(2026, 5, 15)));
+  assert.ok(calendar.getWeatherForDate(weekTwo).temperature >= 26);
+  assert.ok(calendar.getWeatherForDate(weekTwo).temperature <= 34);
+  assert.equal(calendar.getFestivalsForDate(new Date(2026, 5, 20))[0].id, 'monsoon-market');
+  assert.equal(calendar.getFestivalsForDate(new Date(2026, 5, 21))[0].id, 'lake-lights');
+  assert.equal(calendar.getUpcomingFestivals(weekTwo, 2)[0].festival.id, 'monsoon-market');
+  assert.ok(calendar.TOWN_FESTIVALS.some(festival => festival.id === 'rajyotsava'));
+  assert.ok(calendar.TOWN_FESTIVALS.some(festival => festival.id === 'kambala-weekend'));
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /dayIndex: 7, week: 2, started: true/);
+});
+
+test('festival activities have choices and year-specific completion flags', async () => {
+  const source = await readFile(new URL('../src/world/calendar.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const calendar = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const festival = calendar.TOWN_FESTIVALS.find(item => item.id === 'rajyotsava');
+  const event = calendar.getFestivalActivityEvent(festival, 2026);
+  assert.equal(event.completeFlag, 'festival-rajyotsava-2026-visited');
+  assert.match(event.title, /Karnataka Rajyotsava/);
+  assert.ok(event.choices.length >= 3);
+  assert.ok(event.choices.every(choice => choice.response.length > 35 && choice.flag.startsWith('festival-rajyotsava-')));
+});
+
+test('weather and festival banners are wired into daily life and the calendar', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getWeatherForDate\(currentDate\)/);
+  assert.match(main, /getFestivalsForDate\(currentDate\)/);
+  assert.match(main, /getFestivalActivityEvent\(festival, currentDate\.getFullYear\(\)\)/);
+  assert.match(main, /id="daily-weather-card"/);
+  assert.match(main, /id="daily-festival-banner"/);
+  assert.match(main, /id="calendar-modal"/);
+  assert.match(main, /id="calendar-grid"/);
+  assert.match(main, /id="calendar-upcoming"/);
+});
+
+test('journal entries persist story choices, people, personal activities and festivals', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /journal: JournalEntry\[\]/);
+  assert.match(main, /function recordJournalEntry\(/);
+  assert.match(main, /function renderJournal\(\): void/);
+  assert.match(main, /recordJournalEntry\('story'/);
+  assert.match(main, /recordJournalEntry\('people'/);
+  assert.match(main, /recordJournalEntry\('activity'/);
+  assert.match(main, /recordJournalEntry\(event\.completeFlag \? 'festival' : 'personal'/);
+  assert.match(main, /event\.completeFlag && !state\.flags\.includes\(event\.completeFlag\)/);
+  assert.match(main, /id="journal-modal"/);
+  assert.match(main, /id="journal-filter"/);
+  assert.match(main, /id="journal-entry-list"/);
+  assert.match(main, /state\.journal\.push\(entry\)/);
+});
+
 test('five save slots can load, copy current progress and require confirmation before overwriting', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /const SLOT_COUNT = 5/);
