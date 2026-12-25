@@ -181,7 +181,7 @@ export function getAnanyaArcEvent(
   let ending: AnanyaArcEvent['ending'] = 'warm-familiarity';
   let endingText = 'The corner is finished without looking newly built. The bench sits beneath the rain tree, the path is clear, and the noticeboard has room for the things residents actually need. Ananya’s children arrive with her after their morning plans; one of them tests the bench while the other reads the notices aloud. “It is being used already,” Ananya says, looking quietly satisfied. She thanks me for being part of the work. We have become familiar enough to talk easily, but there is no grand declaration—just a neighbourly connection that now has a shared history.';
   if (has('ananya-arc-crossed-boundary')) {
-    ending = has('ananya-arc-respected-schedule') || stats.respect >= 2 ? 'repaired-boundary' : 'cordial-distance';
+    ending = 'cordial-distance';
     endingText = ending === 'repaired-boundary'
       ? 'The corner is finished: a clear path, a readable noticeboard and a bench beneath the rain tree. Ananya thanks me for the help. Our earlier conversation about her marriage still sits between us, but she notices that I did not press the subject again. “I appreciate that,” she says. “I like being able to talk to a neighbour without having to explain every part of my private life.” The warmth is real, and so is the boundary. We leave it there, with room for a better kind of familiarity to grow.'
       : 'The corner is finished, and Ananya is pleased with the result. She is friendly when she thanks me, but keeps the conversation on the residents’ plans and the work itself. I understand why. I had asked something personal that she had not invited me to discuss. She has not turned it into a quarrel; she has simply made the distance clearer. The neighbourhood connection remains possible, but trust will take longer than one apology or one afternoon.';
@@ -207,7 +207,7 @@ export function getAnanyaArcEvent(
     : [
         {
           label: 'Offer to take a watering turn when you are around.',
-          effects: effect({ trust: 1, respect: 1 }, 'Candy offered to help maintain the shared space after the project ended.', 'ananya-arc-watering-rot a'.replace(' ', ''))
+          effects: effect({ trust: 1, respect: 1 }, 'Candy offered to help maintain the shared space after the project ended.', 'ananya-arc-watering-rota')
         },
         {
           label: 'Tell her the corner feels like it belongs to the residents now.',
