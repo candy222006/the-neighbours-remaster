@@ -102,6 +102,48 @@ Create these as connected views of this one property, not as independent redesig
 
 Additional angles and weather/time variants should be derived from these after the base set is visually consistent.
 
+## Existing interior source observations
+
+The repository already contains two interior source images for this home. They have now been visually inspected. Their visible details should be preserved if they are retained, but they do not by themselves prove the complete floor plan or room-to-room geography.
+
+### Existing living-room source — `bg02_grandparents_living_room.png`
+
+Observed fixed visual anchors:
+- Large timber-framed window on the left side of the composition, with patterned curtains and greenery outside.
+- Ceiling fan near the centre of the room.
+- Main wooden sofa against the rear wall, with matching wooden armchairs and light patterned covers.
+- Low wooden coffee table in the centre foreground.
+- Several framed family photographs arranged on the rear wall.
+- A small wooden side cabinet/console and devotional objects toward the left rear.
+- A wooden display cabinet on the right side.
+- A wide doorway/opening at the rear-right, leading to a brighter adjoining space with another window visible beyond it.
+
+Continuity implications:
+- Preserve the relative positions of the left window, rear family-photo wall, sofa, coffee table, display cabinet and rear-right opening in any matching camera view.
+- The rear-right opening is a real visual connection and must not be moved to another wall.
+- The exact destination of that opening is not established by this image alone. It may connect to the dining/hall circulation, but do not lock that adjacency until the house plan and source views are reconciled.
+
+### Existing kitchen source — `bg03_grandparents_kitchen.png`
+
+Observed fixed visual anchors:
+- L-shaped counter and dark countertop.
+- Sink and dish rack on the left counter, beneath large timber-framed windows.
+- Main cooking area on the rear counter, with a two-burner stove and cookware.
+- Stainless-steel storage jars and utensils along the rear wall.
+- Wooden lower cabinets and pale patterned wall tiles.
+- A small devotional niche/shelf high on the right side of the rear wall.
+- A broad opening/doorway at the right, with a covered exterior space and columns visible beyond.
+- The near edge of a wooden dining table appears in the lower-right foreground.
+
+Continuity implications:
+- Preserve the L-shaped counter, sink/window relationship, stove position, upper storage, devotional niche and right-side exterior opening.
+- The right-side opening visibly connects the kitchen to a covered outdoor area. The source does not prove whether that area is the rear veranda, a kitchen service veranda or another covered side passage. Keep the physical opening fixed and leave its formal room/yard identity unresolved until the exterior is inspected.
+- Do not add a refrigerator or service door to an invented wall just to satisfy the proposed plan; locate those only after the complete room layout is reconciled.
+
+## Existing-source reconciliation rule
+
+The room graph earlier in this document is a proposed layout. Where it conflicts with a visible feature in an existing source image, do not silently discard the image or force the plan. Record the conflict, preserve observed anchors, and revise the proposed plan only when the available views support a physically coherent solution. The living-room and kitchen sources remain **Reference / review pending** until the user approves their use.
+
 ## First-pass approval gates
 
 Before runtime integration, compare every view against this record and its approved references. Reject any image that changes the house's roof, floor count, door/window placement, garden boundaries, staircase, room adjacency or outdoor sightlines without a deliberate revision to this location record.
