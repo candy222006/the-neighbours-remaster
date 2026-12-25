@@ -3,20 +3,20 @@ import { has, makeChoice, makeEvent, sceneReady } from './shared';
 
 function outcome(c: ArcContext): { id: string; text: string } {
   const f = c.flags;
-  if ((has(f, 'ananya-ch1-pressed-romance') || has(f, 'ananya-ch1-w3-rushed')) && c.stats.respect < 3) {
-    return { id: 'distance', text: 'The square is busy when you arrive. Ananya is speaking with the residents, checking the last few details and making sure the children stay clear of the work area. She thanks you for coming, but keeps the conversation practical. “We got it finished. That matters.” She turns back to the noticeboard before the silence can become a question.' };
+  if (has(f, 'ananya-ch1-pressed-romance')) {
+    return { id: 'careful-distance', text: 'Ananya is warm with the residents and careful with you. She does not raise her voice or make the afternoon uncomfortable. When you greet her, she answers kindly, then turns back to her children. The boundary is clear, and she is not ready to make the conversation easier.' };
   }
-  if (has(f, 'ananya-ch1-boundary') && !has(f, 'ananya-ch1-boundary-respected')) {
-    return { id: 'careful-distance', text: 'Ananya is warm with the residents and careful with you. When you greet her, she answers kindly, then returns to her family. There is no scene, no public rebuke. The ease between you has simply not returned.' };
+  if (has(f, 'ananya-ch1-w3-rushed') && (c.stats.trust < 3 || c.stats.respect < 3)) {
+    return { id: 'distance', text: 'The square is busy when you arrive. Ananya is speaking with the residents, checking the last few details and keeping the children clear of the work area. She thanks you for coming, but keeps the conversation practical. “We got it finished. That matters.” She turns back to the noticeboard before the silence can become a question.' };
   }
   if (c.stats.trust <= 1 || c.stats.respect <= 1) {
     return { id: 'cordial', text: 'Ananya thanks you for the help you gave and introduces you to a resident who has a question about the noticeboard. You speak easily enough about the work. When her children call her over, she goes without looking back. You are neighbours who know each other; the rest is still unwritten.' };
   }
-  if (c.stats.trust >= 4 && c.stats.respect >= 4 && (has(f, 'ananya-ch1-w3-list-help') || has(f, 'ananya-ch1-w4-offer') || has(f, 'ananya-ch1-w3-drainage'))) {
-    return { id: 'trusted-neighbour', text: 'Ananya asks you to stay for a moment after the residents leave. “I am going to ask you something terribly ordinary. Would you take one watering turn when I am away next week? I trust you not to turn it into a grand project.” She hands you the spare key to the tap cabinet, then calls her daughter over to show you the paper waterfall. The invitation is small, practical and unmistakably personal.' };
-  }
   if (c.stats.trust >= 3 && c.stats.respect >= 3 && c.stats.familiarity >= 3 && has(f, 'ananya-ch1-mutual-spark')) {
     return { id: 'unresolved-spark', text: 'Ananya stands beside the rain tree after the others have gone. For a moment neither of you fills the quiet. “I like talking to you,” she says. “And I know there are things I need to be honest with myself about. I will not make a secret of my marriage, and I will not ask you to wait for an answer I do not have.” Her fingers brush the edge of the folded drawing. “For now, let us not pretend this is simpler than it is.”' };
+  }
+  if (c.stats.trust >= 4 && c.stats.respect >= 4 && (has(f, 'ananya-ch1-w3-list-help') || has(f, 'ananya-ch1-w4-offer') || has(f, 'ananya-ch1-w3-drainage'))) {
+    return { id: 'trusted-neighbour', text: 'Ananya asks you to stay for a moment after the residents leave. “I am going to ask you something terribly ordinary. Would you take one watering turn when I am away next week? I trust you not to turn it into a grand project.” She hands you the spare key to the tap cabinet, then calls her daughter over to show you the paper waterfall. The invitation is small, practical and unmistakably personal.' };
   }
   if (c.stats.trust >= 2 && c.stats.respect >= 3 && c.stats.familiarity >= 3) {
     return { id: 'warm-neighbour', text: 'The children have claimed the bench, the older residents have claimed the shade, and Ananya is trying to stop a paper notice from peeling at one corner. “You have become part of the furniture,” she says. “Not the ugly furniture. The useful kind.” She smiles, then calls her daughter over to help with the noticeboard. There is ease between you now, built from small days rather than one grand moment.' };
@@ -29,7 +29,7 @@ export function getAnanyaWeekFive(c: ArcContext): AnanyaEvent | null {
   if (!has(f, 'ananya-ch1-w4-tea-complete') || has(f, 'ananya-ch1-complete')) return null;
 
   if (!has(f, 'ananya-ch1-w5-garden-complete')) {
-    if (!sceneReady(c, 5, 'THURSDAY', 'MORNING', 'ananya')) return null;
+    if (!sceneReady(c, 5, 'FRIDAY', 'MORNING', 'ananya')) return null;
     const callback = has(f, 'ananya-ch1-w4-hobby')
       ? 'She is finishing the embroidery, a small blue cloth folded over her knee.'
       : has(f, 'ananya-ch1-w4-free-time')
