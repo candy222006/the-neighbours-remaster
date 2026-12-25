@@ -1649,3 +1649,17 @@ test('morning market is an enterable open-air destination with vendors and bag p
   assert.ok(registry.includes('Morning market'));
   assert.match(registry, /id: 'market'.*access: 'enterable'/);
 });
+
+
+test('Ananya first meeting uses the cutscene player for staged character movement', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.match(main, /function startAnanyaFirstMeetingCutscene\(/);
+  assert.match(main, /state\.beatId !== 'tuesday-ananya-open'/);
+  assert.match(main, /playCutscene\(ANANYA_FIRST_MEETING_CUTSCENE/);
+  assert.match(main, /character\.style\.left = step\.x \+ '%'/);
+  assert.match(main, /character\.style\.bottom = step\.y \+ '%'/);
+  assert.match(main, /ananya-first-meeting-cutscene-seen/);
+  assert.match(css, /#character\.cutscene-character/);
+  assert.match(css, /data-pose="carrying"/);
+});

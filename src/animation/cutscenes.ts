@@ -14,3 +14,18 @@ export const ARRIVAL_CUTSCENE: CutsceneDefinition = {
     { type: 'flag', value: 'arrival-cutscene-seen' }
   ]
 };
+
+export const ANANYA_FIRST_MEETING_CUTSCENE: CutsceneDefinition = {
+  id: 'ananya-first-meeting',
+  steps: [
+    { type: 'background', key: 'ananya-garden' },
+    { type: 'ambient', effect: 'breeze' },
+    { type: 'character', id: 'ananya', visible: true, expression: 'curious', pose: 'carrying', x: 82, y: 23 },
+    { type: 'caption', text: 'A woman shifts a parcel of potting mix against her hip.' },
+    { type: 'wait', durationMs: 450 },
+    { type: 'move', id: 'ananya', x: 67, y: 23, durationMs: 720 },
+    { type: 'caption', text: 'She notices you and turns with a quick, familiar smile.' },
+    { type: 'wait', durationMs: 700 },
+    { type: 'flag', value: 'ananya-first-meeting-cutscene-seen' }
+  ]
+};

@@ -799,3 +799,11 @@
 .market-wallet strong{color:#f2dfb6;font:22px Georgia,serif}
 @media(max-width:680px){.market-layout{grid-template-columns:1fr}.market-products{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){.market-products{grid-template-columns:1fr}.market-wallet{align-items:flex-start;flex-direction:column}}
+
+
+/* Character staging during authored cutscenes. */
+#character.cutscene-character{will-change:left,bottom}
+#character.cutscene-character .portrait-placeholder{filter:drop-shadow(0 8px 16px #0005)}
+#character[data-pose="carrying"] .portrait-placeholder{box-shadow:0 15px 35px #0004,0 0 18px #e8c99b33}
+#character[data-expression="curious"] .portrait-placeholder{filter:saturate(1.08) brightness(1.035)}
+@media(prefers-reduced-motion:reduce){#character.cutscene-character{transition:none!important}}
