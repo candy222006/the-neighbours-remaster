@@ -9,6 +9,7 @@ import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-mot
 import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
+import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
 import { getTownPresence } from './story/routines';
@@ -475,9 +476,12 @@ function restoreSave(raw: string): boolean {
         meera: memoriesFor('meera'),
         devika: memoriesFor('devika')
       },
-      flags: Array.isArray(candidate.flags)
-        ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))].slice(0, 500)
-        : []
+      flags: migrateAnanyaChapterFlags(
+        Array.isArray(candidate.flags)
+          ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))].slice(0, 500)
+          : [],
+        relationshipFor('ananya')
+      )
     };
     return true;
   } catch {
@@ -1288,6 +1292,14 @@ function openCharacterArc(event: CharacterArcEvent): void {
         recordJournalEntry('people', event.speaker + ' · ' + event.title, choice.response, 'arc:' + event.id);
         applyChoiceEffects(state, choice.effects);
         if (!state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
+        if (event.id === 'ananya-ch1-w5-close') {
+          const outcomeFlag = 'ananya-ch1-outcome-' + (event.ending ?? 'cordial');
+          for (const flag of ['ananya-ch1-complete', outcomeFlag]) {
+            if (!state.flags.includes(flag)) state.flags.push(flag);
+          }
+          const outcomeMemory = 'Ananya Chapter One outcome: ' + (event.ending ?? 'cordial') + '. Key choices are preserved in the chapter flags.';
+          if (!state.memories.ananya.includes(outcomeMemory)) state.memories.ananya.push(outcomeMemory);
+        }
         state.world = advanceWorldTime(state.world);
         $('#character-arc-modal').hidden = true;
         save(true);
