@@ -14,6 +14,7 @@ async function loadModule(path) {
 const family = await loadModule('src/story/arcs/family.ts');
 const personal = await loadModule('src/world/personal-activities.ts');
 const world = await loadModule('src/world/daily-loop.ts');
+const chapter = await loadModule('src/story/chapter-1.ts');
 
 const plans = [
   {
@@ -117,6 +118,22 @@ test('family arcs are connected to the family-call choice and People journal wit
   assert.match(main, /Immediate family/);
   assert.match(types, /'lakshmi'.*'raghav'.*'nandini'.*'arjun'/);
   assert.match(main, /version: 9/);
+});
+
+
+test('Week One individual and group calls create family memories in the People journal', () => {
+  const story = chapter.chapterOneStory;
+  const individual = story['friday-call-home'].choices;
+  const expected = ['nandini', 'arjun', 'lakshmi', 'raghav'];
+  assert.deepEqual(individual.map(choice => choice.effects?.[0]?.character), expected);
+  for (const choice of individual) {
+    assert.ok(choice.effects[0].memory);
+    assert.equal(Object.hasOwn(choice.effects[0].changes ?? {}, 'chemistry'), false);
+    assert.equal(Object.hasOwn(choice.effects[0].changes ?? {}, 'affection'), false);
+  }
+  const groupCall = story['sunday-home'].choices.find(choice => choice.next === 'sunday-family-video-call');
+  assert.deepEqual(groupCall.effects.map(effect => effect.character), ['lakshmi', 'raghav', 'nandini', 'arjun']);
+  assert.ok(groupCall.effects.every(effect => effect.memory));
 });
 
 test('family arcs preserve the established Week One scenes and keep supporting family roles intact', async () => {
