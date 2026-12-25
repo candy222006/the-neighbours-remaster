@@ -31,7 +31,7 @@ import { CAFE_PRODUCTS, CAFE_SEATS, getCafeProduct } from './world/cafe';
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
-import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate } from './world/calendar';
+import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, WORLD_START_DATE } from './world/calendar';
 import type { EconomyState } from './story/types';
 
 const story: Record<string, Beat> = chapterOneStory;
@@ -193,7 +193,7 @@ const phoneContacts = [
 const phoneThreads: PhoneThread[] = [
   {
     id: 'ananya', name: 'Ananya Rao', day: 'TUESDAY', requiresFlag: 'met-ananya',
-    prompt: 'We’re thinking of getting the lane cleaned up on Saturday. Are you free to help for a little while?',
+    prompt: 'We’re thinking of getting the lane cleaned up next Saturday. Are you free to help for a little while?',
     replies: [
       { id: 'available', label: 'I can come by for a bit.', response: 'That would be lovely. No pressure about the whole morning; even a little help matters.', objectiveAction: 'accept' },
       { id: 'unsure', label: 'I’m not sure yet. I’ll let you know.', response: 'Of course. We’ll work it out when the weekend gets closer.' },
@@ -362,6 +362,8 @@ function renderPrivatePhoneThreads(): void {
     incoming.textContent = thread.prompt;
     card.append(heading, incoming);
     const savedReply = thread.replies.find(reply => state.flags.includes('phone-replied:' + thread.id + ':' + reply.id));
+    const linkedObjective = thread.id === 'ananya' ? OBJECTIVES.find(item => item.id === 'ananya-lane-cleanup') : undefined;
+    const linkedStatus = linkedObjective ? getObjectiveStatus(linkedObjective, { flags: state.flags, dayIndex: getObjectiveDayIndex() }) : null;
     if (savedReply) {
       const outgoing = document.createElement('p');
       outgoing.className = 'phone-bubble phone-bubble-outgoing';
@@ -370,6 +372,17 @@ function renderPrivatePhoneThreads(): void {
       response.className = 'phone-thread-response';
       response.textContent = thread.name + ': ' + savedReply.response;
       card.append(outgoing, response);
+    } else if (linkedStatus === 'active' || linkedStatus === 'declined' || linkedStatus === 'completed' || linkedStatus === 'missed') {
+      const outcome = document.createElement('p');
+      outcome.className = 'phone-thread-response';
+      outcome.textContent = linkedStatus === 'active'
+        ? 'You have accepted the invitation. The details are saved in My Plans.'
+        : linkedStatus === 'declined'
+          ? 'You let Ananya know you cannot make it this time.'
+          : linkedStatus === 'completed'
+            ? 'You joined the neighbours and the morning is recorded in your journal.'
+            : 'The invitation has passed. There will be other chances to help.';
+      card.append(outcome);
     } else {
       const choices = document.createElement('div');
       choices.className = 'phone-reply-choices';
@@ -382,7 +395,7 @@ function renderPrivatePhoneThreads(): void {
           if (reply.objectiveAction && thread.id === 'ananya') {
             const objective = OBJECTIVES.find(item => item.id === 'ananya-lane-cleanup');
             if (objective) {
-              const transition = transitionObjective(objective, { flags: state.flags, dayIndex: state.world.dayIndex }, reply.objectiveAction);
+              const transition = transitionObjective(objective, { flags: state.flags, dayIndex: getObjectiveDayIndex() }, reply.objectiveAction);
               if (transition.ok) state.flags = transition.flags;
             }
           }
@@ -658,7 +671,7 @@ function renderPhonePlans(): void {
   container.append(heading, intro);
 
   const visible = OBJECTIVES
-    .map(definition => ({ definition, status: getObjectiveStatus(definition, { flags: state.flags, dayIndex: state.world.dayIndex }) }))
+    .map(definition => ({ definition, status: getObjectiveStatus(definition, { flags: state.flags, dayIndex: getObjectiveDayIndex() }) }))
     .filter(item => item.status === 'available' || item.status === 'active');
 
   if (!visible.length) {
@@ -703,7 +716,7 @@ function renderPhonePlans(): void {
       const actions = document.createElement('div');
       actions.className = 'phone-objective-actions';
       const apply = (action: 'accept' | 'decline') => {
-        const result = transitionObjective(item.definition, { flags: state.flags, dayIndex: state.world.dayIndex }, action);
+        const result = transitionObjective(item.definition, { flags: state.flags, dayIndex: getObjectiveDayIndex() }, action);
         if (!result.ok) return;
         state.flags = result.flags;
         const accepted = action === 'accept';
@@ -1410,6 +1423,10 @@ function getCurrentGameDate(): Date {
     if (dayIndex >= 0) return getWorldDate({ ...state.world, dayIndex });
   }
   return getWorldDate(state.world);
+}
+
+function getObjectiveDayIndex(): number {
+  return Math.max(0, Math.floor((getCurrentGameDate().getTime() - WORLD_START_DATE.getTime()) / 86400000));
 }
 
 function recordJournalEntry(category: JournalCategory, title: string, body: string, sourceId?: string): void {
