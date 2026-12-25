@@ -4,6 +4,8 @@ A contemporary, character-driven 2D visual novel set in a fictional coastal Karn
 
 This repository is the sole home of the game. It is an independent project designed and implemented from scratch. All code, story, systems, art direction and assets created for this game belong here.
 
+**Project continuity:** Before contributing or resuming work in a new session, read [`AGENTS.md`](AGENTS.md) and [`docs/CHATGPT-HANDOFF.md`](docs/CHATGPT-HANDOFF.md). The handoff points to the current task and must be refreshed after meaningful work.
+
 ## Principles
 - Android-first, portrait-friendly and offline-capable.
 - 2D visual novel presentation: illustrated scenes, expressive character portraits, dialogue and meaningful choices.
