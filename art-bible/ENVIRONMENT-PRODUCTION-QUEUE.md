@@ -5,19 +5,21 @@ Scope: environment artwork, location continuity and art-bible records. Character
 
 ## Current evidence review
 
+The user has explicitly confirmed that the latest upload batch is complete. The upload hold is lifted for that batch. Character artwork remains user-owned and is not part of the environment review.
+
 | Source | Current status | Next action |
 |---|---|---|
-| `bg01_grandparents_house_exterior.png` | Present; not yet visually verified in this pass | Inspect only after the user confirms the current upload batch is complete; reconcile before locking exterior/floor count |
+| `bg01_grandparents_house_exterior.png` | Present; visual inspection still pending | Inspect and reconcile before locking exterior orientation or floor count |
 | `bg02_grandparents_living_room.png` | Visually inspected; reference/review pending | Reconcile the rear-right opening with the eventual floor plan |
 | `bg03_grandparents_kitchen.png` | Visually inspected; reference/review pending | Reconcile the right-side covered exterior opening |
 | `bg05_provision_shop.png` | Visually inspected; reference/review pending | Build approach/reverse views only after street context is established |
 | `bg06_tea_stall.png` | Visually inspected; reference/review pending | Establish junction geography before connected views |
-| `bg07_green_walking_path.png` | Present; not yet visually verified in this pass | Inspect only after the user confirms the current upload batch is complete; compare with the Chapter One green-edge route |
-| `bg08_town_square.png` | Present; not yet visually verified in this pass | Inspect only after upload completion; do not assume it is the Saturday gathering venue |
-| `bg09_market_street.png` | Present; not yet visually verified in this pass | Inspect only after upload completion; compare with the Chapter One market description |
+| `bg07_green_walking_path.png` | Present; visual inspection still pending | Compare its visible landscape and path with the Chapter One green-edge route |
+| `bg08_town_square.png` | Present; visual inspection still pending | Record only visible town-scale and architectural anchors; do not assume it is the Saturday gathering venue |
+| `bg09_market_street.png` | Present; visual inspection still pending | Compare visible street character with the Chapter One market description |
 | `bg10_lakeside.png` | Visually inspected; reference/review pending | Lake identity is supported; name, map position and route remain open |
 
-Newly uploaded files are hands-off until the user explicitly says the upload batch is complete. Do not inspect, edit, rename, move, replace or reorganize them before that signal.
+A binary-image retrieval attempt for the remaining four references failed in the current session, so none of those images is claimed as visually reviewed. Retry them individually through a working image retrieval path before recording visual observations.
 
 ## Completed documentation and consistency work
 
@@ -44,14 +46,13 @@ Newly uploaded files are hands-off until the user explicitly says the upload bat
 
 ## Next production order
 
-1. Wait for the user's explicit upload-complete signal before inspecting any newly uploaded files.
-2. After that signal, review the remaining environment references, especially the Rao exterior, green path, town square and market street, recording only directly observed details.
-3. Reconcile the Rao house exterior with the observed living-room and kitchen anchors before generating connected views.
-4. Confirm the green-path image's relationship to the Chapter One green-edge route before producing its reverse/approach views.
-5. Establish the town square and market street as distinct locations; do not assume the square is the Saturday gathering venue.
-6. Once each base view has an approved reference, produce physically connected camera angles and weather/time variants.
-7. Keep the two reserved household properties unnamed and visually distinct without assigning residents.
-8. Resume runtime asset integration only when coding is explicitly restarted.
+1. Retry visual inspection of the Rao exterior, green path, town square and market street individually; if image retrieval remains unavailable, keep their visual facts unresolved.
+2. Reconcile the Rao house exterior with the observed living-room and kitchen anchors before generating connected views.
+3. Confirm the green-path image's relationship to the Chapter One green-edge route before producing its reverse/approach views.
+4. Establish the town square and market street as distinct locations; do not assume the square is the Saturday gathering venue.
+5. Once each base view has an approved reference, produce physically connected camera angles and weather/time variants.
+6. Keep the two reserved household properties unnamed and visually distinct without assigning residents.
+7. Resume runtime asset integration only when coding is explicitly restarted.
 
 ## Hard stop conditions
 

@@ -20,19 +20,19 @@ The numbering gap at `bg04` is intentional until the missing subject is identifi
 
 ## Existing character artwork
 
-| Current file | Character | Owner | Status |
-|---|---|---|---|
-| `characters/ananya.png` | Ananya | User-created | Preserve identity; user owns portrait/expression production. |
-| `characters/devika.png` | Devika | User-created | Preserve identity; user owns portrait/expression production. |
-| `characters/meera.png` | Meera | User-created | Preserve identity; user owns portrait/expression production. |
+Character assets are stored under `art-bible/characters/`. The user's artwork is authoritative; directory placement or file presence does not by itself imply runtime approval.
+
+- **Ananya:** base portrait plus a numbered expression set from `ananya_exp_00_neutral.png` through `ananya_exp_12_pleased_approval.png`. The duplicate `03` sequence number was corrected: laugh remains `03`, smile is `04`, and subsequent expressions continue sequentially through `12`. The image blobs were preserved; only filenames changed.
+- **Nandini Rao:** the uploaded portrait/turnaround/expression set is stored in the character folder.
+- **Family set:** Ajja, Ajji, Amma, Appa and Arjun artwork is stored in the character folder. Appa and Arjun each use the user's combined reference sheet for this production pass.
+- **Devika and Meera:** `devika.png` and `meera.png` are retained as legacy reference images. They are not the final character sets and must not be treated as approved canonical designs. The user is creating their proper assets.
 
 ### Current character-production handoff
 
-- Ananya: portrait work complete for the current production pass.
-- Meera: user is generating the remaining portrait set.
-- Devika: user is generating the remaining portrait set.
-- No other neighbour portraits are currently outstanding in this handoff.
-- The existing `meera.png` and `devika.png` files remain identity/reference material until the user's new versions are uploaded. Do not overwrite, delete or treat them as superseded automatically.
+- Ananya: current portrait/expression set present.
+- Nandini Rao and the family set: uploaded artwork present.
+- Devika and Meera: proper asset sets remain in production; preserve their two legacy reference files until the new sets are ready.
+- Character portrait, turnaround and expression generation remains user-owned.
 
 The user owns all character portrait and expression generation. Do not generate substitute character portraits or overwrite the user's images.
 
