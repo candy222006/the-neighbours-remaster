@@ -2415,8 +2415,9 @@ function renderNeighbourHomeExploration(): void {
   homeStory.innerHTML = '';
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
-  const residentsHere = peopleAt(day, period, home.locationId, state.flags, state.world.dayIndex);
-  const storyEvent = getCharacterArcEvent(day, period, home.locationId, state.flags, state.relationships, state.world.week);
+  const homeLocationId = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id)?.locationId;
+  const residentsHere = homeLocationId ? peopleAt(day, period, homeLocationId, state.flags, state.world.dayIndex) : [];
+  const storyEvent = homeLocationId ? getCharacterArcEvent(day, period, homeLocationId, state.flags, state.relationships, state.world.week) : null;
   if (storyEvent && residentsHere.some(person => person.id === storyEvent.character && person.status === 'around')) {
     const storyButton = document.createElement('button');
     storyButton.type = 'button';
