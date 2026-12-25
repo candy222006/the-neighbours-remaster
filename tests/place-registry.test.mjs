@@ -17,9 +17,10 @@ const world = await loadTypeScript('../src/world/daily-loop.ts');
 test('town registry has unique stable IDs and identifies all five current enterable destinations', () => {
   const ids = places.townLocations.map(place => place.id);
   assert.equal(new Set(ids).size, ids.length);
-  assert.deepEqual(places.getEnterableTownLocations().map(place => place.id), ['provision', 'tea', 'bakery', 'pharmacy', 'market']);
+  assert.deepEqual(places.getEnterableTownLocations().map(place => place.id).sort(), ['bakery', 'cafe', 'market', 'pharmacy', 'provision', 'tea']);
   assert.equal(places.getTownLocation('home').access, 'scene-only');
   assert.equal(places.getTownLocation('bakery').access, 'enterable');
+  assert.equal(places.getTownLocation('cafe').access, 'enterable');
   assert.equal(places.isKnownTownLocation('lake'), true);
   assert.equal(places.isKnownTownLocation('bakery'), true);
 });
