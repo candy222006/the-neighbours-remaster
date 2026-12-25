@@ -76,3 +76,45 @@ test('malformed economy state is rejected atomically rather than partially apply
   const result = purchaseStoreItem(initial, 'parle-g');
   assert.deepEqual(result, { ok: false, reason: 'invalid-state', state: initial });
 });
+
+test('service purchase applies wallet, inventory and ledger changes in one interaction', () => {
+  const initial = {
+    ...createEconomyState(100),
+    inventory: { 'old-item': 2 }
+  };
+  const market = economy.recordExpense(initial, 25, 'Fresh beans at the morning market', { itemId: 'fresh-beans' });
+  assert.equal(market.ok, true);
+  assert.equal(market.state.wallet, 75);
+  assert.deepEqual(market.state.inventory, { 'old-item': 2, 'fresh-beans': 1 });
+  assert.deepEqual(market.state.transactions, [{
+    id: 'purchase-1',
+    kind: 'purchase',
+    amount: -25,
+    description: 'Fresh beans at the morning market',
+    balanceAfter: 75
+  }]);
+  assert.deepEqual(initial, { wallet: 100, inventory: { 'old-item': 2 }, transactions: [] });
+});
+
+test('service purchase supports quantities and rejects funds or inventory failures atomically', () => {
+  const initial = createEconomyState(20);
+  const success = economy.recordExpense(initial, 10, 'Household essentials', { itemId: 'soap', quantity: 2 });
+  assert.equal(success.ok, true);
+  assert.equal(success.state.inventory.soap, 2);
+  assert.equal(success.state.wallet, 10);
+
+  const insufficient = economy.recordExpense(initial, 25, 'Too expensive', { itemId: 'medicine', quantity: 1 });
+  assert.deepEqual(insufficient, { ok: false, reason: 'insufficient-funds', state: initial });
+  const invalidQuantity = economy.recordExpense(initial, 5, 'Invalid stock', { itemId: 'medicine', quantity: 0 });
+  assert.deepEqual(invalidQuantity, { ok: false, reason: 'invalid-inventory', state: initial });
+  assert.deepEqual(initial, { wallet: 20, inventory: {}, transactions: [] });
+});
+
+test('service expenses without inventory still use the same atomic engine and preserve transaction history', () => {
+  const initial = createEconomyState(50);
+  const first = economy.recordExpense(initial, 15, 'Ginger tea at the tea stall');
+  assert.equal(first.ok, true);
+  assert.equal(first.state.wallet, 35);
+  assert.deepEqual(first.state.inventory, {});
+  assert.equal(first.state.transactions[0].description, 'Ginger tea at the tea stall');
+});
