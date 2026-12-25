@@ -558,6 +558,33 @@ test('Tuesday tea-stall visit can resurface as a Saturday community callback', (
   assert.ok(story['saturday-tea-stall-callback'].text.length > 400, 'the callback should be a substantive scene');
 });
 
+test('Friday plans are remembered and acknowledged when Saturday morning begins', async () => {
+  const progressionSource = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(progressionSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { CharacterKey, Choice, ChoiceEffect, RelationshipStats } from './types';", '');
+  const progression = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const scenarios = [
+    { decision: 'friday-prepare', flag: 'saturday-plan-accepted', callback: 'saturday-arrival-accepted' },
+    { decision: 'friday-undecided', flag: 'saturday-plan-undecided', callback: 'saturday-arrival-undecided' },
+    { decision: 'friday-decline', flag: 'saturday-plan-declined', callback: 'saturday-arrival-reconsidered' }
+  ];
+  for (const scenario of scenarios) {
+    const choice = story['friday-home'].choices.find(candidate => candidate.next === scenario.decision);
+    assert.ok(choice, 'missing Friday decision ' + scenario.decision);
+    const state = { flags: [] };
+    progression.applyChoiceEffects(state, choice.effects);
+    assert.ok(state.flags.includes(scenario.flag), 'Friday decision should be saved as a story flag');
+    const available = progression.getAvailableChoices(story['saturday-morning'].choices, state);
+    const callbacks = available.filter(candidate => candidate.next.startsWith('saturday-arrival-'));
+    assert.deepEqual(callbacks.map(candidate => candidate.next), [scenario.callback]);
+    assert.equal(story[scenario.callback].next, 'saturday-arrival');
+    assert.ok(story[scenario.callback].text.length > 250, scenario.callback + ' should acknowledge the earlier decision in a substantive scene');
+  }
+  const noDecision = progression.getAvailableChoices(story['saturday-morning'].choices, { flags: [] });
+  assert.equal(noDecision.filter(candidate => candidate.next.startsWith('saturday-arrival-')).length, 0);
+});
+
 test('economy purchases validate funds, update inventory and preserve a transaction ledger', async () => {
   const source = await readFile(new URL('../src/story/economy.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
