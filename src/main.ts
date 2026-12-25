@@ -416,6 +416,64 @@ function renderPhoneContacts(): void {
   }
 }
 
+function renderPharmacy(): void {
+  $('#pharmacy-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const menu = $('#pharmacy-menu');
+  menu.innerHTML = '';
+  for (const product of PHARMACY_PRODUCTS) {
+    const card = document.createElement('article');
+    card.className = 'pharmacy-product';
+    const category = document.createElement('small');
+    category.textContent = product.category;
+    const name = document.createElement('strong');
+    name.textContent = product.name;
+    const detail = document.createElement('p');
+    detail.textContent = product.description;
+    const buy = document.createElement('button');
+    buy.type = 'button';
+    buy.textContent = 'ADD TO BAG · ₹' + product.price;
+    buy.disabled = state.economy.wallet < product.price;
+    buy.addEventListener('click', () => {
+      const purchase = recordExpense(state.economy, product.price, product.name + ' at Sahana Pharmacy');
+      if (!purchase.ok) {
+        toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
+        renderPharmacy();
+        return;
+      }
+      state.economy = {
+        ...purchase.state,
+        inventory: {
+          ...purchase.state.inventory,
+          [product.id]: (purchase.state.inventory[product.id] ?? 0) + 1
+        }
+      };
+      state.history.push('Sahana Pharmacy — Bought ' + product.name + ' for ₹' + product.price + '.');
+      recordJournalEntry('activity', 'Pharmacy · ' + product.name, 'Added ' + product.name + ' to your bag for ₹' + product.price + '.');
+      save(true);
+      renderPharmacy();
+      toast(product.name + ' added to your bag.');
+    });
+    card.append(category, name, detail, buy);
+    menu.append(card);
+  }
+}
+function answerPharmacyQuestion(question: string): void {
+  const answers: Record<string, string> = {
+    'first-aid': 'Sahana points to the clearly labelled first-aid shelf. “Bandages and basic supplies are here. Check the packaging directions for anything you pick up.”',
+    sunscreen: '“Compare the labelled protection level, expiry date and directions for use,” Sahana says. “If you have a skin concern or need a recommendation for a condition, a clinician can advise you better.”',
+    thermometer: '“Yes, the household thermometers are on the lower shelf. The instructions are inside the box, so have a look before using it.”'
+  };
+  const answer = answers[question];
+  if (!answer) return;
+  $('#pharmacy-detail-text').textContent = answer;
+  const flag = 'pharmacy-question:' + question;
+  if (!state.flags.includes(flag)) {
+    state.flags.push(flag);
+    recordJournalEntry('people', 'A question for Sahana', answer);
+    save(true);
+  }
+}
+
 type PendingBakeryOrder = { flag: string; orderKey: string; productId: string };
 function getPendingBakeryOrder(): PendingBakeryOrder | null {
   const flag = state.flags.find(value => value.startsWith('bakery-order-pending:'));
@@ -501,7 +559,7 @@ function renderStoreEconomy(): void {
   $('#store-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
   const entries = Object.entries(state.economy.inventory).filter(([, count]) => count > 0);
   $('#store-inventory').textContent = entries.length ? entries.map(([id, count]) => {
-    const item = raviStoreItems.find(candidate => candidate.id === id);
+    const item = raviStoreItems.find(candidate => candidate.id === id) ?? PHARMACY_PRODUCTS.find(candidate => candidate.id === id);
     return (item?.name ?? id) + ' × ' + count;
   }).join(' · ') : 'Empty';
 }
