@@ -19,6 +19,8 @@ import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExp
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { getPersonalActivityEvent } from './world/personal-activities';
+import { getObjectiveStatus, transitionObjective } from './world/objectives';
+import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
@@ -118,7 +120,7 @@ app.innerHTML = `
     <div class="modal market-modal" id="market-modal" hidden><section class="market-interior" role="dialog" aria-modal="true" aria-labelledby="market-title"><header class="market-header"><div><span class="map-eyebrow">MORNING MARKET · OPEN-AIR STALLS</span><h2 id="market-title">The market is already awake</h2><p>Canvas awnings move in the breeze. Crates are stacked beside the stalls, and the air smells of wet leaves and fresh produce.</p></div><button type="button" data-close="market-modal" aria-label="Leave the market">×</button></header><nav class="market-stall-tabs" id="market-stall-tabs" aria-label="Market stalls"></nav><div class="market-layout"><aside class="market-vendor-card"><div class="market-vendor-avatar" id="market-vendor-avatar">R</div><strong id="market-vendor-name">Ramesh</strong><span id="market-vendor-role">Produce seller</span><p id="market-vendor-greeting"></p><button type="button" id="market-ask-vendor">ASK WHAT’S FRESH TODAY</button><p class="market-vendor-answer" id="market-vendor-answer"></p></aside><section class="market-products-area"><span class="map-eyebrow">ON THE STALL TODAY</span><div id="market-products" class="market-products"></div></section></div><div class="market-wallet"><span>YOUR WALLET</span><strong id="market-wallet">₹500</strong><span>Purchases are added to your bag.</span></div><footer class="store-footer"><span>LOCAL PRODUCE · MORNING DELIVERIES</span><button type="button" data-close="market-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal cafe-modal" id="cafe-modal" hidden><section class="cafe-interior" role="dialog" aria-modal="true" aria-labelledby="cafe-title"><header class="cafe-header"><div><span class="map-eyebrow">THE CORNER CAFÉ · COFFEE & LIGHT FOOD</span><h2 id="cafe-title">A quiet table by the window</h2><p>The front windows are open. Cups clink softly near the counter, and the afternoon light settles across the empty tables.</p></div><button type="button" data-close="cafe-modal" aria-label="Leave the cafe">×</button></header><div class="cafe-layout"><section class="cafe-menu-area"><span class="map-eyebrow">SHORT MENU · MADE TO ORDER</span><div id="cafe-menu" class="cafe-menu"></div></section><aside class="cafe-counter"><div class="cafe-owner"><div class="cafe-owner-avatar">N</div><div><strong>Nikhil</strong><span>Café owner · knows the quieter corners</span></div></div><button type="button" id="cafe-talk-button">ASK NIKHIL ABOUT THE CAFÉ</button><div class="cafe-detail"><span class="map-eyebrow">YOUR ORDER & TABLE</span><p id="cafe-detail-text">Choose something from the menu, then settle into one of the tables.</p><button type="button" id="cafe-collect-button" hidden>COLLECT YOUR ORDER</button></div><div class="cafe-seating"><span class="map-eyebrow">CHOOSE A SEAT</span><div id="cafe-seat-options"></div></div></aside></div><div class="cafe-wallet"><span>YOUR WALLET</span><strong id="cafe-wallet">₹500</strong><span>Orders are served here.</span></div><footer class="store-footer"><span>A QUIET PLACE TO PAUSE</span><button type="button" data-close="cafe-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal inventory-modal" id="inventory-modal" hidden><div class="modal-card inventory-card" role="dialog" aria-modal="true" aria-labelledby="inventory-title"><header><div><span class="map-eyebrow">PERSONAL BELONGINGS</span><h2 id="inventory-title">My bag</h2></div><button data-close="inventory-modal" aria-label="Close inventory">×</button></header><section class="inventory-balance"><span>WALLET BALANCE</span><strong id="inventory-wallet">₹500</strong></section><section class="inventory-section"><h3>WHAT I'M CARRYING</h3><div id="inventory-items" class="inventory-items"><p class="inventory-empty">Your bag is empty. Nothing wrong with travelling light.</p></div></section><section class="inventory-section"><h3>RECENT TRANSACTIONS</h3><div id="inventory-transactions" class="inventory-transactions"><p class="inventory-empty">No purchases or income recorded yet.</p></div></section><footer class="inventory-footer"><span>YOUR BELONGINGS ARE SAVED WITH YOUR STORY</span><button type="button" data-close="inventory-modal">CLOSE BAG</button></footer></div></div>
-    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Only people you have actually met appear here. Private numbers are not shared unless the story establishes an exchange.</p></section><section class="phone-app-view" id="phone-calendar-view" hidden><div id="phone-calendar-content" class="phone-calendar-content"></div></section><section class="phone-app-view" id="phone-notifications-view" hidden><div id="phone-notifications-content" class="phone-notifications-content"></div></section><section class="phone-app-view" id="phone-camera-view" hidden><div id="phone-camera-content" class="phone-camera-content"></div></section><section class="phone-app-view" id="phone-gallery-view" hidden><div id="phone-gallery-content" class="phone-gallery-content"></div></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
+    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Only people you have actually met appear here. Private numbers are not shared unless the story establishes an exchange.</p></section><section class="phone-app-view" id="phone-calendar-view" hidden><div id="phone-calendar-content" class="phone-calendar-content"></div></section><section class="phone-app-view" id="phone-notifications-view" hidden><div id="phone-notifications-content" class="phone-notifications-content"></div></section><section class="phone-app-view" id="phone-plans-view" hidden><div id="phone-plans-content" class="phone-plans-content"></div></section><section class="phone-app-view" id="phone-camera-view" hidden><div id="phone-camera-content" class="phone-camera-content"></div></section><section class="phone-app-view" id="phone-gallery-view" hidden><div id="phone-gallery-content" class="phone-gallery-content"></div></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
@@ -155,7 +157,7 @@ let selectedMapLocation = 'home';
 let selectedStoreItem: string | null = null;
 let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
-let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'camera' | 'gallery' = 'messages';
+let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
 let selectedPhoneCalendarDay = '';
 let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
 let activeCutscene: CutscenePlayback | null = null;
@@ -175,7 +177,7 @@ function toast(message: string): void {
   toastTimer = window.setTimeout(() => el.classList.remove('visible'), 1800);
 }
 type PhoneMessage = { id: string; sender: string; body: string; day: string; requiresFlag: string };
-type PhoneReplyChoice = { id: string; label: string; response: string };
+type PhoneReplyChoice = { id: string; label: string; response: string; objectiveAction?: 'accept' | 'decline' };
 type PhoneThread = { id: string; name: string; day: string; requiresFlag: string; prompt: string; replies: PhoneReplyChoice[] };
 type NeighbourhoodPost = { id: string; author: string; role: string; day: string; requiresFlag: string; body: string };
 const phoneMessages: PhoneMessage[] = [
@@ -193,8 +195,9 @@ const phoneThreads: PhoneThread[] = [
     id: 'ananya', name: 'Ananya Rao', day: 'TUESDAY', requiresFlag: 'met-ananya',
     prompt: 'We’re thinking of getting the lane cleaned up on Saturday. Are you free to help for a little while?',
     replies: [
-      { id: 'available', label: 'I can come by for a bit.', response: 'That would be lovely. No pressure about the whole morning; even a little help matters.' },
-      { id: 'unsure', label: 'I’m not sure yet. I’ll let you know.', response: 'Of course. We’ll work it out when the weekend gets closer.' }
+      { id: 'available', label: 'I can come by for a bit.', response: 'That would be lovely. No pressure about the whole morning; even a little help matters.', objectiveAction: 'accept' },
+      { id: 'unsure', label: 'I’m not sure yet. I’ll let you know.', response: 'Of course. We’ll work it out when the weekend gets closer.' },
+      { id: 'cant-make-it', label: 'I can’t make it this Saturday.', response: 'No worries at all. We’ll manage, and there will be other chances to help.', objectiveAction: 'decline' }
     ]
   },
   {
@@ -242,6 +245,7 @@ function renderPhoneTabs(): void {
     { id: 'contacts', label: 'CONTACTS' },
     { id: 'calendar', label: 'CALENDAR' },
     { id: 'notifications', label: 'ALERTS' },
+    { id: 'plans', label: 'MY PLANS' },
     { id: 'camera', label: 'CAMERA' },
     { id: 'gallery', label: 'GALLERY' }
   ] as const;
@@ -266,6 +270,7 @@ function renderPhone(): void {
   $('#phone-contacts-view').hidden = activePhoneTab !== 'contacts';
   $('#phone-calendar-view').hidden = activePhoneTab !== 'calendar';
   $('#phone-notifications-view').hidden = activePhoneTab !== 'notifications';
+  $('#phone-plans-view').hidden = activePhoneTab !== 'plans';
   $('#phone-camera-view').hidden = activePhoneTab !== 'camera';
   $('#phone-gallery-view').hidden = activePhoneTab !== 'gallery';
   const footer = $('#phone-footer-note');
@@ -314,6 +319,9 @@ function renderPhone(): void {
   } else if (activePhoneTab === 'notifications') {
     footer.textContent = 'NEW MESSAGES, POSTS AND STORY UPDATES';
     renderPhoneNotifications();
+  } else if (activePhoneTab === 'plans') {
+    footer.textContent = 'INVITATIONS · COMMITMENTS · THINGS TO COME';
+    renderPhonePlans();
   } else if (activePhoneTab === 'camera') {
     footer.textContent = 'CAMERA · SAVE A MOMENT FROM THE CURRENT PLACE';
     renderPhoneCamera();
@@ -371,6 +379,13 @@ function renderPrivatePhoneThreads(): void {
         button.textContent = reply.label;
         button.addEventListener('click', () => {
           state.flags.push('phone-replied:' + thread.id + ':' + reply.id);
+          if (reply.objectiveAction && thread.id === 'ananya') {
+            const objective = OBJECTIVES.find(item => item.id === 'ananya-lane-cleanup');
+            if (objective) {
+              const transition = transitionObjective(objective, { flags: state.flags, dayIndex: state.world.dayIndex }, reply.objectiveAction);
+              if (transition.ok) state.flags = transition.flags;
+            }
+          }
           state.history.push('Phone — replied to ' + thread.name + ': ' + reply.label);
           state.history.push(thread.name + ': ' + reply.response);
           recordJournalEntry('people', 'Message with ' + thread.name, reply.response);
@@ -629,6 +644,91 @@ function renderPhoneNotifications(): void {
       renderPhone();
     });
     card.append(title, detail, open);
+    container.append(card);
+  }
+}
+
+function renderPhonePlans(): void {
+  const container = $('#phone-plans-content');
+  container.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = 'Plans and invitations';
+  const intro = document.createElement('p');
+  intro.textContent = 'A quiet place to keep track of things you have agreed to, invitations you are considering and plans that still have time.';
+  container.append(heading, intro);
+
+  const visible = OBJECTIVES
+    .map(definition => ({ definition, status: getObjectiveStatus(definition, { flags: state.flags, dayIndex: state.world.dayIndex }) }))
+    .filter(item => item.status === 'available' || item.status === 'active');
+
+  if (!visible.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = 'No open plans at the moment. Invitations and personal commitments will appear here as they come up.';
+    container.append(empty);
+    return;
+  }
+
+  for (const item of visible) {
+    const card = document.createElement('article');
+    card.className = 'phone-objective-card';
+    const top = document.createElement('div');
+    top.className = 'phone-objective-top';
+    const kind = document.createElement('small');
+    kind.textContent = item.definition.kind.toUpperCase();
+    const status = document.createElement('span');
+    status.className = 'phone-objective-status is-' + item.status;
+    status.textContent = item.status === 'active' ? 'ACCEPTED' : 'INVITATION';
+    top.append(kind, status);
+    const title = document.createElement('h4');
+    title.textContent = item.definition.title;
+    const description = document.createElement('p');
+    description.textContent = item.definition.description;
+    card.append(top, title, description);
+
+    if (item.definition.timing) {
+      const timing = document.createElement('small');
+      timing.className = 'phone-objective-timing';
+      timing.textContent = item.definition.timing;
+      card.append(timing);
+    }
+    if (item.status === 'active' && item.definition.nextStep) {
+      const next = document.createElement('p');
+      next.className = 'phone-objective-next';
+      next.textContent = 'NEXT · ' + item.definition.nextStep;
+      card.append(next);
+    }
+
+    if (item.status === 'available') {
+      const actions = document.createElement('div');
+      actions.className = 'phone-objective-actions';
+      const apply = (action: 'accept' | 'decline') => {
+        const result = transitionObjective(item.definition, { flags: state.flags, dayIndex: state.world.dayIndex }, action);
+        if (!result.ok) return;
+        state.flags = result.flags;
+        const accepted = action === 'accept';
+        const message = accepted
+          ? 'You decide to make time for it.'
+          : 'You let them know you cannot make it this time.';
+        state.history.push('Plans — ' + (accepted ? 'accepted ' : 'declined ') + item.definition.title + '.');
+        recordJournalEntry('activity', (accepted ? 'Accepted: ' : 'Declined: ') + item.definition.title, message, 'objective:' + item.definition.id + ':' + action);
+        save(true);
+        renderPhone();
+      };
+      if (item.definition.requiresAcceptance) {
+        const accept = document.createElement('button');
+        accept.type = 'button';
+        accept.textContent = 'ACCEPT INVITATION';
+        accept.addEventListener('click', () => apply('accept'));
+        actions.append(accept);
+      }
+      const decline = document.createElement('button');
+      decline.type = 'button';
+      decline.textContent = 'DECLINE';
+      decline.addEventListener('click', () => apply('decline'));
+      actions.append(decline);
+      card.append(actions);
+    }
     container.append(card);
   }
 }
@@ -1886,7 +1986,7 @@ function renderDailyLife(): void {
   const characterArc = arcCandidate && localPeople.some(person => person.id === arcCandidate.character && person.status === 'around')
     ? arcCandidate
     : null;
-  const availableActivities = activitiesAt(state.world.locationId, period, state.flags)
+  const availableActivities = activitiesAt(state.world.locationId, period, state.flags, day)
     .filter(activity => activity.id !== 'ananya-garden' || localPeople.some(person => person.id === 'ananya' && person.status === 'around'));
   if (!availableActivities.length) {
     const empty = document.createElement('p');
@@ -2401,7 +2501,7 @@ function openPersonalActivity(event: PersonalActivityEvent): void {
         state.history.push(choice.response);
         if (!state.flags.includes(choice.flag)) state.flags.push(choice.flag);
         if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
-        recordJournalEntry(event.completeFlag ? 'festival' : 'personal', event.title, choice.response, event.completeFlag ? 'festival:' + event.completeFlag : undefined);
+        recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
         state.world = advanceWorldTime(state.world);
         $('#personal-activity-modal').hidden = true;
         save(true);
