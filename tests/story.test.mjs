@@ -12,6 +12,13 @@ const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer
 const story = chapterOneStory;
 const ids = Object.keys(story);
 
+test('Week One closing narration trusts concrete details instead of explaining the theme', () => {
+  assert.doesNotMatch(story['saturday-end'].text, /that is probably why it felt real/i);
+  assert.doesNotMatch(story['sunday-end'].text, /it feels like a beginning|this is the beginning/i);
+  assert.match(story['saturday-end'].text, /watering rota|steel tumbler|soil/i);
+  assert.match(story['sunday-end'].text, /newspaper|rain tree|curtain/i);
+});
+
 test('Sunday personal follow-ups deepen all three neighbour routes without leaving the week', () => {
   const routes = [
     ['sunday-ananya-hobby', ['sunday-ananya-routine-detail', 'sunday-ananya-work-detail']],
