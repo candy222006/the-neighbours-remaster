@@ -1663,3 +1663,20 @@ test('Ananya first meeting uses the cutscene player for staged character movemen
   assert.match(css, /#character\.cutscene-character/);
   assert.match(css, /data-pose="carrying"/);
 });
+
+
+test('Corner Café is enterable with ordering, owner dialogue and persistent seating choices', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const registry = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="cafe-modal"/);
+  assert.match(main, /function renderCafe\(/);
+  assert.match(main, /function finishCafeOrder\(/);
+  assert.match(main, /function chooseCafeSeat\(/);
+  assert.match(main, /function talkToNikhil\(/);
+  assert.match(main, /result\.activity\.id === 'visit-cafe'/);
+  assert.match(main, /selectedMapLocation === 'cafe'/);
+  assert.match(main, /cafe-order-pending:/);
+  assert.match(main, /cafe-seat:/);
+  assert.ok(registry.includes('The Corner Café'));
+  assert.match(registry, /id: 'cafe'.*access: 'enterable'/);
+});
