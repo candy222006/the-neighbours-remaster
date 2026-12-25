@@ -12,9 +12,10 @@ export function getCharacterArcEvent(
   period: WorldPeriod,
   locationId: LocationId,
   flags: string[],
-  relationships: CharacterRelationships
+  relationships: CharacterRelationships,
+  week = 1
 ): CharacterArcEvent | null {
-  return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya)
+  return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
     ?? getMeeraArcEvent(day, period, locationId, flags, relationships.meera)
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika);
 }
