@@ -89,7 +89,9 @@ const peopleDirectory: { key: CharacterKey; name: string; role: string }[] = [
   { key: 'isha-shetty', name: 'Isha Shetty', role: 'Neighbour · Visual communication student' },
   { key: 'kabir-shetty', name: 'Kabir Shetty', role: 'Neighbour · School student' },
   { key: 'rohan-nayak', name: 'Rohan Nayak', role: 'Neighbour · College student' },
-  { key: 'tara-nayak', name: 'Tara Nayak', role: 'Neighbour · College student' }
+  { key: 'tara-nayak', name: 'Tara Nayak', role: 'Neighbour · College student' },
+  { key: 'ajja', name: 'Srinivasa Rao (Ajja)', role: 'Grandfather · Retired' },
+  { key: 'ajji', name: 'Saraswathi Rao (Ajji)', role: 'Grandmother · Homemaker' }
 ];
 const portraitAssets: Record<PortraitCharacterKey, string> = {
   ananya: new URL('../art-bible/characters/ananya.png', import.meta.url).href,
@@ -97,8 +99,8 @@ const portraitAssets: Record<PortraitCharacterKey, string> = {
   devika: new URL('../art-bible/characters/devika.png', import.meta.url).href
 };
 const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 });
-const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats() });
-const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'rohan-nayak': [], 'tara-nayak': [] });
+const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
+const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
   version: 9, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
   relationships: emptyRelationships(), memories: emptyMemories(), flags: []
@@ -1389,7 +1391,9 @@ function restoreSave(raw: string): boolean {
         'isha-shetty': relationshipFor('isha-shetty'),
         'kabir-shetty': relationshipFor('kabir-shetty'),
         'rohan-nayak': relationshipFor('rohan-nayak'),
-        'tara-nayak': relationshipFor('tara-nayak')
+        'tara-nayak': relationshipFor('tara-nayak'),
+        ajja: relationshipFor('ajja'),
+        ajji: relationshipFor('ajji')
       },
       memories: {
         ananya: memoriesFor('ananya'),
@@ -1398,7 +1402,9 @@ function restoreSave(raw: string): boolean {
         'isha-shetty': memoriesFor('isha-shetty'),
         'kabir-shetty': memoriesFor('kabir-shetty'),
         'rohan-nayak': memoriesFor('rohan-nayak'),
-        'tara-nayak': memoriesFor('tara-nayak')
+        'tara-nayak': memoriesFor('tara-nayak'),
+        ajja: memoriesFor('ajja'),
+        ajji: memoriesFor('ajji')
       },
       flags: migrateAnanyaChapterFlags(
         Array.isArray(candidate.flags)
