@@ -1,4 +1,4 @@
-import type { ChoiceEffect, LocationId, RelationshipStats } from '../story/types';
+import type { ChoiceEffect, LocationId, RelationshipStats } from '../types';
 import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
 
 export type AnanyaArcChoice = {
