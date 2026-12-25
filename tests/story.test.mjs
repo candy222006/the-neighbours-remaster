@@ -1633,3 +1633,18 @@ test('arrival cutscene is integrated into the story renderer with a working skip
   assert.match(css, /arrival-camera-drift/);
   assert.match(css, /prefers-reduced-motion:reduce/);
 });
+
+
+test('morning market is an enterable open-air destination with vendors and bag purchases', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const registry = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="market-modal"/);
+  assert.match(main, /function renderMarket\(/);
+  assert.match(main, /function askMarketVendor\(/);
+  assert.match(main, /result\.activity\.id === 'visit-market'/);
+  assert.match(main, /selectedMapLocation === 'market'/);
+  assert.match(main, /MARKET_PRODUCTS\.find\(candidate => candidate\.id === id\)/);
+  assert.match(main, /market-talked:' \+ stall\.id/);
+  assert.ok(registry.includes('Morning market'));
+  assert.match(registry, /id: 'market'.*access: 'enterable'/);
+});
