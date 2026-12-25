@@ -269,20 +269,31 @@ function renderInventory(): void {
   }
 }
 
-function save(quiet = false): void {
-  try {
-    localStorage.setItem(SAVE_KEY, JSON.stringify(state));
-    $('#progress').textContent = 'SAVED';
-    if (!quiet) toast('Progress saved.');
-  } catch { if (!quiet) toast('Saving is unavailable in this browser.'); }
+const slotIds = Array.from({ length: SLOT_COUNT }, (_, index) => 'slot-' + (index + 1));
+function slotStorageKey(id: string): string {
+  return SLOT_KEY_PREFIX + id;
+}
+function isValidSlotId(value: string | null): value is string {
+  return !!value && slotIds.includes(value);
 }
 
-function load(): boolean {
+function save(quiet = false): void {
   try {
-    const raw = [SAVE_KEY, LEGACY_SAVE_KEY, OLDER_SAVE_KEY, OLDEST_SAVE_KEY, OLDESTEST_SAVE_KEY, ANCIENT_SAVE_KEY]
-      .map(key => localStorage.getItem(key))
-      .find((value): value is string => !!value);
-    if (!raw) return false;
+    state.version = 8;
+    state.savedAt = Date.now();
+    localStorage.setItem(slotStorageKey(activeSlotId), JSON.stringify(state));
+    localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
+    $('#active-slot-indicator').textContent = activeSlotId.toUpperCase();
+    $('#settings-slot-note').textContent = 'ACTIVE SAVE · ' + activeSlotId.toUpperCase();
+    $('#progress').textContent = 'AUTOSAVED · ' + activeSlotId.toUpperCase();
+    if (!quiet) toast('Saved to ' + activeSlotId.toUpperCase() + '.');
+  } catch {
+    if (!quiet) toast('Saving is unavailable in this browser.');
+  }
+}
+
+function restoreSave(raw: string): boolean {
+  try {
     const parsed: unknown = JSON.parse(raw);
     if (!parsed || typeof parsed !== 'object') return false;
     const candidate = parsed as Record<string, unknown>;
@@ -311,12 +322,14 @@ function load(): boolean {
     };
 
     state = {
-      version: 7,
+      version: 8,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
       world: normalizeWorldState(candidate.world),
       beatId: candidate.beatId,
       economy: normalizeEconomyState(candidate.economy),
       readMessages: Array.isArray(candidate.readMessages) ? [...new Set(candidate.readMessages.filter((id): id is string => typeof id === 'string').map(id => id.slice(0, 100)))].slice(-100) : [],
+      readBeats: Array.isArray(candidate.readBeats) ? [...new Set(candidate.readBeats.filter((id): id is string => typeof id === 'string' && !!story[id]).map(id => id.slice(0, 100)))].slice(-500) : [],
+      savedAt: typeof candidate.savedAt === 'number' && Number.isFinite(candidate.savedAt) ? candidate.savedAt : Date.now(),
       history: candidate.history.filter((line): line is string => typeof line === 'string').slice(-500).map(line => line.slice(0, 2000)),
       relationships: {
         ananya: relationshipFor('ananya'),
@@ -329,13 +342,189 @@ function load(): boolean {
         devika: memoriesFor('devika')
       },
       flags: Array.isArray(candidate.flags)
-        ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))].slice(0, 200)
+        ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))].slice(0, 500)
         : []
     };
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function load(): boolean {
+  try {
+    const storedActive = localStorage.getItem(ACTIVE_SLOT_KEY);
+    if (isValidSlotId(storedActive)) activeSlotId = storedActive;
+    let raw = localStorage.getItem(slotStorageKey(activeSlotId));
+
+    if (!raw) {
+      const legacy = LEGACY_SAVE_KEYS.map(key => localStorage.getItem(key)).find((value): value is string => !!value);
+      if (legacy) {
+        activeSlotId = 'slot-1';
+        raw = legacy;
+        localStorage.setItem(slotStorageKey(activeSlotId), legacy);
+      }
+    }
+    if (!raw) {
+      for (const id of slotIds) {
+        const candidate = localStorage.getItem(slotStorageKey(id));
+        if (candidate) {
+          activeSlotId = id;
+          raw = candidate;
+          break;
+        }
+      }
+    }
+    if (!raw || !restoreSave(raw)) return false;
+    localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
     save(true);
     return true;
-  } catch { return false; }
+  } catch {
+    return false;
+  }
 }
+
+type SaveSlotDetails = { summary: string; updated: string };
+function getSaveSlotDetails(id: string): SaveSlotDetails | null {
+  const raw = localStorage.getItem(slotStorageKey(id));
+  if (!raw) return null;
+  try {
+    const candidate = JSON.parse(raw) as Record<string, unknown>;
+    if (typeof candidate.beatId !== 'string' || !story[candidate.beatId]) return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE' };
+    let summary: string;
+    if (candidate.mode === 'free-roam') {
+      const world = normalizeWorldState(candidate.world);
+      summary = 'WEEK ' + world.week + ' · ' + currentWorldDay(world) + ' · ' + currentWorldPeriod(world);
+    } else {
+      const beat = story[candidate.beatId];
+      summary = (beat.day ?? 'OPENING') + ' · ' + (beat.period ?? 'STORY');
+    }
+    const updated = typeof candidate.savedAt === 'number' && Number.isFinite(candidate.savedAt)
+      ? new Date(candidate.savedAt).toLocaleString()
+      : 'LEGACY SAVE';
+    return { summary, updated };
+  } catch {
+    return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE' };
+  }
+}
+
+function renderSaveSlots(): void {
+  const list = $('#save-slot-list');
+  list.innerHTML = '';
+  $('#save-slots-active').textContent = 'ACTIVE SLOT · ' + activeSlotId.toUpperCase();
+  for (const id of slotIds) {
+    const details = getSaveSlotDetails(id);
+    const current = id === activeSlotId;
+    const card = document.createElement('article');
+    card.className = 'save-slot-card' + (current ? ' is-active' : '');
+    const heading = document.createElement('div');
+    heading.className = 'save-slot-heading';
+    const name = document.createElement('strong');
+    name.textContent = id.toUpperCase();
+    const status = document.createElement('small');
+    status.textContent = current ? 'ACTIVE' : details ? 'SAVED' : 'EMPTY';
+    heading.append(name, status);
+    const summary = document.createElement('p');
+    summary.textContent = details ? details.summary : 'No story saved in this slot.';
+    const updated = document.createElement('span');
+    updated.textContent = details ? details.updated : 'READY FOR A NEW STORY';
+    card.append(heading, summary, updated);
+    const actions = document.createElement('div');
+    actions.className = 'save-slot-actions';
+
+    if (saveSlotMode === 'load') {
+      if (details) {
+        const loadButton = document.createElement('button');
+        loadButton.type = 'button';
+        loadButton.textContent = 'LOAD THIS SAVE';
+        loadButton.addEventListener('click', () => loadSlot(id));
+        actions.append(loadButton);
+      }
+    } else if (saveSlotMode === 'save') {
+      const saveButton = document.createElement('button');
+      saveButton.type = 'button';
+      saveButton.textContent = current ? 'SAVE NOW' : pendingOverwriteSlot === id ? 'CONFIRM SAVE HERE' : details ? 'OVERWRITE WITH CURRENT SAVE' : 'SAVE CURRENT HERE';
+      saveButton.addEventListener('click', () => {
+        if (details && !current && pendingOverwriteSlot !== id) {
+          pendingOverwriteSlot = id;
+          renderSaveSlots();
+          return;
+        }
+        saveToSlot(id);
+      });
+      actions.append(saveButton);
+      if (details && !current) {
+        const loadButton = document.createElement('button');
+        loadButton.type = 'button';
+        loadButton.className = 'save-slot-secondary';
+        loadButton.textContent = 'LOAD';
+        loadButton.addEventListener('click', () => loadSlot(id));
+        actions.append(loadButton);
+      }
+    } else {
+      const newButton = document.createElement('button');
+      newButton.type = 'button';
+      newButton.textContent = details
+        ? pendingOverwriteSlot === id ? 'CONFIRM OVERWRITE' : 'OVERWRITE WITH NEW GAME'
+        : 'START NEW GAME HERE';
+      newButton.addEventListener('click', () => {
+        if (details && pendingOverwriteSlot !== id) {
+          pendingOverwriteSlot = id;
+          renderSaveSlots();
+          return;
+        }
+        startNewGameInSlot(id);
+      });
+      actions.append(newButton);
+    }
+    card.append(actions);
+    list.append(card);
+  }
+}
+
+function openSaveSlots(mode: SaveSlotMode): void {
+  saveSlotMode = mode;
+  pendingOverwriteSlot = null;
+  $('#save-slots-title').textContent = mode === 'new' ? 'Start a new story' : mode === 'save' ? 'Manage save slots' : 'Choose a story';
+  $('#save-slots-note').textContent = mode === 'new'
+    ? 'Choose an empty slot. Replacing an existing story requires a second confirmation.'
+    : mode === 'save'
+      ? 'Save your current progress to another slot, or load a different story.'
+      : 'Select a saved story to continue. Your other slots will remain untouched.';
+  renderSaveSlots();
+  $('#save-slots-modal').hidden = false;
+}
+
+function saveToSlot(id: string): void {
+  activeSlotId = id;
+  save(true);
+  $('#save-slots-modal').hidden = true;
+  toast('Current story saved to ' + id.toUpperCase() + '.');
+}
+
+function loadSlot(id: string): void {
+  const raw = localStorage.getItem(slotStorageKey(id));
+  if (!raw || !restoreSave(raw)) {
+    toast('That save slot could not be loaded.');
+    return;
+  }
+  activeSlotId = id;
+  localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
+  save(true);
+  $('#save-slots-modal').hidden = true;
+  begin(true);
+  toast('Loaded ' + id.toUpperCase() + '.');
+}
+
+function startNewGameInSlot(id: string): void {
+  activeSlotId = id;
+  state = freshState();
+  save(true);
+  $('#save-slots-modal').hidden = true;
+  begin(true);
+  toast('New story started in ' + id.toUpperCase() + '.');
+}
+
 function relationshipLabel(key: CharacterKey): string {
   const stats = state.relationships[key];
   if (stats.familiarity >= 5) return 'Growing familiar';
