@@ -22,6 +22,7 @@ This is the complete intended scope of THE NEIGHBOURS: an Android-first, offline
 - [x] First enterable Ravi Stores and tea-stall interiors.
 - [x] Enterable Kavya’s Bakery with a scheduled baker, product menu, wallet-checked order, time advance and persistent collection.
 - [x] Enterable Sahana Pharmacy with a scheduled pharmacist, general product information, wallet-checked purchases and bag inventory updates.
+- [x] Interactive open-air morning market with two scheduled vendors, six produce/spice products, vendor dialogue and persistent bag purchases.
 - [~] Home explorer with living room, kitchen, veranda and bedroom; touch hotspots, object descriptions, journal discoveries and time-advancing actions. Final room art, more rooms and deeper household simulation remain outstanding.
 - [~] Phone app shell with group messages, private neighbour threads, reply choices, neighbourhood feed, saved reactions and contacts. Gallery, calls, notifications, calendar and family threads remain outstanding.
 - [~] Bedroom computer desktop with project tasks, offline browser articles, local files and a games entry point. Notes editing, email, media player and a richer desktop ecosystem remain outstanding.
@@ -71,7 +72,7 @@ This is the complete intended scope of THE NEIGHBOURS: an Android-first, offline
 - [x] Sahana Pharmacy — everyday essentials, pharmacist questions, wallet-checked purchases and inventory updates.
 - [ ] Improve bakery with eat-in/take-away choices, seating, customer presence, stock and repeat-visit callbacks.
 - [ ] Improve pharmacy with stock/availability, more useful everyday product interactions and repeat visits.
-- [ ] Build the morning market as an interactive set of vendors and stalls.
+- [x] Build the morning market as an interactive set of vendors and stalls with produce/spice stalls, scheduled vendors and bag purchases.
 - [ ] Add a café/eatery and other story-relevant destinations.
 - [ ] Add more public spaces and meaningful outdoor interactions at the square, park and lakeside.
 - [ ] Make opening hours, stock, prices, crowd levels and NPC presence respond to day and time.

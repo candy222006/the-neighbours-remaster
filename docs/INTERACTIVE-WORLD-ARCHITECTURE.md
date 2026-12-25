@@ -22,11 +22,12 @@ A location is not considered interactive merely because it has a background, a m
 |---|---|---|
 | Story presentation | Playable dialogue/choice shell, expanded Week One and first integrated arrival cinematic | Needs more scene staging, social cutscenes, full playtesting and later chapter content |
 | World time | Four periods per day, authored NPC schedules, weather/calendar and travel | Needs unified room/place travel and stronger persistent simulation |
-| Map and places | Typed shared registry with home, lane, current public spaces, Ravi Stores, tea stall, bakery and pharmacy | Needs more destinations and shared room/place interaction rules |
+| Map and places | Typed shared registry with home, lane, public spaces, Ravi Stores, tea stall, bakery, pharmacy and interactive open-air market | Needs more destinations and shared room/place interaction rules |
 | Ravi Stores | Enterable shop, products, shopkeeper and purchases | Needs deeper repeat visits, stock behavior and migration to shared action definitions |
 | Tea stall | Enterable stall, menu, owner/regular interactions and purchases | Needs richer repeat visits, seating/service states and migration to shared action definitions |
 | Bakery | Enterable bakery, scheduled baker, menu, wallet-checked order, time advance and collection | Needs eat-in/take-away choices, seating, stock and customer variation |
 | Pharmacy | Enterable pharmacy, scheduled pharmacist, everyday essentials, general product questions and bag purchases | Needs stock/availability and richer repeat-visit interactions |
+| Morning market | Two scheduled vendors, produce/spice stalls, fresh-today dialogue and bag purchases | Needs bargaining, variable stock, crowd simulation and freshness changes over time |
 | Home | Four-room explorer: living room, kitchen, veranda and bedroom; touch hotspots, object inspection and time actions | Needs more rooms, connected doorway navigation, household encounters, final art and deeper object state |
 | Phone | App shell with group messages, private neighbour threads, saved replies, neighbourhood feed, likes and contacts | Needs home screen, notifications, gallery, calls, calendar, family threads and richer social features |
 | Computer | In-world desktop with projects, offline browser, local files and games entry point | Needs editable notes, email, media, richer apps and cross-device continuity |
