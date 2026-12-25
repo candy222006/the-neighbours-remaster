@@ -558,6 +558,8 @@ test('journal entries persist story choices, people, personal activities and fes
   assert.match(main, /id="journal-filter"/);
   assert.match(main, /id="journal-entry-list"/);
   assert.match(main, /state\.journal\.push\(entry\)/);
+  assert.match(main, /state\.journal\.some\(entry => entry\.id === sourceId\)/);
+  assert.match(main, /'story:' \+ state\.beatId/);
 });
 
 test('five save slots can load, copy current progress and require confirmation before overwriting', async () => {
@@ -594,6 +596,9 @@ test('text speed and skip-already-read settings persist independently of save sl
   assert.match(main, /function saveUserSettings\(\): void/);
   assert.match(main, /const delays: Record<TextSpeed, number> = \{ slow: 34, normal: 16, fast: 5, instant: 0 \}/);
   assert.match(main, /skipReadText && state\.readBeats\.includes\(beatId\)/);
+  assert.match(main, /if \(alreadyRead\)/);
+  assert.match(main, /autoSkipTimer = window\.setTimeout/);
+  assert.match(main, /if \(beat\.next && getAvailableChoices\(beat\.choices, state\)\.length === 0\)/);
   assert.match(main, /\$\('#next-button'\)\.textContent = isTyping \? 'SKIP TEXT/);
   assert.match(main, /state\.readBeats\.push\(state\.beatId\)/);
 });
