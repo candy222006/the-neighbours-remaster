@@ -576,7 +576,7 @@ function renderInventory(): void {
     items.append(empty);
   } else {
     for (const [id, count] of owned) {
-      const item = raviStoreItems.find(candidate => candidate.id === id);
+      const item = raviStoreItems.find(candidate => candidate.id === id) ?? PHARMACY_PRODUCTS.find(candidate => candidate.id === id);
       const row = document.createElement('div');
       row.className = 'inventory-item';
       const name = document.createElement('strong');
@@ -1303,13 +1303,17 @@ function renderTownMap(): void {
   const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   const canVisitTeaStall = state.flags.includes('visited-tea-stall');
   const canVisitBakery = state.flags.includes('visited-bakery');
-  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery);
+  const canVisitPharmacy = state.flags.includes('visited-pharmacy');
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy);
   if (selected.id === 'tea') {
     visitButton.disabled = !canVisitTeaStall;
     visitButton.textContent = 'ENTER THE TEA STALL  →';
   } else if (selected.id === 'bakery') {
     visitButton.disabled = !canVisitBakery;
     visitButton.textContent = 'ENTER KAVYA’S BAKERY  →';
+  } else if (selected.id === 'pharmacy') {
+    visitButton.disabled = !canVisitPharmacy;
+    visitButton.textContent = 'ENTER SAHANA PHARMACY  →';
   } else {
     visitButton.disabled = !canVisitStore;
     visitButton.textContent = canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
@@ -1476,6 +1480,7 @@ function renderDailyLife(): void {
       state.world = result.state;
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
       if (result.activity.id === 'visit-bakery' && !state.flags.includes('visited-bakery')) state.flags.push('visited-bakery');
+      if (result.activity.id === 'visit-pharmacy' && !state.flags.includes('visited-pharmacy')) state.flags.push('visited-pharmacy');
       save(true);
       renderDailyLife();
       if (result.activity.id === 'visit-store') {
@@ -1491,6 +1496,9 @@ function renderDailyLife(): void {
       } else if (result.activity.id === 'visit-bakery') {
         renderBakery();
         $('#bakery-modal').hidden = false;
+      } else if (result.activity.id === 'visit-pharmacy') {
+        renderPharmacy();
+        $('#pharmacy-modal').hidden = false;
       }
     });
     activities.append(button);
@@ -2182,6 +2190,13 @@ $('#journal-filter').addEventListener('change', renderJournal);
 $('#map-button').addEventListener('click', () => { clearAutoSkipTimer(); selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { clearAutoSkipTimer(); renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
+  if (selectedMapLocation === 'pharmacy') {
+    if (!state.flags.includes('visited-pharmacy')) { toast('You have not visited the pharmacy yet.'); return; }
+    $('#town-map-modal').hidden = true;
+    renderPharmacy();
+    $('#pharmacy-modal').hidden = false;
+    return;
+  }
   if (selectedMapLocation === 'bakery') {
     if (!state.flags.includes('visited-bakery')) { toast('You have not visited the bakery yet.'); return; }
     $('#town-map-modal').hidden = true;
@@ -2301,6 +2316,7 @@ $('#store-buy-button').addEventListener('click', () => {
 });
 $('#bakery-talk-button').addEventListener('click', talkToKavya);
 $('#bakery-collect-button').addEventListener('click', finishBakeryOrder);
+document.querySelectorAll<HTMLButtonElement>('[data-pharmacy-question]').forEach(button => button.addEventListener('click', () => answerPharmacyQuestion(button.dataset.pharmacyQuestion ?? '')));
 $('#phone-button').addEventListener('click', () => { clearAutoSkipTimer(); renderPhone(); $('#phone-modal').hidden = false; });
 $('#inventory-button').addEventListener('click', () => { clearAutoSkipTimer(); renderInventory(); $('#inventory-modal').hidden = false; });
 $('#history-button').addEventListener('click', () => {
