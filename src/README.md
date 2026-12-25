@@ -21,7 +21,7 @@ The application entry point is main.ts; responsive visual-novel presentation liv
 - world/interactions.ts — pure contextual-action validation and atomic state effects. Existing screens are not yet all migrated to it.
 - world/home-rooms.ts — authored home rooms, hotspots and contextual action definitions.
 - world/computer.ts — offline desktop tasks, reference articles and local files.
-- world/bakery.ts and world/pharmacy.ts — authored product catalogues.
+- world/bakery.ts, world/pharmacy.ts and world/market.ts — authored product/stall catalogues.
 - animation/cutscene.ts — deterministic cutscene timeline state reducer.
 - animation/cutscene-player.ts — skippable playback controller; natural completion and Skip resolve to the same final state.
 - animation/cutscenes.ts — authored cinematic timelines, including the integrated arrival sequence.
