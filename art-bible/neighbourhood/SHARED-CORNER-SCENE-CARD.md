@@ -3,11 +3,11 @@
 Status: first visual study generated; not approved and not stored in the repository.
 Stable scene ID: `neighbourhood-shared-corner`
 Parent area: `main-neighbourhood`
-Intended position: at or just inside the south-west town connector, as the entrance-side pause point.
+Intended position: at or just inside the residential entrance, as the entrance-side pause point. Exact compass bearing and road geometry remain unresolved.
 
 ## Source facts
 
-The Chapter One story bible establishes a shared corner with a shade tree, bench and notice board. The neighbourhood spatial canon places a modest notice board only at the south-west town connector, not in the central green. The working reconciliation is therefore one entrance-side shared corner, not a second plaza in the residential core.
+The Chapter One story bible establishes a shared corner with a shade tree, bench and notice board. The neighbourhood spatial canon places the notice board at the entrance-side shared corner, not in the central green. No compass direction or exact connector geometry is established. The working reconciliation is therefore one entrance-side shared corner, not a second plaza in the residential core.
 
 The wider area is a quiet, gently curving local road through a broad planted landscape, with detached homes staggered behind gardens and boundary walls. It must not look like a dense row-house street or a resort entrance.
 
@@ -42,7 +42,9 @@ The study should be judged against the user's spatial preference: detached house
 
 1. `neighbourhood-shared-corner-approach` — approach from the town road.
 2. `neighbourhood-shared-corner-bench` — closer view of the bench and notice board.
-3. `neighbourhood-entry-southwest` — road continuing from the shared corner into the residential bend.
+3. `neighbourhood-residential-entry` — road continuing from the shared corner into the residential bend.
+
+The neutral `neighbourhood-residential-entry` label replaces the earlier compass-bearing draft label; it does not establish a direction on the map.
 
 Do not generate the connected angles until the first study is reviewed and one layout is selected. They must be derived from the same tree, bench, notice board, road edge and surrounding vegetation.
 
