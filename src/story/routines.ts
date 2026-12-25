@@ -81,6 +81,18 @@ const routines: RoutineWindow[] = [
     beatIds: ['thursday-devika-return', 'thursday-devika-hello', 'thursday-devika-intro', 'thursday-devika-chat', 'thursday-devika-help']
   },
   {
+    character: 'ananya',
+    name: 'Ananya Rao',
+    role: 'Interior designer',
+    day: 'WEDNESDAY',
+    period: 'LATE MORNING',
+    activity: 'Reviewing tile samples and a client floor plan on her veranda',
+    location: 'Ananya’s garden',
+    locationId: 'ananya',
+    availability: 'around',
+    beatIds: ['wednesday-week-two-ananya-work', 'wednesday-week-two-ananya-opinion', 'wednesday-week-two-ananya-process', 'wednesday-week-two-ananya-close']
+  },
+  {
     character: 'meera',
     name: 'Meera Iyer',
     role: 'Freelance photographer',
