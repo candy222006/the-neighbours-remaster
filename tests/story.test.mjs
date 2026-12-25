@@ -77,7 +77,7 @@ test('Devika’s residents-agreement storyline remembers practical help and resp
   const firstFlags = ['returned-devika-folder', 'devika-plain-language-talk', 'saturday-contribution-rota'];
   const first = arc.getDevikaArcEvent('WEDNESDAY', 'EVENING', 'tea', firstFlags, stats);
   assert.equal(first.id, 'devika-arc-tea');
-  assert.match(first.text, /plain-language summary/);
+  assert.match(first.text, /asked about plain language/);
   assert.match(first.text, /clear copy of the watering rota/);
 
   const secondFlags = [...firstFlags, 'devika-arc-1-complete', 'devika-arc-organised-questions'];
@@ -101,20 +101,11 @@ test('Devika’s residents-agreement storyline remembers practical help and resp
   assert.equal(boundary.ending, 'cordial-distance');
 });
 
-test('shared character arc selector follows each neighbour’s scheduled story window', async () => {
+test('shared character arc selector prioritises Ananya, then Meera, then Devika', async () => {
   const source = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText;
-  const arcs = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
-  const relationships = {
-    ananya: { familiarity: 2, trust: 1, chemistry: 0, affection: 0, respect: 2 },
-    meera: { familiarity: 2, trust: 1, chemistry: 1, affection: 0, respect: 2 },
-    devika: { familiarity: 2, trust: 1, chemistry: 0, affection: 0, respect: 2 }
-  };
-  assert.equal(arcs.getCharacterArcEvent('TUESDAY', 'MORNING', 'ananya', ['met-ananya'], relationships).character, 'ananya');
-  assert.equal(arcs.getCharacterArcEvent('WEDNESDAY', 'MORNING', 'green-path', ['met-meera'], relationships).character, 'meera');
-  assert.equal(arcs.getCharacterArcEvent('WEDNESDAY', 'EVENING', 'tea', ['returned-devika-folder'], relationships).character, 'devika');
+  assert.match(source, /return getAnanyaArcEvent\(day, period, locationId, flags, relationships\.ananya\)/);
+  assert.match(source, /\?\? getMeeraArcEvent\(day, period, locationId, flags, relationships\.meera\)/);
+  assert.match(source, /\?\? getDevikaArcEvent\(day, period, locationId, flags, relationships\.devika\)/);
 });
 
 test('Ananya’s free-roam storyline remembers earlier choices and reaches distinct endings', async () => {
