@@ -98,3 +98,11 @@ test('both grandparents appear in the People journal with temporary initials unt
   assert.match(main, /Saraswathi Rao \(Ajji\)/);
   assert.match(main, /person-portrait-initial/);
 });
+
+
+test('grandparent story moments are reachable from inside the grandparents home explorer', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /peopleAt\(day, period, 'home', state\.flags/);
+  assert.match(main, /getCharacterArcEvent\(day, period, 'home', state\.flags/);
+  assert.match(main, /else if \(!\$\('#home-exploration-modal'\)\.hidden\) renderHomeExploration\(\)/);
+});
