@@ -652,7 +652,7 @@ test('journal entries persist story choices, people, personal activities and fes
   assert.match(main, /recordJournalEntry\('story'/);
   assert.match(main, /recordJournalEntry\('people'/);
   assert.match(main, /recordJournalEntry\('activity'/);
-  assert.match(main, /recordJournalEntry\(event\.completeFlag \? 'festival' : 'personal'/);
+  assert.match(main, /recordJournalEntry\(event\.category \?\? \(event\.completeFlag \? 'festival' : 'personal'\)/);
   assert.match(main, /event\.completeFlag && !state\.flags\.includes\(event\.completeFlag\)/);
   assert.match(main, /id="journal-modal"/);
   assert.match(main, /id="journal-filter"/);

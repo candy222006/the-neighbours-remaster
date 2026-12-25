@@ -848,7 +848,19 @@
 @media(max-width:420px){.cafe-menu{grid-template-columns:1fr}.cafe-wallet{align-items:flex-start;flex-direction:column}}
 
 
-.phone-calendar-content h3,.phone-notifications-content h3{margin:0 0 8px;color:#f0d2a9;font:22px Georgia,serif}
+.phone-calendar-content h3,.phone-notifications-content h3,.phone-plans-content h3{margin:0 0 8px;color:#f0d2a9;font:22px Georgia,serif}
+.phone-plans-content>p{margin:0 0 12px;color:#c1c8ba;font:12px/1.55 Georgia,serif}
+.phone-objective-card{display:grid;gap:8px;margin:11px 0;padding:13px;border:1px solid #ffffff20;background:#ffffff07}
+.phone-objective-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.phone-objective-top small,.phone-objective-timing{color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.1em}
+.phone-objective-status{padding:4px 7px;border-radius:99px;background:#ffffff10;color:#c5cbbf;font-size:8px;font-weight:900;letter-spacing:.08em}
+.phone-objective-status.is-active{color:#b9dfc1;background:#b9dfc118}
+.phone-objective-card h4{margin:0;color:#f0d2a9;font:17px Georgia,serif}
+.phone-objective-card p{margin:0;color:#c1c8ba;font:12px/1.55 Georgia,serif}
+.phone-objective-next{padding-top:8px;border-top:1px solid #ffffff18}
+.phone-objective-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.phone-objective-actions button{min-height:38px;padding:8px 11px;border:1px solid #ffffff24;background:#ffffff08;color:#e7e0d4;font:800 9px Georgia,serif;letter-spacing:.08em}
+.phone-objective-actions button:first-child{border-color:#d5b58a55;background:#d5b58a18;color:#f0d2a9}
 .phone-calendar-content>p{margin:0 0 12px;color:#c1c8ba;font:12px/1.55 Georgia,serif}
 .phone-calendar-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:12px 0}
 .phone-calendar-days button{padding:9px 2px;border:1px solid #ffffff20;background:#ffffff07;color:#c5cbbf;font-size:8px;font-weight:900}

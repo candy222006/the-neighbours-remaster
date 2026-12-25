@@ -8,6 +8,8 @@ export type ObjectiveDefinition = {
   title: string;
   description: string;
   source: string;
+  timing?: string;
+  nextStep?: string;
   requiredFlags?: readonly string[];
   blockedFlags?: readonly string[];
   availableFromDay?: number;
