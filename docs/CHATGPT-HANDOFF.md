@@ -430,3 +430,11 @@ No artwork, canon, Android packaging or device testing was touched. No manual br
 ### Next exact task
 
 Run a reproducible Chapter One route audit from the current source/tests, reconcile the narrative tracker and script metrics, then inspect PR #26 in full and decide whether its home work can be safely rebased or should be rebuilt as a clean follow-up. After that, complete the outstanding clean/migrated-save family-call checks and begin Chapter Two script production from the new campaign proposal.
+
+
+### Route-audit result — PR #41
+
+- Added a reproducible Chapter One route-metrics test to `tests/story.test.mjs`.
+- Latest corrected run [51865834704](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51865834704) passed: 188 tests, story/relationship validation, TypeScript and production build.
+- Source-derived metrics: 258 beats; 23,302 words across all beat text, choice labels and choice responses; shortest complete route 5,486 words; longest complete route 10,283 words.
+- The earlier screenplay estimate of 23,170 total / 12,144 longest is not reproduced by the new explicit graph calculation. The tracker and screenplay now record the new definition and retain the older figures only as historical estimates.
