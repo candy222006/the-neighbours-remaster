@@ -25,6 +25,7 @@ Scope: environment artwork, location continuity and art-bible records. Character
 - Reconciled the Chapter One shared-corner description with the entrance-only notice-board rule.
 - Corrected the Rao home record so the upper floor and Candy's guest-room floor are not treated as established.
 - Aligned `docs/CHARACTER-BIBLE.md` ages with the current Chapter One story bible: Ananya 34, Meera 28, Devika 34.
+- Clarified the character-art handoff: Ananya is complete; only Meera and Devika remain in the user's portrait-generation batch. Existing Meera/Devika files are retained as references until the new versions arrive.
 - Added the canon/evidence hierarchy so observed, proposed, unresolved and approved details are not confused.
 
 ## Visual-study status
