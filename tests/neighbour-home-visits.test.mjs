@@ -89,3 +89,19 @@ test('visit state serialises into a compact save-friendly snapshot and can be en
   assert.equal(visits.endNeighbourHomeVisit(started.state), null);
   assert.equal(visits.getNeighbourHomeVisitSnapshot(null), null);
 });
+
+
+test('visit lifecycle rejects unknown homes and supports the two newly authored households', () => {
+  const unknown = visits.beginNeighbourHomeVisit('not-a-home', 4, { invited: false, familyAccess: false });
+  assert.equal(unknown.ok, false);
+  assert.equal(unknown.reason, 'unknown-home');
+  assert.equal(unknown.state, null);
+
+  const shetty = visits.beginNeighbourHomeVisit('shetty-home', 4, { invited: false, familyAccess: false });
+  assert.equal(shetty.ok, true);
+  assert.equal(shetty.state.roomId, 'front-veranda');
+
+  const nayak = visits.beginNeighbourHomeVisit('nayak-home', 4, { invited: false, familyAccess: false });
+  assert.equal(nayak.ok, true);
+  assert.equal(nayak.state.roomId, 'front-veranda');
+});
