@@ -36,7 +36,9 @@ export function getAnanyaWeekFive(c: ArcContext): AnanyaEvent | null {
 
   if (!has(f, 'ananya-ch1-w5-garden-complete')) {
     if (!sceneReady(c, 5, 'FRIDAY', 'MORNING', 'ananya')) return null;
-    const scene = has(f, 'ananya-ch1-w4-hobby')
+    const scene = has(f, 'ananya-ch1-boundary')
+      ? 'Ananya has kept the sketchbook closed beside her. She asks about the square, the residents and whether the rainwater has finally stopped running towards the shop. Her voice is friendly, but she does not invite the conversation into her private life. When a family message arrives, she answers it without turning the screen away. “I am trying to be clearer about what I can share,” she says, then looks back at the drawing.'
+      : has(f, 'ananya-ch1-w4-hobby')
       ? 'The embroidery is finished. The little yellow sun sits above a crooked blue line. Ananya turns it over in her hands. “I used to make these for my sister. She still has one that looks like a potato wearing a crown.” She laughs, then folds the cloth carefully and puts it away.'
       : has(f, 'ananya-ch1-w4-free-time')
         ? 'A second-hand book and a ridiculous yellow notebook rest beside her tea. “I went to the bookshop. I bought the notebook too. I have written exactly one thing in it: ‘Do not buy more notebooks.’” She looks pleased with herself.'
