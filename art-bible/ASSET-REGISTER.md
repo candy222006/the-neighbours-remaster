@@ -7,8 +7,8 @@ This register tracks files currently present in `art-bible/`. Presence in the re
 | Current file | Intended subject from filename | Review status | Notes |
 |---|---|---|---|
 | `bg01_grandparents_house_exterior.png` | Grandparents' house exterior | Continuity review pending | Treat as a source/reference image until its property layout is checked against the location record. |
-| `bg02_grandparents_living_room.png` | Grandparents' living room | Continuity review pending | Must be reconciled with the final foyer, dining and room adjacency plan. |
-| `bg03_grandparents_kitchen.png` | Grandparents' kitchen | Continuity review pending | Check kitchen access, service exit and sightlines against the ground-floor plan. |
+| `bg02_grandparents_living_room.png` | Grandparents' living room | Continuity review pending | Visually inspected: left timber-framed window, family-photo wall, wooden seating, coffee table, display cabinet and rear-right opening. See Rao home location record. |
+| `bg03_grandparents_kitchen.png` | Grandparents' kitchen | Continuity review pending | Visually inspected: L-shaped counter, sink/window side, rear cooking counter and right-side covered exterior opening. Formal connection remains unresolved; see Rao home location record. |
 | `bg05_provision_shop.png` | Provision shop | Continuity review pending | Existing playable location; retain as source art while checking its relationship to the town. |
 | `bg06_tea_stall.png` | Tea stall | Continuity review pending | Visually inspected: open-air metal counter, simple roof, roadside tree, stools/table and opposite-road view. See `town/TEA-STALL-LOCATION.md`. |
 | `bg07_green_walking_path.png` | Green walking path | Continuity review pending | Check landscape and path geography against the neighbourhood/town map. |
