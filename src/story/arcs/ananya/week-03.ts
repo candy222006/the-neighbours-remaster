@@ -29,7 +29,7 @@ export function getAnanyaWeekThree(c: ArcContext): AnanyaEvent | null {
   if (!has(f, 'ananya-ch1-w3-rain-complete')) {
     if (!sceneReady(c, 3, 'SATURDAY', 'MORNING', 'square')) return null;
     const scene = has(f, 'ananya-ch1-w3-list-help')
-      ? 'Ananya is kneeling beside the board with a folded grocery list tucked into her back pocket. “I crossed off everything we bought. I have never felt so victorious over coriander.” A resident calls her over to look at the wet paving. She puts the list away and studies the ground with you.\\n\\nAnanya: “The rain has shown us where the water wants to go. We should probably listen.”'
+      ? 'Ananya is kneeling beside the board with a folded grocery list tucked into her back pocket. “I crossed off everything we bought. I have never felt so victorious over coriander.” A resident calls her over to look at the wet paving. She puts the list away and studies the ground with you.\n\nAnanya: “The rain has shown us where the water wants to go. We should probably listen.”'
       : has(f, 'ananya-ch1-w3-family-talk')
         ? 'A small paper bridge sits on the bench, protected beneath a clear plastic folder. Ananya has brought it to show the residents’ children. “They wanted to test it in the rain. I said no. They heard ‘not yet’.” She smiles, then notices the water gathering beside the planting bed. “Well. Here is a real engineering problem.”'
         : 'Ananya arrives with a paper cup balanced on the folded plan. “I bought the bananas. The household committee has been appeased.” A sudden shower sends two residents under the awning. She watches the water cross the chalk line, then crouches beside the shallow pool. “There. That is the bit I was worried about.”';

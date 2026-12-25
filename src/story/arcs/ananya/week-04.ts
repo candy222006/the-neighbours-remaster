@@ -29,10 +29,10 @@ export function getAnanyaWeekFour(c: ArcContext): AnanyaEvent | null {
   if (!has(f, 'ananya-ch1-w4-tea-complete')) {
     if (!sceneReady(c, 4, 'FRIDAY', 'EVENING', 'tea')) return null;
     const scene = has(f, 'ananya-ch1-w4-hobby')
-      ? 'She has a tiny thread bracelet tied around her wrist. “The sun is finished. I am not showing you the bird yet.”\\n\\nYou: “There is a bird?”\\nAnanya: “There is an attempt. It may become a cloud. I have not decided.” She turns the bracelet around her wrist, pleased with it in spite of herself.'
+      ? 'She has a tiny thread bracelet tied around her wrist. “The sun is finished. I am not showing you the bird yet.”\n\nYou: “There is a bird?”\nAnanya: “There is an attempt. It may become a cloud. I have not decided.” She turns the bracelet around her wrist, pleased with it in spite of herself.'
       : has(f, 'ananya-ch1-w4-listened')
-        ? 'She slides into the space beside the counter and exhales. “I complained for thirty seconds and you did not turn it into a life plan. Unexpectedly pleasant.”\\n\\nYou: “I was saving the life plan for the second cup.”\\nAnanya: “Then I am leaving before you get ideas.” She laughs and asks whether your week has been any less chaotic.'
-        : 'She notices you and lifts the paper cup. “I did not need rescuing this week. The school group found the chart paper, the contractor found the drain and I found ten minutes.”\\n\\nYou: “A productive week.”\\nAnanya: “Do not say that too loudly. Someone will give me another task.” She looks genuinely relieved to have reached the tea stall on her own time.';
+        ? 'She slides into the space beside the counter and exhales. “I complained for thirty seconds and you did not turn it into a life plan. Unexpectedly pleasant.”\n\nYou: “I was saving the life plan for the second cup.”\nAnanya: “Then I am leaving before you get ideas.” She laughs and asks whether your week has been any less chaotic.'
+        : 'She notices you and lifts the paper cup. “I did not need rescuing this week. The school group found the chart paper, the contractor found the drain and I found ten minutes.”\n\nYou: “A productive week.”\nAnanya: “Do not say that too loudly. Someone will give me another task.” She looks genuinely relieved to have reached the tea stall on her own time.';
     return makeEvent(
       'ananya-ch1-w4-tea',
       'One cup before going home',
