@@ -117,14 +117,11 @@ The current length test is an early floor, not the final acceptance target. Befo
 
 - Verification note: the first CI run caught one outdated regression assertion that still expected the old direct home-route transition. The test now validates the new three-way branch and convergence instead; the story data itself passed the new branch tests.
 
-## New pass — Week two begins with a consequential neighbourhood task
 
-- Extended the playable story beyond its original Sunday-night stopping point. The player can now continue into a second Monday rather than reaching a hard terminal ending after the first week.
-- Opened week two with a grounded follow-through from the neighbourhood: rainwater collecting near the square after overnight rain.
-- Added three genuinely different ways to contribute: help Ananya assess the waterline, help Devika organise resident consultation, or help Meera compare photographs.
-- Each approach has its own scene, persistent event flag, character memory and distinct relationship consequence. All routes converge on a shared, low-key next-step scene without pretending the player chose all three.
-- Kept the issue appropriately small and communal: the characters gather information first rather than turning an ordinary maintenance concern into a dramatic crisis.
-- Connected Ananya, Meera and Devika's Monday activities to the same authored town-presence source used by the LIFE panel and map; the active character is shown as with-you while the others remain around the square.
-- Added focused character-presentation cues for the three branch scenes so the new interactions use the existing expression and pose system.
-- Added automated coverage for the new transition, Monday route, all three effects, branch convergence and shared map/LIFE presence.
-- Next narrative step: build out the second week with the same attention to independent character lives, meaningful optional encounters and consequences that carry forward.
+## Scope correction — Chapter One is the original seven-day arc
+
+- Chapter One remains Monday through Sunday, as defined in the game design foundation.
+- The playable week-two extension was premature and has been removed from the active Chapter One route. Its commits remain in repository history; those scenes are not part of the current playable chapter.
+- Chapter Two will be planned and written separately after Chapter One is complete and reviewed.
+- Chapter One is grouped into three acts: **Act I — Arrival (Monday)**, **Act II — Familiar Faces (Tuesday–Thursday)** and **Act III — A Place in the Neighbourhood (Friday–Sunday)**.
+- Current priority is completion, coherence and essential interaction systems—not extending the calendar or polishing already-working details.
