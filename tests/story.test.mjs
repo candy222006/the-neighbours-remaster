@@ -1200,6 +1200,16 @@ test('Ananya’s weekly story files contain multi-exchange scenes and multiple p
   assert.match(weekFive, /ananya-ch1-pressed-romance/);
   assert.match(weekFive, /marriage/);
   assert.match(weekFive, /children/);
+  assert.match(weekThree, /ananya-ch1-w2-curious/);
+  assert.match(weekThree, /ananya-ch1-w2-playful/);
+  assert.match(weekThree, /ananya-ch1-w3-list-help/);
+  assert.match(weekThree, /ananya-ch1-w3-family-talk/);
+  assert.match(weekFour, /ananya-ch1-w3-drainage/);
+  assert.match(weekFour, /ananya-ch1-w3-user-test/);
+  assert.match(weekFour, /ananya-ch1-w3-rushed/);
+  assert.match(weekFive, /ananya-ch1-w4-hobby/);
+  assert.match(weekFive, /ananya-ch1-w4-free-time/);
+  assert.match(weekFive, /ananya-ch1-w4-time/);
 });
 
 test('Ananya Chapter One outcomes are provisional, saved and gated by trust and respect', async () => {
@@ -1207,6 +1217,7 @@ test('Ananya Chapter One outcomes are provisional, saved and gated by trust and 
   const registry = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(source, /c\.stats\.trust <= 1 \|\| c\.stats\.respect <= 1/);
+  assert.match(source, /c\.stats\.trust >= 3 && c\.stats\.respect >= 3 && c\.stats\.familiarity >= 3/);
   assert.match(source, /trusted-neighbour/);
   assert.match(source, /unresolved-spark/);
   assert.match(source, /cordial/);
