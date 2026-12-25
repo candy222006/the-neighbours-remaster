@@ -1,0 +1,187 @@
+import type { ChoiceEffect, RelationshipStats } from '../types';
+import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
+import type { CharacterArcChoice, CharacterArcEvent } from './types';
+
+export type DevikaArcEvent = CharacterArcEvent;
+
+const teaDays: WorldDay[] = ['WEDNESDAY', 'FRIDAY', 'SUNDAY'];
+
+function effect(changes: Partial<RelationshipStats>, memory: string, flag: string): ChoiceEffect[] {
+  return [{ character: 'devika', changes, memory, flag }];
+}
+
+export function getDevikaArcEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: 'home' | 'lane' | 'provision' | 'tea' | 'ananya' | 'green-path' | 'square' | 'market' | 'lake',
+  flags: string[],
+  stats: RelationshipStats
+): DevikaArcEvent | null {
+  if (!flags.includes('returned-devika-folder') || flags.includes('devika-arc-complete')) return null;
+  const has = (flag: string) => flags.includes(flag);
+  const atTea = locationId === 'tea' && period === 'EVENING' && teaDays.includes(day);
+  const atMarket = locationId === 'market' && day === 'THURSDAY' && period === 'MORNING';
+
+  if (!has('devika-arc-1-complete')) {
+    if (!atTea) return null;
+    const callbacks = [
+      has('devika-plain-language-talk')
+        ? 'She remembers that I asked about plain language. “You were right. If the residents cannot explain the agreement back to me, the wording is not finished.”'
+        : '',
+      has('devika-client-pressure-talk')
+        ? 'She recalls our earlier conversation about clients who want a particular answer. “The same thing happens in a residents’ meeting, only with more people talking at once.”'
+        : '',
+      has('saturday-contribution-devika')
+        ? 'She thanks me for checking the sign-up sheet on Saturday. “You caught the duplicate address before I sent the list around.”'
+        : '',
+      has('saturday-contribution-rota')
+        ? 'She has kept the clear copy of the watering rota we wrote together. “That was a useful afternoon. Nobody has asked me which version is current since.”'
+        : ''
+    ].filter(Boolean).join(' ');
+    return {
+      id: 'devika-arc-tea',
+      character: 'devika',
+      speaker: 'Devika',
+      title: 'A document everyone can understand',
+      locationId: 'tea',
+      completeFlag: 'devika-arc-1-complete',
+      text: 'Devika has a slim folder beside her tea, held closed by a neat elastic band. “The residents’ association has asked me to review a short maintenance agreement for the shared spaces. It covers the path, the noticeboard and the small garden corner. Nothing dramatic, but the wording has to be clear before anyone agrees to it.” She turns the folder so I can see a page covered in careful annotations. “The difficult part is not writing a formal sentence. It is making sure everyone understands what they are agreeing to, including what they are not agreeing to.” ' + (callbacks ? callbacks + ' ' : '') + 'She takes a sip of tea. “I can explain the options. I cannot make the decision for them. That distinction is taking longer to communicate than the document itself.”',
+      choices: [
+        {
+          label: has('devika-plain-language-talk') ? 'Ask how she plans to make the agreement easier to explain.' : 'Ask what usually makes a shared agreement confusing.',
+          response: '“People hear a familiar word and assume it means the same thing to everyone. I am preparing a plain-language summary beside the formal version, so nobody has to guess.”',
+          effects: effect({ familiarity: 1, respect: 1 }, 'Candy asked Devika how she makes shared agreements understandable to residents.', 'devika-arc-plain-language')
+        },
+        {
+          label: 'Offer to help organise the residents’ questions before the meeting.',
+          response: '“That would be useful if you can keep the questions in their own words. I do not want to tidy them so much that the original concern disappears.”',
+          effects: effect({ trust: 1, familiarity: 1 }, 'Candy offered practical help organising residents’ questions without speaking for them.', 'devika-arc-organised-questions')
+        },
+        {
+          label: 'Wish her luck and let her finish her tea in peace.',
+          response: '“Thank you. A quiet cup of tea is becoming an increasingly rare professional resource.”',
+          effects: effect({ respect: 1 }, 'Candy respected Devika’s time and did not turn her break into another consultation.', 'devika-arc-respected-time')
+        }
+      ]
+    };
+  }
+
+  if (!has('devika-arc-2-complete')) {
+    if (!atMarket) return null;
+    const callback = has('devika-arc-plain-language')
+      ? 'She has brought the plain-language summary I asked about and placed it beside the formal agreement.'
+      : has('devika-arc-organised-questions')
+        ? 'She has sorted the residents’ questions into a list, keeping their original wording beside each point.'
+        : 'She has two versions of the agreement open on the counter and is checking that the summary matches the formal wording.';
+    return {
+      id: 'devika-arc-market',
+      character: 'devika',
+      speaker: 'Devika',
+      title: 'Fair does not always mean identical',
+      locationId: 'market',
+      completeFlag: 'devika-arc-2-complete',
+      text: 'Devika is standing beneath the market awning with a folder tucked safely inside her tote. ' + callback + ' Two residents have different ideas about how the shared maintenance cost should be divided. One wants every household to contribute the same amount. Another thinks the people who use the space most should contribute more. Devika listens to both, then points to the paragraph that explains what the association is actually allowed to decide. “I can clarify the choices and their consequences. I cannot quietly turn my preference into a rule and call it legal guidance.” She looks at me. “How would you help them move forward without making the decision for them?”',
+      choices: [
+        {
+          label: 'Ask her to explain the options in plain language, including the trade-offs.',
+          response: '“That is what I will do. Once the trade-offs are visible, the residents can decide which one they can live with.”',
+          effects: effect({ respect: 1, trust: 1 }, 'Candy supported Devika’s role in explaining options without choosing for the residents.', 'devika-arc-respected-autonomy')
+        },
+        {
+          label: 'Suggest collecting each household’s questions before the vote.',
+          response: '“A written list would help. It gives quieter residents a chance to raise something without having to interrupt the loudest person in the room.”',
+          effects: effect({ familiarity: 1, trust: 1 }, 'Candy helped Devika make room for every resident to ask questions.', 'devika-arc-question-round')
+        },
+        {
+          label: 'Tell her to choose the fairest option and put an end to the argument.',
+          response: '“I understand the temptation. But if I choose for them, they will blame the advice instead of owning the decision. I will not do that.”',
+          effects: [{ character: 'devika', changes: { trust: -1, respect: -1 }, memory: 'Candy asked Devika to decide the residents’ shared policy for them.', flag: 'devika-arc-pressured-decision' }]
+        }
+      ]
+    };
+  }
+
+  if (!has('devika-arc-3-complete')) {
+    if (!atTea) return null;
+    return {
+      id: 'devika-arc-boundaries',
+      character: 'devika',
+      speaker: 'Devika',
+      title: 'Knowing where your responsibility ends',
+      locationId: 'tea',
+      completeFlag: 'devika-arc-3-complete',
+      text: 'Devika arrives later than usual, with her folder finally closed. “The meeting is scheduled. Everyone has the summary, and they have had time to send questions before they arrive.” She sounds relieved, but not triumphant. “I used to think being competent meant being available whenever someone needed an answer. That is not sustainable. After my divorce, people had an opinion about nearly every decision I made. I learned that explaining a choice is not the same as handing the choice over.” She lets that sit for a moment, then adds, with a dry smile, “I am still practising the distinction. Some days better than others.”',
+      choices: [
+        {
+          label: 'Tell her she can help people without carrying their decisions for them.',
+          response: '“Exactly. I can make the options clearer. The responsibility for choosing still belongs to the people involved.”',
+          effects: effect({ respect: 1, trust: 1 }, 'Candy understood Devika’s boundary between professional guidance and personal responsibility.', 'devika-arc-respected-boundary')
+        },
+        {
+          label: 'Offer to help with meeting logistics so she can focus on the document.',
+          response: '“That would help. If you can make sure everyone has the same copy, I can spend the meeting answering the actual questions.”',
+          effects: effect({ trust: 1, familiarity: 1 }, 'Candy offered practical support that left Devika in control of her professional work.', 'devika-arc-practical-support')
+        },
+        {
+          label: 'Ask whether her divorce is why she is so careful about decisions.',
+          response: '“I mentioned it because it is part of my life, not because I want to examine it over tea. I would rather leave the details there.”',
+          effects: [{ character: 'devika', changes: { trust: -1, respect: -1 }, memory: 'Candy asked Devika to explain personal details she had not offered to discuss.', flag: 'devika-arc-crossed-boundary' }]
+        }
+      ]
+    };
+  }
+
+  if (!atTea) return null;
+  let ending = 'professional-respect';
+  let endingText = 'The residents reach a decision after the questions have been answered. The agreement is shorter than the first draft and clearer about who is responsible for what. Devika checks the final copy, then closes the folder. “It is not perfect, but everyone understands what they have agreed to. That is a much better place to start.” She thanks me for being part of the process. She looks less like someone carrying the entire meeting on her shoulders and more like someone whose work has been allowed to do what it is meant to do.';
+  if (has('devika-arc-crossed-boundary') || has('devika-arc-pressured-decision')) {
+    ending = stats.respect >= 3 ? 'repaired-boundary' : 'cordial-distance';
+    endingText = ending === 'repaired-boundary'
+      ? 'The agreement is settled, and Devika has kept the conversation focused on the work since our earlier awkward exchange. “I appreciate that you did not keep asking,” she says. “I can be open about some things without making every part of my life available for discussion.” The professional respect is still there, and the personal boundary is clearer. We part on comfortable terms, with trust allowed to rebuild naturally.'
+      : 'The agreement is settled, and Devika thanks me for the help I gave. She is courteous, but keeps the conversation on the document and the residents’ decision. I understand why. I had asked her to make a choice that belonged to the residents, or explain something personal she had not offered. She has not turned it into an argument. She has simply kept the boundary in place.';
+  } else if (has('devika-arc-practical-support') || (has('saturday-contribution-rota') && stats.trust >= 1)) {
+    ending = 'trusted-ally';
+    endingText = 'The agreement is settled, and the residents have a clear copy of the final terms. Devika asks whether I would be willing to help keep the noticeboard updated when a new version is posted. “You are careful with details, and you do not try to make decisions for other people. That is useful.” It is a small responsibility, but she is trusting me with something that will matter after this conversation ends.';
+  } else if (has('devika-arc-respected-autonomy') || has('devika-arc-question-round') || has('devika-arc-respected-boundary')) {
+    ending = 'professional-respect';
+    endingText = 'The residents reach a decision after the questions have been answered. Devika gives them the final copy and asks them to read it once more before signing. “They understood what they agreed to. That is the important part.” She thanks me for supporting the process without trying to take it over. Our conversations are still measured, but there is a new ease in them: she knows I respect the line between helping and deciding.';
+  }
+
+  const choices: CharacterArcChoice[] = has('devika-arc-crossed-boundary') || has('devika-arc-pressured-decision')
+    ? [
+        {
+          label: 'Acknowledge that you asked her to carry something that was not hers to decide.',
+          response: '“Thank you. I do not mind disagreement. I mind being asked to take responsibility away from the people who should have it.”',
+          effects: effect({ respect: 1 }, 'Candy acknowledged Devika’s professional and personal boundaries.', 'devika-arc-apologised')
+        },
+        {
+          label: 'Thank her for clarifying the boundary and leave it there.',
+          response: '“That is fine. We can leave the rest to the residents and get on with our evenings.”',
+          effects: effect({ respect: 1 }, 'Candy accepted Devika’s boundary without asking for further explanation.', 'devika-arc-accepted-boundary')
+        }
+      ]
+    : [
+        {
+          label: 'Offer to help keep the noticeboard copy current.',
+          response: '“I will send you the final version when it is approved. Please do not let anyone pin up the old one again.”',
+          effects: effect({ trust: 1, familiarity: 1 }, 'Candy offered to help keep the residents’ information current.', 'devika-arc-noticeboard')
+        },
+        {
+          label: 'Tell her the residents seemed more confident after the explanation.',
+          response: '“They asked better questions once they knew what the words meant. That is usually a good sign.”',
+          effects: effect({ respect: 1 }, 'Candy recognised Devika’s work in making the residents’ decision understandable.', 'devika-arc-recognised-work')
+        }
+      ];
+
+  return {
+    id: 'devika-arc-ending',
+    character: 'devika',
+    speaker: 'Devika',
+    title: 'A decision that belongs to them',
+    locationId: 'tea',
+    completeFlag: 'devika-arc-complete',
+    ending,
+    text: endingText,
+    choices
+  };
+}
