@@ -7,7 +7,7 @@ const source = await readFile(new URL('../src/world/neighbour-homes.ts', import.
 const javascript = ts.transpileModule(source, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
-const homes = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+const homes = await import('data:text/javascript,' + encodeURIComponent(javascript));
 
 test('the six-house registry preserves the three established residents and reserves undefined homes', () => {
   assert.deepEqual(
