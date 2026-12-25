@@ -201,3 +201,8 @@ The playable neighbour-home integration now connects the five authored homes to 
 **Validation pending:** TypeScript, full Node test suite and production build via GitHub Actions. Review the resulting CI before merge. Update this section with the PR number, exact commit and actual test/build outcome once verified.
 
 **Next task after merge:** add authored, optional first encounters and character-specific conversation/relationship callbacks for the Shetty and Nayak residents; keep Isha and Tara friendship-only and avoid forcing all household members into a single introduction scene.
+
+
+### CI feedback and corrections
+
+The first PR #32 verification attempt on `3be79deaa0ec84b7cc131b2ab070e684bb3e158f` ran 147 tests: 143 passed and four failed. Failures were test expectations that still named the old map footnote/Ananya garden label, plus the schedule test's hard-coded activity-only location set. The schedule data also needed a separator correction and non-overlapping home periods for Meera and Devika. These corrections are on the current branch; the next CI run must verify the latest head before merge.
