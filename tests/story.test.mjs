@@ -1680,3 +1680,19 @@ test('Corner Café is enterable with ordering, owner dialogue and persistent sea
   assert.ok(registry.includes('The Corner Café'));
   assert.match(registry, /id: 'cafe'.*access: 'enterable'/);
 });
+
+
+test('phone calendar and notification centre use persistent story/world state', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.match(main, /id="phone-calendar-view"/);
+  assert.match(main, /id="phone-notifications-view"/);
+  assert.match(main, /function renderPhoneCalendar\(/);
+  assert.match(main, /function renderPhoneNotifications\(/);
+  assert.match(main, /allScheduledPeople\(selectedPhoneCalendarDay/);
+  assert.match(main, /phone-thread-read:/);
+  assert.match(main, /phone-feed-seen:/);
+  assert.match(main, /unreadPrivate \+ unseenPosts/);
+  assert.match(css, /\.phone-calendar-days/);
+  assert.match(css, /\.phone-notification/);
+});
