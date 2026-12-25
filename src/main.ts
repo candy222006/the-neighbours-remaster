@@ -818,9 +818,8 @@ $('#continue-button').addEventListener('click', () => begin(true));
 $('#next-button').addEventListener('click', advance);
 $('#start-free-roam').addEventListener('click', () => {
   if (state.beatId !== 'sunday-end') return;
-  if (!state.flags.includes('daily-life-started')) {
-    state.world = { ...DEFAULT_WORLD_STATE, week: 2 };
-    state.flags.push('daily-life-started');
+  if (!state.world.started) {
+    state.world = { ...DEFAULT_WORLD_STATE, week: 2, started: true };
     state.history.push('The first week ends. A new week begins, and the neighbourhood is yours to explore at your own pace.');
   }
   state.mode = 'free-roam';
