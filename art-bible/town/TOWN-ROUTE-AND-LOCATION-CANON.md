@@ -95,13 +95,30 @@ Continuity implications:
 
 ### Other legacy town/landscape files
 
-The files below are present, but their visual content has not yet been verified in this record. Filename subjects are not enough to establish exact geography:
+#### `bg10_lakeside.png` — visually inspected
+
+Observed source composition:
+- A broad, calm lake occupies the middle and right of the frame.
+- A paved pedestrian promenade runs along the near shoreline, with low stone posts and dark horizontal rails.
+- A large shade tree frames the left foreground.
+- Several low-rise, pale buildings with terracotta roofs sit among palms and greenery on the opposite shore.
+- A substantial forested hill rises behind the far shore.
+- The light is warm late-afternoon/sunset, with reflections across the water.
+
+This source depicts a lake, not a river. It is consistent with the Chapter One option of a deliberate lakeside outing. It does not establish the lake's name, exact location, route from town, or whether the houses across the water are part of a settlement or a separate property cluster.
+
+Continuity anchors for any matching view: same lake waterline, near-shore promenade and rail, left-foreground tree, opposite-shore low-rise buildings, and the forested hill behind them. Do not reverse or move the hill/buildings casually.
+
+The image remains **Reference / review pending**. It has been visually inspected but not approved by the user or integrated into runtime.
+
+#### Not yet visually verified
+
+The following files are present, but their visual content has not yet been verified in this record:
 - `bg07_green_walking_path.png`
 - `bg08_town_square.png`
 - `bg09_market_street.png`
-- `bg10_lakeside.png`
 
-Do not claim that any of these files has been visually reviewed or approved until an actual image review is recorded.
+Do not claim that these files have been visually reviewed or approved until an actual image review is recorded.
 
 ## 6. Stable scene IDs for the first-week destination set
 
