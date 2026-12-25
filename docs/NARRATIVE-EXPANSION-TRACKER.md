@@ -125,3 +125,15 @@ The current length test is an early floor, not the final acceptance target. Befo
 - Chapter Two will be planned and written separately after Chapter One is complete and reviewed.
 - Chapter One is grouped into three acts: **Act I — Arrival (Monday)**, **Act II — Familiar Faces (Tuesday–Thursday)** and **Act III — A Place in the Neighbourhood (Friday–Sunday)**.
 - Current priority is completion, coherence and essential interaction systems—not extending the calendar or polishing already-working details.
+
+
+## Completed pass — Wednesday: Meera's photography conversation gains three distinct routes
+
+- Expanded the optional photography conversation beyond a single explanatory exchange.
+- Added a client-work route about translating a commercial brief into photographs that still feel like a real local place.
+- Added an artistic route about noticing overlooked everyday details and photographing people without turning them into props.
+- Added a boundary-respecting route where Candy lets Meera return to her deadline; it remains a complete interaction rather than a failed conversation.
+- Each route rejoins the existing introduction close, so the chapter's pacing and later Saturday callback remain intact.
+- Added restrained, distinct relationship effects and a persistent memory for the client-work conversation; no branch forces intimacy or makes Meera's work secondary to Candy.
+- Added regression coverage for the three routes, their destinations, content depth and relationship effects.
+- Verification: GitHub Actions run [51770384508](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51770384508) completed successfully: **40 tests passed**, TypeScript/build checks passed, and the production build completed.
