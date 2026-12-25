@@ -448,7 +448,7 @@ function renderBakery(): void {
         return;
       }
       state.economy = purchase.state;
-      const orderKey = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex;
+      const orderKey = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex + '-' + state.history.length;
       state.flags.push('bakery-order-pending:' + orderKey + ':' + product.id);
       state.history.push('Kavya’s Bakery — Ordered ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Bakery order · ' + product.name, 'You paid ₹' + product.price + ' and waited while Kavya prepared your order.');
