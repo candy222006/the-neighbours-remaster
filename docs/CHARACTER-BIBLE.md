@@ -136,3 +136,44 @@ The younger residents and grandparents have character-specific ordinary conversa
 - Ajji's exchanges reflect gardening, the market and small household changes.
 
 These are everyday moments, not mandatory story beats. Completed arcs unlock occasional callbacks; ordinary conversation does not replace the larger optional story events.
+
+
+## Immediate family — continuing story direction
+
+The first-week screenplay already contains individual Friday video calls with Lakshmi and Nandini, separate follow-up branches, homecoming scenes and an optional Sunday group video call with all four family members. Preserve those scenes as the foundation; do not replace them with a generic family introduction.
+
+### Lakshmi Rao (Amma) — an independent everyday life
+
+Lakshmi's continuing story follows the parts of her life that are hers, not only her role in the family. The approved first-week threads are her evening walks with a neighbour, cooking experiments, a growing friendship outside household responsibilities, family-home memories and her interest in how Candy is settling in.
+
+The later optional call arc develops those threads gradually:
+- Keep the evening walk as a routine she chooses for herself. The neighbour who walks with her remains unnamed unless the user approves a name.
+- Let her cooking experiments be a personal interest, including the notes she keeps and the playful ratings Nandini gives.
+- Show the friendship with her walking companion through ordinary repeated conversations, shared observations and occasional quiet stretches—not a dramatic rescue or sudden life change.
+- Let memories of the grandparents' home emerge through concrete details and differing perspectives, without turning the house into a museum.
+- End with Lakshmi maintaining a sustainable rhythm that includes her own plans as well as family life.
+
+Her story must not reduce her to checking whether Candy has eaten, managing the household or providing advice. She has her own preferences, friendships, routines and decisions.
+
+### Nandini Rao — creative interests and sibling life
+
+Nandini's continuing story grows from the first-week video call: the weekend design course she has been postponing, her wish to learn something outside her usual responsibilities, the small project for a corner of her room, and her easy teasing relationship with Candy.
+
+The later optional call arc follows:
+- Her decision to attend the first course session and discover what she enjoys about it.
+- Her small room-corner project, using practical ideas without copying a template or asking Candy to design it for her.
+- Her effort to make room for interests without turning every hobby into another deadline.
+- A modest finished result that is useful to her, not a perfect showcase.
+- Her choice of what she wants to explore next, on her own terms.
+
+Keep her capable and self-directed. Candy can listen, tease, ask questions and offer considered feedback, but he does not become her motivator, project manager or rescuer.
+
+### Family story balance and delivery
+
+- Lakshmi and Nandini are the two major immediate-family story characters. Their optional multi-week arcs are delivered through the in-world family-call activity, with one substantial story moment per completed stage.
+- Their stages begin in Week Two and unfold through Week Six. If a call is missed, the next unfinished stage remains available on a later call; missing a week must not permanently lock the story.
+- Family calls are remote conversations, not physical NPC schedule entries at the grandparents' home.
+- Family choices may record familiarity, trust and respect, plus named memories and flags. They must not change chemistry or affection.
+- Raghav and Arjun remain supporting characters. Preserve their existing Friday calls and Sunday group-call presence, plus the short optional calls; do not give them equivalent multi-week arcs.
+- Keep all four family members recognisable as family in the People journal. Their status is family, not strangers waiting to be introduced.
+- The family stories should add depth without displacing the neighbour and grandparent stories that remain central to the neighbourhood experience.
