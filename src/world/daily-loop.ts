@@ -59,6 +59,7 @@ export const WORLD_ACTIVITIES: DailyActivity[] = [
   { id: 'visit-bakery', label: 'Stop at Kavya’s Bakery', description: 'Fresh trays are being brought out behind the glass counter. The smell of warm buns reaches the pavement.', locationId: 'bakery', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'visit-pharmacy', label: 'Stop at Sahana Pharmacy', description: 'A quick stop for everyday essentials. Sahana is behind the counter and the shelves are neatly labelled.', locationId: 'pharmacy', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'visit-market', label: 'Browse the morning market', description: 'Canvas awnings rustle above the produce crates. Vendors are arranging the morning deliveries.', locationId: 'market', periods: ['MORNING', 'AFTERNOON'] },
+  { id: 'visit-cafe', label: 'Stop at The Corner Café', description: 'The front windows are open to the breeze. A few tables are free, and the coffee machine is already running.', locationId: 'cafe', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'tea-break', label: 'Have tea at the old junction', description: 'A steel tumbler arrives warm. The regulars are halfway through a discussion that began before you got there.', locationId: 'tea', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'green-walk', label: 'Walk beneath the trees', description: 'The green path follows a narrow water channel. The shade changes as the breeze moves through the branches.', locationId: 'green-path', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'square-visit', label: 'Spend time at the town square', description: 'A few people occupy the benches. The noticeboard carries fresh paper among older, sun-faded announcements.', locationId: 'square', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
@@ -70,6 +71,9 @@ const weekdays = WORLD_DAYS.slice(0, 5);
 const allDays = [...WORLD_DAYS];
 
 export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
+  { id: 'nikhil-cafe-owner', name: 'Nikhil', role: 'Café owner', activity: 'Preparing the coffee machine and setting out the morning menu', locationId: 'cafe', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'nikhil-cafe-owner', name: 'Nikhil', role: 'Café owner', activity: 'Serving customers and checking the window tables', locationId: 'cafe', status: 'around', days: allDays, periods: ['AFTERNOON'] },
+  { id: 'nikhil-cafe-owner', name: 'Nikhil', role: 'Café owner', activity: 'Wiping the tables and preparing to close', locationId: 'cafe', status: 'busy', days: allDays, periods: ['EVENING'] },
   { id: 'ramesh-market-vendor', name: 'Ramesh', role: 'Produce seller', activity: 'Arranging fruit and vegetables from the morning delivery', locationId: 'market', status: 'around', days: allDays, periods: ['MORNING'] },
   { id: 'leela-market-vendor', name: 'Leela', role: 'Greens and spice seller', activity: 'Sorting greens and preparing the spice baskets', locationId: 'market', status: 'around', days: allDays, periods: ['MORNING'] },
   { id: 'ramesh-market-vendor', name: 'Ramesh', role: 'Produce seller', activity: 'Serving customers and weighing produce', locationId: 'market', status: 'around', days: allDays, periods: ['AFTERNOON'] },
