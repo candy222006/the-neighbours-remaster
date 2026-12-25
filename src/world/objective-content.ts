@@ -12,6 +12,7 @@ export const OBJECTIVES: ObjectiveDefinition[] = [
     requiredFlags: ['met-ananya'],
     availableFromDay: 1,
     expiresAfterDay: 12,
+    scheduledDayIndex: 12,
     requiresAcceptance: true,
     completeWhen: { anyFlags: ['ananya-lane-cleanup-complete'] }
   }
