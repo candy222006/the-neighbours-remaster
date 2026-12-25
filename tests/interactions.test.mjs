@@ -98,3 +98,20 @@ test('invalid negative prices are rejected', () => {
   }, context, initial);
   assert.deepEqual(result, { allowed: false, reason: 'This action has an invalid price.' });
 });
+
+test('invalid effects cannot create negative wallet or inventory balances', () => {
+  const walletResult = performInteraction({
+    id: 'bad-wallet-effect', kind: 'use', label: 'Invalid reward',
+    effects: [{ walletDelta: -101 }], resultText: ''
+  }, context, initial);
+  assert.equal(walletResult.ok, false);
+  assert.equal(walletResult.reason, 'This action would create an invalid wallet balance.');
+
+  const inventoryResult = performInteraction({
+    id: 'bad-inventory-effect', kind: 'use', label: 'Lose item',
+    effects: [{ inventory: { itemId: 'missing', delta: -1 } }], resultText: ''
+  }, context, initial);
+  assert.equal(inventoryResult.ok, false);
+  assert.equal(inventoryResult.reason, 'This action would create an invalid inventory quantity.');
+  assert.deepEqual(initial.inventory, {});
+});
