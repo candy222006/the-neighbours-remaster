@@ -424,3 +424,48 @@
 .tea-stall-wallet strong{color:#f5d7a8;font:20px Georgia,serif}
 .tea-stall-wallet>span:last-child{margin-left:auto;color:#bdb4a4;font-size:9px}
 @media(max-width:560px){.tea-stall-scene{grid-template-columns:1fr}.tea-stall-interior{max-height:94%}.tea-stall-wallet{flex-wrap:wrap}.tea-stall-wallet>span:last-child{width:100%;margin-left:0}}
+
+
+/* Daily-life mode: place selection is free; activities spend one time block. */
+.daily-life-screen{position:absolute;z-index:8;inset:0;overflow:auto;padding:clamp(12px,2.4vw,28px);background:linear-gradient(145deg,#101a16f5,#18251df7 55%,#111a16f5);color:#eee5d6}
+.daily-life-shell{width:min(1320px,100%);min-height:100%;margin:0 auto;display:flex;flex-direction:column}
+.daily-life-header{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding:4px 0 18px;border-bottom:1px solid #ffffff22}
+.daily-life-header h2{margin:7px 0 2px;color:#f1d4ae;font:400 clamp(24px,3vw,36px) Georgia,serif}
+.daily-life-header p{margin:0;color:#c7c2b1;font-size:10px;font-weight:800;letter-spacing:.18em}
+.daily-clock-track{display:flex;gap:5px;align-items:center}
+.daily-clock-track span{padding:8px 10px;border:1px solid #ffffff1b;color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.1em}
+.daily-clock-track span.is-current{border-color:#d5b58a;color:#f0d2a9;background:#d5b58a18}
+.daily-life-grid{display:grid;grid-template-columns:minmax(170px,.72fr) minmax(300px,1.35fr) minmax(220px,.95fr);gap:14px;flex:1;padding:18px 0}
+.daily-places-panel,.daily-current-panel,.daily-schedule-panel{min-width:0;padding:14px;border:1px solid #ffffff1a;background:#ffffff07}
+.daily-place-list,.daily-activity-list,.daily-people-list,.daily-schedule-list{display:grid;gap:8px;margin-top:11px}
+.daily-place-button{display:grid;gap:4px;width:100%;padding:10px 11px;border:1px solid #ffffff14;background:#ffffff06;color:#e9e2d4;text-align:left}
+.daily-place-button strong{font:14px Georgia,serif}
+.daily-place-button small{color:#9eaa9d;font-size:8px;letter-spacing:.1em}
+.daily-place-button.is-current{border-color:#d4b18788;background:#d4b18714}
+.daily-current-place{padding:3px 2px 14px;border-bottom:1px solid #ffffff1a}
+.daily-current-place h3{margin:0 0 7px;color:#f0d2aa;font:24px Georgia,serif}
+.daily-current-place p{margin:0;color:#c2c1b3;font:13px/1.55 Georgia,serif}
+.daily-section-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:15px}
+.daily-section-heading small{color:#9da99c;font-size:8px;letter-spacing:.08em}
+.daily-activity-button{display:grid;gap:6px;width:100%;padding:12px;border:1px solid #d0b18a55;background:#d0b18a0b;color:#eee5d6;text-align:left}
+.daily-activity-button strong{font:15px Georgia,serif;color:#f0d7b5}
+.daily-activity-button span{font:12px/1.5 Georgia,serif;color:#c5c4b8}
+.daily-activity-button small{color:#a6ad9f;font-size:8px;font-weight:800;letter-spacing:.12em}
+.daily-empty{margin:0;padding:13px;border:1px dashed #ffffff25;color:#b9b9aa;font:12px/1.6 Georgia,serif}
+.daily-people-heading{padding-top:13px;border-top:1px solid #ffffff1a}
+.daily-person-card{padding:11px;border:1px solid #ffffff18;background:#ffffff06}
+.daily-person-top,.daily-schedule-person>div:first-child{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.daily-person-top strong,.daily-schedule-person strong{color:#eee1ce;font:14px Georgia,serif}
+.daily-person-top small,.daily-schedule-person small{color:#c7d0b6;font-size:8px;font-weight:800;letter-spacing:.1em}
+.daily-person-top small.busy,.daily-schedule-person small.busy{color:#d8a28b}
+.daily-person-card p,.daily-schedule-person p{margin:7px 0;color:#bfc1b4;font:12px/1.5 Georgia,serif}
+.daily-person-card button{padding:7px 9px;border:1px solid #d3b58b66;background:#d3b58b12;color:#ebd0aa;font-size:8px;font-weight:800;letter-spacing:.1em}
+.daily-person-card button:disabled{opacity:.5}
+.daily-schedule-person{padding:10px 0;border-bottom:1px solid #ffffff17}
+.daily-schedule-person>span{color:#bca888;font-size:9px}
+.daily-life-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0 max(8px,env(safe-area-inset-bottom));border-top:1px solid #ffffff22;color:#9ca99b;font-size:8px;letter-spacing:.12em}
+.daily-life-footer>div{display:flex;gap:8px}
+.daily-life-footer button{padding:10px 12px;border:1px solid #cda77d88;color:#f0d0a8;background:#cda77d12;font-size:8px;font-weight:800;letter-spacing:.1em}
+#start-free-roam{padding:9px 12px;border:1px solid #cda77d88;color:#f0d0a8;background:#cda77d12;font-size:8px;font-weight:800;letter-spacing:.1em}
+@media(max-width:900px){.daily-life-grid{grid-template-columns:minmax(150px,.7fr) minmax(260px,1.3fr)}.daily-schedule-panel{grid-column:1/-1}.daily-schedule-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 15px}}
+@media(max-width:620px){.daily-life-header{align-items:flex-start;flex-direction:column}.daily-clock-track{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.daily-clock-track span{text-align:center;padding:7px 2px;font-size:7px}.daily-life-grid{grid-template-columns:1fr;padding:12px 0}.daily-places-panel{order:1}.daily-current-panel{order:2}.daily-schedule-panel{order:3;grid-column:auto}.daily-place-list{grid-template-columns:repeat(2,minmax(0,1fr))}.daily-schedule-list{grid-template-columns:1fr}.daily-life-footer{align-items:flex-start;flex-direction:column}.daily-life-footer>div{width:100%;flex-wrap:wrap}.daily-life-footer button{flex:1}.chapter-complete{align-items:flex-start;flex-direction:column}}
