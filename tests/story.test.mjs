@@ -1221,3 +1221,115 @@ test('Sunday at home offers three distinct family and quiet-time routes', () => 
   assert.match(story['sunday-home-radio'].text, /radio|programme/i);
   assert.match(story['sunday-home-rest'].text, /Nobody comes looking/i);
 });
+
+
+test('Ananya’s expanded arc unfolds across five weeks and preserves earned callbacks', async () => {
+  const source = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const arc = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const stats = { familiarity: 2, trust: 2, chemistry: 0, affection: 0, respect: 2 };
+  const flags = ['met-ananya', 'ananya-work-talk', 'saturday-contribution-listened'];
+  const get = (week, day, period, place, currentFlags = flags, currentStats = stats) =>
+    arc.getAnanyaArcEvent(day, period, place, currentFlags, currentStats, week);
+
+  assert.equal(get(1, 'TUESDAY', 'MORNING', 'ananya'), null, 'the arc must not begin before free-roam week two');
+  const first = get(2, 'TUESDAY', 'MORNING', 'ananya');
+  assert.equal(first.id, 'ananya-arc-garden');
+  assert.match(first.text, /red oxide floor/);
+  assert.ok(first.choices.every(option => option.effects.length === 1));
+
+  const afterFirst = [...flags, 'ananya-arc-1-complete', 'ananya-arc-practical-interest'];
+  assert.equal(get(2, 'THURSDAY', 'MORNING', 'ananya', afterFirst), null, 'the next scene waits for the Saturday residents’ meeting');
+  const second = get(2, 'SATURDAY', 'MORNING', 'square', afterFirst);
+  assert.equal(second.id, 'ananya-arc-residents');
+  assert.match(second.text, /feedback sheet/);
+
+  const afterSecond = [...afterFirst, 'ananya-arc-2-complete', 'ananya-arc-plan-access'];
+  assert.equal(get(2, 'SATURDAY', 'AFTERNOON', 'square', afterSecond), null, 'a new chapter cannot trigger twice in the same week');
+  const third = get(3, 'THURSDAY', 'MORNING', 'ananya', afterSecond);
+  assert.equal(third.id, 'ananya-arc-family');
+  assert.match(third.text, /school event/);
+  assert.ok(third.choices.some(option => option.effects.some(effect => effect.flag === 'ananya-arc-crossed-boundary')));
+
+  const afterThird = [...afterSecond, 'ananya-arc-3-complete', 'ananya-arc-respected-schedule'];
+  const fourth = get(3, 'SATURDAY', 'MORNING', 'square', afterThird);
+  assert.equal(fourth.id, 'ananya-arc-rain-test');
+  assert.match(fourth.text, /monsoon rain/);
+
+  const afterFourth = [...afterThird, 'ananya-arc-4-complete', 'ananya-arc-noticed-drainage'];
+  const fifth = get(4, 'TUESDAY', 'MORNING', 'ananya', afterFourth);
+  assert.equal(fifth.id, 'ananya-arc-workload');
+  assert.match(fifth.text, /smaller than the one people first suggested/);
+
+  const afterFifth = [...afterFourth, 'ananya-arc-5-complete', 'ananya-arc-made-room'];
+  const sixth = get(4, 'SATURDAY', 'AFTERNOON', 'square', afterFifth);
+  assert.equal(sixth.id, 'ananya-arc-trial');
+  assert.match(sixth.text, /first proper trial/);
+
+  const afterSixth = [...afterFifth, 'ananya-arc-6-complete', 'ananya-arc-welcomed-feedback'];
+  const seventh = get(5, 'THURSDAY', 'MORNING', 'ananya', afterSixth);
+  assert.equal(seventh.id, 'ananya-arc-reflection');
+  assert.match(seventh.text, /first time she has asked much about your life/);
+
+  const endingFlags = [...afterSixth, 'ananya-arc-7-complete', 'ananya-arc-shared-memory'];
+  const ending = get(5, 'SATURDAY', 'MORNING', 'square', endingFlags, { ...stats, trust: 4, respect: 4 });
+  assert.equal(ending.id, 'ananya-arc-ending');
+  assert.equal(ending.ending, 'trusted-neighbour');
+  assert.equal(get(4, 'SATURDAY', 'MORNING', 'square', endingFlags), null, 'the ending must respect its week gate');
+  assert.equal(get(5, 'SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-complete']), null);
+});
+
+test('Ananya’s ending recognises repaired boundaries and does not erase unresolved harm', async () => {
+  const source = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const arc = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const baseFlags = [
+    'met-ananya', 'ananya-arc-1-complete', 'ananya-arc-2-complete', 'ananya-arc-3-complete',
+    'ananya-arc-4-complete', 'ananya-arc-5-complete', 'ananya-arc-6-complete', 'ananya-arc-7-complete',
+    'ananya-arc-crossed-boundary'
+  ];
+  const stats = { familiarity: 3, trust: 1, chemistry: 0, affection: 0, respect: 3 };
+  const repaired = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...baseFlags, 'ananya-arc-apologised'], stats, 5);
+  assert.equal(repaired.ending, 'repaired-boundary');
+  assert.equal(repaired.choices.length, 1, 'the final conversation should not ask for a second apology');
+  const unresolved = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', baseFlags, { ...stats, respect: 1 }, 5);
+  assert.equal(unresolved.ending, 'cordial-distance');
+  const accepted = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...baseFlags, 'ananya-arc-accepted-boundary'], stats, 5);
+  assert.equal(accepted.ending, 'repaired-boundary');
+});
+
+test('weekly NPC schedules use known places, non-overlapping time slots and believable activities', async () => {
+  const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const locationIds = new Set(world.WORLD_ACTIVITIES.map(activity => activity.locationId));
+  const seen = new Set();
+  for (const person of world.WEEKLY_SCHEDULE) {
+    assert.ok(locationIds.has(person.locationId), person.name + ' is scheduled at an unknown place');
+    assert.ok(person.days.length > 0 && person.periods.length > 0, person.name + ' needs an actual routine window');
+    for (const day of person.days) for (const period of person.periods) {
+      const key = [person.id, day, period].join(':');
+      assert.ok(!seen.has(key), person.name + ' has overlapping locations or statuses at ' + day + ' ' + period);
+      seen.add(key);
+    }
+  }
+  const meeraAfternoon = world.WEEKLY_SCHEDULE.find(person => person.id === 'meera' && person.periods.includes('AFTERNOON'));
+  assert.equal(meeraAfternoon.locationId, 'green-path');
+  assert.match(meeraAfternoon.activity, /photographing/i);
+  const devikaAfternoon = world.WEEKLY_SCHEDULE.find(person => person.id === 'devika' && person.periods.includes('AFTERNOON'));
+  assert.equal(devikaAfternoon.locationId, 'market');
+  assert.match(devikaAfternoon.activity, /market errand/i);
+  assert.equal(world.activitiesAt('market', 'AFTERNOON', []).some(activity => activity.id === 'browse-market'), false);
+  assert.equal(world.activitiesAt('market', 'MORNING', []).some(activity => activity.id === 'browse-market'), true);
+  for (const day of world.WORLD_DAYS) for (const period of world.WORLD_PERIODS) {
+    const people = world.allScheduledPeople(day, period, ['met-ananya', 'met-meera', 'returned-devika-folder']);
+    const ids = people.map(person => person.id);
+    assert.equal(new Set(ids).size, ids.length, 'a person should only appear once around town at a given time');
+  }
+});
