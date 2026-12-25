@@ -100,7 +100,7 @@ export const TOWN_FESTIVALS: TownFestival[] = [
 
 const weatherPatterns: WeatherCondition[][] = [
   ['cloudy', 'drizzle', 'partly-cloudy', 'rain', 'humid', 'clear', 'showers'],
-  ['humid', 'cloudy', 'light-rain' as WeatherCondition, 'partly-cloudy', 'showers', 'clear', 'overcast'],
+  ['humid', 'cloudy', 'drizzle', 'partly-cloudy', 'showers', 'clear', 'overcast'],
   ['overcast', 'rain', 'cloudy', 'drizzle', 'humid', 'partly-cloudy', 'clear']
 ];
 
