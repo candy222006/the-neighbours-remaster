@@ -700,7 +700,7 @@ function openAnanyaArc(event: AnanyaArcEvent): void {
     button.textContent = choice.label;
     button.addEventListener('click', () => {
       choices.innerHTML = '';
-      $('#ananya-arc-text').textContent = event.text + '\\n\\nAnanya: ' + choice.response;
+      $('#ananya-arc-text').textContent = event.text + '\n\nAnanya: ' + choice.response;
       const continueButton = document.createElement('button');
       continueButton.type = 'button';
       continueButton.className = 'choice-button';
