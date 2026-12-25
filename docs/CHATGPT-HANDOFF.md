@@ -3,17 +3,18 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Latest main code revision audited:** `43ae58e66ce5241121cd24a45eb014a729856285` (PR #38 family-call routing/documentation consistency milestone merged)  
+**Latest main code revision audited:** `42b7150183fd71d635d08db3ecde4360fa5c7727` (PR #39 first shared-interaction runtime migration merged)  
 **Merged PR:** [#31 — Replace placeholder homes with the canonical six-house neighbourhood](https://github.com/candy222006/the-neighbours-remaster/pull/31)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 **Merged PR:** [#37 — Add independent long-term stories for Lakshmi and Nandini](https://github.com/candy222006/the-neighbours-remaster/pull/37)
 **Merged PR:** [#38 — Centralise family-call routing and reconcile implementation docs](https://github.com/candy222006/the-neighbours-remaster/pull/38)
+**Merged PR:** [#39 — Migrate Ravi Stores purchases to shared interactions](https://github.com/candy222006/the-neighbours-remaster/pull/39)
 
  > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
 
 ## Current handoff override — 26 December 2026
 
-Latest audited code main is 43ae58e66ce5241121cd24a45eb014a729856285. PRs #34 (younger resident arcs), #35 (grandparent arcs), #36 (everyday social dialogue), #37 (Lakshmi/Nandini long-term family stories) and #38 (family-call routing/documentation consistency) are merged. PR #38 verification run #51862472345 passed 178 tests, TypeScript and production build; post-merge main run #51862553094 also succeeded. Neighbour-home runtime integration was completed by PRs #32 and #33; do not repeat the old Section 6 task. PR #38 moved family-call routing into the family story module, added direct regression coverage for the Amma/Nandini versus Appa/Arjun story boundary, and corrected stale implementation-status text in README, roadmap and world architecture. A manual browser playthrough remains outstanding and must not be claimed without actually running it. The next safe implementation slice is to migrate Ravi Stores purchases onto the shared atomic interaction engine while preserving the economy transaction ledger and existing UI/save behavior; audit all callers and tests before editing.
+Latest audited code main is 42b7150183fd71d635d08db3ecde4360fa5c7727. PRs #34–#39 are merged. PR #39 migrated Ravi Stores purchase validation and wallet/inventory effects to the shared atomic interaction engine while preserving transaction history and the existing save shape. Its PR verification run #51862905667 passed 184 tests, TypeScript and production build; refresh the post-merge main verification status before further edits. PR #38 corrected stale implementation documentation and centralized the family-call resolver. Neighbour-home runtime integration was completed by PRs #32 and #33. Manual browser playthrough remains outstanding and is not claimed. The next safe interaction-engine slice is to migrate the shared `recordExpense` purchase path and pass market/pharmacy inventory effects into the engine so wallet, inventory and ledger changes remain atomic across service purchases; audit all callers and preserve the existing user-facing messages and save shape.
 
 ## 1. What to read first in a fresh chat
 
@@ -58,7 +59,7 @@ Latest audited code main is 43ae58e66ce5241121cd24a45eb014a729856285. PRs #34 (y
 
 ## 4. Current implementation baseline (last inspected main)
 
-Main includes PRs #30–#38. Latest audited main: 43ae58e66ce5241121cd24a45eb014a729856285. Refresh this value at the start of the next session.
+Main includes PRs #30–#39. Latest audited main: 42b7150183fd71d635d08db3ecde4360fa5c7727. Refresh this value at the start of the next session.
 
 Implemented or partially implemented foundations include:
 
@@ -347,3 +348,31 @@ No artwork was inspected, generated, modified or integrated. The asset hold rema
 No canon or master-plan material was removed. No art was inspected, generated, modified or integrated. The asset hold remains active. No APK packaging, Android device validation or manual browser playthrough was performed.
 
 **Next exact task:** audit the shared contextual-action engine and the Ravi Stores purchase/economy path. Implement one narrow runtime migration so the existing purchase flow uses the engine's atomic validation/effects while preserving the transaction ledger, save shape, UI feedback and existing public return reasons. Add regression tests for successful purchases, insufficient funds, invalid quantities, inventory/wallet immutability on failure and transaction history. Do not expand to other shops until this vertical slice is verified.
+
+
+## 15. First shared-interaction runtime migration — merged
+
+**Merged PR:** [#39 — Migrate Ravi Stores purchases to shared interactions](https://github.com/candy222006/the-neighbours-remaster/pull/39)  
+**Merge commit:** \`42b7150183fd71d635d08db3ecde4360fa5c7727\`  
+**Work branch:** \`feat/ravi-store-shared-interactions\`  
+**PR verification:** [Verify game #51862905667](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51862905667) — **184 tests passed, 0 failed**, TypeScript and production build succeeded. Post-merge push verification is queued as run #51862985797 at the time of this handoff update; refresh before claiming it passed.
+
+### Implementation
+
+- \`purchaseStoreItem\` now builds a typed \`buy\` interaction and delegates wallet/inventory validation and effects to \`performInteraction\`.
+- The economy module continues to own the transaction ledger: IDs, item names, quantity descriptions, negative amounts, balance-after values and 100-entry retention are preserved.
+- The save schema remains version 9; no new persisted state was introduced.
+- \`InteractionContext.day\` and \`period\` are optional for actions that do not need calendar gating. If an action declares a day or period requirement and that context is missing, it still fails closed.
+- Added tests for multi-quantity purchase, transaction sequencing, insufficient funds, invalid quantities, unknown products, malformed economy state and missing time context.
+
+### Files changed
+
+- \`src/story/economy.ts\`
+- \`src/world/interactions.ts\`
+- \`tests/interactions.test.mjs\`
+- \`tests/economy-interactions.test.mjs\`
+- \`tests/story.test.mjs\` (existing economy loader now links the shared interaction module correctly)
+
+No other shop or device action was migrated in this PR. No art, canon or Android packaging was touched.
+
+**Next exact task:** extend the same atomic action path to \`recordExpense\` and its callers. Include market and pharmacy inventory additions as interaction effects rather than applying them after the wallet transaction; preserve café, bakery and tea-stall order semantics, transaction descriptions and journal/save behavior. Add regression tests for wallet + inventory + ledger atomicity and failure immutability before migrating any more screens.

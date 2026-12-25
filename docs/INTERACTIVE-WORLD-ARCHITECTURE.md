@@ -23,7 +23,7 @@ A location is not considered interactive merely because it has a background, a m
 | Story presentation | Playable dialogue/choice shell, expanded Week One and first integrated arrival cinematic | Needs more scene staging, social cutscenes, full playtesting and later chapter content |
 | World time | Four periods per day, authored NPC schedules, weather/calendar and travel | Needs unified room/place travel and stronger persistent simulation |
 | Map and places | Typed shared registry with home, lane, public spaces, Ravi Stores, tea stall, bakery, pharmacy and interactive open-air market | Needs more destinations and shared room/place interaction rules |
-| Ravi Stores | Enterable shop, products, shopkeeper and purchases | Needs deeper repeat visits, stock behavior and migration to shared action definitions |
+| Ravi Stores | Enterable shop, products, shopkeeper and purchases; purchase validation/effects now use the shared atomic interaction engine with the economy ledger preserved | Needs deeper repeat visits, stock behavior and richer interaction coverage |
 | Tea stall | Enterable stall, menu, owner/regular interactions and purchases | Needs richer repeat visits, seating/service states and migration to shared action definitions |
 | Bakery | Enterable bakery, scheduled baker, menu, wallet-checked order, time advance and collection | Needs eat-in/take-away choices, seating, stock and customer variation |
 | Pharmacy | Enterable pharmacy, scheduled pharmacist, everyday essentials, general product questions and bag purchases | Needs stock/availability and richer repeat-visit interactions |
@@ -35,7 +35,7 @@ A location is not considered interactive merely because it has a background, a m
 | Animation/cutscenes | Deterministic timeline engine and playback controller; first skippable arrival cinematic is integrated | Needs character movement, expression choreography, social cutscenes, ambient layers and audio |
 | Android | Browser/Vite foundation | Native wrapper, real-device testing and release package remain pending |
 
-**Implementation boundary:** the shared interaction engine and cutscene player are real, tested modules. The interaction engine is not yet the single runtime path for every shop/device action. The home explorer, phone, computer, bakery and pharmacy are first playable versions with deliberate gaps listed above.
+**Implementation boundary:** the shared interaction engine and cutscene player are real, tested modules. The interaction engine is not yet the single runtime path for every shop/device action; Ravi Stores purchases are the first integrated runtime slice. The home explorer, phone, computer, bakery and pharmacy are first playable versions with deliberate gaps listed above.
 
 ## Shared domain model
 
