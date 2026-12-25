@@ -49,7 +49,7 @@ If two sources conflict, record the conflict and preserve the known facts. Do no
 | `bg05_provision_shop.png` | Open-front shop interior, counter, shelving, entrance and visible roadside context | Full exterior, exact street and adjacency to other businesses |
 | `bg06_tea_stall.png` | Open-air counter, roof, tea vessels, stools/table, roadside tree and opposite-road context | Exact junction, road direction and relation to provision shop |
 | `bg10_lakeside.png` | Lake, near-shore promenade/rail, opposite-shore low-rise buildings and forested hill | Lake name, town position, route and travel time |
-| First shared-corner visual study generated in this conversation | Explores a tree, bench, blank notice board and entrance-side road bend | All precise geometry and material choices; not approved or uploaded |
+| First shared-corner visual study generated in this conversation | Explores a tree, bench, blank notice board and entrance-side road bend | All precise geometry and material choices; not approved |
 
 The visual evidence ledger should be updated only after an image has actually been inspected. Do not mark uninspected images as reviewed.
 
@@ -57,7 +57,7 @@ The visual evidence ledger should be updated only after an image has actually be
 
 A set of neighbourhood-overview image experiments generated during the current art pass drifted into a compact circular subdivision with a central landscaped park/pond, tightly grouped façades, prominent labels/UI and a distant city skyline. Those features conflict with the established spatial canon and the user's preference for detached homes embedded in a broad tropical landscape.
 
-**Do not use, upload, trace or treat those overview experiments as references.** No neighbourhood-overview artwork is approved. A future overview must show the broad green tract, a gently curving local road, the seasonal swale and planted buffers; only two or three homes should be clearly visible, with the remaining plots implied by geography rather than compressed into one frame. It must contain no title, labels, map panels, compass, city skyline, central plaza, playground or resort-style park.
+**Do not use, upload, trace or treat those overview experiments as references.** No neighbourhood-overview artwork is approved. A future overview should communicate the broad green residential tract, generous separation between detached homes, and a gently curving local road; only two or three homes should be clearly visible, with the remaining plots implied by landscape and road continuity rather than compressed into one frame. The green-edge drainage feature should appear only if the chosen camera position genuinely reveals it; a central swale is not established. The image must contain no title, labels, map panels, compass, city skyline, central plaza, playground or resort-style park.
 
 ## Required decision record format
 
@@ -73,4 +73,4 @@ Every location record should distinguish observed image anchors from proposed ro
 
 ## Working rule
 
-When the project history does not establish a detail, leave it open. A plausible guess is still a guess. Do not invent a resident, room, road connection, sign, business name, landmark or architectural feature to make a prompt easier.
+When the project history does not establish a detail, leave it open. A plausible guess is still a guess.
