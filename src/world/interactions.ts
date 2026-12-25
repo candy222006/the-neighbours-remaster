@@ -72,6 +72,28 @@ export function canPerformInteraction(
   if ((action.timeCost ?? 0) > state.timeUnits) {
     return { allowed: false, reason: 'There is not enough time left for that.' };
   }
+  const walletAfterEffects = state.wallet - (action.moneyCost ?? 0) + (action.effects ?? []).reduce((total, effect) => total + (effect.walletDelta ?? 0), 0);
+  if (!Number.isSafeInteger(walletAfterEffects) || walletAfterEffects < 0) {
+    return { allowed: false, reason: 'This action would create an invalid wallet balance.' };
+  }
+  const inventoryDeltas = new Map<string, number>();
+  for (const effect of action.effects ?? []) {
+    if (effect.walletDelta !== undefined && !Number.isSafeInteger(effect.walletDelta)) {
+      return { allowed: false, reason: 'This action has an invalid money effect.' };
+    }
+    if (effect.inventory) {
+      if (!Number.isSafeInteger(effect.inventory.delta)) {
+        return { allowed: false, reason: 'This action has an invalid inventory effect.' };
+      }
+      inventoryDeltas.set(effect.inventory.itemId, (inventoryDeltas.get(effect.inventory.itemId) ?? 0) + effect.inventory.delta);
+    }
+  }
+  for (const [itemId, delta] of inventoryDeltas) {
+    const resultingQuantity = (state.inventory[itemId] ?? 0) + delta;
+    if (!Number.isSafeInteger(resultingQuantity) || resultingQuantity < 0) {
+      return { allowed: false, reason: 'This action would create an invalid inventory quantity.' };
+    }
+  }
   for (const requirement of action.requirements ?? []) {
     if (requirement.flag && !context.flags.includes(requirement.flag)) {
       return { allowed: false, reason: 'That is not available yet.' };
@@ -85,7 +107,7 @@ export function canPerformInteraction(
     if (requirement.objectState && state.objectStates[requirement.objectState.id] !== requirement.objectState.equals) {
       return { allowed: false, reason: 'Something needs to change before you can do that.' };
     }
-    if (requirement.inventory && (state.inventory[requirement.inventory.itemId] ?? 0) < requirement.inventory.quantity) {
+    if (requirement.inventory && (!Number.isSafeInteger(requirement.inventory.quantity) || requirement.inventory.quantity < 1)) {\n      return { allowed: false, reason: 'This action has an invalid item requirement.' };\n    }\n    if (requirement.inventory && (state.inventory[requirement.inventory.itemId] ?? 0) < requirement.inventory.quantity) {
       return { allowed: false, reason: 'You do not have the required item.' };
     }
   }
