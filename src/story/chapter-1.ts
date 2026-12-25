@@ -117,7 +117,8 @@ export const chapterOneStory: Story = {
       {
         "label": "Tell her you'll unpack later and sit with her.",
         "next": "arrival-rest"
-      }
+      },
+      { label: 'Ask Ajji how the house has changed since the last time you stayed here.', next: 'arrival-grandmother-memory' }
     ]
   },
   "arrival-help": {
@@ -154,7 +155,8 @@ export const chapterOneStory: Story = {
       {
         "label": "Admit you're still settling in and enjoy the quiet.",
         "next": "arrival-quiet-chat"
-      }
+      },
+      { label: 'Ask Ajja what he remembers about the house when everyone was younger.', next: 'arrival-grandfather-memory' }
     ]
   },
   "arrival-family-chat": {
@@ -865,7 +867,7 @@ export const chapterOneStory: Story = {
     text: 'Friday ends without anything especially remarkable happening. A little reading, a walk, a few household jobs. Still, the week feels less like a visit and more like a routine I am beginning to understand.',
     choices: [
       { label: 'Call home before the night gets too late.', next: 'friday-call-home' },
-      { label: 'Keep the evening to yourself and get some rest.', next: 'saturday-morning' }
+      { label: 'Keep the evening to yourself and get some rest.', next: 'friday-personal-evening' }
     ]
   },
   'saturday-morning': {
@@ -1879,5 +1881,95 @@ export const chapterOneStory: Story = {
     period: 'LATE MORNING',
     next: 'saturday-tea',
     text: `Devika nods. “That is the part people avoid saying. They agree to help because everyone is standing here and it feels easy to say yes. Then Monday arrives.” She does not sound cynical. She sounds like someone who has seen a plan fail for a very ordinary reason. “I would rather have three people volunteer for one day each than ten people promise to do everything.” She writes a small note at the bottom of the rota: if someone cannot make their turn, they should tell the group early. “It is not a punishment. It is just information the others need.” She hands me the sheet to hold while she takes a photograph of it. “There. Now the paper has a record of what we actually agreed.”`
+  },
+  'arrival-grandfather-memory': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
+    text: `Ajja looks towards the house before answering. “When your father was young, this veranda was smaller. We had fewer plants and more space for bicycles. Your grandmother wanted to keep every old thing, and I wanted to throw away anything that did not have a clear use.” He points towards a mark near the doorframe. “That was from a cupboard we moved. It took two people and a great deal of arguing.” I ask whether he misses the older house. “Sometimes. But a house is not a photograph. You cannot keep it exactly as it was and still expect people to live in it.” He tells me about the years when the children were all at home, the noise at breakfast and the arguments over who had left the gate open. He does not make the past sound perfect. “There were difficult days too. We remember the funny parts more easily.”`,
+    choices: [
+      { label: 'Ask which family habit has stayed the same.', next: 'arrival-grandfather-house' },
+      { label: 'Ask whether he ever wanted to move somewhere else.', next: 'arrival-grandfather-family' }
+    ]
+  },
+
+  'arrival-grandfather-house': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
+    next: 'veranda-evening',
+    text: `“Your grandmother still checks whether everyone has eaten before she sits down,” Ajja says. “Even when there are only two of us.” From inside, Saraswathi calls that she can hear him. He raises his voice just enough to answer that he was praising her. She replies that he should try doing it without making it sound like a complaint. He smiles into his coffee. “That is the habit. We argue about small things, then remember to ask whether the other person wants more coffee.” He looks at the gate. “You will learn the house again. It has not changed as much as you think. You have.”`
+  },
+
+  'arrival-grandfather-family': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
+    next: 'veranda-evening',
+    text: `“Move where?” he asks. “We had work here, family here, and enough space to be comfortable. I thought about it once when the road was being widened and the dust came into every room. Your grandmother said she would rather clean the same house than learn a new kitchen.” He laughs. “She had a point. A new place does not come with the old neighbours, the tree or the shopkeeper who knows exactly how much sugar I pretend not to use.” He takes another sip. “People sometimes think staying means nothing changed. That is not true. We stayed, and the place changed around us. We changed too.”`
+  },
+
+  'arrival-grandmother-memory': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
+    text: `“Changed? Of course it has changed,” Ajji says. “Your grandfather still keeps things in the wrong drawer, but now there are more drawers.” She shows me the shelf where she keeps the everyday steel containers and explains that she moved the heavier ones lower after her shoulder started hurting. The old dining table was repaired rather than replaced. The curtains are new because the old ones had faded unevenly in the sun. “I do not want the house to become a museum. If something is useful, we keep it. If it is only taking up space, we decide whether it deserves another year.” She pauses at the doorway and looks towards the guest room. “I kept your room simple. You can move things around if you want. It should be comfortable for you, not arranged for somebody who is only visiting.”`,
+    choices: [
+      { label: 'Tell her the room already feels comfortable.', next: 'arrival-grandmother-routine' },
+      { label: 'Ask whether she still changes things around the house often.', next: 'arrival-grandmother-help' }
+    ]
+  },
+
+  'arrival-grandmother-routine': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
+    next: 'veranda-evening',
+    text: `“Good. Then I have done my job,” she says, though she still checks whether the fan is working. She tells me the room is used for guests only a few times a year, so she tries not to fill it with things nobody needs. The desk was moved because the afternoon sun used to fall directly across it. The spare charger is there because she remembers that I once borrowed one and forgot to return it. “I am not keeping a record,” she says when I point that out. “I simply remember things.” She adjusts the curtain by a few centimetres and asks whether I want another glass of water. I say no. She asks again in a different way, as if the answer might improve.`
+  },
+
+  'arrival-grandmother-help': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
+    next: 'veranda-evening',
+    text: `“Only when something stops working or when I get tired of looking at it,” she says. “Your grandfather thinks every repair can wait until next month. I think next month is a very crowded place.” She tells me about a cupboard hinge she has been meaning to fix and a patch of paint near the kitchen window that has started peeling after the rains. She does not ask me to do either job. She simply explains what she has noticed, then laughs at herself for turning a conversation about the house into a repair list. “You have only just arrived. I will give you at least one day before I start asking for help.”`
+  },
+
+  'friday-personal-evening': {
+    speaker: 'Narration',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    text: `I put my phone down and let the evening become quiet. The room is familiar enough now that I know where the light switch is without looking. My bag is unpacked, but a few things are still sitting on the desk where I left them. The week has been full of small introductions. I do not want to spend every free minute trying to remember names or plan the next outing. There is a notebook in the drawer and a little time before I should sleep.`,
+    choices: [
+      { label: 'Open the old notebook and write down a few things from the week.', next: 'friday-personal-notebook' },
+      { label: 'Go sit with Ajja and Ajji for a while instead.', next: 'friday-personal-veranda' }
+    ]
+  },
+
+  'friday-personal-notebook': {
+    speaker: 'Narration',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `The notebook has a few old pages at the front and a long stretch of blank paper after them. I write down the names I have learned: the shopkeeper, the tea-stall owner, Ananya, Meera, Devika. Then I cross out the list because it looks like homework. I try again, this time writing moments instead: Ajja pretending he did not ask for another coffee; Meera waiting for the light to settle; Devika checking whether the photograph had permission; Ananya laughing at the plant that refuses to cooperate. The page looks less organised, but more like the week I actually had. I close the notebook before I can turn it into a schedule.`
+  },
+
+  'friday-personal-veranda': {
+    speaker: 'Narration',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `Ajja is listening to the radio while Ajji folds a few dry towels near the doorway. I sit on the other side of the veranda. Nobody asks what I am doing tomorrow. The radio announcer reads out the weather, then moves to a song that Ajji recognises before the first line is finished. She hums along while pretending not to. Ajja taps his fingers against the armrest. I ask whether they always listen to this programme. “Not always,” he says. “Only when the other channels become unbearable.” Ajji says he listens every Friday. He tells her that is an exaggeration. She does not answer; she simply keeps humming. I stay until the programme changes.`
   },
 };
