@@ -1233,6 +1233,7 @@ $('#daily-wait-button').addEventListener('click', () => {
 });
 $('#daily-return-story').addEventListener('click', () => {
   state.mode = 'story';
+  save(true);
   $('#daily-life-screen').hidden = true;
   $('#dialogue-wrap').hidden = false;
   render();
