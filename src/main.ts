@@ -444,14 +444,6 @@ function load(): boolean {
     let raw = localStorage.getItem(slotStorageKey(activeSlotId));
 
     if (!raw) {
-      const legacy = LEGACY_SAVE_KEYS.map(key => localStorage.getItem(key)).find((value): value is string => !!value);
-      if (legacy) {
-        activeSlotId = 'slot-1';
-        raw = legacy;
-        localStorage.setItem(slotStorageKey(activeSlotId), legacy);
-      }
-    }
-    if (!raw) {
       for (const id of slotIds) {
         const candidate = localStorage.getItem(slotStorageKey(id));
         if (candidate) {
@@ -459,6 +451,14 @@ function load(): boolean {
           raw = candidate;
           break;
         }
+      }
+    }
+    if (!raw) {
+      const legacy = LEGACY_SAVE_KEYS.map(key => localStorage.getItem(key)).find((value): value is string => !!value);
+      if (legacy) {
+        activeSlotId = 'slot-1';
+        raw = legacy;
+        localStorage.setItem(slotStorageKey(activeSlotId), legacy);
       }
     }
     if (!raw || !restoreSave(raw)) return false;
