@@ -269,7 +269,16 @@ test('Sunday family and solo outings get distinct scenes before converging at th
   assert.equal(story['sunday-family-chat'].next, 'sunday-lakeside');
   assert.equal(story['sunday-solo'].next, 'sunday-solo-stop');
   assert.equal(story['sunday-solo-stop'].next, 'sunday-lakeside');
-  assert.equal(story['sunday-home'].next, 'sunday-evening');
+  const home = story['sunday-home'];
+  assert.deepEqual(home.choices.map(choice => choice.next), [
+    'sunday-home-kitchen',
+    'sunday-home-radio',
+    'sunday-home-rest'
+  ]);
+
+  for (const id of ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-rest']) {
+    assert.equal(story[id].next, 'sunday-evening');
+  }
 });
 
 
