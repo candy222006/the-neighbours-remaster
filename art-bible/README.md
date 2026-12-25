@@ -20,6 +20,11 @@ Existing legacy background files currently remain in this directory's root to av
 - [Neighbourhood continuity and scene map](neighbourhood/CONTINUITY-AND-SCENE-MAP.md) — persistent location rules, connected views and interaction contract.
 - [Main neighbourhood spatial canon](neighbourhood/MAIN-NEIGHBOURHOOD-SPATIAL-CANON.md) — six plot identities, road/path topology, spatial relationships and recurring geography.
 - [Grandparents' home location record](locations/RAO-GRANDPARENTS-HOME.md) — proposed layout, fixed orientation and required camera views.
+- [Ananya's family home](locations/ANANYA-FAMILY-HOME.md) — distinct family-home architecture, room graph and camera set.
+- [Devika's home](locations/DEVIKA-HOME.md) — private, tree-screened residence and connected interior plan.
+- [Meera's home](locations/MEERA-HOME.md) — creative home, garden/studio continuity and camera set.
+- [Shared green space and road](neighbourhood/SHARED-GREEN-SPACE-AND-ROAD.md) — road, swale, foot crossing and pedestrian-path anchors.
+- [Environment visual standard](world/ENVIRONMENT-VISUAL-STANDARD.md) — landscape framing, regional materials, continuity rules and asset status vocabulary.
 
 ## Asset record
 
