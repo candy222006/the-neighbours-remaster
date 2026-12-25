@@ -31,8 +31,10 @@ test('Ananya’s accepted one-off schedule moves her to the lane only on the inv
   const square = daily.peopleAt('SATURDAY', 'MORNING', 'square', accepted, 12);
   assert.equal(square.some(person => person.id === 'ananya'), false);
 
-  const otherSaturday = daily.peopleAt('SATURDAY', 'MORNING', 'lane', accepted, 19);
-  assert.equal(otherSaturday.some(person => person.id === 'ananya'), false);
+  const otherSaturday = daily.peopleAt('SATURDAY', 'MORNING', 'square', accepted, 19);
+  assert.equal(otherSaturday.some(person => person.id === 'ananya'), true);
+  const afterTheEvent = daily.peopleAt('SATURDAY', 'AFTERNOON', 'square', accepted, 12);
+  assert.equal(afterTheEvent.some(person => person.id === 'ananya'), true);
   const completed = daily.peopleAt('SATURDAY', 'MORNING', 'lane', [...accepted, 'ananya-lane-cleanup-complete'], 12);
   assert.equal(completed.some(person => person.id === 'ananya'), false);
   const declined = daily.peopleAt('SATURDAY', 'MORNING', 'square', ['met-ananya', 'objective:ananya-lane-cleanup:declined'], 12);
