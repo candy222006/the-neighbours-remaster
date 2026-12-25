@@ -1,4 +1,5 @@
 import type { Story } from './types';
+import { chapterOneWeekOneExpansion } from './chapter-1-week-one-expansion';
 
 /**
  * Chapter 1's first-week story, from Monday's arrival through Sunday's closing scene.
@@ -264,12 +265,22 @@ export const chapterOneStory: Story = {
     text: "'ನಿನ್ನ ಅಜ್ಜ ಇನ್ನೂ ಬೆಳಗ್ಗೆ paper ಓದುತ್ತಾರಾ?' the older man asks. Before I can answer, his friend cuts in: 'Paper ಓದೋದು ಸರಿ, ಆದರೆ news ಕೇಳಿ blood pressure ಏರಿಸಿಕೊಳ್ಳಬಾರದು.' They disagree about whether the road repair has actually improved traffic. The tea-stall owner sets down another glass and tells them both to move their elbows before somebody's tea ends up on the newspaper. Their argument pauses for exactly three sips."
   },
   "tuesday-ananya-open": {
-    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING", next: "tuesday-ananya-bye",
-    text: "'Candy, right? I’m Ananya. I think I saw you when you were much shorter and very serious about the biscuit tin.' She shifts a parcel of potting mix against her hip. 'I’m trying to finish this before I have to leave for school pickup. The garden has chosen today to demand attention.' She says it with the weary affection of someone negotiating with a familiar, slightly unreasonable housemate."
+    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING",
+    text: "'Candy, right? I’m Ananya. I think I saw you when you were much shorter and very serious about the biscuit tin.' She shifts a parcel of potting mix against her hip. 'I’m trying to finish this before I have to leave for school pickup. The garden has chosen today to demand attention.' She says it with the weary affection of someone negotiating with a familiar, slightly unreasonable housemate.",
+    choices: [
+      { label: 'Ask what she is trying to grow.', next: 'tuesday-ananya-garden-chat' },
+      { label: 'Ask whether interior design keeps her this busy.', next: 'tuesday-ananya-work-chat' },
+      { label: 'Wish her luck and let her finish.', next: 'tuesday-ananya-bye' }
+    ]
   },
   "tuesday-ananya-brief": {
-    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING", next: "tuesday-ananya-bye",
-    text: "'Candy, okay. Nice to meet you properly.' She gives a quick nod, keeping one hand on the parcel so it does not slide. 'I’m in the middle of a small garden emergency, so forgive me if I’m not very sociable today. ಈ ಗಿಡಗಳಿಗೆ timing sense ಇಲ್ಲ.' A leaf has caught on her sleeve; she notices it and brushes it away."
+    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING",
+    text: "'Candy, okay. Nice to meet you properly.' She gives a quick nod, keeping one hand on the parcel so it does not slide. 'I’m in the middle of a small garden emergency, so forgive me if I’m not very sociable today. ಈ ಗಿಡಗಳಿಗೆ timing sense ಇಲ್ಲ.' A leaf has caught on her sleeve; she notices it and brushes it away.",
+    choices: [
+      { label: 'Ask what happened to the plants.', next: 'tuesday-ananya-garden-chat' },
+      { label: 'Ask whether she works from home often.', next: 'tuesday-ananya-work-chat' },
+      { label: 'Smile and let her get back to it.', next: 'tuesday-ananya-bye' }
+    ]
   },
   "tuesday-ananya-task": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING", next: "tuesday-end", enterFlags: ["joined-lane-group"],
@@ -297,12 +308,22 @@ export const chapterOneStory: Story = {
     ]
   },
   "wednesday-meera-client-work": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-close",
-    text: "She glances at the message preview on her phone. 'The client wants the place to look welcoming, but they keep sending examples where nobody lives there. No wires, no laundry, no people crossing the frame.' She laughs softly. 'ನಮ್ಮ ಊರು ಹಾಗೆ ಇಲ್ಲ. A real place has all those things. I can make the picture clean without pretending the town is empty.' She says the client is not difficult, exactly; they are trying to imagine what will make someone book a stay. Her job is to understand that and still make something honest. 'Sometimes the brief gets better after you ask what they actually mean.'",
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING",
+    text: "She glances at the message preview on her phone. 'The client wants the place to look welcoming, but they keep sending examples where nobody lives there. No wires, no laundry, no people crossing the frame.' She laughs softly. 'ನಮ್ಮ ಊರು ಹಾಗೆ ಇಲ್ಲ. A real place has all those things. I can make the picture clean without pretending the town is empty.' She says the client is not difficult, exactly; they are trying to imagine what will make someone book a stay. Her job is to understand that and still make something honest. 'Sometimes the brief gets better after you ask what they actually mean.'",,
+    choices: [
+      { label: 'Ask what she photographs when nobody is paying her.', next: 'wednesday-meera-personal-work' },
+      { label: 'Ask whether she ever disagrees with a client about the final image.', next: 'wednesday-meera-personal-photo' },
+      { label: 'Let her get back to the deadline.', next: 'wednesday-meera-close' }
+    ]
   },
   "wednesday-meera-photo-eye": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-close",
-    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'ನಾನು peopleನ್ನ pose ಮಾಡಿಸೋದಕ್ಕಿಂತ, ಅವರು ತಮ್ಮ ಕೆಲಸ ಮಾಡ್ತಿರೋದು capture ಮಾಡೋದು ಇಷ್ಟ.' She says a photograph can be beautiful without turning its subject into decoration. Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING",
+    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'ನಾನು peopleನ್ನ pose ಮಾಡಿಸೋದಕ್ಕಿಂತ, ಅವರು ತಮ್ಮ ಕೆಲಸ ಮಾಡ್ತಿರೋದು capture ಮಾಡೋದು ಇಷ್ಟ.' She says a photograph can be beautiful without turning its subject into decoration. Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",,
+    choices: [
+      { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo' },
+      { label: 'Offer to walk a little farther while she looks for another frame.', next: 'wednesday-meera-path-walk' },
+      { label: 'Tell her you understand and leave her to work.', next: 'wednesday-meera-close' }
+    ]
   },
   "wednesday-meera-give-space": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-close",
@@ -842,8 +863,11 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'FRIDAY',
     period: 'NIGHT',
-    next: 'saturday-morning',
-    text: 'Friday ends without anything especially remarkable happening. A little reading, a walk, a few household jobs. Still, the week feels less like a visit and more like a routine I am beginning to understand.'
+    text: 'Friday ends without anything especially remarkable happening. A little reading, a walk, a few household jobs. Still, the week feels less like a visit and more like a routine I am beginning to understand.',
+    choices: [
+      { label: 'Call home before the night gets too late.', next: 'friday-call-home' },
+      { label: 'Keep the evening to yourself and get some rest.', next: 'saturday-morning' }
+    ]
   },
   'saturday-morning': {
     speaker: 'Saraswathi',
@@ -1452,7 +1476,8 @@ export const chapterOneStory: Story = {
     choices: [
       { label: "Ask what makes an agreement difficult to explain.", next: "thursday-devika-plain-language", effects: [{ character: "devika", changes: { familiarity: 1 }, memory: "Devika explained why clear language matters in legal agreements.", flag: "devika-plain-language-talk" }] },
       { label: "Ask whether people usually listen when she points out a problem.", next: "thursday-devika-client-pressure", effects: [{ character: "devika", changes: { respect: 1 }, memory: "Candy heard Devika describe the responsibility of giving clients advice they may not want to hear.", flag: "devika-client-pressure-talk" }] },
-      { label: "Wish her luck with the deadline and let her leave.", next: "thursday-devika-deadline", effects: [{ character: "devika", changes: { respect: 1 }, memory: "Candy respected Devika's deadline instead of extending their first conversation.", flag: "devika-respected-deadline" }] }
+      { label: "Wish her luck with the deadline and let her leave.", next: "thursday-devika-deadline", effects: [{ character: "devika", changes: { respect: 1 }, memory: "Candy respected Devika's deadline instead of extending their first conversation.", flag: "devika-respected-deadline" }] },
+      { label: 'Ask how she keeps work from taking over the rest of her day.', next: 'thursday-devika-boundaries', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika spoke about protecting the boundary between work and private time.', flag: 'devika-work-boundaries-talk' }] }
     ]
   },
   "thursday-devika-plain-language": {
@@ -1510,4 +1535,5 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     text: 'At the start of the week, this house was familiar mostly because I remembered visiting it. Now I know which floorboard creaks, when the tea stall gets busy, where the path bends beside the stream, and how the people here fill an ordinary afternoon. It is still only the beginning. But it feels like a beginning.'
   }
+  ...chapterOneWeekOneExpansion,
 };
