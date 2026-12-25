@@ -127,7 +127,7 @@ test('the People directory includes the four younger residents and uses placehol
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /const peopleDirectory[\s\S]*?Isha Shetty[\s\S]*?Kabir Shetty[\s\S]*?Rohan Nayak[\s\S]*?Tara Nayak/);
   assert.match(main, /person-portrait-initial/);
-  assert.match(main, /const portraitAssets: Partial<Record<CharacterKey, string>>/);
+  assert.match(main, /const portraitAssets: Record<PortraitCharacterKey, string>/);
 });
 
 
