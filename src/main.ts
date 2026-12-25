@@ -103,7 +103,7 @@ app.innerHTML = `
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
-    <div class="modal" id="settings-modal" hidden><div class="modal-card settings-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><label>Text speed <select id="text-speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option><option value="instant">Instant</option></select></label><label class="settings-checkbox"><input type="checkbox" id="skip-read-text" checked> Skip text I've already read</label><div class="settings-slot-note" id="settings-slot-note">ACTIVE SAVE · SLOT 1</div><p class="small-note">Autosave records story choices, activities and completed dialogue. Settings apply to every save slot.</p></div></div>
+    <div class="modal" id="settings-modal" hidden><div class="modal-card settings-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><label>Text speed <select id="text-speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option><option value="instant">Instant</option></select></label><label class="settings-checkbox"><input type="checkbox" id="skip-read-text" checked> Skip text I've already read</label><div class="settings-slot-note" id="settings-slot-note">ACTIVE SAVE · SLOT 1</div><p class="small-note">Autosave records story choices, activities and completed dialogue. Settings apply to every save slot.</p><p class="small-note">When enabled, previously read passages without choices advance automatically. Choice scenes and endings still wait for you.</p></div></div>
     <div class="modal world-calendar-modal" id="calendar-modal" hidden><section class="modal-card world-calendar-card" role="dialog" aria-modal="true" aria-labelledby="calendar-month-title"><header><div><span class="map-eyebrow">THE TOWN · CALENDAR & WEATHER</span><h2 id="calendar-month-title"></h2></div><button data-close="calendar-modal" aria-label="Close calendar">×</button></header><div class="calendar-toolbar"><button id="calendar-prev" type="button" aria-label="Previous month">←</button><span id="calendar-current-date"></span><button id="calendar-next" type="button" aria-label="Next month">→</button></div><div class="calendar-weekdays"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div><div id="calendar-grid" class="calendar-grid"></div><div id="calendar-day-detail" class="calendar-day-detail"></div><div id="calendar-upcoming" class="calendar-upcoming"></div></section></div>
     <div class="modal journal-modal" id="journal-modal" hidden><section class="modal-card journal-card" role="dialog" aria-modal="true" aria-labelledby="journal-title"><header><div><span class="map-eyebrow">CANDY · PRIVATE NOTES</span><h2 id="journal-title">Journal</h2></div><button data-close="journal-modal" aria-label="Close journal">×</button></header><div class="journal-toolbar"><span id="journal-count">0 ENTRIES</span><select id="journal-filter" aria-label="Filter journal entries"><option value="all">All entries</option><option value="story">Story</option><option value="people">People</option><option value="personal">Personal</option><option value="activity">Activities</option><option value="festival">Festivals</option></select></div><div id="journal-entry-list" class="journal-entry-list"></div></section></div>
     <div class="modal save-slots-modal" id="save-slots-modal" hidden><div class="modal-card save-slots-card" role="dialog" aria-modal="true" aria-labelledby="save-slots-title"><header><div><span class="map-eyebrow">LOCAL SAVES · FIVE SLOTS</span><h2 id="save-slots-title">Save slots</h2></div><button data-close="save-slots-modal" aria-label="Close save slots">×</button></header><p id="save-slots-note" class="small-note">Choose a saved story to continue.</p><div id="save-slot-list" class="save-slot-list"></div><footer class="save-slots-footer"><span id="save-slots-active">ACTIVE SLOT · SLOT 1</span><button type="button" data-close="save-slots-modal">CLOSE</button></footer></div></div>
@@ -1462,7 +1462,7 @@ $('#start-free-roam').addEventListener('click', () => {
   save(true);
   showDailyLife();
 });
-$('#explore-button').addEventListener('click', showDailyLife);
+$('#explore-button').addEventListener('click', () => { clearAutoSkipTimer(); showDailyLife(); });
 $('#daily-wait-button').addEventListener('click', () => {
   const oldDay = currentWorldDay(state.world);
   const oldPeriod = currentWorldPeriod(state.world);
@@ -1494,8 +1494,8 @@ $('#calendar-next').addEventListener('click', () => {
   renderCalendar();
 });
 $('#journal-filter').addEventListener('change', renderJournal);
-$('#map-button').addEventListener('click', () => { selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
-$('#town-life-button').addEventListener('click', () => { renderTownLife(); $('#town-life-modal').hidden = false; });
+$('#map-button').addEventListener('click', () => { clearAutoSkipTimer(); selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
+$('#town-life-button').addEventListener('click', () => { clearAutoSkipTimer(); renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'tea') {
     if (!state.flags.includes('visited-tea-stall')) { toast('You have not stopped here yet.'); return; }
@@ -1607,15 +1607,16 @@ $('#store-buy-button').addEventListener('click', () => {
   $<HTMLButtonElement>('#store-buy-button').disabled = state.economy.wallet < item.price;
   toast(item.name + ' added to your bag.');
 });
-$('#phone-button').addEventListener('click', () => { renderPhone(); $('#phone-modal').hidden = false; });
-$('#inventory-button').addEventListener('click', () => { renderInventory(); $('#inventory-modal').hidden = false; });
+$('#phone-button').addEventListener('click', () => { clearAutoSkipTimer(); renderPhone(); $('#phone-modal').hidden = false; });
+$('#inventory-button').addEventListener('click', () => { clearAutoSkipTimer(); renderInventory(); $('#inventory-modal').hidden = false; });
 $('#history-button').addEventListener('click', () => {
+  clearAutoSkipTimer();
   const content = $('#history-content');
   content.innerHTML = '';
   state.history.forEach((line) => { const p = document.createElement('p'); p.textContent = line; content.append(p); });
   $('#history-modal').hidden = false;
 });
-$('#people-button').addEventListener('click', () => { renderPeople(); $('#people-modal').hidden = false; });
+$('#people-button').addEventListener('click', () => { clearAutoSkipTimer(); renderPeople(); $('#people-modal').hidden = false; });
 $('#text-size').addEventListener('change', (event) => {
   textScale = Number((event.target as HTMLSelectElement).value);
   $('#dialogue').style.fontSize = 'calc(1rem * ' + textScale + ')';
