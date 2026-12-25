@@ -942,7 +942,7 @@ test('town map uses the shared grounded location registry and maps the active st
     readFile(new URL('../src/main.ts', import.meta.url), 'utf8'),
     readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8')
   ]);
-  for (const place of ['Grandparents’ home', 'Ravi Stores', 'The tea stall', 'Ananya’s garden', 'The green walking path', 'Town square', 'Morning market', 'The lakeside']) {
+  for (const place of ['Grandparents’ home', 'Ravi Stores', 'The tea stall', 'Ananya’s home', 'The green walking path', 'Town square', 'Morning market', 'The lakeside']) {
     assert.ok(registry.includes(place), 'missing map location: ' + place);
   }
   assert.match(source, /import \{ townLocations \} from '\.\/world\/places'/);
@@ -1213,7 +1213,7 @@ test('neighbour availability follows authored weekday routines and story knowled
   const firstMeeting = routines.getTownPresence('TUESDAY', 'LATE MORNING', 'tuesday-ananya-open', 'Ananya', []);
   assert.equal(firstMeeting.length, 1);
   assert.equal(firstMeeting[0].status, 'with-you');
-  assert.equal(firstMeeting[0].location, 'Ananya’s garden');
+  assert.equal(firstMeeting[0].location, 'Ananya’s home');
   assert.equal(firstMeeting[0].locationId, 'ananya');
 
   const knownAnanya = routines.getTownPresence('TUESDAY', 'AFTERNOON', 'tuesday-later', 'Narration', ['met-ananya']);
