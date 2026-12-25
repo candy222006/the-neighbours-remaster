@@ -727,10 +727,14 @@ test('Sunday family and solo outings offer distinct lake scenes before convergin
   }
 
   const home = story['sunday-home'];
-  assert.deepEqual(home.choices.map(choice => choice.next), [
+  assert.deepEqual(home.choices.slice(0, 3).map(choice => choice.next), [
     'sunday-home-kitchen',
     'sunday-home-radio',
     'sunday-home-rest'
+  ]);
+  assert.deepEqual(home.choices.slice(3).map(choice => choice.next), [
+    'sunday-neighbour-walk',
+    'sunday-family-video-call'
   ]);
   for (const id of ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-rest']) {
     assert.equal(story[id].next, 'sunday-evening');
