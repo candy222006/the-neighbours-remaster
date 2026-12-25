@@ -424,10 +424,15 @@ function restoreSave(raw: string): boolean {
         : [];
     };
 
+    const restoredWorld = normalizeWorldState(candidate.world);
+    if (restoredWorld.started) {
+      restoredWorld.dayIndex = Math.max(restoredWorld.dayIndex, (restoredWorld.week - 1) * 7);
+      restoredWorld.week = Math.floor(restoredWorld.dayIndex / 7) + 1;
+    }
     state = {
       version: 9,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
-      world: normalizeWorldState(candidate.world),
+      world: restoredWorld,
       beatId: candidate.beatId,
       economy: normalizeEconomyState(candidate.economy),
       readMessages: Array.isArray(candidate.readMessages) ? [...new Set(candidate.readMessages.filter((id): id is string => typeof id === 'string').map(id => id.slice(0, 100)))].slice(-100) : [],
@@ -1405,7 +1410,7 @@ $('#next-button').addEventListener('click', advance);
 $('#start-free-roam').addEventListener('click', () => {
   if (state.beatId !== 'sunday-end') return;
   if (!state.world.started) {
-    state.world = { ...DEFAULT_WORLD_STATE, week: 2, started: true };
+    state.world = { ...DEFAULT_WORLD_STATE, dayIndex: 7, week: 2, started: true };
     state.history.push('The first week ends. A new week begins, and the neighbourhood is yours to explore at your own pace.');
   }
   state.mode = 'free-roam';
