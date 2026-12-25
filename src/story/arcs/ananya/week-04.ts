@@ -7,17 +7,17 @@ export function getAnanyaWeekFour(c: ArcContext): AnanyaEvent | null {
 
   if (!has(f, 'ananya-ch1-w4-garden-complete')) {
     if (!sceneReady(c, 4, 'TUESDAY', 'MORNING', 'ananya')) return null;
-    const callback = has(f, 'ananya-ch1-w3-drainage')
-      ? '“We followed the water after the next shower. The fix was smaller than the one everyone first suggested.”'
+    const scene = has(f, 'ananya-ch1-w3-drainage')
+      ? 'She has a small drainage sketch beside the embroidery hoop. “We followed the water after the next shower. The fix was smaller than the one everyone first suggested.” She draws a short line with her finger. “Sometimes the answer is not to rebuild the whole thing. It is to stop making the same mistake in three places.”'
       : has(f, 'ananya-ch1-w3-user-test')
-        ? '“The parent caught the tight turn before the materials arrived. I owe her a proper coffee.”'
-        : '“I did not rush it. The contractor came yesterday and we found a way to keep the water away from the shop.”';
+        ? 'A parent has sent Ananya a photograph of the stroller turning cleanly through the revised path. She shows it to you, smiling. “She tested it twice. Then she sent me a list of things she wants fixed at the school too. I think I have accidentally acquired a project partner.”'
+        : 'The contractor’s revised estimate is folded beside her tea. “I told him we were not signing off until the water stopped running towards the shop. He was not thrilled.” She looks at you. “I was not especially thrilled either. But I would rather have an awkward conversation now than a neighbour mopping their doorway for six months.”';
     return makeEvent(
       'ananya-ch1-w4-garden',
       'A little room for herself',
       'ananya',
       'ananya-ch1-w4-garden-complete',
-      'Ananya is on the veranda this time, not at the sketch table. A half-finished embroidery hoop rests beside her tea. She is stitching a tiny yellow sun onto a piece of blue cloth.\n\nAnanya: “Do not look so surprised. I used to do this before the children decided every quiet hobby was a group activity.”\nYou: “It looks good.”\nAnanya: “It is a sun. If it looked bad, I would have to reconsider the entire sky.”\n\n' + callback + '\n\nHer phone rings. The name on the screen is her husband’s. She answers, asks whether he has reached the hotel, then listens while looking at the unfinished stitching. “No, Friday is fine. I will take them to the school thing. Send me the train details when you know.” She ends the call and places the phone down.\n\nAnanya: “He is away again. It is work, and it is what it is. Some weeks I manage it well. Some weeks I put the wrong lunchbox in the wrong bag and everyone gets a lecture.” She grins. “I am not asking you to solve it. I am allowed to complain for thirty seconds.”',
+      'Ananya is on the veranda this time, not at the sketch table. A half-finished embroidery hoop rests beside her tea. She is stitching a tiny yellow sun onto a piece of blue cloth.\n\nAnanya: “Do not look so surprised. I used to do this before the children decided every quiet hobby was a group activity.”\nYou: “It looks good.”\nAnanya: “It is a sun. If it looked bad, I would have to reconsider the entire sky.”\n\n' + scene + '\n\nHer phone rings. The name on the screen is her husband’s. She answers, asks whether he has reached the hotel, then listens while looking at the unfinished stitching. “No, Friday is fine. I will take them to the school thing. Send me the train details when you know.” She ends the call and places the phone down.\n\nAnanya: “He is away again. It is work, and it is what it is. Some weeks I manage it well. Some weeks I put the wrong lunchbox in the wrong bag and everyone gets a lecture.” She grins. “I am not asking you to solve it. I am allowed to complain for thirty seconds.”',
       [
         makeChoice('Let her complain without trying to fix the situation.', '“Thirty seconds? Generous. I was going to allow forty-five.” She laughs, shoulders loosening. “You are learning.”', { trust: 1, affection: 1 }, 'Candy listened while Ananya vented about an ordinary difficult week.', 'ananya-ch1-w4-listened'),
         makeChoice('Ask about the embroidery and what she used to make before family life got busy.', '“Mostly little things. Borders, flowers, terrible attempts at birds. I liked making something slowly, with no client waiting for a revision.”', { familiarity: 1, affection: 1 }, 'Candy showed interest in Ananya’s personal creative life beyond her work.', 'ananya-ch1-w4-hobby'),
