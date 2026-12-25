@@ -47,7 +47,7 @@ The playable story follows Candy's first week in town, Monday through Sunday. Ch
 - Personal activities for Candy: computer time, gaming, cooking, walks and calls with family.
 - Phone contacts, private/group neighbourhood messages, a neighbourhood feed, calendar, notifications, camera/gallery memories and a first My Plans invitation tracker.
 - A town map and LIFE panel that share authored neighbour-presence data.
-- Six enterable destinations: Ravi Stores, Old Junction tea stall, Kavya's Bakery, Sahana Pharmacy, the morning market and Corner Café.
+- Seven enterable destinations: Ravi Stores, Old Junction tea stall, Kavya’s Bakery, Sahana Pharmacy, the morning market, Corner Café and Ananya’s six-room home.
 - A wallet, inventory and transaction history.
 - Optional scene observations, character presentation metadata, portrait motion and animated scene entrances.
 - Reduced-motion support and an automated story/relationship/system test suite.
