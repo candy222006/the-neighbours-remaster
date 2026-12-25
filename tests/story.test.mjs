@@ -219,7 +219,14 @@ test('chapter one maintains a growing minimum narrative length', () => {
 
 test('Thursday and Friday optional conversations preserve believable neighbour boundaries', () => {
   assert.ok(story['thursday-devika-work'], 'Devika should have an optional work conversation');
-  assert.deepEqual(story['thursday-devika-work'].choices.map(choice => choice.next), [\n    'thursday-devika-plain-language',\n    'thursday-devika-client-pressure',\n    'thursday-devika-deadline'\n  ]);\n  for (const branch of ['thursday-devika-plain-language', 'thursday-devika-client-pressure', 'thursday-devika-deadline']) {\n    assert.equal(story[branch].next, 'thursday-devika-close');\n  }
+  assert.deepEqual(story['thursday-devika-work'].choices.map(choice => choice.next), [
+    'thursday-devika-plain-language',
+    'thursday-devika-client-pressure',
+    'thursday-devika-deadline'
+  ]);
+  for (const branch of ['thursday-devika-plain-language', 'thursday-devika-client-pressure', 'thursday-devika-deadline']) {
+    assert.equal(story[branch].next, 'thursday-devika-close');
+  }
   assert.ok(story['friday-garden-ananya'], 'the Friday garden route should include a brief independent neighbour beat');
   assert.ok(story['friday-garden-ananya'].choices?.some(choice => choice.next === 'friday-ananya-work'));
   assert.equal(story['friday-ananya-work'].next, 'friday-noticeboard');
