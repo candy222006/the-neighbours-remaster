@@ -1100,8 +1100,8 @@ function render(): void {
   $('#speaker').textContent = beat.speaker;
   $('#scene-period').textContent = beat.day ? beat.day + ' · ' + (beat.period || '') : (beat.period || '');
   const dialogue = $('#dialogue');
-  dialogue.textContent = beat.text;
   dialogue.style.fontSize = 'calc(1rem * ' + textScale + ')';
+  startDialogueText(beat.text, state.beatId);
   const character = $('#character');
   const availableChoices = getAvailableChoices(beat.choices, state);
   // Candy is always represented through first-person narration, never as an on-screen avatar.
@@ -1143,8 +1143,8 @@ function render(): void {
   const panel = document.querySelector<HTMLElement>('.dialogue-panel');
   const choices = $('#choices');
   choices.innerHTML = '';
-  $('#next-button').hidden = availableChoices.length > 0 || !beat.next;
-  $('#chapter-complete').hidden = availableChoices.length > 0 || !!beat.next;
+  choices.hidden = isTyping;
+  updateDialogueControls();
   $('#explore-button').hidden = state.mode !== 'free-roam';
   for (const choice of availableChoices) {
     const button = document.createElement('button');
@@ -1176,6 +1176,10 @@ function begin(resume: boolean): void {
   render();
 }
 function advance(): void {
+  if (isTyping) {
+    finishDialogueText();
+    return;
+  }
   const beat = story[state.beatId];
   if (!beat.next) { toast('You have reached the end of this opening scene.'); return; }
   state.history.push(beat.speaker + ': ' + beat.text);
