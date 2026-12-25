@@ -22,7 +22,7 @@ export function applyChoiceEffects(state: ProgressionState, effects: ChoiceEffec
     const stats = effect.character ? state.relationships[effect.character] : undefined;
     if (effect.changes && stats) {
       for (const [key, amount] of Object.entries(effect.changes) as [keyof RelationshipStats, number][]) {
-        stats[key] = Math.max(0, Math.min(10, stats[key] + amount);
+        stats[key] = Math.max(0, Math.min(10, stats[key] + amount));
       }
     }
     if (effect.memory && effect.character && !state.memories[effect.character].includes(effect.memory)) {
