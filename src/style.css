@@ -631,7 +631,7 @@
 
 /* Phone app shell: group chat, private threads, neighbourhood feed and contacts. */
 .phone-card{width:min(760px,100%);max-height:88%}
-.phone-app-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 13px}
+.phone-app-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 13px}
 .phone-app-tabs button{min-width:0;padding:10px 5px;border:1px solid #ffffff20;background:#ffffff07;color:#aeb8aa;font-size:8px;font-weight:800;letter-spacing:.08em}
 .phone-app-tabs button.is-current{border-color:#d5b58a;color:#f2d5ad;background:#d5b58a18}
 .phone-app-content{max-height:min(58vh,560px);overflow:auto;padding:2px 3px 8px}
@@ -846,3 +846,23 @@
 .cafe-wallet strong{color:#f2d3a9;font:22px Georgia,serif}
 @media(max-width:680px){.cafe-layout{grid-template-columns:1fr}.cafe-menu{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){.cafe-menu{grid-template-columns:1fr}.cafe-wallet{align-items:flex-start;flex-direction:column}}
+
+
+.phone-calendar-content h3,.phone-notifications-content h3{margin:0 0 8px;color:#f0d2a9;font:22px Georgia,serif}
+.phone-calendar-content>p{margin:0 0 12px;color:#c1c8ba;font:12px/1.55 Georgia,serif}
+.phone-calendar-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:12px 0}
+.phone-calendar-days button{padding:9px 2px;border:1px solid #ffffff20;background:#ffffff07;color:#c5cbbf;font-size:8px;font-weight:900}
+.phone-calendar-days button.is-current{border-color:#d5b58a;color:#f0d2a9;background:#d5b58a18}
+.phone-calendar-content h4{margin:15px 0 8px;color:#e9d7b8;font:17px Georgia,serif}
+.phone-calendar-period{display:grid;gap:7px;margin-top:9px;padding:11px;border:1px solid #ffffff1c;background:#ffffff06}
+.phone-calendar-period>strong{color:#d5b58a;font-size:8px;letter-spacing:.16em}
+.phone-calendar-period>p{margin:0;color:#aeb8aa;font:11px Georgia,serif}
+.phone-calendar-entry{padding:8px 9px;border-left:2px solid #d5b58a55;background:#ffffff05}
+.phone-calendar-entry>strong{color:#e9dfca;font:13px Georgia,serif}
+.phone-calendar-entry>p{margin:4px 0;color:#c0c8b9;font:11px/1.45 Georgia,serif}
+.phone-calendar-entry>small{color:#a9b69f;font-size:8px;font-weight:800;letter-spacing:.1em}
+.phone-notifications-content{display:grid;gap:9px}
+.phone-notification{display:grid;gap:7px;padding:12px;border:1px solid #ffffff1c;background:#ffffff07}
+.phone-notification>strong{color:#f0d2a9;font:15px Georgia,serif}
+.phone-notification>p{margin:0;color:#c8cfc1;font:12px/1.5 Georgia,serif}
+.phone-notification>button{justify-self:start;padding:8px 12px;border:1px solid #d5b58a66;background:#d5b58a0d;color:#f0d7b5;font-size:8px;font-weight:900;letter-spacing:.12em}
