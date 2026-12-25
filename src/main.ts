@@ -102,7 +102,17 @@ app.innerHTML = `
 
 const $ = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
 let state: SaveData = freshState();
+type SaveSlotMode = 'load' | 'save' | 'new';
+type TextSpeed = 'slow' | 'normal' | 'fast' | 'instant';
+let activeSlotId = 'slot-1';
+let saveSlotMode: SaveSlotMode = 'load';
+let pendingOverwriteSlot: string | null = null;
 let textScale = 1;
+let textSpeed: TextSpeed = 'normal';
+let skipReadText = true;
+let isTyping = false;
+let typingTimer: number | null = null;
+let dialogueFullText = '';
 let toastTimer = 0;
 let lastInspectionTrigger: HTMLButtonElement | null = null;
 let selectedMapLocation = 'home';
