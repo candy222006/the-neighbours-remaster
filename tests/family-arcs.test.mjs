@@ -26,7 +26,7 @@ const plans = [
       'lakshmi-arc-w5-memory',
       'lakshmi-arc-w6-own-rhythm'
     ],
-    topics: [/evening walk/i, /recipe/i, /friendship/i, /grandparents.*home/i, /own plans|own routine/i]
+    topics: [/evening walk/i, /recipe/i, /friendship/i, /grandparents.*home|old bench|brass lamp/i, /own plans|own routine/i]
   },
   {
     key: 'nandini',
