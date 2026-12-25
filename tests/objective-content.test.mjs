@@ -16,6 +16,6 @@ test('the first authored invitation connects Ananya’s existing phone message t
   assert.equal(objective.requiresAcceptance, true);
   assert.equal(objective.availableFromDay, 1);
   assert.equal(objective.expiresAfterDay, 12);
-  assert.match(objective.timing, /NEXT SATURDAY MORNING/);
+  assert.match(objective.timing, /SATURDAY, 20 JUNE/);
   assert.deepEqual(objective.completeWhen.anyFlags, ['ananya-lane-cleanup-complete']);
 });
