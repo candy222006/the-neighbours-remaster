@@ -27,6 +27,49 @@ test('scene inspection targets stay invisible until pressed and do not use hotsp
   assert.ok(!styles.includes('@keyframes hotspot-pulse'));
 });
 
+test('Ananya’s free-roam storyline remembers earlier choices and reaches distinct endings', async () => {
+  const source = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const arc = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const stats = { familiarity: 2, trust: 1, chemistry: 0, affection: 0, respect: 2 };
+  assert.equal(arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', [], stats), null);
+
+  const firstFlags = ['met-ananya', 'ananya-work-talk', 'saturday-contribution-ananya', 'saturday-contribution-listened'];
+  const first = arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', firstFlags, stats);
+  assert.equal(first.id, 'ananya-arc-garden');
+  assert.match(first.text, /red oxide floor/);
+  assert.match(first.text, /sapling labels/);
+  assert.match(first.text, /residents/);
+  assert.equal(first.choices.length, 3);
+
+  const secondFlags = [...firstFlags, 'ananya-arc-1-complete', 'ananya-arc-work-interest'];
+  const second = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', secondFlags, stats);
+  assert.equal(second.id, 'ananya-arc-residents');
+  assert.match(second.text, /old-house family/);
+  assert.equal(second.choices.length, 3);
+
+  const thirdFlags = [...secondFlags, 'ananya-arc-2-complete', 'ananya-arc-plan-shade'];
+  const third = arc.getAnanyaArcEvent('THURSDAY', 'MORNING', 'ananya', thirdFlags, stats);
+  assert.equal(third.id, 'ananya-arc-family');
+  assert.match(third.text, /rain tree/);
+  assert.match(third.text, /husband is out of town/);
+  assert.ok(third.choices.some(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-respected-schedule')));
+
+  const endingFlags = [...thirdFlags, 'ananya-arc-3-complete'];
+  const ending = arc.getAnanyaArcEvent('SATURDAY', 'AFTERNOON', 'square', endingFlags, stats);
+  assert.equal(ending.id, 'ananya-arc-ending');
+  assert.equal(ending.ending, 'creative-collaborator');
+  assert.match(ending.text, /genuine invitation/);
+  assert.ok(ending.choices.some(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-watering-rota')));
+
+  const boundaryEnding = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-crossed-boundary'], { ...stats, trust: 0, respect: 0 });
+  assert.equal(boundaryEnding.ending, 'cordial-distance');
+  assert.ok(boundaryEnding.choices.some(choice => choice.effects.some(effect => effect.flag === 'ananya-arc-apologised')));
+  assert.equal(arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-complete'], stats), null);
+});
+
 test('daily life engine cycles through four periods and rolls into a new week', async () => {
   const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
