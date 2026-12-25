@@ -14,11 +14,12 @@ async function loadTypeScript(path) {
 const places = await loadTypeScript('../src/world/places.ts');
 const world = await loadTypeScript('../src/world/daily-loop.ts');
 
-test('town registry has unique stable IDs and identifies all five current enterable destinations', () => {
+test('town registry has unique stable IDs and identifies the six principal homes and enterable destinations', () => {
   const ids = places.townLocations.map(place => place.id);
   assert.equal(new Set(ids).size, ids.length);
-  assert.deepEqual(places.getEnterableTownLocations().map(place => place.id).sort(), ['bakery', 'cafe', 'market', 'pharmacy', 'provision', 'tea']);
+  assert.deepEqual(places.getEnterableTownLocations().map(place => place.id).sort(), ['ananya', 'bakery', 'cafe', 'devika-home', 'market', 'meera-home', 'nayak-home', 'pharmacy', 'provision', 'shetty-home', 'tea']);
   assert.equal(places.getTownLocation('home').access, 'scene-only');
+  for (const id of ['ananya', 'meera-home', 'devika-home', 'shetty-home', 'nayak-home']) assert.equal(places.getTownLocation(id).access, 'enterable');
   assert.equal(places.getTownLocation('bakery').access, 'enterable');
   assert.equal(places.getTownLocation('cafe').access, 'enterable');
   assert.equal(places.isKnownTownLocation('lake'), true);
@@ -46,4 +47,16 @@ test('scene background lookup remains unambiguous for mapped story backgrounds',
   }
   assert.equal(backgroundOwners.get('shop'), 'provision');
   assert.equal(backgroundOwners.get('tea-stall'), 'tea');
+});
+
+
+test('all five neighbour homes have schedule-backed residents and survive world-state normalisation', () => {
+  const homeResidents = ['ananya', 'meera', 'devika', 'kiran-shetty', 'deepa-shetty', 'isha-shetty', 'kabir-shetty', 'sandeep-nayak', 'kavitha-nayak', 'rohan-nayak', 'tara-nayak'];
+  for (const residentId of homeResidents) {
+    assert.ok(world.WEEKLY_SCHEDULE.some(person => person.id === residentId), 'missing resident schedule: ' + residentId);
+  }
+  for (const locationId of ['ananya', 'meera-home', 'devika-home', 'shetty-home', 'nayak-home']) {
+    const restored = world.normalizeWorldState({ dayIndex: 9, week: 2, periodIndex: 1, locationId, started: true });
+    assert.equal(restored.locationId, locationId, 'home location did not survive save normalisation: ' + locationId);
+  }
 });

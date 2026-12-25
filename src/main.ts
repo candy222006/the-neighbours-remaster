@@ -22,6 +22,8 @@ import { getPersonalActivityEvent } from './world/personal-activities';
 import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
+import { canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
+import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
 import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
 import { BAKERY_PRODUCTS, getBakeryProduct } from './world/bakery';
@@ -107,12 +109,12 @@ app.innerHTML = `
     <div class="character" id="character" hidden><div class="portrait-placeholder"><img id="character-portrait" alt="" hidden><span id="portrait-initial">S</span><div class="portrait-motion" aria-hidden="true"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span><span class="portrait-mouth"></span></div></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span><button id="start-free-roam" type="button">CONTINUE INTO DAILY LIFE →</button></div></div></div>
     <section class="daily-life-screen" id="daily-life-screen" hidden aria-label="Daily life in the neighbourhood"><div class="daily-life-shell"><header class="daily-life-header"><div><span class="map-eyebrow">THE NEIGHBOURHOOD · DAILY LIFE</span><h2 id="daily-date">WEEK 2 · MONDAY</h2><p id="daily-time">MORNING</p></div><div class="daily-clock-track" id="daily-clock-track"><span class="is-current">MORNING</span><span>AFTERNOON</span><span>EVENING</span><span>NIGHT</span></div></header><div class="daily-weather-card" id="daily-weather-card"><span id="daily-weather-icon">🌦️</span><div><strong id="daily-weather-label">LOCAL WEATHER</strong><small id="daily-weather-detail"></small></div></div><section class="daily-festival-banner" id="daily-festival-banner" hidden><div><span class="map-eyebrow">HAPPENING TODAY</span><strong id="daily-festival-title"></strong><p id="daily-festival-description"></p></div><button id="daily-festival-action" type="button">GO TO EVENT</button></section><div class="daily-life-grid"><section class="daily-places-panel"><span class="map-eyebrow">PLACES</span><div id="daily-places" class="daily-place-list"></div></section><section class="daily-current-panel"><div id="daily-current-place" class="daily-current-place"></div><div class="daily-section-heading"><span class="map-eyebrow">WHAT TO DO</span><small>Activities take time</small></div><div id="daily-activities" class="daily-activity-list"></div><div class="daily-section-heading daily-people-heading"><span class="map-eyebrow">AT THIS PLACE</span><small>People have their own plans</small></div><div id="daily-people" class="daily-people-list"></div></section><aside class="daily-schedule-panel"><span class="map-eyebrow">AROUND TOWN RIGHT NOW</span><div id="daily-schedule" class="daily-schedule-list"></div></aside></div><footer class="daily-life-footer"><span>TIME MOVES WHEN YOU SPEND IT · THE TOWN DOESN’T WAIT</span><div><button id="daily-wait-button" type="button">WAIT FOR NEXT PERIOD</button><button id="daily-return-story" type="button">BACK TO CHAPTER ONE ENDING</button></div></footer></div></section>
-    <div class="modal home-exploration-modal" id="home-exploration-modal" hidden><section class="home-exploration-card" role="dialog" aria-modal="true" aria-labelledby="home-room-title"><header><div><span class="map-eyebrow">GRANDPARENTS’ HOME · ROOM EXPLORATION</span><h2 id="home-room-title">The living room</h2><p id="home-room-subtitle">THE HEART OF THE HOUSE</p></div><button type="button" data-close="home-exploration-modal" aria-label="Leave the house exploration">×</button></header><nav class="home-room-nav" id="home-room-nav" aria-label="Rooms in the house"></nav><div class="home-room-layout"><div class="home-room-art room-living-room" id="home-room-art" role="group" aria-label="Interactive room illustration"><div class="home-room-hotspots" id="home-room-hotspots"></div></div><aside class="home-room-info"><span class="map-eyebrow">THIS ROOM</span><p id="home-room-description"></p><div class="home-object-detail"><span class="map-eyebrow">OBJECT / AREA</span><h3 id="home-hotspot-name">Choose something to look at</h3><p id="home-hotspot-detail">Select an object in the room to see what catches your attention.</p><div id="home-hotspot-actions" class="home-hotspot-actions"></div></div></aside></div><footer><span>TAKE YOUR TIME · THE HOUSE REMEMBERS</span><button type="button" data-close="home-exploration-modal">BACK TO THE DAY</button></footer></section></div>
+    <div class="modal home-exploration-modal" id="home-exploration-modal" hidden><section class="home-exploration-card" role="dialog" aria-modal="true" aria-labelledby="home-room-title"><header><div><span class="map-eyebrow" id="home-house-label">GRANDPARENTS’ HOME · ROOM EXPLORATION</span><h2 id="home-room-title">The living room</h2><p id="home-room-subtitle">THE HEART OF THE HOUSE</p></div><button type="button" data-close="home-exploration-modal" aria-label="Leave the house exploration">×</button></header><nav class="home-room-nav" id="home-room-nav" aria-label="Rooms in the house"></nav><div class="home-room-layout"><div class="home-room-art room-living-room" id="home-room-art" role="group" aria-label="Interactive room illustration"><div class="home-room-hotspots" id="home-room-hotspots"></div></div><aside class="home-room-info"><span class="map-eyebrow">THIS ROOM</span><p id="home-room-description"></p><div id="neighbour-home-hotspots" class="neighbour-home-hotspot-list" hidden></div><div class="home-object-detail"><span class="map-eyebrow">OBJECT / AREA</span><h3 id="home-hotspot-name">Choose something to look at</h3><p id="home-hotspot-detail">Select an object in the room to see what catches your attention.</p><div id="home-hotspot-actions" class="home-hotspot-actions"></div></div></aside></div><footer><span>TAKE YOUR TIME · THE HOUSE REMEMBERS</span><button type="button" data-close="home-exploration-modal">BACK TO THE DAY</button></footer></section></div>
     <div class="modal computer-modal" id="computer-modal" hidden><section class="computer-shell" role="dialog" aria-modal="true" aria-labelledby="computer-title"><header><div><span class="map-eyebrow">CANDY’S DESKTOP · OFFLINE WORKSPACE</span><h2 id="computer-title">Personal computer</h2></div><button type="button" data-close="computer-modal" aria-label="Close computer">×</button></header><div class="computer-toolbar"><span id="computer-status">DESKTOP · READY</span><button type="button" id="computer-back-button" hidden>← DESKTOP</button></div><div class="computer-desktop" id="computer-desktop"></div><section class="computer-app-view" id="computer-app-view" hidden><div id="computer-app-content"></div></section><footer><span>LOCAL FILES · NO INTERNET CONNECTION REQUIRED</span><button type="button" data-close="computer-modal">CLOSE COMPUTER</button></footer></section></div>
     <div class="modal personal-activity-modal" id="personal-activity-modal" hidden><section class="modal-card personal-activity-card" role="dialog" aria-modal="true" aria-labelledby="personal-activity-title"><header><div><span class="map-eyebrow">CANDY · PERSONAL TIME</span><h2 id="personal-activity-title"></h2></div><button type="button" data-close="personal-activity-modal" aria-label="Close personal activity">×</button></header><p id="personal-activity-text"></p><div id="personal-activity-choices" class="personal-activity-choices"></div><footer>YOUR TIME · YOUR CHOICE</footer></section></div>
     <div class="modal character-arc-modal" id="character-arc-modal" hidden><section class="modal-card character-arc-card" role="dialog" aria-modal="true" aria-labelledby="character-arc-title"><header><div><span class="map-eyebrow" id="character-arc-speaker">A NEIGHBOURHOOD STORY</span><h2 id="character-arc-title"></h2></div><button type="button" data-close="character-arc-modal" aria-label="Close story moment">×</button></header><p id="character-arc-text"></p><div id="character-arc-choices" class="character-arc-choices"></div><footer>YOUR CHOICE WILL BE REMEMBERED</footer></section></div>
     <div class="modal inspection-modal" id="interaction-modal" hidden><article class="inspection-card" role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-kicker">A CLOSER LOOK</div><header><h2 id="inspection-title"></h2><button type="button" data-close="interaction-modal" aria-label="Close inspection">×</button></header><p id="inspection-detail"></p><div class="inspection-footer"><span>THE NEIGHBOURS · FIELD NOTES</span><button type="button" class="inspection-done" data-close="interaction-modal">BACK TO SCENE</button></div></article></div>
-    <div class="modal town-map-modal" id="town-map-modal" hidden><div class="modal-card town-map-card" role="dialog" aria-modal="true" aria-labelledby="town-map-title"><header><div><span class="map-eyebrow">COASTAL KARNATAKA · FIELD GUIDE</span><h2 id="town-map-title">Around the neighbourhood</h2></div><button data-close="town-map-modal" aria-label="Close map">×</button></header><p class="small-note map-intro">A growing map of familiar corners and places mentioned during the first week.</p><div class="town-map-layout"><div class="town-map-art" id="town-map-art" aria-label="Illustrated neighbourhood map"><div class="map-water"></div><div class="map-greenbelt"></div><div class="map-road map-road-main"></div><div class="map-road map-road-side"></div><div class="map-road map-road-lane"></div><span class="map-label map-label-north">NORTH</span><span class="map-label map-label-water">LAKE & GREENBELT</span><div id="town-map-pins"></div></div><aside class="map-location-panel"><span class="map-eyebrow">PLACE DETAILS</span><h3 id="map-location-name">Grandparents’ home</h3><span id="map-location-type" class="map-location-type">HOME</span><p id="map-location-description"></p><div class="map-current-note" id="map-current-note">YOU ARE HERE</div><button class="visit-location-button" id="visit-location-button" type="button" hidden>ENTER PLACE <span>→</span></button></aside></div><div class="map-directory-heading"><strong>PLACES IN THE FIRST WEEK</strong><span>Select a pin to learn more</span></div><div class="map-directory" id="map-directory"></div><p class="map-footnote">Choose a discovered place to see its details. Ravi Stores and the tea stall have enterable interiors; independent travel and more locations will be added as the story grows.</p></div></div>
+    <div class="modal town-map-modal" id="town-map-modal" hidden><div class="modal-card town-map-card" role="dialog" aria-modal="true" aria-labelledby="town-map-title"><header><div><span class="map-eyebrow">COASTAL KARNATAKA · FIELD GUIDE</span><h2 id="town-map-title">Around the neighbourhood</h2></div><button data-close="town-map-modal" aria-label="Close map">×</button></header><p class="small-note map-intro">A growing map of familiar corners, neighbourhood homes and places discovered during the story.</p><div class="town-map-layout"><div class="town-map-art" id="town-map-art" aria-label="Illustrated neighbourhood map"><div class="map-water"></div><div class="map-greenbelt"></div><div class="map-road map-road-main"></div><div class="map-road map-road-side"></div><div class="map-road map-road-lane"></div><span class="map-label map-label-north">NORTH</span><span class="map-label map-label-water">LAKE & GREENBELT</span><div id="town-map-pins"></div></div><aside class="map-location-panel"><span class="map-eyebrow">PLACE DETAILS</span><h3 id="map-location-name">Grandparents’ home</h3><span id="map-location-type" class="map-location-type">HOME</span><p id="map-location-description"></p><div class="map-current-note" id="map-current-note">YOU ARE HERE</div><button class="visit-location-button" id="visit-location-button" type="button" hidden>ENTER PLACE <span>→</span></button></aside></div><div class="map-directory-heading"><strong>PLACES IN THE FIRST WEEK</strong><span>Select a pin to learn more</span></div><div class="map-directory" id="map-directory"></div><p class="map-footnote">Choose a place to see its details. Neighbour homes can be visited when a resident is home and free; private rooms still require an invitation.</p></div></div>
     <div class="modal store-modal" id="store-modal" hidden><section class="store-interior" role="dialog" aria-modal="true" aria-labelledby="store-title"><header class="store-header"><div><span class="map-eyebrow">RAVI STORES · EST. 1998</span><h2 id="store-title">A little bit of everything</h2><p>Ceiling fan hums overhead. Somewhere behind the counter, a radio plays an old Kannada song.</p></div><button type="button" data-close="store-modal" aria-label="Leave Ravi Stores">×</button></header><div class="store-room"><div class="store-shelf"><span class="store-sign">BISCUITS · SNACKS</span><div class="store-goods"><button data-store-action="parle-g" type="button"><span class="goods-packet packet-yellow">PARLE-G</span><strong>Parle-G</strong><small>₹10 · biscuit</small></button><button data-store-action="good-day" type="button"><span class="goods-packet packet-brown">GOOD DAY</span><strong>Good Day</strong><small>₹20 · cookies</small></button><button data-store-action="mixture" type="button"><span class="goods-packet packet-red">MIXTURE</span><strong>Spicy mixture</strong><small>₹15 · savoury</small></button></div></div><div class="store-counter"><div class="counter-note">A small bell rests beside the weighing scale.</div><div class="counter-owner"><div class="owner-avatar">R</div><div><strong>Ravi uncle</strong><span>Shopkeeper · always in the middle of three things</span></div></div><button class="store-talk" data-store-action="talk-ravi" type="button">SAY HELLO <span>→</span></button></div><div class="store-shelf household-shelf"><span class="store-sign">HOUSEHOLD ESSENTIALS</span><div class="household-goods"><button data-store-action="soap" type="button">Soap <small>₹28</small></button><button data-store-action="tea-powder" type="button">Tea powder <small>₹65</small></button><button data-store-action="notebook" type="button">Ruled notebook <small>₹35</small></button></div></div></div><div class="store-finances"><div><span>YOUR WALLET</span><strong id="store-wallet">₹500</strong></div><div><span>YOUR BAG</span><strong id="store-inventory">Empty</strong></div></div><div class="store-detail" aria-live="polite"><span class="map-eyebrow">A CLOSER LOOK</span><p id="store-detail-text">The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.</p><button id="store-buy-button" class="store-buy-button" type="button" hidden>BUY ITEM</button></div><footer class="store-footer"><span>OPEN MOST DAYS · MORNING TO EVENING</span><button type="button" data-close="store-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal tea-stall-modal" id="tea-stall-modal" hidden><section class="tea-stall-interior" role="dialog" aria-modal="true" aria-labelledby="tea-stall-title"><header class="tea-stall-header"><div><span class="map-eyebrow">THE OLD JUNCTION · EST. 1987</span><h2 id="tea-stall-title">A cup before the road</h2><p>The kettle hisses behind the counter. Rain taps the blue tarpaulin roof while two regulars argue over the morning paper.</p></div><button type="button" data-close="tea-stall-modal" aria-label="Leave the tea stall">×</button></header><div class="tea-stall-scene"><div class="tea-stall-counter"><span class="tea-stall-sign">HOT TEA · COFFEE · TIFFIN</span><div class="tea-kettle" aria-hidden="true">♨</div><div><strong>The tea-stall owner</strong><p>“ಬನ್ನಿ, ಕೂತ್ಕೊಳ್ಳಿ. Tea ಬೇಕಾ? Fresh batch just now.”</p></div></div><div class="tea-stall-regulars"><span class="tea-stall-sign">THE REGULAR TABLE</span><p>“ಅದು road repair ಅಲ್ಲ, patchwork ಅಷ್ಟೇ.”</p><p>“ಸರಿ ಬಿಡು. At least scooter suspension ಉಳಿಯುತ್ತೆ!”</p><button type="button" data-tea-talk="regulars">LISTEN IN</button></div><div class="tea-stall-menu"><span class="tea-stall-sign">TODAY’S CHALK MENU</span><button type="button" data-tea-order="tea" data-price="15"><strong>Ginger tea</strong><span>₹15</span></button><button type="button" data-tea-order="coffee" data-price="20"><strong>Filter coffee</strong><span>₹20</span></button><button type="button" data-tea-order="bajji" data-price="25"><strong>Onion bajji</strong><span>₹25</span></button></div><div class="tea-stall-seat"><span class="tea-stall-sign">A MOMENT TO YOURSELF</span><p id="tea-stall-detail" aria-live="polite">A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.</p><button type="button" data-tea-talk="owner">ASK WHAT’S FRESH</button><button type="button" data-tea-talk="seat">TAKE THE WINDOW SEAT</button></div></div><div class="tea-stall-wallet"><span>YOUR WALLET</span><strong id="tea-stall-wallet">₹500</strong><span id="tea-stall-wallet-note">Orders are recorded as purchases, not added to your bag.</span></div><footer class="store-footer"><span>A SMALL PLACE WITH A LONG MEMORY</span><button type="button" data-close="tea-stall-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal bakery-modal" id="bakery-modal" hidden><section class="bakery-interior" role="dialog" aria-modal="true" aria-labelledby="bakery-title"><header class="bakery-header"><div><span class="map-eyebrow">KAVYA’S BAKERY · FRESH EVERY MORNING</span><h2 id="bakery-title">Something warm from the oven</h2><p>The glass counter catches the light. A tray is cooling near the back, and the room smells faintly of butter and toasted coconut.</p></div><button type="button" data-close="bakery-modal" aria-label="Leave the bakery">×</button></header><div class="bakery-scene"><div class="bakery-display"><span class="bakery-sign">TODAY’S COUNTER</span><div id="bakery-menu" class="bakery-menu"></div></div><aside class="bakery-counter"><div class="bakery-owner"><div class="bakery-owner-avatar">K</div><div><strong>Kavya</strong><span>Baker · remembers what regulars usually order</span></div></div><button type="button" id="bakery-talk-button">ASK KAVYA WHAT’S FRESH</button><div class="bakery-detail" aria-live="polite"><span class="map-eyebrow">YOUR ORDER</span><p id="bakery-detail-text">Have a look through the counter. Kavya has just brought out a fresh tray.</p><button type="button" id="bakery-collect-button" hidden>COLLECT YOUR ORDER</button></div></aside></div><div class="bakery-wallet"><span>YOUR WALLET</span><strong id="bakery-wallet">₹500</strong></div><footer class="store-footer"><span>SMALL BATCHES · MADE FRESH · TAKE YOUR TIME</span><button type="button" data-close="bakery-modal">BACK TO TOWN MAP</button></footer></section></div>
@@ -157,6 +159,14 @@ let selectedMapLocation = 'home';
 let selectedStoreItem: string | null = null;
 let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
+let activeNeighbourVisit: NeighbourHomeVisit | null = null;
+const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldState['locationId']; residentIds: string[]; requiresFlag?: string }[] = [
+  { homeId: 'ananya-home', locationId: 'ananya', residentIds: ['ananya'], requiresFlag: 'met-ananya' },
+  { homeId: 'meera-home', locationId: 'meera-home', residentIds: ['meera'], requiresFlag: 'met-meera' },
+  { homeId: 'devika-home', locationId: 'devika-home', residentIds: ['devika'], requiresFlag: 'returned-devika-folder' },
+  { homeId: 'shetty-home', locationId: 'shetty-home', residentIds: ['kiran-shetty', 'deepa-shetty', 'isha-shetty', 'kabir-shetty'] },
+  { homeId: 'nayak-home', locationId: 'nayak-home', residentIds: ['sandeep-nayak', 'kavitha-nayak', 'rohan-nayak', 'tara-nayak'] }
+];
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
 let selectedPhoneCalendarDay = '';
 let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
@@ -1881,6 +1891,58 @@ function currentLocationId(): string {
   if (beat.locationId) return beat.locationId;
   return townLocations.find(location => location.backgrounds.includes(beat.background))?.id ?? 'home';
 }
+function neighbourHomeAtLocation(locationId: string) {
+  return NEIGHBOUR_HOME_LOCATIONS.find(item => item.locationId === locationId);
+}
+
+function availableNeighbourHomeResidents(home: NonNullable<ReturnType<typeof neighbourHomeAtLocation>>): VisiblePerson[] {
+  if (state.mode !== 'free-roam' || (home.requiresFlag && !state.flags.includes(home.requiresFlag))) return [];
+  return peopleAt(currentWorldDay(state.world), currentWorldPeriod(state.world), home.locationId, state.flags, state.world.dayIndex)
+    .filter(person => home.residentIds.includes(person.id) && person.status === 'around');
+}
+
+function canVisitNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtLocation>>): boolean {
+  return availableNeighbourHomeResidents(home).length > 0;
+}
+
+function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtLocation>>): void {
+  const residents = availableNeighbourHomeResidents(home);
+  if (!residents.length) {
+    toast('Nobody is free to receive visitors at this time.');
+    return;
+  }
+  const visitPrefix = 'neighbour-home-visit:' + home.homeId + ':';
+  const previousVisitNumber = state.flags.filter(flag => flag.startsWith(visitPrefix)).length;
+  const invited = state.flags.includes('home-invited:' + home.homeId);
+  const result = beginNeighbourHomeVisit(home.homeId, state.world.dayIndex, { invited, familyAccess: false }, previousVisitNumber);
+  if (!result.ok) {
+    toast(result.reason === 'room-locked' ? 'The household is not receiving visitors inside just now.' : 'That home is not available for a visit.');
+    return;
+  }
+  activeNeighbourVisit = result.state;
+  state.flags.push(visitPrefix + result.state.visitNumber);
+  state.world = travelToPlace(state.world, home.locationId);
+  if (!state.flags.includes('visited-neighbour-home:' + home.homeId)) {
+    state.flags.push('visited-neighbour-home:' + home.homeId);
+    const definition = getNeighbourHome(home.homeId);
+    recordJournalEntry('people', 'A first visit to ' + (definition?.displayName ?? 'a neighbour’s home'), 'You stopped by while ' + residents[0].name + ' was home and free to receive a visitor.');
+  }
+  save(true);
+  $('#town-map-modal').hidden = true;
+  renderDailyLife();
+  renderHomeExploration();
+  $('#home-exploration-modal').hidden = false;
+}
+
+function leaveNeighbourHomeVisit(): void {
+  if (!activeNeighbourVisit) return;
+  activeNeighbourVisit = endNeighbourHomeVisit(activeNeighbourVisit);
+  state.world = travelToPlace(state.world, 'lane');
+  $('#home-exploration-modal').hidden = true;
+  save(true);
+  if (state.mode === 'free-roam') renderDailyLife();
+}
+
 function renderTownMap(): void {
   const current = currentLocationId();
   const beat = story[state.beatId];
@@ -1890,6 +1952,7 @@ function renderTownMap(): void {
       }))
     : getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
   const selected = townLocations.find(location => location.id === selectedMapLocation) ?? townLocations[0];
+  const selectedHome = neighbourHomeAtLocation(selected.id);
   const pins = $('#town-map-pins');
   const directory = $('#map-directory');
   pins.innerHTML = '';
@@ -1937,8 +2000,12 @@ function renderTownMap(): void {
   const canVisitPharmacy = state.flags.includes('visited-pharmacy');
   const canVisitMarket = state.flags.includes('visited-market');
   const canVisitCafe = state.flags.includes('visited-cafe');
-  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe);
-  if (selected.id === 'tea') {
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !selectedHome;
+  if (selectedHome) {
+    const available = canVisitNeighbourHome(selectedHome);
+    visitButton.disabled = !available;
+    visitButton.textContent = available ? 'VISIT ' + getNeighbourHome(selectedHome.homeId)!.displayName.toUpperCase() + '  →' : 'NO ONE IS FREE TO RECEIVE VISITORS';
+  } else if (selected.id === 'tea') {
     visitButton.disabled = !canVisitTeaStall;
     visitButton.textContent = 'ENTER THE TEA STALL  →';
   } else if (selected.id === 'bakery') {
@@ -2078,6 +2145,18 @@ function renderDailyLife(): void {
     exploreHome.textContent = 'EXPLORE THE HOUSE  →';
     exploreHome.addEventListener('click', () => openHomeExploration());
     currentPlace.append(exploreHome);
+  } else {
+    const neighbourHome = neighbourHomeAtLocation(place.id);
+    if (neighbourHome) {
+      const visitHome = document.createElement('button');
+      visitHome.type = 'button';
+      visitHome.className = 'home-explore-button';
+      const available = canVisitNeighbourHome(neighbourHome);
+      visitHome.disabled = !available;
+      visitHome.textContent = available ? 'VISIT THE HOUSEHOLD  →' : 'NO RESIDENT IS FREE TO RECEIVE VISITORS';
+      visitHome.addEventListener('click', () => enterNeighbourHome(neighbourHome));
+      currentPlace.append(visitHome);
+    }
   }
 
   const activities = $('#daily-activities');
@@ -2228,6 +2307,10 @@ function renderDailyLife(): void {
 }
 
 function openHomeExploration(roomId: HomeRoom['id'] = 'living-room'): void {
+  activeNeighbourVisit = null;
+  $('#home-house-label').textContent = 'GRANDPARENTS’ HOME · ROOM EXPLORATION';
+  $('#neighbour-home-hotspots').hidden = true;
+  $('#home-room-art').hidden = false;
   selectedHomeRoom = roomId;
   selectedHomeHotspot = getHomeRoom(roomId).hotspots[0]?.id ?? null;
   renderHomeExploration();
@@ -2235,7 +2318,11 @@ function openHomeExploration(roomId: HomeRoom['id'] = 'living-room'): void {
 }
 
 function renderHomeExploration(): void {
+  if (activeNeighbourVisit) { renderNeighbourHomeExploration(); return; }
   const room = getHomeRoom(selectedHomeRoom);
+  $('#home-house-label').textContent = 'GRANDPARENTS’ HOME · ROOM EXPLORATION';
+  $('#neighbour-home-hotspots').hidden = true;
+  $('#home-room-art').hidden = false;
   $('#home-room-title').textContent = room.title;
   $('#home-room-subtitle').textContent = room.subtitle;
   $('#home-room-description').textContent = room.description;
@@ -2284,6 +2371,110 @@ function renderHomeExploration(): void {
     button.addEventListener('click', () => performHomeAction(action.id, selected));
     actions.append(button);
   }
+}
+
+function renderNeighbourHomeExploration(): void {
+  if (!activeNeighbourVisit) return;
+  const home = getNeighbourHome(activeNeighbourVisit.homeId);
+  const room = getNeighbourRoom(activeNeighbourVisit.homeId, activeNeighbourVisit.roomId);
+  if (!home || !room) { leaveNeighbourHomeVisit(); return; }
+  const access = { invited: state.flags.includes('home-invited:' + home.id), familyAccess: false };
+  $('#home-house-label').textContent = home.displayName.toUpperCase() + ' · VISIT ' + activeNeighbourVisit.visitNumber;
+  $('#home-room-title').textContent = room.title;
+  $('#home-room-subtitle').textContent = 'VISIT ' + activeNeighbourVisit.visitNumber + ' · HOUSEHOLD SPACE';
+  $('#home-room-description').textContent = room.description;
+  $('#home-room-art').hidden = true;
+  const hotspotList = $('#neighbour-home-hotspots');
+  hotspotList.hidden = false;
+  hotspotList.innerHTML = '';
+  const navigation = $('#home-room-nav');
+  navigation.innerHTML = '';
+  for (const candidate of home.rooms) {
+    const canEnter = canEnterNeighbourRoom(candidate, access);
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = candidate.title + (canEnter ? '' : ' · LOCKED');
+    button.disabled = !canEnter;
+    button.setAttribute('aria-pressed', String(candidate.id === room.id));
+    button.className = candidate.id === room.id ? 'is-current' : '';
+    button.addEventListener('click', () => {
+      if (!activeNeighbourVisit) return;
+      const moved = moveWithinNeighbourHome(activeNeighbourVisit, candidate.id, access);
+      if (!moved.ok) { toast('That room is private until the household invites you in.'); return; }
+      activeNeighbourVisit = moved.state;
+      selectedHomeHotspot = getNeighbourRoom(home.id, candidate.id)?.hotspots[0]?.id ?? null;
+      renderHomeExploration();
+    });
+    navigation.append(button);
+  }
+  if (!room.hotspots.some(item => item.id === selectedHomeHotspot)) selectedHomeHotspot = room.hotspots[0]?.id ?? null;
+  const selected = room.hotspots.find(item => item.id === selectedHomeHotspot) ?? room.hotspots[0];
+  for (const hotspot of room.hotspots) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'neighbour-home-hotspot-button' + (hotspot.id === selectedHomeHotspot ? ' is-selected' : '');
+    button.textContent = hotspot.label;
+    button.setAttribute('aria-pressed', String(hotspot.id === selectedHomeHotspot));
+    button.addEventListener('click', () => { selectedHomeHotspot = hotspot.id; renderHomeExploration(); });
+    hotspotList.append(button);
+  }
+  if (!selected) {
+    $('#home-hotspot-name').textContent = 'No details here yet';
+    $('#home-hotspot-detail').textContent = 'This room has no authored interaction points.';
+    $('#home-hotspot-actions').innerHTML = '';
+    return;
+  }
+  $('#home-hotspot-name').textContent = selected.label;
+  $('#home-hotspot-detail').textContent = selected.description;
+  const actions = $('#home-hotspot-actions');
+  actions.innerHTML = '';
+  for (const action of selected.actions) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    const actionFlag = ['neighbour-home-action', state.world.dayIndex, home.id, room.id, selected.id, action].join(':');
+    const alreadyDone = state.flags.includes(actionFlag);
+    button.textContent = action.toUpperCase() + (alreadyDone ? ' · DONE TODAY' : '');
+    button.disabled = alreadyDone;
+    button.addEventListener('click', () => performNeighbourHomeAction(action));
+    actions.append(button);
+  }
+}
+
+function performNeighbourHomeAction(action: NeighbourHomeAction): void {
+  if (!activeNeighbourVisit) return;
+  if (action === 'leave') { leaveNeighbourHomeVisit(); return; }
+  const home = getNeighbourHome(activeNeighbourVisit.homeId);
+  const room = getNeighbourRoom(activeNeighbourVisit.homeId, activeNeighbourVisit.roomId);
+  const hotspot = room?.hotspots.find(item => item.id === selectedHomeHotspot);
+  if (!home || !room || !hotspot) return;
+  const actionFlag = ['neighbour-home-action', state.world.dayIndex, home.id, room.id, hotspot.id, action].join(':');
+  if (state.flags.includes(actionFlag)) { toast('You have already done that today.'); return; }
+  const result = applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action);
+  if (!result.ok) {
+    toast(result.reason === 'already-done' ? 'You have already spent time on that here.' : 'That action is not available here.');
+    return;
+  }
+  activeNeighbourVisit = result.state;
+  state.flags.push(actionFlag);
+  if (action === 'talk') state.flags.push('home-invited:' + home.id);
+  const title = action === 'talk' ? 'A conversation at ' + home.displayName : hotspot.label;
+  const body = action === 'talk'
+    ? 'You spend a little time talking with the household. The visit feels more familiar, but the home still has its own private spaces.'
+    : action === 'knock'
+      ? 'You give the door a light knock and wait for the household to acknowledge your visit.'
+      : action === 'look' || action === 'browse'
+        ? hotspot.description
+        : 'You spend a little time ' + action + 'ing at ' + home.displayName + '.';
+  recordJournalEntry(action === 'talk' ? 'people' : 'activity', title, body, actionFlag);
+  if (['talk', 'sit', 'help', 'play'].includes(action)) {
+    state.world = advanceWorldTime(state.world);
+    renderDailyLife();
+  }
+  save(true);
+  if (action === 'knock') toast('You wait for a response from inside.');
+  else if (action === 'talk') toast('The household has invited you a little further inside.');
+  else if (action === 'look' || action === 'browse') toast('You take a closer look.');
+  renderHomeExploration();
 }
 
 function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotspot: HomeHotspot): void {
@@ -2991,6 +3182,8 @@ $('#journal-filter').addEventListener('change', renderJournal);
 $('#map-button').addEventListener('click', () => { clearAutoSkipTimer(); selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { clearAutoSkipTimer(); renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
+  const selectedNeighbourHome = neighbourHomeAtLocation(selectedMapLocation);
+  if (selectedNeighbourHome) { enterNeighbourHome(selectedNeighbourHome); return; }
   if (selectedMapLocation === 'cafe') {
     if (!state.flags.includes('visited-cafe')) { toast('You have not visited the café yet.'); return; }
     $('#town-map-modal').hidden = true;
@@ -3161,17 +3354,18 @@ $('#skip-read-text').addEventListener('change', (event) => {
   saveUserSettings();
 });
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
+  if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
   $('#' + button.dataset.close).hidden = true;
   if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
 }));
 document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
-  if (event.target === modal) { modal.hidden = true; if (modal.id === 'interaction-modal') restoreInspectionTarget(); }
+  if (event.target === modal) { if (modal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit(); modal.hidden = true; if (modal.id === 'interaction-modal') restoreInspectionTarget(); }
 }));
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && activeCutscene) { activeCutscene.skip(); return; }
   if (event.key === 'Escape') {
     const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
-    if (openModal) { openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
+    if (openModal) { if (openModal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit(); openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
     else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
       if (isTyping) finishDialogueText();
       $('#menu-modal').hidden = false;
