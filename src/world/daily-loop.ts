@@ -1,0 +1,145 @@
+import type { LocationId } from '../story/types';
+
+export const WORLD_DAYS = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'] as const;
+export const WORLD_PERIODS = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'] as const;
+export type WorldDay = typeof WORLD_DAYS[number];
+export type WorldPeriod = typeof WORLD_PERIODS[number];
+
+export type WorldState = {
+  dayIndex: number;
+  week: number;
+  periodIndex: number;
+  locationId: LocationId;
+};
+
+export type DailyActivity = {
+  id: string;
+  label: string;
+  description: string;
+  locationId: LocationId;
+  periods: WorldPeriod[];
+  requiresFlag?: string;
+};
+
+export type ScheduledPerson = {
+  id: string;
+  name: string;
+  role: string;
+  activity: string;
+  locationId: LocationId;
+  status: 'around' | 'busy';
+  requiresFlag?: string;
+  days: WorldDay[];
+  periods: WorldPeriod[];
+};
+
+export type VisiblePerson = Omit<ScheduledPerson, 'days' | 'periods' | 'requiresFlag'>;
+
+export const DEFAULT_WORLD_STATE: WorldState = {
+  dayIndex: 0,
+  week: 1,
+  periodIndex: 0,
+  locationId: 'home'
+};
+
+export const WORLD_ACTIVITIES: DailyActivity[] = [
+  { id: 'veranda-morning', label: 'Spend a little time on the veranda', description: 'The house wakes up slowly. A ceiling fan turns overhead while the lane gathers its usual morning sounds.', locationId: 'home', periods: ['MORNING'] },
+  { id: 'help-house', label: 'Lend a hand around the house', description: 'You help with a small household task. Ajji has already organised most of it, naturally, but she finds something useful for you to do.', locationId: 'home', periods: ['MORNING', 'AFTERNOON'] },
+  { id: 'quiet-home', label: 'Take a quiet break at home', description: 'You settle into a comfortable corner of the house and let the day pass without needing to fill every minute.', locationId: 'home', periods: ['AFTERNOON', 'EVENING', 'NIGHT'] },
+  { id: 'evening-veranda', label: 'Sit outside after the heat eases', description: 'The veranda catches the first hint of evening breeze. Somewhere nearby, a gate closes and a pressure cooker whistles.', locationId: 'home', periods: ['EVENING'] },
+  { id: 'walk-lane', label: 'Walk along the neighbourhood lane', description: 'You take the familiar lane at an unhurried pace. Scooters pass, gates stand open and somebody is watering the plants.', locationId: 'lane', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
+  { id: 'browse-market', label: 'Browse the morning market', description: 'Vegetable sellers call out their prices beneath canvas awnings. You take your time looking through the seasonal produce.', locationId: 'market', periods: ['MORNING', 'AFTERNOON'] },
+  { id: 'visit-store', label: 'Stop at Ravi Stores', description: 'The ceiling fan hums above the biscuit jars. Ravi uncle recognises you and asks how the grandparents are doing.', locationId: 'provision', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
+  { id: 'tea-break', label: 'Have tea at the old junction', description: 'A steel tumbler arrives warm. The regulars are halfway through a discussion that began before you got there.', locationId: 'tea', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
+  { id: 'green-walk', label: 'Walk beneath the trees', description: 'The green path follows a narrow water channel. The shade changes as the breeze moves through the branches.', locationId: 'green-path', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
+  { id: 'square-visit', label: 'Spend time at the town square', description: 'A few people occupy the benches. The noticeboard carries fresh paper among older, sun-faded announcements.', locationId: 'square', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
+  { id: 'lake-walk', label: 'Walk beside the lake', description: 'The water shifts between green and grey beneath the trees. A few walkers follow the path around the bank.', locationId: 'lake', periods: ['MORNING', 'EVENING'] },
+  { id: 'ananya-garden', label: 'Visit the garden next door', description: 'You stop by the garden gate. A visit is welcome when Ananya is around; otherwise, you leave the family to its day.', locationId: 'ananya', periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'met-ananya' }
+];
+
+const weekdays = WORLD_DAYS.slice(0, 5);
+const allDays = [...WORLD_DAYS];
+
+export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
+  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Reading the paper and keeping an eye on the lane', locationId: 'home', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Taking his usual walk by the lake', locationId: 'lake', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['AFTERNOON'] },
+  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Listening to the radio on the veranda', locationId: 'home', status: 'around', days: allDays, periods: ['EVENING'] },
+  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Preparing breakfast and sorting out the day', locationId: 'home', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Picking up groceries and household supplies', locationId: 'market', status: 'around', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['AFTERNOON'] },
+  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Watering the plants before dinner', locationId: 'home', status: 'around', days: allDays, periods: ['EVENING'] },
+  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Taking a short break between client calls', locationId: 'ananya', status: 'around', days: ['TUESDAY', 'THURSDAY', 'FRIDAY'], periods: ['MORNING'], requiresFlag: 'met-ananya' },
+  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'At a client site or collecting materials', locationId: 'market', status: 'busy', days: weekdays, periods: ['AFTERNOON'], requiresFlag: 'met-ananya' },
+  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Back home with her family', locationId: 'ananya', status: 'busy', days: weekdays, periods: ['EVENING'], requiresFlag: 'met-ananya' },
+  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Helping coordinate the weekend community work', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'met-ananya' },
+  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Keeping Sunday for home and family', locationId: 'ananya', status: 'busy', days: ['SUNDAY'], periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'met-ananya' },
+  { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Looking for details and good natural light', locationId: 'green-path', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['MORNING'], requiresFlag: 'met-meera' },
+  { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Editing photographs and answering client messages', locationId: 'green-path', status: 'busy', days: weekdays, periods: ['AFTERNOON'], requiresFlag: 'met-meera' },
+  { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Stopping for tea after packing her camera', locationId: 'tea', status: 'around', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['EVENING'], requiresFlag: 'met-meera' },
+  { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Documenting the community activity', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'met-meera' },
+  { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Reviewing documents before the day gets busy', locationId: 'market', status: 'busy', days: ['TUESDAY', 'THURSDAY', 'FRIDAY'], periods: ['MORNING'], requiresFlag: 'returned-devika-folder' },
+  { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Working through client documents', locationId: 'market', status: 'busy', days: weekdays, periods: ['AFTERNOON'], requiresFlag: 'returned-devika-folder' },
+  { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Taking a short break at the tea stall', locationId: 'tea', status: 'around', days: ['WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['EVENING'], requiresFlag: 'returned-devika-folder' },
+  { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Checking the volunteer rota at the town square', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'returned-devika-folder' }
+];
+
+export function normalizeWorldState(value: unknown): WorldState {
+  if (!value || typeof value !== 'object') return { ...DEFAULT_WORLD_STATE };
+  const candidate = value as Partial<WorldState>;
+  const validLocation = WORLD_ACTIVITIES.some(activity => activity.locationId === candidate.locationId);
+  return {
+    dayIndex: Number.isSafeInteger(candidate.dayIndex) && (candidate.dayIndex as number) >= 0 ? candidate.dayIndex as number : 0,
+    week: Number.isSafeInteger(candidate.week) && (candidate.week as number) > 0 ? candidate.week as number : 1,
+    periodIndex: Number.isSafeInteger(candidate.periodIndex) && (candidate.periodIndex as number) >= 0 && (candidate.periodIndex as number) < WORLD_PERIODS.length ? candidate.periodIndex as number : 0,
+    locationId: validLocation ? candidate.locationId as LocationId : 'home'
+  };
+}
+
+export function currentWorldDay(state: WorldState): WorldDay {
+  return WORLD_DAYS[state.dayIndex % WORLD_DAYS.length];
+}
+
+export function currentWorldPeriod(state: WorldState): WorldPeriod {
+  return WORLD_PERIODS[state.periodIndex];
+}
+
+export function advanceWorldTime(state: WorldState): WorldState {
+  const next = { ...state, periodIndex: state.periodIndex + 1 };
+  if (next.periodIndex >= WORLD_PERIODS.length) {
+    next.periodIndex = 0;
+    next.dayIndex += 1;
+    if (next.dayIndex % WORLD_DAYS.length === 0) next.week += 1;
+  }
+  return next;
+}
+
+export function activitiesAt(locationId: LocationId, period: WorldPeriod, flags: string[]): DailyActivity[] {
+  return WORLD_ACTIVITIES.filter(activity =>
+    activity.locationId === locationId &&
+    activity.periods.includes(period) &&
+    (!activity.requiresFlag || flags.includes(activity.requiresFlag))
+  );
+}
+
+export function peopleAt(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): VisiblePerson[] {
+  return WEEKLY_SCHEDULE
+    .filter(person => person.locationId === locationId && person.days.includes(day) && person.periods.includes(period))
+    .filter(person => !person.requiresFlag || flags.includes(person.requiresFlag))
+    .map(({ days: _days, periods: _periods, requiresFlag: _requiresFlag, ...person }) => person);
+}
+
+export function allScheduledPeople(day: WorldDay, period: WorldPeriod, flags: string[]): VisiblePerson[] {
+  return WEEKLY_SCHEDULE
+    .filter(person => person.days.includes(day) && person.periods.includes(period))
+    .filter(person => !person.requiresFlag || flags.includes(person.requiresFlag))
+    .map(({ days: _days, periods: _periods, requiresFlag: _requiresFlag, ...person }) => person);
+}
+
+export function performDailyActivity(state: WorldState, activityId: string, flags: string[]): { state: WorldState; activity: DailyActivity } | null {
+  const activity = activitiesAt(state.locationId, currentWorldPeriod(state), flags).find(item => item.id === activityId);
+  if (!activity) return null;
+  return { state: advanceWorldTime(state), activity };
+}
+
+export function travelToPlace(state: WorldState, locationId: LocationId): WorldState {
+  return { ...state, locationId };
+}
