@@ -1500,7 +1500,8 @@ function renderTownMap(): void {
   const canVisitBakery = state.flags.includes('visited-bakery');
   const canVisitPharmacy = state.flags.includes('visited-pharmacy');
   const canVisitMarket = state.flags.includes('visited-market');
-  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket);
+  const canVisitCafe = state.flags.includes('visited-cafe');
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe);
   if (selected.id === 'tea') {
     visitButton.disabled = !canVisitTeaStall;
     visitButton.textContent = 'ENTER THE TEA STALL  →';
@@ -1513,6 +1514,9 @@ function renderTownMap(): void {
   } else if (selected.id === 'market') {
     visitButton.disabled = !canVisitMarket;
     visitButton.textContent = 'BROWSE THE MARKET STALLS  →';
+  } else if (selected.id === 'cafe') {
+    visitButton.disabled = !canVisitCafe;
+    visitButton.textContent = 'ENTER THE CORNER CAFÉ  →';
   } else {
     visitButton.disabled = !canVisitStore;
     visitButton.textContent = canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
@@ -1681,6 +1685,7 @@ function renderDailyLife(): void {
       if (result.activity.id === 'visit-bakery' && !state.flags.includes('visited-bakery')) state.flags.push('visited-bakery');
       if (result.activity.id === 'visit-pharmacy' && !state.flags.includes('visited-pharmacy')) state.flags.push('visited-pharmacy');
       if (result.activity.id === 'visit-market' && !state.flags.includes('visited-market')) state.flags.push('visited-market');
+      if (result.activity.id === 'visit-cafe' && !state.flags.includes('visited-cafe')) state.flags.push('visited-cafe');
       save(true);
       renderDailyLife();
       if (result.activity.id === 'visit-store') {
@@ -1702,6 +1707,9 @@ function renderDailyLife(): void {
       } else if (result.activity.id === 'visit-market') {
         renderMarket();
         $('#market-modal').hidden = false;
+      } else if (result.activity.id === 'visit-cafe') {
+        renderCafe();
+        $('#cafe-modal').hidden = false;
       }
     });
     activities.append(button);
@@ -2510,6 +2518,13 @@ $('#journal-filter').addEventListener('change', renderJournal);
 $('#map-button').addEventListener('click', () => { clearAutoSkipTimer(); selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { clearAutoSkipTimer(); renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
+  if (selectedMapLocation === 'cafe') {
+    if (!state.flags.includes('visited-cafe')) { toast('You have not visited the café yet.'); return; }
+    $('#town-map-modal').hidden = true;
+    renderCafe();
+    $('#cafe-modal').hidden = false;
+    return;
+  }
   if (selectedMapLocation === 'market') {
     if (!state.flags.includes('visited-market')) { toast('You have not visited the market yet.'); return; }
     $('#town-map-modal').hidden = true;
@@ -2642,6 +2657,8 @@ $('#store-buy-button').addEventListener('click', () => {
   toast(item.name + ' added to your bag.');
 });
 $('#market-ask-vendor').addEventListener('click', askMarketVendor);
+$('#cafe-talk-button').addEventListener('click', talkToNikhil);
+$('#cafe-collect-button').addEventListener('click', finishCafeOrder);
 $('#bakery-talk-button').addEventListener('click', talkToKavya);
 $('#bakery-collect-button').addEventListener('click', finishBakeryOrder);
 document.querySelectorAll<HTMLButtonElement>('[data-pharmacy-question]').forEach(button => button.addEventListener('click', () => answerPharmacyQuestion(button.dataset.pharmacyQuestion ?? '')));
