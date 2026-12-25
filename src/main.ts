@@ -2858,7 +2858,7 @@ function openPersonalActivity(event: PersonalActivityEvent): void {
 }
 
 function openCharacterArc(event: CharacterArcEvent): void {
-  $('#character-arc-speaker').textContent = event.speaker.toUpperCase() + ' · A NEIGHBOURHOOD STORY';
+  $('#character-arc-speaker').textContent = event.speaker.toUpperCase() + ' · A PERSONAL STORY';
   $('#character-arc-title').textContent = event.title;
   $('#character-arc-text').textContent = event.text;
   const choices = $('#character-arc-choices');
