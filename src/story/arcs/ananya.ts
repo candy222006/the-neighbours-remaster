@@ -3,6 +3,7 @@ import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
 
 export type AnanyaArcChoice = {
   label: string;
+  response: string;
   effects: ChoiceEffect[];
 };
 
@@ -61,6 +62,9 @@ export function getAnanyaArcEvent(
     const choices: AnanyaArcChoice[] = [
       {
         label: has('ananya-work-talk') ? 'Ask how the old-house project turned out.' : 'Ask what she is sketching for the town square.',
+        response: has('ananya-work-talk')
+          ? '“They kept the floor. The grandmother was relieved, and the son found another way to get the open kitchen he wanted. It was a good reminder that a compromise does not have to make everyone lose something.”'
+          : '“A shaded bench, a low planting bed and a noticeboard people can actually read. I want it to feel like a place people use, not a picture someone takes once and forgets.”',
         effects: effect(
           { familiarity: 1, respect: 1 },
           has('ananya-work-talk')
@@ -71,6 +75,7 @@ export function getAnanyaArcEvent(
       },
       {
         label: has('saturday-contribution-ananya') ? 'Offer to help with the practical details again.' : 'Ask whether the residents have been consulted about the design.',
+        response: '“I have started asking them. Everyone notices something different. I would rather make one useful space together than spend a week defending a drawing nobody asked for.”',
         effects: effect(
           { trust: 1, familiarity: 1 },
           'Candy offered practical support and asked that the neighbourhood have a say in its shared space.',
@@ -79,6 +84,7 @@ export function getAnanyaArcEvent(
       },
       {
         label: 'Wish her luck and let her get back to the work she planned.',
+        response: '“Thanks. I appreciate that. I have a school message to answer before I forget, and then I can get back to this.”',
         effects: effect(
           { respect: 1 },
           'Candy respected Ananya’s time while she was working.',
@@ -116,6 +122,7 @@ export function getAnanyaArcEvent(
       choices: [
         {
           label: 'Keep the rain tree and build the seating around its shade.',
+          response: '“That tree is older than most of the houses around it. If we keep the roots clear, the bench can follow the shade without getting in the way.”',
           effects: effect(
             { respect: 1, familiarity: 1 },
             'Candy supported a design that preserved the old rain tree and made the shade useful.',
@@ -124,6 +131,7 @@ export function getAnanyaArcEvent(
         },
         {
           label: 'Prioritise a clear, accessible path and a noticeboard everyone can reach.',
+          response: '“Good point. A lovely bench is no use if someone has to climb over a broken edge to reach it. I will widen the path first.”',
           effects: effect(
             { trust: 1, respect: 1 },
             'Candy prioritised access and practical use over a purely decorative redesign.',
@@ -132,6 +140,7 @@ export function getAnanyaArcEvent(
         },
         {
           label: 'Ask the residents to rank their needs before choosing the layout.',
+          response: '“That will take another round of questions, but it may save us from guessing. I can put the options up and let people mark what matters most.”',
           effects: effect(
             { trust: 1, familiarity: 1 },
             'Candy encouraged Ananya to let residents shape the final design together.',
@@ -158,6 +167,7 @@ export function getAnanyaArcEvent(
       choices: [
         {
           label: 'Tell her the project can wait; she does not owe everyone every spare minute.',
+          response: '“I needed to hear that from someone who is not adding another deadline. I can tell the residents when I am available, and leave the rest for next week.”',
           effects: effect(
             { respect: 1, trust: 1 },
             'Candy respected Ananya’s family time and her right to set limits on community work.',
@@ -166,6 +176,7 @@ export function getAnanyaArcEvent(
         },
         {
           label: 'Offer to take a practical task at the square if she decides it would help.',
+          response: '“That could help. I will leave the materials list with Devika, and if there is something manageable I will ask. No need to rearrange your day for it.”',
           effects: effect(
             { trust: 1, familiarity: 1 },
             'Candy offered practical help without assuming Ananya needed rescuing.',
@@ -174,6 +185,7 @@ export function getAnanyaArcEvent(
         },
         {
           label: 'Ask whether her husband ever helps enough with all of this.',
+          response: '“Candy, that is personal. I was talking about how I organise my week, not asking for an opinion on my marriage. I would rather keep that part private.”',
           effects: [
             { character: 'ananya', changes: { trust: -1, respect: -1 }, memory: 'Candy asked Ananya a personal question about her marriage that she did not want to discuss.', flag: 'ananya-arc-crossed-boundary' }
           ]
@@ -203,24 +215,29 @@ export function getAnanyaArcEvent(
     ? [
         {
           label: 'Acknowledge that you crossed a line and apologise.',
+          response: '“Thank you for saying that. I know you did not mean to make things uncomfortable. We can leave it there and get on with the day.”',
           effects: effect({ respect: 1 }, 'Candy acknowledged Ananya’s boundary and apologised without asking her to reassure him.', 'ananya-arc-apologised')
         },
         {
           label: 'Thank her for the conversation and keep the focus on the completed space.',
+          response: '“That is fine. I am happy to talk about the work. The corner has turned out better than I expected.”',
           effects: effect({ respect: 1 }, 'Candy accepted the boundary and kept their conversation comfortable.', 'ananya-arc-accepted-boundary')
         }
       ]
     : [
         {
           label: 'Offer to take a watering turn when you are around.',
+          response: '“I will put you down for a turn when you are free. It will be nice not to have the same two people doing everything.”',
           effects: effect({ trust: 1, respect: 1 }, 'Candy offered to help maintain the shared space after the project ended.', 'ananya-arc-watering-rota')
         },
         {
           label: 'Tell her the corner feels like it belongs to the residents now.',
+          response: '“That was the idea. If people use it without thinking about who designed it, then we have done it properly.”',
           effects: effect({ familiarity: 1, affection: 1 }, 'Candy told Ananya that the finished corner feels welcoming and genuinely shared.', 'ananya-arc-kind-word')
         },
         {
           label: 'Thank her and give her family the rest of the afternoon.',
+          response: '“Thank you. The children are waiting to show me something, and I promised I would not be late this time.”',
           effects: effect({ respect: 1 }, 'Candy let Ananya return to her family after the community project.', 'ananya-arc-respectful-close')
         }
       ];
