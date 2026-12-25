@@ -424,6 +424,114 @@ function renderNeighbourhoodFeed(): void {
     container.append(card);
   }
 }
+function renderPhoneCalendar(): void {
+  const container = $('#phone-calendar-content');
+  container.innerHTML = '';
+  const currentDay = currentWorldDay(state.world);
+  if (!WORLD_DAYS.includes(selectedPhoneCalendarDay as typeof WORLD_DAYS[number])) selectedPhoneCalendarDay = currentDay;
+  const heading = document.createElement('h3');
+  heading.textContent = 'Town calendar · Week ' + state.world.week;
+  const intro = document.createElement('p');
+  intro.textContent = 'A look at the people and places that shape the day. Choose another day to see its usual rhythm.';
+  container.append(heading, intro);
+  const days = document.createElement('nav');
+  days.className = 'phone-calendar-days';
+  days.setAttribute('aria-label', 'Days of the week');
+  for (const day of WORLD_DAYS) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = day.slice(0, 3);
+    button.className = selectedPhoneCalendarDay === day ? 'is-current' : '';
+    button.setAttribute('aria-pressed', String(selectedPhoneCalendarDay === day));
+    button.addEventListener('click', () => {
+      selectedPhoneCalendarDay = day;
+      renderPhoneCalendar();
+    });
+    days.append(button);
+  }
+  container.append(days);
+  const selectedHeading = document.createElement('h4');
+  selectedHeading.textContent = selectedPhoneCalendarDay + (selectedPhoneCalendarDay === currentDay ? ' · TODAY' : '');
+  container.append(selectedHeading);
+  const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'] as const;
+  for (const period of periods) {
+    const section = document.createElement('section');
+    section.className = 'phone-calendar-period';
+    const title = document.createElement('strong');
+    title.textContent = period;
+    section.append(title);
+    const people = allScheduledPeople(selectedPhoneCalendarDay as typeof WORLD_DAYS[number], period, state.flags);
+    if (!people.length) {
+      const empty = document.createElement('p');
+      empty.textContent = 'No scheduled neighbourhood activity.';
+      section.append(empty);
+    } else {
+      for (const person of people) {
+        const entry = document.createElement('article');
+        entry.className = 'phone-calendar-entry';
+        const name = document.createElement('strong');
+        name.textContent = person.name + ' · ' + person.role;
+        const activity = document.createElement('p');
+        activity.textContent = person.activity;
+        const location = townLocations.find(place => place.id === person.locationId);
+        const place = document.createElement('small');
+        place.textContent = location?.name ?? person.locationId;
+        entry.append(name, activity, place);
+        section.append(entry);
+      }
+    }
+    container.append(section);
+  }
+}
+
+function renderPhoneNotifications(): void {
+  const container = $('#phone-notifications-content');
+  container.innerHTML = '';
+  const notifications: { title: string; detail: string; tab: 'messages' | 'private' | 'feed' }[] = [];
+  for (const message of unlockedPhoneMessages()) {
+    if (!state.readMessages.includes(message.id)) {
+      notifications.push({ title: 'Lane Residents · ' + message.sender, detail: message.body, tab: 'messages' });
+    }
+  }
+  for (const thread of phoneThreads) {
+    if (state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)) {
+      notifications.push({ title: 'Private message · ' + thread.name, detail: thread.prompt, tab: 'private' });
+    }
+  }
+  for (const post of neighbourhoodPosts) {
+    if (state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)) {
+      notifications.push({ title: 'New neighbourhood post · ' + post.author, detail: post.body, tab: 'feed' });
+    }
+  }
+  const heading = document.createElement('h3');
+  heading.textContent = 'Notifications';
+  container.append(heading);
+  if (!notifications.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = 'You’re all caught up. New messages and posts will appear here as the story unfolds.';
+    container.append(empty);
+    return;
+  }
+  for (const notification of notifications) {
+    const card = document.createElement('article');
+    card.className = 'phone-notification';
+    const title = document.createElement('strong');
+    title.textContent = notification.title;
+    const detail = document.createElement('p');
+    detail.textContent = notification.detail;
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = 'OPEN';
+    open.addEventListener('click', () => {
+      activePhoneTab = notification.tab;
+      renderPhone();
+    });
+    card.append(title, detail, open);
+    container.append(card);
+  }
+}
+
 function renderPhoneContacts(): void {
   const contacts = $('#phone-contact-list');
   contacts.innerHTML = '';
