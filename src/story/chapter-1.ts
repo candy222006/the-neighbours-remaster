@@ -1675,7 +1675,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
-    next: 'saturday-morning',
+    next: 'friday-nandini-course-talk',
     text: `“Nothing dramatic. I just signed up because I was interested, and now the actual Saturday has arrived.” She explains that she has been putting off a short design course because work and family errands keep taking the available hours. I tell her she could try one session before deciding whether it deserves a place in her routine. “Look at you giving sensible advice from Ajji's house. Must be the atmosphere.” She does not promise to go, but she opens the course reminder on her phone before the call ends.`
   },
   'friday-nandini-banter': {
@@ -1683,7 +1683,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
-    next: 'saturday-morning',
+    next: 'friday-nandini-room-tour',
     text: `“This is not cleaning. This is moving the same three things from one chair to another until I feel productive.” She turns the camera towards the room to prove her point, then catches sight of a cushion on the floor and quietly puts it back. I ask whether the cushion is part of the cleaning plan. “It is now. Don't interfere with the process.” She grins and asks me to send a photograph of the garden when it rains.`
   },
 
@@ -1715,7 +1715,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
-    next: 'saturday-morning',
+    next: 'friday-amma-walk',
     text: `Amma looks briefly surprised by the question. “What I have been doing? Same things, mostly.” She tells me she has started taking a short evening walk with a neighbour when the weather allows, though she still finds reasons to skip it. She has also been trying a new recipe that Nandini keeps rating like a television judge. “Apparently the first attempt was a six. The second was a seven and a half. I told her she can cook next time.” She laughs, and for a moment the call feels less like a check-in and more like sitting at the dining table together.`
   },
   'friday-amma-room': {
@@ -1723,7 +1723,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
-    next: 'saturday-morning',
+    next: 'friday-amma-room-detail',
     text: `I turn the camera towards the room, the old desk and the window that looks onto the garden. Amma recognises the curtains and says Ajji must have kept them because she liked the pattern. She asks whether the desk lamp still flickers. I say it does. “Tell Ajja. He will say it is working perfectly until the day it stops working completely.” She smiles at the familiar view. “It is nice seeing you there. That house has always felt full, even when it is quiet.”`
   },
 
@@ -2163,4 +2163,63 @@ export const chapterOneStory: Story = {
     next: 'sunday-evening',
     text: `“A free day is one where I do not have to negotiate with the clock,” Devika says. “I might read, walk to the market, cook something simple or do absolutely nothing useful.” She admits that she sometimes makes a list even for a day off, then deliberately ignores it. “I am not particularly spontaneous. I just like knowing that I could change my mind.” She closes the book around her finger. “That is probably enough about my ideal Sunday. If I describe it in more detail, someone will try to organise it for me.”`
   },
+
+  'friday-nandini-course-talk': {
+    speaker: 'Nandini',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    text: `She turns the phone towards the reminder on her laptop. It is a short weekend course, a practical one she chose because she wanted to learn something outside the things she already does every day. “I saved the brochure, sent it to three people, and then behaved as if sending the brochure counted as attending.” I ask what made her interested in it. She says she misses having something that is hers simply because she enjoys it. Work is fine, family things are fine, but most of her week is organised around what needs doing. “I don't want to make it sound tragic. It is just easy to postpone the things that are only for yourself.” A notification appears. She glances at it, then puts the phone face down.`,
+    choices: [
+      { label: 'Ask her to tell you what she hopes to learn.', next: 'friday-nandini-course-interest', effects: [{ flag: 'nandini-course-interest-talk' }] },
+      { label: 'Tell her one session is enough to decide whether she likes it.', next: 'friday-nandini-course-plan', effects: [{ flag: 'nandini-course-first-step' }] }
+    ]
+  },
+
+  'friday-nandini-course-interest': {
+    speaker: 'Nandini',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `“I want to learn the proper basics instead of watching random videos and pretending I have a plan.” She laughs at herself. The course covers a few practical design skills, but what interests her most is having a reason to make something from start to finish. She talks about a small project she has been imagining: rearranging one corner of her room so it feels less like a place where unfinished tasks go to wait. “Nothing dramatic. A lamp, a shelf, maybe a pinboard. I want to make a decision and keep it for more than two days.” I tell her that sounds like a perfectly reasonable project. “You are being suspiciously supportive. I was expecting at least one joke.” She smiles, then asks me to remind her next week to tell me how the first session went.`
+  },
+
+  'friday-nandini-course-plan': {
+    speaker: 'Nandini',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `“One session. That sounds manageable.” She opens the registration message and checks the address again. The class is not far, but she had been treating the journey and the preparation as if they were separate projects. She puts a reminder in her calendar and sets out a notebook on the desk. “There. If I cancel now, I will have to look at the notebook and feel judged by stationery.” I tell her the notebook is probably neutral. “You don't know its history.” She laughs, then asks what I have planned for Saturday. I describe the neighbourhood gathering and she says it sounds more interesting than spending the whole day indoors. Before ending the call, she tells me to send a photograph if anything funny happens.`
+  },
+
+  'friday-nandini-room-tour': {
+    speaker: 'Nandini',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `She gives me a deliberately slow tour of the room: the chair with clothes on it, the shelf she has reorganised twice, and a small stack of books she insists is temporary. “This is the part where you say it looks fine.” I tell her it looks like a room belonging to someone who lives in it. “That is a very diplomatic answer.” She picks up a notebook from the desk and explains that she has been making lists of small things she wants to do, then losing the lists under other things. One page has a rough sketch of a shelf arrangement. She holds it up for half a second before putting it away. “Don't ask. It is still in the experimental stage.” I tell her I will wait for the grand reveal. “You may be waiting a long time.” The teasing settles into the easy quiet of a call between siblings who do not need to manufacture a topic.`
+  },
+
+  'friday-amma-walk': {
+    speaker: 'Lakshmi',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `Amma says the evening walk began because a neighbour kept asking whether she wanted company. At first she went only when the weather was pleasant. Then the two of them started taking the same route even when there was nothing special to discuss. “Sometimes we talk about the price of vegetables. Sometimes we walk quietly. It is nice not to have to organise everything.” She tells me about a flowering tree near the end of the road and how its petals collect along the pavement after rain. She has started carrying her phone less often, except when she wants to take a picture to show Ajji. I ask whether she enjoys having that time. “I do. I should probably stop describing it as a small thing. It has become part of my day.” Before we hang up, she reminds me that she is allowed to have plans that do not involve the family.`
+  },
+
+  'friday-amma-room-detail': {
+    speaker: 'Lakshmi',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: `She asks me to move the camera slowly, taking in the desk, the cupboard and the window. “Ajji has kept that little brass lamp, hasn't she?” I find it on the shelf. Amma says it used to sit in the old room before the furniture was moved. She remembers helping Ajji clean it during one of our visits, though I barely remember the day. Then she notices a book on the desk and asks whether I have started reading again. I say I have been meaning to. “Meaning to is not the same as doing it,” she says, with the familiar gentleness of someone who has used that line before. She does not turn it into a lecture. Instead, she asks what the garden looks like in the morning and listens while I describe the light through the leaves. “I am glad you can see that from your window,” she says. “It is a good thing to wake up to.”`
+  },
+
+
 };
