@@ -122,8 +122,8 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
 
   // Neighbour-home residents are visible only in the periods authored for their household.
   // Their presence is a visit-availability signal, not an automatic friendship or introduction.
-  { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Sorting photographs and taking a break at home', locationId: 'meera-home', status: 'around', days: ['TUESDAY', 'THURSDAY'], periods: ['AFTERNOON'], requiresFlag: 'met-meera' },
-  { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'At home between professional commitments', locationId: 'devika-home', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY'], periods: ['EVENING'], requiresFlag: 'returned-devika-folder' },
+  { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Sorting photographs and taking a break at home', locationId: 'meera-home', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY'], periods: ['EVENING'], requiresFlag: 'met-meera' },
+  { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'At home between professional commitments', locationId: 'devika-home', status: 'around', days: ['TUESDAY', 'THURSDAY'], periods: ['EVENING'], requiresFlag: 'returned-devika-folder' },
   { id: 'kiran-shetty', name: 'Kiran Shetty', role: 'Civil engineering consultant', activity: 'Reviewing plans at home after returning from a site visit', locationId: 'shetty-home', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY'], periods: ['EVENING'] },
   { id: 'deepa-shetty', name: 'Deepa Shetty', role: 'School administrator', activity: 'Tending the veranda plants and keeping an eye on the household', locationId: 'shetty-home', status: 'around', days: allDays, periods: ['MORNING'] },
   { id: 'isha-shetty', name: 'Isha Shetty', role: 'Visual communication student', activity: 'Working on a college project at home', locationId: 'shetty-home', status: 'around', days: weekdays, periods: ['AFTERNOON'] },
