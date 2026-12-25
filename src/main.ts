@@ -1095,6 +1095,14 @@ function renderDailyLife(): void {
   const description = document.createElement('p');
   description.textContent = place.description;
   currentPlace.append(heading, description);
+  if (place.id === 'home') {
+    const exploreHome = document.createElement('button');
+    exploreHome.type = 'button';
+    exploreHome.className = 'home-explore-button';
+    exploreHome.textContent = 'EXPLORE THE HOUSE  →';
+    exploreHome.addEventListener('click', () => openHomeExploration());
+    currentPlace.append(exploreHome);
+  }
 
   const activities = $('#daily-activities');
   activities.innerHTML = '';
@@ -1225,6 +1233,114 @@ function renderDailyLife(): void {
   $('#chapter-tag').textContent = 'DAILY LIFE · WEEK ' + state.world.week + ' · ' + day;
   $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
   $('#explore-button').hidden = false;
+}
+
+function openHomeExploration(roomId: HomeRoom['id'] = 'living-room'): void {
+  selectedHomeRoom = roomId;
+  selectedHomeHotspot = getHomeRoom(roomId).hotspots[0]?.id ?? null;
+  renderHomeExploration();
+  $('#home-exploration-modal').hidden = false;
+}
+
+function renderHomeExploration(): void {
+  const room = getHomeRoom(selectedHomeRoom);
+  $('#home-room-title').textContent = room.title;
+  $('#home-room-subtitle').textContent = room.subtitle;
+  $('#home-room-description').textContent = room.description;
+  const navigation = $('#home-room-nav');
+  navigation.innerHTML = '';
+  for (const candidate of HOME_ROOMS) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = candidate.title;
+    button.setAttribute('aria-pressed', String(candidate.id === room.id));
+    button.className = candidate.id === room.id ? 'is-current' : '';
+    button.addEventListener('click', () => openHomeExploration(candidate.id));
+    navigation.append(button);
+  }
+
+  const art = $('#home-room-art');
+  art.className = 'home-room-art room-' + room.id;
+  art.setAttribute('aria-label', room.title + ' — select an object or area');
+  const layer = $('#home-room-hotspots');
+  layer.innerHTML = '';
+  for (const hotspot of room.hotspots) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'home-room-hotspot' + (hotspot.id === selectedHomeHotspot ? ' is-selected' : '');
+    button.style.left = hotspot.x + '%';
+    button.style.top = hotspot.y + '%';
+    button.textContent = hotspot.name;
+    button.setAttribute('aria-pressed', String(hotspot.id === selectedHomeHotspot));
+    button.addEventListener('click', () => {
+      selectedHomeHotspot = hotspot.id;
+      renderHomeExploration();
+    });
+    layer.append(button);
+  }
+
+  const selected = room.hotspots.find(hotspot => hotspot.id === selectedHomeHotspot) ?? room.hotspots[0];
+  if (!selected) return;
+  $('#home-hotspot-name').textContent = selected.name;
+  $('#home-hotspot-detail').textContent = selected.detail;
+  const actions = $('#home-hotspot-actions');
+  actions.innerHTML = '';
+  for (const action of selected.actions) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = action.label;
+    button.addEventListener('click', () => performHomeAction(action.id, selected));
+    actions.append(button);
+  }
+}
+
+function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotspot: HomeHotspot): void {
+  const room = getHomeRoom(selectedHomeRoom);
+  if (actionId === 'inspect') {
+    const flag = 'home-inspected:' + room.id + ':' + hotspot.id;
+    if (!state.flags.includes(flag)) {
+      state.flags.push(flag);
+      state.history.push('At home — ' + hotspot.name + ': ' + hotspot.detail);
+      recordJournalEntry('activity', hotspot.name, hotspot.detail);
+      save(true);
+    }
+    toast('You take a closer look.');
+    return;
+  }
+
+  if (actionId === 'computer' || actionId === 'cook') {
+    $('#home-exploration-modal').hidden = true;
+    const event = getPersonalActivityEvent(actionId === 'computer' ? 'computer-time' : 'cook-something');
+    if (event) openPersonalActivity(event);
+    return;
+  }
+
+  if (actionId === 'phone') {
+    $('#home-exploration-modal').hidden = true;
+    renderPhone();
+    $('#phone-modal').hidden = false;
+    return;
+  }
+
+  const day = currentWorldDay(state.world);
+  const period = currentWorldPeriod(state.world);
+  const actionFlag = 'home-action:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + room.id + ':' + hotspot.id;
+  if (state.flags.includes(actionFlag)) {
+    toast('You have already spent a little time here this part of the day.');
+    return;
+  }
+  state.flags.push(actionFlag);
+  const response = actionId === 'rest'
+    ? 'You lie down for a while and let the house carry on around you.'
+    : actionId === 'listen'
+      ? 'The radio settles on a familiar station. A song plays between two short pieces of local news.'
+      : 'You sit for a few minutes and watch the day move past the veranda.';
+  state.history.push(day + ' · ' + period + ' — ' + response);
+  recordJournalEntry('activity', hotspot.name, response);
+  state.world = advanceWorldTime(state.world);
+  save(true);
+  renderDailyLife();
+  renderHomeExploration(room.id);
 }
 
 function openPersonalActivity(event: PersonalActivityEvent): void {
