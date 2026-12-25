@@ -1112,9 +1112,17 @@ test('Friday plans are remembered and acknowledged when Saturday morning begins'
 
 test('economy purchases validate funds, update inventory and preserve a transaction ledger', async () => {
   const source = await readFile(new URL('../src/story/economy.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
+  const interactionSource = await readFile(new URL('../src/world/interactions.ts', import.meta.url), 'utf8');
+  const interactionJavascript = ts.transpileModule(interactionSource, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText.replace("import type { EconomyState, StoreItem } from './types';", '');
+  }).outputText;
+  const interactionUrl = 'data:text/javascript;base64,' + Buffer.from(interactionJavascript).toString('base64');
+  const linkedSource = source
+    .replace("import type { EconomyState, StoreItem } from './types';", '')
+    .replace("from '../world/interactions'", "from '" + interactionUrl + "'");
+  const javascript = ts.transpileModule(linkedSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
   const economy = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
   let state = economy.createEconomyState(100);
   const purchase = economy.purchaseStoreItem(state, 'parle-g', 2);

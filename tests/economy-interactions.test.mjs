@@ -1,0 +1,78 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
+
+async function loadModule(source) {
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+}
+
+const interactionSource = await readFile(new URL('../src/world/interactions.ts', import.meta.url), 'utf8');
+const interactionUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(interactionSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText).toString('base64');
+const economySource = await readFile(new URL('../src/story/economy.ts', import.meta.url), 'utf8');
+const linkedEconomySource = economySource.replace(
+  "from '../world/interactions'",
+  "from '" + interactionUrl + "'"
+);
+const economy = await loadModule(linkedEconomySource);
+const { createEconomyState, purchaseStoreItem } = economy;
+
+test('Ravi Stores purchase uses atomic interaction effects and records the economy transaction', () => {
+  const initial = createEconomyState(100);
+  const result = purchaseStoreItem(initial, 'parle-g', 2);
+  assert.equal(result.ok, true);
+  assert.equal(result.state.wallet, 80);
+  assert.equal(result.state.inventory['parle-g'], 2);
+  assert.deepEqual(result.state.transactions, [{
+    id: 'purchase-1',
+    kind: 'purchase',
+    amount: -20,
+    description: '2 × Parle-G biscuits',
+    itemId: 'parle-g',
+    quantity: 2,
+    balanceAfter: 80
+  }]);
+  assert.deepEqual(initial, { wallet: 100, inventory: {}, transactions: [] });
+});
+
+test('insufficient funds reject the purchase without mutating wallet, inventory or ledger', () => {
+  const initial = createEconomyState(5);
+  const result = purchaseStoreItem(initial, 'good-day');
+  assert.deepEqual(result, { ok: false, reason: 'insufficient-funds', state: initial });
+  assert.deepEqual(initial, { wallet: 5, inventory: {}, transactions: [] });
+});
+
+test('invalid quantities and unknown items preserve the original economy state', () => {
+  const initial = createEconomyState(100);
+  for (const quantity of [0, -1, 1.5, 100, Number.NaN]) {
+    const result = purchaseStoreItem(initial, 'parle-g', quantity);
+    assert.deepEqual(result, { ok: false, reason: 'invalid-quantity', state: initial });
+  }
+  assert.deepEqual(purchaseStoreItem(initial, 'not-a-store-item'), {
+    ok: false, reason: 'unknown-item', state: initial
+  });
+  assert.deepEqual(initial, { wallet: 100, inventory: {}, transactions: [] });
+});
+
+test('subsequent purchases use the engine result and keep transaction balances in sequence', () => {
+  const first = purchaseStoreItem(createEconomyState(100), 'soap');
+  assert.equal(first.ok, true);
+  const second = purchaseStoreItem(first.state, 'tea-powder');
+  assert.equal(second.ok, true);
+  assert.equal(second.state.wallet, 7);
+  assert.equal(second.state.inventory.soap, 1);
+  assert.equal(second.state.inventory['tea-powder'], 1);
+  assert.deepEqual(second.state.transactions.map(row => row.balanceAfter), [72, 7]);
+  assert.deepEqual(second.state.transactions.map(row => row.id), ['purchase-1', 'purchase-2']);
+});
+
+test('malformed economy state is rejected atomically rather than partially applying an effect', () => {
+  const initial = { wallet: Number.NaN, inventory: {}, transactions: [] };
+  const result = purchaseStoreItem(initial, 'parle-g');
+  assert.deepEqual(result, { ok: false, reason: 'invalid-state', state: initial });
+});

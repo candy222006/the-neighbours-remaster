@@ -115,3 +115,17 @@ test('invalid effects cannot create negative wallet or inventory balances', () =
   assert.equal(inventoryResult.reason, 'This action would create an invalid inventory quantity.');
   assert.deepEqual(initial.inventory, {});
 });
+
+test('time-gated interactions fail closed when no day or period context is supplied', () => {
+  const dayResult = canPerformInteraction({
+    id: 'friday-only', kind: 'use', label: 'Use on Friday',
+    requirements: [{ day: 'FRIDAY' }], resultText: 'Done.'
+  }, { flags: [] }, initial);
+  assert.deepEqual(dayResult, { allowed: false, reason: 'That is not available today.' });
+
+  const periodResult = canPerformInteraction({
+    id: 'night-only', kind: 'use', label: 'Use at night',
+    requirements: [{ period: 'NIGHT' }], resultText: 'Done.'
+  }, { flags: [] }, initial);
+  assert.deepEqual(periodResult, { allowed: false, reason: 'That is not available at this time.' });
+});
