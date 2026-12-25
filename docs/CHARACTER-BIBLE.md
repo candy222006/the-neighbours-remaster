@@ -46,3 +46,19 @@ Each character has work, responsibilities, family/friends, preferences, habits, 
 
 ## To be developed
 Detailed appearance descriptions, birthdays, family members, full biographies, voice, wardrobe sets, schedules and relationship webs are not yet fully locked.
+
+## Dialogue and language direction
+
+Dialogue uses situational Kannada-English code-switching rather than a fixed percentage or a single voice for the whole town.
+
+- **Candy:** speaks directly and naturally. He does not overuse “sir”, “madam”, “bro”, “boss” or similar address terms. He can be respectful without adding an honorific to every sentence; names or no address term are normal. He uses deferential forms only when the situation genuinely calls for them.
+- **Local everyday interactions:** Kannada is the natural default with tea-stall owners, hotel staff, shopkeepers, market vendors, auto drivers and other local service interactions. English can appear naturally inside the exchange, but the scene should sound like ordinary local conversation rather than a language lesson.
+- **Grandparents:** family conversation is predominantly natural, conversational Kannada, with English only where it would genuinely occur.
+- **Parents and siblings:** comfortable Kannada-English mixing, shaped by the person and subject.
+- **Ananya:** fluent, effortless Kannada within an English-dominant conversational style. She may switch more when teasing, discussing family or becoming emotional; with her children and family, Kannada comes forward naturally.
+- **Meera:** casual, expressive English-Kannada mixing, with spontaneous phrases and playful code-switching.
+- **Devika:** polished, English-dominant speech; fluent Kannada used selectively. Her language relaxes as familiarity grows, without becoming a caricature.
+- **Upscale businesses and professional settings:** polite, professional English is common, with Kannada used naturally between people who share it. Wealth or education must not be treated as a proxy for language ability or courtesy.
+- **Nandini:** may deliberately tease Candy with “bro”, “guru”, his name, or affectionate Kannada forms of address. Local children and younger characters can use playful, character-specific ways of addressing him.
+
+Address terms and language switches are not relationship meters. Kannada should not be inserted into every line, and translations should not be mechanically appended when context already makes the meaning clear. Characters must remain individually recognisable in rhythm, vocabulary and humour.
