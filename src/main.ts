@@ -126,6 +126,7 @@ let textSpeed: TextSpeed = 'normal';
 let skipReadText = true;
 let isTyping = false;
 let typingTimer: number | null = null;
+let autoSkipTimer: number | null = null;
 let dialogueFullText = '';
 let calendarMonthOffset = 0;
 let selectedCalendarDate: Date | null = null;
@@ -329,6 +330,11 @@ function updateDialogueControls(): void {
   $('#chapter-complete').hidden = isTyping || availableChoices.length > 0 || !!beat.next;
 }
 
+function clearAutoSkipTimer(): void {
+  if (autoSkipTimer !== null) window.clearTimeout(autoSkipTimer);
+  autoSkipTimer = null;
+}
+
 function finishDialogueText(): void {
   if (!isTyping) return;
   if (typingTimer !== null) window.clearTimeout(typingTimer);
@@ -346,6 +352,7 @@ function finishDialogueText(): void {
 function startDialogueText(text: string, beatId: string): void {
   if (typingTimer !== null) window.clearTimeout(typingTimer);
   typingTimer = null;
+  clearAutoSkipTimer();
   isTyping = false;
   dialogueFullText = text;
   const characters = Array.from(text);
@@ -358,6 +365,15 @@ function startDialogueText(text: string, beatId: string): void {
       save(true);
     }
     updateDialogueControls();
+    if (alreadyRead) {
+      const beat = story[beatId];
+      if (beat.next && getAvailableChoices(beat.choices, state).length === 0) {
+        autoSkipTimer = window.setTimeout(() => {
+          autoSkipTimer = null;
+          if (state.beatId === beatId && !$('#dialogue-wrap').hidden) advance();
+        }, 90);
+      }
+    }
     return;
   }
 
@@ -1403,6 +1419,7 @@ function begin(resume: boolean): void {
   render();
 }
 function advance(): void {
+  clearAutoSkipTimer();
   if (isTyping) {
     finishDialogueText();
     return;
