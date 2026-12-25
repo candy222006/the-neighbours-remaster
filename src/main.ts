@@ -489,7 +489,9 @@ function renderTownLife(): void {
     const heading = document.createElement('strong');
     heading.textContent = 'A quieter moment';
     const detail = document.createElement('p');
-    detail.textContent = 'No neighbour appearance is scheduled in this story scene. Everyone else is carrying on with their day.';
+    detail.textContent = state.mode === 'free-roam'
+      ? 'Nobody you know is scheduled to be here at this time. Everyone else is carrying on with their day.'
+      : 'No neighbour appearance is scheduled in this story scene. Everyone else is carrying on with their day.';
     empty.append(heading, detail);
     container.append(empty);
     return;
@@ -796,7 +798,9 @@ function advance(): void {
 $('#start-button').addEventListener('click', () => begin(false));
 $('#title-settings-button').addEventListener('click', () => { $('#settings-modal').hidden = false; });
 $('#credits-button').addEventListener('click', () => { $('#credits-modal').hidden = false; });
-$('#menu-button').addEventListener('click', () => { if (!$('#dialogue-wrap').hidden) $('#menu-modal').hidden = false; });
+$('#menu-button').addEventListener('click', () => {
+  if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) $('#menu-modal').hidden = false;
+});
 $('#resume-button').addEventListener('click', () => { $('#menu-modal').hidden = true; });
 $('#menu-save-button').addEventListener('click', () => save());
 $('#menu-settings-button').addEventListener('click', () => { $('#menu-modal').hidden = true; $('#settings-modal').hidden = false; });
@@ -804,6 +808,8 @@ $('#return-title-button').addEventListener('click', () => {
   save(true);
   $('#menu-modal').hidden = true;
   $('#dialogue-wrap').hidden = true;
+  $('#daily-life-screen').hidden = true;
+  $('#explore-button').hidden = true;
   $('#title-screen').hidden = false;
   $('#continue-button').hidden = false;
   $('#progress').textContent = 'SAVED';
@@ -967,7 +973,7 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
     const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
     if (openModal) { openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
-    else if (!$('#dialogue-wrap').hidden) $('#menu-modal').hidden = false;
+    else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) $('#menu-modal').hidden = false;
   }
 });
 if (load()) $('#continue-button').hidden = false;
