@@ -75,17 +75,28 @@ export function getAnanyaWeekFive(c: ArcContext): AnanyaEvent | null {
     const family = has(f, 'ananya-ch1-w3-family-talk')
       ? 'Her daughter arrives carrying the paper waterfall, now with a crooked bridge. Ananya pretends to inspect it like a building inspector.'
       : 'Her children arrive arguing about who gets to put the first notice on the board. Ananya settles the argument by handing them both a marker.';
+    const endingChoices = result.id === 'careful-distance'
+      ? [
+          makeChoice('Acknowledge the boundary and keep things neighbourly.', '“Thank you. That is what I can offer right now. We can be polite and comfortable without pretending the earlier conversation did not happen.” She gives a small nod, then turns back to the residents.', { respect: 1 }, 'Candy accepted the distance Ananya needed and did not ask her to soften it.', 'ananya-ch1-outro-boundary'),
+          makeChoice('Apologise for making her uncomfortable, without asking her to reassure you.', '“I appreciate the apology. Let us leave it there for today.” She does not prolong the exchange, but her reply is calm.', { respect: 1 }, 'Candy apologised without asking Ananya to manage his feelings.', 'ananya-ch1-outro-apology')
+        ]
+      : result.id === 'distance' || result.id === 'cordial'
+        ? [
+            makeChoice('Thank her for the work and leave the conversation there.', '“Thank you for helping today. Take care, Candy.” She returns to the noticeboard and the residents who still need her.', { respect: 1 }, 'Candy kept the closing conversation courteous and uncomplicated.', 'ananya-ch1-outro-cordial'),
+            makeChoice('Offer practical help with a future watering turn, without asking for anything personal.', '“If we need another hand, I will let you know. No pressure.” She gives a brief nod and returns to the task.', { respect: 1 }, 'Candy offered practical neighbourly help without pressing for closeness.', 'ananya-ch1-outro-practical')
+          ]
+        : [
+            makeChoice('Tell her you would like to keep showing up, without assuming what comes next.', '“Then keep showing up as yourself. We will see what the next few weeks bring.”', { familiarity: 1, respect: 1 }, 'Candy chose to continue building a connection with Ananya without assuming its future.', 'ananya-ch1-outro-continue'),
+            makeChoice('Thank her and leave her with the residents and her children.', '“Go on. They are waiting for you.” She gives you a warm, grateful look before turning back to them.', { respect: 1 }, 'Candy gave Ananya space to enjoy the opening with her family.', 'ananya-ch1-outro-family'),
+            makeChoice('Ask if she would like to meet for tea another day, only if she is comfortable.', '“Perhaps. Let us see what the week looks like first.” Her smile is genuine, but she makes no promise.', { familiarity: 1, chemistry: 1 }, 'Candy left a low-pressure invitation open for a future neighbourly conversation.', 'ananya-ch1-outro-tea')
+          ];
     return makeEvent(
       'ananya-ch1-w5-close',
       'The first chapter of a longer story',
       'square',
       'ananya-ch1-close-complete',
       'The square is open to the residents. Nobody has arranged a ribbon or a speech. Someone has brought steel tumblers of tea; the bench is already occupied. ' + callback + '\n\n' + result.text + '\n\n' + family + '\n\nAnanya turns back to you. “I am glad you were around for this. Not every day, and not always in the same way. That is probably how neighbours become part of each other’s lives.” She folds the last copy of the plan and slips it into her bag. “There will be other things to do around here. There always are.”',
-      [
-        makeChoice('Tell her you would like to keep showing up, without assuming what comes next.', '“Then keep showing up as yourself. We will see what the next few weeks bring.”', { familiarity: 1, respect: 1 }, 'Candy chose to continue building a connection with Ananya without assuming its future.', 'ananya-ch1-outro-continue'),
-        makeChoice('Thank her and leave her with the residents and her children.', '“Go on. They are waiting for you.” She gives you a warm, grateful look before turning back to them.', { respect: 1 }, 'Candy gave Ananya space to enjoy the opening with her family.', 'ananya-ch1-outro-family'),
-        makeChoice('Ask if she would like to meet for tea another day, only if she is comfortable.', '“Perhaps. Let us see what the week looks like first.” Her smile is genuine, but she makes no promise.', { familiarity: 1, chemistry: 1 }, 'Candy left a low-pressure invitation open for a future neighbourly conversation.', 'ananya-ch1-outro-tea')
-      ],
+      endingChoices,
       result.id
     );
   }
