@@ -12,6 +12,27 @@ const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer
 const story = chapterOneStory;
 const ids = Object.keys(story);
 
+test('Week One gives Ananya, Meera and Devika optional personal scenes', () => {
+  const required = [
+    'tuesday-ananya-garden-chat', 'tuesday-ananya-work-chat', 'tuesday-ananya-personal-life',
+    'wednesday-meera-personal-work', 'wednesday-meera-personal-photo', 'wednesday-meera-path-walk',
+    'thursday-devika-boundaries', 'thursday-devika-personal',
+    'friday-call-home', 'friday-call-nandini', 'friday-call-arjun', 'friday-call-amma', 'friday-call-appa',
+    'saturday-ananya-personal', 'saturday-meera-personal', 'saturday-devika-personal'
+  ];
+  for (const id of required) assert.ok(story[id], 'missing Week One scene: ' + id);
+  for (const id of required) {
+    for (const choice of story[id].choices ?? []) assert.ok(story[choice.next], id + ' points to missing scene ' + choice.next);
+    if (story[id].next) assert.ok(story[story[id].next], id + ' points to missing next scene ' + story[id].next);
+  }
+  assert.equal(story['tuesday-ananya-open'].choices.length, 3);
+  assert.equal(story['tuesday-ananya-brief'].choices.length, 3);
+  assert.equal(story['friday-call-home'].choices.length, 4);
+  assert.equal(story['saturday-ananya'].choices.length, 2);
+  assert.equal(story['saturday-meera'].choices.length, 2);
+  assert.equal(story['saturday-devika'].choices.length, 2);
+});
+
 test('Ananya week three and four dialogue use real paragraph breaks', async () => {
   const weekThree = await readFile(new URL('../src/story/arcs/ananya/week-03.ts', import.meta.url), 'utf8');
   const weekFour = await readFile(new URL('../src/story/arcs/ananya/week-04.ts', import.meta.url), 'utf8');
