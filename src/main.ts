@@ -428,6 +428,116 @@ function renderPhoneContacts(): void {
   }
 }
 
+type PendingCafeOrder = { flag: string; orderKey: string; productId: string };
+function getPendingCafeOrder(): PendingCafeOrder | null {
+  const flag = state.flags.find(value => value.startsWith('cafe-order-pending:'));
+  if (!flag) return null;
+  const match = flag.match(/^cafe-order-pending:([^:]+):(.+)$/);
+  return match ? { flag, orderKey: match[1], productId: match[2] } : null;
+}
+function renderCafe(): void {
+  $('#cafe-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const menu = $('#cafe-menu');
+  menu.innerHTML = '';
+  const pending = getPendingCafeOrder();
+  for (const product of CAFE_PRODUCTS) {
+    const card = document.createElement('article');
+    card.className = 'cafe-product';
+    const category = document.createElement('small');
+    category.textContent = product.category;
+    const name = document.createElement('strong');
+    name.textContent = product.name;
+    const detail = document.createElement('p');
+    detail.textContent = product.description;
+    const order = document.createElement('button');
+    order.type = 'button';
+    order.textContent = 'ORDER · ₹' + product.price;
+    order.disabled = !!pending || state.economy.wallet < product.price;
+    order.addEventListener('click', () => {
+      if (getPendingCafeOrder()) { toast('Collect your current order first.'); return; }
+      const purchase = recordExpense(state.economy, product.price, product.name + ' at The Corner Café');
+      if (!purchase.ok) {
+        toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
+        renderCafe();
+        return;
+      }
+      state.economy = purchase.state;
+      const orderKey = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex + '-' + state.history.length;
+      state.flags.push('cafe-order-pending:' + orderKey + ':' + product.id);
+      state.history.push('The Corner Café — Ordered ' + product.name + ' for ₹' + product.price + '.');
+      recordJournalEntry('activity', 'Café order · ' + product.name, 'You ordered ' + product.name + ' for ₹' + product.price + ' and waited while it was prepared.');
+      state.world = advanceWorldTime(state.world);
+      save(true);
+      renderDailyLife();
+      renderCafe();
+      $('#cafe-detail-text').textContent = 'Nikhil has your ' + product.name.toLowerCase() + ' being prepared. You can collect it at the counter.';
+      $('#cafe-collect-button').hidden = false;
+    });
+    card.append(category, name, detail, order);
+    menu.append(card);
+  }
+  $('#cafe-collect-button').hidden = !pending;
+  if (pending) {
+    const product = getCafeProduct(pending.productId);
+    $('#cafe-detail-text').textContent = product
+      ? 'Your ' + product.name.toLowerCase() + ' is ready at the counter.'
+      : 'Your order is ready at the counter.';
+  }
+  const seats = $('#cafe-seat-options');
+  seats.innerHTML = '';
+  for (const seat of CAFE_SEATS) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = seat.name;
+    button.className = selectedCafeSeat === seat.id ? 'is-selected' : '';
+    button.disabled = !!pending;
+    button.addEventListener('click', () => chooseCafeSeat(seat.id));
+    seats.append(button);
+  }
+}
+function finishCafeOrder(): void {
+  const pending = getPendingCafeOrder();
+  if (!pending) return;
+  const product = getCafeProduct(pending.productId);
+  state.flags = state.flags.filter(flag => flag !== pending.flag);
+  state.flags.push('cafe-order-collected:' + pending.orderKey + ':' + pending.productId);
+  const name = product?.name ?? 'your order';
+  state.history.push('The Corner Café — Collected ' + name + '.');
+  recordJournalEntry('activity', 'Collected café order', name + ' was served at the counter.');
+  save(true);
+  renderCafe();
+  $('#cafe-detail-text').textContent = 'Your ' + name.toLowerCase() + ' is ready. Choose a seat and take a little time for yourself.';
+  $('#cafe-collect-button').hidden = true;
+}
+function chooseCafeSeat(seatId: string): void {
+  if (getPendingCafeOrder()) { toast('Collect your order before choosing a table.'); return; }
+  const seat = CAFE_SEATS.find(item => item.id === seatId);
+  if (!seat) return;
+  const flag = 'cafe-seat:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + seat.id;
+  if (state.flags.includes(flag)) {
+    toast('You have already spent some time at this table today.');
+    return;
+  }
+  selectedCafeSeat = seat.id;
+  state.flags.push(flag);
+  state.history.push('The Corner Café — ' + seat.name + '.');
+  recordJournalEntry('activity', seat.name + ' at The Corner Café', seat.description);
+  state.world = advanceWorldTime(state.world);
+  save(true);
+  renderDailyLife();
+  renderCafe();
+  $('#cafe-detail-text').textContent = seat.description;
+}
+function talkToNikhil(): void {
+  const flag = 'cafe-talked-to-nikhil';
+  if (!state.flags.includes(flag)) {
+    state.flags.push(flag);
+    recordJournalEntry('people', 'A word with Nikhil', 'Nikhil points out the quieter window table and says the outside bench is pleasant when the rain eases.');
+    save(true);
+  }
+  $('#cafe-detail-text').textContent = 'Nikhil smiles. “The window table is usually quiet. If you want a little more air, the bench outside is nice when the rain eases.”';
+}
+
 function renderMarket(): void {
   $('#market-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
   const tabs = $('#market-stall-tabs');
