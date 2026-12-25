@@ -93,7 +93,7 @@ test('family-call activity still lets the player choose who to contact', () => {
   assert.equal(world.activitiesAt('home', 'EVENING', []).some(activity => activity.id === 'family-call'), true);
 });
 
-test('only Amma and Nandini are assigned continuing family arcs', () => {
+test('only Amma and Nandini are assigned continuing family arcs', async () => {
   assert.deepEqual(Object.keys(family).filter(key => key.startsWith('get')), ['getFamilyCharacterArcEvent']);
   assert.equal(family.getFamilyCharacterArcEvent('lakshmi', [], 2).speaker, 'Lakshmi');
   assert.equal(family.getFamilyCharacterArcEvent('nandini', [], 2).speaker, 'Nandini');
