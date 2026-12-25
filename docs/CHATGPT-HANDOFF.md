@@ -11,7 +11,7 @@
 
 ## Current handoff override — 26 December 2026
 
-Current main is `b22db0cbec612c8d43b1da2c951940e767c2e96f`. PRs #34 (younger resident story arcs), #35 (grandparent recurring stories) and #36 (everyday social dialogue) are merged. The old Section 6 task to wire neighbour homes into the runtime was completed by PRs #32 and #33; do not repeat it. The latest state and next milestone are recorded in Sections 10–12. The next content focus is deeper later-week progression and cross-character continuity for the younger residents and grandparents, with full playtesting when a browser/device test environment is available.
+Current main was last audited at `ebe5d27091b89de9a39eb3015e5a6aa4618209d6`; the commits after the PR #36 code merge update handoff documentation only. PRs #34 (younger resident story arcs), #35 (grandparent recurring stories) and #36 (everyday social dialogue) are merged. The old Section 6 task to wire neighbour homes into the runtime was completed by PRs #32 and #33; do not repeat it. The latest state and next milestone are recorded in Sections 10–12. The next content focus is deeper later-week progression and cross-character continuity for the younger residents and grandparents, with full playtesting when a browser/device test environment is available.
 
 ## 1. What to read first in a fresh chat
 
