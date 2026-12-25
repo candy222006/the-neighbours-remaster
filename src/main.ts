@@ -24,6 +24,7 @@ import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
 import { BAKERY_PRODUCTS, getBakeryProduct } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
+import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall } from './world/market';
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
@@ -113,6 +114,7 @@ app.innerHTML = `
     <div class="modal tea-stall-modal" id="tea-stall-modal" hidden><section class="tea-stall-interior" role="dialog" aria-modal="true" aria-labelledby="tea-stall-title"><header class="tea-stall-header"><div><span class="map-eyebrow">THE OLD JUNCTION · EST. 1987</span><h2 id="tea-stall-title">A cup before the road</h2><p>The kettle hisses behind the counter. Rain taps the blue tarpaulin roof while two regulars argue over the morning paper.</p></div><button type="button" data-close="tea-stall-modal" aria-label="Leave the tea stall">×</button></header><div class="tea-stall-scene"><div class="tea-stall-counter"><span class="tea-stall-sign">HOT TEA · COFFEE · TIFFIN</span><div class="tea-kettle" aria-hidden="true">♨</div><div><strong>The tea-stall owner</strong><p>“ಬನ್ನಿ, ಕೂತ್ಕೊಳ್ಳಿ. Tea ಬೇಕಾ? Fresh batch just now.”</p></div></div><div class="tea-stall-regulars"><span class="tea-stall-sign">THE REGULAR TABLE</span><p>“ಅದು road repair ಅಲ್ಲ, patchwork ಅಷ್ಟೇ.”</p><p>“ಸರಿ ಬಿಡು. At least scooter suspension ಉಳಿಯುತ್ತೆ!”</p><button type="button" data-tea-talk="regulars">LISTEN IN</button></div><div class="tea-stall-menu"><span class="tea-stall-sign">TODAY’S CHALK MENU</span><button type="button" data-tea-order="tea" data-price="15"><strong>Ginger tea</strong><span>₹15</span></button><button type="button" data-tea-order="coffee" data-price="20"><strong>Filter coffee</strong><span>₹20</span></button><button type="button" data-tea-order="bajji" data-price="25"><strong>Onion bajji</strong><span>₹25</span></button></div><div class="tea-stall-seat"><span class="tea-stall-sign">A MOMENT TO YOURSELF</span><p id="tea-stall-detail" aria-live="polite">A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.</p><button type="button" data-tea-talk="owner">ASK WHAT’S FRESH</button><button type="button" data-tea-talk="seat">TAKE THE WINDOW SEAT</button></div></div><div class="tea-stall-wallet"><span>YOUR WALLET</span><strong id="tea-stall-wallet">₹500</strong><span id="tea-stall-wallet-note">Orders are recorded as purchases, not added to your bag.</span></div><footer class="store-footer"><span>A SMALL PLACE WITH A LONG MEMORY</span><button type="button" data-close="tea-stall-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal bakery-modal" id="bakery-modal" hidden><section class="bakery-interior" role="dialog" aria-modal="true" aria-labelledby="bakery-title"><header class="bakery-header"><div><span class="map-eyebrow">KAVYA’S BAKERY · FRESH EVERY MORNING</span><h2 id="bakery-title">Something warm from the oven</h2><p>The glass counter catches the light. A tray is cooling near the back, and the room smells faintly of butter and toasted coconut.</p></div><button type="button" data-close="bakery-modal" aria-label="Leave the bakery">×</button></header><div class="bakery-scene"><div class="bakery-display"><span class="bakery-sign">TODAY’S COUNTER</span><div id="bakery-menu" class="bakery-menu"></div></div><aside class="bakery-counter"><div class="bakery-owner"><div class="bakery-owner-avatar">K</div><div><strong>Kavya</strong><span>Baker · remembers what regulars usually order</span></div></div><button type="button" id="bakery-talk-button">ASK KAVYA WHAT’S FRESH</button><div class="bakery-detail" aria-live="polite"><span class="map-eyebrow">YOUR ORDER</span><p id="bakery-detail-text">Have a look through the counter. Kavya has just brought out a fresh tray.</p><button type="button" id="bakery-collect-button" hidden>COLLECT YOUR ORDER</button></div></aside></div><div class="bakery-wallet"><span>YOUR WALLET</span><strong id="bakery-wallet">₹500</strong></div><footer class="store-footer"><span>SMALL BATCHES · MADE FRESH · TAKE YOUR TIME</span><button type="button" data-close="bakery-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal pharmacy-modal" id="pharmacy-modal" hidden><section class="pharmacy-interior" role="dialog" aria-modal="true" aria-labelledby="pharmacy-title"><header class="pharmacy-header"><div><span class="map-eyebrow">SAHANA PHARMACY · EVERYDAY ESSENTIALS</span><h2 id="pharmacy-title">A tidy little neighbourhood pharmacy</h2><p>Labels face forward on the shelves. Sahana is sorting a delivery behind the counter and looks up as you come in.</p></div><button type="button" data-close="pharmacy-modal" aria-label="Leave the pharmacy">×</button></header><div class="pharmacy-layout"><div class="pharmacy-shelves"><span class="pharmacy-shelf-label">PRODUCTS & EVERYDAY SUPPLIES</span><div id="pharmacy-menu" class="pharmacy-menu"></div></div><aside class="pharmacy-counter"><div class="pharmacist-profile"><div class="pharmacist-avatar">S</div><div><strong>Sahana</strong><span>Pharmacist · helpful with product information</span></div></div><p id="pharmacy-detail-text">You can browse the shelves or ask Sahana a general question about the products here.</p><div id="pharmacy-questions" class="pharmacy-questions"><button type="button" data-pharmacy-question="first-aid">Where are the first-aid supplies?</button><button type="button" data-pharmacy-question="sunscreen">How should I compare sunscreen labels?</button><button type="button" data-pharmacy-question="thermometer">Do you have a household thermometer?</button></div></aside></div><div class="pharmacy-wallet"><span>YOUR WALLET</span><strong id="pharmacy-wallet">₹500</strong><span id="pharmacy-bag-note">Purchased essentials are added to your bag.</span></div><footer class="store-footer"><span>GENERAL PRODUCT INFORMATION · FOLLOW LABEL DIRECTIONS</span><button type="button" data-close="pharmacy-modal">BACK TO TOWN MAP</button></footer></section></div>
+    <div class="modal market-modal" id="market-modal" hidden><section class="market-interior" role="dialog" aria-modal="true" aria-labelledby="market-title"><header class="market-header"><div><span class="map-eyebrow">MORNING MARKET · OPEN-AIR STALLS</span><h2 id="market-title">The market is already awake</h2><p>Canvas awnings move in the breeze. Crates are stacked beside the stalls, and the air smells of wet leaves and fresh produce.</p></div><button type="button" data-close="market-modal" aria-label="Leave the market">×</button></header><nav class="market-stall-tabs" id="market-stall-tabs" aria-label="Market stalls"></nav><div class="market-layout"><aside class="market-vendor-card"><div class="market-vendor-avatar" id="market-vendor-avatar">R</div><strong id="market-vendor-name">Ramesh</strong><span id="market-vendor-role">Produce seller</span><p id="market-vendor-greeting"></p><button type="button" id="market-ask-vendor">ASK WHAT’S FRESH TODAY</button><p class="market-vendor-answer" id="market-vendor-answer"></p></aside><section class="market-products-area"><span class="map-eyebrow">ON THE STALL TODAY</span><div id="market-products" class="market-products"></div></section></div><div class="market-wallet"><span>YOUR WALLET</span><strong id="market-wallet">₹500</strong><span>Purchases are added to your bag.</span></div><footer class="store-footer"><span>LOCAL PRODUCE · MORNING DELIVERIES</span><button type="button" data-close="market-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal inventory-modal" id="inventory-modal" hidden><div class="modal-card inventory-card" role="dialog" aria-modal="true" aria-labelledby="inventory-title"><header><div><span class="map-eyebrow">PERSONAL BELONGINGS</span><h2 id="inventory-title">My bag</h2></div><button data-close="inventory-modal" aria-label="Close inventory">×</button></header><section class="inventory-balance"><span>WALLET BALANCE</span><strong id="inventory-wallet">₹500</strong></section><section class="inventory-section"><h3>WHAT I'M CARRYING</h3><div id="inventory-items" class="inventory-items"><p class="inventory-empty">Your bag is empty. Nothing wrong with travelling light.</p></div></section><section class="inventory-section"><h3>RECENT TRANSACTIONS</h3><div id="inventory-transactions" class="inventory-transactions"><p class="inventory-empty">No purchases or income recorded yet.</p></div></section><footer class="inventory-footer"><span>YOUR BELONGINGS ARE SAVED WITH YOUR STORY</span><button type="button" data-close="inventory-modal">CLOSE BAG</button></footer></div></div>
     <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Only people you have actually met appear here. Private numbers are not shared unless the story establishes an exchange.</p></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
@@ -154,6 +156,8 @@ let selectedHomeHotspot: string | null = null;
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' = 'messages';
 let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' = 'desktop';
 let activeCutscene: CutscenePlayback | null = null;
+let activeMarketStall = 'produce';
+let marketVendorAnswer = '';
 let stopPortraitBlink: (() => void) | null = null;
 let activeBlinkCharacter: CharacterKey | null = null;
 
@@ -421,6 +425,79 @@ function renderPhoneContacts(): void {
   }
 }
 
+function renderMarket(): void {
+  $('#market-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const tabs = $('#market-stall-tabs');
+  tabs.innerHTML = '';
+  for (const stall of MARKET_STALLS) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = stall.name;
+    button.className = activeMarketStall === stall.id ? 'is-current' : '';
+    button.setAttribute('aria-pressed', String(activeMarketStall === stall.id));
+    button.addEventListener('click', () => {
+      activeMarketStall = stall.id;
+      marketVendorAnswer = '';
+      renderMarket();
+    });
+    tabs.append(button);
+  }
+  const stall = getMarketStall(activeMarketStall) ?? MARKET_STALLS[0];
+  $('#market-vendor-avatar').textContent = stall.vendor.slice(0, 1);
+  $('#market-vendor-name').textContent = stall.vendor;
+  $('#market-vendor-role').textContent = stall.role;
+  $('#market-vendor-greeting').textContent = stall.greeting;
+  $('#market-vendor-answer').textContent = marketVendorAnswer;
+  const products = $('#market-products');
+  products.innerHTML = '';
+  for (const product of MARKET_PRODUCTS.filter(item => item.stallId === stall.id)) {
+    const card = document.createElement('article');
+    card.className = 'market-product';
+    const name = document.createElement('strong');
+    name.textContent = product.name;
+    const description = document.createElement('p');
+    description.textContent = product.description;
+    const buy = document.createElement('button');
+    buy.type = 'button';
+    buy.textContent = 'ADD TO BAG · ₹' + product.price;
+    buy.disabled = state.economy.wallet < product.price;
+    buy.addEventListener('click', () => {
+      const purchase = recordExpense(state.economy, product.price, product.name + ' at the morning market');
+      if (!purchase.ok) {
+        toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
+        renderMarket();
+        return;
+      }
+      state.economy = {
+        ...purchase.state,
+        inventory: {
+          ...purchase.state.inventory,
+          [product.id]: (purchase.state.inventory[product.id] ?? 0) + 1
+        }
+      };
+      state.history.push('Morning market — Bought ' + product.name + ' for ₹' + product.price + '.');
+      recordJournalEntry('activity', 'Market purchase · ' + product.name, 'Added ' + product.name + ' to your bag for ₹' + product.price + '.');
+      save(true);
+      renderMarket();
+      toast(product.name + ' added to your bag.');
+    });
+    card.append(name, description, buy);
+    products.append(card);
+  }
+}
+function askMarketVendor(): void {
+  const stall = getMarketStall(activeMarketStall);
+  if (!stall) return;
+  marketVendorAnswer = stall.freshToday;
+  $('#market-vendor-answer').textContent = marketVendorAnswer;
+  const flag = 'market-talked:' + stall.id;
+  if (!state.flags.includes(flag)) {
+    state.flags.push(flag);
+    recordJournalEntry('people', 'A word with ' + stall.vendor, marketVendorAnswer);
+    save(true);
+  }
+}
+
 function renderPharmacy(): void {
   $('#pharmacy-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
   const menu = $('#pharmacy-menu');
@@ -564,7 +641,7 @@ function renderStoreEconomy(): void {
   $('#store-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
   const entries = Object.entries(state.economy.inventory).filter(([, count]) => count > 0);
   $('#store-inventory').textContent = entries.length ? entries.map(([id, count]) => {
-    const item = raviStoreItems.find(candidate => candidate.id === id) ?? PHARMACY_PRODUCTS.find(candidate => candidate.id === id);
+    const item = raviStoreItems.find(candidate => candidate.id === id) ?? PHARMACY_PRODUCTS.find(candidate => candidate.id === id) ?? MARKET_PRODUCTS.find(candidate => candidate.id === id);
     return (item?.name ?? id) + ' × ' + count;
   }).join(' · ') : 'Empty';
 }
@@ -1309,7 +1386,8 @@ function renderTownMap(): void {
   const canVisitTeaStall = state.flags.includes('visited-tea-stall');
   const canVisitBakery = state.flags.includes('visited-bakery');
   const canVisitPharmacy = state.flags.includes('visited-pharmacy');
-  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy);
+  const canVisitMarket = state.flags.includes('visited-market');
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket);
   if (selected.id === 'tea') {
     visitButton.disabled = !canVisitTeaStall;
     visitButton.textContent = 'ENTER THE TEA STALL  →';
@@ -1319,6 +1397,9 @@ function renderTownMap(): void {
   } else if (selected.id === 'pharmacy') {
     visitButton.disabled = !canVisitPharmacy;
     visitButton.textContent = 'ENTER SAHANA PHARMACY  →';
+  } else if (selected.id === 'market') {
+    visitButton.disabled = !canVisitMarket;
+    visitButton.textContent = 'BROWSE THE MARKET STALLS  →';
   } else {
     visitButton.disabled = !canVisitStore;
     visitButton.textContent = canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
@@ -1486,6 +1567,7 @@ function renderDailyLife(): void {
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
       if (result.activity.id === 'visit-bakery' && !state.flags.includes('visited-bakery')) state.flags.push('visited-bakery');
       if (result.activity.id === 'visit-pharmacy' && !state.flags.includes('visited-pharmacy')) state.flags.push('visited-pharmacy');
+      if (result.activity.id === 'visit-market' && !state.flags.includes('visited-market')) state.flags.push('visited-market');
       save(true);
       renderDailyLife();
       if (result.activity.id === 'visit-store') {
@@ -1504,6 +1586,9 @@ function renderDailyLife(): void {
       } else if (result.activity.id === 'visit-pharmacy') {
         renderPharmacy();
         $('#pharmacy-modal').hidden = false;
+      } else if (result.activity.id === 'visit-market') {
+        renderMarket();
+        $('#market-modal').hidden = false;
       }
     });
     activities.append(button);
@@ -2253,6 +2338,13 @@ $('#journal-filter').addEventListener('change', renderJournal);
 $('#map-button').addEventListener('click', () => { clearAutoSkipTimer(); selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { clearAutoSkipTimer(); renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
+  if (selectedMapLocation === 'market') {
+    if (!state.flags.includes('visited-market')) { toast('You have not visited the market yet.'); return; }
+    $('#town-map-modal').hidden = true;
+    renderMarket();
+    $('#market-modal').hidden = false;
+    return;
+  }
   if (selectedMapLocation === 'pharmacy') {
     if (!state.flags.includes('visited-pharmacy')) { toast('You have not visited the pharmacy yet.'); return; }
     $('#town-map-modal').hidden = true;
@@ -2377,6 +2469,7 @@ $('#store-buy-button').addEventListener('click', () => {
   $<HTMLButtonElement>('#store-buy-button').disabled = state.economy.wallet < item.price;
   toast(item.name + ' added to your bag.');
 });
+$('#market-ask-vendor').addEventListener('click', askMarketVendor);
 $('#bakery-talk-button').addEventListener('click', talkToKavya);
 $('#bakery-collect-button').addEventListener('click', finishBakeryOrder);
 document.querySelectorAll<HTMLButtonElement>('[data-pharmacy-question]').forEach(button => button.addEventListener('click', () => answerPharmacyQuestion(button.dataset.pharmacyQuestion ?? '')));
