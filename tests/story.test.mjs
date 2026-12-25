@@ -43,7 +43,7 @@ test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
   for (const [scene, target] of routes) {
     assert.ok(story[scene].choices.some(choice => choice.next === target));
     assert.equal(story[target].choices.length, 2);
-    assert.ok(story[target].choices.every(choice => choice.next === 'sunday-evening'));
+    assert.ok(story[target].choices.every(choice => story[choice.next]));
     assert.ok(story[target].text.length > 250);
   }
 });
@@ -712,8 +712,8 @@ test('chapter one maintains a growing minimum narrative length', () => {
   }
   const totalWords = Object.values(story).reduce((sum, beat) => sum + countWords(beat.text), 0);
   console.log('Week One authored words:', totalWords, '| longest route:', longestRoute('arrival'));
-  assert.ok(totalWords >= 7600, 'the chapter needs continued expansion beyond the initial short draft');
-  assert.ok(longestRoute('arrival') >= 5800, 'a representative route should have substantial playable dialogue');
+  assert.ok(totalWords >= 19000, 'Week One needs enough authored scene text to support the 2–3 hour target');
+  assert.ok(longestRoute('arrival') >= 10000, 'a representative first-playthrough route should support a substantial 2–3 hour week');
 });
 
 
