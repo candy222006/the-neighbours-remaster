@@ -1738,3 +1738,13 @@ test('computer includes a persistent editable notes application', async () => {
   assert.match(main, /editor\.maxLength = 1000/);
   assert.match(css, /\.computer-notes-editor/);
 });
+
+
+test('neighbour-home explorer expands its content panel instead of leaving the grandparents art column empty', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.match(main, /id="home-room-layout"/);
+  assert.match(main, /classList\.add\('is-neighbour-home'\)/);
+  assert.match(main, /classList\.remove\('is-neighbour-home'\)/);
+  assert.match(css, /\.home-room-layout\.is-neighbour-home\{grid-template-columns:minmax\(0,1fr\)\}/);
+});
