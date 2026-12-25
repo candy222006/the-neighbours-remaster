@@ -1114,6 +1114,7 @@ function renderDailyLife(): void {
       const result = performDailyActivity(state.world, activity.id, state.flags);
       if (!result) return;
       state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + result.activity.description);
+      recordJournalEntry('activity', result.activity.label, result.activity.description);
       state.world = result.state;
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
       save(true);
@@ -1295,7 +1296,9 @@ function spendTimeWithPerson(person: VisiblePerson): void {
     devika: 'Devika gives you a brief update about her day. She is cordial, though she does not let a quick break become an open-ended conversation.'
   };
   state.flags.push(flag);
-  state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + (exchanges[person.id] ?? 'You exchange a few friendly words before getting on with the day.'));
+  const exchange = exchanges[person.id] ?? 'You exchange a few friendly words before getting on with the day.';
+  state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + exchange);
+  recordJournalEntry('people', 'A little time with ' + person.name, exchange);
   state.world = advanceWorldTime(state.world);
   save(true);
   renderDailyLife();
@@ -1375,6 +1378,7 @@ function render(): void {
     button.addEventListener('click', () => {
       state.history.push(beat.speaker + ': ' + beat.text);
       state.history.push('You chose: ' + choice.label);
+      recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, choice.label + ' — ' + beat.text.slice(0, 360));
       applyChoiceEffects(state, choice.effects);
       state.beatId = choice.next;
       save(true);
@@ -1405,6 +1409,7 @@ function advance(): void {
   const beat = story[state.beatId];
   if (!beat.next) { toast('You have reached the end of this opening scene.'); return; }
   state.history.push(beat.speaker + ': ' + beat.text);
+  recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, beat.text.slice(0, 520));
   state.beatId = beat.next;
   save(true);
   render();
@@ -1454,6 +1459,7 @@ $('#daily-wait-button').addEventListener('click', () => {
   const oldPeriod = currentWorldPeriod(state.world);
   state.world = advanceWorldTime(state.world);
   state.history.push('Waited through ' + oldPeriod.toLowerCase() + ' on ' + oldDay.toLowerCase() + '.');
+  recordJournalEntry('activity', 'A quiet stretch of time', 'Candy waited through ' + oldPeriod.toLowerCase() + ' on ' + oldDay.toLowerCase() + '.');
   save(true);
   renderDailyLife();
 });
