@@ -12,6 +12,16 @@ const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer
 const story = chapterOneStory;
 const ids = Object.keys(story);
 
+test('Ananya week three and four dialogue use real paragraph breaks', async () => {
+  const weekThree = await readFile(new URL('../src/story/arcs/ananya/week-03.ts', import.meta.url), 'utf8');
+  const weekFour = await readFile(new URL('../src/story/arcs/ananya/week-04.ts', import.meta.url), 'utf8');
+  const literalEscapedParagraph = String.raw`\\n\\n`;
+  assert.equal(weekThree.includes(literalEscapedParagraph), false);
+  assert.equal(weekFour.includes(literalEscapedParagraph), false);
+  assert.ok(weekThree.includes('\\n\\n'));
+  assert.ok(weekFour.includes('\\n\\n'));
+});
+
 test('scene inspection targets stay invisible until pressed and do not use hotspot markers', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const styles = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
