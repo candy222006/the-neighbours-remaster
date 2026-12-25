@@ -1438,3 +1438,27 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
     assert.equal(new Set(ids).size, ids.length, 'a person should only appear once around town at a given time');
   }
 });
+
+test('every Week One scene target exists and every authored scene is reachable', () => {
+  for (const [id, beat] of Object.entries(story)) {
+    if (beat.next) assert.ok(story[beat.next], id + ' points to missing next scene ' + beat.next);
+    for (const choice of beat.choices ?? []) {
+      assert.ok(story[choice.next], id + ' points to missing choice scene ' + choice.next);
+    }
+  }
+
+  const visited = new Set();
+  const pending = ['arrival'];
+  while (pending.length) {
+    const id = pending.pop();
+    if (visited.has(id)) continue;
+    const beat = story[id];
+    assert.ok(beat, 'reachable queue contains missing scene ' + id);
+    visited.add(id);
+    if (beat.next) pending.push(beat.next);
+    for (const choice of beat.choices ?? []) pending.push(choice.next);
+  }
+
+  const unreachable = Object.keys(story).filter(id => !visited.has(id));
+  assert.deepEqual(unreachable, [], 'Week One contains scenes that cannot be reached from arrival: ' + unreachable.join(', '));
+});
