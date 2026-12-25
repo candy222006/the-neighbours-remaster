@@ -12,6 +12,25 @@ const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer
 const story = chapterOneStory;
 const ids = Object.keys(story);
 
+test('Monday and neighbour choices unlock specific Sunday callbacks', () => {
+  assert.equal(story['arrival-coffee-chat'].choices.find(choice => choice.next === 'arrival-grandfather-memory').effects[0].flag, 'asked-ajjas-house-memory');
+  assert.equal(story['arrival-kitchen'].choices.find(choice => choice.next === 'arrival-grandmother-memory').effects[0].flag, 'asked-ajjis-house-changes');
+  const expected = [
+    ['ananya-personal-routine-talk', 'sunday-ananya-routine-callback'],
+    ['ananya-design-values-talk', 'sunday-ananya-design-callback'],
+    ['meera-shared-personal-photo', 'sunday-meera-photo-callback'],
+    ['meera-photo-walk-interest', 'sunday-meera-walk-callback'],
+    ['devika-work-boundaries-talk', 'sunday-devika-boundary-callback'],
+    ['asked-ajjas-house-memory', 'sunday-grandfather-memory-callback'],
+    ['asked-ajjis-house-changes', 'sunday-grandmother-memory-callback']
+  ];
+  for (const [flag, target] of expected) {
+    const choice = story['sunday-evening'].choices.find(candidate => candidate.requiresFlag === flag && candidate.next === target);
+    assert.ok(choice, 'missing Sunday callback for ' + flag);
+    assert.equal(story[target].next, 'sunday-end');
+  }
+});
+
 test('Monday family conversations and Friday personal time are fully connected', () => {
   assert.ok(story['arrival-coffee-chat'].choices.some(choice => choice.next === 'arrival-grandfather-memory'));
   assert.ok(story['arrival-kitchen'].choices.some(choice => choice.next === 'arrival-grandmother-memory'));
