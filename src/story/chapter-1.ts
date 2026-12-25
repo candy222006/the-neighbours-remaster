@@ -118,7 +118,7 @@ export const chapterOneStory: Story = {
         "label": "Tell her you'll unpack later and sit with her.",
         "next": "arrival-rest"
       },
-      { label: 'Ask Ajji how the house has changed since the last time you stayed here.', next: 'arrival-grandmother-memory' }
+      { label: 'Ask Ajji how the house has changed since the last time you stayed here.', next: 'arrival-grandmother-memory', effects: [{ flag: 'asked-ajjis-house-changes' }] }
     ]
   },
   "arrival-help": {
@@ -156,7 +156,7 @@ export const chapterOneStory: Story = {
         "label": "Admit you're still settling in and enjoy the quiet.",
         "next": "arrival-quiet-chat"
       },
-      { label: 'Ask Ajja what he remembers about the house when everyone was younger.', next: 'arrival-grandfather-memory' }
+      { label: 'Ask Ajja what he remembers about the house when everyone was younger.', next: 'arrival-grandfather-memory', effects: [{ flag: 'asked-ajjas-house-memory' }] }
     ]
   },
   "arrival-family-chat": {
@@ -1221,7 +1221,14 @@ export const chapterOneStory: Story = {
       { label: 'Mention helping Devika organise the work.', next: 'sunday-callback-devika', requiresFlag: 'saturday-contribution-devika' },
 
 
-
+,
+      { label: 'Ask Ajja whether Ananya still finds time for her garden.', next: 'sunday-ananya-routine-callback', requiresFlag: 'ananya-personal-routine-talk' },
+      { label: 'Ask whether Ananya has always approached design so practically.', next: 'sunday-ananya-design-callback', requiresFlag: 'ananya-design-values-talk' },
+      { label: 'Mention the personal photograph Meera showed you.', next: 'sunday-meera-photo-callback', requiresFlag: 'meera-shared-personal-photo' },
+      { label: 'Ask whether Meera would take another walk along the path.', next: 'sunday-meera-walk-callback', requiresFlag: 'meera-photo-walk-interest' },
+      { label: 'Ask Ajji whether Devika has managed to protect her quiet time.', next: 'sunday-devika-boundary-callback', requiresFlag: 'devika-work-boundaries-talk' },
+      { label: 'Ask Ajja about the old house details he told you on Monday.', next: 'sunday-grandfather-memory-callback', requiresFlag: 'asked-ajjas-house-memory' },
+      { label: 'Ask Ajji about the changes she made to the guest room.', next: 'sunday-grandmother-memory-callback', requiresFlag: 'asked-ajjis-house-changes' }
     ]
   },
   'sunday-relationship-ananya': {
@@ -1600,7 +1607,7 @@ export const chapterOneStory: Story = {
     period: 'LATE MORNING',
     text: `“I do, when I remember to,” she says. “A photograph on a screen is easy to forget. A print takes up space. You have to decide whether you really want it around.” She finds one of a rain-darkened wall with a tiny patch of sunlight near the bottom. “This one is from last month. Nothing important happened. I was waiting for a client and the light moved while I stood there.” She lets me look without explaining what I should see. “I like that it doesn't announce itself. You notice something different each time.” A cyclist passes, and she lowers the camera to let him through. “I should finish the paid set before I start collecting more walls.”`,
     choices: [
-      { label: 'Tell her what caught your eye in the photograph.', next: 'wednesday-meera-path-walk', effects: [{ character: 'meera', changes: { chemistry: 1 }, memory: 'Candy shared his own reading of Meera’s personal photograph.' }] },
+      { label: 'Tell her what caught your eye in the photograph.', next: 'wednesday-meera-path-walk', effects: [{ character: 'meera', changes: { chemistry: 1 }, memory: 'Candy shared his own reading of Meera’s personal photograph.', flag: 'meera-shared-personal-photo' }] },
       { label: 'Wish her luck with the client set and leave her to it.', next: 'wednesday-meera-close' }
     ]
   },
@@ -1971,5 +1978,67 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     next: 'saturday-morning',
     text: `Ajja is listening to the radio while Ajji folds a few dry towels near the doorway. I sit on the other side of the veranda. Nobody asks what I am doing tomorrow. The radio announcer reads out the weather, then moves to a song that Ajji recognises before the first line is finished. She hums along while pretending not to. Ajja taps his fingers against the armrest. I ask whether they always listen to this programme. “Not always,” he says. “Only when the other channels become unbearable.” Ajji says he listens every Friday. He tells her that is an exaggeration. She does not answer; she simply keeps humming. I stay until the programme changes.`
+  },
+  'sunday-ananya-routine-callback': {
+    speaker: 'Saraswathi',
+    background: 'veranda',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    next: 'sunday-end',
+    text: `“Ananya does find time for the garden,” Ajji says. “Not every day. Some days she comes out for five minutes and spends four of them answering a phone call.” I tell her Ananya said she likes having something outside that does not care about client feedback. Ajji laughs. “That sounds like her. She likes things that grow at their own pace. The children are less patient.” She tells me that Ananya used to bring home small plants even when she had no place to put them. “Now she has a garden, and she still says there is no room.” Ajji looks towards the lane. “People make room for what they care about. Sometimes they just have to decide what can wait.”`
+  },
+
+  'sunday-ananya-design-callback': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    next: 'sunday-end',
+    text: `I tell Ajja that Ananya spoke about designing homes around how people actually live in them. He nods. “That is a good way to work. A house can look beautiful and still make ordinary things difficult.” He remembers an older couple who asked her to help with a kitchen. They wanted to keep the old floor and move only what was necessary. “She listened to them. That is why they trusted her.” He folds the newspaper on his lap. “A person who listens before changing things is useful in any neighbourhood.”`
+  },
+
+  'sunday-meera-photo-callback': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    next: 'sunday-end',
+    text: `I mention the photograph Meera showed me: a wall after rain, with a small patch of sunlight near the bottom. Ajja smiles. “She notices things like that. I have seen her stop in the middle of the road because the light was falling on a broken pot.” He says she has always been more interested in ordinary details than in taking posed pictures of people. “It is a good habit, if you remember to look where you are walking.” He glances towards the gate. “She will probably photograph that old hinge one day and tell us it has character.”`
+  },
+
+  'sunday-meera-walk-callback': {
+    speaker: 'Saraswathi',
+    background: 'veranda',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    next: 'sunday-end',
+    text: `“Meera likes the green path,” Ajji says. “She goes there when she needs to think. Sometimes she comes back with photographs. Sometimes she comes back with nothing and says the walk was enough.” I tell her that Meera said she does not want every walk to become work. Ajji nods. “That is sensible. If you turn everything you enjoy into a job, you need another thing to enjoy.” She asks whether I liked the path. I say I did. “Then go again. You do not need a reason every time.”`
+  },
+
+  'sunday-devika-boundary-callback': {
+    speaker: 'Saraswathi',
+    background: 'veranda',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    next: 'sunday-end',
+    text: `I mention that Devika spoke about protecting the line between work and private time. Ajji nods as if that is something she already knows. “She is careful with her time. People sometimes mistake that for being distant, but she is not rude. She simply does not promise what she cannot give.” Ajji says Devika has helped the residents with practical matters because she understands how to explain things clearly. “If she says she is busy, believe her. If she says she will come, she will.” The radio changes songs. Ajji reaches for her cup and leaves the subject there.`
+  },
+
+  'sunday-grandfather-memory-callback': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    next: 'sunday-end',
+    text: `Ajja smiles when I remind him of the cupboard that took two people and an argument to move. “Your father tried to help. He held the wrong end.” He tells me the cupboard is still in the same room, though the shelves have been repaired twice. He says the house has kept many small marks from the years: a line on the wall, a hinge that never closes quietly, a patch of floor that sounds different after rain. “You do not notice them all at once. You learn a house by using it.”`
+  },
+
+  'sunday-grandmother-memory-callback': {
+    speaker: 'Saraswathi',
+    background: 'veranda',
+    day: 'SUNDAY',
+    period: 'EVENING',
+    next: 'sunday-end',
+    text: `Ajji tells me the guest room used to have a heavier cupboard, but she moved it because the afternoon light was better near the window. She says the charger is there because she remembers I once borrowed one and left without it. “You think I remember every little thing?” she asks. I say yes. She laughs. “Only the things that matter. The rest I write on a list and then forget where I kept the list.” She looks towards the kitchen, where the blue-lidded tin sits in its proper place. “Some things are easier to remember when they stay where they belong.”`
   },
 };
