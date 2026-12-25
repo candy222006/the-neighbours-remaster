@@ -188,7 +188,8 @@ PR #31 (six-house content foundation) and PR #30 (handoff + CI repair) are merge
 
 **Merged PR:** [#32 — Integrate playable neighbour-home visits](https://github.com/candy222006/the-neighbours-remaster/pull/32)  
 **Merge commit / current main at merge:** `f47782265797292e172b7837771b288b3ea89a0d`  
-**Work branch:** `feat/playable-neighbour-homes`.
+**Work branch:** `feat/playable-neighbour-homes`.  
+**Follow-up polish PR:** [#33 — Polish neighbour-home room layout](https://github.com/candy222006/the-neighbours-remaster/pull/33), merged as `c7a4e5bde8c6bfcaca7a89cae234ccbcbfc68fff`.
 
 The playable neighbour-home integration now connects the five authored homes to the location registry, town map and daily-life place panel. The existing visit lifecycle is used for entry, room navigation and hotspot actions; the grandparents' four-room explorer remains a separate path.
 
@@ -200,7 +201,7 @@ The playable neighbour-home integration now connects the five authored homes to 
 - Hotspot actions are guarded by save flags per in-game day, so leaving and re-entering does not reset the daily action limit. Visit counts and invitations are also stored in existing flags; no save-schema bump is intended.
 - The grandparents' explorer and existing room actions are preserved. No art was inspected or changed; no APK work was started.
 
-**Validation passed:** [Verify game run #51856435166](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51856435166) succeeded on code commit `e4779ba7baca1eeb4624348415f5aa8ef1cad37c`: **147 tests passed, 0 failed**, TypeScript check passed and Vite production build completed. PR #32 was squash-merged as `f47782265797292e172b7837771b288b3ea89a0d`. A separate post-merge `main` push verification run (`51856562557`) is queued at the time of this handoff update. No browser playthrough or Android device test has been claimed.
+**Validation passed:** [PR #32 verification](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51856435166) passed **147 tests, 0 failures**, TypeScript and production build; [post-merge main run #51856562557](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51856562557) also passed. Follow-up [PR #33 verification](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51856685721) passed **148 tests, 0 failures**, TypeScript and production build. PR #32 and PR #33 are merged. Post-merge `main` run `51856780620` for PR #33 is queued at this update. No browser playthrough or Android device test has been claimed.
 
 **Next task after merge:** add authored, optional first encounters and character-specific conversation/relationship callbacks for the Shetty and Nayak residents; keep Isha and Tara friendship-only and avoid forcing all household members into a single introduction scene.
 
