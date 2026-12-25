@@ -26,6 +26,17 @@ The western path is a modest pedestrian route under the mature rain-tree cluster
 
 The path should feel usable after rain, with natural drainage and occasional leaf litter. It is not a jogging track, resort promenade or manicured botanical garden.
 
+## Entrance-side shared corner — continuity reconciliation
+
+The Chapter One story bible describes a shared corner with a shade tree, bench and notice board. The neighbourhood spatial canon places any modest notice board or bus-stop shelter only at the south-west town connector, not in the quiet residential core.
+
+For environment blocking, treat these as the same entrance-side pause point: a modest shared corner at or just inside the south-west residential entrance, where the town connector meets the neighbourhood road. It may have one established shade tree, a simple bench and the notice board. This is a working reconciliation of the two written records, not a surveyed coordinate.
+
+Do not create a second notice board or formal park plaza beside the central swale. Keep the central green primarily natural, with the seasonal swale, planted banks and the single foot crossing. The western rain-tree cluster remains a separate landscape anchor unless a reviewed reference proves that the entrance-side shade tree is the same tree.
+
+Suggested scene ID: `neighbourhood-shared-corner`.
+Camera intent: human-height view from the quiet side of the entrance bend, showing the bench and notice board as small everyday objects within the green setting. Avoid a straight row of house façades; at most one nearby property may be partly visible through planting.
+
 ## Shared landscape anchors
 
 1. Mature rain-tree cluster on the western side.
