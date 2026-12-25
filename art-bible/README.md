@@ -25,6 +25,7 @@ Existing legacy background files currently remain in this directory's root to av
 - [Meera's home](locations/MEERA-HOME.md) — creative home, garden/studio continuity and camera set.
 - [Shared green space and road](neighbourhood/SHARED-GREEN-SPACE-AND-ROAD.md) — road, swale, foot crossing and pedestrian-path anchors.
 - [Environment visual standard](world/ENVIRONMENT-VISUAL-STANDARD.md) — landscape framing, regional materials, continuity rules and asset status vocabulary.
+- [Canon evidence and decision log](world/CANON-EVIDENCE-AND-DECISION-LOG.md) — source authority, confirmed corrections, inspected visual evidence and unresolved details.
 - [Environment asset production workflow](world/ENVIRONMENT-ASSET-PRODUCTION-WORKFLOW.md) — scene cards, connected-view generation order, rejection checklist and approval lifecycle.
 - [Town environment continuity register](town/TOWN-ENVIRONMENT-CONTINUITY-REGISTER.md) — existing town-facing backgrounds, known facts and geographic relationships deliberately left unresolved pending evidence.
 - [Town route and location canon](town/TOWN-ROUTE-AND-LOCATION-CANON.md) — first-week destination network, supported route relationships, inspected provision-shop/tea-stall references and unresolved map decisions.
