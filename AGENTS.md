@@ -1,0 +1,56 @@
+# Agent instructions — THE NEIGHBOURS
+
+This repository is the source of truth for the game. Do not rely on chat history, saved memory, or an old exported master-plan document as a substitute for inspecting the current repository.
+
+## Required startup procedure
+
+Before planning or changing anything in a new chat/session:
+
+1. Read this file.
+2. Read `README.md`.
+3. Read `docs/CHATGPT-HANDOFF.md` and `docs/DEVELOPMENT-ROADMAP.md`.
+4. Read the relevant design/canon documents before touching story, characters, world, dialogue or visuals:
+   - `docs/GAME-DESIGN.md`
+   - `docs/WORLD-BIBLE.md`
+   - `docs/CHARACTER-BIBLE.md`
+   - `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`
+   - the relevant chapter/story and interaction specifications.
+5. Inspect the latest `main` commit, current open pull requests, and the latest GitHub Actions result. Handoff notes are a starting point, not proof that status has not changed.
+6. Inspect the actual source and tests related to the task. Never infer implementation from a roadmap checkbox alone.
+
+If any document conflicts with current code or another document, do not silently choose. Establish whether it is canon, implementation, a proposal, or stale status; then reconcile the documentation additively and explain the discrepancy.
+
+## Product and design invariants
+
+- Android-first, portrait-friendly, offline-capable 2D visual novel/life simulation.
+- First-person Candy POV. Candy is a 20-year-old man, 5'9". Never add a third-person player avatar/portrait.
+- The earlier 3D/Three.js direction was abandoned. Do not reintroduce 3D free-roam or fake movement controls.
+- Contemporary fictional coastal Karnataka town; English is primary, with natural character-specific Kannada-English code-switching.
+- Preserve established character ages, relationships, household details, story continuity and the user's approved canon. Do not invent a replacement canon to make implementation easier.
+- The six principal neighbourhood homes are exactly: the paternal grandparents' existing home, Ananya's, Devika's, Meera's, the Shetty family's and the Nayak family's. Candy lives in his paternal grandparents' property; he does not own it.
+- Isha Shetty and Tara Nayak are friendship-only in the current build. Do not add romance routes/flags for them.
+- Respect the asset-upload hold: do not inspect, modify, generate, review or integrate the user's uploaded art until the user explicitly confirms the upload batch is complete and lifts the hold.
+- Android packaging/release is the final milestone. Do not start APK packaging during current gameplay/system work.
+
+## Working and collaboration rules
+
+- The user is the creative director but expects the assistant to make sensible implementation decisions independently. Avoid repeatedly asking for approval on small details.
+- Do not restart or replace the project when the task is to continue it. Reconcile with current code and preserve working systems.
+- Prefer coherent, tested systems and meaningful gameplay over shallow placeholder screens or inflated feature counts.
+- Do not claim a feature is complete because a button or mock screen exists. Verify interaction, persistence, consequences and tests.
+- Never claim CI, build, playtest, APK, device performance or playtime success without direct evidence from the current run.
+- Do not modify, remove or overwrite unrelated user work. Do not erase existing master-plan material when updating it; add dated status and correct only what is demonstrably outdated.
+- Keep code, design canon, implementation status and future proposals distinct.
+
+## Required close-out / handoff update
+
+After each meaningful implementation task:
+
+1. Run the relevant tests and the full repository verification workflow where possible.
+2. Record the exact commit/PR, files changed, tests run and results in `docs/CHATGPT-HANDOFF.md`.
+3. Update the current task and next action there. Do not leave a completed task listed as pending.
+4. Record any new canon or technical decisions in their owning documentation as well as the handoff.
+5. State what is merged versus only on a branch/open PR.
+6. Leave the repository in a state where another assistant can continue without needing the previous chat.
+
+The handoff must stay concise enough to scan but specific enough to resume work. Always refresh it from the repository before trusting it.

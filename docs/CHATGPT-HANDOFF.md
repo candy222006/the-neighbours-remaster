@@ -1,0 +1,155 @@
+# THE NEIGHBOURS — ChatGPT Project Handoff
+
+**Last audited:** 26 December 2026  
+**Repository:** `candy222006/the-neighbours-remaster`  
+**Primary branch:** `main`  
+**Working branch for current repair + handoff docs:** `chore/project-handoff-and-ci-repair`  
+**Pull request:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (open; not merged)
+
+> This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
+
+## 1. What to read first in a fresh chat
+
+1. `AGENTS.md` — required assistant workflow and non-negotiable rules.
+2. This file — current state, blocker and exact next task.
+3. `README.md` and `docs/DEVELOPMENT-ROADMAP.md` — project overview and live implementation roadmap.
+4. Relevant design references:
+   - `docs/GAME-DESIGN.md`
+   - `docs/WORLD-BIBLE.md`
+   - `docs/CHARACTER-BIBLE.md`
+   - `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`
+   - `docs/INTERACTIVE-WORLD-ARCHITECTURE.md`
+   - chapter-specific story/implementation specs.
+5. Inspect current `main`, open PRs, latest Actions run and the source/tests for the next task. Do not assume the state below is still current without checking.
+
+## 2. Project identity — do not regress
+
+- Android-first, portrait-friendly, offline-capable 2D visual novel + life simulation + relationship drama.
+- First-person Candy POV; no third-person Candy portrait/avatar.
+- Stack: Vite, TypeScript, DOM/CSS, browser-native APIs and Anime.js 4.5.0.
+- The old 3D/Three.js prototype direction was abandoned. Do not reintroduce 3D free-roam.
+- Browser build is the development/test surface. Android WebView is intended; packaging and real-device validation are final-stage work.
+- Current daily simulation uses morning, afternoon, evening and night periods, authored NPC schedules and time-cost actions. It is not continuous real-time simulation.
+- Offline capability is a core requirement.
+
+## 3. Canon anchors
+
+- Candy: male, 20, 5'9", first-person protagonist, from a financially comfortable Bengaluru family.
+- Candy is staying in his paternal grandparents' existing home/property. The property belongs to Srinivasa Rao and Saraswathi Rao, not Candy or his parents.
+- The six principal homes are exactly:
+  1. Paternal grandparents' existing home.
+  2. Ananya Rao's home.
+  3. Devika Menon's home.
+  4. Meera Iyer's home.
+  5. Shetty family home.
+  6. Nayak family home.
+- Current principal character ages: Ananya 34, Devika 34, Meera 28.
+- New Shetty household: Kiran 46, Deepa 43, Isha 19, Kabir 7.
+- New Nayak household: Sandeep 48, Kavitha 45, Rohan 20, Tara 18.
+- Isha and Tara are friendship-only in the current build. Do not add romance routes or romantic flags.
+- Preserve all further character histories, personalities, relationships and setting canon from the owning bibles and approved master plan. Do not compress those documents into this handoff.
+
+## 4. Current implementation baseline (last inspected main)
+
+Last known main SHA at the start of this work: `50ff9a555e68df96ce2c53453cceae6b78ab71af`. Refresh this value after merge.
+
+Implemented or partially implemented foundations include:
+
+- Seven-day Chapter One / Week One story expansion and first integrated arrival cinematic.
+- Calendar and four daily periods; authored NPC availability; travel between registered locations; deterministic in-game seasonal weather and town events.
+- Five local save slots, autosave, migration support (save schema version 9 at last audit), per-slot read tracking and dialogue speed/skip preferences.
+- Wallet, inventory/bag and transaction history.
+- Journal/history with story, conversations, activities, discoveries, purchases and festival outcomes.
+- Daily/personal/festival activities and a first typed invitation/objective loop: Ananya's private message → accept/decline/undecided → My Plans → date-gated Saturday lane clean-up → journal and outcome flags.
+- Town map/location registry and first-version enterable loops for Ravi Stores, Old Junction tea stall, Kavya's Bakery, Sahana Pharmacy, morning market and The Corner Café.
+- Four-room grandparents' home explorer (living room, kitchen, veranda, Candy's bedroom), touch hotspots, object inspection/discovery and time-cost actions.
+- In-world phone: group messages, private neighbour threads, neighbourhood feed/reactions, contacts, calendar, notifications, camera, saved gallery and first My Plans view.
+- In-world bedroom computer: projects workspace, offline browser/reference articles, story-unlocked local files, games entry point and persistent Notes.
+- Pure contextual-action engine with requirements, costs, effects, repeat policies and atomic validation; not all screens have migrated to it.
+- Deterministic cutscene state reducer/playback controller; first skippable arrival cinematic; portrait/expression metadata, blink and entrance-motion foundations.
+- Neighbour-home registry and visit lifecycle foundation: entry, room navigation, access checks, hotspot actions, per-day action limits and serialisable visit snapshot. Full integration/content remains incomplete.
+
+Use current source and roadmap for exact details. This list is a compact orientation, not a complete inventory.
+
+## 5. Current blocker — first task
+
+### Latest known CI failure
+
+Workflow: **Verify game**  
+Run ID: `51850768172` (run number 596)  
+Commit: `50ff9a555e68df96ce2c53453cceae6b78ab71af`  
+Result: failed during `npm test`; type-check/build step was skipped.
+
+Test summary: 136 tests total, 134 passed, 2 failed:
+- `tests/neighbour-home-visits.test.mjs`
+- `tests/neighbour-homes.test.mjs`
+
+Root cause identified from the job logs: `src/world/neighbour-homes.ts` contains straight apostrophes inside single-quoted strings (including `family's` and `children's`), which terminate the string and make generated JavaScript invalid. The two tests import/transpile that module, so both fail with syntax errors.
+
+### Repair already made on the current working branch
+
+On `chore/project-handoff-and-ci-repair`:
+- Commit `eff770a0254943aa60086230514a15075b0b7f06` corrected the two `family's` string literals.
+- The next CI run exposed a third invalid literal, `The children's things`; commit `c27f57954f5ede5f3f1514cdc487838ed0d46be2` corrected it.
+- A source scan now finds no straight apostrophe embedded in single-quoted text in this module; remaining apostrophes occur inside double-quoted or template strings.
+
+These are targeted syntax corrections; no home content or canon was removed.
+
+The next CI attempt passed `tests/neighbour-homes.test.mjs` but still failed `tests/neighbour-home-visits.test.mjs`. The remaining issue was the test harness: `encodeURIComponent` leaves apostrophes unescaped, so embedding a nested `data:text/javascript` URL inside a quoted import breaks when the source contains apostrophes in double-quoted/template strings. Both neighbour-home test modules now build their temporary module URLs with base64 (`data:text/javascript;base64,...`) to avoid nested quoting/encoding corruption. Commits: `e59ba5de3f6a1bdece223af91e7f0e4d5e9aef4a` and `b78459f443b1a97609fbe8c82e3845c2fa090d50`.
+
+### Immediate next action
+
+1. Re-read the changed source from the working branch and inspect the diff.
+2. Check the newest GitHub Actions run for PR #30. Earlier runs exposed both invalid source apostrophes and the nested data-URL quoting issue; both have now been addressed.
+3. Confirm both neighbour-home test modules pass, along with the complete test suite.
+4. If tests pass, confirm `npm run build` completes in the same workflow.
+5. If another failure appears, diagnose it from the actual log and fix only the root cause.
+6. Update this handoff with the newest commit, PR and verified result. Do not mark the repair complete until CI is green.
+
+## 6. Next substantive development task after CI is green
+
+**Reconcile the neighbour-home registry with the six-house canon.**
+
+At the last main-branch inspection, `src/world/neighbour-homes.ts` had:
+- Ananya's authored multi-room home.
+- Minimal entry-only foundations for Meera and Devika.
+- Three generic placeholders: `neighbour-home-04`, `-05`, `-06`.
+
+The grandparents' home is implemented separately as a town location/home explorer, so the registry currently does not represent the six principal homes as one coherent set. The Shetty and Nayak households are not yet integrated into this registry.
+
+Required design outcome:
+- Exactly six principal homes, including the grandparents' existing home.
+- Keep Ananya, Devika and Meera as distinct existing homes.
+- Replace the extra generic placeholders with Shetty and Nayak homes.
+- Do not create a seventh principal household.
+- Do not treat the grandparents' home as owned by Candy.
+- Update typed IDs, content registry, tests and any references/consumers atomically.
+- Add resident/household data only where its source of truth belongs; do not duplicate schedules or relationship state inside the home-content registry.
+- Do not falsely imply all homes are fully explorable just because registry entries exist. Author meaningful room/access/hotspot foundations and tests proportionate to the milestone.
+- Keep the new eight characters friendship/social content as specified; no romance flags for Isha or Tara.
+
+Before editing, search all uses of `NeighbourHouseId`, home IDs, the six-home assumptions, map/place registries, visit lifecycle and save references. Check open PR #26 for overlap/conflicts before choosing integration strategy.
+
+## 7. Pull requests and branches — last checked
+
+Open PRs at last audit:
+- PR #26 — `Add Ananya’s enterable six-room home`, branch `feat/ananya-enterable-home-v2`, base `main`. Not merged at last check; inspect its latest state and diff before touching overlapping files.
+- Draft PR #1 — `Add environment continuity and asset production records`, branch `art/environment-continuity`. Not merged at last check; asset hold still applies.
+
+PRs #27, #28 and #29 were previously reported merged into main. Reconfirm against current GitHub state.
+
+## 8. Asset hold and Android boundary
+
+- The user is generating one master portrait for each of the eight new Shetty/Nayak residents.
+- Do not inspect, modify, generate, review or integrate any user-uploaded art until the user explicitly confirms the upload batch is complete and lifts the hold.
+- Full expression/pose/outfit asset packs for the new residents are deferred.
+- Do not start Android APK packaging. The wrapper exists on a separate branch but is not the current priority.
+
+## 9. Collaboration expectations
+
+- Continue autonomously; do not pause for approval on routine implementation decisions.
+- Avoid asking the user to repeat established canon or re-explain prior work.
+- Do not restart from scratch or replace working systems unnecessarily.
+- Be honest about what is merged, what is pending, what was tested and what was not.
+- Keep the quality bar high: consistent, polished, coherent, carefully tested work; never claim superiority or completion without evidence.
+- When a task is done, update this handoff and the owning docs so a fresh conversation can resume directly.
