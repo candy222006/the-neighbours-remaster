@@ -10,9 +10,17 @@ export type NeighbourHouseId =
   | 'ananya-home'
   | 'meera-home'
   | 'devika-home'
-  | 'neighbour-home-04'
-  | 'neighbour-home-05'
-  | 'neighbour-home-06';
+  | 'shetty-home'
+  | 'nayak-home';
+
+export type NeighbourHouseholdId =
+  | 'rao-ananya'
+  | 'iyer-meera'
+  | 'menon-devika'
+  | 'shetty'
+  | 'nayak';
+
+export type PrincipalHouseId = 'grandparents-home' | NeighbourHouseId;
 
 export type NeighbourRoomId = string;
 
@@ -46,7 +54,7 @@ export type NeighbourHomeRoom = {
 
 export type NeighbourHome = {
   id: NeighbourHouseId;
-  residentId: string | null;
+  householdId: NeighbourHouseholdId;
   displayName: string;
   architecturalNote: string;
   rooms: NeighbourHomeRoom[];
@@ -56,7 +64,7 @@ export type NeighbourHome = {
 
 const ananyaHome: NeighbourHome = {
   id: 'ananya-home',
-  residentId: 'ananya',
+  householdId: 'rao-ananya',
   displayName: "Ananya's home",
   architecturalNote:
     'A spacious, lived-in family home with a welcoming front veranda, connected shared rooms and a quieter upstairs work area. It should feel cared for rather than showroom-perfect; family life leaves small traces everywhere.',
@@ -240,70 +248,290 @@ const ananyaHome: NeighbourHome = {
   ]
 };
 
-const reservedHomes: NeighbourHome[] = [
+function hotspot(
+  id: string,
+  label: string,
+  description: string,
+  actions: NeighbourHomeAction[]
+): NeighbourHomeHotspot {
+  return { id, label, description, actions };
+}
+
+function room(
+  id: string,
+  title: string,
+  access: NeighbourHomeRoom['access'],
+  description: string,
+  hotspots: NeighbourHomeHotspot[]
+): NeighbourHomeRoom {
+  return { id, title, access, description, hotspots };
+}
+
+const meeraHome: NeighbourHome = {
+  id: 'meera-home',
+  householdId: 'iyer-meera',
+  displayName: "Meera's home",
+  architecturalNote:
+    'A relaxed, light-filled home shaped by Meera’s photography. Plants, prints, books and camera equipment sit naturally among ordinary household things. It feels creative without being staged as an art studio.',
+  arrivalRoomId: 'living-room',
+  rooms: [
+    room('living-room', 'Living room', 'guest',
+      'The main room is open and informal. A few framed photographs catch the light, plants soften the corners, and the furniture looks chosen for comfort rather than display.',
+      [
+        hotspot('photo-wall', 'The photographs', 'A changing collection of Meera’s own photographs: street details, people, weather and small things most visitors might walk past.', ['look', 'browse']),
+        hotspot('camera-bag', 'The camera bag', 'A well-used camera bag rests beside the low table. Its straps are softened from being carried around town.', ['look']),
+        hotspot('living-sofa', 'The sofa', 'A comfortable place to sit while Meera talks through whatever she has been photographing lately.', ['sit', 'talk'])
+      ]),
+    room('workroom', 'Photography workspace', 'invitation',
+      'A practical work area with a computer, editing references, memory-card cases and prints in different stages of selection. The room is busy, but everything has a place Meera can find again.',
+      [
+        hotspot('editing-desk', 'The editing desk', 'A screen, notebook and a few marked prints show the patient work that happens after a photograph is taken.', ['look', 'browse']),
+        hotspot('print-rack', 'The print rack', 'Small prints are clipped in loose groups. Some are finished; others are being compared for tone and framing.', ['browse', 'look'])
+      ]),
+    room('kitchen', 'Kitchen', 'invitation',
+      'A compact, lived-in kitchen with a few plants near the window and the easy signs of someone who works irregular hours but still makes time to eat at home.',
+      [
+        hotspot('kitchen-counter', 'The counter', 'A clear patch of counter sits beside a few everyday ingredients and a mug left to dry.', ['look', 'help']),
+        hotspot('fridge-notes', 'The notes on the fridge', 'A couple of reminders and a small photo are held in place by mismatched magnets.', ['look'])
+      ]),
+    room('balcony', 'Balcony garden', 'invitation',
+      'The balcony catches good natural light for much of the day. Pots of green plants sit beside a small chair, and the view offers a quiet angle over the lane.',
+      [
+        hotspot('balcony-plants', 'The plants', 'The pots are arranged to make use of the light. A few leaves have been turned towards the open side.', ['look', 'help']),
+        hotspot('balcony-chair', 'The chair', 'A simple chair faces the brighter side of the balcony. It is one of Meera’s favourite places to wait for the right light.', ['sit'])
+      ])
+  ]
+};
+
+const devikaHome: NeighbourHome = {
+  id: 'devika-home',
+  householdId: 'menon-devika',
+  displayName: "Devika's home",
+  architecturalNote:
+    'A composed, carefully maintained home with books, restrained colours and a balcony garden. The rooms feel private and considered rather than formal or cold.',
+  arrivalRoomId: 'living-room',
+  rooms: [
+    room('living-room', 'Living room and library', 'guest',
+      'The room is quiet and orderly. Books occupy a full wall, while a few personal objects and a comfortable chair keep the space from feeling like a waiting room.',
+      [
+        hotspot('library-shelves', 'The bookshelves', 'Legal references sit alongside novels, essays and books that have clearly been read more than once.', ['look', 'browse']),
+        hotspot('reading-chair', 'The reading chair', 'A neatly placed throw rests over the arm. The chair is angled towards the light rather than the television.', ['sit']),
+        hotspot('framed-print', 'The framed print', 'A restrained print hangs above a low cabinet. Its placement feels deliberate, not decorative for its own sake.', ['look'])
+      ]),
+    room('dining-area', 'Dining area', 'invitation',
+      'A small dining space connects the kitchen to the living room. It is arranged for everyday use and kept clear enough to work without fuss.',
+      [
+        hotspot('dining-table', 'The dining table', 'The table is set for one or two people, with a folder and a coaster placed neatly to one side.', ['look', 'sit']),
+        hotspot('tea-tray', 'The tea tray', 'A simple tray and cups are ready for a quiet break between calls.', ['look', 'help'])
+      ]),
+    room('study', 'Study', 'family-only',
+      'A private workroom with a desk, closed storage and shelves of professional material. Personal papers remain private; the room should communicate her work without inviting the player to inspect confidential documents.',
+      [
+        hotspot('study-books', 'The reference shelves', 'A few general reference books and notebooks are visible, while client files remain put away.', ['look']),
+        hotspot('study-window', 'The study window', 'The window looks towards the trees. The room is quiet enough to work without shutting the world out completely.', ['look'])
+      ]),
+    room('balcony-garden', 'Balcony garden', 'invitation',
+      'A carefully tended balcony garden gives the home a softer edge. The plants are arranged with a clear sense of order, but not so precisely that the space feels untouchable.',
+      [
+        hotspot('balcony-planters', 'The planters', 'The leaves are healthy and neatly tended. A small watering can is kept within easy reach.', ['look', 'help']),
+        hotspot('balcony-seat', 'The balcony chair', 'A quiet seat faces the greenery beyond the neighbouring roofs.', ['sit'])
+      ])
+  ]
+};
+
+const shettyHome: NeighbourHome = {
+  id: 'shetty-home',
+  householdId: 'shetty',
+  displayName: 'The Shetty family home',
+  architecturalNote:
+    'A practical, welcoming family home with a cared-for veranda, shared living spaces and a garden that shows signs of both gardening and children at play. It is organised without feeling overly strict.',
+  arrivalRoomId: 'front-veranda',
+  rooms: [
+    room('front-veranda', 'Front veranda', 'guest',
+      'The veranda is shaded and open to the lane. A few plants soften the entrance, while shoes near the door make it clear this is a busy family home.',
+      [
+        hotspot('veranda-plants', 'Deepa’s plants', 'The pots are healthy and varied, with a few new shoots that look recently tended.', ['look', 'help']),
+        hotspot('shoe-rack', 'The shoe rack', 'Several pairs are lined up with varying degrees of care. One small pair has been left at an angle.', ['look']),
+        hotspot('front-door', 'The front door', 'The main entrance. A visit depends on whether the family is free, not simply on whether someone answers.', ['knock', 'leave'])
+      ]),
+    room('living-room', 'Living room', 'guest',
+      'A comfortable shared room with family photographs, a practical sofa and a low shelf that Kabir seems to regard as an extension of his play area.',
+      [
+        hotspot('family-photographs', 'Family photographs', 'The photographs show ordinary family occasions and a few trips. They make the household feel close without turning the room into a display.', ['look']),
+        hotspot('game-shelf', 'The game shelf', 'Board games and a few half-finished puzzles share the shelf with books and everyday objects.', ['browse', 'play']),
+        hotspot('living-sofa', 'The sofa', 'A natural place to sit and talk when Kiran and Deepa have a moment between responsibilities.', ['sit', 'talk'])
+      ]),
+    room('kitchen', 'Kitchen and dining area', 'invitation',
+      'The kitchen opens into the dining area. It is organised for a household with different schedules, school mornings and meals that rarely happen at exactly the same time.',
+      [
+        hotspot('dining-table', 'The dining table', 'A sturdy table carries the small evidence of a family day: a school notice, a water bottle and a folded newspaper.', ['look', 'sit']),
+        hotspot('kitchen-counter', 'The kitchen counter', 'The counter is ready for the next small task. Deepa keeps the useful things close at hand.', ['look', 'help'])
+      ]),
+    room('family-room', 'Family activity room', 'invitation',
+      'A flexible room where Isha can work on visual projects and Kabir can spread out toys or building pieces. Their activities overlap without making the room feel like it belongs to only one person.',
+      [
+        hotspot('isha-design-board', 'Isha’s design board', 'A few visual references, colour studies and photographs are pinned together. It looks like an evolving project, not a finished presentation.', ['look', 'browse']),
+        hotspot('kabir-builds', 'Kabir’s building pieces', 'A small construction has been left mid-project. It is clearly important to its creator and may be rebuilt differently next time.', ['look', 'play']),
+        hotspot('shared-books', 'The shared books', 'A mixture of picture books, school reading and magazines sits within easy reach.', ['browse', 'look'])
+      ]),
+    room('back-garden', 'Back garden', 'invitation',
+      'The garden is used by the whole family. There is room for a little play, a few plants to tend and a shaded spot where adults can talk while keeping an eye on the children.',
+      [
+        hotspot('garden-play-space', 'The play space', 'A ball and a few outdoor toys have been left near the open patch of ground.', ['look', 'play']),
+        hotspot('garden-seat', 'The shaded seat', 'A simple seat rests near the plants, far enough from the play area for a conversation.', ['sit']),
+        hotspot('garden-plants', 'The garden plants', 'Deepa’s gardening is visible in the healthy leaves and the neat edges around the pots.', ['look', 'help'])
+      ])
+  ]
+};
+
+const nayakHome: NeighbourHome = {
+  id: 'nayak-home',
+  householdId: 'nayak',
+  displayName: 'The Nayak family home',
+  architecturalNote:
+    'A sociable, comfortable home with a practical family layout, a lived-in shared room and a green outdoor corner. It feels welcoming without being noisy or constantly busy.',
+  arrivalRoomId: 'front-veranda',
+  rooms: [
+    room('front-veranda', 'Front veranda', 'guest',
+      'The veranda opens towards the lane and has enough space for a short conversation before anyone steps inside. Plants and a small bird feeder bring a little movement to the entrance.',
+      [
+        hotspot('veranda-planters', 'The planters', 'A few hardy plants are arranged where they catch the morning light.', ['look', 'help']),
+        hotspot('bird-feeder', 'The bird feeder', 'A small feeder hangs near the edge of the veranda. It is kept clean and filled when someone remembers.', ['look']),
+        hotspot('front-door', 'The front door', 'A straightforward entrance to a family home. The household may be occupied even when someone is at home.', ['knock', 'leave'])
+      ]),
+    room('living-room', 'Living room', 'guest',
+      'A relaxed shared space where family members can read, listen to music or talk without needing to make an occasion of it.',
+      [
+        hotspot('music-shelf', 'The music shelf', 'A small collection of speakers, albums and everyday devices reflects different tastes in the household.', ['look', 'browse']),
+        hotspot('board-games', 'The board games', 'A few games are stacked within reach. Some have been played often enough for the boxes to show it.', ['browse', 'play']),
+        hotspot('living-sofa', 'The sofa', 'A comfortable seat with a clear view of the garden side of the house.', ['sit', 'talk'])
+      ]),
+    room('study', 'Study and work corner', 'invitation',
+      'A shared work area used for school preparation, business paperwork and the occasional quiet stretch of reading. It is practical rather than formal.',
+      [
+        hotspot('study-desk', 'The work desk', 'A clear desk surface sits beside a small stack of papers waiting to be sorted.', ['look', 'help']),
+        hotspot('science-books', 'The books', 'Biology and nature books sit beside general reading and a few notebooks.', ['look', 'browse'])
+      ]),
+    room('kitchen', 'Kitchen and dining area', 'invitation',
+      'A warm, functional kitchen connected to the dining space. The room is set up for shared meals and the different routines of a working family.',
+      [
+        hotspot('dining-table', 'The dining table', 'A sturdy table is ready for an ordinary family meal, with enough space for everyone to sit together.', ['look', 'sit']),
+        hotspot('kitchen-counter', 'The kitchen counter', 'The counter is organised for everyday cooking and household tasks.', ['look', 'help'])
+      ]),
+    room('back-garden', 'Back garden', 'invitation',
+      'A green outdoor corner with enough room to sit, water the plants or spend a little time away from the day’s noise.',
+      [
+        hotspot('garden-plants', 'The garden plants', 'The plants are arranged for easy care, with a few pots showing new growth.', ['look', 'help']),
+        hotspot('garden-seat', 'The garden seat', 'A shaded place to sit and talk without needing to plan anything elaborate.', ['sit', 'talk'])
+      ])
+  ]
+};
+
+const authoredNeighbourHomes: NeighbourHome[] = [meeraHome, devikaHome, shettyHome, nayakHome];
+
+export const NEIGHBOUR_HOMES: NeighbourHome[] = [ananyaHome, ...authoredNeighbourHomes];
+
+export type PrincipalHouse = {
+  id: PrincipalHouseId;
+  householdId: string;
+  displayName: string;
+  residentIds: string[];
+  interior:
+    | { source: 'home-rooms' }
+    | { source: 'neighbour-homes'; homeId: NeighbourHouseId };
+};
+
+/**
+ * Canonical directory of the six principal neighbourhood houses.
+ * The grandparents' interior remains authored in home-rooms.ts; the five
+ * neighbour interiors are authored in this module.
+ */
+export const PRINCIPAL_HOUSES: PrincipalHouse[] = [
   {
-    id: 'meera-home',
-    residentId: 'meera',
-    displayName: "Meera's home",
-    architecturalNote:
-      'A relaxed, creative home with plants, photographs, books and a practical workspace. Its room plan should support Meera’s freelance photography and spontaneous way of living.',
-    arrivalRoomId: 'entry',
-    rooms: [
-      {
-        id: 'entry',
-        title: 'Entry',
-        access: 'guest',
-        description: 'The welcoming threshold into Meera’s home.',
-        hotspots: [{ id: 'entry-details', label: 'The entryway', description: 'A first impression shaped by photographs and everyday objects.', actions: ['look'] }]
-      }
-    ]
+    id: 'grandparents-home',
+    householdId: 'rao-grandparents',
+    displayName: 'Srinivasa Rao and Saraswathi Rao’s home',
+    residentIds: ['ajja', 'ajji'],
+    interior: { source: 'home-rooms' }
+  },
+  {
+    id: 'ananya-home',
+    householdId: 'rao-ananya',
+    displayName: 'Ananya Rao’s home',
+    residentIds: ['ananya'],
+    interior: { source: 'neighbour-homes', homeId: 'ananya-home' }
   },
   {
     id: 'devika-home',
-    residentId: 'devika',
-    displayName: "Devika's home",
-    architecturalNote:
-      'A refined, organised home with a calm atmosphere and deliberate personal details. It should feel private and composed without becoming cold.',
-    arrivalRoomId: 'entry',
-    rooms: [
-      {
-        id: 'entry',
-        title: 'Entry',
-        access: 'guest',
-        description: 'A composed threshold that reflects Devika’s preference for order and privacy.',
-        hotspots: [{ id: 'entry-details', label: 'The entryway', description: 'A restrained arrangement of personal details.', actions: ['look'] }]
-      }
-    ]
+    householdId: 'menon-devika',
+    displayName: 'Devika Menon’s home',
+    residentIds: ['devika'],
+    interior: { source: 'neighbour-homes', homeId: 'devika-home' }
   },
-  ...(['neighbour-home-04', 'neighbour-home-05', 'neighbour-home-06'] as const).map((id, index): NeighbourHome => ({
-    id,
-    residentId: null,
-    displayName: `Neighbour's home ${index + 4}`,
-    architecturalNote: 'Reserved for a distinct resident and household design. Do not populate until character canon defines the occupants.',
-    arrivalRoomId: 'entry',
-    rooms: [
-      {
-        id: 'entry',
-        title: 'Entry',
-        access: 'guest',
-        description: 'A placeholder entry point; resident identity and interior details are intentionally undefined.',
-        hotspots: []
-      }
-    ]
-  }))
+  {
+    id: 'meera-home',
+    householdId: 'iyer-meera',
+    displayName: 'Meera Iyer’s home',
+    residentIds: ['meera'],
+    interior: { source: 'neighbour-homes', homeId: 'meera-home' }
+  },
+  {
+    id: 'shetty-home',
+    householdId: 'shetty',
+    displayName: 'The Shetty family home',
+    residentIds: ['kiran-shetty', 'deepa-shetty', 'isha-shetty', 'kabir-shetty'],
+    interior: { source: 'neighbour-homes', homeId: 'shetty-home' }
+  },
+  {
+    id: 'nayak-home',
+    householdId: 'nayak',
+    displayName: 'The Nayak family home',
+    residentIds: ['sandeep-nayak', 'kavitha-nayak', 'rohan-nayak', 'tara-nayak'],
+    interior: { source: 'neighbour-homes', homeId: 'nayak-home' }
+  }
 ];
 
-export const NEIGHBOUR_HOMES: NeighbourHome[] = [ananyaHome, ...reservedHomes];
+export function getPrincipalHouse(id: PrincipalHouseId): PrincipalHouse | undefined {
+  return PRINCIPAL_HOUSES.find(house => house.id === id);
+}
 
-export function getNeighbourHome(id: NeighbourHouseId): NeighbourHome {
-  return NEIGHBOUR_HOMES.find(home => home.id === id) ?? NEIGHBOUR_HOMES[0];
+export function validatePrincipalHouses(houses: PrincipalHouse[] = PRINCIPAL_HOUSES): string[] {
+  const errors: string[] = [];
+  const houseIds = new Set<string>();
+  const residentIds = new Set<string>();
+
+  if (houses.length !== 6) errors.push(`Expected exactly six principal houses; found ${houses.length}`);
+
+  for (const house of houses) {
+    if (houseIds.has(house.id)) errors.push(`Duplicate principal house id: ${house.id}`);
+    houseIds.add(house.id);
+    if (house.residentIds.length === 0) errors.push(`${house.id}: no residents are registered`);
+
+    for (const residentId of house.residentIds) {
+      if (residentIds.has(residentId)) errors.push(`Resident belongs to more than one principal house: ${residentId}`);
+      residentIds.add(residentId);
+    }
+
+    if (house.interior.source === 'neighbour-homes') {
+      if (house.interior.homeId !== house.id) errors.push(`${house.id}: interior points to a different neighbour home`);
+      if (!getNeighbourHome(house.interior.homeId)) errors.push(`${house.id}: neighbour-home interior is missing`);
+    } else if (house.id !== 'grandparents-home') {
+      errors.push(`${house.id}: only the grandparents' home can use the home-rooms registry`);
+    }
+  }
+
+  return errors;
+}
+
+export function getNeighbourHome(id: NeighbourHouseId): NeighbourHome | undefined {
+  return NEIGHBOUR_HOMES.find(home => home.id === id);
 }
 
 export function getNeighbourRoom(
   homeId: NeighbourHouseId,
   roomId: NeighbourRoomId
 ): NeighbourHomeRoom | undefined {
-  return getNeighbourHome(homeId).rooms.find(room => room.id === roomId);
+  return getNeighbourHome(homeId)?.rooms.find(room => room.id === roomId);
 }
 
 /**
@@ -326,6 +554,8 @@ export function validateNeighbourHomes(homes: NeighbourHome[] = NEIGHBOUR_HOMES)
 
   for (const home of homes) {
     if (homeIds.has(home.id)) errors.push(`Duplicate home id: ${home.id}`);
+    if (!home.householdId) errors.push(`${home.id}: household id is missing`);
+    if (home.rooms.length === 0) errors.push(`${home.id}: no rooms are authored`);
     homeIds.add(home.id);
 
     const roomIds = new Set<string>();

@@ -4,6 +4,7 @@
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
 **Latest main revision audited:** `8c54ea61786afaee8a8e9dfa269e00134706c600` (includes the final handoff status refresh)  
+**Current working branch:** `feat/six-house-neighbourhood-foundation` (six-house content/canon work in progress; not yet merged)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 
 > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
@@ -107,9 +108,20 @@ The next CI attempt passed `tests/neighbour-homes.test.mjs` but still failed `te
 
 The push-triggered verification for the handoff-status refresh commit `8c54ea61786afaee8a8e9dfa269e00134706c600` also completed successfully: run `51854716194` — success.
 
-## 6. Next substantive development task — current priority
+## 6. Current development task — six-house foundation
 
 **Reconcile and integrate the neighbour-home system with the six-house canon and current runtime.**
+
+### Work in progress on `feat/six-house-neighbourhood-foundation`
+
+- Replaced the three generic home placeholders with authored Meera, Devika, Shetty and Nayak home content; preserved Ananya’s existing seven-room home.
+- Reduced the neighbour-home content registry to exactly five neighbour homes; added `PRINCIPAL_HOUSES` as the canonical six-house directory, including the grandparents’ home whose interior remains in `home-rooms.ts`.
+- Added household IDs and resident IDs to the principal-house directory; added safe unknown-home handling to the visit lifecycle.
+- Added the Shetty and Nayak household profiles and relationship boundaries to `docs/CHARACTER-BIBLE.md`.
+- Updated the development roadmap and interactive-world architecture to distinguish authored content/visit foundations from the not-yet-integrated playable UI.
+- Added tests for the exact six-house list, the five neighbour homes, all eight new resident IDs, unknown-home handling and starting visits at the Shetty/Nayak homes.
+
+This work is on the branch and must not be described as merged until its PR is merged and CI passes.
 
 At the last main-branch inspection, `src/world/neighbour-homes.ts` had:
 - Ananya's authored multi-room home.

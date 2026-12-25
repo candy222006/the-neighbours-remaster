@@ -23,7 +23,7 @@ export type NeighbourHomeAccess = {
 
 export type NeighbourHomeResult =
   | { ok: true; state: NeighbourHomeVisit; hotspot?: NeighbourHomeHotspot; action?: NeighbourHomeAction }
-  | { ok: false; state: NeighbourHomeVisit | null; reason: 'not-visiting' | 'unknown-room' | 'room-locked' | 'unknown-hotspot' | 'action-unavailable' | 'already-done' | 'wrong-house' };
+  | { ok: false; state: NeighbourHomeVisit | null; reason: 'not-visiting' | 'unknown-home' | 'unknown-room' | 'room-locked' | 'unknown-hotspot' | 'action-unavailable' | 'already-done' | 'wrong-house' };
 
 export function beginNeighbourHomeVisit(
   homeId: NeighbourHouseId,
@@ -32,6 +32,7 @@ export function beginNeighbourHomeVisit(
   previousVisitNumber = 0
 ): NeighbourHomeResult {
   const home = getNeighbourHome(homeId);
+  if (!home) return { ok: false, state: null, reason: 'unknown-home' };
   const room = getNeighbourRoom(homeId, home.arrivalRoomId);
   if (!room) return { ok: false, state: null, reason: 'unknown-room' };
   if (!canEnterNeighbourRoom(room, access)) return { ok: false, state: null, reason: 'room-locked' };
@@ -54,6 +55,7 @@ export function moveWithinNeighbourHome(
   access: NeighbourHomeAccess
 ): NeighbourHomeResult {
   if (!state) return { ok: false, state: null, reason: 'not-visiting' };
+  if (!getNeighbourHome(state.homeId)) return { ok: false, state, reason: 'unknown-home' };
   const target = getNeighbourRoom(state.homeId, targetRoomId);
   if (!target) return { ok: false, state, reason: 'unknown-room' };
   if (!canEnterNeighbourRoom(target, access)) return { ok: false, state, reason: 'room-locked' };
@@ -67,6 +69,7 @@ export function performNeighbourHomeAction(
   action: NeighbourHomeAction
 ): NeighbourHomeResult {
   if (!state) return { ok: false, state: null, reason: 'not-visiting' };
+  if (!getNeighbourHome(state.homeId)) return { ok: false, state, reason: 'unknown-home' };
   if (roomId !== state.roomId) return { ok: false, state, reason: 'wrong-house' };
 
   const room = getNeighbourRoom(state.homeId, roomId);

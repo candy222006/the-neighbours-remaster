@@ -9,15 +9,32 @@ const javascript = ts.transpileModule(source, {
 }).outputText;
 const homes = await import('data:text/javascript;base64,' + Buffer.from(javascript, 'utf8').toString('base64'));
 
-test('the six-house registry preserves the three established residents and reserves undefined homes', () => {
+test('the neighbour-home registry contains the five real neighbour households and no placeholders', () => {
   assert.deepEqual(
     homes.NEIGHBOUR_HOMES.map(home => home.id),
-    ['ananya-home', 'meera-home', 'devika-home', 'neighbour-home-04', 'neighbour-home-05', 'neighbour-home-06']
+    ['ananya-home', 'meera-home', 'devika-home', 'shetty-home', 'nayak-home']
   );
-  assert.equal(homes.getNeighbourHome('ananya-home').residentId, 'ananya');
-  assert.equal(homes.getNeighbourHome('meera-home').residentId, 'meera');
-  assert.equal(homes.getNeighbourHome('devika-home').residentId, 'devika');
-  assert.equal(homes.NEIGHBOUR_HOMES.filter(home => home.residentId === null).length, 3);
+  assert.deepEqual(
+    homes.NEIGHBOUR_HOMES.map(home => home.householdId),
+    ['rao-ananya', 'iyer-meera', 'menon-devika', 'shetty', 'nayak']
+  );
+  assert.ok(homes.NEIGHBOUR_HOMES.every(home => home.rooms.length > 1));
+  assert.equal(homes.getNeighbourHome('unknown-home'), undefined);
+});
+
+test('the canonical principal-house directory contains exactly six homes and all household residents', () => {
+  assert.deepEqual(
+    homes.PRINCIPAL_HOUSES.map(house => house.id),
+    ['grandparents-home', 'ananya-home', 'devika-home', 'meera-home', 'shetty-home', 'nayak-home']
+  );
+  assert.deepEqual(homes.validatePrincipalHouses(), []);
+  assert.deepEqual(homes.getPrincipalHouse('shetty-home').residentIds, [
+    'kiran-shetty', 'deepa-shetty', 'isha-shetty', 'kabir-shetty'
+  ]);
+  assert.deepEqual(homes.getPrincipalHouse('nayak-home').residentIds, [
+    'sandeep-nayak', 'kavitha-nayak', 'rohan-nayak', 'tara-nayak'
+  ]);
+  assert.equal(homes.getPrincipalHouse('grandparents-home').interior.source, 'home-rooms');
 });
 
 test('Ananya’s home has a guest-facing arrival and distinct family, work and outdoor spaces', () => {
@@ -63,7 +80,7 @@ test('every house has a valid arrival room and every authored hotspot has an act
 test('content validation catches duplicate room and hotspot identifiers', () => {
   const invalid = [{
     id: 'ananya-home',
-    residentId: 'ananya',
+    householdId: 'rao-ananya',
     displayName: 'Test home',
     architecturalNote: 'Test',
     arrivalRoomId: 'entry',
