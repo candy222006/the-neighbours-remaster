@@ -308,7 +308,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-client-work": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING",
-    text: "She glances at the message preview on her phone. 'The client wants the place to look welcoming, but they keep sending examples where nobody lives there. No wires, no laundry, no people crossing the frame.' She laughs softly. 'ನಮ್ಮ ಊರು ಹಾಗೆ ಇಲ್ಲ. A real place has all those things. I can make the picture clean without pretending the town is empty.' She says the client is not difficult, exactly; they are trying to imagine what will make someone book a stay. Her job is to understand that and still make something honest. 'Sometimes the brief gets better after you ask what they actually mean.'",,
+    text: "She glances at the message preview on her phone. 'The client wants the place to look welcoming, but they keep sending examples where nobody lives there. No wires, no laundry, no people crossing the frame.' She laughs softly. 'ನಮ್ಮ ಊರು ಹಾಗೆ ಇಲ್ಲ. A real place has all those things. I can make the picture clean without pretending the town is empty.' She says the client is not difficult, exactly; they are trying to imagine what will make someone book a stay. Her job is to understand that and still make something honest. 'Sometimes the brief gets better after you ask what they actually mean.'",
     choices: [
       { label: 'Ask what she photographs when nobody is paying her.', next: 'wednesday-meera-personal-work' },
       { label: 'Ask whether she ever disagrees with a client about the final image.', next: 'wednesday-meera-personal-photo' },
@@ -317,7 +317,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-photo-eye": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING",
-    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'ನಾನು peopleನ್ನ pose ಮಾಡಿಸೋದಕ್ಕಿಂತ, ಅವರು ತಮ್ಮ ಕೆಲಸ ಮಾಡ್ತಿರೋದು capture ಮಾಡೋದು ಇಷ್ಟ.' She says a photograph can be beautiful without turning its subject into decoration. Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",,
+    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'ನಾನು peopleನ್ನ pose ಮಾಡಿಸೋದಕ್ಕಿಂತ, ಅವರು ತಮ್ಮ ಕೆಲಸ ಮಾಡ್ತಿರೋದು capture ಮಾಡೋದು ಇಷ್ಟ.' She says a photograph can be beautiful without turning its subject into decoration. Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
     choices: [
       { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo' },
       { label: 'Offer to walk a little farther while she looks for another frame.', next: 'wednesday-meera-path-walk' },
