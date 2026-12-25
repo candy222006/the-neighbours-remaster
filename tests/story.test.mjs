@@ -972,7 +972,7 @@ test('Ravi Stores connects the tested economy to purchases, wallet, inventory an
   assert.match(main, /renderStoreEconomy\(\)/);
   assert.match(main, /store-wallet/);
   assert.match(main, /store-inventory/);
-  assert.match(main, /version: 8/);
+  assert.match(main, /version: 9/);
   assert.match(main, /normalizeEconomyState\(candidate\.economy\)/);
   assert.match(main, /neighbours-remaster-save-v5/);
   assert.match(main, /store-buy-button/);
