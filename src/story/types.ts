@@ -1,6 +1,6 @@
-export type LocationId = 'home' | 'lane' | 'provision' | 'tea' | 'ananya' | 'green-path' | 'square' | 'market' | 'lake';
+export type LocationId = 'home' | 'lane' | 'provision' | 'tea' | 'ananya' | 'green-path' | 'square' | 'market' | 'lake' | 'bakery';
 
-export type BackgroundKey = 'arrival' | 'veranda' | 'living-room' | 'morning-lane' | 'shop' | 'tea-stall' | 'ananya-garden' | 'green-path' | 'town-square' | 'meera-studio' | 'market-street';
+export type BackgroundKey = 'arrival' | 'veranda' | 'living-room' | 'morning-lane' | 'shop' | 'tea-stall' | 'ananya-garden' | 'green-path' | 'town-square' | 'meera-studio' | 'market-street' | 'bakery';
 
 export type AmbientEffect = 'none' | 'breeze' | 'rain' | 'steam';
 

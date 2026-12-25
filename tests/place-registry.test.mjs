@@ -17,11 +17,11 @@ const world = await loadTypeScript('../src/world/daily-loop.ts');
 test('town registry has unique stable IDs and identifies only the two implemented interiors', () => {
   const ids = places.townLocations.map(place => place.id);
   assert.equal(new Set(ids).size, ids.length);
-  assert.deepEqual(places.getEnterableTownLocations().map(place => place.id), ['provision', 'tea']);
+  assert.deepEqual(places.getEnterableTownLocations().map(place => place.id), ['provision', 'tea', 'bakery']);
   assert.equal(places.getTownLocation('home').access, 'scene-only');
-  assert.equal(places.getTownLocation('bakery'), undefined);
+  assert.equal(places.getTownLocation('bakery').access, 'enterable');
   assert.equal(places.isKnownTownLocation('lake'), true);
-  assert.equal(places.isKnownTownLocation('bakery'), false);
+  assert.equal(places.isKnownTownLocation('bakery'), true);
 });
 
 test('every scheduled person and daily activity references a registered town location', () => {

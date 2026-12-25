@@ -1585,3 +1585,20 @@ test('bedroom computer opens a working desktop with projects, offline browser an
   assert.match(main, /computer-file-viewed:/);
   assert.match(main, /import \{ COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS \} from '\.\/world\/computer'/);
 });
+
+
+test('bakery is enterable from daily life and town map with a persistent order and collection flow', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const registry = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  assert.match(main, /id="bakery-modal"/);
+  assert.match(main, /function renderBakery\(/);
+  assert.match(main, /function finishBakeryOrder\(/);
+  assert.match(main, /function talkToKavya\(/);
+  assert.match(main, /bakery-order-pending:/);
+  assert.match(main, /bakery-order-collected:/);
+  assert.match(main, /recordExpense\(state\.economy, product\.price/);
+  assert.match(main, /result\.activity\.id === 'visit-bakery'/);
+  assert.match(main, /selectedMapLocation === 'bakery'/);
+  assert.ok(registry.includes('Kavya’s Bakery'));
+  assert.match(registry, /id: 'bakery'.*access: 'enterable'/);
+});
