@@ -3,7 +3,7 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Latest main revision audited:** `eb102d58de3114d973cd4480fa4bbba8fdc576ba` (PR #37 immediate-family story milestone merged)  
+**Latest main code revision audited:** `eb102d58de3114d973cd4480fa4bbba8fdc576ba` (PR #37 immediate-family story milestone merged; subsequent main commits update this handoff only)  
 **Merged PR:** [#31 — Replace placeholder homes with the canonical six-house neighbourhood](https://github.com/candy222006/the-neighbours-remaster/pull/31)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 **Merged PR:** [#37 — Add independent long-term stories for Lakshmi and Nandini](https://github.com/candy222006/the-neighbours-remaster/pull/37)
@@ -12,7 +12,7 @@
 
 ## Current handoff override — 26 December 2026
 
-Current main is eb102d58de3114d973cd4480fa4bbba8fdc576ba. PRs #34 (younger resident arcs), #35 (grandparent arcs), #36 (everyday social dialogue) and #37 (Lakshmi/Nandini long-term family stories) are merged. Neighbour-home runtime integration was completed by PRs #32 and #33; do not repeat the old Section 6 task. The latest immediate-family milestone is recorded in Section 13. The next recommended work is a clean-save and migrated-save browser playthrough of family-call progression and People-journal memory, followed by deeper later-week callbacks across the existing character arcs. Do not claim browser or device playtesting unless actually performed.
+Latest code main revision audited is eb102d58de3114d973cd4480fa4bbba8fdc576ba. PRs #34 (younger resident arcs), #35 (grandparent arcs), #36 (everyday social dialogue) and #37 (Lakshmi/Nandini long-term family stories) are merged. The later main commits update this handoff only; push verification run #51861873807 succeeded. Neighbour-home runtime integration was completed by PRs #32 and #33; do not repeat the old Section 6 task. The latest immediate-family milestone is recorded in Section 13. The next recommended work is a clean-save and migrated-save browser playthrough of family-call progression and People-journal memory, followed by deeper later-week callbacks across the existing character arcs. Do not claim browser or device playtesting unless actually performed.
 
 ## 1. What to read first in a fresh chat
 
@@ -282,7 +282,7 @@ Tests cover dialogue variety, callbacks, friendship-only boundaries for Isha/Tar
 **Merged PR:** [#37 — Add independent long-term stories for Lakshmi and Nandini](https://github.com/candy222006/the-neighbours-remaster/pull/37)  
 **Merge commit / audited main:** eb102d58de3114d973cd4480fa4bbba8fdc576ba  
 **Work branch:** story/lakshmi-nandini-long-arcs  
-**PR verification:** [Verify game #51861608141](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51861608141) — **177 tests passed, 0 failed**, TypeScript and production build succeeded. Post-merge main verification run #51861704554 was queued at the time of this handoff update; refresh its status before further edits.
+**PR verification:** [Verify game #51861608141](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51861608141) — **177 tests passed, 0 failed**, TypeScript and production build succeeded. Post-merge main verification run #51861704554 succeeded. The subsequent handoff-only main update at commit 2ac1f86781455dfe1d0823f4925adb8f36dfbd45 also passed push verification run #51861873807.
 
 The user explicitly corrected the story balance:
 - **Lakshmi (Amma, 48)** and **Nandini (older sister, 24)** are the two major immediate-family story characters and must receive substantial, independent storylines.
