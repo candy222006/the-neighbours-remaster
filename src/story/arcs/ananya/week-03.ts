@@ -7,17 +7,17 @@ export function getAnanyaWeekThree(c: ArcContext): AnanyaEvent | null {
 
   if (!has(f, 'ananya-ch1-w3-market-complete')) {
     if (!sceneReady(c, 3, 'THURSDAY', 'MORNING', 'market')) return null;
-    const callback = has(f, 'ananya-ch1-w2-listened')
-      ? '“I used the parents’ measurements. The path is wider where it needs to be, not everywhere just because wider sounds generous.”'
-      : has(f, 'ananya-ch1-w2-principle')
-        ? '“The tree stays. I have had three people tell me it is impractical. I have survived.”'
-        : '“The chalk test was useful. The first layout looked elegant until someone tried to turn a bicycle through it.”';
+    const scene = has(f, 'ananya-ch1-w2-curious')
+      ? 'Ananya has spread two fabric samples over the fruit stall counter, using the striped awning as a makeshift lightbox.\n\nAnanya: “You asked how I think through a design. This is the unglamorous part. The same colour looks different under this awning, in the rain and inside someone’s house.”\nYou: “You brought a client sample to buy bananas?”\nAnanya: “I brought the sample because I was already coming here. Multitasking. Very advanced.” She turns the swatch once more, then folds it carefully away.'
+      : has(f, 'ananya-ch1-w2-playful')
+        ? 'She spots you before you reach the fruit stall and holds up a green banana. “Tell me honestly. Is this monsoon sage or unripe banana?”\n\nYou: “Depends how much you paid for it.”\nAnanya: “You are not allowed near my invoices.” She laughs, then admits she has been using the paint samples as bookmarks and has lost the one she liked best. “I am blaming you. You started the colour discussion.”'
+        : 'Ananya is on a voice note when you arrive. “No, the waterfall cannot go on the sofa. We discussed this.” She ends the message and shows you a photograph of a paper bridge balanced over a cereal box.\n\nAnanya: “They made this without me. I am proud and slightly concerned about the structural engineering.”\nYou: “Looks like it survived.”\nAnanya: “For now. I have brought groceries and chart paper. If I forget either, the household committee will convene.”';
     return makeEvent(
       'ananya-ch1-w3-market',
       'A list with two handwriting styles',
       'market',
       'ananya-ch1-w3-market-complete',
-      'The market is still shaking off the morning drizzle. Ananya stands beside a fruit stall with a cloth bag over one shoulder and a list in her hand. She is comparing two bunches of bananas with the seriousness of a court hearing.\n\nAnanya: “These are for the house. The smaller ones are for the children. Apparently banana size is now a matter of family policy.”\nYou: “You could buy both.”\nAnanya: “And encourage the committee? Absolutely not.”\n\n' + callback + '\n\nA voice note plays from her phone: a child asking whether she remembered chart paper. Ananya closes her eyes for a second. “I bought it yesterday. It is in the car. I have told him this twice.”\n\nShe looks at you, half amused and half exhausted. “Do you ever make a list and then discover the list has become a second job?” She holds out the paper. There are two columns, one for groceries and one for the square. “I am trying not to let the project eat the rest of the week.”',
+      'The market is still shaking off the morning drizzle. Ananya stands beside a fruit stall with a cloth bag over one shoulder and a list in her hand. She is comparing two bunches of bananas with the seriousness of a court hearing.\n\n' + scene + '\n\nShe looks at you, half amused and half exhausted. “Do you ever make a list and then discover the list has become a second job?” She holds out the paper. There are two columns, one for groceries and one for the square. “I am trying not to let the project eat the rest of the week.”',
       [
         makeChoice('Help her sort the household list from the project list.', '“Thank you. Groceries first, then the square. If I buy another roll of tracing paper before coriander, Ajji will hear about it.”', { trust: 1, familiarity: 1 }, 'Candy helped Ananya separate household errands from community work.', 'ananya-ch1-w3-list-help'),
         makeChoice('Ask about the children’s school project instead of the square.', 'Her face softens. “He wants the waterfall to have a little bridge. She says the bridge is structurally unsound. They are both eight kinds of stubborn.”', { affection: 1, familiarity: 1 }, 'Candy showed interest in Ananya’s family life without prying into her marriage.', 'ananya-ch1-w3-family-talk'),
