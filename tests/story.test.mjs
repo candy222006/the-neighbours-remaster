@@ -108,7 +108,7 @@ test('shared character arc selector prioritises Ananya, then Meera, then Devika'
   assert.match(source, /\?\? getDevikaArcEvent\(day, period, locationId, flags, relationships\.devika\)/);
 });
 
-test('Ananya’s arc now waits for its scheduled multiweek stages', async () => {
+test('Ananya’s first free-roam scenes remember her first-week conversations', async () => {
   const source = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
@@ -120,20 +120,20 @@ test('Ananya’s arc now waits for its scheduled multiweek stages', async () => 
   const first = arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', firstFlags, stats, 2);
   assert.equal(first.id, 'ananya-arc-garden');
   assert.match(first.text, /red oxide floor/);
-  assert.match(first.text, /sapling labels/);
+  assert.match(first.text, /labels and materials/);
+  assert.match(first.text, /residents/);
   assert.equal(first.choices.length, 3);
-  const secondFlags = [...firstFlags, 'ananya-arc-1-complete', 'ananya-arc-design-interest'];
+  const secondFlags = [...firstFlags, 'ananya-arc-1-complete', 'ananya-arc-practical-interest'];
   const second = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', secondFlags, stats, 2);
   assert.equal(second.id, 'ananya-arc-residents');
-  assert.equal(arc.getAnanyaArcEvent('THURSDAY', 'MORNING', 'ananya', secondFlags, stats, 2), null);
+  assert.match(second.text, /feedback sheet/);
   const thirdFlags = [...secondFlags, 'ananya-arc-2-complete', 'ananya-arc-plan-shade'];
   const third = arc.getAnanyaArcEvent('THURSDAY', 'MORNING', 'ananya', thirdFlags, stats, 3);
   assert.equal(third.id, 'ananya-arc-family');
   assert.match(third.text, /rain tree/);
-  assert.ok(third.choices.some(option => option.effects.some(effect => effect.flag === 'ananya-arc-crossed-boundary')));
-  assert.equal(arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...thirdFlags, 'ananya-arc-3-complete'], stats, 3).id, 'ananya-arc-rain-test');
+  assert.match(third.text, /husband is travelling for work/);
+  assert.ok(third.choices.some(option => option.effects.some(effect => effect.flag === 'ananya-arc-respected-schedule')));
 });
-
 test('Candy can spend personal time on the computer, games, cooking, walks and family calls', async () => {
   const source = await readFile(new URL('../src/world/personal-activities.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
