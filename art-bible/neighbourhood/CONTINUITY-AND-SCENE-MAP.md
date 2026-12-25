@@ -29,7 +29,8 @@ Transitions are authored links between views of the same location. Examples:
 
 - Street approach → front gate → driveway → porch → foyer.
 - Foyer → living room → dining area → kitchen.
-- Foyer → hallway → Candy's bedroom / grandparents' bedroom / bathroom.
+- Foyer / main hall → guest bedroom for Candy's stay / grandparents' bedroom / bathroom (the guest bedroom's exact floor and doorway remain unresolved until the existing home sources are reconciled).
+- An upper landing, storage room, flexible room or balcony is optional; do not assume an upper floor or place Candy's guest room upstairs.
 - Living room → veranda / garden.
 
 The destination view must preserve the source location's known geometry. Doors and passages must connect plausibly; windows must face the same direction; outdoor views through a window must match the exterior geography.
@@ -74,7 +75,7 @@ The neighbourhood is approximately six detached properties distributed through a
 
 Provisional stable ID: `rao-grandparents-home`.
 
-The house belongs to Srinivasa Rao and Saraswathi Rao. Candy lives with them; this is their existing family home, not a newly purchased or rented property.
+The house belongs to Srinivasa Rao and Saraswathi Rao. Candy stays with them in their existing family home; this is not a newly purchased or rented property. The Chapter One story bible establishes a guest bedroom for Candy's stay but does not lock its floor. An upper floor is conditional, not mandatory.
 
 The first generated exterior is only a visual study, not approved canon. Before it becomes a runtime asset, establish and approve:
 1. A single canonical front/approach view.
