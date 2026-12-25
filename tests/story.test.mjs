@@ -1237,6 +1237,14 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
       seen.add(key);
     }
   }
+  const ananyaMarket = world.WEEKLY_SCHEDULE.find(person => person.id === 'ananya' && person.days.includes('THURSDAY') && person.periods.includes('MORNING'));
+  assert.equal(ananyaMarket.locationId, 'market');
+  assert.equal(ananyaMarket.status, 'around');
+  const ananyaTea = world.WEEKLY_SCHEDULE.find(person => person.id === 'ananya' && person.days.includes('FRIDAY') && person.periods.includes('EVENING'));
+  assert.equal(ananyaTea.locationId, 'tea');
+  assert.equal(ananyaTea.status, 'around');
+  const ananyaGarden = world.WEEKLY_SCHEDULE.find(person => person.id === 'ananya' && person.days.includes('FRIDAY') && person.periods.includes('MORNING'));
+  assert.equal(ananyaGarden.locationId, 'ananya');
   const meeraAfternoon = world.WEEKLY_SCHEDULE.find(person => person.id === 'meera' && person.periods.includes('AFTERNOON'));
   assert.equal(meeraAfternoon.locationId, 'green-path');
   assert.match(meeraAfternoon.activity, /photographing/i);
