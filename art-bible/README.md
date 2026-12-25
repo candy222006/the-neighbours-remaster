@@ -26,6 +26,7 @@ Existing legacy background files currently remain in this directory's root to av
 - [Shared green space and road](neighbourhood/SHARED-GREEN-SPACE-AND-ROAD.md) — road, swale, foot crossing and pedestrian-path anchors.
 - [Environment visual standard](world/ENVIRONMENT-VISUAL-STANDARD.md) — landscape framing, regional materials, continuity rules and asset status vocabulary.
 - [Environment asset production workflow](world/ENVIRONMENT-ASSET-PRODUCTION-WORKFLOW.md) — scene cards, connected-view generation order, rejection checklist and approval lifecycle.
+- [Town environment continuity register](town/TOWN-ENVIRONMENT-CONTINUITY-REGISTER.md) — existing town-facing backgrounds, known facts and geographic relationships deliberately left unresolved pending evidence.
 
 ## Asset record
 
