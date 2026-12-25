@@ -1,0 +1,391 @@
+# THE NEIGHBOURS — Long-form Narrative Campaign Architecture
+
+**Status:** Production proposal; not locked canon and not yet playable content.  
+**Branch:** `story/longform-campaign-architecture`  
+**Purpose:** Establish a coherent, character-led campaign beyond Chapter One without turning the game into an endless checklist or inflating playtime with repeated dialogue.  
+**Canon authority:** `GAME-DESIGN.md`, `WORLD-BIBLE.md`, `CHARACTER-BIBLE.md`, the current Chapter One script and implemented source remain authoritative. This document proposes structure; it does not silently change established facts.
+
+---
+
+## 1. The ambition
+
+THE NEIGHBOURS should become a long-running life story about a young man spending meaningful time in a neighbourhood that already has a life of its own. The player should eventually know the difference between the sound of a particular gate, the hour a shopkeeper takes his tea, which neighbour leaves the veranda light on, who is likely to be at the market after rain, and which conversations are better left for another day.
+
+The campaign is allowed to be large. A substantial eventual experience can support dozens of hours, with a very long tail of optional stories and revisits. But length is earned through changing circumstances, distinct character decisions, new places, and consequences that remain visible. It is not earned by repeating the same greeting with a different adjective, multiplying fetch tasks, or making every character available for a conversation every day.
+
+The intended shape is:
+
+- **A complete main campaign** with a satisfying emotional and practical through-line.
+- **Character-led chapters** in which every central resident has goals that continue when Candy is elsewhere.
+- **Interwoven stories** where characters affect one another directly, rather than every arc being a private conversation with Candy.
+- **A persistent everyday layer** that allows the player to spend time freely without being forced to complete every optional scene.
+- **A substantial optional layer** of personal projects, family calls, local events, revisits and small discoveries.
+- **Consequences with memory:** the world should reflect what happened, what Candy declined, what a character chose independently, and what remains unresolved.
+
+This is a direction for the full game, not a claim that the current build already contains this amount of content.
+
+## 2. The campaign's emotional spine
+
+Candy arrives at his paternal grandparents' home with a familiar address and an incomplete picture of the people who live around it. The first week establishes that the neighbourhood is neither frozen in his childhood nor waiting for him to give it purpose.
+
+The long-form emotional movement is:
+
+1. **Recognition:** familiar people and places are not quite as remembered.
+2. **Familiarity:** repeated ordinary encounters reveal habits, humour and boundaries.
+3. **Participation:** Candy becomes someone who can contribute without becoming the centre of every event.
+4. **Interdependence:** residents make plans with one another; Candy sometimes helps, sometimes listens, sometimes misses things.
+5. **Change:** people make decisions that alter their routines, work, homes or relationships.
+6. **Belonging without ownership:** Candy feels at home while understanding that the neighbourhood belongs to the people who have built their lives there.
+
+The story should never imply that Candy rescues the residents from ordinary adulthood. He is not the only competent person in town. He can be helpful, observant, funny, mistaken, busy, quiet or absent. Other characters solve problems, disagree, apologise, change their minds and make plans without waiting for him.
+
+The external stakes remain human-scale. A deadline, a family visit, a public-space decision, a creative project, a disagreement about a shared responsibility, a missed bus, a rainy afternoon or an unexpected invitation can carry a chapter when the people involved matter.
+
+## 3. Proposed campaign structure
+
+The chapter names and dates below are working titles. Dates are planning anchors that must be checked against the current calendar, festival definitions, character schedules and any already-authored events before implementation.
+
+| Chapter | Working title | Proposed span | Dramatic centre |
+|---|---|---|---|
+| 1 | A Place to Stay | 8–14 June 2026 | Arrival, first encounters and the first neighbourhood gathering |
+| 2 | The Shape of Ordinary Days | 15–28 June 2026 | Routines become familiar; residents begin involving one another in small plans |
+| 3 | Beyond the Residential Lane | July 2026 | The town opens outward through work, errands, creative projects and new regular places |
+| 4 | What We Make Room For | August–September 2026 | Family, responsibility, changing schedules and the limits of being available |
+| 5 | The Work Between Us | October–November 2026 | Shared spaces, local identity, community decisions and independent ambitions |
+| 6 | A Season of Returning | December 2026–January 2027 | Homecoming, holidays, memory, choices about the coming year |
+| 7 | The Lives We Continue | February–April 2027 | Longer consequences, new routines, unfinished plans and a changed sense of home |
+
+The first chapter remains the existing seven-day arrival story. It should be completed and reviewed on its own terms. Chapters Two onward are separate authored content and should not be inserted into the Chapter One route merely to make the opening longer.
+
+A chapter does not need to cover every day in its date range with a mandatory scene. A chapter may have a small number of authored anchor events, optional character scenes, and stretches of ordinary free-roam time. The player should be able to miss optional scenes without the campaign collapsing.
+
+## 4. Chapter Two — The Shape of Ordinary Days
+
+**Proposed span:** Monday 15 June to Sunday 28 June 2026.  
+**Status:** First planning pass; no new dates or scenes are locked.
+
+### Chapter promise
+
+The first week introduced names and places. The second chapter asks what happens when Candy starts recognising people before they introduce themselves, notices when a routine has changed, and becomes part of plans that were already forming.
+
+The chapter should feel less like a sequence of first meetings and more like two weeks of life. Some days are uneventful. A person may be seen without a conversation. A conversation may end because someone has work to do. A plan may change because of rain. The player should have room to decide which relationships and activities deserve attention.
+
+### Central thread: a shared place that needs a better routine
+
+The neighbourhood's shared corner and green path are used by different residents for different reasons: walking, taking photographs, passing through with children, tending plants, meeting briefly after work and leaving notices. Small practical disagreements emerge around upkeep and use. Nobody is malicious; the problem is that people have different assumptions about who is responsible and what "keeping it tidy" actually means.
+
+This is not a crisis or a villain plot. It is a modest, recurring thread that lets characters reveal their priorities and work with one another. The solution should be a negotiated routine, not Candy taking charge of the neighbourhood.
+
+Possible scenes:
+
+- Ajja notices that the path is being used more often but does not want to turn every walk into an inspection.
+- Devika explains the difference between a clear agreement and a rule that nobody has actually accepted.
+- Deepa has practical thoughts about plants and the way children use the corner.
+- Kiran notices a small physical maintenance issue and distinguishes a simple repair from work that needs a proper professional.
+- Meera wants to document how people use the space but checks what residents are comfortable having photographed.
+- Ananya has a design opinion, but her time is split between work and family; she cannot become the default organiser.
+- Rohan and Isha contribute from their own interests, not as assistants assigned by their parents.
+- Candy can help with one bounded task, listen to a disagreement, suggest a useful question, or leave the residents to work it out.
+
+The shared-place thread should branch on the player's style of participation. The branch changes who trusts the process, what detail gets remembered and which later conversation feels natural. It must not make one choice the only morally acceptable route.
+
+### Ananya — a home with people moving through it
+
+Ananya's home should become more than a destination to inspect. Its rooms reveal a household in motion: children's things are moved, a work sample is temporarily spread across the dining table, a plant needs attention, and a room looks different depending on whether the children are home.
+
+Her story is not "Candy enters the house and becomes important to the family." It is about Ananya managing overlapping roles and deciding which parts of her home and time she wants to share with a neighbour.
+
+Possible progression:
+
+1. A short invitation to see a design sample, offered when she genuinely has time.
+2. A visit where the workroom is in use and the player can ask about the design process or simply avoid interrupting.
+3. A later visit where a family routine changes the available space; the scene acknowledges that Candy is a guest.
+4. An ordinary garden conversation about a decision she has made for herself, not a request for rescue.
+5. A callback where Ananya remembers whether Candy listened, offered practical feedback or respected her deadline.
+
+The children should have distinct presences and should not be treated as props. Their dialogue and access must remain age-appropriate. The story should not imply that Candy is entitled to private family moments simply because he has been welcomed into the home.
+
+### Meera — the photo essay becomes a real piece of work
+
+Meera's photography thread should move beyond talking about photographs. The player sees the work change: contact sheets, a revised sequence, a client note, a location revisited under different light, a print that does not work, and a final selection.
+
+Her central question is how to make a piece of work that feels honest while meeting a brief and respecting the people in the frame.
+
+Possible progression:
+
+1. Meera shares the intention behind the photo essay and asks what the sequence communicates.
+2. She revisits a location after rain; the same place looks different and she notices what the first visit missed.
+3. A client asks for a more obvious image. Meera considers the commercial request without automatically rejecting it or surrendering her judgement.
+4. She checks consent and context with a person who appears in a photograph.
+5. She makes the final edit herself. Candy's choices affect what she remembers discussing, not who gets authorship.
+
+Meera should have scenes with other residents too. Her camera is a reason to notice the town, not a permanent excuse to make every character pose for Candy.
+
+### Devika — clarity without control
+
+Devika's shared-space agreement thread should test how she handles competing expectations while preserving her professional boundaries. She is a legal consultant, but she is not the neighbourhood's free lawyer and should not be summoned to solve every disagreement.
+
+Possible progression:
+
+1. She identifies which decisions residents can make and which details need a qualified contractor or formal approval.
+2. She prepares a plain-language explanation that keeps the trade-offs visible.
+3. A resident challenges a clause or asks for an exception.
+4. Devika has to decide how much unpaid time she is willing to give the matter.
+5. The residents make the decision; Devika records what they agreed and what remains outside the agreement.
+
+The player can support clarity, ask a useful question, or decline to weigh in. A choice to disagree with Devika should not automatically make her hostile. She values reasoned disagreement more than unearned agreement.
+
+### Isha — a design that has to work for real people
+
+Isha's existing studio project should have a later consequence. A design is not finished when the class group approves it; it must work at its actual size and for the people who need the information.
+
+Possible progression includes a revised proof, feedback from someone outside her class, a disagreement about whether to keep a visual flourish, and a final explanation of why she made the choices she did. Candy can be a test reader, not her designer or project manager.
+
+### Kabir — the model town grows beyond the first idea
+
+Kabir's cardboard town should remain a child's project. He may change the bridge, add a bus stop, decide the waterway needs a different route, or become more interested in naming the places than finishing the model. His attention can move naturally. Adults should not force the project into a lesson about perseverance every time he appears.
+
+### Rohan — hosting is not the same as managing everyone
+
+Rohan's game-night idea can lead to a second gathering with a different group dynamic. The focus is not winning a tournament. It is learning how to make an evening enjoyable without taking responsibility for every person's mood. Candy and Rohan can become more familiar through shared play, a technical fix, music discussion or a relaxed conversation after others leave.
+
+### Tara — ambition and collaboration
+
+Tara's music-group thread should show the aftermath of rehearsal, not only the performance. She has to communicate a change, accept that another member has a useful idea, and decide what kind of contribution she wants to make. Candy can be supportive or honestly unconvinced; she should not need his approval to continue.
+
+### Ajja and Ajji — lives that are not only family service
+
+Ajja's neighbourhood observations should occasionally lead him to decide not to intervene. He can choose a shorter walk, leave a repair to the right person, or keep an afternoon free. Ajji's plant exchange should become a small network of mutual interest in which she is allowed to keep some plants for herself. Their scenes should sometimes involve one another, but neither should exist only to explain the other's arc.
+
+### Lakshmi and Nandini — family at a distance
+
+The existing five-stage optional call arcs across Weeks Two–Six remain the foundation. Chapter Two should not replace their established stages. Later callbacks may refer to a cooking experiment, a walk, a course session or a room-corner project only if the relevant stage was actually completed. Missed calls should remain recoverable according to the existing design.
+
+### Chapter Two ending
+
+The chapter closes with a small shared moment at the residential corner or another already-established place. It should not be a grand festival or a declaration that Candy belongs to everyone. Several residents may be present for different reasons. Some leave early. One person has to answer a call. A child interrupts a conversation. Candy can stay, help for a few minutes, or head home.
+
+The emotional payoff is recognition: the neighbourhood now has a few details that Candy understands because he has paid attention.
+
+## 5. Chapters Three to Seven — campaign direction
+
+These are story engines and character trajectories, not finished scripts. They should be refined only after Chapter Two's systems and pacing are playable.
+
+### Chapter Three — Beyond the Residential Lane
+
+**Purpose:** Expand the town through believable routines rather than a sudden map dump.
+
+- Meera's work takes her to different parts of town; the player may accompany one outing, but other shoots happen off-screen.
+- Devika has a professional deadline that makes her less available. Her arc explores what she chooses to take on and what she refuses.
+- Ananya has a client project with a practical constraint. Her work should be visible through process and decisions, not a generic success montage.
+- Isha has a new brief that forces her to explain a design to people who do not share her visual vocabulary.
+- Rohan and Candy can discover a shared interest or disagree about a game, music or technology without the disagreement becoming a friendship crisis.
+- Tara's music group has to decide how to divide rehearsal time and creative responsibility.
+- The grandparents introduce one or two town places through their own reasons for going there.
+- New locations should be added only when they support recurring activities and can be made distinct. Do not add empty map pins just to make the town look large.
+
+The chapter's central question: how much of a town can you know through the places you visit, and how much through the people who move between them?
+
+### Chapter Four — What We Make Room For
+
+**Purpose:** Explore family obligations, changing routines and boundaries.
+
+- A family visit or practical family plan gives Candy a reason to compare the grandparents' home with the household he knows in Bengaluru.
+- Lakshmi and Nandini's call arcs continue on their established paths.
+- Ananya balances a work commitment and a family plan; the player sees that a missed meeting is not a personal rejection.
+- Meera has to decide whether to accept work that pays well but leaves little room for the kind of photography she values.
+- Devika faces a professional situation where saying no is the responsible choice.
+- Deepa and Kavitha can disagree about how much time a community activity should demand from families.
+- The younger residents' lives move forward independently: college, coursework, friends, rehearsals and ordinary changes of interest.
+- Ajja and Ajji make a decision about how they want to spend their time, without Candy being asked to solve it.
+
+The chapter should include quiet scenes in which Candy is not the person with the answer. Listening is a valid choice, but it should not be the only good choice.
+
+### Chapter Five — The Work Between Us
+
+**Purpose:** Let community life become more complex as the cast knows one another better.
+
+- The shared-space thread returns in a new form: maintenance, access, a local event or a practical improvement.
+- Devika's earlier work may influence the process, but residents must not treat her as permanently responsible.
+- Kiran's professional knowledge can clarify what is safe or practical; he should not be reduced to a repair button.
+- Deepa's gardening interest can connect households through plant choices and maintenance, while preserving her own time.
+- Meera may document a community event with clear consent and a purpose agreed by participants.
+- Ananya's design experience can be useful without making her the automatic creative director.
+- Isha and Tara may collaborate on a visual/music event, but their goals and friendship boundaries remain distinct.
+- Rohan may help with equipment or logistics, while learning not to accept every task.
+- Candy's role depends on earlier choices: he may be asked to help, invited to attend, or simply informed afterwards.
+
+The chapter's conflict should come from different reasonable priorities, not a villainous neighbour or a contrived betrayal.
+
+### Chapter Six — A Season of Returning
+
+**Purpose:** Use the holiday period to explore memory, family and chosen routines.
+
+- Christmas and New Year events should reflect the existing calendar and local setting without treating every celebration as a mandatory spectacle.
+- The grandparents may remember different versions of a family tradition.
+- Lakshmi's and Nandini's completed call stages can shape a later family conversation, but no one should recap every choice.
+- Ananya's family has its own holiday rhythm. Candy may be included in one moment and absent from another.
+- Meera's work may bring her to a familiar place at an unfamiliar hour.
+- Devika can choose a genuinely restful day.
+- The younger residents' plans should feel age-appropriate and independent.
+- A small personal choice—where to spend an evening, what to keep, whom to call, whether to attend an event—can carry more weight than a large scripted gathering.
+
+### Chapter Seven — The Lives We Continue
+
+**Purpose:** Show long-term consequences without pretending that every relationship reaches a final state.
+
+- Characters revisit earlier goals and decide which ones still matter.
+- Some projects are completed; others are abandoned or changed without being treated as failures.
+- A character may become less available because work, study or family life has changed.
+- The neighbourhood's shared routines reflect the decisions residents made together.
+- Candy can choose what he wants his own ordinary week to look like.
+- The ending should leave room for continued free-roam and future chapters. It should feel like a life continuing, not a checklist reaching 100%.
+
+## 6. Ensemble design: no decorative residents
+
+Every central character needs four things:
+
+1. **A private objective** that exists whether Candy is present or not.
+2. **A recurring activity** that can be observed in more than one place or period.
+3. **At least one relationship with another NPC** that is not mediated by Candy.
+4. **A meaningful change or reaffirmation** that results from their own decisions.
+
+| Character | Long-term engine | Cross-character connections |
+|---|---|---|
+| Ananya | Design work, household rhythms, boundaries around time and hospitality | Her children, Meera's visual work, Devika's practical advice, Deepa's garden interests |
+| Meera | Photography projects, client work, artistic judgement and consent | Ananya's design eye, Isha's visual communication, local shopkeepers and residents |
+| Devika | Professional responsibility, clear agreements and sustainable boundaries | Kiran's practical knowledge, residents' differing needs, Ananya's community involvement |
+| Isha | Visual communication, authorship and learning to defend design decisions | Meera's photography, Tara's music event, classmates outside the neighbourhood |
+| Kabir | Curiosity, building, play and changing interests | Grandparents, parents, other children and Candy as an older neighbour |
+| Rohan | Friendship, games, music and learning to host without over-managing | Candy, Tara, college friends and other residents |
+| Tara | Music, collaboration, confidence and accountability | Rohan, Isha, college friends and her parents |
+| Srinivasa (Ajja) | Retirement, neighbourhood observation, usefulness and choosing when not to intervene | Saraswathi, Kiran, long-time residents and walking acquaintances |
+| Saraswathi (Ajji) | Gardening, plant exchange, personal space and changing household routines | Lakshmi, Deepa, market vendors and neighbours |
+| Lakshmi (Amma) | Walking friendship, cooking experiments and an independent everyday rhythm | Her unnamed walking companion, Nandini and the grandparents |
+| Nandini | Weekend course, creative project and sustainable personal time | Lakshmi, Candy and her own friends/classmates |
+| Kiran | Civil engineering consultancy, practical judgement and family time | Devika, residents, Deepa and local tradespeople |
+| Deepa | School administration, gardening and noticing who is included | Saraswathi, Kavitha, children and other parents |
+| Sandeep | Logistics work, practical problem-solving and respecting other people's time | Kiran, Kavitha, Rohan and local business contacts |
+| Kavitha | Teaching, biology, nature and patient but firm responsibility | Deepa, Saraswathi, Tara and students outside the neighbourhood |
+
+This table is a direction for story development, not a demand that every character receive identical word counts. Importance comes from specificity, consequence and presence—not equal page totals.
+
+## 7. Relationship and continuity rules
+
+- A character's trust is not a reward for agreeing with them. Respectful disagreement can strengthen a relationship.
+- Chemistry and affection are not substitutes for familiarity, trust or respect.
+- Isha and Tara remain friendship-only in the current build. Do not add romance flags, flirtation or implied romantic promises.
+- Rohan and Candy's friendship develops through repeated reciprocal activity. Do not label them best friends before the scenes earn it.
+- Ananya's marriage and children remain part of her real life. Her storyline must not erase them or imply instant romantic interest.
+- Meera's work belongs to her. Candy may contribute an observation, but does not become her manager, client or artistic authority.
+- Devika is not an always-available legal adviser. Her professional boundaries matter.
+- Lakshmi and Nandini's established five-stage arcs remain optional and recoverable after missed calls.
+- Raghav and Arjun remain supporting family presences unless a later approved plan explicitly changes scope.
+- The grandparents have independent interests and can disagree with Candy or one another.
+- A missed scene is a missed opportunity, not proof that a character has become angry or that the player has failed.
+- Do not use one generic callback line to summarise multiple scenes. Use the one memory that is relevant to the current conversation.
+- Do not reveal private information from one character's conversation to another unless the story establishes that it was shared.
+
+### Memory budget
+
+Persistent flags should represent meaningful facts, not every line spoken. Prefer a small number of named memories that can support multiple later scenes. A story author should be able to answer:
+
+- What exactly happened?
+- Who knows about it?
+- Who remembers it?
+- Can the character plausibly refer to it here?
+- Does the callback change the scene, or is it only a recap?
+
+If the answer is merely "the player clicked an option", the flag probably does not deserve long-term persistence.
+
+## 8. Playtime: ambitious, honest and earned
+
+The eventual campaign may support a long experience, but estimates must be based on measured route content and actual playtests.
+
+A provisional planning envelope—not a promise—is:
+
+- **Main campaign route:** approximately 25–40 hours once several substantial chapters, their essential connective scenes and required world interactions exist.
+- **Main route plus optional character arcs and town activities:** approximately 40–65 hours.
+- **Thorough exploration, alternate branches and replay:** potentially 60–100 hours over multiple playthroughs.
+
+These ranges are goals for future production, not measurements of the current build. The first release may be much shorter. Do not add filler to meet a number.
+
+For every chapter, record separately:
+
+- Total authored words across mutually exclusive branches.
+- Longest complete route.
+- Shortest complete route.
+- Representative route with ordinary optional scenes.
+- Number of optional scenes actually reachable in that chapter.
+- Estimated reading time at a stated words-per-minute rate.
+- Measured playtest duration, including exploration and UI time.
+- Number of scenes repeated on replay versus scenes that genuinely change.
+
+Never describe the sum of all branch text as the amount one player experiences. Never use optional content that most players cannot reasonably discover to disguise a thin main route.
+
+## 9. Production order and acceptance gates
+
+### Gate A — finish and verify Chapter One
+
+- Reconcile the narrative tracker with the current executable scene graph.
+- Play a representative route from a clean save.
+- Play a meaningful alternate route, including declining the Saturday gathering.
+- Verify optional character arcs, journal records and save/load behaviour.
+- Record actual duration and pacing problems.
+- Keep Chapter One's seven-day boundary intact.
+
+### Gate B — make Chapter Two's foundations real
+
+- Confirm that the existing daily event system can schedule the proposed scenes without collisions.
+- Confirm that the shared-space thread can record only the outcomes later scenes genuinely need.
+- Give each scene an availability window and a clean missed-scene path.
+- Keep family-call progression separate from physical NPC presence.
+- Expand Ananya's home only after the open home PR has been reviewed, reconciled with current main and verified. Do not assume an open PR is merged.
+- Do not begin artwork inspection or integration until the asset-upload hold is explicitly lifted.
+
+### Gate C — implement a complete chapter slice
+
+A chapter is not complete because its story file contains many paragraphs. It must include:
+
+- A coherent opening and closing.
+- At least one meaningful choice with a visible later consequence.
+- Optional scenes that can be missed safely.
+- Distinct character availability and independent activity.
+- Journal and memory behaviour where appropriate.
+- Save/load and regression tests for new persistent outcomes.
+- A route audit for reachability, dead ends and contradictory callbacks.
+- A manual playthrough before playtime claims are made.
+
+### Gate D — expand the world only when it earns its place
+
+A new location needs a distinct reason to revisit, a believable schedule, meaningful actions and story connections. A new character needs an independent life and at least one relationship outside Candy. A new system must reduce duplication or unlock meaningful play; it should not exist solely to support a feature list.
+
+## 10. Immediate next writing and implementation sequence
+
+1. Complete the Chapter One audit and correct the conflicting narrative-length measurements in the tracker.
+2. Review and reconcile open PR #26 for Ananya's home; it is not part of main at the time this proposal was created.
+3. Finish the outstanding manual checks for the existing Lakshmi/Nandini call arcs and their missed-week behaviour.
+4. Write Chapter Two's scene outline in playable order, including optionality, schedules, memory ownership and outcomes.
+5. Write the Chapter Two script before implementing its full scene graph.
+6. Implement one cross-character thread and one independent scene for each of the major character groups; test them before multiplying content.
+7. Continue with the next chapter only after the current chapter has a satisfying route and verified continuity.
+
+---
+
+## 11. Non-goals
+
+This plan does not authorise:
+
+- A sudden mystery, crime plot, villain or emergency as a shortcut to drama.
+- A rigid personality for Candy or choices that force him to be extroverted.
+- Romance routes for Isha or Tara.
+- Instant best-friend status for Rohan.
+- Making Ananya's family disappear from her story.
+- Making Meera's photography, Devika's legal work or the younger residents' projects revolve around Candy.
+- Turning the grandparents into exposition machines or domestic service.
+- Adding new homes, businesses or landmarks without a recurring gameplay and narrative purpose.
+- Claiming 30–100 hours are already implemented.
+- Inspecting, generating, reviewing or integrating uploaded artwork while the asset hold remains active.
+- Starting Android packaging before the final milestone.
+
+**Production principle:** Make the neighbourhood feel larger by making its existing people and places more interconnected—not by filling the map with empty content.
