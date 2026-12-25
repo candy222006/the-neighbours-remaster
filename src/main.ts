@@ -23,8 +23,10 @@ const story: Record<string, Beat> = chapterOneStory;
 type RelationshipBook = Record<CharacterKey, RelationshipStats>;
 type MemoryBook = Record<CharacterKey, string[]>;
 type SaveData = {
-  version: 7;
+  version: 8;
   mode: 'story' | 'free-roam';
+  readBeats: string[];
+  savedAt: number;
   world: WorldState;
   economy: EconomyState;
   readMessages: string[];
@@ -35,12 +37,18 @@ type SaveData = {
   flags: string[];
 };
 
-const SAVE_KEY = 'neighbours-remaster-save-v7';
-const LEGACY_SAVE_KEY = 'neighbours-remaster-save-v6';
-const OLDER_SAVE_KEY = 'neighbours-remaster-save-v5';
-const OLDEST_SAVE_KEY = 'neighbours-remaster-save-v4';
-const OLDESTEST_SAVE_KEY = 'neighbours-remaster-save-v3';
-const ANCIENT_SAVE_KEY = 'neighbours-remaster-save-v2';
+const SLOT_COUNT = 5;
+const ACTIVE_SLOT_KEY = 'neighbours-remaster-active-slot';
+const SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v8-';
+const LEGACY_SAVE_KEYS = [
+  'neighbours-remaster-save-v7',
+  'neighbours-remaster-save-v6',
+  'neighbours-remaster-save-v5',
+  'neighbours-remaster-save-v4',
+  'neighbours-remaster-save-v3',
+  'neighbours-remaster-save-v2'
+];
+const SETTINGS_KEY = 'neighbours-remaster-settings-v1';
 const characters: { key: CharacterKey; name: string; role: string }[] = [
   { key: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer' },
   { key: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer' },
@@ -55,7 +63,7 @@ const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemist
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [] });
 const freshState = (): SaveData => ({
-  version: 7, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [],
+  version: 8, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(),
   relationships: emptyRelationships(), memories: emptyMemories(), flags: []
 });
 
@@ -64,11 +72,11 @@ if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <main class="vn-shell">
-  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="explore-button" hidden>EXPLORE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
+  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="explore-button" hidden>EXPLORE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
   <section class="stage">
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
-    <div class="title-screen" id="title-screen"><div class="eyebrow">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</div><h1>THE<br><em>NEIGHBOURS</em></h1><p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p><div class="title-actions"><button class="primary-button" id="start-button">NEW GAME <span>→</span></button><button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY</button><button class="title-link" id="title-settings-button">SETTINGS</button><button class="title-link" id="credits-button">CREDITS</button></div></div>
+    <div class="title-screen" id="title-screen"><div class="eyebrow">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</div><h1>THE<br><em>NEIGHBOURS</em></h1><p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p><div class="title-actions"><button class="primary-button" id="start-button">NEW GAME <span>→</span></button><button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY</button><button class="title-link" id="save-slots-button">SAVE SLOTS</button><button class="title-link" id="title-settings-button">SETTINGS</button><button class="title-link" id="credits-button">CREDITS</button></div></div>
     <div class="character" id="character" hidden><div class="portrait-placeholder"><img id="character-portrait" alt="" hidden><span id="portrait-initial">S</span><div class="portrait-motion" aria-hidden="true"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span><span class="portrait-mouth"></span></div></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span><button id="start-free-roam" type="button">CONTINUE INTO DAILY LIFE →</button></div></div></div>
     <section class="daily-life-screen" id="daily-life-screen" hidden aria-label="Daily life in the neighbourhood"><div class="daily-life-shell"><header class="daily-life-header"><div><span class="map-eyebrow">THE NEIGHBOURHOOD · DAILY LIFE</span><h2 id="daily-date">WEEK 2 · MONDAY</h2><p id="daily-time">MORNING</p></div><div class="daily-clock-track" id="daily-clock-track"><span class="is-current">MORNING</span><span>AFTERNOON</span><span>EVENING</span><span>NIGHT</span></div></header><div class="daily-life-grid"><section class="daily-places-panel"><span class="map-eyebrow">PLACES</span><div id="daily-places" class="daily-place-list"></div></section><section class="daily-current-panel"><div id="daily-current-place" class="daily-current-place"></div><div class="daily-section-heading"><span class="map-eyebrow">WHAT TO DO</span><small>Activities take time</small></div><div id="daily-activities" class="daily-activity-list"></div><div class="daily-section-heading daily-people-heading"><span class="map-eyebrow">AT THIS PLACE</span><small>People have their own plans</small></div><div id="daily-people" class="daily-people-list"></div></section><aside class="daily-schedule-panel"><span class="map-eyebrow">AROUND TOWN RIGHT NOW</span><div id="daily-schedule" class="daily-schedule-list"></div></aside></div><footer class="daily-life-footer"><span>TIME MOVES WHEN YOU SPEND IT · THE TOWN DOESN’T WAIT</span><div><button id="daily-wait-button" type="button">WAIT FOR NEXT PERIOD</button><button id="daily-return-story" type="button">BACK TO CHAPTER ONE ENDING</button></div></footer></div></section>
@@ -83,8 +91,9 @@ app.innerHTML = `
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
-    <div class="modal" id="settings-modal" hidden><div class="modal-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><button id="save-button" class="secondary-button">SAVE PROGRESS</button><p class="small-note">Progress is stored on this device. The opening story is designed to work offline.</p></div></div>
-    <div class="modal menu-modal" id="menu-modal" hidden><div class="modal-card menu-card" role="dialog" aria-modal="true" aria-labelledby="menu-title"><header><h2 id="menu-title">The Neighbours</h2><button data-close="menu-modal" aria-label="Close menu">×</button></header><p class="small-note">Take a moment. Your story is saved on this device.</p><div class="menu-actions"><button id="resume-button" class="menu-action primary-menu-action">RESUME STORY <span>→</span></button><button id="menu-save-button" class="menu-action">SAVE PROGRESS</button><button id="menu-settings-button" class="menu-action">SETTINGS</button><button id="return-title-button" class="menu-action">RETURN TO TITLE</button></div></div></div>
+    <div class="modal" id="settings-modal" hidden><div class="modal-card settings-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><label>Text speed <select id="text-speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option><option value="instant">Instant</option></select></label><label class="settings-checkbox"><input type="checkbox" id="skip-read-text" checked> Skip text I've already read</label><div class="settings-slot-note" id="settings-slot-note">ACTIVE SAVE · SLOT 1</div><button id="save-button" class="secondary-button">SAVE CURRENT SLOT</button><p class="small-note">Autosave records story choices, activities and completed dialogue. Settings apply to every save slot.</p></div></div>
+    <div class="modal save-slots-modal" id="save-slots-modal" hidden><div class="modal-card save-slots-card" role="dialog" aria-modal="true" aria-labelledby="save-slots-title"><header><div><span class="map-eyebrow">LOCAL SAVES · FIVE SLOTS</span><h2 id="save-slots-title">Save slots</h2></div><button data-close="save-slots-modal" aria-label="Close save slots">×</button></header><p id="save-slots-note" class="small-note">Choose a saved story to continue.</p><div id="save-slot-list" class="save-slot-list"></div><footer class="save-slots-footer"><span id="save-slots-active">ACTIVE SLOT · SLOT 1</span><button type="button" data-close="save-slots-modal">CLOSE</button></footer></div></div>
+    <div class="modal menu-modal" id="menu-modal" hidden><div class="modal-card menu-card" role="dialog" aria-modal="true" aria-labelledby="menu-title"><header><h2 id="menu-title">The Neighbours</h2><button data-close="menu-modal" aria-label="Close menu">×</button></header><p class="small-note">Take a moment. Your story is saved on this device.</p><div class="menu-actions"><button id="resume-button" class="menu-action primary-menu-action">RESUME STORY <span>→</span></button><button id="menu-save-button" class="menu-action">SAVE CURRENT SLOT</button><button id="menu-save-slots-button" class="menu-action">SAVE SLOTS</button><button id="menu-settings-button" class="menu-action">SETTINGS</button><button id="return-title-button" class="menu-action">RETURN TO TITLE</button></div></div></div>
     <div class="modal" id="credits-modal" hidden><div class="modal-card credits-card"><header><h2>Credits</h2><button data-close="credits-modal" aria-label="Close credits">×</button></header><p><strong>THE NEIGHBOURS</strong><br>A quiet, character-driven story about familiar places and the people who make them feel like home.</p><p class="small-note">An independent original project. Story, interface and implementation are being developed for this game.</p></div></div>
     <div class="toast" id="toast" role="status"></div>
   </section>
