@@ -53,7 +53,7 @@ test('all story routes finish at the chapter ending without loops', () => {
     active.add(id);
     const beat = story[id];
     const destinations = [...(beat.next ? [beat.next] : []), ...(beat.choices ?? []).map(choice => choice.next)];
-    if (destinations.length === 0) assert.equal(id, 'wednesday-week-two-close', 'unexpected terminal beat: ' + id);
+    if (destinations.length === 0) assert.equal(id, 'sunday-end', 'unexpected terminal beat: ' + id);
     for (const destination of destinations) visit(destination);
     active.delete(id);
     completed.add(id);
@@ -568,13 +568,6 @@ test('neighbour availability follows authored weekday routines and story knowled
 
   const devika = routines.getTownPresence('THURSDAY', 'LATE MORNING', 'thursday-devika-intro', 'Devika', []);
   assert.equal(devika[0].status, 'with-you');
-  const monday = routines.getTownPresence('MONDAY', 'LATE MORNING', 'monday-week-two-square', 'Narration', []);
-  assert.deepEqual(monday.map(person => person.character), ['ananya', 'meera', 'devika']);
-  assert.ok(monday.every(person => person.locationId === 'square'));
-  assert.ok(monday.every(person => person.status === 'around'));
-  const mondayAnanya = routines.getTownPresence('MONDAY', 'LATE MORNING', 'monday-week-two-measure', 'Ananya', []);
-  assert.equal(mondayAnanya.find(person => person.character === 'ananya')?.status, 'with-you');
-  assert.equal(mondayAnanya.find(person => person.character === 'ananya')?.activity, 'Checking the path edge and measuring where rainwater has collected');
   const saturday = routines.getTownPresence('SATURDAY', 'LATE MORNING', 'saturday-team-meera', 'Meera', []);
   assert.deepEqual(saturday.map(person => person.character), ['ananya', 'meera', 'devika']);
   assert.equal(saturday.filter(person => person.status === 'with-you').length, 1);
@@ -670,103 +663,4 @@ test('Saturday contribution choices create distinct relationship consequences an
   }
   const noContribution = progression.getAvailableChoices(sundayChoices, blank());
   assert.ok(!noContribution.some(candidate => cases.some(scenario => scenario.sunday === candidate.next)));
-});
-
-test('week two opens with a playable neighbourhood task and three consequential approaches', async () => {
-  const progressionSource = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(progressionSource, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText.replace("import type { CharacterKey, Choice, ChoiceEffect, RelationshipStats } from './types';", '');
-  const progression = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
-
-  assert.equal(story['sunday-end'].choices[0].next, 'monday-week-two-start');
-  const route = ['monday-week-two-start', 'monday-week-two-breakfast', 'monday-week-two-lane', 'monday-week-two-square'];
-  for (const id of route) {
-    assert.ok(story[id], 'missing week-two opening beat: ' + id);
-    assert.equal(story[id].day, 'MONDAY');
-  }
-  assert.equal(story['monday-week-two-square'].locationId, 'square');
-
-  const cases = [
-    { next: 'monday-week-two-measure', character: 'ananya', stat: 'familiarity', flag: 'week-two-measured-path' },
-    { next: 'monday-week-two-organise', character: 'devika', stat: 'respect', flag: 'week-two-organised-followup' },
-    { next: 'monday-week-two-document', character: 'meera', stat: 'trust', flag: 'week-two-documented-drainage' }
-  ];
-  for (const scenario of cases) {
-    const choice = story['monday-week-two-square'].choices.find(candidate => candidate.next === scenario.next);
-    assert.ok(choice, 'missing week-two approach: ' + scenario.next);
-    const state = {
-      relationships: {
-        ananya: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 },
-        meera: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 },
-        devika: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 }
-      },
-      memories: { ananya: [], meera: [], devika: [] },
-      flags: []
-    };
-    progression.applyChoiceEffects(state, choice.effects);
-    assert.equal(state.relationships[scenario.character][scenario.stat], 1);
-    assert.ok(state.flags.includes(scenario.flag));
-    assert.equal(state.memories[scenario.character].length, 1);
-    assert.equal(story[scenario.next].next, 'monday-week-two-wrap');
-  }
-  assert.equal(story['monday-week-two-wrap'].next, 'monday-week-two-close');
-  assert.equal(story['monday-week-two-close'].day, 'MONDAY');
-});
-
-test('week two Tuesday carries Monday choices forward and gives Meera an independent work scene', async () => {
-  const progressionSource = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(progressionSource, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText.replace("import type { CharacterKey, Choice, ChoiceEffect, RelationshipStats } from './types';", '');
-  const progression = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
-  const cases = [
-    { flag: 'week-two-measured-path', next: 'tuesday-week-two-ananya' },
-    { flag: 'week-two-organised-followup', next: 'tuesday-week-two-devika' },
-    { flag: 'week-two-documented-drainage', next: 'tuesday-week-two-meera-callback' }
-  ];
-  const routinesSource = await readFile(new URL('../src/story/routines.ts', import.meta.url), 'utf8');
-  const routinesJavascript = ts.transpileModule(routinesSource, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText.replace("import type { CharacterKey, LocationId } from './types';", '');
-  const routines = await import('data:text/javascript;base64,' + Buffer.from(routinesJavascript).toString('base64'));
-  const choices = story['tuesday-week-two-followup'].choices;
-  for (const scenario of cases) {
-    const available = progression.getAvailableChoices(choices, { flags: [scenario.flag] });
-    assert.deepEqual(available.map(choice => choice.next), [scenario.next, 'tuesday-week-two-green-path']);
-    assert.equal(story[scenario.next].next, 'tuesday-week-two-green-path');
-  }
-  assert.equal(story['monday-week-two-close'].choices[0].next, 'tuesday-week-two-start');
-  assert.equal(story['tuesday-week-two-start'].day, 'TUESDAY');
-  assert.equal(story['tuesday-week-two-breakfast'].speaker, 'Srinivasa');
-  assert.equal(story['tuesday-week-two-meera'].locationId, 'green-path');
-  assert.deepEqual(story['tuesday-week-two-meera'].choices.map(choice => choice.next), ['tuesday-week-two-meera-talk', 'tuesday-week-two-meera-space']);
-  assert.equal(story['tuesday-week-two-meera-talk'].next, 'tuesday-week-two-meera-close');
-  assert.equal(story['tuesday-week-two-meera-space'].next, 'tuesday-week-two-meera-close');
-  const presence = routines.getTownPresence('TUESDAY', 'AFTERNOON', 'tuesday-week-two-meera', 'Meera', []);
-  assert.equal(presence.length, 1);
-  assert.equal(presence[0].character, 'meera');
-  assert.equal(presence[0].status, 'with-you');
-  assert.equal(presence[0].locationId, 'green-path');
-});
-
-test('week two Wednesday gives Ananya an independent design-work scene with optional observation', async () => {
-  const routinesSource = await readFile(new URL('../src/story/routines.ts', import.meta.url), 'utf8');
-  const routinesJavascript = ts.transpileModule(routinesSource, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText.replace("import type { CharacterKey, LocationId } from './types';", '');
-  const routines = await import('data:text/javascript;base64,' + Buffer.from(routinesJavascript).toString('base64'));
-  assert.equal(story['tuesday-week-two-meera-close'].choices[0].next, 'wednesday-week-two-start');
-  assert.equal(story['wednesday-week-two-start'].day, 'WEDNESDAY');
-  assert.equal(story['wednesday-week-two-breakfast'].speaker, 'Saraswathi');
-  assert.equal(story['wednesday-week-two-ananya-work'].locationId, 'ananya');
-  assert.deepEqual(story['wednesday-week-two-ananya-work'].choices.map(choice => choice.next), ['wednesday-week-two-ananya-opinion', 'wednesday-week-two-ananya-process']);
-  assert.ok(story['wednesday-week-two-ananya-opinion'].text.includes('That is useful, actually'));
-  assert.ok(story['wednesday-week-two-ananya-process'].text.includes('Light first'));
-  assert.equal(story['wednesday-week-two-ananya-close'].next, 'wednesday-week-two-wrap');
-  const presence = routines.getTownPresence('WEDNESDAY', 'LATE MORNING', 'wednesday-week-two-ananya-work', 'Ananya', []);
-  assert.equal(presence.length, 1);
-  assert.equal(presence[0].character, 'ananya');
-  assert.equal(presence[0].status, 'with-you');
-  assert.equal(presence[0].locationId, 'ananya');
 });
