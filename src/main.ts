@@ -104,7 +104,7 @@ app.innerHTML = `
     <div class="modal store-modal" id="store-modal" hidden><section class="store-interior" role="dialog" aria-modal="true" aria-labelledby="store-title"><header class="store-header"><div><span class="map-eyebrow">RAVI STORES · EST. 1998</span><h2 id="store-title">A little bit of everything</h2><p>Ceiling fan hums overhead. Somewhere behind the counter, a radio plays an old Kannada song.</p></div><button type="button" data-close="store-modal" aria-label="Leave Ravi Stores">×</button></header><div class="store-room"><div class="store-shelf"><span class="store-sign">BISCUITS · SNACKS</span><div class="store-goods"><button data-store-action="parle-g" type="button"><span class="goods-packet packet-yellow">PARLE-G</span><strong>Parle-G</strong><small>₹10 · biscuit</small></button><button data-store-action="good-day" type="button"><span class="goods-packet packet-brown">GOOD DAY</span><strong>Good Day</strong><small>₹20 · cookies</small></button><button data-store-action="mixture" type="button"><span class="goods-packet packet-red">MIXTURE</span><strong>Spicy mixture</strong><small>₹15 · savoury</small></button></div></div><div class="store-counter"><div class="counter-note">A small bell rests beside the weighing scale.</div><div class="counter-owner"><div class="owner-avatar">R</div><div><strong>Ravi uncle</strong><span>Shopkeeper · always in the middle of three things</span></div></div><button class="store-talk" data-store-action="talk-ravi" type="button">SAY HELLO <span>→</span></button></div><div class="store-shelf household-shelf"><span class="store-sign">HOUSEHOLD ESSENTIALS</span><div class="household-goods"><button data-store-action="soap" type="button">Soap <small>₹28</small></button><button data-store-action="tea-powder" type="button">Tea powder <small>₹65</small></button><button data-store-action="notebook" type="button">Ruled notebook <small>₹35</small></button></div></div></div><div class="store-finances"><div><span>YOUR WALLET</span><strong id="store-wallet">₹500</strong></div><div><span>YOUR BAG</span><strong id="store-inventory">Empty</strong></div></div><div class="store-detail" aria-live="polite"><span class="map-eyebrow">A CLOSER LOOK</span><p id="store-detail-text">The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.</p><button id="store-buy-button" class="store-buy-button" type="button" hidden>BUY ITEM</button></div><footer class="store-footer"><span>OPEN MOST DAYS · MORNING TO EVENING</span><button type="button" data-close="store-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal tea-stall-modal" id="tea-stall-modal" hidden><section class="tea-stall-interior" role="dialog" aria-modal="true" aria-labelledby="tea-stall-title"><header class="tea-stall-header"><div><span class="map-eyebrow">THE OLD JUNCTION · EST. 1987</span><h2 id="tea-stall-title">A cup before the road</h2><p>The kettle hisses behind the counter. Rain taps the blue tarpaulin roof while two regulars argue over the morning paper.</p></div><button type="button" data-close="tea-stall-modal" aria-label="Leave the tea stall">×</button></header><div class="tea-stall-scene"><div class="tea-stall-counter"><span class="tea-stall-sign">HOT TEA · COFFEE · TIFFIN</span><div class="tea-kettle" aria-hidden="true">♨</div><div><strong>The tea-stall owner</strong><p>“ಬನ್ನಿ, ಕೂತ್ಕೊಳ್ಳಿ. Tea ಬೇಕಾ? Fresh batch just now.”</p></div></div><div class="tea-stall-regulars"><span class="tea-stall-sign">THE REGULAR TABLE</span><p>“ಅದು road repair ಅಲ್ಲ, patchwork ಅಷ್ಟೇ.”</p><p>“ಸರಿ ಬಿಡು. At least scooter suspension ಉಳಿಯುತ್ತೆ!”</p><button type="button" data-tea-talk="regulars">LISTEN IN</button></div><div class="tea-stall-menu"><span class="tea-stall-sign">TODAY’S CHALK MENU</span><button type="button" data-tea-order="tea" data-price="15"><strong>Ginger tea</strong><span>₹15</span></button><button type="button" data-tea-order="coffee" data-price="20"><strong>Filter coffee</strong><span>₹20</span></button><button type="button" data-tea-order="bajji" data-price="25"><strong>Onion bajji</strong><span>₹25</span></button></div><div class="tea-stall-seat"><span class="tea-stall-sign">A MOMENT TO YOURSELF</span><p id="tea-stall-detail" aria-live="polite">A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.</p><button type="button" data-tea-talk="owner">ASK WHAT’S FRESH</button><button type="button" data-tea-talk="seat">TAKE THE WINDOW SEAT</button></div></div><div class="tea-stall-wallet"><span>YOUR WALLET</span><strong id="tea-stall-wallet">₹500</strong><span id="tea-stall-wallet-note">Orders are recorded as purchases, not added to your bag.</span></div><footer class="store-footer"><span>A SMALL PLACE WITH A LONG MEMORY</span><button type="button" data-close="tea-stall-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal inventory-modal" id="inventory-modal" hidden><div class="modal-card inventory-card" role="dialog" aria-modal="true" aria-labelledby="inventory-title"><header><div><span class="map-eyebrow">PERSONAL BELONGINGS</span><h2 id="inventory-title">My bag</h2></div><button data-close="inventory-modal" aria-label="Close inventory">×</button></header><section class="inventory-balance"><span>WALLET BALANCE</span><strong id="inventory-wallet">₹500</strong></section><section class="inventory-section"><h3>WHAT I'M CARRYING</h3><div id="inventory-items" class="inventory-items"><p class="inventory-empty">Your bag is empty. Nothing wrong with travelling light.</p></div></section><section class="inventory-section"><h3>RECENT TRANSACTIONS</h3><div id="inventory-transactions" class="inventory-transactions"><p class="inventory-empty">No purchases or income recorded yet.</p></div></section><footer class="inventory-footer"><span>YOUR BELONGINGS ARE SAVED WITH YOUR STORY</span><button type="button" data-close="inventory-modal">CLOSE BAG</button></footer></div></div>
-    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Messages</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><div class="phone-layout"><section class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></section><aside class="phone-contacts"><span class="map-eyebrow">CONTACTS</span><div id="phone-contact-list"><p class="phone-empty">People you meet will appear here.</p></div><p class="phone-privacy-note">Only people you've actually met appear here. Private numbers are not shared unless the story establishes an exchange.</p></aside></div><footer class="phone-footer"><span>GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
+    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Only people you have actually met appear here. Private numbers are not shared unless the story establishes an exchange.</p></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
@@ -141,6 +141,7 @@ let selectedMapLocation = 'home';
 let selectedStoreItem: string | null = null;
 let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
+let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' = 'messages';
 let stopPortraitBlink: (() => void) | null = null;
 let activeBlinkCharacter: CharacterKey | null = null;
 
@@ -154,15 +155,49 @@ function toast(message: string): void {
   toastTimer = window.setTimeout(() => el.classList.remove('visible'), 1800);
 }
 type PhoneMessage = { id: string; sender: string; body: string; day: string; requiresFlag: string };
+type PhoneReplyChoice = { id: string; label: string; response: string };
+type PhoneThread = { id: string; name: string; day: string; requiresFlag: string; prompt: string; replies: PhoneReplyChoice[] };
+type NeighbourhoodPost = { id: string; author: string; role: string; day: string; requiresFlag: string; body: string };
 const phoneMessages: PhoneMessage[] = [
   { id: 'lane-welcome', sender: 'Ananya Rao', day: 'TUESDAY', requiresFlag: 'joined-lane-group', body: 'Welcome to the group, Candy! Don’t worry if the notifications get noisy. Most of us mute it anyway 😄' },
   { id: 'meera-photo-update', sender: 'Meera Iyer', day: 'WEDNESDAY', requiresFlag: 'asked-meera-about-photography', body: 'Tiny update: got the rain-on-leaves shot in the end. ಬೆಳಕು finally cooperated.' },
   { id: 'devika-noticeboard', sender: 'Devika Menon', day: 'THURSDAY', requiresFlag: 'returned-devika-folder', body: 'For anyone heading to the square: the noticeboard has the revised water-supply schedule. Please use the latest sheet, not the old photo circulating here.' }
 ];
 const phoneContacts = [
-  { name: 'Ananya Rao', role: 'Neighbour · Interior designer', flag: 'met-ananya' },
-  { name: 'Meera Iyer', role: 'Neighbour · Photographer', flag: 'met-meera' },
-  { name: 'Devika Menon', role: 'Neighbour · Legal consultant', flag: 'returned-devika-folder' }
+  { id: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer', flag: 'met-ananya' },
+  { id: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer', flag: 'met-meera' },
+  { id: 'devika', name: 'Devika Menon', role: 'Neighbour · Legal consultant', flag: 'returned-devika-folder' }
+];
+const phoneThreads: PhoneThread[] = [
+  {
+    id: 'ananya', name: 'Ananya Rao', day: 'TUESDAY', requiresFlag: 'met-ananya',
+    prompt: 'We’re thinking of getting the lane cleaned up on Saturday. Are you free to help for a little while?',
+    replies: [
+      { id: 'available', label: 'I can come by for a bit.', response: 'That would be lovely. No pressure about the whole morning; even a little help matters.' },
+      { id: 'unsure', label: 'I’m not sure yet. I’ll let you know.', response: 'Of course. We’ll work it out when the weekend gets closer.' }
+    ]
+  },
+  {
+    id: 'meera', name: 'Meera Iyer', day: 'WEDNESDAY', requiresFlag: 'met-meera',
+    prompt: 'I got a few photographs from the walk. The light was doing something rather nice near the water channel.',
+    replies: [
+      { id: 'see-photos', label: 'I’d like to see them.', response: 'I’ll show you next time. One of them came out better than I expected.' },
+      { id: 'walk-again', label: 'Maybe we can take another walk sometime.', response: 'I’d like that. I know a couple of quieter paths beyond the square.' }
+    ]
+  },
+  {
+    id: 'devika', name: 'Devika Menon', day: 'THURSDAY', requiresFlag: 'returned-devika-folder',
+    prompt: 'I found the book I mentioned. I can leave it with Ajji if that is easier.',
+    replies: [
+      { id: 'thank-you', label: 'That would be very kind. Thank you.', response: 'No trouble. I’ll make sure it reaches her.' },
+      { id: 'collect', label: 'I can collect it when I’m nearby.', response: 'That works. Send a message before you come; I may be out.' }
+    ]
+  }
+];
+const neighbourhoodPosts: NeighbourhoodPost[] = [
+  { id: 'ananya-plants', author: 'Ananya Rao', role: 'A little corner of home', day: 'TUESDAY', requiresFlag: 'met-ananya', body: 'Moved the jasmine pots closer to the wall before the rain. The children insist the smallest one is their responsibility now. We will see how that goes. 🌿' },
+  { id: 'meera-light', author: 'Meera Iyer', role: 'From today’s walk', day: 'WEDNESDAY', requiresFlag: 'met-meera', body: 'The green path was almost empty this morning. A little mist over the channel and the kind of light that makes you stop walking for a minute.' },
+  { id: 'devika-notice', author: 'Devika Menon', role: 'Community notice', day: 'THURSDAY', requiresFlag: 'returned-devika-folder', body: 'A reminder: the revised water-supply schedule is on the square noticeboard. Please check the latest sheet before sharing older photographs.' }
 ];
 
 function unlockedPhoneMessages(): PhoneMessage[] {
@@ -174,33 +209,177 @@ function updatePhoneBadge(): void {
   badge.hidden = unread === 0;
   badge.textContent = unread > 9 ? '9+' : String(unread);
 }
+function renderPhoneTabs(): void {
+  const tabs = $('#phone-app-tabs');
+  tabs.innerHTML = '';
+  const definitions = [
+    { id: 'messages', label: 'MESSAGES' },
+    { id: 'private', label: 'PRIVATE' },
+    { id: 'feed', label: 'NEIGHBOURHOOD' },
+    { id: 'contacts', label: 'CONTACTS' }
+  ] as const;
+  for (const tab of definitions) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = tab.label;
+    button.className = activePhoneTab === tab.id ? 'is-current' : '';
+    button.setAttribute('aria-pressed', String(activePhoneTab === tab.id));
+    button.addEventListener('click', () => {
+      activePhoneTab = tab.id;
+      renderPhone();
+    });
+    tabs.append(button);
+  }
+}
 function renderPhone(): void {
-  const messages = $('#phone-messages');
-  messages.innerHTML = '';
-  const available = unlockedPhoneMessages();
+  renderPhoneTabs();
+  $('#phone-messages-view').hidden = activePhoneTab !== 'messages';
+  $('#phone-private-view').hidden = activePhoneTab !== 'private';
+  $('#phone-feed-view').hidden = activePhoneTab !== 'feed';
+  $('#phone-contacts-view').hidden = activePhoneTab !== 'contacts';
+  const footer = $('#phone-footer-note');
+
+  if (activePhoneTab === 'messages') {
+    footer.textContent = 'GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS';
+    const messages = $('#phone-messages');
+    messages.innerHTML = '';
+    const available = unlockedPhoneMessages();
+    if (!available.length) {
+      const empty = document.createElement('p');
+      empty.className = 'phone-empty';
+      empty.textContent = 'No messages yet. The neighbourhood is quiet for now.';
+      messages.append(empty);
+    } else {
+      for (const message of available) {
+        const bubble = document.createElement('article');
+        bubble.className = 'phone-message';
+        const meta = document.createElement('div');
+        meta.className = 'phone-message-meta';
+        const sender = document.createElement('strong');
+        sender.textContent = message.sender;
+        const day = document.createElement('span');
+        day.textContent = message.day;
+        meta.append(sender, day);
+        const body = document.createElement('p');
+        body.textContent = message.body;
+        bubble.append(meta, body);
+        messages.append(bubble);
+      }
+    }
+    state.readMessages = [...new Set([...state.readMessages, ...available.map(message => message.id)])].slice(-100);
+    save(true);
+  } else if (activePhoneTab === 'private') {
+    footer.textContent = 'PRIVATE CONVERSATIONS · YOUR REPLIES ARE REMEMBERED';
+    renderPrivatePhoneThreads();
+  } else if (activePhoneTab === 'feed') {
+    footer.textContent = 'NEIGHBOURHOOD POSTS · PEOPLE YOU HAVE MET';
+    renderNeighbourhoodFeed();
+  } else {
+    footer.textContent = 'CONTACTS UNLOCK AS YOU GET TO KNOW PEOPLE';
+    renderPhoneContacts();
+  }
+  updatePhoneBadge();
+}
+function renderPrivatePhoneThreads(): void {
+  const container = $('#phone-private-threads');
+  container.innerHTML = '';
+  const available = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag));
   if (!available.length) {
     const empty = document.createElement('p');
     empty.className = 'phone-empty';
-    empty.textContent = 'No messages yet. The neighbourhood is quiet for now.';
-    messages.append(empty);
-  } else {
-    for (const message of available) {
-      const bubble = document.createElement('article');
-      bubble.className = 'phone-message';
-      const meta = document.createElement('div');
-      meta.className = 'phone-message-meta';
-      const sender = document.createElement('strong');
-      sender.textContent = message.sender;
-      const day = document.createElement('span');
-      day.textContent = message.day;
-      meta.append(sender, day);
-      const body = document.createElement('p');
-      body.textContent = message.body;
-      bubble.append(meta, body);
-      messages.append(bubble);
-    }
+    empty.textContent = 'Private conversations appear after you have exchanged a few words with someone.';
+    container.append(empty);
+    return;
   }
-
+  for (const thread of available) {
+    const card = document.createElement('article');
+    card.className = 'phone-private-thread';
+    const heading = document.createElement('header');
+    const name = document.createElement('strong');
+    name.textContent = thread.name;
+    const day = document.createElement('span');
+    day.textContent = thread.day;
+    heading.append(name, day);
+    const incoming = document.createElement('p');
+    incoming.className = 'phone-bubble phone-bubble-incoming';
+    incoming.textContent = thread.prompt;
+    card.append(heading, incoming);
+    const savedReply = thread.replies.find(reply => state.flags.includes('phone-replied:' + thread.id + ':' + reply.id));
+    if (savedReply) {
+      const outgoing = document.createElement('p');
+      outgoing.className = 'phone-bubble phone-bubble-outgoing';
+      outgoing.textContent = savedReply.label;
+      const response = document.createElement('p');
+      response.className = 'phone-thread-response';
+      response.textContent = thread.name + ': ' + savedReply.response;
+      card.append(outgoing, response);
+    } else {
+      const choices = document.createElement('div');
+      choices.className = 'phone-reply-choices';
+      for (const reply of thread.replies) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = reply.label;
+        button.addEventListener('click', () => {
+          state.flags.push('phone-replied:' + thread.id + ':' + reply.id);
+          state.history.push('Phone — replied to ' + thread.name + ': ' + reply.label);
+          state.history.push(thread.name + ': ' + reply.response);
+          recordJournalEntry('people', 'Message with ' + thread.name, reply.response);
+          save(true);
+          renderPhone();
+        });
+        choices.append(button);
+      }
+      card.append(choices);
+    }
+    container.append(card);
+  }
+}
+function renderNeighbourhoodFeed(): void {
+  const container = $('#phone-feed-posts');
+  container.innerHTML = '';
+  const available = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag));
+  if (!available.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = 'Posts from your neighbours will appear here as you get to know them.';
+    container.append(empty);
+    return;
+  }
+  for (const post of available) {
+    const card = document.createElement('article');
+    card.className = 'phone-feed-post';
+    const heading = document.createElement('header');
+    const author = document.createElement('strong');
+    author.textContent = post.author;
+    const day = document.createElement('span');
+    day.textContent = post.day;
+    heading.append(author, day);
+    const role = document.createElement('small');
+    role.textContent = post.role;
+    const body = document.createElement('p');
+    body.textContent = post.body;
+    const likeFlag = 'phone-liked:' + post.id;
+    const liked = state.flags.includes(likeFlag);
+    const like = document.createElement('button');
+    like.type = 'button';
+    like.textContent = liked ? '♥ LIKED' : '♡ LIKE';
+    like.setAttribute('aria-pressed', String(liked));
+    like.addEventListener('click', () => {
+      if (state.flags.includes(likeFlag)) state.flags = state.flags.filter(flag => flag !== likeFlag);
+      else {
+        state.flags.push(likeFlag);
+        state.history.push('Neighbourhood feed — liked ' + post.author + '’s post.');
+        recordJournalEntry('people', 'Neighbourhood feed', 'You liked a post by ' + post.author + '.');
+      }
+      save(true);
+      renderPhone();
+    });
+    card.append(heading, role, body, like);
+    container.append(card);
+  }
+}
+function renderPhoneContacts(): void {
   const contacts = $('#phone-contact-list');
   contacts.innerHTML = '';
   const known = phoneContacts.filter(contact => state.flags.includes(contact.flag));
@@ -211,19 +390,23 @@ function renderPhone(): void {
     contacts.append(empty);
   } else {
     for (const contact of known) {
-      const card = document.createElement('div');
+      const card = document.createElement('article');
       card.className = 'phone-contact';
       const name = document.createElement('strong');
       name.textContent = contact.name;
       const role = document.createElement('span');
       role.textContent = contact.role;
-      card.append(name, role);
+      const open = document.createElement('button');
+      open.type = 'button';
+      open.textContent = 'OPEN PRIVATE CHAT';
+      open.addEventListener('click', () => {
+        activePhoneTab = 'private';
+        renderPhone();
+      });
+      card.append(name, role, open);
       contacts.append(card);
     }
   }
-  state.readMessages = [...new Set([...state.readMessages, ...available.map(message => message.id)])].slice(-100);
-  save(true);
-  updatePhoneBadge();
 }
 
 function renderStoreEconomy(): void {
