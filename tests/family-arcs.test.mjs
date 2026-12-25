@@ -13,6 +13,7 @@ async function loadModule(path) {
 
 const family = await loadModule('src/story/arcs/family.ts');
 const personal = await loadModule('src/world/personal-activities.ts');
+const world = await loadModule('src/world/daily-loop.ts');
 
 const plans = [
   {
@@ -50,6 +51,7 @@ test('Lakshmi and Nandini each have five substantial, distinct stages across Wee
       assert.equal(event.locationId, 'home');
       assert.equal(event.completeFlag, plan.key + '-arc-' + (index + 1) + '-complete');
       assert.ok(event.text.length >= 700, event.id + ' needs substantial story content');
+      assert.match(event.text, plan.topics[index], event.id + ' should continue its established story thread');
       assert.ok(event.choices.length >= 3, event.id + ' needs meaningful conversational choices');
       assert.ok(event.choices.every(choice => choice.label.length > 12 && choice.response.length > 45));
       for (const choice of event.choices) {
@@ -70,9 +72,10 @@ test('missed family-call stages remain available later instead of becoming perma
   for (const plan of plans) {
     const missed = family.getFamilyCharacterArcEvent(plan.key, [], 6);
     assert.equal(missed.id, plan.expected[0]);
-    const afterFirst = family.getFamilyCharacterArcEvent(plan.key, [plan.expected[0].replace(/w2-.*/, 'arc-1-complete')], 2);
+    const firstComplete = plan.key + '-arc-1-complete';
+    const afterFirst = family.getFamilyCharacterArcEvent(plan.key, [firstComplete], 2);
     assert.equal(afterFirst, null, 'the next stage should respect its week gate');
-    const nextWeek = family.getFamilyCharacterArcEvent(plan.key, [plan.expected[0].replace(/w2-.*/, 'arc-1-complete')], 3);
+    const nextWeek = family.getFamilyCharacterArcEvent(plan.key, [firstComplete], 3);
     assert.equal(nextWeek.id, plan.expected[1]);
   }
 });
@@ -86,12 +89,16 @@ test('family-call activity still lets the player choose who to contact', () => {
     'personal-call-nandini',
     'personal-call-arjun'
   ]);
+  assert.equal(world.activitiesAt('home', 'MORNING', []).some(activity => activity.id === 'family-call'), false);
+  assert.equal(world.activitiesAt('home', 'EVENING', []).some(activity => activity.id === 'family-call'), true);
 });
 
 test('only Amma and Nandini are assigned continuing family arcs', () => {
   assert.deepEqual(Object.keys(family).filter(key => key.startsWith('get')), ['getFamilyCharacterArcEvent']);
   assert.equal(family.getFamilyCharacterArcEvent('lakshmi', [], 2).speaker, 'Lakshmi');
   assert.equal(family.getFamilyCharacterArcEvent('nandini', [], 2).speaker, 'Nandini');
+  const types = await readFile(new URL('../src/story/arcs/family.ts', import.meta.url), 'utf8');
+  assert.match(types, /export type FamilyArcKey = 'lakshmi' \| 'nandini'/);
 });
 
 test('family arcs are connected to the family-call choice and People journal with version-nine save compatibility', async () => {
