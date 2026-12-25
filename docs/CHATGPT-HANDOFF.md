@@ -3,7 +3,7 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Current main after handoff/CI repair:** `6b35488e983e2e677604dc01c9f1e93d1cda49b8`  
+**Latest main revision audited:** `8c54ea61786afaee8a8e9dfa269e00134706c600` (includes the final handoff status refresh)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 
 > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
@@ -51,7 +51,7 @@
 
 ## 4. Current implementation baseline (last inspected main)
 
-Main now includes the handoff/CI repair merge: `6b35488e983e2e677604dc01c9f1e93d1cda49b8`. Refresh this value at the start of the next session.
+Main includes PR #30 and the subsequent handoff-status refresh: `8c54ea61786afaee8a8e9dfa269e00134706c600`. Refresh this value at the start of the next session.
 
 Implemented or partially implemented foundations include:
 
@@ -105,7 +105,7 @@ The next CI attempt passed `tests/neighbour-homes.test.mjs` but still failed `te
 - The same workflow completed the TypeScript/Vite production build successfully.
 - The PR added `AGENTS.md`, this handoff file, a README pointer, the neighbour-home source string corrections and robust Base64 module loading in both neighbour-home test files.
 
-The push-triggered verification for the merge commit `6b35488e983e2e677604dc01c9f1e93d1cda49b8` also completed successfully. The handoff-only follow-up commit should be checked normally on the next startup.
+The push-triggered verification for the handoff-status refresh commit `8c54ea61786afaee8a8e9dfa269e00134706c600` also completed successfully: run `51854716194` — success.
 
 ## 6. Next substantive development task — current priority
 
