@@ -28,7 +28,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [x] Shared typed registry for town destinations and background mapping.
 - [x] Persistent wallet, inventory and transaction ledger.
 - [x] First version of daily activities and personal activity events, including computer time, gaming, cooking, family calls, walks and festival activities.
-- [~] Activity availability and execution exist, but there is no unified player-facing commitment/objective tracker connecting invitations, optional activities, longer-running goals and their outcomes.
+- [~] Daily activities and personal/festival events are implemented; a first typed objective model and one complete invitation-to-activity loop now connect a private message, My Plans, acceptance/decline/undecided responses, a time-gated neighbourhood activity, journal record and persistent outcome flags. Broader objective categories, calendar surfacing, additional invitation patterns and later callbacks remain outstanding.
 
 ### Destinations
 - [x] Enterable Ravi Stores and Old Junction tea stall.
@@ -40,7 +40,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 ### Home and devices
 - [~] Home explorer with living room, kitchen, veranda and Candy’s bedroom; touch hotspots, object descriptions, journal discoveries and time-advancing actions. Connected-room navigation, more rooms and deeper household simulation remain outstanding.
-- [~] Phone with group messages, private neighbour threads, neighbourhood feed, contacts, calendar, notification centre, camera and gallery. Calls, family threads, editable reminders and broader utility features remain outstanding.
+- [~] Phone with group messages, private neighbour threads, neighbourhood feed, contacts, calendar, notification centre, camera, gallery and the first My Plans commitment view. Calls, family threads, editable reminders and broader utility features remain outstanding.
 - [~] Bedroom computer desktop with project tasks, offline browser articles, local files, games entry point and editable persistent Notes app. Email, richer file management, multiple notebooks and more substantial game/media activities remain outstanding.
 
 ### Presentation and content
@@ -148,19 +148,22 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [x] Personal activity events with player choices and persistent outcome flags.
 - [x] Festival activity events with authored choices and completion flags.
 - [x] Story progression, journal entries, messages, calendar events and relationship memories already provide connected sources of narrative state.
+- [x] Typed objective definitions and lifecycle support with stable IDs, availability requirements, acceptance requirements, completion conditions and expiry.
+- [x] First end-to-end neighbourhood invitation: Ananya's private phone message → accept/decline/leave undecided → My Plans → Saturday lane activity unlocked only on acceptance → journal and persistent outcome flags.
+- [x] The first invitation handles active, declined, completed and missed states without requiring a new save-schema version.
 
 ### Work still required
-- [ ] Audit existing activity entry points and outcome flags before adding new abstractions; reuse existing definitions wherever possible.
-- [ ] Define a small typed objective/commitment model with stable IDs, source, category, status, availability conditions, completion conditions and optional expiry.
-- [ ] Support a small number of meaningful categories: story objectives, personal plans, neighbourhood invitations and optional discoveries.
-- [ ] Distinguish a commitment/invitation from an activity that is merely available. Do not turn every free-roam action into a tracked task.
-- [ ] Connect phone messages and notifications to invitations when authored content calls for it.
-- [ ] Connect scheduled events and deadlines to the in-game calendar.
-- [ ] Connect objective completion to existing activity/story flags, journal memories, relationship changes, inventory/economy and world outcomes without duplicating state.
-- [ ] Add a restrained player-facing view of current commitments and next steps; keep the journal as a record of what happened, not a second task list.
-- [ ] Support optional, missed, declined, expired and completed outcomes. A missed invitation should not silently break the main story.
-- [ ] Add tests for unlock conditions, duplicate prevention, completion, expiry, save/load and migrated saves.
-- [ ] Add authored examples that demonstrate a message/invitation → calendar or commitment → visit/interaction → consequence → later callback.
+- [ ] Audit remaining activity entry points and outcome flags before expanding the objective catalogue; reuse existing definitions wherever possible.
+- [~] The current model has one authored neighbourhood invitation. Expand carefully to story objectives, personal plans and optional discoveries only when each has a natural diegetic source and distinct purpose.
+- [x] Distinguish a commitment/invitation from an activity that is merely available. Do not turn every free-roam action into a tracked task.
+- [x] Connect the first invitation to its private phone message and a restrained player-facing My Plans view.
+- [ ] Connect relevant scheduled events and deadlines to the in-game calendar, without duplicating the existing calendar event data.
+- [~] Connect the first objective to its existing activity flag and journal outcome; broader relationship, economy, inventory and world-state consequences remain to be authored where appropriate.
+- [x] Keep the journal as a record of what happened and My Plans as a view of open commitments.
+- [~] The first invitation supports acceptance, decline, undecided, completion and missed outcomes; broader expiry/edge-case coverage and callbacks still need testing.
+- [x] Add tests for the first invitation's definition, gating, lifecycle and UI integration.
+- [ ] Add save/load and migration coverage for objective states as the model grows; current first slice reuses existing persisted flags.
+- [ ] Add more authored examples demonstrating message/invitation → plan → visit/interaction → consequence → later callback.
 
 **Design rules**
 1. Activities should emerge from people’s lives: messages, conversations, plans, household routines and discoveries.
