@@ -53,7 +53,7 @@ test('all story routes finish at the chapter ending without loops', () => {
     active.add(id);
     const beat = story[id];
     const destinations = [...(beat.next ? [beat.next] : []), ...(beat.choices ?? []).map(choice => choice.next)];
-    if (destinations.length === 0) assert.equal(id, 'monday-week-two-close', 'unexpected terminal beat: ' + id);
+    if (destinations.length === 0) assert.equal(id, 'tuesday-week-two-meera-close', 'unexpected terminal beat: ' + id);
     for (const destination of destinations) visit(destination);
     active.delete(id);
     completed.add(id);
@@ -725,10 +725,15 @@ test('week two Tuesday carries Monday choices forward and gives Meera an indepen
     { flag: 'week-two-organised-followup', next: 'tuesday-week-two-devika' },
     { flag: 'week-two-documented-drainage', next: 'tuesday-week-two-meera-callback' }
   ];
+  const routinesSource = await readFile(new URL('../src/story/routines.ts', import.meta.url), 'utf8');
+  const routinesJavascript = ts.transpileModule(routinesSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("import type { CharacterKey, LocationId } from './types';", '');
+  const routines = await import('data:text/javascript;base64,' + Buffer.from(routinesJavascript).toString('base64'));
   const choices = story['tuesday-week-two-followup'].choices;
   for (const scenario of cases) {
     const available = progression.getAvailableChoices(choices, { flags: [scenario.flag] });
-    assert.deepEqual(available.map(choice => choice.next), [scenario.next]);
+    assert.deepEqual(available.map(choice => choice.next), [scenario.next, 'tuesday-week-two-green-path']);
     assert.equal(story[scenario.next].next, 'tuesday-week-two-green-path');
   }
   assert.equal(story['monday-week-two-close'].choices[0].next, 'tuesday-week-two-start');
