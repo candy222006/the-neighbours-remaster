@@ -151,6 +151,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [x] Typed objective definitions and lifecycle support with stable IDs, availability requirements, acceptance requirements, completion conditions and expiry.
 - [x] First end-to-end neighbourhood invitation: Ananya's private phone message → accept/decline/leave undecided → My Plans → Saturday lane activity unlocked only on acceptance → journal and persistent outcome flags.
 - [x] The first invitation handles active, declined, completed and missed states without requiring a new save-schema version.
+- [x] The accepted lane clean-up is limited to its authored in-game date; Ananya’s presence moves to the lane only for that accepted event and returns to her ordinary schedule if declined.
 
 ### Work still required
 - [ ] Audit remaining activity entry points and outcome flags before expanding the objective catalogue; reuse existing definitions wherever possible.
