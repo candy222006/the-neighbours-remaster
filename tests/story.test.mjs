@@ -139,6 +139,31 @@ test('shared character arc selector prioritises Ananya, then Meera, then Devika'
   assert.match(source, /\?\? getDevikaArcEvent\(day, period, locationId, flags, relationships\.devika\)/);
 });
 
+test('Ananya’s strained final outcome does not offer an intimate invitation', async () => {
+  const sharedSource = await readFile(new URL('../src/story/arcs/ananya/shared.ts', import.meta.url), 'utf8');
+  const sharedJavascript = ts.transpileModule(sharedSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const sharedUrl = 'data:text/javascript;base64,' + Buffer.from(sharedJavascript).toString('base64');
+  const source = await readFile(new URL('../src/story/arcs/ananya/week-05.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText.replace("from './shared';", "from '" + sharedUrl + "';");
+  const arc = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const event = arc.getAnanyaWeekFive({
+    day: 'SATURDAY',
+    period: 'MORNING',
+    locationId: 'square',
+    week: 5,
+    flags: ['ananya-ch1-w4-tea-complete', 'ananya-ch1-w5-garden-complete', 'ananya-ch1-pressed-romance'],
+    stats: { familiarity: 1, trust: 0, chemistry: 0, affection: 0, respect: 0 }
+  });
+  assert.equal(event.ending, 'careful-distance');
+  assert.equal(event.choices.length, 2);
+  assert.ok(event.choices.every(choice => !/tea|meet again|another day/i.test(choice.label)));
+  assert.ok(event.choices.every(choice => choice.effects.some(effect => (effect.changes?.respect ?? 0) > 0)));
+});
+
 test('Ananya’s modular Chapter One opens from existing Chapter One memories', async () => {
   const source = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
   const weekTwo = await readFile(new URL('../src/story/arcs/ananya/week-02.ts', import.meta.url), 'utf8');
