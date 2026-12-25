@@ -98,10 +98,25 @@ export const TOWN_FESTIVALS: TownFestival[] = [
   }
 ];
 
-const weatherPatterns: WeatherCondition[][] = [
+const monsoonPatterns: WeatherCondition[][] = [
   ['cloudy', 'drizzle', 'partly-cloudy', 'rain', 'humid', 'clear', 'showers'],
   ['humid', 'cloudy', 'drizzle', 'partly-cloudy', 'showers', 'clear', 'overcast'],
   ['overcast', 'rain', 'cloudy', 'drizzle', 'humid', 'partly-cloudy', 'clear']
+];
+const postMonsoonPatterns: WeatherCondition[][] = [
+  ['cloudy', 'humid', 'showers', 'partly-cloudy', 'overcast', 'clear', 'drizzle'],
+  ['partly-cloudy', 'cloudy', 'drizzle', 'humid', 'showers', 'clear', 'cloudy'],
+  ['overcast', 'partly-cloudy', 'humid', 'showers', 'cloudy', 'clear', 'drizzle']
+];
+const drySeasonPatterns: WeatherCondition[][] = [
+  ['clear', 'partly-cloudy', 'clear', 'cloudy', 'clear', 'partly-cloudy', 'clear'],
+  ['partly-cloudy', 'clear', 'humid', 'clear', 'cloudy', 'clear', 'partly-cloudy'],
+  ['clear', 'clear', 'partly-cloudy', 'humid', 'clear', 'cloudy', 'clear']
+];
+const summerPatterns: WeatherCondition[][] = [
+  ['clear', 'humid', 'clear', 'partly-cloudy', 'humid', 'clear', 'partly-cloudy'],
+  ['humid', 'clear', 'cloudy', 'clear', 'humid', 'partly-cloudy', 'clear'],
+  ['clear', 'partly-cloudy', 'humid', 'clear', 'cloudy', 'clear', 'humid']
 ];
 
 const weatherDetails: Record<WeatherCondition, Omit<WeatherProfile, 'condition' | 'temperature'>> = {
@@ -140,11 +155,25 @@ export function formatWorldMonth(date: Date): string {
 
 export function getWeatherForDate(date: Date): WeatherProfile {
   const offset = dayOffset(date);
-  const cycle = ((Math.floor(offset / 7) % weatherPatterns.length) + weatherPatterns.length) % weatherPatterns.length;
+  const month = date.getMonth() + 1;
+  const patterns = month >= 6 && month <= 9
+    ? monsoonPatterns
+    : month === 10 || month === 11
+      ? postMonsoonPatterns
+      : [12, 1, 2].includes(month)
+        ? drySeasonPatterns
+        : summerPatterns;
+  const cycle = ((Math.floor(offset / 7) % patterns.length) + patterns.length) % patterns.length;
   const weekday = ((offset % 7) + 7) % 7;
-  const condition = weatherPatterns[cycle][weekday];
+  const condition = patterns[cycle][weekday];
   const details = weatherDetails[condition];
-  const temperature = condition === 'rain' || condition === 'showers' ? 26 + (Math.abs(offset) % 2) : condition === 'clear' ? 31 + (Math.abs(offset) % 2) : 28 + (Math.abs(offset) % 3);
+  const temperature = month >= 6 && month <= 9
+    ? 26 + (Math.abs(offset) % 4)
+    : month === 10 || month === 11
+      ? 27 + (Math.abs(offset) % 4)
+      : [12, 1, 2].includes(month)
+        ? 24 + (Math.abs(offset) % 5)
+        : 30 + (Math.abs(offset) % 5);
   return { condition, ...details, temperature };
 }
 
