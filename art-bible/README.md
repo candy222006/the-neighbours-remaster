@@ -18,6 +18,7 @@ Existing legacy background files currently remain in this directory's root to av
 
 - [Asset register](ASSET-REGISTER.md) — existing files, ownership, review status and upload conventions.
 - [Environment production queue](ENVIRONMENT-PRODUCTION-QUEUE.md) — evidence review status, completed records, visual-study status and next production dependencies.
+- [Environment interaction candidates](ENVIRONMENT-INTERACTION-CANDIDATES.md) — evidence-backed Chapter One interaction targets, cautions against false hotspots and the handoff to runtime implementation.
 - [Neighbourhood continuity and scene map](neighbourhood/CONTINUITY-AND-SCENE-MAP.md) — persistent location rules, connected views and interaction contract.
 - [Main neighbourhood spatial canon](neighbourhood/MAIN-NEIGHBOURHOOD-SPATIAL-CANON.md) — six plot identities, road/path topology, spatial relationships and recurring geography.
 - [Grandparents' home location record](locations/RAO-GRANDPARENTS-HOME.md) — proposed layout, fixed orientation and required camera views.
