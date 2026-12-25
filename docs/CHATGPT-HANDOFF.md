@@ -3,7 +3,7 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Latest main revision audited:** `6e0d1011bae48936b891cea7dd50bcf0b3b43e62` (includes the merged youth character-arc milestone)  
+**Latest main revision audited:** `effe5e8b6cca1a769e09b944d4d93f64bfc81d12` (includes the merged story, social-dialogue and handoff milestones)  
 **Merged PR:** [#31 — Replace placeholder homes with the canonical six-house neighbourhood](https://github.com/candy222006/the-neighbours-remaster/pull/31)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 
