@@ -496,7 +496,7 @@ test('title and in-game menus expose functional navigation without replacing the
     assert.ok(source.includes('id="'+id+'"') || source.includes("id='"+id+"'"), 'missing menu control: ' + id);
   }
   assert.match(source, /save\(true\);\s*\$\('#menu-modal'\)\.hidden = true;\s*\$\('#dialogue-wrap'\)\.hidden = true;/);
-  assert.match(source, /else if \(!\$\('#dialogue-wrap'\)\.hidden\) \$\('#menu-modal'\)\.hidden = false/);
+  assert.match(source, /if \(!\$\('#dialogue-wrap'\)\.hidden \|\| !\$\('#daily-life-screen'\)\.hidden\) \$\('#menu-modal'\)\.hidden = false/);
 });
 
 
