@@ -608,7 +608,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'THURSDAY',
     period: 'LATE MORNING',
-    text: "The market street is busier than the square. A vegetable cart is being unloaded, two scooters wait behind a delivery van, and the bakery has propped its side door open. I check Ajji’s list before stepping around a puddle. A flower seller is arranging jasmine into small strings while a customer waits with exact change ready in her palm. The vegetable vendor calls out the price of tomatoes, then changes it when he sees the rain starting again. A man carries a sack of rice into a provision store. Nobody moves quickly, but everyone seems to know where they need to stand. I pause near the flower stall to let a family pass with a child holding a paper windmill. The windmill turns in the wet air. By the time I reach the shop, one corner of Ajji’s list has softened from the damp. I fold it inward and keep it in my pocket."
+    text: "The market street is busier than the square. A vegetable cart is being unloaded, two scooters wait behind a delivery van, and the bakery has propped its side door open. I check Ajji’s list before stepping around a puddle. A flower seller is arranging jasmine into small strings while a customer waits with exact change ready in her palm. The vegetable vendor calls out the price of tomatoes, then changes it when he sees the rain starting again. A man carries a sack of rice into a provision store. Nobody moves quickly, but everyone seems to know where they need to stand. I pause near the flower stall to let a family pass with a child holding a paper windmill. The windmill turns in the wet air. By the time I reach the shop, one corner of Ajji’s list has softened from the damp. I fold it inward and keep it in my pocket.",
     choices: [
       { label: 'Finish the shopping first.', next: 'thursday-shopping' },
       { label: 'Stop beneath the awning while the drizzle passes.', next: 'thursday-awning' }
@@ -808,7 +808,7 @@ export const chapterOneStory: Story = {
     background: 'morning-lane',
     day: 'FRIDAY',
     period: 'AFTERNOON',
-    text: "At the neighbourhood corner, someone has pinned a fresh notice beneath the shade tree. Saturday morning: a small clean-up and planting activity, followed by tea. Residents are asked to bring gloves if they have them. A handwritten note at the bottom says, “ಬಂದರೆ ಸಾಕು. ಕೆಲಸ ಹಂಚಿಕೊಳ್ಳೋಣ.” (Just come if you can. We’ll share the work.) I read the notice twice. There is no long list of instructions, only a time, a few practical requests and a phone number for anyone who needs to borrow tools. Someone has drawn a small leaf in the corner. A woman stops beside me and asks whether I am coming. I say I am not sure yet. She nods and tells me that people usually arrive late, so I should not worry about being exactly on time. Then she points to the line about gloves. “If you do not have any, there are extra pairs. Just do not take the ones with the holes.”"
+    text: "At the neighbourhood corner, someone has pinned a fresh notice beneath the shade tree. Saturday morning: a small clean-up and planting activity, followed by tea. Residents are asked to bring gloves if they have them. A handwritten note at the bottom says, “ಬಂದರೆ ಸಾಕು. ಕೆಲಸ ಹಂಚಿಕೊಳ್ಳೋಣ.” (Just come if you can. We’ll share the work.) I read the notice twice. There is no long list of instructions, only a time, a few practical requests and a phone number for anyone who needs to borrow tools. Someone has drawn a small leaf in the corner. A woman stops beside me and asks whether I am coming. I say I am not sure yet. She nods and tells me that people usually arrive late, so I should not worry about being exactly on time. Then she points to the line about gloves. “If you do not have any, there are extra pairs. Just do not take the ones with the holes.”",
     choices: [
       { label: 'Read the details and consider joining.', next: 'friday-notice-read' },
       { label: 'Take a quick look and head home.', next: 'friday-home' }
@@ -1551,7 +1551,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'NIGHT',
     text: 'The fan turns slowly above the living room. Ajji has left a steel tumbler near the sink; Ajja’s newspaper is folded on the armrest. Outside, a scooter passes the gate and the rain tree moves once in the evening breeze. I can hear the tea stall closing somewhere down the road. Tomorrow the lane will start again without waiting for me. I set my phone down and leave the curtain open.'
-  }
+  },
   'tuesday-ananya-garden-chat': {
     speaker: 'Ananya',
     background: 'ananya-garden',
