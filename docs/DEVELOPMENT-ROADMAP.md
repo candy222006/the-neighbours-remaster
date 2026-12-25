@@ -1,12 +1,13 @@
 # Development Roadmap
 
-This roadmap describes the complete intended game, not just the current playable slice. The project is an Android-first, offline-capable, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, inspecting rooms and objects, using personal devices, meeting people in context, and seeing the world respond.
+This is the complete intended scope of THE NEIGHBOURS: an Android-first, offline-capable, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, exploring rooms, using personal devices, meeting people in context and seeing the world respond.
 
-**Status language**
-- **Complete** means implemented and verified in the playable build.
-- **Partial** means a first version exists but does not yet meet the acceptance criteria.
-- **Not started** means no meaningful playable implementation exists.
-- Art production remains separate from asset integration; do not modify or replace user-uploaded assets without explicit permission.
+## Status language
+
+- [x] Complete first version: implemented and verified in the playable build.
+- [~] Partial: a real first version exists, but it does not yet meet the full acceptance criteria.
+- [ ] Not started or still outstanding.
+- Art production and asset integration remain separate. Do not modify or replace user-uploaded assets until the user confirms the upload batch is complete and the asset hold is lifted.
 
 ## Verified baseline
 
@@ -15,109 +16,130 @@ This roadmap describes the complete intended game, not just the current playable
 - [x] First-person Candy POV and chapter/story data separation.
 - [x] Title screen, dialogue, branching choices, history, settings, local save/continue and autosave.
 - [x] Relationship dimensions, story flags, memories and authored consequences.
-- [x] First daily-life loop with four day periods, authored NPC schedules, weather/calendar and travel between currently authored map locations.
+- [x] Daily-life loop with four day periods, authored NPC schedules, weather/calendar and travel between registered destinations.
 - [x] Persistent wallet, inventory and transaction ledger.
-- [x] First enterable Ravi Stores interior with shelf browsing, item inspection, purchase flow and shopkeeper interaction.
-- [x] First enterable tea-stall interior with menu, owner/regular interactions and purchase flow.
-- [x] First phone layer: neighbourhood group messages, contacts unlocked through story progression and persistent read state.
-- [x] Week One story expansion merged to main in PR #2. Its automated validation, type-check and production build passed.
+- [x] Shared typed registry for town destinations and background mapping.
+- [x] First enterable Ravi Stores and tea-stall interiors.
+- [x] Enterable Kavya’s Bakery with a scheduled baker, product menu, wallet-checked order, time advance and persistent collection.
+- [x] Enterable Sahana Pharmacy with a scheduled pharmacist, general product information, wallet-checked purchases and bag inventory updates.
+- [~] Home explorer with living room, kitchen, veranda and bedroom; touch hotspots, object descriptions, journal discoveries and time-advancing actions. Final room art, more rooms and deeper household simulation remain outstanding.
+- [~] Phone app shell with group messages, private neighbour threads, reply choices, neighbourhood feed, saved reactions and contacts. Gallery, calls, notifications, calendar and family threads remain outstanding.
+- [~] Bedroom computer desktop with project tasks, offline browser articles, local files and a games entry point. Notes editing, email, media player and a richer desktop ecosystem remain outstanding.
+- [x] Deterministic cutscene state engine and skippable playback controller.
+- [x] First integrated arrival cinematic with captions, ambient presentation, camera drift, Skip/Escape and reduced-motion handling.
+- [x] Week One story expansion merged to main in PR #2.
 - [ ] Timed representative playthrough and continuity review. Word-count estimates are not a substitute for playtesting.
 
 ## Phase 1 — Interaction and world architecture
 
 **Goal:** replace one-off location screens with reusable systems that support a coherent, explorable world.
 
-- [ ] Audit existing scene, map, location, interaction, modal, save and time systems; record the actual source of truth for each.
-- [ ] Define a shared place/room/scene model with stable IDs, descriptions, availability, entry/exit, background presentation and discoverability.
-- [ ] Define reusable hotspots and contextual actions: inspect, use, take, buy, talk, sit, open, close, enter and leave, as appropriate.
-- [ ] Support action requirements and outcomes: time cost, wallet/inventory changes, story flags, relationship effects, journal entries and follow-up availability.
-- [ ] Ensure the same location state is used by map, travel, scene presentation, NPC presence and save data.
-- [ ] Add interaction focus/selection feedback that works with touch, keyboard and screen readers; avoid permanently cluttering the art with hotspot labels.
-- [ ] Add tests for invalid actions, unavailable places, repeated actions, save/load and state migration.
+- [x] Centralise the current town destinations in a typed location registry with access classification and background lookup.
+- [x] Add a pure contextual-action engine with requirements, costs, effects, repeat policies and atomic validation tests.
+- [~] Use room-specific hotspots and actions in the home explorer.
+- [ ] Migrate the existing shop, tea stall, bakery, pharmacy and personal-device actions onto shared interaction definitions where this reduces duplicated logic.
+- [ ] Define a general place/room/scene model with stable IDs, parent-child relationships, exits, entry requirements and presentation keys.
+- [ ] Make map, travel, scene presentation, NPC presence and place availability consume one source of truth.
+- [ ] Add common interaction feedback and accessibility behavior across every location.
+- [ ] Add save/load and migration tests for all persistent interaction outcomes.
 
-**Acceptance:** a place can be entered, explored, interacted with, exited and revisited without bespoke duplicated state logic. Actions have validated, persistent outcomes.
+**Acceptance:** places can be entered, explored, interacted with, exited and revisited without bespoke duplicated state logic. Failed actions never partially charge money, advance time or apply effects.
 
 ## Phase 2 — Home and personal spaces
 
-**Goal:** make the grandparents' house feel like a place Candy actually lives in.
+**Goal:** make the grandparents’ house feel like a place Candy actually lives in.
 
-- [ ] Build the house as connected, enterable spaces: entrance, living room, dining area, kitchen, veranda, garden and Candy's bedroom.
-- [ ] Give each room distinct objects, inspection text, contextual actions and time-sensitive details.
-- [ ] Support natural household interactions with Ajja and Ajji based on their schedules and current activity.
-- [ ] Make the bedroom a persistent personal hub: bed/rest, wardrobe, desk, computer, phone charging, keepsakes, window/weather and room customisation where appropriate.
-- [ ] Model rest and sleep as meaningful time transitions, with sensible constraints and continuity.
-- [ ] Connect room actions to inventory, journal, relationships, daily schedule and save state.
+- [~] First room explorer: living room, kitchen, veranda and Candy’s bedroom.
+- [~] First object interactions: family photograph, radio, window, kitchen shelf, kettle, counter, veranda chair, jasmine plant, desk, bed, phone and wardrobe.
+- [ ] Expand the house to include entrance, dining area, garden and other useful spaces.
+- [ ] Replace the current room navigation with clear connected-room/doorway movement while preserving touch accessibility.
+- [ ] Add meaningful interactions with Ajja and Ajji inside rooms based on their schedules and activities.
+- [ ] Add persistent room changes, keepsakes and room customisation where appropriate.
+- [~] Bedroom desk opens the in-world computer; bedroom phone opens the phone interface.
+- [ ] Expand rest/sleep behavior and connect it to day transitions and household continuity.
+- [ ] Add more room-specific actions, objects and time-sensitive details.
 
-**Acceptance:** the player can move room-to-room, inspect and use multiple objects, encounter household members, and return later to see persistent changes.
+**Acceptance:** the player can move room-to-room, inspect and use multiple objects, encounter household members and return later to see meaningful persistent changes.
 
 ## Phase 3 — Neighbourhood and enterable destinations
 
-**Goal:** every major destination should offer a small but believable activity loop, not just a decorative background and an ENTER button.
+**Goal:** every major destination should offer a believable activity loop, not just a decorative background and an ENTER button.
 
-- [x] Ravi Stores — first playable interior exists; improve its depth and integrate it with the shared place/action framework.
-- [x] Old Junction tea stall — first playable interior exists; improve its depth and integrate it with the shared place/action framework.
-- [ ] Bakery — browse products, talk to staff, place an order, wait, collect, sit/eat and encounter people.
-- [ ] Pharmacy — browse permitted everyday essentials, ask the pharmacist general product questions, purchase items and handle stock/availability.
-- [ ] Market and grocery destinations — browse stalls, compare goods, interact with vendors and make purchases.
-- [ ] Additional useful destinations selected for story and neighbourhood logic: café/eatery, clinic exterior or other community places, park/square and lakeside facilities.
-- [ ] Distinct interiors, service loops, staff and regulars for each destination.
-- [ ] Opening hours, stock, prices, crowd levels and NPC presence respond to day and time.
-- [ ] Travel and return journeys preserve context and time costs.
+- [x] Ravi Stores — shelves, products, shopkeeper interaction and purchase flow.
+- [x] Old Junction tea stall — menu, owner/regular interactions, ordering and seating interaction.
+- [x] Kavya’s Bakery — product browsing, staff interaction, purchase, waiting/time advance and collection.
+- [x] Sahana Pharmacy — everyday essentials, pharmacist questions, wallet-checked purchases and inventory updates.
+- [ ] Improve bakery with eat-in/take-away choices, seating, customer presence, stock and repeat-visit callbacks.
+- [ ] Improve pharmacy with stock/availability, more useful everyday product interactions and repeat visits.
+- [ ] Build the morning market as an interactive set of vendors and stalls.
+- [ ] Add a café/eatery and other story-relevant destinations.
+- [ ] Add more public spaces and meaningful outdoor interactions at the square, park and lakeside.
+- [ ] Make opening hours, stock, prices, crowd levels and NPC presence respond to day and time.
+- [ ] Ensure each new destination has a distinct activity loop, staff/regulars and a reason to revisit.
 
-**Acceptance:** each released destination has multiple meaningful actions, at least one persistent outcome, time-aware availability and a reason to revisit.
+**Acceptance:** each released destination has multiple meaningful actions, persistent outcomes, time-aware availability and a reason to return.
 
 ## Phase 4 — Phone and computer ecosystems
 
 **Goal:** devices are interactive places within the game, not static menus or narrative placeholders.
 
 ### Phone
-- [x] Basic neighbourhood group and contact unlock layer.
-- [ ] Home screen, app navigation, notification centre and persistent unread/read state.
-- [ ] Private message threads with family and neighbours; replies, history and message consequences.
-- [ ] Neighbourhood/social feed with authored posts, comments/reactions and time-aware updates.
-- [ ] Gallery with discovered/taken story photographs and image captions.
-- [ ] Contacts, call history and authored calls/video calls.
+- [~] App navigation shell with Messages, Private, Neighbourhood and Contacts.
+- [x] Neighbourhood group messages with persistent read state.
+- [x] Private neighbour threads with authored reply choices and saved history/journal outcomes.
+- [x] Neighbourhood feed with story-unlocked posts and persistent likes.
+- [ ] Full home screen, notification centre and actionable notification history.
+- [ ] Family message threads and richer private conversation history.
+- [ ] Gallery with discovered/taken photographs and captions.
+- [ ] Calls and authored video-call experiences with call history.
 - [ ] Calendar, reminders and event notifications.
-- [ ] Settings and believable utility apps; only add apps when their interactions are functional.
-- [ ] Device use consumes or fits into time and respects story availability.
+- [ ] More utility apps, settings and media features when they have real interactions.
+- [ ] Keep message, event and contact availability consistent with story/world progression.
 
 ### Computer
-- [ ] A computer desktop inside Candy's bedroom with a consistent app/window model.
-- [ ] Functional personal-project workspace with saved progress.
-- [ ] Browser/research experience using authored offline content.
-- [ ] File manager and documents/notes.
-- [ ] Media and game activities with meaningful state, not empty buttons.
-- [ ] Notifications/messages where appropriate, with continuity shared with the phone.
+- [~] In-world desktop opened from Candy’s bedroom.
+- [x] Projects workspace with saved task completion.
+- [x] Offline browser with authored reference articles and read-state progression.
+- [x] Local files with story-unlocked documents.
+- [~] Games entry point reuses the current gaming activity flow.
+- [ ] Editable notes and personal documents.
+- [ ] Email/messaging, richer file management and a proper personal-project workspace.
+- [ ] Media player and more substantial game activities.
+- [ ] Share relevant fictional content between computer and phone where it makes narrative sense.
 
-**Acceptance:** device activity can be entered and exited, state persists, content evolves over time, and important messages/events can be revisited.
+**Acceptance:** device activity can be entered and exited, state persists, content evolves over time, and important messages/events/files can be revisited.
 
 ## Phase 5 — Character presentation, animation and cutscenes
 
 **Goal:** scenes feel directed and alive while remaining deterministic, skippable and performant on Android.
 
-- [ ] Reusable character presentation system: identity, portrait, expression, pose, position, layering and entrance/exit.
+- [x] Deterministic cutscene timeline state reducer.
+- [x] Skippable playback controller; natural completion and Skip resolve to the same final state.
+- [x] First integrated arrival cinematic with captions, ambience, camera drift, Skip/Escape and reduced-motion handling.
+- [~] Existing character portraits, expression/pose data, natural blinking and entrance motion foundations.
+- [ ] Reusable character staging: identity, expression, pose, position, layering and entrance/exit.
 - [ ] Expression and pose changes triggered by dialogue, context and character state.
 - [ ] Subtle idle animation: blinking, breathing, posture shifts and contextual gestures where assets support them.
 - [ ] Scene staging for multiple characters and foreground/background layers.
-- [ ] Reusable cutscene timeline with ordered steps for background, character, movement, camera/framing, fades, text, ambience and waits.
-- [ ] Visible skip control; skipping must produce the same final story and world state as watching the scene.
-- [ ] Ambient animation and transitions for rain, wind, steam, foliage, lighting and time-of-day changes.
-- [ ] Audio system for music, ambience, dialogue cues and UI feedback, with volume controls and graceful missing-asset handling.
-- [ ] Reduced-motion and mute options; avoid animation that blocks interaction or causes discomfort.
+- [ ] Character movement and camera/framing choreography in representative social cutscenes.
+- [ ] Ambient animation for rain, wind, steam, foliage, lighting and time-of-day changes.
+- [ ] Audio system for music, ambience, dialogue cues and UI feedback, with volume controls and missing-asset handling.
+- [ ] Reduced-motion and mute settings applied consistently.
 
-**Acceptance:** a sample arrival sequence and representative social scene work end-to-end, can be skipped safely, and remain smooth at Android target sizes.
+**Acceptance:** an arrival sequence and representative social scene work end-to-end, can be skipped safely, and remain smooth at Android target sizes.
 
 ## Phase 6 — Living-world simulation and continuity
 
-- [ ] Unify time, travel, room/place availability, NPC schedules and event scheduling.
-- [ ] Make NPCs perform authored activities independently of the player's current scene.
+- [~] Shared daily periods, travel, authored NPC schedules, weather/calendar and location presence.
+- [ ] Unify time, room/place availability, travel, schedules and event scheduling.
+- [ ] Make NPCs perform authored activities independently of the player’s current scene.
 - [ ] Add contextual encounters, recurring routines and revisits with memory.
-- [ ] Connect social devices, shops, household spaces, journal, economy and story progression.
+- [ ] Connect devices, shops, household spaces, journal, economy and story progression.
 - [ ] Add calendar reminders and event invitations when authored content needs them.
 - [ ] Ensure consequences are visible later through dialogue, availability, messages, inventory, journal or world state.
 - [ ] Add robust save migration and recovery tests for every new persistent system.
 
-**Acceptance:** the same day and world state are respected across map, scenes, devices, shops, schedules, story and save/load.
+**Acceptance:** the same day and world state are respected across map, rooms, scenes, devices, shops, schedules, story and save/load.
 
 ## Phase 7 — Story, content and balance
 
@@ -132,7 +154,7 @@ This roadmap describes the complete intended game, not just the current playable
 
 - [ ] Resume asset integration only when the user confirms the upload batch is complete and the asset hold is lifted.
 - [ ] Validate character identity consistency, scale, camera perspective and scene continuity against approved references.
-- [ ] Replace temporary scene compositions with approved backgrounds and character assets.
+- [ ] Replace temporary scene compositions and CSS environment placeholders with approved art.
 - [ ] Ensure every hotspot aligns with the environment and has clear touch feedback.
 - [ ] Add sound and visual effects with performance budgets and fallback behavior.
 - [ ] Review typography, hierarchy, spacing, transitions, empty states and error states across every screen.
