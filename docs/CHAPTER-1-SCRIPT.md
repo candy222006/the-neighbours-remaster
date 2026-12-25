@@ -1339,7 +1339,7 @@ The first-pass screenplay above has been expanded in the executable scene graph.
 
 The target remains **2–3 hours for a normal first playthrough of Week One**, with **5–6 hours** for a player who explores thoroughly, follows optional conversations and revisits branches.
 
-The current executable scene text is approximately **11,400 words** before choice labels, UI pacing, scene transitions and exploration. At 150 words per minute, that is about 76 minutes of uninterrupted reading. This is not a playtest result and does not yet prove the target. The next story pass should add depth where it creates new character understanding or consequences, then a measured playthrough should establish the real duration.
+The current executable scene text is approximately **12,500 words** before choice labels, UI pacing, scene transitions and exploration. At 150 words per minute, that is about 83 minutes of uninterrupted reading. This is not a playtest result and does not yet prove the target. The next story pass should add depth where it creates new character understanding or consequences, then a measured playthrough should establish the real duration.
 
 **Executable scene source:** `src/story/chapter-1.ts`  
 **Status:** Expanded draft; not yet playtested or locked.
