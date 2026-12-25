@@ -157,6 +157,7 @@ let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' = 'messages';
 let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' = 'desktop';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
+let marketVendorAnswer = '';
 let stopPortraitBlink: (() => void) | null = null;
 let activeBlinkCharacter: CharacterKey | null = null;
 
@@ -421,6 +422,79 @@ function renderPhoneContacts(): void {
       card.append(name, role, open);
       contacts.append(card);
     }
+  }
+}
+
+function renderMarket(): void {
+  $('#market-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const tabs = $('#market-stall-tabs');
+  tabs.innerHTML = '';
+  for (const stall of MARKET_STALLS) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = stall.name;
+    button.className = activeMarketStall === stall.id ? 'is-current' : '';
+    button.setAttribute('aria-pressed', String(activeMarketStall === stall.id));
+    button.addEventListener('click', () => {
+      activeMarketStall = stall.id;
+      marketVendorAnswer = '';
+      renderMarket();
+    });
+    tabs.append(button);
+  }
+  const stall = getMarketStall(activeMarketStall) ?? MARKET_STALLS[0];
+  $('#market-vendor-avatar').textContent = stall.vendor.slice(0, 1);
+  $('#market-vendor-name').textContent = stall.vendor;
+  $('#market-vendor-role').textContent = stall.role;
+  $('#market-vendor-greeting').textContent = stall.greeting;
+  $('#market-vendor-answer').textContent = marketVendorAnswer;
+  const products = $('#market-products');
+  products.innerHTML = '';
+  for (const product of MARKET_PRODUCTS.filter(item => item.stallId === stall.id)) {
+    const card = document.createElement('article');
+    card.className = 'market-product';
+    const name = document.createElement('strong');
+    name.textContent = product.name;
+    const description = document.createElement('p');
+    description.textContent = product.description;
+    const buy = document.createElement('button');
+    buy.type = 'button';
+    buy.textContent = 'ADD TO BAG · ₹' + product.price;
+    buy.disabled = state.economy.wallet < product.price;
+    buy.addEventListener('click', () => {
+      const purchase = recordExpense(state.economy, product.price, product.name + ' at the morning market');
+      if (!purchase.ok) {
+        toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
+        renderMarket();
+        return;
+      }
+      state.economy = {
+        ...purchase.state,
+        inventory: {
+          ...purchase.state.inventory,
+          [product.id]: (purchase.state.inventory[product.id] ?? 0) + 1
+        }
+      };
+      state.history.push('Morning market — Bought ' + product.name + ' for ₹' + product.price + '.');
+      recordJournalEntry('activity', 'Market purchase · ' + product.name, 'Added ' + product.name + ' to your bag for ₹' + product.price + '.');
+      save(true);
+      renderMarket();
+      toast(product.name + ' added to your bag.');
+    });
+    card.append(name, description, buy);
+    products.append(card);
+  }
+}
+function askMarketVendor(): void {
+  const stall = getMarketStall(activeMarketStall);
+  if (!stall) return;
+  marketVendorAnswer = stall.freshToday;
+  $('#market-vendor-answer').textContent = marketVendorAnswer;
+  const flag = 'market-talked:' + stall.id;
+  if (!state.flags.includes(flag)) {
+    state.flags.push(flag);
+    recordJournalEntry('people', 'A word with ' + stall.vendor, marketVendorAnswer);
+    save(true);
   }
 }
 
