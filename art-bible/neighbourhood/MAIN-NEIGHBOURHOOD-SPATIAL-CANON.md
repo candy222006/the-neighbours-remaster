@@ -66,6 +66,12 @@ The neighbourhood should feel walkable. These distances are not intended to make
 
 The loop gives the player more than one way to walk between familiar places while keeping navigation legible. The road is continuous; the pedestrian path is a secondary shortcut.
 
+## Shared corner placement
+
+The Chapter One story bible specifies a shared corner with a shade tree, bench and notice board. Reconcile this with the entrance-only notice-board rule by placing the shared corner at or just inside the south-west town connector, where the residential road begins. It is an entrance-side pause point, not a formal park and not a second central-green plaza.
+
+Use `neighbourhood-shared-corner` as its scene ID. Keep its exact camera bearing and the identity of its shade tree provisional until a visual reference is approved. The western rain-tree cluster and central swale remain separate fixed anchors unless later evidence establishes otherwise.
+
 ## Shared environmental anchors
 
 These anchors must recur consistently whenever the same area is shown:
