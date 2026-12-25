@@ -3,16 +3,22 @@ import assert from 'node:assert/strict';
 import ts from 'typescript';
 import { readFile } from 'node:fs/promises';
 
-async function loadModule(path) {
+async function transpileToDataUrl(path) {
   const source = await readFile(new URL(path, import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
-  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  return 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
 }
 
-const { playCutscene } = await loadModule('../src/animation/cutscene-player.ts');
-const { EMPTY_CUTSCENE_STATE, resolveCutscene } = await loadModule('../src/animation/cutscene.ts');
+const cutsceneUrl = await transpileToDataUrl('../src/animation/cutscene.ts');
+const playerSource = await readFile(new URL('../src/animation/cutscene-player.ts', import.meta.url), 'utf8');
+const playerJavascript = ts.transpileModule(playerSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText.replace("from './cutscene'", "from '" + cutsceneUrl + "'");
+const playerUrl = 'data:text/javascript;base64,' + Buffer.from(playerJavascript).toString('base64');
+const { playCutscene } = await import(playerUrl);
+const { EMPTY_CUTSCENE_STATE, resolveCutscene } = await import(cutsceneUrl);
 
 const definition = {
   id: 'skippable-arrival',
