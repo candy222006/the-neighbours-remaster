@@ -23,6 +23,7 @@ Build a coherent, polished character-driven visual novel rather than many discon
 - [ ] Establish character portrait, expression and pose system.
 - [ ] Establish illustrated background and time/weather variants.
 - [ ] Add music, ambient sound and subtle transitions.
+- [ ] Add a reusable code-driven cutscene system: represent a cutscene as an ordered list of timed steps (background, character, movement, camera zoom, fade, rain/ambient effect, text and wait); support a visible Skip control; and ensure skipping applies the same final scene/game state as letting the sequence finish. Prove the system with one short arrival cutscene. Keep it asset-agnostic so placeholder layers can be used until the later art phase.
 - [x] Add versioned local save data, migration support and autosave.
 
 ## Phase 3 — Relationship and life-simulation layer
