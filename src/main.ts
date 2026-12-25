@@ -1340,7 +1340,7 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
   state.world = advanceWorldTime(state.world);
   save(true);
   renderDailyLife();
-  renderHomeExploration(room.id);
+  renderHomeExploration();
 }
 
 function openPersonalActivity(event: PersonalActivityEvent): void {
