@@ -1231,6 +1231,8 @@ function openPersonalActivity(event: PersonalActivityEvent): void {
         state.history.push('You chose: ' + choice.label);
         state.history.push(choice.response);
         if (!state.flags.includes(choice.flag)) state.flags.push(choice.flag);
+        if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
+        recordJournalEntry(event.completeFlag ? 'festival' : 'personal', event.title, choice.response);
         state.world = advanceWorldTime(state.world);
         $('#personal-activity-modal').hidden = true;
         save(true);
@@ -1265,6 +1267,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
         state.history.push(event.speaker + ' — ' + event.title + ': ' + event.text);
         state.history.push('You chose: ' + choice.label);
         state.history.push(event.speaker + ': ' + choice.response);
+        recordJournalEntry('people', event.speaker + ' · ' + event.title, choice.response);
         applyChoiceEffects(state, choice.effects);
         if (!state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
         state.world = advanceWorldTime(state.world);
