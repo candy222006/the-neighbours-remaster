@@ -118,7 +118,7 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
   { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Taking a short break between household errands', locationId: 'market', status: 'around', days: ['THURSDAY'], periods: ['MORNING'], requiresFlag: 'returned-devika-folder' },
   { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Finishing a market errand and collecting a late lunch', locationId: 'market', status: 'busy', days: weekdays, periods: ['AFTERNOON'], requiresFlag: 'returned-devika-folder' },
   { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Taking a short break at the tea stall', locationId: 'tea', status: 'around', days: ['WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['EVENING'], requiresFlag: 'returned-devika-folder' },
-  { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Checking the volunteer rota at the town square', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'returned-devika-folder' }
+  { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'Checking the volunteer rota at the town square', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'returned-devika-folder' },
 
   // Neighbour-home residents are visible only in the periods authored for their household.
   // Their presence is a visit-availability signal, not an automatic friendship or introduction.
