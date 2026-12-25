@@ -4,7 +4,7 @@ export type BackgroundKey = 'arrival' | 'veranda' | 'living-room' | 'morning-lan
 
 export type AmbientEffect = 'none' | 'breeze' | 'rain' | 'steam';
 
-export type CharacterKey = 'ananya' | 'meera' | 'devika' | 'isha-shetty' | 'kabir-shetty' | 'rohan-nayak' | 'tara-nayak';
+export type CharacterKey = 'ananya' | 'meera' | 'devika' | 'isha-shetty' | 'kabir-shetty' | 'rohan-nayak' | 'tara-nayak' | 'ajja' | 'ajji';
 
 export type CharacterExpression = 'neutral' | 'warm' | 'amused' | 'focused' | 'thoughtful' | 'concerned';
 export type CharacterPose = 'standing' | 'seated' | 'working' | 'holding-camera' | 'leaning';
