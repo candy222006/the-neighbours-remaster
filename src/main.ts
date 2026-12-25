@@ -254,12 +254,9 @@ function save(quiet = false): void {
 
 function load(): boolean {
   try {
-    const current = localStorage.getItem(SAVE_KEY);
-    const legacy = current ? null : localStorage.getItem(LEGACY_SAVE_KEY);
-    const older = current || legacy ? null : localStorage.getItem(OLDER_SAVE_KEY);
-    const oldest = current || legacy || older ? null : localStorage.getItem(OLDEST_SAVE_KEY);
-    const oldestest = current || legacy || older || oldest ? null : localStorage.getItem(OLDESTEST_SAVE_KEY);
-    const raw = current || legacy || older || oldest || oldestest;
+    const raw = [SAVE_KEY, LEGACY_SAVE_KEY, OLDER_SAVE_KEY, OLDEST_SAVE_KEY, OLDESTEST_SAVE_KEY, ANCIENT_SAVE_KEY]
+      .map(key => localStorage.getItem(key))
+      .find((value): value is string => !!value);
     if (!raw) return false;
     const parsed: unknown = JSON.parse(raw);
     if (!parsed || typeof parsed !== 'object') return false;
@@ -289,7 +286,9 @@ function load(): boolean {
     };
 
     state = {
-      version: 6,
+      version: 7,
+      mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
+      world: normalizeWorldState(candidate.world),
       beatId: candidate.beatId,
       economy: normalizeEconomyState(candidate.economy),
       readMessages: Array.isArray(candidate.readMessages) ? [...new Set(candidate.readMessages.filter((id): id is string => typeof id === 'string').map(id => id.slice(0, 100)))].slice(-100) : [],
@@ -416,7 +415,11 @@ function currentLocationId(): string {
 function renderTownMap(): void {
   const current = currentLocationId();
   const beat = story[state.beatId];
-  const presence = getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
+  const presence = state.mode === 'free-roam'
+    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags).map(person => ({
+        name: person.name, locationId: person.locationId, status: person.status
+      }))
+    : getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
   const selected = townLocations.find(location => location.id === selectedMapLocation) ?? townLocations[0];
   const pins = $('#town-map-pins');
   const directory = $('#map-directory');
@@ -474,7 +477,11 @@ function renderTownLife(): void {
   const beat = story[state.beatId];
   const container = $('#town-life-presence');
   container.innerHTML = '';
-  const presence = getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
+  const presence = state.mode === 'free-roam'
+    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags).map(person => ({
+        ...person, location: townLocations.find(place => place.id === person.locationId)?.name ?? person.locationId
+      }))
+    : getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
   if (!presence.length) {
     const empty = document.createElement('div');
     empty.className = 'town-life-empty';
@@ -508,6 +515,174 @@ function renderTownLife(): void {
     container.append(card);
   }
 }
+function renderDailyLife(): void {
+  const day = currentWorldDay(state.world);
+  const period = currentWorldPeriod(state.world);
+  $('#daily-date').textContent = 'WEEK ' + state.world.week + ' · ' + day;
+  $('#daily-time').textContent = period;
+  const clock = $('#daily-clock-track');
+  clock.innerHTML = '';
+  for (const slot of ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT']) {
+    const item = document.createElement('span');
+    item.textContent = slot;
+    if (slot === period) item.className = 'is-current';
+    clock.append(item);
+  }
+
+  const places = $('#daily-places');
+  places.innerHTML = '';
+  for (const place of townLocations) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'daily-place-button' + (place.id === state.world.locationId ? ' is-current' : '');
+    const name = document.createElement('strong');
+    name.textContent = place.name;
+    const type = document.createElement('small');
+    type.textContent = place.type;
+    button.append(name, type);
+    button.addEventListener('click', () => {
+      state.world = travelToPlace(state.world, place.id as WorldState['locationId']);
+      save(true);
+      renderDailyLife();
+    });
+    places.append(button);
+  }
+
+  const place = townLocations.find(item => item.id === state.world.locationId) ?? townLocations[0];
+  const currentPlace = $('#daily-current-place');
+  currentPlace.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = place.name;
+  const description = document.createElement('p');
+  description.textContent = place.description;
+  currentPlace.append(heading, description);
+
+  const activities = $('#daily-activities');
+  activities.innerHTML = '';
+  const localPeople = peopleAt(day, period, state.world.locationId, state.flags);
+  const availableActivities = activitiesAt(state.world.locationId, period, state.flags)
+    .filter(activity => activity.id !== 'ananya-garden' || localPeople.some(person => person.id === 'ananya' && person.status === 'around'));
+  if (!availableActivities.length) {
+    const empty = document.createElement('p');
+    empty.className = 'daily-empty';
+    empty.textContent = 'There is nothing in particular to do here at this hour. You can choose another place or let the day move on.';
+    activities.append(empty);
+  }
+  for (const activity of availableActivities) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'daily-activity-button';
+    const label = document.createElement('strong');
+    label.textContent = activity.label;
+    const detail = document.createElement('span');
+    detail.textContent = activity.description;
+    const cost = document.createElement('small');
+    cost.textContent = 'USES THIS PART OF THE DAY';
+    button.append(label, detail, cost);
+    button.addEventListener('click', () => {
+      const result = performDailyActivity(state.world, activity.id, state.flags);
+      if (!result) return;
+      state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + result.activity.description);
+      state.world = result.state;
+      save(true);
+      renderDailyLife();
+    });
+    activities.append(button);
+  }
+
+  const people = $('#daily-people');
+  people.innerHTML = '';
+  if (!localPeople.length) {
+    const empty = document.createElement('p');
+    empty.className = 'daily-empty';
+    empty.textContent = 'Nobody you know is scheduled to be here right now.';
+    people.append(empty);
+  }
+  for (const person of localPeople) {
+    const card = document.createElement('article');
+    card.className = 'daily-person-card';
+    const top = document.createElement('div');
+    top.className = 'daily-person-top';
+    const name = document.createElement('strong');
+    name.textContent = person.name;
+    const status = document.createElement('small');
+    status.textContent = person.status === 'around' ? 'AVAILABLE' : 'BUSY';
+    status.className = person.status;
+    top.append(name, status);
+    const activity = document.createElement('p');
+    activity.textContent = person.activity;
+    card.append(top, activity);
+    if (person.status === 'around') {
+      const flag = 'daily-social:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + person.id;
+      const talk = document.createElement('button');
+      talk.type = 'button';
+      talk.textContent = state.flags.includes(flag) ? 'ALREADY CAUGHT UP' : 'SPEND A FEW MINUTES';
+      talk.disabled = state.flags.includes(flag);
+      talk.addEventListener('click', () => spendTimeWithPerson(person));
+      card.append(talk);
+    }
+    people.append(card);
+  }
+
+  const schedule = $('#daily-schedule');
+  schedule.innerHTML = '';
+  const townPeople = allScheduledPeople(day, period, state.flags);
+  if (!townPeople.length) {
+    const empty = document.createElement('p');
+    empty.className = 'daily-empty';
+    empty.textContent = 'The neighbourhood is between appointments.';
+    schedule.append(empty);
+  }
+  for (const person of townPeople) {
+    const row = document.createElement('div');
+    row.className = 'daily-schedule-person';
+    const top = document.createElement('div');
+    const name = document.createElement('strong');
+    name.textContent = person.name;
+    const status = document.createElement('small');
+    status.textContent = person.status === 'around' ? 'AROUND' : 'BUSY';
+    top.append(name, status);
+    const detail = document.createElement('p');
+    detail.textContent = person.activity;
+    const location = document.createElement('span');
+    location.textContent = townLocations.find(item => item.id === person.locationId)?.name ?? person.locationId;
+    row.append(top, detail, location);
+    schedule.append(row);
+  }
+
+  const currentBackground = place.backgrounds[0] ?? (place.id === 'lake' ? 'green-path' : 'morning-lane');
+  $('#scene-art').className = 'scene-art scene-' + currentBackground + ' time-' + period.toLowerCase() + ' effect-none';
+  $('#chapter-tag').textContent = 'DAILY LIFE · WEEK ' + state.world.week + ' · ' + day;
+  $('#explore-button').hidden = false;
+}
+
+function spendTimeWithPerson(person: VisiblePerson): void {
+  const day = currentWorldDay(state.world);
+  const period = currentWorldPeriod(state.world);
+  const flag = 'daily-social:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + person.id;
+  if (state.flags.includes(flag) || person.status !== 'around' || person.locationId !== state.world.locationId) return;
+  const exchanges: Record<string, string> = {
+    ajja: 'Ajja tells you a little about what he has been reading, then asks whether you have seen the changes near the lake.',
+    ajji: 'Ajji checks whether you have eaten, then finds a small household update to tell you. Somehow both questions arrive together.',
+    ananya: 'Ananya pauses between tasks. You exchange a few ordinary updates; she is friendly, but clearly has the rest of her day to manage.',
+    meera: 'Meera shows you a detail she noticed nearby, then checks the time before heading back to her work.',
+    devika: 'Devika gives you a brief update about her day. She is cordial, though she does not let a quick break become an open-ended conversation.'
+  };
+  state.flags.push(flag);
+  state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + (exchanges[person.id] ?? 'You exchange a few friendly words before getting on with the day.'));
+  state.world = advanceWorldTime(state.world);
+  save(true);
+  renderDailyLife();
+}
+
+function showDailyLife(): void {
+  $('#title-screen').hidden = true;
+  $('#dialogue-wrap').hidden = true;
+  $('#daily-life-screen').hidden = false;
+  $('#explore-button').hidden = false;
+  renderDailyLife();
+}
+
 function render(): void {
   const beat = story[state.beatId];
   let enteredFlags = false;
@@ -566,6 +741,7 @@ function render(): void {
   choices.innerHTML = '';
   $('#next-button').hidden = availableChoices.length > 0 || !beat.next;
   $('#chapter-complete').hidden = availableChoices.length > 0 || !!beat.next;
+  $('#explore-button').hidden = state.mode !== 'free-roam';
   for (const choice of availableChoices) {
     const button = document.createElement('button');
     button.className = 'choice-button';
@@ -587,6 +763,11 @@ function render(): void {
 function begin(resume: boolean): void {
   if (!resume) state = freshState();
   $('#title-screen').hidden = true;
+  if (state.mode === 'free-roam') {
+    showDailyLife();
+    return;
+  }
+  $('#daily-life-screen').hidden = true;
   $('#dialogue-wrap').hidden = false;
   render();
 }
@@ -615,6 +796,29 @@ $('#return-title-button').addEventListener('click', () => {
 });
 $('#continue-button').addEventListener('click', () => begin(true));
 $('#next-button').addEventListener('click', advance);
+$('#start-free-roam').addEventListener('click', () => {
+  if (state.beatId !== 'sunday-end') return;
+  state.mode = 'free-roam';
+  state.world = { ...DEFAULT_WORLD_STATE, week: 2 };
+  state.history.push('The first week ends. A new week begins, and the neighbourhood is yours to explore at your own pace.');
+  save(true);
+  showDailyLife();
+});
+$('#explore-button').addEventListener('click', showDailyLife);
+$('#daily-wait-button').addEventListener('click', () => {
+  const oldDay = currentWorldDay(state.world);
+  const oldPeriod = currentWorldPeriod(state.world);
+  state.world = advanceWorldTime(state.world);
+  state.history.push('Waited through ' + oldPeriod.toLowerCase() + ' on ' + oldDay.toLowerCase() + '.');
+  save(true);
+  renderDailyLife();
+});
+$('#daily-return-story').addEventListener('click', () => {
+  state.mode = 'story';
+  $('#daily-life-screen').hidden = true;
+  $('#dialogue-wrap').hidden = false;
+  render();
+});
 $('#map-button').addEventListener('click', () => { selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
