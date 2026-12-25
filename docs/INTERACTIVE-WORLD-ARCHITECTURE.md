@@ -28,7 +28,7 @@ A location is not considered interactive merely because it has a background, a m
 | Bakery | Enterable bakery, scheduled baker, menu, wallet-checked order, time advance and collection | Needs eat-in/take-away choices, seating, stock and customer variation |
 | Pharmacy | Enterable pharmacy, scheduled pharmacist, everyday essentials, general product questions and bag purchases | Needs stock/availability and richer repeat-visit interactions |
 | Morning market | Two scheduled vendors, produce/spice stalls, fresh-today dialogue and bag purchases | Needs bargaining, variable stock, crowd simulation and freshness changes over time |
-| Home | Four-room explorer: living room, kitchen, veranda and bedroom; touch hotspots, object inspection and time actions | Needs more rooms, connected doorway navigation, household encounters, final art and deeper object state |
+| Home | Grandparents’ four-room explorer; canonical six-house directory; five authored neighbour-home interiors; tested visit/access lifecycle | Neighbour-home visits are not yet wired into the town map, daily-life UI, resident schedules or story encounters; deeper persistence, final art and connected-doorway navigation remain outstanding |
 | Phone | App shell with group messages, private neighbour threads, saved replies, neighbourhood feed, likes and contacts | Needs home screen, notifications, gallery, calls, calendar, family threads and richer social features |
 | Computer | In-world desktop with projects, offline browser, local files and games entry point | Needs editable notes, email, media, richer apps and cross-device continuity |
 | Interaction engine | Pure atomic contextual-action engine with requirements, costs, effects and repeat policies | Existing location screens are not all migrated; generic hotspot/place model remains outstanding |
@@ -104,6 +104,8 @@ All persistent additions require:
 Connected room navigation should be spatially legible: doorway/room transitions, clear back/exit affordance and persistent room identity. Hotspots are tied to the room, not globally visible.
 
 Bedroom is a hub rather than a menu. The desk opens the computer, the phone is a device, the bed supports rest/sleep, wardrobe and keepsakes support inspection/customisation, and the window reflects time/weather. These actions share time and save state.
+
+Neighbour homes are described by the five-entry `NEIGHBOUR_HOMES` content registry. `PRINCIPAL_HOUSES` is the canonical six-house directory: it includes the grandparents’ existing home (whose room content remains in `home-rooms.ts`) and the five neighbour households. The pure visit lifecycle validates room access and action repeat limits, but the current main UI has not yet integrated that lifecycle. Do not confuse the existence of a content blueprint with a playable, enterable home.
 
 ### Shops and service places
 Each shop uses the same interaction engine but owns its own service content:
