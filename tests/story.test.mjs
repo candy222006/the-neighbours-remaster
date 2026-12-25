@@ -981,7 +981,7 @@ test('approved neighbour portraits are wired into dialogue and the people journa
   assert.match(source, /id="character-portrait"/);
   assert.match(source, /portraitImage\.src = portraitAssets\[activePerson\.key\]/);
   assert.match(source, /className = 'person-portrait'/);
-  assert.match(source, /portrait\.src = portraitAssets\[person\.key\]/);
+  assert.match(source, /portrait\.src = portraitPath/);
   assert.match(source, /\$<HTMLButtonElement>\('#visit-location-button'\)/);
 });
 
