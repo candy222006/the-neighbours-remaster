@@ -761,7 +761,7 @@ test('week two Wednesday gives Ananya an independent design-work scene with opti
   assert.equal(story['wednesday-week-two-breakfast'].speaker, 'Saraswathi');
   assert.equal(story['wednesday-week-two-ananya-work'].locationId, 'ananya');
   assert.deepEqual(story['wednesday-week-two-ananya-work'].choices.map(choice => choice.next), ['wednesday-week-two-ananya-opinion', 'wednesday-week-two-ananya-process']);
-  assert.ok(story['wednesday-week-two-ananya-opinion'].text.includes('fresh eyes'));
+  assert.ok(story['wednesday-week-two-ananya-opinion'].text.includes('That is useful, actually'));
   assert.ok(story['wednesday-week-two-ananya-process'].text.includes('Light first'));
   assert.equal(story['wednesday-week-two-ananya-close'].next, 'wednesday-week-two-wrap');
   const presence = routines.getTownPresence('WEDNESDAY', 'LATE MORNING', 'wednesday-week-two-ananya-work', 'Ananya', []);
