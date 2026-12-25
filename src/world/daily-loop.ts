@@ -122,7 +122,6 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
 
   // Neighbour-home residents are visible only in the periods authored for their household.
   // Their presence is a visit-availability signal, not an automatic friendship or introduction.
-  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'At home between work and family routines', locationId: 'ananya', status: 'around', days: ['TUESDAY', 'FRIDAY'], periods: ['MORNING'], requiresFlag: 'met-ananya' },
   { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Sorting photographs and taking a break at home', locationId: 'meera-home', status: 'around', days: ['TUESDAY', 'THURSDAY'], periods: ['AFTERNOON'], requiresFlag: 'met-meera' },
   { id: 'devika', name: 'Devika Menon', role: 'Legal consultant', activity: 'At home between professional commitments', locationId: 'devika-home', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY'], periods: ['EVENING'], requiresFlag: 'returned-devika-folder' },
   { id: 'kiran-shetty', name: 'Kiran Shetty', role: 'Civil engineering consultant', activity: 'Reviewing plans at home after returning from a site visit', locationId: 'shetty-home', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY'], periods: ['EVENING'] },
