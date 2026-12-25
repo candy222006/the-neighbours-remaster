@@ -277,6 +277,92 @@ function isValidSlotId(value: string | null): value is string {
   return !!value && slotIds.includes(value);
 }
 
+function loadUserSettings(): void {
+  try {
+    const raw = localStorage.getItem(SETTINGS_KEY);
+    if (raw) {
+      const candidate = JSON.parse(raw) as Record<string, unknown>;
+      if ([1, 1.12, 1.24].includes(Number(candidate.textScale))) textScale = Number(candidate.textScale);
+      if (['slow', 'normal', 'fast', 'instant'].includes(String(candidate.textSpeed))) textSpeed = candidate.textSpeed as TextSpeed;
+      skipReadText = candidate.skipReadText !== false;
+    }
+  } catch {
+    textScale = 1;
+    textSpeed = 'normal';
+    skipReadText = true;
+  }
+  $('#text-size').value = String(textScale);
+  $('#text-speed').value = textSpeed;
+  $('#skip-read-text').checked = skipReadText;
+}
+
+function saveUserSettings(): void {
+  try {
+    localStorage.setItem(SETTINGS_KEY, JSON.stringify({ textScale, textSpeed, skipReadText }));
+  } catch {
+    toast('Settings could not be saved in this browser.');
+  }
+}
+
+function updateDialogueControls(): void {
+  const beat = story[state.beatId];
+  const availableChoices = getAvailableChoices(beat.choices, state);
+  $('#choices').hidden = isTyping;
+  $('#next-button').hidden = isTyping ? false : availableChoices.length > 0 || !beat.next;
+  $('#next-button').textContent = isTyping ? 'SKIP TEXT　↧' : 'CONTINUE　⌄';
+  $('#chapter-complete').hidden = isTyping || availableChoices.length > 0 || !!beat.next;
+}
+
+function finishDialogueText(): void {
+  if (!isTyping) return;
+  if (typingTimer !== null) window.clearTimeout(typingTimer);
+  typingTimer = null;
+  $('#dialogue').textContent = dialogueFullText;
+  isTyping = false;
+  if (!state.readBeats.includes(state.beatId)) {
+    state.readBeats.push(state.beatId);
+    if (state.readBeats.length > 500) state.readBeats = state.readBeats.slice(-500);
+    save(true);
+  }
+  updateDialogueControls();
+}
+
+function startDialogueText(text: string, beatId: string): void {
+  if (typingTimer !== null) window.clearTimeout(typingTimer);
+  typingTimer = null;
+  isTyping = false;
+  dialogueFullText = text;
+  const characters = Array.from(text);
+  const alreadyRead = skipReadText && state.readBeats.includes(beatId);
+  if (textSpeed === 'instant' || alreadyRead || characters.length === 0) {
+    $('#dialogue').textContent = text;
+    if (!state.readBeats.includes(beatId)) {
+      state.readBeats.push(beatId);
+      if (state.readBeats.length > 500) state.readBeats = state.readBeats.slice(-500);
+      save(true);
+    }
+    updateDialogueControls();
+    return;
+  }
+
+  const delays: Record<TextSpeed, number> = { slow: 34, normal: 16, fast: 5, instant: 0 };
+  let index = 0;
+  isTyping = true;
+  $('#dialogue').textContent = '';
+  updateDialogueControls();
+  const revealNext = () => {
+    if (!isTyping) return;
+    index += 1;
+    $('#dialogue').textContent = characters.slice(0, index).join('');
+    if (index >= characters.length) {
+      finishDialogueText();
+    } else {
+      typingTimer = window.setTimeout(revealNext, delays[textSpeed]);
+    }
+  };
+  typingTimer = window.setTimeout(revealNext, delays[textSpeed]);
+}
+
 function save(quiet = false): void {
   try {
     state.version = 8;
