@@ -30,6 +30,7 @@ Existing legacy background files currently remain in this directory's root to av
 - [Town route and location canon](town/TOWN-ROUTE-AND-LOCATION-CANON.md) — first-week destination network, supported route relationships, inspected provision-shop/tea-stall references and unresolved map decisions.
 - [Provision shop location](town/PROVISION-SHOP-LOCATION.md) — observed layout and continuity contract for the existing open-front shop image.
 - [Tea stall location](town/TEA-STALL-LOCATION.md) — observed layout and continuity contract for the existing roadside tea counter image.
+- [Lakeside location](town/LAKESIDE-LOCATION.md) — observed lake, promenade, far-shore buildings and forested-hill anchors from the existing lakeside image.
 - [Shared-corner scene card](neighbourhood/SHARED-CORNER-SCENE-CARD.md) — scene intent and review notes for the first environment visual study.
 
 ## Asset record
