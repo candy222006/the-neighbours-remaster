@@ -47,6 +47,10 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [~] Phone with group messages, private neighbour threads, neighbourhood feed, contacts, calendar, notification centre, camera, gallery and the first My Plans commitment view. Calls, family threads, editable reminders and broader utility features remain outstanding.
 - [~] Bedroom computer desktop with project tasks, offline browser articles, local files, games entry point and editable persistent Notes app. Email, richer file management, multiple notebooks and more substantial game/media activities remain outstanding.
 
+### Character stories
+- [~] Ananya, Meera and Devika have established character-specific arcs; the first independent multi-stage arcs for Isha, Kabir, Rohan and Tara are now integrated into the same optional story-event system. Each has a first meeting and three follow-up moments, with schedule gating, persistent memories/flags and friendship-appropriate relationship effects. Broader later-week development and full playtesting remain outstanding.
+- [ ] Expand the grandparents’ independent recurring story and household interactions beyond the existing Week One scenes and callbacks.
+
 ### Presentation and content
 - [x] Deterministic cutscene state engine and skippable playback controller.
 - [x] First integrated arrival cinematic with captions, ambient presentation, camera drift, Skip/Escape and reduced-motion handling.
@@ -222,7 +226,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [ ] Fix continuity and pacing issues found in playtesting rather than adding words to meet an estimate.
 - [ ] Ensure free-roam activities and optional encounters do not contradict the authored Week One timeline.
 - [ ] Expand later weeks in response to working systems and character arcs.
-- [ ] Preserve equal narrative importance for Ananya, Meera and Devika; keep their lives distinct and grounded.
+- [~] Preserve equal narrative importance across Ananya, Meera and Devika, the grandparents and the younger residents; the first four youth arcs are integrated, while later chapters and deeper callbacks remain outstanding.
 - [ ] Review natural Kannada-English code-switching, character voice and localization consistency.
 
 ## Phase 9 — Art integration and audiovisual polish

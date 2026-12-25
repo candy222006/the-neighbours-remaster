@@ -78,19 +78,27 @@ const LEGACY_SAVE_KEYS = [
   'neighbours-remaster-save-v2'
 ];
 const SETTINGS_KEY = 'neighbours-remaster-settings-v1';
-const characters: { key: CharacterKey; name: string; role: string }[] = [
+type PortraitCharacterKey = 'ananya' | 'meera' | 'devika';
+const characters: { key: PortraitCharacterKey; name: string; role: string }[] = [
   { key: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer' },
   { key: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer' },
   { key: 'devika', name: 'Devika Menon', role: 'Neighbour · Legal consultant' }
 ];
-const portraitAssets: Record<CharacterKey, string> = {
+const peopleDirectory: { key: CharacterKey; name: string; role: string }[] = [
+  ...characters,
+  { key: 'isha-shetty', name: 'Isha Shetty', role: 'Neighbour · Visual communication student' },
+  { key: 'kabir-shetty', name: 'Kabir Shetty', role: 'Neighbour · School student' },
+  { key: 'rohan-nayak', name: 'Rohan Nayak', role: 'Neighbour · College student' },
+  { key: 'tara-nayak', name: 'Tara Nayak', role: 'Neighbour · College student' }
+];
+const portraitAssets: Record<PortraitCharacterKey, string> = {
   ananya: new URL('../art-bible/characters/ananya.png', import.meta.url).href,
   meera: new URL('../art-bible/characters/meera.png', import.meta.url).href,
   devika: new URL('../art-bible/characters/devika.png', import.meta.url).href
 };
 const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 });
-const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats() });
-const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [] });
+const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats() });
+const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'rohan-nayak': [], 'tara-nayak': [] });
 const freshState = (): SaveData => ({
   version: 9, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
   relationships: emptyRelationships(), memories: emptyMemories(), flags: []
@@ -109,7 +117,7 @@ app.innerHTML = `
     <div class="character" id="character" hidden><div class="portrait-placeholder"><img id="character-portrait" alt="" hidden><span id="portrait-initial">S</span><div class="portrait-motion" aria-hidden="true"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span><span class="portrait-mouth"></span></div></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span><button id="start-free-roam" type="button">CONTINUE INTO DAILY LIFE →</button></div></div></div>
     <section class="daily-life-screen" id="daily-life-screen" hidden aria-label="Daily life in the neighbourhood"><div class="daily-life-shell"><header class="daily-life-header"><div><span class="map-eyebrow">THE NEIGHBOURHOOD · DAILY LIFE</span><h2 id="daily-date">WEEK 2 · MONDAY</h2><p id="daily-time">MORNING</p></div><div class="daily-clock-track" id="daily-clock-track"><span class="is-current">MORNING</span><span>AFTERNOON</span><span>EVENING</span><span>NIGHT</span></div></header><div class="daily-weather-card" id="daily-weather-card"><span id="daily-weather-icon">🌦️</span><div><strong id="daily-weather-label">LOCAL WEATHER</strong><small id="daily-weather-detail"></small></div></div><section class="daily-festival-banner" id="daily-festival-banner" hidden><div><span class="map-eyebrow">HAPPENING TODAY</span><strong id="daily-festival-title"></strong><p id="daily-festival-description"></p></div><button id="daily-festival-action" type="button">GO TO EVENT</button></section><div class="daily-life-grid"><section class="daily-places-panel"><span class="map-eyebrow">PLACES</span><div id="daily-places" class="daily-place-list"></div></section><section class="daily-current-panel"><div id="daily-current-place" class="daily-current-place"></div><div class="daily-section-heading"><span class="map-eyebrow">WHAT TO DO</span><small>Activities take time</small></div><div id="daily-activities" class="daily-activity-list"></div><div class="daily-section-heading daily-people-heading"><span class="map-eyebrow">AT THIS PLACE</span><small>People have their own plans</small></div><div id="daily-people" class="daily-people-list"></div></section><aside class="daily-schedule-panel"><span class="map-eyebrow">AROUND TOWN RIGHT NOW</span><div id="daily-schedule" class="daily-schedule-list"></div></aside></div><footer class="daily-life-footer"><span>TIME MOVES WHEN YOU SPEND IT · THE TOWN DOESN’T WAIT</span><div><button id="daily-wait-button" type="button">WAIT FOR NEXT PERIOD</button><button id="daily-return-story" type="button">BACK TO CHAPTER ONE ENDING</button></div></footer></div></section>
-    <div class="modal home-exploration-modal" id="home-exploration-modal" hidden><section class="home-exploration-card" role="dialog" aria-modal="true" aria-labelledby="home-room-title"><header><div><span class="map-eyebrow" id="home-house-label">GRANDPARENTS’ HOME · ROOM EXPLORATION</span><h2 id="home-room-title">The living room</h2><p id="home-room-subtitle">THE HEART OF THE HOUSE</p></div><button type="button" data-close="home-exploration-modal" aria-label="Leave the house exploration">×</button></header><nav class="home-room-nav" id="home-room-nav" aria-label="Rooms in the house"></nav><div class="home-room-layout" id="home-room-layout"><div class="home-room-art room-living-room" id="home-room-art" role="group" aria-label="Interactive room illustration"><div class="home-room-hotspots" id="home-room-hotspots"></div></div><aside class="home-room-info"><span class="map-eyebrow">THIS ROOM</span><p id="home-room-description"></p><div id="neighbour-home-hotspots" class="neighbour-home-hotspot-list" hidden></div><div class="home-object-detail"><span class="map-eyebrow">OBJECT / AREA</span><h3 id="home-hotspot-name">Choose something to look at</h3><p id="home-hotspot-detail">Select an object in the room to see what catches your attention.</p><div id="home-hotspot-actions" class="home-hotspot-actions"></div></div></aside></div><footer><span>TAKE YOUR TIME · THE HOUSE REMEMBERS</span><button type="button" data-close="home-exploration-modal">BACK TO THE DAY</button></footer></section></div>
+    <div class="modal home-exploration-modal" id="home-exploration-modal" hidden><section class="home-exploration-card" role="dialog" aria-modal="true" aria-labelledby="home-room-title"><header><div><span class="map-eyebrow" id="home-house-label">GRANDPARENTS’ HOME · ROOM EXPLORATION</span><h2 id="home-room-title">The living room</h2><p id="home-room-subtitle">THE HEART OF THE HOUSE</p></div><button type="button" data-close="home-exploration-modal" aria-label="Leave the house exploration">×</button></header><nav class="home-room-nav" id="home-room-nav" aria-label="Rooms in the house"></nav><div class="home-room-layout" id="home-room-layout"><div class="home-room-art room-living-room" id="home-room-art" role="group" aria-label="Interactive room illustration"><div class="home-room-hotspots" id="home-room-hotspots"></div></div><aside class="home-room-info"><span class="map-eyebrow">THIS ROOM</span><p id="home-room-description"></p><div id="neighbour-home-hotspots" class="neighbour-home-hotspot-list" hidden></div><div id="neighbour-home-story" class="neighbour-home-story" hidden></div><div class="home-object-detail"><span class="map-eyebrow">OBJECT / AREA</span><h3 id="home-hotspot-name">Choose something to look at</h3><p id="home-hotspot-detail">Select an object in the room to see what catches your attention.</p><div id="home-hotspot-actions" class="home-hotspot-actions"></div></div></aside></div><footer><span>TAKE YOUR TIME · THE HOUSE REMEMBERS</span><button type="button" data-close="home-exploration-modal">BACK TO THE DAY</button></footer></section></div>
     <div class="modal computer-modal" id="computer-modal" hidden><section class="computer-shell" role="dialog" aria-modal="true" aria-labelledby="computer-title"><header><div><span class="map-eyebrow">CANDY’S DESKTOP · OFFLINE WORKSPACE</span><h2 id="computer-title">Personal computer</h2></div><button type="button" data-close="computer-modal" aria-label="Close computer">×</button></header><div class="computer-toolbar"><span id="computer-status">DESKTOP · READY</span><button type="button" id="computer-back-button" hidden>← DESKTOP</button></div><div class="computer-desktop" id="computer-desktop"></div><section class="computer-app-view" id="computer-app-view" hidden><div id="computer-app-content"></div></section><footer><span>LOCAL FILES · NO INTERNET CONNECTION REQUIRED</span><button type="button" data-close="computer-modal">CLOSE COMPUTER</button></footer></section></div>
     <div class="modal personal-activity-modal" id="personal-activity-modal" hidden><section class="modal-card personal-activity-card" role="dialog" aria-modal="true" aria-labelledby="personal-activity-title"><header><div><span class="map-eyebrow">CANDY · PERSONAL TIME</span><h2 id="personal-activity-title"></h2></div><button type="button" data-close="personal-activity-modal" aria-label="Close personal activity">×</button></header><p id="personal-activity-text"></p><div id="personal-activity-choices" class="personal-activity-choices"></div><footer>YOUR TIME · YOUR CHOICE</footer></section></div>
     <div class="modal character-arc-modal" id="character-arc-modal" hidden><section class="modal-card character-arc-card" role="dialog" aria-modal="true" aria-labelledby="character-arc-title"><header><div><span class="map-eyebrow" id="character-arc-speaker">A NEIGHBOURHOOD STORY</span><h2 id="character-arc-title"></h2></div><button type="button" data-close="character-arc-modal" aria-label="Close story moment">×</button></header><p id="character-arc-text"></p><div id="character-arc-choices" class="character-arc-choices"></div><footer>YOUR CHOICE WILL BE REMEMBERED</footer></section></div>
@@ -1377,12 +1385,20 @@ function restoreSave(raw: string): boolean {
       relationships: {
         ananya: relationshipFor('ananya'),
         meera: relationshipFor('meera'),
-        devika: relationshipFor('devika')
+        devika: relationshipFor('devika'),
+        'isha-shetty': relationshipFor('isha-shetty'),
+        'kabir-shetty': relationshipFor('kabir-shetty'),
+        'rohan-nayak': relationshipFor('rohan-nayak'),
+        'tara-nayak': relationshipFor('tara-nayak')
       },
       memories: {
         ananya: memoriesFor('ananya'),
         meera: memoriesFor('meera'),
-        devika: memoriesFor('devika')
+        devika: memoriesFor('devika'),
+        'isha-shetty': memoriesFor('isha-shetty'),
+        'kabir-shetty': memoriesFor('kabir-shetty'),
+        'rohan-nayak': memoriesFor('rohan-nayak'),
+        'tara-nayak': memoriesFor('tara-nayak')
       },
       flags: migrateAnanyaChapterFlags(
         Array.isArray(candidate.flags)
@@ -1798,20 +1814,30 @@ function relationshipLabel(key: CharacterKey): string {
 function renderPeople(): void {
   const content = $('#people-content');
   content.innerHTML = '';
-  for (const person of characters) {
+  for (const person of peopleDirectory) {
     const card = document.createElement('section');
     card.className = 'person-entry';
     const heading = document.createElement('div');
     heading.className = 'person-heading';
     const identity = document.createElement('div');
     identity.className = 'person-identity';
-    const portrait = document.createElement('img');
-    portrait.className = 'person-portrait';
-    portrait.src = portraitAssets[person.key];
-    portrait.alt = person.name + ' portrait';
+    const portraitPath = person.key in portraitAssets ? portraitAssets[person.key as PortraitCharacterKey] : undefined;
+    if (portraitPath) {
+      const portrait = document.createElement('img');
+      portrait.className = 'person-portrait';
+      portrait.src = portraitPath;
+      portrait.alt = person.name + ' portrait';
+      identity.append(portrait);
+    } else {
+      const initial = document.createElement('span');
+      initial.className = 'person-portrait person-portrait-initial';
+      initial.textContent = person.name.charAt(0);
+      initial.setAttribute('aria-label', person.name + ' portrait not yet added');
+      identity.append(initial);
+    }
     const name = document.createElement('strong');
     name.textContent = person.name;
-    identity.append(portrait, name);
+    identity.append(name);
     const status = document.createElement('span');
     status.textContent = relationshipLabel(person.key);
     heading.append(identity, status);
@@ -2385,6 +2411,22 @@ function renderNeighbourHomeExploration(): void {
   $('#home-room-title').textContent = room.title;
   $('#home-room-subtitle').textContent = 'VISIT ' + activeNeighbourVisit.visitNumber + ' · HOUSEHOLD SPACE';
   $('#home-room-description').textContent = room.description;
+  const homeStory = $('#neighbour-home-story');
+  homeStory.innerHTML = '';
+  const day = currentWorldDay(state.world);
+  const period = currentWorldPeriod(state.world);
+  const homeLocationId = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id)?.locationId;
+  const residentsHere = homeLocationId ? peopleAt(day, period, homeLocationId, state.flags, state.world.dayIndex) : [];
+  const storyEvent = homeLocationId ? getCharacterArcEvent(day, period, homeLocationId, state.flags, state.relationships, state.world.week) : null;
+  if (storyEvent && residentsHere.some(person => person.id === storyEvent.character && person.status === 'around')) {
+    const storyButton = document.createElement('button');
+    storyButton.type = 'button';
+    storyButton.className = 'home-story-button';
+    storyButton.textContent = 'STORY MOMENT · ' + storyEvent.speaker.toUpperCase() + ' — ' + storyEvent.title;
+    storyButton.addEventListener('click', () => openCharacterArc(storyEvent));
+    homeStory.append(storyButton);
+    homeStory.hidden = false;
+  } else homeStory.hidden = true;
   $('#home-room-art').hidden = true;
   $('#home-room-layout').classList.add('is-neighbour-home');
   const hotspotList = $('#neighbour-home-hotspots');
@@ -2846,6 +2888,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
         $('#character-arc-modal').hidden = true;
         save(true);
         renderDailyLife();
+        if (activeNeighbourVisit) renderNeighbourHomeExploration();
       });
       choices.append(continueButton);
     });

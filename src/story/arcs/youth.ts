@@ -1,0 +1,248 @@
+import type { CharacterKey, ChoiceEffect, LocationId, RelationshipStats } from '../types';
+import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
+import type { CharacterArcEvent, CharacterArcChoice } from './types';
+
+type YouthKey = 'isha-shetty' | 'kabir-shetty' | 'rohan-nayak' | 'tara-nayak';
+
+function effect(
+  character: YouthKey,
+  changes: Partial<RelationshipStats>,
+  memory: string,
+  flag: string
+): ChoiceEffect[] {
+  return [{ character, changes, memory, flag }];
+}
+
+function event(
+  id: string,
+  character: YouthKey,
+  speaker: string,
+  title: string,
+  locationId: LocationId,
+  completeFlag: string,
+  text: string,
+  choices: CharacterArcChoice[],
+  ending?: string
+): CharacterArcEvent {
+  return { id, character: character as CharacterKey, speaker, title, locationId, completeFlag, text, choices, ending };
+}
+
+function has(flags: string[], flag: string): boolean {
+  return flags.includes(flag);
+}
+
+export function getIshaArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
+  const key: YouthKey = 'isha-shetty';
+  if (!has(flags, 'met-isha')) {
+    if (!['TUESDAY', 'THURSDAY'].includes(day) || period !== 'AFTERNOON' || locationId !== 'shetty-home') return null;
+    return event('isha-first-meeting', key, 'Isha', 'A layout still in progress', 'shetty-home', 'met-isha',
+      'Isha is sitting at the dining table with a notebook, two rough printouts and a phone propped against a steel tumbler. She is studying the same page from a distance, then leaning in to change one line. “Sorry, I thought you were coming in with Amma.” She moves a stack of paper aside. “I am trying to make a poster for our visual communication studio. The brief is simple: explain a campus event without making the page look like a noticeboard exploded.” She turns the drafts towards me. One is bright and crowded; the other has more space but feels almost too quiet. “I keep changing the heading. Everyone has an opinion about the colours. I want to know what you notice first, before I tell you what I intended.”',
+      [
+        { label: 'Ask what she wants a person to understand first.', response: '“That is the question I should be asking myself. If the event name is the first thing people miss, the rest is decoration.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy asked Isha about the purpose behind her visual communication project.', 'isha-first-purpose') },
+        { label: 'Tell her which draft catches your eye, then explain why.', response: '“At least that is a reason I can work with. I would rather hear why something reads clearly than get another vote for a colour.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy gave Isha specific, considered feedback on her first poster drafts.', 'isha-first-feedback') },
+        { label: 'Say you are not much of a design critic, but offer to be her test reader.', response: '“A test reader is actually useful. You do not have to know the software to tell me where the information gets confusing.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy offered to test Isha’s work from an ordinary reader’s perspective.', 'isha-first-test-reader') }
+      ]);
+  }
+  if (!has(flags, 'isha-arc-1-complete')) {
+    if (period !== 'AFTERNOON' || locationId !== 'shetty-home' || day !== 'THURSDAY') return null;
+    const callback = has(flags, 'isha-first-purpose') ? '“You asked what someone should understand first. I have moved the event name above the sponsor strip.”'
+      : has(flags, 'isha-first-test-reader') ? '“I kept your test-reader offer in mind. I printed this one instead of trusting the phone preview.”'
+      : '“I tried the quieter layout you commented on, but I have not decided whether it is too empty.”';
+    return event('isha-arc-brief', key, 'Isha', 'The brief is not the same as the opinion', 'shetty-home', 'isha-arc-1-complete',
+      'Isha has replaced the first drafts with a cleaner version. ' + callback + ' A message from her studio group is open beside the file. One classmate wants a larger illustration; another wants every sponsor mark on the first page. “They are not wrong to care about those things. But the brief is for first-year students who need to find the event details quickly.” She taps the heading, then the date. “I can fit everything. The hard part is deciding what deserves attention first.” She is not asking me to design it for her. She wants to hear whether her reasoning makes sense when she says it out loud.',
+      [
+        { label: 'Keep the event details clear; give the extra marks a quieter place.', response: '“That is defensible. I can explain the hierarchy instead of treating every comment like an instruction.”', effects: effect(key, { trust: 1, respect: 1 }, 'Candy supported Isha in prioritising the audience and the purpose of her design.', 'isha-arc-hierarchy') },
+        { label: 'Ask her to show the group two versions and compare what readers find.', response: '“A small comparison would settle more than another hour of arguing in the chat. I can ask them to look at both properly.”', effects: effect(key, { trust: 1, familiarity: 1 }, 'Candy suggested that Isha test competing layouts rather than settle the debate by volume.', 'isha-arc-test') },
+        { label: 'Tell her to keep one strong idea and stop trying to satisfy everyone.', response: '“I do need to stop treating every suggestion as a new brief. The final call is still mine.”', effects: effect(key, { respect: 1 }, 'Candy encouraged Isha to take responsibility for her own creative decisions.', 'isha-arc-ownership') }
+      ]);
+  }
+  if (!has(flags, 'isha-arc-2-complete')) {
+    if (period !== 'MORNING' || locationId !== 'shetty-home' || day !== 'SATURDAY') return null;
+    const callback = has(flags, 'isha-arc-test') ? 'She has a small note beside the print showing what two classmates noticed first.'
+      : has(flags, 'isha-arc-hierarchy') ? 'The event name and date are now clear before the smaller details.'
+      : 'She has removed several extra elements and left one illustration to carry the page.';
+    return event('isha-arc-review', key, 'Isha', 'A design has to survive outside the screen', 'shetty-home', 'isha-arc-2-complete',
+      'A fresh print is drying on the table. ' + callback + ' Isha explains that the studio tutor asked the class to check whether their work still reads at ordinary print size. “On my laptop, everything looked balanced. On paper, the smallest line almost disappears.” She holds the page at arm’s length, then places it beside the earlier version. “I thought the hard part was making it look finished. Turns out the hard part is noticing what stops working when someone actually uses it.” She has made a list of changes, but one of them would mean giving up a decorative element she likes.',
+      [
+        { label: 'Choose legibility over the decorative detail.', response: '“I will miss that little flourish, but it is not doing enough to earn the space.”', effects: effect(key, { respect: 1, trust: 1 }, 'Candy backed Isha’s decision to make the design work at its intended size.', 'isha-arc-legibility') },
+        { label: 'Keep the detail, but simplify something less important elsewhere.', response: '“That might work. I do not want to remove every part that makes it mine just to make the page safe.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy encouraged Isha to preserve her visual voice while solving the practical problem.', 'isha-arc-voice') },
+        { label: 'Suggest asking the tutor which requirement matters most before changing it.', response: '“I can ask a more specific question this time. Not ‘do you like it?’—what is actually failing the brief?”', effects: effect(key, { respect: 1 }, 'Candy helped Isha turn vague feedback into a useful design question.', 'isha-arc-clarity') }
+      ]);
+  }
+  if (!has(flags, 'isha-arc-3-complete')) {
+    if (period !== 'AFTERNOON' || locationId !== 'shetty-home' || day !== 'TUESDAY') return null;
+    const outcome = has(flags, 'isha-arc-legibility') ? 'She kept the strongest detail but made the small print readable.'
+      : has(flags, 'isha-arc-voice') ? 'The final version still has the visual character she wanted, with a clearer information order.'
+      : 'She asked the tutor to identify the actual brief requirement and revised the page around that answer.';
+    return event('isha-arc-close', key, 'Isha', 'Putting your name on the work', 'shetty-home', 'isha-arc-3-complete',
+      'Isha has the submitted version open, with the file name changed from “final-final-6” to something sensible. ' + outcome + ' The studio review was not a grand victory; the tutor asked her to explain two choices and pointed out one thing to improve in the next assignment. She seems more pleased about being able to defend the work than about the mark. “I used to think feedback meant somebody had found the correct version and I had not. Now I think it is information. I still get annoyed, obviously.” She closes the laptop. “I want the next project to be mine from the beginning, not a compromise assembled from the group chat.”',
+      [
+        { label: 'Tell her being able to explain her choices is part of the achievement.', response: '“I think so too. I can change a design without feeling like I have surrendered it.”', effects: effect(key, { trust: 1, respect: 1 }, 'Candy recognised Isha’s growing confidence in explaining and owning her creative decisions.', 'isha-arc-confidence') },
+        { label: 'Ask what she wants to make when nobody has given her a brief.', response: '“I have a few ideas. I might show you one when it is less embarrassing to look at.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy showed interest in the creative work Isha wants to pursue independently.', 'isha-arc-personal-work') }
+      ], has(flags, 'isha-arc-legibility') ? 'clear-communicator' : has(flags, 'isha-arc-voice') ? 'distinctive-voice' : 'independent-designer');
+  }
+  return null;
+}
+
+export function getKabirArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
+  const key: YouthKey = 'kabir-shetty';
+  if (!has(flags, 'met-kabir')) {
+    if (day !== 'SATURDAY' || period !== 'AFTERNOON' || locationId !== 'shetty-home') return null;
+    return event('kabir-first-meeting', key, 'Kabir', 'The town made of cardboard', 'shetty-home', 'met-kabir',
+      'Kabir is kneeling beside a cardboard town spread across the floor. Bottle caps mark the houses, a folded strip of paper is the road and a small bridge crosses a blue pencil line. He looks up when I come closer. “Careful! That one is not dry.” He points to a paper bridge held up by two blocks. “I am making a town where the rain has to go somewhere. This bridge keeps falling down, but Appa says I should try again before asking him.” He studies me for a moment. “Can you look? You can be the person who checks if the cars can cross.”',
+      [
+        { label: 'Ask him what he wants the bridge to do.', response: '“Cars have to go over it, and the water has to go under. Both. If the water goes on the road, the houses get wet.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy asked Kabir to explain the idea behind his cardboard town.', 'kabir-first-question') },
+        { label: 'Accept the job of testing the tiny road.', response: '“Okay, but no crashing the cars! This is a test, not a race.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy joined Kabir’s cardboard-town test as a willing helper.', 'kabir-first-play') }
+      ]);
+  }
+  if (!has(flags, 'kabir-arc-1-complete')) {
+    if (day !== 'SUNDAY' || period !== 'MORNING' || locationId !== 'shetty-home') return null;
+    const callback = has(flags, 'kabir-first-question') ? 'He remembers that I asked where the water should go.'
+      : 'He has made a little sign saying “TEST ROAD” and insists it is official.';
+    return event('kabir-arc-bridge', key, 'Kabir', 'Why the bridge keeps falling', 'shetty-home', 'kabir-arc-1-complete',
+      'The cardboard town is back on the floor. ' + callback + ' The bridge has fallen again, and Kabir is looking at it with the serious expression of someone who has already decided the bridge is being unreasonable. He pushes one block underneath, but the paper tilts. “It works when I hold it. It does not work when I let go.” He has a cup of water ready for the next test, though he has been told not to pour it near the carpet. “Maybe the bridge needs more tape. Or maybe the blocks are wrong.” He looks at me. “What should I check first?”',
+      [
+        { label: 'Look at whether both sides of the bridge are supported.', response: '“Oh. This side is higher. It is like a wobbly table. I can move the block.”', effects: effect(key, { trust: 1, familiarity: 1 }, 'Candy helped Kabir notice the uneven support under his model bridge.', 'kabir-arc-balance') },
+        { label: 'Suggest testing one small change at a time.', response: '“One thing first. Okay. If I change everything, I will not know what fixed it.”', effects: effect(key, { respect: 1, trust: 1 }, 'Candy encouraged Kabir to test one change at a time rather than guess.', 'kabir-arc-small-test') },
+        { label: 'Tell him it is fine to take a break and try again later.', response: '“I am not giving up. I can have a snack and then come back. That is different.”', effects: effect(key, { respect: 1 }, 'Candy respected Kabir’s frustration and let him choose when to continue.', 'kabir-arc-break') }
+      ]);
+  }
+  if (!has(flags, 'kabir-arc-2-complete')) {
+    if (day !== 'WEDNESDAY' || period !== 'EVENING' || locationId !== 'shetty-home') return null;
+    const callback = has(flags, 'kabir-arc-balance') ? 'He has moved the block and the bridge stands without his hand.'
+      : has(flags, 'kabir-arc-small-test') ? 'He has kept a little drawing of each test beside the model.'
+      : 'He has come back to the bridge after leaving it alone for a day.';
+    return event('kabir-arc-waterway', key, 'Kabir', 'The water needs a way through', 'shetty-home', 'kabir-arc-2-complete',
+      'Kabir has added a narrow paper channel beside the road. ' + callback + ' He pours a spoonful of water into the shallow tray under the model. It follows the pencil line, reaches the bridge and then stops at a cardboard house. “It is stuck! The water cannot go through the house.” He looks annoyed for a second, then moves the little house. “Maybe the road should go around it.” He wants to try the test again, but he is also worried the paper will tear.',
+      [
+        { label: 'Help him make a wider channel with a gentler turn.', response: '“A bigger turn! Then it does not get stuck at the corner. I can draw where it goes.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy helped Kabir redesign the paper water channel after observing where it stopped.', 'kabir-arc-channel') },
+        { label: 'Let him decide where the houses and road should move.', response: '“I know where the houses go. I can move the road. It is my town, after all.”', effects: effect(key, { respect: 1, familiarity: 1 }, 'Candy let Kabir lead the redesign of his own cardboard town.', 'kabir-arc-agency') }
+      ]);
+  }
+  if (!has(flags, 'kabir-arc-3-complete')) {
+    if (day !== 'SATURDAY' || period !== 'EVENING' || locationId !== 'shetty-home') return null;
+    const callback = has(flags, 'kabir-arc-channel') ? 'The water follows the wider turn and reaches the blue paper pond.'
+      : has(flags, 'kabir-arc-agency') ? 'He has moved the houses and drawn a new route around them.'
+      : 'He has drawn arrows showing where the water should travel.';
+    return event('kabir-arc-show-and-tell', key, 'Kabir', 'A town that knows where the rain goes', 'shetty-home', 'kabir-arc-3-complete',
+      'Kabir has put the finished model on a low table. ' + callback + ' His school show-and-tell was not a competition; each child had to explain something they had made or noticed. He tells me he was nervous when the paper bridge wobbled during the demonstration, but he showed the class the first version too. “I told them it did not work, so I changed it. Teacher said that is what testing is for.” He is pleased with the model, but even more pleased that he can explain how the water moves. “Next time I want to make a bigger one. With a real little pond.” He looks at me to see whether that sounds possible.',
+      [
+        { label: 'Tell him showing the failed version made the explanation better.', response: '“Yes! Because then they can see why I changed it. I am keeping the first bridge.”', effects: effect(key, { trust: 1, respect: 1 }, 'Candy praised Kabir for explaining his process, including the parts that did not work.', 'kabir-arc-process') },
+        { label: 'Ask what he would change if he built the town again.', response: '“I would make the pond first. Then I would know where the water is going. I have a plan already.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy treated Kabir’s next idea as worth hearing and let him reflect on his own work.', 'kabir-arc-next-idea') }
+      ], 'curious-builder');
+  }
+  return null;
+}
+
+export function getRohanArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
+  const key: YouthKey = 'rohan-nayak';
+  if (!has(flags, 'met-rohan')) {
+    if (period !== 'EVENING' || locationId !== 'nayak-home') return null;
+    return event('rohan-first-meeting', key, 'Rohan', 'One controller short', 'nayak-home', 'met-rohan',
+      'Rohan is sitting on the living-room rug with two controllers, a charging cable and a notebook open beside him. A game menu is paused on the television. “You are Candy, right? I have heard you are staying with Ajja and Ajji.” He moves a controller away from the cable. “I am trying to get a small game night together with a few college friends. Nothing organised—just a couple of rounds after everyone is done with classes. One controller keeps disconnecting, and I am trying to work out whether it is the cable or the controller.” He gives the cable a doubtful look. “Do you play much, or have you escaped that phase?”',
+      [
+        { label: 'Say you have played for years, then ask what game he is setting up.', response: '“Then you know how quickly a ‘quick match’ becomes the whole evening. I am keeping this one casual. At least that is the plan.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy and Rohan found an easy first point of connection through games.', 'rohan-first-gaming') },
+        { label: 'Offer to help test the controller without pretending to know the fault.', response: '“Fair. We can check the simple things first. I would rather find the actual problem than replace something for no reason.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy offered Rohan practical help with his game-night setup.', 'rohan-first-help') },
+        { label: 'Ask about the music playing between matches.', response: '“That is my playlist. I keep changing it because somebody always complains about the next track.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy showed interest in Rohan’s music as well as his gaming plans.', 'rohan-first-music') }
+      ]);
+  }
+  if (!has(flags, 'rohan-arc-1-complete')) {
+    if (day !== 'WEDNESDAY' || period !== 'EVENING' || locationId !== 'cafe') return null;
+    const callback = has(flags, 'rohan-first-help') ? '“I checked the cable before buying anything. It was the loose connection, not the controller.”'
+      : has(flags, 'rohan-first-music') ? 'He has changed the playlist order and kept the quieter tracks between matches.'
+      : 'He has the controllers packed away and a list of who is bringing what.';
+    return event('rohan-arc-game-night', key, 'Rohan', 'Making room for everyone', 'cafe', 'rohan-arc-1-complete',
+      'Rohan is at a corner table with a notebook open beside his drink. ' + callback + ' The game night is taking shape, but two friends have very different ideas about it. One wants a proper bracket and a winner; another only wants to play without being eliminated after one bad round. “I like competing. I also know what it feels like when you are the person who has to sit out.” He turns the notebook around. “I could split everyone by skill, but then it stops being a night with friends and starts looking like an event. What would make it feel fair without making it boring?”',
+      [
+        { label: 'Use short rotating teams so nobody is out for long.', response: '“That gives everyone another chance without pretending nobody cares about winning. I can make that work.”', effects: effect(key, { trust: 1, respect: 1 }, 'Candy helped Rohan plan a game night that gives everyone a chance to participate.', 'rohan-arc-rotation') },
+        { label: 'Keep a competitive bracket, but add a casual side game.', response: '“Two ways to play. People can choose what they actually came for. I was making one format do everything.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy suggested giving Rohan’s friends a choice between competition and casual play.', 'rohan-arc-choice') },
+        { label: 'Tell him to ask the group instead of guessing what they want.', response: '“I should have done that before filling this page. I will ask them tonight and stop designing the whole thing alone.”', effects: effect(key, { trust: 1, familiarity: 1 }, 'Candy encouraged Rohan to involve his friends in planning their own evening.', 'rohan-arc-ask') }
+      ]);
+  }
+  if (!has(flags, 'rohan-arc-2-complete')) {
+    if (day !== 'FRIDAY' || period !== 'AFTERNOON' || locationId !== 'green-path') return null;
+    const callback = has(flags, 'rohan-arc-rotation') ? 'He has written a rotation beside the bracket so nobody waits too long.'
+      : has(flags, 'rohan-arc-choice') ? 'He has kept a casual game beside the bracket and let people choose.'
+      : 'He has a few replies from the group and has changed the plan around what they actually asked for.';
+    return event('rohan-arc-pressure', key, 'Rohan', 'When the plan starts becoming a promise', 'green-path', 'rohan-arc-2-complete',
+      'Rohan is walking back from the bus stop with his phone in his hand. ' + callback + ' One friend has cancelled, another may arrive late, and the person bringing a spare controller has not replied. Rohan laughs, but the message thread has clearly started to irritate him. “I said I would make it happen. Now everyone is asking me for details like I am running a tournament.” He locks the phone. “I do want them to have a good time. I just do not want to spend the whole evening managing people.”',
+      [
+        { label: 'Tell him to keep the plan small and be honest about what is ready.', response: '“A smaller evening is still an evening. I can stop promising a setup I do not have.”', effects: effect(key, { trust: 1, respect: 1 }, 'Candy supported Rohan in setting realistic expectations instead of overpromising.', 'rohan-arc-honest-plan') },
+        { label: 'Suggest asking one friend to share the organising instead of carrying it alone.', response: '“I can ask. I keep saying I do not need help, then getting annoyed when nobody helps.”', effects: effect(key, { trust: 1, familiarity: 1 }, 'Candy encouraged Rohan to share responsibility with the friends involved.', 'rohan-arc-share-work') },
+        { label: 'Remind him that cancelling or postponing is also allowed.', response: '“I know. I do not want to cancel just because the plan changed, but I can stop treating the original version as sacred.”', effects: effect(key, { respect: 1 }, 'Candy reminded Rohan that changing a plan is not the same as letting people down.', 'rohan-arc-flexible') }
+      ]);
+  }
+  if (!has(flags, 'rohan-arc-3-complete')) {
+    if (day !== 'SUNDAY' || period !== 'EVENING' || locationId !== 'nayak-home') return null;
+    const callback = has(flags, 'rohan-arc-honest-plan') ? 'He kept the evening small and told everyone exactly what was working.'
+      : has(flags, 'rohan-arc-share-work') ? 'One of his friends took over the setup list, which left Rohan free to actually play.'
+      : 'The group changed the format as people arrived instead of forcing the original plan.';
+    return event('rohan-arc-close', key, 'Rohan', 'A good evening is not a perfect setup', 'nayak-home', 'rohan-arc-3-complete',
+      'Rohan is putting the controllers back in their case. ' + callback + ' Not everyone made it, and the first match had to be restarted twice. Nobody seemed to mind for long. “I thought I had to make the evening impressive because I was the one who suggested it. It was better when I stopped checking whether everyone was having the exact amount of fun I had planned.” He looks at the paused screen. “We still need a rematch. You can come if you want. No pressure to pretend you are good at the game.”',
+      [
+        { label: 'Accept the rematch and tell him the messy version was more fun.', response: '“Good. Next time I am not making a spreadsheet. Maybe just a list of snacks.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy accepted Rohan’s invitation to another casual game session.', 'rohan-arc-rematch') },
+        { label: 'Tell him you liked seeing him enjoy the evening instead of managing it.', response: '“That is the part I want to keep. I like organising things, but I also want to be there when they happen.”', effects: effect(key, { respect: 1, trust: 1 }, 'Candy recognised Rohan’s effort to share responsibility and enjoy his own plans.', 'rohan-arc-recognised') }
+      ], 'growing-friendship');
+  }
+  return null;
+}
+
+export function getTaraArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
+  const key: YouthKey = 'tara-nayak';
+  if (!has(flags, 'met-tara')) {
+    if (!['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY'].includes(day) || period !== 'AFTERNOON' || locationId !== 'nayak-home') return null;
+    return event('tara-first-meeting', key, 'Tara', 'A set list with one blank space', 'nayak-home', 'met-tara',
+      'Tara is sitting at the dining table with one earbud in, tapping a rhythm against the edge of a notebook. A page beside her has a set list written in three different inks. “You must be Candy. I am Tara.” She takes out the earbud. “Our college music group is putting together a short set for a campus event. I have the order mostly sorted, except everyone keeps wanting to move the last song.” She points to the page. “I think the ending matters. If you finish too quietly, people remember the wrong thing. But I also know I get a little competitive about this.” She gives me a quick grin. “What do you think makes a set feel finished?”',
+      [
+        { label: 'Ask what feeling she wants the last song to leave behind.', response: '“That is better than asking which song is the biggest. I want people to leave feeling like the whole set went somewhere.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy asked Tara about the shape and feeling of her group’s music set.', 'tara-first-intent') },
+        { label: 'Tell her the strongest ending is the one the group can deliver together.', response: '“I know. I just get attached to the version in my head. I should hear how the others want to play it.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy reminded Tara that the group’s performance matters more than one person’s preferred ending.', 'tara-first-group') },
+        { label: 'Ask her to play a little of the arrangement.', response: '“Only a little. If I play the whole thing now, you will be here until dinner.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy showed interest in Tara’s music and let her share it on her own terms.', 'tara-first-music') }
+      ]);
+  }
+  if (!has(flags, 'tara-arc-1-complete')) {
+    if (day !== 'SATURDAY' || period !== 'EVENING' || locationId !== 'square') return null;
+    const callback = has(flags, 'tara-first-intent') ? 'She remembers that I asked what the ending should make people feel.'
+      : has(flags, 'tara-first-group') ? 'She has written the other players’ suggestions beside her preferred ending.'
+      : 'She has added a note to listen to the full arrangement before making the final call.';
+    return event('tara-arc-arrangement', key, 'Tara', 'Not every change is a challenge', 'square', 'tara-arc-1-complete',
+      'Tara is sitting on the low wall near the square, tapping the set list against her knee. ' + callback + ' One of the other students wants to change the transition into the final song. Tara thinks the current version is stronger, and she has already argued for it twice. “I know I sound like I am defending a throne. I just spent ages getting the timing right.” She looks down at the page. “If I let the transition change, I do not want the whole thing to lose its shape. But I also do not want the others to feel like I only asked for their input after I had decided.”',
+      [
+        { label: 'Suggest trying both transitions once before deciding.', response: '“A rehearsal test. Fine. Then we are arguing about what we hear, not who came up with it.”', effects: effect(key, { trust: 1, respect: 1 }, 'Candy suggested that Tara compare the arrangements in rehearsal rather than win the argument.', 'tara-arc-rehearse') },
+        { label: 'Tell her to explain what the current transition is meant to achieve.', response: '“I can explain the reason without making it sound like the other idea is stupid. That would be a start.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy encouraged Tara to explain her musical reasoning without dismissing her collaborators.', 'tara-arc-explain') },
+        { label: 'Ask whether she has listened to the other student’s full version.', response: '“Not properly. I heard the first change and decided I hated it. Maybe I should hear the whole thing.”', effects: effect(key, { trust: 1, familiarity: 1 }, 'Candy encouraged Tara to listen to the complete alternative before rejecting it.', 'tara-arc-listen') }
+      ]);
+  }
+  if (!has(flags, 'tara-arc-2-complete')) {
+    if (day !== 'TUESDAY' || period !== 'EVENING' || locationId !== 'cafe') return null;
+    const callback = has(flags, 'tara-arc-rehearse') ? 'They tried both transitions in rehearsal and kept a little of each.'
+      : has(flags, 'tara-arc-explain') ? 'She explained the timing behind her version, then asked the others what they heard.'
+      : 'She listened to the full alternative and found one part she genuinely liked.';
+    return event('tara-arc-mistake', key, 'Tara', 'Owning the part you got wrong', 'cafe', 'tara-arc-2-complete',
+      'Tara is at a table with a notebook open and a drink she has barely touched. ' + callback + ' She tells me the rehearsal went badly for a reason she cannot blame on anyone else: she changed the tempo in the shared recording without telling the others, then became annoyed when they followed the old count. “I thought they would notice. That is not a real excuse.” She has already sent a message acknowledging it, but she is still embarrassed. “I can be competitive and still be fair. I know that. I just have to remember it when I am irritated.”',
+      [
+        { label: 'Tell her to apologise clearly and explain the change before the next rehearsal.', response: '“I have sent the apology. I will put the count in the shared notes this time, so nobody has to guess.”', effects: effect(key, { trust: 1, respect: 1 }, 'Candy supported Tara in taking responsibility for a rehearsal change she had not communicated.', 'tara-arc-owned-mistake') },
+        { label: 'Ask what she would want someone else to do if they changed the arrangement.', response: '“Tell me before rehearsal, obviously. It sounds very simple when I put it that way.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy helped Tara apply the same standard to herself that she expects from her collaborators.', 'tara-arc-perspective') },
+        { label: 'Remind her that one mistake does not decide how the group sees her.', response: '“I know. I do not want reassurance to become an excuse, though. I still have to fix the practical part.”', effects: effect(key, { trust: 1 }, 'Candy reassured Tara while keeping the focus on repairing the mistake.', 'tara-arc-repair') }
+      ]);
+  }
+  if (!has(flags, 'tara-arc-3-complete')) {
+    if (day !== 'FRIDAY' || period !== 'EVENING' || locationId !== 'nayak-home') return null;
+    const callback = has(flags, 'tara-arc-owned-mistake') ? 'She shared the updated count before rehearsal and the group used it.'
+      : has(flags, 'tara-arc-perspective') ? 'She has been more careful about giving the others the information she would expect herself.'
+      : 'She checked the shared notes twice and made sure the new arrangement was clear to everyone.';
+    return event('tara-arc-close', key, 'Tara', 'The last note belongs to everyone', 'nayak-home', 'tara-arc-3-complete',
+      'Tara is home after the campus performance. ' + callback + ' The set did not go exactly as rehearsed: one entry was late, and the final transition was a little rough. But the group stayed together, and the audience followed them to the last song. “I still wanted the ending to be perfect. I think I wanted it because I was scared the whole thing would feel ordinary.” She smiles at that. “It was not perfect. It was ours.” She asks whether I would come to another campus performance sometime. The invitation is friendly and unforced; she is already thinking about what the group might try next.',
+      [
+        { label: 'Tell her you would be happy to come along as a friend.', response: '“Good. I will send you the date when we know it. No promises about perfect timing next time.”', effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy accepted Tara’s friendly invitation to a future campus performance.', 'tara-arc-friend-invite') },
+        { label: 'Tell her the best part was hearing the group stay together.', response: '“That is what I wanted, even when I was pretending the final note was the only thing that mattered.”', effects: effect(key, { respect: 1, trust: 1 }, 'Candy recognised Tara’s growth as a collaborator rather than judging the performance by perfection.', 'tara-arc-collaboration') }
+      ], 'creative-confidence');
+  }
+  return null;
+}
+
+export function getYouthCharacterArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
+  return getIshaArcEvent(day, period, locationId, flags)
+    ?? getKabirArcEvent(day, period, locationId, flags)
+    ?? getRohanArcEvent(day, period, locationId, flags)
+    ?? getTaraArcEvent(day, period, locationId, flags);
+}
