@@ -12,6 +12,21 @@ const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer
 const story = chapterOneStory;
 const ids = Object.keys(story);
 
+test('Sunday personal follow-ups deepen all three neighbour routes without leaving the week', () => {
+  const routes = [
+    ['sunday-ananya-hobby', ['sunday-ananya-routine-detail', 'sunday-ananya-work-detail']],
+    ['sunday-meera-private-archive', ['sunday-meera-photo-detail', 'sunday-meera-print-detail']],
+    ['sunday-devika-reading', ['sunday-devika-reading-detail', 'sunday-devika-free-day']]
+  ];
+  for (const [scene, targets] of routes) {
+    assert.deepEqual(story[scene].choices.map(choice => choice.next), targets);
+    for (const target of targets) {
+      assert.equal(story[target].next, 'sunday-evening');
+      assert.ok(story[target].text.length > 300);
+    }
+  }
+});
+
 test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
   const routes = [
     ['sunday-ananya-personal', 'sunday-ananya-hobby'],
