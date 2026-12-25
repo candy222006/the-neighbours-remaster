@@ -472,12 +472,12 @@
 
 
 /* Ananya's optional multi-week story moments in free-roam mode. */
-.ananya-arc-modal{z-index:12;background:#090f0cdd;backdrop-filter:blur(6px)}
-.ananya-arc-card{width:min(720px,94vw);max-height:min(88vh,850px);overflow:auto;padding:clamp(18px,3vw,28px);border-color:#d0b18a66}
-.ananya-arc-card header{align-items:flex-start;gap:14px}
-.ananya-arc-card h2{margin-top:7px;font:400 clamp(23px,3vw,32px) Georgia,serif}
-.ananya-arc-card>p{padding:0 0 16px;border-bottom:1px solid #ffffff20;color:#e9e1d5;font:15px/1.75 Georgia,serif;white-space:pre-line}
-.ananya-arc-choices{display:grid;gap:9px}
-.ananya-arc-choices .choice-button{margin:0;padding:13px 15px;font-size:13px;line-height:1.45}
-.ananya-arc-card footer{margin-top:17px;color:#9ca99b;font-size:8px;font-weight:800;letter-spacing:.14em}
+.character-arc-modal{z-index:12;background:#090f0cdd;backdrop-filter:blur(6px)}
+.character-arc-card{width:min(720px,94vw);max-height:min(88vh,850px);overflow:auto;padding:clamp(18px,3vw,28px);border-color:#d0b18a66}
+.character-arc-card header{align-items:flex-start;gap:14px}
+.character-arc-card h2{margin-top:7px;font:400 clamp(23px,3vw,32px) Georgia,serif}
+.character-arc-card>p{padding:0 0 16px;border-bottom:1px solid #ffffff20;color:#e9e1d5;font:15px/1.75 Georgia,serif;white-space:pre-line}
+.character-arc-choices{display:grid;gap:9px}
+.character-arc-choices .choice-button{margin:0;padding:13px 15px;font-size:13px;line-height:1.45}
+.character-arc-card footer{margin-top:17px;color:#9ca99b;font-size:8px;font-weight:800;letter-spacing:.14em}
 .daily-story-title{display:block;margin:8px 0;color:#edcda5;font:15px Georgia,serif}
