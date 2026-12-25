@@ -2049,8 +2049,9 @@ function startArrivalCutscene(): void {
       if (cutsceneState.background) {
         $('#scene-art').className = 'scene-art scene-' + cutsceneState.background + ' time-' + period + ' effect-' + (cutsceneState.ambient || 'none') + ' cutscene-scene';
       }
-      caption.textContent = cutsceneState.captions[cutsceneState.captions.length - 1] ?? '';
-      overlay.classList.toggle('has-caption', caption.textContent.length > 0);
+      const captionText = cutsceneState.captions[cutsceneState.captions.length - 1] ?? '';
+      caption.textContent = captionText;
+      overlay.classList.toggle('has-caption', captionText.length > 0);
     }
   }, EMPTY_CUTSCENE_STATE);
   activeCutscene = playback;
