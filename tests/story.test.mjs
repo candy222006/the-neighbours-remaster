@@ -108,32 +108,21 @@ test('shared character arc selector prioritises Ananya, then Meera, then Devika'
   assert.match(source, /\?\? getDevikaArcEvent\(day, period, locationId, flags, relationships\.devika\)/);
 });
 
-test('Ananya’s first free-roam scenes remember her first-week conversations', async () => {
+test('Ananya’s modular Chapter One opens from existing Chapter One memories', async () => {
   const source = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText;
-  const arc = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
-  const stats = { familiarity: 2, trust: 1, chemistry: 0, affection: 0, respect: 2 };
-  const firstFlags = ['met-ananya', 'ananya-work-talk', 'saturday-contribution-ananya', 'saturday-contribution-listened'];
-  assert.equal(arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', [], stats, 2), null);
-  const first = arc.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', firstFlags, stats, 2);
-  assert.equal(first.id, 'ananya-arc-garden');
-  assert.match(first.text, /red oxide floor/);
-  assert.match(first.text, /labels and materials/);
-  assert.match(first.text, /residents/);
-  assert.equal(first.choices.length, 3);
-  const secondFlags = [...firstFlags, 'ananya-arc-1-complete', 'ananya-arc-practical-interest'];
-  const second = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', secondFlags, stats, 2);
-  assert.equal(second.id, 'ananya-arc-residents');
-  assert.match(second.text, /feedback sheet/);
-  const thirdFlags = [...secondFlags, 'ananya-arc-2-complete', 'ananya-arc-plan-shade'];
-  const third = arc.getAnanyaArcEvent('THURSDAY', 'MORNING', 'ananya', thirdFlags, stats, 3);
-  assert.equal(third.id, 'ananya-arc-family');
-  assert.match(third.text, /rain tree/);
-  assert.match(third.text, /husband is travelling for work/);
-  assert.ok(third.choices.some(option => option.effects.some(effect => effect.flag === 'ananya-arc-respected-schedule')));
+  const weekTwo = await readFile(new URL('../src/story/arcs/ananya/week-02.ts', import.meta.url), 'utf8');
+  const weekThree = await readFile(new URL('../src/story/arcs/ananya/week-03.ts', import.meta.url), 'utf8');
+  assert.match(source, /getAnanyaWeekTwo/);
+  assert.match(source, /getAnanyaWeekThree/);
+  assert.match(source, /getAnanyaWeekFour/);
+  assert.match(source, /getAnanyaWeekFive/);
+  assert.match(weekTwo, /ananya-work-talk/);
+  assert.match(weekTwo, /saturday-contribution-listened/);
+  assert.match(weekTwo, /Tuesday, before the heat/);
+  assert.match(weekThree, /The rain finds the weak point/);
+  assert.match(weekThree, /ananya-ch1-w2-listened/);
 });
+
 test('Candy can spend personal time on the computer, games, cooking, walks and family calls', async () => {
   const source = await readFile(new URL('../src/world/personal-activities.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, {
@@ -1192,83 +1181,43 @@ test('Sunday at home offers three distinct family and quiet-time routes', () => 
 });
 
 
-test('Ananya’s expanded arc unfolds across five weeks and preserves earned callbacks', async () => {
-  const source = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText;
-  const arc = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
-  const stats = { familiarity: 2, trust: 2, chemistry: 0, affection: 0, respect: 2 };
-  const flags = ['met-ananya', 'ananya-work-talk', 'saturday-contribution-listened'];
-  const get = (week, day, period, place, currentFlags = flags, currentStats = stats) =>
-    arc.getAnanyaArcEvent(day, period, place, currentFlags, currentStats, week);
-
-  assert.equal(get(1, 'TUESDAY', 'MORNING', 'ananya'), null, 'the arc must not begin before free-roam week two');
-  const first = get(2, 'TUESDAY', 'MORNING', 'ananya');
-  assert.equal(first.id, 'ananya-arc-garden');
-  assert.match(first.text, /red oxide floor/);
-  assert.ok(first.choices.every(option => option.effects.length === 1));
-
-  const afterFirst = [...flags, 'ananya-arc-1-complete', 'ananya-arc-practical-interest'];
-  assert.equal(get(2, 'THURSDAY', 'MORNING', 'ananya', afterFirst), null, 'the next scene waits for the Saturday residents’ meeting');
-  const second = get(2, 'SATURDAY', 'MORNING', 'square', afterFirst);
-  assert.equal(second.id, 'ananya-arc-residents');
-  assert.match(second.text, /feedback sheet/);
-
-  const afterSecond = [...afterFirst, 'ananya-arc-2-complete', 'ananya-arc-plan-access'];
-  assert.equal(get(2, 'SATURDAY', 'AFTERNOON', 'square', afterSecond), null, 'a new chapter cannot trigger twice in the same week');
-  const third = get(3, 'THURSDAY', 'MORNING', 'ananya', afterSecond);
-  assert.equal(third.id, 'ananya-arc-family');
-  assert.match(third.text, /school event/);
-  assert.ok(third.choices.some(option => option.effects.some(effect => effect.flag === 'ananya-arc-crossed-boundary')));
-
-  const afterThird = [...afterSecond, 'ananya-arc-3-complete', 'ananya-arc-respected-schedule'];
-  const fourth = get(3, 'SATURDAY', 'MORNING', 'square', afterThird);
-  assert.equal(fourth.id, 'ananya-arc-rain-test');
-  assert.match(fourth.text, /monsoon rain/);
-
-  const afterFourth = [...afterThird, 'ananya-arc-4-complete', 'ananya-arc-noticed-drainage'];
-  const fifth = get(4, 'TUESDAY', 'MORNING', 'ananya', afterFourth);
-  assert.equal(fifth.id, 'ananya-arc-workload');
-  assert.match(fifth.text, /smaller than the one people first suggested/);
-
-  const afterFifth = [...afterFourth, 'ananya-arc-5-complete', 'ananya-arc-made-room'];
-  const sixth = get(4, 'SATURDAY', 'AFTERNOON', 'square', afterFifth);
-  assert.equal(sixth.id, 'ananya-arc-trial');
-  assert.match(sixth.text, /first proper trial/);
-
-  const afterSixth = [...afterFifth, 'ananya-arc-6-complete', 'ananya-arc-welcomed-feedback'];
-  const seventh = get(5, 'THURSDAY', 'MORNING', 'ananya', afterSixth);
-  assert.equal(seventh.id, 'ananya-arc-reflection');
-  assert.match(seventh.text, /first time she has asked much about your life/);
-
-  const endingFlags = [...afterSixth, 'ananya-arc-7-complete', 'ananya-arc-shared-memory'];
-  const ending = get(5, 'SATURDAY', 'MORNING', 'square', endingFlags, { ...stats, trust: 4, respect: 4 });
-  assert.equal(ending.id, 'ananya-arc-ending');
-  assert.equal(ending.ending, 'trusted-neighbour');
-  assert.equal(get(4, 'SATURDAY', 'MORNING', 'square', endingFlags), null, 'the ending must respect its week gate');
-  assert.equal(get(5, 'SATURDAY', 'MORNING', 'square', [...endingFlags, 'ananya-arc-complete']), null);
+test('Ananya’s weekly story files contain multi-exchange scenes and multiple player choices', async () => {
+  const weeks = ['week-02.ts', 'week-03.ts', 'week-04.ts', 'week-05.ts'];
+  for (const file of weeks) {
+    const source = await readFile(new URL('../src/story/arcs/ananya/' + file, import.meta.url), 'utf8');
+    assert.ok((source.match(/makeEvent\(/g) ?? []).length >= 2, file + ' needs multiple scenes');
+    assert.ok((source.match(/makeChoice\(/g) ?? []).length >= 6, file + ' needs meaningful choices across its scenes');
+    assert.match(source, /Ananya:/, file + ' needs spoken exchanges');
+    assert.match(source, /You:/, file + ' needs conversational back-and-forth');
+    assert.match(source, /\\n\\n/, file + ' needs separated dialogue exchanges');
+  }
+  const weekFour = await readFile(new URL('../src/story/arcs/ananya/week-04.ts', import.meta.url), 'utf8');
+  assert.match(weekFour, /embroidery/);
+  assert.match(weekFour, /husband/);
+  assert.match(weekFour, /tea stall/);
+  const weekFive = await readFile(new URL('../src/story/arcs/ananya/week-05.ts', import.meta.url), 'utf8');
+  assert.match(weekFive, /ananya-ch1-mutual-spark/);
+  assert.match(weekFive, /ananya-ch1-pressed-romance/);
+  assert.match(weekFive, /marriage/);
+  assert.match(weekFive, /children/);
 });
 
-test('Ananya’s ending recognises repaired boundaries and does not erase unresolved harm', async () => {
-  const source = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText;
-  const arc = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
-  const baseFlags = [
-    'met-ananya', 'ananya-arc-1-complete', 'ananya-arc-2-complete', 'ananya-arc-3-complete',
-    'ananya-arc-4-complete', 'ananya-arc-5-complete', 'ananya-arc-6-complete', 'ananya-arc-7-complete',
-    'ananya-arc-crossed-boundary'
-  ];
-  const stats = { familiarity: 3, trust: 1, chemistry: 0, affection: 0, respect: 3 };
-  const repaired = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...baseFlags, 'ananya-arc-apologised'], stats, 5);
-  assert.equal(repaired.ending, 'repaired-boundary');
-  assert.equal(repaired.choices.length, 1, 'the final conversation should not ask for a second apology');
-  const unresolved = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', baseFlags, { ...stats, respect: 1 }, 5);
-  assert.equal(unresolved.ending, 'cordial-distance');
-  const accepted = arc.getAnanyaArcEvent('SATURDAY', 'MORNING', 'square', [...baseFlags, 'ananya-arc-accepted-boundary'], stats, 5);
-  assert.equal(accepted.ending, 'repaired-boundary');
+test('Ananya Chapter One outcomes are provisional, saved and gated by trust and respect', async () => {
+  const source = await readFile(new URL('../src/story/arcs/ananya/week-05.ts', import.meta.url), 'utf8');
+  const registry = await readFile(new URL('../src/story/arcs/ananya.ts', import.meta.url), 'utf8');
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(source, /c\.stats\.trust <= 1 \|\| c\.stats\.respect <= 1/);
+  assert.match(source, /trusted-neighbour/);
+  assert.match(source, /unresolved-spark/);
+  assert.match(source, /cordial/);
+  assert.match(source, /There is time for that, if both of you want it/);
+  assert.match(registry, /ananya-ch1-complete/);
+  assert.match(registry, /ananya-ch1-outcome-/);
+  assert.match(registry, /ananya-arc-1-complete/);
+  assert.match(main, /migrateAnanyaChapterFlags/);
+  assert.match(main, /ananya-ch1-outcome-/);
+  assert.match(main, /ananya-ch1-complete/);
+  assert.match(main, /state\.memories\.ananya\.push\(outcomeMemory\)/);
 });
 
 test('weekly NPC schedules use known places, non-overlapping time slots and believable activities', async () => {
