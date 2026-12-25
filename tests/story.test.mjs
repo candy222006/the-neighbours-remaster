@@ -1191,6 +1191,7 @@ test('Ananya’s weekly story files contain multi-exchange scenes and multiple p
     assert.match(source, /You:/, file + ' needs conversational back-and-forth');
     assert.match(source, /\\n\\n/, file + ' needs separated dialogue exchanges');
   }
+  const weekThree = await readFile(new URL('../src/story/arcs/ananya/week-03.ts', import.meta.url), 'utf8');
   const weekFour = await readFile(new URL('../src/story/arcs/ananya/week-04.ts', import.meta.url), 'utf8');
   assert.match(weekFour, /embroidery/);
   assert.match(weekFour, /husband/);
