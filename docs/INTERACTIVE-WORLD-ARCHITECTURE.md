@@ -20,17 +20,21 @@ A location is not considered interactive merely because it has a background, a m
 
 | Area | Current state | Gap to intended experience |
 |---|---|---|
-| Story presentation | Playable dialogue/choice shell and expanded Week One | Needs richer scene staging, portrait states, cutscenes and playtesting |
-| World time | Four periods per day and authored schedule | Needs unified room/place travel and stronger persistent simulation |
-| Map | Current authored destinations and presence | Needs connection to room-level navigation and more enterable places |
-| Ravi Stores | Enterable shop, products, shopkeeper and purchases | Needs shared interaction architecture, deeper service loop and time/stock behavior |
-| Tea stall | Enterable stall, menu, owner/regulars and purchases | Needs richer repeat visits, service states and shared interaction architecture |
-| Phone | Group messages and unlocked contacts | Needs app shell, private threads, feed, gallery, calls, calendar and notifications |
-| Computer | Narrative personal-time choices | Needs a real in-world desktop and functional app experiences |
-| Home | Current activities refer to home | Needs connected rooms, a full bedroom and object interactions |
-| Bakery/pharmacy | Not implemented as enterable destinations | Need distinct interiors and meaningful activity loops |
-| Animation | Scene entrance and portrait blink/motion foundations | Needs staging, gestures, cutscene timeline, ambient effects and audio |
+| Story presentation | Playable dialogue/choice shell, expanded Week One and first integrated arrival cinematic | Needs more scene staging, social cutscenes, full playtesting and later chapter content |
+| World time | Four periods per day, authored NPC schedules, weather/calendar and travel | Needs unified room/place travel and stronger persistent simulation |
+| Map and places | Typed shared registry with home, lane, current public spaces, Ravi Stores, tea stall, bakery and pharmacy | Needs more destinations and shared room/place interaction rules |
+| Ravi Stores | Enterable shop, products, shopkeeper and purchases | Needs deeper repeat visits, stock behavior and migration to shared action definitions |
+| Tea stall | Enterable stall, menu, owner/regular interactions and purchases | Needs richer repeat visits, seating/service states and migration to shared action definitions |
+| Bakery | Enterable bakery, scheduled baker, menu, wallet-checked order, time advance and collection | Needs eat-in/take-away choices, seating, stock and customer variation |
+| Pharmacy | Enterable pharmacy, scheduled pharmacist, everyday essentials, general product questions and bag purchases | Needs stock/availability and richer repeat-visit interactions |
+| Home | Four-room explorer: living room, kitchen, veranda and bedroom; touch hotspots, object inspection and time actions | Needs more rooms, connected doorway navigation, household encounters, final art and deeper object state |
+| Phone | App shell with group messages, private neighbour threads, saved replies, neighbourhood feed, likes and contacts | Needs home screen, notifications, gallery, calls, calendar, family threads and richer social features |
+| Computer | In-world desktop with projects, offline browser, local files and games entry point | Needs editable notes, email, media, richer apps and cross-device continuity |
+| Interaction engine | Pure atomic contextual-action engine with requirements, costs, effects and repeat policies | Existing location screens are not all migrated; generic hotspot/place model remains outstanding |
+| Animation/cutscenes | Deterministic timeline engine and playback controller; first skippable arrival cinematic is integrated | Needs character movement, expression choreography, social cutscenes, ambient layers and audio |
 | Android | Browser/Vite foundation | Native wrapper, real-device testing and release package remain pending |
+
+**Implementation boundary:** the shared interaction engine and cutscene player are real, tested modules. The interaction engine is not yet the single runtime path for every shop/device action. The home explorer, phone, computer, bakery and pharmacy are first playable versions with deliberate gaps listed above.
 
 ## Shared domain model
 
