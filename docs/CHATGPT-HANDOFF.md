@@ -3,8 +3,8 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Latest main revision audited:** `8c54ea61786afaee8a8e9dfa269e00134706c600` (includes the final handoff status refresh)  
-**Current working branch:** `feat/six-house-neighbourhood-foundation` (six-house content/canon work in progress; not yet merged)  
+**Latest main revision audited:** `b33940d49add9bc9f3ad81558963d67c23788c20` (includes the merged six-house foundation)  
+**Merged PR:** [#31 — Replace placeholder homes with the canonical six-house neighbourhood](https://github.com/candy222006/the-neighbours-remaster/pull/31)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 
 > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
@@ -52,7 +52,7 @@
 
 ## 4. Current implementation baseline (last inspected main)
 
-Main includes PR #30 and the subsequent handoff-status refresh: `8c54ea61786afaee8a8e9dfa269e00134706c600`. Refresh this value at the start of the next session.
+Main includes PR #30 (handoff/CI repair) and PR #31 (canonical six-house foundation): `b33940d49add9bc9f3ad81558963d67c23788c20`. Refresh this value at the start of the next session.
 
 Implemented or partially implemented foundations include:
 
@@ -108,20 +108,34 @@ The next CI attempt passed `tests/neighbour-homes.test.mjs` but still failed `te
 
 The push-triggered verification for the handoff-status refresh commit `8c54ea61786afaee8a8e9dfa269e00134706c600` also completed successfully: run `51854716194` — success.
 
-## 6. Current development task — six-house foundation
+## 6. Current development task — runtime integration
 
-**Reconcile and integrate the neighbour-home system with the six-house canon and current runtime.**
+### Completed foundation — PR #31
 
-### Work in progress on `feat/six-house-neighbourhood-foundation`
+PR #31 was squash-merged into `main` as `b33940d49add9bc9f3ad81558963d67c23788c20`.
 
-- Replaced the three generic home placeholders with authored Meera, Devika, Shetty and Nayak home content; preserved Ananya’s existing seven-room home.
+- Replaced the three generic home placeholders with authored Meera, Devika, Shetty and Nayak home content; preserved Ananya’s established seven-room home.
 - Reduced the neighbour-home content registry to exactly five neighbour homes; added `PRINCIPAL_HOUSES` as the canonical six-house directory, including the grandparents’ home whose interior remains in `home-rooms.ts`.
 - Added household IDs and resident IDs to the principal-house directory; added safe unknown-home handling to the visit lifecycle.
 - Added the Shetty and Nayak household profiles and relationship boundaries to `docs/CHARACTER-BIBLE.md`.
 - Updated the development roadmap and interactive-world architecture to distinguish authored content/visit foundations from the not-yet-integrated playable UI.
 - Added tests for the exact six-house list, the five neighbour homes, all eight new resident IDs, unknown-home handling and starting visits at the Shetty/Nayak homes.
+- Verification: [Verify game #51855162908](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51855162908) succeeded — **146 tests passed, 0 failed**, TypeScript checks and production build passed.
 
-This work is on the branch and must not be described as merged until its PR is merged and CI passes.
+### Next exact task
+
+**Wire the canonical neighbour-home system into the playable daily-life/map UI without reviving the obsolete PR #26 implementation.**
+
+1. Audit current `main.ts`, `places.ts`, `story/types.ts`, `daily-loop.ts`, save-state flags and all home/map tests before editing.
+2. Create stable location IDs for the five neighbour homes and connect them to the canonical `PRINCIPAL_HOUSES` entries. Keep the grandparents’ existing `home` location and four-room explorer intact.
+3. Integrate the existing `NeighbourHomeVisit` lifecycle into the current home-exploration interface: enter/leave, room navigation, guest/invitation/family-only access, hotspot actions, visit numbering and per-day action limits. Do not create a parallel home engine.
+4. Use shared NPC schedules and story flags to determine whether a resident is available and whether Candy may visit. Do not hard-code a resident as home merely because the player selected their map pin.
+5. Persist meaningful visit outcomes through existing save flags/journal/world state and add save/load tests where new persistent state is genuinely needed.
+6. Add resident schedules and gradual story introductions for the Shetty/Nayak families in a separate, coherent content step. Keep Isha and Tara friendship-only; do not invent instant closeness or force all eight residents into the first scene.
+7. Keep art untouched until the user explicitly lifts the asset hold. Use existing layout/presentation foundations or restrained placeholders; do not create new character art.
+8. Run the full verification workflow and update this handoff before merging.
+
+Do not merge PR #26 as-is. It is based on an older main SHA and its six-room `NeighbourHomeBlueprint` is incompatible with the current seven-room Ananya content model and visit lifecycle. Its useful runtime concepts (availability gate, map entry, first-visit journal record) are captured above and should be reimplemented against current main.
 
 At the last main-branch inspection, `src/world/neighbour-homes.ts` had:
 - Ananya's authored multi-room home.
@@ -148,10 +162,10 @@ Before editing, search all uses of `NeighbourHouseId`, home IDs, the six-home as
 ## 7. Pull requests and branches — last checked
 
 Open PRs confirmed on 26 December 2026:
-- PR #26 — `Add Ananya’s enterable six-room home`, branch `feat/ananya-enterable-home-v2`, base `main`. Still open, but based on an older main SHA and incompatible with the newer seven-room home-content/visit model. Do not merge as-is; port its useful runtime visit-gate/journal ideas into current architecture, then supersede/close it after review.
+- PR #26 — `Add Ananya’s enterable six-room home`, branch `feat/ananya-enterable-home-v2`, base `main`. Still open, but based on an older main SHA and incompatible with the newer seven-room home-content/visit model. Do not merge as-is; its useful runtime visit-gate/journal ideas are captured in Section 6 for reimplementation.
 - Draft PR #1 — `Add environment continuity and asset production records`, branch `art/environment-continuity`. Still open as draft; do not inspect or integrate user artwork while the asset hold remains active.
 
-PR #30 (handoff + CI repair) is merged. PRs #27, #28 and #29 (home registry foundation, visit lifecycle, test-loader fix) are also confirmed merged. PR #25 is closed and unmerged; it is an earlier superseded attempt at the same Ananya-home work.
+PR #31 (six-house content foundation) and PR #30 (handoff + CI repair) are merged. PRs #27, #28 and #29 (initial home registry, visit lifecycle, test-loader fix) are also confirmed merged. PR #25 is closed and unmerged; it is an earlier superseded attempt at the same Ananya-home work.
 
 ## 8. Asset hold and Android boundary
 
