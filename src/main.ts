@@ -524,6 +524,15 @@ function getSaveSlotDetails(id: string): SaveSlotDetails | null {
   }
 }
 
+function getCurrentGameDate(): Date {
+  const beat = state.mode === 'story' ? story[state.beatId] : null;
+  if (beat?.day) {
+    const dayIndex = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'].indexOf(beat.day.toUpperCase());
+    if (dayIndex >= 0) return getWorldDate({ ...state.world, dayIndex });
+  }
+  return getWorldDate(state.world);
+}
+
 function recordJournalEntry(category: JournalCategory, title: string, body: string): void {
   const beat = state.mode === 'story' ? story[state.beatId] : null;
   const date = beat?.day
@@ -579,7 +588,7 @@ function renderJournal(): void {
 }
 
 function renderCalendar(): void {
-  const currentDate = getWorldDate(state.world);
+  const currentDate = getCurrentGameDate();
   const monthDate = new Date(currentDate.getFullYear(), currentDate.getMonth() + calendarMonthOffset, 1);
   $('#calendar-month-title').textContent = formatWorldMonth(monthDate);
   $('#calendar-current-date').textContent = 'TODAY · ' + formatWorldDate(currentDate);
@@ -661,7 +670,7 @@ function renderCalendar(): void {
 
 function openCalendar(): void {
   calendarMonthOffset = 0;
-  selectedCalendarDate = getWorldDate(state.world);
+  selectedCalendarDate = getCurrentGameDate();
   renderCalendar();
   $('#calendar-modal').hidden = false;
 }
