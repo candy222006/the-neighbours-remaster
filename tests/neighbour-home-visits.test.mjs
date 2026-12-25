@@ -3,23 +3,19 @@ import assert from 'node:assert/strict';
 import ts from 'typescript';
 import { readFile } from 'node:fs/promises';
 
-async function loadModule(path) {
-  const source = await readFile(new URL(path, import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
-    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText;
-  return import('data:text/javascript,' + encodeURIComponent(javascript));
-}
-
-const visitsSource = (await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8'))
-  .replace("from './neighbour-homes';", "from 'data:text/javascript,' + encodeURIComponent(ts.transpileModule(
-    await readFile(new URL('../src/world/neighbour-homes.ts', import.meta.url), 'utf8'),
-    { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }
-  ).outputText) + "';");
-const visitsJs = ts.transpileModule(visitsSource, {
+const homeSource = await readFile(new URL('../src/world/neighbour-homes.ts', import.meta.url), 'utf8');
+const homeJavascript = ts.transpileModule(homeSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
-const visits = await import('data:text/javascript,' + encodeURIComponent(visitsJs));
+const homeModuleUrl = 'data:text/javascript,' + encodeURIComponent(homeJavascript);
+
+const visitsSource = (await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8'))
+  .replace("from './neighbour-homes';", "from '" + homeModuleUrl + "';");
+const visitsJavascript = ts.transpileModule(visitsSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText;
+const visitsModuleUrl = 'data:text/javascript,' + encodeURIComponent(visitsJavascript);
+const visits = await import(visitsModuleUrl);
 
 test('a visit begins at the authored arrival room and increments its visit number', () => {
   const first = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
