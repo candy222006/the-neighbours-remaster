@@ -291,9 +291,9 @@ function loadUserSettings(): void {
     textSpeed = 'normal';
     skipReadText = true;
   }
-  $('#text-size').value = String(textScale);
-  $('#text-speed').value = textSpeed;
-  $('#skip-read-text').checked = skipReadText;
+  $<HTMLSelectElement>('#text-size').value = String(textScale);
+  $<HTMLSelectElement>('#text-speed').value = textSpeed;
+  $<HTMLInputElement>('#skip-read-text').checked = skipReadText;
 }
 
 function saveUserSettings(): void {
