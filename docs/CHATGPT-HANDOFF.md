@@ -198,7 +198,7 @@ The playable neighbour-home integration now connects the five authored homes to 
 - Hotspot actions are guarded by save flags per in-game day, so leaving and re-entering does not reset the daily action limit. Visit counts and invitations are also stored in existing flags; no save-schema bump is intended.
 - The grandparents' explorer and existing room actions are preserved. No art was inspected or changed; no APK work was started.
 
-**Validation pending:** TypeScript, full Node test suite and production build via GitHub Actions. Review the resulting CI before merge. Update this section with the PR number, exact commit and actual test/build outcome once verified.
+**Validation passed:** [Verify game run #51856435166](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51856435166) succeeded on code commit `e4779ba7baca1eeb4624348415f5aa8ef1cad37c`: **147 tests passed, 0 failed**, TypeScript check passed and Vite production build completed. The final branch-head commit `8a8b790e7f48f67d060ee36f3f309a36bd630e8f` adds only this handoff status update after the verified code commit. No browser playthrough or Android device test has been claimed.
 
 **Next task after merge:** add authored, optional first encounters and character-specific conversation/relationship callbacks for the Shetty and Nayak residents; keep Isha and Tara friendship-only and avoid forcing all household members into a single introduction scene.
 
