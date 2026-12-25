@@ -19,6 +19,7 @@ test('town registry has unique stable IDs and identifies all seven current enter
   assert.equal(new Set(ids).size, ids.length);
   assert.deepEqual(places.getEnterableTownLocations().map(place => place.id).sort(), ['ananya', 'bakery', 'cafe', 'market', 'pharmacy', 'provision', 'tea']);
   assert.equal(places.getTownLocation('home').access, 'scene-only');
+  assert.equal(places.getTownLocation('ananya').access, 'enterable');
   assert.equal(places.getTownLocation('bakery').access, 'enterable');
   assert.equal(places.getTownLocation('cafe').access, 'enterable');
   assert.equal(places.isKnownTownLocation('lake'), true);
