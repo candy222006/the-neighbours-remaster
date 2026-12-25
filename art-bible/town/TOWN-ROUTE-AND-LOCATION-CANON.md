@@ -36,7 +36,7 @@ Do not add travel times beyond the explicit beach range. “Walkable”, “fart
 
 The six-home residential pocket sits off an ordinary town road. Its internal road is short, gently curving and quiet, with a readable entrance, residential bend, shared corner, green edge and a route back toward the town road.
 
-The spatial production record currently proposes a local loop with a south-west connection and a south-east reconnection. Treat those as a working arrangement for environment blocking, not final compass coordinates for the whole town. The Chapter One story bible does not establish a north arrow or real map orientation for town destinations.
+The exact road topology is still unresolved. The art-bible spatial record contains a crescent/loop arrangement and possible road reconnections as blocking proposals only. Do not treat a loop, a second connector, a particular compass direction or a return-to-town connection as established until a reviewed reference or later user decision supports it.
 
 ### Route hierarchy
 
@@ -45,16 +45,16 @@ The spatial production record currently proposes a local loop with a south-west 
 3. **Residential bend and homes:** six detached properties are staggered within generous planted plots.
 4. **Shared corner:** shade tree, bench and notice board provide a natural pause point.
 5. **Green edge:** footpath and seasonal watercourse connect the residential area to a larger tree-lined walking route.
-6. **Return to town road:** residents can continue toward ordinary shops and town destinations.
+6. **Town-road connection:** residents can continue toward ordinary shops and town destinations; the exact route and connector count remain unresolved.
 
-The exact placement of the provision shop, tea stall, café, market street, gathering space and lakeside relative to the two neighbourhood connectors remains unresolved. Do not place them on a map until the master project references or approved environment views establish their relationship.
+The exact placement of the provision shop, tea stall, café, market street, gathering space and lakeside relative to the residential entrance and internal road remains unresolved. Do not place them on a map until the master project references or approved environment views establish their relationship.
 
 ## 4. Relationship constraints between destinations
 
 These constraints are safe to use in route writing and scene planning:
 
 - The provision shop and tea stall are both easy to reach on foot from the grandparents' home. Their exact adjacency to each other is not established.
-- The tea stall is described as being beside a junction. Do not assume that junction is the residential entrance, market junction or neighbourhood loop crossing.
+- The tea stall is described as being beside a junction. Do not assume that junction is the residential entrance, market junction or a neighbourhood-road crossing.
 - The grandparents mention the provision shop on the main road and warn Candy not to mistake a narrow road behind the tea stall for the main road. This establishes a nearby road distinction, but not the exact direction or distance.
 - The café and market are farther into town than the immediate grocery/tea-stall walk.
 - The green walking path is accessible from the residential edge. It is connected to the neighbourhood's green route, but whether the legacy `bg07_green_walking_path.png` depicts the exact same path still requires visual comparison.
@@ -156,11 +156,11 @@ Create detailed location records only after the corresponding existing image or 
 
 - Use the same low-rise coastal-Karnataka architectural language without making every building identical.
 - Road widths, drainage, vegetation, roof forms and roadside setbacks must remain consistent across connected views.
-- Keep the town lived-in: scooters, occasional autos, practical shopfronts, ordinary utilities, modest public infrastructure and seasonal wear.
+- Keep the town lived-in: scooters, occasional autos, pedestrians, practical shopfronts, ordinary utilities, modest public infrastructure and seasonal wear.
 - Avoid tourist-resort staging, oversized plazas, empty fantasy streets and dense high-rise skylines.
 - Character portraits and NPC sprites remain separate layers; do not bake people into environment backgrounds.
 - Keep readable shop names and street signs out of generated artwork until names are canonically chosen and added as controlled in-game text.
-- Never create a map connector solely because two locations both exist in the story.
+- Never create a map connector solely because two locations both exist.
 
 ## 8. Open decisions that must stay open
 
@@ -174,6 +174,6 @@ Create detailed location records only after the corresponding existing image or 
 - Exact identity, shoreline and route of the waterbody.
 - Whether the existing green-path image is the neighbourhood's western path or another public route.
 - Exact route distances and travel times between town destinations.
-- Exact map orientation and relation of the town locations to the neighbourhood's two connector points.
+- Exact map orientation and relation of the town locations to the residential road and entrance.
 
 These are intentionally unresolved. Do not silently turn a convenient composition into a canon fact.
