@@ -77,3 +77,33 @@ The Nayak home should feel sociable and comfortable without being constantly lou
 - The adults should have their own work, responsibilities, preferences and boundaries. They are neighbours and family members, not exposition dispensers.
 - Introduce biographies through repeated encounters, household routines, dialogue and the spaces people inhabit. Do not deliver all family information in a single introduction scene.
 - The user intends to create one master portrait for each of these eight residents. Do not expand this into full expression, pose or outfit packs in the current asset batch. Asset review/integration remains on hold until the user explicitly confirms uploads are complete and lifts the hold.
+
+
+## Younger resident story arcs — approved narrative direction
+
+The four younger Shetty/Nayak residents have independent stories and are not supporting characters whose only purpose is to introduce their parents. Their arcs receive their own recurring scenes, choices, memories and later callbacks. The first implemented story slice is authored in `src/story/arcs/youth.ts`.
+
+### Isha Shetty — creative authorship
+
+Isha's first arc follows a visual-communication studio assignment: she develops a clear, usable campus-event design while navigating conflicting feedback, print legibility and the pressure to make every suggestion fit. Her story is about learning to explain and own her design decisions, not about being rescued or having Candy do the work. Choices can support hierarchy, testing, preserving her visual voice or asking better questions. Her relationship with Candy is friendship-only.
+
+### Kabir Shetty — curiosity and making
+
+Kabir's first arc follows a cardboard model town and a small bridge/waterway problem he wants to solve for a school show-and-tell. He experiments, gets frustrated, changes one thing at a time and learns to explain what he discovered. His scenes must remain age-appropriate, playful and childlike. Candy is a respectful older neighbour who can participate without taking over the project. Do not turn Kabir into a miniature adult or make his story a series of chores.
+
+### Rohan Nayak — friendship and shared play
+
+Rohan's first arc follows his attempt to organise a casual game night for college friends. A controller problem, differing ideas about competition and the pressure of organising give him a small but meaningful challenge: making room for everyone without taking responsibility for everyone's fun. Candy and Rohan can become close friends through repeated, reciprocal interactions. Do not label them best friends immediately.
+
+### Tara Nayak — collaboration and creative confidence
+
+Tara's first arc follows a music-group set being prepared for a campus performance. Her competitive streak creates friction around arrangement choices; she then has to own a rehearsal mistake and communicate changes properly. The outcome is about balancing ambition with collaboration, not simply winning. Tara and Candy are friendship-only; no romance route, flirtation, romantic flags or implied romantic promise.
+
+### Shared implementation rules
+
+- First meetings and follow-ups are optional, schedule-gated and can be missed without blocking the main story.
+- Each arc currently has a first meeting plus three follow-up story moments. Encounters use the same daily resident schedule as the map and home visitor.
+- Choices write character-specific memories and flags, and update familiarity, trust or respect only. The four youth arcs do not change chemistry or affection.
+- New relationship and memory records are added compatibly to existing version-nine saves; missing fields normalise to empty records. No save-schema bump is needed for these optional fields.
+- Parents retain their own routines and presence. These four storylines are about the younger residents' own interests, decisions and relationships.
+- No new portraits or artwork are generated or integrated. The asset-upload hold remains active.
