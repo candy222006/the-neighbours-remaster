@@ -16,17 +16,29 @@ import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople
 import { getPersonalActivityEvent } from './world/personal-activities';
 import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
+import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate } from './world/calendar';
+import type { TownFestival } from './world/calendar';
 import type { EconomyState } from './story/types';
 
 const story: Record<string, Beat> = chapterOneStory;
 
 type RelationshipBook = Record<CharacterKey, RelationshipStats>;
 type MemoryBook = Record<CharacterKey, string[]>;
+type JournalCategory = 'story' | 'people' | 'personal' | 'activity' | 'festival';
+type JournalEntry = {
+  id: string;
+  date: string;
+  period: string;
+  category: JournalCategory;
+  title: string;
+  body: string;
+};
 type SaveData = {
-  version: 8;
+  version: 9;
   mode: 'story' | 'free-roam';
   readBeats: string[];
   savedAt: number;
+  journal: JournalEntry[];
   world: WorldState;
   economy: EconomyState;
   readMessages: string[];
@@ -39,7 +51,8 @@ type SaveData = {
 
 const SLOT_COUNT = 5;
 const ACTIVE_SLOT_KEY = 'neighbours-remaster-active-slot';
-const SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v8-';
+const SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v9-';
+const PREVIOUS_SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v8-';
 const LEGACY_SAVE_KEYS = [
   'neighbours-remaster-save-v7',
   'neighbours-remaster-save-v6',
@@ -63,7 +76,7 @@ const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemist
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [] });
 const freshState = (): SaveData => ({
-  version: 8, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(),
+  version: 9, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
   relationships: emptyRelationships(), memories: emptyMemories(), flags: []
 });
 
@@ -365,7 +378,7 @@ function startDialogueText(text: string, beatId: string): void {
 
 function save(quiet = false): void {
   try {
-    state.version = 8;
+    state.version = 9;
     state.savedAt = Date.now();
     localStorage.setItem(slotStorageKey(activeSlotId), JSON.stringify(state));
     localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
@@ -408,7 +421,7 @@ function restoreSave(raw: string): boolean {
     };
 
     state = {
-      version: 8,
+      version: 9,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
       world: normalizeWorldState(candidate.world),
       beatId: candidate.beatId,
@@ -416,6 +429,17 @@ function restoreSave(raw: string): boolean {
       readMessages: Array.isArray(candidate.readMessages) ? [...new Set(candidate.readMessages.filter((id): id is string => typeof id === 'string').map(id => id.slice(0, 100)))].slice(-100) : [],
       readBeats: Array.isArray(candidate.readBeats) ? [...new Set(candidate.readBeats.filter((id): id is string => typeof id === 'string' && !!story[id]).map(id => id.slice(0, 100)))].slice(-500) : [],
       savedAt: typeof candidate.savedAt === 'number' && Number.isFinite(candidate.savedAt) ? candidate.savedAt : Date.now(),
+      journal: Array.isArray(candidate.journal)
+        ? candidate.journal.filter((entry): entry is Record<string, unknown> => !!entry && typeof entry === 'object')
+          .map((entry, index) => ({
+            id: typeof entry.id === 'string' ? entry.id.slice(0, 120) : 'legacy-' + index,
+            date: typeof entry.date === 'string' ? entry.date.slice(0, 80) : 'Earlier',
+            period: typeof entry.period === 'string' ? entry.period.slice(0, 40) : 'STORY',
+            category: ['story', 'people', 'personal', 'activity', 'festival'].includes(String(entry.category)) ? entry.category as JournalCategory : 'story',
+            title: typeof entry.title === 'string' ? entry.title.slice(0, 120) : 'A remembered moment',
+            body: typeof entry.body === 'string' ? entry.body.slice(0, 800) : ''
+          })).slice(-300)
+        : [],
       history: candidate.history.filter((line): line is string => typeof line === 'string').slice(-500).map(line => line.slice(0, 2000)),
       relationships: {
         ananya: relationshipFor('ananya'),
