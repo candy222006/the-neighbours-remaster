@@ -73,7 +73,7 @@ const ananyaHome: NeighbourHome = {
           id: 'veranda-seating',
           label: 'The veranda seating',
           description:
-            'A comfortable place to wait or talk without immediately stepping into the family's private space.',
+            'A comfortable place to wait or talk without immediately stepping into the family’s private space.',
           actions: ['sit', 'look']
         },
         {
@@ -97,7 +97,7 @@ const ananyaHome: NeighbourHome = {
       title: 'Living room',
       access: 'guest',
       description:
-        'The family's shared space: comfortable, bright and genuinely used. A few carefully chosen design details reveal Ananya’s eye, but family photographs, everyday objects and signs of children keep it personal.',
+        'The family’s shared space: comfortable, bright and genuinely used. A few carefully chosen design details reveal Ananya’s eye, but family photographs, everyday objects and signs of children keep it personal.',
       hotspots: [
         {
           id: 'family-photographs',
