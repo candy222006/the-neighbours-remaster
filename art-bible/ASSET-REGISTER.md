@@ -26,7 +26,15 @@ The numbering gap at `bg04` is intentional until the missing subject is identifi
 | `characters/devika.png` | Devika | User-created | Preserve identity; user owns portrait/expression production. |
 | `characters/meera.png` | Meera | User-created | Preserve identity; user owns portrait/expression production. |
 
-Additional character and family portraits can be added by the user as they are completed. Do not generate substitute character portraits or overwrite the user's images.
+### Current character-production handoff
+
+- Ananya: portrait work complete for the current production pass.
+- Meera: user is generating the remaining portrait set.
+- Devika: user is generating the remaining portrait set.
+- No other neighbour portraits are currently outstanding in this handoff.
+- The existing `meera.png` and `devika.png` files remain identity/reference material until the user's new versions are uploaded. Do not overwrite, delete or treat them as superseded automatically.
+
+The user owns all character portrait and expression generation. Do not generate substitute character portraits or overwrite the user's images.
 
 ## Upload conventions
 
