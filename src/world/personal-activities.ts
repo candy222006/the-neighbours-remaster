@@ -7,6 +7,7 @@ export type PersonalActivityChoice = {
 export type PersonalActivityEvent = {
   id: string;
   title: string;
+  completeFlag?: string;
   text: string;
   choices: PersonalActivityChoice[];
 };
