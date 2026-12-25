@@ -1,4 +1,4 @@
-import type { ChoiceEffect, RelationshipStats } from '../types';
+import type { ChoiceEffect, LocationId, RelationshipStats } from '../types';
 import type { CharacterArcChoice, CharacterArcEvent } from './types';
 import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
 
