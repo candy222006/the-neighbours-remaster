@@ -157,7 +157,7 @@ let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'camera' | 'gallery' = 'messages';
 let selectedPhoneCalendarDay = '';
-let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' = 'desktop';
+let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -2156,7 +2156,8 @@ function renderComputerDesktop(): void {
   const apps = [
     { id: 'projects', title: 'PROJECTS', detail: 'Personal work and saved tasks', icon: '▤' },
     { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
-    { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' }
+    { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' },
+    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' }
   ] as const;
   for (const app of apps) {
     const button = document.createElement('button');
@@ -2190,7 +2191,7 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'projects' | 'browser' | 'files'): void {
+function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes'): void {
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -2206,6 +2207,7 @@ function renderComputerApp(): void {
   if (activeComputerApp === 'projects') renderComputerProjects(content);
   else if (activeComputerApp === 'browser') renderComputerBrowser(content);
   else if (activeComputerApp === 'files') renderComputerFiles(content);
+  else if (activeComputerApp === 'notes') renderComputerNotes(content);
 }
 
 function renderComputerProjects(container: HTMLElement): void {
@@ -2238,6 +2240,41 @@ function renderComputerProjects(container: HTMLElement): void {
     card.append(title, detail, action);
     container.append(card);
   }
+}
+
+function renderComputerNotes(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Personal notes';
+  const intro = document.createElement('p');
+  intro.textContent = 'A private note stored on this computer. Keep a reminder, a thought from the day or something you do not want to forget.';
+  const saved = state.flags.find(flag => flag.startsWith('computer-note:'));
+  const editor = document.createElement('textarea');
+  editor.className = 'computer-notes-editor';
+  editor.maxLength = 1000;
+  editor.rows = 9;
+  editor.placeholder = 'Write something down…';
+  if (saved) {
+    try { editor.value = decodeURIComponent(saved.slice('computer-note:'.length)); }
+    catch { editor.value = ''; }
+  }
+  const status = document.createElement('small');
+  status.className = 'computer-notes-status';
+  status.textContent = saved ? 'LAST NOTE SAVED ON THIS DEVICE' : 'NO SAVED NOTE YET';
+  const saveButton = document.createElement('button');
+  saveButton.type = 'button';
+  saveButton.textContent = 'SAVE NOTE';
+  saveButton.addEventListener('click', () => {
+    const note = editor.value.trim();
+    if (!note) { toast('Write a note before saving.'); return; }
+    state.flags = state.flags.filter(flag => !flag.startsWith('computer-note:'));
+    state.flags.push('computer-note:' + encodeURIComponent(note));
+    state.history.push('Computer — Saved a personal note.');
+    recordJournalEntry('personal', 'Saved a computer note', note.slice(0, 220));
+    save(true);
+    status.textContent = 'SAVED JUST NOW';
+    toast('Note saved on the computer.');
+  });
+  container.append(heading, intro, editor, status, saveButton);
 }
 
 function renderComputerBrowser(container: HTMLElement): void {

@@ -1712,3 +1712,16 @@ test('phone camera captures the current scene and gallery restores saved moments
   assert.match(css, /\.phone-camera-preview/);
   assert.match(css, /\.phone-gallery-grid/);
 });
+
+
+test('computer includes a persistent editable notes application', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
+  assert.match(main, /id: 'notes', title: 'NOTES'/);
+  assert.match(main, /function renderComputerNotes\(/);
+  assert.match(main, /computer-note:/);
+  assert.match(main, /encodeURIComponent\(note\)/);
+  assert.match(main, /decodeURIComponent\(saved\.slice/);
+  assert.match(main, /editor\.maxLength = 1000/);
+  assert.match(css, /\.computer-notes-editor/);
+});
