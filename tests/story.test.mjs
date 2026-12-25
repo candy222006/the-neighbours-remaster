@@ -740,7 +740,7 @@ test('the quiet Saturday route offers three complete, distinct domestic alternat
 
 test('title and in-game menus expose functional navigation without replacing the story state', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  for (const id of ['start-button', 'continue-button', 'save-slots-button', 'title-settings-button', 'credits-button', 'menu-button', 'resume-button', 'menu-save-button', 'menu-save-slots-button', 'menu-settings-button', 'return-title-button']) {
+  for (const id of ['start-button', 'continue-button', 'save-slots-button', 'title-settings-button', 'credits-button', 'menu-button', 'resume-button', 'menu-save-button', 'menu-save-slots-button', 'menu-calendar-button', 'menu-journal-button', 'menu-settings-button', 'calendar-button', 'journal-button', 'return-title-button']) {
     assert.ok(source.includes('id="'+id+'"') || source.includes("id='"+id+"'"), 'missing menu control: ' + id);
   }
   assert.match(source, /save\(true\);\s*\$\('#menu-modal'\)\.hidden = true;\s*\$\('#dialogue-wrap'\)\.hidden = true;/);
