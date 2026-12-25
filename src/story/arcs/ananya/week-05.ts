@@ -18,7 +18,7 @@ function outcome(c: ArcContext): { id: string; text: string } {
   if (c.stats.trust >= 4 && c.stats.respect >= 4 && (has(f, 'ananya-ch1-w3-list-help') || has(f, 'ananya-ch1-w4-offer') || has(f, 'ananya-ch1-w3-drainage'))) {
     return { id: 'trusted-neighbour', text: 'Ananya asks you to stay for a moment after the residents leave. “I am going to ask you something terribly ordinary. Would you take one watering turn when I am away next week? I trust you not to turn it into a grand project.” She hands you the spare key to the tap cabinet, then calls her daughter over to show you the paper waterfall. The invitation is small, practical and unmistakably personal.' };
   }
-  if (c.stats.trust >= 2 && c.stats.respect >= 3 && c.stats.familiarity >= 3) {
+  if (c.stats.trust >= 3 && c.stats.respect >= 3 && c.stats.familiarity >= 3) {
     return { id: 'warm-neighbour', text: 'The children have claimed the bench, the older residents have claimed the shade, and Ananya is trying to stop a paper notice from peeling at one corner. “You have become part of the furniture,” she says. “Not the ugly furniture. The useful kind.” She smiles, then calls her daughter over to help with the noticeboard. There is ease between you now, built from small days rather than one grand moment.' };
   }
   return { id: 'cordial', text: 'Ananya thanks you for being there. You share a few ordinary words while the residents begin to leave. The conversation is pleasant, but it does not reach beyond the square. There is time for that, if both of you want it.' };
