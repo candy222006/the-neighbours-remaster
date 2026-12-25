@@ -33,6 +33,9 @@ Newly uploaded files are hands-off until the user explicitly says the upload bat
 - Audited the neighbourhood spatial records and withdrew unsupported exact inter-house distance bands.
 - Corrected the Rao plot description so its floor count remains unresolved, matching the dedicated Rao home record.
 - Rewrote the shared green-space record to distinguish Chapter One's established entrance corner and green-edge path from unverified loop, central-swale and footbridge proposals.
+- Removed an unsupported central-swale requirement from the rejected-overview guidance; future overviews must show only the broad green tract, separated homes and gently curving local road, with the green-edge drainage feature visible only when justified by camera geography.
+- Removed unverified south-west/south-east connector assumptions and replaced compass-bearing scene labels with neutral residential-entry/road IDs.
+- Updated the town evidence register to reflect the actually inspected provision-shop, tea-stall and lakeside images while keeping their geography unresolved.
 
 ## Visual-study status
 
