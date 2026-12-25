@@ -1,4 +1,4 @@
-import type { CharacterKey } from '../story/types';
+type PortraitCharacterKey = 'ananya' | 'meera' | 'devika';
 
 export type PortraitMotionProfile = {
   eyeLeft: number;
@@ -13,7 +13,7 @@ export type PortraitMotionProfile = {
   skinTone: string;
 };
 
-export const portraitMotionProfiles: Record<CharacterKey, PortraitMotionProfile> = {
+export const portraitMotionProfiles: Record<PortraitCharacterKey, PortraitMotionProfile> = {
   // Anchors are calibrated against the approved master portraits, not a shared generic face.
   ananya: {
     eyeLeft: 40, eyeRight: 59, eyeTop: 19.5, eyeWidth: 11.5, eyeHeight: 3.2,
@@ -32,7 +32,7 @@ export const portraitMotionProfiles: Record<CharacterKey, PortraitMotionProfile>
   }
 };
 
-export function applyPortraitMotion(frame: HTMLElement, character: CharacterKey): void {
+export function applyPortraitMotion(frame: HTMLElement, character: PortraitCharacterKey): void {
   const profile = portraitMotionProfiles[character];
   frame.dataset.character = character;
   frame.style.setProperty('--eye-left', profile.eyeLeft + '%');
