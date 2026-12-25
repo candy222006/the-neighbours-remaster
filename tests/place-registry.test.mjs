@@ -14,10 +14,10 @@ async function loadTypeScript(path) {
 const places = await loadTypeScript('../src/world/places.ts');
 const world = await loadTypeScript('../src/world/daily-loop.ts');
 
-test('town registry has unique stable IDs and identifies all five current enterable destinations', () => {
+test('town registry has unique stable IDs and identifies all seven current enterable destinations', () => {
   const ids = places.townLocations.map(place => place.id);
   assert.equal(new Set(ids).size, ids.length);
-  assert.deepEqual(places.getEnterableTownLocations().map(place => place.id).sort(), ['bakery', 'cafe', 'market', 'pharmacy', 'provision', 'tea']);
+  assert.deepEqual(places.getEnterableTownLocations().map(place => place.id).sort(), ['ananya', 'bakery', 'cafe', 'market', 'pharmacy', 'provision', 'tea']);
   assert.equal(places.getTownLocation('home').access, 'scene-only');
   assert.equal(places.getTownLocation('bakery').access, 'enterable');
   assert.equal(places.getTownLocation('cafe').access, 'enterable');
