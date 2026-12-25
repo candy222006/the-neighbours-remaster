@@ -196,11 +196,16 @@ export function getAnanyaArcEvent(
       'ananya',
       'ananya-arc-7-complete',
       'The fifth week has arrived. The garden is quieter than usual; a school bag rests beside the door, and Ananya is watering the jasmine before the afternoon heat. ' + callback + boundary + ' She tells you the children have started arguing over who gets to choose the first notice for the new board. “They think it is their project now.” She smiles. “I suppose that is a good sign.” After a pause, she asks, “When you first came here, did you expect to become part of the neighbourhood, or were you just waiting for the days to pass?” It is the first time she has asked much about your life rather than the work.',
-      [
-        choice('Tell her honestly that the routine felt unfamiliar, but the people are becoming familiar.', '“I understand that. Familiarity is not one big moment, is it? It is a collection of small ones. I am glad you have found a few here.”', { familiarity: 1, trust: 1 }, 'Candy shared an honest reflection about settling into the neighbourhood.', 'ananya-arc-shared-memory'),
-        choice('Ask what she hopes to do after the square is finished.', '“I have a client project waiting, and I want a few days with no community committee messages. After that, perhaps I will sketch something just for myself.”', { familiarity: 1, respect: 1 }, 'Candy asked Ananya about her own ambitions beyond the neighbourhood project.', 'ananya-arc-asked-future'),
-        choice('Keep the conversation light and let her enjoy the quiet.', '“That is probably wise. I have ten minutes before school pickup, and I would like to enjoy them without looking at my phone.”', { respect: 1 }, 'Candy let Ananya enjoy a quiet moment before her family routine resumed.', 'ananya-arc-kept-space')
-      ]
+      has('ananya-arc-crossed-boundary')
+        ? [
+            choice('Apologise for asking about her marriage and make clear you will respect her privacy.', '“Thank you, Candy. I know it was not meant badly. I appreciate you understanding now. We can leave it there.”', { respect: 1 }, 'Candy apologised for crossing Ananya’s boundary without asking her to reassure him.', 'ananya-arc-apologised'),
+            choice('Acknowledge that the subject is private and return to the project.', '“That is fair. I should not have asked. I am happy to keep our conversations to what you are comfortable sharing.”', { respect: 1 }, 'Candy accepted Ananya’s boundary and promised to keep future conversations comfortable.', 'ananya-arc-accepted-boundary')
+          ]
+        : [
+            choice('Tell her honestly that the routine felt unfamiliar, but the people are becoming familiar.', '“I understand that. Familiarity is not one big moment, is it? It is a collection of small ones. I am glad you have found a few here.”', { familiarity: 1, trust: 1 }, 'Candy shared an honest reflection about settling into the neighbourhood.', 'ananya-arc-shared-memory'),
+            choice('Ask what she hopes to do after the square is finished.', '“I have a client project waiting, and I want a few days with no community committee messages. After that, perhaps I will sketch something just for myself.”', { familiarity: 1, respect: 1 }, 'Candy asked Ananya about her own ambitions beyond the neighbourhood project.', 'ananya-arc-asked-future'),
+            choice('Keep the conversation light and let her enjoy the quiet.', '“That is probably wise. I have ten minutes before school pickup, and I would like to enjoy them without looking at my phone.”', { respect: 1 }, 'Candy let Ananya enjoy a quiet moment before her family routine resumed.', 'ananya-arc-kept-space')
+          ]
     );
   }
 
@@ -231,8 +236,7 @@ export function getAnanyaArcEvent(
 
   const endingChoices = has('ananya-arc-crossed-boundary')
     ? [
-        choice('Acknowledge that you crossed a line and apologise without asking her to reassure you.', '“Thank you for saying that. I know you did not mean to make things uncomfortable. We can leave it there.”', { respect: 1 }, 'Candy acknowledged Ananya’s boundary without asking her to make him feel better.', 'ananya-arc-apologised'),
-        choice('Accept that some things are private and keep the conversation on the project.', '“That is fine. I am happy to talk about the work. The corner has turned out well.”', { respect: 1 }, 'Candy accepted Ananya’s boundary and kept the conversation comfortable.', 'ananya-arc-accepted-boundary')
+        choice('Thank her for letting the conversation settle and keep the focus on the square.', '“I am glad we could finish the project together. The corner feels like it belongs to everyone now.”', { respect: 1 }, 'Candy kept the conversation respectful after acknowledging Ananya’s boundary.', 'ananya-arc-respectful-close')
       ]
     : [
         choice('Offer to take a watering turn when you are around.', '“I will put you down for a turn when you are free. It will be nice not to have the same two people doing everything.”', { trust: 1, respect: 1 }, 'Candy offered to help maintain the shared space after the project ended.', 'ananya-arc-watering-rota'),
