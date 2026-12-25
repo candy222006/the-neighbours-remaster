@@ -481,3 +481,13 @@
 .character-arc-choices .choice-button{margin:0;padding:13px 15px;font-size:13px;line-height:1.45}
 .character-arc-card footer{margin-top:17px;color:#9ca99b;font-size:8px;font-weight:800;letter-spacing:.14em}
 .daily-story-title{display:block;margin:8px 0;color:#edcda5;font:15px Georgia,serif}
+
+
+/* Candy's personal-time activities use the same readable choice rhythm as story scenes. */
+.personal-activity-modal{z-index:12;background:#090f0cdd;backdrop-filter:blur(6px)}
+.personal-activity-card{width:min(680px,94vw);max-height:min(88vh,820px);overflow:auto;padding:clamp(18px,3vw,28px);border-color:#b9c8b166}
+.personal-activity-card h2{margin-top:7px;font:400 clamp(23px,3vw,32px) Georgia,serif}
+.personal-activity-card>p{padding:0 0 16px;border-bottom:1px solid #ffffff20;color:#e9e1d5;font:15px/1.75 Georgia,serif;white-space:pre-line}
+.personal-activity-choices{display:grid;gap:9px}
+.personal-activity-choices .choice-button{margin:0;padding:13px 15px;font-size:13px;line-height:1.45}
+.personal-activity-card footer{margin-top:17px;color:#9ca99b;font-size:8px;font-weight:800;letter-spacing:.14em}
