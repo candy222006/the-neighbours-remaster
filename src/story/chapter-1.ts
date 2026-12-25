@@ -1139,6 +1139,17 @@ export const chapterOneStory: Story = {
     next: 'sunday-family-chat',
     text: 'ಬಾ, ನಿಧಾನವಾಗಿ ನಡೆಯೋಣ. ಇಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಕಡಿಮೆ. (Come, let’s walk slowly. There are fewer people here in the morning.) He points out a bend where the water widens. Saraswathi has brought a small packet of snacks, naturally.'
   },
+  'sunday-family-chat': {
+    locationId: 'lake',
+    speaker: 'Saraswathi',
+    background: 'green-path',
+    effect: 'breeze',
+    day: 'SUNDAY',
+    period: 'LATE MORNING',
+    next: 'sunday-lakeside',
+    text: `Saraswathi catches up beside us and opens the snack packet she has been carrying. “ನಿಧಾನವಾಗಿ ತಿನ್ನು. We have not even reached the quiet part yet.” Ajja says the quiet part keeps moving because she stops whenever she sees somebody she knows. She points out a couple walking along the far side of the lake and tells me they have been coming here for years. Their routine changed after the road was repaired, but they still arrive on Sunday mornings. I ask whether Ajja and Ajji used to come here when my father and his siblings were young. “Sometimes,” Ajja says. “Not every week. There were mornings when everyone wanted to sleep, and mornings when we came because the house was too noisy.” Ajji says the children complained about the walk until they reached the snack stall. Ajja remembers that they always asked for something different and then wanted a bite of everybody else's food. “That part has not changed,” he says, glancing at the packet in her hand. She tells him to stop making the snacks sound like a family investigation. We continue at an easy pace, with the conversation drifting between old routines and the small things they notice now.`
+  },
+
   'sunday-solo': {
     locationId: 'lake',
     speaker: 'Narration',
