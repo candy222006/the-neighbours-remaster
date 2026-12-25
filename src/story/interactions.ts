@@ -51,6 +51,10 @@ export const sceneInteractions: Record<string, SceneInteraction[]> = {
     { id: 'noticeboard', label: 'Noticeboard', title: 'The town noticeboard', detail: 'Old posters overlap at the corners: a music class, a blood donation camp, a lost dog notice, and a handwritten announcement for the weekend.', x: 72, y: 42 },
     { id: 'bench', label: 'Bench', title: 'The shaded bench', detail: 'The wooden slats are worn smooth in the middle. Someone has left a folded newspaper on one end, weighted by a small stone.', x: 28, y: 59 }
   ],
+  'wednesday-week-two-ananya-work': [
+    { id: 'tile-samples', label: 'Tile samples', title: 'Two different kinds of light', detail: 'The pale sample reflects the veranda light almost evenly. The warmer one has a fine grain that catches the sun at an angle. A pencil note on the floor plan marks the room where they will eventually be used.', x: 68, y: 42 },
+    { id: 'floor-plan', label: 'Floor plan', title: 'A room on paper', detail: 'The plan is folded along the same line several times. Small measurements and arrows crowd the margin, with one corner left blank for a note Ananya has not made yet.', x: 31, y: 36 }
+  ],
   'wednesday-meera-photo': [
     { id: 'camera-strap', label: 'Camera', title: 'Meera’s camera', detail: 'The camera looks well used rather than new. The strap has softened at the edges, and a small cloth is tucked into the side pocket.', x: 74, y: 42 },
     { id: 'light-through-leaves', label: 'Filtered light', title: 'Light through the leaves', detail: 'The path breaks into shifting patches of light. It is easy to see why someone with a camera would stop here for a while.', x: 23, y: 50 }
