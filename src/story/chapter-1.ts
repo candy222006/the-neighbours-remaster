@@ -259,11 +259,11 @@ export const chapterOneStory: Story = {
   },
   "tuesday-shop-followup": {
     speaker: "Shopkeeper", background: "shop", day: "TUESDAY", period: "MORNING", next: "tuesday-tea",
-    text: "He gathers the things from the shelf without asking me to repeat the list. 'ನಿಮ್ಮ ಅಜ್ಜಿ ಯಾವಾಗಲೂ ಇದೇ brand ತಗೋತಾರೆ. Last time she said the packet was smaller. I told her everything is getting smaller except the price.' He weighs the coriander, shakes off the loose leaves and adds a little extra. I ask whether he has been here long. 'ನನ್ನ ತಂದೆ ಶುರುಮಾಡಿದ್ದು. I was shorter than that counter when I first started helping.' He taps the wooden edge as if it were an old friend."
+    text: "He gathers the things from the shelf without asking me to repeat the list. “ನಿಮ್ಮ ಅಜ್ಜಿ ಯಾವಾಗಲೂ ಇದೇ brand ತಗೋತಾರೆ. Last time she said the packet was smaller. I told her everything is getting smaller except the price.” He weighs the coriander, shakes off the loose leaves and adds a little extra. I ask whether he has been here long. “ನನ್ನ ತಂದೆ ಶುರುಮಾಡಿದ್ದು. I was shorter than that counter when I first started helping.” He taps the wooden edge as if it were an old friend. He remembers when the shop sold fewer packaged goods and more things weighed out by hand. The shelves have changed, but the old wooden counter has not. “People come in for one thing and remember three more while they are standing here. That is why I keep a pencil behind the register.” He writes Ajji’s usual items on a small slip, folds it and puts it beside the till. “Next time, bring this. I will still ask what you forgot.”"
   },
   "tuesday-regulars-chat": {
     speaker: "Regular 1", background: "tea-stall", day: "TUESDAY", period: "MORNING", next: "tuesday-ananya",
-    text: "'ನಿನ್ನ ಅಜ್ಜ ಇನ್ನೂ ಬೆಳಗ್ಗೆ paper ಓದುತ್ತಾರಾ?' the older man asks. Before I can answer, his friend cuts in: 'Paper ಓದೋದು ಸರಿ, ಆದರೆ news ಕೇಳಿ blood pressure ಏರಿಸಿಕೊಳ್ಳಬಾರದು.' They disagree about whether the road repair has actually improved traffic. The tea-stall owner sets down another glass and tells them both to move their elbows before somebody's tea ends up on the newspaper. Their argument pauses for exactly three sips."
+    text: "“ನಿನ್ನ ಅಜ್ಜ ಇನ್ನೂ ಬೆಳಗ್ಗೆ paper ಓದುತ್ತಾರಾ?” the older man asks. Before I can answer, his friend cuts in: “Paper ಓದೋದು ಸರಿ, ಆದರೆ news ಕೇಳಿ blood pressure ಏರಿಸಿಕೊಳ್ಳಬಾರದು.” They disagree about whether the road repair has actually improved traffic. The tea-stall owner sets down another glass and tells them both to move their elbows before somebody’s tea ends up on the newspaper. Their argument pauses for exactly three sips. One of them asks whether I am staying with Srinivasa and Saraswathi. When I say yes, he nods as though a piece of local information has been confirmed. “Then you will hear the same road story every morning. Your grandfather has been telling it since the first pothole.” His friend insists the pothole was smaller then. Neither can agree on the year. They ask whether I have tried the tea without sugar, then immediately tell me not to. “First learn the place,” the owner says. “After that, you can start having opinions.”"
   },
   "tuesday-ananya-open": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING",
@@ -289,11 +289,11 @@ export const chapterOneStory: Story = {
   },
   "wednesday-path-detail": {
     speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera",
-    text: "The path narrows where the rain trees lean over it. A man in a faded cricket shirt is trying to coax a reluctant dog past a puddle. Near the wall, someone has left a row of small clay pots to catch the runoff from a drainpipe. The place is not untouched nature; it is a green strip that people keep adjusting to fit their ordinary lives. I slow down where the path opens again."
+    text: "The path narrows where the rain trees lean over it. A man in a faded cricket shirt is trying to coax a reluctant dog past a puddle. Near the wall, someone has left a row of small clay pots to catch the runoff from a drainpipe. The place is not untouched nature; it is a green strip that people keep adjusting to fit their ordinary lives. I slow down where the path opens again. A woman carrying a cloth bag steps aside to let a cyclist pass, then returns to speaking on the phone. The drain channel is partly hidden by grass, but the water is moving. A few leaves have collected where the path dips. I can hear traffic from the main road without seeing it. There is a bench farther ahead, its paint worn where people rest their hands. I sit for a moment, then stand again when a pair of schoolchildren come around the bend, arguing about whose turn it is to carry a project model."
   },
   "wednesday-square-detail": {
     speaker: "Narration", background: "town-square", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera",
-    text: "A bus pulls away with a rattle, leaving behind the smell of wet dust and diesel. At the bakery, a worker carries a tray through the side door. Two college students share one earbud while waiting near the photocopy shop. I buy a bottle of water and check the street names on the small board beside the bus shelter. The square is easier to understand when I stop treating it like a landmark and watch what people use it for."
+    text: "A bus pulls away with a rattle, leaving behind the smell of wet dust and diesel. At the bakery, a worker carries a tray through the side door. Two college students share one earbud while waiting near the photocopy shop. I buy a bottle of water and check the street names on the small board beside the bus shelter. The square is easier to understand when I stop treating it like a landmark and watch what people use it for. A delivery rider waits near the curb while a shopkeeper checks a parcel label. A woman crosses with a bag of vegetables balanced against her hip. The bus shelter has a faded route map, but the handwritten timings taped beside it look newer. I ask the photocopy-shop owner whether the café is farther down the road. He points with his chin and says it is easier to walk than explain. I follow the direction, passing a row of low buildings with open shutters and potted plants near their entrances."
   },
   "wednesday-meera-work": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-intro",
@@ -340,7 +340,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-evening-detail": {
     speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
-    text: "He listens while I describe the path and the square. 'ಅಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಜಾಸ್ತಿ ಇರುತ್ತಾರೆ. Evening ಹೊತ್ತಿಗೆ ಮಕ್ಕಳು ಆಟ ಆಡ್ತಾರೆ.' I mention the photographer. 'ಮೀರಾ ಇರಬೇಕು. ಅವಳು ಬೆಳಕನ್ನೇ ಹಿಂಬಾಲಿಸುತ್ತಾಳೆ,' he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. 'ಅದು ಒಳ್ಳೆಯದು. ಮೊದಲ ದಿನವೇ ಎಲ್ಲವನ್ನೂ ತಿಳ್ಕೊಳ್ಳಬೇಕಿಲ್ಲ.' He returns to his newspaper, then asks whether I found the bakery."
+    text: "He listens while I describe the path and the square. “ಅಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಜಾಸ್ತಿ ಇರುತ್ತಾರೆ. Evening ಹೊತ್ತಿಗೆ ಮಕ್ಕಳು ಆಟ ಆಡ್ತಾರೆ.” I mention the photographer. “ಮೀರಾ ಇರಬೇಕು. ಅವಳು ಬೆಳಕನ್ನೇ ಹಿಂಬಾಲಿಸುತ್ತಾಳೆ,” he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. “ಅದು ಒಳ್ಳೆಯದು. ಮೊದಲ ದಿನವೇ ಎಲ್ಲವನ್ನೂ ತಿಳ್ಕೊಳ್ಳಬೇಕಿಲ್ಲ.” He returns to his newspaper, then asks whether I found the bakery. I tell him I did, though I am not sure I would recognise the entrance again. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
   },
   "wednesday-evening-quiet-extra": {
     speaker: "Saraswathi", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-quiet",
@@ -608,7 +608,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'THURSDAY',
     period: 'LATE MORNING',
-    text: 'The market street is busier than the square. A vegetable cart is being unloaded, two scooters wait behind a delivery van, and the bakery has propped its side door open. I check Ajji’s list before stepping around a puddle.',
+    text: "The market street is busier than the square. A vegetable cart is being unloaded, two scooters wait behind a delivery van, and the bakery has propped its side door open. I check Ajji’s list before stepping around a puddle. A flower seller is arranging jasmine into small strings while a customer waits with exact change ready in her palm. The vegetable vendor calls out the price of tomatoes, then changes it when he sees the rain starting again. A man carries a sack of rice into a provision store. Nobody moves quickly, but everyone seems to know where they need to stand. I pause near the flower stall to let a family pass with a child holding a paper windmill. The windmill turns in the wet air. By the time I reach the shop, one corner of Ajji’s list has softened from the damp. I fold it inward and keep it in my pocket."
     choices: [
       { label: 'Finish the shopping first.', next: 'thursday-shopping' },
       { label: 'Stop beneath the awning while the drizzle passes.', next: 'thursday-awning' }
@@ -620,7 +620,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'LATE MORNING',
     next: 'thursday-market-chat',
-    text: 'ಕಾಫಿ ಪುಡಿ ಯಾವದು ಬೇಕು? ಅದೇ ಹಳೆಯ ಬ್ರ್ಯಾಂಡಾ? (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “ಬೆಲ್ಲ ಇಲ್ಲಿ ಇದೆ. ಸಾಸಿವೆ ಮಾತ್ರ ಪಕ್ಕದ ಅಂಗಡಿಯಲ್ಲಿ ಸಿಗುತ್ತೆ.” (Jaggery is here. You’ll get mustard seeds at the next shop.)'
+    text: "“ಕಾಫಿ ಪುಡಿ ಯಾವದು ಬೇಕು? ಅದೇ ಹಳೆಯ ಬ್ರ್ಯಾಂಡಾ?” (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “ಬೆಲ್ಲ ಇಲ್ಲಿ ಇದೆ. ಸಾಸಿವೆ ಮಾತ್ರ ಪಕ್ಕದ ಅಂಗಡಿಯಲ್ಲಿ ಸಿಗುತ್ತೆ.” (Jaggery is here. You’ll get mustard seeds at the next shop.) He checks the weight on the scale and asks whether Saraswathi is still buying the smaller packet. I say I think so. “She will tell me if I get it wrong.” He wraps the coffee powder in a paper bag and folds the top neatly. I ask if the market is always this busy. “Not always. Saturday is worse. Thursday is enough for people who like to shop without being pushed.” He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
   },
   'thursday-awning': {
     speaker: 'Narration',
@@ -718,7 +718,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: 'ಮಳೆ ಬಂದರೆ ಸ್ವಲ್ಪ ಕಾಯಬೇಕು ಅಷ್ಟೇ. ಬಟ್ಟೆ ಒದ್ದೆ ಮಾಡ್ಕೊಂಡು ಬರೋದು ಬೇಡ. (When it rains, you just wait a little. No need to come home drenched.) She checks the groceries and immediately notices the extra jaggery she had not asked for.'
+    text: "“ಮಳೆ ಬಂದರೆ ಸ್ವಲ್ಪ ಕಾಯಬೇಕು ಅಷ್ಟೇ. ಬಟ್ಟೆ ಒದ್ದೆ ಮಾಡ್ಕೊಂಡು ಬರೋದು ಬೇಡ.” (When it rains, you just wait a little. No need to come home drenched.) She checks the groceries and immediately notices the extra jaggery I have bought. “ಇದು ಯಾಕೆ ಎರಡು?” I explain that the shopkeeper said the smaller packet was not available. She turns it over and checks the weight. “He said that last month too.” She does not sound annoyed; she sounds like someone who has heard the same excuse from the same person for twenty years. She puts the packet away and asks whether I had to wait long in the market. I tell her about the rain and the delivery van blocking the road. “That is why I sent you before the afternoon. The market becomes a different place when everyone is trying to get home at once.” She gives me a towel for my damp sleeve, then returns to putting the groceries in their usual places."
   },
   'thursday-devika-story': {
     speaker: 'Srinivasa',
@@ -763,7 +763,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'MORNING',
     next: 'friday-noticeboard',
-    text: 'ಓದಲು ಪುಸ್ತಕ ಬೇಕಾ, ಇಲ್ಲಾ ನನ್ನ ಪೇಪರ್ ಓದ್ತೀಯಾ? ಎರಡೂ ಸ್ವಲ್ಪ ಬೋರ್ ಆಗಬಹುದು. (Want a book, or will you read my newspaper? Both might be a little boring.) He shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline.'
+    text: "“ಓದಲು ಪುಸ್ತಕ ಬೇಕಾ, ಇಲ್ಲಾ ನನ್ನ ಪೇಪರ್ ಓದ್ತೀಯಾ? ಎರಡೂ ಸ್ವಲ್ಪ ಬೋರ್ ಆಗಬಹುದು.” (Want a book, or will you read my newspaper? Both might be a little boring.) He shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline. Ajja reads the local page first, then the sports section, then returns to the same paragraph as if it has changed while he was away. I find an article about a road closure and ask whether it affects the market route. He says it should not, unless the workers leave the barriers in the wrong place again. When I ask whether he always reads the paper in this order, he says the order depends on how irritating the headlines are. Ajji calls from the kitchen to ask whether either of us wants coffee. Ajja answers yes before I can decide. He folds the paper carefully and says, “See? This is why reading at home is better. Someone eventually brings coffee.”"
   },
   'friday-garden': {
     speaker: 'Saraswathi',
@@ -780,7 +780,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'LATE MORNING',
     next: 'friday-path-pause',
-    text: 'The green path is quieter than the main road. The ground is still dark from last night’s rain, and tiny drops cling to the leaves. A cyclist passes with a small bell-ring and a polite nod. Nobody seems to be in a hurry.'
+    text: "The green path is quieter than the main road. The ground is still dark from last night’s rain, and tiny drops cling to the leaves. A cyclist passes with a small bell-ring and a polite nod. Nobody seems to be in a hurry. I walk past the bench and notice a newspaper folded beneath one end to keep it level. The paper has softened at the edges. Someone has left a small packet of biscuits beside it, still unopened. I look around, but there is nobody close enough to claim either. The water in the drainage channel moves slowly, carrying a few yellow leaves towards the bend. A pair of children are drawing something in the damp soil with a stick. They stop when I pass, then return to their argument about whether the shape is a house or a bus. I keep walking until the path meets the wider road, then turn back before the traffic gets busy."
   },
   'friday-path-pause': {
     speaker: 'Narration',
@@ -808,7 +808,7 @@ export const chapterOneStory: Story = {
     background: 'morning-lane',
     day: 'FRIDAY',
     period: 'AFTERNOON',
-    text: 'At the neighbourhood corner, someone has pinned a fresh notice beneath the shade tree. Saturday morning: a small clean-up and planting activity, followed by tea. Residents are asked to bring gloves if they have them. A handwritten note at the bottom says, “ಬಂದರೆ ಸಾಕು. ಕೆಲಸ ಹಂಚಿಕೊಳ್ಳೋಣ.” (Just come if you can. We’ll share the work.)',
+    text: "At the neighbourhood corner, someone has pinned a fresh notice beneath the shade tree. Saturday morning: a small clean-up and planting activity, followed by tea. Residents are asked to bring gloves if they have them. A handwritten note at the bottom says, “ಬಂದರೆ ಸಾಕು. ಕೆಲಸ ಹಂಚಿಕೊಳ್ಳೋಣ.” (Just come if you can. We’ll share the work.) I read the notice twice. There is no long list of instructions, only a time, a few practical requests and a phone number for anyone who needs to borrow tools. Someone has drawn a small leaf in the corner. A woman stops beside me and asks whether I am coming. I say I am not sure yet. She nods and tells me that people usually arrive late, so I should not worry about being exactly on time. Then she points to the line about gloves. “If you do not have any, there are extra pairs. Just do not take the ones with the holes.”"
     choices: [
       { label: 'Read the details and consider joining.', next: 'friday-notice-read' },
       { label: 'Take a quick look and head home.', next: 'friday-home' }
