@@ -21,7 +21,7 @@ test('town registry has unique stable IDs and identifies only the two implemente
   assert.equal(places.getTownLocation('home').access, 'scene-only');
   assert.equal(places.getTownLocation('bakery').access, 'enterable');
   assert.equal(places.isKnownTownLocation('lake'), true);
-  assert.equal(places.isKnownTownLocation('bakery'), false);
+  assert.equal(places.isKnownTownLocation('bakery'), true);
 });
 
 test('every scheduled person and daily activity references a registered town location', () => {
