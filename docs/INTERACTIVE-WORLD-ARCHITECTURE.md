@@ -28,7 +28,7 @@ A location is not considered interactive merely because it has a background, a m
 | Bakery | Enterable bakery, scheduled baker, menu, wallet-checked order, time advance and collection | Needs eat-in/take-away choices, seating, stock and customer variation |
 | Pharmacy | Enterable pharmacy, scheduled pharmacist, everyday essentials, general product questions and bag purchases | Needs stock/availability and richer repeat-visit interactions |
 | Morning market | Two scheduled vendors, produce/spice stalls, fresh-today dialogue and bag purchases | Needs bargaining, variable stock, crowd simulation and freshness changes over time |
-| Home | Grandparents’ four-room explorer; canonical six-house directory; five authored neighbour-home interiors; tested visit/access lifecycle | Neighbour-home visits are not yet wired into the town map, daily-life UI, resident schedules or story encounters; deeper persistence, final art and connected-doorway navigation remain outstanding |
+| Home | Grandparents’ four-room explorer; canonical six-house directory; five authored neighbour-home interiors; tested visit/access lifecycle; neighbour homes connected to map/daily-life UI and schedule-backed visit entry | Character-specific youth story moments are now available inside the home explorer; deeper persistence, final art and connected-doorway navigation remain outstanding |
 | Phone | App shell with group messages, private neighbour threads, saved replies, neighbourhood feed, likes and contacts | Needs home screen, notifications, gallery, calls, calendar, family threads and richer social features |
 | Computer | In-world desktop with projects, offline browser, local files and games entry point | Needs editable notes, email, media, richer apps and cross-device continuity |
 | Interaction engine | Pure atomic contextual-action engine with requirements, costs, effects and repeat policies | Existing location screens are not all migrated; generic hotspot/place model remains outstanding |
@@ -154,7 +154,7 @@ A social interaction can:
 - Unlock or close a future action.
 - Consume time when appropriate.
 
-Do not reduce every conversation to relationship points. Most ordinary conversations should be allowed to be ordinary; state changes should be authored when meaningful.
+Do not reduce every conversation to relationship points. Most ordinary conversations should be allowed to be ordinary; state changes should be authored when meaningful. The four younger Shetty/Nayak residents have independent, optional multi-stage story arcs in `src/story/arcs/youth.ts`. Their story moments resolve through the same schedule as other residents, and home-based moments open from the neighbour-home explorer. Their memories and familiarity/trust/respect are persisted with the existing relationship book; Isha and Tara remain friendship-only, and Kabir's interactions remain age-appropriate.
 
 ## Animation and cutscene model
 
