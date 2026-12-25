@@ -22,7 +22,7 @@ import { getPersonalActivityEvent } from './world/personal-activities';
 import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
-import { NEIGHBOUR_HOMES, canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type NeighbourHouseId } from './world/neighbour-homes';
+import { canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type NeighbourHouseId } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
 import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
@@ -2381,7 +2381,7 @@ function renderNeighbourHomeExploration(): void {
   const access = { invited: state.flags.includes('home-invited:' + home.id), familyAccess: false };
   $('#home-house-label').textContent = home.displayName.toUpperCase() + ' · VISIT ' + activeNeighbourVisit.visitNumber;
   $('#home-room-title').textContent = room.title;
-  $('#home-room-subtitle').textContent = home.architecturalNote;
+  $('#home-room-subtitle').textContent = 'VISIT ' + activeNeighbourVisit.visitNumber + ' · HOUSEHOLD SPACE';
   $('#home-room-description').textContent = room.description;
   $('#home-room-art').hidden = true;
   const hotspotList = $('#neighbour-home-hotspots');
