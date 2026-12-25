@@ -368,7 +368,7 @@ test('daily life is unlocked at the first-week ending and resumes from its saved
   assert.match(main, /if \(!state\.world\.started\)/);
   assert.match(main, /state\.mode === 'free-roam'\) \{\s*showDailyLife\(\)/);
   assert.match(main, /state\.world = advanceWorldTime\(state\.world\)/);
-  assert.match(main, /peopleAt\(day, period, state\.world\.locationId, state\.flags\)/);
+  assert.match(main, /peopleAt\(day, period, state\.world\.locationId, state\.flags, state\.world\.dayIndex\)/);
   assert.match(main, /if \(!\$\('#dialogue-wrap'\)\.hidden \|\| !\$\('#daily-life-screen'\)\.hidden\) \{/);
   assert.match(main, /if \(isTyping\) finishDialogueText\(\)/);
   assert.match(main, /\$\('#daily-life-screen'\)\.hidden = true/);
