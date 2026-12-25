@@ -2,7 +2,7 @@ import './style.css';
 import { animateSceneEntrance } from './animation/scene-motion';
 import { EMPTY_CUTSCENE_STATE } from './animation/cutscene';
 import { playCutscene } from './animation/cutscene-player';
-import { ARRIVAL_CUTSCENE } from './animation/cutscenes';
+import { ARRIVAL_CUTSCENE, ANANYA_FIRST_MEETING_CUTSCENE } from './animation/cutscenes';
 import type { CutscenePlayback } from './animation/cutscene-player';
 
 
@@ -2105,6 +2105,7 @@ function ensureCutsceneOverlay(): HTMLElement {
   const frame = document.createElement('div');
   frame.className = 'cutscene-frame';
   const kicker = document.createElement('span');
+  kicker.id = 'cutscene-kicker';
   kicker.className = 'cutscene-kicker';
   kicker.textContent = 'THE NEIGHBOURS · ARRIVAL';
   const caption = document.createElement('p');
@@ -2146,6 +2147,63 @@ function startArrivalCutscene(): void {
     }
     overlay.hidden = true;
     overlay.classList.remove('has-caption');
+    activeCutscene = null;
+    save(true);
+    render();
+  });
+}
+
+function startAnanyaFirstMeetingCutscene(): void {
+  if (state.beatId !== 'tuesday-ananya-open' || state.flags.includes('ananya-first-meeting-cutscene-seen') || activeCutscene) return;
+  const overlay = ensureCutsceneOverlay();
+  const caption = overlay.querySelector<HTMLElement>('#cutscene-caption');
+  const kicker = overlay.querySelector<HTMLElement>('#cutscene-kicker');
+  if (!caption || !kicker) return;
+  kicker.textContent = 'FIRST MEETING · ANANYA';
+  overlay.hidden = false;
+  const playback = playCutscene(ANANYA_FIRST_MEETING_CUTSCENE, {
+    render: cutsceneState => {
+      if (cutsceneState.background) {
+        $('#scene-art').className = 'scene-art scene-' + cutsceneState.background + ' time-morning effect-' + (cutsceneState.ambient || 'none') + ' cutscene-scene';
+      }
+      const actor = cutsceneState.characters.ananya;
+      if (actor) {
+        const character = $('#character');
+        character.hidden = !actor.visible;
+        character.dataset.expression = actor.expression;
+        character.dataset.pose = actor.pose;
+        character.style.left = actor.x + '%';
+        character.style.bottom = actor.y + '%';
+        character.classList.add('cutscene-character');
+      }
+      const captionText = cutsceneState.captions[cutsceneState.captions.length - 1] ?? '';
+      caption.textContent = captionText;
+      overlay.classList.toggle('has-caption', captionText.length > 0);
+    },
+    animate: step => new Promise(resolve => {
+      const character = $('#character');
+      character.style.transition = 'left ' + step.durationMs + 'ms cubic-bezier(.2,.75,.25,1), bottom ' + step.durationMs + 'ms ease-out';
+      character.style.left = step.x + '%';
+      character.style.bottom = step.y + '%';
+      window.setTimeout(resolve, step.durationMs);
+    }),
+    cancelAnimations: () => {
+      $('#character').style.transition = 'none';
+    }
+  }, EMPTY_CUTSCENE_STATE);
+  activeCutscene = playback;
+  void playback.done.then(finalState => {
+    for (const flag of finalState.flags) {
+      if (!state.flags.includes(flag)) state.flags.push(flag);
+    }
+    overlay.hidden = true;
+    overlay.classList.remove('has-caption');
+    kicker.textContent = 'THE NEIGHBOURS · ARRIVAL';
+    const character = $('#character');
+    character.style.transition = '';
+    character.style.left = '';
+    character.style.bottom = '';
+    character.classList.remove('cutscene-character');
     activeCutscene = null;
     save(true);
     render();
@@ -2228,6 +2286,7 @@ function render(): void {
   }
   animateSceneEntrance(character.hidden ? null : character, panel, dialogue, choices);
   startArrivalCutscene();
+  startAnanyaFirstMeetingCutscene();
   $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
   updatePhoneBadge();
 }
