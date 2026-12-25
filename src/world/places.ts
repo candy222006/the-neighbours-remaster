@@ -1,0 +1,38 @@
+import type { BackgroundKey, LocationId } from '../story/types';
+
+export type TownLocationAccess = 'scene-only' | 'enterable' | 'open-area';
+
+export type TownLocation = {
+  id: LocationId;
+  name: string;
+  type: string;
+  description: string;
+  x: number;
+  y: number;
+  backgrounds: BackgroundKey[];
+  access: TownLocationAccess;
+};
+
+export const townLocations: TownLocation[] = [
+  { id: 'home', name: 'Grandparents’ home', type: 'HOME', description: 'A familiar house with a shaded veranda, a lived-in kitchen and a garden that has quietly grown since your last visit.', x: 19, y: 63, backgrounds: ['arrival', 'veranda', 'living-room'], access: 'scene-only' },
+  { id: 'lane', name: 'The neighbourhood lane', type: 'STREET', description: 'Rain trees shade the road between independent homes. Mornings bring milk deliveries, scooters, familiar greetings and the sound of gates opening.', x: 43, y: 49, backgrounds: ['morning-lane'], access: 'open-area' },
+  { id: 'provision', name: 'Ravi Stores', type: 'PROVISION SHOP', description: 'A small local shop with biscuit jars, household essentials, a weighing scale and a shopkeeper who remembers the families on this street.', x: 63, y: 39, backgrounds: ['shop'], access: 'enterable' },
+  { id: 'tea', name: 'The tea stall', type: 'TEA & TIFFIN', description: 'Steel tumblers, a chalk menu and a steady stream of regulars. Conversations here move easily between local news and friendly teasing.', x: 77, y: 56, backgrounds: ['tea-stall'], access: 'enterable' },
+  { id: 'ananya', name: 'Ananya’s garden', type: 'NEIGHBOUR’S HOME', description: 'A welcoming garden beside the lane, with jasmine near the wall and small signs of a busy family home.', x: 38, y: 73, backgrounds: ['ananya-garden'], access: 'open-area' },
+  { id: 'green-path', name: 'The green walking path', type: 'WALKING TRAIL', description: 'An uneven stone path beneath trees, with a narrow rainwater channel and glimpses of the low green ridge beyond town.', x: 56, y: 82, backgrounds: ['green-path'], access: 'open-area' },
+  { id: 'square', name: 'Town square', type: 'COMMUNITY SPACE', description: 'A shaded public corner with a noticeboard, benches and room for small neighbourhood gatherings and weekend activities.', x: 83, y: 27, backgrounds: ['town-square'], access: 'open-area' },
+  { id: 'market', name: 'Morning market', type: 'MARKET', description: 'Vegetable crates, canvas awnings and the lively rhythm of a town getting its day started. Rain can turn the whole place fragrant.', x: 28, y: 28, backgrounds: ['market-street'], access: 'open-area' },
+  { id: 'lake', name: 'The lakeside', type: 'OUTDOORS', description: 'A quiet stretch of water edged with reeds. The surface catches the sky and the hills beyond the trees.', x: 9, y: 15, backgrounds: [], access: 'open-area' }
+];
+
+export function getTownLocation(locationId: LocationId): TownLocation | undefined {
+  return townLocations.find(location => location.id === locationId);
+}
+
+export function getEnterableTownLocations(): TownLocation[] {
+  return townLocations.filter(location => location.access === 'enterable');
+}
+
+export function isKnownTownLocation(locationId: string): locationId is LocationId {
+  return townLocations.some(location => location.id === locationId);
+}
