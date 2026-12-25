@@ -17,7 +17,6 @@ import { getPersonalActivityEvent } from './world/personal-activities';
 import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
 import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate } from './world/calendar';
-import type { TownFestival } from './world/calendar';
 import type { EconomyState } from './story/types';
 
 const story: Record<string, Beat> = chapterOneStory;
