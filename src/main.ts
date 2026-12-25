@@ -2841,7 +2841,6 @@ function openPersonalActivity(event: PersonalActivityEvent): void {
         $('#personal-activity-modal').hidden = true;
         save(true);
         renderDailyLife();
-        if (activeNeighbourVisit) renderNeighbourHomeExploration();
       });
       choices.append(continueButton);
     });
@@ -2887,6 +2886,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
         $('#character-arc-modal').hidden = true;
         save(true);
         renderDailyLife();
+        if (activeNeighbourVisit) renderNeighbourHomeExploration();
       });
       choices.append(continueButton);
     });
