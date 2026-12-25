@@ -584,3 +584,46 @@
   .calendar-day:after{bottom:3px}
   .journal-entry-meta{align-items:flex-start;flex-direction:column;gap:4px}
 }
+
+
+/* Home exploration: connected room navigation with touchable object hotspots. */
+.home-explore-button{margin-top:13px;padding:10px 13px;border:1px solid #d5b58a88;background:#d5b58a12;color:#f0d2a9;font-size:9px;font-weight:800;letter-spacing:.13em}
+.home-exploration-modal{padding:clamp(8px,2vw,22px)}
+.home-exploration-card{width:min(1080px,100%);max-height:92%;overflow:auto;padding:clamp(15px,2.5vw,26px);border:1px solid #d8bd9666;background:linear-gradient(145deg,#1c2923,#26352d 58%,#1b2822);box-shadow:0 22px 70px #0009;color:#eee5d6}
+.home-exploration-card>header{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding-bottom:14px;border-bottom:1px solid #ffffff20}
+.home-exploration-card>header h2{margin:6px 0;color:#f0d2a9;font:400 clamp(23px,3vw,34px) Georgia,serif}
+.home-exploration-card>header p{margin:0;color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.16em}
+.home-exploration-card>header button{border:0;background:none;color:#e8ddcf;font-size:28px}
+.home-room-nav{display:flex;gap:7px;flex-wrap:wrap;padding:13px 0}
+.home-room-nav button{padding:9px 12px;border:1px solid #ffffff25;background:#ffffff08;color:#d9d5c8;font:12px Georgia,serif}
+.home-room-nav button.is-current{border-color:#d5b58a;color:#f5d7ae;background:#d5b58a18}
+.home-room-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(230px,.8fr);gap:14px}
+.home-room-art{position:relative;min-height:390px;overflow:hidden;border:1px solid #e7d4b04a;background:linear-gradient(180deg,#a6a18b 0%,#b7a98d 62%,#765d46 62%,#594735 100%)}
+.home-room-art:before,.home-room-art:after{position:absolute;content:"";pointer-events:none}
+.home-room-art:before{inset:9% 7% 35%;border:9px solid #654b36;background:linear-gradient(180deg,#93b3b0 0%,#c3d1b9 48%,#78927c 49%,#6c896f 100%);box-shadow:0 8px 20px #0004}
+.home-room-art:after{left:8%;right:8%;bottom:9%;height:18%;border:5px solid #684a32;border-radius:4px;background:linear-gradient(180deg,#b38b5e,#8b6745);box-shadow:0 10px 18px #0004}
+.home-room-art.room-living-room{background:linear-gradient(180deg,#b8aa91 0%,#c8b99c 66%,#785b43 66%,#59422f 100%)}
+.home-room-art.room-living-room:before{left:12%;right:12%;top:10%;bottom:38%;background:linear-gradient(90deg,#8da5a0 0 31%,#d7c5a1 31% 34%,#a2b8ad 34% 66%,#d7c5a1 66% 69%,#8da5a0 69%)}
+.home-room-art.room-kitchen{background:linear-gradient(180deg,#d4c8b0 0%,#b8a88c 70%,#6f5942 70%)}
+.home-room-art.room-kitchen:before{inset:12% 6% 47%;border-width:7px;background:repeating-linear-gradient(90deg,#9b7958 0 23%,#d0b28b 23% 24%,#a98764 24% 47%,#d0b28b 47% 48%)}
+.home-room-art.room-kitchen:after{left:6%;right:6%;bottom:16%;height:20%;background:linear-gradient(180deg,#d5c8b1,#8e7458)}
+.home-room-art.room-veranda{background:linear-gradient(180deg,#8fa18a 0%,#aab59a 53%,#9c805e 53%,#6d543c 100%)}
+.home-room-art.room-veranda:before{inset:8% 5% 42%;border:7px solid #684f39;background:linear-gradient(90deg,#779176 0 22%,#b8c4a5 22% 25%,#8ba187 25% 70%,#c4c9a7 70% 73%,#6f8d76 73%)}
+.home-room-art.room-veranda:after{left:5%;right:5%;bottom:10%;height:20%;background:linear-gradient(180deg,#aa8b64,#70543b)}
+.home-room-art.room-bedroom{background:linear-gradient(180deg,#b7a99b 0%,#cbbba8 64%,#765c4a 64%,#533f33 100%)}
+.home-room-art.room-bedroom:before{inset:8% 7% 39%;background:linear-gradient(90deg,#8b9d9a 0 32%,#d5c3a9 32% 35%,#b5a28e 35% 100%)}
+.home-room-art.room-bedroom:after{left:8%;right:8%;bottom:10%;height:26%;background:linear-gradient(180deg,#d7c9b4,#9c8067)}
+.home-room-hotspots{position:absolute;inset:0;z-index:1}
+.home-room-hotspot{position:absolute;max-width:42%;transform:translate(-50%,-50%);padding:9px 11px;border:1px solid #fff9;background:#17231ddd;box-shadow:0 5px 16px #0005;color:#fff1dc;font:12px Georgia,serif;text-align:center;backdrop-filter:blur(5px);transition:background .16s,border-color .16s}
+.home-room-hotspot:hover,.home-room-hotspot:focus-visible,.home-room-hotspot.is-selected{border-color:#f2d1a0;background:#59462fef;outline:2px solid #f2d1a055;outline-offset:2px}
+.home-room-info{padding:15px;border:1px solid #ffffff20;background:#ffffff08}
+.home-room-info>p{margin:8px 0 17px;color:#d0cabc;font:13px/1.65 Georgia,serif}
+.home-object-detail{padding-top:15px;border-top:1px solid #ffffff20}
+.home-object-detail h3{margin:7px 0;color:#f0d2a9;font:21px Georgia,serif}
+.home-object-detail p{margin:0;color:#d0cabc;font:13px/1.65 Georgia,serif}
+.home-hotspot-actions{display:grid;gap:8px;margin-top:15px}
+.home-hotspot-actions button{padding:11px;border:1px solid #d5b58a88;background:#d5b58a12;color:#f1d7b5;font-size:9px;font-weight:800;letter-spacing:.1em;text-align:left}
+.home-exploration-card>footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding-top:13px;border-top:1px solid #ffffff20;color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.12em}
+.home-exploration-card>footer button{padding:9px 12px;border:1px solid #ffffff2b;background:transparent;color:#d8cbb8;font-size:8px;font-weight:800;letter-spacing:.1em}
+@media(max-width:760px){.home-room-layout{grid-template-columns:1fr}.home-room-art{min-height:300px}.home-room-info{padding:13px}.home-exploration-card{max-height:95%}.home-exploration-card>footer{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.home-room-hotspot{transition:none}}
