@@ -3,8 +3,8 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Working branch for current repair + handoff docs:** `chore/project-handoff-and-ci-repair`  
-**Pull request:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (open; not merged)
+**Current main after handoff/CI repair:** `6b35488e983e2e677604dc01c9f1e93d1cda49b8`  
+**Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 
 > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
 
@@ -51,7 +51,7 @@
 
 ## 4. Current implementation baseline (last inspected main)
 
-Last known main SHA at the start of this work: `50ff9a555e68df96ce2c53453cceae6b78ab71af`. Refresh this value after merge.
+Main now includes the handoff/CI repair merge: `6b35488e983e2e677604dc01c9f1e93d1cda49b8`. Refresh this value at the start of the next session.
 
 Implemented or partially implemented foundations include:
 
@@ -97,18 +97,19 @@ These are targeted syntax corrections; no home content or canon was removed.
 
 The next CI attempt passed `tests/neighbour-homes.test.mjs` but still failed `tests/neighbour-home-visits.test.mjs`. The remaining issue was the test harness: `encodeURIComponent` leaves apostrophes unescaped, so embedding a nested `data:text/javascript` URL inside a quoted import breaks when the source contains apostrophes in double-quoted/template strings. Both neighbour-home test modules now build their temporary module URLs with base64 (`data:text/javascript;base64,...`) to avoid nested quoting/encoding corruption. Commits: `e59ba5de3f6a1bdece223af91e7f0e4d5e9aef4a` and `b78459f443b1a97609fbe8c82e3845c2fa090d50`.
 
-### Immediate next action
+### Repair result — complete
 
-1. Re-read the changed source from the working branch and inspect the diff.
-2. Check the newest GitHub Actions run for PR #30. Earlier runs exposed both invalid source apostrophes and the nested data-URL quoting issue; both have now been addressed.
-3. Confirm both neighbour-home test modules pass, along with the complete test suite.
-4. If tests pass, confirm `npm run build` completes in the same workflow.
-5. If another failure appears, diagnose it from the actual log and fix only the root cause.
-6. Update this handoff with the newest commit, PR and verified result. Do not mark the repair complete until CI is green.
+- PR #30 was squash-merged into `main` as `6b35488e983e2e677604dc01c9f1e93d1cda49b8`.
+- Final PR verification run: [Verify game #51854504085](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51854504085) — **success**.
+- Test result: **144 tests passed, 0 failed**.
+- The same workflow completed the TypeScript/Vite production build successfully.
+- The PR added `AGENTS.md`, this handoff file, a README pointer, the neighbour-home source string corrections and robust Base64 module loading in both neighbour-home test files.
 
-## 6. Next substantive development task after CI is green
+The push-triggered verification for the merge commit should still be checked during the next startup; the PR verification is already green.
 
-**Reconcile the neighbour-home registry with the six-house canon.**
+## 6. Next substantive development task — current priority
+
+**Reconcile and integrate the neighbour-home system with the six-house canon and current runtime.**
 
 At the last main-branch inspection, `src/world/neighbour-homes.ts` had:
 - Ananya's authored multi-room home.
@@ -116,6 +117,8 @@ At the last main-branch inspection, `src/world/neighbour-homes.ts` had:
 - Three generic placeholders: `neighbour-home-04`, `-05`, `-06`.
 
 The grandparents' home is implemented separately as a town location/home explorer, so the registry currently does not represent the six principal homes as one coherent set. The Shetty and Nayak households are not yet integrated into this registry.
+
+Open PR #26 (`feat/ananya-enterable-home-v2`) is based on an older main SHA and uses an earlier, incompatible six-room `NeighbourHomeBlueprint` shape. It adds a runtime UI integration for Ananya, but that branch's `ANANYA_HOME` model does not match the current seven-room `NeighbourHome` content schema and current access/visit lifecycle. Do not merge PR #26 as-is. Preserve the useful runtime idea (map visit gate, enter/leave flow, first-visit journal record) and re-implement it against the current main architecture; then close or supersede the stale PR after confirming no unique needed changes are lost.
 
 Required design outcome:
 - Exactly six principal homes, including the grandparents' existing home.
