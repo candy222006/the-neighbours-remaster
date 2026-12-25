@@ -484,6 +484,7 @@ test('save system migrates previous versions to version eight', async () => {
   assert.match(source, /neighbours-remaster-save-v2/);
   assert.match(source, /neighbours-remaster-slot-v8-/);
   assert.match(source, /const SLOT_COUNT = 5/);
+  assert.match(source, /legacy && !localStorage\.getItem\(slotStorageKey\('slot-1'\)\)/);
   assert.match(source, /version: 8/);
   assert.match(source, /readMessages: Array\.isArray\(candidate\.readMessages\)/);
   assert.match(source, /readBeats: Array\.isArray\(candidate\.readBeats\)/);
@@ -513,7 +514,7 @@ test('autosave writes the active slot after choices, activities and completed di
   assert.match(main, /function finishDialogueText\(\): void/);
   assert.match(main, /save\(true\)/);
   assert.match(main, /state\.savedAt = Date\.now\(\)/);
-  assert.match(main, /AUTOSAVED · ' \+ activeSlotId\.toUpperCase\(\)/);
+  assert.match(main, /AUTOSAVE ON · ' \+ activeSlotId\.toUpperCase\(\)/);
 });
 
 test('text speed and skip-already-read settings persist independently of save slots', async () => {
