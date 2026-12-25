@@ -106,7 +106,8 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Collecting samples and supplies for a client project', locationId: 'market', status: 'busy', days: weekdays, periods: ['AFTERNOON'], requiresFlag: 'met-ananya' },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Back home with her family', locationId: 'ananya', status: 'busy', days: ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY'], periods: ['EVENING'], requiresFlag: 'met-ananya' },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Stopping for a quick tea after school pickup before heading home', locationId: 'tea', status: 'around', days: ['FRIDAY'], periods: ['EVENING'], requiresFlag: 'met-ananya' },
-  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Helping coordinate the weekend community work', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['MORNING', 'AFTERNOON'], requiresFlag: 'met-ananya', blockedOnDayIndex: 12, blockedByFlag: 'objective:ananya-lane-cleanup:accepted' },
+  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Helping coordinate the weekend community work', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['MORNING'], requiresFlag: 'met-ananya', blockedOnDayIndex: 12, blockedByFlag: 'objective:ananya-lane-cleanup:accepted' },
+  { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Helping coordinate the weekend community work', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['AFTERNOON'], requiresFlag: 'met-ananya' },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Organising the lane clean-up and keeping the supplies moving', locationId: 'lane', status: 'around', days: ['SATURDAY'], periods: ['MORNING'], requiresFlag: 'objective:ananya-lane-cleanup:accepted', availableOnDayIndex: 12, blockedByFlag: 'ananya-lane-cleanup-complete' },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Keeping Sunday for home and family', locationId: 'ananya', status: 'busy', days: ['SUNDAY'], periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'met-ananya' },
   { id: 'meera', name: 'Meera Iyer', role: 'Freelance photographer', activity: 'Looking for details and good natural light', locationId: 'green-path', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['MORNING'], requiresFlag: 'met-meera' },
@@ -164,9 +165,12 @@ export function activitiesAt(locationId: LocationId, period: WorldPeriod, flags:
 
 function isScheduledPersonAvailable(person: ScheduledPerson, flags: string[], dayIndex?: number): boolean {
   if (person.availableOnDayIndex !== undefined && person.availableOnDayIndex !== dayIndex) return false;
-  if (person.blockedOnDayIndex !== undefined && person.blockedOnDayIndex === dayIndex && person.blockedByFlag && flags.includes(person.blockedByFlag)) return false;
+  if (person.blockedOnDayIndex !== undefined) {
+    if (person.blockedOnDayIndex === dayIndex && person.blockedByFlag && flags.includes(person.blockedByFlag)) return false;
+  } else if (person.blockedByFlag && flags.includes(person.blockedByFlag)) {
+    return false;
+  }
   if (person.requiresFlag && !flags.includes(person.requiresFlag)) return false;
-  if (person.blockedByFlag && flags.includes(person.blockedByFlag)) return false;
   return true;
 }
 
