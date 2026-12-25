@@ -1450,9 +1450,9 @@ export const chapterOneStory: Story = {
     period: "LATE MORNING",
     text: "'Legal consulting,' she says, shifting the folder beneath her arm. 'Mostly reviewing agreements and helping people understand what they are signing. The work is less dramatic than people imagine.' Her phone vibrates again. 'Today I have a document to finish before lunch, which is why I should stop talking and actually go.' She gives a small, almost apologetic smile. 'It was nice meeting you, Candy. See you around.'",
     choices: [
-      { label: "Ask what makes an agreement difficult to explain.", next: "thursday-devika-plain-language", effects: [{ character: "devika", changes: { familiarity: 1 }, memory: "Devika explained why clear language matters in legal agreements." }] },
-      { label: "Ask whether people usually listen when she points out a problem.", next: "thursday-devika-client-pressure", effects: [{ character: "devika", changes: { respect: 1 }, memory: "Candy heard Devika describe the responsibility of giving clients advice they may not want to hear." }] },
-      { label: "Wish her luck with the deadline and let her leave.", next: "thursday-devika-deadline", effects: [{ character: "devika", changes: { respect: 1 }, memory: "Candy respected Devika's deadline instead of extending their first conversation." }] }
+      { label: "Ask what makes an agreement difficult to explain.", next: "thursday-devika-plain-language", effects: [{ character: "devika", changes: { familiarity: 1 }, memory: "Devika explained why clear language matters in legal agreements.", flag: "devika-plain-language-talk" }] },
+      { label: "Ask whether people usually listen when she points out a problem.", next: "thursday-devika-client-pressure", effects: [{ character: "devika", changes: { respect: 1 }, memory: "Candy heard Devika describe the responsibility of giving clients advice they may not want to hear.", flag: "devika-client-pressure-talk" }] },
+      { label: "Wish her luck with the deadline and let her leave.", next: "thursday-devika-deadline", effects: [{ character: "devika", changes: { respect: 1 }, memory: "Candy respected Devika's deadline instead of extending their first conversation.", flag: "devika-respected-deadline" }] }
     ]
   },
   "thursday-devika-plain-language": {
