@@ -77,7 +77,7 @@ test('daily life is unlocked at the first-week ending and resumes from its saved
   assert.match(main, /mode: 'story' \| 'free-roam'/);
   assert.match(main, /world: normalizeWorldState\(candidate\.world\)/);
   assert.match(main, /if \(state\.beatId !== 'sunday-end'\) return/);
-  assert.match(main, /if \(!state\.flags\.includes\('daily-life-started'\)\)/);
+  assert.match(main, /if \(!state\.world\.started\)/);
   assert.match(main, /state\.mode === 'free-roam'\) \{\s*showDailyLife\(\)/);
   assert.match(main, /state\.world = advanceWorldTime\(state\.world\)/);
   assert.match(main, /peopleAt\(day, period, state\.world\.locationId, state\.flags\)/);
