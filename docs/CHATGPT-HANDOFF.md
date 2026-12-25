@@ -3,16 +3,17 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Latest main code revision audited:** `eb102d58de3114d973cd4480fa4bbba8fdc576ba` (PR #37 immediate-family story milestone merged; subsequent main commits update this handoff only)  
+**Latest main code revision audited:** `43ae58e66ce5241121cd24a45eb014a729856285` (PR #38 family-call routing/documentation consistency milestone merged)  
 **Merged PR:** [#31 — Replace placeholder homes with the canonical six-house neighbourhood](https://github.com/candy222006/the-neighbours-remaster/pull/31)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 **Merged PR:** [#37 — Add independent long-term stories for Lakshmi and Nandini](https://github.com/candy222006/the-neighbours-remaster/pull/37)
+**Merged PR:** [#38 — Centralise family-call routing and reconcile implementation docs](https://github.com/candy222006/the-neighbours-remaster/pull/38)
 
  > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
 
 ## Current handoff override — 26 December 2026
 
-Latest code main revision audited is eb102d58de3114d973cd4480fa4bbba8fdc576ba. PRs #34 (younger resident arcs), #35 (grandparent arcs), #36 (everyday social dialogue) and #37 (Lakshmi/Nandini long-term family stories) are merged. The later main commits update this handoff only; push verification run #51861873807 succeeded. Neighbour-home runtime integration was completed by PRs #32 and #33; do not repeat the old Section 6 task. The latest immediate-family milestone is recorded in Section 13. The next recommended work is a clean-save and migrated-save browser playthrough of family-call progression and People-journal memory, followed by deeper later-week callbacks across the existing character arcs. Do not claim browser or device playtesting unless actually performed.
+Latest audited code main is 43ae58e66ce5241121cd24a45eb014a729856285. PRs #34 (younger resident arcs), #35 (grandparent arcs), #36 (everyday social dialogue), #37 (Lakshmi/Nandini long-term family stories) and #38 (family-call routing/documentation consistency) are merged. PR #38 verification run #51862472345 passed 178 tests, TypeScript and production build; post-merge main run #51862553094 also succeeded. Neighbour-home runtime integration was completed by PRs #32 and #33; do not repeat the old Section 6 task. PR #38 moved family-call routing into the family story module, added direct regression coverage for the Amma/Nandini versus Appa/Arjun story boundary, and corrected stale implementation-status text in README, roadmap and world architecture. A manual browser playthrough remains outstanding and must not be claimed without actually running it. The next safe implementation slice is to migrate Ravi Stores purchases onto the shared atomic interaction engine while preserving the economy transaction ledger and existing UI/save behavior; audit all callers and tests before editing.
 
 ## 1. What to read first in a fresh chat
 
@@ -57,7 +58,7 @@ Latest code main revision audited is eb102d58de3114d973cd4480fa4bbba8fdc576ba. P
 
 ## 4. Current implementation baseline (last inspected main)
 
-Main includes PRs #30–#37. Latest audited main: eb102d58de3114d973cd4480fa4bbba8fdc576ba. Refresh this value at the start of the next session.
+Main includes PRs #30–#38. Latest audited main: 43ae58e66ce5241121cd24a45eb014a729856285. Refresh this value at the start of the next session.
 
 Implemented or partially implemented foundations include:
 
@@ -322,3 +323,27 @@ Her arc follows the weekend design course she had been postponing, her small roo
 No artwork was inspected, generated, modified or integrated. The asset hold remains active. No APK packaging or Android device validation was started. No manual browser playthrough is claimed.
 
 **Next exact task:** use an available browser environment to play through the family-call flow from both a clean save and a migrated version-nine save. Verify: Friday branch choices, Sunday group-call memories, Week Two–Six stage order, missed-week catch-up, People-journal entries, and that Raghav/Arjun remain supporting-only. Record any actual UI issues before expanding later-week cross-character callbacks for the youth and grandparents.
+
+
+## 14. Family-call routing and documentation consistency — merged
+
+**Merged PR:** [#38 — Centralise family-call routing and reconcile implementation docs](https://github.com/candy222006/the-neighbours-remaster/pull/38)  
+**Merge commit:** \`43ae58e66ce5241121cd24a45eb014a729856285\`  
+**Work branch:** \`test/family-call-routing-and-doc-audit\`  
+**PR verification:** [Verify game #51862472345](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51862472345) — **178 tests passed, 0 failed**, TypeScript and production build succeeded. Post-merge main verification [run #51862553094](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51862553094) also succeeded.
+
+### Code and regression coverage
+
+- Family-call choice routing now lives in \`src/story/arcs/family.ts\` as \`getFamilyCallArcEvent\`; \`src/main.ts\` delegates to that resolver rather than duplicating character selection inline.
+- Only \`personal-call-lakshmi\` and \`personal-call-nandini\` resolve to multi-week arcs. Raghav, Arjun and unknown choice flags return no arc and continue through the existing short-call flow.
+- Regression tests cover both first-stage routes, supporting-role fallback, unknown choices and week-gated progression.
+
+### Documentation reconciliation
+
+- \`README.md\` now describes map navigation as destination-based travel rather than a static directory or continuous free-roam.
+- \`docs/DEVELOPMENT-ROADMAP.md\` no longer claims the Shetty/Nayak first meetings and story arcs are outstanding; it distinguishes the existing family-call activity from the future dedicated phone Calls app.
+- \`docs/INTERACTIVE-WORLD-ARCHITECTURE.md\` now correctly describes schedule-gated neighbour-home integration and current phone-app capabilities versus remaining work.
+
+No canon or master-plan material was removed. No art was inspected, generated, modified or integrated. The asset hold remains active. No APK packaging, Android device validation or manual browser playthrough was performed.
+
+**Next exact task:** audit the shared contextual-action engine and the Ravi Stores purchase/economy path. Implement one narrow runtime migration so the existing purchase flow uses the engine's atomic validation/effects while preserving the transaction ledger, save shape, UI feedback and existing public return reasons. Add regression tests for successful purchases, insufficient funds, invalid quantities, inventory/wallet immutability on failure and transaction history. Do not expand to other shops until this vertical slice is verified.
