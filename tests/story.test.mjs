@@ -509,7 +509,7 @@ test('relationship effects contain finite, bounded changes', () => {
     for (const choice of beat.choices ?? []) {
       for (const effect of choice.effects ?? []) {
         if (effect.character) {
-          assert.ok(['ananya', 'meera', 'devika'].includes(effect.character), id + ' has an unknown character effect');
+          assert.ok(['ananya', 'meera', 'devika', 'lakshmi', 'raghav', 'nandini', 'arjun'].includes(effect.character), id + ' has an unknown character effect');
         } else {
           assert.ok(effect.flag && !effect.changes && !effect.memory, id + ' has an invalid global story effect');
         }
