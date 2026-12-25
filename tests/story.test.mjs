@@ -81,6 +81,8 @@ test('daily life is unlocked at the first-week ending and resumes from its saved
   assert.match(main, /state\.mode === 'free-roam'\) \{\s*showDailyLife\(\)/);
   assert.match(main, /state\.world = advanceWorldTime\(state\.world\)/);
   assert.match(main, /peopleAt\(day, period, state\.world\.locationId, state\.flags\)/);
+  assert.match(main, /!\$\('#daily-life-screen'\)\.hidden\) \$\('#menu-modal'\)\.hidden = false/);
+  assert.match(main, /\$\('#daily-life-screen'\)\.hidden = true/);
 });
 
 test('weekly NPC schedules change by day and period and respect story unlock flags', async () => {
