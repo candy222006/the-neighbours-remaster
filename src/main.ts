@@ -749,6 +749,29 @@ function renderPhonePlans(): void {
       actions.append(decline);
       card.append(actions);
     }
+    if (item.status === 'active' && item.definition.scheduledDayIndex !== undefined) {
+      const calendarActions = document.createElement('div');
+      calendarActions.className = 'phone-objective-actions';
+      const viewCalendar = document.createElement('button');
+      viewCalendar.type = 'button';
+      viewCalendar.textContent = 'VIEW IN CALENDAR';
+      viewCalendar.addEventListener('click', () => {
+        const scheduledDate = new Date(
+          WORLD_START_DATE.getFullYear(),
+          WORLD_START_DATE.getMonth(),
+          WORLD_START_DATE.getDate() + (item.definition.scheduledDayIndex ?? 0)
+        );
+        const currentDate = getCurrentGameDate();
+        calendarMonthOffset = (scheduledDate.getFullYear() - currentDate.getFullYear()) * 12
+          + scheduledDate.getMonth() - currentDate.getMonth();
+        selectedCalendarDate = scheduledDate;
+        $('#phone-modal').hidden = true;
+        renderCalendar();
+        $('#calendar-modal').hidden = false;
+      });
+      calendarActions.append(viewCalendar);
+      card.append(calendarActions);
+    }
     container.append(card);
   }
 }
@@ -1436,6 +1459,21 @@ function getObjectiveDayIndex(): number {
   return Math.max(0, Math.floor((getCurrentGameDate().getTime() - WORLD_START_DATE.getTime()) / 86400000));
 }
 
+function getCalendarDayIndex(date: Date): number {
+  const localDate = new Date(date.getFullYear(), date.getMonth(), date.getDate());
+  return Math.floor((localDate.getTime() - WORLD_START_DATE.getTime()) / 86400000);
+}
+
+function getScheduledObjectivesForDate(date: Date) {
+  const dayIndex = getCalendarDayIndex(date);
+  const currentDayIndex = getObjectiveDayIndex();
+  return OBJECTIVES.filter(definition => definition.scheduledDayIndex === dayIndex)
+    .filter(definition => {
+      const status = getObjectiveStatus(definition, { flags: state.flags, dayIndex: currentDayIndex });
+      return status === 'active' || status === 'completed';
+    });
+}
+
 function recordJournalEntry(category: JournalCategory, title: string, body: string, sourceId?: string): void {
   if (sourceId && state.journal.some(entry => entry.id === sourceId)) return;
   const beat = state.mode === 'story' ? story[state.beatId] : null;
@@ -1508,15 +1546,17 @@ function renderCalendar(): void {
   for (let day = 1; day <= daysInMonth; day++) {
     const date = new Date(monthDate.getFullYear(), monthDate.getMonth(), day);
     const festivals = getFestivalsForDate(date);
+    const plans = getScheduledObjectivesForDate(date);
     const weather = getWeatherForDate(date);
     const isToday = date.toDateString() === currentDate.toDateString();
     const isSelected = !!selectedCalendarDate && date.toDateString() === selectedCalendarDate.toDateString();
+    const eventNames = [...festivals.map(event => event.name), ...plans.map(plan => plan.title)];
     const cell = document.createElement('button');
     cell.type = 'button';
-    cell.className = 'calendar-day' + (isToday ? ' is-today' : '') + (isSelected ? ' is-selected' : '') + (festivals.length ? ' has-event' : '');
+    cell.className = 'calendar-day' + (isToday ? ' is-today' : '') + (isSelected ? ' is-selected' : '') + (eventNames.length ? ' has-event' : '');
     cell.dataset.weather = weather.condition;
     cell.textContent = String(day);
-    cell.title = weather.label + (festivals.length ? ' · ' + festivals.map(event => event.name).join(', ') : '');
+    cell.title = weather.label + (eventNames.length ? ' · ' + eventNames.join(', ') : '');
     cell.addEventListener('click', () => {
       selectedCalendarDate = date;
       renderCalendar();
@@ -1527,6 +1567,7 @@ function renderCalendar(): void {
   const selected = selectedCalendarDate ?? currentDate;
   const weather = getWeatherForDate(selected);
   const festivals = getFestivalsForDate(selected);
+  const plans = getScheduledObjectivesForDate(selected);
   const detail = $('#calendar-day-detail');
   detail.innerHTML = '';
   const dateTitle = document.createElement('h3');
@@ -1548,9 +1589,24 @@ function renderCalendar(): void {
       event.append(name, description);
       detail.append(event);
     }
-  } else {
+  }
+  if (plans.length) {
+    for (const plan of plans) {
+      const event = document.createElement('article');
+      event.className = 'calendar-festival-detail calendar-plan-detail';
+      const name = document.createElement('strong');
+      name.textContent = 'YOUR PLAN · ' + plan.title;
+      const description = document.createElement('p');
+      description.textContent = plan.description;
+      const timing = document.createElement('small');
+      timing.textContent = plan.timing ?? 'Scheduled activity';
+      event.append(name, description, timing);
+      detail.append(event);
+    }
+  }
+  if (!festivals.length && !plans.length) {
     const noEvent = document.createElement('small');
-    noEvent.textContent = 'No festival is scheduled for this date.';
+    noEvent.textContent = 'No festival or accepted plan is scheduled for this date.';
     detail.append(noEvent);
   }
 
@@ -1569,6 +1625,27 @@ function renderCalendar(): void {
     dateLabel.textContent = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short' }).format(item.date);
     row.append(name, dateLabel);
     upcoming.append(row);
+  }
+  const upcomingPlans = OBJECTIVES
+    .filter(definition => definition.scheduledDayIndex !== undefined && definition.scheduledDayIndex >= getObjectiveDayIndex())
+    .filter(definition => getObjectiveStatus(definition, { flags: state.flags, dayIndex: getObjectiveDayIndex() }) === 'active')
+    .sort((a, b) => (a.scheduledDayIndex ?? 0) - (b.scheduledDayIndex ?? 0));
+  if (upcomingPlans.length) {
+    const plansTitle = document.createElement('span');
+    plansTitle.className = 'map-eyebrow';
+    plansTitle.textContent = 'YOUR PLANS';
+    upcoming.append(plansTitle);
+    for (const plan of upcomingPlans) {
+      const row = document.createElement('div');
+      row.className = 'calendar-upcoming-row';
+      const name = document.createElement('strong');
+      name.textContent = plan.title;
+      const planDate = new Date(WORLD_START_DATE.getFullYear(), WORLD_START_DATE.getMonth(), WORLD_START_DATE.getDate() + (plan.scheduledDayIndex ?? 0));
+      const dateLabel = document.createElement('small');
+      dateLabel.textContent = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short' }).format(planDate);
+      row.append(name, dateLabel);
+      upcoming.append(row);
+    }
   }
 }
 

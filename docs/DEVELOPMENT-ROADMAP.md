@@ -157,7 +157,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [~] The current model has one authored neighbourhood invitation. Expand carefully to story objectives, personal plans and optional discoveries only when each has a natural diegetic source and distinct purpose.
 - [x] Distinguish a commitment/invitation from an activity that is merely available. Do not turn every free-roam action into a tracked task.
 - [x] Connect the first invitation to its private phone message and a restrained player-facing My Plans view.
-- [ ] Connect relevant scheduled events and deadlines to the in-game calendar, without duplicating the existing calendar event data.
+- [~] Surface the accepted invitation's scheduled date in the main calendar, including a day marker, selected-day detail and upcoming-plan list; broader deadlines and calendar surfacing for other objective types remain outstanding.
 - [~] Connect the first objective to its existing activity flag and journal outcome; broader relationship, economy, inventory and world-state consequences remain to be authored where appropriate.
 - [x] Keep the journal as a record of what happened and My Plans as a view of open commitments.
 - [~] The first invitation supports acceptance, decline, undecided, completion and missed outcomes; broader expiry/edge-case coverage and callbacks still need testing.

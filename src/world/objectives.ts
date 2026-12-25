@@ -14,6 +14,7 @@ export type ObjectiveDefinition = {
   blockedFlags?: readonly string[];
   availableFromDay?: number;
   expiresAfterDay?: number;
+  scheduledDayIndex?: number;
   requiresAcceptance?: boolean;
   completeWhen?: {
     allFlags?: readonly string[];
@@ -122,6 +123,15 @@ export function validateObjectiveDefinitions(definitions: readonly ObjectiveDefi
     }
     if (definition.expiresAfterDay !== undefined && definition.expiresAfterDay < 0) {
       errors.push('Objective ' + definition.id + ' has an invalid expiry day.');
+    }
+    if (definition.scheduledDayIndex !== undefined && definition.scheduledDayIndex < 0) {
+      errors.push('Objective ' + definition.id + ' has an invalid scheduled day.');
+    }
+    if (definition.scheduledDayIndex !== undefined && definition.availableFromDay !== undefined && definition.scheduledDayIndex < definition.availableFromDay) {
+      errors.push('Objective ' + definition.id + ' is scheduled before it becomes available.');
+    }
+    if (definition.scheduledDayIndex !== undefined && definition.expiresAfterDay !== undefined && definition.scheduledDayIndex > definition.expiresAfterDay) {
+      errors.push('Objective ' + definition.id + ' is scheduled after it expires.');
     }
     if (
       definition.availableFromDay !== undefined &&

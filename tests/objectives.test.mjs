@@ -82,6 +82,20 @@ test('transitions reject locked or non-acceptance objectives', () => {
   assert.equal(accept.ok, false);
 });
 
+test('scheduled objective days must fall within their availability and expiry window', () => {
+  const valid = { ...invitation, scheduledDayIndex: 8 };
+  assert.deepEqual(objectives.validateObjectiveDefinitions([valid]), []);
+
+  const beforeAvailable = { ...valid, scheduledDayIndex: 6 };
+  assert.ok(objectives.validateObjectiveDefinitions([beforeAvailable]).some(error => error.includes('scheduled before it becomes available')));
+
+  const afterExpiry = { ...valid, scheduledDayIndex: 10 };
+  assert.ok(objectives.validateObjectiveDefinitions([afterExpiry]).some(error => error.includes('scheduled after it expires')));
+
+  const negative = { ...valid, scheduledDayIndex: -1 };
+  assert.ok(objectives.validateObjectiveDefinitions([negative]).some(error => error.includes('invalid scheduled day')));
+});
+
 test('definition validation catches duplicate ids and invalid time windows', () => {
   const invalid = [
     invitation,
