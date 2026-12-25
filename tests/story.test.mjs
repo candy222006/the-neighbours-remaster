@@ -525,7 +525,7 @@ test('text speed and skip-already-read settings persist independently of save sl
   assert.match(main, /function saveUserSettings\(\): void/);
   assert.match(main, /const delays: Record<TextSpeed, number> = \{ slow: 34, normal: 16, fast: 5, instant: 0 \}/);
   assert.match(main, /skipReadText && state\.readBeats\.includes\(beatId\)/);
-  assert.match(main, /$('#next-button').textContent = isTyping \? 'SKIP TEXT/);
+  assert.match(main, /\$\('#next-button'\)\.textContent = isTyping \? 'SKIP TEXT/);
   assert.match(main, /state\.readBeats\.push\(state\.beatId\)/);
 });
 
