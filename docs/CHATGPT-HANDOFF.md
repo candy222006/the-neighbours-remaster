@@ -182,3 +182,22 @@ PR #31 (six-house content foundation) and PR #30 (handoff + CI repair) are merge
 - Be honest about what is merged, what is pending, what was tested and what was not.
 - Keep the quality bar high: consistent, polished, coherent, carefully tested work; never claim superiority or completion without evidence.
 - When a task is done, update this handoff and the owning docs so a fresh conversation can resume directly.
+
+
+## 7. Runtime integration milestone — branch under review
+
+**Work branch:** `feat/playable-neighbour-homes` (opened 26 December 2026 from main `e4a7b52ac3ff6de0200cc34653dc049975e43640`).
+
+The playable neighbour-home integration now connects the five authored homes to the location registry, town map and daily-life place panel. The existing visit lifecycle is used for entry, room navigation and hotspot actions; the grandparents' four-room explorer remains a separate path.
+
+- Added stable enterable location IDs for Ananya, Meera, Devika, Shetty and Nayak homes. Home locations are preserved by world-state normalisation.
+- Added period-based resident schedules for the three established neighbours and all eight Shetty/Nayak household members. Availability is derived from the current day/period and existing story gates where already defined; schedules do not create instant friendship or romance.
+- A home can be entered only when a resident is scheduled there and marked available. Map and daily-life entry points share that check.
+- Guest rooms are immediately accessible. Invitation rooms remain locked until Candy has a conversation at an authored talk hotspot; family-only rooms remain private.
+- Room navigation and hotspot selection use the existing `NeighbourHomeVisit` lifecycle. Look/browse outcomes are journalled; social and time-spending actions advance the daily period.
+- Hotspot actions are guarded by save flags per in-game day, so leaving and re-entering does not reset the daily action limit. Visit counts and invitations are also stored in existing flags; no save-schema bump is intended.
+- The grandparents' explorer and existing room actions are preserved. No art was inspected or changed; no APK work was started.
+
+**Validation pending:** TypeScript, full Node test suite and production build via GitHub Actions. Review the resulting CI before merge. Update this section with the PR number, exact commit and actual test/build outcome once verified.
+
+**Next task after merge:** add authored, optional first encounters and character-specific conversation/relationship callbacks for the Shetty and Nayak residents; keep Isha and Tara friendship-only and avoid forcing all household members into a single introduction scene.
