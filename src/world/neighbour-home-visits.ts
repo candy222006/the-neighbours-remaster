@@ -88,7 +88,7 @@ export function performNeighbourHomeAction(
   };
 }
 
-export function endNeighbourHomeVisit(state: NeighbourHomeVisit | null): NeighbourHomeVisit | null {
+export function endNeighbourHomeVisit(_state: NeighbourHomeVisit | null): NeighbourHomeVisit | null {
   return null;
 }
 
