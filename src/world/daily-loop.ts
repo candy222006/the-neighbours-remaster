@@ -20,6 +20,7 @@ export type DailyActivity = {
   locationId: LocationId;
   periods: WorldPeriod[];
   requiresFlag?: string;
+  days?: WorldDay[];
 };
 
 export type ScheduledPerson = {
@@ -64,7 +65,8 @@ export const WORLD_ACTIVITIES: DailyActivity[] = [
   { id: 'green-walk', label: 'Walk beneath the trees', description: 'The green path follows a narrow water channel. The shade changes as the breeze moves through the branches.', locationId: 'green-path', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'square-visit', label: 'Spend time at the town square', description: 'A few people occupy the benches. The noticeboard carries fresh paper among older, sun-faded announcements.', locationId: 'square', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'lake-walk', label: 'Walk beside the lake', description: 'The water shifts between green and grey beneath the trees. A few walkers follow the path around the bank.', locationId: 'lake', periods: ['MORNING', 'EVENING'] },
-  { id: 'ananya-garden', label: 'Visit the garden next door', description: 'You stop by the garden gate. A visit is welcome when Ananya is around; otherwise, you leave the family to its day.', locationId: 'ananya', periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'met-ananya' }
+  { id: 'ananya-garden', label: 'Visit the garden next door', description: 'You stop by the garden gate. A visit is welcome when Ananya is around; otherwise, you leave the family to its day.', locationId: 'ananya', periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'met-ananya' },
+  { id: 'ananya-lane-cleanup', label: 'Join the neighbours for the lane clean-up', description: 'A few neighbours have gathered with gloves, bags and drinking water. Ananya is there, helping organise the morning.', locationId: 'lane', periods: ['MORNING'], days: ['SATURDAY'], requiresFlag: 'objective:ananya-lane-cleanup:accepted' }
 ];
 
 const weekdays = WORLD_DAYS.slice(0, 5);
@@ -143,10 +145,11 @@ export function advanceWorldTime(state: WorldState): WorldState {
   return next;
 }
 
-export function activitiesAt(locationId: LocationId, period: WorldPeriod, flags: string[]): DailyActivity[] {
+export function activitiesAt(locationId: LocationId, period: WorldPeriod, flags: string[], day?: WorldDay): DailyActivity[] {
   return WORLD_ACTIVITIES.filter(activity =>
     activity.locationId === locationId &&
     activity.periods.includes(period) &&
+    (!activity.days || (!!day && activity.days.includes(day))) &&
     (!activity.requiresFlag || flags.includes(activity.requiresFlag))
   );
 }
@@ -166,7 +169,7 @@ export function allScheduledPeople(day: WorldDay, period: WorldPeriod, flags: st
 }
 
 export function performDailyActivity(state: WorldState, activityId: string, flags: string[]): { state: WorldState; activity: DailyActivity } | null {
-  const activity = activitiesAt(state.locationId, currentWorldPeriod(state), flags).find(item => item.id === activityId);
+  const activity = activitiesAt(state.locationId, currentWorldPeriod(state), flags, currentWorldDay(state)).find(item => item.id === activityId);
   if (!activity) return null;
   return { state: advanceWorldTime(state), activity };
 }
