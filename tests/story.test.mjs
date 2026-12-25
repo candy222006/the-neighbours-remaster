@@ -1759,3 +1759,61 @@ test('neighbour-home explorer expands its content panel instead of leaving the g
   assert.match(main, /classList\.remove\('is-neighbour-home'\)/);
   assert.match(css, /\.home-room-layout\.is-neighbour-home\{grid-template-columns:minmax\(0,1fr\)\}/);
 });
+
+
+test('Chapter One exposes reproducible narrative length and route metrics', () => {
+  const wordCount = (value) => value.trim().split(/\\s+/).filter(Boolean).length;
+  const totalWords = Object.values(story).reduce((total, beat) => {
+    return total + wordCount(beat.text ?? '') + (beat.choices ?? []).reduce((sum, choice) => {
+      return sum + wordCount(choice.label ?? '') + wordCount(choice.response ?? '');
+    }, 0);
+  }, 0);
+
+  const memo = new Map();
+  function measure(id) {
+    if (memo.has(id)) return memo.get(id);
+    const beat = story[id];
+    const ownWords = wordCount(beat.text ?? '');
+    const routes = [
+      ...(beat.next ? [{ destination: beat.next, words: 0 }] : []),
+      ...(beat.choices ?? []).map(choice => ({
+        destination: choice.next,
+        words: wordCount(choice.label ?? '') + wordCount(choice.response ?? '')
+      }))
+    ];
+    if (routes.length === 0) {
+      const terminal = { shortest: ownWords, longest: ownWords, count: 1 };
+      memo.set(id, terminal);
+      return terminal;
+    }
+    const children = routes.map(route => {
+      const child = measure(route.destination);
+      return {
+        shortest: ownWords + route.words + child.shortest,
+        longest: ownWords + route.words + child.longest,
+        count: child.count
+      };
+    });
+    const result = {
+      shortest: Math.min(...children.map(route => route.shortest)),
+      longest: Math.max(...children.map(route => route.longest)),
+      count: children.reduce((sum, route) => sum + route.count, 0)
+    };
+    memo.set(id, result);
+    return result;
+  }
+
+  const routes = measure('arrival');
+  const metrics = {
+    beats: ids.length,
+    allBranchWords: totalWords,
+    shortestRouteWords: routes.shortest,
+    longestRouteWords: routes.longest,
+    completeRoutes: routes.count
+  };
+  console.log('CHAPTER_ONE_NARRATIVE_METRICS ' + JSON.stringify(metrics));
+  assert.ok(metrics.allBranchWords > 15000, 'Chapter One should retain substantial authored branch content');
+  assert.ok(metrics.longestRouteWords > 10000, 'the longest complete route should remain substantial');
+  assert.ok(metrics.shortestRouteWords > 5000, 'declining optional scenes should still leave a satisfying chapter');
+  assert.ok(metrics.completeRoutes > 1, 'the chapter should preserve meaningful route variation');
+});
