@@ -807,3 +807,42 @@
 #character[data-pose="carrying"] .portrait-placeholder{box-shadow:0 15px 35px #0004,0 0 18px #e8c99b33}
 #character[data-expression="curious"] .portrait-placeholder{filter:saturate(1.08) brightness(1.035)}
 @media(prefers-reduced-motion:reduce){#character.cutscene-character{transition:none!important}}
+
+
+/* Corner Café: a quieter indoor destination with ordering and table choices. */
+.scene-cafe{background:linear-gradient(180deg,#b8c6bf 0%,#d6c7ad 60%,#8d7155 60%,#594331 100%)}
+.scene-cafe:before{content:"";position:absolute;left:16%;right:16%;bottom:25%;height:39%;border:8px solid #694b35;background:linear-gradient(90deg,#8fa8a0 0 30%,#d7c4a5 30% 33%,#b9a47f 33% 67%,#d7c4a5 67% 70%,#8fa8a0 70%);box-shadow:0 15px 30px #0005}
+.cafe-modal{padding:clamp(8px,2vw,22px)}
+.cafe-interior{width:min(1040px,100%);max-height:92%;overflow:auto;padding:clamp(15px,2.5vw,25px);border:1px solid #d9c19c66;background:linear-gradient(145deg,#302923,#43362c 58%,#29241f);box-shadow:0 22px 70px #0009;color:#f0e7d7}
+.cafe-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid #ffffff20}
+.cafe-header h2{margin:6px 0;color:#efd3ad;font:400 clamp(23px,3vw,34px) Georgia,serif}
+.cafe-header p{max-width:65ch;margin:0;color:#d0c2ad;font:13px/1.55 Georgia,serif}
+.cafe-header>button{border:0;background:none;color:#eee1d0;font-size:28px}
+.cafe-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(240px,.8fr);gap:14px;padding:16px 0}
+.cafe-menu-area{padding:15px;border:1px solid #d9c19c44;background:linear-gradient(180deg,#987d60,#c0a27e 62%,#604b39 62%)}
+.cafe-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:12px}
+.cafe-product{display:grid;gap:7px;align-content:start;padding:12px;border:1px solid #74583e;background:linear-gradient(145deg,#f0e1ca,#d7c0a0);color:#49372a;box-shadow:0 5px 12px #0003}
+.cafe-product>small{color:#946f4d;font-size:8px;font-weight:900;letter-spacing:.12em}
+.cafe-product>strong{font:16px Georgia,serif}
+.cafe-product>p{margin:0;color:#70583f;font:11px/1.5 Georgia,serif}
+.cafe-product>button{padding:9px 8px;border:1px solid #76573a;background:#674a32;color:#fff0d5;font-size:8px;font-weight:900;letter-spacing:.1em}
+.cafe-product>button:disabled{opacity:.45}
+.cafe-counter{display:flex;flex-direction:column;gap:12px;padding:14px;border:1px solid #ffffff20;background:#ffffff08}
+.cafe-owner{display:flex;align-items:center;gap:11px}
+.cafe-owner-avatar{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#b18a60;color:#fff1db;font:23px Georgia,serif}
+.cafe-owner strong{display:block;color:#efd3ad;font:17px Georgia,serif}
+.cafe-owner span{display:block;margin-top:3px;color:#c1b7a8;font-size:9px}
+.cafe-counter>button{padding:10px;border:1px solid #d5b58a88;background:#d5b58a12;color:#f1d7b5;font-size:8px;font-weight:900;letter-spacing:.1em}
+.cafe-detail{padding:12px;border:1px solid #ffffff20;background:#0002}
+.cafe-detail p{margin:8px 0;color:#d8cdbb;font:12px/1.6 Georgia,serif}
+.cafe-detail button{width:100%;padding:10px;border:1px solid #e2c18f;background:#d5b58a1a;color:#f2d6b0;font-size:8px;font-weight:900;letter-spacing:.1em}
+.cafe-seating{margin-top:auto;padding-top:10px;border-top:1px solid #ffffff20}
+.cafe-seating>div{display:grid;gap:6px;margin-top:8px}
+.cafe-seating button{padding:8px 10px;border:1px solid #ffffff25;background:#ffffff08;color:#ded3c0;font-size:9px;text-align:left}
+.cafe-seating button.is-selected{border-color:#d5b58a;background:#d5b58a18;color:#f1d7b5}
+.cafe-seating button:disabled{opacity:.45}
+.cafe-wallet{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid #ffffff20;background:#0002}
+.cafe-wallet span{color:#c2b49f;font-size:8px;font-weight:900;letter-spacing:.12em}
+.cafe-wallet strong{color:#f2d3a9;font:22px Georgia,serif}
+@media(max-width:680px){.cafe-layout{grid-template-columns:1fr}.cafe-menu{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.cafe-menu{grid-template-columns:1fr}.cafe-wallet{align-items:flex-start;flex-direction:column}}
