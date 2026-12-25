@@ -122,3 +122,17 @@ His first recurring arc follows his habit of noticing small problems around the 
 Her first recurring arc follows a small exchange of plant cuttings at the market. She enjoys growing and sharing plants, but does not want a pleasant interest to become another responsibility for everyone else. The arc explores choosing what to grow for herself, sharing knowledge without taking over other people's plants, and making a small corner of the veranda feel personally hers. Do not reduce her to cooking, caretaking or giving advice.
 
 Both arcs are optional, schedule-gated, remembered in the People journal and friendship/family appropriate. Their choices change familiarity, trust or respect only; they do not alter chemistry or affection.
+
+
+## Everyday social dialogue — implemented direction
+
+The younger residents and grandparents have character-specific ordinary conversations in addition to their larger story arcs. These are short, optional exchanges that consume the existing social-interaction time slot and write to the People journal. Their lines vary deterministically by day and period and include callbacks after completed story stages.
+
+- Isha's exchanges reflect visual communication, design observation and college work.
+- Kabir's exchanges stay playful, curious and age-appropriate.
+- Rohan's exchanges reflect gaming, music and practical technology interests.
+- Tara's exchanges reflect music practice, campus activities and her competitive but collaborative personality.
+- Ajja's exchanges reflect reading, the lake, the radio and the neighbourhood.
+- Ajji's exchanges reflect gardening, the market and small household changes.
+
+These are everyday moments, not mandatory story beats. Completed arcs unlock occasional callbacks; ordinary conversation does not replace the larger optional story events.

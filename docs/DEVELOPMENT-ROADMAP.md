@@ -268,3 +268,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 7. Finish a coherent vertical slice, test it, then expand it. Prefer a few rich systems over many hollow menus.
 8. Android packaging is explicitly last; do not build an APK during the current game-development phases.
 9. Preserve user-uploaded assets and honour the upload hold.
+
+
+### Everyday character interaction
+- [~] Character-specific daily social dialogue and story callbacks now exist for Isha, Kabir, Rohan, Tara, Ajja and Ajji. The interaction reuses the existing time-costing social action and People journal. More varied exchanges and full in-game playtesting remain outstanding.

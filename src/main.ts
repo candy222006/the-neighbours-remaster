@@ -13,6 +13,7 @@ import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-mot
 import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
+import { getDailySocialExchange } from './world/social-dialogue';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
@@ -2925,14 +2926,14 @@ function spendTimeWithPerson(person: VisiblePerson): void {
   const flag = 'daily-social:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + person.id;
   if (state.flags.includes(flag) || person.status !== 'around' || person.locationId !== state.world.locationId) return;
   const exchanges: Record<string, string> = {
-    ajja: 'Ajja tells you a little about what he has been reading, then asks whether you have seen the changes near the lake.',
-    ajji: 'Ajji checks whether you have eaten, then finds a small household update to tell you. Somehow both questions arrive together.',
     ananya: 'Ananya pauses between tasks. You exchange a few ordinary updates; she is friendly, but clearly has the rest of her day to manage.',
     meera: 'Meera shows you a detail she noticed nearby, then checks the time before heading back to her work.',
     devika: 'Devika gives you a brief update about her day. She is cordial, though she does not let a quick break become an open-ended conversation.'
   };
   state.flags.push(flag);
-  const exchange = exchanges[person.id] ?? 'You exchange a few friendly words before getting on with the day.';
+  const exchange = getDailySocialExchange(person.id, day, period, state.world.dayIndex, state.world.periodIndex, state.flags)
+    ?? exchanges[person.id]
+    ?? 'You exchange a few friendly words before getting on with the day.';
   state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + exchange);
   recordJournalEntry('people', 'A little time with ' + person.name, exchange);
   state.world = advanceWorldTime(state.world);

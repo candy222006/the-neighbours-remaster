@@ -154,7 +154,7 @@ A social interaction can:
 - Unlock or close a future action.
 - Consume time when appropriate.
 
-Do not reduce every conversation to relationship points. Most ordinary conversations should be allowed to be ordinary; state changes should be authored when meaningful. The four younger Shetty/Nayak residents have independent, optional multi-stage story arcs in `src/story/arcs/youth.ts`. Their story moments resolve through the same schedule as other residents, and home-based moments open from the neighbour-home explorer. Their memories and familiarity/trust/respect are persisted with the existing relationship book; Isha and Tara remain friendship-only, and Kabir's interactions remain age-appropriate.
+Do not reduce every conversation to relationship points. Most ordinary conversations should be allowed to be ordinary; state changes should be authored when meaningful. Isha, Kabir, Rohan, Tara, Ajja and Ajji now have character-specific everyday social exchanges in `src/world/social-dialogue.ts`, selected deterministically by day/period and including callbacks after completed story stages. These exchanges use the existing time-costing social interaction and People journal; they do not replace the larger optional arcs. The four younger Shetty/Nayak residents have independent, optional multi-stage story arcs in `src/story/arcs/youth.ts`. Their story moments resolve through the same schedule as other residents, and home-based moments open from the neighbour-home explorer. Their memories and familiarity/trust/respect are persisted with the existing relationship book; Isha and Tara remain friendship-only, and Kabir's interactions remain age-appropriate.
 
 ## Animation and cutscene model
 
