@@ -1290,6 +1290,7 @@ The first-pass screenplay above has been expanded in the executable scene graph.
 ### Monday — More of the family home
 
 - The first veranda conversation can branch into Srinivasa's memories of the house and family life.
+- The weekday shop, market, green path and square scenes now contain more ordinary resident interactions, local routines and sensory details.
 - Saraswathi can explain the small practical changes she has made to the house and guest room.
 - These are ordinary memories, not a dramatic family-history reveal. Both grandparents remember the past with affection while acknowledging that the house and people have changed.
 
@@ -1327,6 +1328,7 @@ The first-pass screenplay above has been expanded in the executable scene graph.
 
 - The player can take an unhurried walk and visit Ananya, Meera or Devika if the earlier relationship flags permit it.
 - A separate optional group call brings Nandini, Arjun, Lakshmi and Raghav into the first week together.
+- Each neighbour's Sunday visit can branch into a second personal conversation, with choices that return to the shared closing scene.
 - These scenes return naturally to the Sunday closing conversation; they do not create a separate ending.
 
 ### Continuity and presentation corrections
@@ -1339,7 +1341,7 @@ The first-pass screenplay above has been expanded in the executable scene graph.
 
 The target remains **2–3 hours for a normal first playthrough of Week One**, with **5–6 hours** for a player who explores thoroughly, follows optional conversations and revisits branches.
 
-The current executable scene text is approximately **13,100 words** before choice labels, UI pacing, scene transitions and exploration. At 150 words per minute, that is about 87 minutes of uninterrupted reading. This is not a playtest result and does not yet prove the target. The next story pass should add depth where it creates new character understanding or consequences, then a measured playthrough should establish the real duration.
+The current executable scene text is approximately **14,300 words** before choice labels, UI pacing, scene transitions and exploration. At 150 words per minute, that is about 95 minutes of uninterrupted reading. This is not a playtest result and does not yet prove the target. The next story pass should add depth where it creates new character understanding or consequences, then a measured playthrough should establish the real duration.
 
 **Executable scene source:** `src/story/chapter-1.ts`  
 **Status:** Expanded draft; not yet playtested or locked.
