@@ -36,9 +36,9 @@ test('Week One gives Ananya, Meera and Devika optional personal scenes', () => {
 test('Ananya week three and four dialogue use real paragraph breaks', async () => {
   const weekThree = await readFile(new URL('../src/story/arcs/ananya/week-03.ts', import.meta.url), 'utf8');
   const weekFour = await readFile(new URL('../src/story/arcs/ananya/week-04.ts', import.meta.url), 'utf8');
-  const literalEscapedParagraph = String.raw`\\n\\n`;
-  assert.equal(weekThree.includes(literalEscapedParagraph), false);
-  assert.equal(weekFour.includes(literalEscapedParagraph), false);
+  const literalEscapedNewline = String.raw`\\n`;
+  assert.equal(weekThree.includes(literalEscapedNewline), false);
+  assert.equal(weekFour.includes(literalEscapedNewline), false);
   assert.ok(weekThree.includes('\\n\\n'));
   assert.ok(weekFour.includes('\\n\\n'));
 });
