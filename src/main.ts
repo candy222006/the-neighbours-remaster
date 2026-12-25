@@ -1242,10 +1242,14 @@ function renderTownMap(): void {
   const visitButton = $<HTMLButtonElement>('#visit-location-button');
   const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   const canVisitTeaStall = state.flags.includes('visited-tea-stall');
-  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall);
+  const canVisitBakery = state.flags.includes('visited-bakery');
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery);
   if (selected.id === 'tea') {
     visitButton.disabled = !canVisitTeaStall;
     visitButton.textContent = 'ENTER THE TEA STALL  →';
+  } else if (selected.id === 'bakery') {
+    visitButton.disabled = !canVisitBakery;
+    visitButton.textContent = 'ENTER KAVYA’S BAKERY  →';
   } else {
     visitButton.disabled = !canVisitStore;
     visitButton.textContent = canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
@@ -1411,6 +1415,7 @@ function renderDailyLife(): void {
       recordJournalEntry('activity', result.activity.label, result.activity.description);
       state.world = result.state;
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
+      if (result.activity.id === 'visit-bakery' && !state.flags.includes('visited-bakery')) state.flags.push('visited-bakery');
       save(true);
       renderDailyLife();
       if (result.activity.id === 'visit-store') {
@@ -1423,6 +1428,9 @@ function renderDailyLife(): void {
         renderTeaStallWallet();
         $('#tea-stall-detail').textContent = 'A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.';
         $('#tea-stall-modal').hidden = false;
+      } else if (result.activity.id === 'visit-bakery') {
+        renderBakery();
+        $('#bakery-modal').hidden = false;
       }
     });
     activities.append(button);
@@ -2114,6 +2122,13 @@ $('#journal-filter').addEventListener('change', renderJournal);
 $('#map-button').addEventListener('click', () => { clearAutoSkipTimer(); selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { clearAutoSkipTimer(); renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
+  if (selectedMapLocation === 'bakery') {
+    if (!state.flags.includes('visited-bakery')) { toast('You have not visited the bakery yet.'); return; }
+    $('#town-map-modal').hidden = true;
+    renderBakery();
+    $('#bakery-modal').hidden = false;
+    return;
+  }
   if (selectedMapLocation === 'tea') {
     if (!state.flags.includes('visited-tea-stall')) { toast('You have not stopped here yet.'); return; }
     $('#town-map-modal').hidden = true;
@@ -2224,6 +2239,8 @@ $('#store-buy-button').addEventListener('click', () => {
   $<HTMLButtonElement>('#store-buy-button').disabled = state.economy.wallet < item.price;
   toast(item.name + ' added to your bag.');
 });
+$('#bakery-talk-button').addEventListener('click', talkToKavya);
+$('#bakery-collect-button').addEventListener('click', finishBakeryOrder);
 $('#phone-button').addEventListener('click', () => { clearAutoSkipTimer(); renderPhone(); $('#phone-modal').hidden = false; });
 $('#inventory-button').addEventListener('click', () => { clearAutoSkipTimer(); renderInventory(); $('#inventory-modal').hidden = false; });
 $('#history-button').addEventListener('click', () => {
