@@ -233,3 +233,12 @@ The current branch adds:
 No parent-centric story has been substituted for the four younger residents' own arcs. No new art was inspected, generated or integrated. No APK packaging has started.
 
 **Verification and PR status:** pending. Recheck latest branch head, CI and open PR before merge. No manual browser playthrough or Android device test is claimed.
+
+
+### CI feedback — youth arc integration
+
+The first complete test step on run [#51858130573](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51858130573) passed **156 tests, 0 failures**. The subsequent TypeScript build caught two integration issues:
+- The existing portrait-motion profile map was typed against the expanded `CharacterKey`; it is now deliberately scoped to the three characters with approved portrait/motion calibration.
+- `NeighbourHome` content does not own a town `locationId`; the in-home story button now resolves its location through the existing `NEIGHBOUR_HOME_LOCATIONS` registry.
+
+The portrait placeholder regression was also aligned with the safe typed portrait registry. These fixes are on the current branch; verify the latest head with a fresh full Actions run before merge.
