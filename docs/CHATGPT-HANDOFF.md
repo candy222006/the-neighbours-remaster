@@ -404,3 +404,29 @@ No other shop or device action was migrated in this PR. No art, canon or Android
 No artwork, canon, Android packaging or device testing was touched. No manual browser playthrough is claimed.
 
 **Next exact task:** audit non-purchase service interactions (inspection, talk, seating, waiting and collection) and identify one bounded action that can use the shared engine without duplicating story flags, relationship state, order state or journal behavior. Keep connected-room navigation and clean/migrated-save manual playtesting on the roadmap; do not claim those have been completed.
+
+
+## Session update — 26 December 2026
+
+### Long-form story planning
+
+- Created draft PR [#41 — Plan the long-form Neighbours narrative campaign](https://github.com/candy222006/the-neighbours-remaster/pull/41).
+- Branch: `story/longform-campaign-architecture`.
+- Added `docs/LONGFORM-NARRATIVE-CAMPAIGN.md` (391 lines): campaign emotional spine; proposed Chapters Two–Seven; a detailed two-week Chapter Two concept; independent trajectories for the established ensemble; cross-character continuity and memory rules; honest playtime accounting; production gates and non-goals.
+- This is a production proposal only. It does not add playable runtime content, lock new canon or claim a 30–100 hour game already exists.
+- No assets were inspected, generated, changed or integrated. Asset-upload hold remains active. No Android packaging was started.
+
+### Narrative measurement discrepancy found
+
+`docs/NARRATIVE-EXPANSION-TRACKER.md` reports an older 142-beat / 7,947-total-word / 6,098-longest-route snapshot. The current `docs/CHAPTER-1-SCRIPT.md` separately reports approximately 23,170 words across branches and a 12,144-word longest route. These measurements conflict. Do not quote either as newly verified until a fresh route analysis is run against current executable story data. The tracker has been amended to preserve the historical snapshot and make reconciliation the next exact narrative task.
+
+### Current repository state at this handoff
+
+- Main: `16bac66ffb0e57cb30fdbbf9a808a281b30339d1`.
+- Latest main verification run: [51863438531](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51863438531), completed successfully.
+- PR #41 is open as a draft; its CI must be refreshed after the final documentation commits.
+- PR #26 (Ananya's six-room home) remains open and is reported non-mergeable against its older base; inspect/rebase/reconcile before relying on it. Do not inspect PR #1 while the asset hold is active.
+
+### Next exact task
+
+Run a reproducible Chapter One route audit from the current source/tests, reconcile the narrative tracker and script metrics, then inspect PR #26 in full and decide whether its home work can be safely rebased or should be rebuilt as a clean follow-up. After that, complete the outstanding clean/migrated-save family-call checks and begin Chapter Two script production from the new campaign proposal.
