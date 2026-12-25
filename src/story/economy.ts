@@ -97,23 +97,61 @@ export function recordIncome(state: EconomyState, amount: number, description: s
 export function recordExpense(
   state: EconomyState,
   amount: number,
-  description: string
-): { ok: true; state: EconomyState } | { ok: false; reason: 'invalid-amount' | 'insufficient-funds'; state: EconomyState } {
+  description: string,
+  inventoryAddition?: { itemId: string; quantity?: number }
+): { ok: true; state: EconomyState } | { ok: false; reason: 'invalid-amount' | 'insufficient-funds' | 'invalid-inventory' | 'invalid-state'; state: EconomyState } {
   if (!Number.isSafeInteger(amount) || amount <= 0 || !description.trim()) {
     return { ok: false, reason: 'invalid-amount', state };
   }
-  if (state.wallet < amount) return { ok: false, reason: 'insufficient-funds', state };
-  const wallet = state.wallet - amount;
+  const quantity = inventoryAddition?.quantity ?? 1;
+  if (inventoryAddition && (!inventoryAddition.itemId.trim() || !Number.isSafeInteger(quantity) || quantity < 1)) {
+    return { ok: false, reason: 'invalid-inventory', state };
+  }
+
+  const interaction = performInteraction(
+    {
+      id: 'economy-expense:' + description.trim().slice(0, 80),
+      kind: 'buy',
+      label: description.trim(),
+      moneyCost: amount,
+      effects: inventoryAddition
+        ? [{ inventory: { itemId: inventoryAddition.itemId, delta: quantity } }]
+        : [],
+      resultText: description.trim()
+    },
+    { flags: [] },
+    {
+      wallet: state.wallet,
+      timeUnits: 0,
+      inventory: state.inventory,
+      flags: [],
+      objectStates: {},
+      completedActions: []
+    }
+  );
+
+  if (!interaction.ok) {
+    return {
+      ok: false,
+      reason: interaction.reason === 'You do not have enough money.' ? 'insufficient-funds' : 'invalid-state',
+      state
+    };
+  }
+
   const transaction = {
     id: 'purchase-' + (state.transactions.length + 1),
     kind: 'purchase' as const,
     amount: -amount,
     description: description.trim().slice(0, 120),
-    balanceAfter: wallet
+    balanceAfter: interaction.state.wallet
   };
   return {
     ok: true,
-    state: { ...state, wallet, transactions: [...state.transactions, transaction].slice(-MAX_TRANSACTIONS) }
+    state: {
+      wallet: interaction.state.wallet,
+      inventory: interaction.state.inventory,
+      transactions: [...state.transactions, transaction].slice(-MAX_TRANSACTIONS)
+    }
   };
 }
 

@@ -979,19 +979,13 @@ function renderMarket(): void {
     buy.textContent = 'ADD TO BAG · ₹' + product.price;
     buy.disabled = state.economy.wallet < product.price;
     buy.addEventListener('click', () => {
-      const purchase = recordExpense(state.economy, product.price, product.name + ' at the morning market');
+      const purchase = recordExpense(state.economy, product.price, product.name + ' at the morning market', { itemId: product.id });
       if (!purchase.ok) {
         toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
         renderMarket();
         return;
       }
-      state.economy = {
-        ...purchase.state,
-        inventory: {
-          ...purchase.state.inventory,
-          [product.id]: (purchase.state.inventory[product.id] ?? 0) + 1
-        }
-      };
+      state.economy = purchase.state;
       state.history.push('Morning market — Bought ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Market purchase · ' + product.name, 'Added ' + product.name + ' to your bag for ₹' + product.price + '.');
       save(true);
@@ -1033,19 +1027,13 @@ function renderPharmacy(): void {
     buy.textContent = 'ADD TO BAG · ₹' + product.price;
     buy.disabled = state.economy.wallet < product.price;
     buy.addEventListener('click', () => {
-      const purchase = recordExpense(state.economy, product.price, product.name + ' at Sahana Pharmacy');
+      const purchase = recordExpense(state.economy, product.price, product.name + ' at Sahana Pharmacy', { itemId: product.id });
       if (!purchase.ok) {
         toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
         renderPharmacy();
         return;
       }
-      state.economy = {
-        ...purchase.state,
-        inventory: {
-          ...purchase.state.inventory,
-          [product.id]: (purchase.state.inventory[product.id] ?? 0) + 1
-        }
-      };
+      state.economy = purchase.state;
       state.history.push('Sahana Pharmacy — Bought ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Pharmacy · ' + product.name, 'Added ' + product.name + ' to your bag for ₹' + product.price + '.');
       save(true);
