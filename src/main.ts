@@ -13,6 +13,7 @@ import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-mot
 import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
+import { getFamilyCharacterArcEvent } from './story/arcs/family';
 import { getDailySocialExchange } from './world/social-dialogue';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
@@ -91,6 +92,10 @@ const peopleDirectory: { key: CharacterKey; name: string; role: string }[] = [
   { key: 'kabir-shetty', name: 'Kabir Shetty', role: 'Neighbour · School student' },
   { key: 'rohan-nayak', name: 'Rohan Nayak', role: 'Neighbour · College student' },
   { key: 'tara-nayak', name: 'Tara Nayak', role: 'Neighbour · College student' },
+  { key: 'lakshmi', name: 'Lakshmi Rao (Amma)', role: 'Mother · Homemaker' },
+  { key: 'raghav', name: 'Raghav Rao (Appa)', role: 'Father · Businessman' },
+  { key: 'nandini', name: 'Nandini Rao', role: 'Older sister · Family' },
+  { key: 'arjun', name: 'Arjun Rao', role: 'Older brother · Family business' },
   { key: 'ajja', name: 'Srinivasa Rao (Ajja)', role: 'Grandfather · Retired' },
   { key: 'ajji', name: 'Saraswathi Rao (Ajji)', role: 'Grandmother · Homemaker' }
 ];
@@ -100,8 +105,8 @@ const portraitAssets: Record<PortraitCharacterKey, string> = {
   devika: new URL('../art-bible/characters/devika.png', import.meta.url).href
 };
 const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 });
-const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
-const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], ajja: [], ajji: [] });
+const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), lakshmi: emptyStats(), raghav: emptyStats(), nandini: emptyStats(), arjun: emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
+const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
   version: 9, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
   relationships: emptyRelationships(), memories: emptyMemories(), flags: []
@@ -1393,6 +1398,10 @@ function restoreSave(raw: string): boolean {
         'kabir-shetty': relationshipFor('kabir-shetty'),
         'rohan-nayak': relationshipFor('rohan-nayak'),
         'tara-nayak': relationshipFor('tara-nayak'),
+        lakshmi: relationshipFor('lakshmi'),
+        raghav: relationshipFor('raghav'),
+        nandini: relationshipFor('nandini'),
+        arjun: relationshipFor('arjun'),
         ajja: relationshipFor('ajja'),
         ajji: relationshipFor('ajji')
       },
@@ -1404,6 +1413,10 @@ function restoreSave(raw: string): boolean {
         'kabir-shetty': memoriesFor('kabir-shetty'),
         'rohan-nayak': memoriesFor('rohan-nayak'),
         'tara-nayak': memoriesFor('tara-nayak'),
+        lakshmi: memoriesFor('lakshmi'),
+        raghav: memoriesFor('raghav'),
+        nandini: memoriesFor('nandini'),
+        arjun: memoriesFor('arjun'),
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
@@ -1812,6 +1825,7 @@ function startNewGameInSlot(id: string): void {
 }
 
 function relationshipLabel(key: CharacterKey): string {
+  if (key === 'lakshmi' || key === 'raghav' || key === 'nandini' || key === 'arjun') return 'Immediate family';
   const stats = state.relationships[key];
   if (stats.familiarity >= 5) return 'Growing familiar';
   if (stats.familiarity >= 2) return 'Recognise each other';
@@ -2848,6 +2862,19 @@ function openPersonalActivity(event: PersonalActivityEvent): void {
     button.className = 'choice-button';
     button.textContent = choice.label;
     button.addEventListener('click', () => {
+      if (event.id === 'family-call') {
+        const familyCharacter = choice.flag === 'personal-call-lakshmi' ? 'lakshmi'
+          : choice.flag === 'personal-call-nandini' ? 'nandini'
+          : null;
+        const familyArc = familyCharacter
+          ? getFamilyCharacterArcEvent(familyCharacter, state.flags, state.world.week)
+          : null;
+        if (familyArc) {
+          $('#personal-activity-modal').hidden = true;
+          openCharacterArc(familyArc);
+          return;
+        }
+      }
       choices.innerHTML = '';
       $('#personal-activity-text').textContent = event.text + '\n\n' + choice.response;
       const continueButton = document.createElement('button');

@@ -1175,7 +1175,12 @@ export const chapterOneStory: Story = {
       { label: 'Sit with Ajja and listen to the Sunday radio programme.', next: 'sunday-home-radio' },
       { label: 'Keep the morning to yourself and rest.', next: 'sunday-home-rest' },
       { label: 'Take a short walk and see who is around.', next: 'sunday-neighbour-walk' },
-      { label: 'Call home with Ajja and Ajji nearby.', next: 'sunday-family-video-call' }
+      { label: 'Call home with Ajja and Ajji nearby.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] }
     ]
   },
   'sunday-home-kitchen': {
@@ -1652,10 +1657,10 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     text: `The house is quieter after dinner. Ajji has gone to put away the last of the dishes, and Ajja is listening to the radio at a low volume. I sit near the window with my phone and scroll through the family chat. There are a few messages I have not answered, a photograph of something on the dining table and a reminder from Amma to call when I have time. I could send one message to everyone. Instead, I decide to call someone properly.`,
     choices: [
-      { label: 'Video call Nandini.', next: 'friday-call-nandini' },
-      { label: 'Call Arjun.', next: 'friday-call-arjun' },
-      { label: 'Video call Amma.', next: 'friday-call-amma' },
-      { label: 'Call Appa.', next: 'friday-call-appa' }
+      { label: 'Video call Nandini.', next: 'friday-call-nandini', effects: [{ character: 'nandini', memory: 'Candy and Nandini shared an individual Week One video call about the grandparents’ house and her weekend course.' }] },
+      { label: 'Call Arjun.', next: 'friday-call-arjun', effects: [{ character: 'arjun', memory: 'Candy and Arjun shared a short Week One call about the grandparents, the town and how Candy was settling in.' }] },
+      { label: 'Video call Amma.', next: 'friday-call-amma', effects: [{ character: 'lakshmi', memory: 'Candy and Lakshmi shared an individual Week One video call about home, her daily life and how Candy was settling in.' }] },
+      { label: 'Call Appa.', next: 'friday-call-appa', effects: [{ character: 'raghav', memory: 'Candy and Raghav shared a short Week One call about the grandparents and Candy’s time in town.' }] }
     ]
   },
 
