@@ -12,6 +12,19 @@ const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer
 const story = chapterOneStory;
 const ids = Object.keys(story);
 
+test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
+  const routes = [
+    ['sunday-ananya-personal', 'sunday-ananya-hobby'],
+    ['sunday-meera-personal', 'sunday-meera-private-archive'],
+    ['sunday-devika-personal', 'sunday-devika-reading']
+  ];
+  for (const [scene, target] of routes) {
+    assert.ok(story[scene].choices.some(choice => choice.next === target));
+    assert.equal(story[target].next, 'sunday-evening');
+    assert.ok(story[target].text.length > 400);
+  }
+});
+
 test('Monday and neighbour choices unlock specific Sunday callbacks', () => {
   assert.equal(story['arrival-coffee-chat'].choices.find(choice => choice.next === 'arrival-grandfather-memory').effects[0].flag, 'asked-ajjas-house-memory');
   assert.equal(story['arrival-kitchen'].choices.find(choice => choice.next === 'arrival-grandmother-memory').effects[0].flag, 'asked-ajjis-house-changes');
