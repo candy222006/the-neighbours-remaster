@@ -936,11 +936,15 @@ test('title and in-game menus expose functional navigation without replacing the
 });
 
 
-test('town map contains grounded first-week locations and maps the active story background', async () => {
-  const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+test('town map uses the shared grounded location registry and maps the active story background', async () => {
+  const [source, registry] = await Promise.all([
+    readFile(new URL('../src/main.ts', import.meta.url), 'utf8'),
+    readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8')
+  ]);
   for (const place of ['Grandparents’ home', 'Ravi Stores', 'The tea stall', 'Ananya’s garden', 'The green walking path', 'Town square', 'Morning market', 'The lakeside']) {
-    assert.ok(source.includes(place), 'missing map location: ' + place);
+    assert.ok(registry.includes(place), 'missing map location: ' + place);
   }
+  assert.match(source, /import \{ townLocations \} from '\.\/world\/places'/);
   assert.match(source, /function currentLocationId\(\): string/);
   assert.match(source, /townLocations\.find\(location => location\.backgrounds\.includes\(beat\.background\)\)/);
   assert.match(source, /id="map-button"/);
