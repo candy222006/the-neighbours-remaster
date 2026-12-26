@@ -37,7 +37,7 @@ export const chapterOneStory: Story = {
     speaker: 'Candy',
     background: 'veranda',
     next: 'grandfather',
-    text: 'ಅಜ್ಜಿ, ನಾನು ಬಂದೇ ಬಿಟ್ಟೆ. ಇಷ್ಟು ಟೆನ್ಷನ್ ಯಾಕೆ? (Ajji, I’m here now. Why all the tension?)'
+    text: 'ಅಜ್ಜಿ, ನಾನು ಬಂದೇ ಬಿಟ್ಟೆ. ಇಷ್ಟು ಟೆನ್ಷನ್ ಯಾಕೆ?'
   },
   grandfather: {
     speaker: 'Srinivasa',
@@ -58,7 +58,7 @@ export const chapterOneStory: Story = {
     speaker: 'Srinivasa',
     background: 'living-room',
     next: 'inside',
-    text: 'ಅದು ಇಲ್ಲಿ ಯಾವಾಗಲೂ ಇರುತ್ತೆ. ನಿಧಾನವಾಗಿ ಹೋಗಬೇಕು ಅಷ್ಟೇ. (That’s always the case here. You just have to take it slowly.) He folds his newspaper and steps aside.'
+    text: 'ಅದು ಇಲ್ಲಿ ಯಾವಾಗಲೂ ಇರುತ್ತೆ. ನಿಧಾನವಾಗಿ ಹೋಗಬೇಕು ಅಷ್ಟೇ. He folds his newspaper and steps aside.'
   },
   inside: {
     speaker: 'Narration',
@@ -85,7 +85,7 @@ export const chapterOneStory: Story = {
     speaker: 'Saraswathi',
     background: 'living-room',
     next: 'arrival-unpack',
-    text: 'ಅಯ್ಯೋ, ಮೊದಲು ಕಾಫಿನಾ? ಸರಿ, ಬಾ. (Oh, coffee first? Fine, come.) She laughs and reaches for the cups.'
+    text: 'ಅಯ್ಯೋ, ಮೊದಲು ಕಾಫಿನಾ? ಸರಿ, ಬಾ. She laughs and reaches for the cups.'
   },
   "arrival-unpack": {
     "speaker": "Narration",
@@ -350,7 +350,7 @@ export const chapterOneStory: Story = {
     speaker: 'Saraswathi',
     background: 'living-room',
     next: 'tuesday-lane',
-    text: 'ಸರಿ, ಆತುರ ಏನಿಲ್ಲ. ಹೊರಗೆ ಹೋಗುವಾಗ ಹೇಳು. (All right, no hurry. Tell me when you head out.) A little later, I decide to stretch my legs and take the list anyway.'
+    text: 'ಸರಿ, ಆತುರ ಏನಿಲ್ಲ. ಹೊರಗೆ ಹೋಗುವಾಗ ಹೇಳು. A little later, I decide to stretch my legs and take the list anyway.'
   },
   'tuesday-lane': {
     speaker: 'Narration',
@@ -372,7 +372,7 @@ export const chapterOneStory: Story = {
     speaker: 'Candy',
     background: 'shop',
     next: 'tuesday-shop-followup',
-    text: 'ನನಗೆ ಅಂಗಡಿ ಅಷ್ಟು ನೆನಪಿಲ್ಲ. ಆದರೆ ಬಿಸ್ಕತ್ ಮಾತ್ರ ಖಂಡಿತ ನೆನಪಿರುತ್ತೆ. (I don’t remember the shop very well. But I definitely remember the biscuits.) The shopkeeper laughs and points down the junction. “ಚಹಾ ಅಂಗಡಿ ಅಲ್ಲೇ ಇದೆ. ಕೆಟ್ಲಿ ಸದ್ದು ಕೇಳಿಸುತ್ತೆ.” (The tea stall is right there. You’ll hear the kettle.)'
+    text: 'ನನಗೆ ಅಂಗಡಿ ಅಷ್ಟು ನೆನಪಿಲ್ಲ. ಆದರೆ ಬಿಸ್ಕತ್ ಮಾತ್ರ ಖಂಡಿತ ನೆನಪಿರುತ್ತೆ. The shopkeeper laughs and points down the junction. “ಚಹಾ ಅಂಗಡಿ ಅಲ್ಲೇ ಇದೆ. ಕೆಟ್ಲಿ ಸದ್ದು ಕೇಳಿಸುತ್ತೆ.”'
   },
   'tuesday-tea': {
     speaker: 'Tea-stall owner',
@@ -389,7 +389,7 @@ export const chapterOneStory: Story = {
     background: 'tea-stall',
     effect: 'steam',
     next: 'tuesday-regulars-chat',
-    text: 'ಶ್ರೀನಿವಾಸರ ಮನೆಯ ಹುಡುಗನಾ? ಅಜ್ಜನಿಗೆ ನಮ್ಮ ನಮಸ್ಕಾರ ಹೇಳಪ್ಪ. (You’re from Srinivasa’s house? Give your grandfather our regards.) The two older men return to their Kannada argument about the road. “ನಿನ್ನ ಕಾಲದಲ್ಲಿ ಎಲ್ಲವೂ ಚೆನ್ನಾಗಿತ್ತಂತೆ!” “ಹೌದು, ನಿನ್ನ ಕಾಲದಲ್ಲಿ ಮಾತ್ರ ಗುಂಡಿಗಳೇ ಇರಲಿಲ್ಲ!” Their laughter follows me as I leave.'
+    text: 'ಶ್ರೀನಿವಾಸರ ಮನೆಯ ಹುಡುಗನಾ? ಅಜ್ಜನಿಗೆ ನಮ್ಮ ನಮಸ್ಕಾರ ಹೇಳಪ್ಪ. The two older men return to their Kannada argument about the road. “ನಿನ್ನ ಕಾಲದಲ್ಲಿ ಎಲ್ಲವೂ ಚೆನ್ನಾಗಿತ್ತಂತೆ!” “ಹೌದು, ನಿನ್ನ ಕಾಲದಲ್ಲಿ ಮಾತ್ರ ಗುಂಡಿಗಳೇ ಇರಲಿಲ್ಲ!” Their laughter follows me as I leave.'
   },
   'tuesday-ananya': {
     speaker: 'Ananya',
@@ -485,7 +485,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'LATE MORNING',
     next: 'wednesday-meera-work',
-    text: 'She lowers the camera and gives me an easy smile. “ಒಂದು ನಿಮಿಷ ಆಯ್ತಾ? ಸಾರಿ, ಬೆಳಕು ಬದಲಾಗ್ತಿತ್ತು.” (Was that a minute? Sorry, the light was changing.)'
+    text: 'She lowers the camera and gives me an easy smile. “ಒಂದು ನಿಮಿಷ ಆಯ್ತಾ? ಸಾರಿ, ಬೆಳಕು ಬದಲಾಗ್ತಿತ್ತು.”'
   },
   'wednesday-meera-intro': {
     speaker: 'Meera',
@@ -504,7 +504,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'LATE MORNING',
     next: 'wednesday-meera-photo-followup',
-    text: 'ಈ ಹೂವಿನ ಮೇಲೆ ಬೆಳಕು ಬೀಳೋ ರೀತಿ ಚೆನ್ನಾಗಿತ್ತು. ಸ್ವಲ್ಪ ಹೊತ್ತು ಮಾತ್ರ ಇರುತ್ತೆ. (The way the light falls on these flowers was lovely. It only lasts a little while.) She shows me the picture. It is mostly light and colour, with the flowers barely in focus.'
+    text: 'ಈ ಹೂವಿನ ಮೇಲೆ ಬೆಳಕು ಬೀಳೋ ರೀತಿ ಚೆನ್ನಾಗಿತ್ತು. ಸ್ವಲ್ಪ ಹೊತ್ತು ಮಾತ್ರ ಇರುತ್ತೆ. She shows me the picture. It is mostly light and colour, with the flowers barely in focus.'
   },
   'wednesday-meera-brief': {
     speaker: 'Meera',
@@ -520,7 +520,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'LATE MORNING',
     next: 'wednesday-meera-close-extra',
-    text: 'ನಿನ್ನ ಹೆಸರು? Candy? ಸರಿ, ನೆನಪಿಟ್ಟುಕೊಳ್ತೀನಿ. (Your name? Candy? All right, I’ll remember.) She checks the time on her phone. “ನಾನು ಹೋಗಬೇಕು. ಫೋಟೋ ಕಳಿಸಬೇಕು.” (I should go. I have to send these photos.) The conversation ends naturally, with no attempt to stretch it.'
+    text: 'ನಿನ್ನ ಹೆಸರು? Candy? ಸರಿ, ನೆನಪಿಟ್ಟುಕೊಳ್ತೀನಿ. She checks the time on her phone. “ನಾನು ಹೋಗಬೇಕು. ಫೋಟೋ ಕಳಿಸಬೇಕು.” The conversation ends naturally, with no attempt to stretch it.'
   },
   'wednesday-meera-missed': {
     speaker: 'Narration',
@@ -544,7 +544,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'WEDNESDAY',
     period: 'EVENING',
-    text: 'ಇವತ್ತು ಹೊರಗೆ ಹೋಗಿದ್ದೆಯಾ? ಏನಾದರೂ ಹೊಸದಾಗಿ ನೋಡಿದಿಯಾ? (You went out today? See anything new?)',
+    text: 'ಇವತ್ತು ಹೊರಗೆ ಹೋಗಿದ್ದೆಯಾ? ಏನಾದರೂ ಹೊಸದಾಗಿ ನೋಡಿದಿಯಾ?',
     choices: [
       { label: 'Tell him about Meera.', next: 'wednesday-evening-detail' },
       { label: 'Just say you explored a little.', next: 'wednesday-evening-quiet-extra' }
@@ -556,7 +556,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'EVENING',
     next: 'wednesday-end',
-    text: 'ಅವಳಾ? ಮೀರಾ ಒಳ್ಳೆಯ ಹುಡುಗಿ. ಯಾವಾಗಲೂ ಕ್ಯಾಮೆರಾ ಹಿಡ್ಕೊಂಡೇ ಓಡಾಡ್ತಿರ್ತಾಳೆ. (Her? Meera’s a good person. She’s always walking around with that camera.) He says it as a passing observation, not a biography.'
+    text: 'ಅವಳಾ? ಮೀರಾ ಒಳ್ಳೆಯ ಹುಡುಗಿ. ಯಾವಾಗಲೂ ಕ್ಯಾಮೆರಾ ಹಿಡ್ಕೊಂಡೇ ಓಡಾಡ್ತಿರ್ತಾಳೆ. He says it as a passing observation, not a biography.'
   },
   'wednesday-quiet': {
     speaker: 'Saraswathi',
@@ -564,7 +564,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'EVENING',
     next: 'wednesday-end',
-    text: 'ಚೆನ್ನಾಗಿದೆ. ನಿಧಾನವಾಗಿ ಊರು ಪರಿಚಯ ಆಗುತ್ತೆ. (That’s good. You’ll get to know the town gradually.) She asks whether I want coffee.'
+    text: 'ಚೆನ್ನಾಗಿದೆ. ನಿಧಾನವಾಗಿ ಊರು ಪರಿಚಯ ಆಗುತ್ತೆ. She asks whether I want coffee.'
   },
   'wednesday-end': {
     speaker: 'Narration',
@@ -647,7 +647,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'LATE MORNING',
-    text: 'ಅಯ್ಯೋ, ನನ್ನ ಫೈಲ್! Thank you. I was wondering where I’d put it. (Oh, my file!) She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.”',
+    text: 'ಅಯ್ಯೋ, ನನ್ನ ಫೈಲ್! Thank you. I was wondering where I’d put it. She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.”',
     choices: [
       { label: '“It looked important. I didn’t want the rain to get to it.”', next: 'thursday-devika-intro' },
       { label: '“ನಿಮ್ಮದು ಅಂತ ಅನಿಸಿತು. (I thought it was yours.)”', next: 'thursday-devika-intro' }
@@ -659,7 +659,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'LATE MORNING',
     next: 'thursday-devika-intro',
-    text: 'Thank you. ನಿಜವಾಗಿಯೂ ಉಪಕಾರ ಆಯ್ತು. (That was genuinely helpful.) She takes the folder, checks that the papers are still inside, and gives you a brief, appreciative nod.'
+    text: 'Thank you. ನಿಜವಾಗಿಯೂ ಉಪಕಾರ ಆಯ್ತು. She takes the folder, checks that the papers are still inside, and gives you a brief, appreciative nod.'
   },
   'thursday-devika-intro': {
     speaker: 'Devika',
@@ -677,7 +677,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'LATE MORNING',
-    text: 'ಸರಿ, Candy. ಮತ್ತೆ ಸಿಗೋಣ. (All right, Candy. See you around.) Her phone vibrates. She glances at the screen and exhales. “Work has found me even here. Enjoy the rest of your morning.”',
+    text: 'ಸರಿ, Candy. ಮತ್ತೆ ಸಿಗೋಣ. Her phone vibrates. She glances at the screen and exhales. “Work has found me even here. Enjoy the rest of your morning.”',
     choices: [
       { label: 'Wish her a good day and let her go.', next: 'thursday-devika-close' },
       { label: 'Ask what kind of work she does nearby.', next: 'thursday-devika-work', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika briefly explains her legal consulting work before returning to a deadline.' }] },
@@ -690,7 +690,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'LATE MORNING',
     next: 'thursday-devika-close',
-    text: 'That’s kind of you, but I’m all right. ಧನ್ಯವಾದ. (Thank you.) She gives a small smile, already composing a reply as she walks towards the parked scooters.'
+    text: 'That’s kind of you, but I’m all right. ಧನ್ಯವಾದ. She gives a small smile, already composing a reply as she walks towards the parked scooters.'
   },
   'thursday-devika-close': {
     speaker: 'Narration',
@@ -705,7 +705,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'THURSDAY',
     period: 'AFTERNOON',
-    text: 'ಎಲ್ಲಾ ತಂದೆಯಾ? ಮಳೆ ಜಾಸ್ತಿ ಆಯ್ತಾ? (Did you get everything? Was the rain heavy?)',
+    text: 'ಎಲ್ಲಾ ತಂದೆಯಾ? ಮಳೆ ಜಾಸ್ತಿ ಆಯ್ತಾ?',
     choices: [
       { label: 'Tell her about the brief delay in the rain.', next: 'thursday-rain-story' },
       { label: 'Mention returning someone’s folder.', next: 'thursday-devika-story' },
@@ -718,7 +718,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: "“ಮಳೆ ಬಂದರೆ ಸ್ವಲ್ಪ ಕಾಯಬೇಕು ಅಷ್ಟೇ. ಬಟ್ಟೆ ಒದ್ದೆ ಮಾಡ್ಕೊಂಡು ಬರೋದು ಬೇಡ.” (When it rains, you just wait a little. No need to come home drenched.) She checks the groceries and immediately notices the extra jaggery I have bought. “ಇದು ಯಾಕೆ ಎರಡು?” I explain that the shopkeeper said the smaller packet was not available. She turns it over and checks the weight. “He said that last month too.” She does not sound annoyed; she sounds like someone who has heard the same excuse from the same person for twenty years. She puts the packet away and asks whether I had to wait long in the market. I tell her about the rain and the delivery van blocking the road. “That is why I sent you before the afternoon. The market becomes a different place when everyone is trying to get home at once.” She gives me a towel for my damp sleeve, then returns to putting the groceries in their usual places."
+    text: "“ಮಳೆ ಬಂದರೆ ಸ್ವಲ್ಪ ಕಾಯಬೇಕು ಅಷ್ಟೇ. ಬಟ್ಟೆ ಒದ್ದೆ ಮಾಡ್ಕೊಂಡು ಬರೋದು ಬೇಡ.” She checks the groceries and immediately notices the extra jaggery I have bought. “ಇದು ಯಾಕೆ ಎರಡು?” I explain that the shopkeeper said the smaller packet was not available. She turns it over and checks the weight. “He said that last month too.” She does not sound annoyed; she sounds like someone who has heard the same excuse from the same person for twenty years. She puts the packet away and asks whether I had to wait long in the market. I tell her about the rain and the delivery van blocking the road. “That is why I sent you before the afternoon. The market becomes a different place when everyone is trying to get home at once.” She gives me a towel for my damp sleeve, then returns to putting the groceries in their usual places."
   },
   'thursday-devika-story': {
     speaker: 'Srinivasa',
@@ -726,7 +726,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: 'ದೇವಿಕಾ ಮೆನನ್ ಅಲ್ವಾ? ಕೆಲಸದಲ್ಲಿ ತುಂಬಾ ಕಟ್ಟುನಿಟ್ಟು, ಆದರೆ ಒಳ್ಳೆಯವರು. (Devika Menon, is it? Very particular about her work, but a good person.) He returns to his newspaper before the comment can become a full explanation.'
+    text: 'ದೇವಿಕಾ ಮೆನನ್ ಅಲ್ವಾ? ಕೆಲಸದಲ್ಲಿ ತುಂಬಾ ಕಟ್ಟುನಿಟ್ಟು, ಆದರೆ ಒಳ್ಳೆಯವರು. He returns to his newspaper before the comment can become a full explanation.'
   },
   'thursday-quiet': {
     speaker: 'Saraswathi',
@@ -734,7 +734,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: 'ಸರಿ, ಮೊದಲು ಕೈ ತೊಳೆದು ಬಾ. ಕಾಫಿ ಮಾಡ್ತೀನಿ. (All right, wash your hands first. I’ll make coffee.) The familiar rhythm of the house resumes around the kitchen.'
+    text: 'ಸರಿ, ಮೊದಲು ಕೈ ತೊಳೆದು ಬಾ. ಕಾಫಿ ಮಾಡ್ತೀನಿ. The familiar rhythm of the house resumes around the kitchen.'
   },
   'thursday-end': {
     speaker: 'Narration',
@@ -763,7 +763,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'MORNING',
     next: 'friday-noticeboard',
-    text: "“ಓದಲು ಪುಸ್ತಕ ಬೇಕಾ, ಇಲ್ಲಾ ನನ್ನ ಪೇಪರ್ ಓದ್ತೀಯಾ? ಎರಡೂ ಸ್ವಲ್ಪ ಬೋರ್ ಆಗಬಹುದು.” (Want a book, or will you read my newspaper? Both might be a little boring.) He shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline. Ajja reads the local page first, then the sports section, then returns to the same paragraph as if it has changed while he was away. I find an article about a road closure and ask whether it affects the market route. He says it should not, unless the workers leave the barriers in the wrong place again. When I ask whether he always reads the paper in this order, he says the order depends on how irritating the headlines are. Ajji calls from the kitchen to ask whether either of us wants coffee. Ajja answers yes before I can decide. He folds the paper carefully and says, “See? This is why reading at home is better. Someone eventually brings coffee.”"
+    text: "“ಓದಲು ಪುಸ್ತಕ ಬೇಕಾ, ಇಲ್ಲಾ ನನ್ನ ಪೇಪರ್ ಓದ್ತೀಯಾ? ಎರಡೂ ಸ್ವಲ್ಪ ಬೋರ್ ಆಗಬಹುದು.” He shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline. Ajja reads the local page first, then the sports section, then returns to the same paragraph as if it has changed while he was away. I find an article about a road closure and ask whether it affects the market route. He says it should not, unless the workers leave the barriers in the wrong place again. When I ask whether he always reads the paper in this order, he says the order depends on how irritating the headlines are. Ajji calls from the kitchen to ask whether either of us wants coffee. Ajja answers yes before I can decide. He folds the paper carefully and says, “See? This is why reading at home is better. Someone eventually brings coffee.”"
   },
   'friday-garden': {
     speaker: 'Saraswathi',
@@ -771,7 +771,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'MORNING',
     next: 'friday-garden-ananya',
-    text: 'ಆ ಕುಂಡಿಗೆ ಸ್ವಲ್ಪ ನೀರು ಹಾಕು. ಜಾಸ್ತಿ ಬೇಡ, ಬೇರು ಕೊಳೆಯುತ್ತೆ. (Give that pot a little water. Not too much, or the roots will rot.) She shows me which plants need attention and which ones are fine. The work is simple, and she talks as she goes—about a neighbour’s new plant, the rain, and a shop that has changed owners.'
+    text: 'ಆ ಕುಂಡಿಗೆ ಸ್ವಲ್ಪ ನೀರು ಹಾಕು. ಜಾಸ್ತಿ ಬೇಡ, ಬೇರು ಕೊಳೆಯುತ್ತೆ. She shows me which plants need attention and which ones are fine. The work is simple, and she talks as she goes—about a neighbour’s new plant, the rain, and a shop that has changed owners.'
   },
   'friday-path': {
     speaker: 'Narration',
@@ -827,7 +827,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'EVENING',
-    text: 'ನೋಟಿಸ್ ನೋಡಿದಿಯಾ? ನಾಳೆ ಹೋಗೋಣ ಅಂತ ಯೋಚನೆ ಇದೆಯಾ? (Did you see the notice? Thinking of going tomorrow?)',
+    text: 'ನೋಟಿಸ್ ನೋಡಿದಿಯಾ? ನಾಳೆ ಹೋಗೋಣ ಅಂತ ಯೋಚನೆ ಇದೆಯಾ?',
     choices: [
       { label: '“I’ll go for a while. Could be nice.”', next: 'friday-prepare', effects: [{ flag: 'saturday-plan-accepted' }] },
       { label: '“Maybe. I’ll decide in the morning.”', next: 'friday-undecided', effects: [{ flag: 'saturday-plan-undecided' }] },
@@ -840,7 +840,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'EVENING',
     next: 'friday-gloves',
-    text: 'ಸರಿ. ಹಳೆಯ ಗ್ಲೌವ್ಸ್ ಎಲ್ಲಿವೆ ಅಂತ ನೋಡ್ತೀನಿ. ಚಹಾ ಕುಡಿದು ಬಾ, ಆಮೇಲೆ ತೋರಿಸ್ತೀನಿ. (All right. I’ll find the old gloves. Come have tea, and I’ll show you where they are.) She says it casually, already thinking about what needs to be done at home.'
+    text: 'ಸರಿ. ಹಳೆಯ ಗ್ಲೌವ್ಸ್ ಎಲ್ಲಿವೆ ಅಂತ ನೋಡ್ತೀನಿ. ಚಹಾ ಕುಡಿದು ಬಾ, ಆಮೇಲೆ ತೋರಿಸ್ತೀನಿ. She says it casually, already thinking about what needs to be done at home.'
   },
   'friday-undecided': {
     speaker: 'Srinivasa',
@@ -848,7 +848,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'EVENING',
     next: 'friday-end',
-    text: 'ಪರವಾಗಿಲ್ಲ. ಬೆಳಗ್ಗೆ ನೋಡೋಣ. ಹೋಗಲೇಬೇಕು ಅಂತ ಏನಿಲ್ಲ. (That’s fine. We’ll see in the morning. It’s not compulsory.) He returns to his newspaper, leaving the decision where it belongs—with me.'
+    text: 'ಪರವಾಗಿಲ್ಲ. ಬೆಳಗ್ಗೆ ನೋಡೋಣ. ಹೋಗಲೇಬೇಕು ಅಂತ ಏನಿಲ್ಲ. He returns to his newspaper, leaving the decision where it belongs—with me.'
   },
   'friday-decline': {
     speaker: 'Saraswathi',
@@ -856,7 +856,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'EVENING',
     next: 'friday-end',
-    text: 'ಸರಿ ಕಣೋ. ಮನಸ್ಸಿಲ್ಲ ಅಂದ್ರೆ ಬೇಡ. ನಾನು ಮತ್ತು ಅಜ್ಜ ಹೋಗಿ ಬರುತ್ತೇವೆ. (All right. If you don’t feel like it, you don’t have to. Your grandfather and I will go.) She asks whether I want coffee, as if the subject is settled.'
+    text: 'ಸರಿ ಕಣೋ. ಮನಸ್ಸಿಲ್ಲ ಅಂದ್ರೆ ಬೇಡ. ನಾನು ಮತ್ತು ಅಜ್ಜ ಹೋಗಿ ಬರುತ್ತೇವೆ. She asks whether I want coffee, as if the subject is settled.'
   },
   'friday-end': {
     speaker: 'Narration',
@@ -914,7 +914,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-arrival',
-    text: 'ಈ ಚಿಕ್ಕ ಡಬ್ಬಿಯಲ್ಲಿ ನೀರು, ಇನ್ನೊಂದರಲ್ಲಿ ಬಿಸ್ಕತ್. ಗ್ಲೌವ್ಸ್ ಮರೆತ್ಬೇಡ. (Water in this small container, biscuits in the other. Don’t forget the gloves.) We pack a few practical things. She adds extra cups, then removes half of them after deciding someone else will bring cups.'
+    text: 'ಈ ಚಿಕ್ಕ ಡಬ್ಬಿಯಲ್ಲಿ ನೀರು, ಇನ್ನೊಂದರಲ್ಲಿ ಬಿಸ್ಕತ್. ಗ್ಲೌವ್ಸ್ ಮರೆತ್ಬೇಡ. We pack a few practical things. She adds extra cups, then removes half of them after deciding someone else will bring cups.'
   },
   'saturday-home': {
     speaker: 'Narration',
@@ -1032,7 +1032,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: 'ಸ್ವಲ್ಪ ಹಿಂದೆ ನಿಲ್ಲು, ಬೆಳಕು ಚೆನ್ನಾಗಿದೆ. (Stand a little further back; the light is good.) She takes a photograph of the volunteers at work, then shows me how the same corner looked in an older picture. “It used to be almost hidden by weeds. This will look different by next month.”',
+    text: 'ಸ್ವಲ್ಪ ಹಿಂದೆ ನಿಲ್ಲು, ಬೆಳಕು ಚೆನ್ನಾಗಿದೆ. She takes a photograph of the volunteers at work, then shows me how the same corner looked in an older picture. “It used to be almost hidden by weeds. This will look different by next month.”',
     choices: [
       { label: 'Continue the task with Meera.', next: 'saturday-team' },
       { label: 'Stay for a more personal conversation.', next: 'saturday-meera-personal' }
@@ -1098,7 +1098,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'AFTERNOON',
     next: 'saturday-chat-meera',
-    text: 'ಮುಂದಿನ ತಿಂಗಳು ಮತ್ತೆ ಮಾಡೋಣ ಅಂತ ಮಾತಾಡ್ತಿದ್ದಾರೆ. (They’re talking about doing this again next month.) Meera says the corner needs more colour. Devika points out that someone will have to water the plants after the first week. “That,” Ananya says, “is how every good idea becomes a committee.” A few people laugh.'
+    text: 'ಮುಂದಿನ ತಿಂಗಳು ಮತ್ತೆ ಮಾಡೋಣ ಅಂತ ಮಾತಾಡ್ತಿದ್ದಾರೆ. Meera says the corner needs more colour. Devika points out that someone will have to water the plants after the first week. “That,” Ananya says, “is how every good idea becomes a committee.” A few people laugh.'
   },
   'saturday-quiet': {
     speaker: 'Narration',
@@ -1137,7 +1137,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'LATE MORNING',
     next: 'sunday-family-chat',
-    text: 'ಬಾ, ನಿಧಾನವಾಗಿ ನಡೆಯೋಣ. ಇಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಕಡಿಮೆ. (Come, let’s walk slowly. There are fewer people here in the morning.) He points out a bend where the water widens. Saraswathi has brought a small packet of snacks, naturally.'
+    text: 'ಬಾ, ನಿಧಾನವಾಗಿ ನಡೆಯೋಣ. ಇಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಕಡಿಮೆ. He points out a bend where the water widens. Saraswathi has brought a small packet of snacks, naturally.'
   },
   'sunday-family-chat': {
     locationId: 'lake',
@@ -1169,7 +1169,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'SUNDAY',
     period: 'LATE MORNING',
-    text: 'ಸರಿ, ಆರಾಮಾಗಿ ಇರು. ಮಧ್ಯಾಹ್ನ ಏನಾದರೂ ಬೇಕಾದರೆ ಹೇಳು. (All right, take it easy. Tell me if you need anything for lunch.) She returns to the kitchen. The house moves through its Sunday rhythm: a little cleaning, a radio programme, and the sound of someone watering the plants.',
+    text: 'ಸರಿ, ಆರಾಮಾಗಿ ಇರು. ಮಧ್ಯಾಹ್ನ ಏನಾದರೂ ಬೇಕಾದರೆ ಹೇಳು. She returns to the kitchen. The house moves through its Sunday rhythm: a little cleaning, a radio programme, and the sound of someone watering the plants.',
     choices: [
       { label: 'Join Ajji in the kitchen and help with lunch.', next: 'sunday-home-kitchen' },
       { label: 'Sit with Ajja and listen to the Sunday radio programme.', next: 'sunday-home-radio' },
@@ -1303,7 +1303,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: 'ಅದೂ ಮುಖ್ಯ. ಯಾವಾಗಲೂ ಏನಾದರೂ ಮಾಡ್ತಿರಬೇಕು ಅಂತಿಲ್ಲ. (That matters too. You don’t always have to be doing something.) He folds the newspaper and settles back into his chair.'
+    text: 'ಅದೂ ಮುಖ್ಯ. ಯಾವಾಗಲೂ ಏನಾದರೂ ಮಾಡ್ತಿರಬೇಕು ಅಂತಿಲ್ಲ. He folds the newspaper and settles back into his chair.'
   },
   'sunday-close-town': {
     speaker: 'Srinivasa',
@@ -1311,7 +1311,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: 'ಹೌದು, ಇನ್ನೂ ತುಂಬಾ ಇದೆ. ಮುಂದಿನ ವಾರ ನೋಡೋಣ. (There’s plenty more, yes. We’ll see next week.) He points towards the road beyond the gate. “ಒಂದು ಊರು ಅಂದ್ರೆ ಅಂಗಡಿಗಳ ಪಟ್ಟಿ ಮಾತ್ರ ಅಲ್ಲ. ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡು.” (A town is more than a list of shops. Give it a little time.)'
+    text: 'ಹೌದು, ಇನ್ನೂ ತುಂಬಾ ಇದೆ. ಮುಂದಿನ ವಾರ ನೋಡೋಣ. He points towards the road beyond the gate. “ಒಂದು ಊರು ಅಂದ್ರೆ ಅಂಗಡಿಗಳ ಪಟ್ಟಿ ಮಾತ್ರ ಅಲ್ಲ. ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡು.” (A town is more than a list of shops. Give it a little time.)'
   },
   "thursday-market-chat": {
     "speaker": "Shopkeeper",
