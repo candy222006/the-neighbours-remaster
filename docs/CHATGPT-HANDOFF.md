@@ -1,3 +1,16 @@
+## Current handoff override — 26 December 2026 (Wednesday screenplay/runtime reconciliation)
+
+- **Open PR #113:** [Reconcile Wednesday screenplay with executable routes](https://github.com/candy222006/the-neighbours-remaster/pull/113). Documentation-only; use the PR for the current head SHA and CI status.
+- Added a W01–W04 crosswalk to `docs/CHAPTER-1-SCRIPT.md`, checked against `src/story/chapter-1.ts`. It records the path/square/directions routes, Meera's optional green-path first meeting, the missed-meeting path, deeper work/personal-photo conversation, flag-gated evening recap and later homecoming.
+- Explicitly marks the first-pass veranda introduction, Wednesday café branch, automatic camera-bag departure and Ananya cameo as not part of current Wednesday runtime. No runtime or test files changed.
+- Existing coverage reviewed: `tests/story.test.mjs` checks the town-square return to the green path; `tests/chapter-one-missed-encounters.test.mjs` checks the Meera-specific evening gate and route-neutral recap.
+- **Merged PR #112:** Thursday H01–H05 screenplay/runtime crosswalk, merge commit `9c9e85784f460dce8fbb5a91e91e431bdb035aac`; exact PR-head CI run #51978289721 passed. Post-merge main run #51978405551 was in progress at last check; refresh before claiming its result.
+- **Merged PR #111:** Friday F01–F04 screenplay/runtime crosswalk, merge commit `de0f92281be6a955aa945bdb271e0f986498140e`; exact PR-head CI run #51978049344 and post-merge main run #51978176703 passed.
+- **Merged PR #110:** Saturday S01–S05 screenplay/runtime crosswalk, merge commit `4fc37d9d9ce8e4a2eb23b9600cdac031848af44a`; exact PR-head CI run #51977780985 and post-merge main run #51977906576 passed.
+- **Merged PR #109:** Sunday U01–U05 screenplay/runtime crosswalk, merge commit `90553981652458e2e5eb3f86499664fbf5574e4b`; exact PR-head CI run #51977472538 and post-merge main run #51977586711 passed.
+- **Next:** continue chronological screenplay reconciliation with Tuesday, then Monday. Keep runtime changes separate from documentation corrections and add regression tests only where existing coverage does not prove the behaviour.
+- Asset-upload hold remains active; no artwork inspected or modified. No interim playtest or Android packaging.
+
 ## Current handoff override — 26 December 2026 (Thursday screenplay/runtime reconciliation)
 
 - **Open PR #112:** [Reconcile Thursday screenplay with executable routes](https://github.com/candy222006/the-neighbours-remaster/pull/112). Documentation-only; use the PR for the current head SHA and CI status.
