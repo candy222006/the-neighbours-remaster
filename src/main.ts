@@ -14,6 +14,7 @@ import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
 import { getFamilyCallArcEvent } from './story/arcs/family';
+import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
@@ -215,7 +216,9 @@ const phoneMessages: PhoneMessage[] = [
   { id: 'meera-photo-update', sender: 'Meera Iyer', day: 'WEDNESDAY', requiresFlag: 'asked-meera-about-photography', body: 'Tiny update: got the rain-on-leaves shot in the end. ಬೆಳಕು finally cooperated.' },
   { id: 'devika-noticeboard', sender: 'Devika Menon', day: 'THURSDAY', requiresFlag: 'returned-devika-folder', body: 'For anyone heading to the square: the noticeboard has the revised water-supply schedule. Please use the latest sheet, not the old photo circulating here.' }
 ];
-const phoneContacts = [
+const phoneContacts: { id: string; name: string; role: string; flag: string; family?: boolean }[] = [
+  { id: 'lakshmi', name: 'Lakshmi · Amma', role: 'Immediate family · Mother', flag: '', family: true },
+  { id: 'nandini', name: 'Nandini · Akka', role: 'Immediate family · Older sister', flag: '', family: true },
   { id: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer', flag: 'met-ananya' },
   { id: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer', flag: 'met-meera' },
   { id: 'devika', name: 'Devika Menon', role: 'Neighbour · Legal consultant', flag: 'returned-devika-folder' }
@@ -260,7 +263,8 @@ function updatePhoneBadge(): void {
   const unreadGroup = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
   const unreadPrivate = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
   const unseenPosts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
-  const unread = unreadGroup + unreadPrivate + unseenPosts;
+  const unreadFamily = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => !state.readMessages.includes(message.id)).length;
+  const unread = unreadGroup + unreadPrivate + unseenPosts + unreadFamily;
   const badge = $('#phone-unread');
   badge.hidden = unread === 0;
   badge.textContent = unread > 9 ? '9+' : String(unread);
@@ -361,9 +365,116 @@ function renderPhone(): void {
   }
   updatePhoneBadge();
 }
+function openFamilyCall(character: FamilyCheckInCharacter): void {
+  const activity = getPersonalActivityEvent('family-call');
+  if (!activity) return;
+  const flag = character === 'lakshmi' ? 'personal-call-lakshmi' : 'personal-call-nandini';
+  const baseChoice = activity.choices.find(choice => choice.flag === flag);
+  if (!baseChoice) return;
+  const latest = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => message.character === character).at(-1);
+  const isAmma = character === 'lakshmi';
+  const event: PersonalActivityEvent = {
+    ...activity,
+    title: isAmma ? 'A call with Amma' : 'A call with Akka',
+    text: isAmma
+      ? 'You call Amma. She answers after the second ring, and the familiar rhythm settles in almost immediately. She has been going about her day, but she makes time to hear your voice. ' + (latest?.prompt ?? 'She asks how you are settling in.')
+      : 'You call Nandini. She answers with a half-finished thought, then laughs and starts again. There is no formal reason for the call; you are both simply making room for each other in the day. ' + (latest?.prompt ?? 'She asks what you have been doing.')
+    ,
+    choices: latest
+      ? latest.replies.map(reply => ({ label: reply.label, response: reply.response, flag }))
+      : [baseChoice]
+  };
+  openPersonalActivity(event);
+}
+
+function appendFamilyCheckIn(parent: HTMLElement, message: FamilyCheckIn): void {
+  const entry = document.createElement('section');
+  entry.className = 'phone-family-checkin';
+  const meta = document.createElement('small');
+  meta.className = 'phone-family-checkin-meta';
+  meta.textContent = 'WEEK ' + message.week + ' · ' + message.weekday;
+  const incoming = document.createElement('p');
+  incoming.className = 'phone-bubble phone-bubble-incoming';
+  incoming.textContent = message.prompt;
+  entry.append(meta, incoming);
+  const savedReply = message.replies.find(reply => state.flags.includes('phone-family-replied:' + message.id + ':' + reply.id));
+  if (savedReply) {
+    const outgoing = document.createElement('p');
+    outgoing.className = 'phone-bubble phone-bubble-outgoing';
+    outgoing.textContent = savedReply.label;
+    const response = document.createElement('p');
+    response.className = 'phone-thread-response';
+    response.textContent = message.name + ': ' + savedReply.response;
+    entry.append(outgoing, response);
+  } else {
+    const choices = document.createElement('div');
+    choices.className = 'phone-reply-choices';
+    for (const reply of message.replies) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = reply.label;
+      button.addEventListener('click', () => {
+        const flag = 'phone-family-replied:' + message.id + ':' + reply.id;
+        if (!state.flags.includes(flag)) state.flags.push(flag);
+        if (!state.readMessages.includes(message.id)) state.readMessages.push(message.id);
+        state.history.push('Phone — replied to ' + message.name + ': ' + reply.label);
+        state.history.push(message.name + ': ' + reply.response);
+        recordJournalEntry('people', 'Message with ' + message.name, reply.response, flag);
+        save(true);
+        renderPhone();
+      });
+      choices.append(button);
+    }
+    entry.append(choices);
+  }
+  parent.append(entry);
+}
+
+function renderFamilyPhoneThreads(container: HTMLElement): void {
+  const messages = getFamilyCheckIns(getObjectiveDayIndex());
+  const unread = messages.filter(message => !state.readMessages.includes(message.id));
+  if (unread.length) {
+    state.readMessages = [...new Set([...state.readMessages, ...unread.map(message => message.id)])].slice(-100);
+    save(true);
+  }
+  for (const character of ['lakshmi', 'nandini'] as const) {
+    const conversation = messages.filter(message => message.character === character);
+    const card = document.createElement('article');
+    card.className = 'phone-private-thread phone-family-thread';
+    const heading = document.createElement('header');
+    const name = document.createElement('strong');
+    name.textContent = character === 'lakshmi' ? 'Lakshmi · Amma' : 'Nandini · Akka';
+    const day = document.createElement('span');
+    day.textContent = conversation.length + (conversation.length === 1 ? ' DAY' : ' DAYS');
+    heading.append(name, day);
+    card.append(heading);
+    const earlier = conversation.slice(0, -7);
+    const recent = conversation.slice(-7);
+    if (earlier.length) {
+      const details = document.createElement('details');
+      details.className = 'phone-family-archive';
+      const summary = document.createElement('summary');
+      summary.textContent = 'EARLIER MESSAGES · ' + earlier.length;
+      const archive = document.createElement('div');
+      for (const message of earlier) appendFamilyCheckIn(archive, message);
+      details.append(summary, archive);
+      card.append(details);
+    }
+    for (const message of recent) appendFamilyCheckIn(card, message);
+    const call = document.createElement('button');
+    call.type = 'button';
+    call.className = 'phone-family-call';
+    call.textContent = character === 'lakshmi' ? 'CALL AMMA' : 'CALL AKKA';
+    call.addEventListener('click', () => openFamilyCall(character));
+    card.append(call);
+    container.append(card);
+  }
+}
+
 function renderPrivatePhoneThreads(): void {
   const container = $('#phone-private-threads');
   container.innerHTML = '';
+  renderFamilyPhoneThreads(container);
   const available = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag));
   let markedRead = false;
   for (const thread of available) {
@@ -664,6 +775,11 @@ function renderPhoneNotifications(): void {
       notifications.push({ title: 'Private message · ' + thread.name, detail: thread.prompt, tab: 'private' });
     }
   }
+  for (const message of getFamilyCheckIns(getObjectiveDayIndex())) {
+    if (!state.readMessages.includes(message.id)) {
+      notifications.push({ title: 'Family · ' + message.name + ' · ' + message.weekday, detail: message.prompt, tab: 'private' });
+    }
+  }
   for (const post of neighbourhoodPosts) {
     if (state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)) {
       notifications.push({ title: 'New neighbourhood post · ' + post.author, detail: post.body, tab: 'feed' });
@@ -809,7 +925,7 @@ function renderPhonePlans(): void {
 function renderPhoneContacts(): void {
   const contacts = $('#phone-contact-list');
   contacts.innerHTML = '';
-  const known = phoneContacts.filter(contact => state.flags.includes(contact.flag));
+  const known = phoneContacts.filter(contact => contact.family || state.flags.includes(contact.flag));
   if (!known.length) {
     const empty = document.createElement('p');
     empty.className = 'phone-empty';
@@ -2883,10 +2999,11 @@ function openPersonalActivity(event: PersonalActivityEvent): void {
         if (!state.flags.includes(choice.flag)) state.flags.push(choice.flag);
         if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
         recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
-        state.world = advanceWorldTime(state.world);
+        if (state.mode === 'free-roam') state.world = advanceWorldTime(state.world);
         $('#personal-activity-modal').hidden = true;
         save(true);
-        renderDailyLife();
+        if (state.mode === 'free-roam') renderDailyLife();
+        else updatePhoneBadge();
       });
       choices.append(continueButton);
     });
@@ -2928,10 +3045,11 @@ function openCharacterArc(event: CharacterArcEvent): void {
           const outcomeMemory = 'Ananya Chapter One outcome: ' + (event.ending ?? 'cordial') + '. Key choices are preserved in the chapter flags.';
           if (!state.memories.ananya.includes(outcomeMemory)) state.memories.ananya.push(outcomeMemory);
         }
-        state.world = advanceWorldTime(state.world);
+        if (state.mode === 'free-roam') state.world = advanceWorldTime(state.world);
         $('#character-arc-modal').hidden = true;
         save(true);
-        renderDailyLife();
+        if (state.mode === 'free-roam') renderDailyLife();
+        else updatePhoneBadge();
         if (activeNeighbourVisit) renderNeighbourHomeExploration();
         else if (!$('#home-exploration-modal').hidden) renderHomeExploration();
       });
