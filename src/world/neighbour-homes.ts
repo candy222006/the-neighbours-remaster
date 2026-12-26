@@ -598,6 +598,7 @@ export function canEnterNeighbourRoom(
 export function validateNeighbourHomes(homes: NeighbourHome[] = NEIGHBOUR_HOMES): string[] {
   const errors: string[] = [];
   const homeIds = new Set<string>();
+  const storyFlags = new Set<string>();
 
   for (const home of homes) {
     if (homeIds.has(home.id)) errors.push(`Duplicate home id: ${home.id}`);
@@ -617,6 +618,21 @@ export function validateNeighbourHomes(homes: NeighbourHome[] = NEIGHBOUR_HOMES)
         if (hotspotIds.has(qualifiedId)) errors.push(`${home.id}: duplicate hotspot ${qualifiedId}`);
         hotspotIds.add(qualifiedId);
         if (hotspot.actions.length === 0) errors.push(`${home.id}: hotspot ${qualifiedId} has no action`);
+        for (const [action, response] of Object.entries(hotspot.actionResponses ?? {})) {
+          if (!hotspot.actions.includes(action as NeighbourHomeAction)) {
+            errors.push(`${home.id}: hotspot ${qualifiedId} has a response for unavailable action ${action}`);
+          }
+          if (typeof response !== 'string' || response.trim().length < 20) {
+            errors.push(`${home.id}: hotspot ${qualifiedId} has an empty or too-short ${action} response`);
+          }
+          if (response.includes('{resident}') && action !== 'knock') {
+            errors.push(`${home.id}: hotspot ${qualifiedId} uses the resident placeholder outside a knock response`);
+          }
+        }
+        if (hotspot.storyFlag) {
+          if (storyFlags.has(hotspot.storyFlag)) errors.push(`${home.id}: duplicate hotspot story flag ${hotspot.storyFlag}`);
+          storyFlags.add(hotspot.storyFlag);
+        }
       }
     }
 
