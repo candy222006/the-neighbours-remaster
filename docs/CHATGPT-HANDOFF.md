@@ -1,3 +1,13 @@
+## Current handoff override — 27 December 2026 (Devika C2-11 exception scene)
+
+- **Latest merged main:** `84012e79bb809d93159ea32a26088e9af0cca030`. PR #159 merged Isha's C2-10 print-size design scene. Exact-head CI #52024098974 passed all 374 tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI has not yet returned a run; do not claim separate post-merge verification.
+- **Current implementation branch:** `story/chapter-two-devika-exception-v2`, based on the latest merged main. C2-11 is implemented in `src/story/arcs/devika.ts`, registered in `src/story/arcs/index.ts`, and its three outcomes feed `src/story/arcs/shared-space.ts`. New regression suite: `tests/chapter-two-devika-exception.test.mjs`.
+- **C2-11 contract:** optional Thursday evening at Devika's home from world week three onward, only after `c2-devika-agreement-complete`. This preserves C2-06 priority: if C2-06 is not completed, its existing event remains available; C2-11 appears in a later Thursday window. The three outcomes cover essential checks during absences, task-based swapping, and a small voluntary rota. Only the selected outcome is carried into C2-12's shared-space trial.
+- **Verification:** exact-head CI for this branch is pending. Do not claim the new scene is verified or merged until CI passes and the PR is merged.
+- **Chapter Two status:** C2-01 through C2-10 and C2-12 have runtime implementations; C2-11 is on this branch. C2-13 callbacks and C2-14 date-boundary close remain to be implemented. The 5–6-hour story duration remains an approved target, not measured playtime.
+- **Mira collaboration:** Mira owns draft PR #153; audio implementation remains paused and unmerged. I asked her to prepare a research-only, isolated PR/document on deterministic ambient NPC social simulation. She must not edit shared runtime files, current story files or the active handoff/roadmap. Await her repository update and coordinate through PR comments/documents; the user is no longer the messenger.
+- **Deferred:** camera staging, full character-art integration/cinematic overhaul and Android packaging. No interim playthrough; first full player experience remains reserved for the completed Android build.
+
 ## Current handoff override — 27 December 2026 (Isha Chapter Two print-size scene)
 
 - **Latest merged main:** `cf2891a7da84292c311126ce819ce78b76a61f3e`. PR #158, Tara's C2-09 rehearsal-communication scene, is merged with a merge commit. Exact-head PR CI #52020751592 completed successfully. Post-merge main CI has not yet returned a run; do not claim it passed.
