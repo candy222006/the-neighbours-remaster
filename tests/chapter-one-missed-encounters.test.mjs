@@ -84,3 +84,24 @@ test('the first proper Meera and Devika introductions record meeting flags regar
   assert.ok(chapterOneStory['wednesday-meera-intro'].choices.every(choice => choice.next));
   assert.ok(chapterOneStory['thursday-devika-intro'].choices.every(choice => choice.next));
 });
+
+
+test('Saturday evening reflections remain coherent whether Candy attended the gathering or stayed home', () => {
+  const home = chapterOneStory['saturday-evening-home'].text;
+  const neighbourReflection = chapterOneStory['saturday-evening-neighbours'].text;
+  assert.match(home, /Ajja and Ajji fill in the details from the morning/);
+  assert.match(home, /whether the gathering made the neighbourhood feel a little more familiar/);
+  assert.match(home, /From what they describe, there was plenty of that/);
+  assert.doesNotMatch(home, /arriving at the gathering/);
+  assert.match(chapterOneStory['saturday-end'].text, /I step out for a moment before dinner/);
+  assert.match(chapterOneStory['saturday-end'].text, /smell of damp soil carries down the lane/);
+  assert.doesNotMatch(chapterOneStory['saturday-end'].text, /I walk home with a little soil/);
+  assert.match(neighbourReflection, /what I have learned about the three neighbours this week/);
+  assert.match(neighbourReflection, /what they have told me about the gathering/);
+});
+
+
+test('the Saturday neighbour reflection choice matches its three-character response', () => {
+  const choice = chapterOneStory['saturday-evening-home'].choices.find(item => item.next === 'saturday-evening-neighbours');
+  assert.equal(choice?.label, 'Talk about what each neighbour brought to the gathering.');
+});

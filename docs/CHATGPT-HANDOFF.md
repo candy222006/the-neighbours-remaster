@@ -662,3 +662,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Final PR-head verification passed run 51938504446: story/relationship validation, TypeScript and production build. Refresh post-merge main CI before claiming separate post-merge verification.
 - The Week One structural acceptance checks now cover graph reachability, route closure, valid day/period metadata, callback setter existence and callback setter path reachability, plus no relationship-stat choice gates.
 - Continue actual prose/character-voice review. Do not add filler for word-count targets. User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+
+## Current handoff override — 26 December 2026 (Saturday reflection branch continuity)
+
+- Active branch: story/saturday-branch-continuity.
+- A source review found the shared Saturday-evening family conversation implied Candy had personally attended the gathering, even when he chose the stay-home route. The follow-up choice also said the neighbour who made the strongest impression 'today', and its scene described the gathering as a direct observation.
+- Rewrote the shared reflection to combine Candy's earlier-week impressions with Ajja and Ajji's account of the morning. The same prose now works whether Candy joined the activity or stayed home.
+- Added regression coverage for both reflection scenes. No story route or relationship outcome changes.
+- User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
