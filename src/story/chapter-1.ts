@@ -2169,7 +2169,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: `“Ananya does find time for the garden,” Ajji says. “Not every day. Some days she comes out for five minutes and spends four of them answering a phone call.” I tell her Ananya said she likes having something outside that does not care about client feedback. Ajji laughs. “That sounds like her. She likes things that grow at their own pace. The children are less patient.” She tells me that Ananya used to bring home small plants even when she had no place to put them. “Now she has a garden, and she still says there is no room.” Ajji looks towards the lane. ““She always says there isn't room, then comes home with another plant. I have stopped believing her.””`
+    text: `“Ananya does find time for the garden,” Ajji says. “Not every day. Some days she comes out for five minutes and spends four of them answering a phone call.” I tell her Ananya said she likes having something outside that does not care about client feedback. Ajji laughs. “That sounds like her. She likes things that grow at their own pace. The children are less patient.” She tells me that Ananya used to bring home small plants even when she had no place to put them. “Now she has a garden, and she still says there is no room.” Ajji looks towards the lane. “She always says there isn't room, then comes home with another plant. I have stopped believing her.”`
   },
 
   'sunday-ananya-design-callback': {
