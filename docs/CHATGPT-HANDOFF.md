@@ -1189,3 +1189,15 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - CI run 51940093763 passed story/relationship validation, TypeScript and production build.
 - Latest route audit: 258 beats, 23,229 all-branch words, 5,357 shortest-route words, 10,880 longest-route words, 254,931,115,052,630,016,000 complete routes. The 54-word increase from the previous audit is the additional call-choice copy; shortest/longest route word counts are unchanged.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+
+## Current handoff override — 27 December 2026 (peaceful nature-only audio direction)
+
+- **User direction is firm:** THE NEIGHBOURS must sound peaceful and nature-led. Do not add horns, traffic, engines, scooters, cars, passing vehicles or road-noise beds anywhere. No exceptions as ambient background texture.
+- **Preferred outdoor palette:** birds, gentle wind, leaves moving in trees, rain on leaves/roofs, streams/rivers and soft pond/lake water at the relevant authored locations; frogs/insects only where time/weather supports them. Keep layers sparse and calming. Silence is welcome.
+- **Home/neighbourhood:** veranda and lane should feel like a quiet garden environment, not an urban street. Indoor fan/room tone and restrained household details can remain; do not leak road sounds into interiors.
+- **Location specificity:** river/stream sounds belong beside actual water; pond/lake sounds belong at those locations; coastal surf only at beaches. Do not play water sounds universally around the residential homes.
+- **Code change:** src/audio/procedural-ambience.ts now removes the generic lane-noise layer and uses gentle synthetic leaf/breeze texture plus sparse bird chirps for veranda/lane. Chirp nodes now release their references on ended.
+- **Asset curation:** Bangalore residential exterior/interior recordings and the Mumbai room-tone recording were removed/rejected because their vehicle/urban context conflicts with the user's direction. Do not restore them. Remaining nature/household candidates are still unlistened and unapproved; do not bundle without human audition and user approval.
+- **Tests/docs:** audio-system tests now assert that the procedural ambience source contains no road/traffic/vehicle/horn layer. Soundscape matrix, asset register and audition sheet were updated to reflect the peaceful sound policy.
+- **PR #153** remains draft and unmerged. Do not touch art/story/save/Android wrapper; no Android device test has been performed.
