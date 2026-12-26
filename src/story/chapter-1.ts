@@ -334,8 +334,12 @@ export const chapterOneStory: Story = {
     text: "The path narrows where the rain trees lean over it. A man in a faded cricket shirt is trying to coax a reluctant dog past a puddle. Near the wall, someone has left a row of small clay pots to catch the runoff from a drainpipe. The place is not untouched nature; it is a green strip that people keep adjusting to fit their ordinary lives. I slow down where the path opens again. A woman carrying a cloth bag steps aside to let a cyclist pass, then returns to speaking on the phone. The drain channel is partly hidden by grass, but the water is moving. A few leaves have collected where the path dips. I can hear traffic from the main road without seeing it. There is a bench farther ahead, its paint worn where people rest their hands. I sit for a moment, then stand again when a pair of schoolchildren come around the bend, arguing about whose turn it is to carry a project model."
   },
   "wednesday-square-detail": {
-    speaker: "Narration", background: "town-square", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera",
+    speaker: "Narration", background: "town-square", day: "WEDNESDAY", period: "MORNING", next: "wednesday-square-return",
     text: "A bus pulls away with a rattle, leaving behind the smell of wet dust and diesel. At the bakery, a worker carries a tray through the side door. Two college students share one earbud while waiting near the photocopy shop. I buy a bottle of water and check the street names on the small board beside the bus shelter. The square is easier to understand when I stop treating it like a landmark and watch what people use it for. A delivery rider waits near the curb while a shopkeeper checks a parcel label. A woman crosses with a bag of vegetables balanced against her hip. The bus shelter has a faded route map, but the handwritten timings taped beside it look newer. I ask the photocopy-shop owner whether the café is farther down the road. He points with his chin and says it is easier to walk than explain. I follow the direction, passing a row of low buildings with open shutters and potted plants near their entrances."
+  },
+  "wednesday-square-return": {
+    speaker: "Narration", background: "town-square", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera",
+    text: "After looking around the square, I take the quieter side street back towards the residential edge. The shopfronts thin out, and the green strip behind the houses comes back into view. By the time I reach the flowering hedge, the traffic has faded behind the trees."
   },
   "wednesday-meera-work": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-intro",
