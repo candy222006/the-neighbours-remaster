@@ -93,7 +93,7 @@ test('Saturday evening reflections remain coherent whether Candy attended the ga
   assert.match(home, /Ajja and Ajji fill in the morning's details/);
   assert.match(home, /whether the gathering made the neighbourhood feel more familiar/);
   assert.match(home, /From what they describe, there was plenty/);
-  assert.match(homeReflection, /familiarity often looks effortless from the outside/);
+  assert.match(homeReflection, /familiarity looks effortless from outside/);
   assert.doesNotMatch(home, /arriving at the gathering/);
   assert.match(chapterOneStory['saturday-end'].text, /I step out for a moment before dinner/);
   assert.match(chapterOneStory['saturday-end'].text, /smell of damp soil carries down the lane/);
