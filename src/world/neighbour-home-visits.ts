@@ -22,7 +22,7 @@ export type NeighbourHomeAccess = {
 };
 
 export type NeighbourHomeResult =
-  | { ok: true; state: NeighbourHomeVisit; hotspot?: NeighbourHomeHotspot; action?: NeighbourHomeAction }
+  | { ok: true; state: NeighbourHomeVisit; hotspot?: NeighbourHomeHotspot; action?: NeighbourHomeAction; responseText?: string; storyFlag?: string; invited?: boolean }
   | { ok: false; state: NeighbourHomeVisit | null; reason: 'not-visiting' | 'unknown-home' | 'unknown-room' | 'room-locked' | 'unknown-hotspot' | 'action-unavailable' | 'already-done' | 'wrong-house' };
 
 export function beginNeighbourHomeVisit(
@@ -87,7 +87,10 @@ export function performNeighbourHomeAction(
     ok: true,
     state: { ...state, completedActions: [...state.completedActions, actionKey] },
     hotspot,
-    action
+    action,
+    responseText: hotspot.actionResponses?.[action],
+    storyFlag: hotspot.storyFlag,
+    invited: action === 'knock' || action === 'talk'
   };
 }
 
