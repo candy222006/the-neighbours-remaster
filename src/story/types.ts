@@ -1,6 +1,6 @@
 export type LocationId = 'home' | 'lane' | 'provision' | 'tea' | 'ananya' | 'meera-home' | 'devika-home' | 'shetty-home' | 'nayak-home' | 'green-path' | 'square' | 'market' | 'lake' | 'bakery' | 'pharmacy' | 'cafe';
 
-export type BackgroundKey = 'arrival' | 'veranda' | 'living-room' | 'morning-lane' | 'shop' | 'tea-stall' | 'ananya-garden' | 'green-path' | 'town-square' | 'meera-studio' | 'market-street' | 'bakery' | 'pharmacy' | 'cafe';
+export type BackgroundKey = 'arrival' | 'veranda' | 'living-room' | 'morning-lane' | 'afternoon-lane' | 'shop' | 'tea-stall' | 'ananya-garden' | 'green-path' | 'town-square' | 'meera-studio' | 'market-street' | 'bakery' | 'pharmacy' | 'cafe';
 
 export type StoryPeriod = 'MORNING' | 'AFTERNOON' | 'EVENING' | 'NIGHT';
 
