@@ -169,7 +169,7 @@ test('Devika uses measured Kannada in familiar conversations, not only her intro
   ]) {
     assert.match(
       chapterOneStory[id].text,
-      /[\\u0C80-\\u0CFF]/,
+      /[\u0C80-\u0CFF]/,
       id + ' should carry Devika’s natural Kannada-English voice'
     );
   }
