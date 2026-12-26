@@ -882,7 +882,7 @@ export const chapterOneStory: Story = {
   },
   'friday-noticeboard': {
     speaker: 'Narration',
-    background: 'morning-lane',
+    background: 'afternoon-lane',
     day: 'FRIDAY',
     period: 'AFTERNOON',
     text: "At the neighbourhood corner, someone has pinned a fresh notice beneath the shade tree. Saturday morning: a small clean-up and planting activity, followed by tea. Residents are asked to bring gloves if they have them. A handwritten note at the bottom says, “ಬಂದರೆ ಸಾಕು. ಕೆಲಸ ಹಂಚಿಕೊಳ್ಳೋಣ.” (Just come if you can. We’ll share the work.) I read the notice twice. There is no long list of instructions, only a time, a few practical requests and a phone number for anyone who needs to borrow tools. Someone has drawn a small leaf in the corner. A woman stops beside me and asks whether I am coming. I say I am not sure yet. She nods and tells me that people usually arrive late, so I should not worry about being exactly on time. Then she points to the line about gloves. “If you do not have any, there are extra pairs. Just do not take the ones with the holes.”",
@@ -893,7 +893,7 @@ export const chapterOneStory: Story = {
   },
   'friday-notice-read': {
     speaker: 'Narration',
-    background: 'morning-lane',
+    background: 'afternoon-lane',
     day: 'FRIDAY',
     period: 'AFTERNOON',
     next: 'friday-neighbour-note',
@@ -1903,7 +1903,7 @@ export const chapterOneStory: Story = {
 
   'sunday-neighbour-walk': {
     speaker: 'Narration',
-    background: 'morning-lane',
+    background: 'afternoon-lane',
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'AFTERNOON',
