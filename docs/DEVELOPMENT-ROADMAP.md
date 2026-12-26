@@ -4,11 +4,17 @@ C2-10, “Print it at the size people will read,” is implemented on `story/cha
 
 ## Chapter Two — Devika's exception scene (27 December 2026)
 
-C2-11, “Someone wants an exception,” is implemented on `story/chapter-two-devika-exception-v2`. It is available at Devika's home on Thursday evenings from world week three onward, after the existing C2-06 agreement scene has been completed. Its three choices distinguish essential checks, task-based swapping, and a small voluntary rota; only the selected outcome is carried into the later shared-square trial. Automated tests cover schedule presence, C2-06 priority, recovery, choice memories, friendship boundaries and the callback. Exact-head CI #52024576258 passed all 379 tests, story/relationship validation, TypeScript checking and production build.
+C2-11, “Someone wants an exception,” is merged to `main` in PR #162. It is available at Devika's home on Thursday evenings from world week three onward, after the existing C2-06 agreement scene has been completed. Its three choices distinguish essential checks, task-based swapping, and a small voluntary rota; only the selected outcome is carried into the later shared-square trial. Automated tests cover schedule presence, C2-06 priority, recovery, choice memories, friendship boundaries and the callback. Exact-head CI #52025127214 passed all 379 tests, story/relationship validation, TypeScript checking and production build.
 
 ## Chapter Two — Isha print-size design scene merged (27 December 2026)
 
 C2-10, “Print it at the size people will read,” is merged to `main` in PR #159. Exact-head CI #52024098974 passed all 374 tests, TypeScript checking and production build. The scene follows Isha's established Tuesday/Thursday-afternoon and Saturday-morning schedule and carries one selected design-process outcome into the shared-square trial without adding romance progression.
+
+## Ambient social simulation — Phase 1 market encounter (27 December 2026)
+
+PR #163, “Add a deterministic ambient market conversation,” is merged to `main` as `0afb0430e1db03ac44543a088f325a78f2e91d60`. The new pure resolver in `src/world/ambient-social.ts` reuses the existing schedule and selects a stable Ramesh/Leela exchange for their shared morning market window. The market panel presents it as a passive observation when Candy visits. It creates no story flags, memories, journal entries, relationship changes, economy/stock changes or save writes. Exact-head CI #52024894550 passed all 379 tests, TypeScript checking and production build. No manual playthrough or Android device test is claimed.
+
+This is the first vertical slice, not the full social simulation. Next design/implementation stages should add explicit social profiles and permitted links, then broaden to context-aware pairs and small groups without reusing Candy's relationship book. Pet simulation remains a separate follow-on system.
 
 # Development Roadmap
 
