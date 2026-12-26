@@ -147,6 +147,11 @@ test('every contextual callback can be reached after a route sets its required f
 });
 
 
+test('Saturday dinner reflection contains no duplicated realisation phrase', () => {
+  assert.match(chapterOneStory['saturday-evening-home-reflection'].text, /I realise I know only a fraction/);
+  assert.doesNotMatch(chapterOneStory['saturday-evening-home-reflection'].text, /I realise I realise/);
+});
+
 test('Ananya, Meera and Devika retain distinct conversational voices', () => {
   const ananya = [
     chapterOneStory['tuesday-ananya-open'].text,
