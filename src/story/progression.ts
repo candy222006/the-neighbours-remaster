@@ -11,11 +11,14 @@ export type ProgressionState = {
 
 /**
  * Relationship scores shape reactions and outcomes; they must never hide a
- * dialogue option. Story flags remain valid gates for contextual callbacks
- * that only make sense after the referenced event actually happened.
+ * dialogue option. Story flags can unlock contextual callbacks or suppress a
+ * one-shot option after the player has already chosen it.
  */
 export function getAvailableChoices(choices: Choice[] = [], state: ProgressionState): Choice[] {
-  return choices.filter(choice => !choice.requiresFlag || state.flags.includes(choice.requiresFlag));
+  return choices.filter(choice =>
+    (!choice.requiresFlag || state.flags.includes(choice.requiresFlag)) &&
+    (!choice.requiresNotFlag || !state.flags.includes(choice.requiresNotFlag))
+  );
 }
 
 export function applyChoiceEffects(state: ProgressionState, effects: ChoiceEffect[] = []): void {
