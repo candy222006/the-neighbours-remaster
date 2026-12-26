@@ -25,6 +25,7 @@ test('the Chapter Two shared-space opening is available in week two at the sched
   const arc = await loadModule('src/story/arcs/shared-space.ts');
   const world = await loadModule('src/world/daily-loop.ts');
   const flags = ['met-ananya', 'met-meera', 'returned-devika-folder'];
+  assert.equal(arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 1), null);
   const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 2);
   assert.ok(event);
   assert.equal(event.id, 'c2-shared-space-opening');
