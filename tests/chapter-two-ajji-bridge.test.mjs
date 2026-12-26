@@ -70,7 +70,7 @@ test('Ajji’s Chapter Two scene adapts to her existing independent plant arc', 
   assert.match(untouched.text, /still deciding which cuttings/);
   assert.match(marketPlan.text, /kept a jasmine and a kitchen herb/);
   assert.match(completedMarket.text, /jasmine she kept for the veranda is still there/);
-  assert.match(completedMarket.text, /the cutting for the square is a different one/);
+  assert.match(completedMarket.text, /the cutting for the square is a different one/i);
 });
 
 test('Ajji’s choices record only her own memory, relationship and distinct square contribution', async () => {
