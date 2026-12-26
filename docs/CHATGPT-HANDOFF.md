@@ -1,3 +1,13 @@
+## Current handoff override — 26 December 2026 (Ajja/Ajji recurring-story voice pass)
+
+- **Merged PR #101:** [Bring Ajja and Ajji's recurring stories closer to their spoken voices](https://github.com/candy222006/the-neighbours-remaster/pull/101). Main merge commit: `672f4c811c88f580d72bff6b0453dfe3e5114b49`.
+- Added contextual Kannada-English speech to all eight recurring grandparent arc scenes: four for Srinivasa (Ajja) and four for Saraswathi (Ajji). Ajja's lines remain measured and quietly wry; Ajji's remain practical and matter-of-fact. No story gates, schedules, relationship effects, memories, save data or beat counts changed.
+- Added a regression test in `tests/grandparent-arcs.test.mjs` requiring Kannada in spoken dialogue across all eight scenes and checking distinct Ajja/Ajji voice anchors.
+- **Verification:** GitHub Actions run [#51969847174](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51969847174) passed story/relationship validation, TypeScript checking and the production build on the exact PR head `c6bef70fee6f47c1f4cb35cb1cff6da8d5023450`. The first PR run on the earlier head also passed, but the later exact-head run is the verification recorded here.
+- Runtime metrics remain unchanged: 263 beats; 23,515 all-branch words; 5,422 shortest-route words; 10,838 longest-route words. These are authored-content counts, not playtime.
+- No character artwork was inspected, changed, generated or integrated; the asset-upload hold remains active. No Android packaging or playtesting was performed.
+- **Latest main:** `672f4c811c88f580d72bff6b0453dfe3e5114b49`. Continue the Week One character-led voice pass through neighbour and household conversations, then finish the missed-encounter/optional-scene review and line-by-line screenplay reconciliation. Do not request interim browser playtesting; Android packaging remains deferred.
+
 ## Current handoff override — 26 December 2026 (Saturday editorial correction and afternoon environment continuity)
 
 - **Merged PR #99:** [Fix duplicated phrase in Saturday reflection](https://github.com/candy222006/the-neighbours-remaster/pull/99). Main merge commit: `ffb024827fcf377a52b4d21f4cc37ff35eb98fd9`. Corrected the duplicated wording to “I realise I know only a fraction of what each person brought to it” and added a regression assertion. GitHub Actions run [#51967021276](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51967021276) passed.
