@@ -145,7 +145,7 @@ export function getChapterTwoCallbackEvent(
     has(flags, 'met-kabir') &&
     !has(flags, 'c2-13-kabir-complete') &&
     locationId === 'shetty-home' &&
-    (day === 'SATURDAY' && period === 'EVENING' || day === 'SUNDAY' && period === 'MORNING') &&
+    day === 'SATURDAY' && period === 'EVENING' &&
     isAround('kabir-shetty', day, period, locationId, flags, week)
   ) {
     const feature = has(flags, 'c2-kabir-priority')
