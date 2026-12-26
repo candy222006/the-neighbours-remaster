@@ -38,6 +38,7 @@ test('Ananya final outcome matrix covers distance, repair, cordiality, warmth, s
   const cases = [
     { ending: 'careful-distance', flags: ['ananya-ch1-pressed-romance'], stats: ananyaStats, choices: 2 },
     { ending: 'repaired-boundary', flags: ['ananya-ch1-boundary', 'ananya-ch1-boundary-respected'], stats: ananyaStats, choices: 3 },
+    { ending: 'careful-distance', flags: ['ananya-ch1-boundary'], stats: { ...ananyaStats, trust: 2, respect: 2 }, choices: 2 },
     { ending: 'distance', flags: ['ananya-ch1-w3-rushed'], stats: { ...ananyaStats, trust: 2, respect: 2 }, choices: 2 },
     { ending: 'cordial', flags: [], stats: { ...ananyaStats, trust: 1 }, choices: 2 },
     { ending: 'unresolved-spark', flags: ['ananya-ch1-mutual-spark'], stats: ananyaStats, choices: 3 },
