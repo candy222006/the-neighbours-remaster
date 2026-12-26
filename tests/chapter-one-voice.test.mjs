@@ -325,3 +325,23 @@ test('Devika explains her work plainly and keeps her private reading life unders
     /A sentence can look harmless until you ask who has to do what|hiding behind five technical words|give them a fair picture, not to make the choice for them|read a page and let it be a page|luxury to be a reader instead of the person expected to know what happens next|negotiate with the clock/
   );
 });
+
+test('all Chapter One narration stays inside Candy’s first-person perspective', () => {
+  const narration = Object.entries(chapterOneStory)
+    .filter(([, beat]) => beat.speaker === 'Narration');
+
+  assert.ok(narration.length > 0, 'Chapter One should contain authored first-person narration');
+  const violations = [];
+  for (const [id, beat] of narration) {
+    // Direct quotations can contain another character's words; only audit Candy's unquoted narration.
+    const unquotedNarration = beat.text.replace(/[“"][^”"]*[”"]/g, '').replace(/\([^)]*\)/g, '');
+    if (/\b(?:you|your|yours|yourself)\b/i.test(unquotedNarration)) {
+      violations.push(id + ': second-person address');
+    }
+    if (/\bCandy(?:'s)?\b/i.test(unquotedNarration)) {
+      violations.push(id + ': narrator referred to by name');
+    }
+  }
+  assert.match(chapterOneStory['friday-noticeboard'].text, /“If you do not have any/);
+  assert.deepEqual(violations, [], 'narration must remain inside Candy’s first-person perspective');
+});
