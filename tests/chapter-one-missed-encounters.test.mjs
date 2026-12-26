@@ -421,3 +421,54 @@ test('Sunday family video call does not assume Candy visited optional Week One d
   assert.doesNotMatch(arjun, /I tell him I have been there|the market, the green path|Saturday's neighbourhood gathering|finally meeting people/i);
   assert.equal(chapterOneStory['sunday-family-call-arjun'].next, 'sunday-family-call-amma');
 });
+
+
+test('all three principal neighbour introductions recover in Week Two if missed throughout Week One', async () => {
+  const ananya = await loadModule('src/story/arcs/ananya.ts');
+  const meera = await loadModule('src/story/arcs/meera.ts');
+  const devika = await loadModule('src/story/arcs/devika.ts');
+  const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+
+  const recoveries = [
+    {
+      event: ananya.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', [], stats, 2),
+      id: 'ananya-first-meeting-recovery',
+      completeFlag: 'ananya-ch1-w2-garden-complete',
+      meetingFlag: 'met-ananya'
+    },
+    {
+      event: meera.getMeeraArcEvent('MONDAY', 'MORNING', 'green-path', [], stats, 2),
+      id: 'meera-first-meeting-recovery',
+      completeFlag: 'meera-arc-1-complete',
+      meetingFlag: 'met-meera'
+    },
+    {
+      event: devika.getDevikaArcEvent('WEDNESDAY', 'EVENING', 'tea', [], stats, 2),
+      id: 'devika-first-meeting-recovery',
+      completeFlag: 'devika-arc-1-complete',
+      meetingFlag: 'met-devika'
+    }
+  ];
+
+  for (const recovery of recoveries) {
+    assert.ok(recovery.event, recovery.id + ' should be offered after a missed Week One introduction');
+    assert.equal(recovery.event.id, recovery.id);
+    assert.equal(recovery.event.completeFlag, recovery.completeFlag);
+    assert.ok(recovery.event.choices.length > 0);
+    assert.ok(
+      recovery.event.choices.every(choice => choice.effects?.some(effect => effect.flag === recovery.meetingFlag)),
+      recovery.id + ' must record the meeting regardless of the player's reply'
+    );
+  }
+});
+
+test('principal-neighbour first-meeting recovery does not appear during Week One', async () => {
+  const ananya = await loadModule('src/story/arcs/ananya.ts');
+  const meera = await loadModule('src/story/arcs/meera.ts');
+  const devika = await loadModule('src/story/arcs/devika.ts');
+  const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+
+  assert.equal(ananya.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', [], stats, 1), null);
+  assert.equal(meera.getMeeraArcEvent('MONDAY', 'MORNING', 'green-path', [], stats, 1), null);
+  assert.equal(devika.getDevikaArcEvent('WEDNESDAY', 'EVENING', 'tea', [], stats, 1), null);
+});
