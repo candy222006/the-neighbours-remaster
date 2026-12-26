@@ -7,9 +7,9 @@
 
 This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline-capable, landscape-first, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, exploring rooms, using personal devices, meeting people in context and seeing the world respond.
 
-This document was audited against the current `main` branch on 27 December 2026 (baseline `4db3ae91ae184752262e61b103966cbb513ad3fa`). Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
+This document was audited against the current `main` branch on 27 December 2026 (baseline `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`). Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest progress update — 27 December 2026 (Sunday callback hub and project baseline)
+## Latest progress update — 27 December 2026 (neighbour-home interaction slice)
 
 PR #145, [Let Sunday callbacks continue before Chapter One closes](https://github.com/candy222006/the-neighbours-remaster/pull/145), is merged as `ae27e3577f2a240da2e5c021b85ca1076efdac10`. Exact-head CI #52004587607 passed all 334 tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI #52004810990 passed. PR #146, [Refresh Chapter One metrics and Sunday crosswalk](https://github.com/candy222006/the-neighbours-remaster/pull/146), is also merged; exact-head CI #52005138396 and post-merge main CI #52005408465 passed. PR #144's project rewind plan is also merged as `fe5d58897a9651369bf94f3f6c98ba13bb4f4c80`; its exact-head and post-merge main CI passed. PR #142's approved 5–6-hour Chapter Two story-only requirement remains on main.
 
@@ -17,7 +17,9 @@ The project-wide source review and ordered execution plan is documented in [PROJ
 
 The Sunday veranda callback hub now allows multiple earned optional callbacks before the player chooses one of the three chapter-closing options. All 17 callback choices are one-shot, return to the follow-up hub, and disappear after selection; other eligible callbacks remain available. This fixes the previous behaviour where most callbacks ended the chapter immediately.
 
-PR #147 is currently open for the next vertical slice: authored home-action responses and persistent memory flags across all five neighbour homes, plus a meaningful knock/invitation flow. Its initial CI run #52006018206 is queued; treat this work as in progress until exact-head CI passes and it is merged.
+PR #147, [Make neighbour-home interactions meaningful and persistent](https://github.com/candy222006/the-neighbours-remaster/pull/147), is merged as `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`. Exact-head CI #52006209128 passed all tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI #52006445087 passed.
+
+The five neighbour homes now contain 24 accessible authored hotspot outcomes with unique persistent `home-memory:` flags. Action responses appear in the room detail panel with a polite live announcement. Knocking at a front door and talking with the household grant invitation access; private family-only rooms remain inaccessible.
 
 PR #26 (Ananya home) is closed as superseded: current main already contains Ananya's enterable home in the shared registry, with seven rooms and the generic visit/room system. PR #1 remains a draft and must be selectively reconciled; its image-inspection and character-art notes are not current approvals under the active asset-upload hold. The existing route-metrics regression test now provides the current Chapter One graph metrics.
 
