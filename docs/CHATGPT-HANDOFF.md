@@ -512,3 +512,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - User's first playthrough is reserved for the completed Android build. Do not request interim browser playtests. Continue automated tests and source-level narrative review; final device acceptance belongs to the APK milestone.
 - **Next story task:** audit all first-week missed-encounter paths and Sunday follow-ups. Ensure Ananya, Meera and Devika's substantial first-week personal scenes remain discoverable without requiring one exact earlier encounter or a high relationship score. Preserve contextual callbacks only when they refer to events that actually occurred.
 - Asset-upload hold remains active. Do not inspect, generate, modify or integrate uploaded art. Android packaging remains last.
+
+
+## Current handoff override — 26 December 2026 (Missed Week One encounter recovery)
+
+- Active branch: story/week-one-missed-encounter-recovery, based on the latest merged Chapter One dialogue polish.
+- Source audit found Sunday personal visits for Ananya and Meera were hidden by met-ananya / met-meera flags. This contradicted the single-playthrough promise after a missed scheduled introduction.
+- The branch removes those two gates, records meeting flags and memories on the Sunday visit, makes the visit dialogue work as a first proper conversation or a continuation, and marks all three core neighbours as encountered when Candy attends Saturday's shared gathering.
+- Devika's later arc now accepts met-devika as a valid first-meeting prerequisite as well as returned-devika-folder; the Thursday folder-specific callback remains distinct and is not fabricated.
+- Added tests/chapter-one-missed-encounters.test.mjs for no-flag Sunday availability, Saturday meeting flags and Meera/Devika later-arc entry after recovery.
+- Continue auditing all missed first-meeting and arc-entry routes, especially the path where Candy skips both Saturday and Sunday. Later scheduled recovery should prevent permanent loss of a substantial arc.
+- User's first playthrough remains reserved for the completed Android build. Automated verification continues; asset hold remains active; Android packaging remains last.
