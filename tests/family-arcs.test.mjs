@@ -212,7 +212,7 @@ test('every missed Amma and Nandini family-call stage remains catch-up eligible 
     let flags = [];
     for (const expectedId of plan.expected) {
       const event = family.getFamilyCharacterArcEvent(plan.key, flags, 6);
-      assert.ok(event, plan.key + ' should still offer ' + expectedId when earlier calls were missed');
+      assert.ok(event, plan.key + ' should still offer ' + expectedId + ' when earlier calls were missed');
       assert.equal(event.id, expectedId);
       flags = [...flags, event.completeFlag];
     }
