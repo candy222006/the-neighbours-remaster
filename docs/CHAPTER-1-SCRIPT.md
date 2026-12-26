@@ -1366,3 +1366,15 @@ A route-measurement test was added to the project test suite in PR #41 and passe
 - 10,283 words on the longest complete route.
 
 This replaces the earlier approximate 23,170 / 12,144 note as the current reproducible measurement. The earlier values are retained above as historical estimates. The audit excludes exploration copy, interface time and free-roam activity. At 150 words per minute, the longest graph route is about 69 minutes of reading; this is not a measured playthrough duration. Chapter One remains the seven-day opening, not the full campaign.
+
+
+### Post-editorial route audit — 26 December 2026
+
+After the Chapter One Kannada-English dialogue edit in PR #42, the same reproducible source audit reports:
+
+- 258 story beats.
+- 22,950 words across all branches.
+- 5,332 words on the shortest complete route.
+- 10,094 words on the longest complete route.
+
+The reduction from the pre-edit audit is explanatory parenthetical translation text only; no scene, choice destination or route was removed. At 150 words per minute, the longest route represents about 67 minutes of reading. This is not a measured playthrough. The 2–3 hour normal-play target remains unverified until a representative route is played and timed, including exploration, travel, choices and interaction time.
