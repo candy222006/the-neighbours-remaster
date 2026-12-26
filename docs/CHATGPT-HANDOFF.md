@@ -605,3 +605,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - The same test rejects any reintroduction of requiresRelationship metadata. Relationship scores must continue shaping reactions/outcomes, never hiding dialogue choices or main story access.
 - No story text or route destinations changed in this pass; this is a continuity guard against callbacks silently becoming unreachable.
 - User's first playthrough remains reserved for the completed Android build. No interim browser playtest; asset hold active; Android packaging last.
+
+
+## Current handoff override — 26 December 2026 (Callback flag integrity merged)
+
+- **Merged PR #55:** https://github.com/candy222006/the-neighbours-remaster/pull/55
+- **Merge commit:** 1947d6a6b77010f6e9fe3ec66291f308a5caa0e6.
+- Added regression coverage verifying every Chapter One requiresFlag callback has an authored flag setter or enterFlags source. The current audit has 21 contextual callback gates and all have setters.
+- The same test rejects any reintroduction of requiresRelationship metadata. Relationship values remain consequence/reaction inputs, never choice-availability gates.
+- No story text, scene routes, relationship effects or save data changed.
+- Final PR-head verification passed run 51937205640: story/relationship validation, TypeScript and production build. Refresh post-merge main CI before claiming separate post-merge verification.
+- Continue full Week One narrative/continuity polish; the first playthrough remains reserved for the completed Android build. No interim browser playtest. Asset-upload hold remains active; Android packaging remains last.
