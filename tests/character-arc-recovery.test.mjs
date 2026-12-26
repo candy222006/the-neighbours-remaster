@@ -151,3 +151,12 @@ test('younger-resident and grandparent stages are reachable through the integrat
     }
   }
 });
+
+
+test('Rohan’s first meeting remains available on a Nayak evening that does not overlap Tara’s closing scene', () => {
+  const event = arcs.getCharacterArcEvent(
+    'TUESDAY', 'EVENING', 'nayak-home', [], relationships, 6
+  );
+  assert.equal(event?.id, 'rohan-first-meeting');
+  assert.equal(event?.character, 'rohan-nayak');
+});
