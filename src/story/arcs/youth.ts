@@ -455,3 +455,57 @@ export function getTaraChapterTwoEvent(
     ]
   );
 }
+
+
+export function getIshaChapterTwoEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const key: YouthKey = 'isha-shetty';
+  if (
+    week < 3 ||
+    !has(flags, 'isha-arc-3-complete') ||
+    !['TUESDAY', 'THURSDAY'].includes(day) && !(day === 'SATURDAY' && period === 'MORNING') ||
+    (day !== 'SATURDAY' && period !== 'AFTERNOON') ||
+    locationId !== 'shetty-home' ||
+    has(flags, 'c2-isha-print-test-complete')
+  ) return null;
+
+  const callback = has(flags, 'isha-arc-legibility')
+    ? 'She has kept the information readable, even where that meant giving up a decorative detail.'
+    : has(flags, 'isha-arc-voice')
+      ? 'The illustration still has a place, but the information now has room to breathe.'
+      : has(flags, 'isha-arc-clarity')
+        ? 'She has been asking more specific questions about what the brief actually requires.'
+        : 'The submitted project is behind her, but she still has the earlier print beside the new draft.';
+
+  return event(
+    'c2-isha-print-test',
+    key,
+    'Isha',
+    'Print it at the size people will read',
+    'shetty-home',
+    'c2-isha-print-test-complete',
+    'Isha has a printout on the table. She stands several steps away, then comes closer and marks one line with a pencil. ' + callback + ' “The layout looked balanced on my laptop. Printed, the date is too small. I kept protecting the illustration because it looked good, but the information is what people came for.” She turns the page around. “I am going to test it with someone who has not seen the brief. If they cannot find the time and place quickly, I have not finished.”',
+    [
+      {
+        label: 'Read it once from a distance and say what catches your eye first.',
+        response: 'Isha listens without defending the layout. “That is useful. I can compare what you noticed with what I wanted people to see, then decide whether the hierarchy is doing its job.”',
+        effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy tested Isha’s printed design from a distance and described what caught his eye first.', 'c2-isha-distance-test')
+      },
+      {
+        label: 'Ask her to explain which information must be found fastest.',
+        response: '“The event, the date and the location. If those three things are not obvious, the illustration is taking up space it has not earned.” She moves the information herself, then checks the page again.',
+        effects: effect(key, { trust: 1, respect: 1 }, 'Candy asked Isha to identify the information readers need first; she revised the hierarchy herself.', 'c2-isha-hierarchy')
+      },
+      {
+        label: 'Tell her the illustration can stay if the layout gives the information room.',
+        response: '“Right. The image is not the enemy. I just gave it the space that the details needed.” She reduces the illustration slightly and saves another version.',
+        effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy encouraged Isha to preserve the illustration while making room for the essential information.', 'c2-isha-balance')
+      }
+    ]
+  );
+}
