@@ -1,5 +1,13 @@
 # THE NEIGHBOURS — ChatGPT Project Handoff
 
+## Current handoff override — 26 December 2026 (Week One editorial pass 01 in review)
+
+- **Open draft PR #73:** [Polish the Week One Saturday closing narration](https://github.com/candy222006/the-neighbours-remaster/pull/73), branch `story/week-one-editorial-pass-01`; story/test changes are at `e57ef940413edbc525fa252fc6baf54934a48e4e`, with the handoff update added in `fc64f8239875943333ce98e71b2f219e314fef43`.
+- First editorial corrections: removed a repeated observation from the Saturday evening closing beat; corrected three Saturday callback routes so choosing the contextual Ananya/Meera/Devika callback also records the matching contribution flag, relationship effect and memory. This makes the corresponding Sunday follow-up available instead of silently losing it.
+- Added regression coverage in `tests/story.test.mjs` and `tests/chapter-one-missed-encounters.test.mjs`. **PR verification run #51945905563 passed story/relationship validation, TypeScript checking and the production build.**
+- This is a small first pass, **not a Week One completion claim**. Continue the seven-day review: audit every optional branch for truthful callbacks, inspect day-to-day chronology and scene pacing, review character-specific voice and natural Kannada-English use, and strengthen route-aware regression tests. Keep the central story accessible on an ordinary single playthrough.
+- Do not start Chapter Two/runtime expansion while the Week One finish pass remains active. Do not request interim browser playtesting; the user's first playthrough remains reserved for the completed Android build.
+- Asset-upload hold remains active. Do not inspect, modify, generate, review or integrate uploaded artwork. Android packaging remains deferred until the final milestone.
 
 ## Current handoff override — 26 December 2026 (Week One continuity pass merged)
 

@@ -1829,3 +1829,9 @@ test('Chapter One exposes reproducible narrative length and route metrics', () =
   assert.ok(metrics.shortestRouteWords > 3000, 'declining optional scenes should still leave a satisfying chapter');
   assert.ok(routes.count > 1n, 'the chapter should preserve meaningful route variation');
 });
+
+test('Saturday closing narration does not repeat the same observation', () => {
+  const text = story['saturday-end'].text;
+  assert.equal((text.match(/the new plants are in place/gi) ?? []).length, 1);
+  assert.match(text, /the last conversations have drifted back towards the houses/);
+});
