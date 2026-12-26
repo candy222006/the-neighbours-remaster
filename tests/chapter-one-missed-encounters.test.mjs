@@ -28,7 +28,7 @@ test('Sunday first-week visits remain available when the earlier Ananya or Meera
   const available = progression.getAvailableChoices(choices, state);
   assert.deepEqual(
     available.map(choice => choice.next),
-    ['sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal', 'sunday-evening']
+    ['sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal', 'sunday-evening', 'sunday-family-video-call']
   );
   for (const choice of available.slice(0, 3)) progression.applyChoiceEffects(state, choice.effects);
   assert.ok(state.flags.includes('met-ananya'));
