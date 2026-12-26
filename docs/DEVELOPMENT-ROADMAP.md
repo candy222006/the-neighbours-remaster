@@ -24,6 +24,10 @@ C2-13, “What people did while you were elsewhere,” is merged to `main` in PR
 
 C2-14, “The week turns over,” is merged to `main` in PR #167. It triggers after world day index 20 (Monday 29 June 2026), uses a non-NPC personal journal event, reflects the shared-space trial only when its completion flag exists, adds named callbacks only when supporting meeting/arc flags exist, and does not advance time a second time. Exact-head CI #52027132219 passed all 395 tests, story/relationship validation, TypeScript checking and production build.
 
+## Chapter Two route audit — shared-space resolver (27 December 2026)
+
+PR #170 adds integrated-resolver tests proving C2-01 and C2-12 are reachable at their authored Saturday-afternoon square windows, with the scheduled residents actually present. This closes a coverage gap: earlier tests exercised the shared-space module directly and checked resolver ordering statically, but did not prove both stages were returned by the integrated `getCharacterArcEvent` path. Exact-head CI #52027864910 passed all 397 tests, story/relationship validation, TypeScript checking and production build. The wider route, priority, knowledge-boundary and pacing audit remains in progress.
+
 # Development Roadmap
 
 ## Chapter Two — Tara rehearsal communication (27 December 2026)
