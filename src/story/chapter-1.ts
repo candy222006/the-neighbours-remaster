@@ -373,7 +373,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-photo-eye": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
-    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'ನಾನು peopleನ್ನ pose ಮಾಡಿಸೋದಕ್ಕಿಂತ, ಅವರು ತಮ್ಮ ಕೆಲಸ ಮಾಡ್ತಿರೋದು capture ಮಾಡೋದು ಇಷ್ಟ.' “I like getting people as they are. If I ask them to pose, they stop doing whatever caught my eye.” Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
+    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'ನಾನು peopleನ್ನ pose ಮಾಡಿಸೋದಕ್ಕಿಂತ, ಅವರು ತಮ್ಮ ಕೆಲಸ ಮಾಡ್ತಿರೋದು capture ಮಾಡೋದು ಇಷ್ಟ.' “I like photographing people as they are. If I ask them to pose, they stop doing whatever caught my eye.” Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
     choices: [
       { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo' },
       { label: 'Offer to walk a little farther while she looks for another frame.', next: 'wednesday-meera-path-walk' },
