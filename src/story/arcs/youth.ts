@@ -394,3 +394,58 @@ export function getRohanChapterTwoEvent(
     ]
   );
 }
+
+
+export function getTaraChapterTwoEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const key: YouthKey = 'tara-nayak';
+  if (
+    week < 3 ||
+    !has(flags, 'met-tara') ||
+    !['MONDAY', 'WEDNESDAY', 'THURSDAY'].includes(day) ||
+    period !== 'AFTERNOON' ||
+    locationId !== 'nayak-home' ||
+    has(flags, 'c2-tara-rehearsal-message-complete')
+  ) return null;
+
+  const callback = has(flags, 'tara-first-intent')
+    ? 'She is still thinking about the feeling she wants the full set to leave behind.'
+    : has(flags, 'tara-first-group')
+      ? 'She has kept the other players’ suggestions beside her own notes.'
+      : has(flags, 'tara-first-music')
+        ? 'The short recording she played for me is still saved beside the rehearsal notes.'
+        : '';
+
+  return event(
+    'c2-tara-rehearsal-message',
+    key,
+    'Tara',
+    'The message after rehearsal',
+    'nayak-home',
+    'c2-tara-rehearsal-message-complete',
+    'Tara has a rehearsal recording open on her laptop. She plays a short section, stops it, and listens again. ' + callback + ' “I changed the transition after rehearsal. I thought everyone understood what I meant, but apparently I explained it in the least useful way possible.” She rolls her eyes at herself. “One person followed the old arrangement, another tried the new one, and I got annoyed because they were not doing the same thing. Which is, technically, my fault.” She looks at the message thread, then back at the recording. “I want to send something useful while everyone still remembers what happened. I just need to work out what I should actually say.” She does not wait for me to write it for her; the phone is already in her hand.
+',
+    [
+      {
+        label: 'Ask what she wants the transition to sound like before discussing the instructions.',
+        response: '“The feeling first, then the count. I can send a reference recording that makes the intention clear instead of assuming they heard it in my head.”',
+        effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy helped Tara clarify the musical intention before explaining the rehearsal change.', 'c2-tara-intention')
+      },
+      {
+        label: 'Suggest sending the revised arrangement with one specific note about the change.',
+        response: '“One note, one recording, and the exact bar where it changes. That is much better than another paragraph in the group chat.”',
+        effects: effect(key, { trust: 1, respect: 1 }, 'Candy suggested a concise, specific rehearsal message so the group could follow the new arrangement.', 'c2-tara-communication')
+      },
+      {
+        label: 'Tell her it is good that she noticed her own part in the confusion.',
+        response: '“I can own that without turning the whole rehearsal into a disaster. I will say what I changed and what I should have told them.”',
+        effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy encouraged Tara to take responsibility for the unclear rehearsal change without catastrophising it.', 'c2-tara-accountability')
+      }
+    ]
+  );
+}
