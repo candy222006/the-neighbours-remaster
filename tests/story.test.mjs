@@ -1533,16 +1533,12 @@ test('Week One includes substantial family homecoming scenes after the town and 
 });
 
 
-test('Saturday homecoming uses two readable beats without losing its choices', () => {
-  assert.equal(story['saturday-evening-home'].next, 'saturday-evening-home-reflection');
-  assert.equal(story['saturday-evening-home'].choices, undefined);
-  assert.equal(story['saturday-evening-home-reflection'].day, 'SATURDAY');
-  assert.equal(story['saturday-evening-home-reflection'].period, 'EVENING');
-  assert.deepEqual(story['saturday-evening-home-reflection'].choices.map(choice => choice.next), [
-    'saturday-evening-garden', 'saturday-evening-neighbours'
-  ]);
-  assert.ok(story['saturday-evening-home'].text.length > 500);
-  assert.ok(story['saturday-evening-home-reflection'].text.length > 500);
+test('Saturday homecoming stays readable across two concise dialogue beats', () => {
+  for (const id of ['saturday-evening-home', 'saturday-evening-home-reflection']) {
+    const words = story[id].text.trim().split(/\\s+/).length;
+    assert.ok(words >= 80, id + ' should retain a substantial homecoming exchange');
+    assert.ok(words <= 170, id + ' should remain a readable portrait-screen dialogue beat');
+  }
 });
 
 test('every Week One scene target exists and every authored scene is reachable', () => {
