@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Week Two missed-introduction recovery verification)
+## Latest editorial update — 26 December 2026 (Week Two recovery progression verification)
+
+Merged PR #107 (`5d7260af0c96523a3e3d37467d631ac99fe53b75`) extends the missed-introduction tests beyond first-scene availability. The real Ananya, Meera and Devika arc selectors are verified to advance from their Week Two recovery into their next authored stages (Ananya's Week Two square-design stage, Meera's consent stage and Devika's market-agreement stage), and not replay the completed recovery at its original time/location. GitHub Actions run #51974813141 passed on exact PR head `b0e08aa8aea9dc001ebdb71e32f7789dbb663f22`. Test-only change; runtime story and save behaviour are unchanged. This closes a narrow progression-test gap, not full campaign accessibility certification. Continue the Week One optional-scene/route audit and screenplay reconciliation. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Week Two missed-introduction recovery verification)
 
 Merged PR #106 (`dc3f1b0b8ee36d3f000251c3f844c822328f0e3c`) adds executable regression coverage for the real Ananya, Meera and Devika arc selectors. With all Week One meeting flags absent, each offers a first-meeting recovery in its authored Week Two time/location window; all responses record the appropriate meeting flag and complete the introductory stage. Additional assertions confirm these recovery scenes are not offered during Week One. The test helper resolves the relative TypeScript import graph for Ananya's modular arc. GitHub Actions run #51973870997 passed on exact PR head `7b6de0e54d83dad73a2c9fd5192030bcfb3e13f2` (story/relationship validation, TypeScript and production build). Test-only change; runtime behaviour is unchanged. This verifies the three principal first-meeting recoveries, not full campaign accessibility. Continue Week One continuity/optional-scene review and screenplay reconciliation. Asset-upload hold and Android-packaging deferral remain in force.
 
