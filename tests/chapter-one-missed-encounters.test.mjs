@@ -42,7 +42,7 @@ const storyJs = ts.transpileModule(storySource, {
 }).outputText;
 const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(storyJs).toString('base64'));
 
-test('Sunday first-week visits remain available when the earlier Ananya or Meera encounter was missed', async () => {
+test('Sunday neighbour visits remain available even when no earlier meeting flags are present', async () => {
   const progression = await loadModule('src/story/progression.ts');
   const choices = chapterOneStory['sunday-neighbour-walk'].choices;
   const state = {
@@ -62,6 +62,17 @@ test('Sunday first-week visits remain available when the earlier Ananya or Meera
   assert.equal(state.memories.ananya.length, 1);
   assert.equal(state.memories.meera.length, 1);
   assert.equal(state.memories.devika.length, 1);
+});
+
+
+test('Ananya’s first introduction is unavoidable on the Tuesday route', () => {
+  const teaChoices = chapterOneStory['tuesday-tea'].choices;
+  assert.deepEqual(teaChoices.map(choice => choice.next), ['tuesday-regulars', 'tuesday-ananya']);
+  assert.equal(chapterOneStory['tuesday-regulars'].next, 'tuesday-regulars-chat');
+  assert.equal(chapterOneStory['tuesday-regulars-chat'].next, 'tuesday-ananya');
+  assert.ok(chapterOneStory['tuesday-ananya'].choices.every(choice =>
+    choice.effects?.some(effect => effect.flag === 'met-ananya')
+  ));
 });
 
 test('attending Saturday’s shared gathering records all three main neighbours as encountered', () => {
