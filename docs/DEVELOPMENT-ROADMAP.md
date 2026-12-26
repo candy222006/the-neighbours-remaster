@@ -22,7 +22,7 @@ C2-13, “What people did while you were elsewhere,” is merged to `main` in PR
 
 ## Chapter Two — remaining date-boundary close
 
-C2-14 is implemented on `story/chapter-two-date-boundary-close`. It triggers after world day index 20 (Monday 29 June 2026), uses a non-NPC personal journal event, reflects the shared-space trial only when its completion flag exists, adds named callbacks only when supporting meeting/arc flags exist, and does not advance time a second time. Exact-head verification is pending.
+C2-14, “The week turns over,” is merged to `main` in PR #167. It triggers after world day index 20 (Monday 29 June 2026), uses a non-NPC personal journal event, reflects the shared-space trial only when its completion flag exists, adds named callbacks only when supporting meeting/arc flags exist, and does not advance time a second time. Exact-head CI #52027132219 passed all 395 tests, story/relationship validation, TypeScript checking and production build.
 
 # Development Roadmap
 
@@ -81,7 +81,7 @@ PR #152, [Add daily fresh-batch stock to Kavya’s Bakery](https://github.com/ca
 
 The next public-place slice is in progress on `world/tea-stall-regulars`. It adds Shankar, a retired bus conductor, and Basavaraj, an auto-rickshaw driver, as schedule-driven supporting regulars at Old Junction tea stall. The live tea-stall panel shows who is present at the current in-game time; free-roam conversations use the existing time-cost, history and journal systems. Their dialogue is distinct and Kannada-English. This is a branch change until CI and review are complete.
 
-The project-wide source review and ordered execution plan is documented in [PROJECT-REWIND-AND-PROGRESS-PLAN.md](PROJECT-REWIND-AND-PROGRESS-PLAN.md). Chapter Two currently has C2-01 through C2-13 represented in runtime, with C2-14 implemented on a branch pending verification and merge. The 5–6-hour duration is a future acceptance target, not current playtime.
+The project-wide source review and ordered execution plan is documented in [PROJECT-REWIND-AND-PROGRESS-PLAN.md](PROJECT-REWIND-AND-PROGRESS-PLAN.md). All 14 Chapter Two scene-map beats (C2-01 through C2-14) now have runtime implementations on `main`. Complete route coverage, pacing and the full Android playthrough remain unverified and are the next acceptance work. The 5–6-hour duration is a future acceptance target, not current playtime.
 
 The Sunday veranda callback hub now allows multiple earned optional callbacks before the player chooses one of the three chapter-closing options. All 17 callback choices are one-shot, return to the follow-up hub, and disappear after selection; other eligible callbacks remain available. This fixes the previous behaviour where most callbacks ended the chapter immediately.
 
@@ -388,7 +388,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 **Goal:** validate the authored experience before expanding the amount of content.
 
 - [x] Merge the long-form campaign architecture proposal (PR #41); it defines the future campaign direction without claiming later chapters are playable.
-- [~] Draft Chapter Two, “The Shape of Ordinary Days,” in `docs/CHAPTER-2-SCRIPT.md`. The two-week script remains a production draft; full route integration and remaining scene-collision audits are outstanding, while the date-boundary close is implemented on a branch pending verification.
+- [~] Draft Chapter Two, “The Shape of Ordinary Days,” in `docs/CHAPTER-2-SCRIPT.md`. The two-week script remains a production draft; full route integration and remaining scene-collision audits are outstanding, while the date-boundary close is merged; full route continuity and pacing audits remain outstanding.
 - [x] Audit the proposed Chapter Two scene windows against live resident schedules and current arc priority; the script records confirmed slots, collisions and recovery requirements.
 - [x] Add Kiran, Deepa, Sandeep and Kavitha to the shared character/relationship/memory registry, People directory and version-nine save normalisation (PR #44).
 - [x] Implement the first tested Chapter Two shared-space slice through the existing character-arc system (PR #135 merged; exact-head and post-merge CI passed).
