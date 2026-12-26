@@ -222,8 +222,15 @@ export function getTaraArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
     const callback = has(flags, 'tara-first-intent') ? 'She remembers that I asked what the ending should make people feel.'
       : has(flags, 'tara-first-group') ? 'She has written the other players’ suggestions beside her preferred ending.'
       : 'She has added a note to listen to the full arrangement before making the final call.';
+    const chapterTwoCallback = has(flags, 'c2-tara-intention')
+      ? 'She has started each rehearsal message with the musical intention before listing the count.'
+      : has(flags, 'c2-tara-communication')
+        ? 'The shared notes now include one clear reference recording and a specific note about each change.'
+        : has(flags, 'c2-tara-accountability')
+          ? 'She has been more direct about naming her own changes instead of expecting the others to guess.'
+          : '';
     return event('tara-arc-arrangement', key, 'Tara', 'Not every change is a challenge', 'square', 'tara-arc-1-complete',
-      'Tara is sitting on the low wall near the square, tapping the set list against her knee. ' + callback + ' One of the other students wants to change the transition into the final song. Tara thinks the current version is stronger, and she has already argued for it twice. “I know I sound like I am defending a throne. I just spent ages getting the timing right.” She looks down at the page. “If I let the transition change, I do not want the whole thing to lose its shape. But I also do not want the others to feel like I only asked for their input after I had decided.”',
+      'Tara is sitting on the low wall near the square, tapping the set list against her knee. ' + callback + ' ' + chapterTwoCallback + ' One of the other students wants to change the transition into the final song. Tara thinks the current version is stronger, and she has already argued for it twice. “I know I sound like I am defending a throne. I just spent ages getting the timing right.” She looks down at the page. “If I let the transition change, I do not want the whole thing to lose its shape. But I also do not want the others to feel like I only asked for their input after I had decided.”',
       [
         { label: 'Suggest trying both transitions once before deciding.', response: '“A rehearsal test. Fine. Then we are arguing about what we hear, not who came up with it.”', effects: effect(key, { trust: 1, respect: 1 }, 'Candy suggested that Tara compare the arrangements in rehearsal rather than win the argument.', 'tara-arc-rehearse') },
         { label: 'Tell her to explain what the current transition is meant to achieve.', response: '“I can explain the reason without making it sound like the other idea is stupid. That would be a start.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy encouraged Tara to explain her musical reasoning without dismissing her collaborators.', 'tara-arc-explain') },
