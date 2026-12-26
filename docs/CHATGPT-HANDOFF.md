@@ -1218,3 +1218,15 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Peacock call should be a sparse, distant accent, not constant foreground loop; real peafowl calls are loud/trumpet-like. Use low level and natural spacing after human audition.
 - Several Kerala recordings (Red-whiskered Bulbul, Indian Scimitar Babbler, etc.) surfaced with CC BY-NC terms; do not use these in a potentially commercial game without a separate owner decision/legal review. Never reintroduce Bengaluru-based bird recordings.
 - No new sound files were downloaded, listened to by Mira, approved or integrated. Candidate metadata only; user/human audition remains required.
+
+
+## Current handoff override — 27 December 2026 (peaceful bird palette expansion)
+
+- User approved continued audio work and specifically wants peacock calls plus more sweet, peaceful birdsong; avoid crow-dominated recordings. The no-horns/no-vehicles rule remains absolute.
+- Added `docs/AUDIO-BIRD-PALETTE.md` with scene-specific bird direction, species targets, candidate links, licence notes, exclusions and an implementation/audition plan.
+- New research candidates: CC BY 4.0 Red-whiskered Bulbul singing at dawn near Munnar, Kerala (genghisattenborough/27869); CC0 Oriental Magpie Robin morning song via SoundSpool mirror (soumen59; original licence must be rechecked); CC0 newer Indian Peafowl several-calls clip (TheKingOfGeeks360/849987). Existing CC0 Chikmagalur peacock ambience and isolated peafowl call remain shortlisted.
+- Explicitly excluded the Bengaluru Common Tailorbird + Red-whiskered Bulbul recording despite its attractive species combination. The user's setting is not Bengaluru and no Bengaluru recording is to be used.
+- Bird bed should be sparse and varied: bulbul, tailorbird, magpie-robin, sunbird and koel character only when season/region/scene support them. Peacock is a rare distant accent because its real call is loud and trumpet-like; never fake it as a soft chirp.
+- No recordings have been downloaded, listened to by Mira, approved or bundled. Candidate metadata is not an artistic approval. Human audition, licence verification, trimming/loop checks and device testing remain required before integration.
+- CI run #52016928667 failed an outdated procedural-ambience test against an earlier PR merge snapshot (the test expected the pre-expansion source and rejected the chirp cleanup listener). Do not report it as green. Re-check the workflow triggered by the latest commit and diagnose against its exact merge SHA before claiming success.
+- PR #153 remains draft/unmerged. Preserve the user's art hold and do not modify story, save data, Android wrapper or unrelated systems.
