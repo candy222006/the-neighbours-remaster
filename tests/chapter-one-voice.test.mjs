@@ -145,3 +145,29 @@ test('every contextual callback can be reached after a route sets its required f
     }
   }
 });
+
+
+test('Ananya, Meera and Devika retain distinct conversational voices', () => {
+  const ananya = [
+    chapterOneStory['tuesday-ananya-open'].text,
+    chapterOneStory['tuesday-ananya-work-chat'].text,
+    chapterOneStory['saturday-team-maintenance-ananya'].text
+  ].join(' ');
+  const meera = [
+    chapterOneStory['wednesday-meera-photo-eye'].text,
+    chapterOneStory['wednesday-meera-client-work'].text,
+    chapterOneStory['saturday-team-maintenance-meera'].text
+  ].join(' ');
+  const devika = [
+    chapterOneStory['thursday-devika-boundaries'].text,
+    chapterOneStory['thursday-devika-personal'].text,
+    chapterOneStory['saturday-team-maintenance-devika'].text
+  ].join(' ');
+
+  assert.match(ananya, /school pickup|garden emergency/i);
+  assert.match(ananya, /how the space would be used|people to be able to sit/i);
+  assert.match(meera, /something people stopped noticing/i);
+  assert.match(meera, /do not want a before-and-after picture/i);
+  assert.match(devika, /deliberate about it/i);
+  assert.match(devika, /three people volunteer for one day each/i);
+});
