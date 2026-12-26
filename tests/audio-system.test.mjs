@@ -11,7 +11,7 @@ const settingsJs = ts.transpileModule(settingsSource, {
 const settingsUrl = 'data:text/javascript;base64,' + Buffer.from(settingsJs).toString('base64');
 const managerJs = ts.transpileModule(managerSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-}).outputText.replace("'./audio-settings'", "'" + settingsUrl + "'");
+}).outputText.replace(/from\\s+(['\"])\\.\\/audio-settings\\1/, 'from \'" + settingsUrl + "\'');
 const [{ normalizeAudioSettings, getEffectiveVolume }, { AudioManager }] = await Promise.all([
   import(settingsUrl),
   import('data:text/javascript;base64,' + Buffer.from(managerJs).toString('base64'))
