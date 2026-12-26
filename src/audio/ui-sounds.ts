@@ -15,7 +15,19 @@ export class UiSoundPlayer {
 
   play(sound: UiSound, volume = 0.65): void {
     const context = this.context;
-    if (!context || context.state !== 'running' || volume <= 0) return;
+    if (!context || volume <= 0) return;
+    if (context.state !== 'running') {
+      void context.resume().then(() => {
+        if (this.context === context && context.state === 'running') this.render(sound, volume);
+      }).catch(() => undefined);
+      return;
+    }
+    this.render(sound, volume);
+  }
+
+  private render(sound: UiSound, volume: number): void {
+    const context = this.context;
+    if (!context || context.state !== 'running') return;
     const now = context.currentTime;
     const level = Math.min(1, Math.max(0, volume)) * 0.18;
 
