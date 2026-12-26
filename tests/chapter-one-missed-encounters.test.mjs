@@ -166,42 +166,53 @@ test('Saturday callback routes record the neighbour contribution for Sunday foll
 });
 
 
+
 test('every Week One scene and contextual callback is reachable with flags earned on the same route', async () => {
   const progression = await loadModule('src/story/progression.ts');
   const requiredFlags = new Set(
     Object.values(chapterOneStory)
       .flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresFlag).filter(Boolean))
   );
-  const queue = [{ id: 'arrival', flags: [] }];
-  const visited = new Set();
   const reachableScenes = new Set();
   const reachableCallbacks = new Set();
+  const maximalFlagsByScene = new Map();
+  const queue = [{ id: 'arrival', flags: [] }];
+  let cursor = 0;
 
-  while (queue.length) {
-    const current = queue.shift();
+  const containsAll = (candidate, required) => required.every(flag => candidate.includes(flag));
+  const enqueue = (id, flags) => {
+    const beat = chapterOneStory[id];
+    assert.ok(beat, 'route points to a missing scene: ' + id);
+    const relevant = [...new Set(flags.filter(flag => requiredFlags.has(flag)))].sort();
+    const existing = maximalFlagsByScene.get(id) ?? [];
+    if (existing.some(candidate => containsAll(candidate, relevant))) return;
+    const survivors = existing.filter(candidate => !containsAll(relevant, candidate));
+    survivors.push(relevant);
+    maximalFlagsByScene.set(id, survivors);
+    queue.push({ id, flags: relevant });
+  };
+
+  enqueue('arrival', []);
+  while (cursor < queue.length) {
+    const current = queue[cursor++];
     const beat = chapterOneStory[current.id];
-    assert.ok(beat, 'route points to a missing scene: ' + current.id);
     const flags = [...new Set([
       ...current.flags,
       ...(beat.enterFlags ?? []).filter(flag => requiredFlags.has(flag))
     ])].sort();
-    const stateKey = current.id + '|' + flags.join(',');
-    if (visited.has(stateKey)) continue;
-    visited.add(stateKey);
-    assert.ok(visited.size <= 100000, 'route-aware audit exceeded its state budget');
+    const state = { relationships: {}, memories: {}, flags };
     reachableScenes.add(current.id);
 
-    const state = { relationships: {}, memories: {}, flags };
     const choices = progression.getAvailableChoices(beat.choices ?? [], state);
     for (const choice of choices) {
       if (choice.requiresFlag) reachableCallbacks.add(current.id + '|' + choice.requiresFlag);
-      const nextFlags = [...new Set([
+      const nextFlags = [
         ...flags,
         ...(choice.effects ?? []).map(effect => effect.flag).filter(flag => flag && requiredFlags.has(flag))
-      ])];
-      queue.push({ id: choice.next, flags: nextFlags });
+      ];
+      enqueue(choice.next, nextFlags);
     }
-    if (beat.next) queue.push({ id: beat.next, flags });
+    if (beat.next) enqueue(beat.next, flags);
   }
 
   assert.deepEqual(
