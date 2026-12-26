@@ -11,7 +11,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 ## Latest progress update — 27 December 2026 (Sunday callback hub and project baseline)
 
-PR #145, [Let Sunday callbacks continue before Chapter One closes](https://github.com/candy222006/the-neighbours-remaster/pull/145), is merged as `ae27e3577f2a240da2e5c021b85ca1076efdac10`. Exact-head CI #52004587607 passed all 334 tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI #52004810990 is in progress. PR #144's project rewind plan is also merged as `fe5d58897a9651369bf94f3f6c98ba13bb4f4c80`; its exact-head and post-merge main CI passed. PR #142's approved 5–6-hour Chapter Two story-only requirement remains on main.
+PR #145, [Let Sunday callbacks continue before Chapter One closes](https://github.com/candy222006/the-neighbours-remaster/pull/145), is merged as `ae27e3577f2a240da2e5c021b85ca1076efdac10`. Exact-head CI #52004587607 passed all 334 tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI #52004810990 passed. PR #144's project rewind plan is also merged as `fe5d58897a9651369bf94f3f6c98ba13bb4f4c80`; its exact-head and post-merge main CI passed. PR #142's approved 5–6-hour Chapter Two story-only requirement remains on main.
 
 The project-wide source review and ordered execution plan is documented in [PROJECT-REWIND-AND-PROGRESS-PLAN.md](PROJECT-REWIND-AND-PROGRESS-PLAN.md). Chapter Two currently has C2-01/C2-12 and C2-02 through C2-08 represented in runtime; C2-09 through C2-14 remain script-only. The 5–6-hour duration is a future acceptance target, not current playtime.
 
