@@ -1218,7 +1218,10 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'LATE MORNING',
-    next: 'sunday-evening',
+    choices: [
+      { label: 'Head home and enjoy the rest of the afternoon.', next: 'sunday-evening' },
+      { label: 'Take a short detour through the lane before heading home.', next: 'sunday-neighbour-walk' }
+    ],
     text: 'The lake is wider than it looked from the path. The water catches the pale morning light, and the hills sit low beyond the far bank. Nothing dramatic happens. I watch a bird skim the surface and disappear among the reeds. For once, I do not feel the need to reach for my phone.'
   },
   'sunday-evening': {
