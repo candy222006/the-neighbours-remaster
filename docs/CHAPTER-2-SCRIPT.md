@@ -547,8 +547,8 @@ Before implementing their personal scenes, add these four residents to the share
 
 ### Script changes required before implementation
 
-- Use Kiran on Monday or Friday evening, not Wednesday.
-- Keep Deepa's scene as a morning Shetty-home scene, but defer its runtime integration until the adult character registry exists.
+- Use Kiran on Monday or Friday evening, not Wednesday; Wednesday remains occupied by Kabir's household arc.
+- Deepa's morning Shetty-home scene can now use her own character key; still test its schedule and arc priority.
 - Keep Meera's editorial scene at her home in an evening window.
 - Keep Devika's agreement scene at her home on Tuesday or Thursday evening; use the other evening for the later exception discussion.
 - Gate the Kabir, Rohan, Tara and Isha callbacks on their existing introductions / completed arc stages as specified above.
@@ -559,15 +559,16 @@ Before implementing their personal scenes, add these four residents to the share
 ## 6. Runtime integration checklist
 
 1. Confirm the date/week mapping in `WorldState`: Chapter Two begins when the world advances to Monday 15 June 2026.
-2. Add the new story events to the existing character-arc event system; do not create a parallel dialogue engine.
-3. Check the exact `WEEKLY_SCHEDULE` entries and arc priority order for every event. Move a scene if it collides; do not suppress an established arc.
-4. Confirm each event's `character` matches a visible, around resident at that location and period. A scene must never appear because Candy selected a map pin alone.
-5. Gate the optional scene on the character's existing introduction/access flags. Do not require every neighbour to have been met.
-6. Use existing relationship/memory handling. Keep effects modest and character-specific; not every scene needs a stat change.
-7. Keep family-call arcs independent and recoverable.
-8. Add tests for every choice destination, flag, relationship boundary, schedule window, missed-scene path and chapter ending.
-9. Add a route audit for a player who participates, a player who observes, and a player who misses the shared-space thread entirely.
-10. Run story validation, tests, TypeScript and production build. Do not claim a manual playthrough until one has actually been performed.
+2. Use the now-registered adult CharacterKeys for Kiran, Deepa, Sandeep and Kavitha; their version-nine save defaults and People entries are already merged in PR #44.
+3. Add the new story events to the existing character-arc event system; do not create a parallel dialogue engine.
+4. Check the exact `WEEKLY_SCHEDULE` entries and arc priority order for every event. Move a scene if it collides; do not suppress an established arc.
+5. Confirm each event's `character` matches a visible, around resident at that location and period. A scene must never appear because Candy selected a map pin alone.
+6. Gate the optional scene on the character's existing introduction/access flags. Do not require every neighbour to have been met.
+7. Use existing relationship/memory handling. Keep effects modest and character-specific; not every scene needs a stat change.
+8. Keep family-call arcs independent and recoverable.
+9. Add tests for every choice destination, flag, relationship boundary, schedule window, missed-scene path and chapter ending.
+10. Add a route audit for a player who participates, a player who observes, and a player who misses the shared-space thread entirely.
+11. Run story validation, tests, TypeScript and production build. Do not claim a manual playthrough until one has actually been performed.
 
 ## 7. Acceptance gates
 
