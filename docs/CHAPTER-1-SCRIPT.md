@@ -5,7 +5,9 @@
 **Scope:** Monday–Sunday, first week at the grandparents' home  
 **Perspective:** First-person Candy POV  
 **Language:** English-led, with frequent, natural Kannada-English code-switching throughout the chapter. Kannada should be heard regularly in family talk, neighbour banter, greetings, teasing, everyday instructions and local conversations—not confined to the tea stall.  
-**Production note:** This is a screenplay and branching reference, not final engine data. Stage directions describe what the player sees or hears; they do not imply a third-person view of Candy.
+**Production note:** This is a first-pass screenplay and branching reference, not final engine data. Stage directions describe what the player sees or hears; they do not imply a third-person view of Candy.
+
+**Runtime authority (26 December 2026):** The current implementation is `src/story/chapter-1.ts`, with progression rules in `src/story/progression.ts` and route expectations covered by the story tests. This screenplay is not a verbatim export of the runtime. Where dialogue, choices, flags or scene order differ, the runtime is authoritative until the line-by-line reconciliation is complete.
 
 ---
 
@@ -21,7 +23,7 @@
 - Choices should change tone, remembered details or later opportunities. They should not all award relationship points.
 - If an optional scene is missed, the chapter continues cleanly. No character should behave as though Candy experienced something the player did not see.
 
-## Initial state
+## Initial state (first-pass illustration)
 
 All flags begin false unless specified otherwise.
 
@@ -48,6 +50,28 @@ memories = []
 Do not expose these flags to the player. They exist to support authored callbacks.
 
 ---
+
+
+
+> **Flag note:** The state list above is illustrative first-pass planning, not the exact runtime schema. Do not copy its names or assume it is exhaustive; use the flags and effects in `src/story/chapter-1.ts` and `src/story/progression.ts`.
+
+## Runtime reconciliation index — 26 December 2026
+
+This index maps the first-pass screenplay to the current playable structure. It records important route differences so future edits do not reintroduce continuity errors. It is a navigation aid, **not** a line-by-line replacement of the screenplay below.
+
+| Day | Runtime structure and current behaviour |
+|---|---|
+| Monday | The compact M01–M05 outline expanded into the playable arrival, gate, family welcome, room, kitchen, veranda and evening conversations. Runtime entry begins at `arrival`; family-memory and household choices are separate optional beats. |
+| Tuesday | The errand can be deferred, then proceeds through the provision shop and tea stall before Ananya's first meeting. Candy may order tea or decline; both choices record that he visited the stall, while the regulars' conversation occurs only on the tea route. The Ananya encounter and later homecoming must not assume Candy spoke with the regulars if he declined. |
+| Wednesday | Candy chooses the green path or town square before encountering Meera near the hedge. Approaching her is optional. The Meera-specific evening conversation requires `met-meera`; a separate path conversation remains available otherwise. Shared recaps do not assume the square was visited or the bakery entered. |
+| Thursday | Ajji's list exists before every departure route. Reviewing it and asking Ajja for directions are optional. Waiting under the awning leads back to shopping before the Devika folder encounter. The list, purchases, mustard-seed stop and homecoming account for the same items. |
+| Friday | Reading with Ajja, gardening with Ajji, and walking the green path are mutually exclusive morning choices. The noticeboard introduces Saturday's activity and the player can accept, defer or decline. Ananya's garden conversation and family/personal evening scenes are optional. The shared Friday close is route-neutral. |
+| Saturday | The morning plan can be accepted, left undecided, declined or reconsidered. The player can attend the shared-corner activity or stay home; both routes receive a complete afternoon and evening. Contribution choices and personal conversations create specific callbacks. The callbacks must describe the actual task and scene that set their flags. |
+| Sunday | The player can go to the lake with family, go alone or stay home. Optional neighbourhood visits, personal follow-ups and the family group call remain available through recovery routes. The evening uses contextual flags for callbacks before the quiet chapter close. |
+
+**Verified runtime metrics:** 261 authored beats; 23,475 all-branch words; 5,528 shortest-route words; 10,904 longest-route words. These are generated content metrics, not estimated playtime. The latest main verification passed 247 tests, story/relationship validation, TypeScript checking and the production build.
+
+**Still outstanding:** This index does not certify that every first-pass paragraph below matches the runtime. Continue the full scene-by-scene comparison and reconcile remaining dialogue, stage directions, choice labels and callbacks against the current source. Do not copy first-pass text into the engine without checking the runtime.
 
 # MONDAY — ARRIVAL
 
