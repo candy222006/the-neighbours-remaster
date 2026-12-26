@@ -159,6 +159,24 @@ test('Saturday dinner reflection contains no duplicated realisation phrase', () 
   assert.doesNotMatch(chapterOneStory['saturday-evening-home-reflection'].text, /I realise I realise/);
 });
 
+
+test('Devika uses measured Kannada in familiar conversations, not only her introduction', () => {
+  for (const id of [
+    'thursday-devika-boundaries',
+    'thursday-devika-personal',
+    'saturday-team-maintenance-devika',
+    'sunday-devika-personal'
+  ]) {
+    assert.match(
+      chapterOneStory[id].text,
+      /[\u0C80-\u0CFF]/,
+      id + ' should carry Devika’s natural Kannada-English voice'
+    );
+  }
+  assert.match(chapterOneStory['thursday-devika-personal'].text, /ನೆಮ್ಮದಿ/);
+  assert.match(chapterOneStory['sunday-devika-personal'].text, /ಕೆಲಸದ ಮಾತೇ ಬೇಡ/);
+});
+
 test('Ananya, Meera and Devika retain distinct conversational voices', () => {
   const ananya = [
     chapterOneStory['tuesday-ananya-open'].text,
