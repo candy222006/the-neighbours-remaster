@@ -2003,7 +2003,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Arjun takes the phone from Nandini and asks whether I have discovered the town's most important landmark: the tea stall where Ajja spends half his mornings. Ajja protests that it is not half. “Then tell us the exact percentage,” Arjun says. I tell him I have been there, and that the tea is decent. He looks offended on Ajja's behalf. “Decent? You need another week.” He asks whether I have been doing anything besides eating and walking. I tell him about the market, the green path and Saturday's neighbourhood gathering. He listens, then says it sounds like I am finally meeting people instead of only hearing about them from the family.`,
+    text: `Arjun takes the phone from Nandini and asks whether Ajja has finally admitted that the tea stall is the town's most important landmark. Ajja protests that it is simply convenient. “Convenient enough to spend half your mornings there?” Arjun asks. “Not half.” “We'll need a spreadsheet.” I laugh. He asks whether I have been doing anything besides eating and walking. I tell him I have been getting used to the house and the lane, noticing small things and figuring out what I would like to explore next. He says that sounds like a decent start, though Ajja will probably provide a full itinerary whether I ask or not.`,
     next: 'sunday-family-call-amma'
   },
 
