@@ -1,6 +1,6 @@
 # The Neighbours — Audio Soundscape Matrix
 
-**Status:** Creative direction / pre-production. No listed sound is currently shipped or audible.
+**Status:** Creative direction plus a limited procedural runtime prototype for grandparents' home and residential lane. No recorded ambience assets are approved or bundled.
 **Scope:** Existing first-week town locations, four authored day periods and deterministic weather model.
 **Rule:** A matrix entry is an editorial target, not permission to play a loop continuously. Layers should be sparse, short, low in the mix and varied enough not to expose repetition.
 
@@ -73,3 +73,8 @@ Build a small reference set before broad coverage:
 6. Two or three very short UI cues.
 
 Every asset must be locally bundled, loop-reviewed, level-matched, rights-checked and listed in `docs/AUDIO-ASSET-REGISTER.md`. The first test should cover only the grandparents' home and adjacent lane; do not build all town locations at once.
+
+
+## First runtime prototype — 27 December 2026
+
+A procedural, offline Web Audio sketch is wired to the grandparents' home and residential lane. Indoor rooms use a soft ceiling-fan/room-tone texture; the veranda and lane use restrained filtered road/leaf noise with sparse synthetic chirps. These sounds are explicitly synthetic placeholders, not recordings and not a claim of locally accurate bird calls. The home-room navigation switches the interior/veranda mix, leaving the home returns to the lane mix, and unrelated destinations remain silent. The prototype respects the existing master/ambience controls, waits for a user gesture, and suspends on backgrounding. Time/weather variation, neighbour homes, public businesses, human audition and Android WebView verification remain future work.
