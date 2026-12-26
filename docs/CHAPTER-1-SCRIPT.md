@@ -1598,7 +1598,7 @@ The wider missed-encounter audit now adds a second safety net: if Candy skips th
 The 28 opening and early Tuesday beats that previously lacked day/period metadata now carry explicit Monday or Tuesday timestamps. All 258 executable Week One beats have a valid day and one of the four daily-world periods. The earlier descriptive label “Late Morning” is normalized to the world-clock period “Morning” so scheduled NPC presence, scene headers, journal dates and save summaries use the same time vocabulary. The Beat type now rejects unsupported period strings, and an automated regression test covers every scene.
 
 
-## Latest reproducible route audit — 26 December 2026
+## Historical route audit — 26 December 2026
 
 After the Sunday neighbourhood-detour recovery was added, the executable Chapter One graph reports:
 
@@ -1611,7 +1611,7 @@ After the Sunday neighbourhood-detour recovery was added, the executable Chapter
 The audit was printed by the automated route-metrics test in CI run 51936025971. The 140-word increase in all-branch content and 409-word increase in the longest route come from making the Sunday personal-visit path reachable after either lake outing. These remain authored-content measurements, not measured playtime. At 150 words per minute, the longest route is roughly 70 minutes of reading; free-roam activity, phone interactions, scene transitions and player pacing are additional and remain unmeasured. Do not inflate the chapter to chase a duration target.
 
 
-## Latest reproducible route audit — 26 December 2026 (Sunday family-call access)
+## Historical route audit — 26 December 2026 (Sunday family-call access)
 
 After the Sunday family group call was made reachable from lake, neighbourhood-walk and personal-neighbour routes, the automated source audit reports:
 
@@ -1624,7 +1624,7 @@ After the Sunday family group call was made reachable from lake, neighbourhood-w
 These figures were printed by the route-metrics test in CI run 51939728526. Relative to the previous audit, the 85-word all-branch increase and 377-word longest-route increase come from the additional Sunday call choices and the ability to combine an outing/personal visit with the family group call. These are authored-content measurements, not measured playtime. At 150 words per minute, the longest route is about 73 minutes of reading; exploration, interactions, travel, transitions and player pacing are additional and unmeasured.
 
 
-## Latest reproducible route audit — 26 December 2026 (Sunday home-call access)
+## Historical route audit — 26 December 2026 (Sunday home-call access)
 
 After adding the family group-call option after the Sunday kitchen, radio and rest activities, the automated source audit reports:
 
@@ -1637,7 +1637,7 @@ After adding the family group-call option after the Sunday kitchen, radio and re
 These figures were printed by the route-metrics test in CI run 51940093763. The 54-word all-branch increase and larger route count reflect the additional Sunday call choices after home activities. The shortest and longest route word counts are unchanged. These remain authored-content measurements, not measured playtime.
 
 
-## Latest reproducible route audit — 26 December 2026 (Saturday homecoming readability pass)
+## Historical route audit — 26 December 2026 (Saturday homecoming readability pass)
 
 The Saturday evening family conversation was tightened from one 410-word block into two sequential beats of 159 and 164 words. The edit removes repeated explanation while preserving the stay-home/attended continuity, both optional follow-up choices and all relationship outcomes. The Devika folder-return line was also corrected to retain Candy's first-person perspective.
 
@@ -1652,7 +1652,7 @@ The automated route-metrics test in CI run 51942678716 reports:
 Compared with the previous audit, the added sequential beat increases the beat count by one, while the tightened prose reduces all-branch and complete-route text by 87 words. The complete route count is unchanged. These are authored-content measurements, not measured playtime.
 
 
-## Latest reproducible route audit — 26 December 2026 (missed-introduction continuity pass)
+## Historical route audit — 26 December 2026 (missed-introduction continuity pass)
 
 The Saturday evening neighbour reflection now remains accurate even when Candy has missed all three first introductions: his impressions are explicitly grounded in what Ajja and Ajji describe, and the optional follow-up asks them what each neighbour contributed. The scene remains optional and preserves the existing choices and outcomes.
 
