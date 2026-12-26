@@ -204,6 +204,24 @@ test('Devika’s residents-agreement storyline remembers practical help and resp
   assert.match(ending.text, /noticeboard updated/);
   const boundary = arc.getDevikaArcEvent('SUNDAY', 'EVENING', 'tea', [...endingFlags, 'devika-arc-crossed-boundary'], { ...stats, respect: 0 });
   assert.equal(boundary.ending, 'cordial-distance');
+
+  const neutralFlags = [
+    ...thirdFlags.filter(flag => flag !== 'saturday-contribution-rota'),
+    'devika-arc-3-complete'
+  ];
+  const professional = arc.getDevikaArcEvent('SUNDAY', 'EVENING', 'tea', neutralFlags, stats);
+  assert.equal(professional.ending, 'professional-respect');
+  assert.match(professional.text, /respect the line between helping and deciding/);
+
+  const repaired = arc.getDevikaArcEvent(
+    'SUNDAY',
+    'EVENING',
+    'tea',
+    [...neutralFlags, 'devika-arc-crossed-boundary'],
+    { ...stats, respect: 3 }
+  );
+  assert.equal(repaired.ending, 'repaired-boundary');
+  assert.match(repaired.text, /did not keep asking/);
 });
 
 test('shared character arc selector prioritises Ananya, then Meera, then Devika', async () => {
