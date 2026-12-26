@@ -230,7 +230,7 @@ export function getMeeraChapterTwoEvent(
   const projectStatus = has('meera-arc-complete')
     ? 'The fold-out essay is finished. She has brought three prints from it to consider for a small local display; she is choosing which image should lead.'
     : has('meera-arc-3-complete')
-      ? 'The consent question has been settled, and the client has seen her revised selection. Meera is still deciding how the three prints should sit together.'
+      ? 'She has decided which images she will not compromise on. The final sequence is still open, and she is deciding how the three prints should sit together.'
       : has('meera-arc-2-complete')
         ? 'She has marked which photographs are cleared for use. The consent question is settled; the order of the prints is still open.'
         : has('meera-arc-1-complete')
