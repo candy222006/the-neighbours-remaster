@@ -1429,3 +1429,10 @@ The recovery pass changes that:
 - This does not manufacture the Thursday folder memory or unlock callbacks that depend on that specific event.
 
 Automated coverage verifies the Sunday options with an empty flag set, the Saturday meeting flags, and the later Meera/Devika arc entry conditions. Further recovery review remains active for a player who skips both the Saturday gathering and all Sunday visits; later scheduled first-meeting opportunities must remain available in the wider campaign.
+
+
+### Sunday route-access correction
+
+The Sunday neighbour detour is now reachable after either the family lake outing or the solo lake outing, not only after choosing to stay home. The player can head home directly or take the lane detour before returning. The home route retains its own direct walk option. This keeps the optional visits discoverable without forcing Candy to abandon the chosen Sunday morning activity.
+
+The Saturday gathering's short greetings now explicitly establish a first encounter with each of Ananya, Meera and Devika when the player attends. A player who skips both the Saturday gathering and the optional Sunday visits still needs a later scheduled first-meeting recovery; that remains part of the wider missed-arc audit.
