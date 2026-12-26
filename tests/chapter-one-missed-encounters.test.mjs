@@ -11,6 +11,31 @@ async function loadModule(path) {
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
 
+async function loadModuleGraph(path, cache = new Map()) {
+  async function compile(moduleUrl) {
+    if (cache.has(moduleUrl.href)) return cache.get(moduleUrl.href);
+    const pending = (async () => {
+      const source = await readFile(moduleUrl, 'utf8');
+      let javascript = ts.transpileModule(source, {
+        compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+      }).outputText;
+      const imports = [...javascript.matchAll(/from\s+(['"])(\.[^'"]+)\1/g)];
+      for (const match of imports) {
+        const specifier = match[2];
+        const childUrl = new URL(specifier.endsWith('.ts') ? specifier : specifier + '.ts', moduleUrl);
+        const childDataUrl = await compile(childUrl);
+        javascript = javascript.replace(match[0], 'from ' + JSON.stringify(childDataUrl));
+      }
+      return 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+    })();
+    cache.set(moduleUrl.href, pending);
+    return pending;
+  }
+
+  const dataUrl = await compile(new URL('../' + path, import.meta.url));
+  return import(dataUrl);
+}
+
 const storySource = await readFile(new URL('../src/story/chapter-1.ts', import.meta.url), 'utf8');
 const storyJs = ts.transpileModule(storySource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
@@ -424,7 +449,7 @@ test('Sunday family video call does not assume Candy visited optional Week One d
 
 
 test('all three principal neighbour introductions recover in Week Two if missed throughout Week One', async () => {
-  const ananya = await loadModule('src/story/arcs/ananya.ts');
+  const ananya = await loadModuleGraph('src/story/arcs/ananya.ts');
   const meera = await loadModule('src/story/arcs/meera.ts');
   const devika = await loadModule('src/story/arcs/devika.ts');
   const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
@@ -463,7 +488,7 @@ test('all three principal neighbour introductions recover in Week Two if missed 
 });
 
 test('principal-neighbour first-meeting recovery does not appear during Week One', async () => {
-  const ananya = await loadModule('src/story/arcs/ananya.ts');
+  const ananya = await loadModuleGraph('src/story/arcs/ananya.ts');
   const meera = await loadModule('src/story/arcs/meera.ts');
   const devika = await loadModule('src/story/arcs/devika.ts');
   const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
