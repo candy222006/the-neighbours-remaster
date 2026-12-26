@@ -315,3 +315,11 @@ test('Thursday shopping list is prepared before every route reaches the market',
   assert.match(chapterOneStory['thursday-list'].text, /reads it back: coffee powder, jaggery, mustard seeds and a small bunch of coriander/i);
   assert.equal(chapterOneStory['thursday-route'].next, 'thursday-market');
 });
+
+
+test('Friday closing narration stays true across the mutually exclusive morning choices', () => {
+  const morning = chapterOneStory['friday-morning'].choices;
+  assert.deepEqual(morning.map(choice => choice.next), ['friday-reading', 'friday-garden', 'friday-path']);
+  assert.doesNotMatch(chapterOneStory['friday-end'].text, /a little reading, a walk, a few household jobs/i);
+  assert.match(chapterOneStory['friday-end'].text, /ordinary rhythm of the house and the neighbourhood/i);
+});
