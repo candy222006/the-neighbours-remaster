@@ -22,6 +22,14 @@ test('the neighbour-home registry contains the five real neighbour households an
   assert.equal(homes.getNeighbourHome('unknown-home'), undefined);
 });
 
+test('Devika home includes the kitchen connected to the dining area', () => {
+  const kitchen = homes.getNeighbourRoom('devika-home', 'kitchen');
+  assert.ok(kitchen);
+  assert.equal(kitchen.access, 'invitation');
+  assert.deepEqual(kitchen.connections, ['dining-area']);
+  assert.ok(kitchen.hotspots.some(item => item.id === 'kitchen-kettle' && item.actions.includes('help')));
+});
+
 test('the canonical principal-house directory contains exactly six homes and all household residents', () => {
   assert.deepEqual(
     homes.PRINCIPAL_HOUSES.map(house => house.id),
