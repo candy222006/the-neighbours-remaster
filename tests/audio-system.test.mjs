@@ -5,6 +5,7 @@ import ts from 'typescript';
 
 const settingsSource = await readFile(new URL('../src/audio/audio-settings.ts', import.meta.url), 'utf8');
 const managerSource = await readFile(new URL('../src/audio/audio-manager.ts', import.meta.url), 'utf8');
+const mainSource = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 const settingsJs = ts.transpileModule(settingsSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
@@ -156,4 +157,16 @@ test('effect playback is bounded and one-shots are not replayed after interrupti
   assert.equal(firstEffect.disposed, true);
   manager.resumeFromUserGesture();
   assert.equal(firstEffect.plays, 1);
+});
+
+test('Settings exposes persistent audio controls without changing legacy text settings', () => {
+  for (const id of ['audio-master', 'audio-music', 'audio-ambience', 'audio-effects', 'audio-muted']) {
+    assert.match(mainSource, new RegExp('id="' + id + '"'));
+  }
+  assert.match(mainSource, /audio:\s*audioSettings/);
+  assert.match(mainSource, /normalizeAudioSettings\(candidate\.audio\)/);
+  assert.match(mainSource, /textScale, textSpeed, skipReadText, audio:/);
+  assert.match(mainSource, /id="text-size"/);
+  assert.match(mainSource, /id="text-speed"/);
+  assert.match(mainSource, /id="skip-read-text"/);
 });
