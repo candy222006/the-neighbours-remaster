@@ -818,7 +818,8 @@ test('Sunday family and solo outings offer distinct lake scenes before convergin
     'sunday-family-video-call'
   ]);
   for (const id of ['sunday-home-kitchen', 'sunday-home-radio', 'sunday-home-rest']) {
-    assert.equal(story[id].next, 'sunday-evening');
+    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-evening'));
+    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-family-video-call'));
   }
 });
 
