@@ -222,6 +222,12 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 **Goal:** validate the authored experience before expanding the amount of content.
 
+- [x] Merge the long-form campaign architecture proposal (PR #41); it defines the future campaign direction without claiming later chapters are playable.
+- [x] Draft and merge Chapter Two, “The Shape of Ordinary Days,” in `docs/CHAPTER-2-SCRIPT.md`; the full two-week chapter remains unimplemented.
+- [x] Audit the proposed Chapter Two scene windows against live resident schedules and current arc priority; the script records confirmed slots, collisions and recovery requirements.
+- [x] Add Kiran, Deepa, Sandeep and Kavitha to the shared character/relationship/memory registry, People directory and version-nine save normalisation (PR #44).
+- [~] Implement the first Chapter Two shared-space slice through the existing character-arc system (PR #45); final CI and merge pending. Remaining household/youth scenes, date-boundary close and full route audits are outstanding.
+
 - [x] Week One story expansion merged.
 - [ ] Playtest Week One from a clean save and from a migrated save; record actual duration, dead ends, repetition and missed context.
 - [ ] Fix continuity and pacing issues found in playtesting rather than adding words to meet an estimate.
