@@ -1209,3 +1209,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Added audition-only nature candidates to the asset register and audition sheet: CC0 Chalakudy River ambience recorded in Aluva, Kerala (43 MB WAV); CC0 Lakeshore Birds (574 KB MP3); CC BY 4.0 Nilgiris/Western Ghats forest ambience (6.7 MB WAV, one close fly buzz noted); and CC0 rain/leaves/stream/birds loop recorded in New York (76 MB WAV).
 - These are not downloaded, listened to by Mira, approved or shipped. The river/forest candidates are geographically closer to the project's broad region; the others are generic sound-layer references. Keep licence details and the CC BY attribution exact if selected.
 - Do not treat a candidate's CC0 licence as proof of artistic fit. Human audition, loop inspection, loudness/file-size processing and user approval are still required before bundling.
+
+## Current handoff override — 27 December 2026 (peacock and sweet birds)
+
+- User wants peacock sounds and a broader, sweeter, more peaceful songbird palette; specifically avoid a crow-dominated soundscape. Keep the overall no-horns/no-vehicles/nature-only policy unchanged.
+- Candidate sources added to register/audition sheet: CC0 `Jungle Morning - Peacock` recorded in Chikmagalur, Karnataka (Freesound kajoo/507152); CC0 isolated male Indian peafowl call (Kinoton/688203); CC0 `Morning Birds in a Quiet Urban Garden` (Ukraine; generic layer only); CC0 dawn chorus by SamsterBirdies (Washington; generic layer only).
+- Regional bird species/character to seek: red-whiskered/ red-vented bulbuls, tailorbirds, sunbirds, magpie-robins, koels and other gentle Western Ghats songbirds. Avoid crow-heavy recordings and harsh/repetitive alarm-like calls.
+- Peacock call should be a sparse, distant accent, not constant foreground loop; real peafowl calls are loud/trumpet-like. Use low level and natural spacing after human audition.
+- Several Kerala recordings (Red-whiskered Bulbul, Indian Scimitar Babbler, etc.) surfaced with CC BY-NC terms; do not use these in a potentially commercial game without a separate owner decision/legal review. Never reintroduce Bengaluru-based bird recordings.
+- No new sound files were downloaded, listened to by Mira, approved or integrated. Candidate metadata only; user/human audition remains required.
