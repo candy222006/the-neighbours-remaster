@@ -118,7 +118,7 @@ test('Saturday evening reflections remain coherent whether Candy attended the ga
   assert.match(home, /Ajja and Ajji fill in the morning's details/);
   assert.match(home, /whether the morning made the neighbourhood feel more familiar/);
   assert.match(home, /From what they describe, there was plenty/);
-  assert.match(homeReflection, /familiarity looks effortless from outside/);
+  assert.match(homeReflection, /It looks easy when you see them together now/);
   assert.doesNotMatch(home, /arriving at the gathering/);
   assert.match(chapterOneStory['saturday-end'].text, /I step out for a moment before dinner/);
   assert.match(chapterOneStory['saturday-end'].text, /smell of damp soil carries down the lane/);
@@ -134,7 +134,7 @@ test('Saturday neighbour reflections remain coherent when all first meetings wer
   const followup = chapterOneStory['saturday-evening-neighbours'].text;
   assert.match(overview, /the neighbours' names come up as Ajja and Ajji remember small moments/);
   assert.match(overview, /I realise I know only a fraction of what each person brought to it/);
-  assert.equal((overview.match(/familiarity looks effortless from outside/g) ?? []).length, 1);
+  assert.equal((overview.match(/It looks easy when you see them together now/g) ?? []).length, 1);
   assert.doesNotMatch(overview, /Ananya thought about how the space would be used|Meera noticed people at work|Devika kept the jobs clear and fair/);
   assert.match(followup, /I ask what each of the three neighbours contributed/);
   assert.match(followup, /Ananya kept thinking about how the space would be used after the work was done/);
