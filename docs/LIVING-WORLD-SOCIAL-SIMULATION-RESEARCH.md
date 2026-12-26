@@ -492,6 +492,28 @@ The following paths/functions were inspected on the repository baseline used for
 | Existing architecture guidance | `docs/INTERACTIVE-WORLD-ARCHITECTURE.md` — “Character presence and social interaction”; `docs/GAME-DESIGN.md` — “Living-world simulation” and “Relationship model”; `docs/TECHNICAL-DECISIONS.md` — target platform and persistence constraints |
 | Existing regression coverage | `tests/social-dialogue.test.mjs`, `tests/place-registry.test.mjs`, `tests/public-place-hours.test.mjs`, `tests/neighbour-home-visits.test.mjs`, `tests/character-arc-recovery.test.mjs` |
 
+
+---
+
+## 13. Feature-owner review — Phase 1 decisions (27 December 2026)
+
+Avi reviewed this brief and agreed with the proposed first vertical slice, with the following decisions now treated as the Phase 1 design contract:
+
+- **Participants/location:** keep Ramesh and Leela at the market. Their current authored schedule rows both place them at `market`, `status: 'around'`, during `MORNING`; their activities are complementary (morning produce delivery/stall arrangement and greens/spice preparation).
+- **Visibility:** resolve and present the ambient exchange only when Candy visits that same public location. Do not simulate or persist off-screen conversations in Phase 1. Reopening the same market visit in the same world window must produce the same result.
+- **Player role:** Candy is an observer only. No join, interruption, or dialogue-choice interaction in this first slice.
+- **Topics:** ordinary public market life only — weather, deliveries, seasonal produce, stall setup and the rhythm of the market.
+- **Explicit exclusions:** no family matters, personal confidences, romance or relationship facts, private-home conversations, authored arc outcomes, secrets, or information learned only through Candy.
+- **No side effects:** no story flags, journal entries, player relationship changes, NPC relationship scores, save writes, economy changes or stock mutations.
+- **Future direction:** this is a proof of the event contract, not the full living-world target. Broader everyday pair and small-group conversations across households and younger residents remain a later milestone. Pets are a separate follow-on system.
+- **Ownership:** Avi owns the runtime implementation after this research document is merged. This PR remains documentation-only.
+
+### Current-main schedule recheck
+
+The original architecture audit remains pinned to baseline commit `cf2891a7da84292c311126ce819ce78b76a61f3e` so readers can distinguish the inspected snapshot from later changes. After PR #159 advanced main, the Phase 1 participant overlap was rechecked against current main commit `84012e79bb809d93159ea32a26088e9af0cca030` (`src/world/daily-loop.ts`, `WEEKLY_SCHEDULE`, lines 84–85): both `ramesh-market-vendor` and `leela-market-vendor` are still authored as `around` at `market` for `MORNING`, every day. The proposed first slice therefore remains grounded in a real schedule overlap and does not invent a meeting or modify the schedule.
+
+No runtime files, tests, save data, shared handoff/roadmap documents, audio files, or other branches were changed as part of this review update.
+
 ---
 
 **Recommendation:** approve the Phase 1 stateless market encounter as the first vertical slice, then review its feel before committing to NPC relationship scores or a persistent knowledge graph. The neighbourhood should feel inhabited through small, believable moments—not through a heavyweight simulation running invisibly all the time.
