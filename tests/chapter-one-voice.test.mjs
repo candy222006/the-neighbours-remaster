@@ -167,7 +167,7 @@ test('Ananya, Meera and Devika retain distinct conversational voices', () => {
   assert.match(ananya, /school pickup|garden emergency/i);
   assert.match(ananya, /how the space would be used|people to be able to sit/i);
   assert.match(meera, /something people stopped noticing/i);
-  assert.match(meera, /not to photograph only the finished result/i);
+  assert.match(meera, /do not want a before-and-after picture/i);
   assert.match(devika, /deliberate about it/i);
   assert.match(devika, /three people volunteer for one day each/i);
 });
