@@ -467,11 +467,10 @@ These are not ten mandatory conversations. The runtime should surface only the c
 
 ### C2-14 — The square after the conversation
 
-**Setting:** Sunday evening at the grandparents' veranda, with an optional noticeboard revisit at the square.  
-**Present:** Ajja and Ajji are available at home; the player may choose whether to revisit the square before returning.  
-**Purpose:** Close the chapter without announcing that the neighbourhood has become a family.
+**Setting:** The end-of-chapter transition after Sunday 28 June, with an optional noticeboard revisit before the date advances.  
+**Purpose:** Close the chapter without forcing a character encounter into a slot already occupied by an established arc. The closing should be a short first-person reflection/journal transition, not a new NPC event. If the player has not completed the shared-space thread, use the observer version and make clear that residents reached their own modest arrangement.
 
-The square is quieter now. The bench is not exactly where it was last week. The noticeboard has a fresh sheet, but one corner is already curling. The path is clear enough for two people to pass without turning sideways.
+The next time I pass the square, it is quieter. The bench is not exactly where it was last week. The noticeboard has a fresh sheet, but one corner is already curling. The path is clear enough for two people to pass without turning sideways.
 
 A few residents are still around. They are not all facing the same direction or waiting for a speech. One person is checking a phone. Another is carrying a bag home. A child is asking whether the chalk marks are permanent.
 
@@ -532,7 +531,42 @@ The final implementation should use the smallest set of flags that preserves gen
 
 ---
 
-## 5. Runtime integration checklist
+## 5. Schedule and character-model audit
+
+The current implementation was inspected before this script was written. The following constraints are confirmed against `src/world/daily-loop.ts`, `src/story/arcs/index.ts`, the existing character arc modules and `src/story/types.ts`.
+
+### Confirmed schedule windows and collisions
+
+- **Ananya / Meera / Devika at the square:** all three have an authored Saturday afternoon presence at `square`. Ananya's current week-two square event is Saturday morning, so the proposed Chapter Two Saturday-afternoon group scene does not collide with that specific event. Keep the afternoon slot and test the actual candidate resolver.
+- **Deepa:** she is scheduled at `shetty-home` every morning. She is not currently a `CharacterKey`, so a relationship-backed arc event cannot yet be attributed to her.
+- **Kiran:** he is scheduled at `shetty-home` on Monday, Wednesday and Friday evenings. Wednesday evening also has Kabir's existing household arc; use Monday or Friday for Kiran. Kiran is not currently a `CharacterKey`.
+- **Saraswathi (Ajji):** she is available at the grandparents' home every evening, but Sunday evening is reserved for her fourth existing arc stage. Use a different evening for the optional plant conversation.
+- **Meera at home:** she is scheduled at `meera-home` on Monday, Wednesday and Friday evenings. Her current arc uses the green path in the morning and tea stall in the evening, so the home slot is a better candidate for this separate editorial scene.
+- **Devika at home:** she is scheduled at `devika-home` on Tuesday and Thursday evenings. Her existing arc uses the tea stall and Thursday morning market; the home slot avoids those authored events.
+- **Kabir:** Saturday afternoon at `shetty-home` is his first-meeting slot. The new model-town follow-up must require `met-kabir`; it can then use that period without replacing his first meeting.
+- **Rohan:** he is scheduled at `nayak-home` on several evenings. His first meeting can occur on an evening there, and his third follow-up is Sunday evening at the same home. Use Tuesday, Thursday or Saturday evening and require `met-rohan`.
+- **Tara:** she is scheduled at `nayak-home` on weekday afternoons. Her first meeting uses that window; require `met-tara` before offering the later rehearsal conversation. Her existing follow-ups are Saturday evening at the square, Tuesday evening at the café and Friday evening at home.
+- **Isha:** her home availability is Tuesday/Thursday afternoon and Saturday morning, which is also where her first meeting and three existing follow-ups are authored. The new print-size callback must be gated until `isha-arc-3-complete`; otherwise it would compete with her existing story.
+- **Chapter close:** Sunday evening at the grandparents' home is not a safe new NPC-event slot because Ajji's existing arc closes there. Use a date-boundary narration/journal transition after 28 June instead of inserting another character event into that period.
+
+### Character-model blocker
+
+The current `CharacterKey`, relationship book, memory book, save normaliser and People directory include Ananya, Meera, Devika, the four younger residents, the immediate family and the grandparents. They do **not** include Kiran, Deepa, Sandeep or Kavitha. Although these four adults already have resident schedules and household presence, the current `CharacterArcEvent` contract cannot safely attribute relationship effects or persistent memories to them.
+
+Before implementing their personal scenes, add these four residents to the shared character registry, empty relationship/memory defaults, save normalisation and People directory. Keep save schema version 9 if the new records can be added through the existing additive normalisation path. Do not fake an adult's story by attaching it to a different household member's relationship record.
+
+### Script changes required before implementation
+
+- Use Kiran on Monday or Friday evening, not Wednesday.
+- Keep Deepa's scene as a morning Shetty-home scene, but defer its runtime integration until the adult character registry exists.
+- Keep Meera's editorial scene at her home in an evening window.
+- Keep Devika's agreement scene at her home on Tuesday or Thursday evening; use the other evening for the later exception discussion.
+- Gate the Kabir, Rohan, Tara and Isha callbacks on their existing introductions / completed arc stages as specified above.
+- Implement the chapter close as a date-boundary transition, not an NPC event competing with Ajji's arc.
+
+---
+
+## 6. Runtime integration checklist
 
 1. Confirm the date/week mapping in `WorldState`: Chapter Two begins when the world advances to Monday 15 June 2026.
 2. Add the new story events to the existing character-arc event system; do not create a parallel dialogue engine.
@@ -545,7 +579,7 @@ The final implementation should use the smallest set of flags that preserves gen
 9. Add a route audit for a player who participates, a player who observes, and a player who misses the shared-space thread entirely.
 10. Run story validation, tests, TypeScript and production build. Do not claim a manual playthrough until one has actually been performed.
 
-## 6. Acceptance gates
+## 7. Acceptance gates
 
 Chapter Two is not ready to call playable until:
 
