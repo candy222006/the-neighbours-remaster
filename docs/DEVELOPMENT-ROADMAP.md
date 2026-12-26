@@ -9,7 +9,7 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 27 December 2026 (baseline `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`). Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest progress update — 27 December 2026 (Sunday callback hub and project baseline)
+## Latest progress update — 27 December 2026 (neighbour-home interaction slice)
 
 PR #145, [Let Sunday callbacks continue before Chapter One closes](https://github.com/candy222006/the-neighbours-remaster/pull/145), is merged as `ae27e3577f2a240da2e5c021b85ca1076efdac10`. Exact-head CI #52004587607 passed all 334 tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI #52004810990 passed. PR #146, [Refresh Chapter One metrics and Sunday crosswalk](https://github.com/candy222006/the-neighbours-remaster/pull/146), is also merged; exact-head CI #52005138396 and post-merge main CI #52005408465 passed. PR #144's project rewind plan is also merged as `fe5d58897a9651369bf94f3f6c98ba13bb4f4c80`; its exact-head and post-merge main CI passed. PR #142's approved 5–6-hour Chapter Two story-only requirement remains on main.
 
