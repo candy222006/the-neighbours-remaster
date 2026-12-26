@@ -1,7 +1,7 @@
 import './style.css';
 import { AudioManager } from './audio/audio-manager';
 import { UiSoundPlayer, type UiSound } from './audio/ui-sounds';
-import { ProceduralAmbiencePlayer } from './audio/procedural-ambience';
+import { ProceduralAmbiencePlayer, resolveHomeAmbienceScene, resolveLocationAmbienceScene } from './audio/procedural-ambience';
 import { DEFAULT_AUDIO_SETTINGS, normalizeAudioSettings, type AudioSettings } from './audio/audio-settings';
 import { animateSceneEntrance } from './animation/scene-motion';
 import { EMPTY_CUTSCENE_STATE } from './animation/cutscene';
@@ -2395,7 +2395,7 @@ function renderTownLife(): void {
   }
 }
 function renderDailyLife(): void {
-  if ($('#home-exploration-modal').hidden) ambiencePlayer.setScene(state.world.locationId === 'lane' ? 'residential-lane' : null);
+  if ($('#home-exploration-modal').hidden) ambiencePlayer.setScene(resolveLocationAmbienceScene(state.world.locationId));
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
   const currentDate = getWorldDate(state.world);
@@ -2643,7 +2643,7 @@ function openHomeExploration(roomId: HomeRoom['id'] = 'living-room'): void {
   $('#home-room-art').hidden = false;
   $('#home-room-layout').classList.remove('is-neighbour-home');
   selectedHomeRoom = roomId;
-  ambiencePlayer.setScene(roomId === 'veranda' ? 'home-veranda' : 'home-interior');
+  ambiencePlayer.setScene(resolveHomeAmbienceScene(roomId));
   selectedHomeHotspot = getHomeRoom(roomId).hotspots[0]?.id ?? null;
   renderHomeExploration();
   $('#home-exploration-modal').hidden = false;
