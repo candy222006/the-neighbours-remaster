@@ -23,7 +23,7 @@ export type NeighbourHomeAccess = {
 
 export type NeighbourHomeResult =
   | { ok: true; state: NeighbourHomeVisit; hotspot?: NeighbourHomeHotspot; action?: NeighbourHomeAction; responseText?: string; storyFlag?: string; invited?: boolean }
-  | { ok: false; state: NeighbourHomeVisit | null; reason: 'not-visiting' | 'unknown-home' | 'unknown-room' | 'room-locked' | 'unknown-hotspot' | 'action-unavailable' | 'already-done' | 'wrong-house' };
+  | { ok: false; state: NeighbourHomeVisit | null; reason: 'not-visiting' | 'unknown-home' | 'unknown-room' | 'room-locked' | 'unknown-hotspot' | 'action-unavailable' | 'already-done' | 'not-connected' | 'wrong-house' };
 
 export function beginNeighbourHomeVisit(
   homeId: NeighbourHouseId,
@@ -56,8 +56,11 @@ export function moveWithinNeighbourHome(
 ): NeighbourHomeResult {
   if (!state) return { ok: false, state: null, reason: 'not-visiting' };
   if (!getNeighbourHome(state.homeId)) return { ok: false, state, reason: 'unknown-home' };
+  const current = getNeighbourRoom(state.homeId, state.roomId);
+  if (!current) return { ok: false, state, reason: 'unknown-room' };
   const target = getNeighbourRoom(state.homeId, targetRoomId);
   if (!target) return { ok: false, state, reason: 'unknown-room' };
+  if (!(current.connections ?? []).includes(targetRoomId)) return { ok: false, state, reason: 'not-connected' };
   if (!canEnterNeighbourRoom(target, access)) return { ok: false, state, reason: 'room-locked' };
   return { ok: true, state: { ...state, roomId: target.id } };
 }
