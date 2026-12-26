@@ -16,6 +16,7 @@ import { getCharacterArcEvent } from './story/arcs';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
+import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
@@ -1128,6 +1129,33 @@ function renderMarket(): void {
     products.append(card);
   }
 }
+function recordPublicPlaceVisitNow(placeId: PublicPlaceId): number {
+  const result = recordPublicPlaceVisit(placeId, state.world.dayIndex, state.world.periodIndex, state.flags);
+  state.flags = result.flags;
+  return result.visitCount;
+}
+
+function recordPublicPlaceActivityVisit(activityId: string): void {
+  const placeByActivity: Record<string, PublicPlaceId> = {
+    'visit-store': 'provision',
+    'tea-break': 'tea',
+    'visit-bakery': 'bakery',
+    'visit-pharmacy': 'pharmacy',
+    'visit-market': 'market',
+    'visit-cafe': 'cafe'
+  };
+  const placeId = placeByActivity[activityId];
+  if (placeId) recordPublicPlaceVisitNow(placeId);
+}
+
+function takePublicPlaceReturnCallback(placeId: PublicPlaceId, interactionKey: string, lines: string[]): string | null {
+  const visitCount = getPublicPlaceVisitCount(placeId, state.flags);
+  if (visitCount < 2 || !lines.length || hasPublicPlaceReturnCallback(interactionKey, visitCount, state.flags)) return null;
+  const line = lines[(visitCount - 2) % lines.length];
+  state.flags = markPublicPlaceReturnCallback(interactionKey, visitCount, state.flags);
+  return line;
+}
+
 function askMarketVendor(): void {
   const stall = getMarketStall(activeMarketStall);
   if (!stall) return;
@@ -2400,6 +2428,7 @@ function renderDailyLife(): void {
       if (!result) return;
       state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + result.activity.description);
       recordJournalEntry('activity', result.activity.label, result.activity.description);
+      recordPublicPlaceActivityVisit(result.activity.id);
       state.world = result.state;
       if (result.activity.id === 'visit-store' && !state.flags.includes('visited-provision')) state.flags.push('visited-provision');
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
@@ -3448,6 +3477,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedNeighbourHome) { enterNeighbourHome(selectedNeighbourHome); return; }
   if (selectedMapLocation === 'cafe') {
     if (!state.flags.includes('visited-cafe')) { toast('You have not visited the café yet.'); return; }
+    if (state.mode === 'free-roam') recordPublicPlaceVisitNow('cafe');
     $('#town-map-modal').hidden = true;
     renderCafe();
     $('#cafe-modal').hidden = false;
@@ -3455,6 +3485,7 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   if (selectedMapLocation === 'market') {
     if (!state.flags.includes('visited-market')) { toast('You have not visited the market yet.'); return; }
+    if (state.mode === 'free-roam') recordPublicPlaceVisitNow('market');
     $('#town-map-modal').hidden = true;
     renderMarket();
     $('#market-modal').hidden = false;
@@ -3462,6 +3493,7 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   if (selectedMapLocation === 'pharmacy') {
     if (!state.flags.includes('visited-pharmacy')) { toast('You have not visited the pharmacy yet.'); return; }
+    if (state.mode === 'free-roam') recordPublicPlaceVisitNow('pharmacy');
     $('#town-map-modal').hidden = true;
     renderPharmacy();
     $('#pharmacy-modal').hidden = false;
@@ -3469,6 +3501,7 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   if (selectedMapLocation === 'bakery') {
     if (!state.flags.includes('visited-bakery')) { toast('You have not visited the bakery yet.'); return; }
+    if (state.mode === 'free-roam') recordPublicPlaceVisitNow('bakery');
     $('#town-map-modal').hidden = true;
     renderBakery();
     $('#bakery-modal').hidden = false;
@@ -3477,6 +3510,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'tea') {
     if (!state.flags.includes('visited-tea-stall')) { toast('You have not stopped here yet.'); return; }
     if (state.mode === 'free-roam') {
+      recordPublicPlaceVisitNow('tea');
       state.world = travelToPlace(state.world, 'tea');
       save(true);
       renderDailyLife();
@@ -3490,6 +3524,7 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   if (!canVisitStore) { toast('You have not met Ravi uncle yet.'); return; }
+  if (state.mode === 'free-roam') recordPublicPlaceVisitNow('provision');
   $('#town-map-modal').hidden = true;
   $('#store-modal').hidden = false;
   selectedStoreItem = null;
