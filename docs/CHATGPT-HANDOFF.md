@@ -1,3 +1,12 @@
+## Current handoff override — 26 December 2026 (Sunday screenplay/runtime reconciliation)
+
+- **Open PR #109:** [Reconcile Sunday screenplay outline with executable routes](https://github.com/candy222006/the-neighbours-remaster/pull/109). Initial screenplay crosswalk commit: `4374d1a6a3ebc520faf6baf2356a779cbca51fdf`; handoff and roadmap updates are included on the same branch. Use PR #109 for the current head SHA and CI status; the change is documentation-only and awaits verification/merge.
+- Added a scene-by-scene U01–U05 crosswalk to `docs/CHAPTER-1-SCRIPT.md`, checked against `src/story/chapter-1.ts`. It documents the family/solo/home branches, lake convergence, Sunday visits to Ananya/Meera/Devika including missed-introduction recovery, optional group call, flag-gated evening callbacks and terminal Sunday-night close.
+- Explicitly marks the first-pass passive gate-visibility description, dining-area recap and dusk timing as design intent superseded by runtime, preventing the older draft from being mistaken for current playable sequence.
+- Existing automated coverage was reviewed: `tests/story.test.mjs` checks Sunday route distinction, callback gating, home activities and chronological transitions; `tests/chapter-one-missed-encounters.test.mjs` checks all three Sunday first-meeting recoveries and family-call access. No runtime or test files changed in this documentation pass.
+- **Next:** continue chronological screenplay reconciliation with Saturday, then work backwards through Friday and earlier days. Keep runtime changes separate from documentation corrections and add tests only for uncovered behaviour.
+- Asset-upload hold remains active; no artwork inspected or modified. No interim playtest or Android packaging.
+
 ## Current handoff override — 26 December 2026 (Week Two recovery progression verification)
 
 - **Merged PR #107:** [Verify missed neighbour introductions continue into later arc stages](https://github.com/candy222006/the-neighbours-remaster/pull/107). Test-only merge commit: `5d7260af0c96523a3e3d37467d631ac99fe53b75`.

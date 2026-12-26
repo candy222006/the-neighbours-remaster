@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Week Two recovery progression verification)
+## Latest editorial update — 26 December 2026 (Sunday screenplay/runtime reconciliation)
+
+Open PR #109 adds a scene-by-scene U01–U05 crosswalk in `docs/CHAPTER-1-SCRIPT.md`, checked against the current executable Sunday route graph. It records the family/solo/home branches, optional neighbour visits (including missed-introduction recovery), family group-call insertion points, flag-gated evening callbacks and terminal Sunday-night close. It also labels the first-pass passive gate-visibility, dining-area and dusk descriptions as superseded by runtime rather than silently treating the first-pass script as current. Documentation-only; no runtime, test, save-data or artwork changes. Existing Sunday route, callback and chronology coverage was reviewed in `tests/story.test.mjs` and `tests/chapter-one-missed-encounters.test.mjs`. PR #109 is open and awaiting CI/merge. Continue with Saturday screenplay reconciliation, then Friday and earlier days. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Week Two recovery progression verification)
 
 Merged PR #107 (`5d7260af0c96523a3e3d37467d631ac99fe53b75`) extends the missed-introduction tests beyond first-scene availability. The real Ananya, Meera and Devika arc selectors are verified to advance from their Week Two recovery into their next authored stages (Ananya's Week Two square-design stage, Meera's consent stage and Devika's market-agreement stage), and not replay the completed recovery at its original time/location. GitHub Actions run #51974813141 passed on exact PR head `b0e08aa8aea9dc001ebdb71e32f7789dbb663f22`. Test-only change; runtime story and save behaviour are unchanged. This closes a narrow progression-test gap, not full campaign accessibility certification. Continue the Week One optional-scene/route audit and screenplay reconciliation. Asset-upload hold and Android-packaging deferral remain in force.
 
