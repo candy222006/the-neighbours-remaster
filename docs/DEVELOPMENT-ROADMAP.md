@@ -4,6 +4,10 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
+## Latest editorial update — 26 December 2026 (grandparent recurring-story voice pass)
+
+Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kannada-English speech to all eight recurring Ajja/Ajji story scenes and adds regression coverage for spoken Kannada and distinct voice anchors. GitHub Actions run #51969847174 passed story/relationship validation, TypeScript checking and the production build on the exact PR head. No story gates, relationship effects, save data, beat counts or authored-word metrics changed. The recurring grandparent arc voice pass is complete; continue the Week One voice review across neighbour and household conversations, then finish optional-scene/missed-encounter review and screenplay reconciliation. Asset-upload hold and Android-packaging deferral remain in force.
+
 ## Status language
 
 - [x] First version implemented and covered by repository tests where applicable.
