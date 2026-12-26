@@ -348,3 +348,13 @@ test('all Chapter One narration stays inside Candy’s first-person perspective'
   assert.match(chapterOneStory['friday-noticeboard'].text, /“If you do not have any/);
   assert.deepEqual(violations, [], 'narration must remain inside Candy’s first-person perspective');
 });
+
+test('Candy’s direct Chapter One dialogue avoids casual bro filler and repeated deferential address', () => {
+  const directDialogue = Object.values(chapterOneStory)
+    .filter(beat => beat.speaker === 'Candy')
+    .map(beat => beat.text)
+    .join(' ');
+  assert.doesNotMatch(directDialogue, /\bbro\b/i);
+  assert.ok((directDialogue.match(/\bsir\b/gi) ?? []).length <= 1);
+  assert.ok((directDialogue.match(/\bmadam\b/gi) ?? []).length <= 1);
+});
