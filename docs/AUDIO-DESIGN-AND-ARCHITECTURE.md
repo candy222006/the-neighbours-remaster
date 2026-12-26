@@ -49,7 +49,7 @@ Core principles:
 | Modal open/close and scene transitions | Duck or pause appropriate layers without cutting the world abruptly |
 | Android WebView wrapper (future milestone) | Validate user-gesture unlock, focus loss, interruptions and offline playback |
 
-The current main branch is not an audio-enabled build. This audit deliberately does not claim that ambience or music playback already exists.
+At the audited baseline, the main branch had no audio playback. The current audio PR adds the isolated manager and persistent settings controls, but still has an empty asset manifest: no ambience or music is yet audible in the game.
 
 ## 3. Recommended technical direction
 
@@ -189,11 +189,11 @@ Do not add empty placeholder sound files or commit unlicensed downloads merely t
 ## 7. Production sequence
 
 ### Phase A — foundation
-- Implement typed audio settings with backward-compatible defaults.
-- Implement user-gesture unlock and lifecycle handling.
-- Add separate category buses and bounded playback.
-- Add a Settings UI and tests for persistence/defaults.
-- Start with a small set of temporary, clearly labelled test assets.
+- [x] Implement typed audio settings with backward-compatible defaults.
+- [x] Implement user-gesture unlock and lifecycle handling.
+- [x] Add separate category gains and bounded playback.
+- [x] Add persistent Settings UI controls and tests for manager/settings behaviour.
+- [ ] Add the first small, auditioned and approved local sound set; no test sounds have been shipped yet.
 
 ### Phase B — environmental identity
 - Create a short reference palette for the six main acoustic environments.
@@ -234,7 +234,7 @@ The first implementation slice is complete only when:
 
 ## 9. Immediate next engineering task
 
-Build a small, isolated audio foundation behind a semantic API and test it independently before wiring many events into `src/main.ts`. Keep all work on the audio branch until the creative/technical review is complete. Do not modify story content, character canon, existing art, Android packaging or unrelated systems as part of this department.
+Select and audition a very small CC0 UI sound set, then add only the chosen files under `public/audio/sfx/ui/` with a typed manifest and complete provenance. Wire one or two low-frequency interface actions as a controlled pilot. Do not wire every button at once. After the pilot feels right, proceed to the first residential-home/lane ambience layers and authored world-context adapter. Keep work on the audio branch and do not modify story content, character canon, existing art, Android packaging or unrelated systems.
 
 ---
 
