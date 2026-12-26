@@ -18,6 +18,17 @@ Open each WAV to listen:
 | `rollover1.wav` | Optional focus/hover cue; probably omit for mobile-first play | [Listen](https://raw.githubusercontent.com/Calinou/kenney-ui-audio/master/addons/kenney_ui_audio/rollover1.wav) |
 | `switch1.wav` | Toggle/mute switch candidate | [Listen](https://raw.githubusercontent.com/Calinou/kenney-ui-audio/master/addons/kenney_ui_audio/switch1.wav) |
 
+## Freesound — Karnataka / Indian residential recordings (CC0)
+
+These recordings are especially relevant to the town's setting, but all need listening and loop review. Freesound requires login to download these files.
+
+| Recording | Potential use | Source preview |
+|---|---|---|
+| Exterior Residential Area Ambiance — Bangalore India | Residential-lane morning reference: birds, light traffic and a distant vendor. | [Listen](https://freesound.org/people/seventhsamurai/sounds/404900/) |
+| Interior Residential Area Ambiance & Room Tone — Bangalore India | Quiet home interior reference with distant birds and light passing vehicles. | [Listen](https://freesound.org/people/seventhsamurai/sounds/404899/) |
+| Old Noisy Ceiling Fan + RoomTone | Possible living-room fan layer. The middle can be looped; the full recording includes switching on/off. | [Listen](https://freesound.org/people/seventhsamurai/sounds/327449/) |
+| Early morning Interior room tone + exterior natural ambience | Possible quiet indoor/post-rain layer with crickets and frogs heard outside; recorded in Karnataka. | [Listen](https://freesound.org/people/seventhsamurai/sounds/644990/) |
+
 ## Selection rules
 
 - Choose no more than two or three cues for the first pilot.
