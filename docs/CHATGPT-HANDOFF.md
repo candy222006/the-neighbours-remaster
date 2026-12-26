@@ -498,3 +498,17 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Added tests/chapter-one-voice.test.mjs to guard selective gloss use and spoken Kannada presence on every day of Week One.
 - Chapter One remains the immediate writing focus. Finish the Monday–Sunday story, character voice, continuity, callbacks and route outcomes before broadening into more later-week writing. Do not inflate word count for its own sake.
 - Asset-upload hold remains active. Do not inspect, generate, modify or integrate uploaded art. Android packaging remains last, after the full game and approved assets are ready.
+
+
+## Current handoff override — 26 December 2026 (Chapter One dialogue pass merged)
+
+- **Merged PR #51:** https://github.com/candy222006/the-neighbours-remaster/pull/51
+- **Merge commit / latest main at this update:** 8ac57561229f9b18342f75dbbe65e3647195a4f8.
+- Ported the selective Kannada-English editorial pass onto the latest main branch. Routine parenthetical translations are reduced from 51 to 16 across the source; 33 scene text blocks were refined. All 258 scene beats, scene order, choice destinations, relationship effects, flags and save schema remain unchanged.
+- Added tests/chapter-one-voice.test.mjs: selective parenthetical gloss guard, spoken Kannada presence across all seven days, full graph reachability from arrival, cycle detection, and a single Sunday terminal.
+- Updated the stale legacy narrative-length assertion to the reproducible 9,500-word longest-route floor; the separate source-derived route metrics test remains authoritative. The first PR run exposed the stale 12,000-word assertion; corrected it before merge.
+- Verification on final PR head bed127b73c2cc5c13824850a290dd9bbdb1d7b30 passed the full story/relationship validation, TypeScript check and production build in run 51935345605. Post-merge main verification run 51935481854 was queued at handoff update; refresh it before claiming post-merge success.
+- PR #42 was closed as superseded by #51. PR #48 remains separate and is not part of the Week One editorial pass.
+- User's first playthrough is reserved for the completed Android build. Do not request interim browser playtests. Continue automated tests and source-level narrative review; final device acceptance belongs to the APK milestone.
+- **Next story task:** audit all first-week missed-encounter paths and Sunday follow-ups. Ensure Ananya, Meera and Devika's substantial first-week personal scenes remain discoverable without requiring one exact earlier encounter or a high relationship score. Preserve contextual callbacks only when they refer to events that actually occurred.
+- Asset-upload hold remains active. Do not inspect, generate, modify or integrate uploaded art. Android packaging remains last.
