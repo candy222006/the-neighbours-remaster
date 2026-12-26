@@ -1176,7 +1176,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'EVENING',
     next: 'saturday-evening-home',
-    text: 'By evening, the corner looks a little different. The new plants are in place, and the last of the conversations has drifted back towards the houses. A glove is still on the wall. Someone has left a steel tumbler beside the bench. Devika folds the watering rota into her bag, and Meera checks one last photograph before she leaves. I walk home with a little soil caught in the tread of my shoes.'
+    text: 'By evening, the corner looks a little different. The new plants are in place, and the last conversations have drifted back towards the houses. A glove is still on the wall; someone has left a steel tumbler beside the bench. Devika folds the watering rota into her bag, and Meera checks one last photograph before she leaves. The smell of damp soil carries down the lane.'
   },
   'sunday-morning': {
     speaker: 'Saraswathi',
