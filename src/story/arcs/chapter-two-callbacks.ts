@@ -154,7 +154,7 @@ export function getChapterTwoCallbackEvent(
         ? 'He has added a tiny bus stop and a waiting place beside the road.'
         : has(flags, 'c2-kabir-own-town')
           ? 'He has changed the bridge again, this time following the layout he wanted to test.'
-          : 'He has added another small feature of his own; it is not necessarily the one I suggested.';
+          : 'He has added a small feature of his own and is checking whether it fits the layout.';
     return callback(
       'c2-13-kabir',
       'kabir-shetty',
