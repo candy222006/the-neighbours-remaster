@@ -530,3 +530,17 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - The Sunday lake scene now offers a detour through the neighbourhood before heading home. Both family and solo lake routes converge there, so the Sunday personal visits are not exclusive to the stay-home choice.
 - Saturday's shared-gathering text now includes a direct greeting from each of Ananya, Meera and Devika, matching the three encounter flags recorded on entry.
 - The remaining recovery case is a player who skips Saturday's gathering and all Sunday neighbour visits. Later scheduled first-meeting fallbacks must cover that path; do not claim the wider missed-arc audit is complete yet.
+
+
+## Current handoff override — 26 December 2026 (Week One missed-meeting recovery merged)
+
+- **Merged PR #52:** https://github.com/candy222006/the-neighbours-remaster/pull/52
+- **Merge commit / latest main at this update:** 7f0adb48b30061138966a6c7ef905de170a5e4c0.
+- Sunday visits for Ananya, Meera and Devika are no longer hidden by prior-meeting flags. Choosing a visit records the relevant meeting flag and memory; the dialogue openings remain natural whether this is a first proper conversation or a continuation.
+- The Saturday shared gathering now includes a direct greeting from each of the three neighbours and records all three as encountered when the scene is entered.
+- The Sunday lake scene now offers a neighbourhood detour from both the family and solo outing routes; the stay-home route retains its own walk option.
+- Devika's later arc accepts either the specific Thursday folder-return event or a genuine later first-meeting flag. The folder-specific callback is not fabricated.
+- Added tests/chapter-one-missed-encounters.test.mjs for Sunday availability with no prior flags, Saturday encounter flags, Meera/Devika later-arc entry, Ananya's shared recovery flag, and lake-route access.
+- Final PR-head CI passed run 51936025971: story/relationship validation, TypeScript and production build. Post-merge main CI should be refreshed before claiming a separate post-merge run.
+- **Remaining recovery edge:** a player who skips the Saturday gathering and all Sunday neighbour visits still needs a later scheduled first-meeting fallback. Add this before treating the wider missed-arc audit as complete.
+- User's first playthrough remains reserved for the completed Android build. No interim browser playtest. Asset-upload hold remains active; Android packaging remains last.
