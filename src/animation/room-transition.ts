@@ -13,7 +13,10 @@ export function animateRoomTransition(
   activeTransitions.get(container)?.cancel();
   activeTransitions.delete(container);
 
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || typeof container.animate !== 'function') {
+  const prefersReducedMotion = typeof window !== 'undefined'
+    && typeof window.matchMedia === 'function'
+    && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReducedMotion || typeof container.animate !== 'function') {
     container.classList.remove('is-room-transitioning');
     renderDestination();
     return;
