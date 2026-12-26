@@ -34,3 +34,51 @@ test('bakery is a registered enterable destination with a daily activity and sch
     assert.ok(world.WEEKLY_SCHEDULE.some(person => person.id === 'kavya-baker' && person.periods.includes(period)));
   }
 });
+
+
+test('fresh bakery batches are tracked per product and replenish on the next day', () => {
+  const bananaBun = bakery.getBakeryProduct('banana-bun');
+  const vegPuff = bakery.getBakeryProduct('veg-puff');
+  const originalFlags = ['bakery-talked-to-kavya'];
+  assert.equal(bakery.getBakeryStockRemaining(bananaBun, 3, originalFlags), 14);
+
+  const first = bakery.recordBakeryPurchase(bananaBun, 3, originalFlags);
+  assert.equal(first.ok, true);
+  assert.equal(first.remaining, 13);
+  assert.deepEqual(originalFlags, ['bakery-talked-to-kavya']);
+  assert.equal(bakery.getBakeryStockRemaining(bananaBun, 3, first.flags), 13);
+  assert.equal(bakery.getBakeryStockRemaining(vegPuff, 3, first.flags), 12);
+  assert.equal(bakery.getBakeryStockRemaining(bananaBun, 4, first.flags), 14);
+});
+
+test('bakery batches cannot be overdrawn and invalid quantities do not change flags', () => {
+  const plumCake = bakery.getBakeryProduct('plum-cake');
+  const originalFlags = ['unrelated-flag'];
+  const invalid = bakery.recordBakeryPurchase(plumCake, 1, originalFlags, 0);
+  assert.equal(invalid.ok, false);
+  assert.equal(invalid.reason, 'invalid-quantity');
+  assert.deepEqual(invalid.flags, originalFlags);
+
+  let flags = originalFlags;
+  for (let i = 0; i < plumCake.dailyStock; i++) {
+    const purchase = bakery.recordBakeryPurchase(plumCake, 1, flags);
+    assert.equal(purchase.ok, true);
+    flags = purchase.flags;
+  }
+  assert.equal(bakery.getBakeryStockRemaining(plumCake, 1, flags), 0);
+  const soldOut = bakery.recordBakeryPurchase(plumCake, 1, flags);
+  assert.equal(soldOut.ok, false);
+  assert.equal(soldOut.reason, 'sold-out');
+  assert.equal(soldOut.remaining, 0);
+  assert.deepEqual(soldOut.flags, flags);
+});
+
+test('filter coffee is prepared to order and does not use a finite batch', () => {
+  const coffee = bakery.getBakeryProduct('filter-coffee');
+  const flags = ['existing-flag'];
+  assert.equal(bakery.getBakeryStockRemaining(coffee, 1, flags), null);
+  const purchase = bakery.recordBakeryPurchase(coffee, 1, flags);
+  assert.equal(purchase.ok, true);
+  assert.equal(purchase.remaining, null);
+  assert.deepEqual(purchase.flags, flags);
+});

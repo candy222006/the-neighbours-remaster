@@ -712,6 +712,8 @@
 .bakery-product>small{color:#8b6441;font-size:8px;font-weight:900;letter-spacing:.12em}
 .bakery-product>strong{font:17px Georgia,serif}
 .bakery-product>p{margin:0;color:#72583f;font:11px/1.5 Georgia,serif}
+.bakery-product>.bakery-stock{font-weight:700;letter-spacing:.03em}
+.bakery-product>.bakery-stock.is-sold-out{color:#8d4a3c}
 .bakery-product>button{padding:9px 8px;border:1px solid #725339;background:#6a4c32;color:#fff0d5;font-size:8px;font-weight:900;letter-spacing:.1em}
 .bakery-product>button:disabled{opacity:.45}
 .bakery-counter{display:flex;flex-direction:column;gap:13px;padding:14px;border:1px solid #ffffff20;background:#ffffff08}
