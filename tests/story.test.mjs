@@ -1835,3 +1835,13 @@ test('Saturday closing narration does not repeat the same observation', () => {
   assert.equal((text.match(/the new plants are in place/gi) ?? []).length, 1);
   assert.match(text, /the last conversations have drifted back towards the houses/);
 });
+
+
+test('Wednesday town-square route returns naturally to the green path before Meera appears', () => {
+  assert.equal(story['wednesday-square-detail'].next, 'wednesday-square-return');
+  assert.equal(story['wednesday-square-return'].next, 'wednesday-meera');
+  assert.equal(story['wednesday-square-return'].day, 'WEDNESDAY');
+  assert.equal(story['wednesday-square-return'].period, 'MORNING');
+  assert.match(story['wednesday-square-return'].text, /side street back towards the residential edge/);
+  assert.equal(story['wednesday-path-detail'].next, 'wednesday-meera');
+});
