@@ -1,3 +1,11 @@
+## Current handoff override — 27 December 2026 (Chapter One narration POV regression guard)
+
+- **Merged PR #131:** [Clarify Week One first-meeting route coverage](https://github.com/candy222006/the-neighbours-remaster/pull/131), squash merge commit `1ae7c1332e13299a7041d33bd0374d3c0c0f0b1d`. Exact PR-head CI run #51990236526 passed. Post-merge main CI run #51991119844 was in progress at the time of this update; verify once before treating main validation as complete.
+- The Tuesday Ananya first introduction is now explicitly guarded as unavoidable across both tea-stall branches; Sunday recovery test wording accurately describes its no-meeting-flags starting state.
+- **Current work branch:** `audit/week-one-first-person-narration-guard`, based on the merged main head above. Adds a voice regression test over all authored Chapter One narration beats: narrator text must not address Candy as “you” or refer to him by name. A source audit found 30 narration beats and no current violations. This is a guard against accidental POV drift, not a claim that all dialogue/continuity review is complete.
+- No runtime dialogue, story state, save data, artwork or Android packaging changes. Asset-upload hold remains active; no artwork was inspected or changed.
+- **Next:** continue the Week One line-by-line review with route-specific knowledge and optional-scene callback accuracy, then reconcile Chapter Two runtime/script work. Do not start Android packaging or request an interim player test.
+
 ## Current handoff override — 26 December 2026 (landscape orientation merged; Week One route audit resumed)
 
 - **Merged PR #130:** [Make landscape the canonical game orientation](https://github.com/candy222006/the-neighbours-remaster/pull/130), merge commit `f73eaa2fe9ccc124dcec1a06fbc5d2e3fa62207e`. Exact PR-head GitHub Actions run #51989119257 passed. Post-merge main run #51989820359 was queued at the time of this update; check its result before treating main verification as complete.
