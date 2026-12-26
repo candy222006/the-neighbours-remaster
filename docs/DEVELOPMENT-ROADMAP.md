@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Wednesday screenplay/runtime reconciliation)
+## Latest editorial update — 26 December 2026 (Tuesday screenplay/runtime reconciliation)
+
+Open PR #114 adds a T01–T06 crosswalk in `docs/CHAPTER-1-SCRIPT.md`, checked against the current Tuesday runtime. It documents the breakfast/delayed-departure routes, passing noticeboard mention, shopkeeper recognition, mandatory tea-stall stop with optional drink/regulars, Ananya's garden introduction and optional depth, opt-in lane group, and afternoon homecoming. It corrects first-pass mismatches around noticeboard inspection, tea-stall optionality and shopkeeper choices. Documentation-only; no runtime or test changes. Existing tea-stall, regulars and WhatsApp acceptance coverage was reviewed in `tests/chapter-one-missed-encounters.test.mjs`. PR #114 is open and awaiting CI/merge. PR #113's Wednesday crosswalk is merged; exact PR-head CI passed. Continue with Monday screenplay reconciliation, then review the full seven-day crosswalk for consistency. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Wednesday screenplay/runtime reconciliation)
 
 Open PR #113 adds a W01–W04 crosswalk in `docs/CHAPTER-1-SCRIPT.md`, checked against the executable Wednesday route. It documents the green-path/town-square/directions choices, optional Meera introduction and missed route, deeper conversation, flag-gated evening recap and later homecoming. It marks the first-pass veranda introduction, Wednesday café branch, automatic camera-bag departure and Ananya cameo as superseded by runtime. Documentation-only; no runtime or test changes. Existing route and continuity coverage was reviewed in `tests/story.test.mjs` and `tests/chapter-one-missed-encounters.test.mjs`. PR #113 is open and awaiting CI/merge. PR #112's Thursday crosswalk is merged; exact PR-head CI passed and post-merge main CI is still being checked. Continue with Tuesday screenplay reconciliation, then Monday. Asset-upload hold and Android-packaging deferral remain in force.
 
