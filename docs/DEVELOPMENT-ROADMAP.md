@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Devika extended Kannada-English voice pass)
+## Latest editorial update — 26 December 2026 (Amma and Nandini family-arc voice pass)
+
+Merged PR #103 (`80ab4d3613b43d8ccc709905a1d7975d246e81ad`) adds four contextual Kannada-English moments to the existing Week Two–Three Lakshmi/Amma and Nandini arcs. The additions cover Amma's evening walk and cooking conversations, and Nandini's design-course and room-project conversations. Regression coverage in `tests/family-arcs.test.mjs` checks the actual authored responses for Kannada code points. GitHub Actions run #51971196632 passed on exact PR head `9712fb6d29e9cf3b510958f2fab7bcd55350d296` (story/relationship validation, TypeScript and production build). Only dialogue and tests changed; story stages, schedules, choices, flags, relationship effects and save data are unchanged. Continue reviewing the remaining family-arc stages for natural, character-specific Kannada-English code-switching. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Devika extended Kannada-English voice pass)
 
 Merged PR #102 (`2aeb6e9ba21914de5ccb6b47093240fb03f79fba`) adds restrained Kannada-English code-switching to four existing Week One conversations: Devika's Thursday work-boundary and personal-time branches, Saturday community rota exchange, and Sunday tea-stall visit. Regression coverage checks all four scenes and phrase-level anchors. GitHub Actions run #51970768175 passed story/relationship validation, TypeScript checking and the production build on the exact PR head. No scene availability, choices, flags, relationship effects, save data, beat count or authored-word metrics changed. Continue the Week One voice pass across other neighbour and household conversations, then complete optional-scene/missed-encounter review and screenplay reconciliation. Asset-upload hold and Android-packaging deferral remain in force.
 
