@@ -682,3 +682,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - The family reflection now combines Candy's earlier-week impressions with Ajja and Ajji's account of the morning; it no longer assumes he attended. The neighbour-reflection choice label now matches its response.
 - Added regression checks for both attendance paths. Final PR-head verification passed run 51939018727: story/relationship validation, TypeScript and production build. Refresh post-merge main CI before claiming separate post-merge verification.
 - Continue checking branch convergence points for perspective/knowledge assumptions, then continue character-voice polish. User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+
+## Current handoff override — 26 December 2026 (Ananya Friday first-meeting flag)
+
+- Active branch: story/ananya-friday-meeting-flag.
+- A follow-up first-meeting audit found Ananya's optional Friday garden encounter did not set met-ananya, despite the player speaking with her. Added enterFlags to that scene so choosing either the work question or the polite goodbye records the meeting.
+- This prevents a Week Two first-meeting fallback from appearing after Candy already met Ananya on Friday. The specific ananya-work-talk flag remains tied only to the work conversation.
+- Added regression coverage in tests/chapter-one-missed-encounters.test.mjs.
