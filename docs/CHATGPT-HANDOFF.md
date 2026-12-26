@@ -1,4 +1,19 @@
-## Current handoff override — 27 December 2026 (Chapter Two Ajji bridge)
+## Current handoff override — 27 December 2026 (Chapter Two Meera photo essay)
+
+- **Latest merged main:** `1815c0eb968a5bfef7924c4074277d1cd142cb84`. PR #137, [Add Ajji's Chapter Two veranda scene and shared-square callbacks](https://github.com/candy222006/the-neighbours-remaster/pull/137), is merged. Exact-head CI #51996446412 and post-merge main CI #51996575653 both passed 307 tests, story/relationship validation, TypeScript and production build.
+- **Earlier Chapter Two work:** PR #135 (shared-space) and PR #136 (Deepa/Kiran) remain merged; their exact-head and post-merge CI runs passed. Original PR #48 is closed as superseded.
+- **Current branch:** `story/chapter-two-meera-photo-essay`, based on verified PR #137 main. Adds `getMeeraChapterTwoEvent` to `src/story/arcs/meera.ts`, registers it after Meera's existing arc, and adds three conditional callbacks to the shared-square trial.
+- **C2-05 — Meera:** optional Monday/Wednesday/Friday evening scene at `meera-home` from world week two onward, matching her existing schedule and requiring only the general `met-meera` flag. It adapts to each stage of her existing photography arc; after `meera-arc-complete`, the conversation concerns a small local display rather than reopening the finished client brief. A crossed consent boundary keeps the tone professional without hiding the scene.
+- **Cross-scene callbacks:** the shared-square trial mentions Meera's route, quiet-first or changing-light sequence only when the matching `c2-meera-*` choice flag exists.
+- **Verification:** current branch tests schedule recovery, prior-arc states, consent-boundary continuity, memories/relationship effects, and integrated resolver priority. Shared-space tests cover all three Meera callbacks. Exact-head CI is pending.
+- **Next:** implement C2-06, Devika's plain-language agreement, only after reconciling her existing folder-return route and actual home/tea-stall schedule. Preserve the Saturday/Sunday first-meeting recovery path and do not require the folder-return flag for ordinary interactions.
+- **Chapter Two scope:** C2-01/C2-12, C2-02/C2-03 and C2-04 are merged; C2-05 is on this branch. C2-06 onward, remaining callbacks and the date-boundary close remain unimplemented. Do not describe the full two-week chapter as playable.
+- **Week One:** PRs #131, #133 and #134 remain merged; the seven-day line-by-line editorial pass is still active.
+- Asset-upload hold remains active. Do not inspect, generate, modify or integrate user character artwork. Android packaging remains the final milestone; do not request an interim playtest.
+
+## Previous handoff update — 27 December 2026 (Chapter Two Ajji bridge)
+
+
 
 - **Latest merged main:** `6179ab63894fd90ea3b4bcb966d2fdb3e66c63d2`. PR #136, [Add optional Deepa and Kiran Chapter Two scenes](https://github.com/candy222006/the-neighbours-remaster/pull/136), is merged. Exact-head CI #51995188839 and post-merge main CI #51995327047 both passed 301 tests, story/relationship validation, TypeScript and production build.
 - **Earlier Chapter Two work:** PR #135 remains merged with 294 tests passing on exact-head and post-merge runs. Original PR #48 is closed as superseded.
