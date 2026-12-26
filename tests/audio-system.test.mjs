@@ -8,7 +8,7 @@ const managerSource = await readFile(new URL('../src/audio/audio-manager.ts', im
 const settingsJs = ts.transpileModule(settingsSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
-const settingsUrl = 'data:text/javascript;base64,' + Buffer.from(settingsJs).toString('base64');
+}).outputText.replace(/from\s+(['"])\.\/audio-settings\1/, 'from "' + settingsUrl + '"');
 const managerJs = ts.transpileModule(managerSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText.replace(/from\\s+(['"])\\.\\/audio-settings\\1/, 'from "' + settingsUrl + '"');
