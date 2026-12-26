@@ -82,3 +82,72 @@ test('Devika’s tea-stall stage returns after Ananya’s overlapping Friday tea
   );
   assert.equal(afterPriorityScene?.id, 'devika-arc-tea');
 });
+
+
+test('younger-resident and grandparent stages are reachable through the integrated resolver at their authored slots', () => {
+  const paths = [
+    {
+      key: 'isha-shetty',
+      steps: [
+        ['TUESDAY', 'AFTERNOON', 'shetty-home', [], 'isha-first-meeting'],
+        ['THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha'], 'isha-arc-brief'],
+        ['SATURDAY', 'MORNING', 'shetty-home', ['met-isha', 'isha-arc-1-complete'], 'isha-arc-review'],
+        ['TUESDAY', 'AFTERNOON', 'shetty-home', ['met-isha', 'isha-arc-1-complete', 'isha-arc-2-complete'], 'isha-arc-close']
+      ]
+    },
+    {
+      key: 'kabir-shetty',
+      steps: [
+        ['SATURDAY', 'AFTERNOON', 'shetty-home', [], 'kabir-first-meeting'],
+        ['SUNDAY', 'MORNING', 'shetty-home', ['met-kabir'], 'kabir-arc-bridge'],
+        ['WEDNESDAY', 'EVENING', 'shetty-home', ['met-kabir', 'kabir-arc-1-complete'], 'kabir-arc-waterway'],
+        ['SATURDAY', 'EVENING', 'shetty-home', ['met-kabir', 'kabir-arc-1-complete', 'kabir-arc-2-complete'], 'kabir-arc-show-and-tell']
+      ]
+    },
+    {
+      key: 'rohan-nayak',
+      steps: [
+        ['MONDAY', 'EVENING', 'nayak-home', [], 'rohan-first-meeting'],
+        ['WEDNESDAY', 'EVENING', 'cafe', ['met-rohan'], 'rohan-arc-game-night'],
+        ['FRIDAY', 'AFTERNOON', 'green-path', ['met-rohan', 'rohan-arc-1-complete'], 'rohan-arc-pressure'],
+        ['SUNDAY', 'EVENING', 'nayak-home', ['met-rohan', 'rohan-arc-1-complete', 'rohan-arc-2-complete'], 'rohan-arc-close']
+      ]
+    },
+    {
+      key: 'tara-nayak',
+      steps: [
+        ['THURSDAY', 'AFTERNOON', 'nayak-home', [], 'tara-first-meeting'],
+        ['SATURDAY', 'EVENING', 'square', ['met-tara'], 'tara-arc-arrangement'],
+        ['TUESDAY', 'EVENING', 'cafe', ['met-tara', 'tara-arc-1-complete'], 'tara-arc-mistake'],
+        ['FRIDAY', 'EVENING', 'nayak-home', ['met-tara', 'tara-arc-1-complete', 'tara-arc-2-complete'], 'tara-arc-close']
+      ]
+    },
+    {
+      key: 'ajja',
+      steps: [
+        ['MONDAY', 'AFTERNOON', 'lake', [], 'ajja-arc-walk'],
+        ['THURSDAY', 'MORNING', 'home', ['ajja-arc-1-complete'], 'ajja-arc-notebook'],
+        ['FRIDAY', 'AFTERNOON', 'lake', ['ajja-arc-1-complete', 'ajja-arc-2-complete'], 'ajja-arc-route'],
+        ['SUNDAY', 'AFTERNOON', 'lake', ['ajja-arc-1-complete', 'ajja-arc-2-complete', 'ajja-arc-3-complete'], 'ajja-arc-close']
+      ]
+    },
+    {
+      key: 'ajji',
+      steps: [
+        ['TUESDAY', 'AFTERNOON', 'market', [], 'ajji-arc-cuttings'],
+        ['THURSDAY', 'AFTERNOON', 'market', ['ajji-arc-1-complete'], 'ajji-arc-boundary'],
+        ['SATURDAY', 'AFTERNOON', 'market', ['ajji-arc-1-complete', 'ajji-arc-2-complete'], 'ajji-arc-exchange'],
+        ['SUNDAY', 'EVENING', 'home', ['ajji-arc-1-complete', 'ajji-arc-2-complete', 'ajji-arc-3-complete'], 'ajji-arc-close']
+      ]
+    }
+  ];
+
+  for (const path of paths) {
+    for (const [day, period, location, flags, expectedId] of path.steps) {
+      const event = arcs.getCharacterArcEvent(day, period, location, flags, relationships, 6);
+      assert.ok(event, path.key + ' should be reachable through the integrated resolver at ' + day + ' ' + period + ' ' + location);
+      assert.equal(event.id, expectedId, path.key + ' should not be hidden by a higher-priority arc');
+      assert.equal(event.character, path.key);
+    }
+  }
+});
