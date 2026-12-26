@@ -22,7 +22,7 @@ If any document conflicts with current code or another document, do not silently
 
 ## Product and design invariants
 
-- Android-first, portrait-friendly, offline-capable 2D visual novel/life simulation.
+- Android-first, landscape-first, offline-capable 2D visual novel/life simulation. Landscape is the canonical target orientation; do not revert to portrait.
 - First-person Candy POV. Candy is a 20-year-old man, 5'9". Never add a third-person player avatar/portrait.
 - The earlier 3D/Three.js direction was abandoned. Do not reintroduce 3D free-roam or fake movement controls.
 - Contemporary fictional coastal Karnataka town; English is primary, with natural character-specific Kannada-English code-switching.
