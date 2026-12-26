@@ -7,7 +7,7 @@
 
 This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline-capable, landscape-first, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, exploring rooms, using personal devices, meeting people in context and seeing the world respond.
 
-This document was audited against the current `main` branch on 27 December 2026 (baseline `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`). Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
+This document was audited against the current `main` branch on 27 December 2026 (baseline `f2b531e9786118276c0a07f1ee763639403c1992`). Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
 ## Latest progress update — 27 December 2026 (neighbour-home interaction slice)
 
@@ -17,7 +17,7 @@ The project-wide source review and ordered execution plan is documented in [PROJ
 
 The Sunday veranda callback hub now allows multiple earned optional callbacks before the player chooses one of the three chapter-closing options. All 17 callback choices are one-shot, return to the follow-up hub, and disappear after selection; other eligible callbacks remain available. This fixes the previous behaviour where most callbacks ended the chapter immediately.
 
-PR #147, [Make neighbour-home interactions meaningful and persistent](https://github.com/candy222006/the-neighbours-remaster/pull/147), is merged as `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`. Exact-head CI #52006209128 passed all tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI #52006445087 passed.
+PR #147, [Make neighbour-home interactions meaningful and persistent](https://github.com/candy222006/the-neighbours-remaster/pull/147), is merged as `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`. Exact-head CI #52006209128 and post-merge main CI #52006445087 passed. PR #148, [Record neighbour-home interaction milestone](https://github.com/candy222006/the-neighbours-remaster/pull/148), is also merged; exact-head CI #52006681840 and post-merge main CI #52006876407 passed.
 
 The five neighbour homes now contain 24 accessible authored hotspot outcomes with unique persistent `home-memory:` flags. Action responses appear in the room detail panel with a polite live announcement. Knocking at a front door and talking with the household grant invitation access; private family-only rooms remain inaccessible.
 
