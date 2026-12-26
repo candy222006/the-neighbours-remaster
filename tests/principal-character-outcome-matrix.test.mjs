@@ -11,7 +11,6 @@ async function loadSimpleModule(path) {
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
 
-const shared = await loadSimpleModule('src/story/arcs/ananya/shared.ts');
 const sharedUrl = 'data:text/javascript;base64,' + Buffer.from(
   ts.transpileModule(await readFile(new URL('../src/story/arcs/ananya/shared.ts', import.meta.url), 'utf8'), {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
