@@ -2108,7 +2108,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'MONDAY',
     period: 'AFTERNOON',
-    text: `“Changed? Of course it has changed,” Ajji says. “Your grandfather still keeps things in the wrong drawer, but now there are more drawers.” She shows me the shelf where she keeps the everyday steel containers and explains that she moved the heavier ones lower after her shoulder started hurting. The old dining table was repaired rather than replaced. The curtains are new because the old ones had faded unevenly in the sun. “I do not want the house to become a museum. If something is useful, we keep it. If it is only taking up space, we decide whether it deserves another year.” She pauses at the doorway and looks towards the guest room. “I kept your room simple. You can move things around if you want. It should be comfortable for you, not arranged for somebody who is only visiting.”`,
+    text: `“Changed? Of course it has changed,” Ajji says. “Your grandfather still keeps things in the wrong drawer, but now there are more drawers.” She shows me the shelf where she keeps the everyday steel containers and explains that she moved the heavier ones lower after her shoulder started hurting. The old dining table was repaired rather than replaced. The curtains are new because the old ones had faded unevenly in the sun. “I don't want every old thing sitting here just because it belonged to us. If we use it, we keep it. If not, we find it another home.” She pauses at the doorway and looks towards the guest room. “I kept your room simple. You can move things around if you want. It should be comfortable for you, not arranged for somebody who is only visiting.”`,
     choices: [
       { label: 'Tell her the room already feels comfortable.', next: 'arrival-grandmother-routine' },
       { label: 'Ask whether she still changes things around the house often.', next: 'arrival-grandmother-help' }
@@ -2169,7 +2169,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: `“Ananya does find time for the garden,” Ajji says. “Not every day. Some days she comes out for five minutes and spends four of them answering a phone call.” I tell her Ananya said she likes having something outside that does not care about client feedback. Ajji laughs. “That sounds like her. She likes things that grow at their own pace. The children are less patient.” She tells me that Ananya used to bring home small plants even when she had no place to put them. “Now she has a garden, and she still says there is no room.” Ajji looks towards the lane. “People make room for what they care about. Sometimes they just have to decide what can wait.”`
+    text: `“Ananya does find time for the garden,” Ajji says. “Not every day. Some days she comes out for five minutes and spends four of them answering a phone call.” I tell her Ananya said she likes having something outside that does not care about client feedback. Ajji laughs. “That sounds like her. She likes things that grow at their own pace. The children are less patient.” She tells me that Ananya used to bring home small plants even when she had no place to put them. “Now she has a garden, and she still says there is no room.” Ajji looks towards the lane. ““She always says there isn't room, then comes home with another plant. I have stopped believing her.””`
   },
 
   'sunday-ananya-design-callback': {
@@ -2196,7 +2196,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: `“Meera likes the green path,” Ajji says. “She goes there when she needs to think. Sometimes she comes back with photographs. Sometimes she comes back with nothing and says the walk was enough.” I tell her that Meera said she does not want every walk to become work. Ajji nods. “That is sensible. If you turn everything you enjoy into a job, you need another thing to enjoy.” She asks whether I liked the path. I say I did. “Then go again. You do not need a reason every time.”`
+    text: `“Meera likes the green path,” Ajji says. “She goes there when she needs to think. Sometimes she comes back with photographs. Sometimes she comes back with nothing and says the walk was enough.” I tell her that Meera said she does not want every walk to become work. Ajji nods. “That's sensible. Let the walk be a walk sometimes. You don't have to bring back a photograph every time.” She asks whether I liked the path. I say I did. “Then go again. You do not need a reason every time.”`
   },
 
   'sunday-devika-boundary-callback': {
@@ -2383,7 +2383,7 @@ export const chapterOneStory: Story = {
   },
   'tuesday-homecoming-kitchen': {
     speaker: 'Saraswathi', background: 'living-room', day: 'TUESDAY', period: 'AFTERNOON', next: 'wednesday-morning',
-    text: `She moves the plate closer and shows me which leaves can still be used. The work is simple, but she has a particular order: wash first, trim after, keep the stems separate. I ask whether she always did it this way. “Not always. Your great-grandmother had a different method, and I spent years insisting mine was faster.” She smiles at the memory. “Then I realised I had copied half of hers without noticing.” She tells me that some habits arrive so gradually that a person only recognises them when someone younger asks why they do it. A little later she asks whether I remember helping her with this when I was small. I remember sitting on the floor and being trusted with the easiest pieces. “You were very serious about it,” she says. “You thought every leaf had to be perfect.” She taps the plate. “Now you can be less serious. This is only lunch.”`
+    text: `She moves the plate closer and shows me which leaves can still be used. The work is simple, but she has a particular order: wash first, trim after, keep the stems separate. I ask whether she always did it this way. “Not always. Your great-grandmother had a different method, and I spent years insisting mine was faster.” She smiles at the memory. “Then I realised I had copied half of hers without noticing.” She laughs. “I didn't notice I'd copied half of her method until you asked. That's how it happens.” A little later she asks whether I remember helping her with this when I was small. I remember sitting on the floor and being trusted with the easiest pieces. “You were very serious about it,” she says. “You thought every leaf had to be perfect.” She taps the plate. “Now you can be less serious. This is only lunch.”`
   },
   'tuesday-homecoming-veranda': {
     speaker: 'Srinivasa', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON', next: 'wednesday-morning',
