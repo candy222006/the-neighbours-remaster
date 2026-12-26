@@ -107,7 +107,11 @@ test('Saturday evening reflections remain coherent whether Candy attended the ga
 test('Saturday neighbour reflections remain coherent when all first meetings were missed', () => {
   const overview = chapterOneStory['saturday-evening-home-reflection'].text;
   const followup = chapterOneStory['saturday-evening-neighbours'].text;
-  assert.match(overview, /Ajja and Ajji's descriptions leave me with three impressions/);
+  assert.match(overview, /Ajja and Ajji describe what each of the three neighbours brought to the morning/);
+  assert.match(overview, /Ananya kept thinking about how the space would be used after the work was done/);
+  assert.match(overview, /Meera noticed what people were doing and asked before taking photographs/);
+  assert.match(overview, /Devika made sure the jobs were clear and nobody was quietly assigned more than they had agreed to do/);
+  assert.match(overview, /Their account fills in the parts I missed/);
   assert.match(followup, /I ask what each of the three neighbours contributed/);
   assert.doesNotMatch(followup, /what I have learned about the three neighbours this week/);
   assert.match(followup, /They describe small moments/);
@@ -248,8 +252,8 @@ test('Wednesday evening only offers the Meera conversation after Candy meets her
   assert.ok(metChoices.some(choice => choice.next === 'wednesday-evening-detail'));
 
   assert.equal(chapterOneStory['wednesday-meera-missed'].next, 'wednesday-afternoon');
-  assert.match(chapterOneStory['wednesday-homecoming'].text, /woman with a camera near the flowering hedge/i);
-  assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /photographer I met there/i);
+  assert.match(chapterOneStory['wednesday-homecoming'].text, /watercourse, the flowering hedge and the people using the path/i);
+  assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /Meera|woman with a camera|photographer/i);
   assert.match(chapterOneStory['wednesday-evening-places'].text, /watercourse, the path and the route back towards the main road/i);
 });
 
@@ -398,6 +402,8 @@ test('Saturday shared dinner conversation is route-neutral after the gathering r
   const home = chapterOneStory['saturday-evening-home'].text;
   assert.match(home, /Ajja and Ajji fill in the morning's details/);
   assert.match(home, /whether the morning made the neighbourhood feel more familiar/);
+  assert.match(home, /quieter than the shared corner/i);
+  assert.doesNotMatch(home, /quieter than the square/i);
   assert.match(home, /it seems to have, though I'm still learning where I fit/i);
   assert.doesNotMatch(home, /She asks how the gathering went|where to stand and when to speak/i);
 });
