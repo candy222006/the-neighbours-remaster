@@ -12,7 +12,7 @@ type SceneGraph = {
   gain: GainNode;
   nodes: AudioNode[];
   sources: AudioScheduledSourceNode[];
-  timers: number[];
+  timer: number | null;
 };
 
 /**
@@ -115,8 +115,7 @@ export class ProceduralAmbiencePlayer {
     const gain = context.createGain();
     const nodes: AudioNode[] = [];
     const sources: AudioScheduledSourceNode[] = [];
-    const timers: number[] = [];
-    const graph = { gain, nodes, sources, timers };
+    const graph: SceneGraph = { gain, nodes, sources, timer: null };
     const noise = context.createBuffer(1, context.sampleRate * 2, context.sampleRate);
     const channel = noise.getChannelData(0);
     for (let i = 0; i < channel.length; i++) channel[i] = Math.random() * 2 - 1;
@@ -169,7 +168,7 @@ export class ProceduralAmbiencePlayer {
   }
 
   private scheduleBirdChirp(graph: SceneGraph, intervalMs: number): void {
-    if (this.suspended || this.disposed || this.active !== graph) return;
+    if (this.suspended || this.disposed) return;
     const context = this.context;
     if (!context) return;
     const chirp = (): void => {
@@ -196,15 +195,15 @@ export class ProceduralAmbiencePlayer {
         // Ignore an individual chirp failure.
       }
       const delay = intervalMs + Math.random() * intervalMs * 0.75;
-      graph.timers.push(window.setTimeout(chirp, delay));
+      graph.timer = window.setTimeout(chirp, delay);
     };
-    graph.timers.push(window.setTimeout(chirp, 1800 + Math.random() * 1800));
+    graph.timer = window.setTimeout(chirp, 1800 + Math.random() * 1800);
   }
 
   private clearSceneTimers(graph: SceneGraph | null): void {
     if (!graph) return;
-    for (const timer of graph.timers) window.clearTimeout(timer);
-    graph.timers.length = 0;
+    if (graph.timer !== null) window.clearTimeout(graph.timer);
+    graph.timer = null;
   }
 
   private stopGraph(graph: SceneGraph | null): void {
