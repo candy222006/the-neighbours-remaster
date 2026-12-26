@@ -323,3 +323,18 @@ test('Friday closing narration stays true across the mutually exclusive morning 
   assert.doesNotMatch(chapterOneStory['friday-end'].text, /a little reading, a walk, a few household jobs/i);
   assert.match(chapterOneStory['friday-end'].text, /ordinary rhythm of the house and the neighbourhood/i);
 });
+
+
+test('Sunday Saturday-contribution callbacks describe the work Candy actually helped with', () => {
+  const toolsChoice = chapterOneStory['saturday-team-choice'].choices.find(choice => choice.next === 'saturday-team-tools');
+  assert.ok(toolsChoice?.effects?.some(effect => effect.flag === 'saturday-contribution-tools'));
+  assert.match(chapterOneStory['saturday-team-tools'].text, /spare cloth from her tote and wraps it around her camera bag/i);
+  assert.match(chapterOneStory['sunday-tools-meera'].text, /return the spare cloth/i);
+  assert.match(chapterOneStory['sunday-tools-meera'].text, /seedling tray was heavier/i);
+  assert.doesNotMatch(chapterOneStory['sunday-tools-meera'].text, /tools were heavier/i);
+
+  const devikaChoice = chapterOneStory['saturday-task-choice'].choices.find(choice => choice.next === 'saturday-devika');
+  assert.ok(devikaChoice?.effects?.some(effect => effect.flag === 'saturday-contribution-devika'));
+  assert.match(chapterOneStory['sunday-callback-devika'].text, /two houses might still have been assigned the same plants/i);
+  assert.doesNotMatch(chapterOneStory['sunday-callback-devika'].text, /tools would probably still be scattered/i);
+});
