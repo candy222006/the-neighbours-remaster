@@ -14,6 +14,7 @@ import { applyPortraitMotion, startNaturalBlink } from './animation/portrait-mot
 import type { Beat, CharacterKey, RelationshipStats, SceneInteraction } from './story/types';
 import { applyChoiceEffects, getAvailableChoices } from './story/progression';
 import { getCharacterArcEvent } from './story/arcs';
+import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
@@ -2386,6 +2387,11 @@ function renderDailyLife(): void {
   $('#daily-weather-icon').textContent = weather.icon;
   $('#daily-weather-label').textContent = weather.label.toUpperCase() + ' · ' + weather.temperature + '°C';
   $('#daily-weather-detail').textContent = weather.description;
+  const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags);
+  if (chapterTwoClose) {
+    openPersonalActivity(chapterTwoClose, false);
+    return;
+  }
   const festival = getFestivalsForDate(currentDate)[0] ?? null;
   const festivalBanner = $('#daily-festival-banner');
   festivalBanner.hidden = !festival;
@@ -3128,7 +3134,7 @@ function renderComputerFile(container: HTMLElement, file: typeof COMPUTER_FILES[
   container.append(heading, detail, body, back);
 }
 
-function openPersonalActivity(event: PersonalActivityEvent): void {
+function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true): void {
   $('#personal-activity-title').textContent = event.title;
   $('#personal-activity-text').textContent = event.text;
   const choices = $('#personal-activity-choices');
@@ -3160,7 +3166,7 @@ function openPersonalActivity(event: PersonalActivityEvent): void {
         if (!state.flags.includes(choice.flag)) state.flags.push(choice.flag);
         if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
         recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
-        if (state.mode === 'free-roam') state.world = advanceWorldTime(state.world);
+        if (state.mode === 'free-roam' && advanceTime) state.world = advanceWorldTime(state.world);
         $('#personal-activity-modal').hidden = true;
         save(true);
         if (state.mode === 'free-roam') renderDailyLife();
