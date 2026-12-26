@@ -363,3 +363,14 @@ test('Ananya’s lane WhatsApp group requires Candy to accept the invitation', (
   assert.ok(!invite.choices[1].effects?.some(effect => effect.flag === 'joined-lane-group'));
   assert.match(chapterOneStory['tuesday-ananya-group-joined'].text, /Ananya has added me to the lane group/i);
 });
+
+
+test('Saturday shared evening reflection works whether Candy attended or stayed home', () => {
+  assert.equal(chapterOneStory['saturday-end'].next, 'saturday-evening-home');
+  assert.equal(chapterOneStory['saturday-home-later'].next, 'saturday-end');
+  const recap = chapterOneStory['saturday-evening-home'].text;
+  assert.match(recap, /Ajja and Ajji fill in the morning’s details/i);
+  assert.match(recap, /whether the morning made the neighbourhood feel more familiar/i);
+  assert.match(recap, /it seems to have, though I’m still learning where I fit/i);
+  assert.doesNotMatch(recap, /She asks how the gathering went|where to stand and when to speak/i);
+});
