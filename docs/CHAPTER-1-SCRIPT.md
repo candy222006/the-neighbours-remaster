@@ -1472,3 +1472,16 @@ After the Sunday family group call was made reachable from lake, neighbourhood-w
 - **249,389,134,290,616,320,000 complete routes**
 
 These figures were printed by the route-metrics test in CI run 51939728526. Relative to the previous audit, the 85-word all-branch increase and 377-word longest-route increase come from the additional Sunday call choices and the ability to combine an outing/personal visit with the family group call. These are authored-content measurements, not measured playtime. At 150 words per minute, the longest route is about 73 minutes of reading; exploration, interactions, travel, transitions and player pacing are additional and unmeasured.
+
+
+## Latest reproducible route audit — 26 December 2026 (Sunday home-call access)
+
+After adding the family group-call option after the Sunday kitchen, radio and rest activities, the automated source audit reports:
+
+- **258 story beats**
+- **23,229 words across all branches**
+- **5,357 words on the shortest complete route**
+- **10,880 words on the longest complete route**
+- **254,931,115,052,630,016,000 complete routes**
+
+These figures were printed by the route-metrics test in CI run 51940093763. The 54-word all-branch increase and larger route count reflect the additional Sunday call choices after home activities. The shortest and longest route word counts are unchanged. These remain authored-content measurements, not measured playtime.

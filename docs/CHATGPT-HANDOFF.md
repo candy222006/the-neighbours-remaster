@@ -728,3 +728,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Route-metrics CI run 51939728526 reports 258 beats, 23,175 all-branch words, 5,357 shortest-route words, 10,880 longest-route words, and 249,389,134,290,616,320,000 complete routes.
 - This supersedes the previous 23,090 / 5,332 / 10,503 audit after adding Sunday group-call access from the lake, neighbourhood walk and personal neighbour visits. The 85-word total and 377-word longest-route increases are additional call choices and a newly available combination of family and neighbour content, not filler.
 - These are source-derived authored-content measures, not playtime. The user's first playthrough remains reserved for the completed Android build.
+
+
+## Current handoff override — 26 December 2026 (Sunday call after home activities merged)
+
+- **Merged PR #65:** https://github.com/candy222006/the-neighbours-remaster/pull/65
+- **Merge commit:** be8e6812ce385022b2e4120672314503f40cf1a3.
+- Sunday kitchen, radio and rest scenes now offer a choice to join the family group call or continue to the evening. The group call remains accessible after all first-level Sunday home and outing routes.
+- CI run 51940093763 passed story/relationship validation, TypeScript and production build.
+- Latest route audit: 258 beats, 23,229 all-branch words, 5,357 shortest-route words, 10,880 longest-route words, 254,931,115,052,630,016,000 complete routes. The 54-word increase from the previous audit is the additional call-choice copy; shortest/longest route word counts are unchanged.
+- User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
