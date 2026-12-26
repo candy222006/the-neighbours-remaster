@@ -25,10 +25,10 @@ The game is **not** a third-person 3D free-roam game, a chores checklist, a sequ
 ### Main and verification
 
 - Audited `main`: `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`.
-- Post-merge main CI run **#52001423231** completed successfully.
+- Post-merge main CI after PR #142, run **#52002721824**, completed successfully.
 - PR #141 (Rohan's Chapter Two scene) exact-head CI **#51999572130** passed and the change is merged.
 - PR #142, documenting the approved Chapter Two duration target, merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI **#52001551476** passed. Its approved 5–6-hour story-only requirement is now on `main`.
-- Other open PRs at audit: #26 (Ananya enterable six-room home) and #1 (environment continuity/asset records). Both need deliberate reconciliation against current canon and main; neither is a blind-merge candidate.
+- PR #26 (Ananya enterable six-room home) was closed as superseded after confirming the current shared home registry already contains Ananya's seven-room enterable home. PR #1 (environment continuity/asset records) remains a draft for selective reconciliation; do not merge it wholesale.
 
 ### Core engine and everyday loop — first versions exist
 
@@ -92,10 +92,10 @@ For story content, "complete" additionally means the central route is coherent, 
 
 - [x] Merge PR #142 after reviewing its exact diff; approved Chapter Two story-duration requirement is on `main`.
 - [x] Reconcile and close PR #26 as superseded; its feature is already implemented in the current shared home registry.
-- [ ] Audit PR #1 against current asset instructions. Preserve historical asset records, but explicitly mark superseded backgrounds as historical/do-not-use; do not overwrite or delete them.
-- [ ] Reconcile the Chapter One tracker and roadmap metrics using a reproducible script/source audit. Record total reachable beats, route-specific word counts and method.
-- [ ] Remove or supersede contradictory stale handoff statements; keep one concise current override.
-- [ ] Confirm the actual state of every open PR and CI before choosing the next implementation branch.
+- [ ] Selectively reconcile safe environment-document material from draft PR #1 against current world canon; preserve historical asset records and do not treat its image-inspection notes as current approvals.
+- [x] Reconcile the Chapter One tracker and roadmap using the existing source-derived route-metrics regression test; record its counting method and distinguish the separate conservative floor test.
+- [x] Refresh the current handoff and roadmap baseline after PR #142 merged.
+- [x] Confirm current open-PR and CI state for this audit.
 
 **Exit criteria:** one verified main SHA, one accurate open-PR list, consistent project status and reproducible story metrics.
 
@@ -118,7 +118,7 @@ For story content, "complete" additionally means the central route is coherent, 
 
 **Purpose:** make the neighbourhood's homes feel like real places rather than visit flags or generic room lists.
 
-- [ ] Reconcile and finish Ananya's room layout/enterable-home work.
+- [ ] Audit the existing seven-room Ananya home for connected movement, meaningful interactions and persistent household state; do not reintroduce a duplicate home model.
 - [ ] Complete distinct, character-grounded interiors for Devika, Meera, Shetty and Nayak homes.
 - [ ] Expand the grandparents' house beyond the current four-room explorer where the design calls for it (entrance, dining, veranda/garden and other useful spaces).
 - [ ] Establish stable place/room IDs, parent-child relationships, exits, access rules, hotspots and presentation keys.
@@ -215,9 +215,9 @@ For story content, "complete" additionally means the central route is coherent, 
 ## 6. Immediate next actions
 
 1. Review draft PR #1 selectively for safe environment-document material; do not treat its historical image inspections or character-art notes as current approval.
-2. Reconcile the stale Ananya-home and environment-register PRs; decide what is still useful.
-3. Continue the Chapter One route-by-route continuity, knowledge-ownership, dialogue and Kannada-English audit using the verified metrics as a baseline.
-4. Begin the Chapter One editorial finish with a route-by-route continuity and knowledge audit.
-5. In parallel, design a single shared place/room model that can support all six homes and public destinations without duplicating the existing registries.
+2. Continue the seven-day Chapter One route-by-route continuity and knowledge-ownership audit.
+3. Complete the line-by-line dialogue, character-voice and Kannada-English pass.
+4. Design the shared place/room model around the existing registries, then complete meaningful room interactions and persistence.
+5. Complete outstanding clean-save and migrated-save checks for the Lakshmi/Nandini family-call arcs.
 
 **Do not jump straight to more Chapter Two dialogue scenes until these baseline and foundation tasks are under control.**
