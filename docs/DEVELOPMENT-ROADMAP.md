@@ -4,11 +4,13 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Devika dialogue voice pass)
+## Latest editorial update — 26 December 2026 (Week One voice pass and route review)
 
-Open PR #121 makes a focused Week One voice adjustment in selected Thursday legal-work and Sunday reading/free-day scenes. Devika's professional explanations use concrete, plain-language examples; her private scenes rely more on specific habits and understated humour than general maxims. The Kannada-English voice guide now records this direction. A regression test in `tests/chapter-one-voice.test.mjs` guards the revised dialogue. No scene order, choices, flags, schedules, relationships or save data changed. PR #121 is open; use its current head and checks for status.
+The focused character-specific Week One voice passes for the two household anchors and three principal neighbour leads are merged in PRs #117–#121. The revisions ground Srinivasa's advice in local routines, Saraswathi's care in practical household details, Meera's photography in specific observed moments, Ananya's family/design dialogue in everyday situations, and Devika's professional/private dialogue in direct speech. The owning Kannada-English voice guide now records Devika's direct, plain-language direction.
 
-PR #120's Ananya voice pass is merged; exact PR-head and post-merge main CI runs #51983392184 and #51983524413 both passed 269 tests, story/relationship validation, TypeScript checking and production build. Current metrics: 263 beats; 23,411 all-branch words; 5,415 shortest-route words; 10,865 longest-route words. Asset-upload hold and Android-packaging deferral remain in force.
+PR #121 exact-head CI run #51983908533 and post-merge main run #51984036302 passed 270 tests, story/relationship validation, TypeScript checking and production build. Current narrative metrics: 263 beats; 23,433 all-branch words; 5,415 shortest-route words; 10,865 longest-route words.
+
+A targeted Week One optional-route review re-read the 34 checks in `tests/chapter-one-missed-encounters.test.mjs`, covering missed introductions and recovery hand-offs, Saturday attendance/stay-home continuity, Sunday outing/neighbour/family-call combinations, tea-stall truthfulness, callback flag setters and same-route reachability. No new Week One route defect was established in this pass. This does not certify the full Weeks Two–Six campaign. Next focus is campaign accessibility, missed-stage recovery and outcome consequences. Asset-upload hold and Android-packaging deferral remain in force.
 
 ## Previous editorial update — 26 December 2026 (Srinivasa dialogue voice pass)
 
