@@ -359,6 +359,13 @@ const devikaHome: NeighbourHome = {
         hotspot('dining-table', 'The dining table', 'The table is set for one or two people, with a folder and a coaster placed neatly to one side.', ['look', 'sit']),
         hotspot('tea-tray', 'The tea tray', 'A simple tray and cups are ready for a quiet break between calls.', ['look', 'help'], { help: 'You help set out the cups and straighten the tray. It is a small courtesy, not a task that needs turning into an event.' }, 'home-memory:devika-home:tea-tray')
       ]),
+    room('kitchen', 'Kitchen', 'invitation',
+      'A compact, orderly kitchen opens off the dining area. The counters are clear, a kettle sits near the window and a small bowl of fruit is kept within easy reach.',
+      [
+        hotspot('kitchen-kettle', 'The kettle', 'The kettle is clean and ready for use. Two cups have been left beside it, as if someone expects to make tea after finishing a call.', ['look', 'help'], { help: 'You rinse the cups and set them beside the kettle. The small kitchen feels a little less like a workday stop and a little more like home.' }, 'home-memory:devika-home:kitchen-kettle'),
+        hotspot('kitchen-window', 'The kitchen window', 'The window looks towards the balcony greenery. The leaves move slightly whenever the breeze finds its way through.', ['look']),
+        hotspot('fruit-bowl', 'The fruit bowl', 'A modest bowl of fruit sits near the edge of the counter, arranged for convenience rather than display.', ['look'])
+      ]),
     room('study', 'Study', 'family-only',
       'A private workroom with a desk, closed storage and shelves of professional material. Personal papers remain private; the room should communicate her work without inviting the player to inspect confidential documents.',
       [
