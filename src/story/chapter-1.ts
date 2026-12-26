@@ -1870,7 +1870,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: `Ananya checks the labels, then steps back to see how the row of pots looks together. “I know this is a small thing, but I like when a place starts looking cared for without looking arranged for a photograph.” She notices a message from home and smiles. “The children will come later and immediately ask why the plants are not in the exact order they imagined.” She puts the phone away. “I should probably let them rearrange one pot. It is their neighbourhood too.” She says it with the ease of someone who has learned that a plan is only a suggestion once the family gets involved.`,
+    text: `Ananya checks the labels, then steps back to see how the row of pots looks together. “I know this is a small thing, but I like when a place starts looking cared for without looking arranged for a photograph.” She notices a message from home and smiles. “The children will come later and immediately ask why the plants are not in the exact order they imagined.” She puts the phone away. “They'll move one anyway. I might as well let them choose which.” She checks the labels again, already expecting the discussion when the children arrive.`,
     choices: [
       { label: 'Ask which plant she would let them choose.', next: 'saturday-team' },
       { label: 'Tell her the place already looks more welcoming.', next: 'saturday-team' }
@@ -2053,7 +2053,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-tea',
-    text: `“Exactly. A bench that nobody can reach is just an expensive object,” Ananya says. She points towards the turn beside the rain tree. “I want people to be able to sit here without blocking someone who is walking through. And I want the plants to survive without somebody having to become a full-time gardener.” She looks at the layout again, then at the residents. “We can make the place nicer. We cannot make everyone use it in the same way. That is not the goal.” She asks me whether I think the bench should face the lane or the green edge. I tell her I would rather sit where I can see both. “That is an irritatingly reasonable answer,” she says, smiling. “I will have to draw it again.”`
+    text: `Ananya checks the sketch beside the rain tree. “The bench can go here, but leave enough room for people to pass. I don't want anyone squeezing around it.” She looks at the plant boxes. “And let's choose things that can survive a missed watering day. Nobody has time to become a full-time gardener.” She asks me whether I think the bench should face the lane or the green edge. I tell her I would rather sit where I can see both. “That is an irritatingly reasonable answer,” she says, smiling. “I will have to draw it again.”`
   },
 
   'saturday-team-maintenance-meera': {
@@ -2230,7 +2230,7 @@ export const chapterOneStory: Story = {
     background: 'ananya-garden',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `“I used to do small embroidery pieces,” Ananya says. “Nothing impressive. Borders, little flowers, the occasional shape that was supposed to be a bird.” She looks towards the house. “I stopped for a while because every time I took it out, somebody wanted to help. Which is sweet. It is also difficult to finish a straight line when a small person is holding the other end of the thread.” She smiles at the memory. “I started again recently. Ten minutes here, ten minutes there. It is nice to make something that does not need to be useful.” A child calls from inside. Ananya answers that she will come in a minute, then stays seated for a few seconds longer. “That is the trick. Sometimes you have to finish the ten minutes you promised yourself.”`,
+    text: `“I used to do small embroidery pieces,” Ananya says. “Nothing impressive. Borders, little flowers, the occasional shape that was supposed to be a bird.” She looks towards the house. “I stopped for a while because every time I took it out, somebody wanted to help. Which is sweet. It is also difficult to finish a straight line when a small person is holding the other end of the thread.” She smiles at the memory. “I started again recently. Ten minutes here, ten minutes there. I can do a few stitches while the kettle boils.” A child calls from inside. Ananya answers that she will come in a minute, then stays seated for a few seconds longer. “If I put it away every time someone calls, I'll never get past the first flower.”`,
     choices: [
       { label: 'Ask how she protects time for a hobby when the house is busy.', next: 'sunday-ananya-routine-detail' },
       { label: 'Ask whether design and embroidery use the same part of her mind.', next: 'sunday-ananya-work-detail' }
@@ -2266,7 +2266,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening',
-    text: `“I have to decide that the ten minutes are mine before the day starts bargaining for them,” Ananya says. “If I wait until everything is finished, nothing is ever finished.” She tells me she sometimes leaves a small task undone on purpose so she can sit outside with tea or finish a few stitches. “It sounds irresponsible when I say it like that. It is not. The task will still be there. I will simply be less annoyed when I return to it.” She looks towards the house and smiles. “I am still learning that a quiet moment does not have to be earned by completing an entire list.”`
+    text: `“If I wait until the kitchen is clean and the school bags are ready, I'll never sit down,” Ananya says. “Sometimes I leave the lunch boxes on the counter, make tea and sit here for ten minutes. They can wait.” She glances towards the house. “Otherwise I'll be doing dishes at nine and wondering where the afternoon went.”`
   },
 
   'sunday-ananya-work-detail': {
@@ -2275,7 +2275,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening',
-    text: `“Design is problem-solving with a visual side,” Ananya says. “Embroidery is the opposite. I start with a small idea and let it become whatever it becomes.” She shows me the back of the cloth, where the threads cross in a less tidy pattern than the front. “Nobody sees this part unless I show them. I like that. It is a reminder that something can look simple without being simple to make.” She folds the cloth and puts it away before the next household question arrives. “I should probably finish the bird before I tell anyone it is a bird.”`
+    text: `“With a room, I'm trying to make things work for the people who use it. With this, I can put a stitch wherever I like.” She shows me the back of the cloth, where the threads cross in a less tidy pattern than the front. “The back is a mess. I don't mind; nobody has to see it unless I turn it over.” She folds the cloth and puts it away before the next household question arrives. “I should probably finish the bird before I tell anyone it is a bird.”`
   },
 
   'sunday-meera-photo-detail': {
