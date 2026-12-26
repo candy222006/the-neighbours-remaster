@@ -58,14 +58,6 @@ The project can render WAV files locally with Python 3.10+ and NumPy, SciPy and 
 
 **Status:** Research lead only. Mira has inspected the source descriptions and licence text, not listened to the generated audio. No foleykit output has been approved or added to the game.
 
-## Original UI prototypes — preview only
+## Runtime interface sounds
 
-I created three tiny, original, procedurally synthesized WAV sketches so the project has something concrete to audition while the recorded ambience shortlist is being reviewed. They use no third-party samples and are **not connected to gameplay**.
-
-| Preview | Intended role | Listen |
-|---|---|---|
-| Soft wooden click | Quiet primary/secondary touch feedback | [soft-wooden-click.wav](https://raw.githubusercontent.com/candy222006/the-neighbours-remaster/audio/music-sound-foundation/docs/audio-prototypes/soft-wooden-click.wav) |
-| Gentle toggle | Settings switch / mute toggle | [gentle-toggle.wav](https://raw.githubusercontent.com/candy222006/the-neighbours-remaster/audio/music-sound-foundation/docs/audio-prototypes/gentle-toggle.wav) |
-| Panel-open whoosh | Subtle modal or drawer opening accent | [panel-open-whoosh.wav](https://raw.githubusercontent.com/candy222006/the-neighbours-remaster/audio/music-sound-foundation/docs/audio-prototypes/panel-open-whoosh.wav) |
-
-These are first-pass sound-design sketches, not final mastered assets. Please judge them by listening on the phone/speakers you normally use; I cannot audition the rendered sound here. The whoosh in particular may be unnecessary if it draws attention away from dialogue. Keep or reject each independently. If any is approved, I will review peak/loudness, trim/fade, add a stable manifest ID and wire it to a restrained interaction. Until then they stay under `docs/audio-prototypes/`, outside the runtime asset directory.
+The game now synthesizes three lightweight interface cues locally with the Web Audio API: a soft click, a gentle toggle tone and a short panel-opening accent. They are offline, require no bundled recordings or third-party audio library, and can be disabled independently in Settings under **Interface sounds**. The previous WAV sketches were removed because they were not reliably audible in the preview workflow; they are not runtime assets.
