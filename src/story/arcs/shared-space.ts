@@ -30,18 +30,6 @@ function effect(
 
 function openingText(flags: string[]): string {
 
-  const householdNotes = [
-    has(flags, 'c2-deepa-light') ? 'Deepa’s point about the shade moving after eleven is still in my mind; the bench needs to be judged at more than one time of day.' : '',
-    has(flags, 'c2-deepa-children') ? 'Deepa’s point about how children use the open patch stays in the discussion; a clear path matters as much as a place to sit.' : '',
-    has(flags, 'c2-deepa-space') ? 'Deepa’s reminder that an empty patch can still be useful has kept the group from filling every corner.' : '',
-    has(flags, 'c2-kiran-safety') ? 'Kiran’s distinction between a rocking surface stone and a deeper problem remains a note for inspection, not a promise of repair.' : '',
-    has(flags, 'c2-kiran-boundary') ? 'Kiran can offer a quick look when he is passing, but nobody is treating that as a professional inspection.' : '',
-    has(flags, 'c2-kiran-sequence') ? 'The residents have kept the layout decision separate from any paid repair work, as Kiran suggested.' : '',
-    has(flags, 'c2-ajji-share') ? 'Ajji has offered a hardy cutting for the square, without taking responsibility for every plant.' : '',
-    has(flags, 'c2-ajji-practical') ? 'Ajji’s point remains in the notes: plants should be added only if someone is willing to care for them.' : '',
-    has(flags, 'c2-ajji-small') ? 'Ajji has offered a small contribution and kept the plan modest.' : ''
-  ].filter(Boolean).join(' ');
-
   const lead = leadFor(flags) ?? 'ananya';
   const observations = [
     has(flags, 'met-ananya')
@@ -118,6 +106,18 @@ function trialText(flags: string[]): string {
     has(flags, 'met-ananya') ? 'Ananya checks the distance between the bench and the path, then steps back to see it from the entrance.' : '',
     has(flags, 'met-meera') ? 'Meera compares the empty-space photographs from the previous week and points out where people naturally pause.' : '',
     has(flags, 'met-devika') ? 'Devika has a short draft ready, but she does not read it aloud unless someone asks.' : ''
+  ].filter(Boolean).join(' ');
+
+  const householdNotes = [
+    has(flags, 'c2-deepa-light') ? 'Deepa’s point about the shade moving after eleven is still in my mind; the bench needs to be judged at more than one time of day.' : '',
+    has(flags, 'c2-deepa-children') ? 'Deepa’s point about how children use the open patch stays in the discussion; a clear path matters as much as a place to sit.' : '',
+    has(flags, 'c2-deepa-space') ? 'Deepa’s reminder that an empty patch can still be useful has kept the group from filling every corner.' : '',
+    has(flags, 'c2-kiran-safety') ? 'Kiran’s distinction between a rocking surface stone and a deeper problem remains a note for inspection, not a promise of repair.' : '',
+    has(flags, 'c2-kiran-boundary') ? 'Kiran can offer a quick look when he is passing, but nobody is treating that as a professional inspection.' : '',
+    has(flags, 'c2-kiran-sequence') ? 'The residents have kept the layout decision separate from any paid repair work, as Kiran suggested.' : '',
+    has(flags, 'c2-ajji-share') ? 'Ajji has offered a hardy cutting for the square, without taking responsibility for every plant.' : '',
+    has(flags, 'c2-ajji-practical') ? 'Ajji’s point remains in the notes: plants should be added only if someone is willing to care for them.' : '',
+    has(flags, 'c2-ajji-small') ? 'Ajji has offered a small contribution and kept the plan modest.' : ''
   ].filter(Boolean).join(' ');
 
   const lead = leadFor(flags) ?? 'ananya';
