@@ -73,7 +73,7 @@ The dates below are intended anchors. During implementation, availability window
 | C2-13 | Week 3, Sunday morning/afternoon | Existing locations; optional individual callbacks | Let the player revisit people and see independent progress | No mandatory exposition |
 | C2-14 | Date-boundary transition after Sunday 28 June | No NPC event; conditional first-person narration and journal update | Quiet chapter close | Chapter completion |
 
-The scene map is a production sequence, not a rigid checklist. C2-02 through C2-11 are optional character scenes. C2-12 and C2-14 are chapter anchors, but their text must adapt if the player did not participate earlier. If the player never visits the square, the residents still reach a modest arrangement; Candy may hear about it through a short, naturally available update at home, not a fabricated attendance recap.
+The scene map is a production sequence, not a rigid checklist. C2-02 through C2-11 are optional character scenes. C2-12 is the shared-space anchor and C2-14 is a date-boundary transition. The cast in C2-01 and C2-12 must be assembled only from residents who are actually visible and available and whom Candy has already met. Never write a character into the scene just because the outline names them. If only one eligible neighbour is present, use that character as the lead and let the others' contributions arrive through a later, properly attributed update. If the player never visits the square, the residents still reach a modest arrangement; the observer closing must not invent Candy's attendance or knowledge.
 
 ---
 
@@ -82,12 +82,12 @@ The scene map is a production sequence, not a rigid checklist. C2-02 through C2-
 ### C2-01 — A place people use differently
 
 **Setting:** Saturday afternoon, town square.  
-**Present:** Ananya, Meera and Devika, with other residents passing through in the background.  
+**Potential participants:** Ananya, Meera and Devika, but include only those who are met, scheduled at the square and marked around. One available neighbour can carry the scene; do not fabricate the presence of the others.  
 **Entry:** The player has met at least one of the three neighbours and has reached the second chapter. Do not require completion of all three Chapter One routes.
 
 The square is busier than it was the first time I came through. A child is trying to balance a paper cup on the low wall. Someone has left a folded newspaper on the bench. The noticeboard has two new sheets pinned over an older announcement, and one corner is lifting in the breeze.
 
-Ananya is holding a sketchbook open against her forearm. Meera is looking at the path through the viewfinder of her camera, though she has not taken a picture. Devika has a thin folder tucked beneath one arm.
+Ananya is holding a sketchbook open against her forearm. If Meera is present, she is looking at the path through the viewfinder of her camera, though she has not taken a picture. If Devika is present, she has a thin folder tucked beneath one arm.
 
 **Ananya:** "Before anyone says it, no, I have not designed a committee."
 
@@ -415,7 +415,7 @@ No one wins an argument. The draft changes because a real concern was raised.
 ### C2-12 — A week on the ground
 
 **Setting:** Saturday afternoon, town square.  
-**Present:** Residents who are actually scheduled and available; do not force the whole cast into one scene.  
+**Present:** Only residents who are actually scheduled, around and already met; do not force the whole cast into one scene. The event lead must be selected from the available CharacterKeys, and optional dialogue fragments must be omitted when that character is absent.  
 **Purpose:** Pay off the shared-space thread through a reversible trial.
 
 The bench has been moved a little. A clear strip of path is marked with temporary chalk. The noticeboard has one clean sheet with three headings. Nothing is fixed permanently.
@@ -463,7 +463,7 @@ The trial is not a grand success montage. One person moves the bench back slight
 - **Ajja and Ajji:** Their existing arcs continue. Use only callbacks supported by their saved flags.
 - **Lakshmi and Nandini:** Their scheduled family calls continue unchanged.
 
-These are not ten mandatory conversations. The runtime should surface only the character who is actually available at the chosen location and period. The home closing uses the grandparents' established evening presence; it must not invent an ensemble gathering at the square after its scheduled residents have left.
+These are not ten mandatory conversations. The runtime should surface only the character who is actually available at the chosen location and period. Do not show a callback from a person Candy has not met, or attribute a private conversation to someone who was not told about it. The date-boundary close is independent of NPC availability.
 
 ### C2-14 — The square after the conversation
 
@@ -481,7 +481,7 @@ The neighbourhood has carried on while I have been doing other things. The squar
 
 **Shared closing narration:**
 
-I know which part of the shade moves first in the evening. I know that Meera waits before taking a photograph if someone is in the frame, that Devika will ask who has actually agreed to a rule, and that Ananya can argue about a bench without taking the argument personally.
+I know which part of the shade moves first in the evening. I have seen people disagree about a small place and still come back to it the next week. If I met Meera, add her specific photography callback; if I met Devika, add her specific question about who agreed to a rule; if I met Ananya, add her specific design disagreement callback. Never include a named callback for someone Candy has not met.
 
 A place does not become familiar all at once. Sometimes it happens because you see the same people disagree, then see them come back the next week and try again.
 
