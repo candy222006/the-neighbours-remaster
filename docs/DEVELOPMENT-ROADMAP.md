@@ -2,11 +2,15 @@
 
 ## Connected neighbour-home interiors — 27 December 2026
 
-Implementation is in progress on the branch `world/connected-neighbour-interiors`. All six principal homes now have explicit room connections: the grandparents' four-room home and the five neighbour-home floor plans. The room navigator shows only rooms directly reachable from the current room; movement cannot teleport across a house. Invitation and family-only access checks remain independent from physical connectivity. Registry validation and automated tests cover missing links, one-way links, disconnected rooms, locked rooms and non-adjacent movement. This is a navigation foundation only: final illustrated interiors, the first reusable animated doorway transition is now implemented with a reduced-motion path. More expressive room staging, time-aware household activity and richer environmental interactions remain outstanding. The first exact-head CI exposed a missing kitchen room in Devika's floor plan; that room has now been authored. The updated CI run is pending.
+Implementation is in progress on the branch `world/connected-neighbour-interiors`. All six principal homes now have explicit room connections: the grandparents' four-room home and the five neighbour-home floor plans. The room navigator shows only rooms directly reachable from the current room; movement cannot teleport across a house. Invitation and family-only access checks remain independent from physical connectivity. Registry validation and automated tests cover missing links, one-way links, disconnected rooms, locked rooms and non-adjacent movement. This is a navigation foundation only: final illustrated interiors, the first reusable animated doorway transition is now implemented with a reduced-motion path. More expressive room staging, time-aware household activity and richer environmental interactions remain outstanding. The first exact-head CI exposed a missing kitchen room in Devika's floor plan; that room has now been authored. The final exact-head CI run #52018349585 passed all 364 tests, story/relationship validation, TypeScript checking and production build. PR #157 remains open pending merge.
 
 ## Doorway transition slice — 27 December 2026
 
 The connected-interior branch now includes a reusable two-beat doorway transition for both the grandparents' home and the five neighbour homes. The outgoing room fades/slides away, the destination room is rendered only after that transition, and the incoming room settles into place. Reduced-motion users receive an immediate room change. A second overlapping transition cancels the first safely. Devika's floor plan now includes the invitation-only kitchen already described by the dining-area layout. These are branch changes pending full verification, not merged main features.
+
+## Cinematic camera staging — 27 December 2026
+
+A dependent branch `animation/cinematic-camera-staging` extends the deterministic cutscene timeline with camera position/zoom steps. The Ananya first-meeting scene now has an establishing push-in, a closer framing during her approach, an expression change and a gentle pull-back. The cutscene player's Skip path still resolves to the exact authored final state. New reducer/player tests cover camera timing and skip. This branch is not merged and its CI is pending.
 
 ## Orientation decision — 26 December 2026
 
