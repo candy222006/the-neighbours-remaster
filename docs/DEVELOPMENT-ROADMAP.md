@@ -1,5 +1,9 @@
 # Development Roadmap
 
+## Connected neighbour-home interiors — 27 December 2026
+
+Implementation is in progress on the branch `world/connected-neighbour-interiors`. The five neighbour-home floor plans now have explicit reciprocal room connections. The room navigator shows only rooms directly reachable from the current room; movement cannot teleport across a house. Invitation and family-only access checks remain independent from physical connectivity. Registry validation and automated tests cover missing links, one-way links, disconnected rooms, locked rooms and non-adjacent movement. This is a navigation foundation only: final illustrated interiors, animated door transitions, time-aware household staging and richer environmental interactions remain outstanding. Exact-head CI is pending.
+
 ## Orientation decision — 26 December 2026
 
 **Canonical target: landscape (horizontal) on Android.** The earlier portrait-friendly wording in `AGENTS.md`, `README.md` and `docs/GAME-DESIGN.md` contradicted the user's intended design and is superseded. The current DOM/CSS presentation already uses a full-screen scene with a horizontally arranged navigation bar and bottom dialogue panel, but it has not yet been certified on landscape Android devices. A focused short-height landscape CSS pass is implemented in `src/style.css` and guarded by `tests/ui-orientation.test.mjs`; Android device verification remains outstanding. Android orientation locking belongs to the final Android wrapper/package milestone; do not claim it is configured until a native manifest or wrapper setting exists and is verified.
