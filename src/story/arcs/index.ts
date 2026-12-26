@@ -1,7 +1,7 @@
 import type { CharacterKey, LocationId, RelationshipStats } from '../types';
 import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
 import { getAnanyaArcEvent } from './ananya';
-import { getMeeraArcEvent } from './meera';
+import { getMeeraArcEvent, getMeeraChapterTwoEvent } from './meera';
 import { getDevikaArcEvent } from './devika';
 import { getYouthCharacterArcEvent } from './youth';
 import { getGrandparentCharacterArcEvent, getAjjiChapterTwoEvent } from './grandparents';
@@ -21,6 +21,7 @@ export function getCharacterArcEvent(
 ): CharacterArcEvent | null {
   return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
     ?? getMeeraArcEvent(day, period, locationId, flags, relationships.meera, week)
+    ?? getMeeraChapterTwoEvent(day, period, locationId, flags, week)
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
     ?? getYouthCharacterArcEvent(day, period, locationId, flags)
     ?? getGrandparentCharacterArcEvent(day, period, locationId, flags)
