@@ -2142,7 +2142,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'NIGHT',
     next: 'saturday-morning',
-    text: `The notebook has a few old pages at the front and a long stretch of blank paper after them. I write down the people I have encountered: the shopkeeper, the tea-stall owner, Ananya, Meera, Devika. Then I cross out the list because it looks like homework. I try again, this time writing moments instead: Ajja pretending he did not ask for another coffee; Meera waiting for the light to settle; Devika gathering the papers that slipped from her folder in the market; Ananya laughing at the plant that refuses to cooperate. The page looks less organised, but more like the week I actually had. I close the notebook before I can turn it into a schedule.`
+    text: `The notebook has a few old pages at the front and a long stretch of blank paper after them. I try to write down the week as a list: the first coffee on the veranda, the newspaper Ajja keeps folding and unfolding, and Ajji's habit of finding one more thing to put on the table. I stop because it looks like homework. I try again, writing down the small details that have stayed with me instead—the sound of the lane after rain, the fan turning in the afternoon, the way the house changes after dinner. Some things I joined; others I only noticed from the house. The page looks less organised, but more like the week I actually had. I close the notebook before I can turn it into a schedule.`
   },
 
   'friday-personal-veranda': {
