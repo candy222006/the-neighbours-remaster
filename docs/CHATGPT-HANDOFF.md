@@ -616,3 +616,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - No story text, scene routes, relationship effects or save data changed.
 - Final PR-head verification passed run 51937205640: story/relationship validation, TypeScript and production build. Refresh post-merge main CI before claiming separate post-merge verification.
 - Continue full Week One narrative/continuity polish; the first playthrough remains reserved for the completed Android build. No interim browser playtest. Asset-upload hold remains active; Android packaging remains last.
+
+
+## Current handoff override — 26 December 2026 (Latest Chapter One route metrics)
+
+- Active docs branch: docs/chapter-one-route-audit.
+- The reproducible route-metrics test on PR #52 final head (run 51936025971) reports 258 beats, 23,090 words across all branches, 5,332 words on the shortest complete route, 10,503 words on the longest complete route, and 186,580,018,987,794,432,000 complete routes.
+- This supersedes the previous 22,950 / 5,332 / 10,094 content measurement after the Sunday neighbour-detour recovery. The 140-word all-branch and 409-word longest-route increase is the new Sunday detour path, not filler.
+- These are source-content measurements, not measured playtime. Do not claim the 2–3 hour target is proven; the user has asked to reserve their first playthrough for the completed Android build.

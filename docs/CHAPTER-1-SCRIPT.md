@@ -1446,3 +1446,16 @@ The wider missed-encounter audit now adds a second safety net: if Candy skips th
 ### Complete first-week scene time metadata
 
 The 28 opening and early Tuesday beats that previously lacked day/period metadata now carry explicit Monday or Tuesday timestamps. All 258 executable Week One beats have a valid day and one of the four daily-world periods. The earlier descriptive label “Late Morning” is normalized to the world-clock period “Morning” so scheduled NPC presence, scene headers, journal dates and save summaries use the same time vocabulary. The Beat type now rejects unsupported period strings, and an automated regression test covers every scene.
+
+
+## Latest reproducible route audit — 26 December 2026
+
+After the Sunday neighbourhood-detour recovery was added, the executable Chapter One graph reports:
+
+- **258 story beats**
+- **23,090 words across all branches**
+- **5,332 words on the shortest complete route**
+- **10,503 words on the longest complete route**
+- **186,580,018,987,794,432,000 complete routes**
+
+The audit was printed by the automated route-metrics test in CI run 51936025971. The 140-word increase in all-branch content and 409-word increase in the longest route come from making the Sunday personal-visit path reachable after either lake outing. These remain authored-content measurements, not measured playtime. At 150 words per minute, the longest route is roughly 70 minutes of reading; free-roam activity, phone interactions, scene transitions and player pacing are additional and remain unmeasured. Do not inflate the chapter to chase a duration target.
