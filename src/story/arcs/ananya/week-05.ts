@@ -64,7 +64,7 @@ export function getAnanyaWeekFive(c: ArcContext): AnanyaEvent | null {
     );
   }
 
-  if (!has(f, 'ananya-ch1-w5-close-complete')) {
+  if (!has(f, 'ananya-ch1-close-complete')) {
     if (!sceneReady(c, 5, 'SATURDAY', 'MORNING', 'square')) return null;
     const result = outcome(c);
     const callback = has(f, 'ananya-ch1-w3-drainage')
