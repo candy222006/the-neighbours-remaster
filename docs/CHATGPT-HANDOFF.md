@@ -556,3 +556,18 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - The resolver now passes the current world week into Meera and Devika arc functions. Their default week remains 1 for existing direct callers.
 - Added tests/later-first-meeting-fallbacks.test.mjs for the three scheduled recovery gates, first-stage completion flags, and resolver week propagation.
 - Continue the broader Week One continuity and route-outcome audit after this passes CI. User's first playthrough remains reserved for the completed Android build; no interim browser playtest. Asset hold remains active; Android packaging remains last.
+
+
+## Current handoff override — 26 December 2026 (Later first-meeting fallbacks merged)
+
+- **Merged PR #53:** https://github.com/candy222006/the-neighbours-remaster/pull/53
+- **Merge commit:** ba1b902006843128126be0e05f23d832d053d9fb.
+- If a player misses all Week One opportunities to meet the three core neighbours, their first scheduled Week Two arc slot now becomes a natural first introduction rather than permanently withholding the arc.
+- Ananya: Tuesday morning at her home; the fallback completes the Week Two garden-stage entry and records met-ananya.
+- Meera: Monday morning on the green path; the fallback completes the first photography-stage entry and records met-meera.
+- Devika: Wednesday evening at the tea stall; the fallback completes the first agreement-stage entry and records met-devika without inventing the Thursday folder-return event.
+- Meera and Devika arc resolvers now receive the current world week; existing direct callers retain a default of Week One.
+- Added tests/later-first-meeting-fallbacks.test.mjs and updated the arc-selector assertion to cover week propagation.
+- Final PR-head verification passed run 51936582883: story/relationship tests, TypeScript and production build. Refresh post-merge main CI before claiming its result.
+- Next Chapter One polish target: audit time metadata for the opening Monday scenes and the first Tuesday transition. All executable story beats should show a coherent day/period in the chapter header, save summary and scene presence system; only tag them after confirming their authored time.
+- User's first playthrough remains reserved for the completed Android build. No interim browser playtest. Asset-upload hold remains active; Android packaging remains last.
