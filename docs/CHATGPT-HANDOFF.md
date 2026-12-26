@@ -1230,3 +1230,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - No recordings have been downloaded, listened to by Mira, approved or bundled. Candidate metadata is not an artistic approval. Human audition, licence verification, trimming/loop checks and device testing remain required before integration.
 - CI run #52016928667 failed an outdated procedural-ambience test against an earlier PR merge snapshot (the test expected the pre-expansion source and rejected the chirp cleanup listener). Do not report it as green. Re-check the workflow triggered by the latest commit and diagnose against its exact merge SHA before claiming success.
 - PR #153 remains draft/unmerged. Preserve the user's art hold and do not modify story, save data, Android wrapper or unrelated systems.
+
+
+## Current handoff override — 27 December 2026 (daypart bird scheduling)
+
+- User explicitly approved adding sweet bird ambience without waiting for Mira to audition source recordings: more songbird activity from early through late morning, then only occasional random bird/peafowl accents a few times through the day.
+- Implemented period-aware synthetic placeholder scheduling in `src/audio/procedural-ambience.ts`: morning songbird motifs at randomized ~11–16s intervals; afternoon ~42–84s; evening ~55–120s; night very rare ~2–4 minutes. Rare lower descending peafowl-like motif is only a synthetic placeholder, never described as an authentic peacock call.
+- Synced current in-game world period into the ambience player from daily-life rendering and grandparents' home entry.
+- Updated audio tests to cover daypart scheduling and source integration. CI needs to be checked on the latest head.
+- This is still a procedural tone sketch, not real bird recordings. Do not claim it sounds like real bulbuls, robins or peafowl. Replace with approved regional recordings when audition/licensing/asset pipeline is ready.
+- Firm user constraints remain: peaceful nature-first; no horns, vehicles, traffic, engines, scooters, cars or road-noise beds; no Bengaluru recordings; water only at authored water locations. PR #153 stays draft and unmerged.
