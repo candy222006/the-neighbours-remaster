@@ -1150,6 +1150,10 @@ function recordPublicPlaceVisitNow(placeId: PublicPlaceId): number {
   return result.visitCount;
 }
 
+function recordPublicPlaceMapEntry(placeId: PublicPlaceId): void {
+  if (state.world.locationId !== placeId) recordPublicPlaceVisitNow(placeId);
+}
+
 function recordPublicPlaceActivityVisit(activityId: string): void {
   const placeByActivity: Record<string, PublicPlaceId> = {
     'visit-store': 'provision',
@@ -3532,7 +3536,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'cafe') {
     if (!state.flags.includes('visited-cafe')) { toast('You have not visited the café yet.'); return; }
     if (state.mode === 'free-roam') {
-      recordPublicPlaceVisitNow('cafe');
+      recordPublicPlaceMapEntry('cafe');
       state.world = travelToPlace(state.world, 'cafe');
       save(true);
       renderDailyLife();
@@ -3545,7 +3549,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'market') {
     if (!state.flags.includes('visited-market')) { toast('You have not visited the market yet.'); return; }
     if (state.mode === 'free-roam') {
-      recordPublicPlaceVisitNow('market');
+      recordPublicPlaceMapEntry('market');
       state.world = travelToPlace(state.world, 'market');
       save(true);
       renderDailyLife();
@@ -3558,7 +3562,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'pharmacy') {
     if (!state.flags.includes('visited-pharmacy')) { toast('You have not visited the pharmacy yet.'); return; }
     if (state.mode === 'free-roam') {
-      recordPublicPlaceVisitNow('pharmacy');
+      recordPublicPlaceMapEntry('pharmacy');
       state.world = travelToPlace(state.world, 'pharmacy');
       save(true);
       renderDailyLife();
@@ -3571,7 +3575,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'bakery') {
     if (!state.flags.includes('visited-bakery')) { toast('You have not visited the bakery yet.'); return; }
     if (state.mode === 'free-roam') {
-      recordPublicPlaceVisitNow('bakery');
+      recordPublicPlaceMapEntry('bakery');
       state.world = travelToPlace(state.world, 'bakery');
       save(true);
       renderDailyLife();
@@ -3584,7 +3588,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'tea') {
     if (!state.flags.includes('visited-tea-stall')) { toast('You have not stopped here yet.'); return; }
     if (state.mode === 'free-roam') {
-      recordPublicPlaceVisitNow('tea');
+      recordPublicPlaceMapEntry('tea');
       state.world = travelToPlace(state.world, 'tea');
       save(true);
       renderDailyLife();
@@ -3599,7 +3603,7 @@ $('#visit-location-button').addEventListener('click', () => {
   const canVisitStore = state.flags.includes('visited-provision') || state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   if (!canVisitStore) { toast('You have not met Ravi uncle yet.'); return; }
   if (state.mode === 'free-roam') {
-    recordPublicPlaceVisitNow('provision');
+    recordPublicPlaceMapEntry('provision');
     state.world = travelToPlace(state.world, 'provision');
     save(true);
     renderDailyLife();
