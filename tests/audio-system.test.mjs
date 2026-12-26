@@ -205,4 +205,8 @@ test('audio scene resolver varies by authored location, room, period and rain su
   assert.equal(resolveAudioScene({
     locationId: 'lane', zone: 'exterior', period: 'EVENING', weather: 'humid'
   }).ambienceLayers.some(layer => layer.includes('surf') || layer.includes('ocean')), false);
+  assert.equal(resolveAudioScene({
+    locationId: 'square', zone: 'public', period: 'EVENING', weather: 'clear',
+    musicCue: 'event.karnataka-rajyotsava'
+  }).musicCue, 'event.karnataka-rajyotsava');
 });
