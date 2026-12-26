@@ -19,7 +19,7 @@ export type AudioHandle = {
   pause: () => void;
   setVolume: (volume: number) => void;
   dispose: () => void;
-  onEnded?: (callback: () => void) => void;
+  onEnded: (callback: () => void) => void;
 };
 
 export type AudioBackend = {
@@ -74,6 +74,7 @@ export class AudioManager {
   private readonly assets = new Map<string, AudioAsset>();
   private readonly backend: AudioBackend;
   private readonly fadeDurationMs: number;
+  private readonly maxConcurrentEffects = 8;
   private readonly now: () => number;
   private readonly requestFrame: (callback: FrameRequestCallback) => number;
   private readonly cancelFrame: (handle: number) => void;
@@ -148,6 +149,7 @@ export class AudioManager {
   playEffect(assetId: string, options: { cooldownMs?: number } = {}): void {
     const asset = this.requireAsset(assetId, 'effects');
     if (!this.unlocked || this.suspended || this.disposed || this.targetVolume(asset) === 0) return;
+    if (this.activeEffects.size >= this.maxConcurrentEffects) return;
     const now = this.now();
     const cooldown = Math.max(0, options.cooldownMs ?? 80);
     if (now - (this.effectCooldowns.get(assetId) ?? -Infinity) < cooldown) return;
@@ -157,7 +159,7 @@ export class AudioManager {
     entry.targetVolume = this.targetVolume(asset);
     entry.volume = entry.targetVolume;
     entry.handle.setVolume(entry.volume);
-    entry.handle.onEnded?.(() => this.releaseEntry(assetId, entry));
+    entry.handle.onEnded(() => this.releaseEntry(assetId, entry));
     void entry.handle.play().catch(error => {
       this.onError?.(assetId, error);
       this.releaseEntry(assetId, entry);
@@ -168,7 +170,8 @@ export class AudioManager {
     if (this.disposed || this.suspended) return;
     this.suspended = true;
     for (const entry of this.active.values()) entry.handle.pause();
-    for (const entry of this.activeEffects) entry.handle.pause();
+    for (const entry of this.activeEffects) this.disposeEntry(entry);
+    this.activeEffects.clear();
   }
 
   /** Call after a foreground/resume gesture; it never autoplays on its own. */
