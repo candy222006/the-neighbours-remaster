@@ -7,9 +7,22 @@
 
 This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline-capable, landscape-first, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, exploring rooms, using personal devices, meeting people in context and seeing the world respond.
 
-This document was audited against the current `main` branch on 27 December 2026 (baseline `b4a737eb60feddff10f5c9123c193f5232f4c8b2`). Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
+This document was audited against the current `main` branch on 27 December 2026 (baseline `d4e6516c1a3c174bb3036dfe829faf28495c5e8a`). Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest progress update — 27 December 2026 (public-place daily life)
+## Latest progress update — 27 December 2026 (public-place opening hours)
+
+PR #154, [Add recurring regulars and time-costed conversations to Old Junction tea stall](https://github.com/candy222006/the-neighbours-remaster/pull/154), is merged as `d32fb4d82cf70be2e1dfdc200d0f18aaaff42f14`. Exact-head CI #52011108346 passed all 346 tests, story/relationship validation, TypeScript checking and production build; post-merge main CI #52011333531 passed. Shankar and Basavaraj have selective weekly routines and distinct Kannada-English conversations; free-roam chats consume a period and persist in history/journal.
+
+PR #155, [Show public business opening hours across the town map](https://github.com/candy222006/the-neighbours-remaster/pull/155), is merged as `d4e6516c1a3c174bb3036dfe829faf28495c5e8a`. Exact-head CI #52011951378 passed all tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI #52012199784 is running. Public-business hours derive from existing daily activity periods; the map and free-roam place list show open/closed status, and closed businesses cannot be entered from the map. The market closes earlier than the other shops. The first free-roam visit to Ravi Stores is remembered for map re-entry.
+
+The next public-place slice is persistent repeat-visit memory and contextual vendor/owner callbacks. Mira's audio foundation remains on draft PR #153 and must be reconciled after the shared `src/main.ts` and project-document changes in PR #155.
+
+
+## Previous public-place update — 27 December 2026 (market, bakery and tea stall)
+
+PR #154, [Add recurring regulars and time-costed conversations to Old Junction tea stall](https://github.com/candy222006/the-neighbours-remaster/pull/154), is merged as `d32fb4d82cf70be2e1dfdc200d0f18aaaff42f14`. Exact-head CI #52011108346 passed all 346 tests, story/relationship validation, TypeScript checking and production build; post-merge main CI #52011333531 passed. Shankar and Basavaraj now have selective weekly routines and distinct Kannada-English conversations; free-roam chats consume a period and persist in history/journal.
+
+PR #155, [Show public business opening hours across the town map](https://github.com/candy222006/the-neighbours-remaster/pull/155), is in progress on `world/public-place-opening-hours`. It derives business opening status from existing daily activity windows, labels businesses as open/closed in the free-roam place list and town map, and prevents entering a closed business from the map. The market closes earlier than the other businesses. Exact-head verification is pending.
 
 PR #150, [Add daily stock and restocking to the morning market](https://github.com/candy222006/the-neighbours-remaster/pull/150), is merged as `c4eda06c385a4a6e3cdc916511b2812c0ab24fd4`. Exact-head CI #52007567960 and post-merge main CI #52008928079 passed. Six market products now have separate save-backed daily stock, sold-out UI and purchase-time checks; stock commits only after successful payment.
 
