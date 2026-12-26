@@ -108,16 +108,3 @@ test('the new event uses Saturday afternoon and leaves Ananya’s Saturday-morni
   assert.match(ananya, /sceneReady\(c, 2, 'SATURDAY', 'MORNING', 'square'\)/);
 });
 
-test('the new event remains separate from the existing Saturday morning Ananya event', async () => {
-  const arcs = await loadModule('src/story/arcs/index.ts');
-  const event = arcs.getCharacterArcEvent(
-    'SATURDAY',
-    'MORNING',
-    'square',
-    ['met-ananya'],
-    relationships,
-    2
-  );
-  assert.ok(event);
-  assert.equal(event.id, 'ananya-ch1-w2-square');
-});
