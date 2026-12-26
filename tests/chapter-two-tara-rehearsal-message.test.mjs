@@ -91,7 +91,7 @@ test('Tara’s later music arc remains available and the integrated resolver exp
   ];
   const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
 
-  assert.equal(youth.getTaraArcEvent('MONDAY', 'AFTERNOON', 'nayak-home', [],), null);
+  assert.equal(youth.getTaraArcEvent('MONDAY', 'AFTERNOON', 'nayak-home', []).id, 'tara-first-meeting');
   const first = arcs.getCharacterArcEvent('MONDAY', 'AFTERNOON', 'nayak-home', [], relationships, 3);
   assert.equal(first.id, 'tara-first-meeting');
 
@@ -100,4 +100,5 @@ test('Tara’s later music arc remains available and the integrated resolver exp
 
   const later = youth.getTaraArcEvent('SATURDAY', 'EVENING', 'square', ['met-tara', 'c2-tara-communication']);
   assert.equal(later.id, 'tara-arc-arrangement');
+  assert.match(later.text, /shared notes now include one clear reference recording/);
 });
