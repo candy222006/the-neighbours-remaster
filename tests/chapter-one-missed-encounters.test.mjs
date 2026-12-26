@@ -252,8 +252,9 @@ test('Wednesday evening only offers the Meera conversation after Candy meets her
   assert.ok(metChoices.some(choice => choice.next === 'wednesday-evening-detail'));
 
   assert.equal(chapterOneStory['wednesday-meera-missed'].next, 'wednesday-afternoon');
-  assert.match(chapterOneStory['wednesday-homecoming'].text, /watercourse, the flowering hedge and the people using the path/i);
-  assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /Meera|woman with a camera|photographer/i);
+  assert.match(chapterOneStory['wednesday-homecoming'].text, /green strip behind the houses/i);
+  assert.match(chapterOneStory['wednesday-homecoming'].text, /path bending towards the flowering hedge/i);
+  assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /Meera|woman with a camera|photographer|watercourse|dog walker|children arguing/i);
   assert.match(chapterOneStory['wednesday-evening-places'].text, /watercourse, the path and the route back towards the main road/i);
 });
 
@@ -261,8 +262,8 @@ test('Wednesday evening only offers the Meera conversation after Candy meets her
 test('Wednesday evening summaries do not assume the optional square route was taken', () => {
   const places = chapterOneStory['wednesday-evening-places'].text;
   const meera = chapterOneStory['wednesday-evening-detail'].text;
-  assert.match(places, /watercourse, the path and the route back towards the main road/i);
-  assert.doesNotMatch(places, /small square/i);
+  assert.match(places, /route back towards the residential edge and the green strip behind the houses/i);
+  assert.doesNotMatch(places, /watercourse|small square/i);
   assert.match(meera, /describe the walk and the route back towards the main road/i);
   assert.doesNotMatch(meera, /describe the path and the square/i);
   assert.match(meera, /I tell him I have not gone in yet/i);
