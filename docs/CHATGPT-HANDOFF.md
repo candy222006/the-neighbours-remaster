@@ -651,3 +651,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Added a stronger graph test: each requiresFlag callback must be reachable from at least one authored flag setter path, not merely have a setter somewhere in the source. This checks actual graph ordering and branch connectivity for the contextual callbacks.
 - The existing callback-setter inventory has 21 unique required flags; this test checks each callback's route path after a setter.
 - No story text or routes changed. User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+
+## Current handoff override — 26 December 2026 (Callback route reachability merged)
+
+- **Merged PR #60:** https://github.com/candy222006/the-neighbours-remaster/pull/60
+- **Merge commit:** d7852b4062db6724c758d5048090dfd31a219985.
+- Added a stronger graph test: each requiresFlag callback must be reachable from at least one authored setter path in the executable Chapter One graph, not merely have a setter somewhere in the source.
+- This complements the flag-inventory test and the all-scenes-reachable / single-Sunday-terminal test. It protects contextual callbacks from becoming unreachable through route ordering mistakes.
+- Final PR-head verification passed run 51938504446: story/relationship validation, TypeScript and production build. Refresh post-merge main CI before claiming separate post-merge verification.
+- The Week One structural acceptance checks now cover graph reachability, route closure, valid day/period metadata, callback setter existence and callback setter path reachability, plus no relationship-stat choice gates.
+- Continue actual prose/character-voice review. Do not add filler for word-count targets. User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
