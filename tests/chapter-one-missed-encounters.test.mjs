@@ -105,3 +105,8 @@ test('the Saturday neighbour reflection choice matches its three-character respo
   const choice = chapterOneStory['saturday-evening-home'].choices.find(item => item.next === 'saturday-evening-neighbours');
   assert.equal(choice?.label, 'Talk about what each neighbour brought to the gathering.');
 });
+
+
+test('Ananya’s optional Friday garden introduction records her meeting flag', () => {
+  assert.ok(chapterOneStory['friday-garden-ananya'].enterFlags.includes('met-ananya'));
+});
