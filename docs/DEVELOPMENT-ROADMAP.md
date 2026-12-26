@@ -4,13 +4,13 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (arc recovery audit)
+## Latest editorial update — 26 December 2026 (integrated arc-access audit)
 
-PR #123 fixes the final Week Five Ananya selector's completion-flag mismatch: the guard now checks `ananya-ch1-close-complete`, matching the flag saved by the event. A functional regression test proves the final scene is not offered again when its own flag is present, even without the aggregate chapter-complete flag. Exact PR-head CI #51985082454 passed 273 tests, story/relationship validation, TypeScript checking and production build; post-merge main CI is queued.
+Merged PR #123 aligns Ananya's final Week Five selector guard with the completion flag written by the event. The exact-head and post-merge main CI runs #51985082454 and #51985197411 both passed 273 tests, story/relationship validation, TypeScript checking and production build. The focused source scan found one completion-flag mismatch across the current character-arc selectors; that mismatch is fixed.
 
-The targeted arc-source scan compared incomplete-stage guards with event completion flags across Ananya's modular weekly files, Meera, Devika, family, grandparents and youth. It found one mismatch, now fixed. This source consistency scan does not replace route/outcome testing.
+Open PR #124 extends integrated resolver coverage to all authored youth and grandparent arc stages. Unlike the existing individual-selector and schedule tests, the new test calls the actual `getCharacterArcEvent` resolver with week-six context and low relationship stats, checking that no higher-priority neighbour arc hides an Isha, Kabir, Rohan, Tara, Srinivasa or Saraswathi story moment at its authored slot. PR #124 is open; use its current head and CI for status.
 
-PR #122's two resolver-priority tests also passed: Ananya's Thursday market and Friday tea scenes can delay Devika's overlapping unfinished stages, but those stages return at the next weekly opportunity. The wider campaign accessibility audit continues with youth/grandparent missed-stage recurrence, family-call catch-up and principal-character outcome matrices. This is not full Weeks Two–Six accessibility certification. Asset-upload hold and Android-packaging deferral remain in force.
+The two known Ananya/Devika resolver-priority overlaps are covered by merged PR #122 and only delay Devika's stages by one weekly slot. The wider Weeks Two–Six accessibility audit remains incomplete; family-call catch-up, missed-stage recurrence and outcome matrices still need review. Asset-upload hold and Android-packaging deferral remain in force.
 
 ## Previous editorial update — 26 December 2026 (Srinivasa dialogue voice pass)
 
