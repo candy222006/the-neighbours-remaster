@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Srinivasa dialogue voice pass)
+## Latest editorial update — 26 December 2026 (Saraswathi dialogue voice pass)
+
+Open PR #118 makes a focused Week One voice adjustment in four Saraswathi conversations. Her care is expressed through practical household choices, inherited kitchen habits, affectionate teasing and reminders rather than broad maxims. A regression test in `tests/chapter-one-voice.test.mjs` guards the new lines and the previous generic phrasing. No scene order, choices, flags, schedules, relationships or save data changed. PR #118 is open and awaiting CI. PR #117's Srinivasa voice pass is merged; exact PR-head and post-merge main CI passed 266 tests. Updated narrative metrics after PR #117: 263 beats; 23,549 all-branch words; 5,438 shortest-route words; 10,872 longest-route words. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Srinivasa dialogue voice pass)
 
 Open PR #117 makes a focused Week One voice adjustment in `src/story/chapter-1.ts`: repeated polished aphorisms in Srinivasa's Monday, Tuesday, Wednesday, Thursday, Saturday and Sunday dialogue are replaced with more specific, conversational observations about the lane, tea stalls, household repairs, mangoes and the watering rota. Stronger family-memory lines remain. A regression test in `tests/chapter-one-voice.test.mjs` guards the new lines and the old repeated maxims. No scene order, choices, flags, schedules, relationships or save data changed. PR #117 is open and awaiting CI. PR #116 completed the Monday–Sunday screenplay crosswalk; exact PR-head and post-merge main CI passed 265 tests. Asset-upload hold and Android-packaging deferral remain in force.
 
