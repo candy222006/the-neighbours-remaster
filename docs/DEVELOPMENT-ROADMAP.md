@@ -279,3 +279,14 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 ### Everyday character interaction
 - [~] Character-specific daily social dialogue and story callbacks now exist for Isha, Kabir, Rohan, Tara, Ajja and Ajji. The interaction reuses the existing time-costing social action and People journal. More varied exchanges and full in-game playtesting remain outstanding.
+
+
+## Relationship-led narrative policy — 26 December 2026
+
+- [x] Relationship thresholds no longer hide dialogue choices. Familiarity, trust, chemistry, affection and respect shape reactions and outcomes rather than choice availability.
+- [x] Relationship effects continue to update stats, memories and story flags; character-specific endings can vary without removing the underlying story event.
+- [x] Contextual flag gates remain for callbacks that require a prior event to have happened; these are distinct from relationship gates.
+- [ ] Continue auditing character arcs so missed scheduled encounters return at sensible later opportunities and no substantial arc is permanently lost through an ordinary choice.
+- [ ] Add outcome-matrix tests for every major arc, including low, mixed and high relationship states, and verify that each state reaches a complete authored ending.
+
+Design acceptance: a normal single playthrough should expose the complete substantial story. Different choices should create different relationship histories and scene texture, not force the player to replay the game to meet its characters.
