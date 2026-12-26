@@ -55,9 +55,9 @@ const assets = [
 
 test('legacy settings receive defaults and invalid levels are clamped safely', () => {
   assert.deepEqual(normalizeAudioSettings({}), {
-    master: 0.8, music: 0.55, ambience: 0.65, effects: 0.75, muted: false
+    master: 0.8, music: 0.55, ambience: 0.65, effects: 0.75, muted: false, uiSoundsEnabled: true
   });
-  assert.deepEqual(normalizeAudioSettings({ master: 2, music: -1, ambience: 'bad', effects: 0.25, muted: true }), {
+  assert.deepEqual(normalizeAudioSettings({ master: 2, music: -1, ambience: 'bad', effects: 0.25, muted: true, uiSoundsEnabled: true }), {
     master: 1, music: 0, ambience: 0.65, effects: 0.25, muted: true
   });
   assert.equal(getEffectiveVolume({ master: 0.5, music: 0.4, ambience: 0.6, effects: 0.8, muted: false }, 'music', 0.5), 0.1);
@@ -164,11 +164,14 @@ test('effect playback is bounded and one-shots are not replayed after interrupti
 });
 
 test('Settings exposes persistent audio controls without changing legacy text settings', () => {
-  for (const id of ['audio-master', 'audio-music', 'audio-ambience', 'audio-effects', 'audio-muted']) {
+  for (const id of ['audio-master', 'audio-music', 'audio-ambience', 'audio-effects', 'audio-muted', 'audio-ui-sounds']) {
     assert.match(mainSource, new RegExp('id="' + id + '"'));
   }
   assert.match(mainSource, /audio:\s*audioSettings/);
   assert.match(mainSource, /normalizeAudioSettings\(candidate\.audio\)/);
+  assert.match(mainSource, /uiSoundsEnabled: \(event\.currentTarget as HTMLInputElement\)\.checked/);
+  assert.match(mainSource, /playInterfaceSound\('toggle'\)/);
+  assert.match(mainSource, /playInterfaceSound\(opensPanel \? 'panel' : 'click'\)/);
   assert.match(mainSource, /textScale, textSpeed, skipReadText, audio:/);
   assert.match(mainSource, /id="text-size"/);
   assert.match(mainSource, /id="text-speed"/);
