@@ -645,6 +645,13 @@
 .phone-bubble-incoming{margin:0 auto 8px 0;background:#ffffff12;color:#e5dfd3}
 .phone-bubble-outgoing{margin:8px 0 8px auto;background:#d5b58a24;color:#f5dfc0}
 .phone-thread-response{margin:0;padding:8px 10px;border-left:2px solid #d5b58a;color:#bfc7b8;font:12px/1.55 Georgia,serif}
+.phone-family-checkin{padding:8px 0 10px;border-bottom:1px solid #ffffff12}
+.phone-family-checkin:last-child{border-bottom:0}
+.phone-family-checkin-meta{display:block;margin:0 0 7px;color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.1em}
+.phone-family-archive{margin:5px 0 10px;padding:9px 10px;border:1px solid #ffffff18;background:#00000012}
+.phone-family-archive summary{color:#c7b99f;font-size:9px;font-weight:800;letter-spacing:.1em;cursor:pointer}
+.phone-family-archive>div{padding-top:8px}
+.phone-family-call{width:100%;margin-top:12px;padding:11px;border:1px solid #d5b58a88;background:#d5b58a16;color:#f0d7b5;font-size:10px;font-weight:800;letter-spacing:.12em}
 .phone-reply-choices{display:grid;gap:7px;margin-top:10px}
 .phone-reply-choices button,.phone-contact button{padding:10px 11px;border:1px solid #d5b58a66;background:#d5b58a0d;color:#f0d7b5;font-size:10px;text-align:left}
 .phone-feed-post>small{display:block;margin:-3px 0 8px;color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}

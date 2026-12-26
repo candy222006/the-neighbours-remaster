@@ -46,7 +46,7 @@ The playable story follows Candy's first week in town, Monday through Sunday. Ch
 - Five independent local save slots, autosave, migration from older save formats and per-slot read-text tracking.
 - Adjustable dialogue speed and automatic skipping of previously read passages while preserving choice scenes.
 - A calendar, seasonal in-game weather, recurring town festivals with playable activities and a persistent journal.
-- Personal activities for Candy: computer time, gaming, cooking, walks and calls with family, including optional multi-week call stories for Lakshmi and Nandini.
+- Personal activities for Candy: computer time, gaming, cooking, walks and calls with family. Amma and Nandini are present from Day One through daily authored messages, saved replies and direct calls, with optional multi-week stories layered on top.
 - Phone contacts, private/group neighbourhood messages, a neighbourhood feed, calendar, notifications, camera/gallery memories and a first My Plans invitation tracker.
 - A town map and LIFE panel that share authored neighbour-presence data, with schedule-gated visits to five enterable neighbour homes and a separate grandparents’ home explorer.
 - Optional multi-stage stories for Ananya, Meera, Devika, the four younger neighbours, both grandparents and immediate-family members Lakshmi and Nandini; Raghav and Arjun remain supporting family roles.

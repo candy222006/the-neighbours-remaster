@@ -1366,3 +1366,14 @@ A route-measurement test was added to the project test suite in PR #41 and passe
 - 10,283 words on the longest complete route.
 
 This replaces the earlier approximate 23,170 / 12,144 note as the current reproducible measurement. The earlier values are retained above as historical estimates. The audit excludes exploration copy, interface time and free-roam activity. At 150 words per minute, the longest graph route is about 69 minutes of reading; this is not a measured playthrough duration. Chapter One remains the seven-day opening, not the full campaign.
+
+### Everyday family presence from the opening day — 26 December 2026
+
+The immediate-family relationship is active from Monday, 8 June, not introduced as a new recurring thread in Week Two.
+
+- Amma and Nandini are available in Candy's phone contacts from the opening scene.
+- A distinct incoming private message from each arrives for every in-game day across the first six weeks. Chapter One therefore has daily family presence from Monday through Sunday even when the player chooses not to open the phone.
+- The messages are authored as ongoing conversations, not repeated “have you eaten?” prompts. Amma shares her own routines and thoughts alongside natural maternal check-ins; Nandini's messages preserve an affectionate older-sister voice with teasing, curiosity and shared memories.
+- Each message can be answered in the private chat, and each family conversation offers a direct call action. Calls made from the phone during Chapter One are optional and do not advance or overwrite the chapter's authored story clock.
+- The existing Friday individual video calls and Sunday group video call remain meaningful, authored scenes. The Week Two–Six multi-stage arcs remain optional deeper stories layered over the daily relationship; they are not the first time Candy hears from either character.
+- Daily messages and replies are saved in the phone history and journal. They do not grant automatic relationship-stat increases.
