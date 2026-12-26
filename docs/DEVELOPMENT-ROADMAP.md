@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Sunday screenplay/runtime reconciliation)
+## Latest editorial update — 26 December 2026 (Saturday screenplay/runtime reconciliation)
+
+Open PR #110 adds a scene-by-scene S01–S05 crosswalk in `docs/CHAPTER-1-SCRIPT.md`, checked against the current executable Saturday routes. It records the Friday-plan resolution, attended and stay-home paths, character-led tasks, staged ensemble sequence, contribution callbacks, tea/quiet choice and shared dinner. It marks the first-pass task list and compressed gathering scenes as superseded by runtime. Documentation-only; no runtime or test changes. Existing route, contribution and chronology coverage was reviewed in `tests/story.test.mjs` and `tests/chapter-one-missed-encounters.test.mjs`. PR #110 is open and awaiting CI/merge. PR #109's Sunday crosswalk is merged; exact PR-head CI passed. Continue with Friday screenplay reconciliation, then Thursday through Monday. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Sunday screenplay/runtime reconciliation)
 
 Open PR #109 adds a scene-by-scene U01–U05 crosswalk in `docs/CHAPTER-1-SCRIPT.md`, checked against the current executable Sunday route graph. It records the family/solo/home branches, optional neighbour visits (including missed-introduction recovery), family group-call insertion points, flag-gated evening callbacks and terminal Sunday-night close. It also labels the first-pass passive gate-visibility, dining-area and dusk descriptions as superseded by runtime rather than silently treating the first-pass script as current. Documentation-only; no runtime, test, save-data or artwork changes. Existing Sunday route, callback and chronology coverage was reviewed in `tests/story.test.mjs` and `tests/chapter-one-missed-encounters.test.mjs`. PR #109 is open and awaiting CI/merge. Continue with Saturday screenplay reconciliation, then Friday and earlier days. Asset-upload hold and Android-packaging deferral remain in force.
 
