@@ -242,6 +242,8 @@ export const chapterOneStory: Story = {
   'tuesday-breakfast': {
     speaker: 'Saraswathi',
     background: 'living-room',
+    day: 'TUESDAY',
+    period: 'MORNING',
     text: 'ಎದ್ದೆಯಾ? ಬಾ, ತಿಂಡಿ ತಿನ್ನು. Breakfast ಮಾಡ್ಕೊಂಡು ಅಂಗಡಿಯಿಂದ ಎರಡು ವಸ್ತು ತರಬೇಕು.',
     choices: [
       { label: 'Take the shopping list and help Ajji pack a small parcel.', next: 'tuesday-breakfast-help' },
