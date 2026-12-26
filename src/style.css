@@ -794,6 +794,10 @@
 .market-header h2{margin:6px 0;color:#ead4a8;font:400 clamp(23px,3vw,34px) Georgia,serif}
 .market-header p{max-width:65ch;margin:0;color:#d0c9b4;font:13px/1.55 Georgia,serif}
 .market-header>button{border:0;background:none;color:#eee1d0;font-size:28px}
+.market-ambient-social{display:grid;gap:6px;margin-top:12px;padding:12px 15px;border-left:2px solid #d9c08a;background:linear-gradient(90deg,#d9c08a16,#ffffff05);color:#e9ddc4}
+.market-ambient-social[hidden]{display:none}
+.market-ambient-social .map-eyebrow{color:#d8bd8b;font-size:8px;letter-spacing:.16em}
+.market-ambient-social p{margin:0;white-space:pre-line;color:#e5dcc9;font:13px/1.65 Georgia,serif}
 .market-stall-tabs{display:flex;gap:8px;flex-wrap:wrap;padding:13px 0}
 .market-stall-tabs button{padding:9px 13px;border:1px solid #ffffff25;background:#ffffff08;color:#d8d2bf;font:12px Georgia,serif}
 .market-stall-tabs button.is-current{border-color:#d9c08a;color:#f2dfb6;background:#d9c08a18}
