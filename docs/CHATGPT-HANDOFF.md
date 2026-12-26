@@ -1,6 +1,6 @@
 ## Current handoff override — 26 December 2026 (seven-day screenplay crosswalk complete)
 
-- **Merged PR #115:** Monday M01–M05 runtime crosswalk, merge commit `52dbfb1467a1332088e346be9c94ca494f28513b`; exact PR-head CI run #51979093350 passed 265 tests, story/relationship validation, TypeScript checking and production build. Post-merge main run #51979308660 was queued at last check; refresh before claiming its result.
+- **Merged PR #115:** Monday M01–M05 runtime crosswalk, merge commit `52dbfb1467a1332088e346be9c94ca494f28513b`; exact PR-head CI run #51979093350 and post-merge main run #51979308660 both passed 265 tests, story/relationship validation, TypeScript checking and production build.
 - **Merged PRs #109–#114:** completed Sunday through Tuesday crosswalks. Their exact PR-head CI and post-merge main CI passed: #51977472538/#51977586711, #51977780985/#51977906576, #51978049344/#51978176703, #51978289721/#51978405551, #51978531213/#51978677888, #51978818525/#51978961357.
 - The first-pass screenplay now has a scene-by-scene route crosswalk for every day Monday–Sunday. A static reference check found 263 runtime scene keys and no unresolved scene/flag references in the crosswalks. This validates document references only; it is not a line-by-line dialogue review or playtest.
 - **Current narrative metrics:** 263 beats; 23,526 all-branch words; 5,420 shortest-route words; 10,849 longest-route words. These are authored-content counts, not playtime.
