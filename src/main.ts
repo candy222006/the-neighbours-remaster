@@ -1,5 +1,6 @@
 import './style.css';
 import { animateSceneEntrance } from './animation/scene-motion';
+import { animateRoomTransition } from './animation/room-transition';
 import { EMPTY_CUTSCENE_STATE } from './animation/cutscene';
 import { playCutscene } from './animation/cutscene-player';
 import { ARRIVAL_CUTSCENE, ANANYA_FIRST_MEETING_CUTSCENE } from './animation/cutscenes';
@@ -2650,13 +2651,11 @@ function renderHomeExploration(): void {
   } else homeStory.hidden = true;
   const navigation = $('#home-room-nav');
   navigation.innerHTML = '';
-  for (const candidate of HOME_ROOMS) {
+  for (const candidate of HOME_ROOMS.filter(item => room.connections.includes(item.id))) {
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = candidate.title;
-    button.setAttribute('aria-pressed', String(candidate.id === room.id));
-    button.className = candidate.id === room.id ? 'is-current' : '';
-    button.addEventListener('click', () => openHomeExploration(candidate.id));
+    button.addEventListener('click', () => animateRoomTransition($('#home-room-layout'), () => openHomeExploration(candidate.id)));
     navigation.append(button);
   }
 
@@ -2728,21 +2727,28 @@ function renderNeighbourHomeExploration(): void {
   hotspotList.innerHTML = '';
   const navigation = $('#home-room-nav');
   navigation.innerHTML = '';
-  for (const candidate of home.rooms) {
+  const connectedRoomIds = new Set(room.connections ?? []);
+  for (const candidate of home.rooms.filter(item => connectedRoomIds.has(item.id))) {
     const canEnter = canEnterNeighbourRoom(candidate, access);
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = candidate.title + (canEnter ? '' : ' · LOCKED');
     button.disabled = !canEnter;
-    button.setAttribute('aria-pressed', String(candidate.id === room.id));
-    button.className = candidate.id === room.id ? 'is-current' : '';
     button.addEventListener('click', () => {
       if (!activeNeighbourVisit) return;
       const moved = moveWithinNeighbourHome(activeNeighbourVisit, candidate.id, access);
-      if (!moved.ok) { toast('That room is private until the household invites you in.'); return; }
-      activeNeighbourVisit = moved.state;
-      selectedHomeHotspot = getNeighbourRoom(home.id, candidate.id)?.hotspots[0]?.id ?? null;
-      renderHomeExploration();
+      if (!moved.ok) {
+        toast(moved.reason === 'room-locked' ? 'The household has not invited you into that room yet.' : 'You cannot reach that room directly from here.');
+        return;
+      }
+      const visitBeforeTransition = activeNeighbourVisit;
+      animateRoomTransition($('#home-room-layout'), () => {
+        if (activeNeighbourVisit !== visitBeforeTransition) return;
+        activeNeighbourVisit = moved.state;
+        selectedHomeHotspot = getNeighbourRoom(home.id, candidate.id)?.hotspots[0]?.id ?? null;
+        neighbourHomeActionFeedback = null;
+        renderHomeExploration();
+      });
     });
     navigation.append(button);
   }

@@ -36,18 +36,43 @@ test('room navigation respects guest, invitation and family-only boundaries', ()
   assert.equal(publicRoom.ok, true);
   assert.equal(publicRoom.state.roomId, 'living-room');
 
-  const lockedGarden = visits.moveWithinNeighbourHome(publicRoom.state, 'garden', { invited: false, familyAccess: false });
-  assert.equal(lockedGarden.ok, false);
-  assert.equal(lockedGarden.reason, 'room-locked');
-  assert.equal(lockedGarden.state.roomId, 'living-room');
+  const lockedFamilyRoom = visits.moveWithinNeighbourHome(publicRoom.state, 'family-room', { invited: false, familyAccess: false });
+  assert.equal(lockedFamilyRoom.ok, false);
+  assert.equal(lockedFamilyRoom.reason, 'room-locked');
+  assert.equal(lockedFamilyRoom.state.roomId, 'living-room');
 
-  const invitedGarden = visits.moveWithinNeighbourHome(publicRoom.state, 'garden', { invited: true, familyAccess: false });
+  const invitedFamilyRoom = visits.moveWithinNeighbourHome(publicRoom.state, 'family-room', { invited: true, familyAccess: false });
+  assert.equal(invitedFamilyRoom.ok, true);
+  assert.equal(invitedFamilyRoom.state.roomId, 'family-room');
+
+  const invitedGarden = visits.moveWithinNeighbourHome(invitedFamilyRoom.state, 'garden', { invited: true, familyAccess: false });
   assert.equal(invitedGarden.ok, true);
   assert.equal(invitedGarden.state.roomId, 'garden');
 
-  const privateStudy = visits.moveWithinNeighbourHome(invitedGarden.state, 'ananya-study', { invited: true, familyAccess: false });
+  const nonAdjacentStudy = visits.moveWithinNeighbourHome(invitedGarden.state, 'ananya-study', { invited: true, familyAccess: false });
+  assert.equal(nonAdjacentStudy.ok, false);
+  assert.equal(nonAdjacentStudy.reason, 'not-connected');
+
+  const backToFamily = visits.moveWithinNeighbourHome(invitedGarden.state, 'family-room', { invited: true, familyAccess: false });
+  const livingAgain = visits.moveWithinNeighbourHome(backToFamily.state, 'living-room', { invited: true, familyAccess: false });
+  const privateStudy = visits.moveWithinNeighbourHome(livingAgain.state, 'ananya-study', { invited: true, familyAccess: false });
   assert.equal(privateStudy.ok, false);
   assert.equal(privateStudy.reason, 'room-locked');
+});
+
+test('room movement follows real door connections and never teleports across a floor plan', () => {
+  const started = visits.beginNeighbourHomeVisit('meera-home', 2, { invited: true, familyAccess: false });
+  assert.equal(started.ok, true);
+  const direct = visits.moveWithinNeighbourHome(started.state, 'balcony', { invited: true, familyAccess: false });
+  assert.equal(direct.ok, true);
+  const fromBalcony = visits.moveWithinNeighbourHome(direct.state, 'workroom', { invited: true, familyAccess: false });
+  assert.equal(fromBalcony.ok, false);
+  assert.equal(fromBalcony.reason, 'not-connected');
+  assert.equal(fromBalcony.state.roomId, 'balcony');
+  const back = visits.moveWithinNeighbourHome(direct.state, 'living-room', { invited: true, familyAccess: false });
+  assert.equal(back.ok, true);
+  const onward = visits.moveWithinNeighbourHome(back.state, 'workroom', { invited: true, familyAccess: false });
+  assert.equal(onward.ok, true);
 });
 
 test('actions must belong to the current room and the selected hotspot', () => {

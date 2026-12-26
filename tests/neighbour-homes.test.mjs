@@ -22,6 +22,14 @@ test('the neighbour-home registry contains the five real neighbour households an
   assert.equal(homes.getNeighbourHome('unknown-home'), undefined);
 });
 
+test('Devika home includes the kitchen connected to the dining area', () => {
+  const kitchen = homes.getNeighbourRoom('devika-home', 'kitchen');
+  assert.ok(kitchen);
+  assert.equal(kitchen.access, 'invitation');
+  assert.deepEqual(kitchen.connections, ['dining-area']);
+  assert.ok(kitchen.hotspots.some(item => item.id === 'kitchen-kettle' && item.actions.includes('help')));
+});
+
 test('the canonical principal-house directory contains exactly six homes and all household residents', () => {
   assert.deepEqual(
     homes.PRINCIPAL_HOUSES.map(house => house.id),
@@ -74,6 +82,23 @@ test('every house has a valid arrival room and every authored hotspot has an act
         assert.ok(hotspot.actions.length > 0);
       }
     }
+  }
+});
+
+test('every neighbour-home room belongs to a reciprocal connected floor plan', () => {
+  for (const home of homes.NEIGHBOUR_HOMES) {
+    const byId = new Map(home.rooms.map(room => [room.id, room]));
+    const reached = new Set([home.arrivalRoomId]);
+    const queue = [home.arrivalRoomId];
+    while (queue.length) {
+      const current = byId.get(queue.shift());
+      for (const nextId of current?.connections ?? []) {
+        assert.ok(byId.has(nextId), home.id + ' has a missing connection: ' + nextId);
+        assert.ok(byId.get(nextId).connections.includes(current.id), home.id + ' has a one-way connection: ' + current.id + ' -> ' + nextId);
+        if (!reached.has(nextId)) { reached.add(nextId); queue.push(nextId); }
+      }
+    }
+    assert.equal(reached.size, home.rooms.length, home.id + ' contains an unreachable room');
   }
 });
 
