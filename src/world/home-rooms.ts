@@ -19,12 +19,14 @@ export type HomeRoom = {
   title: string;
   subtitle: string;
   description: string;
+  connections: HomeRoom['id'][];
   hotspots: HomeHotspot[];
 };
 
 export const HOME_ROOMS: HomeRoom[] = [
   {
     id: 'living-room',
+    connections: ['kitchen', 'veranda', 'bedroom'],
     title: 'The living room',
     subtitle: 'THE HEART OF THE HOUSE',
     description: 'The room is comfortable in the way familiar rooms tend to be. The old wooden cabinet still stands beside the window, and the ceiling fan turns with its usual soft rhythm.',
@@ -36,6 +38,7 @@ export const HOME_ROOMS: HomeRoom[] = [
   },
   {
     id: 'kitchen',
+    connections: ['living-room'],
     title: 'The kitchen',
     subtitle: 'WARM, BUSY, FAMILIAR',
     description: 'The kitchen carries the faint smell of coffee and toasted spices. Steel containers are lined up neatly, and there is always something cooling near the window.',
@@ -47,6 +50,7 @@ export const HOME_ROOMS: HomeRoom[] = [
   },
   {
     id: 'veranda',
+    connections: ['living-room'],
     title: 'The veranda',
     subtitle: 'A LITTLE SPACE BETWEEN HOME AND THE LANE',
     description: 'The shaded veranda catches the breeze before it reaches the rest of the house. Plant pots line the edge, and the lane is never entirely quiet.',
@@ -58,6 +62,7 @@ export const HOME_ROOMS: HomeRoom[] = [
   },
   {
     id: 'bedroom',
+    connections: ['living-room'],
     title: 'Candy’s bedroom',
     subtitle: 'YOUR OWN CORNER OF THE HOUSE',
     description: 'Your room is quiet and familiar. The desk is near the window, the bed is still unmade, and a few things have been left exactly where you put them.',
