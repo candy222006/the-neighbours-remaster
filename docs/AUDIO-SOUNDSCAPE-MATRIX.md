@@ -80,3 +80,8 @@ Every asset must be locally bundled, loop-reviewed, level-matched, rights-checke
 ## First runtime prototype — 27 December 2026
 
 A procedural, offline Web Audio sketch is wired to the grandparents' home, residential lane, green walking path and lakeside. Indoor rooms use a soft ceiling-fan/room-tone texture; the veranda and lane use quiet leaf/breeze texture with sparse synthetic chirps; the green path and lakeside add a very soft synthetic water texture alongside leaves and birds. Water is location-specific and does not play around the homes. These sounds are explicitly synthetic placeholders, not recordings and not a claim of locally accurate bird calls. The home-room navigation switches the interior/veranda mix, leaving the home returns to the lane mix, the green path and lake receive their own nature-only scenes, and unrelated destinations remain silent. The prototype respects the existing master/ambience controls, waits for a user gesture, and suspends on backgrounding. Time/weather variation, neighbour homes, public businesses, human audition and Android WebView verification remain future work.
+
+
+## Bird character direction — user refinement, 27 December 2026
+
+The bird bed should be sweet, varied and peaceful rather than crow-led. Favour gentle songbird phrases (bulbul, tailorbird, sunbird, magpie-robin and koel character where regionally appropriate), spaced naturally with plenty of gaps. Peacock calls are a special occasional distant accent, not a constant loop: real peafowl calls can be loud/trumpet-like, so keep them low in the mix, sparse and scene-appropriate. Do not use Bengaluru recordings. Human audition is required to reject harsh, repetitive, alarm-like or crow-dominated clips. Silence and soft foliage remain the foundation.
