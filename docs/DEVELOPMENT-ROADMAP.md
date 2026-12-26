@@ -229,7 +229,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [ ] Implement the first tested Chapter Two shared-space slice through the existing character-arc system; verify optionality, route continuity and existing arc priority.
 
 - [~] Week One story expansion is merged; final seven-day editorial, continuity, character-voice and route-outcome polish is active.
-- [ ] Complete the Week One source audit and automated coverage for all optional/missed-scene paths. Do not request an interim user playthrough.
+- [~] Complete the Week One source audit and automated coverage for all optional/missed-scene paths. Sunday neighbour visits now recover missed Ananya/Meera introductions; later scheduled recovery still needs review. Do not request an interim user playthrough.
 - [ ] Correct continuity, pacing and callback issues found through source review and automated validation; do not add filler to chase a word-count target.
 - [ ] Ensure free-roam activities and optional encounters do not contradict the authored Week One timeline.
 - [ ] Expand later weeks in response to working systems and character arcs.
