@@ -193,9 +193,11 @@ The first-pass U01–U05 outline remains useful as an intent record, but the pla
 
 **Remaining reconciliation rule:** Do not copy the original U03 gate-visibility bullets or U04 dinner dialogue into runtime as if they were still active. If the screenplay is later rewritten as a clean production script, use the scene map above as the source structure and retain the first-pass paragraphs only as historical design intent.
 
-**Verified runtime metrics (26 December 2026):** 263 authored beats; 23,515 all-branch words; 5,422 shortest-route words; 10,838 longest-route words. These are generated content metrics, not estimated playtime. GitHub Actions run [#51966310412](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51966310412) passed 255 tests, story/relationship validation, TypeScript checking and the production build.
+**Verified runtime metrics (26 December 2026):** 263 authored beats; 23,526 all-branch words; 5,420 shortest-route words; 10,849 longest-route words. These are generated content metrics, not estimated playtime. GitHub Actions run [#51979093350](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51979093350) passed 265 tests, story/relationship validation, TypeScript checking and the production build.
 
-**Still outstanding:** This index does not certify that every first-pass paragraph below matches the runtime. Continue the full scene-by-scene comparison and reconcile remaining dialogue, stage directions, choice labels and callbacks against the current source. Do not copy first-pass text into the engine without checking the runtime.
+**Seven-day crosswalk audit:** Monday–Sunday now each have a scene-by-scene route crosswalk. A static reference check confirmed 263 runtime scene keys and no unresolved scene/flag references in the crosswalks. This is a documentation-reference check, not a playtest or a line-by-line dialogue audit.
+
+**Still outstanding:** The route-level crosswalk does not certify dialogue line by line, stage directions, Kannada-English naturalness, character knowledge, optional-scene pacing or every callback's narrative accuracy. Continue those editorial passes against the current runtime. Do not copy first-pass text into the engine without checking the runtime.
 
 # MONDAY — ARRIVAL
 
