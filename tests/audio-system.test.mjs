@@ -205,10 +205,14 @@ test('audio scene resolver varies by authored location, room, period and rain su
   assert.equal(resolveAudioScene({
     locationId: 'lane', zone: 'exterior', period: 'EVENING', weather: 'humid'
   }).ambienceLayers.some(layer => layer.includes('surf') || layer.includes('ocean')), false);
-  assert.equal(resolveAudioScene({
+  const eventPlan = resolveAudioScene({
     locationId: 'square', zone: 'public', period: 'EVENING', weather: 'clear',
     musicCue: 'event.karnataka-rajyotsava'
-  }).musicCue, 'event.karnataka-rajyotsava');
+  });
+  assert.equal(eventPlan.musicCue, 'event.karnataka-rajyotsava');
+  assert.equal(resolveAudioSceneAssets(eventPlan, {
+    'event.karnataka-rajyotsava': 'rajyotsava-theme'
+  }).musicAssetId, 'rajyotsava-theme');
   const plan = resolveAudioScene({
     locationId: 'home', zone: 'interior', roomId: 'living-room',
     period: 'MORNING', weather: 'rain'
