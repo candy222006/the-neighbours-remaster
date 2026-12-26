@@ -35,6 +35,7 @@ export class ProceduralAmbiencePlayer {
     this.volume = Number.isFinite(value) ? Math.min(1, Math.max(0, value)) : 0;
     if (this.master && this.context) {
       this.master.gain.setTargetAtTime(this.volume, this.context.currentTime, 0.08);
+      if (this.volume > 0 && !this.active && this.unlocked && !this.suspended) this.transitionTo(this.currentScene);
     }
   }
 
@@ -59,7 +60,7 @@ export class ProceduralAmbiencePlayer {
       }
       this.unlocked = true;
       this.suspended = false;
-      void this.context.resume().then(() => this.transitionTo(this.currentScene));
+      void this.context.resume().then(() => this.transitionTo(this.currentScene)).catch(() => { /* Audio may be unavailable in this host. */ });
     } catch {
       // Unsupported or unavailable audio must never interrupt gameplay.
     }
