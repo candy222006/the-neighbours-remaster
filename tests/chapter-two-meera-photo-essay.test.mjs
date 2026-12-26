@@ -66,7 +66,7 @@ test('the photo-essay conversation adapts to Meera’s existing arc without reop
   assert.match(early.text, /client has asked for a sequence/);
   assert.match(firstSet.text, /first set of prints is ready/);
   assert.match(consentSettled.text, /consent question is settled/);
-  assert.match(revisedSelection.text, /client has seen her revised selection/);
+  assert.match(revisedSelection.text, /decided which images she will not compromise on/);
   assert.match(finished.text, /fold-out essay is finished/);
   assert.match(finished.title, /finished essay/);
   assert.doesNotMatch(finished.text, /client has asked for a sequence/);
