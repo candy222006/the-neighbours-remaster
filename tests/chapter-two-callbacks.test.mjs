@@ -114,7 +114,7 @@ test('unfinished character arcs and household scenes keep priority over C2-13 ca
   assert.equal(tara.id, 'tara-arc-arrangement');
 
   const kabir = arcs.getCharacterArcEvent(
-    'SATURDAY', 'EVENING', 'shetty-home', ['met-kabir'], relationships, 3
+    'SATURDAY', 'EVENING', 'shetty-home', ['met-kabir', 'kabir-arc-1-complete', 'kabir-arc-2-complete'], relationships, 3
   );
   assert.equal(kabir.id, 'kabir-arc-show-and-tell');
 
