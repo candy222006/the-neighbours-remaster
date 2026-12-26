@@ -252,3 +252,14 @@ test('Wednesday evening only offers the Meera conversation after Candy meets her
   assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /photographer I met there/i);
   assert.match(chapterOneStory['wednesday-evening-places'].text, /watercourse, the path and the small square/i);
 });
+
+
+test('Wednesday evening summaries do not assume the optional square route was taken', () => {
+  const places = chapterOneStory['wednesday-evening-places'].text;
+  const meera = chapterOneStory['wednesday-evening-detail'].text;
+  assert.match(places, /watercourse, the path and the route back towards the main road/i);
+  assert.doesNotMatch(places, /small square/i);
+  assert.match(meera, /describe the walk and the route back towards the main road/i);
+  assert.doesNotMatch(meera, /describe the path and the square/i);
+  assert.match(meera, /I tell him I have not gone in yet/i);
+});
