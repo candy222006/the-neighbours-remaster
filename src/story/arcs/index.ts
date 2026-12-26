@@ -4,7 +4,7 @@ import { getAnanyaArcEvent } from './ananya';
 import { getMeeraArcEvent } from './meera';
 import { getDevikaArcEvent } from './devika';
 import { getYouthCharacterArcEvent } from './youth';
-import { getGrandparentCharacterArcEvent } from './grandparents';
+import { getGrandparentCharacterArcEvent, getAjjiChapterTwoEvent } from './grandparents';
 import { getSharedSpaceArcEvent } from './shared-space';
 import { getShettyHouseholdArcEvent } from './shetty-household';
 import type { CharacterArcEvent } from './types';
@@ -24,6 +24,7 @@ export function getCharacterArcEvent(
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
     ?? getYouthCharacterArcEvent(day, period, locationId, flags)
     ?? getGrandparentCharacterArcEvent(day, period, locationId, flags)
+    ?? getAjjiChapterTwoEvent(day, period, locationId, flags, week)
     ?? getSharedSpaceArcEvent(day, period, locationId, flags, week)
     ?? getShettyHouseholdArcEvent(day, period, locationId, flags, week);
 }

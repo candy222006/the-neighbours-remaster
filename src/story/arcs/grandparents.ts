@@ -134,3 +134,64 @@ export function getGrandparentCharacterArcEvent(day: WorldDay, period: WorldPeri
   return getAjjaArcEvent(day, period, locationId, flags)
     ?? getAjjiArcEvent(day, period, locationId, flags);
 }
+
+
+export function getAjjiChapterTwoEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const key: GrandparentKey = 'ajji';
+  if (
+    week < 2 ||
+    locationId !== 'home' ||
+    period !== 'EVENING' ||
+    !['TUESDAY', 'WEDNESDAY', 'FRIDAY'].includes(day) ||
+    has(flags, 'c2-ajji-cuttings-complete')
+  ) return null;
+
+  const plantHistory = has(flags, 'ajji-arc-3-complete')
+    ? 'The market exchange has already happened, and the jasmine she kept for the veranda is still there. The cutting for the square is a different one.'
+    : has(flags, 'ajji-arc-2-complete')
+      ? 'She has already decided that the exchange should stay small and that people should take only what they can care for.'
+      : has(flags, 'ajji-arc-1-complete')
+        ? has(flags, 'ajji-arc-own-plants')
+          ? 'She has kept a jasmine and a kitchen herb for herself before deciding what else she can share.'
+          : 'She has already chosen a few cuttings she is comfortable sharing.'
+        : 'She is still deciding which cuttings she can spare without emptying her own pots.';
+
+  const request = has(flags, 'met-deepa-shetty')
+    ? 'Deepa asked whether I would bring a few cuttings if they decide to put something near the square.'
+    : 'Deepa from the Shetty house asked whether I would bring a few cuttings if they decide to put something near the square.';
+
+  return scene(
+    'c2-ajji-cuttings',
+    key,
+    'Saraswathi',
+    'A few cuttings, no committee',
+    'home',
+    'c2-ajji-cuttings-complete',
+    'Ajji has put three small pots beside the veranda rail. A folded sheet of paper is tucked beneath one of them so it will not blow away. ' +
+      plantHistory + ' ' + request +
+      ' “I told her I can bring a few. I am not starting a register.” She says it with the mild satisfaction of someone who has already prevented a task from becoming larger than it needs to be.',
+    [
+      {
+        label: 'Ask which cutting she would be happiest to share.',
+        response: '“The hardy one. It has taken well to the veranda, and I can spare a cutting without giving away the plant I want to keep.”',
+        effects: effects(key, { familiarity: 1, respect: 1 }, 'Candy asked Saraswathi which of her cuttings she would be happiest to share with the square.', 'c2-ajji-share')
+      },
+      {
+        label: 'Ask whether the square should have plants at all.',
+        response: '“Plants are lovely, but only if someone actually wants to care for them. A pot is not decoration once it needs watering.”',
+        effects: effects(key, { trust: 1, respect: 1 }, 'Candy and Saraswathi discussed adding plants only when someone is willing to care for them.', 'c2-ajji-practical')
+      },
+      {
+        label: 'Tell her it is good that she has kept the exchange small.',
+        response: '“A small thing can still be a nice thing. I would rather bring three healthy cuttings than promise twenty.”',
+        effects: effects(key, { familiarity: 1, trust: 1 }, 'Candy supported Saraswathi in offering a small contribution without becoming responsible for the whole arrangement.', 'c2-ajji-small')
+      }
+    ]
+  );
+}
