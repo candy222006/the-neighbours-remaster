@@ -1,0 +1,66 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
+
+const source = await readFile(new URL('../src/story/chapter-1.ts', import.meta.url), 'utf8');
+const javascript = ts.transpileModule(source, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText;
+const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+
+test('Chapter One keeps parenthetical English translations selective', () => {
+  const translations = [...source.matchAll(/[\u0C80-\u0CFF][^()\n]{0,260}\([A-Z][^()\n]{4,180}\)/g)];
+  assert.ok(translations.length <= 16, 'retain glosses only where they protect choice clarity or essential practical information');
+});
+
+test('every day of Week One includes natural Kannada in authored dialogue', () => {
+  const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
+  for (const day of days) {
+    const dialogue = Object.values(chapterOneStory)
+      .filter(beat => beat.day === day && beat.speaker !== 'Narration')
+      .map(beat => beat.text)
+      .join(' ');
+    assert.match(dialogue, /[\u0C80-\u0CFF]/, day + ' should retain spoken Kannada, not only English narration');
+  }
+});
+
+
+test('every authored Week One scene is reachable from arrival and every route closes on Sunday', () => {
+  const reachable = new Set();
+  const pending = ['arrival'];
+  while (pending.length) {
+    const id = pending.pop();
+    if (reachable.has(id)) continue;
+    const beat = chapterOneStory[id];
+    assert.ok(beat, 'every story destination must exist: ' + id);
+    reachable.add(id);
+    if (beat.next) pending.push(beat.next);
+    for (const choice of beat.choices ?? []) pending.push(choice.next);
+  }
+  assert.deepEqual([...reachable].sort(), Object.keys(chapterOneStory).sort(), 'no authored scene should be orphaned from the first-week entry');
+
+  const visiting = new Set();
+  const completed = new Set();
+  function verifyRoute(id) {
+    if (id === 'sunday-end') return;
+    assert.ok(chapterOneStory[id], 'route destination must exist: ' + id);
+    assert.equal(visiting.has(id), false, 'story route must not contain a cycle at ' + id);
+    if (completed.has(id)) return;
+    visiting.add(id);
+    const beat = chapterOneStory[id];
+    const destinations = [
+      ...(beat.next ? [beat.next] : []),
+      ...(beat.choices ?? []).map(choice => choice.next)
+    ];
+    assert.ok(destinations.length > 0, 'only the Sunday ending may be terminal: ' + id);
+    for (const destination of destinations) verifyRoute(destination);
+    visiting.delete(id);
+    completed.add(id);
+  }
+  verifyRoute('arrival');
+  const terminals = Object.entries(chapterOneStory)
+    .filter(([, beat]) => !beat.next && !(beat.choices ?? []).length)
+    .map(([id]) => id);
+  assert.deepEqual(terminals, ['sunday-end']);
+});

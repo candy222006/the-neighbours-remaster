@@ -21,7 +21,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [x] Relationship dimensions, story flags, memories and authored consequences.
 - [x] Five save slots and save migration paths; current save schema is version 9.
 - [x] Week One story expansion and free-roam transition.
-- [ ] Timed representative playthrough and continuity review. Word-count estimates are not a substitute for playtesting.
+- [ ] Finish the Week One editorial, continuity and route-outcome review. The user's first playthrough is reserved for the completed Android build; it is not a writing-phase gate.
 
 ### World and activities
 - [x] Daily-life loop with four day periods, authored NPC schedules, weather/calendar and travel between registered destinations.
@@ -56,13 +56,13 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [x] Deterministic cutscene state engine and skippable playback controller.
 - [x] First integrated arrival cinematic with captions, ambient presentation, camera drift, Skip/Escape and reduced-motion handling.
 - [~] Character portrait/expression data, natural blinking, entrance motion and staged cutscene foundations exist; reusable multi-character scene staging and richer animation remain outstanding.
-- [ ] Full playtest from clean and migrated saves.
+- [ ] Final end-to-end playthrough from clean and migrated saves on the completed Android build.
 - [ ] Audio implementation and audiovisual polish.
 - [ ] Asset integration (explicitly on hold until the user finishes uploading and lifts the hold).
 
 ### Android
 - [~] An Android WebView wrapper foundation exists on the separate `android/webview-wrapper` branch. It is not considered merged into `main`, device-tested or release-ready.
-- [ ] Android packaging and release validation remain the final milestone, after game systems, story, assets and playtesting are complete.
+- [ ] Android packaging and release validation remain the final milestone, after game systems, story and approved assets are complete; reserve the user's first full playthrough for this final build.
 
 ## Phase 1 — Interaction and world architecture
 
@@ -228,13 +228,13 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [x] Add Kiran, Deepa, Sandeep and Kavitha to the shared character/relationship/memory registry, People directory and version-nine save normalisation (PR #44).
 - [ ] Implement the first tested Chapter Two shared-space slice through the existing character-arc system; verify optionality, route continuity and existing arc priority.
 
-- [x] Week One story expansion merged.
-- [ ] Playtest Week One from a clean save and from a migrated save; record actual duration, dead ends, repetition and missed context.
-- [ ] Fix continuity and pacing issues found in playtesting rather than adding words to meet an estimate.
+- [~] Week One story expansion is merged; final seven-day editorial, continuity, character-voice and route-outcome polish is active.
+- [ ] Complete the Week One source audit and automated coverage for all optional/missed-scene paths. Do not request an interim user playthrough.
+- [ ] Correct continuity, pacing and callback issues found through source review and automated validation; do not add filler to chase a word-count target.
 - [ ] Ensure free-roam activities and optional encounters do not contradict the authored Week One timeline.
 - [ ] Expand later weeks in response to working systems and character arcs.
 - [~] Preserve equal narrative importance across Ananya, Meera and Devika, the grandparents and the younger residents; the first four youth arcs are integrated, while later chapters and deeper callbacks remain outstanding.
-- [ ] Review natural Kannada-English code-switching, character voice and localization consistency.
+- [~] Review natural Kannada-English code-switching, character voice and localization consistency; first 33-scene dialogue pass is applied, with native-register review still required.
 
 ## Phase 9 — Art integration and audiovisual polish
 
@@ -253,7 +253,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 ## Phase 10 — Android delivery and release validation (last)
 
-**Goal:** package and verify the finished game only after the browser game, content, approved assets and playtesting are complete.
+**Goal:** package and verify the finished game only after the browser game, content and approved assets are complete. The user's first full playthrough is reserved for the completed Android build.
 
 - [~] WebView wrapper foundation exists on the separate `android/webview-wrapper` branch; keep it separate from current game-system work.
 - [ ] Reconcile the wrapper with the final `main` branch when packaging begins.
@@ -278,7 +278,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 
 ### Everyday character interaction
-- [~] Character-specific daily social dialogue and story callbacks now exist for Isha, Kabir, Rohan, Tara, Ajja and Ajji. The interaction reuses the existing time-costing social action and People journal. More varied exchanges and full in-game playtesting remain outstanding.
+- [~] Character-specific daily social dialogue and story callbacks now exist for Isha, Kabir, Rohan, Tara, Ajja and Ajji. The interaction reuses the existing time-costing social action and People journal. More varied exchanges remain outstanding; defer the user's first in-game playthrough until the completed Android build.
 
 
 ## Relationship-led narrative policy — 26 December 2026
