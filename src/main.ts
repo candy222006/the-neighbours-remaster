@@ -1485,6 +1485,7 @@ function loadUserSettings(): void {
   $<HTMLInputElement>('#skip-read-text').checked = skipReadText;
   syncAudioSettingsControls();
   audioManager.setSettings(audioSettings);
+  ambiencePlayer.setVolume(audioSettings.muted ? 0 : audioSettings.master * audioSettings.ambience);
 }
 
 function saveUserSettings(): void {
