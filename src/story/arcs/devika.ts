@@ -267,3 +267,59 @@ export function getDevikaChapterTwoEvent(
     ]
   };
 }
+
+
+export function getDevikaExceptionEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): DevikaArcEvent | null {
+  const has = (flag: string) => flags.includes(flag);
+  if (
+    week < 3 ||
+    !has('met-devika') ||
+    !has('c2-devika-agreement-complete') ||
+    locationId !== 'devika-home' ||
+    day !== 'THURSDAY' ||
+    period !== 'EVENING' ||
+    has('c2-devika-exception-complete')
+  ) return null;
+
+  const earlierApproach = has('c2-devika-clear')
+    ? 'The exception is still visible in the main text of the draft.'
+    : has('c2-devika-sequence')
+      ? 'The draft still separates practical responsibilities from any question of shared costs.'
+      : has('c2-devika-plain')
+        ? 'The wording is short, but it still says plainly what is voluntary and what is not.'
+        : 'She has kept the revised draft beside the notes from the residents.';
+
+  return {
+    id: 'c2-devika-exception',
+    character: 'devika',
+    speaker: 'Devika',
+    title: 'Someone wants an exception',
+    locationId: 'devika-home',
+    completeFlag: 'c2-devika-exception-complete',
+    text: 'Devika has received another question about the shared-space arrangement. ' + earlierApproach +
+      ' “A resident asked whether the rota can make room for weeks when a household is away. Someone else worries that exceptions will make the whole thing impossible to manage.” She sets the tablet down. “I do not think those concerns cancel each other out. An exception is not a loophole if the arrangement was never compulsory. But the residents should be clear about what still needs doing.”',
+    choices: [
+      {
+        label: 'Ask what must happen even when a household is away.',
+        response: '“The essential checks still need a fallback. A loose stone cannot wait for someone to return from a trip. Routine jobs are different; those can be postponed or covered by someone who is available.”',
+        effects: effect({ trust: 1, respect: 1 }, 'Candy asked Devika to distinguish essential checks from routine rota tasks when a household is away.', 'c2-exception-essential')
+      },
+      {
+        label: 'Suggest a rota that names tasks, not people, so residents can swap when needed.',
+        response: '“That gives people room to exchange a task without making the whole arrangement vague. The task stays visible, but the person doing it can change.”',
+        effects: effect({ familiarity: 1, respect: 1 }, 'Candy suggested that the shared-space rota name tasks rather than permanently assigning them to households.', 'c2-exception-swap')
+      },
+      {
+        label: 'Say the arrangement should remain voluntary and small.',
+        response: '“A short list of things people choose to share, then. No attendance sheet, and no assumption that silence means agreement.”',
+        effects: effect({ trust: 1, familiarity: 1 }, 'Candy supported keeping the shared-space arrangement small and voluntary.', 'c2-exception-voluntary')
+      }
+    ]
+  };
+}
