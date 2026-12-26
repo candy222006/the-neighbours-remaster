@@ -7,19 +7,23 @@ const settingsSource = await readFile(new URL('../src/audio/audio-settings.ts', 
 const managerSource = await readFile(new URL('../src/audio/audio-manager.ts', import.meta.url), 'utf8');
 const mainSource = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 const sceneSource = await readFile(new URL('../src/audio/audio-scene.ts', import.meta.url), 'utf8');
+const proceduralSource = await readFile(new URL('../src/audio/procedural-ambience.ts', import.meta.url), 'utf8');
 const settingsJs = ts.transpileModule(settingsSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
 const settingsUrl = 'data:text/javascript;base64,' + Buffer.from(settingsJs).toString('base64');
 const sceneJs = ts.transpileModule(sceneSource, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
 const sceneUrl = 'data:text/javascript;base64,' + Buffer.from(sceneJs).toString('base64');
+const proceduralJs = ts.transpileModule(proceduralSource, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
+const proceduralUrl = 'data:text/javascript;base64,' + Buffer.from(proceduralJs).toString('base64');
 const managerJs = ts.transpileModule(managerSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText.replace(/from\s+(['"])\.\/audio-settings\1/, 'from "' + settingsUrl + '"');
-const [{ normalizeAudioSettings, getEffectiveVolume }, { AudioManager }, { resolveAudioScene, resolveAudioSceneAssets }] = await Promise.all([
+const [{ normalizeAudioSettings, getEffectiveVolume }, { AudioManager }, { resolveAudioScene, resolveAudioSceneAssets }, { resolveHomeAmbienceScene, resolveLocationAmbienceScene }] = await Promise.all([
   import(settingsUrl),
   import('data:text/javascript;base64,' + Buffer.from(managerJs).toString('base64')),
-  import(sceneUrl)
+  import(sceneUrl),
+  import(proceduralUrl)
 ]);
 
 function makeBackend() {
@@ -232,4 +236,19 @@ test('audio scene resolver varies by authored location, room, period and rain su
     ambienceAssetIds: [],
     musicAssetId: null
   });
+});
+
+
+test('procedural ambience routes only the grandparents home and the authored residential lane', () => {
+  assert.equal(resolveHomeAmbienceScene('living-room'), 'home-interior');
+  assert.equal(resolveHomeAmbienceScene('kitchen'), 'home-interior');
+  assert.equal(resolveHomeAmbienceScene('bedroom'), 'home-interior');
+  assert.equal(resolveHomeAmbienceScene('veranda'), 'home-veranda');
+  assert.equal(resolveLocationAmbienceScene('lane'), 'residential-lane');
+  assert.equal(resolveLocationAmbienceScene('market'), null);
+  assert.match(proceduralSource, /These are intentionally synthetic placeholders/);
+  assert.match(mainSource, /ambiencePlayer\.unlockFromUserGesture\(\)/);
+  assert.match(mainSource, /ambiencePlayer\.suspend\(\)/);
+  assert.match(mainSource, /resolveHomeAmbienceScene\(roomId\)/);
+  assert.match(mainSource, /resolveLocationAmbienceScene\(state\.world\.locationId\)/);
 });
