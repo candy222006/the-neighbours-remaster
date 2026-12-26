@@ -1564,7 +1564,7 @@ The production rule is now explicit: English remains the main reading language, 
 
 **Current editorial source:** src/story/chapter-1.ts  
 **Current voice regression guard:** tests/chapter-one-voice.test.mjs  
-**Status:** first dialogue pass applied; full seven-day character, continuity and pacing polish remains active.
+**Status:** focused character-specific voice passes for Srinivasa, Saraswathi, Ananya, Meera and Devika are merged. Targeted Week One optional-route checks have been re-reviewed; full line-by-line continuity, pacing and callback knowledge review remains active, followed by the wider Weeks Two–Six accessibility audit.
 
 
 ## Missed first-meeting recovery — 26 December 2026
