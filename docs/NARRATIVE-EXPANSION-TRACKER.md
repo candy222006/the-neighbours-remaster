@@ -186,7 +186,7 @@ The audit added in PR #41 is now merged into main. It measures the executable `s
 These are not measured playtime. The existing 12,000–16,000-word representative-route target is not yet demonstrated by these measurements. Do not inflate the story to satisfy a target without first reading a representative route and identifying where more material would improve character, pacing or consequence.
 
 ### Current editorial pass
-Draft PR [#42 — Polish Chapter One Kannada-English dialogue](https://github.com/candy222006/the-neighbours-remaster/pull/42) removes 35 of 51 routine parenthetical English translations and retains 16 for choice clarity or practical information. This aligns the screenplay more closely with the voice guide, which asks for natural Kannada-English dialogue and context-led comprehension. CI is pending; native Kannada fluency review remains separate.
+Draft PR [#42 — Polish Chapter One Kannada-English dialogue](https://github.com/candy222006/the-neighbours-remaster/pull/42) removes 35 of 51 routine parenthetical English translations and retains 16 for choice clarity or practical information. This aligns the screenplay more closely with the voice guide, which asks for natural Kannada-English dialogue and context-led comprehension. CI passed in run [51906172355](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51906172355), including story/relationship validation, TypeScript and production build. Native Kannada fluency review remains separate.
 
 ### Next narrative review
 1. Complete the current dialogue edit and CI review.
@@ -194,3 +194,8 @@ Draft PR [#42 — Polish Chapter One Kannada-English dialogue](https://github.co
 3. Review every day for distinct character voices, natural pacing, route continuity, optional-scene value and callbacks that only reference events the player actually experienced.
 4. Record real playthrough duration and issues only after a clean-save browser/device playtest.
 5. Expand only scenes where the review identifies a specific character or story need. Chapter Two remains out of scope until Chapter One is accepted.
+
+
+### Post-edit measurement
+
+After the Chapter One dialogue pass in PR #42, the same source-derived route audit reports 258 beats, 22,950 words across all branches, a 5,332-word shortest route and a 10,094-word longest route. The 352-word reduction is explanatory parenthetical text removed from the screenplay; no scene or choice route was deleted. These are reading-content measures, not playtime.
