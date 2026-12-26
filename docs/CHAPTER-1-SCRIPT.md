@@ -1459,3 +1459,16 @@ After the Sunday neighbourhood-detour recovery was added, the executable Chapter
 - **186,580,018,987,794,432,000 complete routes**
 
 The audit was printed by the automated route-metrics test in CI run 51936025971. The 140-word increase in all-branch content and 409-word increase in the longest route come from making the Sunday personal-visit path reachable after either lake outing. These remain authored-content measurements, not measured playtime. At 150 words per minute, the longest route is roughly 70 minutes of reading; free-roam activity, phone interactions, scene transitions and player pacing are additional and remain unmeasured. Do not inflate the chapter to chase a duration target.
+
+
+## Latest reproducible route audit — 26 December 2026 (Sunday family-call access)
+
+After the Sunday family group call was made reachable from lake, neighbourhood-walk and personal-neighbour routes, the automated source audit reports:
+
+- **258 story beats**
+- **23,175 words across all branches**
+- **5,357 words on the shortest complete route**
+- **10,880 words on the longest complete route**
+- **249,389,134,290,616,320,000 complete routes**
+
+These figures were printed by the route-metrics test in CI run 51939728526. Relative to the previous audit, the 85-word all-branch increase and 377-word longest-route increase come from the additional Sunday call choices and the ability to combine an outing/personal visit with the family group call. These are authored-content measurements, not measured playtime. At 150 words per minute, the longest route is about 73 minutes of reading; exploration, interactions, travel, transitions and player pacing are additional and unmeasured.
