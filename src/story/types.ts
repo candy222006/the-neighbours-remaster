@@ -2,6 +2,8 @@ export type LocationId = 'home' | 'lane' | 'provision' | 'tea' | 'ananya' | 'mee
 
 export type BackgroundKey = 'arrival' | 'veranda' | 'living-room' | 'morning-lane' | 'shop' | 'tea-stall' | 'ananya-garden' | 'green-path' | 'town-square' | 'meera-studio' | 'market-street' | 'bakery' | 'pharmacy' | 'cafe';
 
+export type StoryPeriod = 'MORNING' | 'AFTERNOON' | 'EVENING' | 'NIGHT';
+
 export type AmbientEffect = 'none' | 'breeze' | 'rain' | 'steam';
 
 export type CharacterKey = 'ananya' | 'meera' | 'devika' | 'isha-shetty' | 'kabir-shetty' | 'kiran-shetty' | 'deepa-shetty' | 'rohan-nayak' | 'tara-nayak' | 'sandeep-nayak' | 'kavitha-nayak' | 'lakshmi' | 'raghav' | 'nandini' | 'arjun' | 'ajja' | 'ajji';
@@ -62,7 +64,7 @@ export type Beat = {
   interactions?: SceneInteraction[];
   enterFlags?: string[];
   day?: string;
-  period?: string;
+  period?: StoryPeriod;
   next?: string;
   choices?: Choice[];
 };

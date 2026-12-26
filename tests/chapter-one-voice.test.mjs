@@ -64,3 +64,25 @@ test('every authored Week One scene is reachable from arrival and every route cl
     .map(([id]) => id);
   assert.deepEqual(terminals, ['sunday-end']);
 });
+
+
+test('every Chapter One scene carries explicit day and period metadata', () => {
+  const missing = Object.entries(chapterOneStory)
+    .filter(([, beat]) => !beat.day || !beat.period)
+    .map(([id]) => id);
+  assert.deepEqual(missing, []);
+  assert.equal(chapterOneStory.arrival.day, 'MONDAY');
+  assert.equal(chapterOneStory['veranda-evening'].period, 'EVENING');
+  assert.equal(chapterOneStory['tuesday-later'].day, 'TUESDAY');
+  assert.equal(chapterOneStory['tuesday-ananya'].period, 'MORNING');
+});
+
+
+test('every Chapter One day and period matches the daily world clock', () => {
+  const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
+  const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
+  for (const [id, beat] of Object.entries(chapterOneStory)) {
+    assert.ok(days.includes(beat.day), id + ' must use a valid chapter day');
+    assert.ok(periods.includes(beat.period), id + ' must use a period supported by the daily world clock');
+  }
+});

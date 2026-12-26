@@ -571,3 +571,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Final PR-head verification passed run 51936582883: story/relationship tests, TypeScript and production build. Refresh post-merge main CI before claiming its result.
 - Next Chapter One polish target: audit time metadata for the opening Monday scenes and the first Tuesday transition. All executable story beats should show a coherent day/period in the chapter header, save summary and scene presence system; only tag them after confirming their authored time.
 - User's first playthrough remains reserved for the completed Android build. No interim browser playtest. Asset-upload hold remains active; Android packaging remains last.
+
+
+## Current handoff override — 26 December 2026 (Week One time metadata complete)
+
+- Active branch: story/chapter-one-time-metadata, based on the latest merged missed-meeting recovery.
+- Added explicit day/period metadata to the 28 opening and early Tuesday beats that previously lacked it. All 258 Chapter One beats now carry a day and period.
+- Normalized all descriptive LATE MORNING values to the supported daily-world MORNING period; the daily world clock supports only MORNING, AFTERNOON, EVENING and NIGHT.
+- Added StoryPeriod union to src/story/types.ts so unsupported period strings are rejected by TypeScript.
+- Added regression coverage that every beat has a valid weekday and one of the four world-clock periods.
+- This aligns chapter headers, journal timestamps, save summaries and town-presence lookups. Check CI before merging.
+- Continue source-level story quality review after this metadata pass; user playthrough remains reserved for the completed Android build.

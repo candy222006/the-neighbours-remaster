@@ -1441,3 +1441,8 @@ The Saturday gathering's short greetings now explicitly establish a first encoun
 ### Later first-meeting recovery
 
 The wider missed-encounter audit now adds a second safety net: if Candy skips the Saturday gathering and every Sunday neighbour visit, the first scheduled Week Two arc slot becomes a proper first introduction instead of silently withholding the arc. Ananya's recovery is Tuesday morning at her home, Meera's is Monday morning on the green path, and Devika's is Wednesday evening at the tea stall. Each recovery scene contains the core first-stage subject matter and marks the character as met, so later stages remain available without replaying a first-week scene. These are recovery variants, not extra mandatory scenes for players who already met the character.
+
+
+### Complete first-week scene time metadata
+
+The 28 opening and early Tuesday beats that previously lacked day/period metadata now carry explicit Monday or Tuesday timestamps. All 258 executable Week One beats have a valid day and one of the four daily-world periods. The earlier descriptive label “Late Morning” is normalized to the world-clock period “Morning” so scheduled NPC presence, scene headers, journal dates and save summaries use the same time vocabulary. The Beat type now rejects unsupported period strings, and an automated regression test covers every scene.
