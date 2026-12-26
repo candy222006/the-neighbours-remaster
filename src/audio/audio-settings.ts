@@ -6,6 +6,7 @@ export type AudioSettings = {
   ambience: number;
   effects: number;
   muted: boolean;
+  uiSoundsEnabled: boolean;
 };
 
 export const DEFAULT_AUDIO_SETTINGS: Readonly<AudioSettings> = Object.freeze({
@@ -13,7 +14,8 @@ export const DEFAULT_AUDIO_SETTINGS: Readonly<AudioSettings> = Object.freeze({
   music: 0.55,
   ambience: 0.65,
   effects: 0.75,
-  muted: false
+  muted: false,
+  uiSoundsEnabled: true
 });
 
 function normalizeLevel(value: unknown, fallback: number): number {
@@ -30,7 +32,8 @@ export function normalizeAudioSettings(value: unknown): AudioSettings {
     music: normalizeLevel(candidate.music, DEFAULT_AUDIO_SETTINGS.music),
     ambience: normalizeLevel(candidate.ambience, DEFAULT_AUDIO_SETTINGS.ambience),
     effects: normalizeLevel(candidate.effects, DEFAULT_AUDIO_SETTINGS.effects),
-    muted: typeof candidate.muted === 'boolean' ? candidate.muted : DEFAULT_AUDIO_SETTINGS.muted
+    muted: typeof candidate.muted === 'boolean' ? candidate.muted : DEFAULT_AUDIO_SETTINGS.muted,
+    uiSoundsEnabled: typeof candidate.uiSoundsEnabled === 'boolean' ? candidate.uiSoundsEnabled : DEFAULT_AUDIO_SETTINGS.uiSoundsEnabled
   };
 }
 
