@@ -401,3 +401,12 @@ test('Saturday shared dinner conversation is route-neutral after the gathering r
   assert.match(home, /it seems to have, though I'm still learning where I fit/i);
   assert.doesNotMatch(home, /She asks how the gathering went|where to stand and when to speak/i);
 });
+
+
+test('Sunday family video call does not assume Candy visited optional Week One destinations', () => {
+  const arjun = chapterOneStory['sunday-family-call-arjun'].text;
+  assert.match(arjun, /tea stall is the town's most important landmark/i);
+  assert.match(arjun, /getting used to the house and the lane/i);
+  assert.doesNotMatch(arjun, /I tell him I have been there|the market, the green path|Saturday's neighbourhood gathering|finally meeting people/i);
+  assert.equal(chapterOneStory['sunday-family-call-arjun'].next, 'sunday-family-call-amma');
+});
