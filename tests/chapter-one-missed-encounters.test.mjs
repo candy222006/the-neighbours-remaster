@@ -90,7 +90,7 @@ test('Saturday evening reflections remain coherent whether Candy attended the ga
   const home = chapterOneStory['saturday-evening-home'].text;
   const neighbourReflection = chapterOneStory['saturday-evening-neighbours'].text;
   const homeReflection = chapterOneStory['saturday-evening-home-reflection'].text;
-  assert.match(home, /Ajja and Ajji fill in the details from the morning/);
+  assert.match(home, /Ajja and Ajji fill in the morning's details/);
   assert.match(home, /whether the gathering made the neighbourhood feel more familiar/);
   assert.match(home, /From what they describe, there was plenty/);
   assert.match(homeReflection, /familiarity often looks effortless from the outside/);
