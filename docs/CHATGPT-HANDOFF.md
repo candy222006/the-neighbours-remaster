@@ -1,12 +1,12 @@
 ## Current handoff override — 26 December 2026 (landscape orientation correction)
 
 - **User-directed canon correction:** THE NEIGHBOURS is landscape-first (horizontal) on Android, not portrait-first. The earlier portrait-friendly invariant in the repository was contradictory to the user's intended design and is superseded.
-- Updated `AGENTS.md`, `README.md`, `docs/GAME-DESIGN.md` and `docs/DEVELOPMENT-ROADMAP.md` to make landscape the single canonical target.
+- Updated `AGENTS.md`, `README.md`, `docs/GAME-DESIGN.md`, `docs/DEVELOPMENT-ROADMAP.md`, `docs/TECHNICAL-DECISIONS.md` and `android/README.md` to make landscape the single canonical target and record the future native orientation lock.
 - Added a compact short-height landscape CSS treatment in `src/style.css`: compressed top navigation, reduced portrait footprint, shorter dialogue panel, readable dialogue sizing and scroll-safe choices.
 - Added `tests/ui-orientation.test.mjs` to guard the canon and landscape CSS rules.
 - This is a browser UI/layout correction only. The repository does not yet contain a verified Android wrapper/manifest; native orientation locking must be configured and checked during the final Android packaging milestone. Do not claim Android device orientation is already locked.
 - Asset-upload hold remains active; no artwork was inspected or changed. No APK packaging or playtest.
-- Branch: `design/landscape-first-orientation`. CI/PR status to be recorded after opening the PR.
+- Branch: `design/landscape-first-orientation`. **Open PR #130:** https://github.com/candy222006/the-neighbours-remaster/pull/130. Latest head will be refreshed after this handoff update; check its GitHub Actions result before merging.
 
 ## Current handoff override — 26 December 2026 (principal arc recovery complete)
 
