@@ -1353,7 +1353,7 @@ test('Sunday at home offers three distinct family and quiet-time routes', () => 
   assert.equal(story['sunday-family-call-appa'].next, 'sunday-family-call-close');
   assert.equal(story['sunday-family-call-close'].next, 'sunday-evening');
   for (const id of ['sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal']) {
-    assert.equal(story[id].choices.length, 3);
+    assert.equal(story[id].choices.length, 4);
     assert.ok(story[id].choices.every(choice => story[choice.next]));
   }
   assert.match(story['sunday-home-kitchen'].text, /coriander|vegetables/i);
