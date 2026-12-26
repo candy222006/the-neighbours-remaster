@@ -1,3 +1,14 @@
+## Current handoff override — 26 December 2026 (Week One route-continuity pass)
+
+- **Latest main:** `b021ceec5a13d486e7c3e47b6ed95e760c99c763`. Post-merge GitHub Actions run [#51955465441](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51955465441) passed all **244 tests**, story/relationship validation, TypeScript checking and the production build.
+- **Merged PR #78:** [Keep Wednesday continuity coherent when Meera is missed](https://github.com/candy222006/the-neighbours-remaster/pull/78), squash commit `2d509478dd976bdca86a118a94a99d718a38b9fe`. The Meera-specific Wednesday evening conversation now requires the existing `met-meera` flag; a separate path conversation remains available when Candy saw her but chose not to approach. Wednesday dinner no longer claims Candy met her.
+- **Merged PR #80:** [Keep Wednesday recaps accurate across both exploration routes](https://github.com/candy222006/the-neighbours-remaster/pull/80), squash commit `b89c9b17663e4706f7bdf9193235018bd876f098`. Both Wednesday evening routes now describe the walk actually taken and do not assume the player visited the square or entered the bakery.
+- **Merged PR #81:** [Keep Tuesday and Thursday market routes consistent](https://github.com/candy222006/the-neighbours-remaster/pull/81), squash commit `b021ceec5a13d486e7c3e47b6ed95e760c99c763`. Tuesday records a tea-stall visit whether Candy orders tea or declines, removes an unrelated Ananya memory, and keeps the recap/callback valid for either choice. Thursday's rain-wait route now completes the shopping before Devika's encounter; the list, purchases and homecoming details agree. Saturday's tea-stall callback no longer assumes Candy bought a drink.
+- PR #79 was closed as a superseded branch after the base moved; its Tuesday corrections are included in merged PR #81.
+- Current Chapter One metrics from the post-merge verification: **261 beats; 23,386 all-branch words; 5,513 shortest-route words; 10,889 longest-route words.** These are authored-content metrics, not playtime.
+- **Week One is still not finished.** Continue the seven-day editorial review: remaining Friday–Sunday continuity, optional-scene pacing and callbacks, character-specific voice, natural Kannada-English review, and reconciliation of `docs/CHAPTER-1-SCRIPT.md` with the runtime story. Do not expand Chapter Two or start unrelated systems work until this finish gate is passed.
+- PR #48 remains open but is not the current task. PR #26 remains stale/incompatible; PR #1 remains under the asset-upload hold. Do not inspect, modify, generate, review or integrate uploaded artwork until the user explicitly lifts that hold. Do not request interim browser playtesting; the user's first playthrough remains reserved for the completed Android build. Android packaging remains deferred.
+
 # THE NEIGHBOURS — ChatGPT Project Handoff
 
 ## Current handoff override — 26 December 2026 (Week One editorial finish active)
