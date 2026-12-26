@@ -326,8 +326,16 @@ export const chapterOneStory: Story = {
     ]
   },
   "tuesday-ananya-task": {
-    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING", next: "tuesday-end", enterFlags: ["joined-lane-group"],
-    text: "She sets the parcel down and checks the soil near a row of pots. 'ಇದಕ್ಕೆ ನೀರು ಹಾಕಿದ್ರೆ ಸಾಕು ಅಂತ ಅನಿಸ್ತು, but apparently I nearly drowned it.' Her phone lights up on the veranda table. She glances at the message, smiles to herself and turns it face down again. 'I’ll add you to the lane WhatsApp group, okay? Mostly water-supply notices and parcels delivered to the wrong house. Useful, occasionally noisy.' She taps out a quick invitation. 'Anyway, welcome back to the lane. If you need directions, ask Ajja. If you need the actual current version, ask someone under forty.' She laughs, then returns to the plants."
+    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
+    text: "She sets the parcel down and checks the soil near a row of pots. 'ಇದಕ್ಕೆ ನೀರು ಹಾಕಿದ್ರೆ ಸಾಕು ಅಂತ ಅನಿಸ್ತು, but apparently I nearly drowned it.' Her phone lights up on the veranda table. She glances at the message, smiles to herself and turns it face down again. 'I can add you to the lane WhatsApp group if you want. Mostly water-supply notices and parcels delivered to the wrong house. Useful, occasionally noisy.' She leaves the phone in her hand and waits for my answer. 'Anyway, welcome back to the lane. If you need directions, ask Ajja. If you need the actual current version, ask someone under forty.' She laughs, then returns to the plants.",
+    choices: [
+      { label: 'Sure, add me.', next: 'tuesday-ananya-group-joined', effects: [{ flag: 'joined-lane-group' }] },
+      { label: 'Maybe later. I’ll ask if I need it.', next: 'tuesday-end' }
+    ]
+  },
+  "tuesday-ananya-group-joined": {
+    speaker: "Narration", background: "ananya-garden", day: "TUESDAY", period: "MORNING", next: "tuesday-end",
+    text: "A moment later my phone buzzes. Ananya has added me to the lane group. The first message is a water-supply reminder, followed by a question about a parcel at the wrong gate. I can already see what she meant by occasionally noisy."
   },
   "wednesday-path-detail": {
     speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera",
