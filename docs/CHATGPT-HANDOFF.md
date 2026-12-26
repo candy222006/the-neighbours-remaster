@@ -633,3 +633,5 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Added enterFlags on wednesday-meera-intro and thursday-devika-intro so meeting state is recorded when the introduction scene is entered, independently of the player's conversational response. Event-specific flags such as asked-meera-about-photography and returned-devika-folder remain distinct.
 - Added regression coverage in tests/chapter-one-missed-encounters.test.mjs.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest. Asset hold active; Android packaging last.
+
+- The flag correction is intentionally independent of the chosen reply; the character is considered met once the first-introduction scene has been entered.
