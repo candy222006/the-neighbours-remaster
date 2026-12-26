@@ -1,3 +1,11 @@
+## Current handoff override — 26 December 2026 (Sunday family-call continuity pass)
+
+- **Latest runtime main:** `190442bdda3938466f4299a99253025b4a6b8850`. Post-merge GitHub Actions run [#51962948973](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51962948973) passed all **254 tests**, story/relationship validation, TypeScript checking and the production build.
+- **Merged PR #95:** [Keep Sunday family call accurate after missed outings](https://github.com/candy222006/the-neighbours-remaster/pull/95). Arjun's optional Sunday group-call conversation no longer claims Candy visited the tea stall, market or green path or attended Saturday's gathering. The family call remains coherent after the stay-home route and other optional-route combinations.
+- Current Chapter One metrics from post-merge verification: **263 beats; 23,617 all-branch words; 5,531 shortest-route words; 10,947 longest-route words.** These are authored-content metrics, not measured playtime.
+- Friday and Saturday continuity work is recorded in the preceding handoff override and the runtime reconciliation index. **Week One is still not finished.** Continue the seven-day read-through, character-specific voice and natural Kannada-English review, optional-scene pacing, missed-introduction recovery review, Sunday close review and line-by-line screenplay reconciliation. The family-call pass is not a full Sunday audit.
+- PR #48 remains open but is not the current task. PR #26 remains stale/incompatible; PR #1 remains under the asset-upload hold. Do not inspect, modify, generate, review or integrate uploaded artwork until the user explicitly lifts that hold. Do not request interim browser playtesting; the user's first playthrough remains reserved for the completed Android build. Android packaging remains deferred.
+
 ## Current handoff override — 26 December 2026 (Friday and Saturday route-continuity pass)
 
 - **Latest runtime main:** `3368331b37617f7a6b0f406b89cdffa5f95cc56b`. Post-merge GitHub Actions run [#51962486534](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51962486534) passed all **253 tests**, story/relationship validation, TypeScript checking and the production build.
