@@ -54,7 +54,10 @@ test('daily messages and replies are substantial, character-specific and non-rom
   }
 });
 
-test('the first day establishes both family voices before the Friday story calls', () => {
+test('the first day establishes both family voices before the Friday story calls', async () => {
+  const chapter = await loadModule('src/story/chapter-1.ts');
+  assert.equal(chapter.chapterOneStory['tuesday-breakfast'].day, 'TUESDAY');
+  assert.equal(chapter.chapterOneStory['tuesday-breakfast'].period, 'MORNING');
   const firstDay = family.getFamilyCheckIns(0);
   const amma = firstDay.find(message => message.character === 'lakshmi');
   const akka = firstDay.find(message => message.character === 'nandini');
