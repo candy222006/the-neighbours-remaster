@@ -99,3 +99,9 @@ test('Saturday evening reflections remain coherent whether Candy attended the ga
   assert.match(neighbourReflection, /what I have learned about the three neighbours this week/);
   assert.match(neighbourReflection, /what they have told me about the gathering/);
 });
+
+
+test('the Saturday neighbour reflection choice matches its three-character response', () => {
+  const choice = chapterOneStory['saturday-evening-home'].choices.find(item => item.next === 'saturday-evening-neighbours');
+  assert.equal(choice?.label, 'Talk about what each neighbour brought to the gathering.');
+});
