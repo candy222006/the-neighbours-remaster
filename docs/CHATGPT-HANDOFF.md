@@ -1,3 +1,12 @@
+## Current handoff override — 27 December 2026 (Isha Chapter Two print-size scene)
+
+- **Latest merged main:** `cf2891a7da84292c311126ce819ce78b76a61f3e`. PR #158, Tara's C2-09 rehearsal-communication scene, is merged with a merge commit. Exact-head PR CI #52020751592 completed successfully. Post-merge main CI has not yet returned a run; do not claim it passed.
+- **Current branch:** `story/chapter-two-isha-print-test`, based on that main. Implements C2-10 in `src/story/arcs/youth.ts`, registers it in `src/story/arcs/index.ts`, and adds conditional callbacks in `src/story/arcs/shared-space.ts`. New automated test: `tests/chapter-two-isha-print-test.test.mjs`.
+- **C2-10 contract:** after `isha-arc-3-complete`, optional from world week three at Shetty home on Tuesday/Thursday afternoons or Saturday morning, matching Isha's actual schedule. Three distinct outcomes record a distance test, information hierarchy, or balanced illustration; the shared-square trial only reflects a choice that was actually made. Isha remains friendship-only.
+- **Next:** run exact-head CI; fix failures, then merge only after green. Continue with C2-11, Devika's exception scene, after reconciling the actual Thursday-evening home schedule and existing C2-06 event priority. Then finish the remaining callbacks and date-boundary close.
+- **Mira audio PR #153** remains a draft under Mira's ownership at `a0a154c494d42a2edd62746ffea144bae16f6bd9`; do not overwrite or merge its shared files. Camera staging and the full character-art/cinematic presentation pass remain deferred. The user has released existing character art for future use; only Isha and Tara art-bible entries remain.
+- No interim playthrough or APK packaging; Android remains the final milestone.
+
 ## Current handoff override — 27 December 2026 (Tara Chapter Two rehearsal scene)
 
 - **Latest merged main:** `2a451a8591b46cce14cb5f28373ab1239aac3b60`. PR #157, [Make neighbour-home interiors follow connected room layouts](https://github.com/candy222006/the-neighbours-remaster/pull/157), merged with a merge commit. Exact-head CI #52018597941 passed; post-merge main CI #52020439366 is running and must be checked before claiming main verification.
