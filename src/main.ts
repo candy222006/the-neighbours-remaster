@@ -1055,6 +1055,21 @@ function chooseCafeSeat(seatId: string): void {
   $('#cafe-detail-text').textContent = seat.description;
 }
 function talkToNikhil(): void {
+  const visitCount = getPublicPlaceVisitCount('cafe', state.flags);
+  if (visitCount >= 2) {
+    const returnLine = takePublicPlaceReturnCallback('cafe', 'cafe-nikhil', [
+      'Nikhil gives you a familiar nod. “Back for another cup? The window table is free again; it’s a little cooler there today.”',
+      '“The outside bench stayed dry after the rain,” Nikhil says. “If you want some air, it’s a good spot.”'
+    ]);
+    const detail = returnLine ?? 'Nikhil gives you a familiar nod and leaves you to choose a table.';
+    if (returnLine) {
+      state.history.push('The Corner Café — ' + returnLine);
+      recordJournalEntry('people', 'A familiar word with Nikhil', returnLine);
+      save(true);
+    }
+    $('#cafe-detail-text').textContent = detail;
+    return;
+  }
   const flag = 'cafe-talked-to-nikhil';
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
@@ -1159,14 +1174,29 @@ function takePublicPlaceReturnCallback(placeId: PublicPlaceId, interactionKey: s
 function askMarketVendor(): void {
   const stall = getMarketStall(activeMarketStall);
   if (!stall) return;
-  marketVendorAnswer = stall.freshToday;
+  const returnLines: Record<string, string[]> = {
+    produce: [
+      'Ramesh recognises you and nudges a crate forward. “Back again? The small bananas are riper today; these tomatoes came in just after sunrise.”',
+      '“You know where everything is now,” Ramesh says, shifting the weighing scale. “I kept the firmer tomatoes at the front.”'
+    ],
+    spices: [
+      'Leela smiles. “Back for another look? The curry leaves came in fresh again. I moved the basket closer to the scale.”',
+      '“The green chillies are a little sharper today,” Leela says. “Try a smaller handful if you’re cooking for everyone.”'
+    ]
+  };
+  const returnLine = takePublicPlaceReturnCallback('market', 'market-' + stall.id, returnLines[stall.id] ?? []);
+  marketVendorAnswer = returnLine ?? stall.freshToday;
   $('#market-vendor-answer').textContent = marketVendorAnswer;
   const flag = 'market-talked:' + stall.id;
-  if (!state.flags.includes(flag)) {
-    state.flags.push(flag);
+  const alreadyTalked = state.flags.includes(flag);
+  if (!alreadyTalked) state.flags.push(flag);
+  if (returnLine) {
+    state.history.push('Morning market — ' + returnLine);
+    recordJournalEntry('people', 'A familiar word with ' + stall.vendor, returnLine);
+  } else if (!alreadyTalked) {
     recordJournalEntry('people', 'A word with ' + stall.vendor, marketVendorAnswer);
-    save(true);
   }
+  save(true);
 }
 
 function renderPharmacy(): void {
@@ -1212,13 +1242,22 @@ function answerPharmacyQuestion(question: string): void {
   };
   const answer = answers[question];
   if (!answer) return;
-  $('#pharmacy-detail-text').textContent = answer;
+  const returnLine = takePublicPlaceReturnCallback('pharmacy', 'pharmacy-' + question, [
+    'Sahana recognises you. “Back again? The household essentials are still on the lower shelf. Take your time comparing the labels.”',
+    '“Good to see you again,” Sahana says. “I’ve kept the small first-aid boxes together so they’re easier to find.”'
+  ]);
+  const detail = returnLine ? returnLine + ' ' + answer : answer;
+  $('#pharmacy-detail-text').textContent = detail;
   const flag = 'pharmacy-question:' + question;
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
-    recordJournalEntry('people', 'A question for Sahana', answer);
-    save(true);
+    recordJournalEntry('people', 'A question for Sahana', detail);
   }
+  if (returnLine) {
+    state.history.push('Sahana Pharmacy — ' + returnLine);
+    recordJournalEntry('people', 'A familiar word with Sahana', returnLine);
+  }
+  save(true);
 }
 
 type PendingBakeryOrder = { flag: string; orderKey: string; productId: string };
@@ -1303,6 +1342,21 @@ function finishBakeryOrder(): void {
   $('#bakery-collect-button').hidden = true;
 }
 function talkToKavya(): void {
+  const visitCount = getPublicPlaceVisitCount('bakery', state.flags);
+  if (visitCount >= 2) {
+    const returnLine = takePublicPlaceReturnCallback('bakery', 'bakery-kavya', [
+      'Kavya recognises you. “Back again? The banana buns came out a little later today. This tray is still cooling.”',
+      '“You caught the quieter part of the afternoon,” Kavya says, reaching for a paper bag. “I’m just putting the next tray out.”'
+    ]);
+    const detail = returnLine ?? 'Kavya gives you a familiar smile and turns to check the fresh tray behind the counter.';
+    if (returnLine) {
+      state.history.push('Kavya’s Bakery — ' + returnLine);
+      recordJournalEntry('people', 'A familiar word with Kavya', returnLine);
+      save(true);
+    }
+    $('#bakery-detail-text').textContent = detail;
+    return;
+  }
   const flag = 'bakery-talked-to-kavya';
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
