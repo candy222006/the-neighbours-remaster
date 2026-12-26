@@ -239,7 +239,7 @@ test('audio scene resolver varies by authored location, room, period and rain su
 });
 
 
-test('procedural ambience routes only the grandparents home and the authored residential lane', () => {
+test('procedural ambience routes the grandparents home and gives outdoor scenes a nature-only palette', () => {
   assert.equal(resolveHomeAmbienceScene('living-room'), 'home-interior');
   assert.equal(resolveHomeAmbienceScene('kitchen'), 'home-interior');
   assert.equal(resolveHomeAmbienceScene('bedroom'), 'home-interior');
@@ -247,6 +247,9 @@ test('procedural ambience routes only the grandparents home and the authored res
   assert.equal(resolveLocationAmbienceScene('lane'), 'residential-lane');
   assert.equal(resolveLocationAmbienceScene('market'), null);
   assert.match(proceduralSource, /These are intentionally synthetic placeholders/);
+  assert.doesNotMatch(proceduralSource, /road|traffic|vehicle|horn/i);
+  assert.match(proceduralSource, /addNoise\('leaves'\)/);
+  assert.match(proceduralSource, /scheduleBirdChirp\(graph/);
   assert.match(proceduralSource, /private scheduleBirdChirp\(graph: SceneGraph, intervalMs: number\): void \{\s*if \(this\.suspended \|\| this\.disposed\) return;/);
   assert.match(proceduralSource, /oscillator\.addEventListener\('ended'/);
   assert.match(proceduralSource, /graph\.timer = window\.setTimeout\(chirp, delay\)/);
