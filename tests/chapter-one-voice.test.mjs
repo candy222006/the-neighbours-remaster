@@ -97,3 +97,45 @@ test('every contextual callback flag has an authored setter in Week One', () => 
   assert.deepEqual(missing, [], 'every hidden contextual callback must have a reachable authored event that sets its flag');
   assert.doesNotMatch(source, /requiresRelationship/);
 });
+
+
+test('every contextual callback can be reached after a route sets its required flag', () => {
+  const setters = new Map();
+  const addSetter = (flag, destination) => {
+    if (!setters.has(flag)) setters.set(flag, []);
+    setters.get(flag).push(destination);
+  };
+  for (const [id, beat] of Object.entries(chapterOneStory)) {
+    for (const flag of beat.enterFlags ?? []) addSetter(flag, id);
+    for (const choice of beat.choices ?? []) {
+      for (const effect of choice.effects ?? []) {
+        if (effect.flag) addSetter(effect.flag, choice.next);
+      }
+    }
+  }
+  const canReach = (start, target) => {
+    const visited = new Set();
+    const pending = [start];
+    while (pending.length) {
+      const id = pending.pop();
+      if (id === target) return true;
+      if (visited.has(id)) continue;
+      visited.add(id);
+      const beat = chapterOneStory[id];
+      if (!beat) continue;
+      if (beat.next) pending.push(beat.next);
+      for (const choice of beat.choices ?? []) pending.push(choice.next);
+    }
+    return false;
+  };
+  for (const [id, beat] of Object.entries(chapterOneStory)) {
+    for (const choice of beat.choices ?? []) {
+      if (!choice.requiresFlag) continue;
+      const possibleSetters = setters.get(choice.requiresFlag) ?? [];
+      assert.ok(
+        possibleSetters.some(start => canReach(start, id)),
+        id + ' has a callback requiring ' + choice.requiresFlag + ' but no path can set it first'
+      );
+    }
+  }
+});
