@@ -15,7 +15,10 @@ export type ProgressionState = {
  * that only make sense after the referenced event actually happened.
  */
 export function getAvailableChoices(choices: Choice[] = [], state: ProgressionState): Choice[] {
-  return choices.filter(choice => !choice.requiresFlag || state.flags.includes(choice.requiresFlag));
+  return choices.filter(choice =>
+    (!choice.requiresFlag || state.flags.includes(choice.requiresFlag)) &&
+    (!choice.requiresNotFlag || !state.flags.includes(choice.requiresNotFlag))
+  );
 }
 
 export function applyChoiceEffects(state: ProgressionState, effects: ChoiceEffect[] = []): void {
