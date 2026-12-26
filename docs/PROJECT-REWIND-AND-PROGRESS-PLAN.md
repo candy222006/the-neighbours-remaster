@@ -53,7 +53,7 @@ These are implemented foundations, not proof that the complete life-simulation e
 - The canonical six homes are the grandparents' existing home plus Ananya's, Devika's, Meera's, Shetty's and Nayak's.
 - Five neighbour-home content blueprints and a tested visit/access lifecycle exist.
 - Home interiors, connected-room movement, room-specific interactions, persistent household details and fully realised environmental presentation remain incomplete.
-- PR #26 proposes Ananya's enterable six-room home and needs reconciliation with current implementation before any merge.
+- PR #26 was closed as superseded after verifying that current main already contains Ananya's enterable home in the shared neighbour-home registry (seven rooms) and generic visit/room flow.
 
 ### Characters and story
 
@@ -91,7 +91,7 @@ For story content, "complete" additionally means the central route is coherent, 
 **Purpose:** stop stale status, duplicate plans and old PRs from steering implementation.
 
 - [x] Merge PR #142 after reviewing its exact diff; approved Chapter Two story-duration requirement is on `main`.
-- [ ] Reconcile PR #26 against the six-home canon and current home registry; preserve useful work, resolve conflicts and avoid duplicate Ananya interiors.
+- [x] Reconcile and close PR #26 as superseded; its feature is already implemented in the current shared home registry.
 - [ ] Audit PR #1 against current asset instructions. Preserve historical asset records, but explicitly mark superseded backgrounds as historical/do-not-use; do not overwrite or delete them.
 - [ ] Reconcile the Chapter One tracker and roadmap metrics using a reproducible script/source audit. Record total reachable beats, route-specific word counts and method.
 - [ ] Remove or supersede contradictory stale handoff statements; keep one concise current override.
@@ -214,7 +214,7 @@ For story content, "complete" additionally means the central route is coherent, 
 
 ## 6. Immediate next actions
 
-1. Reconcile PRs #26 and #1 against current canon, code and the asset-upload hold; do not merge either blindly.
+1. Review draft PR #1 selectively for safe environment-document material; do not treat its historical image inspections or character-art notes as current approval.
 2. Reconcile the stale Ananya-home and environment-register PRs; decide what is still useful.
 3. Continue the Chapter One route-by-route continuity, knowledge-ownership, dialogue and Kannada-English audit using the verified metrics as a baseline.
 4. Begin the Chapter One editorial finish with a route-by-route continuity and knowledge audit.
