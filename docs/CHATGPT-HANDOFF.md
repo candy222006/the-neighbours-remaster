@@ -6,7 +6,7 @@
 - **Verification:** GitHub Actions run [#51969847174](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51969847174) passed story/relationship validation, TypeScript checking and the production build on the exact PR head `c6bef70fee6f47c1f4cb35cb1cff6da8d5023450`. The first PR run on the earlier head also passed, but the later exact-head run is the verification recorded here.
 - Runtime metrics remain unchanged: 263 beats; 23,515 all-branch words; 5,422 shortest-route words; 10,838 longest-route words. These are authored-content counts, not playtime.
 - No character artwork was inspected, changed, generated or integrated; the asset-upload hold remains active. No Android packaging or playtesting was performed.
-- **Latest main:** `672f4c811c88f580d72bff6b0453dfe3e5114b49`. Continue the Week One character-led voice pass through neighbour and household conversations, then finish the missed-encounter/optional-scene review and line-by-line screenplay reconciliation. Do not request interim browser playtesting; Android packaging remains deferred.
+- **Latest runtime merge:** `672f4c811c88f580d72bff6b0453dfe3e5114b49` (the subsequent main commits update this handoff and roadmap only). Continue the Week One character-led voice pass through neighbour and household conversations, then finish the missed-encounter/optional-scene review and line-by-line screenplay reconciliation. Do not request interim browser playtesting; Android packaging remains deferred.
 
 ## Current handoff override — 26 December 2026 (Saturday editorial correction and afternoon environment continuity)
 
