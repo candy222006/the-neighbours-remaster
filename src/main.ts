@@ -2398,6 +2398,7 @@ function renderDailyLife(): void {
   if ($('#home-exploration-modal').hidden) ambiencePlayer.setScene(resolveLocationAmbienceScene(state.world.locationId));
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
+  ambiencePlayer.setPeriod(period);
   const currentDate = getWorldDate(state.world);
   const weather = getWeatherForDate(currentDate);
   $('#daily-date').textContent = 'WEEK ' + state.world.week + ' · ' + formatWorldDate(currentDate).toUpperCase();
@@ -2643,6 +2644,7 @@ function openHomeExploration(roomId: HomeRoom['id'] = 'living-room'): void {
   $('#home-room-art').hidden = false;
   $('#home-room-layout').classList.remove('is-neighbour-home');
   selectedHomeRoom = roomId;
+  ambiencePlayer.setPeriod(currentWorldPeriod(state.world));
   ambiencePlayer.setScene(resolveHomeAmbienceScene(roomId));
   selectedHomeHotspot = getHomeRoom(roomId).hotspots[0]?.id ?? null;
   renderHomeExploration();
