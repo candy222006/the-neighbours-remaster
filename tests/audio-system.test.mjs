@@ -16,7 +16,7 @@ const sceneUrl = 'data:text/javascript;base64,' + Buffer.from(sceneJs).toString(
 const managerJs = ts.transpileModule(managerSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText.replace(/from\s+(['"])\.\/audio-settings\1/, 'from "' + settingsUrl + '"');
-const [{ normalizeAudioSettings, getEffectiveVolume }, { AudioManager }, { resolveAudioScene }] = await Promise.all([
+const [{ normalizeAudioSettings, getEffectiveVolume }, { AudioManager }, { resolveAudioScene, resolveAudioSceneAssets }] = await Promise.all([
   import(settingsUrl),
   import('data:text/javascript;base64,' + Buffer.from(managerJs).toString('base64')),
   import(sceneUrl)
@@ -209,4 +209,19 @@ test('audio scene resolver varies by authored location, room, period and rain su
     locationId: 'square', zone: 'public', period: 'EVENING', weather: 'clear',
     musicCue: 'event.karnataka-rajyotsava'
   }).musicCue, 'event.karnataka-rajyotsava');
+  const plan = resolveAudioScene({
+    locationId: 'home', zone: 'interior', roomId: 'living-room',
+    period: 'MORNING', weather: 'rain'
+  });
+  assert.deepEqual(resolveAudioSceneAssets(plan, {
+    'home.living-room': 'home-living-room',
+    'event.karnataka-rajyotsava': 'rajyotsava-theme'
+  }), {
+    ambienceAssetIds: ['home-living-room'],
+    musicAssetId: null
+  });
+  assert.deepEqual(resolveAudioSceneAssets(plan, {}), {
+    ambienceAssetIds: [],
+    musicAssetId: null
+  });
 });
