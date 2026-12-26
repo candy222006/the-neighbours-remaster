@@ -1665,3 +1665,16 @@ The automated route-metrics test in CI run 51943503266 reports:
 - **254,931,115,052,630,016,000 complete routes**
 
 The all-branch total is 12 words lower than the previous audit after the revised family-led description. The shortest route increases by two words and the longest decreases by twelve; the complete route count is unchanged. These are authored-content measurements, not measured playtime.
+
+## Latest reproducible route audit — 27 December 2026 (current main)
+
+The current executable Chapter One source was measured by the automated route-metrics test in GitHub Actions run [#51991119844](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51991119844), on merged main commit `1ae7c1332e13299a7041d33bd0374d3c0c0f0b1d`. The reproducible output is:
+
+- **263 story beats**
+- **23,433 words across all branches**
+- **5,415 words on the shortest complete route**
+- **10,865 words on the longest complete route**
+- **764,793,345,157,890,048,000 complete routes**
+
+These are current source-derived authoring metrics, not measured playtime. They supersede the earlier 259-beat audit immediately above, which predates the latest Chapter One additions. The merge of PR #131 changed route regression coverage and handoff documentation only; it did not alter runtime story content. The test suite on this main commit passed 282 tests, story/relationship validation, TypeScript checking and production build. This is automated verification, not a manual playthrough.
+
