@@ -117,3 +117,17 @@ The narrative is relationship-driven, not route-exclusive. Relationship values (
 - Do not turn relationship development into a visible points-farming exercise. Characters retain independent personalities, boundaries and agency.
 
 The intended player promise: experience the whole story in one natural playthrough; relationships determine its texture and consequences.
+
+
+## Narrative hierarchy and cast balance
+
+The campaign has a broad ensemble, but individual story arcs do not all carry equal narrative weight. Preserve the following hierarchy when expanding scenes:
+
+- **Core neighbourhood leads — Ananya, Meera and Devika.** These three remain the principal neighbour relationships and major supporting leads across the campaign. Their distinct multi-week arcs, independent routines, personal scenes and shared community storyline should remain central to the neighbourhood experience.
+- **Household anchors — Srinivasa (Ajja) and Saraswathi (Ajji).** They are co-leads of the home experience: daily presence, their own perspectives and ongoing personal arcs, not merely guides who introduce other characters.
+- **Major family relationships — Lakshmi (Amma) and Nandini (Akka).** Their daily contact and multi-stage family arcs are important parallel threads. Raghav (Appa) and Arjun remain meaningful supporting family presences.
+- **Peer friendship — Rohan Nayak.** Rohan has an important, reciprocal friendship arc with Candy, but his prominence should complement rather than outrank the three core neighbour leads.
+- **Younger supporting arcs — Isha, Tara and Kabir.** Each has a distinct personality and recurring storyline. Their scenes broaden the neighbourhood and should not displace the main neighbour or family arcs.
+- **Supporting household adults — Kiran, Deepa, Sandeep and Kavitha.** Their presence should give the Shetty and Nayak homes depth, routines and believable adult perspectives. They are not automatically campaign leads simply because they have character profiles.
+
+**Balance rule:** Give every recurring character enough specificity to feel like a person with a life beyond Candy, but reserve the strongest campaign emphasis for the core neighbour leads and household/family anchors. A character having an independent arc does not automatically make that character more important to the overall story.
