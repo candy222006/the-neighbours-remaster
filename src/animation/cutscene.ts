@@ -7,8 +7,11 @@ export type CutsceneCharacter = {
   y: number;
 };
 
+export type CutsceneCamera = { x: number; y: number; zoom: number };
+
 export type CutsceneState = {
   background: string;
+  camera: CutsceneCamera;
   ambient: string;
   characters: Record<string, CutsceneCharacter>;
   captions: string[];
@@ -21,6 +24,7 @@ export type CutsceneStep =
   | { type: 'ambient'; effect: string }
   | { type: 'character'; id: string; visible: boolean; expression?: string; pose?: string; x?: number; y?: number }
   | { type: 'move'; id: string; x: number; y: number; durationMs: number }
+  | { type: 'camera'; x: number; y: number; zoom: number; durationMs: number }
   | { type: 'caption'; text: string }
   | { type: 'flag'; value: string }
   | { type: 'wait'; durationMs: number };
@@ -32,6 +36,7 @@ export type CutsceneDefinition = {
 
 export const EMPTY_CUTSCENE_STATE: CutsceneState = {
   background: '',
+  camera: { x: 0, y: 0, zoom: 1 },
   ambient: 'none',
   characters: {},
   captions: [],
@@ -76,6 +81,8 @@ export function applyCutsceneStep(state: CutsceneState, step: CutsceneStep): Cut
         elapsedMs: state.elapsedMs + step.durationMs
       };
     }
+    case 'camera':
+      return { ...state, camera: { x: step.x, y: step.y, zoom: step.zoom }, elapsedMs: state.elapsedMs + step.durationMs };
     case 'caption':
       return { ...state, captions: [...state.captions, step.text] };
     case 'flag':
