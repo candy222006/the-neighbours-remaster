@@ -80,6 +80,8 @@ test('the in-world phone exposes family chats, contacts, notifications and direc
   assert.match(main, /CALL AKKA/);
   assert.match(main, /const known = phoneContacts\.filter\(contact => contact\.family \|\| state\.flags\.includes\(contact\.flag\)\)/);
   assert.match(main, /Family · ' \+ message\.name/);
+  assert.match(main, /for \(let index = state\.readBeats\.length - 1; index >= 0; index--\)/);
+  assert.match(main, /const previouslyRead = story\[state\.readBeats\[index\]\]/);
 });
 
 test('optional story-mode calls and family arcs do not advance or rewrite the Chapter One clock', async () => {
