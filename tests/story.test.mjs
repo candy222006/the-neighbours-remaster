@@ -28,7 +28,7 @@ test('Sunday personal follow-ups deepen all three neighbour routes without leavi
   for (const [scene, targets] of routes) {
     assert.deepEqual(story[scene].choices.map(choice => choice.next), targets);
     for (const target of targets) {
-      assert.equal(story[target].next, 'sunday-evening');
+      assert.equal(story[target].next, 'sunday-evening-followup');
       assert.ok(story[target].text.length > 300);
     }
   }
@@ -63,7 +63,7 @@ test('Monday and neighbour choices unlock specific Sunday callbacks', () => {
   for (const [flag, target] of expected) {
     const choice = story['sunday-evening'].choices.find(candidate => candidate.requiresFlag === flag && candidate.next === target);
     assert.ok(choice, 'missing Sunday callback for ' + flag);
-    assert.equal(story[target].next, 'sunday-end');
+    assert.equal(story[target].next, 'sunday-evening-followup');
   }
 });
 
@@ -511,15 +511,18 @@ test('every authored beat can be reached from the opening', () => {
   assert.deepEqual([...ids].filter(id => !visited.has(id)), [], 'unreachable story beats were found');
 });
 
-test('all story routes finish at the chapter ending without loops', () => {
+test('all story routes terminate; the only return path is the one-shot Sunday callback hub', () => {
   const active = new Set();
   const completed = new Set();
   function visit(id) {
     if (completed.has(id)) return;
-    assert.ok(!active.has(id), 'story loop detected at ' + id);
+    assert.ok(!active.has(id), 'unexpected story loop detected at ' + id);
     active.add(id);
     const beat = story[id];
-    const destinations = [...(beat.next ? [beat.next] : []), ...(beat.choices ?? []).map(choice => choice.next)];
+    const choices = ['sunday-evening', 'sunday-evening-followup'].includes(id)
+      ? (beat.choices ?? []).filter(choice => !choice.requiresNotFlag)
+      : (beat.choices ?? []);
+    const destinations = [...(beat.next ? [beat.next] : []), ...choices.map(choice => choice.next)];
     if (destinations.length === 0) assert.equal(id, 'sunday-end', 'unexpected terminal beat: ' + id);
     for (const destination of destinations) visit(destination);
     active.delete(id);
@@ -730,14 +733,27 @@ test('text speed and skip-already-read settings persist independently of save sl
 
 test('chapter one maintains a growing minimum narrative length', () => {
   const countWords = (value) => (value.match(/[\p{L}\p{N}’'-]+/gu) ?? []).length;
+  const callbackFlags = new Set(Object.values(story).flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresNotFlag).filter(Boolean)));
   const memo = new Map();
-  function longestRoute(id) {
-    if (memo.has(id)) return memo.get(id);
+  function longestRoute(id, consumed = new Set()) {
+    const key = id + '|' + [...consumed].sort().join(',');
+    if (memo.has(key)) return memo.get(key);
     const beat = story[id];
     const own = countWords(beat.text) + (beat.choices ?? []).reduce((sum, choice) => sum + countWords(choice.label), 0);
-    const destinations = [...(beat.next ? [beat.next] : []), ...(beat.choices ?? []).map(choice => choice.next)];
-    const result = own + (destinations.length ? Math.max(...destinations.map(longestRoute)) : 0);
-    memo.set(id, result);
+    const choices = (beat.choices ?? []).filter(choice => !choice.requiresNotFlag || !consumed.has(choice.requiresNotFlag));
+    const routes = [
+      ...(beat.next ? [{ destination: beat.next, flags: [] }] : []),
+      ...choices.map(choice => ({
+        destination: choice.next,
+        flags: (choice.effects ?? []).map(effect => effect.flag).filter(flag => callbackFlags.has(flag))
+      }))
+    ];
+    const result = own + (routes.length ? Math.max(...routes.map(route => {
+      const nextFlags = new Set(consumed);
+      route.flags.forEach(flag => nextFlags.add(flag));
+      return longestRoute(route.destination, nextFlags);
+    })) : 0);
+    memo.set(key, result);
     return result;
   }
   const totalWords = Object.values(story).reduce((sum, beat) => sum + countWords(beat.text), 0);
@@ -780,7 +796,7 @@ test('Friday Ananya work conversation carries a specific Sunday callback', () =>
     choice.next === 'sunday-ananya-work-callback'
   );
   assert.ok(callback, 'Sunday should offer the callback only after the Friday conversation');
-  assert.equal(story['sunday-ananya-work-callback'].next, 'sunday-end');
+  assert.equal(story['sunday-ananya-work-callback'].next, 'sunday-evening-followup');
   assert.match(story['sunday-ananya-work-callback'].text, /old floor/i);
 });
 
@@ -863,7 +879,7 @@ test('Sunday callbacks are unlocked only by the matching Saturday contribution',
   for (const [flag, destination] of expected) {
     const choice = callbacks.find(item => item.requiresFlag === flag && item.next === destination);
     assert.ok(choice, 'missing callback choice for ' + flag + ' -> ' + destination);
-    assert.equal(story[destination].next, 'sunday-end');
+    assert.equal(story[destination].next, 'sunday-evening-followup');
   }
 });
 
@@ -916,7 +932,7 @@ test('Chapter One relationship conversations are not stat-gated', async () => {
     'sunday-rota-devika', 'sunday-listened-ananya', 'sunday-tools-meera'
   ]);
   for (const choice of relationshipScenes) {
-    assert.equal(story[choice.next].next, 'sunday-end');
+    assert.equal(story[choice.next].next, 'sunday-evening-followup');
   }
   assert.ok(choices.some(option => !option.requiresFlag), 'a general route must remain available');
 });
@@ -1810,26 +1826,35 @@ test('Chapter One exposes reproducible narrative length and route metrics', () =
       return sum + wordCount(choice.label ?? '') + wordCount(choice.response ?? '');
     }, 0);
   }, 0);
-
+  const callbackFlags = new Set(Object.values(story).flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresNotFlag).filter(Boolean)));
   const memo = new Map();
-  function measure(id) {
-    if (memo.has(id)) return memo.get(id);
+  const active = new Set();
+  function measure(id, consumed = new Set()) {
+    const key = id + '|' + [...consumed].sort().join(',');
+    if (memo.has(key)) return memo.get(key);
+    assert.ok(!active.has(key), 'unbounded story cycle detected at ' + id);
+    active.add(key);
     const beat = story[id];
     const ownWords = wordCount(beat.text ?? '');
+    const choices = (beat.choices ?? []).filter(choice => !choice.requiresNotFlag || !consumed.has(choice.requiresNotFlag));
     const routes = [
-      ...(beat.next ? [{ destination: beat.next, words: 0 }] : []),
-      ...(beat.choices ?? []).map(choice => ({
+      ...(beat.next ? [{ destination: beat.next, words: 0, flags: [] }] : []),
+      ...choices.map(choice => ({
         destination: choice.next,
-        words: wordCount(choice.label ?? '') + wordCount(choice.response ?? '')
+        words: wordCount(choice.label ?? '') + wordCount(choice.response ?? ''),
+        flags: (choice.effects ?? []).map(effect => effect.flag).filter(flag => callbackFlags.has(flag))
       }))
     ];
     if (routes.length === 0) {
       const terminal = { shortest: ownWords, longest: ownWords, count: 1n };
-      memo.set(id, terminal);
+      memo.set(key, terminal);
+      active.delete(key);
       return terminal;
     }
     const children = routes.map(route => {
-      const child = measure(route.destination);
+      const nextFlags = new Set(consumed);
+      route.flags.forEach(flag => nextFlags.add(flag));
+      const child = measure(route.destination, nextFlags);
       return {
         shortest: ownWords + route.words + child.shortest,
         longest: ownWords + route.words + child.longest,
@@ -1841,7 +1866,8 @@ test('Chapter One exposes reproducible narrative length and route metrics', () =
       longest: Math.max(...children.map(route => route.longest)),
       count: children.reduce((sum, route) => sum + route.count, 0n)
     };
-    memo.set(id, result);
+    active.delete(key);
+    memo.set(key, result);
     return result;
   }
 
