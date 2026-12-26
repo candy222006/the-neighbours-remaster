@@ -134,3 +134,33 @@ test('the Sunday family group call remains accessible after either lake or neigh
     );
   }
 });
+
+
+test('Saturday callback routes record the neighbour contribution for Sunday follow-up', async () => {
+  const progression = await loadModule('src/story/progression.ts');
+  const routes = [
+    { scene: 'saturday-ananya-callback', flag: 'saturday-contribution-ananya', character: 'ananya' },
+    { scene: 'saturday-meera-callback', flag: 'saturday-contribution-meera', character: 'meera' },
+    { scene: 'saturday-devika-callback', flag: 'saturday-contribution-devika', character: 'devika' }
+  ];
+  for (const route of routes) {
+    const choice = chapterOneStory['saturday-task-choice'].choices.find(item => item.next === route.scene);
+    assert.ok(choice, route.scene + ' should remain an available contextual callback');
+    assert.ok(choice.effects.some(effect => effect.flag === route.flag), route.scene + ' must record the contribution');
+    assert.ok(choice.effects.some(effect => effect.character === route.character && effect.memory), route.scene + ' must preserve a character memory');
+    const state = {
+      relationships: { [route.character]: { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 } },
+      memories: { [route.character]: [] },
+      flags: []
+    };
+    progression.applyChoiceEffects(state, choice.effects);
+    assert.ok(state.flags.includes(route.flag));
+    assert.equal(state.memories[route.character].length, 1);
+    const sundayChoices = progression.getAvailableChoices(chapterOneStory['sunday-evening'].choices, {
+      relationships: state.relationships,
+      memories: state.memories,
+      flags: state.flags
+    });
+    assert.ok(sundayChoices.some(item => item.requiresFlag === route.flag), route.flag + ' should unlock its Sunday callback');
+  }
+});
