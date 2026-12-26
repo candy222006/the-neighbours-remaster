@@ -226,7 +226,14 @@ export function getMeeraChapterTwoEvent(
     has('c2-meera-photo-essay-complete')
   ) return null;
 
-  const boundaryCrossed = has('meera-arc-crossed-boundary') || has('meera-arc-pressed-candid');
+  const boundaryWasCrossed = has('meera-arc-crossed-boundary') || has('meera-arc-pressed-candid');
+  const boundaryWasRepaired = boundaryWasCrossed && (
+    has('meera-arc-apologised') ||
+    has('meera-arc-accepted-boundary') ||
+    has('meera-arc-supported-boundary') ||
+    has('meera-arc-creative-alternative')
+  );
+  const boundaryStillOpen = boundaryWasCrossed && !boundaryWasRepaired;
   const projectStatus = has('meera-arc-complete')
     ? 'The fold-out essay is finished. She has brought three prints from it to consider for a small local display; she is choosing which image should lead.'
     : has('meera-arc-3-complete')
@@ -244,8 +251,11 @@ export function getMeeraChapterTwoEvent(
     has('meera-arc-privacy-first') || has('meera-arc-consent-first')
       ? 'The prints on the table avoid identifiable faces unless the people in them agreed to be included.'
       : '',
-    boundaryCrossed
+    boundaryStillOpen
       ? 'She keeps the prints angled slightly towards herself; she is asking about composition, not inviting me to handle the work.'
+      : '',
+    boundaryWasRepaired
+      ? 'The earlier disagreement has not vanished, but she lets me look through the prints again and keeps the conversation focused on the work.'
       : ''
   ].filter(Boolean).join(' ');
 
