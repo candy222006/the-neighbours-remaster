@@ -95,14 +95,14 @@ test('content validation catches duplicate room and hotspot identifiers', () => 
 });
 
 test('authored home outcomes match available actions and carry unique persistent memory flags', () => {
-  const outcomes = homes.NEIGHBOUR_HOMES.flatMap(home => home.rooms.flatMap(room => room.hotspots
+  const outcomes = homes.NEIGHBOUR_HOMES.flatMap(home => home.rooms.filter(room => room.access !== 'family-only').flatMap(room => room.hotspots
     .filter(hotspot => hotspot.actionResponses || hotspot.storyFlag)
     .map(hotspot => ({ home, room, hotspot }))));
   const flags = outcomes.map(item => item.hotspot.storyFlag).filter(Boolean);
   assert.ok(outcomes.length >= 20, 'the five homes should offer a substantial set of authored interactions');
   assert.equal(flags.length, new Set(flags).size, 'each hotspot memory flag should be unique');
   for (const home of homes.NEIGHBOUR_HOMES) {
-    assert.ok(home.rooms.some(room => room.hotspots.some(hotspot => hotspot.actionResponses)), home.id + ' needs at least one authored interaction');
+    assert.ok(home.rooms.some(room => room.access !== 'family-only' && room.hotspots.some(hotspot => hotspot.actionResponses)), home.id + ' needs at least one authored interaction in an accessible room');
     const frontDoor = home.rooms.flatMap(room => room.hotspots).find(hotspot => hotspot.id === 'front-door');
     if (frontDoor?.actions.includes('knock')) assert.ok(frontDoor.actionResponses?.knock?.includes('{resident}'));
   }
