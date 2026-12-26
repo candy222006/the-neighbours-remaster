@@ -101,6 +101,11 @@ test('authored home outcomes match available actions and carry unique persistent
   const flags = outcomes.map(item => item.hotspot.storyFlag).filter(Boolean);
   assert.ok(outcomes.length >= 20, 'the five homes should offer a substantial set of authored interactions');
   assert.equal(flags.length, new Set(flags).size, 'each hotspot memory flag should be unique');
+  for (const home of homes.NEIGHBOUR_HOMES) {
+    assert.ok(home.rooms.some(room => room.hotspots.some(hotspot => hotspot.actionResponses)), home.id + ' needs at least one authored interaction');
+    const frontDoor = home.rooms.flatMap(room => room.hotspots).find(hotspot => hotspot.id === 'front-door');
+    if (frontDoor?.actions.includes('knock')) assert.ok(frontDoor.actionResponses?.knock?.includes('{resident}'));
+  }
 
   for (const { home, room, hotspot } of outcomes) {
     assert.ok(hotspot.storyFlag?.startsWith('home-memory:'), home.id + '/' + room.id + '/' + hotspot.id);
