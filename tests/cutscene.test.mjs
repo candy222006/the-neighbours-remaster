@@ -53,3 +53,15 @@ test('repeated flags are idempotent and moving an unknown character is safe', ()
   assert.deepEqual(state.flags, ['once']);
   assert.equal(state.elapsedMs, 0);
 });
+
+test('camera moves resolve deterministically and contribute to the timeline duration', () => {
+  const result = resolveCutscene({
+    id: 'camera-arc',
+    steps: [
+      { type: 'camera', x: -2.5, y: 0.5, zoom: 1.105, durationMs: 620 },
+      { type: 'camera', x: 0, y: 0, zoom: 1, durationMs: 420 }
+    ]
+  });
+  assert.deepEqual(result.camera, { x: 0, y: 0, zoom: 1 });
+  assert.equal(result.elapsedMs, 1040);
+});
