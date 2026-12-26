@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Saturday screenplay/runtime reconciliation)
+## Latest editorial update — 26 December 2026 (Friday screenplay/runtime reconciliation)
+
+Open PR #111 adds a scene-by-scene F01–F04 crosswalk in `docs/CHAPTER-1-SCRIPT.md`, checked against the executable Friday routes. It records the mutually exclusive morning activities, the quiet solo path, Ananya's optional garden introduction, the noticeboard read/quick-look split, Saturday-plan flags, and Friday-night family/personal branches. It corrects the first-pass script's stale Meera/Ananya encounter picker on the green path. Documentation-only; no runtime or test changes. Existing Friday route, notebook and family-call coverage was reviewed in `tests/story.test.mjs` and `tests/chapter-one-missed-encounters.test.mjs`. PR #111 is open and awaiting CI/merge. PR #110's Saturday crosswalk is merged; exact PR-head CI passed. Continue with Thursday screenplay reconciliation, then Wednesday through Monday. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Saturday screenplay/runtime reconciliation)
 
 Open PR #110 adds a scene-by-scene S01–S05 crosswalk in `docs/CHAPTER-1-SCRIPT.md`, checked against the current executable Saturday routes. It records the Friday-plan resolution, attended and stay-home paths, character-led tasks, staged ensemble sequence, contribution callbacks, tea/quiet choice and shared dinner. It marks the first-pass task list and compressed gathering scenes as superseded by runtime. Documentation-only; no runtime or test changes. Existing route, contribution and chronology coverage was reviewed in `tests/story.test.mjs` and `tests/chapter-one-missed-encounters.test.mjs`. PR #110 is open and awaiting CI/merge. PR #109's Sunday crosswalk is merged; exact PR-head CI passed. Continue with Friday screenplay reconciliation, then Thursday through Monday. Asset-upload hold and Android-packaging deferral remain in force.
 
