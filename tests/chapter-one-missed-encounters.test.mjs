@@ -103,6 +103,16 @@ test('Saturday evening reflections remain coherent whether Candy attended the ga
 });
 
 
+
+test('Saturday neighbour reflections remain coherent when all first meetings were missed', () => {
+  const overview = chapterOneStory['saturday-evening-home-reflection'].text;
+  const followup = chapterOneStory['saturday-evening-neighbours'].text;
+  assert.match(overview, /From what Ajja and Ajji describe/);
+  assert.match(followup, /I ask what each of the three neighbours contributed/);
+  assert.doesNotMatch(followup, /what I have learned about the three neighbours this week/);
+  assert.match(followup, /They describe small moments/);
+});
+
 test('the Saturday neighbour reflection choice matches its three-character response', () => {
   const choice = chapterOneStory['saturday-evening-home-reflection'].choices.find(item => item.next === 'saturday-evening-neighbours');
   assert.equal(choice?.label, 'Talk about what each neighbour brought to the gathering.');
