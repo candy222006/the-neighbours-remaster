@@ -1,6 +1,6 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
-**Status:** Production proposal; not locked canon and not yet playable content.  
+**Status:** Production proposal; Chapter Two inclusion and 5–6-hour story-only target approved by the user on 27 December 2026; individual proposed scenes remain subject to canon/continuity review.  
 **Branch:** `story/longform-campaign-architecture`  
 **Purpose:** Establish a coherent, character-led campaign beyond Chapter One without turning the game into an endless checklist or inflating playtime with repeated dialogue.  
 **Canon authority:** `GAME-DESIGN.md`, `WORLD-BIBLE.md`, `CHARACTER-BIBLE.md`, the current Chapter One script and implemented source remain authoritative. This document proposes structure; it does not silently change established facts.
@@ -58,6 +58,16 @@ The chapter names and dates below are working titles. Dates are planning anchors
 The first chapter remains the existing seven-day arrival story. It should be completed and reviewed on its own terms. Chapters Two onward are separate authored content and should not be inserted into the Chapter One route merely to make the opening longer.
 
 A chapter does not need to cover every day in its date range with a mandatory scene. A chapter may have a small number of authored anchor events, optional character scenes, and stretches of ordinary free-roam time. The player should be able to miss optional scenes without the campaign collapsing.
+
+## User-approved Chapter Two scope — 27 December 2026
+
+The user has approved retaining Chapter Two as part of THE NEIGHBOURS, with a firm completion requirement: **5–6 hours of story content on a normal playthrough, excluding everyday activities and free-roam time**. This approval covers Chapter Two's inclusion and duration target; it does not automatically lock every proposed scene, character beat, title, date or outcome in this proposal. Established canon and the current source remain authoritative.
+
+The duration must be achieved through the central authored story and meaningful character-led scenes, not by counting optional activities, travel, shopping, repeated dialogue, idle time or the combined word count of mutually exclusive branches. Use route-level word counts as diagnostics, then verify the target with a documented timed story-only playthrough. The chapter must remain coherent if ordinary optional encounters are missed; its essential emotional and plot progression cannot depend on perfect choices or exhaustive side-scene completion.
+
+The currently merged C2-01 through C2-08 material is a meaningful starting foundation, but it is **not** 5–6 hours of story and must not be represented as such. Expand the chapter substantially before declaring it complete. Chapter Two should deepen the original neighbourhood life-simulation vision rather than displace it.
+
+---
 
 ## 4. Chapter Two — The Shape of Ordinary Days
 
