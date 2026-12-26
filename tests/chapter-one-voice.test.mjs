@@ -243,3 +243,20 @@ test('Srinivasa keeps reflective advice grounded in everyday neighbourhood detai
     /best way to know a neighbourhood is to let it become ordinary|You learn a place by returning to it|A place should be useful on an ordinary day|Small repairs are easier before they become large repairs|A good neighbour is not somebody who is always available|A shared space is easy to start and harder to maintain|familiarity looks effortless from outside|You do not notice them all at once/
   );
 });
+
+
+test('Saraswathi shows care through practical details rather than polished maxims', () => {
+  assert.match(chapterOneStory['arrival-grandmother-memory'].text, /I don't want every old thing sitting here just because it belonged to us/);
+  assert.match(chapterOneStory['sunday-ananya-routine-callback'].text, /asks me to keep a pot aside for her/);
+  assert.match(chapterOneStory['sunday-meera-walk-callback'].text, /Let the walk be a walk sometimes/);
+
+  const revisedScenes = [
+    chapterOneStory['arrival-grandmother-memory'].text,
+    chapterOneStory['sunday-ananya-routine-callback'].text,
+    chapterOneStory['sunday-meera-walk-callback'].text
+  ].join(' ');
+  assert.doesNotMatch(
+    revisedScenes,
+    /house to become a museum|some habits arrive so gradually|People make room for what they care about|turn everything you enjoy into a job/
+  );
+});
