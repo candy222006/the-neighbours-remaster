@@ -1,3 +1,13 @@
+## Current handoff override — 26 December 2026 (landscape orientation correction)
+
+- **User-directed canon correction:** THE NEIGHBOURS is landscape-first (horizontal) on Android, not portrait-first. The earlier portrait-friendly invariant in the repository was contradictory to the user's intended design and is superseded.
+- Updated `AGENTS.md`, `README.md`, `docs/GAME-DESIGN.md` and `docs/DEVELOPMENT-ROADMAP.md` to make landscape the single canonical target.
+- Added a compact short-height landscape CSS treatment in `src/style.css`: compressed top navigation, reduced portrait footprint, shorter dialogue panel, readable dialogue sizing and scroll-safe choices.
+- Added `tests/ui-orientation.test.mjs` to guard the canon and landscape CSS rules.
+- This is a browser UI/layout correction only. The repository does not yet contain a verified Android wrapper/manifest; native orientation locking must be configured and checked during the final Android packaging milestone. Do not claim Android device orientation is already locked.
+- Asset-upload hold remains active; no artwork was inspected or changed. No APK packaging or playtest.
+- Branch: `design/landscape-first-orientation`. CI/PR status to be recorded after opening the PR.
+
 ## Current handoff override — 26 December 2026 (principal arc recovery complete)
 
 - **Merged PR #128:** [Verify principal neighbour arc recovery through Week Six](https://github.com/candy222006/the-neighbours-remaster/pull/128), merge commit `62c010d24f118e15cd71624a41d283c68cdbeb63`. Exact PR-head CI #51987388382 and post-merge main CI #51987499586 both passed 279 tests, story/relationship validation, TypeScript checking and production build. Every authored Ananya, Meera and Devika stage is now verified through the integrated resolver in Week Six with low relationship stats and the other principal arcs completed.
