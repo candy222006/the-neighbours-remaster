@@ -31,6 +31,7 @@ These are working directions drawn from the established character bible and curr
 - **Lakshmi (Amma):** Warm, practical and familiar with Candy. She speaks with the ease of an established family bond, often grounding a thought in an ordinary detail before letting the conversation move on. Her Kannada-English switches should feel comfortable and conversational, especially around walks, cooking, shared memories and personal time. Avoid reducing her to food reminders, household instructions or polished life lessons.
 - **Nandini:** Familiar, quick and teasing with Candy. Her jokes should feel like sibling shorthand, while important concerns can surface beneath the banter.
 - **Vendors and tea-stall regulars:** More Kannada-led and locally conversational than the main neighbour introductions. Keep them individual and grounded; avoid turning them into caricatures or a chorus of identical catchphrases.
+- **Public-place return visits:** Acknowledge familiarity through one concrete local detail (today’s produce, a fresh tray, a shelf or a quieter table). Avoid giving every shopkeeper the same generic welcome-back line; keep the Kannada-English mix individual and situational.
 
 ### Voice-pass safeguards
 

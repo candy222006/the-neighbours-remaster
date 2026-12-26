@@ -16,6 +16,7 @@ import { getCharacterArcEvent } from './story/arcs';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
+import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
@@ -1054,6 +1055,21 @@ function chooseCafeSeat(seatId: string): void {
   $('#cafe-detail-text').textContent = seat.description;
 }
 function talkToNikhil(): void {
+  const visitCount = getPublicPlaceVisitCount('cafe', state.flags);
+  if (visitCount >= 2) {
+    const returnLine = takePublicPlaceReturnCallback('cafe', 'cafe-nikhil', [
+      'Nikhil gives you a familiar nod. “ಮತ್ತೆ coffee ಬೇಕಾ? The window table is free again; it’s a little cooler there today.”',
+      '“ಹೊರಗಿನ bench ಇನ್ನೂ dry ಇದೆ,” Nikhil says. “If you want some air, it’s a good spot.”'
+    ]);
+    const detail = returnLine ?? 'Nikhil gives you a familiar nod and leaves you to choose a table.';
+    if (returnLine) {
+      state.history.push('The Corner Café — ' + returnLine);
+      recordJournalEntry('people', 'A familiar word with Nikhil', returnLine);
+      save(true);
+    }
+    $('#cafe-detail-text').textContent = detail;
+    return;
+  }
   const flag = 'cafe-talked-to-nikhil';
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
@@ -1128,17 +1144,63 @@ function renderMarket(): void {
     products.append(card);
   }
 }
+function recordPublicPlaceVisitNow(placeId: PublicPlaceId): number {
+  const result = recordPublicPlaceVisit(placeId, state.world.dayIndex, state.world.periodIndex, state.flags);
+  state.flags = result.flags;
+  return result.visitCount;
+}
+
+function recordPublicPlaceMapEntry(placeId: PublicPlaceId): void {
+  if (state.world.locationId !== placeId) recordPublicPlaceVisitNow(placeId);
+}
+
+function recordPublicPlaceActivityVisit(activityId: string): void {
+  const placeByActivity: Record<string, PublicPlaceId> = {
+    'visit-store': 'provision',
+    'tea-break': 'tea',
+    'visit-bakery': 'bakery',
+    'visit-pharmacy': 'pharmacy',
+    'visit-market': 'market',
+    'visit-cafe': 'cafe'
+  };
+  const placeId = placeByActivity[activityId];
+  if (placeId) recordPublicPlaceVisitNow(placeId);
+}
+
+function takePublicPlaceReturnCallback(placeId: PublicPlaceId, interactionKey: string, lines: string[]): string | null {
+  const visitCount = getPublicPlaceVisitCount(placeId, state.flags);
+  if (visitCount < 2 || !lines.length || hasPublicPlaceReturnCallback(interactionKey, visitCount, state.flags)) return null;
+  const line = lines[(visitCount - 2) % lines.length];
+  state.flags = markPublicPlaceReturnCallback(interactionKey, visitCount, state.flags);
+  return line;
+}
+
 function askMarketVendor(): void {
   const stall = getMarketStall(activeMarketStall);
   if (!stall) return;
-  marketVendorAnswer = stall.freshToday;
+  const returnLines: Record<string, string[]> = {
+    produce: [
+      'Ramesh recognises you and nudges a crate forward. “ಮತ್ತೆ ಬಂದಿಯಾ? The small bananas are riper today; these tomatoes came in just after sunrise.”',
+      '“ಇವತ್ತು tomatoes ಚೆನ್ನಾಗಿವೆ,” Ramesh says, shifting the weighing scale. “I kept the firmer ones at the front.”'
+    ],
+    spices: [
+      'Leela smiles. “ಮತ್ತೆ ಬಂದಿಯಾ? Curry leaves came in fresh again. I moved the basket closer to the scale.”',
+      '“ಇವತ್ತು ಹಸಿ ಮೆಣಸಿನಕಾಯಿ ಸ್ವಲ್ಪ ಖಾರ ಇದೆ,” Leela says. “Take a smaller handful if you’re cooking for everyone.”'
+    ]
+  };
+  const returnLine = takePublicPlaceReturnCallback('market', 'market-' + stall.id, returnLines[stall.id] ?? []);
+  marketVendorAnswer = returnLine ?? stall.freshToday;
   $('#market-vendor-answer').textContent = marketVendorAnswer;
   const flag = 'market-talked:' + stall.id;
-  if (!state.flags.includes(flag)) {
-    state.flags.push(flag);
+  const alreadyTalked = state.flags.includes(flag);
+  if (!alreadyTalked) state.flags.push(flag);
+  if (returnLine) {
+    state.history.push('Morning market — ' + returnLine);
+    recordJournalEntry('people', 'A familiar word with ' + stall.vendor, returnLine);
+  } else if (!alreadyTalked) {
     recordJournalEntry('people', 'A word with ' + stall.vendor, marketVendorAnswer);
-    save(true);
   }
+  save(true);
 }
 
 function renderPharmacy(): void {
@@ -1184,13 +1246,33 @@ function answerPharmacyQuestion(question: string): void {
   };
   const answer = answers[question];
   if (!answer) return;
-  $('#pharmacy-detail-text').textContent = answer;
+  const returnLines: Record<string, string[]> = {
+    'first-aid': [
+      'Sahana recognises you. “ಮತ್ತೆ ಬಂದಿದ್ದೀರಾ? The small first-aid boxes are still together on the lower shelf.”',
+      '“Need the first-aid shelf again? I’ve kept the labels facing forward.”'
+    ],
+    sunscreen: [
+      '“Still comparing sunscreens? The protection level and directions are on the back label,” Sahana says.',
+      '“The sun-care shelf is beside the personal-care items. Have a look at the expiry date too.”'
+    ],
+    thermometer: [
+      '“Looking at thermometers again? The instructions are inside each box,” Sahana says.',
+      '“The household thermometers are still on the lower shelf; check the box for the operating instructions.”'
+    ]
+  };
+  const returnLine = takePublicPlaceReturnCallback('pharmacy', 'pharmacy-' + question, returnLines[question] ?? []);
+  const detail = returnLine ? returnLine + ' ' + answer : answer;
+  $('#pharmacy-detail-text').textContent = detail;
   const flag = 'pharmacy-question:' + question;
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
-    recordJournalEntry('people', 'A question for Sahana', answer);
-    save(true);
+    recordJournalEntry('people', 'A question for Sahana', detail);
   }
+  if (returnLine) {
+    state.history.push('Sahana Pharmacy — ' + returnLine);
+    recordJournalEntry('people', 'A familiar word with Sahana', returnLine);
+  }
+  save(true);
 }
 
 type PendingBakeryOrder = { flag: string; orderKey: string; productId: string };
@@ -1275,6 +1357,21 @@ function finishBakeryOrder(): void {
   $('#bakery-collect-button').hidden = true;
 }
 function talkToKavya(): void {
+  const visitCount = getPublicPlaceVisitCount('bakery', state.flags);
+  if (visitCount >= 2) {
+    const returnLine = takePublicPlaceReturnCallback('bakery', 'bakery-kavya', [
+      'Kavya recognises you. “ಮತ್ತೆ ಬಂದಿಯಾ? The banana buns came out a little later today. This tray is still cooling.”',
+      '“ಇವತ್ತು ಸ್ವಲ್ಪ quiet ಇದೆ,” Kavya says, reaching for a paper bag. “I’m just putting the next tray out.”'
+    ]);
+    const detail = returnLine ?? 'Kavya gives you a familiar smile and turns to check the fresh tray behind the counter.';
+    if (returnLine) {
+      state.history.push('Kavya’s Bakery — ' + returnLine);
+      recordJournalEntry('people', 'A familiar word with Kavya', returnLine);
+      save(true);
+    }
+    $('#bakery-detail-text').textContent = detail;
+    return;
+  }
   const flag = 'bakery-talked-to-kavya';
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
@@ -2400,6 +2497,7 @@ function renderDailyLife(): void {
       if (!result) return;
       state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + result.activity.description);
       recordJournalEntry('activity', result.activity.label, result.activity.description);
+      recordPublicPlaceActivityVisit(result.activity.id);
       state.world = result.state;
       if (result.activity.id === 'visit-store' && !state.flags.includes('visited-provision')) state.flags.push('visited-provision');
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
@@ -3448,6 +3546,12 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedNeighbourHome) { enterNeighbourHome(selectedNeighbourHome); return; }
   if (selectedMapLocation === 'cafe') {
     if (!state.flags.includes('visited-cafe')) { toast('You have not visited the café yet.'); return; }
+    if (state.mode === 'free-roam') {
+      recordPublicPlaceMapEntry('cafe');
+      state.world = travelToPlace(state.world, 'cafe');
+      save(true);
+      renderDailyLife();
+    }
     $('#town-map-modal').hidden = true;
     renderCafe();
     $('#cafe-modal').hidden = false;
@@ -3455,6 +3559,12 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   if (selectedMapLocation === 'market') {
     if (!state.flags.includes('visited-market')) { toast('You have not visited the market yet.'); return; }
+    if (state.mode === 'free-roam') {
+      recordPublicPlaceMapEntry('market');
+      state.world = travelToPlace(state.world, 'market');
+      save(true);
+      renderDailyLife();
+    }
     $('#town-map-modal').hidden = true;
     renderMarket();
     $('#market-modal').hidden = false;
@@ -3462,6 +3572,12 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   if (selectedMapLocation === 'pharmacy') {
     if (!state.flags.includes('visited-pharmacy')) { toast('You have not visited the pharmacy yet.'); return; }
+    if (state.mode === 'free-roam') {
+      recordPublicPlaceMapEntry('pharmacy');
+      state.world = travelToPlace(state.world, 'pharmacy');
+      save(true);
+      renderDailyLife();
+    }
     $('#town-map-modal').hidden = true;
     renderPharmacy();
     $('#pharmacy-modal').hidden = false;
@@ -3469,6 +3585,12 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   if (selectedMapLocation === 'bakery') {
     if (!state.flags.includes('visited-bakery')) { toast('You have not visited the bakery yet.'); return; }
+    if (state.mode === 'free-roam') {
+      recordPublicPlaceMapEntry('bakery');
+      state.world = travelToPlace(state.world, 'bakery');
+      save(true);
+      renderDailyLife();
+    }
     $('#town-map-modal').hidden = true;
     renderBakery();
     $('#bakery-modal').hidden = false;
@@ -3477,6 +3599,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'tea') {
     if (!state.flags.includes('visited-tea-stall')) { toast('You have not stopped here yet.'); return; }
     if (state.mode === 'free-roam') {
+      recordPublicPlaceMapEntry('tea');
       state.world = travelToPlace(state.world, 'tea');
       save(true);
       renderDailyLife();
@@ -3488,8 +3611,14 @@ $('#visit-location-button').addEventListener('click', () => {
     $('#tea-stall-detail').textContent = 'A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.';
     return;
   }
-  const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
+  const canVisitStore = state.flags.includes('visited-provision') || state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   if (!canVisitStore) { toast('You have not met Ravi uncle yet.'); return; }
+  if (state.mode === 'free-roam') {
+    recordPublicPlaceMapEntry('provision');
+    state.world = travelToPlace(state.world, 'provision');
+    save(true);
+    renderDailyLife();
+  }
   $('#town-map-modal').hidden = true;
   $('#store-modal').hidden = false;
   selectedStoreItem = null;
@@ -3620,14 +3749,31 @@ document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(butt
     buyButton.textContent = 'BUY FOR ₹' + catalogueItem.price;
     buyButton.disabled = state.economy.wallet < catalogueItem.price;
   }
+  const visitCount = getPublicPlaceVisitCount('provision', state.flags);
+  const returnLine = action === 'talk-ravi' ? takePublicPlaceReturnCallback('provision', 'provision-ravi', [
+    'Ravi uncle looks up with a smile. “ಏನ್ ಸಮಾಚಾರ? Back again, ah? Take your time; I’ve moved the notebooks closer to the counter.”',
+    '“ಇಲ್ಲಿ ಎಲ್ಲ ಗೊತ್ತಾಯ್ತು ಅನ್ಸುತ್ತೆ,” Ravi uncle says, turning the weighing scale. “If you can’t find something, just ask.”'
+  ]) : null;
+  const detail = action === 'talk-ravi' && visitCount >= 2
+    ? returnLine ?? 'Ravi uncle gives you a familiar nod and turns back to the weighing scale.'
+    : item.detail;
   const flag = 'store-inspected:' + action;
+  let changed = false;
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
-    state.history.push('Ravi Stores — ' + item.title + ': ' + item.detail);
-    recordJournalEntry('activity', item.title, item.detail);
-    save(true);
+    changed = true;
+    if (!returnLine) {
+      state.history.push('Ravi Stores — ' + item.title + ': ' + detail);
+      recordJournalEntry('activity', item.title, detail);
+    }
   }
-  $('#store-detail-text').textContent = item.detail;
+  if (returnLine) {
+    state.history.push('Ravi Stores — ' + returnLine);
+    recordJournalEntry('people', 'A familiar word with Ravi', returnLine);
+    changed = true;
+  }
+  if (changed) save(true);
+  $('#store-detail-text').textContent = detail;
   document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(control => control.classList.toggle('is-inspected', control === button));
 }));
 $('#store-buy-button').addEventListener('click', () => {

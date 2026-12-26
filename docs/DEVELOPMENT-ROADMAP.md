@@ -8,8 +8,16 @@
 This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline-capable, landscape-first, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, exploring rooms, using personal devices, meeting people in context and seeing the world respond.
 
 This document was audited against the current `main` branch on 27 December 2026 (baseline `d4e6516c1a3c174bb3036dfe829faf28495c5e8a`). Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
+## Latest progress update — 27 December 2026 (repeat public-place visits)
 
-## Latest progress update — 27 December 2026 (public-place opening hours)
+PR #155, [Show public business opening hours across the town map](https://github.com/candy222006/the-neighbours-remaster/pull/155), is merged as `d4e6516c1a3c174bb3036dfe829faf28495c5e8a`. Exact-head CI #52011951378 passed all tests, story/relationship validation, TypeScript and production build. Post-merge main CI #52012199784 passed; documentation-only main follow-up CI #52012294735 passed. Public-business hours derive from existing daily activity periods; map and free-roam place list show open/closed status, and closed businesses cannot be entered from the map.
+
+PR #156, [Add persistent public-place return visits and vendor callbacks](https://github.com/candy222006/the-neighbours-remaster/pull/156), is in progress on `world/public-place-return-memories`. It adds compact save-backed visit counts deduplicated by day/period, records visits from daily activities and map entry, synchronises the current free-roam location on map entry, and adds contextual one-shot return dialogue for Ravi, Ramesh, Leela, Kavya, Sahana and Nikhil. Vendor lines use individual Kannada-English code-switching and concrete shop details. Current head `e5b6e55a17509189cde5f49b7b4e6a9e1cc17b87`; exact-head verification is pending.
+
+Mira's audio foundation remains on draft PR #153; it overlaps `src/main.ts`, `src/style.css` and shared project docs, so reconcile its branch after PR #156 rather than merging stale files.
+
+
+## Previous public-place update — 27 December 2026 (opening hours)
 
 PR #154, [Add recurring regulars and time-costed conversations to Old Junction tea stall](https://github.com/candy222006/the-neighbours-remaster/pull/154), is merged as `d32fb4d82cf70be2e1dfdc200d0f18aaaff42f14`. Exact-head CI #52011108346 passed all 346 tests, story/relationship validation, TypeScript checking and production build; post-merge main CI #52011333531 passed. Shankar and Basavaraj have selective weekly routines and distinct Kannada-English conversations; free-roam chats consume a period and persist in history/journal.
 
