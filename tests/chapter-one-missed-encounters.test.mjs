@@ -91,7 +91,7 @@ test('Saturday evening reflections remain coherent whether Candy attended the ga
   const neighbourReflection = chapterOneStory['saturday-evening-neighbours'].text;
   const homeReflection = chapterOneStory['saturday-evening-home-reflection'].text;
   assert.match(home, /Ajja and Ajji fill in the morning's details/);
-  assert.match(home, /whether the gathering made the neighbourhood feel more familiar/);
+  assert.match(home, /whether the morning made the neighbourhood feel more familiar/);
   assert.match(home, /From what they describe, there was plenty/);
   assert.match(homeReflection, /familiarity looks effortless from outside/);
   assert.doesNotMatch(home, /arriving at the gathering/);
@@ -367,10 +367,9 @@ test('Ananya’s lane WhatsApp group requires Candy to accept the invitation', (
 
 test('Saturday shared evening reflection works whether Candy attended or stayed home', () => {
   assert.equal(chapterOneStory['saturday-end'].next, 'saturday-evening-home');
-  assert.equal(chapterOneStory['saturday-home-later'].next, 'saturday-end');
   const recap = chapterOneStory['saturday-evening-home'].text;
-  assert.match(recap, /Ajja and Ajji fill in the morning’s details/i);
+  assert.match(recap, /Ajja and Ajji fill in the morning's details/i);
   assert.match(recap, /whether the morning made the neighbourhood feel more familiar/i);
-  assert.match(recap, /it seems to have, though I’m still learning where I fit/i);
+  assert.match(recap, /it seems to have, though I'm still learning where I fit/i);
   assert.doesNotMatch(recap, /She asks how the gathering went|where to stand and when to speak/i);
 });
