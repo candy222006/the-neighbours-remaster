@@ -60,7 +60,7 @@ These are implemented foundations, not proof that the complete life-simulation e
 - Optional multi-stage stories exist for Ananya, Meera, Devika, the four younger neighbours, both grandparents and immediate-family members Lakshmi and Nandini. Raghav and Arjun remain supporting family roles.
 - The first-week story is playable Monday 8 June through Sunday 14 June 2026, then transitions into free-roam from 15 June.
 - Chapter One has had a substantial expansion and a seven-day screenplay/runtime crosswalk. First-meeting recovery and multiple branch-continuity fixes have been implemented. The final editorial pass is not complete.
-- **Important documentation discrepancy:** the current roadmap's recent progress note reports 263 story beats and about 23,526 words across branches, while `docs/NARRATIVE-EXPANSION-TRACKER.md` still reports an older 142-beat / 7,947-word snapshot and a roughly 6,098-word longest route. These figures describe different audit points or stale measurement methods. Do not quote either as the current canonical route metric until a fresh reproducible source audit calculates reachable beats, shortest/representative/longest route word counts and mutually exclusive branch handling.
+- **Latest reproducible Chapter One graph metrics (27 Dec 2026):** 263 beats; all 263 graph-reachable from `arrival`; 23,433 all-branch words (beat text, all choice labels and responses); 5,415 shortest-route words; 10,865 longest-route words; and 764,793,345,157,890,048,000 declared graph routes. The existing route-metrics regression test logged these values in successful CI run #52002868958. Route lengths count the selected choice label/response on each path. A separate conservative floor test uses a different tokenizer and counts every visible label, so its 12,874 figure is not a competing route metric. Older 142/258-beat snapshots and the 23,526/5,420/10,849 roadmap note are historical, not current. These are graph/text metrics, not playtime or a full stateful playthrough audit.
 - Chapter Two's script covers 15–28 June 2026 and contains a 14-scene map. Runtime implementations now cover C2-01/C2-12 (shared-space opening/trial), C2-02 Deepa, C2-03 Kiran, C2-04 Ajji, C2-05 Meera, C2-06 Devika, C2-07 Kabir and C2-08 Rohan. C2-09 through C2-14 remain script-only at this baseline, including Tara's music-set scene and the chapter's later developments/close.
 - The user has now approved keeping Chapter Two, with a firm requirement of **5–6 hours of story content on a normal playthrough, excluding everyday activities and free-roam time**. This is a future acceptance target, not current measured content. Count a real route, not mutually exclusive branches added together. No padding, repeated greetings, forced chores or idle time. A documented timed story-only playthrough is required before claiming the target is met.
 - Chapter Two remains part of the same persistent world, not a separate game mode. Its story must deepen the original life-simulation vision rather than displace it.
@@ -109,7 +109,7 @@ For story content, "complete" additionally means the central route is coherent, 
 - [ ] Complete distinct voice passes for Ananya, Meera, Devika, Ajja, Ajji, Amma, Nandini and the younger residents.
 - [ ] Complete Kannada-English naturalness pass using the voice guide: situational code-switching, Kannada-dominant local service interactions and grandparents, with individual character differences.
 - [ ] Review optional encounters, Sunday alternatives, callbacks, family contact availability, scene timing and transitions into free-roam.
-- [ ] Calculate shortest, representative and longest complete route metrics from current source. Do not add mutually exclusive branches together.
+- [x] Reproduce shortest and longest declared-route metrics from current source; keep mutually exclusive branches separate. A representative-route sample and stateful knowledge-ownership audit remain editorial work.
 - [ ] Add/retain regression tests for every corrected route and important callback.
 
 **Exit criteria:** every normal route reaches a satisfying Sunday close; no route depends on perfect choices; the seven-day story reads cleanly; route metrics are reproducible. Actual playtime remains unclaimed until timed validation is possible on the final device build.
@@ -216,7 +216,7 @@ For story content, "complete" additionally means the central route is coherent, 
 
 1. Reconcile PRs #26 and #1 against current canon, code and the asset-upload hold; do not merge either blindly.
 2. Reconcile the stale Ananya-home and environment-register PRs; decide what is still useful.
-3. Rebuild the Chapter One route metrics from current source and correct the stale tracker/roadmap discrepancy.
+3. Continue the Chapter One route-by-route continuity, knowledge-ownership, dialogue and Kannada-English audit using the verified metrics as a baseline.
 4. Begin the Chapter One editorial finish with a route-by-route continuity and knowledge audit.
 5. In parallel, design a single shared place/room model that can support all six homes and public destinations without duplicating the existing registries.
 
