@@ -18,8 +18,8 @@ type SceneGraph = {
 /**
  * A small, dependency-free ambience sketch made from Web Audio oscillators and
  * filtered noise. These are intentionally synthetic placeholders, not field
- * recordings. Keep their level low; replace them with auditioned local assets
- * when the sound team has approved recordings.
+ * recordings. Outdoor scenes are nature-only: soft leaves/wind and sparse birds.
+ * Never add road, traffic, engine or horn layers.
  */
 export class ProceduralAmbiencePlayer {
   private context: AudioContext | null = null;
@@ -120,16 +120,16 @@ export class ProceduralAmbiencePlayer {
     const channel = noise.getChannelData(0);
     for (let i = 0; i < channel.length; i++) channel[i] = Math.random() * 2 - 1;
 
-    const addNoise = (kind: 'fan' | 'lane' | 'leaves'): void => {
+    const addNoise = (kind: 'fan' | 'leaves'): void => {
       const source = context.createBufferSource();
       source.buffer = noise;
       source.loop = true;
       const filter = context.createBiquadFilter();
       const layerGain = context.createGain();
       filter.type = kind === 'leaves' ? 'highpass' : 'lowpass';
-      filter.frequency.value = kind === 'fan' ? 260 : kind === 'leaves' ? 950 : 520;
+      filter.frequency.value = kind === 'fan' ? 260 : 1150;
       filter.Q.value = 0.45;
-      layerGain.gain.value = kind === 'fan' ? 0.12 : kind === 'leaves' ? 0.035 : 0.065;
+      layerGain.gain.value = kind === 'fan' ? 0.12 : 0.026;
       source.connect(filter);
       filter.connect(layerGain);
       layerGain.connect(gain);
@@ -160,9 +160,19 @@ export class ProceduralAmbiencePlayer {
       sources.push(pulse);
       nodes.push(pulseGain);
     } else {
-      addNoise('lane');
+      // Veranda and lane share a quiet garden-like palette, never a road bed.
       addNoise('leaves');
-      this.scheduleBirdChirp(graph, scene === 'home-veranda' ? 5000 : 8500);
+      const breeze = context.createOscillator();
+      const breezeDepth = context.createGain();
+      breeze.type = 'sine';
+      breeze.frequency.value = 0.075;
+      breezeDepth.gain.value = 0.009;
+      breeze.connect(breezeDepth);
+      breezeDepth.connect(gain.gain);
+      breeze.start();
+      sources.push(breeze);
+      nodes.push(breezeDepth);
+      this.scheduleBirdChirp(graph, scene === 'home-veranda' ? 6500 : 10500);
     }
     return graph;
   }
@@ -191,6 +201,12 @@ export class ProceduralAmbiencePlayer {
         oscillator.stop(start + 0.24);
         graph.sources.push(oscillator);
         graph.nodes.push(envelope);
+        oscillator.addEventListener('ended', () => {
+          graph.sources = graph.sources.filter(source => source !== oscillator);
+          graph.nodes = graph.nodes.filter(node => node !== envelope);
+          try { oscillator.disconnect(); } catch { /* Already disconnected. */ }
+          try { envelope.disconnect(); } catch { /* Already disconnected. */ }
+        }, { once: true });
       } catch {
         // Ignore an individual chirp failure.
       }
