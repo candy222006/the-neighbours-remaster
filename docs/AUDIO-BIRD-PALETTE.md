@@ -61,3 +61,16 @@ All are **candidate-only**. Check the individual source page and licence again b
 
 - Cornell Lab of Ornithology describes the male Indian peafowl's territorial call as a loud, repeated, trumpet-like call: https://www.allaboutbirds.org/guide/Indian_Peafowl/sounds
 - Freesound individual pages are linked in the candidate table; re-check licence metadata at download time.
+
+
+## Runtime timing direction — 27 December 2026
+
+The user approved adding bird ambience even before authentic recordings can be auditioned. The procedural prototype now varies its synthetic placeholder activity by the game's world period:
+
+- **Morning (early through late morning):** sweet, short two-note songbird-like motifs begin after a brief pause and recur at roughly 11–16 seconds, with small timing variation. Keep the overall gain gentle and retain gaps.
+- **Afternoon:** occasional bird motifs roughly every 42–84 seconds.
+- **Evening:** more widely spaced accents roughly every 55–120 seconds.
+- **Night:** very rare soft accents, roughly every 2–4 minutes; no peafowl accent.
+- **Peafowl-like accent:** a deliberately rare, lower descending three-note synthetic placeholder. It is not an authentic peacock call and must be replaced by an approved recording before the game presents it as a real species sound. It is less likely in the morning and occasional in daytime/evening.
+
+The current runtime prototype still synthesizes tones rather than playing real field recordings. Timing is based on in-game period, not the real-world clock. A period change reschedules the next call. Do not create a continuous dense chorus or play peacock calls repeatedly.
