@@ -3,7 +3,7 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Latest main code revision audited:** `f1c0f0521fd27d730b858f2b464d029c31c8828e` (PR #40 shared service-purchase actions merged)  
+**Latest main code revision audited:** `b09801b4bf4bbee978985c537989ee52942a0086` (PR #43 Chapter Two script merged; PR #44 adult character records merged)  
 **Merged PR:** [#31 — Replace placeholder homes with the canonical six-house neighbourhood](https://github.com/candy222006/the-neighbours-remaster/pull/31)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 **Merged PR:** [#37 — Add independent long-term stories for Lakshmi and Nandini](https://github.com/candy222006/the-neighbours-remaster/pull/37)
@@ -12,6 +12,16 @@
 **Merged PR:** [#40 — Make service purchases atomic across wallet and inventory](https://github.com/candy222006/the-neighbours-remaster/pull/40)
 
  > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
+
+## Current handoff override — 26 December 2026 (Chapter Two implementation pass)
+
+- **Latest main:** `b09801b4bf4bbee978985c537989ee52942a0086`. PR #41 campaign architecture, PR #44 adult character records, and PR #43 Chapter Two script/schedule audit are merged. PR #44 verification run #51906539310 passed story validation, TypeScript and production build; PR #43 final-head run #51906672951 passed.
+- **Current work branch:** `story/chapter-two-shared-space`, based on the post-PR-44 main. PR #45 adds `src/story/arcs/shared-space.ts`: a two-stage playable slice on Saturday afternoons in world weeks two and three. It selects only a met, scheduled lead (Ananya, Meera or Devika), stores distinct outcomes and runs after existing arc resolvers. PR #45 is open and awaiting CI; its final head is `6c0c7f8675fa44dc77fb20dfe4df886e58401997`.
+- `docs/CHAPTER-2-SCRIPT.md` is merged and remains a script draft, not a complete playable chapter. The first shared-space slice is implemented on PR #45 but not yet merged; Deepa/Kiran household scenes, Isha/Kabir/Rohan/Tara follow-ups, Sandeep/Kavitha arcs, the chapter date-boundary close and full route audits remain outstanding. PR #44 added Kiran, Deepa, Sandeep and Kavitha to CharacterKeys, relationship/memory defaults, People and additive version-nine save restoration.
+- PR #41's source-derived Chapter One audit is authoritative for current metrics: 258 story beats; 23,302 words across all branches; shortest complete route 5,486 words; longest complete route 10,283 words. Do not repeat the older 12,144-word estimate as a measured route.
+- Existing code baseline remains the seven-day Chapter One plus optional arcs, free-roam simulation, save schema v9 and current interaction systems. Manual browser playthrough remains outstanding; no playtime claim is made.
+- **Next action:** finish PR #45 CI and merge only if the full suite passes. Then implement the remaining Chapter Two optional scenes in small tested slices, first using Deepa/Kiran's now-supported character records and later the younger residents. Add a date-boundary chapter transition and test missed-thread routes. Preserve existing arc priority, save schema v9, and the asset hold; Android packaging remains deferred. Asset-upload hold remains active; Android packaging remains deferred.
+- PR #26 remains open and stale/incompatible; do not merge it as-is. PR #1 remains under the asset hold and must not be inspected. 
 
 ## Current handoff override — 26 December 2026
 
