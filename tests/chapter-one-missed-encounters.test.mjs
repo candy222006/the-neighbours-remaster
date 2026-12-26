@@ -352,3 +352,14 @@ test('Sunday Meera visit choice matches the studio scene and Friday notebook lab
   assert.match(chapterOneStory['friday-personal-notebook'].text, /people I have encountered/i);
   assert.doesNotMatch(chapterOneStory['friday-personal-notebook'].text, /names I have learned: the shopkeeper/i);
 });
+
+
+test('Ananya’s lane WhatsApp group requires Candy to accept the invitation', () => {
+  const invite = chapterOneStory['tuesday-ananya-task'];
+  assert.equal(invite.choices.length, 2);
+  assert.equal(invite.choices[0].next, 'tuesday-ananya-group-joined');
+  assert.ok(invite.choices[0].effects?.some(effect => effect.flag === 'joined-lane-group'));
+  assert.equal(invite.choices[1].next, 'tuesday-end');
+  assert.ok(!invite.choices[1].effects?.some(effect => effect.flag === 'joined-lane-group'));
+  assert.match(chapterOneStory['tuesday-ananya-group-joined'].text, /Ananya has added me to the lane group/i);
+});
