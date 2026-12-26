@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (seven-day screenplay crosswalk complete)
+## Latest editorial update — 26 December 2026 (Srinivasa dialogue voice pass)
+
+Open PR #117 makes a focused Week One voice adjustment in `src/story/chapter-1.ts`: repeated polished aphorisms in Srinivasa's Monday, Tuesday, Wednesday, Thursday, Saturday and Sunday dialogue are replaced with more specific, conversational observations about the lane, tea stalls, household repairs, mangoes and the watering rota. Stronger family-memory lines remain. A regression test in `tests/chapter-one-voice.test.mjs` guards the new lines and the old repeated maxims. No scene order, choices, flags, schedules, relationships or save data changed. PR #117 is open and awaiting CI. PR #116 completed the Monday–Sunday screenplay crosswalk; exact PR-head and post-merge main CI passed 265 tests. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (seven-day screenplay crosswalk complete)
 
 Merged PRs #109–#115 now provide a scene-by-scene route crosswalk for Monday through Sunday in `docs/CHAPTER-1-SCRIPT.md`. A static reference audit checked the crosswalks against all 263 current runtime scene keys and flag definitions; no unresolved scene/flag references were found. This is documentation-reference validation, not line-by-line dialogue certification or playtesting.
 
