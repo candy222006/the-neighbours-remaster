@@ -1048,7 +1048,7 @@ export const chapterOneStory: Story = {
     background: 'veranda',
     day: 'SATURDAY',
     period: 'AFTERNOON',
-    next: 'saturday-end',
+    next: 'saturday-home-end',
     text: '“ಮೊದಲು ಅಲ್ಲಿ ಕಸ ತುಂಬಿಕೊಂಡಿತ್ತು. ಈಗ ಸ್ವಲ್ಪ ಜಾಗ ಕಾಣುತ್ತಿದೆ.” Ajja describes how the residents moved the stones away from the path before planting anything. One sapling had to be shifted because its roots would have been too close to the drain. “Small things matter. If water cannot escape when it rains, all the nice planting becomes a problem.” He taps the arm of his chair. The corner is not transformed, he says. It is simply easier to walk past without stepping around a pile of leaves.'
   },
   'saturday-home-return-people': {
@@ -1056,7 +1056,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'SATURDAY',
     period: 'AFTERNOON',
-    next: 'saturday-end',
+    next: 'saturday-home-end',
     text: '“ಎಲ್ಲರೂ ಬಂದಿದ್ದರು ಅಂತಲ್ಲ. But enough people came, and the work got shared.” Ajji lists a few ordinary moments: one child kept counting the plants, a neighbour arrived late with a flask, and two people who usually only waved from their gates ended up talking over the same bag of soil. She laughs about a disagreement over where to put a pot. “ಅಂತೂ ಎಲ್ಲರೂ ಒಪ್ಪಿಕೊಂಡರು. Nobody needed to win.”'
   },
   'saturday-home-return-quiet': {
@@ -1065,8 +1065,17 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SATURDAY',
     period: 'AFTERNOON',
-    next: 'saturday-end',
+    next: 'saturday-home-end',
     text: 'I pour the tea into the steel tumbler and let Ajja and Ajji talk around me. Their account drifts from the planting to the price of vegetables, then to whether the rain will hold off tomorrow. I do not have to keep the conversation moving. The biscuits are a little soft from the packet, the tea is still warm, and the veranda feels like a place I know how to spend an afternoon.'
+  },
+  'saturday-home-end': {
+    speaker: 'Narration',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'SATURDAY',
+    period: 'EVENING',
+    next: 'saturday-evening-home',
+    text: 'The afternoon settles around the house. The tea Ajja brought back has left a faint ring on the veranda table, and the packet of biscuits sits open beside it. I can hear a few voices farther down the lane, but I do not feel any need to go out just to prove I was part of the morning. The day has been full enough from here.'
   },
   'saturday-arrival': {
     speaker: 'Narration',
@@ -2415,7 +2424,7 @@ export const chapterOneStory: Story = {
   'saturday-evening-home': {
     speaker: 'Saraswathi', background: 'living-room', day: 'SATURDAY', period: 'EVENING',
     next: 'saturday-evening-home-reflection',
-    text: `The house is quieter than the square. Ajji has kept dinner simple, and Ajja washes the last soil from his hands at the back tap. She asks how the gathering went. We talk about the plants, tools and rota. I add what I noticed earlier in the week; Ajja and Ajji fill in the morning's details. Ajja says a shared space is easy to start and harder to maintain. Ajji asks whether everyone seemed willing to take responsibility. He says nobody promised to do everything, which made the promises more believable. “ಅದು ಮುಖ್ಯ. People should say what they can actually do.” He says the best part often comes after the work, when people talk. From what they describe, there was plenty. He asks whether the gathering made the neighbourhood feel more familiar. I say it has, though I'm still learning where to stand and when to speak. “That is normal. You don't have to know everyone in one day.”`
+    text: `The house is quieter than the square. Ajji has kept dinner simple, and Ajja washes the last soil from his hands at the back tap. They talk about the plants, tools and rota. I add what I noticed earlier in the week; Ajja and Ajji fill in the morning's details. Ajja says a shared space is easy to start and harder to maintain. Ajji asks whether everyone seemed willing to take responsibility. He says nobody promised to do everything, which made the promises more believable. “ಅದು ಮುಖ್ಯ. People should say what they can actually do.” He says the best part often comes after the work, when people talk. From what they describe, there was plenty. He asks whether the morning made the neighbourhood feel more familiar. I say it seems to have, though I'm still learning where I fit. “That is normal. You don't have to know everyone in one day.”`
   },
   'saturday-evening-home-reflection': {
     speaker: 'Saraswathi', background: 'living-room', day: 'SATURDAY', period: 'EVENING',
