@@ -58,8 +58,9 @@ test('legacy settings receive defaults and invalid levels are clamped safely', (
     master: 0.8, music: 0.55, ambience: 0.65, effects: 0.75, muted: false, uiSoundsEnabled: true
   });
   assert.deepEqual(normalizeAudioSettings({ master: 2, music: -1, ambience: 'bad', effects: 0.25, muted: true, uiSoundsEnabled: true }), {
-    master: 1, music: 0, ambience: 0.65, effects: 0.25, muted: true
+    master: 1, music: 0, ambience: 0.65, effects: 0.25, muted: true, uiSoundsEnabled: true
   });
+  assert.equal(normalizeAudioSettings({ uiSoundsEnabled: false }).uiSoundsEnabled, false);
   assert.equal(getEffectiveVolume({ master: 0.5, music: 0.4, ambience: 0.6, effects: 0.8, muted: false }, 'music', 0.5), 0.1);
 });
 
