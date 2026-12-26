@@ -31,7 +31,7 @@ import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
 import { BAKERY_PRODUCTS, getBakeryProduct } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
-import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall } from './world/market';
+import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
 import { CAFE_PRODUCTS, CAFE_SEATS, getCafeProduct } from './world/cafe';
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
@@ -1095,11 +1095,21 @@ function renderMarket(): void {
     name.textContent = product.name;
     const description = document.createElement('p');
     description.textContent = product.description;
+    const remaining = getMarketStockRemaining(product, state.world.dayIndex, state.flags);
+    const stock = document.createElement('p');
+    stock.className = 'market-stock';
+    stock.textContent = remaining === 0 ? 'Sold out for today' : remaining + ' available today';
     const buy = document.createElement('button');
     buy.type = 'button';
     buy.textContent = 'ADD TO BAG · ₹' + product.price;
-    buy.disabled = state.economy.wallet < product.price;
+    buy.disabled = state.economy.wallet < product.price || remaining === 0;
     buy.addEventListener('click', () => {
+      const stockPurchase = recordMarketPurchase(product, state.world.dayIndex, state.flags);
+      if (!stockPurchase.ok) {
+        toast(stockPurchase.reason === 'sold-out' ? 'That stall has sold out of this item today.' : 'That item is unavailable.');
+        renderMarket();
+        return;
+      }
       const purchase = recordExpense(state.economy, product.price, product.name + ' at the morning market', { itemId: product.id });
       if (!purchase.ok) {
         toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
@@ -1107,13 +1117,14 @@ function renderMarket(): void {
         return;
       }
       state.economy = purchase.state;
+      state.flags = stockPurchase.flags;
       state.history.push('Morning market — Bought ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Market purchase · ' + product.name, 'Added ' + product.name + ' to your bag for ₹' + product.price + '.');
       save(true);
       renderMarket();
       toast(product.name + ' added to your bag.');
     });
-    card.append(name, description, buy);
+    card.append(name, description, stock, buy);
     products.append(card);
   }
 }
