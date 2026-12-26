@@ -690,3 +690,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - A follow-up first-meeting audit found Ananya's optional Friday garden encounter did not set met-ananya, despite the player speaking with her. Added enterFlags to that scene so choosing either the work question or the polite goodbye records the meeting.
 - This prevents a Week Two first-meeting fallback from appearing after Candy already met Ananya on Friday. The specific ananya-work-talk flag remains tied only to the work conversation.
 - Added regression coverage in tests/chapter-one-missed-encounters.test.mjs.
+
+
+## Current handoff override — 26 December 2026 (Ananya Friday meeting flag merged)
+
+- **Merged PR #62:** https://github.com/candy222006/the-neighbours-remaster/pull/62
+- **Merge commit:** aca43cd72889961905a6593492273e4dc55d658d.
+- The optional Friday garden encounter now sets met-ananya when entered. If Candy missed Tuesday's first introduction but speaks with Ananya on Friday, the Week Two fallback will not repeat a first meeting.
+- The separate ananya-work-talk flag remains tied only to the work-focused reply; a polite goodbye still records that they met without pretending the deeper conversation happened.
+- Final PR-head verification passed run 51939203984: story/relationship validation, TypeScript and production build. Refresh post-merge main CI before claiming separate post-merge verification.
+- Continue the first-week branch-convergence audit and narrative polish. User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
