@@ -345,12 +345,12 @@ test('Sunday Saturday-contribution callbacks describe the work Candy actually he
 });
 
 
-test('Sunday Meera visit choice matches the studio scene and Friday notebook labels people accurately', () => {
+test('Sunday Meera visit choice matches the studio scene and Friday notebook stays route-neutral', () => {
   const meeraChoice = chapterOneStory['sunday-neighbour-walk'].choices.find(choice => choice.next === 'sunday-meera-personal');
   assert.match(meeraChoice?.label ?? '', /Meera’s studio/i);
   assert.equal(chapterOneStory['sunday-meera-personal'].background, 'meera-studio');
-  assert.match(chapterOneStory['friday-personal-notebook'].text, /people I have encountered/i);
-  assert.doesNotMatch(chapterOneStory['friday-personal-notebook'].text, /names I have learned: the shopkeeper/i);
+  assert.match(chapterOneStory['friday-personal-notebook'].text, /first coffee on the veranda/i);
+  assert.doesNotMatch(chapterOneStory['friday-personal-notebook'].text, /Ananya|Meera|Devika|shopkeeper|tea-stall owner/i);
 });
 
 
@@ -365,10 +365,11 @@ test('Ananya’s lane WhatsApp group requires Candy to accept the invitation', (
 });
 
 
-test('Friday notebook records only moments Candy could have experienced by Friday night', () => {
+test('Friday notebook uses household moments available on every route', () => {
   const notebook = chapterOneStory['friday-personal-notebook'].text;
-  assert.match(notebook, /Devika gathering the papers that slipped from her folder in the market/i);
-  assert.doesNotMatch(notebook, /photograph had permission/i);
+  assert.match(notebook, /first coffee on the veranda/i);
+  assert.match(notebook, /the way the house changes after dinner/i);
+  assert.doesNotMatch(notebook, /papers that slipped from her folder|photograph had permission|Ananya|Meera|Devika/i);
 });
 
 
