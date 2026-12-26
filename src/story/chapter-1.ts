@@ -1870,7 +1870,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: `Ananya checks the labels, then steps back to see how the row of pots looks together. “I know this is a small thing, but I like when a place starts looking cared for without looking arranged for a photograph.” She notices a message from home and smiles. “The children will come later and immediately ask why the plants are not in the exact order they imagined.” She puts the phone away. “They'll move one anyway. I might as well let them choose which.” She puts the phone away and checks the labels again, already expecting the discussion when the children arrive.`,
+    text: `Ananya checks the labels, then steps back to see how the row of pots looks together. “I know this is a small thing, but I like when a place starts looking cared for without looking arranged for a photograph.” She notices a message from home and smiles. “The children will come later and immediately ask why the plants are not in the exact order they imagined.” She puts the phone away. “They'll move one anyway. I might as well let them choose which.” She checks the labels again, already expecting the discussion when the children arrive.`,
     choices: [
       { label: 'Ask which plant she would let them choose.', next: 'saturday-team' },
       { label: 'Tell her the place already looks more welcoming.', next: 'saturday-team' }
@@ -2053,7 +2053,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-tea',
-    text: `“Exactly. A bench that nobody can reach is just an expensive object,” Ananya says. She points towards the turn beside the rain tree. “I want people to be able to sit here without blocking someone who is walking through. And I want the plants to survive without somebody having to become a full-time gardener.” She looks at the layout again, then at the residents. “If we put the bench here, people can sit without getting in the way. Some will use it, some will stand and talk, and some will keep walking. That's fine.” She asks me whether I think the bench should face the lane or the green edge. I tell her I would rather sit where I can see both. “That is an irritatingly reasonable answer,” she says, smiling. “I will have to draw it again.”`
+    text: `Ananya checks the sketch beside the rain tree. “The bench can go here, but leave enough room for people to pass. I don't want anyone squeezing around it.” She looks at the plant boxes. “And let's choose things that can survive a missed watering day. Nobody has time to become a full-time gardener.” She asks me whether I think the bench should face the lane or the green edge. I tell her I would rather sit where I can see both. “That is an irritatingly reasonable answer,” she says, smiling. “I will have to draw it again.”`
   },
 
   'saturday-team-maintenance-meera': {
