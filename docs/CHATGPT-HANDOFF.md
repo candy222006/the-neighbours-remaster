@@ -445,3 +445,29 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Final PR #41 head: `71ddc89f656cddb6354a32b4e7ac88ca35163088`.
 - Final CI run [51865983608](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51865983608) completed successfully: story/relationship validation, TypeScript and production build passed.
 - PR #41 remains a draft and is not merged. The proposal is reviewable; no later chapter is playable yet.
+
+
+## Chapter One focus reset — 26 December 2026
+
+The user has explicitly asked to focus on the existing first chapter rather than move into Chapter Two. Keep Chapter One's Monday–Sunday boundary intact; the long-form campaign proposal in PR #41 is now merged as planning documentation, not an instruction to begin later chapters.
+
+### Current verified repository baseline
+- Main: `db9560503db9444380617f46901fc1c654c3b07d`.
+- PR #41 (long-form campaign proposal and reproducible Chapter One route audit) is merged.
+- Main verification run [51905786478](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51905786478) passed.
+- Chapter One source audit: 258 beats; 23,302 words across all branches; shortest complete route 5,486 words; longest complete route 10,283 words. These are source-derived reading-content measures, not playtime.
+- The tracker’s older 12,000–16,000-word representative-route target is not currently demonstrated by the route audit. Do not add filler to chase the number; first review a representative route and measure actual playthrough pacing.
+
+### Current Chapter One editorial work
+- Draft PR [#42 — Polish Chapter One Kannada-English dialogue](https://github.com/candy222006/the-neighbours-remaster/pull/42), branch `story/chapter-one-dialogue-editorial-pass`.
+- The Chapter One screenplay had 51 parenthetical English translations following Kannada dialogue. The voice guide says these should be exceptional, with context carrying meaning where possible.
+- The pass removes 35 routine translations and retains 16 where choice clarity or practical information benefits from explicit English.
+- A regression test guards that selective ceiling. PR #42 CI run [51906045125](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51906045125) must be refreshed and checked before merge.
+- This is an editorial pass only: no scene order, choice destinations, flags, relationships, canon or save shape changed.
+- Native Kannada fluency still deserves a separate human review; removing parenthetical translations does not prove every phrase is idiomatic.
+
+### Next exact work
+1. Finish reviewing PR #42 and confirm its CI passes.
+2. Continue Chapter One editorial review across all seven days: character voice, scene rhythm, route coherence, callback accuracy and meaningful choice consequences. Do not bulk-add scenes before the representative route is reviewed.
+3. Play a representative route and a meaningful alternate route from a clean save when a browser/device playtest environment is available; verify journal, save/load and optional branches. Do not claim manual playtesting until performed.
+4. Keep the asset-upload hold active and do not start Android packaging.
