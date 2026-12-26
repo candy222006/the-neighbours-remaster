@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Amma and Nandini family-arc voice pass)
+## Latest editorial update — 26 December 2026 (complete Amma and Nandini family-arc voice pass)
+
+Merged PR #104 (`76f61d778a48634b958c719dbfa20c4685f84af7`) completes the Kannada-English voice pass across all ten existing Lakshmi/Amma and Nandini multi-week family-call stages in Weeks Two–Six. The six Week Four–Six additions cover Amma's friendship, home-memory and personal-rhythm conversations, and Nandini's busy-week, finished-project and next-step conversations. Regression coverage in `tests/family-arcs.test.mjs` checks all ten stages for Kannada in authored event text or meaningful choice responses. GitHub Actions run #51972131620 passed on exact PR head `7a94aab8b243f8b7573bbd04e8714d4908407fba` (story/relationship validation, TypeScript and production build). Only dialogue and tests changed; stage order, schedules, choices, flags, relationship effects, save data and progression rules are unchanged. The voice guide now includes a dedicated Lakshmi/Amma direction. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Amma and Nandini family-arc voice pass)
 
 Merged PR #103 (`80ab4d3613b43d8ccc709905a1d7975d246e81ad`) adds four contextual Kannada-English moments to the existing Week Two–Three Lakshmi/Amma and Nandini arcs. The additions cover Amma's evening walk and cooking conversations, and Nandini's design-course and room-project conversations. Regression coverage in `tests/family-arcs.test.mjs` checks the actual authored responses for Kannada code points. GitHub Actions run #51971196632 passed on exact PR head `9712fb6d29e9cf3b510958f2fab7bcd55350d296` (story/relationship validation, TypeScript and production build). Only dialogue and tests changed; story stages, schedules, choices, flags, relationship effects and save data are unchanged. Continue reviewing the remaining family-arc stages for natural, character-specific Kannada-English code-switching. Asset-upload hold and Android-packaging deferral remain in force.
 
