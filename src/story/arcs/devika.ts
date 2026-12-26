@@ -199,3 +199,71 @@ export function getDevikaArcEvent(
     choices
   };
 }
+
+
+export function getDevikaChapterTwoEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): DevikaArcEvent | null {
+  const has = (flag: string) => flags.includes(flag);
+  if (
+    week < 2 ||
+    !has('met-devika') ||
+    locationId !== 'devika-home' ||
+    period !== 'EVENING' ||
+    !['TUESDAY', 'THURSDAY'].includes(day) ||
+    has('c2-devika-agreement-complete')
+  ) return null;
+
+  const folderContext = has('returned-devika-folder')
+    ? 'The folder I returned is beside her tablet, but the new agreement is a separate document.'
+    : 'Her tablet is open beside a short list of questions gathered from the residents.';
+  const arcContext = has('devika-arc-plain-language')
+    ? 'The headings follow the plain-language approach she showed me earlier.'
+    : has('devika-arc-organised-questions')
+      ? 'She has arranged the questions by who needs to answer them, not by who speaks loudest.'
+      : has('devika-arc-respected-autonomy')
+        ? 'She has kept the final decisions with the residents, not with herself.'
+        : '';
+  const boundaryWasCrossed = has('devika-arc-crossed-boundary') || has('devika-arc-pressured-decision');
+  const boundaryWasRepaired = boundaryWasCrossed && (
+    has('devika-arc-apologised') || has('devika-arc-accepted-boundary')
+  );
+  const boundaryContext = boundaryWasCrossed && !boundaryWasRepaired
+    ? 'She keeps the conversation formal and asks for a factual read, not a personal opinion.'
+    : boundaryWasRepaired
+      ? 'She is still precise about boundaries, but she turns the tablet towards me and lets me read the paragraph.'
+      : 'She turns the tablet slightly towards me.';
+
+  return {
+    id: 'c2-devika-agreement',
+    character: 'devika',
+    speaker: 'Devika',
+    title: 'Plain language, no trapdoors',
+    locationId: 'devika-home',
+    completeFlag: 'c2-devika-agreement-complete',
+    text: 'Devika has a short draft open on her tablet. Three headings sit above the notes: access, upkeep and decisions. ' +
+      folderContext + ' ' + arcContext + ' ' + boundaryContext +
+      ' She scrolls to the paragraph about contributions. “I do not want a voluntary arrangement to sound compulsory. If someone cannot contribute one month, that needs to be clear without asking them to explain private circumstances.” She taps the next line. “And we should be clear who checks the bench and who calls someone if a stone starts moving. Otherwise the person who notices it becomes responsible for fixing it.”',
+    choices: [
+      {
+        label: 'Keep the exception visible rather than hiding it in a footnote.',
+        response: '“Yes. If the exception matters, it belongs where people will see it. Nobody should have to explain a private difficulty just to use a bench.”',
+        effects: effect({ trust: 1, respect: 1 }, 'Candy asked Devika to keep the exception for residents who cannot contribute visible in the shared-space agreement.', 'c2-devika-clear')
+      },
+      {
+        label: 'Put responsibilities before any question of money.',
+        response: '“Exactly. First who checks the bench, then who calls for help, and only then whether residents choose to share a cost.”',
+        effects: effect({ familiarity: 1, respect: 1 }, 'Candy suggested that the shared-space agreement define responsibilities before discussing contributions.', 'c2-devika-sequence')
+      },
+      {
+        label: 'Keep it short, but do not soften the obligations.',
+        response: '“That is the balance. Short enough to read; clear enough that nobody can mistake what they agreed to.”',
+        effects: effect({ familiarity: 1, respect: 1 }, 'Candy supported a concise agreement that keeps its actual obligations explicit.', 'c2-devika-plain')
+      }
+    ]
+  };
+}

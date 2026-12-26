@@ -1,4 +1,20 @@
-## Current handoff override — 27 December 2026 (Chapter Two Meera photo essay)
+## Current handoff override — 27 December 2026 (Chapter Two Devika agreement)
+
+- **Latest merged main:** `fa2c2a57e91f5d6ed2f613b4982651ffc43fed58`. PR #138, [Add Meera's Chapter Two photo-essay scene](https://github.com/candy222006/the-neighbours-remaster/pull/138), is merged. Exact-head CI #51997302791 and post-merge main CI #51997465695 both passed 312 tests, story/relationship validation, TypeScript and production build.
+- **Earlier Chapter Two work:** PRs #135 (shared-space), #136 (Deepa/Kiran) and #137 (Ajji/callbacks) remain merged; their exact-head and post-merge CI runs passed. Original PR #48 is closed as superseded.
+- **Current branch:** `story/chapter-two-devika-agreement`, based on verified PR #138 main. Fixes Devika's route-dependent schedule and adds `getDevikaChapterTwoEvent` to `src/story/arcs/devika.ts`, with conditional callbacks in the shared-square trial.
+- **Schedule correction:** Devika's tea-stall presence no longer requires `returned-devika-folder`, so the week-two first-meeting recovery can actually appear. Her ordinary market and home schedule now requires `met-devika`, not the folder-return flag. This lets Saturday/Sunday or tea-stall first-meeting routes continue into her later arc.
+- **C2-06 — Devika:** optional Tuesday/Thursday evening scene at `devika-home` from world week two onward, available after any first-meeting route. The draft adapts to whether Candy returned the folder and to earlier boundary/apology choices. It discusses access, upkeep, decisions and voluntary contributions without making Devika responsible for choosing for the residents.
+- **Cross-scene callbacks:** the shared-square trial now reflects Devika's visible exception, responsibility-first sequence or plain-language choice only when the matching `c2-devika-*` flag exists.
+- **Verification:** current branch tests actual schedule presence, first-meeting recovery, later tea/market arc availability without the folder flag, C2-06 route/context recovery, relationship/memory outcomes and integrated resolver priority. Shared-space tests cover all three Devika callbacks. Exact-head CI is pending.
+- **Next:** implement C2-07, Kabir's bridge idea, after reconciling his existing weekend first-meeting and model-building arc so the new scene is a genuine continuation, not a duplicate.
+- **Chapter Two scope:** C2-01/C2-12, C2-02/C2-03, C2-04 and C2-05 are merged; C2-06 is on this branch. C2-07 onward, remaining callbacks and the date-boundary close remain unimplemented. Do not describe the full two-week chapter as playable.
+- **Week One:** PRs #131, #133 and #134 remain merged; the seven-day line-by-line editorial pass is still active.
+- Asset-upload hold remains active. Do not inspect, generate, modify or integrate user character artwork. Android packaging remains the final milestone; do not request an interim playtest.
+
+## Previous handoff update — 27 December 2026 (Chapter Two Meera photo essay)
+
+
 
 - **Latest merged main:** `1815c0eb968a5bfef7924c4074277d1cd142cb84`. PR #137, [Add Ajji's Chapter Two veranda scene and shared-square callbacks](https://github.com/candy222006/the-neighbours-remaster/pull/137), is merged. Exact-head CI #51996446412 and post-merge main CI #51996575653 both passed 307 tests, story/relationship validation, TypeScript and production build.
 - **Earlier Chapter Two work:** PR #135 (shared-space) and PR #136 (Deepa/Kiran) remain merged; their exact-head and post-merge CI runs passed. Original PR #48 is closed as superseded.

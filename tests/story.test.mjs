@@ -410,10 +410,16 @@ test('weekly NPC schedules change by day and period and respect story unlock fla
   assert.deepEqual(night.map(person => person.id), ['ajja', 'ajji']);
   const meera = world.peopleAt('THURSDAY', 'EVENING', 'tea', ['met-meera']);
   assert.equal(meera[0].id, 'meera');
-  const devikaBreak = world.peopleAt('THURSDAY', 'MORNING', 'market', ['returned-devika-folder']);
+  const devikaTeaRecovery = world.peopleAt('WEDNESDAY', 'EVENING', 'tea', []);
+  assert.ok(devikaTeaRecovery.some(person => person.id === 'devika'));
+  const devikaBreak = world.peopleAt('THURSDAY', 'MORNING', 'market', ['met-devika']);
   const devikaAtMarket = devikaBreak.find(person => person.id === 'devika');
   assert.ok(devikaAtMarket);
   assert.equal(devikaAtMarket.status, 'around');
+  assert.equal(world.peopleAt('THURSDAY', 'MORNING', 'market', ['returned-devika-folder']).some(person => person.id === 'devika'), false);
+  const devikaHome = world.peopleAt('TUESDAY', 'EVENING', 'devika-home', ['met-devika']);
+  assert.ok(devikaHome.some(person => person.id === 'devika'));
+  assert.deepEqual(world.peopleAt('TUESDAY', 'EVENING', 'devika-home', []), []);
   const devika = world.peopleAt('SATURDAY', 'MORNING', 'square', ['met-devika']);
   assert.equal(devika[0].id, 'devika');
   assert.deepEqual(world.peopleAt('SATURDAY', 'MORNING', 'square', []), []);

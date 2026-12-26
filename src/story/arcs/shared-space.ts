@@ -120,7 +120,10 @@ function trialText(flags: string[]): string {
     has(flags, 'c2-ajji-small') ? 'Ajji has offered a small contribution and kept the plan modest.' : '',
     has(flags, 'c2-meera-route-order') ? 'Meera has arranged the prints as a route through the spaces people use, without turning it into a guided walk.' : '',
     has(flags, 'c2-meera-quiet-first') ? 'Meera is opening the sequence with a quiet frame, giving people time to look before telling them what to notice.' : '',
-    has(flags, 'c2-meera-light-order') ? 'Meera is grouping the prints by changing light rather than by location.' : ''
+    has(flags, 'c2-meera-light-order') ? 'Meera is grouping the prints by changing light rather than by location.' : '',
+    has(flags, 'c2-devika-clear') ? 'Devika’s draft keeps the exception for anyone unable to contribute in the main text, not in a footnote.' : '',
+    has(flags, 'c2-devika-sequence') ? 'The agreement sets out who checks and calls for repairs before it mentions shared costs.' : '',
+    has(flags, 'c2-devika-plain') ? 'The agreement is short without hiding whether contributions are voluntary or what people agree to.' : ''
   ].filter(Boolean).join(' ');
 
   const lead = leadFor(flags) ?? 'ananya';
