@@ -1,6 +1,6 @@
 # Chapter Two — The Shape of Ordinary Days
 
-**Status:** Script draft for production review; not yet playable and not locked canon.  
+**Status:** Script draft for production review; partially implemented and not locked canon. The shared-space opening/trial and two optional Shetty-household scenes now have runtime implementations; the remaining chapter scenes and date-boundary close are still script-only.  
 **Campaign window:** Monday 15 June–Sunday 28 June 2026.  
 **Perspective:** First-person Candy POV.  
 **Primary thread:** Residents negotiate a practical, sustainable way to care for the shared square and green path.  
@@ -9,6 +9,20 @@
 This chapter is deliberately quieter than an arrival story. It should not manufacture a crisis to justify another two weeks. The change is that Candy now recognises routines, people recognise him, and residents begin making plans in front of him without making him the centre of those plans.
 
 The chapter is a two-week slice, not a promise of two weeks packed with mandatory dialogue. The player should be able to spend days at home, visit one person repeatedly, follow a single thread, or miss several scenes and still reach a coherent ending.
+
+---
+
+## Runtime implementation status — 27 December 2026
+
+The script remains the content plan; runtime code is authoritative where its exact wording, timing or route differs.
+
+- **C2-01 — A place people use differently:** implemented as the week-two Saturday-afternoon shared-square opening in `src/story/arcs/shared-space.ts`. The lead is selected only from Ananya, Meera or Devika after Candy has met them and they are scheduled around. Devika's general first-meeting flag covers the Saturday/Sunday recovery routes; the returned-folder detail remains conditional.
+- **C2-12 — A week on the ground:** implemented as the second shared-square stage in week three or later, after the opening choice. The four outcomes remain distinct and reversible; the event does not make Candy responsible for the residents' decision.
+- **C2-02 — What the shade is for:** implemented on the current branch as an optional Deepa scene at the Shetty home in a morning from world week two onward. If missed, it remains available on later mornings.
+- **C2-03 — A repair is not a rota:** implemented on the current branch as an optional Kiran scene at the Shetty home on Monday, Wednesday or Friday evening from world week two onward. It distinguishes a neighbourly visual check from professional inspection or a promised repair.
+- **Still script-only:** C2-04 onward, including Ajji's small plant exchange, Meera's photo-essay scene, Devika's agreement scene, the younger residents' scenes, the optional callbacks and the date-boundary chapter close. The full two-week chapter is not yet playable.
+
+The Chapter Two scenes are optional and recoverable at the next authored schedule window. They do not add romance routes for Isha or Tara, and they do not replace the independent family and grandparent arcs.
 
 ---
 

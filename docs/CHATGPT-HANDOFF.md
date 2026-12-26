@@ -1,4 +1,19 @@
-## Current handoff override — 27 December 2026 (Chapter Two shared-space slice)
+## Current handoff override — 27 December 2026 (Chapter Two Shetty household scenes)
+
+- **Latest merged main:** `d536c313890b1dc36122ad9517a4de4c7600fd91`. PR #135, [Add route-aware Chapter Two shared-space story](https://github.com/candy222006/the-neighbours-remaster/pull/135), is merged. Exact-head CI #51994032852 and post-merge main CI #51994191989 both passed 294 tests, story/relationship validation, TypeScript and production build.
+- **Superseded PR:** original PR #48 is closed as superseded; do not reopen or merge its stale branch.
+- **Current branch:** `story/chapter-two-shetty-household`, based on the verified PR #135 merge. Adds `src/story/arcs/shetty-household.ts` and `tests/chapter-two-shetty-household.test.mjs`, then registers the events after existing arc priorities in `src/story/arcs/index.ts`.
+- **C2-02 — Deepa:** optional morning scene at `shetty-home` from world week two onward. Her existing schedule has her around every morning. Choices explore changing light/plant care, children's use of shared space, or leaving useful open space. Missed scenes remain available on later mornings.
+- **C2-03 — Kiran:** optional Monday/Wednesday/Friday evening scene at `shetty-home` from world week two onward, matching his existing schedule. Choices distinguish safe observation, a bounded neighbourly look and residents deciding the layout before paying for work. The dialogue does not claim an inspection or repair occurred.
+- **Verification:** current branch includes tests for both schedules, missed-window recovery, meeting/memory flags, choice outcomes, non-romantic relationship effects and arc-resolver priority. Exact-head CI is pending.
+- **Next:** after this PR, implement C2-04 (Ajji's small plant exchange) without overriding her existing arc, then C2-05 (Meera's photo-essay decision) and C2-06 (Devika's plain-language agreement). Keep all optional and preserve who knows what.
+- **Chapter Two scope:** C2-01 and C2-12 shared-space stages are merged; C2-02 and C2-03 are on this branch. C2-04 onward, callbacks and the date-boundary close remain unimplemented. Do not describe the full two-week chapter as playable.
+- **Week One:** PRs #131, #133 and #134 remain merged; the seven-day line-by-line editorial pass is still active.
+- Asset-upload hold remains active. Do not inspect, generate, modify or integrate user character artwork. Android packaging remains the final milestone; do not request an interim playtest.
+
+## Previous handoff update — 27 December 2026 (Chapter Two shared-space slice)
+
+
 
 - **Latest main before this work:** `fcd1d58b9916bfa97afd7980d81d2c8f01c9e7a3`; post-merge CI #51992501695 passed.
 - **Open PR #135:** [Add route-aware Chapter Two shared-space story](https://github.com/candy222006/the-neighbours-remaster/pull/135), branch `story/chapter-two-shared-space-latest`, current head `a3f11b87b2825a6392175e0ff02e5ec10f8a104c`. This ports the original shared-space slice from stale PR #48 onto current main. It adds two optional Saturday-afternoon square stages (week 2 opening, week 3 trial), registered after the existing Ananya, Meera, Devika, youth and grandparent arc priorities.
