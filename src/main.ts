@@ -2198,7 +2198,7 @@ function renderTownMap(): void {
   $('#map-current-note').classList.toggle('is-away', selected.id !== current);
   const visitButton = $<HTMLButtonElement>('#visit-location-button');
   const closedNow = selectedOpenNow === false;
-  const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
+  const canVisitStore = state.flags.includes('visited-provision') || state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   const canVisitTeaStall = state.flags.includes('visited-tea-stall');
   const canVisitBakery = state.flags.includes('visited-bakery');
   const canVisitPharmacy = state.flags.includes('visited-pharmacy');
@@ -2401,6 +2401,7 @@ function renderDailyLife(): void {
       state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + result.activity.description);
       recordJournalEntry('activity', result.activity.label, result.activity.description);
       state.world = result.state;
+      if (result.activity.id === 'visit-store' && !state.flags.includes('visited-provision')) state.flags.push('visited-provision');
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
       if (result.activity.id === 'visit-bakery' && !state.flags.includes('visited-bakery')) state.flags.push('visited-bakery');
       if (result.activity.id === 'visit-pharmacy' && !state.flags.includes('visited-pharmacy')) state.flags.push('visited-pharmacy');
