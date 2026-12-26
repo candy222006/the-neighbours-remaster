@@ -76,3 +76,11 @@ test('Sunday neighbour visits can be reached after either the family or solo lak
   assert.ok(destinations.includes('sunday-evening'));
   assert.ok(destinations.includes('sunday-neighbour-walk'));
 });
+
+
+test('the first proper Meera and Devika introductions record meeting flags regardless of the chosen reply', () => {
+  assert.ok(chapterOneStory['wednesday-meera-intro'].enterFlags.includes('met-meera'));
+  assert.ok(chapterOneStory['thursday-devika-intro'].enterFlags.includes('met-devika'));
+  assert.ok(chapterOneStory['wednesday-meera-intro'].choices.every(choice => choice.next));
+  assert.ok(chapterOneStory['thursday-devika-intro'].choices.every(choice => choice.next));
+});
