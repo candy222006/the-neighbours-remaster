@@ -466,3 +466,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Final PR #41 head: `71ddc89f656cddb6354a32b4e7ac88ca35163088`.
 - Final CI run [51865983608](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51865983608) completed successfully: story/relationship validation, TypeScript and production build passed.
 - PR #41 remains a draft and is not merged. The proposal is reviewable; no later chapter is playable yet.
+
+
+## Current handoff override — 26 December 2026 (Relationship-led choice progression)
+
+- **Active implementation branch:** design/relationship-led-choice-progression, based on main 17a31b918c0ad9444fdd6012046cf0335f6b8cfc.
+- **Implemented on branch:** getAvailableChoices no longer filters dialogue options by relationship thresholds. Relationship stats now shape reactions/outcomes and still apply stat, memory and flag effects. Contextual requiresFlag choices remain conditional only when the referenced prior event is necessary for the callback to make sense.
+- Added tests/relationship-led-choices.test.mjs for relationship-threshold visibility, contextual callback flags and retained relationship/memory/flag effects.
+- Added the design policy to docs/GAME-DESIGN.md, a source-derived Chapter One cast/importance audit to docs/CHAPTER-1-SCRIPT.md, and status/acceptance criteria to docs/DEVELOPMENT-ROADMAP.md.
+- Chapter One speaker audit: 13 human speaker roles excluding narration; 10 named characters including Candy (9 named supporting characters), plus 3 unnamed role-based speakers. The Chapter One cast importance breakdown is recorded in the script document.
+- **Not yet merged or CI-verified at this handoff entry.** Run the full verification workflow, inspect the resulting test/build output, then open and merge a PR if green. Manual browser playthrough remains outstanding. Do not claim this is playtested.
+- Existing open PR #48 (Chapter Two shared-space slice) remains separate. Asset-upload hold remains active; do not inspect or integrate uploaded art. Android packaging remains deferred.
