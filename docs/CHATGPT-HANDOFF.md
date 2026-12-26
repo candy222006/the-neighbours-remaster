@@ -705,7 +705,7 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 ## Current handoff override — 26 December 2026 (Sunday family call access)
 
 - Active branch: story/sunday-family-call-access.
-- The Sunday family group video call was previously reachable only from the stay-home morning route. Added clear return-home call choices after the lake outing and after the optional neighbourhood walk, so choosing to go outside does not silently remove the group-call scene.
+- The Sunday family group video call was previously reachable only from the stay-home morning route. Added clear return-home call choices after the lake outing, the optional neighbourhood walk, and each of the three personal neighbour visits, so choosing to go outside or spend time with a neighbour does not silently remove the group-call scene.
 - Each entry route records the same four family participants (Lakshmi, Raghav, Nandini and Arjun). The call remains optional; the player can still choose a quiet evening.
 - Added regression coverage for all three entry routes and their family memory effects.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
