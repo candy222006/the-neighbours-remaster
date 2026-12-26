@@ -1344,7 +1344,8 @@ test('Sunday at home offers three distinct family and quiet-time routes', () => 
   assert.deepEqual(home.choices.slice(0, 3).map(choice => choice.next), expected);
   assert.deepEqual(home.choices.slice(3).map(choice => choice.next), ['sunday-neighbour-walk', 'sunday-family-video-call']);
   for (const id of expected) {
-    assert.equal(story[id].next, 'sunday-evening');
+    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-evening'));
+    assert.ok(story[id].choices.some(choice => choice.next === 'sunday-family-video-call'));
     assert.ok(story[id].text.length > 350, id + ' should be a complete optional scene');
   }
   assert.equal(story['sunday-family-video-call'].next, 'sunday-family-call-nandini');
