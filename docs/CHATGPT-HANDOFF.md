@@ -1,3 +1,14 @@
+## Current handoff override — 27 December 2026 (first home/lane ambience prototype)
+
+- **Branch synchronization:** PR #153's audio branch has been synchronized with latest main. Merge commit `0f8b2c67fca47ce399235946b630c55e4ce962ad` preserved the latest public-place return-visit implementation and docs. Compare against current main showed 63 commits ahead and zero behind at the merge point. PR remains open/draft; no merge into main has occurred.
+- **Latest implementation:** `src/audio/procedural-ambience.ts` adds a dependency-free Web Audio prototype. Grandparents' indoor rooms receive a low fan/room-tone sketch; veranda and residential lane receive restrained filtered road/leaf noise and sparse synthetic chirps. `src/main.ts` routes room navigation, home-modal exit, lane location and app lifecycle into the player. It uses existing master/ambience levels, unlocks only on pointer/key gesture, crossfades scene changes and suspends on backgrounding.
+- **Honest sound boundary:** these are procedural synthetic impressions, not field recordings or geographically authenticated birds/traffic. No recorded ambience/music asset has been downloaded, auditioned, approved or bundled. The AudioManager's recorded-asset manifest remains empty. Do not describe this as a finished or realistic soundscape.
+- **Coverage boundary:** only grandparents' home interior/veranda and the residential lane are routed. Neighbour homes, public businesses, authored time/weather variations, rain surfaces, music and story cues remain future work. No Android WebView/device test or human listening review has occurred.
+- **Tests/verification:** the audio tests now cover deterministic home/lane routing and lifecycle/settings wiring. The latest workflow must be checked at the exact final branch head before claiming CI success. Earlier synced-head CI #52015690114 passed story/relationship validation, TypeScript and production build before the ambience implementation commits.
+- **Next:** inspect exact-head CI; review the ambience routing for scene-exit edge cases; keep the procedural version low-level and clearly labelled. Then compare against human-auditioned CC0 local recordings and replace synthetic layers only after approval. Preserve the user's asset-upload hold and keep PR #153 draft/unmerged.
+
+---
+
 ## Current handoff override — 27 December 2026 (Music & Sound Design)
 
 - **Ownership:** Mira leads Music & Sound Design with creative ownership; Avi retains overall creative direction. Audio work remains separate from story/art work. Do not inspect or modify character/environment artwork while the user's asset-upload hold remains active.
