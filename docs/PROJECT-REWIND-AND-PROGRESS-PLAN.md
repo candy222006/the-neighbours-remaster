@@ -1,7 +1,7 @@
 # Project Rewind and Progress Plan
 
 **Audit date:** 27 December 2026  
-**Repository baseline audited:** `main` at `ae27e3577f2a240da2e5c021b85ca1076efdac10`  
+**Repository baseline audited:** `main` at `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`  
 **Purpose:** Re-establish one trustworthy picture of what THE NEIGHBOURS is, what is actually implemented, what remains, and the order in which to finish it. This document is a status and execution plan, not a replacement canon.
 
 ## 1. Project identity — the thing we are building
@@ -24,12 +24,14 @@ The game is **not** a third-person 3D free-roam game, a chores checklist, a sequ
 
 ### Main and verification
 
-- Audited `main`: `ae27e3577f2a240da2e5c021b85ca1076efdac10`.
+- Audited `main`: `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`.
 - Post-merge main CI after PR #142, run **#52002721824**, passed. PR #145 exact-head CI **#52004587607** passed; post-merge main CI after PR #145, run **#52004810990**, passed.
 - PR #141 (Rohan's Chapter Two scene) exact-head CI **#51999572130** passed and the change is merged.
 - PR #142, documenting the approved Chapter Two duration target, merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI **#52001551476** and post-merge main CI **#52002721824** passed. Its approved 5–6-hour story-only requirement is on `main`.
 - PR #144 (project rewind/progress plan) merged as `fe5d58897a9651369bf94f3f6c98ba13bb4f4c80`; exact-head CI **#52003570926** and post-merge main CI **#52003785801** passed.
-- PR #145 (Sunday callback hub) merged as `ae27e3577f2a240da2e5c021b85ca1076efdac10`; exact-head CI **#52004587607** passed. Post-merge main CI **#52004810990** is still running.
+- PR #145 (Sunday callback hub) merged as `ae27e3577f2a240da2e5c021b85ca1076efdac10`; exact-head CI **#52005138396** passed. Post-merge main CI **#52004810990** is still running.
+- PR #146 (Chapter One metrics and Sunday crosswalk) merged as `4db3ae91ae184752262e61b103966cbb513ad3fa`; exact-head CI **#52005138396** and post-merge main CI **#52005408465** passed.
+- PR #147 (neighbour-home action outcomes) merged as `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`; exact-head CI **#52006209128** passed. Post-merge main CI **#52006445087** is queued at this handoff.
 - PR #26 (Ananya enterable six-room home) was closed as superseded after confirming the current shared home registry already contains Ananya's seven-room enterable home. PR #1 (environment continuity/asset records) remains a draft for selective reconciliation; do not merge it wholesale.
 
 ### Core engine and everyday loop — first versions exist
@@ -120,6 +122,8 @@ For story content, "complete" additionally means the central route is coherent, 
 ### Milestone 2 — Complete the six homes and room-level interaction foundation
 
 **Purpose:** make the neighbourhood's homes feel like real places rather than visit flags or generic room lists.
+
+- [x] First interaction slice: 24 accessible authored hotspot outcomes across the five neighbour homes, unique persistent `home-memory:` flags, visible room-panel feedback and a meaningful knock/talk invitation flow. This is a foundation, not completion of every room or household arc.
 
 - [ ] Audit the existing seven-room Ananya home for connected movement, meaningful interactions and persistent household state; do not reintroduce a duplicate home model.
 - [ ] Complete distinct, character-grounded interiors for Devika, Meera, Shetty and Nayak homes.
@@ -219,6 +223,7 @@ For story content, "complete" additionally means the central route is coherent, 
 
 1. Review draft PR #1 selectively for safe environment-document material; do not treat its historical image inspections or character-art notes as current approval.
 2. Continue the seven-day Chapter One route-by-route continuity and knowledge-ownership audit.
+3. Expand authored room interactions across the six homes and connect persistent `home-memory:` flags to later character callbacks.
 3. Complete the line-by-line dialogue, character-voice and Kannada-English pass.
 4. Design the shared place/room model around the existing registries, then complete meaningful room interactions and persistence.
 5. Complete outstanding clean-save and migrated-save checks for the Lakshmi/Nandini family-call arcs.
