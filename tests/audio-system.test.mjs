@@ -253,9 +253,16 @@ test('procedural ambience routes the grandparents home and gives outdoor scenes 
   assert.match(proceduralSource, /addNoise\('leaves'\)/);
   assert.ok(proceduralSource.includes("if (scene === 'green-path' || scene === 'lakeside') addNoise('water')"));
   assert.match(proceduralSource, /scheduleBirdChirp\(graph/);
-  assert.match(proceduralSource, /private scheduleBirdChirp\(graph: SceneGraph, intervalMs: number\): void \{\s*if \(this\.suspended \|\| this\.disposed\) return;/);
+  assert.match(proceduralSource, /private scheduleBirdChirp\\(graph: SceneGraph\\): void/);
   assert.match(proceduralSource, /oscillator\.addEventListener\('ended'/);
   assert.match(proceduralSource, /graph\.timer = window\.setTimeout\(chirp, delay\)/);
+  assert.match(proceduralSource, /private period: 'morning' \\| 'afternoon' \\| 'evening' \\| 'night'/);
+  assert.match(proceduralSource, /this\\.period === 'morning' \\? 9000/);
+  assert.match(proceduralSource, /this\\.period === 'afternoon' \\? 42000/);
+  assert.match(proceduralSource, /peafowlAccent/);
+  assert.match(proceduralSource, /setPeriod\\(period: string\\)/);
+  assert.match(mainSource, /ambiencePlayer\\.setPeriod\\(period\\)/);
+  assert.match(mainSource, /ambiencePlayer\\.setPeriod\\(currentWorldPeriod\\(state\\.world\\)\\)/);
   assert.match(proceduralSource, /graph\.timer = null/);
   assert.match(mainSource, /ambiencePlayer\.unlockFromUserGesture\(\)/);
   assert.match(mainSource, /ambiencePlayer\.suspend\(\)/);
