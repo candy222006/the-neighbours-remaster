@@ -334,12 +334,12 @@ test('all Chapter One narration stays inside Candy’s first-person perspective'
   for (const [id, beat] of narration) {
     assert.doesNotMatch(
       beat.text,
-      /\\b(?:you|your|yours|yourself)\\b/i,
+      /\b(?:you|your|yours|yourself)\b/i,
       id + ' should not address Candy from an external second-person viewpoint'
     );
     assert.doesNotMatch(
       beat.text,
-      /\\bCandy(?:'s)?\\b/i,
+      /\bCandy(?:'s)?\b/i,
       id + ' should not refer to the first-person narrator by name'
     );
   }
