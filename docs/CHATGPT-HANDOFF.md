@@ -643,3 +643,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - This prevents Week Two recovery introductions from replaying after Candy already met either neighbour.
 - Final PR-head CI passed run 51938287406: story/relationship validation, TypeScript and production build. Refresh post-merge main CI before claiming separate post-merge verification.
 - Continue first-week content polish and continuity review; no interim user playthrough. Asset hold active; Android packaging last.
+
+
+## Current handoff override — 26 December 2026 (Callback path reachability)
+
+- Active branch: story/chapter-one-callback-paths.
+- Added a stronger graph test: each requiresFlag callback must be reachable from at least one authored flag setter path, not merely have a setter somewhere in the source. This checks actual graph ordering and branch connectivity for the contextual callbacks.
+- The existing callback-setter inventory has 21 unique required flags; this test checks each callback's route path after a setter.
+- No story text or routes changed. User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
