@@ -1246,10 +1246,21 @@ function answerPharmacyQuestion(question: string): void {
   };
   const answer = answers[question];
   if (!answer) return;
-  const returnLine = takePublicPlaceReturnCallback('pharmacy', 'pharmacy-' + question, [
-    'Sahana recognises you. “ಮತ್ತೆ ಬಂದಿದ್ದೀರಾ? The household essentials are still on the lower shelf. Take your time comparing the labels.”',
-    '“ಮತ್ತೆ ಬಂದಿದ್ದೀರಾ, good,” Sahana says. “I’ve kept the small first-aid boxes together so they’re easier to find.”'
-  ]);
+  const returnLines: Record<string, string[]> = {
+    'first-aid': [
+      'Sahana recognises you. “ಮತ್ತೆ ಬಂದಿದ್ದೀರಾ? The small first-aid boxes are still together on the lower shelf.”',
+      '“Need the first-aid shelf again? I’ve kept the labels facing forward.”'
+    ],
+    sunscreen: [
+      '“Still comparing sunscreens? The protection level and directions are on the back label,” Sahana says.',
+      '“The sun-care shelf is beside the personal-care items. Have a look at the expiry date too.”'
+    ],
+    thermometer: [
+      '“Looking at thermometers again? The instructions are inside each box,” Sahana says.',
+      '“The household thermometers are still on the lower shelf; check the box for the operating instructions.”'
+    ]
+  };
+  const returnLine = takePublicPlaceReturnCallback('pharmacy', 'pharmacy-' + question, returnLines[question] ?? []);
   const detail = returnLine ? returnLine + ' ' + answer : answer;
   $('#pharmacy-detail-text').textContent = detail;
   const flag = 'pharmacy-question:' + question;
