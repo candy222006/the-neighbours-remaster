@@ -1877,17 +1877,18 @@ test('Chapter One exposes reproducible narrative length and route metrics', () =
   }
 
   const routes = measure('arrival');
+  // Structural graph audit: one-shot negative gates are respected, but positive requiresFlag eligibility is not simulated.
   const metrics = {
     beats: ids.length,
     allBranchWords: totalWords,
-    shortestRouteWords: routes.shortest,
-    longestRouteWords: routes.longest,
-    completeRoutes: String(routes.count)
+    shortestDeclaredPathWords: routes.shortest,
+    longestDeclaredPathWords: routes.longest,
+    declaredGraphPathsIgnoringPositiveFlagGates: String(routes.count)
   };
-  console.log('CHAPTER_ONE_NARRATIVE_METRICS ' + JSON.stringify(metrics));
+  console.log('CHAPTER_ONE_DECLARED_GRAPH_METRICS ' + JSON.stringify(metrics));
   assert.ok(metrics.allBranchWords > 15000, 'Chapter One should retain substantial authored branch content');
-  assert.ok(metrics.longestRouteWords > 10000, 'the longest complete route should remain substantial');
-  assert.ok(metrics.shortestRouteWords > 3000, 'declining optional scenes should still leave a satisfying chapter');
+  assert.ok(metrics.longestDeclaredPathWords > 10000, 'the longest complete route should remain substantial');
+  assert.ok(metrics.shortestDeclaredPathWords > 3000, 'declining optional scenes should still leave a satisfying chapter');
   assert.ok(routes.count > 1n, 'the chapter should preserve meaningful route variation');
 });
 
