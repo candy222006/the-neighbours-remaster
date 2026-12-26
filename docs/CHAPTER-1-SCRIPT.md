@@ -61,7 +61,7 @@ This index maps the first-pass screenplay to the current playable structure. It 
 
 | Day | Runtime structure and current behaviour |
 |---|---|
-| Monday | The compact M01–M05 outline expanded into the playable arrival, gate, family welcome, room, kitchen, veranda and evening conversations. Runtime entry begins at `arrival`; family-memory and household choices are separate optional beats. |
+| Monday | Runtime begins at `arrival` and expands the first-pass M01–M05 into the gate welcome, room, kitchen/coffee, afternoon veranda, evening veranda and dinner. The two optional family-memory conversations set `asked-ajjas-house-memory` and `asked-ajjis-house-changes`, which unlock their matching Sunday callbacks. The first-pass travel choices, family-photo inspection, distant Ananya cameo and Monday gathering-introduction choice are not current runtime beats. See the detailed crosswalk below. |
 | Tuesday | `tuesday-breakfast` offers help, breakfast conversation or leaving a little later; every route still proceeds to the shop. The tea stall is always visited, but Candy may order tea or decline; both choices record the visit, while the regulars' conversation occurs only if he stays. Ananya's garden introduction follows either tea choice, with optional deeper conversation and an opt-in lane WhatsApp invitation. The afternoon homecoming branches to kitchen or veranda. See the detailed crosswalk below. |
 | Wednesday | `wednesday-morning` sends Candy along the green path, through the town square and back to the green path, or to ask Ajja for directions. Meera's first encounter occurs on the path and can be accepted, delayed briefly or missed. The evening Meera-specific recap requires `met-meera`; route-neutral walk and quiet responses remain available otherwise. The later night homecoming uses details shared by the path/square routes and never assumes Candy met Meera. See the detailed crosswalk below. |
 | Thursday | `thursday-morning` offers three ways to prepare for the same market errand; every route reaches the market. Reviewing Ajji's list and asking Ajja for directions are optional. The drizzle/awning choice rejoins the shopping route before the Devika folder encounter. The first meeting happens during the market sequence; the later home conversation about returning the folder is optional. Night-time homecoming has its own kitchen/neighbour follow-ups. See the detailed crosswalk below. |
@@ -74,6 +74,24 @@ This index maps the first-pass screenplay to the current playable structure. It 
 
 
 
+
+
+### Monday scene-by-scene runtime crosswalk — 26 December 2026
+
+The first-pass M01–M05 outline is a compact design sketch. The playable Monday has a longer family arrival sequence, optional household conversations and two distinct veranda conversations.
+
+| First-pass section | Executable runtime | Reconciliation |
+|---|---|---|
+| M01 — The turn into the lane | `arrival` → `gate` → `grandmother` → `warm-reply` or `tease-reply` → `grandfather` → `road-reply` or `traffic-reply`. | The drive and lane arrival are narrated without a player-facing look/time/ask choice. The first interactive choices begin with how Candy greets Ajji and responds to Ajja's question about the journey. |
+| M02 — At the gate | `gate`, `grandmother`, `grandfather` and their reply scenes. | The first-pass welcome is expanded into two short exchanges. Candy can greet Ajji warmly or tease her, then respond to Ajja about the road/traffic. These choices change the tone of the welcome without changing the route. |
+| M03 — The guest room | `inside` → `room` → `settle-room` or `coffee-first` → `arrival-unpack` → `arrival-window`. | The current choice is whether to freshen up before coffee or have coffee first. The room is described through unpacking and noticing its changed details; the first-pass interactive family-photo inspection and `inspected_family_photo` flag are not implemented in this scene. Do not claim Candy inspected or remembered that photograph on Monday. |
+| M04 — First look outside | `arrival-kitchen` → help/rest or the optional grandmother-memory branch; `arrival-coffee-chat` → family/town/quiet or the optional grandfather-memory branch; then `veranda-evening` → town-changes/neighbours/quiet. | The first-pass single veranda conversation is split into an afternoon kitchen/coffee sequence and a separate evening veranda choice. The runtime does not introduce Ananya as a visible figure across the road on Monday. The deeper family-memory branches are optional and set `asked-ajjis-house-changes` or `asked-ajjas-house-memory`; the matching Sunday callback options require those flags. |
+| M05 — Dinner at home | `dinner` → `dinner-full` or `dinner-more` → `day-end`. | Dinner is an ordinary meal exchange about appetite and household habits. The first-pass question about a residents' activity and `heard_about_gathering` flag are not in the Monday runtime. The Saturday activity is encountered later through the Tuesday passing notice and Friday's interactive noticeboard. |
+| End of Monday | `day-end` → Tuesday breakfast. | The runtime closes the day with the house settling and practical care from Ajji, rather than the first-pass generic closing paragraph. The route remains a quiet arrival day; it does not imply Candy has already met neighbours or learned the Saturday plan. |
+
+**Route and continuity guards already present:** `tests/story.test.mjs` checks that the Monday scene graph is reachable and that all Week One transitions remain chronological. The Sunday callback choices in `src/story/chapter-1.ts` require the two Monday family-memory flags, so those specific memories are not surfaced unless the player chose to explore them.
+
+**Remaining reconciliation rule:** The first-pass family-photo inspection, Ananya-at-a-distance cameo and Monday residents' activity discussion are historical design intent, not current Monday runtime. Do not restore them without updating the relevant flags, Sunday callbacks and route tests together.
 
 ### Tuesday scene-by-scene runtime crosswalk — 26 December 2026
 
