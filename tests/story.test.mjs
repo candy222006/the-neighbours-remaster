@@ -1206,9 +1206,14 @@ test('phone messages and contacts unlock from authored story encounters and pers
   assert.match(source, /updatePhoneBadge\(\)/);
   assert.match(source, /function renderPhone\(\): void/);
   assert.match(source, /contact\.flag/);
-  assert.match(storySource, /I’ll add you to the lane WhatsApp group/);
-  assert.match(storySource, /enterFlags: \["joined-lane-group"\]/);
+  assert.match(storySource, /I can add you to the lane WhatsApp group if you want/);
+  assert.doesNotMatch(storySource, /enterFlags: \["joined-lane-group"\]/);
   assert.match(source, /requiresFlag: 'joined-lane-group'/);
+  const invite = chapterOneStory['tuesday-ananya-task'];
+  assert.equal(invite.choices.length, 2);
+  assert.ok(invite.choices[0].effects.some(effect => effect.flag === 'joined-lane-group'));
+  assert.ok(!invite.choices[1].effects?.some(effect => effect.flag === 'joined-lane-group'));
+  assert.equal(chapterOneStory['tuesday-ananya-group-joined'].next, 'tuesday-end');
 });
 
 
