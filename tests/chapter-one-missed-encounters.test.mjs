@@ -296,3 +296,11 @@ test('Tuesday tea-stall recognition remains accurate even when Candy declines a 
   assert.match(callback, /stopped by with Saraswathi’s shopping list/i);
   assert.doesNotMatch(callback, /had one tea with less sugar/i);
 });
+
+
+test('Tuesday homecoming does not claim Candy heard the tea-stall regulars when he declined tea', () => {
+  const recap = chapterOneStory['tuesday-homecoming-veranda'].text;
+  assert.match(recap, /describe the tea stall and the owner recognising the family/i);
+  assert.doesNotMatch(recap, /describe the tea stall and the men arguing/i);
+  assert.match(recap, /The regulars have been arguing about the road for years/i);
+});
