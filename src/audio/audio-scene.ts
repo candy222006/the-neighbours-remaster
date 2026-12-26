@@ -11,13 +11,15 @@ export type AudioSceneContext = {
   period: WorldPeriod;
   weather: WeatherCondition;
   roomId?: HomeRoom['id'];
+  /** Explicitly authored cue only; normal scenes leave music absent. */
+  musicCue?: string | null;
 };
 
 export type AudioScenePlan = {
   /** Stable semantic layer keys; map these to approved local assets in the manifest. */
   ambienceLayers: string[];
   /** Music is opt-in and remains absent unless a scene explicitly authors a cue. */
-  musicCue: null;
+  musicCue: string | null;
 };
 
 const RAIN_WEATHER: readonly WeatherCondition[] = ['drizzle', 'rain', 'showers'];
@@ -54,5 +56,5 @@ export function resolveAudioScene(context: AudioSceneContext): AudioScenePlan {
   const period = periodLayer(context);
   if (weather) ambienceLayers.push(weather);
   if (period) ambienceLayers.push(period);
-  return { ambienceLayers, musicCue: null };
+  return { ambienceLayers, musicCue: context.musicCue ?? null };
 }
