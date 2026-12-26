@@ -1,5 +1,15 @@
 # THE NEIGHBOURS — ChatGPT Project Handoff
 
+
+## Current handoff override — 26 December 2026 (Week One readability pass)
+
+- **Open PR #69:** [Polish Week One dialogue readability and first-person POV](https://github.com/candy222006/the-neighbours-remaster/pull/69), based directly on current main `1c5e1ce5e6acd5b7c1530dcc2fcdd3c4933cf339`. Current branch head: `7e4bc4cbf6ec96de1efae7c7d0b6e8c583c03507`.
+- Corrected the remaining second-person narration slip in `thursday-devika-return`. Reworked Saturday evening's shared family reflection from one 410-word text block into two sequential beats (159 and 164 words), retaining both optional choices and the stay-home/attended continuity.
+- Added regression coverage for the first-person correction, Saturday beat length/sequence and the updated route-continuity assertions. **Verification run #51942678716 passed all 232 tests, TypeScript checking and the production build.**
+- Latest source-derived Chapter One metrics: **259 beats; 23,142 all-branch words; 5,270 shortest-route words; 10,793 longest-route words; 254,931,115,052,630,016,000 complete routes.** These are content metrics, not playtime.
+- **Next task:** continue the seven-day editorial review, focusing on transitions, character-specific voice and alternate-route continuity. Do not start Chapter Two runtime expansion until Week One is sufficiently polished. The user's first playthrough remains reserved for the completed Android build; do not request browser playtesting.
+- Asset-upload hold remains active. Do not inspect or integrate artwork. Android packaging remains deferred until the game and approved assets are ready.
+
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  

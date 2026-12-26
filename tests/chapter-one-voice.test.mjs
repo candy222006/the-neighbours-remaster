@@ -14,6 +14,12 @@ test('Chapter One keeps parenthetical English translations selective', () => {
   assert.ok(translations.length <= 16, 'retain glosses only where they protect choice clarity or essential practical information');
 });
 
+
+test('Devika return scene keeps Candy in first-person narration', () => {
+  assert.match(chapterOneStory['thursday-devika-return'].text, /gives me a brief, appreciative nod/);
+  assert.doesNotMatch(chapterOneStory['thursday-devika-return'].text, /gives you a brief, appreciative nod/);
+});
+
 test('every day of Week One includes natural Kannada in authored dialogue', () => {
   const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
   for (const day of days) {

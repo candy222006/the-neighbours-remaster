@@ -1485,3 +1485,18 @@ After adding the family group-call option after the Sunday kitchen, radio and re
 - **254,931,115,052,630,016,000 complete routes**
 
 These figures were printed by the route-metrics test in CI run 51940093763. The 54-word all-branch increase and larger route count reflect the additional Sunday call choices after home activities. The shortest and longest route word counts are unchanged. These remain authored-content measurements, not measured playtime.
+
+
+## Latest reproducible route audit — 26 December 2026 (Saturday homecoming readability pass)
+
+The Saturday evening family conversation was tightened from one 410-word block into two sequential beats of 159 and 164 words. The edit removes repeated explanation while preserving the stay-home/attended continuity, both optional follow-up choices and all relationship outcomes. The Devika folder-return line was also corrected to retain Candy's first-person perspective.
+
+The automated route-metrics test in CI run 51942678716 reports:
+
+- **259 story beats**
+- **23,142 words across all branches**
+- **5,270 words on the shortest complete route**
+- **10,793 words on the longest complete route**
+- **254,931,115,052,630,016,000 complete routes**
+
+Compared with the previous audit, the added sequential beat increases the beat count by one, while the tightened prose reduces all-branch and complete-route text by 87 words. The complete route count is unchanged. These are authored-content measurements, not measured playtime.
