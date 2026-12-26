@@ -1,7 +1,7 @@
 # Project Rewind and Progress Plan
 
 **Audit date:** 27 December 2026  
-**Repository baseline audited:** `main` at `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`  
+**Repository baseline audited:** `main` at `ae27e3577f2a240da2e5c021b85ca1076efdac10`  
 **Purpose:** Re-establish one trustworthy picture of what THE NEIGHBOURS is, what is actually implemented, what remains, and the order in which to finish it. This document is a status and execution plan, not a replacement canon.
 
 ## 1. Project identity — the thing we are building
