@@ -205,3 +205,18 @@ test('family-call routing sends only Amma and Nandini into their continuing arcs
   assert.equal(family.getFamilyCallArcEvent('personal-call-lakshmi', lakshmiFlags, 2), null);
   assert.equal(family.getFamilyCallArcEvent('personal-call-lakshmi', lakshmiFlags, 3).id, 'lakshmi-arc-w3-recipe');
 });
+
+
+test('every missed Amma and Nandini family-call stage remains catch-up eligible through Week Six', () => {
+  for (const plan of plans) {
+    let flags = [];
+    for (const expectedId of plan.expected) {
+      const event = family.getFamilyCharacterArcEvent(plan.key, flags, 6);
+      assert.ok(event, plan.key + ' should still offer ' + expectedId + ' when earlier calls were missed');
+      assert.equal(event.id, expectedId);
+      flags = [...flags, event.completeFlag];
+    }
+    assert.equal(family.getFamilyCharacterArcEvent(plan.key, flags, 6), null,
+      plan.key + ' should stop offering stages after all five are complete');
+  }
+});

@@ -4,13 +4,13 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (integrated arc-access audit)
+## Latest editorial update — 26 December 2026 (family arc catch-up audit)
 
-Merged PR #123 aligns Ananya's final Week Five selector guard with the completion flag written by the event. The exact-head and post-merge main CI runs #51985082454 and #51985197411 both passed 273 tests, story/relationship validation, TypeScript checking and production build. The focused source scan found one completion-flag mismatch across the current character-arc selectors; that mismatch is fixed.
+Merged PR #124 extends integrated arc-access coverage to the four younger residents and both grandparents. The integrated resolver check exposed a real collision at the Nayak home: Rohan's first-meeting event could take priority over Tara's Friday closing scene. The resolver now checks Tara before Rohan, and regression coverage confirms Tara's close remains available while Rohan is still unmet; Rohan's first meeting remains available on a non-overlapping evening. Exact PR-head CI #51985721190 and post-merge main CI #51985850782 passed 275 tests, story/relationship validation, TypeScript checking and production build.
 
-Open PR #124 extends integrated resolver coverage to all authored youth and grandparent arc stages. The new test exposed a real collision at the Nayak home: Rohan's first-meeting selector was eligible on every evening, so it could take priority over Tara's Friday closing scene. The youth resolver now checks Tara before Rohan, preserving Tara's scheduled close while leaving Rohan's first meeting available on non-overlapping evenings. Regression tests cover both routes with week-six context and low relationship stats. PR #124 is open; use its current head and CI for status.
+Open PR #125 extends the family-arc catch-up audit. It verifies that if all earlier calls are missed, each of Amma's and Nandini's five stages can still be completed in Week Six, and that no stage repeats once all five completion flags are saved. PR #125 is open; use its current head and CI for status.
 
-The two known Ananya/Devika resolver-priority overlaps are covered by merged PR #122 and only delay Devika's stages by one weekly slot. The wider Weeks Two–Six accessibility audit remains incomplete; family-call catch-up, missed-stage recurrence and outcome matrices still need review. Asset-upload hold and Android-packaging deferral remain in force.
+The Weeks Two–Six accessibility audit continues. Family catch-up, principal-character outcome matrices and remaining missed-stage recurrence still need verification; full campaign accessibility is not yet certified. Asset-upload hold and Android-packaging deferral remain in force.
 
 ## Previous editorial update — 26 December 2026 (Srinivasa dialogue voice pass)
 
