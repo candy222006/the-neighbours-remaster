@@ -147,5 +147,9 @@ export function getFamilyCheckIns(dayIndex: number): FamilyCheckIn[] {
       });
     }
   }
-  return messages.sort((a, b) => a.dayIndex - b.dayIndex || (a.character === 'lakshmi' ? -1 : 1));
+  return messages.sort((a, b) => {
+    if (a.dayIndex !== b.dayIndex) return a.dayIndex - b.dayIndex;
+    if (a.character === b.character) return 0;
+    return a.character === 'lakshmi' ? -1 : 1;
+  });
 }
