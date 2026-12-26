@@ -28,6 +28,23 @@ Only nature and quiet household layers are eligible. Freesound may require login
 | Early morning Interior room tone + exterior natural ambience | Possible quiet indoor/post-rain layer with crickets and frogs heard outside; recorded in Karnataka. | [Listen](https://freesound.org/people/seventhsamurai/sounds/644990/) |
 | Ceiling Fan in silent room | Dedicated 30-second fan recording; possible layer under a quieter room bed. | [Listen](https://freesound.org/people/Valerie-Vivegnis/sounds/803447/) |
 
+## Peacock and sweet songbird shortlist — 27 December 2026
+
+This responds to the creative direction: the neighbourhood should have a varied, gentle chorus of attractive bird calls, not a crow-dominated sound bed. Peacock calls should be occasional and naturally distant. A real peacock's territorial call can be loud and trumpet-like, so do not loop it continuously or mix it as a soft chirp.
+
+| Recording | What to listen for | Licence / suitability |
+|---|---|---|
+| [Jungle Morning - Peacock — Chikmagalur, Karnataka](https://freesound.org/people/kajoo/sounds/507152/) | Regional morning ambience with peacock; check whether the call is naturally spaced and whether the rest of the bed is peaceful. | CC0. Strongest regional peacock candidate on paper; 2:03.888, 20.8 MB WAV. |
+| [Bird, Peacock Call](https://freesound.org/people/Kinoton/sounds/688203/) | Isolated male Indian peafowl call. Listen for whether the processed call sounds natural enough and can sit quietly in the distance. | CC0. 5.854 seconds, 1.5 MB WAV. |
+| [Morning Birds in a Quiet Urban Garden](https://freesound.org/people/WhisperingEarth/sounds/798842/) | A short, clean bird-song texture; check for sweet chirps and absence of harsh dominant calls. | CC0. Recorded in Ukraine; generic layer only, not a local recording. 40 seconds, 1.5 MB MP3. |
+| [Birds singing, Dawn chorus — James pond](https://freesound.org/people/SamsterBirdies/sounds/578523/) | Layered chorus with varied pitches and spacing. | CC0 as identified on the source page. Recorded in Washington, USA; generic layer only. 4:01 FLAC, 23.2 MB. |
+
+**Species/character target:** favour gentle, musical calls from bulbuls, tailorbirds, sunbirds, magpie-robins and koels where suitable. Keep crows out of the foreground; if a crow is ever present as incidental distant wildlife, it must not dominate the mix. Do not use Bengaluru recordings: the game's setting is the fictional inland town between Udupi and Mangaluru.
+
+**Commercial-use caution:** several otherwise lovely Kerala bird recordings surfaced under CC BY-NC 4.0 (for example Red-whiskered Bulbul and Indian Scimitar Babbler recordings). Those are not approved for a game that may be distributed commercially. Do not add NC recordings unless the project owner separately confirms a compatible non-commercial-only release and legal review.
+
+No candidate above has been listened to by Mira, downloaded, approved or shipped. A human must audition and approve before any audio is bundled.
+
 ## New peaceful nature candidates — 27 December 2026
 
 All are candidate-only; no file has been downloaded or listened to in-game. They were selected from the source descriptions and published licence information, not from a human audition.
