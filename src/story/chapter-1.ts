@@ -125,7 +125,7 @@ export const chapterOneStory: Story = {
     "day": "MONDAY",
     "period": "AFTERNOON",
     "next": "arrival-kitchen",
-    "text": "I unpack only what I need. The rest can wait. There is a small stack of old books on the lower shelf, most of them Ajja's, and a notebook with a few blank pages left. I recognise the desk lamp but not the little ceramic bowl beside it. When I turn it over, there is a price sticker from a shop I have never heard of. The room is familiar in outline, unfamiliar in its details. Maybe that is what staying somewhere does: it makes you notice all the things a short visit lets you ignore."
+    "text": "I unpack only what I need. The rest can wait. There is a small stack of old books on the lower shelf, most of them Ajja's, and a notebook with a few blank pages left. I recognise the desk lamp but not the little ceramic bowl beside it. When I turn it over, there is a price sticker from a shop I have never heard of. The room is familiar in outline, unfamiliar in its details. Maybe that is what staying somewhere does: it makes me notice all the things a short visit lets me ignore."
   },
   "arrival-kitchen": {
     "speaker": "Saraswathi",
