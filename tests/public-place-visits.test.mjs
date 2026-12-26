@@ -92,4 +92,7 @@ test('shopkeepers and vendors have contextual return dialogue for repeat visits'
   assert.match(main, /takePublicPlaceReturnCallback\('pharmacy', 'pharmacy-' \+ question/);
   assert.match(main, /takePublicPlaceReturnCallback\('cafe', 'cafe-nikhil'/);
   assert.match(main, /recordJournalEntry\('people', 'A familiar word with /);
+  for (const phrase of ['ಮತ್ತೆ ಬಂದಿಯಾ?', 'ಇವತ್ತು tomatoes ಚೆನ್ನಾಗಿವೆ', 'ಇವತ್ತು ಹಸಿ ಮೆಣಸಿನಕಾಯಿ ಸ್ವಲ್ಪ ಖಾರ ಇದೆ', 'ಮತ್ತೆ coffee ಬೇಕಾ?', 'ಮತ್ತೆ ಬಂದಿದ್ದೀರಾ?']) {
+    assert.ok(main.includes(phrase), 'missing natural vendor code-switch: ' + phrase);
+  }
 });
