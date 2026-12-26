@@ -245,6 +245,8 @@ test('procedural ambience routes the grandparents home and gives outdoor scenes 
   assert.equal(resolveHomeAmbienceScene('bedroom'), 'home-interior');
   assert.equal(resolveHomeAmbienceScene('veranda'), 'home-veranda');
   assert.equal(resolveLocationAmbienceScene('lane'), 'residential-lane');
+  assert.equal(resolveLocationAmbienceScene('green-path'), 'green-path');
+  assert.equal(resolveLocationAmbienceScene('lake'), 'lakeside');
   assert.equal(resolveLocationAmbienceScene('market'), null);
   assert.match(proceduralSource, /These are intentionally synthetic placeholders/);
   assert.doesNotMatch(proceduralSource, /road|traffic|vehicle|horn/i);
