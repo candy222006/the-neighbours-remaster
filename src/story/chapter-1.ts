@@ -386,11 +386,11 @@ export const chapterOneStory: Story = {
   },
   "wednesday-evening-detail": {
     speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
-    text: "He listens while I describe the path and the square. “ಅಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಜಾಸ್ತಿ ಇರುತ್ತಾರೆ. Evening ಹೊತ್ತಿಗೆ ಮಕ್ಕಳು ಆಟ ಆಡ್ತಾರೆ.” I mention the photographer. “ಮೀರಾ ಇರಬೇಕು. ಅವಳು ಬೆಳಕನ್ನೇ ಹಿಂಬಾಲಿಸುತ್ತಾಳೆ,” he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. “ಅದು ಒಳ್ಳೆಯದು. ಮೊದಲ ದಿನವೇ ಎಲ್ಲವನ್ನೂ ತಿಳ್ಕೊಳ್ಳಬೇಕಿಲ್ಲ.” He returns to his newspaper, then asks whether I found the bakery. I tell him I did, though I am not sure I would recognise the entrance again. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
+    text: "He listens while I describe the walk and the route back towards the main road. “ಅಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಜಾಸ್ತಿ ಇರುತ್ತಾರೆ. Evening ಹೊತ್ತಿಗೆ ಮಕ್ಕಳು ಆಟ ಆಡ್ತಾರೆ.” I mention the photographer. “ಮೀರಾ ಇರಬೇಕು. ಅವಳು ಬೆಳಕನ್ನೇ ಹಿಂಬಾಲಿಸುತ್ತಾಳೆ,” he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. “ಅದು ಒಳ್ಳೆಯದು. ಮೊದಲ ದಿನವೇ ಎಲ್ಲವನ್ನೂ ತಿಳ್ಕೊಳ್ಳಬೇಕಿಲ್ಲ.” He returns to his newspaper, then asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
   },
   "wednesday-evening-places": {
     speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-end",
-    text: "He listens while I describe the watercourse, the path and the small square. “ಅಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಜಾಸ್ತಿ ಇರುತ್ತಾರೆ. Evening ಹೊತ್ತಿಗೆ ಮಕ್ಕಳು ಆಟ ಆಡ್ತಾರೆ.” He says the green path is useful because it gives people somewhere to walk without having to go all the way to the main road. Then he asks whether I found the bakery. I tell him I did, though I am not sure I would recognise the entrance again. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
+    text: "He listens while I describe the watercourse, the path and the route back towards the main road. “ಅಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಜಾಸ್ತಿ ಇರುತ್ತಾರೆ. Evening ಹೊತ್ತಿಗೆ ಮಕ್ಕಳು ಆಟ ಆಡ್ತಾರೆ.” He says the green path is useful because it gives people somewhere to walk without having to go all the way to the main road. Then he asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
   },
   "wednesday-evening-quiet-extra": {
     speaker: "Saraswathi", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-quiet",
@@ -614,7 +614,7 @@ export const chapterOneStory: Story = {
     text: 'ಇವತ್ತು ಹೊರಗೆ ಹೋಗಿದ್ದೆಯಾ? ಏನಾದರೂ ಹೊಸದಾಗಿ ನೋಡಿದಿಯಾ?',
     choices: [
       { label: 'Tell him about the photographer near the hedge.', next: 'wednesday-evening-detail', requiresFlag: 'met-meera' },
-      { label: 'Tell him about the path and square.', next: 'wednesday-evening-places' },
+      { label: 'Tell him about the walk.', next: 'wednesday-evening-places' },
       { label: 'Keep the answer general.', next: 'wednesday-evening-quiet-extra' }
     ]
   },
