@@ -15,7 +15,7 @@ Open PR #135 ports the first shared-space thread from stale PR #48 onto the curr
 
 The port fixes a missed-meeting continuity issue: Devika's Saturday square presence now follows the general `met-devika` flag, not only the Thursday folder-return route. Her folder detail remains conditional on that specific event. Ananya, Meera and Devika have distinct lead dialogue; the opening is neutral about whether Candy has visited the square before; Meera's later photograph callback is established in the opening; and the observer choice does not imply Candy left the conversation. Tests cover meeting recovery, presence, lead voice, stage progression, outcome effects and arc priority.
 
-CI run #51993706811 passed 292 tests, story/relationship validation, TypeScript and production build on the preceding source/test revision. The final PR head was still queued for verification at this update. The full two-week Chapter Two remains unimplemented; the shared-space thread is only its first playable slice. Original PR #48 is stale and must not be merged as-is.
+Exact source/test head `a3f11b87b2825a6392175e0ff02e5ec10f8a104c` passed CI #51993840610: 294 tests, story/relationship validation, TypeScript and production build. The current PR head adds only handoff/roadmap documentation on top and is awaiting its own exact-head CI. The full two-week Chapter Two remains unimplemented; the shared-space thread is only its first playable slice. Original PR #48 is stale and must not be merged as-is.
 
 ## Previous editorial update — 26 December 2026 (principal arc recovery complete)
 
