@@ -3908,13 +3908,13 @@ document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) =>
   if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
 }));
 document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
-  if (event.target === modal) { if (modal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit(); modal.hidden = true; if (modal.id === 'interaction-modal') restoreInspectionTarget(); }
+  if (event.target === modal) { if (modal.id === 'home-exploration-modal') { if (activeNeighbourVisit) leaveNeighbourHomeVisit(); else ambiencePlayer.setScene(null); } modal.hidden = true; if (modal.id === 'interaction-modal') restoreInspectionTarget(); }
 }));
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && activeCutscene) { activeCutscene.skip(); return; }
   if (event.key === 'Escape') {
     const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
-    if (openModal) { if (openModal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit(); openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
+    if (openModal) { if (openModal.id === 'home-exploration-modal') { if (activeNeighbourVisit) leaveNeighbourHomeVisit(); else ambiencePlayer.setScene(null); } openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
     else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
       if (isTyping) finishDialogueText();
       $('#menu-modal').hidden = false;
