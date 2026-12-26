@@ -933,7 +933,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'FRIDAY',
     period: 'NIGHT',
-    text: 'Friday ends without anything especially remarkable happening. A little reading, a walk, a few household jobs. Still, the week feels less like a visit and more like a routine I am beginning to understand.',
+    text: 'Friday ends without anything especially remarkable happening. The day has settled into the ordinary rhythm of the house and the neighbourhood. Still, the week feels less like a visit and more like a routine I am beginning to understand.',
     choices: [
       { label: 'Call home before the night gets too late.', next: 'friday-call-home' },
       { label: 'Keep the evening to yourself and get some rest.', next: 'friday-personal-evening' }
