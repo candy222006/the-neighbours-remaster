@@ -1883,6 +1883,12 @@ export const chapterOneStory: Story = {
       { label: 'Ask whether she gets to keep any of the finished school projects.', next: 'sunday-evening', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Candy shared an unhurried Sunday moment with Ananya and her family.' }] },
       { label: 'Tell her you should let her enjoy the rest of the afternoon.', next: 'sunday-evening', effects: [{ character: 'ananya', changes: { respect: 1 }, memory: 'Candy let Ananya enjoy a quiet family afternoon without extending the visit.' }] },
       { label: 'Ask whether she still makes time for the small crafts she used to enjoy.', next: 'sunday-ananya-hobby' }
+      { label: 'Head home and join the family group call.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
     ]
   },
 
@@ -1896,6 +1902,12 @@ export const chapterOneStory: Story = {
       { label: 'Choose the photograph that feels most like the neighbourhood.', next: 'sunday-evening', effects: [{ character: 'meera', changes: { familiarity: 1, trust: 1 }, memory: 'Candy helped Meera choose a photograph for her personal neighbourhood series.' }] },
       { label: 'Tell her you like the pictures but leave the final choice to her.', next: 'sunday-evening', effects: [{ character: 'meera', changes: { respect: 1 }, memory: 'Candy appreciated Meera’s work without taking ownership of her creative decision.' }] },
       { label: 'Ask whether she keeps photographs she never plans to show anyone.', next: 'sunday-meera-private-archive' }
+      { label: 'Head home and join the family group call.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
     ]
   },
 
@@ -1909,6 +1921,12 @@ export const chapterOneStory: Story = {
       { label: 'Ask what she is reading, then let her return to it.', next: 'sunday-evening', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Candy shared a quiet Sunday tea break with Devika outside their usual practical conversations.' }] },
       { label: 'Wish her a peaceful afternoon and leave her to read.', next: 'sunday-evening', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy respected Devika’s quiet time and did not turn it into another appointment.' }] },
       { label: 'Ask what she is reading, and why she chose it.', next: 'sunday-devika-reading' }
+      { label: 'Head home and join the family group call.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
     ]
   },
 
