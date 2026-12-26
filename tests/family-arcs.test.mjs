@@ -80,11 +80,23 @@ test('Amma and Nandini use natural Kannada in their longer family-call arcs', ()
   const lakshmiRecipe = family.getFamilyCharacterArcEvent('lakshmi', ['lakshmi-arc-1-complete'], 3);
   const nandiniCourse = family.getFamilyCharacterArcEvent('nandini', [], 2);
   const nandiniProject = family.getFamilyCharacterArcEvent('nandini', ['nandini-arc-1-complete'], 3);
+  const lakshmiFriendship = family.getFamilyCharacterArcEvent('lakshmi', ['lakshmi-arc-1-complete', 'lakshmi-arc-2-complete'], 4);
+  const lakshmiMemory = family.getFamilyCharacterArcEvent('lakshmi', ['lakshmi-arc-1-complete', 'lakshmi-arc-2-complete', 'lakshmi-arc-3-complete'], 5);
+  const lakshmiRhythm = family.getFamilyCharacterArcEvent('lakshmi', ['lakshmi-arc-1-complete', 'lakshmi-arc-2-complete', 'lakshmi-arc-3-complete', 'lakshmi-arc-4-complete'], 6);
+  const nandiniTime = family.getFamilyCharacterArcEvent('nandini', ['nandini-arc-1-complete', 'nandini-arc-2-complete'], 4);
+  const nandiniFinish = family.getFamilyCharacterArcEvent('nandini', ['nandini-arc-1-complete', 'nandini-arc-2-complete', 'nandini-arc-3-complete'], 5);
+  const nandiniNext = family.getFamilyCharacterArcEvent('nandini', ['nandini-arc-1-complete', 'nandini-arc-2-complete', 'nandini-arc-3-complete', 'nandini-arc-4-complete'], 6);
 
   assert.ok(hasKannada(lakshmiWalk.choices[0].response), 'Amma’s walking conversation should code-switch naturally');
   assert.ok(hasKannada(lakshmiRecipe.text), 'Amma’s cooking conversation should include her familiar Kannada');
   assert.ok(hasKannada(nandiniCourse.text), 'Nandini’s course conversation should retain sibling-level code-switching');
   assert.ok(hasKannada(nandiniProject.choices[0].response), 'Nandini’s room-project response should sound like her everyday voice');
+  assert.ok(hasKannada(lakshmiFriendship.choices[0].response), 'Amma’s friendship conversation should retain familiar spoken Kannada');
+  assert.ok(hasKannada(lakshmiMemory.choices[0].response), 'Amma’s home-memory conversation should include a natural family phrase');
+  assert.ok(hasKannada(lakshmiRhythm.choices[0].response), 'Amma’s final arc stage should preserve her everyday voice');
+  assert.ok(hasKannada(nandiniTime.choices[0].response), 'Nandini’s busy-week conversation should sound like sibling speech');
+  assert.ok(hasKannada(nandiniFinish.choices[1].response), 'Nandini’s finished-project conversation should retain her natural register');
+  assert.ok(hasKannada(nandiniNext.choices[1].response), 'Nandini’s final arc stage should preserve her own voice');
 });
 
 test('family arc openings remain understandable when optional Week One calls are skipped', () => {
