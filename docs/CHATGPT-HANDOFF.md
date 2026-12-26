@@ -1,13 +1,14 @@
-## Current handoff override — 26 December 2026 (principal outcome matrix)
+## Current handoff override — 26 December 2026 (principal arc recovery audit)
 
-- **Open PR #127:** adds table-driven final-outcome coverage for every Ananya outcome condition, including both careful-distance paths and both cordial paths; Meera's five endings (warm familiarity, creative collaborator, trusted friend, repaired boundary and cordial distance) are also covered. Devika's four endings are already covered by merged PR #126.
-- **Merged PR #126:** [Cover all four Devika arc ending outcomes](https://github.com/candy222006/the-neighbours-remaster/pull/126), merge commit `b0574babd60178c2e627f9fe0c6a7c90df283b5f`. Exact PR-head CI #51986316305 and post-merge main CI #51986428911 both passed 276 tests, story/relationship validation, TypeScript checking and production build.
-- **Merged PR #125:** [Verify full Week Six catch-up for Amma and Nandini arcs](https://github.com/candy222006/the-neighbours-remaster/pull/125), merge commit `fce0fa50d042d80cc75289befbedb7e9896d5dc6`; exact PR-head CI #51986019539 and post-merge main CI #51986130381 both passed 276 tests. All five stages of both family-call arcs remain catch-up eligible in Week Six.
+- **Open PR #128:** extends integrated resolver coverage to every stage of Ananya, Meera and Devika's principal-neighbour arcs in Week Six, with low relationship stats and the other two principal arcs marked complete. This checks that a missed stage remains available at its authored recurring slot, not just in its original week. Current head/CI status is on the PR.
+- **Merged PR #127:** [Cover Ananya and Meera's final outcome matrices](https://github.com/candy222006/the-neighbours-remaster/pull/127), merge commit `696631ff934cd6e96e12bc4e8769ad565c7a05b3`. Exact PR-head CI #51987028964 and post-merge main CI #51987157975 both passed 278 tests, story/relationship validation, TypeScript checking and production build. Ananya's outcome conditions and all five Meera endings are now covered.
+- **Merged PR #126:** Devika's four ending outcomes, merge commit `b0574babd60178c2e627f9fe0c6a7c90df283b5f`; exact PR-head and post-merge main CI #51986316305 and #51986428911 passed 276 tests.
+- **Merged PR #125:** Week Six catch-up for all five stages of Amma and Nandini's family-call arcs, merge commit `fce0fa50d042d80cc75289befbedb7e9896d5dc6`; exact-head and post-merge CI passed 276 tests.
 - **Merged PR #124:** integrated youth/grandparent resolver access and Tara/Rohan priority fix, merge commit `82c6c5c97ccf996c5f79269cd2c36accbf6e9fc6`; exact-head and post-merge CI passed 275 tests.
 - **Merged PR #123:** Ananya final-stage completion flag fix, merge commit `50e5cc6ac8c3a8eacb6c5a0f78555bf5fa61a957`; exact-head and post-merge CI passed 273 tests.
 - **Merged PRs #117–#121:** focused voice passes for Srinivasa, Saraswathi, Meera, Ananya and Devika; exact-head and post-merge checks passed 266–270 tests.
 - **Current narrative metrics:** 263 beats; 23,433 all-branch words; 5,415 shortest-route words; 10,865 longest-route words.
-- **Next:** finish Ananya/Meera outcome matrix, then review the youth and grandparent ending branches and remaining campaign-level outcome consequences. Full Weeks Two–Six accessibility certification remains incomplete.
+- **Next:** finish integrated principal-arc Week Six recovery checks, then review the remaining family, youth and grandparent outcome consequences. Full Weeks Two–Six accessibility certification remains incomplete.
 - Asset-upload hold remains active; no artwork inspected or modified. No interim playtest or Android packaging.
 
 ## Current handoff override — 26 December 2026 (Srinivasa dialogue voice pass)
