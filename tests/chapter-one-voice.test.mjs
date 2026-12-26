@@ -247,7 +247,7 @@ test('Srinivasa keeps reflective advice grounded in everyday neighbourhood detai
 
 test('Saraswathi shows care through practical details rather than polished maxims', () => {
   assert.match(chapterOneStory['arrival-grandmother-memory'].text, /I don't want every old thing sitting here just because it belonged to us/);
-  assert.match(chapterOneStory['tuesday-homecoming-kitchen'].text, /I didn't notice I'd copied half of her method until you asked/);
+  assert.match(chapterOneStory['tuesday-homecoming-kitchen'].text, /Then I realised I had copied half of hers without noticing/);
   assert.match(chapterOneStory['sunday-ananya-routine-callback'].text, /She always says there isn't room, then comes home with another plant/);
   assert.match(chapterOneStory['sunday-meera-walk-callback'].text, /Let the walk be a walk sometimes/);
 
