@@ -38,7 +38,7 @@ const everydayLines: Record<SocialCharacterId, string[]> = {
     'Tara talks about a campus activity she joined. She is competitive about it, but admits that the people make it worth showing up.',
     'Tara is choosing a song for practice and rejects three suggestions before laughing at how quickly she became difficult to please.',
     'Tara says the best part of group practice is when everyone finally lands the same rhythm without having to count aloud.'
-  ,
+  ],
   'shankar-tea-regular': [
     'Shankar lowers the newspaper and says the bus route notice has finally been updated. “ಇಷ್ಟು ದಿನ ಆಯ್ತು. Better late than never,” he says, folding the page along its old crease.',
     'Shankar remembers when the junction had fewer shops, but he is more interested in the new shelter than in telling old stories. He says the shade is useful for everyone waiting in the rain.',
