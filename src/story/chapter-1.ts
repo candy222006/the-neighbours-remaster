@@ -547,6 +547,7 @@ export const chapterOneStory: Story = {
   },
   'wednesday-meera-intro': {
     speaker: 'Meera',
+    enterFlags: ['met-meera'],
     background: 'green-path',
     day: 'WEDNESDAY',
     period: 'MORNING',
@@ -721,6 +722,7 @@ export const chapterOneStory: Story = {
   },
   'thursday-devika-intro': {
     speaker: 'Devika',
+    enterFlags: ['met-devika'],
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
