@@ -27,3 +27,12 @@ test('Ananya first-meeting cutscene stages a character, moves her and persists c
   assert.ok(steps.some(step => step.type === 'move' && step.id === 'ananya' && step.durationMs > 0));
   assert.ok(steps.some(step => step.type === 'flag' && step.value === 'ananya-first-meeting-cutscene-seen'));
 });
+
+test('Ananya first-meeting cinematic uses camera framing and an expression change', () => {
+  const steps = cutscenes.ANANYA_FIRST_MEETING_CUTSCENE.steps;
+  const cameraMoves = steps.filter(step => step.type === 'camera');
+  assert.ok(cameraMoves.length >= 2);
+  assert.ok(cameraMoves.some(step => step.zoom > 1.05));
+  assert.ok(cameraMoves.some(step => step.zoom === 1));
+  assert.ok(steps.some(step => step.type === 'character' && step.id === 'ananya' && step.expression === 'warm'));
+});
