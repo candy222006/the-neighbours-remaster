@@ -2,6 +2,14 @@
 
 C2-10, “Print it at the size people will read,” is implemented on `story/chapter-two-isha-print-test`. It becomes available from world week three after `isha-arc-3-complete`, using only Isha's existing Shetty-home schedule: Tuesday/Thursday afternoon or Saturday morning. Three choices capture a distance test, information hierarchy, or preserving the illustration while making room for essential details. Each stores a distinct friendship memory; no chemistry or affection is added. The selected approach is reflected conditionally in the later shared-square trial. Automated coverage checks schedule presence, arc priority, recovery, choice outcomes, relationship boundaries and callbacks. Exact-head verification is pending.
 
+## Chapter Two — Devika's exception scene (27 December 2026)
+
+C2-11, “Someone wants an exception,” is implemented on `story/chapter-two-devika-exception-v2`. It is available at Devika's home on Thursday evenings from world week three onward, after the existing C2-06 agreement scene has been completed. Its three choices distinguish essential checks, task-based swapping, and a small voluntary rota; only the selected outcome is carried into the later shared-square trial. Automated tests cover schedule presence, C2-06 priority, recovery, choice memories, friendship boundaries and the callback. Exact-head CI #52024576258 passed all 379 tests, story/relationship validation, TypeScript checking and production build.
+
+## Chapter Two — Isha print-size design scene merged (27 December 2026)
+
+C2-10, “Print it at the size people will read,” is merged to `main` in PR #159. Exact-head CI #52024098974 passed all 374 tests, TypeScript checking and production build. The scene follows Isha's established Tuesday/Thursday-afternoon and Saturday-morning schedule and carries one selected design-process outcome into the shared-square trial without adding romance progression.
+
 # Development Roadmap
 
 ## Chapter Two — Tara rehearsal communication (27 December 2026)
