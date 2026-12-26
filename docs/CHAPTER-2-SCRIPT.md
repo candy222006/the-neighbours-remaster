@@ -61,17 +61,17 @@ The dates below are intended anchors. During implementation, availability window
 | C2-01 | Week 2, Saturday afternoon | Town square; Ananya, Meera, Devika | Open the shared-space thread | Participation style |
 | C2-02 | Week 2, early week; morning | Shetty home; Deepa | Planting, shade and family use | Practical need remembered |
 | C2-03 | Week 2, weekday evening | Shetty home; Kiran | Repair versus ongoing maintenance | Safe repair boundary |
-| C2-04 | Week 2, flexible evening | Grandparents' home; Ajji | A small plant exchange, not a new job | Optional plant-sharing detail |
+| C2-04 | Week 2, Tuesday / Wednesday / Friday evening | Grandparents' home; Ajji | A small plant exchange, not a new job | Optional plant-sharing detail |
 | C2-05 | Week 2, flexible evening | Meera's home; Meera | Photographing use without turning people into props | Consent / observation choice |
-| C2-06 | Week 2, weekday evening | Devika's home or tea stall; Devika | Plain-language responsibilities and limits | Agreement approach |
-| C2-07 | Week 2, weekend | Shetty home; Kabir | His model town changes because he noticed a real place | Child-led callback |
-| C2-08 | Week 3, early week | Nayak home; Rohan | A second game-night plan and making room for different people | Friendship memory |
-| C2-09 | Week 3, early week | Nayak home; Tara | Rehearsal communication and collaboration | Friendship memory |
-| C2-10 | Week 3, flexible daytime | Shetty home; Isha | Testing her design at real size | Design reasoning memory |
-| C2-11 | Week 3, weekday evening | Devika's home; Devika | A resident challenges the draft arrangement | Disagreement remembered without hostility |
+| C2-06 | Week 2, Tuesday evening | Devika's home; Devika | Plain-language responsibilities and limits | Agreement approach |
+| C2-07 | Week 2, Saturday afternoon after his first meeting | Shetty home; Kabir | His model town changes because he noticed a real place | Child-led callback |
+| C2-08 | Week 3, Tuesday / Thursday / Saturday evening | Nayak home; Rohan | A second game-night plan and making room for different people | Friendship memory |
+| C2-09 | Week 3, Monday / Wednesday / Thursday afternoon | Nayak home; Tara | Rehearsal communication and collaboration | Friendship memory |
+| C2-10 | Week 3, Tuesday / Thursday afternoon or Saturday morning, after her existing arc | Shetty home; Isha | Testing her design at real size | Design reasoning memory |
+| C2-11 | Week 3, Thursday evening | Devika's home; Devika | A resident challenges the draft arrangement | Disagreement remembered without hostility |
 | C2-12 | Week 3, Saturday afternoon | Town square; available core residents | Trial arrangement and resident discussion | Trial result |
 | C2-13 | Week 3, Sunday morning/afternoon | Existing locations; optional individual callbacks | Let the player revisit people and see independent progress | No mandatory exposition |
-| C2-14 | Week 3, Sunday evening | Town square or grandparents' veranda | Quiet chapter close | Chapter completion |
+| C2-14 | Date-boundary transition after Sunday 28 June | No NPC event; conditional first-person narration and journal update | Quiet chapter close | Chapter completion |
 
 The scene map is a production sequence, not a rigid checklist. C2-02 through C2-11 are optional character scenes. C2-12 and C2-14 are chapter anchors, but their text must adapt if the player did not participate earlier. If the player never visits the square, the residents still reach a modest arrangement; Candy may hear about it through a short, naturally available update at home, not a fabricated attendance recap.
 
@@ -467,31 +467,21 @@ These are not ten mandatory conversations. The runtime should surface only the c
 
 ### C2-14 — The square after the conversation
 
-**Setting:** The end-of-chapter transition after Sunday 28 June, with an optional noticeboard revisit before the date advances.  
-**Purpose:** Close the chapter without forcing a character encounter into a slot already occupied by an established arc. The closing should be a short first-person reflection/journal transition, not a new NPC event. If the player has not completed the shared-space thread, use the observer version and make clear that residents reached their own modest arrangement.
+**Trigger:** When the world advances beyond Sunday 28 June 2026. This is a chapter transition, not an NPC event; do not reserve a character schedule slot or interrupt an existing arc.
 
-The next time I pass the square, it is quieter. The bench is not exactly where it was last week. The noticeboard has a fresh sheet, but one corner is already curling. The path is clear enough for two people to pass without turning sideways.
+**If the player completed C2-12:**
 
-A few residents are still around. They are not all facing the same direction or waiting for a speech. One person is checking a phone. Another is carrying a bag home. A child is asking whether the chalk marks are permanent.
+The next time I pass the square, I notice the bench has shifted a little. The noticeboard has a fresh sheet, though one corner is already curling. The path is easier to pass along. It is not a finished design. It is a trial that people are still learning how to use.
 
-**Ananya:** "They are temporary."
+I remember the chalk line, the different reasons people gave for wanting the space kept clear, and the way the conversation continued after I left. The residents did not need me to settle it. They needed a chance to try something and decide what to change.
 
-**Child:** "Then why did you draw them?"
+**If the player missed the shared-space thread:**
 
-**Ananya:** "So we can find out whether the idea works before we make it permanent."
+The neighbourhood has carried on while I have been doing other things. The square is still there, and the people who use it have made a few small adjustments. I do not know every discussion that led to them. I only notice that the place looks a little different the next time I pass through.
 
-**Meera:** "That is a better answer than most of the ones we had last week."
+**Shared closing narration:**
 
-Devika closes her folder.
-
-**Devika:** "The residents can review it after they have used it. Nobody has agreed to maintain a perfect square. They have agreed to try something specific and see what needs changing."
-
-If Candy participated, one character may make a brief, specific callback to the way he helped. If he observed, nobody pretends he did more. If he missed the whole thread, the closing scene is a simple evening encounter and the player can learn about the arrangement later through the noticeboard.
-
-**Closing narration:**  
-The square is not transformed. The bench still has a scratch along one leg. The noticeboard still needs a better cover. Someone has left a paper cup beside the bin instead of inside it.
-
-But the path is easier to pass along, and the people who use it have a clearer idea of what they are trying. I know which part of the shade moves first in the evening. I know that Meera waits before taking a photograph if someone is in the frame, that Devika will ask who has actually agreed to a rule, and that Ananya can argue about a bench without taking the argument personally.
+I know which part of the shade moves first in the evening. I know that Meera waits before taking a photograph if someone is in the frame, that Devika will ask who has actually agreed to a rule, and that Ananya can argue about a bench without taking the argument personally.
 
 A place does not become familiar all at once. Sometimes it happens because you see the same people disagree, then see them come back the next week and try again.
 
