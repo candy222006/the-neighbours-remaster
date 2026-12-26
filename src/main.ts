@@ -2668,7 +2668,7 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   if (result.invited && !state.flags.includes('home-invited:' + home.id)) state.flags.push('home-invited:' + home.id);
   const residents = availableNeighbourHomeResidents(home);
   const residentName = residents[0]?.name ?? 'Someone from the household';
-  const authoredResponse = result.responseText?.replaceAll('{resident}', residentName);
+  const authoredResponse = result.responseText?.replace('{resident}', residentName);
   if (action === 'knock') {
     const livingRoom = getNeighbourRoom(home.id, 'living-room');
     if (livingRoom) {
