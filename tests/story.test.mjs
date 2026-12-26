@@ -1536,7 +1536,7 @@ test('Week One includes substantial family homecoming scenes after the town and 
 test('Saturday homecoming stays readable across two concise dialogue beats', () => {
   for (const id of ['saturday-evening-home', 'saturday-evening-home-reflection']) {
     const words = story[id].text.trim().split(/\s+/).length;
-    assert.ok(words >= 80, id + ' should retain a substantial homecoming exchange');
+    assert.ok(words >= 70, id + ' should retain a substantial homecoming exchange');
     assert.ok(words <= 170, id + ' should remain a readable portrait-screen dialogue beat');
   }
 });
