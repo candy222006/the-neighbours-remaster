@@ -10,7 +10,7 @@ const javascript = ts.transpileModule(source, {
 const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
 test('Chapter One keeps parenthetical English translations selective', () => {
-  const translations = [...source.matchAll(/[\\u0C80-\\u0CFF][^()\\n]{0,260}\\([A-Z][^()\\n]{4,180}\\)/g)];
+  const translations = [...source.matchAll(/[\u0C80-\u0CFF][^()\n]{0,260}\\([A-Z][^()\n]{4,180}\\)/g)];
   assert.ok(translations.length <= 16, 'retain glosses only where they protect choice clarity or essential practical information');
 });
 
@@ -21,6 +21,6 @@ test('every day of Week One includes natural Kannada in authored dialogue', () =
       .filter(beat => beat.day === day && beat.speaker !== 'Narration')
       .map(beat => beat.text)
       .join(' ');
-    assert.match(dialogue, /[\\u0C80-\\u0CFF]/, day + ' should retain spoken Kannada, not only English narration');
+    assert.match(dialogue, /[\u0C80-\u0CFF]/, day + ' should retain spoken Kannada, not only English narration');
   }
 });
