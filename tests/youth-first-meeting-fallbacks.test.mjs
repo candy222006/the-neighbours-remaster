@@ -32,3 +32,10 @@ test('Tara can be introduced at the Nayak home without a prior relationship flag
   assert.equal(event?.id, 'tara-first-meeting');
   assert.equal(event?.completeFlag, 'met-tara');
 });
+
+
+test('a younger character’s later arc does not start before the first meeting', () => {
+  assert.equal(youth.getYouthCharacterArcEvent('SUNDAY', 'MORNING', 'shetty-home', [])?.id, undefined);
+  assert.equal(youth.getYouthCharacterArcEvent('WEDNESDAY', 'EVENING', 'cafe', [])?.id, undefined);
+  assert.equal(youth.getYouthCharacterArcEvent('SATURDAY', 'EVENING', 'square', [])?.id, undefined);
+});
