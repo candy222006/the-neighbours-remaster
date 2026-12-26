@@ -29,7 +29,7 @@ The game is **not** a third-person 3D free-roam game, a chores checklist, a sequ
 - PR #141 (Rohan's Chapter Two scene) exact-head CI **#51999572130** passed and the change is merged.
 - PR #142, documenting the approved Chapter Two duration target, merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI **#52001551476** and post-merge main CI **#52002721824** passed. Its approved 5–6-hour story-only requirement is on `main`.
 - PR #144 (project rewind/progress plan) merged as `fe5d58897a9651369bf94f3f6c98ba13bb4f4c80`; exact-head CI **#52003570926** and post-merge main CI **#52003785801** passed.
-- PR #145 (Sunday callback hub) merged as `ae27e3577f2a240da2e5c021b85ca1076efdac10`; exact-head CI **#52005138396** passed. Post-merge main CI **#52004810990** is still running.
+- PR #145 (Sunday callback hub) merged as `ae27e3577f2a240da2e5c021b85ca1076efdac10`; exact-head CI **#52004587607** passed. Post-merge main CI **#52004810990** is still running.
 - PR #146 (Chapter One metrics and Sunday crosswalk) merged as `4db3ae91ae184752262e61b103966cbb513ad3fa`; exact-head CI **#52005138396** and post-merge main CI **#52005408465** passed.
 - PR #147 (neighbour-home action outcomes) merged as `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`; exact-head CI **#52006209128** passed. Post-merge main CI **#52006445087** is queued at this handoff.
 - PR #26 (Ananya enterable six-room home) was closed as superseded after confirming the current shared home registry already contains Ananya's seven-room enterable home. PR #1 (environment continuity/asset records) remains a draft for selective reconciliation; do not merge it wholesale.
