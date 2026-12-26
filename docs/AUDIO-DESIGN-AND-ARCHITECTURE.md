@@ -1,6 +1,6 @@
 # Music & Sound Design — Architecture and Creative Audit
 
-**Status:** Initial audit and proposal  
+**Status:** Initial audit plus first procedural ambience prototype (27 December 2026)  
 **Branch:** `audio/architecture-audit`  
 **Baseline inspected:** `71d76c5689dd0ed491473ed49796871da36ed63b` (27 December 2026)  
 **Scope:** Read-only audit. No runtime code, dependencies, audio assets, save data or existing settings were changed.
@@ -248,3 +248,14 @@ Select and audition a very small CC0 UI sound set, then add only the chosen file
 - [MDN autoplay guide](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay) — user-gesture and autoplay policy background.
 - [Freesound](https://freesound.org/) — possible recording source; individual asset licences must be checked.
 - [Kenney assets](https://kenney.nl/assets) — possible source for placeholder/game UI effects; check the specific pack licence before inclusion.
+
+
+## First runtime prototype — 27 December 2026
+
+A small procedural ambience player now exists in `src/audio/procedural-ambience.ts`. It uses Web Audio filtered noise and oscillators rather than bundled recordings. The first authored routes are:
+
+- Grandparents' living room, kitchen and Candy's bedroom: a low, gently modulated ceiling-fan/room-tone sketch with a very quiet 50 Hz tonal component.
+- Grandparents' veranda: the exterior lane texture with a little more leaf noise and sparse synthetic bird chirps.
+- Residential lane: a quieter filtered distant-road/leaf texture with widely spaced synthetic chirps.
+
+The player is unlocked only by a real pointer/key gesture, follows the existing master and ambience volume controls, crossfades scene changes, and suspends on page visibility loss/pagehide. It is deliberately not a substitute for field recordings: chirps and environmental textures are synthetic, and no local recording has been approved. It currently does not vary by time/weather, does not cover the five neighbour homes or public businesses, and has not been tested in Android WebView or by a human listener. Keep this labelled as a prototype until those checks happen.
