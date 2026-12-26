@@ -428,8 +428,7 @@ export function getTaraChapterTwoEvent(
     'The message after rehearsal',
     'nayak-home',
     'c2-tara-rehearsal-message-complete',
-    'Tara has a rehearsal recording open on her laptop. She plays a short section, stops it, and listens again. ' + callback + ' “I changed the transition after rehearsal. I thought everyone understood what I meant, but apparently I explained it in the least useful way possible.” She rolls her eyes at herself. “One person followed the old arrangement, another tried the new one, and I got annoyed because they were not doing the same thing. Which is, technically, my fault.” She looks at the message thread, then back at the recording. “I want to send something useful while everyone still remembers what happened. I just need to work out what I should actually say.” She does not wait for me to write it for her; the phone is already in her hand.
-',
+    'Tara has a rehearsal recording open on her laptop. She plays a short section, stops it, and listens again. ' + callback + ' “I changed the transition after rehearsal. I thought everyone understood what I meant, but apparently I explained it in the least useful way possible.” She rolls her eyes at herself. “One person followed the old arrangement, another tried the new one, and I got annoyed because they were not doing the same thing. Which is, technically, my fault.” She looks at the message thread, then back at the recording. “I want to send something useful while everyone still remembers what happened. I just need to work out what I should actually say.” She does not wait for me to write it for her; the phone is already in her hand.',
     [
       {
         label: 'Ask what she wants the transition to sound like before discussing the instructions.',
