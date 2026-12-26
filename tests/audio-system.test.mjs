@@ -142,3 +142,18 @@ test('desired ambience returns when a muted category is unmuted', () => {
   assert.equal(backend.handles.at(-1).asset.id, 'home-room');
   assert.equal(backend.handles.at(-1).plays, 1);
 });
+
+test('effect playback is bounded and one-shots are not replayed after interruption', () => {
+  const backend = makeBackend();
+  const manager = new AudioManager({ assets, backend, fadeDurationMs: 0 });
+  manager.unlockFromUserGesture();
+  for (let index = 0; index < 12; index += 1) {
+    manager.playEffect('phone-ping', { cooldownMs: 0 });
+  }
+  assert.equal(backend.handles.length, 8);
+  const firstEffect = backend.handles[0];
+  manager.suspend();
+  assert.equal(firstEffect.disposed, true);
+  manager.resumeFromUserGesture();
+  assert.equal(firstEffect.plays, 1);
+});
