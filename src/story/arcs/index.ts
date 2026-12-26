@@ -24,6 +24,7 @@ export function getCharacterArcEvent(
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
     ?? getYouthCharacterArcEvent(day, period, locationId, flags)
     ?? getGrandparentCharacterArcEvent(day, period, locationId, flags)
+    ?? getAjjiChapterTwoEvent(day, period, locationId, flags, week)
     ?? getSharedSpaceArcEvent(day, period, locationId, flags, week)
     ?? getShettyHouseholdArcEvent(day, period, locationId, flags, week);
 }
