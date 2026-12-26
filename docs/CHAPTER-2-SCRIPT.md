@@ -473,12 +473,12 @@ The trial is not a grand success montage. One person moves the bench back slight
 **Setting:** Optional short callbacks at each character's normal location, from Saturday evening after the shared-space trial window through Sunday evening.  
 **Purpose:** Show independent progress without forcing a full ensemble recap.
 
-- **Ananya:** She has revised the sketch after seeing the temporary layout. She mentions one change she made and then returns to a client message.
+- **Ananya:** Her revised sketch can be reflected in C2-12 if she is actually scheduled and around for the trial. Do not force a separate C2-13 appearance when her Sunday schedule has her busy at home.
 - **Meera:** She has chosen a sequence for the photo essay. If consent was discussed, the scene reflects the specific approach; if not, she still makes her own decision and does not invent Candy's involvement.
 - **Devika:** She has shortened the agreement and made the voluntary nature of the rota clearer. If Candy pressured her to decide for the residents, she calmly repeats that the decision belongs to them.
-- **Kiran:** He has either inspected the loose paving through an appropriate professional route or told the residents what still needs checking. Do not claim a repair happened if no one arranged it.
+- **Kiran:** His safety note is carried only if the relevant inspection or resident-sharing flag exists. He is not scheduled in the C2-13 callback window, so do not claim a repair or force an appearance.
 - **Deepa:** She has identified which plants can tolerate the space, but only offers them if residents have agreed who will care for them.
-- **Isha:** Her printed design has been tested by another reader. She can be pleased with it without claiming every suggestion was useful.
+- **Isha:** Her print-size test is handled by C2-10 and its conditional callback into the trial. Do not force her into C2-13 when she is not scheduled there.
 - **Kabir:** His model town has gained another feature. It may not be the one Candy suggested.
 - **Rohan:** He has sent a simple invitation for the next game night. The gathering can happen without Candy.
 - **Tara:** Her group has tried the revised transition. The rehearsal may still be imperfect; the improvement is that everyone now understands the change.
