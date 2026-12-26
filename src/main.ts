@@ -92,6 +92,10 @@ const peopleDirectory: { key: CharacterKey; name: string; role: string }[] = [
   { key: 'kabir-shetty', name: 'Kabir Shetty', role: 'Neighbour · School student' },
   { key: 'rohan-nayak', name: 'Rohan Nayak', role: 'Neighbour · College student' },
   { key: 'tara-nayak', name: 'Tara Nayak', role: 'Neighbour · College student' },
+  { key: 'kiran-shetty', name: 'Kiran Shetty', role: 'Neighbour · Civil engineering consultant' },
+  { key: 'deepa-shetty', name: 'Deepa Shetty', role: 'Neighbour · School administrator' },
+  { key: 'sandeep-nayak', name: 'Sandeep Nayak', role: 'Neighbour · Logistics manager' },
+  { key: 'kavitha-nayak', name: 'Kavitha Nayak', role: 'Neighbour · Biology teacher' },
   { key: 'lakshmi', name: 'Lakshmi Rao (Amma)', role: 'Mother · Homemaker' },
   { key: 'raghav', name: 'Raghav Rao (Appa)', role: 'Father · Businessman' },
   { key: 'nandini', name: 'Nandini Rao', role: 'Older sister · Family' },
@@ -105,8 +109,8 @@ const portraitAssets: Record<PortraitCharacterKey, string> = {
   devika: new URL('../art-bible/characters/devika.png', import.meta.url).href
 };
 const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 });
-const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), lakshmi: emptyStats(), raghav: emptyStats(), nandini: emptyStats(), arjun: emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
-const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
+const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'kiran-shetty': emptyStats(), 'deepa-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), 'sandeep-nayak': emptyStats(), 'kavitha-nayak': emptyStats(), lakshmi: emptyStats(), raghav: emptyStats(), nandini: emptyStats(), arjun: emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
+const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
   version: 9, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
   relationships: emptyRelationships(), memories: emptyMemories(), flags: []
@@ -1384,8 +1388,12 @@ function restoreSave(raw: string): boolean {
         devika: relationshipFor('devika'),
         'isha-shetty': relationshipFor('isha-shetty'),
         'kabir-shetty': relationshipFor('kabir-shetty'),
+        'kiran-shetty': relationshipFor('kiran-shetty'),
+        'deepa-shetty': relationshipFor('deepa-shetty'),
         'rohan-nayak': relationshipFor('rohan-nayak'),
         'tara-nayak': relationshipFor('tara-nayak'),
+        'sandeep-nayak': relationshipFor('sandeep-nayak'),
+        'kavitha-nayak': relationshipFor('kavitha-nayak'),
         lakshmi: relationshipFor('lakshmi'),
         raghav: relationshipFor('raghav'),
         nandini: relationshipFor('nandini'),
@@ -1399,8 +1407,12 @@ function restoreSave(raw: string): boolean {
         devika: memoriesFor('devika'),
         'isha-shetty': memoriesFor('isha-shetty'),
         'kabir-shetty': memoriesFor('kabir-shetty'),
+        'kiran-shetty': memoriesFor('kiran-shetty'),
+        'deepa-shetty': memoriesFor('deepa-shetty'),
         'rohan-nayak': memoriesFor('rohan-nayak'),
         'tara-nayak': memoriesFor('tara-nayak'),
+        'sandeep-nayak': memoriesFor('sandeep-nayak'),
+        'kavitha-nayak': memoriesFor('kavitha-nayak'),
         lakshmi: memoriesFor('lakshmi'),
         raghav: memoriesFor('raghav'),
         nandini: memoriesFor('nandini'),
