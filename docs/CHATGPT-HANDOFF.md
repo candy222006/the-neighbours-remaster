@@ -1,3 +1,12 @@
+## Current handoff override — 26 December 2026 (seven-day screenplay crosswalk complete)
+
+- **Merged PR #115:** Monday M01–M05 runtime crosswalk, merge commit `52dbfb1467a1332088e346be9c94ca494f28513b`; exact PR-head CI run #51979093350 passed 265 tests, story/relationship validation, TypeScript checking and production build. Post-merge main run #51979308660 was queued at last check; refresh before claiming its result.
+- **Merged PRs #109–#114:** completed Sunday through Tuesday crosswalks. Their exact PR-head CI and post-merge main CI passed: #51977472538/#51977586711, #51977780985/#51977906576, #51978049344/#51978176703, #51978289721/#51978405551, #51978531213/#51978677888, #51978818525/#51978961357.
+- The first-pass screenplay now has a scene-by-scene route crosswalk for every day Monday–Sunday. A static reference check found 263 runtime scene keys and no unresolved scene/flag references in the crosswalks. This validates document references only; it is not a line-by-line dialogue review or playtest.
+- **Current narrative metrics:** 263 beats; 23,526 all-branch words; 5,420 shortest-route words; 10,849 longest-route words. These are authored-content counts, not playtime.
+- **Next:** perform the line-by-line dialogue/voice pass, focusing on character knowledge, Kannada-English naturalness, optional-scene pacing and callback accuracy. Continue the full campaign accessibility audit separately; Week Two recovery checks cover three principal neighbour introductions but do not certify the whole campaign.
+- Asset-upload hold remains active; no artwork inspected or modified. No interim playtest or Android packaging.
+
 ## Current handoff override — 26 December 2026 (Monday screenplay/runtime reconciliation)
 
 - **Open PR #115:** [Reconcile Monday screenplay with executable routes](https://github.com/candy222006/the-neighbours-remaster/pull/115). Documentation-only; use the PR for the current head SHA and CI status.
