@@ -205,3 +205,76 @@ export function getMeeraArcEvent(
     choices
   };
 }
+
+
+const chapterTwoHomeDays: WorldDay[] = ['MONDAY', 'WEDNESDAY', 'FRIDAY'];
+
+export function getMeeraChapterTwoEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): MeeraArcEvent | null {
+  const has = (flag: string) => flags.includes(flag);
+  if (
+    week < 2 ||
+    !has('met-meera') ||
+    locationId !== 'meera-home' ||
+    period !== 'EVENING' ||
+    !chapterTwoHomeDays.includes(day) ||
+    has('c2-meera-photo-essay-complete')
+  ) return null;
+
+  const boundaryCrossed = has('meera-arc-crossed-boundary') || has('meera-arc-pressed-candid');
+  const projectStatus = has('meera-arc-complete')
+    ? 'The fold-out essay is finished. She has brought three prints from it to consider for a small display at the tea stall; she is choosing which image should lead.'
+    : has('meera-arc-3-complete')
+      ? 'The consent question has been settled, and the client has seen her revised selection. Meera is still deciding how the three prints should sit together.'
+      : has('meera-arc-2-complete')
+        ? 'She has marked which photographs are cleared for use. The consent question is settled; the order of the prints is still open.'
+        : has('meera-arc-1-complete')
+          ? 'The first set of prints is ready, but she has not decided how the sequence should lead the viewer.'
+          : 'She is still assembling the essay. The client has asked for a sequence, and she is deciding whether it should follow a route or the way people use a place.';
+
+  const callbacks = [
+    has('meera-arc-location-help') ? 'She has included one location from the route I suggested.' : '',
+    has('meera-arc-artistic-interest') ? 'She has kept a close frame of an ordinary detail we talked about earlier.' : '',
+    has('meera-arc-gave-space') ? 'She has kept the conversation about the work itself, without turning the visit into a request for help.' : '',
+    has('meera-arc-privacy-first') || has('meera-arc-consent-first')
+      ? 'The prints on the table avoid identifiable faces unless the people in them agreed to be included.'
+      : '',
+    boundaryCrossed
+      ? 'She keeps the prints angled slightly towards herself; she is asking about composition, not inviting me to handle the work.'
+      : ''
+  ].filter(Boolean).join(' ');
+
+  return {
+    id: 'c2-meera-photo-essay',
+    character: 'meera',
+    speaker: 'Meera',
+    title: has('meera-arc-complete') ? 'A print for the noticeboard' : 'The order of ordinary things',
+    locationId: 'meera-home',
+    completeFlag: 'c2-meera-photo-essay-complete',
+    text: 'Meera has three prints clipped to a board on the table. One shows the green path after rain; another catches the water channel beneath the footbridge; the third looks across the square from the edge of the tree’s shade. ' +
+      projectStatus + ' ' + callbacks +
+      ' She moves the prints around without fixing them in place. “A sequence can tell people where to look. I just do not want it to tell them what they are supposed to feel.” She looks at the three frames again. “Which order gives the place room to speak for itself?”',
+    choices: [
+      {
+        label: 'Ask whether the viewer should follow a route through the town.',
+        response: '“A route gives people a way in, but it can turn the essay into a guided walk. I want them to linger where they want.”',
+        effects: effect({ familiarity: 1, respect: 1 }, 'Candy suggested a route-based sequence for Meera’s three ordinary-place photographs.', 'c2-meera-route-order')
+      },
+      {
+        label: 'Say the quiet frame should come first, so people can look before being told what to notice.',
+        response: '“That gives the first frame room to breathe. I like that. It does not ask the viewer to hurry.”',
+        effects: effect({ trust: 1, respect: 1 }, 'Candy suggested opening Meera’s sequence with a quiet frame that lets the viewer look first.', 'c2-meera-quiet-first')
+      },
+      {
+        label: 'Suggest grouping the prints by changing light rather than by location.',
+        response: '“Same place, different light. That shows a town changing without turning it into a timeline.”',
+        effects: effect({ familiarity: 1, respect: 1 }, 'Candy suggested arranging Meera’s photographs by changing light rather than by location.', 'c2-meera-light-order')
+      }
+    ]
+  };
+}
