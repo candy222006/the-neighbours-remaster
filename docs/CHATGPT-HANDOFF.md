@@ -720,3 +720,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Updated the Sunday route and personal-scene tests for the new choices. Final PR-head CI passed run 51939728526: story/relationship validation, TypeScript and production build.
 - This preserves access to the family group-call scene without forcing the player to choose between spending Sunday outdoors and speaking with family.
 - Continue Week One branch/perspective audit. User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+
+## Current handoff override — 26 December 2026 (Latest Sunday-call route metrics)
+
+- Active docs branch: docs/chapter-one-route-audit-sunday-call.
+- Route-metrics CI run 51939728526 reports 258 beats, 23,175 all-branch words, 5,357 shortest-route words, 10,880 longest-route words, and 249,389,134,290,616,320,000 complete routes.
+- This supersedes the previous 23,090 / 5,332 / 10,503 audit after adding Sunday group-call access from the lake, neighbourhood walk and personal neighbour visits. The 85-word total and 377-word longest-route increases are additional call choices and a newly available combination of family and neighbour content, not filler.
+- These are source-derived authored-content measures, not playtime. The user's first playthrough remains reserved for the completed Android build.
