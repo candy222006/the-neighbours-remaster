@@ -9,7 +9,7 @@ const javascript = ts.transpileModule(source, {
 }).outputText;
 const social = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
-const characters = ['ajja', 'ajji', 'isha-shetty', 'kabir-shetty', 'rohan-nayak', 'tara-nayak'];
+const characters = ['ajja', 'ajji', 'isha-shetty', 'kabir-shetty', 'rohan-nayak', 'tara-nayak', 'shankar-tea-regular', 'basavaraj-tea-regular'];
 const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
 const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
 

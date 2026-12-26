@@ -1,7 +1,7 @@
 # Project Rewind and Progress Plan
 
 **Audit date:** 27 December 2026  
-**Repository baseline audited:** `main` at `c4eda06c385a4a6e3cdc916511b2812c0ab24fd4`  
+**Repository baseline audited:** `main` at `b4a737eb60feddff10f5c9123c193f5232f4c8b2`  
 **Purpose:** Re-establish one trustworthy picture of what THE NEIGHBOURS is, what is actually implemented, what remains, and the order in which to finish it. This document is a status and execution plan, not a replacement canon.
 
 ## 1. Project identity — the thing we are building
@@ -24,7 +24,7 @@ The game is **not** a third-person 3D free-roam game, a chores checklist, a sequ
 
 ### Main and verification
 
-- Audited `main`: `c4eda06c385a4a6e3cdc916511b2812c0ab24fd4`.
+- Audited `main`: `b4a737eb60feddff10f5c9123c193f5232f4c8b2`.
 - Post-merge main CI after PR #142, run **#52002721824**, passed. PR #145 exact-head CI **#52004587607** passed; post-merge main CI after PR #145, run **#52004810990**, passed.
 - PR #141 (Rohan's Chapter Two scene) exact-head CI **#51999572130** passed and the change is merged.
 - PR #142, documenting the approved Chapter Two duration target, merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI **#52001551476** and post-merge main CI **#52002721824** passed. Its approved 5–6-hour story-only requirement is on `main`.
@@ -36,6 +36,13 @@ The game is **not** a third-person 3D free-roam game, a chores checklist, a sequ
 - PR #149 (Candy dialogue voice guard and environment PR review) merged as `71d76c5689dd0ed491473ed49796871da36ed63b`; exact-head CI **#52007159607** and post-merge main CI **#52007330767** passed.
 - PR #150 (daily market stock) merged as `c4eda06c385a4a6e3cdc916511b2812c0ab24fd4`; exact-head CI **#52007567960** passed. Post-merge main CI **#52008928079** is running.
 - PR #26 (Ananya enterable six-room home) was closed as superseded after confirming the current shared home registry already contains Ananya's seven-room enterable home. PR #1 (environment continuity/asset records) remains a draft for selective reconciliation; do not merge it wholesale.
+
+### Latest public-place progress — 27 December 2026
+
+- PR #150 morning-market daily stock is merged; exact-head CI #52007567960 and post-merge main CI #52008928079 passed.
+- PR #152 Kavya’s Bakery daily batches are merged as `b4a737eb60feddff10f5c9123c193f5232f4c8b2`; exact-head CI #52009285588 and post-merge main CI #52009835730 passed.
+- The current branch `world/tea-stall-regulars` adds two schedule-driven supporting locals at Old Junction tea stall, with distinct Kannada-English daily exchanges and time-costed, journalled free-roam conversations. It is not merged or CI-verified yet.
+- These are incremental public-place slices, not completion of the wider economy, NPC simulation or all six public destinations.
 
 ### Core engine and everyday loop — first versions exist
 
@@ -157,7 +164,7 @@ For story content, "complete" additionally means the central route is coherent, 
 
 **Purpose:** create reasons to inhabit the town beyond following story scenes.
 
-- [ ] Extend changing stock, hours, regulars, crowd levels and repeat-visit callbacks across the six public destinations. The first slice is merged for the morning market (PR #150); the bakery daily-batch slice is in progress.
+- [ ] Extend changing stock, hours, regulars, crowd levels and repeat-visit callbacks across the six public destinations. Daily stock is merged for the morning market (PR #150) and bakery (PR #152); recurring tea-stall regulars are in progress on `world/tea-stall-regulars`.
 - [ ] Add meaningful public outdoor spaces and environmental interactions (square, green path/park and lakeside) without adding empty map pins.
 - [ ] Develop ordinary activities and personal routines with proportionate time/cost/consequence.
 - [ ] Build a modest, coherent income/work/economy loop only when it fits Candy's established comfortable background and the town's design; do not force poverty or grind.

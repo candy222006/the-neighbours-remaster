@@ -38,3 +38,11 @@ These are working directions drawn from the established character bible and curr
 - Do not make every character equally witty, equally reflective or equally verbose.
 - A character may code-switch more or less depending on who they are speaking to and what they are doing.
 - A scene should not repeat the answer to a question that the player's next choice is about to ask.
+
+
+## Tea-stall regulars
+
+- **Shankar:** A retired bus conductor. He speaks in measured, locally grounded observations about routes, notices, waiting and the junction. Kannada comes naturally; he does not perform nostalgia or deliver constant maxims.
+- **Basavaraj:** An auto-rickshaw driver. His speech is quicker and more practical, shaped by passengers, traffic, weather and the rhythm of shifts. Let Kannada-English mixing feel casual and situational rather than ornamental.
+
+Keep their voices distinct from one another and from the tea-stall owner. They are recurring background locals, not interchangeable comic sidekicks.
