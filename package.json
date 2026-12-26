@@ -8,8 +8,7 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "typecheck": "tsc -b --pretty",
-    "test": "node --test",
-    "audit:chapter-one": "node scripts/audit-chapter-one.mjs"
+    "test": "node --test"
   },
   "devDependencies": {
     "typescript": "~5.9.3",
