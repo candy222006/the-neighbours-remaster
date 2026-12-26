@@ -128,7 +128,7 @@ test('shared-space trial carries only the household details Candy actually learn
     { flag: 'c2-deepa-children', phrase: /how children use the open patch/ },
     { flag: 'c2-deepa-space', phrase: /empty patch can still be useful/ },
     { flag: 'c2-kiran-safety', phrase: /rocking surface stone and a deeper problem/ },
-    { flag: 'c2-kiran-boundary', phrase: /not treating that as a professional inspection/ },
+    { flag: 'c2-kiran-boundary', phrase: /nobody is treating that as a professional inspection/ },
     { flag: 'c2-kiran-sequence', phrase: /layout decision separate from any paid repair work/ },
     { flag: 'c2-ajji-share', phrase: /Ajji has offered a hardy cutting/ },
     { flag: 'c2-ajji-practical', phrase: /plants should be added only if someone is willing/ },
@@ -186,7 +186,7 @@ test('all shared-space choices store a distinct outcome without romance or cross
 test('the main arc resolver keeps the shared-space event after all established character arcs', async () => {
   const index = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
   assert.match(index, /import \{ getSharedSpaceArcEvent \} from '\.\/shared-space'/);
-  assert.match(index, /getGrandparentCharacterArcEvent\(day, period, locationId, flags\)\s*\?\? getSharedSpaceArcEvent\(day, period, locationId, flags, week\)/);
+  assert.match(index, /getGrandparentCharacterArcEvent\(day, period, locationId, flags\)\s*\?\? getAjjiChapterTwoEvent\(day, period, locationId, flags, week\)\s*\?\? getSharedSpaceArcEvent\(day, period, locationId, flags, week\)/);
 });
 
 test('the new event uses Saturday afternoon and leaves Ananya’s Saturday-morning scene intact', async () => {
