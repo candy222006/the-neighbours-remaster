@@ -19,6 +19,7 @@ export type AudioHandle = {
   pause: () => void;
   setVolume: (volume: number) => void;
   dispose: () => void;
+  onEnded?: (callback: () => void) => void;
 };
 
 export type AudioBackend = {
@@ -31,6 +32,7 @@ type ActiveAudio = {
   volume: number;
   targetVolume: number;
   frame: number | null;
+  persistent: boolean;
 };
 
 /** Browser implementation. Audio is created only when the manager is unlocked. */
@@ -43,6 +45,7 @@ export const browserAudioBackend: AudioBackend = {
       play: () => element.play(),
       pause: () => element.pause(),
       setVolume: volume => { element.volume = Math.min(1, Math.max(0, volume)); },
+      onEnded: callback => element.addEventListener('ended', callback, { once: true }),
       dispose: () => {
         element.pause();
         element.removeAttribute('src');
@@ -76,6 +79,7 @@ export class AudioManager {
   private readonly cancelFrame: (handle: number) => void;
   private readonly onError?: (assetId: string, error: unknown) => void;
   private readonly active = new Map<string, ActiveAudio>();
+  private readonly activeEffects = new Set<ActiveAudio>();
   private readonly effectCooldowns = new Map<string, number>();
   private settings: AudioSettings;
   private desiredMusic: string | null = null;
@@ -106,7 +110,7 @@ export class AudioManager {
     this.settings = normalizeAudioSettings({ ...this.settings, ...settings });
     for (const entry of this.active.values()) {
       entry.targetVolume = this.targetVolume(entry.asset);
-      if (entry.frame === null) this.fade(entry);
+      this.fade(entry);
     }
   }
 
@@ -133,7 +137,7 @@ export class AudioManager {
 
   playEffect(assetId: string, options: { cooldownMs?: number } = {}): void {
     const asset = this.requireAsset(assetId, 'effects');
-    if (!this.unlocked || this.suspended || this.disposed || this.settings.muted) return;
+    if (!this.unlocked || this.suspended || this.disposed || this.targetVolume(asset) === 0) return;
     const now = this.now();
     const cooldown = Math.max(0, options.cooldownMs ?? 80);
     if (now - (this.effectCooldowns.get(assetId) ?? -Infinity) < cooldown) return;
@@ -143,11 +147,8 @@ export class AudioManager {
     entry.targetVolume = this.targetVolume(asset);
     entry.volume = entry.targetVolume;
     entry.handle.setVolume(entry.volume);
-    void entry.handle.play().then(() => {
-      // One-shots release their media element when playback finishes.
-      const element = (entry.handle as AudioHandle & { onEnded?: (callback: () => void) => void });
-      element.onEnded?.(() => this.releaseEntry(assetId, entry));
-    }).catch(error => {
+    entry.handle.onEnded?.(() => this.releaseEntry(assetId, entry));
+    void entry.handle.play().catch(error => {
       this.onError?.(assetId, error);
       this.releaseEntry(assetId, entry);
     });
@@ -157,6 +158,7 @@ export class AudioManager {
     if (this.disposed || this.suspended) return;
     this.suspended = true;
     for (const entry of this.active.values()) entry.handle.pause();
+    for (const entry of this.activeEffects) entry.handle.pause();
   }
 
   /** Call after a foreground/resume gesture; it never autoplays on its own. */
@@ -168,7 +170,9 @@ export class AudioManager {
     this.desiredMusic = null;
     this.desiredAmbience = [];
     for (const entry of this.active.values()) this.disposeEntry(entry);
+    for (const entry of this.activeEffects) this.disposeEntry(entry);
     this.active.clear();
+    this.activeEffects.clear();
   }
 
   dispose(): void {
@@ -207,15 +211,16 @@ export class AudioManager {
       if (!entry) entry = this.createEntry(asset, true) ?? undefined;
       if (!entry) continue;
       entry.targetVolume = this.targetVolume(asset);
-      if (entry.frame === null) this.fade(entry);
+      this.fade(entry);
     }
   }
 
   private createEntry(asset: AudioAsset, persistent: boolean): ActiveAudio | null {
     if (this.active.has(asset.id)) return this.active.get(asset.id) ?? null;
     const handle = this.backend.create(asset);
-    const entry: ActiveAudio = { handle, asset, volume: 0, targetVolume: 0, frame: null };
+    const entry: ActiveAudio = { handle, asset, volume: 0, targetVolume: 0, frame: null, persistent };
     if (persistent) this.active.set(asset.id, entry);
+    else this.activeEffects.add(entry);
     return entry;
   }
 
@@ -267,9 +272,14 @@ export class AudioManager {
   }
 
   private releaseEntry(id: string, entry: ActiveAudio): void {
-    if (this.active.get(id) !== entry) return;
+    if (entry.persistent) {
+      if (this.active.get(id) !== entry) return;
+      this.active.delete(id);
+    } else {
+      if (!this.activeEffects.has(entry)) return;
+      this.activeEffects.delete(entry);
+    }
     this.disposeEntry(entry);
-    this.active.delete(id);
   }
 
   private disposeEntry(entry: ActiveAudio): void {
