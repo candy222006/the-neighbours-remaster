@@ -1379,7 +1379,7 @@ export const chapterOneStory: Story = {
     "speaker": "Shopkeeper",
     "background": "market-street",
     "day": "THURSDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "thursday-encounter",
     "text": "He folds the empty paper bag and glances towards the road. 'ಮಳೆ ಬಂದರೆ ಈ ರಸ್ತೆ ಸ್ವಲ್ಪ ಗೊಂದಲ ಆಗುತ್ತೆ. The drain near the bakery always takes its time.' I ask whether the market is usually this busy. 'ಇವತ್ತು ಕಡಿಮೆ. Friday ಬಂದರೆ ನೋಡಬೇಕು.' He points out the shop where I can find mustard seeds, then refuses the extra coin I offer for the coriander. 'ನಿಮ್ಮ ಅಜ್ಜಿ ಲೆಕ್ಕ ಸರಿಯಾಗಿ ಇಡ್ತಾರೆ. You don't need to pay twice.'"
   },
@@ -1403,7 +1403,7 @@ export const chapterOneStory: Story = {
     "speaker": "Ananya",
     "background": "town-square",
     "day": "SATURDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "saturday-team-meera",
     "text": "'No, not right beside the drain. The roots will sit in water,' Ananya says, moving one pot a little further along the wall. Meera lowers her camera. 'ನಾನು photo ತೆಗೆದ ಮೇಲೆ ನೀನು ಮತ್ತೆ move ಮಾಡಬಹುದು. I need one picture before everything gets muddy.' 'You said that ten minutes ago.' 'And the light was good ten minutes ago.' Neither sounds annoyed. Ananya shifts the pot back, then leaves it there while Meera takes the photograph."
   },
@@ -1411,7 +1411,7 @@ export const chapterOneStory: Story = {
     "speaker": "Meera",
     "background": "town-square",
     "day": "SATURDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "saturday-team-devika",
     "text": "Meera checks the photograph and turns the screen towards Devika. 'Look, you can actually see the old wall behind the weeds.' Devika studies it for a moment. 'That might be useful for the residents' update. Do we have permission to share faces?' Meera nods. 'I’m taking mostly hands, tools and the corner. ಯಾರಿಗೂ awkward ಆಗಬಾರದು.' Devika relaxes and points out a resident who asked not to be photographed. Meera adjusts her angle without making a fuss."
   },
@@ -1419,7 +1419,7 @@ export const chapterOneStory: Story = {
     "speaker": "Devika",
     "background": "town-square",
     "day": "SATURDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "saturday-team-choice",
     "text": "Devika looks at the handwritten list. 'The plants are the easy part. Who is watering them next week?' Ananya raises a muddy glove. 'I can do Monday and Wednesday. Not every day, though.' Meera offers Friday if the light is good. Devika gives her a look. 'Watering does not require good light.' 'It helps morale,' Meera replies. A nearby resident volunteers for Tuesday. The rota fills in through small negotiations rather than one person taking charge."
   },
@@ -1427,7 +1427,7 @@ export const chapterOneStory: Story = {
     "speaker": "Narration",
     "background": "town-square",
     "day": "SATURDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "saturday-tea",
     "text": "The work is nearly finished, but the group has not quite settled what to do with the last few minutes.",
     "choices": [
@@ -1450,7 +1450,7 @@ export const chapterOneStory: Story = {
     "speaker": "Devika",
     "background": "town-square",
     "day": "SATURDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "saturday-tea",
     "text": "'That’s readable. Thank you.' She checks the names once more and passes the sheet to Ananya. 'I’ll take a photograph of this and send it to the residents’ group.' Ananya adds one small correction. 'ಮಂಗಳವಾರ ಅಲ್ಲ, ಬುಧವಾರ. Tuesday I have school pickup.' The list is fixed before anyone has time to forget."
   },
@@ -1458,7 +1458,7 @@ export const chapterOneStory: Story = {
     "speaker": "Narration",
     "background": "town-square",
     "day": "SATURDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "saturday-tea",
     "text": "I stay near the wall while the conversation moves around me. Ananya and a neighbour debate whether the flowering shrub will block the path. Meera is already thinking about a second photograph next month. Devika checks that the borrowed tools have been counted. Their familiarity shows in the little interruptions: nobody waits for a formal turn to speak, and nobody seems to take offence."
   },
@@ -1466,7 +1466,7 @@ export const chapterOneStory: Story = {
     "speaker": "Ananya",
     "background": "town-square",
     "day": "SATURDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "saturday-tea",
     "text": "'Careful, that handle is loose,' Ananya says as I pick up the spade. Devika reaches for the other end. 'I’ll take this one. The store room is closer from that side.' Meera lifts the empty seedling tray. 'ನನಗೆ ಇದು ಕೊಡಿ. At least I can carry something without getting soil on the camera.' Ananya laughs. 'You already have soil on the camera strap.'"
   },
@@ -1491,7 +1491,7 @@ export const chapterOneStory: Story = {
     "background": "green-path",
     "effect": "breeze",
     "day": "SUNDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "sunday-lakeside",
     "text": `Ajja points across the water rather than answering immediately. A low stone step has been repaired near the reeds, and the path on the opposite bank looks wider than he remembers. 'ಇದು ಹೊಸದು. ಮೊದಲು ಮಳೆ ಬಂದರೆ ಇಲ್ಲಿ ನೀರು ನಿಂತುಕೊಳ್ಳುತ್ತಿತ್ತು.' He explains that residents asked the local council to clear the blocked drain after several monsoon seasons. It was not a grand project: a few complaints, a site visit, and a repair that took longer than anyone expected. I ask whether he misses the older, quieter version of the place. 'ಸ್ವಲ್ಪ. But people use it more now. A place should belong to the people who live around it.' He does not sound entirely convinced by his own answer. Then he points out a familiar tree and tells me it has survived two storms that brought down younger ones nearby.`
   },
@@ -1500,7 +1500,7 @@ export const chapterOneStory: Story = {
     "background": "green-path",
     "effect": "breeze",
     "day": "SUNDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "sunday-lakeside",
     "text": `The cart has tea, coffee and a tin of small banana fritters. Ajji asks for three teas, then changes one to coffee because Ajja has been complaining about the strength of tea all week. The vendor recognises them and asks whether the house repairs are finally finished. 'ಅಯ್ಯೋ, ಇನ್ನೂ ಸ್ವಲ್ಪ ಕೆಲಸ ಇದೆ,' Ajji says. Their conversation moves through a leaking tap, a cousin visiting next month and the price of coconuts. I stand beside the cart holding the paper cups while Ajja searches for exact change. He eventually gives the vendor a note and waves away the coins. 'Keep it. Next time you can charge me correctly.' Ajji gives him a look that suggests this is not how exact change works. We carry the drinks towards the shade, careful not to spill them.`
   },
@@ -1509,7 +1509,7 @@ export const chapterOneStory: Story = {
     "background": "green-path",
     "effect": "breeze",
     "day": "SUNDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "sunday-lakeside",
     "text": `I walk between them while their conversation wanders. Ajji asks whether the neighbour near the old bus stop has found someone to repair the gate. Ajja says he offered to look at it, but she insists on finding a professional. They disagree about whether the gate is actually broken or simply difficult to close. Neither asks me to take a side. Their voices rise and fall with the path, sometimes slipping into Kannada too quickly for me to follow every word. I catch the names, the occasional complaint and the familiar rhythm of two people who have had this conversation in several different forms. When they finally notice I have fallen a step behind, Ajja slows down without announcing it.`
   },
@@ -1518,7 +1518,7 @@ export const chapterOneStory: Story = {
     "background": "green-path",
     "effect": "breeze",
     "day": "SUNDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "text": `I take the last stretch alone. The path is damp under the trees, and the occasional sound of a bicycle bell carries from behind. At the water, a fisherman is untangling a line while two walkers compare the weather forecast on a phone. Nobody pays me much attention. I find that oddly comforting; I can be part of the morning without needing to join every conversation. The bank curves in two directions, one towards the reeds and another towards a row of old trees. I have enough time to take either route.`,
     "choices": [
       { "label": "Follow the path beside the reeds and watch the water.", "next": "sunday-solo-reeds" },
@@ -1531,7 +1531,7 @@ export const chapterOneStory: Story = {
     "background": "green-path",
     "effect": "breeze",
     "day": "SUNDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "sunday-lakeside",
     "text": `The path narrows beside the reeds. A dragonfly hovers above the water, then darts away when a small fish breaks the surface. I stop near a rough wooden post where someone has tied a faded strip of cloth. It might be a marker for the fishing nets; I cannot tell. Further along, an older man rinses mud from a pair of sandals and nods when he notices me looking. We exchange the kind of greeting that asks for nothing more. The lake is not silent, exactly. There are insects in the grass, distant traffic beyond the trees and water touching the bank in small, irregular movements. I follow the curve until the reeds thin out.`
   },
@@ -1540,7 +1540,7 @@ export const chapterOneStory: Story = {
     "background": "green-path",
     "effect": "breeze",
     "day": "SUNDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "sunday-lakeside",
     "text": `The old trees cast a broken pattern of shade across the path. Two women walk side by side, discussing a school timetable; a man jogs past them, slows down to answer a call and then gives up pretending he is still exercising. Near a bench, a child tries to convince his father that a fallen branch is a walking stick worth keeping. Nobody seems to be performing a perfect Sunday morning. They are simply using the place in their own ways. I sit on the far end of the bench for a minute, leaving enough room between myself and the family. Their small argument about the branch follows them down the path, and I continue towards the water.`
   },
@@ -1549,7 +1549,7 @@ export const chapterOneStory: Story = {
     "background": "green-path",
     "effect": "breeze",
     "day": "SUNDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "sunday-lakeside",
     "text": `I choose a low stone wall beneath the trees and sit with my hands resting on my knees. My phone stays in my pocket. At first I keep noticing the things I could check: messages, the time, the weather, whatever has accumulated since breakfast. Then the list loses its urgency. A cyclist passes twice, which probably means he has taken the loop around the far bank. Somewhere behind me, a steel tumbler clinks against a railing. I do not feel transformed by the quiet, and there is no sudden answer waiting in it. It is just a little space in the morning that belongs to nobody in particular.`
   },
@@ -1583,7 +1583,7 @@ export const chapterOneStory: Story = {
     "background": "ananya-garden",
     "effect": "breeze",
     "day": "FRIDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "text": "A gate clicks open next door. Ananya comes through carrying a cloth tote and a folded umbrella, speaking into her phone in a low voice. 'Yes, I saw the drawings. I'll send the revised measurements after lunch.' She ends the call when she notices us. 'Morning. School pickup done, one client call survived. Now I have exactly twelve minutes before somebody remembers they need a chart for Monday.' She glances at the plants Ajji is watering. 'ಅಯ್ಯೋ, ಈ ಗಿಡ ಇನ್ನೂ ಬದುಕಿದೆಯಾ? Good work.' She asks Ajji about the rain, exchanges two quick neighbourhood updates, then turns to leave. Her day is already moving, but she has a moment before going inside.",
     "choices": [
       {
@@ -1609,7 +1609,7 @@ export const chapterOneStory: Story = {
     "speaker": "Ananya",
     "background": "ananya-garden",
     "day": "FRIDAY",
-    "period": "LATE MORNING",
+    "period": "MORNING",
     "next": "friday-noticeboard",
     "text": "I ask about the drawings she mentioned on the phone. 'An old house near the bus stand. The family wants to redo the kitchen, but they want to keep the red oxide floor.' She opens the folder just enough to show a few measured lines. 'The difficult part isn't choosing tiles. It's finding out how people actually use a room. The grandmother wants the shelves lower, her son wants an open kitchen, and everyone has a different idea of where the washing machine should go.' She smiles at the page. 'If I only make it look pretty, I've done half the job.' A phone notification lights up. She glances at it, then turns the screen face down. 'My daughter has a chart due Monday. Apparently it needs more glitter. So that's the second project today.' I ask whether she ever gets a quiet hour. 'Sometimes. I have to protect it, otherwise the day fills itself.' She folds the drawings away. 'Anyway, I promised myself I'd finish the measurements before lunch. Nice talking to you, Candy. See you tomorrow, maybe.'"
   },
