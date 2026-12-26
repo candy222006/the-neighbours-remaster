@@ -50,7 +50,7 @@ The playable story follows Candy's first week in town, Monday through Sunday. Ch
 - Phone contacts, private/group neighbourhood messages, a neighbourhood feed, calendar, notifications, camera/gallery memories and a first My Plans invitation tracker.
 - A town map and LIFE panel that share authored neighbour-presence data, with schedule-gated visits to five enterable neighbour homes and a separate grandparents’ home explorer.
 - Optional multi-stage stories for Ananya, Meera, Devika, the four younger neighbours, both grandparents and immediate-family members Lakshmi and Nandini; Raghav and Arjun remain supporting family roles.
-- The first Chapter Two content is now playable: a two-stage shared-square thread plus optional Deepa and Kiran scenes at the Shetty home. The remaining two-week chapter scenes and date-boundary close are still in development.
+- The first Chapter Two content is now playable: a two-stage shared-square thread, optional Deepa and Kiran scenes at the Shetty home, and an optional Ajji veranda scene. Household choices feed conditional callbacks into the shared-square trial; the remaining two-week chapter scenes and date-boundary close are still in development.
 - Six enterable destinations: Ravi Stores, Old Junction tea stall, Kavya's Bakery, Sahana Pharmacy, the morning market and Corner Café.
 - A wallet, inventory and transaction history.
 - Optional scene observations, character presentation metadata, portrait motion and animated scene entrances.
