@@ -333,10 +333,10 @@ test('all Chapter One narration stays inside Candy’s first-person perspective'
   assert.ok(narration.length > 0, 'Chapter One should contain authored first-person narration');
   const violations = [];
   for (const [id, beat] of narration) {
-    if (/\\b(?:you|your|yours|yourself)\\b/i.test(beat.text)) {
+    if (/\b(?:you|your|yours|yourself)\b/i.test(beat.text)) {
       violations.push(id + ': second-person address');
     }
-    if (/\\bCandy(?:'s)?\\b/i.test(beat.text)) {
+    if (/\bCandy(?:'s)?\b/i.test(beat.text)) {
       violations.push(id + ': narrator referred to by name');
     }
   }
