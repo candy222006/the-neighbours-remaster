@@ -160,3 +160,64 @@ test('Rohan’s first meeting remains available on a Nayak evening that does not
   assert.equal(event?.id, 'rohan-first-meeting');
   assert.equal(event?.character, 'rohan-nayak');
 });
+
+
+test('all principal-neighbour arc stages remain available through the integrated resolver by Week Six', () => {
+  const completedOtherArcs = {
+    ananya: ['ananya-ch1-complete'],
+    meera: ['meera-arc-complete'],
+    devika: ['devika-arc-complete']
+  };
+  const paths = [
+    {
+      character: 'ananya',
+      steps: [
+        ['TUESDAY', 'MORNING', 'ananya', ['met-ananya'], 'ananya-ch1-w2-garden'],
+        ['SATURDAY', 'MORNING', 'square', ['met-ananya', 'ananya-ch1-w2-garden-complete'], 'ananya-ch1-w2-square'],
+        ['THURSDAY', 'MORNING', 'market', ['met-ananya', 'ananya-ch1-w2-garden-complete', 'ananya-ch1-w2-square-complete'], 'ananya-ch1-w3-market'],
+        ['SATURDAY', 'MORNING', 'square', ['met-ananya', 'ananya-ch1-w2-garden-complete', 'ananya-ch1-w2-square-complete', 'ananya-ch1-w3-market-complete'], 'ananya-ch1-w3-rain'],
+        ['TUESDAY', 'MORNING', 'ananya', ['met-ananya', 'ananya-ch1-w2-garden-complete', 'ananya-ch1-w2-square-complete', 'ananya-ch1-w3-market-complete', 'ananya-ch1-w3-rain-complete'], 'ananya-ch1-w4-garden'],
+        ['FRIDAY', 'EVENING', 'tea', ['met-ananya', 'ananya-ch1-w2-garden-complete', 'ananya-ch1-w2-square-complete', 'ananya-ch1-w3-market-complete', 'ananya-ch1-w3-rain-complete', 'ananya-ch1-w4-garden-complete'], 'ananya-ch1-w4-tea'],
+        ['FRIDAY', 'MORNING', 'ananya', ['met-ananya', 'ananya-ch1-w2-garden-complete', 'ananya-ch1-w2-square-complete', 'ananya-ch1-w3-market-complete', 'ananya-ch1-w3-rain-complete', 'ananya-ch1-w4-garden-complete', 'ananya-ch1-w4-tea-complete'], 'ananya-ch1-w5-garden'],
+        ['SATURDAY', 'MORNING', 'square', ['met-ananya', 'ananya-ch1-w2-garden-complete', 'ananya-ch1-w2-square-complete', 'ananya-ch1-w3-market-complete', 'ananya-ch1-w3-rain-complete', 'ananya-ch1-w4-garden-complete', 'ananya-ch1-w4-tea-complete', 'ananya-ch1-w5-garden-complete'], 'ananya-ch1-w5-close']
+      ]
+    },
+    {
+      character: 'meera',
+      steps: [
+        ['WEDNESDAY', 'MORNING', 'green-path', ['met-meera'], 'meera-arc-path'],
+        ['TUESDAY', 'EVENING', 'tea', ['met-meera', 'meera-arc-1-complete'], 'meera-arc-consent'],
+        ['FRIDAY', 'MORNING', 'green-path', ['met-meera', 'meera-arc-1-complete', 'meera-arc-2-complete'], 'meera-arc-client-pressure'],
+        ['THURSDAY', 'EVENING', 'tea', ['met-meera', 'meera-arc-1-complete', 'meera-arc-2-complete', 'meera-arc-3-complete'], 'meera-arc-ending']
+      ]
+    },
+    {
+      character: 'devika',
+      steps: [
+        ['WEDNESDAY', 'EVENING', 'tea', ['returned-devika-folder', 'devika-plain-language-talk', 'saturday-contribution-rota'], 'devika-arc-tea'],
+        ['THURSDAY', 'MORNING', 'market', ['returned-devika-folder', 'devika-plain-language-talk', 'saturday-contribution-rota', 'devika-arc-1-complete'], 'devika-arc-market'],
+        ['FRIDAY', 'EVENING', 'tea', ['returned-devika-folder', 'devika-plain-language-talk', 'saturday-contribution-rota', 'devika-arc-1-complete', 'devika-arc-2-complete'], 'devika-arc-boundaries'],
+        ['SUNDAY', 'EVENING', 'tea', ['returned-devika-folder', 'devika-plain-language-talk', 'saturday-contribution-rota', 'devika-arc-1-complete', 'devika-arc-2-complete', 'devika-arc-3-complete'], 'devika-arc-ending']
+      ]
+    }
+  ];
+
+  for (const path of paths) {
+    for (const [day, period, location, flags, expectedId] of path.steps) {
+      const otherFlags = Object.entries(completedOtherArcs)
+        .filter(([character]) => character !== path.character)
+        .flatMap(([, values]) => values);
+      const event = arcs.getCharacterArcEvent(
+        day,
+        period,
+        location,
+        [...flags, ...otherFlags],
+        relationships,
+        6
+      );
+      assert.ok(event, path.character + ' should still expose ' + expectedId + ' by Week Six');
+      assert.equal(event.id, expectedId);
+      assert.equal(event.character, path.character);
+    }
+  }
+});
