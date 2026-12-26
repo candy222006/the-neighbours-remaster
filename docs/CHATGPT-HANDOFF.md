@@ -487,3 +487,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Design records:** docs/GAME-DESIGN.md defines the relationship-led/full-story-access policy; docs/DEVELOPMENT-ROADMAP.md records acceptance criteria; docs/CHAPTER-1-SCRIPT.md contains the source-derived Chapter One cast and importance audit.
 - **Chapter One cast count:** 13 human speaker roles excluding narration: 10 named characters including Candy (9 named supporting characters) and 3 unnamed role-based speakers. The script audit lists each person's importance and first-week contribution.
 - **Limitations:** no manual browser playthrough has been performed. Post-merge main verification run is [#51933476876](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51933476876); refresh its final status. Existing open PR #48 remains separate. Asset-upload hold remains active; no art was inspected or integrated. Android packaging remains deferred.
+
+
+## Current handoff override — 26 December 2026 (Finish Week One before player playthrough)
+
+- The user has delegated creative direction and asked that the complete game be finished before their first playthrough. They do not want interim browser playtests; reserve their first playthrough for the completed Android build.
+- Do not treat manual player testing as a blocker for writing or story completion. Continue automated story/relationship tests, TypeScript checks and production builds throughout development. Final device/playthrough validation belongs to the APK release milestone.
+- Current active branch: story/chapter-one-full-editorial-pass, based on latest main 71cdc61a73caff596cacc346bd4441e762fd908f.
+- First editorial implementation: ported the 33 scene-text changes from the earlier Chapter One Kannada-English editorial branch onto current main without restoring obsolete relationship gates. Routine parenthetical glosses are reduced to 16; all 258 scene beats and existing routes remain intact.
+- Added tests/chapter-one-voice.test.mjs to guard selective gloss use and spoken Kannada presence on every day of Week One.
+- Chapter One remains the immediate writing focus. Finish the Monday–Sunday story, character voice, continuity, callbacks and route outcomes before broadening into more later-week writing. Do not inflate word count for its own sake.
+- Asset-upload hold remains active. Do not inspect, generate, modify or integrate uploaded art. Android packaging remains last, after the full game and approved assets are ready.
