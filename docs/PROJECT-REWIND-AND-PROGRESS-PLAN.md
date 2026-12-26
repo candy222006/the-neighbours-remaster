@@ -1,7 +1,7 @@
 # Project Rewind and Progress Plan
 
 **Audit date:** 27 December 2026  
-**Repository baseline audited:** `main` at `71d76c5689dd0ed491473ed49796871da36ed63b`  
+**Repository baseline audited:** `main` at `c4eda06c385a4a6e3cdc916511b2812c0ab24fd4`  
 **Purpose:** Re-establish one trustworthy picture of what THE NEIGHBOURS is, what is actually implemented, what remains, and the order in which to finish it. This document is a status and execution plan, not a replacement canon.
 
 ## 1. Project identity — the thing we are building
@@ -24,7 +24,7 @@ The game is **not** a third-person 3D free-roam game, a chores checklist, a sequ
 
 ### Main and verification
 
-- Audited `main`: `71d76c5689dd0ed491473ed49796871da36ed63b`.
+- Audited `main`: `c4eda06c385a4a6e3cdc916511b2812c0ab24fd4`.
 - Post-merge main CI after PR #142, run **#52002721824**, passed. PR #145 exact-head CI **#52004587607** passed; post-merge main CI after PR #145, run **#52004810990**, passed.
 - PR #141 (Rohan's Chapter Two scene) exact-head CI **#51999572130** passed and the change is merged.
 - PR #142, documenting the approved Chapter Two duration target, merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI **#52001551476** and post-merge main CI **#52002721824** passed. Its approved 5–6-hour story-only requirement is on `main`.
@@ -33,8 +33,8 @@ The game is **not** a third-person 3D free-roam game, a chores checklist, a sequ
 - PR #146 (Chapter One metrics and Sunday crosswalk) merged as `4db3ae91ae184752262e61b103966cbb513ad3fa`; exact-head CI **#52005138396** and post-merge main CI **#52005408465** passed.
 - PR #147 (neighbour-home action outcomes) merged as `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`; exact-head CI **#52006209128** and post-merge main CI **#52006445087** passed.
 - PR #148 (home interaction milestone documentation) merged as `f2b531e9786118276c0a07f1ee763639403c1992`; exact-head CI **#52006681840** and post-merge main CI **#52006876407** passed.
-- PR #149 (Candy dialogue voice guard and environment PR review) merged as `71d76c5689dd0ed491473ed49796871da36ed63b`; exact-head CI **#52007159607** passed. Post-merge main CI **#52007330767** is in progress at this handoff.
-- PR #150 (daily market stock) is open from `world/market-daily-stock`; exact-head CI **#52007495985** is queued. Do not claim it merged or passed.
+- PR #149 (Candy dialogue voice guard and environment PR review) merged as `71d76c5689dd0ed491473ed49796871da36ed63b`; exact-head CI **#52007159607** and post-merge main CI **#52007330767** passed.
+- PR #150 (daily market stock) merged as `c4eda06c385a4a6e3cdc916511b2812c0ab24fd4`; exact-head CI **#52007567960** passed. Post-merge main CI **#52008928079** is running.
 - PR #26 (Ananya enterable six-room home) was closed as superseded after confirming the current shared home registry already contains Ananya's seven-room enterable home. PR #1 (environment continuity/asset records) remains a draft for selective reconciliation; do not merge it wholesale.
 
 ### Core engine and everyday loop — first versions exist
@@ -157,7 +157,7 @@ For story content, "complete" additionally means the central route is coherent, 
 
 **Purpose:** create reasons to inhabit the town beyond following story scenes.
 
-- [ ] Give the six public destinations changing stock, hours, regulars, crowd levels and repeat-visit callbacks where appropriate.
+- [ ] Extend changing stock, hours, regulars, crowd levels and repeat-visit callbacks across the six public destinations. The first slice is merged for the morning market (PR #150); the bakery daily-batch slice is in progress.
 - [ ] Add meaningful public outdoor spaces and environmental interactions (square, green path/park and lakeside) without adding empty map pins.
 - [ ] Develop ordinary activities and personal routines with proportionate time/cost/consequence.
 - [ ] Build a modest, coherent income/work/economy loop only when it fits Candy's established comfortable background and the town's design; do not force poverty or grind.
