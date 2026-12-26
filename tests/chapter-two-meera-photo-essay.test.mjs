@@ -72,12 +72,17 @@ test('the photo-essay conversation adapts to Meera’s existing arc without reop
   assert.doesNotMatch(finished.text, /client has asked for a sequence/);
 });
 
-test('Meera keeps professional distance after a crossed boundary without hiding the optional scene', async () => {
+test('Meera keeps professional distance after a crossed boundary, while recognising a later repair', async () => {
   const arc = await loadModule('src/story/arcs/meera.ts');
-  const event = arc.getMeeraChapterTwoEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'meera-arc-crossed-boundary'], 2);
-  assert.ok(event);
-  assert.match(event.text, /prints angled slightly towards herself/);
-  assert.match(event.text, /asking about composition, not inviting me to handle the work/);
+  const openBoundary = arc.getMeeraChapterTwoEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'meera-arc-crossed-boundary'], 2);
+  assert.ok(openBoundary);
+  assert.match(openBoundary.text, /prints angled slightly towards herself/);
+  assert.match(openBoundary.text, /asking about composition, not inviting me to handle the work/);
+
+  const repairedBoundary = arc.getMeeraChapterTwoEvent('WEDNESDAY', 'EVENING', 'meera-home', ['met-meera', 'meera-arc-crossed-boundary', 'meera-arc-apologised'], 2);
+  assert.ok(repairedBoundary);
+  assert.doesNotMatch(repairedBoundary.text, /prints angled slightly towards herself/);
+  assert.match(repairedBoundary.text, /earlier disagreement has not vanished/);
 });
 
 test('Meera’s three sequence choices store separate memories and non-romantic outcomes', async () => {
