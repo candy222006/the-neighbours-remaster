@@ -72,6 +72,13 @@ test('every authored Week One scene is reachable from arrival and every route cl
 });
 
 
+test('afternoon lane scenes use an afternoon-specific environment treatment', () => {
+  for (const id of ['friday-noticeboard', 'friday-notice-read', 'sunday-neighbour-walk']) {
+    assert.equal(chapterOneStory[id].period, 'AFTERNOON', id + ' remains an afternoon scene');
+    assert.equal(chapterOneStory[id].background, 'afternoon-lane', id + ' should not use the morning lane palette');
+  }
+});
+
 test('every Chapter One scene carries explicit day and period metadata', () => {
   const missing = Object.entries(chapterOneStory)
     .filter(([, beat]) => !beat.day || !beat.period)

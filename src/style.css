@@ -13,6 +13,7 @@
 .scene-art.effect-rain:after{background:repeating-linear-gradient(105deg,transparent 0 18px,#e4f0ed55 19px,#e4f0ed55 20px,transparent 21px 38px);opacity:.42;animation:rain-fall .55s linear infinite}
 .scene-art.effect-steam:after{background:radial-gradient(ellipse at 48% 78%,#f4eadb66 0 3%,transparent 16%),radial-gradient(ellipse at 54% 72%,#f4eadb44 0 2%,transparent 13%);filter:blur(7px);animation:steam-rise 4s ease-in-out infinite}
 .scene-morning-lane .sky{background:linear-gradient(#9bbdb7,#e4d7b8)}
+.scene-afternoon-lane .sky{background:linear-gradient(#829f9b,#e6c59a)}
 .scene-shop .house{width:72%;height:54%;left:14%;bottom:18%;background:linear-gradient(90deg,#8c7053,#d1b58c,#8c7053)}
 .scene-shop .house:after{width:42%;height:58%;left:29%;background:#3f493b;border:8px solid #8b694a}
 .scene-tea-stall .house{width:60%;height:42%;left:20%;bottom:24%;background:linear-gradient(90deg,#7b5940,#c09a6c,#7b5940)}
