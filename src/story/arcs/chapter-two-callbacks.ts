@@ -53,7 +53,7 @@ export function getChapterTwoCallbackEvent(
   flags: string[],
   week: number
 ): CharacterArcEvent | null {
-  if (week < 3) return null;
+  if (week !== 3 || has(flags, 'chapter-two-complete')) return null;
   const callbackWindow =
     (day === 'SATURDAY' && period === 'EVENING') ||
     (day === 'SUNDAY' && ['MORNING', 'AFTERNOON', 'EVENING'].includes(period));
