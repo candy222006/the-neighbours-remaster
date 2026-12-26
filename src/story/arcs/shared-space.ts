@@ -45,9 +45,9 @@ function openingText(flags: string[]): string {
   ].filter(Boolean).join(' ');
 
   const leadLine: Record<SharedSpaceLead, string> = {
-    ananya: 'Ananya: “I have sketched a few ways to arrange the bench, but I want to understand how people actually use the path before I settle on anything.”',
-    meera: 'Meera: “People keep pausing under the tree, then shifting when someone comes through with a bicycle. We should look at how the space is used, not just how it photographs.”',
-    devika: 'Devika: “Before anyone treats the noticeboard or a rota as a rule, we should be clear about what residents have actually agreed to.”'
+    ananya: '“I have sketched a few ways to arrange the bench, but I want to understand how people actually use the path before I settle on anything.”',
+    meera: '“People keep pausing under the tree, then shifting when someone comes through with a bicycle. We should look at how the space is used, not just how it photographs.”',
+    devika: '“Before anyone treats the noticeboard or a rota as a rule, we should be clear about what residents have actually agreed to.”'
   };
 
   return 'The square is busier than it was the first time I came through. A child is balancing a paper cup on the low wall. Someone has left a folded newspaper on the bench, and one corner of the noticeboard is lifting in the breeze. ' +
@@ -109,9 +109,9 @@ function trialText(flags: string[]): string {
 
   const lead = leadFor(flags) ?? 'ananya';
   const leadLine: Record<SharedSpaceLead, string> = {
-    ananya: 'Ananya: “We have seen how people use it. Now we can adjust the layout around the clear path and the places where people actually pause.”',
-    meera: 'Meera: “The photographs show where people pause and where they move through. It is easier to talk about the space when we can see how it is being used.”',
-    devika: 'Devika: “We have enough to review the arrangement. We should record what worked and leave the parts that need adjustment open.”'
+    ananya: '“We have seen how people use it. Now we can adjust the layout around the clear path and the places where people actually pause.”',
+    meera: '“The photographs show where people pause and where they move through. It is easier to talk about the space when we can see how it is being used.”',
+    devika: '“We have enough to review the arrangement. We should record what worked and leave the parts that need adjustment open.”'
   };
 
   return callback + ' ' + observations +
