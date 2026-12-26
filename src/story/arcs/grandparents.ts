@@ -153,9 +153,7 @@ export function getAjjiChapterTwoEvent(
   ) return null;
 
   const plantHistory = has(flags, 'ajji-arc-3-complete')
-    ? has(flags, 'ajji-arc-keep-jasmine')
-      ? 'The jasmine she kept for herself is still on the veranda; the cutting for the square is a different one.'
-      : 'The market exchange has already happened, and she has kept one plant for the veranda.'
+    ? 'The market exchange has already happened, and the jasmine she kept for the veranda is still there. The cutting for the square is a different one.'
     : has(flags, 'ajji-arc-2-complete')
       ? 'She has already decided that the exchange should stay small and that people should take only what they can care for.'
       : has(flags, 'ajji-arc-1-complete')
