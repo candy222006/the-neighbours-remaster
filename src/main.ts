@@ -1609,10 +1609,21 @@ function getSaveSlotDetails(id: string): SaveSlotDetails | null {
 }
 
 function getCurrentGameDate(): Date {
-  const beat = state.mode === 'story' ? story[state.beatId] : null;
-  if (beat?.day) {
-    const dayIndex = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'].indexOf(beat.day.toUpperCase());
-    if (dayIndex >= 0) return getWorldDate({ ...state.world, dayIndex });
+  if (state.mode === 'story') {
+    let storyDay = story[state.beatId]?.day;
+    if (!storyDay) {
+      for (let index = state.readBeats.length - 1; index >= 0; index--) {
+        const previouslyRead = story[state.readBeats[index]];
+        if (previouslyRead?.day) {
+          storyDay = previouslyRead.day;
+          break;
+        }
+      }
+    }
+    if (storyDay) {
+      const dayIndex = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'].indexOf(storyDay.toUpperCase());
+      if (dayIndex >= 0) return getWorldDate({ ...state.world, dayIndex });
+    }
   }
   return getWorldDate(state.world);
 }
