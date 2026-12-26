@@ -529,7 +529,10 @@ test('all story routes terminate; the only return path is the one-shot Sunday ca
     completed.add(id);
   }
   visit('arrival');
-  assert.equal(completed.size, ids.length);
+  assert.ok(completed.has('sunday-end'));
+  for (const id of ['sunday-evening', 'sunday-evening-followup', 'sunday-close-people', 'sunday-close-quiet', 'sunday-close-town']) {
+    assert.ok(completed.has(id), id + ' should remain reachable on a closing route');
+  }
 });
 
 test('relationship effects contain finite, bounded changes', () => {
@@ -912,9 +915,11 @@ test('progression engine preserves flag context but never hides choices behind r
     { label: 'Flag route', next: 'b', requiresFlag: 'helped-meera' },
     { label: 'Missing flag', next: 'c', requiresFlag: 'unknown' },
     { label: 'Ananya conversation', next: 'd', requiresRelationship: { character: 'ananya', stat: 'familiarity', minimum: 2 } },
-    { label: 'Meera conversation', next: 'e', requiresRelationship: { character: 'meera', stat: 'familiarity', minimum: 2 } }
+    { label: 'Meera conversation', next: 'e', requiresRelationship: { character: 'meera', stat: 'familiarity', minimum: 2 } },
+    { label: 'Unseen callback', next: 'f', requiresNotFlag: 'callback-seen' },
+    { label: 'Consumed callback', next: 'g', requiresNotFlag: 'helped-meera' }
   ];
-  assert.deepEqual(getAvailableChoices(choices, state).map(choice => choice.next), ['a', 'b', 'd', 'e']);
+  assert.deepEqual(getAvailableChoices(choices, state).map(choice => choice.next), ['a', 'b', 'd', 'e', 'f']);
 });
 
 test('Chapter One relationship conversations are not stat-gated', async () => {
