@@ -3312,8 +3312,11 @@ function startAnanyaFirstMeetingCutscene(): void {
   if (!caption || !kicker) return;
   kicker.textContent = 'FIRST MEETING · ANANYA';
   overlay.hidden = false;
+  let cameraState = { x: 0, y: 0, zoom: 1 };
+  let cameraAnimation: Animation | null = null;
   const playback = playCutscene(ANANYA_FIRST_MEETING_CUTSCENE, {
     render: cutsceneState => {
+      cameraState = cutsceneState.camera;
       if (cutsceneState.background) {
         $('#scene-art').className = 'scene-art scene-' + cutsceneState.background + ' time-morning effect-' + (cutsceneState.ambient || 'none') + ' cutscene-scene';
       }
@@ -3327,19 +3330,47 @@ function startAnanyaFirstMeetingCutscene(): void {
         character.style.bottom = actor.y + '%';
         character.classList.add('cutscene-character');
       }
+      if (cutsceneState.camera.zoom !== 1 || cutsceneState.camera.x !== 0 || cutsceneState.camera.y !== 0) {
+        const scene = $('#scene-art');
+        scene.style.transformOrigin = 'center center';
+        scene.style.transform = 'translate(' + cameraState.x + '%, ' + cameraState.y + '%) scale(' + cameraState.zoom + ')';
+      }
       const captionText = cutsceneState.captions[cutsceneState.captions.length - 1] ?? '';
       caption.textContent = captionText;
       overlay.classList.toggle('has-caption', captionText.length > 0);
     },
-    animate: step => new Promise(resolve => {
-      const character = $('#character');
-      character.style.transition = 'left ' + step.durationMs + 'ms cubic-bezier(.2,.75,.25,1), bottom ' + step.durationMs + 'ms ease-out';
-      character.style.left = step.x + '%';
-      character.style.bottom = step.y + '%';
-      window.setTimeout(resolve, step.durationMs);
-    }),
+    animate: step => {
+      if (step.type === 'camera') {
+        const scene = $('#scene-art');
+        scene.style.animation = 'none';
+        const animation = scene.animate(
+          [
+            { transform: 'translate(' + cameraState.x + '%, ' + cameraState.y + '%) scale(' + cameraState.zoom + ')' },
+            { transform: 'translate(' + step.x + '%, ' + step.y + '%) scale(' + step.zoom + ')' }
+          ],
+          { duration: step.durationMs, easing: 'ease-in-out', fill: 'forwards' }
+        );
+        cameraAnimation = animation;
+        return new Promise(resolve => {
+          animation.onfinish = () => {
+            animation.cancel();
+            if (cameraAnimation === animation) cameraAnimation = null;
+            resolve();
+          };
+        });
+      }
+      return new Promise(resolve => {
+        const character = $('#character');
+        character.style.transition = 'left ' + step.durationMs + 'ms cubic-bezier(.2,.75,.25,1), bottom ' + step.durationMs + 'ms ease-out';
+        character.style.left = step.x + '%';
+        character.style.bottom = step.y + '%';
+        window.setTimeout(resolve, step.durationMs);
+      });
+    },
     cancelAnimations: () => {
       $('#character').style.transition = 'none';
+      cameraAnimation?.cancel();
+      cameraAnimation = null;
     }
   }, EMPTY_CUTSCENE_STATE);
   activeCutscene = playback;
@@ -3355,6 +3386,10 @@ function startAnanyaFirstMeetingCutscene(): void {
     character.style.left = '';
     character.style.bottom = '';
     character.classList.remove('cutscene-character');
+    const scene = $('#scene-art');
+    scene.style.transform = '';
+    scene.style.transformOrigin = '';
+    scene.style.animation = '';
     activeCutscene = null;
     save(true);
     render();
