@@ -1377,3 +1377,28 @@ The immediate-family relationship is active from Monday, 8 June, not introduced 
 - Each message can be answered in the private chat, and each family conversation offers a direct call action. Calls made from the phone during Chapter One are optional and do not advance or overwrite the chapter's authored story clock.
 - The existing Friday individual video calls and Sunday group video call remain meaningful, authored scenes. The Week Two–Six multi-stage arcs remain optional deeper stories layered over the daily relationship; they are not the first time Candy hears from either character.
 - Daily messages and replies are saved in the phone history and journal. They do not grant automatic relationship-stat increases.
+
+
+## Chapter One cast and narrative-weight audit — 26 December 2026
+
+A source audit of the executable Week One scene graph finds **10 named characters including Candy** (9 named supporting characters), plus **3 unnamed speaking roles** used for neighbourhood texture. Narration is not counted as a person. This is the Chapter One cast—not the full campaign roster. The Shetty and Nayak household residents introduced in later story material are not counted as Chapter One characters.
+
+| Character | Chapter One importance | Role in the first week |
+|---|---|---|
+| Candy | Protagonist — central | First-person viewpoint; every scene and choice is experienced through him. |
+| Srinivasa Rao (Ajja) | High — household co-lead | Daily home presence, family history, local knowledge and the first sense of belonging. |
+| Saraswathi Rao (Ajji) | High — household co-lead | Daily home presence, practical routines, warmth, household changes and her own perspective. |
+| Ananya Rao | Major — neighbour lead | First substantial neighbour relationship; garden, design, family life and the Saturday community activity. |
+| Meera Iyer | Major — neighbour lead | Creative/photography thread, personal interests, privacy and the green-path encounters. |
+| Devika Menon | Major — neighbour lead | Community organisation, professional boundaries, practical help and her own quieter interests. |
+| Lakshmi Rao (Amma) | Major supporting family presence | Friday video call and personal conversation, plus daily phone contact from Day One across the longer opening campaign. |
+| Nandini Rao (Akka) | Major supporting family presence | Friday video call, course/creative thread, affectionate sibling banter and daily phone contact from Day One. |
+| Raghav Rao (Appa) | Supporting family role | Appears in the family call/group-call context; establishes the wider family without a parallel first-week arc. |
+| Arjun Rao | Supporting family role | Appears in the family call context and sibling exchanges; supports the family texture without a parallel first-week arc. |
+| Shopkeeper | Minor recurring local role | Recognises the grandparents' family and gives the town a lived-in social memory. |
+| Tea-stall owner | Minor local role | Grounds the tea stall as a regular neighbourhood place. |
+| Older tea-stall regular (one speaking role) | Minor atmospheric role | Brief Kannada conversation and local ambience; not a developed character arc. |
+
+**How to read the importance labels:** “Major” means a distinct relationship/story thread in the opening week; “high” means a continuing household anchor; “supporting” means meaningful family presence but less first-week scene time; “minor” means local colour rather than a developed personal storyline. The labels describe Chapter One's current authored emphasis, not anyone's worth or their importance in later chapters. Amma and Nandini's later multi-week arcs deepen relationships already present from Day One; they do not retroactively make them Week Two introductions.
+
+The source-level count is based on distinct speaker values in src/story/chapter-1.ts, excluding Narration: 13 human speaker roles, of which 10 are named (including Candy) and 3 are role labels. Optional phone content and later-week arcs deepen this cast but do not change the first-week count above.

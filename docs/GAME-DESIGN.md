@@ -102,3 +102,18 @@ Dialogue settings include slow, normal, fast and instant text speeds. Previously
 - Responsive layouts across Android screen sizes.
 - Performance-conscious image/audio loading.
 - No permanent network dependency for core gameplay.
+
+
+## Relationship-led choices and complete-story access — 26 December 2026
+
+The narrative is relationship-driven, not route-exclusive. Relationship values (familiarity, trust, chemistry, affection and respect) influence dialogue tone, remembered details, invitations, scene variations and authored outcomes. **A relationship threshold must never hide a dialogue choice or block a character's main story.** Players should not need a perfect answer sequence or a second playthrough to experience the chapter's substantial content.
+
+- Relationship values shape how a scene unfolds, not whether the scene exists.
+- A low or uneven relationship can produce guarded, awkward, cordial or boundary-conscious dialogue; it does not erase the scene.
+- Character arcs remain available through their authored schedule and story progression. A missed encounter should be offered again at a later sensible opportunity where the arc permits it.
+- Choices still matter: they change relationship dimensions, memories, flags, callbacks, tone and specific consequences. Respecting a boundary, disagreeing thoughtfully or giving someone space can matter as much as being warm.
+- Flag-gated choices are reserved for contextual callbacks that only make sense after a referenced event occurred (for example, mentioning a photo walk that Candy actually shared). These are not relationship-score gates and must not conceal a character's core arc.
+- Permanent loss of substantial story content is reserved for rare, explicit, consequential decisions—not ordinary dialogue or a hidden stat check.
+- Do not turn relationship development into a visible points-farming exercise. Characters retain independent personalities, boundaries and agency.
+
+The intended player promise: experience the whole story in one natural playthrough; relationships determine its texture and consequences.

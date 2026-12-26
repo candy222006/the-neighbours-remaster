@@ -1231,13 +1231,13 @@ export const chapterOneStory: Story = {
       { label: '“I’m starting to recognise the place—and the people.”', next: 'sunday-close-people' },
       { label: '“I liked having a few quiet days.”', next: 'sunday-close-quiet' },
       { label: '“There’s still a lot I haven’t seen.”', next: 'sunday-close-town' },
-      { label: 'Ask Ajja what Ananya has been working on lately.', next: 'sunday-relationship-ananya', requiresRelationship: { character: 'ananya', stat: 'familiarity', minimum: 2 } },
+      { label: 'Ask Ajja what Ananya has been working on lately.', next: 'sunday-relationship-ananya' },
       { label: 'Ask whether Ananya finished the kitchen drawings.', next: 'sunday-ananya-work-callback', requiresFlag: 'ananya-work-talk' },
-      { label: 'Ask whether Meera has lived here long.', next: 'sunday-relationship-meera', requiresRelationship: { character: 'meera', stat: 'familiarity', minimum: 2 } },
-      { label: 'Ask Ajji how Devika became involved in the neighbourhood.', next: 'sunday-relationship-devika', requiresRelationship: { character: 'devika', stat: 'familiarity', minimum: 2 } },
-      { label: 'Ask Ajji whether Devika was relieved to have the rota organised.', next: 'sunday-rota-devika', requiresFlag: 'saturday-contribution-rota', requiresRelationship: { character: 'devika', stat: 'respect', minimum: 1 } },
-      { label: 'Ask Ajja whether Ananya appreciated having time to hear everyone out.', next: 'sunday-listened-ananya', requiresFlag: 'saturday-contribution-listened', requiresRelationship: { character: 'ananya', stat: 'trust', minimum: 1 } },
-      { label: 'Ask Ajji whether Meera got her camera gear back in one piece.', next: 'sunday-tools-meera', requiresFlag: 'saturday-contribution-tools', requiresRelationship: { character: 'meera', stat: 'familiarity', minimum: 1 } },
+      { label: 'Ask whether Meera has lived here long.', next: 'sunday-relationship-meera' },
+      { label: 'Ask Ajji how Devika became involved in the neighbourhood.', next: 'sunday-relationship-devika' },
+      { label: 'Ask Ajji whether Devika was relieved to have the rota organised.', next: 'sunday-rota-devika', requiresFlag: 'saturday-contribution-rota' },
+      { label: 'Ask Ajja whether Ananya appreciated having time to hear everyone out.', next: 'sunday-listened-ananya', requiresFlag: 'saturday-contribution-listened' },
+      { label: 'Ask Ajji whether Meera got her camera gear back in one piece.', next: 'sunday-tools-meera', requiresFlag: 'saturday-contribution-tools' },
       { label: 'Mention helping Ananya with the saplings.', next: 'sunday-callback-ananya', requiresFlag: 'saturday-contribution-ananya' },
       { label: 'Mention helping Meera document the morning.', next: 'sunday-callback-meera', requiresFlag: 'saturday-contribution-meera' },
       { label: 'Mention helping Devika organise the work.', next: 'sunday-callback-devika', requiresFlag: 'saturday-contribution-devika' },
@@ -1792,7 +1792,7 @@ export const chapterOneStory: Story = {
     choices: [
       { label: 'Stop by Ananya’s garden if she is outside.', next: 'sunday-ananya-personal', requiresFlag: 'met-ananya' },
       { label: 'Look for Meera near the green path.', next: 'sunday-meera-personal', requiresFlag: 'met-meera' },
-      { label: 'Stop at the tea stall; Devika sometimes takes a quiet break there.', next: 'sunday-devika-personal', requiresRelationship: { character: 'devika', stat: 'familiarity', minimum: 1 } },
+      { label: 'Stop at the tea stall; Devika sometimes takes a quiet break there.', next: 'sunday-devika-personal' },
       { label: 'Keep walking and enjoy the afternoon alone.', next: 'sunday-evening' }
     ]
   },

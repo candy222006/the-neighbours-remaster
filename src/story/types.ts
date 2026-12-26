@@ -51,7 +51,6 @@ export type Choice = {
   next: string;
   effects?: ChoiceEffect[];
   requiresFlag?: string;
-  requiresRelationship?: { character: CharacterKey; stat: keyof RelationshipStats; minimum: number };
 };
 
 export type Beat = {
