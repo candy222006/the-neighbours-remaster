@@ -41,6 +41,8 @@ test('C2-13 is restricted to the post-trial Saturday-evening through Sunday-even
   assert.equal(callbacks.getChapterTwoCallbackEvent('SATURDAY', 'EVENING', 'nayak-home', flags, 2), null);
   assert.equal(callbacks.getChapterTwoCallbackEvent('SUNDAY', 'NIGHT', 'nayak-home', flags, 3), null);
   assert.equal(callbacks.getChapterTwoCallbackEvent('MONDAY', 'EVENING', 'nayak-home', flags, 3), null);
+  assert.equal(callbacks.getChapterTwoCallbackEvent('SATURDAY', 'EVENING', 'nayak-home', flags, 4), null);
+  assert.equal(callbacks.getChapterTwoCallbackEvent('SUNDAY', 'EVENING', 'tea', ['met-devika', 'c2-devika-agreement-complete', 'chapter-two-complete'], 3), null);
 });
 
 test('each C2-13 callback is grounded in an existing around schedule window', async () => {
