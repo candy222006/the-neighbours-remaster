@@ -111,7 +111,7 @@ export class AudioManager {
     this.settings = normalizeAudioSettings({ ...this.settings, ...settings });
     for (const entry of this.active.values()) {
       entry.targetVolume = this.targetVolume(entry.asset);
-      this.fade(entry);
+      if (this.unlocked && !this.suspended) this.fade(entry);
     }
     this.syncDesiredAudio();
   }
