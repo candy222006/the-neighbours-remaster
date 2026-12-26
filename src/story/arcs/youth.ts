@@ -243,6 +243,6 @@ export function getTaraArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
 export function getYouthCharacterArcEvent(day: WorldDay, period: WorldPeriod, locationId: LocationId, flags: string[]): CharacterArcEvent | null {
   return getIshaArcEvent(day, period, locationId, flags)
     ?? getKabirArcEvent(day, period, locationId, flags)
-    ?? getRohanArcEvent(day, period, locationId, flags)
-    ?? getTaraArcEvent(day, period, locationId, flags);
+    ?? getTaraArcEvent(day, period, locationId, flags)
+    ?? getRohanArcEvent(day, period, locationId, flags);
 }

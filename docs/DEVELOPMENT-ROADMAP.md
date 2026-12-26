@@ -4,13 +4,13 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Ananya completion guard and arc accessibility)
+## Latest editorial update — 26 December 2026 (integrated arc-access audit)
 
-Merged PR #122 adds regression coverage for two resolver-priority overlaps where Ananya's Thursday market and Friday tea scenes temporarily take priority over Devika's corresponding stages. The tests verify that Devika's unfinished stages return at the next weekly opportunity rather than becoming permanently inaccessible. Exact PR-head CI #51984711076 and post-merge main CI #51984825190 passed 272 tests, story/relationship validation, TypeScript checking and production build.
+Merged PR #123 aligns Ananya's final Week Five selector guard with the completion flag written by the event. The exact-head and post-merge main CI runs #51985082454 and #51985197411 both passed 273 tests, story/relationship validation, TypeScript checking and production build. The focused source scan found one completion-flag mismatch across the current character-arc selectors; that mismatch is fixed.
 
-Open PR #123 fixes a separate completion-flag mismatch in Ananya's final Week Five scene selector. The event saves `ananya-ch1-close-complete`, but its guard checked a different `ananya-ch1-w5-close-complete` flag. The selector now checks the flag the event actually writes, and a functional regression test confirms the completed scene is not offered again even without the aggregate `ananya-ch1-complete` flag. This closes a latent selector inconsistency; normal runtime also sets the aggregate chapter-complete flag.
+Open PR #124 extends integrated resolver coverage to all authored youth and grandparent arc stages. The new test exposed a real collision at the Nayak home: Rohan's first-meeting selector was eligible on every evening, so it could take priority over Tara's Friday closing scene. The youth resolver now checks Tara before Rohan, preserving Tara's scheduled close while leaving Rohan's first meeting available on non-overlapping evenings. Regression tests cover both routes with week-six context and low relationship stats. PR #124 is open; use its current head and CI for status.
 
-The Week One voice passes for the five core leads and household anchors remain merged. Campaign accessibility review continues across youth, grandparent and family arcs. This is not full Weeks Two–Six accessibility certification. Asset-upload hold and Android-packaging deferral remain in force.
+The two known Ananya/Devika resolver-priority overlaps are covered by merged PR #122 and only delay Devika's stages by one weekly slot. The wider Weeks Two–Six accessibility audit remains incomplete; family-call catch-up, missed-stage recurrence and outcome matrices still need review. Asset-upload hold and Android-packaging deferral remain in force.
 
 ## Previous editorial update — 26 December 2026 (Srinivasa dialogue voice pass)
 
