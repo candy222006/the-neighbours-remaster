@@ -308,7 +308,7 @@ export const chapterOneStory: Story = {
     text: "“ನಿನ್ನ ಅಜ್ಜ ಇನ್ನೂ ಬೆಳಗ್ಗೆ paper ಓದುತ್ತಾರಾ?” the older man asks. Before I can answer, his friend cuts in: “Paper ಓದೋದು ಸರಿ, ಆದರೆ news ಕೇಳಿ blood pressure ಏರಿಸಿಕೊಳ್ಳಬಾರದು.” They disagree about whether the road repair has actually improved traffic. The tea-stall owner sets down another glass and tells them both to move their elbows before somebody’s tea ends up on the newspaper. Their argument pauses for exactly three sips. One of them asks whether I am staying with Srinivasa and Saraswathi. When I say yes, he nods as though a piece of local information has been confirmed. “Then you will hear the same road story every morning. Your grandfather has been telling it since the first pothole.” His friend insists the pothole was smaller then. Neither can agree on the year. They ask whether I have tried the tea without sugar, then immediately tell me not to. “First learn the place,” the owner says. “After that, you can start having opinions.”"
   },
   "tuesday-ananya-open": {
-    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING",
+    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
     text: "'Candy, right? I’m Ananya. I think I saw you when you were much shorter and very serious about the biscuit tin.' She shifts a parcel of potting mix against her hip. 'I’m trying to finish this before I have to leave for school pickup. The garden has chosen today to demand attention.' She says it with the weary affection of someone negotiating with a familiar, slightly unreasonable housemate.",
     choices: [
       { label: 'Ask what she is trying to grow.', next: 'tuesday-ananya-garden-chat' },
@@ -317,7 +317,7 @@ export const chapterOneStory: Story = {
     ]
   },
   "tuesday-ananya-brief": {
-    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING",
+    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
     text: "'Candy, okay. Nice to meet you properly.' She gives a quick nod, keeping one hand on the parcel so it does not slide. 'I’m in the middle of a small garden emergency, so forgive me if I’m not very sociable today. ಈ ಗಿಡಗಳಿಗೆ timing sense ಇಲ್ಲ.' A leaf has caught on her sleeve; she notices it and brushes it away.",
     choices: [
       { label: 'Ask what happened to the plants.', next: 'tuesday-ananya-garden-chat' },
@@ -326,23 +326,23 @@ export const chapterOneStory: Story = {
     ]
   },
   "tuesday-ananya-task": {
-    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "LATE MORNING", next: "tuesday-end", enterFlags: ["joined-lane-group"],
+    speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING", next: "tuesday-end", enterFlags: ["joined-lane-group"],
     text: "She sets the parcel down and checks the soil near a row of pots. 'ಇದಕ್ಕೆ ನೀರು ಹಾಕಿದ್ರೆ ಸಾಕು ಅಂತ ಅನಿಸ್ತು, but apparently I nearly drowned it.' Her phone lights up on the veranda table. She glances at the message, smiles to herself and turns it face down again. 'I’ll add you to the lane WhatsApp group, okay? Mostly water-supply notices and parcels delivered to the wrong house. Useful, occasionally noisy.' She taps out a quick invitation. 'Anyway, welcome back to the lane. If you need directions, ask Ajja. If you need the actual current version, ask someone under forty.' She laughs, then returns to the plants."
   },
   "wednesday-path-detail": {
-    speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera",
+    speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera",
     text: "The path narrows where the rain trees lean over it. A man in a faded cricket shirt is trying to coax a reluctant dog past a puddle. Near the wall, someone has left a row of small clay pots to catch the runoff from a drainpipe. The place is not untouched nature; it is a green strip that people keep adjusting to fit their ordinary lives. I slow down where the path opens again. A woman carrying a cloth bag steps aside to let a cyclist pass, then returns to speaking on the phone. The drain channel is partly hidden by grass, but the water is moving. A few leaves have collected where the path dips. I can hear traffic from the main road without seeing it. There is a bench farther ahead, its paint worn where people rest their hands. I sit for a moment, then stand again when a pair of schoolchildren come around the bend, arguing about whose turn it is to carry a project model."
   },
   "wednesday-square-detail": {
-    speaker: "Narration", background: "town-square", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera",
+    speaker: "Narration", background: "town-square", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera",
     text: "A bus pulls away with a rattle, leaving behind the smell of wet dust and diesel. At the bakery, a worker carries a tray through the side door. Two college students share one earbud while waiting near the photocopy shop. I buy a bottle of water and check the street names on the small board beside the bus shelter. The square is easier to understand when I stop treating it like a landmark and watch what people use it for. A delivery rider waits near the curb while a shopkeeper checks a parcel label. A woman crosses with a bag of vegetables balanced against her hip. The bus shelter has a faded route map, but the handwritten timings taped beside it look newer. I ask the photocopy-shop owner whether the café is farther down the road. He points with his chin and says it is easier to walk than explain. I follow the direction, passing a row of low buildings with open shutters and potted plants near their entrances."
   },
   "wednesday-meera-work": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-intro",
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-intro",
     text: "'I’m trying to finish a small set of photographs before the light changes. Client wants something that feels local, not like a travel brochure.' She checks the camera screen, then looks back at the hedge. 'ಎಲ್ಲರೂ ಹೂವನ್ನೇ photo ತೆಗೀತಾರೆ. I’m trying to get the rain marks on the leaves without making the whole thing look staged.' She says it lightly, but her attention has already returned to the frame."
   },
   "wednesday-meera-photo-followup": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING",
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
     text: "'See the corner here? It’s not technically perfect. The focus slips a little, but I like that the background is still alive.' She zooms in, then out again. 'ಕೆಲವೊಮ್ಮೆ perfect photo ಬೇಡ. It should feel like you were standing there.' She asks whether I take pictures often. Before I can give a proper answer, a cyclist rings a bell behind us and she steps aside to let him pass.",
     choices: [
       { label: "Ask how she balances a client's brief with her own eye.", next: "wednesday-meera-client-work", effects: [{ character: "meera", changes: { familiarity: 1 }, memory: "Meera explained how she balances a client's brief with her own photographic judgement.", flag: "meera-client-work-talk" }] },
@@ -351,7 +351,7 @@ export const chapterOneStory: Story = {
     ]
   },
   "wednesday-meera-client-work": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING",
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
     text: "She glances at the message preview on her phone. 'The client wants the place to look welcoming, but they keep sending examples where nobody lives there. No wires, no laundry, no people crossing the frame.' She laughs softly. 'ನಮ್ಮ ಊರು ಹಾಗೆ ಇಲ್ಲ. A real place has all those things. I can make the picture clean without pretending the town is empty.' She says the client is not difficult, exactly; they are trying to imagine what will make someone book a stay. Her job is to understand that and still make something honest. 'Sometimes the brief gets better after you ask what they actually mean.'",
     choices: [
       { label: 'Ask what she photographs when nobody is paying her.', next: 'wednesday-meera-personal-work' },
@@ -360,7 +360,7 @@ export const chapterOneStory: Story = {
     ]
   },
   "wednesday-meera-photo-eye": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING",
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
     text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'ನಾನು peopleನ್ನ pose ಮಾಡಿಸೋದಕ್ಕಿಂತ, ಅವರು ತಮ್ಮ ಕೆಲಸ ಮಾಡ್ತಿರೋದು capture ಮಾಡೋದು ಇಷ್ಟ.' She says a photograph can be beautiful without turning its subject into decoration. Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
     choices: [
       { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo' },
@@ -369,15 +369,15 @@ export const chapterOneStory: Story = {
     ]
   },
   "wednesday-meera-give-space": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-close",
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-close",
     text: "I tell her I should let her finish before the light changes again. 'ಅಯ್ಯೋ, thanks. I was trying not to look at the time every ten seconds.' She checks the preview once more and slips the phone into her pocket. 'Freelance work has flexible hours, which is a polite way of saying the deadline follows you everywhere.' She smiles, not asking me to stay. 'Next time, if you see me taking a picture, you can tell me whether it looks like the place you remember.' It is an easy invitation, not an appointment.",
   },
   "wednesday-meera-brief-followup": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-meera-close",
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-close",
     text: "'No worries. I won’t keep you standing here.' She adjusts the strap on her shoulder and checks a message. 'I have to send a preview before lunch. Freelance life ಅಂದ್ರೆ freedom ಇದೆ, but deadlines ಕೂಡ ಇವೆ.' She says it with a grin that suggests she has made peace with the contradiction, at least for this morning."
   },
   "wednesday-meera-close-extra": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "LATE MORNING", next: "wednesday-afternoon",
+    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-afternoon",
     text: "'ನೀನು ಇಲ್ಲಿ ಕೆಲವು ದಿನ ಇರ್ತೀಯಾ? Then we’ll probably run into each other again.' It is not a promise or an invitation, just the practical confidence of someone who knows the paths cross. She lifts the camera in a small goodbye. 'ಸರಿ, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
   },
   "wednesday-evening-detail": {
@@ -391,7 +391,7 @@ export const chapterOneStory: Story = {
   'tuesday-later': {
     speaker: 'Saraswathi',
     day: 'TUESDAY',
-    period: 'LATE',
+    period: 'MORNING',
     background: 'living-room',
     next: 'tuesday-lane',
     text: 'ಸರಿ, ಆತುರ ಏನಿಲ್ಲ. ಹೊರಗೆ ಹೋಗುವಾಗ ಹೇಳು. A little later, I decide to stretch my legs and take the list anyway.'
@@ -399,7 +399,7 @@ export const chapterOneStory: Story = {
   'tuesday-lane': {
     speaker: 'Narration',
     day: 'TUESDAY',
-    period: 'LATE',
+    period: 'MORNING',
     background: 'morning-lane',
     effect: 'breeze',
     next: 'tuesday-shop',
@@ -408,7 +408,7 @@ export const chapterOneStory: Story = {
   'tuesday-shop': {
     speaker: 'Shopkeeper',
     day: 'TUESDAY',
-    period: 'LATE',
+    period: 'MORNING',
     background: 'shop',
     text: 'ಓಹೋ, ರಾವ್ ಅವರ ಮೊಮ್ಮಗನಾ? ಚಿಕ್ಕವನಿದ್ದಾಗ biscuit ಡಬ್ಬಿಗಳನ್ನೇ ನೋಡ್ತಿದ್ದೆ! Still the same, ah?',
     choices: [
@@ -419,7 +419,7 @@ export const chapterOneStory: Story = {
   'tuesday-shop-chat': {
     speaker: 'Candy',
     day: 'TUESDAY',
-    period: 'LATE',
+    period: 'MORNING',
     background: 'shop',
     next: 'tuesday-shop-followup',
     text: 'ನನಗೆ ಅಂಗಡಿ ಅಷ್ಟು ನೆನಪಿಲ್ಲ. ಆದರೆ ಬಿಸ್ಕತ್ ಮಾತ್ರ ಖಂಡಿತ ನೆನಪಿರುತ್ತೆ. The shopkeeper laughs and points down the junction. “ಚಹಾ ಅಂಗಡಿ ಅಲ್ಲೇ ಇದೆ. ಕೆಟ್ಲಿ ಸದ್ದು ಕೇಳಿಸುತ್ತೆ.”'
@@ -427,7 +427,7 @@ export const chapterOneStory: Story = {
   'tuesday-tea': {
     speaker: 'Tea-stall owner',
     day: 'TUESDAY',
-    period: 'LATE',
+    period: 'MORNING',
     background: 'tea-stall',
     effect: 'steam',
     text: 'ಚಹಾ ಬೇಕಾ? Sugar ಕಡಿಮೆಯಾ, ಜಾಸ್ತಿಯಾ?',
@@ -439,7 +439,7 @@ export const chapterOneStory: Story = {
   'tuesday-regulars': {
     speaker: 'Regular 1',
     day: 'TUESDAY',
-    period: 'LATE',
+    period: 'MORNING',
     background: 'tea-stall',
     effect: 'steam',
     next: 'tuesday-regulars-chat',
@@ -448,7 +448,7 @@ export const chapterOneStory: Story = {
   'tuesday-ananya': {
     speaker: 'Ananya',
     day: 'TUESDAY',
-    period: 'LATE',
+    period: 'MORNING',
     background: 'ananya-garden',
     effect: 'breeze',
     text: 'ಹಾಯ್! ನೀನು Srinivasa uncle ಅವರ ಮೊಮ್ಮಗ ಅಲ್ವಾ? I’m Ananya. ನಿನ್ನ ಹೆಸರು?',
@@ -460,7 +460,7 @@ export const chapterOneStory: Story = {
   'tuesday-ananya-bye': {
     speaker: 'Ananya',
     day: 'TUESDAY',
-    period: 'LATE',
+    period: 'MORNING',
     background: 'ananya-garden',
     next: 'tuesday-ananya-task',
     text: 'ಚೆನ್ನಾಗಿದೆ. ಆರಾಮಾಗಿ ಹೊಂದಿಕೊಳ್ಳು. Take your time, okay? ಈಗ ಸ್ವಲ್ಪ ಕೆಲಸ ಇದೆ, ಮತ್ತೆ ಸಿಗೋಣ. She shifts the parcel in her arms and gives me a friendly smile. No long introduction, no awkward attempt to keep me there.'
@@ -470,7 +470,7 @@ export const chapterOneStory: Story = {
     background: 'morning-lane',
     effect: 'breeze',
     day: 'TUESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'tuesday-homecoming',
     text: 'The walk back feels shorter. I have a shopping list in my hand, tea in my system, and one new name to remember. This neighbourhood is beginning to look less like a place I visit and more like somewhere I might actually stay.'
   },
@@ -499,7 +499,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'wednesday-path-detail',
     text: 'The path follows the edge of a broad green strip behind the houses. A few people walk dogs; a woman waters potted plants near a low wall. The town is close enough to hear, but the trees soften the noise.'
   },
@@ -507,7 +507,7 @@ export const chapterOneStory: Story = {
     speaker: 'Narration',
     background: 'town-square',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'wednesday-square-detail',
     text: 'The small town square is more practical than picturesque: a bus stop, a pharmacy, a bakery, a photocopy shop and a few shaded benches. People cross it without making an occasion of it.'
   },
@@ -516,7 +516,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: 'A woman crouches near the flowering hedge, adjusting the angle of a camera. She takes two photographs, checks the screen and notices me looking.',
     choices: [
       { label: 'Offer a small greeting.', next: 'wednesday-meera-hello', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'A first greeting on the green path.', flag: 'met-meera' }] },
@@ -529,7 +529,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: 'ಹಾಯ್. ನೀನು ಹೊಸದಾಗಿ ಬಂದಿದ್ದೀಯಾ? ಈ ಕಡೆ ಮೊದಲು ನೋಡಿದ ನೆನಪಿಲ್ಲ. I don’t think we’ve met.',
     choices: [
       { label: '“I’m staying with Srinivasa and Saraswathi.”', next: 'wednesday-meera-work' },
@@ -541,7 +541,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'wednesday-meera-work',
     text: 'She lowers the camera and gives me an easy smile. “ಒಂದು ನಿಮಿಷ ಆಯ್ತಾ? ಸಾರಿ, ಬೆಳಕು ಬದಲಾಗ್ತಿತ್ತು.”'
   },
@@ -549,7 +549,7 @@ export const chapterOneStory: Story = {
     speaker: 'Meera',
     background: 'green-path',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: 'ನಾನು ಮೀರಾ. I live just nearby. Photography ಕೆಲಸ ಮಾಡ್ತೀನಿ, mostly freelance.',
     choices: [
       { label: 'Ask what she was photographing.', next: 'wednesday-meera-photo', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Meera shares a photograph of flowers caught in a patch of afternoon light.', flag: 'asked-meera-about-photography' }] },
@@ -560,7 +560,7 @@ export const chapterOneStory: Story = {
     speaker: 'Meera',
     background: 'green-path',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'wednesday-meera-photo-followup',
     text: 'ಈ ಹೂವಿನ ಮೇಲೆ ಬೆಳಕು ಬೀಳೋ ರೀತಿ ಚೆನ್ನಾಗಿತ್ತು. ಸ್ವಲ್ಪ ಹೊತ್ತು ಮಾತ್ರ ಇರುತ್ತೆ. She shows me the picture. It is mostly light and colour, with the flowers barely in focus.'
   },
@@ -568,7 +568,7 @@ export const chapterOneStory: Story = {
     speaker: 'Meera',
     background: 'green-path',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'wednesday-meera-brief-followup',
     text: 'ಸರಿ, ಮತ್ತೆ ಸಿಗೋಣ. Evening ಹೊತ್ತಿಗೆ ಈ ದಾರಿ ಇನ್ನೂ ಚೆನ್ನಾಗಿರುತ್ತೆ. The light is lovely then. She slips the camera strap over her shoulder.'
   },
@@ -576,7 +576,7 @@ export const chapterOneStory: Story = {
     speaker: 'Meera',
     background: 'green-path',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'wednesday-meera-close-extra',
     text: 'ನಿನ್ನ ಹೆಸರು? Candy? ಸರಿ, ನೆನಪಿಟ್ಟುಕೊಳ್ತೀನಿ. She checks the time on her phone. “ನಾನು ಹೋಗಬೇಕು. ಫೋಟೋ ಕಳಿಸಬೇಕು.” The conversation ends naturally, with no attempt to stretch it.'
   },
@@ -584,7 +584,7 @@ export const chapterOneStory: Story = {
     speaker: 'Narration',
     background: 'green-path',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'wednesday-afternoon',
     text: 'I leave her to her photographs. There will be other chances to say hello. The path bends towards the main road, where the town is beginning to get busy.'
   },
@@ -665,7 +665,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     effect: 'breeze',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: "The market street is busier than the square. A vegetable cart is being unloaded, two scooters wait behind a delivery van, and the bakery has propped its side door open. I check Ajji’s list before stepping around a puddle. A flower seller is arranging jasmine into small strings while a customer waits with exact change ready in her palm. The vegetable vendor calls out the price of tomatoes, then changes it when he sees the rain starting again. A man carries a sack of rice into a provision store. Nobody moves quickly, but everyone seems to know where they need to stand. I pause near the flower stall to let a family pass with a child holding a paper windmill. The windmill turns in the wet air. By the time I reach the shop, one corner of Ajji’s list has softened from the damp. I fold it inward and keep it in my pocket.",
     choices: [
       { label: 'Finish the shopping first.', next: 'thursday-shopping' },
@@ -676,7 +676,7 @@ export const chapterOneStory: Story = {
     speaker: 'Shopkeeper',
     background: 'market-street',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'thursday-market-chat',
     text: "“ಕಾಫಿ ಪುಡಿ ಯಾವದು ಬೇಕು? ಅದೇ ಹಳೆಯ ಬ್ರ್ಯಾಂಡಾ?” (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “ಬೆಲ್ಲ ಇಲ್ಲಿ ಇದೆ. ಸಾಸಿವೆ ಮಾತ್ರ ಪಕ್ಕದ ಅಂಗಡಿಯಲ್ಲಿ ಸಿಗುತ್ತೆ.” (Jaggery is here. You’ll get mustard seeds at the next shop.) He checks the weight on the scale and asks whether Saraswathi is still buying the smaller packet. I say I think so. “She will tell me if I get it wrong.” He wraps the coffee powder in a paper bag and folds the top neatly. I ask if the market is always this busy. “Not always. Saturday is worse. Thursday is enough for people who like to shop without being pushed.” He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
   },
@@ -685,7 +685,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     effect: 'rain',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'thursday-encounter',
     text: 'The drizzle gathers into a proper shower for a minute. A few people squeeze beneath the awning, making room without much conversation. When it eases, I step back onto the pavement.'
   },
@@ -693,7 +693,7 @@ export const chapterOneStory: Story = {
     speaker: 'Narration',
     background: 'market-street',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: 'A slim folder slips from a woman’s open tote and lands near the edge of the pavement. She has already taken two steps before noticing. I pick it up before the passing scooters can splash it.',
     choices: [
       { label: 'Call out and hand it back.', next: 'thursday-devika-hello', effects: [{ character: 'devika', changes: { familiarity: 1, trust: 1 }, memory: 'Candy returns Devika’s folder before it gets caught in the rain.', flag: 'returned-devika-folder' }] },
@@ -704,7 +704,7 @@ export const chapterOneStory: Story = {
     speaker: 'Devika',
     background: 'market-street',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: 'ಅಯ್ಯೋ, ನನ್ನ ಫೈಲ್! Thank you. I was wondering where I’d put it. She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.”',
     choices: [
       { label: '“It looked important. I didn’t want the rain to get to it.”', next: 'thursday-devika-intro' },
@@ -715,7 +715,7 @@ export const chapterOneStory: Story = {
     speaker: 'Devika',
     background: 'market-street',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'thursday-devika-intro',
     text: 'Thank you. ನಿಜವಾಗಿಯೂ ಉಪಕಾರ ಆಯ್ತು. She takes the folder, checks that the papers are still inside, and gives you a brief, appreciative nod.'
   },
@@ -723,7 +723,7 @@ export const chapterOneStory: Story = {
     speaker: 'Devika',
     background: 'market-street',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: 'ನಾನು ದೇವಿಕಾ ಮೆನನ್. ಇಲ್ಲೇ ಹತ್ತಿರ ಕೆಲಸ ಇದೆ. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.”',
     choices: [
       { label: '“Candy. I’m staying with my grandparents for a while.”', next: 'thursday-devika-chat', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika learns Candy is staying with Srinivasa and Saraswathi.' }] },
@@ -734,7 +734,7 @@ export const chapterOneStory: Story = {
     speaker: 'Devika',
     background: 'market-street',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: 'ಸರಿ, Candy. ಮತ್ತೆ ಸಿಗೋಣ. Her phone vibrates. She glances at the screen and exhales. “Work has found me even here. Enjoy the rest of your morning.”',
     choices: [
       { label: 'Wish her a good day and let her go.', next: 'thursday-devika-close' },
@@ -746,7 +746,7 @@ export const chapterOneStory: Story = {
     speaker: 'Devika',
     background: 'market-street',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'thursday-devika-close',
     text: 'That’s kind of you, but I’m all right. ಧನ್ಯವಾದ. She gives a small smile, already composing a reply as she walks towards the parked scooters.'
   },
@@ -754,7 +754,7 @@ export const chapterOneStory: Story = {
     speaker: 'Narration',
     background: 'market-street',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'thursday-home',
     text: 'The exchange is brief. Devika seems polite, observant, and a little preoccupied—not unfriendly, just carrying a day that was already in motion before I arrived.'
   },
@@ -836,7 +836,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'FRIDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'friday-path-pause',
     text: "The green path is quieter than the main road. The ground is still dark from last night’s rain, and tiny drops cling to the leaves. A cyclist passes with a small bell-ring and a polite nod. Nobody seems to be in a hurry. I walk past the bench and notice a newspaper folded beneath one end to keep it level. The paper has softened at the edges. Someone has left a small packet of biscuits beside it, still unopened. I look around, but there is nobody close enough to claim either. The water in the drainage channel moves slowly, carrying a few yellow leaves towards the bend. A pair of children are drawing something in the damp soil with a stick. They stop when I pass, then return to their argument about whether the shape is a house or a bus. I keep walking until the path meets the wider road, then turn back before the traffic gets busy."
   },
@@ -845,7 +845,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'FRIDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: 'Near the bend, the path opens beside a narrow stream. Water moves slowly beneath the plants, carrying a few fallen leaves. I stop at the railing for a moment. It is not a spectacular view. That might be why I like it.',
     choices: [
       { label: 'Stay a little longer and enjoy the quiet.', next: 'friday-path-stay' },
@@ -857,7 +857,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'FRIDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'friday-noticeboard',
     text: 'I let the morning pass without checking the time. A pair of older walkers discuss the price of vegetables in Kannada as they pass. Their conversation fades around the bend, leaving the soft sound of water and leaves.'
   },
@@ -1135,7 +1135,7 @@ export const chapterOneStory: Story = {
     speaker: 'Narration',
     background: 'town-square',
     day: 'SATURDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'saturday-team-ananya',
     text: 'The work moves along in fits and starts. Ananya negotiates over where the flowering shrubs should go. Meera steps around a muddy patch to get a better photograph. Devika quietly resolves a disagreement about who borrowed the spare tools. They know one another well enough to disagree without making a performance of it. I spend more time listening than talking, and nobody seems to mind.'
   },
@@ -1194,7 +1194,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'SUNDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'sunday-family-chat',
     text: 'ಬಾ, ನಿಧಾನವಾಗಿ ನಡೆಯೋಣ. ಇಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಕಡಿಮೆ. He points out a bend where the water widens. Saraswathi has brought a small packet of snacks, naturally.'
   },
@@ -1204,7 +1204,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'SUNDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: `Saraswathi catches up beside us and opens the snack packet she has been carrying. “ನಿಧಾನವಾಗಿ ತಿನ್ನು. We have not even reached the quiet part yet.” Ajja says the quiet part keeps moving because she stops whenever she sees somebody she knows. She points out a couple walking along the far side of the lake and tells me they have been coming here for years. Their routine changed after the road was repaired, but they still arrive on Sunday mornings. I ask whether Ajja and Ajji used to come here when my father and his siblings were young. “Sometimes,” Ajja says. “Not every week. There were mornings when everyone wanted to sleep, and mornings when we came because the house was too noisy.” Ajji says the children complained about the walk until they reached the snack stall. Ajja remembers that they always asked for something different and then wanted a bite of everybody else's food. “That part has not changed,” he says, glancing at the packet in her hand. She tells him to stop making the snacks sound like a family investigation. We continue at an easy pace, with the conversation drifting between old routines and the small things they notice now.`,
     choices: [
       { label: 'Ask Ajja about the changes he has noticed around the lake.', next: 'sunday-family-changes' },
@@ -1219,7 +1219,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'SUNDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'sunday-solo-stop',
     text: 'I take the quieter route towards the lake. The town gradually falls behind the trees. A couple of walkers pass, and a fisherman is checking a net near the far bank. I find a place to sit without getting in anyone’s way.'
   },
@@ -1227,7 +1227,7 @@ export const chapterOneStory: Story = {
     speaker: 'Saraswathi',
     background: 'living-room',
     day: 'SUNDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: 'ಸರಿ, ಆರಾಮಾಗಿ ಇರು. ಮಧ್ಯಾಹ್ನ ಏನಾದರೂ ಬೇಕಾದರೆ ಹೇಳು. She returns to the kitchen. The house moves through its Sunday rhythm: a little cleaning, a radio programme, and the sound of someone watering the plants.',
     choices: [
       { label: 'Join Ajji in the kitchen and help with lunch.', next: 'sunday-home-kitchen' },
@@ -1273,7 +1273,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'SUNDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     choices: [
       { label: 'Head home and enjoy the rest of the afternoon.', next: 'sunday-evening' },
       { label: 'Take a short detour through the lane before heading home.', next: 'sunday-neighbour-walk' }
@@ -1557,7 +1557,7 @@ export const chapterOneStory: Story = {
     speaker: "Devika",
     background: "market-street",
     day: "THURSDAY",
-    period: "LATE MORNING",
+    period: "MORNING",
     text: "'Legal consulting,' she says, shifting the folder beneath her arm. 'Mostly reviewing agreements and helping people understand what they are signing. The work is less dramatic than people imagine.' Her phone vibrates again. 'Today I have a document to finish before lunch, which is why I should stop talking and actually go.' She gives a small, almost apologetic smile. 'It was nice meeting you, Candy. See you around.'",
     choices: [
       { label: "Ask what makes an agreement difficult to explain.", next: "thursday-devika-plain-language", effects: [{ character: "devika", changes: { familiarity: 1 }, memory: "Devika explained why clear language matters in legal agreements.", flag: "devika-plain-language-talk" }] },
@@ -1567,15 +1567,15 @@ export const chapterOneStory: Story = {
     ]
   },
   "thursday-devika-plain-language": {
-    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "LATE MORNING", next: "thursday-devika-close",
+    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
     text: "She considers the question for a moment. 'Usually, the difficult part isn't the law itself. It's that two people use the same ordinary word and assume it means the same thing.' She taps the folder lightly. 'A sentence can look harmless until you ask who has to do what, by when, and what happens if they don't.' She says she often rewrites a paragraph in plain language before discussing it with a client. 'If I cannot explain a clause without hiding behind five technical words, I probably haven't understood the problem well enough.' A scooter passes through the wet street, its tyres whispering over the road. Devika steps back from the edge of the awning. 'Anyway, that is enough free legal philosophy for one morning. I really should finish that document.'",
   },
   "thursday-devika-client-pressure": {
-    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "LATE MORNING", next: "thursday-devika-close",
+    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
     text: "A brief, humourless smile crosses her face. 'Sometimes. People come to me after they have already decided what they want the document to say. They are hoping I will find a sentence that makes the decision safe.' She adjusts the folder against her side. 'If I see a risk, I have to say so. I can explain it clearly, offer another way to write the agreement, and answer every question. I cannot make someone hear it.' She does not sound bitter; more like someone who has learned where her responsibility ends. 'The work is to give them a fair picture, not to make the choice for them.' Her phone vibrates again. She glances at it, then pockets it without replying. 'That sounded more serious than I intended. The rain does that to conversations.'",
   },
   "thursday-devika-deadline": {
-    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "LATE MORNING", next: "thursday-devika-close",
+    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
     text: "She gives a small nod, and the tension around her eyes eases. 'Thank you. I have a habit of saying I can finish one more thing before lunch, and then lunch becomes a theoretical concept.' She checks that the folder is properly closed this time. 'It was nice meeting you, Candy. Maybe we will have a less hurried conversation another day.' She starts towards the row of parked scooters, already looking over the notes in her head. The meeting ends without a promise or an awkward attempt to keep her there; just a neighbour returning to the day she had planned.",
   },
   "friday-garden-ananya": {
@@ -1625,7 +1625,7 @@ export const chapterOneStory: Story = {
     speaker: 'Ananya',
     background: 'ananya-garden',
     day: 'TUESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: `She follows my glance towards the row of pots. “That one is supposed to be easy to keep alive. It has taken my comments personally.” She lifts a leaf between two fingers and checks the soil. “I like having something outside that does not care about client feedback. Plants are very clear. Too much water, they complain. Too little, they complain. At least they are honest.” A small voice calls from inside the house asking where the blue pencil case is. “On the dining table, kanna!” she calls back, then looks at me. “I have been told this answer is wrong. Apparently the pencil case has moved since breakfast.” She smiles, not embarrassed by the interruption. “This is most of my day, really. Work, home, one small emergency, then another.”`,
     choices: [
       { label: 'Ask whether she enjoys having a garden to herself.', next: 'tuesday-ananya-personal-life', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Ananya spoke about the small routines she keeps for herself between work and family.', flag: 'ananya-personal-routine-talk' }] },
@@ -1637,7 +1637,7 @@ export const chapterOneStory: Story = {
     speaker: 'Ananya',
     background: 'ananya-garden',
     day: 'TUESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: `“Interior design,” she says, shifting the parcel onto the low wall. “Though most people think that means choosing cushions and telling them which wall should be beige.” She laughs. “A client can show you a beautiful picture, but then you have to ask where the school bags go, whether the grandmother can reach the shelves, where the wet umbrellas dry, and who actually cooks.” She taps the parcel with her foot. “I like the problem-solving part. A room should make somebody’s ordinary Tuesday easier. If it only looks good in a photograph, I have not finished the job.” Her phone lights up again. She reads the preview, sighs at it theatrically, and turns it face down. “I am going to pretend I did not see that for another five minutes.”`,
     choices: [
       { label: 'Ask whether she has always thought about rooms that way.', next: 'tuesday-ananya-personal-life', effects: [{ character: 'ananya', changes: { respect: 1 }, memory: 'Candy asked Ananya about the thinking behind her work, not just its appearance.', flag: 'ananya-design-values-talk' }] },
@@ -1649,7 +1649,7 @@ export const chapterOneStory: Story = {
     speaker: 'Ananya',
     background: 'ananya-garden',
     day: 'TUESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: `“I used to think I needed a completely free afternoon to do anything for myself,” she says. “Now I take ten minutes when I find them. Water the plants, finish a page of a book, sit outside with tea before somebody asks where the scissors went.” She looks towards the house as another muffled question comes from inside. “I love them. I also like being a person who can finish a cup of tea while it is still hot.” There is no complaint in her voice, only a small, amused truth. “My husband is away for work quite often, so the calendar gets interesting. We manage. Some days better than others.” She gathers the empty paper wrapping from the parcel. “Anyway, I have already used up more than five of my imaginary free minutes.”`,
     next: 'tuesday-ananya-bye'
   },
@@ -1658,7 +1658,7 @@ export const chapterOneStory: Story = {
     speaker: 'Meera',
     background: 'green-path',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: `“When nobody is paying, I take pictures of things I might otherwise forget,” she says. “A half-painted wall. A bus stop after rain. Someone's old plant pot that has survived three moves.” She scrolls through a folder that is not arranged for a client. The photographs are not all technically perfect. One is slightly blurred; another catches a reflection that cuts the subject in half. “I keep telling myself I will organise these properly. Then I take another hundred.” She looks at the screen for a moment longer. “The paid work teaches me discipline. The personal work reminds me why I picked up a camera in the first place.”`,
     choices: [
       { label: 'Ask her to show you a photograph she keeps returning to.', next: 'wednesday-meera-path-walk', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'Meera shared a personal photograph outside her client work.', flag: 'meera-shared-personal-photo' }] },
@@ -1670,7 +1670,7 @@ export const chapterOneStory: Story = {
     speaker: 'Meera',
     background: 'green-path',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: `“I do, when I remember to,” she says. “A photograph on a screen is easy to forget. A print takes up space. You have to decide whether you really want it around.” She finds one of a rain-darkened wall with a tiny patch of sunlight near the bottom. “This one is from last month. Nothing important happened. I was waiting for a client and the light moved while I stood there.” She lets me look without explaining what I should see. “I like that it doesn't announce itself. You notice something different each time.” A cyclist passes, and she lowers the camera to let him through. “I should finish the paid set before I start collecting more walls.”`,
     choices: [
       { label: 'Tell her what caught your eye in the photograph.', next: 'wednesday-meera-path-walk', effects: [{ character: 'meera', changes: { chemistry: 1 }, memory: 'Candy shared his own reading of Meera’s personal photograph.', flag: 'meera-shared-personal-photo' }] },
@@ -1683,7 +1683,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     effect: 'breeze',
     day: 'WEDNESDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: `We walk only as far as the bend where the path opens towards the watercourse. Meera keeps stopping, not to take a photograph every time, but to look. “People think the camera is the part that makes you notice things. Sometimes it is the other way around. You notice something and then wish you had brought the camera.” She points out a pale line where rain has run down a compound wall, a torn leaf caught in the railing and a small reflection trembling in a puddle. None of them becomes a grand subject. “I don't want to turn every walk into work,” she says. “But I also don't want to stop seeing.” She checks the time and finally raises the camera again. “This was a useful detour. I can be late by three minutes. Four would be unprofessional.”`,
     choices: [
       { label: 'Ask if she would like company on another walk sometime.', next: 'wednesday-meera-close-extra', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'Candy expressed interest in another unhurried photo walk.', flag: 'meera-photo-walk-interest' }] },
@@ -1695,7 +1695,7 @@ export const chapterOneStory: Story = {
     speaker: 'Devika',
     background: 'market-street',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: `She considers the question before answering. “I have to be deliberate about it. If I answer every message the moment it arrives, the work expands to fill the whole day.” She silences the phone and slips it into her bag. “People sometimes assume that because I work independently, I am available all the time. I am not. I try to keep a proper end to the working day, even if I do not always succeed.” A vendor calls to her from the next stall. She raises a finger to say she will be there in a moment. “That is one reason I like doing errands on foot. It gives me a little space between one obligation and the next.”`,
     choices: [
       { label: 'Say that having a clear boundary sounds sensible.', next: 'thursday-devika-personal', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy respected Devika’s effort to keep work and private time separate.', flag: 'devika-boundary-respected' }] },
@@ -1707,7 +1707,7 @@ export const chapterOneStory: Story = {
     speaker: 'Devika',
     background: 'market-street',
     day: 'THURSDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: `“It is sensible in theory,” she says, with a dry smile. “In practice, there is always one more email that claims to be urgent.” She adjusts the strap of her bag. “I have become better at deciding which things genuinely need an answer today. It took longer than I expected.” For a moment she seems ready to say more, then chooses a simpler truth. “I like a quiet evening. A book, something decent to eat, and no one asking me to interpret a paragraph.” Her phone stays in her bag. “That is enough personal information for a Thursday morning, I think.” The line is delivered lightly, but the boundary is clear. I let it stand.`,
     next: 'thursday-devika-close'
   },
@@ -1955,7 +1955,7 @@ export const chapterOneStory: Story = {
     speaker: 'Narration',
     background: 'town-square',
     day: 'SATURDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     text: `I look at the new plants, the tools and the people already beginning to drift towards the tea stall. “What happens after today?” I ask. “Who makes sure this does not look exactly the same in two weeks?” Ananya wipes soil from her fingers. “The design can make it easier, but it cannot make people care. If the path is awkward or the plants are in the way, nobody will use the space properly.” Meera lifts the camera strap off her shoulder. “I can take another set of photographs next month. Not to prove that everything is perfect. Just to show what changed and what did not.” Devika folds the rota once, then opens it again to check the names. “And the schedule only works if people tell us when they cannot make it. Silence is not a substitute for volunteering.” A resident nearby says the group is making a simple garden sound like a municipal department. Ananya laughs. “It is a garden. It is also six households, three opinions and one tap that leaks.” The others laugh with her. Nobody has solved the future. They have made it a little easier to talk about.`,
     choices: [
       { label: 'Agree with Ananya that the space has to be practical to use.', next: 'saturday-team-maintenance-ananya', effects: [{ character: 'ananya', changes: { respect: 1 }, memory: 'Candy agreed with Ananya that good design must work in everyday use.' }] },
@@ -1968,7 +1968,7 @@ export const chapterOneStory: Story = {
     speaker: 'Ananya',
     background: 'town-square',
     day: 'SATURDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'saturday-tea',
     text: `“Exactly. A bench that nobody can reach is just an expensive object,” Ananya says. She points towards the turn beside the rain tree. “I want people to be able to sit here without blocking someone who is walking through. And I want the plants to survive without somebody having to become a full-time gardener.” She looks at the layout again, then at the residents. “We can make the place nicer. We cannot make everyone use it in the same way. That is not the goal.” She asks me whether I think the bench should face the lane or the green edge. I tell her I would rather sit where I can see both. “That is an irritatingly reasonable answer,” she says, smiling. “I will have to draw it again.”`
   },
@@ -1977,7 +1977,7 @@ export const chapterOneStory: Story = {
     speaker: 'Meera',
     background: 'town-square',
     day: 'SATURDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'saturday-tea',
     text: `“I do not want a before-and-after picture where the after looks like a brochure,” Meera says. “If the plants grow unevenly, that is what I want to photograph. If somebody leaves a watering can beside the bench, that belongs in the picture too.” She checks the camera battery and slips it into the side pocket. “The place should still look like people live around it.” She asks whether I would recognise the corner in a photograph six months from now. I say probably, but the tree will give it away before the bench does. “Good,” she says. “Then I will make sure the tree gets a proper portrait.”`
   },
@@ -1986,7 +1986,7 @@ export const chapterOneStory: Story = {
     speaker: 'Devika',
     background: 'town-square',
     day: 'SATURDAY',
-    period: 'LATE MORNING',
+    period: 'MORNING',
     next: 'saturday-tea',
     text: `Devika nods. “That is the part people avoid saying. They agree to help because everyone is standing here and it feels easy to say yes. Then Monday arrives.” She does not sound cynical. She sounds like someone who has seen a plan fail for a very ordinary reason. “I would rather have three people volunteer for one day each than ten people promise to do everything.” She writes a small note at the bottom of the rota: if someone cannot make their turn, they should tell the group early. “It is not a punishment. It is just information the others need.” She hands me the sheet to hold while she takes a photograph of it. “There. Now the paper has a record of what we actually agreed.”`
   },
