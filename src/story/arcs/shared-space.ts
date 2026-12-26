@@ -1,0 +1,208 @@
+import type { CharacterKey, ChoiceEffect, LocationId, RelationshipStats } from '../types';
+import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
+import type { CharacterArcChoice, CharacterArcEvent } from './types';
+
+type SharedSpaceLead = 'ananya' | 'meera' | 'devika';
+
+function has(flags: string[], flag: string): boolean {
+  return flags.includes(flag);
+}
+
+function leadFor(flags: string[]): SharedSpaceLead | null {
+  if (has(flags, 'met-ananya')) return 'ananya';
+  if (has(flags, 'met-meera')) return 'meera';
+  if (has(flags, 'met-devika')) return 'devika';
+  return null;
+}
+
+function speakerFor(lead: SharedSpaceLead): string {
+  return lead === 'ananya' ? 'Ananya' : lead === 'meera' ? 'Meera' : 'Devika';
+}
+
+function effect(
+  character: SharedSpaceLead,
+  changes: Partial<RelationshipStats>,
+  memory: string,
+  flag: string
+): ChoiceEffect[] {
+  return [{ character, changes, memory, flag }];
+}
+
+function openingText(flags: string[]): string {
+  const lead = leadFor(flags) ?? 'ananya';
+  const observations = [
+    has(flags, 'met-ananya')
+      ? 'Ananya has a sketchbook open against her forearm. Three quick drawings show a wider path, a shaded bench and a noticeboard that does not block the entrance.'
+      : '',
+    has(flags, 'met-meera')
+      ? 'Meera is looking across the square without lifting her camera. She watches how people move between the tree and the path, then photographs the empty stretch after the group moves aside.'
+      : '',
+    has(flags, 'met-devika')
+      ? has(flags, 'returned-devika-folder')
+        ? 'Devika has the slim folder I returned to her tucked beneath one arm. She is looking over the noticeboard, where two new sheets have been pinned above an older announcement.'
+        : 'Devika is reading the noticeboard, where two new sheets have been pinned above an older announcement.'
+      : ''
+  ].filter(Boolean).join(' ');
+
+  const leadLine: Record<SharedSpaceLead, string> = {
+    ananya: '“I have sketched a few ways to arrange the bench, but I want to understand how people actually use the path before I settle on anything.”',
+    meera: '“People keep pausing under the tree, then shifting when someone comes through with a bicycle. We should look at how the space is used, not just how it photographs.”',
+    devika: '“Before anyone treats the noticeboard or a rota as a rule, we should be clear about what residents have actually agreed to.”'
+  };
+
+  return 'The square is busy this afternoon. A child is balancing a paper cup on the low wall. Someone has left a folded newspaper on the bench, and one corner of the noticeboard is lifting in the breeze. ' +
+    observations +
+    ' The residents have different ideas about what the space needs. Nobody is arguing for the sake of it; they are describing different parts of the same place. ' +
+    leadLine[lead] +
+    ' The conversation continues between them. I am invited to offer an observation, not appointed to settle the question.';
+}
+
+function openingChoices(lead: SharedSpaceLead): CharacterArcChoice[] {
+  const responses: Record<SharedSpaceLead, [string, string, string]> = {
+    ananya: [
+      '“Good. We should start with the part that makes someone change direction, not the part that looks untidy in a sketch.”',
+      '“A temporary layout. Chalk, a movable bench, nothing that needs a contractor. That I can work with.”',
+      '“Fair. We will argue about the bench without you, then. You can tell us what you notice next time.”'
+    ],
+    meera: [
+      '“That is useful. I can photograph the space after people have moved through, but I do not want to turn anyone into an unasked-for subject.”',
+      '“A trial gives us something real to compare. The place looks different when people are actually using it.”',
+      '“That is fair. I can keep documenting the space without asking you to take a side.”'
+    ],
+    devika: [
+      '“I can write down the concerns without turning them into a decision yet. Those are two different things.”',
+      '“A temporary arrangement is easier to review. Nobody should be asked to agree to a permanent rule before the options are clear.”',
+      '“That is a reasonable position. Being present does not make you responsible for every decision.”'
+    ]
+  };
+  return [
+    {
+      label: 'Ask what people find inconvenient when they actually use the space.',
+      response: responses[lead][0],
+      effects: effect(lead, { familiarity: 1, trust: 1 }, 'Candy helped the residents describe practical needs for the shared square before choosing a design.', 'c2-participation-listened')
+    },
+    {
+      label: 'Suggest trying one small change for a week before agreeing to anything permanent.',
+      response: responses[lead][1],
+      effects: effect(lead, { respect: 1, familiarity: 1 }, 'Candy suggested a reversible trial for the shared square rather than a permanent decision.', 'c2-participation-trial')
+    },
+    {
+      label: 'Say you are still getting used to the place and would rather hear what the residents decide.',
+      response: responses[lead][2],
+      effects: effect(lead, { respect: 1 }, 'Candy chose to let the residents work through the shared-space question without taking responsibility for it.', 'c2-participation-observed')
+    }
+  ];
+}
+
+function trialText(flags: string[]): string {
+  const callback = has(flags, 'c2-participation-trial')
+    ? 'The chalk marks are still visible from the first conversation. The bench has been moved just enough to test the walking line, and nobody has fixed anything permanently.'
+    : has(flags, 'c2-participation-listened')
+      ? 'The residents have kept the notes from the first conversation. The practical concerns are written in the words people used, not rewritten as a design brief.'
+      : 'The residents have continued the discussion since our first conversation. A few small changes have been tried, and the square looks a little different from last week.';
+
+  const observations = [
+    has(flags, 'met-ananya') ? 'Ananya checks the distance between the bench and the path, then steps back to see it from the entrance.' : '',
+    has(flags, 'met-meera') ? 'Meera compares the empty-space photographs from the previous week and points out where people naturally pause.' : '',
+    has(flags, 'met-devika') ? 'Devika has a short draft ready, but she does not read it aloud unless someone asks.' : ''
+  ].filter(Boolean).join(' ');
+
+  const lead = leadFor(flags) ?? 'ananya';
+  const leadLine: Record<SharedSpaceLead, string> = {
+    ananya: '“We have seen how people use it. Now we can adjust the layout around the clear path and the places where people actually pause.”',
+    meera: '“The photographs show where people pause and where they move through. It is easier to talk about the space when we can see how it is being used.”',
+    devika: '“We have enough to review the arrangement. We should record what worked and leave the parts that need adjustment open.”'
+  };
+
+  return callback + ' ' + observations +
+    ' Someone asks whether the bench can stay where it is. Another resident says the path is easier to pass. A third points out that the noticeboard still needs a cover when the rain comes sideways. ' +
+    'The arrangement is useful because it can still change. ' +
+    leadLine[lead];
+}
+
+function trialChoices(lead: SharedSpaceLead): CharacterArcChoice[] {
+  const responses: Record<SharedSpaceLead, [string, string, string, string]> = {
+    ananya: [
+      '“Then the clear route stays the priority. We can move the bench without losing the shade entirely.”',
+      '“All right. The sitting place matters too. We will keep the path clear around it and test the turn again.”',
+      '“That is sensible. We can compare both layouts on different days instead of arguing from one afternoon.”',
+      '“That is fine. The residents can make the call. You do not have to be part of every decision.”'
+    ],
+    meera: [
+      '“I can photograph the route after the adjustment. The picture should show whether people can pass without having to pose for it.”',
+      '“The shade is part of how people use the square. We can keep it and still leave enough room to move.”',
+      '“Let us see how it feels at different times. One afternoon is not the whole week.”',
+      '“That is all right. I can keep an eye on how the space changes without asking you to take responsibility.”'
+    ],
+    devika: [
+      '“Then the agreement should describe the clear route as the first priority, while leaving the exact bench position open to review.”',
+      '“We can record that the sitting area stays, provided the route remains accessible. The wording should match what people have actually agreed.”',
+      '“A short review period is reasonable. It is better to change a trial than pretend an uncertain decision is final.”',
+      '“That is entirely fine. The residents can decide without assigning you a role.”'
+    ]
+  };
+  return [
+    {
+      label: 'Keep the clear path as the first priority.',
+      response: responses[lead][0],
+      effects: effect(lead, { respect: 1, trust: 1 }, 'Candy supported keeping a clear walking route through the shared square.', 'c2-trial-clear-path')
+    },
+    {
+      label: 'Keep a shaded sitting place, with the path marked clearly around it.',
+      response: responses[lead][1],
+      effects: effect(lead, { familiarity: 1, respect: 1 }, 'Candy supported retaining a shaded sitting place while keeping the walking route clear.', 'c2-trial-shade')
+    },
+    {
+      label: 'Compare both layouts on different days before deciding.',
+      response: responses[lead][2],
+      effects: effect(lead, { trust: 1, familiarity: 1 }, 'Candy suggested comparing the temporary layouts across more than one day before the residents decide.', 'c2-trial-compare')
+    },
+    {
+      label: 'Stay out of the decision and let the residents choose.',
+      response: responses[lead][3],
+      effects: effect(lead, { respect: 1 }, 'Candy left the final shared-space decision with the residents.', 'c2-trial-observer')
+    }
+  ];
+}
+
+export function getSharedSpaceArcEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  if (day !== 'SATURDAY' || period !== 'AFTERNOON' || locationId !== 'square') return null;
+  const lead = leadFor(flags);
+  if (!lead) return null;
+
+  if (!has(flags, 'c2-shared-space-1-complete')) {
+    if (week < 2) return null;
+    return {
+      id: 'c2-shared-space-opening',
+      character: lead as CharacterKey,
+      speaker: speakerFor(lead),
+      title: 'A place people use differently',
+      locationId: 'square',
+      completeFlag: 'c2-shared-space-1-complete',
+      text: openingText(flags),
+      choices: openingChoices(lead)
+    };
+  }
+
+  if (!has(flags, 'c2-shared-space-2-complete')) {
+    if (week < 3) return null;
+    return {
+      id: 'c2-shared-space-trial',
+      character: lead as CharacterKey,
+      speaker: speakerFor(lead),
+      title: 'A week on the ground',
+      locationId: 'square',
+      completeFlag: 'c2-shared-space-2-complete',
+      text: trialText(flags),
+      choices: trialChoices(lead)
+    };
+  }
+
+  return null;
+}
