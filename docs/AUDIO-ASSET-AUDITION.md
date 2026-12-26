@@ -28,6 +28,19 @@ Only nature and quiet household layers are eligible. Freesound may require login
 | Early morning Interior room tone + exterior natural ambience | Possible quiet indoor/post-rain layer with crickets and frogs heard outside; recorded in Karnataka. | [Listen](https://freesound.org/people/seventhsamurai/sounds/644990/) |
 | Ceiling Fan in silent room | Dedicated 30-second fan recording; possible layer under a quieter room bed. | [Listen](https://freesound.org/people/Valerie-Vivegnis/sounds/803447/) |
 
+## New peaceful nature candidates — 27 December 2026
+
+All are candidate-only; no file has been downloaded or listened to in-game. They were selected from the source descriptions and published licence information, not from a human audition.
+
+| Recording | Intended role | Source preview |
+|---|---|---|
+| [River side ambience in India, water flowing, birds, breeze](https://freesound.org/people/seventhsamurai/sounds/332419/) — Chalakudy River, Kerala | A natural river/stream reference with steady water and birds. CC0; 1:57; 43 MB WAV. Large; trim and convert if selected. | [Listen](https://freesound.org/people/seventhsamurai/sounds/332419/) |
+| [Lakeshore Birds](https://freesound.org/people/pwerrell/sounds/368807/) | Quiet lakeside birds/water layer. CC0; 36.65 seconds; 574 KB MP3. Smallest practical candidate. | [Listen](https://freesound.org/people/pwerrell/sounds/368807/) |
+| [Forest Sounds Stereo.wav](https://freesound.org/people/deadmanswill/sounds/568214/) — Nilgiris, Western Ghats | Birds and forest ambience from the Western Ghats. CC BY 4.0; 36.5 seconds; 6.7 MB WAV. Creator notes one close fly buzz. Required credit: "Forest Sounds Stereo.wav" by deadmanswill — Freesound — CC BY 4.0. | [Listen](https://freesound.org/people/deadmanswill/sounds/568214/) |
+| [Gentle Rain on leaves, babbling stream & Birds (Loopable)](https://freesound.org/people/thinkingfish/sounds/693699/) | Rain, stream and birds recorded in a garden; creator reports a clean loop. CC0; 6:54; 76 MB WAV. Recorded in New York, so use only as a generic layer if it fits. | [Listen](https://freesound.org/people/thinkingfish/sounds/693699/) |
+
+**Important:** The Kerala river and Western Ghats forest recordings are geographically closer to the game's broad region than generic international ambience, but neither is from the fictional town. The lakeshore recording has no confirmed local provenance. Keep all of them as audition candidates only until a person listens and approves the actual sound.
+
 ## Selection rules
 
 - **Hard exclusion:** no horns, traffic, engines, scooters, cars, passing-vehicle recordings or road-noise ambience. Outdoor beds should be birds, leaves, gentle wind, rain and water appropriate to the location.
