@@ -112,6 +112,7 @@ export class AudioManager {
       entry.targetVolume = this.targetVolume(entry.asset);
       this.fade(entry);
     }
+    this.syncDesiredAudio();
   }
 
   /** Must be called synchronously in response to a user gesture. */
