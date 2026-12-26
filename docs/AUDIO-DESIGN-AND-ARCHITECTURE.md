@@ -68,6 +68,8 @@ Proposed responsibilities:
 
 The manager should expose intent-level operations such as `setSceneContext(...)`, `playCue(...)`, `setCategoryVolume(...)`, `setMuted(...)`, `suspend()` and `resumeAfterUserGesture()`. Story and UI code should never reach into the underlying playback library.
 
+The first world-context resolver now lives in `src/audio/audio-scene.ts`. It maps the current authored location, zone (interior/veranda/exterior/public), day period and weather to stable semantic ambience keys. It intentionally returns no music cue by default and remains independent from the eventual asset manifest. Once approved local assets exist, a small adapter can filter these keys against the manifest before calling `AudioManager.setAmbience()`.
+
 ### Library decision
 
 **Do not add a dependency in the audit phase.** Prototype the smallest required feature set first, then choose one engine.
