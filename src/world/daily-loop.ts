@@ -141,7 +141,12 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
   { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Back from campus and catching up on her own interests', locationId: 'nayak-home', status: 'around', days: weekdays, periods: ['AFTERNOON'] },
   { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Taking a break after music-group rehearsal', locationId: 'square', status: 'around', days: ['SATURDAY'], periods: ['EVENING'] },
   { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Meeting a friend after rehearsal', locationId: 'cafe', status: 'around', days: ['TUESDAY'], periods: ['EVENING'] },
-  { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Back home after the campus performance', locationId: 'nayak-home', status: 'around', days: ['FRIDAY'], periods: ['EVENING'] }
+  { id: 'tara-nayak', name: 'Tara Nayak', role: 'College student', activity: 'Back home after the campus performance', locationId: 'nayak-home', status: 'around', days: ['FRIDAY'], periods: ['EVENING'] },
+
+  { id: 'shankar-tea-regular', name: 'Shankar', role: 'Retired bus conductor', activity: 'Reading the local paper over his morning tea; he still notices every small change to the bus routes', locationId: 'tea', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['MORNING'] },
+  { id: 'shankar-tea-regular', name: 'Shankar', role: 'Retired bus conductor', activity: 'Stopping by after his Saturday errands, usually with the paper folded under his arm', locationId: 'tea', status: 'around', days: ['SATURDAY'], periods: ['AFTERNOON'] },
+  { id: 'basavaraj-tea-regular', name: 'Basavaraj', role: 'Auto-rickshaw driver', activity: 'Taking a quick tea between the morning school and market trips', locationId: 'tea', status: 'around', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['MORNING'] },
+  { id: 'basavaraj-tea-regular', name: 'Basavaraj', role: 'Auto-rickshaw driver', activity: 'Pausing after the evening rush before heading home', locationId: 'tea', status: 'around', days: ['MONDAY', 'TUESDAY', 'THURSDAY', 'FRIDAY', 'SUNDAY'], periods: ['EVENING'] },
 
 ];
 

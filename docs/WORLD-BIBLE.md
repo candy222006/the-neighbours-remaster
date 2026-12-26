@@ -43,3 +43,12 @@ English is the primary player-facing language. Kannada appears naturally in loca
 
 ## Open canon
 Town name, street names, exact map layout, six property owners and final landmark list remain undecided. Record proposals as proposals until approved.
+
+## Recurring tea-stall regulars — supporting locals
+
+Old Junction tea stall has two named recurring regulars in the current world schedule. They add texture to the public space without becoming new campaign leads:
+
+- **Shankar:** A retired bus conductor who still follows local route changes and reads the newspaper over his tea. He tends to visit on selected mornings and one Saturday afternoon. His observations are specific and understated; he enjoys local discussion but does not turn every visit into a story about the past.
+- **Basavaraj:** An auto-rickshaw driver who stops between morning trips or after the evening rush. His conversation draws on passengers, school traffic, rain and the small practical surprises of working around town. He is sociable without needing to dominate the table.
+
+Their appearances are schedule-driven, not guaranteed every time Candy visits. They are supporting town residents, not members of the principal neighbour ensemble. Their conversations use the existing daily-social time cost, history and journal systems.
