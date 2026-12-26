@@ -3576,7 +3576,7 @@ $('#visit-location-button').addEventListener('click', () => {
     $('#tea-stall-detail').textContent = 'A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.';
     return;
   }
-  const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
+  const canVisitStore = state.flags.includes('visited-provision') || state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   if (!canVisitStore) { toast('You have not met Ravi uncle yet.'); return; }
   if (state.mode === 'free-roam') recordPublicPlaceVisitNow('provision');
   $('#town-map-modal').hidden = true;
