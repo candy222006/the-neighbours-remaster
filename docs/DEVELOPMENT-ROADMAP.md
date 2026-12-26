@@ -9,17 +9,17 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest progress update — 27 December 2026 (Chapter Two Rohan game night and approved story-length target)
+## Latest progress update — 27 December 2026 (project rewind and Chapter Two scope merge)
 
-PR #141, [Add Rohan's Chapter Two game-night scene](https://github.com/candy222006/the-neighbours-remaster/pull/141), is merged as `b87e000049afd0e6e13e51256b9508d6a9ded907`. Its exact-head CI #51999572130 passed. Post-merge main CI #52001423231 was still running when this entry was written; do not mark post-merge verification complete until it reports success.
+PR #142, [Set Chapter Two's approved 5–6 hour story target](https://github.com/candy222006/the-neighbours-remaster/pull/142), is merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI #52001551476 passed. The approved 5–6-hour story-only requirement is now part of main. Post-merge main CI must be verified separately.
 
-Chapter Two now has the first eight numbered content stages represented in runtime: C2-01/C2-12 shared-space opening and trial; C2-02 Deepa; C2-03 Kiran; C2-04 Ajji; C2-05 Meera; C2-06 Devika; C2-07 Kabir; and C2-08 Rohan. These are a foundation, not a complete two-week story. C2-09 onward, the remaining ensemble and family material, a satisfying chapter climax/close, and a full continuity/pacing pass remain outstanding.
+The project-wide source review and ordered execution plan is documented in [PROJECT-REWIND-AND-PROGRESS-PLAN.md](PROJECT-REWIND-AND-PROGRESS-PLAN.md). Chapter Two currently has C2-01/C2-12 and C2-02 through C2-08 represented in runtime; C2-09 through C2-14 remain script-only. The 5–6-hour duration is a future acceptance target, not current playtime.
 
-**User-approved Chapter Two commitment — 27 December 2026:** retain Chapter Two as part of the game, provided its completed story delivers **5–6 hours of story content on a normal playthrough, excluding everyday activities and free-roam time**. This is a delivery requirement, not a claim about current content. Measure one actual route, not the sum of mutually exclusive branches. Optional activities, shopping, travel, personal-time minigames and idle exploration do not count toward the 5–6 hours. Do not pad with repeated greetings, forced chores or recycled dialogue. Build the length from substantial character arcs, interwoven events, meaningful consequences, and scenes where the neighbourhood's residents act independently. Before calling the target met, use route-level word counts as a diagnostic and a documented timed story-only playthrough as the acceptance check.
+Open PRs #26 (Ananya home) and #1 (environment continuity/asset records) remain unresolved and require careful reconciliation with current code, canon and the active asset-upload hold. Neither is to be merged blindly. Chapter One's route metrics also remain inconsistent between the roadmap and the older narrative tracker; recompute from current source before quoting definitive figures.
 
-The current implementation is nowhere near proven to meet that duration. Continue expanding Chapter Two deliberately while preserving the original life-simulation master plan as the game's wider priority. Its story should enrich the living neighbourhood, not replace work on homes, NPC autonomy, public spaces and everyday systems.
+The original life-simulation priorities remain central: complete six enterable homes and connected interiors, unify place/room/time/schedule/persistence foundations, deepen public spaces and ordinary activities, and make NPC lives more autonomous. Continue Chapter Two toward its approved duration without displacing those shared-world foundations.
 
-Asset-upload hold remains active. Android packaging remains the final milestone.
+Asset-upload hold remains active. Android packaging remains the final milestone; do not request an interim browser playthrough.
 
 ## Previous editorial update — 26 December 2026 (principal arc recovery complete)
 
