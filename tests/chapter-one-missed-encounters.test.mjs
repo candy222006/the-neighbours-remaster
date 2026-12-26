@@ -287,3 +287,12 @@ test('Thursday rain route completes shopping before the Devika encounter and hom
   assert.match(chapterOneStory['thursday-homecoming'].text, /folder slipped from her tote/i);
   assert.doesNotMatch(chapterOneStory['thursday-homecoming'].text, /Devika helped explain which stall/i);
 });
+
+
+test('Tuesday tea-stall recognition remains accurate even when Candy declines a drink', () => {
+  const callback = chapterOneStory['saturday-tea-stall-callback'].text;
+  const choice = chapterOneStory['saturday-task-choice'].choices.find(item => item.next === 'saturday-tea-stall-callback');
+  assert.equal(choice?.requiresFlag, 'visited-tea-stall');
+  assert.match(callback, /stopped by with Saraswathi’s shopping list/i);
+  assert.doesNotMatch(callback, /had one tea with less sugar/i);
+});
