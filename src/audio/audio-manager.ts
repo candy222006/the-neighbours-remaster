@@ -117,8 +117,17 @@ export class AudioManager {
   /** Must be called synchronously in response to a user gesture. */
   unlockFromUserGesture(): void {
     if (this.disposed) return;
+    const wasSuspended = this.suspended;
     this.unlocked = true;
     this.suspended = false;
+    if (wasSuspended) {
+      for (const entry of this.active.values()) {
+        void entry.handle.play().catch(error => this.onError?.(entry.asset.id, error));
+      }
+      for (const entry of this.activeEffects) {
+        void entry.handle.play().catch(error => this.onError?.(entry.asset.id, error));
+      }
+    }
     this.syncDesiredAudio();
   }
 
@@ -200,7 +209,7 @@ export class AudioManager {
     for (const [id, entry] of this.active) {
       if (entry.asset.category !== 'effects' && !desired.has(id)) {
         entry.targetVolume = 0;
-        if (entry.frame === null) this.fade(entry);
+        this.fade(entry);
       }
     }
 
