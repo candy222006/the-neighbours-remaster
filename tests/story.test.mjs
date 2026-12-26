@@ -916,7 +916,7 @@ test('the quiet Saturday route offers three complete, distinct domestic alternat
   }
   assert.equal(story['saturday-home-later'].choices.length, 3);
   for (const choice of story['saturday-home-later'].choices) {
-    assert.equal(story[choice.next].next, 'saturday-end');
+    assert.equal(story[choice.next].next, 'saturday-home-end');
   }
   assert.match(story['saturday-home-kitchen'].text, /ಅಡುಗೆಮನೆ|curry leaves/);
   assert.match(story['saturday-home-tools'].text, /tools|ಉಪಕರಣ|borrow/i);
