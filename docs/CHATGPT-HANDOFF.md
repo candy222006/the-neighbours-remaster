@@ -1,3 +1,12 @@
+## Current handoff override — 26 December 2026 (Amma and Nandini family-arc voice pass)
+
+- **Merged PR #103:** [Bring Amma and Nandini's longer calls closer to their family voice](https://github.com/candy222006/the-neighbours-remaster/pull/103). Runtime merge commit: `80ab4d3613b43d8ccc709905a1d7975d246e81ad`.
+- Added four contextual Kannada-English lines across the existing Week Two–Three family arcs: two in Lakshmi/Amma's walking and cooking conversations, and two in Nandini's course and room-project conversations. Amma stays warm and practical; Nandini stays quick, personal and lightly teasing.
+- Added regression coverage in `tests/family-arcs.test.mjs` for the actual authored event text/choice responses and Kannada code points. Runtime changes are limited to dialogue; no arc stages, schedules, choice structure, flags, relationship effects or save data changed.
+- **Verification:** GitHub Actions run [#51971196632](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51971196632) passed on exact PR head `9712fb6d29e9cf3b510958f2fab7bcd55350d296`: story/relationship validation, TypeScript checking and production build. Post-merge main run #51971873298 was queued when this handoff was written; refresh before claiming post-merge CI.
+- No artwork was inspected, modified, generated or integrated; the asset-upload hold remains active. No Android packaging or playtesting was performed.
+- **Runtime main at merge:** `80ab4d3613b43d8ccc709905a1d7975d246e81ad`. Next, continue the voice audit through the remaining Amma/Nandini arc stages and other household conversations, then complete optional-scene/missed-encounter review and screenplay reconciliation. Do not request interim browser playtesting; Android packaging remains deferred.
+
 ## Current handoff override — 26 December 2026 (Devika extended Kannada-English voice pass)
 
 - **Merged PR #102:** [Give Devika's familiar conversations a more natural Kannada-English voice](https://github.com/candy222006/the-neighbours-remaster/pull/102). Main merge commit: `2aeb6e9ba21914de5ccb6b47093240fb03f79fba`.
