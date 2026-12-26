@@ -84,8 +84,7 @@ const ananyaHome: NeighbourHome = {
           label: 'The veranda seating',
           description:
             'A comfortable place to wait or talk without immediately stepping into the family’s private space.',
-          actions: ['sit', 'look']
-        ,
+          actions: ['sit', 'look'],
           actionResponses: { sit: "You settle on the shaded veranda bench for a moment. The lane carries on outside while the sounds of family life drift through the open doorway." },
           storyFlag: 'home-memory:ananya-home:veranda-seating'
         },
@@ -94,8 +93,7 @@ const ananyaHome: NeighbourHome = {
           label: 'The front door',
           description:
             'The main entrance. Whether the family is ready for visitors depends on the moment, not simply on the door being present.',
-          actions: ['knock', 'leave']
-        ,
+          actions: ['knock', 'leave'],
           actionResponses: { knock: "{resident} answers the door and welcomes you into the shared part of the house." },
           storyFlag: 'home-memory:ananya-home:door-answered'
         },
@@ -120,8 +118,7 @@ const ananyaHome: NeighbourHome = {
           label: 'Family photographs',
           description:
             'Photographs from ordinary days and important occasions. They offer glimpses of the family without turning the room into an exposition wall.',
-          actions: ['look']
-        ,
+          actions: ['look'],
           actionResponses: { look: "The photographs catch ordinary family moments rather than formal poses. You get a quiet sense of how much of the household's life happens together." },
           storyFlag: 'home-memory:ananya-home:family-photographs'
         },
@@ -137,8 +134,7 @@ const ananyaHome: NeighbourHome = {
           label: 'The sofa',
           description:
             'The natural place for a longer conversation when the family has time.',
-          actions: ['sit', 'talk']
-        ,
+          actions: ['sit', 'talk'],
           actionResponses: { sit: "You take a seat on the sofa. The room feels comfortable in the way a space does when the family uses it every day.",
             talk: "You spend a little time talking with the household. The conversation moves naturally between the week and ordinary things happening at home." },
           storyFlag: 'home-memory:ananya-home:living-room-conversation'
@@ -164,8 +160,7 @@ const ananyaHome: NeighbourHome = {
           label: 'The family noticeboard',
           description:
             'A practical collection of reminders and small bits of paper that help keep a busy household organised.',
-          actions: ['browse', 'look']
-        ,
+          actions: ['browse', 'look'],
           actionResponses: { browse: "You look over the family reminders: school timings, small errands and notes that keep a busy household in step." },
           storyFlag: 'home-memory:ananya-home:noticeboard'
         }
@@ -183,8 +178,7 @@ const ananyaHome: NeighbourHome = {
           label: 'The kitchen counter',
           description:
             'The main work surface, with signs of whatever the household has been preparing recently.',
-          actions: ['look', 'help']
-        ,
+          actions: ['look', 'help'],
           actionResponses: { help: "You clear a little space on the counter and put a few things within easy reach. It is a small task, but it makes the visit feel less like being hosted and more like being included." },
           storyFlag: 'home-memory:ananya-home:kitchen-help'
         },
@@ -209,8 +203,7 @@ const ananyaHome: NeighbourHome = {
           label: 'The children’s things',
           description:
             'Toys, books or a half-finished activity that suggest what the children have been doing recently.',
-          actions: ['look', 'play']
-        ,
+          actions: ['look', 'play'],
           actionResponses: { play: "The children show you the half-finished activity and invite you to add a piece. The rules change halfway through, which seems to be part of the fun." },
           storyFlag: 'home-memory:ananya-home:family-room-play'
         },
@@ -219,8 +212,7 @@ const ananyaHome: NeighbourHome = {
           label: 'The low shelf',
           description:
             'A shelf of games, storybooks and objects used by the whole family.',
-          actions: ['browse', 'play']
-        ,
+          actions: ['browse', 'play'],
           actionResponses: { browse: "You look through the storybooks and games on the low shelf. Several have clearly been brought out and put away many times.",
             play: "You choose a game from the shelf and spend a little time playing. The room becomes lively without anyone needing to organise it." },
           storyFlag: 'home-memory:ananya-home:family-shelf'
@@ -239,8 +231,7 @@ const ananyaHome: NeighbourHome = {
           label: 'Design samples',
           description:
             'A curated set of materials and references that reveal how Ananya thinks about spaces.',
-          actions: ['look']
-        ,
+          actions: ['look'],
           actionResponses: { look: "The fabric, wood and colour samples show how Ananya compares texture and tone before deciding how a room should feel." },
           storyFlag: 'home-memory:ananya-home:design-materials'
         },
@@ -265,8 +256,7 @@ const ananyaHome: NeighbourHome = {
           label: 'Garden seating',
           description:
             'A shaded spot for a conversation away from the busier rooms.',
-          actions: ['sit', 'talk']
-        ,
+          actions: ['sit', 'talk'],
           actionResponses: { sit: "You sit in the garden shade for a few minutes. The sounds of the house drift in from behind you.",
             talk: "The garden gives the conversation a little breathing room. You talk without needing to fill every pause." },
           storyFlag: 'home-memory:ananya-home:garden-seating'
@@ -276,8 +266,7 @@ const ananyaHome: NeighbourHome = {
           label: 'The play space',
           description:
             'A lived-in patch of garden where the children can play. What is left here may change from one visit to another.',
-          actions: ['look', 'play']
-        ,
+          actions: ['look', 'play'],
           actionResponses: { play: "A quick game begins in the open patch of garden. It changes shape as soon as everyone joins in." },
           storyFlag: 'home-memory:ananya-home:garden-play'
         }
