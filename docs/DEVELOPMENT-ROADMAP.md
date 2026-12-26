@@ -9,13 +9,13 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest progress update — 27 December 2026 (Chapter Two Kabir model-town scene)
+## Latest progress update — 27 December 2026 (Chapter Two Rohan game night)
 
-Merged PR #135 implements the first two-stage shared-square thread (294 tests); PR #136 adds Deepa and Kiran's optional household scenes (301 tests); PR #137 adds Ajji's veranda scene and earned callbacks (307 tests); PR #138 adds Meera's photo-essay scene (312 tests). Merged PR #139 adds Devika's agreement and fixes her alternate-route schedule; exact-head CI #51998303698 and post-merge main CI #51998438122 both passed 319 tests, story/relationship validation, TypeScript and production build. Original PR #48 remains closed as superseded.
+Merged PR #135 implements the first two-stage shared-square thread (294 tests); PR #136 adds Deepa and Kiran's optional household scenes (301 tests); PR #137 adds Ajji's veranda scene and earned callbacks (307 tests); PR #138 adds Meera's photo-essay scene (312 tests); PR #139 adds Devika's agreement and fixes her alternate-route schedule (319 tests). Merged PR #140 adds Kabir's model-town scene and forward/reverse callbacks; exact-head CI #51998992504 and post-merge main CI #51999149919 both passed 325 tests, story/relationship validation, TypeScript and production build. Original PR #48 remains closed as superseded.
 
-Current branch `story/chapter-two-kabir-bridge` implements C2-07 as an optional Saturday-afternoon scene at the Shetty home from world week three onward. It waits until Kabir has been met, yields to his first-meeting scene, and adapts to whether his existing model arc is unfinished, in progress or complete. Its choices feed the shared-square trial and can also be remembered by later bridge, waterway and show-and-tell scenes if those are still ahead. Tests cover schedule recovery, first-meeting priority, prior-arc states, child-led outcomes, reverse callbacks and integrated resolver priority. Exact-head CI is pending.
+Current branch `story/chapter-two-rohan-game-night` implements C2-08 as an optional Nayak-home scene on Monday or Thursday evenings from world week three onward. It adapts to whether Rohan's first game night has happened, preserves his earlier planning choices and avoids his existing Sunday-evening arc scene. Its outcomes feed the later cafe, green-path and home stages if those are still ahead, plus the shared-square trial. Tests cover schedule recovery, first-meeting priority, prior-arc states, memories/relationships, forward/reverse callbacks and integrated resolver priority. Exact-head CI is pending.
 
-The two-week Chapter Two remains incomplete. C2-08 onward, the remaining optional scenes and callbacks, and the date-boundary close are still outstanding. No art or Android packaging work is included.
+The two-week Chapter Two remains incomplete. C2-09 onward, the remaining optional scenes and callbacks, and the date-boundary close are still outstanding. No art or Android packaging work is included.
 
 ## Previous editorial update — 26 December 2026 (principal arc recovery complete)
 
@@ -318,7 +318,8 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Implement C2-04, Ajji's optional veranda contribution, without overriding her existing plant arc (PR #137 merged; exact-head and post-merge CI passed).
 - [x] Implement C2-05, Meera's optional photo-essay sequence decision, adapting to her earlier photography/consent arc (PR #138 merged; exact-head and post-merge CI passed).
 - [x] Implement C2-06, Devika's optional plain-language agreement and repair the folder-return schedule lock so alternate first-meeting routes can reach her later arc (PR #139 merged; exact-head and post-merge CI passed).
-- [~] Implement C2-07, Kabir's child-led model-town scene; current branch adapts to his existing arc and adds forward/reverse callbacks into later model and shared-square scenes.
+- [x] Implement C2-07, Kabir's child-led model-town scene with forward/reverse callbacks (PR #140 merged; exact-head and post-merge CI passed).
+- [~] Implement C2-08, Rohan's second game-night conversation, adapting to the first game-night arc and carrying the new choices into later Rohan and shared-square scenes.
 
 - [~] Week One story expansion is merged; final seven-day editorial, continuity, character-voice and route-outcome polish is active.
 - [x] Complete first-meeting recovery for Ananya, Meera and Devika: Saturday/Sunday Week One introductions remain available, and Week Two scheduled fallbacks cover a player who skips every Week One encounter. Contextual event callbacks remain conditional only when the referenced event did not happen.
