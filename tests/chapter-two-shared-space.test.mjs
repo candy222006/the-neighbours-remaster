@@ -96,6 +96,30 @@ test('Devika is scheduled at the Chapter Two square gathering after any recorded
   assert.equal(notMet.some(person => person.id === 'devika'), false);
 });
 
+
+test('the opening does not assume Candy has visited the square before and establishes Meera’s photo callback', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-meera'], 2);
+  assert.ok(event);
+  assert.match(event.text, /The square is busy this afternoon/);
+  assert.doesNotMatch(event.text, /the first time I came through/);
+  assert.match(event.text, /photographs the empty stretch after the group moves aside/);
+});
+
+test('choosing to observe does not make the next stage claim Candy left the discussion', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const event = arc.getSharedSpaceArcEvent(
+    'SATURDAY',
+    'AFTERNOON',
+    'square',
+    ['met-ananya', 'c2-shared-space-1-complete', 'c2-participation-observed'],
+    3
+  );
+  assert.ok(event);
+  assert.match(event.text, /continued the discussion since our first conversation/);
+  assert.doesNotMatch(event.text, /while I was elsewhere/);
+});
+
 test('the second shared-space stage waits for the first choice and the third world week', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
   const flags = ['met-ananya', 'c2-shared-space-1-complete', 'c2-participation-trial'];
