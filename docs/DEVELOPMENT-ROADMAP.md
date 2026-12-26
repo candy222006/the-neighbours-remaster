@@ -6,7 +6,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 ## Latest editorial update — 26 December 2026 (Saraswathi dialogue voice pass)
 
-Open PR #118 makes a focused Week One voice adjustment in four Saraswathi conversations. Her care is expressed through practical household choices, inherited kitchen habits, affectionate teasing and reminders rather than broad maxims. A regression test in `tests/chapter-one-voice.test.mjs` guards the new lines and the previous generic phrasing. No scene order, choices, flags, schedules, relationships or save data changed. PR #118 is open and awaiting CI. PR #117's Srinivasa voice pass is merged; exact PR-head and post-merge main CI passed 266 tests. Updated narrative metrics after PR #117: 263 beats; 23,549 all-branch words; 5,438 shortest-route words; 10,872 longest-route words. Asset-upload hold and Android-packaging deferral remain in force.
+Open PR #118 makes a focused Week One voice adjustment in three Saraswathi conversations. Her care is expressed through practical household choices, affectionate teasing and reminders rather than broad maxims. A regression test in `tests/chapter-one-voice.test.mjs` guards the new lines and the previous generic phrasing. No scene order, choices, flags, schedules, relationships or save data changed. PR #118 is open and awaiting CI. PR #117's Srinivasa voice pass is merged; exact PR-head and post-merge main CI passed 266 tests. Updated narrative metrics after PR #117: 263 beats; 23,549 all-branch words; 5,438 shortest-route words; 10,872 longest-route words. Asset-upload hold and Android-packaging deferral remain in force.
 
 ## Previous editorial update — 26 December 2026 (Srinivasa dialogue voice pass)
 
