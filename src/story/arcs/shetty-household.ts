@@ -1,6 +1,6 @@
 import type { CharacterKey, ChoiceEffect, LocationId, RelationshipStats } from '../types';
 import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
-import type { CharacterArcChoice, CharacterArcEvent } from './types';
+import type { CharacterArcEvent } from './types';
 
 type ShettyAdult = 'deepa-shetty' | 'kiran-shetty';
 
