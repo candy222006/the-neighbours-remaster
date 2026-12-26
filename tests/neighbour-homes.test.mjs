@@ -93,3 +93,20 @@ test('content validation catches duplicate room and hotspot identifiers', () => 
   assert.ok(errors.some(error => error.includes('duplicate room id')));
   assert.ok(errors.some(error => error.includes('duplicate hotspot')));
 });
+
+test('authored home outcomes match available actions and carry unique persistent memory flags', () => {
+  const outcomes = homes.NEIGHBOUR_HOMES.flatMap(home => home.rooms.flatMap(room => room.hotspots
+    .filter(hotspot => hotspot.actionResponses || hotspot.storyFlag)
+    .map(hotspot => ({ home, room, hotspot }))));
+  const flags = outcomes.map(item => item.hotspot.storyFlag).filter(Boolean);
+  assert.ok(outcomes.length >= 20, 'the five homes should offer a substantial set of authored interactions');
+  assert.equal(flags.length, new Set(flags).size, 'each hotspot memory flag should be unique');
+
+  for (const { home, room, hotspot } of outcomes) {
+    assert.ok(hotspot.storyFlag?.startsWith('home-memory:'), home.id + '/' + room.id + '/' + hotspot.id);
+    for (const [action, response] of Object.entries(hotspot.actionResponses ?? {})) {
+      assert.ok(hotspot.actions.includes(action), action + ' must be available on ' + hotspot.id);
+      assert.ok(response.length >= 20, hotspot.id + ' needs a meaningful authored response');
+    }
+  }
+});
