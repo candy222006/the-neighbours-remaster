@@ -1,3 +1,7 @@
+## Chapter Two — Isha print-size design scene (27 December 2026)
+
+C2-10, “Print it at the size people will read,” is implemented on `story/chapter-two-isha-print-test`. It becomes available from world week three after `isha-arc-3-complete`, using only Isha's existing Shetty-home schedule: Tuesday/Thursday afternoon or Saturday morning. Three choices capture a distance test, information hierarchy, or preserving the illustration while making room for essential details. Each stores a distinct friendship memory; no chemistry or affection is added. The selected approach is reflected conditionally in the later shared-square trial. Automated coverage checks schedule presence, arc priority, recovery, choice outcomes, relationship boundaries and callbacks. Exact-head verification is pending.
+
 # Development Roadmap
 
 ## Chapter Two — Tara rehearsal communication (27 December 2026)
