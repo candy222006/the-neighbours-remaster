@@ -20,7 +20,7 @@ async function loadModuleGraph(path, cache = new Map()) {
       let javascript = ts.transpileModule(source, {
         compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
       }).outputText;
-      const imports = [...javascript.matchAll(/from\\s+(['"])(\\.[^'"]+)\\1/g)];
+      const imports = [...javascript.matchAll(/from\s+(['"])(\.[^'"]+)\1/g)];
       for (const match of imports) {
         const specifier = match[2];
         const childUrl = new URL(specifier.endsWith('.ts') ? specifier : specifier + '.ts', moduleUrl);
