@@ -17,3 +17,23 @@ English remains the primary reading language, but Kannada-English code-switching
 - Not every character speaks identically.
 - Parenthetical translations are the exception, not the default.
 - A player who does not know Kannada can still follow the scene through context.
+
+
+## Current principal voice directions
+
+These are working directions drawn from the established character bible and current Week One runtime. They are not catchphrase lists or a requirement to insert a fixed amount of Kannada into every line.
+
+- **Saraswathi (Ajji):** Practical warmth. She shows care through food, household routines, reminders and small acts of preparation. Her teasing is affectionate and matter-of-fact; she does not turn every exchange into a lesson.
+- **Srinivasa (Ajja):** Measured, observant and quietly wry. He uses small memories, local details and dry humour to make a point, then lets the conversation move on. Avoid making him a constant source of polished aphorisms.
+- **Ananya:** Warm and conversational, with playful humour. She thinks about how spaces work for the people using them, and her work and family responsibilities interrupt conversations naturally. Let her be capable and emotionally perceptive without making every line sound like a design presentation.
+- **Meera:** Curious, spontaneous and visually observant. She notices ordinary details, light and the life around a subject. Her speech can move quickly between playful comments and thoughtful observations; keep her professional deadlines and personal photography distinct.
+- **Devika:** Precise, composed and economical with words, with dry humour that appears in the right moment. She is deliberate about time and commitments. Reserve longer explanations for moments when she chooses to open up; composure should not read as coldness.
+- **Nandini:** Familiar, quick and teasing with Candy. Her jokes should feel like sibling shorthand, while important concerns can surface beneath the banter.
+- **Vendors and tea-stall regulars:** More Kannada-led and locally conversational than the main neighbour introductions. Keep them individual and grounded; avoid turning them into caricatures or a chorus of identical catchphrases.
+
+### Voice-pass safeguards
+
+- Keep Candy's narration first-person and let the player define his spoken personality through choices.
+- Do not make every character equally witty, equally reflective or equally verbose.
+- A character may code-switch more or less depending on who they are speaking to and what they are doing.
+- A scene should not repeat the answer to a question that the player's next choice is about to ask.
