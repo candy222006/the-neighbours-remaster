@@ -464,7 +464,16 @@ const nayakHome: NeighbourHome = {
 
 const authoredNeighbourHomes: NeighbourHome[] = [meeraHome, devikaHome, shettyHome, nayakHome];
 
-export const NEIGHBOUR_HOMES: NeighbourHome[] = [ananyaHome, ...authoredNeighbourHomes];\nexport const NEIGHBOUR_HOME_CONNECTIONS: Record<NeighbourHouseId, Record<string, string[]>> = {\n  'ananya-home': { 'front-veranda': ['living-room'], 'living-room': ['front-veranda', 'dining-area', 'family-room', 'ananya-study'], 'dining-area': ['living-room', 'kitchen'], kitchen: ['dining-area'], 'family-room': ['living-room', 'garden'], 'ananya-study': ['living-room'], garden: ['family-room'] },\n  'meera-home': { 'living-room': ['workroom', 'kitchen', 'balcony'], workroom: ['living-room'], kitchen: ['living-room'], balcony: ['living-room'] },\n  'devika-home': { 'living-room': ['dining-area', 'study', 'balcony-garden'], 'dining-area': ['living-room', 'kitchen'], kitchen: ['dining-area'], study: ['living-room'], 'balcony-garden': ['living-room'] },\n  'shetty-home': { 'front-veranda': ['living-room'], 'living-room': ['front-veranda', 'kitchen', 'family-room'], kitchen: ['living-room'], 'family-room': ['living-room', 'back-garden'], 'back-garden': ['family-room'] },\n  'nayak-home': { 'front-veranda': ['living-room'], 'living-room': ['front-veranda', 'study', 'kitchen'], study: ['living-room'], kitchen: ['living-room', 'back-garden'], 'back-garden': ['kitchen'] }\n};\nfor (const home of NEIGHBOUR_HOMES) for (const room of home.rooms) room.connections = NEIGHBOUR_HOME_CONNECTIONS[home.id][room.id] ?? [];\n
+export const NEIGHBOUR_HOMES: NeighbourHome[] = [ananyaHome, ...authoredNeighbourHomes];
+export const NEIGHBOUR_HOME_CONNECTIONS: Record<NeighbourHouseId, Record<string, string[]>> = {
+  'ananya-home': { 'front-veranda': ['living-room'], 'living-room': ['front-veranda', 'dining-area', 'family-room', 'ananya-study'], 'dining-area': ['living-room', 'kitchen'], kitchen: ['dining-area'], 'family-room': ['living-room', 'garden'], 'ananya-study': ['living-room'], garden: ['family-room'] },
+  'meera-home': { 'living-room': ['workroom', 'kitchen', 'balcony'], workroom: ['living-room'], kitchen: ['living-room'], balcony: ['living-room'] },
+  'devika-home': { 'living-room': ['dining-area', 'study', 'balcony-garden'], 'dining-area': ['living-room', 'kitchen'], kitchen: ['dining-area'], study: ['living-room'], 'balcony-garden': ['living-room'] },
+  'shetty-home': { 'front-veranda': ['living-room'], 'living-room': ['front-veranda', 'kitchen', 'family-room'], kitchen: ['living-room'], 'family-room': ['living-room', 'back-garden'], 'back-garden': ['family-room'] },
+  'nayak-home': { 'front-veranda': ['living-room'], 'living-room': ['front-veranda', 'study', 'kitchen'], study: ['living-room'], kitchen: ['living-room', 'back-garden'], 'back-garden': ['kitchen'] }
+};
+for (const home of NEIGHBOUR_HOMES) for (const room of home.rooms) room.connections = NEIGHBOUR_HOME_CONNECTIONS[home.id][room.id] ?? [];
+
 
 export type PrincipalHouse = {
   id: PrincipalHouseId;
@@ -627,6 +636,24 @@ export function validateNeighbourHomes(homes: NeighbourHome[] = NEIGHBOUR_HOMES)
     if (!roomIds.has(home.arrivalRoomId)) {
       errors.push(`${home.id}: arrival room ${home.arrivalRoomId} does not exist`);
     }
+
+    const roomsById = new Map(home.rooms.map(room => [room.id, room]));
+    for (const room of home.rooms) {
+      for (const targetId of room.connections ?? []) {
+        const target = roomsById.get(targetId);
+        if (!target) errors.push(home.id + ': ' + room.id + ' connects to missing room ' + targetId);
+        else if (!(target.connections ?? []).includes(room.id)) errors.push(home.id + ': room connection ' + room.id + ' <-> ' + targetId + ' is not reciprocal');
+      }
+    }
+    const reached = new Set<string>([home.arrivalRoomId]);
+    const queue = [home.arrivalRoomId];
+    while (queue.length) {
+      const currentId = queue.shift()!;
+      for (const targetId of roomsById.get(currentId)?.connections ?? []) {
+        if (roomsById.has(targetId) && !reached.has(targetId)) { reached.add(targetId); queue.push(targetId); }
+      }
+    }
+    for (const room of home.rooms) if (!reached.has(room.id)) errors.push(home.id + ': room ' + room.id + ' is disconnected from the arrival room');
   }
 
   return errors;
