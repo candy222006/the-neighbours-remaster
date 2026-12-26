@@ -3,7 +3,7 @@
 ## Identity
 **Genre:** Life simulation + visual novel + relationship drama.  
 **Platform:** Android first.  
-**Presentation:** First-person, portrait-friendly, illustrated environments and character portraits.  
+**Presentation:** First-person, landscape-first, illustrated environments and character portraits. Landscape is the canonical gameplay orientation on Android phones and tablets.  
 **Play style:** Exploration, everyday activities, conversations, observation and long-term relationships.
 
 The game should feel like inhabiting a real neighbourhood, not a sequence of disconnected dialogue menus. The player moves through places, notices people, encounters ongoing activities and chooses how to spend time.
@@ -95,11 +95,11 @@ The game provides five independent local save slots. New games can use empty slo
 Dialogue settings include slow, normal, fast and instant text speeds. Previously read non-choice passages can be skipped automatically when the setting is enabled; scenes with choices and chapter endings remain interactive. Read-beat tracking is stored per slot, while reading preferences are stored globally on the device.
 
 ## Product requirements
-- Android-first, portrait-friendly interface.
+- Android-first, landscape-first interface.
 - Offline play as a core requirement.
 - Reliable save/load and autosave.
 - Readable dialogue and accessible touch targets.
-- Responsive layouts across Android screen sizes.
+- Responsive layouts across Android screen sizes, designed around landscape gameplay first; portrait is not the target orientation.
 - Performance-conscious image/audio loading.
 - No permanent network dependency for core gameplay.
 

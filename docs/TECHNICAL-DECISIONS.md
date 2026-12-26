@@ -8,7 +8,7 @@ Record meaningful architecture and tooling choices here so the project does not 
 THE NEIGHBOURS REMASTER is a standalone project. Its code, story implementation, systems, art direction and assets are created specifically for this repository. No existing project implementation or assets are carried into it.
 
 ### Target platform
-Android first, portrait-friendly, offline-capable and responsive. The browser build is the development and testing surface; Android WebView is the intended app host.
+Android first, landscape-first, offline-capable and responsive. Landscape is the canonical gameplay orientation; the browser build must support landscape phone viewports and the final Android activity must be locked to landscape. The browser build is the development and testing surface; Android WebView is the intended app host.
 
 ### Presentation format
 - **2D visual novel** with illustrated backgrounds, character portraits, dialogue and meaningful choices.
@@ -34,6 +34,11 @@ A short opening sequence at the grandparents' home, with scene transitions, dial
 - Audio, accessibility and performance targets.
 
 ## Decision record
+### 2026-12-26 — Make landscape the canonical Android orientation
+**Decision:** THE NEIGHBOURS is designed and played in landscape (horizontal) orientation on Android phones and tablets.
+**Reason:** This is the user's intended presentation and supersedes the earlier portrait-friendly wording, which was an erroneous repository invariant.
+**Implementation:** The browser UI has compact CSS rules for short-height landscape screens. The Android wrapper is not yet present; set the native activity orientation to landscape when packaging is implemented and verify it on a device.
+
 ### 2026-12-25 — Switch from 3D prototype to 2D visual novel
 **Decision:** Replace the initial Three.js greybox direction with a 2D visual novel.
 
