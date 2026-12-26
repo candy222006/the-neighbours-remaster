@@ -1,3 +1,13 @@
+## Current handoff override — 26 December 2026 (Saraswathi dialogue voice pass)
+
+- **Open PR #118:** [Keep Saraswathi's care practical and personal](https://github.com/candy222006/the-neighbours-remaster/pull/118). Focused runtime dialogue/test change; use the PR for the current head SHA and CI status.
+- Refined four Saraswathi conversations so her care comes through practical household choices, inherited kitchen habits, affectionate teasing and reminders rather than broad life maxims. Added a voice regression test. No scene order, choices, flags, schedules, relationships or save data changed.
+- **Merged PR #117:** [Ground Srinivasa's reflective dialogue in everyday details](https://github.com/candy222006/the-neighbours-remaster/pull/117), merge commit `da35016f7976b5978b80dd76c03c82edce73ab6a`. Exact PR-head CI run #51980132524 and post-merge main run #51980269250 passed 266 tests, story/relationship validation, TypeScript checking and production build. The two first CI attempts exposed old Saturday-reflection assertions that expected the replaced phrase; those assertions were updated, and the final exact-head run passed.
+- **Current metrics after PR #117:** 263 beats; 23,549 all-branch words; 5,438 shortest-route words; 10,872 longest-route words. These are authored-content counts, not playtime.
+- **Merged PR #116:** seven-day screenplay crosswalk completion and corrected metrics, merge commit `2c50c6cf402eeb067fdbd1c269da257d158bb8c5`; exact PR-head CI run #51979545584 and post-merge main run #51979725233 passed 265 tests.
+- **Next:** continue character-specific voice review with the principal neighbours, then optional-scene pacing and callback knowledge. Keep full campaign accessibility review separate; the three principal Week Two recovery checks do not certify the whole campaign.
+- Asset-upload hold remains active; no artwork inspected or modified. No interim playtest or Android packaging.
+
 ## Current handoff override — 26 December 2026 (Srinivasa dialogue voice pass)
 
 - **Open PR #117:** [Ground Srinivasa's reflective dialogue in everyday details](https://github.com/candy222006/the-neighbours-remaster/pull/117). The PR is a focused runtime dialogue/test change; use the PR for the current head SHA and CI status.
