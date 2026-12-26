@@ -51,6 +51,7 @@ export type NeighbourHomeRoom = {
   description: string;
   /** Rooms can be present in the house plan without being initially visitable. */
   access: 'guest' | 'invitation' | 'family-only';
+  connections?: string[];
   hotspots: NeighbourHomeHotspot[];
 };
 
@@ -463,7 +464,7 @@ const nayakHome: NeighbourHome = {
 
 const authoredNeighbourHomes: NeighbourHome[] = [meeraHome, devikaHome, shettyHome, nayakHome];
 
-export const NEIGHBOUR_HOMES: NeighbourHome[] = [ananyaHome, ...authoredNeighbourHomes];
+export const NEIGHBOUR_HOMES: NeighbourHome[] = [ananyaHome, ...authoredNeighbourHomes];\nexport const NEIGHBOUR_HOME_CONNECTIONS: Record<NeighbourHouseId, Record<string, string[]>> = {\n  'ananya-home': { 'front-veranda': ['living-room'], 'living-room': ['front-veranda', 'dining-area', 'family-room', 'ananya-study'], 'dining-area': ['living-room', 'kitchen'], kitchen: ['dining-area'], 'family-room': ['living-room', 'garden'], 'ananya-study': ['living-room'], garden: ['family-room'] },\n  'meera-home': { 'living-room': ['workroom', 'kitchen', 'balcony'], workroom: ['living-room'], kitchen: ['living-room'], balcony: ['living-room'] },\n  'devika-home': { 'living-room': ['dining-area', 'study', 'balcony-garden'], 'dining-area': ['living-room', 'kitchen'], kitchen: ['dining-area'], study: ['living-room'], 'balcony-garden': ['living-room'] },\n  'shetty-home': { 'front-veranda': ['living-room'], 'living-room': ['front-veranda', 'kitchen', 'family-room'], kitchen: ['living-room'], 'family-room': ['living-room', 'back-garden'], 'back-garden': ['family-room'] },\n  'nayak-home': { 'front-veranda': ['living-room'], 'living-room': ['front-veranda', 'study', 'kitchen'], study: ['living-room'], kitchen: ['living-room', 'back-garden'], 'back-garden': ['kitchen'] }\n};\nfor (const home of NEIGHBOUR_HOMES) for (const room of home.rooms) room.connections = NEIGHBOUR_HOME_CONNECTIONS[home.id][room.id] ?? [];\n
 
 export type PrincipalHouse = {
   id: PrincipalHouseId;
