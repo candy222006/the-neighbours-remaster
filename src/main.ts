@@ -1,5 +1,6 @@
 import './style.css';
 import { AudioManager } from './audio/audio-manager';
+import { UiSoundPlayer, type UiSound } from './audio/ui-sounds';
 import { DEFAULT_AUDIO_SETTINGS, normalizeAudioSettings, type AudioSettings } from './audio/audio-settings';
 import { animateSceneEntrance } from './animation/scene-motion';
 import { EMPTY_CUTSCENE_STATE } from './animation/cutscene';
@@ -152,7 +153,7 @@ app.innerHTML = `
     <div class="modal" id="settings-modal" hidden><div class="modal-card settings-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><label>Text speed <select id="text-speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option><option value="instant">Instant</option></select></label><label class="settings-checkbox"><input type="checkbox" id="skip-read-text" checked> Skip text I've already read</label>
       <section class="audio-settings" aria-labelledby="audio-settings-title">
         <div class="audio-settings-heading"><h3 id="audio-settings-title">Sound</h3><label class="settings-checkbox audio-mute"><input type="checkbox" id="audio-muted"> Mute all audio</label></div>
-        <p class="small-note">Sound controls are ready. Audio will become available as the neighbourhood's sound library is added.</p>
+        <label class="settings-checkbox"><input type="checkbox" id="audio-ui-sounds" checked> Interface sounds</label><p class="small-note">Small, offline interface sounds. Music and neighbourhood ambience will be added separately.</p>
         <label for="audio-master">Overall volume <output id="audio-master-value" for="audio-master">80%</output></label><input class="audio-range" type="range" id="audio-master" min="0" max="100" step="5" value="80">
         <label for="audio-music">Music <output id="audio-music-value" for="audio-music">55%</output></label><input class="audio-range" type="range" id="audio-music" min="0" max="100" step="5" value="55">
         <label for="audio-ambience">Environment <output id="audio-ambience-value" for="audio-ambience">65%</output></label><input class="audio-range" type="range" id="audio-ambience" min="0" max="100" step="5" value="65">
@@ -181,6 +182,7 @@ let textSpeed: TextSpeed = 'normal';
 let skipReadText = true;
 let audioSettings: AudioSettings = { ...DEFAULT_AUDIO_SETTINGS };
 const audioManager = new AudioManager({ assets: [], settings: audioSettings });
+const uiSoundPlayer = new UiSoundPlayer();
 let isTyping = false;
 let typingTimer: number | null = null;
 let autoSkipTimer: number | null = null;
@@ -3703,6 +3705,7 @@ function syncAudioSettingsControls(): void {
     output.textContent = output.value;
   });
   $<HTMLInputElement>('#audio-muted').checked = audioSettings.muted;
+  $<HTMLInputElement>('#audio-ui-sounds').checked = audioSettings.uiSoundsEnabled;
 }
 function updateAudioSettings(patch: Partial<AudioSettings>): void {
   audioSettings = normalizeAudioSettings({ ...audioSettings, ...patch });
@@ -3719,8 +3722,26 @@ function updateAudioSettings(patch: Partial<AudioSettings>): void {
 $('#audio-muted').addEventListener('change', event => {
   updateAudioSettings({ muted: (event.currentTarget as HTMLInputElement).checked });
 });
-document.addEventListener('pointerdown', () => audioManager.unlockFromUserGesture(), { passive: true });
-document.addEventListener('keydown', () => audioManager.unlockFromUserGesture());
+$('#audio-ui-sounds').addEventListener('change', event => {
+  updateAudioSettings({ uiSoundsEnabled: (event.currentTarget as HTMLInputElement).checked });
+});
+function playInterfaceSound(sound: UiSound): void {
+  if (!audioSettings.uiSoundsEnabled || audioSettings.muted) return;
+  uiSoundPlayer.play(sound, audioSettings.master * audioSettings.effects);
+}
+document.addEventListener('pointerdown', () => { audioManager.unlockFromUserGesture(); uiSoundPlayer.unlock(); }, { passive: true });
+document.addEventListener('keydown', () => { audioManager.unlockFromUserGesture(); uiSoundPlayer.unlock(); });
+document.addEventListener('click', event => {
+  const target = event.target instanceof Element ? event.target : null;
+  const control = target?.closest<HTMLElement>('button, input[type="checkbox"], select');
+  if (!control || (control instanceof HTMLButtonElement && control.disabled)) return;
+  if ((control instanceof HTMLInputElement && control.type === 'checkbox') || control instanceof HTMLSelectElement) {
+    playInterfaceSound('toggle');
+    return;
+  }
+  const opensPanel = control.matches('[data-close], #menu-button, #phone-button, #map-button, #calendar-button, #journal-button, #inventory-button, #history-button, #people-button, #title-settings-button, #settings-button, #save-slots-button, #credits-button');
+  playInterfaceSound(opensPanel ? 'panel' : 'click');
+});
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) audioManager.suspend();
 });
