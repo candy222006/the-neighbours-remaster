@@ -32,6 +32,7 @@ export class ProceduralAmbiencePlayer {
   private unlocked = false;
   private suspended = false;
   private volume = 0.65;
+  private period: 'morning' | 'afternoon' | 'evening' | 'night' = 'morning';
   private disposed = false;
 
   setVolume(value: number): void {
@@ -39,6 +40,17 @@ export class ProceduralAmbiencePlayer {
     if (this.master && this.context) {
       this.master.gain.setTargetAtTime(this.volume, this.context.currentTime, 0.08);
       if (this.volume > 0 && !this.active && this.unlocked && !this.suspended) this.transitionTo(this.currentScene);
+    }
+  }
+
+  setPeriod(period: string): void {
+    const normalized = period.toLowerCase();
+    const next = normalized.includes('morning') ? 'morning' : normalized.includes('afternoon') ? 'afternoon' : normalized.includes('evening') ? 'evening' : 'night';
+    if (this.period === next) return;
+    this.period = next;
+    if (this.active && this.currentScene !== 'home-interior') {
+      this.clearSceneTimers(this.active);
+      this.scheduleBirdChirp(this.active);
     }
   }
 
@@ -176,50 +188,50 @@ export class ProceduralAmbiencePlayer {
       sources.push(breeze);
       nodes.push(breezeDepth);
       if (scene === 'green-path' || scene === 'lakeside') addNoise('water');
-      this.scheduleBirdChirp(graph, scene === 'home-veranda' ? 6500 : scene === 'lakeside' ? 7600 : 10500);
+      this.scheduleBirdChirp(graph);
     }
     return graph;
   }
 
-  private scheduleBirdChirp(graph: SceneGraph, intervalMs: number): void {
+  /** Morning gets gentle, more frequent songbird motifs; later periods are sparse. */
+  private scheduleBirdChirp(graph: SceneGraph): void {
     if (this.suspended || this.disposed) return;
     const context = this.context;
     if (!context) return;
     const chirp = (): void => {
       if (this.suspended || this.disposed || this.active !== graph) return;
+      const peafowlAccent = this.period !== 'night' && Math.random() < (this.period === 'morning' ? 0.035 : 0.16);
       try {
-        const start = context.currentTime + 0.02;
-        const oscillator = context.createOscillator();
-        const envelope = context.createGain();
-        oscillator.type = 'sine';
-        const pitch = 2050 + Math.random() * 450;
-        oscillator.frequency.setValueAtTime(pitch, start);
-        oscillator.frequency.exponentialRampToValueAtTime(pitch * 1.34, start + 0.09);
-        oscillator.frequency.exponentialRampToValueAtTime(pitch * 0.92, start + 0.2);
-        envelope.gain.setValueAtTime(0.0001, start);
-        envelope.gain.exponentialRampToValueAtTime(0.012, start + 0.025);
-        envelope.gain.exponentialRampToValueAtTime(0.0001, start + 0.22);
-        oscillator.connect(envelope);
-        envelope.connect(graph.gain);
-        oscillator.start(start);
-        oscillator.stop(start + 0.24);
-        graph.sources.push(oscillator);
-        graph.nodes.push(envelope);
-        oscillator.addEventListener('ended', () => {
-          graph.sources = graph.sources.filter(source => source !== oscillator);
-          graph.nodes = graph.nodes.filter(node => node !== envelope);
-          try { oscillator.disconnect(); } catch { /* Already disconnected. */ }
-          try { envelope.disconnect(); } catch { /* Already disconnected. */ }
-        }, { once: true });
-      } catch {
-        // Ignore an individual chirp failure.
-      }
-      const delay = intervalMs + Math.random() * intervalMs * 0.75;
+        const cue = peafowlAccent ? [920, 760, 610] : [2050 + Math.random() * 450, 2450 + Math.random() * 420];
+        cue.forEach((pitch, index) => {
+          const noteStart = context.currentTime + 0.02 + index * (peafowlAccent ? 0.19 : 0.12);
+          const oscillator = context.createOscillator();
+          const envelope = context.createGain();
+          oscillator.type = 'sine';
+          oscillator.frequency.setValueAtTime(pitch, noteStart);
+          if (!peafowlAccent) oscillator.frequency.exponentialRampToValueAtTime(pitch * (1.12 + Math.random() * 0.18), noteStart + 0.08);
+          envelope.gain.setValueAtTime(0.0001, noteStart);
+          envelope.gain.exponentialRampToValueAtTime(peafowlAccent ? 0.006 : 0.009, noteStart + 0.025);
+          envelope.gain.exponentialRampToValueAtTime(0.0001, noteStart + (peafowlAccent ? 0.16 : 0.19));
+          oscillator.connect(envelope); envelope.connect(graph.gain);
+          oscillator.start(noteStart); oscillator.stop(noteStart + (peafowlAccent ? 0.18 : 0.21));
+          graph.sources.push(oscillator); graph.nodes.push(envelope);
+          oscillator.addEventListener('ended', () => {
+            graph.sources = graph.sources.filter(source => source !== oscillator);
+            graph.nodes = graph.nodes.filter(node => node !== envelope);
+            try { oscillator.disconnect(); } catch { /* Already disconnected. */ }
+            try { envelope.disconnect(); } catch { /* Already disconnected. */ }
+          }, { once: true });
+        });
+      } catch { /* Ignore an individual bird accent failure. */ }
+      const delay = this.period === 'morning' ? 9000 + Math.random() * 7000
+        : this.period === 'afternoon' ? 42000 + Math.random() * 42000
+        : this.period === 'evening' ? 55000 + Math.random() * 65000
+        : 120000 + Math.random() * 120000;
       graph.timer = window.setTimeout(chirp, delay);
     };
-    graph.timer = window.setTimeout(chirp, 1800 + Math.random() * 1800);
+    graph.timer = window.setTimeout(chirp, this.period === 'morning' ? 2500 + Math.random() * 3500 : 12000 + Math.random() * 18000);
   }
-
   private clearSceneTimers(graph: SceneGraph | null): void {
     if (!graph) return;
     if (graph.timer !== null) window.clearTimeout(graph.timer);
