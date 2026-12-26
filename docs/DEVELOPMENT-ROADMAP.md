@@ -4,11 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Ananya dialogue voice pass)
+## Latest editorial update — 26 December 2026 (Devika dialogue voice pass)
 
-Open PR #120 makes a focused Week One voice adjustment in five Ananya scenes across Saturday and Sunday. Selected family, hobby and neighbourhood-design dialogue now uses specific everyday details—school bags, lunch boxes, embroidery, interruptions from her children, bench placement and watering needs—rather than generalised maxims. A regression test in `tests/chapter-one-voice.test.mjs` guards the new lines and the previous phrasing. No scene order, choices, flags, schedules, relationships or save data changed. PR #120 is open; use its current head and checks for status.
+Open PR #121 makes a focused Week One voice adjustment in selected Thursday legal-work and Sunday reading/free-day scenes. Devika's professional explanations use concrete, plain-language examples; her private scenes rely more on specific habits and understated humour than general maxims. The Kannada-English voice guide now records this direction. A regression test in `tests/chapter-one-voice.test.mjs` guards the revised dialogue. No scene order, choices, flags, schedules, relationships or save data changed. PR #121 is open; use its current head and checks for status.
 
-PR #119's Meera voice pass is merged; exact PR-head and post-merge main CI runs #51982916087 and #51983037997 both passed 268 tests, story/relationship validation, TypeScript checking and production build. Current metrics: 263 beats; 23,515 all-branch words; 5,415 shortest-route words; 10,865 longest-route words. Asset-upload hold and Android-packaging deferral remain in force.
+PR #120's Ananya voice pass is merged; exact PR-head and post-merge main CI runs #51983392184 and #51983524413 both passed 269 tests, story/relationship validation, TypeScript checking and production build. Current metrics: 263 beats; 23,411 all-branch words; 5,415 shortest-route words; 10,865 longest-route words. Asset-upload hold and Android-packaging deferral remain in force.
 
 ## Previous editorial update — 26 December 2026 (Srinivasa dialogue voice pass)
 

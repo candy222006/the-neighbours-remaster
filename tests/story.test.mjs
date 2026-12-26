@@ -468,7 +468,7 @@ test('Devika’s first work conversation explores professional judgement and res
     assert.ok(story[route.next].text.length > 300, route.next + ' should be a substantive scene');
     assert.match(story[route.next].text, route.phrase);
   }
-  assert.match(story['thursday-devika-client-pressure'].text, /not to make the choice for them/i);
+  assert.match(story['thursday-devika-client-pressure'].text, /Whether they use it is up to them/i);
   assert.match(story['thursday-devika-deadline'].text, /without a promise/i);
 });
 
