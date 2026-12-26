@@ -1097,7 +1097,7 @@ function renderMarket(): void {
     description.textContent = product.description;
     const remaining = getMarketStockRemaining(product, state.world.dayIndex, state.flags);
     const stock = document.createElement('p');
-    stock.className = 'market-stock';
+    stock.className = 'market-stock' + (remaining === 0 ? ' is-sold-out' : '');
     stock.textContent = remaining === 0 ? 'Sold out for today' : remaining + ' available today';
     const buy = document.createElement('button');
     buy.type = 'button';
