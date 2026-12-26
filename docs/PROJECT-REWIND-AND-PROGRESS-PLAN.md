@@ -25,7 +25,7 @@ The game is **not** a third-person 3D free-roam game, a chores checklist, a sequ
 ### Main and verification
 
 - Audited `main`: `ae27e3577f2a240da2e5c021b85ca1076efdac10`.
-- Post-merge main CI after PR #142, run **#52002721824**, passed. PR #145 exact-head CI **#52004587607** passed; post-merge main CI after PR #145, run **#52004810990**, is in progress at this handoff.
+- Post-merge main CI after PR #142, run **#52002721824**, passed. PR #145 exact-head CI **#52004587607** passed; post-merge main CI after PR #145, run **#52004810990**, passed.
 - PR #141 (Rohan's Chapter Two scene) exact-head CI **#51999572130** passed and the change is merged.
 - PR #142, documenting the approved Chapter Two duration target, merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI **#52001551476** and post-merge main CI **#52002721824** passed. Its approved 5–6-hour story-only requirement is on `main`.
 - PR #144 (project rewind/progress plan) merged as `fe5d58897a9651369bf94f3f6c98ba13bb4f4c80`; exact-head CI **#52003570926** and post-merge main CI **#52003785801** passed.
