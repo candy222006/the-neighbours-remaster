@@ -29,7 +29,7 @@ import { canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type Neighbo
 import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
 import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
-import { BAKERY_PRODUCTS, getBakeryProduct } from './world/bakery';
+import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
 import { CAFE_PRODUCTS, CAFE_SEATS, getCafeProduct } from './world/cafe';
@@ -1214,12 +1214,22 @@ function renderBakery(): void {
     name.textContent = product.name;
     const detail = document.createElement('p');
     detail.textContent = product.description;
+    const remaining = getBakeryStockRemaining(product, state.world.dayIndex, state.flags);
+    const stock = document.createElement('p');
+    stock.className = 'bakery-stock' + (remaining === 0 ? ' is-sold-out' : '');
+    stock.textContent = remaining === null ? 'Prepared fresh to order' : remaining === 0 ? 'Sold out for today' : remaining + ' in today’s batch';
     const order = document.createElement('button');
     order.type = 'button';
     order.textContent = 'ORDER · ₹' + product.price;
-    order.disabled = !!pending || state.economy.wallet < product.price;
+    order.disabled = !!pending || state.economy.wallet < product.price || remaining === 0;
     order.addEventListener('click', () => {
       if (getPendingBakeryOrder()) { toast('Collect your current order first.'); return; }
+      const stockPurchase = recordBakeryPurchase(product, state.world.dayIndex, state.flags);
+      if (!stockPurchase.ok) {
+        toast(stockPurchase.reason === 'sold-out' ? 'Kavya has sold out of that batch today.' : 'That item is unavailable.');
+        renderBakery();
+        return;
+      }
       const purchase = recordExpense(state.economy, product.price, product.name + ' at Kavya’s Bakery');
       if (!purchase.ok) {
         toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
@@ -1227,6 +1237,7 @@ function renderBakery(): void {
         return;
       }
       state.economy = purchase.state;
+      state.flags = stockPurchase.flags;
       const orderKey = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex + '-' + state.history.length;
       state.flags.push('bakery-order-pending:' + orderKey + ':' + product.id);
       state.history.push('Kavya’s Bakery — Ordered ' + product.name + ' for ₹' + product.price + '.');
@@ -1238,7 +1249,7 @@ function renderBakery(): void {
       $('#bakery-detail-text').textContent = 'Kavya has your ' + product.name.toLowerCase() + ' in the oven. It is ready to collect from the counter.';
       $('#bakery-collect-button').hidden = false;
     });
-    card.append(category, name, detail, order);
+    card.append(category, name, detail, stock, order);
     menu.append(card);
   }
   $('#bakery-collect-button').hidden = !pending;
