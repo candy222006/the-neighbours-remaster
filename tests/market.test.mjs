@@ -24,6 +24,7 @@ test('market has distinct stalls, vendors and products with valid prices', () =>
   assert.ok(market.MARKET_PRODUCTS.length >= 6);
   assert.ok(market.MARKET_PRODUCTS.every(product => stallIds.includes(product.stallId)));
   assert.ok(market.MARKET_PRODUCTS.every(product => product.price > 0 && product.description.length > 30));
+  assert.ok(market.MARKET_PRODUCTS.every(product => Number.isSafeInteger(product.dailyStock) && product.dailyStock > 0));
 });
 
 test('open-air market is an enterable destination with scheduled vendors and a daily visit activity', () => {
@@ -33,4 +34,53 @@ test('open-air market is an enterable destination with scheduled vendors and a d
   assert.deepEqual(activity.periods, ['MORNING', 'AFTERNOON']);
   assert.ok(world.WEEKLY_SCHEDULE.some(person => person.id === 'ramesh-market-vendor' && person.periods.includes('MORNING')));
   assert.ok(world.WEEKLY_SCHEDULE.some(person => person.id === 'leela-market-vendor' && person.periods.includes('AFTERNOON')));
+});
+
+test('market stock is limited per day, persists in flags and replenishes on the next day', () => {
+  const bananas = market.getMarketProduct('market-bananas');
+  const spinach = market.getMarketProduct('market-spinach');
+  const originalFlags = ['met-ramesh'];
+  assert.equal(market.getMarketStockRemaining(bananas, 4, originalFlags), 8);
+
+  const first = market.recordMarketPurchase(bananas, 4, originalFlags);
+  assert.equal(first.ok, true);
+  assert.equal(first.remaining, 7);
+  assert.deepEqual(originalFlags, ['met-ramesh']);
+  assert.equal(market.getMarketStockRemaining(bananas, 4, first.flags), 7);
+  assert.equal(market.getMarketStockRemaining(spinach, 4, first.flags), 6);
+  assert.equal(market.getMarketStockRemaining(bananas, 5, first.flags), 8);
+
+  const restocked = market.recordMarketPurchase(bananas, 5, first.flags, 2);
+  assert.equal(restocked.ok, true);
+  assert.equal(restocked.remaining, 6);
+  assert.equal(market.getMarketStockRemaining(bananas, 4, restocked.flags), 7);
+  assert.equal(market.getMarketStockRemaining(bananas, 5, restocked.flags), 6);
+});
+
+test('market stock cannot be overdrawn and invalid quantities leave flags untouched', () => {
+  const coconut = market.getMarketProduct('market-coconut');
+  const originalFlags = ['unrelated-flag'];
+  const invalid = market.recordMarketPurchase(coconut, 2, originalFlags, 0);
+  assert.equal(invalid.ok, false);
+  assert.equal(invalid.reason, 'invalid-quantity');
+  assert.deepEqual(invalid.flags, originalFlags);
+
+  const soldOut = market.recordMarketPurchase(coconut, 2, originalFlags, coconut.dailyStock + 1);
+  assert.equal(soldOut.ok, false);
+  assert.equal(soldOut.reason, 'sold-out');
+  assert.equal(soldOut.remaining, coconut.dailyStock);
+  assert.deepEqual(soldOut.flags, originalFlags);
+
+  let flags = originalFlags;
+  for (let i = 0; i < coconut.dailyStock; i++) {
+    const purchase = market.recordMarketPurchase(coconut, 2, flags);
+    assert.equal(purchase.ok, true);
+    flags = purchase.flags;
+  }
+  assert.equal(market.getMarketStockRemaining(coconut, 2, flags), 0);
+  const exhausted = market.recordMarketPurchase(coconut, 2, flags);
+  assert.equal(exhausted.ok, false);
+  assert.equal(exhausted.reason, 'sold-out');
+  assert.equal(exhausted.remaining, 0);
+  assert.deepEqual(exhausted.flags, flags);
 });
