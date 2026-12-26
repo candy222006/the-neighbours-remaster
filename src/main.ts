@@ -181,6 +181,7 @@ let selectedStoreItem: string | null = null;
 let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
 let activeNeighbourVisit: NeighbourHomeVisit | null = null;
+let neighbourHomeActionFeedback: { homeId: string; roomId: string; hotspotId: string; text: string } | null = null;
 const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldState['locationId']; residentIds: string[]; requiresFlag?: string }[] = [
   { homeId: 'ananya-home', locationId: 'ananya', residentIds: ['ananya'], requiresFlag: 'met-ananya' },
   { homeId: 'meera-home', locationId: 'meera-home', residentIds: ['meera'], requiresFlag: 'met-meera' },
@@ -2094,6 +2095,7 @@ function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtL
     return;
   }
   activeNeighbourVisit = result.state;
+  neighbourHomeActionFeedback = null;
   state.flags.push(visitPrefix + result.state.visitNumber);
   state.world = travelToPlace(state.world, home.locationId);
   if (!state.flags.includes('visited-neighbour-home:' + home.homeId)) {
@@ -2111,6 +2113,7 @@ function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtL
 function leaveNeighbourHomeVisit(): void {
   if (!activeNeighbourVisit) return;
   activeNeighbourVisit = endNeighbourHomeVisit(activeNeighbourVisit);
+  neighbourHomeActionFeedback = null;
   state.world = travelToPlace(state.world, 'lane');
   $('#home-exploration-modal').hidden = true;
   save(true);
@@ -2633,7 +2636,10 @@ function renderNeighbourHomeExploration(): void {
     return;
   }
   $('#home-hotspot-name').textContent = selected.label;
-  $('#home-hotspot-detail').textContent = selected.description;
+  const feedback = neighbourHomeActionFeedback;
+  $('#home-hotspot-detail').textContent = feedback && feedback.homeId === home.id && feedback.roomId === room.id && feedback.hotspotId === selected.id
+    ? feedback.text
+    : selected.description;
   const actions = $('#home-hotspot-actions');
   actions.innerHTML = '';
   for (const action of selected.actions) {
@@ -2669,16 +2675,6 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   const residents = availableNeighbourHomeResidents(home);
   const residentName = residents[0]?.name ?? 'Someone from the household';
   const authoredResponse = result.responseText?.replace('{resident}', residentName);
-  if (action === 'knock') {
-    const livingRoom = getNeighbourRoom(home.id, 'living-room');
-    if (livingRoom) {
-      const moved = moveWithinNeighbourHome(activeNeighbourVisit, livingRoom.id, { invited: true, familyAccess: false });
-      if (moved.ok) {
-        activeNeighbourVisit = moved.state;
-        selectedHomeHotspot = livingRoom.hotspots[0]?.id ?? null;
-      }
-    }
-  }
   const title = action === 'talk' ? 'A conversation at ' + home.displayName : hotspot.label;
   const body = authoredResponse ?? (action === 'talk'
     ? 'You spend a little time talking with the household. The visit feels more familiar, but the home still has its own private spaces.'
@@ -2687,6 +2683,7 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
       : action === 'look' || action === 'browse'
         ? hotspot.description
         : 'You spend a little time ' + action + 'ing at ' + home.displayName + '.');
+  neighbourHomeActionFeedback = { homeId: home.id, roomId: room.id, hotspotId: hotspot.id, text: body };
   recordJournalEntry(action === 'talk' || action === 'knock' ? 'people' : 'activity', title, body, actionFlag);
   if (['talk', 'sit', 'help', 'play'].includes(action)) {
     state.world = advanceWorldTime(state.world);
