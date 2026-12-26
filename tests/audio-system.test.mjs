@@ -251,6 +251,7 @@ test('procedural ambience routes the grandparents home and gives outdoor scenes 
   assert.match(proceduralSource, /These are intentionally synthetic placeholders/);
   assert.doesNotMatch(proceduralSource, /road|traffic|vehicle|horn/i);
   assert.match(proceduralSource, /addNoise\('leaves'\)/);
+  assert.match(proceduralSource, /scene === 'green-path' \\|\\| scene === 'lakeside'/);
   assert.match(proceduralSource, /scheduleBirdChirp\(graph/);
   assert.match(proceduralSource, /private scheduleBirdChirp\(graph: SceneGraph, intervalMs: number\): void \{\s*if \(this\.suspended \|\| this\.disposed\) return;/);
   assert.match(proceduralSource, /oscillator\.addEventListener\('ended'/);
