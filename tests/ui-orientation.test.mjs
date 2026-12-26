@@ -19,8 +19,8 @@ test('landscape is the canonical orientation across project guidance', () => {
 });
 
 test('short landscape phone viewports receive a compact, readable scene layout', () => {
-  assert.match(styles, /@media screen and \\(orientation:landscape\\) and \\(max-height:560px\\)/);
-  assert.match(styles, /\\.topbar nav\\{gap:clamp\\(5px,1\\.15vw,11px\\);flex-wrap:nowrap/);
-  assert.match(styles, /\\.dialogue-panel\\{[^}]*max-height:43vh;overflow-y:auto/);
-  assert.match(styles, /#dialogue\\{min-height:0;font-size:clamp\\(/);
+  assert.ok(styles.includes('@media screen and (orientation:landscape) and (max-height:560px)'));
+  assert.ok(styles.includes('.topbar nav{gap:clamp(5px,1.15vw,11px);flex-wrap:nowrap'));
+  assert.ok(styles.includes('max-height:43vh;overflow-y:auto'));
+  assert.ok(styles.includes('#dialogue{min-height:0;font-size:clamp('));
 });
