@@ -3709,14 +3709,31 @@ document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(butt
     buyButton.textContent = 'BUY FOR ₹' + catalogueItem.price;
     buyButton.disabled = state.economy.wallet < catalogueItem.price;
   }
+  const visitCount = getPublicPlaceVisitCount('provision', state.flags);
+  const returnLine = action === 'talk-ravi' ? takePublicPlaceReturnCallback('provision', 'provision-ravi', [
+    'Ravi uncle looks up with a smile. “ಏನ್ ಸಮಾಚಾರ? Back again, ah? Take your time; I’ve moved the notebooks closer to the counter.”',
+    '“You know the shelves now,” Ravi uncle says, turning the weighing scale. “If you can’t find something, just ask.”'
+  ]) : null;
+  const detail = action === 'talk-ravi' && visitCount >= 2
+    ? returnLine ?? 'Ravi uncle gives you a familiar nod and turns back to the weighing scale.'
+    : item.detail;
   const flag = 'store-inspected:' + action;
+  let changed = false;
   if (!state.flags.includes(flag)) {
     state.flags.push(flag);
-    state.history.push('Ravi Stores — ' + item.title + ': ' + item.detail);
-    recordJournalEntry('activity', item.title, item.detail);
-    save(true);
+    changed = true;
+    if (!returnLine) {
+      state.history.push('Ravi Stores — ' + item.title + ': ' + detail);
+      recordJournalEntry('activity', item.title, detail);
+    }
   }
-  $('#store-detail-text').textContent = item.detail;
+  if (returnLine) {
+    state.history.push('Ravi Stores — ' + returnLine);
+    recordJournalEntry('people', 'A familiar word with Ravi', returnLine);
+    changed = true;
+  }
+  if (changed) save(true);
+  $('#store-detail-text').textContent = detail;
   document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(control => control.classList.toggle('is-inspected', control === button));
 }));
 $('#store-buy-button').addEventListener('click', () => {
