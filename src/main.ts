@@ -20,7 +20,7 @@ import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
 import { getTownPresence } from './story/routines';
-import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
+import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { getPersonalActivityEvent } from './world/personal-activities';
 import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
@@ -2176,9 +2176,11 @@ function renderTownMap(): void {
     const name = document.createElement('strong'); name.textContent = location.name;
     const type = document.createElement('span'); type.textContent = location.type;
     const status = document.createElement('small');
-    status.textContent = peopleHere.length
+    const presenceLabel = peopleHere.length
       ? peopleHere.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND')).join(' / ')
       : isCurrent ? 'YOU ARE HERE' : 'FIRST-WEEK LOCATION';
+    const openNow = state.mode === 'free-roam' ? isPublicPlaceOpen(location.id, currentWorldPeriod()) : null;
+    status.textContent = presenceLabel + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
     item.append(name, type, status);
     item.addEventListener('click', () => { selectedMapLocation = location.id; renderTownMap(); });
     directory.append(item);
@@ -2188,11 +2190,14 @@ function renderTownMap(): void {
   $('#map-location-description').textContent = selected.description;
   const selectedPeople = presence.filter(person => person.locationId === selected.id);
   const selectedPresence = selectedPeople.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND'));
-  $('#map-current-note').textContent = selectedPresence.length
+  const selectedOpenNow = state.mode === 'free-roam' ? isPublicPlaceOpen(selected.id, currentWorldPeriod()) : null;
+  $('#map-current-note').textContent = (selectedPresence.length
     ? selectedPresence.join(' / ') + (selected.id === current ? ' · YOU ARE HERE' : '')
-    : selected.id === current ? 'YOU ARE HERE' : 'A PLACE IN YOUR TOWN';
+    : selected.id === current ? 'YOU ARE HERE' : 'A PLACE IN YOUR TOWN')
+    + (selectedOpenNow === null ? '' : ' · ' + (selectedOpenNow ? 'OPEN NOW' : 'CLOSED NOW'));
   $('#map-current-note').classList.toggle('is-away', selected.id !== current);
   const visitButton = $<HTMLButtonElement>('#visit-location-button');
+  const closedNow = selectedOpenNow === false;
   const canVisitStore = state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   const canVisitTeaStall = state.flags.includes('visited-tea-stall');
   const canVisitBakery = state.flags.includes('visited-bakery');
@@ -2205,23 +2210,23 @@ function renderTownMap(): void {
     visitButton.disabled = !available;
     visitButton.textContent = available ? 'VISIT ' + getNeighbourHome(selectedHome.homeId)!.displayName.toUpperCase() + '  →' : 'NO ONE IS FREE TO RECEIVE VISITORS';
   } else if (selected.id === 'tea') {
-    visitButton.disabled = !canVisitTeaStall;
-    visitButton.textContent = 'ENTER THE TEA STALL  →';
+    visitButton.disabled = !canVisitTeaStall || closedNow;
+    visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER THE TEA STALL  →';
   } else if (selected.id === 'bakery') {
-    visitButton.disabled = !canVisitBakery;
-    visitButton.textContent = 'ENTER KAVYA’S BAKERY  →';
+    visitButton.disabled = !canVisitBakery || closedNow;
+    visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER KAVYA’S BAKERY  →';
   } else if (selected.id === 'pharmacy') {
-    visitButton.disabled = !canVisitPharmacy;
-    visitButton.textContent = 'ENTER SAHANA PHARMACY  →';
+    visitButton.disabled = !canVisitPharmacy || closedNow;
+    visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER SAHANA PHARMACY  →';
   } else if (selected.id === 'market') {
-    visitButton.disabled = !canVisitMarket;
-    visitButton.textContent = 'BROWSE THE MARKET STALLS  →';
+    visitButton.disabled = !canVisitMarket || closedNow;
+    visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'BROWSE THE MARKET STALLS  →';
   } else if (selected.id === 'cafe') {
-    visitButton.disabled = !canVisitCafe;
-    visitButton.textContent = 'ENTER THE CORNER CAFÉ  →';
+    visitButton.disabled = !canVisitCafe || closedNow;
+    visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER THE CORNER CAFÉ  →';
   } else {
-    visitButton.disabled = !canVisitStore;
-    visitButton.textContent = canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
+    visitButton.disabled = !canVisitStore || closedNow;
+    visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
   }
 }
 function renderTownLife(): void {
@@ -2319,7 +2324,8 @@ function renderDailyLife(): void {
     const name = document.createElement('strong');
     name.textContent = place.name;
     const type = document.createElement('small');
-    type.textContent = place.type;
+    const openNow = isPublicPlaceOpen(place.id, period);
+    type.textContent = place.type + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
     button.append(name, type);
     button.addEventListener('click', () => {
       state.world = travelToPlace(state.world, place.id as WorldState['locationId']);
