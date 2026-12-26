@@ -370,3 +370,12 @@ test('Friday notebook records only moments Candy could have experienced by Frida
   assert.match(notebook, /Devika gathering the papers that slipped from her folder in the market/i);
   assert.doesNotMatch(notebook, /photograph had permission/i);
 });
+
+
+test('Friday notebook remains truthful when Candy misses optional shop and neighbour introductions', () => {
+  const notebook = chapterOneStory['friday-personal-notebook'].text;
+  assert.match(notebook, /first coffee on the veranda/i);
+  assert.match(notebook, /Some things I joined; others I only noticed from the house/i);
+  assert.doesNotMatch(notebook, /people I have encountered: the shopkeeper|tea-stall owner|Ananya|Meera|Devika/i);
+  assert.doesNotMatch(notebook, /papers that slipped from her folder|photograph had permission/i);
+});
