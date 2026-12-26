@@ -247,6 +247,10 @@ test('procedural ambience routes only the grandparents home and the authored res
   assert.equal(resolveLocationAmbienceScene('lane'), 'residential-lane');
   assert.equal(resolveLocationAmbienceScene('market'), null);
   assert.match(proceduralSource, /These are intentionally synthetic placeholders/);
+  assert.match(proceduralSource, /private scheduleBirdChirp\(graph: SceneGraph, intervalMs: number\): void \{\s*if \(this\.suspended \|\| this\.disposed\) return;/);
+  assert.match(proceduralSource, /oscillator\.addEventListener\('ended'/);
+  assert.match(proceduralSource, /graph\.timer = window\.setTimeout\(chirp, delay\)/);
+  assert.match(proceduralSource, /graph\.timer = null/);
   assert.match(mainSource, /ambiencePlayer\.unlockFromUserGesture\(\)/);
   assert.match(mainSource, /ambiencePlayer\.suspend\(\)/);
   assert.match(mainSource, /resolveHomeAmbienceScene\(roomId\)/);
