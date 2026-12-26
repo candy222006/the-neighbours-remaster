@@ -108,9 +108,9 @@ test('Saturday neighbour reflections remain coherent when all first meetings wer
   const overview = chapterOneStory['saturday-evening-home-reflection'].text;
   const followup = chapterOneStory['saturday-evening-neighbours'].text;
   assert.match(overview, /Ajja and Ajji describe what each of the three neighbours brought to the morning/);
-  assert.match(overview, /Ananya kept thinking about how the space would be used after the work was done/);
-  assert.match(overview, /Meera noticed what people were doing and asked before taking photographs/);
-  assert.match(overview, /Devika made sure the jobs were clear and nobody was quietly assigned more than they had agreed to do/);
+  assert.match(overview, /Ananya thought about how the space would be used/);
+  assert.match(overview, /Meera noticed people at work and asked before taking photographs/);
+  assert.match(overview, /Devika kept the jobs clear and fair/);
   assert.match(overview, /Their account fills in the parts I missed/);
   assert.match(followup, /I ask what each of the three neighbours contributed/);
   assert.doesNotMatch(followup, /what I have learned about the three neighbours this week/);
