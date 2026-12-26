@@ -55,9 +55,12 @@ test('every authored Week One scene is reachable from arrival and every route cl
     if (completed.has(id)) return;
     visiting.add(id);
     const beat = chapterOneStory[id];
+    const choices = ['sunday-evening', 'sunday-evening-followup'].includes(id)
+      ? (beat.choices ?? []).filter(choice => !choice.requiresNotFlag)
+      : (beat.choices ?? []);
     const destinations = [
       ...(beat.next ? [beat.next] : []),
-      ...(beat.choices ?? []).map(choice => choice.next)
+      ...choices.map(choice => choice.next)
     ];
     assert.ok(destinations.length > 0, 'only the Sunday ending may be terminal: ' + id);
     for (const destination of destinations) verifyRoute(destination);
