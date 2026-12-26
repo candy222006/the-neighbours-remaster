@@ -1,6 +1,11 @@
 # Development Roadmap
 
-This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline-capable, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, exploring rooms, using personal devices, meeting people in context and seeing the world respond.
+## Orientation decision — 26 December 2026
+
+**Canonical target: landscape (horizontal) on Android.** The earlier portrait-friendly wording in `AGENTS.md`, `README.md` and `docs/GAME-DESIGN.md` contradicted the user's intended design and is superseded. The current DOM/CSS presentation already uses a full-screen scene with a horizontally arranged navigation bar and bottom dialogue panel, but it has not yet been certified on landscape Android devices. A focused landscape-height CSS pass is being added now. Android orientation locking belongs to the final Android wrapper/package milestone; do not claim it is configured until a native manifest or wrapper setting exists and is verified.
+
+
+This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline-capable, landscape-first, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, exploring rooms, using personal devices, meeting people in context and seeing the world respond.
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
