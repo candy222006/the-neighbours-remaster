@@ -462,7 +462,7 @@ The user has explicitly asked to focus on the existing first chapter rather than
 - Draft PR [#42 — Polish Chapter One Kannada-English dialogue](https://github.com/candy222006/the-neighbours-remaster/pull/42), branch `story/chapter-one-dialogue-editorial-pass`.
 - The Chapter One screenplay had 51 parenthetical English translations following Kannada dialogue. The voice guide says these should be exceptional, with context carrying meaning where possible.
 - The pass removes 35 routine translations and retains 16 where choice clarity or practical information benefits from explicit English.
-- A regression test guards that selective ceiling. PR #42 CI run [51906045125](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51906045125) must be refreshed and checked before merge.
+- A regression test guards that selective ceiling. PR #42 final CI run [51906172355](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51906172355) passed story/relationship validation, TypeScript and production build.
 - This is an editorial pass only: no scene order, choice destinations, flags, relationships, canon or save shape changed.
 - Native Kannada fluency still deserves a separate human review; removing parenthetical translations does not prove every phrase is idiomatic.
 
@@ -471,3 +471,14 @@ The user has explicitly asked to focus on the existing first chapter rather than
 2. Continue Chapter One editorial review across all seven days: character voice, scene rhythm, route coherence, callback accuracy and meaningful choice consequences. Do not bulk-add scenes before the representative route is reviewed.
 3. Play a representative route and a meaningful alternate route from a clean save when a browser/device playtest environment is available; verify journal, save/load and optional branches. Do not claim manual playtesting until performed.
 4. Keep the asset-upload hold active and do not start Android packaging.
+
+
+### Post-edit Chapter One measurement — PR #42
+
+The dialogue edit removes explanatory parentheticals from the executable source, so the measured word totals decrease without removing story beats or choice routes. The final PR #42 head reports:
+- 258 beats.
+- 22,950 words across all branches.
+- 5,332 words on the shortest complete route.
+- 10,094 words on the longest complete route.
+
+The route graph and destinations remain unchanged. The 352-word reduction across all branches is primarily the removed duplicate translations, not lost scenes. These remain source counts, not playtime. Manual representative-route playtesting is still outstanding.
