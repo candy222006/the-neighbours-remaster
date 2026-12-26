@@ -596,3 +596,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - This aligns scene headers, save summaries, journal timestamps and NPC-presence lookups with the daily world clock.
 - Next: continue the first-week content/continuity review, focusing on route callbacks, family/neighbour voice distinction and whether optional scenes return naturally after a missed opportunity. Do not expand word count without a story reason.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest. Asset-upload hold remains active; Android packaging remains last.
+
+
+## Current handoff override — 26 December 2026 (Contextual callback flag audit)
+
+- Active branch: story/chapter-one-flag-integrity, based on the merged Chapter One time-metadata pass.
+- Added a regression test verifying every requiresFlag callback in Chapter One has an authored flag setter or enterFlags source. The current audit finds 21 contextual callback gates, all with setters.
+- The same test rejects any reintroduction of requiresRelationship metadata. Relationship scores must continue shaping reactions/outcomes, never hiding dialogue choices or main story access.
+- No story text or route destinations changed in this pass; this is a continuity guard against callbacks silently becoming unreachable.
+- User's first playthrough remains reserved for the completed Android build. No interim browser playtest; asset hold active; Android packaging last.
