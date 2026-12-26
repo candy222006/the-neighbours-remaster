@@ -1500,3 +1500,18 @@ The automated route-metrics test in CI run 51942678716 reports:
 - **254,931,115,052,630,016,000 complete routes**
 
 Compared with the previous audit, the added sequential beat increases the beat count by one, while the tightened prose reduces all-branch and complete-route text by 87 words. The complete route count is unchanged. These are authored-content measurements, not measured playtime.
+
+
+## Latest reproducible route audit — 26 December 2026 (missed-introduction continuity pass)
+
+The Saturday evening neighbour reflection now remains accurate even when Candy has missed all three first introductions: his impressions are explicitly grounded in what Ajja and Ajji describe, and the optional follow-up asks them what each neighbour contributed. The scene remains optional and preserves the existing choices and outcomes.
+
+The automated route-metrics test in CI run 51943503266 reports:
+
+- **259 story beats**
+- **23,130 words across all branches**
+- **5,272 words on the shortest complete route**
+- **10,781 words on the longest complete route**
+- **254,931,115,052,630,016,000 complete routes**
+
+The all-branch total is 12 words lower than the previous audit after the revised family-led description. The shortest route increases by two words and the longest decreases by twelve; the complete route count is unchanged. These are authored-content measurements, not measured playtime.
