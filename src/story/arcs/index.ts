@@ -3,7 +3,7 @@ import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
 import { getAnanyaArcEvent } from './ananya';
 import { getMeeraArcEvent, getMeeraChapterTwoEvent } from './meera';
 import { getDevikaArcEvent, getDevikaChapterTwoEvent } from './devika';
-import { getYouthCharacterArcEvent, getKabirChapterTwoEvent, getRohanChapterTwoEvent } from './youth';
+import { getYouthCharacterArcEvent, getTaraChapterTwoEvent, getKabirChapterTwoEvent, getRohanChapterTwoEvent } from './youth';
 import { getGrandparentCharacterArcEvent, getAjjiChapterTwoEvent } from './grandparents';
 import { getSharedSpaceArcEvent } from './shared-space';
 import { getShettyHouseholdArcEvent } from './shetty-household';
@@ -25,6 +25,7 @@ export function getCharacterArcEvent(
     ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
     ?? getDevikaChapterTwoEvent(day, period, locationId, flags, week)
     ?? getYouthCharacterArcEvent(day, period, locationId, flags)
+    ?? getTaraChapterTwoEvent(day, period, locationId, flags, week)
     ?? getKabirChapterTwoEvent(day, period, locationId, flags, week)
     ?? getRohanChapterTwoEvent(day, period, locationId, flags, week)
     ?? getGrandparentCharacterArcEvent(day, period, locationId, flags)
