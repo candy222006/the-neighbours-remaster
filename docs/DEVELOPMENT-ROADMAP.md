@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (complete Amma and Nandini family-arc voice pass)
+## Latest editorial update — 26 December 2026 (Week One Ananya/Devika voice touch-up)
+
+Merged PR #105 (`7f84c034a9656f5a67f837988a18f25f1bf1e942`) adds a natural Kannada-English phrase to Ananya's Friday personal-time conversation and a concise Kannada reply to Devika's Saturday watering-rota exchange. These were two identified English-only spoken scenes. Regression assertions in `tests/chapter-one-voice.test.mjs` cover both exact beats. GitHub Actions run #51973105492 passed on exact PR head `22e7a2188a2582ef143f815bb1a1c08606edc35e` (story/relationship validation, TypeScript and production build). Only dialogue and tests changed; story structure and state are unchanged. Continue chronological Week One review, optional-scene recovery/route continuity and screenplay reconciliation. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (complete Amma and Nandini family-arc voice pass)
 
 Merged PR #104 (`76f61d778a48634b958c719dbfa20c4685f84af7`) completes the Kannada-English voice pass across all ten existing Lakshmi/Amma and Nandini multi-week family-call stages in Weeks Two–Six. The six Week Four–Six additions cover Amma's friendship, home-memory and personal-rhythm conversations, and Nandini's busy-week, finished-project and next-step conversations. Regression coverage in `tests/family-arcs.test.mjs` checks all ten stages for Kannada in authored event text or meaningful choice responses. GitHub Actions run #51972131620 passed on exact PR head `7a94aab8b243f8b7573bbd04e8714d4908407fba` (story/relationship validation, TypeScript and production build). Only dialogue and tests changed; stage order, schedules, choices, flags, relationship effects, save data and progression rules are unchanged. The voice guide now includes a dedicated Lakshmi/Amma direction. Asset-upload hold and Android-packaging deferral remain in force.
 
