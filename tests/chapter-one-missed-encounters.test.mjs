@@ -304,3 +304,14 @@ test('Tuesday homecoming does not claim Candy heard the tea-stall regulars when 
   assert.doesNotMatch(recap, /describe the tea stall and the men arguing/i);
   assert.match(recap, /The regulars have been arguing about the road for years/i);
 });
+
+
+test('Thursday shopping list is prepared before every route reaches the market', () => {
+  const choices = chapterOneStory['thursday-morning'].choices;
+  assert.deepEqual(choices.map(choice => choice.next), ['thursday-market', 'thursday-list', 'thursday-route']);
+  assert.match(chapterOneStory['thursday-morning'].text, /List ಬರೆದು ಇಟ್ಟಿದ್ದೀನಿ/i);
+  assert.match(chapterOneStory['thursday-morning'].text, /small bunch of coriander/i);
+  assert.equal(chapterOneStory['thursday-list'].next, 'thursday-market');
+  assert.match(chapterOneStory['thursday-list'].text, /reads it back: coffee powder, jaggery, mustard seeds and a small bunch of coriander/i);
+  assert.equal(chapterOneStory['thursday-route'].next, 'thursday-market');
+});
