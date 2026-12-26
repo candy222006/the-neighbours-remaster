@@ -1,3 +1,13 @@
+## Current handoff override — 27 December 2026 (ambience review and candidate research)
+
+- **CI:** first ambience prototype head `f94187548aea46050ac2e57df4b13e3194e4cb27` passed all CI steps, including story validation, TypeScript and build. Follow-up head `80876a017229a76d30d664e0c2d95b4ffc66a14f` includes a chirp scheduler fix and test coverage; CI run #52016856076 is still in progress and must be checked before claiming this follow-up passes.
+- **Code review fix:** the chirp scheduler previously rejected its first timer because it checked whether the new graph was active before `transitionTo` assigned it. The initial guard now checks only suspension/disposal; the delayed callback still verifies that the graph is active. Each graph stores one pending chirp timer, and completed chirp oscillators/envelopes are disconnected and removed from graph tracking arrays.
+- **Candidate research:** asset register and audition sheet now include the Bangalore interior apartment room tone (CC0, 1:59, mono 48 kHz), a longer Mumbai room tone (CC0, 10:23, 171.3 MB; likely too large without trimming), and a short ceiling-fan recording (CC0, 30.7 seconds, M4A). Existing Bangalore exterior residential ambience remains the strongest lane candidate on paper. All are unlistened, unapproved candidates; Freesound downloads may require login. Do not bundle or hotlink them.
+- **Runtime truth:** procedural fan/road/leaf textures and bird chirps are still synthetic. No real recorded ambience has been approved or added. The game currently routes only grandparents' home interior/veranda and the residential lane.
+- **Next:** confirm run #52016856076. If green, decide whether to add a testable audition helper/workflow for locally uploaded candidate files; actual audio quality needs human listening. Keep candidate assets out of runtime until the user has auditioned them. PR #153 remains draft/unmerged; do not touch art/story/save/Android wrapper.
+
+---
+
 ## Current handoff override — 27 December 2026 (first home/lane ambience prototype)
 
 - **Branch synchronization:** PR #153's audio branch has been synchronized with latest main. Merge commit `0f8b2c67fca47ce399235946b630c55e4ce962ad` preserved the latest public-place return-visit implementation and docs. Compare against current main showed 63 commits ahead and zero behind at the merge point. PR remains open/draft; no merge into main has occurred.
