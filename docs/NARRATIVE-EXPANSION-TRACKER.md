@@ -169,3 +169,28 @@ The route figures count only the executable story graph and the stated text fiel
 This reproducible measurement supersedes the older 142-beat / 7,947-word / 6,098-longest-route snapshot above. It also does not reproduce the previous screenplay note's approximate 12,144-word longest route; that older estimate is retained as historical context, not a current verified figure. The current route test is the source for future comparisons unless its counting definition changes.
 
 At 150 words per minute, the longest route is about 69 minutes of reading and the shortest about 37 minutes. This is not a measured playtime. A real playthrough still needs to be timed, and Chapter One remains a first-week opening rather than the whole game.
+
+
+## Chapter One focus reset — 26 December 2026
+
+The user has asked to complete and polish Chapter One before moving to Chapter Two. Keep the seven-day boundary intact.
+
+### Current reproducible route audit
+The audit added in PR #41 is now merged into main. It measures the executable `src/story/chapter-1.ts` graph by counting beat text, all choice labels and all choice responses, and following `next` and choice destinations.
+
+- **258 story beats**
+- **23,302 words across all branches**
+- **5,486 words on the shortest complete route**
+- **10,283 words on the longest complete route**
+
+These are not measured playtime. The existing 12,000–16,000-word representative-route target is not yet demonstrated by these measurements. Do not inflate the story to satisfy a target without first reading a representative route and identifying where more material would improve character, pacing or consequence.
+
+### Current editorial pass
+Draft PR [#42 — Polish Chapter One Kannada-English dialogue](https://github.com/candy222006/the-neighbours-remaster/pull/42) removes 35 of 51 routine parenthetical English translations and retains 16 for choice clarity or practical information. This aligns the screenplay more closely with the voice guide, which asks for natural Kannada-English dialogue and context-led comprehension. CI is pending; native Kannada fluency review remains separate.
+
+### Next narrative review
+1. Complete the current dialogue edit and CI review.
+2. Read one representative route end-to-end and one meaningful alternate route.
+3. Review every day for distinct character voices, natural pacing, route continuity, optional-scene value and callbacks that only reference events the player actually experienced.
+4. Record real playthrough duration and issues only after a clean-save browser/device playtest.
+5. Expand only scenes where the review identifies a specific character or story need. Chapter Two remains out of scope until Chapter One is accepted.
