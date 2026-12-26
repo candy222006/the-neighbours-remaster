@@ -1501,7 +1501,7 @@ export const chapterOneStory: Story = {
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-tea",
-    "text": "I stay near the wall while the conversation moves around me. Ananya and a neighbour debate whether the flowering shrub will block the path. Meera is already thinking about a second photograph next month. Devika checks that the borrowed tools have been counted. Their familiarity shows in the little interruptions: nobody waits for a formal turn to speak, and nobody seems to take offence."
+    "text": "I stay near the wall while the conversation moves around me. Ananya and a neighbour debate whether the flowering shrub will block the path. She starts to answer, then lets the neighbour finish before suggesting they shift the pot a little further along the wall. Meera is already thinking about a second photograph next month. Devika checks that the borrowed tools have been counted. Their familiarity shows in the little interruptions: nobody waits for a formal turn to speak, and nobody seems to take offence."
   },
   "saturday-team-tools": {
     "speaker": "Ananya",
