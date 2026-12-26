@@ -35,7 +35,7 @@ import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining
 import { CAFE_PRODUCTS, CAFE_SEATS, getCafeProduct } from './world/cafe';
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
-import type { WorldDay, WorldPeriod, WorldState, VisiblePerson } from './world/daily-loop';
+import type { WorldState, VisiblePerson } from './world/daily-loop';
 import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, WORLD_START_DATE } from './world/calendar';
 import type { EconomyState } from './story/types';
 
