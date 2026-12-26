@@ -228,7 +228,7 @@ export function getMeeraChapterTwoEvent(
 
   const boundaryCrossed = has('meera-arc-crossed-boundary') || has('meera-arc-pressed-candid');
   const projectStatus = has('meera-arc-complete')
-    ? 'The fold-out essay is finished. She has brought three prints from it to consider for a small display at the tea stall; she is choosing which image should lead.'
+    ? 'The fold-out essay is finished. She has brought three prints from it to consider for a small local display; she is choosing which image should lead.'
     : has('meera-arc-3-complete')
       ? 'The consent question has been settled, and the client has seen her revised selection. Meera is still deciding how the three prints should sit together.'
       : has('meera-arc-2-complete')
@@ -253,7 +253,7 @@ export function getMeeraChapterTwoEvent(
     id: 'c2-meera-photo-essay',
     character: 'meera',
     speaker: 'Meera',
-    title: has('meera-arc-complete') ? 'A print for the noticeboard' : 'The order of ordinary things',
+    title: has('meera-arc-complete') ? 'A print from the finished essay' : 'The order of ordinary things',
     locationId: 'meera-home',
     completeFlag: 'c2-meera-photo-essay-complete',
     text: 'Meera has three prints clipped to a board on the table. One shows the green path after rain; another catches the water channel beneath the footbridge; the third looks across the square from the edge of the tree’s shade. ' +
