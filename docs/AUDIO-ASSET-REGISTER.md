@@ -56,3 +56,6 @@ A CC0 label is a permission check, not an artistic approval. Candidate URLs must
 ## Attribution text for game credits
 
 To be populated only after specific assets requiring attribution are approved.
+
+
+| [foleykit procedural sounds](https://github.com/rudqlsdla/foleykit) | Possible restrained UI taps/toggles and synthetic ambience prototypes. | Source code MIT; rendered audio dedicated under CC0 1.0 Universal. Exact output terms are documented in [LICENSE-SOUNDS.md](https://github.com/rudqlsdla/foleykit/blob/main/LICENSE-SOUNDS.md). | Human audition required. These are synthesized impressions, not recordings; in particular, generated birds/insects are generic and must not be presented as locally accurate field recordings. Render selected IDs/seeds offline only after approval; no runtime Python dependency.
