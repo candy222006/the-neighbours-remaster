@@ -1,0 +1,56 @@
+# Audio Asset Register
+
+This register is the rights and production ledger for every audio asset shipped with THE NEIGHBOURS.
+
+**Current status:** No runtime audio assets have been approved or added by the audio department. This file establishes the required record format; it is not an asset approval list.
+
+## Rules
+
+- Every runtime file must have one stable asset ID and one entry here.
+- Record the exact licence for the individual file, not merely the website's general terms.
+- Include attribution text and source URL for CC BY or other attribution-required material.
+- Record edits, trims, loop points and any restrictions.
+- Do not ship non-commercial-only material unless the project owner explicitly approves that restriction.
+- Prefer original composition/recording for signature music and distinctive location sounds.
+- Runtime audio must be stored locally and remain available offline.
+- Unreviewed uploads, ripped soundtrack material and assets with unclear provenance are not eligible.
+
+## Asset record template
+
+| Field | Required information |
+|---|---|
+| Asset ID | Stable semantic ID used by the manifest |
+| Runtime path | Exact path under `public/audio/` |
+| Description | What the listener hears |
+| Category | Music, ambience, SFX or story |
+| Context | Location, weather, time period or story cue |
+| Format | File format, sample rate, channel count |
+| Loop | One-shot or loop; loop seam/trim notes |
+| Source | Original, recorded, commissioned or third-party |
+| Creator | Legal/credited creator name |
+| Source URL | Exact asset page or project record |
+| Licence | Exact licence and version |
+| Attribution | Exact text required in credits, if any |
+| Modifications | Trim, edit, layering, processing |
+| Review | Loudness, peak, loop seam and device test |
+| Status | Proposed, reviewed, approved, rejected or retired |
+
+## Approved assets
+
+None yet.
+
+## Candidate / proposed assets
+
+These are research candidates only. None has been downloaded, auditioned, edited or approved for runtime use.
+
+| Candidate | Intended use | Licence evidence | Review still required |
+|---|---|---|---|
+| [Exterior Residential Area Ambiance — Bangalore India](https://freesound.org/people/seventhsamurai/sounds/404900/) by seventhsamurai | Possible distant residential morning bed: birds, light passing vehicles and a vendor heard at a distance. Mono, 48 kHz, about 1:51. | Freesound page identifies the recording as CC0. | Download currently requires Freesound login. Must audition for town density, vendor intelligibility, clipping, loop seam and fit with the quieter fictional town before any use. |
+| [Light rain](https://freesound.org/people/jankooiker/sounds/237935/) by jankooiker | Possible soft exterior rain layer for a small-town evening. | Freesound page identifies the recording as CC0. | Must audition, check noise/loop seam and ensure it is not too busy or geographically incongruous. |
+| [Kenney UI Audio](https://kenney.nl/assets/ui-audio) | Candidate source for restrained menu, confirm/back and toggle effects. Use sparingly and select individual files rather than importing the whole pack. | Official Kenney page lists Creative Commons CC0 and 50 audio files. | Download and audition individual files; select only cues that fit the game's understated interface. Record exact filenames and hashes before integration. |
+
+A CC0 label is a permission check, not an artistic approval. Candidate URLs must not be treated as shipped assets.
+
+## Attribution text for game credits
+
+To be populated only after specific assets requiring attribution are approved.
