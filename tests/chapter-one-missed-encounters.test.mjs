@@ -28,7 +28,7 @@ test('Sunday first-week visits remain available when the earlier Ananya or Meera
   const available = progression.getAvailableChoices(choices, state);
   assert.deepEqual(
     available.map(choice => choice.next),
-    ['sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal', 'sunday-evening']
+    ['sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal', 'sunday-evening', 'sunday-family-video-call']
   );
   for (const choice of available.slice(0, 3)) progression.applyChoiceEffects(state, choice.effects);
   assert.ok(state.flags.includes('met-ananya'));
@@ -109,4 +109,16 @@ test('the Saturday neighbour reflection choice matches its three-character respo
 
 test('Ananya’s optional Friday garden introduction records her meeting flag', () => {
   assert.ok(chapterOneStory['friday-garden-ananya'].enterFlags.includes('met-ananya'));
+});
+
+
+test('the Sunday family group call remains accessible after either lake or neighbourhood outings', () => {
+  for (const id of ['sunday-home', 'sunday-lakeside', 'sunday-neighbour-walk', 'sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal']) {
+    const choice = chapterOneStory[id].choices.find(item => item.next === 'sunday-family-video-call');
+    assert.ok(choice, id + ' should preserve access to the family group call');
+    assert.deepEqual(
+      choice.effects.map(effect => effect.character).sort(),
+      ['arjun', 'lakshmi', 'nandini', 'raghav']
+    );
+  }
 });

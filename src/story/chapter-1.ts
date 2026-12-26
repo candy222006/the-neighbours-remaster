@@ -1278,7 +1278,13 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     choices: [
       { label: 'Head home and enjoy the rest of the afternoon.', next: 'sunday-evening' },
-      { label: 'Take a short detour through the lane before heading home.', next: 'sunday-neighbour-walk' }
+      { label: 'Take a short detour through the lane before heading home.', next: 'sunday-neighbour-walk' },
+      { label: 'Return home and make the family group call with Ajja and Ajji.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
     ],
     text: 'The lake is wider than it looked from the path. The water catches the pale morning light, and the hills sit low beyond the far bank. Nothing dramatic happens. I watch a bird skim the surface and disappear among the reeds. For once, I do not feel the need to reach for my phone.'
   },
@@ -1856,7 +1862,13 @@ export const chapterOneStory: Story = {
       { label: 'Stop by Ananya’s garden if she is outside.', next: 'sunday-ananya-personal', effects: [{ character: 'ananya', memory: 'Candy shared an unhurried Sunday moment with Ananya and her family.', flag: 'met-ananya' }] },
       { label: 'Look for Meera near the green path.', next: 'sunday-meera-personal', effects: [{ character: 'meera', memory: 'Candy spent a quiet Sunday afternoon talking with Meera about her personal photographs.', flag: 'met-meera' }] },
       { label: 'Stop at the tea stall; Devika sometimes takes a quiet break there.', next: 'sunday-devika-personal', effects: [{ character: 'devika', memory: 'Candy shared a quiet Sunday tea break with Devika outside their usual practical conversations.', flag: 'met-devika' }] },
-      { label: 'Keep walking and enjoy the afternoon alone.', next: 'sunday-evening' }
+      { label: 'Keep walking and enjoy the afternoon alone.', next: 'sunday-evening' },
+      { label: 'Head home and join the family group call.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
     ]
   },
 
@@ -1870,7 +1882,13 @@ export const chapterOneStory: Story = {
     choices: [
       { label: 'Ask whether she gets to keep any of the finished school projects.', next: 'sunday-evening', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Candy shared an unhurried Sunday moment with Ananya and her family.' }] },
       { label: 'Tell her you should let her enjoy the rest of the afternoon.', next: 'sunday-evening', effects: [{ character: 'ananya', changes: { respect: 1 }, memory: 'Candy let Ananya enjoy a quiet family afternoon without extending the visit.' }] },
-      { label: 'Ask whether she still makes time for the small crafts she used to enjoy.', next: 'sunday-ananya-hobby' }
+      { label: 'Ask whether she still makes time for the small crafts she used to enjoy.', next: 'sunday-ananya-hobby' },
+      { label: 'Head home and join the family group call.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
     ]
   },
 
@@ -1883,7 +1901,13 @@ export const chapterOneStory: Story = {
     choices: [
       { label: 'Choose the photograph that feels most like the neighbourhood.', next: 'sunday-evening', effects: [{ character: 'meera', changes: { familiarity: 1, trust: 1 }, memory: 'Candy helped Meera choose a photograph for her personal neighbourhood series.' }] },
       { label: 'Tell her you like the pictures but leave the final choice to her.', next: 'sunday-evening', effects: [{ character: 'meera', changes: { respect: 1 }, memory: 'Candy appreciated Meera’s work without taking ownership of her creative decision.' }] },
-      { label: 'Ask whether she keeps photographs she never plans to show anyone.', next: 'sunday-meera-private-archive' }
+      { label: 'Ask whether she keeps photographs she never plans to show anyone.', next: 'sunday-meera-private-archive' },
+      { label: 'Head home and join the family group call.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
     ]
   },
 
@@ -1896,7 +1920,13 @@ export const chapterOneStory: Story = {
     choices: [
       { label: 'Ask what she is reading, then let her return to it.', next: 'sunday-evening', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Candy shared a quiet Sunday tea break with Devika outside their usual practical conversations.' }] },
       { label: 'Wish her a peaceful afternoon and leave her to read.', next: 'sunday-evening', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy respected Devika’s quiet time and did not turn it into another appointment.' }] },
-      { label: 'Ask what she is reading, and why she chose it.', next: 'sunday-devika-reading' }
+      { label: 'Ask what she is reading, and why she chose it.', next: 'sunday-devika-reading' },
+      { label: 'Head home and join the family group call.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
     ]
   },
 
