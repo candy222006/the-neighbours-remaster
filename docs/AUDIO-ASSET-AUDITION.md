@@ -40,3 +40,20 @@ These recordings are especially relevant to the town's setting, but all need lis
 - Do not hotlink these source URLs from the game. They are audition links only; shipped audio must be local/offline.
 
 **Important:** The shortlist is not an artistic approval. The files have not been auditioned in the game mix, so none is wired to an interaction yet.
+
+
+## Procedural CC0 sound library — foleykit (new research lead)
+
+[foleykit](https://github.com/rudqlsdla/foleykit) is an open-source procedural sound generator. It contains no recordings or samples: sounds are synthesized from noise and oscillators, and the project publishes a browser audition catalogue of 1,000 sounds at [Listen to foleykit](https://rudqlsdla.github.io/foleykit/).
+
+Useful families to audition:
+
+- **Soft UI set:** restrained wooden taps, soft clicks, selection, toggle, open/close and notification-style cues. This may fit the game's touch-first interface better than bright arcade sounds.
+- **Nature:** drizzle, rain on a window, rain on leaves, distant birds, songbirds, crickets and quiet outdoor beds. These are synthetic sound-design impressions, not field recordings or species-accurate wildlife recordings.
+- **Everyday props:** doors, switches, desk objects and footsteps may be useful as prototypes, but each sound still needs listening and contextual review.
+
+**Rights are split by output type:** foleykit's source code is MIT licensed; rendered audio is dedicated under CC0 1.0 Universal. See [sound-output licence](https://github.com/rudqlsdla/foleykit/blob/main/LICENSE-SOUNDS.md) and [source-code licence](https://github.com/rudqlsdla/foleykit/blob/main/LICENSE).
+
+The project can render WAV files locally with Python 3.10+ and NumPy, SciPy and SoundFile. This is an offline production tool, not a runtime dependency; we should render only selected IDs and seeds, then store the resulting local files in the game. The README reports 24-bit WAV release exports and automated technical checks, but those checks do not replace human listening.
+
+**Status:** Research lead only. Mira has inspected the source descriptions and licence text, not listened to the generated audio. No foleykit output has been approved or added to the game.
