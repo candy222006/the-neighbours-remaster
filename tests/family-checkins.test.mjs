@@ -54,6 +54,14 @@ test('daily messages and replies are substantial, character-specific and non-rom
   }
 });
 
+test("Nandini's daily messages follow the course timeline established by her Week Two story arc", () => {
+  const weekTwo = family.getFamilyCheckIns(13).filter(message => message.character === 'nandini' && message.week === 2);
+  assert.equal(weekTwo.length, 7);
+  assert.match(weekTwo.find(message => message.dayIndex === 8).prompt, /first design-course session/i);
+  assert.doesNotMatch(weekTwo.map(message => message.prompt).join(' '), /nearly signed up/i);
+  assert.match(weekTwo.find(message => message.dayIndex === 11).prompt, /looking back at the notes/i);
+});
+
 test('the first day establishes both family voices before the Friday story calls', async () => {
   const chapter = await loadModule('src/story/chapter-1.ts');
   assert.equal(chapter.chapterOneStory['tuesday-breakfast'].day, 'TUESDAY');
