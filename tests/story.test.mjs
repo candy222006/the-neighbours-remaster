@@ -1845,3 +1845,24 @@ test('Wednesday town-square route returns naturally to the green path before Mee
   assert.match(story['wednesday-square-return'].text, /side street back towards the residential edge/);
   assert.equal(story['wednesday-path-detail'].next, 'wednesday-meera');
 });
+
+
+test('Week One story transitions never move backwards in the calendar', () => {
+  const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
+  const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
+  const moment = beat => days.indexOf(beat.day) * periods.length + periods.indexOf(beat.period);
+
+  for (const [id, beat] of Object.entries(story)) {
+    assert.ok(days.includes(beat.day), id + ' must declare its Week One day');
+    assert.ok(periods.includes(beat.period), id + ' must declare its time period');
+    const targets = [beat.next, ...(beat.choices ?? []).map(choice => choice.next)].filter(Boolean);
+    for (const targetId of targets) {
+      const target = story[targetId];
+      assert.ok(target, id + ' points to missing scene ' + targetId);
+      assert.ok(
+        moment(target) >= moment(beat),
+        id + ' (' + beat.day + ' ' + beat.period + ') must not lead backwards to ' + targetId + ' (' + target.day + ' ' + target.period + ')'
+      );
+    }
+  }
+});
