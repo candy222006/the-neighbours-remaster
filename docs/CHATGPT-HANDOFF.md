@@ -544,3 +544,15 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Final PR-head CI passed run 51936025971: story/relationship validation, TypeScript and production build. Post-merge main CI should be refreshed before claiming a separate post-merge run.
 - **Remaining recovery edge:** a player who skips the Saturday gathering and all Sunday neighbour visits still needs a later scheduled first-meeting fallback. Add this before treating the wider missed-arc audit as complete.
 - User's first playthrough remains reserved for the completed Android build. No interim browser playtest. Asset-upload hold remains active; Android packaging remains last.
+
+
+## Current handoff override — 26 December 2026 (Later first-meeting fallbacks)
+
+- Active branch: story/later-first-meeting-fallbacks, based on the merged Week One missed-meeting recovery.
+- This closes the remaining first-meeting edge: if Candy skips the Saturday gathering and all Sunday neighbour visits, the first scheduled Week Two arc slot offers a proper introduction rather than permanently hiding the arc.
+- Ananya fallback: Tuesday morning, Week Two, at her home. It completes the garden-stage entry while recording met-ananya.
+- Meera fallback: Monday morning, Week Two, on the green path. It completes the first photography-stage entry while recording met-meera.
+- Devika fallback: Wednesday evening, Week Two, at the tea stall. It completes the first agreement-stage entry while recording met-devika; it does not fabricate the Thursday folder-return memory.
+- The resolver now passes the current world week into Meera and Devika arc functions. Their default week remains 1 for existing direct callers.
+- Added tests/later-first-meeting-fallbacks.test.mjs for the three scheduled recovery gates, first-stage completion flags, and resolver week propagation.
+- Continue the broader Week One continuity and route-outcome audit after this passes CI. User's first playthrough remains reserved for the completed Android build; no interim browser playtest. Asset hold remains active; Android packaging remains last.
