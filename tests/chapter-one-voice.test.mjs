@@ -86,3 +86,14 @@ test('every Chapter One day and period matches the daily world clock', () => {
     assert.ok(periods.includes(beat.period), id + ' must use a period supported by the daily world clock');
   }
 });
+
+
+test('every contextual callback flag has an authored setter in Week One', () => {
+  const required = [...source.matchAll(/["']?requiresFlag["']?\s*:\s*['"]([^'"]+)['"]/g)].map(match => match[1]);
+  const produced = [...source.matchAll(/["']?flag["']?\s*:\s*['"]([^'"]+)['"]/g)].map(match => match[1]);
+  const entered = [...source.matchAll(/["']?enterFlags["']?\s*:\s*\[([^\]]+)\]/g)]
+    .flatMap(match => [...match[1].matchAll(/['"]([^'"]+)['"]/g)].map(value => value[1]));
+  const missing = [...new Set(required.filter(flag => !produced.includes(flag) && !entered.includes(flag)))];
+  assert.deepEqual(missing, [], 'every hidden contextual callback must have a reachable authored event that sets its flag');
+  assert.doesNotMatch(source, /requiresRelationship/);
+});
