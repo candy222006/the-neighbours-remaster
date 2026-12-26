@@ -647,10 +647,10 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'Candy, ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗ್ತೀಯಾ? Coffee powder ಮುಗಿದಿದೆ. ಇನ್ನೂ ಎರಡು ಸಾಮಾನು ಬೇಕು, list ಮಾಡಿಕೊಡ್ತೀನಿ.',
+    text: 'Candy, ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗ್ತೀಯಾ? Coffee powder ಮುಗಿದಿದೆ. ಇನ್ನೂ ಎರಡು ಸಾಮಾನು ಬೇಕು. List ಬರೆದು ಇಟ್ಟಿದ್ದೀನಿ—coffee powder, ಬೆಲ್ಲ, ಸಾಸಿವೆ, and a small bunch of coriander.',
     choices: [
       { label: 'Offer to go now.', next: 'thursday-market' },
-      { label: 'Ask Ajji to write everything down first.', next: 'thursday-list' },
+      { label: 'Ask Ajji to check the list with you.', next: 'thursday-list' },
       { label: 'Ask Ajja which route is easiest.', next: 'thursday-route' }
     ]
   },
@@ -660,7 +660,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market',
-    text: 'ಅಯ್ಯೋ, ಬರೀತೀನಿ ಬಿಡು. Coffee powder, ಬೆಲ್ಲ, ಸಾಸಿವೆ. Don’t forget, ಆಯ್ತಾ? She adds one more item after handing me the list: a small bunch of coriander.'
+    text: 'She hands me the list and reads it back: coffee powder, jaggery, mustard seeds and a small bunch of coriander. She circles the smaller jaggery packet. “ಇದು ಚಿಕ್ಕದು ಸಾಕು. Don’t bring the large one unless they have run out.”'
   },
   'thursday-route': {
     speaker: 'Srinivasa',
