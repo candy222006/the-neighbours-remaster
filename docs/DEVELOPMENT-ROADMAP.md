@@ -4,13 +4,13 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (family arc catch-up audit)
+## Latest editorial update — 26 December 2026 (character outcome audit)
 
-Merged PR #124 extends integrated arc-access coverage to the four younger residents and both grandparents. The integrated resolver check exposed a real collision at the Nayak home: Rohan's first-meeting event could take priority over Tara's Friday closing scene. The resolver now checks Tara before Rohan, and regression coverage confirms Tara's close remains available while Rohan is still unmet; Rohan's first meeting remains available on a non-overlapping evening. Exact PR-head CI #51985721190 and post-merge main CI #51985850782 passed 275 tests, story/relationship validation, TypeScript checking and production build.
+Merged PR #125 verifies full Week Six catch-up for both five-stage family-call arcs. Even if all earlier calls were missed, every unfinished Lakshmi/Amma and Nandini stage remains available in Week Six; after all five completion flags are saved, the resolver stops offering the arc. Exact PR-head CI #51986019539 and post-merge main CI #51986130381 passed 276 tests, story/relationship validation, TypeScript checking and production build.
 
-Open PR #125 extends the family-arc catch-up audit. It verifies that if all earlier calls are missed, each of Amma's and Nandini's five stages can still be completed in Week Six, and that no stage repeats once all five completion flags are saved. PR #125 is open; use its current head and CI for status.
+Open PR #126 extends Devika's outcome coverage. The existing residents-agreement test covered the `trusted-ally` and `cordial-distance` endings; the new assertions cover `professional-respect` and `repaired-boundary`, completing the four explicit Devika ending branches. PR #126 is open; use its current head and CI for status.
 
-The Weeks Two–Six accessibility audit continues. Family catch-up, principal-character outcome matrices and remaining missed-stage recurrence still need verification; full campaign accessibility is not yet certified. Asset-upload hold and Android-packaging deferral remain in force.
+The integrated youth/grandparent resolver check in PR #124 exposed and fixed the Tara/Rohan priority collision at the Nayak home. The Ananya completion-flag mismatch was fixed in PR #123. The wider Weeks Two–Six audit continues with the Ananya and Meera outcome matrices and remaining youth/grandparent endings. Full campaign accessibility is not yet certified. Asset-upload hold and Android-packaging deferral remain in force.
 
 ## Previous editorial update — 26 December 2026 (Srinivasa dialogue voice pass)
 
