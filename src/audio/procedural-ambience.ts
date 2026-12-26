@@ -22,7 +22,7 @@ type SceneGraph = {
  * A small, dependency-free ambience sketch made from Web Audio oscillators and
  * filtered noise. These are intentionally synthetic placeholders, not field
  * recordings. Outdoor scenes are nature-only: soft leaves/wind and sparse birds.
- * Never add road, traffic, engine or horn layers.
+ * Reserve gentle water textures for authored stream and lakeside locations.
  */
 export class ProceduralAmbiencePlayer {
   private context: AudioContext | null = null;
