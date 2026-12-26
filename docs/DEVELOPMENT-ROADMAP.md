@@ -222,6 +222,10 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 **Goal:** validate the authored experience before expanding the amount of content.
 
+- [x] Merge the long-form campaign architecture proposal (PR #41); it defines the future campaign direction without claiming later chapters are playable.
+- [~] Draft Chapter Two, “The Shape of Ordinary Days,” in `docs/CHAPTER-2-SCRIPT.md`. The two-week script is documentation only; exact schedule windows, event collisions, runtime integration and route tests remain outstanding.
+- [ ] Reconcile Chapter Two scenes against live resident schedules and existing arc priority before implementing the first shared-space slice.
+
 - [x] Week One story expansion merged.
 - [ ] Playtest Week One from a clean save and from a migrated save; record actual duration, dead ends, repetition and missed context.
 - [ ] Fix continuity and pacing issues found in playtesting rather than adding words to meet an estimate.
