@@ -1,0 +1,111 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
+
+async function loadModule(path) {
+  const source = await readFile(new URL('../' + path, import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+}
+
+const keys = [
+  'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
+  'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak',
+  'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav',
+  'nandini', 'arjun', 'ajja', 'ajji'
+];
+const relationships = Object.fromEntries(keys.map(key => [key, {
+  familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0
+}]));
+
+test('the Chapter Two shared-space opening is available in week two at the scheduled square gathering', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const world = await loadModule('src/world/daily-loop.ts');
+  const flags = ['met-ananya', 'met-meera', 'returned-devika-folder'];
+  assert.equal(arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 1), null);
+  const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 2);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-shared-space-opening');
+  assert.equal(event.character, 'ananya');
+  assert.equal(event.completeFlag, 'c2-shared-space-1-complete');
+  assert.ok(event.text.includes('Ananya'));
+  assert.ok(event.text.includes('Meera'));
+  assert.ok(event.text.includes('Devika'));
+  assert.equal(event.choices.length, 3);
+  const people = world.peopleAt('SATURDAY', 'AFTERNOON', 'square', flags, 12);
+  for (const key of ['ananya', 'meera', 'devika']) {
+    assert.ok(people.some(person => person.id === key && person.status === 'around'), key + ' must be present for the ensemble scene');
+  }
+});
+
+test('the shared-space scene selects only a resident Candy has already met', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const cases = [
+    { flags: ['met-meera'], expected: 'meera', absent: ['Ananya', 'Devika'] },
+    { flags: ['returned-devika-folder'], expected: 'devika', absent: ['Ananya', 'Meera'] },
+    { flags: ['met-ananya'], expected: 'ananya', absent: ['Meera', 'Devika'] }
+  ];
+  for (const scenario of cases) {
+    const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', scenario.flags, 2);
+    assert.ok(event);
+    assert.equal(event.character, scenario.expected);
+    for (const name of scenario.absent) assert.equal(event.text.includes(name), false);
+  }
+  assert.equal(arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [], 2), null);
+});
+
+test('the second shared-space stage waits for the first choice and the third world week', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const flags = ['met-ananya', 'c2-shared-space-1-complete', 'c2-participation-trial'];
+  const openingStillAvailable = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 3);
+  assert.ok(openingStillAvailable);
+  assert.equal(openingStillAvailable.id, 'c2-shared-space-opening');
+  assert.equal(arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 2), null);
+  const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 3);
+  assert.ok(event);
+  assert.equal(event.id, 'c2-shared-space-trial');
+  assert.equal(event.completeFlag, 'c2-shared-space-2-complete');
+  assert.ok(event.text.includes('chalk marks'));
+  assert.equal(event.choices.length, 4);
+  assert.equal(arc.getSharedSpaceArcEvent('MONDAY', 'AFTERNOON', 'square', flags, 3), null);
+});
+
+test('all shared-space choices store a distinct outcome without romance or cross-character memory writes', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const progression = await loadModule('src/story/progression.ts');
+  const opening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 2);
+  for (const choice of opening.choices) {
+    const state = {
+      relationships: { ...relationships, ananya: { ...relationships.ananya } },
+      memories: { ananya: [], meera: [], devika: [] },
+      flags: []
+    };
+    progression.applyChoiceEffects(state, choice.effects);
+    assert.equal(state.memories.ananya.length, 1);
+    assert.ok(state.flags.some(flag => flag.startsWith('c2-participation-')));
+    for (const effect of choice.effects) {
+      assert.equal(effect.character, 'ananya');
+      assert.equal(Object.hasOwn(effect.changes ?? {}, 'chemistry'), false);
+      assert.equal(Object.hasOwn(effect.changes ?? {}, 'affection'), false);
+    }
+    assert.equal(state.memories.meera.length, 0);
+    assert.equal(state.memories.devika.length, 0);
+  }
+});
+
+test('the main arc resolver keeps the shared-space event after all established character arcs', async () => {
+  const index = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
+  assert.match(index, /import \{ getSharedSpaceArcEvent \} from '\.\/shared-space'/);
+  assert.match(index, /getGrandparentCharacterArcEvent\(day, period, locationId, flags\)\s*\?\? getSharedSpaceArcEvent\(day, period, locationId, flags, week\)/);
+});
+
+test('the new event uses Saturday afternoon and leaves Ananya’s Saturday-morning scene intact', async () => {
+  const shared = await readFile(new URL('../src/story/arcs/shared-space.ts', import.meta.url), 'utf8');
+  const ananya = await readFile(new URL('../src/story/arcs/ananya/week-02.ts', import.meta.url), 'utf8');
+  assert.match(shared, /day !== 'SATURDAY' \|\| period !== 'AFTERNOON' \|\| locationId !== 'square'/);
+  assert.match(ananya, /sceneReady\(c, 2, 'SATURDAY', 'MORNING', 'square'\)/);
+});
+
