@@ -70,6 +70,23 @@ test('Lakshmi and Nandini each have five substantial, distinct stages across Wee
 });
 
 
+
+test('Amma and Nandini use natural Kannada in their longer family-call arcs', () => {
+  const hasKannada = value => [...value].some(character => {
+    const point = character.codePointAt(0);
+    return point >= 0x0C80 && point <= 0x0CFF;
+  });
+  const lakshmiWalk = family.getFamilyCharacterArcEvent('lakshmi', [], 2);
+  const lakshmiRecipe = family.getFamilyCharacterArcEvent('lakshmi', ['lakshmi-arc-1-complete'], 3);
+  const nandiniCourse = family.getFamilyCharacterArcEvent('nandini', [], 2);
+  const nandiniProject = family.getFamilyCharacterArcEvent('nandini', ['nandini-arc-1-complete'], 3);
+
+  assert.ok(hasKannada(lakshmiWalk.choices[0].response), 'Amma’s walking conversation should code-switch naturally');
+  assert.ok(hasKannada(lakshmiRecipe.text), 'Amma’s cooking conversation should include her familiar Kannada');
+  assert.ok(hasKannada(nandiniCourse.text), 'Nandini’s course conversation should retain sibling-level code-switching');
+  assert.ok(hasKannada(nandiniProject.choices[0].response), 'Nandini’s room-project response should sound like her everyday voice');
+});
+
 test('family arc openings remain understandable when optional Week One calls are skipped', () => {
   const lakshmiFirst = family.getFamilyCharacterArcEvent('lakshmi', [], 2);
   const nandiniFirst = family.getFamilyCharacterArcEvent('nandini', [], 2);
