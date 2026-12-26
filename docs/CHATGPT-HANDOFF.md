@@ -709,3 +709,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Each entry route records the same four family participants (Lakshmi, Raghav, Nandini and Arjun). The call remains optional; the player can still choose a quiet evening.
 - Added regression coverage for all three entry routes and their family memory effects.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+
+## Current handoff override — 26 December 2026 (Sunday family-call access merged)
+
+- **Merged PR #63:** https://github.com/candy222006/the-neighbours-remaster/pull/63
+- **Merge commit:** 0dd41d5ced6c53a05e403b210e7b4ea0e0cacc19.
+- The Sunday family group call is now reachable from the stay-home route, after the lake outing, after the neighbourhood walk, and after each of the three personal neighbour visits.
+- Every entry choice records the same four family participants: Lakshmi, Raghav, Nandini and Arjun. The call remains optional.
+- Updated the Sunday route and personal-scene tests for the new choices. Final PR-head CI passed run 51939728526: story/relationship validation, TypeScript and production build.
+- This preserves access to the family group-call scene without forcing the player to choose between spending Sunday outdoors and speaking with family.
+- Continue Week One branch/perspective audit. User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
