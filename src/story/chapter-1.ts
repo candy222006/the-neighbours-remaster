@@ -688,7 +688,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market-chat',
-    text: "“ಕಾಫಿ ಪುಡಿ ಯಾವದು ಬೇಕು? ಅದೇ ಹಳೆಯ ಬ್ರ್ಯಾಂಡಾ?” (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “ಬೆಲ್ಲ ಇಲ್ಲಿ ಇದೆ. ಸಾಸಿವೆ ಮಾತ್ರ ಪಕ್ಕದ ಅಂಗಡಿಯಲ್ಲಿ ಸಿಗುತ್ತೆ.” (Jaggery is here. You’ll get mustard seeds at the next shop.) He asks whether Saraswathi is still buying the smaller jaggery packet. I say I think so. “She will tell me if I get it wrong.” He checks the back shelf, then shakes his head. “The smaller one is finished today. Take this one; it is only a little more.” I accept the next size. He weighs the coriander too, adds it to the bag and wraps the coffee powder and jaggery separately. “ಸಾಸಿವೆ ಮಾತ್ರ ಪಕ್ಕದ ಅಂಗಡಿಯಲ್ಲಿ ಸಿಗುತ್ತೆ.” He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
+    text: "“ಕಾಫಿ ಪುಡಿ ಯಾವದು ಬೇಕು? ಅದೇ ಹಳೆಯ ಬ್ರ್ಯಾಂಡಾ?” (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “ಬೆಲ್ಲ ಇಲ್ಲಿ ಇದೆ. ಸಾಸಿವೆ ಮಾತ್ರ ಪಕ್ಕದ ಅಂಗಡಿಯಲ್ಲಿ ಸಿಗುತ್ತೆ.” (Jaggery is here. You’ll get mustard seeds at the next shop.) He asks whether Saraswathi is still buying the smaller jaggery packet. I say I think so. “She will tell me if I get it wrong.” He checks the back shelf, then shakes his head. “The smaller one is finished today. Take this one; it is only a little more.” I accept the next size. He weighs the coriander too, adds it to the bag and wraps the coffee powder and jaggery separately. He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
   },
   'thursday-awning': {
     speaker: 'Narration',
@@ -1140,7 +1140,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-team',
-    text: '“ಅಯ್ಯೋ, Srinivasa avara ಮೊಮ್ಮಗ!” The tea-stall owner calls from beside the flask table, recognising me from Tuesday. “That day you had one tea with less sugar, remember?” One of the regulars leans over to ask whether Ajja still reads the newspaper from cover to cover. I tell them he does. “ಹಾಗಾದ್ರೆ ಅವರಿಗೆ ಹೇಳು, next time tea ನಮ್ಮಿಂದ,” the owner says. He has brought a flask for the volunteers and is already pouring small paper cups. The little exchange makes the gathering feel less like a room full of strangers and more like the same neighbourhood seen from another corner. “ಹೋಗು, ಕೆಲಸ ಮಾಡು. Tea ಮುಗಿದ ಮೇಲೆ ಇನ್ನೊಂದು ಸಿಗುತ್ತೆ,” he adds, waving me towards the saplings.'
+    text: '“ಅಯ್ಯೋ, Srinivasa avara ಮೊಮ್ಮಗ!” The tea-stall owner calls from beside the flask table, recognising me from Tuesday. “You stopped by with Saraswathi’s shopping list, remember? I hope you found everything.” One of the regulars leans over to ask whether Ajja still reads the newspaper from cover to cover. I tell them he does. “ಹಾಗಾದ್ರೆ ಅವರಿಗೆ ಹೇಳು, next time tea ನಮ್ಮಿಂದ,” the owner says. He has brought a flask for the volunteers and is already pouring small paper cups. The little exchange makes the gathering feel less like a room full of strangers and more like the same neighbourhood seen from another corner. “ಹೋಗು, ಕೆಲಸ ಮಾಡು. Tea ಮುಗಿದ ಮೇಲೆ ಇನ್ನೊಂದು ಸಿಗುತ್ತೆ,” he adds, waving me towards the saplings.'
   },
   'saturday-team': {
     speaker: 'Narration',
