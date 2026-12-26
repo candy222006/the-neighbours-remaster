@@ -59,7 +59,7 @@ test('Isha’s print test uses only her authored Shetty-home availability window
 
 test('Isha’s three print-test choices preserve distinct friendship memories without romance stats', async () => {
   const youth = await loadModuleGraph('src/story/arcs/youth.ts');
-  const progression = await loadModuleGraph('src/story/arcs/progression.ts');
+  const progression = await loadModuleGraph('src/story/progression.ts');
   const scene = youth.getIshaChapterTwoEvent('THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha', 'isha-arc-3-complete'], 3);
   const expected = ['c2-isha-distance-test', 'c2-isha-hierarchy', 'c2-isha-balance'];
 
