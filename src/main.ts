@@ -2176,11 +2176,11 @@ function renderTownMap(): void {
     const name = document.createElement('strong'); name.textContent = location.name;
     const type = document.createElement('span'); type.textContent = location.type;
     const status = document.createElement('small');
-    const presenceLabel = peopleHere.length
+    const statusPresenceLabel = peopleHere.length
       ? peopleHere.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND')).join(' / ')
       : isCurrent ? 'YOU ARE HERE' : 'FIRST-WEEK LOCATION';
-    const openNow = state.mode === 'free-roam' ? isPublicPlaceOpen(location.id, currentWorldPeriod()) : null;
-    status.textContent = presenceLabel + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
+    const openNow = state.mode === 'free-roam' ? isPublicPlaceOpen(location.id, currentWorldPeriod(state.world)) : null;
+    status.textContent = statusPresenceLabel + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
     item.append(name, type, status);
     item.addEventListener('click', () => { selectedMapLocation = location.id; renderTownMap(); });
     directory.append(item);
@@ -2190,7 +2190,7 @@ function renderTownMap(): void {
   $('#map-location-description').textContent = selected.description;
   const selectedPeople = presence.filter(person => person.locationId === selected.id);
   const selectedPresence = selectedPeople.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND'));
-  const selectedOpenNow = state.mode === 'free-roam' ? isPublicPlaceOpen(selected.id, currentWorldPeriod()) : null;
+  const selectedOpenNow = state.mode === 'free-roam' ? isPublicPlaceOpen(selected.id, currentWorldPeriod(state.world)) : null;
   $('#map-current-note').textContent = (selectedPresence.length
     ? selectedPresence.join(' / ') + (selected.id === current ? ' · YOU ARE HERE' : '')
     : selected.id === current ? 'YOU ARE HERE' : 'A PLACE IN YOUR TOWN')
