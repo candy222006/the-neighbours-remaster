@@ -1,11 +1,11 @@
 # THE NEIGHBOURS — ChatGPT Project Handoff
 
 
-## Current handoff override — 26 December 2026 (Week One readability pass)
+## Current handoff override — 26 December 2026 (Week One readability pass merged)
 
-- **Open PR #69:** [Polish Week One dialogue readability and first-person POV](https://github.com/candy222006/the-neighbours-remaster/pull/69), based directly on current main `1c5e1ce5e6acd5b7c1530dcc2fcdd3c4933cf339`. Current branch head: `7e4bc4cbf6ec96de1efae7c7d0b6e8c583c03507`.
+- **Merged PR #69:** [Polish Week One dialogue readability and first-person POV](https://github.com/candy222006/the-neighbours-remaster/pull/69). Squash merge: `a043a575dc5f6ef30575b4c23641bdb24125f39d`.
 - Corrected the remaining second-person narration slip in `thursday-devika-return`. Reworked Saturday evening's shared family reflection from one 410-word text block into two sequential beats (159 and 164 words), retaining both optional choices and the stay-home/attended continuity.
-- Added regression coverage for the first-person correction, Saturday beat length/sequence and the updated route-continuity assertions. **Verification run #51942678716 passed all 232 tests, TypeScript checking and the production build.**
+- Added regression coverage for the first-person correction, Saturday beat length/sequence and route continuity. **PR verification run #51942791582 passed all 232 tests, TypeScript checking and the production build. Post-merge main verification run #51942881385 also passed.**
 - Latest source-derived Chapter One metrics: **259 beats; 23,142 all-branch words; 5,270 shortest-route words; 10,793 longest-route words; 254,931,115,052,630,016,000 complete routes.** These are content metrics, not playtime.
 - **Next task:** continue the seven-day editorial review, focusing on transitions, character-specific voice and alternate-route continuity. Do not start Chapter Two runtime expansion until Week One is sufficiently polished. The user's first playthrough remains reserved for the completed Android build; do not request browser playtesting.
 - Asset-upload hold remains active. Do not inspect or integrate artwork. Android packaging remains deferred until the game and approved assets are ready.
@@ -13,13 +13,14 @@
 **Last audited:** 26 December 2026  
 **Repository:** `candy222006/the-neighbours-remaster`  
 **Primary branch:** `main`  
-**Latest main code revision audited:** `f1c0f0521fd27d730b858f2b464d029c31c8828e` (PR #40 shared service-purchase actions merged)  
+**Latest main code revision audited:** `a043a575dc5f6ef30575b4c23641bdb24125f39d` (PR #69 Week One readability pass merged)  
 **Merged PR:** [#31 — Replace placeholder homes with the canonical six-house neighbourhood](https://github.com/candy222006/the-neighbours-remaster/pull/31)  
 **Merged PR:** [#30 — Add persistent project handoff and repair neighbour-home test syntax](https://github.com/candy222006/the-neighbours-remaster/pull/30) (squash merged)
 **Merged PR:** [#37 — Add independent long-term stories for Lakshmi and Nandini](https://github.com/candy222006/the-neighbours-remaster/pull/37)
 **Merged PR:** [#38 — Centralise family-call routing and reconcile implementation docs](https://github.com/candy222006/the-neighbours-remaster/pull/38)
 **Merged PR:** [#39 — Migrate Ravi Stores purchases to shared interactions](https://github.com/candy222006/the-neighbours-remaster/pull/39)
 **Merged PR:** [#40 — Make service purchases atomic across wallet and inventory](https://github.com/candy222006/the-neighbours-remaster/pull/40)
+**Merged PR:** [#69 — Polish Week One dialogue readability and first-person POV](https://github.com/candy222006/the-neighbours-remaster/pull/69)
 
  > This file is the session-resumption index, not a replacement for the design bibles or source code. Re-check GitHub before acting: commit heads, PRs, workflow status and code may have changed since this note was written.
 
