@@ -18,21 +18,19 @@ Open each WAV to listen:
 | `rollover1.wav` | Optional focus/hover cue; probably omit for mobile-first play | [Listen](https://raw.githubusercontent.com/Calinou/kenney-ui-audio/master/addons/kenney_ui_audio/rollover1.wav) |
 | `switch1.wav` | Toggle/mute switch candidate | [Listen](https://raw.githubusercontent.com/Calinou/kenney-ui-audio/master/addons/kenney_ui_audio/switch1.wav) |
 
-## Freesound — Karnataka / Indian residential recordings (CC0)
+## Freesound — peaceful nature and household recordings (CC0)
 
-These recordings are especially relevant to the town's setting, but all need listening and loop review. Freesound requires login to download these files.
+Only nature and quiet household layers are eligible. Freesound may require login to download files.
 
 | Recording | Potential use | Source preview |
 |---|---|---|
-| Exterior Residential Area Ambiance — Bangalore India | Residential-lane morning reference: birds, light traffic and a distant vendor. | [Listen](https://freesound.org/people/seventhsamurai/sounds/404900/) |
-| Interior Residential Area Ambiance & Room Tone — Bangalore India | Quiet home interior reference with distant birds and light passing vehicles. | [Listen](https://freesound.org/people/seventhsamurai/sounds/404899/) |
 | Old Noisy Ceiling Fan + RoomTone | Possible living-room fan layer. The middle can be looped; the full recording includes switching on/off. | [Listen](https://freesound.org/people/seventhsamurai/sounds/327449/) |
 | Early morning Interior room tone + exterior natural ambience | Possible quiet indoor/post-rain layer with crickets and frogs heard outside; recorded in Karnataka. | [Listen](https://freesound.org/people/seventhsamurai/sounds/644990/) |
-| Interior Residential Area Ambiance & Room Tone — Bangalore India | Strong setting match for grandparents' home: quiet apartment interior with distant birds and light passing vehicles. | [Listen](https://freesound.org/people/seventhsamurai/sounds/404899/) |
-| Calm Room Tone — India | Alternate room tone from Mumbai; long 10:23 recording, reported to include fan noise, birds, trees and vehicles. Large file; trim only after audition. | [Listen](https://freesound.org/people/om.satalkar/sounds/739159/) |
 | Ceiling Fan in silent room | Dedicated 30-second fan recording; possible layer under a quieter room bed. | [Listen](https://freesound.org/people/Valerie-Vivegnis/sounds/803447/) |
 
 ## Selection rules
+
+- **Hard exclusion:** no horns, traffic, engines, scooters, cars, passing-vehicle recordings or road-noise ambience. Outdoor beds should be birds, leaves, gentle wind, rain and water appropriate to the location.
 
 - Choose no more than two or three cues for the first pilot.
 - Prefer short, soft and non-fatiguing sounds. Avoid sharp, arcade-like, metallic or high-pitched cues.
@@ -52,7 +50,7 @@ These recordings are especially relevant to the town's setting, but all need lis
 Useful families to audition:
 
 - **Soft UI set:** restrained wooden taps, soft clicks, selection, toggle, open/close and notification-style cues. This may fit the game's touch-first interface better than bright arcade sounds.
-- **Nature:** drizzle, rain on a window, rain on leaves, distant birds, songbirds, crickets and quiet outdoor beds. These are synthetic sound-design impressions, not field recordings or species-accurate wildlife recordings.
+- **Nature:** drizzle, rain on a window, rain on leaves, distant birds, songbirds, crickets, gentle wind, leaf movement, soft rain and quiet water-like outdoor beds. These are synthetic sound-design impressions, not field recordings or species-accurate wildlife recordings.
 - **Everyday props:** doors, switches, desk objects and footsteps may be useful as prototypes, but each sound still needs listening and contextual review.
 
 **Rights are split by output type:** foleykit's source code is MIT licensed; rendered audio is dedicated under CC0 1.0 Universal. See [sound-output licence](https://github.com/rudqlsdla/foleykit/blob/main/LICENSE-SOUNDS.md) and [source-code licence](https://github.com/rudqlsdla/foleykit/blob/main/LICENSE).
@@ -68,4 +66,4 @@ The game now synthesizes three lightweight interface cues locally with the Web A
 
 ## New room/fan candidates (27 December 2026)
 
-The Bangalore interior recording is the strongest setting match on paper, but has not been auditioned. The Mumbai room-tone alternative is CC0 but unusually large (171.3 MB) and should not be downloaded into the game without a deliberate trim/compression pass. The separate ceiling-fan recording is CC0 and short, but must be auditioned for a clean loop and converted to a broadly supported local runtime format if selected. None is approved or bundled.
+The Bangalore residential recordings and Mumbai room-tone candidate have been rejected because their urban/vehicle context conflicts with the peaceful nature-only direction. The remaining Karnataka post-rain recording, gentle rain and ceiling-fan candidate still require human audition and loop review. None is approved or bundled.
