@@ -6,16 +6,20 @@ import ts from 'typescript';
 const settingsSource = await readFile(new URL('../src/audio/audio-settings.ts', import.meta.url), 'utf8');
 const managerSource = await readFile(new URL('../src/audio/audio-manager.ts', import.meta.url), 'utf8');
 const mainSource = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+const sceneSource = await readFile(new URL('../src/audio/audio-scene.ts', import.meta.url), 'utf8');
 const settingsJs = ts.transpileModule(settingsSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
 const settingsUrl = 'data:text/javascript;base64,' + Buffer.from(settingsJs).toString('base64');
+const sceneJs = ts.transpileModule(sceneSource, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
+const sceneUrl = 'data:text/javascript;base64,' + Buffer.from(sceneJs).toString('base64');
 const managerJs = ts.transpileModule(managerSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText.replace(/from\s+(['"])\.\/audio-settings\1/, 'from "' + settingsUrl + '"');
-const [{ normalizeAudioSettings, getEffectiveVolume }, { AudioManager }] = await Promise.all([
+const [{ normalizeAudioSettings, getEffectiveVolume }, { AudioManager }, { resolveAudioScene }] = await Promise.all([
   import(settingsUrl),
-  import('data:text/javascript;base64,' + Buffer.from(managerJs).toString('base64'))
+  import('data:text/javascript;base64,' + Buffer.from(managerJs).toString('base64')),
+  import(sceneUrl)
 ]);
 
 function makeBackend() {
@@ -169,4 +173,36 @@ test('Settings exposes persistent audio controls without changing legacy text se
   assert.match(mainSource, /id="text-size"/);
   assert.match(mainSource, /id="text-speed"/);
   assert.match(mainSource, /id="skip-read-text"/);
+});
+
+test('audio scene resolver varies by authored location, room, period and rain surface', () => {
+  assert.deepEqual(resolveAudioScene({
+    locationId: 'home', zone: 'interior', roomId: 'living-room',
+    period: 'MORNING', weather: 'rain'
+  }), {
+    ambienceLayers: ['home.living-room', 'weather.rain.filtered-interior'],
+    musicCue: null
+  });
+  assert.deepEqual(resolveAudioScene({
+    locationId: 'home', zone: 'veranda', roomId: 'veranda',
+    period: 'MORNING', weather: 'drizzle'
+  }), {
+    ambienceLayers: ['home.veranda', 'weather.rain.veranda', 'time.morning.sparse-birds'],
+    musicCue: null
+  });
+  assert.deepEqual(resolveAudioScene({
+    locationId: 'market', zone: 'public', period: 'AFTERNOON', weather: 'showers'
+  }), {
+    ambienceLayers: ['location.market.public', 'weather.rain.market-awning'],
+    musicCue: null
+  });
+  assert.deepEqual(resolveAudioScene({
+    locationId: 'lake', zone: 'public', period: 'NIGHT', weather: 'clear'
+  }), {
+    ambienceLayers: ['location.lake.public', 'time.night.sparse-insects'],
+    musicCue: null
+  });
+  assert.equal(resolveAudioScene({
+    locationId: 'lane', zone: 'exterior', period: 'EVENING', weather: 'humid'
+  }).ambienceLayers.some(layer => layer.includes('surf') || layer.includes('ocean')), false);
 });
