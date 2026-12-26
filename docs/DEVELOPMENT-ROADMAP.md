@@ -6,7 +6,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 ## Latest editorial update — 26 December 2026 (principal outcome matrix)
 
-Merged PR #126 adds the missing `professional-respect` and `repaired-boundary` assertions to Devika's residents-agreement ending test. Her four final outcomes—`trusted-ally`, `cordial-distance`, `professional-respect` and `repaired-boundary`—are now covered by the actual arc selector. Exact PR-head CI #51986316305 passed 276 tests, story/relationship validation, TypeScript checking and production build; post-merge main CI #51986428911 was queued at last check.
+Merged PR #126 adds the missing `professional-respect` and `repaired-boundary` assertions to Devika's residents-agreement ending test. Her four final outcomes—`trusted-ally`, `cordial-distance`, `professional-respect` and `repaired-boundary`—are now covered by the actual arc selector. Exact PR-head CI #51986316305 and post-merge main CI #51986428911 both passed 276 tests, story/relationship validation, TypeScript checking and production build.
 
 Open PR #127 adds table-driven final-outcome tests for every Ananya outcome condition—including both careful-distance and both cordial paths—and all five Meera endings. This checks that saved choices and relationship values lead to the intended ending rather than merely verifying that each arc can reach its final scene. PR #127 is open; use its current head and CI for status.
 
