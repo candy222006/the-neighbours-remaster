@@ -1,0 +1,223 @@
+# Project Rewind and Progress Plan
+
+**Audit date:** 27 December 2026  
+**Repository baseline audited:** `main` at `b87e000049afd0e6e13d83e6ac668316092cde3b`  
+**Purpose:** Re-establish one trustworthy picture of what THE NEIGHBOURS is, what is actually implemented, what remains, and the order in which to finish it. This document is a status and execution plan, not a replacement canon.
+
+## 1. Project identity — the thing we are building
+
+THE NEIGHBOURS is an Android-first, offline-capable, landscape-first, first-person 2D neighbourhood life simulation with visual-novel storytelling. Candy is a 20-year-old man, 5'9", staying at his paternal grandparents' existing home in a contemporary fictional coastal Karnataka town. The game is about inhabiting a lived-in neighbourhood: moving between meaningful places, exploring homes and rooms, spending ordinary days, meeting people in context, and seeing their independent lives and shared relationships change.
+
+The game is **not** a third-person 3D free-roam game, a chores checklist, a sequence of disconnected dialogue menus, or a linear visual novel that happens to have a map. Story is a major pillar, but the wider life simulation remains the product's defining ambition.
+
+### Non-negotiable collaboration constraints
+
+- The user is creative director and expects the assistant to make sensible implementation decisions without repeatedly requesting approval for routine details.
+- The user creates character/NPC artwork. The assistant owns story development, environment art direction, homes/interiors, shops/public spaces and environmental assets.
+- The asset-upload hold remains active. Do not inspect, review, generate, modify or integrate the user's character art until the user explicitly says the upload batch is complete and lifts the hold.
+- Shetty family character assets have been created; Nayak family assets are in progress. Do not ask the user to approve individual asset requests; clearly list what is needed when the asset phase is ready.
+- Do not ask the user to play an intermediate browser build. Their first full playthrough is reserved for the completed Android build.
+- Android packaging and release validation are the final milestone, not current work.
+- Keep canon, implemented code, proposals and unverified assumptions clearly separate.
+
+## 2. Rewind — verified current state
+
+### Main and verification
+
+- Audited `main`: `b87e000049afd0e6e13d83e6ac668316092cde3b`.
+- Post-merge main CI run **#52001423231** completed successfully.
+- PR #141 (Rohan's Chapter Two scene) exact-head CI **#51999572130** passed and the change is merged.
+- PR #142, documenting the approved Chapter Two duration target, is still **open** at this audit; its CI run **#52001551476** passed. Do not describe PR #142 as merged until main contains its merge commit.
+- Other open PRs at audit: #26 (Ananya enterable six-room home) and #1 (environment continuity/asset records). Both need deliberate reconciliation against current canon and main; neither is a blind-merge candidate.
+
+### Core engine and everyday loop — first versions exist
+
+Implemented foundations include:
+- Vite + TypeScript application, DOM/CSS scene presentation and Anime.js choreography.
+- First-person Candy POV, branching dialogue, choice outcomes, relationship dimensions, memories and persistent story flags.
+- Five local save slots, autosave and migration support (current save schema v9).
+- Four daily periods, authored NPC schedules, calendar, deterministic seasonal weather and destination-based travel.
+- Journal, wallet, inventory and transaction history.
+- Daily/personal activity entry points (computer time, gaming, cooking, walks, family calls and festival activities).
+- Phone foundations: contacts, private/group threads, neighbourhood feed, calendar, notifications, camera/gallery and invitation/My Plans tracking.
+- Computer foundations: offline browser, local files, projects, games entry point and editable notes.
+- Reduced-motion support, cutscene state/playback foundations and an integrated arrival cinematic.
+- A tested contextual-action engine, currently used by a growing but not universal set of location actions.
+
+These are implemented foundations, not proof that the complete life-simulation experience is finished.
+
+### Places and homes
+
+- Six enterable public destinations: Ravi Stores, Old Junction tea stall, Kavya's Bakery, Sahana Pharmacy, morning market and Corner Café.
+- Grandparents' home has a four-room explorer.
+- The canonical six homes are the grandparents' existing home plus Ananya's, Devika's, Meera's, Shetty's and Nayak's.
+- Five neighbour-home content blueprints and a tested visit/access lifecycle exist.
+- Home interiors, connected-room movement, room-specific interactions, persistent household details and fully realised environmental presentation remain incomplete.
+- PR #26 proposes Ananya's enterable six-room home and needs reconciliation with current implementation before any merge.
+
+### Characters and story
+
+- Optional multi-stage stories exist for Ananya, Meera, Devika, the four younger neighbours, both grandparents and immediate-family members Lakshmi and Nandini. Raghav and Arjun remain supporting family roles.
+- The first-week story is playable Monday 8 June through Sunday 14 June 2026, then transitions into free-roam from 15 June.
+- Chapter One has had a substantial expansion and a seven-day screenplay/runtime crosswalk. First-meeting recovery and multiple branch-continuity fixes have been implemented. The final editorial pass is not complete.
+- **Important documentation discrepancy:** the current roadmap's recent progress note reports 263 story beats and about 23,526 words across branches, while `docs/NARRATIVE-EXPANSION-TRACKER.md` still reports an older 142-beat / 7,947-word snapshot and a roughly 6,098-word longest route. These figures describe different audit points or stale measurement methods. Do not quote either as the current canonical route metric until a fresh reproducible source audit calculates reachable beats, shortest/representative/longest route word counts and mutually exclusive branch handling.
+- Chapter Two's script covers 15–28 June 2026 and contains a 14-scene map. Runtime implementations now cover C2-01/C2-12 (shared-space opening/trial), C2-02 Deepa, C2-03 Kiran, C2-04 Ajji, C2-05 Meera, C2-06 Devika, C2-07 Kabir and C2-08 Rohan. C2-09 through C2-14 remain script-only at this baseline, including Tara's music-set scene and the chapter's later developments/close.
+- The user has now approved keeping Chapter Two, with a firm requirement of **5–6 hours of story content on a normal playthrough, excluding everyday activities and free-roam time**. This is a future acceptance target, not current measured content. Count a real route, not mutually exclusive branches added together. No padding, repeated greetings, forced chores or idle time. A documented timed story-only playthrough is required before claiming the target is met.
+- Chapter Two remains part of the same persistent world, not a separate game mode. Its story must deepen the original life-simulation vision rather than displace it.
+
+### Presentation, art and Android
+
+- Portrait/expression metadata, blinking/entrance-motion foundations and one integrated arrival cinematic exist.
+- Reusable multi-character staging, pose/expression choreography, environmental animation, layered locations and audio remain unfinished.
+- Asset integration is deliberately on hold under the user's instruction.
+- A WebView wrapper foundation exists on a separate branch, but native landscape lock, offline Android validation, interruption/save testing, device performance and release packaging remain unverified and reserved for the final phase.
+
+## 3. What "done" means
+
+Do not mark a system complete because a screen, button, data type or isolated test exists. A meaningful feature must have:
+1. A coherent player-facing interaction.
+2. Correct availability in the relevant place, time and story state.
+3. Persistent consequences where appropriate.
+4. Consistent behaviour across map, rooms, schedule, devices, journal and save/load.
+5. Tests for important success, failure, recovery and migration paths.
+6. A clear accessibility and touch interaction path.
+
+For story content, "complete" additionally means the central route is coherent, ordinary missed encounters recover, characters retain independent agency, choices have proportionate callbacks, and the experience has been read end-to-end. Word counts are diagnostics, not proof of playtime.
+
+## 4. Execution plan — ordered milestones
+
+### Milestone 0 — Establish one trustworthy baseline
+
+**Purpose:** stop stale status, duplicate plans and old PRs from steering implementation.
+
+- [ ] Merge or close PR #142 after confirming its exact diff and CI; ensure its scope decision is present on main.
+- [ ] Reconcile PR #26 against the six-home canon and current home registry; preserve useful work, resolve conflicts and avoid duplicate Ananya interiors.
+- [ ] Audit PR #1 against current asset instructions. Preserve historical asset records, but explicitly mark superseded backgrounds as historical/do-not-use; do not overwrite or delete them.
+- [ ] Reconcile the Chapter One tracker and roadmap metrics using a reproducible script/source audit. Record total reachable beats, route-specific word counts and method.
+- [ ] Remove or supersede contradictory stale handoff statements; keep one concise current override.
+- [ ] Confirm the actual state of every open PR and CI before choosing the next implementation branch.
+
+**Exit criteria:** one verified main SHA, one accurate open-PR list, consistent project status and reproducible story metrics.
+
+### Milestone 1 — Finish Chapter One as a polished first week
+
+**Purpose:** make the opening seven days coherent and emotionally complete before treating it as production-ready.
+
+- [ ] Read the playable runtime route in chronological order, including clean-start, stay-home, optional encounter and alternate first-meeting routes.
+- [ ] Reconcile screenplay and runtime wording where they materially diverge; runtime source is authoritative unless a deliberate canon change is recorded.
+- [ ] Check knowledge ownership: Candy must not know events he did not witness or learn about.
+- [ ] Complete distinct voice passes for Ananya, Meera, Devika, Ajja, Ajji, Amma, Nandini and the younger residents.
+- [ ] Complete Kannada-English naturalness pass using the voice guide: situational code-switching, Kannada-dominant local service interactions and grandparents, with individual character differences.
+- [ ] Review optional encounters, Sunday alternatives, callbacks, family contact availability, scene timing and transitions into free-roam.
+- [ ] Calculate shortest, representative and longest complete route metrics from current source. Do not add mutually exclusive branches together.
+- [ ] Add/retain regression tests for every corrected route and important callback.
+
+**Exit criteria:** every normal route reaches a satisfying Sunday close; no route depends on perfect choices; the seven-day story reads cleanly; route metrics are reproducible. Actual playtime remains unclaimed until timed validation is possible on the final device build.
+
+### Milestone 2 — Complete the six homes and room-level interaction foundation
+
+**Purpose:** make the neighbourhood's homes feel like real places rather than visit flags or generic room lists.
+
+- [ ] Reconcile and finish Ananya's room layout/enterable-home work.
+- [ ] Complete distinct, character-grounded interiors for Devika, Meera, Shetty and Nayak homes.
+- [ ] Expand the grandparents' house beyond the current four-room explorer where the design calls for it (entrance, dining, veranda/garden and other useful spaces).
+- [ ] Establish stable place/room IDs, parent-child relationships, exits, access rules, hotspots and presentation keys.
+- [ ] Add connected doorway/room navigation with touch-friendly feedback.
+- [ ] Add meaningful room-specific actions, household schedules and recurring interactions with residents.
+- [ ] Add persistent room/household changes only when they represent meaningful player-caused state.
+
+**Exit criteria:** all six homes can be entered through coherent rules, rooms connect naturally, actions reflect who is home and what time it is, and meaningful changes survive save/load.
+
+### Milestone 3 — Unify the living-world systems
+
+**Purpose:** make one consistent world state drive the map, rooms, schedules, scenes, devices, shops and saves.
+
+- [ ] Consolidate place/room availability, travel costs, time advancement, schedules and event scheduling around shared domain rules.
+- [ ] Ensure travel, waiting, activities and story events advance time exactly once.
+- [ ] Make NPC presence and activity resolve consistently across map, home visits, public places and dialogue.
+- [ ] Add independent authored NPC activity beats that can progress while Candy is elsewhere; do not fake a full simulation with decorative schedule text.
+- [ ] Add recurring encounters and revisits that remember meaningful previous interactions.
+- [ ] Ensure story, wallet/inventory, journal, messages, My Plans and location state agree after each interaction.
+- [ ] Extend save/load and migration tests for every new persistent field.
+
+**Exit criteria:** the same date, time, people and consequences are respected in every game surface, including after save/load.
+
+### Milestone 4 — Deepen everyday neighbourhood life
+
+**Purpose:** create reasons to inhabit the town beyond following story scenes.
+
+- [ ] Give the six public destinations changing stock, hours, regulars, crowd levels and repeat-visit callbacks where appropriate.
+- [ ] Add meaningful public outdoor spaces and environmental interactions (square, green path/park and lakeside) without adding empty map pins.
+- [ ] Develop ordinary activities and personal routines with proportionate time/cost/consequence.
+- [ ] Build a modest, coherent income/work/economy loop only when it fits Candy's established comfortable background and the town's design; do not force poverty or grind.
+- [ ] Deepen sleep/rest and day transitions.
+- [ ] Expand phone: family threads, call experiences/history, editable reminders and useful player-created calendar entries.
+- [ ] Expand computer: multiple notebooks, file management, email/messaging and meaningful personal projects.
+- [ ] Add examples where an invitation or message leads to a plan, an encounter, a consequence and a later callback.
+- [ ] Preserve freedom: not every available action becomes a tracked chore or objective.
+
+**Exit criteria:** a player can choose how to spend an ordinary day, and the world responds consistently without forcing checklist completion.
+
+### Milestone 5 — Complete and validate Chapter Two (5–6 hours of story)
+
+**Purpose:** deliver the user-approved story length while keeping the chapter embedded in the persistent neighbourhood simulation.
+
+- [ ] Treat C2-01–C2-08 as existing foundation, not a finished chapter.
+- [ ] Reconcile all 14 scripted scenes with actual character schedules, existing arcs, first-meeting priority and Chapter One knowledge.
+- [ ] Implement C2-09 through C2-14 and any necessary connective scenes; Tara's collaboration arc must progress rather than repeat its earlier disagreement.
+- [ ] Give the main neighbours, younger residents, grandparents and family substantial but distinct contributions. Protect independent family/grandparent arcs rather than making them compulsory exposition.
+- [ ] Build interwoven events where residents act and make decisions with one another even when Candy is not present.
+- [ ] Create a satisfying chapter climax and date-boundary close; preserve quiet days and freedom from mandatory chores.
+- [ ] Ensure optional scenes are recoverable and the central story remains understandable without exhaustive side content.
+- [ ] Add forward/reverse callbacks only where a prior event genuinely changes what a character would say or do.
+- [ ] Measure a normal route without summing mutually exclusive branches. Use word counts as diagnostics; do not pad to a numeric quota.
+- [ ] Complete a documented timed story-only playthrough on the finished presentation build. Exclude travel, shopping, activities, minigames, idle/free-roam and time spent exploring.
+
+**Exit criteria:** a coherent normal route delivers 5–6 hours of authored story; ordinary optional encounters can be missed without breaking the main story; the chapter has a real ending; timing is directly measured rather than inferred.
+
+### Milestone 6 — Character and environmental presentation
+
+**Purpose:** turn the functional scene engine into the intended illustrated experience.
+
+- [ ] Keep character-art hold in force until the user explicitly lifts it.
+- [ ] When lifted, catalogue and validate the user's character assets without overwriting originals.
+- [ ] Produce the required environment set: six home exteriors/interiors, shops, tea stall, bakery, pharmacy, market, square, green path, lakeside and other approved public spaces.
+- [ ] Implement reusable multi-character staging, expressions, poses, layering and entrance/exit choreography.
+- [ ] Add environmental ambience and restrained animation for weather, foliage, steam, light and time of day.
+- [ ] Add music, ambience and UI sound with volume controls, mute/reduced-motion settings and missing-asset fallbacks.
+- [ ] Validate composition, camera perspective, touch hotspots and readability at landscape phone dimensions.
+
+**Exit criteria:** representative home, shop, outdoor and group scenes use a consistent approved art direction and perform smoothly at target mobile sizes.
+
+### Milestone 7 — Android delivery (last)
+
+- [ ] Reconcile the separate WebView wrapper with final main.
+- [ ] Verify landscape lock, offline launch, local asset loading, safe areas and back-button behaviour.
+- [ ] Test saves across backgrounding, process death, low storage and interrupted writes.
+- [ ] Validate touch targets, text scaling, contrast, accessibility and reduced motion.
+- [ ] Profile startup, memory and transitions on a real Android device.
+- [ ] Produce and install release APK/AAB.
+- [ ] Run the complete game on device and record actual story playtime and known limitations.
+
+**Exit criteria:** installed release build completes a full end-to-end playthrough on device. CI/browser build alone is not Android acceptance.
+
+## 5. Priority rules and scope control
+
+1. Protect the original life-simulation vision. Do not let Chapter Two scene implementation consume every development cycle while homes, world consistency and ordinary life remain shallow.
+2. Build shared foundations before multiplying content that depends on them.
+3. Work in coherent vertical slices: design → implementation → tests → review → handoff.
+4. Prefer a few substantial interactions with persistence and callbacks over many shallow screens.
+5. Story length must come from character development and interwoven events, never padding.
+6. Do not touch character art while the upload hold is active.
+7. Do not start Android packaging before the other milestones are genuinely ready.
+8. Never claim tests, CI, playtime, device performance or release success without current evidence.
+
+## 6. Immediate next actions
+
+1. Resolve the documentation/status PR #142 and make its approved 5–6-hour requirement visible on main.
+2. Reconcile the stale Ananya-home and environment-register PRs; decide what is still useful.
+3. Rebuild the Chapter One route metrics from current source and correct the stale tracker/roadmap discrepancy.
+4. Begin the Chapter One editorial finish with a route-by-route continuity and knowledge audit.
+5. In parallel, design a single shared place/room model that can support all six homes and public destinations without duplicating the existing registries.
+
+**Do not jump straight to more Chapter Two dialogue scenes until these baseline and foundation tasks are under control.**
