@@ -1058,8 +1058,8 @@ function talkToNikhil(): void {
   const visitCount = getPublicPlaceVisitCount('cafe', state.flags);
   if (visitCount >= 2) {
     const returnLine = takePublicPlaceReturnCallback('cafe', 'cafe-nikhil', [
-      'Nikhil gives you a familiar nod. “Back for another cup? The window table is free again; it’s a little cooler there today.”',
-      '“The outside bench stayed dry after the rain,” Nikhil says. “If you want some air, it’s a good spot.”'
+      'Nikhil gives you a familiar nod. “ಮತ್ತೆ coffee ಬೇಕಾ? The window table is free again; it’s a little cooler there today.”',
+      '“ಹೊರಗಿನ bench ಇನ್ನೂ dry ಇದೆ,” Nikhil says. “If you want some air, it’s a good spot.”'
     ]);
     const detail = returnLine ?? 'Nikhil gives you a familiar nod and leaves you to choose a table.';
     if (returnLine) {
@@ -1176,12 +1176,12 @@ function askMarketVendor(): void {
   if (!stall) return;
   const returnLines: Record<string, string[]> = {
     produce: [
-      'Ramesh recognises you and nudges a crate forward. “Back again? The small bananas are riper today; these tomatoes came in just after sunrise.”',
-      '“You know where everything is now,” Ramesh says, shifting the weighing scale. “I kept the firmer tomatoes at the front.”'
+      'Ramesh recognises you and nudges a crate forward. “ಮತ್ತೆ ಬಂದಿಯಾ? The small bananas are riper today; these tomatoes came in just after sunrise.”',
+      '“ಇವತ್ತು tomatoes ಚೆನ್ನಾಗಿವೆ,” Ramesh says, shifting the weighing scale. “I kept the firmer ones at the front.”'
     ],
     spices: [
-      'Leela smiles. “Back for another look? The curry leaves came in fresh again. I moved the basket closer to the scale.”',
-      '“The green chillies are a little sharper today,” Leela says. “Try a smaller handful if you’re cooking for everyone.”'
+      'Leela smiles. “ಮತ್ತೆ ಬಂದಿಯಾ? Curry leaves came in fresh again. I moved the basket closer to the scale.”',
+      '“ಇವತ್ತು ಹಸಿ ಮೆಣಸಿನಕಾಯಿ ಸ್ವಲ್ಪ ಖಾರ ಇದೆ,” Leela says. “Take a smaller handful if you’re cooking for everyone.”'
     ]
   };
   const returnLine = takePublicPlaceReturnCallback('market', 'market-' + stall.id, returnLines[stall.id] ?? []);
@@ -1243,8 +1243,8 @@ function answerPharmacyQuestion(question: string): void {
   const answer = answers[question];
   if (!answer) return;
   const returnLine = takePublicPlaceReturnCallback('pharmacy', 'pharmacy-' + question, [
-    'Sahana recognises you. “Back again? The household essentials are still on the lower shelf. Take your time comparing the labels.”',
-    '“Good to see you again,” Sahana says. “I’ve kept the small first-aid boxes together so they’re easier to find.”'
+    'Sahana recognises you. “ಮತ್ತೆ ಬಂದಿದ್ದೀರಾ? The household essentials are still on the lower shelf. Take your time comparing the labels.”',
+    '“ಮತ್ತೆ ಬಂದಿದ್ದೀರಾ, good,” Sahana says. “I’ve kept the small first-aid boxes together so they’re easier to find.”'
   ]);
   const detail = returnLine ? returnLine + ' ' + answer : answer;
   $('#pharmacy-detail-text').textContent = detail;
@@ -1345,8 +1345,8 @@ function talkToKavya(): void {
   const visitCount = getPublicPlaceVisitCount('bakery', state.flags);
   if (visitCount >= 2) {
     const returnLine = takePublicPlaceReturnCallback('bakery', 'bakery-kavya', [
-      'Kavya recognises you. “Back again? The banana buns came out a little later today. This tray is still cooling.”',
-      '“You caught the quieter part of the afternoon,” Kavya says, reaching for a paper bag. “I’m just putting the next tray out.”'
+      'Kavya recognises you. “ಮತ್ತೆ ಬಂದಿಯಾ? The banana buns came out a little later today. This tray is still cooling.”',
+      '“ಇವತ್ತು ಸ್ವಲ್ಪ quiet ಇದೆ,” Kavya says, reaching for a paper bag. “I’m just putting the next tray out.”'
     ]);
     const detail = returnLine ?? 'Kavya gives you a familiar smile and turns to check the fresh tray behind the counter.';
     if (returnLine) {
@@ -3737,7 +3737,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(butt
   const visitCount = getPublicPlaceVisitCount('provision', state.flags);
   const returnLine = action === 'talk-ravi' ? takePublicPlaceReturnCallback('provision', 'provision-ravi', [
     'Ravi uncle looks up with a smile. “ಏನ್ ಸಮಾಚಾರ? Back again, ah? Take your time; I’ve moved the notebooks closer to the counter.”',
-    '“You know the shelves now,” Ravi uncle says, turning the weighing scale. “If you can’t find something, just ask.”'
+    '“ಇಲ್ಲಿ ಎಲ್ಲ ಗೊತ್ತಾಯ್ತು ಅನ್ಸುತ್ತೆ,” Ravi uncle says, turning the weighing scale. “If you can’t find something, just ask.”'
   ]) : null;
   const detail = action === 'talk-ravi' && visitCount >= 2
     ? returnLine ?? 'Ravi uncle gives you a familiar nod and turns back to the weighing scale.'
