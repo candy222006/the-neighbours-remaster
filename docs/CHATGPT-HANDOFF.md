@@ -624,3 +624,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - The reproducible route-metrics test on PR #52 final head (run 51936025971) reports 258 beats, 23,090 words across all branches, 5,332 words on the shortest complete route, 10,503 words on the longest complete route, and 186,580,018,987,794,432,000 complete routes.
 - This supersedes the previous 22,950 / 5,332 / 10,094 content measurement after the Sunday neighbour-detour recovery. The 140-word all-branch and 409-word longest-route increase is the new Sunday detour path, not filler.
 - These are source-content measurements, not measured playtime. Do not claim the 2–3 hour target is proven; the user has asked to reserve their first playthrough for the completed Android build.
+
+
+## Current handoff override — 26 December 2026 (First-meeting flag consistency)
+
+- Active branch: story/first-meeting-flag-consistency.
+- A final first-meeting audit found the Wednesday Meera introduction did not set met-meera on the brief-reply path, and the Thursday Devika introduction did not set met-devika on either reply path. This could trigger an unnecessary Week Two first-meeting recovery even though Candy had already met them.
+- Added enterFlags on wednesday-meera-intro and thursday-devika-intro so meeting state is recorded when the introduction scene is entered, independently of the player's conversational response. Event-specific flags such as asked-meera-about-photography and returned-devika-folder remain distinct.
+- Added regression coverage in tests/chapter-one-missed-encounters.test.mjs.
+- User's first playthrough remains reserved for the completed Android build; no interim browser playtest. Asset hold active; Android packaging last.
