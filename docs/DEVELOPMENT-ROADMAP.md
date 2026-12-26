@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Tuesday screenplay/runtime reconciliation)
+## Latest editorial update — 26 December 2026 (Monday screenplay/runtime reconciliation)
+
+Open PR #115 adds an M01–M05 crosswalk in `docs/CHAPTER-1-SCRIPT.md`, checked against the current Monday runtime. It documents the expanded gate welcome, room/coffee choice, optional family-memory conversations, afternoon/evening veranda scenes and dinner close. It marks the first-pass family-photo inspection, distant Ananya cameo and Monday gathering-introduction choice as absent from runtime, and records the two Monday memory flags used by Sunday callbacks. Documentation-only; no runtime or test changes. Existing scene reachability and chronology coverage was reviewed in `tests/story.test.mjs`. PR #115 is open and awaiting CI/merge. PR #114's Tuesday crosswalk is merged; exact PR-head and post-merge main CI passed. After Monday is merged, perform a seven-day consistency pass across scene IDs, superseded choices and callback flags. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Tuesday screenplay/runtime reconciliation)
 
 Open PR #114 adds a T01–T06 crosswalk in `docs/CHAPTER-1-SCRIPT.md`, checked against the current Tuesday runtime. It documents the breakfast/delayed-departure routes, passing noticeboard mention, shopkeeper recognition, mandatory tea-stall stop with optional drink/regulars, Ananya's garden introduction and optional depth, opt-in lane group, and afternoon homecoming. It corrects first-pass mismatches around noticeboard inspection, tea-stall optionality and shopkeeper choices. Documentation-only; no runtime or test changes. Existing tea-stall, regulars and WhatsApp acceptance coverage was reviewed in `tests/chapter-one-missed-encounters.test.mjs`. PR #114 is open and awaiting CI/merge. PR #113's Wednesday crosswalk is merged; exact PR-head CI passed. Continue with Monday screenplay reconciliation, then review the full seven-day crosswalk for consistency. Asset-upload hold and Android-packaging deferral remain in force.
 
