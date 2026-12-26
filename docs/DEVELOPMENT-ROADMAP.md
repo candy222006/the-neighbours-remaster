@@ -4,7 +4,7 @@ C2-10, “Print it at the size people will read,” is implemented on `story/cha
 
 ## Chapter Two — Devika's exception scene (27 December 2026)
 
-C2-11, “Someone wants an exception,” is implemented on `story/chapter-two-devika-exception-v2`. It is available at Devika's home on Thursday evenings from world week three onward, after the existing C2-06 agreement scene has been completed. Its three choices distinguish essential checks, task-based swapping, and a small voluntary rota; only the selected outcome is carried into the later shared-square trial. Automated tests cover schedule presence, C2-06 priority, recovery, choice memories, friendship boundaries and the callback. Exact-head CI is pending.
+C2-11, “Someone wants an exception,” is implemented on `story/chapter-two-devika-exception-v2`. It is available at Devika's home on Thursday evenings from world week three onward, after the existing C2-06 agreement scene has been completed. Its three choices distinguish essential checks, task-based swapping, and a small voluntary rota; only the selected outcome is carried into the later shared-square trial. Automated tests cover schedule presence, C2-06 priority, recovery, choice memories, friendship boundaries and the callback. Exact-head CI #52024576258 passed all 379 tests, story/relationship validation, TypeScript checking and production build.
 
 ## Chapter Two — Isha print-size design scene merged (27 December 2026)
 
