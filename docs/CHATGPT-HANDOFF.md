@@ -1,3 +1,11 @@
+## Current handoff override — 27 December 2026 (connected neighbour-home interiors)
+
+- Baseline: `main` at `780d28e137074eea22fc025a96f15ce7a3ec8efa`. PR #156 is merged; exact-head CI #52013376215 and post-merge code CI #52014055451 passed. Documentation follow-up CI #52014256530 is the latest known docs check.
+- Mira audio PR #153 remains draft at `f94187548aea46050ac2e57df4b13e3194e4cb27`; it is based on current main (0 behind according to compare) and exact-head CI #52016014131 passed. It is not merged. Preserve Mira's ownership and wait for her readiness/approval.
+- Current branch: `world/connected-neighbour-interiors`. Adds explicit reciprocal room graphs for all five neighbour homes, restricts movement to adjacent rooms, keeps invitation/family-only access separate, and validates missing, one-way and unreachable connections. Tests cover access boundaries and no-teleport movement. Exact-head CI is pending; this work is not merged.
+- This is a navigation foundation, not final visual interiors. Grandparents' home remains in `src/world/home-rooms.ts`. Illustrated room art, animated door/room transitions, time-aware household staging, deeper object interactions and cinematic/ambient animation remain outstanding.
+- Next: run exact-head CI and fix any failures; review/merge only after green. Then build a reusable door/room transition animation slice and expand meaningful room interactions. Keep Chapter One continuity and Chapter Two story work active. Asset-upload hold remains active; do not inspect or integrate character art. Android packaging remains last; no interim playtest.
+
 ## Current handoff override — 27 December 2026 (public-place return memories merged)
 
 - **Latest merged main:** `12b3fbe725f4ea48f2321ddcf4df46bf5b221d5e`. PR #156, [Add persistent public-place return visits and vendor callbacks](https://github.com/candy222006/the-neighbours-remaster/pull/156), is merged. Exact-head CI **#52013376215** passed all tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI **#52014055451** is still running; do not call it passed until verified.
