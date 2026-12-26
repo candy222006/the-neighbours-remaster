@@ -2,7 +2,7 @@
 
 ## Connected neighbour-home interiors — 27 December 2026
 
-Implementation is in progress on the branch `world/connected-neighbour-interiors`. The five neighbour-home floor plans now have explicit reciprocal room connections. The room navigator shows only rooms directly reachable from the current room; movement cannot teleport across a house. Invitation and family-only access checks remain independent from physical connectivity. Registry validation and automated tests cover missing links, one-way links, disconnected rooms, locked rooms and non-adjacent movement. This is a navigation foundation only: final illustrated interiors, animated door transitions, time-aware household staging and richer environmental interactions remain outstanding. Exact-head CI is pending.
+Implementation is in progress on the branch `world/connected-neighbour-interiors`. All six principal homes now have explicit room connections: the grandparents' four-room home and the five neighbour-home floor plans. The room navigator shows only rooms directly reachable from the current room; movement cannot teleport across a house. Invitation and family-only access checks remain independent from physical connectivity. Registry validation and automated tests cover missing links, one-way links, disconnected rooms, locked rooms and non-adjacent movement. This is a navigation foundation only: final illustrated interiors, animated door transitions, time-aware household staging and richer environmental interactions remain outstanding. Exact-head CI is pending.
 
 ## Orientation decision — 26 December 2026
 
