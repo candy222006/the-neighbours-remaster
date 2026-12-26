@@ -497,3 +497,75 @@ test('principal-neighbour first-meeting recovery does not appear during Week One
   assert.equal(meera.getMeeraArcEvent('MONDAY', 'MORNING', 'green-path', [], stats, 1), null);
   assert.equal(devika.getDevikaArcEvent('WEDNESDAY', 'EVENING', 'tea', [], stats, 1), null);
 });
+
+
+test('missed first-meeting recoveries hand off to each neighbour’s next scheduled story stage', async () => {
+  const ananya = await loadModuleGraph('src/story/arcs/ananya.ts');
+  const meera = await loadModule('src/story/arcs/meera.ts');
+  const devika = await loadModule('src/story/arcs/devika.ts');
+  const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+
+  const followups = [
+    {
+      name: 'Ananya',
+      selector: ananya.getAnanyaArcEvent,
+      flags: ['met-ananya', 'ananya-ch1-w2-garden-complete'],
+      day: 'SATURDAY',
+      period: 'MORNING',
+      location: 'square',
+      expected: 'ananya-ch1-w2-square'
+    },
+    {
+      name: 'Meera',
+      selector: meera.getMeeraArcEvent,
+      flags: ['met-meera', 'meera-arc-1-complete'],
+      day: 'TUESDAY',
+      period: 'EVENING',
+      location: 'tea',
+      expected: 'meera-arc-consent'
+    },
+    {
+      name: 'Devika',
+      selector: devika.getDevikaArcEvent,
+      flags: ['met-devika', 'devika-arc-1-complete'],
+      day: 'THURSDAY',
+      period: 'MORNING',
+      location: 'market',
+      expected: 'devika-arc-market'
+    }
+  ];
+
+  for (const followup of followups) {
+    const event = followup.selector(
+      followup.day,
+      followup.period,
+      followup.location,
+      followup.flags,
+      stats,
+      2
+    );
+    assert.ok(event, followup.name + ' should continue after the missed first-meeting recovery');
+    assert.equal(event.id, followup.expected);
+    assert.notEqual(event.id, followup.name.toLowerCase() + '-first-meeting-recovery');
+  }
+});
+
+test('a completed Week Two first-meeting recovery is not replayed at its original recovery slot', async () => {
+  const ananya = await loadModuleGraph('src/story/arcs/ananya.ts');
+  const meera = await loadModule('src/story/arcs/meera.ts');
+  const devika = await loadModule('src/story/arcs/devika.ts');
+  const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+
+  assert.equal(
+    ananya.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', ['met-ananya', 'ananya-ch1-w2-garden-complete'], stats, 2),
+    null
+  );
+  assert.equal(
+    meera.getMeeraArcEvent('MONDAY', 'MORNING', 'green-path', ['met-meera', 'meera-arc-1-complete'], stats, 2),
+    null
+  );
+  assert.equal(
+    devika.getDevikaArcEvent('WEDNESDAY', 'EVENING', 'tea', ['met-devika', 'devika-arc-1-complete'], stats, 2),
+    null
+  );
+});
