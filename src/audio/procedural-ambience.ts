@@ -1,5 +1,13 @@
 export type ProceduralAmbienceScene = 'home-interior' | 'home-veranda' | 'residential-lane';
 
+export function resolveHomeAmbienceScene(roomId: string): ProceduralAmbienceScene {
+  return roomId === 'veranda' ? 'home-veranda' : 'home-interior';
+}
+
+export function resolveLocationAmbienceScene(locationId: string): ProceduralAmbienceScene | null {
+  return locationId === 'lane' ? 'residential-lane' : null;
+}
+
 type SceneGraph = {
   gain: GainNode;
   nodes: AudioNode[];
