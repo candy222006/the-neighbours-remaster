@@ -3632,7 +3632,7 @@ function syncAudioSettingsControls(): void {
     output.value = slider.value + '%';
     output.textContent = output.value;
   });
-  $('#audio-muted').checked = audioSettings.muted;
+  $<HTMLInputElement>('#audio-muted').checked = audioSettings.muted;
 }
 function updateAudioSettings(patch: Partial<AudioSettings>): void {
   audioSettings = normalizeAudioSettings({ ...audioSettings, ...patch });
