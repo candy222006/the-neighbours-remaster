@@ -1,6 +1,6 @@
 # Chapter Two — The Shape of Ordinary Days
 
-**Status:** Script draft for production review; partially implemented and not locked canon. The shared-space opening/trial, two optional Shetty-household scenes, Ajji's veranda callback, Meera's photo-essay scene, Devika's plain-language agreement and Kabir's model-town scene now have runtime implementations; the remaining chapter scenes and date-boundary close are still script-only.  
+**Status:** Script draft for production review; partially implemented and not locked canon. The shared-space opening/trial, two optional Shetty-household scenes, Ajji's veranda callback, Meera's photo-essay scene, Devika's plain-language agreement, Kabir's model-town scene and Rohan's second game-night scene now have runtime implementations; the remaining chapter scenes and date-boundary close are still script-only.  
 **Campaign window:** Monday 15 June–Sunday 28 June 2026.  
 **Perspective:** First-person Candy POV.  
 **Primary thread:** Residents negotiate a practical, sustainable way to care for the shared square and green path.  
@@ -23,8 +23,9 @@ The script remains the content plan; runtime code is authoritative where its exa
 - **C2-04 — A few cuttings, no committee:** implemented as an optional Ajji scene at the grandparents' home on Tuesday, Wednesday or Friday evening from world week two onward. It adapts to the player's existing Ajji plant-arc progress and does not make her responsible for organising the square.
 - **C2-05 — The order of ordinary things:** implemented as an optional Meera scene at her home on Monday, Wednesday or Friday evening from world week two onward. It adapts to the progress and consent choices in her existing four-stage photography arc; after that arc is complete, the conversation becomes a small local-display decision rather than reopening the client brief.
 - **C2-06 — Plain language, no trapdoors:** implemented as an optional Devika scene at her home on Tuesday or Thursday evening from world week two onward. Her regular home/market schedule follows the general `met-devika` flag, not the Thursday folder-return route; the tea stall remains a first-meeting recovery location. The agreement choices feed conditional callbacks into the shared-square trial.
-- **C2-07 — A bridge with a different idea:** implemented on the current branch as an optional Kabir scene at the Shetty home on Saturday afternoon from world week three onward. It adapts to his existing model-building arc, and its choices can flow back into later bridge, waterway and show-and-tell scenes if those are still ahead.
-- **Still script-only:** C2-08 onward, including Rohan's second game night, the remaining optional callbacks and the date-boundary chapter close. The full two-week chapter is not yet playable.
+- **C2-07 — A bridge with a different idea:** implemented as an optional Kabir scene at the Shetty home on Saturday afternoon from world week three onward. It adapts to his existing model-building arc, and its choices can flow back into later bridge, waterway and show-and-tell scenes if those are still ahead.
+- **C2-08 — A second game night:** implemented on the current branch as an optional Rohan scene at the Nayak home on Monday or Thursday evening from world week three onward. It adapts to whether the first game night has happened and to Rohan's earlier planning choices; its outcomes can flow into his later arc and the shared-square trial.
+- **Still script-only:** C2-09 onward, including Tara's music-set scene, the remaining optional callbacks and the date-boundary chapter close. The full two-week chapter is not yet playable.
 
 The Chapter Two scenes are optional and recoverable at the next authored schedule window. They do not add romance routes for Isha or Tara, and they do not replace the independent family and grandparent arcs.
 

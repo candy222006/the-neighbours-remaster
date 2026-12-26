@@ -141,7 +141,10 @@ test('shared-space trial carries only the household details Candy actually learn
     { flag: 'c2-devika-plain', phrase: /short without hiding whether contributions are voluntary/ },
     { flag: 'c2-kabir-priority', phrase: /kept the tree and widened the road around it/ },
     { flag: 'c2-kabir-bus', phrase: /bus stop and a tiny waiting area/ },
-    { flag: 'c2-kabir-own-town', phrase: /moved the bridge again because he wanted to test the layout/ }
+    { flag: 'c2-kabir-own-town', phrase: /moved the bridge again because he wanted to test the layout/ },
+    { flag: 'c2-rohan-open-game', phrase: /open game that people can join or leave/ },
+    { flag: 'c2-rohan-own-fun', phrase: /slower game he actually wants to play/ },
+    { flag: 'c2-rohan-reciprocal', phrase: /early arrivals that still works if Candy cannot make it/ }
   ];
   const plain = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3);
   assert.ok(plain);

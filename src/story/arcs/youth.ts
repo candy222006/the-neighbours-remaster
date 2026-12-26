@@ -157,7 +157,10 @@ export function getRohanArcEvent(day: WorldDay, period: WorldPeriod, locationId:
   }
   if (!has(flags, 'rohan-arc-1-complete')) {
     if (day !== 'WEDNESDAY' || period !== 'EVENING' || locationId !== 'cafe') return null;
-    const callback = has(flags, 'rohan-first-help') ? '“I checked the cable before buying anything. It was the loose connection, not the controller.”'
+    const callback = has(flags, 'c2-rohan-open-game') ? 'He has added an open game that people can join or leave without stopping the evening.'
+      : has(flags, 'c2-rohan-own-fun') ? 'He has written down one slower game he actually wants to play.'
+      : has(flags, 'c2-rohan-reciprocal') ? 'He has set aside a game for early arrivals without making the evening depend on me.'
+      : has(flags, 'rohan-first-help') ? '“I checked the cable before buying anything. It was the loose connection, not the controller.”'
       : has(flags, 'rohan-first-music') ? 'He has changed the playlist order and kept the quieter tracks between matches.'
       : 'He has the controllers packed away and a list of who is bringing what.';
     return event('rohan-arc-game-night', key, 'Rohan', 'Making room for everyone', 'cafe', 'rohan-arc-1-complete',
@@ -170,7 +173,10 @@ export function getRohanArcEvent(day: WorldDay, period: WorldPeriod, locationId:
   }
   if (!has(flags, 'rohan-arc-2-complete')) {
     if (day !== 'FRIDAY' || period !== 'AFTERNOON' || locationId !== 'green-path') return null;
-    const callback = has(flags, 'rohan-arc-rotation') ? 'He has written a rotation beside the bracket so nobody waits too long.'
+    const callback = has(flags, 'c2-rohan-open-game') ? 'The plan now has one game people can join or leave without resetting the evening.'
+      : has(flags, 'c2-rohan-own-fun') ? 'He has kept a slower game on the list because he wants to play it, not only because the group might like it.'
+      : has(flags, 'c2-rohan-reciprocal') ? 'He has planned a simple game for early arrivals that does not depend on one person showing up.'
+      : has(flags, 'rohan-arc-rotation') ? 'He has written a rotation beside the bracket so nobody waits too long.'
       : has(flags, 'rohan-arc-choice') ? 'He has kept a casual game beside the bracket and let people choose.'
       : 'He has a few replies from the group and has changed the plan around what they actually asked for.';
     return event('rohan-arc-pressure', key, 'Rohan', 'When the plan starts becoming a promise', 'green-path', 'rohan-arc-2-complete',
@@ -183,7 +189,10 @@ export function getRohanArcEvent(day: WorldDay, period: WorldPeriod, locationId:
   }
   if (!has(flags, 'rohan-arc-3-complete')) {
     if (day !== 'SUNDAY' || period !== 'EVENING' || locationId !== 'nayak-home') return null;
-    const callback = has(flags, 'rohan-arc-honest-plan') ? 'He kept the evening small and told everyone exactly what was working.'
+    const callback = has(flags, 'c2-rohan-open-game') ? 'People came and went between rounds without stopping the game.'
+      : has(flags, 'c2-rohan-own-fun') ? 'He played the slower game he actually wanted and did not spend the whole evening managing everyone.'
+      : has(flags, 'c2-rohan-reciprocal') ? 'He and a friend started the first game while others arrived; the night still worked when people were late.'
+      : has(flags, 'rohan-arc-honest-plan') ? 'He kept the evening small and told everyone exactly what was working.'
       : has(flags, 'rohan-arc-share-work') ? 'One of his friends took over the setup list, which left Rohan free to actually play.'
       : 'The group changed the format as people arrived instead of forcing the original plan.';
     return event('rohan-arc-close', key, 'Rohan', 'A good evening is not a perfect setup', 'nayak-home', 'rohan-arc-3-complete',
@@ -314,6 +323,73 @@ export function getKabirChapterTwoEvent(
         label: 'Tell him it is his town, so he gets to change the plan.',
         response: '“I know.” He moves the bridge anyway, then checks the road again to see whether the new space works.',
         effects: effect(key, { respect: 1, trust: 1 }, 'Candy left the model decision with Kabir, who chose to move the bridge and test the layout himself.', 'c2-kabir-own-town')
+      }
+    ]
+  );
+}
+
+
+export function getRohanChapterTwoEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const key: YouthKey = 'rohan-nayak';
+  if (
+    week < 3 ||
+    !has(flags, 'met-rohan') ||
+    !['MONDAY', 'THURSDAY'].includes(day) ||
+    period !== 'EVENING' ||
+    locationId !== 'nayak-home' ||
+    has(flags, 'c2-rohan-game-night-complete')
+  ) return null;
+
+  const firstGameStatus = has(flags, 'rohan-arc-3-complete')
+    ? 'The first game night is behind him. It was a little messy, but it worked. Now he is planning a second one, with more names than controllers.'
+    : has(flags, 'rohan-arc-2-complete')
+      ? 'He is still putting the first game night together. He has learned to keep the plan small and share the organising, but there are more names than controllers.'
+      : has(flags, 'rohan-arc-1-complete')
+        ? 'The format is chosen, but there are more names than controllers. He is trying to make sure late arrivals can join without disrupting the group.'
+        : 'He is still working out the first game night. There are more names than controllers, and he does not want the evening to feel like a tournament.';
+
+  const callbacks = [
+    has(flags, 'rohan-arc-rotation') ? 'He still has the rotating teams he tested earlier.' : '',
+    has(flags, 'rohan-arc-choice') ? 'He has kept a casual side game beside the competitive option.' : '',
+    has(flags, 'rohan-arc-ask') ? 'He has started asking the group what they actually want instead of guessing for them.' : '',
+    has(flags, 'rohan-arc-honest-plan') ? 'He has stopped promising a setup he does not have.' : '',
+    has(flags, 'rohan-arc-share-work') ? 'One friend has taken over part of the setup list.' : '',
+    has(flags, 'rohan-arc-flexible') ? 'He is no longer treating the original plan as sacred.' : '',
+    has(flags, 'rohan-arc-rematch') ? 'He remembers leaving a place open for a rematch.' : '',
+    has(flags, 'rohan-arc-recognised') ? 'He remembers that I liked the messy version because everyone actually got to play.' : ''
+  ].filter(Boolean).join(' ');
+
+  return event(
+    'c2-rohan-game-night',
+    key,
+    'Rohan',
+    has(flags, 'rohan-arc-3-complete') ? 'A second game night' : 'A game night that can change',
+    'nayak-home',
+    'c2-rohan-game-night-complete',
+    'Rohan is checking a list on his phone. There are more names than the number of controllers. ' +
+      firstGameStatus + ' ' + callbacks +
+      ' He puts the phone down. “I want one game people can join or leave without disrupting the group. I also want to play something slowly with friends who do not treat every match like a final.” He looks at the list again. “How do I make room for both without turning it into a tournament?”',
+    [
+      {
+        label: 'Suggest one game people can join or leave without disrupting the group.',
+        response: '“That solves the late arrivals and the people who only want one round. I can keep the rules simple.”',
+        effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy suggested an open game format that lets friends join or leave without stopping the evening.', 'c2-rohan-open-game')
+      },
+      {
+        label: 'Ask him what he actually wants to play.',
+        response: '“Something slower, maybe. I keep choosing games because everyone else will like them. I should pick one I actually want to play too.”',
+        effects: effect(key, { trust: 1, familiarity: 1 }, 'Candy asked Rohan what he wanted from the evening, not only what would suit the group.', 'c2-rohan-own-fun')
+      },
+      {
+        label: 'Offer to bring a game you both can play while others arrive.',
+        response: '“That works, but the evening should still be good if you cannot make it. I do not want the plan depending on one person.”',
+        effects: effect(key, { respect: 1, trust: 1 }, 'Candy offered a shared game for early arrivals while leaving the evening independent of his attendance.', 'c2-rohan-reciprocal')
       }
     ]
   );
