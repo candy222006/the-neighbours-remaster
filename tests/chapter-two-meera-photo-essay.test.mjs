@@ -40,6 +40,7 @@ test('Meera’s Chapter Two photo-essay scene follows her existing home schedule
   const world = await loadModule('src/world/daily-loop.ts');
   assert.equal(arc.getMeeraChapterTwoEvent('MONDAY', 'EVENING', 'meera-home', ['met-meera'], 1), null);
   assert.equal(arc.getMeeraChapterTwoEvent('MONDAY', 'EVENING', 'meera-home', [], 2), null);
+  assert.equal(world.peopleAt('MONDAY', 'EVENING', 'meera-home', [], 8).some(person => person.id === 'meera'), false);
 
   for (const day of ['MONDAY', 'WEDNESDAY', 'FRIDAY']) {
     const event = arc.getMeeraChapterTwoEvent(day, 'EVENING', 'meera-home', ['met-meera'], 2);
@@ -67,7 +68,7 @@ test('the photo-essay conversation adapts to Meera’s existing arc without reop
   assert.match(consentSettled.text, /consent question is settled/);
   assert.match(revisedSelection.text, /client has seen her revised selection/);
   assert.match(finished.text, /fold-out essay is finished/);
-  assert.match(finished.title, /noticeboard/);
+  assert.match(finished.title, /finished essay/);
   assert.doesNotMatch(finished.text, /client has asked for a sequence/);
 });
 
