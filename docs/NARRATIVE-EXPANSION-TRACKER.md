@@ -157,6 +157,6 @@ The new route-measurement test in PR #41 runs against the current `src/story/cha
 
 The route figures count only the executable story graph and the stated text fields. They exclude exploration copy, UI time, travel, time spent choosing and any optional interactions outside the chapter graph. The route count is a mathematical graph count, not a realistic number of distinct player experiences.
 
-This reproducible measurement supersedes the older 142-beat / 7,947-word / 6,098-longest-route snapshot above. It also does not reproduce the previous screenplay note's approximate 12,144-word longest route; that older estimate is retained as historical context, not a current verified figure. The current route test is the source for future comparisons unless its counting definition changes.
+This 26 December 2026 measurement (258 beats / 23,302 all-branch words / 5,486 shortest / 10,283 longest) was superseded by the 27 December 2026 audit at the top of this tracker. The 142-beat snapshot and approximate 12,144-word screenplay estimate are also historical. The current route test is the source for future comparisons unless its counting definition changes.
 
-At 150 words per minute, the longest route is about 69 minutes of reading and the shortest about 37 minutes. This is not a measured playtime. A real playthrough still needs to be timed, and Chapter One remains a first-week opening rather than the whole game.
+At 150 words per minute, the current longest measured route is about 72 minutes of reading and the shortest about 36 minutes, before pauses or exploration. This is not a measured playtime. A real playthrough still needs to be timed, and Chapter One remains a first-week opening rather than the whole game.
