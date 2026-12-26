@@ -370,3 +370,24 @@ test('Friday notebook records only moments Candy could have experienced by Frida
   assert.match(notebook, /Devika gathering the papers that slipped from her folder in the market/i);
   assert.doesNotMatch(notebook, /photograph had permission/i);
 });
+
+
+test('Saturday stay-home routes do not send Candy back to the shared corner at evening', () => {
+  for (const id of ['saturday-home-return-work', 'saturday-home-return-people', 'saturday-home-return-quiet']) {
+    assert.equal(chapterOneStory[id].next, 'saturday-home-end', id + ' must remain on the stay-home route');
+  }
+  const homeEnd = chapterOneStory['saturday-home-end'];
+  assert.equal(homeEnd.next, 'saturday-evening-home');
+  assert.match(homeEnd.text, /tea Ajja brought back/i);
+  assert.doesNotMatch(homeEnd.text, /I step out|pass the shared corner|Meera checks one last photograph/i);
+  assert.equal(chapterOneStory['saturday-end'].next, 'saturday-evening-home');
+  assert.match(chapterOneStory['saturday-end'].text, /When I pass the shared corner/i);
+});
+
+test('Saturday shared dinner conversation is route-neutral after the gathering recap', () => {
+  const home = chapterOneStory['saturday-evening-home'].text;
+  assert.match(home, /Ajja and Ajji fill in the morning's details/);
+  assert.match(home, /whether the morning made the neighbourhood feel more familiar/);
+  assert.match(home, /it seems to have, though I'm still learning where I fit/i);
+  assert.doesNotMatch(home, /She asks how the gathering went|where to stand and when to speak/i);
+});
