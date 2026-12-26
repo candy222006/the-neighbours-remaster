@@ -6,7 +6,7 @@
 
 ## Latest reproducible source audit — 27 December 2026 (Sunday callback hub)
 
-The existing route-metrics regression test in `tests/story.test.mjs` measures the declared Chapter One transition graph. Exact-head CI [#52004587607](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52004587607) passed all 334 tests, story/relationship validation, TypeScript checking and the production build on the Sunday callback-hub change.
+The existing route-metrics regression test in `tests/story.test.mjs` measures the declared Chapter One transition graph. Exact-head CI [#52005138396](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52005138396) passed all 334 tests, story/relationship validation, TypeScript checking and the production build on the refreshed callback-hub audit.
 
 - **264 story beats**, all 264 reachable from `arrival` through declared transitions.
 - **23,654 all-branch words**, counting beat text, every choice label and every choice response.
