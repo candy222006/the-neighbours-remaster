@@ -140,3 +140,32 @@ test('the integrated resolver exposes a callback only after the existing arc has
   const event = arcs.getCharacterArcEvent('SATURDAY', 'EVENING', 'square', flags, relationships, 3);
   assert.equal(event.id, 'c2-13-tara');
 });
+
+
+test('all six C2-13 callbacks are reachable through the integrated resolver at their authored windows', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const cases = [
+    ['SATURDAY', 'EVENING', 'tea', ['met-meera', 'meera-arc-complete'], 'meera', 'c2-13-meera', 19],
+    ['SUNDAY', 'MORNING', 'green-path', ['met-meera', 'meera-arc-complete'], 'meera', 'c2-13-meera', 20],
+    ['SATURDAY', 'EVENING', 'square', ['met-tara', 'tara-arc-1-complete', 'tara-arc-2-complete', 'tara-arc-3-complete'], 'tara-nayak', 'c2-13-tara', 19],
+    ['SATURDAY', 'EVENING', 'nayak-home', ['met-rohan'], 'rohan-nayak', 'c2-13-rohan', 19],
+    ['SATURDAY', 'EVENING', 'shetty-home', ['met-kabir'], 'kabir-shetty', 'c2-13-kabir', 19],
+    ['SUNDAY', 'MORNING', 'shetty-home', ['met-deepa-shetty', 'c2-deepa-shade-complete'], 'deepa-shetty', 'c2-13-deepa', 20],
+    ['SUNDAY', 'EVENING', 'tea', ['met-devika', 'devika-arc-complete', 'c2-devika-agreement-complete'], 'devika', 'c2-13-devika', 20]
+  ];
+
+  for (const [day, period, location, flags, residentId, eventId, dayIndex] of cases) {
+    const people = world.peopleAt(day, period, location, flags, dayIndex);
+    assert.ok(people.some(person => person.id === residentId && person.status === 'around'), residentId + ' must be around');
+    const event = arcs.getCharacterArcEvent(day, period, location, flags, relationships, 3);
+    assert.equal(event.id, eventId, residentId + ' integrated callback');
+  }
+});
+
+test('C2-13 callbacks cannot reopen after the date-boundary close through the integrated resolver', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const flags = ['met-rohan', 'chapter-two-complete'];
+  assert.equal(arcs.getCharacterArcEvent('SATURDAY', 'EVENING', 'nayak-home', flags, relationships, 3), null);
+  assert.equal(arcs.getCharacterArcEvent('SATURDAY', 'EVENING', 'nayak-home', flags, relationships, 4), null);
+});
