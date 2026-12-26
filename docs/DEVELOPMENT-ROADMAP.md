@@ -21,7 +21,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 - [x] Relationship dimensions, story flags, memories and authored consequences.
 - [x] Five save slots and save migration paths; current save schema is version 9.
 - [x] Week One story expansion and free-roam transition.
-- [ ] Finish the Week One editorial, continuity and route-outcome review. The user's first playthrough is reserved for the completed Android build; it is not a writing-phase gate.
+- [~] Week One editorial finish active. The runtime story contains 260 beats (23,170 all-branch words; shortest route 5,274; longest route 10,784). Merged PRs #73–#76 corrected Saturday callback outcomes and a Wednesday location transition, and added route-aware contextual-flag reachability plus day/period chronology regression tests. Remaining: full narrative read-through, character-specific voice and Kannada-English review, optional-scene pacing, missed-introduction recovery review, Sunday close review and reconciliation of the first-pass screenplay with runtime. The user's first playthrough remains reserved for the completed Android build; playtesting is not a writing-phase gate.
 
 ### World and activities
 - [x] Daily-life loop with four day periods, authored NPC schedules, weather/calendar and travel between registered destinations.
