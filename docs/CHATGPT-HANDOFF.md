@@ -1,3 +1,15 @@
+## Current handoff override — 27 December 2026 (C2-14 date-boundary close implemented)
+
+- **Latest merged main at branch start:** `522ed998f816bd5f7c0a590aa0b464628ca1b4b9`. PR #166 merged C2-13. Exact-head CI #52026736281 passed all 391 tests, story/relationship validation, TypeScript checking and production build. No separate post-merge main CI run was observed; do not claim one passed.
+- **Current branch:** `story/chapter-two-date-boundary-close`, based on the merged C2-13 head. New pure event resolver: `src/story/chapter-two-close.ts`; integration: `src/main.ts`; tests: `tests/chapter-two-date-boundary-close.test.mjs`.
+- **C2-14 contract:** trigger when `state.world.dayIndex > 20` (Monday 29 June 2026), provided `chapter-two-complete` is absent. The transition is a non-NPC personal journal event; it uses `openPersonalActivity(event, false)` so it does not consume a second world period. Shared-space reflection is conditional on `c2-shared-space-2-complete` / `c2-shared-space-1-complete`; named Meera/Devika/Ananya notes require both meeting and supporting arc flags. It makes no claims about missed events and does not require an NPC schedule slot.
+- **C2-14 verification:** exact-head CI pending. No manual playthrough or Android device test is claimed.
+- **Chapter Two status:** C2-01 through C2-13 have runtime implementations, with C2-13 merged in PR #166. C2-14 is implemented on this branch pending verification/merge. The approved 5–6-hour story duration remains a target, not measured playtime.
+- **Ambient social Phase 1:** merged in PR #163. The stateless Ramesh/Leela morning market exchange uses their existing schedule and has no story, relationship, journal, economy, stock or save side effects.
+- **Mira collaboration:** Mira's living-world social simulation brief merged in PR #161. Her pet-simulation research brief is open in PR #165 on `research/pet-simulation-design`; Avi requested one wording correction because the existing character-art upload hold has been lifted, while no pet-specific artwork or identity has been supplied/approved. Do not invent pet identity, species, owner, home or art. PR #153 audio work remains paused and unmerged. Continue coordination through repository comments/docs.
+- **Next:** verify and merge C2-14, then continue the full Chapter Two route/pacing audit. Pet runtime remains deferred until the pet brief is corrected and a pet identity/home is approved.
+- **Deferred:** camera staging, full character-art integration/cinematic overhaul, pet runtime implementation and Android packaging. No interim playthrough; first full player experience remains reserved for the completed Android build.
+
 ## Current handoff override — 27 December 2026 (C2-13 callbacks implemented)
 
 - **Latest merged main at branch start:** `487b791e7dcb52cf07fe5d1b7086e2c3d011f209`. It includes PR #162 (C2-11 Devika exception), PR #163 (ambient social Phase 1 market conversation) and PR #164 (handoff refresh). PR #162 post-merge main CI #52025297974 passed; PR #163 exact-head CI #52024894550 passed 379 tests, TypeScript and production build.
