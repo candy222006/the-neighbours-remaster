@@ -113,6 +113,9 @@ test('home actions return authored responses, persistent memory flags and invita
   assert.equal(knocked.invited, true);
   assert.equal(knocked.responseText, '{resident} answers the door and welcomes you into the shared part of the house.');
   assert.equal(knocked.storyFlag, 'home-memory:ananya-home:door-answered');
+  const welcomedInside = visits.moveWithinNeighbourHome(knocked.state, 'living-room', { invited: knocked.invited, familyAccess: false });
+  assert.equal(welcomedInside.ok, true);
+  assert.equal(welcomedInside.state.roomId, 'living-room');
 
   const seated = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'veranda-seating', 'sit');
   assert.equal(seated.ok, true);
