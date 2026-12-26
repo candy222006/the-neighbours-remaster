@@ -11,6 +11,31 @@ async function loadModule(path) {
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
 
+async function loadModuleGraph(path, cache = new Map()) {
+  async function compile(moduleUrl) {
+    if (cache.has(moduleUrl.href)) return cache.get(moduleUrl.href);
+    const pending = (async () => {
+      const source = await readFile(moduleUrl, 'utf8');
+      let javascript = ts.transpileModule(source, {
+        compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+      }).outputText;
+      const imports = [...javascript.matchAll(/from\s+(['"])(\.[^'"]+)\1/g)];
+      for (const match of imports) {
+        const specifier = match[2];
+        const childUrl = new URL(specifier.endsWith('.ts') ? specifier : specifier + '.ts', moduleUrl);
+        const childDataUrl = await compile(childUrl);
+        javascript = javascript.replace(match[0], 'from ' + JSON.stringify(childDataUrl));
+      }
+      return 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+    })();
+    cache.set(moduleUrl.href, pending);
+    return pending;
+  }
+
+  const dataUrl = await compile(new URL('../' + path, import.meta.url));
+  return import(dataUrl);
+}
+
 const storySource = await readFile(new URL('../src/story/chapter-1.ts', import.meta.url), 'utf8');
 const storyJs = ts.transpileModule(storySource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
@@ -420,4 +445,55 @@ test('Sunday family video call does not assume Candy visited optional Week One d
   assert.match(arjun, /getting used to the house and the lane/i);
   assert.doesNotMatch(arjun, /I tell him I have been there|the market, the green path|Saturday's neighbourhood gathering|finally meeting people/i);
   assert.equal(chapterOneStory['sunday-family-call-arjun'].next, 'sunday-family-call-amma');
+});
+
+
+test('all three principal neighbour introductions recover in Week Two if missed throughout Week One', async () => {
+  const ananya = await loadModuleGraph('src/story/arcs/ananya.ts');
+  const meera = await loadModule('src/story/arcs/meera.ts');
+  const devika = await loadModule('src/story/arcs/devika.ts');
+  const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+
+  const recoveries = [
+    {
+      event: ananya.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', [], stats, 2),
+      id: 'ananya-first-meeting-recovery',
+      completeFlag: 'ananya-ch1-w2-garden-complete',
+      meetingFlag: 'met-ananya'
+    },
+    {
+      event: meera.getMeeraArcEvent('MONDAY', 'MORNING', 'green-path', [], stats, 2),
+      id: 'meera-first-meeting-recovery',
+      completeFlag: 'meera-arc-1-complete',
+      meetingFlag: 'met-meera'
+    },
+    {
+      event: devika.getDevikaArcEvent('WEDNESDAY', 'EVENING', 'tea', [], stats, 2),
+      id: 'devika-first-meeting-recovery',
+      completeFlag: 'devika-arc-1-complete',
+      meetingFlag: 'met-devika'
+    }
+  ];
+
+  for (const recovery of recoveries) {
+    assert.ok(recovery.event, recovery.id + ' should be offered after a missed Week One introduction');
+    assert.equal(recovery.event.id, recovery.id);
+    assert.equal(recovery.event.completeFlag, recovery.completeFlag);
+    assert.ok(recovery.event.choices.length > 0);
+    assert.ok(
+      recovery.event.choices.every(choice => choice.effects?.some(effect => effect.flag === recovery.meetingFlag)),
+      recovery.id + " must record the meeting regardless of the player's reply"
+    );
+  }
+});
+
+test('principal-neighbour first-meeting recovery does not appear during Week One', async () => {
+  const ananya = await loadModuleGraph('src/story/arcs/ananya.ts');
+  const meera = await loadModule('src/story/arcs/meera.ts');
+  const devika = await loadModule('src/story/arcs/devika.ts');
+  const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+
+  assert.equal(ananya.getAnanyaArcEvent('TUESDAY', 'MORNING', 'ananya', [], stats, 1), null);
+  assert.equal(meera.getMeeraArcEvent('MONDAY', 'MORNING', 'green-path', [], stats, 1), null);
+  assert.equal(devika.getDevikaArcEvent('WEDNESDAY', 'EVENING', 'tea', [], stats, 1), null);
 });
