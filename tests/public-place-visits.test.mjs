@@ -76,8 +76,9 @@ test('different vendor interactions keep independent return-callback markers', (
 test('free-roam daily activities and map entries record visits once per in-game period', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /recordPublicPlaceActivityVisit\(result\.activity\.id\)/);
+  assert.match(main, /function recordPublicPlaceMapEntry\(placeId: PublicPlaceId\): void \{\s*if \(state\.world\.locationId !== placeId\) recordPublicPlaceVisitNow\(placeId\);/);
   for (const placeId of ['provision', 'tea', 'bakery', 'pharmacy', 'market', 'cafe']) {
-    assert.match(main, new RegExp("recordPublicPlaceVisitNow\\('" + placeId + "'\\)"));
+    assert.match(main, new RegExp("recordPublicPlaceMapEntry\\('" + placeId + "'\\)"));
     assert.match(main, new RegExp("travelToPlace\\(state\\.world, '" + placeId + "'\\)"));
   }
   assert.match(main, /state\.flags\.includes\('visited-provision'\) \|\| state\.beatId === 'tuesday-shop'/);
