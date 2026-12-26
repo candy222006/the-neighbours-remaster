@@ -1,3 +1,11 @@
+## Current handoff override — 26 December 2026 (Saturday editorial correction and afternoon environment continuity)
+
+- **Merged PR #99:** [Fix duplicated phrase in Saturday reflection](https://github.com/candy222006/the-neighbours-remaster/pull/99). Main merge commit: `ffb024827fcf377a52b4d21f4cc37ff35eb98fd9`. Corrected the duplicated wording to “I realise I know only a fraction of what each person brought to it” and added a regression assertion. GitHub Actions run [#51967021276](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51967021276) passed.
+- **Merged PR #100:** [Give afternoon lane scenes the correct light](https://github.com/candy222006/the-neighbours-remaster/pull/100). Main merge commit: `c634827436ea862b6de8df37447d58492f7e9256`. Added the `afternoon-lane` background treatment and applied it to Friday's afternoon noticeboard scenes and Sunday's afternoon neighbour walk; registered it in the background type and lane location, with a regression test for all three scenes. GitHub Actions run [#51968564873](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51968564873) passed story/relationship validation, TypeScript checking and the production build.
+- No narrative beat count or authored-word metrics changed in these two PRs. No character artwork was inspected, changed, generated or integrated; the asset-upload hold remains active.
+- Sunday review covered the family outing, solo outing, stay-home route, optional neighbour visits, family group call and shared close. The scene/route graph and first-person narration checks were reviewed; this is not a full campaign accessibility certification or a complete line-by-line screenplay reconciliation.
+- **Latest main:** `c634827436ea862b6de8df37447d58492f7e9256`. Week One remains in editorial finish. Continue chronological dialogue and code-switching review, missed-encounter recovery and optional-scene pacing, then reconcile the screenplay. Do not request interim browser playtesting; Android packaging remains deferred.
+
 ## Current handoff override — 26 December 2026 (Saturday choice-pacing and voice-direction pass)
 
 - **Merged PR #98:** [Make Saturday reflection choice meaningful and sharpen Week One voices](https://github.com/candy222006/the-neighbours-remaster/pull/98). Main merge commit: `2a58d17f4058a2c41c5ba641a6e5a8fe6e714346`.
