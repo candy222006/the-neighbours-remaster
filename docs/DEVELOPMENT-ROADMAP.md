@@ -4,7 +4,11 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Week One Ananya/Devika voice touch-up)
+## Latest editorial update — 26 December 2026 (Week Two missed-introduction recovery verification)
+
+Merged PR #106 (`dc3f1b0b8ee36d3f000251c3f844c822328f0e3c`) adds executable regression coverage for the real Ananya, Meera and Devika arc selectors. With all Week One meeting flags absent, each offers a first-meeting recovery in its authored Week Two time/location window; all responses record the appropriate meeting flag and complete the introductory stage. Additional assertions confirm these recovery scenes are not offered during Week One. The test helper resolves the relative TypeScript import graph for Ananya's modular arc. GitHub Actions run #51973870997 passed on exact PR head `7b6de0e54d83dad73a2c9fd5192030bcfb3e13f2` (story/relationship validation, TypeScript and production build). Test-only change; runtime behaviour is unchanged. This verifies the three principal first-meeting recoveries, not full campaign accessibility. Continue Week One continuity/optional-scene review and screenplay reconciliation. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Week One Ananya/Devika voice touch-up)
 
 Merged PR #105 (`7f84c034a9656f5a67f837988a18f25f1bf1e942`) adds a natural Kannada-English phrase to Ananya's Friday personal-time conversation and a concise Kannada reply to Devika's Saturday watering-rota exchange. These were two identified English-only spoken scenes. Regression assertions in `tests/chapter-one-voice.test.mjs` cover both exact beats. GitHub Actions run #51973105492 passed on exact PR head `22e7a2188a2582ef143f815bb1a1c08606edc35e` (story/relationship validation, TypeScript and production build). Only dialogue and tests changed; story structure and state are unchanged. Continue chronological Week One review, optional-scene recovery/route continuity and screenplay reconciliation. Asset-upload hold and Android-packaging deferral remain in force.
 
