@@ -1,3 +1,12 @@
+## Current handoff override — 26 December 2026 (complete Amma and Nandini family-arc voice pass)
+
+- **Merged PR #104:** [Carry Amma and Nandini's Kannada-English voice through Weeks Four to Six](https://github.com/candy222006/the-neighbours-remaster/pull/104). Runtime merge commit: `76f61d778a48634b958c719dbfa20c4685f84af7`.
+- Completed the contextual Kannada-English pass across all ten existing multi-week family-call stages: Lakshmi/Amma's Weeks Two–Six walking, cooking, friendship, home-memory and personal-rhythm stages; Nandini's Weeks Two–Six course, room-project, busy-week, finished-project and next-step stages. The six new Week Four–Six phrases preserve Amma's warm, grounded register and Nandini's quick, familiar sibling voice.
+- Extended `tests/family-arcs.test.mjs` so each of the ten stages is checked for Kannada in its actual event text or a meaningful choice response. The PR changed only dialogue and regression tests; stage order, schedules, choices, flags, relationship effects, save data and progression rules are unchanged.
+- **Verification:** GitHub Actions run [#51972131620](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51972131620) passed on exact PR head `7a94aab8b243f8b7573bbd04e8714d4908407fba`: story/relationship validation, TypeScript checking and production build. Post-merge main run #51972266502 was queued when this handoff was written; refresh before claiming post-merge CI.
+- The voice guide now includes a dedicated Lakshmi/Amma direction. No artwork was inspected, modified, generated or integrated; the asset-upload hold remains active. No Android packaging or playtesting was performed.
+- **Runtime main at merge:** `76f61d778a48634b958c719dbfa20c4685f84af7`. Next, continue the Week One voice/continuity audit across neighbours and family, then complete optional-scene/missed-encounter review and screenplay reconciliation. Do not request interim browser playtesting; Android packaging remains deferred.
+
 ## Current handoff override — 26 December 2026 (Amma and Nandini family-arc voice pass)
 
 - **Merged PR #103:** [Bring Amma and Nandini's longer calls closer to their family voice](https://github.com/candy222006/the-neighbours-remaster/pull/103). Runtime merge commit: `80ab4d3613b43d8ccc709905a1d7975d246e81ad`.
