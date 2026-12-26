@@ -626,12 +626,19 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - These are source-content measurements, not measured playtime. Do not claim the 2–3 hour target is proven; the user has asked to reserve their first playthrough for the completed Android build.
 
 
+## Current handoff override — 26 December 2026 (Youth cast first-meeting coverage)
+
+- Active branch: story/youth-first-meeting-coverage.
+- Added tests/youth-first-meeting-fallbacks.test.mjs to verify Isha, Kabir, Rohan and Tara can each be introduced at their authored Shetty/Nayak household schedule with no prior relationship flags.
+- This confirms the younger friend/household cast also has scheduled first-meeting entry points rather than requiring an earlier successful encounter. The tests preserve the established arcs and add no story text.
+- User's first playthrough remains reserved for the completed Android build; no interim browser playtest. Asset hold remains active; Android packaging remains last.
+
+
 ## Current handoff override — 26 December 2026 (First-meeting flag consistency)
 
 - Active branch: story/first-meeting-flag-consistency.
 - A final first-meeting audit found the Wednesday Meera introduction did not set met-meera on the brief-reply path, and the Thursday Devika introduction did not set met-devika on either reply path. This could trigger an unnecessary Week Two first-meeting recovery even though Candy had already met them.
 - Added enterFlags on wednesday-meera-intro and thursday-devika-intro so meeting state is recorded when the introduction scene is entered, independently of the player's conversational response. Event-specific flags such as asked-meera-about-photography and returned-devika-folder remain distinct.
 - Added regression coverage in tests/chapter-one-missed-encounters.test.mjs.
-- User's first playthrough remains reserved for the completed Android build; no interim browser playtest. Asset hold active; Android packaging last.
-
 - The flag correction is intentionally independent of the chosen reply; the character is considered met once the first-introduction scene has been entered.
+- User's first playthrough remains reserved for the completed Android build; no interim browser playtest. Asset hold active; Android packaging last.
