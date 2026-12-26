@@ -260,3 +260,25 @@ test('Saraswathi shows care through practical details rather than polished maxim
     /house to become a museum|some habits arrive so gradually|People make room for what they care about|turn everything you enjoy into a job/
   );
 });
+
+
+test('Meera talks about photographs through specific moments, not polished maxims', () => {
+  assert.match(chapterOneStory['wednesday-meera-photo-eye'].text, /If I ask them to pose, they stop doing whatever caught my eye/);
+  assert.match(chapterOneStory['wednesday-meera-path-walk'].text, /I keep stopping even when the camera is in my bag/);
+  assert.match(chapterOneStory['saturday-meera-personal'].text, /mud on their hands, and nobody noticed I was taking it/);
+  assert.match(chapterOneStory['sunday-meera-photo-detail'].text, /Nobody else has to like them/);
+  assert.match(chapterOneStory['sunday-meera-photo-detail'].text, /road outside was still wet/);
+  assert.match(chapterOneStory['sunday-meera-print-detail'].text, /I'd rather ask before I hand it over/);
+
+  const revisedScenes = [
+    chapterOneStory['wednesday-meera-photo-eye'].text,
+    chapterOneStory['wednesday-meera-path-walk'].text,
+    chapterOneStory['saturday-meera-personal'].text,
+    chapterOneStory['sunday-meera-photo-detail'].text,
+    chapterOneStory['sunday-meera-print-detail'].text
+  ].join(' ');
+  assert.doesNotMatch(
+    revisedScenes,
+    /photograph can be beautiful without turning its subject into decoration|People think the camera is the part that makes you notice things|That is the picture I want to keep\. Not because it is perfect\. Because it is true|A private photograph is one I do not have to defend|A picture can mean something different to the person inside it/
+  );
+});
