@@ -54,7 +54,7 @@ test('Ananya final outcome matrix covers distance, repair, cordiality, warmth, s
   }
 });
 
-const meeraBase = ['meera-arc-1-complete', 'meera-arc-2-complete', 'meera-arc-3-complete'];
+const meeraBase = ['met-meera', 'meera-arc-1-complete', 'meera-arc-2-complete', 'meera-arc-3-complete'];
 const meeraStats = { familiarity: 2, trust: 1, chemistry: 1, affection: 0, respect: 2 };
 const meeraEnding = (flags, stats = meeraStats) =>
   meera.getMeeraArcEvent('THURSDAY', 'EVENING', 'tea', [...meeraBase, ...flags], stats);
