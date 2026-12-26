@@ -69,3 +69,10 @@ test('Ananya’s second-week arc recognises the same missed-encounter recovery f
     choice.next === 'sunday-ananya-personal' && choice.effects?.some(effect => effect.flag === 'met-ananya')
   ));
 });
+
+
+test('Sunday neighbour visits can be reached after either the family or solo lake outing', () => {
+  const destinations = chapterOneStory['sunday-lakeside'].choices.map(choice => choice.next);
+  assert.ok(destinations.includes('sunday-evening'));
+  assert.ok(destinations.includes('sunday-neighbour-walk'));
+});
