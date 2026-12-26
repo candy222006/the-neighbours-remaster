@@ -17,7 +17,7 @@ The project-wide source review and ordered execution plan is documented in [PROJ
 
 The Sunday veranda callback hub now allows multiple earned optional callbacks before the player chooses one of the three chapter-closing options. All 17 callback choices are one-shot, return to the follow-up hub, and disappear after selection; other eligible callbacks remain available. This fixes the previous behaviour where most callbacks ended the chapter immediately.
 
-PR #147, [Make neighbour-home interactions meaningful and persistent](https://github.com/candy222006/the-neighbours-remaster/pull/147), is merged as `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`. Exact-head CI #52006209128 passed all tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI #52006445087 is queued.
+PR #147, [Make neighbour-home interactions meaningful and persistent](https://github.com/candy222006/the-neighbours-remaster/pull/147), is merged as `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`. Exact-head CI #52006209128 passed all tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI #52006445087 passed.
 
 The five neighbour homes now contain 24 accessible authored hotspot outcomes with unique persistent `home-memory:` flags. Action responses appear in the room detail panel with a polite live announcement. Knocking at a front door and talking with the household grant invitation access; private family-only rooms remain inaccessible.
 
