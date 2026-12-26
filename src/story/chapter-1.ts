@@ -1582,6 +1582,7 @@ export const chapterOneStory: Story = {
   },
   "friday-garden-ananya": {
     "speaker": "Ananya",
+    "enterFlags": ["met-ananya"],
     "background": "ananya-garden",
     "effect": "breeze",
     "day": "FRIDAY",
