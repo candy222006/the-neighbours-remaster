@@ -1,6 +1,6 @@
 import type { WorldDay, WorldPeriod } from './daily-loop';
 
-type SocialCharacterId = 'ajja' | 'ajji' | 'isha-shetty' | 'kabir-shetty' | 'rohan-nayak' | 'tara-nayak';
+type SocialCharacterId = 'ajja' | 'ajji' | 'isha-shetty' | 'kabir-shetty' | 'rohan-nayak' | 'tara-nayak' | 'shankar-tea-regular' | 'basavaraj-tea-regular';
 
 const everydayLines: Record<SocialCharacterId, string[]> = {
   ajja: [
@@ -38,6 +38,18 @@ const everydayLines: Record<SocialCharacterId, string[]> = {
     'Tara talks about a campus activity she joined. She is competitive about it, but admits that the people make it worth showing up.',
     'Tara is choosing a song for practice and rejects three suggestions before laughing at how quickly she became difficult to please.',
     'Tara says the best part of group practice is when everyone finally lands the same rhythm without having to count aloud.'
+  ,
+  'shankar-tea-regular': [
+    'Shankar lowers the newspaper and says the bus route notice has finally been updated. “ಇಷ್ಟು ದಿನ ಆಯ್ತು. Better late than never,” he says, folding the page along its old crease.',
+    'Shankar remembers when the junction had fewer shops, but he is more interested in the new shelter than in telling old stories. He says the shade is useful for everyone waiting in the rain.',
+    'Shankar taps a small timetable printed in the paper. He is checking whether the Sunday service still runs early enough for the market.',
+    'Shankar listens to the argument at the next table, then quietly points out that both men are remembering different versions of the same bus route.'
+  ],
+  'basavaraj-tea-regular': [
+    'Basavaraj sets his helmet beside the bench and asks whether the road near the school is still slow. “Morning full traffic, saar. ಮಕ್ಕಳು ಎಲ್ಲರೂ ಒಂದೇ time,” he says with a tired grin.',
+    'Basavaraj says a passenger left an umbrella in his auto. He has kept it safe at the stand and is waiting for someone to recognise it.',
+    'Basavaraj checks the rain clouds before ordering another tea. He says the short trips are fine, but wet roads make every turn take longer.',
+    'Basavaraj laughs about a customer who gave him exact directions and then changed them at every corner. He says at least the fare was fair.'
   ]
 };
 
