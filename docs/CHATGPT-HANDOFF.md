@@ -1,3 +1,12 @@
+## Current handoff override — 26 December 2026 (Saturday choice-pacing and voice-direction pass)
+
+- **Merged PR #98:** [Make Saturday reflection choice meaningful and sharpen Week One voices](https://github.com/candy222006/the-neighbours-remaster/pull/98). Main merge commit: `2a58d17f4058a2c41c5ba641a6e5a8fe6e714346`.
+- The Saturday dinner setup no longer pre-answers the optional question about what Ananya, Meera and Devika contributed. The overview now stays accurate whether Candy attended or stayed home; the dedicated follow-up supplies the fuller neighbour stories only when chosen.
+- Added working, character-specific voice direction for Saraswathi, Srinivasa, Ananya, Meera, Devika, Nandini and local vendors/regulars. Added regression tests for distinct voice anchors and for the Saturday follow-up not repeating its answer in the setup.
+- **Verification:** GitHub Actions run [#51966310412](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51966310412) passed **255/255 tests**, story/relationship validation, TypeScript checking and the production build. Runtime metrics: **263 beats; 23,515 all-branch words; 5,422 shortest-route words; 10,838 longest-route words.** The separate narrative-length test reports 23,258 authored scene words and a 12,815-word longest path under its own counting method; do not mix those measures. All counts are authored content, not playtime.
+- Files changed: `src/story/chapter-1.ts`, `tests/chapter-one-missed-encounters.test.mjs`, `tests/chapter-one-voice.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, and `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`.
+- Week One remains unfinished. Continue the seven-day character/voice review, Kannada-English naturalness pass, optional-scene and missed-encounter audit, Sunday close review and full screenplay reconciliation. No artwork was inspected or changed; the asset-upload hold remains active. Do not request interim browser playtesting; Android packaging remains deferred.
+
 ## Current handoff override — 26 December 2026 (Wednesday–Saturday route-continuity pass)
 
 - **Latest main:** `6c40191c751a453cadf51088928e4854f5111f11`. **Merged PR #97:** [Keep Wednesday and Saturday reflections route-accurate](https://github.com/candy222006/the-neighbours-remaster/pull/97).
