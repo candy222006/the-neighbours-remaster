@@ -62,18 +62,18 @@ The dates below are intended anchors. During implementation, availability window
 | C2-02 | Week 2, early week; morning | Shetty home; Deepa | Planting, shade and family use | Practical need remembered |
 | C2-03 | Week 2, weekday evening | Shetty home; Kiran | Repair versus ongoing maintenance | Safe repair boundary |
 | C2-04 | Week 2, flexible evening | Grandparents' home; Ajji | A small plant exchange, not a new job | Optional plant-sharing detail |
-| C2-05 | Week 2, flexible morning | Green path; Meera | Photographing use without turning people into props | Consent / observation choice |
+| C2-05 | Week 2, flexible evening | Meera's home; Meera | Photographing use without turning people into props | Consent / observation choice |
 | C2-06 | Week 2, weekday evening | Devika's home or tea stall; Devika | Plain-language responsibilities and limits | Agreement approach |
 | C2-07 | Week 2, weekend | Shetty home; Kabir | His model town changes because he noticed a real place | Child-led callback |
 | C2-08 | Week 3, early week | Nayak home; Rohan | A second game-night plan and making room for different people | Friendship memory |
 | C2-09 | Week 3, early week | Nayak home; Tara | Rehearsal communication and collaboration | Friendship memory |
 | C2-10 | Week 3, flexible daytime | Shetty home; Isha | Testing her design at real size | Design reasoning memory |
-| C2-11 | Week 3, weekday evening | Tea stall; Devika or Meera, subject to schedule | A resident challenges the draft arrangement | Disagreement remembered without hostility |
+| C2-11 | Week 3, weekday evening | Devika's home; Devika | A resident challenges the draft arrangement | Disagreement remembered without hostility |
 | C2-12 | Week 3, Saturday afternoon | Town square; available core residents | Trial arrangement and resident discussion | Trial result |
 | C2-13 | Week 3, Sunday morning/afternoon | Existing locations; optional individual callbacks | Let the player revisit people and see independent progress | No mandatory exposition |
 | C2-14 | Week 3, Sunday evening | Town square or grandparents' veranda | Quiet chapter close | Chapter completion |
 
-The scene map is a production sequence, not a rigid checklist. C2-02 through C2-11 are optional character scenes. C2-12 and C2-14 are chapter anchors, but their text must adapt if the player did not participate earlier. If the player never visits the square, the residents still reach a modest arrangement; Candy hears about it only if he is naturally present for the closing moment.
+The scene map is a production sequence, not a rigid checklist. C2-02 through C2-11 are optional character scenes. C2-12 and C2-14 are chapter anchors, but their text must adapt if the player did not participate earlier. If the player never visits the square, the residents still reach a modest arrangement; Candy may hear about it through a short, naturally available update at home, not a fabricated attendance recap.
 
 ---
 
@@ -227,7 +227,7 @@ Ajji waters the pots. She does not ask Candy to carry them anywhere.
 
 ### C2-05 — The frame without the faces
 
-**Setting:** Green path, morning.  
+**Setting:** Meera's home, evening.  
 **Present:** Meera.  
 **Purpose:** Advance her existing photo essay through a real editorial decision.
 
@@ -391,15 +391,13 @@ She saves a new version with a different filename. The earlier draft remains in 
 
 ### C2-11 — Someone wants an exception
 
-**Setting:** A valid evening at the tea stall or another scheduled shared meeting place.  
-**Present:** Devika or Meera, depending on the final schedule integration.  
+**Setting:** Thursday evening at Devika's home, subject to the live resident schedule.  
+**Present:** Devika.  
 **Purpose:** Let a reasonable disagreement test the draft arrangement.
 
 A resident has asked whether the shared-space rota can include an exception for weeks when a household is away. Another thinks that will make the rota impossible to manage.
 
-**If Devika is present:** She separates the question of a voluntary rota from the question of responsibility for essential maintenance. "An exception is not a loophole if the arrangement was never compulsory. But the residents should be clear about what still needs doing."
-
-**If Meera is present:** She notices that the people most affected by the schedule are not necessarily the ones who speak first. She suggests asking them directly rather than deciding from the table.
+Devika separates the question of a voluntary rota from the question of responsibility for essential maintenance. "An exception is not a loophole if the arrangement was never compulsory. But the residents should be clear about what still needs doing."
 
 **Choices:**
 
@@ -465,11 +463,12 @@ The trial is not a grand success montage. One person moves the bench back slight
 - **Ajja and Ajji:** Their existing arcs continue. Use only callbacks supported by their saved flags.
 - **Lakshmi and Nandini:** Their scheduled family calls continue unchanged.
 
-These are not ten mandatory conversations. The runtime should surface only the character who is actually available at the chosen location and period.
+These are not ten mandatory conversations. The runtime should surface only the character who is actually available at the chosen location and period. The home closing uses the grandparents' established evening presence; it must not invent an ensemble gathering at the square after its scheduled residents have left.
 
 ### C2-14 — The square after the conversation
 
-**Setting:** Sunday evening, square if Candy goes there; otherwise a quiet closing at the grandparents' veranda.  
+**Setting:** Sunday evening at the grandparents' veranda, with an optional noticeboard revisit at the square.  
+**Present:** Ajja and Ajji are available at home; the player may choose whether to revisit the square before returning.  
 **Purpose:** Close the chapter without announcing that the neighbourhood has become a family.
 
 The square is quieter now. The bench is not exactly where it was last week. The noticeboard has a fresh sheet, but one corner is already curling. The path is clear enough for two people to pass without turning sideways.
