@@ -4,21 +4,25 @@
 **Current source:** `src/story/chapter-1.ts`  
 **Purpose:** Expand the playable story itself—not inflate the beat count or count mutually exclusive branches as if one player sees all of them.
 
-## Latest reproducible source audit — 27 December 2026
+## Latest reproducible source audit — 27 December 2026 (Sunday callback hub)
 
-The existing route-metrics regression test in `tests/story.test.mjs` parses the imported Chapter One story object and measures its declared transition graph. GitHub Actions run [52002868958](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52002868958) passed the full verification workflow and logged the following current-source result:
+The existing route-metrics regression test in `tests/story.test.mjs` measures the declared Chapter One transition graph. Exact-head CI [#52004587607](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52004587607) passed all 334 tests, story/relationship validation, TypeScript checking and the production build on the Sunday callback-hub change.
 
-- **263 story beats**, all 263 reachable from `arrival` through declared transitions.
-- **23,433 all-branch words**, counting beat text, all choice labels and all choice responses.
-- **5,415 words on the shortest complete route** and **10,865 words on the longest complete route**, counting beat text plus the selected choice label/response along that route.
-- **764,793,345,157,890,048,000 declared graph routes**, calculated with exact integer arithmetic.
-- The route test confirms all declared routes reach the chapter ending without loops; separate tests cover same-route callback reachability and calendar order.
+- **264 story beats**, all 264 reachable from `arrival` through declared transitions.
+- **23,654 all-branch words**, counting beat text, every choice label and every choice response.
+- **5,415 words on the shortest declared path** and **12,923 on the longest declared path**, counting beat text plus the selected choice label/response along that path.
+- **110,917,061,754,494,913,147,486,416,928,768 declared graph paths**, calculated with exact integer arithmetic.
+- The Sunday veranda hub now supports **17 one-shot optional callbacks**. The player can explore multiple callbacks, each disappears after selection, and the three chapter-closing choices remain available throughout.
 
-At 150 words per minute, the shortest and longest measured routes represent roughly 36 and 72 minutes of authored text respectively. These are reading estimates, not measured playtime. The graph-route count is mathematical, not a count of distinct meaningful player experiences. The metrics do not include optional inspection copy, exploration, travel, everyday activities, time spent considering choices or the later free-roam game.
+**Important metric limitation:** these are structural graph metrics, not a simulation of every selectable player route. The test respects `requiresNotFlag` so one-shot callbacks cannot loop forever, but it deliberately does not resolve positive `requiresFlag` eligibility. The longest declared path and graph-path count can therefore include combinations that are mutually exclusive or unavailable in a particular playthrough. Treat 12,923 as a theoretical upper bound, not a normal-route length or a playtime claim. The separate missed-encounter tests verify that contextual callbacks are reachable after their required flags are earned.
 
-**Counting distinction:** a separate legacy floor test counts scene text with a Unicode-token rule and adds every visible choice label on each visited beat; it logged 23,221 scene-text tokens and a 12,874-word conservative path floor. That is a regression floor with a different counting definition, not a competing shortest/longest route metric. The route-metrics test above is the headline comparison source. The old 142-beat/7,947-word/6,098-longest-route snapshot, 258-beat/23,302-word snapshot and screenplay's older approximate 12,144-word estimate are historical only.
+At 150 words per minute, the shortest declared path is about 36 minutes of reading and the theoretical longest path about 86 minutes. Neither is measured gameplay time. These metrics exclude optional inspection copy, exploration, travel, everyday activities, time spent considering choices and the later free-roam game.
 
-This audit resolves the old tracker/roadmap mismatch at the level of reproducible graph metrics. It does **not** complete the line-by-line dialogue, knowledge-ownership, character-voice, Kannada-English or optional-scene pacing review, and it does not prove the intended 1.5–2.5-hour player experience. A real timed playthrough remains unclaimed and is reserved for the completed Android build.
+**Separate conservative floor:** the legacy floor test uses Unicode tokenisation for scene text and counts every visible choice label at each visited beat. It logged 23,266 scene-text tokens and a 17,856-word path floor. This is a different diagnostic definition, not a competing route metric.
+
+Earlier 142-beat/7,947-word, 258-beat/23,302-word, and 263-beat/23,433-word snapshots, along with the screenplay's approximate 12,144-word estimate, are historical only. The current source/test definitions above govern future comparisons.
+
+This audit and callback fix do **not** complete the line-by-line dialogue, knowledge-ownership, character-voice, Kannada-English or optional-scene pacing review, and they do not prove the intended 1.5–2.5-hour player experience. A real timed playthrough remains unclaimed and is reserved for the completed Android build.
 
 ## Chapter-length target
 
