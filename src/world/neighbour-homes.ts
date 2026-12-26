@@ -231,9 +231,7 @@ const ananyaHome: NeighbourHome = {
           label: 'Design samples',
           description:
             'A curated set of materials and references that reveal how Ananya thinks about spaces.',
-          actions: ['look'],
-          actionResponses: { look: "The fabric, wood and colour samples show how Ananya compares texture and tone before deciding how a room should feel." },
-          storyFlag: 'home-memory:ananya-home:design-materials'
+          actions: ['look']
         },
         {
           id: 'work-desk',
