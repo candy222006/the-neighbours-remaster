@@ -4,30 +4,21 @@
 **Current source:** `src/story/chapter-1.ts`  
 **Purpose:** Expand the playable story itself—not inflate the beat count or count mutually exclusive branches as if one player sees all of them.
 
-## Measured progress
+## Latest reproducible source audit — 27 December 2026
 
-The first audit of the original 102-beat implementation found:
+The existing route-metrics regression test in `tests/story.test.mjs` parses the imported Chapter One story object and measures its declared transition graph. GitHub Actions run [52002868958](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52002868958) passed the full verification workflow and logged the following current-source result:
 
-- 4,087 words across all beat text.
-- Approximately 3,425 words on the longest single route.
-- About 23 minutes of reading on that route at 150 words per minute.
+- **263 story beats**, all 263 reachable from `arrival` through declared transitions.
+- **23,433 all-branch words**, counting beat text, all choice labels and all choice responses.
+- **5,415 words on the shortest complete route** and **10,865 words on the longest complete route**, counting beat text plus the selected choice label/response along that route.
+- **764,793,345,157,890,048,000 declared graph routes**, calculated with exact integer arithmetic.
+- The route test confirms all declared routes reach the chapter ending without loops; separate tests cover same-route callback reachability and calendar order.
 
-After the Monday–Wednesday passes:
+At 150 words per minute, the shortest and longest measured routes represent roughly 36 and 72 minutes of authored text respectively. These are reading estimates, not measured playtime. The graph-route count is mathematical, not a count of distinct meaningful player experiences. The metrics do not include optional inspection copy, exploration, travel, everyday activities, time spent considering choices or the later free-roam game.
 
-- 126 story beats.
-- 6,735 words across all beat text.
-- Approximately 5,139 words on the longest single route.
-- All 126 beats reachable from the opening.
+**Counting distinction:** a separate legacy floor test counts scene text with a Unicode-token rule and adds every visible choice label on each visited beat; it logged 23,221 scene-text tokens and a 12,874-word conservative path floor. That is a regression floor with a different counting definition, not a competing shortest/longest route metric. The route-metrics test above is the headline comparison source. The old 142-beat/7,947-word/6,098-longest-route snapshot, 258-beat/23,302-word snapshot and screenplay's older approximate 12,144-word estimate are historical only.
 
-After the Thursday–Sunday pass:
-
-- **142 story beats.**
-- **7,947 words across all beat text.**
-- **Approximately 6,098 words on the longest single route.**
-- **About 41 minutes of reading** on that route at 150 words per minute.
-- All 142 beats are reachable from the opening, with every route converging on the Sunday ending.
-
-These are automated estimates. They include narration and choice labels as well as dialogue; they do not include optional inspection text or time spent considering choices. They are not a claim that the chapter is finished or already meets its intended playtime.
+This audit resolves the old tracker/roadmap mismatch at the level of reproducible graph metrics. It does **not** complete the line-by-line dialogue, knowledge-ownership, character-voice, Kannada-English or optional-scene pacing review, and it does not prove the intended 1.5–2.5-hour player experience. A real timed playthrough remains unclaimed and is reserved for the completed Android build.
 
 ## Chapter-length target
 
@@ -143,16 +134,16 @@ The current length test is an early floor, not the final acceptance target. Befo
 
 A new production proposal is under review in [PR #41 — Plan the long-form Neighbours narrative campaign](https://github.com/candy222006/the-neighbours-remaster/pull/41), in `docs/LONGFORM-NARRATIVE-CAMPAIGN.md`. It establishes a multi-chapter direction beyond the existing seven-day Chapter One, a two-week Chapter Two concept, independent ensemble trajectories, cross-character continuity rules, honest playtime accounting and production gates. This is a proposal only; no new chapter is playable and no new canon is locked.
 
-### Measurement reconciliation required
+### Historical measurement notes
 
-This tracker still contains the earlier 142-beat / 7,947-total-word / 6,098-longest-route snapshot. The current Chapter One script separately reports approximately 23,170 authored words across branches and a 12,144-word longest route. These figures conflict and must not be blended or selectively quoted. The script's figures are the newer stated snapshot, but both need to be reproduced from the current executable scene graph and route-analysis tests before either is treated as verified. Preserve the older figures as historical context; replace the current headline metrics only after a fresh reproducible audit.
+Earlier snapshots (142 beats / 7,947 words / 6,098 longest-route words; 258 beats / 23,302 words / 10,283 longest-route words; and the screenplay's approximate 12,144-word estimate) are retained below for provenance only. They use older source states or counting definitions and must not be quoted as current metrics.
 
 ### Next work
 
-1. Recalculate Chapter One route counts from current source and reconcile this tracker with the script's measurement note.
-2. Review and reconcile open PR #26 (Ananya's six-room home) against current main; do not assume it is merged or safe to merge without inspecting the full diff and CI.
+1. Continue the seven-day line-by-line continuity and knowledge-ownership audit against current runtime.
+2. Review the open draft PR #1 only for safe environment-document material; do not treat its asset inspections or character-art notes as current approval while the upload hold is active.
 3. Complete the outstanding clean-save and migrated-save manual checks for Lakshmi/Nandini calls.
-4. Write Chapter Two as a separate script and implementation plan after the above gates; do not extend Chapter One's seven-day route.
+4. Keep Chapter Two separate from Chapter One's seven-day route and expand it against the approved 5–6-hour story-only acceptance target.
 
 ## Reproducible source audit — 26 December 2026
 
@@ -166,6 +157,6 @@ The new route-measurement test in PR #41 runs against the current `src/story/cha
 
 The route figures count only the executable story graph and the stated text fields. They exclude exploration copy, UI time, travel, time spent choosing and any optional interactions outside the chapter graph. The route count is a mathematical graph count, not a realistic number of distinct player experiences.
 
-This reproducible measurement supersedes the older 142-beat / 7,947-word / 6,098-longest-route snapshot above. It also does not reproduce the previous screenplay note's approximate 12,144-word longest route; that older estimate is retained as historical context, not a current verified figure. The current route test is the source for future comparisons unless its counting definition changes.
+This 26 December 2026 measurement (258 beats / 23,302 all-branch words / 5,486 shortest / 10,283 longest) was superseded by the 27 December 2026 audit at the top of this tracker. The 142-beat snapshot and approximate 12,144-word screenplay estimate are also historical. The current route test is the source for future comparisons unless its counting definition changes.
 
-At 150 words per minute, the longest route is about 69 minutes of reading and the shortest about 37 minutes. This is not a measured playtime. A real playthrough still needs to be timed, and Chapter One remains a first-week opening rather than the whole game.
+At 150 words per minute, the current longest measured route is about 72 minutes of reading and the shortest about 36 minutes, before pauses or exploration. This is not a measured playtime. A real playthrough still needs to be timed, and Chapter One remains a first-week opening rather than the whole game.
