@@ -1,0 +1,82 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
+
+async function loadModuleGraph(path, cache = new Map()) {
+  async function compile(moduleUrl) {
+    if (cache.has(moduleUrl.href)) return cache.get(moduleUrl.href);
+    const pending = (async () => {
+      const source = await readFile(moduleUrl, 'utf8');
+      let javascript = ts.transpileModule(source, {
+        compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+      }).outputText;
+      const imports = [...javascript.matchAll(/from\s+(['"])(\.[^'"]+)\1/g)];
+      for (const match of imports) {
+        const childUrl = new URL(match[2].endsWith('.ts') ? match[2] : match[2] + '.ts', moduleUrl);
+        const childDataUrl = await compile(childUrl);
+        javascript = javascript.replace(match[0], 'from ' + JSON.stringify(childDataUrl));
+      }
+      return 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+    })();
+    cache.set(moduleUrl.href, pending);
+    return pending;
+  }
+  return import(await compile(new URL('../' + path, import.meta.url)));
+}
+
+test('C2-14 triggers only after Sunday 28 June and only once', async () => {
+  const close = await loadModuleGraph('src/story/chapter-two-close.ts');
+  assert.equal(close.getChapterTwoCloseEvent(20, []), null);
+  const event = close.getChapterTwoCloseEvent(21, []);
+  assert.ok(event);
+  assert.equal(event.id, 'chapter-two-date-boundary-close');
+  assert.equal(event.completeFlag, 'chapter-two-complete');
+  assert.equal(event.category, 'personal');
+  assert.equal(close.getChapterTwoCloseEvent(24, ['chapter-two-complete']), null);
+});
+
+test('the close reflects the shared-space trial only when Candy completed it', async () => {
+  const close = await loadModuleGraph('src/story/chapter-two-close.ts');
+  const attended = close.getChapterTwoCloseEvent(21, ['c2-shared-space-2-complete', 'c2-trial-shade']);
+  assert.match(attended.text, /bench stayed under the tree/);
+  assert.doesNotMatch(attended.text, /I missed the conversations about the square/);
+
+  const partial = close.getChapterTwoCloseEvent(21, ['c2-shared-space-1-complete']);
+  assert.match(partial.text, /I was there for the first conversation/);
+  assert.match(partial.text, /I missed the later trial/);
+  assert.doesNotMatch(partial.text, /I saw the residents try the layout/);
+
+  const missed = close.getChapterTwoCloseEvent(21, []);
+  assert.match(missed.text, /I missed the conversations about the square/);
+  assert.doesNotMatch(missed.text, /I saw the residents try the layout/);
+});
+
+test('named personal callbacks appear only when both meeting and supporting arc flags exist', async () => {
+  const close = await loadModuleGraph('src/story/chapter-two-close.ts');
+  const noSupport = close.getChapterTwoCloseEvent(21, ['met-meera', 'met-devika', 'met-ananya']);
+  assert.doesNotMatch(noSupport.text, /Meera|Devika|Ananya/);
+
+  const supported = close.getChapterTwoCloseEvent(21, [
+    'met-meera', 'meera-arc-consent-first',
+    'met-devika', 'c2-devika-agreement-complete',
+    'met-ananya', 'ananya-arc-1-complete'
+  ]);
+  assert.match(supported.text, /Meera’s photographs/);
+  assert.match(supported.text, /Devika kept returning/);
+  assert.match(supported.text, /Ananya’s sketches/);
+});
+
+test('C2-14 is a non-NPC, no-extra-time personal journal event', async () => {
+  const close = await loadModuleGraph('src/story/chapter-two-close.ts');
+  const event = close.getChapterTwoCloseEvent(21, []);
+  assert.equal(event.choices.length, 1);
+  assert.equal(event.choices[0].flag, 'chapter-two-close-acknowledged');
+  assert.equal('speaker' in event, false);
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getChapterTwoCloseEvent\(state\.world\.dayIndex, state\.flags\)/);
+  assert.match(main, /openPersonalActivity\(chapterTwoClose, false\)/);
+  assert.match(main, /function openPersonalActivity\(event: PersonalActivityEvent, advanceTime = true\)/);
+  assert.match(main, /state\.mode === 'free-roam' && advanceTime/);
+});

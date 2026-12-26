@@ -18,11 +18,11 @@ This is the first vertical slice, not the full social simulation. Next design/im
 
 ## Chapter Two — independent resident callbacks (27 December 2026)
 
-C2-13, “What people did while you were elsewhere,” is implemented on `story/chapter-two-independent-callbacks`. Six optional one-shot callbacks (Meera, Tara, Rohan, Kabir, Deepa and Devika) are available only when the resident is scheduled `around` at the current location, Candy has met them, and no higher-priority unfinished arc is due. The window runs from Saturday evening after the shared-space trial through Sunday evening, matching actual schedules rather than forcing the full cast into one gathering. The callbacks are independent of Candy completing the trial, use only recorded choice flags for conditional details, and add no relationship progression. Exact-head CI #52026381018 passed all 391 tests, story/relationship validation, TypeScript checking and production build.
+C2-13, “What people did while you were elsewhere,” is merged to `main` in PR #166. Six optional one-shot callbacks (Meera, Tara, Rohan, Kabir, Deepa and Devika) are available only when the resident is scheduled `around` at the current location, Candy has met them, and no higher-priority unfinished arc is due. The window runs from Saturday evening after the shared-space trial through Sunday evening, matching actual schedules rather than forcing the full cast into one gathering. The callbacks are independent of Candy completing the trial, use only recorded choice flags for conditional details, and add no relationship progression. Exact-head CI #52026736281 passed all 391 tests, story/relationship validation, TypeScript checking and production build.
 
 ## Chapter Two — remaining date-boundary close
 
-C2-14 remains script-only. It should trigger when world time advances beyond Sunday 28 June 2026, use first-person narration and a journal entry, reflect the shared-space trial only if Candy actually completed it, and close the chapter without requiring an NPC schedule slot or advancing time a second time.
+C2-14 is implemented on `story/chapter-two-date-boundary-close`. It triggers after world day index 20 (Monday 29 June 2026), uses a non-NPC personal journal event, reflects the shared-space trial only when its completion flag exists, adds named callbacks only when supporting meeting/arc flags exist, and does not advance time a second time. Exact-head verification is pending.
 
 # Development Roadmap
 
@@ -81,7 +81,7 @@ PR #152, [Add daily fresh-batch stock to Kavya’s Bakery](https://github.com/ca
 
 The next public-place slice is in progress on `world/tea-stall-regulars`. It adds Shankar, a retired bus conductor, and Basavaraj, an auto-rickshaw driver, as schedule-driven supporting regulars at Old Junction tea stall. The live tea-stall panel shows who is present at the current in-game time; free-roam conversations use the existing time-cost, history and journal systems. Their dialogue is distinct and Kannada-English. This is a branch change until CI and review are complete.
 
-The project-wide source review and ordered execution plan is documented in [PROJECT-REWIND-AND-PROGRESS-PLAN.md](PROJECT-REWIND-AND-PROGRESS-PLAN.md). Chapter Two currently has C2-01/C2-12 and C2-02 through C2-08 represented in runtime; C2-09 through C2-14 remain script-only. The 5–6-hour duration is a future acceptance target, not current playtime.
+The project-wide source review and ordered execution plan is documented in [PROJECT-REWIND-AND-PROGRESS-PLAN.md](PROJECT-REWIND-AND-PROGRESS-PLAN.md). Chapter Two currently has C2-01 through C2-13 represented in runtime, with C2-14 implemented on a branch pending verification and merge. The 5–6-hour duration is a future acceptance target, not current playtime.
 
 The Sunday veranda callback hub now allows multiple earned optional callbacks before the player chooses one of the three chapter-closing options. All 17 callback choices are one-shot, return to the follow-up hub, and disappear after selection; other eligible callbacks remain available. This fixes the previous behaviour where most callbacks ended the chapter immediately.
 
@@ -388,7 +388,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 **Goal:** validate the authored experience before expanding the amount of content.
 
 - [x] Merge the long-form campaign architecture proposal (PR #41); it defines the future campaign direction without claiming later chapters are playable.
-- [~] Draft Chapter Two, “The Shape of Ordinary Days,” in `docs/CHAPTER-2-SCRIPT.md`. The two-week script remains a production draft; full runtime integration, remaining scene collisions, route tests and the date-boundary close are outstanding.
+- [~] Draft Chapter Two, “The Shape of Ordinary Days,” in `docs/CHAPTER-2-SCRIPT.md`. The two-week script remains a production draft; full route integration and remaining scene-collision audits are outstanding, while the date-boundary close is implemented on a branch pending verification.
 - [x] Audit the proposed Chapter Two scene windows against live resident schedules and current arc priority; the script records confirmed slots, collisions and recovery requirements.
 - [x] Add Kiran, Deepa, Sandeep and Kavitha to the shared character/relationship/memory registry, People directory and version-nine save normalisation (PR #44).
 - [x] Implement the first tested Chapter Two shared-space slice through the existing character-arc system (PR #135 merged; exact-head and post-merge CI passed).
