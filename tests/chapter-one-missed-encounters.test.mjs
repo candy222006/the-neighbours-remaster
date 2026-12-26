@@ -170,6 +170,10 @@ test('Saturday callback routes record the neighbour contribution for Sunday foll
 
 test('every Week One contextual callback is reachable after earning its flag on the same route', async () => {
   const progression = await loadModule('src/story/progression.ts');
+  const requiredFlags = new Set(
+    Object.values(chapterOneStory)
+      .flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresFlag).filter(Boolean))
+  );
 
   function canReachCallback(targetScene, targetFlag) {
     const stack = [{ id: 'arrival', flags: [] }];
@@ -178,11 +182,11 @@ test('every Week One contextual callback is reachable after earning its flag on 
       const current = stack.pop();
       const beat = chapterOneStory[current.id];
       assert.ok(beat, 'route points to a missing scene: ' + current.id);
-      const flags = [...new Set([...current.flags, ...(beat.enterFlags ?? [])])];
+      const flags = [...new Set([...current.flags, ...(beat.enterFlags ?? []).filter(flag => requiredFlags.has(flag))])];
       const key = current.id + '|' + flags.slice().sort().join(',');
       if (visited.has(key)) continue;
       visited.add(key);
-      if (visited.size > 50000) throw new Error('callback route audit exceeded its per-callback state budget');
+      if (visited.size > 50000) throw new Error('callback route audit exceeded its per-callback state budget: ' + targetScene + ' requires ' + targetFlag);
 
       const state = { relationships: {}, memories: {}, flags };
       const choices = progression.getAvailableChoices(beat.choices ?? [], state);
@@ -194,7 +198,7 @@ test('every Week One contextual callback is reachable after earning its flag on 
           id: choice.next,
           flags: [...new Set([
             ...flags,
-            ...(choice.effects ?? []).map(effect => effect.flag).filter(Boolean)
+            ...(choice.effects ?? []).map(effect => effect.flag).filter(flag => flag && requiredFlags.has(flag))
           ])]
         });
       }
