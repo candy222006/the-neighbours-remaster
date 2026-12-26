@@ -51,6 +51,27 @@ test('each grandparent has a distinct optional four-part story arc', () => {
   }
 });
 
+
+test('each recurring grandparent scene carries their Kannada-English family voice', () => {
+  for (const path of paths) {
+    for (const [day, period, location, flags, expectedId] of path.steps) {
+      const event = path.fn(day, period, location, flags);
+      assert.match(
+        event.text,
+        /“[^”]*[\u0C80-\u0CFF][^”]*”/,
+        path.name + ' scene ' + expectedId + ' should include Kannada in spoken dialogue'
+      );
+    }
+  }
+
+  const ajja = grandparents.getAjjaArcEvent('MONDAY', 'AFTERNOON', 'lake', []);
+  const ajji = grandparents.getAjjiArcEvent('SATURDAY', 'AFTERNOON', 'market', [
+    'ajji-arc-1-complete', 'ajji-arc-2-complete'
+  ]);
+  assert.match(ajja.text, /ಸುಮ್ಮನೆ ನಡೆಯೋಣ/);
+  assert.match(ajji.text, /ಇದು ಮಾತ್ರ ನನ್ನದು/);
+});
+
 test('grandparent story moments are available at their authored schedule locations', () => {
   for (const path of paths) {
     for (const [day, period, location] of path.steps) {
