@@ -41,7 +41,15 @@ None yet.
 
 ## Candidate / proposed assets
 
-None yet. Candidate URLs must not be treated as approval.
+These are research candidates only. None has been downloaded, auditioned, edited or approved for runtime use.
+
+| Candidate | Intended use | Licence evidence | Review still required |
+|---|---|---|---|
+| [Exterior Residential Area Ambiance — Bangalore India](https://freesound.org/people/seventhsamurai/sounds/404900/) by seventhsamurai | Possible distant residential morning bed: birds, light passing vehicles and a vendor heard at a distance. Mono, 48 kHz, about 1:51. | Freesound page identifies the recording as CC0. | Download currently requires Freesound login. Must audition for town density, vendor intelligibility, clipping, loop seam and fit with the quieter fictional town before any use. |
+| [Light rain](https://freesound.org/people/jankooiker/sounds/237935/) by jankooiker | Possible soft exterior rain layer for a small-town evening. | Freesound page identifies the recording as CC0. | Must audition, check noise/loop seam and ensure it is not too busy or geographically incongruous. |
+| [Kenney UI Audio](https://kenney.nl/assets/ui-audio) | Candidate source for restrained menu, confirm/back and toggle effects. Use sparingly and select individual files rather than importing the whole pack. | Official Kenney page lists Creative Commons CC0 and 50 audio files. | Download and audition individual files; select only cues that fit the game's understated interface. Record exact filenames and hashes before integration. |
+
+A CC0 label is a permission check, not an artistic approval. Candidate URLs must not be treated as shipped assets.
 
 ## Attribution text for game credits
 
