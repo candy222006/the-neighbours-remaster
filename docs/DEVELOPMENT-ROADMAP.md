@@ -8,7 +8,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 Merged PR #126 adds the missing `professional-respect` and `repaired-boundary` assertions to Devika's residents-agreement ending test. Her four final outcomes—`trusted-ally`, `cordial-distance`, `professional-respect` and `repaired-boundary`—are now covered by the actual arc selector. Exact PR-head CI #51986316305 passed 276 tests, story/relationship validation, TypeScript checking and production build; post-merge main CI #51986428911 was queued at last check.
 
-Open PR #127 adds table-driven final-outcome tests for Ananya's eight ending branches and Meera's five. This checks that saved choices and relationship values lead to the intended ending rather than merely verifying that each arc can reach its final scene. PR #127 is open; use its current head and CI for status.
+Open PR #127 adds table-driven final-outcome tests for every Ananya outcome condition—including both careful-distance and both cordial paths—and all five Meera endings. This checks that saved choices and relationship values lead to the intended ending rather than merely verifying that each arc can reach its final scene. PR #127 is open; use its current head and CI for status.
 
 PR #125 verifies Week Six catch-up for all five stages of both family-call arcs; PR #124 verifies integrated youth/grandparent stage reachability and fixes the Tara/Rohan Nayak-home priority collision. The wider campaign outcome and accessibility audit continues; full Weeks Two–Six accessibility is not yet certified. Asset-upload hold and Android-packaging deferral remain in force.
 
