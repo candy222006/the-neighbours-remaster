@@ -1,4 +1,19 @@
-## Current handoff override — 27 December 2026 (Chapter Two Kabir model-town scene)
+## Current handoff override — 27 December 2026 (Chapter Two Rohan game night)
+
+- **Latest merged main:** `5b1922ff8bdbefc67d0d83e6ac668316092cde3b`. PR #140, [Add Kabir's Chapter Two model-town scene and arc callbacks](https://github.com/candy222006/the-neighbours-remaster/pull/140), is merged. Exact-head CI #51998992504 and post-merge main CI #51999149919 both passed 325 tests, story/relationship validation, TypeScript and production build.
+- **Earlier Chapter Two work:** PRs #135 (shared-space), #136 (Deepa/Kiran), #137 (Ajji/callbacks), #138 (Meera) and #139 (Devika/schedule recovery) remain merged; their exact-head and post-merge CI runs passed. Original PR #48 is closed as superseded.
+- **Current branch:** `story/chapter-two-rohan-game-night`, based on verified PR #140 main. Adds `getRohanChapterTwoEvent` to `src/story/arcs/youth.ts`, registers it after the existing youth resolver, and adds conditional callbacks to the shared-square trial.
+- **C2-08 — Rohan:** optional Nayak-home scene on Monday or Thursday evenings from world week three onward, requiring `met-rohan`. It avoids the existing Sunday-evening close event and adapts to whether Rohan's first game night has happened; if not, it remains a planning conversation rather than falsely calling it a second night.
+- **Forward/reverse callbacks:** the shared-square trial reflects Rohan's open-game, own-fun or reciprocal choice only when its matching `c2-rohan-*` flag exists. If C2-08 happens before his Wednesday cafe, Friday green-path or Sunday home arc stages, those later scenes also remember the choice.
+- **Verification:** current branch tests Monday/Thursday schedule recovery, first-meeting priority, prior-arc states, three distinct outcomes, memories/relationships, later arc callbacks and integrated resolver priority. Shared-space tests cover all three Rohan callbacks. Exact-head CI is pending.
+- **Next:** implement C2-09, Tara's music-set scene, after reconciling her existing first-meeting and three-stage collaboration arc so the new scene advances the group relationship rather than repeating the same set-list disagreement.
+- **Chapter Two scope:** C2-01/C2-12, C2-02/C2-03, C2-04, C2-05, C2-06 and C2-07 are merged; C2-08 is on this branch. C2-09 onward, remaining callbacks and the date-boundary close remain unimplemented. Do not describe the full two-week chapter as playable.
+- **Week One:** PRs #131, #133 and #134 remain merged; the seven-day line-by-line editorial pass is still active.
+- Asset-upload hold remains active. Do not inspect, generate, modify or integrate user character artwork. Android packaging remains the final milestone; do not request an interim playtest.
+
+## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
+
+
 
 - **Latest merged main:** `5c941f38b7b6c7b04905019419e7b2c4d89a8451`. PR #139, [Add Devika's Chapter Two agreement and fix alternate-route presence](https://github.com/candy222006/the-neighbours-remaster/pull/139), is merged. Exact-head CI #51998303698 and post-merge main CI #51998438122 both passed 319 tests, story/relationship validation, TypeScript and production build.
 - **Earlier Chapter Two work:** PRs #135 (shared-space), #136 (Deepa/Kiran), #137 (Ajji/callbacks) and #138 (Meera) remain merged; their exact-head and post-merge CI runs passed. Original PR #48 is closed as superseded.
