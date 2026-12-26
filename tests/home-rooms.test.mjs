@@ -16,6 +16,17 @@ test('home contains four connected, named rooms with distinct authored descripti
   assert.equal(rooms.getHomeRoom('bedroom').title, 'Candy’s bedroom');
 });
 
+test('grandparents home navigation follows reciprocal connected doorways', () => {
+  for (const room of rooms.HOME_ROOMS) {
+    assert.ok(room.connections.length > 0, room.id + ' needs an exit');
+    for (const targetId of room.connections) {
+      const target = rooms.getHomeRoom(targetId);
+      assert.ok(target.connections.includes(room.id), room.id + ' -> ' + targetId + ' must be reciprocal');
+    }
+  }
+  assert.deepEqual(rooms.getHomeRoom('living-room').connections, ['kitchen', 'veranda', 'bedroom']);
+});
+
 test('every room hotspot has a unique ID, usable screen position and at least one action', () => {
   const allowedActions = new Set(['inspect', 'computer', 'phone', 'rest', 'cook', 'listen', 'sit']);
   for (const room of rooms.HOME_ROOMS) {
