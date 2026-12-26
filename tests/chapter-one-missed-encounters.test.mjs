@@ -343,3 +343,12 @@ test('Sunday Saturday-contribution callbacks describe the work Candy actually he
   assert.match(chapterOneStory['saturday-team-listen'].text, /lets the neighbour finish/i);
   assert.match(chapterOneStory['sunday-listened-ananya'].text, /let somebody else take the lead/i);
 });
+
+
+test('Sunday Meera visit choice matches the studio scene and Friday notebook labels people accurately', () => {
+  const meeraChoice = chapterOneStory['sunday-neighbour-walk'].choices.find(choice => choice.next === 'sunday-meera-personal');
+  assert.match(meeraChoice?.label ?? '', /Meera’s studio/i);
+  assert.equal(chapterOneStory['sunday-meera-personal'].background, 'meera-studio');
+  assert.match(chapterOneStory['friday-personal-notebook'].text, /people I have encountered/i);
+  assert.doesNotMatch(chapterOneStory['friday-personal-notebook'].text, /names I have learned: the shopkeeper/i);
+});

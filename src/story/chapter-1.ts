@@ -1893,7 +1893,7 @@ export const chapterOneStory: Story = {
     text: `The lane is quieter than it was on Saturday. A few gates are open, but nobody seems to be waiting for visitors. I walk without a particular destination, passing the shared corner and the houses I have started to recognise. A scooter is being washed near one gate. Somewhere a pressure cooker gives its short, impatient whistle. I could keep walking until the road reaches the main junction, or stop if I happen to see someone I know. For once, I do not feel as though I need to make the outing productive.`,
     choices: [
       { label: 'Stop by Ananya’s garden if she is outside.', next: 'sunday-ananya-personal', effects: [{ character: 'ananya', memory: 'Candy shared an unhurried Sunday moment with Ananya and her family.', flag: 'met-ananya' }] },
-      { label: 'Look for Meera near the green path.', next: 'sunday-meera-personal', effects: [{ character: 'meera', memory: 'Candy spent a quiet Sunday afternoon talking with Meera about her personal photographs.', flag: 'met-meera' }] },
+      { label: 'Take the path past Meera’s studio and see if she is around.', next: 'sunday-meera-personal', effects: [{ character: 'meera', memory: 'Candy spent a quiet Sunday afternoon talking with Meera about her personal photographs.', flag: 'met-meera' }] },
       { label: 'Stop at the tea stall; Devika sometimes takes a quiet break there.', next: 'sunday-devika-personal', effects: [{ character: 'devika', memory: 'Candy shared a quiet Sunday tea break with Devika outside their usual practical conversations.', flag: 'met-devika' }] },
       { label: 'Keep walking and enjoy the afternoon alone.', next: 'sunday-evening' },
       { label: 'Head home and join the family group call.', next: 'sunday-family-video-call', effects: [
@@ -2134,7 +2134,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'NIGHT',
     next: 'saturday-morning',
-    text: `The notebook has a few old pages at the front and a long stretch of blank paper after them. I write down the names I have learned: the shopkeeper, the tea-stall owner, Ananya, Meera, Devika. Then I cross out the list because it looks like homework. I try again, this time writing moments instead: Ajja pretending he did not ask for another coffee; Meera waiting for the light to settle; Devika checking whether the photograph had permission; Ananya laughing at the plant that refuses to cooperate. The page looks less organised, but more like the week I actually had. I close the notebook before I can turn it into a schedule.`
+    text: `The notebook has a few old pages at the front and a long stretch of blank paper after them. I write down the people I have encountered: the shopkeeper, the tea-stall owner, Ananya, Meera, Devika. Then I cross out the list because it looks like homework. I try again, this time writing moments instead: Ajja pretending he did not ask for another coffee; Meera waiting for the light to settle; Devika checking whether the photograph had permission; Ananya laughing at the plant that refuses to cooperate. The page looks less organised, but more like the week I actually had. I close the notebook before I can turn it into a schedule.`
   },
 
   'friday-personal-veranda': {
