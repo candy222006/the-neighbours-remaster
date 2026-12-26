@@ -4,7 +4,13 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest editorial update — 26 December 2026 (Monday screenplay/runtime reconciliation)
+## Latest editorial update — 26 December 2026 (seven-day screenplay crosswalk complete)
+
+Merged PRs #109–#115 now provide a scene-by-scene route crosswalk for Monday through Sunday in `docs/CHAPTER-1-SCRIPT.md`. A static reference audit checked the crosswalks against all 263 current runtime scene keys and flag definitions; no unresolved scene/flag references were found. This is documentation-reference validation, not line-by-line dialogue certification or playtesting.
+
+Current narrative metrics: 263 authored beats; 23,526 all-branch words; 5,420 shortest-route words; 10,849 longest-route words. GitHub Actions run #51979093350 passed 265 tests, story/relationship validation, TypeScript checking and production build on the exact PR #115 head; post-merge main run #51979308660 also passed. The route-level screenplay reconciliation is complete. Remaining Week One work is the line-by-line dialogue/stage-direction pass, character-specific voice and Kannada-English review, optional-scene pacing, callback/knowledge continuity, and broader campaign accessibility audit. The first player experience remains reserved for the completed Android build; no interim playtest is required. Asset-upload hold and Android-packaging deferral remain in force.
+
+## Previous editorial update — 26 December 2026 (Monday screenplay/runtime reconciliation)
 
 Open PR #115 adds an M01–M05 crosswalk in `docs/CHAPTER-1-SCRIPT.md`, checked against the current Monday runtime. It documents the expanded gate welcome, room/coffee choice, optional family-memory conversations, afternoon/evening veranda scenes and dinner close. It marks the first-pass family-photo inspection, distant Ananya cameo and Monday gathering-introduction choice as absent from runtime, and records the two Monday memory flags used by Sunday callbacks. Documentation-only; no runtime or test changes. Existing scene reachability and chronology coverage was reviewed in `tests/story.test.mjs`. PR #115 is open and awaiting CI/merge. PR #114's Tuesday crosswalk is merged; exact PR-head and post-merge main CI passed. After Monday is merged, perform a seven-day consistency pass across scene IDs, superseded choices and callback flags. Asset-upload hold and Android-packaging deferral remain in force.
 
