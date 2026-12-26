@@ -1479,7 +1479,7 @@ export const chapterOneStory: Story = {
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-team-choice",
-    "text": "Devika looks at the handwritten list. 'The plants are the easy part. Who is watering them next week?' Ananya raises a muddy glove. 'I can do Monday and Wednesday. Not every day, though.' Meera offers Friday if the light is good. Devika gives her a look. 'Watering does not require good light.' 'It helps morale,' Meera replies. A nearby resident volunteers for Tuesday. The rota fills in through small negotiations rather than one person taking charge."
+    "text": "Devika looks at the handwritten list. 'The plants are the easy part. Who is watering them next week?' Ananya raises a muddy glove. 'I can do Monday and Wednesday. Not every day, though.' Meera offers Friday if the light is good. Devika gives her a look. 'ನೀರು ಹಾಕೋಕೆ ಬೆಳಕು ಬೇಕಿಲ್ಲ.' 'It helps morale,' Meera replies. A nearby resident volunteers for Tuesday. The rota fills in through small negotiations rather than one person taking charge."
   },
   "saturday-team-choice": {
     "speaker": "Narration",
@@ -1670,7 +1670,7 @@ export const chapterOneStory: Story = {
     "day": "FRIDAY",
     "period": "MORNING",
     "next": "friday-noticeboard",
-    "text": "I ask about the drawings she mentioned on the phone. 'An old house near the bus stand. The family wants to redo the kitchen, but they want to keep the red oxide floor.' She opens the folder just enough to show a few measured lines. 'The difficult part isn't choosing tiles. It's finding out how people actually use a room. The grandmother wants the shelves lower, her son wants an open kitchen, and everyone has a different idea of where the washing machine should go.' She smiles at the page. 'If I only make it look pretty, I've done half the job.' A phone notification lights up. She glances at it, then turns the screen face down. 'My daughter has a chart due Monday. Apparently it needs more glitter. So that's the second project today.' I ask whether she ever gets a quiet hour. 'Sometimes. I have to protect it, otherwise the day fills itself.' She folds the drawings away. 'Anyway, I promised myself I'd finish the measurements before lunch. Nice talking to you, Candy. See you tomorrow, maybe.'"
+    "text": "I ask about the drawings she mentioned on the phone. 'An old house near the bus stand. The family wants to redo the kitchen, but they want to keep the red oxide floor.' She opens the folder just enough to show a few measured lines. 'The difficult part isn't choosing tiles. It's finding out how people actually use a room. The grandmother wants the shelves lower, her son wants an open kitchen, and everyone has a different idea of where the washing machine should go.' She smiles at the page. 'If I only make it look pretty, I've done half the job.' A phone notification lights up. She glances at it, then turns the screen face down. 'My daughter has a chart due Monday. Apparently it needs more glitter. So that's the second project today.' I ask whether she ever gets a quiet hour. 'Sometimes. I have to protect it, otherwise the day fills itself. ಸ್ವಲ್ಪ ಸಮಯ ನನಗಾಗಿಯೂ ಇಟ್ಟುಕೊಳ್ಳಬೇಕು.' She folds the drawings away. 'Anyway, I promised myself I'd finish the measurements before lunch. Nice talking to you, Candy. See you tomorrow, maybe.'"
   },
   'sunday-end': {
     speaker: 'Narration',
