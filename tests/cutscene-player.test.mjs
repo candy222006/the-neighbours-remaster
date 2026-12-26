@@ -61,3 +61,43 @@ test('skip is idempotent', async () => {
   const result = await playback.done;
   assert.deepEqual(result, resolveCutscene(definition));
 });
+
+test('camera timeline steps use the visual adapter before committing their final state', async () => {
+  const cameraScene = {
+    id: 'camera-scene',
+    steps: [
+      { type: 'camera', x: -2, y: 1, zoom: 1.1, durationMs: 250 },
+      { type: 'flag', value: 'camera-scene-finished' }
+    ]
+  };
+  const animated = [];
+  const playback = playCutscene(cameraScene, {
+    render: () => {},
+    animate: async step => { animated.push(step); }
+  }, EMPTY_CUTSCENE_STATE);
+  const result = await playback.done;
+  assert.equal(animated.length, 1);
+  assert.equal(animated[0].type, 'camera');
+  assert.deepEqual(result.camera, { x: -2, y: 1, zoom: 1.1 });
+  assert.ok(result.flags.includes('camera-scene-finished'));
+});
+
+test('Skip interrupts a camera animation and commits the deterministic final state', async () => {
+  const cameraScene = {
+    id: 'skippable-camera',
+    steps: [
+      { type: 'camera', x: 4, y: -1, zoom: 1.2, durationMs: 900 },
+      { type: 'flag', value: 'camera-skip-finished' }
+    ]
+  };
+  let animationStarted = false;
+  const playback = playCutscene(cameraScene, {
+    render: () => {},
+    animate: () => { animationStarted = true; return new Promise(() => {}); }
+  }, EMPTY_CUTSCENE_STATE);
+  assert.equal(animationStarted, true);
+  playback.skip();
+  const result = await playback.done;
+  assert.deepEqual(result, resolveCutscene(cameraScene));
+  assert.ok(result.flags.includes('camera-skip-finished'));
+});
