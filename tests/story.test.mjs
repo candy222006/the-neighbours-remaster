@@ -209,8 +209,8 @@ test('Devika’s residents-agreement storyline remembers practical help and resp
 test('shared character arc selector prioritises Ananya, then Meera, then Devika', async () => {
   const source = await readFile(new URL('../src/story/arcs/index.ts', import.meta.url), 'utf8');
   assert.match(source, /return getAnanyaArcEvent\(day, period, locationId, flags, relationships\.ananya, week\)/);
-  assert.match(source, /\?\? getMeeraArcEvent\(day, period, locationId, flags, relationships\.meera\)/);
-  assert.match(source, /\?\? getDevikaArcEvent\(day, period, locationId, flags, relationships\.devika\)/);
+  assert.match(source, /\\?\\? getMeeraArcEvent\\(day, period, locationId, flags, relationships\\.meera, week\\)/);
+  assert.match(source, /\\?\\? getDevikaArcEvent\\(day, period, locationId, flags, relationships\\.devika, week\\)/);
 });
 
 test('Ananya’s strained final outcome does not offer an intimate invitation', async () => {
