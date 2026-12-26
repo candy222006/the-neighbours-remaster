@@ -7,6 +7,7 @@ import { getYouthCharacterArcEvent, getIshaChapterTwoEvent, getTaraChapterTwoEve
 import { getGrandparentCharacterArcEvent, getAjjiChapterTwoEvent } from './grandparents';
 import { getSharedSpaceArcEvent } from './shared-space';
 import { getShettyHouseholdArcEvent } from './shetty-household';
+import { getChapterTwoCallbackEvent } from './chapter-two-callbacks';
 import type { CharacterArcEvent } from './types';
 
 export type CharacterRelationships = Record<CharacterKey, RelationshipStats>;
@@ -33,5 +34,6 @@ export function getCharacterArcEvent(
     ?? getGrandparentCharacterArcEvent(day, period, locationId, flags)
     ?? getAjjiChapterTwoEvent(day, period, locationId, flags, week)
     ?? getSharedSpaceArcEvent(day, period, locationId, flags, week)
-    ?? getShettyHouseholdArcEvent(day, period, locationId, flags, week);
+    ?? getShettyHouseholdArcEvent(day, period, locationId, flags, week)
+    ?? getChapterTwoCallbackEvent(day, period, locationId, flags, week);
 }
