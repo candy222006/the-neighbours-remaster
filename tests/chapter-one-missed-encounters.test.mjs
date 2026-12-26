@@ -84,3 +84,13 @@ test('the first proper Meera and Devika introductions record meeting flags regar
   assert.ok(chapterOneStory['wednesday-meera-intro'].choices.every(choice => choice.next));
   assert.ok(chapterOneStory['thursday-devika-intro'].choices.every(choice => choice.next));
 });
+
+
+test('Saturday evening reflections remain coherent whether Candy attended the gathering or stayed home', () => {
+  const home = chapterOneStory['saturday-evening-home'].text;
+  const neighbourReflection = chapterOneStory['saturday-evening-neighbours'].text;
+  assert.match(home, /Ajja and Ajji fill in the details from the morning/);
+  assert.match(home, /whether the gathering made the neighbourhood feel a little more familiar/);
+  assert.match(neighbourReflection, /what I have learned about the three neighbours this week/);
+  assert.match(neighbourReflection, /what they have told me about the gathering/);
+});
