@@ -97,7 +97,10 @@ export function getKabirArcEvent(day: WorldDay, period: WorldPeriod, locationId:
   }
   if (!has(flags, 'kabir-arc-1-complete')) {
     if (day !== 'SUNDAY' || period !== 'MORNING' || locationId !== 'shetty-home') return null;
-    const callback = has(flags, 'kabir-first-question') ? 'He remembers that I asked where the water should go.'
+    const callback = has(flags, 'c2-kabir-priority') ? 'He has kept the tree and widened the road around it after our last conversation.'
+      : has(flags, 'c2-kabir-bus') ? 'He has marked a bus stop and a tiny waiting area beside the road.'
+      : has(flags, 'c2-kabir-own-town') ? 'He moved the bridge again after deciding to test the layout his own way.'
+      : has(flags, 'kabir-first-question') ? 'He remembers that I asked where the water should go.'
       : 'He has made a little sign saying “TEST ROAD” and insists it is official.';
     return event('kabir-arc-bridge', key, 'Kabir', 'Why the bridge keeps falling', 'shetty-home', 'kabir-arc-1-complete',
       'The cardboard town is back on the floor. ' + callback + ' The bridge has fallen again, and Kabir is looking at it with the serious expression of someone who has already decided the bridge is being unreasonable. He pushes one block underneath, but the paper tilts. “It works when I hold it. It does not work when I let go.” He has a cup of water ready for the next test, though he has been told not to pour it near the carpet. “Maybe the bridge needs more tape. Or maybe the blocks are wrong.” He looks at me. “What should I check first?”',
@@ -109,7 +112,10 @@ export function getKabirArcEvent(day: WorldDay, period: WorldPeriod, locationId:
   }
   if (!has(flags, 'kabir-arc-2-complete')) {
     if (day !== 'WEDNESDAY' || period !== 'EVENING' || locationId !== 'shetty-home') return null;
-    const callback = has(flags, 'kabir-arc-balance') ? 'He has moved the block and the bridge stands without his hand.'
+    const callback = has(flags, 'c2-kabir-bus') ? 'He has added a tiny waiting area beside the bus stop hill, so the channel has to pass it carefully.'
+      : has(flags, 'c2-kabir-priority') ? 'He kept the tree and widened the road, so the channel needs a gentler turn around them.'
+      : has(flags, 'c2-kabir-own-town') ? 'He moved the bridge again to test a layout he chose himself.'
+      : has(flags, 'kabir-arc-balance') ? 'He has moved the block and the bridge stands without his hand.'
       : has(flags, 'kabir-arc-small-test') ? 'He has kept a little drawing of each test beside the model.'
       : 'He has come back to the bridge after leaving it alone for a day.';
     return event('kabir-arc-waterway', key, 'Kabir', 'The water needs a way through', 'shetty-home', 'kabir-arc-2-complete',
@@ -121,7 +127,10 @@ export function getKabirArcEvent(day: WorldDay, period: WorldPeriod, locationId:
   }
   if (!has(flags, 'kabir-arc-3-complete')) {
     if (day !== 'SATURDAY' || period !== 'EVENING' || locationId !== 'shetty-home') return null;
-    const callback = has(flags, 'kabir-arc-channel') ? 'The water follows the wider turn and reaches the blue paper pond.'
+    const callback = has(flags, 'c2-kabir-bus') ? 'The little waiting area sits beside the bus stop hill, and the water still reaches the blue paper pond.'
+      : has(flags, 'c2-kabir-priority') ? 'He has kept the tree and widened the road around it, leaving the water a clearer turn.'
+      : has(flags, 'c2-kabir-own-town') ? 'He has moved the bridge again, testing the layout he chose himself.'
+      : has(flags, 'kabir-arc-channel') ? 'The water follows the wider turn and reaches the blue paper pond.'
       : has(flags, 'kabir-arc-agency') ? 'He has moved the houses and drawn a new route around them.'
       : 'He has drawn arrows showing where the water should travel.';
     return event('kabir-arc-show-and-tell', key, 'Kabir', 'A town that knows where the rain goes', 'shetty-home', 'kabir-arc-3-complete',
@@ -245,4 +254,67 @@ export function getYouthCharacterArcEvent(day: WorldDay, period: WorldPeriod, lo
     ?? getKabirArcEvent(day, period, locationId, flags)
     ?? getTaraArcEvent(day, period, locationId, flags)
     ?? getRohanArcEvent(day, period, locationId, flags);
+}
+
+
+export function getKabirChapterTwoEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const key: YouthKey = 'kabir-shetty';
+  if (
+    week < 3 ||
+    !has(flags, 'met-kabir') ||
+    day !== 'SATURDAY' ||
+    period !== 'AFTERNOON' ||
+    locationId !== 'shetty-home' ||
+    has(flags, 'c2-kabir-bridge-complete')
+  ) return null;
+
+  const modelState = has(flags, 'kabir-arc-3-complete')
+    ? 'The model he showed at school is still on the low table. Beside it he has started a second version, and this one is still unfinished.'
+    : has(flags, 'kabir-arc-2-complete')
+      ? 'The bridge has been moved, and the waterway now bends around a small block he calls the “bus stop hill”.'
+      : has(flags, 'kabir-arc-1-complete')
+        ? 'The bridge has been moved away from the road and its supports hold more often. The waterway is still a blue pencil line around a small block he calls the “bus stop hill”.'
+        : 'The bridge has been moved away from the road, though its paper supports still need testing. The waterway is a blue pencil line around a small block he calls the “bus stop hill”.';
+
+  const earlierIdea = has(flags, 'kabir-arc-balance')
+    ? 'He has kept the bridge level since we looked at the supports.'
+    : has(flags, 'kabir-arc-small-test')
+      ? 'A little page of test drawings is tucked beside the model.'
+      : has(flags, 'kabir-arc-break')
+        ? 'He came back to the model after taking the break he chose for himself.'
+        : '';
+
+  return event(
+    'c2-kabir-bridge',
+    key,
+    'Kabir',
+    'A bridge with a different idea',
+    'shetty-home',
+    'c2-kabir-bridge-complete',
+    'Kabir has added a little paper bench beside the cardboard road. ' + modelState + ' ' + earlierIdea +
+      ' “The old bridge was too close to the road. The bus would crash into it.” He looks at the model, then at me. “I made the road wider. But now the tree has no place.” He is not upset. He is deciding whether the tree should move or whether the road should change again.',
+    [
+      {
+        label: 'Ask him which part he wants to keep most.',
+        response: '“The tree. It was here first. I can move the road around it.” He shifts the paper strip and checks that the cars still fit.',
+        effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy asked Kabir which part of his model town mattered most to him; Kabir chose to keep the tree and widen the road around it.', 'c2-kabir-priority')
+      },
+      {
+        label: 'Ask him whether the bus needs to go through the town or stop there.',
+        response: '“It needs a stop! People cannot jump off while it is moving.” He adds a tiny waiting area beside the road.',
+        effects: effect(key, { trust: 1, familiarity: 1 }, 'Candy asked Kabir how the bus should use the town; Kabir added a stop and a small waiting area.', 'c2-kabir-bus')
+      },
+      {
+        label: 'Tell him it is his town, so he gets to change the plan.',
+        response: '“I know.” He moves the bridge anyway, then checks the road again to see whether the new space works.',
+        effects: effect(key, { respect: 1, trust: 1 }, 'Candy left the model decision with Kabir, who chose to move the bridge and test the layout himself.', 'c2-kabir-own-town')
+      }
+    ]
+  );
 }
