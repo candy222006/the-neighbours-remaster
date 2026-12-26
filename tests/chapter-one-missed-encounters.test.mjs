@@ -164,3 +164,58 @@ test('Saturday callback routes record the neighbour contribution for Sunday foll
     assert.ok(sundayChoices.some(item => item.requiresFlag === route.flag), route.flag + ' should unlock its Sunday callback');
   }
 });
+
+
+test('every Week One scene and contextual callback is reachable with flags earned on the same route', async () => {
+  const progression = await loadModule('src/story/progression.ts');
+  const requiredFlags = new Set(
+    Object.values(chapterOneStory)
+      .flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresFlag).filter(Boolean))
+  );
+  const queue = [{ id: 'arrival', flags: [] }];
+  const visited = new Set();
+  const reachableScenes = new Set();
+  const reachableCallbacks = new Set();
+
+  while (queue.length) {
+    const current = queue.shift();
+    const beat = chapterOneStory[current.id];
+    assert.ok(beat, 'route points to a missing scene: ' + current.id);
+    const flags = [...new Set([
+      ...current.flags,
+      ...(beat.enterFlags ?? []).filter(flag => requiredFlags.has(flag))
+    ])].sort();
+    const stateKey = current.id + '|' + flags.join(',');
+    if (visited.has(stateKey)) continue;
+    visited.add(stateKey);
+    assert.ok(visited.size <= 100000, 'route-aware audit exceeded its state budget');
+    reachableScenes.add(current.id);
+
+    const state = { relationships: {}, memories: {}, flags };
+    const choices = progression.getAvailableChoices(beat.choices ?? [], state);
+    for (const choice of choices) {
+      if (choice.requiresFlag) reachableCallbacks.add(current.id + '|' + choice.requiresFlag);
+      const nextFlags = [...new Set([
+        ...flags,
+        ...(choice.effects ?? []).map(effect => effect.flag).filter(flag => flag && requiredFlags.has(flag))
+      ])];
+      queue.push({ id: choice.next, flags: nextFlags });
+    }
+    if (beat.next) queue.push({ id: beat.next, flags });
+  }
+
+  assert.deepEqual(
+    [...reachableScenes].sort(),
+    Object.keys(chapterOneStory).sort(),
+    'every authored scene must be reachable without bypassing contextual flag requirements'
+  );
+  for (const [id, beat] of Object.entries(chapterOneStory)) {
+    for (const choice of beat.choices ?? []) {
+      if (!choice.requiresFlag) continue;
+      assert.ok(
+        reachableCallbacks.has(id + '|' + choice.requiresFlag),
+        id + ' contains a contextual callback that cannot be reached after earning ' + choice.requiresFlag
+      );
+    }
+  }
+});
