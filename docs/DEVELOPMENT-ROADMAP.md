@@ -9,13 +9,20 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest progress update — 27 December 2026 (Chapter Two Rohan game night)
+## Project rewind — 27 December 2026
 
-Merged PR #135 implements the first two-stage shared-square thread (294 tests); PR #136 adds Deepa and Kiran's optional household scenes (301 tests); PR #137 adds Ajji's veranda scene and earned callbacks (307 tests); PR #138 adds Meera's photo-essay scene (312 tests); PR #139 adds Devika's agreement and fixes her alternate-route schedule (319 tests). Merged PR #140 adds Kabir's model-town scene and forward/reverse callbacks; exact-head CI #51998992504 and post-merge main CI #51999149919 both passed 325 tests, story/relationship validation, TypeScript and production build. Original PR #48 remains closed as superseded.
+A full source-of-truth review and ordered execution plan is maintained in [PROJECT-REWIND-AND-PROGRESS-PLAN.md](PROJECT-REWIND-AND-PROGRESS-PLAN.md). It records the verified baseline, implemented foundations, open gaps, the approved Chapter Two 5–6-hour story-only target, and milestone exit criteria.
 
-Current branch `story/chapter-two-rohan-game-night` implements C2-08 as an optional Nayak-home scene on Monday or Thursday evenings from world week three onward. It adapts to whether Rohan's first game night has happened, preserves his earlier planning choices and avoids his existing Sunday-evening arc scene. Its outcomes feed the later cafe, green-path and home stages if those are still ahead, plus the shared-square trial. Tests cover schedule recovery, first-meeting priority, prior-arc states, memories/relationships, forward/reverse callbacks and integrated resolver priority. Exact-head CI is pending.
+**Verified baseline:** main `b87e000049afd0e6e13d83e6ac668316092cde3b`; post-merge main CI #52001423231 passed. PR #141 (Rohan C2-08) is merged; exact-head CI #51999572130 passed. PR #142 (Chapter Two story-duration documentation) remains open at this audit; CI #52001551476 passed. Open PRs #26 (Ananya home) and #1 (environment register) require reconciliation, not blind merging.
 
-The two-week Chapter Two remains incomplete. C2-09 onward, the remaining optional scenes and callbacks, and the date-boundary close are still outstanding. No art or Android packaging work is included.
+**Audit findings that affect planning:**
+- Chapter One is playable and has substantial expansion, route recovery and a seven-day screenplay/runtime crosswalk, but its editorial pass remains unfinished.
+- Chapter One metric documents conflict: the roadmap's recent note says 263 beats / about 23,526 words across branches, while the narrative tracker records an older 142-beat / 7,947-word snapshot and about 6,098 words on its longest route. Recompute from current source before publishing a definitive route metric.
+- Chapter Two runtime currently covers C2-01/C2-12 and C2-02 through C2-08. C2-09 through C2-14 remain script-only. The user's approved 5–6 hours of story-only content is a future acceptance target, not current playtime.
+- The six-home directory and first-version room/home systems exist, but connected interiors and room interactions remain incomplete. NPC routines are authored availability windows, not full autonomous simulation.
+- Android delivery remains last; asset-upload hold remains active.
+
+**Next execution order:** reconcile the open documentation/home/art PRs and stale metrics; finish Chapter One continuity/editorial work; complete six homes and a shared place/room model; unify world time/schedules/persistence; deepen everyday activities and NPC autonomy; complete Chapter Two to its measured 5–6-hour story-only target; then art/audio and final Android delivery. Do not let isolated Chapter Two scene additions displace the original life-simulation priorities.
 
 ## Previous editorial update — 26 December 2026 (principal arc recovery complete)
 
