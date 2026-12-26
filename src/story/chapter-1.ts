@@ -436,8 +436,8 @@ export const chapterOneStory: Story = {
     effect: 'steam',
     text: 'ಚಹಾ ಬೇಕಾ? Sugar ಕಡಿಮೆಯಾ, ಜಾಸ್ತಿಯಾ?',
     choices: [
-      { label: '“ಹೌದು, ಒಂದು ಚಹಾ. ಸಕ್ಕರೆ ಸ್ವಲ್ಪ ಕಡಿಮೆ.”', next: 'tuesday-regulars', effects: [{ character: 'ananya', memory: 'Candy stopped at the tea stall and heard the regulars recognise his grandfather.', flag: 'visited-tea-stall' }] },
-      { label: '“ಬೇಡ, ಧನ್ಯವಾದ. ಮನೆಗೆ ಹೋಗಬೇಕು.”', next: 'tuesday-ananya' }
+      { label: '“ಹೌದು, ಒಂದು ಚಹಾ. ಸಕ್ಕರೆ ಸ್ವಲ್ಪ ಕಡಿಮೆ.”', next: 'tuesday-regulars', effects: [{ flag: 'visited-tea-stall' }] },
+      { label: '“ಬೇಡ, ಧನ್ಯವಾದ. ಮನೆಗೆ ಹೋಗಬೇಕು.”', next: 'tuesday-ananya', effects: [{ flag: 'visited-tea-stall' }] }
     ]
   },
   'tuesday-regulars': {
@@ -476,7 +476,7 @@ export const chapterOneStory: Story = {
     day: 'TUESDAY',
     period: 'MORNING',
     next: 'tuesday-homecoming',
-    text: 'The walk back feels shorter. I have a shopping list in my hand, tea in my system, and one new name to remember. This neighbourhood is beginning to look less like a place I visit and more like somewhere I might actually stay.'
+    text: 'The walk back feels shorter. I have a shopping list in my hand, a better sense of the junction, and one new name to remember. This neighbourhood is beginning to look less like a place I visit and more like somewhere I might actually stay.'
   },
   'wednesday-morning': {
     speaker: 'Saraswathi',
@@ -2353,7 +2353,7 @@ export const chapterOneStory: Story = {
 
   'tuesday-homecoming': {
     speaker: 'Saraswathi', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON',
-    text: `By the time I get back, the sun has shifted behind the house. Ajji is sorting vegetables on a wide steel plate, separating the good leaves from the ones that need trimming. She looks up when the gate clicks. “ಬಂದೆಯಾ? ಅಂಗಡಿಯಲ್ಲಿ ಎಲ್ಲ ಸಿಕ್ಕಿತಾ?” I tell her the shopkeeper remembered her usual brand and complained about the price before I had even asked. She laughs. “ಅವನು ಹಾಗೇ. Every time he says the packet has become smaller. Every time he sells it to me anyway.” Ajja calls from the veranda that the shopkeeper has been saying the same thing since before the packets became small. Ajji tells him that at least the shopkeeper notices things. I put the shopping bag on the table and help her arrange the vegetables. She asks what the town felt like on foot. I describe the tea stall, the regulars and the road that bends behind the junction. She listens without turning it into a quiz. “ಒಳ್ಳೆಯದು. Slowly learn the place. You don't have to remember every road today.”`,
+    text: `By the time I get back, the sun has shifted behind the house. Ajji is sorting vegetables on a wide steel plate, separating the good leaves from the ones that need trimming. She looks up when the gate clicks. “ಬಂದೆಯಾ? ಅಂಗಡಿಯಲ್ಲಿ ಎಲ್ಲ ಸಿಕ್ಕಿತಾ?” I tell her the shopkeeper remembered her usual brand and complained about the price before I had even asked. She laughs. “ಅವನು ಹಾಗೇ. Every time he says the packet has become smaller. Every time he sells it to me anyway.” Ajja calls from the veranda that the shopkeeper has been saying the same thing since before the packets became small. Ajji tells him that at least the shopkeeper notices things. I put the shopping bag on the table and help her arrange the vegetables. She asks what the town felt like on foot. I describe the tea stall and the road that bends behind the junction. She listens without turning it into a quiz. “ಒಳ್ಳೆಯದು. Slowly learn the place. You don't have to remember every road today.”`,
     choices: [
       { label: 'Help Ajji finish sorting the vegetables.', next: 'tuesday-homecoming-kitchen' },
       { label: 'Sit with Ajja and tell him about the tea stall.', next: 'tuesday-homecoming-veranda' }
