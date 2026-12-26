@@ -1,13 +1,13 @@
-## Current handoff override — 26 December 2026 (family arc catch-up audit)
+## Current handoff override — 26 December 2026 (character outcome audit)
 
-- **Open PR #125:** extends `tests/family-arcs.test.mjs` to prove all five Amma and Nandini arc stages remain catch-up eligible through Week Six if earlier calls were missed, and that each arc stops after all five stages are completed. Current head/CI status is on the PR.
-- **Merged PR #124:** [Verify youth and grandparent arcs through the integrated resolver](https://github.com/candy222006/the-neighbours-remaster/pull/124), merge commit `82c6c5c97ccf996c5f79269cd2c36accbf6e9fc6`. Exact PR-head CI #51985721190 and post-merge main CI #51985850782 both passed 275 tests, story/relationship validation, TypeScript checking and production build.
-- PR #124 found and fixed a real youth-arc priority collision: Rohan's first-meeting event could occupy every evening at the Nayak home and hide Tara's Friday close. The youth resolver now checks Tara before Rohan; tests verify Tara's Friday scene remains reachable while Rohan is still unmet and Rohan's first meeting remains available on Tuesday evening.
-- **Merged PR #123:** Ananya final-stage completion flag fix, merge commit `50e5cc6ac8c3a8eacb6c5a0f78555bf5fa61a957`; exact-head and post-merge CI passed 273 tests.
-- **Merged PR #122:** two Ananya/Devika resolver-priority overlap checks; exact-head and post-merge CI passed 272 tests.
+- **Open PR #126:** extends Devika's existing residents-agreement arc test to cover all four ending outcomes: `trusted-ally`, `cordial-distance`, `professional-respect` and `repaired-boundary`. The existing test covered the first two; this adds the missing professional-respect and repaired-boundary cases. Current head/CI status is on the PR.
+- **Merged PR #125:** [Verify full Week Six catch-up for Amma and Nandini arcs](https://github.com/candy222006/the-neighbours-remaster/pull/125), merge commit `fce0fa50d042d80cc75289befbedb7e9896d5dc6`. Exact PR-head CI #51986019539 and post-merge main CI #51986130381 both passed 276 tests, story/relationship validation, TypeScript checking and production build. The regression test confirms every one of Lakshmi/Amma's and Nandini's five stages can still be completed in Week Six after missing all earlier calls.
+- **Merged PR #124:** integrated youth/grandparent resolver access and Tara/Rohan priority fix, merge commit `82c6c5c97ccf996c5f79269cd2c36accbf6e9fc6`; exact-head and post-merge CI passed 275 tests. Tara's Friday close now wins the overlapping Nayak-home slot; Rohan remains available on other evenings.
+- **Merged PR #123:** Ananya final-stage completion-flag fix, merge commit `50e5cc6ac8c3a8eacb6c5a0f78555bf5fa61a957`; exact-head and post-merge CI passed 273 tests.
+- **Merged PR #122:** Ananya/Devika resolver-priority recovery tests; exact-head and post-merge CI passed 272 tests.
 - **Merged PRs #117–#121:** focused voice passes for Srinivasa, Saraswathi, Meera, Ananya and Devika; exact-head and post-merge checks passed 266–270 tests.
 - **Current narrative metrics:** 263 beats; 23,433 all-branch words; 5,415 shortest-route words; 10,865 longest-route words.
-- **Next:** finish the family catch-up test, then audit principal-character outcome matrices and any remaining missed-stage recurrence. Full Weeks Two–Six accessibility certification is still incomplete.
+- **Next:** finish the Devika outcome test, then audit Ananya and Meera outcome matrices and the remaining youth/grandparent ending branches. Full Weeks Two–Six accessibility certification is still incomplete.
 - Asset-upload hold remains active; no artwork inspected or modified. No interim playtest or Android packaging.
 
 ## Current handoff override — 26 December 2026 (Srinivasa dialogue voice pass)
