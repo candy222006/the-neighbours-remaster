@@ -373,7 +373,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-photo-eye": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
-    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'ನಾನು peopleನ್ನ pose ಮಾಡಿಸೋದಕ್ಕಿಂತ, ಅವರು ತಮ್ಮ ಕೆಲಸ ಮಾಡ್ತಿರೋದು capture ಮಾಡೋದು ಇಷ್ಟ.' She says a photograph can be beautiful without turning its subject into decoration. Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
+    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'ನಾನು peopleನ್ನ pose ಮಾಡಿಸೋದಕ್ಕಿಂತ, ಅವರು ತಮ್ಮ ಕೆಲಸ ಮಾಡ್ತಿರೋದು capture ಮಾಡೋದು ಇಷ್ಟ.' “I like getting people as they are. If I ask them to pose, they stop doing whatever caught my eye.” Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
     choices: [
       { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo' },
       { label: 'Offer to walk a little farther while she looks for another frame.', next: 'wednesday-meera-path-walk' },
@@ -1743,7 +1743,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'WEDNESDAY',
     period: 'MORNING',
-    text: `We walk only as far as the bend where the path opens towards the watercourse. Meera keeps stopping, not to take a photograph every time, but to look. “People think the camera is the part that makes you notice things. Sometimes it is the other way around. You notice something and then wish you had brought the camera.” She points out a pale line where rain has run down a compound wall, a torn leaf caught in the railing and a small reflection trembling in a puddle. None of them becomes a grand subject. “I don't want to turn every walk into work,” she says. “But I also don't want to stop seeing.” She checks the time and finally raises the camera again. “This was a useful detour. I can be late by three minutes. Four would be unprofessional.”`,
+    text: `We walk only as far as the bend where the path opens towards the watercourse. Meera keeps stopping, not to take a photograph every time, but to look. “I keep stopping even when the camera is in my bag,” she says. She points out a pale line where rain has run down a compound wall, a torn leaf caught in the railing and a small reflection trembling in a puddle. “Look at that wall. The rain has left a stripe all the way down.” She checks the time. “I don't want every walk to become work. I just keep noticing things.” She checks the time and finally raises the camera again. “This was a useful detour. I can be late by three minutes. Four would be unprofessional.”`,
     choices: [
       { label: 'Ask if she would like company on another walk sometime.', next: 'wednesday-meera-close-extra', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'Candy expressed interest in another unhurried photo walk.', flag: 'meera-photo-walk-interest' }] },
       { label: 'Thank her for showing you the path and head back.', next: 'wednesday-meera-close' }
@@ -1882,7 +1882,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: `Meera lowers the camera and checks the last frame. “I am trying not to photograph only the finished result. The useful part is usually the middle: someone carrying a bucket, a person changing their mind about where a plant should go, the moment everyone realises the soil is heavier than expected.” She shows me a frame where two residents are laughing over a crooked row of pots. “That is the picture I want to keep. Not because it is perfect. Because it is true.” She slips the camera strap back over her shoulder and joins the others.`,
+    text: `Meera lowers the camera and checks the last frame. “I am trying not to photograph only the finished result. The useful part is usually the middle: someone carrying a bucket, a person changing their mind about where a plant should go, the moment everyone realises the soil is heavier than expected.” She shows me a frame where two residents are laughing over a crooked row of pots. “I like this one. You can see the mud on their hands, and nobody noticed I was taking it.” She slips the camera strap back over her shoulder and joins the others.`,
     choices: [
       { label: 'Tell her the candid frame feels more alive.', next: 'saturday-team' },
       { label: 'Ask whether she plans to print a small set for the residents.', next: 'saturday-team' }
@@ -2284,7 +2284,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening',
-    text: `“A private photograph is one I do not have to defend,” Meera says. “I can like it because of the light, or because I remember what I was thinking when I took it. It does not need to be useful to a client.” She turns one print over and checks the date written on the back. “Sometimes I look at an old picture and remember the weather before I remember the day. That is enough.” She puts it back in the folder, not hiding it, just returning it to its place.`
+    text: `“I don't show these around much,” Meera says. “Nobody else has to like them. I remember where I was when I took them, and that's usually enough for me.” She turns one print over and checks the date written on the back. “This one was just after the rain. I remember because the road outside was still wet when I packed up.” She puts it back in the folder, not hiding it, just returning it to its place.`
   },
 
   'sunday-meera-print-detail': {
@@ -2293,7 +2293,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening',
-    text: `“I will print some of them,” Meera says. “Not all. If I print everything, the walls will become a storage system.” She has a small box of photographs she wants to give to people who appear in them, but only after asking whether they want a copy. “A picture can mean something different to the person inside it. I do not want to assume.” She closes the box and moves it away from the edge of the table. “Maybe I will start with the rain tree. It has been in half my photographs this month and has not complained once.”`
+    text: `“I will print some of them,” Meera says. “Not all. If I print everything, the walls will become a storage system.” She has a small box of photographs she wants to give to people who appear in them, but only after asking whether they want a copy. “Some people might not like the way they look in a candid photo. I'd rather ask before I hand it over.” She closes the box and moves it away from the edge of the table. “Maybe I will start with the rain tree. It has been in half my photographs this month and has not complained once.”`
   },
 
   'sunday-devika-reading-detail': {
