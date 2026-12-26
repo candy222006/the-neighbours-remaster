@@ -72,3 +72,23 @@ test('different vendor interactions keep independent return-callback markers', (
   assert.equal(visits.hasPublicPlaceReturnCallback('market-spices', 2, next), true);
   assert.equal(visits.hasPublicPlaceReturnCallback('market-produce', 3, next), false);
 });
+
+test('free-roam daily activities and map entries record visits once per in-game period', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /recordPublicPlaceActivityVisit\(result\.activity\.id\)/);
+  for (const placeId of ['provision', 'tea', 'bakery', 'pharmacy', 'market', 'cafe']) {
+    assert.match(main, new RegExp("recordPublicPlaceVisitNow\\('" + placeId + "'\\)"));
+  }
+  assert.match(main, /state\.flags\.includes\('visited-provision'\) \|\| state\.beatId === 'tuesday-shop'/);
+  assert.match(main, /function takePublicPlaceReturnCallback\(placeId: PublicPlaceId, interactionKey: string, lines: string\[\]\)/);
+});
+
+test('shopkeepers and vendors have contextual return dialogue for repeat visits', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /takePublicPlaceReturnCallback\('provision', 'provision-ravi'/);
+  assert.match(main, /takePublicPlaceReturnCallback\('market', 'market-' \+ stall\.id/);
+  assert.match(main, /takePublicPlaceReturnCallback\('bakery', 'bakery-kavya'/);
+  assert.match(main, /takePublicPlaceReturnCallback\('pharmacy', 'pharmacy-' \+ question/);
+  assert.match(main, /takePublicPlaceReturnCallback\('cafe', 'cafe-nikhil'/);
+  assert.match(main, /recordJournalEntry\('people', 'A familiar word with /);
+});
