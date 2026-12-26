@@ -671,3 +671,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Rewrote the shared reflection to combine Candy's earlier-week impressions with Ajja and Ajji's account of the morning. The same prose now works whether Candy joined the activity or stayed home.
 - Added regression coverage for both reflection scenes. No story route or relationship outcome changes.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+
+## Current handoff override — 26 December 2026 (Saturday route continuity merged)
+
+- **Merged PR #61:** https://github.com/candy222006/the-neighbours-remaster/pull/61
+- **Merge commit:** 34dbddc9591716d6ca962125049b123409505d93.
+- Fixed a shared Saturday-evening continuity problem: the stay-home branch previously flowed into narration that implied Candy had personally joined the gathering and returned with soil on his shoes.
+- The shared Saturday ending now has Candy step out briefly before dinner, so the corner and the neighbours' wrap-up can be observed from either route.
+- The family reflection now combines Candy's earlier-week impressions with Ajja and Ajji's account of the morning; it no longer assumes he attended. The neighbour-reflection choice label now matches its response.
+- Added regression checks for both attendance paths. Final PR-head verification passed run 51939018727: story/relationship validation, TypeScript and production build. Refresh post-merge main CI before claiming separate post-merge verification.
+- Continue checking branch convergence points for perspective/knowledge assumptions, then continue character-voice polish. User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
