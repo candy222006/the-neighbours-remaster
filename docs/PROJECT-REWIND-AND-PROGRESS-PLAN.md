@@ -24,10 +24,12 @@ The game is **not** a third-person 3D free-roam game, a chores checklist, a sequ
 
 ### Main and verification
 
-- Audited `main`: `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`.
-- Post-merge main CI after PR #142, run **#52002721824**, completed successfully.
+- Audited `main`: `ae27e3577f2a240da2e5c021b85ca1076efdac10`.
+- Post-merge main CI after PR #142, run **#52002721824**, passed. PR #145 exact-head CI **#52004587607** passed; post-merge main CI after PR #145, run **#52004810990**, is in progress at this handoff.
 - PR #141 (Rohan's Chapter Two scene) exact-head CI **#51999572130** passed and the change is merged.
-- PR #142, documenting the approved Chapter Two duration target, merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI **#52001551476** passed. Its approved 5–6-hour story-only requirement is now on `main`.
+- PR #142, documenting the approved Chapter Two duration target, merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI **#52001551476** and post-merge main CI **#52002721824** passed. Its approved 5–6-hour story-only requirement is on `main`.
+- PR #144 (project rewind/progress plan) merged as `fe5d58897a9651369bf94f3f6c98ba13bb4f4c80`; exact-head CI **#52003570926** and post-merge main CI **#52003785801** passed.
+- PR #145 (Sunday callback hub) merged as `ae27e3577f2a240da2e5c021b85ca1076efdac10`; exact-head CI **#52004587607** passed. Post-merge main CI **#52004810990** is still running.
 - PR #26 (Ananya enterable six-room home) was closed as superseded after confirming the current shared home registry already contains Ananya's seven-room enterable home. PR #1 (environment continuity/asset records) remains a draft for selective reconciliation; do not merge it wholesale.
 
 ### Core engine and everyday loop — first versions exist
@@ -60,7 +62,7 @@ These are implemented foundations, not proof that the complete life-simulation e
 - Optional multi-stage stories exist for Ananya, Meera, Devika, the four younger neighbours, both grandparents and immediate-family members Lakshmi and Nandini. Raghav and Arjun remain supporting family roles.
 - The first-week story is playable Monday 8 June through Sunday 14 June 2026, then transitions into free-roam from 15 June.
 - Chapter One has had a substantial expansion and a seven-day screenplay/runtime crosswalk. First-meeting recovery and multiple branch-continuity fixes have been implemented. The final editorial pass is not complete.
-- **Latest reproducible Chapter One graph metrics (27 Dec 2026):** 263 beats; all 263 graph-reachable from `arrival`; 23,433 all-branch words (beat text, all choice labels and responses); 5,415 shortest-route words; 10,865 longest-route words; and 764,793,345,157,890,048,000 declared graph routes. The existing route-metrics regression test logged these values in successful CI run #52002868958. Route lengths count the selected choice label/response on each path. A separate conservative floor test uses a different tokenizer and counts every visible label, so its 12,874 figure is not a competing route metric. Older 142/258-beat snapshots and the 23,526/5,420/10,849 roadmap note are historical, not current. These are graph/text metrics, not playtime or a full stateful playthrough audit.
+- **Latest reproducible Chapter One graph metrics (27 Dec 2026):** 264 beats; all 264 graph-reachable; 23,654 all-branch words; 5,415 shortest declared-path words; 12,923 longest declared-path words; and 110,917,061,754,494,913,147,486,416,928,768 declared graph paths. Exact-head CI #52004587607 passed. The route test respects one-shot negative flags but deliberately does not resolve positive `requiresFlag` eligibility, so the longest path and path count are structural upper bounds, not necessarily selectable player routes. The separate conservative floor is 23,266 scene-text tokens / 17,856 path words using a different tokenizer and all visible choice labels. Older metrics are historical. None of these values are measured playtime.
 - Chapter Two's script covers 15–28 June 2026 and contains a 14-scene map. Runtime implementations now cover C2-01/C2-12 (shared-space opening/trial), C2-02 Deepa, C2-03 Kiran, C2-04 Ajji, C2-05 Meera, C2-06 Devika, C2-07 Kabir and C2-08 Rohan. C2-09 through C2-14 remain script-only at this baseline, including Tara's music-set scene and the chapter's later developments/close.
 - The user has now approved keeping Chapter Two, with a firm requirement of **5–6 hours of story content on a normal playthrough, excluding everyday activities and free-roam time**. This is a future acceptance target, not current measured content. Count a real route, not mutually exclusive branches added together. No padding, repeated greetings, forced chores or idle time. A documented timed story-only playthrough is required before claiming the target is met.
 - Chapter Two remains part of the same persistent world, not a separate game mode. Its story must deepen the original life-simulation vision rather than displace it.
@@ -103,6 +105,7 @@ For story content, "complete" additionally means the central route is coherent, 
 
 **Purpose:** make the opening seven days coherent and emotionally complete before treating it as production-ready.
 
+- [x] Fix the Sunday callback hub so all 17 optional callbacks can be explored one at a time before the player chooses a chapter close.
 - [ ] Read the playable runtime route in chronological order, including clean-start, stay-home, optional encounter and alternate first-meeting routes.
 - [ ] Reconcile screenplay and runtime wording where they materially diverge; runtime source is authoritative unless a deliberate canon change is recorded.
 - [ ] Check knowledge ownership: Candy must not know events he did not witness or learn about.
