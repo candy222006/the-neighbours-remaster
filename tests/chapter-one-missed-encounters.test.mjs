@@ -230,3 +230,15 @@ test('every Week One scene and contextual callback is reachable with flags earne
     }
   }
 });
+
+
+test('Tuesday tea-stall visit is recorded whether Candy orders tea or declines it', () => {
+  const choices = chapterOneStory['tuesday-tea'].choices;
+  assert.equal(choices.length, 2);
+  for (const choice of choices) {
+    assert.ok(choice.effects?.some(effect => effect.flag === 'visited-tea-stall'));
+    assert.ok(!choice.effects?.some(effect => effect.character === 'ananya'));
+  }
+  assert.doesNotMatch(chapterOneStory['tuesday-end'].text, /tea in my system/i);
+  assert.doesNotMatch(chapterOneStory['tuesday-homecoming'].text, /the regulars/i);
+});
