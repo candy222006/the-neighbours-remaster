@@ -164,3 +164,69 @@ test('Saturday callback routes record the neighbour contribution for Sunday foll
     assert.ok(sundayChoices.some(item => item.requiresFlag === route.flag), route.flag + ' should unlock its Sunday callback');
   }
 });
+
+
+
+test('every Week One scene and contextual callback is reachable with flags earned on the same route', async () => {
+  const progression = await loadModule('src/story/progression.ts');
+  const requiredFlags = new Set(
+    Object.values(chapterOneStory)
+      .flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresFlag).filter(Boolean))
+  );
+  const reachableScenes = new Set();
+  const reachableCallbacks = new Set();
+  const maximalFlagsByScene = new Map();
+  const queue = [{ id: 'arrival', flags: [] }];
+  let cursor = 0;
+
+  const containsAll = (candidate, required) => required.every(flag => candidate.includes(flag));
+  const enqueue = (id, flags) => {
+    const beat = chapterOneStory[id];
+    assert.ok(beat, 'route points to a missing scene: ' + id);
+    const relevant = [...new Set(flags.filter(flag => requiredFlags.has(flag)))].sort();
+    const existing = maximalFlagsByScene.get(id) ?? [];
+    if (existing.some(candidate => containsAll(candidate, relevant))) return;
+    const survivors = existing.filter(candidate => !containsAll(relevant, candidate));
+    survivors.push(relevant);
+    maximalFlagsByScene.set(id, survivors);
+    queue.push({ id, flags: relevant });
+  };
+
+  enqueue('arrival', []);
+  while (cursor < queue.length) {
+    const current = queue[cursor++];
+    const beat = chapterOneStory[current.id];
+    const flags = [...new Set([
+      ...current.flags,
+      ...(beat.enterFlags ?? []).filter(flag => requiredFlags.has(flag))
+    ])].sort();
+    const state = { relationships: {}, memories: {}, flags };
+    reachableScenes.add(current.id);
+
+    const choices = progression.getAvailableChoices(beat.choices ?? [], state);
+    for (const choice of choices) {
+      if (choice.requiresFlag) reachableCallbacks.add(current.id + '|' + choice.requiresFlag);
+      const nextFlags = [
+        ...flags,
+        ...(choice.effects ?? []).map(effect => effect.flag).filter(flag => flag && requiredFlags.has(flag))
+      ];
+      enqueue(choice.next, nextFlags);
+    }
+    if (beat.next) enqueue(beat.next, flags);
+  }
+
+  assert.deepEqual(
+    [...reachableScenes].sort(),
+    Object.keys(chapterOneStory).sort(),
+    'every authored scene must be reachable without bypassing contextual flag requirements'
+  );
+  for (const [id, beat] of Object.entries(chapterOneStory)) {
+    for (const choice of beat.choices ?? []) {
+      if (!choice.requiresFlag) continue;
+      assert.ok(
+        reachableCallbacks.has(id + '|' + choice.requiresFlag),
+        id + ' contains a contextual callback that cannot be reached after earning ' + choice.requiresFlag
+      );
+    }
+  }
+});
