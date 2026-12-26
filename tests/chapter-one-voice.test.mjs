@@ -325,3 +325,22 @@ test('Devika explains her work plainly and keeps her private reading life unders
     /A sentence can look harmless until you ask who has to do what|hiding behind five technical words|give them a fair picture, not to make the choice for them|read a page and let it be a page|luxury to be a reader instead of the person expected to know what happens next|negotiate with the clock/
   );
 });
+
+test('all Chapter One narration stays inside Candy’s first-person perspective', () => {
+  const narration = Object.entries(chapterOneStory)
+    .filter(([, beat]) => beat.speaker === 'Narration');
+
+  assert.ok(narration.length > 0, 'Chapter One should contain authored first-person narration');
+  for (const [id, beat] of narration) {
+    assert.doesNotMatch(
+      beat.text,
+      /\\b(?:you|your|yours|yourself)\\b/i,
+      id + ' should not address Candy from an external second-person viewpoint'
+    );
+    assert.doesNotMatch(
+      beat.text,
+      /\\bCandy(?:'s)?\\b/i,
+      id + ' should not refer to the first-person narrator by name'
+    );
+  }
+});
