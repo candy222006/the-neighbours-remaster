@@ -9,13 +9,13 @@ This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline
 
 This document was audited against the current `main` branch on 26 December 2026. Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest progress update — 27 December 2026 (Chapter Two shared-space slice)
+## Latest progress update — 27 December 2026 (Chapter Two household scenes)
 
-Open PR #135 ports the first shared-space thread from stale PR #48 onto the current main branch. It adds two optional Saturday-afternoon stages: an opening in world week two and a reversible trial in week three. The event is registered after existing principal-neighbour, youth and grandparent arc priorities.
+Merged PR #135 adds the first two-stage shared-square thread. Its exact-head CI #51994032852 and post-merge main CI #51994191989 both passed 294 tests, story/relationship validation, TypeScript checking and production build. The stale original PR #48 is closed as superseded.
 
-The port fixes a missed-meeting continuity issue: Devika's Saturday square presence now follows the general `met-devika` flag, not only the Thursday folder-return route. Her folder detail remains conditional on that specific event. Ananya, Meera and Devika have distinct lead dialogue; the opening is neutral about whether Candy has visited the square before; Meera's later photograph callback is established in the opening; and the observer choice does not imply Candy left the conversation. Tests cover meeting recovery, presence, lead voice, stage progression, outcome effects and arc priority.
+Current branch `story/chapter-two-shetty-household` adds the next two optional Chapter Two scenes: Deepa's morning conversation about shade, plants and how children use shared space; and Kiran's Monday/Wednesday/Friday evening conversation distinguishing a loose-stone check from a professional inspection or promised repair. Both use the residents' existing real home schedules, are recoverable if missed, and preserve their independent household responsibilities. Regression tests cover schedule presence, recovery windows, first-meeting flags, choice memories, relationship effects and resolver priority. Exact-head CI is pending.
 
-Exact source/test head `a3f11b87b2825a6392175e0ff02e5ec10f8a104c` passed CI #51993840610: 294 tests, story/relationship validation, TypeScript and production build. The current PR head adds only handoff/roadmap documentation on top and is awaiting its own exact-head CI. The full two-week Chapter Two remains unimplemented; the shared-space thread is only its first playable slice. Original PR #48 is stale and must not be merged as-is.
+The two-week Chapter Two remains incomplete. C2-04 onward, the optional callbacks and date-boundary close remain to be implemented; no art or Android packaging work is included.
 
 ## Previous editorial update — 26 December 2026 (principal arc recovery complete)
 
@@ -313,7 +313,8 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [~] Draft Chapter Two, “The Shape of Ordinary Days,” in `docs/CHAPTER-2-SCRIPT.md`. The two-week script is documentation only; exact schedule windows, event collisions, runtime integration and route tests remain outstanding.
 - [x] Audit the proposed Chapter Two scene windows against live resident schedules and current arc priority; the script records confirmed slots, collisions and recovery requirements.
 - [x] Add Kiran, Deepa, Sandeep and Kavitha to the shared character/relationship/memory registry, People directory and version-nine save normalisation (PR #44).
-- [~] Implement the first tested Chapter Two shared-space slice through the existing character-arc system. Open PR #135 adds two optional Saturday-afternoon stages, lead-specific dialogue and route-aware Devika presence; exact-head CI is pending. This is not the full two-week chapter.
+- [x] Implement the first tested Chapter Two shared-space slice through the existing character-arc system (PR #135 merged; exact-head and post-merge CI passed).
+- [~] Implement optional Shetty-household scenes C2-02 (Deepa) and C2-03 (Kiran) through their real morning/evening schedule windows; current branch adds recoverable events and route/relationship tests.
 
 - [~] Week One story expansion is merged; final seven-day editorial, continuity, character-voice and route-outcome polish is active.
 - [x] Complete first-meeting recovery for Ananya, Meera and Devika: Saturday/Sunday Week One introductions remain available, and Week Two scheduled fallbacks cover a player who skips every Week One encounter. Contextual event callbacks remain conditional only when the referenced event did not happen.
