@@ -230,3 +230,25 @@ test('every Week One scene and contextual callback is reachable with flags earne
     }
   }
 });
+
+
+test('Wednesday evening only offers the Meera conversation after Candy meets her', async () => {
+  const progression = await loadModule('src/story/progression.ts');
+  const choices = chapterOneStory['wednesday-evening'].choices;
+  const meeraChoice = choices.find(choice => choice.next === 'wednesday-evening-detail');
+  assert.equal(meeraChoice?.requiresFlag, 'met-meera');
+
+  const missedState = { relationships: {}, memories: {}, flags: [] };
+  const missedChoices = progression.getAvailableChoices(choices, missedState);
+  assert.ok(!missedChoices.some(choice => choice.next === 'wednesday-evening-detail'));
+  assert.ok(missedChoices.some(choice => choice.next === 'wednesday-evening-places'));
+
+  const metState = { relationships: {}, memories: {}, flags: ['met-meera'] };
+  const metChoices = progression.getAvailableChoices(choices, metState);
+  assert.ok(metChoices.some(choice => choice.next === 'wednesday-evening-detail'));
+
+  assert.equal(chapterOneStory['wednesday-meera-missed'].next, 'wednesday-afternoon');
+  assert.match(chapterOneStory['wednesday-homecoming'].text, /woman with a camera near the flowering hedge/i);
+  assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /photographer I met there/i);
+  assert.match(chapterOneStory['wednesday-evening-places'].text, /watercourse, the path and the small square/i);
+});
