@@ -130,3 +130,15 @@ test('unknown and incorrectly categorized asset IDs are rejected', () => {
   assert.throws(() => manager.setMusic('missing'), /Unknown audio asset/);
   assert.throws(() => manager.setMusic('home-room'), /not in category music/);
 });
+
+test('desired ambience returns when a muted category is unmuted', () => {
+  const backend = makeBackend();
+  const manager = new AudioManager({ assets, backend, fadeDurationMs: 0 });
+  manager.unlockFromUserGesture();
+  manager.setAmbience(['home-room']);
+  manager.setSettings({ muted: true });
+  manager.setSettings({ muted: false });
+  assert.ok(backend.handles.length >= 2);
+  assert.equal(backend.handles.at(-1).asset.id, 'home-room');
+  assert.equal(backend.handles.at(-1).plays, 1);
+});
