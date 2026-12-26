@@ -955,3 +955,6 @@
   .choice-button{margin-top:5px;padding:9px 34px 9px 12px;font-size:clamp(12px,2vh,14px)}
   .modal-card{max-height:90vh}
 }
+
+/* Doorway transitions prevent accidental taps while a connected room is changing. */
+#home-room-layout.is-room-transitioning{pointer-events:none}
