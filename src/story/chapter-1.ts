@@ -1626,11 +1626,11 @@ export const chapterOneStory: Story = {
   },
   "thursday-devika-plain-language": {
     speaker: "Devika", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
-    text: "She considers the question for a moment. 'Usually, the difficult part isn't the law itself. It's that two people use the same ordinary word and assume it means the same thing.' She taps the folder lightly. 'A sentence can look harmless until you ask who has to do what, by when, and what happens if they don't.' She says she often rewrites a paragraph in plain language before discussing it with a client. 'If I cannot explain a clause without hiding behind five technical words, I probably haven't understood the problem well enough.' A scooter passes through the wet street, its tyres whispering over the road. Devika steps back from the edge of the awning. 'Anyway, that is enough free legal philosophy for one morning. I really should finish that document.'",
+    text: "She considers the question for a moment. 'Usually, the difficult part isn't the law itself. It's that two people use the same ordinary word and assume it means the same thing.' She taps the folder lightly. 'The trouble starts when both sides read the same line and each thinks it says something different. Then I have to ask who is meant to do what, and by when.' She says she often rewrites a paragraph in plain language before discussing it with a client. 'If I need five technical words to explain it, I go back and read the clause again.' A scooter passes through the wet street, its tyres whispering over the road. Devika steps back from the edge of the awning. 'Anyway, that is enough free legal philosophy for one morning. I really should finish that document.'",
   },
   "thursday-devika-client-pressure": {
     speaker: "Devika", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
-    text: "A brief, humourless smile crosses her face. 'Sometimes. People come to me after they have already decided what they want the document to say. They are hoping I will find a sentence that makes the decision safe.' She adjusts the folder against her side. 'If I see a risk, I have to say so. I can explain it clearly, offer another way to write the agreement, and answer every question. I cannot make someone hear it.' She does not sound bitter; more like someone who has learned where her responsibility ends. 'The work is to give them a fair picture, not to make the choice for them.' Her phone vibrates again. She glances at it, then pockets it without replying. 'That sounded more serious than I intended. The rain does that to conversations.'",
+    text: "A brief, humourless smile crosses her face. 'Sometimes. People come to me after they have already decided what they want the document to say. They are hoping I will find a sentence that makes the decision safe.' She adjusts the folder against her side. 'If I see a risk, I have to say so. I can explain it clearly, offer another way to write the agreement, and answer every question. I cannot make someone hear it.' She does not sound bitter; more like someone who has learned where her responsibility ends. 'I can tell them what might go wrong and suggest a different wording. Whether they use it is up to them.' Her phone vibrates again. She glances at it, then pockets it without replying. 'That sounded more serious than I intended. The rain does that to conversations.'",
   },
   "thursday-devika-deadline": {
     speaker: "Devika", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
@@ -2254,7 +2254,7 @@ export const chapterOneStory: Story = {
     background: 'tea-stall',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Devika turns the book so I can see the cover, then closes it around her finger to keep the page. “A novel. No contracts, no case notes, no one asking me to explain a clause.” She says she likes reading something that has no practical use at all. “I spend enough of the week looking for what a sentence commits somebody to. It is pleasant to read a page and let it be a page.” I ask whether she always reads at the tea stall. “Not always. At home, usually. But here I can stop whenever I want, and the owner does not ask why I have been sitting with one cup for forty minutes.” She takes a sip and opens the book again. The conversation ends because she returns to the page, not because either of us runs out of things to say.`,
+    text: `Devika turns the book so I can see the cover, then closes it around her finger to keep the page. “A novel. No contracts, no case notes, no one asking me to explain a clause.” She says she likes reading something that has no practical use at all. “I spend enough of the week looking for what a sentence commits somebody to. With a novel, I can just read and see where it goes. Nobody is waiting for me to explain it.” I ask whether she always reads at the tea stall. “Not always. At home, usually. But here I can stop whenever I want, and the owner does not ask why I have been sitting with one cup for forty minutes.” She takes a sip and opens the book again. The conversation ends because she returns to the page, not because either of us runs out of things to say.`,
     choices: [
       { label: 'Ask how she chooses what to read after a difficult week.', next: 'sunday-devika-reading-detail' },
       { label: 'Ask what a genuinely free day looks like for her.', next: 'sunday-devika-free-day' }
@@ -2302,7 +2302,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening',
-    text: `“I choose something that does not remind me of work,” Devika says. “If the first page contains a courtroom, I put it back.” She explains that she likes a book that gives her a different rhythm for a while. “Some weeks I want something quiet. Other weeks I want a story where everyone makes terrible decisions and I am not responsible for advising any of them.” She smiles at the page. “It is a luxury to be a reader instead of the person expected to know what happens next.”`
+    text: `“I choose something that does not remind me of work,” Devika says. “If the first page contains a courtroom, I put it back.” She explains that she likes a book that gives her a different rhythm for a while. “Some weeks I want something quiet. Other weeks I want a story where everyone makes terrible decisions and I am not responsible for advising any of them.” She smiles at the page. “I spend enough of the week answering questions. It's nice to read something where I don't have to know the answer.”`
   },
 
   'sunday-devika-free-day': {
@@ -2311,7 +2311,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening',
-    text: `“A free day is one where I do not have to negotiate with the clock,” Devika says. “I might read, walk to the market, cook something simple or do absolutely nothing useful.” She admits that she sometimes makes a list even for a day off, then deliberately ignores it. “I am not particularly spontaneous. I just like knowing that I could change my mind.” She closes the book around her finger. “That is probably enough about my ideal Sunday. If I describe it in more detail, someone will try to organise it for me.”`
+    text: `“I like waking up and not checking the time straight away,” Devika says. “I might go to the market, stay here with the book, or do absolutely nothing. Depends how I feel.” She admits that she sometimes makes a list even for a day off, then deliberately ignores it. “I am not particularly spontaneous. I just like knowing that I could change my mind.” She closes the book around her finger. “That is probably enough about my ideal Sunday. If I describe it in more detail, someone will try to organise it for me.”`
   },
 
   'friday-nandini-course-talk': {
