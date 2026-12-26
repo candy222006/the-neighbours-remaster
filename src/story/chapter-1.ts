@@ -1001,7 +1001,7 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     enterFlags: ['met-ananya', 'met-meera', 'met-devika'],
     next: 'saturday-task-choice',
-    text: 'The shared corner has become a small work site. A few residents are clearing weeds near the path while others sort saplings, gloves and bags. Someone has brought a steel flask of coffee. Nobody is wearing matching shirts or holding a microphone. A resident asks where the spare gloves went; another points towards the wall. Ananya is checking the plant labels, Meera is framing a photograph around the moving hands, and Devika is trying to keep the sign-up sheet away from the damp ground.'
+    text: 'The shared corner has become a small work site. A few residents are clearing weeds near the path while others sort saplings, gloves and bags. Someone has brought a steel flask of coffee. Nobody is wearing matching shirts or holding a microphone. A resident asks where the spare gloves went; another points towards the wall. Ananya is checking the plant labels, Meera is framing a photograph around the moving hands, and Devika is trying to keep the sign-up sheet away from the damp ground. Ananya notices me and gives a quick nod. Meera lifts one hand from behind the camera in greeting. Devika passes me the sign-up sheet and asks me to keep it away from the wet ground. The exchanges are brief, but I have a reason to speak to each of them before the morning gets busy.'
   },
   'saturday-task-choice': {
     speaker: 'Ananya',
