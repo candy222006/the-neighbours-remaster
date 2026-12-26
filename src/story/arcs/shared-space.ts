@@ -35,7 +35,7 @@ function openingText(flags: string[]): string {
       ? 'Ananya has a sketchbook open against her forearm. Three quick drawings show a wider path, a shaded bench and a noticeboard that does not block the entrance.'
       : '',
     has(flags, 'met-meera')
-      ? 'Meera is looking across the square without lifting her camera. She watches how people move between the tree and the path.'
+      ? 'Meera is looking across the square without lifting her camera. She watches how people move between the tree and the path, then photographs the empty stretch after the group moves aside.'
       : '',
     has(flags, 'met-devika')
       ? has(flags, 'returned-devika-folder')
@@ -50,7 +50,7 @@ function openingText(flags: string[]): string {
     devika: '“Before anyone treats the noticeboard or a rota as a rule, we should be clear about what residents have actually agreed to.”'
   };
 
-  return 'The square is busier than it was the first time I came through. A child is balancing a paper cup on the low wall. Someone has left a folded newspaper on the bench, and one corner of the noticeboard is lifting in the breeze. ' +
+  return 'The square is busy this afternoon. A child is balancing a paper cup on the low wall. Someone has left a folded newspaper on the bench, and one corner of the noticeboard is lifting in the breeze. ' +
     observations +
     ' The residents have different ideas about what the space needs. Nobody is arguing for the sake of it; they are describing different parts of the same place. ' +
     leadLine[lead] +
@@ -99,7 +99,7 @@ function trialText(flags: string[]): string {
     ? 'The chalk marks are still visible from the first conversation. The bench has been moved just enough to test the walking line, and nobody has fixed anything permanently.'
     : has(flags, 'c2-participation-listened')
       ? 'The residents have kept the notes from the first conversation. The practical concerns are written in the words people used, not rewritten as a design brief.'
-      : 'The residents have continued the discussion while I was elsewhere. A few small changes have been tried, and the square looks a little different from last week.';
+      : 'The residents have continued the discussion since our first conversation. A few small changes have been tried, and the square looks a little different from last week.';
 
   const observations = [
     has(flags, 'met-ananya') ? 'Ananya checks the distance between the bench and the path, then steps back to see it from the entrance.' : '',
