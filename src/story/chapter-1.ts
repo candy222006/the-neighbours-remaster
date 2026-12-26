@@ -1249,7 +1249,15 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    next: 'sunday-evening',
+    choices: [
+      { label: 'Join the family group call before dinner.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
+      { label: 'Leave the phone for another day and continue to the evening.', next: 'sunday-evening' }
+    ],
     text: 'Ajji has already taken the vegetables out, but she leaves the cutting board for me. “ಸೌತೆಕಾಯಿ ಸಣ್ಣದಾಗಿ ಕತ್ತರಿಸು. Not too thin, otherwise it disappears into the kosambari.” I ask whether Sunday lunch is always this elaborate. “Elaborate? ಇದು ಸಾಮಾನ್ಯ ಊಟ. You should see what I make when everyone comes.” She says it with a straight face, then smiles when I look at the number of bowls on the counter.\n\nWe work without needing to fill every pause. She tells me which vegetables come from the weekly market and which ones a neighbour sometimes brings from her garden. When I reach for the wrong tin, she corrects me gently. “ಇನ್ನೂ ನೆನಪಿಲ್ಲವಾ? The one with the blue lid.” I find it on the second shelf.\n\nShe asks whether I used to help at home. I admit that I mostly appeared when the food was ready. “ಅದು ಕೂಡ ಒಂದು talent,” she says. “But now you know where the coriander is.” By the time the rice is done, I know where two more things belong, and she has found a new reason to tease me about the third.'
   },
   'sunday-home-radio': {
@@ -1257,7 +1265,15 @@ export const chapterOneStory: Story = {
     background: 'veranda',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    next: 'sunday-evening',
+    choices: [
+      { label: 'Join the family group call before dinner.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
+      { label: 'Leave the phone for another day and continue to the evening.', next: 'sunday-evening' }
+    ],
     text: 'Ajja has tuned the small radio to a Sunday programme of old film songs and listener requests. The signal slips for a moment whenever a vehicle passes the lane. “ಇದಕ್ಕೆ patience ಬೇಕು,” he says, tapping the side once. “The radio, not the songs.” He lowers the volume while the presenter reads a message from someone asking for a song for their parents’ anniversary.\n\nI ask whether he listens every week. “Most weeks. Sometimes the programme is good, sometimes the advertisements are better entertainment.” He tells me he used to keep the radio on while reading the newspaper, but Ajji complained that he never heard her calling him. “ಈಗ volume ಕಡಿಮೆ ಮಾಡಿದ್ದೀನಿ. Problem solved.” From the kitchen she calls that the volume is still too high. He looks at me as if the evidence has been unfairly presented.\n\nWe listen through one song. He does not explain its history or turn it into a lesson. He simply knows the words, quietly enough that I only notice when the chorus comes around.'
   },
   'sunday-home-rest': {
@@ -1266,7 +1282,15 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    next: 'sunday-evening',
+    choices: [
+      { label: 'Join the family group call before dinner.', next: 'sunday-family-video-call', effects: [
+        { character: 'lakshmi', memory: 'Lakshmi joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'raghav', memory: 'Raghav joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'nandini', memory: 'Nandini joined the optional Sunday Week One family video call with Candy and the grandparents.' },
+        { character: 'arjun', memory: 'Arjun joined the optional Sunday Week One family video call with Candy and the grandparents.' }
+      ] },
+      { label: 'Leave the phone for another day and continue to the evening.', next: 'sunday-evening' }
+    ],
     text: 'I take the quiet room upstairs and leave the curtains partly open. The fan turns above me while the house carries on below: a cupboard closing, Ajji asking where the coriander went, Ajja answering from the veranda that he has no idea. I hear the radio for a while, then lose track of the programme.\n\nNobody comes looking for me. Later, a glass of water appears outside the door, placed there without a knock. I do not know whether Ajji left it or Ajja did. I drink it, set the glass aside, and let the afternoon pass without trying to make it useful.'
   },
   'sunday-lakeside': {
