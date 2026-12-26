@@ -333,12 +333,15 @@ test('all Chapter One narration stays inside Candy’s first-person perspective'
   assert.ok(narration.length > 0, 'Chapter One should contain authored first-person narration');
   const violations = [];
   for (const [id, beat] of narration) {
-    if (/\b(?:you|your|yours|yourself)\b/i.test(beat.text)) {
+    // Direct quotations can contain another character's words; only audit Candy's unquoted narration.
+    const unquotedNarration = beat.text.replace(/[“"][^”"]*[”"]/g, '');
+    if (/\b(?:you|your|yours|yourself)\b/i.test(unquotedNarration)) {
       violations.push(id + ': second-person address');
     }
-    if (/\bCandy(?:'s)?\b/i.test(beat.text)) {
+    if (/\bCandy(?:'s)?\b/i.test(unquotedNarration)) {
       violations.push(id + ': narrator referred to by name');
     }
   }
+  assert.match(chapterOneStory['friday-noticeboard'].text, /“If you do not have any/);
   assert.deepEqual(violations, [], 'narration must remain inside Candy’s first-person perspective');
 });
