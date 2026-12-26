@@ -8,7 +8,7 @@ import {
 
 export type CutsceneAdapter = {
   render: (state: CutsceneState) => void;
-  animate?: (step: Extract<CutsceneStep, { type: 'move' }>) => Promise<void>;
+  animate?: (step: Extract<CutsceneStep, { type: 'move' | 'camera' }>) => Promise<void>;
   cancelAnimations?: () => void;
 };
 
@@ -48,7 +48,7 @@ export function playCutscene(
       if (skipRequested) break;
       if (step.type === 'wait') {
         await wait(step.durationMs);
-      } else if (step.type === 'move' && adapter.animate) {
+      } else if ((step.type === 'move' || step.type === 'camera') && adapter.animate) {
         await Promise.race([adapter.animate(step), skipSignal]);
       }
       if (skipRequested) break;
