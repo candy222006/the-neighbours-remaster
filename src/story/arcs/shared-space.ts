@@ -126,7 +126,10 @@ function trialText(flags: string[]): string {
     has(flags, 'c2-devika-plain') ? 'The agreement is short without hiding whether contributions are voluntary or what people agree to.' : '',
     has(flags, 'c2-kabir-priority') ? 'Kabir kept the tree and widened the road around it, making room for more than one use.' : '',
     has(flags, 'c2-kabir-bus') ? 'Kabir has added a bus stop and a tiny waiting area; a route needs places to pause as well as places to pass through.' : '',
-    has(flags, 'c2-kabir-own-town') ? 'Kabir moved the bridge again because he wanted to test the layout he chose himself.' : ''
+    has(flags, 'c2-kabir-own-town') ? 'Kabir moved the bridge again because he wanted to test the layout he chose himself.' : '',
+    has(flags, 'c2-rohan-open-game') ? 'Rohan has chosen an open game that people can join or leave without stopping the evening.' : '',
+    has(flags, 'c2-rohan-own-fun') ? 'Rohan has kept a slower game he actually wants to play, not only what everyone else might like.' : '',
+    has(flags, 'c2-rohan-reciprocal') ? 'Rohan has planned something for early arrivals that still works if Candy cannot make it.' : ''
   ].filter(Boolean).join(' ');
 
   const lead = leadFor(flags) ?? 'ananya';
