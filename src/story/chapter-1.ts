@@ -388,6 +388,10 @@ export const chapterOneStory: Story = {
     speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
     text: "He listens while I describe the path and the square. “ಅಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಜಾಸ್ತಿ ಇರುತ್ತಾರೆ. Evening ಹೊತ್ತಿಗೆ ಮಕ್ಕಳು ಆಟ ಆಡ್ತಾರೆ.” I mention the photographer. “ಮೀರಾ ಇರಬೇಕು. ಅವಳು ಬೆಳಕನ್ನೇ ಹಿಂಬಾಲಿಸುತ್ತಾಳೆ,” he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. “ಅದು ಒಳ್ಳೆಯದು. ಮೊದಲ ದಿನವೇ ಎಲ್ಲವನ್ನೂ ತಿಳ್ಕೊಳ್ಳಬೇಕಿಲ್ಲ.” He returns to his newspaper, then asks whether I found the bakery. I tell him I did, though I am not sure I would recognise the entrance again. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
   },
+  "wednesday-evening-places": {
+    speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-end",
+    text: "He listens while I describe the watercourse, the path and the small square. “ಅಲ್ಲಿ ಬೆಳಗ್ಗೆ ಜನ ಜಾಸ್ತಿ ಇರುತ್ತಾರೆ. Evening ಹೊತ್ತಿಗೆ ಮಕ್ಕಳು ಆಟ ಆಡ್ತಾರೆ.” He says the green path is useful because it gives people somewhere to walk without having to go all the way to the main road. Then he asks whether I found the bakery. I tell him I did, though I am not sure I would recognise the entrance again. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
+  },
   "wednesday-evening-quiet-extra": {
     speaker: "Saraswathi", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-quiet",
     text: "'ಸರಿ, ಸ್ವಲ್ಪ ನಡೆದಾಡಿದರೆ ಸಾಕು. ಊರು ನಿಧಾನವಾಗಿ ಪರಿಚಯ ಆಗುತ್ತೆ.' She asks whether the sun was too strong and whether I remembered to carry water. When I say yes, she looks satisfied. 'ನಾಳೆ ಮಾರುಕಟ್ಟೆಗೆ ಹೋಗಬೇಕು. If you’re free, you can come with me.' She says it as an option, not an assignment, then turns to ask Ajja whether the coriander seeds have arrived."
@@ -609,8 +613,9 @@ export const chapterOneStory: Story = {
     period: 'EVENING',
     text: 'ಇವತ್ತು ಹೊರಗೆ ಹೋಗಿದ್ದೆಯಾ? ಏನಾದರೂ ಹೊಸದಾಗಿ ನೋಡಿದಿಯಾ?',
     choices: [
-      { label: 'Tell him about Meera.', next: 'wednesday-evening-detail' },
-      { label: 'Just say you explored a little.', next: 'wednesday-evening-quiet-extra' }
+      { label: 'Tell him about the photographer near the hedge.', next: 'wednesday-evening-detail', requiresFlag: 'met-meera' },
+      { label: 'Tell him about the path and square.', next: 'wednesday-evening-places' },
+      { label: 'Keep the answer general.', next: 'wednesday-evening-quiet-extra' }
     ]
   },
   'wednesday-tell-meera': {
@@ -635,7 +640,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'NIGHT',
     next: 'wednesday-homecoming',
-    text: 'By the third evening, I have a few more landmarks in my head. A quiet path, a small square, and a photographer who seems to notice details most people walk past.'
+    text: 'By the third evening, I have a few more landmarks in my head. The quiet path, the small square and the turns between them are beginning to feel less like directions and more like places.'
   },
   'thursday-morning': {
     speaker: 'Saraswathi',
@@ -2369,7 +2374,7 @@ export const chapterOneStory: Story = {
   },
   'wednesday-homecoming': {
     speaker: 'Srinivasa', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT',
-    text: `Dinner is nearly finished when Ajja asks whether I found the green path as quiet as people say. I tell him about the watercourse and the photographer I met there. Ajji looks up from serving the last of the rice. “Meera? She is always carrying that camera.” I say she seems to notice small things most people miss. Ajja nods. “She photographs the rain tree every year. Says it looks different every time.” Ajji adds that Meera once helped her take a picture of a plant that refused to flower for months. “The plant flowered the next week. I told her it was because I had threatened it.” I ask whether they know her well. “We know her as a neighbour,” Ajja says. “That is a beginning, not a complete biography.” He asks what I thought of the path itself. I tell him I liked that people used it without making a big occasion of it. “ಅದೇ ಚೆನ್ನಾಗಿದೆ. A place should be useful on an ordinary day.” The conversation moves to the weather, then to whether the back gate needs oiling. Nothing is announced as important, but I find myself listening more carefully than I expected.`,
+    text: `Dinner is nearly finished when Ajja asks whether I found the green path as quiet as people say. I tell him about the watercourse and mention the woman with a camera near the flowering hedge. Ajji looks up from serving the last of the rice. “Meera? She is always carrying that camera.” I say she seemed to be looking at details most people might walk past. Ajja nods. “She photographs the rain tree every year. Says it looks different every time.” Ajji adds that Meera once helped her take a picture of a plant that refused to flower for months. “The plant flowered the next week. I told her it was because I had threatened it.” I ask whether they know her well. “We know her as a neighbour,” Ajja says. “That is a beginning, not a complete biography.” He asks what I thought of the path itself. I tell him I liked that people used it without making a big occasion of it. “ಅದೇ ಚೆನ್ನಾಗಿದೆ. A place should be useful on an ordinary day.” The conversation moves to the weather, then to whether the back gate needs oiling. Nothing is announced as important, but I find myself listening more carefully than I expected.`,
     choices: [
       { label: 'Ask Ajji about the old path she used to walk.', next: 'wednesday-homecoming-memory' },
       { label: 'Offer to oil the back gate tomorrow.', next: 'wednesday-homecoming-gate' }
