@@ -7,6 +7,8 @@ import type { Story } from './types';
 export const chapterOneStory: Story = {
   arrival: {
     speaker: 'Narration',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'arrival',
     effect: 'breeze',
     next: 'gate',
@@ -14,12 +16,16 @@ export const chapterOneStory: Story = {
   },
   gate: {
     speaker: 'Narration',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'arrival',
     next: 'grandmother',
     text: 'Ajja and Ajji’s house appears behind its familiar compound wall. The veranda is shaded, the garden has grown thicker, and the old gate still makes the same small scraping sound when it opens. I have visited before. Staying here is different.'
   },
   grandmother: {
     speaker: 'Saraswathi',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'veranda',
     text: 'ಅಯ್ಯೋ, ಬಂದ್ಯಾ! ಬಾ ಕಣೋ, ಒಳಗೆ ಬಾ. You must be ತುಂಬಾ ಸುಸ್ತಾಗಿರಬೇಕು after that journey.',
     choices: [
@@ -29,18 +35,24 @@ export const chapterOneStory: Story = {
   },
   'warm-reply': {
     speaker: 'Candy',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'veranda',
     next: 'grandfather',
     text: 'ನಿಮ್ಮನ್ನ ನೋಡಿದ್ದು ತುಂಬಾ ಖುಷಿಯಾಯ್ತು, ಅಜ್ಜಿ. Really missed this place. I give her a quick hug.'
   },
   'tease-reply': {
     speaker: 'Candy',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'veranda',
     next: 'grandfather',
     text: 'ಅಜ್ಜಿ, ನಾನು ಬಂದೇ ಬಿಟ್ಟೆ. ಇಷ್ಟು ಟೆನ್ಷನ್ ಯಾಕೆ?'
   },
   grandfather: {
     speaker: 'Srinivasa',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'veranda',
     text: 'ಹೌದಾ, ಮಹಾರಾಯ ಬಂದಿದ್ದಾನೆ! ದೊಡ್ಡ ಮನುಷ್ಯ ಬಂದ ಹಾಗೆ ಇದೆ. How was the journey, maga?',
     choices: [
@@ -50,24 +62,32 @@ export const chapterOneStory: Story = {
   },
   'road-reply': {
     speaker: 'Srinivasa',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'living-room',
     next: 'inside',
     text: 'ರಸ್ತೆ ಚೆನ್ನಾಗಿದೆ ಈಗ. Road is better, but ಜನರ driving ಮಾತ್ರ ಇನ್ನೂ ಸುಧಾರಿಸಿಲ್ಲ. He folds his newspaper and steps aside.'
   },
   'traffic-reply': {
     speaker: 'Srinivasa',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'living-room',
     next: 'inside',
     text: 'ಅದು ಇಲ್ಲಿ ಯಾವಾಗಲೂ ಇರುತ್ತೆ. ನಿಧಾನವಾಗಿ ಹೋಗಬೇಕು ಅಷ್ಟೇ. He folds his newspaper and steps aside.'
   },
   inside: {
     speaker: 'Narration',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'living-room',
     next: 'room',
     text: 'The house smells faintly of filter coffee and the damp air that follows the monsoon. The furniture is familiar, but the small details have changed. A new calendar hangs beside the kitchen. Ajja’s reading glasses rest on the newspaper.'
   },
   room: {
     speaker: 'Saraswathi',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'living-room',
     text: 'ನಿನ್ನ room ಮೇಲ್ಗಡೆ ಇದೆ. Go freshen up, ಆಮೇಲೆ ಕಾಫಿ ಕುಡಿಯೋಣ.',
     choices: [
@@ -77,12 +97,16 @@ export const chapterOneStory: Story = {
   },
   'settle-room': {
     speaker: 'Narration',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'living-room',
     next: 'arrival-unpack',
     text: 'I leave my bag in the guest room. The bed has fresh sheets, and the desk has been moved closer to the window. Someone has made the room ready without making it feel like a hotel.'
   },
   'coffee-first': {
     speaker: 'Saraswathi',
+    day: 'MONDAY',
+    period: 'AFTERNOON',
     background: 'living-room',
     next: 'arrival-unpack',
     text: 'ಅಯ್ಯೋ, ಮೊದಲು ಕಾಫಿನಾ? ಸರಿ, ಬಾ. She laughs and reaches for the cups.'
@@ -185,6 +209,8 @@ export const chapterOneStory: Story = {
   },
   'veranda-evening': {
     speaker: 'Srinivasa',
+    day: 'MONDAY',
+    period: 'EVENING',
     background: 'veranda',
     effect: 'breeze',
     text: 'ಇಲ್ಲಿ ಕೂತ್ಕೋ. Evening ಹೊತ್ತಿಗೆ ಈ ಜಾಗ ತುಂಬಾ ಚೆನ್ನಾಗಿರುತ್ತೆ.',
@@ -196,24 +222,32 @@ export const chapterOneStory: Story = {
   },
   'town-changes': {
     speaker: 'Srinivasa',
+    day: 'MONDAY',
+    period: 'EVENING',
     background: 'veranda',
     next: 'dinner',
     text: "ಕೆಲವು ಮನೆಗಳು ಬದಲಾಗಿವೆ, ಅಂಗಡಿಗಳೂ ಹೊಸದಾಗಿವೆ. ಹಳೆಯ ಬೇಕರಿ ಮಾತ್ರ ಮುಚ್ಚಿಬಿಟ್ಟರು. Ajja tells me the new owner kept the old signboard for a few weeks before replacing it. He had complained about it at the tea stall, apparently, because one of the regulars said the sign was older than both of them. 'ಅದನ್ನ ಬಿಟ್ಟು ಬೇರೆ ಏನಾದರೂ ಕೇಳು,' he says, catching my smile. I ask whether the neighbourhood is still mostly the same people. 'Same people, different knees,' he replies. 'ಮನೆಗಳು ಬದಲಾಗುತ್ತವೆ, ಜನರು ನಿಧಾನವಾಗಿ ಬದಲಾಗುತ್ತಾರೆ. But the evening noise is almost the same.'"
   },
   neighbours: {
     speaker: 'Srinivasa',
+    day: 'MONDAY',
+    period: 'EVENING',
     background: 'veranda',
     next: 'dinner',
     text: "ಕೆಲವರು ತುಂಬಾ ವರ್ಷಗಳಿಂದ ಇಲ್ಲಿದ್ದಾರೆ. ಇನ್ನೂ ಕೆಲವರು ಹೊಸದಾಗಿ ಬಂದಿದ್ದಾರೆ. ನಿಧಾನವಾಗಿ ಪರಿಚಯ ಆಗುತ್ತೆ. He names a few houses, then stops himself before turning the whole lane into a directory. One family moved closer to their daughter's school; another house is being renovated room by room. 'ಮುಂದಿನ ಮನೆ ಯಾರದ್ದು ಅಂತ ತಿಳ್ಕೊಂಡರೆ ಸಾಕಾಗಲ್ಲ. ಅವರು ಯಾವಾಗ ಹೊರಗೆ ಬರುತ್ತಾರೆ, ಯಾವಾಗ ಕೆಲಸಕ್ಕೆ ಹೋಗುತ್ತಾರೆ, ಅದನ್ನೂ ನಿಧಾನವಾಗಿ ಗೊತ್ತಾಗುತ್ತೆ.' He says the best way to know a neighbourhood is to let it become ordinary. I ask whether he knows everyone. He looks at me over his glasses. 'ನನಗೆ ಗೊತ್ತಿಲ್ಲ ಅಂತ ಹೇಳಿದ್ರೆ ನಾಳೆ ಎಲ್ಲರೂ ಬೇಸರ ಮಾಡ್ಕೊಳ್ತಾರೆ.'"
   },
   'quiet-evening': {
     speaker: 'Narration',
+    day: 'MONDAY',
+    period: 'EVENING',
     background: 'veranda',
     next: 'dinner',
     text: "We sit without saying much. A scooter passes, a gate clicks shut farther down the lane, and the evening settles around the house. Ajja turns a page of the newspaper but does not seem to be reading. From the kitchen, Ajji asks whether we want the fan on. He says no, then changes his mind when the air goes still. I watch a small moth circle the veranda light. There is something reassuring about being allowed to sit without performing interest or inventing conversation. After a while he points out a bird settling in the rain tree. 'ನಾಳೆ ಬೆಳಗ್ಗೆ ಇದಕ್ಕಿಂತ ಜಾಸ್ತಿ ಸದ್ದು ಮಾಡುತ್ತೆ,' he says. I believe him."
   },
   dinner: {
     speaker: 'Saraswathi',
+    day: 'MONDAY',
+    period: 'NIGHT',
     background: 'living-room',
     text: 'ಇನ್ನೂ ಸ್ವಲ್ಪ ತಗೋ. ಇಷ್ಟು ಕಡಿಮೆ ತಿಂದರೆ ಹೇಗೆ? You barely touched the sambar!',
     choices: [
@@ -223,18 +257,24 @@ export const chapterOneStory: Story = {
   },
   'dinner-full': {
     speaker: 'Srinivasa',
+    day: 'MONDAY',
+    period: 'NIGHT',
     background: 'living-room',
     next: 'day-end',
     text: "ಅವಳ ಜೊತೆ ವಾದ ಮಾಡಬೇಡ. ಕೊನೆಗೆ ಇನ್ನೂ ಜಾಸ್ತಿ ಹಾಕ್ತಾಳೆ. I tell him I can hear that. Ajji pretends not to notice us talking about her and asks whether the sambar needs more salt. Ajja says it is perfect; she says he says that about everything. The argument lasts exactly long enough for her to add one more spoon to his plate. 'ನೋಡು,' he says quietly. I laugh, and Ajji catches us both. 'ಏನದು? ಇಬ್ಬರೂ ಸೇರಿ ಏನು planning ಮಾಡ್ತಿದ್ದೀರಾ?' Neither of us answers quickly enough."
   },
   'dinner-more': {
     speaker: 'Saraswathi',
+    day: 'MONDAY',
+    period: 'NIGHT',
     background: 'living-room',
     next: 'day-end',
     text: "ಹೀಗೆ ಹೇಳಬೇಕು! ಇನ್ನೊಂದು ಸ್ವಲ್ಪ. She serves a little more, then sits down at last. The conversation drifts to the rain, the price of vegetables and a small leak near the back step that Ajja says he has already fixed. Ajji disagrees with the word fixed. 'ನೀವು ಒಂದು ಬಟ್ಟೆ ಕಟ್ಟಿದ್ರೆ repair ಆಯ್ತಾ?' He says it is holding perfectly well. She gives me a look as if asking me to judge. I stay diplomatically quiet. 'ಸರಿ, ನೀನು ಹೊಸದಾಗಿ ಬಂದಿದ್ದೀಯ. ಇನ್ನೂ ನಮ್ಮ ಜಗಳಕ್ಕೆ judge ಆಗಬೇಡ,' she says, smiling."
   },
   'day-end': {
     speaker: 'Narration',
+    day: 'MONDAY',
+    period: 'NIGHT',
     background: 'living-room',
     next: 'tuesday-breakfast',
     text: "The house settles slowly. A tap runs somewhere near the back. A television murmurs behind a closed door. I know this house from visits, but waking up here every day might feel different. Before going upstairs, Ajji checks whether I have kept my phone charger near the bed and reminds me where the extra towel is. Ajja turns off the veranda light, then turns it back on because he has forgotten his newspaper. From the landing I hear them exchange a few quiet words in Kannada about tomorrow's breakfast. The sounds are small and familiar, and I realise I have not once checked how late it is."
@@ -350,12 +390,16 @@ export const chapterOneStory: Story = {
   },
   'tuesday-later': {
     speaker: 'Saraswathi',
+    day: 'TUESDAY',
+    period: 'LATE',
     background: 'living-room',
     next: 'tuesday-lane',
     text: 'ಸರಿ, ಆತುರ ಏನಿಲ್ಲ. ಹೊರಗೆ ಹೋಗುವಾಗ ಹೇಳು. A little later, I decide to stretch my legs and take the list anyway.'
   },
   'tuesday-lane': {
     speaker: 'Narration',
+    day: 'TUESDAY',
+    period: 'LATE',
     background: 'morning-lane',
     effect: 'breeze',
     next: 'tuesday-shop',
@@ -363,6 +407,8 @@ export const chapterOneStory: Story = {
   },
   'tuesday-shop': {
     speaker: 'Shopkeeper',
+    day: 'TUESDAY',
+    period: 'LATE',
     background: 'shop',
     text: 'ಓಹೋ, ರಾವ್ ಅವರ ಮೊಮ್ಮಗನಾ? ಚಿಕ್ಕವನಿದ್ದಾಗ biscuit ಡಬ್ಬಿಗಳನ್ನೇ ನೋಡ್ತಿದ್ದೆ! Still the same, ah?',
     choices: [
@@ -372,12 +418,16 @@ export const chapterOneStory: Story = {
   },
   'tuesday-shop-chat': {
     speaker: 'Candy',
+    day: 'TUESDAY',
+    period: 'LATE',
     background: 'shop',
     next: 'tuesday-shop-followup',
     text: 'ನನಗೆ ಅಂಗಡಿ ಅಷ್ಟು ನೆನಪಿಲ್ಲ. ಆದರೆ ಬಿಸ್ಕತ್ ಮಾತ್ರ ಖಂಡಿತ ನೆನಪಿರುತ್ತೆ. The shopkeeper laughs and points down the junction. “ಚಹಾ ಅಂಗಡಿ ಅಲ್ಲೇ ಇದೆ. ಕೆಟ್ಲಿ ಸದ್ದು ಕೇಳಿಸುತ್ತೆ.”'
   },
   'tuesday-tea': {
     speaker: 'Tea-stall owner',
+    day: 'TUESDAY',
+    period: 'LATE',
     background: 'tea-stall',
     effect: 'steam',
     text: 'ಚಹಾ ಬೇಕಾ? Sugar ಕಡಿಮೆಯಾ, ಜಾಸ್ತಿಯಾ?',
@@ -388,6 +438,8 @@ export const chapterOneStory: Story = {
   },
   'tuesday-regulars': {
     speaker: 'Regular 1',
+    day: 'TUESDAY',
+    period: 'LATE',
     background: 'tea-stall',
     effect: 'steam',
     next: 'tuesday-regulars-chat',
@@ -395,6 +447,8 @@ export const chapterOneStory: Story = {
   },
   'tuesday-ananya': {
     speaker: 'Ananya',
+    day: 'TUESDAY',
+    period: 'LATE',
     background: 'ananya-garden',
     effect: 'breeze',
     text: 'ಹಾಯ್! ನೀನು Srinivasa uncle ಅವರ ಮೊಮ್ಮಗ ಅಲ್ವಾ? I’m Ananya. ನಿನ್ನ ಹೆಸರು?',
@@ -405,6 +459,8 @@ export const chapterOneStory: Story = {
   },
   'tuesday-ananya-bye': {
     speaker: 'Ananya',
+    day: 'TUESDAY',
+    period: 'LATE',
     background: 'ananya-garden',
     next: 'tuesday-ananya-task',
     text: 'ಚೆನ್ನಾಗಿದೆ. ಆರಾಮಾಗಿ ಹೊಂದಿಕೊಳ್ಳು. Take your time, okay? ಈಗ ಸ್ವಲ್ಪ ಕೆಲಸ ಇದೆ, ಮತ್ತೆ ಸಿಗೋಣ. She shifts the parcel in her arms and gives me a friendly smile. No long introduction, no awkward attempt to keep me there.'
