@@ -1,4 +1,8 @@
 import './style.css';
+import { AudioManager } from './audio/audio-manager';
+import { UiSoundPlayer, type UiSound } from './audio/ui-sounds';
+import { ProceduralAmbiencePlayer, resolveHomeAmbienceScene, resolveLocationAmbienceScene } from './audio/procedural-ambience';
+import { DEFAULT_AUDIO_SETTINGS, normalizeAudioSettings, type AudioSettings } from './audio/audio-settings';
 import { animateSceneEntrance } from './animation/scene-motion';
 import { EMPTY_CUTSCENE_STATE } from './animation/cutscene';
 import { playCutscene } from './animation/cutscene-player';
@@ -148,7 +152,16 @@ app.innerHTML = `
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
-    <div class="modal" id="settings-modal" hidden><div class="modal-card settings-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><label>Text speed <select id="text-speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option><option value="instant">Instant</option></select></label><label class="settings-checkbox"><input type="checkbox" id="skip-read-text" checked> Skip text I've already read</label><div class="settings-slot-note" id="settings-slot-note">ACTIVE SAVE · SLOT 1</div><p class="small-note">Autosave records story choices, activities and completed dialogue. Settings apply to every save slot.</p><p class="small-note">When enabled, previously read passages without choices advance automatically. Choice scenes and endings still wait for you.</p></div></div>
+    <div class="modal" id="settings-modal" hidden><div class="modal-card settings-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><label>Text speed <select id="text-speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option><option value="instant">Instant</option></select></label><label class="settings-checkbox"><input type="checkbox" id="skip-read-text" checked> Skip text I've already read</label>
+      <section class="audio-settings" aria-labelledby="audio-settings-title">
+        <div class="audio-settings-heading"><h3 id="audio-settings-title">Sound</h3><label class="settings-checkbox audio-mute"><input type="checkbox" id="audio-muted"> Mute all audio</label></div>
+        <label class="settings-checkbox"><input type="checkbox" id="audio-ui-sounds" checked> Interface sounds</label><p class="small-note">Small, offline interface sounds. Music and neighbourhood ambience will be added separately.</p>
+        <label for="audio-master">Overall volume <output id="audio-master-value" for="audio-master">80%</output></label><input class="audio-range" type="range" id="audio-master" min="0" max="100" step="5" value="80">
+        <label for="audio-music">Music <output id="audio-music-value" for="audio-music">55%</output></label><input class="audio-range" type="range" id="audio-music" min="0" max="100" step="5" value="55">
+        <label for="audio-ambience">Environment <output id="audio-ambience-value" for="audio-ambience">65%</output></label><input class="audio-range" type="range" id="audio-ambience" min="0" max="100" step="5" value="65">
+        <label for="audio-effects">Interactions &amp; effects <output id="audio-effects-value" for="audio-effects">75%</output></label><input class="audio-range" type="range" id="audio-effects" min="0" max="100" step="5" value="75">
+      </section>
+      <div class="settings-slot-note" id="settings-slot-note">ACTIVE SAVE · SLOT 1</div><p class="small-note">Autosave records story choices, activities and completed dialogue. Settings apply to every save slot.</p><p class="small-note">When enabled, previously read passages without choices advance automatically. Choice scenes and endings still wait for you.</p></div></div>
     <div class="modal world-calendar-modal" id="calendar-modal" hidden><section class="modal-card world-calendar-card" role="dialog" aria-modal="true" aria-labelledby="calendar-month-title"><header><div><span class="map-eyebrow">THE TOWN · CALENDAR & WEATHER</span><h2 id="calendar-month-title"></h2></div><button data-close="calendar-modal" aria-label="Close calendar">×</button></header><div class="calendar-toolbar"><button id="calendar-prev" type="button" aria-label="Previous month">←</button><span id="calendar-current-date"></span><button id="calendar-next" type="button" aria-label="Next month">→</button></div><div class="calendar-weekdays"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div><div id="calendar-grid" class="calendar-grid"></div><div id="calendar-day-detail" class="calendar-day-detail"></div><div id="calendar-upcoming" class="calendar-upcoming"></div></section></div>
     <div class="modal journal-modal" id="journal-modal" hidden><section class="modal-card journal-card" role="dialog" aria-modal="true" aria-labelledby="journal-title"><header><div><span class="map-eyebrow">CANDY · PRIVATE NOTES</span><h2 id="journal-title">Journal</h2></div><button data-close="journal-modal" aria-label="Close journal">×</button></header><div class="journal-toolbar"><span id="journal-count">0 ENTRIES</span><select id="journal-filter" aria-label="Filter journal entries"><option value="all">All entries</option><option value="story">Story</option><option value="people">People</option><option value="personal">Personal</option><option value="activity">Activities</option><option value="festival">Festivals</option></select></div><div id="journal-entry-list" class="journal-entry-list"></div></section></div>
     <div class="modal save-slots-modal" id="save-slots-modal" hidden><div class="modal-card save-slots-card" role="dialog" aria-modal="true" aria-labelledby="save-slots-title"><header><div><span class="map-eyebrow">LOCAL SAVES · FIVE SLOTS</span><h2 id="save-slots-title">Save slots</h2></div><button data-close="save-slots-modal" aria-label="Close save slots">×</button></header><p id="save-slots-note" class="small-note">Choose a saved story to continue.</p><div id="save-slot-list" class="save-slot-list"></div><footer class="save-slots-footer"><span id="save-slots-active">ACTIVE SLOT · SLOT 1</span><button type="button" data-close="save-slots-modal">CLOSE</button></footer></div></div>
@@ -169,6 +182,10 @@ let pendingOverwriteSlot: string | null = null;
 let textScale = 1;
 let textSpeed: TextSpeed = 'normal';
 let skipReadText = true;
+let audioSettings: AudioSettings = { ...DEFAULT_AUDIO_SETTINGS };
+const audioManager = new AudioManager({ assets: [], settings: audioSettings });
+const uiSoundPlayer = new UiSoundPlayer();
+const ambiencePlayer = new ProceduralAmbiencePlayer();
 let isTyping = false;
 let typingTimer: number | null = null;
 let autoSkipTimer: number | null = null;
@@ -1455,20 +1472,25 @@ function loadUserSettings(): void {
       if ([1, 1.12, 1.24].includes(Number(candidate.textScale))) textScale = Number(candidate.textScale);
       if (['slow', 'normal', 'fast', 'instant'].includes(String(candidate.textSpeed))) textSpeed = candidate.textSpeed as TextSpeed;
       skipReadText = candidate.skipReadText !== false;
+      audioSettings = normalizeAudioSettings(candidate.audio);
     }
   } catch {
     textScale = 1;
     textSpeed = 'normal';
     skipReadText = true;
+    audioSettings = { ...DEFAULT_AUDIO_SETTINGS };
   }
   $<HTMLSelectElement>('#text-size').value = String(textScale);
   $<HTMLSelectElement>('#text-speed').value = textSpeed;
   $<HTMLInputElement>('#skip-read-text').checked = skipReadText;
+  syncAudioSettingsControls();
+  audioManager.setSettings(audioSettings);
+  ambiencePlayer.setVolume(audioSettings.muted ? 0 : audioSettings.master * audioSettings.ambience);
 }
 
 function saveUserSettings(): void {
   try {
-    localStorage.setItem(SETTINGS_KEY, JSON.stringify({ textScale, textSpeed, skipReadText }));
+    localStorage.setItem(SETTINGS_KEY, JSON.stringify({ textScale, textSpeed, skipReadText, audio: audioSettings }));
   } catch {
     toast('Settings could not be saved in this browser.');
   }
@@ -2214,6 +2236,7 @@ function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtL
     return;
   }
   activeNeighbourVisit = result.state;
+  ambiencePlayer.setScene(null);
   neighbourHomeActionFeedback = null;
   state.flags.push(visitPrefix + result.state.visitNumber);
   state.world = travelToPlace(state.world, home.locationId);
@@ -2234,6 +2257,7 @@ function leaveNeighbourHomeVisit(): void {
   activeNeighbourVisit = endNeighbourHomeVisit(activeNeighbourVisit);
   neighbourHomeActionFeedback = null;
   state.world = travelToPlace(state.world, 'lane');
+  ambiencePlayer.setScene('residential-lane');
   $('#home-exploration-modal').hidden = true;
   save(true);
   if (state.mode === 'free-roam') renderDailyLife();
@@ -2371,8 +2395,10 @@ function renderTownLife(): void {
   }
 }
 function renderDailyLife(): void {
+  if ($('#home-exploration-modal').hidden) ambiencePlayer.setScene(resolveLocationAmbienceScene(state.world.locationId));
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
+  ambiencePlayer.setPeriod(period);
   const currentDate = getWorldDate(state.world);
   const weather = getWeatherForDate(currentDate);
   $('#daily-date').textContent = 'WEEK ' + state.world.week + ' · ' + formatWorldDate(currentDate).toUpperCase();
@@ -2618,6 +2644,8 @@ function openHomeExploration(roomId: HomeRoom['id'] = 'living-room'): void {
   $('#home-room-art').hidden = false;
   $('#home-room-layout').classList.remove('is-neighbour-home');
   selectedHomeRoom = roomId;
+  ambiencePlayer.setPeriod(currentWorldPeriod(state.world));
+  ambiencePlayer.setScene(resolveHomeAmbienceScene(roomId));
   selectedHomeHotspot = getHomeRoom(roomId).hotspots[0]?.id ?? null;
   renderHomeExploration();
   $('#home-exploration-modal').hidden = false;
@@ -3823,19 +3851,73 @@ $('#skip-read-text').addEventListener('change', (event) => {
   if (!skipReadText) clearAutoSkipTimer();
   saveUserSettings();
 });
+function syncAudioSettingsControls(): void {
+  (['master', 'music', 'ambience', 'effects'] as const).forEach(category => {
+    const slider = $<HTMLInputElement>('#audio-' + category);
+    const output = $<HTMLOutputElement>('#audio-' + category + '-value');
+    slider.value = String(Math.round(audioSettings[category] * 100));
+    output.value = slider.value + '%';
+    output.textContent = output.value;
+  });
+  $<HTMLInputElement>('#audio-muted').checked = audioSettings.muted;
+  $<HTMLInputElement>('#audio-ui-sounds').checked = audioSettings.uiSoundsEnabled;
+}
+function updateAudioSettings(patch: Partial<AudioSettings>): void {
+  audioSettings = normalizeAudioSettings({ ...audioSettings, ...patch });
+  audioManager.setSettings(audioSettings);
+  ambiencePlayer.setVolume(audioSettings.muted ? 0 : audioSettings.master * audioSettings.ambience);
+  syncAudioSettingsControls();
+  saveUserSettings();
+}
+(['master', 'music', 'ambience', 'effects'] as const).forEach(category => {
+  $('#audio-' + category).addEventListener('input', event => {
+    const value = Number((event.currentTarget as HTMLInputElement).value) / 100;
+    updateAudioSettings({ [category]: value });
+  });
+});
+$('#audio-muted').addEventListener('change', event => {
+  updateAudioSettings({ muted: (event.currentTarget as HTMLInputElement).checked });
+});
+$('#audio-ui-sounds').addEventListener('change', event => {
+  updateAudioSettings({ uiSoundsEnabled: (event.currentTarget as HTMLInputElement).checked });
+});
+function playInterfaceSound(sound: UiSound): void {
+  if (!audioSettings.uiSoundsEnabled || audioSettings.muted) return;
+  uiSoundPlayer.play(sound, audioSettings.master * audioSettings.effects);
+}
+document.addEventListener('pointerdown', () => { audioManager.unlockFromUserGesture(); uiSoundPlayer.unlock(); ambiencePlayer.unlockFromUserGesture(); }, { passive: true });
+document.addEventListener('keydown', () => { audioManager.unlockFromUserGesture(); uiSoundPlayer.unlock(); ambiencePlayer.unlockFromUserGesture(); });
+document.addEventListener('click', event => {
+  const target = event.target instanceof Element ? event.target : null;
+  const control = target?.closest<HTMLElement>('button, input[type="checkbox"], select');
+  if (!control || (control instanceof HTMLButtonElement && control.disabled)) return;
+  if ((control instanceof HTMLInputElement && control.type === 'checkbox') || control instanceof HTMLSelectElement) {
+    playInterfaceSound('toggle');
+    return;
+  }
+  const opensPanel = control.matches('[data-close], #menu-button, #phone-button, #map-button, #calendar-button, #journal-button, #inventory-button, #history-button, #people-button, #title-settings-button, #settings-button, #save-slots-button, #credits-button');
+  playInterfaceSound(opensPanel ? 'panel' : 'click');
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { audioManager.suspend(); ambiencePlayer.suspend(); }
+});
+window.addEventListener('pagehide', () => { audioManager.suspend(); ambiencePlayer.suspend(); });
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
-  if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
+  if (button.dataset.close === 'home-exploration-modal') {
+    if (activeNeighbourVisit) leaveNeighbourHomeVisit();
+    else ambiencePlayer.setScene(null);
+  }
   $('#' + button.dataset.close).hidden = true;
   if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
 }));
 document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
-  if (event.target === modal) { if (modal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit(); modal.hidden = true; if (modal.id === 'interaction-modal') restoreInspectionTarget(); }
+  if (event.target === modal) { if (modal.id === 'home-exploration-modal') { if (activeNeighbourVisit) leaveNeighbourHomeVisit(); else ambiencePlayer.setScene(null); } modal.hidden = true; if (modal.id === 'interaction-modal') restoreInspectionTarget(); }
 }));
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && activeCutscene) { activeCutscene.skip(); return; }
   if (event.key === 'Escape') {
     const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
-    if (openModal) { if (openModal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit(); openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
+    if (openModal) { if (openModal.id === 'home-exploration-modal') { if (activeNeighbourVisit) leaveNeighbourHomeVisit(); else ambiencePlayer.setScene(null); } openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
     else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
       if (isTyping) finishDialogueText();
       $('#menu-modal').hidden = false;

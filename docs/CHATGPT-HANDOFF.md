@@ -1,3 +1,36 @@
+## Current handoff override — 27 December 2026 (ambience review and candidate research)
+
+- **CI:** first ambience prototype head `f94187548aea46050ac2e57df4b13e3194e4cb27` passed all CI steps, including story validation, TypeScript and build. Follow-up head `80876a017229a76d30d664e0c2d95b4ffc66a14f` includes a chirp scheduler fix and test coverage; CI run #52016856076 is still in progress and must be checked before claiming this follow-up passes.
+- **Code review fix:** the chirp scheduler previously rejected its first timer because it checked whether the new graph was active before `transitionTo` assigned it. The initial guard now checks only suspension/disposal; the delayed callback still verifies that the graph is active. Each graph stores one pending chirp timer, and completed chirp oscillators/envelopes are disconnected and removed from graph tracking arrays.
+- **Candidate research:** asset register and audition sheet now include the Bangalore interior apartment room tone (CC0, 1:59, mono 48 kHz), a longer Mumbai room tone (CC0, 10:23, 171.3 MB; likely too large without trimming), and a short ceiling-fan recording (CC0, 30.7 seconds, M4A). Existing Bangalore exterior residential ambience remains the strongest lane candidate on paper. All are unlistened, unapproved candidates; Freesound downloads may require login. Do not bundle or hotlink them.
+- **Runtime truth:** procedural fan/road/leaf textures and bird chirps are still synthetic. No real recorded ambience has been approved or added. The game currently routes only grandparents' home interior/veranda and the residential lane.
+- **Next:** confirm run #52016856076. If green, decide whether to add a testable audition helper/workflow for locally uploaded candidate files; actual audio quality needs human listening. Keep candidate assets out of runtime until the user has auditioned them. PR #153 remains draft/unmerged; do not touch art/story/save/Android wrapper.
+
+---
+
+## Current handoff override — 27 December 2026 (first home/lane ambience prototype)
+
+- **Branch synchronization:** PR #153's audio branch has been synchronized with latest main. Merge commit `0f8b2c67fca47ce399235946b630c55e4ce962ad` preserved the latest public-place return-visit implementation and docs. Compare against current main showed 63 commits ahead and zero behind at the merge point. PR remains open/draft; no merge into main has occurred.
+- **Latest implementation:** `src/audio/procedural-ambience.ts` adds a dependency-free Web Audio prototype. Grandparents' indoor rooms receive a low fan/room-tone sketch; veranda and residential lane receive restrained filtered road/leaf noise and sparse synthetic chirps. `src/main.ts` routes room navigation, home-modal exit, lane location and app lifecycle into the player. It uses existing master/ambience levels, unlocks only on pointer/key gesture, crossfades scene changes and suspends on backgrounding.
+- **Honest sound boundary:** these are procedural synthetic impressions, not field recordings or geographically authenticated birds/traffic. No recorded ambience/music asset has been downloaded, auditioned, approved or bundled. The AudioManager's recorded-asset manifest remains empty. Do not describe this as a finished or realistic soundscape.
+- **Coverage boundary:** only grandparents' home interior/veranda and the residential lane are routed. Neighbour homes, public businesses, authored time/weather variations, rain surfaces, music and story cues remain future work. No Android WebView/device test or human listening review has occurred.
+- **Tests/verification:** the audio tests now cover deterministic home/lane routing and lifecycle/settings wiring. The latest workflow must be checked at the exact final branch head before claiming CI success. Earlier synced-head CI #52015690114 passed story/relationship validation, TypeScript and production build before the ambience implementation commits.
+- **Next:** inspect exact-head CI; review the ambience routing for scene-exit edge cases; keep the procedural version low-level and clearly labelled. Then compare against human-auditioned CC0 local recordings and replace synthetic layers only after approval. Preserve the user's asset-upload hold and keep PR #153 draft/unmerged.
+
+---
+
+## Current handoff override — 27 December 2026 (Music & Sound Design)
+
+- **Ownership:** Mira leads Music & Sound Design with creative ownership; Avi retains overall creative direction. Audio work remains separate from story/art work. Do not inspect or modify character/environment artwork while the user's asset-upload hold remains active.
+- **Active PR:** #153, [Add music and sound design foundation](https://github.com/candy222006/the-neighbours-remaster/pull/153), branch `audio/music-sound-foundation`. The branch is being synchronized with latest main before further ambience work. It remains draft and must not be merged without the user's explicit approval.
+- **Verification:** exact head `e66ea301554b1284813c4e44ab2410cbb538c9f3` passed GitHub Actions run #52013763383, including story/relationship validation, TypeScript and production build. Main has advanced by three commits since the PR base; preserve those changes during synchronization.
+- **Implemented:** browser-native audio manager, gesture-gated playback, category volumes, fade transitions, bounded effects, visibility/pagehide suspension, persistent Settings sliders and mute, plus an independent Interface sounds toggle. Three interface cues are synthesized locally through Web Audio. The world-context resolver produces semantic location/room/period/weather layers; music remains opt-in.
+- **Playback boundary:** no music or environmental ambience recordings are approved or bundled yet. The manager still has an empty asset list. Do not describe the neighbourhood soundscape as playable until actual runtime audio is connected.
+- **Asset research:** CC0 candidates include the Bangalore residential lane recording, a Bangalore interior room tone, a ceiling-fan recording and a Karnataka morning room tone, plus Kenney's CC0 UI pack. These remain audition candidates; Mira cannot personally audition them here. No remote hotlinks or unreviewed recordings in runtime.
+- **Next:** produce the first small ambience slice for the grandparents' home and adjacent residential lane. Keep synthetic prototypes clearly labelled as synthetic; prefer locally bundled, licence-verified recordings after human audition. Integrate only a small number of assets, route by authored room/location/time/weather, preserve offline playback and test lifecycle behaviour. No Android device testing has been performed.
+
+---
+
 ## Current handoff override — 27 December 2026 (public-place return memories merged)
 
 - **Latest merged main:** `12b3fbe725f4ea48f2321ddcf4df46bf5b221d5e`. PR #156, [Add persistent public-place return visits and vendor callbacks](https://github.com/candy222006/the-neighbours-remaster/pull/156), is merged. Exact-head CI **#52013376215** passed all tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI **#52014055451** is still running; do not call it passed until verified.
@@ -1156,3 +1189,54 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - CI run 51940093763 passed story/relationship validation, TypeScript and production build.
 - Latest route audit: 258 beats, 23,229 all-branch words, 5,357 shortest-route words, 10,880 longest-route words, 254,931,115,052,630,016,000 complete routes. The 54-word increase from the previous audit is the additional call-choice copy; shortest/longest route word counts are unchanged.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+
+## Current handoff override — 27 December 2026 (peaceful nature-only audio direction)
+
+- **User direction is firm:** THE NEIGHBOURS must sound peaceful and nature-led. Do not add horns, traffic, engines, scooters, cars, passing vehicles or road-noise beds anywhere. No exceptions as ambient background texture.
+- **Preferred outdoor palette:** birds, gentle wind, leaves moving in trees, rain on leaves/roofs, streams/rivers and soft pond/lake water at the relevant authored locations; frogs/insects only where time/weather supports them. Keep layers sparse and calming. Silence is welcome.
+- **Home/neighbourhood:** veranda and lane should feel like a quiet garden environment, not an urban street. Indoor fan/room tone and restrained household details can remain; do not leak road sounds into interiors.
+- **Location specificity:** river/stream sounds belong beside actual water; pond/lake sounds belong at those locations; coastal surf only at beaches. Do not play water sounds universally around the residential homes.
+- **Code change:** src/audio/procedural-ambience.ts now removes the generic lane-noise layer and uses gentle synthetic leaf/breeze texture plus sparse bird chirps for veranda/lane. Chirp nodes now release their references on ended.
+- **Asset curation:** Bangalore residential exterior/interior recordings and the Mumbai room-tone recording were removed/rejected because their vehicle/urban context conflicts with the user's direction. Do not restore them. Remaining nature/household candidates are still unlistened and unapproved; do not bundle without human audition and user approval.
+- **Tests/docs:** audio-system tests now assert that the procedural ambience source contains no road/traffic/vehicle/horn layer. Soundscape matrix, asset register and audition sheet were updated to reflect the peaceful sound policy.
+- **PR #153** remains draft and unmerged. Do not touch art/story/save/Android wrapper; no Android device test has been performed.
+
+- **Location-specific water prototype:** the existing authored green walking path and lakeside now resolve to separate nature scenes. Both add a very soft synthetic water texture with leaves/birds; no water layer plays around the residential homes. There is no dedicated river location in the current first-week place list, so do not invent one or route river audio to an unrelated scene.
+
+## Current handoff override — 27 December 2026 (nature asset research)
+
+- Added audition-only nature candidates to the asset register and audition sheet: CC0 Chalakudy River ambience recorded in Aluva, Kerala (43 MB WAV); CC0 Lakeshore Birds (574 KB MP3); CC BY 4.0 Nilgiris/Western Ghats forest ambience (6.7 MB WAV, one close fly buzz noted); and CC0 rain/leaves/stream/birds loop recorded in New York (76 MB WAV).
+- These are not downloaded, listened to by Mira, approved or shipped. The river/forest candidates are geographically closer to the project's broad region; the others are generic sound-layer references. Keep licence details and the CC BY attribution exact if selected.
+- Do not treat a candidate's CC0 licence as proof of artistic fit. Human audition, loop inspection, loudness/file-size processing and user approval are still required before bundling.
+
+## Current handoff override — 27 December 2026 (peacock and sweet birds)
+
+- User wants peacock sounds and a broader, sweeter, more peaceful songbird palette; specifically avoid a crow-dominated soundscape. Keep the overall no-horns/no-vehicles/nature-only policy unchanged.
+- Candidate sources added to register/audition sheet: CC0 `Jungle Morning - Peacock` recorded in Chikmagalur, Karnataka (Freesound kajoo/507152); CC0 isolated male Indian peafowl call (Kinoton/688203); CC0 `Morning Birds in a Quiet Urban Garden` (Ukraine; generic layer only); CC0 dawn chorus by SamsterBirdies (Washington; generic layer only).
+- Regional bird species/character to seek: red-whiskered/ red-vented bulbuls, tailorbirds, sunbirds, magpie-robins, koels and other gentle Western Ghats songbirds. Avoid crow-heavy recordings and harsh/repetitive alarm-like calls.
+- Peacock call should be a sparse, distant accent, not constant foreground loop; real peafowl calls are loud/trumpet-like. Use low level and natural spacing after human audition.
+- Several Kerala recordings (Red-whiskered Bulbul, Indian Scimitar Babbler, etc.) surfaced with CC BY-NC terms; do not use these in a potentially commercial game without a separate owner decision/legal review. Never reintroduce Bengaluru-based bird recordings.
+- No new sound files were downloaded, listened to by Mira, approved or integrated. Candidate metadata only; user/human audition remains required.
+
+
+## Current handoff override — 27 December 2026 (peaceful bird palette expansion)
+
+- User approved continued audio work and specifically wants peacock calls plus more sweet, peaceful birdsong; avoid crow-dominated recordings. The no-horns/no-vehicles rule remains absolute.
+- Added `docs/AUDIO-BIRD-PALETTE.md` with scene-specific bird direction, species targets, candidate links, licence notes, exclusions and an implementation/audition plan.
+- New research candidates: CC BY 4.0 Red-whiskered Bulbul singing at dawn near Munnar, Kerala (genghisattenborough/27869); CC0 Oriental Magpie Robin morning song via SoundSpool mirror (soumen59; original licence must be rechecked); CC0 newer Indian Peafowl several-calls clip (TheKingOfGeeks360/849987). Existing CC0 Chikmagalur peacock ambience and isolated peafowl call remain shortlisted.
+- Explicitly excluded the Bengaluru Common Tailorbird + Red-whiskered Bulbul recording despite its attractive species combination. The user's setting is not Bengaluru and no Bengaluru recording is to be used.
+- Bird bed should be sparse and varied: bulbul, tailorbird, magpie-robin, sunbird and koel character only when season/region/scene support them. Peacock is a rare distant accent because its real call is loud and trumpet-like; never fake it as a soft chirp.
+- No recordings have been downloaded, listened to by Mira, approved or bundled. Candidate metadata is not an artistic approval. Human audition, licence verification, trimming/loop checks and device testing remain required before integration.
+- CI run #52016928667 failed an outdated procedural-ambience test against an earlier PR merge snapshot (the test expected the pre-expansion source and rejected the chirp cleanup listener). Do not report it as green. Re-check the workflow triggered by the latest commit and diagnose against its exact merge SHA before claiming success.
+- PR #153 remains draft/unmerged. Preserve the user's art hold and do not modify story, save data, Android wrapper or unrelated systems.
+
+
+## Current handoff override — 27 December 2026 (daypart bird scheduling)
+
+- User explicitly approved adding sweet bird ambience without waiting for Mira to audition source recordings: more songbird activity from early through late morning, then only occasional random bird/peafowl accents a few times through the day.
+- Implemented period-aware synthetic placeholder scheduling in `src/audio/procedural-ambience.ts`: morning songbird motifs at randomized ~11–16s intervals; afternoon ~42–84s; evening ~55–120s; night very rare ~2–4 minutes. Rare lower descending peafowl-like motif is only a synthetic placeholder, never described as an authentic peacock call.
+- Synced current in-game world period into the ambience player from daily-life rendering and grandparents' home entry.
+- Updated audio tests to cover daypart scheduling and source integration. CI needs to be checked on the latest head.
+- This is still a procedural tone sketch, not real bird recordings. Do not claim it sounds like real bulbuls, robins or peafowl. Replace with approved regional recordings when audition/licensing/asset pipeline is ready.
+- Firm user constraints remain: peaceful nature-first; no horns, vehicles, traffic, engines, scooters, cars or road-noise beds; no Bengaluru recordings; water only at authored water locations. PR #153 stays draft and unmerged.
