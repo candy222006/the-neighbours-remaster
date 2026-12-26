@@ -363,3 +363,10 @@ test('Ananya’s lane WhatsApp group requires Candy to accept the invitation', (
   assert.ok(!invite.choices[1].effects?.some(effect => effect.flag === 'joined-lane-group'));
   assert.match(chapterOneStory['tuesday-ananya-group-joined'].text, /Ananya has added me to the lane group/i);
 });
+
+
+test('Friday notebook records only moments Candy could have experienced by Friday night', () => {
+  const notebook = chapterOneStory['friday-personal-notebook'].text;
+  assert.match(notebook, /Devika gathering the papers that slipped from her folder in the market/i);
+  assert.doesNotMatch(notebook, /photograph had permission/i);
+});
