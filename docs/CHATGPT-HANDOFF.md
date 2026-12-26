@@ -1,3 +1,18 @@
+## Current handoff override — 26 December 2026 (Monday screenplay/runtime reconciliation)
+
+- **Open PR #115:** [Reconcile Monday screenplay with executable routes](https://github.com/candy222006/the-neighbours-remaster/pull/115). Documentation-only; use the PR for the current head SHA and CI status.
+- Added an M01–M05 crosswalk to `docs/CHAPTER-1-SCRIPT.md`, checked against `src/story/chapter-1.ts`. It records the expanded gate welcome, room/coffee choice, kitchen and optional family-memory conversations, separate afternoon/evening veranda scenes, and ordinary dinner close.
+- Explicitly marks the first-pass family-photo inspection, distant Ananya cameo and Monday gathering-introduction choice as absent from current runtime. The two actual Monday family-memory flags are documented with their Sunday callback requirements. No runtime or test files changed.
+- Existing coverage reviewed: `tests/story.test.mjs` checks scene reachability and chronological transitions; Sunday callbacks in the runtime require the matching Monday memory flags.
+- **Merged PR #114:** Tuesday T01–T06 screenplay/runtime crosswalk, merge commit `e4194209ee214b6863f9eb8884ae8908f4719237`; exact PR-head CI run #51978818525 and post-merge main run #51978961357 passed.
+- **Merged PR #113:** Wednesday W01–W04 screenplay/runtime crosswalk, merge commit `45f632e7e4308a11f34b2cb553c52c6618c08c34`; exact PR-head CI run #51978531213 and post-merge main run #51978677888 passed.
+- **Merged PR #112:** Thursday H01–H05 screenplay/runtime crosswalk, merge commit `9c9e85784f460dce8fbb5a91e91e431bdb035aac`; exact PR-head CI run #51978289721 and post-merge main run #51978405551 passed.
+- **Merged PR #111:** Friday F01–F04 screenplay/runtime crosswalk, merge commit `de0f92281be6a955aa945bdb271e0f986498140e`; exact PR-head CI run #51978049344 and post-merge main run #51978176703 passed.
+- **Merged PR #110:** Saturday S01–S05 screenplay/runtime crosswalk, merge commit `4fc37d9d9ce8e4a2eb23b9600cdac031848af44a`; exact PR-head CI run #51977780985 and post-merge main run #51977906576 passed.
+- **Merged PR #109:** Sunday U01–U05 screenplay/runtime crosswalk, merge commit `90553981652458e2e5eb3f86499664fbf5574e4b`; exact PR-head CI run #51977472538 and post-merge main run #51977586711 passed.
+- **Next:** after Monday's crosswalk is merged, perform one seven-day consistency pass: confirm all first-pass sections point to current runtime IDs, all superseded choices are clearly marked, callback flags agree across days, and no day description contradicts an earlier route. Then address any genuine dialogue/voice gaps found by that pass.
+- Asset-upload hold remains active; no artwork inspected or modified. No interim playtest or Android packaging.
+
 ## Current handoff override — 26 December 2026 (Tuesday screenplay/runtime reconciliation)
 
 - **Open PR #114:** [Reconcile Tuesday screenplay with executable routes](https://github.com/candy222006/the-neighbours-remaster/pull/114). Documentation-only; use the PR for the current head SHA and CI status.
