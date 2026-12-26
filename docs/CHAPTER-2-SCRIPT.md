@@ -28,7 +28,8 @@ The script remains the content plan; runtime code is authoritative where its exa
 - **C2-09 — The message after rehearsal:** implemented and merged to `main` in PR #158. Its optional Monday/Wednesday/Thursday-afternoon Nayak-home scene from world week three onward carries Tara's earlier first-meeting choice into a conversation about communicating rehearsal changes, stores one of three friendship memories, and adds no romance progression. Exact-head CI #52020751592 passed.
 - **C2-10 — Print it at the size people will read:** implemented and merged to `main` in PR #159. The optional Shetty-home scene appears from world week three after Isha's existing three-stage design arc, on her Tuesday/Thursday-afternoon or Saturday-morning schedule. Its three design-process outcomes feed the shared-square trial and remain friendship-only. Exact-head CI #52024098974 passed all 374 tests, TypeScript checking and production build.
 - **C2-11 — Someone wants an exception:** implemented and merged to `main` in PR #162. The optional Thursday-evening Devika-home scene appears from world week three onward, only after C2-06 is complete. Three outcomes distinguish essential checks, task-swapping and a small voluntary rota; the selected approach is reflected in the later shared-square trial. Exact-head CI #52025127214 passed all 379 tests, story/relationship validation, TypeScript checking and production build.
-- **Still script-only:** C2-13 onward, including the remaining optional individual callbacks and the date-boundary chapter close. C2-12's shared-space trial already has a runtime implementation. The full two-week chapter is not yet playable.
+- **C2-13 — What people did while you were elsewhere:** implemented on `story/chapter-two-independent-callbacks`. Optional, one-shot callbacks for Meera, Tara, Rohan, Kabir, Deepa and Devika follow their existing Saturday-evening/Sunday schedules, require that Candy has met them, and never outrank an unfinished personal or household arc. The callback window is independent of whether Candy completed the shared-space trial; absent residents are never forced into a scene. Exact-head CI #52026381018 passed all 391 tests, story/relationship validation, TypeScript checking and production build.
+- **Still script-only:** C2-14, the quiet date-boundary close after Sunday 28 June 2026. The full two-week chapter is not yet playable.
 
 The Chapter Two scenes are optional and recoverable at the next authored schedule window. They do not add romance routes for Isha or Tara, and they do not replace the independent family and grandparent arcs.
 
@@ -92,7 +93,7 @@ The dates below are intended anchors. During implementation, availability window
 | C2-10 | Week 3, Tuesday / Thursday afternoon or Saturday morning, after her existing arc | Shetty home; Isha | Testing her design at real size | Design reasoning memory |
 | C2-11 | Week 3, Thursday evening | Devika's home; Devika | A resident challenges the draft arrangement | Disagreement remembered without hostility |
 | C2-12 | Week 3, Saturday afternoon | Town square; available core residents | Trial arrangement and resident discussion | Trial result |
-| C2-13 | Week 3, Sunday morning/afternoon | Existing locations; optional individual callbacks | Let the player revisit people and see independent progress | No mandatory exposition |
+| C2-13 | Week 3, Saturday evening–Sunday evening | Existing locations; optional individual callbacks | Let the player revisit people and see independent progress | No mandatory exposition |
 | C2-14 | Date-boundary transition after Sunday 28 June | No NPC event; conditional first-person narration and journal update | Quiet chapter close | Chapter completion |
 
 The scene map is a production sequence, not a rigid checklist. C2-02 through C2-11 are optional character scenes. C2-12 is the shared-space anchor and C2-14 is a date-boundary transition. The cast in C2-01 and C2-12 must be assembled only from residents who are actually visible and available and whom Candy has already met. Never write a character into the scene just because the outline names them. If only one eligible neighbour is present, use that character as the lead and let the others' contributions arrive through a later, properly attributed update. If the player never visits the square, the residents still reach a modest arrangement; the observer closing must not invent Candy's attendance or knowledge.
@@ -470,22 +471,22 @@ The trial is not a grand success montage. One person moves the bench back slight
 
 ### C2-13 — What people did while you were elsewhere
 
-**Setting:** Optional short callbacks at each character's normal location.  
+**Setting:** Optional short callbacks at each character's normal location, from Saturday evening after the shared-space trial window through Sunday evening.  
 **Purpose:** Show independent progress without forcing a full ensemble recap.
 
-- **Ananya:** She has revised the sketch after seeing the temporary layout. She mentions one change she made and then returns to a client message.
+- **Ananya:** Her revised sketch can be reflected in C2-12 if she is actually scheduled and around for the trial. Do not force a separate C2-13 appearance when her Sunday schedule has her busy at home.
 - **Meera:** She has chosen a sequence for the photo essay. If consent was discussed, the scene reflects the specific approach; if not, she still makes her own decision and does not invent Candy's involvement.
 - **Devika:** She has shortened the agreement and made the voluntary nature of the rota clearer. If Candy pressured her to decide for the residents, she calmly repeats that the decision belongs to them.
-- **Kiran:** He has either inspected the loose paving through an appropriate professional route or told the residents what still needs checking. Do not claim a repair happened if no one arranged it.
+- **Kiran:** His safety note is carried only if the relevant inspection or resident-sharing flag exists. He is not scheduled in the C2-13 callback window, so do not claim a repair or force an appearance.
 - **Deepa:** She has identified which plants can tolerate the space, but only offers them if residents have agreed who will care for them.
-- **Isha:** Her printed design has been tested by another reader. She can be pleased with it without claiming every suggestion was useful.
+- **Isha:** Her print-size test is handled by C2-10 and its conditional callback into the trial. Do not force her into C2-13 when she is not scheduled there.
 - **Kabir:** His model town has gained another feature. It may not be the one Candy suggested.
 - **Rohan:** He has sent a simple invitation for the next game night. The gathering can happen without Candy.
 - **Tara:** Her group has tried the revised transition. The rehearsal may still be imperfect; the improvement is that everyone now understands the change.
 - **Ajja and Ajji:** Their existing arcs continue. Use only callbacks supported by their saved flags.
 - **Lakshmi and Nandini:** Their scheduled family calls continue unchanged.
 
-These are not ten mandatory conversations. The runtime should surface only the character who is actually available at the chosen location and period. Do not show a callback from a person Candy has not met, or attribute a private conversation to someone who was not told about it. The date-boundary close is independent of NPC availability.
+These are not ten mandatory conversations. The callback window is spread from Saturday evening through Sunday evening because the authored schedules do not place the whole cast together on Sunday morning/afternoon. The runtime surfaces only a character who is scheduled around at the chosen location and period, has already met Candy, and has no higher-priority unfinished arc at that window. Earlier personal arcs and household scenes take precedence. Do not attribute a private conversation to someone who was not told about it. Ananya, Kiran and Isha are not forced into an unavailable slot; their progress remains in the shared-space trial, their existing arcs, and Isha's print-test scene as applicable. Ajja/Ajji's arcs and Lakshmi/Nandini's family calls continue unchanged. The date-boundary close is independent of NPC availability.
 
 ### C2-14 — The square after the conversation
 

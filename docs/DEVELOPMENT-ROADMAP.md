@@ -16,6 +16,14 @@ PR #163, “Add a deterministic ambient market conversation,” is merged to `ma
 
 This is the first vertical slice, not the full social simulation. Next design/implementation stages should add explicit social profiles and permitted links, then broaden to context-aware pairs and small groups without reusing Candy's relationship book. Pet simulation remains a separate follow-on system.
 
+## Chapter Two — independent resident callbacks (27 December 2026)
+
+C2-13, “What people did while you were elsewhere,” is implemented on `story/chapter-two-independent-callbacks`. Six optional one-shot callbacks (Meera, Tara, Rohan, Kabir, Deepa and Devika) are available only when the resident is scheduled `around` at the current location, Candy has met them, and no higher-priority unfinished arc is due. The window runs from Saturday evening after the shared-space trial through Sunday evening, matching actual schedules rather than forcing the full cast into one gathering. The callbacks are independent of Candy completing the trial, use only recorded choice flags for conditional details, and add no relationship progression. Exact-head CI #52026381018 passed all 391 tests, story/relationship validation, TypeScript checking and production build.
+
+## Chapter Two — remaining date-boundary close
+
+C2-14 remains script-only. It should trigger when world time advances beyond Sunday 28 June 2026, use first-person narration and a journal entry, reflect the shared-space trial only if Candy actually completed it, and close the chapter without requiring an NPC schedule slot or advancing time a second time.
+
 # Development Roadmap
 
 ## Chapter Two — Tara rehearsal communication (27 December 2026)
