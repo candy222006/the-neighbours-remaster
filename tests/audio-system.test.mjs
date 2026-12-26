@@ -1,0 +1,132 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
+
+const settingsSource = await readFile(new URL('../src/audio/audio-settings.ts', import.meta.url), 'utf8');
+const managerSource = await readFile(new URL('../src/audio/audio-manager.ts', import.meta.url), 'utf8');
+const settingsJs = ts.transpileModule(settingsSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText;
+const settingsUrl = 'data:text/javascript;base64,' + Buffer.from(settingsJs).toString('base64');
+const managerJs = ts.transpileModule(managerSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText.replace("'./audio-settings'", "'" + settingsUrl + "'");
+const [{ normalizeAudioSettings, getEffectiveVolume }, { AudioManager }] = await Promise.all([
+  import(settingsUrl),
+  import('data:text/javascript;base64,' + Buffer.from(managerJs).toString('base64'))
+]);
+
+function makeBackend() {
+  const handles = [];
+  return {
+    handles,
+    create(asset) {
+      const handle = {
+        asset,
+        volume: 0,
+        plays: 0,
+        pauses: 0,
+        disposed: false,
+        ended: null,
+        play: async () => { handle.plays += 1; },
+        pause: () => { handle.pauses += 1; },
+        setVolume: value => { handle.volume = value; },
+        onEnded: callback => { handle.ended = callback; },
+        dispose: () => { handle.disposed = true; }
+      };
+      handles.push(handle);
+      return handle;
+    }
+  };
+}
+
+const assets = [
+  { id: 'home-room', src: '/audio/ambience/home-room.ogg', category: 'ambience', loop: true },
+  { id: 'rain-veranda', src: '/audio/ambience/rain-veranda.ogg', category: 'ambience', loop: true },
+  { id: 'town-theme', src: '/audio/music/town-theme.ogg', category: 'music', loop: true },
+  { id: 'phone-ping', src: '/audio/sfx/phone-ping.ogg', category: 'effects' }
+];
+
+test('legacy settings receive defaults and invalid levels are clamped safely', () => {
+  assert.deepEqual(normalizeAudioSettings({}), {
+    master: 0.8, music: 0.55, ambience: 0.65, effects: 0.75, muted: false
+  });
+  assert.deepEqual(normalizeAudioSettings({ master: 2, music: -1, ambience: 'bad', effects: 0.25, muted: true }), {
+    master: 1, music: 0, ambience: 0.65, effects: 0.25, muted: true
+  });
+  assert.equal(getEffectiveVolume({ master: 0.5, music: 0.4, ambience: 0.6, effects: 0.8, muted: false }, 'music', 0.5), 0.1);
+});
+
+test('scene audio is queued until a user gesture and duplicate ambience is not stacked', () => {
+  const backend = makeBackend();
+  const manager = new AudioManager({ assets, backend, fadeDurationMs: 0 });
+  manager.setAmbience(['home-room', 'home-room']);
+  assert.equal(backend.handles.length, 0);
+  manager.unlockFromUserGesture();
+  assert.equal(backend.handles.length, 1);
+  assert.equal(backend.handles[0].plays, 1);
+  manager.setAmbience(['home-room']);
+  assert.equal(backend.handles.length, 1);
+});
+
+test('changing scene disposes the previous ambience and starts the new one', () => {
+  const backend = makeBackend();
+  const manager = new AudioManager({ assets, backend, fadeDurationMs: 0 });
+  manager.unlockFromUserGesture();
+  manager.setAmbience(['home-room']);
+  const previous = backend.handles[0];
+  manager.setAmbience(['rain-veranda']);
+  assert.equal(previous.disposed, true);
+  assert.equal(backend.handles.length, 2);
+  assert.equal(backend.handles[1].asset.id, 'rain-veranda');
+  assert.equal(backend.handles[1].plays, 1);
+});
+
+test('settings changes update active volumes and mute silences categories', () => {
+  const backend = makeBackend();
+  const manager = new AudioManager({ assets, backend, fadeDurationMs: 0 });
+  manager.unlockFromUserGesture();
+  manager.setMusic('town-theme');
+  const music = backend.handles[0];
+  assert.equal(music.volume, 0.8 * 0.55);
+  manager.setSettings({ master: 0.5, music: 0.4 });
+  assert.equal(music.volume, 0.2);
+  manager.setSettings({ muted: true });
+  assert.equal(music.volume, 0);
+});
+
+test('effects are gesture-gated, cooldown-limited and released when playback ends', () => {
+  let time = 1000;
+  const backend = makeBackend();
+  const manager = new AudioManager({ assets, backend, now: () => time, fadeDurationMs: 0 });
+  manager.playEffect('phone-ping');
+  assert.equal(backend.handles.length, 0);
+  manager.unlockFromUserGesture();
+  manager.playEffect('phone-ping', { cooldownMs: 200 });
+  manager.playEffect('phone-ping', { cooldownMs: 200 });
+  assert.equal(backend.handles.length, 1);
+  backend.handles[0].ended();
+  assert.equal(backend.handles[0].disposed, true);
+  time += 201;
+  manager.playEffect('phone-ping', { cooldownMs: 200 });
+  assert.equal(backend.handles.length, 2);
+});
+
+test('suspension pauses playback and a resume gesture restarts it', () => {
+  const backend = makeBackend();
+  const manager = new AudioManager({ assets, backend, fadeDurationMs: 0 });
+  manager.unlockFromUserGesture();
+  manager.setAmbience(['home-room']);
+  const ambience = backend.handles[0];
+  manager.suspend();
+  assert.equal(ambience.pauses, 1);
+  manager.resumeFromUserGesture();
+  assert.equal(ambience.plays, 2);
+});
+
+test('unknown and incorrectly categorized asset IDs are rejected', () => {
+  const manager = new AudioManager({ assets, backend: makeBackend(), fadeDurationMs: 0 });
+  assert.throws(() => manager.setMusic('missing'), /Unknown audio asset/);
+  assert.throws(() => manager.setMusic('home-room'), /not in category music/);
+});
