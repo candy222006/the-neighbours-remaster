@@ -1,3 +1,13 @@
+## Current handoff override — 26 December 2026 (Srinivasa dialogue voice pass)
+
+- **Open PR #117:** [Ground Srinivasa's reflective dialogue in everyday details](https://github.com/candy222006/the-neighbours-remaster/pull/117). The PR is a focused runtime dialogue/test change; use the PR for the current head SHA and CI status.
+- Adjusted Srinivasa's repeated polished advice across Monday, Tuesday, Wednesday, Thursday, Saturday and Sunday. The revised lines are grounded in routines on the lane, the two tea stalls, the back gate, mangoes, watering plants and neighbours getting used to one another. Stronger family-memory lines were retained where the reflective tone is earned.
+- Added a regression test in `tests/chapter-one-voice.test.mjs` for the revised conversational lines and against the old repeated maxims. No scene order, choices, flags, schedules, relationships or save data changed.
+- **Merged PR #116:** seven-day screenplay crosswalk completion and corrected narrative metrics, merge commit `2c50c6cf402eeb067fdbd1c269da257d158bb8c5`; exact PR-head CI run #51979545584 and post-merge main run #51979725233 passed 265 tests, story/relationship validation, TypeScript checking and production build.
+- **Current narrative metrics:** 263 beats; 23,526 all-branch words; 5,420 shortest-route words; 10,849 longest-route words. These are authored-content counts, not playtime.
+- **Next:** continue the character-specific voice pass with Saraswathi and the principal neighbours, then review optional-scene pacing and callback knowledge. Keep full campaign accessibility review separate; the three principal Week Two recovery checks do not certify the whole campaign.
+- Asset-upload hold remains active; no artwork inspected or modified. No interim playtest or Android packaging.
+
 ## Current handoff override — 26 December 2026 (seven-day screenplay crosswalk complete)
 
 - **Merged PR #115:** Monday M01–M05 runtime crosswalk, merge commit `52dbfb1467a1332088e346be9c94ca494f28513b`; exact PR-head CI run #51979093350 and post-merge main run #51979308660 both passed 265 tests, story/relationship validation, TypeScript checking and production build.

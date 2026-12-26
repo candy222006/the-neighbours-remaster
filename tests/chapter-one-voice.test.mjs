@@ -215,3 +215,31 @@ test('Ananya and Devika retain natural Kannada in their quieter Week One exchang
     'Devika should retain her dry, familiar voice during the practical watering-rota exchange'
   );
 });
+
+
+test('Srinivasa keeps reflective advice grounded in everyday neighbourhood details', () => {
+  assert.match(chapterOneStory.neighbours.text, /Give it a few days\. You'll start recognising people without trying\./);
+  assert.match(chapterOneStory['tuesday-homecoming-veranda'].text, /Come by a few more times\. Then you'll know which stall you like better\./);
+  assert.match(chapterOneStory['wednesday-homecoming'].text, /somewhere nearby to walk when you need a bit of air/);
+  assert.match(chapterOneStory['wednesday-homecoming-gate'].text, /hinge will start sticking even more/);
+  assert.match(chapterOneStory['thursday-homecoming-neighbour'].text, /doesn't have to be available every minute/);
+  assert.match(chapterOneStory['saturday-evening-home'].text, /Remembering to water them next week/);
+  assert.match(chapterOneStory['saturday-evening-home-reflection'].text, /all the times they had to get used to one another/);
+  assert.match(chapterOneStory['sunday-grandfather-memory-callback'].text, /spent enough time in the house/);
+  assert.match(chapterOneStory['arrival-grandfather-family'].text, /The house changed even though we stayed/);
+
+  const revisedScenes = [
+    chapterOneStory.neighbours.text,
+    chapterOneStory['tuesday-homecoming-veranda'].text,
+    chapterOneStory['wednesday-homecoming'].text,
+    chapterOneStory['wednesday-homecoming-gate'].text,
+    chapterOneStory['thursday-homecoming-neighbour'].text,
+    chapterOneStory['saturday-evening-home'].text,
+    chapterOneStory['saturday-evening-home-reflection'].text,
+    chapterOneStory['sunday-grandfather-memory-callback'].text
+  ].join(' ');
+  assert.doesNotMatch(
+    revisedScenes,
+    /best way to know a neighbourhood is to let it become ordinary|You learn a place by returning to it|A place should be useful on an ordinary day|Small repairs are easier before they become large repairs|A good neighbour is not somebody who is always available|A shared space is easy to start and harder to maintain|familiarity looks effortless from outside|You do not notice them all at once/
+  );
+});
