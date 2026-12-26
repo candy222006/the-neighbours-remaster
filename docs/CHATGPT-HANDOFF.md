@@ -582,3 +582,17 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Added regression coverage that every beat has a valid weekday and one of the four world-clock periods.
 - This aligns chapter headers, journal timestamps, save summaries and town-presence lookups. Check CI before merging.
 - Continue source-level story quality review after this metadata pass; user playthrough remains reserved for the completed Android build.
+
+
+## Current handoff override — 26 December 2026 (Chapter One time metadata merged)
+
+- **Merged PR #54:** https://github.com/candy222006/the-neighbours-remaster/pull/54
+- **Merge commit:** 6300220484a3efdbc2a35ba4d769936beb4b1c31.
+- Added explicit day and period metadata to the 28 opening Monday and early Tuesday beats that previously lacked it. All 258 Chapter One beats now have a day and period.
+- Normalized descriptive LATE MORNING values to the supported world-clock MORNING period. All 258 beat periods now use only MORNING, AFTERNOON, EVENING or NIGHT.
+- Added StoryPeriod union to src/story/types.ts, so TypeScript rejects unsupported scene-period strings.
+- Added regression coverage that every scene has a valid weekday and daily-world period.
+- Final PR-head verification passed run 51936952666: story/relationship validation, TypeScript and production build. Refresh post-merge main CI before claiming separate post-merge verification.
+- This aligns scene headers, save summaries, journal timestamps and NPC-presence lookups with the daily world clock.
+- Next: continue the first-week content/continuity review, focusing on route callbacks, family/neighbour voice distinction and whether optional scenes return naturally after a missed opportunity. Do not expand word count without a story reason.
+- User's first playthrough remains reserved for the completed Android build; no interim browser playtest. Asset-upload hold remains active; Android packaging remains last.
