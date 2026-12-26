@@ -77,6 +77,23 @@ test('every house has a valid arrival room and every authored hotspot has an act
   }
 });
 
+test('every neighbour-home room belongs to a reciprocal connected floor plan', () => {
+  for (const home of homes.NEIGHBOUR_HOMES) {
+    const byId = new Map(home.rooms.map(room => [room.id, room]));
+    const reached = new Set([home.arrivalRoomId]);
+    const queue = [home.arrivalRoomId];
+    while (queue.length) {
+      const current = byId.get(queue.shift());
+      for (const nextId of current?.connections ?? []) {
+        assert.ok(byId.has(nextId), home.id + ' has a missing connection: ' + nextId);
+        assert.ok(byId.get(nextId).connections.includes(current.id), home.id + ' has a one-way connection: ' + current.id + ' -> ' + nextId);
+        if (!reached.has(nextId)) { reached.add(nextId); queue.push(nextId); }
+      }
+    }
+    assert.equal(reached.size, home.rooms.length, home.id + ' contains an unreachable room');
+  }
+});
+
 test('content validation catches duplicate room and hotspot identifiers', () => {
   const invalid = [{
     id: 'ananya-home',
