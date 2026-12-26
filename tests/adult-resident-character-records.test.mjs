@@ -14,7 +14,7 @@ async function loadModule(path) {
 const adultResidents = [
   { key: 'kiran-shetty', name: 'Kiran Shetty', location: 'shetty-home', day: 'MONDAY', period: 'EVENING' },
   { key: 'deepa-shetty', name: 'Deepa Shetty', location: 'shetty-home', day: 'MONDAY', period: 'MORNING' },
-  { key: 'sandeep-nayak', name: 'Sandeep Nayak', location: 'nayak-home', day: 'MONDAY', period: 'EVENING' },
+  { key: 'sandeep-nayak', name: 'Sandeep Nayak', location: 'nayak-home', day: 'SUNDAY', period: 'MORNING' },
   { key: 'kavitha-nayak', name: 'Kavitha Nayak', location: 'nayak-home', day: 'MONDAY', period: 'MORNING' }
 ];
 
@@ -65,10 +65,10 @@ test('adult resident story effects update only their own relationship and memory
 test('version-nine saves remain additive and legacy records default safely', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /version: 9/);
-  assert.match(main, /const relationshipFor = \\(key: CharacterKey\\)/);
-  assert.match(main, /const memoriesFor = \\(key: CharacterKey\\)/);
-  assert.match(main, /familiarity: validNumber\\(stats\\.familiarity\\)/);
-  assert.match(main, /: \\[\\];/);
+  assert.match(main, /const relationshipFor = \(key: CharacterKey\)/);
+  assert.match(main, /const memoriesFor = \(key: CharacterKey\)/);
+  assert.match(main, /familiarity: validNumber\(stats\.familiarity\)/);
+  assert.match(main, /: \[\];/);
   for (const resident of adultResidents) {
     assert.match(main, new RegExp("relationshipFor\\('" + resident.key + "'\\)"));
     assert.match(main, new RegExp("memoriesFor\\('" + resident.key + "'\\)"));
