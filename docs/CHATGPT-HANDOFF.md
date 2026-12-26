@@ -632,3 +632,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Added tests/youth-first-meeting-fallbacks.test.mjs to verify Isha, Kabir, Rohan and Tara can each be introduced at their authored Shetty/Nayak household schedule with no prior relationship flags.
 - This confirms the younger friend/household cast also has scheduled first-meeting entry points rather than requiring an earlier successful encounter. The tests preserve the established arcs and add no story text.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest. Asset hold remains active; Android packaging remains last.
+
+
+## Current handoff override — 26 December 2026 (Meera/Devika first-meeting flags merged)
+
+- **Merged PR #59:** https://github.com/candy222006/the-neighbours-remaster/pull/59
+- **Merge commit:** 5c140a7802a715c5c725fcd90b5d8c810cc13e70.
+- The Wednesday Meera introduction now sets met-meera on scene entry, including the brief-reply route that does not ask about photography.
+- The Thursday Devika introduction now sets met-devika on scene entry, regardless of which reply Candy chooses. The separate returned-devika-folder callback still means the folder was actually returned.
+- This prevents Week Two recovery introductions from replaying after Candy already met either neighbour.
+- Final PR-head CI passed run 51938287406: story/relationship validation, TypeScript and production build. Refresh post-merge main CI before claiming separate post-merge verification.
+- Continue first-week content polish and continuity review; no interim user playthrough. Asset hold active; Android packaging last.
