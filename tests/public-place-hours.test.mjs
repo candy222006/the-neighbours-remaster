@@ -62,5 +62,7 @@ test('the town map labels public businesses and prevents entering them while clo
   assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpen\(location\.id, currentWorldPeriod\(\)\) : null/);
   assert.match(main, /state\.mode === 'free-roam' \? isPublicPlaceOpen\(selected\.id, currentWorldPeriod\(\)\) : null/);
   assert.match(main, /visitButton\.disabled = !canVisitMarket \|\| closedNow/);
+  assert.match(main, /result\.activity\.id === 'visit-store'.*visited-provision/);
+  assert.match(main, /state\.flags\.includes\('visited-provision'\) \|\| state\.beatId === 'tuesday-shop'/);
   assert.match(main, /CLOSED RIGHT NOW · COME BACK LATER/);
 });
