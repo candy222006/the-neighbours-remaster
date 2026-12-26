@@ -440,8 +440,8 @@ export const chapterOneStory: Story = {
     effect: 'steam',
     text: 'ಚಹಾ ಬೇಕಾ? Sugar ಕಡಿಮೆಯಾ, ಜಾಸ್ತಿಯಾ?',
     choices: [
-      { label: '“ಹೌದು, ಒಂದು ಚಹಾ. ಸಕ್ಕರೆ ಸ್ವಲ್ಪ ಕಡಿಮೆ.”', next: 'tuesday-regulars', effects: [{ character: 'ananya', memory: 'Candy stopped at the tea stall and heard the regulars recognise his grandfather.', flag: 'visited-tea-stall' }] },
-      { label: '“ಬೇಡ, ಧನ್ಯವಾದ. ಮನೆಗೆ ಹೋಗಬೇಕು.”', next: 'tuesday-ananya' }
+      { label: '“ಹೌದು, ಒಂದು ಚಹಾ. ಸಕ್ಕರೆ ಸ್ವಲ್ಪ ಕಡಿಮೆ.”', next: 'tuesday-regulars', effects: [{ flag: 'visited-tea-stall' }] },
+      { label: '“ಬೇಡ, ಧನ್ಯವಾದ. ಮನೆಗೆ ಹೋಗಬೇಕು.”', next: 'tuesday-ananya', effects: [{ flag: 'visited-tea-stall' }] }
     ]
   },
   'tuesday-regulars': {
@@ -480,7 +480,7 @@ export const chapterOneStory: Story = {
     day: 'TUESDAY',
     period: 'MORNING',
     next: 'tuesday-homecoming',
-    text: 'The walk back feels shorter. I have a shopping list in my hand, tea in my system, and one new name to remember. This neighbourhood is beginning to look less like a place I visit and more like somewhere I might actually stay.'
+    text: 'The walk back feels shorter. I have a shopping list in my hand, a better sense of the junction, and one new name to remember. This neighbourhood is beginning to look less like a place I visit and more like somewhere I might actually stay.'
   },
   'wednesday-morning': {
     speaker: 'Saraswathi',
@@ -660,7 +660,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market',
-    text: 'ಅಯ್ಯೋ, ಬರೀತೀನಿ ಬಿಡು. Coffee powder, ಬೆಲ್ಲ, ಸಾಸಿವೆ. Don’t forget, ಆಯ್ತಾ? She adds one more item after handing me the list.'
+    text: 'ಅಯ್ಯೋ, ಬರೀತೀನಿ ಬಿಡು. Coffee powder, ಬೆಲ್ಲ, ಸಾಸಿವೆ. Don’t forget, ಆಯ್ತಾ? She adds one more item after handing me the list: a small bunch of coriander.'
   },
   'thursday-route': {
     speaker: 'Srinivasa',
@@ -688,7 +688,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market-chat',
-    text: "“ಕಾಫಿ ಪುಡಿ ಯಾವದು ಬೇಕು? ಅದೇ ಹಳೆಯ ಬ್ರ್ಯಾಂಡಾ?” (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “ಬೆಲ್ಲ ಇಲ್ಲಿ ಇದೆ. ಸಾಸಿವೆ ಮಾತ್ರ ಪಕ್ಕದ ಅಂಗಡಿಯಲ್ಲಿ ಸಿಗುತ್ತೆ.” (Jaggery is here. You’ll get mustard seeds at the next shop.) He checks the weight on the scale and asks whether Saraswathi is still buying the smaller packet. I say I think so. “She will tell me if I get it wrong.” He wraps the coffee powder in a paper bag and folds the top neatly. I ask if the market is always this busy. “Not always. Saturday is worse. Thursday is enough for people who like to shop without being pushed.” He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
+    text: "“ಕಾಫಿ ಪುಡಿ ಯಾವದು ಬೇಕು? ಅದೇ ಹಳೆಯ ಬ್ರ್ಯಾಂಡಾ?” (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “ಬೆಲ್ಲ ಇಲ್ಲಿ ಇದೆ. ಸಾಸಿವೆ ಮಾತ್ರ ಪಕ್ಕದ ಅಂಗಡಿಯಲ್ಲಿ ಸಿಗುತ್ತೆ.” (Jaggery is here. You’ll get mustard seeds at the next shop.) He asks whether Saraswathi is still buying the smaller jaggery packet. I say I think so. “She will tell me if I get it wrong.” He checks the back shelf, then shakes his head. “The smaller one is finished today. Take this one; it is only a little more.” I accept the next size. He weighs the coriander too, adds it to the bag and wraps the coffee powder and jaggery separately. He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
   },
   'thursday-awning': {
     speaker: 'Narration',
@@ -696,7 +696,7 @@ export const chapterOneStory: Story = {
     effect: 'rain',
     day: 'THURSDAY',
     period: 'MORNING',
-    next: 'thursday-encounter',
+    next: 'thursday-shopping',
     text: 'The drizzle gathers into a proper shower for a minute. A few people squeeze beneath the awning, making room without much conversation. When it eases, I step back onto the pavement.'
   },
   'thursday-encounter': {
@@ -776,7 +776,7 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     text: 'ಎಲ್ಲಾ ತಂದೆಯಾ? ಮಳೆ ಜಾಸ್ತಿ ಆಯ್ತಾ?',
     choices: [
-      { label: 'Tell her about the brief delay in the rain.', next: 'thursday-rain-story' },
+      { label: 'Tell her about the rain and the market traffic.', next: 'thursday-rain-story' },
       { label: 'Mention returning someone’s folder.', next: 'thursday-devika-story' },
       { label: 'Just hand over the shopping and sit down.', next: 'thursday-quiet' }
     ]
@@ -787,7 +787,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: "“ಮಳೆ ಬಂದರೆ ಸ್ವಲ್ಪ ಕಾಯಬೇಕು ಅಷ್ಟೇ. ಬಟ್ಟೆ ಒದ್ದೆ ಮಾಡ್ಕೊಂಡು ಬರೋದು ಬೇಡ.” She checks the groceries and immediately notices the extra jaggery I have bought. “ಇದು ಯಾಕೆ ಎರಡು?” I explain that the shopkeeper said the smaller packet was not available. She turns it over and checks the weight. “He said that last month too.” She does not sound annoyed; she sounds like someone who has heard the same excuse from the same person for twenty years. She puts the packet away and asks whether I had to wait long in the market. I tell her about the rain and the delivery van blocking the road. “That is why I sent you before the afternoon. The market becomes a different place when everyone is trying to get home at once.” She gives me a towel for my damp sleeve, then returns to putting the groceries in their usual places."
+    text: "“ಮಳೆ ಬಂದರೆ ಸ್ವಲ್ಪ ಕಾಯಬೇಕು ಅಷ್ಟೇ. ಬಟ್ಟೆ ಒದ್ದೆ ಮಾಡ್ಕೊಂಡು ಬರೋದು ಬೇಡ.” She checks the groceries and immediately notices the larger jaggery packet. “ಇದು ಯಾಕೆ ದೊಡ್ಡದು?” I explain that the smaller packet was out of stock. She turns it over and checks the weight. “He said that last month too.” She does not sound annoyed; she sounds like someone who has heard the same excuse from the same person for twenty years. She asks whether the rain caused much trouble. I tell her it slowed the market for a few minutes and the delivery van had blocked the road. “That is why I sent you before the afternoon. The market becomes a different place when everyone is trying to get home at once.” She gives me a towel for my damp sleeve, then returns to putting the groceries in their usual places."
   },
   'thursday-devika-story': {
     speaker: 'Srinivasa',
@@ -1140,7 +1140,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-team',
-    text: '“ಅಯ್ಯೋ, Srinivasa avara ಮೊಮ್ಮಗ!” The tea-stall owner calls from beside the flask table, recognising me from Tuesday. “That day you had one tea with less sugar, remember?” One of the regulars leans over to ask whether Ajja still reads the newspaper from cover to cover. I tell them he does. “ಹಾಗಾದ್ರೆ ಅವರಿಗೆ ಹೇಳು, next time tea ನಮ್ಮಿಂದ,” the owner says. He has brought a flask for the volunteers and is already pouring small paper cups. The little exchange makes the gathering feel less like a room full of strangers and more like the same neighbourhood seen from another corner. “ಹೋಗು, ಕೆಲಸ ಮಾಡು. Tea ಮುಗಿದ ಮೇಲೆ ಇನ್ನೊಂದು ಸಿಗುತ್ತೆ,” he adds, waving me towards the saplings.'
+    text: '“ಅಯ್ಯೋ, Srinivasa avara ಮೊಮ್ಮಗ!” The tea-stall owner calls from beside the flask table, recognising me from Tuesday. “You stopped by with Saraswathi’s shopping list, remember? I hope you found everything.” One of the regulars leans over to ask whether Ajja still reads the newspaper from cover to cover. I tell them he does. “ಹಾಗಾದ್ರೆ ಅವರಿಗೆ ಹೇಳು, next time tea ನಮ್ಮಿಂದ,” the owner says. He has brought a flask for the volunteers and is already pouring small paper cups. The little exchange makes the gathering feel less like a room full of strangers and more like the same neighbourhood seen from another corner. “ಹೋಗು, ಕೆಲಸ ಮಾಡು. Tea ಮುಗಿದ ಮೇಲೆ ಇನ್ನೊಂದು ಸಿಗುತ್ತೆ,” he adds, waving me towards the saplings.'
   },
   'saturday-team': {
     speaker: 'Narration',
@@ -1422,7 +1422,7 @@ export const chapterOneStory: Story = {
     "day": "THURSDAY",
     "period": "MORNING",
     "next": "thursday-encounter",
-    "text": "He folds the empty paper bag and glances towards the road. 'ಮಳೆ ಬಂದರೆ ಈ ರಸ್ತೆ ಸ್ವಲ್ಪ ಗೊಂದಲ ಆಗುತ್ತೆ. The drain near the bakery always takes its time.' I ask whether the market is usually this busy. 'ಇವತ್ತು ಕಡಿಮೆ. Friday ಬಂದರೆ ನೋಡಬೇಕು.' He points out the shop where I can find mustard seeds, then refuses the extra coin I offer for the coriander. 'ನಿಮ್ಮ ಅಜ್ಜಿ ಲೆಕ್ಕ ಸರಿಯಾಗಿ ಇಡ್ತಾರೆ. You don't need to pay twice.'"
+    "text": "He folds the empty paper bag and glances towards the road. 'ಮಳೆ ಬಂದರೆ ಈ ರಸ್ತೆ ಸ್ವಲ್ಪ ಗೊಂದಲ ಆಗುತ್ತೆ. The drain near the bakery always takes its time.' I ask whether the market is usually this busy. 'ಇವತ್ತು ಕಡಿಮೆ. Friday ಬಂದರೆ ನೋಡಬೇಕು.' He points out the shop where I can find mustard seeds, then refuses the extra coin I offer for the coriander. 'ನಿಮ್ಮ ಅಜ್ಜಿ ಲೆಕ್ಕ ಸರಿಯಾಗಿ ಇಡ್ತಾರೆ. You don't need to pay twice.' I follow his directions, buy a small packet of mustard seeds from the next shop and return to the market street."
   },
   "friday-neighbour-note": {
     "speaker": "Narration",
@@ -2358,7 +2358,7 @@ export const chapterOneStory: Story = {
 
   'tuesday-homecoming': {
     speaker: 'Saraswathi', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON',
-    text: `By the time I get back, the sun has shifted behind the house. Ajji is sorting vegetables on a wide steel plate, separating the good leaves from the ones that need trimming. She looks up when the gate clicks. “ಬಂದೆಯಾ? ಅಂಗಡಿಯಲ್ಲಿ ಎಲ್ಲ ಸಿಕ್ಕಿತಾ?” I tell her the shopkeeper remembered her usual brand and complained about the price before I had even asked. She laughs. “ಅವನು ಹಾಗೇ. Every time he says the packet has become smaller. Every time he sells it to me anyway.” Ajja calls from the veranda that the shopkeeper has been saying the same thing since before the packets became small. Ajji tells him that at least the shopkeeper notices things. I put the shopping bag on the table and help her arrange the vegetables. She asks what the town felt like on foot. I describe the tea stall, the regulars and the road that bends behind the junction. She listens without turning it into a quiz. “ಒಳ್ಳೆಯದು. Slowly learn the place. You don't have to remember every road today.”`,
+    text: `By the time I get back, the sun has shifted behind the house. Ajji is sorting vegetables on a wide steel plate, separating the good leaves from the ones that need trimming. She looks up when the gate clicks. “ಬಂದೆಯಾ? ಅಂಗಡಿಯಲ್ಲಿ ಎಲ್ಲ ಸಿಕ್ಕಿತಾ?” I tell her the shopkeeper remembered her usual brand and complained about the price before I had even asked. She laughs. “ಅವನು ಹಾಗೇ. Every time he says the packet has become smaller. Every time he sells it to me anyway.” Ajja calls from the veranda that the shopkeeper has been saying the same thing since before the packets became small. Ajji tells him that at least the shopkeeper notices things. I put the shopping bag on the table and help her arrange the vegetables. She asks what the town felt like on foot. I describe the tea stall and the road that bends behind the junction. She listens without turning it into a quiz. “ಒಳ್ಳೆಯದು. Slowly learn the place. You don't have to remember every road today.”`,
     choices: [
       { label: 'Help Ajji finish sorting the vegetables.', next: 'tuesday-homecoming-kitchen' },
       { label: 'Sit with Ajja and tell him about the tea stall.', next: 'tuesday-homecoming-veranda' }
@@ -2370,7 +2370,7 @@ export const chapterOneStory: Story = {
   },
   'tuesday-homecoming-veranda': {
     speaker: 'Srinivasa', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON', next: 'wednesday-morning',
-    text: `Ajja listens while I describe the tea stall and the men arguing over the road repairs. He recognises one of them from the sound of his complaints. “He has been predicting the end of that road for fifteen years.” I ask whether he goes there every morning. “Not every morning. Some mornings I go to the other stall.” He says this as though he has revealed a complicated secret. I ask what the difference is. “At one place they make stronger tea. At the other, people mind their own business.” He considers the question again. “Actually, the people are the same. It depends on what mood I am in.” He tells me the stall used to have a wooden bench outside, before the owner replaced it with plastic chairs. He still prefers standing near the counter. “You learn a place by returning to it. One visit only tells you where the door is.”`
+    text: `Ajja listens while I describe the tea stall and the owner recognising the family. He smiles when I mention the junction. “The regulars have been arguing about the road for years,” he says. He recognises one of them from the sound of his complaints. “He has been predicting the end of that road for fifteen years.” I ask whether he goes there every morning. “Not every morning. Some mornings I go to the other stall.” He says this as though he has revealed a complicated secret. I ask what the difference is. “At one place they make stronger tea. At the other, people mind their own business.” He considers the question again. “Actually, the people are the same. It depends on what mood I am in.” He tells me the stall used to have a wooden bench outside, before the owner replaced it with plastic chairs. He still prefers standing near the counter. “You learn a place by returning to it. One visit only tells you where the door is.”`
   },
   'wednesday-homecoming': {
     speaker: 'Srinivasa', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT',
@@ -2390,7 +2390,7 @@ export const chapterOneStory: Story = {
   },
   'thursday-homecoming': {
     speaker: 'Saraswathi', background: 'living-room', day: 'THURSDAY', period: 'NIGHT',
-    text: `The market bag is on the counter, and Ajji is checking the coffee powder before putting it away. She asks whether I found everything on the list. I tell her the vendor had to check the back shelf for one item, and that Devika helped explain which stall had the better quality. “She is very particular,” Ajji says, not unkindly. I mention that Devika seemed to have a full day and was trying to get back to work. Ajja, reading the newspaper, says that she is usually organised about her time. “Some people have to be. If they don't protect their hours, someone else will fill them.” Ajji agrees, then asks whether I was polite and let her go. I say I did. “Good. A person can be friendly without keeping someone standing there.” She puts the coffee tin away and asks whether I want to help make dosa batter tomorrow. The question is so ordinary that I answer before thinking about it.`,
+    text: `The market bag is on the counter, and Ajji is checking the coffee powder before putting it away. She asks whether I found everything on the list. I tell her the smaller jaggery packet was out of stock, so I bought the next size, and that the shopkeeper pointed me to the next stall for mustard seeds. I also tell her about Devika, whose folder slipped from her tote just after I finished the shopping. “She is very particular,” Ajji says, not unkindly. I mention that Devika seemed to have a full day and was trying to get back to work. Ajja, reading the newspaper, says that she is usually organised about her time. “Some people have to be. If they don't protect their hours, someone else will fill them.” Ajji agrees, then asks whether I was polite and let her go. I say I did. “Good. A person can be friendly without keeping someone standing there.” She puts the coffee tin away and asks whether I want to help make dosa batter tomorrow. The question is so ordinary that I answer before thinking about it.`,
     choices: [
       { label: 'Ask Ajji to show you how she checks the batter.', next: 'thursday-homecoming-kitchen' },
       { label: 'Ask Ajja what he thinks makes a good neighbour.', next: 'thursday-homecoming-neighbour' }

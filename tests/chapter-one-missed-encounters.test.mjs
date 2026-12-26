@@ -263,3 +263,44 @@ test('Wednesday evening summaries do not assume the optional square route was ta
   assert.doesNotMatch(meera, /describe the path and the square/i);
   assert.match(meera, /I tell him I have not gone in yet/i);
 });
+
+
+test('Tuesday tea-stall visit is recorded whether Candy orders tea or declines it', () => {
+  const choices = chapterOneStory['tuesday-tea'].choices;
+  assert.equal(choices.length, 2);
+  for (const choice of choices) {
+    assert.ok(choice.effects?.some(effect => effect.flag === 'visited-tea-stall'));
+    assert.ok(!choice.effects?.some(effect => effect.character === 'ananya'));
+  }
+  assert.doesNotMatch(chapterOneStory['tuesday-end'].text, /tea in my system/i);
+  assert.doesNotMatch(chapterOneStory['tuesday-homecoming'].text, /the regulars/i);
+});
+
+test('Thursday rain route completes shopping before the Devika encounter and homecoming', () => {
+  assert.equal(chapterOneStory['thursday-awning'].next, 'thursday-shopping');
+  assert.equal(chapterOneStory['thursday-shopping'].next, 'thursday-market-chat');
+  assert.equal(chapterOneStory['thursday-market-chat'].next, 'thursday-encounter');
+  assert.match(chapterOneStory['thursday-list'].text, /small bunch of coriander/i);
+  assert.match(chapterOneStory['thursday-shopping'].text, /smaller one is finished today/i);
+  assert.match(chapterOneStory['thursday-market-chat'].text, /buy a small packet of mustard seeds/i);
+  assert.match(chapterOneStory['thursday-homecoming'].text, /smaller jaggery packet was out of stock/i);
+  assert.match(chapterOneStory['thursday-homecoming'].text, /folder slipped from her tote/i);
+  assert.doesNotMatch(chapterOneStory['thursday-homecoming'].text, /Devika helped explain which stall/i);
+});
+
+
+test('Tuesday tea-stall recognition remains accurate even when Candy declines a drink', () => {
+  const callback = chapterOneStory['saturday-tea-stall-callback'].text;
+  const choice = chapterOneStory['saturday-task-choice'].choices.find(item => item.next === 'saturday-tea-stall-callback');
+  assert.equal(choice?.requiresFlag, 'visited-tea-stall');
+  assert.match(callback, /stopped by with Saraswathi’s shopping list/i);
+  assert.doesNotMatch(callback, /had one tea with less sugar/i);
+});
+
+
+test('Tuesday homecoming does not claim Candy heard the tea-stall regulars when he declined tea', () => {
+  const recap = chapterOneStory['tuesday-homecoming-veranda'].text;
+  assert.match(recap, /describe the tea stall and the owner recognising the family/i);
+  assert.doesNotMatch(recap, /describe the tea stall and the men arguing/i);
+  assert.match(recap, /The regulars have been arguing about the road for years/i);
+});
