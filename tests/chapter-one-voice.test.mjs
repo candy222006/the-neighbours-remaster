@@ -64,3 +64,15 @@ test('every authored Week One scene is reachable from arrival and every route cl
     .map(([id]) => id);
   assert.deepEqual(terminals, ['sunday-end']);
 });
+
+
+test('every Chapter One scene carries explicit day and period metadata', () => {
+  const missing = Object.entries(chapterOneStory)
+    .filter(([, beat]) => !beat.day || !beat.period)
+    .map(([id]) => id);
+  assert.deepEqual(missing, []);
+  assert.equal(chapterOneStory.arrival.day, 'MONDAY');
+  assert.equal(chapterOneStory['veranda-evening'].period, 'EVENING');
+  assert.equal(chapterOneStory['tuesday-later'].day, 'TUESDAY');
+  assert.equal(chapterOneStory['tuesday-ananya'].period, 'LATE_MORNING');
+});
