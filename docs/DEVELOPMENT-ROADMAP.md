@@ -1,5 +1,10 @@
 # Development Roadmap
 
+## Chapter Two — Tara rehearsal communication (27 December 2026)
+
+C2-09, “The message after rehearsal,” is implemented on `story/chapter-two-tara-rehearsal-message`. The optional scene uses Tara's existing weekday-afternoon Nayak-home schedule (Monday, Wednesday or Thursday) from world week three onward, after her first meeting. It reflects her first-meeting choice, gives the player three distinct ways to help her communicate a rehearsal change, stores friendship-only memories, and carries the selected approach into her later music arc. Automated coverage checks schedule availability, recovery, first-meeting priority, integrated resolver priority, relationship boundaries and the later callback. Branch verification is pending.
+
+
 ## Connected neighbour-home interiors — 27 December 2026
 
 Implementation is in progress on the branch `world/connected-neighbour-interiors`. All six principal homes now have explicit room connections: the grandparents' four-room home and the five neighbour-home floor plans. The room navigator shows only rooms directly reachable from the current room; movement cannot teleport across a house. Invitation and family-only access checks remain independent from physical connectivity. Registry validation and automated tests cover missing links, one-way links, disconnected rooms, locked rooms and non-adjacent movement. This is a navigation foundation only: final illustrated interiors, the first reusable animated doorway transition is now implemented with a reduced-motion path. More expressive room staging, time-aware household activity and richer environmental interactions remain outstanding. The first exact-head CI exposed a missing kitchen room in Devika's floor plan; that room has now been authored. The final exact-head CI run #52018349585 passed all 364 tests, story/relationship validation, TypeScript checking and production build. PR #157 remains open pending merge.

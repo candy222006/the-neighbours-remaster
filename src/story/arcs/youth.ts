@@ -222,8 +222,15 @@ export function getTaraArcEvent(day: WorldDay, period: WorldPeriod, locationId: 
     const callback = has(flags, 'tara-first-intent') ? 'She remembers that I asked what the ending should make people feel.'
       : has(flags, 'tara-first-group') ? 'She has written the other players’ suggestions beside her preferred ending.'
       : 'She has added a note to listen to the full arrangement before making the final call.';
+    const chapterTwoCallback = has(flags, 'c2-tara-intention')
+      ? 'She has started each rehearsal message with the musical intention before listing the count.'
+      : has(flags, 'c2-tara-communication')
+        ? 'The shared notes now include one clear reference recording and a specific note about each change.'
+        : has(flags, 'c2-tara-accountability')
+          ? 'She has been more direct about naming her own changes instead of expecting the others to guess.'
+          : '';
     return event('tara-arc-arrangement', key, 'Tara', 'Not every change is a challenge', 'square', 'tara-arc-1-complete',
-      'Tara is sitting on the low wall near the square, tapping the set list against her knee. ' + callback + ' One of the other students wants to change the transition into the final song. Tara thinks the current version is stronger, and she has already argued for it twice. “I know I sound like I am defending a throne. I just spent ages getting the timing right.” She looks down at the page. “If I let the transition change, I do not want the whole thing to lose its shape. But I also do not want the others to feel like I only asked for their input after I had decided.”',
+      'Tara is sitting on the low wall near the square, tapping the set list against her knee. ' + callback + ' ' + chapterTwoCallback + ' One of the other students wants to change the transition into the final song. Tara thinks the current version is stronger, and she has already argued for it twice. “I know I sound like I am defending a throne. I just spent ages getting the timing right.” She looks down at the page. “If I let the transition change, I do not want the whole thing to lose its shape. But I also do not want the others to feel like I only asked for their input after I had decided.”',
       [
         { label: 'Suggest trying both transitions once before deciding.', response: '“A rehearsal test. Fine. Then we are arguing about what we hear, not who came up with it.”', effects: effect(key, { trust: 1, respect: 1 }, 'Candy suggested that Tara compare the arrangements in rehearsal rather than win the argument.', 'tara-arc-rehearse') },
         { label: 'Tell her to explain what the current transition is meant to achieve.', response: '“I can explain the reason without making it sound like the other idea is stupid. That would be a start.”', effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy encouraged Tara to explain her musical reasoning without dismissing her collaborators.', 'tara-arc-explain') },
@@ -390,6 +397,60 @@ export function getRohanChapterTwoEvent(
         label: 'Offer to bring a game you both can play while others arrive.',
         response: '“That works, but the evening should still be good if you cannot make it. I do not want the plan depending on one person.”',
         effects: effect(key, { respect: 1, trust: 1 }, 'Candy offered a shared game for early arrivals while leaving the evening independent of his attendance.', 'c2-rohan-reciprocal')
+      }
+    ]
+  );
+}
+
+
+export function getTaraChapterTwoEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: LocationId,
+  flags: string[],
+  week: number
+): CharacterArcEvent | null {
+  const key: YouthKey = 'tara-nayak';
+  if (
+    week < 3 ||
+    !has(flags, 'met-tara') ||
+    !['MONDAY', 'WEDNESDAY', 'THURSDAY'].includes(day) ||
+    period !== 'AFTERNOON' ||
+    locationId !== 'nayak-home' ||
+    has(flags, 'c2-tara-rehearsal-message-complete')
+  ) return null;
+
+  const callback = has(flags, 'tara-first-intent')
+    ? 'She is still thinking about the feeling she wants the full set to leave behind.'
+    : has(flags, 'tara-first-group')
+      ? 'She has kept the other players’ suggestions beside her own notes.'
+      : has(flags, 'tara-first-music')
+        ? 'The short recording she played for me is still saved beside the rehearsal notes.'
+        : '';
+
+  return event(
+    'c2-tara-rehearsal-message',
+    key,
+    'Tara',
+    'The message after rehearsal',
+    'nayak-home',
+    'c2-tara-rehearsal-message-complete',
+    'Tara has a rehearsal recording open on her laptop. She plays a short section, stops it, and listens again. ' + callback + ' “I changed the transition after rehearsal. I thought everyone understood what I meant, but apparently I explained it in the least useful way possible.” She rolls her eyes at herself. “One person followed the old arrangement, another tried the new one, and I got annoyed because they were not doing the same thing. Which is, technically, my fault.” She looks at the message thread, then back at the recording. “I want to send something useful while everyone still remembers what happened. I just need to work out what I should actually say.” She does not wait for me to write it for her; the phone is already in her hand.',
+    [
+      {
+        label: 'Ask what she wants the transition to sound like before discussing the instructions.',
+        response: '“The feeling first, then the count. I can send a reference recording that makes the intention clear instead of assuming they heard it in my head.”',
+        effects: effect(key, { familiarity: 1, respect: 1 }, 'Candy helped Tara clarify the musical intention before explaining the rehearsal change.', 'c2-tara-intention')
+      },
+      {
+        label: 'Suggest sending the revised arrangement with one specific note about the change.',
+        response: '“One note, one recording, and the exact bar where it changes. That is much better than another paragraph in the group chat.”',
+        effects: effect(key, { trust: 1, respect: 1 }, 'Candy suggested a concise, specific rehearsal message so the group could follow the new arrangement.', 'c2-tara-communication')
+      },
+      {
+        label: 'Tell her it is good that she noticed her own part in the confusion.',
+        response: '“I can own that without turning the whole rehearsal into a disaster. I will say what I changed and what I should have told them.”',
+        effects: effect(key, { familiarity: 1, trust: 1 }, 'Candy encouraged Tara to take responsibility for the unclear rehearsal change without catastrophising it.', 'c2-tara-accountability')
       }
     ]
   );
