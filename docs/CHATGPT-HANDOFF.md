@@ -1,3 +1,13 @@
+## Current handoff override — 26 December 2026 (Week Two missed-introduction recovery verification)
+
+- **Merged PR #106:** [Verify Week Two recovery for missed principal-neighbour introductions](https://github.com/candy222006/the-neighbours-remaster/pull/106). Test-only merge commit: `dc3f1b0b8ee36d3f000251c3f844c822328f0e3c`.
+- Added executable regression coverage in `tests/chapter-one-missed-encounters.test.mjs` for the real Ananya, Meera and Devika arc selectors. With all Week One meeting flags absent, each selector offers its authored first-meeting recovery at the correct Week Two day/period/location; every response sets that character's `met-*` flag and completes the intended introductory stage. Separate assertions confirm none of the three recovery scenes appears during Week One.
+- The test helper now resolves the relative TypeScript import graph for Ananya's modular arc before importing it from the test runner. The first two CI attempts exposed, respectively, a quote typo and the test runner's data-URL limitation with relative imports; both were corrected. **Final exact-head verification:** GitHub Actions run [#51973870997](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51973870997) passed story/relationship validation, TypeScript checking and production build on `7b6de0e54d83dad73a2c9fd5192030bcfb3e13f2`.
+- Runtime behaviour was not changed. This verifies first-meeting recovery for the three principal neighbour leads; it is not full campaign accessibility certification.
+- **Runtime main at merge:** `dc3f1b0b8ee36d3f000251c3f844c822328f0e3c`. Post-merge main run #51973983125 was queued when this handoff was written; refresh before claiming post-merge CI.
+- No artwork was inspected, modified, generated or integrated; the asset-upload hold remains active. No Android packaging or playtesting was performed.
+- **Next:** continue the Week One chronological continuity and optional-scene review, then reconcile the first-pass screenplay against runtime. Keep any newly found route issues backed by executable regression tests. Do not request interim browser playtesting; Android packaging remains deferred.
+
 ## Current handoff override — 26 December 2026 (Week One Ananya/Devika voice touch-up)
 
 - **Merged PR #105:** [Add two natural Kannada switches to Ananya and Devika's Week One scenes](https://github.com/candy222006/the-neighbours-remaster/pull/105). Runtime merge commit: `7f84c034a9656f5a67f837988a18f25f1bf1e942`.
