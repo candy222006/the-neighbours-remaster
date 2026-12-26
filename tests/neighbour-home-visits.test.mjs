@@ -105,3 +105,27 @@ test('visit lifecycle rejects unknown homes and supports the two newly authored 
   assert.equal(nayak.ok, true);
   assert.equal(nayak.state.roomId, 'front-veranda');
 });
+
+test('home actions return authored responses, persistent memory flags and invitation state', () => {
+  const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
+  const knocked = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'front-door', 'knock');
+  assert.equal(knocked.ok, true);
+  assert.equal(knocked.invited, true);
+  assert.equal(knocked.responseText, '{resident} answers the door and welcomes you into the shared part of the house.');
+  assert.equal(knocked.storyFlag, 'home-memory:ananya-home:door-answered');
+  const welcomedInside = visits.moveWithinNeighbourHome(knocked.state, 'living-room', { invited: knocked.invited, familyAccess: false });
+  assert.equal(welcomedInside.ok, true);
+  assert.equal(welcomedInside.state.roomId, 'living-room');
+
+  const livingRoom = visits.moveWithinNeighbourHome(started.state, 'living-room', { invited: false, familyAccess: false });
+  const talked = visits.performNeighbourHomeAction(livingRoom.state, 'living-room', 'living-room-sofa', 'talk');
+  assert.equal(talked.ok, true);
+  assert.equal(talked.invited, true);
+  assert.match(talked.responseText, /talking with the household/);
+
+  const seated = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'veranda-seating', 'sit');
+  assert.equal(seated.ok, true);
+  assert.equal(seated.invited, false);
+  assert.match(seated.responseText, /shaded veranda bench/);
+  assert.equal(seated.storyFlag, 'home-memory:ananya-home:veranda-seating');
+});

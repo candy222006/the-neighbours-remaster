@@ -39,6 +39,8 @@ export type NeighbourHomeHotspot = {
   label: string;
   description: string;
   actions: NeighbourHomeAction[];
+  /** Action-specific authored feedback; unspecified actions use the shared fallback. */
+  actionResponses?: Partial<Record<NeighbourHomeAction, string>>;
   /** Optional narrative flag consumed by story/integration code. */
   storyFlag?: string;
 };
@@ -82,14 +84,18 @@ const ananyaHome: NeighbourHome = {
           label: 'The veranda seating',
           description:
             'A comfortable place to wait or talk without immediately stepping into the family’s private space.',
-          actions: ['sit', 'look']
+          actions: ['sit', 'look'],
+          actionResponses: { sit: "You settle on the shaded veranda bench for a moment. The lane carries on outside while the sounds of family life drift through the open doorway." },
+          storyFlag: 'home-memory:ananya-home:veranda-seating'
         },
         {
           id: 'front-door',
           label: 'The front door',
           description:
             'The main entrance. Whether the family is ready for visitors depends on the moment, not simply on the door being present.',
-          actions: ['knock', 'leave']
+          actions: ['knock', 'leave'],
+          actionResponses: { knock: "{resident} answers the door and welcomes you into the shared part of the house." },
+          storyFlag: 'home-memory:ananya-home:door-answered'
         },
         {
           id: 'veranda-plants',
@@ -112,7 +118,9 @@ const ananyaHome: NeighbourHome = {
           label: 'Family photographs',
           description:
             'Photographs from ordinary days and important occasions. They offer glimpses of the family without turning the room into an exposition wall.',
-          actions: ['look']
+          actions: ['look'],
+          actionResponses: { look: "The photographs catch ordinary family moments rather than formal poses. You get a quiet sense of how much of the household's life happens together." },
+          storyFlag: 'home-memory:ananya-home:family-photographs'
         },
         {
           id: 'living-room-books',
@@ -126,7 +134,10 @@ const ananyaHome: NeighbourHome = {
           label: 'The sofa',
           description:
             'The natural place for a longer conversation when the family has time.',
-          actions: ['sit', 'talk']
+          actions: ['sit', 'talk'],
+          actionResponses: { sit: "You take a seat on the sofa. The room feels comfortable in the way a space does when the family uses it every day.",
+            talk: "You spend a little time talking with the household. The conversation moves naturally between the week and ordinary things happening at home." },
+          storyFlag: 'home-memory:ananya-home:living-room-conversation'
         }
       ]
     },
@@ -149,7 +160,9 @@ const ananyaHome: NeighbourHome = {
           label: 'The family noticeboard',
           description:
             'A practical collection of reminders and small bits of paper that help keep a busy household organised.',
-          actions: ['browse', 'look']
+          actions: ['browse', 'look'],
+          actionResponses: { browse: "You look over the family reminders: school timings, small errands and notes that keep a busy household in step." },
+          storyFlag: 'home-memory:ananya-home:noticeboard'
         }
       ]
     },
@@ -165,7 +178,9 @@ const ananyaHome: NeighbourHome = {
           label: 'The kitchen counter',
           description:
             'The main work surface, with signs of whatever the household has been preparing recently.',
-          actions: ['look', 'help']
+          actions: ['look', 'help'],
+          actionResponses: { help: "You clear a little space on the counter and put a few things within easy reach. It is a small task, but it makes the visit feel less like being hosted and more like being included." },
+          storyFlag: 'home-memory:ananya-home:kitchen-help'
         },
         {
           id: 'kitchen-window',
@@ -188,14 +203,19 @@ const ananyaHome: NeighbourHome = {
           label: 'The children’s things',
           description:
             'Toys, books or a half-finished activity that suggest what the children have been doing recently.',
-          actions: ['look', 'play']
+          actions: ['look', 'play'],
+          actionResponses: { play: "The children show you the half-finished activity and invite you to add a piece. The rules change halfway through, which seems to be part of the fun." },
+          storyFlag: 'home-memory:ananya-home:family-room-play'
         },
         {
           id: 'family-room-shelf',
           label: 'The low shelf',
           description:
             'A shelf of games, storybooks and objects used by the whole family.',
-          actions: ['browse', 'play']
+          actions: ['browse', 'play'],
+          actionResponses: { browse: "You look through the storybooks and games on the low shelf. Several have clearly been brought out and put away many times.",
+            play: "You choose a game from the shelf and spend a little time playing. The room becomes lively without anyone needing to organise it." },
+          storyFlag: 'home-memory:ananya-home:family-shelf'
         }
       ]
     },
@@ -234,14 +254,19 @@ const ananyaHome: NeighbourHome = {
           label: 'Garden seating',
           description:
             'A shaded spot for a conversation away from the busier rooms.',
-          actions: ['sit', 'talk']
+          actions: ['sit', 'talk'],
+          actionResponses: { sit: "You sit in the garden shade for a few minutes. The sounds of the house drift in from behind you.",
+            talk: "The garden gives the conversation a little breathing room. You talk without needing to fill every pause." },
+          storyFlag: 'home-memory:ananya-home:garden-seating'
         },
         {
           id: 'garden-play-space',
           label: 'The play space',
           description:
             'A lived-in patch of garden where the children can play. What is left here may change from one visit to another.',
-          actions: ['look', 'play']
+          actions: ['look', 'play'],
+          actionResponses: { play: "A quick game begins in the open patch of garden. It changes shape as soon as everyone joins in." },
+          storyFlag: 'home-memory:ananya-home:garden-play'
         }
       ]
     }
@@ -252,9 +277,18 @@ function hotspot(
   id: string,
   label: string,
   description: string,
-  actions: NeighbourHomeAction[]
+  actions: NeighbourHomeAction[],
+  actionResponses?: Partial<Record<NeighbourHomeAction, string>>,
+  storyFlag?: string
 ): NeighbourHomeHotspot {
-  return { id, label, description, actions };
+  return {
+    id,
+    label,
+    description,
+    actions,
+    ...(actionResponses ? { actionResponses } : {}),
+    ...(storyFlag ? { storyFlag } : {})
+  };
 }
 
 function room(
@@ -280,12 +314,12 @@ const meeraHome: NeighbourHome = {
       [
         hotspot('photo-wall', 'The photographs', 'A changing collection of Meera’s own photographs: street details, people, weather and small things most visitors might walk past.', ['look', 'browse']),
         hotspot('camera-bag', 'The camera bag', 'A well-used camera bag rests beside the low table. Its straps are softened from being carried around town.', ['look']),
-        hotspot('living-sofa', 'The sofa', 'A comfortable place to sit while Meera talks through whatever she has been photographing lately.', ['sit', 'talk'])
+        hotspot('living-sofa', 'The sofa', 'A comfortable place to sit while Meera talks through whatever she has been photographing lately.', ['sit', 'talk'], { talk: 'Meera talks through a few photographs she has been working on. The conversation moves between the pictures and the small details of the town that caught her eye.' }, 'home-memory:meera-home:living-sofa')
       ]),
     room('workroom', 'Photography workspace', 'invitation',
       'A practical work area with a computer, editing references, memory-card cases and prints in different stages of selection. The room is busy, but everything has a place Meera can find again.',
       [
-        hotspot('editing-desk', 'The editing desk', 'A screen, notebook and a few marked prints show the patient work that happens after a photograph is taken.', ['look', 'browse']),
+        hotspot('editing-desk', 'The editing desk', 'A screen, notebook and a few marked prints show the patient work that happens after a photograph is taken.', ['look', 'browse'], { browse: 'You compare a few marked prints. Small differences in light and framing become easier to see when the photographs sit side by side.' }, 'home-memory:meera-home:editing-desk'),
         hotspot('print-rack', 'The print rack', 'Small prints are clipped in loose groups. Some are finished; others are being compared for tone and framing.', ['browse', 'look'])
       ]),
     room('kitchen', 'Kitchen', 'invitation',
@@ -298,7 +332,7 @@ const meeraHome: NeighbourHome = {
       'The balcony catches good natural light for much of the day. Pots of green plants sit beside a small chair, and the view offers a quiet angle over the lane.',
       [
         hotspot('balcony-plants', 'The plants', 'The pots are arranged to make use of the light. A few leaves have been turned towards the open side.', ['look', 'help']),
-        hotspot('balcony-chair', 'The chair', 'A simple chair faces the brighter side of the balcony. It is one of Meera’s favourite places to wait for the right light.', ['sit'])
+        hotspot('balcony-chair', 'The chair', 'A simple chair faces the brighter side of the balcony. It is one of Meera’s favourite places to wait for the right light.', ['sit'], { sit: 'You take the chair for a moment and watch the light shift across the lane. From here, even familiar corners look a little different.' }, 'home-memory:meera-home:balcony-chair')
       ])
   ]
 };
@@ -315,14 +349,14 @@ const devikaHome: NeighbourHome = {
       'The room is quiet and orderly. Books occupy a full wall, while a few personal objects and a comfortable chair keep the space from feeling like a waiting room.',
       [
         hotspot('library-shelves', 'The bookshelves', 'Legal references sit alongside novels, essays and books that have clearly been read more than once.', ['look', 'browse']),
-        hotspot('reading-chair', 'The reading chair', 'A neatly placed throw rests over the arm. The chair is angled towards the light rather than the television.', ['sit', 'talk']),
+        hotspot('reading-chair', 'The reading chair', 'A neatly placed throw rests over the arm. The chair is angled towards the light rather than the television.', ['sit', 'talk'], { sit: 'You settle into the chair for a few minutes. The room is quiet without feeling empty.', talk: 'You and Devika talk in an unhurried way, with the books nearby giving the conversation an easy place to wander.' }, 'home-memory:devika-home:reading-chair'),
         hotspot('framed-print', 'The framed print', 'A restrained print hangs above a low cabinet. Its placement feels deliberate, not decorative for its own sake.', ['look'])
       ]),
     room('dining-area', 'Dining area', 'invitation',
       'A small dining space connects the kitchen to the living room. It is arranged for everyday use and kept clear enough to work without fuss.',
       [
         hotspot('dining-table', 'The dining table', 'The table is set for one or two people, with a folder and a coaster placed neatly to one side.', ['look', 'sit']),
-        hotspot('tea-tray', 'The tea tray', 'A simple tray and cups are ready for a quiet break between calls.', ['look', 'help'])
+        hotspot('tea-tray', 'The tea tray', 'A simple tray and cups are ready for a quiet break between calls.', ['look', 'help'], { help: 'You help set out the cups and straighten the tray. It is a small courtesy, not a task that needs turning into an event.' }, 'home-memory:devika-home:tea-tray')
       ]),
     room('study', 'Study', 'family-only',
       'A private workroom with a desk, closed storage and shelves of professional material. Personal papers remain private; the room should communicate her work without inviting the player to inspect confidential documents.',
@@ -352,14 +386,14 @@ const shettyHome: NeighbourHome = {
       [
         hotspot('veranda-plants', 'Deepa’s plants', 'The pots are healthy and varied, with a few new shoots that look recently tended.', ['look', 'help']),
         hotspot('shoe-rack', 'The shoe rack', 'Several pairs are lined up with varying degrees of care. One small pair has been left at an angle.', ['look']),
-        hotspot('front-door', 'The front door', 'The main entrance. A visit depends on whether the family is free, not simply on whether someone answers.', ['knock', 'leave'])
+        hotspot('front-door', 'The front door', 'The main entrance. A visit depends on whether the family is free, not simply on whether someone answers.', ['knock', 'leave'], { knock: '{resident} answers the door and welcomes you into the shared part of the house.' }, 'home-memory:shetty-home:door-answered')
       ]),
     room('living-room', 'Living room', 'guest',
       'A comfortable shared room with family photographs, a practical sofa and a low shelf that Kabir seems to regard as an extension of his play area.',
       [
         hotspot('family-photographs', 'Family photographs', 'The photographs show ordinary family occasions and a few trips. They make the household feel close without turning the room into a display.', ['look']),
-        hotspot('game-shelf', 'The game shelf', 'Board games and a few half-finished puzzles share the shelf with books and everyday objects.', ['browse', 'play']),
-        hotspot('living-sofa', 'The sofa', 'A natural place to sit and talk when Kiran and Deepa have a moment between responsibilities.', ['sit', 'talk'])
+        hotspot('game-shelf', 'The game shelf', 'Board games and a few half-finished puzzles share the shelf with books and everyday objects.', ['browse', 'play'], { play: 'You choose a board game from the shelf. The first few moves are cautious; then the room fills with the easy back-and-forth of a family game.' }, 'home-memory:shetty-home:game-shelf'),
+        hotspot('living-sofa', 'The sofa', 'A natural place to sit and talk when Kiran and Deepa have a moment between responsibilities.', ['sit', 'talk'], { talk: 'You spend a little time talking with Kiran and Deepa. The conversation stays practical and warm, with family routines filling in the details.' }, 'home-memory:shetty-home:living-sofa')
       ]),
     room('kitchen', 'Kitchen and dining area', 'invitation',
       'The kitchen opens into the dining area. It is organised for a household with different schedules, school mornings and meals that rarely happen at exactly the same time.',
@@ -371,7 +405,7 @@ const shettyHome: NeighbourHome = {
       'A flexible room where Isha can work on visual projects and Kabir can spread out toys or building pieces. Their activities overlap without making the room feel like it belongs to only one person.',
       [
         hotspot('isha-design-board', 'Isha’s design board', 'A few visual references, colour studies and photographs are pinned together. It looks like an evolving project, not a finished presentation.', ['look', 'browse']),
-        hotspot('kabir-builds', 'Kabir’s building pieces', 'A small construction has been left mid-project. It is clearly important to its creator and may be rebuilt differently next time.', ['look', 'play']),
+        hotspot('kabir-builds', 'Kabir’s building pieces', 'A small construction has been left mid-project. It is clearly important to its creator and may be rebuilt differently next time.', ['look', 'play'], { play: 'Kabir explains what the construction is supposed to become. You help hold a piece steady while he decides where the next part belongs.' }, 'home-memory:shetty-home:kabir-builds'),
         hotspot('shared-books', 'The shared books', 'A mixture of picture books, school reading and magazines sits within easy reach.', ['browse', 'look'])
       ]),
     room('back-garden', 'Back garden', 'invitation',
@@ -397,14 +431,14 @@ const nayakHome: NeighbourHome = {
       [
         hotspot('veranda-planters', 'The planters', 'A few hardy plants are arranged where they catch the morning light.', ['look', 'help']),
         hotspot('bird-feeder', 'The bird feeder', 'A small feeder hangs near the edge of the veranda. It is kept clean and filled when someone remembers.', ['look']),
-        hotspot('front-door', 'The front door', 'A straightforward entrance to a family home. The household may be occupied even when someone is at home.', ['knock', 'leave'])
+        hotspot('front-door', 'The front door', 'A straightforward entrance to a family home. The household may be occupied even when someone is at home.', ['knock', 'leave'], { knock: '{resident} answers the door and welcomes you into the shared part of the house.' }, 'home-memory:nayak-home:door-answered')
       ]),
     room('living-room', 'Living room', 'guest',
       'A relaxed shared space where family members can read, listen to music or talk without needing to make an occasion of it.',
       [
-        hotspot('music-shelf', 'The music shelf', 'A small collection of speakers, albums and everyday devices reflects different tastes in the household.', ['look', 'browse']),
-        hotspot('board-games', 'The board games', 'A few games are stacked within reach. Some have been played often enough for the boxes to show it.', ['browse', 'play']),
-        hotspot('living-sofa', 'The sofa', 'A comfortable seat with a clear view of the garden side of the house.', ['sit', 'talk'])
+        hotspot('music-shelf', 'The music shelf', 'A small collection of speakers, albums and everyday devices reflects different tastes in the household.', ['look', 'browse'], { browse: 'You look over the speakers, albums and small devices. The collection suggests that music is something the household shares in different ways.' }, 'home-memory:nayak-home:music-shelf'),
+        hotspot('board-games', 'The board games', 'A few games are stacked within reach. Some have been played often enough for the boxes to show it.', ['browse', 'play'], { play: 'You pick a game from the stack and spend a little time playing. The rules come back quickly once the first round begins.' }, 'home-memory:nayak-home:board-games'),
+        hotspot('living-sofa', 'The sofa', 'A comfortable seat with a clear view of the garden side of the house.', ['sit', 'talk'], { talk: 'You spend a little time talking with the household. The conversation drifts between ordinary plans and the small things everyone has been doing lately.' }, 'home-memory:nayak-home:living-sofa')
       ]),
     room('study', 'Study and work corner', 'invitation',
       'A shared work area used for school preparation, business paperwork and the occasional quiet stretch of reading. It is practical rather than formal.',
@@ -422,7 +456,7 @@ const nayakHome: NeighbourHome = {
       'A green outdoor corner with enough room to sit, water the plants or spend a little time away from the day’s noise.',
       [
         hotspot('garden-plants', 'The garden plants', 'The plants are arranged for easy care, with a few pots showing new growth.', ['look', 'help']),
-        hotspot('garden-seat', 'The garden seat', 'A shaded place to sit and talk without needing to plan anything elaborate.', ['sit', 'talk'])
+        hotspot('garden-seat', 'The garden seat', 'A shaded place to sit and talk without needing to plan anything elaborate.', ['sit', 'talk'], { sit: 'You take the shaded seat for a while. The garden gives the house a quieter edge, away from the busier shared rooms.', talk: 'You talk for a few minutes with the garden around you. Nothing needs to be organised; it is simply an easy place to catch up.' }, 'home-memory:nayak-home:garden-seat')
       ])
   ]
 };
@@ -551,6 +585,7 @@ export function canEnterNeighbourRoom(
 export function validateNeighbourHomes(homes: NeighbourHome[] = NEIGHBOUR_HOMES): string[] {
   const errors: string[] = [];
   const homeIds = new Set<string>();
+  const storyFlags = new Set<string>();
 
   for (const home of homes) {
     if (homeIds.has(home.id)) errors.push(`Duplicate home id: ${home.id}`);
@@ -570,6 +605,21 @@ export function validateNeighbourHomes(homes: NeighbourHome[] = NEIGHBOUR_HOMES)
         if (hotspotIds.has(qualifiedId)) errors.push(`${home.id}: duplicate hotspot ${qualifiedId}`);
         hotspotIds.add(qualifiedId);
         if (hotspot.actions.length === 0) errors.push(`${home.id}: hotspot ${qualifiedId} has no action`);
+        for (const [action, response] of Object.entries(hotspot.actionResponses ?? {})) {
+          if (!hotspot.actions.includes(action as NeighbourHomeAction)) {
+            errors.push(`${home.id}: hotspot ${qualifiedId} has a response for unavailable action ${action}`);
+          }
+          if (typeof response !== 'string' || response.trim().length < 20) {
+            errors.push(`${home.id}: hotspot ${qualifiedId} has an empty or too-short ${action} response`);
+          }
+          if (response.includes('{resident}') && action !== 'knock') {
+            errors.push(`${home.id}: hotspot ${qualifiedId} uses the resident placeholder outside a knock response`);
+          }
+        }
+        if (hotspot.storyFlag) {
+          if (storyFlags.has(hotspot.storyFlag)) errors.push(`${home.id}: duplicate hotspot story flag ${hotspot.storyFlag}`);
+          storyFlags.add(hotspot.storyFlag);
+        }
       }
     }
 
