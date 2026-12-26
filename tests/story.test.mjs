@@ -1516,7 +1516,10 @@ test('Week One includes substantial family homecoming scenes after the town and 
   assert.deepEqual(story['thursday-homecoming'].choices.map(choice => choice.next), [
     'thursday-homecoming-kitchen', 'thursday-homecoming-neighbour'
   ]);
-  assert.deepEqual(story['saturday-evening-home'].choices.map(choice => choice.next), [
+  assert.equal(story['saturday-evening-home'].next, 'saturday-evening-home-reflection');
+  assert.equal(story['saturday-evening-home-reflection'].day, 'SATURDAY');
+  assert.equal(story['saturday-evening-home-reflection'].period, 'EVENING');
+  assert.deepEqual(story['saturday-evening-home-reflection'].choices.map(choice => choice.next), [
     'saturday-evening-garden', 'saturday-evening-neighbours'
   ]);
   for (const id of [
@@ -1527,6 +1530,19 @@ test('Week One includes substantial family homecoming scenes after the town and 
   ]) {
     assert.ok(story[id].text.length > 400, id + ' should add a distinct family exchange');
   }
+});
+
+
+test('Saturday homecoming uses two readable beats without losing its choices', () => {
+  assert.equal(story['saturday-evening-home'].next, 'saturday-evening-home-reflection');
+  assert.equal(story['saturday-evening-home'].choices, undefined);
+  assert.equal(story['saturday-evening-home-reflection'].day, 'SATURDAY');
+  assert.equal(story['saturday-evening-home-reflection'].period, 'EVENING');
+  assert.deepEqual(story['saturday-evening-home-reflection'].choices.map(choice => choice.next), [
+    'saturday-evening-garden', 'saturday-evening-neighbours'
+  ]);
+  assert.ok(story['saturday-evening-home'].text.length > 500);
+  assert.ok(story['saturday-evening-home-reflection'].text.length > 500);
 });
 
 test('every Week One scene target exists and every authored scene is reachable', () => {
