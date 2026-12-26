@@ -2650,12 +2650,10 @@ function renderHomeExploration(): void {
   } else homeStory.hidden = true;
   const navigation = $('#home-room-nav');
   navigation.innerHTML = '';
-  for (const candidate of HOME_ROOMS) {
+  for (const candidate of HOME_ROOMS.filter(item => room.connections.includes(item.id))) {
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = candidate.title;
-    button.setAttribute('aria-pressed', String(candidate.id === room.id));
-    button.className = candidate.id === room.id ? 'is-current' : '';
     button.addEventListener('click', () => openHomeExploration(candidate.id));
     navigation.append(button);
   }
