@@ -201,3 +201,17 @@ test('Ananya, Meera and Devika retain distinct conversational voices', () => {
   assert.match(devika, /deliberate about it/i);
   assert.match(devika, /three people volunteer for one day each/i);
 });
+
+
+test('Ananya and Devika retain natural Kannada in their quieter Week One exchanges', () => {
+  assert.match(
+    chapterOneStory['friday-ananya-work'].text,
+    /ಸ್ವಲ್ಪ ಸಮಯ ನನಗಾಗಿಯೂ ಇಟ್ಟುಕೊಳ್ಳಬೇಕು/,
+    'Ananya should code-switch naturally while talking about protecting personal time'
+  );
+  assert.match(
+    chapterOneStory['saturday-team-devika'].text,
+    /ನೀರು ಹಾಕೋಕೆ ಬೆಳಕು ಬೇಕಿಲ್ಲ/,
+    'Devika should retain her dry, familiar voice during the practical watering-rota exchange'
+  );
+});
