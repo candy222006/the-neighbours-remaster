@@ -7,9 +7,18 @@
 
 This roadmap describes the complete intended scope of THE NEIGHBOURS: an offline-capable, landscape-first, first-person 2D life simulation with visual-novel storytelling. The player should feel present in a lived-in neighbourhood: moving between places, exploring rooms, using personal devices, meeting people in context and seeing the world respond.
 
-This document was audited against the current `main` branch on 27 December 2026 (baseline `d32fb4d82cf70be2e1dfdc200d0f18aaaff42f14`). Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
+This document was audited against the current `main` branch on 27 December 2026 (baseline `d4e6516c1a3c174bb3036dfe829faf28495c5e8a`). Statuses describe code that exists in the repository; they do not imply a full playtest or real-device verification. Per the user's direction, do not request an interim browser playthrough; reserve the first full player experience for the completed Android build.
 
-## Latest progress update — 27 December 2026 (public-place daily life and opening hours)
+## Latest progress update — 27 December 2026 (public-place opening hours)
+
+PR #154, [Add recurring regulars and time-costed conversations to Old Junction tea stall](https://github.com/candy222006/the-neighbours-remaster/pull/154), is merged as `d32fb4d82cf70be2e1dfdc200d0f18aaaff42f14`. Exact-head CI #52011108346 passed all 346 tests, story/relationship validation, TypeScript checking and production build; post-merge main CI #52011333531 passed. Shankar and Basavaraj have selective weekly routines and distinct Kannada-English conversations; free-roam chats consume a period and persist in history/journal.
+
+PR #155, [Show public business opening hours across the town map](https://github.com/candy222006/the-neighbours-remaster/pull/155), is merged as `d4e6516c1a3c174bb3036dfe829faf28495c5e8a`. Exact-head CI #52011951378 passed all tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI #52012199784 is running. Public-business hours derive from existing daily activity periods; the map and free-roam place list show open/closed status, and closed businesses cannot be entered from the map. The market closes earlier than the other shops. The first free-roam visit to Ravi Stores is remembered for map re-entry.
+
+The next public-place slice is persistent repeat-visit memory and contextual vendor/owner callbacks. Mira's audio foundation remains on draft PR #153 and must be reconciled after the shared `src/main.ts` and project-document changes in PR #155.
+
+
+## Previous public-place update — 27 December 2026 (market, bakery and tea stall)
 
 PR #154, [Add recurring regulars and time-costed conversations to Old Junction tea stall](https://github.com/candy222006/the-neighbours-remaster/pull/154), is merged as `d32fb4d82cf70be2e1dfdc200d0f18aaaff42f14`. Exact-head CI #52011108346 passed all 346 tests, story/relationship validation, TypeScript checking and production build; post-merge main CI #52011333531 passed. Shankar and Basavaraj now have selective weekly routines and distinct Kannada-English conversations; free-roam chats consume a period and persist in history/journal.
 
