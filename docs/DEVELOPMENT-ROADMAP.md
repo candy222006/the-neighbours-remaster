@@ -19,8 +19,6 @@ The next public-place slice is in progress on `world/tea-stall-regulars`. It add
 
 The project-wide source review and ordered execution plan is documented in [PROJECT-REWIND-AND-PROGRESS-PLAN.md](PROJECT-REWIND-AND-PROGRESS-PLAN.md). Chapter Two currently has C2-01/C2-12 and C2-02 through C2-08 represented in runtime; C2-09 through C2-14 remain script-only. The 5–6-hour duration is a future acceptance target, not current playtime.
 
-The project-wide source review and ordered execution plan is documented in [PROJECT-REWIND-AND-PROGRESS-PLAN.md](PROJECT-REWIND-AND-PROGRESS-PLAN.md). Chapter Two currently has C2-01/C2-12 and C2-02 through C2-08 represented in runtime; C2-09 through C2-14 remain script-only. The 5–6-hour duration is a future acceptance target, not current playtime.
-
 The Sunday veranda callback hub now allows multiple earned optional callbacks before the player chooses one of the three chapter-closing options. All 17 callback choices are one-shot, return to the follow-up hub, and disappear after selection; other eligible callbacks remain available. This fixes the previous behaviour where most callbacks ended the chapter immediately.
 
 PR #147, [Make neighbour-home interactions meaningful and persistent](https://github.com/candy222006/the-neighbours-remaster/pull/147), is merged as `b79a0d00592e7ca4e95fb65e5063fbecbdb7cd9d`. Exact-head CI #52006209128 and post-merge main CI #52006445087 passed. PR #148, [Record neighbour-home interaction milestone](https://github.com/candy222006/the-neighbours-remaster/pull/148), is also merged; exact-head CI #52006681840 and post-merge main CI #52006876407 passed.
