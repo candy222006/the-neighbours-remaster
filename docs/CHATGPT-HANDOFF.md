@@ -1203,3 +1203,9 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **PR #153** remains draft and unmerged. Do not touch art/story/save/Android wrapper; no Android device test has been performed.
 
 - **Location-specific water prototype:** the existing authored green walking path and lakeside now resolve to separate nature scenes. Both add a very soft synthetic water texture with leaves/birds; no water layer plays around the residential homes. There is no dedicated river location in the current first-week place list, so do not invent one or route river audio to an unrelated scene.
+
+## Current handoff override — 27 December 2026 (nature asset research)
+
+- Added audition-only nature candidates to the asset register and audition sheet: CC0 Chalakudy River ambience recorded in Aluva, Kerala (43 MB WAV); CC0 Lakeshore Birds (574 KB MP3); CC BY 4.0 Nilgiris/Western Ghats forest ambience (6.7 MB WAV, one close fly buzz noted); and CC0 rain/leaves/stream/birds loop recorded in New York (76 MB WAV).
+- These are not downloaded, listened to by Mira, approved or shipped. The river/forest candidates are geographically closer to the project's broad region; the others are generic sound-layer references. Keep licence details and the CC BY attribution exact if selected.
+- Do not treat a candidate's CC0 licence as proof of artistic fit. Human audition, loop inspection, loudness/file-size processing and user approval are still required before bundling.
