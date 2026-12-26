@@ -11,7 +11,7 @@ This document was audited against the current `main` branch on 26 December 2026.
 
 ## Latest progress update — 27 December 2026 (project rewind and Chapter Two scope merge)
 
-PR #142, [Set Chapter Two's approved 5–6 hour story target](https://github.com/candy222006/the-neighbours-remaster/pull/142), is merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI #52001551476 passed. The approved 5–6-hour story-only requirement is now part of main. Post-merge main CI must be verified separately.
+PR #142, [Set Chapter Two's approved 5–6 hour story target](https://github.com/candy222006/the-neighbours-remaster/pull/142), is merged as `c56344c4d94b3ae9f0d4eb19c272a142c9574b79`; exact-head CI #52001551476 and post-merge main CI #52002721824 both passed. The approved 5–6-hour story-only requirement is now part of main.
 
 The project-wide source review and ordered execution plan is documented in [PROJECT-REWIND-AND-PROGRESS-PLAN.md](PROJECT-REWIND-AND-PROGRESS-PLAN.md). Chapter Two currently has C2-01/C2-12 and C2-02 through C2-08 represented in runtime; C2-09 through C2-14 remain script-only. The 5–6-hour duration is a future acceptance target, not current playtime.
 
