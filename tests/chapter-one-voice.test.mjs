@@ -282,3 +282,24 @@ test('Meera talks about photographs through specific moments, not polished maxim
     /photograph can be beautiful without turning its subject into decoration|People think the camera is the part that makes you notice things|That is the picture I want to keep\. Not because it is perfect\. Because it is true|A private photograph is one I do not have to defend|A picture can mean something different to the person inside it/
   );
 });
+
+
+test('Ananya speaks about family time and design through ordinary practical details', () => {
+  assert.match(chapterOneStory['saturday-ananya-personal'].text, /They'll move one anyway\. I might as well let them choose which/);
+  assert.match(chapterOneStory['saturday-team-maintenance-ananya'].text, /leave enough room for people to pass/);
+  assert.match(chapterOneStory['sunday-ananya-hobby'].text, /If I put it away every time someone calls/);
+  assert.match(chapterOneStory['sunday-ananya-routine-detail'].text, /leave the lunch boxes on the counter, make tea and sit here for ten minutes/);
+  assert.match(chapterOneStory['sunday-ananya-work-detail'].text, /The back is a mess\. I don't mind/);
+
+  const revisedScenes = [
+    chapterOneStory['saturday-ananya-personal'].text,
+    chapterOneStory['saturday-team-maintenance-ananya'].text,
+    chapterOneStory['sunday-ananya-hobby'].text,
+    chapterOneStory['sunday-ananya-routine-detail'].text,
+    chapterOneStory['sunday-ananya-work-detail'].text
+  ].join(' ');
+  assert.doesNotMatch(
+    revisedScenes,
+    /their neighbourhood too|That is the trick\. Sometimes you have to finish the ten minutes you promised yourself|the day starts bargaining for them|quiet moment does not have to be earned|something can look simple without being simple to make|We cannot make everyone use it in the same way/
+  );
+});
