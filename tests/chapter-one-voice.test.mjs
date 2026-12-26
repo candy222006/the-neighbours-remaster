@@ -10,7 +10,7 @@ const javascript = ts.transpileModule(source, {
 const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
 test('Chapter One keeps parenthetical English translations selective', () => {
-  const translations = [...source.matchAll(/[\u0C80-\u0CFF][^()\n]{0,260}\\([A-Z][^()\n]{4,180}\\)/g)];
+  const translations = [...source.matchAll(/[\u0C80-\u0CFF][^()\n]{0,260}\([A-Z][^()\n]{4,180}\)/g)];
   assert.ok(translations.length <= 16, 'retain glosses only where they protect choice clarity or essential practical information');
 });
 
