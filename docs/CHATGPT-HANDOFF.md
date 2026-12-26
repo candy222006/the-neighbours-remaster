@@ -523,3 +523,10 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - Added tests/chapter-one-missed-encounters.test.mjs for no-flag Sunday availability, Saturday meeting flags and Meera/Devika later-arc entry after recovery.
 - Continue auditing all missed first-meeting and arc-entry routes, especially the path where Candy skips both Saturday and Sunday. Later scheduled recovery should prevent permanent loss of a substantial arc.
 - User's first playthrough remains reserved for the completed Android build. Automated verification continues; asset hold remains active; Android packaging remains last.
+
+
+### Sunday route recovery extension
+
+- The Sunday lake scene now offers a detour through the neighbourhood before heading home. Both family and solo lake routes converge there, so the Sunday personal visits are not exclusive to the stay-home choice.
+- Saturday's shared-gathering text now includes a direct greeting from each of Ananya, Meera and Devika, matching the three encounter flags recorded on entry.
+- The remaining recovery case is a player who skips Saturday's gathering and all Sunday neighbour visits. Later scheduled first-meeting fallbacks must cover that path; do not claim the wider missed-arc audit is complete yet.
