@@ -66,10 +66,10 @@ test('Ajji’s Chapter Two scene adapts to her existing independent plant arc', 
   const arc = await loadModule('src/story/arcs/grandparents.ts');
   const untouched = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', [], 2);
   const marketPlan = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', ['ajji-arc-1-complete', 'ajji-arc-own-plants'], 2);
-  const completedMarket = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', ['ajji-arc-3-complete', 'ajji-arc-keep-jasmine'], 2);
+  const completedMarket = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', ['ajji-arc-3-complete'], 2);
   assert.match(untouched.text, /still deciding which cuttings/);
   assert.match(marketPlan.text, /kept a jasmine and a kitchen herb/);
-  assert.match(completedMarket.text, /jasmine she kept for herself is still on the veranda/);
+  assert.match(completedMarket.text, /jasmine she kept for the veranda is still there/);
   assert.match(completedMarket.text, /the cutting for the square is a different one/);
 });
 
