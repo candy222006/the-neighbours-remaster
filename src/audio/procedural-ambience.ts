@@ -1,11 +1,14 @@
-export type ProceduralAmbienceScene = 'home-interior' | 'home-veranda' | 'residential-lane';
+export type ProceduralAmbienceScene = 'home-interior' | 'home-veranda' | 'residential-lane' | 'green-path' | 'lakeside';
 
 export function resolveHomeAmbienceScene(roomId: string): ProceduralAmbienceScene {
   return roomId === 'veranda' ? 'home-veranda' : 'home-interior';
 }
 
 export function resolveLocationAmbienceScene(locationId: string): ProceduralAmbienceScene | null {
-  return locationId === 'lane' ? 'residential-lane' : null;
+  if (locationId === 'lane') return 'residential-lane';
+  if (locationId === 'green-path') return 'green-path';
+  if (locationId === 'lake') return 'lakeside';
+  return null;
 }
 
 type SceneGraph = {
@@ -120,16 +123,16 @@ export class ProceduralAmbiencePlayer {
     const channel = noise.getChannelData(0);
     for (let i = 0; i < channel.length; i++) channel[i] = Math.random() * 2 - 1;
 
-    const addNoise = (kind: 'fan' | 'leaves'): void => {
+    const addNoise = (kind: 'fan' | 'leaves' | 'water'): void => {
       const source = context.createBufferSource();
       source.buffer = noise;
       source.loop = true;
       const filter = context.createBiquadFilter();
       const layerGain = context.createGain();
       filter.type = kind === 'leaves' ? 'highpass' : 'lowpass';
-      filter.frequency.value = kind === 'fan' ? 260 : 1150;
+      filter.frequency.value = kind === 'fan' ? 260 : kind === 'water' ? 720 : 1150;
       filter.Q.value = 0.45;
-      layerGain.gain.value = kind === 'fan' ? 0.12 : 0.026;
+      layerGain.gain.value = kind === 'fan' ? 0.12 : kind === 'water' ? 0.018 : 0.026;
       source.connect(filter);
       filter.connect(layerGain);
       layerGain.connect(gain);
@@ -160,7 +163,7 @@ export class ProceduralAmbiencePlayer {
       sources.push(pulse);
       nodes.push(pulseGain);
     } else {
-      // Veranda and lane share a quiet garden-like palette.
+      // Outdoor scenes stay nature-led; water is only used at authored water locations.
       addNoise('leaves');
       const breeze = context.createOscillator();
       const breezeDepth = context.createGain();
@@ -172,7 +175,8 @@ export class ProceduralAmbiencePlayer {
       breeze.start();
       sources.push(breeze);
       nodes.push(breezeDepth);
-      this.scheduleBirdChirp(graph, scene === 'home-veranda' ? 6500 : 10500);
+      if (scene === 'green-path' || scene === 'lakeside') addNoise('water');
+      this.scheduleBirdChirp(graph, scene === 'home-veranda' ? 6500 : scene === 'lakeside' ? 7600 : 10500);
     }
     return graph;
   }
