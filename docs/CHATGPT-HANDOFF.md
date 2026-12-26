@@ -1,3 +1,15 @@
+## Current handoff override — 27 December 2026 (Music & Sound Design)
+
+- **Ownership:** Mira leads Music & Sound Design with creative ownership; Avi retains overall creative direction. Audio work remains separate from story/art work. Do not inspect or modify character/environment artwork while the user's asset-upload hold remains active.
+- **Active PR:** #153, [Add music and sound design foundation](https://github.com/candy222006/the-neighbours-remaster/pull/153), branch `audio/music-sound-foundation`. The branch is being synchronized with latest main before further ambience work. It remains draft and must not be merged without the user's explicit approval.
+- **Verification:** exact head `e66ea301554b1284813c4e44ab2410cbb538c9f3` passed GitHub Actions run #52013763383, including story/relationship validation, TypeScript and production build. Main has advanced by three commits since the PR base; preserve those changes during synchronization.
+- **Implemented:** browser-native audio manager, gesture-gated playback, category volumes, fade transitions, bounded effects, visibility/pagehide suspension, persistent Settings sliders and mute, plus an independent Interface sounds toggle. Three interface cues are synthesized locally through Web Audio. The world-context resolver produces semantic location/room/period/weather layers; music remains opt-in.
+- **Playback boundary:** no music or environmental ambience recordings are approved or bundled yet. The manager still has an empty asset list. Do not describe the neighbourhood soundscape as playable until actual runtime audio is connected.
+- **Asset research:** CC0 candidates include the Bangalore residential lane recording, a Bangalore interior room tone, a ceiling-fan recording and a Karnataka morning room tone, plus Kenney's CC0 UI pack. These remain audition candidates; Mira cannot personally audition them here. No remote hotlinks or unreviewed recordings in runtime.
+- **Next:** produce the first small ambience slice for the grandparents' home and adjacent residential lane. Keep synthetic prototypes clearly labelled as synthetic; prefer locally bundled, licence-verified recordings after human audition. Integrate only a small number of assets, route by authored room/location/time/weather, preserve offline playback and test lifecycle behaviour. No Android device testing has been performed.
+
+---
+
 ## Current handoff override — 27 December 2026 (public-place return memories merged)
 
 - **Latest merged main:** `12b3fbe725f4ea48f2321ddcf4df46bf5b221d5e`. PR #156, [Add persistent public-place return visits and vendor callbacks](https://github.com/candy222006/the-neighbours-remaster/pull/156), is merged. Exact-head CI **#52013376215** passed all tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI **#52014055451** is still running; do not call it passed until verified.

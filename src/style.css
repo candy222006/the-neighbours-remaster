@@ -524,6 +524,18 @@
 .settings-card label select{min-width:130px;padding:8px 10px;border:1px solid #ffffff2b;border-radius:4px;background:#17231d;color:#f2eee5}
 .settings-card .settings-checkbox{justify-content:flex-start}
 .settings-checkbox input{width:16px;height:16px;accent-color:#c4a67f}
+
+.audio-settings{margin:22px 0 18px;padding:16px 0 4px;border-top:1px solid #ffffff1c;border-bottom:1px solid #ffffff1c}
+.audio-settings-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.audio-settings-heading h3{margin:0;color:#f2eee5;font-family:Georgia,serif;font-size:19px;font-weight:500}
+.settings-card .audio-settings-heading .audio-mute{margin:0;justify-content:flex-start;font-size:11px}
+.audio-settings .small-note{margin:8px 0 14px;color:#a9b2a8;font-size:11px;line-height:1.5}
+.settings-card .audio-settings>label{margin:12px 0 5px;font-size:12px}
+.audio-settings output{color:#d6bd98;font-variant-numeric:tabular-nums}
+.audio-range{display:block;width:100%;height:20px;margin:0 0 10px;accent-color:#c4a67f;cursor:pointer}
+.audio-range:focus-visible,.audio-mute input:focus-visible{outline:2px solid #d6bd98;outline-offset:3px}
+@media(max-width:520px){.audio-settings-heading{align-items:flex-start;flex-direction:column;gap:8px}.settings-card .audio-settings-heading .audio-mute{margin:0}}
+
 .settings-slot-note{margin:16px 0;color:#c8b28f;font-size:9px;font-weight:800;letter-spacing:.12em}
 @media(max-width:560px){
   .slot-indicator{padding:0 3px;font-size:7px}
