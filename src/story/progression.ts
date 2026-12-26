@@ -9,12 +9,13 @@ export type ProgressionState = {
   flags: string[];
 };
 
+/**
+ * Relationship scores shape reactions and outcomes; they must never hide a
+ * dialogue option. Story flags remain valid gates for contextual callbacks
+ * that only make sense after the referenced event actually happened.
+ */
 export function getAvailableChoices(choices: Choice[] = [], state: ProgressionState): Choice[] {
-  return choices.filter(choice =>
-    (!choice.requiresFlag || state.flags.includes(choice.requiresFlag)) &&
-    (!choice.requiresRelationship ||
-      state.relationships[choice.requiresRelationship.character][choice.requiresRelationship.stat] >= choice.requiresRelationship.minimum)
-  );
+  return choices.filter(choice => !choice.requiresFlag || state.flags.includes(choice.requiresFlag));
 }
 
 export function applyChoiceEffects(state: ProgressionState, effects: ChoiceEffect[] = []): void {
