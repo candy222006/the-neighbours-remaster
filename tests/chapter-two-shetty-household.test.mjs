@@ -11,6 +11,32 @@ async function loadModule(path) {
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
 
+
+async function loadModuleGraph(path, cache = new Map()) {
+  async function compile(moduleUrl) {
+    if (cache.has(moduleUrl.href)) return cache.get(moduleUrl.href);
+    const pending = (async () => {
+      const source = await readFile(moduleUrl, 'utf8');
+      let javascript = ts.transpileModule(source, {
+        compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+      }).outputText;
+      const imports = [...javascript.matchAll(/from\\s+(['"])(\\.[^'"]+)\\1/g)];
+      for (const match of imports) {
+        const specifier = match[2];
+        const childUrl = new URL(specifier.endsWith('.ts') ? specifier : specifier + '.ts', moduleUrl);
+        const childDataUrl = await compile(childUrl);
+        javascript = javascript.replace(match[0], 'from ' + JSON.stringify(childDataUrl));
+      }
+      return 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+    })();
+    cache.set(moduleUrl.href, pending);
+    return pending;
+  }
+
+  const dataUrl = await compile(new URL('../' + path, import.meta.url));
+  return import(dataUrl);
+}
+
 const adultKeys = ['deepa-shetty', 'kiran-shetty'];
 const relationships = Object.fromEntries(adultKeys.map(key => [key, {
   familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0
@@ -103,6 +129,27 @@ test('completed Shetty household scenes do not repeat, and their first-meeting f
   assert.equal(arc.getShettyHouseholdArcEvent('TUESDAY', 'MORNING', 'shetty-home', ['c2-deepa-shade-complete'], 2), null);
   assert.equal(arc.getShettyHouseholdArcEvent('WEDNESDAY', 'EVENING', 'shetty-home', ['c2-kiran-repair-complete'], 2), null);
   assert.ok(arc.getShettyHouseholdArcEvent('THURSDAY', 'MORNING', 'shetty-home', ['met-deepa-shetty'], 2));
+});
+
+
+test('the integrated arc resolver exposes Deepa and Kiran after established story priorities', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const keys = [
+    'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
+    'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak',
+    'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav',
+    'nandini', 'arjun', 'ajja', 'ajji'
+  ];
+  const allRelationships = Object.fromEntries(keys.map(key => [key, {
+    familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0
+  }]));
+
+  const deepa = arcs.getCharacterArcEvent('MONDAY', 'MORNING', 'shetty-home', [], allRelationships, 2);
+  assert.ok(deepa);
+  assert.equal(deepa.id, 'c2-deepa-shade');
+  const kiran = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'shetty-home', [], allRelationships, 2);
+  assert.ok(kiran);
+  assert.equal(kiran.id, 'c2-kiran-repair');
 });
 
 test('the main arc resolver adds Shetty adults after existing principal, youth, grandparent and shared-space priorities', async () => {
