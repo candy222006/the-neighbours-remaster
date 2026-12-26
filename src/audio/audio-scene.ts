@@ -58,3 +58,19 @@ export function resolveAudioScene(context: AudioSceneContext): AudioScenePlan {
   if (period) ambienceLayers.push(period);
   return { ambienceLayers, musicCue: context.musicCue ?? null };
 }
+
+export type AudioSceneAssetMap = Readonly<Record<string, string | undefined>>;
+
+export type ResolvedAudioScene = {
+  ambienceAssetIds: string[];
+  musicAssetId: string | null;
+};
+
+/** Filters semantic scene keys against the approved local asset manifest. */
+export function resolveAudioSceneAssets(plan: AudioScenePlan, manifest: AudioSceneAssetMap): ResolvedAudioScene {
+  const ambienceAssetIds = [...new Set(plan.ambienceLayers
+    .map(layer => manifest[layer])
+    .filter((assetId): assetId is string => typeof assetId === 'string' && assetId.length > 0))];
+  const musicAssetId = plan.musicCue ? manifest[plan.musicCue] ?? null : null;
+  return { ambienceAssetIds, musicAssetId };
+}
