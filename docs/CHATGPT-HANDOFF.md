@@ -1,3 +1,12 @@
+## Current handoff override — 26 December 2026 (Week One Ananya/Devika voice touch-up)
+
+- **Merged PR #105:** [Add two natural Kannada switches to Ananya and Devika's Week One scenes](https://github.com/candy222006/the-neighbours-remaster/pull/105). Runtime merge commit: `7f84c034a9656f5a67f837988a18f25f1bf1e942`.
+- Added one natural Kannada-English phrase to Ananya's Friday conversation about protecting personal time (`friday-ananya-work`) and one concise Kannada reply to Devika's Saturday watering-rota exchange (`saturday-team-devika`). These were two identified English-only spoken scenes; the additions preserve Ananya's warm, practical tone and Devika's measured, dry humour.
+- Added targeted assertions for both exact scenes in `tests/chapter-one-voice.test.mjs`. Only dialogue and tests changed; scene order, schedules, choices, flags, relationship effects and save data are unchanged.
+- **Verification:** GitHub Actions run [#51973105492](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51973105492) passed on exact PR head `22e7a2188a2582ef143f815bb1a1c08606edc35e`: story/relationship validation, TypeScript checking and production build. Post-merge main run #51973245161 was queued when this handoff was written; refresh before claiming post-merge CI.
+- No artwork was inspected, modified, generated or integrated; the asset-upload hold remains active. No Android packaging or playtesting was performed.
+- **Runtime main at merge:** `7f84c034a9656f5a67f837988a18f25f1bf1e942`. Next, continue the Week One chronological read-through and audit optional-scene recovery/route continuity, then reconcile the first-pass screenplay against runtime. Do not request interim browser playtesting; Android packaging remains deferred.
+
 ## Current handoff override — 26 December 2026 (complete Amma and Nandini family-arc voice pass)
 
 - **Merged PR #104:** [Carry Amma and Nandini's Kannada-English voice through Weeks Four to Six](https://github.com/candy222006/the-neighbours-remaster/pull/104). Runtime merge commit: `76f61d778a48634b958c719dbfa20c4685f84af7`.
