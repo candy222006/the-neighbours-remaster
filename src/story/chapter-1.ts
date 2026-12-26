@@ -1378,7 +1378,7 @@ export const chapterOneStory: Story = {
   },
   'sunday-tools-meera': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
-    text: 'Meera came by after lunch to return the spare cloth she had used to wrap the camera bag. Apparently the tools were heavier than she expected, and she has decided that next time she will bring a proper shoulder strap. Ajji laughs. “ಅವಳು photo ತೆಗೆದರೆ ಎಲ್ಲವೂ interesting ಆಗುತ್ತೆ. Even carrying tools, it seems.”'
+    text: 'Meera came by after lunch to return the spare cloth she had used to wrap the camera bag. Apparently the seedling tray was heavier than she expected to carry with the bag tucked under one arm, and she has decided that next time she will bring a proper shoulder strap. Ajji laughs. “ಅವಳು photo ತೆಗೆದರೆ ಎಲ್ಲವೂ interesting ಆಗುತ್ತೆ. Even carrying an empty tray, it seems.”'
   },
   'sunday-callback-ananya': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
@@ -1390,7 +1390,7 @@ export const chapterOneStory: Story = {
   },
   'sunday-callback-devika': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-end',
-    text: 'Devika likes things organised, ಅಲ್ವಾ? Ajja says the tools would probably still be scattered if she had not made that list. He sounds amused, but there is real appreciation in it.'
+    text: 'Devika likes things organised, ಅಲ್ವಾ? Ajja says two houses might still have been assigned the same plants if she had not checked the sign-up sheet. He sounds amused, but there is real appreciation in it.'
   },
   'sunday-close-people': {
     speaker: 'Saraswathi',
@@ -1501,7 +1501,7 @@ export const chapterOneStory: Story = {
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-tea",
-    "text": "I stay near the wall while the conversation moves around me. Ananya and a neighbour debate whether the flowering shrub will block the path. Meera is already thinking about a second photograph next month. Devika checks that the borrowed tools have been counted. Their familiarity shows in the little interruptions: nobody waits for a formal turn to speak, and nobody seems to take offence."
+    "text": "I stay near the wall while the conversation moves around me. Ananya and a neighbour debate whether the flowering shrub will block the path. She starts to answer, then lets the neighbour finish before suggesting they shift the pot a little further along the wall. Meera is already thinking about a second photograph next month. Devika checks that the borrowed tools have been counted. Their familiarity shows in the little interruptions: nobody waits for a formal turn to speak, and nobody seems to take offence."
   },
   "saturday-team-tools": {
     "speaker": "Ananya",
@@ -1509,7 +1509,7 @@ export const chapterOneStory: Story = {
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-tea",
-    "text": "'Careful, that handle is loose,' Ananya says as I pick up the spade. Devika reaches for the other end. 'I’ll take this one. The store room is closer from that side.' Meera lifts the empty seedling tray. 'ನನಗೆ ಇದು ಕೊಡಿ. At least I can carry something without getting soil on the camera.' Ananya laughs. 'You already have soil on the camera strap.'"
+    "text": "'Careful, that handle is loose,' Ananya says as I pick up the spade. Devika reaches for the other end. 'I’ll take this one. The store room is closer from that side.' Meera lifts the empty seedling tray, then takes a spare cloth from her tote and wraps it around her camera bag before tucking the bag under one arm. 'ನನಗೆ ಇದು ಕೊಡಿ. At least I can carry something without getting soil on the camera.' Ananya laughs. 'You already have soil on the camera strap.'"
   },
   "saturday-chat-meera": {
     "speaker": "Meera",
