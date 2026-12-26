@@ -1,5 +1,6 @@
 import './style.css';
 import { animateSceneEntrance } from './animation/scene-motion';
+import { animateRoomTransition } from './animation/room-transition';
 import { EMPTY_CUTSCENE_STATE } from './animation/cutscene';
 import { playCutscene } from './animation/cutscene-player';
 import { ARRIVAL_CUTSCENE, ANANYA_FIRST_MEETING_CUTSCENE } from './animation/cutscenes';
@@ -2654,7 +2655,7 @@ function renderHomeExploration(): void {
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = candidate.title;
-    button.addEventListener('click', () => openHomeExploration(candidate.id));
+    button.addEventListener('click', () => animateRoomTransition($('#home-room-layout'), () => openHomeExploration(candidate.id)));
     navigation.append(button);
   }
 
@@ -2740,10 +2741,14 @@ function renderNeighbourHomeExploration(): void {
         toast(moved.reason === 'room-locked' ? 'The household has not invited you into that room yet.' : 'You cannot reach that room directly from here.');
         return;
       }
-      activeNeighbourVisit = moved.state;
-      selectedHomeHotspot = getNeighbourRoom(home.id, candidate.id)?.hotspots[0]?.id ?? null;
-      neighbourHomeActionFeedback = null;
-      renderHomeExploration();
+      const visitBeforeTransition = activeNeighbourVisit;
+      animateRoomTransition($('#home-room-layout'), () => {
+        if (activeNeighbourVisit !== visitBeforeTransition) return;
+        activeNeighbourVisit = moved.state;
+        selectedHomeHotspot = getNeighbourRoom(home.id, candidate.id)?.hotspots[0]?.id ?? null;
+        neighbourHomeActionFeedback = null;
+        renderHomeExploration();
+      });
     });
     navigation.append(button);
   }
