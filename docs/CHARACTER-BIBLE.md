@@ -177,3 +177,16 @@ Keep her capable and self-directed. Candy can listen, tease, ask questions and o
 - Raghav and Arjun remain supporting characters. Preserve their existing Friday calls and Sunday group-call presence, plus the short optional calls; do not give them equivalent multi-week arcs.
 - Keep all four family members recognisable as family in the People journal. Their status is family, not strangers waiting to be introduced.
 - The family stories should add depth without displacing the neighbour and grandparent stories that remain central to the neighbourhood experience.
+
+## Immediate family — everyday presence from Day One (26 December 2026)
+
+This is an explicit canon correction and takes precedence over any wording that could imply Lakshmi and Nandini only become recurring family presences in Week Two.
+
+- **Lakshmi (Amma) and Nandini (Akka) are part of Candy's everyday life from the opening day**, Monday 8 June 2026. Their relationship with him is already close before the story begins; the game is showing an established family bond, not building one from occasional calls.
+- Both are available in Candy's phone contacts from the opening scene. Each in-game day through the first six weeks has a distinct incoming private message from Amma and a distinct one from Akka. The messages have different voices and subjects, and the player may reply, leave them for later or call either of them.
+- Amma's daily presence is caring and attentive, but she is not reduced to asking whether Candy has eaten. She shares her walks, friendships, cooking experiments, memories, opinions and ordinary moments from her own day.
+- Nandini's daily presence is affectionate and familiar, with teasing, curiosity, shared memories, little jokes and genuine interest in Candy's life. She is not merely a second mother or a quest-giver; she has her own interests, plans and changing routines.
+- Daily messages are optional interactions, not mandatory interruptions or relationship-farming tasks. Reading or replying does not alter relationship stats by itself; meaningful story choices remain in the authored family arcs.
+- The existing five-stage Lakshmi and Nandini arcs across Weeks Two–Six remain intact. They are deeper, optional developments layered on top of daily contact, not the beginning of contact. Missing an arc call must not make ordinary family messages disappear.
+- Preserve the existing Friday individual calls and Sunday group video call in Chapter One. The daily phone conversations complement those authored scenes rather than replacing them.
+- Raghav and Arjun remain supporting family characters, with their existing story appearances and no equivalent five-stage arcs unless separately approved.
