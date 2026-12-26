@@ -107,7 +107,7 @@ test('Saturday evening reflections remain coherent whether Candy attended the ga
 test('Saturday neighbour reflections remain coherent when all first meetings were missed', () => {
   const overview = chapterOneStory['saturday-evening-home-reflection'].text;
   const followup = chapterOneStory['saturday-evening-neighbours'].text;
-  assert.match(overview, /Ajja and Ajji describe what each of the three neighbours brought to the morning/);
+  assert.match(overview, /they describe what each neighbour brought to the morning/);
   assert.match(overview, /Ananya thought about how the space would be used/);
   assert.match(overview, /Meera noticed people at work and asked before taking photographs/);
   assert.match(overview, /Devika kept the jobs clear and fair/);
@@ -255,7 +255,7 @@ test('Wednesday evening only offers the Meera conversation after Candy meets her
   assert.match(chapterOneStory['wednesday-homecoming'].text, /green strip behind the houses/i);
   assert.match(chapterOneStory['wednesday-homecoming'].text, /path bending towards the flowering hedge/i);
   assert.doesNotMatch(chapterOneStory['wednesday-homecoming'].text, /Meera|woman with a camera|photographer|watercourse|dog walker|children arguing/i);
-  assert.match(chapterOneStory['wednesday-evening-places'].text, /watercourse, the path and the route back towards the main road/i);
+  assert.match(chapterOneStory['wednesday-evening-places'].text, /route back towards the residential edge and the green strip behind the houses/i);
 });
 
 
@@ -291,7 +291,7 @@ test('Thursday rain route completes shopping before the Devika encounter and hom
   assert.match(chapterOneStory['thursday-homecoming'].text, /smaller jaggery packet was out of stock/i);
   assert.doesNotMatch(chapterOneStory['thursday-homecoming'].text, /folder slipped from her tote|Devika/i);
   assert.ok(chapterOneStory['thursday-home'].choices.some(choice => choice.next === 'thursday-devika-story'));
-  assert.match(chapterOneStory['thursday-devika-story'].text, /Devika Menon/i);
+  assert.match(chapterOneStory['thursday-devika-story'].text, /ದೇವಿಕಾ ಮೆನನ್/);
   assert.equal(chapterOneStory['thursday-quiet'].next, 'thursday-end');
 });
 
