@@ -15,7 +15,7 @@ export type TownLocation = {
 
 export const townLocations: TownLocation[] = [
   { id: 'home', name: 'Grandparents’ home', type: 'HOME', description: 'A familiar house with a shaded veranda, a lived-in kitchen and a garden that has quietly grown since your last visit.', x: 19, y: 63, backgrounds: ['arrival', 'veranda', 'living-room'], access: 'scene-only' },
-  { id: 'lane', name: 'The neighbourhood lane', type: 'STREET', description: 'Rain trees shade the road between independent homes. Mornings bring milk deliveries, scooters, familiar greetings and the sound of gates opening.', x: 43, y: 49, backgrounds: ['morning-lane'], access: 'open-area' },
+  { id: 'lane', name: 'The neighbourhood lane', type: 'STREET', description: 'Rain trees shade the road between independent homes. Mornings bring milk deliveries, scooters, familiar greetings and the sound of gates opening.', x: 43, y: 49, backgrounds: ['morning-lane', 'afternoon-lane'], access: 'open-area' },
   { id: 'provision', name: 'Ravi Stores', type: 'PROVISION SHOP', description: 'A small local shop with biscuit jars, household essentials, a weighing scale and a shopkeeper who remembers the families on this street.', x: 63, y: 39, backgrounds: ['shop'], access: 'enterable' },
   { id: 'tea', name: 'The tea stall', type: 'TEA & TIFFIN', description: 'Steel tumblers, a chalk menu and a steady stream of regulars. Conversations here move easily between local news and friendly teasing.', x: 77, y: 56, backgrounds: ['tea-stall'], access: 'enterable' },
   { id: 'bakery', name: 'Kavya’s Bakery', type: 'BAKERY', description: 'A neighbourhood bakery with warm trays, a glass counter and the smell of fresh buns drifting onto the pavement.', x: 55, y: 18, backgrounds: ['bakery'], access: 'enterable' },
