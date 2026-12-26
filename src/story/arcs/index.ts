@@ -18,8 +18,8 @@ export function getCharacterArcEvent(
   week = 1
 ): CharacterArcEvent | null {
   return getAnanyaArcEvent(day, period, locationId, flags, relationships.ananya, week)
-    ?? getMeeraArcEvent(day, period, locationId, flags, relationships.meera)
-    ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika)
+    ?? getMeeraArcEvent(day, period, locationId, flags, relationships.meera, week)
+    ?? getDevikaArcEvent(day, period, locationId, flags, relationships.devika, week)
     ?? getYouthCharacterArcEvent(day, period, locationId, flags)
     ?? getGrandparentCharacterArcEvent(day, period, locationId, flags);
 }

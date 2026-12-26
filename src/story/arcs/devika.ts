@@ -15,12 +15,26 @@ export function getDevikaArcEvent(
   period: WorldPeriod,
   locationId: LocationId,
   flags: string[],
-  stats: RelationshipStats
+  stats: RelationshipStats,
+  week = 1
 ): DevikaArcEvent | null {
-  if ((!flags.includes('returned-devika-folder') && !flags.includes('met-devika')) || flags.includes('devika-arc-complete')) return null;
   const has = (flag: string) => flags.includes(flag);
   const atTea = locationId === 'tea' && period === 'EVENING' && teaDays.includes(day);
   const atMarket = locationId === 'market' && day === 'THURSDAY' && period === 'MORNING';
+  if (has('devika-arc-complete')) return null;
+  if (!has('returned-devika-folder') && !has('met-devika')) {
+    if (week < 2 || !atTea) return null;
+    return {
+      id: 'devika-first-meeting-recovery', character: 'devika', speaker: 'Devika',
+      title: 'A quiet conversation after work', locationId: 'tea', completeFlag: 'devika-arc-1-complete',
+      text: 'Devika has a slim folder beside her tea, held closed by a neat elastic band. She looks up as I approach. “You are Srinivasa uncle’s grandson, aren’t you? I’m Devika Menon. I work in legal consulting nearby and help the residents’ association with some of its paperwork.” She moves the folder away from the edge of the table. “Nothing especially dramatic. Mostly making sure people understand what they are agreeing to before they sign.” The tea-stall owner sets down her cup and asks whether she wants the usual. She nods, then turns back to me. “I am trying to keep this break separate from work. But I can spare a minute. How are you finding the neighbourhood?”',
+      choices: [
+        { label: 'Ask what makes a shared agreement difficult to explain.', response: '“People hear a familiar word and assume it means the same thing to everyone. Clear wording takes longer than people expect.”', effects: effect({ familiarity: 1, respect: 1 }, 'Candy asked Devika how she makes shared agreements understandable during their first proper conversation.', 'met-devika') },
+        { label: 'Ask whether residents usually understand what they are signing.', response: '“Not always. My job is to explain the options and their consequences, not to choose for them.”', effects: effect({ trust: 1, familiarity: 1 }, 'Candy heard Devika explain the boundary between legal guidance and making a decision for residents.', 'met-devika') },
+        { label: 'Wish her a peaceful break and let her return to her tea.', response: '“Thank you. A quiet cup of tea is becoming a rare professional resource.”', effects: effect({ respect: 1 }, 'Candy respected Devika’s time during their first proper conversation.', 'met-devika') }
+      ]
+    };
+  }
 
   if (!has('devika-arc-1-complete')) {
     if (!atTea) return null;

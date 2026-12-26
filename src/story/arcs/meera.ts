@@ -16,12 +16,26 @@ export function getMeeraArcEvent(
   period: WorldPeriod,
   locationId: LocationId,
   flags: string[],
-  stats: RelationshipStats
+  stats: RelationshipStats,
+  week = 1
 ): MeeraArcEvent | null {
-  if (!flags.includes('met-meera') || flags.includes('meera-arc-complete')) return null;
   const has = (flag: string) => flags.includes(flag);
   const atPath = locationId === 'green-path' && period === 'MORNING' && pathDays.includes(day);
   const atTea = locationId === 'tea' && period === 'EVENING' && teaDays.includes(day);
+  if (has('meera-arc-complete')) return null;
+  if (!has('met-meera')) {
+    if (week < 2 || !atPath) return null;
+    return {
+      id: 'meera-first-meeting-recovery', character: 'meera', speaker: 'Meera',
+      title: 'The person behind the camera', locationId: 'green-path', completeFlag: 'meera-arc-1-complete',
+      text: 'Meera is standing beside the green path with her camera lowered, checking a small set of photographs on its screen. She notices me looking and smiles. “I am Meera. I take photographs for work, mostly freelance. You are staying with Srinivasa uncle, right? I have seen you around, but we have not properly met.” She shows me a few frames from the lane: a wet wall, a tea glass on a counter, a bicycle leaning against a shutter. “A client asked for a small photo essay about coastal life. Their first reference board was all sunsets and fishing boats. Nothing wrong with sunsets. But people live here on Tuesdays too.” She turns the camera so I can see the pictures more clearly. “I am trying to make the place feel lived in, not dressed up for a visitor.”',
+      choices: [
+        { label: 'Ask what makes an ordinary detail worth photographing.', response: '“Usually the thing people stop noticing. A worn step, a cup left to cool, a plant tied up with whatever string was nearby.”', effects: effect({ familiarity: 1, chemistry: 1 }, 'Candy showed interest in Meera’s way of seeing ordinary places during their first proper conversation.', 'met-meera') },
+        { label: 'Offer to help her find a few everyday locations.', response: '“That would be useful. I am looking for places people use without thinking about them. You can show me what I have missed.”', effects: effect({ trust: 1, familiarity: 1 }, 'Candy offered practical help with Meera’s local photo essay during their first meeting.', 'met-meera') },
+        { label: 'Tell her the photographs feel personal, then let her continue working.', response: '“That is a good answer. I think I needed someone who was not looking at them like a client for a minute.”', effects: effect({ respect: 1 }, 'Candy encouraged Meera without taking over her working time during their first meeting.', 'met-meera') }
+      ]
+    };
+  }
 
   if (!has('meera-arc-1-complete')) {
     if (!atPath) return null;

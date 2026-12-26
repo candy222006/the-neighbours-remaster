@@ -1436,3 +1436,8 @@ Automated coverage verifies the Sunday options with an empty flag set, the Satur
 The Sunday neighbour detour is now reachable after either the family lake outing or the solo lake outing, not only after choosing to stay home. The player can head home directly or take the lane detour before returning. The home route retains its own direct walk option. This keeps the optional visits discoverable without forcing Candy to abandon the chosen Sunday morning activity.
 
 The Saturday gathering's short greetings now explicitly establish a first encounter with each of Ananya, Meera and Devika when the player attends. A player who skips both the Saturday gathering and the optional Sunday visits still needs a later scheduled first-meeting recovery; that remains part of the wider missed-arc audit.
+
+
+### Later first-meeting recovery
+
+The wider missed-encounter audit now adds a second safety net: if Candy skips the Saturday gathering and every Sunday neighbour visit, the first scheduled Week Two arc slot becomes a proper first introduction instead of silently withholding the arc. Ananya's recovery is Tuesday morning at her home, Meera's is Monday morning on the green path, and Devika's is Wednesday evening at the tea stall. Each recovery scene contains the core first-stage subject matter and marks the character as met, so later stages remain available without replaying a first-week scene. These are recovery variants, not extra mandatory scenes for players who already met the character.

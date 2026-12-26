@@ -4,7 +4,7 @@ import { getAnanyaWeekTwo } from './ananya/week-02';
 import { getAnanyaWeekThree } from './ananya/week-03';
 import { getAnanyaWeekFour } from './ananya/week-04';
 import { getAnanyaWeekFive } from './ananya/week-05';
-import type { ArcContext, AnanyaEvent } from './ananya/shared';
+import { makeChoice, makeEvent, sceneReady, type ArcContext, type AnanyaEvent } from './ananya/shared';
 
 export type AnanyaArcEvent = AnanyaEvent;
 
@@ -46,6 +46,20 @@ export function getAnanyaArcEvent(
   week = 1
 ): AnanyaArcEvent | null {
   const context: ArcContext = { day, period, locationId, flags, stats, week };
+  if (!flags.includes('met-ananya') && !flags.includes('ananya-ch1-complete') && sceneReady(context, 2, 'TUESDAY', 'MORNING', 'ananya')) {
+    return makeEvent(
+      'ananya-first-meeting-recovery',
+      'A proper introduction',
+      'ananya',
+      'ananya-ch1-w2-garden-complete',
+      'Ananya is outside with a sketchbook balanced on the low garden wall. Two colour samples are tucked beneath it so they do not blow away. She looks up as I approach. “You must be Srinivasa uncle’s grandson. I’m Ananya. We have crossed paths, but I do not think we have actually spoken.” She tells me she works in interior design, mostly helping families make rooms fit the way they really live. The garden is her own small experiment: a place where she can try things without a client asking for a presentation. A phone buzzes beside the sketchbook. She glances at it and smiles. “My daughter has decided her science model needs a working waterfall. I have negotiated it down to a paper one.” She closes the sketchbook halfway. “Anyway, welcome properly. What have you made of the neighbourhood so far?”',
+      [
+        makeChoice('Ask what she enjoys most about designing a home around real routines.', '“Finding the part that matters to the people living there. The beautiful solution is useless if nobody can reach the cupboard or open the window.”', { familiarity: 1, respect: 1 }, 'Candy asked Ananya about the practical thinking behind her interior-design work.', 'met-ananya'),
+        makeChoice('Ask about the plants and the little garden she keeps for herself.', '“This is where I get to make decisions without a client meeting. Though the plants have their own opinions, apparently.”', { familiarity: 1 }, 'Candy and Ananya shared a first proper conversation about her garden.', 'met-ananya'),
+        makeChoice('Wish her luck with the paper waterfall and let her get back to her morning.', '“Thank you. If it collapses, I will say it was an experimental design choice.” She smiles and returns to the colour samples.', { respect: 1 }, 'Candy gave Ananya room to return to her work after their first proper introduction.', 'met-ananya')
+      ]
+    );
+  }
   return getAnanyaWeekTwo(context)
     ?? getAnanyaWeekThree(context)
     ?? getAnanyaWeekFour(context)
