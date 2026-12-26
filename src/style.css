@@ -800,6 +800,8 @@
 .market-product{display:grid;gap:7px;align-content:start;padding:12px;border:1px solid #8a784b;background:linear-gradient(145deg,#f0e2c2,#d5c397);color:#493c2b;box-shadow:0 5px 12px #0003}
 .market-product>strong{font:16px Georgia,serif}
 .market-product>p{margin:0;color:#705d40;font:11px/1.5 Georgia,serif}
+.market-product>.market-stock{font-weight:700;letter-spacing:.04em}
+.market-product>.market-stock.is-sold-out{color:#8d4a3c}
 .market-product>button{padding:9px 8px;border:1px solid #6f5a36;background:#64502f;color:#fff0d5;font-size:8px;font-weight:900;letter-spacing:.1em}
 .market-product>button:disabled{opacity:.45}
 .market-wallet{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding:12px 14px;border:1px solid #ffffff20;background:#0002}
