@@ -457,7 +457,7 @@ test('all three principal neighbour introductions recover in Week Two if missed 
     assert.ok(recovery.event.choices.length > 0);
     assert.ok(
       recovery.event.choices.every(choice => choice.effects?.some(effect => effect.flag === recovery.meetingFlag)),
-      recovery.id + ' must record the meeting regardless of the player's reply'
+      recovery.id + " must record the meeting regardless of the player's reply"
     );
   }
 });
