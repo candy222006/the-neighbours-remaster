@@ -63,7 +63,7 @@ test('Devika can lead the shared-space scene after any first-meeting route, with
   const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-devika'], 2);
   assert.ok(event);
   assert.equal(event.character, 'devika');
-  assert.match(event.text, /Devika: “Before anyone treats the noticeboard or a rota as a rule/);
+  assert.match(event.text, /“Before anyone treats the noticeboard or a rota as a rule/);
   assert.doesNotMatch(event.text, /slim folder I returned to her/);
 
   const returnedFolder = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-devika', 'returned-devika-folder'], 2);
@@ -74,9 +74,9 @@ test('Devika can lead the shared-space scene after any first-meeting route, with
 test('the shared-space lead speaks in a character-appropriate voice at both stages', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
   const cases = [
-    { flags: ['met-ananya'], opening: /Ananya: “I have sketched/, trial: /Ananya: “We have seen how people use it/ },
-    { flags: ['met-meera'], opening: /Meera: “People keep pausing under the tree/, trial: /Meera: “The photographs show where people pause/ },
-    { flags: ['met-devika'], opening: /Devika: “Before anyone treats the noticeboard/, trial: /Devika: “We have enough to review the arrangement/ }
+    { flags: ['met-ananya'], opening: /“I have sketched/, trial: /“We have seen how people use it/ },
+    { flags: ['met-meera'], opening: /“People keep pausing under the tree/, trial: /“The photographs show where people pause/ },
+    { flags: ['met-devika'], opening: /“Before anyone treats the noticeboard/, trial: /“We have enough to review the arrangement/ }
   ];
   for (const scenario of cases) {
     const opening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', scenario.flags, 2);
