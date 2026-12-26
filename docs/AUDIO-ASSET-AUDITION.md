@@ -28,6 +28,9 @@ These recordings are especially relevant to the town's setting, but all need lis
 | Interior Residential Area Ambiance & Room Tone — Bangalore India | Quiet home interior reference with distant birds and light passing vehicles. | [Listen](https://freesound.org/people/seventhsamurai/sounds/404899/) |
 | Old Noisy Ceiling Fan + RoomTone | Possible living-room fan layer. The middle can be looped; the full recording includes switching on/off. | [Listen](https://freesound.org/people/seventhsamurai/sounds/327449/) |
 | Early morning Interior room tone + exterior natural ambience | Possible quiet indoor/post-rain layer with crickets and frogs heard outside; recorded in Karnataka. | [Listen](https://freesound.org/people/seventhsamurai/sounds/644990/) |
+| Interior Residential Area Ambiance & Room Tone — Bangalore India | Strong setting match for grandparents' home: quiet apartment interior with distant birds and light passing vehicles. | [Listen](https://freesound.org/people/seventhsamurai/sounds/404899/) |
+| Calm Room Tone — India | Alternate room tone from Mumbai; long 10:23 recording, reported to include fan noise, birds, trees and vehicles. Large file; trim only after audition. | [Listen](https://freesound.org/people/om.satalkar/sounds/739159/) |
+| Ceiling Fan in silent room | Dedicated 30-second fan recording; possible layer under a quieter room bed. | [Listen](https://freesound.org/people/Valerie-Vivegnis/sounds/803447/) |
 
 ## Selection rules
 
@@ -61,3 +64,8 @@ The project can render WAV files locally with Python 3.10+ and NumPy, SciPy and 
 ## Runtime interface sounds
 
 The game now synthesizes three lightweight interface cues locally with the Web Audio API: a soft click, a gentle toggle tone and a short panel-opening accent. They are offline, require no bundled recordings or third-party audio library, and can be disabled independently in Settings under **Interface sounds**. The previous WAV sketches were removed because they were not reliably audible in the preview workflow; they are not runtime assets.
+
+
+## New room/fan candidates (27 December 2026)
+
+The Bangalore interior recording is the strongest setting match on paper, but has not been auditioned. The Mumbai room-tone alternative is CC0 but unusually large (171.3 MB) and should not be downloaded into the game without a deliberate trim/compression pass. The separate ceiling-fan recording is CC0 and short, but must be auditioned for a clean loop and converted to a broadly supported local runtime format if selected. None is approved or bundled.
