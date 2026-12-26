@@ -1,3 +1,12 @@
+## Current handoff override — 26 December 2026 (Wednesday–Saturday route-continuity pass)
+
+- **Latest main:** `6c40191c751a453cadf51088928e4854f5111f11`. **Merged PR #97:** [Keep Wednesday and Saturday reflections route-accurate](https://github.com/candy222006/the-neighbours-remaster/pull/97).
+- The seven-day review found and corrected three route/choice continuity problems: Wednesday's evening recaps now use only details shared by the green-path and town-square routes and do not imply Candy met Meera after choosing to keep walking; Thursday's later dinner no longer overrides the optional choice to tell the grandparents about Devika's folder encounter; Saturday's shared dinner reflection now has Ajja and Ajji describe the neighbours' contributions, so the stay-home route does not give Candy unearned observations. The Saturday location is consistently called the shared corner, not the separate town square.
+- **Verification:** PR GitHub Actions run [#51965082539](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51965082539) passed all **254 tests**, story/relationship validation, TypeScript checking and the production build. Updated Chapter One metrics: **263 beats; 23,528 all-branch words; 5,435 shortest-route words; 10,851 longest-route words.** These are authored-content metrics, not playtime.
+- The runtime and screenplay reconciliation index were updated together. **Week One is still not finished:** continue the full character-specific dialogue/voice pass, natural Kannada-English review, optional-scene pacing and recovery audit, and line-by-line screenplay reconciliation. This pass corrected specific continuity issues; it is not a certification of every route or the whole campaign accessibility standard.
+- No artwork was inspected, changed or integrated; the asset-upload hold remains active. Do not request interim browser playtesting. The user's first playthrough remains reserved for the completed Android build; Android packaging remains deferred.
+- PR #48 remains open but is not the current task. PR #26 remains stale/incompatible; PR #1 remains under the asset-upload hold.
+
 ## Current handoff override — 26 December 2026 (Sunday family-call continuity pass)
 
 - **Latest runtime main:** `190442bdda3938466f4299a99253025b4a6b8850`. Post-merge GitHub Actions run [#51962948973](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51962948973) passed all **254 tests**, story/relationship validation, TypeScript checking and the production build.
