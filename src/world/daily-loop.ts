@@ -181,6 +181,27 @@ export function advanceWorldTime(state: WorldState): WorldState {
   return next;
 }
 
+const PUBLIC_PLACE_ACTIVITY_IDS: Partial<Record<LocationId, string>> = {
+  provision: 'visit-store',
+  tea: 'tea-break',
+  bakery: 'visit-bakery',
+  pharmacy: 'visit-pharmacy',
+  market: 'visit-market',
+  cafe: 'visit-cafe'
+};
+
+/**
+ * Public business hours reuse the authored daily-activity windows so map access
+ * cannot drift away from the periods in which the business is actually visitable.
+ * Returns null for homes and open-air locations that are not businesses.
+ */
+export function isPublicPlaceOpen(locationId: LocationId, period: WorldPeriod): boolean | null {
+  const activityId = PUBLIC_PLACE_ACTIVITY_IDS[locationId];
+  if (!activityId) return null;
+  const activity = WORLD_ACTIVITIES.find(candidate => candidate.id === activityId);
+  return activity ? activity.periods.includes(period) : null;
+}
+
 export function activitiesAt(locationId: LocationId, period: WorldPeriod, flags: string[], day?: WorldDay, dayIndex?: number): DailyActivity[] {
   return WORLD_ACTIVITIES.filter(activity =>
     activity.locationId === locationId &&
