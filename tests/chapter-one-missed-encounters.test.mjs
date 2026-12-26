@@ -337,4 +337,9 @@ test('Sunday Saturday-contribution callbacks describe the work Candy actually he
   assert.ok(devikaChoice?.effects?.some(effect => effect.flag === 'saturday-contribution-devika'));
   assert.match(chapterOneStory['sunday-callback-devika'].text, /two houses might still have been assigned the same plants/i);
   assert.doesNotMatch(chapterOneStory['sunday-callback-devika'].text, /tools would probably still be scattered/i);
+
+  const listeningChoice = chapterOneStory['saturday-team-choice'].choices.find(choice => choice.next === 'saturday-team-listen');
+  assert.ok(listeningChoice?.effects?.some(effect => effect.flag === 'saturday-contribution-listened'));
+  assert.match(chapterOneStory['saturday-team-listen'].text, /lets the neighbour finish/i);
+  assert.match(chapterOneStory['sunday-listened-ananya'].text, /let somebody else take the lead/i);
 });
