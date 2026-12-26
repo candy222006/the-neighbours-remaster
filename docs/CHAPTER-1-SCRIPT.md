@@ -1402,3 +1402,16 @@ A source audit of the executable Week One scene graph finds **10 named character
 **How to read the importance labels:** “Major” means a distinct relationship/story thread in the opening week; “high” means a continuing household anchor; “supporting” means meaningful family presence but less first-week scene time; “minor” means local colour rather than a developed personal storyline. The labels describe Chapter One's current authored emphasis, not anyone's worth or their importance in later chapters. Amma and Nandini's later multi-week arcs deepen relationships already present from Day One; they do not retroactively make them Week Two introductions.
 
 The source-level count is based on distinct speaker values in src/story/chapter-1.ts, excluding Narration: 13 human speaker roles, of which 10 are named (including Candy) and 3 are role labels. Optional phone content and later-week arcs deepen this cast but do not change the first-week count above.
+
+
+## Editorial completion pass — 26 December 2026
+
+The Chapter One voice pass is being applied directly to the executable seven-day story, not treated as a screenplay-only exercise. The first change removes routine parenthetical English translations where the Kannada meaning is already carried by the action, reply or surrounding context. Sixteen glosses remain for moments where a player may need practical or choice-critical clarity. No story beats, choice destinations, relationship effects, flags or save data are changed by this pass.
+
+The production rule is now explicit: English remains the main reading language, while Kannada is heard naturally in family and neighbourhood conversation every day. Do not satisfy a frequency target by sprinkling isolated words into otherwise unnatural sentences. Keep speaker-specific rhythm, and leave final native-register validation for a fluent Kannada review during release preparation.
+
+**Player playthrough policy:** the user has asked to reserve their first playthrough for the completed Android build. Do not request interim browser playtests or treat them as a blocker for writing completion. Continue automated story validation, TypeScript checks and production builds during development. The final APK/device acceptance pass is a separate release milestone.
+
+**Current editorial source:** src/story/chapter-1.ts  
+**Current voice regression guard:** tests/chapter-one-voice.test.mjs  
+**Status:** first dialogue pass applied; full seven-day character, continuity and pacing polish remains active.
