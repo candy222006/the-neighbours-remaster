@@ -288,8 +288,10 @@ test('Thursday rain route completes shopping before the Devika encounter and hom
   assert.match(chapterOneStory['thursday-shopping'].text, /smaller one is finished today/i);
   assert.match(chapterOneStory['thursday-market-chat'].text, /buy a small packet of mustard seeds/i);
   assert.match(chapterOneStory['thursday-homecoming'].text, /smaller jaggery packet was out of stock/i);
-  assert.match(chapterOneStory['thursday-homecoming'].text, /folder slipped from her tote/i);
-  assert.doesNotMatch(chapterOneStory['thursday-homecoming'].text, /Devika helped explain which stall/i);
+  assert.doesNotMatch(chapterOneStory['thursday-homecoming'].text, /folder slipped from her tote|Devika/i);
+  assert.ok(chapterOneStory['thursday-home'].choices.some(choice => choice.next === 'thursday-devika-story'));
+  assert.match(chapterOneStory['thursday-devika-story'].text, /Devika Menon/i);
+  assert.equal(chapterOneStory['thursday-quiet'].next, 'thursday-end');
 });
 
 
