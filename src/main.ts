@@ -3531,7 +3531,12 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedNeighbourHome) { enterNeighbourHome(selectedNeighbourHome); return; }
   if (selectedMapLocation === 'cafe') {
     if (!state.flags.includes('visited-cafe')) { toast('You have not visited the café yet.'); return; }
-    if (state.mode === 'free-roam') recordPublicPlaceVisitNow('cafe');
+    if (state.mode === 'free-roam') {
+      recordPublicPlaceVisitNow('cafe');
+      state.world = travelToPlace(state.world, 'cafe');
+      save(true);
+      renderDailyLife();
+    }
     $('#town-map-modal').hidden = true;
     renderCafe();
     $('#cafe-modal').hidden = false;
@@ -3539,7 +3544,12 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   if (selectedMapLocation === 'market') {
     if (!state.flags.includes('visited-market')) { toast('You have not visited the market yet.'); return; }
-    if (state.mode === 'free-roam') recordPublicPlaceVisitNow('market');
+    if (state.mode === 'free-roam') {
+      recordPublicPlaceVisitNow('market');
+      state.world = travelToPlace(state.world, 'market');
+      save(true);
+      renderDailyLife();
+    }
     $('#town-map-modal').hidden = true;
     renderMarket();
     $('#market-modal').hidden = false;
@@ -3547,7 +3557,12 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   if (selectedMapLocation === 'pharmacy') {
     if (!state.flags.includes('visited-pharmacy')) { toast('You have not visited the pharmacy yet.'); return; }
-    if (state.mode === 'free-roam') recordPublicPlaceVisitNow('pharmacy');
+    if (state.mode === 'free-roam') {
+      recordPublicPlaceVisitNow('pharmacy');
+      state.world = travelToPlace(state.world, 'pharmacy');
+      save(true);
+      renderDailyLife();
+    }
     $('#town-map-modal').hidden = true;
     renderPharmacy();
     $('#pharmacy-modal').hidden = false;
@@ -3555,7 +3570,12 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   if (selectedMapLocation === 'bakery') {
     if (!state.flags.includes('visited-bakery')) { toast('You have not visited the bakery yet.'); return; }
-    if (state.mode === 'free-roam') recordPublicPlaceVisitNow('bakery');
+    if (state.mode === 'free-roam') {
+      recordPublicPlaceVisitNow('bakery');
+      state.world = travelToPlace(state.world, 'bakery');
+      save(true);
+      renderDailyLife();
+    }
     $('#town-map-modal').hidden = true;
     renderBakery();
     $('#bakery-modal').hidden = false;
@@ -3578,7 +3598,12 @@ $('#visit-location-button').addEventListener('click', () => {
   }
   const canVisitStore = state.flags.includes('visited-provision') || state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   if (!canVisitStore) { toast('You have not met Ravi uncle yet.'); return; }
-  if (state.mode === 'free-roam') recordPublicPlaceVisitNow('provision');
+  if (state.mode === 'free-roam') {
+    recordPublicPlaceVisitNow('provision');
+    state.world = travelToPlace(state.world, 'provision');
+    save(true);
+    renderDailyLife();
+  }
   $('#town-map-modal').hidden = true;
   $('#store-modal').hidden = false;
   selectedStoreItem = null;
