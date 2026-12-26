@@ -303,3 +303,25 @@ test('Ananya speaks about family time and design through ordinary practical deta
     /their neighbourhood too|That is the trick\. Sometimes you have to finish the ten minutes you promised yourself|the day starts bargaining for them|quiet moment does not have to be earned|something can look simple without being simple to make|We cannot make everyone use it in the same way/
   );
 });
+
+
+test('Devika explains her work plainly and keeps her private reading life understated', () => {
+  assert.match(chapterOneStory['thursday-devika-plain-language'].text, /both sides read the same line and each thinks it says something different/);
+  assert.match(chapterOneStory['thursday-devika-plain-language'].text, /I go back and read the clause again/);
+  assert.match(chapterOneStory['thursday-devika-client-pressure'].text, /Whether they use it is up to them/);
+  assert.match(chapterOneStory['sunday-devika-reading'].text, /Nobody is waiting for me to explain it/);
+  assert.match(chapterOneStory['sunday-devika-reading-detail'].text, /I don't have to know the answer/);
+  assert.match(chapterOneStory['sunday-devika-free-day'].text, /not checking the time straight away/);
+
+  const revisedScenes = [
+    chapterOneStory['thursday-devika-plain-language'].text,
+    chapterOneStory['thursday-devika-client-pressure'].text,
+    chapterOneStory['sunday-devika-reading'].text,
+    chapterOneStory['sunday-devika-reading-detail'].text,
+    chapterOneStory['sunday-devika-free-day'].text
+  ].join(' ');
+  assert.doesNotMatch(
+    revisedScenes,
+    /A sentence can look harmless until you ask who has to do what|hiding behind five technical words|give them a fair picture, not to make the choice for them|read a page and let it be a page|luxury to be a reader instead of the person expected to know what happens next|negotiate with the clock/
+  );
+});
