@@ -88,6 +88,12 @@ test('C2-13 outcomes adapt only to recorded choices and do not claim private kno
   );
   assert.match(devika.text, /decision belongs to the residents/);
   assert.match(devika.text, /has not recorded a decision on their behalf/);
+
+  const kabir = callbacks.getChapterTwoCallbackEvent(
+    'SATURDAY', 'EVENING', 'shetty-home', ['met-kabir'], 3
+  );
+  assert.match(kabir.text, /added a small feature of his own and is checking whether it fits the layout/);
+  assert.doesNotMatch(kabir.text, /the one I suggested/);
 });
 
 test('C2-13 callbacks are one-shot and carry no forced relationship progression', async () => {
