@@ -2664,22 +2664,36 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   }
   activeNeighbourVisit = result.state;
   state.flags.push(actionFlag);
-  if (action === 'talk') state.flags.push('home-invited:' + home.id);
+  if (result.storyFlag && !state.flags.includes(result.storyFlag)) state.flags.push(result.storyFlag);
+  if (result.invited && !state.flags.includes('home-invited:' + home.id)) state.flags.push('home-invited:' + home.id);
+  const residents = availableNeighbourHomeResidents(home);
+  const residentName = residents[0]?.name ?? 'Someone from the household';
+  const authoredResponse = result.responseText?.replaceAll('{resident}', residentName);
+  if (action === 'knock') {
+    const livingRoom = getNeighbourRoom(home.id, 'living-room');
+    if (livingRoom) {
+      const moved = moveWithinNeighbourHome(activeNeighbourVisit, livingRoom.id, { invited: true, familyAccess: false });
+      if (moved.ok) {
+        activeNeighbourVisit = moved.state;
+        selectedHomeHotspot = livingRoom.hotspots[0]?.id ?? null;
+      }
+    }
+  }
   const title = action === 'talk' ? 'A conversation at ' + home.displayName : hotspot.label;
-  const body = action === 'talk'
+  const body = authoredResponse ?? (action === 'talk'
     ? 'You spend a little time talking with the household. The visit feels more familiar, but the home still has its own private spaces.'
     : action === 'knock'
-      ? 'You give the door a light knock and wait for the household to acknowledge your visit.'
+      ? residentName + ' answers the door and welcomes you into the shared part of the house.'
       : action === 'look' || action === 'browse'
         ? hotspot.description
-        : 'You spend a little time ' + action + 'ing at ' + home.displayName + '.';
-  recordJournalEntry(action === 'talk' ? 'people' : 'activity', title, body, actionFlag);
+        : 'You spend a little time ' + action + 'ing at ' + home.displayName + '.');
+  recordJournalEntry(action === 'talk' || action === 'knock' ? 'people' : 'activity', title, body, actionFlag);
   if (['talk', 'sit', 'help', 'play'].includes(action)) {
     state.world = advanceWorldTime(state.world);
     renderDailyLife();
   }
   save(true);
-  if (action === 'knock') toast('You wait for a response from inside.');
+  if (action === 'knock') toast('The household welcomes you into the shared rooms.');
   else if (action === 'talk') toast('The household has invited you a little further inside.');
   else if (action === 'look' || action === 'browse') toast('You take a closer look.');
   renderHomeExploration();
