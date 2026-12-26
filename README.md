@@ -7,7 +7,7 @@ This repository is the sole home of the game. It is an independent project desig
 **Project continuity:** Before contributing or resuming work in a new session, read [`AGENTS.md`](AGENTS.md) and [`docs/CHATGPT-HANDOFF.md`](docs/CHATGPT-HANDOFF.md). The handoff points to the current task and must be refreshed after meaningful work.
 
 ## Principles
-- Android-first, portrait-friendly and offline-capable.
+- Android-first, landscape-first and offline-capable. Landscape is the canonical gameplay orientation; responsive layouts must be designed and verified for horizontal phone screens.
 - 2D visual novel presentation: illustrated scenes, expressive character portraits, dialogue and meaningful choices.
 - Character-led storytelling and relationships that develop gradually.
 - Characters have independent lives, responsibilities and boundaries.
