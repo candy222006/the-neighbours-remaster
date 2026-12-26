@@ -120,6 +120,30 @@ test('choosing to observe does not make the next stage claim Candy left the disc
   assert.doesNotMatch(event.text, /while I was elsewhere/);
 });
 
+test('shared-space trial carries only the household details Candy actually learned', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const base = ['met-ananya', 'c2-shared-space-1-complete', 'c2-participation-observed'];
+  const cases = [
+    { flag: 'c2-deepa-light', phrase: /shade moving after eleven/ },
+    { flag: 'c2-deepa-children', phrase: /how children use the open patch/ },
+    { flag: 'c2-deepa-space', phrase: /empty patch can still be useful/ },
+    { flag: 'c2-kiran-safety', phrase: /rocking surface stone and a deeper problem/ },
+    { flag: 'c2-kiran-boundary', phrase: /not treating that as a professional inspection/ },
+    { flag: 'c2-kiran-sequence', phrase: /layout decision separate from any paid repair work/ },
+    { flag: 'c2-ajji-share', phrase: /Ajji has offered a hardy cutting/ },
+    { flag: 'c2-ajji-practical', phrase: /plants should be added only if someone is willing/ },
+    { flag: 'c2-ajji-small', phrase: /Ajji has offered a small contribution/ }
+  ];
+  const plain = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', base, 3);
+  assert.ok(plain);
+  assert.doesNotMatch(plain.text, /Deepa’s point|Kiran’s distinction|Ajji has offered/);
+  for (const item of cases) {
+    const event = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', [...base, item.flag], 3);
+    assert.ok(event);
+    assert.match(event.text, item.phrase, item.flag);
+  }
+});
+
 test('the second shared-space stage waits for the first choice and the third world week', async () => {
   const arc = await loadModule('src/story/arcs/shared-space.ts');
   const flags = ['met-ananya', 'c2-shared-space-1-complete', 'c2-participation-trial'];
