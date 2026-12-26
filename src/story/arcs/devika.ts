@@ -17,7 +17,7 @@ export function getDevikaArcEvent(
   flags: string[],
   stats: RelationshipStats
 ): DevikaArcEvent | null {
-  if (!flags.includes('returned-devika-folder') || flags.includes('devika-arc-complete')) return null;
+  if ((!flags.includes('returned-devika-folder') && !flags.includes('met-devika')) || flags.includes('devika-arc-complete')) return null;
   const has = (flag: string) => flags.includes(flag);
   const atTea = locationId === 'tea' && period === 'EVENING' && teaDays.includes(day);
   const atMarket = locationId === 'market' && day === 'THURSDAY' && period === 'MORNING';

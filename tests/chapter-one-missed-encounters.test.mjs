@@ -1,0 +1,78 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
+
+async function loadModule(path) {
+  const source = await readFile(new URL('../' + path, import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+}
+
+const storySource = await readFile(new URL('../src/story/chapter-1.ts', import.meta.url), 'utf8');
+const storyJs = ts.transpileModule(storySource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText;
+const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer.from(storyJs).toString('base64'));
+
+test('Sunday first-week visits remain available when the earlier Ananya or Meera encounter was missed', async () => {
+  const progression = await loadModule('src/story/progression.ts');
+  const choices = chapterOneStory['sunday-neighbour-walk'].choices;
+  const state = {
+    relationships: {},
+    memories: { ananya: [], meera: [], devika: [] },
+    flags: []
+  };
+  const available = progression.getAvailableChoices(choices, state);
+  assert.deepEqual(
+    available.map(choice => choice.next),
+    ['sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal', 'sunday-evening']
+  );
+  for (const choice of available.slice(0, 3)) progression.applyChoiceEffects(state, choice.effects);
+  assert.ok(state.flags.includes('met-ananya'));
+  assert.ok(state.flags.includes('met-meera'));
+  assert.ok(state.flags.includes('met-devika'));
+  assert.equal(state.memories.ananya.length, 1);
+  assert.equal(state.memories.meera.length, 1);
+  assert.equal(state.memories.devika.length, 1);
+});
+
+test('attending Saturday’s shared gathering records all three main neighbours as encountered', () => {
+  const flags = chapterOneStory['saturday-arrival'].enterFlags;
+  assert.ok(flags.includes('met-ananya'));
+  assert.ok(flags.includes('met-meera'));
+  assert.ok(flags.includes('met-devika'));
+});
+
+test('Meera’s later arc can begin after her first proper meeting happens on Sunday', async () => {
+  const meera = await loadModule('src/story/arcs/meera.ts');
+  const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const event = meera.getMeeraArcEvent('MONDAY', 'MORNING', 'green-path', ['met-meera'], stats);
+  assert.ok(event);
+  assert.equal(event.id, 'meera-arc-path');
+});
+
+test('Devika’s later arc can begin after a Sunday or Saturday first meeting, without the Thursday folder event', async () => {
+  const devika = await loadModule('src/story/arcs/devika.ts');
+  const stats = { familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0 };
+  const event = devika.getDevikaArcEvent('WEDNESDAY', 'EVENING', 'tea', ['met-devika'], stats);
+  assert.ok(event);
+  assert.equal(event.id, 'devika-arc-tea');
+});
+
+test('Ananya’s second-week arc recognises the same missed-encounter recovery flag', async () => {
+  const source = await readFile(new URL('../src/story/arcs/ananya/week-02.ts', import.meta.url), 'utf8');
+  assert.match(source, /!has\(f, 'met-ananya'\)/);
+  assert.ok(chapterOneStory['sunday-neighbour-walk'].choices.some(choice =>
+    choice.next === 'sunday-ananya-personal' && choice.effects?.some(effect => effect.flag === 'met-ananya')
+  ));
+});
+
+
+test('Sunday neighbour visits can be reached after either the family or solo lake outing', () => {
+  const destinations = chapterOneStory['sunday-lakeside'].choices.map(choice => choice.next);
+  assert.ok(destinations.includes('sunday-evening'));
+  assert.ok(destinations.includes('sunday-neighbour-walk'));
+});

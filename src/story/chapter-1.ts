@@ -999,8 +999,9 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SATURDAY',
     period: 'MORNING',
+    enterFlags: ['met-ananya', 'met-meera', 'met-devika'],
     next: 'saturday-task-choice',
-    text: 'The shared corner has become a small work site. A few residents are clearing weeds near the path while others sort saplings, gloves and bags. Someone has brought a steel flask of coffee. Nobody is wearing matching shirts or holding a microphone. A resident asks where the spare gloves went; another points towards the wall. Ananya is checking the plant labels, Meera is framing a photograph around the moving hands, and Devika is trying to keep the sign-up sheet away from the damp ground.'
+    text: 'The shared corner has become a small work site. A few residents are clearing weeds near the path while others sort saplings, gloves and bags. Someone has brought a steel flask of coffee. Nobody is wearing matching shirts or holding a microphone. A resident asks where the spare gloves went; another points towards the wall. Ananya is checking the plant labels, Meera is framing a photograph around the moving hands, and Devika is trying to keep the sign-up sheet away from the damp ground. Ananya notices me and gives a quick nod. Meera lifts one hand from behind the camera in greeting. Devika passes me the sign-up sheet and asks me to keep it away from the wet ground. The exchanges are brief, but I have a reason to speak to each of them before the morning gets busy.'
   },
   'saturday-task-choice': {
     speaker: 'Ananya',
@@ -1217,7 +1218,10 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'LATE MORNING',
-    next: 'sunday-evening',
+    choices: [
+      { label: 'Head home and enjoy the rest of the afternoon.', next: 'sunday-evening' },
+      { label: 'Take a short detour through the lane before heading home.', next: 'sunday-neighbour-walk' }
+    ],
     text: 'The lake is wider than it looked from the path. The water catches the pale morning light, and the hills sit low beyond the far bank. Nothing dramatic happens. I watch a bird skim the surface and disappear among the reeds. For once, I do not feel the need to reach for my phone.'
   },
   'sunday-evening': {
@@ -1790,9 +1794,9 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     text: `The lane is quieter than it was on Saturday. A few gates are open, but nobody seems to be waiting for visitors. I walk without a particular destination, passing the shared corner and the houses I have started to recognise. A scooter is being washed near one gate. Somewhere a pressure cooker gives its short, impatient whistle. I could keep walking until the road reaches the main junction, or stop if I happen to see someone I know. For once, I do not feel as though I need to make the outing productive.`,
     choices: [
-      { label: 'Stop by Ananya’s garden if she is outside.', next: 'sunday-ananya-personal', requiresFlag: 'met-ananya' },
-      { label: 'Look for Meera near the green path.', next: 'sunday-meera-personal', requiresFlag: 'met-meera' },
-      { label: 'Stop at the tea stall; Devika sometimes takes a quiet break there.', next: 'sunday-devika-personal' },
+      { label: 'Stop by Ananya’s garden if she is outside.', next: 'sunday-ananya-personal', effects: [{ character: 'ananya', memory: 'Candy shared an unhurried Sunday moment with Ananya and her family.', flag: 'met-ananya' }] },
+      { label: 'Look for Meera near the green path.', next: 'sunday-meera-personal', effects: [{ character: 'meera', memory: 'Candy spent a quiet Sunday afternoon talking with Meera about her personal photographs.', flag: 'met-meera' }] },
+      { label: 'Stop at the tea stall; Devika sometimes takes a quiet break there.', next: 'sunday-devika-personal', effects: [{ character: 'devika', memory: 'Candy shared a quiet Sunday tea break with Devika outside their usual practical conversations.', flag: 'met-devika' }] },
       { label: 'Keep walking and enjoy the afternoon alone.', next: 'sunday-evening' }
     ]
   },
@@ -1803,7 +1807,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Ananya is sitting on the low garden wall while one of her children tries to persuade a paper bridge to stay upright. A half-finished cup of tea rests beside her. “We are having a structural disagreement,” she says. “The engineer wants the bridge to be taller. The person paying for the materials wants it to remain on the table.” The child looks up and asks whether I know anything about bridges. I say only enough to be dangerous. Ananya laughs and moves the glue away from the edge. “That is usually how these projects begin.” When the child goes inside for another sheet of paper, she leans back and lets the quiet return. “I like Sundays when nobody has to be anywhere at a particular time. It does not happen often, so I try not to fill it with plans.”`,
+    text: `Ananya is sitting on the low garden wall while one of her children tries to persuade a paper bridge to stay upright. A half-finished cup of tea rests beside her. She looks up as I approach and gives me an easy smile. “Hello. How is your first week going? Settling in at Srinivasa uncle’s place?” I tell her it is beginning to feel familiar. “Good. We are having a structural disagreement here,” she says, nodding towards the paper bridge. “The engineer wants the bridge to be taller. The person paying for the materials wants it to remain on the table.” The child looks up and asks whether I know anything about bridges. I say only enough to be dangerous. Ananya laughs and moves the glue away from the edge. “That is usually how these projects begin.” When the child goes inside for another sheet of paper, she leans back and lets the quiet return. “I like Sundays when nobody has to be anywhere at a particular time. It does not happen often, so I try not to fill it with plans.”`,
     choices: [
       { label: 'Ask whether she gets to keep any of the finished school projects.', next: 'sunday-evening', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Candy shared an unhurried Sunday moment with Ananya and her family.' }] },
       { label: 'Tell her you should let her enjoy the rest of the afternoon.', next: 'sunday-evening', effects: [{ character: 'ananya', changes: { respect: 1 }, memory: 'Candy let Ananya enjoy a quiet family afternoon without extending the visit.' }] },
@@ -1816,7 +1820,7 @@ export const chapterOneStory: Story = {
     background: 'meera-studio',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Meera is sorting a small stack of prints on a table near the window. The camera is on the shelf, not in her hands. “I promised myself I would not edit today,” she says, moving one photograph from the finished pile to the maybe pile. “This is not editing. This is negotiating with paper.” She shows me a few pictures from the lane: a wet umbrella left outside a gate, a pair of sandals turned towards the sun, the shadow of the rain tree crossing an empty bench. None of them looks like a tourist photograph. They look like things that would disappear if nobody paid attention. “I want to make a small series that belongs to the people who live here. Not an advertisement. Just a record of what an ordinary week looks like.” She asks which picture I would keep. I take my time before answering.`,
+    text: `Meera is sorting a small stack of prints on a table near the window. The camera is on the shelf, not in her hands. She looks up and smiles when I stop by. “You have caught me on a day when the camera is staying on the shelf. I promised myself I would not edit today,” she says, moving one photograph from the finished pile to the maybe pile. “This is not editing. This is negotiating with paper.” She shows me a few pictures from the lane: a wet umbrella left outside a gate, a pair of sandals turned towards the sun, the shadow of the rain tree crossing an empty bench. None of them looks like a tourist photograph. They look like things that would disappear if nobody paid attention. “I want to make a small series that belongs to the people who live here. Not an advertisement. Just a record of what an ordinary week looks like.” She asks which picture I would keep. I take my time before answering.`,
     choices: [
       { label: 'Choose the photograph that feels most like the neighbourhood.', next: 'sunday-evening', effects: [{ character: 'meera', changes: { familiarity: 1, trust: 1 }, memory: 'Candy helped Meera choose a photograph for her personal neighbourhood series.' }] },
       { label: 'Tell her you like the pictures but leave the final choice to her.', next: 'sunday-evening', effects: [{ character: 'meera', changes: { respect: 1 }, memory: 'Candy appreciated Meera’s work without taking ownership of her creative decision.' }] },
@@ -1829,7 +1833,7 @@ export const chapterOneStory: Story = {
     background: 'tea-stall',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Devika has a book open beside a glass of water. She looks up when I approach, then marks her page with a receipt. “I am not working,” she says before I can ask. “I am reading something that has absolutely nothing to do with agreements.” The tea-stall owner sets down a fresh cup and asks whether she wants the usual. She nods. “This is my attempt at having a routine that does not involve a deadline.” She tells me she likes coming here when the stall is quiet because nobody expects her to solve anything. We talk about the book for a little while, then about how difficult it can be to keep a day free once other people know you are available. She does not offer a life lesson. She simply turns the page when she is ready.`,
+    text: `Devika has a book open beside a glass of water. She notices me, gives a small nod and marks her page with a receipt. “I am not working,” she says before I can ask. “I am reading something that has absolutely nothing to do with agreements.” The tea-stall owner sets down a fresh cup and asks whether she wants the usual. She nods. “This is my attempt at having a routine that does not involve a deadline.” She tells me she likes coming here when the stall is quiet because nobody expects her to solve anything. We talk about the book for a little while, then about how difficult it can be to keep a day free once other people know you are available. She does not offer a life lesson. She simply turns the page when she is ready.`,
     choices: [
       { label: 'Ask what she is reading, then let her return to it.', next: 'sunday-evening', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Candy shared a quiet Sunday tea break with Devika outside their usual practical conversations.' }] },
       { label: 'Wish her a peaceful afternoon and leave her to read.', next: 'sunday-evening', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy respected Devika’s quiet time and did not turn it into another appointment.' }] },
