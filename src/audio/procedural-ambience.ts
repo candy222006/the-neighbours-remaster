@@ -160,7 +160,7 @@ export class ProceduralAmbiencePlayer {
       sources.push(pulse);
       nodes.push(pulseGain);
     } else {
-      // Veranda and lane share a quiet garden-like palette, never a road bed.
+      // Veranda and lane share a quiet garden-like palette.
       addNoise('leaves');
       const breeze = context.createOscillator();
       const breezeDepth = context.createGain();
