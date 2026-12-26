@@ -1,3 +1,12 @@
+## Current handoff override — 26 December 2026 (landscape orientation merged; Week One route audit resumed)
+
+- **Merged PR #130:** [Make landscape the canonical game orientation](https://github.com/candy222006/the-neighbours-remaster/pull/130), merge commit `f73eaa2fe9ccc124dcec1a06fbc5d2e3fa62207e`. Exact PR-head GitHub Actions run #51989119257 passed. Post-merge main run #51989820359 was queued at the time of this update; check its result before treating main verification as complete.
+- Landscape is now the repository's canonical Android presentation. The responsive browser CSS and regression test are merged. The native Android activity orientation lock remains a final packaging task; do not claim it is configured until the WebView wrapper is reconciled and verified.
+- **Week One continuity audit checkpoint:** Tuesday's Ananya introduction is mandatory on both tea-stall branches; Wednesday's Meera encounter can genuinely be skipped, and the meeting flag is awarded only on the greeting/wait routes; Thursday's Devika introduction follows the returned-folder exchange. Sunday recovery visits remain available without prior meeting flags. This review has not yet certified all optional callbacks or every route's knowledge state.
+- A focused regression-test cleanup is in progress on branch `audit/week-one-route-access-accuracy`: clarify that the Sunday recovery test starts from an empty meeting-flag state, and explicitly guard the fact that Ananya's Tuesday introduction is unavoidable. No runtime dialogue or save data is changed by this test-only adjustment.
+- **Next:** continue the seven-day line-by-line continuity/pacing pass, especially optional-scene callbacks and route-specific knowledge, then reconcile the remaining Chapter Two runtime/script work. Do not start Android packaging or player testing.
+- Asset-upload hold remains active; no artwork was inspected, generated, modified or integrated.
+
 ## Current handoff override — 26 December 2026 (landscape orientation correction)
 
 - **User-directed canon correction:** THE NEIGHBOURS is landscape-first (horizontal) on Android, not portrait-first. The earlier portrait-friendly invariant in the repository was contradictory to the user's intended design and is superseded.
