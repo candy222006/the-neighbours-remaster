@@ -1,3 +1,12 @@
+## Current handoff override — 26 December 2026 (Week Two recovery progression verification)
+
+- **Merged PR #107:** [Verify missed neighbour introductions continue into later arc stages](https://github.com/candy222006/the-neighbours-remaster/pull/107). Test-only merge commit: `5d7260af0c96523a3e3d37467d631ac99fe53b75`.
+- Extended `tests/chapter-one-missed-encounters.test.mjs` beyond checking that the Week Two first-meeting recovery appears. The real Ananya, Meera and Devika selectors are now tested for hand-off into their next authored stage after the recovery's completion flag is present: Ananya's Week Two square-design stage, Meera's consent stage and Devika's market-agreement stage. Separate assertions confirm the completed recovery does not replay at its original time/location.
+- **Exact PR-head verification:** GitHub Actions run [#51974813141](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51974813141) passed on `b0e08aa8aea9dc001ebdb71e32f7789dbb663f22`. Post-merge main run #51974946831 was queued when this entry was written; refresh before claiming post-merge CI.
+- Runtime story, schedules, relationships, save data and artwork were unchanged. This closes a specific progression-test gap for the three principal neighbour recoveries; it is not full campaign accessibility certification.
+- No artwork was inspected, modified, generated or integrated; the asset-upload hold remains active. No Android packaging or playtesting was performed.
+- **Next:** continue the Week One optional-scene/route-continuity audit and the scene-by-scene screenplay reconciliation. Keep each identified continuity issue grounded in the current runtime and protect it with an executable regression test. Do not request interim browser playtesting; Android packaging remains deferred.
+
 ## Current handoff override — 26 December 2026 (Week Two missed-introduction recovery verification)
 
 - **Merged PR #106:** [Verify Week Two recovery for missed principal-neighbour introductions](https://github.com/candy222006/the-neighbours-remaster/pull/106). Test-only merge commit: `dc3f1b0b8ee36d3f000251c3f844c822328f0e3c`.
