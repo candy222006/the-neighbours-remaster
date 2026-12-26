@@ -859,7 +859,7 @@ test('progression engine applies effects, clamps stats, deduplicates memories an
   assert.deepEqual(state.flags, ['garden-helped']);
 });
 
-test('progression engine filters choices against both flags and relationship thresholds', async () => {
+test('progression engine preserves flag context but never hides choices behind relationship thresholds', async () => {
   const source = await readFile(new URL('../src/story/progression.ts', import.meta.url), 'utf8');
   const javascript = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
   const { getAvailableChoices } = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
@@ -872,31 +872,28 @@ test('progression engine filters choices against both flags and relationship thr
     { label: 'Ananya conversation', next: 'd', requiresRelationship: { character: 'ananya', stat: 'familiarity', minimum: 2 } },
     { label: 'Meera conversation', next: 'e', requiresRelationship: { character: 'meera', stat: 'familiarity', minimum: 2 } }
   ];
-  assert.deepEqual(getAvailableChoices(choices, state).map(choice => choice.next), ['a', 'b', 'd']);
+  assert.deepEqual(getAvailableChoices(choices, state).map(choice => choice.next), ['a', 'b', 'd', 'e']);
 });
 
-test('relationship-gated choices unlock only when the saved relationship stat reaches its threshold', async () => {
+test('Chapter One relationship conversations are not stat-gated', async () => {
   const types = await readFile(new URL('../src/story/types.ts', import.meta.url), 'utf8');
-  assert.match(types, /requiresRelationship\?: \{ character: CharacterKey; stat: keyof RelationshipStats; minimum: number \}/);
+  assert.doesNotMatch(types, /requiresRelationship/);
   const renderer = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(renderer, /getAvailableChoices\(beat\.choices, state\)/);
   const choices = story['sunday-evening'].choices;
-  const gated = choices.filter(choice => choice.requiresRelationship);
-  assert.deepEqual(gated.map(choice => [choice.requiresRelationship.character, choice.requiresRelationship.stat, choice.requiresRelationship.minimum, choice.next]), [
-    ['ananya', 'familiarity', 2, 'sunday-relationship-ananya'],
-    ['meera', 'familiarity', 2, 'sunday-relationship-meera'],
-    ['devika', 'familiarity', 2, 'sunday-relationship-devika'],
-    ['devika', 'respect', 1, 'sunday-rota-devika'],
-    ['ananya', 'trust', 1, 'sunday-listened-ananya'],
-    ['meera', 'familiarity', 1, 'sunday-tools-meera']
+  const relationshipScenes = choices.filter(choice => [
+    'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika',
+    'sunday-rota-devika', 'sunday-listened-ananya', 'sunday-tools-meera'
+  ].includes(choice.next));
+  assert.deepEqual(relationshipScenes.map(choice => choice.next), [
+    'sunday-relationship-ananya', 'sunday-relationship-meera', 'sunday-relationship-devika',
+    'sunday-rota-devika', 'sunday-listened-ananya', 'sunday-tools-meera'
   ]);
-  for (const choice of gated) {
-    assert.ok(story[choice.next], 'relationship reward scene must exist');
+  for (const choice of relationshipScenes) {
     assert.equal(story[choice.next].next, 'sunday-end');
-    assert.ok(choices.some(option => !option.requiresRelationship && !option.requiresFlag), 'a general route must remain available');
   }
+  assert.ok(choices.some(option => !option.requiresFlag), 'a general route must remain available');
 });
-
 test('renderer delegates conditional choice availability to the tested progression engine', async () => {
   const source = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(source, /getAvailableChoices\(beat\.choices, state\)/);
