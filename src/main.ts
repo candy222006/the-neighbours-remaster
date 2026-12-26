@@ -1,6 +1,7 @@
 import './style.css';
 import { AudioManager } from './audio/audio-manager';
 import { UiSoundPlayer, type UiSound } from './audio/ui-sounds';
+import { ProceduralAmbiencePlayer } from './audio/procedural-ambience';
 import { DEFAULT_AUDIO_SETTINGS, normalizeAudioSettings, type AudioSettings } from './audio/audio-settings';
 import { animateSceneEntrance } from './animation/scene-motion';
 import { EMPTY_CUTSCENE_STATE } from './animation/cutscene';
@@ -184,6 +185,7 @@ let skipReadText = true;
 let audioSettings: AudioSettings = { ...DEFAULT_AUDIO_SETTINGS };
 const audioManager = new AudioManager({ assets: [], settings: audioSettings });
 const uiSoundPlayer = new UiSoundPlayer();
+const ambiencePlayer = new ProceduralAmbiencePlayer();
 let isTyping = false;
 let typingTimer: number | null = null;
 let autoSkipTimer: number | null = null;
@@ -2233,6 +2235,7 @@ function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtL
     return;
   }
   activeNeighbourVisit = result.state;
+  ambiencePlayer.setScene(null);
   neighbourHomeActionFeedback = null;
   state.flags.push(visitPrefix + result.state.visitNumber);
   state.world = travelToPlace(state.world, home.locationId);
@@ -2253,6 +2256,7 @@ function leaveNeighbourHomeVisit(): void {
   activeNeighbourVisit = endNeighbourHomeVisit(activeNeighbourVisit);
   neighbourHomeActionFeedback = null;
   state.world = travelToPlace(state.world, 'lane');
+  ambiencePlayer.setScene('residential-lane');
   $('#home-exploration-modal').hidden = true;
   save(true);
   if (state.mode === 'free-roam') renderDailyLife();
@@ -2390,6 +2394,7 @@ function renderTownLife(): void {
   }
 }
 function renderDailyLife(): void {
+  if ($('#home-exploration-modal').hidden) ambiencePlayer.setScene(state.world.locationId === 'lane' ? 'residential-lane' : null);
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
   const currentDate = getWorldDate(state.world);
@@ -2637,6 +2642,7 @@ function openHomeExploration(roomId: HomeRoom['id'] = 'living-room'): void {
   $('#home-room-art').hidden = false;
   $('#home-room-layout').classList.remove('is-neighbour-home');
   selectedHomeRoom = roomId;
+  ambiencePlayer.setScene(roomId === 'veranda' ? 'home-veranda' : 'home-interior');
   selectedHomeHotspot = getHomeRoom(roomId).hotspots[0]?.id ?? null;
   renderHomeExploration();
   $('#home-exploration-modal').hidden = false;
@@ -3856,6 +3862,7 @@ function syncAudioSettingsControls(): void {
 function updateAudioSettings(patch: Partial<AudioSettings>): void {
   audioSettings = normalizeAudioSettings({ ...audioSettings, ...patch });
   audioManager.setSettings(audioSettings);
+  ambiencePlayer.setVolume(audioSettings.muted ? 0 : audioSettings.master * audioSettings.ambience);
   syncAudioSettingsControls();
   saveUserSettings();
 }
@@ -3875,8 +3882,8 @@ function playInterfaceSound(sound: UiSound): void {
   if (!audioSettings.uiSoundsEnabled || audioSettings.muted) return;
   uiSoundPlayer.play(sound, audioSettings.master * audioSettings.effects);
 }
-document.addEventListener('pointerdown', () => { audioManager.unlockFromUserGesture(); uiSoundPlayer.unlock(); }, { passive: true });
-document.addEventListener('keydown', () => { audioManager.unlockFromUserGesture(); uiSoundPlayer.unlock(); });
+document.addEventListener('pointerdown', () => { audioManager.unlockFromUserGesture(); uiSoundPlayer.unlock(); ambiencePlayer.unlockFromUserGesture(); }, { passive: true });
+document.addEventListener('keydown', () => { audioManager.unlockFromUserGesture(); uiSoundPlayer.unlock(); ambiencePlayer.unlockFromUserGesture(); });
 document.addEventListener('click', event => {
   const target = event.target instanceof Element ? event.target : null;
   const control = target?.closest<HTMLElement>('button, input[type="checkbox"], select');
@@ -3889,11 +3896,14 @@ document.addEventListener('click', event => {
   playInterfaceSound(opensPanel ? 'panel' : 'click');
 });
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) audioManager.suspend();
+  if (document.hidden) { audioManager.suspend(); ambiencePlayer.suspend(); }
 });
-window.addEventListener('pagehide', () => audioManager.suspend());
+window.addEventListener('pagehide', () => { audioManager.suspend(); ambiencePlayer.suspend(); });
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
-  if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
+  if (button.dataset.close === 'home-exploration-modal') {
+    if (activeNeighbourVisit) leaveNeighbourHomeVisit();
+    else ambiencePlayer.setScene(null);
+  }
   $('#' + button.dataset.close).hidden = true;
   if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
 }));
