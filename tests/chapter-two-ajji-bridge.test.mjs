@@ -1,0 +1,107 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
+
+async function loadModule(path) {
+  const source = await readFile(new URL('../' + path, import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+}
+
+async function loadModuleGraph(path, cache = new Map()) {
+  async function compile(moduleUrl) {
+    if (cache.has(moduleUrl.href)) return cache.get(moduleUrl.href);
+    const pending = (async () => {
+      const source = await readFile(moduleUrl, 'utf8');
+      let javascript = ts.transpileModule(source, {
+        compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+      }).outputText;
+      const imports = [...javascript.matchAll(/from\s+(['"])(\.[^'"]+)\1/g)];
+      for (const match of imports) {
+        const childUrl = new URL(match[2].endsWith('.ts') ? match[2] : match[2] + '.ts', moduleUrl);
+        const childDataUrl = await compile(childUrl);
+        javascript = javascript.replace(match[0], 'from ' + JSON.stringify(childDataUrl));
+      }
+      return 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+    })();
+    cache.set(moduleUrl.href, pending);
+    return pending;
+  }
+  return import(await compile(new URL('../' + path, import.meta.url)));
+}
+
+const stats = {
+  familiarity: 0, trust: 0, chemistry: 0, affection: 0, respect: 0
+};
+
+test('Ajji’s Chapter Two cuttings scene follows her existing evening schedule and is recoverable', async () => {
+  const arc = await loadModule('src/story/arcs/grandparents.ts');
+  const world = await loadModule('src/world/daily-loop.ts');
+  assert.equal(arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', [], 1), null);
+  for (const day of ['TUESDAY', 'WEDNESDAY', 'FRIDAY']) {
+    const event = arc.getAjjiChapterTwoEvent(day, 'EVENING', 'home', [], 2);
+    assert.ok(event, day);
+    assert.equal(event.id, 'c2-ajji-cuttings');
+    const people = world.peopleAt(day, 'EVENING', 'home', [], 8);
+    assert.ok(people.some(person => person.id === 'ajji' && person.status === 'around'));
+  }
+  assert.equal(arc.getAjjiChapterTwoEvent('MONDAY', 'EVENING', 'home', [], 2), null);
+  assert.equal(arc.getAjjiChapterTwoEvent('THURSDAY', 'EVENING', 'home', [], 2), null);
+  assert.equal(arc.getAjjiChapterTwoEvent('TUESDAY', 'AFTERNOON', 'home', [], 2), null);
+});
+
+test('Ajji’s veranda scene recognises Deepa only as a prior meeting when that flag exists', async () => {
+  const arc = await loadModule('src/story/arcs/grandparents.ts');
+  const unknown = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', [], 2);
+  const known = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', ['met-deepa-shetty'], 2);
+  assert.match(unknown.text, /Deepa from the Shetty house asked/);
+  assert.match(known.text, /Deepa asked whether/);
+  assert.doesNotMatch(unknown.text, /Deepa’s earlier conversation with me/);
+});
+
+test('Ajji’s Chapter Two scene adapts to her existing independent plant arc', async () => {
+  const arc = await loadModule('src/story/arcs/grandparents.ts');
+  const untouched = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', [], 2);
+  const marketPlan = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', ['ajji-arc-1-complete', 'ajji-arc-own-plants'], 2);
+  const completedMarket = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', ['ajji-arc-3-complete', 'ajji-arc-keep-jasmine'], 2);
+  assert.match(untouched.text, /still deciding which cuttings/);
+  assert.match(marketPlan.text, /kept a jasmine and a kitchen herb/);
+  assert.match(completedMarket.text, /jasmine she kept for herself is still on the veranda/);
+  assert.match(completedMarket.text, /the cutting for the square is a different one/);
+});
+
+test('Ajji’s choices record only her own memory, relationship and distinct square contribution', async () => {
+  const arc = await loadModule('src/story/arcs/grandparents.ts');
+  const progression = await loadModule('src/story/progression.ts');
+  const event = arc.getAjjiChapterTwoEvent('TUESDAY', 'EVENING', 'home', [], 2);
+  for (const [index, choice] of event.choices.entries()) {
+    const state = {
+      relationships: { ajji: { ...stats } },
+      memories: { ajji: [] },
+      flags: []
+    };
+    progression.applyChoiceEffects(state, choice.effects);
+    assert.ok(state.flags.includes(['c2-ajji-share', 'c2-ajji-practical', 'c2-ajji-small'][index]));
+    assert.equal(state.memories.ajji.length, 1);
+    assert.equal(state.relationships.ajji.chemistry, 0);
+    assert.equal(state.relationships.ajji.affection, 0);
+  }
+});
+
+test('the integrated resolver keeps Ajji’s established market arc ahead of the new veranda callback', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const keys = [
+    'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
+    'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak',
+    'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav',
+    'nandini', 'arjun', 'ajja', 'ajji'
+  ];
+  const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
+  const existing = arcs.getCharacterArcEvent('TUESDAY', 'AFTERNOON', 'market', [], relationships, 2);
+  assert.equal(existing.id, 'ajji-arc-cuttings');
+  const chapterTwo = arcs.getCharacterArcEvent('TUESDAY', 'EVENING', 'home', [], relationships, 2);
+  assert.equal(chapterTwo.id, 'c2-ajji-cuttings');
+});
