@@ -2,7 +2,7 @@
 
 This register is the rights and production ledger for every audio asset shipped with THE NEIGHBOURS.
 
-**Current status:** No runtime audio assets have been approved or added by the audio department. This file establishes the required record format; it is not an asset approval list.
+**Current status:** No third-party recorded audio assets have been approved or bundled. A small procedural Web Audio ambience prototype is implemented in code; it is synthetic, not a recorded asset, and is documented separately below.
 
 ## Rules
 
@@ -59,3 +59,7 @@ To be populated only after specific assets requiring attribution are approved.
 
 
 | [foleykit procedural sounds](https://github.com/rudqlsdla/foleykit) | Possible restrained UI taps/toggles and synthetic ambience prototypes. | Source code MIT; rendered audio dedicated under CC0 1.0 Universal. Exact output terms are documented in [LICENSE-SOUNDS.md](https://github.com/rudqlsdla/foleykit/blob/main/LICENSE-SOUNDS.md). | Human audition required. These are synthesized impressions, not recordings; in particular, generated birds/insects are generic and must not be presented as locally accurate field recordings. Render selected IDs/seeds offline only after approval; no runtime Python dependency.
+
+## Procedural runtime prototype (not a recorded asset)
+
+The first ambience sketch is implemented as TypeScript/Web Audio synthesis in `src/audio/procedural-ambience.ts`; it creates no third-party audio file and introduces no runtime dependency. It covers the grandparents' indoor rooms, veranda and the residential lane. The fan/room-tone, distant-road/leaf textures and bird chirps are synthetic impressions, not field recordings or geographically authenticated sound. They are controlled by the existing master and ambience levels and are gesture-gated/offline. This is a prototype implementation record, not an entry in the approved external asset list. No third-party recording has been approved or bundled.
