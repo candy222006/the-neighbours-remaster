@@ -1818,3 +1818,9 @@ test('Chapter One exposes reproducible narrative length and route metrics', () =
   assert.ok(metrics.shortestRouteWords > 3000, 'declining optional scenes should still leave a satisfying chapter');
   assert.ok(routes.count > 1n, 'the chapter should preserve meaningful route variation');
 });
+
+
+test('Chapter One uses parenthetical English translations selectively rather than after nearly every Kannada line', () => {
+  const translations = [...source.matchAll(/[\\u0C80-\\u0CFF][^()\\n]{0,260}\\([A-Z][^()\\n]{4,180}\\)/g)];
+  assert.ok(translations.length <= 16, 'keep parenthetical translations for choice clarity or essential practical information only');
+});
