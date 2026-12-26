@@ -1,3 +1,12 @@
+## Current handoff override — 26 December 2026 (Devika extended Kannada-English voice pass)
+
+- **Merged PR #102:** [Give Devika's familiar conversations a more natural Kannada-English voice](https://github.com/candy222006/the-neighbours-remaster/pull/102). Main merge commit: `2aeb6e9ba21914de5ccb6b47093240fb03f79fba`.
+- Added restrained Kannada-English code-switching to four existing Week One conversations: Thursday's work-boundary and personal-time branches, Saturday's community rota exchange, and Sunday's tea-stall visit. Devika remains composed, precise and dryly humorous; the Kannada appears in familiar local exchanges, not as slang in her professional explanations.
+- Added regression coverage in `tests/chapter-one-voice.test.mjs` for all four scenes and two phrase-level anchors. Corrected the Kannada Unicode-range assertion before final verification so it checks Kannada characters rather than accidentally matching ASCII.
+- **Verification:** GitHub Actions run [#51970768175](https://github.com/candy222006/the-neighbours-remaster/actions/runs/51970768175) passed story/relationship validation, TypeScript checking and the production build on exact PR head `aaabbb2cab81faf2c84279ffa51bcef8fa176af8`.
+- No scene availability, choices, flags, relationship effects, save data, beat count or authored-word metrics changed. No artwork was inspected, modified, generated or integrated; the asset-upload hold remains active. No Android packaging or playtesting was performed.
+- **Latest main:** `2aeb6e9ba21914de5ccb6b47093240fb03f79fba`. Continue the Week One voice pass across other neighbour and household conversations, then complete optional-scene/missed-encounter review and screenplay reconciliation. Do not request interim browser playtesting; Android packaging remains deferred.
+
 ## Current handoff override — 26 December 2026 (Ajja/Ajji recurring-story voice pass)
 
 - **Merged PR #101:** [Bring Ajja and Ajji's recurring stories closer to their spoken voices](https://github.com/candy222006/the-neighbours-remaster/pull/101). Main merge commit: `672f4c811c88f580d72bff6b0453dfe3e5114b49`.
