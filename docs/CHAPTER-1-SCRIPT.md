@@ -1415,3 +1415,17 @@ The production rule is now explicit: English remains the main reading language, 
 **Current editorial source:** src/story/chapter-1.ts  
 **Current voice regression guard:** tests/chapter-one-voice.test.mjs  
 **Status:** first dialogue pass applied; full seven-day character, continuity and pacing polish remains active.
+
+
+## Missed first-meeting recovery — 26 December 2026
+
+A source audit found that the Sunday personal visits for Ananya and Meera were hidden unless Candy had already met them on their earlier scheduled day. That made substantial personal scenes unavailable after an ordinary missed encounter, contrary to the relationship-led single-playthrough promise.
+
+The recovery pass changes that:
+- The Saturday shared gathering records the three core neighbours as encountered when Candy attends; all three are visibly present in the opening scene.
+- Sunday personal visits for Ananya, Meera and Devika remain available even if their earlier first encounter was missed. Entering the visit records the appropriate meeting flag and memory.
+- The Sunday Ananya/Meera scenes use opening dialogue that works as either a first proper conversation or a continuation.
+- Devika's later arc can begin after a genuine later meeting, including the Sunday visit or Saturday gathering, rather than requiring only the Thursday folder-return event.
+- This does not manufacture the Thursday folder memory or unlock callbacks that depend on that specific event.
+
+Automated coverage verifies the Sunday options with an empty flag set, the Saturday meeting flags, and the later Meera/Devika arc entry conditions. Further recovery review remains active for a player who skips both the Saturday gathering and all Sunday visits; later scheduled first-meeting opportunities must remain available in the wider campaign.
