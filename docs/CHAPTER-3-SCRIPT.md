@@ -911,43 +911,55 @@ The rehearsal reaches a natural pause. The group has something usable to build o
 
 
 ## C3-15 — The town after the rain
+
 **Window:** Final weekend, Saturday afternoon; main story close.  
-**Location:** Town square, where Ananya, Meera and Devika are scheduled for the community activity. No new gallery feature or public event is required.  
+**Location:** Town square, during the established community-activity window. No new gallery feature or public event is required.  
 **Cast:** Meera, Candy, and only Ananya or Devika if each is independently present and already met. Isha, Tara and Rohan are not assumed to attend.  
-**Thread:** A modest, optional first sharing of the work.
+**Thread:** A modest first sharing of Meera's work with people who know the places in it.
 
-Meera has received confirmation that the publication will use the essay with her chosen sequence and captions. The images will appear in a small seasonal feature. She has printed a few copies for herself and asks whether a few people would like to look through them over coffee. This is not a public launch or a neighbourhood event. It is a small gathering of people whose conversations helped her notice different parts of the town.
+Meera has brought a small paper sleeve of prints to the square. She is not setting up a display or asking people to gather. She has a few minutes between the ordinary things happening around the square and wants to show the finished sequence to anyone who is already there.
 
-Attendance is not mandatory and the scene must support a small cast if some characters are absent.
+The prints are small enough to hold in one hand. She lays them across the bench for a moment, then picks them up again when someone needs the seat. She does not ask anyone to stop what they are doing.
 
-The prints are laid out on a table. No one is asked to pose. Isha notices the order of the captions. Ananya looks at the way the sequence moves from a crowded place to a quieter one. Devika reads the short introduction before commenting. Tara recognises a location near where her group rehearses. Rohan points out that one image looks completely different from the same place on a dry day.
+**MEERA:** I thought I'd bring them here. It felt strange to finish a set of photographs about the town and only look at them in my room.
+
+If Ananya is present, she looks through the sequence and notices the way it moves from a crowded place to a quieter one.
 
 **ANANYA:** It doesn't feel like a list of places. It feels like the day is moving.
 
-**ISHA:** The captions leave enough room for the images. That's harder than it looks.
+If Devika is present, she reads the short introduction before commenting.
 
-**DEVIKA:** The introduction tells me what I'm looking at without telling me what I have to think.
+**DEVIKA:** It tells me what I'm looking at without telling me what I have to think.
 
-**TARA:** I know that corner. It never looks this quiet when we're there.
+Meera listens. She does not ask either of them to praise the work. One of them may point out a photograph they would have chosen differently. Meera considers the comment without changing the sequence on the spot.
 
-**ROHAN:** Maybe you are the reason.
+If neither Ananya nor Devika is present, the scene remains a small exchange between Meera and Candy. Meera shows him the first and last images and explains that she wanted the sequence to feel as if the town continued after the photographs stopped. The scene must not name or quote a resident who is absent.
 
-Tara nudges his chair with her foot.
+A person passes behind us carrying a folded umbrella. Meera shifts the prints so they do not catch the breeze.
 
-Meera listens. She does not ask everyone to praise the work. One person may point out a photograph they would have chosen differently. Meera considers the comment without changing the sequence on the spot.
+**MEERA:** I keep thinking the work is finished, then I see one of these and remember something else about the day.
+
+She says that the publication has accepted the shorter sequence with the corrected captions. The payment is modest, and the feature is small. She is pleased that the images will be seen, but she does not describe it as a major breakthrough.
 
 **CHOICE**
-- Stay and look through the prints with everyone.
-- Ask Meera how it feels to see the sequence outside her own room.
-- Leave after congratulating her, giving the group space.
+- **Stay and look through the prints with whoever is present.**  
+  **MEERA:** I'm glad you came. It feels different when the photographs have to sit in a place with actual people moving through it.  
+  If Ananya or Devika is present, they may each offer one observation, but neither is asked to speak for the town.
 
-Meera's closing line varies by choice:
+- **Ask Meera how it feels to see the sequence outside her own room.**  
+  **MEERA:** A little exposed. But not in a bad way. They're still mine. They're just not private anymore.  
+  She says she is learning to let people see the work without explaining every choice in advance.
 
-- **Stay:** **MEERA:** I'm glad you came. It feels different when the photographs have to sit in a room with actual people.
-- **Ask:** **MEERA:** A little exposed. But not in a bad way. They're still mine. They're just not private anymore.
-- **Leave:** **MEERA:** Thanks for coming by. Go on, I'll see you later.
+- **Congratulate her and leave her to the afternoon.**  
+  **MEERA:** Thanks. Go on, I'll see you later.  
+  She returns the prints to their sleeve and continues with her own plans. The scene does not require Candy to stay until every photograph has been discussed.
 
-The scene ends without a group declaration of friendship. People drift back to their own plans.
+Meera puts the prints away. The square continues around us. Someone moves the bench slightly. A person crosses the open patch. A conversation ends and another begins. The photographs do not freeze the place or make it belong to the people who took part in the discussion.
+
+The scene ends without a group declaration of friendship. People return to their own plans. Meera has shared the work with a few people who recognise the places in it; she has not staged a launch or turned the square into a gallery.
+
+**Continuity and consequence:** This is an informal sharing during a time when Meera is already scheduled at the square. Only include residents who are independently present and already met. Do not spawn Isha, Tara or Rohan here. No new event system, public exhibition or gallery feature is created. Meera's publication outcome is established by C3-18; this scene is the personal sharing, not a second approval event.
+
 
 ## C3-16 — A place beyond the lane
 
