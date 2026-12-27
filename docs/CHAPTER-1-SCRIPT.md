@@ -9,6 +9,11 @@
 
 **Runtime authority (26 December 2026):** The current implementation is `src/story/chapter-1.ts`, with progression rules in `src/story/progression.ts` and route expectations covered by the story tests. This screenplay is not a verbatim export of the runtime. Where dialogue, choices, flags or scene order differ, the runtime is authoritative until the line-by-line reconciliation is complete.
 
+## Runtime addition — Tuesday evening (27 December 2026)
+
+The executable Chapter One source now gives Tuesday a short evening transition after either afternoon homecoming route. Candy may help Ajji set the table and stay with the family, sit with Ajja on the veranda, or take quiet time upstairs. Each route is self-contained and converges on Wednesday morning. The quiet option is treated as a valid choice, not a missed scene or relationship penalty. These scenes are a runtime addition; this first-pass screenplay remains a planning reference rather than a verbatim export. See `src/story/chapter-1.ts` and `tests/chapter-one-tuesday-evening.test.mjs`.
+
+
 ---
 
 ## Script conventions
@@ -1677,9 +1682,3 @@ The current executable Chapter One source was measured by the automated route-me
 - **764,793,345,157,890,048,000 complete routes**
 
 These are current source-derived authoring metrics, not measured playtime. They supersede the earlier 259-beat audit immediately above, which predates the latest Chapter One additions. The merge of PR #131 changed route regression coverage and handoff documentation only; it did not alter runtime story content. The test suite on this main commit passed 282 tests, story/relationship validation, TypeScript checking and production build. This is automated verification, not a manual playthrough.
-
-
-
-## Runtime addition — Tuesday evening (27 December 2026)
-
-The executable Chapter One source now gives Tuesday a short evening transition after either afternoon homecoming route. Candy may help Ajji set the table and stay with the family, sit with Ajja on the veranda, or take quiet time upstairs. Each route is self-contained and converges on Wednesday morning. The quiet option is treated as a valid choice, not a missed scene or relationship penalty. These scenes are a runtime addition; this first-pass screenplay remains a planning reference rather than a verbatim export. See `src/story/chapter-1.ts` and `tests/chapter-one-tuesday-evening.test.mjs`.
