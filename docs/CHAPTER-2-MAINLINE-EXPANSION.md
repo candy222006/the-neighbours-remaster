@@ -751,50 +751,61 @@ The scene ends with the work still in progress and the next decision belonging t
 
 ## C2-28 — Two hours, two different squares
 
-**Provisional window:** Sunday 28 June, morning and late afternoon as two linked observations; the scene can resume after the world advances.  
-**Location:** Town square.  
-**Cast:** Ananya, if scheduled and already introduced; otherwise Candy observes both periods independently.  
-**Mainline role:** Compare the same layout at two real times before the residents begin the trial. This is the synthesis of earlier observations, not another design lecture.
+**Provisional window:** Sunday 28 June, morning and afternoon as one linked observation sequence.  
+**Location:** Green path in the morning, then the town square in the afternoon.  
+**Cast:** Meera, if already introduced and available on the green path in the morning; the later observation is Candy's.  
+**Mainline role:** Bring the trial observations together across two different periods and choose one limited next step. This absorbs the busy-hour and revision candidates C2-38 and C2-39.
 
-In the morning, the bench is mostly in shade. The path is clear, and the noticeboard is easy to see from the entrance. The square looks as though the current arrangement is working.
+The morning begins on the green path. Meera is checking the light near the trees, but she has not lifted her camera. She asks whether I want to walk towards the square.
 
-Later, the light has shifted. More people are passing through. Someone stops to read the notice and steps back to let another person pass. The bench is still useful, but the route feels narrower when it is occupied.
+The first visit is quiet. The bench is mostly in shade, and the path is clear. From the entrance, the noticeboard is easy to see. The route looks comfortable.
 
-Ananya arrives with two folded drawings. She does not open them immediately.
+Meera asks what the picture would leave out if she photographed it now.
 
-**ANANYA:** The first time I looked at this, I thought I was comparing two layouts. Now I think I was comparing two hours.
+I say it would not show how the square feels when people are there.
 
-She asks what changed between the visits. I mention the shade, the number of people passing and the way the bench affects the route when someone is sitting there.
+**MEERA:** Exactly. An empty view can show the layout. It cannot tell us whether the layout works when people use it.
 
-Ananya opens the drawings. One keeps the bench closer to the tree; the other leaves more room along the walking line. Neither is marked as final.
+She keeps the camera down. We walk towards the square and look at the bench from the green-path side. The tree and the seat line up differently from this angle. The route is still open, but the approach feels narrower than it did from the entrance.
 
-**ANANYA:** I can make either one look convincing if I only show the paper. The useful question is what each one asks people to give up.
+Meera says she can record the physical arrangement later, but she does not want to use a photograph as a substitute for watching how people move. She also does not want the camera to turn an ordinary passer-by into evidence for a decision they never agreed to.
 
-She explains that the residents do not need to make every hour identical. They need to know which trade-offs they are accepting. A shaded seat matters. So does a clear route. The trial should help people see those differences in ordinary use.
+I ask whether she thinks the residents should choose the bench position today.
+
+**MEERA:** They can choose a next step. They don't have to pretend it answers every question.
+
+We part before the afternoon. Meera continues along the green path, and I return home.
+
+Later, the square is busier. A person is reading the noticeboard. Someone else is waiting near the tree. Two people approach from opposite directions and slow down as they reach the bench.
+
+The temporary arrangement has not stopped them passing. It has made one of them step closer to the edge than they expected. A person turns back to retrieve something left beside the bench, and the route changes again.
+
+I remember the morning view. The same space looks different now.
+
+The residents' notes are short. One describes the route near the occupied bench. Another records that the notice was easy to see from the entrance but harder to read from the green-path side. A third says the open patch remained useful after the afternoon became busy.
+
+The notes do not say that everyone agrees. They describe what happened.
 
 **CHOICE**
 
-- **Prioritise a route that works when the square is busy.**  
-  Ananya says that is a defensible priority. She marks the option that gives the clearest passage when the bench is occupied, while noting that the seat may lose some shade.
+- **Move the bench slightly and observe the route again.**  
+  The adjustment is reversible. It gives the residents a clear comparison without claiming the new position is final.
 
-- **Prioritise a comfortable place to stop.**  
-  She agrees that a bench has value because people may want to rest. She keeps the shaded option open, but asks that the route be observed when someone is actually sitting there.
+- **Keep the bench where it is and improve the notice from the green-path side.**  
+  That may solve an information problem without changing the physical arrangement. The two questions should not be confused.
 
-- **Test both positions before deciding.**  
-  Ananya prefers this to a vote based only on drawings. She records the two observation periods and leaves the final judgement for after people have used the space.
+- **Leave the open patch untouched and record that as an intentional choice.**  
+  Not adding furniture is not the same as forgetting the space. The open area remains available for passing, pausing or play.
 
-- **Say you still cannot tell.**  
-  She folds the paper. **ANANYA:** That's allowed. The trial exists because we don't know yet.
+- **Make no further change until the residents have more observations.**  
+  Waiting is also a decision. The current arrangement remains temporary, and nobody is assigned to monitor it.
 
-If Candy missed the morning observation, the later visit includes a brief description of what the square looked like then. It does not claim he attended both periods. If Ananya is absent, the two views remain available as first-person observation and no design preference is attributed to her.
+If Candy chooses not to contribute, the residents still review the notes and agree on a limited next step. The scene does not make Candy the organiser or the person responsible for collecting observations.
 
-Ananya says she has become more comfortable showing two imperfect options. She can recommend one, but she does not want a polished drawing to make the residents think the difficult parts have already been solved.
+The next step is written in plain language. It is a note of what the residents intend to try, not a permanent instruction. The surface concern remains separate and still needs the appropriate inspection route. The trial has not solved drainage or created a maintenance duty.
 
-**ANANYA:** I'll have an opinion. I don't have to win.
+The two visits have not produced one perfect answer. They have given the residents something more useful: a shared description of what changes between a quiet hour and a busy one, and a small next step they can explain to someone who preferred another option.
 
-She puts both drawings away. The residents have enough information to begin a reversible test, not enough to call the arrangement finished.
-
-The two visits remain distinct. Candy has seen the same place at two different hours, but he is not made responsible for reconciling every person's needs.
 
 
 ## C2-29 — The edge of the shade
@@ -1055,73 +1066,17 @@ The note will record the trade-off, not the names of people who held different v
 
 ## C2-38 — The route at the busy hour
 
-**Provisional window:** Sunday 28 June, morning.  
-**Location:** Town square and the entrance to the green path.  
-**Cast:** Variable; include only residents who are present and already introduced.  
-**Mainline role:** Observe the arrangement when several people use the square at once, not only when it is quiet.
+**Status:** Integrated into C2-28. Do not schedule as a separate encounter.
 
-The square is busier than it was yesterday evening. A person is reading the noticeboard. Someone else is waiting near the tree. Two people approach from opposite directions and slow down as they reach the bench.
-
-The temporary arrangement has not stopped them passing. It has made one of them step closer to the edge than they expected.
-
-If Ananya is present, she watches the approach rather than the bench itself. If Meera is present, she describes the sequence in words and does not assume a photograph is needed. If Devika is present, she checks whether the notice is clear from the green-path side. Only available residents speak; the observation remains complete without a particular character.
-
-A person passes through, then turns back to retrieve something left near the bench. The route changes again.
-
-**RESIDENT:** It's not that nobody can get through. It's that the space asks people to notice one another sooner.
-
-I ask whether that is a problem.
-
-**RESIDENT:** Sometimes. Sometimes it's just how a shared place works. The question is whether the layout makes it harder than it needs to be.
-
-**CHOICE**
-
-- **Say the route should feel comfortable without people negotiating every pass.** The resident agrees that the layout should reduce unnecessary adjustments, while accepting that a shared space can never remove every small negotiation.
-- **Say the arrangement works if people remain considerate.** The resident says consideration matters, but the design should not rely on everyone behaving perfectly. A good layout gives people room to make ordinary mistakes.
-- **Ask whether the bench should move farther from the path.** The resident says that remains an option. It may improve movement but reduce shade or make the seat less inviting.
-- **Say the observation is too brief to settle anything.** The resident agrees. The scene records a specific moment, not a final verdict.
-
-The square returns to its ordinary movement. No one is asked to repeat the test for Candy. The route has been observed at a busier hour, and the result is more complicated than a simple yes or no.
-
-The resident points out that a person may adjust without saying anything. Someone may stop, move aside or choose another path rather than ask a stranger to move. That does not automatically mean the arrangement is uncomfortable, but it is worth noticing where the route repeatedly narrows.
-
-**RESIDENT:** If the only way through is to ask, the layout may be asking too much.
-
-They are careful not to claim they know what every passer-by felt. They can record where the path narrowed and what movement they observed. They cannot turn a person's silence into a vote.
-
-The observation ends without a decision. The residents have a clearer question to compare with the quieter-hour visit.
+C2-28 now includes the busier-hour observation from the square. Preserve the concrete moment when two people approach from opposite directions and one adjusts around the occupied bench. Do not treat a silent adjustment as proof of discomfort; record only what Candy can actually observe.
 
 
 
 ## C2-39 — What needs changing, and what does not
 
-**Provisional window:** Sunday 28 June, afternoon.  
-**Location:** Town square or an established resident's home, depending on actual availability.  
-**Cast:** Variable; Ananya, Devika or Kiran may carry the scene independently.  
-**Mainline role:** Convert the observations into one limited next step without turning the trial into a permanent programme.
+**Status:** Integrated into C2-28. Do not schedule as a separate encounter.
 
-The resident present has the notes from the trial. They are short. One describes the route near the occupied bench. Another records that the notice was easy to see from the entrance but harder to read from the green-path side. A third says the open patch remained useful after the afternoon became busy.
-
-If Ananya is present, she says the bench can move a little without changing the whole layout. If Devika is present, she says the notice can be updated to describe the next version as another temporary adjustment. If Kiran is present, he repeats that the surface concern remains separate and needs the proper inspection route. No absent resident is credited with a decision.
-
-**RESIDENT:** We have three observations. We don't need to turn them into twelve new rules.
-
-I ask what should change first.
-
-**CHOICE**
-
-- **Move the bench slightly and observe the route again.** The resident agrees that this is reversible. The change is small enough to compare with the previous position.
-- **Keep the bench where it is and improve the notice from the green-path side.** The resident says that may solve an information problem without changing the physical arrangement. The two questions should not be confused.
-- **Leave the open patch untouched and record that as an intentional choice.** The resident agrees. Not adding furniture is not the same as forgetting the space.
-- **Make no further change until the residents have more observations.** The resident accepts the caution. The trial has already shown that the arrangement can be reviewed without a rushed final decision.
-
-The resident writes down the chosen next step in plain language. It is a note of what the residents intend to try, not a permanent instruction. If Candy chooses not to contribute, the resident still records the observations and continues the discussion with whoever is available.
-
-If Ananya is present, she offers to redraw the layout only if the residents need a clearer comparison. She does not want a new drawing to delay a small adjustment that is already clear enough to test. If Devika is present, she checks that the notice will describe the change without creating a new duty. If Kiran is present, he confirms that the surface concern has not been assessed by the layout trial.
-
-The resident asks whether I think the next step should be physical or informational. I can repeat my choice, say that the residents should decide, or leave the question open. No new decision is created by the second answer.
-
-The scene ends with one limited change or an explicit decision to wait. The residents do not attempt to solve drainage, create a rota or appoint a permanent organiser.
+C2-28 now carries the review of the observations and the choice of one limited next step. Preserve the distinction between a physical adjustment, an information improvement and a deliberate decision to leave the open patch unchanged. Do not create a second decision scene or assign Candy responsibility for carrying it out.
 
 
 
