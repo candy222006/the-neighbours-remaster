@@ -176,6 +176,12 @@ test('a saved home visit restores its room and daily action history safely', () 
   assert.equal(visits.performNeighbourHomeAction(restored, 'front-veranda', 'veranda-plants', 'look').reason, 'wrong-house');
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 5, { invited: false, familyAccess: false }), null);
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot('{bad json', 4, { invited: false, familyAccess: false }), null);
+
+  const tampered = JSON.parse(snapshot);
+  tampered.completedActions.push('4:ananya-home:living-room:forged-hotspot:talk');
+  tampered.completedActions.push('4:other-home:living-room:sofa:talk');
+  const sanitized = visits.restoreNeighbourHomeVisitSnapshot(JSON.stringify(tampered), 4, { invited: false, familyAccess: false });
+  assert.deepEqual(sanitized.completedActions, looked.state.completedActions);
 });
 
 test('a saved visit cannot restore an invitation-only room without its invitation', () => {
@@ -188,6 +194,18 @@ test('a saved visit cannot restore an invitation-only room without its invitatio
   const snapshot = visits.getNeighbourHomeVisitSnapshot(invitedRoom.state);
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: false, familyAccess: false }), null);
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, access).roomId, 'kitchen');
+});
+
+test('next visit numbers use the highest retained valid number, not the number of history rows', () => {
+  const flags = [
+    'neighbour-home-visit:ananya-home:1',
+    'neighbour-home-visit:ananya-home:2',
+    'neighbour-home-visit:ananya-home:17',
+    'neighbour-home-visit:ananya-home:not-a-number',
+    'neighbour-home-visit:meera-home:99'
+  ];
+  assert.equal(visits.getNextNeighbourHomeVisitNumber(flags, 'ananya-home'), 18);
+  assert.equal(visits.getNextNeighbourHomeVisitNumber([], 'ananya-home'), 1);
 });
 
 test('visit lifecycle rejects unknown homes and supports the two newly authored households', () => {
