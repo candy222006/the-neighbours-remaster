@@ -1,6 +1,6 @@
 ## Chapter Two narrative deepening and route reconciliation — 27 December 2026
 
-The Chapter Two mainline expansion has moved beyond the first short structural passes. The current map has 16 standalone scene units and approximately **19,253 screenplay words** by mechanical count. This remains all-branch text, not a shortest-route or playtime measurement.
+The Chapter Two mainline expansion has moved beyond the first short structural passes. The current map has 16 standalone scene units and approximately **19,626 screenplay words** by mechanical count. This remains all-branch text, not a shortest-route or playtime measurement.
 
 - **C2-15:** Expanded Ajja's response to Candy's limited observation. Ajja shares his own preference for the bench while acknowledging that his morning routine is only one view of the square.
 - **C2-16:** Expanded Basavaraj's route conversation into practical, contextual advice. He distinguishes destination from the needs of a particular journey; his receipt sketch is optional and does not gate access.
@@ -21,7 +21,7 @@ The Chapter Two mainline expansion has moved beyond the first short structural p
 
 The current standalone scene list is C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37. Integrated IDs are C2-18 into C2-22; C2-27 into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; and C2-40 into the existing C2-14 close.
 
-The Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing authored words at 240 wpm. The 19,253-word mechanical count includes all branch text and stage directions; it does not prove the route target. The campaign's eight-hour normal-playthrough target remains unmet until the shortest complete route is counted after integration.
+The Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing authored words at 240 wpm. The 19,626-word mechanical count includes all branch text and stage directions; it does not prove the route target. The campaign's eight-hour normal-playthrough target remains unmet until the shortest complete route is counted after integration.
 
 No runtime schedules, flags, scene keys, resolver behaviour or save data were changed. This remains narrative-document work only.
 
