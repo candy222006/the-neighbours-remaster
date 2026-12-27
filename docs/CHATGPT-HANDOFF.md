@@ -1,3 +1,14 @@
+## Current handoff override — 27 December 2026 (Chapters Six and Seven first drafts)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (draft).
+- **New screenplay:** `docs/CHAPTER-6-SCRIPT.md` — first-pass Chapter Six, 1 December 2026–31 January 2027, 16 scenes. The grandparents reconsider a small year-end outing tradition; the chapter preserves differing memories, individual routines and varied holiday observance without assuming a single cultural/religious programme.
+- **New screenplay:** `docs/CHAPTER-7-SCRIPT.md` — first-pass campaign close, 1 February–30 April 2027, 18 scenes. It gives the ensemble continuing choices and closes on Candy choosing an ordinary rhythm without forcing a move, career, romance, family ultimatum or permanent commitment. Free-roam continues after the authored ending.
+- **Campaign writing status:** First-pass screenplays now exist for Chapters Three through Seven. Chapters One and Two retain their existing scripts and implementation status. This means the seven-chapter campaign has a forward draft to consolidate; it does **not** mean the campaign is approved, integrated, complete, playable end-to-end or proven to meet the eight-hour target.
+- **Status:** Documentation-only first drafts; no runtime implementation, tests, playthrough, Android-device validation or playtime result claimed.
+- **Next:** Treat the complete campaign draft as the new working foundation. Conduct one consolidated structural/continuity pass, then route accessibility and pacing, then runtime implementation. Do not resume piecemeal polishing while major structural questions can be handled together.
+
+---
+
 ## Current handoff override — 27 December 2026 (Chapter Five first draft)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (draft).
