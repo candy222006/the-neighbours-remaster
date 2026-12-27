@@ -18,7 +18,7 @@
 | Chapter | Current source evidence | What it measures | Route status |
 |---|---|---|---|
 | One — A Place to Stay | 264 beats; 23,654 all-branch words; 5,415 shortest declared path; 12,923 longest declared path | Executable Chapter One transition graph. Positive `requiresFlag` eligibility is not fully simulated by the structural graph metric. | Best current route metric, but still not proof every selectable player route has been simulated. |
-| Two — The Shape of Ordinary Days | 39 screenplay-designated main-story units; 48,146 section words in the fresh section-boundary count, including branches and author-facing notes. Earlier explicit-choice pass: 22,593 shortest, 27,115 average, 39,788 longest; provisional additive update including C2-61's full section: 23,865 shortest, 28,387 average, 41,060 longest (parser rerun pending). | Mixed screenplay inventory and preliminary explicit-choice calculation. Counts include stage directions and some conditional recovery text; the latter pass is not a runtime simulation. | Significantly below the 72,000–86,400-word chapter target. Fresh path calculation is required after scene classification and branch parsing. |
+| Two — The Shape of Ordinary Days | 39 screenplay-designated main-story units; 48,146 section words in the fresh section-boundary count, including branches and author-facing notes. Earlier explicit-choice pass: 22,593 shortest, 27,115 average, 39,788 longest; first-pass explicit-choice-only parser: 24,405 shortest, 25,280 average, 27,799 longest; conditional recovery filtering remains pending. | Mixed screenplay inventory and preliminary explicit-choice calculation. Counts include stage directions and some conditional recovery text; the latter pass is not a runtime simulation. | Significantly below the 72,000–86,400-word chapter target. Fresh path calculation is required after scene classification and branch parsing. |
 | Three — Beyond the Residential Lane | 16 designated main-story anchors; approximately 12,495 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Four — What We Make Room For | 13 designated main-story anchors; approximately 5,605 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Five — The Work Between Us | 8 designated main-story anchors; approximately 3,710 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
@@ -27,7 +27,7 @@
 
 The Chapter Three–Seven anchor inventories sum to approximately **31,708 scene-body words**. At 240 words per minute that is about **132 minutes of document-body text**, but it includes mutually exclusive branches and stage directions, so it is not 132 minutes on one player's route.
 
-A deliberately mixed-basis diagnostic — Chapter One's shortest declared path (5,415) + Chapter Two's provisional additive shortest explicit-choice estimate (23,865) + every designated main-story body word in Chapters Three–Seven (31,708) — totals approximately **60,988 words / 4 hours 15 minutes**. This is **not a route measurement**: it combines shortest-path estimates for Chapters One and Two with all-branch body counts for later chapters. It is useful only as a warning that the current material is nowhere near a proven eight-hour normal route. The actual coherent route through Chapters Three–Seven will be shorter than their all-branch inventory.
+A deliberately mixed-basis diagnostic — Chapter One's shortest declared path (5,415) + Chapter Two's first-pass explicit-choice-only shortest estimate (24,405) + every designated main-story body word in Chapters Three–Seven (31,708) — totals approximately **61,528 words / 4 hours 16 minutes**. This is **not a route measurement**: it combines shortest-path estimates for Chapters One and Two with all-branch body counts for later chapters. It is useful only as a warning that the current material is nowhere near a proven eight-hour normal route. The actual coherent route through Chapters Three–Seven will be shorter than their all-branch inventory.
 
 ## 3. Chapter Two is the largest immediate content gap
 
@@ -106,3 +106,10 @@ A fresh parser counted the 39 designated mainline scene sections using the next 
 ## Provisional Chapter Two route estimate after C2-61 — 28 December 2026
 
 The earlier mechanical pass was 22,593 shortest / 27,115 average / 39,788 longest. C2-61 adds 1,272 section words and has no player choice, so a provisional additive estimate is 23,865 / 28,387 / 41,060 respectively (about 1 h 39 min / 1 h 58 min / 2 h 51 min at 240 wpm). This simply adds the full C2-61 section to the old totals; it is not a fresh route-parser run and may count author-facing notes or miss/recovery text. The next pass must recalculate the branches and route eligibility rather than rely on this addition.
+
+
+## First-pass Chapter Two route parser — 28 December 2026
+
+The current text parser recognises the seven declared player-facing choice moments, selects one option per choice, excludes blocks labelled `FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT`, counts only C2-28's afternoon mainline segment and uses C2-14's completed-C2-12 close. It returns **24,405 shortest / 25,280 average / 27,799 longest** section words (approximately 1 h 42 min / 1 h 45 min / 1 h 56 min at 240 wpm).
+
+The result still includes unresolved conditional dialogue/recovery text and some stage directions. It is not a verified route or player-facing word count. The previous estimates are superseded. C2-48/C2-37 and C2-59/C2-53 were also corrected so ordinary dialogue variations no longer hide extra player choices or transfer NPC decisions to Candy.
