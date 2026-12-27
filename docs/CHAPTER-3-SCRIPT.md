@@ -510,11 +510,25 @@ The scene ends with the sound question still open. The next rehearsal can answer
 **Window:** Week Two, Monday or Friday evening; optional.  
 **Location:** Shetty home.  
 **Cast:** Kiran; Candy.  
-**Thread:** Kiran's professional judgement and the difference between a route that exists on a map and one he is willing to recommend.
+**Thread:** Kiran's professional judgement, checking information twice and the difference between a route that exists on a map and one he is willing to recommend.
 
-Kiran has a folded road notice beside his work bag. It has been on the noticeboard for several days. The repair work is being done in stages, but the notice does not make it clear which side of the road will remain open at each point.
+Kiran has a folded road notice beside his work bag. A drawing is open on the table. One measurement has been crossed out and written again. He checks the reference page, then returns to the drawing.
 
-He has been looking at the map on his phone.
+**CANDY:** Something doesn't match?
+
+**KIRAN:** The line is right. The label is wrong.
+
+He explains that the revised drawing uses the updated measurement, but one note still refers to the earlier version. It is a small mismatch, easy to miss if someone looks only at the diagram.
+
+**KIRAN:** If I send it like this, the person reading it has to guess which part I meant.
+
+He compares the page with the previous revision. The drawing looks familiar, which is exactly why he checked the labels. He corrects the note, then checks the other references that depend on it. He accepts a second look from Candy at the visible wording, but keeps responsibility for the technical content and verifies any possible inconsistency against the source.
+
+**KIRAN:** It might not cause a dangerous problem. It could still waste someone's time. Better to correct it now.
+
+The road notice beside the drawing concerns a repair being done in stages. It has been on the noticeboard for several days. The notice does not make it clear which side of the road will remain open at each point.
+
+Kiran has been looking at the route on his phone.
 
 **CANDY:** Are you going somewhere?
 
@@ -553,7 +567,7 @@ The conversation turns to his work. He says he has spent much of the week review
 
 He checks the time and asks whether I have eaten. The road notice stays folded on the table. It will be there if he needs to look at it again, but the conversation has not created a new repair task.
 
-**Continuity and consequence:** This is a Kiran-only conversation at the Shetty home. Ajja is not present; their regular schedules do not overlap in this window. Kiran's choice is personal and provisional, not a safety assessment or an official route recommendation. Do not create a repair quest or make Candy responsible for checking the notice.
+**Continuity and consequence:** This is a Kiran-only conversation at the Shetty home. Ajja is not present; their regular schedules do not overlap in this window. Kiran's choice is personal and provisional, not a safety assessment or an official route recommendation. The drawing correction is his professional work, not a repair task for Candy. Do not create a repair quest or make Candy responsible for checking the notice.
 
 
 ## C3-09 — The request
