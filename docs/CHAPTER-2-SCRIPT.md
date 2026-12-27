@@ -103,7 +103,7 @@ The dates below are intended anchors. During implementation, availability window
 | Mon 15 Jun, morning | C2-15 — The hour before the square fills | Candy observes one specific moment, then discusses its limits with Ajja at home during his morning routine. |
 | Mon 15 Jun, evening | C2-29 — The edge of the shade | Candy notices a brief pause beneath the tree without turning it into another Ananya design conversation. |
 | Tue 16 Jun, morning | C2-16 — The route people take | Basavaraj explains route choices according to the traveller's actual needs. |
-| Tue 16 Jun, afternoon | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
+| Tue 16 Jun, afternoon | C2-50 — The list Ajji already knows | A shared market outing shows Ajji's ordinary judgement and Candy's changing childhood familiarity. |
 | Tue 16 Jun, evening | C2-56 — Ravi uncle remembers the house | Ravi's familiarity with the grandparents gives Candy a natural first reconnection with the provision store. |
 | Wed 17 Jun, morning | C2-17 — A photograph can wait | Meera's first-meeting recovery or an established conversation frames photography and consent. |
 | Wed 17 Jun, afternoon | C2-52 — The window table changes hands | Candy's first unhurried café visit establishes Nikhil's practical hospitality and the café's daily rhythm. |
@@ -111,18 +111,18 @@ The dates below are intended anchors. During implementation, availability window
 | Thu 18 Jun, afternoon | C2-49 — The page before the notice | Isha's design approach is introduced before the later notice test. |
 | Thu 18 Jun, evening | C2-43 — What an agreement can actually promise | Devika's plain-language limits and a voluntary exception; no rota is assumed. |
 | Fri 19 Jun, morning | C2-19 — The drawing from the entrance | Ananya presents two viable layout options and states her recommendation with its trade-off. |
-| Sat 20 Jun, morning | C2-50 — The list Ajji already knows | A shared market outing shows Ajji's ordinary judgement and Candy's changing childhood familiarity, ahead of the afternoon square conversation. |
+| Fri 19 Jun, afternoon | C2-55 — The walk that can turn back early | Candy joins Ajja's established lake walk without turning it into a duty. |
+| Fri 19 Jun, evening | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
 | Sat 20 Jun, evening | C2-04 — A few cuttings, no committee | Ajji's independent gardening moment; no public planting duty is created. |
 | Sun 21 Jun, morning | C2-45 — The time they can actually give | Kavitha and Sandeep explain their availability and create the written note later seen at the noticeboard. |
 | Sun 21 Jun, afternoon | C2-54 — The last tray isn't the last batch | Kavya makes a small-batch decision based on the bakery's actual afternoon rhythm. |
-| Mon 22 Jun, morning | C2-46 — A drawing that leaves room | Ananya compares two trade-offs without turning either drawing into a final answer. |
+| Mon 22 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
 | Mon 22 Jun, afternoon | C2-25 — The message for people who are busy | Noticeboard update includes Devika's revised wording and Kavitha/Sandeep's note; absence is not treated as consent. |
 | Mon 22 Jun, evening | C2-44 — A professional answer has edges | Kiran explains what observation, report and professional inspection do—and do not—mean. |
-| Tue 23 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
+| Tue 23 Jun, morning | C2-46 — A drawing that leaves room | Ananya compares two trade-offs without turning either drawing into a final answer. |
 | Tue 23 Jun, afternoon | C2-23 — The rain changes the route | Candy-only weather observation; no technical diagnosis or repair emergency. |
 | Tue 23 Jun, evening | C2-53 — The question that can wait until morning | Devika protects the quality of her work and her evening without becoming unavailable or dismissive. |
-| Wed 24 Jun, morning | C2-55 — The walk that can turn back early | Candy joins Ajja's established lake walk without turning it into a duty. |
 | Wed 24 Jun, afternoon | C2-24 — The corner after school | Children, people carrying things and passers-by share the same space; no named NPC is forced into the encounter. |
 | Wed 24 Jun, evening | C2-20 — The road in Kabir's model | Kabir tests his own design with questions from Kiran, who does not take over the project. |
 | Thu 25 Jun, afternoon | C2-22 — A notice for someone arriving late | Isha tests whether a newcomer can understand the current state; Devika's wording boundary is integrated as a written note. |
