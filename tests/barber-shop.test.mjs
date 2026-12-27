@@ -76,8 +76,8 @@ test('map re-entry, save compatibility and compact landscape layout are wired', 
   assert.match(main, /result\.activity\.id === 'visit-barber-shop'.*visited-barber-shop/);
   assert.match(main, /result\.activity\.id === 'visit-barber-shop'\) state\.world = travelToPlace\(state\.world, 'barber-shop'\)/);
   assert.match(main, /recordPublicPlaceMapEntry\('barber-shop'\)/);
-  assert.match(main, /const canVisitBarberShop = state\\.flags\\.includes\\('visited-barber-shop'\\)/);
-  assert.match(main, /selected\\.id === 'barber-shop' && canVisitBarberShop/);
+  assert.ok(main.includes("const canVisitBarberShop = state.flags.includes('visited-barber-shop')"));
+  assert.ok(main.includes("!(selected.id === 'barber-shop' && canVisitBarberShop)"));
   assert.match(main, /isPublicPlaceOpen\('barber-shop', currentWorldPeriod\(state\.world\)\)/);
   assert.match(main, /state\.economy = purchase\.economy/);
   assert.match(main, /state\.version = 11/);
