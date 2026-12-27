@@ -356,6 +356,21 @@ Ajja asks Candy what he wants to do this week.
 
 Ajji says any of those can change if the weather or mood changes. The player is not locked into a calendar.
 
+Ajja asks what Candy means by a familiar routine. He does not assume it is one of the routines the grandparents enjoy. Candy can name a place he visits, a time of day he likes, or something as small as having tea before deciding where to go. The answer becomes a starting point for the week, not a task list.
+
+**CHOICE DETAIL**
+- If Candy chooses a familiar routine, Ajja asks what makes him return to it. Candy may say it is comfortable, that he knows what to expect, or that he likes seeing who happens to be there. Ajja accepts any answer.
+- If Candy chooses something new, Ajji asks whether he has a particular idea or only wants to leave room for a surprise. Either is fine. She reminds him that trying something once does not create an obligation to keep doing it.
+- If Candy leaves the week open, Ajja says that an empty calendar can still contain a good day. Ajji adds that an open plan works best when people are allowed to say no to an invitation.
+
+The grandparents mention their own week. Ajja may go for his usual walk, but he has not decided which day. Ajji has a few things to do in the garden and may spend one afternoon indoors if the heat rises. Neither asks Candy to join automatically.
+
+**AJJA:** We will be around. That doesn't mean we are waiting.
+
+**AJJI:** And if you want company, ask. We can say yes or no like ordinary people.
+
+Candy looks at the calendar. It contains enough to make the week feel lived in, but not enough to make it feel owned by someone else. The choice stays with him.
+
 ## C7-15 — The invitation that can be declined
 **Window:** Late April, optional.  
 **Location:** Existing public place or neighbour's home, based on the available character.  
@@ -408,6 +423,52 @@ No single version includes everyone. The scene chooses a small group and leaves 
 
 The gathering does not end with a declaration that Candy is now the neighbourhood's centre. People continue their day.
 
+The scene selects a small number of exchanges according to who is actually present and what Candy has learned. It never assembles the entire cast just to make the ending feel large.
+
+**If Ananya and Meera are both present:** Ananya is looking at one of the printed pages Meera has brought along. They are talking about the difference between something that looks right in a presentation and something that works when people use it.
+
+**ANANYA:** I had a room that looked finished before it was useful.
+
+**MEERA:** I had a photograph that looked perfect before I knew whether I could use it.
+
+**ANANYA:** That's an unpleasant amount of similarity.
+
+**MEERA:** It is. You can make something look resolved before you've asked the important question.
+
+Ananya returns the page carefully. She says the final version of the room was less dramatic than the first, but she trusts it more. Meera says she feels the same about the sequence she submitted. Neither treats the other person's work as a lesson. They are simply comparing two experiences that happen to rhyme.
+
+**If Deepa and Ajji are both present:** Deepa notices a small change in one of Ajji's plants. She asks whether it has taken well. Ajji says it has, but she is not ready to give away a cutting.
+
+**DEEPA:** I wasn't asking for one.
+
+**AJJI:** I know. I'm telling myself as much as you.
+
+They laugh. Deepa says she has kept a few plants for her own garden this season. Ajji says that is sensible. The conversation is not about supplying the square or maintaining a shared display. It is two people enjoying something they both care about.
+
+**If Isha and Tara are both present:** Isha is looking at a small design on Tara's phone. Tara has asked whether the information is easy to follow, not whether Isha likes the style.
+
+**ISHA:** I can tell what you want me to notice. I can't tell what you want me to do next.
+
+**TARA:** That's annoyingly useful.
+
+Isha suggests moving one instruction closer to the part it explains. Tara says she will try it, but she wants to keep the visual rhythm. Isha says she is not asking her to make it plain, only to make the next step visible. They continue talking without asking Candy to judge between them. The exchange remains friendship-only and does not imply romance.
+
+**If Rohan is present:** He may be finishing a conversation about a game with another resident or checking the time before he leaves. If Candy approaches, he says he has a plan later in the week, but does not assume Candy is free. They agree to catch up only if their schedules fit. Their friendship is warm without being treated as a permanent appointment.
+
+**If only one resident is present:** That person has a short conversation with Candy about their own plans. The scene does not invent a second person or make the resident wait for a group to form. If nobody Candy knows is present, he can sit for a moment, watch the square and leave when he is ready.
+
+**CHOICE**
+- Join one conversation and stay long enough to hear it properly.  
+  The resident makes room for Candy without stopping the exchange or explaining everything from the beginning.
+- Speak with one person, then move on.  
+  The conversation remains brief and complete. Nobody treats Candy's departure as rejection.
+- Stay nearby and enjoy the atmosphere.  
+  Voices overlap at a comfortable distance. A gate closes somewhere along the lane; a vehicle passes; someone laughs and then lowers their voice.
+- Leave when you are ready.  
+  The scene closes on Candy walking away while the residents continue what they were doing.
+
+No one asks for a final group photograph. No one promises to meet every week. The afternoon matters because the people in it have lives that touch without becoming one shared schedule.
+
 ## C7-18 — A week of your own
 **Window:** Final evening, main story close.  
 **Location:** Grandparents' home, veranda.  
@@ -432,7 +493,36 @@ Candy looks out towards the quiet lane. The familiar sounds are still there: a g
 
 The final authored scene ends with Candy free to continue the simulation. No forced departure, permanent commitment or relationship resolution is imposed.
 
+Before the conversation ends, Ajja asks whether Candy wants to keep the week he chose exactly as it is. If Candy named a routine, Ajja says he can return to it without turning it into a rule. If Candy named a person or place, Ajji says there is no need to arrange the next visit tonight. If Candy kept his options open, they accept that too.
+
+**AJJA:** A routine is useful when it gives you somewhere to begin.
+
+**AJJI:** It becomes troublesome when you think you have failed because one day went differently.
+
+Candy can tell them that he feels settled, that he is still figuring things out, or that he likes having a place to return to even when he spends the day elsewhere.
+
+- Say you feel settled.  
+  Ajja nods, but does not claim the town has become Candy's forever home. **AJJA:** Good. You can be comfortable here and still have other places in your life.
+- Say you are still figuring things out.  
+  **AJJI:** That's allowed. You don't need to give us a finished answer just because the calendar has reached the end of a chapter.
+- Say you like having a place to return to.  
+  **AJJA:** Then the house is doing what a house should.  
+  **AJJI:** And you are doing what a person should. Going out, coming back, changing your mind.
+
+The radio continues inside. Ajji asks whether Candy wants more tea. Ajja folds the newspaper and looks towards the lane. Nothing in the house has been rearranged to mark an ending.
+
+**CANDY (thought):** I had arrived thinking I was staying somewhere. Somewhere along the way, the days stopped feeling like time between other plans. They became my days too. Not because every person knew me, or because every story had an ending. Because I had begun to choose what I wanted to return to. And because the people here had kept choosing their own lives while making room for mine.
+
+The final image remains ordinary: the veranda, the lane, the familiar sounds of a neighbourhood that will keep moving after the authored story ends. Free-roam begins without a forced departure or a hidden promise that every character will be available.
+
 ---
+
+## Main-story presentation additions
+
+- C7-14 now gives the three opening choices distinct, non-binding follow-through without turning the final week into a task list.
+- C7-17 has expanded variable-cast resident-to-resident exchanges. It selects only characters whose presence and prior knowledge are established; it does not stage a full-cast roll call. Isha and Tara remain friendship-only.
+- C7-18 now reflects Candy's chosen routine/person/place/open-ended answer without forcing a move, career, education, romance or family decision.
+- These additions are screenplay-only. Exact runtime scene keys, cast selection, schedule/presence gates and outcome flags remain for the later integration pass.
 
 ## Outcome and continuity ledger
 
