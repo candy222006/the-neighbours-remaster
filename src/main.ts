@@ -34,6 +34,7 @@ import { townLocations } from './world/places';
 import { canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
 import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
+import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
@@ -61,13 +62,14 @@ type JournalEntry = {
   body: string;
 };
 type SaveData = {
-  version: 10;
+  version: 11;
   mode: 'story' | 'free-roam';
   readBeats: string[];
   savedAt: number;
   journal: JournalEntry[];
   world: WorldState;
   economy: EconomyState;
+  wardrobe: WardrobeState;
   readMessages: string[];
   beatId: string;
   history: string[];
@@ -79,8 +81,8 @@ type SaveData = {
 
 const SLOT_COUNT = 5;
 const ACTIVE_SLOT_KEY = 'neighbours-remaster-active-slot';
-const SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v10-';
-const PREVIOUS_SLOT_KEY_PREFIXES = ['neighbours-remaster-slot-v9-', 'neighbours-remaster-slot-v8-'];
+const SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v11-';
+const PREVIOUS_SLOT_KEY_PREFIXES = ['neighbours-remaster-slot-v10-', 'neighbours-remaster-slot-v9-', 'neighbours-remaster-slot-v8-'];
 const LEGACY_SAVE_KEYS = [
   'neighbours-remaster-save-v7',
   'neighbours-remaster-save-v6',
@@ -122,7 +124,7 @@ const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemist
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'kiran-shetty': emptyStats(), 'deepa-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), 'sandeep-nayak': emptyStats(), 'kavitha-nayak': emptyStats(), lakshmi: emptyStats(), raghav: emptyStats(), nandini: emptyStats(), arjun: emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
-  version: 10, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
+  version: 11, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), wardrobe: createWardrobeState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
   relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), flags: []
 });
 
@@ -140,6 +142,7 @@ app.innerHTML = `
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span><button id="start-free-roam" type="button">CONTINUE INTO DAILY LIFE →</button></div></div></div>
     <section class="daily-life-screen" id="daily-life-screen" hidden aria-label="Daily life in the neighbourhood"><div class="daily-life-shell"><header class="daily-life-header"><div><span class="map-eyebrow">THE NEIGHBOURHOOD · DAILY LIFE</span><h2 id="daily-date">WEEK 2 · MONDAY</h2><p id="daily-time">MORNING</p></div><div class="daily-clock-track" id="daily-clock-track"><span class="is-current">MORNING</span><span>AFTERNOON</span><span>EVENING</span><span>NIGHT</span></div></header><div class="daily-weather-card" id="daily-weather-card"><span id="daily-weather-icon">🌦️</span><div><strong id="daily-weather-label">LOCAL WEATHER</strong><small id="daily-weather-detail"></small></div></div><section class="daily-festival-banner" id="daily-festival-banner" hidden><div><span class="map-eyebrow">HAPPENING TODAY</span><strong id="daily-festival-title"></strong><p id="daily-festival-description"></p></div><button id="daily-festival-action" type="button">GO TO EVENT</button></section><div class="daily-life-grid"><section class="daily-places-panel"><span class="map-eyebrow">PLACES</span><div id="daily-places" class="daily-place-list"></div></section><section class="daily-current-panel"><div id="daily-current-place" class="daily-current-place"></div><div class="daily-section-heading"><span class="map-eyebrow">WHAT TO DO</span><small>Activities take time</small></div><div id="daily-activities" class="daily-activity-list"></div><div class="daily-section-heading daily-people-heading"><span class="map-eyebrow">AT THIS PLACE</span><small>People have their own plans</small></div><div id="daily-people" class="daily-people-list"></div></section><aside class="daily-schedule-panel"><span class="map-eyebrow">AROUND TOWN RIGHT NOW</span><div id="daily-schedule" class="daily-schedule-list"></div></aside></div><footer class="daily-life-footer"><span>TIME MOVES WHEN YOU SPEND IT · THE TOWN DOESN’T WAIT</span><div><button id="daily-wait-button" type="button">WAIT FOR NEXT PERIOD</button><button id="daily-return-story" type="button">BACK TO CHAPTER ONE ENDING</button></div></footer></div></section>
     <div class="modal home-exploration-modal" id="home-exploration-modal" hidden><section class="home-exploration-card" role="dialog" aria-modal="true" aria-labelledby="home-room-title"><header><div><span class="map-eyebrow" id="home-house-label">GRANDPARENTS’ HOME · ROOM EXPLORATION</span><h2 id="home-room-title">The living room</h2><p id="home-room-subtitle">THE HEART OF THE HOUSE</p></div><button type="button" data-close="home-exploration-modal" aria-label="Leave the house exploration">×</button></header><nav class="home-room-nav" id="home-room-nav" aria-label="Rooms in the house"></nav><div class="home-room-layout" id="home-room-layout"><div class="home-room-art room-living-room" id="home-room-art" role="group" aria-label="Interactive room illustration"><div class="home-room-hotspots" id="home-room-hotspots"></div><div class="home-room-pets" id="home-room-pets" aria-label="Household pets in this room"></div></div><aside class="home-room-info"><span class="map-eyebrow">THIS ROOM</span><p id="home-room-description"></p><div id="neighbour-home-hotspots" class="neighbour-home-hotspot-list" hidden></div><div id="neighbour-home-story" class="neighbour-home-story" hidden></div><div class="home-object-detail"><span class="map-eyebrow">OBJECT / AREA</span><h3 id="home-hotspot-name">Choose something to look at</h3><p id="home-hotspot-detail" aria-live="polite">Select an object in the room to see what catches your attention.</p><div id="home-hotspot-actions" class="home-hotspot-actions"></div></div></aside></div><footer><span>TAKE YOUR TIME · THE HOUSE REMEMBERS</span><button type="button" data-close="home-exploration-modal">BACK TO THE DAY</button></footer></section></div>
+    <div class="modal wardrobe-modal" id="wardrobe-modal" hidden><section class="modal-card wardrobe-card" role="dialog" aria-modal="true" aria-labelledby="wardrobe-title"><header><div><span class="map-eyebrow">CANDY’S BEDROOM · PERSONAL WARDROBE</span><h2 id="wardrobe-title">Your wardrobe</h2></div><button type="button" data-close="wardrobe-modal" aria-label="Close wardrobe">×</button></header><p id="wardrobe-current" class="wardrobe-current" aria-live="polite"></p><p class="small-note wardrobe-intro">Choose a complete outfit. Changing clothes is free and does not use part of the day. Previews describe the garments without showing a third-person avatar.</p><div id="wardrobe-outfits" class="wardrobe-outfits"></div><footer><span>YOUR CLOTHES · YOUR CHOICE</span><button type="button" data-close="wardrobe-modal">BACK TO THE ROOM</button></footer></section></div>
     <div class="modal computer-modal" id="computer-modal" hidden><section class="computer-shell" role="dialog" aria-modal="true" aria-labelledby="computer-title"><header><div><span class="map-eyebrow">CANDY’S DESKTOP · OFFLINE WORKSPACE</span><h2 id="computer-title">Personal computer</h2></div><button type="button" data-close="computer-modal" aria-label="Close computer">×</button></header><div class="computer-toolbar"><span id="computer-status">DESKTOP · READY</span><button type="button" id="computer-back-button" hidden>← DESKTOP</button></div><div class="computer-desktop" id="computer-desktop"></div><section class="computer-app-view" id="computer-app-view" hidden><div id="computer-app-content"></div></section><footer><span>LOCAL FILES · NO INTERNET CONNECTION REQUIRED</span><button type="button" data-close="computer-modal">CLOSE COMPUTER</button></footer></section></div>
     <div class="modal personal-activity-modal" id="personal-activity-modal" hidden><section class="modal-card personal-activity-card" role="dialog" aria-modal="true" aria-labelledby="personal-activity-title"><header><div><span class="map-eyebrow">CANDY · PERSONAL TIME</span><h2 id="personal-activity-title"></h2></div><button type="button" data-close="personal-activity-modal" aria-label="Close personal activity">×</button></header><p id="personal-activity-text"></p><div id="personal-activity-choices" class="personal-activity-choices"></div><footer>YOUR TIME · YOUR CHOICE</footer></section></div>
     <div class="modal character-arc-modal" id="character-arc-modal" hidden><section class="modal-card character-arc-card" role="dialog" aria-modal="true" aria-labelledby="character-arc-title"><header><div><span class="map-eyebrow" id="character-arc-speaker">A NEIGHBOURHOOD STORY</span><h2 id="character-arc-title"></h2></div><button type="button" data-close="character-arc-modal" aria-label="Close story moment">×</button></header><p id="character-arc-text"></p><div id="character-arc-choices" class="character-arc-choices"></div><footer>YOUR CHOICE WILL BE REMEMBERED</footer></section></div>
@@ -191,6 +194,7 @@ let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
 let selectedPetId: PetId | null = null;
 let selectedPetFeedback: string | null = null;
+let wardrobeReturnFocus: HTMLButtonElement | null = null;
 let activeNeighbourVisit: NeighbourHomeVisit | null = null;
 let neighbourHomeActionFeedback: { homeId: string; roomId: string; hotspotId: string; text: string } | null = null;
 const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldState['locationId']; residentIds: string[]; requiresFlag?: string }[] = [
@@ -1571,7 +1575,7 @@ function startDialogueText(text: string, beatId: string): void {
 
 function save(quiet = false): void {
   try {
-    state.version = 10;
+    state.version = 11;
     state.savedAt = Date.now();
     localStorage.setItem(slotStorageKey(activeSlotId), JSON.stringify(state));
     localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
@@ -1619,11 +1623,12 @@ function restoreSave(raw: string): boolean {
       restoredWorld.week = Math.floor(restoredWorld.dayIndex / 7) + 1;
     }
     state = {
-      version: 10,
+      version: 11,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
       world: restoredWorld,
       beatId: candidate.beatId,
       economy: normalizeEconomyState(candidate.economy),
+      wardrobe: normalizeWardrobeState(candidate.wardrobe),
       readMessages: Array.isArray(candidate.readMessages) ? [...new Set(candidate.readMessages.filter((id): id is string => typeof id === 'string').map(id => id.slice(0, 100)))].slice(-100) : [],
       readBeats: Array.isArray(candidate.readBeats) ? [...new Set(candidate.readBeats.filter((id): id is string => typeof id === 'string' && !!story[id]).map(id => id.slice(0, 100)))].slice(-500) : [],
       savedAt: typeof candidate.savedAt === 'number' && Number.isFinite(candidate.savedAt) ? candidate.savedAt : Date.now(),
@@ -2803,7 +2808,7 @@ function renderHomeExploration(): void {
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = action.label;
-    button.addEventListener('click', () => performHomeAction(action.id, selected));
+    button.addEventListener('click', () => performHomeAction(action.id, selected, button));
     actions.append(button);
   }
 }
@@ -2945,8 +2950,75 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   renderHomeExploration();
 }
 
-function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotspot: HomeHotspot): void {
+function renderWardrobe(): void {
+  const current = getWardrobeOutfit(state.wardrobe.equippedOutfitId);
+  $('#wardrobe-current').textContent = current ? 'CURRENTLY WEARING · ' + current.name.toUpperCase() : 'CURRENT OUTFIT';
+  const container = $('#wardrobe-outfits');
+  container.innerHTML = '';
+  for (const outfit of WARDROBE_OUTFITS) {
+    const owned = state.wardrobe.ownedOutfitIds.includes(outfit.id);
+    const equipped = state.wardrobe.equippedOutfitId === outfit.id;
+    const card = document.createElement('article');
+    card.className = 'wardrobe-outfit-card' + (equipped ? ' is-equipped' : '');
+    const heading = document.createElement('div');
+    heading.className = 'wardrobe-outfit-heading';
+    const title = document.createElement('h3');
+    title.textContent = outfit.name;
+    const status = document.createElement('span');
+    status.textContent = equipped ? 'CURRENT' : owned ? 'OWNED' : 'NOT OWNED';
+    heading.append(title, status);
+    const mood = document.createElement('p');
+    mood.className = 'wardrobe-outfit-mood';
+    mood.textContent = outfit.mood + ' · ' + outfit.palette;
+    const description = document.createElement('p');
+    description.textContent = outfit.description;
+    const pieces = document.createElement('ul');
+    for (const piece of outfit.pieces) {
+      const item = document.createElement('li');
+      item.textContent = piece;
+      pieces.append(item);
+    }
+    const action = document.createElement('button');
+    action.type = 'button';
+    action.className = 'wardrobe-equip-button';
+    action.disabled = !owned || equipped;
+    action.textContent = equipped ? 'CURRENTLY WEARING' : owned ? 'WEAR THIS OUTFIT' : 'NOT OWNED';
+    action.addEventListener('click', () => {
+      const result = equipOwnedOutfit(state.wardrobe, outfit.id);
+      if (!result.ok) {
+        toast(result.reason === 'not-owned' ? 'You do not own that outfit.' : 'That outfit is unavailable.');
+        return;
+      }
+      state.wardrobe = result.state;
+      save(true);
+      renderWardrobe();
+      toast('Changed into ' + outfit.name + '.');
+    });
+    card.append(heading, mood, description, pieces, action);
+    container.append(card);
+  }
+}
+
+function openWardrobe(trigger: HTMLButtonElement): void {
+  wardrobeReturnFocus = trigger;
+  renderWardrobe();
+  $('#wardrobe-modal').hidden = false;
+  window.requestAnimationFrame(() => $('#wardrobe-modal button[data-close="wardrobe-modal"]').focus());
+}
+
+function closeWardrobe(): void {
+  $('#wardrobe-modal').hidden = true;
+  if (wardrobeReturnFocus?.isConnected) wardrobeReturnFocus.focus();
+  wardrobeReturnFocus = null;
+}
+
+function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotspot: HomeHotspot, trigger?: HTMLButtonElement): void {
   const room = getHomeRoom(selectedHomeRoom);
+  if (actionId === 'inspect' && hotspot.id === 'bedroom-wardrobe') {
+    if (trigger) openWardrobe(trigger);
+    return;
+  }
+
   if (actionId === 'inspect') {
     const flag = 'home-inspected:' + room.id + ':' + hotspot.id;
     if (!state.flags.includes(flag)) {
@@ -3943,18 +4015,31 @@ $('#skip-read-text').addEventListener('change', (event) => {
   saveUserSettings();
 });
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
+  if (button.dataset.close === 'wardrobe-modal') { closeWardrobe(); return; }
   if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
   $('#' + button.dataset.close).hidden = true;
   if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
 }));
 document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
-  if (event.target === modal) { if (modal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit(); modal.hidden = true; if (modal.id === 'interaction-modal') restoreInspectionTarget(); }
+  if (event.target !== modal) return;
+  if (modal.id === 'wardrobe-modal') { closeWardrobe(); return; }
+  if (modal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
+  modal.hidden = true;
+  if (modal.id === 'interaction-modal') restoreInspectionTarget();
 }));
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && activeCutscene) { activeCutscene.skip(); return; }
   if (event.key === 'Escape') {
-    const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
-    if (openModal) { if (openModal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit(); openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
+    const openModals = [...document.querySelectorAll<HTMLElement>('.modal:not([hidden])')];
+    const openModal = openModals[openModals.length - 1];
+    if (openModal) {
+      if (openModal.id === 'wardrobe-modal') closeWardrobe();
+      else {
+        if (openModal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
+        openModal.hidden = true;
+        if (openModal.id === 'interaction-modal') restoreInspectionTarget();
+      }
+    }
     else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
       if (isTyping) finishDialogueText();
       $('#menu-modal').hidden = false;

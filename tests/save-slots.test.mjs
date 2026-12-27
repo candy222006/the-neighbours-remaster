@@ -11,27 +11,30 @@ async function loadSaveSlots() {
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
 
-test('save-slot migration prefers v9 over v8, falls back to v8 and preserves current slots', async () => {
+test('save-slot migration prefers v10 over v9 and v8, while preserving current slots', async () => {
   const { copyForwardSaveSlots } = await loadSaveSlots();
   const values = new Map([
+    ['v10-slot-1', 'version-ten-save'],
     ['v9-slot-1', 'version-nine-save'],
     ['v8-slot-1', 'older-version-eight-save'],
+    ['v9-slot-2', 'version-nine-only-save'],
     ['v8-slot-2', 'version-eight-only-save'],
-    ['v10-slot-3', 'already-current-save'],
-    ['v9-slot-3', 'must-not-overwrite-current-save'],
-    ['v8-slot-4', '']
+    ['v11-slot-3', 'already-current-save'],
+    ['v10-slot-3', 'must-not-overwrite-current-save'],
+    ['v8-slot-4', 'version-eight-only-save']
   ]);
   const storage = {
     getItem: key => values.get(key) ?? null,
     setItem: (key, value) => values.set(key, value)
   };
 
-  copyForwardSaveSlots(storage, ['slot-1', 'slot-2', 'slot-3', 'slot-4'], 'v10-', ['v9-', 'v8-']);
+  copyForwardSaveSlots(storage, ['slot-1', 'slot-2', 'slot-3', 'slot-4'], 'v11-', ['v10-', 'v9-', 'v8-']);
 
-  assert.equal(values.get('v10-slot-1'), 'version-nine-save');
-  assert.equal(values.get('v10-slot-2'), 'version-eight-only-save');
-  assert.equal(values.get('v10-slot-3'), 'already-current-save');
-  assert.equal(values.has('v10-slot-4'), false);
+  assert.equal(values.get('v11-slot-1'), 'version-ten-save');
+  assert.equal(values.get('v11-slot-2'), 'version-nine-only-save');
+  assert.equal(values.get('v11-slot-3'), 'already-current-save');
+  assert.equal(values.get('v11-slot-4'), 'version-eight-only-save');
+  assert.equal(values.get('v10-slot-1'), 'version-ten-save');
   assert.equal(values.get('v9-slot-1'), 'version-nine-save');
   assert.equal(values.get('v8-slot-1'), 'older-version-eight-save');
 });

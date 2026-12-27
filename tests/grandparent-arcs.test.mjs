@@ -110,7 +110,7 @@ test('existing version-nine saves gain empty grandparent relationship and memory
   assert.match(main, /ajja: \[\], ajji: \[\]/);
   assert.match(main, /ajja: relationshipFor\('ajja'\),/);
   assert.match(main, /ajji: memoriesFor\('ajji'\)/);
-  assert.match(main, /version: 10/);
+  assert.match(main, /version: 11/);
 });
 
 test('both grandparents appear in the People journal with temporary initials until portraits are approved', async () => {
