@@ -628,3 +628,10 @@ The earlier 49,453-word estimate was an additive approximation and is superseded
 - **C2-53:** clarified that Devika independently acknowledges the client message and reviews it tomorrow; Candy's response changes conversational tone only and creates no hidden player choice or professional obligation.
 - **Choice count:** the chapter remains at seven major player-facing choices: C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60. Ordinary dialogue variations remain non-menu material.
 - **First-pass route parser:** recognises those seven choices, selects one option per choice, excludes explicit non-prompt variation blocks, counts only C2-28 afternoon and uses C2-14's completed-C2-12 close. Result: 24,405 shortest / 25,280 average / 27,799 longest section words. Unresolved conditional/recovery text and stage directions remain, so this is not a verified route or player-facing count.
+
+
+## Refined Chapter Two route estimate and C2-28 expansion — 28 December 2026
+
+The earlier 24,405 / 25,280 / 27,799 estimate is superseded. A revised parser now selects one branch at each of the seven major player-facing choices, one non-menu dialogue variation per marked block, and the appropriate callbacks from preceding mainline scenes. It counts all 39 designated mainline units, the completed C2-12/C2-14 path, and C2-28's expanded afternoon segment; it excludes optional C2-04, C2-13, C2-41 and C2-28's optional morning segment.
+
+**Current route-text estimates:** 37,397 shortest / 37,770 representative / 38,140 longest (about 2 h 36 min / 2 h 37 min / 2 h 39 min at 240 wpm). These assume all three core shared-space residents are introduced and available at C2-01/C2-12 and the full 39-unit mainline is experienced. They are not runtime or timed-playthrough results, and action-style prose cannot yet be perfectly separated from rendered narration. The approved 72,000-word minimum remains 34,603 words above the shortest estimate.
