@@ -76,3 +76,14 @@ For every chapter:
 **Separate creative-production responsibility:** Avi owns environment-art direction and production, including the neighbourhood's visual identity, reusable location backgrounds, time/weather variants, foreground layers and scene-specific environmental storytelling. The environment asset inventory/production pass follows the route classification and must be tracked explicitly; it is not transferred to Mira. Do not inspect or alter uploaded artwork while the repository's asset hold remains active.
 
 **Current role boundary:** Candy is project owner/final authority. Avi is creative director with creative control over overall game direction, narrative, world presentation and environment art. Mira owns feature/system implementation. Do not review Mira's systems/features until Candy explicitly authorizes that phase.
+
+
+## Chapter Two scene-map reconciliation — 28 December 2026
+
+The 50 `C2-*` section headings in `docs/CHAPTER-2-SCRIPT.md` are not 50 independent route stops. Their correct editorial classification is:
+
+- **38 designated mainline units:** C2-01, C2-12, C2-14 and 35 additional mainline sections from C2-15–C2-60.
+- **3 genuinely optional/alternate sections:** C2-04, C2-13 and C2-41 (C2-41 is an alternative to C2-28's optional morning segment).
+- **9 retired source sections integrated into newer mainline scenes:** C2-02, C2-03 and C2-05–C2-11. Their material is consolidated into C2-42, C2-44, C2-17, C2-43, C2-20, C2-26, C2-37 and C2-22. C2-06 and C2-11 both feed C2-43.
+
+This corrects the earlier loose description of the 12 non-mainline sections as “optional/alternate”: nine are integrated source material, not independent optional scenes. The current runtime still contains separate optional events for C2-02, C2-03 and C2-05–C2-11, while the expanded screenplay has consolidated their material into mainline sections. That implementation divergence must be reconciled during the later Chapter Two runtime integration. Until then, do not count the legacy optional runtime encounters as part of the 38-unit mainline route and do not double-schedule them beside their consolidated screenplay versions.
