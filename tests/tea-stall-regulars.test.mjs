@@ -21,7 +21,7 @@ async function loadModule(path) {
 }
 
 const daily = await loadModule('src/world/daily-loop.ts');
-const social = await loadModule('../src/world/social-dialogue.ts');
+const social = await loadModule('src/world/social-dialogue.ts');
 
 test('Shankar follows a recurring but non-daily tea-stall routine', () => {
   assert.equal(daily.peopleAt('MONDAY', 'MORNING', 'tea', [], 0).some(person => person.id === 'shankar-tea-regular'), true);
