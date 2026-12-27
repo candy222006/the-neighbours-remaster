@@ -7,6 +7,16 @@
 
 All scenes use established characters and locations. These are companion drafts, not runtime additions. Existing shared-space outcomes, schedules, NPC autonomy, resident dialogue, friendship boundaries and resolver priorities remain authoritative. No new locations, recurring NPCs, businesses or systems are introduced.
 
+
+## Consolidation status — 27 December 2026
+
+- **C2-N02 — Meera and Isha compare what a page shows:** selectively integrated as a conditional asynchronous exchange inside C2-47. It only references their earlier design conversation if Candy has seen C2-49; otherwise Meera keeps the editorial decision independent.
+- **C2-N05 — Ajja and Ajji leave one thing undecided:** not promoted as a separate encounter because its movable-seat disagreement duplicates the family beat already in C2-32.
+- **C2-N01 and C2-N03:** remain optional source material; do not schedule as mandatory scenes without a fresh availability and duplication review.
+- **C2-N04:** its Deepa/Kabir model conversation is already represented by the optional C2-41 household route. Do not add a second version to C2-20, whose Wednesday-evening cast is intentionally Kabir and Kiran.
+- This source draft remains a reference. The master screenplay is the narrative source of truth.
+
+
 ---
 
 ## C2-N01 — Ananya and Devika disagree about the wording
