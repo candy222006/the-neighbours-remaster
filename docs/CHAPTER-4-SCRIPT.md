@@ -576,9 +576,11 @@ She leaves for her session. Her departure is not framed as rejection or a failed
 
 
 ## C4-10 — The dinner that changes shape
+
 **Window:** Week Four, main story anchor.  
 **Location:** Grandparents' home, dining room and veranda.  
-**Cast:** Immediate family members available for this visit; exact attendance varies by established continuity.
+**Cast:** Immediate family members available for this visit; exact attendance varies by established continuity. No one is held in place solely to complete the scene.  
+**Thread:** The family learns that a shared meal can change shape without becoming a failed plan.
 
 The family had loosely talked about having dinner together on one evening. The plan begins to unravel in ordinary ways. Nandini's course work takes longer than expected. Lakshmi has a call to return. Ajja would rather eat earlier. Ajji has already prepared something that will not wait indefinitely.
 
@@ -586,17 +588,64 @@ Candy notices the old instinct to make the plan happen exactly as first imagined
 
 **CANDY (thought):** It was only dinner. Somehow I had started treating the time on the calendar as if it were the important part.
 
-Lakshmi suggests that they eat in two small sittings if necessary. Nandini says she can join once she has finished a section. Ajja says he is happy to eat now and sit with them later.
+Ajji is putting the serving dishes on the table. She has made enough for everyone, but she is not keeping the food hot indefinitely. Ajja says he is ready to eat. Lakshmi checks her phone and tells the others she needs to return one call before it gets too late.
 
-**CHOICE**
-- Encourage everyone to eat when they are ready.  
-  The meal begins without waiting for a perfect group.
-- Ask Nandini if she wants help with her project.  
-  **NANDINI:** Not with the work. Maybe with getting tea after.
-- Suggest saving a little food for whoever joins later.  
-  **AJJI:** That part I can manage.
+Nandini is still at the table with her course notes. She says she can join in a few minutes, but she does not want everyone waiting for her to finish a section.
 
-The scene resolves with a meal that is less symmetrical than planned. People still share the table at different moments. Nobody is punished for being late.
+**LAKSHMI:** We can start. There is no reason for the food to sit here because one person has a page to finish.
+
+**NANDINI:** I'll come down when I'm done.
+
+**AJJA:** Then we will have eaten. You can still sit with us.
+
+Ajji says she can keep a portion aside, but she will not make a second dinner from scratch. Nandini laughs and says she would never ask her to.
+
+Candy notices that the original plan had been to have everyone at the table at the same time. He is tempted to find a way to make that happen, even though nobody else seems upset.
+
+**CHOICE — What do you do?**
+
+- **Encourage everyone to eat when they are ready.**  
+  The meal begins without waiting for a perfect group. Ajja sits down first. Lakshmi joins after her call, and Nandini comes later with her notes put away. The table is shared in two small stretches rather than one long sitting.
+
+- **Ask Nandini if she wants help with her project.**  
+  **NANDINI:** Not with the work. Maybe with getting tea after.  
+  She finishes the section herself and comes down when she is ready. Nobody asks her to explain what she was doing before she eats.
+
+- **Suggest saving a little food for whoever joins later.**  
+  **AJJI:** That part I can manage.  
+  She puts aside a portion and covers it. She does not make a second meal or turn the delay into a complaint.
+
+- **Ask Lakshmi whether she can return the call after dinner.**  
+  **LAKSHMI:** I could, but I would rather answer now. It will be easier to sit with everyone afterwards.  
+  She makes the call in the other room and joins when she is done. The conversation is not treated as an interruption.
+
+If Candy asks Ajja whether he minds eating before everyone else, he says he would rather eat while the food is ready. If Candy asks Ajji whether she feels disappointed, she says she would have liked everyone together, but not enough to make the meal unpleasant. If Candy asks Nandini whether she feels she has missed dinner, she says she has not; she is still eating with the family, just not at the same minute.
+
+The first part of the meal is quieter. Ajja talks about a neighbour who has started taking the longer road. Ajji reminds him that he has not been asked to give everyone directions. Lakshmi returns from her call and listens for a while before telling them what she learned about her own walking companion's route.
+
+Nandini arrives with her notebook closed. She has finished the section she wanted to complete and is happy to put it away for the evening. Ajji brings out the portion she saved. Nandini sits beside Lakshmi and asks how the call went.
+
+**NANDINI:** Did everything work out?
+
+**LAKSHMI:** It will. We just had to change the plan a little.
+
+The family talks about the next day. Nobody tries to schedule every hour. Ajja says he may go for his walk. Lakshmi says she may join if the weather is good. Nandini says she has a course session and may be free later. Ajji says she will be in the kitchen, but nobody should assume she is available to cook a special meal at short notice.
+
+The dinner is not the symmetrical family evening Candy imagined. It is a few overlapping moments around the same table. People still share the food, the conversation and the ordinary jokes.
+
+**CHOICE — How do you end the evening?**
+
+- **Stay at the table while everyone finishes.**  
+  The conversation drifts from the meal to a small story from Nandini's course and then to a recipe Lakshmi remembers. Nobody asks for a full recap of the day.
+- **Help Ajji put away the dishes.**  
+  She accepts the help but gives Candy only the light things to carry. The kitchen returns to its normal arrangement.
+- **Step outside for a few minutes.**  
+  The family continues talking inside. Candy can return when ready; nobody interprets the pause as leaving the gathering.
+
+The scene resolves with a meal that is less symmetrical than planned. People still share the table at different moments. Nobody is punished for being late, and nobody has to give up an ordinary commitment to prove that the visit matters.
+
+**Continuity and consequence:** This dinner does not establish a new weekly family ritual or require all immediate family members to attend the same sitting. Attendance and order vary with the established continuity. Lakshmi's call and Nandini's course work remain independent; the dinner does not complete their optional arcs.
+
 
 ## C4-11 — The answer Ananya gives
 **Window:** Week Four, Tuesday morning; optional.  
