@@ -204,6 +204,7 @@ These are not locked canon, not implemented, and their schedule windows remain p
 Additional second first-draft sequences:
 - `docs/CHAPTER-3-SECOND-PASS-STORY-DRAFT.md` — eleven additional scenes continuing Meera's photo-essay decision, consent and commercial negotiation, alongside Ananya, Devika, Deepa, Rohan and Tara.
 - `docs/CHAPTER-4-SECOND-PASS-STORY-DRAFT.md` — twelve additional scenes expanding Lakshmi and Nandini's visit, the grandparents' independent routines, and the ensemble's competing commitments.
+- `docs/CHAPTER-5-SECOND-PASS-STORY-DRAFT.md` — eight additional scenes on the shared-space arrangement, Kabir's model town, Kiran's maintenance judgement, and resident use without forced participation.
 
 ## 5. Chapters Three to Seven — campaign direction
 
