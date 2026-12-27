@@ -9,7 +9,7 @@ All scenes are optional. Only include characters who are independently present a
 
 ---
 
-## C4-SX01 — Tara asks what Nandini is learning
+## C4-U01 — Tara asks what Nandini is learning
 
 **Window:** During the established visit; optional.  
 **Location:** Nayak home or another established place where both are independently present.  
@@ -41,7 +41,7 @@ They do not exchange contact details or make a plan to collaborate. They simply 
 
 ---
 
-## C4-SX02 — Meera walks at Lakshmi's pace
+## C4-U02 — Meera walks at Lakshmi's pace
 
 **Window:** During the visit; optional.  
 **Location:** An established walking route.  
@@ -79,7 +79,7 @@ The walk ends when their routes separate. Meera does not promise to accompany La
 
 ---
 
-## C4-SX03 — Ananya doesn't need the whole story
+## C4-U03 — Ananya doesn't need the whole story
 
 **Window:** During the visit; optional.  
 **Location:** Morning market or Corner Café.  
@@ -111,7 +111,7 @@ The scene does not establish a new friendship or make Ananya responsible for the
 
 ---
 
-## C4-SX04 — Isha asks about the page, not the course
+## C4-U04 — Isha asks about the page, not the course
 
 **Window:** During the visit; optional.  
 **Location:** Corner Café.  
@@ -147,7 +147,7 @@ They move on to another subject. No collaboration is formed, and Isha does not b
 
 ---
 
-## C4-SX05 — The tea that Rohan orders for himself
+## C4-U05 — The tea that Rohan orders for himself
 
 **Window:** During the visit; optional.  
 **Location:** Old Junction tea stall.  
@@ -183,7 +183,7 @@ This is a one-off public-place conversation, not a new recurring group or a prom
 
 ---
 
-## C4-SX06 — Ajja and Devika don't compare advice
+## C4-U06 — Ajja and Devika don't compare advice
 
 **Window:** During the visit; optional.  
 **Location:** An established public place where both are independently present.  
@@ -219,7 +219,7 @@ They part without a conclusion being announced. The scene does not create a lega
 
 ---
 
-## C4-SX07 — Ajji and Kavitha disagree about the right amount
+## C4-U07 — Ajji and Kavitha disagree about the right amount
 
 **Window:** During the visit; optional.  
 **Location:** Shetty home or grandparents' veranda.  
@@ -253,7 +253,7 @@ The scene does not add a plant-care feature or a standing exchange arrangement. 
 
 ---
 
-## C4-SX08 — The visit has more than one audience
+## C4-U08 — The visit has more than one audience
 
 **Window:** Late in the established visit; optional.  
 **Location:** Grandparents' home, veranda or living room.  
@@ -281,12 +281,12 @@ Use this thought only if the player's actual scenes support the connections bein
 
 ## Integration notes
 
-- C4-SX01 links Nandini and Tara through their independent interests without creating a shared project or romance framing.
-- C4-SX02 gives Meera and Lakshmi a shared walk without making Lakshmi a photo subject or advancing Meera's essay.
-- C4-SX03 is a brief adult conversation about changing plans; it does not create a new Ananya/Lakshmi arc.
-- C4-SX04 lets Nandini and Isha discuss personal work without making Isha an editor or Nandini's course a design assignment.
-- C4-SX05 is a one-off conversation between Nandini and Rohan; no future meeting is guaranteed.
-- C4-SX06 preserves Devika's professional privacy and Ajja's independent judgement.
-- C4-SX07 uses the established gardening interests of Ajji and Kavitha without adding a plant-care mechanic.
-- C4-SX08 must reflect only relationships and conversations the player has actually encountered; it is not a universal ensemble recap.
+- C4-U01 links Nandini and Tara through their independent interests without creating a shared project or romance framing.
+- C4-U02 gives Meera and Lakshmi a shared walk without making Lakshmi a photo subject or advancing Meera's essay.
+- C4-U03 is a brief adult conversation about changing plans; it does not create a new Ananya/Lakshmi arc.
+- C4-U04 lets Nandini and Isha discuss personal work without making Isha an editor or Nandini's course a design assignment.
+- C4-U05 is a one-off conversation between Nandini and Rohan; no future meeting is guaranteed.
+- C4-U06 preserves Devika's professional privacy and Ajja's independent judgement.
+- C4-U07 uses the established gardening interests of Ajji and Kavitha without adding a plant-care mechanic.
+- C4-U08 must reflect only relationships and conversations the player has actually encountered; it is not a universal ensemble recap.
 - All exact windows, availability, missed-scene recovery, knowledge gates and resolver priority remain provisional for the consolidated campaign pass.
