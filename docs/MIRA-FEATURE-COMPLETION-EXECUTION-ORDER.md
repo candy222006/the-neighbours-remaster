@@ -935,7 +935,7 @@ Phase 1's current half-credit is intentionally provisional: the connected-room c
 - Phase 0: 5/5 points.
 - Phase 1: 10/20 points (seven acceptance bullets × half-credit).
 - Phases 2–10: 0 points until their turn in the fixed execution order.
-- Latest #267 candidate at this snapshot: `50a1902ab29f42d1eeb58e6809373ccf87e00953`, 73 commits ahead / 0 behind #256, ten changed files; open/draft. Tests authored but not executed; no build, manual playthrough, Android-device test or merge claimed.
+- Latest #267 candidate at this snapshot: `63f9adf27ab2f98b6ac10b4ae74d70b8e4562ec2`, 74 commits ahead / 0 behind #256, ten changed files; open/draft. Tests authored but not executed; no build, manual playthrough, Android-device test or merge claimed.
 
 
 ### Phase 1 grandparents' resident schedule coverage — 28 Dec 2026
