@@ -475,3 +475,8 @@ This was a screenplay-order, chapter-boundary and structural de-duplication pass
 The new `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md` separates the existing runtime anchors, optional runtime encounters, screenplay-only mainline candidates, and the Sunday morning alternate. It records the intended 15–28 June sequence and the knowledge boundaries that must survive later integration.
 
 One classification correction is applied to the master script: **C2-04 is optional**, matching its existing runtime status. The former "main-story family beat" label was incorrect. The Chapter Two inventory is therefore **34 screenplay-designated main-story units / approximately 45,531 scene-body words**, with 12 optional or alternate sections among 46 total scene sections. C2-28's morning segment is missable; C2-41 remains an optional alternative; C2-28's afternoon segment is independently available. This remains an inventory, not a route-level count.
+
+
+## Chapter Two schedule verification addendum — 27 December 2026
+
+The Chapter Two mainline scene windows were checked against `src/world/daily-loop.ts`. Two manuscript mismatches were corrected: C2-17 now uses Wednesday 17 June morning, when Meera is scheduled at the green path; C2-55 now describes Ajja's Friday-afternoon lake walk and afternoon light. Leela's Tuesday-afternoon market appearance in C2-50 remains a brief greeting because her schedule marks her busy packing. Other named-character windows in the route matrix align with the current schedule. The first-match resolver priority still requires later collision tests; presence alone does not prove an event can win its slot.
