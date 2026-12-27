@@ -695,3 +695,10 @@ Current selected-branch route-text estimates: **39,041 shortest / 39,414 represe
 C2-60 gained 222 words showing Isha's own visual-design tests at thumbnail and doorway scale. The implied second question asking Candy to select a version was removed; the scene retains one major choice and Isha's own design authority.
 
 Current selected-branch route-text estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 45 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,557 words** across 39 designated mainline units. The 72,000-word minimum remains **32,737 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Latest Chapter Two count and story expansion override — 28 December 2026
+
+The corrected full-attendance parser now returns **40,045 / 40,229 / 40,301 words** (shortest / representative / longest), about **2 h 47 min / 2 h 48 min / 2 h 48 min** at 240 wpm. This assumes all 39 mainline scenes are attended, both C2-28 periods are visited, one branch at each of seven major choices is selected, one conditional callback is used and the full authored cast is available for C2-01/C2-12. It excludes writer-only flowing variations, first-meeting recovery alternatives, author/continuity notes, optional C2-04/C2-13/C2-41 and integrated legacy material. It is not a mandatory route or measured playtime. This supersedes 38,576 / 38,760 / 38,832.
+
+The latest content additions are C2-19 (Ananya's home/family rhythm), C2-26 (cooperative play and Rohan's friendship), C2-45 (Kavitha/Sandeep work and family boundaries), C2-48 (Tara's musical reasoning), C2-51 (Ananya's sample/light evaluation), C2-57 (family call), C2-59 (Meera's work boundary), C2-60 (Isha's design test) and C2-61 (Meera's first sequence decision). The chapter remains 31,955–46,099 words short of the 5–6-hour target. Next: expand C2-53 and C2-42 only where distinct character consequences are missing.
