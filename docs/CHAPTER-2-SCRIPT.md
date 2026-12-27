@@ -3275,14 +3275,16 @@ She says she does it herself sometimes. She has sent a message late in the eveni
 
 - **Suggest she acknowledge the message and give a clear time for the answer.**  
   **CANDY:** You can let them know you saw it without answering the actual question tonight.  
-  Devika nods. She writes: *I've seen this. I'll check the paragraph with the rest of the draft and get back to you tomorrow.* She reads it once, removes an unnecessary apology and sends it.
-- **Ask whether the question is urgent enough to interrupt her evening.**  
-  Devika considers the message again. It does not mention a deadline or a decision that must be made tonight. She says she will leave it until morning and add it to the first part of tomorrow's work list.
-- **Suggest answering the simple part now and leaving the rest.**  
-  She says that can work when the simple part is genuinely separate. Here, the answer depends on the surrounding paragraph. She does not want to give a partial answer that sounds complete.
-- **Say nothing and let her decide.**  
-  She thanks me for not turning the message into another task. She puts the phone aside and finishes reading the page.
+  Devika nods. She says that is probably the cleanest wording: acknowledge the message, then review the paragraph with the rest of the draft tomorrow.
 
+- **Ask whether the question is urgent enough to interrupt her evening.**  
+  Devika checks the message again. It does not mention a deadline or a decision that must be made tonight. She says she can still let the client know she has seen it, without treating the question as urgent.
+
+- **Suggest answering the simple part now and leaving the rest.**  
+  She says that can work when the simple part is genuinely separate. Here, the answer depends on the surrounding paragraph. She will acknowledge the message, but she will not send a partial answer that could sound complete.
+
+- **Say nothing and let her decide.**  
+  Devika thanks me for not turning the message into another task. After a moment, she decides on her own to send a short acknowledgment and leave the actual review until morning.
 She does not ask me to judge the client's request. The choice is about how she protects the quality of her own answer and the time she has already set aside.
 
 After a moment, she explains that the hardest part of professional boundaries is not saying no to a dramatic request. It is resisting the small exceptions that slowly become the normal arrangement.
