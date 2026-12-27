@@ -85,7 +85,7 @@ Kabir's Saturday-evening Shetty-home arc takes priority over the callback. After
 ### Required knowledge and recovery
 - Meera's essay now begins in mainline C3-02; if a first-meeting recovery is required, use the established C3-05/C3-09 paths without claiming Candy attended the missed scene.
 - Consent decisions must be based on what Meera actually asked and learned; do not assume an image is approved because Candy saw it.
-- Ananya's room-design progression begins in mainline C3-03 and continues through C3-11/C3-17. Client feedback must be grounded in the actual prior scene or a clear recap; Candy must not become the designer or the client's representative.
+- Ananya's room-design progression begins in mainline C3-03, reaches one consequential Candy response in C3-11, and completes its handoff in C3-17. C3-11 records one of three framing memories (route-first, flexibility-first or trade-off-first); C3-17 uses only the matching callback, or a neutral recap if C3-11 was missed. The client's final layout remains their decision. Candy must not become the designer or the client's representative.
 - Kiran and Deepa's professional work remains theirs; do not assign Candy technical or school-administration tasks.
 
 ### Consolidation and pacing
@@ -169,9 +169,9 @@ Choose a small number of distinct closing scenes. Avoid repeating the same emoti
 
 ## Current mandatory-route estimate — expanded ensemble pass
 
-A stateful scene-body count gives approximately **32,471 words** using Chapter One's shortest declared path, or **39,979 words** using its longest declared path. Chapter Two contributes approximately 1,446 words from C2-01, C2-12 and C2-14; the other character arcs and callbacks remain optional. Chapters Three–Seven currently contribute approximately 25,610 words from their designated main-story scenes:
+The previous stateful route totals of **32,471 / 39,979 words** are superseded by subsequent screenplay promotions and revisions and must not be used as current duration estimates. Chapter Two's earlier 1,446-word route subtotal is also stale. The current Chapter Three all-branch scene-body count is listed below, but a fresh consolidated path audit is still required for the full campaign. Chapters Three–Seven currently contribute the following rough designated-mainline document counts:
 
-- Chapter Three: 6,397 words / 13 main-story anchors.
+- Chapter Three: 12,542 words across 16 designated main-story scene sections in the current screenplay, including stage directions and mutually exclusive choice branches. This is an all-branch document count, not a shortest-path route count or verified playtime.
 - Chapter Four: 5,605 words / 13 main-story anchors.
 - Chapter Five: 3,710 words / 8 main-story anchors.
 - Chapter Six: 4,403 words / 11 main-story anchors.
@@ -179,7 +179,7 @@ A stateful scene-body count gives approximately **32,471 words** using Chapter O
 
 At 240 words per minute, the estimated mainline is approximately **135–167 minutes**. This remains an upper estimate because mandatory scene counts include stage directions and mutually exclusive choice branches. It is not a verified playtime result.
 
-The eight-hour normal-route target remains unmet. The next pass must add substantial, distinct mainline progression rather than simply relabel optional scenes or use filler. The route needs a stronger authored middle and more developed character arcs, while optional discoveries remain optional.
+These figures include mutually exclusive choice branches, stage directions and scene framing; they are not a player-facing route count. The old aggregate duration estimate is retired until a fresh stateful path audit is completed. The eight-hour normal-route target remains unmet. The next pass must add substantial, distinct mainline progression rather than simply relabel optional scenes or use filler. The route needs a stronger authored middle and more developed character arcs, while optional discoveries remain optional.
 
 ## Cross-chapter acceptance gates
 
@@ -209,5 +209,5 @@ This is a screenplay-level interaction contract, not a claim that Chapters Three
 
 ### Chapter Two choice cadence — 28 December 2026
 
-The screenplay-level Chapter Two choice map keeps five consequential dialogue moments: C2-28 (the reversible shared-space next step), C2-43 (Devika's agreement boundary), C2-47 (Meera's consent decision), C2-58 (Rohan's invitation approach) and C2-60 (Isha's design perspective). All other provisional Chapter Two response variants are marked as flowing dialogue, not player prompts. The chapter is only partially implemented; this is the target for the eventual consolidated screenplay/runtime pass, not a claim that the current runtime already follows this cadence.
+The Chapter Two choice map keeps seven consequential moments: C2-01 and C2-12 are the two shared-space anchor choices, with five additional screenplay choice moments at C2-28, C2-43, C2-47, C2-58 and C2-60. The script expresses the first two with its existing PLAYER CHOICES format and the other five with CHOICE markers. Ordinary conversation variants are not additional player prompts. This is a screenplay target, not a claim that all seven are implemented in the current runtime.
 
