@@ -176,9 +176,9 @@ A mechanical pass selected one branch per explicit player-choice block across th
 
 | Route selection | Approx. words | At 240 words/min |
 |---|---:|---:|
-| Shortest selected-branch route-text estimate | 39,263 | 2 h 44 min |
-| Representative selected-branch route-text estimate | 39,636 | 2 h 45 min |
-| Longest selected-branch route-text estimate | 40,006 | 2 h 47 min |
+| Shortest selected-branch route-text estimate | 39,273 | 2 h 44 min |
+| Representative selected-branch route-text estimate | 39,641 | 2 h 45 min |
+| Longest selected-branch route-text estimate | 39,996 | 2 h 47 min |
 
 The three figures above add C2-61's full 1,272 section words to the earlier mechanical pass. They are a provisional additive update, not a rerun of the branch parser. These are **not verified route counts or playtest times**. The mechanical pass counts scene directions and some conditional recovery text; it does not yet resolve every first-meeting variant, every conditional paragraph or runtime resolver collision. Because some mutually exclusive conditional text remains in the common count, the estimate may overstate what one player actually reads. It is useful as a warning, not as a final duration claim.
 
@@ -242,13 +242,13 @@ A revised section parser now models all 39 designated mainline screenplay units 
 
 | Route-text path | Words | At 240 wpm |
 |---|---:|---:|
-| Shortest selected-branch path | 39,263 | 2 h 44 min |
-| Representative selected-branch path | 39,636 | 2 h 45 min |
-| Longest selected-branch path | 40,006 | 2 h 47 min |
+| Shortest selected-branch path | 39,273 | 2 h 44 min |
+| Representative selected-branch path | 39,641 | 2 h 45 min |
+| Longest selected-branch path | 39,996 | 2 h 47 min |
 
 **Assumptions and limits:** all three core shared-space residents are introduced and available for the two shared-space anchors; the route experiences all 39 designated units; the scene-specific first-meeting and callback states follow the prior mainline introductions; and one non-menu dialogue variation is selected per scene where such variations exist. This is a script-text estimate, not a runtime simulation or timed playthrough. The screenplay does not consistently distinguish rendered narration from every action-style sentence, so the count should not be presented as an exact player-visible word total. It excludes free-roam, travel, ordinary simulation and optional discoveries.
 
-The 72,000-word minimum is still **32,737 words above the shortest estimate**. The 5–6-hour target remains unmet. Do not close the gap by promoting optional scenes, padding observations or repeating the shared-space explanation. Expand distinct character progression and consequential mainline interactions.
+The 72,000-word minimum is still **32,727 words above the shortest estimate**. The 5–6-hour target remains unmet. Do not close the gap by promoting optional scenes, padding observations or repeating the shared-space explanation. Expand distinct character progression and consequential mainline interactions.
 
 
 ## Latest route-count adjustment after C2-36 and C2-48 — 28 December 2026
@@ -257,25 +257,25 @@ The refined parser baseline is increased by **697 words** from two unbranched ma
 
 | Route-text path | Words | At 240 wpm |
 |---|---:|---:|
-| Shortest | **39,263** | **2 h 44 min** |
-| Representative | **39,636** | **2 h 45 min** |
-| Longest | **40,006** | **2 h 47 min** |
+| Shortest | **39,273** | **2 h 44 min** |
+| Representative | **39,641** | **2 h 45 min** |
+| Longest | **39,996** | **2 h 47 min** |
 
-The 50,557 full-section inventory remains an all-branch count including metadata and continuity notes. The shortest selected-branch route-text estimate remains 32,737 words below the 72,000-word minimum. These remain script estimates, not runtime or timed-playthrough results.
+The 50,562 full-section inventory remains an all-branch count including metadata and continuity notes. The shortest selected-branch route-text estimate remains 32,727 words below the 72,000-word minimum. These remain script estimates, not runtime or timed-playthrough results.
 
 
 ## Latest route-count adjustment after C2-23 — 28 December 2026
 
 C2-23 gained a 136-word rainy-route exchange. An unnamed passer-by asks whether the shallow water is deep; Candy admits he cannot assess it and points only to what appears drier. The passer-by chooses the wider approach. No safety judgement, repair diagnosis, report duty or persistent flag is created.
 
-The selected-branch route estimate therefore increases to **39,263 shortest / 39,636 representative / 40,006 longest** words (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). The full-section inventory is now **50,557 words**. The 72,000-word minimum remains **32,737 words above** the shortest estimate.
+The selected-branch route estimate therefore increases to **39,273 shortest / 39,641 representative / 39,996 longest** words (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). The full-section inventory is now **50,562 words**. The 72,000-word minimum remains **32,727 words above** the shortest estimate.
 
 
 ## Latest route-count adjustment after C2-29 — 28 December 2026
 
 C2-29 gained 192 words of quiet, ordinary interaction: two unnamed passers-by briefly share the tree-side shade without needing the bench. This develops the scene's distinct point that a public place can support short pauses as well as sitting, without adding a designated waiting area or new NPC relationship.
 
-Current selected-branch route estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,557 words**. The 72,000-word minimum remains **32,737 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
+Current selected-branch route estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,562 words**. The 72,000-word minimum remains **32,727 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
 
 
 ## Full-attendance route and missed-scene audit — 28 December 2026
@@ -318,14 +318,14 @@ C2-26, C2-37, C2-47 and C2-60 callbacks are mutually exclusive blocks. Never ren
 
 Two unbranched additions increased the selected-branch baseline by **619 words**: C2-25 now displays Kavitha and Sandeep's exact self-contained availability note (44 words), and C2-57 adds 575 words showing Nandini's independent room-corner/course thinking and Amma's own evening walk and friendship. Neither addition creates a new choice, promise, schedule flag or obligation.
 
-Current selected-branch route-text estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,557 words**. The 72,000-word minimum remains **32,737 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
+Current selected-branch route-text estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,562 words**. The 72,000-word minimum remains **32,727 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
 
 
 ## Latest route-count adjustment after C2-60 — 28 December 2026
 
 C2-60 gained 222 words showing Isha's own design-testing process: she checks the page at thumbnail size, separates the visual shape from the heading and records two tests for her next revision. The final implied question asking Candy to choose a memorable version was removed; C2-60 retains its single declared major choice, and Isha owns the final design decision.
 
-Current selected-branch route-text estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,557 words**. The 72,000-word minimum remains **32,737 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
+Current selected-branch route-text estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,562 words**. The 72,000-word minimum remains **32,727 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
 
 
 ## Latest Chapter Two content count — 28 December 2026
@@ -333,3 +333,10 @@ Current selected-branch route-text estimates: **39,263 shortest / 39,636 represe
 The corrected full-attendance content sweep is now **40,045 / 40,229 / 40,301 words** (shortest / representative / longest choice-text combinations), about **2 h 47 min / 2 h 48 min / 2 h 48 min** at 240 wpm. This includes all 39 designated mainline units, both C2-28 periods, one branch at each of seven major choices and one applicable callback path. It assumes all mainline scenes are attended and the full authored cast is present at C2-01/C2-12; it excludes writer-only flowing-dialogue variations, first-meeting recovery alternatives, author/continuity notes, optional C2-04/C2-13/C2-41 and integrated legacy material. It is a content sweep, not a guaranteed route.
 
 This supersedes the earlier 38,576 / 38,760 / 38,832 count. The 5–6-hour target remains short by approximately **31,955–46,099 words**. Recent expansions: C2-19, C2-26, C2-45, C2-48, C2-51, C2-57, C2-59, C2-60 and C2-61. Their additions deepen household life, professional agency, creative process and family connection without adding major menus.
+
+
+## C2-53 hidden-outcome correction and C2-42 review — 28 December 2026
+
+C2-53's four writer-only dialogue variations previously implied different actions (send an acknowledgment, defer without acknowledging, answer partially or say nothing), while its continuity contract required Devika to independently acknowledge the message and review the document the next morning. The variations now converge on that same decision; Candy's conversational response changes tone only. C2-42 was reviewed against its mainline role: Deepa's school-folder observations, her own plant-care limits and her refusal to assume public-space maintenance already provide a distinct personal consequence. No additional expansion is warranted there; adding more would risk repeating the square's shade discussion.
+
+The C2-53 variation block increased by five total manuscript words. Updated selected-branch route estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,562 words**. The 72,000-word minimum remains **32,727 words above** the shortest estimate.
