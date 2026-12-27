@@ -1,3 +1,15 @@
+## Current handoff override — 27 December 2026 (grandparents pets v1 in review)
+
+- **Main baseline:** `15310dd9f8b1df1003b62ceb8141c4ebba77fa51`; post-merge CI for the NPC social-memory docs is green. PR #176 remains merged.
+- **Active branch:** `world/grandparents-pets-v1`, based on that main baseline. The user approved both a dog and a cat for the paternal grandparents' home and delegated their identities/design choices.
+- **Pet canon:** Bhoora, adult male Indian indie dog (sandy-brown, pale chest, darker muzzle, one softly folded ear; affectionate and steady, especially fond of Ajja); Malli, adult female Indian domestic short-haired cat (charcoal tabby, pale chin, white socks, amber eyes; independent, observant and quietly curious). Full canon: `docs/PET-CANON.md`, linked from `docs/CHARACTER-BIBLE.md`.
+- **Runtime:** new `src/world/pets/types.ts`, `registry.ts`, `behavior.ts`; `src/main.ts` renders deterministic pet markers and optional interactions in the grandparents' four-room explorer; `src/style.css` styles the markers. No pet art was supplied or generated.
+- **Behaviour:** authored four-period routines for Bhoora and Malli. They are resolved only when Candy opens a home room. Optional interactions are repeatable and do not advance time or alter relationships, story, economy, inventory, journal or saves. No care meters, chores, punishment, continuous simulation or background processing.
+- **Tests:** `tests/pets.test.mjs` covers canon, room/time routines, determinism, single-room presence, optional responses and integration boundaries.
+- **Research:** `docs/PET-SIMULATION-RESEARCH.md` now records the user's approved household choice and the implementation boundary.
+- **Verification:** PR has not yet been opened and exact-head CI has not run. No test/build/device success is claimed until CI reports it. No manual playthrough or Android/desktop device test claimed.
+- **Next:** inspect exact branch diff, open a draft PR, run CI, fix any failures, and request Mira's read-only review through GitHub. Keep pet art integration deferred until Candy supplies or approves assets. Keep audio PR #153 paused; camera/cinematic overhaul deferred.
+
 ## Current handoff override — 27 December 2026 (NPC social memory v1 merged)
 
 - **Latest merged main:** `c58394b44a5fbb190ec272be5d416879de200bbc`; PR #176 merged.
