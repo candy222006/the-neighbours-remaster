@@ -194,6 +194,7 @@ let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
 let selectedPetId: PetId | null = null;
 let selectedPetFeedback: string | null = null;
+let wardrobeReturnFocus: HTMLButtonElement | null = null;
 let activeNeighbourVisit: NeighbourHomeVisit | null = null;
 let neighbourHomeActionFeedback: { homeId: string; roomId: string; hotspotId: string; text: string } | null = null;
 const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldState['locationId']; residentIds: string[]; requiresFlag?: string }[] = [
@@ -2809,7 +2810,7 @@ function renderHomeExploration(): void {
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = action.label;
-    button.addEventListener('click', () => performHomeAction(action.id, selected));
+    button.addEventListener('click', () => performHomeAction(action.id, selected, button));
     actions.append(button);
   }
 }
@@ -3000,15 +3001,23 @@ function renderWardrobe(): void {
   }
 }
 
-function openWardrobe(): void {
+function openWardrobe(trigger: HTMLButtonElement): void {
+  wardrobeReturnFocus = trigger;
   renderWardrobe();
   $('#wardrobe-modal').hidden = false;
+  window.requestAnimationFrame(() => $('#wardrobe-modal button[data-close="wardrobe-modal"]').focus());
 }
 
-function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotspot: HomeHotspot): void {
+function closeWardrobe(): void {
+  $('#wardrobe-modal').hidden = true;
+  if (wardrobeReturnFocus?.isConnected) wardrobeReturnFocus.focus();
+  wardrobeReturnFocus = null;
+}
+
+function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotspot: HomeHotspot, trigger?: HTMLButtonElement): void {
   const room = getHomeRoom(selectedHomeRoom);
   if (actionId === 'inspect' && hotspot.id === 'bedroom-wardrobe') {
-    openWardrobe();
+    if (trigger) openWardrobe(trigger);
     return;
   }
 
@@ -4009,18 +4018,31 @@ $('#skip-read-text').addEventListener('change', (event) => {
   saveUserSettings();
 });
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
+  if (button.dataset.close === 'wardrobe-modal') { closeWardrobe(); return; }
   if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
   $('#' + button.dataset.close).hidden = true;
   if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
 }));
 document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
-  if (event.target === modal) { if (modal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit(); modal.hidden = true; if (modal.id === 'interaction-modal') restoreInspectionTarget(); }
+  if (event.target !== modal) return;
+  if (modal.id === 'wardrobe-modal') { closeWardrobe(); return; }
+  if (modal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
+  modal.hidden = true;
+  if (modal.id === 'interaction-modal') restoreInspectionTarget();
 }));
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && activeCutscene) { activeCutscene.skip(); return; }
   if (event.key === 'Escape') {
-    const openModal = document.querySelector<HTMLElement>('.modal:not([hidden])');
-    if (openModal) { if (openModal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit(); openModal.hidden = true; if (openModal.id === 'interaction-modal') restoreInspectionTarget(); }
+    const openModals = [...document.querySelectorAll<HTMLElement>('.modal:not([hidden])')];
+    const openModal = openModals[openModals.length - 1];
+    if (openModal) {
+      if (openModal.id === 'wardrobe-modal') closeWardrobe();
+      else {
+        if (openModal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
+        openModal.hidden = true;
+        if (openModal.id === 'interaction-modal') restoreInspectionTarget();
+      }
+    }
     else if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
       if (isTyping) finishDialogueText();
       $('#menu-modal').hidden = false;
