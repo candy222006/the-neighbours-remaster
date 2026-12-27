@@ -92,13 +92,22 @@ test('the six principal-house directory stays aligned with authored homes and re
   );
 
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  const mapping = main.match(/const NEIGHBOUR_HOME_LOCATIONS:[\\s\\S]*?= \\[([\\s\\S]*?)\\n\\];/);
-  assert.ok(mapping, 'the neighbour-home resident schedule registry must exist');
-  const scheduledHomes = [...mapping[1].matchAll(/\\{ homeId: '([^']+)', locationId: '([^']+)', residentIds: \\[([^\\]]+)\\](?:, requiresFlag: '([^']+)')? \\}/g)]
-    .map(match => ({
-      homeId: match[1],
-      residentIds: [...match[3].matchAll(/'([^']+)'/g)].map(item => item[1])
-    }));
+  const mainLines = main.split('\\n');
+  const mappingStart = mainLines.findIndex(line => line.includes('const NEIGHBOUR_HOME_LOCATIONS:'));
+  assert.notEqual(mappingStart, -1, 'the neighbour-home resident schedule registry must exist');
+  const mappingEnd = mainLines.findIndex((line, index) => index > mappingStart && line.trim() === '];');
+  assert.notEqual(mappingEnd, -1, 'the neighbour-home resident schedule registry must close');
+  const scheduledHomes = mainLines.slice(mappingStart + 1, mappingEnd)
+    .map(line => line.trim())
+    .filter(line => line.startsWith('{ homeId:'))
+    .map(line => {
+      const homeId = line.split("homeId: '")[1]?.split("'")[0];
+      const residents = line.split('residentIds: [')[1]?.split(']')[0];
+      return {
+        homeId,
+        residentIds: (residents ?? '').split(',').map(value => value.trim().replace(/^'|'$/g, '')).filter(Boolean)
+      };
+    });
 
   for (const house of neighbours.PRINCIPAL_HOUSES) {
     assert.ok(house.residentIds.length > 0, house.id + ' must list its residents');
