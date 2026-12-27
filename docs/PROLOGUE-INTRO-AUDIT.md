@@ -107,3 +107,10 @@ The Chapter One master screenplay now contains a drafted P01–P04 prologue befo
 The Monday M01–M05 screenplay has also been revised. The arrival now carries the extended-stay context; Ajja and Ajji greet Candy with specific family familiarity; the guest room is prepared for a longer stay; the veranda exchange introduces one changed detail about the neighbourhood; and dinner mentions Saturday's resident activity without asking Candy to commit. The former low-information arrival/greeting/coffee/town-question menus have been removed from the screenplay. The four central Chapter One choices remain unchanged.
 
 **Boundary:** screenplay only. The executable runtime still starts at `arrival`; no runtime scene key, flag, save state, schedule or test was changed. The proposed `stay_motivation` is a screenplay memory placeholder, not an implemented runtime flag. Dialogue polish and Kannada proofreading remain deferred until campaign stitching is complete.
+
+
+## Motivation callback audit — 28 December 2026
+
+P02's `stay_motivation` is acknowledged once at the gate in M02 through one short, speaker-appropriate response from Ajja or Ajji. The Sunday U04 reflection and U05 closing image do not assume or repeat the selected motivation; they remain valid for all three paths. Chapters Two–Seven contain no `stay_motivation` dependency. The choice is therefore a framing memory, not a hidden prerequisite, personality label or route branch. Do not add further callbacks unless a later scene gains a genuinely new consequence from one of the motivations.
+
+The revised P04 ends before the residential-lane turn, which is then shown once in M01. The first-week four-choice contract is unchanged. The screenplay is still not runtime content.
