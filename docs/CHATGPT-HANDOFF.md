@@ -1,12 +1,13 @@
 ## Current handoff override — 27 December 2026 (first-draft writing target)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
-- **Current campaign material:** seven chapter screenplay documents plus twenty-seven companion/expansion files across Chapters Three–Seven.
-- **Companion total:** 225 additional scenes / 75,300 raw words across 27 files.
-- **Consistent full-document recount before this addition:** 120,379 raw words; working story-body count 96,708 words. The latter excludes headings, metadata, integration notes, outcome ledgers, structural sections and other non-story material, but still includes stage directions.
-- **Latest addition:** `docs/CHAPTER-4-SEVENTH-PASS-STORY-DRAFT.md` — 6 optional scenes / 2,231 raw words / 1,766 working story-body words. It gives Raghav and Arjun brief, natural contact during the family-visit chapter without promoting them into parallel multi-week arcs or inventing a business subplot.
-- **Updated working count:** approximately 122,610 raw document words and **98,474 story-body words**, leaving approximately **16,726 words** to the 115,200 first-draft target on the working measure. This is not a clean player-facing dialogue count or proof of route playtime.
-- **Latest story-content commit:** `d69f11c065cf6c8325f74932a1b5dc55399a83fa` adds the Chapter Four seventh-pass scenes. Check PR #224's current exact-head workflow before claiming CI status.
+- **Current campaign material:** seven chapter screenplay documents plus twenty-eight companion/expansion files across Chapters Three–Seven.
+- **Companion total:** 231 additional scenes / 77,288 raw words across 28 files.
+- **Consistent full-document recount before the latest two additions:** 120,379 raw words; working story-body count 96,708 words. The latter excludes headings, metadata, integration notes, outcome ledgers, structural sections and other non-story material, but still includes stage directions.
+- **Latest additions:** `docs/CHAPTER-4-SEVENTH-PASS-STORY-DRAFT.md` — 6 scenes / 2,231 raw / 1,766 working story-body words; `docs/CHAPTER-3-SIXTH-PASS-STORY-DRAFT.md` — 6 scenes / 1,988 raw / 1,670 working story-body words.
+- Chapter Four's new scenes add brief Appa/Arjun contact during the family-visit chapter without promoting them into parallel multi-week arcs. Chapter Three's new scenes give Ananya's client-room work, Kiran's drawing revision and Deepa's school-administration work concrete follow-through without making Candy responsible for their jobs.
+- **Updated working count:** approximately **124,598 raw document words** and **100,144 story-body words**, leaving approximately **15,056 words** to the 115,200 first-draft target on the working measure. This is not a clean player-facing dialogue count or proof of route playtime.
+- **Latest story-content commit:** `5ecd31c14e3fdf3aca9e4fb5df52317e331b7876` adds the Chapter Three sixth-pass scenes. Check PR #224's current exact-head workflow before claiming CI status.
 - **Next:** continue adding meaningful screenplay-body content until the working count reaches 115,200. Only then begin the consolidated route, continuity, knowledge, accessibility and pacing pass.
 - **Scope:** documentation-only. No runtime scenes, flags, schedules, save data, features, assets or locked canon changed. No playthrough, Android validation or playtime result is claimed.
 
