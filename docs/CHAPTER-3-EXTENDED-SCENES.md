@@ -274,8 +274,8 @@ Before Candy leaves, Isha shows him a small note in the margin: *Readable at a g
 
 ## C3-X06 — The rehearsal after the argument
 
-**Window:** Week Four, Wednesday evening; optional.
-**Location:** Corner Café, where Tara and Rohan share their established post-Chapter-Two window.
+**Window:** Week Three, Friday evening; optional.  
+**Location:** Nayak home, where Tara and Rohan are both scheduled to be home.  
 **Cast:** Tara, Rohan, Candy.
 
 Tara is listening to a recording with one earbud in. Rohan is sitting across from her with a notebook open. The equipment problem from their earlier conversation has been fixed, but now they are disagreeing about the order of two pieces.
@@ -303,28 +303,42 @@ Neither looks angry. They look tired of hearing the same two sentences.
 Tara explains that the slower piece matters to her because it gives the group room to listen to one another. Rohan thinks it should come later, after the audience has settled into the event. He is not trying to choose the music; he is thinking about how the sequence feels to someone who has never heard it.
 
 **CHOICE**
-- **Suggest they listen to both orders without discussing them first.**
+- **Suggest they listen to both orders without discussing them first.**  
   Tara nods. Rohan changes the list. They listen once, then leave a short silence before trying the alternate order.
-- **Ask Tara what she wants the slower piece to do.**
+- **Ask Tara what she wants the slower piece to do.**  
   **TARA:** I want it to make people pay attention differently. Not because it is quiet, but because the group is listening to each other.
-- **Ask Rohan what he thinks a first-time listener needs.**
+- **Ask Rohan what he thinks a first-time listener needs.**  
   **ROHAN:** A reason to stay with it. Not a trick. Just a beginning that gives them a way in.
 
-After listening, Tara says the slower piece should stay early, but the transition needs another few seconds. Rohan agrees that this solves the problem he was trying to describe. He does not claim the sequence as his idea.
+They listen to the first order. The slower piece gives the sequence a calm opening, but the transition into the next section feels abrupt. They try the alternate order. It is easier to follow, but Tara says the group loses the moment of attention she wanted to create.
+
+**ROHAN:** Maybe I am expecting it to continue because I know the earlier version.
+
+**TARA:** Maybe. Or maybe I haven't made the change clear enough.
+
+They listen once more. Tara suggests adding a few seconds before the next piece, rather than moving the slower one. Rohan agrees that this solves the problem he was trying to describe. He does not claim the sequence as his idea.
 
 **ROHAN:** That sounds better.
 
 **TARA:** It does.
 
-The small agreement is not a declaration that they always work well together. They have found one answer for one rehearsal. Tara writes the timing in her notebook. Rohan closes his own.
+Candy can ask whether they are ready to keep the order, suggest asking another group member for a first impression, or say they should leave it for tonight.
 
-**ROHAN:** I'm not coming back to this tonight.
+- **Keep the order for the next rehearsal.**  
+  Tara writes the order down as a working version, not a final decision. She wants the whole group to hear it before she commits.
+- **Ask another group member for a first impression.**  
+  Rohan suggests one short question at the next rehearsal: which order makes the transition easier to follow? Tara agrees that a fresh listener could help.
+- **Leave it for tonight.**  
+  Tara saves both versions. She says she will listen again tomorrow rather than making another change while tired.
 
-**TARA:** Good. Neither am I.
+**ROHAN:** I can tell you what I hear. I can't tell you what you meant.
 
-They turn the recording off. If Candy stays, the conversation moves to a game Rohan has been trying and a classmate Tara has been working with. If he leaves, they continue talking after the door closes. Their relationship is not dependent on Candy being present to mediate it.
+**TARA:** That's why I keep asking you to listen.
 
----
+They save the recording and move on. The disagreement is useful because they can explain what they hear without turning it into a conflict about their friendship. The scene gives them a working question for the next rehearsal, not a final arrangement.
+
+If Candy leaves, they continue the discussion after the door closes. Their relationship is not dependent on Candy being present to mediate it.
+
 
 ## C3-X07 — The walk that changes direction
 
