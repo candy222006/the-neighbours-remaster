@@ -1080,56 +1080,10 @@ The note stays on the table. The trial can move forward with its limits visible,
 
 ## C2-34 — A sketch with two honest limits
 
-**Provisional window:** Saturday 20 June, morning.  
-**Location:** Ananya's home, then the square entrance if time and schedule allow.  
-**Cast:** Ananya; family members appear only if naturally present.  
-**Mainline role:** Give Ananya a clear professional recommendation while showing the trade-off honestly. This prepares the later trial; it does not decide the residents' choice for them.
+**Status:** Integrated into C2-19. Do not schedule as a separate encounter.
 
-Ananya has two sheets on the table. Neither is marked as final. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.
+C2-19 now contains Ananya's two viable bench options, her professional recommendation, the visible shade-versus-clearance trade-off, and the requirement to compare both approaches to the square. Retain this scene ID only as a cross-reference for continuity; do not duplicate the design presentation or create a second choice sequence.
 
-**ANANYA:** I could make either one look convincing if I only showed you the drawing.
-
-She places them side by side.
-
-**ANANYA:** This one is better for shade. This one is better for the route. Neither is better for every person.
-
-She explains that she has stopped looking for a perfect arrangement. The square is not a private room with one fixed purpose. People pass through, wait, sit, talk and leave. A design can support those uses, but it cannot decide which one matters most to every resident.
-
-Ananya does have a preference. She thinks the route should remain comfortable when the bench is occupied, even if that means the seat loses some shade later in the day. She is willing to recommend that option, but she does not want the residents to mistake her professional view for a guarantee.
-
-**ANANYA:** I can tell them what I would choose and why. They still have to decide whether that trade-off works for them.
-
-She has written two questions beneath the sketches:
-- Can someone pass comfortably while the bench is occupied?
-- Is there still a useful place to pause when the shade moves?
-
-She wants the trial to answer those questions through ordinary use. Nobody needs to stage a demonstration.
-
-**CHOICE**
-
-- **Ask her to state her recommendation clearly.**  
-  Ananya says she prefers the option that gives the route more room. She will explain the loss of shade rather than hide it.
-
-- **Ask her to present both options without ranking them.**  
-  She agrees that residents should see both before reacting to her preference. She will still answer honestly if they ask what she recommends.
-
-- **Suggest waiting until the trial has been observed.**  
-  She says the trial should carry real weight, but the drawings can help the residents know what to look for.
-
-- **Say neither drawing should be treated as the answer.**  
-  Ananya agrees. The drawings are proposals. The residents' experience of the space matters more than how finished the paper looks.
-
-She marks her preferred option with a small note, not a tick. She is willing to be clear about her view without making it the only reasonable answer.
-
-I ask whether she would be disappointed if the residents chose the other option.
-
-**ANANYA:** I would have an opinion. I don't have to win.
-
-She folds both sheets and puts them in a clear sleeve. The next step is to let the residents compare the options with the real space, not to make the drawings more persuasive.
-
-If Ananya is absent, the two drawings can be presented as alternatives with their stated trade-offs, but no personal recommendation is attributed to her and no meeting flag is set.
-
-The proposal is ready to be tested. It is not a final layout, and Candy has not been appointed to choose it.
 
 
 ## C2-35 — The wording before the trial
