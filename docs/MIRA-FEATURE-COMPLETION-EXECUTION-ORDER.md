@@ -583,3 +583,15 @@ Decision: keep #256 as the home graph foundation, port #227 after it with its st
 
 - PR #260 exact head `bb02332cacfd7bfaf4509ed920b560200cb77783` has completed Verify run #52128438347 with conclusion `success`. The build job completed successfully through dependency installation, story/relationship validation, and type-check/production build.
 - This is an isolated exact-head branch check only; it does not prove combined integration with the ambient-social lineage or manual gameplay. No Android-device test was performed.
+
+### Phone integration source-level follow-up — 27 Dec 2026
+
+A focused review of the actual phone PR patches confirms the following integration contracts and cautions:
+
+- **#230 family calls:** adds the Calls tab and a separate `src/world/video-calls.ts` invitation resolver. Video calls are gated by an explicit recent authored family check-in invitation; they reuse the existing family conversation activity rather than fabricating live/online presence. Keep the authored invitation gate and verify voice/video completion flags and call-screen navigation after the fresh-main port.
+- **#233 player-authored messages:** stores outgoing text entries in the existing `state.history` stream through a dedicated `phone-messages` prefix/helper, renders them in the relevant conversation thread and records a journal entry. Preserve the existing authored inbound-message flow; do not imply that an outgoing message automatically creates a reply.
+- **#234 neighbourhood feed comments:** stores comments in the same `state.history` stream with a distinct `phone-social` prefix and associates each comment with a feed post ID. Its renderer builds comment lists/forms per post. When integrating with #233, preserve strict prefix parsing so text-message and feed-comment history entries cannot be misread as one another.
+- **#238 reminders/calendar:** stores validated reminder records in save-slot `state.flags`, leaves the neighbourhood clock unchanged, and surfaces reminders in the current-week calendar. Its branch also modifies old `docs/CHATGPT-HANDOFF.md` and `docs/DEVELOPMENT-ROADMAP.md`; omit those stale documentation edits and retain this canonical roadmap/handoff. Recheck date mapping around week boundaries, save/load, duplicate IDs and reminder actions in the combined phone branch.
+- **Shared integration rule:** all four phone features touch `src/main.ts` and `src/style.css`; #230/#233/#234 are diverged from current main and require fresh-main ports, while #238 is a clean descendant but still requires selective source-only reconciliation. Integrate in the documented order, one at a time, and run phone-specific plus full exact-head verification after each combined slice. Their individual historical CI passes do not prove the combined phone shell works.
+- **Review status:** refreshed PR #205 comments and review submissions; no Avi review or approval is present. No merge, combined integration build, manual gameplay or Android-device test performed.
+
