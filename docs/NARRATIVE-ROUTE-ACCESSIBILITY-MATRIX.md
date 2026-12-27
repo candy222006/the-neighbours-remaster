@@ -230,3 +230,11 @@ The consolidated campaign target is **4 / 7 / 3 / 3 / 2 / 3 / 4 major story-choi
 - **Chapter One:** the four-choice editorial target is documented in the screenplay, but the existing runtime still has additional dialogue/activity choice arrays. Its later narrative/runtime consolidation must turn routine dialogue prompts into flowing conversation while preserving genuine activity freedom and all missed-scene safeguards.
 
 All remaining FLOWING DIALOGUE VARIATIONS labels in Chapters Two and Four through Seven are author-only alternatives. They must be folded into authored conversation by the integration pass and must never be rendered as player-choice menus. The central story and major character arcs remain accessible on a normal playthrough; optional discoveries may add detail but do not gate mainline comprehension.
+
+
+## Cross-chapter correction and full-campaign route inventory — 28 December 2026
+
+- C7-17's square-state observation is now conditional on the actual Chapter Two trial and Chapter Five review outcomes. It no longer assumes a lasting layout change when the residents may have chosen to keep the existing arrangement. See `docs/NARRATIVE-CONSOLIDATION-AUDIT.md` and the C7-17 continuity note.
+- The first full-campaign diagnostic inventory is now in `docs/CAMPAIGN-ROUTE-INVENTORY.md`. It separates Chapter One's executable graph metric, Chapter Two's preliminary screenplay route estimate, and Chapters Three–Seven's all-branch designated-anchor inventories. These bases must not be added together and called a measured route.
+- The inventory confirms that Chapter Two's current 22,593-word preliminary shortest explicit-choice estimate is well below its approved 72,000–86,400-word player-facing target. Its 48,181-word designated scene-body inventory is itself all-branch text with stage directions, not a normal route.
+- **Next route task:** classify the 38 Chapter Two designated main-story units against the 14 implemented anchor scenes and the C2-15–C2-60 additions; identify mandatory progression, recovery, duplicate material and optional branches before expanding the shortest coherent route. Do not use free-roam or chores to close the gap.
