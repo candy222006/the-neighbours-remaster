@@ -39,6 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { LEARNING_COURSES, evaluateLearningQuiz, getLearningCourse, getLearningCourseProgress, getLearningLesson } from './world/learning';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -208,7 +209,7 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 ];
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
 let selectedPhoneCalendarDay = '';
-let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
+let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' | 'learning' = 'desktop';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -3147,7 +3148,8 @@ function renderComputerDesktop(): void {
     { id: 'projects', title: 'PROJECTS', detail: 'Personal work and saved tasks', icon: '▤' },
     { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
     { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' },
-    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' }
+    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' },
+    { id: 'learning', title: 'LEARNING', detail: 'Courses, lessons and quizzes', icon: '⌑' }
   ] as const;
   for (const app of apps) {
     const button = document.createElement('button');
@@ -3181,7 +3183,7 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes'): void {
+function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes' | 'learning'): void {
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -3198,6 +3200,190 @@ function renderComputerApp(): void {
   else if (activeComputerApp === 'browser') renderComputerBrowser(content);
   else if (activeComputerApp === 'files') renderComputerFiles(content);
   else if (activeComputerApp === 'notes') renderComputerNotes(content);
+  else if (activeComputerApp === 'learning') renderComputerLearning(content);
+}
+
+function renderComputerLearning(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Learning centre';
+  const intro = document.createElement('p');
+  intro.textContent = 'Short offline courses with lessons and quick quizzes. Browse and read at your own pace; completing a lesson uses this part of the day.';
+  container.append(heading, intro);
+  const completedIds = LEARNING_COURSES.flatMap(course => course.lessons.filter(lesson => state.flags.includes('learning-lesson-complete:' + lesson.id)).map(lesson => lesson.id));
+  for (const course of LEARNING_COURSES) {
+    const progress = getLearningCourseProgress(course.id, completedIds);
+    if (!progress) continue;
+    const card = document.createElement('article');
+    card.className = 'computer-content-card learning-course-card';
+    const title = document.createElement('strong');
+    title.textContent = course.title;
+    const category = document.createElement('small');
+    category.textContent = course.category + ' · ' + course.level;
+    const detail = document.createElement('p');
+    detail.textContent = course.description;
+    const progressText = document.createElement('small');
+    progressText.className = 'learning-progress-label';
+    progressText.textContent = progress.finished ? 'COURSE COMPLETE' : progress.completed + ' OF ' + progress.total + ' LESSONS COMPLETE';
+    const track = document.createElement('div');
+    track.className = 'learning-progress-track';
+    track.setAttribute('role', 'progressbar');
+    track.setAttribute('aria-label', course.title + ' progress');
+    track.setAttribute('aria-valuemin', '0');
+    track.setAttribute('aria-valuemax', '100');
+    track.setAttribute('aria-valuenow', String(progress.percentage));
+    const fill = document.createElement('span');
+    fill.style.width = progress.percentage + '%';
+    track.append(fill);
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = progress.finished ? 'REVIEW COURSE' : 'OPEN COURSE';
+    open.addEventListener('click', () => renderLearningCourse(container, course.id));
+    card.append(title, category, detail, progressText, track, open);
+    container.append(card);
+  }
+}
+
+function renderLearningCourse(container: HTMLElement, courseId: string): void {
+  const course = getLearningCourse(courseId);
+  if (!course) return;
+  container.innerHTML = '';
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = '← ALL COURSES';
+  back.addEventListener('click', () => renderComputerLearning(container));
+  const heading = document.createElement('h3');
+  heading.textContent = course.title;
+  const intro = document.createElement('p');
+  intro.textContent = course.description + ' Complete the short quiz at the end of each lesson to record your progress.';
+  container.append(back, heading, intro);
+  for (const lesson of course.lessons) {
+    const done = state.flags.includes('learning-lesson-complete:' + lesson.id);
+    const card = document.createElement('article');
+    card.className = 'computer-content-card learning-lesson-card';
+    const title = document.createElement('strong');
+    title.textContent = lesson.title;
+    const detail = document.createElement('small');
+    detail.textContent = lesson.duration + ' · ' + (done ? 'COMPLETED' : 'LESSON & QUIZ');
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = done ? 'REVIEW LESSON' : 'START LESSON';
+    open.addEventListener('click', () => renderLearningLesson(container, lesson.id));
+    card.append(title, detail, open);
+    container.append(card);
+  }
+}
+
+function renderLearningLesson(container: HTMLElement, lessonId: string): void {
+  const found = getLearningLesson(lessonId);
+  if (!found) return;
+  const { course, lesson } = found;
+  const completedFlag = 'learning-lesson-complete:' + lesson.id;
+  const completed = state.flags.includes(completedFlag);
+  container.innerHTML = '';
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = '← BACK TO COURSE';
+  back.addEventListener('click', () => renderLearningCourse(container, course.id));
+  const heading = document.createElement('h3');
+  heading.textContent = lesson.title;
+  const duration = document.createElement('small');
+  duration.className = 'learning-lesson-duration';
+  duration.textContent = lesson.duration + ' · ' + course.category;
+  container.append(back, heading, duration);
+  for (const paragraph of lesson.content) {
+    const text = document.createElement('p');
+    text.className = 'learning-lesson-copy';
+    text.textContent = paragraph;
+    container.append(text);
+  }
+  const quizHeading = document.createElement('h4');
+  quizHeading.textContent = 'QUICK KNOWLEDGE CHECK';
+  const form = document.createElement('form');
+  form.className = 'learning-quiz';
+  const feedback = document.createElement('div');
+  feedback.className = 'learning-quiz-feedback';
+  feedback.setAttribute('aria-live', 'polite');
+  for (const [index, question] of lesson.questions.entries()) {
+    const fieldset = document.createElement('fieldset');
+    const legend = document.createElement('legend');
+    legend.textContent = (index + 1) + '. ' + question.prompt;
+    fieldset.append(legend);
+    for (const [optionIndex, option] of question.options.entries()) {
+      const label = document.createElement('label');
+      const input = document.createElement('input');
+      input.type = 'radio';
+      input.name = 'learning-' + lesson.id + '-' + question.id;
+      input.value = String(optionIndex);
+      input.disabled = completed;
+      label.append(input, document.createTextNode(option));
+      fieldset.append(label);
+    }
+    form.append(fieldset);
+  }
+  const submit = document.createElement('button');
+  submit.type = 'submit';
+  submit.textContent = completed ? 'LESSON ALREADY COMPLETED' : 'CHECK ANSWERS';
+  submit.disabled = completed;
+  form.append(submit);
+  if (completed) {
+    const status = document.createElement('p');
+    status.className = 'learning-complete-note';
+    status.textContent = 'This lesson is saved as complete. You can revisit the material any time.';
+    feedback.append(status);
+  }
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (state.flags.includes(completedFlag)) return;
+    const answers: number[] = [];
+    for (const question of lesson.questions) {
+      const selected = form.querySelector<HTMLInputElement>('input[name="learning-' + lesson.id + '-' + question.id + '"]:checked');
+      if (!selected) { toast('Answer every question before checking.'); return; }
+      answers.push(Number(selected.value));
+    }
+    const result = evaluateLearningQuiz(lesson.id, answers);
+    if (!result) return;
+    feedback.innerHTML = '';
+    for (const item of result.feedback) {
+      const note = document.createElement('p');
+      note.className = item.correct ? 'learning-answer-correct' : 'learning-answer-review';
+      note.textContent = (item.correct ? '✓ Correct. ' : 'Review this one. ') + item.explanation;
+      feedback.append(note);
+    }
+    const score = document.createElement('strong');
+    score.className = 'learning-quiz-score';
+    score.textContent = result.correct + ' / ' + result.total + ' CORRECT';
+    feedback.prepend(score);
+    if (!result.passed) {
+      const retry = document.createElement('p');
+      retry.textContent = 'You need all answers correct to complete the lesson. Review the notes and try again.';
+      feedback.append(retry);
+      return;
+    }
+    submit.disabled = true;
+    submit.textContent = 'QUIZ PASSED';
+    const finish = document.createElement('button');
+    finish.type = 'button';
+    finish.className = 'learning-finish-button';
+    finish.textContent = 'COMPLETE LESSON · USES THIS PART OF THE DAY';
+    finish.addEventListener('click', () => {
+      if (state.flags.includes(completedFlag)) return;
+      state.flags.push(completedFlag);
+      state.history.push('Learning — Completed “' + lesson.title + '”.');
+      recordJournalEntry('personal', 'Learning · ' + lesson.title, lesson.content.join(' '));
+      const nextCompleted = course.lessons.every(item => item.id === lesson.id || state.flags.includes('learning-lesson-complete:' + item.id));
+      if (nextCompleted && !state.flags.includes('learning-course-complete:' + course.id)) {
+        state.flags.push('learning-course-complete:' + course.id);
+        state.history.push('Learning — Completed the ' + course.title + ' course.');
+      }
+      state.world = advanceWorldTime(state.world);
+      save(true);
+      $('#computer-status').textContent = 'LEARNING · ' + currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world);
+      renderLearningCourse(container, course.id);
+      if (nextCompleted) toast('Course completed. Well done!');
+    });
+    feedback.append(finish);
+  });
+  container.append(quizHeading, form, feedback);
 }
 
 function renderComputerProjects(container: HTMLElement): void {
