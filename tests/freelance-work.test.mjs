@@ -1,6 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { getFreelanceTask, getFreelanceCompletionFlag } from '../src/world/freelance-work.ts';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
+
+const source = await readFile(new URL('../src/world/freelance-work.ts', import.meta.url), 'utf8');
+const javascript = ts.transpileModule(source, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText;
+const freelance = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+const { getFreelanceTask, getFreelanceCompletionFlag } = freelance;
 
 test('freelance task rotation is deterministic for an in-game day', () => {
   assert.equal(getFreelanceTask(0)?.id, 'proofread-notice');
@@ -24,7 +32,7 @@ test('completion flags are stable per day and distinct across days', () => {
 });
 
 test('freelance task payouts are positive safe integer amounts', async () => {
-  const { FREELANCE_TASKS } = await import('../src/world/freelance-work.ts');
+  const { FREELANCE_TASKS } = freelance;
   assert.ok(FREELANCE_TASKS.length >= 2);
   for (const task of FREELANCE_TASKS) {
     assert.ok(Number.isSafeInteger(task.payout) && task.payout > 0);
