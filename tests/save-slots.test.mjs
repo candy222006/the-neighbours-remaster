@@ -21,7 +21,7 @@ test('save-slot migration prefers v10 over v9 and v8, while preserving current s
     ['v8-slot-2', 'version-eight-only-save'],
     ['v11-slot-3', 'already-current-save'],
     ['v10-slot-3', 'must-not-overwrite-current-save'],
-    ['v8-slot-4', '']
+    ['v8-slot-4', 'version-eight-only-save']
   ]);
   const storage = {
     getItem: key => values.get(key) ?? null,
