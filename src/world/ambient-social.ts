@@ -210,22 +210,22 @@ export function resolveAmbientSocialConversation(
   }
 
   if (
-    locationId === 'square' &&
-    day === 'SATURDAY' &&
+    locationId === 'cafe' &&
+    day === 'WEDNESDAY' &&
     period === 'EVENING' &&
     has(flags, 'chapter-two-complete') &&
     ['met-tara', 'met-isha', 'met-rohan'].every(flag => has(flags, flag)) &&
     allPresent(present, YOUTH_TRIO)
   ) {
     return conversation(
-      'square-tara-isha-rohan',
+      'cafe-tara-isha-rohan',
       dayIndex,
       period,
       locationId,
       YOUTH_TRIO,
       variant(YOUTH_GROUP_EXCHANGES, dayIndex),
       'A catch-up with Tara, Isha and Rohan',
-      'Tara, Isha and Rohan have taken over one end of the low wall. They are comparing notes about college, games and whatever they are planning next. Rohan shifts his bag to make room.',
+      'Tara, Isha and Rohan have taken a table near the café window. They are comparing notes about college, games and whatever they are planning next. Rohan shifts his bag to make room.',
       [
         { label: 'Ask Rohan which game they are arguing about.', response: 'Rohan explains the rules, Tara immediately points out the part he has left out, and Isha asks whether either of them has considered writing the rules down first.' },
         { label: 'Ask Tara what she has been practising.', response: 'Tara taps the rhythm on the wall and describes the new transition. Isha starts thinking about how the event poster should look; Rohan asks whether the music will finish before the snacks do.' },
