@@ -173,14 +173,15 @@ Devika turns the phone face down when a notification appears. She checks the nam
 
 She explains that she has not disappeared from work. She has completed what needed to be done before taking the afternoon, and she has told the people who may need her when she will be available again. The rest of the time is not a waiting room for the next request.
 
-Candy can ask whether she finds the quiet uncomfortable, whether she has planned the whole day, or whether she would like company for a little while.
+I ask whether the quiet feels uncomfortable.
 
-- Ask whether the quiet feels uncomfortable.  
-  **DEVIKA:** At first. I kept thinking of something I could organise. Then I realised I was inventing work to avoid sitting still.
-- Ask whether she planned the whole day.  
-  **DEVIKA:** No. That would defeat the purpose. I have a book and a general intention to remain where I am.
-- Ask whether she would like company.  
-  **DEVIKA:** For a little while. If you need to talk, talk. If you want silence, that is also acceptable.
+**DEVIKA:** At first. I kept thinking of something I could organise. Then I realised I was inventing work to avoid sitting still.
+
+She says she has not planned the whole day. There is a book and a general intention to remain where she is.
+
+**CANDY:** Would you like company for a little while?
+
+**DEVIKA:** For a little while. If you need to talk, talk. If you want silence, that is also acceptable.
 
 She returns to the book. Candy may stay for a few minutes or leave. The scene ends without an urgent matter interrupting her or a revelation about her private life. Her choice to rest is itself the meaningful action.
 
@@ -231,14 +232,11 @@ Ajji remembers one particular year when the outing nearly did not happen. The we
 
 She says she liked the outing once they were there. She also remembers that the return journey felt longer because she had spent the day thinking about what needed to be done at home. At the time, she did not say much. It seemed easier to keep the day pleasant than to explain why she was tired.
 
-Candy can ask whether she wishes she had said something, whether Ajja knew, or what would make a new outing feel worthwhile.
+I ask whether she wishes she had said something at the time.
 
-- **Ask whether she wishes she had said something.**  
-  **AJJI:** Perhaps. But I also understand why I didn't. We were both trying to have a nice day. I thought mentioning the work would spoil it.
-- **Ask whether Ajja knew.**  
-  **AJJI:** He knew I was tired. I don't think he knew how much of the preparation I was carrying. I didn't show him all of it.
-- **Ask what would make a new outing worthwhile.**  
-  **AJJI:** Leaving without rushing. Taking less. Knowing I can come home when I've had enough. And not having to decide every detail alone.
+**AJJI:** Perhaps. But I also understand why I didn't. We were both trying to have a nice day. I thought mentioning the work would spoil it.
+
+She says Ajja knew she was tired, but she does not think he understood how much of the preparation she was carrying. She had not shown him all of it. A new outing would feel worthwhile if they could leave without rushing, take less, come home when she had had enough and decide the details together.
 
 She does not ask Candy to tell Ajja what she said. She may speak to him herself when she is ready. The photograph stays beside the notebook. They can write the date more clearly another day; they do not need to invent a story on its back.
 
@@ -277,14 +275,11 @@ Ajja remembers a stop where they used to sit after walking. He can still picture
 
 He says he never thought of the preparation as separate work. If Ajji packed food, checked the weather or made sure the house was settled, he treated those things as part of getting ready together. He understands now that sharing a destination does not mean sharing every task.
 
-Candy can ask whether he would still go if Ajji preferred to stay home, whether he wants to keep the tradition, or what he would change.
+I ask whether he would still go if Ajji preferred to stay home.
 
-- Ask whether he would still go if Ajji preferred to stay home.  
-  **AJJA:** I could go another day. But I would miss going with her. I don't want the old outing more than I want the person I went with.
-- Ask whether he wants to keep the tradition.  
-  **AJJA:** I want to keep the memory. The tradition can change. I don't want to make her repeat something just because I remember it fondly.
-- Ask what he would change.  
-  **AJJA:** I would decide less in advance. We can choose somewhere short, see how the day feels, and come home when we want.
+**AJJA:** I could go another day. But I would miss going with her. I don't want the old outing more than I want the person I went with.
+
+He says he wants to keep the memory, not force the tradition to stay unchanged. If they go again, he would decide less in advance. They can choose somewhere short, see how the day feels and come home when they want.
 
 He admits that he had begun thinking about the route before asking Ajji what she wanted. He had already imagined where they might stop and how long the walk would take. Now he sees that he had started planning the old version again.
 
