@@ -1,4 +1,19 @@
-## Current handoff override — 27 December 2026 (first-draft benchmark met; initial consolidation audit added)
+## Current handoff override — 27 December 2026 (first-draft benchmark met; route matrix added)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Campaign material:** seven master chapter scripts, 41 companion/expansion files across Chapters Two–Seven, and one campaign mainline expansion draft.
+- **Companion total:** **294 additional scenes / 96,834 raw words across 41 files**.
+- **Mainline expansion draft:** `docs/CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` contains 17 distinct mainline candidate scenes plus extended dialogue branches, approximately 11,632 raw / 10,810 story-body words. Treat these as replacement/expansion candidates, not as additional scenes to stack on equivalent master-script scenes.
+- **Working first-draft total:** approximately **152,888 raw document words** and **116,944 story-body words**, 1,744 above the 115,200 benchmark. This scene-body measure includes dialogue (including bold speaker lines), choice text and stage directions, and excludes headings, metadata and integration-note sections. It is not a clean player-facing dialogue count or proof of normal-route playtime.
+- **Initial audit:** `docs/NARRATIVE-CONSOLIDATION-AUDIT.md` records chapter inventory, repeated-beat clusters, Chapter Two resolver/route facts, date gaps and route/playtime evidence limits.
+- **Route/knowledge plan:** `docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md` records each chapter's intended mainline spine, required knowledge/recovery, current Chapter Two schedule windows and cross-chapter acceptance gates. Chapters Three–Seven remain draft-only.
+- **Preflight ID corrections:** Chapter Four sixth-pass scenes now use `C4-U01`–`C4-U08`; Chapter Six sixth-pass scenes now use `C6-U01`–`C6-U06`. These avoid collisions with earlier passes; no runtime IDs changed.
+- **Next:** selective scene consolidation against the route matrix, starting with Chapter Three's Ananya/Meera threads, Chapter Four's Nandini project, Chapter Five's shared-space/Kabir threads, Chapter Six's outing and Chapter Seven's repeated closure beats. Then convert accepted material into explicit runtime scene/knowledge/schedule specifications.
+- **Scope:** documentation-only. No runtime scenes, flags, schedules, save data, features or assets changed. No playthrough, Android validation or playtime result is claimed.
+
+## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
+
+
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
 - **Campaign material:** seven master chapter scripts, 41 companion/expansion files across Chapters Two–Seven, and one campaign mainline expansion draft.
