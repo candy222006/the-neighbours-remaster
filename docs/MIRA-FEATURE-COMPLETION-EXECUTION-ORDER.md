@@ -414,3 +414,20 @@ A fresh compare against the current main commit (`c826c4c301bae658492c2b7e5fc887
 - Computer: #229 is 6 ahead/10 behind and #232 1/10 (both diverged; fresh-main ports required). #239 1/0, #240 1/0, #241 2/0, #242 5/0, #243 3/0, #244 3/0 are clean descendants of current main. Their independent source modules/tests are separate, but every one touches `src/main.ts` and `src/style.css`; integrate serially and verify app-shell navigation/state/CSS after each. Avoid copying stale `docs/CHATGPT-HANDOFF.md` or `docs/DEVELOPMENT-ROADMAP.md` changes from #239–#243 over the Mira roadmap.
 - Game stacks: #236 Last Stand is 11 ahead/10 behind current main and needs a fresh-main port; #246 is stacked on #236 and #247 on #246, so preserve the dependency chain while keeping #247's Android-specific work parked for Phase 6. #237 Harbour Days is 2 ahead/8 behind current main and needs a fresh-main port; #245 is stacked on #237 and should be rebased/reconciled only after its base is refreshed. Both games remain planned meaningful gameplay, not candidates for removal.
 - This is branch ancestry/file-scope analysis only. It does not claim combined builds or playthroughs. Phone and computer shell changes remain serial integration work, after Avi's review/approval process. No merge performed.
+
+
+### Exact-head CI verification refresh — phone and computer — 27 Dec 2026
+All listed workflow runs below were fetched by exact commit SHA and their individual build-job steps inspected. Each completed successfully, including dependency installation, story/relationship validation, and type-check/production build:
+- Phone #230 family video calls: `2658f1640004e71208b166112e833bd3cc671ba4`, Verify #52100705150.
+- Phone #233 player text messages: `90bab8b57ce2f6943f106769fd7707e76b658677`, Verify #52099475269.
+- Phone #234 social-feed comments: `87fab333270ff0f83cfec6005aa80b971d76e160`, Verify #52100343164.
+- Phone #238 reminders/calendar: `1a044b2d03640c16b7623a47db9a22efcf9a8631`, Verify #52108208020.
+- Computer #229 offline browser: `4d82e09e9acb4282715d0175385ee9cb7021afaf`, Verify #52098487453.
+- Computer #232 learning centre: `a5b8cbbd3e9cf0104d353d4d119d514d3966483b`, Verify #52099331065.
+- Computer #239 notebooks: `2d4d29157cb7d009ead99453a44ba50759883ca4`, Verify #52108391345.
+- Computer #240 projects: `60f85f34a6e6be7f78db79569b9588da9ff4e1d7`, Verify #52108752196.
+- Computer #241 mail: `0a2e8a823bf37e1a4ff46350e2e840a10660faa5`, Verify #52109483424.
+- Computer #242 spreadsheets: `1ac69f29577d1a44c2e3d4a683f4ee24f1acb14d`, Verify #52111103021.
+- Computer #243 personal files: `1550d889152946e63395db02fc6de26c08eac921`, Verify #52112251524.
+- Computer #244 workspace hub: `b623203800bbe7c8b66e1631fe5c871fe5233662`, Verify #52117890014.
+These results are branch-head automated checks only. They do not prove that features have been integrated together, manually played, or tested on Android. Branch divergence and shared-shell overlap documented above remain the gating reconciliation work. No merge performed.
