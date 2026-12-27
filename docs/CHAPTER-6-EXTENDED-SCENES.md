@@ -1,5 +1,18 @@
 # Chapter Six — Extended Story Scenes
 
+## Integration status — 27 December 2026
+
+- **C6-X01** is integrated into C6-05 as the old photograph that prompts Ajji and Ajja's differing memories; no date or location is invented.
+- **C6-X05** is integrated into C6-15, giving Meera's decision not to photograph a private moment a place in her seasonal arc.
+- **C6-X07** is not scheduled separately; its tradition discussion is covered by C6-05–C6-07.
+- **C6-X09** is source material for the conditional outing in C6-11–C6-13, not a second outing trigger.
+- **C6-X10** is covered by C6-16's chapter close and must not create a duplicate ending.
+- **C6-X02, X03, X04, X06 and X08** remain optional and must not gate the main grandparents' story or assume a universal holiday observance.
+- These are selective integrations, not additional encounters. Do not create duplicate triggers from the companion file.
+
+---
+
+
 **Status:** Additional first-draft screenplay material. Not locked canon and not implemented.
 **Campaign window:** 1 December 2026–31 January 2027.
 **Perspective:** First-person Candy POV.
