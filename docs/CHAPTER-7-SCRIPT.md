@@ -492,10 +492,7 @@ If Candy stays with Ajji, she shows him the part of the garden she has been work
 
 If Candy makes another plan, both grandparents accept it. Ajja says he will be back later. Ajji says the plants will still be here if Candy wants to see them another day.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- Join Ajja: Candy spends time with him without becoming responsible for the route.
-- Stay with Ajji: the conversation can continue or fall quiet without becoming a gardening task.
-- Make another plan: the grandparents do not interpret his choice as a rejection.
+Each route remains self-contained. Candy spends the time he chose without becoming responsible for either grandparent's plan.
 
 When Ajja returns, he and Ajji exchange a few ordinary remarks about the day. They have not been apart for long, but neither needs to account for the time. The household is close enough to allow separate afternoons.
 
