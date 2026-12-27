@@ -1745,6 +1745,18 @@ The next round is closer. Rohan wins by a small margin, then looks at the screen
 
 **ROHAN:** But I won't. It was close.
 
+He starts another round, this time choosing a short co-operative level rather than a competition. One character has to hold a switch while the other crosses a narrow moving platform. Rohan explains the timing once, then leaves the controller in my hands. I press too early. The platform moves before his character reaches it, and both of us fall.
+
+He laughs, then waits for the level to restart. He does not reach over to take the controller or explain the mistake before I have worked out what happened.
+
+**CANDY:** I thought the switch was the important part.
+
+**ROHAN:** It is. Just not before I get there.
+
+The second attempt works. I hold the switch until he signals, then move across after him. It is a small success, but Rohan gives it the same attention he gave the earlier mistake. He says the level is easier when both players trust the other to do their part.
+
+**ROHAN:** That's probably what I forget when there are more people. I start watching everybody instead of playing with them.
+
 He puts the controller down to get more water. The pause does not feel like a problem that needs to be solved. Candy looks at the list on the screen. There are several games he has never tried, and Rohan has played most of them, but neither of them starts planning which one should come next.
 
 Rohan says he likes having people around, but he is learning that being a good host does not mean filling every quiet second. Sometimes people want to play. Sometimes they want to talk. Sometimes they are ready to go home. He can enjoy the time without taking responsibility for what everyone else feels.
@@ -2767,6 +2779,18 @@ Tara looks at the waveform and nods.
 **TARA:** That's what I keep missing when I listen alone. I hear the pause as a gap that needs fixing. In rehearsal, someone else might hear it as the moment they need to come in.
 
 She taps a quiet rhythm against the edge of the table. The first pattern leaves a little space; the second carries straight through. She stops before either one reaches the next phrase.
+
+She plays the two recordings again, this time counting softly under her breath. The longer version gives the next player a clear place to enter, but it changes the energy of the phrase before it. The shorter version keeps the movement alive, though the entrance arrives sooner than she expects.
+
+**TARA:** The pause isn't empty. Someone has to know what to do with it.
+
+She says she has been listening for the length of the gap as if that were the only problem. The group may hear something else: the breath before an entrance, the weight of the previous phrase, or the feeling that one part is waiting for another. She cannot decide those things by staring at the waveform.
+
+**CANDY:** You can hear the space. You can't hear what the others will do with it until they're there.
+
+Tara nods and taps the rhythm once more, then lets it stop naturally.
+
+**TARA:** That's why I want to bring both. Not because I can't choose, but because the question changes when everyone is playing.
 
 **TARA:** If I make it longer because I want room, I might be taking room away from somebody else. If I shorten it because I want the whole thing to move, someone may not get the breath they need.
 
@@ -3842,7 +3866,13 @@ Meera puts the phone down and opens her notebook. She writes two short lines: wh
 
 Meera reads her two notes again. She decides not to accept the additional work on the requested deadline. She will confirm the original delivery and explain that any extra images would need a separate scope and a realistic timeline. It is not a dramatic refusal or a judgement of the client; she is protecting the work she has already agreed to complete.
 
-She writes the reply in her own words, checks that it does not sound apologetic for a request she never accepted, and sends it when she is comfortable. The client may decide whether a separate arrangement is useful, but that answer is not needed for Meera to keep the original work on schedule. She returns to the photographs she came here to take.
+She writes the reply in her own words, checks that it does not sound apologetic for a request she never accepted, and sends it when she is comfortable. Before closing the message, she checks the original delivery date once more. That part has not changed. The extra request is separate, and she has not allowed it to make the work she already promised feel uncertain.
+
+**MEERA:** I don't want to make a boundary sound like a punishment. I'm still happy to do the work we agreed on.
+
+She reads the reply once without editing it again. It is polite, clear and short. She does not add a paragraph explaining how busy she is or why the client's request is inconvenient. The facts are enough: the original images will be delivered as agreed; additional images would need a separate scope and a realistic timeline.
+
+The client may decide whether a separate arrangement is useful, but that answer is not needed for Meera to keep the original work on schedule. She returns to the photographs she came here to take.
 
 I ask whether she ever misses having a fixed job.
 
@@ -3917,6 +3947,16 @@ Isha looks at the three versions again. The tall shape in the second one catches
 **ISHA:** I didn't mean to make a door. But I can see why someone might read it that way.
 
 She writes the word in the margin, not as an instruction to keep or remove it, but as a note about what the shape communicates. She wants to look at the page again tomorrow before deciding whether that reading helps the assignment or distracts from it.
+
+She places the second and third versions side by side, then moves them to the far end of the table. From the chair, the second catches the eye first. From the doorway, the third is easier to understand because its important line sits closer to the shape. The difference is not in the words; it is in how much effort the reader has to make before the words become clear.
+
+**ISHA:** I keep treating the page like something people will study. Most people will only give it a few seconds.
+
+She turns the pages around and looks at them from the other side, as if she has just walked into the room. The second version still has the stronger rhythm, but the third has a clearer order. She makes a small pencil mark beside the second version's heading and another beside the third version's spacing.
+
+**ISHA:** I don't have to save one version exactly as it is. I can keep the part that works and still change the rest.
+
+She does not begin a fourth full design. She writes down the two adjustments she wants to test and closes the folder before she can start moving every element again.
 
 She gathers the pages, but leaves the third version on the table. The noticeboard design and the coursework are separate. The first needed to be understood by people arriving late; this one needs to communicate an idea without losing its visual character.
 
