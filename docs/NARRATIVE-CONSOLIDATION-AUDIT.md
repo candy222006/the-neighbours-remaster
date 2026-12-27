@@ -403,25 +403,25 @@ These edits change screenplay documentation only. They do not add runtime scene 
 
 ## 10. Main-story screenplay inventory and route-count status — 27 December 2026
 
-The following mechanical counts are useful for comparing authored scale. They are **not** a clean player-facing shortest-route count: choice branches and stage directions are included, and the screenplay designation still needs reconciliation against runtime optionality and route recovery.
+The following mechanical counts are useful for comparing authored scale. They are **not** a clean player-facing shortest-route count: choice branches and stage directions are included, and screenplay designation still needs reconciliation against runtime optionality and route recovery.
 
 | Chapter | Current screenplay scene-body estimate | Basis |
 |---|---:|---|
 | One | 5,415 shortest declared path; 12,923 longest declared path | Structural graph audit; longest path remains theoretical because positive-flag eligibility is not simulated |
-| Two | **46,247** | 35 screenplay-designated main-story units, including C2-14 close; excludes 11 optional/alternate sections. This is not a runtime mandatory-route count. |
+| Two | **45,531** | 34 screenplay-designated main-story units, including C2-14 close; excludes 12 optional/alternate sections. This is not a runtime mandatory-route count. |
 | Three | 11,019 | 13 designated anchors/closes, including Ananya's room handoff, Meera's publication proof, Isha's usable design proof and Tara/Rohan's full run |
 | Four | 11,395 | 13 designated anchors/closes, including the family visit, Meera's bounded paid assignment, Deepa/Kavitha's school planning and Nandini's project |
 | Five | 6,439 | 10 designated anchors/closes, including the trial review, Kabir's model, open-afternoon preparation/attendance/pack-down, resident review and chapter close |
 | Six | 5,429 | 10 designated anchors/closes, including Ananya/Devika/Meera continuations, both grandparents' memories, the conditional outing and its follow-up |
 | Seven | 6,626 | 13 designated anchors/closes, including the core neighbour continuations, the schedule-valid shared-square scene, Candy's final afternoon and separate evening close |
 
-**Chapter Two inventory correction:** the previous 21,100-word figure in this audit counted only the earlier 16 expansion units plus C2-01, C2-12 and C2-14. It became stale after the additional C2-42–C2-56 material was integrated into the master screenplay. The current mechanical count is 46,247 words across 35 screenplay-designated main-story units. C2-04 is a known designation conflict: the screenplay labels it a main-story anchor, while the runtime status describes the Ajji veranda scene as optional. The new C2-42–C2-56 scenes are screenplay-only and their route/trigger status is not implemented. Therefore the 35-unit count must not be treated as 35 mandatory runtime scenes.
+**Chapter Two inventory correction:** the previous 21,100-word figure counted only the earlier 16 expansion units plus C2-01, C2-12 and C2-14. It became stale after C2-42–C2-56 were integrated into the master screenplay. The current mechanical count is **45,531 words across 34 screenplay-designated main-story units**. C2-04 is now explicitly optional, matching its runtime status. C2-28's morning segment is missable and C2-41 is an optional alternative; the afternoon C2-28 segment remains independently available. The new C2-42–C2-56 scenes are screenplay-only and their route/trigger status is not implemented. The 34-unit count must not be treated as 34 mandatory runtime scenes.
 
 The previous aggregate estimate of 67,423–74,931 words is **obsolete** because it used the stale Chapter Two count. A replacement aggregate is deliberately withheld until the scene-level route matrix distinguishes mandatory scenes, alternatives, optional scenes, recovery paths and mutually exclusive choices across all seven chapters.
 
-Chapter Two's **5–6-hour player-facing target** remains unmet. Its 46,247-word screenplay inventory includes branches and stage directions; the shortest coherent player-facing route is necessarily smaller. The overall eight-hour normal-playthrough target also remains unmet and unverified. The earlier 115,200-word first-draft benchmark is a separate aggregate drafting measure, not proof of route duration.
+Chapter Two's **5–6-hour player-facing target** remains unmet. Its 45,531-word screenplay inventory includes branches and stage directions; the shortest coherent player-facing route is necessarily smaller. The overall eight-hour normal-playthrough target also remains unmet and unverified. The earlier 115,200-word first-draft benchmark is a separate aggregate drafting measure, not proof of route duration.
 
-**Next work priority:** build a route matrix for Chapter Two first. Reconcile screenplay labels with runtime status, mark mutually exclusive morning/afternoon routes, identify mandatory story progression and recovery scenes, and count only the actual shortest coherent player-facing route. Then update the all-chapter route total. Do not promote optional scenes or add filler to chase a timer.
+**Next work priority:** verify the Chapter Two route matrix against the actual runtime selector and resolver, mark mutually exclusive morning/afternoon routes, identify mandatory story progression and recovery scenes, and count only the actual shortest coherent player-facing route. Then update the all-chapter route total. Do not promote optional scenes or add filler to chase a timer.
 
 **Counting boundary:** mechanical scene-body counts include choice text, stage directions and conditional branches within each designated scene. They are useful for comparing authored scale, not a substitute for route resolver simulation or an actual timed playthrough.
 
