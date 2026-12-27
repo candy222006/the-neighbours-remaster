@@ -1960,6 +1960,13 @@ test('active neighbour-home visits survive save-slot reloads without bypassing r
   assert.match(visits, /canEnterNeighbourRoom\(room, access\)/);
 });
 
+test('entering a neighbour home records the visit number using the household-specific history key', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /const visitNumber = getNextNeighbourHomeVisitNumber\(state\.flags, home\.homeId\)/);
+  assert.match(main, /state\.flags\.push\('neighbour-home-visit:' \+ home\.homeId \+ ':' \+ result\.state\.visitNumber\)/);
+  assert.doesNotMatch(main, /visitPrefix/);
+});
+
 test('neighbour-home talk and door answers require a resident to be around at that moment', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const guard = main.indexOf("if ((action === 'talk' || action === 'knock') && residents.length === 0)");
