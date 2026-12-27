@@ -17,7 +17,8 @@ const discoveries = [
   { activity: 'visit-pharmacy', place: 'pharmacy', flag: 'visited-pharmacy' },
   { activity: 'visit-market', place: 'market', flag: 'visited-market' },
   { activity: 'visit-cafe', place: 'cafe', flag: 'visited-cafe' },
-  { activity: 'visit-clothing-store', place: 'clothing-store', flag: 'visited-clothing-store' }
+  { activity: 'visit-clothing-store', place: 'clothing-store', flag: 'visited-clothing-store' },
+  { activity: 'visit-barber-shop', place: 'barber-shop', flag: 'visited-barber-shop' }
 ];
 
 test('every newly added public shop/market can be discovered from home exactly once for one period', () => {
