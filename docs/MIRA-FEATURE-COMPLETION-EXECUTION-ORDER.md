@@ -366,3 +366,6 @@ A fresh compare against the current main commit (`c826c4c301bae658492c2b7e5fc887
 - #237 Harbour Days shares the same app shell files; #245 is stacked on #237 and must be reviewed after its foundation. This means the computer group has one shared integration surface, not eight independent drop-ins.
 - Individual exact-head CI passes remain useful evidence, but only the final combined branch run can validate the integrated phone/computer surfaces.
 
+
+
+- PR #266 correction/verification update: during the first draft assembly, the inventory-validation test content was briefly written to the wrong path. This was caught in a branch-content audit before relying on CI; `src/world/interactions.ts` has now been restored from the exact #258 implementation, and the regression test is correctly placed at `tests/interactions.test.mjs`. Current exact head is `f42cc8cef307045fdfdd083d22e545f1077bfdd3`; the current PR has six changed files. New exact-head Verify #52132526637 is queued. The earlier run #52132315499 belongs to the superseded head and must not be used to assess the corrected branch.
