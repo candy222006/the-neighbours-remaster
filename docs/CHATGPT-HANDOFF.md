@@ -1367,3 +1367,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Files:** `src/story/chapter-1.ts`, `src/story/types.ts`, `src/style.css`, `tests/chapter-one-tuesday-evening.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, this handoff.
 - **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
 - **Next:** continue the Chapter Two route-priority and knowledge-boundary audit.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two callback priority test corrected)
+
+- **Branch:** `story/chapter-two-callback-priority-test-final`, based on current main `a05ce042b7e9105959db72d84eeebc6fe817131f`.
+- **CI finding:** PR #200's first integrated Kabir priority fixture omitted `kabir-arc-1-complete`, so the resolver correctly offered the earlier Kabir stage rather than the Saturday-evening show-and-tell. The fixture now represents the actual progression state: first and second Kabir stages complete, third stage pending. This tests the intended priority rather than bypassing it.
+- **Scope:** test fixture and handoff only; no runtime or dialogue changes.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
