@@ -332,7 +332,7 @@ They turn the recording off. If Candy stays, the conversation moves to a game Ro
 **Location:** Lake path and nearby town route.
 **Cast:** Ajja, Candy.
 
-Ajja is standing near the start of the green path, looking at the clouds. He has brought an umbrella, but it is still folded.
+Ajja is standing near the lake path, looking at the clouds. He has brought an umbrella, but it is still folded.
 
 **AJJA:** I was going to walk to the far end.
 
