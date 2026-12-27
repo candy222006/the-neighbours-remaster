@@ -1308,6 +1308,10 @@ I stop because there is a handwritten note beneath it. It is dated and signed by
 
 They explain that they could not attend the recent discussion because their evening routines did not line up with the meeting time. They do not ask the residents to stop the trial. They also do not want their absence counted as agreement.
 
+The note reads:
+
+*We could not attend the discussion. We understand that the current layout is temporary. Please do not treat our absence as approval or opposition. If we notice a specific concern, we will raise it when we next speak with a neighbour.*
+
 The note is short, but I read it twice. It says they would like the current arrangement to remain easy to understand when they pass through. If they notice a specific problem, they will raise it in the ordinary way they speak with neighbours. They are not volunteering to collect comments from other households or to maintain the noticeboard.
 
 The wording is careful without sounding formal. They are not asking for a separate meeting or demanding that the trial wait for them. They are simply making sure nobody mistakes silence for approval.
