@@ -167,3 +167,14 @@ test('income transaction IDs also advance after the rolling ledger reaches its l
   assert.equal(new Set(second.transactions.map(row => row.id)).size, 100);
   assert.equal(initial.transactions.length, 100);
 });
+
+
+test('service expenses reject malformed inventory identifiers atomically', () => {
+  const initial = createEconomyState(100);
+  for (const itemId of ['', '   ', null, 7, undefined]) {
+    const result = economy.recordExpense(initial, 25, 'Malformed inventory expense', { itemId });
+    assert.equal(result.ok, false);
+    assert.equal(result.reason, 'invalid-inventory');
+    assert.equal(result.state, initial);
+  }
+});
