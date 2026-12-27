@@ -27,6 +27,25 @@ const visits = await import(moduleUrl(await compile(visitsSource)));
 const navigation = await import(navigationUrl);
 const neighbours = await import(neighbourHomeUrl);
 
+test('neighbour-home activities do not introduce board games, card games or puzzles', async () => {
+  const homes = await import(neighbourHomeUrl);
+  const authoredText = homes.NEIGHBOUR_HOMES.flatMap(home => [
+    home.displayName,
+    ...home.rooms.flatMap(room => [
+      room.title,
+      room.description,
+      ...room.hotspots.flatMap(hotspot => [
+        hotspot.label,
+        hotspot.description,
+        ...Object.values(hotspot.actionResponses ?? {})
+      ])
+    ])
+  ]).join(' ').toLowerCase();
+  assert.doesNotMatch(authoredText, /board games?|card games?|puzzles?/);
+  assert.match(authoredText, /wooden blocks/);
+  assert.match(authoredText, /paper model/);
+});
+
 test('a visit begins at the authored arrival room and increments its visit number', () => {
   const first = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
   assert.equal(first.ok, true);
