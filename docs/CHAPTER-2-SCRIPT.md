@@ -12,6 +12,20 @@ The chapter is a two-week slice, not a promise of two weeks packed with mandator
 
 ---
 
+## Chapter-level choice map — 28 December 2026
+
+Keep five player-facing dialogue-choice moments across this two-week chapter:
+
+- **C2-28 — Two hours, two different squares:** Candy's contribution to the residents' limited next step after comparing the quiet and busy periods. The outcome stays reversible and does not make him the organiser.
+- **C2-43 — What an agreement can actually promise:** Candy's response to Devika's wording and exception boundary. Devika retains authorship and the residents retain authority over what they agree to.
+- **C2-47 — The photograph that stays in the folder:** Candy's response to Meera's consent dilemma. A subject's refusal remains valid; no choice can override consent.
+- **C2-58 — The invitation he keeps rewriting:** Candy helps Rohan choose how to frame his invitation. Preserve the four mutually exclusive invitation outcomes and their later conditional callback.
+- **C2-60 — A page that belongs to her:** Candy offers one useful perspective on Isha's college design exercise. Isha owns the final design decision.
+
+Every other provisional CHOICE block in this first-draft screenplay is response material for continuous dialogue, not a player prompt. Convert those variants into natural conversation during consolidation. In particular, the early observations, routine follow-up questions, greetings and quiet family exchanges should not interrupt the scene with menus. Optional attendance remains part of the player's ordinary freedom to visit or leave.
+
+---
+
 ## Runtime implementation status — 27 December 2026
 
 The script remains the content plan; runtime code is authoritative where its exact wording, timing or route differs.
@@ -356,7 +370,7 @@ The conversation turns to the square. Ajji has heard that people are discussing 
 
 She says she would be happy to offer a small cutting if the residents chose a suitable place and someone genuinely wanted to care for it. She will not promise to water it every day, and she will not bring several pots just to make the square look finished.
 
-**CHOICE — What do you ask her?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask which cutting she would recommend.**  
   She points to the one with the strongest roots. She explains how much light it needs and says it should be allowed to settle before being moved again. She offers it to Candy if he wants it.
@@ -802,7 +816,7 @@ He smiles at the memory, then looks back at the newspaper.
 
 The longer stay changes that. It does not mean Candy has become a local authority. It means he has time to notice that the same place can belong to different routines, none of which are visible all at once.
 
-**CHOICE — What do you want to do with the observation?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Tell him exactly what happened, without adding a conclusion.**  
   **CANDY:** She had to turn sideways when the cyclist stopped near the bend. I don't know if it happens often.  
@@ -881,7 +895,7 @@ The person who stopped beneath the tree has already moved on. The square has not
 
 I think about how a drawing might show a bench, a path and a tree as separate objects. It might not show the person who stops for twenty seconds, or the person who waits for someone without wanting to sit. Those moments are not dramatic enough to become a formal activity, but they are still part of how a public place works.
 
-**CHOICE — What should remain possible here?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Keep the shaded edge available rather than adding another seat.**  
   The open area can be useful without being assigned a permanent function. People can pause there without being forced into the walking line. The square does not need another object to justify the space.
@@ -992,7 +1006,7 @@ He smiles slightly.
 
 **BASAVARAJ:** And if you are not sure, ask. Nobody is giving marks for knowing every lane.
 
-**CHOICE — What matters most when you choose a route?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask how to choose when you do not know the area.**  
   **CANDY:** If I don't know the roads, what should I tell someone when I ask for directions?  
@@ -1101,7 +1115,7 @@ A cyclist passes, followed by two people walking in the opposite direction. Meer
 
 **MEERA:** I can take another one from the same place. If the bench moves, the difference will be visible. If it doesn't, that is useful to know too.
 
-**CHOICE — What would you suggest?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Recommend a fixed viewpoint and a clear date-and-time note.**  
   **CANDY:** If you take the same view again later, people can compare the layout without guessing when the picture was made.  
@@ -1196,7 +1210,7 @@ I ask whether she would be disappointed if the residents chose the option she li
 
 She says that a professional recommendation should be clear enough for people to question. If she hides her preference, the residents may think both options have exactly the same advantages. If she presents her preference as the only sensible choice, they may feel the decision has already been made.
 
-**CHOICE — How should Ananya present the two options?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask her to state her recommendation clearly.**  
   **CANDY:** If you think one option works better, you should say so. They can still disagree.  
@@ -1291,7 +1305,7 @@ It occurs to me that a meeting can be useful and still be a poor record of what 
 
 The note does not say Kavitha and Sandeep oppose the trial. It does not say they support every part of it. It gives the residents a more accurate description: they know what is being tried, they can use the space, and they have not agreed to anything beyond that.
 
-**CHOICE — How do you read the note?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Treat it as a reminder that absence is not consent.**  
   I understand that the residents can continue the temporary trial without claiming everyone has approved it. The note does not undo the work already done; it prevents the work from being described too confidently.
@@ -1334,7 +1348,7 @@ The bench is a little farther along. Its legs are dry, though the ground around 
 
 I think about the drawings Ananya showed me. A dry plan can show the width of a route and the position of a bench. It cannot show exactly how water will travel after a particular shower. The photograph Meera considered taking could record the wet patch, but it could not explain its cause. A single observation can be useful without being a complete answer.
 
-**CHOICE — What do you take from the moment?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Record the wet patch as a separate observation.**  
   I make a note of the location, the time and the fact that it rained earlier. I do not write that the drainage is faulty or that the paving is unsafe. The note describes what I can actually see.
@@ -1385,7 +1399,7 @@ That uncertainty feels different when I am standing here watching people use the
 
 The square is shared by people whose needs change from one minute to the next. A child may want room to turn. Someone carrying groceries may need a wider passage. A person sitting on the bench may want shade without feeling in the way. Someone passing through may not want to stop at all.
 
-**CHOICE — What do you pay attention to?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Notice where someone has to turn sideways or change direction.**  
   I watch the route near the bench rather than the whole square. One person passes easily; another waits until the open patch clears. I keep the observation specific. I do not decide that the bench is always in the wrong place.
@@ -1458,7 +1472,7 @@ Kiran says he can ask questions, but Kabir is the person building the model. He 
 
 Kabir considers that. He uses a ruler to check the narrowest point, then compares it with the width of the paper bus. He does not announce a measurement. He just looks at the two and decides to shift the bend a little.
 
-**CHOICE — What do you pay attention to?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask Kabir which part of the model he most wants to keep.**  
   Kabir points to the open patch. He wants the bus to turn without taking away the place where he can add something later.  
@@ -1512,7 +1526,7 @@ When Kiran has gone, Kabir looks at the bus again. He picks it up and holds it a
 
 The question is not really about the cardboard. He wants to know whether the idea makes sense before he changes it again.
 
-**CHOICE — How do you answer him?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Tell him the route is easier to understand now.**  
   **CANDY:** I can see where the bus is going now. The turn makes more sense.  
@@ -1593,7 +1607,7 @@ She explains that visual communication is not only making a page attractive. It 
 
 She asks which missing detail would make the notice hardest to use. She also asks whether the wording should say that residents will maintain the square, or whether it should stay with the smaller request about keeping the route clear.
 
-**CHOICE — What should the notice explain first?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Make the physical change easier to understand.**  
   **CANDY:** Someone should be able to tell where the bench is during the trial and which part of the path needs to stay clear.  
@@ -1688,7 +1702,7 @@ He says the people were fine. He enjoyed seeing them. What he did not enjoy was 
 
 He asks whether I feel like playing now. It is not a group event. There is no list, no start time to announce and no expectation that the evening has to become a regular plan.
 
-**CHOICE — What kind of evening would you prefer?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask Rohan to choose something he actually wants to play.**  
   **CANDY:** Pick something you like. I can learn it.  
@@ -1727,7 +1741,7 @@ If Candy asks whether Rohan has become less social, he says no. He still likes h
 
 If they play, the first round ends. Rohan asks whether Candy wants a rematch, a different game or to stop.
 
-**CHOICE — What do you do after the first round?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Play one more round.**  
   Rohan smiles and starts another. He lets Candy choose whether to keep the same controls or try a different mode. The second round is not automatically better, but both understand the game more.
@@ -1773,7 +1787,7 @@ I look at the temporary mark beside the bench. It is only a reference. It does n
 
 The trial is meant to show what happens when people use the space. It is not a performance, and nobody is waiting for me to arrive with a report.
 
-**CHOICE — What will you keep in mind tomorrow?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Notice how the route feels when the bench is occupied.**  
   I keep the question in mind without planning to count people or monitor the square. If I happen to pass through while someone is sitting there, I can notice whether the route remains comfortable.
@@ -1834,7 +1848,7 @@ Kiran reads it once. He does not look annoyed, but he takes a moment before repl
 
 He says he can help make the report clear. He cannot agree to a repair from a photograph, and he does not want the sender to tell other residents that the paving has been inspected.
 
-**CHOICE — What should the report say?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Keep it factual: location, visible condition and time noticed.**  
   **CANDY:** Say where it is and what the photograph shows. Leave the cause blank.  
@@ -1912,7 +1926,7 @@ If Candy encouraged her to stop revising or simply talk in C2-48, she says she l
 
 She is not asking me to judge the music. She is trying to decide when another revision is useful and when she is simply repeating the same question.
 
-**CHOICE — How do you respond to the first trial?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Share the specific moment when the occupied bench narrowed the route.**  
   Tara says that is more useful than calling the whole trial a success or failure. One moment can show where the next observation should happen without claiming the entire arrangement is wrong.
@@ -1932,7 +1946,7 @@ Tara takes her phone from her bag. She has a short recording from rehearsal, onl
 
 She says the group has a version everyone understands now. It is not perfect, but they have stopped treating every private recording as a new candidate. The question is whether the transition gives everyone enough room when they play it together.
 
-**CHOICE — What would you suggest about the next rehearsal?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Keep the current shared version for one more full run.**  
   Tara agrees. They can listen for the same transition in context before changing it again. She will write down what the group notices rather than changing the recording after every run.
@@ -2065,7 +2079,7 @@ I ask whether they want me to move it.
 
 Ajji says I can if I want, but she does not want to make it my job. Ajja says it is not heavy. They look at each other, then at the seat.
 
-**CHOICE — What do you do with the disagreement?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Offer to move it to the side for tonight.**  
   Ajji thanks me. Ajja says he can bring it back tomorrow if he wants it near the doorway. The arrangement remains temporary. Ajji reminds him not to leave it halfway across the passage again.
@@ -2198,7 +2212,7 @@ She has seen children move away when someone needs to pass with a bag. They do n
 
 She does not speak for every child. Some want to sit; some want to run; some only pass through with an older family member. A single plant or bench cannot solve all those needs.
 
-**CHOICE — What do you ask Deepa about the square?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask whether she has a plant that could tolerate the changing light.**  
   She names a hardy option, then explains that the residents should decide where it would go and who can realistically care for it. She may offer a small cutting if the place and responsibility are clear, but she does not promise daily watering or ongoing maintenance.
@@ -2388,7 +2402,7 @@ He has seen people turn a friendly comment into a promise. Someone asks whether 
 
 He puts the ruler down and looks at the drawing again. He likes his work, especially the part where a problem becomes understandable after the right measurements and questions. He does not enjoy being treated as if his job is to know the answer before he has seen the site.
 
-**CHOICE — What do you ask him about his work?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask what can be checked safely before a professional inspection.**  
   Kiran says a person can note the location, describe what they observed and avoid making the condition worse. They should not step on a loose surface repeatedly or remove material to see what is underneath. A report can help the responsible person decide what inspection is needed.
@@ -2465,7 +2479,7 @@ Sandeep says he would like to know what is actually being tried. He does not nee
 
 Kavitha agrees, but says the information should not make it sound as though every resident has already approved the layout. A notice can explain the trial without claiming that the trial is a permanent decision.
 
-**CHOICE — What do you suggest they do?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Suggest leaving a short written note for the residents.**  
   Kavitha says she can write what they need to know without asking for a separate meeting. Sandeep suggests making clear that they are not objecting to the trial, but their absence should not be counted as agreement.
@@ -2498,7 +2512,7 @@ Kavitha says she has seen people misunderstand notices when they are written by 
 
 They compare the note with the trial notice. The trial notice explains the layout. Their note explains their availability. Neither document replaces the other.
 
-**CHOICE — What should they leave out of the note?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Leave out any suggestion that they want the trial delayed.**  
   They agree. The trial can continue while they are busy. Their absence is not a request for the residents to stop.
@@ -2547,7 +2561,7 @@ She has written three questions beside the drawings:
 
 She does not want to test every possible situation. That would turn a small trial into a formal study that nobody has agreed to run. She wants to compare two realistic versions and learn enough to decide whether a small adjustment is worth making.
 
-**CHOICE — What should Ananya compare first?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Keep the clear route as the primary test.**  
   Candy says the route is the part that could make someone change direction. Ananya agrees that it should remain obvious in both drawings. She marks the walking line in a darker colour and leaves the bench position as the variable.
@@ -2701,7 +2715,7 @@ She plays the first recording again. The pause feels longer when heard alone. Th
 
 She says she does not want to take over the arrangement. She can suggest a change, but the group has to hear whether it works together. She also does not want to send so many recordings that the others feel they have to answer immediately.
 
-**CHOICE — How do you help her think about sharing the recording?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Suggest sending one short excerpt with a specific question.**  
   **CANDY:** Ask whether the pause feels too long, not which whole version they prefer.  
@@ -2773,7 +2787,7 @@ She says the third box may be the most difficult. Designers are often asked to m
 
 She asks Candy to look at the three boxes and tell her which one he notices first. The answer changes depending on where the sheet is placed. When the heading is at the top, the first box is obvious. When the page is held at an angle, the second box draws attention. The third is easy to miss because it contains less text.
 
-**CHOICE — What should Isha prioritise?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Make the temporary status the first thing people see.**  
   Isha agrees. If someone reads only the heading, they should not mistake the trial for a permanent decision.
@@ -2879,7 +2893,7 @@ We move towards the fruit stalls. Ajji pauses at a display of guavas. She presse
 
 She asks whether I want anything. The question is casual. She is not testing whether I remember a childhood favourite.
 
-**CHOICE — What do you choose?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Pick something familiar that you remember eating here.**  
   Ajji asks whether it is still your favourite or simply the first thing you remembered. If you say you still like it, she adds a small amount to the bag. If you admit you are curious whether it tastes the same, she says the only way to find out is to try it without expecting it to be exactly as you remember.
@@ -2965,7 +2979,7 @@ She gives an example from the current project. The client had asked for a smalle
 
 She looks at the sample cards again. The colour still matters, but it is no longer the first decision.
 
-**CHOICE — What would you ask her to find out next?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask how the family actually uses the room at different times.**  
   Ananya says that is the question she plans to ask first. A room used for reading in the morning and conversation in the evening may need more than one kind of comfort. She writes a reminder to observe the room during the evening visit rather than relying only on the client's description.
@@ -3041,7 +3055,7 @@ Nikhil turns back to me.
 
 **NIKHIL:** What can I get you?
 
-**CHOICE — Where would you rather sit?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Choose the window table if it becomes free.**  
   Nikhil says the light is better there, but it is not the quietest place. He asks the woman whether she is finished with the table. She says she is leaving after one more sip, and he tells me I can take it once she has gone. I order something to drink and wait without hovering over her.
@@ -3127,7 +3141,7 @@ Devika smiles slightly.
 
 She says she does it herself sometimes. She has sent a message late in the evening because she did not want to forget a thought, then learned that the person receiving it might feel obliged to respond. She now tries to distinguish between writing something down for herself and expecting someone else to answer it immediately.
 
-**CHOICE — What do you say?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Suggest she acknowledge the message and give a clear time for the answer.**  
   **CANDY:** You can let them know you saw it without answering the actual question tonight.  
@@ -3200,7 +3214,7 @@ A customer comes in and asks whether the coconut biscuits are fresh. Kavya says 
 
 She asks what I would choose if I were buying something for the walk home.
 
-**CHOICE — What catches your attention?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Choose one of the remaining buns.**  
   Kavya says the batch is still fresh. She packs one and tells me which filling is inside. If I ask whether there will be more tomorrow, she says probably, but she will decide after checking what is left at closing.
@@ -3282,7 +3296,7 @@ They exchange a few ordinary remarks. She asks whether his grandson is visiting.
 
 Ajja does not fill in the silence. He lets me answer.
 
-**CHOICE — How do you respond?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Say you remember the lake from earlier visits.**  
   The woman asks whether I used to come with Ajja. I say I remember the water and the walk more clearly than the people. She says that is fair; the path looks different when you are small.
@@ -3297,7 +3311,7 @@ After a few minutes, the woman stands and continues along the path. Ajja waits u
 
 We walk a little farther, then reach a point where the path curves back towards the road. Ajja asks whether I want to continue to the far end or turn back.
 
-**CHOICE — How far do you go?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Continue to the far end.**  
   The walk takes a little longer. Ajja points out a place where the water catches the light between the trees, then turns back without making the extra distance feel like an achievement.
@@ -3383,7 +3397,7 @@ He says he remembers my grandparents because they have been coming to the store 
 
 The sentence is casual. He turns to straighten a stack of packets, leaving me room to decide whether to continue the conversation.
 
-**CHOICE — How do you respond?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Admit that you only remember the store vaguely.**  
   **CANDY:** I remember the jars and the fan. Not much else.  
@@ -3458,7 +3472,7 @@ Amma laughs and asks Nandini to let him answer in his own way. She says the poin
 
 **AMMA:** If you have a good day, tell us. If you have an ordinary day, that's also a day. You don't need to make it sound interesting for us.
 
-**CHOICE — What do you tell them about the week?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Tell them about one person or place that has started to feel familiar.**  
   Candy can describe the tea stall, the market, the square or a resident he has spoken with. He does not need to claim a friendship or say he knows the neighbourhood well.  
@@ -3543,7 +3557,7 @@ He takes the blank card and holds it over two possible positions.
 
 Kabir does not answer immediately. He moves the figures again. The model is small enough that every change affects something else.
 
-**CHOICE — What do you ask about the stop?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask who needs to use it.**  
   Kabir says the bus is for anyone in his town, not only the people who live near the first building. He moves the stop a little closer to the centre so the two figures do not have to cross the whole model. He still needs to make a path from the second building.
@@ -3577,7 +3591,7 @@ Deepa says that is the point of making a model. It can borrow ideas from a real 
 
 If Candy mentions the square, Deepa keeps the distinction clear. Kabir's model is his own town. The residents can notice a useful question in it without treating the cardboard as a vote or a design instruction.
 
-**CHOICE — What do you say before leaving?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Tell Kabir the route is easy to follow now.**  
   He smiles and says he wants to add the name when he thinks of one. The stop stays where it is for the moment.
@@ -3703,7 +3717,7 @@ She explains that the extra images are not simply a matter of pressing the shutt
 
 She is not angry. She likes the client and the original assignment. She is deciding how to answer without making the conversation unnecessarily difficult.
 
-**CHOICE — What do you ask her?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask whether she actually wants to do the extra work.**  
   Meera looks at the message again. She says she might enjoy the additional photographs, but not on the requested timeline. She wants to keep the assignment if the client can agree to a separate delivery date and fee. The decision becomes less about pleasing the client and more about whether the work is worth taking on.
