@@ -1289,7 +1289,7 @@ The chapter closes with a quiet sense of expanded familiarity, not a claim that 
 - C3-17 completes Ananya's client-room thread through the client's actual choice and a bounded handoff. It does not require C3-03 or any optional Ananya scene.
 - C3-18 adds a distinct publication-proof stage after Meera's sequence decision and before the small sharing in C3-15. It is about factual captions and proof approval, not another image-selection or consent debate.
 - C3-18 does not require the optional market outing or Devika's optional wording conversation. Meera's proof notes and professional judgement carry the context.
-- These additions are screenplay-only. Exact runtime windows, scene keys, presence gates and knowledge flags remain for the later integration pass.
+- These additions are screenplay-only. Provisional windows have been aligned to the current four-period resident schedule, but exact runtime triggers, resolver priority, first-meeting recovery wiring and knowledge flags remain for the later integration pass.
 
 ## Outcome and continuity ledger
 
@@ -1307,10 +1307,10 @@ The chapter closes with a quiet sense of expanded familiarity, not a claim that 
 
 ### Missed-scene recovery
 
-- Missing C3-02 does not block Meera's photo essay; C3-05 or C3-09 establishes the current project in a concise, natural way.
-- Missing C3-05 does not block the publication request or consent decision.
+- Missing C3-02 does not block Meera's photo essay. C3-05 offers a first-meeting recovery at the green path before a story-specific market outing; C3-09 is a second main-story recovery opportunity and introduces the publication request without assuming a prior meeting.
+- Missing C3-05 does not block the publication request or consent decision. C3-12 can recover the first meeting and recap the publication request before the consent decision.
 - Missing C3-10 does not create a false legal approval; Meera can independently prepare clear permission wording.
-- Missing C3-12 always leaves the unconsented portrait out of public use.
+- Missing C3-12 never permits the unconsented portrait to enter public use; C3-18 still excludes it.
 - Missing any Ananya, Devika, Isha, Tara or Rohan optional scene does not create resentment or a false memory.
 - The chapter close does not list characters Candy did not meet or claim that he attended scenes he missed.
 
