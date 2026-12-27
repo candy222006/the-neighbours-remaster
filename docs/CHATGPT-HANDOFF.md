@@ -8,7 +8,9 @@
   - `docs/CHAPTER-6-EXTENDED-SCENES.md` — 10 scenes, 2,663 words.
   - `docs/CHAPTER-7-EXTENDED-SCENES.md` — 16 scenes, 3,750 words.
 - **Added in this pass:** 52 scenes and 17,444 words across the five companion files.
-- **Current rough screenplay-document count:** 61,866 words across Chapter One, Chapter Two, the first-pass Chapter Three–Seven scripts, and the five new expansion files. This is a raw document word count, not yet a clean count of unique, player-experienced dialogue; some stage directions, metadata and repeated structural notes are included.
+- **Latest added story sequences:** `docs/CHAPTER-3-SECOND-PASS-STORY-DRAFT.md` — 11 scenes / 4,366 words; `docs/CHAPTER-4-SECOND-PASS-STORY-DRAFT.md` — 12 scenes / 3,723 words. These are additional first-draft companion sequences, not consolidated or implemented.
+- **Added in this writing stretch:** 23 scenes and 8,089 words.
+- **Current rough screenplay-document count:** 69,955 words across Chapter One, Chapter Two, the first-pass Chapter Three–Seven scripts, and the five new expansion files. This is a raw document word count, not yet a clean count of unique, player-experienced dialogue; some stage directions, metadata and repeated structural notes are included.
 - **User's writing benchmark:** at least **115,200 authored story words**, using 240 words per minute × 480 minutes. This is the first-draft content target. Do not claim it is eight hours of normal-route playtime. Do not begin the consolidated route/pacing pass until the full writing benchmark has been drafted.
 - **Current rough gap:** approximately 53,334 words to the raw 115,200-word benchmark, before a later clean authored-story count.
 - **Next:** continue drafting substantial story scenes and character arcs across the campaign. Integrate companion scenes into their master chapter files only when useful; avoid premature continuity polishing. Once the first-draft benchmark is met, perform one consolidated route, pacing, continuity and accessibility pass.
