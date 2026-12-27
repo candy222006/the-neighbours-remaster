@@ -103,7 +103,7 @@ The scene map is a production sequence, not a rigid checklist. C2-02 through C2-
 
 ## Mainline expansion draft — 27 December 2026
 
-A separate screenplay-only expansion is being drafted in [`CHAPTER-2-MAINLINE-EXPANSION.md`](CHAPTER-2-MAINLINE-EXPANSION.md). It currently contains 26 new provisional mainline scene candidates (C2-15–C2-40), approximately 23,968 scene-body words across dialogue, stage directions and choice branches. The intended chapter duration remains **5–6 hours of player-facing main authored story**; this draft does not yet meet or verify that target. New scenes have not been added to runtime, and their proposed windows, presence fallbacks and resolver priority require a later schedule audit. Existing C2-01, C2-12 and C2-14 remain runtime authority.
+A separate screenplay-only expansion is being drafted in [`CHAPTER-2-MAINLINE-EXPANSION.md`](CHAPTER-2-MAINLINE-EXPANSION.md). It currently contains 26 new provisional mainline scene candidates (C2-15–C2-40), approximately 24,041 scene-body words across dialogue, stage directions and choice branches. The intended chapter duration remains **5–6 hours of player-facing main authored story**; this draft does not yet meet or verify that target. New scenes have not been added to runtime, and their proposed windows, presence fallbacks and resolver priority require a later schedule audit. Existing C2-01, C2-12 and C2-14 remain runtime authority.
 
 
 ## 3. Script
