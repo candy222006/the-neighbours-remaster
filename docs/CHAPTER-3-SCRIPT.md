@@ -94,6 +94,8 @@ The scene establishes that the town is accessible through ordinary decisions. No
 **Cast:** Meera; Candy.  
 **Thread:** The early, self-directed stage of Meera's photographic essay.
 
+If Candy saw C2-61, the small June group of photographs he saw is now part of a larger collection. Meera has kept the working note *After the rain, the day carries on* beside the contact sheets, though she has not adopted it as a title. She may remember his observation that the pictures felt like two different kinds of waiting; it remains a useful impression, not a direction he chose for her. If he missed that visit, she introduces the photographs and the question behind them from the beginning, without claiming they discussed the images earlier.
+
 Meera has prints and contact sheets spread across the table. Several show familiar neighbourhood details, but the newer photographs extend beyond the residential lane: a wet market awning, a bus shelter after rain, a row of closed shutters, a person carrying flowers seen from behind, and a patch of late sunlight on a shop floor.
 
 She is not waiting for Candy. She is working when I arrive.
