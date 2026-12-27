@@ -348,30 +348,57 @@ A few exchanges establish the atmosphere:
 The moment is warm, not chaotic. People are allowed to be present without being assigned a task.
 
 ## C5-14 — A disagreement that stays small
-**Window:** Same afternoon, optional branch within the gathering.  
+**Window:** Same afternoon, main story anchor within the gathering.  
 **Location:** Town square.  
-**Cast:** Deepa, Kavitha, Devika; Candy; include only residents whose attendance is established for the open afternoon.
+**Cast:** Deepa, Kiran; Devika may join only if her attendance is established; Candy. The scene must not require an optional earlier conversation.
 
-Two residents disagree about a suggestion made during the open afternoon: that someone should always be present at the square to answer questions. One thinks a familiar face would make the space more welcoming. The other worries that a friendly idea will quietly become a duty.
+The afternoon has been underway long enough for the residents to see how people actually use the square. A suggestion comes up that someone should always be present to answer questions. Deepa likes the idea of a familiar face. Kiran is less certain. He has seen how a practical favour can slowly become an assumed responsibility.
 
-**DEEPA:** People are more comfortable when they know someone is there.
+**DEEPA:** People are more comfortable when they know someone is there. Especially if they don't know who to ask.
 
-**KAVITHA:** And they are more comfortable when they know they can come and go without being expected to help.
+**KIRAN:** I agree about knowing who to ask. I'm not sure that means someone has to sit here every afternoon.
 
-Devika listens before speaking. She says the suggestion contains two different needs: people want to know where to ask a question, and they want the space to feel welcoming. A fixed duty roster is only one possible response, and it may be the wrong one.
+**DEEPA:** It might only be a little time.
+
+**KIRAN:** At first. Then the person who is there becomes the person everyone expects to solve whatever they notice.
+
+He is not accusing Deepa of making a rota. He understands why she wants the square to feel welcoming. She says she has seen people arrive, look around, and leave because they are unsure whether they are interrupting something. A person who happens to be there can make the space feel easier to enter.
+
+Kiran says that is true, but he wants to separate welcome from responsibility. If a visitor has a question about the arrangement, a clear notice can explain where to direct it. If someone notices a safety concern, it should be reported to the appropriate authority rather than handed to whichever neighbour happens to be sitting nearby.
+
+Deepa looks at the notice and says the wording could sound cold. Kiran replies that it does not have to. The question is whether the information helps someone without making a promise the residents cannot keep.
 
 **CHOICE**
 - Ask what people need when they have a question.  
-  **DEEPA:** A clear place to find information. Not necessarily a person waiting there.
-- Suggest a simple notice instead of a fixed duty.  
-  **DEVIKA:** That could work if it says who to contact for a specific issue and does not imply that one resident is responsible for everything.
-- Keep the square informal.  
-  **KAVITHA:** I still want people to feel welcome.  
-  **DEEPA:** They can. We just don't have to turn welcome into a shift.
+  **DEEPA:** A clear place to find information. And perhaps a friendly answer when someone is already here.  
+  **KIRAN:** Those can both happen. The second one just can't be guaranteed.
+- Suggest a simple notice with a contact route.  
+  **KIRAN:** That is useful if the route is accurate and someone has actually agreed to receive the message. We shouldn't print a person's name without asking them.  
+  **DEEPA:** And it should sound like an invitation, not a warning.
+- Suggest leaving the square informal and letting residents answer when they happen to be present.  
+  **DEEPA:** I can live with that. I wanted people to feel welcome, not watched.  
+  **KIRAN:** Then we can say the space is shared and people may ask a resident who is already there. No one is on duty.
 
-Kavitha considers the alternatives. She says she had imagined a friendly face at the square, not a permanent role. If Devika is present, she suggests that residents can be present when they happen to be there, without promising to staff the space. If Devika is not present, Deepa and Kavitha leave the wording open for a later resident review rather than quoting her or claiming her agreement.
+If Devika is present, she helps distinguish a contact route from a duty roster. She does not take ownership of the notice or become the permanent keeper of the record. If she is absent, Deepa and Kiran reach the same limited conclusion in their own words.
 
-They remove the fixed-duty suggestion from the list and keep the question open. Nobody has lost an argument; the residents have separated the need from the first solution that came to mind. If one of these residents is unavailable in the final schedule, preserve the same disagreement with the two residents actually present; do not invent an attendance state.
+Deepa considers the first version of the suggestion again. She had imagined a familiar face, not a shift. Kiran says he would also like people to feel comfortable asking questions; he simply does not want a neighbour's kindness to be mistaken for a service.
+
+They agree not to create a fixed attendance rota. The notice can explain the ordinary way to raise a question only after the residents have confirmed a real contact route. Until then, they leave the wording general rather than inventing a person or a promise.
+
+The disagreement has not produced a winner. Deepa's concern about welcome remains valid; Kiran's concern about responsibility remains valid. The residents have kept both needs visible without turning either into an obligation.
+
+Candy can ask whether they are satisfied, say that the compromise sounds less tidy than a rota, or leave them to continue the conversation.
+
+- Ask whether they are satisfied.  
+  **DEEPA:** Satisfied for today. We can notice how it works before making another decision.  
+  **KIRAN:** That's enough. We don't need to solve a future problem before it exists.
+- Say the compromise sounds less tidy than a rota.  
+  **KIRAN:** It is less tidy. It is also more honest about what people can promise.  
+  **DEEPA:** And we can still be friendly without putting it on a calendar.
+- Leave them to continue.  
+  They return to the afternoon. Deepa answers a visitor's question because she is already there; when she leaves, nobody takes her place.
+
+The event continues without a permanent host.
 
 ## C5-15 — The work behind the work
 **Window:** Same afternoon, optional.  
@@ -411,20 +438,42 @@ A resident observes that the square looks much the same as it did before. Anothe
 # ACT IV — WHAT CONTINUES
 
 ## C5-17 — The day after
-**Window:** Following morning, optional.  
-**Location:** Existing tea stall or grandparents' veranda.  
-**Cast:** Ajja, Kiran or another resident as available; Candy.
+**Window:** Following morning, main story anchor.  
+**Location:** Grandparents' veranda.  
+**Cast:** Ajja, Ajji; Candy. This is a self-contained aftermath and must not assume Candy attended the open afternoon.
 
-Ajja has heard that the open afternoon went ahead. If he attended, he mentions one detail he noticed. If he did not, he does not pretend to know what happened; he may ask Candy how it went.
+The morning after the open afternoon, the square is quiet again. There is no sign that a special event took place beyond the fact that the temporary notice has been taken down and the ordinary seating is back where people expect it. The space has not been transformed. That was never the intention.
 
-Kiran says the most useful outcome was that people identified what needs professional attention and what does not. Ajja says he liked that nobody made a speech.
+Ajja asks Candy whether he went. If Candy attended, Ajja asks what he noticed. If Candy did not, he asks whether he heard anything about it, then accepts that Candy may not know.
+
+**AJJA:** I heard people came and went. That sounds like a good afternoon.
+
+If Candy attended, he can describe a conversation, the way people used the square, or say that he mostly watched. If he did not, he can ask Ajja what he heard or simply say he had other plans.
 
 **CHOICE**
-- Mention a small moment you remember.
-- Say you liked that people could come and go.
-- Say you did not stay long.
+- Mention a small moment you remember.  
+  Ajja listens to the detail rather than asking for a summary of the whole event. If Candy describes the disagreement about having someone present, Ajja says he understands both sides: a welcoming place is useful, but a neighbour should not become an unpaid attendant.
+- Say you liked that people could come and go.  
+  **AJJA:** That is usually when a place belongs to people. They can use it without asking permission from the person who arrived first.
+- Say you did not stay long, or did not attend.  
+  **AJJA:** Then you had your own day. The square was not waiting for you.
 
-The response acknowledges Candy's actual participation only.
+Ajji joins them with tea. She asks whether anyone brought home the extra plants. If Deepa's planting outcome was established, they can mention the plants that were actually offered. If not, Ajja says he has only heard that people kept the arrangement modest. Neither claims to know a detail Candy did not witness.
+
+Candy can ask whether the residents will hold another afternoon, whether the square needs more changes, or whether the event is finished.
+
+- Ask whether there will be another afternoon.  
+  **AJJA:** Perhaps. But nobody needs to decide that because one afternoon went well.  
+  **AJJI:** If people want to do it again, they will speak about it. If not, the square will still be here.
+- Ask whether the square needs more changes.  
+  **AJJI:** We will notice if it does. There is no use moving things around just to prove we are improving them.  
+  **AJJA:** A place can be useful without looking newly arranged.
+- Ask whether the event is finished.  
+  **AJJA:** The afternoon is finished. The place is not. People will use it today for whatever they came to do.
+
+Ajja says he liked that nobody had to stay until the end to prove they cared. Ajji says she liked that the house was quiet again by evening. They are not dismissing the gathering; they are glad it did not demand to become a permanent feature of the calendar.
+
+The scene closes with Candy free to spend the day as he chooses. The open afternoon has had a consequence: residents have a clearer sense of what they can offer, what they should not promise, and what can remain ordinary. It has not created a new job, a recurring event or a permanent organiser.
 
 ## C5-18 — A thing Deepa keeps
 **Window:** Week Eight, optional.  
@@ -491,6 +540,13 @@ The residents' notes have been shortened. They keep the clear route and flexible
 The chapter ends with the shared space remaining resident-owned and imperfect. No final declaration is made that the neighbourhood has solved community life.
 
 ---
+
+## Main-story accessibility additions
+
+- C5-14 is now a main-story anchor. The responsibility discussion is self-contained and uses Deepa/Kiran as the core exchange; Devika contributes only if her presence is established. It does not require Candy to have completed C5-02, C5-03 or C5-04.
+- C5-17 is now a main-story anchor and has an explicit attended/missed path. Ajja and Ajji do not claim Candy witnessed the event or that a resident attended unless the relevant state is known.
+- The open-afternoon outcome remains modest: no fixed rota, permanent host, caretaker, repair role or recurring event is created.
+- These are screenplay-only changes. Exact runtime scene keys, attendance gates, dates and resolver priority remain for the later integration pass.
 
 ## Outcome and continuity ledger
 
