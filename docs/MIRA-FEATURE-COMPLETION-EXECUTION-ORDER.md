@@ -217,3 +217,18 @@ Record only meaningful phase transitions, decisions that change execution order,
 |---|---|---|---|
 | 27 Dec 2026 | Plan established | Feature completion is explicitly ahead of the dedicated Android optimization pass. | Begin at Phase 0, then execute phases in order. |
 | 27 Dec 2026 | Phase 0 — in progress | Confirmed PR #157 is merged and its exact-head CI passed; PR #256's exact-head Verify run #52126462129 passed. PR #256 remains open/draft for Avi's review. | Continue auditing open feature branches and dependencies before expanding the grandparents' home slice. |
+
+
+### Phase 0 audit — 27 Dec 2026, branch reconciliation
+
+A fresh comparison against the current plan baseline `c826c4c301bae658492c2b7e5fc8874bf54b4787` found these integration conditions:
+
+- **PR #256 / grandparents' expansion:** branch is exactly five commits ahead and zero behind this baseline. Exact-head Verify #52126462129 passed. It is the cleanest ready-to-review homes slice; still open/draft and awaiting Avi.
+- **Boutique / Mitra destination stack:** #186 and #188 both originate from the much older merge base `a994b1934ddb00215f08665b550e4759fbc64263` and are each 54 commits behind the current baseline while also carrying 18 and 15 commits ahead respectively. #186 currently reports not mergeable. Do not merge or blindly rebase; rebuild/port their narrowly scoped behaviour onto current main after reviewing current place/wardrobe/discovery code. #191 remains stacked on #186; #193, #195 and #198 remain stacked on #188. Their clean status against those old parent heads does not make them current-main-ready.
+- **Inventory validation #208:** two commits ahead of its old base, 21 behind the current baseline. Its change is narrowly scoped to rejecting blank/non-string inventory item IDs in interaction effects and requirements. Port as a fresh-main slice after checking the current interaction engine; do not merge the stale branch.
+- **Transaction IDs #210:** three commits ahead of its old base, 20 behind the current baseline. Its change preserves monotonic purchase/income IDs when the 100-entry ledger rolls over. Port as a fresh-main slice after checking the current economy implementation and transaction compatibility.
+- **Resident autonomy #214 / ambient integration #215:** #214 is five commits ahead and 18 behind the current baseline; its new resolver file is not present on main. #215 is stacked on #214 and changes the existing ambient-social resolver to consume co-presence groups. Keep this as one dependency chain; review schedule correctness and current ambient-social code, then port/retest together on current main. Do not merge #215 independently.
+- **Other destination PRs:** #193, #195 and #198 are individually mergeable against their recorded parent #188, not against current main. Their parent dependency must be reconciled first.
+- **Roadmap rule:** current-main freshness and exact-head verification are separate checks. A green old-branch CI run does not clear a branch that is materially behind or conflicts with current code.
+
+**Next Phase 0 actions:** inspect current-main implementations and the exact feature diffs, identify which changes are still needed, then create small fresh-main replacement slices in dependency order. Keep Avi informed in the handoff thread. Phase 0 remains open until the active branch inventory and dependency paths are reconciled; do not start duplicate feature work while this is underway.
