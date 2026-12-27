@@ -1,3 +1,7 @@
+## Premium boutique — implementation in progress (27 December 2026)
+
+A dependent premium-retail slice is being implemented on `feature/premium-boutique`. It adds a generic enterable The Premium Boutique destination with morning/afternoon/evening opening windows and a first-discovery one-period activity. Its curated complete outfits are tailored linen ₹699, evening Oxford ₹899 and heritage weave ₹1,199. Purchases reuse the existing wallet/transaction and wardrobe ownership contract; boutique catalogue IDs cannot be purchased at Mitra Garments. Outfits are not auto-equipped, are not added to consumable inventory and provide no gameplay/stat/relationship bonuses. The showroom uses text and restrained CSS presentation, with no named owner, brands or unapproved art. Exact-head CI is pending; no playthrough or Android-device test is claimed.
+
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
 PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.
