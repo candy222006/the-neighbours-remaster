@@ -6,7 +6,7 @@
 - **Finding:** the mainline already has a save-independent daily family check-in system: Amma and Nandini each send a distinct message every day through the first six weeks, with optional replies, family phone threads, notifications and direct calls. Do not duplicate those messages in scripted Chapter One scenes.
 - **Narrative change:** Monday's first-night closing narration acknowledges the incoming check-ins and makes clear Candy can reply later; the existing Friday individual calls and Sunday group video call remain optional.
 - **Files:** `src/story/chapter-1.ts`, `tests/story.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, and this handoff. No new phone feature or save-state behaviour is added.
-- **Verification:** a first CI run on the pre-correction head exposed a story-module syntax failure; the source was corrected and the branch is awaiting exact-head CI. No manual playthrough or device test is claimed.
+- **Verification:** exact-head CI run #52075640130 passed on `498efe383ce1257518f1f34d3d041ccf5bd9d2f2` (story/relationship validation, TypeScript check and production build). No manual playthrough or device test is claimed.
 - **Next story work:** continue the Chapter One and Chapter Two route/continuity audit. Chapter Two's 14 map beats are implemented, but its full branch-combination, knowledge-boundary and pacing review remains outstanding; the 5–6-hour target is not measured.
 - **Other active work:** premium boutique PR #186 remains a separate feature track under Mira's department. Grandparents' pets and ambient social systems are already merged on main. Audio PR #153 remains paused; camera/cinematic overhaul and Android packaging remain deferred.
 
