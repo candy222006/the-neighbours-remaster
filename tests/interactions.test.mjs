@@ -129,3 +129,26 @@ test('time-gated interactions fail closed when no day or period context is suppl
   }, { flags: [] }, initial);
   assert.deepEqual(periodResult, { allowed: false, reason: 'That is not available at this time.' });
 });
+
+
+test('blank inventory identifiers are rejected before they can enter or gate game state', () => {
+  const effectResult = performInteraction({
+    id: 'blank-inventory-item', kind: 'take', label: 'Take item',
+    effects: [{ inventory: { itemId: '   ', delta: 1 } }],
+    resultText: 'Taken.'
+  }, context, initial);
+  assert.equal(effectResult.ok, false);
+  assert.equal(effectResult.reason, 'This action has an invalid inventory effect.');
+  assert.equal(effectResult.state, initial);
+  assert.deepEqual(initial.inventory, {});
+
+  const requirementResult = canPerformInteraction({
+    id: 'blank-inventory-requirement', kind: 'use', label: 'Use item',
+    requirements: [{ inventory: { itemId: '', quantity: 1 } }],
+    resultText: 'Used.'
+  }, context, initial);
+  assert.deepEqual(requirementResult, {
+    allowed: false,
+    reason: 'This action has an invalid item requirement.'
+  });
+});
