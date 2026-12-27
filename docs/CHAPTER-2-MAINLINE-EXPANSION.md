@@ -1032,50 +1032,10 @@ The square was empty for a while. Nothing was missing from it.
 
 ## C2-33 — The quiet objection
 
-**Provisional window:** Friday 19 June, evening.  
-**Location:** Grandparents' veranda or another established place where the residents are actually available.  
-**Cast:** Devika and Kiran, if both are scheduled; otherwise use one self-contained version.  
-**Mainline role:** Let two reasonable concerns meet in one real disagreement: Devika wants the trial described without creating obligations; Kiran wants practical observations kept separate from technical claims.
+**Status:** Integrated into C2-21. Do not schedule as a separate encounter.
 
-Kiran has a short note beside his phone. Devika is reading a draft sentence.
+C2-21 now carries Kiran's practical concern and Devika's written wording objection in one schedule-compatible scene. Preserve the distinction between an observation about the route, a technical safety assessment, and a sentence that could imply an unaccepted resident duty. Devika is not physically present in C2-21; do not add face-to-face dialogue or imply that both residents attended.
 
-**KIRAN:** I don't think we should call the route clear until people have used it with the bench occupied.
-
-**DEVIKA:** I agree we shouldn't call it proven. But if the notice says nothing about the route, people won't know what the trial is trying to protect.
-
-Kiran explains that the path looks wide when the bench is empty. When someone sits at the end, the usable space changes. He is not saying the arrangement is unsafe. He is saying a drawing cannot establish the practical clearance.
-
-Devika says the wording should make that uncertainty visible. She does not want the residents to read a temporary proposal as a rule they are now responsible for enforcing.
-
-**DEVIKA:** We can tell people what we're testing without telling them they have accepted a duty.
-
-Kiran agrees with the distinction, but he worries that a notice full of qualifications will be too vague to help anyone.
-
-**KIRAN:** If the route needs to stay clear, say that. Just don't write it as if every resident has become its caretaker.
-
-The disagreement is not about whether the trial should happen. It is about how to describe it without overstating what the residents know or what they have promised.
-
-**CHOICE**
-
-- **Keep the route as the trial's practical focus, but call the result untested.**  
-  Kiran agrees. The residents can observe whether people pass comfortably without claiming the question is settled.
-
-- **Make the voluntary nature of the arrangement more visible.**  
-  Devika agrees, provided the wording still tells people what is being tested. A boundary should clarify the plan, not hide it.
-
-- **Separate the layout question from any technical concern.**  
-  Both agree. The residents can observe movement around the bench; a concern about paving or safety needs its own report and appropriate assessment.
-
-- **Say the notice should wait until the residents have tried the arrangement.**  
-  Devika says the notice can explain that the trial is beginning, but it should not describe an outcome in advance. Kiran agrees that the distinction matters.
-
-Devika crosses out the phrase *residents will maintain the route*. Kiran suggests *keep the marked route clear during the trial*. They leave the wording provisional until Isha checks that it is readable.
-
-Neither character gets everything they wanted. The notice will be more direct than Devika first imagined and more limited than Kiran first preferred. Both accept the result because it describes the actual agreement rather than an ideal version of it.
-
-If only one resident is present, the other person's concern appears as a note already shared in the draft, not as a fabricated conversation. The scene must not claim both attended or agreed in person.
-
-The note stays on the table. The trial can move forward with its limits visible, and the disagreement has not turned either resident into the problem.
 
 
 ## C2-34 — A sketch with two honest limits
