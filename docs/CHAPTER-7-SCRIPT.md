@@ -86,13 +86,25 @@ The house continues around the conversation. Ajji returns to the shelf. Ajja fol
 
 
 ## C7-02 — Ananya's next brief
+
 **Window:** Thursday evening, 4 February 2027; main story anchor.  
 **Location:** Ananya's home.  
-**Cast:** Ananya; Candy.
+**Cast:** Ananya; Candy. Household members only where naturally available.  
+**Thread:** Ananya carries a better way of working into a new brief, without pretending every earlier project had a perfect result.
 
-Ananya has finished the client work that began in Chapter Three or Four only if the relevant outcome was established. If it was not, the conversation starts with the project still in progress or with a different current assignment. The scene never assumes a client approved a design without evidence.
+If the room project from Chapter Three or Four was completed and put into use, Ananya mentions that the family has been using it. The furniture is not arranged exactly as the final drawing proposed. One chair has been moved. A small surface has acquired objects that were never part of the brief.
 
-She says she has begun asking clearer questions before agreeing to a project. It saves time later, even if it makes the first conversation less comfortable.
+**ANANYA:** The room is working.
+
+**CANDY:** It looks different from the plan.
+
+**ANANYA:** It should. People have been using it.
+
+She explains that one feature was useful, another was ignored, and the fold-away surface was used more often than expected—but only after they moved it to a place that was easier to reach. The client accepted a practical version rather than the most elegant drawing. Ananya is pleased, but she does not present the result as a perfect success.
+
+If the earlier room project was not completed or its outcome is unknown, the scene does not invent a handover or client approval. Ananya speaks about the questions she now asks before accepting a new brief.
+
+She has a new brief on the table, but she has not accepted it yet. She is writing down the questions she wants answered before she gives a fee or a date. One asks who will use the space most often. Another asks what the client is willing to change if the first idea does not work.
 
 **ANANYA:** I used to think being flexible meant saying yes and solving the details afterwards.
 
@@ -100,30 +112,25 @@ She says she has begun asking clearer questions before agreeing to a project. It
 
 **ANANYA:** Now I think flexibility is easier when people know what they are agreeing to.
 
-She also mentions that family plans have become less formal. They decide what they can do, then leave the rest open.
+She says the questions can make her sound less accommodating at the beginning, but they save both sides from pretending that every request can fit.
 
 **CHOICE**
-- Ask whether she enjoys working that way.  
-  **ANANYA:** I do. It gives me more room to do the work properly.
-- Ask whether she still takes difficult briefs.  
-  **ANANYA:** Of course. I just ask what makes them difficult first.
-- Say it sounds like a good balance.  
-  **ANANYA:** Some weeks. Other weeks I am still learning.
-
-Ananya's life continues beyond the conversation.
-
-Ananya has a new brief on the table, but she has not accepted it yet. She is writing down the questions she wants answered before she gives a fee or a date. One asks who will use the space most often. Another asks what the client is willing to change if the first idea does not work. She says the questions can make her sound less accommodating at the beginning, but they save both sides from pretending that every request can fit.
-
-Candy can ask whether clients ever dislike the questions, whether she misses saying yes immediately, or whether she has become stricter.
-
-- Ask whether clients ever dislike the questions.  
+- **Ask whether clients ever dislike the questions.**  
   **ANANYA:** Sometimes. Usually they come back with better information. If someone wants me to promise before they explain the work, I need to know why.
-- Ask whether she misses saying yes immediately.  
+- **Ask whether she misses saying yes immediately.**  
   **ANANYA:** I miss how easy it felt. I don't miss discovering the hidden problem three weeks later.
-- Ask whether she has become stricter.  
+- **Ask whether she has become stricter.**  
   **ANANYA:** Clearer, I hope. I still want to be flexible. I just want the flexibility to be real.
+- **Ask what she learned from the room, if that outcome is established.**  
+  **ANANYA:** We learned which things were convenient in theory and annoying every day. I would ask the second user to try the layout earlier.
 
 She puts the notes beside the brief and leaves it there until she has the answers. The scene does not assume the client accepts or rejects her proposal. Ananya has made a better first decision: she knows what she needs to know before committing.
+
+Her life continues beyond the conversation. She has a home, family and work that do not stop when Candy leaves.
+
+**Continuity:** Only reference the completed room outcome if the relevant earlier project was actually completed. Do not claim a client approved or used a design without supporting state.
+
+
 
 ## C7-03 — Meera keeps a few photographs
 
@@ -194,42 +201,43 @@ She laughs at herself. She says the point is not to become good quickly; she wan
 The scene does not reveal private professional information.
 
 ## C7-05 — A different project for Isha
+
 **Window:** Saturday morning, 20 February 2027; main story anchor.  
 **Location:** Shetty home.  
-**Cast:** Isha; Candy.
+**Cast:** Isha; Candy.  
+**Thread:** Isha carries the lessons of a finished piece into a new idea without repeating the same assignment.
 
-Isha is looking at a new brief or deciding what kind of work she wants to pursue next. The scene should follow the actual outcome of her earlier design arc. If the prior assignment was completed, she can reflect on what she learned. If it remains unfinished, she can talk about what is still difficult.
+If Isha's earlier design project was completed, she has kept one early proof beside the final version. She can see what she was trying to do and why the first attempt did not work. The final piece is being used by the people it was made for. The feedback has been practical rather than dramatic: someone found the information more quickly; someone else still preferred the original colour.
+
+If the earlier assignment remains unfinished, she talks about the part she is still testing and does not pretend the final piece exists.
 
 **ISHA:** I think I am getting better at knowing when feedback is useful and when it is just somebody describing their taste.
+
+She is looking at a new brief or deciding what kind of work she wants to pursue next. She has written down two possible directions, but neither has become a finished concept. One is visually strong but would take more explanation. The other is easier to understand but feels too close to work she has already done.
+
+**ISHA:** I don't want to choose the easy one just because I know how to make it look finished.
 
 She says she wants to try a project where she has more control over the initial idea, but she is not sure whether she is ready to defend every choice.
 
 **CHOICE**
-- Ask what she would like to make.  
-  She explains the idea in broad terms without needing Candy to approve it.
-- Ask whether she wants more feedback or more independence.  
-  **ISHA:** Both. At different stages.
-- Tell her she should trust her instincts.  
-  **ISHA:** I do. I also want to test them.
+- **Ask what she would like to make.**  
+  She explains the purpose and the kind of response she hopes the viewer will have. She keeps the exact subject undecided until she has tested the idea.
+- **Ask whether she wants more feedback or more independence.**  
+  **ISHA:** Both. At different stages. I want feedback on the question and independence over the final visual solution.
+- **Tell her she should trust her instincts.**  
+  **ISHA:** I do. I also want to test them. An instinct is a starting point, not proof that a design works.
+- **Ask what she learned from the earlier proof, if that project is complete.**  
+  **ISHA:** Test it with the actual reader earlier. And stop assuming that people will read in the order I designed.
 
-Isha keeps the next step open.
-
-Isha opens a blank page beside the brief. She has written down two possible directions, but neither has become a finished concept. One is visually strong but would take more explanation. The other is easier to understand but feels too close to work she has already done.
-
-**ISHA:** I don't want to choose the easy one just because I know how to make it look finished.
-
-She asks Candy to listen while she explains the difference. She is not asking him to choose the project. She wants to hear whether she can describe the idea without hiding behind the visual details.
-
-**CHOICE DETAIL**
-- If Candy asks what she would like to make, she describes the purpose and the kind of response she hopes the viewer will have. She keeps the exact subject undecided until she has tested the idea.
-- If Candy asks whether she wants feedback or independence, she says she wants feedback on the question and independence over the final visual solution.
-- If Candy tells her to trust her instincts, she says she does, but an instinct is a starting point rather than evidence that a design works.
-
-She writes one small test beside each idea. The test is something she can do herself before asking anyone else to review it. She does not promise to finish the project this week.
+She writes one small test beside each idea. It is something she can do herself before asking anyone else to review it. She does not promise to finish the project this week.
 
 **ISHA:** I think I want to make something before I explain what it is. Otherwise I'll spend the whole time defending an idea that hasn't met the page yet.
 
-She saves the notes and closes the brief. The next project has begun, but it remains hers to shape.
+She saves the notes and closes the brief. The next project has begun, but it remains hers to shape. Candy has listened; he has not become her creative director.
+
+**Continuity:** The completed-proof branch is used only if the prior design outcome exists. Isha remains the author of her work, and this scene creates no romance or approval flag.
+
+
 
 ## C7-06 — Kabir has moved on
 **Window:** Saturday afternoon, 20 February 2027; optional.  
@@ -263,75 +271,89 @@ The scene treats changing interests as normal.
 # ACT II — PEOPLE KEEP MOVING
 
 ## C7-07 — Rohan's evening is already full
+
 **Window:** Tuesday evening, 23 February 2027; main story anchor.  
 **Location:** Nayak home.  
-**Cast:** Rohan; Candy.
+**Cast:** Rohan; Candy.  
+**Thread:** Rohan enjoys company but no longer treats every free evening as something he must organise.
 
-Rohan is making plans with college friends. He and Candy had loosely talked about playing a game sometime that week, but Rohan has not forgotten; he simply has another commitment.
+Rohan is playing something on his own when Candy arrives. His phone lights up with a message asking whether there will be a game night this week. He reads it and does not reply immediately.
+
+**CANDY:** Not organising one?
+
+**ROHAN:** Not this week.
+
+He explains that he likes having people over, but he does not want every free evening to become a plan he has to maintain. He has started telling people when he is available instead of chasing replies and trying to find a date that works for everyone.
+
+He and Candy had loosely talked about playing a game sometime that week. Rohan has not forgotten; he simply has another commitment tonight.
 
 **ROHAN:** I can do tomorrow, if you're free. Tonight is already gone.
 
 He says it casually, without guilt or apology. He expects Candy to have plans too.
 
 **CHOICE**
-- Accept tomorrow if it works.
-- Suggest another day.
-- Say you'll catch up another time.
+- **Accept tomorrow if it works.**  
+  **CANDY:** Tomorrow could work.  
+  **ROHAN:** Good. We'll check in then. No need to make a whole event out of it.
+- **Suggest another day.**  
+  **CANDY:** Maybe later in the week.  
+  **ROHAN:** Sure. Send me a message when you know. I'll do the same.
+- **Say you'll catch up another time.**  
+  **CANDY:** Not today. I've got something else in mind.  
+  **ROHAN:** All right. Have a good evening.
 
-Rohan's response is warm in every case. Friendship does not require permanent availability.
+If Candy asks whether Rohan misses the gatherings, he says sometimes he does. He likes playing with people; he does not miss chasing replies. If Candy asks whether he still wants to make time for their game, Rohan says obviously, but he does not need to prove it by cancelling something else.
 
-Rohan checks the message thread with his college friends, then puts the phone down. He says the plan is not particularly important; it is simply the evening they all happened to be free. He does not want Candy to read the change as a test of how close they are.
+If Candy offers to organise the next one, Rohan says maybe, but asks him not to volunteer because he thinks Rohan needs rescuing. Rohan can ask for help when he wants it.
 
-**ROHAN:** If we play tomorrow, good. If not, we'll find another evening. I don't want to turn a game into attendance.
+If they play now, it is one short round. There may be a close finish, a mistake or a small disagreement about a rule. They agree on a rematch only if both want one. Rohan has to stop when he said he would.
 
-Candy can ask what he is playing with his friends, ask whether he still wants to make time for their game, or suggest leaving it open.
+The conversation is not a friendship milestone with a hidden score. It is a small example of two people who can enjoy each other's company without requiring constant access.
 
-- Ask what he is playing with his friends.  
-  Rohan describes the game briefly, then admits that the group spends almost as much time deciding what to play as actually playing.
-- Ask whether he still wants to make time for their game.  
-  **ROHAN:** Obviously. I just don't need to prove it by cancelling something else.
-- Suggest leaving it open.  
-  **ROHAN:** Works for me. Send me a message when you feel like it. I'll do the same.
+**Continuity:** Rohan's availability is not a test of friendship. No permanent game-night schedule or hosting duty is created.
 
-He returns to his plans. The conversation is not a friendship milestone with a hidden score. It is a small example of two people who can enjoy each other's company without requiring constant access.
+
 
 ## C7-08 — Tara owns the arrangement
+
 **Window:** Wednesday afternoon, 24 February 2027; main story anchor.  
 **Location:** Nayak home.  
-**Cast:** Tara; Candy.
+**Cast:** Tara; Candy.  
+**Thread:** Tara is willing to contribute more, but wants to understand the role before she accepts it.
 
-Tara has a new arrangement or rehearsal decision with her music group. She has learned to explain her reasoning before becoming frustrated that people do not immediately agree.
+Tara is reviewing a message from her music group. One member has a new schedule. Another wants to try a different arrangement. Tara has been asked whether she can take on a larger role.
+
+She is considering it, but she does not want to say yes before understanding what the role involves.
+
+**TARA:** I want to do more. I don't want to become the person who has to do everything.
+
+She explains that she has become more comfortable speaking up during rehearsals. She has also learned that a group can depend too heavily on the person who is most willing to organise.
+
+She plays two versions of a short section for Candy. One keeps her original transition. The other uses a change suggested by another member. The difference is subtle until the full sequence reaches the next section.
 
 **TARA:** I still think my version works better. I just know how to explain why now.
 
-She admits another member has suggested a change that improves one section, even though Tara did not like hearing it at first.
+She admits another member's suggestion improves one part, even though she did not like hearing it at first. She had heard it as a judgement on the whole arrangement rather than a comment on one transition.
 
 **CHOICE**
-- Ask what changed her mind.  
-  **TARA:** I listened to the whole thing instead of reacting to the first ten seconds.
-- Ask whether she kept her original idea anywhere.  
-  **TARA:** Yes. We are trying both.
-- Tell her it sounds like progress.  
-  **TARA:** It is. Don't make me say that twice.
+- **Ask what she wants to contribute.**  
+  **TARA:** I want to shape the music. I can help with planning, but I don't want planning to replace the reason I joined.
+- **Ask whether she will accept the larger role.**  
+  **TARA:** I'll ask what it actually means first. I don't want to agree to a title and discover it means doing everyone's work.
+- **Ask what changed her mind about the arrangement.**  
+  **TARA:** I listened to the whole thing instead of reacting to the first ten seconds. The second version gets us to the next section without making the next person rush.
+- **Ask whether she kept her original idea.**  
+  **TARA:** Yes. We're trying both. I don't need to throw one away before we've played them properly.
 
-The scene remains about creative collaboration and friendship.
-
-Tara plays the two versions for Candy. The first keeps her original transition. The second uses the change suggested by another member of the group. The difference is subtle until the full sequence reaches the next section.
-
-**TARA:** I still like mine. But this one gets us there without making the next person rush.
-
-She says she had wanted the group to accept her first version because she had spent time arranging it. When another member suggested a change, she heard it as a judgement on the work rather than a comment on one transition. She has since listened to the entire sequence and understands why the suggestion helps.
-
-**CHOICE DETAIL**
-- If Candy asks what changed her mind, Tara explains the practical effect of hearing the full arrangement rather than isolating the first few seconds.
-- If he asks whether she kept her original idea, she says the group can keep both versions for now and decide after a complete run.
-- If he tells her it sounds like progress, she accepts the compliment, then reminds him that she is still allowed to disagree with the next suggestion.
-
-She sends the group both recordings with a short note explaining what each version does. She does not label one as correct. The group will try them in rehearsal and make the decision together.
+She writes a message asking the group for a clearer description of the larger role. She sends both recordings with a short note explaining what each version does. She does not label one as correct. The group will try them in rehearsal and make the decision together.
 
 **TARA:** I want people to hear what I'm hearing. I don't need them to agree before they have listened.
 
 She puts the phone away and asks Candy whether he wants tea. The arrangement can wait until the next rehearsal; the friendship does not need to be converted into another work session.
+
+**Continuity:** Tara's role remains undecided until she receives a clear description and chooses. No promotion, permanent organising duty or romance progression is created. Isha is not required to be present; Tara owns this decision with her group.
+
+
 
 ## C7-09 — Deepa keeps her own plants
 **Window:** Thursday morning, 4 March 2027; main story anchor.  
