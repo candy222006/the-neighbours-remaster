@@ -969,3 +969,11 @@
 .daily-ambient-social p{margin:0;white-space:pre-line;color:#e5dcc9;font:13px/1.65 Georgia,serif}
 .daily-ambient-social button,.market-ambient-social button{justify-self:start;border:1px solid #d9c08a66;background:#d9c08a12;color:#f0dfbb;padding:8px 12px;font:700 9px/1.2 Arial,sans-serif;letter-spacing:.12em;cursor:pointer}
 .daily-ambient-social button:hover,.market-ambient-social button:hover{background:#d9c08a25}
+
+
+/* Household pets: small, readable scene markers until approved pet illustrations are available. */
+.home-room-pets{position:absolute;inset:0;z-index:2;pointer-events:none}
+.home-room-pet{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;display:flex;align-items:center;gap:6px;max-width:42%;padding:8px 11px;border:1px solid #f2e0bd;background:#26352deF;box-shadow:0 5px 16px #0006;color:#fff0d4;font:700 11px/1.2 system-ui,sans-serif;white-space:nowrap;cursor:pointer}
+.home-room-pet:hover,.home-room-pet:focus-visible,.home-room-pet.is-selected{border-color:#f2d1a0;background:#59462fef;outline:2px solid #f2d1a055;outline-offset:2px}
+.home-room-pet:focus-visible{z-index:3}
+@media(max-width:540px){.home-room-pet{max-width:48%;padding:7px 8px;font-size:10px}}
