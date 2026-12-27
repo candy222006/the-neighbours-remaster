@@ -1,5 +1,16 @@
 # Chapter Four — Eighth-Pass Story Draft: The House Between Visits
 
+## Integration status
+
+- C4-W01 is integrated into C4-06 (kitchen arrangement and the extra cup).
+- C4-W02 is integrated into C4-09 (Nandini and Ajja's differing subjective memory).
+- C4-W03 is integrated as a conditional first-stretch branch in C4-07; Ajja joins only if the scene explicitly establishes his choice.
+- C4-W04 is integrated into C4-08's quiet afternoon.
+- C4-W05 is integrated into C4-17 and C4-18's separate departures and after-visit close.
+
+These are source material, not additional scene triggers.
+
+
 **Status:** Additional first-draft screenplay material. Optional, provisional, not locked canon and not implemented.  
 **Campaign window:** August–September 2026.  
 **Perspective:** First-person Candy POV.  
