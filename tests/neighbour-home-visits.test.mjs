@@ -368,7 +368,7 @@ test('authored grandparents home inspection records survive the general save fla
   assert.ok(retained.includes('older-flag:499'));
   assert.ok(retained.includes('home-inspected:living-room:family-photograph'));
   assert.ok(retained.includes('home-inspected:garden:tulsi-plant'));
-  assert.ok(retained.includes('home-inspected:kitchen:water-jug'));
+  assert.ok(retained.includes('home-inspected:kitchen:kettle'));
   assert.ok(!retained.includes('home-inspected:unknown-room:unknown-hotspot'));
 });
 
