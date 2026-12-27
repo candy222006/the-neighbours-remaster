@@ -734,3 +734,8 @@ A save-data audit found two resilience gaps. Restored completed-action keys were
 Visit numbering previously used the count of retained visit-history flags. Because save normalization keeps a bounded recent flag list, older rows can eventually be trimmed and the count can fall, producing repeated visit numbers. Added a helper that derives the next number from the highest valid numeric suffix retained for that household; unrelated households and malformed suffixes are ignored. Added regression tests for tampered action history and sparse/trimmed visit histories.
 
 Latest #267 head: `9a51e5040a633443b0114c2ac5e5e90d58b8dfbc` (30 commits ahead/0 behind #256, seven files, open/draft/mergeable). Changes are committed and source-wiring checks were performed; authored tests have not been executed. No CI, local build, manual playthrough, Android-device test or merge claimed.
+
+
+### Verification refresh — #267 exact dependency count
+
+Post-commit compare against #256's branch reports #267 at 31 commits ahead and 0 behind (the prior 30-ahead figure in the preceding note was stale by one commit after the final numeric-regex correction). Exact feature head remains `9a51e5040a633443b0114c2ac5e5e90d58b8dfbc`; seven changed files; draft/open/mergeable; no Avi review. No tests/build/CI/manual/device validation or merge claimed.
