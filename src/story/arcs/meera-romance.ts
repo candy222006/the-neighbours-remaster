@@ -70,3 +70,62 @@ export function getMeeraRomanceEvent(
     ]
   };
 }
+
+/**
+ * The adult intimate scene is a separate, explicit opt-in encounter. It is
+ * never inferred from chemistry or affection alone: the player must first
+ * choose mutual interest, then choose intimacy in this scene.
+ */
+export function getMeeraIntimateEvent(
+  day: WorldDay,
+  period: WorldPeriod,
+  locationId: string,
+  flags: string[],
+  stats: RelationshipStats,
+  week = 1
+): CharacterArcEvent | null {
+  if (
+    week < 5 ||
+    !has(flags, 'meera-romance-first-step-complete') ||
+    !has(flags, 'meera-romance-mutual-interest') ||
+    has(flags, 'meera-romance-intimate-evening-complete') ||
+    locationId !== 'meera-home' ||
+    period !== 'EVENING' ||
+    !availableDays.includes(day) ||
+    stats.trust < 2 ||
+    stats.chemistry < 3 ||
+    stats.affection < 1
+  ) return null;
+
+  return {
+    id: 'meera-romance-intimate-evening',
+    character: 'meera',
+    speaker: 'Meera',
+    title: 'A night we choose',
+    locationId: 'meera-home',
+    completeFlag: 'meera-romance-intimate-evening-complete',
+    text: 'Rain taps softly against the balcony rail. Meera has put the finished prints away; tonight there is no client brief, no camera between us, no reason to pretend we have not been thinking about that conversation. She sits close enough that our shoulders touch, then turns to face me. “I want to be close to you,” she says. “But I want us to say what we mean, not let the moment decide for us.” Her hand rests open on the cushion between us. “If you want to stay, tell me what you are comfortable with. If you want to stop at a kiss, that is enough too.”',
+    choices: [
+      {
+        label: 'Tell her you want to be intimate tonight, and that you both can check in as you go.',
+        response: '“I want that too,” Meera says, and waits until I say it again before she kisses me. The second kiss is slower, deeper. Her fingers slip beneath my shirt, warm against my back; when she pauses, I pull her closer and she smiles against my mouth. We take our time undressing each other, stopping for small questions and quieter yeses. She guides my hands over her waist and up her bare back, then draws them to her breasts; I touch her gently, learning what makes her breath catch and what makes her laugh. She kisses along my jaw and throat while I hold her close, and the room grows quieter around us. Later, in her bedroom, we keep talking between kisses. She tells me what she wants; I tell her what I want. We explore each other with the same patience we promised, hands and mouths finding their way without either of us having to guess. When pleasure finally overtakes the careful conversation, it is because we have both chosen it, again and again. Afterwards she settles against my chest, one hand resting over my heart. “Still good?” she asks. I kiss her hair and tell her yes. She smiles, pulls the sheet around us, and stays close.',
+        effects: [{
+          character: 'meera',
+          changes: { affection: 1, trust: 1, chemistry: 1 },
+          memory: 'Candy and Meera chose a consensual intimate evening together, communicating clearly and checking in with one another.',
+          flag: 'meera-romance-intimacy-consensual'
+        }]
+      },
+      {
+        label: 'Tell her you want to stay close tonight, but stop at kissing.',
+        response: '“Then that is what we will do,” Meera says. She leans in and kisses me without trying to turn it into a negotiation. We stay together on the sofa, trading slow kisses and talking until the rain eases. When I get ready to leave, she walks me to the door and squeezes my hand. Nothing has been taken away by waiting. If anything, the trust between us feels easier to carry.',
+        effects: [{
+          character: 'meera',
+          changes: { affection: 1, trust: 1 },
+          memory: 'Candy and Meera chose a close, affectionate evening and agreed to stop at kissing.',
+          flag: 'meera-romance-intimacy-deferred'
+        }]
+      }
+    ]
+  };
+}
