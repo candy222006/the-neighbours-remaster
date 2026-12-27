@@ -119,6 +119,45 @@ test('the youth group recalls a previous shared topic only when every participan
   assert.doesNotMatch(withoutSharedKnowledge.text, /I tried the title spacing you suggested/);
 });
 
+test('market, grandparents and square groups recall only their own shared topics', async () => {
+  const social = await loadModuleGraph('src/world/ambient-social.ts');
+  const cases = [
+    {
+      previous: ['MONDAY', 'MORNING', 'market', [], 0],
+      current: ['TUESDAY', 'MORNING', 'market', [], 1],
+      expected: /early delivery helped again/
+    },
+    {
+      previous: ['MONDAY', 'MORNING', 'home', [], 0],
+      current: ['MONDAY', 'EVENING', 'home', [], 0],
+      expected: /shelter roof held through the rain/
+    },
+    {
+      previous: ['SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete', 'c2-shared-space-2-complete'], 26],
+      current: ['SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete', 'c2-shared-space-2-complete'], 33],
+      expected: /I kept that photograph of everyone cheering/
+    }
+  ];
+  for (const scenario of cases) {
+    const previous = social.resolveAmbientSocialConversation(...scenario.previous);
+    assert.ok(previous);
+    const memory = {
+      id: previous.id,
+      groupId: previous.groupId,
+      dayIndex: previous.dayIndex,
+      period: previous.period,
+      locationId: previous.locationId,
+      participantIds: [...previous.participantIds],
+      topicId: previous.topicId,
+      visibility: 'participants',
+      knownBy: [...previous.participantIds]
+    };
+    const current = social.resolveAmbientSocialConversation(...scenario.current, { version: 1, records: [memory] });
+    assert.ok(current);
+    assert.match(current.text, scenario.expected);
+  }
+});
+
 test('the save layer records each eligible group event once per world window and migrates v8/v9 slots', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /version: 10/);
