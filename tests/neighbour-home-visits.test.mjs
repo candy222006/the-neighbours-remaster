@@ -342,3 +342,24 @@ test('neighbour visit numbering never overflows JavaScript safe integers', () =>
   assert.equal(malformed.ok, true);
   assert.equal(malformed.state.visitNumber, 1);
 });
+
+
+test('authored grandparents home inspection records survive the general save flag cap', async () => {
+  const homeRooms = await import(homeRoomsUrl);
+  const capped = Array.from({ length: 500 }, (_, index) => 'older-flag:' + index);
+  const raw = [
+    ...capped,
+    'home-inspected:living-room:family-photograph',
+    'home-inspected:garden:tulsi-plant',
+    'home-inspected:unknown-room:unknown-hotspot',
+    'home-inspected:kitchen:water-jug'
+  ];
+  const retained = homeRooms.retainHomeInspectionFlags(raw, raw.slice(0, 500));
+  assert.equal(retained.length, 503);
+  assert.ok(retained.includes('older-flag:0'));
+  assert.ok(retained.includes('older-flag:499'));
+  assert.ok(retained.includes('home-inspected:living-room:family-photograph'));
+  assert.ok(retained.includes('home-inspected:garden:tulsi-plant'));
+  assert.ok(retained.includes('home-inspected:kitchen:water-jug'));
+  assert.ok(!retained.includes('home-inspected:unknown-room:unknown-hotspot'));
+});
