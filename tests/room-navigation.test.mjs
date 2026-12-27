@@ -84,6 +84,23 @@ test('all authored home room graphs have valid connections, reachability and hot
   assert.deepEqual(neighbours.validateNeighbourHomes(), []);
 });
 
+test('the six principal-house directory stays aligned with all authored home registries', () => {
+  assert.deepEqual(neighbours.validatePrincipalHouses(), []);
+  assert.deepEqual(
+    neighbours.PRINCIPAL_HOUSES.map(house => house.id),
+    ['grandparents-home', 'ananya-home', 'devika-home', 'meera-home', 'shetty-home', 'nayak-home']
+  );
+
+  for (const house of neighbours.PRINCIPAL_HOUSES) {
+    assert.ok(house.residentIds.length > 0, house.id + ' must list its residents');
+    if (house.interior.source === 'neighbour-homes') {
+      const home = neighbours.getNeighbourHome(house.interior.homeId);
+      assert.ok(home, house.id + ' must resolve to its authored interior');
+      assert.equal(home.householdId, house.householdId, house.id + ' must use the matching household schedule key');
+    }
+  }
+});
+
 test('expanded grandparents graph exposes the new dining and garden connections', () => {
   assert.deepEqual(
     navigation.getRoomNavigationOptions({ kind: 'grandparents', currentRoomId: 'kitchen' }).map(option => option.roomId),
