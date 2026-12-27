@@ -606,3 +606,11 @@ Created `docs/CAMPAIGN-ROUTE-INVENTORY.md` to keep the chapter metrics and their
 - Updated C3-02 with a conditional callback: if C2-61 was experienced, Meera retains the working note and may remember Candy's observation; if missed, she introduces the project without inventing shared knowledge.
 - C2-61 adds 1,272 scene-body words. The approximate Chapter Two designated mainline inventory is now 49,453 words across 39 units; the previous 22,593 shortest explicit-choice estimate is stale until route parsing includes the new conditional scene.
 - Updated the Chapter Two route/knowledge matrix, full campaign route inventory and long-form campaign record. Runtime implementation is not changed; the later integration must reconcile the new Meera-home anchor with the older optional C2-05 event in the same Wednesday-evening availability.
+
+
+## Ananya client-room cross-chapter bridge — C2-51 to C3-03 — 28 December 2026
+
+- Clarified C2-51's ending: Ananya will observe the room during its busier period before recommending a layout; the sample cards are only one part of an incomplete brief.
+- C3-03 now explicitly continues the same client-room project. The client's initial request for a quieter room becomes a more specific flexible-room brief after Ananya observes actual use and hears from another household member.
+- If Candy saw C2-51, the sample-card conversation is a shared memory; if missed, C3-03 introduces the brief without inventing prior discussion. C3-11 and C3-17 continue the project through the client decision and handoff.
+- This is deliberately separate from Ananya's shared-square layout work in C2-19/C2-46. No new client identity, location, system or choice is created.
