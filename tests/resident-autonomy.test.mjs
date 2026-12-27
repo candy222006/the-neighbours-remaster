@@ -48,15 +48,15 @@ test('co-presence respects discovery flags and excludes busy residents', async (
   assert.equal(discovered.groups.some(group => group.residentIds.includes('ajja') && group.residentIds.includes('ajji')), true);
 });
 
-test('the Saturday square opportunity includes the three available residents only after their shared-space gates', async () => {
+test('co-presence remains a schedule fact while story eligibility stays outside this resolver', async () => {
   const autonomy = await loadModuleGraph('src/world/resident-autonomy.ts');
   const flags = ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete', 'c2-shared-space-2-complete'];
   const window = autonomy.resolveResidentCoPresence('SATURDAY', 'AFTERNOON', flags, 26);
   const square = window.groups.find(group => group.locationId === 'square');
   assert.ok(square);
   assert.deepEqual(square.residentIds, ['ananya', 'devika', 'meera']);
-  const beforeGate = autonomy.resolveResidentCoPresence('SATURDAY', 'AFTERNOON', flags.filter(flag => flag !== 'c2-shared-space-2-complete'), 26);
-  assert.equal(beforeGate.groups.some(group => group.locationId === 'square' && group.residentIds.includes('ananya')), false);
+  const beforeStoryGate = autonomy.resolveResidentCoPresence('SATURDAY', 'AFTERNOON', flags.filter(flag => flag !== 'c2-shared-space-2-complete'), 26);
+  assert.deepEqual(beforeStoryGate.groups.find(group => group.locationId === 'square')?.residentIds, ['ananya', 'devika', 'meera']);
 });
 
 test('the resolver exposes ambiguous schedule placements instead of placing a resident in two groups', async () => {
