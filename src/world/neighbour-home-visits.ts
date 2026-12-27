@@ -39,13 +39,16 @@ export function beginNeighbourHomeVisit(
   if (!room) return { ok: false, state: null, reason: 'unknown-room' };
   if (!canEnterNeighbourRoom(room, access)) return { ok: false, state: null, reason: 'room-locked' };
 
+  const safePreviousVisitNumber = Number.isSafeInteger(previousVisitNumber) && previousVisitNumber >= 0
+    ? Math.min(previousVisitNumber, Number.MAX_SAFE_INTEGER - 1)
+    : 0;
   return {
     ok: true,
     state: {
       homeId,
       roomId: room.id,
       dayIndex,
-      visitNumber: previousVisitNumber + 1,
+      visitNumber: safePreviousVisitNumber + 1,
       completedActions: []
     }
   };
@@ -193,7 +196,8 @@ export function getNextNeighbourHomeVisitNumber(
   previousNumber = 0
 ): number {
   const savedHighWater = Number.isSafeInteger(previousNumber) && previousNumber >= 0 ? previousNumber : 0;
-  return Math.max(savedHighWater, getHighestNeighbourHomeVisitNumber(flags, homeId)) + 1;
+  const highestKnownNumber = Math.max(savedHighWater, getHighestNeighbourHomeVisitNumber(flags, homeId));
+  return Math.min(highestKnownNumber, Number.MAX_SAFE_INTEGER - 1) + 1;
 }
 
 
