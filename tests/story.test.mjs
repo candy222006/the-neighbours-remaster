@@ -1956,7 +1956,7 @@ test('active neighbour-home visits survive save-slot reloads without bypassing r
   assert.match(main, /restoreNeighbourHomeVisitSnapshot\(candidate\.activeNeighbourVisit, restoredWorld\.dayIndex/);
   assert.match(main, /activeHomeLocation === restoredWorld\.locationId/);
   assert.match(main, /if \(activeNeighbourVisit\) \{\s*renderHomeExploration\(\);\s*\$\('#home-exploration-modal'\)\.hidden = false;/);
-  assert.match(main, /activeNeighbourVisit = \{ \.\.\.activeNeighbourVisit, dayIndex: state\.world\.dayIndex, completedActions: \[\] \}/);
+  assert.match(main, /activeNeighbourVisit = synchronizeNeighbourHomeVisitDay\(activeNeighbourVisit, state\.world\.dayIndex\)/);
   assert.match(visits, /canEnterNeighbourRoom\(room, access\)/);
 });
 
@@ -1970,9 +1970,12 @@ test('entering a neighbour home records the visit number using the household-spe
 
 test('neighbour-home talk and door answers require a resident to be around at that moment', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  const guard = main.indexOf("if ((action === 'talk' || action === 'knock') && residents.length === 0)");
-  const action = main.indexOf("applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action)");
-  assert.ok(guard >= 0 && action > guard, 'resident availability must be checked before recording the action');
+  const residents = main.indexOf('const residents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : []');
+  const action = main.indexOf('applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action, residents.map(resident => resident.id))');
+  assert.ok(residents >= 0 && action > residents, 'current resident availability must be passed into the shared action engine before recording the action');
+  const visits = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
+  assert.match(visits, /neighbourHomeActionRequiresResident\(action\) && availableResidentIds\.length === 0/);
+  assert.match(visits, /getMissingNeighbourHomeActionResidents\(hotspot, action, availableResidentIds\)\.length > 0/);
   assert.match(main, /Nobody is around to answer or talk just now/);
   assert.match(main, /function availableNeighbourHomeResidents[\s\S]*?person\.status === 'around'/);
 });
@@ -1982,7 +1985,7 @@ test('only meaningful neighbour-home actions advance one world period', async ()
   const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
   const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
   const action = main.slice(actionStart, actionEnd);
-  assert.match(action, /if \(\['talk', 'sit', 'help', 'play'\]\.includes\(action\)\) \{\s*advanceWorldTimeWithinNeighbourHomeVisit\(\);/);
+  assert.match(action, /if \(neighbourHomeActionConsumesTime\(action\)\) \{\s*advanceWorldTimeWithinNeighbourHomeVisit\(\);/);
 
   const advanceStart = main.indexOf('function advanceWorldTimeWithinNeighbourHomeVisit(): void');
   const advanceEnd = main.indexOf('\nfunction performNeighbourHomeAction', advanceStart);
