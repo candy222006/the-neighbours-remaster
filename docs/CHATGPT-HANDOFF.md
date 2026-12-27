@@ -1,3 +1,15 @@
+## Current handoff override — 27 December 2026 (Premium boutique in progress)
+
+- **Latest main baseline:** `24528ec6a5eca3cd10bb4d079beef36edd95a30a`.
+- **Completed clothing foundation:** PR #183 wardrobe and PR #184 Mitra Garments are merged. Mitra sells cotton-polo, monsoon-overshirt and indigo-weekend at ₹299/₹449/₹599, with atomic wallet/ledger/wardrobe ownership and no bag inventory.
+- **Active branch:** `feature/premium-boutique`, based on the latest main. This is the next separate premium-retail slice; it reuses the same wardrobe ownership and expense ledger.
+- **Boutique catalogue:** tailored-linen ₹699, evening-oxford ₹899, heritage-weave ₹1,199. Three additional complete outfits are added to the wardrobe catalogue. These are authored game catalogue prices, not branded goods or stat upgrades.
+- **Destination:** generic enterable `The Premium Boutique`, open morning/afternoon/evening and closed at night. First discovery is a one-period daily activity; subsequent map visits use the existing public-place visit tracking. No new named owner, staff member, brand or boutique backstory is added.
+- **Purchase rules:** only boutique catalogue IDs are accepted by `purchaseBoutiqueOutfit`; it shares the existing recordExpense/wardrobe contract. Purchases do not auto-equip, enter consumable inventory, change stats/relationships or advance another period. Insufficient funds and duplicate ownership are rejected without partial mutation.
+- **Presentation:** a distinct, restrained showroom UI with garment descriptions and CSS presentation only. No new player avatar or unapproved clothing art.
+- **Verification:** exact-head CI pending; no manual playthrough or Android device test claimed.
+- **Next:** review branch diff and exact-head CI, ask Mira for a read-only boutique/economy/layout review, then merge only when green and mergeable. Audio PR #153 remains paused; gym progression and hotel bookings remain deferred.
+
 ## Current handoff override — 27 December 2026 (wardrobe and Mitra Garments merged)
 
 - **Main baseline:** `7e3274736a718bda108d596d59305c0aa8365825`.
