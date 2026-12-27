@@ -66,7 +66,7 @@ export const WARDROBE_OUTFITS: readonly WardrobeOutfit[] = [
     pieces: ['Washed indigo casual shirt', 'Deep navy relaxed trousers', 'Canvas low-top shoes'],
     palette: 'Washed indigo · navy · canvas',
     mood: 'Quiet weekend style'
-  }
+  },
   {
     id: 'tailored-linen',
     name: 'Tailored linen set',
