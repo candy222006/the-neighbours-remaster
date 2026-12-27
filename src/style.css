@@ -1088,3 +1088,7 @@
   .title-primary,.title-continue,.title-secondary,.title-secondary span{transition:none!important}
   .title-primary:hover,.title-continue:hover,.title-secondary:hover{transform:none;padding-left:17px}
 }
+
+.title-actions:has(#continue-button:not([hidden])) #continue-button{order:-1;color:#17251d;background:linear-gradient(110deg,#ead2ad,#d8b98d);border-color:rgba(226,197,153,.9)}
+.title-actions:has(#continue-button:not([hidden])) #start-button{color:#f5e7d1;background:rgba(17,31,23,.58);border-color:rgba(229,208,175,.5)}
+.title-actions:has(#continue-button:not([hidden])) #start-button:hover{background:rgba(30,51,37,.88)}
