@@ -898,3 +898,68 @@ Candy can suggest a rota, suggest leaving responsibilities informal, or ask what
 
 The group leaves with a clearer distinction between noticing, helping and taking responsibility. The open afternoon has not created a permanent unpaid job for anyone.
 
+
+
+### C3-M01 — What Meera keeps after the submission
+
+After the sequence is sent, Meera does not immediately put the prints away. She lays the selected photographs in one row and the excluded ones in another. Candy notices that she has kept the rejected image in the same sleeve as the final sequence.
+
+**CANDY:** You kept it with the others.
+
+**MEERA:** I don't want the folder to pretend it was never part of the work.
+
+She explains that the image did not fit the final layout, but it changed how she understood the sequence. It made her notice the pause between two locations. She can keep that knowledge without asking the publication to use the photograph.
+
+Candy can ask whether she feels disappointed, ask whether she will use the image in another project, or ask whether she is finished.
+
+- **Ask whether she feels disappointed.**  
+  **MEERA:** Yes. I liked that photograph. I also know why it didn't fit. Those two things can be true at the same time.
+
+- **Ask whether she will use it elsewhere.**  
+  **MEERA:** Maybe. I don't want to promise it a new purpose just because I don't want to let it go today.
+
+- **Ask whether she is finished.**  
+  **MEERA:** Finished with this submission. Not finished looking.
+
+She opens the final sequence one more time. The order feels different now that the excluded image is gone. The quiet photograph near the end has more room around it. Meera says the sequence is less complete in one sense and more focused in another.
+
+**MEERA:** I used to think a good project meant using everything I had worked for. Now I think it means knowing what the work can carry.
+
+Candy can tell her the sequence feels clear, ask what she would change if she had another week, or simply sit with her while she looks.
+
+If Candy says it feels clear, Meera thanks him but does not ask him to certify the result. If he asks what she would change, she says she might take a different photograph next time, but she would not change this one simply to avoid feeling that something was lost. If he stays quiet, she lets the silence continue.
+
+The final file is saved. Meera closes the laptop and places the prints in two separate sleeves: one for the submitted sequence, one for the work that remains hers. The publication outcome is settled, but her practice remains open.
+
+### C5-M01 — A responsibility is not the same as a favour
+
+The residents' discussion returns to the question of what happens after the open afternoon. Deepa says she can care for the plants she brought. Kiran says he can point out a maintenance issue if he notices one. Ananya says she can revise the layout if the residents discover a problem with the arrangement.
+
+Devika listens, then asks each person what they are actually promising.
+
+**DEVIKA:** I want to write this accurately. If someone says they can help, I don't want the note to turn that into a duty.
+
+Deepa says she is happy to look after her own plants. She does not want other residents to assume that every new pot belongs to her. Kiran says he can offer advice when a question is within his experience, but he cannot inspect the whole square or take responsibility for qualified repairs. Ananya says she can adjust the sketch, but the residents still need to decide whether a change is useful.
+
+Candy can ask whether this sounds too cautious, suggest that the residents write down names, or ask what would happen if nobody takes responsibility.
+
+- **Ask whether it sounds too cautious.**  
+  **DEVIKA:** It is cautious about promises, not about helping. People can still do something kind without signing up for an ongoing role.
+
+- **Suggest writing down names.**  
+  **DEEPA:** Only beside the thing each person actually offered to do. I don't want my name beside every plant in the square.
+
+- **Ask what happens if nobody takes responsibility.**  
+  **KIRAN:** Then we identify the task that needs doing and find the appropriate person or service. We don't quietly assign it to whoever happens to live nearby.
+
+Ananya says the square does not need a caretaker to remain usable. It needs residents to notice when something is wrong and communicate clearly. Devika writes that sentence down, then asks whether everyone agrees with it.
+
+Meera says it is accurate, but she would remove the phrase "when something is wrong" because it makes the space sound like a problem waiting to happen. She suggests "when something needs attention."
+
+Devika changes the wording. The residents read it again. It now describes a shared expectation without implying that every resident must monitor the space.
+
+**DEEPA:** That sounds like something I can agree to.
+
+**KIRAN:** And something I can actually do.
+
+They leave the list short. It records what residents have chosen, not what someone hopes they will do. The open afternoon has produced a clearer understanding of responsibility, not a new unpaid job.
