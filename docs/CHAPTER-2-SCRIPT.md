@@ -3468,7 +3468,7 @@ He says the lake is not a place he has to show me. It is simply somewhere he goe
 
 When we reach the gate, he checks the time and says he will read the newspaper before lunch. The walk has not changed his day or made me responsible for keeping him company. I have seen a small part of his routine, and he has let me join it without turning it into a special occasion.
 
-**Continuity:** This scene uses Ajja's established Monday/Wednesday/Friday morning lake-walk schedule. The other walkers are incidental and do not become new named NPCs. The scene must not create a daily walking obligation, a repair task or a promise that Candy will accompany Ajja again.
+**Continuity:** This scene uses Ajja's established Monday/Wednesday/Friday afternoon lake-walk routine, with Sunday when the week allows. The other walkers are incidental and do not become new named NPCs. The scene must not create a daily walking obligation, a repair task or a promise that Candy will accompany Ajja again.
 
 ---
 
