@@ -1979,5 +1979,12 @@ test('neighbour-home talk and door answers require a resident to be around at th
 
 test('only meaningful neighbour-home actions advance one world period', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /if \(\['talk', 'sit', 'help', 'play'\]\.includes\(action\)\) \{\s*state\.world = advanceWorldTime\(state\.world\);/);
+  const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
+  const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
+  const action = main.slice(actionStart, actionEnd);
+  assert.match(action, /if \(\['talk', 'sit', 'help', 'play'\]\.includes\(action\)\) \{\s*advanceWorldTimeWithinNeighbourHomeVisit\(\);/);
+
+  const advanceStart = main.indexOf('function advanceWorldTimeWithinNeighbourHomeVisit(): void');
+  const advanceEnd = main.indexOf('\nfunction performNeighbourHomeAction', advanceStart);
+  assert.match(main.slice(advanceStart, advanceEnd), /state\.world = advanceWorldTime\(state\.world\)/);
 });
