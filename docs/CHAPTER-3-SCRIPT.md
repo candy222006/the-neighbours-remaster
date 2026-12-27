@@ -170,7 +170,7 @@ The contact sheets remain on the table. Meera has not found a title, a client or
 **Cast:** Ananya; Candy.  
 **Thread:** Ananya's design work and the gap between the person who commissions a room and the people who use it.
 
-Ananya is comparing a room plan with a set of measurements. A client has asked for a flexible room that can serve as a study, occasional guest room and quiet space. The drawing looks elegant. The measurements suggest the desk blocks the cupboard when the door is open.
+Ananya is comparing a room plan with a set of measurements. This is the client project she first described while checking sample cards at the morning market in Chapter Two. The client originally asked for a room that felt quieter; after Ananya observed the room during a busier part of the day and heard from another household member, the brief has become more specific. It now needs to serve as a study, occasional guest room and quiet space. The drawing looks elegant. The measurements suggest the desk blocks the cupboard when the door is open.
 
 **ANANYA:** On paper, this is a very cooperative room.
 
@@ -222,7 +222,7 @@ She keeps the first drawing rather than throwing it away. It is useful as a comp
 
 She returns to the measurements. The professional recommendation remains hers, and the household will decide which trade-off they are willing to live with.
 
-**Continuity and consequence:** This main-story introduction establishes the original brief and measurement problem for C3-11 and C3-17. If Candy misses it, C3-11 must recap the brief and the door-swing issue before moving to the client's feedback. Candy's observation can help test the drawing, but Ananya owns the professional recommendation.
+**Continuity and consequence:** This main-story scene continues the client-room project introduced in Chapter Two C2-51. If Candy saw C2-51, the sample-card conversation is a shared memory and Ananya can refer to the client's original request for a quieter room. If he missed it, she explains the brief and how it became more specific without claiming they discussed the samples. This scene establishes the measurement problem for C3-11 and C3-17. Candy's observation can help test the drawing, but Ananya owns the professional recommendation.
 
 
 ## C3-04 — The professional version of no
