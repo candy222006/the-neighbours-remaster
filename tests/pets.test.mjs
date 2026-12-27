@@ -46,6 +46,9 @@ test('pet routines place the dog and cat in believable rooms across all four per
   assert.deepEqual(ids('MONDAY', 'EVENING', 'veranda'), ['bhoora', 'malli']);
   assert.deepEqual(ids('MONDAY', 'NIGHT', 'living-room'), ['bhoora', 'malli']);
   assert.deepEqual(ids('MONDAY', 'MORNING', 'bedroom'), []);
+  assert.deepEqual(ids('MONDAY', 'MORNING', 'entrance'), []);
+  assert.deepEqual(ids('MONDAY', 'MORNING', 'dining-room'), []);
+  assert.deepEqual(ids('MONDAY', 'MORNING', 'garden'), []);
 });
 
 test('pet presence is deterministic and available throughout the week', async () => {
@@ -55,7 +58,7 @@ test('pet presence is deterministic and available throughout the week', async ()
       const first = pets.resolvePetsInRoom(day, period, 'living-room');
       const second = pets.resolvePetsInRoom(day, period, 'living-room');
       assert.deepEqual(second, first, day + ' ' + period + ' must not reroll');
-      const all = ['living-room', 'kitchen', 'veranda', 'bedroom']
+      const all = ['living-room', 'kitchen', 'veranda', 'bedroom', 'entrance', 'dining-room', 'garden']
         .flatMap(room => pets.resolvePetsInRoom(day, period, room));
       assert.ok(all.length > 0, day + ' ' + period + ' should have at least one pet at home');
       assert.equal(new Set(all.map(item => item.pet.id)).size, all.length, 'a pet cannot appear in two rooms at once');

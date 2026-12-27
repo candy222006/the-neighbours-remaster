@@ -1,7 +1,7 @@
 import type { WorldDay, WorldPeriod } from '../daily-loop';
 
 export type PetId = 'bhoora' | 'malli';
-export type PetRoomId = 'living-room' | 'kitchen' | 'veranda' | 'bedroom';
+export type PetRoomId = 'living-room' | 'kitchen' | 'veranda' | 'bedroom' | 'entrance' | 'dining-room' | 'garden';
 export type PetInteractionId = 'greet' | 'gentle-pat' | 'offer-hand' | 'sit-nearby';
 
 export type PetInteraction = {

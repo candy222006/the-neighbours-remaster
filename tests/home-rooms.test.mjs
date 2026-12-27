@@ -9,11 +9,16 @@ const javascript = ts.transpileModule(source, {
 }).outputText;
 const rooms = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
-test('home contains four connected, named rooms with distinct authored descriptions', () => {
-  assert.deepEqual(rooms.HOME_ROOMS.map(room => room.id), ['living-room', 'kitchen', 'veranda', 'bedroom']);
-  assert.equal(new Set(rooms.HOME_ROOMS.map(room => room.title)).size, 4);
+test('grandparents home has seven connected, named rooms with distinct authored descriptions', () => {
+  assert.deepEqual(rooms.HOME_ROOMS.map(room => room.id), [
+    'living-room', 'kitchen', 'veranda', 'bedroom', 'entrance', 'dining-room', 'garden'
+  ]);
+  assert.equal(new Set(rooms.HOME_ROOMS.map(room => room.title)).size, 7);
   assert.ok(rooms.HOME_ROOMS.every(room => room.description.length > 100));
   assert.equal(rooms.getHomeRoom('bedroom').title, 'Candy’s bedroom');
+  assert.equal(rooms.getHomeRoom('entrance').title, 'The entrance hall');
+  assert.equal(rooms.getHomeRoom('dining-room').title, 'The dining room');
+  assert.equal(rooms.getHomeRoom('garden').title, 'The back garden');
 });
 
 test('grandparents home navigation follows reciprocal connected doorways', () => {
@@ -24,7 +29,9 @@ test('grandparents home navigation follows reciprocal connected doorways', () =>
       assert.ok(target.connections.includes(room.id), room.id + ' -> ' + targetId + ' must be reciprocal');
     }
   }
-  assert.deepEqual(rooms.getHomeRoom('living-room').connections, ['kitchen', 'veranda', 'bedroom']);
+  assert.deepEqual(rooms.getHomeRoom('living-room').connections, ['kitchen', 'veranda', 'bedroom', 'entrance']);
+  assert.deepEqual(rooms.getHomeRoom('kitchen').connections, ['living-room', 'dining-room']);
+  assert.deepEqual(rooms.getHomeRoom('veranda').connections, ['living-room', 'garden']);
 });
 
 test('every room hotspot has a unique ID, usable screen position and at least one action', () => {
@@ -48,4 +55,14 @@ test('bedroom connects to the existing computer and phone flows plus a time-adva
   assert.ok(bedroom.hotspots.some(hotspot => hotspot.actions.some(action => action.id === 'computer')));
   assert.ok(bedroom.hotspots.some(hotspot => hotspot.actions.some(action => action.id === 'phone')));
   assert.ok(bedroom.hotspots.some(hotspot => hotspot.actions.some(action => action.id === 'rest')));
+});
+
+test('new household spaces offer distinct, non-story interactions', () => {
+  const entrance = rooms.getHomeRoom('entrance');
+  const dining = rooms.getHomeRoom('dining-room');
+  const garden = rooms.getHomeRoom('garden');
+  assert.ok(entrance.hotspots.some(hotspot => hotspot.id === 'front-door'));
+  assert.ok(dining.hotspots.some(hotspot => hotspot.actions.some(action => action.id === 'sit')));
+  assert.ok(garden.hotspots.some(hotspot => hotspot.id === 'tulsi-plant'));
+  assert.ok([entrance, dining, garden].every(room => room.hotspots.every(hotspot => hotspot.actions.every(action => action.id !== 'computer' && action.id !== 'phone'))));
 });

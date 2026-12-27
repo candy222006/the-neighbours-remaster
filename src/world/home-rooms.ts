@@ -15,7 +15,7 @@ export type HomeHotspot = {
 };
 
 export type HomeRoom = {
-  id: 'living-room' | 'kitchen' | 'veranda' | 'bedroom';
+  id: 'living-room' | 'kitchen' | 'veranda' | 'bedroom' | 'entrance' | 'dining-room' | 'garden';
   title: string;
   subtitle: string;
   description: string;
@@ -26,7 +26,7 @@ export type HomeRoom = {
 export const HOME_ROOMS: HomeRoom[] = [
   {
     id: 'living-room',
-    connections: ['kitchen', 'veranda', 'bedroom'],
+    connections: ['kitchen', 'veranda', 'bedroom', 'entrance'],
     title: 'The living room',
     subtitle: 'THE HEART OF THE HOUSE',
     description: 'The room is comfortable in the way familiar rooms tend to be. The old wooden cabinet still stands beside the window, and the ceiling fan turns with its usual soft rhythm.',
@@ -38,7 +38,7 @@ export const HOME_ROOMS: HomeRoom[] = [
   },
   {
     id: 'kitchen',
-    connections: ['living-room'],
+    connections: ['living-room', 'dining-room'],
     title: 'The kitchen',
     subtitle: 'WARM, BUSY, FAMILIAR',
     description: 'The kitchen carries the faint smell of coffee and toasted spices. Steel containers are lined up neatly, and there is always something cooling near the window.',
@@ -50,7 +50,7 @@ export const HOME_ROOMS: HomeRoom[] = [
   },
   {
     id: 'veranda',
-    connections: ['living-room'],
+    connections: ['living-room', 'garden'],
     title: 'The veranda',
     subtitle: 'A LITTLE SPACE BETWEEN HOME AND THE LANE',
     description: 'The shaded veranda catches the breeze before it reaches the rest of the house. Plant pots line the edge, and the lane is never entirely quiet.',
@@ -71,6 +71,42 @@ export const HOME_ROOMS: HomeRoom[] = [
       { id: 'bedroom-bed', name: 'The bed', detail: 'The sheets are slightly rumpled. You could lie down and let the next part of the day arrive without rushing it.', x: 28, y: 69, actions: [{ id: 'rest', label: 'REST UNTIL THE NEXT PERIOD' }] },
       { id: 'bedroom-phone', name: 'Your phone', detail: 'Your phone is within reach. There may be messages waiting, or you can check the contacts you have collected so far.', x: 47, y: 49, actions: [{ id: 'phone', label: 'PICK UP YOUR PHONE' }] },
       { id: 'bedroom-wardrobe', name: 'The wardrobe', detail: 'Your clothes are arranged well enough. A familiar shirt hangs near the front, ready for the next time you head out.', x: 82, y: 34, actions: [{ id: 'inspect', label: 'OPEN THE WARDROBE' }] }
+    ]
+  },
+  {
+    id: 'entrance',
+    connections: ['living-room'],
+    title: 'The entrance hall',
+    subtitle: 'THE LITTLE THRESHOLD TO THE WORLD OUTSIDE',
+    description: 'The entrance is narrow but bright. Shoes are lined along one wall, the umbrella stand is always a little crowded, and the front door lets in the sounds of the lane.',
+    hotspots: [
+      { id: 'entrance-shoe-rack', name: 'The shoe rack', detail: 'The familiar pairs are arranged in a loose order that only the people who live here understand. A pair of sandals has been pushed slightly out of line.', x: 24, y: 66, actions: [{ id: 'inspect', label: 'CHECK THE SHOES' }] },
+      { id: 'umbrella-stand', name: 'The umbrella stand', detail: 'A few umbrellas lean together in the corner. One is still damp from yesterday’s rain, and another has a small repair near its handle.', x: 75, y: 57, actions: [{ id: 'inspect', label: 'LOOK AT THE UMBRELLAS' }] },
+      { id: 'front-door', name: 'The front door', detail: 'The latch is polished from years of use. Beyond it, the front step and the lane are only a few steps away.', x: 51, y: 23, actions: [{ id: 'inspect', label: 'LOOK TOWARDS THE LANE' }] }
+    ]
+  },
+  {
+    id: 'dining-room',
+    connections: ['kitchen'],
+    title: 'The dining room',
+    subtitle: 'WHERE THE HOUSE COMES TOGETHER',
+    description: 'The dining room sits just beyond the kitchen. The table has room for everyone, even when a few extra plates appear, and the sideboard holds the things that come out for family meals.',
+    hotspots: [
+      { id: 'dining-table', name: 'The dining table', detail: 'A faint ring from a steel tumbler remains near one corner. The chairs are not perfectly aligned, but everyone knows where they usually sit.', x: 49, y: 62, actions: [{ id: 'sit', label: 'SIT AT THE TABLE' }] },
+      { id: 'dining-sideboard', name: 'The sideboard', detail: 'The sideboard holds folded napkins, serving spoons and a small stack of plates. The top drawer sticks unless it is pulled gently.', x: 78, y: 38, actions: [{ id: 'inspect', label: 'OPEN THE DRAWER' }] },
+      { id: 'water-jug', name: 'The water jug', detail: 'A steel jug and a row of tumblers are kept ready here. The water is cool, and someone has remembered to refill it.', x: 23, y: 45, actions: [{ id: 'inspect', label: 'CHECK THE WATER' }] }
+    ]
+  },
+  {
+    id: 'garden',
+    connections: ['veranda'],
+    title: 'The back garden',
+    subtitle: 'A QUIET PATCH OF GREEN',
+    description: 'The small garden is more useful than grand. A tulsi plant grows near the steps, a few hardy pots line the wall, and the shade changes as the afternoon moves along.',
+    hotspots: [
+      { id: 'tulsi-plant', name: 'The tulsi plant', detail: 'The leaves are glossy after the morning watering. A tiny new shoot has appeared near the base, easy to miss unless you stop and look.', x: 26, y: 49, actions: [{ id: 'inspect', label: 'LOOK AT THE NEW SHOOT' }] },
+      { id: 'garden-bench', name: 'The garden bench', detail: 'The old bench sits beneath a patch of shade. It is a comfortable place to sit for a little while and listen to the leaves moving overhead.', x: 63, y: 70, actions: [{ id: 'sit', label: 'SIT IN THE SHADE' }] },
+      { id: 'garden-pots', name: 'The row of pots', detail: 'The pots hold a mix of familiar household plants. One has been turned towards the light, and a small watering can rests beside the wall.', x: 78, y: 43, actions: [{ id: 'inspect', label: 'CHECK THE POTS' }] }
     ]
   }
 ];
