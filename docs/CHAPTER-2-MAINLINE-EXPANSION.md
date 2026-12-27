@@ -856,31 +856,49 @@ The rain has changed the route for this hour. It has not delivered a verdict on 
 **Cast:** Candy; children and other passers-by remain unnamed background figures.  
 **Mainline role:** Observe how children, people carrying things and people passing through share the same space, without treating any of them as a single representative group.
 
-The square sounds different after school. Several conversations overlap. A child is explaining something with both hands; another is trying to balance a bottle on the low wall. A school bag rests beside the bench while its owner ties a shoelace.
+The square sounds different after school. Several conversations overlap. A child is explaining something with both hands; another is trying to balance a bottle on the low wall. A school bag rests beside the bench while its owner ties a shoelace. A pair of younger children are moving between the tree and the open patch, making up rules as they go. The rules change every few minutes.
 
-I am carrying a paper bag on the walk back from the market street. It is not especially heavy, but it changes how I move. I cannot shift it out of the way as quickly when someone approaches from the opposite direction.
+I am coming back from the market street. The air is still damp from yesterday's rain, but the path has dried in most places. I slow down near the entrance because the square is busier than it was in the morning.
 
 A child steps away from the bench to let someone carrying a parcel pass. Another moves towards the wall, leaving the middle open. The children are not following a plan. They are making small adjustments as they play and move around one another.
 
 The person with the parcel slows near the tree, shifts the bag to the other hand and takes the wider turn. Nobody complains. The movement is ordinary, but I notice how much space it takes when both hands are occupied.
 
-A child near the wall asks whether the bench is going to move. I do not know the answer. The trial is temporary, and the residents have not decided on a permanent arrangement. The child asks whether the open patch will remain. I cannot promise that either.
+A second person comes through from the green path. They wait while the children finish crossing the open patch, then continue towards the lane. The children move back to their game without being asked. Nobody has claimed the whole square. Nobody is using it in exactly the same way.
 
-The square is shared by people whose needs change from one minute to the next. A child may want room to turn. Someone carrying groceries may need a wider passage. A person sitting on the bench may want shade without feeling in the way.
+I remember being here on earlier visits, though the memory is mostly of being taken somewhere else. Ajja would point out the tree, then the lake, then a shop he thought I might like. I had not paid much attention to how long people stayed in the square or what they did after school. I was a visitor being shown the neighbourhood. The children here are not visiting. They are using a familiar place in the middle of an ordinary day.
 
-**CHOICE**
+A school bag is moved from the bench to the low wall. Someone sits for a minute, then gets up when a friend calls. The bench is not occupied for long, but it matters while it is being used. The open patch is not formally a play area, but it gives the children room to turn without running into the people walking through.
 
-- **Notice where someone has to turn sideways or change direction.** Candy records the specific moment without guessing why the person moved.
-- **Notice whether a person can pause while carrying something.** The observation stays practical; nobody is asked to perform a test or carry an object for the residents.
-- **Keep the open patch available rather than assigning it a fixed purpose.** The space can support a game, a pause or a route without becoming a designated play area.
-- **Say the square cannot accommodate every use at once.** That is true, but the residents should understand the trade-off rather than pretending one group is the only group using it.
+A child near the wall glances at the bench and asks another child whether it is going to move. The other shrugs. I realise I do not know the answer either. The trial is temporary, and the residents have not decided on a permanent arrangement. I cannot promise that the bench will stay where it is. I cannot promise that the open patch will remain exactly as it looks now.
 
-The scene does not ask a child to decide the layout. If a child speaks, the answer belongs to that child and that moment; it is not presented as the opinion of every child in the neighbourhood.
+That uncertainty feels different when I am standing here watching people use the space. On paper, the choices are a pair of drawings. Here, each choice is also somebody's pause, somebody's route home, a game that stops and starts, a person carrying something awkwardly.
 
-The person carrying the parcel continues towards the lane. The children return to their game. The bench is used for a few minutes, then left empty.
+The square is shared by people whose needs change from one minute to the next. A child may want room to turn. Someone carrying groceries may need a wider passage. A person sitting on the bench may want shade without feeling in the way. Someone passing through may not want to stop at all.
+
+**CHOICE — What do you pay attention to?**
+
+- **Notice where someone has to turn sideways or change direction.**  
+  I watch the route near the bench rather than the whole square. One person passes easily; another waits until the open patch clears. I keep the observation specific. I do not decide that the bench is always in the wrong place.
+
+- **Notice whether a person can pause while carrying something.**  
+  I pay attention to the space beside the bench and the turn near the tree. The person with the parcel had to change hands, but they did not ask anyone to move. I remember the moment without turning it into a complaint on their behalf.
+
+- **Keep the open patch available rather than assigning it a fixed purpose.**  
+  I watch the children use it, then leave it when they move towards the wall. The space can support a game, a pause or a route without becoming a designated play area. I do not assume every child wants to use it in the same way.
+
+- **Accept that the square cannot accommodate every use at once.**  
+  I notice the moments when someone waits. The aim cannot be to make every person move through the square at the same time without adjusting. It can be to keep the trade-offs fair and avoid making one group's routine invisible.
+
+I stay a little longer. The children change their game again. One of them sits on the bench to retie a shoelace, then rejoins the others. A person walks through the square without stopping. The parcel carrier is already out of sight.
+
+The bench is used for a few minutes, then left empty. The open patch is briefly crowded, then clear. Nothing has been settled by the afternoon, but I have seen more than one version of the place.
 
 The square does not need one perfect purpose. It needs enough room for people to use it without asking permission for every small thing, and enough honesty to admit when the space makes an ordinary action awkward.
 
+I continue towards the lane. I do not take a photograph or write a report. I simply carry the afternoon with me as another part of the picture the residents are trying to understand.
+
+**Continuity and consequence:** The scene must not ask a child to decide the layout or present one child's behaviour as the opinion of all children. Any spoken question from an unnamed child is incidental and must not become a named relationship, task or persistent character flag. Candy's chosen observation is a perspective callback only; it does not appoint him to monitor the square.
 
 
 ## C2-25 — The message for people who are busy
