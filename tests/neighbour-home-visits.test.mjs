@@ -497,8 +497,10 @@ test('rejected resident-dependent actions leave visit state and runtime time-cos
   const stateCommit = handler.indexOf('activeNeighbourVisit = result.state');
   const flagCommit = handler.indexOf('state.flags.push(actionFlag)');
   const timeAdvance = handler.indexOf('advanceWorldTimeWithinNeighbourHomeVisit();');
-  assert.ok(failure >= 0 && stateCommit > failure && flagCommit > failure && timeAdvance > failure, 'failed resident checks must return before state, flags or time are committed');
+  const saveCommit = handler.indexOf('save(true);');
+  assert.ok(failure >= 0 && stateCommit > failure && flagCommit > failure && timeAdvance > failure && saveCommit > failure, 'failed resident checks must return before state, flags, time or save are committed');
   assert.match(handler.slice(failure, stateCommit), /return;/);
+  assert.match(handler.slice(failure, saveCommit), /return;/);
 });
 
 
