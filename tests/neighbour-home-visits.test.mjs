@@ -83,6 +83,44 @@ test('room movement follows real door connections and never teleports across a f
   assert.equal(onward.ok, true);
 });
 
+test('visit movement matches the shared navigation resolver across every neighbour-home doorway', () => {
+  for (const home of neighbours.NEIGHBOUR_HOMES) {
+    for (const room of home.rooms) {
+      const state = {
+        homeId: home.id,
+        roomId: room.id,
+        dayIndex: 3,
+        visitNumber: 1,
+        completedActions: []
+      };
+      for (const targetRoomId of room.connections ?? []) {
+        for (const access of [
+          { invited: false, familyAccess: false },
+          { invited: true, familyAccess: false },
+          { invited: false, familyAccess: true }
+        ]) {
+          const expected = navigation.resolveRoomNavigation({
+            kind: 'neighbour',
+            homeId: home.id,
+            currentRoomId: room.id,
+            access
+          }, targetRoomId);
+          const actual = visits.moveWithinNeighbourHome(state, targetRoomId, access);
+          assert.equal(actual.ok, expected.ok, home.id + ': ' + room.id + ' -> ' + targetRoomId);
+          if (expected.ok) {
+            assert.equal(actual.state.roomId, expected.roomId);
+            assert.equal(actual.state.dayIndex, state.dayIndex);
+            assert.deepEqual(actual.state.completedActions, state.completedActions);
+          } else {
+            assert.equal(actual.reason, expected.reason);
+            assert.equal(actual.state.roomId, state.roomId);
+          }
+        }
+      }
+    }
+  }
+});
+
 test('actions must belong to the current room and the selected hotspot', () => {
   const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
   const wrongRoom = visits.performNeighbourHomeAction(started.state, 'living-room', 'living-room-sofa', 'sit');
