@@ -1567,3 +1567,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Chapter Two inventory:** 46 sections; 34 screenplay-designated main-story units; approximately 45,531 scene-body words. Twelve sections are optional/alternate. This is not a clean route count and includes mutually exclusive branches/stage directions.
 - **Targets:** 5–6-hour Chapter Two normal-route target and overall eight-hour normal-route target remain unmet.
 - **Next:** verify each scene window against the resolver/schedule and remove repeated explanations before adding more content. Then calculate the shortest coherent player-facing route. Story-only; no feature review or runtime implementation.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two schedule verification)
+
+- **Schedule check:** compared the Chapter Two mainline windows against `src/world/daily-loop.ts`. Named-character windows are consistent after two corrections: C2-17 moved to Wednesday 17 June morning for Meera's green-path availability; C2-55 is Friday afternoon and now describes Ajja's afternoon lake walk rather than morning light.
+- **Other confirmed windows:** Basavaraj Tuesday morning; Ananya's market/home windows; Meera Wednesday/Friday/Sunday green-path mornings; Isha Thursday afternoon; Devika Tuesday/Thursday evenings; Kiran Monday/Friday evenings; Kabir/Kiran Wednesday evening; Rohan Thursday evening; Tara Friday home and Saturday square; Kavitha/Sandeep Sunday morning; Ajji Tuesday market; Nikhil Wednesday afternoon café; Kavya Sunday afternoon bakery; Ravi Stores Tuesday evening.
+- **C2-50 nuance:** Ramesh is available at the Tuesday-afternoon market; Leela is busy packing. Keep her greeting brief and do not write her as having time for a long conversation.
+- **Resolver boundary:** presence windows are valid, but the first-match priority in `getCharacterArcEvent` still needs scene-by-scene collision tests during future story integration. A valid schedule does not guarantee a mainline event wins its resolver slot.
+- **Files:** `docs/CHAPTER-2-SCRIPT.md`, `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`, this handoff.
+- **Next:** complete the Chapter Two route classification and check the scene content for duplicate beats; then continue campaign consolidation. No feature/system review or runtime implementation.
