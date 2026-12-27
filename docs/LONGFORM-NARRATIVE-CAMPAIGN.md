@@ -459,3 +459,8 @@ Added C2-61, **“The town between showers,”** as a Wednesday-evening Meera-ho
 ## Chapter Two count reconciliation — 28 December 2026
 
 The approximate 49,453-word figure in the earlier C2-61 update was an additive estimate and is superseded. A fresh section-boundary parser now counts **48,146 section words** across the 39 designated mainline screenplay sections, including dialogue, narration, choice branches, metadata and continuity notes. C2-61's 1,272 words are included. This remains an all-branch manuscript count, not a route or player-facing word count. The earlier 22,593 shortest explicit-choice estimate predates C2-61 and remains provisional until the new conditional scene and missed-scene route are modelled.
+
+
+## Provisional Chapter Two route estimate after C2-61 — 28 December 2026
+
+The previous explicit-choice pass was 22,593 shortest / 27,115 average / 39,788 longest. Adding C2-61's full 1,272 section words gives a provisional additive estimate of 23,865 / 28,387 / 41,060 (about 1 h 39 min / 1 h 58 min / 2 h 51 min at 240 wpm). This is not a fresh branch-parser run; the full section includes author-facing continuity text, and C2-61's conditional availability/missed-scene path still needs modelling. Do not use it as a verified route or playtime claim.
