@@ -319,20 +319,28 @@ test('authored neighbour-home state and current-day action limits survive the ge
 
 test('neighbour visit numbering never overflows JavaScript safe integers', () => {
   const maximum = Number.MAX_SAFE_INTEGER;
-  assert.equal(visits.getNextNeighbourHomeVisitNumber([], 'ananya-home', maximum), maximum);
+  assert.equal(visits.getNextNeighbourHomeVisitNumber([], 'ananya-home', maximum), null);
   assert.equal(visits.getNextNeighbourHomeVisitNumber(
     ['neighbour-home-visit:ananya-home:' + maximum],
     'ananya-home'
-  ), maximum);
-  const saturated = visits.beginNeighbourHomeVisit(
+  ), null);
+  const lastAvailable = visits.beginNeighbourHomeVisit(
+    'ananya-home',
+    4,
+    { invited: false, familyAccess: false },
+    maximum - 1
+  );
+  assert.equal(lastAvailable.ok, true);
+  assert.equal(lastAvailable.state.visitNumber, maximum);
+  assert.ok(Number.isSafeInteger(lastAvailable.state.visitNumber));
+  const exhausted = visits.beginNeighbourHomeVisit(
     'ananya-home',
     4,
     { invited: false, familyAccess: false },
     maximum
   );
-  assert.equal(saturated.ok, true);
-  assert.equal(saturated.state.visitNumber, maximum);
-  assert.ok(Number.isSafeInteger(saturated.state.visitNumber));
+  assert.equal(exhausted.ok, false);
+  assert.equal(exhausted.reason, 'visit-number-exhausted');
   const malformed = visits.beginNeighbourHomeVisit(
     'ananya-home',
     4,
