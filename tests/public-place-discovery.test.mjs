@@ -18,6 +18,7 @@ const discoveries = [
   { activity: 'visit-market', place: 'market', flag: 'visited-market' },
   { activity: 'visit-cafe', place: 'cafe', flag: 'visited-cafe' },
   { activity: 'visit-clothing-store', place: 'clothing-store', flag: 'visited-clothing-store' },
+  { activity: 'visit-boathouse', place: 'boathouse', flag: 'visited-boathouse' },
   { activity: 'visit-boathouse', place: 'boathouse', flag: 'visited-boathouse' }
 ];
 
