@@ -39,6 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { createPhoneTextHistoryEntry, getPhoneTextMessages, PHONE_TEXT_MAX_LENGTH } from './world/phone-messages';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -448,6 +449,56 @@ function appendFamilyCheckIn(parent: HTMLElement, message: FamilyCheckIn): void 
   parent.append(entry);
 }
 
+function appendSentPhoneTexts(container: HTMLElement, contactId: string): void {
+  for (const message of getPhoneTextMessages(state.history, contactId)) {
+    const bubble = document.createElement('article');
+    bubble.className = 'phone-message phone-sent-text';
+    const meta = document.createElement('div');
+    meta.className = 'phone-message-meta';
+    const sender = document.createElement('strong');
+    sender.textContent = 'YOU';
+    const time = document.createElement('span');
+    time.textContent = message.day + ' · ' + message.period;
+    meta.append(sender, time);
+    const body = document.createElement('p');
+    body.textContent = message.body;
+    bubble.append(meta, body);
+    container.append(bubble);
+  }
+}
+
+function appendPhoneTextComposer(container: HTMLElement, contactId: string, contactName: string): void {
+  const form = document.createElement('form');
+  form.className = 'phone-text-composer';
+  const label = document.createElement('label');
+  label.textContent = 'NEW MESSAGE';
+  const editor = document.createElement('textarea');
+  editor.rows = 2;
+  editor.maxLength = PHONE_TEXT_MAX_LENGTH;
+  editor.placeholder = 'Write a message to ' + contactName + '…';
+  editor.setAttribute('aria-label', 'Message to ' + contactName);
+  const hint = document.createElement('small');
+  hint.textContent = 'Up to ' + PHONE_TEXT_MAX_LENGTH + ' characters. Replies appear when the story brings a message from this person.';
+  const send = document.createElement('button');
+  send.type = 'submit';
+  send.textContent = 'SEND MESSAGE';
+  form.append(label, editor, hint, send);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const entry = createPhoneTextHistoryEntry(contactId, currentWorldDay(state.world), currentWorldPeriod(state.world), editor.value);
+    if (!entry) {
+      toast(editor.value.trim().length > PHONE_TEXT_MAX_LENGTH ? 'That message is too long.' : 'Write a message before sending.');
+      return;
+    }
+    state.history.push(entry);
+    recordJournalEntry('people', 'Text message to ' + contactName, editor.value.trim());
+    save(true);
+    renderPrivatePhoneThreads();
+    toast('Message saved in your conversation.');
+  });
+  container.append(form);
+}
+
 function renderFamilyPhoneThreads(container: HTMLElement): void {
   const messages = getFamilyCheckIns(getObjectiveDayIndex());
   const unread = messages.filter(message => !state.readMessages.includes(message.id));
@@ -479,6 +530,8 @@ function renderFamilyPhoneThreads(container: HTMLElement): void {
       card.append(details);
     }
     for (const message of recent) appendFamilyCheckIn(card, message);
+    appendSentPhoneTexts(card, character);
+    appendPhoneTextComposer(card, character, character === 'lakshmi' ? 'Amma' : 'Akka');
     const call = document.createElement('button');
     call.type = 'button';
     call.className = 'phone-family-call';
@@ -575,6 +628,8 @@ function renderPrivatePhoneThreads(): void {
       }
       card.append(choices);
     }
+    appendSentPhoneTexts(card, thread.id);
+    appendPhoneTextComposer(card, thread.id, thread.name);
     container.append(card);
   }
 }
