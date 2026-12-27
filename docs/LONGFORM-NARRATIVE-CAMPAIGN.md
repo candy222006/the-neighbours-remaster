@@ -503,3 +503,10 @@ Current selected-branch route-text estimates: **38,230 shortest / 38,603 represe
 C2-29 gained 192 words showing two unnamed passers-by using the tree-side shade for brief pauses without taking the bench. This adds a distinct everyday use of the square without a new named character, designated waiting area or persistent flag.
 
 Current selected-branch route-text estimates: **38,422 shortest / 38,795 representative / 39,165 longest** (about **2 h 40 min / 2 h 42 min / 2 h 43 min** at 240 wpm). Full-section inventory: **49,716 words** across 39 designated mainline units. The 72,000-word minimum remains **33,578 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Chapter Two corrected full-attendance content sweep — 28 December 2026
+
+The corrected screenplay parser counts **38,576 shortest / 38,760 representative / 38,832 longest words** across the 39 designated mainline scene units, about **2 h 41 min / 2 h 42 min / 2 h 42 min** at 240 wpm. This assumes all 39 scenes are attended, both C2-28 periods are visited, one branch is selected at each of seven major choices, one valid callback path is used for each state and the full authored cast is available for C2-01/C2-12. It excludes author and continuity notes, first-meeting recovery alternatives, writer-only flowing-dialogue variations, optional C2-04/C2-13/C2-41 and integrated legacy source sections.
+
+This is a full-attendance content sweep, not a mandatory or typical player route and not measured playtime. Missed scenes and runtime cast-presence rules can shorten it. The Chapter Two 5–6-hour target remains unmet by approximately 33,400–47,800 words. Expansion should deepen the distinct resident and family arcs already promised in this architecture; it must not pad the shared-square thread with repeated meetings or turn optional encounters into compulsory stops.
