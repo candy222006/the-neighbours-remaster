@@ -709,3 +709,12 @@ A real save-state gap was found in neighbour-home visits: a visit had a save-fri
 - Added unit coverage for valid restoration, action-history retention, wrong-day/malformed snapshots and invitation-only room access, plus source-level save/load wiring assertions.
 
 Latest #267 exact head: `c6076a0fb1e285d8202b3e18562c75ad109bb706` (22 commits ahead/0 behind #256, six changed files, GitHub reports mergeable). Starting a fresh game also clears any transient in-memory neighbour visit before writing the new save. PR remains draft and stacked on #256. No Avi review/approval, CI run, local test/build, manual playthrough or Android-device test is claimed. No merge made.
+
+
+### Phase 1 resident-availability and access-test correction — 27 Dec 2026
+
+A further pass checked the interaction between resident schedules and an already-open home visit. Entry correctly requires a household resident to be available, but a visit can span multiple in-game periods because meaningful actions advance time. The conversation/door-answer handler previously did not re-check presence, so a player could advance the clock and then start a conversation or knock after the household had left. Added a preflight check for at least one resident with `around` status before recording either action; looking/browsing and other room-only activities remain available. Added a source-level regression assertion that the check happens before the action is committed.
+
+Also corrected an invalid restore-test fixture discovered during review: Ananya's study is family-only and not directly connected to the arrival room; the invitation-only test now traverses the actual doorway chain into her invitation-access kitchen and verifies restore fails without the invitation and succeeds with it. This fixes the test setup, not the access policy.
+
+Latest #267 head: `b93dd5d9efbeaebc92eb729427ad8f141e2b3f7a` (24 commits ahead/0 behind #256, six files, draft/open/mergeable according to GitHub). No Avi review, CI run, local test/build, manual playthrough, Android-device test or merge claimed.
