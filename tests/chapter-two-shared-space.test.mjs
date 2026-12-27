@@ -247,3 +247,27 @@ test('Chapter Two closure does not suppress longer-form resident arcs that remai
   );
   assert.equal(rohan?.id, 'c2-rohan-game-night');
 });
+
+
+test('each single-resident shared-space lead is actually scheduled and around for both stages', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const world = await loadModule('src/world/daily-loop.ts');
+  const cases = [
+    { flags: ['met-ananya'], resident: 'ananya' },
+    { flags: ['met-meera'], resident: 'meera' },
+    { flags: ['met-devika'], resident: 'devika' }
+  ];
+
+  for (const { flags, resident } of cases) {
+    const opening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 2);
+    assert.equal(opening?.character, resident, resident + ' opening lead');
+    const openingPresence = world.peopleAt('SATURDAY', 'AFTERNOON', 'square', flags, 12);
+    assert.ok(openingPresence.some(person => person.id === resident && person.status === 'around'), resident + ' opening presence');
+
+    const trialFlags = [...flags, 'c2-shared-space-1-complete'];
+    const trial = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', trialFlags, 3);
+    assert.equal(trial?.character, resident, resident + ' trial lead');
+    const trialPresence = world.peopleAt('SATURDAY', 'AFTERNOON', 'square', trialFlags, 19);
+    assert.ok(trialPresence.some(person => person.id === resident && person.status === 'around'), resident + ' trial presence');
+  }
+});
