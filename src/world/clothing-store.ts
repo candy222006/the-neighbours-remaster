@@ -14,6 +14,12 @@ export const MITRA_GARMENTS_CATALOGUE: readonly ClothingStoreItem[] = [
   { outfitId: 'indigo-weekend', price: 599, label: 'Indigo weekend set' }
 ];
 
+export const PREMIUM_BOUTIQUE_CATALOGUE: readonly ClothingStoreItem[] = [
+  { outfitId: 'tailored-linen', price: 699, label: 'Tailored linen set' },
+  { outfitId: 'evening-oxford', price: 899, label: 'Evening Oxford set' },
+  { outfitId: 'heritage-weave', price: 1199, label: 'Heritage weave set' }
+];
+
 export type ClothingPurchaseResult =
   | { ok: true; economy: EconomyState; wardrobe: WardrobeState; outfitId: OutfitId; price: number }
   | { ok: false; reason: 'not-for-sale' | 'already-owned' | 'insufficient-funds' | 'invalid-state'; economy: EconomyState; wardrobe: WardrobeState };
@@ -52,6 +58,33 @@ export function purchaseClothingOutfit(
       ...wardrobe,
       ownedOutfitIds: [...wardrobe.ownedOutfitIds, item.outfitId]
     },
+    outfitId: item.outfitId,
+    price: item.price
+  };
+}
+
+
+/** Purchase a premium outfit through the same atomic wallet/ledger contract as Mitra. */
+export function purchaseBoutiqueOutfit(
+  economy: EconomyState,
+  wardrobe: WardrobeState,
+  outfitId: string
+): ClothingPurchaseResult {
+  const item = PREMIUM_BOUTIQUE_CATALOGUE.find(candidate => candidate.outfitId === outfitId);
+  const outfit = getWardrobeOutfit(outfitId);
+  if (!item || !outfit) return { ok: false, reason: 'not-for-sale', economy, wardrobe };
+  if (wardrobe.ownedOutfitIds.includes(item.outfitId)) return { ok: false, reason: 'already-owned', economy, wardrobe };
+  const purchase = recordExpense(economy, item.price, outfit.name + ' at The Premium Boutique');
+  if (!purchase.ok) return {
+    ok: false,
+    reason: purchase.reason === 'insufficient-funds' ? 'insufficient-funds' : 'invalid-state',
+    economy,
+    wardrobe
+  };
+  return {
+    ok: true,
+    economy: purchase.state,
+    wardrobe: { ...wardrobe, ownedOutfitIds: [...wardrobe.ownedOutfitIds, item.outfitId] },
     outfitId: item.outfitId,
     price: item.price
   };
