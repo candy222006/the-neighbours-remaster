@@ -26,6 +26,8 @@ import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
 import { grantDeveloperFunds, setDeveloperRelationshipStat } from './world/developer-tools';
+import { ATTRIBUTE_DEFINITIONS, NEED_DEFINITIONS, SKILL_DEFINITIONS, advanceCharacterPeriod as advanceCharacterNeedsPeriod, completeCharacterActivity, createCharacterDevelopmentState, normalizeCharacterDevelopmentState, awardSkillExperience, adjustCharacterNeeds } from './world/character-development';
+import type { CharacterDevelopmentState } from './world/character-development';
 import { MITRA_GARMENTS_CATALOGUE, purchaseClothingOutfit } from './world/clothing-store';
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
@@ -65,6 +67,7 @@ type JournalEntry = {
 };
 type SaveData = {
   version: 11;
+  player: CharacterDevelopmentState;
   mode: 'story' | 'free-roam';
   readBeats: string[];
   savedAt: number;
@@ -127,7 +130,7 @@ const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemist
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'kiran-shetty': emptyStats(), 'deepa-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), 'sandeep-nayak': emptyStats(), 'kavitha-nayak': emptyStats(), lakshmi: emptyStats(), raghav: emptyStats(), nandini: emptyStats(), arjun: emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
-  version: 11, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), wardrobe: createWardrobeState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
+  version: 11, player: createCharacterDevelopmentState(), mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), wardrobe: createWardrobeState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
   relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), flags: []
 });
 
@@ -185,7 +188,8 @@ app.innerHTML = `
     <div class="modal world-calendar-modal" id="calendar-modal" hidden><section class="modal-card world-calendar-card" role="dialog" aria-modal="true" aria-labelledby="calendar-month-title"><header><div><span class="map-eyebrow">THE TOWN · CALENDAR & WEATHER</span><h2 id="calendar-month-title"></h2></div><button data-close="calendar-modal" aria-label="Close calendar">×</button></header><div class="calendar-toolbar"><button id="calendar-prev" type="button" aria-label="Previous month">←</button><span id="calendar-current-date"></span><button id="calendar-next" type="button" aria-label="Next month">→</button></div><div class="calendar-weekdays"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div><div id="calendar-grid" class="calendar-grid"></div><div id="calendar-day-detail" class="calendar-day-detail"></div><div id="calendar-upcoming" class="calendar-upcoming"></div></section></div>
     <div class="modal journal-modal" id="journal-modal" hidden><section class="modal-card journal-card" role="dialog" aria-modal="true" aria-labelledby="journal-title"><header><div><span class="map-eyebrow">CANDY · PRIVATE NOTES</span><h2 id="journal-title">Journal</h2></div><button data-close="journal-modal" aria-label="Close journal">×</button></header><div class="journal-toolbar"><span id="journal-count">0 ENTRIES</span><select id="journal-filter" aria-label="Filter journal entries"><option value="all">All entries</option><option value="story">Story</option><option value="people">People</option><option value="personal">Personal</option><option value="activity">Activities</option><option value="festival">Festivals</option></select></div><div id="journal-entry-list" class="journal-entry-list"></div></section></div>
     <div class="modal save-slots-modal" id="save-slots-modal" hidden><div class="modal-card save-slots-card" role="dialog" aria-modal="true" aria-labelledby="save-slots-title"><header><div><span class="map-eyebrow">LOCAL SAVES · FIVE SLOTS</span><h2 id="save-slots-title">Save slots</h2></div><button data-close="save-slots-modal" aria-label="Close save slots">×</button></header><p id="save-slots-note" class="small-note">Choose a saved story to continue.</p><div id="save-slot-list" class="save-slot-list"></div><footer class="save-slots-footer"><span id="save-slots-active">ACTIVE SLOT · SLOT 1</span><button type="button" data-close="save-slots-modal">CLOSE</button></footer></div></div>
-    <div class="modal menu-modal" id="menu-modal" hidden><div class="modal-card menu-card" role="dialog" aria-modal="true" aria-labelledby="menu-title"><header><h2 id="menu-title">The Neighbours</h2><button data-close="menu-modal" aria-label="Close menu">×</button></header><p class="small-note">Take a moment. Your story is saved on this device.</p><div class="menu-actions"><button id="resume-button" class="menu-action primary-menu-action">RESUME STORY <span>→</span></button><button id="menu-save-button" class="menu-action">SAVE CURRENT SLOT</button><button id="menu-save-slots-button" class="menu-action">SAVE SLOTS</button><button id="menu-calendar-button" class="menu-action">CALENDAR</button><button id="menu-journal-button" class="menu-action">JOURNAL</button><button id="menu-settings-button" class="menu-action">SETTINGS</button><button id="return-title-button" class="menu-action">RETURN TO TITLE</button></div></div></div>
+    <div class="modal menu-modal" id="menu-modal" hidden><div class="modal-card menu-card" role="dialog" aria-modal="true" aria-labelledby="menu-title"><header><h2 id="menu-title">The Neighbours</h2><button data-close="menu-modal" aria-label="Close menu">×</button></header><p class="small-note">Take a moment. Your story is saved on this device.</p><div class="menu-actions"><button id="resume-button" class="menu-action primary-menu-action">RESUME STORY <span>→</span></button><button id="menu-save-button" class="menu-action">SAVE CURRENT SLOT</button><button id="menu-save-slots-button" class="menu-action">SAVE SLOTS</button><button id="menu-calendar-button" class="menu-action">CALENDAR</button><button id="menu-journal-button" class="menu-action">JOURNAL</button><button id="menu-character-button" class="menu-action">CHARACTER PROFILE</button><button id="menu-settings-button" class="menu-action">SETTINGS</button><button id="return-title-button" class="menu-action">RETURN TO TITLE</button></div></div></div>
+    <div class="modal character-profile-modal" id="character-profile-modal" hidden><section class="modal-card character-profile-card" role="dialog" aria-modal="true" aria-labelledby="character-profile-title"><header class="character-profile-header"><div><span class="character-profile-kicker">THE NEIGHBOURS · PERSONAL RECORD</span><h2 id="character-profile-title">Character profile</h2><p id="character-profile-subtitle">Candy · Level 1</p></div><button type="button" data-close="character-profile-modal" aria-label="Close character profile">×</button></header><div class="character-xp-card"><div><span>OVERALL EXPERIENCE</span><strong id="character-level-value">LEVEL 1</strong></div><div class="character-xp-track"><span id="character-xp-fill"></span></div><small id="character-xp-label">0 XP · 100 XP TO NEXT LEVEL</small></div><nav class="character-profile-tabs" role="tablist" aria-label="Character profile categories"><button type="button" class="character-profile-tab is-active" data-profile-tab="attributes" role="tab" aria-selected="true">ATTRIBUTES</button><button type="button" class="character-profile-tab" data-profile-tab="skills" role="tab" aria-selected="false">SKILLS</button><button type="button" class="character-profile-tab" data-profile-tab="needs" role="tab" aria-selected="false">NEEDS & CONDITION</button></nav><section id="character-panel-attributes" class="character-profile-panel" data-profile-panel="attributes" role="tabpanel"><div class="character-profile-intro"><span>CORE ATTRIBUTES</span><p>Personal qualities develop gradually through the things you practise.</p></div><div id="character-attributes-list" class="character-stat-grid"></div></section><section id="character-panel-skills" class="character-profile-panel" data-profile-panel="skills" role="tabpanel" hidden><div class="character-profile-intro"><span>PRACTICAL SKILLS</span><p>Everyday activities build experience. Skills improve with consistent practice.</p></div><div id="character-skills-list" class="character-stat-grid"></div></section><section id="character-panel-needs" class="character-profile-panel" data-profile-panel="needs" role="tabpanel" hidden><div class="character-profile-intro"><span>DAILY CONDITION</span><p>Time affects your needs. Rest, meals, social time and leisure help restore balance.</p></div><div id="character-needs-list" class="character-stat-grid"></div><p class="character-needs-note">Needs currently affect the character profile and recover through relevant activities.</p></section><footer class="character-profile-footer"><span id="character-activities-count">0 ACTIVITIES COMPLETED</span><span>LOCAL SAVE · AUTOSAVED</span></footer></section></div>
     <div class="modal" id="credits-modal" hidden><div class="modal-card credits-card"><header><h2>Credits</h2><button data-close="credits-modal" aria-label="Close credits">×</button></header><p><strong>THE NEIGHBOURS</strong><br>A quiet, character-driven story about familiar places and the people who make them feel like home.</p><p class="small-note">An independent original project. Story, interface and implementation are being developed for this game.</p></div></div>
     <div class="toast" id="toast" role="status"></div>
   </section>
@@ -237,6 +241,64 @@ let stopPortraitBlink: (() => void) | null = null;
 let activeBlinkCharacter: CharacterKey | null = null;
 
 
+
+function renderCharacterProfile(): void {
+  const player = state.player;
+  $('#character-profile-subtitle').textContent = 'Candy · Level ' + player.level;
+  $('#character-level-value').textContent = 'LEVEL ' + player.level;
+  let previousThresholds = 0;
+  for (let level = 1; level < player.level; level += 1) previousThresholds += level * 100;
+  const nextThreshold = player.level * 100;
+  const levelProgress = player.experience - previousThresholds;
+  $('#character-xp-fill').style.width = Math.min(100, levelProgress / nextThreshold * 100) + '%';
+  $('#character-xp-label').textContent = player.experience.toLocaleString('en-IN') + ' TOTAL XP · ' + Math.max(0, nextThreshold - levelProgress) + ' XP TO NEXT LEVEL';
+  $('#character-activities-count').textContent = player.activitiesCompleted + ' ACTIVITIES COMPLETED';
+  const attributes = $('#character-attributes-list'); attributes.innerHTML = '';
+  for (const definition of ATTRIBUTE_DEFINITIONS) {
+    const value = player.attributes[definition.id], card = document.createElement('article');
+    card.className = 'character-stat-card';
+    const heading = document.createElement('div'); heading.className = 'character-stat-heading';
+    const name = document.createElement('strong'); name.textContent = definition.label;
+    const score = document.createElement('span'); score.textContent = value + ' / 100'; heading.append(name, score);
+    const bar = document.createElement('div'); bar.className = 'character-stat-track';
+    const fill = document.createElement('span'); fill.style.width = value + '%'; bar.append(fill);
+    const detail = document.createElement('small'); detail.textContent = definition.description;
+    card.append(heading, bar, detail); attributes.append(card);
+  }
+  const skills = $('#character-skills-list'); skills.innerHTML = '';
+  for (const definition of SKILL_DEFINITIONS) {
+    const progress = player.skills[definition.id], threshold = 50 + progress.level * 20;
+    const card = document.createElement('article'); card.className = 'character-stat-card';
+    const heading = document.createElement('div'); heading.className = 'character-stat-heading';
+    const name = document.createElement('strong'); name.textContent = definition.label;
+    const score = document.createElement('span'); score.textContent = 'LV ' + progress.level; heading.append(name, score);
+    const bar = document.createElement('div'); bar.className = 'character-stat-track';
+    const fill = document.createElement('span'); fill.style.width = Math.min(100, progress.xp / threshold * 100) + '%'; bar.append(fill);
+    const detail = document.createElement('small'); detail.textContent = progress.xp + ' / ' + threshold + ' XP TO NEXT LEVEL';
+    card.append(heading, bar, detail); skills.append(card);
+  }
+  const needs = $('#character-needs-list'); needs.innerHTML = '';
+  for (const definition of NEED_DEFINITIONS) {
+    const value = player.needs[definition.id], card = document.createElement('article');
+    card.className = 'character-stat-card character-need-card'; card.dataset.direction = definition.direction;
+    const heading = document.createElement('div'); heading.className = 'character-stat-heading';
+    const name = document.createElement('strong'); name.textContent = definition.label;
+    const score = document.createElement('span'); score.textContent = value + ' / 100'; heading.append(name, score);
+    const bar = document.createElement('div'); bar.className = 'character-stat-track';
+    const fill = document.createElement('span'); fill.style.width = value + '%'; bar.append(fill);
+    const detail = document.createElement('small'); detail.textContent = definition.detail;
+    card.append(heading, bar, detail); needs.append(card);
+  }
+}
+
+function advanceCharacterTime(): void {
+  state.player = advanceCharacterNeedsPeriod(state.player);
+  state.world = advanceWorldTime(state.world);
+}
+
+function recordCharacterActivity(activityId: string): void {
+  state.player = completeCharacterActivity(state.player, activityId);
+}
 
 function toast(message: string): void {
   const el = $('#toast');
@@ -1028,7 +1090,7 @@ function renderCafe(): void {
       state.flags.push('cafe-order-pending:' + orderKey + ':' + product.id);
       state.history.push('The Corner Café — Ordered ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Café order · ' + product.name, 'You ordered ' + product.name + ' for ₹' + product.price + ' and waited while it was prepared.');
-      state.world = advanceWorldTime(state.world);
+      advanceCharacterTime();
       save(true);
       renderDailyLife();
       renderCafe();
@@ -1084,7 +1146,7 @@ function chooseCafeSeat(seatId: string): void {
   state.flags.push(flag);
   state.history.push('The Corner Café — ' + seat.name + '.');
   recordJournalEntry('activity', seat.name + ' at The Corner Café', seat.description);
-  state.world = advanceWorldTime(state.world);
+  advanceCharacterTime();
   save(true);
   renderDailyLife();
   renderCafe();
@@ -1419,7 +1481,7 @@ function renderBakery(): void {
       state.flags.push('bakery-order-pending:' + orderKey + ':' + product.id);
       state.history.push('Kavya’s Bakery — Ordered ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Bakery order · ' + product.name, 'You paid ₹' + product.price + ' and waited while Kavya prepared your order.');
-      state.world = advanceWorldTime(state.world);
+      advanceCharacterTime();
       save(true);
       renderDailyLife();
       renderBakery();
@@ -1773,6 +1835,7 @@ function restoreSave(raw: string): boolean {
     }
     state = {
       version: 11,
+      player: normalizeCharacterDevelopmentState(candidate.player),
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
       world: restoredWorld,
       beatId: candidate.beatId,
@@ -2727,6 +2790,7 @@ function renderDailyLife(): void {
       recordJournalEntry('activity', result.activity.label, result.activity.description);
       recordPublicPlaceActivityVisit(result.activity.id);
       state.world = result.state;
+      recordCharacterActivity(result.activity.id);
       if (result.activity.id === 'visit-store' && !state.flags.includes('visited-provision')) state.flags.push('visited-provision');
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
       if (result.activity.id === 'visit-bakery' && !state.flags.includes('visited-bakery')) state.flags.push('visited-bakery');
@@ -3097,7 +3161,7 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   neighbourHomeActionFeedback = { homeId: home.id, roomId: room.id, hotspotId: hotspot.id, text: body };
   recordJournalEntry(action === 'talk' || action === 'knock' ? 'people' : 'activity', title, body, actionFlag);
   if (['talk', 'sit', 'help', 'play'].includes(action)) {
-    state.world = advanceWorldTime(state.world);
+    advanceCharacterTime();
     renderDailyLife();
   }
   save(true);
@@ -3222,7 +3286,7 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
       : 'You sit for a few minutes and watch the day move past the veranda.';
   state.history.push(day + ' · ' + period + ' — ' + response);
   recordJournalEntry('activity', hotspot.name, response);
-  state.world = advanceWorldTime(state.world);
+  advanceCharacterTime();
   save(true);
   renderDailyLife();
   renderHomeExploration();
@@ -3322,7 +3386,7 @@ function renderComputerProjects(container: HTMLElement): void {
       state.flags.push(task.completionFlag);
       state.history.push('Computer — ' + task.title + '.');
       recordJournalEntry('personal', task.title, task.description);
-      state.world = advanceWorldTime(state.world);
+      advanceCharacterTime();
       save(true);
       renderComputerApp();
     });
@@ -3413,7 +3477,7 @@ function renderComputerArticle(container: HTMLElement, article: typeof COMPUTER_
     state.flags.push(readFlag);
     state.history.push('Computer browser — Read “' + article.title + '”.');
     recordJournalEntry('personal', article.title, article.body);
-    state.world = advanceWorldTime(state.world);
+    advanceCharacterTime();
     save(true);
     renderComputerApp();
   });
@@ -3498,7 +3562,8 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
         state.history.push(choice.response);
         applyPersonalActivityCompletionFlags(state.flags, event, choice);
         recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
-        if (state.mode === 'free-roam' && advanceTime) state.world = advanceWorldTime(state.world);
+        if (state.mode === 'free-roam' && advanceTime) recordCharacterActivity(event.id);
+        if (state.mode === 'free-roam' && advanceTime) advanceCharacterTime();
         $('#personal-activity-modal').hidden = true;
         save(true);
         if (state.mode === 'free-roam') renderDailyLife();
@@ -3544,7 +3609,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
           const outcomeMemory = 'Ananya Chapter One outcome: ' + (event.ending ?? 'cordial') + '. Key choices are preserved in the chapter flags.';
           if (!state.memories.ananya.includes(outcomeMemory)) state.memories.ananya.push(outcomeMemory);
         }
-        if (state.mode === 'free-roam') state.world = advanceWorldTime(state.world);
+        if (state.mode === 'free-roam') advanceCharacterTime();
         $('#character-arc-modal').hidden = true;
         save(true);
         if (state.mode === 'free-roam') renderDailyLife();
@@ -3575,7 +3640,10 @@ function spendTimeWithPerson(person: VisiblePerson): void {
     ?? 'You exchange a few friendly words before getting on with the day.';
   state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + exchange);
   recordJournalEntry('people', 'A little time with ' + person.name, exchange);
-  state.world = advanceWorldTime(state.world);
+  state.player = awardSkillExperience(state.player, 'communication', 5);
+  state.player = awardSkillExperience(state.player, 'listening', 3);
+  state.player = adjustCharacterNeeds(state.player, { social: 12, stress: -3 });
+  advanceCharacterTime();
   save(true);
   renderDailyLife();
 }
@@ -3833,6 +3901,16 @@ $('#menu-button').addEventListener('click', () => {
 $('#resume-button').addEventListener('click', () => { $('#menu-modal').hidden = true; });
 $('#menu-save-button').addEventListener('click', () => save());
 $('#menu-settings-button').addEventListener('click', () => { $('#menu-modal').hidden = true; updateSettingsSlotNote(); $('#settings-modal').hidden = false; });
+$('#menu-character-button').addEventListener('click', () => {
+  $('#menu-modal').hidden = true; renderCharacterProfile(); $('#character-profile-modal').hidden = false;
+});
+document.querySelectorAll<HTMLButtonElement>('[data-profile-tab]').forEach(button => button.addEventListener('click', () => {
+  const tab = button.dataset.profileTab;
+  document.querySelectorAll<HTMLButtonElement>('[data-profile-tab]').forEach(item => {
+    const active = item === button; item.classList.toggle('is-active', active); item.setAttribute('aria-selected', String(active));
+  });
+  document.querySelectorAll<HTMLElement>('[data-profile-panel]').forEach(panel => { panel.hidden = panel.dataset.profilePanel !== tab; });
+}));
 $('#return-title-button').addEventListener('click', () => {
   save(true);
   $('#menu-modal').hidden = true;
@@ -3859,7 +3937,7 @@ $('#explore-button').addEventListener('click', () => { clearAutoSkipTimer(); sho
 $('#daily-wait-button').addEventListener('click', () => {
   const oldDay = currentWorldDay(state.world);
   const oldPeriod = currentWorldPeriod(state.world);
-  state.world = advanceWorldTime(state.world);
+  advanceCharacterTime();
   state.history.push('Waited through ' + oldPeriod.toLowerCase() + ' on ' + oldDay.toLowerCase() + '.');
   recordJournalEntry('activity', 'A quiet stretch of time', 'Candy waited through ' + oldPeriod.toLowerCase() + ' on ' + oldDay.toLowerCase() + '.');
   save(true);
@@ -4038,7 +4116,7 @@ function spendTimeWithTeaRegular(person: VisiblePerson): void {
     ?? 'You exchange a few friendly words before the next customer steps up to the counter.';
   state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + exchange);
   recordJournalEntry('people', 'A little time with ' + person.name, exchange);
-  state.world = advanceWorldTime(state.world);
+  advanceCharacterTime();
   save(true);
   renderDailyLife();
   renderTeaStallRegulars();
