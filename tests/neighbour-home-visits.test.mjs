@@ -558,7 +558,7 @@ test('a saved visit cannot restore a family-only room for an invited guest', () 
 
 test('each neighbour household keeps its own authored room and activity signature', () => {
   const signatures = {
-    'ananya-home': { rooms: ['ananya-study', 'family-room', 'garden'], hotspots: ['family-noticeboard', 'tulsi-plant'] },
+    'ananya-home': { rooms: ['ananya-study', 'family-room', 'garden'], hotspots: ['family-noticeboard', 'garden-play-space'] },
     'meera-home': { rooms: ['workroom', 'balcony'], hotspots: ['photo-wall', 'editing-desk', 'print-rack'] },
     'devika-home': { rooms: ['study', 'balcony-garden'], hotspots: ['library-shelves', 'reading-chair', 'tea-tray'] },
     'shetty-home': { rooms: ['family-room', 'back-garden'], hotspots: ['isha-design-board', 'game-shelf', 'kabir-builds'] },
