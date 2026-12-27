@@ -1040,6 +1040,18 @@ He says they can ask. He simply wants the question to be clear. If they want his
 He says that would be unfair to the residents and to the person who eventually has to do the work. A neighbourly conversation should not create an assurance nobody intended to give.
 
 He closes the phone and returns to his client note. His boundary is not a refusal to be part of the neighbourhood. It is a way to remain part of it without making promises he cannot keep.
+
+Kiran says he has had to learn the difference between being useful and being available for everything. People often ask him a quick question because they know what he does for a living. He does not mind explaining a general point, but he has to be careful when the question concerns a real structure.
+
+**KIRAN:** "If I give you a confident answer without checking, it may feel helpful for five minutes. After that, it can become a problem."
+
+He says that is why he asks what the person actually needs. Sometimes they only want to know whether a visible concern should be reported. Sometimes they want a professional assessment. Those are different requests and need different responses.
+
+I ask whether he worries that people think he is being formal.
+
+He says he would rather sound formal for a moment than leave someone with a false assurance. He can still be a neighbour. He can still listen. He simply will not blur the line between a conversation and a professional inspection.
+
+The scene leaves the technical issue unresolved, as it should. The right next step is a proper report, not a confident guess.
 ---
 
 ## C2-22 — A notice for someone arriving late
@@ -1169,6 +1181,25 @@ She says she can prepare a clean digital copy from the same layout, but the boar
 - **A simple diagram.** She says the diagram helps, but it cannot replace the words.
 
 She writes down the two formats as a production task for herself, not as an ongoing duty. The residents will still need to keep the information current if the arrangement changes.
+
+Isha says she is trying to make the notice readable without making it feel like a warning. She wants a person to understand what is happening and feel free to ask a question, not feel that they have arrived after a decision has been made.
+
+**ISHA:** "The page has to tell the truth about how unfinished the plan still is."
+
+She asks whether the word *trial* sounds too temporary, as if the residents do not know what they are doing. I say it sounds honest.
+
+She nods. The residents are testing a layout. They are not pretending to have solved every issue. The notice can say that clearly without apologising for it.
+
+She also wants to avoid language that makes the reader feel they have missed something important. A person who arrives late should not have to reconstruct the previous conversations to understand the current arrangement.
+
+**CHOICE — What should the notice make clear first?**
+
+- **What is being tested.** The reader can understand the current physical change.
+- **How long the trial is expected to last.** The reader knows it is not indefinite.
+- **What has not been decided.** The reader does not mistake the trial for a permanent rule.
+- **How to raise a concern.** The reader knows there is a way to be heard without joining a meeting.
+
+Isha keeps all four points in the working file, but she will test which order makes the page easiest to understand.
 ---
 
 
@@ -1264,6 +1295,20 @@ I ask whether Meera will include the image in her sequence.
 She says perhaps, but only if it adds something beyond atmosphere. She does not want to use rain as decoration. If the image helps show that the square changes under ordinary weather, it may belong. If it only makes the page look dramatic, she can leave it out.
 
 The decision remains hers. The weather has given them a useful observation, but it does not have to become a photograph or a new project.
+
+Ajja says he does not want the residents to use the rain as a reason to stop the whole discussion. Weather is part of the place, but one shower should not become the only condition they design around.
+
+**AJJA:** "If we wait for a day when nothing changes, we'll be waiting a long time."
+
+He says the residents can record the wet patch and report it if it needs checking. They can still compare the bench positions on a dry day. One question does not have to block the other.
+
+I ask whether he thinks the square should be designed for the monsoon.
+
+He says it should be used sensibly through the monsoon, but that does not mean every ordinary activity must continue during heavy rain. People can choose a different route or wait until the weather eases. The layout should not promise comfort in every condition.
+
+If Meera is present, she says that is also why she wants the photograph captions to include weather and time. A viewer should know the conditions rather than infer them.
+
+The rain has made one thing visible. It has not turned the residents into drainage experts.
 ---
 
 ## C2-24 — The corner after school
@@ -1369,6 +1414,18 @@ She says she would rather the residents keep a little flexibility than install s
 If Kabir is present, he asks whether the square could have a place for his paper spinner. Deepa asks where he would put it without blocking anyone. He points to the veranda at home instead and decides that is easier. She does not promise to make the public square into a play area.
 
 The scene closes with the children moving on to their own activity. Deepa has another perspective to consider, not another task to manage.
+
+Deepa says she sometimes sees adults praise children for being "well behaved" when what they really mean is that the children did not take up much space. She does not want the square to be designed around the idea that the best child is the one who can be invisible.
+
+**DEEPA:** "Children should be able to use a place without being treated as a problem. But they also need to learn that other people use it too."
+
+She says the balance is not achieved by giving children the whole square or by asking them to stay at the edge. It comes from a layout that allows movement, a little play and a clear route through.
+
+I ask whether the residents should make a rule about noise.
+
+She says there is no need to invent one before a problem exists. Ordinary voices and play are part of a neighbourhood. If something genuinely becomes disruptive, the residents can discuss that specific situation rather than writing a rule for every possible afternoon.
+
+The scene ends with Deepa returning to her own plans. She is not assigned to supervise the square, and the children are not required to entertain the residents.
 ---
 
 
@@ -1471,6 +1528,18 @@ I ask whether that means the notice should show a version date.
 Kavitha says a date could help, provided it is clear what the date refers to. Sandeep says the current position matters more than a history of every adjustment.
 
 They settle on a simple principle: keep the present information visible, and do not leave an outdated page in place after the residents have made a meaningful change. Neither volunteers to own the noticeboard. They have helped clarify the principle, and the residents can decide who wants to act on it.
+
+Sandeep says a temporary plan should have a visible review point. Otherwise people may stop noticing that it is temporary.
+
+**SANDEEP:** "A date gives the arrangement an end to answer to. It doesn't mean the residents must make a final decision on that exact day."
+
+Kavitha agrees. The review point can be a time to ask whether the layout should stay, change or return to its earlier position. It should not be a deadline that forces agreement.
+
+I ask whether the notice should include the names of people involved.
+
+Kavitha says that would make the page feel like a list of responsible parties. Unless the residents have agreed to a named contact, the notice should not invent one. Sandeep says the information should describe the arrangement rather than advertise who organised it.
+
+They agree that the residents should be able to read the notice without feeling they are entering someone else's project. It is a shared place, not a campaign.
 ---
 
 ## C2-26 — A game without a host
@@ -1574,6 +1643,20 @@ I ask whether he would ever tell a guest that he wants to stop playing.
 He says yes. He does not think being a host means staying available until everyone else is finished. A good evening can end while people are still having a good time.
 
 He asks whether I want to choose the next game. If I do, he plays it with me. If I don't, he closes the list and we talk. The scene does not force a game choice or a future invitation.
+
+Rohan says he is learning that a good host does not need to fill every silence. Sometimes people are thinking about the game. Sometimes they are waiting for someone to finish a round. Sometimes they are simply comfortable.
+
+**ROHAN:** "I used to think a quiet room meant I had forgotten to do something."
+
+I ask whether he still feels responsible when someone is not having fun.
+
+He says he notices, but he no longer assumes the solution is to change everything. He can ask whether the person wants another game or would rather watch. He cannot make every person enjoy the same evening.
+
+He asks what I would do if I arrived at a gathering and did not want to play. I can say I would watch, talk or leave. Rohan says those are all normal choices.
+
+**ROHAN:** "I want people to feel welcome. I don't want them to feel trapped."
+
+He saves the game and puts the controller down. The friendship remains open without a fixed schedule.
 ---
 
 ## C2-27 — The rehearsal that can stop
