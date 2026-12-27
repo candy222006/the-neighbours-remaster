@@ -66,3 +66,43 @@ test('unknown activity IDs and invalid skill awards do not change progression', 
   assert.equal(development.awardSkillExperience(state, 'not-a-skill', 10), state);
   assert.equal(development.awardSkillExperience(state, 'cooking', -1), state);
 });
+
+test('attribute growth is linked to sustained skill practice', () => {
+  let state = development.createCharacterDevelopmentState();
+  for (let i = 0; i < 20; i += 1) state = development.awardSkillExperience(state, 'fitness', 10);
+  assert.equal(state.attributes.physicality, 51);
+  assert.equal(state.attributes.stamina, 50);
+});
+
+test('quick care and home routines recover the matching needs', () => {
+  let state = development.createCharacterDevelopmentState();
+  state = development.adjustCharacterNeeds(state, { thirst: -10, hunger: 30, hygiene: -20, energy: -25 });
+  state = development.adjustCharacterNeeds(state, { thirst: -35 });
+  state = development.completeCharacterActivity(state, 'freshen-up');
+  state = development.completeCharacterActivity(state, 'home-rest');
+  assert.equal(state.needs.thirst, 0);
+  assert.equal(state.needs.hygiene, 100);
+  assert.equal(state.needs.energy, 77);
+  assert.equal(state.needs.sleep, 100);
+});
+
+test('developer progression controls clamp invalid input by rejecting it', () => {
+  const initial = development.createCharacterDevelopmentState();
+  assert.equal(development.setCharacterAttribute(initial, 'intelligence', 101), initial);
+  assert.equal(development.setCharacterSkillLevel(initial, 'cooking', 0), initial);
+  assert.equal(development.setCharacterNeed(initial, 'hunger', -1), initial);
+  assert.equal(development.grantCharacterExperience(initial, 0), initial);
+  const updated = development.grantCharacterExperience(initial, 500);
+  assert.equal(updated.level, 3);
+  assert.equal(updated.experience, 500);
+});
+
+test('all registered skill and need identifiers are unique and bounded', () => {
+  const state = development.createCharacterDevelopmentState();
+  const skillIds = Object.keys(state.skills);
+  const needIds = Object.keys(state.needs);
+  assert.equal(skillIds.length, new Set(skillIds).size);
+  assert.equal(needIds.length, new Set(needIds).size);
+  assert.ok(skillIds.length >= 25);
+  assert.equal(needIds.length, 8);
+});
