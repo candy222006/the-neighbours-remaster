@@ -173,7 +173,7 @@ Mira's role is systems support, integration and regression testing only. Avi own
 
 At the time this plan was written, the following known work exists in open or stacked branches/PRs. Refresh status before relying on it; branch names and PR numbers are pointers, not proof of completion.
 
-- **Homes/interiors:** connected-neighbour-interiors / PR #157 and related doorway-transition work; grandparents' expansion PR #256.
+- **Homes/interiors:** connected-neighbour-interiors / PR #157 is merged (exact-head CI #52018349585 passed); grandparents' expansion PR #256 is open and its exact-head Verify run #52126462129 passed.
 - **Phone:** PRs #230, #233, #234 and #238.
 - **Computer:** PRs #239–#244.
 - **Battle royale phone game:** PR #236 foundation and PR #247 Android controls.
@@ -216,3 +216,4 @@ Record only meaningful phase transitions, decisions that change execution order,
 | Date | Phase | Update | Evidence / next action |
 |---|---|---|---|
 | 27 Dec 2026 | Plan established | Feature completion is explicitly ahead of the dedicated Android optimization pass. | Begin at Phase 0, then execute phases in order. |
+| 27 Dec 2026 | Phase 0 — in progress | Confirmed PR #157 is merged and its exact-head CI passed; PR #256's exact-head Verify run #52126462129 passed. PR #256 remains open/draft for Avi's review. | Continue auditing open feature branches and dependencies before expanding the grandparents' home slice. |
