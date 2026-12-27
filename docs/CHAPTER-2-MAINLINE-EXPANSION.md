@@ -961,6 +961,26 @@ She is not offering to advise the residents. She is recognising the difference b
 - **Say the first attempt was useful even though it was imperfect.** Tara agrees. A first version can reveal what needs another try.
 - **Say you would rather not judge it.** Tara accepts that. The residents can continue observing without Candy having to take a side.
 
+Tara takes her phone from her bag. She has a short recording from rehearsal, only a few seconds long. She plays it quietly enough that it does not take over the square.
+
+**TARA:** I kept changing this transition after everyone left. It sounded fine when I played it alone, but I couldn't tell whether it worked with the rest.
+
+She says the group has a version everyone understands now. It is not perfect, but if she keeps sending a new version every day, nobody will know which one they are meant to rehearse. She is deciding whether to leave it alone until they can hear it together.
+
+**CHOICE**
+
+- **Tell her to keep the current version until the group hears it together.**  
+  Tara agrees. One shared reference is better than several private revisions. She saves the recording with a clear date and closes the file.
+
+- **Ask whether she still likes the transition.**  
+  She listens once more. **TARA:** Yes. I just don't know if it's the best version yet. That can wait until we hear it in context.
+
+- **Suggest sending both versions with a short explanation.**  
+  Tara considers it, then decides not to create another round of messages. The group can compare them during rehearsal, when everyone can hear the sequence.
+
+- **Say it may be time to stop for today.**  
+  She smiles. **TARA:** You sound like someone who has heard me play the same eight seconds too many times. She closes the recording.
+
 Tara adjusts the strap on her bag and stands.
 
 **TARA:** We kept our rehearsal version for now. We'll hear it again with everyone next time. No point changing it five times before we know what the group needs.
