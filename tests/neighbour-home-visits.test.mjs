@@ -371,3 +371,15 @@ test('authored grandparents home inspection records survive the general save fla
   assert.ok(retained.includes('home-inspected:kitchen:water-jug'));
   assert.ok(!retained.includes('home-inspected:unknown-room:unknown-hotspot'));
 });
+
+
+test('talk, knock and family play require a resident to be present', () => {
+  assert.equal(visits.neighbourHomeActionRequiresResident('talk'), true);
+  assert.equal(visits.neighbourHomeActionRequiresResident('knock'), true);
+  assert.equal(visits.neighbourHomeActionRequiresResident('play'), true);
+  assert.equal(visits.neighbourHomeActionRequiresResident('look'), false);
+  assert.equal(visits.neighbourHomeActionRequiresResident('browse'), false);
+  assert.equal(visits.neighbourHomeActionRequiresResident('sit'), false);
+  assert.equal(visits.neighbourHomeActionRequiresResident('help'), false);
+  assert.equal(visits.neighbourHomeActionRequiresResident('leave'), false);
+});
