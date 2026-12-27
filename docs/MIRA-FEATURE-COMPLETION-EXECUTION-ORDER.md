@@ -438,3 +438,16 @@ These results are branch-head automated checks only. They do not prove that feat
 - Current exact heads for #263–#265 are #263 `bd829de5713712f4c55ad6a16fbe31d80f5e4c1c`, #264 `3f2727cee38f1aa39823d669ccfc8f233b296800`, #265 `6ac9cff88b9d9c19622431d2b75aead3bbcf24f6`. No workflow runs exist for these heads under the `pull_request` event.
 - Inspected `.github/workflows/verify.yml`: Verify is configured only for pushes to `main` and pull requests whose base is `main`. Since #263–#265 intentionally target the #261 foundation branch, GitHub does not trigger this workflow for them. Do not misreport missing runs as failures or as successful verification. Avoid retargeting those dependent PRs to `main` merely to force CI because that would duplicate the foundation diff in separate review requests. The correct verification point is a controlled combined main-based integration branch after Avi approves the integration sequence.
 - No merge performed; #261–#265 remain open.
+
+
+### Phase 0 audit — 27 Dec 2026, home-navigation integration contract
+
+A direct patch review of PR #227 (shared room-navigation resolver) and PR #256 (grandparents' home expansion) confirms they must be integrated as one coordinated home-navigation slice, not independently:
+
+- #256 adds the entrance hall as a fourth direct exit from the living room, and adds dining room / garden exits from the kitchen / veranda. The seven-room graph is reciprocal and the new spaces have three non-story hotspots each.
+- #227's shared resolver correctly reads the live HOME_ROOMS registry, so its runtime navigation will expose the newly added entrance automatically once both changes are present.
+- However, #227's existing focused test still hard-codes the old living-room exits as ['kitchen', 'veranda', 'bedroom']; after #256 is applied, that expectation must include 'entrance'. This is a concrete integration-test conflict, not a reason to drop either feature.
+- #227 also changes the neighbour-home visit test loader to compile and link the shared resolver; preserve that loader change when combining the branches.
+- Integration acceptance must run the complete home-room, room-navigation, neighbour-home-visit and pet suites together, then story/relationship validation, type-check and production build on the exact combined head. Do not claim a combined result until that run exists.
+
+Decision: retain both PRs; sequence the shared resolver with the seven-room graph, update the stale living-room expectation, and add/retain cross-checks that all seven rooms are reachable and every connection is reciprocal. No branch retarget, merge or manual gameplay/device test performed. Avi remains the merge decision-maker.
