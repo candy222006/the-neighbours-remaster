@@ -215,3 +215,18 @@ The screenplay-level Chapter Two choice map keeps seven consequential moments: t
 
 The Chapter Two choice map keeps seven consequential moments: C2-01 and C2-12 are the two shared-space anchor choices, with five additional screenplay choice moments at C2-28, C2-43, C2-47, C2-58 and C2-60. The script expresses the first two with its existing PLAYER CHOICES format and the other five with CHOICE markers. Ordinary conversation variants are not additional player prompts. This is a screenplay target, not a claim that all seven are implemented in the current runtime.
 
+
+
+## Dialogue-choice cadence and ordinary conversation — 28 December 2026
+
+The consolidated campaign target is **4 / 7 / 3 / 3 / 2 / 3 / 4 major story-choice moments** across Chapters One through Seven. These are story/dialogue decisions, not ordinary life-simulation activity choices. The two-week Chapter Two carries seven distinct moments; standard chapters stay within two to four.
+
+- **Chapter Two:** seven major moments remain (C2-01, C2-12, C2-28, C2-43, C2-47, C2-58, C2-60). Secondary prompt-like follow-ups in C2-22, C2-43, C2-44, C2-46, C2-47 and C2-49 were converted into continuous authored dialogue. The remaining 31 FLOWING DIALOGUE VARIATIONS labels are author-only response material, not player prompts. C2-26's game/talk/leave behaviour is an ordinary optional activity, not another story-choice moment.
+- **Chapter Three:** exactly three player-facing choice moments (C3-09, C3-11, C3-12). All ordinary dialogue variations were converted into continuous scenes; no remaining Candy-can-ask menu prompts or FLOWING labels remain. C3-11's one selected framing memory is recalled conditionally in C3-17.
+- **Chapter Four:** three player-facing moments remain (C4-04, C4-17, C4-19). Routine prompts in C4-01, C4-07, C4-15, C4-18 and C4-20, plus follow-up variations after C4-04 and C4-17, were converted into continuous dialogue.
+- **Chapter Five:** two player-facing moments remain. Follow-up prompts in C5-14, C5-17, C5-20 and C5-21 were converted into continuous dialogue. C5-13's choice of where to spend time during the gathering remains ordinary activity freedom, not a story-dialogue menu.
+- **Chapter Six:** three player-facing moments remain. Follow-up prompts in C6-04, C6-05, C6-06, C6-07 and C6-11 were converted into continuous dialogue.
+- **Chapter Seven:** four player-facing moments remain. Follow-up prompts in C7-09, C7-10, C7-12 and C7-15 were converted into continuous dialogue. C7-15's invitation is handled as an ordinary optional encounter; staying or leaving does not create a relationship gate.
+- **Chapter One:** the four-choice editorial target is documented in the screenplay, but the existing runtime still has additional dialogue/activity choice arrays. Its later narrative/runtime consolidation must turn routine dialogue prompts into flowing conversation while preserving genuine activity freedom and all missed-scene safeguards.
+
+All remaining FLOWING DIALOGUE VARIATIONS labels in Chapters Two and Four through Seven are author-only alternatives. They must be folded into authored conversation by the integration pass and must never be rendered as player-choice menus. The central story and major character arcs remain accessible on a normal playthrough; optional discoveries may add detail but do not gate mainline comprehension.
