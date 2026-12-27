@@ -969,11 +969,11 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   const message=shell.querySelector<HTMLElement>('[data-message]')!;
   const hud={alive:shell.querySelector<HTMLElement>('[data-alive]')!,health:shell.querySelector<HTMLElement>('[data-health]')!,armour:shell.querySelector<HTMLElement>('[data-armour]')!,kills:shell.querySelector<HTMLElement>('[data-kills]')!,ammo:shell.querySelector<HTMLElement>('[data-ammo]')!,zone:shell.querySelector<HTMLElement>('[data-zone]')!};
   const input:BattleInput={moveX:0,moveY:0,aimX:1,aimY:0,fire:false};
-  let running=false,last=0,raf=0,mouse={x:canvas.width/2,y:canvas.height/2},pointerDown=false,stickPointer=-1;
+  let running=false,last=0,raf=0,mouse={x:canvas.width/2,y:canvas.height/2},stickPointer=-1;
   const keys=new Set<string>();
   const setMessage=(value:string)=>{message.textContent=value;};
   const draw=()=>{
-    const p=battleState.player,scale=Math.min(canvas.width/1500,canvas.height/1000),camX=p.x-canvas.width/2,camY=p.y-canvas.height/2;
+    const p=battleState.player,camX=p.x-canvas.width/2,camY=p.y-canvas.height/2;
     ctx.clearRect(0,0,canvas.width,canvas.height);
     ctx.fillStyle='#426d4c';ctx.fillRect(0,0,canvas.width,canvas.height);
     ctx.save();ctx.translate(-camX,-camY);
@@ -991,7 +991,7 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
     if(battleState.ended){overlay.hidden=false;overlay.querySelector('strong')!.textContent=battleState.result==='victory'?'VICTORY':'ELIMINATED';overlay.querySelector('span')!.textContent=battleState.result==='victory'?'YOU ARE THE LAST ONE STANDING':'YOU SURVIVED '+Math.floor(battleState.elapsed)+' SECONDS';start.textContent='PLAY AGAIN';}
   };
   const aimAtNearest=()=>{const p=battleState.player;const target=battleState.bots.filter(b=>b.alive).sort((a,b)=>Math.hypot(a.x-p.x,a.y-p.y)-Math.hypot(b.x-p.x,b.y-p.y))[0];if(target){input.aimX=target.x-p.x;input.aimY=target.y-p.y;}};
-  const loop=(now:number)=>{if(!running)return;const dt=Math.min(.05,(now-last)/1000||0);last=now;
+  const loop=(now:number)=>{if(!running)return;if((desktop&&$('#computer-modal').hidden)||(!desktop&&$('#phone-modal').hidden)){stopBattleArena();return;}const dt=Math.min(.05,(now-last)/1000||0);last=now;
     input.moveX=(keys.has('d')||keys.has('arrowright')?1:0)-(keys.has('a')||keys.has('arrowleft')?1:0);
     input.moveY=(keys.has('s')||keys.has('arrowdown')?1:0)-(keys.has('w')||keys.has('arrowup')?1:0);
     if(desktop){const rect=canvas.getBoundingClientRect(),wx=(mouse.x-rect.left)/rect.width*canvas.width,wy=(mouse.y-rect.top)/rect.height*canvas.height;input.aimX=wx-canvas.width/2;input.aimY=wy-canvas.height/2;}
@@ -1019,7 +1019,7 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   stick.addEventListener('pointermove',e=>{if(stickPointer!==e.pointerId)return;const r=stick.getBoundingClientRect(),dx=(e.clientX-(r.left+r.width/2))/(r.width*.38),dy=(e.clientY-(r.top+r.height/2))/(r.height*.38);input.moveX=Math.max(-1,Math.min(1,dx));input.moveY=Math.max(-1,Math.min(1,dy));const knob=stick.querySelector<HTMLElement>('span')!;knob.style.transform='translate('+input.moveX*25+'px,'+input.moveY*25+'px)';});
   const endStick=()=>{stickPointer=-1;input.moveX=0;input.moveY=0;stick.querySelector<HTMLElement>('span')!.style.transform='';};stick.addEventListener('pointerup',endStick);stick.addEventListener('pointercancel',endStick);
   canvas.addEventListener('pointermove',e=>{mouse={x:e.clientX,y:e.clientY};});
-  canvas.addEventListener('pointerdown',e=>{if(desktop){pointerDown=true;input.fire=true;}});const pointerUp=()=>{pointerDown=false;input.fire=false;};window.addEventListener('pointerup',pointerUp);
+  canvas.addEventListener('pointerdown',e=>{if(desktop){input.fire=true;}});const pointerUp=()=>{input.fire=false;};window.addEventListener('pointerup',pointerUp);
   const keyDown=(e:KeyboardEvent)=>{const key=e.key.toLowerCase();if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright',' '].includes(key))e.preventDefault();keys.add(key);if(key==='r')reloadBattleWeapon(battleState);if(key===' '){input.fire=true;aimAtNearest();}};
   const keyUp=(e:KeyboardEvent)=>{const key=e.key.toLowerCase();keys.delete(key);if(key===' ')input.fire=false;};
   window.addEventListener('keydown',keyDown);window.addEventListener('keyup',keyUp);
