@@ -255,7 +255,7 @@ const ACTIVITY_REWARDS: Record<string, ActivityReward[]> = {
   'visit-cafe': [{ skill: 'communication', xp: 2 }],
   'visit-pharmacy': [{ skill: 'first-aid', xp: 1 }],
   'visit-clothing-store': [{ skill: 'financial-literacy', xp: 1 }],
-  'ananya-garden': [{ skill: 'gardening', xp: 5 }, { skill: 'empathy', xp: 2 }],
+  'ananya-garden': [{ skill: 'gardening', xp: 5 }, { skill: 'teamwork', xp: 2 }],
   'ananya-lane-cleanup': [{ skill: 'household', xp: 5 }, { skill: 'fitness', xp: 4 }, { skill: 'listening', xp: 2 }, { skill: 'teamwork', xp: 4 }, { skill: 'leadership', xp: 2 }],
   'freshen-up': [{ skill: 'self-care', xp: 5, needs: { hygiene: 35, stress: -2 } }],
   'sort-project-files': [{ skill: 'organisation', xp: 8 }, { skill: 'time-management', xp: 4 }, { skill: 'digital-literacy', xp: 4 }],
