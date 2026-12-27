@@ -177,9 +177,25 @@ She returns to the book. Candy may stay for a few minutes or leave. The scene en
 # ACT II — TWO MEMORIES OF ONE TRADITION
 
 ## C6-05 — Ajji's version
-**Window:** Week Three, main story anchor.  
+
+**Window:** Week Three, Friday evening, 18 December 2026; main story anchor.  
 **Location:** Grandparents' home, kitchen or veranda.  
-**Cast:** Ajji; Candy. This scene establishes her perspective without requiring an earlier optional family conversation.
+**Cast:** Ajji; Candy. This scene establishes her perspective without requiring an earlier optional family conversation.  
+**Thread:** The old outing is remembered through the work that made it possible, not only the destination.
+
+Ajji is sorting a small stack of photographs. They are not arranged chronologically. A few have been placed beside a notebook, while others are still inside an old envelope. She has set one photograph aside because the date on the back is difficult to read.
+
+Ajja picks it up when he passes.
+
+**AJJA:** This was before the paint changed.
+
+**AJJI:** The paint changed twice.
+
+**AJJA:** Then it was before the first change.
+
+Ajji tells him that the date is written on the back, but the handwriting is difficult to read. Ajja says he remembers the day. Ajji says he remembers the weather and has invented the rest.
+
+They disagree about whether the photograph was taken during a visit or after someone had already left. Neither is upset. Their memories are different, and neither can prove the other wrong. Ajja returns the photograph to the table and leaves the rest of the envelope alone.
 
 Ajji describes the old year-end outing. She remembers the preparation: deciding what to carry, checking the weather, making sure the house was settled before leaving. She liked going out, but she did not like how the outing sometimes became a responsibility she had to organise.
 
@@ -188,14 +204,14 @@ Ajji describes the old year-end outing. She remembers the preparation: deciding 
 She is not criticising him. She simply remembers a different part of the day.
 
 **CHOICE**
-- Ask whether she enjoyed the outing anyway.  
+- **Ask what they remember most clearly about the photograph.**  
+  Ajja remembers the road being dusty. Ajji remembers someone spilling tea and trying to hide it. Their memories describe different parts of the same afternoon.
+- **Ask whether she enjoyed the outing anyway.**  
   **AJJI:** Yes. That is why I remember it. Both things can be true.
-- Ask what she would change now.  
+- **Ask what she would change now.**  
   **AJJI:** I would leave later, carry less, and come home when I want.
-- Tell her Ajja seems excited about it.  
+- **Tell her Ajja seems excited about doing it again.**  
   **AJJI:** He is allowed to be. I am allowed to decide too.
-
-Ajji says she will talk to Ajja when she has thought about it.
 
 Ajji remembers one particular year when the outing nearly did not happen. The weather had changed twice, somebody had called with a family errand, and she had already prepared food to take along. Ajja remembers the day as the one when they finally found a quiet place to sit. Ajji remembers spending the morning trying to decide whether they should leave at all.
 
@@ -205,18 +221,18 @@ She says she liked the outing once they were there. She also remembers that the 
 
 Candy can ask whether she wishes she had said something, whether Ajja knew, or what would make a new outing feel worthwhile.
 
-- Ask whether she wishes she had said something.  
+- **Ask whether she wishes she had said something.**  
   **AJJI:** Perhaps. But I also understand why I didn't. We were both trying to have a nice day. I thought mentioning the work would spoil it.
-- Ask whether Ajja knew.  
+- **Ask whether Ajja knew.**  
   **AJJI:** He knew I was tired. I don't think he knew how much of the preparation I was carrying. I didn't show him all of it.
-- Ask what would make a new outing worthwhile.  
+- **Ask what would make a new outing worthwhile.**  
   **AJJI:** Leaving without rushing. Taking less. Knowing I can come home when I've had enough. And not having to decide every detail alone.
 
-She does not ask Candy to take her side. She says Ajja remembers the same day through the part he enjoyed, and that memory is real too. She wants to tell him what she remembers without making him feel that the outing was a mistake.
+She does not ask Candy to tell Ajja what she said. She may speak to him herself when she is ready. The photograph stays beside the notebook. They can write the date more clearly another day; they do not need to invent a story on its back.
 
-**AJJI:** I want to go somewhere with him. I just don't want to repeat the whole arrangement because it used to be ours.
+**Continuity:** The old photograph is a memory prompt, not proof of a specific date or location. Ajji's account is her perspective. It does not establish that Ajja knew every part of the preparation at the time.
 
-She folds the note she has been using to remember the route and puts it away. She will speak to Ajja when they are both ready.
+
 
 ## C6-06 — Ajja's version
 **Window:** Week Three, main story anchor.  
@@ -385,11 +401,13 @@ The scene reinforces that friendship does not require identical interests.
 # ACT III — THE OUTING THEY CHOOSE
 
 ## C6-11 — The route changes
-**Window:** Final week of December, main story anchor.  
-**Location:** Grandparents' home.  
-**Cast:** Ajja, Ajji; Candy.
 
-Ajja and Ajji have decided to go out together, but not on the old route. They choose a shorter outing with a place to sit and an easy way to return if either of them gets tired. The destination must be an already-established town location, selected to fit the actual route and weather.
+**Window:** Final week of December, Monday 28 December 2026; main story anchor.  
+**Location:** Grandparents' home.  
+**Cast:** Ajja, Ajji; Candy.  
+**Thread:** They choose the outing they want now, rather than reproducing the old one.
+
+Ajja and Ajji have spoken about the old outing separately. They have not yet chosen a route. Ajja has a map open on the table, but he has not marked a date. Ajji has put a small notebook beside it, with a few practical notes: weather, a place to sit, and how easily they can return.
 
 **AJJA:** I thought about the old route.
 
@@ -399,26 +417,59 @@ Ajja and Ajji have decided to go out together, but not on the old route. They ch
 
 **AJJI:** Very romantic.
 
-They laugh. Ajja says he wants the outing to be pleasant, not a test of endurance. Ajji says she would like to stop for tea, but not if the place is crowded.
+They laugh. Ajja says he wants the outing to be pleasant, not a test of endurance. Ajji says she would like to stop for tea, but not if the place is crowded. She does not want to spend the morning preparing food for a day that may change because of rain.
 
-**CHOICE**
-- Offer to accompany them.  
-  **AJJI:** You can come. But we are not waiting for you to take photographs at every turn.
-- Ask whether they want to go alone.  
-  **AJJA:** We might. We haven't had an outing just the two of us in a while.
-- Say you will be home when they return.  
-  **AJJI:** Good. We will bring back a story, if there is one.
+Ajja admits that he had begun thinking about the route before asking her what she wanted. He remembers the quiet stretch and the place where they used to sit. Ajji remembers that she liked those parts too, but the day sometimes felt longer than it needed to.
 
-The scene establishes their decision. Whether Candy joins is his choice.
+**AJJA:** I thought the route was the tradition.
+
+**AJJI:** I thought getting everyone ready was the tradition.
+
+They look at one another and laugh, not because either memory is silly, but because they have been protecting different parts of the same thing.
+
+**CHOICE — What would you keep in the new version?**
+
+- **Ask them to keep the familiar route.**  
+  **AJJA:** I would like that.  
+  **AJJI:** I would too, if we don't turn it into a race to reach the old stopping place.  
+  They agree that the route can be shortened if either wants to stop.
+- **Suggest a shorter route with a comfortable place to sit.**  
+  **AJJI:** That sounds good. I want enough time to enjoy the stop, not spend the whole day getting there.  
+  **AJJA:** We can choose somewhere that still feels like an outing.
+- **Suggest deciding after checking the weather.**  
+  **AJJA:** Sensible. We can choose when we know what the day is doing.  
+  **AJJI:** And if it rains, we don't have to invent a replacement plan.
+- **Say you would enjoy hearing the stories whether or not they go.**  
+  **AJJA:** Then we can tell you the stories. The outing is not a condition for remembering it.
+
+Ajji says she wants to leave later than they used to. She does not want a packed bag waiting by the door from the night before. Ajja says he can check the weather in the morning and they can decide whether to go. If she wants to come home early, they will come home early.
+
+Candy can ask whether they want him to join them. Ajja says he would be happy if he came, but the outing does not depend on him. Ajji says he can decide when they know the day and the route. She does not want him to feel that he has been assigned to accompany them.
+
+They settle on a short outing with a place to sit and an easy return route. They do not choose the exact destination yet; it must be an already-established town location and must suit the weather. They will decide on the morning.
+
+**AJJA:** We can go if we feel like going.
+
+**AJJI:** And come home when we feel like coming home.
+
+The map stays open on the table. Ajja has not written a date beside it. The decision is real, but the day remains flexible.
+
+**Continuity:** This is the main decision point for the grandparents' outing. It creates one conditional outing, not a recurring schedule or a fixed annual tradition. Candy's attendance remains his choice.
+
+
 
 ## C6-12 — The outing itself
-**Window:** Same day, main story anchor.  
-**Location:** Existing lakeside route, market or another established short outing location.  
-**Cast:** Ajja and Ajji; Candy only if he chose to join.
 
-The outing is modest. The weather is comfortable. The grandparents walk at their own pace and stop when they want. If Candy accompanies them, he is not made responsible for leading the route or managing their movement. He walks beside them.
+**Window:** Final week of December, conditional on the grandparents choosing a suitable day after C6-11; main story anchor.  
+**Location:** An already-established lakeside route, market or another established short outing location selected for the actual weather.  
+**Cast:** Ajja and Ajji; Candy only if he chose to join.  
+**Thread:** The new outing becomes its own memory instead of a recreation of the old one.
 
-Ajja recognises a place that has changed. Ajji notices a bench or a shaded spot that makes the stop easier. They do not spend the whole outing comparing the present with the past.
+The morning is clear enough. Ajja checks the weather once, then puts the phone away. Ajji has packed a small amount of food, but not enough to turn the outing into a picnic that requires preparation. She has brought water and a light bag. Nothing else needs to be carried.
+
+If Candy chose to accompany them, the grandparents ask whether he is ready. If he chose to stay home, they leave without making him explain. Their decision is not delayed until he appears.
+
+They take the shorter route. Ajja recognises a place that has changed. Ajji notices a bench or shaded spot that makes the stop easier. They do not spend the whole outing comparing the present with the past.
 
 **AJJI:** This is better than I expected.
 
@@ -426,14 +477,7 @@ Ajja recognises a place that has changed. Ajji notices a bench or a shaded spot 
 
 **AJJI:** I expected you to choose the longest route.
 
-They share tea if the location supports it. If Candy is absent, the scene is recorded as their independent outing and may be mentioned later only in a way they actually share.
-
-**CHOICE** (if Candy attends)
-- Walk with Ajja for a while.
-- Sit with Ajji and talk.
-- Let the grandparents enjoy the stop together.
-
-The outing ends when they are ready to go home, not when a target is reached.
+They share tea if the selected location supports it. If it does not, they sit for a while and have something when they return home. The outing is not judged by whether it contains every familiar detail.
 
 At one point Ajja pauses to look towards the water. He recognises the general shape of the view but not the exact place where they used to stop. Ajji says that is all right; she remembers the feeling more clearly than the position.
 
@@ -441,7 +485,16 @@ They choose a place to sit. Ajja asks whether the stop is comfortable. Ajji says
 
 If Candy joined, the conversation moves naturally between the three of them. They talk about a small change in the town, a familiar route and whether the tea they will have at home should be made before or after they rest. Candy is not asked to navigate or supervise. The grandparents decide when to move.
 
-If Candy did not join, the outing remains their own. The scene follows their conversation and choices without inserting Candy into the journey. Later dialogue can refer to it only as something they choose to tell him.
+**CHOICE — If Candy joined, where does he spend the pause?**
+
+- **Walk with Ajja for a little while.**  
+  Ajja points out one small change along the route. He does not turn it into a history lesson; he is simply pleased that Candy noticed it too.
+- **Sit with Ajji and talk.**  
+  Ajji says she likes that they left enough time to sit without watching the clock. She asks Candy what he has been doing lately, then listens without trying to plan his answer.
+- **Let the grandparents enjoy the stop together.**  
+  Candy gives them room. Their conversation continues without needing him to carry it.
+
+If Candy did not join, the scene follows their conversation and choices without inserting him into the journey. They talk about the route, the weather and a small detail from the walk. They do not assume Candy knows what they discussed.
 
 Before leaving, Ajja asks whether they should take the longer path back. Ajji says no. He looks at the route once more, then nods.
 
@@ -449,14 +502,21 @@ Before leaving, Ajja asks whether they should take the longer path back. Ajji sa
 
 **AJJI:** If we want to.
 
-The outing has not recreated the old day. It has given them a new memory that belongs to both of them.
+They return when they are ready. The outing has not recreated the old day. It has given them a new memory that belongs to both of them.
+
+**Continuity:** If the weather or either grandparent's energy makes the outing unsuitable, it is postponed without penalty. C6-13 remains available as a self-contained follow-up to the decision, not as a false report of an outing that did not occur.
+
+
 
 ## C6-13 — The day after
-**Window:** Following morning, main story anchor.  
-**Location:** Grandparents' home.  
+
+**Window:** Morning after the outing, or the next suitable morning if weather postponed it; main story anchor.  
+**Location:** Grandparents' home, veranda.  
 **Cast:** Ajja, Ajji; Candy. This scene is the outcome check whether or not Candy attended the outing.
 
-Ajja and Ajji talk about the outing. They each liked different parts. Ajja enjoyed the route; Ajji liked that they returned before it became tiring.
+Ajja and Ajji are back in their usual places. The map is folded and put away. Ajji is sorting a small bag. Ajja is reading the paper, though he has not turned the page for a while.
+
+If the outing happened, they each liked different parts. Ajja enjoyed the route; Ajji liked that they returned before it became tiring. If the weather postponed it, they talk about the decision to wait and what they might choose when the day is comfortable. Neither treats postponement as a failed plan.
 
 **AJJA:** We should do it again sometime.
 
@@ -465,30 +525,31 @@ Ajja and Ajji talk about the outing. They each liked different parts. Ajja enjoy
 Ajja admits he had been tempted to turn the outing into a new regular schedule. He agrees to let it remain something they can choose again.
 
 **CHOICE**
-- Say you enjoyed joining them, if Candy attended.  
-- Ask whether they would change anything next time.  
-- Say it was nice that they went, even if Candy stayed home.
+- **Say you enjoyed joining them, if you attended.**  
+  Ajja asks which part you liked. Ajji says she is glad you came, but she is also glad the outing did not depend on you.
+- **Ask whether they would change anything next time.**  
+  **AJJA:** I would check the weather later rather than planning the day several days ahead.  
+  **AJJI:** I would carry less and decide the food at home.
+- **Say it was nice that they went, even if you stayed home.**  
+  **AJJI:** We had a good day. You had your own day. Both can be true.
+- **Ask whether they want to go again soon.**  
+  **AJJA:** Not soon because we have to. Some other day if we both feel like it.
 
-The scene does not make Candy's attendance the measure of whether the outing mattered.
-
-The next morning, Ajja asks whether Ajji slept well. She says yes, though she was glad they did not stay out longer. Ajja says he enjoyed the route, but the best part was not having to hurry her.
+The next morning, Ajja says the best part was not having to hurry Ajji. Ajji says the best part was not feeling that she had to make the day work for everyone else.
 
 **AJJA:** I used to think a good outing meant we had gone far enough to feel we had gone somewhere.
 
 **AJJI:** Yesterday we went far enough.
 
-They talk about what they would change if they went again. Ajja says he would check the weather later rather than planning the day several days ahead. Ajji says she would carry less and decide the food at home. Neither suggests a new schedule.
+She adds that she was glad to be home, and Ajja agrees. The house has its familiar sounds again. The outing can remain a good day without becoming another obligation.
 
-Candy can ask whether they want to go again soon, whether the day felt different from the old outings, or whether they would rather leave the memory where it is.
+If the outing was postponed, Ajja says he is glad they waited. Ajji says she would rather enjoy a shorter day later than force a long one now. Candy can respond to that choice without being asked to decide when they should try again.
 
-- Ask whether they want to go again soon.  
-  **AJJA:** Not soon because we have to. Some other day if we both feel like it.
-- Ask whether it felt different.  
-  **AJJI:** It did. I was not thinking about the next thing I had to do. I could just be there.
-- Ask whether they would rather leave the memory where it is.  
-  **AJJA:** We have a new memory now. We don't have to keep testing it.
+The scene does not make Candy's attendance the measure of whether the outing mattered. It does not create a weekly schedule, a fixed annual date or a new responsibility for Candy.
 
-Ajji says she is glad they went, and also glad to be home. Ajja agrees. The house has its familiar sounds again, and the outing can remain a good day without becoming another obligation.
+**Continuity:** Later scenes may refer to the outing only if it occurred. If it was postponed, refer to the shared decision to wait, not to a trip that never happened.
+
+
 
 ## C6-14 — A quiet evening with Devika
 **Window:** Early January, optional.  
@@ -510,38 +571,49 @@ Devika has kept another evening clear. She is reading, but this time she has als
 The scene is quiet and complete without a plot twist.
 
 ## C6-15 — The season moves on
-**Window:** Late January, main story anchor.  
-**Location:** Meera's home or an established public place.  
-**Cast:** Meera; Candy.
+
+**Window:** Friday evening, 29 January 2027; main story anchor.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.  
+**Thread:** Meera learns that a photograph can matter without becoming a public project.
 
 Meera reviews a small selection of photographs from the last two months. Some are for work, some are personal. She has decided not to force them into one project.
 
 **MEERA:** I used to think a good sequence had to explain why every photograph belonged. Sometimes they just belong to different days.
 
-She asks Candy which image he remembers, if any. If he has not seen the photographs, she does not pretend he has.
+She lays the prints in two loose groups. One contains photographs she made while working. The other contains images she took because something caught her attention and she wanted to remember it. The groups are not perfectly separate; one photograph could belong to either.
+
+There are also several blank spaces in the contact sheet where she has chosen not to print a frame.
+
+**CANDY:** Did you delete those?
+
+**MEERA:** No. I kept them. I just don't think they belong here.
+
+She explains that she has been returning to places at different times of day, trying to notice what changes when she is not looking for a dramatic image. One afternoon, she saw someone standing near a shop entrance, looking at something on their phone. The light was beautiful, and the composition would have been easy. But the person was having a private moment, and Meera did not want to turn it into an image.
+
+**MEERA:** I don't think every good photograph is one I should take.
+
+She admits she felt a little disappointed. She could see the frame clearly in her mind. But she does not regret leaving the person alone.
 
 **CHOICE**
-- Mention a photograph actually shown earlier.
-- Ask what she plans to do with the personal images.
-- Say you like that she has kept them separate.
+- **Ask if she regrets missing the photograph.**  
+  **MEERA:** A little. But I don't regret leaving the person alone. Those are different feelings.
+- **Ask whether the project is about the town again.**  
+  **MEERA:** Maybe. I haven't decided whether it needs a subject yet.
+- **Ask if she wants to show you the new folder.**  
+  **MEERA:** Some of it. But not as a presentation. Just look if you're interested.
+- **Mention a photograph actually shown earlier.**  
+  Meera recalls the moment only if the relevant image was shared. She does not claim Candy saw a print he missed.
 
-Meera says she may return to the project later. She does not need to finish it just because the year has changed.
+If Candy wants to look, she shows him a few frames. They are not all beautiful. One is slightly out of focus. Another contains a familiar wall with a patch of new paint. Meera likes the second one because the change is small enough that someone who does not know the place might miss it.
 
-Meera lays the prints in two loose groups. One contains photographs she made while working. The other contains images she took because something caught her attention and she wanted to remember it. The groups are not perfectly separate; one photograph could belong to either.
+If Candy has not seen her earlier monsoon essay, she does not ask him to compare the new photographs with it. She offers the prints as they are. If he has seen it, she may ask which image stayed with him, but she does not turn his answer into a verdict on her work.
+
+The conversation moves to what Candy has noticed lately. Meera does not turn his answer into material for her project.
+
+She has chosen not to combine the personal images into a second essay. She may use one for a future project, keep another in a private folder, and leave the rest as records of days she would otherwise forget.
 
 **MEERA:** I kept trying to make the personal ones justify themselves. Like they needed a reason to exist beyond being good photographs.
-
-She has chosen not to combine them into a second essay. She may use one for a future project, keep another in a private folder, and leave the rest as records of days she would otherwise forget.
-
-If Candy has seen the monsoon essay, she may ask which image stayed with him. If he has not, she offers the prints without pretending they share a history. He can point to one that catches his eye, ask what she remembers about it, or decline to choose.
-
-**CHOICE DETAIL**
-- Mention a photograph actually shown earlier.  
-  Meera recalls the moment only if the relevant image was shared. She does not claim Candy saw a print he missed.
-- Ask what she plans to do with the personal images.  
-  **MEERA:** Keep them. Maybe look again later. I don't need to decide their future today.
-- Say you like that she has kept them separate.  
-  **MEERA:** It feels lighter. Work can be work. A photograph can also just be something I wanted to keep.
 
 She chooses one print to leave on the table and puts the others away. The one she leaves is not necessarily the strongest image. It is the one she wants to see again tomorrow.
 
@@ -549,12 +621,20 @@ She chooses one print to leave on the table and puts the others away. The one sh
 
 She turns the print face down before returning to her editing work. The season is moving on; the photographs do not need to become a new deadline.
 
-## C6-16 — What we keep
-**Window:** Sunday night, 31 January 2027.  
-**Location:** Grandparents' home, veranda.  
-**Cast:** Ajja, Ajji; Candy.
+**Continuity:** Meera's consent decision remains hers. No private person is identified, photographed or shown to Candy. Candy can only refer to images Meera actually shared.
 
-The holiday decorations and extra plans are gone. The grandparents are back to their usual routines. Ajja has not written the short outing into a weekly schedule. Ajji has kept one small note about the route they chose.
+
+
+## C6-16 — What we keep
+
+**Window:** Sunday night, 31 January 2027; main story anchor and chapter close.  
+**Location:** Grandparents' home, veranda.  
+**Cast:** Ajja, Ajji; Candy.  
+**Thread:** The season ends without a reset, a resolution list or a permanent new tradition.
+
+The holiday decorations and extra plans are gone. The grandparents are back to their usual routines. Ajja has not written the short outing into a weekly schedule. Ajji has kept one small note about the route they chose, or about the route they may try when the weather suits them if the outing was postponed.
+
+Ajja has put the old photographs back into their envelope. Three selected images remain on the table. The date on one is still difficult to read. Ajji has not corrected it because neither of them is certain.
 
 **AJJA:** We did it differently this year.
 
@@ -563,15 +643,33 @@ The holiday decorations and extra plans are gone. The grandparents are back to t
 Ajja asks whether Candy thinks the old habit should continue. The answer is his own.
 
 **CHOICE**
-- Say the new version was better.
-- Say the old memory is worth keeping too.
-- Say they can decide again next year.
+- **Say the new version was better.**  
+  **AJJA:** Better for this year, perhaps. I don't know what next year will feel like.
+- **Say the old memory is worth keeping too.**  
+  **AJJI:** Of course. Changing a day doesn't erase the days before it.
+- **Say they can decide again next year.**  
+  **AJJA:** That is the sensible answer. We can remember it without booking it.
+- **Say you liked hearing both versions of the story.**  
+  **AJJI:** Then ask again another day. We won't remember everything in one sitting.
+
+Ajji says she liked being able to leave later and come home when she wanted. Ajja says he liked finding a new route without feeling that he had lost the old one. Neither wants to turn the outing into a rule. If they go again, they will choose the day and route together. If they do not, the memory remains theirs.
+
+Candy can tell them something he wants to carry into the next month, mention an ordinary thing he is looking forward to, or leave the question unanswered.
+
+- **Share one small thing you want to do.**  
+  They listen. Ajja asks one practical question; Ajji asks whether Candy wants tea before he goes.
+- **Say you haven't decided yet.**  
+  **AJJA:** Then you haven't decided yet. There is time.
+- **Change the subject.**  
+  Ajji asks whether Candy has eaten. The conversation moves on without treating the change as avoidance.
 
 **CANDY (thought):** I had expected a tradition to be something people protected from change. Maybe it was just something they kept choosing, when it still fit.
 
-The chapter ends without declaring a permanent new family ritual.
+The chapter ends without declaring a permanent new family ritual. The next chapter begins with the same people carrying forward what they actually remember, not with a universal reset.
 
----
+**Knowledge rule:** Later campaign scenes may refer to the grandparents' outing only if it occurred, and may refer to a particular remembered detail only if Candy heard it. The existence of an optional photograph or family call does not make its contents common knowledge.
+
+
 
 ## Main-story accessibility additions
 
