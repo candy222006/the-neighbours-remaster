@@ -258,3 +258,10 @@ The approximate 49,453-word figure is superseded by a fresh parser count of **48
 ## Provisional route estimate after C2-61 — 28 December 2026
 
 Adding C2-61's full 1,272 section words to the earlier Chapter Two explicit-choice pass gives a provisional 23,865 shortest / 28,387 average / 41,060 longest estimate. This is an additive approximation only, not a rerun of route branches or a player-facing word count. The next parser pass must model conditional availability and missed-scene recovery.
+
+
+## Chapter Two first-pass parser and choice-cadence audit — 28 December 2026
+
+The seven declared major player-facing choices remain C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60. The first parser pass selects one branch per choice, excludes non-prompt flowing-dialogue variation blocks, counts only C2-28's afternoon mainline segment and uses C2-14's completed-C2-12 close. It returns 24,405 shortest / 25,280 average / 27,799 longest section words. It still includes unresolved conditional/recovery text and stage directions; do not treat it as a verified route or playtime.
+
+C2-48/C2-37 now let Tara independently choose to bring both versions to rehearsal; C2-59 leaves Meera's scope decision to her; C2-53 leaves Devika's professional boundary to her. These scenes no longer create hidden player-choice branches.
