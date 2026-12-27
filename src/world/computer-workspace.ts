@@ -17,7 +17,7 @@ export type WorkspaceSearchItem = {
 const PIN_PREFIX = 'computer-workspace-pin:';
 
 function normalize(value: string): string {
-  return value.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLocaleLowerCase();
+  return value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase();
 }
 
 export function getWorkspacePinnedAppIds(flags: readonly string[]): WorkspaceAppId[] {
@@ -30,7 +30,7 @@ export function toggleWorkspacePin(flags: readonly string[], appId: WorkspaceApp
 }
 
 export function searchWorkspaceItems(query: string, items: readonly WorkspaceSearchItem[]): WorkspaceSearchItem[] {
-  const terms = normalize(query).trim().split(/\\s+/).filter(Boolean);
+  const terms = normalize(query).trim().split(/\s+/).filter(Boolean);
   if (!terms.length) return [];
   return items
     .map((item, index) => {
