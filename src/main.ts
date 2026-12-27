@@ -3456,31 +3456,6 @@ function renderPersonalFileEditor(container:HTMLElement,workspace:PersonalWorksp
 }
 
 
-function renderComputerFiles(container: HTMLElement): void {
-  renderPersonalFiles(container);
-  const heading = document.createElement('h3');
-  heading.textContent = 'Local files';
-  const intro = document.createElement('p');
-  intro.textContent = 'Documents stored on this computer. Some files appear after you meet people and collect new experiences.';
-  container.append(heading, intro);
-  for (const file of COMPUTER_FILES.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
-    const card = document.createElement('article');
-    card.className = 'computer-content-card';
-    const title = document.createElement('strong');
-    title.textContent = file.name;
-    const kind = document.createElement('small');
-    kind.textContent = file.kind;
-    const detail = document.createElement('p');
-    detail.textContent = file.description;
-    const open = document.createElement('button');
-    open.type = 'button';
-    open.textContent = 'OPEN FILE';
-    open.addEventListener('click', () => renderComputerFile(container, file));
-    card.append(title, kind, detail, open);
-    container.append(card);
-  }
-}
-
 function renderComputerFile(container: HTMLElement, file: typeof COMPUTER_FILES[number]): void {
   container.innerHTML = '';
   const heading = document.createElement('h3');
