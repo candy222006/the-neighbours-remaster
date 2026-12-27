@@ -1178,3 +1178,5 @@
 @media(hover:none) and (pointer:coarse){
   .settings-tab,.settings-action-button,.settings-quick-actions button{min-height:44px}
 }
+
+.settings-card button:disabled,.settings-card input:disabled,.settings-card select:disabled{opacity:.42;cursor:not-allowed}
