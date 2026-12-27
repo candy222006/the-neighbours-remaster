@@ -109,7 +109,7 @@ The date/location anchors in Section 2 were checked against the master screenpla
 
 ## 5. Route-length boundary
 
-The current screenplay inventory contains 39 designated main-story units and 48,691 full-section words in the latest complete-section count. This includes all branches, headings, metadata, stage directions and continuity notes; it is not a route count. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
+The current screenplay inventory contains 39 designated main-story units and 49,388 full-section words in the latest complete-section count. This includes all branches, headings, metadata, stage directions and continuity notes; it is not a route count. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
 
 The approved Chapter Two target is 72,000–86,400 player-facing words on a normal route at the agreed 240-words-per-minute calculation. The current inventory does not meet that target. Do not claim the 5–6-hour target until a route-level dialogue count and timed story-only playthrough verify it.
 
@@ -176,9 +176,9 @@ A mechanical pass selected one branch per explicit player-choice block across th
 
 | Route selection | Approx. words | At 240 words/min |
 |---|---:|---:|
-| Shortest selected-branch route-text estimate | 37,397 | 2 h 36 min |
-| Representative selected-branch route-text estimate | 37,770 | 2 h 37 min |
-| Longest selected-branch route-text estimate | 38,140 | 2 h 39 min |
+| Shortest selected-branch route-text estimate | 38,094 | 2 h 42 min |
+| Representative selected-branch route-text estimate | 38,467 | 2 h 40 min |
+| Longest selected-branch route-text estimate | 38,837 | 2 h 42 min |
 
 The three figures above add C2-61's full 1,272 section words to the earlier mechanical pass. They are a provisional additive update, not a rerun of the branch parser. These are **not verified route counts or playtest times**. The mechanical pass counts scene directions and some conditional recovery text; it does not yet resolve every first-meeting variant, every conditional paragraph or runtime resolver collision. Because some mutually exclusive conditional text remains in the common count, the estimate may overstate what one player actually reads. It is useful as a warning, not as a final duration claim.
 
@@ -242,10 +242,23 @@ A revised section parser now models all 39 designated mainline screenplay units 
 
 | Route-text path | Words | At 240 wpm |
 |---|---:|---:|
-| Shortest selected-branch path | 37,397 | 2 h 36 min |
-| Representative selected-branch path | 37,770 | 2 h 37 min |
-| Longest selected-branch path | 38,140 | 2 h 39 min |
+| Shortest selected-branch path | 38,094 | 2 h 42 min |
+| Representative selected-branch path | 38,467 | 2 h 40 min |
+| Longest selected-branch path | 38,837 | 2 h 42 min |
 
 **Assumptions and limits:** all three core shared-space residents are introduced and available for the two shared-space anchors; the route experiences all 39 designated units; the scene-specific first-meeting and callback states follow the prior mainline introductions; and one non-menu dialogue variation is selected per scene where such variations exist. This is a script-text estimate, not a runtime simulation or timed playthrough. The screenplay does not consistently distinguish rendered narration from every action-style sentence, so the count should not be presented as an exact player-visible word total. It excludes free-roam, travel, ordinary simulation and optional discoveries.
 
-The 72,000-word minimum is still **34,603 words above the shortest estimate**. The 5–6-hour target remains unmet. Do not close the gap by promoting optional scenes, padding observations or repeating the shared-space explanation. Expand distinct character progression and consequential mainline interactions.
+The 72,000-word minimum is still **33,906 words above the shortest estimate**. The 5–6-hour target remains unmet. Do not close the gap by promoting optional scenes, padding observations or repeating the shared-space explanation. Expand distinct character progression and consequential mainline interactions.
+
+
+## Latest route-count adjustment after C2-36 and C2-48 — 28 December 2026
+
+The refined parser baseline is increased by **697 words** from two unbranched mainline additions: 301 words in C2-36 (Candy's short noticeboard exchange before the trial) and 396 words in C2-48 (Tara's fuller explanation of how the transition sounds alone versus with the group). The parser's selected-choice and selected-dialogue-variation branches are unchanged.
+
+| Route-text path | Words | At 240 wpm |
+|---|---:|---:|
+| Shortest | **38,094** | **2 h 39 min** |
+| Representative | **38,467** | **2 h 40 min** |
+| Longest | **38,837** | **2 h 42 min** |
+
+The 49,388 full-section inventory remains an all-branch count including metadata and continuity notes. The shortest selected-branch route-text estimate remains 33,906 words below the 72,000-word minimum. These remain script estimates, not runtime or timed-playthrough results.
