@@ -27,6 +27,23 @@ The executable Chapter One source now gives Tuesday a short evening transition a
 - Choices should change tone, remembered details or later opportunities. They should not all award relationship points.
 - If an optional scene is missed, the chapter continues cleanly. No character should behave as though Candy experienced something the player did not see.
 
+## Chapter-level choice map — 28 December 2026
+
+**Editorial target for the consolidated campaign; not a description of the current runtime.** Chapter One should have four central story-choice moments:
+
+1. **Friday/Saturday — whether Candy joins the neighbourhood gathering.** Friday's answer may be accepted, undecided or declined; Saturday gives him one fair chance to reconsider. This is one participation decision with a recovery window, not two separate tests.
+2. **Saturday — which resident-led contribution Candy takes part in.** Choose one of the three distinct tasks (Ananya's saplings, Meera's documentation or Devika's sign-up table). The later contribution/maintenance discussion should flow naturally or be handled through ordinary world interaction, not another sequence of dialogue menus.
+3. **Sunday — how Candy spends the morning.** Join the grandparents, go alone or stay home. All three are valid routes and the main chapter continues.
+4. **Sunday evening — what Candy chooses to carry forward from the week.** The closing response frames his current feeling; it must not set a permanent life direction or hide any character arc.
+
+The optional lane WhatsApp invitation remains an explicit opt-in because it is a social commitment. It is not a main-story gate. The two grandparents' deeper house-memory conversations remain optional discoveries and their callbacks must only appear if the relevant conversation was actually seen.
+
+**Dialogue rule:** greetings, routine follow-up questions, ordinary topic changes, and repeated "ask about X" branches should become continuous authored conversation. Do not require Candy to select a response every time someone speaks. Keep ordinary activity and route decisions where they genuinely determine how he spends time (for example, a walk, a shop stop or staying home), but do not disguise those as mandatory story choices. The player must not fear that declining a side conversation will hide the central story.
+
+The current src/story/chapter-1.ts contains many more choice arrays than this editorial target, including optional dialogue topics and activity routing. The runtime remains authoritative today; the later narrative/runtime consolidation must distinguish true story choices from ordinary activity selection and convert routine dialogue menus to flowing conversation. Do not claim this target is already implemented.
+
+---
+
 ## Initial state (first-pass illustration)
 
 All flags begin false unless specified otherwise.
