@@ -6,6 +6,7 @@ import {
   type NeighbourHomeHotspot,
   type NeighbourHouseId
 } from './neighbour-homes';
+import { resolveRoomNavigation } from './room-navigation';
 
 export type NeighbourHomeVisit = {
   homeId: NeighbourHouseId;
