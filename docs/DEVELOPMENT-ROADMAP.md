@@ -18,15 +18,19 @@ This is the first vertical slice, not the full social simulation. Next design/im
 
 ## Chapter Two — independent resident callbacks (27 December 2026)
 
-C2-13, “What people did while you were elsewhere,” is merged to `main` in PR #166. Six optional one-shot callbacks (Meera, Tara, Rohan, Kabir, Deepa and Devika) are available only when the resident is scheduled `around` at the current location, Candy has met them, and no higher-priority unfinished arc is due. The window runs from Saturday evening after the shared-space trial through Sunday evening in world week three only, matching actual schedules rather than forcing the full cast into one gathering. Missed callbacks remain offscreen and are not reopened after the date-boundary close. The callbacks are independent of Candy completing the trial, use only recorded choice flags for conditional details, and add no relationship progression. Exact-head CI #52026736281 passed all 391 tests, story/relationship validation, TypeScript checking and production build.
+C2-13, “What people did while you were elsewhere,” is merged to `main` in PR #166. Six optional one-shot callbacks (Meera, Tara, Rohan, Kabir, Deepa and Devika) are available only when the resident is scheduled `around` at the current location, Candy has met them, and no higher-priority unfinished arc is due. The window runs from Saturday evening after the shared-space trial through Sunday evening in world week three only, matching actual schedules rather than forcing the full cast into one gathering. Missed callbacks remain offscreen and are not reopened after the date-boundary close. PR #169 adds the week-three-only and `chapter-two-complete` guard; exact-head CI #52027606236 passed all 395 tests. PR #172 adds integrated-resolver reachability tests for all six callbacks, including both Meera windows, and confirms they cannot reopen after closure; exact-head CI #52028226757 passed all 399 tests. The callbacks are independent of Candy completing the trial, use only recorded choice flags for conditional details, and add no relationship progression.
 
-## Chapter Two — remaining date-boundary close
+## Chapter Two — date-boundary close
 
 C2-14, “The week turns over,” is merged to `main` in PR #167. It triggers after world day index 20 (Monday 29 June 2026), uses a non-NPC personal journal event, reflects the shared-space trial only when its completion flag exists, adds named callbacks only when supporting meeting/arc flags exist, and does not advance time a second time. Exact-head CI #52027132219 passed all 395 tests, story/relationship validation, TypeScript checking and production build.
 
 ## Chapter Two route audit — shared-space resolver (27 December 2026)
 
 PR #170 adds integrated-resolver tests proving C2-01 and C2-12 are reachable at their authored Saturday-afternoon square windows, with the scheduled residents actually present. This closes a coverage gap: earlier tests exercised the shared-space module directly and checked resolver ordering statically, but did not prove both stages were returned by the integrated `getCharacterArcEvent` path. Exact-head CI #52027864910 passed all 397 tests, story/relationship validation, TypeScript checking and production build. The wider route, priority, knowledge-boundary and pacing audit remains in progress.
+
+## Chapter Two route audit — integrated C2-13 callback coverage (27 December 2026)
+
+PR #172 adds integrated-resolver reachability tests for all six C2-13 callbacks, checks each resident's authored schedule presence, covers both Meera windows, and verifies the completed-chapter guard in week three and week four. Exact-head CI #52028226757 passed all 399 tests, story/relationship validation, TypeScript checking and production build. This closes the callback integration-coverage gap; branch-combination, pacing, knowledge-boundary and manual playthrough audits remain outstanding.
 
 # Development Roadmap
 
