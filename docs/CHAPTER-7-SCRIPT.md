@@ -80,9 +80,23 @@ The conversation turns to the way the house has settled into a rhythm. Candy kno
 
 Ajji asks whether Candy has eaten. Ajja asks whether he has somewhere to go today. The questions are ordinary, not an invitation to account for every hour.
 
-Each route remains self-contained. Candy spends the time he chose without becoming responsible for either grandparent's plan.
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+- **Ask Ajja where he might walk.**  
+  **AJJA:** I will see how the weather looks. I don't need to decide now.
+- **Ask Ajji what she is finishing.**  
+  **AJJI:** Something small. If I tell you, you will ask whether it needs help.
+- **Say the house feels familiar now.**  
+  **AJJI:** Good. You should be able to find the cups without asking.
+- **Say you have no plan yet.**  
+  **AJJA:** Then the morning is still open. That is not a problem.
 
-When Ajja returns, he and Ajji exchange a few ordinary remarks about the day. They have not been apart for long, but neither needs to account for the time. The household is close enough to allow separate afternoons.
+Candy can offer to go with Ajja later, stay home, or make his own plan. The scene establishes the final chapter's question: what does an ordinary day look like when it is no longer entirely unfamiliar?
+
+The house continues around the conversation. Ajji returns to the shelf. Ajja folds the newspaper. Candy can leave the kitchen without anyone treating the moment as a formal beginning or asking him to promise what he will do next.
+
+**Continuity:** This is an ordinary opening, not a recap of every earlier chapter. The small household details may be used only if they are consistent with the established home layout and prior scenes.
+
+
 
 ## C7-13 — A message from home
 **Window:** Week Six or Seven, optional; use an established family-call window.  
