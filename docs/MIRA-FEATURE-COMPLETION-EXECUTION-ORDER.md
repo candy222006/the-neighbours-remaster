@@ -755,3 +755,11 @@ Latest #267 exact head: `691666ec0470fa5c5dab6ab732f3b78d3537adc1`; 35 commits a
 Audited all ordinary dismissal routes for the neighbour-home exploration modal. The close controls, backdrop click and Escape-key handler all call the shared leave routine while a neighbour visit is active. The leave routine clears the active visit, returns the world location to the lane, closes the panel and saves the cleared state. This behaviour was already implemented correctly; added tests/neighbour-home-lifecycle.test.mjs to protect all three dismissal routes and the clear-before-save ordering from future UI regressions.
 
 Latest #267 head: 13405aca683a30acfb9f655e06207c54ff61c533; 36 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable. #256 and #267 review lists remain empty. The new regression test is authored but has not been executed. No CI, local build, manual playthrough, Android-device test or merge claimed.
+
+### Phase 1 normalized invitation-state restore correction — 27 Dec 2026
+
+A deeper save-normalization audit found that active neighbour-home restore derived invitation access from the raw candidate.flags array, while the loaded game state separately deduplicates and caps flags before retaining them. If an invitation flag fell outside the retained set, the first restore could temporarily reopen an invitation-only room; the next save/reload would then reject it because the flag was no longer present. Restore now derives invitation access from the normalized state.flags that the game actually keeps. Added a lifecycle regression assertion that prevents reintroducing the raw-flag lookup.
+
+- #267 exact new commits: a7d4e5f59e4c2e6c94d45f6f11a07cdbdcdf0a1a (runtime fix) and f659232ce419a1db983bf5f263d7c434790ab91a (test).
+- Compare against #256 exact head 9ab6ca07ba774ccc8e5322bcb10d7d56503d7adc: 38 commits ahead / 0 behind; nine changed files.
+- Source review confirms the restored access check now reads state.flags. The new test is authored but has not been executed. No CI, local build, manual playthrough, Android-device test or merge claimed. #256 and #267 remain awaiting Avi's review; no merge made.
