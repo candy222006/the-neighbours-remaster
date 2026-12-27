@@ -214,3 +214,36 @@ test('Meera and Devika personal arc endings keep priority over C2-13 until expli
   );
   assert.equal(devikaCallback?.id, 'c2-13-devika');
 });
+
+
+test('all six C2-13 callbacks stay one-shot through the integrated resolver', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const cases = [
+    ['SATURDAY', 'EVENING', 'tea', [
+      'met-meera', 'meera-arc-complete', 'c2-13-meera-complete'
+    ], 'Meera'],
+    ['SATURDAY', 'EVENING', 'square', [
+      'met-tara', 'tara-arc-1-complete', 'tara-arc-2-complete',
+      'tara-arc-3-complete', 'c2-13-tara-complete'
+    ], 'Tara'],
+    ['SATURDAY', 'EVENING', 'nayak-home', [
+      'met-rohan', 'c2-13-rohan-complete'
+    ], 'Rohan'],
+    ['SATURDAY', 'EVENING', 'shetty-home', [
+      'met-kabir', 'kabir-arc-1-complete', 'kabir-arc-2-complete',
+      'kabir-arc-3-complete', 'c2-13-kabir-complete'
+    ], 'Kabir'],
+    ['SUNDAY', 'MORNING', 'shetty-home', [
+      'met-deepa-shetty', 'c2-deepa-shade-complete', 'c2-13-deepa-complete'
+    ], 'Deepa'],
+    ['SUNDAY', 'EVENING', 'tea', [
+      'met-devika', 'devika-arc-complete', 'c2-devika-agreement-complete',
+      'c2-13-devika-complete'
+    ], 'Devika']
+  ];
+
+  for (const [day, period, location, flags, resident] of cases) {
+    const event = arcs.getCharacterArcEvent(day, period, location, flags, relationships, 3);
+    assert.equal(event, null, resident + ' callback must not reopen after its completion flag');
+  }
+});
