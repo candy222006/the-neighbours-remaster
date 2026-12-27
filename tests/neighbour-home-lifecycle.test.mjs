@@ -126,7 +126,6 @@ test('resuming a save closes stale home UI and reopens it only for a restored ac
 
 
 test('household interaction journal entries use stable action keys and deduplicate on reload', async () => {
-  const visits = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
   const journalStart = main.indexOf('function recordJournalEntry(');
   const journalEnd = main.indexOf('\nfunction renderJournal()', journalStart);
   const journal = main.slice(journalStart, journalEnd);
