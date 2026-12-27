@@ -352,14 +352,26 @@ The moment is warm, not chaotic. People are allowed to be present without being 
 **Location:** Town square.  
 **Cast:** Two available residents; Candy may be present.
 
-Two residents disagree about whether a particular practical change should be made permanent. One values consistency; the other has noticed that the current arrangement makes it easier for people to pass through. The exact detail depends on the Chapter Two trial outcome and any approved feature state. Do not invent a new physical asset or a maintenance issue.
+Two residents disagree about a suggestion made during the open afternoon: that someone should always be present at the square to answer questions. One thinks a familiar face would make the space more welcoming. The other worries that a friendly idea will quietly become a duty.
+
+**DEEPA:** People are more comfortable when they know someone is there.
+
+**KAVITHA:** And they are more comfortable when they know they can come and go without being expected to help.
+
+Devika listens before speaking. She says the suggestion contains two different needs: people want to know where to ask a question, and they want the space to feel welcoming. A fixed duty roster is only one possible response, and it may be the wrong one.
 
 **CHOICE**
-- Ask what each person has actually observed.
-- Suggest leaving the arrangement unchanged until there is more experience.
-- Say that both preferences can be recorded without forcing an immediate decision.
+- Ask what people need when they have a question.  
+  **DEEPA:** A clear place to find information. Not necessarily a person waiting there.
+- Suggest a simple notice instead of a fixed duty.  
+  **DEVIKA:** That could work if it says who to contact for a specific issue and does not imply that one resident is responsible for everything.
+- Keep the square informal.  
+  **KAVITHA:** I still want people to feel welcome.  
+  **DEEPA:** They can. We just don't have to turn welcome into a shift.
 
-The residents do not need Candy to settle it. They agree to keep the current arrangement for now and review after another period of use, unless an actual safety concern requires action sooner.
+Kavitha considers the alternatives. She says she had imagined a friendly face at the square, not a permanent role. Devika suggests that residents can be present when they happen to be there, without promising to staff the space.
+
+They remove the fixed-duty suggestion from the list and keep the question open. Nobody has lost an argument; the residents have separated the need from the first solution that came to mind. If one of these residents is unavailable in the final schedule, preserve the same disagreement with the two residents actually present; do not invent an attendance state.
 
 ## C5-15 — The work behind the work
 **Window:** Same afternoon, optional.  
@@ -471,6 +483,8 @@ Ajja nods.
 **AJJA:** That is usually how useful things become ordinary.
 
 Ajji says she may share another cutting next season, but only if she has enough to spare. Candy can ask whether she has chosen one. She says not yet.
+
+The residents' notes have been shortened. They keep the clear route and flexible seating arrangement, but do not add a fixed duty roster or promise another open afternoon immediately. Deepa is willing to care for the plants she brought, not every plant someone might add. Kiran can point out a maintenance concern, but qualified repair remains a separate responsibility. Ananya can revise the layout if actual use reveals a problem. None of those offers makes one resident responsible for the whole square.
 
 **CANDY (thought):** I used to think doing something together meant everyone had to do the same thing. This afternoon had worked because people brought different amounts of time, attention and effort. Some came. Some helped. Some left. The place stayed shared.
 
