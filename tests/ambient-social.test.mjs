@@ -114,6 +114,9 @@ test('Meera, Devika and Ananya converse at the square after the shared-space tri
   assert.match(event.text, /Ananya:/);
   assert.match(event.text, /Meera:/);
   assert.match(event.text, /Devika:/);
+  assert.match(event.text, /last over/);
+  assert.match(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 33).text, /bench/);
+  assert.match(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 40).text, /coffee/);
   assert.equal(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags.filter(flag => flag !== 'chapter-two-complete'), 26), null);
   assert.equal(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags.filter(flag => flag !== 'c2-shared-space-2-complete'), 26), null);
 });
