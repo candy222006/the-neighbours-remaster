@@ -736,7 +736,7 @@ Their lives continue beyond the square.
 
 ## C5-20 — The work between us
 
-**Window:** Monday night, 30 November 2026; chapter close.  
+**Window:** Monday night, 30 November 2026; main story anchor and chapter close.  
 **Location:** Grandparents' home, veranda.  
 **Cast:** Ajja, Ajji; Candy.  
 **Thread:** The square returns to ordinary life, and Candy can recognise what the residents chose to leave unfinished.
