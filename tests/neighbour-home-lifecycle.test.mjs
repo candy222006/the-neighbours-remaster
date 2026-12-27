@@ -58,3 +58,14 @@ test('restoring a valid active visit raises its household high-water counter', (
   assert.ok(counterReconciliation > activeVisitAssignment, 'the counter must be reconciled only after the saved visit passes validation and location checks');
   assert.match(restore.slice(counterReconciliation), /state\.neighbourHomeVisitNumbers\[activeNeighbourVisit\.homeId\],[\s\S]{0,120}activeNeighbourVisit\.visitNumber/);
 });
+
+
+test('a neighbour visit rolls its action ledger forward when a period advances into a new day', () => {
+  const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
+  const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
+  const action = main.slice(actionStart, actionEnd);
+  const advance = action.indexOf('state.world = advanceWorldTime(state.world);');
+  const rollover = action.indexOf('activeNeighbourVisit = { ...activeNeighbourVisit, dayIndex: state.world.dayIndex, completedActions: [] };');
+  assert.ok(advance >= 0 && rollover > advance, 'the visit day and action ledger must roll forward after the world clock advances');
+  assert.match(action.slice(advance, rollover), /activeNeighbourVisit\.dayIndex !== state\.world\.dayIndex/);
+});
