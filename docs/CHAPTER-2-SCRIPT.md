@@ -2537,6 +2537,115 @@ Kavitha returns to her lesson plan. Sandeep answers one final work message and p
 
 ---
 
+## C2-46 — A drawing that leaves room
+
+**Provisional window:** Monday 22 June, morning.  
+**Location:** Ananya's home.  
+**Cast:** Ananya; Candy.  
+**Mainline role:** Advance Ananya's design process after the first round of observations. The drawing must remain a tool for comparing trade-offs, not a final answer.
+
+Ananya has two versions of the square layout spread across the table. One keeps the walking route wide and moves the bench farther from the tree. The other keeps the bench in the shade but narrows the approach slightly.
+
+She has drawn both versions carefully. The lines are clean. The labels are neat. The problem is that each drawing looks more convincing when she looks at it alone.
+
+**ANANYA:** I keep choosing the one I looked at last.
+
+She lays tracing paper over the first drawing and marks the route from the residential entrance. Then she places it over the second and marks the same route. The line is easy to follow in one version and bends closer to the bench in the other.
+
+She asks Candy to stand at the doorway and look at both drawings from a little distance. From there, the first is easier to read. The second looks more comfortable as a sitting place.
+
+**CANDY:** Which one do you prefer?
+
+**ANANYA:** That's the problem. I can tell you which one I like looking at. I can't tell you which one will work better for everyone.
+
+She says a layout can be clear on paper and awkward in use. The drawing does not show how long someone stays on the bench, whether they are carrying a bag, or whether the person approaching from the other side needs to wait.
+
+She has written three questions beside the drawings:
+- Can someone pass comfortably when the bench is occupied?
+- Does the shaded seat remain useful after the light moves?
+- Can a person pause without standing in the walking route?
+
+She does not want to test every possible situation. That would turn a small trial into a formal study that nobody has agreed to run. She wants to compare two realistic versions and learn enough to decide whether a small adjustment is worth making.
+
+**CHOICE — What should Ananya compare first?**
+
+- **Keep the clear route as the primary test.**  
+  Candy says the route is the part that could make someone change direction. Ananya agrees that it should remain obvious in both drawings. She marks the walking line in a darker colour and leaves the bench position as the variable.
+- **Keep the shaded seat as the primary test.**  
+  Candy says a place to sit matters if someone needs to pause. Ananya agrees, but says the approach must still work when someone is already sitting. She marks the shaded area and draws a second line for the walking route.
+- **Compare both without choosing a priority yet.**  
+  Ananya says that is reasonable as long as the trial remains small. She keeps the two versions side by side and writes the same questions beneath each.
+- **Ask whether the residents should decide before testing.**  
+  Ananya says the residents should choose what they are willing to try. The drawing can show the trade-off; it cannot make the decision for them.
+
+She then notices that the second drawing has a small label reading *clear passage*. The phrase sounds more final than she intended. She changes it to *temporary route to keep open during the trial*. The wording is longer, but it does not imply that the whole area is permanently restricted.
+
+**ANANYA:** A drawing can make something look settled before anyone has tried it. I don't want the line to become a rule just because I drew it neatly.
+
+She asks Candy whether the two drawings are understandable without her explanation. He can say the first is easier to read, that the second needs a clearer route line, or that both make sense but show different priorities. She listens and makes one small correction to the labels.
+
+The drawings are now ready to be compared, not ready to be approved. Ananya puts them into a folder and writes the date on the front.
+
+**ANANYA:** I'll take both. If someone asks which one is correct, I can show them what each one gives up.
+
+She does not ask Candy to choose the final layout or to persuade the residents. The next step belongs to the people who will use the space and to the trial they have agreed to try.
+
+**Continuity:** This is a design follow-up to C2-19, not a second introduction. It may run even if Candy missed C2-19; in that case Ananya explains the two options from the beginning. No permanent layout or construction decision is made.
+
+---
+
+## C2-47 — The photograph that stays in the folder
+
+**Provisional window:** Friday 26 June, morning.  
+**Location:** Green path, during Meera's scheduled morning walk.  
+**Cast:** Meera; Candy.  
+**Mainline role:** Advance Meera's editorial decision before the trial. A photograph can document the layout without claiming consent, approval or a complete account of the people who use the square.
+
+Meera has a small folder with three prints and a few contact sheets. She is not photographing the path at this moment. She has already taken the images she wanted of the empty layout and is deciding which ones are useful enough to keep in the working selection.
+
+One print shows the bench from the entrance. Another shows the tree and the shaded patch. A third includes a person at the far edge of the frame, too distant to recognise clearly, but close enough that Meera is not comfortable using it without asking.
+
+**MEERA:** I like this one. That's exactly why I'm not sure I should use it.
+
+She explains that the person was not posing. They were passing through, and the camera caught them in a moment that made the composition look more complete. The image is visually strong, but the person did not agree to be part of a public photo essay.
+
+**CANDY:** You could crop them out.
+
+**MEERA:** I could. But then I need to ask whether the crop still tells the truth about the space. If I remove the person, I might make the square look emptier than it was. If I leave them in, I may use someone else's ordinary moment without permission.
+
+She has considered asking the person later, but she does not know whether she will see them again. She says consent after the fact can be awkward if the person feels pressured to agree because the photograph already exists.
+
+**MEERA:** I don't want someone to feel they have to approve a picture just because I've taken it.
+
+She turns to the other two prints. They show the layout without identifiable people. They are less dramatic, but they show the bench, the route and the shade clearly. They do not prove how many people used the space or whether everyone liked it.
+
+If Candy discussed consent with her in C2-17, Meera may refer to that conversation. If not, she explains the decision from the beginning. She does not assume Candy remembers an earlier photograph or a private exchange.
+
+**CHOICE — What should she do with the third print?**
+
+- **Keep it in the private folder and use the empty-space photographs.**  
+  Meera agrees. The sequence can show the layout without using the passer-by as visual evidence. She marks the third print *not for publication*.
+- **Crop the person out, then review the composition again.**  
+  Meera tries the crop. It removes the identifiable figure, but it also removes the part of the path that helps explain the route. She decides the image is less useful than the original empty-space view.
+- **Ask the person for permission if she naturally sees them again.**  
+  Meera says she can ask, but she will not search for the person or make the photograph's use depend on getting a yes. If the opportunity does not arise, the image stays private.
+- **Leave the whole sequence unpublished until she is sure.**  
+  Meera says that is possible, but she does not want uncertainty about one image to stop her from using the two that are already clear and appropriate. She can publish a smaller, honest selection later.
+
+She places the third print in a separate sleeve. The first two remain in the working folder. She writes a note beside them: *Temporary layout, photographed from the entrance and tree side; not a record of resident opinion.*
+
+She says the note may seem overly careful, but she wants to remember what the images can and cannot show. A photograph can preserve a physical arrangement. It cannot prove that the arrangement was comfortable for every person, that the residents agreed or that the trial has succeeded.
+
+**MEERA:** I don't want a picture to say more than the people in it have agreed to say.
+
+She closes the folder. She has not finished the essay or chosen a title. The trial may give her another image, but she does not need to photograph every part of it. The people using the square are not props in a project.
+
+Candy can ask whether she is disappointed about the unused print. Meera says a little. She liked the composition, and she would have liked to use it. But she is happier knowing that the decision is hers to make without asking someone else to carry the discomfort.
+
+**Continuity:** The third print remains private unless a later explicit consent scene changes that status. No blanket consent, public opinion or resident approval flag is created. The two empty-space photographs may be used as records of the temporary layout, not as proof of how people felt.
+
+---
+
 ### Optional alternate morning route — not an additional mandatory stop
 
 ## C2-41 — The road Kabir wants to keep
