@@ -3069,6 +3069,14 @@ She explains that the client wants a room to feel quieter. The room is used by s
 
 She shows me two sample cards. One is warmer and more familiar. The other is cooler and looks cleaner on the white envelope, but she is not sure how it will sit beside the existing wooden furniture.
 
+She holds both cards in the direct light, then moves them back beneath the awning. The warmer sample looks almost pale in the sun and richer in the shade. The cooler one seems crisp against the white envelope, but it makes the wood in the photograph look darker.
+
+**ANANYA:** A sample card is a question. It isn't the answer.
+
+She says the client will need to see the cards in the room at more than one time of day. A colour that feels calm in the morning may look flat under the evening lights. She does not want to remove an option because it looks wrong in the market, or choose one because it looks beautiful for a few seconds in the sun.
+
+She slides the two cards into separate sleeves so they do not rub against each other. The decision can wait until she has seen them against the actual walls and furniture.
+
 **CANDY:** Which one do you like?
 
 **ANANYA:** I like one of them. The client has to live with it.
