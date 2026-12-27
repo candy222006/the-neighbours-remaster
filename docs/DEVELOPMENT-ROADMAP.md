@@ -1,3 +1,9 @@
+## Wardrobe foundation — 27 December 2026
+
+A first persistent wardrobe slice is in draft PR #182 on `feature/wardrobe-foundation`. The existing bedroom wardrobe hotspot opens a dedicated panel with three complete starter outfit descriptions. Equipping an owned outfit is free and does not advance time. The wardrobe is separate from consumable inventory and remains first-person compatible; no third-person avatar or unapproved outfit art is used. Save schema advances to v11 with v10/v9/v8 slot-key migration and safe default normalization. Clothing purchases and shops are deliberately deferred until this foundation is verified. Exact-head CI is pending; no playthrough or Android-device test is claimed.
+
+Mira's neighbourhood expansion research merged in PR #179. It recommends wardrobe first, then an everyday clothing shop and premium boutique using one atomic ownership/purchase contract; gym progression should be deferred, and the hotel should begin as a modest lobby/reception only if it earns a meaningful revisit purpose. These are proposals, not approved canon.
+
 ## Living-world — grandparents' household pets v1 merged (27 December 2026)
 
 PR #178, “Add the grandparents' dog and cat,” is merged to `main` as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. The approved household pets are **Bhoora**, an affectionate adult male Indian indie dog, and **Malli**, an independent adult female Indian domestic short-haired cat. Canon is recorded in `docs/PET-CANON.md` and linked from the character bible.
