@@ -76,7 +76,6 @@ export function getMeeraIntimateEvent(
   period: WorldPeriod,
   locationId: string,
   flags: string[],
-  stats: RelationshipStats,
   week = 1
 ): CharacterArcEvent | null {
   if (
