@@ -203,6 +203,7 @@ export function getSharedSpaceArcEvent(
   flags: string[],
   week: number
 ): CharacterArcEvent | null {
+  if (has(flags, 'chapter-two-complete')) return null;
   if (day !== 'SATURDAY' || period !== 'AFTERNOON' || locationId !== 'square') return null;
   const lead = leadFor(flags);
   if (!lead) return null;
