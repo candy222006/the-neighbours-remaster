@@ -1,17 +1,14 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
-## Campaign-wide writing directive — 27 December 2026 (first-draft target still in progress)
+## Campaign-wide writing directive — 27 December 2026 (first-draft benchmark reached)
 
-The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. This is a content-drafting target, not a claim that a normal route currently delivers eight hours. The consolidated route/pacing acceptance check follows the first-draft writing stage.
+The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. This is a content-drafting target, not a claim that a normal route currently delivers eight hours.
 
-The production order remains explicit: **write the full campaign to the 115,200-word benchmark first, then perform the consolidated continuity, route-accessibility and pacing pass.** The current working measure is approximately **133,798 raw document words** and **108,700 story-body words**, leaving approximately **6,500 words** to the target. The story-body filter excludes headings, metadata, integration notes, outcome ledgers and structural sections, but still includes stage directions. It is not a clean player-facing dialogue count or proof of route playtime.
+The current working measure is approximately **142,143 raw document words** and **115,255 story-body words**, reaching the benchmark by 55 words. The story-body filter excludes headings, metadata, integration notes, outcome ledgers and structural sections, but still includes stage directions. It is not a clean player-facing dialogue count or proof of route playtime.
 
-The seven chapter scripts are `docs/CHAPTER-1-SCRIPT.md` through `docs/CHAPTER-7-SCRIPT.md`. Thirty-four companion/expansion files add **262 scenes / 88,083 raw words** across Chapters Two–Seven. The latest additions are:
-- `docs/CHAPTER-5-SEVENTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,628 raw / approximately 1,309 working story-body words.
-- `docs/CHAPTER-3-SEVENTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,595 raw / approximately 1,234 working story-body words.
-- `docs/CHAPTER-2-SEVENTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,711 raw / approximately 1,332 working story-body words.
+The seven chapter scripts are `docs/CHAPTER-1-SCRIPT.md` through `docs/CHAPTER-7-SCRIPT.md`. Forty companion/expansion files add **289 scenes / 96,321 raw words** across Chapters Two–Seven. The first-draft writing stage is complete on the working measure. The next phase is the consolidated continuity, route-accessibility, missed-scene recovery, knowledge-boundary and pacing pass. Do not claim normal-route playtime until route content is measured and playtested.
 
-Continue adding meaningful story content until the working story-body count reaches at least 115,200 words. Do not use raw metadata, integration notes or repeated structure to close the gap. Once the writing target is met, consolidate companion scenes into the master scripts selectively, then audit the central story spine, route eligibility, missed-scene recovery, major character-arc accessibility and pacing. Do not claim normal-route playtime until route content is measured and playtested.
+The consolidated pass must not preserve every companion scene merely to retain the word count. Selectively integrate, revise, relocate or remove material based on canon, route eligibility, character voice, meaningful consequence, redundancy and player experience. Optional material can enrich replay, but the central story and major character arcs must remain accessible in one normal playthrough.
 ---
 
 **Status:** Production proposal; Chapter Two inclusion and 5–6-hour story-only target approved by the user on 27 December 2026; individual proposed scenes remain subject to canon/continuity review.  
