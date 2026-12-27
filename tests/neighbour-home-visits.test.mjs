@@ -406,3 +406,42 @@ test('every authored family-play hotspot explains the resident participation it 
     assert.match(response, /children|Kabir|family|together/i, home.id + '/' + room.id + '/' + hotspot.id + ' must make resident participation clear');
   }
 });
+
+
+test('named residents must be present for interactions authored around them', () => {
+  const meera = neighbours.getNeighbourHome('meera-home').rooms.flatMap(room => room.hotspots).find(hotspot => hotspot.id === 'living-sofa');
+  const devika = neighbours.getNeighbourHome('devika-home').rooms.flatMap(room => room.hotspots).find(hotspot => hotspot.id === 'reading-chair');
+  const kabirShelf = neighbours.getNeighbourHome('shetty-home').rooms.flatMap(room => room.hotspots).find(hotspot => hotspot.id === 'game-shelf');
+  const shettySofa = neighbours.getNeighbourHome('shetty-home').rooms.flatMap(room => room.hotspots).find(hotspot => hotspot.id === 'living-sofa');
+  const kabirBuild = neighbours.getNeighbourHome('shetty-home').rooms.flatMap(room => room.hotspots).find(hotspot => hotspot.id === 'kabir-builds');
+  assert.deepEqual(visits.getMissingNeighbourHomeActionResidents(meera, 'talk', []), ['meera']);
+  assert.deepEqual(visits.getMissingNeighbourHomeActionResidents(meera, 'talk', ['meera']), []);
+  assert.deepEqual(visits.getMissingNeighbourHomeActionResidents(devika, 'talk', ['meera']), ['devika']);
+  assert.deepEqual(visits.getMissingNeighbourHomeActionResidents(kabirShelf, 'play', ['isha-shetty']), ['kabir-shetty']);
+  assert.deepEqual(visits.getMissingNeighbourHomeActionResidents(kabirShelf, 'play', ['kabir-shetty']), []);
+  assert.deepEqual(visits.getMissingNeighbourHomeActionResidents(shettySofa, 'talk', ['kiran-shetty']), ['deepa-shetty']);
+  assert.deepEqual(visits.getMissingNeighbourHomeActionResidents(shettySofa, 'talk', ['deepa-shetty', 'kiran-shetty']), []);
+  assert.deepEqual(visits.getMissingNeighbourHomeActionResidents(kabirBuild, 'play', ['kiran-shetty']), ['kabir-shetty']);
+});
+
+test('specific resident requirements refer only to members of their own principal household', () => {
+  for (const house of neighbours.PRINCIPAL_HOUSES) {
+    if (house.interior.source !== 'neighbour-homes') continue;
+    const home = neighbours.getNeighbourHome(house.interior.homeId);
+    for (const room of home.rooms) for (const hotspot of room.hotspots) {
+      for (const [action, residentIds] of Object.entries(hotspot.requiredResidentIds ?? {})) {
+        assert.ok(hotspot.actions.includes(action), house.id + '/' + hotspot.id + ' requirement must belong to an available action');
+        assert.ok(residentIds.length > 0, house.id + '/' + hotspot.id + ' must require at least one resident');
+        for (const residentId of residentIds) assert.ok(house.residentIds.includes(residentId), residentId + ' must belong to ' + house.id);
+      }
+    }
+  }
+});
+
+test('runtime checks named residents before applying or recording an interaction', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const guard = main.indexOf('const missingRequiredResidents = getMissingNeighbourHomeActionResidents(hotspot, action, residents.map(resident => resident.id))');
+  const apply = main.indexOf('applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action)');
+  assert.ok(guard >= 0 && apply > guard, 'named resident availability must be checked before the action is applied');
+  assert.match(main, /The household member needed for this interaction is not around just now/);
+});
