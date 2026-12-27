@@ -786,3 +786,13 @@ The save-normalization audit found that neighbour-home visit numbers were derive
 - Regression coverage: `acf844b99fe855c2e144fc67c2fca0f8b642c261`, `4d9fe4a99d872b667782b2d5b133d479cf9c6638`.
 - Current #267 head: `4d9fe4a99d872b667782b2d5b133d479cf9c6638`; 45 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable.
 - Exact-head pull-request workflow query returned no run because #267 remains stacked on #256. Tests are authored but not executed. No local test suite, build, manual playthrough, Android-device test or merge is claimed.
+
+
+### Phase 1 invitation persistence beyond the bounded save flags — 27 Dec 2026
+
+A further save/load audit found that a valid neighbour-home invitation could be lost when its flag appeared after the general 500-entry save-flag retention window. This could make an invitation-only room inaccessible after reload even though the player had already been invited. Added a narrow retention helper that preserves only the five authored home-invited:<homeId> flags alongside the existing first 500 retained flags. Unknown invitation IDs remain rejected; the general save-flag retention policy and unrelated story-flag ordering are unchanged. Restore continues to derive access from the normalized flags actually retained in state.
+
+- Runtime commits: 23f26527f7260212f2d01d3281eb70803e49e014 (valid invitation retention helper) and 0bd51337230b4b719adb5d1a2a3ddbf2b63e6ea5 (save restore integration).
+- Regression commits: f1ee36998c45083d2edd9d13c85ac05fe4184037 (unit coverage for valid/unknown invitations and invitation-only room restore) and 726a2b3734bd35c057269b7d2c00ea9e98fe39a5 (restore-path source assertion).
+- Latest #267 exact head: 726a2b3734bd35c057269b7d2c00ea9e98fe39a5; 49 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable.
+- Source inspection confirms the save loader passes the original sanitized flags through the narrow invitation-retention helper before migration and derives restored room access from state.flags. Regression tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed. Avi remains the merge decision-maker; no review/approval has been requested while she rests.
