@@ -169,3 +169,19 @@ test('C2-13 callbacks cannot reopen after the date-boundary close through the in
   assert.equal(arcs.getCharacterArcEvent('SATURDAY', 'EVENING', 'nayak-home', flags, relationships, 3), null);
   assert.equal(arcs.getCharacterArcEvent('SATURDAY', 'EVENING', 'nayak-home', flags, relationships, 4), null);
 });
+
+
+test('Kabir’s Saturday show-and-tell resolves before his C2-13 callback, which then remains reachable in the same period', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const before = arcs.getCharacterArcEvent(
+    'SATURDAY', 'EVENING', 'shetty-home', ['met-kabir', 'kabir-arc-2-complete'], relationships, 3
+  );
+  assert.equal(before?.id, 'kabir-arc-show-and-tell');
+
+  const after = arcs.getCharacterArcEvent(
+    'SATURDAY', 'EVENING', 'shetty-home', [
+      'met-kabir', 'kabir-arc-2-complete', 'kabir-arc-3-complete'
+    ], relationships, 3
+  );
+  assert.equal(after?.id, 'c2-13-kabir');
+});
