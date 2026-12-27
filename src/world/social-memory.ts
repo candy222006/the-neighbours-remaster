@@ -37,7 +37,7 @@ export function emptySocialMemoryState(): SocialMemoryState {
 }
 
 function validId(value: unknown): value is string {
-  return typeof value === 'string' && /^[a-z0-9][a-z0-9-]{0,79}$/.test(value);
+  return typeof value === 'string' && /^[a-z0-9][a-z0-9:-]{0,159}$/.test(value);
 }
 
 function compareWindow(
