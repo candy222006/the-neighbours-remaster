@@ -30,7 +30,7 @@ export function getMeeraRomanceEvent(
     has(flags, 'meera-romance-first-step-complete') ||
     locationId !== 'meera-home' ||
     period !== 'EVENING' ||
-    !availableDays.includes(day) ||
+    !availableDays.includes(day)
   ) return null;
 
   return {
