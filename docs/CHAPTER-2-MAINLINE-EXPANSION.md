@@ -9,7 +9,7 @@
 
 At the agreed reading benchmark of 240 words per minute, 5–6 hours means **72,000–86,400 player-facing authored words on a normal route**. This is a route target, not an aggregate-document target. Stage directions, mutually exclusive branches, optional scenes and free-roam do not count toward it.
 
-The expansion currently has twenty-five standalone mainline scene candidates (C2-15–C2-39) plus the three existing anchors C2-01, C2-12 and C2-14 across the fourteen-day chapter. C2-40 is no longer a separate scene; its route-accurate closing material is an integration note for C2-14. The route should average roughly 2,400–2,800 player-facing words per encounter, with some longer multi-character sequences and some shorter transitions. Do not meet the target by making every scene repeat the same bench discussion. Each encounter must move a different part of the residents' understanding, a character's independent arc, or the player's knowledge of the town.
+The expansion currently has twenty-five standalone mainline scene candidates (C2-15–C2-39) plus the three existing anchors C2-01, C2-12 and C2-14 across the fourteen-day chapter. C2-40 is no longer a separate scene; its route-accurate closing material is an integration note for C2-14. With three existing anchors and eighteen schedule-aware new scene units, the route would need to average roughly 3,400 player-facing words per encounter to reach the minimum target. The current drafts are short structural screenplay passes, not finished scene-length writing. Expand them through distinct character interactions, evolving consequences and real choices—not by repeating the same bench discussion. Each encounter must move a different part of the residents' understanding, a character's independent arc, or the player's knowledge of the town.
 
 This is an ambitious production target. It is not yet achieved, measured or playtested. A later route audit must count the shortest complete path, not the sum of all scene branches.
 
@@ -39,37 +39,31 @@ The route below is arranged chronologically. The windows are editorial proposals
 
 | Date / window | Mainline scene | Dramatic work |
 |---|---|---|
-| Mon 15 Jun, morning | C2-15 — The hour before the square fills | Ajja and Candy experience the path at a quiet hour; observation before intervention. |
-| Mon 15 Jun, evening | C2-29 — The edge of the shade | Ananya notices that people pause in places that are not furniture. |
-| Tue 16 Jun, morning | C2-16 — The route people take | A local perspective on how routes change by hour; no single account becomes the whole truth. |
-| Tue 16 Jun, evening | C2-30 — The way home with full hands | Consider the through-route from the perspective of someone carrying things. |
-| Wed 17 Jun, afternoon | C2-17 — A photograph can wait | Meera tests what can be learned without turning passers-by into subjects. |
-| Wed 17 Jun, evening | C2-31 — The thing a sign cannot do | Isha defines the limits of a noticeboard and avoids inventing a new coordinator. |
-| Thu 18 Jun, evening | C2-18 — A sentence that sounds like an order | Devika discovers how neutral wording can be read as an obligation. |
-| Thu 18 Jun, late evening | C2-32 — The hour when nobody stops | Ajja shows that a quiet square is not an unused square. |
-| Fri 19 Jun, afternoon | C2-19 — The drawing from the entrance | Ananya tests the plan from the point of view of someone arriving. |
-| Fri 19 Jun, evening | C2-33 — The quiet objection | A substantive disagreement separates layout preference from a technical concern. |
-| Sat 20 Jun, morning | C2-20 — The patch children leave open | Deepa and Kabir show why an apparently unused area may have a purpose. |
+| Mon 15 Jun, morning | C2-15 — The hour before the square fills | Candy observes one specific moment, then discusses its limits with Ajja at home during his actual morning routine. |
+| Mon 15 Jun, evening | C2-29 — The edge of the shade | Candy notices a brief pause beneath the tree without turning it into another Ananya design conversation. |
+| Tue 16 Jun, morning | C2-16 — The route people take | Basavaraj explains route choices according to the traveller's actual needs. |
+| Tue 16 Jun, evening | C2-18 — A sentence that sounds like an order | Devika tests how neutral wording can accidentally imply an obligation. |
+| Wed 17 Jun, morning | C2-17 — A photograph can wait | Meera distinguishes documentation from proof of consent or agreement. |
+| Fri 19 Jun, morning | C2-19 — The drawing from the entrance | Ananya presents two viable layout options and states her recommendation with its trade-off. |
+| Sat 20 Jun, morning | C2-20 — The patch children leave open | Deepa offers a caregiver/school perspective on children's use without making Kabir responsible for adult decisions. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
-| Sun 21 Jun, morning | C2-34 — A sketch with two honest limits | Ananya presents viable options with visible trade-offs. |
-| Sun 21 Jun, late afternoon | C2-21 — The work that cannot be promised | Kiran separates observation, reporting and professional repair. |
-| Mon 22 Jun, afternoon | C2-22 — A notice for someone arriving late | Isha tests whether a newcomer can understand the current state. |
-| Mon 22 Jun, evening | C2-35 — The wording before the trial | Devika keeps the notice separate from any future agreement. |
-| Tue 23 Jun, late afternoon | C2-23 — The rain changes the route | Weather reveals a practical difference without becoming a repair emergency. |
-| Wed 24 Jun, late afternoon | C2-24 — The corner after school | Children's actual use is considered without making them responsible for the decision. |
-| Thu 25 Jun, evening | C2-25 — The message for people who are busy | Kavitha and Sandeep make absence visible as a scheduling reality, not consent. |
-| Fri 26 Jun, morning | C2-26 — A game without a host | Rohan's friendship develops through reciprocal, unstructured time. |
-| Fri 26 Jun, evening | C2-36 — The day before the trial | Residents agree what to observe and what they will deliberately leave undecided. |
-| Sat 27 Jun, morning | C2-27 — The rehearsal that can stop | Tara owns a creative decision without needing Candy's approval. |
+| Mon 22 Jun, afternoon | C2-25 — The message for people who are busy | A noticeboard update includes Kavitha and Sandeep's note; absence is not treated as consent. |
+| Tue 23 Jun, afternoon | C2-23 — The rain changes the route | Weather reveals a practical difference without becoming a repair emergency. |
+| Wed 24 Jun, afternoon | C2-24 — The corner after school | Children, people carrying things and passers-by share the same space; no named NPC is forced into the encounter. |
+| Wed 24 Jun, evening | C2-21 — The work that cannot be promised | Kiran separates an observation, a report and a professional inspection; Devika's wording concern arrives in writing. |
+| Thu 25 Jun, afternoon | C2-22 — A notice for someone arriving late | Isha tests whether a newcomer can understand the current state; the sign's limits remain explicit. |
+| Thu 25 Jun, evening | C2-26 — A game without a host | Rohan's friendship develops through reciprocal, unstructured time. |
+| Fri 26 Jun, afternoon | C2-27 — The rehearsal that can stop | Tara owns a creative decision without needing Candy's approval. |
+| Fri 26 Jun, evening | C2-36 — The day before the trial | Candy approaches the trial as an ordinary user, not an organiser or assigned observer. |
 | Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
-| Sat 27 Jun, evening | C2-37 — The hour after the first try | The trial is reviewed as lived experience, not a public success scene. |
-| Sun 28 Jun, morning | C2-28 — Two hours, two different squares | Ananya compares different times of day and the trade-offs they reveal. |
-| Sun 28 Jun, late morning | C2-38 — The route at the busy hour | The arrangement is observed when several people use the space. |
-| Sun 28 Jun, afternoon | C2-39 — What needs changing, and what does not | One limited revision is chosen, or the residents decide to wait. |
-| Sun 28 Jun, evening | C2-40 — Closing material only | No separate encounter; fold the route-accurate reflection into C2-14. |
-| After Sun 28 Jun | C2-14 — The square after the conversation | Existing date-boundary close; expand only after the preceding route is coherent. |
+| Sat 27 Jun, evening | C2-37 — The hour after the first try | Tara and Candy discuss one modest observation after rehearsal; no public success scene. |
+| Sun 28 Jun, morning and afternoon | C2-28 — Two hours, two different squares | Meera and Candy compare a quiet and a busy period, then choose one limited next step. |
+| Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Candy share an ordinary quiet evening on the veranda. |
+| After Sun 28 Jun | C2-14 — The square after the conversation | Existing date-boundary close; absorb only route-accurate reflection from C2-40. |
 
-The intended structure is approximately two substantial encounters per day, with the trial and its immediate aftermath using several adjacent periods. The exact schedule must be reconciled against the four-period daily loop and actual resident availability; no scene should displace an established personal arc or family check-in.
+**Integrated candidates — not separate encounters:** C2-30 is folded into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into C2-14. These IDs remain cross-references only and must not create extra schedule triggers.
+
+The schedule now maps each standalone scene to the existing four-period loop and to characters who are actually available in that window. Some encounters deliberately use Candy-only observations or written notes rather than forcing an unavailable resident into the scene. C2-28 spans two periods and needs a split trigger or a safe resume rule during implementation. No scene should displace an established personal arc or family check-in.
 
 ## Scene-writing and route rules
 
