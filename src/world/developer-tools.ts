@@ -15,7 +15,7 @@ export function grantDeveloperFunds(
     return { ok: false, reason: 'wallet-limit' };
   }
   const nextSequence = state.transactions.reduce((highest, transaction) => {
-    const match = transaction.id.match(/^developer-cheat-income-(\\d+)$/);
+    const match = transaction.id.match(/^developer-cheat-income-(\d+)$/);
     return match ? Math.max(highest, Number(match[1])) : highest;
   }, 0) + 1;
   const wallet = state.wallet + amount;
