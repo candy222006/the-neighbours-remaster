@@ -1,0 +1,95 @@
+# Prologue and Opening Audit — THE NEIGHBOURS
+
+**Date:** 27 December 2026  
+**Status:** Structural review and proposed revision plan; dialogue polish deliberately deferred.  
+**Source reviewed:** `src/story/chapter-1.ts`, `docs/CHAPTER-1-SCRIPT.md`, `docs/GAME-DESIGN.md`, `docs/WORLD-BIBLE.md`, `docs/CHARACTER-BIBLE.md`, and `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`.  
+**Runtime changes:** None.
+
+## Finding
+
+The current playable Chapter One has no separate prologue. It begins directly with the `arrival` beat: a car turns into a residential lane, Candy notices the road, then sees the grandparents' house. The next beats move through the gate, a welcome from Ajji, a brief exchange with Ajja about the journey, and the guest room.
+
+The sequence establishes place and family warmth, but it does **not** establish:
+- why Candy is coming now;
+- why this is an extended stay rather than one of his usual short visits;
+- what Candy and his family agreed the stay would be;
+- what Candy hopes to get from being there, beyond simply arriving.
+
+The first interactive exchanges also spend early choice slots on low-information tone variations:
+- greeting Ajji warmly or teasing her about worrying;
+- answering Ajja with either a generic road or traffic observation;
+- choosing coffee before unpacking or unpacking before coffee.
+
+Those options are not inherently unusable, but in combination they make the opening feel interchangeable. They do not yet let the player define a meaningful part of Candy's situation or establish the relationships through specific shared history.
+
+The first afternoon later contains useful domestic texture and optional family-memory conversations. The problem is not a lack of descriptive writing; it is that the story starts before it has given the player a clear reason to care about this particular arrival.
+
+## Canon-safe story foundation
+
+The existing design canon establishes that:
+- Candy is 20, male, and from a wealthy/comfortable family with good family relationships.
+- The grandparents' home is an existing paternal family property; Candy does not own it.
+- Candy has visited occasionally, usually once or twice a year, mostly during childhood.
+- He knows his grandparents but is not deeply familiar with their current routines or the neighbourhood's present social life.
+- The story must not rely on poverty, family breakdown, abuse, being sent away, or an escape-from-home premise.
+
+**Recommended motivation (proposal, not locked canon):** this time, the grandparents invite Candy to stay for a genuinely extended stretch rather than another brief visit. Candy accepts willingly. He has not had much chance to spend ordinary, unhurried time with them as an adult, and he is curious about the place beyond the short visits he remembers. His family supports the arrangement. There is no emergency or ultimatum behind it.
+
+This is deliberately a modest but concrete reason. It gives the stay a human beginning without imposing a career, education, romance, medical crisis, family conflict, or fixed personality on the player. The player's own reason for welcoming the opportunity can be expressed through a small number of meaningful choices.
+
+## Proposed opening structure
+
+### Prologue — Before the journey
+A short playable scene before the existing road arrival:
+1. Establish that the longer stay was discussed and agreed in advance, not improvised at the gate.
+2. Show one specific interaction with immediate family that conveys familiarity and support. Use a call/message or an in-person exchange only if the current cast/presentation can support it cleanly.
+3. Let the player choose what most appeals to Candy about the stay: time with the grandparents, getting to know the neighbourhood as it is now, or having a different everyday rhythm for a while. These are different motivations, not three generic tones. Record only the distinctions that later scenes can naturally acknowledge.
+4. Establish the practical expectation that Candy is staying for weeks, with the arrangement flexible and family contact continuing normally.
+
+### Arrival — The road and the house
+Retain the sensory arrival, but give it a specific emotional frame:
+- Contrast childhood visits with arriving as an adult who will actually live the household routine.
+- Include one remembered detail that is genuinely specific to the grandparents' home, alongside one changed detail that signals time has passed.
+- Do not narrate a full biography or explain the whole neighbourhood before the player can encounter it.
+
+### First meeting — Ajji and Ajja
+Rebuild the opening exchanges around established family familiarity:
+- Ajji should react to something concrete about Candy's arrival or preparation, not deliver a generic welcome line.
+- Ajja's first exchange should reveal his particular humour and relationship with Candy, not ask a question whose two answers both amount to "the traffic was fine."
+- The first choices should reveal what Candy notices, remembers, or wants to ask; each option should lead to a distinct response or remembered detail where appropriate.
+- Keep Kannada-English code-switching natural and specific to the speaker. Do not add Kannada merely to decorate otherwise generic dialogue.
+
+### Settling in — The house becomes lived-in
+Preserve the room, kitchen, coffee and veranda material, but make it build on the prologue:
+- The prepared room can show the grandparents anticipated a longer stay, not just a one-night guest visit.
+- Let a household routine or small practical adjustment demonstrate that Candy is joining an existing life rather than being hosted in a static guest room.
+- Use the first afternoon to introduce the grandparents as people with their own current habits and opinions, not as tour guides.
+
+## Choice-design standard for the opening
+
+Every early choice should do at least one of these:
+- reveal a specific memory or motivation;
+- change the conversational subject in a way that matters;
+- show a distinct aspect of an established relationship;
+- create a callback that can be paid off later.
+
+Avoid pairs where the only difference is "friendly" versus "teasing" while both responses lead to the same generic exchange. Avoid choices that ask the player to select a synonym for an answer already implied by the narration.
+
+Not every choice needs a relationship-score effect. A remembered detail, a different response, or a change in what Candy learns is enough.
+
+## Consolidation order
+
+1. Integrate this prologue/arrival structure into the Chapter One master screenplay while consolidating the wider campaign.
+2. Resolve any timeline and character-knowledge implications against the Chapter Two–Seven drafts.
+3. Only after the chapter stories are stitched together, perform the full dialogue voice pass: natural speech, distinct character cadence, specific subtext, Kannada-English accuracy, less exposition, and removal of repetitive AI-sounding phrasing.
+4. Reconcile the accepted opening with runtime scene keys, flags, schedule/progression rules, save compatibility and tests before implementation.
+5. Do not claim the new prologue is playable until runtime implementation and verification are complete.
+
+## Explicitly deferred
+
+- Line-by-line dialogue polish.
+- Final Kannada proofreading.
+- New character art, portrait expressions, backgrounds, cinematic staging or audio.
+- Runtime implementation and route tests.
+
+The immediate result of this audit is a clear opening problem and a canon-safe structural direction. It is not a rewritten or playable prologue.
