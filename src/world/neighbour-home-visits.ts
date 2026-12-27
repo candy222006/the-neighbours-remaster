@@ -38,7 +38,7 @@ export type NeighbourHomeAccess = {
 
 export type NeighbourHomeResult =
   | { ok: true; state: NeighbourHomeVisit; hotspot?: NeighbourHomeHotspot; action?: NeighbourHomeAction; responseText?: string; storyFlag?: string; invited?: boolean }
-  | { ok: false; state: NeighbourHomeVisit | null; reason: 'not-visiting' | 'unknown-home' | 'unknown-room' | 'room-locked' | 'unknown-hotspot' | 'action-unavailable' | 'already-done' | 'not-connected' | 'wrong-house' | 'visit-number-exhausted' };
+  | { ok: false; state: NeighbourHomeVisit | null; reason: 'not-visiting' | 'unknown-home' | 'unknown-room' | 'room-locked' | 'unknown-hotspot' | 'action-unavailable' | 'already-done' | 'not-connected' | 'wrong-house' | 'visit-number-exhausted' | 'resident-unavailable' | 'required-resident-unavailable' };
 
 export function beginNeighbourHomeVisit(
   homeId: NeighbourHouseId,
@@ -91,7 +91,8 @@ export function performNeighbourHomeAction(
   state: NeighbourHomeVisit | null,
   roomId: string,
   hotspotId: string,
-  action: NeighbourHomeAction
+  action: NeighbourHomeAction,
+  availableResidentIds: string[]
 ): NeighbourHomeResult {
   if (!state) return { ok: false, state: null, reason: 'not-visiting' };
   if (!getNeighbourHome(state.homeId)) return { ok: false, state, reason: 'unknown-home' };
@@ -102,6 +103,12 @@ export function performNeighbourHomeAction(
   const hotspot = room.hotspots.find(candidate => candidate.id === hotspotId);
   if (!hotspot) return { ok: false, state, reason: 'unknown-hotspot' };
   if (!hotspot.actions.includes(action)) return { ok: false, state, reason: 'action-unavailable' };
+  if (neighbourHomeActionRequiresResident(action) && availableResidentIds.length === 0) {
+    return { ok: false, state, reason: 'resident-unavailable' };
+  }
+  if (getMissingNeighbourHomeActionResidents(hotspot, action, availableResidentIds).length > 0) {
+    return { ok: false, state, reason: 'required-resident-unavailable' };
+  }
 
   const actionKey = [state.dayIndex, state.homeId, roomId, hotspotId, action].join(':');
   if (state.completedActions.includes(actionKey)) {
