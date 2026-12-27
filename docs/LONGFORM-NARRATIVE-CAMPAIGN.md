@@ -496,3 +496,10 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 C2-23 gained a 136-word rainy-route exchange. An unnamed passer-by asks whether the shallow water is deep; Candy does not guess or assess safety and points only to the visibly drier alternative. The passer-by chooses the wider approach. No diagnosis, repair duty or persistent flag is created.
 
 Current selected-branch route-text estimates: **38,230 shortest / 38,603 representative / 38,973 longest** (about **2 h 39 min / 2 h 41 min / 2 h 42 min** at 240 wpm). Full-section inventory: **49,524 words** across 39 designated mainline units. The 72,000-word minimum remains **33,770 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Latest Chapter Two route update — 28 December 2026 (C2-29)
+
+C2-29 gained 192 words showing two unnamed passers-by using the tree-side shade for brief pauses without taking the bench. This adds a distinct everyday use of the square without a new named character, designated waiting area or persistent flag.
+
+Current selected-branch route-text estimates: **38,422 shortest / 38,795 representative / 39,165 longest** (about **2 h 40 min / 2 h 42 min / 2 h 43 min** at 240 wpm). Full-section inventory: **49,716 words** across 39 designated mainline units. The 72,000-word minimum remains **33,578 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
