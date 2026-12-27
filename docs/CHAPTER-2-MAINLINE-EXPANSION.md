@@ -540,6 +540,106 @@ That is the test she has been trying to make. The notice is not a record of who 
 ---
 
 
+
+## C2-23 — The rain changes the route
+
+**Provisional window:** Tuesday 23 June, late afternoon, after a natural rain shower.  
+**Location:** Green walking path and the approach to the square.  
+**Cast:** Candy and Ajja; Meera may be present only if her schedule supports it.  
+**Mainline role:** Let weather reveal a practical difference without turning the scene into a repair emergency.
+
+The rain has stopped, but the path is still dark with water. Drops fall from the leaves at uneven intervals. Near the bend, a shallow stream crosses the edge of the paving and disappears into the soil beside the green strip.
+
+Ajja slows before reaching it.
+
+**AJJA:** "This is the part people forget when they draw the path."
+
+He points to the water, not the paving.
+
+**AJJA:** "The drawing shows where the path is. The rain shows where the water wants to go."
+
+We stay on the dry side. There is no reason to test the wet surface by walking through it. A person approaching from the far end takes the wider turn around the damp patch. Another waits beneath the tree until a scooter passes on the road.
+
+If Meera is present, she watches the water move and keeps the camera down. She says the light is beautiful, but she does not want a pretty photograph to make the route look safer or easier than it is. If she is absent, the observation remains Candy's: the wet patch is visible, but its cause is not obvious from the path.
+
+I ask Ajja whether this means the residents should move the bench.
+
+**AJJA:** "Maybe. Maybe not. The bench is not causing the water. We should not solve one question by pretending it is another."
+
+He explains that people sometimes move an object because it is the only thing they can change. That does not mean the object caused the inconvenience. The water needs to be understood by someone who can assess the drainage; the bench position is a separate decision about how people pass and pause.
+
+**CHOICE**
+
+- **Say the wet patch should be recorded and reported separately from the bench discussion.**  
+  Ajja agrees. A visible concern can be described without claiming to know the cause. If Meera is present, she suggests a photograph of the location from a safe, dry position, clearly captioned as an observation after rain.
+
+- **Ask whether the trial should wait for a dry day.**  
+  Ajja says the layout can be tested in ordinary conditions, but the residents should not treat one dry afternoon as proof that it works in every kind of weather. They can record the limitation without cancelling the entire trial.
+
+- **Say the path should be judged by the most difficult ordinary conditions.**  
+  Ajja agrees with the principle but cautions against designing from one unusual shower. "We need to know what happens often, not only what happened today."
+
+- **Choose not to comment.**  
+  Ajja does not ask for an answer. We watch the water reach the soil and spread thinly beneath the leaves. The scene still records the difference between seeing a problem and knowing its cause.
+
+We turn back before the light fades. The rain has changed the route for this hour. It has not delivered a verdict on the whole design.
+
+---
+
+## C2-24 — The corner after school
+
+**Provisional window:** Wednesday 24 June, late afternoon.  
+**Location:** Town square, during a period when families and children are actually around.  
+**Cast:** Deepa; Kabir only if his presence is established. Other children remain unnamed background figures.  
+**Mainline role:** Show that the square is used by people who do not attend adult discussions, without treating children as a single group or making Deepa their permanent organiser.
+
+The square sounds different after school. There are more voices, but they do not form one conversation. A child is explaining something with both hands. Another is trying to balance a bottle on the low wall. Someone has left a school bag beside the bench while tying a shoelace.
+
+Deepa is standing near the edge of the open patch. She is not supervising the whole square. She has come through with a bag and stopped because she recognised someone.
+
+If Kabir is present, he is trying to make a small paper spinner work in the breeze. It keeps turning sideways. He changes the fold and tries again. If he is not present, the scene stays with the other children and Deepa does not mention what Kabir would have done.
+
+**DEEPA:** "This is why I don't like deciding what the space is for when nobody is using it."
+
+She watches a child step away from the bench to give another person room to pass.
+
+**DEEPA:** "At this hour, the open patch is useful. At another hour, someone may want to sit there. Neither use has to win forever."
+
+I ask whether the residents should ask children what they want.
+
+**DEEPA:** "Yes, if we can ask without making them responsible for the answer. They can tell us what they enjoy. Adults still have to think about safety, access and what can actually be maintained."
+
+She points out that children do not all use the space in the same way. Some want to run for a few minutes. Some prefer to sit with a parent. Some pass through without stopping. A layout that suits one child may make another child's route awkward.
+
+If Kabir is present, he comes over to show the paper spinner. It works for a few seconds, then drops. He laughs and picks it up.
+
+**KABIR:** "It needs more wind."
+
+Deepa does not turn his comment into a design proposal. She asks whether he wants to try again or take it home. He chooses to try once more.
+
+**CHOICE**
+
+- **Ask Deepa what she thinks the adults should observe.**  
+  She says they should notice whether children can move without being pushed into the walking route, whether a parent can wait without blocking someone else, and whether the open patch remains useful when no activity is happening. She does not propose a permanent play area.
+
+- **Ask a child what they are doing, if the child is already comfortable speaking.**  
+  The child explains their own game. The answer is specific to that child and that moment; it is not presented as a vote from every child in the neighbourhood.
+
+- **Say the open patch should remain open for now.**  
+  Deepa says that is a reasonable temporary choice, but the residents should be honest that leaving it open is still a decision about how the space is used.
+
+- **Stay back and watch without joining.**  
+  The children continue their own activity. Deepa does not recruit Candy to supervise, and nobody asks him to settle a question on their behalf.
+
+As the group thins, the square changes again. One child leaves with a parent. Another stays near the wall. The bench is used for a few minutes, then left empty. Deepa picks up nothing that does not belong to her.
+
+**DEEPA:** "A shared place doesn't need one perfect purpose. It needs enough room for people to use it without having to ask permission for every small thing."
+
+The scene closes on the ordinary movement of the square. The adults have another perspective to consider, but the children have not been made responsible for designing it.
+
+---
+
+
 ## Editorial status
 
 - C2-15 through C2-18 are first-draft mainline candidates. Their provisional windows and fallback casting must be checked against current schedules and resolver priority before implementation.
