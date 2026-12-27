@@ -1,8 +1,12 @@
+## Wardrobe foundation — 27 December 2026
+
+The first wardrobe runtime slice is in progress on `world/wardrobe-foundation-v1`. It introduces a typed outfit catalogue and per-save ownership/equipped state, with three starter outfits (home, everyday and weekend casual) and future shop-only entries reserved for the affordable clothing store and premium boutique. The bedroom wardrobe hotspot opens an accessible outfit selector; changing clothes is optional, repeatable, saved with the active slot and does not consume world time. Legacy saves without wardrobe data receive the starter state safely. The current slice does not yet implement store purchases, visual outfit rendering on Candy, or clothing effects in scenes; those depend on later store and presentation integration. Tests cover catalogue/state normalisation, ownership, equip rules and home UI integration. Exact-head CI pending.
+
 ## Living-world — grandparents' household pets v1 (27 December 2026)
 
 The user approved both a dog and a cat for Srinivasa and Saraswathi Rao's home and delegated the creative choices. Canon is recorded in `docs/PET-CANON.md`: **Bhoora**, an affectionate adult male Indian indie dog, and **Malli**, an independent adult female Indian domestic short-haired cat. Their authored routines place them in existing rooms across the four daily periods. The first runtime slice adds a deterministic, room-scoped pet resolver, accessible scene markers and brief optional interactions in the grandparents' four-room explorer. Interactions do not consume time or mutate relationships, story flags, economy, inventory, journal or saves. There are no care meters, chores, neglect penalties, continuous simulation or background timers. No pet illustrations were supplied or generated; the current UI uses name/activity markers only.
 
-Implementation is on `world/grandparents-pets-v1` and includes `src/world/pets/{types,registry,behavior}.ts`, `src/main.ts`, `src/style.css`, `tests/pets.test.mjs`, `docs/PET-CANON.md`, and updates to the character bible and pet research brief. Exact-head CI has not yet run. No manual playthrough or device test is claimed.
+PR #178 is merged to `main` as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. Exact-head CI #52069866132 passed story/relationship validation, TypeScript checking and production build. Post-merge main CI #52070780754 was queued when last checked. No manual playthrough or device test is claimed.
 
 ## Living-world — NPC social memory v1 merged (27 December 2026)
 
