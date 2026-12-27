@@ -2592,6 +2592,28 @@ The drawings are now ready to be compared, not ready to be approved. Ananya puts
 
 **ANANYA:** I'll take both. If someone asks which one is correct, I can show them what each one gives up.
 
+Before putting the drawings away, Ananya lays a folded paper bag on the table. She says it is not a scale model; it is simply a way to remember that a person may arrive carrying something that takes up space.
+
+She places the paper bag beside the bench on the first drawing. The walking line still has room. She moves it to the second drawing, where the bag sits close to the route. The difference is small, but it changes where the person would stand while waiting.
+
+**ANANYA:** This is the part I keep missing when I look at the drawing. I imagine one person at a time.
+
+She asks Candy to look at the two versions again and imagine someone sitting on the bench while another person arrives with the bag. The first layout makes passing easier. The second keeps the seat in better shade. Neither one is automatically wrong. The trial needs to show whether the trade-off is acceptable to the people using the space.
+
+She writes a short explanation under each drawing:
+- *More room to pass; less shade on the seat.*
+- *More shade; narrower approach when the bench is occupied.*
+
+She reads both aloud. The second line sounds like a warning, so she changes it to *approach needs to be tested while the bench is occupied*. The wording is more neutral and does not tell the residents which option to prefer.
+
+**ANANYA:** I don't want to sell one version. I want them to understand what they are choosing.
+
+She asks whether the drawings should be shown side by side or one at a time. Candy can say side by side makes the trade-off clearer, one at a time keeps people from comparing details too early, or that the residents should choose how they want to review them.
+
+Ananya agrees that side by side is useful for a first look, but she will not present the drawings as a vote. If the residents prefer neither, she can make another version. She does not need to defend a drawing simply because she spent time on it.
+
+She puts the paper bag away and closes the folder. The next conversation will be about what people are willing to try, not about which sketch looks most polished.
+
 She does not ask Candy to choose the final layout or to persuade the residents. The next step belongs to the people who will use the space and to the trial they have agreed to try.
 
 **Continuity:** This is a design follow-up to C2-19, not a second introduction. It may run even if Candy missed C2-19; in that case Ananya explains the two options from the beginning. No permanent layout or construction decision is made.
@@ -2643,6 +2665,26 @@ She says the note may seem overly careful, but she wants to remember what the im
 **MEERA:** I don't want a picture to say more than the people in it have agreed to say.
 
 She closes the folder. She has not finished the essay or chosen a title. The trial may give her another image, but she does not need to photograph every part of it. The people using the square are not props in a project.
+
+Before she puts the folder away, she opens a blank caption field and types a first line: *A temporary arrangement at the square, photographed before the trial review.*
+
+She reads it and asks whether it sounds as though the trial is already finished. Candy can say that it sounds like a record of the current layout, that the phrase "before the trial review" could confuse someone who does not know the dates, or that the caption should name the time of day.
+
+Meera changes the sentence to include the date and the two sides from which she photographed the layout. She avoids words like *successful*, *improved* or *welcomed*. Those words would describe people's reactions, not the physical scene in the frame.
+
+**MEERA:** I can say what the photograph shows. I can't use the caption to tell people what the residents think.
+
+She considers whether to include both empty-space photographs. One shows the bench and the route clearly. The other shows the tree and the shade. They are not duplicates, but they may be more useful as two separate records than as a single sequence.
+
+She asks Candy which one he would keep if she could use only one. The answer is not treated as a vote on the whole essay. If he chooses the bench image, she says it makes the route easier to understand. If he chooses the tree image, she says it shows why the shaded seat matters. If he says both are useful, she agrees that the pair tells a more complete story, but she will keep the selection small.
+
+She writes a note beside the two prints: *These images document the temporary layout at one time. They do not show attendance, consent or resident approval.* The sentence is not intended for a public caption. It is a reminder to herself when she edits the series later.
+
+**MEERA:** I don't want to make a picture carry a conclusion that belongs to the people who use the place.
+
+She puts the unconsented image in the private sleeve and the two empty-space images in the working folder. The folder is still open to future work, but the editorial boundary is clear. She can decide to publish a small selection later without needing to use the most visually striking frame.
+
+
 
 Candy can ask whether she is disappointed about the unused print. Meera says a little. She liked the composition, and she would have liked to use it. But she is happier knowing that the decision is hers to make without asking someone else to carry the discomfort.
 
