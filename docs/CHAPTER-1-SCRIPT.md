@@ -1604,8 +1604,8 @@ Keep callbacks to one or two per playthrough. Do not turn dinner into a checklis
 
 [CALLBACK — show exactly one short line from the P01 motivation; this is not a menu or an additional choice. Draft Kannada; final proofreading deferred.]
 - If stay_motivation = grandparents: **Saraswathi:** "ಈ ಸಲ ನಮ್ಮ ಜೊತೆ ಸಾಮಾನ್ಯ ದಿನಗಳನ್ನೂ ಕಳೆಯೋಕೆ ಆಯ್ತು. ಅದೇ ಚೆನ್ನಾಗಿದೆ." (This time we got to share the ordinary days too. That's what is nice.)
-- If stay_motivation = neighbourhood: **Srinivasa:** "ಈಗ ದಾರಿ ಮಾತ್ರ ಅಲ್ಲ, ಕೆಲವು ಮುಖಗಳೂ ಪರಿಚಯ ಆಗಿವೆ." (Now it isn't only the road that's familiar; a few faces are too.)
-- If stay_motivation = rhythm: **Saraswathi:** "ಪ್ರತಿ ದಿನಕ್ಕೂ ಒಂದು ಕೆಲಸ ತುಂಬಬೇಕಿಲ್ಲ ಅಂತ ಗೊತ್ತಾಯಿತಲ್ಲ." (You've seen that every day doesn't need to be filled with a task.)
+- If stay_motivation = neighbourhood: **Srinivasa:** "You know more than the road now. You know where the shops are, and when the lane gets busy."
+- If stay_motivation = rhythm: **Saraswathi:** "You didn't have to decide what every day was for before it began."
 
 **Saraswathi:** "ಇಲ್ಲಿ ಆರಾಮಾಗಿ ಇರು. ಏನೂ ಆತುರ ಇಲ್ಲ." (Take it easy here. There's no hurry.)
 
