@@ -46,6 +46,7 @@ import type { PersonalActivityEvent } from './world/personal-activities';
 import type { WorldState, VisiblePerson } from './world/daily-loop';
 import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, WORLD_START_DATE } from './world/calendar';
 import type { EconomyState } from './story/types';
+import { createInitialWardrobeState, equipWardrobeOutfit, getOwnedWardrobeOutfits, getWardrobeOutfit, normalizeWardrobeState, type WardrobeState } from './world/wardrobe';
 
 const story: Record<string, Beat> = chapterOneStory;
 
@@ -68,6 +69,7 @@ type SaveData = {
   journal: JournalEntry[];
   world: WorldState;
   economy: EconomyState;
+  wardrobe: WardrobeState;
   readMessages: string[];
   beatId: string;
   history: string[];
@@ -123,7 +125,7 @@ const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meer
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
   version: 10, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
-  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), flags: []
+  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), wardrobe: createInitialWardrobeState(), flags: []
 });
 
 const app = document.querySelector<HTMLDivElement>('#app');
@@ -191,6 +193,7 @@ let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
 let selectedPetId: PetId | null = null;
 let selectedPetFeedback: string | null = null;
+let wardrobeOpen = false;
 let activeNeighbourVisit: NeighbourHomeVisit | null = null;
 let neighbourHomeActionFeedback: { homeId: string; roomId: string; hotspotId: string; text: string } | null = null;
 const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldState['locationId']; residentIds: string[]; requiresFlag?: string }[] = [
@@ -1625,6 +1628,7 @@ function restoreSave(raw: string): boolean {
       world: restoredWorld,
       beatId: candidate.beatId,
       economy: normalizeEconomyState(candidate.economy),
+      wardrobe: normalizeWardrobeState(candidate.wardrobe),
       readMessages: Array.isArray(candidate.readMessages) ? [...new Set(candidate.readMessages.filter((id): id is string => typeof id === 'string').map(id => id.slice(0, 100)))].slice(-100) : [],
       readBeats: Array.isArray(candidate.readBeats) ? [...new Set(candidate.readBeats.filter((id): id is string => typeof id === 'string' && !!story[id]).map(id => id.slice(0, 100)))].slice(-500) : [],
       savedAt: typeof candidate.savedAt === 'number' && Number.isFinite(candidate.savedAt) ? candidate.savedAt : Date.now(),
@@ -2693,6 +2697,7 @@ function openHomeExploration(roomId: HomeRoom['id'] = 'living-room'): void {
   selectedHomeHotspot = getHomeRoom(roomId).hotspots[0]?.id ?? null;
   selectedPetId = null;
   selectedPetFeedback = null;
+  wardrobeOpen = false;
   renderHomeExploration();
   $('#home-exploration-modal').hidden = false;
 }
@@ -2753,6 +2758,7 @@ function renderHomeExploration(): void {
     button.addEventListener('click', () => {
       selectedPetId = presence.pet.id;
       selectedPetFeedback = null;
+      wardrobeOpen = false;
       renderHomeExploration();
     });
     petLayer.append(button);
@@ -2773,6 +2779,7 @@ function renderHomeExploration(): void {
       selectedHomeHotspot = hotspot.id;
       selectedPetId = null;
       selectedPetFeedback = null;
+      wardrobeOpen = false;
       renderHomeExploration();
     });
     layer.append(button);
@@ -2795,6 +2802,39 @@ function renderHomeExploration(): void {
       });
       actions.append(button);
     }
+    return;
+  }
+  if (wardrobeOpen && room.id === 'bedroom' && selectedHomeHotspot === 'bedroom-wardrobe') {
+    const equipped = getWardrobeOutfit(state.wardrobe.equippedOutfitId);
+    $('#home-hotspot-name').textContent = 'Your wardrobe';
+    $('#home-hotspot-detail').textContent = 'Choose an outfit to wear. Your current choice is saved with this save slot. You can change whenever you like; getting dressed does not use a period of the day.';
+    if (equipped) {
+      const wearing = document.createElement('p');
+      wearing.className = 'wardrobe-current-outfit';
+      wearing.textContent = 'CURRENTLY WEARING · ' + equipped.name;
+      actions.append(wearing);
+    }
+    for (const outfit of getOwnedWardrobeOutfits(state.wardrobe)) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = (outfit.id === state.wardrobe.equippedOutfitId ? 'WEARING · ' : 'WEAR · ') + outfit.name;
+      button.disabled = outfit.id === state.wardrobe.equippedOutfitId;
+      button.setAttribute('aria-pressed', String(outfit.id === state.wardrobe.equippedOutfitId));
+      button.addEventListener('click', () => {
+        const updated = equipWardrobeOutfit(state.wardrobe, outfit.id);
+        if (!updated) return;
+        state.wardrobe = updated;
+        save(true);
+        renderHomeExploration();
+        toast('You changed into ' + outfit.name + '.');
+      });
+      actions.append(button);
+    }
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'CLOSE WARDROBE';
+    close.addEventListener('click', () => { wardrobeOpen = false; renderHomeExploration(); });
+    actions.append(close);
     return;
   }
   const selected = room.hotspots.find(hotspot => hotspot.id === selectedHomeHotspot) ?? room.hotspots[0];
@@ -2949,6 +2989,11 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
 
 function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotspot: HomeHotspot): void {
   const room = getHomeRoom(selectedHomeRoom);
+  if (actionId === 'wardrobe') {
+    wardrobeOpen = true;
+    renderHomeExploration();
+    return;
+  }
   if (actionId === 'inspect') {
     const flag = 'home-inspected:' + room.id + ':' + hotspot.id;
     if (!state.flags.includes(flag)) {
