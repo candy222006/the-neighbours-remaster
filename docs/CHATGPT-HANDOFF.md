@@ -1439,3 +1439,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Scope:** test-only addition to `tests/chapter-two-shared-space.test.mjs` plus this handoff. No runtime or dialogue changes.
 - **Verification:** exact-head CI run #52084785501 passed after correcting the relative-import matcher; PR merged. No manual playthrough or Android-device test claimed.
 - **Next:** continue the remaining Chapter Two route, knowledge and pacing audit.
+
+## Current handoff override — 27 December 2026 (C2-13 integrated one-shot coverage)
+
+- **Branch:** `story/chapter-two-callback-one-shot-resolver-coverage`, based on main after PR #213 and the handoff refresh.
+- **Audit gap:** direct callback tests verified one-shot completion, but the integrated character-event resolver had not explicitly proved that all six resident callbacks stay closed after their completion flags are recorded.
+- **Coverage added:** Meera, Tara, Rohan, Kabir, Deepa and Devika are each tested at their authored day/location/period after the callback completion flag; the integrated resolver must return no event.
+- **Scope:** test-only addition to `tests/chapter-two-callbacks.test.mjs` plus this handoff. No runtime or dialogue changes.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** verify CI; continue the Chapter Two route and pacing audit.
