@@ -2162,6 +2162,18 @@ I ask whether being precise makes the discussion slower.
 Kiran says he would rather have a small disagreement now than a confident statement that later needs to be withdrawn. Neither wants the residents to become afraid of making a decision. They simply want the decision to describe what has actually happened.
 
 The conversation ends with the technical concern recorded separately and the layout question still open. Both can move forward without pretending to be the same problem.
+
+Kiran says the residents should not be embarrassed if they discover that their first description was incomplete. He has seen projects change because someone noticed a condition that was not visible in the first inspection.
+
+**KIRAN:** "The useful thing is to update the understanding, not defend the first sentence."
+
+Devika agrees. She says a correction is not the same as a contradiction if the earlier statement was clearly provisional. The residents can say what they observed, then say what they learned later.
+
+I ask whether that makes the notice harder to write.
+
+Devika says it makes the notice more honest. It can state the current arrangement and its temporary status without pretending to explain every future change.
+
+Kiran says the technical concern should be reported separately, and the layout discussion should not claim that the concern has been resolved. They leave the two questions distinct.
 ---
 
 ## C2-34 — A sketch with two honest limits
@@ -2256,6 +2268,25 @@ She points to the two notes under the sketches. One describes the clearer route;
 - **Show the trade-offs without ranking them.** She says that is a useful first step, though the residents may still ask for a recommendation later.
 
 She leaves the two options side by side. Neither is labelled the answer.
+
+Ananya says she would rather the residents understand the cost of each option than choose the one that looks most complete.
+
+**ANANYA:** "A finished drawing can be very persuasive. That's why I have to be careful with it."
+
+She describes how a polished plan can make an uncertain idea feel inevitable. The residents may agree because they assume she has already tested every detail. She does not want that authority to replace their experience of the place.
+
+I ask whether she feels responsible if the chosen layout later proves awkward.
+
+She says she is responsible for explaining her recommendation and its limits. The residents are responsible for deciding what they want to try. If the result is awkward, they can revise it.
+
+**CHOICE — What should Candy ask her to explain?**
+
+- **What the preferred layout improves.** She says she can state that clearly.
+- **What the preferred layout makes harder.** She says this is just as important.
+- **What she still does not know.** She says that may be the most useful part of the presentation.
+- **What she would change after the trial.** She says she can describe possible revisions, but should not promise one before seeing the result.
+
+Ananya keeps the two sheets together. The residents will see the options as options, not as a test of whether they trust her.
 ---
 
 ## C2-35 — The wording before the trial
@@ -2345,6 +2376,22 @@ I ask whether that sounds too formal for neighbours.
 She removes a sentence that says residents "will help maintain the area when needed." It is broad enough to sound generous and broad enough to become an expectation.
 
 The replacement says that residents may share observations and that any future maintenance arrangement would be discussed separately. The distinction is small on the page, but it prevents the trial from quietly becoming a job.
+
+Devika says a voluntary arrangement can still be unfair if the same person is always the one who feels unable to say no. She has seen people accept a task because nobody else speaks first, then find it difficult to stop.
+
+**DEVIKA:** "The word 'voluntary' doesn't do all the work. The arrangement has to make refusal possible."
+
+I ask whether the residents should take turns offering help.
+
+She says that could become a rota even if nobody calls it one. If the residents want a rota, they should discuss it openly and decide whether it is appropriate. If they do not, they should avoid language that quietly recreates one.
+
+She says the current trial does not require a maintenance schedule. Residents can report concerns and make small temporary observations without accepting an ongoing duty.
+
+I ask whether a person who volunteers once can be asked again.
+
+Devika says they can be asked, but the previous yes should not be treated as a permanent yes. A new request needs a new answer.
+
+She leaves that distinction in the draft notes. The residents can be generous without making generosity compulsory.
 ---
 
 ## C2-36 — The day before the trial
@@ -2435,6 +2482,23 @@ The resident says they might, which is why the changes should be limited and exp
 - **A preference shared by most residents.** They say preference matters, but it should not override a clear access or safety concern.
 
 The resident says the trial should leave the square easier to understand, not harder. If the residents cannot explain what changed and why, they should pause before changing anything else.
+
+The resident says that a useful trial should be small enough to understand and small enough to reverse. If the residents change the bench, the notice and the responsibility arrangement all at once, they will not know which change made the difference.
+
+**RESIDENT:** "One change at a time gives us a better chance of learning something."
+
+I ask whether that will make the trial too slow.
+
+The resident says it may take longer than a quick vote, but the trial is only useful if the residents can understand what they are testing. They do not need to keep every detail fixed. They need to know what changed and why.
+
+**CHOICE — What should remain constant during the first test?**
+
+- **The notice wording.** This makes the physical layout easier to compare.
+- **The bench position.** This makes the notice and route easier to evaluate.
+- **The open patch.** This keeps one existing use available while the bench is tested.
+- **The trial's temporary status.** This should remain clear regardless of what else changes.
+
+The resident says the residents can choose which element to test first, but they should not make several unrelated changes and then call the result evidence. The preparation is complete. The square can return to ordinary use until the trial begins.
 ---
 
 
