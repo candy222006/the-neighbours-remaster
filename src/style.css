@@ -666,6 +666,16 @@
 .phone-feed-post>small{display:block;margin:-3px 0 8px;color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .phone-feed-post>p{margin:0 0 12px;color:#e0dacc;font:13px/1.65 Georgia,serif}
 .phone-feed-post>button{padding:8px 12px;border:1px solid #d5b58a66;background:#d5b58a0d;color:#f0d7b5;font-size:9px;font-weight:800;letter-spacing:.1em}
+.phone-feed-comments{display:grid;gap:8px;margin-top:13px;padding-top:11px;border-top:1px solid #ffffff18}
+.phone-feed-comments-heading{color:#d8c4a5;font-size:8px;letter-spacing:.14em}
+.phone-feed-comment{padding:8px 10px;background:#ffffff08;border-left:2px solid #b4a58b66}
+.phone-feed-comment small{color:#9eaa9d;font-size:8px;letter-spacing:.08em}
+.phone-feed-comment p{margin:5px 0 0;color:#e5e0d5;font:12px/1.55 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.phone-feed-comment-form{display:grid;gap:7px}
+.phone-feed-comment-form textarea{width:100%;min-height:54px;resize:vertical;padding:9px;border:1px solid #b9b09b44;background:#0c1411;color:#eee9dd;font:12px/1.5 Georgia,serif}
+.phone-feed-comment-form textarea:focus-visible{outline:2px solid #d5b58a;outline-offset:2px}
+.phone-feed-comment-form>small{color:#9eaa9d;font-size:8px}
+.phone-feed-comment-form>button{justify-self:end;padding:8px 11px;border:1px solid #b9b09b66;background:#b9b09b12;color:#eee1ca;font-size:8px;font-weight:800;letter-spacing:.1em}
 .phone-contact-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .phone-contact-directory .phone-contact{display:grid;gap:6px;padding:12px;border:1px solid #ffffff1d;background:#ffffff07}
 .phone-contact-directory .phone-contact strong{color:#f0d2a9;font:15px Georgia,serif}

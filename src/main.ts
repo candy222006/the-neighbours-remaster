@@ -39,6 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { createPhoneFeedCommentHistoryEntry, getPhoneFeedComments, PHONE_FEED_COMMENT_MAX_LENGTH } from './world/phone-social';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -624,7 +625,51 @@ function renderNeighbourhoodFeed(): void {
       save(true);
       renderPhone();
     });
-    card.append(heading, role, body, like);
+    const comments = getPhoneFeedComments(state.history, post.id);
+    const commentSection = document.createElement('section');
+    commentSection.className = 'phone-feed-comments';
+    const commentHeading = document.createElement('strong');
+    commentHeading.className = 'phone-feed-comments-heading';
+    commentHeading.textContent = comments.length ? 'COMMENTS · ' + comments.length : 'COMMENTS';
+    commentSection.append(commentHeading);
+    for (const comment of comments) {
+      const entry = document.createElement('article');
+      entry.className = 'phone-feed-comment';
+      const meta = document.createElement('small');
+      meta.textContent = 'YOU · ' + comment.day + ' · ' + comment.period;
+      const text = document.createElement('p');
+      text.textContent = comment.body;
+      entry.append(meta, text);
+      commentSection.append(entry);
+    }
+    const commentForm = document.createElement('form');
+    commentForm.className = 'phone-feed-comment-form';
+    const editor = document.createElement('textarea');
+    editor.rows = 2;
+    editor.maxLength = PHONE_FEED_COMMENT_MAX_LENGTH;
+    editor.placeholder = 'Write a thoughtful comment…';
+    editor.setAttribute('aria-label', 'Comment on ' + post.author + '’s post');
+    const commentHint = document.createElement('small');
+    commentHint.textContent = 'Your comment is saved locally · ' + PHONE_FEED_COMMENT_MAX_LENGTH + ' characters max';
+    const submitComment = document.createElement('button');
+    submitComment.type = 'submit';
+    submitComment.textContent = 'POST COMMENT';
+    commentForm.append(editor, commentHint, submitComment);
+    commentForm.addEventListener('submit', event => {
+      event.preventDefault();
+      const entry = createPhoneFeedCommentHistoryEntry(post.id, currentWorldDay(state.world), currentWorldPeriod(state.world), editor.value);
+      if (!entry) {
+        toast(editor.value.trim().length > PHONE_FEED_COMMENT_MAX_LENGTH ? 'That comment is too long.' : 'Write a comment before posting.');
+        return;
+      }
+      state.history.push(entry);
+      recordJournalEntry('people', 'Neighbourhood feed · ' + post.author, 'You commented: ' + editor.value.trim());
+      save(true);
+      renderPhone();
+      toast('Comment saved to the neighbourhood feed.');
+    });
+    commentSection.append(commentForm);
+    card.append(heading, role, body, like, commentSection);
     container.append(card);
   }
 }
