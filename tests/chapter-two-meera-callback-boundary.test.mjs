@@ -61,9 +61,16 @@ test('Meera keeps her prints private after a crossed boundary until Candy repair
   assert.equal(guardedSunday?.id, 'c2-13-meera');
   assert.match(guardedSunday.text, /keeps the prints angled towards herself/);
 
-  const repairedSunday = callbacks.getChapterTwoCallbackEvent(
+  const stillGuardedSunday = callbacks.getChapterTwoCallbackEvent(
     'SUNDAY', 'MORNING', 'green-path',
     [...base, 'meera-arc-crossed-boundary', 'meera-arc-supported-boundary'], 3
+  );
+  assert.equal(stillGuardedSunday?.id, 'c2-13-meera');
+  assert.match(stillGuardedSunday.text, /keeps the prints angled towards herself/);
+
+  const repairedSunday = callbacks.getChapterTwoCallbackEvent(
+    'SUNDAY', 'MORNING', 'green-path',
+    [...base, 'meera-arc-crossed-boundary', 'meera-arc-accepted-boundary'], 3
   );
   assert.equal(repairedSunday?.id, 'c2-13-meera');
   assert.match(repairedSunday.text, /lets me look through the prints again/);
