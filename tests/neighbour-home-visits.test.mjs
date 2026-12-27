@@ -477,3 +477,23 @@ test('the shared action engine requires every named participant in a joint conve
   const bothPresent = visits.performNeighbourHomeAction(started.state, 'living-room', 'living-sofa', 'talk', ['kiran-shetty', 'deepa-shetty']);
   assert.equal(bothPresent.ok, true);
 });
+
+
+test('rejected resident-dependent actions leave visit state and runtime time-cost state untouched', async () => {
+  const started = visits.beginNeighbourHomeVisit('shetty-home', 4, { invited: false, familyAccess: false });
+  const rejected = visits.performNeighbourHomeAction(started.state, 'living-room', 'game-shelf', 'play', ['isha-shetty']);
+  assert.equal(rejected.ok, false);
+  assert.deepEqual(rejected.state, started.state);
+  assert.deepEqual(rejected.state.completedActions, []);
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const handlerStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
+  const handlerEnd = main.indexOf('\nfunction renderWardrobe()', handlerStart);
+  const handler = main.slice(handlerStart, handlerEnd);
+  const failure = handler.indexOf('if (!result.ok)');
+  const stateCommit = handler.indexOf('activeNeighbourVisit = result.state');
+  const flagCommit = handler.indexOf('state.flags.push(actionFlag)');
+  const timeAdvance = handler.indexOf('advanceWorldTimeWithinNeighbourHomeVisit();');
+  assert.ok(failure >= 0 && stateCommit > failure && flagCommit > failure && timeAdvance > failure, 'failed resident checks must return before state, flags or time are committed');
+  assert.match(handler.slice(failure, stateCommit), /return;/);
+});
