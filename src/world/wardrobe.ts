@@ -1,4 +1,4 @@
-export type OutfitId = 'everyday-cotton' | 'weekend-linen' | 'smart-casual' | 'cotton-polo' | 'monsoon-overshirt' | 'indigo-weekend';
+export type OutfitId = 'everyday-cotton' | 'weekend-linen' | 'smart-casual' | 'cotton-polo' | 'monsoon-overshirt' | 'indigo-weekend' | 'tailored-linen' | 'evening-oxford' | 'heritage-weave';
 
 export type WardrobeOutfit = {
   id: OutfitId;
@@ -66,6 +66,30 @@ export const WARDROBE_OUTFITS: readonly WardrobeOutfit[] = [
     pieces: ['Washed indigo casual shirt', 'Deep navy relaxed trousers', 'Canvas low-top shoes'],
     palette: 'Washed indigo · navy · canvas',
     mood: 'Quiet weekend style'
+  },
+  {
+    id: 'tailored-linen',
+    name: 'Tailored linen set',
+    description: 'A refined linen shirt with a cleaner shoulder line and relaxed tailored trousers, made for warm evenings without feeling formal.',
+    pieces: ['Natural flax linen shirt', 'Deep charcoal tailored trousers', 'Minimal leather low-top shoes'],
+    palette: 'Natural flax · charcoal · dark leather',
+    mood: 'Refined everyday'
+  },
+  {
+    id: 'evening-oxford',
+    name: 'Evening Oxford set',
+    description: 'A finely textured Oxford shirt with a neat collar and dark straight-leg trousers for dinners, gatherings or a dressier afternoon.',
+    pieces: ['Muted midnight-blue Oxford shirt', 'Ink-black straight-leg trousers', 'Low-profile leather shoes'],
+    palette: 'Midnight blue · ink · black',
+    mood: 'Quietly polished'
+  },
+  {
+    id: 'heritage-weave',
+    name: 'Heritage weave set',
+    description: 'A textured woven overshirt over a soft neutral tee, balanced with carefully cut trousers and understated footwear.',
+    pieces: ['Textured deep-olive woven overshirt', 'Warm ivory crew-neck tee', 'Stone tailored trousers', 'Suede-finish casual shoes'],
+    palette: 'Deep olive · ivory · stone',
+    mood: 'Considered and distinctive'
   }
 ];
 
