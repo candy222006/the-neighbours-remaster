@@ -2739,6 +2739,18 @@ I ask whether that means both of them are trying to avoid being responsible.
 Kiran says no. They are trying to be responsible for the part they actually know how to do. He can take responsibility for a professional inspection if one is properly arranged. Devika can take responsibility for making the language clear. Neither should quietly take responsibility for the whole square.
 
 The distinction makes the disagreement less personal. They can question the proposal without questioning each other's intentions.
+
+Devika says a disagreement becomes personal when people start arguing about who should have known better instead of asking what the sentence or layout actually caused.
+
+**DEVIKA:** "We should be able to say, 'That wording was unclear,' without saying, 'You were careless.'"
+
+Kiran agrees. He says a person can notice a problem and describe it imperfectly. The right response is to ask what they experienced, not dismiss the report because the wording was imprecise.
+
+I ask whether the residents can keep the discussion calm if they continue to disagree.
+
+Devika says calm does not mean avoiding disagreement. It means not treating disagreement as proof of bad intent. Kiran says the practical question still needs an answer, but it can be answered without making someone the problem.
+
+They leave the note open for revision. The residents can change the wording and still respect the person who first raised the concern.
 ---
 
 ## C2-34 — A sketch with two honest limits
@@ -2866,6 +2878,18 @@ She says she will put the benefits and the limitations beside each option. That 
 She also wants to keep the scale honest. A drawing that exaggerates the walking route or the bench area would make the comparison unfair.
 
 Ananya checks the measurements once more, then puts the ruler away. She is not going to polish the drawing until the residents forget that it is a proposal.
+
+Ananya says she has stopped trying to make the two options look equally attractive. She wants them to look equally honest.
+
+**ANANYA:** "If one option has a real drawback, I should show it. Making the drawings look balanced is not the same as making the choices fair."
+
+She says the residents may choose the option with less shade because the walking route matters more. Or they may choose the shaded seat because people use it after a walk. Neither decision makes the other use unimportant.
+
+I ask whether she will feel that her work has failed if the residents move the bench again.
+
+She says no. A design that cannot be revised is not appropriate for a shared place that is still being understood.
+
+She marks the drawing with the words *first trial* rather than *final layout*. The label changes how the page feels. It is no longer a promise; it is a proposal.
 ---
 
 ## C2-35 — The wording before the trial
@@ -2985,6 +3009,18 @@ She says of course. Gratitude is not the problem. The problem is when one person
 She writes a short note in the margin: *A voluntary offer can be declined or changed later.* It is not a legal clause. It is a reminder of the kind of arrangement the residents are trying to preserve.
 
 She leaves the note visible for the next discussion.
+
+Devika says that a boundary can be made clearer by saying what a person is not being asked to do. That does not mean listing every possible duty. It means removing the ambiguity that could create one.
+
+**DEVIKA:** "If the residents are not agreeing to a rota, the notice should not use a sentence that sounds like one."
+
+She says the same applies to repairs. A resident may report a concern, but that does not mean they have agreed to inspect or fix it. A person may offer a plant, but that does not make them responsible for watering it. A person may help once, but that does not create a recurring duty.
+
+I ask whether the notice should include all those examples.
+
+She says no. The notice should remain about the trial. The residents can keep the broader principle in mind when they discuss any future arrangement.
+
+She crosses out the broad sentence and leaves the simpler wording in place.
 ---
 
 ## C2-36 — The day before the trial
@@ -3104,6 +3140,18 @@ They say the notice should make the temporary arrangement understandable, but no
 The resident says this is the last preparation they need: the trial should be visible enough to understand and ordinary enough to use.
 
 They check the path once more, then leave. No one is asked to remain on duty. The square is ready for the next day.
+
+The resident says the trial should not be treated as a test of whether residents are considerate enough. It is a test of whether the arrangement gives people room to use the square.
+
+**RESIDENT:** "We shouldn't need everybody to behave perfectly for the layout to work."
+
+They say that people will sometimes stop unexpectedly, move slowly, or come through at the same time. The residents should not treat ordinary movement as a failure. They should look for repeated difficulties that the layout can reasonably reduce.
+
+I ask whether the residents should write down every observation.
+
+The resident says no. A short note about a clear difficulty is enough. The trial should remain part of ordinary use, not become an exercise that makes people self-conscious.
+
+They decide not to assign an observer. The residents can share what they notice when they naturally meet. The square is ready for the next day.
 ---
 
 
