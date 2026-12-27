@@ -1,5 +1,15 @@
 # Campaign Mainline Expansion Draft — Four Central Payoffs
 
+## Integration status — Chapter Seven
+
+- **C7-M01 — The next afternoon is not already decided** is consolidated into C7-14's final-week choices. It is a non-binding plan, not a permanent schedule.
+- **C7-M02 — A familiar invitation, answered honestly** is integrated into optional C7-15 as Rohan's single Wednesday-evening café invitation. Accepting, declining or suggesting another day are all valid.
+- **C7-M03 — The afternoon Candy keeps** is integrated into new C7-18, a Friday-afternoon player-choice scene. The former final close is now C7-19, a separate evening scene at the grandparents' home.
+- C7-17 is a schedule-valid Saturday-afternoon square convergence for Ananya, Meera and Devika only, with a Candy-only fallback if none are available. It is not a full-cast gathering.
+- No career, education, romance, move-out or permanent-stay decision is forced at the campaign ending.
+
+---
+
 ## Integration status — Chapter Six
 
 - **C6-M01 — They do not repeat the old outing exactly** is consolidated into C6-11 and C6-12: the grandparents choose a comfortable route together and make a new memory without recreating the old day.
