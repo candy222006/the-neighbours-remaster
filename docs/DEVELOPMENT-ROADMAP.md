@@ -1,8 +1,10 @@
-## Living-world — grandparents' household pets v1 (27 December 2026)
+## Living-world — grandparents' household pets v1 merged (27 December 2026)
 
-The user approved both a dog and a cat for Srinivasa and Saraswathi Rao's home and delegated the creative choices. Canon is recorded in `docs/PET-CANON.md`: **Bhoora**, an affectionate adult male Indian indie dog, and **Malli**, an independent adult female Indian domestic short-haired cat. Their authored routines place them in existing rooms across the four daily periods. The first runtime slice adds a deterministic, room-scoped pet resolver, accessible scene markers and brief optional interactions in the grandparents' four-room explorer. Interactions do not consume time or mutate relationships, story flags, economy, inventory, journal or saves. There are no care meters, chores, neglect penalties, continuous simulation or background timers. No pet illustrations were supplied or generated; the current UI uses name/activity markers only.
+PR #178, “Add the grandparents' dog and cat,” is merged to `main` as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. The approved household pets are **Bhoora**, an affectionate adult male Indian indie dog, and **Malli**, an independent adult female Indian domestic short-haired cat. Canon is recorded in `docs/PET-CANON.md` and linked from the character bible.
 
-Implementation is on `world/grandparents-pets-v1` and includes `src/world/pets/{types,registry,behavior}.ts`, `src/main.ts`, `src/style.css`, `tests/pets.test.mjs`, `docs/PET-CANON.md`, and updates to the character bible and pet research brief. Exact-head CI has not yet run. No manual playthrough or device test is claimed.
+The first runtime slice adds a separate pet domain with authored four-period routines and a deterministic room-presence resolver. In the grandparents' four-room explorer, pet name/activity markers are accessible buttons with brief optional interactions. Interactions are repeatable and free; they do not mutate human relationships, story, economy, inventory, journal or saves. There are no care meters, chores, neglect penalties, pet relationship graph, continuous simulation or background timers. No pet artwork was supplied or generated; integrate only art Candy supplies or explicitly approves.
+
+Exact-head CI run #52069866132 passed on `96129a38b3fe384b1c727d1c2e95cdcf5cca3043`. The merge succeeded; a separate post-merge main workflow run had not appeared when this entry was written. No manual playthrough or Android/desktop device test is claimed.
 
 ## Living-world — NPC social memory v1 merged (27 December 2026)
 
