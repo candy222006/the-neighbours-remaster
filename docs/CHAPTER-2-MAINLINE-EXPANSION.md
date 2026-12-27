@@ -546,9 +546,9 @@ The person arriving late has not been asked to catch up on every conversation. T
 
 ## C2-23 — The rain changes the route
 
-**Provisional window:** Tuesday 23 June, late afternoon, after a natural rain shower.  
-**Location:** Green walking path and the approach to the square.  
-**Cast:** Candy and Ajja; Meera may be present only if her schedule supports it.  
+**Provisional window:** Tuesday 23 June, afternoon, after the day's rain.  
+**Location:** Green path and the approach to the square.  
+**Cast:** Candy; no named resident is required.  
 **Mainline role:** Let weather reveal a practical difference while keeping a wet surface observation separate from a technical diagnosis or the bench decision.
 
 The rain has stopped, but the path is still dark with water. Drops fall from the leaves at uneven intervals. Near the bend, a shallow stream crosses the edge of the paving and disappears into the soil beside the green strip.
@@ -598,56 +598,36 @@ The residents have one more observation to consider. Nobody has been made respon
 
 ## C2-24 — The corner after school
 
-**Provisional window:** Wednesday 24 June, late afternoon.  
-**Location:** Town square, during a period when families and children are actually around.  
-**Cast:** Deepa; Kabir only if his presence is established. Other children remain unnamed background figures.  
-**Mainline role:** Show how the square is used by people who do not attend adult discussions, without treating children as one group or making Deepa their permanent organiser.
+**Provisional window:** Wednesday 24 June, afternoon.  
+**Location:** Town square and the approach from the market street.  
+**Cast:** Candy; children and other passers-by remain unnamed background figures.  
+**Mainline role:** Observe how children, people carrying things and people passing through share the same space, without treating any of them as a single representative group.
 
 The square sounds different after school. Several conversations overlap. A child is explaining something with both hands; another is trying to balance a bottle on the low wall. A school bag rests beside the bench while its owner ties a shoelace.
 
-Deepa has stopped near the edge of the open patch with a bag in her hand. She is not supervising the square. She has recognised someone and paused to speak.
-
-**DEEPA:** This is why I don't like deciding what the space is for when nobody is using it.
+I am carrying a paper bag on the walk back from the market street. It is not especially heavy, but it changes how I move. I cannot shift it out of the way as quickly when someone approaches from the opposite direction.
 
 A child steps away from the bench to let someone carrying a parcel pass. Another moves towards the wall, leaving the middle open. The children are not following a plan. They are making small adjustments as they play and move around one another.
 
-If Kabir is present, he is trying to make his paper spinner work in the breeze. It turns sideways, drops, and makes him laugh. He folds one edge and tries again. If he is absent, the scene stays with the children Candy can actually see; Deepa does not invent an example from Kabir.
+The person with the parcel slows near the tree, shifts the bag to the other hand and takes the wider turn. Nobody complains. The movement is ordinary, but I notice how much space it takes when both hands are occupied.
 
-I ask whether the residents should ask children what they want.
+A child near the wall asks whether the bench is going to move. I do not know the answer. The trial is temporary, and the residents have not decided on a permanent arrangement. The child asks whether the open patch will remain. I cannot promise that either.
 
-**DEEPA:** They can ask what they use the space for. That's different from asking them to decide what everyone should do with it.
-
-She says children do not all use the square in the same way. Some run for a few minutes. Some sit beside a parent. Some pass through without stopping. A layout that suits one child may make another person's route awkward.
-
-A child near the wall asks Deepa whether the bench is going to move. Deepa says the residents are trying a temporary arrangement and have not decided on anything permanent. She does not promise that it will stay where it is.
-
-The child asks whether the open patch will remain.
-
-**DEEPA:** I hope people remember that it is useful. But I can't promise what the residents will decide.
-
-The answer is honest. The child returns to the game without asking for a vote.
+The square is shared by people whose needs change from one minute to the next. A child may want room to turn. Someone carrying groceries may need a wider passage. A person sitting on the bench may want shade without feeling in the way.
 
 **CHOICE**
 
-- **Ask Deepa what adults should observe at this hour.**  
-  She says they should notice whether children can move without being pushed into the walking route, whether someone waiting nearby blocks the path, and whether the open patch remains useful when no activity is happening. She does not propose a permanent play area.
+- **Notice where someone has to turn sideways or change direction.** Candy records the specific moment without guessing why the person moved.
+- **Notice whether a person can pause while carrying something.** The observation stays practical; nobody is asked to perform a test or carry an object for the residents.
+- **Keep the open patch available rather than assigning it a fixed purpose.** The space can support a game, a pause or a route without becoming a designated play area.
+- **Say the square cannot accommodate every use at once.** That is true, but the residents should understand the trade-off rather than pretending one group is the only group using it.
 
-- **Ask the child what they are using the space for, if they seem comfortable answering.**  
-  The child explains their own game. The answer belongs to that child and that moment; it is not presented as the opinion of every child in the neighbourhood.
+The scene does not ask a child to decide the layout. If a child speaks, the answer belongs to that child and that moment; it is not presented as the opinion of every child in the neighbourhood.
 
-- **Say the open patch should remain open for now.**  
-  Deepa says that is a reasonable temporary choice. She adds that leaving it open is still a decision about how the space is used, not an absence of a decision.
+The person carrying the parcel continues towards the lane. The children return to their game. The bench is used for a few minutes, then left empty.
 
-- **Stay back and watch without joining.**  
-  The children continue their own activity. Deepa does not recruit Candy to supervise, and nobody asks him to settle a question on their behalf.
+The square does not need one perfect purpose. It needs enough room for people to use it without asking permission for every small thing, and enough honesty to admit when the space makes an ordinary action awkward.
 
-As the group thins, the square changes again. One child leaves with a parent. Another stays near the wall. The bench is used for a few minutes, then left empty. Deepa picks up nothing that does not belong to her.
-
-**DEEPA:** A shared place doesn't need one perfect purpose. It needs enough room for people to use it without asking permission for every small thing.
-
-If Kabir is present, he finally gets the paper spinner to turn for a few seconds. He looks pleased, then takes it home rather than leaving it in the square. If he is absent, the scene closes on the ordinary movement of the children who were already there.
-
-Deepa continues on her way. The adults have another perspective to consider, but the children have not been made responsible for designing the space.
 
 
 ## C2-25 — The message for people who are busy
@@ -871,44 +851,10 @@ The person who stopped beneath the tree has already moved on. The square does no
 
 ## C2-30 — The way home with full hands
 
-**Provisional window:** Tuesday 16 June, evening.  
-**Location:** Market street and the approach to the residential lane.  
-**Cast:** Candy; Deepa may appear only if her schedule supports it. Other shoppers remain unnamed background figures.  
-**Mainline role:** Consider how a route feels when someone's hands are occupied. Keep the observation grounded in one ordinary walk rather than turning it into a list of hypothetical users.
+**Status:** Integrated into C2-24. Do not schedule as a separate encounter.
 
-I am carrying a paper bag on the walk back towards the residential lane. It is not especially heavy, but it changes how I move. I cannot shift it out of the way as quickly when someone approaches from the opposite direction.
+C2-24 now includes Candy carrying a market bag, an unnamed passer-by carrying a parcel, and the after-school movement around the square. Preserve the concrete observation that a route can remain technically open while becoming awkward for someone whose hands are occupied. Do not duplicate the same examples or add a separate Deepa conversation; Deepa is not scheduled for this period.
 
-Near the market corner, a person carrying two full bags waits for a scooter to pass before taking the wider side of the pavement. Another person steps back to let them through. Neither says anything. The movement is small, but it takes more room than it would if both were walking empty-handed.
-
-If Deepa is present, she is carrying groceries too. She notices me adjusting the bag and smiles.
-
-**DEEPA:** People don't always arrive with empty hands.
-
-She says a route can look wide enough when nobody is carrying anything. The difficulty appears when someone has to hold a bag close, keep a child's hand in theirs or stop without blocking the next person.
-
-If Deepa is absent, Candy makes the observation himself. No private circumstances are assigned to the people passing along the market street.
-
-**CHOICE**
-
-- **Notice where someone has to turn sideways or change direction.**  
-  If Deepa is present, she says that is useful because it describes what happened without guessing why. If she is absent, Candy simply remembers the pinch point.
-
-- **Notice whether someone can pause without blocking the route.**  
-  Deepa says a person may need a moment to adjust a bag or wait for someone. A shared path should leave some room for that, even if the space is limited.
-
-- **Say the route should be tested during ordinary use, not staged with props.**  
-  Deepa agrees. Nobody needs to carry something just to demonstrate a problem. The residents can notice what happens while people go about their day.
-
-- **Admit you had never thought about it before carrying something yourself.**  
-  Deepa says that is often how people notice the space. When everything fits, nobody thinks about the route.
-
-At the entrance to the lane, I shift the bag to my other hand. The path is not blocked, but I understand why a person carrying two bags might choose the wider turn.
-
-If Deepa is present, she does not ask me to report anything or measure the path. She says the residents can keep the observation in mind when they look at the layout. A route that works for someone walking empty-handed may still be awkward for someone carrying things.
-
-**DEEPA:** The useful part is noticing where it gets difficult. We don't have to invent a reason for every person who changes direction.
-
-She continues towards home. I carry the bag the rest of the way. The route is shared by people whose days do not look alike, and the small adjustments they make are part of its ordinary use.
 
 
 ## C2-31 — The thing a sign cannot do
