@@ -92,7 +92,7 @@ test('the six principal-house directory stays aligned with authored homes and re
   );
 
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  const mainLines = main.split('\\n');
+  const mainLines = main.split(String.fromCharCode(10));
   const mappingStart = mainLines.findIndex(line => line.includes('const NEIGHBOUR_HOME_LOCATIONS:'));
   assert.notEqual(mappingStart, -1, 'the neighbour-home resident schedule registry must exist');
   const mappingEnd = mainLines.findIndex((line, index) => index > mappingStart && line.trim() === '];');
