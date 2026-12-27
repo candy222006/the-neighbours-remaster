@@ -82,7 +82,8 @@ export function canPerformInteraction(
       return { allowed: false, reason: 'This action has an invalid money effect.' };
     }
     if (effect.inventory) {
-      if (!Number.isSafeInteger(effect.inventory.delta)) {
+      if (typeof effect.inventory.itemId !== 'string' || !effect.inventory.itemId.trim() ||
+        !Number.isSafeInteger(effect.inventory.delta)) {
         return { allowed: false, reason: 'This action has an invalid inventory effect.' };
       }
       inventoryDeltas.set(effect.inventory.itemId, (inventoryDeltas.get(effect.inventory.itemId) ?? 0) + effect.inventory.delta);
@@ -107,7 +108,10 @@ export function canPerformInteraction(
     if (requirement.objectState && state.objectStates[requirement.objectState.id] !== requirement.objectState.equals) {
       return { allowed: false, reason: 'Something needs to change before you can do that.' };
     }
-    if (requirement.inventory && (!Number.isSafeInteger(requirement.inventory.quantity) || requirement.inventory.quantity < 1)) {
+    if (requirement.inventory && (
+      typeof requirement.inventory.itemId !== 'string' || !requirement.inventory.itemId.trim() ||
+      !Number.isSafeInteger(requirement.inventory.quantity) || requirement.inventory.quantity < 1
+    )) {
       return { allowed: false, reason: 'This action has an invalid item requirement.' };
     }
     if (requirement.inventory && (state.inventory[requirement.inventory.itemId] ?? 0) < requirement.inventory.quantity) {

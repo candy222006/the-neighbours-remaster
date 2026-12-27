@@ -1,5 +1,7 @@
 import type { EconomyState, StoreItem } from './types';
 import { performInteraction } from '../world/interactions';
+import { MARKET_PRODUCTS } from '../world/market';
+import { PHARMACY_PRODUCTS } from '../world/pharmacy';
 
 export const raviStoreItems: StoreItem[] = [
   { id: 'parle-g', name: 'Parle-G biscuits', price: 10, category: 'snack' },
@@ -12,6 +14,22 @@ export const raviStoreItems: StoreItem[] = [
 
 export const STARTING_CASH = 500;
 const MAX_TRANSACTIONS = 100;
+
+function nextTransactionId(transactions: EconomyState['transactions'], prefix: 'purchase-' | 'income-'): string {
+  let highest = 0;
+  for (const transaction of transactions) {
+    if (!transaction.id.startsWith(prefix)) continue;
+    const suffix = transaction.id.slice(prefix.length);
+    const sequence = Number(suffix);
+    if (suffix && Number.isSafeInteger(sequence) && String(sequence) === suffix) highest = Math.max(highest, sequence);
+  }
+  return prefix + (highest + 1);
+}
+const knownInventoryItemIds = new Set([
+  ...raviStoreItems.map(item => item.id),
+  ...MARKET_PRODUCTS.map(item => item.id),
+  ...PHARMACY_PRODUCTS.map(item => item.id)
+]);
 
 export function createEconomyState(startingCash = STARTING_CASH): EconomyState {
   return {
@@ -62,7 +80,7 @@ export function purchaseStoreItem(
   }
 
   const transaction = {
-    id: 'purchase-' + (state.transactions.length + 1),
+    id: nextTransactionId(state.transactions, 'purchase-'),
     kind: 'purchase' as const,
     amount: -total,
     description: quantity === 1 ? item.name : quantity + ' × ' + item.name,
@@ -85,7 +103,7 @@ export function recordIncome(state: EconomyState, amount: number, description: s
   const wallet = state.wallet + amount;
   if (!Number.isSafeInteger(wallet)) return state;
   const transaction = {
-    id: 'income-' + (state.transactions.length + 1),
+    id: nextTransactionId(state.transactions, 'income-'),
     kind: 'income' as const,
     amount,
     description: description.trim().slice(0, 120),
@@ -104,7 +122,7 @@ export function recordExpense(
     return { ok: false, reason: 'invalid-amount', state };
   }
   const quantity = inventoryAddition?.quantity ?? 1;
-  if (inventoryAddition && (!inventoryAddition.itemId.trim() || !Number.isSafeInteger(quantity) || quantity < 1)) {
+  if (inventoryAddition !== undefined && (!inventoryAddition || typeof inventoryAddition.itemId !== 'string' || !inventoryAddition.itemId.trim() || !Number.isSafeInteger(quantity) || quantity < 1)) {
     return { ok: false, reason: 'invalid-inventory', state };
   }
 
@@ -139,10 +157,11 @@ export function recordExpense(
   }
 
   const transaction = {
-    id: 'purchase-' + (state.transactions.length + 1),
+    id: nextTransactionId(state.transactions, 'purchase-'),
     kind: 'purchase' as const,
     amount: -amount,
     description: description.trim().slice(0, 120),
+    ...(inventoryAddition ? { itemId: inventoryAddition.itemId, quantity } : {}),
     balanceAfter: interaction.state.wallet
   };
   return {
@@ -163,9 +182,10 @@ export function normalizeEconomyState(value: unknown): EconomyState {
   const rawInventory = candidate.inventory && typeof candidate.inventory === 'object'
     ? candidate.inventory as Record<string, unknown> : {};
   const inventory: Record<string, number> = {};
-  for (const item of raviStoreItems) {
-    const count = rawInventory[item.id];
-    if (typeof count === 'number' && Number.isSafeInteger(count) && count > 0) inventory[item.id] = Math.min(count, 999);
+  for (const [itemId, count] of Object.entries(rawInventory)) {
+    if (knownInventoryItemIds.has(itemId) && typeof count === 'number' && Number.isSafeInteger(count) && count > 0) {
+      inventory[itemId] = Math.min(count, 999);
+    }
   }
   const rawTransactions = Array.isArray(candidate.transactions) ? candidate.transactions : [];
   const transactions = rawTransactions.slice(-MAX_TRANSACTIONS).flatMap((entry, index) => {
@@ -180,7 +200,7 @@ export function normalizeEconomyState(value: unknown): EconomyState {
       kind: row.kind as 'purchase' | 'income',
       amount: row.amount,
       description: row.description.slice(0, 120),
-      ...(typeof row.itemId === 'string' && raviStoreItems.some(item => item.id === row.itemId) ? { itemId: row.itemId } : {}),
+      ...(typeof row.itemId === 'string' && knownInventoryItemIds.has(row.itemId) ? { itemId: row.itemId } : {}),
       ...(typeof row.quantity === 'number' && Number.isSafeInteger(row.quantity) && row.quantity > 0 ? { quantity: Math.min(row.quantity, 99) } : {}),
       balanceAfter: row.balanceAfter
     }];
