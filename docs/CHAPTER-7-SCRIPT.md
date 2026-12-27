@@ -379,13 +379,13 @@ Deepa is working in her garden. A few plants she once considered sharing have be
 
 She says she has learned to offer what she genuinely has spare, not what she thinks a neighbourly person is supposed to give.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- Ask which plant she likes most.  
-  She points one out and explains why it has done well.
-- Ask whether she still exchanges cuttings with Ajji.  
-  **DEEPA:** Yes, when we both have something to share.
-- Say the garden looks settled.  
-  **DEEPA:** It is. For now. It will change again.
+I tell her the plant looks as if it has settled into the corner.
+
+**DEEPA:** It has. For now. It will change again.
+
+I ask whether she still exchanges cuttings with Ajji. She says yes, when they both have something to spare. She likes giving things away, but she also likes having a garden that belongs to her own household. If someone admires a plant, she no longer treats that as a promise to give it away.
+
+**DEEPA:** It is nicer when both people can say yes freely.
 
 Her interest continues without becoming a public service.
 
@@ -395,14 +395,9 @@ Deepa shows Candy the plant she decided to keep. It is not the rarest or most im
 
 She says she used to treat a request as if it were already a promise. If someone liked a cutting, she would start thinking about the pot, the soil and when to bring it over before asking whether she actually wanted to part with it. She has become more comfortable saying she will see when there is something spare.
 
-Candy can ask whether she feels selfish keeping it, ask how she decides what to share, or ask whether she still enjoys exchanging plants.
+I ask whether she ever feels selfish keeping a plant someone else admires.
 
-- Ask whether she feels selfish.  
-  **DEEPA:** No. I like giving things away. I also like having a garden that belongs to my own household.
-- Ask how she decides what to share.  
-  **DEEPA:** If I have enough to spare and I genuinely want to offer it. Not because I think I should.
-- Ask whether she still enjoys exchanging plants.  
-  **DEEPA:** Very much. It is nicer when both people can say yes freely.
+**DEEPA:** No. I like giving things away. I also like having a garden that belongs to my own household. I share when I have enough to spare and genuinely want to offer it, not because I think I should.
 
 She waters the plant and moves on to another part of the garden. The exchange is not a new promise to supply the square or anyone else's home.
 
@@ -436,29 +431,19 @@ Kiran has finished a demanding work period and is taking an evening without chec
 
 **KIRAN:** The work will still be there tomorrow. I don't need to invite it to dinner.
 
-He asks Candy whether he has found anything in the town that he likes doing simply because he likes it.
+He asks whether I have found anything in the town that I like doing simply because I like it. I tell him I am still exploring. There are places I return to without needing to buy anything or meet someone; sometimes it is enough to walk through and notice what has changed.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- Mention a recurring place or activity Candy has actually visited.
-- Say you are still exploring.
-- Ask what Kiran does when he is not working.
-
-Kiran answers with an ordinary personal preference grounded in his established character, not a new elaborate hobby. He is content to leave the conversation there.
+Kiran says that sounds like a good way to learn a place. He has no interest in turning it into a routine or measuring how often I go.
 
 Kiran says he has been trying to leave his work phone alone during one part of the evening. He does not switch it off; there are practical reasons he may need to be reachable. He simply stops checking every message the moment it arrives.
 
 **KIRAN:** There is a difference between being available and being on call for every unfinished thought.
 
-He asks Candy what he does when he has time with no plan. If Candy names a place or activity, Kiran asks what he likes about it. If Candy says he is still exploring, Kiran says that is a perfectly good answer. He does not turn the question into advice about productivity.
+I ask whether it is difficult for him to stop thinking about work.
 
-Candy can ask whether Kiran finds it difficult to stop thinking about work, ask what he does with the quiet time, or say he has not found a routine yet.
+**KIRAN:** Some days. I still notice a problem and start solving it in my head. I'm getting better at leaving it for the morning if nobody needs an answer tonight.
 
-- Ask whether it is difficult.  
-  **KIRAN:** Some days. I still notice a problem and start solving it in my head. I am getting better at leaving it for the morning if nobody needs an answer tonight.
-- Ask what he does with the time.  
-  **KIRAN:** Tea, usually. Sometimes I sit with the family. Sometimes I do absolutely nothing useful.
-- Say you have not found a routine yet.  
-  **KIRAN:** Then you haven't found one. That's not a fault that needs correcting.
+He says he usually makes tea or sits with the family. Sometimes he does absolutely nothing useful, and he has stopped treating that as a problem.
 
 He glances at his phone once, sees that nothing needs an immediate reply and puts it away. The work remains his responsibility, but it does not get the whole evening.
 
@@ -582,20 +567,7 @@ They discuss the neighbourhood as it has become familiar: which places Candy ret
 
 **ROHAN:** We can talk about something completely unimportant. That's allowed, you know.
 
-Candy can say he would like to stay, say he has somewhere else to be, or suggest meeting another day.
-
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- **Stay for a while.**  
-  **CANDY:** Sure. I have time.  
-  **ROHAN:** Good. Then you can help me decide whether this place makes its tea too strong.  
-  They talk about the tea, a game Rohan has been playing and a small college inconvenience. The conversation wanders without needing to arrive at a conclusion.
-- **Say you have somewhere else to be.**  
-  **CANDY:** Not today. I've got something else in mind.  
-  **ROHAN:** All right. Have a good afternoon.  
-  He does not ask for an explanation or treat the answer as a rejection.
-- **Suggest another day.**  
-  **CANDY:** Another time?  
-  **ROHAN:** Sure. Ask me when you know. I might have plans, but we can work it out.
+If Candy stays at the table, they talk about the tea, a game Rohan has been playing and a small college inconvenience. The conversation wanders without needing to arrive at a conclusion. If Candy is heading somewhere else, he leaves naturally; Rohan wishes him a good evening and does not ask for an explanation. If Candy has time another day, the invitation can happen again without a scheduled appointment.
 
 Rohan finishes his drink. If Candy stays, they leave when they are ready. If Candy declines, Rohan returns to his own evening. If they suggest another day, neither writes a recurring appointment into the calendar.
 
