@@ -1052,7 +1052,7 @@ The town is beginning to feel less like a map I have to memorise and more like a
 
 ## C2-17 — A photograph can wait
 
-**Provisional window:** Saturday 20 June, morning.  
+**Provisional window:** Wednesday 17 June, morning.  
 **Location:** Green path, where Meera is scheduled to look for local details and natural light.  
 **Cast:** Meera when the first-meeting recovery or an earlier introduction makes her present; otherwise Candy alone.  
 **Mainline role:** Establish what a photograph can document, what it cannot prove, and why consent is separate from support for the shared-space trial. Keep the scene reachable if Candy missed Meera's first Chapter One introduction.
