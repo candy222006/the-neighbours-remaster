@@ -1,3 +1,32 @@
+## Chapter Two narrative deepening and route reconciliation — 27 December 2026
+
+The Chapter Two mainline expansion has moved beyond the first short structural passes. The current map has 16 standalone scene units and approximately **19,253 screenplay words** by mechanical count. This remains all-branch text, not a shortest-route or playtime measurement.
+
+- **C2-15:** Expanded Ajja's response to Candy's limited observation. Ajja shares his own preference for the bench while acknowledging that his morning routine is only one view of the square.
+- **C2-16:** Expanded Basavaraj's route conversation into practical, contextual advice. He distinguishes destination from the needs of a particular journey; his receipt sketch is optional and does not gate access.
+- **C2-17:** Expanded Meera's photography scene around consent, context and the limits of an image. The scene supports the existing missed-first-meeting recovery and avoids silently losing her mainline arc if Candy missed the Chapter One introduction.
+- **C2-18:** Removed as a separate encounter and integrated into C2-22. Devika's wording distinction is delivered as a written note, avoiding an unscheduled Tuesday-evening appearance at Devika's home.
+- **C2-19:** Expanded Ananya's two-view drawing scene. Her professional recommendation is explicit but remains distinct from the residents' decision; a missed introduction uses the drawings without invented dialogue.
+- **C2-20:** Expanded Kabir's model-town scene. Kiran asks questions but does not touch or take over the model. Corrected the order so Kiran's real-world caveat occurs before he leaves; the later exchange is between Candy and Kabir.
+- **C2-21:** Expanded Kiran's boundary between an observed concern, a report and a professional inspection. The paving concern remains unresolved; no repair, inspection or safety claim is invented.
+- **C2-22:** Expanded Isha's notice-design scene and folded in Devika's written note. The notice avoids inventing a contact channel, review date, maintenance rota or responsibility.
+- **C2-23:** Rewritten as a Candy-only Tuesday-afternoon rain observation. Ajja and Meera were removed because their schedule does not establish a conversation in that window. The scene does not diagnose drainage or create a repair task.
+- **C2-24:** Expanded the after-school square observation while keeping children and passers-by unnamed and avoiding treating one child's behaviour as a collective opinion.
+- **C2-25:** Expanded Kavitha and Sandeep's noticeboard note. Their absence is neither consent nor opposition; no new meeting, group chat or coordinator is created.
+- **C2-26:** Expanded Rohan's low-pressure game/conversation scene. Declining the game does not block the friendship beat; Rohan is not made the permanent host.
+- **C2-28:** Split into two independent Sunday segments. The morning green-path view completes within the morning period; the afternoon square view is independently triggerable and has a truthful recap if the morning segment was missed. Runtime must implement separate triggers and must never hold a scene open across a period advance.
+- **C2-29:** Expanded Candy's evening observation of people pausing beneath the tree without using the bench. It does not create a new seat or designated waiting area.
+- **C2-36:** Expanded the pre-trial scene as Candy's ordinary use of the square, not an assigned inspection.
+- **C2-37:** Expanded Tara's post-trial rehearsal conversation. Her creative decision remains hers and her group's; she is not made responsible for the shared-space trial.
+
+The current standalone scene list is C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37. Integrated IDs are C2-18 into C2-22; C2-27 into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; and C2-40 into the existing C2-14 close.
+
+The Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing authored words at 240 wpm. The 19,253-word mechanical count includes all branch text and stage directions; it does not prove the route target. The campaign's eight-hour normal-playthrough target remains unmet until the shortest complete route is counted after integration.
+
+No runtime schedules, flags, scene keys, resolver behaviour or save data were changed. This remains narrative-document work only.
+
+---
+
 ## Chapter Two schedule-aware character integration — 27 December 2026
 
 The Chapter Two route map has been revised again after comparing candidate scenes with the actual resident schedule.
