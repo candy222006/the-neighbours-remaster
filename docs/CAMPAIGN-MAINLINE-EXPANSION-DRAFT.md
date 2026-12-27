@@ -1,5 +1,17 @@
 # Campaign Mainline Expansion Draft — Four Central Payoffs
 
+## Integration status — Chapter Four
+
+The following C4 candidate scenes are integrated into the Chapter Four master screenplay. They are not separate triggers and must not be stacked on top of the corresponding master scenes:
+
+- **C4-M01 — Nandini explains the work without apologising for it:** integrated into C4-15's project explanation and short-summary feedback.
+- **C4-M02 — Amma and Nandini leave at different times:** integrated into C4-17's separate-departure choice.
+- **C4-M03 — The last evening does not belong to one person:** integrated into C4-17's informal family evening and meal that changes shape.
+
+Chapters Five–Seven candidates remain pending selective consolidation.
+
+---
+
 ## Integration status — Chapter Three
 
 The following C3 candidate scenes are integrated into the Chapter Three master screenplay. They are not separate triggers and must not be stacked on top of the corresponding master scenes:
