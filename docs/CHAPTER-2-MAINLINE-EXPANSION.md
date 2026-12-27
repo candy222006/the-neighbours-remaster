@@ -9,7 +9,7 @@
 
 At the agreed reading benchmark of 240 words per minute, 5–6 hours means **72,000–86,400 player-facing authored words on a normal route**. This is a route target, not an aggregate-document target. Stage directions, mutually exclusive branches, optional scenes and free-roam do not count toward it.
 
-The expansion is designed around approximately thirty substantial mainline encounters across the existing fourteen-day chapter. The route should average roughly 2,400–2,800 player-facing words per encounter, with some longer multi-character sequences and some shorter transitions. Do not meet the target by making every scene repeat the same bench discussion. Each encounter must move a different part of the residents' understanding, a character's independent arc, or the player's knowledge of the town.
+The expansion is designed around twenty-six new mainline scenes plus the three existing anchors C2-01, C2-12 and C2-14 across the existing fourteen-day chapter. The route should average roughly 2,400–2,800 player-facing words per encounter, with some longer multi-character sequences and some shorter transitions. Do not meet the target by making every scene repeat the same bench discussion. Each encounter must move a different part of the residents' understanding, a character's independent arc, or the player's knowledge of the town.
 
 This is an ambitious production target. It is not yet achieved, measured or playtested. A later route audit must count the shortest complete path, not the sum of all scene branches.
 
@@ -35,43 +35,41 @@ The ensemble arcs are parallel, not decorative:
 
 ## Mainline architecture — provisional encounter map
 
-The existing C2-01, C2-12 and C2-14 remain the opening, trial and chapter-boundary anchors. The following sequence is the intended expansion spine; scene windows are deliberately provisional until reconciled with runtime schedules.
+The route below is arranged chronologically. The windows are editorial proposals, not verified runtime availability. C2-01 and C2-12 retain their existing runtime windows; all new scenes require a later schedule and resolver audit.
 
-| Sequence | Mainline scene | Dramatic work |
+| Date / window | Mainline scene | Dramatic work |
 |---|---|---|
-| 01 | C2-15 — The hour before the square fills | Ajja and Candy experience the path at a quiet hour; observation before intervention. |
-| 02 | C2-16 — The route people take | A local perspective on how the town's routes change by hour; no single account becomes the whole truth. |
-| 03 | C2-17 — A photograph can wait | Meera tests what can be learned without turning passers-by into subjects. |
-| 04 | C2-18 — A sentence that sounds like an order | Devika discovers how neutral wording can be read as an obligation. |
-| 05 | C2-19 — The drawing from the entrance | Ananya tests the plan from a user's point of view, not a designer's preferred angle. |
-| 06 | C2-20 — The patch children leave open | Deepa and Kabir show why an apparently unused area may have a purpose. |
-| 07 | C2-21 — What the rain changes | The path is observed after a shower; no unsafe test or improvised repair. |
-| 08 | C2-22 — The person who does not stop | A through-user's needs are considered alongside people who want to sit. |
-| 09 | C2-23 — A notice for someone arriving late | Isha tests whether a newcomer can understand what is being tried and what is not decided. |
-| 10 | C2-24 — The work that cannot be promised | Kiran separates a visible issue, a report and a professional repair. |
-| 11 | C2-25 — A plan with two kinds of time | Ananya compares the square at different hours and revises what the sketch assumes. |
-| 12 | C2-26 — The image that leaves room | Meera's documentation records context and uncertainty instead of implying consent. |
-| 13 | C2-27 — The cost of a small promise | Devika clarifies voluntary contributions and what happens when someone cannot participate. |
-| 14 | C2-28 — A conversation without the whole group | The residents' separate views are carried forward without inventing a full-cast meeting. |
-| 15 | C2-29 — The model changes direction | Kabir's independent model work reflects his own priorities, not an adult's preferred solution. |
-| 16 | C2-30 — The sound from the path | Tara and Rohan consider how sound and activity affect people using the space, without becoming event organisers. |
-| 17 | C2-31 — What the first notes missed | The residents identify a concrete gap between their assumptions and observed use. |
-| 18 | C2-32 — A second layout, not a final answer | Ananya presents a revised, still-reversible arrangement. |
-| 19 | C2-33 — The plain-language version | Devika and Isha test whether the notice communicates the trial without creating a rule. |
-| 20 | C2-34 — The quiet objection | A reasonable concern is heard without inventing a villain or making disagreement a relationship failure. |
-| 21 | C2-35 — The day before the trial | The residents decide what they will observe and what they will deliberately leave undecided. |
-| 22 | C2-01 — A place people use differently | Existing opening scene; preserve its current route variants and character-presence rules. |
-| 23 | C2-36 — The first hour of use | A short, grounded observation of the trial beginning; no montage claiming universal success. |
-| 24 | C2-37 — The route under pressure | The arrangement is tested when the square is busier; the result is mixed and specific. |
-| 25 | C2-38 — The question after people leave | Residents compare observations without turning them into a vote on personalities. |
-| 26 | C2-39 — What needs changing | A limited revision is chosen; professional work is referred appropriately. |
-| 27 | C2-12 — A week on the ground | Existing trial anchor becomes the chapter's public test point; retain all four participation outcomes. |
-| 28 | C2-40 — The people who were not there | The result is explained fairly to residents who missed the trial; absence is not treated as consent. |
-| 29 | C2-41 — What stays voluntary | The residents settle the small arrangement and state what remains outside its scope. |
-| 30 | C2-42 — A place that can keep changing | A character-led closing sequence prepares C2-14 without requiring every resident or optional arc. |
-| 31 | C2-14 — The square after the conversation | Existing date-boundary close; expand only after the preceding route is coherent. |
+| Mon 15 Jun, morning | C2-15 — The hour before the square fills | Ajja and Candy experience the path at a quiet hour; observation before intervention. |
+| Mon 15 Jun, evening | C2-29 — The edge of the shade | Ananya notices that people pause in places that are not furniture. |
+| Tue 16 Jun, morning | C2-16 — The route people take | A local perspective on how routes change by hour; no single account becomes the whole truth. |
+| Tue 16 Jun, evening | C2-30 — The way home with full hands | Consider the through-route from the perspective of someone carrying things. |
+| Wed 17 Jun, afternoon | C2-17 — A photograph can wait | Meera tests what can be learned without turning passers-by into subjects. |
+| Wed 17 Jun, evening | C2-31 — The thing a sign cannot do | Isha defines the limits of a noticeboard and avoids inventing a new coordinator. |
+| Thu 18 Jun, evening | C2-18 — A sentence that sounds like an order | Devika discovers how neutral wording can be read as an obligation. |
+| Thu 18 Jun, late evening | C2-32 — The hour when nobody stops | Ajja shows that a quiet square is not an unused square. |
+| Fri 19 Jun, afternoon | C2-19 — The drawing from the entrance | Ananya tests the plan from the point of view of someone arriving. |
+| Fri 19 Jun, evening | C2-33 — The quiet objection | A substantive disagreement separates layout preference from a technical concern. |
+| Sat 20 Jun, morning | C2-20 — The patch children leave open | Deepa and Kabir show why an apparently unused area may have a purpose. |
+| Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
+| Sun 21 Jun, morning | C2-34 — A sketch with two honest limits | Ananya presents viable options with visible trade-offs. |
+| Sun 21 Jun, late afternoon | C2-21 — The work that cannot be promised | Kiran separates observation, reporting and professional repair. |
+| Mon 22 Jun, afternoon | C2-22 — A notice for someone arriving late | Isha tests whether a newcomer can understand the current state. |
+| Mon 22 Jun, evening | C2-35 — The wording before the trial | Devika keeps the notice separate from any future agreement. |
+| Tue 23 Jun, late afternoon | C2-23 — The rain changes the route | Weather reveals a practical difference without becoming a repair emergency. |
+| Wed 24 Jun, late afternoon | C2-24 — The corner after school | Children's actual use is considered without making them responsible for the decision. |
+| Thu 25 Jun, evening | C2-25 — The message for people who are busy | Kavitha and Sandeep make absence visible as a scheduling reality, not consent. |
+| Fri 26 Jun, morning | C2-26 — A game without a host | Rohan's friendship develops through reciprocal, unstructured time. |
+| Fri 26 Jun, evening | C2-36 — The day before the trial | Residents agree what to observe and what they will deliberately leave undecided. |
+| Sat 27 Jun, morning | C2-27 — The rehearsal that can stop | Tara owns a creative decision without needing Candy's approval. |
+| Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
+| Sat 27 Jun, evening | C2-37 — The hour after the first try | The trial is reviewed as lived experience, not a public success scene. |
+| Sun 28 Jun, morning | C2-28 — Two hours, two different squares | Ananya compares different times of day and the trade-offs they reveal. |
+| Sun 28 Jun, late morning | C2-38 — The route at the busy hour | The arrangement is observed when several people use the space. |
+| Sun 28 Jun, afternoon | C2-39 — What needs changing, and what does not | One limited revision is chosen, or the residents decide to wait. |
+| Sun 28 Jun, evening | C2-40 — A place that stays open | Closing beat; candidate for selective absorption into C2-14 rather than a second ending. |
+| After Sun 28 Jun | C2-14 — The square after the conversation | Existing date-boundary close; expand only after the preceding route is coherent. |
 
-The map is an editorial scaffold, not a claim that all thirty-one encounters are already drafted. Existing optional scenes C2-02–C2-11 and C2-13 remain optional unless a later audit finds a specific scene can be absorbed into a mainline encounter without removing its independent value. Do not simply relabel them mandatory.
+The intended structure is approximately two substantial encounters per day, with the trial and its immediate aftermath using several adjacent periods. The exact schedule must be reconciled against the four-period daily loop and actual resident availability; no scene should displace an established personal arc or family check-in.
 
 ## Scene-writing and route rules
 
@@ -2079,7 +2077,10 @@ C2-14 follows as the date-boundary close. Its narration must use only memories a
 
 ## Editorial status
 
-- C2-15 through C2-18 are first-draft mainline candidates. Their provisional windows and fallback casting must be checked against current schedules and resolver priority before implementation.
-- These scenes do not require completion of optional C2-02–C2-11, family-call stages or relationship thresholds.
-- The first four scenes add distinct information: time-dependent use, route-user perspective, the limits of photographic evidence, and the difference between a request and an obligation.
-- Next writing batch: C2-19 onward, continuing Ananya's practical layout testing, Deepa/Kabir's child-use perspective, Kiran's professional boundary, Isha's readable notice test, and the first real-weather observation. Avoid repeating the same bench/notice question in different dialogue.
+- C2-15 through C2-40 are drafted as 26 new mainline candidates. The current scene-body count is approximately **23,968 words** across those candidates, including dialogue, choice branches, scene directions and provisional metadata. This is not a route-level player-facing count.
+- The Chapter Two duration target remains **5–6 hours / 72,000–86,400 player-facing words** at 240 words per minute. The current expansion is only an initial content pass and does not meet that target.
+- C2-40 is a candidate closing beat that may be selectively absorbed into C2-14 to avoid two endings.
+- New scenes do not require completion of optional C2-02–C2-11, family-call stages or relationship thresholds. The new scene windows and fallback casting remain provisional pending schedule/resolver audit.
+- Existing runtime scene keys, schedules, flags, resolver behaviour and save data are unchanged.
+- Next writing pass: deepen each scene's actual dialogue and choice consequences to meaningful route length, then expand the existing C2-01/C2-12 anchors and test the shortest coherent route. Do not use free-roam, errands, travel or optional encounters to close the duration gap.
+
