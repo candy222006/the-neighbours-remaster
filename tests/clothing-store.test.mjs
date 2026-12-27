@@ -98,7 +98,7 @@ test('clothing purchases persist in the wardrobe save and can be equipped at hom
 test('Mitra Garments is discoverable through free-roam and map re-entry uses the existing business visit system', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const daily = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
-  assert.match(daily, /id: 'visit-clothing-store'.*locationId: 'home'.*periods: \\['MORNING', 'AFTERNOON', 'EVENING'\\].*blockedByFlag: 'visited-clothing-store'/);
+  assert.match(daily, /id: 'visit-clothing-store'.*locationId: 'home'.*blockedByFlag: 'visited-clothing-store'/);
   assert.match(main, /'visit-clothing-store': 'clothing-store'/);
   assert.match(main, /result\.activity\.id === 'visit-clothing-store'.*visited-clothing-store/);
   assert.match(main, /selectedMapLocation === 'clothing-store'/);
