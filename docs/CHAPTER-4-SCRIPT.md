@@ -292,6 +292,22 @@ They walk at a comfortable pace. Lakshmi talks about the difference between walk
 
 The walk is a moment between mother and son, not a new stage in her existing call arc.
 
+If the scene setup establishes that Ajja has chosen to join the first part of the walk, he comes as far as the bend with them. He suggests taking the next turn because the weather is pleasant.
+
+**LAKSHMI:** We said the bend.
+
+**AJJA:** We are at the bend.
+
+**LAKSHMI:** And now you are suggesting the next turn.
+
+**AJJA:** It is on the way.
+
+Lakshmi looks at Candy.
+
+**LAKSHMI:** That is how a short walk becomes a long one.
+
+She enjoyed the company, but she has another part of her morning she wants to keep. Ajja can continue his own walk or return with them; Lakshmi does not change her plan simply because he has suggested another route. If Ajja is not established as present, this exchange is omitted and the walk remains between Lakshmi and Candy.
+
 The path is damp in places, and Lakshmi adjusts her pace without making a point of it. She knows the route well enough to avoid the slick edge near the bend. Candy asks whether she has walked here before.
 
 **LAKSHMI:** Once or twice, when I visited. I remembered the trees. I didn't remember the turn after them.
