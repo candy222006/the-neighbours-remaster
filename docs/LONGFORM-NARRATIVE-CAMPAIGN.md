@@ -1,16 +1,24 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
-## Campaign-wide writing directive — 27 December 2026 (current count refreshed)
+## Campaign-wide writing directive — 27 December 2026 (first-draft raw benchmark crossed)
 
-The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. This is a content-drafting target, not a claim that a normal route currently delivers eight hours. The separate route/pacing acceptance check comes after the full draft exists.
+The user's first-draft writing benchmark is **at least 115,200 story-document words**, calculated as 8 hours × 60 minutes × 240 words per minute. This is a content-drafting target, not a claim that a normal route currently delivers eight hours. The consolidated route/pacing acceptance check follows the first-draft writing stage.
 
-The production order is explicit: **write the full campaign to the 115,200-word benchmark first, then perform the consolidated continuity, route-accessibility and pacing pass.** Do not reopen earlier scenes for small refinements while the first-draft target remains unmet. Fix an issue immediately only when it threatens established canon, creates a structural contradiction, or blocks further writing. Otherwise leave it for the later consolidation pass.
+The production order was explicit: **write the full campaign to the 115,200-word benchmark first, then perform the consolidated continuity, route-accessibility and pacing pass.** The current rough raw document count has crossed that threshold. Do not mistake the raw count for a clean count of unique authored dialogue or measured player experience. The next pass must identify and remove stage directions, metadata, repeated structural notes and mutually exclusive route text from any route-duration estimate.
 
-The forward screenplay drafts are `docs/CHAPTER-3-SCRIPT.md` through `docs/CHAPTER-7-SCRIPT.md`, with twenty companion/expansion files. The prior PR #224 baseline contained 170 additional scenes / 57,367 words across nineteen files; the latest Chapter Four fifth-pass pack adds eight scenes / 2,949 words. Current companion total: **178 scenes / 60,316 words across twenty files**. The rough raw count across the seven chapter screenplay documents and twenty companion/expansion files is **104,738 words**; this includes stage directions, metadata and repeated structural notes, so it is not yet a clean authored-dialogue count. Approximately **10,462 raw words** remain to the benchmark. These figures supersede older totals in the historical campaign notes below.
+The forward screenplay drafts are `docs/CHAPTER-3-SCRIPT.md` through `docs/CHAPTER-7-SCRIPT.md`, with twenty-five companion/expansion files. The previous baseline contained nineteen files / 170 additional scenes / 57,367 words. Six new files add **41 scenes / 13,490 words**:
+- `docs/CHAPTER-4-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,949 words.
+- `docs/CHAPTER-3-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,741 words.
+- `docs/CHAPTER-7-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,451 words.
+- `docs/CHAPTER-4-SIXTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,418 words.
+- `docs/CHAPTER-5-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,280 words.
+- `docs/CHAPTER-7-SIXTH-PASS-STORY-DRAFT.md` — 1 scene / 651 words.
 
-The latest Chapter Four fifth-pass pack adds eight optional family-visit scenes / 2,949 words. It deepens Nandini's personal writing, Lakshmi's independent routines, a conflicting family memory, Ajji/Lakshmi familiarity, Candy/Nandini sibling time and the family's ability to share a visit without making every hour communal. It does not complete any missed family-call arc or force a visit outcome.
+Current companion total: **25 files / 211 additional scenes / 70,857 words**. The rough raw count across the seven chapter screenplay documents and twenty-five companion/expansion files is **115,279 words**, approximately **79 words above the raw 115,200 benchmark**. This includes stage directions, metadata and repeated structural notes, so it is not a clean authored-dialogue count and does not prove eight hours of normal-route playtime.
 
-Do not stop drafting at the current count to perform route optimisation. Continue adding meaningful story content and character development. After the full first-draft benchmark is reached, consolidate the companion scenes into the master scripts where appropriate, then audit the central story spine, route eligibility, missed-scene recovery, major character-arc access and pacing. Word count is a writing benchmark, not proof of delivered playtime; the later route pass must still determine what one player can actually experience.
+The latest material expands the family visit through Nandini, Lakshmi and the grandparents; gives Rohan, Tara, Isha and their families more ordinary interactions; adds cross-generational neighbourhood connections; and broadens Chapter Five into existing town destinations beyond the shared square. All new material remains provisional companion screenplay content, not locked canon or runtime implementation.
+
+The first-draft writing target is now crossed on the rough raw-document measure. Proceed to the planned consolidated pass: clean the authored-word count, integrate companion scenes selectively into master scripts, reconcile continuity and knowledge ownership, then audit route reachability, missed-scene recovery, major character-arc accessibility and pacing. Do not claim normal-route playtime until the route content is measured and playtested.
 
 ---
 
