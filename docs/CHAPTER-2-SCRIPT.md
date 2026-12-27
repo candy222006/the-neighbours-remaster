@@ -1692,7 +1692,7 @@ I ask what happened to the game night.
 
 He puts the phone down and leans back.
 
-If Candy saw C2-58, use exactly one matching callback: `r2-invite-one-game` means he sent the short invitation with one game; `r2-invite-delegate` means he asked a friend to choose the second game; `r2-invite-open-time` means he removed the schedule and left the end open; `r2-invite-unsent` means he left the message unsent. Keep the update brief and do not imply that the group has already met again. If Candy missed C2-58, omit the callback and let Rohan describe the earlier group night as below.
+If Candy saw C2-58, use exactly one matching callback: r2-invite-one-game means he sent the short invitation with one game; r2-invite-delegate means he asked a friend to choose the second game; r2-invite-open-time means he removed the schedule and left the end open; r2-invite-unsent means he left the message unsent. Keep the update brief and do not imply that the group has already met again. If Candy missed C2-58, omit the callback and let Rohan describe the earlier group night as below.
 
 **ROHAN:** I had a list of games, a time for each one, a backup in case somebody didn't like the first one. I even thought about snacks. Then two people arrived late, one person wanted to leave early, and I started trying to rearrange everything while we were supposed to be playing.
 
@@ -1700,69 +1700,65 @@ He says the people were fine. He enjoyed seeing them. What he did not enjoy was 
 
 **ROHAN:** I want people to feel welcome. I don't want to be the person managing their evening.
 
-He asks whether I feel like playing now. It is not a group event. There is no list, no start time to announce and no expectation that the evening has to become a regular plan.
+The controller is still beside him. He looks at the paused screen, then at the list of games.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+**CANDY:** Then don't organise anything tonight.
 
-- **Ask Rohan to choose something he actually wants to play.**  
-  **CANDY:** Pick something you like. I can learn it.  
-  He skips the game he chose for the group because it takes too long to explain. He picks something with short rounds and simple controls.  
-  **ROHAN:** This one is easier. We can stop whenever.
+Rohan gives a short laugh.
 
-- **Suggest taking turns choosing.**  
-  **CANDY:** We can choose one each time. No need to plan the whole evening now.  
-  He likes the idea, but says it should stay casual. The next choice can be made when they feel like playing again. He does not open a note or create a schedule.
+**ROHAN:** That is a very simple solution.
 
-- **Ask whether he misses the group nights.**  
-  **CANDY:** Do you miss having everyone around, even if the planning got tiring?  
-  He says he does. The problem was not the people; it was the feeling that every pause was his responsibility to fill. He would like another group evening sometime, but not one that needs him to manage everybody's mood.
+**CANDY:** We can play one round. That's not an event.
 
-- **Say you would rather just talk tonight.**  
-  **CANDY:** I'm not really in the mood to play. We can just sit for a bit.  
-  Rohan sets the controller aside. The conversation drifts to a game he used to play and a friend who keeps recommending difficult titles. He says he has not tried the latest recommendation because he does not want to turn a hobby into homework.
+**ROHAN:** One round I can manage.
 
-If Candy chooses to play, Rohan explains the controls without assuming he knows them. He demonstrates once, then lets Candy try. The first round starts before he has finished explaining one of the buttons. Candy presses the wrong one, and the character on screen walks straight into an obstacle.
+He scrolls past the game he had chosen for the group. It has too many settings and takes several minutes to explain. Instead he picks a game with short rounds and controls that are easy to understand. He gives Candy the second controller and demonstrates the basic movement once. He does not explain every possible move.
 
-Rohan laughs, but he does not pause the game to explain every detail.
+The first round starts before he has finished describing one of the buttons. Candy presses the wrong one, and the character on screen walks straight into an obstacle.
+
+Rohan laughs, not loudly enough to make it feel like a performance.
 
 **ROHAN:** That's one way to test the wall.
 
-Candy asks him to show the control again. He does, once, then lets him try. The next round goes better. They do not win, but Candy understands what the game is asking him to do.
+**CANDY:** I was checking whether it was solid.
 
-Rohan says he likes games that let people talk while they play. He does not mind competition, but he dislikes games where one person has to keep explaining what everyone else should do. He sometimes chooses the easiest game in a group because he wants people to stay comfortable, then realises he has not chosen anything he personally wanted to play.
+**ROHAN:** Very thorough.
 
-**ROHAN:** It's strange. I invite people because I want to spend time with them, then I spend the whole time checking whether the plan is working.
+He shows the control again, then lets Candy try without hovering over his hands. The next round goes better. They do not win, but Candy understands what the game is asking him to do. Rohan stops himself from explaining a shortcut until Candy asks about it.
 
-If Candy chooses to talk, Rohan asks whether he has found anything in town that he likes doing more than once. Candy can mention a place, a routine or say he is still figuring it out. Rohan says that is enough for now; a routine can appear slowly. The silence between topics is not treated as a failure.
+**ROHAN:** I like games where people can talk while they're playing. I don't mind competition. I just don't want someone to feel like they're being trained for an exam.
 
-If Candy asks whether Rohan has become less social, he says no. He still likes having people around. He is trying to stop treating every gathering as something he has to keep alive from beginning to end.
+He says he sometimes chooses the easiest game in a group because he wants everyone to stay comfortable. Then he realises he has not chosen anything he personally wanted to play. He is trying to notice that before the evening is already underway.
 
-**ROHAN:** I don't mind if people leave early. I just don't want to spend the whole evening trying to make sure nobody wants to.
+**CANDY:** Do you still want to have everyone over again?
 
-If they play, the first round ends. Rohan asks whether Candy wants a rematch, a different game or to stop.
+**ROHAN:** Yes. I liked having them here. I just don't want to spend the whole time checking whether the plan is working.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+He says he would rather send one invitation and let people answer honestly. If someone arrives late, they can join the next round. If someone leaves early, the game can continue. A pause does not mean the evening has failed.
 
-- **Play one more round.**  
-  Rohan smiles and starts another. He lets Candy choose whether to keep the same controls or try a different mode. The second round is not automatically better, but both understand the game more.
-- **Switch to another game.**  
-  Rohan scrolls through the list and chooses one he has wanted to try. He explains that they can stop if it turns out to be confusing.
-- **Stop playing and talk.**  
-  He saves the game and puts the controller down. The conversation continues without anyone treating the short game as a failed evening.
-- **Say that's enough for tonight.**  
-  **CANDY:** That was fun. I think I'll head out.  
-  **ROHAN:** All right. See you around.
+The next round is closer. Rohan wins by a small margin, then looks at the screen as if he is deciding whether to make a joke about it.
 
-If Candy declines the original invitation to play, Rohan accepts it and returns to browsing. He does not make the refusal into a problem or ask for a reason. The friendship is not measured by whether Candy accepts every invitation.
+**ROHAN:** I could say I let you get comfortable first.
 
-**ROHAN:** I want people to feel welcome. I don't want them to feel trapped.
+**CANDY:** You could.
 
-He saves the game and puts the controller down. There is no promise to meet on a fixed evening. He does not ask Candy to become a regular player or help organise the next group night. The friendship has room for another game, another conversation or a quiet night when neither of them feels like arranging anything.
+**ROHAN:** But I won't. It was close.
 
-As Candy leaves, Rohan calls after him to remember that the second controller is still charged if he ever feels like another round. He says it as an invitation, not an appointment.
+He puts the controller down to get more water. The pause does not feel like a problem that needs to be solved. Candy looks at the list on the screen. There are several games he has never tried, and Rohan has played most of them, but neither of them starts planning which one should come next.
 
-**Continuity and consequence:** Accepting the game may create a small shared-activity memory, but declining must still preserve the relationship scene and its narrative progression. Do not turn this into a scheduled weekly event, make Rohan a permanent host or require Candy to manage the group. Tara and Isha are not present in this Thursday-evening encounter; their rehearsal/catch-up material remains in its separate schedule-valid scenes.
+Rohan says he likes having people around, but he is learning that being a good host does not mean filling every quiet second. Sometimes people want to play. Sometimes they want to talk. Sometimes they are ready to go home. He can enjoy the time without taking responsibility for what everyone else feels.
 
+**ROHAN:** I used to think if I didn't keep things moving, people would get bored and stop coming. Maybe they just need to be allowed to have their own evening.
+
+He saves the game. There is no promise to meet on a fixed evening. He does not ask Candy to become a regular player or help organise the next group night. The friendship has room for another game, another conversation or a quiet night when neither of them feels like arranging anything.
+
+As Candy gets ready to leave, Rohan points to the second controller.
+
+**ROHAN:** It's charged, by the way. If you feel like another round some other time.
+
+He says it as an invitation, not an appointment. Candy does not have to answer with a date.
+
+**Continuity and consequence:** Accepting the game creates a small shared-activity memory, but this scene's narrative progression does not depend on Candy becoming a regular player. The matching C2-58 callback is conditional and one-shot; if C2-58 was missed, no invitation outcome is invented. Do not turn this into a scheduled weekly event, make Rohan a permanent host or require Candy to manage the group. Tara and Isha are not present in this Thursday-evening encounter; their rehearsal/catch-up material remains in its separate schedule-valid scenes.
 
 ## C2-36 — The day before the trial
 
