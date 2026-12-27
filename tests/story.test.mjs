@@ -1988,3 +1988,15 @@ test('only meaningful neighbour-home actions advance one world period', async ()
   const advanceEnd = main.indexOf('\nfunction performNeighbourHomeAction', advanceStart);
   assert.match(main.slice(advanceStart, advanceEnd), /state\.world = advanceWorldTime\(state\.world\)/);
 });
+
+
+test('every free-roam time advance keeps an active neighbour-home visit aligned with the world day', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const directAdvances = [...main.matchAll(/state\\.world = advanceWorldTime\\(state\\.world\\);/g)];
+  assert.equal(directAdvances.length, 1, 'only the shared visit-aware helper may advance the world clock directly');
+  const helperStart = main.indexOf('function advanceWorldTimeWithinNeighbourHomeVisit(): void');
+  const helperEnd = main.indexOf('\\nfunction performNeighbourHomeAction', helperStart);
+  const helper = main.slice(helperStart, helperEnd);
+  assert.match(helper, /state\\.world = advanceWorldTime\\(state\\.world\\)/);
+  assert.match(main, /if \\(state\\.mode === 'free-roam' && advanceTime\\) advanceWorldTimeWithinNeighbourHomeVisit\\(\\)/);
+});
