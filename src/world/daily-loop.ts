@@ -65,6 +65,7 @@ export const WORLD_ACTIVITIES: DailyActivity[] = [
   { id: 'visit-bakery', label: 'Make your first visit to Kavya’s Bakery', description: 'You have heard about the neighbourhood bakery. Set aside a little time to find it and see what has come out of the oven.', locationId: 'home', periods: ['MORNING', 'AFTERNOON', 'EVENING'], blockedByFlag: 'visited-bakery' },
   { id: 'visit-pharmacy', label: 'Make your first visit to Sahana Pharmacy', description: 'You make a note to find the neighbourhood pharmacy and see where everyday essentials are kept.', locationId: 'home', periods: ['MORNING', 'AFTERNOON', 'EVENING'], blockedByFlag: 'visited-pharmacy' },
   { id: 'visit-clothing-store', label: 'Make your first visit to Mitra Garments', description: 'You have heard about a practical clothing shop nearby. Set aside a little time to find it and have a look around.', locationId: 'home', periods: ['MORNING', 'AFTERNOON', 'EVENING'], blockedByFlag: 'visited-clothing-store' },
+  { id: 'visit-barber-shop', label: 'Find the neighbourhood barber', description: 'You have been meaning to find a nearby barber. Set aside a little time to locate the shop and look over its grooming services.', locationId: 'home', periods: ['MORNING', 'AFTERNOON', 'EVENING'], blockedByFlag: 'visited-barber-shop' },
   { id: 'visit-market', label: 'Find the morning market', description: 'You have heard about the produce market and set aside time to find the stalls beneath the canvas awnings.', locationId: 'home', periods: ['MORNING', 'AFTERNOON'], blockedByFlag: 'visited-market' },
   { id: 'visit-cafe', label: 'Make your first visit to The Corner Café', description: 'You have heard about a small café nearby and decide to find it for yourself.', locationId: 'home', periods: ['MORNING', 'AFTERNOON', 'EVENING'], blockedByFlag: 'visited-cafe' },
   { id: 'tea-break', label: 'Have tea at the old junction', description: 'A steel tumbler arrives warm. The regulars are halfway through a discussion that began before you got there.', locationId: 'tea', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
@@ -190,6 +191,7 @@ const PUBLIC_PLACE_ACTIVITY_IDS: Partial<Record<LocationId, string>> = {
   bakery: 'visit-bakery',
   pharmacy: 'visit-pharmacy',
   'clothing-store': 'visit-clothing-store',
+  'barber-shop': 'visit-barber-shop',
   market: 'visit-market',
   cafe: 'visit-cafe'
 };
