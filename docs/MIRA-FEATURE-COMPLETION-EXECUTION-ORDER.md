@@ -855,3 +855,17 @@ The cross-midnight audit found one bypass in an otherwise-correct rollover path:
 - Regression commit: fcfb7fdd3e2dfc2380eff07ca92bb99055aca630.
 - Latest #267 exact head: fcfb7fdd3e2dfc2380eff07ca92bb99055aca630; 66 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
 - Source inspection confirms home actions and character-arc completion share the day-sync helper. Tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
+
+
+### Overall roadmap progress snapshot — 28 Dec 2026
+
+**Overall completion: approximately 16% (coarse phase-weighted estimate).** This uses equal weight for the eleven numbered phases: Phase 0 is complete (1.0 phase-equivalent), and Phase 1 is estimated at approximately 75% (0.75 phase-equivalent), giving 1.75 / 11 = 15.9%, rounded to 16%. This is a planning estimate, not a count of merged or independently verified features. Phase 1 remains incomplete until all six-home acceptance criteria are satisfied and the dependency stack is reviewed and integrated by Avi.
+
+- Phase 0: complete.
+- Phase 1: active; #267 remains a draft stacked on #256.
+- Phases 2–10: not started; preserve the fixed execution order.
+- Current #267 head: `fcfb7fdd3e2dfc2380eff07ca92bb99055aca630`; 66 commits ahead / 0 behind #256; ten changed files.
+- #267 tests are authored but not executed. No exact-head CI, local build, manual playthrough or Android-device test is claimed.
+- No merge or review request was made; Avi remains the merge decision-maker.
+
+Recalculate this estimate whenever a phase reaches a documented acceptance milestone. Do not count authored-but-unexecuted tests or unmerged work as verified completion.
