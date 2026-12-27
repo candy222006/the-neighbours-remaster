@@ -1379,17 +1379,36 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 ## Current handoff override — 27 December 2026 (C2-13 callback choice-knowledge coverage)
 
-- **PR:** #203, branch `story/chapter-two-callback-choice-knowledge-tests-mainline`, based on current main after PR #201 merged.
-- **Audit finding:** the C2-13 callback resolver already adapts follow-up text to the player's recorded approach, but direct regression coverage did not explicitly protect all Tara, Rohan and Deepa variants.
-- **Tests added:** `tests/chapter-two-callback-outcomes.test.mjs` checks the default and each recorded-choice branch for those three callbacks, and asserts unselected approaches are not presented as facts.
-- **Scope:** tests only; no runtime code, dialogue or save data changed.
-- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **PR:** #203 merged to main as `30b866ef9af93bcefe33633eee66859c5ffc9730`.
+- **Audit finding:** the C2-13 callback resolver already adapted follow-up text to the player's recorded approach, but direct regression coverage did not explicitly protect all Tara, Rohan and Deepa variants.
+- **Tests added:** `tests/chapter-two-callback-outcomes.test.mjs` checks default and recorded-choice branches for Tara, Rohan and Deepa, excluding unselected approaches.
+- **Scope:** tests only; no runtime code or dialogue changed.
+- **Verification:** exact-head CI run #52080163184 passed story/relationship validation, TypeScript checking and production build. No manual playthrough or Android-device test claimed.
 
 
 ## Current handoff override — 27 December 2026 (Meera and Devika callback knowledge audit)
 
-- **Branch:** `story/chapter-two-meera-devika-callback-knowledge`, based on main `30b866ef9af93bcefe33633eee66859c5ffc9730` after PR #203 merged.
+- **PR:** #204 merged to main as `f1fa8667758d4cbbc03081ae0f4491770e6d74a0`.
 - **Audit:** extended C2-13 choice-knowledge regression coverage to Meera's consent/sequence branches and Devika's exception/boundary-repair branches.
 - **Scope:** test-only addition to `tests/chapter-two-callback-outcomes.test.mjs`; no runtime or dialogue changes.
+- **Verification:** exact-head CI run #52080949996 passed story/relationship validation, TypeScript checking and production build. No manual playthrough or Android-device test claimed.
+
+
+## Current handoff override — 27 December 2026 (Meera callback privacy-boundary continuity, mainline rebase)
+
+- **Branch:** `story/meera-callback-boundary-mainline`, based on main `f1fa8667758d4cbbc03081ae0f4491770e6d74a0` after PR #204 merged.
+- **Audit finding:** C2-13's Meera callback reflected her consent and sequence choices but ignored whether Candy had crossed and repaired a personal privacy boundary in her earlier arc.
+- **Correction:** the callback keeps prints angled towards Meera while a crossed boundary remains unrepaired; after an apology/accepted boundary or supported professional boundary, she lets Candy look through the prints again. With no prior boundary issue, the prints remain in view without inventing conflict.
+- **Files:** `src/story/arcs/chapter-two-callbacks.ts`, `tests/chapter-two-meera-callback-boundary.test.mjs`, this handoff.
 - **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
-- **Next:** review exact-head CI, then continue the Chapter Two continuity audit.
+- **Next:** verify exact-head CI, then continue the remaining Chapter Two continuity audit.
+
+
+## Current handoff override — 27 December 2026 (Meera callback repair-state correction)
+
+- **PR:** #207, branch `story/meera-callback-boundary-mainline`.
+- **Review correction:** supporting Meera's later consent standard or offering a creative alternative does not by itself repair an earlier crossed privacy boundary. Only the explicit apology or acceptance choices (`meera-arc-apologised`, `meera-arc-accepted-boundary`) reopen the prints in C2-13.
+- **Regression coverage:** crossed-boundary + supported-boundary and crossed-boundary + creative-alternative remain guarded in both callback windows; explicit apology/acceptance reopen access; no-conflict baseline remains unchanged.
+- **Files:** `src/story/arcs/chapter-two-callbacks.ts`, `tests/chapter-two-meera-callback-boundary.test.mjs`, this handoff.
+- **Verification:** new exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** verify PR #207 exact-head CI and continue remaining Chapter Two route/knowledge audit.
