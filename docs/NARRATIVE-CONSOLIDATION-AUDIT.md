@@ -635,3 +635,10 @@ The earlier 49,453-word estimate was an additive approximation and is superseded
 The earlier 24,405 / 25,280 / 27,799 estimate is superseded. A revised parser now selects one branch at each of the seven major player-facing choices, one non-menu dialogue variation per marked block, and the appropriate callbacks from preceding mainline scenes. It counts all 39 designated mainline units, the completed C2-12/C2-14 path, and C2-28's expanded afternoon segment; it excludes optional C2-04, C2-13, C2-41 and C2-28's optional morning segment.
 
 **Current route-text estimates:** 37,397 shortest / 37,770 representative / 38,140 longest (about 2 h 36 min / 2 h 37 min / 2 h 39 min at 240 wpm). These assume all three core shared-space residents are introduced and available at C2-01/C2-12 and the full 39-unit mainline is experienced. They are not runtime or timed-playthrough results, and action-style prose cannot yet be perfectly separated from rendered narration. The approved 72,000-word minimum remains 34,603 words above the shortest estimate.
+
+
+## Latest Chapter Two route update — 28 December 2026
+
+Two unbranched mainline additions increased the refined route baseline by 697 words: C2-36 gained a 301-word noticeboard encounter that keeps Candy an ordinary passer-by, and C2-48 gained a 396-word rehearsal-process beat that deepens Tara's distinction between listening alone and playing with the group. Current selected-branch route-text estimates are **38,094 shortest / 38,467 representative / 38,837 longest** (about **2 h 39 min / 2 h 40 min / 2 h 42 min** at 240 wpm). The full screenplay-section inventory is **49,388 words** across 39 designated mainline units, including all branches and author-facing text.
+
+The 72,000-word Chapter Two minimum remains **33,906 words above the shortest estimate**. These are screenplay estimates, not runtime simulation or timed playthrough results. Continue meaningful mainline development; do not count optional content or add repetitive filler.
