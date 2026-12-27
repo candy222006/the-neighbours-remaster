@@ -73,7 +73,10 @@ test('market and daily locations render ambient exchanges with optional join act
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /resolveAmbientSocialConversation\(currentWorldDay\(state\.world\), currentWorldPeriod\(state\.world\), state\.world\.locationId, state\.flags, state\.world\.dayIndex\)/);
   assert.match(main, /id="market-ambient-social" hidden aria-label="A conversation nearby"/);
-  assert.match(main, /id="market-ambient-social-text"/);\n  assert.match(main, /id="market-ambient-social-join"/);\n  assert.match(main, /className = 'daily-ambient-social'/);\n  assert.match(main, /openPersonalActivity\(joinEvent\)/);
+  assert.match(main, /id="market-ambient-social-text"/);
+  assert.match(main, /id="market-ambient-social-join"/);
+  assert.match(main, /className = 'daily-ambient-social'/);
+  assert.match(main, /openPersonalActivity\(joinEvent\)/);
 });
 
 
