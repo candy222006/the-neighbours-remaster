@@ -20,7 +20,7 @@ async function loadModule(path) {
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
 
-const world = await loadModule('../src/world/daily-loop.ts');
+const world = await loadModule('src/world/daily-loop.ts');
 
 test('public business opening windows follow the authored daily activity periods', () => {
   const locations = {
