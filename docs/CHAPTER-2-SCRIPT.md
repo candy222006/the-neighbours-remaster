@@ -1675,6 +1675,8 @@ The person arriving late has not been asked to catch up on every conversation. T
 **Cast:** Rohan; other family members only if naturally present.  
 **Mainline role:** Let Candy and Rohan share an activity without making Rohan responsible for hosting or Candy responsible for accepting every invitation. Establish a friendship that can include play, conversation or an ordinary quiet evening.
 
+**First-meeting recovery:** If Candy has not met Rohan before this visit, reuse the brief introduction from C2-58 exactly once before the game conversation, set `met-rohan` and the first-meeting memory, and do not imply that Candy saw the earlier invitation draft.
+
 Rohan has a controller beside him, but the screen is paused. He is scrolling through a list of games without choosing one. A glass of water sits near the edge of the table, and a second controller is still in its charging dock.
 
 **ROHAN:** I keep making plans that need a spreadsheet.
