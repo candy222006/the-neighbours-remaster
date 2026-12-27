@@ -14,6 +14,12 @@ export const MITRA_GARMENTS_CATALOGUE: readonly ClothingStoreItem[] = [
   { outfitId: 'indigo-weekend', price: 599, label: 'Indigo weekend set' }
 ];
 
+export const PREMIUM_BOUTIQUE_CATALOGUE: readonly ClothingStoreItem[] = [
+  { outfitId: 'tailored-linen', price: 699, label: 'Tailored linen set' },
+  { outfitId: 'evening-oxford', price: 899, label: 'Evening Oxford set' },
+  { outfitId: 'heritage-weave', price: 1199, label: 'Heritage weave set' }
+];
+
 export type ClothingPurchaseResult =
   | { ok: true; economy: EconomyState; wardrobe: WardrobeState; outfitId: OutfitId; price: number }
   | { ok: false; reason: 'not-for-sale' | 'already-owned' | 'insufficient-funds' | 'invalid-state'; economy: EconomyState; wardrobe: WardrobeState };
@@ -23,36 +29,36 @@ export type ClothingPurchaseResult =
  * once, record the purchase in the normal transaction ledger, then add the
  * complete outfit to ownership without equipping it automatically.
  */
-export function purchaseClothingOutfit(
+function purchaseFromCatalogue(
   economy: EconomyState,
   wardrobe: WardrobeState,
-  outfitId: string
+  outfitId: string,
+  catalogue: readonly ClothingStoreItem[],
+  storeName: string
 ): ClothingPurchaseResult {
-  const item = MITRA_GARMENTS_CATALOGUE.find(candidate => candidate.outfitId === outfitId);
+  const item = catalogue.find(candidate => candidate.outfitId === outfitId);
   const outfit = getWardrobeOutfit(outfitId);
   if (!item || !outfit) return { ok: false, reason: 'not-for-sale', economy, wardrobe };
   if (wardrobe.ownedOutfitIds.includes(item.outfitId)) {
     return { ok: false, reason: 'already-owned', economy, wardrobe };
   }
-
-  const purchase = recordExpense(economy, item.price, outfit.name + ' at Mitra Garments');
+  const purchase = recordExpense(economy, item.price, outfit.name + ' at ' + storeName);
   if (!purchase.ok) {
-    return {
-      ok: false,
-      reason: purchase.reason === 'insufficient-funds' ? 'insufficient-funds' : 'invalid-state',
-      economy,
-      wardrobe
-    };
+    return { ok: false, reason: purchase.reason === 'insufficient-funds' ? 'insufficient-funds' : 'invalid-state', economy, wardrobe };
   }
-
   return {
     ok: true,
     economy: purchase.state,
-    wardrobe: {
-      ...wardrobe,
-      ownedOutfitIds: [...wardrobe.ownedOutfitIds, item.outfitId]
-    },
+    wardrobe: { ...wardrobe, ownedOutfitIds: [...wardrobe.ownedOutfitIds, item.outfitId] },
     outfitId: item.outfitId,
     price: item.price
   };
+}
+
+export function purchaseClothingOutfit(economy: EconomyState, wardrobe: WardrobeState, outfitId: string): ClothingPurchaseResult {
+  return purchaseFromCatalogue(economy, wardrobe, outfitId, MITRA_GARMENTS_CATALOGUE, 'Mitra Garments');
+}
+
+export function purchaseBoutiqueOutfit(economy: EconomyState, wardrobe: WardrobeState, outfitId: string): ClothingPurchaseResult {
+  return purchaseFromCatalogue(economy, wardrobe, outfitId, PREMIUM_BOUTIQUE_CATALOGUE, 'The Premium Boutique');
 }
