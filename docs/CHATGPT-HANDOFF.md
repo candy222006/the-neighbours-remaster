@@ -1384,3 +1384,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Tests added:** `tests/chapter-two-callback-outcomes.test.mjs` checks the default and each recorded-choice branch for those three callbacks, and asserts unselected approaches are not presented as facts.
 - **Scope:** tests only; no runtime code, dialogue or save data changed.
 - **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+
+
+## Current handoff override — 27 December 2026 (Meera callback privacy-boundary continuity)
+
+- **Branch:** `story/meera-callback-boundary-continuity`, based on main `30b866ef9af93bcefe33633eee66859c5ffc9730`.
+- **Audit finding:** C2-13's Meera callback reflected her consent and sequence choices but ignored whether Candy had crossed and repaired a personal privacy boundary in her earlier arc.
+- **Correction:** the callback now keeps the prints angled towards Meera while that boundary remains unrepaired; after an apology/accepted boundary or a supported professional boundary, she lets Candy look through the prints again. With no prior boundary issue, the prints remain in view without inventing conflict.
+- **Files:** `src/story/arcs/chapter-two-callbacks.ts`, `tests/chapter-two-meera-callback-boundary.test.mjs`, this handoff.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** verify this boundary fix and the Meera/Devika choice-matrix tests; continue the remaining Chapter Two continuity audit.
