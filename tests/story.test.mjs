@@ -1948,3 +1948,8 @@ test('neighbour-home fallback feedback uses natural wording for sit, help and pl
   assert.match(main, /action === 'play'\s*\?\s*'You spend a little time playing at '/);
   assert.doesNotMatch(main, /action \+ 'ing at '/);
 });
+
+test('only meaningful neighbour-home actions advance one world period', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /if \(\['talk', 'sit', 'help', 'play'\]\.includes\(action\)\) \{\s*state\.world = advanceWorldTime\(state\.world\);/);
+});
