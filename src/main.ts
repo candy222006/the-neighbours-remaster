@@ -35,6 +35,7 @@ import { canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type Neighbo
 import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
 import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
+import { CLOTHING_SHOP_ITEMS, purchaseClothingOutfit } from './world/clothing-shop';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
@@ -143,6 +144,7 @@ app.innerHTML = `
     <section class="daily-life-screen" id="daily-life-screen" hidden aria-label="Daily life in the neighbourhood"><div class="daily-life-shell"><header class="daily-life-header"><div><span class="map-eyebrow">THE NEIGHBOURHOOD · DAILY LIFE</span><h2 id="daily-date">WEEK 2 · MONDAY</h2><p id="daily-time">MORNING</p></div><div class="daily-clock-track" id="daily-clock-track"><span class="is-current">MORNING</span><span>AFTERNOON</span><span>EVENING</span><span>NIGHT</span></div></header><div class="daily-weather-card" id="daily-weather-card"><span id="daily-weather-icon">🌦️</span><div><strong id="daily-weather-label">LOCAL WEATHER</strong><small id="daily-weather-detail"></small></div></div><section class="daily-festival-banner" id="daily-festival-banner" hidden><div><span class="map-eyebrow">HAPPENING TODAY</span><strong id="daily-festival-title"></strong><p id="daily-festival-description"></p></div><button id="daily-festival-action" type="button">GO TO EVENT</button></section><div class="daily-life-grid"><section class="daily-places-panel"><span class="map-eyebrow">PLACES</span><div id="daily-places" class="daily-place-list"></div></section><section class="daily-current-panel"><div id="daily-current-place" class="daily-current-place"></div><div class="daily-section-heading"><span class="map-eyebrow">WHAT TO DO</span><small>Activities take time</small></div><div id="daily-activities" class="daily-activity-list"></div><div class="daily-section-heading daily-people-heading"><span class="map-eyebrow">AT THIS PLACE</span><small>People have their own plans</small></div><div id="daily-people" class="daily-people-list"></div></section><aside class="daily-schedule-panel"><span class="map-eyebrow">AROUND TOWN RIGHT NOW</span><div id="daily-schedule" class="daily-schedule-list"></div></aside></div><footer class="daily-life-footer"><span>TIME MOVES WHEN YOU SPEND IT · THE TOWN DOESN’T WAIT</span><div><button id="daily-wait-button" type="button">WAIT FOR NEXT PERIOD</button><button id="daily-return-story" type="button">BACK TO CHAPTER ONE ENDING</button></div></footer></div></section>
     <div class="modal home-exploration-modal" id="home-exploration-modal" hidden><section class="home-exploration-card" role="dialog" aria-modal="true" aria-labelledby="home-room-title"><header><div><span class="map-eyebrow" id="home-house-label">GRANDPARENTS’ HOME · ROOM EXPLORATION</span><h2 id="home-room-title">The living room</h2><p id="home-room-subtitle">THE HEART OF THE HOUSE</p></div><button type="button" data-close="home-exploration-modal" aria-label="Leave the house exploration">×</button></header><nav class="home-room-nav" id="home-room-nav" aria-label="Rooms in the house"></nav><div class="home-room-layout" id="home-room-layout"><div class="home-room-art room-living-room" id="home-room-art" role="group" aria-label="Interactive room illustration"><div class="home-room-hotspots" id="home-room-hotspots"></div><div class="home-room-pets" id="home-room-pets" aria-label="Household pets in this room"></div></div><aside class="home-room-info"><span class="map-eyebrow">THIS ROOM</span><p id="home-room-description"></p><div id="neighbour-home-hotspots" class="neighbour-home-hotspot-list" hidden></div><div id="neighbour-home-story" class="neighbour-home-story" hidden></div><div class="home-object-detail"><span class="map-eyebrow">OBJECT / AREA</span><h3 id="home-hotspot-name">Choose something to look at</h3><p id="home-hotspot-detail" aria-live="polite">Select an object in the room to see what catches your attention.</p><div id="home-hotspot-actions" class="home-hotspot-actions"></div></div></aside></div><footer><span>TAKE YOUR TIME · THE HOUSE REMEMBERS</span><button type="button" data-close="home-exploration-modal">BACK TO THE DAY</button></footer></section></div>
     <div class="modal wardrobe-modal" id="wardrobe-modal" hidden><section class="modal-card wardrobe-card" role="dialog" aria-modal="true" aria-labelledby="wardrobe-title"><header><div><span class="map-eyebrow">CANDY’S BEDROOM · PERSONAL WARDROBE</span><h2 id="wardrobe-title">Your wardrobe</h2></div><button type="button" data-close="wardrobe-modal" aria-label="Close wardrobe">×</button></header><p id="wardrobe-current" class="wardrobe-current" aria-live="polite"></p><p class="small-note wardrobe-intro">Choose a complete outfit. Changing clothes is free and does not use part of the day. Previews describe the garments without showing a third-person avatar.</p><div id="wardrobe-outfits" class="wardrobe-outfits"></div><footer><span>YOUR CLOTHES · YOUR CHOICE</span><button type="button" data-close="wardrobe-modal">BACK TO THE ROOM</button></footer></section></div>
+    <div class="modal clothing-shop-modal" id="clothing-shop-modal" hidden><section class="clothing-shop-card" role="dialog" aria-modal="true" aria-labelledby="clothing-shop-title"><header class="clothing-shop-header"><div><span class="map-eyebrow">EVERYDAY CLOTHING · NEIGHBOURHOOD SHOP</span><h2 id="clothing-shop-title">Good clothes for ordinary days</h2><p>Breathable fabrics, comfortable fits and a few complete outfits worth keeping.</p></div><button type="button" data-close="clothing-shop-modal" aria-label="Leave clothing shop">×</button></header><div class="clothing-shop-note"><span>YOUR WALLET</span><strong id="clothing-shop-wallet">₹500</strong><small>Complete outfits · no stats or relationship bonuses</small></div><div id="clothing-shop-products" class="clothing-shop-products"></div><section class="clothing-shop-detail" aria-live="polite"><div><span class="map-eyebrow">SELECTED OUTFIT</span><h3 id="clothing-shop-selected-name">Choose something from the rails</h3><p id="clothing-shop-selected-description">Every purchase goes straight into your bedroom wardrobe, never into your everyday bag.</p><ul id="clothing-shop-selected-pieces"></ul></div><div class="clothing-shop-purchase"><strong id="clothing-shop-selected-price">—</strong><button id="clothing-shop-buy" type="button" hidden>BUY OUTFIT</button><span id="clothing-shop-purchase-status">Take your time looking around.</span></div></section><footer class="clothing-shop-footer"><span>OPEN · MORNING TO EVENING</span><button type="button" data-close="clothing-shop-modal">BACK TO THE DAY</button></footer></section></div>
     <div class="modal computer-modal" id="computer-modal" hidden><section class="computer-shell" role="dialog" aria-modal="true" aria-labelledby="computer-title"><header><div><span class="map-eyebrow">CANDY’S DESKTOP · OFFLINE WORKSPACE</span><h2 id="computer-title">Personal computer</h2></div><button type="button" data-close="computer-modal" aria-label="Close computer">×</button></header><div class="computer-toolbar"><span id="computer-status">DESKTOP · READY</span><button type="button" id="computer-back-button" hidden>← DESKTOP</button></div><div class="computer-desktop" id="computer-desktop"></div><section class="computer-app-view" id="computer-app-view" hidden><div id="computer-app-content"></div></section><footer><span>LOCAL FILES · NO INTERNET CONNECTION REQUIRED</span><button type="button" data-close="computer-modal">CLOSE COMPUTER</button></footer></section></div>
     <div class="modal personal-activity-modal" id="personal-activity-modal" hidden><section class="modal-card personal-activity-card" role="dialog" aria-modal="true" aria-labelledby="personal-activity-title"><header><div><span class="map-eyebrow">CANDY · PERSONAL TIME</span><h2 id="personal-activity-title"></h2></div><button type="button" data-close="personal-activity-modal" aria-label="Close personal activity">×</button></header><p id="personal-activity-text"></p><div id="personal-activity-choices" class="personal-activity-choices"></div><footer>YOUR TIME · YOUR CHOICE</footer></section></div>
     <div class="modal character-arc-modal" id="character-arc-modal" hidden><section class="modal-card character-arc-card" role="dialog" aria-modal="true" aria-labelledby="character-arc-title"><header><div><span class="map-eyebrow" id="character-arc-speaker">A NEIGHBOURHOOD STORY</span><h2 id="character-arc-title"></h2></div><button type="button" data-close="character-arc-modal" aria-label="Close story moment">×</button></header><p id="character-arc-text"></p><div id="character-arc-choices" class="character-arc-choices"></div><footer>YOUR CHOICE WILL BE REMEMBERED</footer></section></div>
@@ -195,6 +197,8 @@ let selectedHomeHotspot: string | null = null;
 let selectedPetId: PetId | null = null;
 let selectedPetFeedback: string | null = null;
 let wardrobeReturnFocus: HTMLButtonElement | null = null;
+let clothingShopReturnFocus: HTMLButtonElement | null = null;
+let selectedClothingOutfitId: string | null = null;
 let activeNeighbourVisit: NeighbourHomeVisit | null = null;
 let neighbourHomeActionFeedback: { homeId: string; roomId: string; hotspotId: string; text: string } | null = null;
 const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldState['locationId']; residentIds: string[]; requiresFlag?: string }[] = [
@@ -2324,7 +2328,8 @@ function renderTownMap(): void {
   const canVisitPharmacy = state.flags.includes('visited-pharmacy');
   const canVisitMarket = state.flags.includes('visited-market');
   const canVisitCafe = state.flags.includes('visited-cafe');
-  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !selectedHome;
+  const canVisitClothingShop = state.mode === 'free-roam';
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !(selected.id === 'clothing-shop' && canVisitClothingShop) && !selectedHome;
   if (selectedHome) {
     const available = canVisitNeighbourHome(selectedHome);
     visitButton.disabled = !available;
@@ -2344,6 +2349,9 @@ function renderTownMap(): void {
   } else if (selected.id === 'cafe') {
     visitButton.disabled = !canVisitCafe || closedNow;
     visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER THE CORNER CAFÉ  →';
+  } else if (selected.id === 'clothing-shop') {
+    visitButton.disabled = !canVisitClothingShop || closedNow;
+    visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER EVERYDAY CLOTHING SHOP  →';
   } else {
     visitButton.disabled = !canVisitStore || closedNow;
     visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
@@ -2999,6 +3007,79 @@ function renderWardrobe(): void {
     card.append(heading, mood, description, pieces, action);
     container.append(card);
   }
+}
+
+function renderClothingShop(): void {
+  $('#clothing-shop-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const products = $('#clothing-shop-products');
+  products.innerHTML = '';
+  for (const item of CLOTHING_SHOP_ITEMS) {
+    const outfit = getWardrobeOutfit(item.outfitId);
+    if (!outfit) continue;
+    const owned = state.wardrobe.ownedOutfitIds.includes(item.outfitId);
+    const selected = selectedClothingOutfitId === item.outfitId;
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'clothing-product-card clothing-product-' + item.outfitId + (selected ? ' is-selected' : '');
+    card.setAttribute('aria-pressed', String(selected));
+    const swatch = document.createElement('span');
+    swatch.className = 'clothing-product-swatch';
+    swatch.setAttribute('aria-hidden', 'true');
+    const details = document.createElement('span');
+    details.className = 'clothing-product-copy';
+    const name = document.createElement('strong');
+    name.textContent = outfit.name;
+    const palette = document.createElement('small');
+    palette.textContent = outfit.palette;
+    details.append(name, palette);
+    const price = document.createElement('span');
+    price.className = 'clothing-product-price';
+    price.textContent = owned ? 'OWNED' : '₹' + item.price.toLocaleString('en-IN');
+    card.append(swatch, details, price);
+    card.addEventListener('click', () => {
+      selectedClothingOutfitId = item.outfitId;
+      renderClothingShop();
+    });
+    products.append(card);
+  }
+  const selected = CLOTHING_SHOP_ITEMS.find(item => item.outfitId === selectedClothingOutfitId);
+  const outfit = selected ? getWardrobeOutfit(selected.outfitId) : null;
+  const owned = !!selected && state.wardrobe.ownedOutfitIds.includes(selected.outfitId);
+  $('#clothing-shop-selected-name').textContent = outfit?.name ?? 'Choose something from the rails';
+  $('#clothing-shop-selected-description').textContent = outfit
+    ? outfit.description + ' This complete outfit will be added to your wardrobe.'
+    : 'Every purchase goes straight into your bedroom wardrobe, never into your everyday bag.';
+  const pieces = $('#clothing-shop-selected-pieces');
+  pieces.innerHTML = '';
+  for (const piece of outfit?.pieces ?? []) {
+    const row = document.createElement('li');
+    row.textContent = piece;
+    pieces.append(row);
+  }
+  $('#clothing-shop-selected-price').textContent = selected ? (owned ? 'ALREADY OWNED' : '₹' + selected.price.toLocaleString('en-IN')) : '—';
+  const buy = $<HTMLButtonElement>('#clothing-shop-buy');
+  buy.hidden = !selected || owned;
+  buy.disabled = !selected || state.economy.wallet < (selected?.price ?? 0);
+  buy.textContent = selected ? 'BUY FOR ₹' + selected.price.toLocaleString('en-IN') : 'BUY OUTFIT';
+  $('#clothing-shop-purchase-status').textContent = owned
+    ? 'You already have this outfit. It is waiting in your wardrobe.'
+    : selected && state.economy.wallet < selected.price
+      ? 'Not quite enough in your wallet for this one.'
+      : selected ? 'One purchase adds the complete outfit to your wardrobe.' : 'Take your time looking around.';
+}
+
+function openClothingShop(trigger: HTMLButtonElement): void {
+  clothingShopReturnFocus = trigger;
+  selectedClothingOutfitId = CLOTHING_SHOP_ITEMS[0]?.outfitId ?? null;
+  renderClothingShop();
+  $('#clothing-shop-modal').hidden = false;
+  window.requestAnimationFrame(() => $('#clothing-shop-modal button[data-close="clothing-shop-modal"]').focus());
+}
+
+function closeClothingShop(): void {
+  $('#clothing-shop-modal').hidden = true;
+  if (clothingShopReturnFocus?.isConnected) clothingShopReturnFocus.focus();
+  clothingShopReturnFocus = null;
 }
 
 function openWardrobe(trigger: HTMLButtonElement): void {
@@ -3736,6 +3817,20 @@ $('#journal-filter').addEventListener('change', renderJournal);
 $('#map-button').addEventListener('click', () => { clearAutoSkipTimer(); selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { clearAutoSkipTimer(); renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
+  if (selectedMapLocation === 'clothing-shop') {
+    if (state.mode !== 'free-roam' || !isPublicPlaceOpen('clothing-shop', currentWorldPeriod(state.world))) { toast('The clothing shop is closed right now.'); return; }
+    state.world = travelToPlace(state.world, 'clothing-shop');
+    if (!state.flags.includes('visited-clothing-shop')) {
+      state.flags.push('visited-clothing-shop');
+      recordJournalEntry('place', 'A new place in town', 'You found a small neighbourhood clothing shop with comfortable everyday outfits.');
+      state.history.push('Everyday Clothing Shop — A new place to browse for clothes.');
+    }
+    save(true);
+    renderDailyLife();
+    $('#town-map-modal').hidden = true;
+    openClothingShop($<HTMLButtonElement>('#visit-location-button'));
+    return;
+  }
   const selectedNeighbourHome = neighbourHomeAtLocation(selectedMapLocation);
   if (selectedNeighbourHome) { enterNeighbourHome(selectedNeighbourHome); return; }
   if (selectedMapLocation === 'cafe') {
@@ -3986,6 +4081,25 @@ $('#store-buy-button').addEventListener('click', () => {
   $<HTMLButtonElement>('#store-buy-button').disabled = state.economy.wallet < item.price;
   toast(item.name + ' added to your bag.');
 });
+$('#clothing-shop-buy').addEventListener('click', () => {
+  if (!selectedClothingOutfitId) return;
+  const result = purchaseClothingOutfit(state.economy, state.wardrobe, selectedClothingOutfitId);
+  if (!result.ok) {
+    toast(result.reason === 'insufficient-funds' ? 'Not enough cash for that outfit.' : result.reason === 'already-owned' ? 'You already own that outfit.' : 'That outfit cannot be purchased.');
+    renderClothingShop();
+    return;
+  }
+  state.economy = result.economy;
+  state.wardrobe = result.wardrobe;
+  const item = CLOTHING_SHOP_ITEMS.find(candidate => candidate.outfitId === selectedClothingOutfitId)!;
+  const outfit = getWardrobeOutfit(item.outfitId)!;
+  const line = 'Bought ' + outfit.name + ' for ₹' + item.price + '. It has been added to your bedroom wardrobe.';
+  state.history.push('Everyday Clothing Shop — ' + line);
+  recordJournalEntry('activity', 'A new outfit', line);
+  save(true);
+  renderClothingShop();
+  toast(outfit.name + ' added to your wardrobe.');
+});
 $('#market-ask-vendor').addEventListener('click', askMarketVendor);
 $('#cafe-talk-button').addEventListener('click', talkToNikhil);
 $('#cafe-collect-button').addEventListener('click', finishCafeOrder);
@@ -4019,6 +4133,7 @@ $('#skip-read-text').addEventListener('change', (event) => {
 });
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
   if (button.dataset.close === 'wardrobe-modal') { closeWardrobe(); return; }
+  if (button.dataset.close === 'clothing-shop-modal') { closeClothingShop(); return; }
   if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
   $('#' + button.dataset.close).hidden = true;
   if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
@@ -4026,6 +4141,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) =>
 document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
   if (event.target !== modal) return;
   if (modal.id === 'wardrobe-modal') { closeWardrobe(); return; }
+  if (modal.id === 'clothing-shop-modal') { closeClothingShop(); return; }
   if (modal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
   modal.hidden = true;
   if (modal.id === 'interaction-modal') restoreInspectionTarget();
@@ -4037,6 +4153,7 @@ document.addEventListener('keydown', (event) => {
     const openModal = openModals[openModals.length - 1];
     if (openModal) {
       if (openModal.id === 'wardrobe-modal') closeWardrobe();
+      else if (openModal.id === 'clothing-shop-modal') closeClothingShop();
       else {
         if (openModal.id === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
         openModal.hidden = true;
