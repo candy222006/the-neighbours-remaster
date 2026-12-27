@@ -662,6 +662,7 @@ She returns to her own work. Her help is bounded and voluntary.
 
 
 ## C3-11 — Two layouts, one room
+
 **Window:** Week Three, Tuesday morning; main story anchor.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.  
@@ -669,68 +670,45 @@ She returns to her own work. Her help is bounded and voluntary.
 
 If Candy missed the earlier conversation, Ananya gives him the context without pretending they have already discussed it. A client asked her to design one room that could serve as a study, occasional guest room and quiet space. The first drawing looked elegant, but the measurements exposed a problem with the cupboard door and the room's different uses. If Candy saw the earlier plan, she simply says the client has now answered the questions she was waiting on.
 
-Ananya has revised the room plan. The new version is less visually striking but allows the room to change purpose without moving half the furniture.
-
-She has also written a note to the client explaining why the original layout does not work for all the stated uses.
+Ananya has revised the room plan. The new version is less visually striking, but it allows the room to change purpose without moving half the furniture. She has also written a note explaining why the original layout does not work for all the stated uses.
 
 **ANANYA:** I used to think a good presentation made people trust the idea. Now I think it should make it easier for them to question the idea.
 
-She asks Candy whether the explanation is understandable, not whether the design is beautiful.
+She turns the two drawings so Candy can see them at the same angle. One gives the room a proper fixed workstation, but the desk narrows the route to the cupboard. The other uses a fold-away surface. It leaves more space, but only works if the storage and chair have places people can reach without having to reset the whole room.
+
+**ANANYA:** I know which one I prefer. I haven't decided how to explain the trade-off without making the other version sound foolish.
+
+She taps the note she has drafted. It describes the measurements, but it does not yet say what she wants the client to understand first. She asks Candy which part of the explanation feels most important to lead with.
 
 **CHOICE**
-- Say the practical issue is clear.  
-  **ANANYA:** Good. Then I don't need another page of justification.
-- Ask whether the client might still prefer the original.  
-  **ANANYA:** They might. It's their room. My job is to make the consequences visible.
-- Suggest she keep both versions.  
-  **ANANYA:** I will. Not as two equal recommendations. As a comparison.
+- **Put everyday movement first: the cupboard and doorway need to work without moving furniture.**  
+  **CANDY:** If someone has to move a chair just to open the cupboard, they'll notice that every day.  
+  **ANANYA:** Yes. The room has to work before anyone starts arranging it for a photograph. I'll lead with the clear route and show what the fixed desk takes away.
+  Ananya marks the doorway and cupboard clearance at the top of the note.
+- **Put flexibility first: the room has to change purpose without becoming a daily project.**  
+  **CANDY:** The fold-away surface sounds useful only if putting it away is actually easy.  
+  **ANANYA:** Exactly. Flexibility isn't a feature if it creates another task every time someone uses the room. I'll explain what needs to be reachable and where the chair can go.
+  Ananya adds a small sequence showing how the room changes from work space to guest space.
+- **Put the trade-off first: show both versions honestly and state what neither can do.**  
+  **CANDY:** Maybe the useful part is knowing what each version asks the people using it to give up.  
+  **ANANYA:** That's fair. I can recommend one without pretending it solves everything. I'll make the compromise visible instead of hiding it in the measurements.
+  Ananya adds a short comparison and underlines the one decision the client still needs to make.
 
-The client has not yet replied. Ananya sends the revised note, then returns to the measurements.
+She reads the note again. It is shorter now, but more direct. The recommendation remains hers. Candy has helped her decide how to explain the practical difference, not which room the client must accept.
 
-A few days later, the room is being used. The client says the fold-away surface works, but the chair is often left near the doorway after the room changes purpose. Ananya reads the note twice.
+**ANANYA:** I don't want to design for an imaginary household where everyone remembers to put everything back exactly where I drew it.
 
-**ANANYA:** I keep drawing the chair where it should go. They keep leaving it where they finish using it.
+She sends the revised note with both layouts attached and a clear statement of her current recommendation. She asks the client to confirm which uses matter most before she finalises the plan. The message does not ask them to choose between two attractive pictures; it asks them to describe the room they actually need.
 
-She is not annoyed with the client. The note has shown her a habit she did not account for. Candy can ask whether she will revise the plan, suggest that the client return the chair, or ask what the room is meant to make easier.
+Ananya closes the file rather than checking for a reply every few minutes. She has other work to do, and the client needs time to consider the options.
 
-- Ask whether she will revise the plan.  
-  **ANANYA:** Yes. I can make the storage position easier to reach. I don't want to solve a human habit by writing a stricter instruction.
-- Suggest the client return the chair.  
-  **ANANYA:** They could. But if the room makes the easiest action the wrong one, I should look at the room before I blame the person using it.
-- Ask what the room is meant to make easier.  
-  **ANANYA:** Moving between the work surface and the doorway. The chair is one part of that. I need to check the whole route again.
+**ANANYA:** The drawing is mine. The room belongs to the people who have to live with it.
 
-She marks a new position and checks the measurements. The revision is smaller than the one she first imagined. She will explain the reason and let the client decide whether the change is useful.
+She keeps the original version in the folder. It is useful evidence of what the first brief seemed to ask for and what the measurements later revealed. She does not treat the revision as proof that the first idea was foolish. It was incomplete because the information was incomplete.
 
-**ANANYA:** I don't want the final drawing to look clever. I want the room to stop asking people to work around it.
+The client has not yet replied. The practical outcome remains open until they have used the room and can describe what works. Ananya returns to her measurements, confident about the recommendation but not attached to being right about every detail.
 
-The project has moved from a convincing drawing to a room that works in ordinary use.
-
-The client replies later that day. They like the clearer route through the room, but ask whether the fold-away work surface can remain in the plan. Ananya checks the dimensions again. It can, provided the storage position is changed and the chair is not expected to live in the doorway.
-
-She shows Candy the two versions side by side. One is visually cleaner when the room is empty. The other leaves more space for the room to be used badly, quickly or by someone who has not memorised the drawing.
-
-**ANANYA:** A room doesn't get to ask everyone to learn its rules before they can use it.
-
-**CANDY:** Is that what you were missing at first?
-
-**ANANYA:** Partly. I was designing for the version of the room I could control. Empty floor, furniture exactly where I put it, nobody arriving with a bag or changing their mind halfway through the day.
-
-She points to the door swing. It is still there, unchanged. The difference is that the new plan does not ask the person using the room to work around it.
-
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- Ask whether she is comfortable recommending the less striking layout.  
-  **ANANYA:** I am. The presentation is not the room. I can make the drawing attractive without making the design precious.
-- Ask whether she will explain both versions to the client.  
-  **ANANYA:** Yes, but I will be clear about which one I recommend and why. Giving someone options doesn't mean pretending they are equally practical.
-- Tell her the client should decide because it is their room.  
-  **ANANYA:** They should decide. My responsibility is to make sure they understand what each choice asks of them.
-
-Ananya writes a short comparison beside the revised drawing. She does not add a long defence of her work. The note names the practical difference, the trade-off and the one question she still needs the client to answer. She sends it, then closes the file rather than checking for a reply every few minutes.
-
-**ANANYA:** There. Now they can disagree with the actual recommendation instead of guessing what I meant.
-
-The scene leaves the client with the decision. Ananya's work has become more useful, but the project is not declared complete until the handoff in C3-17.
+**Continuity and consequence:** Record exactly one of 'c3-ananya-route-first', 'c3-ananya-flexibility-first' or 'c3-ananya-tradeoff-first'. The selected memory changes how Ananya frames the client explanation and receives one brief conditional callback in C3-17. It does not let Candy decide the design, override the household or guarantee the client's later preference. If C3-11 is missed, C3-17 proceeds with a neutral recap and no invented Candy preference.
 
 ## C3-12 — The picture that cannot be used
 
