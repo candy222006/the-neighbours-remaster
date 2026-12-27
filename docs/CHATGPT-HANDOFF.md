@@ -1608,3 +1608,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **C2-21:** shortened and refocused as a specific report about one uneven paving stone. It now records the visible condition, distinguishes a report from an inspection, and identifies the responsible person's next step without repeating C2-44's general explanation.
 - **Chapter Two count:** re-counted after both Meera and Kiran scene consolidations: 34 screenplay-designated main-story units, approximately 43,894 scene-body words, 12 optional/alternate sections. This includes branches and stage directions, not a route count.
 - **Next:** continue checking repeated beats in the remaining mainline pairs before adding more content. Keep the 5–6-hour route target honest and unclaimed until route-level counting is complete.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two route-length reality check)
+
+- **Preliminary explicit-choice estimate:** across 34 screenplay-designated main-story units, shortest branches total about 18,794 words, average branches about 22,916, and longest branches about 34,453. At 240 wpm this is roughly 1h18m / 1h35m / 2h24m.
+- **Caveat:** this is not a verified route count or playtest. It still includes some conditional recovery text and stage directions, and runtime resolver collisions are not simulated. It is a diagnostic estimate and may overstate the actual player path.
+- **Conclusion:** the approved 5–6-hour Chapter Two target (72,000–86,400 player-facing words) is substantially unmet. Do not disguise the gap by counting optional scenes or padding. Add distinct mainline progression with real character/relationship consequences.
+- **Next:** expand the Chapter Two normal route meaningfully, then recalculate with a scene-level route resolver and actual dialogue-path selection.
