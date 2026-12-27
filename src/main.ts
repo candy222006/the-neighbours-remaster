@@ -33,7 +33,7 @@ import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
-import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
+import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeInvitationFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
 import { getHomeRoom } from './world/home-rooms';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -1676,10 +1676,11 @@ function restoreSave(raw: string): boolean {
       restoredWorld.dayIndex = Math.max(restoredWorld.dayIndex, (restoredWorld.week - 1) * 7);
       restoredWorld.week = Math.floor(restoredWorld.dayIndex / 7) + 1;
     }
+    const rawFlags = Array.isArray(candidate.flags)
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))]
+      : [];
     const restoredFlags = migrateAnanyaChapterFlags(
-      Array.isArray(candidate.flags)
-        ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))].slice(0, 500)
-        : [],
+      retainNeighbourHomeInvitationFlags(rawFlags, rawFlags.slice(0, 500)),
       relationshipFor('ananya')
     );
     state = {
