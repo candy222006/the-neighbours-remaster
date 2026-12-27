@@ -1,3 +1,12 @@
+## Verification snapshot — 28 December 2026
+
+- PR #224 remains **open, draft and unmerged** against main.
+- Latest story branch head: 71b5b1b5a2fec229364c4e07ccff71a2e1cff9c8.
+- Exact-head GitHub Actions run #52162306919 (Verify game) is **in progress**; no pass or failure is claimed.
+- No Android build, APK, device test or player playthrough is claimed.
+- Story-only documentation updates do not alter runtime systems. Do not merge until exact-head CI is complete and the PR is otherwise ready.
+
+
 ## Current handoff override — 28 December 2026 (Chapter One and campaign-wide choice cadence)
 
 - **User-facing goal:** a handful of meaningful story choices per chapter, not a menu in every conversation and not a fear that one missed side conversation hides the central story.
