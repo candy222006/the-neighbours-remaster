@@ -8,7 +8,7 @@
 - **Remaining writing target:** approximately 18,492 story-body words to reach 115,200 on the working measure. Earlier raw estimates of 101,789 and 115,279 are superseded because they understated or misclassified the complete document set.
 - **Latest addition:** `docs/CHAPTER-5-SIXTH-PASS-STORY-DRAFT.md` — 8 optional scenes / 2,212 raw words (1,837 on the working story-body filter), expanding the Shetty household's life beyond the shared-square storyline.
 - **Latest six-file batch before this addition:** Chapter Four fifth pass (8 scenes / 2,949 raw words); Chapter Three fifth pass (8 / 2,741); Chapter Seven fifth pass (8 / 2,451); Chapter Four sixth pass (8 / 2,418); Chapter Five fifth pass (8 / 2,280); Chapter Seven sixth pass (1 / 651). Combined: 41 scenes / 13,490 raw words.
-- **Latest commit:** `d1d1f25d0f4e83ebe9e1af0e31a57df4e3923fca` adds the Chapter Five sixth-pass scenes. PR #224 remains open and draft. Exact-head workflow will be checked after the next documentation update.
+- **Latest story-content commit:** `d1d1f25d0f4e83ebe9e1af0e31a57df4e3923fca` adds the Chapter Five sixth-pass scenes. Latest PR #224 head: `ab7e22cfec61cf63139fe8b2d6d9ec9f32e1cedb` (open, draft, unmerged). No workflow run was returned for that exact head at the last check.
 - **Next:** continue adding meaningful screenplay-body content until the working count reaches 115,200. Only then begin the consolidated route, continuity, knowledge, accessibility and pacing pass.
 - **Scope:** documentation-only. No runtime scenes, flags, schedules, save data, features, assets or locked canon changed. No playthrough, Android validation or playtime result is claimed.
 
