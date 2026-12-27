@@ -43,35 +43,6 @@ The emotional movement is **remembering → comparing → choosing → sharing w
 
 # ACT I — THE SEASON CHANGES THE RHYTHM
 
-## C6-01 — The calendar turns
-**Window:** Monday evening, 7 December 2026; optional.  
-**Location:** Grandparents' home, veranda.  
-**Cast:** Ajja, Ajji, Candy.
-
-Ajji is making a short list of things she wants to do before the end of the year. It is not a shopping list. One line says "walk if weather permits". Another says "call Lakshmi". Ajja has written a date beside a small outing he used to take with her.
-
-**CANDY:** Are you planning something?
-
-**AJJA:** Thinking about it.
-
-**AJJI:** He has been thinking about it for three days.
-
-Ajja says they used to go out together during the last week of the year. The route changed from year to year, but they usually ended with tea somewhere quiet.
-
-**AJJA:** It was a nice habit.
-
-**AJJI:** It was. Some years it was also a lot of walking for no particular reason.
-
-**CHOICE**
-- Ask where they used to go.  
-  Ajja describes the route, while Ajji remembers the parts that made it tiring.
-- Ask whether they want to do it again.  
-  **AJJI:** We haven't decided. Remembering something is not the same as wanting to repeat it.
-- Offer to go with them.  
-  **AJJA:** You can come if we decide to go. First we have to decide whether we want to.
-
-The scene plants a memory without making it a quest.
-
 ## C6-02 — A different kind of holiday rhythm
 **Window:** Thursday evening, 3 December 2026; main story anchor.  
 **Location:** Ananya's home.  
@@ -106,6 +77,35 @@ She asks Candy whether he prefers knowing what is happening in advance or decidi
 If Candy asks about a neighbour visit, Ananya says she may invite someone for tea if the timing works, but she has not sent an invitation. If he asks about the children, she speaks only about what they have actually chosen to do. The scene does not assume they are all present or free.
 
 She closes the calendar and leaves one square blank. It is not a secret plan. It is simply space she has decided not to fill yet.
+
+## C6-01 — The calendar turns
+**Window:** Monday evening, 7 December 2026; optional.  
+**Location:** Grandparents' home, veranda.  
+**Cast:** Ajja, Ajji, Candy.
+
+Ajji is making a short list of things she wants to do before the end of the year. It is not a shopping list. One line says "walk if weather permits". Another says "call Lakshmi". Ajja has written a date beside a small outing he used to take with her.
+
+**CANDY:** Are you planning something?
+
+**AJJA:** Thinking about it.
+
+**AJJI:** He has been thinking about it for three days.
+
+Ajja says they used to go out together during the last week of the year. The route changed from year to year, but they usually ended with tea somewhere quiet.
+
+**AJJA:** It was a nice habit.
+
+**AJJI:** It was. Some years it was also a lot of walking for no particular reason.
+
+**CHOICE**
+- Ask where they used to go.  
+  Ajja describes the route, while Ajji remembers the parts that made it tiring.
+- Ask whether they want to do it again.  
+  **AJJI:** We haven't decided. Remembering something is not the same as wanting to repeat it.
+- Offer to go with them.  
+  **AJJA:** You can come if we decide to go. First we have to decide whether we want to.
+
+The scene plants a memory without making it a quest.
 
 ## C6-03 — The place after closing
 **Window:** Wednesday morning, 9 December 2026; optional.  
