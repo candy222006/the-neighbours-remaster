@@ -224,3 +224,26 @@ test('Chapter Two shared-space stages do not reopen after the date-boundary clos
   );
   assert.equal(closedTrial, null);
 });
+
+
+test('Chapter Two closure does not suppress longer-form resident arcs that remain schedule-grounded', async () => {
+  const youth = await loadModule('src/story/arcs/youth.ts');
+
+  const isha = youth.getIshaChapterTwoEvent(
+    'TUESDAY', 'AFTERNOON', 'shetty-home',
+    ['met-isha', 'isha-arc-3-complete', 'chapter-two-complete'], 4
+  );
+  assert.equal(isha?.id, 'c2-isha-print-test');
+
+  const tara = youth.getTaraChapterTwoEvent(
+    'WEDNESDAY', 'AFTERNOON', 'nayak-home',
+    ['met-tara', 'tara-arc-1-complete', 'tara-arc-2-complete', 'tara-arc-3-complete', 'chapter-two-complete'], 4
+  );
+  assert.equal(tara?.id, 'c2-tara-rehearsal-message');
+
+  const rohan = youth.getRohanChapterTwoEvent(
+    'MONDAY', 'EVENING', 'nayak-home',
+    ['met-rohan', 'chapter-two-complete'], 4
+  );
+  assert.equal(rohan?.id, 'c2-rohan-game-night');
+});
