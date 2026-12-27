@@ -265,6 +265,42 @@ export function completeCharacterActivity(
   return next;
 }
 
+
+export function grantCharacterExperience(
+  state: CharacterDevelopmentState,
+  amount: number
+): CharacterDevelopmentState {
+  if (!Number.isSafeInteger(amount) || amount < 1 || amount > 1_000_000) return state;
+  return awardExperience(state, amount);
+}
+
+export function setCharacterAttribute(
+  state: CharacterDevelopmentState,
+  attributeId: AttributeId,
+  value: number
+): CharacterDevelopmentState {
+  if (!ATTRIBUTE_DEFINITIONS.some(item => item.id === attributeId) || !Number.isSafeInteger(value) || value < 1 || value > 100) return state;
+  return { ...state, attributes: { ...state.attributes, [attributeId]: value } };
+}
+
+export function setCharacterSkillLevel(
+  state: CharacterDevelopmentState,
+  skillId: SkillId,
+  level: number
+): CharacterDevelopmentState {
+  if (!SKILL_DEFINITIONS.some(item => item.id === skillId) || !Number.isSafeInteger(level) || level < 1 || level > 100) return state;
+  return { ...state, skills: { ...state.skills, [skillId]: { level, xp: 0 } } };
+}
+
+export function setCharacterNeed(
+  state: CharacterDevelopmentState,
+  needId: NeedId,
+  value: number
+): CharacterDevelopmentState {
+  if (!NEED_DEFINITIONS.some(item => item.id === needId) || !Number.isSafeInteger(value) || value < 0 || value > 100) return state;
+  return { ...state, needs: { ...state.needs, [needId]: value } };
+}
+
 export function activityRewardIds(): string[] {
   return Object.keys(ACTIVITY_REWARDS);
 }
