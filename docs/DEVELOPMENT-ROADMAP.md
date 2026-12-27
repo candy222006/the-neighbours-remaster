@@ -6,7 +6,7 @@ The first wardrobe runtime slice is in progress on `world/wardrobe-foundation-v1
 
 The user approved both a dog and a cat for Srinivasa and Saraswathi Rao's home and delegated the creative choices. Canon is recorded in `docs/PET-CANON.md`: **Bhoora**, an affectionate adult male Indian indie dog, and **Malli**, an independent adult female Indian domestic short-haired cat. Their authored routines place them in existing rooms across the four daily periods. The first runtime slice adds a deterministic, room-scoped pet resolver, accessible scene markers and brief optional interactions in the grandparents' four-room explorer. Interactions do not consume time or mutate relationships, story flags, economy, inventory, journal or saves. There are no care meters, chores, neglect penalties, continuous simulation or background timers. No pet illustrations were supplied or generated; the current UI uses name/activity markers only.
 
-PR #178 is merged to `main` as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. Exact-head CI #52069866132 passed story/relationship validation, TypeScript checking and production build. Post-merge main CI #52070780754 was queued when last checked. No manual playthrough or device test is claimed.
+PR #178 is merged to `main` as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. Exact-head CI #52069866132 passed story/relationship validation, TypeScript checking and production build. Post-merge main CI #52070780754 passed. No manual playthrough or device test is claimed.
 
 ## Living-world — NPC social memory v1 merged (27 December 2026)
 
