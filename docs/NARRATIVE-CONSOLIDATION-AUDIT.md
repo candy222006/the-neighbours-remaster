@@ -619,3 +619,12 @@ Created `docs/CAMPAIGN-ROUTE-INVENTORY.md` to keep the chapter metrics and their
 ## Chapter Two count correction — 28 December 2026
 
 The earlier 49,453-word estimate was an additive approximation and is superseded. A fresh section-boundary parser counts 48,146 words across the 39 designated mainline screenplay sections, including C2-61. This includes all branches and author-facing metadata/continuity text; it is not a player-facing route. The 22,593-word shortest explicit-choice estimate remains provisional because it predates C2-61 and does not model its conditional availability.
+
+
+## Chapter Two hidden-choice and route-parser pass — 28 December 2026
+
+- **C2-48 / C2-37:** removed the implicit branch in which Tara's rehearsal decision depended on Candy's unselected conversational response. Tara independently brings both versions to rehearsal; C2-37 now reports the group's actual comparison and includes a clean recap if C2-48 was missed.
+- **C2-59:** removed the implied menu that made Meera's freelance-scope decision depend on which suggestion Candy happened to make. Meera independently declines the additional work on the requested deadline while preserving the original delivery.
+- **C2-53:** clarified that Devika independently acknowledges the client message and reviews it tomorrow; Candy's response changes conversational tone only and creates no hidden player choice or professional obligation.
+- **Choice count:** the chapter remains at seven major player-facing choices: C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60. Ordinary dialogue variations remain non-menu material.
+- **First-pass route parser:** recognises those seven choices, selects one option per choice, excludes explicit non-prompt variation blocks, counts only C2-28 afternoon and uses C2-14's completed-C2-12 close. Result: 24,405 shortest / 25,280 average / 27,799 longest section words. Unresolved conditional/recovery text and stage directions remain, so this is not a verified route or player-facing count.
