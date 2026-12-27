@@ -3549,6 +3549,7 @@ function renderComputerArticle(container: HTMLElement, article: typeof COMPUTER_
     state.flags.push(readFlag);
     state.history.push('Computer browser — Read “' + article.title + '”.');
     recordJournalEntry('personal', article.title, article.body);
+    recordCharacterActivity('computer-article-' + article.id);
     advanceCharacterTime();
     save(true);
     renderComputerApp();
