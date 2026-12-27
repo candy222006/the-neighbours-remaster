@@ -185,3 +185,32 @@ test('Kabir’s Saturday show-and-tell resolves before his C2-13 callback, which
   );
   assert.equal(after?.id, 'c2-13-kabir');
 });
+
+
+test('Meera and Devika personal arc endings keep priority over C2-13 until explicitly completed', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+
+  const meeraFlags = ['met-meera', 'meera-arc-1-complete', 'meera-arc-2-complete', 'meera-arc-3-complete'];
+  const meeraPeople = world.peopleAt('SATURDAY', 'EVENING', 'tea', meeraFlags, 19);
+  assert.ok(meeraPeople.some(person => person.id === 'meera' && person.status === 'around'));
+  const meeraEnding = arcs.getCharacterArcEvent('SATURDAY', 'EVENING', 'tea', meeraFlags, relationships, 3);
+  assert.equal(meeraEnding?.id, 'meera-arc-ending');
+  const meeraCallback = arcs.getCharacterArcEvent(
+    'SATURDAY', 'EVENING', 'tea', [...meeraFlags, 'meera-arc-complete'], relationships, 3
+  );
+  assert.equal(meeraCallback?.id, 'c2-13-meera');
+
+  const devikaFlags = [
+    'met-devika', 'devika-arc-1-complete', 'devika-arc-2-complete',
+    'devika-arc-3-complete', 'c2-devika-agreement-complete'
+  ];
+  const devikaPeople = world.peopleAt('SUNDAY', 'EVENING', 'tea', devikaFlags, 20);
+  assert.ok(devikaPeople.some(person => person.id === 'devika' && person.status === 'around'));
+  const devikaEnding = arcs.getCharacterArcEvent('SUNDAY', 'EVENING', 'tea', devikaFlags, relationships, 3);
+  assert.equal(devikaEnding?.id, 'devika-arc-ending');
+  const devikaCallback = arcs.getCharacterArcEvent(
+    'SUNDAY', 'EVENING', 'tea', [...devikaFlags, 'devika-arc-complete'], relationships, 3
+  );
+  assert.equal(devikaCallback?.id, 'c2-13-devika');
+});
