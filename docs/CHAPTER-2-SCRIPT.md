@@ -2425,8 +2425,6 @@ I tell him I've mostly been passing through the square. I haven't noticed anythi
 
 Kiran accepts that without asking me to monitor the place. If I do notice something later, I can describe what I saw and when; I do not need to investigate it.
 
-If Candy says he noticed the paving near the tree, Kiran asks what he actually saw. He does not diagnose it from the description. If Candy says nothing seemed wrong, Kiran says that is useful too; there is no need to invent a concern to make the conversation relevant.
-
 He says he has no wish to make the residents afraid of using the square. A visible concern should be reported and assessed, but ordinary use should continue unless the responsible person says otherwise. He does not want a loose stone to become a rumour that the whole path is unsafe.
 
 **KIRAN:** The point is to be careful about what we know, not to make people afraid of what we don't.
@@ -2580,9 +2578,7 @@ She reads both aloud. The second line sounds like a warning, so she changes it t
 
 **ANANYA:** I don't want to sell one version. I want them to understand what they are choosing.
 
-I tell her that seeing the two drawings side by side makes the trade-off easier to understand, as long as nobody treats the comparison as a vote.
-
-Ananya agrees that side by side is useful for a first look, but she will not present the drawings as a vote. If the residents prefer neither, she can make another version. She does not need to defend a drawing simply because she spent time on it.
+I tell her that seeing the two drawings together makes the trade-off easier to understand. Ananya agrees to use them for a first look, but she will not present the comparison as a vote. If the residents prefer neither, she can make another version. She does not need to defend a drawing simply because she spent time on it.
 
 She puts the paper bag away and closes the folder. The next conversation will be about what people are willing to try, not about which sketch looks most polished.
 
@@ -2668,7 +2664,7 @@ She puts the unconsented image in the private sleeve and the two empty-space ima
 
 
 
-I ask whether she is disappointed about the unused print. She says a little. She liked the composition and would have liked to use it, but she is happier knowing that the decision is hers to make without asking someone else to carry the discomfort.
+She pauses with her hand on the private sleeve. I tell her she can like the photograph and still decide not to publish it. She says that is what she wants to remember when she edits the next set.
 
 **Continuity:** The third print remains private unless a later explicit consent scene changes that status. No blanket consent, public opinion or resident approval flag is created. The two empty-space photographs may be used as records of the temporary layout, not as proof of how people felt.
 
@@ -2791,7 +2787,7 @@ She places the sheet on the wall at eye level, then steps back towards the doorw
 
 **ISHA:** If someone is walking past, they won't read the page the way I do while I'm sitting here.
 
-She moves the third box higher and shortens the first heading. The page becomes less symmetrical, but the important information is easier to find. She asks Candy to look at it again without telling him what she changed.
+She asks me to look at the page again without telling me what she changed.
 
 I tell her the heading is easy to see, but the third box is still hard to notice from the doorway. Isha moves it higher and shortens the first heading. The page becomes less symmetrical, but the important information is easier to find.
 
