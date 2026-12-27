@@ -104,9 +104,12 @@ The dates below are intended anchors. During implementation, availability window
 | Mon 15 Jun, evening | C2-29 — The edge of the shade | Candy notices a brief pause beneath the tree without turning it into another Ananya design conversation. |
 | Tue 16 Jun, morning | C2-16 — The route people take | Basavaraj explains route choices according to the traveller's actual needs. |
 | Wed 17 Jun, morning | C2-17 — A photograph can wait | Meera's first-meeting recovery or an established conversation frames photography and consent. |
+| Thu 18 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
+| Thu 18 Jun, evening | C2-43 — What an agreement can actually promise | Devika's plain-language limits and a voluntary exception; no rota is assumed. |
 | Fri 19 Jun, morning | C2-19 — The drawing from the entrance | Ananya presents two viable layout options and states her recommendation with its trade-off. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
 | Mon 22 Jun, afternoon | C2-25 — The message for people who are busy | Noticeboard update includes Devika's revised wording and Kavitha/Sandeep's note; absence is not treated as consent. |
+| Mon 22 Jun, evening | C2-44 — A professional answer has edges | Kiran explains what observation, report and professional inspection do—and do not—mean. |
 | Tue 23 Jun, afternoon | C2-23 — The rain changes the route | Candy-only weather observation; no technical diagnosis or repair emergency. |
 | Wed 24 Jun, afternoon | C2-24 — The corner after school | Children, people carrying things and passers-by share the same space; no named NPC is forced into the encounter. |
 | Wed 24 Jun, evening | C2-20 — The road in Kabir's model | Kabir tests his own design with questions from Kiran, who does not take over the project. |
@@ -123,7 +126,7 @@ The dates below are intended anchors. During implementation, availability window
 
 **Optional alternate route:** C2-41 is a Sunday-morning Shetty-home scene with Deepa and Kabir. It is an alternative to the green-path morning segment of C2-28, not an extra mandatory stop. The Sunday-afternoon C2-28 segment remains independently available after either morning choice.
 
-The scene map is a production sequence, not a rigid checklist. C2-02 through C2-11 and C2-13 remain optional character scenes. The 16 standalone units listed above are mainline progression; C2-41 is an optional alternate to the C2-28 morning segment, not an additional mandatory stop. C2-01 and C2-12 remain the shared-space anchors and C2-14 is the date-boundary transition. The cast in C2-01 and C2-12 must be assembled only from residents who are actually visible and available and whom Candy has already met. Never write a character into the scene just because the outline names them. If only one eligible neighbour is present, use that character as the lead and let the others' contributions arrive through a later, properly attributed update. If the player never visits the square, the residents still reach a modest arrangement; the observer closing must not invent Candy's attendance or knowledge.
+The scene map is a production sequence, not a rigid checklist. C2-04 and C2-13 remain optional character scenes. The earlier C2-02, C2-03, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10 and C2-11 source scenes are integrated into the longer mainline scenes listed below; do not schedule them separately. The 16 original expansion units plus C2-42, C2-43 and C2-44 are mainline progression; C2-41 is an optional alternate to the C2-28 morning segment, not an additional mandatory stop. C2-01 and C2-12 remain the shared-space anchors and C2-14 is the date-boundary transition. The cast in C2-01 and C2-12 must be assembled only from residents who are actually visible and available and whom Candy has already met. Never write a character into the scene just because the outline names them. If only one eligible neighbour is present, use that character as the lead and let the others' contributions arrive through a later, properly attributed update. If the player never visits the square, the residents still reach a modest arrangement; the observer closing must not invent Candy's attendance or knowledge.
 
 ---
 
@@ -200,6 +203,10 @@ The conversation continues for another minute, but it does not resolve itself. A
 
 ### C2-02 — What the shade is for
 
+**Status:** Integrated into mainline C2-42. Do not schedule this short source scene separately.
+
+
+
 **Setting:** A morning at the Shetty home.  
 **Present:** Deepa.  
 **Purpose:** Give Deepa a point of view that is not merely "mother who tends plants".
@@ -230,6 +237,10 @@ She smiles at that, then looks at the school folder.
 She returns to the school folder. The conversation ends because she has work to finish, not because Candy has exhausted her story.
 
 ### C2-03 — A repair is not a rota
+
+**Status:** Integrated into mainline C2-44. Do not schedule this short source scene separately.
+
+
 
 **Setting:** A weekday evening at the Shetty home.  
 **Present:** Kiran.  
@@ -283,6 +294,10 @@ Ajji waters the pots. She does not ask Candy to carry them anywhere.
 
 ### C2-05 — The frame without the faces
 
+**Status:** Integrated into mainline C2-17. Do not schedule this short source scene separately.
+
+
+
 **Setting:** Meera's home, evening.  
 **Present:** Meera.  
 **Purpose:** Advance her existing photo essay through a real editorial decision.
@@ -310,6 +325,10 @@ She clips the prints back together and checks the light. She has another locatio
 
 ### C2-06 — What the paper can promise
 
+**Status:** Integrated into mainline C2-43. Do not schedule this short source scene separately.
+
+
+
 **Setting:** Devika's home or another valid scheduled meeting place; early evening.  
 **Present:** Devika.  
 **Purpose:** Continue the shared-space discussion without repeating her existing Chapter One legal arc.
@@ -336,6 +355,10 @@ She scrolls down.
 **Boundary:** If Candy asks her to decide what is fairest, she declines. She can explain options; the residents must own the decision.
 
 ### C2-07 — A bridge with a different idea
+
+**Status:** Integrated into mainline C2-20. Do not schedule this short source scene separately.
+
+
 
 **Setting:** Shetty home, weekend afternoon.  
 **Present:** Kabir.  
@@ -366,6 +389,10 @@ The model is still unfinished when the scene ends. That is fine. Kabir has not b
 
 ### C2-08 — A second game night
 
+**Status:** Integrated into mainline C2-26. Do not schedule this short source scene separately.
+
+
+
 **Setting:** Nayak home, evening.  
 **Present:** Rohan.  
 **Purpose:** Let Rohan's friendship develop through reciprocity, not instant closeness.
@@ -392,6 +419,10 @@ He puts the phone down.
 He gets a message from a college friend and starts replying. The conversation has reached a natural stopping point.
 
 ### C2-09 — The message after rehearsal
+
+**Status:** Integrated into mainline C2-37. Do not schedule this short source scene separately.
+
+
 
 **Setting:** Nayak home, a scheduled period when Tara is available.  
 **Present:** Tara.  
@@ -420,6 +451,10 @@ Tara sends the message while the conversation is still fresh. She does not wait 
 
 ### C2-10 — Print it at the size people will read
 
+**Status:** Integrated into mainline C2-22. Do not schedule this short source scene separately.
+
+
+
 **Setting:** Shetty home, a scheduled period when Isha is available.  
 **Present:** Isha.  
 **Purpose:** Carry the visual-communication arc from phone preview to real use.
@@ -446,6 +481,10 @@ She turns the page around.
 She saves a new version with a different filename. The earlier draft remains in the folder; she does not pretend it never existed.
 
 ### C2-11 — Someone wants an exception
+
+**Status:** Integrated into mainline C2-43. Do not schedule this short source scene separately.
+
+
 
 **Setting:** Thursday evening at Devika's home, subject to the live resident schedule.  
 **Present:** Devika.  
