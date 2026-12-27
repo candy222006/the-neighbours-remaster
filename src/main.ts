@@ -3456,6 +3456,8 @@ function renderPersonalFileEditor(container:HTMLElement,workspace:PersonalWorksp
 }
 
 
+function renderComputerFiles(container: HTMLElement): void {
+  renderPersonalFiles(container);
   const heading = document.createElement('h3');
   heading.textContent = 'Local files';
   const intro = document.createElement('p');
