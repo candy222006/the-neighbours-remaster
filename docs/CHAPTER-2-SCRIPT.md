@@ -767,6 +767,24 @@ The customer asks whether the main road is not slower.
 
 The customer thanks him and leaves with a clear answer. Basavaraj has not declared one route universally better. He has asked what the person needs and adjusted the recommendation.
 
+A second customer arrives a few minutes later. She has a small parcel tucked under one arm and asks whether the lane behind the shops is the quickest way to Sahana Pharmacy. She says she is walking and does not mind taking a little longer, but she would rather not squeeze through the busiest part of the market.
+
+Basavaraj asks whether she needs to reach the pharmacy before it closes or whether she has time.
+
+**CUSTOMER:** I have time. I just don't want to get there with the parcel crushed.
+
+He points towards the main road, then explains where she can turn back towards the pharmacy. It is not the shortest route on the map, but the pavement is wider and she can keep the parcel tucked safely against her side. If she wanted the shortest walk, the lane would be fine at a quieter hour. Today, she prefers the wider way.
+
+She repeats the directions once to make sure she has understood. Basavaraj corrects one turn, then lets her go.
+
+I notice that he has not given the same answer twice. The market customer wanted a convenient return with bags. The woman with the parcel wanted a less crowded approach. Both asked about routes to familiar places. Their needs changed the answer.
+
+Basavaraj wipes a little tea from the rim of his glass.
+
+**BASAVARAJ:** People ask for the shortest road because that's the easiest question to ask. Sometimes it isn't the question they mean.
+
+He says he has learned to ask one or two things before giving directions. If the person is carrying something, walking with a child, unfamiliar with the area or trying to reach a particular entrance, the route can change. He does not need to ask a stranger for their whole story. He only needs enough information to avoid giving an answer that sounds simple and becomes inconvenient.
+
 I order tea and mention that I am still learning the neighbourhood. I can recognise the turn towards the grandparents' lane, the tea stall and the green path, but I do not always know which route makes sense for a particular errand.
 
 **BASAVARAJ:** That's normal. Knowing the name of a road and knowing how to use it are different things.
@@ -830,6 +848,32 @@ He smiles slightly.
   He says that when he was learning the town, he also remembered roads by the places where he had to slow down, not only by street names.
 
 He folds the receipt and offers it to me if I want it. I can keep it, leave it on the table or hand it back. He does not insist that I take it. If I keep it, it becomes a small reminder of the two routes; if I leave it, he tucks it into his pocket with the other scraps he uses for quick notes.
+
+Before he puts the receipt away, he asks where I would send someone who had just arrived in town and wanted to find the grandparents' house.
+
+I start with the tea stall and the turn near the junction. Then I mention the bakery, but I am not sure whether I should send them past it or tell them to turn before it.
+
+**BASAVARAJ:** You know the route when you are walking it. Explaining it is a different thing.
+
+He asks me to imagine the person is standing on the main road and cannot see the tea stall. I try again. I describe the shopfront, the turning and the gate. I give too many details and lose the direction halfway through.
+
+Basavaraj listens, then asks which landmark the person would notice first.
+
+I say the bakery sign.
+
+**BASAVARAJ:** Good. Start there. One landmark they can see, then the next turn. Don't give them every wall and every gate. They will be looking at the road, not trying to remember your whole speech.
+
+He sketches a simpler line on the back of the receipt. The bakery, the turn, the grandparents' lane. He adds a small mark for the gate.
+
+**BASAVARAJ:** If they reach the bakery, they can ask again. You don't have to guide them all the way from here.
+
+I look at the drawing. It is almost embarrassingly simple. I had been trying to prove that I knew the route instead of making it easy for someone else to follow.
+
+**CANDY:** I think I was explaining it the way I remember it, not the way someone else would see it.
+
+**BASAVARAJ:** That's common. We give directions from inside our own head. The other person is standing somewhere else.
+
+He tears the receipt along the fold and gives me the small sketch if I want it. If I decline, he keeps it beside his other notes. Either way, he does not make the sketch a test of whether I have learned the town.
 
 The conversation moves away from directions. Basavaraj asks whether I have found a place in town where I like to pause. I mention the tea stall, or say I have not decided yet. He says the tea is good when the kettle has just been filled, but the stall gets noisy once the school traffic passes. He prefers the quieter stretch before the next rush.
 
