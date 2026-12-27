@@ -14,14 +14,14 @@ async function loadWardrobe() {
 test('new games receive a valid starter wardrobe with complete outfit sets', async () => {
   const wardrobe = await loadWardrobe();
   const state = wardrobe.createWardrobeState();
-  assert.deepEqual(state.ownedOutfitIds, ['everyday-cotton', 'weekend-linen', 'smart-casual']);
+  assert.deepEqual(state.ownedOutfitIds, ['everyday-cotton']);
   assert.equal(state.equippedOutfitId, 'everyday-cotton');
   assert.ok(state.ownedOutfitIds.every(id => wardrobe.getWardrobeOutfit(id)));
 });
 
 test('equipping an owned outfit is free and returns a new immutable state', async () => {
   const wardrobe = await loadWardrobe();
-  const state = wardrobe.createWardrobeState();
+  const state = { ownedOutfitIds: ['everyday-cotton', 'weekend-linen'], equippedOutfitId: 'everyday-cotton' };
   const result = wardrobe.equipOwnedOutfit(state, 'weekend-linen');
   assert.equal(result.ok, true);
   assert.equal(result.state.equippedOutfitId, 'weekend-linen');
