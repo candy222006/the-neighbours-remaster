@@ -109,7 +109,7 @@ The date/location anchors in Section 2 were checked against the master screenpla
 
 ## 5. Route-length boundary
 
-The current screenplay inventory contains 39 designated main-story units and approximately 48,146 scene-body words. This includes mutually exclusive choice branches and stage directions. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
+The current screenplay inventory contains 39 designated main-story units and 48,691 full-section words in the latest complete-section count. This includes all branches, headings, metadata, stage directions and continuity notes; it is not a route count. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
 
 The approved Chapter Two target is 72,000–86,400 player-facing words on a normal route at the agreed 240-words-per-minute calculation. The current inventory does not meet that target. Do not claim the 5–6-hour target until a route-level dialogue count and timed story-only playthrough verify it.
 
@@ -176,13 +176,13 @@ A mechanical pass selected one branch per explicit player-choice block across th
 
 | Route selection | Approx. words | At 240 words/min |
 |---|---:|---:|
-| Shortest explicit-choice-only first pass | 24,405 | 1 h 42 min |
-| Average explicit-choice-only first pass | 25,280 | 1 h 45 min |
-| Longest explicit-choice-only first pass | 27,799 | 1 h 56 min |
+| Shortest selected-branch route-text estimate | 37,397 | 2 h 36 min |
+| Representative selected-branch route-text estimate | 37,770 | 2 h 37 min |
+| Longest selected-branch route-text estimate | 38,140 | 2 h 39 min |
 
 The three figures above add C2-61's full 1,272 section words to the earlier mechanical pass. They are a provisional additive update, not a rerun of the branch parser. These are **not verified route counts or playtest times**. The mechanical pass counts scene directions and some conditional recovery text; it does not yet resolve every first-meeting variant, every conditional paragraph or runtime resolver collision. Because some mutually exclusive conditional text remains in the common count, the estimate may overstate what one player actually reads. It is useful as a warning, not as a final duration claim.
 
-The approved Chapter Two target is 5–6 hours (72,000–86,400 player-facing words at 240 words/min). Even the longest explicit-choice estimate is far below it. The route therefore needs substantial meaningful expansion. Do not attempt to close this gap by forcing optional scenes into the route, stretching short connective observations or repeating the same explanation. Expand distinct character progression, consequential decisions and scenes that change what the player understands or what a resident chooses to do.
+The approved Chapter Two target is 5–6 hours (72,000–86,400 player-facing words at 240 words/min). Even the longest selected-branch route-text estimate is far below it. The route therefore needs substantial meaningful expansion. Do not attempt to close this gap by forcing optional scenes into the route, stretching short connective observations or repeating the same explanation. Expand distinct character progression, consequential decisions and scenes that change what the player understands or what a resident chooses to do.
 
 
 ## 11. Family-arc access — C2-57
@@ -232,3 +232,20 @@ This is still a **first-pass estimate, not a verified route**. It continues to c
 - C2-59 no longer branches Meera's professional decision according to an implied Candy menu. She independently declines the extra work on the requested deadline while preserving the original delivery.
 - C2-53 explicitly keeps Devika's work-boundary decision hers; Candy's conversational response creates no hidden player choice or professional obligation.
 - The chapter remains at seven major player-facing choices. Ordinary dialogue variations are not additional menus.
+
+
+## Refined Chapter Two route-text estimate — 28 December 2026
+
+The earlier 24,405 / 25,280 / 27,799 first-pass figures were not reliable: the parser mishandled numbered choice lists and treated some conditional blocks inconsistently. They are superseded.
+
+A revised section parser now models all 39 designated mainline screenplay units in chronological order. It excludes the optional C2-04, C2-13 and C2-41 scenes and the optional C2-28 morning segment; includes the completed C2-12 path and C2-14 transition; selects one branch at each of the seven major player-facing choice moments; selects one response from each `FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT` block; and resolves the written callbacks using preceding mainline scenes (C2-17, C2-19, C2-22, C2-26, C2-37, C2-47 and C2-60). It also selects one coherent outcome for C2-28. The C2-28 afternoon segment was expanded by 566 words and is counted; its optional morning segment is not.
+
+| Route-text path | Words | At 240 wpm |
+|---|---:|---:|
+| Shortest selected-branch path | 37,397 | 2 h 36 min |
+| Representative selected-branch path | 37,770 | 2 h 37 min |
+| Longest selected-branch path | 38,140 | 2 h 39 min |
+
+**Assumptions and limits:** all three core shared-space residents are introduced and available for the two shared-space anchors; the route experiences all 39 designated units; the scene-specific first-meeting and callback states follow the prior mainline introductions; and one non-menu dialogue variation is selected per scene where such variations exist. This is a script-text estimate, not a runtime simulation or timed playthrough. The screenplay does not consistently distinguish rendered narration from every action-style sentence, so the count should not be presented as an exact player-visible word total. It excludes free-roam, travel, ordinary simulation and optional discoveries.
+
+The 72,000-word minimum is still **34,603 words above the shortest estimate**. The 5–6-hour target remains unmet. Do not close the gap by promoting optional scenes, padding observations or repeating the shared-space explanation. Expand distinct character progression and consequential mainline interactions.
