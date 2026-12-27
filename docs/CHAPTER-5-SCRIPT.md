@@ -828,3 +828,8 @@ The chapter ends with the shared space remaining resident-owned and imperfect. T
 - Do not create romance progression for Isha or Tara.
 - This is a first-pass screenplay. Defer the full route, schedule, flag, pacing, voice and continuity audit until the campaign draft is complete.
 - Chapter Six should move into the holiday season through family memory and chosen routines, not by escalating the shared-space project into a larger event.
+
+
+## Chapter boundary note — transition to Chapter Six
+
+Chapter Five closes on Monday 30 November 2026. Chapter Six begins Tuesday 1 December. Its first designated main-story anchor is Thursday 3 December, leaving 1–2 December as ordinary in-world days rather than a missing scene. No additional mandatory event is implied for those dates.
