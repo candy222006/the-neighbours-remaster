@@ -1,3 +1,15 @@
+## Current handoff override — 27 December 2026 (Chapter Two continuation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged). Chapter Two updates in this continuation end at commit `75e658342669b3dfd932c7b54f4f86a0ef534158`.
+- **Chapter Two master screenplay:** `docs/CHAPTER-2-SCRIPT.md` now contains **29 designated mainline scene units** totalling approximately **38,556 screenplay words** by mechanical section count. This includes mutually exclusive choice branches, stage directions and scene framing; it is not a player-facing shortest-route count or proof of playtime.
+- **New Chapter Two mainline material:** C2-42–C2-50 are integrated into the master and chronological map. C2-42 deepens Deepa's child-centred perspective; C2-43 clarifies Devika's walking-route wording; C2-44 establishes Kiran's evidence/professional-boundary distinction; C2-45 records Kavitha and Sandeep's actual availability without treating absence as consent; C2-46 advances Ananya's layout comparison; C2-47 gives Meera an editorial consent/caption decision; C2-48 introduces Tara's rehearsal-feedback process; C2-49 introduces Isha's design approach; C2-50 gives Candy and Ajji a shared morning-market outing. C2-01/C2-12 and the Ajja/Ajji beats C2-32/C2-37 were also expanded.
+- **Continuity repair:** C2-37 now follows the earlier C2-48 recording decision instead of acting as though Tara's first choice never happened. C2-22 and C2-25 carry Devika's narrower route wording consistently.
+- **Chapter Two duration remains unmet:** the approved target is 5–6 hours of player-facing main authored story (72,000–86,400 words at 240 wpm). The current 38,556 figure is all-branch screenplay text and must not be treated as route duration. Continue adding meaningful mainline progression and later perform a route-by-route count; do not pad with errands, free-roam or optional content.
+- **Scope:** narrative screenplay/documentation only. These new C2-42–C2-50 additions are not runtime-implemented by this work. No tests, build, browser playthrough or Android-device validation is claimed.
+- **Next:** continue selective Chapter Two story integration and meaningful mainline expansion, then audit route accessibility and chronology before dialogue polish. Do not line-polish dialogue yet.
+
+---
+
 ## Current handoff override — 27 December 2026 (Chapter Seven consolidation)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged). Latest narrative commit before this handoff update: `4cb6c490de33153664cda5ca7456924e418ada04`.
