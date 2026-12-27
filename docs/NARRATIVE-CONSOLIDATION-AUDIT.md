@@ -741,3 +741,8 @@ Added a complete P01–P04 screenplay draft explaining why Candy is staying with
 ## Prologue motivation callback verification — 28 December 2026
 
 Verified the new P02 motivation anchor against Chapter One U04/U05 and Chapter Two–Seven scripts. It is acknowledged once at M02 gate through one conditional family response; U04/U05 do not assume or repeat the selected motivation, and Chapters Two–Seven have no dependency on it. The P04/M01 road transition is now non-duplicative. No additional choice, flag or runtime prerequisite is introduced. This remains screenplay-only.
+
+
+## Chapter Two resident-to-resident candidate disposition — 28 December 2026
+
+Reviewed C2-N01 through C2-N05 in the ninth-pass source. C2-N01 duplicates the existing Ananya/Devika wording progression; C2-N02 is not schedule-grounded; C2-N03 is a useful but optional Kiran/Rohan path encounter with no verified shared availability window; C2-N04 is a Week Three follow-up to Kabir's C2-20 model scene; C2-N05 is a small grandparents' household preference without a new mainline consequence. All five remain optional source material and are not promoted into Chapter Two's normal route. This avoids schedule invention, duplicate shared-space discussion and artificial duration inflation.
