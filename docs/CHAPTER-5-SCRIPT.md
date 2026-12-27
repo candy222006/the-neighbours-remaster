@@ -585,6 +585,58 @@ Ajja says he liked that nobody had to stay until the end to prove they cared. Aj
 
 The scene closes with Candy free to spend the day as he chooses. The open afternoon has had a consequence: residents have a clearer sense of what they can offer, what they should not promise, and what can remain ordinary. It has not created a new job, a recurring event or a permanent organiser.
 
+## C5-21 — The first thing they choose not to add
+
+**Window:** Week Seven, Saturday morning, 14 November 2026; main story anchor.  
+**Location:** Town square.  
+**Cast:** Ananya, Meera, Devika and Candy. Deepa's plant boundary and Kiran's maintenance boundary are represented only through earlier conversations or notes if those were established; neither is physically present.  
+**Thread:** The open afternoon produces a decision about restraint, not an ever-growing list of improvements.
+
+The square is being used in the ordinary way again. Ananya has brought a short list of suggestions that came up during the open afternoon. Some are practical. Others would require more time, money or maintenance than the residents currently want to commit.
+
+**ANANYA:** I thought the list would get shorter after we tried it. It got longer.
+
+Devika reads through the suggestions. One proposes adding more furniture. Another suggests a regular schedule for the space. A third asks whether the planting area could be expanded.
+
+Meera says the open afternoon showed that people used the square in different ways. It did not prove that the square needs a permanent programme.
+
+**MEERA:** We should not mistake a good afternoon for a promise to repeat it every week.
+
+Ananya says some people wanted more seating. Others used the open patch precisely because it was not filled with furniture. A few residents came for ten minutes and left. Others stayed longer. The photographs, if any were taken, show moments rather than the reasons people chose to stay or leave.
+
+**DEVIKA:** We have information. We don't have one answer.
+
+If Candy completed the earlier Deepa scene, Ananya can refer to the small number of plants Deepa was willing to share, not a permanent garden. If Candy completed Kiran's maintenance-boundary scene, Devika can refer to the agreed distinction between reporting a concern and promising a repair. Otherwise these points are presented as unresolved notes, not established agreements.
+
+**CHOICE — What should the residents do with the suggestions?**
+
+- **Choose one small, reversible improvement.**  
+  Ananya asks which suggestion can be tested without creating a new duty. Devika says the limit needs to be written plainly. Meera suggests trying the change for a short period and observing whether it helps ordinary use. They select only a change that does not narrow the clear route or require a named person to maintain it. The exact improvement depends on the Chapter Two arrangement and the earlier plant/seating outcomes.
+
+- **Keep the current arrangement and observe it for a while.**  
+  **ANANYA:** We have enough to use the space. We don't need to fill every empty patch.  
+  **DEVIKA:** Then let's write down what we are keeping and what we have deliberately not agreed to.  
+  Meera agrees. The open afternoon has given them enough information to stop adding things for the sake of looking busy.
+
+- **Ask what people actually used most.**  
+  Meera says people spent time sitting, passing through and talking in small groups. None of those uses required the whole square to be occupied at once.  
+  **ANANYA:** Then the arrangement should make those ordinary uses easier, not turn them into an event.  
+  Devika suggests keeping the route clear and leaving the less certain suggestions open rather than forcing a vote.
+
+Ananya removes the suggestion for a permanent rota. Nobody volunteered to manage one, and the open afternoon did not create that obligation. Devika refuses to become the permanent keeper of the notes. She is willing to clarify the wording once; the residents must own the record after that. Meera keeps any photographs she was explicitly permitted to take, but does not present them as a complete record of attendance or opinion.
+
+**ANANYA:** It is strange. We spent weeks deciding what to add, and the useful decision might be what we leave out.
+
+**DEVIKA:** Leaving something out is still a decision if you know why you are doing it.
+
+The residents record the decision in a short note. It distinguishes what they are keeping, what they are trying temporarily if applicable, and what remains undecided. No one is appointed to manage the whole square. The note is not a constitution, a public promise or a permanent schedule.
+
+Candy can ask whether the decision feels final. Ananya says it is clear enough for now, not permanent. Meera says they can learn from ordinary use instead of staging another event to test every idea. Devika says they can revisit a specific concern if one actually appears.
+
+The conversation ends without a group photograph or a declaration that the neighbourhood has solved shared space. Ananya folds the list and takes it home. Meera puts her camera away. Devika leaves the short note with the residents rather than carrying it as her new responsibility.
+
+**Continuity and outcome:** This scene is schedule-aligned for the Saturday-morning square window shared by Ananya, Meera and Devika. Deepa and Kiran are not added to the cast. The decision adapts to the Chapter Two trial outcome and established Chapter Five contributions. It creates no permanent rota, caretaker, committee, repair promise or recurring event. Candy may remember only what he witnessed or was told.
+
 ## C5-18 — A thing Deepa keeps
 **Window:** Week Eight, optional.  
 **Location:** Shetty home.  
