@@ -936,3 +936,13 @@ Phase 1's current half-credit is intentionally provisional: the connected-room c
 - Phase 1: 10/20 points (seven acceptance bullets × half-credit).
 - Phases 2–10: 0 points until their turn in the fixed execution order.
 - Latest #267 candidate at this snapshot: `50a1902ab29f42d1eeb58e6809373ccf87e00953`, 73 commits ahead / 0 behind #256, ten changed files; open/draft. Tests authored but not executed; no build, manual playthrough, Android-device test or merge claimed.
+
+
+### Phase 1 grandparents' resident schedule coverage — 28 Dec 2026
+
+The six-home directory parity check covered the five neighbour homes because they use the dedicated `NEIGHBOUR_HOME_LOCATIONS` mapping. A separate audit found the grandparents' household is scheduled through the shared weekly resident schedule at the `home` location, so it needed its own availability assertion rather than being silently skipped by the neighbour-home registry check. Added coverage that loads the real daily-loop module and checks each canonical grandparent resident (Ajja and Ajji) has at least one `around` period at home during free-roam week two (day indices 7–13).
+
+- Regression commit: `63f9adf27ab2f98b6ac10b4ae74d70b8e4562ec2`.
+- Source-level inspection of the schedule found multiple home/around entries for both residents. The test is authored but not executed; this source check does not claim the Node test suite passed.
+- Latest #267 exact head: `63f9adf27ab2f98b6ac10b4ae74d70b8e4562ec2`; 74 commits ahead / 0 behind #256; ten changed files; open/draft.
+- The deliverable-weighted overall roadmap score remains 15%; adding unexecuted regression coverage does not earn verification credit.
