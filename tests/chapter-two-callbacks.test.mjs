@@ -247,3 +247,39 @@ test('all six C2-13 callbacks stay one-shot through the integrated resolver', as
     assert.equal(event, null, resident + ' callback must not reopen after its completion flag');
   }
 });
+
+
+test('Meera’s alternate C2-13 windows share one completion flag in either visit order', async () => {
+  const callbacks = await loadModuleGraph('src/story/arcs/chapter-two-callbacks.ts');
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const baseFlags = ['met-meera', 'meera-arc-complete'];
+  const windows = [
+    ['SATURDAY', 'EVENING', 'tea', 19],
+    ['SUNDAY', 'MORNING', 'green-path', 20]
+  ];
+
+  for (const [first, second] of [[windows[0], windows[1]], [windows[1], windows[0]]]) {
+    const [firstDay, firstPeriod, firstLocation, firstIndex] = first;
+    const [secondDay, secondPeriod, secondLocation, secondIndex] = second;
+    const firstPeople = world.peopleAt(firstDay, firstPeriod, firstLocation, baseFlags, firstIndex);
+    assert.ok(firstPeople.some(person => person.id === 'meera' && person.status === 'around'));
+
+    const firstEvent = arcs.getCharacterArcEvent(
+      firstDay, firstPeriod, firstLocation, baseFlags, relationships, 3
+    );
+    assert.equal(firstEvent?.id, 'c2-13-meera');
+    assert.equal(firstEvent?.completeFlag, 'c2-13-meera-complete');
+
+    const completedFlags = [...baseFlags, firstEvent.completeFlag];
+    const secondPeople = world.peopleAt(secondDay, secondPeriod, secondLocation, completedFlags, secondIndex);
+    assert.ok(secondPeople.some(person => person.id === 'meera' && person.status === 'around'));
+
+    assert.equal(callbacks.getChapterTwoCallbackEvent(
+      secondDay, secondPeriod, secondLocation, completedFlags, 3
+    ), null);
+    assert.equal(arcs.getCharacterArcEvent(
+      secondDay, secondPeriod, secondLocation, completedFlags, relationships, 3
+    ), null);
+  }
+});
