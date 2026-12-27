@@ -1577,6 +1577,10 @@ function hasActiveSaveSlot(): boolean {
   }
 }
 
+function updateSettingsSlotNote(): void {
+  $('#settings-slot-note').textContent = 'ACTIVE SAVE · ' + activeSlotId.toUpperCase();
+}
+
 function renderDeveloperCheats(): void {
   const characterSelect = $('#cheat-character') as HTMLSelectElement;
   if (!characterSelect.options.length) {
@@ -1587,7 +1591,7 @@ function renderDeveloperCheats(): void {
       characterSelect.append(option);
     }
   }
-  $('#settings-slot-note').textContent = 'ACTIVE SAVE · ' + activeSlotId.toUpperCase();
+  updateSettingsSlotNote();
   $('#settings-cheat-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
   const canEditSave = hasActiveSaveSlot();
   $('#cheat-money-apply').toggleAttribute('disabled', !canEditSave);
@@ -3818,7 +3822,7 @@ $('#menu-journal-button').addEventListener('click', () => {
   $('#menu-modal').hidden = true;
   openJournal();
 });
-$('#title-settings-button').addEventListener('click', () => { $('#settings-modal').hidden = false; });
+$('#title-settings-button').addEventListener('click', () => { updateSettingsSlotNote(); $('#settings-modal').hidden = false; });
 $('#credits-button').addEventListener('click', () => { $('#credits-modal').hidden = false; });
 $('#menu-button').addEventListener('click', () => {
   if (!$('#dialogue-wrap').hidden || !$('#daily-life-screen').hidden) {
@@ -3828,7 +3832,7 @@ $('#menu-button').addEventListener('click', () => {
 });
 $('#resume-button').addEventListener('click', () => { $('#menu-modal').hidden = true; });
 $('#menu-save-button').addEventListener('click', () => save());
-$('#menu-settings-button').addEventListener('click', () => { $('#menu-modal').hidden = true; $('#settings-modal').hidden = false; });
+$('#menu-settings-button').addEventListener('click', () => { $('#menu-modal').hidden = true; updateSettingsSlotNote(); $('#settings-modal').hidden = false; });
 $('#return-title-button').addEventListener('click', () => {
   save(true);
   $('#menu-modal').hidden = true;
