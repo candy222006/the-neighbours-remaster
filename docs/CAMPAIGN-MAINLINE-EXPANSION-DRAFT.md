@@ -540,3 +540,85 @@ Candy can say he would like to stay, say he has somewhere else to be, or suggest
 Rohan finishes his drink. Candy leaves when he is ready, or stays a little longer. The scene makes the friendship feel durable because it can survive an ordinary no, not because the player has promised to be available.
 
 **Continuity requirements:** Do not set a permanent recurring meeting, relationship gate or attendance flag. The invitation is a single ordinary interaction.
+
+
+---
+
+## Further mainline dialogue expansions
+
+### C2-M01 — The resident who uses the square differently
+
+A resident who did not take part in the earlier discussion passes through while the group is still looking at the arrangement. They do not stop for a formal conversation, but they mention that the bench is easier to reach now and that the path feels narrower when someone is standing beside it.
+
+Ananya listens rather than explaining the design. She asks which part feels narrow. The resident points to the turn near the entrance, then continues on their way.
+
+**ANANYA:** That is useful. I was looking at the space from the bench. I should have checked it from the entrance.
+
+Devika says that the comment does not invalidate the decision. It adds a perspective the group did not have. Meera says she can take another photograph from that direction, but only of the empty space after people have moved through.
+
+Candy can ask whether the arrangement should change immediately, suggest waiting for another observation, or ask Ananya what she has learned.
+
+- **Change the position now.**  
+  Ananya shifts the bench a little, then steps back. The route is clearer, though the shade is not as even. She says she will check it again at a busier time before treating the change as settled.
+
+- **Wait for another observation.**  
+  Devika writes down the location and the concern. She makes clear that waiting is not ignoring it; the residents want to know whether the same problem appears again.
+
+- **Ask what Ananya has learned.**  
+  **ANANYA:** That a drawing can make the space look clear from one direction and still hide a problem from another. I need to keep asking where the person is standing.
+
+Kiran adds that a layout concern is not automatically a repair issue. If the paving itself is uneven, that needs a separate inspection. The group keeps the distinction clear.
+
+**KIRAN:** Moving the bench is something the residents can decide. Repairing the surface is not something we should guess at.
+
+The scene closes with the arrangement still usable and the new observation recorded. The decision remains open to adjustment without becoming unstable or requiring a permanent manager.
+
+### C3-M01 — The reader's question is not an instruction
+
+Meera receives a second note from the person who read her sequence. They ask whether the quiet photograph near the end is meant to represent a particular place or a general feeling. Meera is tempted to add a longer caption, but she stops before typing.
+
+**MEERA:** If I explain everything, the sequence becomes a set of answers. I want it to remain a set of photographs.
+
+She asks Candy to read the caption without seeing the image first. The sentence gives a location and a time of day, but it does not explain why the image matters. Candy can say it feels incomplete, say it leaves room for the photograph, or ask whether the reader needs more context.
+
+- **Say it feels incomplete.**  
+  Meera asks what information is missing. If Candy can identify a concrete detail, she considers adding it. If the answer is only that the caption should explain more, she leaves the wording unchanged.
+
+- **Say it leaves room for the photograph.**  
+  **MEERA:** That's what I want. The caption should give the reader a place to stand, not tell them where to look.
+
+- **Ask whether the reader needs more context.**  
+  **MEERA:** Maybe. I can add one detail about the sequence before this image. I don't need to explain the whole afternoon.
+
+She writes a second version, then compares the two. The first is more open; the second is easier to understand. She chooses the second because it gives enough context without telling the reader what to feel.
+
+**MEERA:** A caption can be clear without being complete. The photograph still has work to do.
+
+She sends the revised wording and keeps the longer note in her notebook. The project moves forward because she has made a decision, not because the feedback has settled every question. She does not hand the choice to Candy.
+
+### C4-M01 — Amma asks what Nandini wants to do with the feedback
+
+After Nandini has explained the project, Amma asks whether she wants feedback from the family or simply wanted them to understand what she has been working on.
+
+Nandini pauses. She says she wanted both, but not at the same time. She wanted to explain the project first, without having to defend every unfinished part.
+
+**AMMA:** That makes sense. I can understand what you're doing before I start asking what you should change.
+
+Nandini says one of the questions Amma asked earlier helped her notice a gap in the explanation. She has already written down the change. She does not need Amma to review the entire project.
+
+Candy can ask whether Nandini wants to show the revised paragraph, ask whether she is ready for outside feedback, or say that she can decide later.
+
+- **Offer to read the revised paragraph.**  
+  Nandini accepts, but asks Candy to read it once without stopping at every sentence. She wants to know whether the main idea comes through before she begins line editing again.
+
+- **Ask whether she is ready for outside feedback.**  
+  **NANDINI:** I think so. I want someone who doesn't know the background to read it. If they understand the point, I can work on the details next.
+
+- **Say she can decide later.**  
+  **NANDINI:** Yes. I don't have to turn every good conversation into another task.
+
+Amma says she is proud that Nandini has found a way to explain the work in her own words. Nandini accepts the warmth without turning it into a promise to finish by a particular date.
+
+**NANDINI:** I'll send it when I'm ready. I want the next version to be mine before it becomes everybody's opinion.
+
+The family moves on to another subject. Nandini has gained clarity and support, but the project remains hers to complete.
