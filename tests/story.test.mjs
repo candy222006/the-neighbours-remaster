@@ -1930,3 +1930,35 @@ test('Week One story transitions never move backwards in the calendar', () => {
     }
   }
 });
+
+
+test('Week One keeps Candy's family present through ordinary daily contact', () => {
+  const touchpoints = [
+    ['day-end', 'MONDAY', /family group/, /Amma/, /Nandini/],
+    ['tuesday-homecoming', 'TUESDAY', /voice note/, /Amma/, /Nandini/],
+    ['wednesday-homecoming', 'WEDNESDAY', /design-course flyer/, /Nandini/],
+    ['thursday-homecoming', 'THURSDAY', /family group/, /Arjun/, /Appa/],
+    ['friday-end', 'FRIDAY', /family group/, /Amma/],
+    ['saturday-end', 'SATURDAY', /First course session survived/, /Nandini/],
+    ['sunday-morning', 'SUNDAY', /photograph from home/, /Amma/, /Nandini/]
+  ];
+
+  for (const [id, day, ...patterns] of touchpoints) {
+    assert.equal(story[id].day, day, id + ' must remain on its authored day');
+    for (const pattern of patterns) {
+      assert.match(story[id].text, pattern, id + ' should include its family check-in');
+    }
+  }
+
+  // These are ambient story details, not mandatory calls or new relationship gates.
+  assert.deepEqual(story['day-end'].next, 'tuesday-breakfast');
+  assert.deepEqual(story['tuesday-homecoming'].choices.map(choice => choice.next), [
+    'tuesday-homecoming-kitchen',
+    'tuesday-homecoming-veranda'
+  ]);
+  assert.deepEqual(story['sunday-morning'].choices.map(choice => choice.next), [
+    'sunday-family',
+    'sunday-solo',
+    'sunday-home'
+  ]);
+});
