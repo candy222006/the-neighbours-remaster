@@ -161,11 +161,19 @@ Keep one progression from two memories to a shared decision, the outing itself a
 ### Consolidation and pacing
 Choose a small number of distinct closing scenes. Avoid repeating the same emotional function through several versions of a quiet afternoon, a declined invitation or a conversation that does not need a conclusion. The mainline candidate `C7-M01` can expand C7-18 if useful; it should not create another mandatory finale.
 
-## Current mandatory-route estimate — corrected scene-boundary pass
+## Current mandatory-route estimate — expanded mainline pass
 
-A stateful scene-body count gives approximately **12,530 words** using Chapter One's shortest declared path, or **20,038 words** using its longest declared path. Chapter Two contributes approximately 1,446 words from C2-01, C2-12 and C2-14; C2-02–C2-11 and C2-13 are optional arcs/callbacks. Chapters Three–Seven contribute approximately 5,669 words from their currently designated main-story scenes. These figures include stage directions and all choice branches inside mandatory scenes, so they overstate what one player can read on a single route.
+A stateful scene-body count gives approximately **27,178 words** using Chapter One's shortest declared path, or **34,686 words** using its longest declared path. Chapter Two contributes approximately 1,446 words from C2-01, C2-12 and C2-14; the other character arcs and callbacks remain optional. Chapters Three–Seven currently contribute approximately 20,317 words from their designated main-story scenes:
 
-At 240 words per minute, this is roughly 52–84 minutes of scene-body text, not eight hours. The aggregate first-draft benchmark is met at approximately **118,261 story-body words**, but the normal-route target remains far from met. A route-length plan must promote or create meaningful central progression across Chapters Two–Seven while keeping optional discoveries optional and avoiding repetitive padding. Exact route word counts remain provisional until scenes have runtime schedules and branch eligibility.
+- Chapter Three: 6,397 words / 13 main-story anchors.
+- Chapter Four: 5,605 words / 13 main-story anchors.
+- Chapter Five: 2,815 words / 8 main-story anchors.
+- Chapter Six: 3,110 words / 8 main-story anchors.
+- Chapter Seven: 2,390 words / 4 main-story anchors.
+
+At 240 words per minute, the estimated mainline is approximately **113–145 minutes**. This remains an upper estimate because mandatory scene counts include stage directions and mutually exclusive choice branches. It is not a verified playtime result.
+
+The eight-hour normal-route target remains unmet. The next pass must add substantial, distinct mainline progression rather than simply relabel optional scenes or use filler. The route needs a stronger authored middle and more developed character arcs, while optional discoveries remain optional.
 
 ## Cross-chapter acceptance gates
 
