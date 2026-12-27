@@ -294,16 +294,21 @@ test('home actions return authored responses, persistent memory flags and invita
 });
 
 
-test('valid neighbour-home invitations survive the general 500-flag save cap', () => {
+test('authored neighbour-home state and current-day action limits survive the general 500-flag save cap', () => {
   const capped = Array.from({ length: 500 }, (_, index) => 'older-flag:' + index);
-  const raw = [...capped, 'home-invited:ananya-home', 'home-invited:nayak-home', 'home-invited:unknown-home'];
-  const retained = visits.retainNeighbourHomeInvitationFlags(raw, raw.slice(0, 500));
-  assert.equal(retained.length, 502);
+  const raw = [...capped, 'home-invited:ananya-home', 'home-invited:nayak-home', 'home-invited:unknown-home', 'visited-neighbour-home:ananya-home', 'home-memory:ananya-home:door-answered', 'neighbour-home-action:4:ananya-home:front-veranda:veranda-plants:look', 'neighbour-home-action:3:ananya-home:front-veranda:veranda-plants:look', 'neighbour-home-action:4:unknown-home:front-veranda:veranda-plants:look'];
+  const retained = visits.retainNeighbourHomeCriticalFlags(raw, raw.slice(0, 500), 4);
+  assert.equal(retained.length, 505);
   assert.ok(retained.includes('older-flag:0'));
   assert.ok(retained.includes('older-flag:499'));
   assert.ok(retained.includes('home-invited:ananya-home'));
   assert.ok(retained.includes('home-invited:nayak-home'));
   assert.ok(!retained.includes('home-invited:unknown-home'));
+  assert.ok(retained.includes('visited-neighbour-home:ananya-home'));
+  assert.ok(retained.includes('home-memory:ananya-home:door-answered'));
+  assert.ok(retained.includes('neighbour-home-action:4:ananya-home:front-veranda:veranda-plants:look'));
+  assert.ok(!retained.includes('neighbour-home-action:3:ananya-home:front-veranda:veranda-plants:look'));
+  assert.ok(!retained.includes('neighbour-home-action:4:unknown-home:front-veranda:veranda-plants:look'));
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot(
     JSON.stringify({ homeId: 'ananya-home', roomId: 'kitchen', dayIndex: 4, visitNumber: 1, completedActions: [] }),
     4,
