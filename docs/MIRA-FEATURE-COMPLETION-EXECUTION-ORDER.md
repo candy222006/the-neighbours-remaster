@@ -718,3 +718,10 @@ A further pass checked the interaction between resident schedules and an already
 Also corrected an invalid restore-test fixture discovered during review: Ananya's study is family-only and not directly connected to the arrival room; the invitation-only test now traverses the actual doorway chain into her invitation-access kitchen and verifies restore fails without the invitation and succeeds with it. This fixes the test setup, not the access policy.
 
 Latest #267 head: `b93dd5d9efbeaebc92eb729427ad8f141e2b3f7a` (24 commits ahead/0 behind #256, six files, draft/open/mergeable according to GitHub). No Avi review, CI run, local test/build, manual playthrough, Android-device test or merge claimed.
+
+
+### Phase 1 household schedule coverage — 27 Dec 2026
+
+Added an integration-level regression test that reads the actual home-to-location/resident mapping and checks it against the daily schedule. It verifies all five authored neighbour homes map to real home definitions and each has at least one period in the free-roam week (week two, day indices 7–13) when one of its mapped residents is actually `around`, with progression gates supplied where required. This guards against a home becoming permanently unvisitable because a location, resident ID, or prerequisite flag drifts out of sync.
+
+Latest #267 exact head: `a2396b0e8c0d499c02bb3ebe6a4df71ddde489e0` (27 commits ahead/0 behind #256, seven files, open/draft/mergeable). New schedule test and resident-action guard are committed; tests are authored but not executed. No Avi review, CI run, local build, manual playthrough, Android-device test or merge claimed.
