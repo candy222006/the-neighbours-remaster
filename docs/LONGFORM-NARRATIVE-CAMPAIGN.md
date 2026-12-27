@@ -186,9 +186,13 @@ The existing five-stage optional call arcs across Weeks Two–Six remain the fou
 
 ### Chapter Two ending
 
-The chapter closes with a small shared moment at the residential corner or another already-established place. It should not be a grand festival or a declaration that Candy belongs to everyone. Several residents may be present for different reasons. Some leave early. One person has to answer a call. A child interrupts a conversation. Candy can stay, help for a few minutes, or head home.
+The shared-space thread reaches its authored payoff through the opening conversation, the reversible trial, the post-trial observations and the outcome-aware date-boundary close. It does not need a second full-cast gathering.
 
-The emotional payoff is recognition: the neighbourhood now has a few details that Candy understands because he has paid attention.
+The final in-world evening is C2-32 at the grandparents' veranda. Candy sees Ajja and Ajji disagree comfortably about an ordinary household detail, and the conversation turns to the difference between a short childhood visit and having enough time to share unplanned hours. The square can be quiet when Candy passes it; the neighbourhood does not need to stage a crowd to prove that the trial mattered.
+
+C2-14 then closes the chapter after Sunday 28 June through first-person reflection and the journal transition. It must use only what Candy actually saw or heard. If he missed the opening or trial, the close acknowledges that the neighbourhood carried on without him rather than inventing attendance or consensus.
+
+This ending keeps the campaign's emotional payoff modest and earned: Candy recognises more of the routines around him, while the residents continue making their own decisions. There is no grand festival, forced farewell, full-cast roll call or declaration that Candy belongs to everyone.
 
 ## 5. Extended screenplay material — first-draft expansion
 
