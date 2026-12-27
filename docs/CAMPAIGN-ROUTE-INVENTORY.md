@@ -164,3 +164,10 @@ Current selected-branch route-text estimates: **39,263 shortest / 39,636 represe
 C2-60 gained 222 words for Isha's own visual-design tests at thumbnail and doorway scale. Its second implied question to Candy was removed, leaving the one declared major choice and Isha's own final decision intact.
 
 Current selected-branch route-text estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 45 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,557 words**. The shortest estimate remains 32,737 words below the 72,000-word minimum. These are screenplay estimates, not measured playtime.
+
+
+## Latest Chapter Two count override — 28 December 2026
+
+After the latest story expansions, the corrected full-attendance parser returns **40,045 shortest / 40,229 representative / 40,301 longest words** across all 39 designated mainline units (approximately **2 h 47 min / 2 h 48 min / 2 h 48 min** at 240 wpm). This assumes all mainline scenes are visited, both C2-28 periods are attended, one option is selected at each of seven major choices, one matching conditional callback is used, and the full authored cast is available at C2-01/C2-12. It excludes writer-only variations, first-meeting recovery alternatives, author/continuity notes, optional C2-04/C2-13/C2-41 and integrated legacy source sections. It is not a mandatory/typical route or measured playtime.
+
+This supersedes the 38,576 / 38,760 / 38,832 estimate. The 5–6-hour content target remains unmet by approximately **31,955–46,099 words**. Latest expansions: C2-19, C2-26, C2-45, C2-48, C2-51, C2-57, C2-59, C2-60 and C2-61. Next, deepen Devika's work-boundary arc (C2-53) and Deepa's plant/routine arc (C2-42) only where a distinct personal consequence can be added; do not pad scenes or repeat the square debate.
