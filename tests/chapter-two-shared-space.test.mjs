@@ -11,6 +11,29 @@ async function loadModule(path) {
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
 
+
+async function loadModuleGraph(path, cache = new Map()) {
+  async function compile(moduleUrl) {
+    if (cache.has(moduleUrl.href)) return cache.get(moduleUrl.href);
+    const pending = (async () => {
+      const source = await readFile(moduleUrl, 'utf8');
+      let javascript = ts.transpileModule(source, {
+        compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+      }).outputText;
+      const imports = [...javascript.matchAll(/from\s+(['"])(\.[^'"]+)\1/g)];
+      for (const match of imports) {
+        const childUrl = new URL(match[2].endsWith('.ts') ? match[2] : match[2] + '.ts', moduleUrl);
+        const childDataUrl = await compile(childUrl);
+        javascript = javascript.replace(match[0], 'from ' + JSON.stringify(childDataUrl));
+      }
+      return 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+    })();
+    cache.set(moduleUrl.href, pending);
+    return pending;
+  }
+  return import(await compile(new URL('../' + path, import.meta.url)));
+}
+
 const keys = [
   'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
   'kiran-shetty', 'deepa-shetty', 'rohan-nayak', 'tara-nayak',
@@ -246,4 +269,51 @@ test('Chapter Two closure does not suppress longer-form resident arcs that remai
     ['met-rohan', 'chapter-two-complete'], 4
   );
   assert.equal(rohan?.id, 'c2-rohan-game-night');
+});
+
+
+test('each single-resident shared-space lead is actually scheduled and around for both stages', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const world = await loadModule('src/world/daily-loop.ts');
+  const cases = [
+    { flags: ['met-ananya'], resident: 'ananya' },
+    { flags: ['met-meera'], resident: 'meera' },
+    { flags: ['met-devika'], resident: 'devika' }
+  ];
+
+  for (const { flags, resident } of cases) {
+    const opening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, 2);
+    assert.equal(opening?.character, resident, resident + ' opening lead');
+    const openingPresence = world.peopleAt('SATURDAY', 'AFTERNOON', 'square', flags, 12);
+    assert.ok(openingPresence.some(person => person.id === resident && person.status === 'around'), resident + ' opening presence');
+
+    const trialFlags = [...flags, 'c2-shared-space-1-complete'];
+    const trial = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', trialFlags, 3);
+    assert.equal(trial?.character, resident, resident + ' trial lead');
+    const trialPresence = world.peopleAt('SATURDAY', 'AFTERNOON', 'square', trialFlags, 19);
+    assert.ok(trialPresence.some(person => person.id === resident && person.status === 'around'), resident + ' trial presence');
+  }
+});
+
+
+test('the integrated resolver exposes each single-resident shared-space lead after earlier arcs', async () => {
+  const arcs = await loadModuleGraph('src/story/arcs/index.ts');
+  const cases = [
+    { flags: ['met-ananya'], resident: 'ananya' },
+    { flags: ['met-meera'], resident: 'meera' },
+    { flags: ['met-devika'], resident: 'devika' }
+  ];
+
+  for (const { flags, resident } of cases) {
+    const opening = arcs.getCharacterArcEvent('SATURDAY', 'AFTERNOON', 'square', flags, relationships, 2);
+    assert.equal(opening?.id, 'c2-shared-space-opening', resident + ' opening');
+    assert.equal(opening?.character, resident, resident + ' opening lead');
+
+    const trial = arcs.getCharacterArcEvent(
+      'SATURDAY', 'AFTERNOON', 'square',
+      [...flags, 'c2-shared-space-1-complete'], relationships, 3
+    );
+    assert.equal(trial?.id, 'c2-shared-space-trial', resident + ' trial');
+    assert.equal(trial?.character, resident, resident + ' trial lead');
+  }
 });
