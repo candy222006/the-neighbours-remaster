@@ -9,7 +9,7 @@ All scenes use established characters and locations. Exact availability and reso
 
 ---
 
-## C6-T01 — The photograph Ajji keeps
+## C6-U01 — The photograph Ajji keeps
 
 **Window:** Early December; optional.  
 **Location:** Grandparents' home, living room.  
@@ -61,7 +61,7 @@ The scene ends without turning the photograph into a grand family-history reveal
 
 ---
 
-## C6-T02 — A page that can wait until morning
+## C6-U02 — A page that can wait until morning
 
 **Window:** Mid-December; optional.  
 **Location:** Devika's home.  
@@ -110,7 +110,7 @@ She does not say this as a victory. She simply turns the page. If Candy stays, t
 
 ---
 
-## C6-T03 — The version that sounds like Tara
+## C6-U03 — The version that sounds like Tara
 
 **Window:** Late December; optional.  
 **Location:** Nayak home.  
@@ -155,7 +155,7 @@ If Candy stays, he can listen again when they compare the versions later. If he 
 
 ---
 
-## C6-T04 — Kiran leaves the repair unfinished
+## C6-U04 — Kiran leaves the repair unfinished
 
 **Window:** Early January; optional.  
 **Location:** Shetty home, veranda.  
@@ -199,7 +199,7 @@ Kiran laughs and carries the cups inside. The repair remains unfinished because 
 
 ---
 
-## C6-T05 — Kabir changes the rules halfway through
+## C6-U05 — Kabir changes the rules halfway through
 
 **Window:** January; optional.  
 **Location:** Shetty home, living area.  
@@ -242,7 +242,7 @@ Kabir looks pleased, but quickly returns to rearranging the pieces. The next ver
 
 ---
 
-## C6-T06 — The walk that ends at home
+## C6-U06 — The walk that ends at home
 
 **Window:** Late January; optional.  
 **Location:** Green walking path.  
