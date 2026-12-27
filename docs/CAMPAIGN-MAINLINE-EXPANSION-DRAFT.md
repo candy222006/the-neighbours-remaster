@@ -379,3 +379,164 @@ Ajja returns to his newspaper. Candy is free to make a plan later, or not. If Aj
 The moment is deliberately modest. Candy's life does not need a career declaration, romantic resolution, family ultimatum or move-out decision to feel as though it has moved. He has learned the neighbourhood, made connections and found that an afternoon can belong to him without being empty.
 
 **Continuity requirements:** This scene must not assert a specific activity or relationship progression that the player has not chosen. It is a closing reflection, not a permanent schedule or a new objective.
+
+
+---
+
+## C3-M03 — The rehearsal has to survive a different room
+
+**Campaign window:** Chapter Three, after the group has tried Tara's revised transition.  
+**Location:** Nayak home.  
+**Cast:** Tara, Rohan, Candy.
+
+Tara has brought the rehearsal recording to Rohan. She wants to hear it once without stopping to explain what she intended. Rohan listens, then asks whether the next section is supposed to begin immediately after the pause.
+
+**TARA:** It is supposed to feel immediate. Not rushed.
+
+Rohan says the recording makes the pause sound longer than it felt during rehearsal. Tara listens again. She notices that the recording has captured the room noise and the movement between takes. The group may have followed the transition more naturally than the recording suggests.
+
+Candy can ask whether the recording is the best way to judge it, suggest another rehearsal, or ask what Tara wants to change.
+
+- **Ask whether the recording reflects the room.**  
+  **TARA:** Not completely. It catches the sound, not the way the others watched each other for the cue.
+
+- **Suggest trying the transition once without stopping.**  
+  They listen to the full section. The pause works, but one entry is still late. Tara marks that bar and leaves the rest alone.
+
+- **Ask what she wants to change.**  
+  **TARA:** One cue. I don't want to rewrite the whole arrangement because one person missed the entry.
+
+Rohan says he had assumed the pause was the problem. Tara explains that the cue comes before it. They replay that section and agree that the instruction needs to be clearer, not the music faster.
+
+**ROHAN:** So the thing I noticed wasn't the thing that needed fixing.
+
+**TARA:** It helped me find the question. That's useful.
+
+She sends the group one short note with the revised cue and a reference recording. She does not apologise for changing the arrangement, and she does not blame the others for misunderstanding it. The scene advances the rehearsal from a general disagreement to a specific, testable adjustment.
+
+---
+
+## C4-M03 — The last evening does not belong to one person
+
+**Campaign window:** Chapter Four, during the final days of the family visit.  
+**Location:** Grandparents' home.  
+**Cast:** Lakshmi, Nandini, Saraswathi, Srinivasa, Candy; include only those present.
+
+The family has been discussing what to do on the last evening before the visit changes shape. Ajji would like everyone to have dinner together. Nandini has a commitment later, and Amma has already said she may need to leave earlier.
+
+Nobody is upset. They are trying to find a plan that does not make one person's schedule the centre of the whole house.
+
+**AJJI:** We can eat earlier.
+
+**NANDINI:** I can come down for a little while. I don't want everyone waiting for me.
+
+Amma says she would enjoy a meal together, but she does not want Nandini to cancel something she has already arranged. Ajja suggests that they eat in two stages if necessary. Ajji says that sounds less like a family dinner and more like people taking turns.
+
+Candy can ask whether they should keep the meal simple, suggest that Nandini join later, or say that everyone can eat when ready.
+
+- **Keep the meal simple and early.**  
+  **AMMA:** That works for me. We can sit together without making it a long evening.
+
+- **Let Nandini join later if she can.**  
+  **NANDINI:** That is easier. I can come back for tea if the timing works.
+
+- **Let everyone eat when ready.**  
+  **AJJA:** We have a kitchen, not a train timetable.  
+  Ajji gives him a look, then smiles.
+
+They settle on an early meal, with no expectation that everyone must remain at the table until the same time. Nandini joins for the part she can, and Amma leaves when she needs to. Ajji saves a portion without making it a symbol of anyone's absence.
+
+The evening is warm because the family makes room for each other, not because everyone follows one plan. It closes the visit's family thread without turning departure into a test of loyalty.
+
+---
+
+## C5-M03 — The suggestion that nobody takes
+
+**Campaign window:** Chapter Five, after the open afternoon.  
+**Location:** Town square.  
+**Cast:** Deepa, Kavitha, Devika, Candy; only if independently present.
+
+Deepa and Kavitha are looking at the list of suggestions residents made after the open afternoon. One suggestion is to add a fixed time when someone is always present to answer questions. Kavitha thinks that would make the square feel more welcoming. Deepa says it would quietly turn the space into someone's duty.
+
+**KAVITHA:** People are more comfortable when they know someone is there.
+
+**DEEPA:** They are also more comfortable when they know they can come and go without being expected to help.
+
+Devika listens before speaking. She says the suggestion contains two different needs: people want to know where to ask a question, and they want the space to feel welcoming. A fixed duty roster is only one possible response, and it may be the wrong one.
+
+Candy can ask what the residents actually need, suggest a sign with basic information, or say that the square should remain informal.
+
+- **Ask what people need when they have a question.**  
+  **DEEPA:** A clear place to find information. Not necessarily a person waiting there.
+
+- **Suggest a simple notice instead of a fixed duty.**  
+  **DEVIKA:** That could work if it says who to contact for a specific issue and does not imply that one resident is responsible for everything.
+
+- **Keep the square informal.**  
+  **KAVITHA:** I still want people to feel welcome.  
+  **DEEPA:** They can. We just don't have to turn welcome into a shift.
+
+Kavitha considers the alternatives. She says she had imagined a friendly face at the square, not a permanent role. Devika suggests that residents can be present when they happen to be there, without promising to staff the space.
+
+They remove the fixed-duty suggestion from the list and keep the question open. Nobody has lost an argument; the residents have separated the need from the first solution that came to mind.
+
+---
+
+## C6-M02 — The route is not the memory
+
+**Campaign window:** Chapter Six, after the grandparents' outing.  
+**Location:** Grandparents' home.  
+**Cast:** Srinivasa, Saraswathi, Candy.
+
+Ajja has put the map away. Ajji is returning a small bag to its usual place. Candy asks whether they enjoyed the outing.
+
+Ajja says yes, though the route was different. Ajji says that was the part she liked. The old route had become so familiar that they spent more time remembering how it used to feel than noticing what the day was like now.
+
+**AJJA:** I still liked the old road.
+
+**AJJI:** So did I. I just didn't need to walk every part of it today.
+
+They talk about the small things they noticed: the change in the light, the quieter stretch near the turn, the place where they stopped to sit. Ajja says he would like to try the longer route another day, but not necessarily as the same outing.
+
+Candy can ask whether they want to go again, ask what they would change next time, or say that it is good they found a route that suited both.
+
+- **Ask whether they want to go again.**  
+  **AJJI:** Yes. When we feel like it.  
+  **AJJA:** We can choose the day instead of choosing a date first.
+
+- **Ask what they would change next time.**  
+  **AJJA:** Nothing needs changing yet. I would like to see whether the longer route is comfortable on another day.
+
+- **Say it is good they found something that suited both.**  
+  **AJJI:** We didn't agree on every part. We agreed on enough to enjoy it.
+
+Ajja says that is usually how a good plan works. Ajji says it is also how a good walk works. They do not announce a new annual tradition or promise to repeat the exact route. The memory belongs to them because they were there together, not because the path stayed the same.
+
+---
+
+## C7-M02 — A familiar invitation, answered honestly
+
+**Campaign window:** Chapter Seven, near the campaign close.  
+**Location:** Corner Café.  
+**Cast:** Rohan, Candy.
+
+Rohan asks whether Candy wants to sit for a while. He has no event to organise and no plan that needs Candy's attendance. He has simply finished something nearby and thought they could talk.
+
+They discuss the neighbourhood as it has become familiar: which places Candy returns to, which conversations surprised him, and which parts of the town still feel new. Rohan says he used to think every invitation needed a plan attached. Now he is more comfortable asking whether someone wants company and letting the answer be enough.
+
+Candy can say he would like to stay, say he has somewhere else to be, or suggest meeting another day.
+
+- **Stay for a while.**  
+  **ROHAN:** Good. We can talk about something completely unimportant.  
+  They do. The conversation wanders without needing to arrive at a conclusion.
+
+- **Say you have somewhere else to be.**  
+  **ROHAN:** All right. Have a good afternoon.  
+  He does not ask for an explanation or treat the answer as a rejection.
+
+- **Suggest another day.**  
+  **ROHAN:** Sure. Ask me when you know. I might have plans, but we can work it out.
+
+Rohan finishes his drink. Candy leaves when he is ready, or stays a little longer. The scene makes the friendship feel durable because it can survive an ordinary no, not because the player has promised to be available.
+
+**Continuity requirements:** Do not set a permanent recurring meeting, relationship gate or attendance flag. The invitation is a single ordinary interaction.
