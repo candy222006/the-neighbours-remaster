@@ -796,3 +796,13 @@ A further save/load audit found that a valid neighbour-home invitation could be 
 - Regression commits: f1ee36998c45083d2edd9d13c85ac05fe4184037 (unit coverage for valid/unknown invitations and invitation-only room restore) and 726a2b3734bd35c057269b7d2c00ea9e98fe39a5 (restore-path source assertion).
 - Latest #267 exact head: 726a2b3734bd35c057269b7d2c00ea9e98fe39a5; 49 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable.
 - Source inspection confirms the save loader passes the original sanitized flags through the narrow invitation-retention helper before migration and derives restored room access from state.flags. Regression tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed. Avi remains the merge decision-maker; no review/approval has been requested while she rests.
+
+
+### Phase 1 save-cap follow-up — preserve household memories and current-day action limits — 27 Dec 2026
+
+A follow-up review of the same bounded-flags edge case found that preserving invitations alone was not enough: current-day neighbour-home action flags could also fall beyond the first 500 retained flags, allowing an already-used daily action to become available again after reload. Expanded the narrow retention helper to preserve only registry-authored household state: valid invitation flags, first-visit flags, authored hotspot memory flags, and valid action keys for the restored in-game day. It rejects unknown homes, unknown action keys and action flags from other days. The existing first-500 ordering/cap for unrelated flags is unchanged.
+
+- Runtime commits: a2960d8e8427a830ff35211c7ed916c4a5a679d8 (registry-validated critical-flag helper) and 04754c12ce5086d279e7ecfd626d3b853647dc1b (day-aware save-restore integration).
+- Regression commits: 7987e3c443eafc79ba0a34931fe3b098ea5a7c70 (valid/invalid invitation, authored memory and current-day action-key coverage), 9153c6be8f00cadbea6c21a920768b518f973160 (initial source assertion) and 11bc61695331426657b6ace26aa7647767765b19 (corrected assertion escaping).
+- Latest #267 exact head: 11bc61695331426657b6ace26aa764776b5b19; 55 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable.
+- Source inspection confirms restore supplies the normalized world day to the helper and derives invitation access from the resulting state.flags. Tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
