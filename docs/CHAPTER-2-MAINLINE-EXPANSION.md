@@ -9,7 +9,7 @@
 
 At the agreed reading benchmark of 240 words per minute, 5–6 hours means **72,000–86,400 player-facing authored words on a normal route**. This is a route target, not an aggregate-document target. Stage directions, mutually exclusive branches, optional scenes and free-roam do not count toward it.
 
-The expansion currently has twenty-five standalone mainline scene candidates (C2-15–C2-39) plus the three existing anchors C2-01, C2-12 and C2-14 across the fourteen-day chapter. C2-40 is no longer a separate scene; its route-accurate closing material is an integration note for C2-14. With three existing anchors and seventeen schedule-aware new scene units, the route would need to average roughly 3,600 player-facing words per encounter to reach the minimum target. The current drafts are short structural screenplay passes, not finished scene-length writing. Expand them through distinct character interactions, evolving consequences and real choices—not by repeating the same bench discussion. Each encounter must move a different part of the residents' understanding, a character's independent arc, or the player's knowledge of the town.
+The expansion began with twenty-five provisional scene candidates, but schedule and continuity review has consolidated the current map to **16 standalone mainline scene units** (C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37) plus the three existing anchors C2-01, C2-12 and C2-14. C2-18 is integrated into C2-22; C2-27, C2-30, C2-31, C2-33, C2-34, C2-35, C2-38 and C2-39 are integrated into other units; C2-40 is an integration note for C2-14. The 16 current standalone sections contain approximately **19,253 screenplay words** by mechanical count. With three existing anchors and sixteen new scene units, the route would still need to average roughly 3,800 player-facing words per encounter to reach the minimum target. These drafts are still shorter than finished scene-length writing. Expand them through distinct character interactions, evolving consequences and real choices—not by repeating the same bench discussion. Each encounter must move a different part of the residents' understanding, a character's independent arc, or the player's knowledge of the town.
 
 This is an ambitious production target. It is not yet achieved, measured or playtested. A later route audit must count the shortest complete path, not the sum of all scene branches.
 
@@ -42,27 +42,27 @@ The route below is arranged chronologically. The windows are editorial proposals
 | Mon 15 Jun, morning | C2-15 — The hour before the square fills | Candy observes one specific moment, then discusses its limits with Ajja at home during his actual morning routine. |
 | Mon 15 Jun, evening | C2-29 — The edge of the shade | Candy notices a brief pause beneath the tree without turning it into another Ananya design conversation. |
 | Tue 16 Jun, morning | C2-16 — The route people take | Basavaraj explains route choices according to the traveller's actual needs. |
-| Tue 16 Jun, evening | C2-18 — A sentence that sounds like an order | Devika tests how neutral wording can accidentally imply an obligation. |
-| Wed 17 Jun, morning | C2-17 — A photograph can wait | Meera distinguishes documentation from proof of consent or agreement. |
-| Fri 19 Jun, morning | C2-19 — The drawing from the entrance | Ananya presents two viable layout options and states her recommendation with its trade-off. |
+| Wed 17 Jun, morning | C2-17 — A photograph can wait | Meera's first-meeting recovery or an established conversation frames the limits of photography and consent; no missed introduction is silently lost. |
+| Fri 19 Jun, morning | C2-19 — The drawing from the entrance | Ananya presents two viable layout options and states her recommendation with its trade-off; a missed introduction uses the drawings without invented dialogue. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
 | Mon 22 Jun, afternoon | C2-25 — The message for people who are busy | A noticeboard update includes Devika's revised wording and Kavitha/Sandeep's note; absence is not treated as consent. |
-| Tue 23 Jun, afternoon | C2-23 — The rain changes the route | Weather reveals a practical difference without becoming a repair emergency. |
+| Tue 23 Jun, afternoon | C2-23 — The rain changes the route | Candy-only weather observation; no technical diagnosis or repair emergency. |
 | Wed 24 Jun, afternoon | C2-24 — The corner after school | Children, people carrying things and passers-by share the same space; no named NPC is forced into the encounter. |
 | Wed 24 Jun, evening | C2-20 — The road in Kabir's model | Kabir tests his own design with questions from Kiran, who does not take over the project. |
-| Thu 25 Jun, afternoon | C2-22 — A notice for someone arriving late | Isha tests whether a newcomer can understand the current state; the sign's limits remain explicit. |
+| Thu 25 Jun, afternoon | C2-22 — A notice for someone arriving late | Isha tests whether a newcomer can understand the current state; Devika's wording boundary is integrated as a written note. |
 | Thu 25 Jun, evening | C2-26 — A game without a host | Rohan's friendship develops through reciprocal, unstructured time. |
 | Fri 26 Jun, afternoon | C2-36 — The day before the trial | Candy approaches the trial as an ordinary user, not an organiser or assigned observer. |
-| Fri 26 Jun, evening | C2-21 — The work that cannot be promised | Kiran separates an observation, a report and a professional inspection; Devika's wording concern arrives in writing. |
+| Fri 26 Jun, evening | C2-21 — The work that cannot be promised | Kiran separates an observation, a report and a professional inspection; Devika's wording concern is not a second meeting. |
 | Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
 | Sat 27 Jun, evening | C2-37 — The hour after the first try | Tara and Candy discuss one modest observation after rehearsal and Tara's decision to stop revising alone. |
-| Sun 28 Jun, morning and afternoon | C2-28 — Two hours, two different squares | Meera and Candy compare a quiet and a busy period, then choose one limited next step. |
+| Sun 28 Jun, morning | C2-28 — Quiet-view segment | Meera may be available for the morning comparison; the segment completes within the morning period. |
+| Sun 28 Jun, afternoon | C2-28 — Busy-view segment | Candy's independent square visit can run even if the morning segment was missed; a noticeboard note supplies a truthful recap. |
 | Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
 | After Sun 28 Jun | C2-14 — The square after the conversation | Existing date-boundary close; absorb only route-accurate reflection from C2-40. |
 
-**Integrated candidates — not separate encounters:** C2-27 is folded into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into C2-14. These IDs remain cross-references only and must not create extra schedule triggers.
+**Integrated candidates — not separate encounters:** C2-18 is folded into C2-22; C2-27 into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into C2-14. These IDs remain cross-references only and must not create extra schedule triggers.
 
-The schedule now maps each standalone scene to the existing four-period loop and to characters who are actually available in that window. Some encounters deliberately use Candy-only observations or written notes rather than forcing an unavailable resident into the scene. C2-28 spans two periods and needs a split trigger or a safe resume rule during implementation. No scene should displace an established personal arc or family check-in.
+The schedule now maps each standalone scene to the existing four-period loop and to characters who are actually available in that window. Some encounters deliberately use Candy-only observations or written notes rather than forcing an unavailable resident into the scene. C2-28 is drafted as two independent period segments; runtime must use separate triggers and must allow the afternoon segment to run even if the morning segment was missed. No scene should displace an established personal arc or family check-in.
 
 ## Scene-writing and route rules
 
