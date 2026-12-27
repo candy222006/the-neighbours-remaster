@@ -1348,3 +1348,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - CI run 51940093763 passed story/relationship validation, TypeScript and production build.
 - Latest route audit: 258 beats, 23,229 all-branch words, 5,357 shortest-route words, 10,880 longest-route words, 254,931,115,052,630,016,000 complete routes. The 54-word increase from the previous audit is the additional call-choice copy; shortest/longest route word counts are unchanged.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+
+## Current handoff override — 27 December 2026 (Tuesday evening family rhythm rebased)
+
+- **Branch:** `story/tuesday-evening-family-rhythm-rebased`, based on current main `5d91518b07fc6caec558cfc4e19a69905b6d13c5`; this cleanly replaces stale PR #190, which diverged after the Week One continuity merge.
+- **Addition:** after either Tuesday afternoon homecoming route, Candy can help Ajji set the table, spend quiet time with Ajja on the veranda, or take private time upstairs. All three routes converge on Wednesday morning. Quiet time has no relationship penalty or hidden gate.
+- **Files:** `src/story/chapter-1.ts`, `src/story/types.ts`, `src/style.css`, `tests/chapter-one-tuesday-evening.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, this handoff.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** Chapter Two route-priority, schedule-collision and knowledge-boundary audit.
