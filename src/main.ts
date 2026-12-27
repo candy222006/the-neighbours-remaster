@@ -18,7 +18,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
-import { AMBIENT_SOCIAL_LOCATIONS, resolveAmbientSocialConversation } from './world/ambient-social';
+import { resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
 import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
@@ -2395,9 +2395,8 @@ function recordAmbientSocialMemoriesForCurrentWindow(): void {
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
   let changed = false;
-  for (const locationId of AMBIENT_SOCIAL_LOCATIONS) {
-    const event = resolveAmbientSocialConversation(day, period, locationId, state.flags, state.world.dayIndex, state.socialMemories);
-    if (!event) continue;
+  const events = resolveAmbientSocialConversationsForWindow(day, period, state.flags, state.world.dayIndex, state.socialMemories);
+  for (const event of events) {
     changed = rememberSocialConversation(state.socialMemories, {
       id: event.id,
       groupId: event.groupId,
