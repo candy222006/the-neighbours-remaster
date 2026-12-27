@@ -777,10 +777,16 @@ The chapter ends with the shared space remaining resident-owned and imperfect. T
 
 ## Main-story accessibility additions
 
-- C5-14 is now a main-story anchor. The responsibility discussion is self-contained and uses Deepa/Kiran as the core exchange; Devika contributes only if her presence is established. It does not require Candy to have completed C5-02, C5-03 or C5-04.
-- C5-17 is now a main-story anchor and has an explicit attended/missed path. Ajja and Ajji do not claim Candy witnessed the event or that a resident attended unless the relevant state is known.
+- **C5-01** establishes the Chapter Two trial's actual state at the start of Chapter Five. It preserves all four outcomes (clear path, shade, compare, observer) and does not require an optional Chapter Two callback.
+- **C5-07** is now a main-story anchor. Kabir's model-town thread remains self-contained and does not require him to have attended the open afternoon; feedback from that afternoon is referenced only if established.
+- **C5-11 through C5-14** form the event's central progression: boundaries, preparation, variable attendance and the small disagreement about welcome versus duty. C5-11 uses the Saturday-morning square window shared by Ananya, Meera and Devika; the open afternoon itself uses an authored event-presence override with variable attendance.
+- **C5-16** is now a main-story anchor and has one closing choice, not a duplicated choice block. It returns props and responsibility to their owners without creating a caretaker.
+- **C5-17** is a self-contained next-morning aftermath with an explicit attended/missed path. Ajja and Ajji do not claim Candy witnessed the event or that a resident attended unless the relevant state is known.
+- **C5-21** is a main-story post-event review in the Saturday-morning square window shared by Ananya, Meera and Devika. It consolidates C5-M01 and C5-M04, distinguishes a reversible test from choosing to add nothing, and references Deepa/Kiran only through established information rather than invented co-presence.
+- **C5-20** closes the chapter on 30 November. It can reference C5-21 only if Candy attended or received the outcome through an established conversation; otherwise it keeps the review general.
 - The open-afternoon outcome remains modest: no fixed rota, permanent host, caretaker, repair role or recurring event is created.
 - These are screenplay-only changes. Exact runtime scene keys, attendance gates, dates and resolver priority remain for the later integration pass.
+
 
 ## Outcome and continuity ledger
 
@@ -806,6 +812,8 @@ The chapter ends with the shared space remaining resident-owned and imperfect. T
 - Missing C5-05 does not imply Isha designed the notice.
 - Missing C5-06 does not imply Meera photographed or consented to anything.
 - Missing C5-08 or C5-09 means Tara's group and Rohan's equipment are not assumed to be part of the afternoon.
+- Missing C5-05 or C5-06 does not block the event; Isha may still produce a readable notice and Meera may still choose her own documentation approach. Candy's participation is not implied.
+- Missing C5-21 does not imply a specific post-event improvement or a permanent agreement; C5-20 uses only what Candy actually knows.
 - The gathering's cast is assembled only from actual availability/attendance; no absent character is described as present.
 - Missing C5-17 through C5-19 does not create false memories for the closing scene.
 - The final close acknowledges the afternoon only if Candy attended; otherwise it closes on the residents' ongoing arrangement through what Candy actually knows.
