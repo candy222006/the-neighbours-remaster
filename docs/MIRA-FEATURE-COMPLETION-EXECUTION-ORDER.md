@@ -804,5 +804,5 @@ A follow-up review of the same bounded-flags edge case found that preserving inv
 
 - Runtime commits: a2960d8e8427a830ff35211c7ed916c4a5a679d8 (registry-validated critical-flag helper) and 04754c12ce5086d279e7ecfd626d3b853647dc1b (day-aware save-restore integration).
 - Regression commits: 7987e3c443eafc79ba0a34931fe3b098ea5a7c70 (valid/invalid invitation, authored memory and current-day action-key coverage), 9153c6be8f00cadbea6c21a920768b518f973160 (initial source assertion) and 11bc61695331426657b6ace26aa7647767765b19 (corrected assertion escaping).
-- Latest #267 exact head: 11bc61695331426657b6ace26aa764776b5b19; 55 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable.
+- Latest #267 exact head: 11bc61695331426657b6ace26aa7647767765b19; 55 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable.
 - Source inspection confirms restore supplies the normalized world day to the helper and derives invitation access from the resulting state.flags. Tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
