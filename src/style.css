@@ -1093,3 +1093,25 @@
 .barber-shop-footer button{min-height:38px;padding:9px 12px;border:1px solid #536a59;background:#536a59;color:#fff8e9;font-size:9px;font-weight:900;letter-spacing:.08em}
 @media(max-width:700px){.barber-shop-menu{grid-template-columns:1fr}.barber-shop-interior{max-height:94%;padding:13px}.barber-shop-footer{align-items:flex-start;flex-direction:column}.barber-shop-footer button{width:100%}}
 @media(max-height:520px) and (min-width:701px){.barber-shop-interior{max-height:96%;padding:12px 16px}.barber-shop-welcome{margin:8px 0;padding:8px 10px}.barber-shop-services{padding:9px}.barber-service-card{gap:5px;padding:9px}.barber-service-card h3{font-size:16px}.barber-service-card p{font-size:11px}.barber-shop-feedback{margin-top:7px;padding:7px 10px}.barber-shop-wallet{margin-top:7px;padding:7px 10px}.barber-shop-footer{margin-top:7px}}
+
+/* Lakeside Boathouse: quiet, nature-led rowboat outings. */
+.boathouse-modal{align-items:center}
+.boathouse-interior{width:min(780px,100%);max-height:92%;overflow:auto;padding:clamp(16px,3vw,27px);border:1px solid #9bb39b88;background:linear-gradient(155deg,#e7e7d7,#c8d4c5);color:#33483c;box-shadow:0 24px 80px #0009}
+.boathouse-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-bottom:15px;border-bottom:1px solid #58745c44}
+.boathouse-header h2{margin:5px 0 7px;color:#304b3b;font:400 clamp(24px,4vw,35px)/1.1 Georgia,serif}
+.boathouse-header p{max-width:620px;margin:0;color:#586c5b;font:13px/1.55 Georgia,serif}
+.boathouse-header>button{flex:0 0 38px;width:38px;height:38px;border:1px solid #58745c55;background:#ffffff70;color:#304b3b;font-size:22px}
+.boathouse-scene{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-height:150px;margin:16px 0;padding:14px;overflow:hidden;border:1px solid #6f927655;background:linear-gradient(180deg,#c4d7c5 0%,#b5cbb9 48%,#789d91 49%,#6b9288 100%)}
+.boathouse-water{position:relative;min-height:115px;overflow:hidden;border:1px solid #ffffff55;background:linear-gradient(180deg,#8eafa5,#6e968e)}
+.boathouse-water span{position:absolute;left:10%;right:12%;height:1px;background:#e2eee0aa;transform:rotate(-3deg)}
+.boathouse-water span:nth-child(1){top:32%}.boathouse-water span:nth-child(2){top:53%;left:22%;right:5%}.boathouse-water span:nth-child(3){top:75%;left:4%;right:26%}
+.boathouse-note{align-self:center;padding:12px;border:1px solid #ffffff70;background:#f4f2e5cc;color:#3c5746}
+.boathouse-note strong{font:600 13px Georgia,serif}.boathouse-note p{margin:7px 0 0;font:12px/1.5 Georgia,serif}
+.boathouse-fares{padding:13px 15px;border:1px solid #6d8a6b55;background:#edf0e4}
+.boathouse-fares>span{display:block;margin-bottom:8px;color:#6b806a;font-size:8px;font-weight:900;letter-spacing:.14em}
+.boathouse-fares>div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #72896b33;color:#3d5544;font:13px Georgia,serif}
+.boathouse-fares>div span{font-weight:700;white-space:nowrap}
+.boathouse-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:13px;color:#6b806a;font-size:8px;font-weight:900;letter-spacing:.1em}
+.boathouse-footer button{min-height:38px;padding:9px 12px;border:1px solid #476d56;background:#476d56;color:#f6f4e8;font-size:9px;font-weight:900;letter-spacing:.08em}
+@media(max-width:700px){.boathouse-scene{grid-template-columns:1fr;min-height:0}.boathouse-water{min-height:90px}.boathouse-footer{align-items:flex-start;flex-direction:column}.boathouse-footer button{width:100%}}
+@media(max-height:520px) and (min-width:701px){.boathouse-interior{max-height:96%;padding:12px 16px}.boathouse-scene{min-height:105px;margin:8px 0;padding:9px}.boathouse-water{min-height:80px}.boathouse-fares{padding:8px 12px}.boathouse-fares>div{padding:5px 0}.boathouse-footer{margin-top:7px}}
