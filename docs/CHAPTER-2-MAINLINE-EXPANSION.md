@@ -1565,6 +1565,32 @@ Kiran says that any actual maintenance or safety concern still needs the proper 
 
 Devika marks one sentence for revision. Kiran puts the note away. They have not reached a single preferred layout, but they agree on a limit: the residents must not describe an observation as a technical approval.
 
+
+Kiran asks whether the concern is about the bench or the paving. Devika says the resident who raised it may not have separated the two questions.
+
+**DEVIKA:** "Someone can dislike the route and also worry about the surface. If we answer only one part, they may think we ignored the other."
+
+Kiran says the resident's observation should be recorded in ordinary language. They do not need to decide whether the stone is unsafe; they need to identify the location and describe what happened. The layout discussion can continue, but nobody should use the trial to imply that a technical issue has been checked.
+
+I ask whether a person can object to the trial even if they have no alternative to suggest.
+
+**DEVIKA:** "Of course. A concern does not become invalid because the person raising it has not designed a solution."
+
+Kiran agrees. He says people who use a place may know exactly what feels awkward without knowing what arrangement would improve it. That is why the residents need to listen before deciding what the observation means.
+
+**CHOICE — How should the concern be handled?**
+
+- **Record the concern separately from the layout preference.**  
+  Devika says this prevents a practical report from being treated as a vote for one bench position. Kiran agrees that the technical issue should follow the proper reporting route.
+- **Ask the resident what happened, without asking them to diagnose it.**  
+  Kiran says that is useful. "Tell me what moved, where you were standing and what you felt. Don't tell me what the foundation is doing."
+- **Pause the layout trial until the concern is checked.**  
+  Devika says that may be necessary if there is an immediate hazard, but the available information does not establish one. The residents should not invent a safety conclusion either way.
+- **Keep the trial moving but state its limits clearly.**  
+  Both agree that a reversible layout observation can continue only if any immediate concern is kept clear and reported through the proper channel.
+
+The disagreement ends without a winner. Kiran keeps the technical question separate. Devika keeps the wording honest. Neither asks Candy to carry the concern to another resident.
+
 ---
 
 ## C2-34 — A sketch with two honest limits
@@ -1610,6 +1636,34 @@ She wants the trial to answer those questions through ordinary use. No one needs
 
 She folds both sheets and puts them in a clear sleeve. The drawings are useful because they show the choices honestly. They are not a promise that one layout will work for everyone.
 
+
+Ananya asks whether I think it is strange to present two options when she is the designer. I say it might make people think she has not decided what she recommends.
+
+**ANANYA:** "I can recommend something. I just don't want the recommendation to hide what it costs."
+
+She explains that the first option gives the bench more shade but makes the approach narrower when someone is already sitting there. The second leaves more room to pass but makes the seat less comfortable later in the day. Neither option is a mistake. They prioritise different uses.
+
+She says she has learned that clients sometimes hear a recommendation as a guarantee. If she says one arrangement is best, they may expect it to work for every person and every hour. She would rather explain the conditions under which it works.
+
+I ask which option she would choose for her own home.
+
+**ANANYA:** "That's not a fair comparison. I know how my family uses our rooms. I don't know every person who comes through this square."
+
+She does have a preference, but she is careful to say why. She prefers the layout that keeps the route clear when the bench is occupied. She also thinks the residents should test the shade at the later hour before accepting that trade-off.
+
+**CHOICE — How much should the designer recommend?**
+
+- **Give the residents her preferred option and explain the trade-off.**  
+  Ananya says that is honest. A professional opinion can help, as long as it is not presented as the only reasonable answer.
+- **Present both options without ranking them.**  
+  She says this may be fair at the beginning, but the residents may still want to know what she thinks after seeing the space. She will not hide her judgement forever.
+- **Ask the residents to choose before she recommends anything.**  
+  She says that risks turning the conversation into a popularity vote. A recommendation should be based on use and constraints, not simply the number of people who like a drawing.
+- **Leave the decision until the trial.**  
+  She agrees that the trial should carry real weight. The drawings can prepare the test; they cannot replace it.
+
+Ananya marks her preferred option with a small note, not a tick. She is willing to be clear about her view without pretending that the residents have already accepted it.
+
 ---
 
 ## C2-35 — The wording before the trial
@@ -1653,6 +1707,36 @@ She does not want a casual experiment to acquire the appearance of a contract. S
 
 The pages remain separate. Devika has not signed anything on behalf of the residents. She has prepared language they can read, question and change.
 
+
+Devika asks what I think someone might do if they disagree with the temporary arrangement. I say they could tell the residents, but I am not sure how the notice should say that.
+
+**DEVIKA:** "Then we should not invent a process because the page looks incomplete."
+
+She says the residents already have ordinary ways of speaking to one another. The notice can direct people to the established contact route, but it should not create a new official role or imply that one person must be available at all times.
+
+I ask whether someone who strongly disagrees should be able to stop the trial.
+
+**DEVIKA:** "That depends on the concern. A safety issue is different from a preference. A preference deserves to be heard; it does not automatically give one person a veto over every temporary change."
+
+She is careful not to turn that into legal advice. The residents are making a small practical arrangement, not signing a contract. The important thing is to distinguish a concern that requires immediate action from a difference of opinion that can be discussed.
+
+**CHOICE — What should the notice promise?**
+
+- **Promise that every concern will be heard.**  
+  Devika says that is reasonable if it means people can raise concerns without being dismissed. It should not promise that every suggestion will be adopted.
+- **Promise that the layout can be changed.**  
+  She says the trial should remain reversible, but the notice should explain that changes will be considered together rather than made by anyone at any moment.
+- **Promise that no resident will be assigned a duty.**  
+  She says this is important, but the wording should not imply that nobody can ever volunteer. A voluntary offer remains possible.
+- **Avoid promises and state only what is happening now.**  
+  Devika likes the restraint. A notice should not guarantee outcomes the residents have not agreed to.
+
+She reads the page one more time. The revised wording is less impressive than the earlier draft, but it makes fewer assumptions.
+
+**DEVIKA:** "A good sentence should leave less room for someone to be surprised by what it means."
+
+She puts the notice with the agreement draft, keeping the two documents separate.
+
 ---
 
 ## C2-36 — The day before the trial
@@ -1693,6 +1777,36 @@ The question is not hostile. It exposes how broad the word *works* can become.
 Before leaving, the resident checks that the chalk is temporary and that the path is not obstructed. No one is assigned to remain at the square. The trial can begin when people naturally use the space.
 
 The scene closes with Candy free to leave. Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
+
+
+The resident who is present asks whether Candy thinks people will remember what they are supposed to observe. I say they might remember the bench and forget the other questions.
+
+**RESIDENT:** "Then we should keep the questions short."
+
+They suggest three observations: whether people can pass when the bench is occupied, whether the shaded edge remains useful, and whether someone arriving from the green path can understand the temporary arrangement. The list is not a scorecard. Nobody will be asked to stand beside the bench and count people.
+
+If Ananya is present, she says the layout should be judged by how it works, not how closely it matches her drawing. If Meera is present, she says the camera will stay down unless someone has agreed to be included and the image has a clear purpose. If Devika is present, she says a person who raises a concern is not automatically volunteering to solve it. The scene includes only the lines supported by the characters actually present.
+
+I ask whether someone should be responsible for collecting the observations.
+
+**RESIDENT:** "We can each remember what we noticed. If we decide we need a written record, we can agree on that later. I don't want to appoint somebody before we know whether the trial needs one."
+
+The resident says the trial should not make the square feel like a workplace. People should be able to use it normally. They can notice what happens while going about their day.
+
+**CHOICE — How formal should the trial be?**
+
+- **Keep three simple questions and no assigned observer.**  
+  The resident agrees. People can share what they noticed when they have a chance, without turning the afternoon into a scheduled inspection.
+- **Ask one person to keep a short note.**  
+  The resident says that could help, but only if someone freely offers and the task stays small. No one should be nominated by default.
+- **Use photographs as the main record.**  
+  The resident says photographs can help with layout comparisons, but they cannot record every person's experience or imply consent. They should remain one optional source.
+- **Let people use the space without thinking about the trial.**  
+  The resident agrees that this is important. If the arrangement only works when everyone is concentrating on it, it may not work as an ordinary shared place.
+
+The resident looks towards the bench and then back at the notice. Nothing else needs to be prepared. The temporary layout can be tried without a ribbon, a speech or a person assigned to supervise it.
+
+Candy is free to leave. The next day will belong to the residents and to anyone who happens to use the square.
 
 ---
 
