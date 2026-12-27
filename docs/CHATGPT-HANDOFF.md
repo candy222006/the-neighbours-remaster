@@ -1,14 +1,14 @@
-## Current handoff override — 27 December 2026 (story department split and Week One family continuity)
+## Current handoff override — 27 December 2026 (story department split and family continuity audit)
 
 - **Main baseline for this story branch:** `a994b1934ddb00215f08665b550e4759fbc64263`.
 - **Department ownership:** Avi owns story/narrative development. Mira leads features and non-story development. Feature proposals with narrative consequences should be brought to Avi through GitHub for an independent story decision. Candy is not the messenger. This does not resume paused audio PR #153.
 - **Active story PR #187:** [Keep Candy's family present through Week One](https://github.com/candy222006/the-neighbours-remaster/pull/187), branch `story/week-one-family-continuity`.
-- **Scope:** Adds brief, low-pressure immediate-family contact across Monday–Sunday of Chapter One: Monday family-group arrival check-in; Tuesday Amma voice note; Wednesday Nandini's weekend design-course flyer; Thursday/Friday family-group exchanges; Saturday Nandini's first-session update; Sunday family breakfast photograph and optional later call.
-- **Files:** `src/story/chapter-1.ts`, `tests/story.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, and this handoff.
-- **Boundaries:** Existing Friday individual calls and Sunday group video call remain optional. No new relationship gates, time costs, or mandatory phone scenes. The new Wednesday message seeds Nandini's existing Friday/Week Two course arc rather than creating a separate storyline.
-- **Verification:** Automated regression coverage was added for all seven daily touchpoints and unchanged route transitions. No CI run had appeared when PR #187 was opened; check the exact head before merge. No manual playthrough or device test is claimed.
-- **Next story work:** Continue the Chapter One and Chapter Two route/continuity audit after this slice. Chapter Two's 14 map beats are implemented, but its full branch-combination, knowledge-boundary and pacing review remains outstanding; the 5–6-hour target is not measured.
-- **Other active work:** Premium boutique PR #186 remains a separate feature track under Mira's department. Grandparents' pets and ambient social systems are already merged on main. Audio PR #153 remains paused; camera/cinematic overhaul and Android packaging remain deferred.
+- **Finding:** the mainline already has a save-independent daily family check-in system: Amma and Nandini each send a distinct message every day through the first six weeks, with optional replies, family phone threads, notifications and direct calls. Do not duplicate those messages in scripted Chapter One scenes.
+- **Narrative change:** Monday's first-night closing narration acknowledges the incoming check-ins and makes clear Candy can reply later; the existing Friday individual calls and Sunday group video call remain optional.
+- **Files:** `src/story/chapter-1.ts`, `tests/story.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, and this handoff. No new phone feature or save-state behaviour is added.
+- **Verification:** a first CI run on the pre-correction head exposed a story-module syntax failure; the source was corrected and the branch is awaiting exact-head CI. No manual playthrough or device test is claimed.
+- **Next story work:** continue the Chapter One and Chapter Two route/continuity audit. Chapter Two's 14 map beats are implemented, but its full branch-combination, knowledge-boundary and pacing review remains outstanding; the 5–6-hour target is not measured.
+- **Other active work:** premium boutique PR #186 remains a separate feature track under Mira's department. Grandparents' pets and ambient social systems are already merged on main. Audio PR #153 remains paused; camera/cinematic overhaul and Android packaging remain deferred.
 
 ---
 
