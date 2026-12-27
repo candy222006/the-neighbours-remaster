@@ -1,7 +1,7 @@
 # Prologue and Opening Audit — THE NEIGHBOURS
 
 **Date:** 27 December 2026  
-**Status:** Structural review complete; screenplay draft P01–P04 and revised M01–M05 added to `docs/CHAPTER-1-SCRIPT.md` on 28 December 2026. Runtime unchanged. Dialogue polish deliberately deferred.  
+**Status:** Structural review complete; P01–P03 screenplay written and P04 handed off to existing M01 in `docs/CHAPTER-1-SCRIPT.md` on 28 December 2026. Runtime unchanged. Dialogue polish and final Kannada proofreading deliberately deferred.  
 **Source reviewed:** `src/story/chapter-1.ts`, `docs/CHAPTER-1-SCRIPT.md`, `docs/GAME-DESIGN.md`, `docs/WORLD-BIBLE.md`, `docs/CHARACTER-BIBLE.md`, and `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`.  
 **Runtime changes:** None.
 
@@ -79,7 +79,7 @@ Not every choice needs a relationship-score effect. A remembered detail, a diffe
 
 ## Consolidation order
 
-1. Integrate this prologue/arrival structure into the Chapter One master screenplay while consolidating the wider campaign.
+1. **Complete:** the prologue structure and first-draft P01–P03 screenplay are now in the Chapter One master script; P04 transitions to existing M01.
 2. Resolve any timeline and character-knowledge implications against the Chapter Two–Seven drafts.
 3. Only after the chapter stories are stitched together, perform the full dialogue voice pass: natural speech, distinct character cadence, specific subtext, Kannada-English accuracy, less exposition, and removal of repetitive AI-sounding phrasing.
 4. Reconcile the accepted opening with runtime scene keys, flags, schedule/progression rules, save compatibility and tests before implementation.
