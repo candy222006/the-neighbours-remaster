@@ -28,3 +28,27 @@ test('every computer task has a unique persistent completion flag', () => {
   assert.equal(new Set(flags).size, flags.length);
   assert.ok(flags.every(flag => flag.startsWith('computer-task-')));
 });
+
+
+test('offline web directory contains linked local websites and useful pages', () => {
+  assert.ok(computer.COMPUTER_WEBSITES.length >= 4);
+  assert.ok(computer.COMPUTER_WEB_PAGES.length >= 8);
+  for (const site of computer.COMPUTER_WEBSITES) {
+    assert.ok(site.address.endsWith('.local'));
+    assert.ok(site.pageIds.length > 0);
+    assert.ok(site.pageIds.every(id => computer.getComputerWebPage(id)?.siteId === site.id));
+  }
+});
+
+test('offline web search ranks relevant pages and ignores empty queries', () => {
+  assert.deepEqual(computer.searchComputerWeb('   '), []);
+  const results = computer.searchComputerWeb('photography composition');
+  assert.ok(results.length > 0);
+  assert.equal(results[0].id, 'frame-composition');
+  assert.ok(results.every(page => page.body.length > 100));
+});
+
+test('website and page lookups reject unknown addresses without inventing content', () => {
+  assert.equal(computer.getComputerWebsite('missing-site'), undefined);
+  assert.equal(computer.getComputerWebPage('missing-page'), undefined);
+});
