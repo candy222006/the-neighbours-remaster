@@ -180,3 +180,17 @@ The current scripts are not ready for a claim of eight hours of normal-route sto
 ## 8. Verification boundary
 
 This is an initial editorial and route-architecture audit, not a complete line-by-line dialogue audit or playtest. It uses the current master scripts, companion inventories, Chapter Two resolver/source and existing Chapter One structural metrics. No new runtime behaviour has been tested. The latest exact-head CI result must be checked separately; this document makes no claim that the current PR head has passed CI.
+
+
+## 9. Consolidation progress — 27 December 2026
+
+The first selective integration pass has begun in the master screenplay drafts:
+
+- **Chapter Three:** C3-M02's real-use/chair feedback is absorbed into C3-11; C3-M03's rehearsal recording/cue correction is absorbed into C3-13; C3-M01's outside-reader feedback is folded into C3-14. C3-M04 is not retained as a separate scene because its excluded-image decision duplicates C3-12/C3-14.
+- **Chapter Four:** C4-M01's plain-language project explanation is absorbed into C4-15. C4-M02/M03's separate departure timing and flexible final evening are absorbed into C4-17; do not create another family dinner or farewell.
+- **Chapter Five:** C5-M03's fixed-duty disagreement is absorbed into C5-14. C5-M01/M04's responsibility and open-afternoon follow-through are absorbed into C5-20. C5-M02's Kabir model-town feedback remains a possible optional beat only if it adds a distinct decision beyond existing Kabir scenes.
+- **Chapter Two:** C2-M01/M02 are rejected as separate scenes. C2-12 already contains the reversible trial, player outcome and resident exchange; C2-14 already contains the outcome-aware close and missed-trial fallback.
+- **Chapter Six:** C6-M01 duplicates C6-11/C6-12/C6-13 and is not added. C6-M02 overlaps existing pet beats and remains on hold.
+- **Chapter Seven:** C7-M01/C7-M03 duplicate C7-18's player-agency close; C7-M02 duplicates C7-15's invitation-that-can-be-declined scene. None is added as a separate scene.
+
+These edits change screenplay documentation only. They do not add runtime scene keys, flags, schedules, resolver behaviour or save data. The mainline expansion document retains the source wording as an editorial reference and records which parts must not be scheduled twice.
