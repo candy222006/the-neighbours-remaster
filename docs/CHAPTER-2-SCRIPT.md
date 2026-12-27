@@ -2905,7 +2905,7 @@ She puts the sheet into her folder. It is not a public notice and has not been a
 
 **Provisional window:** Wednesday 17 June, morning.  
 **Location:** Morning market.  
-**Cast:** Ajji; Candy. Market vendors remain incidental and are not promoted into new named recurring NPCs.  
+**Cast:** Ajji, Ramesh (produce seller), Leela (greens and spice seller); Candy.  
 **Mainline role:** Give Candy time with Ajji outside the house and show how she navigates a familiar place through relationships and judgement rather than a rigid shopping list. This is shared time, not an errand assignment.
 
 Ajji is already near the gate when I come downstairs. She has a cloth bag folded over one arm and a small purse tucked into the other.
@@ -2920,9 +2920,17 @@ She taps the side of her purse.
 
 On the way, she tells me what she expects to buy, but the order changes as she remembers what is already at home. She is not asking me to carry the bag or keep track of the prices. She wants company, and she seems happy to explain the small decisions as they occur.
 
-The market is busy without feeling crowded. A vendor is arranging tomatoes in shallow rows. Someone is rinsing coriander at a tap. A man near the entrance is negotiating over a basket of bananas while a child waits beside him, looking at a packet of biscuits.
+The market is busy without feeling crowded. Ramesh is arranging tomatoes in shallow rows at his stall. Leela is rinsing coriander and sorting greens at the next one. A man near the entrance is negotiating over a basket of bananas while a child waits beside him, looking at a packet of biscuits.
 
-Ajji greets a woman selling greens. They exchange a few words about the weather and a relative who has been away. The conversation is brief, but neither treats it as a transaction that must be finished before the next customer arrives.
+Ajji greets Leela by name. They exchange a few words about the weather and a relative who has been away. Leela asks whether Ajji is buying for the whole household today. Ajji says only for the next couple of meals. Leela nods as if she expected that answer.
+
+Leela looks at me for a moment, then back at Ajji.
+
+**LEELA:** Is this the grandson who used to ask for the smallest bunch and then eat half of it on the way home?
+
+Ajji says that sounds like me, though she is not sure I ever asked for the smallest bunch. I remember the market more as a collection of colours and voices than as a place where I had a specific job. Leela says that is probably because Ajji did the choosing while I watched everything else.
+
+She does not make a show of remembering me. A customer steps closer, and she turns back to the greens.
 
 Ajji checks the greens, turns one bunch over and sets it back.
 
@@ -2934,7 +2942,13 @@ I ask why she did not simply buy the first bunch.
 
 **AJJI:** Because we would have thrown some away. Buying something is easy. Using it properly is the part that matters.
 
-At the next stall, the tomatoes are larger than she expected. She picks up two, checks their firmness and puts one back. She says she wants enough for today's meal, but not so many that the remaining ones soften before she gets to them.
+At Ramesh's stall, the tomatoes are larger than she expected. She picks up two, checks their firmness and puts one back. Ramesh says the smaller ones are better for today's meal, while the larger ones will keep a little longer. Ajji asks whether that is because of the batch or because he wants to sell the larger ones first. Ramesh laughs and points out the softer skin on one of the smaller tomatoes. She checks it herself and chooses a few.
+
+**RAMESH:** You ask the same question every time.
+
+**AJJI:** Because the answer changes every time.
+
+Ramesh says that is fair. He moves the remaining tomatoes into a shallower tray so they are easier to see. He does not insist that she buy more.
 
 The list in her purse is still folded. She has not needed to open it.
 
@@ -2946,7 +2960,7 @@ She says she used to make a longer list when the household was busier. Now she b
 
 A familiar vendor offers her a little extra coriander. Ajji thanks her but says the smaller bundle is enough. The vendor laughs and says she has become very exact. Ajji replies that she has always been exact; people only notice when she says no.
 
-We move towards the fruit stalls. Ajji pauses at a display of guavas. She presses one gently and asks the seller which ones will be ready today and which need another day. He points out a smaller pile. She chooses two from it.
+We move towards the fruit stalls. Ajji pauses at a display of guavas. She presses one gently and asks the seller which ones will be ready today and which need another day. He points out a smaller pile. She chooses two from it. Ramesh tells her the softer one should be eaten first. Ajji says she knows, then asks him to tell her again next week when she inevitably forgets.
 
 **AJJI:** If I buy the ones that need another day, I have to remember them tomorrow. I would rather buy what we can eat now.
 
@@ -2963,7 +2977,7 @@ She asks whether I want anything. The question is casual. She is not testing whe
 - **Ask her what she would choose.**  
   She picks a fruit she likes when it is in season, then explains that she does not buy it every week. Some things are enjoyable partly because they do not appear on the table every day.
 
-At the next stall, Ajji notices that the price of a familiar item has changed. She asks the vendor whether the quality is different or whether the price has simply gone up. He says the supply has been uneven. She considers it, buys a smaller quantity and says she will see how it lasts.
+At the next stall, Ajji notices that the price of a familiar item has changed. She asks Ramesh whether the quality is different or whether the price has simply gone up. He says the supply has been uneven. She considers it, buys a smaller quantity and says she will see how it lasts.
 
 I ask whether she minds having to adjust what she buys.
 
@@ -2987,9 +3001,9 @@ She takes the folded list from her purse and checks it. One item is still missin
 
 **AJJI:** We can manage without it today.
 
-The list goes back into the purse. The morning has not changed her routine or made me responsible for it. I have simply seen how much of her ordinary knowledge lives in small decisions she makes without announcing them.
+The list goes back into the purse. The morning has not changed her routine or made me responsible for it. I have simply seen how much of her ordinary knowledge lives in small decisions she makes without announcing them. I also know two names now that I used to pass without noticing: Ramesh, who remembers the produce by the batch, and Leela, who knows how much Ajji will actually use.
 
-**Continuity and consequence:** Ajji's market familiarity is established without inventing a new vendor relationship or a permanent shopping schedule. Candy's purchase choice may be recalled in a later meal scene only if that item is actually used. Do not create a chore, household-duty flag or new recurring market event from this encounter. The scene is a shared outing, not a test of whether Candy remembers childhood details.
+**Continuity and consequence:** Ajji's market familiarity is shown through existing recurring vendors Ramesh and Leela, without inventing a new business or permanent shopping schedule. Candy's purchase choice may be recalled in a later meal scene only if that item is actually used. Do not create a chore, household-duty flag or new recurring market event from this encounter. The scene is a shared outing, not a test of whether Candy remembers childhood details.
 
 ---
 
