@@ -1,3 +1,58 @@
+## Chapter Three consolidation and schedule reconciliation — 27 December 2026
+
+Chapter Three's master screenplay now contains approximately **17,628 words** by mechanical count. The 13 designated main-story scene sections contain approximately **11,000 words** by the same count. These are all-branch screenplay counts including choice text and stage directions, not a player-facing shortest-route count or playtime result.
+
+### Mainline and companion integrations
+
+- **C3-M01:** integrated into C3-14's first-edit decision and reader feedback about the quiet image.
+- **C3-M02:** integrated into C3-11's client feedback and C3-17's practical handoff.
+- **C3-M03:** integrated into C3-13's cue revision and C3-20's complete-run stopping point.
+- **C3-M04:** integrated into C3-18's proofing and layout-limit decision. The excluded photograph remains in Meera's private archive.
+- **C3-X01–X05:** integrated respectively into C3-02, C3-05, C3-03, C3-04 and C3-06.
+- **C3-X08:** integrated into C3-14.
+- **C3-X10:** integrated into C3-16.
+- **C3-V02:** integrated into C3-08. Kiran's drawing-label correction is now part of the same Shetty-home scene as his route decision.
+- **C3-V05:** integrated into optional C3-X06, which is now a single schedule-valid Friday-evening Nayak-home scene.
+- **C3-U01, C3-U02 and C3-U05:** integrated into C3-17's client-room handoff.
+- **C3-U03:** integrated into C3-08.
+- **C3-U04:** integrated into C3-V03.
+- **Still optional:** C3-X06, C3-X07, C3-X09, C3-V01, C3-V03, C3-V04 and C3-U06. Their windows are aligned to the current resident schedule. These optional scenes do not gate main-story outcomes.
+
+### Schedule and continuity corrections
+
+The provisional windows in `CHAPTER-3-SCRIPT.md` were aligned against `WEEKLY_SCHEDULE` and the four world periods in `src/world/daily-loop.ts`.
+
+- **C3-02:** Wednesday evening at Meera's home.
+- **C3-03:** Friday morning at Ananya's home.
+- **C3-04:** Thursday evening at Devika's home.
+- **C3-05:** Wednesday morning starts at Meera's scheduled green-path window, then uses a story-specific outing to the market. It is a first-meeting recovery if Candy has not met her; the market is not an ambient Meera schedule.
+- **C3-06:** Tuesday or Thursday afternoon at the Shetty home, when Isha is scheduled there.
+- **C3-07:** Wednesday evening at the Corner Café, where Tara and Rohan share their post-Chapter-Two window.
+- **C3-08:** Monday or Friday evening at the Shetty home with Kiran only. Ajja was removed because their regular schedules do not overlap.
+- **C3-09:** Monday morning at the green path, during Meera's scheduled walk. It is a second first-meeting recovery opportunity and introduces the publication request without assuming prior contact.
+- **C3-10:** Thursday evening at Devika's home. Meera is not physically present; her question arrives in writing if Candy has met her.
+- **C3-11:** Tuesday morning at Ananya's home.
+- **C3-12:** Friday morning at the green path with Meera. If C3-09 was missed, this scene can recover the first meeting and recap the publication request before the consent decision.
+- **C3-13:** Wednesday evening at the Corner Café with Tara and Rohan.
+- **C3-14:** Monday evening at Meera's home.
+- **C3-17:** Friday morning at Ananya's home.
+- **C3-18:** Wednesday evening at Meera's home, avoiding a same-period collision with C3-20.
+- **C3-19:** Saturday morning at the Shetty home with Isha.
+- **C3-20:** Friday evening at the Nayak home, when Tara and Rohan are both home.
+- **C3-15:** Saturday afternoon at the town square. Only Meera and whichever of Ananya or Devika are independently present and already met are included; Isha, Tara and Rohan are not assumed to attend.
+- **C3-16:** Sunday evening at the grandparents' veranda. It must not pre-empt an unfinished higher-priority Ajja/Ajji arc; use the first-person closing narration if either is unavailable.
+- **Optional C3-X06:** Friday evening in Week Three at the Nayak home.
+- **Optional C3-X07:** Sunday afternoon in Week Four at the lake path with Ajja.
+- **Optional C3-X09:** Tuesday evening in Week Four at the tea stall with Meera.
+- **Optional C3-V01:** Tuesday morning in Week Two at Ananya's home.
+- **Optional C3-V03:** Saturday morning in Week Three at the Shetty home with Deepa.
+- **Optional C3-V04:** Thursday evening in Week Four at Devika's home.
+- **Optional C3-U06:** Sunday morning in Week Four at the Shetty home with Deepa; Kiran is not assumed present.
+
+No runtime schedules, flags, scene keys, resolver behaviour or save data were changed. The chapter remains screenplay-only and needs a later integration pass for exact trigger priority and missed-scene recovery wiring.
+
+---
+
 ## Chapter Two companion-scene consolidation — 27 December 2026
 
 Selected companion material has now been integrated into existing mainline scenes or given a schedule-valid alternate route. This avoids adding redundant encounters just to preserve every draft.
