@@ -1883,6 +1883,8 @@ He does not ask me to check the square again or keep track of the report. The co
 
 The square is quieter now. The chalk is faint in one place where shoes have crossed it. The bench has shifted a little from where it began, not enough to make the layout unrecognisable, but enough to show that people have adjusted it while using the space.
 
+**First-meeting recovery:** If Candy has not met Tara before this scene, use a brief natural introduction before the trial conversation: **TARA:** I'm Tara. I live at the Nayak house. We've crossed paths, but I don't think we've properly met. Set `met-tara` and the first-meeting memory. Do not imply that Candy attended an earlier rehearsal.
+
 Tara is sitting near the edge of the square with her bag beside her. She has come from rehearsal and is taking a few minutes before heading home. A folded sheet of music sticks out of the side pocket. She is rubbing a small mark from her thumb, probably ink or pencil.
 
 **TARA:** I saw the bench was in a different place when I came through earlier. Is that part of the trial?
@@ -1911,7 +1913,11 @@ I ask whether the rehearsal went badly.
 
 She says one part of the arrangement keeps pulling her attention. When she plays it alone, the transition feels smooth. When the group comes in, she has to choose between holding her part steady and listening for the others. She remembers the two short versions she recorded earlier in the week.
 
-If Candy saw C2-48, Tara says she brought both versions to rehearsal as planned. If he missed it, she gives a brief recap: she had been deciding whether to send a preview or wait until the group could hear the transition together. The group listened to both versions in context. One player preferred the longer pause because it made the transition clearer; another preferred the shorter because the full arrangement carried the phrase forward. Tara did not turn those comments into a vote. They tried both during the run-through and noticed that the longer pause worked when the previous phrase was soft, while the shorter worked when the full section had more energy. She has not settled the final arrangement, but she has learned that the answer depends on context, not on which isolated recording sounds cleaner.
+**C2-48 callback — use exactly one path:**
+- **If Candy saw C2-48:** Tara says she brought both versions to rehearsal as planned.
+- **If Candy missed C2-48:** Tara gives a brief recap: she had been deciding whether to send a preview or wait until the group could hear the transition together.
+
+The group listened to both versions in context. One player preferred the longer pause because it made the transition clearer; another preferred the shorter because the full arrangement carried the phrase forward. Tara did not turn those comments into a vote. They tried both during the run-through and noticed that the longer pause worked when the previous phrase was soft, while the shorter worked when the full section had more energy. She has not settled the final arrangement, but she has learned that the answer depends on context, not on which isolated recording sounds cleaner.
 
 **TARA:** I can keep adjusting it forever if I don't stop myself. But I don't have to decide alone, either.
 
@@ -2755,6 +2761,8 @@ She puts the phone down. The recording remains unfinished. The group will hear b
 **Cast:** Isha; Candy.  
 **Mainline role:** Establish Isha's design instincts before she tests the actual trial notice in C2-22. This is a personal conversation and a small prototype, not a finished assignment.
 
+**First-meeting recovery:** If Candy has not met Isha before this scene, she introduces herself before showing the page: **ISHA:** I'm Isha. I live here with my parents. You're staying with your grandparents, right? I don't think we've properly met. Set `met-isha` and the first-meeting memory. Keep the exchange brief; this is not a romance beat.
+
 Isha has a sheet of paper on the table with three blocks of text and a few lines around them. She has not written the words yet. She is comparing the space each block might need.
 
 **ISHA:** I know what I want the page to say. I don't know what someone will read first.
@@ -3596,6 +3604,8 @@ If the player takes this route instead of C2-28's green-path morning segment, th
 **Cast:** Rohan; other family members are not assumed to join.  
 **Mainline role:** Give Rohan an earlier, distinct step before C2-26. He wants to spend time with friends without making himself responsible for the entire evening. The scene establishes his decision about a future invitation; C2-26 later shows him practising a more relaxed kind of friendship with Candy.
 
+**First-meeting recovery:** If Candy has not met Rohan before this visit, Rohan introduces himself before showing the draft: **ROHAN:** I'm Rohan. You're staying with your grandparents, right? I don't think we've properly met. Set `met-rohan` and the first-meeting memory. Do not also play the already-known greeting.
+
 Rohan is sitting on the floor beside the low table. His phone is open to a message draft. A game controller lies near his knee, but the console is off.
 
 He reads the message, deletes a line and starts again.
@@ -3737,6 +3747,8 @@ The client may reply later. The original work remains on schedule, and the extra
 **Cast:** Isha; Candy. Isha is scheduled at home on Saturday morning.  
 **Mainline role:** Give Isha a personal creative beat beyond the neighbourhood notice. She is a visual-communication student with her own coursework and preferences. Candy may offer an observation, but he does not become her editor or decide the final design.
 
+**First-meeting recovery:** If Candy has not met Isha before this scene, reuse the short introduction from C2-49 exactly once before discussing the coursework, set `met-isha` and the first-meeting memory, and do not imply that she knows him from the noticeboard scene.
+
 Isha has a laptop open on the dining table and three printed versions of the same page arranged beside it. A ruler lies across one corner. She has marked the margins in pencil, then erased the marks and drawn them again.
 
 **ISHA:** Don't look at the one on the left first.
@@ -3751,7 +3763,9 @@ One version is easy to read but feels too much like a notice. Another has a stro
 
 **ISHA:** I keep fixing one thing and breaking another.
 
-If Candy saw C2-22, Isha mentions that the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is different: it is not meant to tell someone where to go or what happened. If Candy missed that scene, she simply explains the college brief and the three versions.
+**C2-22 knowledge callback — use only when Candy and Isha actually spoke during C2-22:** Isha mentions that the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is different: it is not meant to tell someone where to go or what happened.
+
+If Candy only read the notice while Isha was absent, or missed C2-22, she does not claim a shared conversation. She simply explains the college brief and the three versions.
 
 She points to the empty space at the bottom of the page.
 
