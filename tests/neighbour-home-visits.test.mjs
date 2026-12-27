@@ -3,19 +3,27 @@ import assert from 'node:assert/strict';
 import ts from 'typescript';
 import { readFile } from 'node:fs/promises';
 
-const homeSource = await readFile(new URL('../src/world/neighbour-homes.ts', import.meta.url), 'utf8');
-const homeJavascript = ts.transpileModule(homeSource, {
-  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-}).outputText;
-const homeModuleUrl = 'data:text/javascript;base64,' + Buffer.from(homeJavascript, 'utf8').toString('base64');
+async function compile(source) {
+  return ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+}
+function moduleUrl(source) {
+  return 'data:text/javascript;base64,' + Buffer.from(source, 'utf8').toString('base64');
+}
 
+const neighbourHomeSource = await readFile(new URL('../src/world/neighbour-homes.ts', import.meta.url), 'utf8');
+const neighbourHomeUrl = moduleUrl(await compile(neighbourHomeSource));
+const homeRoomsSource = await readFile(new URL('../src/world/home-rooms.ts', import.meta.url), 'utf8');
+const homeRoomsUrl = moduleUrl(await compile(homeRoomsSource));
+const navigationSource = (await readFile(new URL('../src/world/room-navigation.ts', import.meta.url), 'utf8'))
+  .replace("from './home-rooms';", "from '" + homeRoomsUrl + "';")
+  .replace("from './neighbour-homes';", "from '" + neighbourHomeUrl + "';");
+const navigationUrl = moduleUrl(await compile(navigationSource));
 const visitsSource = (await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8'))
-  .replace("from './neighbour-homes';", "from '" + homeModuleUrl + "';");
-const visitsJavascript = ts.transpileModule(visitsSource, {
-  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-}).outputText;
-const visitsModuleUrl = 'data:text/javascript;base64,' + Buffer.from(visitsJavascript, 'utf8').toString('base64');
-const visits = await import(visitsModuleUrl);
+  .replace("from './neighbour-homes';", "from '" + neighbourHomeUrl + "';")
+  .replace("from './room-navigation';", "from '" + navigationUrl + "';");
+const visits = await import(moduleUrl(await compile(visitsSource)));
 
 test('a visit begins at the authored arrival room and increments its visit number', () => {
   const first = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
