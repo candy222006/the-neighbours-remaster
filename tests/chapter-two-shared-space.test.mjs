@@ -317,3 +317,39 @@ test('the integrated resolver exposes each single-resident shared-space lead aft
     assert.equal(trial?.character, resident, resident + ' trial lead');
   }
 });
+
+test('Devika’s C2-11 exception choices are reflected in the later shared-space trial', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const base = [
+    'met-ananya',
+    'c2-shared-space-1-complete',
+    'c2-participation-observed'
+  ];
+  const cases = [
+    {
+      flag: 'c2-exception-essential',
+      phrase: /separates essential checks from routine rota jobs, so an absence does not leave a safety concern without a fallback/
+    },
+    {
+      flag: 'c2-exception-swap',
+      phrase: /names tasks rather than fixed households, allowing residents to swap when needed/
+    },
+    {
+      flag: 'c2-exception-voluntary',
+      phrase: /stays small and voluntary; nobody is treated as committed simply because they did not object/
+    }
+  ];
+
+  for (const scenario of cases) {
+    const event = arc.getSharedSpaceArcEvent(
+      'SATURDAY',
+      'AFTERNOON',
+      'square',
+      [...base, scenario.flag],
+      3
+    );
+    assert.ok(event, scenario.flag + ' must reach the week-three trial');
+    assert.equal(event.id, 'c2-shared-space-trial');
+    assert.match(event.text, scenario.phrase, scenario.flag);
+  }
+});
