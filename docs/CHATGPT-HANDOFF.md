@@ -1,3 +1,15 @@
+## Current handoff override — 28 December 2026 (chapter choice cadence and final-chapter consolidation)
+
+- **Branch:** story/chapter-three-first-draft; PR #224 remains the active narrative PR.
+- **Creative direction clarified by Candy:** only a few important dialogue choices per chapter. Ordinary conversations should flow without repeated response menus; the player should not fear missing central story because they chose one answer.
+- **Authoritative choice map:** Chapter Three 3 moments (C3-09, C3-11, C3-12); Chapter Four 3 (C4-04, C4-17, C4-19); Chapter Five 2 (C5-11, C5-14); Chapter Six 3 (C6-07, C6-11, C6-12); Chapter Seven 4 (C7-07, C7-12, C7-18, C7-19). Other draft choice blocks in those scripts are now labelled as flowing-dialogue variations, not player prompts. Chapter Three's two C3-11 draft prompts are consolidated to one intended decision.
+- **Chapter Seven correction:** C7-18 owns the final open-afternoon choice. C7-19 is now an evening-only campaign close with one reflective choice; it no longer repeats C7-18's afternoon menu.
+- **Design docs updated:** docs/GAME-DESIGN.md, docs/LONGFORM-NARRATIVE-CAMPAIGN.md, docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md, and docs/CHAPTER-3-SCRIPT.md through docs/CHAPTER-7-SCRIPT.md.
+- **Scope:** screenplay and design documentation only. No runtime scene keys, flags, resolver logic, save data, features or assets changed. This is not a claim that Chapters Three–Seven are playable.
+- **Next:** continue consolidating and meaningfully expanding the mandatory mainline route; Chapter Two's 5–6-hour target and the full campaign's eight-hour normal-playthrough target remain unmet. Later audit Chapters One and Two for the same low-friction choice philosophy.
+- **Verification:** check exact-head GitHub Actions after the documentation updates. No Android build, APK, device test or manual playthrough is claimed.
+
+
 ## Current handoff override — 27 December 2026 (Chapter Two continuation)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged). Chapter Two screenplay/source updates in this continuation end at commit `4415e436d2483c3c367de4a78b990218e7f4cbe1`.
