@@ -804,126 +804,40 @@ He saves the game and puts the controller down. There is no promise to meet on a
 **Provisional window:** Saturday 27 June, late morning.  
 **Location:** Nayak home, only if Tara's schedule supports the visit.  
 **Cast:** Tara; no group members are invented or assumed present.  
-**Mainline role:** Give Tara a personal continuation that is not another instruction about the shared-space event.
+**Mainline role:** Give Tara a personal creative decision: stop revising alone and let the group hear one shared version before changing it again.
 
-Tara has a recording open on her phone. She plays a short section, stops it, and listens again. The room is quiet after the sound ends.
+Tara has a recording open on her phone. She plays a short transition, stops it, and listens once more. The room is quiet after the sound ends.
 
-**TARA:** "I think I have listened to this transition enough times to start hearing problems that aren't there."
+**TARA:** I think I've listened to these eight seconds enough times to start hearing problems that aren't there.
 
-She says the group has a working version now. It is not perfect, but everyone understands the arrangement. She is deciding whether to keep rehearsing or leave it alone until the next group session.
+She says the group has a working version now. It is not perfect, but everyone understands the current arrangement. She is deciding whether to keep rehearsing alone or leave it until the next group session.
 
 I ask whether she is worried that stopping now will make the next rehearsal worse.
 
-**TARA:** "A little. But if I keep changing it on my own, I'll send them a different version every day. Then nobody knows which one we're trying."
+**TARA:** A little. But if I keep changing it on my own, I'll send them a different version every day. Then nobody knows which one we're trying.
 
-She puts the phone down and stretches her fingers. The choice is not whether she cares about the music. It is whether she can trust the work to remain unfinished for a while.
+She has one recording that everyone can use as a reference. A member of the group suggested keeping that version and writing any change in a single sentence. Tara resisted because she thought the note would make the arrangement sound simpler than it was. Later she realised the note did not need to contain the music. It only needed to tell people what to listen for.
 
 **CHOICE**
 
-- **Tell her to keep the current version until the group hears it together.**  
-  Tara agrees that one shared reference is better than several private revisions. She saves the recording with a clear date and closes the file.
+- **Keep the current version until the group hears it together.**  
+  Tara agrees. One shared reference is better than several private revisions. She saves the recording with a clear date and closes the file.
 
 - **Ask whether she still likes the transition.**  
-  She listens once more. "Yes. I just don't know if it is the best version yet." She says that can wait until the group hears it in context.
+  She listens once more. **TARA:** Yes. I just don't know if it's the best version yet. That can wait until we hear it in context.
 
-- **Suggest she send one final note explaining what changed.**  
-  Tara says the group already has the necessary information. She does not send another message merely to soothe her own uncertainty.
+- **Suggest sending both versions with a short explanation.**  
+  Tara considers it, then decides not to create another round of messages. The group can compare them during rehearsal, when everyone can hear the sequence.
 
 - **Say it may be time to stop for today.**  
-  She smiles. "You sound like someone who has heard me play the same eight seconds too many times." She closes the recording.
+  She smiles. **TARA:** You sound like someone who has heard me play the same eight seconds too many times. She closes the recording.
 
-If Candy has not experienced the earlier optional rehearsal conversation, Tara gives the context herself: the group has been adjusting a transition, and she is satisfied that everyone now understands the current version. She does not claim Candy helped write the earlier message.
+If Candy has not experienced the earlier optional rehearsal conversation, Tara gives the context herself: the group has been adjusting a transition, and she is satisfied that everyone understands the current version. She does not claim Candy helped write an earlier message.
 
-The scene ends with Tara choosing to leave the recording alone. She can still care about getting it right without spending the whole day proving that she cares.
+Tara puts the phone away. She is not giving up on the arrangement. She is choosing to let the next rehearsal provide information that another hour alone cannot.
 
-Tara says the group has had a few rehearsals where everyone arrived with a slightly different understanding of the same instruction. It was frustrating, but it taught her that a clear recording is sometimes more useful than a long explanation.
+The scene ends with the work still in progress and the next decision belonging to the people making the music.
 
-**TARA:** "I kept thinking if I explained it one more time, everyone would hear exactly what I meant. But I was explaining it differently every time."
-
-She says one member of the group suggested keeping a single reference recording and writing the change in one sentence. Tara resisted at first because she thought the note would make the arrangement sound simpler than it was. Later she realised the note did not need to contain the music. It only needed to tell people what to listen for.
-
-I ask whether she felt embarrassed about changing her mind.
-
-**TARA:** "A little. I had been defending the complicated explanation. Then I realised the simpler one was actually clearer."
-
-She is not pretending the group agrees on everything. Another member may still prefer the earlier transition. They can compare both versions during rehearsal, when everyone can hear the sequence in context.
-
-**CHOICE — What should she do before the next rehearsal?**
-
-- **Keep one reference version and wait for the group to hear it together.**  
-  Tara says that gives everyone the same starting point. She will not send a new edit unless the group identifies a real problem.
-- **Send both versions with a short explanation of the difference.**  
-  She agrees that the group can compare them, but she will not ask for a decision by message.
-- **Ask one member for feedback before the next group session.**  
-  She considers it, then decides that one person's preference might make her overcorrect. She would rather hear the full group.
-- **Leave the arrangement alone until the next rehearsal.**  
-  Tara says that may be the most sensible choice. The music needs time away from her ears.
-
-She closes the recording and asks whether I want tea. The scene does not make Candy the judge of her work. Tara has identified what she needs from the group and what she can leave until later.
-
-
-Tara says that one of the hardest parts of collaborating is knowing when to stop explaining. She used to think that if someone misunderstood her, the answer was to send a longer message. Sometimes that only gave everyone more sentences to interpret.
-
-**TARA:** "I don't want to become the person who sends a paragraph every time the group needs one clear instruction."
-
-She says the group has different ways of working. One person likes to hear a reference recording; another wants the written note; someone else understands the change only when they play it together. She cannot make everyone work the same way, but she can make sure they are all using the same version.
-
-I ask whether she worries that the simpler note makes her sound bossy.
-
-She says it can, if the wording tells people what to do without explaining why. She wants the note to describe the change, not judge the people who missed it.
-
-**CHOICE — What should the message include?**
-
-- **The exact section that changed.** Tara says this is the most useful detail.
-- **A short reference recording.** She agrees, as long as it is clearly labelled as the current version.
-- **A sentence about why the change was made.** She says that helps people understand the intention without making the note long.
-- **Nothing more until the next rehearsal.** She says the group already has enough information and can ask if something is unclear.
-
-She puts the phone down. The next rehearsal belongs to the group, not to the message thread.
-
-Tara says the group has also learned that not every disagreement needs to be solved before rehearsal. Sometimes they need to hear both versions in the same room.
-
-**TARA:** "A message can explain what changed. It can't tell you how it feels when everyone plays it together."
-
-She says she used to treat a disagreement in the group chat as if it meant the rehearsal had gone badly. Now she sees that some decisions need a shared attempt. People can arrive with different preferences and still make something together.
-
-I ask whether she finds that easier now.
-
-She says it is easier when she remembers that the group is not a jury. They are making music, not deciding whether she is good enough to continue.
-
-She closes the recording and leaves the next decision for the group. The rehearsal is allowed to remain unfinished until the people involved can hear it together.
-
-Tara says that when she was younger, she used to think a good collaborator was someone who could explain their idea until everyone agreed. Now she thinks a good collaborator is someone who can hear a different idea and decide whether it improves the work.
-
-**TARA:** "I don't have to like every suggestion. I do have to listen long enough to understand it."
-
-She says the group has started giving feedback in terms of what the music needs rather than what one person prefers. That has not removed disagreement, but it has made the disagreement more useful.
-
-I ask whether she ever feels that the group is changing her original idea too much.
-
-She says sometimes. When that happens, she needs to explain what matters to her and let the others respond. If the group chooses another direction, she can decide whether she still wants to be part of it. She does not need Candy to settle the question.
-
-**CHOICE — What matters most to her now?**
-
-- **Keeping the original intention.** She says the intention can remain even if the arrangement changes.
-- **Making the group version work.** She says collaboration sometimes means letting the result become different from the first idea.
-- **Being heard before the group decides.** She says that is important, but it does not guarantee agreement.
-- **Enjoying the rehearsal.** She says she does not want the process to become so serious that nobody enjoys making music.
-
-Tara puts the recording away. She will return to it with the group rather than keep revising it alone.
-
-Tara says she has started to understand that the group can disagree about an arrangement without disagreeing about whether they want to make music together.
-
-**TARA:** "I used to hear a different suggestion as someone saying my idea wasn't good. Now I try to hear what they're actually asking for."
-
-She says the group has different strengths. One person notices timing, another hears the transition, and someone else notices when the arrangement is too difficult to perform comfortably. She does not need to be the person who notices everything.
-
-I ask whether she feels more confident now.
-
-She says confidence is not the same as being certain. She is more willing to say what she thinks and more willing to change her mind when someone explains a useful reason.
-
-She says the next rehearsal will tell them more than another hour of messages. She closes the phone and leaves the work where it is.
----
 
 ## C2-28 — Two hours, two different squares
 
