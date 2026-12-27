@@ -988,7 +988,7 @@ She closes the folder and asks whether Candy wants tea before he goes. The proje
 
 The client-room thread reaches a clear outcome without claiming the room will never need adjustment. Ananya has completed the agreed work, the client understands the limits, and neither person has been made responsible for predicting every future use.
 
-**Continuity and outcome:** The client has accepted the flexible layout with the storage adjustment. The room's morning light, chair movement and cupboard clearance are now accounted for, but future uses may still require a new decision. If C3-11 was seen, use only its matching explanatory callback; if missed, do not invent Candy's earlier preference. Candy can comment on what he sees; Ananya owns the professional recommendation and the handoff.
+**Continuity and outcome:** The client has accepted the flexible layout with the storage adjustment. The room's morning light, chair movement and cupboard clearance are now accounted for, but future uses may still require a new decision. If C3-11 was seen, use only its matching explanatory callback; if missed, do not invent Candy's earlier preference. Ananya owns the professional recommendation and the handoff; Candy's earlier input changes only the framing callback.
 
 ## C3-20 — One complete run
 **Window:** Week Four, Friday evening, after C3-13; main story anchor.  
@@ -1014,14 +1014,11 @@ They begin. The first transition is clean. A later entry is a little late, but T
 
 Tara listens to the recording. She hears the late entry, but also notices that the rest of the group recovered without losing the rhythm. She says she wants to keep the recording as a reference and ask the group whether they want to adjust the entry or leave it for the next rehearsal.
 
-Candy can ask whether she is happy with the run, suggest another full run, or ask Rohan what he noticed.
+**CANDY:** It held together better than you expected.
 
-- Ask whether Tara is happy with it.  
-  **TARA:** I'm happy we got through it without stopping. I'm not pretending it's finished. That's a better place to be than where we started.
-- Suggest another full run.  
-  **ROHAN:** We can, but not right now. If we repeat it while we're tired, we'll start changing things just to feel busy.
-- Ask Rohan what he noticed.  
-  **ROHAN:** The late entry. Also that Tara didn't stop when it happened. That helped everyone else keep going.
+**TARA:** I was glad we got through it without stopping. I'm not pretending it's finished. That's a better place to be than where we started.
+
+**ROHAN:** The late entry is still there. But Tara didn't stop when it happened, and that helped everyone else keep going.
 
 Tara considers the recording again. She decides not to send a long list of corrections. She writes one note about the late entry and one about the successful recovery. The group can decide what to work on at the next rehearsal.
 
@@ -1161,7 +1158,7 @@ Ajja says the town changes even when nobody is making a point of it. A shop chan
 
 Ajji moves one cutting closer to the wall, where it will get indirect light. She asks whether it looks better.
 
-I can say yes, or admit I cannot tell.
+I study the cutting, but I cannot tell whether the leaves have shifted towards the light.
 
 **AJJI:** Neither can I, sometimes. That's why we wait.
 
