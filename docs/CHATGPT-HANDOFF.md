@@ -1,18 +1,20 @@
 ## Current handoff override — 27 December 2026 (first-draft writing target)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
-- **Current campaign material:** seven chapter screenplay documents plus thirty-one companion/expansion files across Chapters Three–Seven.
-- **Companion total:** **247 additional scenes / 83,149 raw words across 31 files**.
+- **Current campaign material:** seven chapter screenplay documents plus thirty-four companion/expansion files across Chapters Two–Seven.
+- **Companion total:** **262 additional scenes / 88,083 raw words across 34 files**.
 - **Latest additions:**
-  - `docs/CHAPTER-6-SIXTH-PASS-STORY-DRAFT.md` — 6 optional scenes / 2,363 raw / approximately 1,945 working story-body words, adding seasonal follow-through for the grandparents, Devika, Tara and Rohan, Kiran and Deepa, and Isha and Kabir.
-  - `docs/CHAPTER-7-SEVENTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,831 raw / approximately 1,452 working story-body words, extending Meera, Ananya, Devika, Isha and Rohan's independent continuations.
-  - `docs/CHAPTER-4-EIGHTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,667 raw / approximately 1,284 working story-body words, adding family-visit texture without a crisis or forced group event.
-- **Updated working count:** approximately **130,459 raw document words** and **104,825 story-body words**, leaving approximately **10,375 words** to the 115,200 first-draft target on the working measure. The filter excludes headings, metadata, integration notes, outcome ledgers and structural sections, but still includes stage directions; it is not a clean player-facing dialogue count or proof of normal-route playtime.
-- **Latest story-content commits:** `0d1db227c6bdd74ff7d2921d5171d5c09304e69e` (Chapter Seven) and `6fbac1776b4bdf49505d5368bfaae082404340d3` (Chapter Four). The latest exact-head workflow must be checked before claiming verification.
+  - `docs/CHAPTER-5-SEVENTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,628 raw / approximately 1,309 working story-body words, following through on the shared-square open afternoon.
+  - `docs/CHAPTER-3-SEVENTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,595 raw / approximately 1,234 working story-body words, showing existing work threads reaching practical use.
+  - `docs/CHAPTER-2-SEVENTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,711 raw / approximately 1,332 working story-body words, adding resident-to-resident follow-through around the shared space and family projects.
+- **Updated working count:** approximately **133,798 raw document words** and **108,700 story-body words**, leaving approximately **6,500 words** to the 115,200 first-draft target on the working measure. The filter excludes headings, metadata, integration notes, outcome ledgers and structural sections, but still includes stage directions; it is not a clean player-facing dialogue count or proof of normal-route playtime.
+- **Latest story-content commits:** `0d8698480c9675431ecc291fe794f678f6c01853` (Chapter Five), `715a0e875dbc710e16586878d55c997fff499f93` (Chapter Three) and `a7348c07f23a45be02f7748af5986e021fdf01b6` (Chapter Two).
 - **Next:** continue adding meaningful screenplay-body content until the working story-body count reaches 115,200. Only then begin the consolidated route, continuity, knowledge, accessibility and pacing pass.
 - **Scope:** documentation-only. No runtime scenes, flags, schedules, save data, features, assets or locked canon changed. No playthrough, Android validation or playtime result is claimed.
 
 ## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
+
+
 
 
 
