@@ -360,7 +360,7 @@ test('authored grandparents home inspection records survive the general save fla
     'home-inspected:living-room:family-photograph',
     'home-inspected:garden:tulsi-plant',
     'home-inspected:unknown-room:unknown-hotspot',
-    'home-inspected:kitchen:water-jug'
+    'home-inspected:kitchen:kettle'
   ];
   const retained = homeRooms.retainHomeInspectionFlags(raw, raw.slice(0, 500));
   assert.equal(retained.length, 503);
@@ -464,20 +464,24 @@ test('the shared action engine rejects resident-dependent actions without househ
 
 test('the shared action engine rejects named interactions when the required person is absent', () => {
   const started = visits.beginNeighbourHomeVisit('shetty-home', 4, { invited: false, familyAccess: false });
-  const absent = visits.performNeighbourHomeAction(started.state, 'living-room', 'game-shelf', 'play', ['isha-shetty']);
+  const livingRoom = visits.moveWithinNeighbourHome(started.state, 'living-room', { invited: false, familyAccess: false });
+  assert.equal(livingRoom.ok, true);
+  const absent = visits.performNeighbourHomeAction(livingRoom.state, 'living-room', 'game-shelf', 'play', ['isha-shetty']);
   assert.equal(absent.ok, false);
   assert.equal(absent.reason, 'required-resident-unavailable');
-  const present = visits.performNeighbourHomeAction(started.state, 'living-room', 'game-shelf', 'play', ['kabir-shetty']);
+  const present = visits.performNeighbourHomeAction(livingRoom.state, 'living-room', 'game-shelf', 'play', ['kabir-shetty']);
   assert.equal(present.ok, true);
 });
 
 
 test('the shared action engine requires every named participant in a joint conversation', () => {
   const started = visits.beginNeighbourHomeVisit('shetty-home', 4, { invited: false, familyAccess: false });
-  const onePresent = visits.performNeighbourHomeAction(started.state, 'living-room', 'living-sofa', 'talk', ['kiran-shetty']);
+  const livingRoom = visits.moveWithinNeighbourHome(started.state, 'living-room', { invited: false, familyAccess: false });
+  assert.equal(livingRoom.ok, true);
+  const onePresent = visits.performNeighbourHomeAction(livingRoom.state, 'living-room', 'living-sofa', 'talk', ['kiran-shetty']);
   assert.equal(onePresent.ok, false);
   assert.equal(onePresent.reason, 'required-resident-unavailable');
-  const bothPresent = visits.performNeighbourHomeAction(started.state, 'living-room', 'living-sofa', 'talk', ['kiran-shetty', 'deepa-shetty']);
+  const bothPresent = visits.performNeighbourHomeAction(livingRoom.state, 'living-room', 'living-sofa', 'talk', ['kiran-shetty', 'deepa-shetty']);
   assert.equal(bothPresent.ok, true);
 });
 
@@ -547,8 +551,8 @@ test('a saved visit cannot restore a family-only room for an invited guest', () 
   const familyAccess = { invited: false, familyAccess: true };
   const started = visits.beginNeighbourHomeVisit('ananya-home', 4, familyAccess);
   const livingRoom = visits.moveWithinNeighbourHome(started.state, 'living-room', familyAccess);
-  const familyRoom = visits.moveWithinNeighbourHome(livingRoom.state, 'family-room', familyAccess);
-  const privateStudy = visits.moveWithinNeighbourHome(familyRoom.state, 'ananya-study', familyAccess);
+  assert.equal(livingRoom.ok, true);
+  const privateStudy = visits.moveWithinNeighbourHome(livingRoom.state, 'ananya-study', familyAccess);
   assert.equal(privateStudy.ok, true);
   const snapshot = visits.getNeighbourHomeVisitSnapshot(privateStudy.state);
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: true, familyAccess: false }), null, 'an invitation must not grant family-only access after reload');
