@@ -185,6 +185,18 @@ He asks what I would do if I noticed the same person changing direction every da
 
 Ajja's point is not that people should never intervene. It is that attention should begin with respect. We return to the house without having solved anything, but I have a clearer idea of what the residents need to observe: the place, not the private lives of the people passing through.
 
+
+As we approach the gate, Ajja asks whether I remember this path from the times I visited as a child. If Candy says he remembers it clearly, Ajja asks which detail stayed with him and listens without correcting an incomplete memory. If Candy says he remembers very little, Ajja says that is natural.
+
+**AJJA:** "You came here for a few days at a time. You saw the house, the food, perhaps one or two walks. You didn't see the Tuesday morning when someone was late or the afternoon when rain changed everybody's plan."
+
+He says the neighbourhood has continued changing between visits. Candy does not have to pretend he knows it because he once knew the route as a child. The current familiarity will come from seeing how people use it now.
+
+I ask whether he misses the older version of the neighbourhood.
+
+**AJJA:** "Some things. Not all things. If I spend the whole day comparing today with twenty years ago, I won't notice what is good about today."
+
+He opens the gate and asks whether I want to walk with him again another morning. It is an invitation, not a scheduled obligation.
 ---
 
 ## C2-16 — The route people take
@@ -269,6 +281,18 @@ As I step away, I notice two people approaching the same corner from different d
 
 The route works for them because they can read one another's movement. A sign or a drawing cannot do all of that work.
 
+
+The regular turns the conversation towards the newspaper. There is a short item about a road closure farther across town. If Shankar is present, he says a route notice is useful when it reaches people before they need it; a passenger may see a notice at the stop and still not know whether the return journey is affected. If Basavaraj is present, he says a person may hear about a road change from a passenger, then discover the next day that the information was incomplete.
+
+**REGULAR:** "People don't always need more information. Sometimes they need the right information first."
+
+I ask whether people are patient when they have to wait. Shankar says some are, some are not. Basavaraj says the important thing is to make the reason for the wait understandable. Neither turns the answer into a complaint about the town.
+
+The regular asks whether I have found my own route through the neighbourhood yet. I say I am still learning which places are close and which paths are comfortable at different times.
+
+He says that is how most people learn: by trying a route, noticing what feels awkward, and remembering a small detail for next time. Nobody has to become an expert in the town to live in it.
+
+The conversation ends when another customer asks for tea. The regular returns to the newspaper or his next trip, and I leave with the sense that a useful route is partly made by the people who use it and partly by the information that helps them understand it.
 ---
 
 ## C2-17 — A photograph can wait
@@ -349,6 +373,29 @@ If Candy asks what she personally prefers, Meera says she likes photographs that
 
 She checks the camera battery, then puts it away. There is no photograph to review and no image to approve. The decision itself is the scene's outcome: the residents can learn from the place without needing to turn every moment into a picture.
 
+
+Meera asks whether I think she is being too cautious. I say that asking before photographing people seems reasonable, but I wonder whether it limits what she can show.
+
+**MEERA:** "It limits what I can take without asking. That's not the same as limiting the work."
+
+She says she has photographed public places for years, and she knows how quickly a picture can become a story about a person the photographer does not know. Someone standing alone may be waiting for a friend, trying to get out of the rain, or simply enjoying the shade. A photograph cannot tell the viewer which explanation is true.
+
+She is not against candid photography in every context. She is deciding what is appropriate for this particular project and what the images might be used to claim.
+
+I ask whether the camera makes people behave differently.
+
+**MEERA:** "Sometimes. Some people become very aware of it. Others ignore me. The moment I lift it, I'm part of the scene whether I want to be or not."
+
+She wants to make work that notices the town without asking everyone in it to perform for the frame. That may mean photographing a wet bench, light on the noticeboard, a path after the crowd has passed, or a detail that would normally be ignored.
+
+**CHOICE — What should the sequence leave with the viewer?**
+
+- **A sense of how the place changes through the day.** Meera says that gives the photographs a clear structure without claiming to represent every resident.
+- **A sense that the place belongs to the people who use it.** She likes the idea but says the images must show ordinary use rather than turn people into symbols.
+- **A record of small practical details.** She says that may be less dramatic, but it could be the most honest way to show how the square works.
+- **A feeling rather than a conclusion.** Meera smiles. "That's the answer I expected from someone who doesn't have to submit the photographs." A feeling can be valid as long as the caption does not disguise it as evidence.
+
+She does not ask me to approve the sequence. She has a better question for herself now: what can the images honestly show, and what must remain outside the frame?
 ---
 
 ## C2-18 — A sentence that sounds like an order
@@ -447,6 +494,27 @@ She is not asking for credit. She is explaining why the residents need to own th
 
 She returns to the two versions of the notice and crosses out the broad sentence. The page is less polished now, but it is more honest.
 
+
+Devika asks whether I think the shorter sentence sounds unfriendly. I say it sounds more direct, but perhaps a little less welcoming.
+
+**DEVIKA:** "A welcoming sentence can still be unclear. A clear sentence can still be polite. We shouldn't make those opposites."
+
+She says people sometimes soften a request until the actual instruction disappears. Other times they make a sentence sound firm because they are worried nobody will take it seriously. Both habits can create confusion.
+
+I ask whether the residents will find the distinction too technical.
+
+**DEVIKA:** "Then we should explain it in ordinary words. We don't need to remove the distinction."
+
+The residents do not need a document full of legal terms. They need to know which actions are optional, which concerns should be reported and which decisions have not yet been made. If the wording is too short to explain that, it is not actually simple.
+
+**CHOICE — How should the notice sound?**
+
+- **Direct and neutral.** Devika says this gives information without praising or scolding the reader.
+- **Warm and inviting.** She says warmth is welcome, provided the invitation does not become an implied obligation.
+- **Firm about the walking route, gentle about everything else.** She agrees that a practical instruction can be clear without making the notice sound like a warning.
+- **As short as possible.** She says brevity is useful only until it starts hiding the meaning.
+
+She sets the revised page aside. The wording is not final, but the distinction is now clear enough for the residents to discuss without confusing an invitation with an assignment.
 ---
 
 
