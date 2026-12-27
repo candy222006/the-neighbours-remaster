@@ -1745,7 +1745,7 @@ function restoreSave(raw: string): boolean {
     };
     const savedVisit = state.mode === 'free-roam' && restoredWorld.started
       ? restoreNeighbourHomeVisitSnapshot(candidate.activeNeighbourVisit, restoredWorld.dayIndex, {
-          invited: typeof candidate.flags === 'object' && Array.isArray(candidate.flags) && candidate.flags.includes('home-invited:' + String((candidate.activeNeighbourVisit as Record<string, unknown> | null)?.homeId ?? '')),
+          invited: state.flags.includes('home-invited:' + String((candidate.activeNeighbourVisit as Record<string, unknown> | null)?.homeId ?? '')),
           familyAccess: false
         })
       : null;
