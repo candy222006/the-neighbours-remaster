@@ -363,9 +363,9 @@ The proposal is ready to be tested. It is not a final layout, and Candy has not 
 ## C2-20 — The patch children leave open
 
 **Provisional window:** Saturday 20 June, morning.  
-**Location:** Shetty home, family living area and veranda.  
-**Cast:** Deepa and Kabir; include only household members whose presence is established by the actual schedule.  
-**Mainline role:** Give a child's experience real weight without making Kabir a miniature adult or transferring responsibility for the shared space to him.
+**Location:** Shetty home, where Deepa is around during the morning.  
+**Cast:** Deepa. Kabir is not present in this scene; his individual model-building arc remains separate.  
+**Mainline role:** Give a caregiver and school administrator's perspective on children's use of shared space without assigning children responsibility for adult decisions.
 
 Kabir has arranged cardboard pieces across the floor. A folded rectangle is a road. A small paper bus keeps getting stuck beside a tree made from a scrap of green card.
 
@@ -430,9 +430,9 @@ The cardboard tree falls over. Kabir puts it back in a different place and carri
 
 ## C2-21 — The work that cannot be promised
 
-**Provisional window:** Sunday 21 June, late afternoon.  
-**Location:** Shetty home veranda.  
-**Cast:** Kiran, if scheduled and already introduced; otherwise a short written update from him, without inventing a conversation.  
+**Provisional window:** Wednesday 24 June, evening.  
+**Location:** Shetty home, where Kiran is scheduled to be available.  
+**Cast:** Kiran; Devika's written wording note may be present, but Devika is not physically in the scene.  
 **Mainline role:** Apply the boundary between noticing a concern and taking responsibility for it to one concrete report. This is not a second introductory lecture about maintenance.
 
 Kiran has a photograph open on his phone. It shows one paving stone near the edge of the square. The angle is close enough to show that the surface is uneven, but it does not show what lies beneath it.
