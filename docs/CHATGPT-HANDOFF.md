@@ -1559,3 +1559,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Files:** `docs/CHAPTER-4-SCRIPT.md`, `docs/LONGFORM-NARRATIVE-CAMPAIGN.md`, `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`, this handoff.
 - **Scope:** story-only screenplay/documentation work. No feature/system review, runtime changes, tests, build, playthrough or Android-device validation.
 - **Next:** build Chapter Two's route/knowledge matrix first, resolving script labels against current runtime optionality and identifying alternatives/recovery paths. Then recalculate the full campaign route and expand only genuine mandatory progression.
+
+## Current handoff override — 27 December 2026 (Chapter Two route and knowledge matrix)
+
+- **New document:** `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md` records the intended 15–28 June route, current runtime anchors, optional encounters, screenplay-only scenes, schedule windows, knowledge ownership and missed-scene rules.
+- **Classification correction:** C2-04 is optional, matching the current runtime. It is no longer counted as a main-story route beat. C2-28's morning segment is missable; C2-41 is an optional alternate; the afternoon C2-28 segment remains independently available.
+- **Chapter Two inventory:** 46 sections; 34 screenplay-designated main-story units; approximately 45,531 scene-body words. Twelve sections are optional/alternate. This is not a clean route count and includes mutually exclusive branches/stage directions.
+- **Targets:** 5–6-hour Chapter Two normal-route target and overall eight-hour normal-route target remain unmet.
+- **Next:** verify each scene window against the resolver/schedule and remove repeated explanations before adding more content. Then calculate the shortest coherent player-facing route. Story-only; no feature review or runtime implementation.
