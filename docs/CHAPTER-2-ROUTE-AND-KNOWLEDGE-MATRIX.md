@@ -118,3 +118,37 @@ The approved Chapter Two target is 72,000–86,400 player-facing words on a norm
 6. Calculate the shortest coherent player-facing route after mutually exclusive branches are removed.
 7. Expand only the genuine central route toward 72,000–86,400 words. Do not add errands, shopping, idle time, or optional discoveries to reach the target.
 8. Defer line-level dialogue polish until the complete campaign stories are stitched together.
+
+
+## 7. Schedule verification — 27 December 2026
+
+The scene windows were checked against the current resident schedule in `src/world/daily-loop.ts`. The following named-character windows are consistent:
+
+- C2-15: Ajja is at the grandparents' home Monday morning.
+- C2-16: Basavaraj is at the Old Junction tea stall Tuesday morning.
+- C2-17: Meera is at the green path Wednesday morning. The screenplay header was corrected from Saturday to Wednesday to match this window.
+- C2-19: Ananya is at home Friday morning.
+- C2-20: Kabir and Kiran are both scheduled at the Shetty home Wednesday evening.
+- C2-22 and C2-49: Isha is at the Shetty home Thursday afternoon.
+- C2-26: Rohan is at the Nayak home Thursday evening.
+- C2-37: Tara is at the square Saturday evening after rehearsal.
+- C2-42: Deepa is at the Shetty home Monday morning.
+- C2-43: Devika is at home Thursday evening.
+- C2-44 and C2-21: Kiran is at the Shetty home Monday and Friday evenings respectively.
+- C2-45: Kavitha and Sandeep are both at the Nayak home Sunday morning; Rohan is not assumed present.
+- C2-46: Ananya is at home Tuesday morning.
+- C2-47: Meera is at the green path Friday morning.
+- C2-48: Tara is at the Nayak home Friday evening.
+- C2-50: Ajji and Ramesh are available at the market Tuesday afternoon. Leela is busy packing the last bundles, so her appearance remains a brief greeting, not an extended conversation.
+- C2-51: Ananya is at the market Thursday morning.
+- C2-52: Nikhil is serving customers at Corner Café Wednesday afternoon.
+- C2-54: Kavya is at the bakery Sunday afternoon.
+- C2-55: Ajja's lake walk is scheduled Friday afternoon. The screenplay now describes afternoon light and no longer calls it a morning walk.
+- C2-56: Ravi Stores is available for a visit Tuesday evening.
+- C2-01 and C2-12: Ananya, Meera and Devika have Saturday-afternoon square availability; the scene still admits only residents Candy has met and who are actually around.
+- C2-28 morning: Meera is at the green path Sunday morning. C2-41 alternate: Deepa and Kabir are at the Shetty home Sunday morning. C2-32: Ajja and Ajji are at home Sunday evening.
+- C2-04: Ajji is at home during the selected Tuesday, Wednesday or Friday evening optional window.
+
+The Candy-only observation scenes C2-23, C2-24, C2-25, C2-29 and C2-36 do not require a named resident to be present.
+
+**Resolver caution:** schedule presence is not the same as event availability. `getCharacterArcEvent` returns the first matching event in a fixed priority chain, so the eventual integration must test every mainline scene against higher-priority personal arcs. In particular, combined-cast screenplay scenes must not assume that two independent character events can both win the same resolver slot. Move or combine events deliberately rather than suppressing an unfinished character arc.
