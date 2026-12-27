@@ -382,12 +382,15 @@ The scene closes on Meera putting the camera away. The chapter does not reward t
 
 
 ## C3-06 — The print that looked right on a phone
+
 **Window:** Week Two, Tuesday or Thursday afternoon; main story anchor.  
 **Location:** Shetty home.  
 **Cast:** Isha; Candy. If Candy missed her earlier print-size conversation in Chapter Two, Isha briefly explains the project context before showing the proof.  
-**Thread:** Isha's visual communication work.
+**Thread:** Isha's visual communication work and the difference between a design that attracts attention and one that can be used.
 
-Isha is reviewing a printed proof for a college project. If Candy has not seen the earlier print-size test, she explains that the group is preparing a visual communication piece and that she has been trying to preserve its visual style while making the information readable. The colours looked balanced on her laptop, but the smallest information is difficult to read at actual size.
+Isha is reviewing a printed proof for a college project. If Candy has not seen the earlier print-size test, she explains that the group is preparing a visual communication piece and that she has been trying to preserve its visual style while making the information readable.
+
+The colours looked balanced on her laptop, but the smallest information is difficult to read at actual size.
 
 **ISHA:** It looked fine on the screen.
 
@@ -395,17 +398,67 @@ Isha is reviewing a printed proof for a college project. If Candy has not seen t
 
 **ISHA:** It looks fine if the person reading it has excellent eyesight and no reason to be in a hurry.
 
-She is preparing to explain the problem to her group. One teammate likes the visual style and does not want to reduce the decorative elements. Isha wants to preserve the character of the design while making the information usable.
+She has two printed versions of the same design on the table. One is colourful and visually busy. The other has fewer decorative elements and a larger information block. She has placed them far enough apart that they can be viewed without comparing every small detail.
+
+**ISHA:** I showed the first one to my group. They liked it.
+
+**CANDY:** That's good.
+
+**ISHA:** Then I showed it to someone who had to use it. They asked me where to look first.
+
+She says the question was simple, but she could not answer it without pointing to three different places. The group had been discussing whether the design looked distinctive. The outside reader had been trying to understand it quickly.
+
+Isha has not decided that the colourful version is wrong. She is annoyed because both versions solve one problem and create another.
+
+**ISHA:** I don't want to become the person who removes everything interesting because someone might not understand it. But I also don't want to defend a design that makes people work harder than they need to.
+
+She asks Candy to look at both sheets from the doorway.
 
 **CHOICE**
-- Suggest testing it from a normal reading distance.  
-  **ISHA:** I did. That's why I'm annoyed.
-- Ask which information must be understood first.  
-  **ISHA:** That's the question I need the group to answer before we argue about the colours.
-- Say the decoration is nice and should stay.  
-  **ISHA:** It can stay if it stops competing with the important part.
+- **Point to the place your eyes land first.**  
+  Candy points to the decorative title on the first version and the main information on the second.  
+  **ISHA:** So the first one wins attention. The second one wins usefulness. I need them to stop competing.
 
-Isha decides to take two versions to the next group discussion: one with a clearer hierarchy and one with the original decorative balance. She will explain the trade-off rather than silently changing the design for everyone.
+- **Ask which version the intended reader preferred.**  
+  **ISHA:** The simpler one. But they also said it felt less welcoming. That's fair feedback, even if it isn't the whole answer.
+
+- **Say the first one feels more memorable.**  
+  **ISHA:** It does. I want to keep that quality, not the confusion.
+
+She takes the two proofs to the doorway and holds them at the distance from which someone would normally read them. The information on the first version is difficult to find. The second is easier, but the page feels less welcoming.
+
+Isha explains that visual communication is not only making a page attractive. It is deciding what a person sees first, what they can understand quickly and what they might mistake for something else. A large heading can make a page look official even when it is only a draft. A decorative border can make a design feel finished before the information is ready.
+
+**ISHA:** If I make it look too final, people may think the decision is final. The design can accidentally say something the words don't.
+
+She has not decided that the simple version is automatically better. She circles one decorative element that can remain without interfering with the information. She moves another to the bottom margin.
+
+**CHOICE — What should she preserve?**
+
+- **Keep the stronger visual identity, but give the information more space.**  
+  Isha agrees. She keeps the colour and one illustration, but moves the decorative title away from the main instruction. The page still feels like the group's work, but the information has room.
+
+- **Prioritise the information and remove the decoration that competes with it.**  
+  She removes one element and enlarges the information block. The page is plainer, but the intended reader can find the important detail without being shown where to look.
+
+- **Take both versions to the group and ask them to test the reading order.**  
+  **ISHA:** That's better than asking which one they like. I can ask them to find the information first, then ask what they think of the style.  
+  She saves both proofs for the next discussion.
+
+Isha says she was treating criticism like a vote. One person likes this, another person likes that, so she felt she had to choose which person wins.
+
+**CANDY:** What are you doing now?
+
+**ISHA:** Asking what each person was trying to do when they looked at it.
+
+She places the two proofs in a folder. The next group discussion will include a specific test rather than a vague question about whether everyone likes the design.
+
+Before Candy leaves, Isha shows him a small note in the margin: *Readable at a glance; still feels like ours.* She has written it as a reminder, not a slogan.
+
+The scene ends with a direction for the next revision, not a finished college project. Isha has kept responsibility for the visual hierarchy and has not asked Candy to approve it.
+
+**Continuity and consequence:** If Candy missed the Chapter Two print-size conversation, Isha gives the short project recap before showing the proofs. This scene does not require C2-22 or any optional prior Isha meeting. The chosen design priority may be recalled in C3-19, but Candy does not become the designer or the group's decision-maker.
+
 
 ## C3-07 — Sound check, not a performance
 
