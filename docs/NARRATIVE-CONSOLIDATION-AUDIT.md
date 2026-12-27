@@ -196,20 +196,21 @@ The first selective integration pass has begun in the master screenplay drafts:
 These edits change screenplay documentation only. They do not add runtime scene keys, flags, schedules, resolver behaviour or save data. The mainline expansion document retains the source wording as an editorial reference and records which parts must not be scheduled twice.
 
 
-## 10. Mandatory-route word-count check — corrected scene-boundary pass
+## 10. Mandatory-route word-count check — expanded mainline pass
 
-A stateful count of the currently designated main-story scene sections gives the following **scene-body estimates**. It includes stage directions and all authored choice branches inside a mandatory scene, so it is an upper estimate of what a single player can actually see; it is not a clean dialogue-only route count.
+A stateful scene-body count of the current master scripts gives the following estimates. The figures include stage directions and all choice branches inside a mandatory scene, so they overstate what one player can read on a single route. They are not clean dialogue-only counts or verified playtime.
 
-| Chapter | Current mandatory scene-body estimate | Basis |
+| Chapter | Mandatory scene-body estimate | Basis |
 |---|---:|---|
-| One | 5,415 shortest declared path; 12,923 longest declared path | Structural graph audit; longest path is theoretical because positive-flag eligibility is not simulated |
-| Two | 1,446 | C2-01, C2-12 and C2-14; C2-02–C2-11 and C2-13 are optional arcs/callbacks |
-| Three | 1,612 | Six designated main-story scenes |
-| Four | 1,599 | Six designated main-story scenes |
-| Five | 1,017 | Six designated main-story scenes |
-| Six | 816 | Five designated main-story scenes |
-| Seven | 625 | Four designated main-story scenes |
+| One | 5,415 shortest declared path; 12,923 longest declared path | Structural graph audit; longest path remains theoretical because positive-flag eligibility is not simulated |
+| Two | 1,446 | C2-01, C2-12 and C2-14; the other character arcs/callbacks remain optional |
+| Three | 6,397 | Thirteen main-story anchors, including expanded Ananya, Isha, Meera and Tara/Rohan progressions |
+| Four | 5,605 | Thirteen main-story anchors, including Lakshmi, Nandini, Meera and Deepa/Kavitha progressions |
+| Five | 2,815 | Eight main-story anchors, including the open-afternoon responsibility discussion and aftermath |
+| Six | 3,110 | Eight main-story anchors, including both grandparents' perspectives and the outing aftermath |
+| Seven | 2,390 | Four main-story anchors, with expanded variable-cast ensemble and Candy's close |
 
-Using the shortest declared Chapter One path, the current mandatory scene-body estimate across Chapters One–Seven is approximately **12,530 words**. Using Chapter One's longest declared path gives approximately **20,038 words**. At the user's 240-words-per-minute planning rate, those are approximately **52 minutes** and **84 minutes**, respectively. Because the counts include mutually exclusive choices and stage directions, actual player-facing route text will be lower.
+The current mandatory scene-body estimate across Chapters One–Seven is approximately **27,178 words** using Chapter One's shortest declared path, or **34,686 words** using its longest declared path. At 240 words per minute, that is approximately **113–145 minutes** (1 hour 53 minutes to 2 hours 25 minutes). Actual player-facing route text will be lower because the counts include mutually exclusive choices and stage directions.
 
-This is a major gap against the intended eight-hour normal-playthrough story. The aggregate 118,261-word first-draft benchmark is met, but the normal route is not. Most of the remaining draft volume sits in optional companion scenes, mutually exclusive dialogue and unintegrated candidate material. The next story phase must convert enough distinct, meaningful material into accessible mainline progression, not relabel every optional scene as mandatory. Do not use free-roam, exploration, errands or repeated filler to close the gap.
+The mainline has grown substantially, but it remains well short of the intended eight-hour normal-playthrough story. The aggregate first-draft benchmark is already met; the separate route-length target is not. The next work must keep adding meaningful central progression and interwoven character arcs. Do not close the gap by relabelling every optional scene, padding with repetitive conversations, or counting free-roam, errands and everyday activities.
+
