@@ -836,3 +836,12 @@ Save compatibility review found that an older save can contain a valid active ne
 - Regression commit: 7c07f9246db2804b4f07565d98fbc318d679c680.
 - Latest #267 exact head: 7c07f9246db2804b4f07565d98fbc318d679c680; 63 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
 - Source inspection confirms reconciliation happens only after active visit validation and location matching. Tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
+
+
+### Phase 1 cross-midnight visit lifecycle coverage — 27 Dec 2026
+
+Reviewed the in-home action clock against the visit snapshot lifecycle. The runtime already advances an active visit's day index when a time-costing action crosses into the next in-game day and clears only that visit's completed-action ledger, allowing the same activity again on the new day while keeping the save snapshot aligned with the world day. Added a focused source regression assertion for this rollover ordering so future changes cannot silently leave an old-day snapshot active. No runtime change was needed.
+
+- Regression commit: 9274269e39f807eed0ac65eea8ccb3a1bdac8205.
+- Latest #267 exact head: 9274269e39f807eed0ac65eea8ccb3a1bdac8205; 64 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
+- The behavior is source-inspected and the regression test is authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
