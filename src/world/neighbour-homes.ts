@@ -41,6 +41,8 @@ export type NeighbourHomeHotspot = {
   actions: NeighbourHomeAction[];
   /** Action-specific authored feedback; unspecified actions use the shared fallback. */
   actionResponses?: Partial<Record<NeighbourHomeAction, string>>;
+  /** Specific household members who must be present for an authored action response. */
+  requiredResidentIds?: Partial<Record<NeighbourHomeAction, string[]>>;
   /** Optional narrative flag consumed by story/integration code. */
   storyFlag?: string;
 };
@@ -280,7 +282,8 @@ function hotspot(
   description: string,
   actions: NeighbourHomeAction[],
   actionResponses?: Partial<Record<NeighbourHomeAction, string>>,
-  storyFlag?: string
+  storyFlag?: string,
+  requiredResidentIds?: Partial<Record<NeighbourHomeAction, string[]>>
 ): NeighbourHomeHotspot {
   return {
     id,
@@ -288,6 +291,7 @@ function hotspot(
     description,
     actions,
     ...(actionResponses ? { actionResponses } : {}),
+    ...(requiredResidentIds ? { requiredResidentIds } : {}),
     ...(storyFlag ? { storyFlag } : {})
   };
 }
@@ -315,7 +319,7 @@ const meeraHome: NeighbourHome = {
       [
         hotspot('photo-wall', 'The photographs', 'A changing collection of Meera’s own photographs: street details, people, weather and small things most visitors might walk past.', ['look', 'browse']),
         hotspot('camera-bag', 'The camera bag', 'A well-used camera bag rests beside the low table. Its straps are softened from being carried around town.', ['look']),
-        hotspot('living-sofa', 'The sofa', 'A comfortable place to sit while Meera talks through whatever she has been photographing lately.', ['sit', 'talk'], { talk: 'Meera talks through a few photographs she has been working on. The conversation moves between the pictures and the small details of the town that caught her eye.' }, 'home-memory:meera-home:living-sofa')
+        hotspot('living-sofa', 'The sofa', 'A comfortable place to sit while Meera talks through whatever she has been photographing lately.', ['sit', 'talk'], { talk: 'Meera talks through a few photographs she has been working on. The conversation moves between the pictures and the small details of the town that caught her eye.' }, 'home-memory:meera-home:living-sofa', { talk: ['meera'] })
       ]),
     room('workroom', 'Photography workspace', 'invitation',
       'A practical work area with a computer, editing references, memory-card cases and prints in different stages of selection. The room is busy, but everything has a place Meera can find again.',
@@ -350,7 +354,7 @@ const devikaHome: NeighbourHome = {
       'The room is quiet and orderly. Books occupy a full wall, while a few personal objects and a comfortable chair keep the space from feeling like a waiting room.',
       [
         hotspot('library-shelves', 'The bookshelves', 'Legal references sit alongside novels, essays and books that have clearly been read more than once.', ['look', 'browse']),
-        hotspot('reading-chair', 'The reading chair', 'A neatly placed throw rests over the arm. The chair is angled towards the light rather than the television.', ['sit', 'talk'], { sit: 'You settle into the chair for a few minutes. The room is quiet without feeling empty.', talk: 'You and Devika talk in an unhurried way, with the books nearby giving the conversation an easy place to wander.' }, 'home-memory:devika-home:reading-chair'),
+        hotspot('reading-chair', 'The reading chair', 'A neatly placed throw rests over the arm. The chair is angled towards the light rather than the television.', ['sit', 'talk'], { sit: 'You settle into the chair for a few minutes. The room is quiet without feeling empty.', talk: 'You and Devika talk in an unhurried way, with the books nearby giving the conversation an easy place to wander.' }, 'home-memory:devika-home:reading-chair', { talk: ['devika'] }),
         hotspot('framed-print', 'The framed print', 'A restrained print hangs above a low cabinet. Its placement feels deliberate, not decorative for its own sake.', ['look'])
       ]),
     room('dining-area', 'Dining area', 'invitation',
@@ -400,8 +404,8 @@ const shettyHome: NeighbourHome = {
       'A comfortable shared room with family photographs, a practical sofa and a low shelf that Kabir seems to regard as an extension of his play area.',
       [
         hotspot('family-photographs', 'Family photographs', 'The photographs show ordinary family occasions and a few trips. They make the household feel close without turning the room into a display.', ['look']),
-        hotspot('game-shelf', 'Kabir’s building shelf', 'Wooden blocks and a few unfinished model pieces share the shelf with picture books and everyday objects.', ['browse', 'play'], { play: 'Kabir shows you the little structure he has been building. You help steady the base while he adds another piece, then he proudly explains what he wants to build next.' }, 'home-memory:shetty-home:game-shelf'),
-        hotspot('living-sofa', 'The sofa', 'A natural place to sit and talk when Kiran and Deepa have a moment between responsibilities.', ['sit', 'talk'], { talk: 'You spend a little time talking with Kiran and Deepa. The conversation stays practical and warm, with family routines filling in the details.' }, 'home-memory:shetty-home:living-sofa')
+        hotspot('game-shelf', 'Kabir’s building shelf', 'Wooden blocks and a few unfinished model pieces share the shelf with picture books and everyday objects.', ['browse', 'play'], { play: 'Kabir shows you the little structure he has been building. You help steady the base while he adds another piece, then he proudly explains what he wants to build next.' }, 'home-memory:shetty-home:game-shelf', { play: ['kabir-shetty'] }),
+        hotspot('living-sofa', 'The sofa', 'A natural place to sit and talk when Kiran and Deepa have a moment between responsibilities.', ['sit', 'talk'], { talk: 'You spend a little time talking with Kiran and Deepa. The conversation stays practical and warm, with family routines filling in the details.' }, 'home-memory:shetty-home:living-sofa', { talk: ['kiran-shetty', 'deepa-shetty'] })
       ]),
     room('kitchen', 'Kitchen and dining area', 'invitation',
       'The kitchen opens into the dining area. It is organised for a household with different schedules, school mornings and meals that rarely happen at exactly the same time.',
@@ -413,7 +417,7 @@ const shettyHome: NeighbourHome = {
       'A flexible room where Isha can work on visual projects and Kabir can spread out toys or building pieces. Their activities overlap without making the room feel like it belongs to only one person.',
       [
         hotspot('isha-design-board', 'Isha’s design board', 'A few visual references, colour studies and photographs are pinned together. It looks like an evolving project, not a finished presentation.', ['look', 'browse']),
-        hotspot('kabir-builds', 'Kabir’s building pieces', 'A small construction has been left mid-project. It is clearly important to its creator and may be rebuilt differently next time.', ['look', 'play'], { play: 'Kabir explains what the construction is supposed to become. You help hold a piece steady while he decides where the next part belongs.' }, 'home-memory:shetty-home:kabir-builds'),
+        hotspot('kabir-builds', 'Kabir’s building pieces', 'A small construction has been left mid-project. It is clearly important to its creator and may be rebuilt differently next time.', ['look', 'play'], { play: 'Kabir explains what the construction is supposed to become. You help hold a piece steady while he decides where the next part belongs.' }, 'home-memory:shetty-home:kabir-builds', { play: ['kabir-shetty'] }),
         hotspot('shared-books', 'The shared books', 'A mixture of picture books, school reading and magazines sits within easy reach.', ['browse', 'look'])
       ]),
     room('back-garden', 'Back garden', 'invitation',
