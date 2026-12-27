@@ -4364,10 +4364,10 @@ document.querySelectorAll<HTMLButtonElement>('[data-settings-tab]').forEach((but
 $('#cheat-character').addEventListener('change', updateRelationshipCheatPreview);
 $('#cheat-relationship-stat').addEventListener('change', updateRelationshipCheatPreview);
 $('#cheat-relationship-value').addEventListener('input', () => {
-  const value = Number($('#cheat-relationship-value').value);
+  const value = Number(($('#cheat-relationship-value') as HTMLInputElement).value);
   $('#cheat-relationship-output').textContent = value + ' / 10';
 });
-$('#cheat-money-apply').addEventListener('click', () => grantCheatFunds(Number($('#cheat-money-amount').value)));
+$('#cheat-money-apply').addEventListener('click', () => grantCheatFunds(Number(($('#cheat-money-amount') as HTMLInputElement).value)));
 document.querySelectorAll<HTMLButtonElement>('[data-cheat-money]').forEach((button) => button.addEventListener('click', () => {
   grantCheatFunds(Number(button.dataset.cheatMoney));
 }));
