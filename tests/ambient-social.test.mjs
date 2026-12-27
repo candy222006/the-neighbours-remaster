@@ -81,7 +81,7 @@ test('market and daily locations render ambient exchanges with optional join act
   assert.match(main, /className = 'daily-ambient-social'/);
   assert.match(main, /openPersonalActivity\(joinEvent\)/);
   assert.match(main, /openPersonalActivity\(marketJoinEvent\)/);
-  assert.match(main, /marketJoinButton\.hidden = !marketJoinEvent \|\| marketAlreadyJoined/);
+  assert.ok(main.includes('marketJoinButton.hidden = !canJoinAmbientConversation(ambientConversation, state.flags)'));
 });
 
 
@@ -158,6 +158,30 @@ test('joining an ambient conversation is optional, one-shot for that world day a
   assert.deepEqual(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 26), event);
   assert.equal(flags.includes(event.joinEvent.completeFlag), false);
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /state\.flags\.includes\(joinEvent\.completeFlag\)/);
-  assert.match(main, /state\.flags\.includes\(marketJoinEvent\.completeFlag\)/);
+  assert.ok(main.includes('marketJoinButton.hidden = !canJoinAmbientConversation(ambientConversation, state.flags)'));
+  assert.ok(main.includes('if (joinEvent && canJoinAmbientConversation(ambientConversation, state.flags))'));
+});
+
+test('completing an ambient join records its one-shot flag and hides the join on the next render', async () => {
+  const social = await loadModuleGraph('src/world/ambient-social.ts');
+  const activities = await loadModuleGraph('src/world/personal-activities.ts');
+  const flags = ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete', 'c2-shared-space-2-complete'];
+  const event = social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 26);
+  assert.ok(event?.joinEvent);
+  assert.equal(social.canJoinAmbientConversation(event, flags), true);
+  const selectedChoice = event.joinEvent.choices[1];
+  activities.applyPersonalActivityCompletionFlags(flags, event.joinEvent, selectedChoice);
+  assert.ok(flags.includes(selectedChoice.flag));
+  assert.ok(flags.includes(event.joinEvent.completeFlag));
+  assert.equal(social.canJoinAmbientConversation(event, flags), false);
+  activities.applyPersonalActivityCompletionFlags(flags, event.joinEvent, selectedChoice);
+  assert.equal(flags.filter(flag => flag === selectedChoice.flag).length, 1);
+  assert.equal(flags.filter(flag => flag === event.joinEvent.completeFlag).length, 1);
+  const nextDay = social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 33);
+  assert.ok(nextDay?.joinEvent);
+  assert.equal(social.canJoinAmbientConversation(nextDay, flags), true);
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.ok(main.includes('marketJoinButton.hidden = !canJoinAmbientConversation(ambientConversation, state.flags)'));
+  assert.ok(main.includes('if (joinEvent && canJoinAmbientConversation(ambientConversation, state.flags))'));
+  assert.ok(main.includes('applyPersonalActivityCompletionFlags(state.flags, event, choice)'));
 });

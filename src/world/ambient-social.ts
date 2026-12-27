@@ -322,3 +322,13 @@ export function resolveAmbientSocialConversationsForWindow(
     .map(locationId => resolveAmbientSocialConversation(day, period, locationId, flags, dayIndex, socialMemories))
     .filter((event): event is AmbientSocialConversation => event !== null);
 }
+
+
+/** Whether the current public conversation still offers its one optional join. */
+export function canJoinAmbientConversation(
+  event: AmbientSocialConversation | null,
+  flags: readonly string[]
+): boolean {
+  const completeFlag = event?.joinEvent?.completeFlag;
+  return Boolean(event?.joinEvent && (!completeFlag || !flags.includes(completeFlag)));
+}
