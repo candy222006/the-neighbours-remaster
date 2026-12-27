@@ -838,6 +838,28 @@ He explains that people sometimes move an object because it is the only thing th
 
 We turn back before the light fades. The rain has changed the route for this hour. It has not delivered a verdict on the whole design.
 
+Ajja asks whether I noticed how quickly people changed their route when the rain stopped. I say they seemed to know where the water would collect.
+
+**AJJA:** "Some of them know from experience. Others are seeing it for the first time. You cannot assume they all know the same thing."
+
+He remembers that the path can look dry from the entrance while a damp patch remains beneath the tree. He does not claim that every rainy day is the same. The direction of the wind, the length of the shower and the condition of the ground can all change what happens.
+
+If Meera is present, she says she could make a small sequence from the same location in different weather. Ajja asks whether she would need to show the people who use it.
+
+**MEERA:** "No. I can show the water and the path. I don't need to make anyone part of the picture."
+
+She considers whether a photograph of the damp patch might be misunderstood as proof of a drainage problem. She decides that a caption should say only what she knows: it rained, the water crossed this section, and the image was taken from a safe position. The cause remains unconfirmed.
+
+I ask whether the residents should wait until the next rain before changing the layout.
+
+**AJJA:** "They can learn from this rain without pretending it answers every question. If something needs a technical check, that should happen through the proper route. The bench discussion can continue separately."
+
+He says that people sometimes want one decision to solve several problems because it is easier to explain. But a good decision begins by keeping different questions separate.
+
+Before we leave, he asks whether I would rather walk back along the same path or take the road. The path is still damp. I can choose the longer road without it being treated as avoidance.
+
+The rain has given the residents one more observation, not a new responsibility.
+
 ---
 
 ## C2-24 — The corner after school
@@ -891,6 +913,29 @@ As the group thins, the square changes again. One child leaves with a parent. An
 
 The scene closes on the ordinary movement of the square. The adults have another perspective to consider, but the children have not been made responsible for designing it.
 
+Deepa asks whether I noticed how the children changed their games when more people arrived. I say one group moved towards the wall while another stayed near the open patch.
+
+**DEEPA:** "They adjusted. That doesn't mean the space was perfect. It means they found a way to keep playing."
+
+She says she does not want the residents to make a layout that assumes children will always behave predictably. Children may run, stop, change direction, or leave something behind for a moment. Adults should make reasonable room for that without turning the square into a playground that excludes everyone else.
+
+If Kabir is present, he comes back with the paper spinner and asks whether the breeze is stronger near the entrance. He tries it once, then decides the veranda is better. Deepa lets him make the choice. If he is absent, she describes no specific Kabir activity; the conversation stays with the children Candy has actually seen.
+
+**CHOICE — What does a good shared space allow?**
+
+- **A child to change direction without crossing the main route.**  
+  Deepa agrees that this is worth observing, but says the layout should not assume children will use only one patch.
+- **A parent to wait nearby without blocking the path.**  
+  She says that matters too. A parent should not have to choose between watching a child and leaving room for someone else to pass.
+- **A person to pass through without joining the activity.**  
+  Deepa says that may be the most easily forgotten use. Someone can be in the square without wanting to participate.
+- **A quiet moment when nobody is playing.**  
+  She agrees. The square does not need to be busy to be useful.
+
+She says the residents should avoid turning observations into rules about how children ought to behave. The space can support considerate use, but it cannot make every person move in the same way.
+
+When we leave, the paper spinner is back on the veranda table. Kabir has moved on to something else. Deepa returns to her own evening rather than staying behind to supervise the square.
+
 ---
 
 
@@ -942,6 +987,31 @@ A message arrives on Sandeep's phone. He checks it, replies with a short confirm
 
 Kavitha returns to her papers. The scene does not establish a new survey, a group chat or a formal consultation process. It adds one principle to the discussion: people who are not present still deserve an honest explanation, and their absence should not be treated as consent.
 
+Kavitha asks whether the notice will remain on the board after the trial begins. She says a person who passes the square once a week may see it only after the bench has already moved.
+
+Sandeep says that information has a useful life. A notice that explains yesterday's decision but not today's arrangement can create more confusion than no notice at all.
+
+**SANDEEP:** "If the plan changes, the page has to change. Otherwise people keep following the version they saw first."
+
+Kavitha is careful not to turn this into a demand for daily updates. She says the residents should update the notice when something material changes, not every time someone moves a chair a few inches.
+
+I ask who should be responsible for changing it.
+
+Kavitha says that should be agreed by the residents who are already handling the notice, but the role must remain small and voluntary. Sandeep adds that it should not become an expectation that the same person is always available.
+
+**CHOICE — How much information should stay visible?**
+
+- **Keep the current trial status and the next review point.**  
+  Kavitha agrees that these are the two details most likely to help someone arriving later.
+- **Keep a short record of what changed.**  
+  Sandeep says a brief note may help, as long as it does not become a minutes document nobody reads.
+- **Remove old details once they are no longer useful.**  
+  Kavitha says that is sensible. A noticeboard should not become an archive of every version.
+- **Leave the page unchanged until the residents agree on the next step.**  
+  Sandeep says that can be fair for a short period, but the page should still say the current arrangement is temporary.
+
+They do not volunteer to manage the notice. They have helped identify what a late reader needs, and the responsibility remains with the residents who choose to take it on.
+
 ---
 
 ## C2-26 — A game without a host
@@ -989,6 +1059,33 @@ The scene ends without a promise to meet on a fixed evening. Rohan saves the gam
 
 The friendship becomes a little more comfortable because neither person has to turn a free evening into an obligation.
 
+If we play, Rohan lets the first round finish without stopping to explain every mistake. When I ask about one control, he shows me once, then lets me try again. The game is not the point of the scene; it is a way for the two of us to share an activity without arranging an audience.
+
+After the round, Rohan asks whether I prefer games where the rules are clear from the start or games where you learn by trying. He has a preference, but he does not assume mine should match it.
+
+**ROHAN:** "I like knowing enough to start. I don't need to know every possible thing before I play."
+
+I say that sounds like the opposite of how he planned the group night.
+
+He laughs.
+
+**ROHAN:** "I know. I turned a casual evening into an event plan. I thought if I organised it properly, nobody would feel left out. Then I spent so much time managing the plan that I wasn't really there."
+
+He says he still wants people to feel welcome. He simply does not want every awkward pause to become his responsibility.
+
+**CHOICE — What would make a future game night easier?**
+
+- **Let people arrive and join without a fixed order.**  
+  Rohan says that works for games where the group can change naturally. He would still explain the rules, but he would not track everyone's turns like a tournament.
+- **Choose one game in advance and let people opt out.**  
+  He likes the clarity, provided nobody treats opting out as a problem.
+- **Have a smaller evening with only a couple of people.**  
+  He says he enjoys that too. A group is fun, but it is not automatically better.
+- **Don't plan another one yet.**  
+  Rohan agrees. He can decide later whether he wants to host again. He does not need to turn this conversation into a promise.
+
+If Candy declines to play, Rohan still shares the same thought while browsing the list. He is not disappointed or cold. The scene gives their friendship room to be ordinary.
+
 ---
 
 ## C2-27 — The rehearsal that can stop
@@ -1027,6 +1124,31 @@ She puts the phone down and stretches her fingers. The choice is not whether she
 If Candy has not experienced the earlier optional rehearsal conversation, Tara gives the context herself: the group has been adjusting a transition, and she is satisfied that everyone now understands the current version. She does not claim Candy helped write the earlier message.
 
 The scene ends with Tara choosing to leave the recording alone. She can still care about getting it right without spending the whole day proving that she cares.
+
+Tara says the group has had a few rehearsals where everyone arrived with a slightly different understanding of the same instruction. It was frustrating, but it taught her that a clear recording is sometimes more useful than a long explanation.
+
+**TARA:** "I kept thinking if I explained it one more time, everyone would hear exactly what I meant. But I was explaining it differently every time."
+
+She says one member of the group suggested keeping a single reference recording and writing the change in one sentence. Tara resisted at first because she thought the note would make the arrangement sound simpler than it was. Later she realised the note did not need to contain the music. It only needed to tell people what to listen for.
+
+I ask whether she felt embarrassed about changing her mind.
+
+**TARA:** "A little. I had been defending the complicated explanation. Then I realised the simpler one was actually clearer."
+
+She is not pretending the group agrees on everything. Another member may still prefer the earlier transition. They can compare both versions during rehearsal, when everyone can hear the sequence in context.
+
+**CHOICE — What should she do before the next rehearsal?**
+
+- **Keep one reference version and wait for the group to hear it together.**  
+  Tara says that gives everyone the same starting point. She will not send a new edit unless the group identifies a real problem.
+- **Send both versions with a short explanation of the difference.**  
+  She agrees that the group can compare them, but she will not ask for a decision by message.
+- **Ask one member for feedback before the next group session.**  
+  She considers it, then decides that one person's preference might make her overcorrect. She would rather hear the full group.
+- **Leave the arrangement alone until the next rehearsal.**  
+  Tara says that may be the most sensible choice. The music needs time away from her ears.
+
+She closes the recording and asks whether I want tea. The scene does not make Candy the judge of her work. Tara has identified what she needs from the group and what she can leave until later.
 
 ---
 
