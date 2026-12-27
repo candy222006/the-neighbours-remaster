@@ -1,5 +1,10 @@
 # Chapter Four — Ninth-Pass Story Draft: Nandini's Work in Progress
 
+## Integration status
+
+C4-N01, C4-N03 and C4-N04 are integrated into C4-15's project explanation and protected personal hour. C4-N05 is integrated into C4-17's departure discussion. C4-N02 remains an optional Sunday-evening conversation with Ajja; it is not a prerequisite for Nandini's main-story project arc.
+
+
 **Status:** Additional first-draft screenplay material. Optional, provisional, not locked canon and not implemented.  
 **Campaign window:** August–September 2026.  
 **Perspective:** First-person Candy POV.  
@@ -11,7 +16,7 @@ The project itself remains the one already established in Chapter Four. Do not i
 
 ## C4-N01 — The explanation that gets shorter
 
-**Window:** During Nandini's visit; optional.  
+**Status:** Integrated into C4-15. Do not schedule separately.  
 **Location:** Grandparents' home, dining area.  
 **Cast:** Nandini, Lakshmi, Candy.
 
@@ -46,7 +51,8 @@ She deletes one repeated sentence and reads the paragraph again. It is clearer, 
 
 ## C4-N02 — Ajja asks the ordinary question
 
-**Window:** During Nandini's visit; optional.  
+**Window:** Week Six, Sunday evening; optional.
+**Location:** Grandparents' home, veranda.  
 **Location:** Grandparents' home, veranda.  
 **Cast:** Nandini, Srinivasa, Candy.
 
@@ -83,7 +89,7 @@ Ajja nods. He does not offer a solution or claim to understand the course. Nandi
 
 ## C4-N03 — Amma reads it without grading it
 
-**Window:** Later during the visit; optional, after C4-N01 or another established project conversation.  
+**Status:** Integrated into C4-15. Do not schedule separately.  
 **Location:** Grandparents' home, living area.  
 **Cast:** Lakshmi, Nandini, Candy.
 
@@ -121,7 +127,7 @@ Amma gives the page back. Nandini saves the revision but keeps the earlier versi
 
 ## C4-N04 — The hour she keeps for herself
 
-**Window:** Late in the visit; optional.  
+**Status:** Integrated into C4-15. Do not schedule separately.  
 **Location:** Grandparents' home.  
 **Cast:** Nandini, Candy.
 
@@ -150,7 +156,7 @@ She returns to the page. The scene does not reward Candy for waiting or penalise
 
 ## C4-N05 — The work goes home with her
 
-**Window:** Near the end of the family visit; optional.  
+**Status:** Integrated into C4-17. Do not schedule separately.  
 **Location:** Grandparents' home, front veranda.  
 **Cast:** Nandini, Lakshmi, Candy.
 
