@@ -1,3 +1,12 @@
+## Current handoff override — 28 December 2026 (grandparents' evening scene flows without a menu)
+
+- **C2-32 — The hour when nobody stops:** converted the seat-position exchange into a single natural sequence. Ajja and Ajji make a small temporary adjustment themselves; Candy is not asked to choose or mediate. The scene then continues into the existing longer-stay family conversation.
+- This preserves the household's comfortable disagreement and the rule that Candy is not assigned a chore or made responsible for resolving it.
+- **C2-26 — A game without a host** also remains a continuous, menu-free encounter after its rewrite. C2-58 retains the meaningful invitation decision and conditional callback.
+- **Updated:** docs/CHAPTER-2-SCRIPT.md. No runtime keys, flags, schedules, resolver logic or save behaviour changed.
+- **Next:** continue the chapter-by-chapter dialogue-flow conversion and meaningful mainline expansion. The 5–6-hour Chapter Two target and eight-hour campaign route remain unmet.
+
+
 ## Current handoff override — 28 December 2026 (Rohan scene converted to continuous dialogue)
 
 - **C2-26 — A game without a host:** rewritten as one continuous, menu-free encounter. Candy and Rohan play a short round, talk about group hosting and responsibility, and leave the friendship open to another game or conversation without a scheduled commitment.
