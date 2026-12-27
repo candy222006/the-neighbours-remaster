@@ -283,3 +283,39 @@ A fresh comparison against the current plan baseline `c826c4c301bae658492c2b7e5f
 
 
 - Rechecked the exact heads for the existing income, phone and computer feature PRs. Their recorded Verify runs passed on #211 (run #52083839425), #230 (#52100705150), #232 (#52099331065), #233 (#52099475269), #234 (#52100343164), #238 (#52108208020), #239 (#52108391345), #240 (#52108752196), #241 (#52109483424), #242 (#52111103021), #243 (#52112251524) and #244 (#52117890014). Each inspected build job completed successfully, including story/relationship validation and type-check/production build. These PRs remain open and unmerged; verification is not merge approval.
+
+
+## Expanded Phase 0 inventory audit — 27 Dec 2026
+
+The repository-wide open-PR scan found additional already-started feature work that must be accounted for before Phase 0 can close. These are existing branches, not permission to merge them. Preserve their ownership and integrate in dependency order.
+
+### Existing current-main feature branches with successful exact-head Verify
+- **#226 Character attributes, skills, needs and progression** — exact head `7924e1100dc8a4f22e1fbbe096cc60a46c4453da`; Verify #52094584092 passed story/relationship validation and TypeScript/production build. It adds a character-development model and period/activity progression. Its patch also includes `developer-tools.ts`, which overlaps #225; reconcile/deduplicate rather than merging both blindly.
+- **#227 Shared room navigation** — exact head `c4d159577005213526b53451b8fbf9c058a60b2b`; Verify #52096937615 passed. It centralizes navigation across grandparents' and neighbour homes. It overlaps the expanded grandparents' home #256 in the home-visit/room-navigation area; integrate after comparing against #256.
+- **#228 Shop inventory persistence after loading saves** — exact head `d0033b3e080c5de8f87ed11438dd903dfaffc1d3`; Verify #52097287868 passed. It validates/restores known inventory IDs and connects market/pharmacy catalogues to economy normalization. It touches the interaction/economy test surface also changed by #258/#259; reconcile serially.
+- **#229 Offline searchable computer browser** — exact head `4d82e09e9acb4282715d0175385ee9cb7021afaf`; Verify #52098487453 passed. It extends `computer.ts` and `main.ts`; integrate as part of the computer feature group with #239–#244, avoiding parallel overlapping merges.
+- **#236 Last Stand offline battle-royale game** — exact head `bbef7d9b0b6f65f3cad2cf399429f212697440f3`; Verify #52103441297 passed. It is a distinct phone game feature and is extended by #246.
+- **#237 Harbour Days computer management simulation** — exact head `5ec72d7b6cc6299baec8147adcad58d85ed196a1`; Verify #52103381752 passed. It is a distinct deeper computer simulation and is extended by #245.
+
+### Stacked dependencies and overlaps
+- **#225 Settings and safe developer cheats** is based on #220's cinematic main-menu branch; no standalone main-target Verify run. #226 independently adds the same developer-tools module, so these two must be deduplicated when integrated. Preserve safe validation and avoid exposing cheats as normal progression.
+- **#245 Harbour Days forecasts/history** is stacked on #237. No standalone main-target Verify run; verify after the Harbour Days foundation is integrated.
+- **#246 Last Stand tactical radar** is stacked on #236. No standalone main-target Verify run; verify after Last Stand foundation integration.
+- **#247 Last Stand Android touch controls** is stacked on #246. Keep with the Phase 6 Android pass as previously agreed; do not let it pull the broad Android optimization phase forward.
+- **#217 menu visual direction / #220 main-menu redesign** remain user-approved main-menu work; #225 depends on #220. The menu can be reviewed as one ordered group. No new artwork changes beyond the approved menu redesign.
+- **#224 Chapter Three story route** belongs to Avi's story ownership; do not edit or absorb it into Mira's non-story feature work.
+- **#153 audio foundation** remains paused unless Avi/user explicitly reopens it; retain peaceful nature/home ambience only, no traffic, horns or vehicle sounds.
+- **#1 art-bible/environment continuity** remains under the existing artwork/upload ownership hold; do not modify art or character assets.
+
+### Integration risk map
+- #225/#226 overlap in `src/main.ts`, `src/style.css` and the new `src/world/developer-tools.ts`.
+- #227/#256 overlap around room visits and home-room expansion.
+- #228/#258/#259 overlap around economy/inventory normalization and regression tests.
+- #229/#239–#244 share computer app model/UI files; integrate as a computer group after checking each dependency.
+- #230/#236 share phone UI integration surface; integrate phone additions serially.
+- #237 → #245 and #236 → #246 → #247 are explicit dependency chains.
+- #261 → #263/#264/#265 remains the public-destination dependency chain; #262 is a current-main boutique feature with overlapping public-place UI.
+- Do not merge parallel PRs solely because each is green. Reconcile overlaps, run verification on the final combined head, and leave merge decisions to Avi.
+
+### Phase 0 remaining work
+The audit now accounts for all currently open non-story feature branches discovered in the repository. Remaining Phase 0 work is to prepare ordered integration slices for the home, economy, public destinations, phone/computer apps and standalone simulations; confirm Avi's review/merge decisions; then begin Phase 1 only when the foundations are actually integrated. Successful CI on an individual PR is not proof that the combined game is integrated or playable.
