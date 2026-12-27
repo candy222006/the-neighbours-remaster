@@ -2016,3 +2016,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - **Integration candidate:** branch `integration/mira-home-navigation-mainline`, created from main after #224/#256 integration. The 14 source/test files from #267 were transplanted onto current main without copying the old stacked base history. This candidate now needs exact-head CI and conflict/status verification before any merge.
 - **Next step:** open a main-based PR from `integration/mira-home-navigation-mainline`, inspect its exact diff, run Verify, fix any failures, then merge only if the exact head is green and GitHub reports clean/mergeable. Do not claim manual playthrough, Android-device test or APK.
 - **Creative scope:** Mira owns feature implementation; Avi retains creative direction. Environment-art production remains Avi-owned but is not part of this systems PR. No Mira features beyond the authorised review were assessed.
+
+
+### Phase 1 mainline integration candidate — 28 December 2026
+
+- Opened PR #268 from `integration/mira-home-navigation-mainline` to `main`: https://github.com/candy222006/the-neighbours-remaster/pull/268
+- Exact head: `497a41e67c7a207f802f45e6f7cb313e0b99f0c8`; based on main `ed99dbcc33578974e9b68f17c48e04a4066906b7`; 12 changed files (11 implementation/test files plus this handoff).
+- GitHub Actions Verify run #52180714573 is running on this exact head. At the latest check, story/relationship validation was in progress; type-check/build had not started.
+- The original stacked PR #267 was closed as superseded, with a link to #268. Its source branch remains available.
+- **Next step:** wait for exact-head Verify; inspect any failure and fix it on this candidate. Merge only if the exact head passes and the PR is clean/mergeable. No playthrough/device/APK claim.
