@@ -2,6 +2,7 @@ import {
   canEnterNeighbourRoom,
   getNeighbourHome,
   getNeighbourRoom,
+  NEIGHBOUR_HOMES,
   type NeighbourHomeAction,
   type NeighbourHomeHotspot,
   type NeighbourHouseId
@@ -155,16 +156,42 @@ export function getNeighbourHomeVisitSnapshot(state: NeighbourHomeVisit | null):
 }
 
 
-/** Derive the next visit number from retained history without depending on its length. */
-export function getNextNeighbourHomeVisitNumber(flags: string[], homeId: NeighbourHouseId): number {
+export type NeighbourHomeVisitNumbers = Record<NeighbourHouseId, number>;
+
+/** Reconcile saved visit high-water marks with any history still retained by older saves. */
+export function normalizeNeighbourHomeVisitNumbers(
+  raw: unknown,
+  flags: string[] = []
+): NeighbourHomeVisitNumbers {
+  const source = raw && typeof raw === 'object' && !Array.isArray(raw)
+    ? raw as Record<string, unknown>
+    : {};
+  return Object.fromEntries(NEIGHBOUR_HOMES.map(home => {
+    const saved = source[home.id];
+    const highWater = Number.isSafeInteger(saved) && (saved as number) >= 0 ? saved as number : 0;
+    return [home.id, Math.max(highWater, getHighestNeighbourHomeVisitNumber(flags, home.id))];
+  })) as NeighbourHomeVisitNumbers;
+}
+
+function getHighestNeighbourHomeVisitNumber(flags: string[], homeId: NeighbourHouseId): number {
   const prefix = 'neighbour-home-visit:' + homeId + ':';
   let highest = 0;
   for (const flag of flags) {
     if (!flag.startsWith(prefix)) continue;
     const suffix = flag.slice(prefix.length);
-    if (!/^\d+$/.test(suffix)) continue;
+    if (!/^\\d+$/.test(suffix)) continue;
     const value = Number(suffix);
     if (Number.isSafeInteger(value) && value > highest) highest = value;
   }
-  return highest + 1;
+  return highest;
+}
+
+/** Derive the next visit number from saved high-water state and any retained history. */
+export function getNextNeighbourHomeVisitNumber(
+  flags: string[],
+  homeId: NeighbourHouseId,
+  previousNumber = 0
+): number {
+  const savedHighWater = Number.isSafeInteger(previousNumber) && previousNumber >= 0 ? previousNumber : 0;
+  return Math.max(savedHighWater, getHighestNeighbourHomeVisitNumber(flags, homeId)) + 1;
 }
