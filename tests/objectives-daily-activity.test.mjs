@@ -3,16 +3,43 @@ import assert from 'node:assert/strict';
 import ts from 'typescript';
 import { readFile } from 'node:fs/promises';
 
-async function loadModule(path) {
+async function loadModule(path, importOverrides = {}) {
   const source = await readFile(new URL(path, import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
+  let javascript = ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
-  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  for (const [specifier, replacement] of Object.entries(importOverrides)) {
+    javascript = javascript.replaceAll(`'${specifier}'`, JSON.stringify(replacement));
+    javascript = javascript.replaceAll(`"${specifier}"`, JSON.stringify(replacement));
+  }
+  const url = 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+  return { module: await import(url), url };
 }
 
-const daily = await loadModule('../src/world/daily-loop.ts');
-const personal = await loadModule('../src/world/personal-activities.ts');
+const { module: places, url: placesUrl } = await loadModule('../src/world/places.ts');
+const { module: daily } = await loadModule('../src/world/daily-loop.ts', { './places': placesUrl });
+const { module: personal } = await loadModule('../src/world/personal-activities.ts');
+
+test('world-state normalization accepts every canonical town location', () => {
+  for (const location of places.townLocations) {
+    const normalized = daily.normalizeWorldState({ ...daily.DEFAULT_WORLD_STATE, locationId: location.id });
+    assert.equal(normalized.locationId, location.id, `Expected ${location.id} to remain a valid location`);
+  }
+});
+
+test('daily activities and resident schedules use only canonical town locations', () => {
+  for (const activity of daily.WORLD_ACTIVITIES) {
+    assert.equal(places.isKnownTownLocation(activity.locationId), true, `Unknown activity location: ${activity.locationId}`);
+  }
+  for (const person of daily.WEEKLY_SCHEDULE) {
+    assert.equal(places.isKnownTownLocation(person.locationId), true, `Unknown schedule location: ${person.locationId}`);
+  }
+});
+
+test('world-state normalization safely falls back for unknown location IDs', () => {
+  const normalized = daily.normalizeWorldState({ ...daily.DEFAULT_WORLD_STATE, locationId: 'not-a-town-location' });
+  assert.equal(normalized.locationId, 'home');
+});
 
 test('Ananya’s accepted Saturday invitation unlocks only the Saturday morning lane activity', () => {
   const accepted = ['met-ananya', 'objective:ananya-lane-cleanup:accepted'];
