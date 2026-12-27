@@ -2393,12 +2393,61 @@ export const chapterOneStory: Story = {
     ]
   },
   'tuesday-homecoming-kitchen': {
-    speaker: 'Saraswathi', background: 'living-room', day: 'TUESDAY', period: 'AFTERNOON', next: 'wednesday-morning',
+    speaker: 'Saraswathi', background: 'living-room', day: 'TUESDAY', period: 'AFTERNOON', next: 'tuesday-evening',
     text: `She moves the plate closer and shows me which leaves can still be used. The work is simple, but she has a particular order: wash first, trim after, keep the stems separate. I ask whether she always did it this way. “Not always. Your great-grandmother had a different method, and I spent years insisting mine was faster.” She smiles at the memory. “Then I realised I had copied half of hers without noticing.” A little later she asks whether I remember helping her with this when I was small. I remember sitting on the floor and being trusted with the easiest pieces. “You were very serious about it,” she says. “You thought every leaf had to be perfect.” She taps the plate. “Now you can be less serious. This is only lunch.”`
   },
   'tuesday-homecoming-veranda': {
-    speaker: 'Srinivasa', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON', next: 'wednesday-morning',
+    speaker: 'Srinivasa', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON', next: 'tuesday-evening',
     text: `Ajja listens while I describe the tea stall and the owner recognising the family. He smiles when I mention the junction. “The regulars have been arguing about the road for years,” he says. He recognises one of them from the sound of his complaints. “He has been predicting the end of that road for fifteen years.” I ask whether he goes there every morning. “Not every morning. Some mornings I go to the other stall.” He says this as though he has revealed a complicated secret. I ask what the difference is. “At one place they make stronger tea. At the other, people mind their own business.” He considers the question again. “Actually, the people are the same. It depends on what mood I am in.” He tells me the stall used to have a wooden bench outside, before the owner replaced it with plastic chairs. He still prefers standing near the counter. “Come by a few more times. Then you'll know which stall you like better.”`
+  },
+  'tuesday-evening': {
+    speaker: 'Narration',
+    background: 'living-room',
+    effect: 'breeze',
+    day: 'TUESDAY',
+    period: 'EVENING',
+    text: `The afternoon heat loosens as the light moves away from the veranda. Dinner is still some time off. Ajji is in the kitchen, sorting out the last things for the meal; Ajja has taken his newspaper outside. Neither of them assumes I need to be occupied. I can spend a little more time with them, or let the evening be mine.`,
+    choices: [
+      { label: 'Help Ajji set the table and stay for dinner.', next: 'tuesday-evening-table' },
+      { label: 'Join Ajja on the veranda for a quiet conversation.', next: 'tuesday-evening-veranda' },
+      { label: 'Take the evening to yourself and settle upstairs.', next: 'tuesday-evening-quiet' }
+    ]
+  },
+  'tuesday-evening-table': {
+    speaker: 'Saraswathi',
+    background: 'living-room',
+    day: 'TUESDAY',
+    period: 'EVENING',
+    next: 'wednesday-morning',
+    text: `I help Ajji carry the plates in and place the water jug near the end of the table. She checks the arrangement once, then leaves it alone. “ಸಾಕು, ಚೆನ್ನಾಗಿದೆ. Nobody is coming to inspect it.” Ajja comes in with the newspaper folded under his arm and asks whether the table has passed the test. “ನಿಮ್ಮ paper ಓದಿ. Dinner will get cold,” she tells him.
+
+We eat without trying to turn the day into a report. Ajji asks whether the walk between the shop, tea stall and square felt manageable. I say I am beginning to recognise the turns, though I would still get lost if someone gave me directions too quickly. Ajja says that is how he knows I am learning: I have stopped pretending I remember every road. Ajji asks what I would like to see next, then adds that there is no need to decide tonight. The question is left open while they talk about tomorrow's vegetables and a neighbour who has promised to return a container.
+
+After dinner I carry my plate to the sink. Ajji tells me to leave it; I rinse it anyway. She gives me a look that says she noticed, but does not make a ceremony of it.`
+  },
+  'tuesday-evening-veranda': {
+    speaker: 'Srinivasa',
+    background: 'veranda',
+    effect: 'breeze',
+    day: 'TUESDAY',
+    period: 'EVENING',
+    next: 'wednesday-morning',
+    text: `Ajja shifts his newspaper to one side so I can sit. For a while we watch the lane settle: a gate closes, someone brings a scooter inside, and a child is called back from the road. Nothing happens that needs explaining.
+
+He asks whether staying here feels different from coming for a visit. I tell him that visits have an end date, so there is less to learn. He nods. “When you are here for a few days, you remember the house. When you stay longer, you start noticing how the day fits around it.” He folds the newspaper along its old crease. I ask whether he ever gets tired of the same routine. “Sometimes. That is why I change the tea stall,” he says, entirely serious for a moment before the corner of his mouth gives him away.
+
+Ajji calls from inside to ask whether we are planning to sit there until dinner disappears. Ajja answers that he is keeping an eye on it. We go in before she has to ask twice.`
+  },
+  'tuesday-evening-quiet': {
+    speaker: 'Narration',
+    background: 'bedroom',
+    effect: 'breeze',
+    day: 'TUESDAY',
+    period: 'EVENING',
+    next: 'wednesday-morning',
+    text: `I tell them I am going to take a little time upstairs. Ajji asks me to come down when dinner is ready; Ajja lifts his newspaper in acknowledgement. Neither makes the choice sound like a rejection.
+
+I put away the things I brought back from the shop and straighten the few items still sitting in my bag. The room is quieter now. Through the open window I can see the veranda light come on, and hear the low movement of the house below: a cupboard closing, Ajji speaking to Ajja, the tap running for a moment. I sit for a while without looking for something else to do. When dinner is ready, the call from downstairs is ordinary and familiar enough that I do not feel I have missed anything by taking the time.`
   },
   'wednesday-homecoming': {
     speaker: 'Srinivasa', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT',
