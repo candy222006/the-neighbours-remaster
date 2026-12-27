@@ -3546,6 +3546,56 @@ Amma laughs and asks Nandini to let him answer in his own way. She says the poin
   **NANDINI:** You get the same benefits as before. You still have to listen when Ajji tells you to eat.  
   Amma says that part of the arrangement is non-negotiable. The teasing stays familiar and easy; nobody uses it to dismiss the fact that the stay is longer.
 
+Nandini asks what the house feels like now that I am staying longer. I look towards the veranda. The doorway is open, and I can hear the newspaper move when Ajja turns a page.
+
+**CANDY:** It is mostly the same. I think I notice more of it now.
+
+**NANDINI:** Such as?
+
+**CANDY:** The times when everyone is doing something different. Ajji is in the kitchen, Ajja is outside with the paper, and nobody is waiting for the next plan.
+
+Nandini says that sounds like the part of a visit she usually misses. When she comes for a short stay, everyone tries to make time for her. There is always somewhere to go or something to do. By the time she settles into the house, it is nearly time to leave.
+
+**NANDINI:** I remember the veranda as the place where the day ended. I never thought about what everyone was doing before that.
+
+**AMMA:** Because you were usually asking when we were going out.
+
+**NANDINI:** I was young. I had priorities.
+
+**CANDY:** Apparently the newspaper was not one of them.
+
+Amma smiles. She says Ajja has always liked reading in the same place, but the rest of the house changes around him. Some evenings the kitchen is busy; other evenings Ajji finishes early and sits with him. A longer visit makes those differences easier to notice. Candy does not have to join every conversation or turn each quiet hour into an activity.
+
+**AMMA:** That's what I wanted you to have. Not a schedule. Just enough time that nobody has to stop being themselves because you're visiting.
+
+Nandini looks away from the screen for a moment. Someone has called to her from another room, but she answers that she is still on the call. She comes back into frame with the same half-smile.
+
+**NANDINI:** I think I understand it. When we visit, we become the event. When we stay longer, we become part of the ordinary day.
+
+**CANDY:** That sounds more official than temporary resident.
+
+**NANDINI:** Don't get promoted too quickly.
+
+Amma says she has enjoyed hearing about the small things, even when they are not particularly interesting. She also says there is no need to call every time something happens. A message is enough when Candy feels like sending one; a longer call can happen when everyone has time.
+
+I ask what their week has been like. Amma says it was mostly ordinary. She finally finished a small task she had been postponing, then spent the rest of the afternoon doing something else instead of finding another task to replace it. Nandini says that is not the same as having a free afternoon.
+
+**AMMA:** It is if I decide it is.
+
+**NANDINI:** Fair.
+
+Nandini says she has been collecting ideas for her course but has not settled on one. She has stopped trying to make every idea useful before she has even explored it. Amma says that sounds sensible, then immediately asks whether she has written any of them down. Nandini says she has, but she is not showing the list on camera.
+
+**NANDINI:** It's a working list. It isn't ready for inspection.
+
+**CANDY:** I know that feeling.
+
+**NANDINI:** You are not allowed to inspect it either.
+
+The exchange is light, but I can hear that they have been talking about it without needing me to take part. Amma asks one question about the course, Nandini answers, then asks Amma whether she has finished the task she mentioned. Their conversation moves back and forth without either of them waiting for me to keep it going.
+
+I realise I have been listening more than speaking. Nobody seems to mind. The call is not an interview, and the silence between replies is not a problem to fill.
+
 Nandini asks whether Candy has found a place he would take them if they came to visit. If he has described the market, the café or the lake, she asks which one he would choose first. If he has not named a place, she says they can decide when they are there. She does not assume a date or ask him to organise the visit.
 
 Amma says they may come down later in the year if work and Nandini's plans allow. It is a possibility, not a promise. She does not ask Candy to reserve a weekend or make arrangements with the grandparents.
