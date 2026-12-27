@@ -806,3 +806,13 @@ A follow-up review of the same bounded-flags edge case found that preserving inv
 - Regression commits: 7987e3c443eafc79ba0a34931fe3b098ea5a7c70 (valid/invalid invitation, authored memory and current-day action-key coverage), 9153c6be8f00cadbea6c21a920768b518f973160 (initial source assertion) and 11bc61695331426657b6ace26aa7647767765b19 (corrected assertion escaping).
 - Latest #267 exact head: 11bc61695331426657b6ace26aa7647767765b19; 55 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable.
 - Source inspection confirms restore supplies the normalized world day to the helper and derives invitation access from the resulting state.flags. Tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
+
+
+### Phase 1 visit-counter overflow hardening — 27 Dec 2026
+
+A final pass over the per-household visit high-water counter found a boundary case: a syntactically valid saved counter at JavaScript's maximum safe integer could overflow when incremented, creating an invalid visit number that the active-visit restore validator would later reject. Visit creation and next-number calculation now saturate at the maximum safe integer; malformed direct inputs normalize safely instead of overflowing. This is a defensive save-integrity fix, not a gameplay progression change.
+
+- Runtime commit: b5ac3a888acfcb9bbfd36b1160ab113953a664b0.
+- Regression commit: 51138bc51e83faf6b72171cf7c2c495062d5fb6e.
+- Latest #267 exact head: 51138bc51e83faf6b72171cf7c2c495062d5fb6e; 57 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable.
+- Source inspection confirms both next-number calculation and visit creation keep the stored value within the safe-integer range. Regression tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
