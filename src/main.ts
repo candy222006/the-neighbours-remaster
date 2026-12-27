@@ -2159,6 +2159,10 @@ function loadSlot(id: string): void {
 
 function startNewGameInSlot(id: string): void {
   activeSlotId = id;
+  activeNeighbourVisit = endNeighbourHomeVisit(activeNeighbourVisit);
+  neighbourHomeActionFeedback = null;
+  selectedHomeHotspot = null;
+  $('#home-exploration-modal').hidden = true;
   state = freshState();
   save(true);
   $('#save-slots-modal').hidden = true;
