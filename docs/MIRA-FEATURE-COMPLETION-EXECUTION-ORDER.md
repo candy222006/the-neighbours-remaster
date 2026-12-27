@@ -358,3 +358,11 @@ A fresh compare against the current main commit (`c826c4c301bae658492c2b7e5fc887
 - Tests include the updated economy, clothing-store and story loaders, plus blank-ID validation and purchase/income rollover regressions.
 - #266 is open/draft/unmerged. The first PR metadata refresh reports mergeable=true; no workflow run was yet visible for the exact head at creation. Recheck exact-head Verify before claiming success.
 - Keep #228/#258/#259 open and untouched until Avi decides whether #266 supersedes them. Do not merge any of them without Avi's approval.
+
+
+### Phone and computer integration overlap audit
+- The phone PRs #230 (family video calls), #233 (player-authored messages), #234 (social-feed comments) and #238 (reminders/calendar) all modify both `src/main.ts` and `src/style.css`, alongside their separate domain modules and tests. They must be integrated serially with the current phone UI rechecked after each; do not merge as a parallel batch.
+- The computer PRs #229 (offline browser), #232 (learning centre), #239 (notebooks), #240 (projects), #241 (mail), #242 (spreadsheets), #243 (personal files) and #244 (workspace hub) also all modify `src/main.ts` and `src/style.css`. Integrate serially, checking app navigation, shared state, workspace entry points and CSS selectors after each slice.
+- #237 Harbour Days shares the same app shell files; #245 is stacked on #237 and must be reviewed after its foundation. This means the computer group has one shared integration surface, not eight independent drop-ins.
+- Individual exact-head CI passes remain useful evidence, but only the final combined branch run can validate the integrated phone/computer surfaces.
+
