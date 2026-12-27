@@ -746,3 +746,8 @@ Verified the new P02 motivation anchor against Chapter One U04/U05 and Chapter T
 ## Chapter Two resident-to-resident candidate disposition — 28 December 2026
 
 Reviewed C2-N01 through C2-N05 in the ninth-pass source. C2-N01 duplicates the existing Ananya/Devika wording progression; C2-N02 is not schedule-grounded; C2-N03 is a useful but optional Kiran/Rohan path encounter with no verified shared availability window; C2-N04 is a Week Three follow-up to Kabir's C2-20 model scene; C2-N05 is a small grandparents' household preference without a new mainline consequence. All five remain optional source material and are not promoted into Chapter Two's normal route. This avoids schedule invention, duplicate shared-space discussion and artificial duration inflation.
+
+
+## Chapter One prologue first-draft — 28 December 2026
+
+P01–P03 are now drafted in docs/CHAPTER-1-SCRIPT.md, with P04 transitioning into M01. The agreed extended stay is established as a voluntary invitation from Ajja/Ajji; Candy's motivation choice is now central choice #1 of Chapter One's four-choice target. P02/P03 add no extra menus. M02 and U04 carry motivation callbacks. The executable runtime still begins at arrival; no runtime implementation or tests changed. Dialogue polish and final Kannada proofreading remain deferred until the campaign is stitched.
