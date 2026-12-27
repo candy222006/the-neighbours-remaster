@@ -3220,9 +3220,9 @@ function renderComputerHarbour(container: HTMLElement): void {
     dashboard.append(stats);
     const forecast=getHarbourForecast(sim);
     const forecastPanel=document.createElement('section');forecastPanel.className='harbour-game-forecast';
-    const forecastTitle=document.createElement('strong');forecastTitle.textContent='Tomorrow’s tide · demand forecast';
+    const forecastTitle=document.createElement('strong');forecastTitle.textContent='Next opening · demand forecast';
     const forecastText=document.createElement('p');forecastText.textContent=forecast.visitors+' likely visitors · '+forecast.stockNeeded+' portions recommended · '+(forecast.stockGap>0?forecast.stockGap+' more portions needed':'current stock should cover demand');
-    const forecastHint=document.createElement('small');forecastHint.textContent=forecast.promotion?'Today’s promotion is included in the estimate.':'Forecast updates when you change price, stock, reputation or promotion.';
+    const forecastHint=document.createElement('small');forecastHint.textContent=forecast.promotion?'This opening’s promotion is included in the estimate.':'Forecast updates when you change price, stock, reputation or promotion.';
     forecastPanel.append(forecastTitle,forecastText,forecastHint);dashboard.append(forecastPanel);
     const work=document.createElement('section');work.className='harbour-game-panel';
     const title=document.createElement('h3');title.textContent='Today at the counter';const intro=document.createElement('p');intro.textContent='Set your menu price, prepare enough supplies and decide whether to promote the café before opening.';work.append(title,intro);
