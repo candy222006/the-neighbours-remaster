@@ -2998,6 +2998,13 @@ function renderNeighbourHomeExploration(): void {
   }
 }
 
+function advanceWorldTimeWithinNeighbourHomeVisit(): void {
+  state.world = advanceWorldTime(state.world);
+  if (activeNeighbourVisit && activeNeighbourVisit.dayIndex !== state.world.dayIndex) {
+    activeNeighbourVisit = { ...activeNeighbourVisit, dayIndex: state.world.dayIndex, completedActions: [] };
+  }
+}
+
 function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   if (!activeNeighbourVisit) return;
   if (action === 'leave') { leaveNeighbourHomeVisit(); return; }
@@ -3041,10 +3048,7 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   neighbourHomeActionFeedback = { homeId: home.id, roomId: room.id, hotspotId: hotspot.id, text: body };
   recordJournalEntry(action === 'talk' || action === 'knock' ? 'people' : 'activity', title, body, actionFlag);
   if (['talk', 'sit', 'help', 'play'].includes(action)) {
-    state.world = advanceWorldTime(state.world);
-    if (activeNeighbourVisit && activeNeighbourVisit.dayIndex !== state.world.dayIndex) {
-      activeNeighbourVisit = { ...activeNeighbourVisit, dayIndex: state.world.dayIndex, completedActions: [] };
-    }
+    advanceWorldTimeWithinNeighbourHomeVisit();
     renderDailyLife();
   }
   save(true);
@@ -3491,7 +3495,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
           const outcomeMemory = 'Ananya Chapter One outcome: ' + (event.ending ?? 'cordial') + '. Key choices are preserved in the chapter flags.';
           if (!state.memories.ananya.includes(outcomeMemory)) state.memories.ananya.push(outcomeMemory);
         }
-        if (state.mode === 'free-roam') state.world = advanceWorldTime(state.world);
+        if (state.mode === 'free-roam') advanceWorldTimeWithinNeighbourHomeVisit();
         $('#character-arc-modal').hidden = true;
         save(true);
         if (state.mode === 'free-roam') renderDailyLife();
