@@ -39,6 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { createPersonalFileId, createPersonalFolderId, getPersonalWorkspace, MAX_PERSONAL_FILE_BODY, MAX_PERSONAL_FILE_TITLE, MAX_PERSONAL_FILES, MAX_PERSONAL_FOLDERS, MAX_PERSONAL_FOLDER_TITLE, savePersonalWorkspace, type PersonalFile, type PersonalWorkspace } from './world/computer-personal-files';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -209,6 +210,8 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
 let selectedPhoneCalendarDay = '';
 let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
+let activePersonalFileId = '';
+let activePersonalFolderId = 'personal';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -3322,6 +3325,137 @@ function renderComputerArticle(container: HTMLElement, article: typeof COMPUTER_
 }
 
 function renderComputerFiles(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Your files';
+  const intro = document.createElement('p');
+  intro.textContent = 'Create your own folders and documents. Everything here stays private to this save slot and works offline.';
+  container.append(heading,intro);
+  renderPersonalFiles(container);
+  const referenceHeading=document.createElement('h3');
+  referenceHeading.textContent='Story & reference files';
+  referenceHeading.className='computer-files-reference-heading';
+  container.append(referenceHeading);
+  const referenceIntro=document.createElement('p');
+  referenceIntro.textContent='Read-only documents collected during your time in town.';
+  container.append(referenceIntro);
+  for (const file of COMPUTER_FILES.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const title = document.createElement('strong');
+    title.textContent = file.name;
+    const kind = document.createElement('small');
+    kind.textContent = file.kind;
+    const detail = document.createElement('p');
+    detail.textContent = file.description;
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = 'OPEN FILE';
+    open.addEventListener('click', () => renderComputerFile(container, file));
+    card.append(title, kind, detail, open);
+    container.append(card);
+  }
+}
+
+function renderPersonalFiles(container: HTMLElement): void {
+  const workspace=getPersonalWorkspace(state.flags);
+  const panel=document.createElement('section');panel.className='computer-personal-files';
+  const controls=document.createElement('div');controls.className='computer-personal-files-controls';
+  const folderName=document.createElement('input');folderName.type='text';folderName.maxLength=MAX_PERSONAL_FOLDER_TITLE;folderName.placeholder='New folder name';folderName.setAttribute('aria-label','New folder name');
+  const addFolder=document.createElement('button');addFolder.type='button';addFolder.textContent='＋ FOLDER';addFolder.disabled=workspace.folders.length>=MAX_PERSONAL_FOLDERS;
+  addFolder.addEventListener('click',()=>{
+    const name=folderName.value.trim();if(!name){toast('Give the folder a name first.');return;}
+    if(workspace.folders.some(folder=>folder.name.toLowerCase()===name.toLowerCase())){toast('A folder with that name already exists.');return;}
+    const next:PersonalWorkspace={...workspace,folders:[...workspace.folders,{id:createPersonalFolderId(),name}]};
+    const result=savePersonalWorkspace(state.flags,next);if(!result.saved){toast('Could not create folder.');return;}
+    state.flags=result.flags;save(true);renderComputerApp();toast('Folder created.');
+  });
+  controls.append(folderName,addFolder);
+  const fileName=document.createElement('input');fileName.type='text';fileName.maxLength=MAX_PERSONAL_FILE_TITLE;fileName.placeholder='New document name';fileName.setAttribute('aria-label','New document name');
+  const addFile=document.createElement('button');addFile.type='button';addFile.textContent='＋ DOCUMENT';addFile.disabled=workspace.files.length>=MAX_PERSONAL_FILES;
+  addFile.addEventListener('click',()=>{
+    const title=fileName.value.trim();if(!title){toast('Give the document a name first.');return;}
+    const file:PersonalFile={id:createPersonalFileId(),folderId:activePersonalFolderId,title,body:'',updatedAt:Date.now()};
+    const result=savePersonalWorkspace(state.flags,{...workspace,files:[...workspace.files,file]});
+    if(!result.saved){toast('Could not create document.');return;}
+    state.flags=result.flags;activePersonalFileId=file.id;save(true);renderComputerApp();
+  });
+  controls.append(fileName,addFile);panel.append(controls);
+  const folderBar=document.createElement('div');folderBar.className='computer-personal-folder-bar';
+  for(const folder of workspace.folders){
+    const button=document.createElement('button');button.type='button';button.textContent=folder.name+' · '+workspace.files.filter(file=>file.folderId===folder.id).length;
+    button.className=folder.id===activePersonalFolderId?'is-active':'';
+    button.addEventListener('click',()=>{activePersonalFolderId=folder.id;activePersonalFileId='';renderComputerApp();});
+    folderBar.append(button);
+  }
+  panel.append(folderBar);
+  const activeFolder=workspace.folders.find(folder=>folder.id===activePersonalFolderId)??workspace.folders[0];
+  activePersonalFolderId=activeFolder.id;
+  if(activeFolder.id!=='personal'){
+    const renameFolder=document.createElement('button');renameFolder.type='button';renameFolder.textContent='RENAME FOLDER';
+    renameFolder.addEventListener('click',()=>{
+      const name=window.prompt('Rename folder',activeFolder.name)?.trim();if(!name)return;
+      if(name.length>MAX_PERSONAL_FOLDER_TITLE||workspace.folders.some(folder=>folder.id!==activeFolder.id&&folder.name.toLowerCase()===name.toLowerCase())){toast('That folder name is unavailable.');return;}
+      const result=savePersonalWorkspace(state.flags,{...workspace,folders:workspace.folders.map(folder=>folder.id===activeFolder.id?{...folder,name}:folder)});
+      if(!result.saved)return;state.flags=result.flags;save(true);renderComputerApp();
+    });
+    const deleteFolder=document.createElement('button');deleteFolder.type='button';deleteFolder.textContent='DELETE FOLDER';
+    deleteFolder.addEventListener('click',()=>{
+      if(!window.confirm('Delete this folder? Its documents will move to Personal.'))return;
+      const result=savePersonalWorkspace(state.flags,{folders:workspace.folders.filter(folder=>folder.id!==activeFolder.id),files:workspace.files.map(file=>file.folderId===activeFolder.id?{...file,folderId:'personal'}:file)});
+      if(!result.saved)return;state.flags=result.flags;activePersonalFolderId='personal';activePersonalFileId='';save(true);renderComputerApp();
+    });
+    panel.append(renameFolder,deleteFolder);
+  }
+  const list=document.createElement('div');list.className='computer-personal-file-list';
+  const files=workspace.files.filter(file=>file.folderId===activeFolder.id).sort((a,b)=>b.updatedAt-a.updatedAt);
+  if(!files.length){const empty=document.createElement('p');empty.className='computer-personal-files-empty';empty.textContent='This folder is empty. Create a document to start writing.';list.append(empty);}
+  for(const file of files){
+    const row=document.createElement('article');row.className='computer-personal-file-row';
+    const open=document.createElement('button');open.type='button';open.className='computer-personal-file-open';
+    const title=document.createElement('strong');title.textContent=file.title;
+    const meta=document.createElement('small');meta.textContent=(file.body.trim()?file.body.trim().split(/\s+/).length+' words':'Empty document')+' · '+new Date(file.updatedAt).toLocaleDateString();
+    open.append(title,meta);open.addEventListener('click',()=>{activePersonalFileId=file.id;renderComputerApp();});
+    row.append(open);list.append(row);
+  }
+  panel.append(list);container.append(panel);
+  if(activePersonalFileId){
+    const selected=workspace.files.find(file=>file.id===activePersonalFileId);
+    if(selected&&selected.folderId===activeFolder.id)renderPersonalFileEditor(container,workspace,selected);
+  }
+}
+
+function renderPersonalFileEditor(container:HTMLElement,workspace:PersonalWorkspace,file:PersonalFile):void{
+  const editorPanel=document.createElement('section');editorPanel.className='computer-personal-file-editor';
+  const title=document.createElement('input');title.type='text';title.maxLength=MAX_PERSONAL_FILE_TITLE;title.value=file.title;title.setAttribute('aria-label','Document title');
+  const body=document.createElement('textarea');body.maxLength=MAX_PERSONAL_FILE_BODY;body.rows=10;body.value=file.body;body.placeholder='Start writing…';body.setAttribute('aria-label','Document content');
+  const count=document.createElement('small');count.textContent=file.body.length+' / '+MAX_PERSONAL_FILE_BODY+' characters';
+  body.addEventListener('input',()=>{count.textContent=body.value.length+' / '+MAX_PERSONAL_FILE_BODY+' characters';});
+  const actions=document.createElement('div');actions.className='computer-personal-file-actions';
+  const saveButton=document.createElement('button');saveButton.type='button';saveButton.textContent='SAVE DOCUMENT';
+  saveButton.addEventListener('click',()=>{
+    const name=title.value.trim();if(!name){toast('A document needs a title.');return;}
+    const next={...workspace,files:workspace.files.map(item=>item.id===file.id?{...item,title:name,body:body.value,updatedAt:Date.now()}:item)};
+    const result=savePersonalWorkspace(state.flags,next);if(!result.saved){toast('Could not save document.');return;}
+    state.flags=result.flags;save(true);renderComputerApp();toast('Document saved.');
+  });
+  const move=document.createElement('select');move.setAttribute('aria-label','Move document to folder');
+  for(const folder of workspace.folders){const option=document.createElement('option');option.value=folder.id;option.textContent=folder.name;option.selected=folder.id===file.folderId;move.append(option);}
+  const moveButton=document.createElement('button');moveButton.type='button';moveButton.textContent='MOVE';
+  moveButton.addEventListener('click',()=>{
+    const result=savePersonalWorkspace(state.flags,{...workspace,files:workspace.files.map(item=>item.id===file.id?{...item,folderId:move.value,updatedAt:Date.now()}:item)});
+    if(!result.saved)return;state.flags=result.flags;activePersonalFolderId=move.value;save(true);renderComputerApp();
+  });
+  const deleteButton=document.createElement('button');deleteButton.type='button';deleteButton.textContent='DELETE';
+  deleteButton.addEventListener('click',()=>{
+    if(!window.confirm('Permanently delete this document?'))return;
+    const result=savePersonalWorkspace(state.flags,{...workspace,files:workspace.files.filter(item=>item.id!==file.id)});
+    if(!result.saved)return;state.flags=result.flags;activePersonalFileId='';save(true);renderComputerApp();
+  });
+  actions.append(saveButton,move,moveButton,deleteButton);
+  editorPanel.append(title,body,count,actions);container.append(editorPanel);
+}
+
+
   const heading = document.createElement('h3');
   heading.textContent = 'Local files';
   const intro = document.createElement('p');

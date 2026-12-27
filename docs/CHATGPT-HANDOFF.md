@@ -1,3 +1,13 @@
+## Personal Files workspace — 27 December 2026
+
+- **Branch:** `feature/computer-personal-files`, based on main `c826c4c301bae658492c2b7e5fc8874bf54b4787`.
+- **Implementation:** adds `src/world/computer-personal-files.ts` and a user-managed section in the existing computer FILES app.
+- **Features:** create up to 8 folders and 20 documents per save slot; rename/delete folders; create, edit, move and delete documents; character counter; preserves the existing read-only story/reference files.
+- **Limits:** folder names 32 chars, document titles 60 chars, document bodies 4,000 chars.
+- **Persistence:** stored in existing `state.flags`; offline; no schema migration, time advancement, story/relationship/economy/inventory changes, dependencies or artwork.
+- **Tests:** persistence, folder/document CRUD data validation, limits, corrupt-state recovery and preservation of unrelated flags.
+- **Status:** implementation committed; draft PR and exact-head CI pending. No manual playthrough or device test claimed.
+
 ## Current handoff override — 27 December 2026 (C2-14 knowledge-gated close wording)
 
 - **Audit finding:** runtime `src/story/chapter-two-close.ts` correctly requires both a meeting flag and supporting personal-arc/choice knowledge before adding Meera, Devika or Ananya reflections. The C2-14 script wording could be read as adding those reflections after a meeting alone.

@@ -1,3 +1,7 @@
+## Personal Files workspace — 27 December 2026
+
+The computer FILES app now has a user-managed offline workspace: up to 8 folders and 20 editable documents per save slot, with folder rename/delete, document move/edit/delete, character limits and safe malformed-state recovery. Existing authored story/reference files remain read-only and unchanged. Uses existing save flags; no schema migration or game-time/story/economy changes. Draft PR and exact-head CI pending.
+
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
 PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.
