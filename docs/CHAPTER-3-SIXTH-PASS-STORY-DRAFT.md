@@ -1,5 +1,12 @@
 # Chapter Three — Sixth-Pass Story Draft: The Work That Comes Back
 
+## Integration status
+
+C3-U01, C3-U02 and C3-U05 are integrated into the expanded Ananya handoff scene C3-17. C3-U03 is integrated into Kiran's C3-08 drawing-check scene. C3-U04 is integrated into Deepa's C3-V03 information-order scene. These are not separate triggers. C3-U06 remains an optional Sunday-morning Deepa scene with a schedule-valid Shetty-home window.
+
+---
+
+
 **Status:** Additional first-draft screenplay material. Provisional, not locked canon and not implemented.  
 **Campaign window:** 29 June–26 July 2026.  
 **Perspective:** First-person Candy POV.  
@@ -11,7 +18,7 @@ All scenes are optional. They use established characters and existing homes. No 
 
 ## C3-U01 — The room after the first week
 
-**Window:** Middle of Chapter Three; optional.  
+**Status:** Integrated into C3-17. Do not schedule as a separate encounter.  
 **Location:** Ananya's home.  
 **Cast:** Ananya, Candy.
 
@@ -45,7 +52,7 @@ The scene ends with Ananya making a note to check the light at the relevant hour
 
 ## C3-U02 — Two drawings, neither perfect
 
-**Window:** Later in Chapter Three; optional, after C3-U01 or an equivalent current-state conversation.  
+**Status:** Integrated into C3-17. Do not schedule as a separate encounter.  
 **Location:** Ananya's home.  
 **Cast:** Ananya, Candy.
 
@@ -77,7 +84,7 @@ If Candy asks whether this means the project is going badly, she says no. It mea
 
 ## C3-U03 — Kiran corrects the line
 
-**Window:** Any week; optional.  
+**Status:** Integrated into C3-08. Do not schedule as a separate encounter.  
 **Location:** Kiran's home or veranda.  
 **Cast:** Kiran, Candy.
 
@@ -115,7 +122,7 @@ The scene does not create a repair request, site visit, or new task for the play
 
 ## C3-U04 — Deepa moves one sentence
 
-**Window:** Middle or late Chapter Three; optional.  
+**Status:** Integrated into C3-V03. Do not schedule as a separate encounter.  
 **Location:** Shetty home.  
 **Cast:** Deepa, Candy.
 
@@ -147,7 +154,7 @@ She closes the folder. The task is not a crisis, and Candy is not recruited to p
 
 ## C3-U05 — A question from someone who uses the room
 
-**Window:** Later in Chapter Three; optional.  
+**Status:** Integrated into C3-17. Do not schedule as a separate encounter.  
 **Location:** Ananya's home.  
 **Cast:** Ananya, Candy.
 
@@ -181,7 +188,9 @@ The work moves forward, but no final acceptance or completed installation is cla
 
 ## C3-U06 — The page is ready to leave the table
 
-**Window:** Final week of Chapter Three; optional.  
+**Window:** Week Four, Sunday morning; optional.
+**Location:** Shetty home.
+**Cast:** Deepa, Candy. Kiran is not assumed present.  
 **Location:** Shetty home.  
 **Cast:** Deepa, Candy; Kiran only if independently present.
 
