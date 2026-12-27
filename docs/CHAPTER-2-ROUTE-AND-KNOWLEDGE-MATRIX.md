@@ -109,7 +109,7 @@ The date/location anchors in Section 2 were checked against the master screenpla
 
 ## 5. Route-length boundary
 
-The current screenplay inventory contains 39 designated main-story units and approximately 49,453 scene-body words. This includes mutually exclusive choice branches and stage directions. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
+The current screenplay inventory contains 39 designated main-story units and approximately 48,146 scene-body words. This includes mutually exclusive choice branches and stage directions. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
 
 The approved Chapter Two target is 72,000–86,400 player-facing words on a normal route at the agreed 240-words-per-minute calculation. The current inventory does not meet that target. Do not claim the 5–6-hour target until a route-level dialogue count and timed story-only playthrough verify it.
 
@@ -213,3 +213,8 @@ C2-61 occurs Wednesday 17 June evening at Meera's home, within her established M
 ## Ananya client-room continuity bridge — C2-51 to C3-03 — 28 December 2026
 
 C2-51 and C3-03 are now explicitly the same client-room project. C2-51 remains the initial market conversation about the client's request for a quieter room and Ananya's decision to observe its actual use before choosing samples or a layout. C3-03 now explains that the brief became more specific after she observed the room during a busier period and heard from another household member. If Candy saw C2-51, the sample-card conversation is a shared memory; if missed, C3-03 introduces the brief without claiming prior discussion. C3-11 and C3-17 continue the same project through the client's decision and practical handoff. This client-room progression remains separate from the shared-square drawings in C2-19/C2-46.
+
+
+## Chapter Two fresh section-count note — 28 December 2026
+
+A fresh section-boundary parser counts **48,146 words** across the 39 designated mainline screenplay sections, including C2-61. This includes mutually exclusive choice branches, narration, stage directions, metadata and continuity notes; it is not a player-facing route count. The earlier 22,593 shortest explicit-choice estimate predates C2-61 and must be recalculated with its conditional availability and recovery logic.
