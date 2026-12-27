@@ -350,7 +350,7 @@ The moment is warm, not chaotic. People are allowed to be present without being 
 ## C5-14 — A disagreement that stays small
 **Window:** Same afternoon, optional branch within the gathering.  
 **Location:** Town square.  
-**Cast:** Two available residents; Candy may be present.
+**Cast:** Deepa, Kavitha, Devika; Candy; include only residents whose attendance is established for the open afternoon.
 
 Two residents disagree about a suggestion made during the open afternoon: that someone should always be present at the square to answer questions. One thinks a familiar face would make the space more welcoming. The other worries that a friendly idea will quietly become a duty.
 
@@ -369,7 +369,7 @@ Devika listens before speaking. She says the suggestion contains two different n
   **KAVITHA:** I still want people to feel welcome.  
   **DEEPA:** They can. We just don't have to turn welcome into a shift.
 
-Kavitha considers the alternatives. She says she had imagined a friendly face at the square, not a permanent role. Devika suggests that residents can be present when they happen to be there, without promising to staff the space.
+Kavitha considers the alternatives. She says she had imagined a friendly face at the square, not a permanent role. If Devika is present, she suggests that residents can be present when they happen to be there, without promising to staff the space. If Devika is not present, Deepa and Kavitha leave the wording open for a later resident review rather than quoting her or claiming her agreement.
 
 They remove the fixed-duty suggestion from the list and keep the question open. Nobody has lost an argument; the residents have separated the need from the first solution that came to mind. If one of these residents is unavailable in the final schedule, preserve the same disagreement with the two residents actually present; do not invent an attendance state.
 
