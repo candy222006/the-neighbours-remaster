@@ -197,8 +197,27 @@ export function getNextNeighbourHomeVisitNumber(
 }
 
 
-/** Keep valid invitation flags even when the general save flag list reaches its cap. */
-export function retainNeighbourHomeInvitationFlags(flags: string[], retainedFlags: string[]): string[] {
-  const validInvitations = new Set(NEIGHBOUR_HOMES.map(home => 'home-invited:' + home.id));
-  return [...new Set([...retainedFlags, ...flags.filter(flag => validInvitations.has(flag))])];
+/** Keep authored household state and current-day action limits beyond the general save flag cap. */
+export function retainNeighbourHomeCriticalFlags(flags: string[], retainedFlags: string[], dayIndex: number): string[] {
+  const persistentFlags = new Set(NEIGHBOUR_HOMES.flatMap(home => [
+    'home-invited:' + home.id,
+    'visited-neighbour-home:' + home.id,
+    ...home.rooms.flatMap(room => room.hotspots.flatMap(hotspot => hotspot.storyFlag ? [hotspot.storyFlag] : []))
+  ]));
+  const dailyActionFlags = new Set<string>();
+  if (Number.isSafeInteger(dayIndex) && dayIndex >= 0) {
+    for (const home of NEIGHBOUR_HOMES) {
+      for (const room of home.rooms) {
+        for (const hotspot of room.hotspots) {
+          for (const action of hotspot.actions) {
+            dailyActionFlags.add(['neighbour-home-action', dayIndex, home.id, room.id, hotspot.id, action].join(':'));
+          }
+        }
+      }
+    }
+  }
+  return [...new Set([
+    ...retainedFlags,
+    ...flags.filter(flag => persistentFlags.has(flag) || dailyActionFlags.has(flag))
+  ])];
 }
