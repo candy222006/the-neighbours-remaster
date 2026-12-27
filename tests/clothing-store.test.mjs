@@ -106,3 +106,17 @@ test('Mitra Garments is discoverable through free-roam and map re-entry uses the
   assert.match(main, /renderClothingStore\(\)/);
   assert.match(main, /isPublicPlaceOpen\(place\.id, period\)/);
 });
+
+
+test('the first clothing-shop visit uses one world period and the shop is closed at night', async () => {
+  const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
+  const world = await import(toUrl(await transpile(source)));
+  const morning = { dayIndex: 7, week: 2, periodIndex: 0, locationId: 'clothing-store', started: true };
+  const visit = world.performDailyActivity(morning, 'visit-clothing-store', []);
+  assert.ok(visit);
+  assert.equal(visit.activity.id, 'visit-clothing-store');
+  assert.equal(visit.state.periodIndex, 1);
+  assert.equal(world.currentWorldPeriod(visit.state), 'AFTERNOON');
+  const night = { ...morning, periodIndex: 3 };
+  assert.equal(world.performDailyActivity(night, 'visit-clothing-store', []), null);
+});
