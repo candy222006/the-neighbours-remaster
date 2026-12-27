@@ -115,6 +115,16 @@ export function getHomeRoom(roomId: HomeRoom['id']): HomeRoom {
   return HOME_ROOMS.find(room => room.id === roomId) ?? HOME_ROOMS[0];
 }
 
+/** Build contextual feedback for a time-costing action in the selected home hotspot. */
+export function describeHomeActionOutcome(actionId: HomeActionId, hotspot: Pick<HomeHotspot, 'name'>): string {
+  if (actionId === 'rest') return 'You lie down for a while and let the house carry on around you.';
+  if (actionId === 'listen') return 'The radio settles on a familiar station. A song plays between two short pieces of local news.';
+  if (actionId === 'sit') {
+    return 'You settle in at ' + hotspot.name.toLowerCase() + ' for a few minutes and let the day move at its own pace.';
+  }
+  return 'You spend a little time with ' + hotspot.name.toLowerCase() + '.';
+}
+
 
 /** Preserve one-time inspection records when the general save flag list reaches its cap. */
 export function retainHomeInspectionFlags(flags: string[], retainedFlags: string[]): string[] {
