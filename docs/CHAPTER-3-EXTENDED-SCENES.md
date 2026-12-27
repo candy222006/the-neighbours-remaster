@@ -1,5 +1,22 @@
 # Chapter Three — Extended Story Scenes
 
+## Integration status — 27 December 2026
+
+The following extended scenes have been folded into the Chapter Three master screenplay. They are source material, not additional scene triggers:
+
+- C3-X01 into C3-02 (contact sheets and the first possible sequence).
+- C3-X02 into C3-05 (market outing, consent and the person outside the frame).
+- C3-X03 into C3-03 (second user and full-scale room test).
+- C3-X04 into C3-04 (Devika's deadline list and the limits of availability).
+- C3-X05 into C3-06 (second reader and reading-distance design test).
+- C3-X08 into C3-14 (first edit and opening-image decision).
+- C3-X10 into C3-16 (the town continuing beyond the chapter close).
+
+C3-X06 and C3-X07 remain optional scenes with schedule-corrected windows below. C3-X09 remains an optional Meera follow-up. Do not stack the integrated scenes on top of their master-script counterparts.
+
+---
+
+
 **Status:** Additional first-draft screenplay material for the Chapter Three writing pass. Not locked canon and not implemented.
 **Campaign window:** 29 June–26 July 2026.
 **Perspective:** First-person Candy POV.
@@ -257,8 +274,8 @@ Before Candy leaves, Isha shows him a small note in the margin: *Readable at a g
 
 ## C3-X06 — The rehearsal after the argument
 
-**Window:** Week Three or Four; optional.
-**Location:** Nayak home.
+**Window:** Week Four, Wednesday evening; optional.
+**Location:** Corner Café, where Tara and Rohan share their established post-Chapter-Two window.
 **Cast:** Tara, Rohan, Candy.
 
 Tara is listening to a recording with one earbud in. Rohan is sitting near the speaker with a notebook open. The equipment problem from their earlier conversation has been fixed, but now they are disagreeing about the order of two pieces.
@@ -311,9 +328,9 @@ They turn the recording off. If Candy stays, the conversation moves to a game Ro
 
 ## C3-X07 — The walk that changes direction
 
-**Window:** Week Four; optional.
-**Location:** Existing green path and nearby town route.
-**Cast:** Ajja, Candy; optional Ajji if already present in the chosen schedule.
+**Window:** Week Four, Sunday afternoon; optional.
+**Location:** Lake path and nearby town route.
+**Cast:** Ajja, Candy.
 
 Ajja is standing near the start of the green path, looking at the clouds. He has brought an umbrella, but it is still folded.
 
@@ -345,11 +362,7 @@ They stop near a familiar corner. Ajja watches a shopkeeper move a sign farther 
 
 The line is not a lesson directed at Candy. Ajja says it, then asks whether he has eaten.
 
-If Ajji is present through an existing schedule, she joins them briefly and says she had planned to walk farther but changed her mind when she saw the wet stones. Ajja says he had the same thought. She teases him for making it sound like a grand decision.
-
-**AJJI:** We turned at the corner. Nobody needs a committee meeting.
-
-They continue home by the shorter route. The scene gives Ajja a choice that belongs to him: changing a plan is not failure, and his life is not only a source of advice for Candy.
+Ajji is not part of this walk; she remains on her own Sunday-afternoon household routine. Ajja and Candy continue home by the shorter route. The scene gives Ajja a choice that belongs to him: changing a plan is not failure, and his life is not only a source of advice for Candy.
 
 ---
 
@@ -425,8 +438,8 @@ The convergence scene does not make Candy the reason the work succeeds. Meera ha
 
 ## C3-X09 — The reply can wait
 
-**Window:** Final days of Chapter Three; optional.
-**Location:** Meera's home or a familiar public place.
+**Window:** Week Four, Wednesday evening; optional.
+**Location:** Meera's home.
 **Cast:** Meera, Candy.
 
 Meera has sent the first edit. The publication has replied with a few practical questions and a proposed date for the final files. Nothing is fully settled yet. Meera is relieved, but she is also tired of looking at the same photographs.
