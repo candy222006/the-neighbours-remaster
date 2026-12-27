@@ -1536,3 +1536,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Scope:** dialogue/test/documentation only; no schedule, flag, relationship, save-data or resolver behaviour changed.
 - **Verification:** focused regression assertion added; exact-head CI pending. No manual playthrough or Android-device test claimed.
 - **Next:** continue Chapter Two route and pacing review, especially whether optional household threads remain coherent when first encountered late.
+
+
+## Current handoff override — 27 December 2026 (cross-chapter chronology stitching)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open and draft.
+- **Narrative-only work:** reordered definite out-of-sequence manuscript sections without changing IDs or scene text: C3-18/C3-17 and C3-20/C3-19; C4-15/C4-14 and C4-20/C4-16; C6-02/C6-01; C7-11/C7-10.
+- **Boundary clarity:** added explicit chapter-boundary notes to Chapters Three–Seven. The 27 July–2 August and 28–30 September intervals are ordinary free-roam, not missing mandatory events. Chapter Five's first main anchor is 3 October; Chapter Six's first main anchor is 3 December.
+- **Pacing flags for next pass:** Chapter Six has a long interval between its 30 December follow-up and 29 January main anchor; Chapter Seven has a long interval between 17 March and 19 April main anchors. Decide whether these are deliberate breathing spaces or need distinct central scenes; do not add filler.
+- **Audit:** appended the confirmed timeline, ordering corrections, open-calendar intervals and next pacing checks to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. Mandatory-route estimates are unchanged: approx. 67,423–74,931 scene-body words across the campaign depending on Chapter One path; this is not a clean dialogue-only route count or verified playtime. Chapter Two's 5–6-hour normal-playthrough target and the overall eight-hour target remain unmet.
+- **Scope:** screenplay and narrative documentation only. No feature/system review, runtime implementation, dialogue polish, tests, build, playthrough or Android-device validation.
+- **Next:** inspect the long Chapter Six/Seven pacing intervals and build a true chapter-by-chapter route/knowledge matrix, then expand only distinct main-story progression. Continue to defer dialogue polish until the stories are stitched together.
