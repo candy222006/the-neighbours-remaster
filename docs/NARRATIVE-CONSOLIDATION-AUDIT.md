@@ -408,7 +408,7 @@ The following mechanical counts are useful for comparing authored scale. They ar
 | Chapter | Current screenplay scene-body estimate | Basis |
 |---|---:|---|
 | One | 5,415 shortest declared path; 12,923 longest declared path | Structural graph audit; longest path remains theoretical because positive-flag eligibility is not simulated |
-| Two | **43,894** | 34 screenplay-designated main-story units, including C2-14 close; excludes 12 optional/alternate sections. This is not a runtime mandatory-route count. |
+| Two | **45,091** | 35 screenplay-designated main-story units, including C2-14 close; excludes 12 optional/alternate sections. This is not a runtime mandatory-route count. |
 | Three | 11,019 | 13 designated anchors/closes, including Ananya's room handoff, Meera's publication proof, Isha's usable design proof and Tara/Rohan's full run |
 | Four | 11,395 | 13 designated anchors/closes, including the family visit, Meera's bounded paid assignment, Deepa/Kavitha's school planning and Nandini's project |
 | Five | 6,439 | 10 designated anchors/closes, including the trial review, Kabir's model, open-afternoon preparation/attendance/pack-down, resident review and chapter close |
@@ -499,6 +499,11 @@ C2-44 remains the general explanation of Kiran's professional boundary. C2-21 is
 
 ## Chapter Two preliminary route-length estimate — 27 December 2026
 
-A mechanical explicit-choice pass across the 34 screenplay-designated main-story units gives approximately 18,794 words on the shortest explicit-choice branches, 22,916 at average branch length and 34,453 on the longest explicit-choice branches. At 240 words per minute, that is roughly 1 h 18 min, 1 h 35 min and 2 h 24 min respectively. The pass assumes the completed C2-12 route for C2-14, counts only C2-28's afternoon segment and excludes C2-04, C2-13, C2-41 and the optional C2-28 morning segment.
+A mechanical explicit-choice pass across the 35 screenplay-designated main-story units gives approximately 21,241 words on the shortest explicit-choice branches, 25,461 at average branch length and 37,286 on the longest explicit-choice branches. At 240 words per minute, that is roughly 1 h 28 min, 1 h 46 min and 2 h 35 min respectively. The pass assumes the completed C2-12 route for C2-14, counts only C2-28's afternoon segment and excludes C2-04, C2-13, C2-41 and the optional C2-28 morning segment.
 
 This is a diagnostic estimate, not a verified route count: it still includes some conditional recovery text and stage directions, and does not simulate runtime availability. It may overstate a real player's path. Even its longest explicit-choice estimate is well below the approved 5–6-hour Chapter Two target (72,000–86,400 player-facing words). More meaningful mandatory progression is required; do not pad or relabel optional scenes.
+
+
+## Chapter Two mainline family access — C2-57
+
+Added C2-57 as a one-time mandatory family conversation with Lakshmi and Nandini. It is distinct from the optional multi-stage family calls and does not set their flags. The call allows both family members to share their own week, reflects on the longer stay without turning it into a status report, and does not promise a later visit date.
