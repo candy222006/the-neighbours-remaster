@@ -47,6 +47,13 @@ test('Meera keeps her prints private after a crossed boundary until Candy repair
   const accepted = atCallback(['meera-arc-pressed-candid', 'meera-arc-accepted-boundary']);
   assert.match(accepted.text, /lets me look through the prints again/);
 
+  for (const laterChoice of ['meera-arc-supported-boundary', 'meera-arc-creative-alternative']) {
+    const stillGuarded = atCallback(['meera-arc-pressed-candid', laterChoice]);
+    assert.equal(stillGuarded?.id, 'c2-13-meera');
+    assert.match(stillGuarded.text, /keeps the prints angled towards herself/);
+    assert.doesNotMatch(stillGuarded.text, /lets me look through the prints again/);
+  }
+
   const guardedSunday = callbacks.getChapterTwoCallbackEvent(
     'SUNDAY', 'MORNING', 'green-path',
     [...base, 'meera-arc-crossed-boundary'], 3
