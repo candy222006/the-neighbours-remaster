@@ -114,6 +114,7 @@ The dates below are intended anchors. During implementation, availability window
 | Fri 19 Jun, afternoon | C2-55 — The walk that can turn back early | Candy joins Ajja's established lake walk without turning it into a duty. |
 | Fri 19 Jun, evening | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
+| Sat 20 Jun, evening | C2-58 — The invitation he keeps rewriting | Rohan's earlier choice about a future group invitation; sets up C2-26's later unhosted game. |
 
 | Sun 21 Jun, morning | C2-45 — The time they can actually give | Kavitha and Sandeep explain their availability and create the written note later seen at the noticeboard. |
 | Sun 21 Jun, afternoon | C2-54 — The last tray isn't the last batch | Kavya makes a small-batch decision based on the bakery's actual afternoon rhythm. |
