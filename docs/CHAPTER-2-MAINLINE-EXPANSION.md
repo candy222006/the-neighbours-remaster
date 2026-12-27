@@ -360,72 +360,65 @@ The proposal is ready to be tested. It is not a final layout, and Candy has not 
 
 
 
-## C2-20 — The patch children leave open
+## C2-20 — The road in Kabir's model
 
-**Provisional window:** Saturday 20 June, morning.  
-**Location:** Shetty home, where Deepa is around during the morning.  
-**Cast:** Deepa. Kabir is not present in this scene; his individual model-building arc remains separate.  
-**Mainline role:** Give a caregiver and school administrator's perspective on children's use of shared space without assigning children responsibility for adult decisions.
+**Provisional window:** Wednesday 24 June, evening.  
+**Location:** Shetty home, where Kabir and Kiran are both scheduled to be present.  
+**Cast:** Kabir and Kiran; Deepa is not assumed to be present.  
+**Mainline role:** Give Kabir's model-town arc a mainline step while letting Kiran offer questions rather than taking ownership of the child's project.
 
 Kabir has arranged cardboard pieces across the floor. A folded rectangle is a road. A small paper bus keeps getting stuck beside a tree made from a scrap of green card.
 
 **KABIR:** This is the road. The bus comes here. It has to turn.
 
-He points to an empty patch in the middle of the model.
+Kiran is nearby, finishing a short note on his phone. He looks over when the bus gets stuck again.
 
-**CANDY:** Why is that part empty?
+**KIRAN:** Where is it trying to go?
 
-**KABIR:** Because the bus needs space. If I put the tree there, it gets stuck.
+Kabir points to two places on the model. He explains that the road reaches one, but the turn towards the other is too narrow. If he makes the road wider, the tree and the open patch will have to move.
 
-He moves the tree, tries the bus again, then moves the tree back. He is testing two arrangements, not waiting for an adult to tell him which is correct.
+Kiran crouches beside the model, but does not touch it.
 
-Deepa is sorting papers nearby. She looks over when Kabir makes the bus turn successfully.
+**KIRAN:** What do you want the road to do?
 
-**DEEPA:** He has been working on that corner for ages. Every time he puts something there, the bus gets stuck.
+**KABIR:** Let the bus turn. And people should still be able to walk there.
 
-**KABIR:** It isn't empty. It's for turning.
+Kiran asks whether the bus needs the whole width or whether the turn itself is the problem. Kabir tries moving the tree. The bus gets through, but the open patch becomes smaller. He moves it back and tries a different angle.
 
-Deepa lets him explain. She says adults sometimes see an open patch and assume it is waiting for an object. Children may use that space to turn a bicycle, change direction in a game or wait without blocking the path. She does not want to claim that every open patch should be reserved for children. She wants the residents to ask what an addition would make harder.
+I ask whether he wants Kiran to help him draw the road.
 
-Kabir picks up the paper tree and studies the model.
+**KABIR:** I can draw it. I want to know if it makes sense.
 
-**KABIR:** If the tree goes here, the bus can turn. But then the bus stop is too close.
-
-He moves the stop sign. The model becomes a little crooked, and he seems pleased with it.
-
-Deepa says children should be listened to about how they use a place, but they should not be asked to solve an adult responsibility. Kabir can explain where he turns or plays. He does not need to decide who checks the paving or how the bench is maintained.
+Kiran says he can ask questions, but Kabir is the person building the model. He will not choose the layout for him.
 
 **CHOICE**
 
-- **Ask Kabir what he would miss if the open patch disappeared.**  
-  He says the turning space first, then adds that he sometimes uses it to wait for someone. He changes his answer when he remembers another game. He is allowed to want more than one thing.
+- **Ask Kabir which part of the model he most wants to keep.**  
+  Kabir points to the open patch. He wants the bus to turn without taking away the place where he can add something later.
 
-- **Ask Deepa how she separates listening from handing over responsibility.**  
-  She says adults should ask children about their experience, then carry the practical decisions themselves. A child should not be made responsible for an answer that affects everyone.
+- **Ask Kiran what he notices about the route.**  
+  Kiran says the turn is the tight point. He can identify what he sees, but the best arrangement depends on what Kabir wants the model to do.
 
-- **Say the empty patch already has a use, even if it looks unused.**  
-  Deepa agrees. Kabir gives me a look that suggests he has been waiting for someone to understand this all morning.
+- **Suggest widening the road and moving the tree.**  
+  Kabir tests it. The bus turns more easily, but he says the model looks less like the town he imagined. He decides to try a smaller change instead.
 
-- **Ask Kabir whether the tree or the road should move.**  
-  He tests both possibilities, then changes the road. He explains that the bus can turn if the bend is wider. Deepa does not translate his choice into a recommendation for the real square.
+- **Leave them to work it out.**  
+  Kiran returns to his note. Kabir keeps testing the turn, changing one piece at a time.
 
-Kabir sets the model aside when he is ready. He has not finished it, and nobody asks him to present it. He takes the paper bus to the veranda and tries the turn again on a larger patch of floor.
+Kabir moves the tree by a small amount and redraws the bend. The bus passes through. The open patch is smaller than before, but it is still there.
 
-Deepa joins me by the doorway. She says that if the residents ask children about the square, the question should be simple: what do you use this space for, and what would you miss if it changed? They should not ask children to choose between adult priorities or promise to maintain anything.
+**KABIR:** It works now. I might change it again later.
 
-A small ball rolls from the veranda towards the step. Kabir retrieves it, then leaves the open patch clear so he can turn without knocking over the cardboard pieces.
+Kiran nods. He says that is the advantage of a model: Kabir can test a choice without pretending the first version is permanent.
 
-**DEEPA:** That's the sort of thing I mean. He knows what he needs the space for. He doesn't need to write a maintenance plan.
+I ask whether Kiran would make the same choice in a real place.
 
-I ask whether she thinks the residents should leave the square exactly as it is.
+**KIRAN:** A model can show a question. A real path has people, weather and surfaces that cardboard can't copy. I wouldn't treat one as proof of the other.
 
-**DEEPA:** Not necessarily. Listening to one person doesn't mean the place can never change. It means we should understand what is already happening before we add something.
+He returns to his note. Kabir keeps the bus beside the road, pleased that the turn works for now.
 
-She returns to her papers. Kabir is already changing the model again. His idea may give the residents a useful question, but the final arrangement remains theirs.
+The model remains Kabir's. Kiran has not become its co-owner, and Candy has not been asked to settle the design. The scene gives Kabir a visible step in his own project while preserving the difference between a child's model and a real shared space.
 
-If Deepa or Kabir is not scheduled, the fallback is a self-contained observation of the model and its turning space only if the household is actually available. Do not place either character in the scene by assumption, and do not set a conversation flag when the player has not met them.
-
-The cardboard tree falls over. Kabir puts it back in a different place and carries on.
 
 
 ## C2-21 — The work that cannot be promised
