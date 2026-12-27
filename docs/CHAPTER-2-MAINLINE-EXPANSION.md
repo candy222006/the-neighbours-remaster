@@ -1532,6 +1532,25 @@ She says that leaving a space open can be an active choice. It gives people room
 
 She takes one more look at the shade, then closes the sleeve. The next drawing will show the open edge as a deliberate part of the plan rather than a blank space she forgot to fill.
 
+
+Ananya says she has a habit of noticing furniture first because furniture is easy to draw. People are more complicated. A chair can be measured; a person may change their mind halfway through sitting down.
+
+**ANANYA:** "I don't want to design a place where everyone has to behave correctly for it to work."
+
+She says a useful layout should leave room for ordinary movement: someone turning to greet a friend, someone stopping to check a message, someone waiting for a child. These are not mistakes in the design. They are part of the way people use a shared place.
+
+I ask whether that means the bench should be placed where it interferes least.
+
+She says that is one possible priority, but if the bench becomes uncomfortable or isolated, people may stop using it. The residents should not call a seat useful only because it is out of the way.
+
+**CHOICE — What should the next sketch include?**
+
+- **The space around an occupied bench.** Ananya says that makes the route easier to judge.
+- **The shaded edge where someone might pause briefly.** She agrees that not every pause needs a seat.
+- **The entrance view and the green-path view.** She says both should be shown, even if the drawing becomes less elegant.
+- **The option of leaving the area unchanged.** She says a design proposal should include the possibility that no new object is needed.
+
+She takes the sleeve with her. The next sketch will not be more decorative; it will be more honest about the way people move.
 ---
 
 ## C2-30 — The way home with full hands
@@ -1596,6 +1615,23 @@ She is careful not to speak for every family. Some people may prefer the bench n
 
 She leaves the question open rather than making a list of instructions. The walk home continues at its own pace, and the people carrying bags remain people going about their day, not examples in a design exercise.
 
+
+Deepa says that a route can be technically open and still feel awkward. Someone carrying a bag may not want to turn sideways; someone holding a child's hand may not want to let go; someone in a hurry may choose a different path rather than ask another person to move.
+
+**DEEPA:** "You don't always see the person who decides not to use a place."
+
+I ask whether residents can know what people avoid.
+
+She says they cannot know every reason, and should not invent one. But if the same route is repeatedly bypassed, it may be worth asking whether the layout is confusing or uncomfortable.
+
+**CHOICE — How should the residents treat a route people avoid?**
+
+- **Notice the pattern without guessing why.** Deepa says that is the fairest starting point.
+- **Ask someone if they want to explain.** She says that can be kind if it is natural and easy to decline.
+- **Assume the route is unsuitable and change it immediately.** She says that may be premature; a pattern needs more than one observation.
+- **Leave it alone unless someone raises a concern.** She says that can be respectful, but residents should still pay attention to obvious access problems.
+
+The conversation does not ask Candy to interview anyone. It gives the residents a reason to keep the route under consideration without turning strangers into evidence.
 ---
 
 ## C2-31 — The thing a sign cannot do
@@ -1672,6 +1708,20 @@ She does not want to invent a contact person. She suggests that the existing not
 
 She saves the page with a visible "draft" label. It is better to show that a line is unfinished than to make a temporary assumption look official.
 
+
+Isha says she wants to show the two notice versions to someone who has not heard about the trial. She is careful to separate the test from a request for design approval.
+
+**ISHA:** "If they say it looks nice, I learn almost nothing. If they tell me what they think is happening, I learn whether the page works."
+
+She plans to ask the reader to explain the notice in their own words, then point to the sentence that made them think that. If they believe the bench has been permanently moved, the temporary status is not visible enough. If they believe residents must repair the path, the responsibility boundary is unclear.
+
+I ask whether the reader might misunderstand the page simply because they are unfamiliar with the square.
+
+**ISHA:** "That's exactly who it needs to work for."
+
+She says the design should not depend on knowing the people who wrote it. A noticeboard is often read by someone who has no idea who is involved.
+
+The test will not make the reader responsible for the final wording. Isha will compare what they understood with what the residents intended to say, then revise the page herself.
 ---
 
 ## C2-32 — The hour when nobody stops
@@ -1746,6 +1796,22 @@ He asks whether I would like to stay a little longer. If I do, we sit without fi
 
 The square is quiet when we turn away. It has not failed to become a community space. It is simply having a quiet hour.
 
+
+Ajja asks whether I would sit on the bench if nobody else were there. I say probably, if I wanted to rest.
+
+**AJJA:** "Then you understand why the place doesn't need to be busy."
+
+He says people sometimes judge a public space by how many people they can see in it. That can make quiet use seem less important. A person sitting alone may be getting exactly what they came for.
+
+He remembers taking a short break on the bench after a walk. He did not want a conversation that day. Someone else sat at the far end and read. They shared the space without needing to share an activity.
+
+I ask whether he would want the residents to add a sign asking people to keep the square quiet.
+
+He says no. That would turn one possible use into a rule. A quiet hour is not a permanent requirement any more than a busy afternoon is.
+
+**AJJA:** "The place should be able to hold both."
+
+He asks whether I want to sit for a minute. I can, or I can head home. Neither choice becomes a statement about how social Candy is. The square is allowed to offer a pause without asking for anything in return.
 ---
 
 
