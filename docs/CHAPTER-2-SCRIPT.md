@@ -418,6 +418,8 @@ She saves a new version with a different filename. The earlier draft remains in 
 **Present:** Devika.  
 **Purpose:** Let a reasonable disagreement test the draft arrangement.
 
+The exception question is a second part of the same evolving discussion, not a new meeting that requires the player to have left and returned. Devika keeps the note aside until the basic agreement wording is in place; the runtime may therefore offer this follow-up immediately after C2-06 if the player first reaches that scene in Week Three. Her dialogue makes that continuity explicit.
+
 A resident has asked whether the shared-space rota can include an exception for weeks when a household is away. Another thinks that will make the rota impossible to manage.
 
 Devika separates the question of a voluntary rota from the question of responsibility for essential maintenance. "An exception is not a loophole if the arrangement was never compulsory. But the residents should be clear about what still needs doing."

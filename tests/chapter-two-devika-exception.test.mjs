@@ -43,6 +43,7 @@ test('C2-11 waits for C2-06 and is only offered at Devika’s Thursday-evening h
   assert.equal(arc.getDevikaExceptionEvent('THURSDAY', 'EVENING', 'tea', flags, 3), null);
   assert.equal(arc.getDevikaExceptionEvent('THURSDAY', 'EVENING', 'devika-home', ['met-devika'], 3), null);
   assert.equal(arc.getDevikaExceptionEvent('THURSDAY', 'EVENING', 'devika-home', flags, 3).id, 'c2-devika-exception');
+  assert.match(arc.getDevikaExceptionEvent('THURSDAY', 'EVENING', 'devika-home', flags, 3).text, /held this question back until we had the basic wording in place/);
   assert.equal(arc.getDevikaExceptionEvent('THURSDAY', 'EVENING', 'devika-home', [...flags, 'c2-devika-exception-complete'], 3), null);
 });
 

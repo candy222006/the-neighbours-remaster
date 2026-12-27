@@ -302,8 +302,8 @@ export function getDevikaExceptionEvent(
     title: 'Someone wants an exception',
     locationId: 'devika-home',
     completeFlag: 'c2-devika-exception-complete',
-    text: 'Devika has received another question about the shared-space arrangement. ' + earlierApproach +
-      ' “A resident asked whether the rota can make room for weeks when a household is away. Someone else worries that exceptions will make the whole thing impossible to manage.” She sets the tablet down. “I do not think those concerns cancel each other out. An exception is not a loophole if the arrangement was never compulsory. But the residents should be clear about what still needs doing.”',
+    text: 'Devika keeps the revised agreement open on her tablet. A second note is clipped beneath it. “I held this question back until we had the basic wording in place.” She slides the note free. ' + earlierApproach +
+      ' “One resident asked whether the rota can make room for weeks when a household is away. Someone else worries that exceptions will make the whole thing impossible to manage.” She rests a finger beside the note. “I do not think those concerns cancel each other out. An exception is not a loophole if the arrangement was never compulsory. But the residents should be clear about what still needs doing.”',
     choices: [
       {
         label: 'Ask what must happen even when a household is away.',

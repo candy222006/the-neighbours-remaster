@@ -1493,3 +1493,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Verification:** source windows were checked against the current arc selectors and the runtime implementation-status section. No new automated test or manual playthrough claimed.
 - **Next:** continue the route/priority audit for optional Chapter Two scenes and verify that the script's intended order remains achievable when the player follows different household and personal-arc paths.
 - **Priority nuance:** Kiran's selector accepts Monday/Wednesday/Friday evenings, but Wednesday's Shetty-home slot can be consumed by Kabir's higher-priority household arc. The map now marks Monday/Friday as the reliable windows and Wednesday as conditional on that scene being complete.
+
+## Current handoff override — 27 December 2026 (Devika C2-11 continuity bridge)
+
+- **Branch:** `story/devika-exception-conversation-bridge`, based on main `4f34817fa5f9f9f461088c18d4b7244b706046d3`.
+- **Finding:** the resolver intentionally exposes C2-11 immediately after C2-06 when both are reached on the Week Three Thursday home window; existing tests explicitly protect this order. The original C2-11 opening read like a newly received question, making the same-visit transition feel abrupt.
+- **Change:** Devika now explains that she held a second resident note aside until the basic agreement wording was in place, then brings it into the same evolving discussion. The script documents this as an intentional two-part conversation.
+- **Files:** `src/story/arcs/devika.ts`, `tests/chapter-two-devika-exception.test.mjs`, `docs/CHAPTER-2-SCRIPT.md`, this handoff.
+- **Scope:** dialogue/test/documentation only; no schedule, flag, relationship, save-data or resolver behaviour changed.
+- **Verification:** focused regression assertion added; exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** continue Chapter Two route and pacing review, especially whether optional household threads remain coherent when first encountered late.
