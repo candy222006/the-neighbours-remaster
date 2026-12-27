@@ -30,7 +30,8 @@ export const townLocations: TownLocation[] = [
   { id: 'green-path', name: 'The green walking path', type: 'WALKING TRAIL', description: 'An uneven stone path beneath trees, with a narrow rainwater channel and glimpses of the low green ridge beyond town.', x: 56, y: 82, backgrounds: ['green-path'], access: 'open-area' },
   { id: 'square', name: 'Town square', type: 'COMMUNITY SPACE', description: 'A shaded public corner with a noticeboard, benches and room for small neighbourhood gatherings and weekend activities.', x: 83, y: 27, backgrounds: ['town-square'], access: 'open-area' },
   { id: 'market', name: 'Morning market', type: 'OPEN-AIR MARKET', description: 'Vegetable crates, canvas awnings and the lively rhythm of a town getting its day started. Rain can turn the whole place fragrant.', x: 28, y: 28, backgrounds: ['market-street'], access: 'enterable' },
-  { id: 'lake', name: 'The lakeside', type: 'OUTDOORS', description: 'A quiet stretch of water edged with reeds. The surface catches the sky and the hills beyond the trees.', x: 9, y: 15, backgrounds: [], access: 'open-area' }
+  { id: 'lake', name: 'The lakeside', type: 'OUTDOORS', description: 'A quiet stretch of water edged with reeds. The surface catches the sky and the hills beyond the trees.', x: 9, y: 15, backgrounds: [], access: 'open-area' },
+  { id: 'boathouse', name: 'Lakeside Boathouse', type: 'ROWBOAT LANDING', description: 'A small wooden landing beside the reeds, with a few well-kept rowboats ready for quiet outings across the sheltered lake.', x: 19, y: 24, backgrounds: [], access: 'enterable' }
 ];
 
 export function getTownLocation(locationId: LocationId): TownLocation | undefined {
