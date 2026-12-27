@@ -33,7 +33,7 @@ import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
-import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, type NeighbourHomeVisit } from './world/neighbour-home-visits';
+import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, type NeighbourHomeVisit } from './world/neighbour-home-visits';
 import { getHomeRoom } from './world/home-rooms';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -2290,10 +2290,9 @@ function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtL
     toast('Nobody is free to receive visitors at this time.');
     return;
   }
-  const visitPrefix = 'neighbour-home-visit:' + home.homeId + ':';
-  const previousVisitNumber = state.flags.filter(flag => flag.startsWith(visitPrefix)).length;
+  const visitNumber = getNextNeighbourHomeVisitNumber(state.flags, home.homeId);
   const invited = state.flags.includes('home-invited:' + home.homeId);
-  const result = beginNeighbourHomeVisit(home.homeId, state.world.dayIndex, { invited, familyAccess: false }, previousVisitNumber);
+  const result = beginNeighbourHomeVisit(home.homeId, state.world.dayIndex, { invited, familyAccess: false }, visitNumber - 1);
   if (!result.ok) {
     toast(result.reason === 'room-locked' ? 'The household is not receiving visitors inside just now.' : 'That home is not available for a visit.');
     return;
