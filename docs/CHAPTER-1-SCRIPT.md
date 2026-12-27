@@ -1678,3 +1678,10 @@ The current executable Chapter One source was measured by the automated route-me
 
 These are current source-derived authoring metrics, not measured playtime. They supersede the earlier 259-beat audit immediately above, which predates the latest Chapter One additions. The merge of PR #131 changed route regression coverage and handoff documentation only; it did not alter runtime story content. The test suite on this main commit passed 282 tests, story/relationship validation, TypeScript checking and production build. This is automated verification, not a manual playthrough.
 
+
+
+## Runtime continuity addition — 27 December 2026
+
+The first-week runtime now keeps Candy's immediate family present through brief, ordinary contact across all seven days, without turning every evening into a mandatory call. Monday establishes the family group chat on arrival; Tuesday includes a short voice note from Amma; Wednesday seeds Nandini's interest in a weekend design course; Thursday and Friday use low-stakes family-group exchanges; Saturday acknowledges Nandini's first course session; Sunday begins with a family photograph and leaves a later call optional. The existing Friday individual calls and Sunday group video call remain optional, and no new relationship gates or time costs are introduced.
+
+The executable source is authoritative: `src/story/chapter-1.ts`. Automated coverage is in `tests/story.test.mjs`.
