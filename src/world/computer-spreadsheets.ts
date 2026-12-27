@@ -77,7 +77,7 @@ function evaluateCell(sheet:Spreadsheet,cell:string,stack:Set<string>):EvalResul
   }
   const next=new Set(stack); next.add(cell);
   try {
-    const tokens=raw.slice(1).match(/(?:\s+|(?:\d+(?:\.\d*)?|\.\d+)|[A-H](?:1[0-2]|[1-9])|[A-Z]+|[()+\-*/:,])/gy) ?? [];
+    const tokens=raw.slice(1).match(/(?:\s+|(?:\d+(?:\.\d*)?|\.\d+)|[A-Z]{1,2}[0-9]{1,2}|[A-Z]+|[()+\-*/:,])/gy) ?? [];
     const compact=tokens.filter(token=>!/^\s+$/.test(token));
     if(compact.join('')!==raw.slice(1).replace(/\s+/g,'')) return {display:'#VALUE!'};
     let pos=0;
@@ -99,7 +99,7 @@ function evaluateCell(sheet:Spreadsheet,cell:string,stack:Set<string>):EvalResul
       if(token==='('){const value=parseExpression();if(take()!==')')throw new Error('#VALUE!');return value;}
       if(token==='+'||token==='-'){const value=parsePrimary();return token==='-'?-value:value;}
       if(/^\d/.test(token)||/^\.\d/.test(token)){const n=Number(token);if(!Number.isFinite(n))throw new Error('#VALUE!');return n;}
-      if(/^[A-H]/.test(token)&&CELL_RE.test(token)) return numeric(evaluateCell(sheet,token,next));
+      if(/^[A-Z]{1,2}[0-9]{1,2}$/.test(token)) { if(!CELL_RE.test(token)) throw new Error('#REF!'); return numeric(evaluateCell(sheet,token,next)); }
       if(/^[A-Z]+$/.test(token)){
         const fn=token.toUpperCase();
         if(take()!=='(') throw new Error('#NAME?');
