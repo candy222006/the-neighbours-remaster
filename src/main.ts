@@ -2631,9 +2631,13 @@ function renderDailyLife(): void {
       if (result.activity.id === 'visit-store' && !state.flags.includes('visited-provision')) state.flags.push('visited-provision');
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
       if (result.activity.id === 'visit-bakery' && !state.flags.includes('visited-bakery')) state.flags.push('visited-bakery');
+      if (result.activity.id === 'visit-bakery') state.world = travelToPlace(state.world, 'bakery');
       if (result.activity.id === 'visit-pharmacy' && !state.flags.includes('visited-pharmacy')) state.flags.push('visited-pharmacy');
+      if (result.activity.id === 'visit-pharmacy') state.world = travelToPlace(state.world, 'pharmacy');
       if (result.activity.id === 'visit-market' && !state.flags.includes('visited-market')) state.flags.push('visited-market');
+      if (result.activity.id === 'visit-market') state.world = travelToPlace(state.world, 'market');
       if (result.activity.id === 'visit-cafe' && !state.flags.includes('visited-cafe')) state.flags.push('visited-cafe');
+      if (result.activity.id === 'visit-cafe') state.world = travelToPlace(state.world, 'cafe');
       if (result.activity.id === 'visit-clothing-store' && !state.flags.includes('visited-clothing-store')) state.flags.push('visited-clothing-store');
       if (result.activity.id === 'visit-clothing-store') state.world = travelToPlace(state.world, 'clothing-store');
       save(true);
