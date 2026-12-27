@@ -95,12 +95,15 @@ test('the boutique is registered, enterable and open only during daytime busines
   assert.equal(daily.isPublicPlaceOpen('boutique', 'NIGHT'), false);
 });
 
-test('first boutique discovery costs one period; the map return path uses the tracked business visit system', async () => {
-  const morning = { dayIndex: 7, week: 2, periodIndex: 0, locationId: 'boutique', started: true };
+test('first boutique discovery starts at home, costs one period and enables repeat browsing inside', async () => {
+  const morning = { dayIndex: 7, week: 2, periodIndex: 0, locationId: 'home', started: true };
   const visit = daily.performDailyActivity(morning, 'visit-boutique', []);
   assert.ok(visit);
+  assert.equal(visit.activity.locationId, 'home');
   assert.equal(visit.state.periodIndex, 1);
   assert.equal(daily.currentWorldPeriod(visit.state), 'AFTERNOON');
+  assert.ok(!daily.activitiesAt('home', 'AFTERNOON', ['visited-boutique']).some(item => item.id === 'visit-boutique'));
+  assert.ok(daily.activitiesAt('boutique', 'AFTERNOON', ['visited-boutique']).some(item => item.id === 'browse-boutique'));
   assert.equal(daily.performDailyActivity({ ...morning, periodIndex: 3 }, 'visit-boutique', []), null);
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /result\.activity\.id === 'visit-boutique'.*visited-boutique/);
