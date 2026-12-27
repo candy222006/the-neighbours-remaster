@@ -357,146 +357,62 @@ The revised notice remains on the table. It is not final, but it no longer asks 
 **Provisional window:** Friday 19 June, afternoon.  
 **Location:** Town square, approached from the residential entrance.  
 **Cast:** Ananya, if scheduled and already introduced; otherwise Candy's observation remains self-contained.  
-**Mainline role:** Test a design from the point of view of someone arriving, rather than judging the drawing from the page.
+**Mainline role:** Test the same layout from two real approaches, so Ananya's next drawing responds to how people arrive rather than how clean the plan looks on paper.
 
-Ananya has brought a folded sheet rather than the sketchbook. She keeps it closed while we stand near the entrance to the square.
+Ananya has brought a folded sheet. She keeps it closed while we stand at the residential entrance.
 
-**ANANYA:** "I want you to look at the place before you look at the drawing."
+**ANANYA:** Look at the square first. Don't try to imagine the drawing.
 
-The request is simple. She asks me to walk a few steps forward and stop where I naturally would. From here, the bench is visible, but the path behind it is partly hidden by the tree. The noticeboard is easy to miss unless I turn my head.
+From here, I can see the bench and the noticeboard. The tree hides part of the path behind it. I take a few steps forward and notice that the bench seems to sit comfortably against the shade, but the walking route narrows where someone might stop to read the noticeboard.
 
-Ananya asks what I noticed first. She does not write the answer down immediately. She wants to know whether I noticed the same thing twice, so she asks me to look away and then look back.
+Ananya asks what I noticed first. I mention the bench.
 
-**ANANYA:** "The first thing you see is not necessarily the thing you need. But if the useful information is always the last thing you notice, we should ask why."
+**ANANYA:** That's what most people see from here. Now let's come around from the green path.
 
-She opens the sheet. The drawing is cleaner than the earlier versions. It shows the bench shifted slightly, the walking route kept open, and the noticeboard turned a little towards the entrance.
+The second approach changes the view. The bench appears closer to the walking line, while the noticeboard is easier to read. A person already sitting on the bench would have a different view from either of us.
 
-I point out that the drawing makes the route look wider than it feels when someone is standing near the tree.
+Ananya opens the sheet. Her drawing shows a slightly shifted bench, a clear route and the noticeboard turned towards the entrance. It looks tidy. Standing in the space, I can see that the drawing has made the turn look wider than it feels.
 
-**ANANYA:** "That's because I drew the line as if nobody were there."
+**ANANYA:** I drew the route as if nobody were already using it.
 
-She looks at the space again.
+Two people approach from opposite sides. One slows near the tree; the other steps aside. They pass without speaking. Ananya watches them, then looks back at the drawing.
 
-**ANANYA:** "A plan can show where a person might go. It can't show how comfortable they feel when another person is already standing there."
+**ANANYA:** That worked because they noticed each other. I can't put that into a line on the page.
 
-She does not ask me to measure anything. Instead, she watches two people approach from opposite sides. One slows down. The other steps aside. They pass without speaking.
+She explains that she wants the next version to show what the layout improves and what it does not. Moving the bench may make the walking line easier, but it could reduce the shade for someone sitting there. Turning the noticeboard may help a person arriving from the lane, but it could make the information harder to see from the other side.
 
-**ANANYA:** "That worked. But it worked because both of them noticed each other. The drawing doesn't get credit for that."
+She does not ask me to measure the square or choose a final design. She wants to know which view the drawing is currently hiding.
 
 **CHOICE**
 
-- **Say the noticeboard should be easier to see from the entrance.**  
-  Ananya agrees that information should be visible before someone has to cross the square to read it. She marks a possible adjustment, but says Isha should test the wording and size separately.
+- **Prioritise the entrance view.**  
+  **CANDY:** Someone arriving for the first time should be able to understand where the route goes and where the information is.  
+  **ANANYA:** Then I need to show what they see before they reach the bench, not just what the square looks like from above.
 
-- **Say the bench should be judged when someone is already sitting there.**  
-  Ananya agrees. An empty bench takes up less emotional space than an occupied one. She wants to see whether the route still feels comfortable when someone is using the seat.
+- **Prioritise the green-path approach.**  
+  **CANDY:** The people already walking through shouldn't discover the narrow part only when they reach it.  
+  **ANANYA:** Fair. The second approach exposes a problem the first drawing makes easy to miss.
 
-- **Say the drawing is useful, but the real place needs more than one viewpoint.**  
-  She smiles. "That's the sentence I was trying not to put in the title." She folds the sheet again and decides to compare the entrance view with the view from the green path.
+- **Show both approaches and leave the trade-off visible.**  
+  **CANDY:** If one position improves one view and makes another worse, the drawing should show that honestly.  
+  **ANANYA:** That's probably the most useful version. It gives the residents something real to compare.
 
-- **Say you cannot tell yet.**  
-  Ananya does not press. "Then we need another observation, not a stronger opinion." She keeps the drawing open for another day.
+- **Say you cannot tell from one visit.**  
+  **CANDY:** I would want to see it when someone is sitting there and when the path is busier.  
+  **ANANYA:** Then I should not pretend this sheet answers the question yet.
 
-The scene ends with Ananya taking the sheet home. She has not chosen a final layout. She has learned that the drawing must account for the person who arrives, the person who is already there, and the person who simply wants to pass through.
+Ananya marks both approach points on the paper. She decides the next drawing will include two small views rather than one polished plan. The main layout remains provisional.
 
+She tells me about a room she once worked on where the furniture fitted on paper, but the door opened into the space someone needed to pull out a chair. The problem was not the size of the table. It was the route around it. She does not give the client's details; she is explaining why she now tests how a person enters before she decides where an object belongs.
 
-Ananya asks me to look at the two approaches again. From the entrance, the bench seems to sit naturally against the tree. From the green path, it appears closer to the walking line. Neither view is wrong; each reveals a different relationship between the same objects.
+**ANANYA:** A drawing should make the next question easier to ask. It shouldn't make the answer look finished before we've tried it.
 
-**ANANYA:** "When a client says a room feels cramped, the first instinct is to remove something. But sometimes the room feels cramped because the route through it is awkward. The furniture isn't necessarily the problem."
+She folds the sheet and slips it into its sleeve. She has a clear next step, but the decision remains hers and the residents'. I have not become her design assistant; I have given her one perspective from the entrance.
 
-She tells me about a project where a client wanted a larger table. The room had enough floor area on paper, but the door opened into the chair someone needed to pull out. The solution was not a smaller table or a bigger room. It was changing the approach.
+If Ananya is not scheduled or Candy has not met her, the scene is a first-person comparison of the two approaches. Candy can notice that the same bench looks different from each side, but no design opinion is attributed to Ananya and no meeting flag is set.
 
-She does not describe the client or the home in detail. The point is the method: before changing an object, understand what people are trying to do around it.
+The square continues around us. The drawing has changed, but nothing in the real space has been moved yet.
 
-I ask whether she is applying the same method to the square.
-
-**ANANYA:** "I am trying to. The difference is that a home has people who know they belong there. A shared place has people arriving with different expectations. You can't assume everyone knows where to stand."
-
-She says that is why she wants to keep the trial reversible. If the residents discover that the bench is in the wrong place, they should be able to move it without treating the first sketch as a failure.
-
-**CHOICE — What should the next drawing show?**
-
-- **Show the route from both approaches.**  
-  Ananya says that is the minimum. A single plan view can hide a narrow turn. She adds a small inset showing the entrance and the green-path approach.
-- **Show the bench occupied, not just empty.**  
-  She likes this because an occupied seat changes the usable space. She sketches a simple outline of a seated person without making assumptions about who will use it.
-- **Show where someone can pause without sitting.**  
-  She says that may be harder to draw, but it matters. She marks the shaded edge as open space rather than treating it as leftover area.
-- **Keep the drawing simple and explain the rest in person.**  
-  She agrees that a drawing cannot contain every detail. The important thing is not to let a simplified picture look like a final promise.
-
-Ananya rolls the sheet back into its sleeve.
-
-**ANANYA:** "I like the part of design where you can make a place feel obvious. I have to remember that obvious to me isn't always obvious to someone arriving for the first time."
-
-She has not asked Candy to become a design assistant. The conversation has given her a clearer question to take into the next version.
-
-
-Ananya asks whether I think a person should be able to understand a place without being told where to stand. I say that depends on how familiar the place is.
-
-**ANANYA:** "Exactly. A regular visitor learns the small rules without anyone writing them down. A new person sees only the objects."
-
-She says that is one reason she likes to stand at the entrance before opening a drawing. A designer can become attached to the plan and forget that a visitor does not see the plan. They see a bench, a tree, a path and other people already using them.
-
-I ask whether she thinks the residents are expecting too much from one small change.
-
-**ANANYA:** "Maybe. But we can make one thing easier without promising to make everything perfect."
-
-She says a good first version should be honest about what it improves. If it gives the path more room but makes the seat less shaded, the residents should know that. If it makes the notice easier to see but leaves the route unchanged, that is still a useful change.
-
-She takes the sheet home with the two approaches marked separately. She is not trying to win an argument about the bench. She is trying to make sure the next drawing gives people something real to respond to.
-
-Ananya asks whether I think a drawing should show the way people move or the way they might feel when they arrive. I say those things are connected, but not identical.
-
-**ANANYA:** "Yes. You can draw a clear route and still make someone feel as if they are in the way."
-
-She says that is why she watches how people use a room before deciding where furniture belongs. A person may technically have enough space but still feel awkward if the route makes them turn around someone who is sitting. The same can happen in a public square.
-
-She is careful not to claim she can design away every awkward moment. People will still need to notice one another. The goal is to avoid making the physical arrangement add unnecessary difficulty.
-
-I ask whether she wants to show the residents a finished plan before the trial.
-
-**ANANYA:** "No. I want to show them a plan that is ready to be questioned."
-
-She says the next drawing should make the trade-offs visible. If residents choose a different layout, she can help them understand what changes. Her work is not invalidated by a different choice.
-
-The folded sheet goes back into her bag. The next time she brings it out, she wants the residents to be able to disagree with it without feeling they are disagreeing with her.
-
-Ananya says the hardest part of a shared design is that there is no single moment when it is finished. A room can be handed over to a client. A shared square continues to change because people use it.
-
-**ANANYA:** "I can finish the drawing. I can't finish the place."
-
-She says this does not make design pointless. It means the design should support use rather than try to control it. A bench can be positioned well, but someone may still move it slightly to make room for a person carrying something. The residents can decide which changes are acceptable and which should be reviewed.
-
-I ask whether she worries that a flexible arrangement will look unfinished.
-
-She says it might, but she would rather a place work than look like a photograph of a finished project.
-
-**CHOICE — What should the drawing communicate?**
-
-- **The intended layout.** Ananya says the residents need a clear starting point.
-- **The parts that can be adjusted.** She says this helps people understand that the trial is reversible.
-- **The limits of the drawing.** She says the plan should not claim to show drainage, safety or every person's experience.
-- **The next review point.** She says a time boundary helps keep a temporary arrangement from becoming permanent by accident.
-
-She folds the page and puts it away. The drawing is a tool for the next conversation, not a promise that the square will remain unchanged.
-
-Ananya asks whether I think she should show the residents the drawing before or after they have walked through the square. I say perhaps after, so they can compare the drawing with what they saw.
-
-**ANANYA:** "I agree. Otherwise the drawing becomes the first version of the place in everyone's head."
-
-She says a drawing can be helpful, but it has authority because it looks considered. People may hesitate to disagree with something that appears finished. She wants the residents to experience the space first, then use the drawing to organise what they noticed.
-
-I ask whether she has ever had a client disagree with a plan after seeing it in the actual room.
-
-She says often. A client may like a layout on paper and discover that the room feels different when they stand in it. That does not mean the client was wrong to like the drawing. It means a plan is a proposal until people use it.
-
-**ANANYA:** "The room gets the final word. The drawing has to listen."
-
-She smiles at the phrase, then says the square is even more complicated because it belongs to several routines, not one household.
-
-She decides that the next presentation should begin with the two real views of the square, then show the options. The residents can compare what they noticed with what she has drawn.
----
 
 ## C2-20 — The patch children leave open
 
