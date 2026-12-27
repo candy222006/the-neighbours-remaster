@@ -21,6 +21,7 @@ test('public business opening windows follow the authored daily activity periods
     pharmacy: 'visit-pharmacy',
     'clothing-store': 'visit-clothing-store',
     boathouse: 'visit-boathouse',
+    boathouse: 'visit-boathouse',
     market: 'visit-market',
     cafe: 'visit-cafe'
   };
