@@ -39,6 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { addPhoneReminder, getPhoneReminders, removePhoneReminder, setPhoneReminderCompleted } from './world/phone-reminders';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -157,7 +158,7 @@ app.innerHTML = `
     <div class="modal market-modal" id="market-modal" hidden><section class="market-interior" role="dialog" aria-modal="true" aria-labelledby="market-title"><header class="market-header"><div><span class="map-eyebrow">MORNING MARKET · OPEN-AIR STALLS</span><h2 id="market-title">The market is already awake</h2><p>Canvas awnings move in the breeze. Crates are stacked beside the stalls, and the air smells of wet leaves and fresh produce.</p></div><button type="button" data-close="market-modal" aria-label="Leave the market">×</button></header><section class="market-ambient-social" id="market-ambient-social" hidden aria-label="A conversation nearby" aria-live="polite"><span class="map-eyebrow">A CONVERSATION NEARBY</span><p id="market-ambient-social-text"></p><button type="button" id="market-ambient-social-join" hidden>JOIN THE CONVERSATION</button></section><nav class="market-stall-tabs" id="market-stall-tabs" aria-label="Market stalls"></nav><div class="market-layout"><aside class="market-vendor-card"><div class="market-vendor-avatar" id="market-vendor-avatar">R</div><strong id="market-vendor-name">Ramesh</strong><span id="market-vendor-role">Produce seller</span><p id="market-vendor-greeting"></p><button type="button" id="market-ask-vendor">ASK WHAT’S FRESH TODAY</button><p class="market-vendor-answer" id="market-vendor-answer"></p></aside><section class="market-products-area"><span class="map-eyebrow">ON THE STALL TODAY</span><div id="market-products" class="market-products"></div></section></div><div class="market-wallet"><span>YOUR WALLET</span><strong id="market-wallet">₹500</strong><span>Purchases are added to your bag.</span></div><footer class="store-footer"><span>LOCAL PRODUCE · MORNING DELIVERIES</span><button type="button" data-close="market-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal cafe-modal" id="cafe-modal" hidden><section class="cafe-interior" role="dialog" aria-modal="true" aria-labelledby="cafe-title"><header class="cafe-header"><div><span class="map-eyebrow">THE CORNER CAFÉ · COFFEE & LIGHT FOOD</span><h2 id="cafe-title">A quiet table by the window</h2><p>The front windows are open. Cups clink softly near the counter, and the afternoon light settles across the empty tables.</p></div><button type="button" data-close="cafe-modal" aria-label="Leave the cafe">×</button></header><div class="cafe-layout"><section class="cafe-menu-area"><span class="map-eyebrow">SHORT MENU · MADE TO ORDER</span><div id="cafe-menu" class="cafe-menu"></div></section><aside class="cafe-counter"><div class="cafe-owner"><div class="cafe-owner-avatar">N</div><div><strong>Nikhil</strong><span>Café owner · knows the quieter corners</span></div></div><button type="button" id="cafe-talk-button">ASK NIKHIL ABOUT THE CAFÉ</button><div class="cafe-detail"><span class="map-eyebrow">YOUR ORDER & TABLE</span><p id="cafe-detail-text">Choose something from the menu, then settle into one of the tables.</p><button type="button" id="cafe-collect-button" hidden>COLLECT YOUR ORDER</button></div><div class="cafe-seating"><span class="map-eyebrow">CHOOSE A SEAT</span><div id="cafe-seat-options"></div></div></aside></div><div class="cafe-wallet"><span>YOUR WALLET</span><strong id="cafe-wallet">₹500</strong><span>Orders are served here.</span></div><footer class="store-footer"><span>A QUIET PLACE TO PAUSE</span><button type="button" data-close="cafe-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal inventory-modal" id="inventory-modal" hidden><div class="modal-card inventory-card" role="dialog" aria-modal="true" aria-labelledby="inventory-title"><header><div><span class="map-eyebrow">PERSONAL BELONGINGS</span><h2 id="inventory-title">My bag</h2></div><button data-close="inventory-modal" aria-label="Close inventory">×</button></header><section class="inventory-balance"><span>WALLET BALANCE</span><strong id="inventory-wallet">₹500</strong></section><section class="inventory-section"><h3>WHAT I'M CARRYING</h3><div id="inventory-items" class="inventory-items"><p class="inventory-empty">Your bag is empty. Nothing wrong with travelling light.</p></div></section><section class="inventory-section"><h3>RECENT TRANSACTIONS</h3><div id="inventory-transactions" class="inventory-transactions"><p class="inventory-empty">No purchases or income recorded yet.</p></div></section><footer class="inventory-footer"><span>YOUR BELONGINGS ARE SAVED WITH YOUR STORY</span><button type="button" data-close="inventory-modal">CLOSE BAG</button></footer></div></div>
-    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Your family is always here. Neighbours appear after you have exchanged a few words; private numbers are shared only when the story establishes an exchange.</p></section><section class="phone-app-view" id="phone-calendar-view" hidden><div id="phone-calendar-content" class="phone-calendar-content"></div></section><section class="phone-app-view" id="phone-notifications-view" hidden><div id="phone-notifications-content" class="phone-notifications-content"></div></section><section class="phone-app-view" id="phone-plans-view" hidden><div id="phone-plans-content" class="phone-plans-content"></div></section><section class="phone-app-view" id="phone-camera-view" hidden><div id="phone-camera-content" class="phone-camera-content"></div></section><section class="phone-app-view" id="phone-gallery-view" hidden><div id="phone-gallery-content" class="phone-gallery-content"></div></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
+    <div class="modal phone-modal" id="phone-modal" hidden><div class="modal-card phone-card" role="dialog" aria-modal="true" aria-labelledby="phone-title"><header><div><span class="map-eyebrow">PERSONAL DEVICE · LANE NETWORK</span><h2 id="phone-title">Phone</h2></div><button data-close="phone-modal" aria-label="Close phone">×</button></header><nav class="phone-app-tabs" id="phone-app-tabs" aria-label="Phone apps"></nav><div class="phone-app-content"><section class="phone-app-view" id="phone-messages-view"><div class="phone-thread"><div class="phone-thread-heading"><div class="group-avatar">L</div><div><strong>Lane Residents</strong><span>Neighbourhood group</span></div><span class="group-status">GROUP</span></div><div class="phone-messages" id="phone-messages" aria-live="polite"><p class="phone-empty">No messages yet. The neighbourhood is quiet for now.</p></div></div></section><section class="phone-app-view" id="phone-private-view" hidden><div id="phone-private-threads" class="phone-private-threads"></div></section><section class="phone-app-view" id="phone-feed-view" hidden><div id="phone-feed-posts" class="phone-feed-posts"></div></section><section class="phone-app-view" id="phone-contacts-view" hidden><div id="phone-contact-list" class="phone-contact-directory"></div><p class="phone-privacy-note">Your family is always here. Neighbours appear after you have exchanged a few words; private numbers are shared only when the story establishes an exchange.</p></section><section class="phone-app-view" id="phone-calendar-view" hidden><div id="phone-calendar-content" class="phone-calendar-content"></div></section><section class="phone-app-view" id="phone-notifications-view" hidden><div id="phone-notifications-content" class="phone-notifications-content"></div></section><section class="phone-app-view" id="phone-plans-view" hidden><div id="phone-plans-content" class="phone-plans-content"></div></section><section class="phone-app-view" id="phone-camera-view" hidden><div id="phone-camera-content" class="phone-camera-content"></div></section><section class="phone-app-view" id="phone-gallery-view" hidden><div id="phone-gallery-content" class="phone-gallery-content"></div></section><section class="phone-app-view" id="phone-reminders-view" hidden><div id="phone-reminders-content" class="phone-reminders-content"></div></section></div><footer class="phone-footer"><span id="phone-footer-note">GROUP MESSAGES APPEAR AS YOUR STORY UNFOLDS</span><button type="button" data-close="phone-modal">CLOSE PHONE</button></footer></div></div>
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
@@ -206,7 +207,8 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
   { homeId: 'shetty-home', locationId: 'shetty-home', residentIds: ['kiran-shetty', 'deepa-shetty', 'isha-shetty', 'kabir-shetty'] },
   { homeId: 'nayak-home', locationId: 'nayak-home', residentIds: ['sandeep-nayak', 'kavitha-nayak', 'rohan-nayak', 'tara-nayak'] }
 ];
-let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
+let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'reminders' | 'camera' | 'gallery' = 'messages';
+let phoneReminderSequence = 0;
 let selectedPhoneCalendarDay = '';
 let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
 let activeCutscene: CutscenePlayback | null = null;
@@ -298,6 +300,7 @@ function renderPhoneTabs(): void {
     { id: 'calendar', label: 'CALENDAR' },
     { id: 'notifications', label: 'ALERTS' },
     { id: 'plans', label: 'MY PLANS' },
+    { id: 'reminders', label: 'REMINDERS' },
     { id: 'camera', label: 'CAMERA' },
     { id: 'gallery', label: 'GALLERY' }
   ] as const;
@@ -323,6 +326,7 @@ function renderPhone(): void {
   $('#phone-calendar-view').hidden = activePhoneTab !== 'calendar';
   $('#phone-notifications-view').hidden = activePhoneTab !== 'notifications';
   $('#phone-plans-view').hidden = activePhoneTab !== 'plans';
+  $('#phone-reminders-view').hidden = activePhoneTab !== 'reminders';
   $('#phone-camera-view').hidden = activePhoneTab !== 'camera';
   $('#phone-gallery-view').hidden = activePhoneTab !== 'gallery';
   const footer = $('#phone-footer-note');
@@ -374,6 +378,9 @@ function renderPhone(): void {
   } else if (activePhoneTab === 'plans') {
     footer.textContent = 'INVITATIONS · COMMITMENTS · THINGS TO COME';
     renderPhonePlans();
+  } else if (activePhoneTab === 'reminders') {
+    footer.textContent = 'PERSONAL REMINDERS · SAVED WITH THIS STORY SLOT';
+    renderPhoneReminders();
   } else if (activePhoneTab === 'camera') {
     footer.textContent = 'CAMERA · SAVE A MOMENT FROM THE CURRENT PLACE';
     renderPhoneCamera();
@@ -777,6 +784,35 @@ function renderPhoneCalendar(): void {
     }
     container.append(section);
   }
+
+  const currentDate = getCurrentGameDate();
+  const selectedDate = new Date(currentDate);
+  selectedDate.setDate(selectedDate.getDate() + WORLD_DAYS.indexOf(selectedPhoneCalendarDay as typeof WORLD_DAYS[number]) - WORLD_DAYS.indexOf(currentDay));
+  const selectedDateKey = [selectedDate.getFullYear(), String(selectedDate.getMonth() + 1).padStart(2, '0'), String(selectedDate.getDate()).padStart(2, '0')].join('-');
+  const dayReminders = getPhoneReminders(state.flags).filter(reminder => reminder.date === selectedDateKey);
+  if (dayReminders.length) {
+    const reminderSection = document.createElement('section');
+    reminderSection.className = 'phone-calendar-period phone-calendar-reminders';
+    const reminderHeading = document.createElement('strong');
+    reminderHeading.textContent = 'YOUR REMINDERS';
+    reminderSection.append(reminderHeading);
+    for (const reminder of dayReminders) {
+      const entry = document.createElement('article');
+      entry.className = 'phone-calendar-entry';
+      const title = document.createElement('strong');
+      title.textContent = reminder.title + (reminder.completed ? ' · DONE' : '');
+      const open = document.createElement('button');
+      open.type = 'button';
+      open.textContent = 'OPEN REMINDERS';
+      open.addEventListener('click', () => {
+        activePhoneTab = 'reminders';
+        renderPhone();
+      });
+      entry.append(title, open);
+      reminderSection.append(entry);
+    }
+    container.append(reminderSection);
+  }
 }
 
 function renderPhoneNotifications(): void {
@@ -829,6 +865,137 @@ function renderPhoneNotifications(): void {
     });
     card.append(title, detail, open);
     container.append(card);
+  }
+}
+
+function renderPhoneReminders(): void {
+  const container = $('#phone-reminders-content');
+  container.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = 'Reminders';
+  const intro = document.createElement('p');
+  intro.textContent = 'Keep track of little things you want to do. These stay in this save slot and never move the neighbourhood clock.';
+  container.append(heading, intro);
+
+  const form = document.createElement('form');
+  form.className = 'phone-reminder-form';
+  const titleLabel = document.createElement('label');
+  titleLabel.textContent = 'WHAT DO YOU WANT TO REMEMBER?';
+  const titleInput = document.createElement('input');
+  titleInput.type = 'text';
+  titleInput.name = 'reminder-title';
+  titleInput.maxLength = 80;
+  titleInput.required = true;
+  titleInput.placeholder = 'e.g. Return the library book';
+  titleLabel.append(titleInput);
+
+  const dateLabel = document.createElement('label');
+  dateLabel.textContent = 'WHEN?';
+  const dateInput = document.createElement('input');
+  dateInput.type = 'date';
+  dateInput.name = 'reminder-date';
+  dateInput.required = true;
+  const today = getCurrentGameDate();
+  const todayKey = [today.getFullYear(), String(today.getMonth() + 1).padStart(2, '0'), String(today.getDate()).padStart(2, '0')].join('-');
+  dateInput.min = todayKey;
+  dateInput.value = todayKey;
+  dateLabel.append(dateInput);
+
+  const submit = document.createElement('button');
+  submit.type = 'submit';
+  submit.textContent = 'ADD REMINDER';
+  form.append(titleLabel, dateLabel, submit);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const title = titleInput.value.trim();
+    const date = dateInput.value;
+    if (!title || !date || date < todayKey) {
+      toast('Choose a reminder and a date from today onward.');
+      return;
+    }
+    const reminder = { id: 'phone-reminder-' + Date.now() + '-' + (++phoneReminderSequence), date, title, completed: false };
+    const result = addPhoneReminder(state.flags, reminder);
+    if (!result.added) {
+      toast('That reminder could not be saved. Try a shorter title.');
+      return;
+    }
+    state.flags = result.flags;
+    state.history.push('Phone — added reminder for ' + date + ': ' + title + '.');
+    recordJournalEntry('personal', 'Reminder added · ' + title, 'You set a reminder for ' + date + '.');
+    save(true);
+    renderPhone();
+    toast('Reminder saved.');
+  });
+  container.append(form);
+
+  const reminders = getPhoneReminders(state.flags);
+  const pending = reminders.filter(reminder => !reminder.completed);
+  const completed = reminders.filter(reminder => reminder.completed);
+  const listHeading = document.createElement('h4');
+  listHeading.textContent = 'UPCOMING · ' + pending.length;
+  container.append(listHeading);
+  if (!pending.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = 'Nothing on the list yet. Add a reminder above when something comes to mind.';
+    container.append(empty);
+  }
+  for (const reminder of pending) {
+    const card = document.createElement('article');
+    card.className = 'phone-reminder-card';
+    const title = document.createElement('strong');
+    title.textContent = reminder.title;
+    const date = document.createElement('small');
+    date.textContent = formatWorldDate(new Date(reminder.date + 'T12:00:00'));
+    const actions = document.createElement('div');
+    actions.className = 'phone-reminder-actions';
+    const complete = document.createElement('button');
+    complete.type = 'button';
+    complete.textContent = 'MARK DONE';
+    complete.addEventListener('click', () => {
+      state.flags = setPhoneReminderCompleted(state.flags, reminder.id, true);
+      state.history.push('Phone — completed reminder: ' + reminder.title + '.');
+      recordJournalEntry('personal', 'Reminder completed · ' + reminder.title, 'You marked this reminder as done.');
+      save(true);
+      renderPhone();
+    });
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.textContent = 'REMOVE';
+    remove.addEventListener('click', () => {
+      state.flags = removePhoneReminder(state.flags, reminder.id);
+      state.history.push('Phone — removed reminder: ' + reminder.title + '.');
+      save(true);
+      renderPhone();
+      toast('Reminder removed.');
+    });
+    actions.append(complete, remove);
+    card.append(title, date, actions);
+    container.append(card);
+  }
+  if (completed.length) {
+    const completedHeading = document.createElement('h4');
+    completedHeading.textContent = 'COMPLETED · ' + completed.length;
+    container.append(completedHeading);
+    for (const reminder of completed) {
+      const card = document.createElement('article');
+      card.className = 'phone-reminder-card is-complete';
+      const title = document.createElement('strong');
+      title.textContent = reminder.title;
+      const date = document.createElement('small');
+      date.textContent = 'DUE ' + formatWorldDate(new Date(reminder.date + 'T12:00:00'));
+      const reopen = document.createElement('button');
+      reopen.type = 'button';
+      reopen.textContent = 'REOPEN';
+      reopen.addEventListener('click', () => {
+        state.flags = setPhoneReminderCompleted(state.flags, reminder.id, false);
+        state.history.push('Phone — reopened reminder: ' + reminder.title + '.');
+        save(true);
+        renderPhone();
+      });
+      card.append(title, date, reopen);
+      container.append(card);
+    }
   }
 }
 

@@ -1,3 +1,7 @@
+## Phone reminders — 27 December 2026
+
+The phone now has a save-backed Reminders app. Players can create a short personal reminder for today or a future in-game date, mark it complete, reopen it or remove it. The current-week phone calendar surfaces reminders on their matching weekday. Data is encoded in the existing per-slot `flags` collection, so no save-schema migration or online service is needed. Reminder actions do not advance the neighbourhood clock or create story/relationship effects.
+
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
 PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.
@@ -329,7 +333,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Gallery that restores saved in-game photo moments across sessions.
 - [ ] Family message threads and richer private conversation history.
 - [ ] Calls and authored voice/video-call experiences with call history.
-- [ ] Editable reminders and actionable player-created calendar entries.
+- [x] Editable player-created phone reminders, with date selection, completion/reopen and removal; reminders are visible in the matching current-week phone-calendar day and persist per save slot.
 - [ ] More utility apps and media features only when they have meaningful interactions.
 - [ ] Keep message, event and contact availability consistent with story/world progression.
 

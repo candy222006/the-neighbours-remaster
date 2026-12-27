@@ -1,3 +1,11 @@
+## Current handoff override — 27 December 2026 (phone reminders)
+
+- **Branch:** `feature/phone-reminders-calendar`, based on main `c826c4c301bae658492c2b7e5fc8874bf54b4787`.
+- **Implementation:** adds `src/world/phone-reminders.ts` with validated, save-flag-backed reminder CRUD; `src/main.ts` adds the phone Reminders app and surfaces current-week reminders in the phone calendar; `src/style.css` adds responsive reminder UI; `tests/phone-reminders.test.mjs` covers validation, persistence encoding, sorting, completion/reopen, removal and malformed flags.
+- **Persistence/boundaries:** uses the existing per-slot `state.flags` domain, so no save-schema migration. Reminders are private to the save slot, work offline, do not advance in-game time and do not alter story or relationships.
+- **Status:** implementation committed to this branch; draft PR and exact-head CI to follow. No manual playthrough or Android-device test claimed.
+- **Next:** verify the exact PR head, address CI findings, then continue with the computer's personal-project/email workflow without touching Avi-owned story content.
+
 ## Current handoff override — 27 December 2026 (C2-14 knowledge-gated close wording)
 
 - **Audit finding:** runtime `src/story/chapter-two-close.ts` correctly requires both a meeting flag and supporting personal-arc/choice knowledge before adding Meera, Devika or Ananya reflections. The C2-14 script wording could be read as adding those reflections after a meeting alone.
