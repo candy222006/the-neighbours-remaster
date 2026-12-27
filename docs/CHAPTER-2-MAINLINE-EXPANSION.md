@@ -1131,139 +1131,54 @@ The note stays on the table. The trial can move forward with its limits visible,
 **Provisional window:** Saturday 20 June, morning.  
 **Location:** Ananya's home, then the square entrance if time and schedule allow.  
 **Cast:** Ananya; family members appear only if naturally present.  
-**Mainline role:** Let Ananya present two viable options with visible trade-offs, rather than a perfect design.
+**Mainline role:** Give Ananya a clear professional recommendation while showing the trade-off honestly. This prepares the later trial; it does not decide the residents' choice for them.
 
-Ananya has two sheets on the table. Neither is marked as the final version. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.
+Ananya has two sheets on the table. Neither is marked as final. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.
 
-**ANANYA:** "I could make either one look convincing if I only showed you the drawing."
+**ANANYA:** I could make either one look convincing if I only showed you the drawing.
 
 She places them side by side.
 
-**ANANYA:** "This one is better for shade. This one is better for the route. Neither is better for every person."
+**ANANYA:** This one is better for shade. This one is better for the route. Neither is better for every person.
 
-She explains that she has been trying to find a position that does not make one use feel like an inconvenience to another. She has stopped looking for a perfect arrangement because the square is not a room with one fixed purpose. People pass through, wait, sit, talk and leave. A design can support those things, but it cannot decide how long someone should stay.
+She explains that she has stopped looking for a perfect arrangement. The square is not a private room with one fixed purpose. People pass through, wait, sit, talk and leave. A design can support those uses, but it cannot decide which one matters most to every resident.
 
-I ask whether she wants the residents to choose between the two.
+Ananya does have a preference. She thinks the route should remain comfortable when the bench is occupied, even if that means the seat loses some shade later in the day. She is willing to recommend that option, but she does not want the residents to mistake her professional view for a guarantee.
 
-**ANANYA:** "I want them to see what each choice changes. If we ask for a vote before we understand the trade-off, the drawing becomes a popularity contest."
+**ANANYA:** I can tell them what I would choose and why. They still have to decide whether that trade-off works for them.
 
 She has written two questions beneath the sketches:
 - Can someone pass comfortably while the bench is occupied?
 - Is there still a useful place to pause when the shade moves?
 
-She wants the trial to answer those questions through ordinary use. No one needs to stage a demonstration.
+She wants the trial to answer those questions through ordinary use. Nobody needs to stage a demonstration.
 
 **CHOICE**
 
-- **Prefer the option that gives the walking route more room.**  
-  Ananya says that is a defensible priority, but she wants the residents to observe whether the seat remains useful. The option stays in the trial.
+- **Ask her to state her recommendation clearly.**  
+  Ananya says she prefers the option that gives the route more room. She will explain the loss of shade rather than hide it.
 
-- **Prefer the option that keeps the bench in the shade.**  
-  She says shade is a real benefit, not a decorative extra. The question is whether the approach can remain clear.
+- **Ask her to present both options without ranking them.**  
+  She agrees that residents should see both before reacting to her preference. She will still answer honestly if they ask what she recommends.
 
-- **Say both options should be tried at different times.**  
-  Ananya likes this best as a test, though she warns that the residents should not move the bench repeatedly without recording what changed.
+- **Suggest waiting until the trial has been observed.**  
+  She says the trial should carry real weight, but the drawings can help the residents know what to look for.
 
-- **Say neither drawing answers the question yet.**  
-  She agrees. "Then the next version should be a record of what we learn, not a more polished guess."
+- **Say neither drawing should be treated as the answer.**  
+  Ananya agrees. The drawings are proposals. The residents' experience of the space matters more than how finished the paper looks.
 
-She folds both sheets and puts them in a clear sleeve. The drawings are useful because they show the choices honestly. They are not a promise that one layout will work for everyone.
+She marks her preferred option with a small note, not a tick. She is willing to be clear about her view without making it the only reasonable answer.
 
+I ask whether she would be disappointed if the residents chose the other option.
 
-Ananya asks whether I think it is strange to present two options when she is the designer. I say it might make people think she has not decided what she recommends.
+**ANANYA:** I would have an opinion. I don't have to win.
 
-**ANANYA:** "I can recommend something. I just don't want the recommendation to hide what it costs."
+She folds both sheets and puts them in a clear sleeve. The next step is to let the residents compare the options with the real space, not to make the drawings more persuasive.
 
-She explains that the first option gives the bench more shade but makes the approach narrower when someone is already sitting there. The second leaves more room to pass but makes the seat less comfortable later in the day. Neither option is a mistake. They prioritise different uses.
+If Ananya is absent, the two drawings can be presented as alternatives with their stated trade-offs, but no personal recommendation is attributed to her and no meeting flag is set.
 
-She says she has learned that clients sometimes hear a recommendation as a guarantee. If she says one arrangement is best, they may expect it to work for every person and every hour. She would rather explain the conditions under which it works.
+The proposal is ready to be tested. It is not a final layout, and Candy has not been appointed to choose it.
 
-I ask which option she would choose for her own home.
-
-**ANANYA:** "That's not a fair comparison. I know how my family uses our rooms. I don't know every person who comes through this square."
-
-She does have a preference, but she is careful to say why. She prefers the layout that keeps the route clear when the bench is occupied. She also thinks the residents should test the shade at the later hour before accepting that trade-off.
-
-**CHOICE — How much should the designer recommend?**
-
-- **Give the residents her preferred option and explain the trade-off.**  
-  Ananya says that is honest. A professional opinion can help, as long as it is not presented as the only reasonable answer.
-- **Present both options without ranking them.**  
-  She says this may be fair at the beginning, but the residents may still want to know what she thinks after seeing the space. She will not hide her judgement forever.
-- **Ask the residents to choose before she recommends anything.**  
-  She says that risks turning the conversation into a popularity vote. A recommendation should be based on use and constraints, not simply the number of people who like a drawing.
-- **Leave the decision until the trial.**  
-  She agrees that the trial should carry real weight. The drawings can prepare the test; they cannot replace it.
-
-Ananya marks her preferred option with a small note, not a tick. She is willing to be clear about her view without pretending that the residents have already accepted it.
-
-
-Ananya says that if she were designing a private room, she could ask the person who owns it what matters most. A shared square has no single owner in the conversation, and a resident's preference may change depending on the time of day.
-
-**ANANYA:** "I can ask people what they want. I can't promise that every answer can fit."
-
-She explains that this is not a failure of consultation. It is the reality of limited space. The residents need to see which uses compete and decide which trade-offs they can accept.
-
-I ask whether she would be comfortable if they chose the option she had not recommended.
-
-**ANANYA:** "Yes. I'd rather they choose it knowing what it changes than choose mine because the drawing looks more finished."
-
-She points to the two notes under the sketches. One describes the clearer route; the other describes the more comfortable seat. She says those are not moral positions. A person who wants shade is not selfish, and a person who wants more room to pass is not unfriendly.
-
-**CHOICE — How should Ananya present her preference?**
-
-- **State it clearly and explain why.** She says that is honest and gives the residents something concrete to consider.
-- **Wait until the trial has been observed.** She says she can do that, but does not want to pretend she has no professional view.
-- **Ask residents to describe their own priorities first.** She likes this because it prevents her drawing from setting the terms of the discussion.
-- **Show the trade-offs without ranking them.** She says that is a useful first step, though the residents may still ask for a recommendation later.
-
-She leaves the two options side by side. Neither is labelled the answer.
-
-Ananya says she would rather the residents understand the cost of each option than choose the one that looks most complete.
-
-**ANANYA:** "A finished drawing can be very persuasive. That's why I have to be careful with it."
-
-She describes how a polished plan can make an uncertain idea feel inevitable. The residents may agree because they assume she has already tested every detail. She does not want that authority to replace their experience of the place.
-
-I ask whether she feels responsible if the chosen layout later proves awkward.
-
-She says she is responsible for explaining her recommendation and its limits. The residents are responsible for deciding what they want to try. If the result is awkward, they can revise it.
-
-**CHOICE — What should Candy ask her to explain?**
-
-- **What the preferred layout improves.** She says she can state that clearly.
-- **What the preferred layout makes harder.** She says this is just as important.
-- **What she still does not know.** She says that may be the most useful part of the presentation.
-- **What she would change after the trial.** She says she can describe possible revisions, but should not promise one before seeing the result.
-
-Ananya keeps the two sheets together. The residents will see the options as options, not as a test of whether they trust her.
-
-Ananya says she has been thinking about how to explain the trade-off without making one option sound like a compromise and the other like a failure.
-
-**ANANYA:** "If I call one version the practical option, everyone will assume the other one is impractical. That's not what I mean."
-
-She says the shaded seat has a real benefit. The wider route has a real benefit. The residents can decide which matters more to them, but the discussion should not make one preference sound foolish.
-
-I ask whether she would put both benefits on the drawing.
-
-She says she will put the benefits and the limitations beside each option. That way a resident can see what they are choosing rather than guessing what the designer prefers.
-
-She also wants to keep the scale honest. A drawing that exaggerates the walking route or the bench area would make the comparison unfair.
-
-Ananya checks the measurements once more, then puts the ruler away. She is not going to polish the drawing until the residents forget that it is a proposal.
-
-Ananya says she has stopped trying to make the two options look equally attractive. She wants them to look equally honest.
-
-**ANANYA:** "If one option has a real drawback, I should show it. Making the drawings look balanced is not the same as making the choices fair."
-
-She says the residents may choose the option with less shade because the walking route matters more. Or they may choose the shaded seat because people use it after a walk. Neither decision makes the other use unimportant.
-
-I ask whether she will feel that her work has failed if the residents move the bench again.
-
-She says no. A design that cannot be revised is not appropriate for a shared place that is still being understood.
-
-She marks the drawing with the words *first trial* rather than *final layout*. The label changes how the page feels. It is no longer a promise; it is a proposal.
----
 
 ## C2-35 — The wording before the trial
 
