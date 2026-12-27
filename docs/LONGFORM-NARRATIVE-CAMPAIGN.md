@@ -531,3 +531,10 @@ Current selected-branch route-text estimates: **39,273 shortest / 39,641 represe
 The current corrected full-attendance screenplay count is **40,045 shortest / 40,229 representative / 40,301 longest words** (approximately 2 h 47 min / 2 h 48 min / 2 h 48 min at 240 wpm). It assumes all 39 designated mainline scenes are visited, both C2-28 periods are attended, one branch is chosen at each of seven major choices, one applicable callback is selected and the full authored cast is available at C2-01/C2-12. It excludes writer-only variations, author/continuity notes, first-meeting recovery alternatives, optional C2-04/C2-13/C2-41 and integrated legacy material. It is not a mandatory or typical route. The 5–6-hour Chapter Two target remains unmet by approximately 31,955–46,099 words.
 
 Recent expansions deepen Ananya's home and client work, Meera's photo essay and freelance boundaries, Rohan's friendship, Tara's music, Isha's design work, the family call and the Nayak parents' independent routines. Future additions must preserve character agency and avoid padding the shared-square thread.
+
+
+## Chapter Two latest selected-path estimate — 28 December 2026
+
+The updated selected-path parser counts **40,710 shortest / 41,016 representative / 41,252 longest words** (approximately 2 h 50 min / 2 h 51 min / 2 h 52 min at 240 wpm). It includes all 39 designated mainline units, C2-28 afternoon only, one response from each of 28 non-menu flowing-dialogue variation blocks, one option at each of seven major choices and one attended callback per state. It excludes first-meeting recovery alternatives, author/continuity notes, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy material.
+
+This is a full scheduled-mainline selected path, not a mandatory or typical route and not measured playtime. It assumes all 39 scenes are attended and full cast availability at C2-01/C2-12. The 5–6-hour normal-playthrough target remains at least 31,290–45,148 words away, with additional content needed to protect against missed scenes.
