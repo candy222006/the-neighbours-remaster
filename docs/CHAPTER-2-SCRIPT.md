@@ -114,7 +114,7 @@ The dates below are intended anchors. During implementation, availability window
 | Fri 19 Jun, afternoon | C2-55 — The walk that can turn back early | Candy joins Ajja's established lake walk without turning it into a duty. |
 | Fri 19 Jun, evening | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
-| Sat 20 Jun, evening | C2-04 — A few cuttings, no committee | Ajji's independent gardening moment; no public planting duty is created. |
+| Sat 20 Jun, evening | C2-04 — A few cuttings, no committee | Optional Ajji family beat; does not gate the central route. |
 | Sun 21 Jun, morning | C2-45 — The time they can actually give | Kavitha and Sandeep explain their availability and create the written note later seen at the noticeboard. |
 | Sun 21 Jun, afternoon | C2-54 — The last tray isn't the last batch | Kavya makes a small-batch decision based on the bakery's actual afternoon rhythm. |
 | Mon 22 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
@@ -329,7 +329,7 @@ He folds the work plan again. A message arrives from a client. He checks it, sig
 
 ### C2-04 — A few cuttings, no committee
 
-**Window:** Saturday 20 June, evening; main story anchor.  
+**Window:** Week 2, Tuesday / Wednesday / Friday evening; optional family beat.  
 **Location:** Grandparents' home, veranda.  
 **Present:** Ajji; Ajja may be nearby but is not required.  
 **Purpose:** Give Ajji a personal gardening moment that touches the shared-space thread without making her its organiser.
