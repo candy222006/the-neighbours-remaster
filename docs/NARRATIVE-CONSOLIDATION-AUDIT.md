@@ -1,3 +1,13 @@
+## Chapter Two optional Sunday route — 27 December 2026
+
+Added **C2-41 — The road Kabir wants to keep** as an optional Sunday-morning Shetty-home route. Deepa and Kabir are both scheduled at home in that period. It adapts the ninth-pass Deepa/Kabir material into a child-led scene: Deepa asks what Kabir is trying to solve, and Candy can listen, ask questions or leave them to work. The model remains Kabir's project and is not treated as proof about the real square.
+
+C2-41 is an alternative to C2-28's Sunday-morning green-path segment, not an additional mandatory stop. It is not included in the 19,626-word count for the 16 standalone mainline scene units. The afternoon C2-28 segment remains independently triggerable after either morning route or if the player misses the morning entirely. This preserves a meaningful choice of where to spend the morning without requiring two locations in one world period.
+
+No runtime schedule, flag, trigger or save behaviour was changed. Runtime implementation must use separate morning and afternoon triggers for C2-28 and treat C2-41 as the alternate morning branch.
+
+---
+
 ## Chapter Two narrative deepening and route reconciliation — 27 December 2026
 
 The Chapter Two mainline expansion has moved beyond the first short structural passes. The current map has 16 standalone scene units and approximately **19,626 screenplay words** by mechanical count. This remains all-branch text, not a shortest-route or playtime measurement.
