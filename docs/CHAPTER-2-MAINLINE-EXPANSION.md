@@ -312,61 +312,58 @@ The revised notice remains on the table. It is not final, but it no longer asks 
 **Provisional window:** Friday 19 June, morning.  
 **Location:** Ananya's home and garden, where she is scheduled for a break between client calls.  
 **Cast:** Ananya, if already introduced; otherwise Candy examines the two-view drawing without an attributed conversation.  
-**Mainline role:** Test the same layout from two real approaches, so Ananya's next drawing responds to how people arrive rather than how clean the plan looks on paper.
+**Mainline role:** Let Ananya present two viable options with visible trade-offs, then test whether the drawing helps a person arriving from either approach understand the space.
 
-Ananya has brought a folded sheet. She keeps it closed while we stand at the residential entrance.
+Ananya has two sheets on the table. Neither is marked as final. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.
 
-**ANANYA:** Look at the square first. Don't try to imagine the drawing.
+**ANANYA:** I could make either one look convincing if I only showed you the drawing.
 
-From here, I can see the bench and the noticeboard. The tree hides part of the path behind it. I take a few steps forward and notice that the bench seems to sit comfortably against the shade, but the walking route narrows where someone might stop to read the noticeboard.
+She places them side by side. The first page shows the square from the residential entrance. The second shows it from the green path.
 
-Ananya asks what I noticed first. I mention the bench.
+**ANANYA:** I used to draw the layout from the view that made the room—or the place—look balanced. But a person doesn't arrive from a drawing. They arrive from somewhere.
 
-**ANANYA:** That's what most people see from here. Now let's come around from the green path.
+She asks me to look at the entrance view first. The bench is visible, the noticeboard is easy to find, and the walking line looks clear. Then she turns to the green-path view. The tree and bench overlap. The route seems narrower, even though the measurements on the page have not changed.
 
-The second approach changes the view. The bench appears closer to the walking line, while the noticeboard is easier to read. A person already sitting on the bench would have a different view from either of us.
+**ANANYA:** Same place. Different first impression.
 
-Ananya opens the sheet. Her drawing shows a slightly shifted bench, a clear route and the noticeboard turned towards the entrance. It looks tidy. Standing in the space, I can see that the drawing has made the turn look wider than it feels.
+She explains that a plan can be technically neat and still hide the moment when someone has to change direction. She wants the next version to show both approaches, not just the one that makes the layout look most convincing.
 
-**ANANYA:** I drew the route as if nobody were already using it.
+I ask which of the two bench positions she prefers.
 
-Two people approach from opposite sides. One slows near the tree; the other steps aside. They pass without speaking. Ananya watches them, then looks back at the drawing.
+**ANANYA:** I have a preference. I think the route should remain comfortable when the bench is occupied, even if that means the seat loses some shade later in the day. But I don't want the residents to mistake my preference for a guarantee.
 
-**ANANYA:** That worked because they noticed each other. I can't put that into a line on the page.
+She points to two questions beneath the sketches:
+- Can someone pass comfortably while the bench is occupied?
+- Is there still a useful place to pause when the shade moves?
 
-She explains that she wants the next version to show what the layout improves and what it does not. Moving the bench may make the walking line easier, but it could reduce the shade for someone sitting there. Turning the noticeboard may help a person arriving from the lane, but it could make the information harder to see from the other side.
-
-She does not ask me to measure the square or choose a final design. She wants to know which view the drawing is currently hiding.
+The trial should help answer those questions through ordinary use. Nobody needs to stage a demonstration.
 
 **CHOICE**
 
-- **Prioritise the entrance view.**  
-  **CANDY:** Someone arriving for the first time should be able to understand where the route goes and where the information is.  
-  **ANANYA:** Then I need to show what they see before they reach the bench, not just what the square looks like from above.
+- **Ask her to state her recommendation clearly.**  
+  Ananya says she prefers the option that gives the route more room. She will explain the loss of shade rather than hide it.
 
-- **Prioritise the green-path approach.**  
-  **CANDY:** The people already walking through shouldn't discover the narrow part only when they reach it.  
-  **ANANYA:** Fair. The second approach exposes a problem the first drawing makes easy to miss.
+- **Ask her to present both options without ranking them.**  
+  She agrees that residents should see both before reacting to her preference. She will still answer honestly if they ask what she recommends.
 
-- **Show both approaches and leave the trade-off visible.**  
-  **CANDY:** If one position improves one view and makes another worse, the drawing should show that honestly.  
-  **ANANYA:** That's probably the most useful version. It gives the residents something real to compare.
+- **Suggest waiting until the trial has been observed.**  
+  She says the trial should carry real weight, but the drawings can help residents know what to look for.
 
-- **Say you cannot tell from one visit.**  
-  **CANDY:** I would want to see it when someone is sitting there and when the path is busier.  
-  **ANANYA:** Then I should not pretend this sheet answers the question yet.
+- **Say neither drawing should be treated as the answer.**  
+  Ananya agrees. The drawings are proposals. The residents' experience of the space matters more than how finished the paper looks.
 
-Ananya marks both approach points on the paper. She decides the next drawing will include two small views rather than one polished plan. The main layout remains provisional.
+She marks her preferred option with a small note, not a tick. She is willing to be clear about her view without making it the only reasonable answer.
 
-She tells me about a room she once worked on where the furniture fitted on paper, but the door opened into the space someone needed to pull out a chair. The problem was not the size of the table. It was the route around it. She does not give the client's details; she is explaining why she now tests how a person enters before she decides where an object belongs.
+I ask whether she would be disappointed if the residents chose the other option.
 
-**ANANYA:** A drawing should make the next question easier to ask. It shouldn't make the answer look finished before we've tried it.
+**ANANYA:** I would have an opinion. I don't have to win.
 
-She folds the sheet and slips it into its sleeve. She has a clear next step, but the decision remains hers and the residents'. I have not become her design assistant; I have given her one perspective from the entrance.
+She folds both sheets and puts them in a clear sleeve. The next step is to let the residents compare the options with the real space, not to make the drawings more persuasive.
 
-If Ananya is not scheduled or Candy has not met her, the scene is a first-person comparison of the two approaches. Candy can notice that the same bench looks different from each side, but no design opinion is attributed to Ananya and no meeting flag is set.
+If Ananya is absent, the two drawings can be presented as alternatives with their stated trade-offs, but no personal recommendation is attributed to her and no meeting flag is set.
 
-The square continues around us. The drawing has changed, but nothing in the real space has been moved yet.
+The proposal is ready to be tested. It is not a final layout, and Candy has not been appointed to choose it.
+
 
 
 ## C2-20 — The patch children leave open
