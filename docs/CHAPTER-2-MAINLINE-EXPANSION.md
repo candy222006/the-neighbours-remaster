@@ -3264,6 +3264,18 @@ I ask whether the residents should try to satisfy both.
 The resident says they should look for a workable balance, but not promise that every preference can be fully met. A small square has limits. The honest decision is the one that acknowledges them.
 
 The resident puts the notes away. The next discussion can begin with the trade-off rather than another round of guesses.
+
+The resident says that the most important part of the review is being able to explain the choice to someone who preferred the other option.
+
+**RESIDENT:** "If we can explain why we chose it, people can disagree without feeling ignored."
+
+They say the residents should not promise that the chosen arrangement will suit everyone. They can say what they prioritised and what they intend to review later. That is more honest than saying the decision is perfect.
+
+I ask whether that means the residents should keep a list of objections.
+
+The resident says a short note of the main concerns may help, but they do not want to create a permanent record of who disagreed. The point is to understand the place, not keep score.
+
+The note will record the trade-off and the next step. The residents can return to their ordinary routines without needing to defend the choice every time they meet.
 ---
 
 ## C2-38 — The route at the busy hour
@@ -3383,6 +3395,18 @@ I ask whether the bench can remain near the shade and still leave room.
 The resident says that is the question the next small adjustment should answer. They do not want to move the bench just to make a drawing look better. They want to see whether the actual approach becomes easier.
 
 The observation ends without a vote. The residents have a clearer question to test, not a final verdict.
+
+The resident says that the route should not depend on a person being willing to speak up. Some people will ask someone to move; others will quietly change direction and continue.
+
+**RESIDENT:** "If the only way through is to ask, the layout is asking too much."
+
+They say that is why the residents should watch the physical route, not only listen to verbal feedback. A person may not complain even when the arrangement is awkward.
+
+I ask whether the residents can know what people feel without asking them.
+
+The resident says they cannot know everything. They can notice where people have to change direction, where the route narrows, and whether the bench makes a normal pass difficult. They should not assume that every adjustment means someone was uncomfortable.
+
+The observation is useful because it gives the residents something to compare, not because it reveals what every person thought.
 ---
 
 ## C2-39 — What needs changing, and what does not
@@ -3487,6 +3511,16 @@ The resident says they can keep a copy for their own reference, but the public b
 If Isha is present, she agrees and says the old layout can remain in her working file without remaining on the noticeboard. If Devika is present, she says the update should not create a new responsibility for one resident to check the board every day.
 
 The decision is modest: one current page, one clear description of the temporary arrangement, and no promise that the same person will maintain it indefinitely.
+
+The resident says the current notice should not make the next arrangement sound more settled than it is. If the residents move the bench, the page should say the new position is being tested. If they keep it where it is, the page should say the trial continues.
+
+**RESIDENT:** "The words should follow the place, not get ahead of it."
+
+If Isha is present, she says that is a useful rule for the design too. The drawing should show the current arrangement and carry a clear date. If Devika is present, she agrees that the notice must not imply a permanent duty or final agreement.
+
+The resident says there is no need for a history of every version on the public board. One current notice is easier to understand. Older drafts can remain with the people who are working on them.
+
+The update will be small and factual. It will not turn the noticeboard into an archive or create a new administrator.
 ---
 
 ## C2-40 — A place that stays open
@@ -3610,6 +3644,18 @@ They say they will remember some. Other details will fade, and that is fine. The
 If Candy mentions a specific scene he experienced, the resident responds to that memory. If he did not attend, the resident gives a short, honest summary without claiming he was there.
 
 The square is not transformed into a symbol. It remains a useful place in a neighbourhood that is still learning how to share it.
+
+The resident says the neighbourhood will continue to change after this chapter. People will have different schedules, new routines and days when they do not want to stop and talk.
+
+**RESIDENT:** "The square should be able to keep up without needing a new plan every month."
+
+They say the residents have not solved every future question. They have only made the current arrangement clearer and given themselves permission to revise it if the need becomes real.
+
+I ask whether they think Candy will remember the details.
+
+They say some details will stay, others will fade. That is normal. The important thing is that Candy has seen people work through a small disagreement without turning it into a crisis or making one person responsible for everyone else.
+
+The resident says goodnight. The square is still a place to pass through, sit, wait or leave alone. It does not need a final speech to remain part of the neighbourhood.
 ---
 
 
