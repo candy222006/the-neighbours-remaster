@@ -1155,9 +1155,9 @@ I leave without deciding what should be moved. The open edge can remain useful w
 **Cast:** Candy, Ajja and Ajji, both at home during the evening.  
 **Mainline role:** Give Candy a quiet family moment and show Ajja and Ajji disagreeing comfortably about a small household detail without turning every difference into a lesson.
 
-The square was nearly empty when I passed it on the way home. The bench was unoccupied. The tree moved slightly in the evening air. Nothing looked wrong. There simply wasn't anyone there at that moment.
+The square is nearly empty when I pass it on the way home. The bench is unoccupied. The tree moves slightly in the evening air. Nothing looks wrong. There simply isn't anyone there at that moment.
 
-Ajja is on the veranda with the radio playing softly. Ajji is moving a small seat away from the doorway. Ajja looks up from his chair.
+At home, Ajja is on the veranda with the radio playing softly. Ajji is moving a small seat away from the doorway. It is one of the light wooden ones that can be carried with one hand. Ajja looks up from his chair.
 
 **AJJA:** I thought we were keeping it there.
 
@@ -1173,23 +1173,23 @@ I ask whether they want me to move it.
 
 Ajji says I can if I want, but she does not want to make it my job. Ajja says it is not heavy. They look at each other, then at the seat.
 
-**CHOICE**
+**CHOICE — What do you do with the disagreement?**
 
 - **Offer to move it to the side for tonight.**  
-  Ajji thanks me. Ajja says he can bring it back tomorrow if he wants it near the doorway. The arrangement remains temporary.
+  Ajji thanks me. Ajja says he can bring it back tomorrow if he wants it near the doorway. The arrangement remains temporary. Ajji reminds him not to leave it halfway across the passage again.
 
 - **Ask which position they prefer.**  
   **AJJA:** I like it here.  
   **AJJI:** I like the other place.  
   **AJJA:** Then we have identified the disagreement.  
-  They leave it where Ajji has moved it for now.
+  They leave it where Ajji has moved it for now. Ajja says he can sit in the other chair for one evening without filing a complaint.
 
 - **Suggest trying the other position for a few days.**  
-  Ajji says a few days is reasonable, not a permanent experiment. Ajja agrees that he can sit somewhere else in the meantime.
+  Ajji says a few days is reasonable, not a permanent experiment. Ajja agrees that he can sit somewhere else in the meantime. She says they can move it back if the new position becomes inconvenient.
 
 - **Say you don't mind either way.**  
   **AJJA:** Good. It isn't your decision to make.  
-  Ajji smiles and returns to what she was doing.
+  Ajji smiles and returns to what she was doing. They continue the discussion themselves, quietly and without needing me to settle it.
 
 The seat is left beside the veranda wall. Ajja turns the radio down when I sit nearby, but does not switch it off.
 
@@ -1199,7 +1199,7 @@ I say I had imagined people would be there most evenings.
 
 **AJJA:** Some evenings, yes. Not every evening.
 
-He says he likes having somewhere nearby where he can sit for a few minutes without needing to make plans with anyone. Sometimes he wants to talk. Sometimes he wants to watch the lane and go home.
+He says he likes having somewhere nearby where he can sit for a few minutes without needing to make plans with anyone. Sometimes he wants to talk. Sometimes he wants to watch the lane and go home. He does not expect the square to provide company every time he visits.
 
 I ask whether he minds when someone he knows walks past without stopping.
 
@@ -1210,6 +1210,32 @@ He remembers that when I was younger, the visits were short. He used to point ou
 **AJJA:** You don't have to make a visit out of every evening.
 
 Before she sits, Ajji carries a tray through the doorway. The seat is out of the way now, but Ajja has shifted it just enough that he can sit without blocking the passage. Ajji checks the space as she walks past and gives a small nod. The compromise is not perfect, but it works for both of them tonight.
+
+She puts the tray down and asks whether I have eaten enough. I say yes. She looks at the plate anyway, as if the answer is only one piece of evidence.
+
+**AJJI:** You say yes very quickly.
+
+**CANDY:** I did eat.
+
+**AJJI:** I didn't ask whether you ate. I asked whether it was enough.
+
+Ajja looks over the rim of his cup.
+
+**AJJA:** This is a more difficult question than the bench.
+
+Ajji tells him not to encourage me. She moves the tray closer and sits down for a few minutes. The conversation drifts to a small repair in the kitchen and whether the fan in the back room is making a new sound. Ajja says he will look at it tomorrow. Ajji says he can look, but she does not want him taking the cover off unless he has the right screwdriver.
+
+**AJJA:** I have the right screwdriver.
+
+**AJJI:** You have several screwdrivers. That is not the same thing.
+
+He gives me a look that suggests this is an old argument. I ask whether they always disagree about small things.
+
+**AJJA:** Only the important ones.
+
+**AJJI:** He means the things I notice before he does.
+
+Ajja laughs and leaves the radio playing. The disagreement is not resolved by one of them winning. The seat is where it works tonight. Tomorrow they may move it again.
 
 Ajja asks whether the house feels different now that I am staying longer.
 
@@ -1233,30 +1259,7 @@ The radio continues at a low volume. Ajji finishes her work and sits for a few m
 
 The small seat has not been permanently assigned to one place. Nobody has been given a new task. The evening ends with the ordinary comfort of a family that can disagree, adjust and leave one thing undecided.
 
-
-
-## C2-33 — The quiet objection
-
-**Status:** Integrated into C2-21. Do not schedule as a separate encounter.
-
-C2-21 now carries Kiran's practical concern and Devika's written wording objection in one schedule-compatible scene. Preserve the distinction between an observation about the route, a technical safety assessment, and a sentence that could imply an unaccepted resident duty. Devika is not physically present in C2-21; do not add face-to-face dialogue or imply that both residents attended.
-
-
-
-## C2-34 — A sketch with two honest limits
-
-**Status:** Integrated into C2-19. Do not schedule as a separate encounter.
-
-C2-19 now contains Ananya's two viable bench options, her professional recommendation, the visible shade-versus-clearance trade-off, and the requirement to compare both approaches to the square. Retain this scene ID only as a cross-reference for continuity; do not duplicate the design presentation or create a second choice sequence.
-
-
-
-## C2-35 — The wording before the trial
-
-**Status:** Integrated into C2-25. Do not schedule as a separate encounter.
-
-C2-25 now shows Devika's revised trial notice alongside Kavitha and Sandeep's note. Preserve the separation between a notice describing the present temporary arrangement and any future agreement about expenses or maintenance. No signatures, permanent duties, new coordinator or new contact system are created.
-
+**Continuity and consequence:** The seat's position is a temporary household detail, not a new furniture system or player chore. The conversation about the longer stay should reinforce that Candy is welcome without making family time an obligation. Ajja and Ajji remain affectionate and comfortable disagreeing; neither needs to become a source of constant wisdom or exposition.
 
 
 ## C2-36 — The day before the trial
