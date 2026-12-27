@@ -31,7 +31,7 @@ export const townLocations: TownLocation[] = [
   { id: 'square', name: 'Town square', type: 'COMMUNITY SPACE', description: 'A shaded public corner with a noticeboard, benches and room for small neighbourhood gatherings and weekend activities.', x: 83, y: 27, backgrounds: ['town-square'], access: 'open-area' },
   { id: 'market', name: 'Morning market', type: 'OPEN-AIR MARKET', description: 'Vegetable crates, canvas awnings and the lively rhythm of a town getting its day started. Rain can turn the whole place fragrant.', x: 28, y: 28, backgrounds: ['market-street'], access: 'enterable' },
   { id: 'lake', name: 'The lakeside', type: 'OUTDOORS', description: 'A quiet stretch of water edged with reeds. The surface catches the sky and the hills beyond the trees.', x: 9, y: 15, backgrounds: [], access: 'open-area' },
-  { id: 'mall', name: 'Greenway Mall', type: 'SMALL TOWN MALL', description: 'A compact two-level shopping centre with a bright atrium, a modest cinema and a small arcade. A useful indoor outing without the scale of a city complex.', x: 88, y: 85, backgrounds: [], access: 'enterable' }
+  { id: 'mall', name: 'Greenway Mall', type: 'SMALL TOWN MALL', description: 'A compact two-level shopping centre with a bright atrium, cinema, arcade, bookshop, activity studio, mini bowling and a planted rooftop garden. A useful indoor outing without the scale of a city complex.', x: 88, y: 85, backgrounds: [], access: 'enterable' }
 ];
 
 export function getTownLocation(locationId: LocationId): TownLocation | undefined {
