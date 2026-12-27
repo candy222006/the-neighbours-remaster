@@ -469,3 +469,9 @@ These are pacing questions, not automatic defects. The next route pass must deci
 ### Scope and verification
 
 This was a screenplay-order, chapter-boundary and structural de-duplication pass only. No scene IDs, runtime triggers, schedules, flags, relationship effects, save data, features or gameplay code changed. Dialogue polish remains deferred. The route-level total must be recalculated after scene accessibility is classified.
+
+## Chapter Two route classification update — 27 December 2026
+
+The new `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md` separates the existing runtime anchors, optional runtime encounters, screenplay-only mainline candidates, and the Sunday morning alternate. It records the intended 15–28 June sequence and the knowledge boundaries that must survive later integration.
+
+One classification correction is applied to the master script: **C2-04 is optional**, matching its existing runtime status. The former "main-story family beat" label was incorrect. The Chapter Two inventory is therefore **34 screenplay-designated main-story units / approximately 45,531 scene-body words**, with 12 optional or alternate sections among 46 total scene sections. C2-28's morning segment is missable; C2-41 remains an optional alternative; C2-28's afternoon segment is independently available. This remains an inventory, not a route-level count.
