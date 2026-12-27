@@ -319,3 +319,22 @@ The repository-wide open-PR scan found additional already-started feature work t
 
 ### Phase 0 remaining work
 The audit now accounts for all currently open non-story feature branches discovered in the repository. Remaining Phase 0 work is to prepare ordered integration slices for the home, economy, public destinations, phone/computer apps and standalone simulations; confirm Avi's review/merge decisions; then begin Phase 1 only when the foundations are actually integrated. Successful CI on an individual PR is not proof that the combined game is integrated or playable.
+
+
+### Additional scope decisions from the existing wardrobe/retail research
+- The research in #205 recommends finishing the clothing sequence first. The current planned sequence is Mitra Garments (#184 already merged), premium boutique (#262), barber (#263), boating (#264) and mall (#265).
+- A gym is only a possible small optional feature if it has a distinct gameplay purpose; it is not a committed Phase 0 feature and must not be invented merely to fill a location slot.
+- A hotel is explicitly deferred until a real story/world need exists. Do not add hotel booking or hotel systems as speculative scope.
+- These decisions preserve the research's separation between implemented systems and proposals; any new gym/hotel idea must be appended to the end of the roadmap after the existing committed work.
+
+### Ordered review/integration preparation
+1. **Main menu dependency:** #217 design record → #220 approved main-menu implementation → #225 settings/developer-tools. #225's developer-tools module must be deduplicated with #226.
+2. **Home navigation:** #256 grandparents' home expansion and #227 shared room-navigation must be reconciled together; verify the combined room graph and neighbour access rules.
+3. **Economy/inventory:** #258 inventory-ID validation → #259 transaction rollover → #228 shop inventory persistence → #211 freelance income. Re-run economy, market, pharmacy, clothing and save-normalization tests on the combined head.
+4. **Resident/world systems:** #260 deterministic co-presence and ambient-social eligibility, then review #226 character needs/progression against the integrated clock and activity loop.
+5. **Public destinations:** #261 discovery/opening-hours foundation → #262 boutique → #263 barber → #264 boathouse → #265 mall, one dependent at a time, resolving shared map/activity/UI code and running exact-head CI after each combined slice.
+6. **Phone:** #230 family calls, #233 authored messages, #234 feed comments, #238 reminders/calendar and #236 Last Stand; #246 radar follows #236. Integrate one UI slice at a time.
+7. **Computer:** #229 browser, #232 learning centre, #239 notebooks, #240 projects, #241 mail, #242 spreadsheets, #243 files, #244 workspace hub and #237 Harbour Days; #245 forecasts/history follows #237. Reconcile shared computer state and app navigation.
+8. **Android-only work:** #248–#255 and #247 remain parked until Phase 6; preserve basic compatibility while feature work proceeds.
+
+No item in this sequence is approved for merging by this document. Avi retains the review/merge decision. The current review APIs show no submitted reviews or inline review threads on the handoff PRs checked (#205, #257, #256, #261, #262, #220); therefore no Avi approval is recorded yet.
