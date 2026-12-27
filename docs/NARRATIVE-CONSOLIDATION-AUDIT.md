@@ -537,3 +537,11 @@ Added C2-60 on Saturday 27 June morning. Isha returns to her own visual-communic
 ## Cross-chapter Isha coursework progression — C2-60 to C3-06 to C3-19
 
 C2-60 introduces Isha's own college design page and its first distance/readability test. C3-06 now explicitly continues the same project with a printed proof that looked fine on a phone but fails at actual reading distance. C3-19 resolves the project with a usable proof and group feedback. C2-22 remains optional neighbourhood-notice design and is not a prerequisite. Isha retains ownership; Candy is a sounding board, not the designer.
+
+
+## Chapter Four choice-cadence correction — 28 December 2026
+
+- **C4-08 — A room for one afternoon:** removed the implied three-option response list and rewrote the beat as continuous first-person conversation. The scene now lets Lakshmi and Ajji compare their cooking notes, establish that quiet time together is still meaningful, and leave the possibility of an outing open without asking Candy to select a dialogue menu.
+- The chapter's declared three major player-facing choice moments remain C4-04, C4-17 and C4-19. C4-08 is not a fourth major choice and no relationship flag or new runtime behaviour is proposed.
+- The revision also removes an unsupported detail about Nandini's ratings beside cooking experiments; the notebook belongs to Lakshmi and the scene stays within established family knowledge.
+- **Scope:** screenplay-only change on the open story PR branch. No runtime scene key, resolver, schedule, save data or feature changed.
