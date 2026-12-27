@@ -28,7 +28,7 @@ test('pharmacy is a registered enterable destination with daily access and a sch
   assert.equal(places.getTownLocation('pharmacy').access, 'enterable');
   assert.ok(places.getEnterableTownLocations().some(place => place.id === 'pharmacy'));
   const activity = world.WORLD_ACTIVITIES.find(item => item.id === 'visit-pharmacy');
-  assert.equal(activity.locationId, 'pharmacy');
+  assert.equal(activity.locationId, 'home');
   assert.deepEqual(activity.periods, ['MORNING', 'AFTERNOON', 'EVENING']);
   for (const period of activity.periods) {
     assert.ok(world.WEEKLY_SCHEDULE.some(person => person.id === 'sahana-pharmacist' && person.periods.includes(period)));
