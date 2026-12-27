@@ -2448,7 +2448,7 @@ function renderTownMap(): void {
   const current = currentLocationId();
   const beat = story[state.beatId];
   const presence = state.mode === 'free-roam'
-    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags), state.world.dayIndex.map(person => ({
+    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags, state.world.dayIndex).map(person => ({
         name: person.name, locationId: person.locationId, status: person.status
       }))
     : getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
@@ -2548,7 +2548,7 @@ function renderTownLife(): void {
   const container = $('#town-life-presence');
   container.innerHTML = '';
   const presence = state.mode === 'free-roam'
-    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags), state.world.dayIndex.map(person => ({
+    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags, state.world.dayIndex).map(person => ({
         ...person, location: townLocations.find(place => place.id === person.locationId)?.name ?? person.locationId
       }))
     : getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
