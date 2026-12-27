@@ -122,7 +122,7 @@ export function recordExpense(
     return { ok: false, reason: 'invalid-amount', state };
   }
   const quantity = inventoryAddition?.quantity ?? 1;
-  if (inventoryAddition && (typeof inventoryAddition.itemId !== 'string' || !inventoryAddition.itemId.trim() || !Number.isSafeInteger(quantity) || quantity < 1)) {
+  if (inventoryAddition !== undefined && (!inventoryAddition || typeof inventoryAddition.itemId !== 'string' || !inventoryAddition.itemId.trim() || !Number.isSafeInteger(quantity) || quantity < 1)) {
     return { ok: false, reason: 'invalid-inventory', state };
   }
 
