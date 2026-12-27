@@ -1,16 +1,14 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
-## Campaign-wide writing directive — 27 December 2026 (aggregate benchmark met; normal-route gap remains)
+## Campaign-wide writing directive — 27 December 2026 (aggregate benchmark met; mainline still expanding)
 
-The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. This is a content-drafting target, not a claim that a normal route currently delivers eight hours.
+The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. The aggregate benchmark was exceeded in the previous consistent recount (at least 118,261 working story-body words); the current mainline pass adds more master-script content, but a full aggregate recount has not yet been rerun.
 
-A corrected scene-body recount of the seven master chapter scripts, all forty-one companion/expansion files and the campaign mainline expansion draft gives approximately **154,318 raw document words** and **118,261 working story-body words**, exceeding the benchmark by approximately **3,061 words**. The measure includes dialogue (including bold speaker lines), choice text and stage directions, while excluding headings, metadata and integration-note sections. It is not a clean player-facing dialogue count or proof of normal-route playtime.
+The separate eight-hour normal-route target remains unmet. A stateful scene-body count currently estimates approximately **27,178 words** using Chapter One's shortest declared path, or **34,686 words** using its longest declared path (about 113–145 minutes at 240 wpm). This is an upper estimate because it includes mutually exclusive choice branches and stage directions. It is not a clean dialogue-only route count or verified playtime.
 
-The forty-one companion/expansion files add **294 scenes / 96,834 raw words** across Chapters Two–Seven. `docs/CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` contains 17 distinct mainline candidate scenes and extended dialogue branches (approximately 11,632 raw / 10,810 story-body words). Integrate these as expansions or replacements where they improve the master scripts, not as additional scenes on top of equivalent material.
+Current Chapter Three–Seven mainline estimates: Chapter Three 6,397 words / 13 anchors; Chapter Four 5,605 / 13; Chapter Five 2,815 / 8; Chapter Six 3,110 / 8; Chapter Seven 2,390 / 4. The route needs substantially more distinct central progression and developed character arcs. Do not close the gap by relabelling every optional scene, using repetitive padding, or counting free-roam and everyday activities.
 
-The initial editorial/route-architecture findings are recorded in `docs/NARRATIVE-CONSOLIDATION-AUDIT.md` and `docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md`. A corrected stateful scene-body estimate for the currently designated mainline is approximately **12,530 words** on the shortest declared path or **20,038 words** on the longest declared path (about 52–84 minutes at 240 wpm, and still an upper estimate because it includes choice branches and stage directions). The aggregate draft benchmark is met; the eight-hour normal-route target is not. Most draft volume remains optional or unintegrated.
-
-The next work is substantial mainline expansion and selective consolidation, then route/knowledge mapping and runtime integration. Chapters Three–Seven remain screenplay drafts without runtime integration. Do not claim normal-route playtime until route content is measured and playtested.
+The current work is still screenplay-only. Chapters Three–Seven have no runtime scene keys, schedules, flags or resolver integration. Continue writing and selective consolidation, then build the runtime route/knowledge specifications. Do not claim normal-route playtime until route content is measured and playtested.
 ---
 
 **Status:** Production proposal; Chapter Two inclusion and 5–6-hour story-only target approved by the user on 27 December 2026; individual proposed scenes remain subject to canon/continuity review.  
