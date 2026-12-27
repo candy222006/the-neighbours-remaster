@@ -24,6 +24,8 @@ const visitsSource = (await readFile(new URL('../src/world/neighbour-home-visits
   .replace("from './neighbour-homes';", "from '" + neighbourHomeUrl + "';")
   .replace("from './room-navigation';", "from '" + navigationUrl + "';");
 const visits = await import(moduleUrl(await compile(visitsSource)));
+const navigation = await import(navigationUrl);
+const neighbours = await import(neighbourHomeUrl);
 
 test('a visit begins at the authored arrival room and increments its visit number', () => {
   const first = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
