@@ -1,5 +1,15 @@
 # Campaign Mainline Expansion Draft — Four Central Payoffs
 
+## Integration status — Chapter Six
+
+- **C6-M01 — They do not repeat the old outing exactly** is consolidated into C6-11 and C6-12: the grandparents choose a comfortable route together and make a new memory without recreating the old day.
+- **C6-M02 — The route is not the memory** is consolidated into C6-13: the follow-up reflects the route they actually took and keeps the decision flexible.
+- The separate Bhoora walking idea is renamed **C6-PET-01** to remove a duplicate C6-M02 ID. It remains an optional pet-life candidate, not a mainline scene or a new pet-care task.
+- C6-X01 is integrated into C6-05; C6-X05 into C6-15. C6-X07 is redundant with C6-05–C6-07; C6-X09 is covered by C6-11–C6-13; C6-X10 is covered by C6-16. Other Chapter Six extended scenes remain optional or unintegrated.
+- No annual outing schedule, new holiday event, pet-care obligation or universal holiday observance is created.
+
+---
+
 ## Integration status — Chapter Five
 
 - **C5-M01 — The first thing the residents choose not to add** and **C5-M04 — The afternoon did not answer every question** are consolidated into the new C5-21 — The first thing they choose not to add. The scene uses the Saturday-morning schedule-valid square window for Ananya, Meera and Devika; Deepa and Kiran are referenced only through established earlier information, never as invented co-present characters.
@@ -762,7 +772,7 @@ The afternoon mattered because it brought residents together long enough to lear
 
 ---
 
-## C6-M02 — Bhoora chooses the slower route
+## C6-PET-01 — Bhoora chooses the slower route
 
 **Campaign window:** Chapter Six, after the grandparents' outing.  
 **Location:** Grandparents' home and the familiar lane.  
