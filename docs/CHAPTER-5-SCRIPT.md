@@ -139,76 +139,134 @@ She suggests that the residents keep a short record of what they decided and who
 Devika prepares a concise note and asks the residents to own it from there.
 
 ## C5-05 — A notice people can read
-**Window:** Week Two, optional.  
-**Location:** Shetty home.  
-**Cast:** Isha; Candy.
 
-Isha is looking at a draft notice for the open afternoon. It has too many details, three different type sizes and a decorative border that makes the date harder to find.
+**Window:** Week Two, Tuesday afternoon; optional.  
+**Location:** Isha's home.  
+**Cast:** Isha; Candy.  
+**Thread:** An invitation must be clear without turning attendance into a volunteer assignment.
+
+Isha has two versions of the open-afternoon notice on her table. One is colourful and lively, but the time is difficult to find. The other is clear, but reads like an instruction sheet for people who have already agreed to help.
 
 **ISHA:** Everyone wants to add one more line. Nobody wants to remove one.
 
-She asks Candy to read it from a little distance and tell her what information stands out first.
+She has been trying to fit the date, place, basic purpose and practical information into a small space. The draft also includes a sentence about helping with setup. That sentence makes the afternoon sound like people need to register for a task before they can come.
+
+**CANDY:** Is there something they're supposed to do?
+
+**ISHA:** Not really. They can come, look around, talk, leave. If someone wants to help with one thing, that's fine. But the notice shouldn't make it sound like attendance is a shift.
+
+She asks Candy to read both versions from a little distance. The first thing he notices may be the date, the decorative border, or the line about helping. She listens without treating his reaction as a survey of the whole neighbourhood.
 
 **CHOICE**
-- Say the date and place are easy to find.  
-  **ISHA:** Good. Then the hierarchy is doing its job.
-- Say the decorative border catches the eye first.  
-  **ISHA:** I know. I like it, but I can reduce it.
-- Ask whether the notice needs every detail.  
+- **Say the date and place are easy to find.**  
+  **ISHA:** Good. Then the hierarchy is doing its job. I'll keep the practical details where they are.
+- **Say the decorative border catches the eye first.**  
+  **ISHA:** I know. I like it, but I can reduce it without removing the colour.
+- **Ask whether the notice needs every detail.**  
   **ISHA:** It doesn't. The rest can be explained when people arrive.
+- **Point out that the helping sentence sounds compulsory.**  
+  **ISHA:** That's the part I was unsure about. I'll change it to say that people are welcome whether or not they bring anything.
 
-Isha keeps the design simple. She is responsible for the visual choices; Candy is only a test reader.
+Isha revises the notice. The time and place are now easy to find. The invitation says people can drop in, stay briefly or leave whenever they need to. Any specific practical task will be discussed with the people who actually volunteer; the notice does not promise that someone will be waiting to supervise or assign work.
+
+She asks one person outside the immediate planning group to read it. That reader understands where and when the afternoon is happening, and that they do not need to bring anything.
+
+**ISHA:** I want the notice to make it easier to say yes. It should also make it easy to say no.
+
+She saves the revision. The design remains hers. Candy has helped test whether the information is legible, not authored the invitation or taken responsibility for its distribution.
+
+**Continuity:** If Candy misses this scene, Isha may still produce a clear notice through her own review. Do not infer Candy designed it or that every resident read it.
+
+
 
 ## C5-06 — A photograph is not a receipt
-**Window:** Week Two, optional.  
-**Location:** Meera's home.  
-**Cast:** Meera; Candy.
 
-Someone has asked whether Meera can photograph the open afternoon so residents can remember how the square was used. Meera is considering it, but does not want the request to turn the gathering into a documented event where everyone feels watched.
+**Window:** Week Two, Thursday evening; optional.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.  
+**Thread:** Documentation is a choice, not proof that everybody attended.
+
+Someone has asked whether Meera can photograph the open afternoon so residents can remember how the square was used. She has not agreed yet. She wants to know what the photographs would be for and whether people expect to be included.
 
 **MEERA:** A photograph can remember a place. It can also make people behave as if they're being observed.
 
-She suggests taking a few pictures of the space before people arrive, and perhaps some detail shots later. Portraits would require asking first, and she may decide not to take any.
+She has considered taking a few pictures of the space before anyone arrives, then perhaps a few detail shots of the arrangement, the notice or objects residents choose to bring. That may be enough to remember how the afternoon was set up without turning the gathering into a record of faces.
+
+**CANDY:** Wouldn't people like to see themselves there?
+
+**MEERA:** Some might. Some might not. And somebody standing in a public place hasn't automatically agreed to become part of my photograph.
+
+She explains that a wide photograph can still include identifiable people. Distance is not the same as consent. If she wants to take a portrait or a recognisable group image, she needs to ask the people involved and explain how the image will be used. A person can agree to one photograph and decline another.
 
 **CHOICE**
-- Suggest she photograph the space rather than the people.  
+- **Suggest she photograph the space before people arrive.**  
   **MEERA:** That may be enough. The empty space tells part of the story too.
-- Ask whether she wants to take part without a camera.  
+- **Suggest photographing objects and details instead of faces.**  
+  **MEERA:** That may tell us more about what people actually did. It also avoids turning attendance into a record of faces.
+- **Ask whether she wants to participate rather than document.**  
   **MEERA:** I might. I don't have to turn every afternoon into work.
-- Tell her the residents will enjoy seeing themselves in photographs.  
-  **MEERA:** Some might. I'll ask. I won't assume.
+- **Say she can ask people individually if she wants a portrait.**  
+  **MEERA:** Yes. And I can accept a no without making someone explain it.
 
-Meera leaves the decision open until the day.
+Meera decides she will not promise to photograph the gathering. She may take a few pictures of the empty space or non-identifying details if they are useful, and she will ask separately before making any identifiable image. She does not need a photograph of every person to prove the afternoon happened.
 
----
+She puts the camera away while she considers the answer. The decision can wait until the day, and she remains free to attend without documenting anything.
 
-# ACT II — CONTRIBUTION IS NOT OWNERSHIP
+**Continuity:** No blanket consent is created. If Meera chooses not to photograph, no camera scene or group photograph appears. Candy's attendance does not establish permission on anyone else's behalf.
+
+
 
 ## C5-07 — Kabir changes the model
-**Window:** Week Two or Three, optional Saturday afternoon.  
+
+**Window:** Week Two or Three, Saturday afternoon; main story anchor.  
 **Location:** Shetty home.  
-**Cast:** Kabir; Candy; Deepa or Kiran may be nearby.  
-**Thread:** Child-led model town.
+**Cast:** Kabir, Candy; Deepa or Isha may be nearby only if their presence is established.  
+**Thread:** Kabir receives feedback without surrendering ownership of his model.
 
 Kabir has moved the bridge in his cardboard town. He says the old position made the bus stop too far away. The model is not meant to represent the real square exactly; he has mixed a few places together because he likes the idea of a town where everything is close.
 
 **KABIR:** If the bridge is here, the bus can go there. But then the river is too short.
 
+He has also heard a suggestion that he add another road. The person who suggested it thought the town would be easier to get around. Kabir has been thinking about it, but he has not added the road.
+
+**KABIR:** They said it would make the town easier to get around.
+
+**CANDY:** Would it?
+
+**KABIR:** Maybe. But it would cut through the empty bit.
+
+He points to a space between two buildings. He has not decided what belongs there. That is partly why he likes it.
+
 **CANDY:** What are you going to change?
 
-**KABIR:** I don't know yet. Maybe the bus stop.
+**KABIR:** I don't know yet. Maybe the bus stop. Maybe nothing.
 
-He is not asking Candy to solve the layout. He wants someone to look at the new version.
+He is not asking Candy to solve the layout. He wants someone to look at the new version and understand why he has left one part unfinished.
 
 **CHOICE**
-- Ask him which part he likes best.  
-  **KABIR:** The bridge. It took the longest.
-- Ask whether he wants the river to be longer or the bus stop closer.  
-  **KABIR:** Both. But I can't make both happen.
-- Let him keep experimenting.  
-  Kabir returns to moving the cardboard pieces, narrating his plan to himself.
+- **Ask him which part he likes best.**  
+  **KABIR:** The bridge. It took the longest.  
+  He says he may move the road later, but he does not want to change the bridge just because the bus stop is awkward.
+- **Ask whether he wants to test the road before deciding.**  
+  **KABIR:** I can put a piece of paper there first. If it works, I can build it. If it doesn't, I can take it away.  
+  He lays a narrow strip across the empty space, moves it twice, then removes it.
+- **Ask whether the person who suggested it understood the model.**  
+  **KABIR:** They understood the road. They didn't know why I left that part empty.  
+  He is not angry. He simply does not think the suggestion fits everything he has in mind.
+- **Tell him he does not have to use every suggestion.**  
+  **KABIR:** I know. I can change it later. I don't need to decide because somebody asked.
 
-The model remains his project. No adult turns it into a lesson about urban planning.
+If Deepa is nearby, she reminds Kabir that listening to an idea does not mean he has to accept it. If Isha is nearby, she asks what he wants the empty space to do. Neither adult takes over the model or turns it into a civic-planning exercise.
+
+Kabir puts the spare pieces back in their box. The model remains unfinished by design. The open afternoon may have given him an idea to consider, but it has not created a deadline or a promise to rebuild his town around someone else's preference.
+
+**KABIR:** Maybe I'll know what goes there when I make the next bit.
+
+He returns to the bridge. Candy can stay and watch, ask another question, or leave him to work. The scene does not require Kabir to reach a final design.
+
+**Continuity:** Kabir's model remains his own project. If he did not attend the open afternoon or receive a suggestion there, the scene uses the earlier bridge/bus-stop problem only; do not claim he heard feedback he never received.
+
+
 
 ## C5-08 — Tara's version of helping
 **Window:** Week Three, optional.  
