@@ -52,3 +52,18 @@ test('wardrobe is persisted per save and opened from the bedroom wardrobe hotspo
   assert.match(main, /state\.wardrobe = updated/);
   assert.match(rooms, /id: 'bedroom-wardrobe'[\s\S]*id: 'wardrobe'/);
 });
+
+test('future clothing-store catalogue entries have valid prices and clear shop ownership', async () => {
+  const { WARDROBE_OUTFITS } = await loadWardrobe();
+  const ids = WARDROBE_OUTFITS.map(outfit => outfit.id);
+  assert.equal(new Set(ids).size, ids.length);
+  for (const outfit of WARDROBE_OUTFITS) {
+    assert.ok(outfit.name.trim().length > 0);
+    assert.ok(outfit.description.trim().length > 30);
+    assert.ok(Number.isSafeInteger(outfit.price) && outfit.price >= 0);
+    if (outfit.shop === 'starter') assert.equal(outfit.price, 0);
+    else assert.ok(outfit.price > 0);
+  }
+  assert.ok(WARDROBE_OUTFITS.some(outfit => outfit.shop === 'everyday-store'));
+  assert.ok(WARDROBE_OUTFITS.some(outfit => outfit.shop === 'premium-boutique'));
+});
