@@ -2681,6 +2681,7 @@ function renderDailyLife(): void {
       recordJournalEntry('activity', result.activity.label, result.activity.description);
       recordPublicPlaceActivityVisit(result.activity.id);
       state.world = result.state;
+      if (result.activity.id === 'visit-boutique') state.world = travelToPlace(state.world, 'boutique');
       if (result.activity.id === 'visit-store' && !state.flags.includes('visited-provision')) state.flags.push('visited-provision');
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
       if (result.activity.id === 'visit-bakery' && !state.flags.includes('visited-bakery')) state.flags.push('visited-bakery');
