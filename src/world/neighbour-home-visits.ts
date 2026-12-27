@@ -1,4 +1,5 @@
 import {
+  canEnterNeighbourRoom,
   getNeighbourHome,
   getNeighbourRoom,
   type NeighbourHomeAction,
