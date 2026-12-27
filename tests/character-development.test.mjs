@@ -103,6 +103,6 @@ test('all registered skill and need identifiers are unique and bounded', () => {
   const needIds = Object.keys(state.needs);
   assert.equal(skillIds.length, new Set(skillIds).size);
   assert.equal(needIds.length, new Set(needIds).size);
-  assert.ok(skillIds.length >= 25);
+  assert.ok(skillIds.length >= 30);
   assert.equal(needIds.length, 8);
 });
