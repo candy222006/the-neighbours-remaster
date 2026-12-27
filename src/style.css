@@ -1025,3 +1025,36 @@
 @media(max-width:700px){.clothing-store-menu{grid-template-columns:1fr}.clothing-store-interior{max-height:94%;padding:14px}.clothing-store-card{padding:12px}.clothing-store-wallet{flex-wrap:wrap}.clothing-store-wallet>span:last-child{width:100%;margin-left:0}}
 
 .scene-bedroom .sky{inset:0;background:linear-gradient(180deg,#53616a 0%,#a58f7c 58%,#6e6254 100%)}.scene-bedroom .hills,.scene-bedroom .ground,.scene-bedroom .mango-tree{display:none}.scene-bedroom .house{width:100%;height:100%;left:0;bottom:0;clip-path:none;background:linear-gradient(180deg,#c9b99f 0%,#d8cbb4 72%,#795f4a 72%,#604a39 100%)}.scene-bedroom .house:before{inset:0 0 auto;height:8%;background:#8a7258;clip-path:none}.scene-bedroom .house:after{width:24%;height:34%;left:62%;bottom:27%;background:linear-gradient(180deg,#647d7b,#b2b6a2);border:9px solid #80694f}
+
+/* Harbour Days — a self-contained desktop management simulation. */
+.harbour-game-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 20px;background:linear-gradient(115deg,#29483f,#526b59 62%,#8c9876);color:#f4ead6}
+.harbour-game-heading small{font-size:8px;font-weight:900;letter-spacing:.18em;color:#d6c59f}
+.harbour-game-heading h2{margin:7px 0 4px;font:400 29px Georgia,serif;letter-spacing:.03em}
+.harbour-game-heading p{margin:0;color:#e2e3d2;font:12px/1.45 Georgia,serif}
+.harbour-game-mark{display:grid;place-items:center;width:56px;height:56px;border:1px solid #e3d4b288;border-radius:50%;font-size:28px;color:#e8d7ae}
+.harbour-game-dashboard{display:grid;gap:13px;margin-top:13px}
+.harbour-game-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.harbour-game-stat{display:grid;gap:5px;padding:11px;background:#e9e1d2;border:1px solid #8d7b5a55}
+.harbour-game-stat small{font-size:8px;font-weight:900;letter-spacing:.12em;color:#7a6b52}
+.harbour-game-stat strong{font:600 18px Georgia,serif;color:#34483d}
+.harbour-game-panel{padding:15px;background:#f1ebdf;border:1px solid #97856655;color:#48483d}
+.harbour-game-panel h3{margin:0 0 6px;font:400 20px Georgia,serif;color:#34483d}
+.harbour-game-panel>p{margin:0 0 13px;font:12px/1.5 Georgia,serif;color:#706958}
+.harbour-game-price{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;color:#615c4d;font-size:11px}
+.harbour-game-price strong{font:600 18px Georgia,serif;color:#34483d}
+.harbour-game-price input{grid-column:1/-1;width:100%;accent-color:#55735c}
+.harbour-game-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.harbour-game-actions button,.harbour-game-upgrade button{min-height:38px;padding:9px 12px;border:1px solid #78836b;background:#e1e4d8;color:#435444;font-size:9px;font-weight:900;letter-spacing:.06em}
+.harbour-game-actions button.is-selected{background:#526e58;color:#fff4dd}
+.harbour-game-actions button:disabled,.harbour-game-upgrade button:disabled{opacity:.5;cursor:default}
+.harbour-game-open{width:100%;min-height:48px;border:1px solid #3d5946;background:linear-gradient(110deg,#4f6d57,#334f43);color:#fff1d8;font-size:10px;font-weight:900;letter-spacing:.15em}
+.harbour-game-upgrades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.harbour-game-upgrade{display:flex;flex-direction:column;gap:8px;padding:12px;background:#e5dfd1;border:1px solid #98876a55}
+.harbour-game-upgrade strong{font:600 13px Georgia,serif;color:#3c4b3e}
+.harbour-game-upgrade p{flex:1;margin:0;color:#716a5a;font-size:11px;line-height:1.45}
+.harbour-game-upgrade button{margin-top:auto}
+.harbour-game-ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.harbour-game-ledger>div{display:flex;justify-content:space-between;gap:10px;padding:9px;background:#e6dfd0;color:#6a6252;font-size:11px}
+.harbour-game-ledger strong{color:#35483b;font-variant-numeric:tabular-nums}
+.harbour-game-footnote{display:block;color:#827b6c;font-size:9px;line-height:1.45}
+@media(max-width:620px){.harbour-game-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.harbour-game-upgrades{grid-template-columns:1fr}.harbour-game-heading{padding:14px}.harbour-game-heading h2{font-size:24px}.harbour-game-mark{width:44px;height:44px;font-size:22px}}
