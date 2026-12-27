@@ -1,0 +1,568 @@
+# Chapter Four — What We Make Room For
+
+**Status:** First screenplay draft; not locked canon and not yet implemented.  
+**Campaign window:** Monday 3 August–Sunday 27 September 2026 (eight in-game weeks).  
+**Perspective:** First-person Candy POV.  
+**Language:** English-led, with natural character-specific Kannada-English code-switching.  
+**Story ownership:** Narrative draft. Established canon and implemented source remain authoritative.
+
+---
+
+## Chapter promise
+
+Chapter Three widened Candy's sense of the town. Chapter Four turns the camera back towards the people who make a place feel like home—and asks what happens when several people care about one another but do not have identical schedules, needs or ideas of a good visit.
+
+The central thread is a family visit from Lakshmi and Nandini to the grandparents' home. It is not a crisis, a reunion spectacle or a test of whether Candy can organise everyone. The visit is planned with affection, then repeatedly adjusted as each person remembers that the others have lives of their own. Lakshmi has routines she values. Nandini has her course and a project she does not want to abandon halfway through. Ajja and Ajji are happy to have family around, but do not want their ordinary days converted into a programme. Candy has to discover that being part of a family plan is different from being responsible for making everybody available.
+
+The visit unfolds in pieces rather than as one perfect weekend. Lakshmi arrives first. Nandini joins later, and leaves when she needs to. A possible shared dinner changes shape. A quiet hour with one person becomes more meaningful than a crowded itinerary. Raghav and Arjun remain supporting presences; they can be heard or mentioned where natural, but this chapter does not suddenly turn them into the centre of the family story.
+
+The ensemble echoes the same question without copying the family plot:
+- Ananya has to protect a family day from a client deadline without treating either as disposable.
+- Meera considers a well-paid assignment that would leave little time for the personal work she has just begun to share.
+- Devika must decide whether to accept a professional responsibility that is beyond her current capacity.
+- Deepa and Kavitha disagree about how much time a school-community activity should ask of families.
+- Kiran helps them distinguish a practical constraint from a personal preference, without becoming the person who solves it.
+- Isha, Tara and Rohan each navigate college and creative commitments that overlap with family expectations.
+- Ajja and Ajji make a small decision about their own routines, rather than waiting for the family visit to define the month.
+
+The emotional movement is **anticipation → assumption → adjustment → honest limits → chosen time together**.
+
+## Structural rules
+
+1. Lakshmi and Nandini's existing five-stage call arcs remain separate and optional. This chapter does not recreate their stages or assume Candy completed them. A family visit can happen regardless of which optional calls were seen.
+2. Do not invent a new family secret, emergency, estrangement or reconciliation. The family is already close; the dramatic material is ordinary negotiation.
+3. Candy is not the household manager. He may pass on information or offer help, but each adult owns their own calendar and decisions.
+4. The grandparents' home is comfortable and spacious. Do not create an artificial shortage of rooms or money. The question is how people share time and attention, not whether the house can physically fit them.
+5. Lakshmi's walking friendship, cooking experiments and independent routine remain hers. Nandini's course and personal project remain hers.
+6. A missed optional scene must not make a character believe Candy attended a conversation he missed or agreed to a plan he never heard.
+7. Ananya's marriage and children remain part of her life. Meera's work remains hers. Devika is not the neighbourhood's unpaid lawyer. Isha and Tara remain friendship-only.
+8. This is a content-first draft. Exact event windows, flags, resolver priority, relationship effects and runtime integration are deferred to the later full-campaign pass.
+
+---
+
+# ACT I — A VISIT IS NOT A PROGRAMME
+
+## C4-01 — A date that works for now
+**Window:** Week One, Monday or Tuesday evening.  
+**Location:** Grandparents' home, veranda.  
+**Cast:** Ajja, Ajji, Candy.
+
+Ajja is looking at a small calendar near the radio. Ajji has a notebook open beside her, with a few household reminders written in the margin.
+
+**AJJA:** Your mother is thinking of coming later this month.
+
+**CANDY:** For a few days?
+
+**AJJI:** That's what she said. A few days. We haven't started counting them yet.
+
+Ajja explains that Lakshmi is checking her own schedule. Nandini may come with her, or may arrive later depending on her course. Nobody has booked anything.
+
+**CANDY:** We could plan something while they're here.
+
+**AJJI:** We could. Or we could see what they feel like doing when they arrive.
+
+Ajja taps the calendar.
+
+**AJJA:** A date is useful. It is not a promise that every hour belongs to it.
+
+**CHOICE**
+- Ask what Ajja would like to do with Amma.  
+  **AJJA:** A walk, if the weather is decent. We can talk while walking. We don't need a destination.
+- Ask Ajji what she wants to show Nandini.  
+  **AJJI:** Nothing in particular. I would like to sit with her. She talks faster when she is comfortable.
+- Offer to help arrange the visit.  
+  **AJJI:** You can help when there is something to do. Don't invent work for yourself.
+
+The scene establishes the visit as a possibility shaped by the family, not a mission assigned to Candy.
+
+## C4-02 — A call with no report card
+**Window:** Week One, optional; any established family-call window.  
+**Location:** Candy's room.  
+**Cast:** Lakshmi; Candy by phone.
+
+Lakshmi calls while she is putting away a few things after returning from her evening walk. The call is not a replacement for the existing five-stage call arc. It is a short planning conversation that can occur whether or not those stages have been completed.
+
+**LAKSHMI:** Your Ajji says I should come before the month gets away from us.
+
+**CANDY:** Are you coming with Nandini?
+
+**LAKSHMI:** Maybe. She has a course session and something she is trying to finish. I told her not to rearrange everything just because I am visiting.
+
+She mentions that her walking companion has suggested changing their usual route while a section is being resurfaced. Lakshmi wants to keep the walk if she can, even during the visit.
+
+**CANDY:** You can walk here too.
+
+**LAKSHMI:** I know. But I like my walk there. It is part of my day.
+
+She asks whether the grandparents seem well. Candy can answer from what he has actually observed, not from assumptions.
+
+**CHOICE**
+- Tell her the house is much the same, with a few small changes.  
+  **LAKSHMI:** Good. I don't want them changing everything for us.
+- Tell her Ajja mentioned going for a walk together.  
+  **LAKSHMI:** That sounds nice. I'll see what the weather does.
+- Ask whether she is worried about fitting the visit around everything.  
+  **LAKSHMI:** A little. But it is not a problem to solve before I arrive.
+
+The call ends with a possible date, not a fixed itinerary.
+
+## C4-03 — The calendar on the fridge
+**Window:** Week One, optional.  
+**Location:** Nayak home.  
+**Cast:** Tara, Rohan; Candy.
+
+A paper calendar is on the fridge. Tara has marked a college rehearsal and a group meeting. Rohan has added a game night with friends, then crossed it out and written a different date.
+
+**TARA:** If everyone changes the date, it stops being a date.
+
+**ROHAN:** It becomes a suggestion with stationery.
+
+Tara says she has agreed to help with a college music-group activity, but the rehearsal time overlaps with a family plan. She wants to do both and is annoyed that neither can move easily.
+
+**ROHAN:** You can ask them. They might say no.
+
+**TARA:** I know. I don't want to ask as if they owe me a yes.
+
+**CHOICE**
+- Suggest she tell the group what time she can genuinely commit to.  
+  **TARA:** That is probably better than pretending I can stretch the day.
+- Ask Rohan why he crossed out his game night.  
+  **ROHAN:** Two people couldn't make it. I moved it. It's a game night, not a court hearing.
+- Tell her to choose the thing she cares about most.  
+  **TARA:** I care about both. That's why I'm checking the calendar.
+
+The scene ends with Tara sending a message asking whether the rehearsal can start a little earlier. The answer is not shown; she will make a decision when she has it.
+
+## C4-04 — The job that wants the whole week
+**Window:** Week One or Two, optional.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.
+
+Meera has received a new photography enquiry. The fee is better than her recent work, but the brief includes several days of availability and a tight turnaround. She has laid the message beside the prints from her monsoon essay.
+
+**MEERA:** It is a good offer. I don't want to pretend it isn't.
+
+**CANDY:** But?
+
+**MEERA:** It wants the week. Maybe more. I have other work, and I was hoping to keep some time for the essay.
+
+She is considering whether to ask for a narrower brief, decline, or accept and move her personal project aside for a while.
+
+**CHOICE**
+- Ask whether the client would accept fewer days.  
+  **MEERA:** I can ask. If they need the whole week, at least I will know.
+- Ask whether she wants to take the work.  
+  **MEERA:** I want the fee. I don't know if I want the schedule.
+- Tell her the essay should come first.  
+  **MEERA:** It matters to me. That doesn't mean every paid job is a betrayal of it.
+
+Meera drafts a question about the scope. She has not accepted or declined.
+
+## C4-05 — A limit written down
+**Window:** Week Two, optional.  
+**Location:** Devika's home.  
+**Cast:** Devika; Candy.
+
+Devika is reviewing a work calendar. A professional contact has asked whether she can take responsibility for an additional matter with a deadline that falls during a period she has already committed elsewhere.
+
+**DEVIKA:** I could make it fit if I treated every other commitment as decorative.
+
+**CANDY:** Do you want to take it?
+
+**DEVIKA:** I want to be useful. That is not the same as having the capacity.
+
+She is weighing whether to decline, suggest another qualified person, or ask for a different deadline. She is not asking Candy to assess the legal work.
+
+**CHOICE**
+- Suggest she give a clear answer before the other person plans around her.  
+  **DEVIKA:** Yes. A late no is often worse than an early one.
+- Ask whether recommending someone else would help.  
+  **DEVIKA:** If I know someone suitable and have permission to pass on their details, perhaps.
+- Say she should not have to justify her calendar.  
+  **DEVIKA:** I agree. I still need to communicate the decision.
+
+Devika sends a concise reply. The scene does not disclose the client's matter or turn it into a neighbourhood problem.
+
+---
+
+# ACT II — ARRIVALS AND ADJUSTMENTS
+
+## C4-06 — Amma arrives first
+**Window:** Week Three, main story anchor.  
+**Location:** Grandparents' home, front veranda and living room.  
+**Cast:** Lakshmi, Ajja, Ajji, Candy.
+
+Lakshmi arrives with a modest overnight bag and a container she has brought for Ajji. There is no dramatic entrance. Ajji takes the bag before Lakshmi can insist she is fine.
+
+**AJJI:** You brought too much.
+
+**LAKSHMI:** It's one bag.
+
+**AJJI:** One bag can still contain too much.
+
+Ajja asks about the journey. Lakshmi says it was comfortable and mentions that she left early enough to avoid the worst of the traffic. She has kept the next morning free but wants to call her walking companion later to confirm a change in their route.
+
+Candy offers to carry the bag upstairs. Lakshmi thanks him, then asks where the room has been prepared. The house is ready for her; nothing needs to be rearranged.
+
+Later, over tea, Ajja asks whether she wants to go for a walk the next morning. Lakshmi says yes, if the rain holds. Ajji says she may stay home and finish something in the garden.
+
+**CHOICE**
+- Offer to join the walk.  
+  **LAKSHMI:** If you feel like it. We don't need to turn it into a family photograph.
+- Ask Ajji about the garden.  
+  **AJJI:** Come and look later. I may need another opinion, but I haven't decided.
+- Let them talk and settle in.  
+  The conversation continues without Candy having to fill every pause.
+
+The first evening is ordinary. Lakshmi is present, but she has not surrendered her own routines.
+
+## C4-07 — The walk that stays hers
+**Window:** Week Three, optional morning.  
+**Location:** Existing green walking path.  
+**Cast:** Lakshmi, Candy; Ajja may join if the scene's setup supports it.
+
+Lakshmi is already tying her walking shoes when Candy reaches the veranda. She has received a message from her walking companion back home. The route they usually take is partly closed, so they have agreed to meet on a different street later in the week.
+
+**CANDY:** You're still keeping the walk?
+
+**LAKSHMI:** Of course. I can change the route without cancelling the whole thing.
+
+They walk at a comfortable pace. Lakshmi talks about the difference between walking with someone and walking alone. Sometimes she likes conversation; sometimes she prefers to notice the trees and the houses.
+
+**LAKSHMI:** When I walk with her, we talk about everything and nothing. If one of us is quiet, the other doesn't panic.
+
+**CHOICE**
+- Ask what they usually talk about.  
+  **LAKSHMI:** Small things. A shop that changed hands, somebody's new plant, a recipe that didn't work.
+- Ask whether she misses the routine while travelling.  
+  **LAKSHMI:** I do. That's why I try not to drop it whenever the family has plans.
+- Walk quietly beside her.  
+  Lakshmi does not force conversation. At the end she says, **LAKSHMI:** This was nice. We can do it again, or not. No need to decide now.
+
+The walk is a moment between mother and son, not a new stage in her existing call arc.
+
+## C4-08 — A room for one afternoon
+**Window:** Week Three, optional.  
+**Location:** Grandparents' home, dining room.  
+**Cast:** Lakshmi, Ajji, Candy.
+
+Lakshmi has brought out a small notebook of cooking notes. Ajji recognises a recipe she used to make, but Lakshmi's version has a few changes.
+
+**AJJI:** You have changed the measurements.
+
+**LAKSHMI:** I changed one thing.
+
+**AJJI:** That is how people say it before changing four more.
+
+They compare notes. Lakshmi wants to try the revised version while she is here, but Ajji has already planned to use the kitchen for something else later. Rather than squeeze both plans into the same afternoon, they agree to cook on another day.
+
+**CANDY:** We have enough time.
+
+**LAKSHMI:** We do. That doesn't mean we have to do it now.
+
+Ajji closes the notebook and says she would rather sit with Lakshmi for a while. The recipe can wait.
+
+**CHOICE**
+- Ask to see the notes.  
+  Lakshmi shows Candy the ratings Nandini has written beside a few experiments, but does not assume he should judge them.
+- Ask Ajji which version she prefers.  
+  **AJJI:** I prefer the one I remember. That doesn't mean it is the better one.
+- Suggest cooking another day.  
+  **LAKSHMI:** Exactly. We have managed to discover a second afternoon.
+
+The scene is about shared time, not a cooking activity or a recipe minigame.
+
+## C4-09 — Nandini's later arrival
+**Window:** Week Four, main story anchor.  
+**Location:** Grandparents' home.  
+**Cast:** Nandini, Lakshmi, Ajja, Ajji, Candy.
+
+Nandini arrives later than Lakshmi, carrying her own bag and a folder with course material. She apologises for arriving after the time she originally mentioned.
+
+**NANDINI:** The session ran over. Then the bus was full. I should have sent a message earlier.
+
+**LAKSHMI:** You sent one when you could. Come inside.
+
+Ajji asks whether she has eaten. Nandini says she has, then admits she could eat something small. Ajja asks about her course, but does not interrogate her.
+
+Nandini explains that she has a project she wants to finish before returning. She has brought the materials, but does not want the visit to become a study retreat.
+
+**NANDINI:** I want to spend time here. I also don't want to pretend the deadline disappeared because I crossed a district.
+
+**AJJA:** Deadlines are very good at travelling.
+
+**AJJI:** Let her put her things down first.
+
+Later, Nandini asks whether there is a quiet corner where she can work for an hour. The family helps her find one without turning the room into a permanent office.
+
+**CHOICE**
+- Offer to leave her alone while she works.  
+  **NANDINI:** You can. I may come find you when I'm done.
+- Ask what the project is about.  
+  She gives a brief explanation, then says she will show him when it is less unfinished.
+- Tell her she should take the evening off.  
+  **NANDINI:** I might. Let me look at the work first.
+
+No one treats her late arrival or need to work as a rejection of the family.
+
+## C4-10 — The dinner that changes shape
+**Window:** Week Four, main story anchor.  
+**Location:** Grandparents' home, dining room and veranda.  
+**Cast:** Immediate family members available for this visit; exact attendance varies by established continuity.
+
+The family had loosely talked about having dinner together on one evening. The plan begins to unravel in ordinary ways. Nandini's course work takes longer than expected. Lakshmi has a call to return. Ajja would rather eat earlier. Ajji has already prepared something that will not wait indefinitely.
+
+Candy notices the old instinct to make the plan happen exactly as first imagined.
+
+**CANDY (thought):** It was only dinner. Somehow I had started treating the time on the calendar as if it were the important part.
+
+Lakshmi suggests that they eat in two small sittings if necessary. Nandini says she can join once she has finished a section. Ajja says he is happy to eat now and sit with them later.
+
+**CHOICE**
+- Encourage everyone to eat when they are ready.  
+  The meal begins without waiting for a perfect group.
+- Ask Nandini if she wants help with her project.  
+  **NANDINI:** Not with the work. Maybe with getting tea after.
+- Suggest saving a little food for whoever joins later.  
+  **AJJI:** That part I can manage.
+
+The scene resolves with a meal that is less symmetrical than planned. People still share the table at different moments. Nobody is punished for being late.
+
+## C4-11 — The answer Ananya gives
+**Window:** Week Four or Five, optional.  
+**Location:** Ananya's home.  
+**Cast:** Ananya; Candy.
+
+Ananya has a client meeting scheduled near a family commitment. The client has asked her to remain available later than agreed, and she is deciding how to protect the time she promised her family.
+
+**ANANYA:** I can move the meeting. I cannot move everyone else's afternoon every time a client discovers a new question.
+
+She has already sent a message offering two alternative times. She is not angry with the client; she simply wants the arrangement to remain clear.
+
+**CHOICE**
+- Ask whether the client accepted the alternatives.  
+  **ANANYA:** Not yet. They can choose one, or we can find another date.
+- Say it is good that she kept the family plan.  
+  **ANANYA:** I kept a promise I made. I don't need to make it a grand statement.
+- Ask whether she feels pulled between work and home.  
+  **ANANYA:** Sometimes. But the answer isn't always to give one side whatever time is left.
+
+Ananya returns to her work. The client outcome is not assumed.
+
+## C4-12 — A different kind of assignment
+**Window:** Week Five, optional.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.
+
+Meera has received a reply to her scope question. The client can reduce the number of days but still wants a specific style and a fast turnaround. The fee remains attractive.
+
+She has calculated what the job would actually take: preparation, travel, shooting, editing and revisions. It would leave less time for her personal work, but not necessarily erase it.
+
+**MEERA:** I think I can do it if I stop pretending I can do both projects at full speed.
+
+**CANDY:** So you're taking it?
+
+**MEERA:** I'm leaning towards it. I want to try the work. I just need to decide what I am willing to pause.
+
+**CHOICE**
+- Ask what she wants to protect.  
+  **MEERA:** One day a week with no client deadline attached. If I can't protect that, I need to renegotiate.
+- Ask whether the fee makes the compromise worthwhile.  
+  **MEERA:** It makes it worth considering. It doesn't answer the rest.
+- Tell her not to sacrifice her own project.  
+  **MEERA:** I won't. But I may let it move more slowly.
+
+Meera decides to accept the narrower assignment with a clearly stated availability window. The decision is hers; Candy's response changes only the later conversational emphasis.
+
+## C4-13 — The school activity
+**Window:** Week Five or Six, optional.  
+**Location:** Shetty or Nayak household, whichever is already established for the conversation.  
+**Cast:** Deepa, Kavitha; Kiran may be nearby; Candy.
+
+Deepa and Kavitha are discussing a school-community activity. Deepa thinks the plan should be short and easy for families to attend. Kavitha thinks the proposed activity needs enough time for students to explain what they have made, otherwise the educational point becomes a quick display.
+
+**DEEPA:** If we make it three hours, half the families will leave before the end.
+
+**KAVITHA:** If we make it forty minutes, the students won't have time to explain anything.
+
+**DEEPA:** I am not saying the work is unimportant. I'm saying parents have other commitments.
+
+Kiran listens while sorting a few papers. He points out that the event can have a fixed main session and an optional period afterwards, but neither woman immediately accepts the suggestion.
+
+**KIRAN:** I have offered one idea. I am not volunteering to run it.
+
+Deepa laughs. Kavitha says she does not want the student presentations rushed. They agree to ask a few families what time they can realistically attend before deciding.
+
+**CHOICE**
+- Support Deepa's concern about family time.  
+  **DEEPA:** Thank you. I want people to come without feeling trapped for the afternoon.
+- Support Kavitha's concern about students being heard.  
+  **KAVITHA:** Exactly. They have put work into it; let them explain it properly.
+- Suggest splitting the formal part from the optional time.  
+  **KIRAN:** There. Now both of you can disagree with the same proposal.
+
+The scene ends before the event plan is final. Candy is not made the deciding vote.
+
+## C4-14 — A deadline and a door left open
+**Window:** Week Six, optional.  
+**Location:** Devika's home.  
+**Cast:** Devika; Candy.
+
+Devika has declined the additional professional matter from earlier in the chapter and referred the contact elsewhere, with permission. The person has thanked her and asked whether she can still answer a few informal questions.
+
+**DEVIKA:** That is the part I need to be careful about. A boundary does not become meaningless because someone is polite.
+
+She is considering whether to offer one short clarification or leave the matter with the person she recommended.
+
+**CHOICE**
+- Suggest she keep the referral clean and let the other professional take over.  
+  **DEVIKA:** That is probably the fairest arrangement.
+- Ask whether she wants to help because she feels responsible.  
+  **DEVIKA:** I feel responsible for being clear. I am not responsible for remaining available indefinitely.
+- Say she can decide after her deadline.  
+  **DEVIKA:** I could. But then I would be leaving an expectation open. Better to answer now.
+
+Devika sends a final, courteous message. She returns to her work with visible relief, but not triumph.
+
+## C4-15 — An hour that belongs to Nandini
+**Window:** Week Six, optional.  
+**Location:** Grandparents' home, veranda or quiet sitting area.  
+**Cast:** Nandini; Candy.
+
+Nandini has finished a section of her course project. She is sitting outside with a drink, looking at the notes she made. She is not in a hurry to explain the whole project.
+
+**NANDINI:** I think I finally know what I want to do with the last part.
+
+**CANDY:** Was it difficult?
+
+**NANDINI:** The work wasn't. Choosing what to leave out was.
+
+She explains that she had been trying to include every idea because each one seemed useful on its own. The final version is clearer after she removed a section she liked.
+
+**CHOICE**
+- Ask what she removed.  
+  She describes it briefly and admits she may reuse it in another project.
+- Ask whether she is happy with the result.  
+  **NANDINI:** More than I was yesterday. I'll decide tomorrow if that still holds.
+- Sit with her without asking for a presentation.  
+  Nandini relaxes. After a while she says, **NANDINI:** This is nice. I needed an hour where nobody asked me to finish anything.
+
+This scene does not claim completion of an existing optional family-call stage. It is a separate visit moment.
+
+## C4-16 — Ajja's afternoon
+**Window:** Week Seven, optional.  
+**Location:** Existing lakeside route or grandparents' veranda.  
+**Cast:** Ajja; Candy.
+
+Ajja has decided not to join a neighbourhood errand he would usually take on. Someone else is handling it, and he has chosen to keep the afternoon free.
+
+**CANDY:** You're not going?
+
+**AJJA:** I was invited. I did not accept.
+
+He says the difference is important. He likes being useful, but he has begun to notice that if he says yes automatically, he never finds out whether he actually wanted to go.
+
+**CHOICE**
+- Ask whether he feels guilty declining.  
+  **AJJA:** Not guilty. A little curious about what I will do with the time.
+- Suggest a walk instead.  
+  **AJJA:** Maybe later. First I am going to sit here.
+- Tell him the afternoon is his.  
+  **AJJA:** It was mine before you announced it.
+
+Ajja settles with his newspaper. Candy can stay or leave. The scene should allow silence.
+
+## C4-17 — The last evening changes
+**Window:** Week Eight, main story anchor.  
+**Location:** Grandparents' home.  
+**Cast:** Lakshmi, Nandini, Ajja, Ajji, Candy; Raghav or Arjun only if the current family schedule and story continuity establish their presence.
+
+The family had loosely imagined one final shared evening before Lakshmi and Nandini return. The plan changes again. Lakshmi has arranged her return around a commitment at home. Nandini has a course obligation and may leave earlier. Ajja has a morning appointment of his own. Nobody is upset; they are simply looking at different clocks.
+
+Lakshmi says she would like to sit with Ajji before packing. Nandini wants to show Candy one part of her finished project, but does not want a formal family presentation. Ajja suggests tea on the veranda rather than a large dinner.
+
+**LAKSHMI:** We keep trying to make one evening hold the whole visit.
+
+**NANDINI:** It is not going to.
+
+**AJJI:** Then let it hold this evening.
+
+They sit together. Conversation moves between the project, a small change in Lakshmi's walking route, Ajja's decision to keep an afternoon free, and an ordinary story from the market. No one recaps the entire chapter.
+
+**CHOICE**
+- Stay with the family conversation.
+- Ask Nandini to show the part of the project she wanted to share.
+- Help Ajji with the tea and listen from the kitchen doorway.
+- Step outside for a few minutes and return when ready.
+
+Each choice changes the immediate focus, not whether the family remains close.
+
+## C4-18 — What stays after a visit
+**Window:** Sunday night, 27 September 2026.  
+**Location:** Grandparents' home, veranda.  
+**Cast:** Ajja, Ajji; Candy.
+
+The bags are gone. The house has returned to its ordinary rhythm. Ajji has put the notebook away. Ajja is listening to the radio.
+
+**AJJA:** Your mother got home safely.
+
+**CANDY:** She messaged?
+
+**AJJA:** Yes. She said the journey was fine.
+
+Ajji asks whether Nandini sent the final version of her project. Candy can say yes if that was established, or say he has not seen it yet. The scene must not assume he attended C4-15 or C4-17.
+
+Ajja asks whether the visit felt too short. Candy can say it did, that it was enough, or that he is not sure.
+
+**AJJA:** Visits are always shorter than the calendar says.
+
+**AJJI:** And longer than the house expects. It takes a day to put everything back where it belongs.
+
+She smiles; it is not a complaint.
+
+**CANDY (thought):** I had thought making room meant finding enough hours for everyone. The visit had been full of small changes: a walk moved, a meal started without waiting, an hour kept quiet, a plan left unfinished. Nobody had cared less because the day had changed shape.
+
+**CHOICE**
+- Say you would like another visit soon.
+- Say you liked having everyone around, even in pieces.
+- Say nothing more and sit with them.
+
+The chapter closes on the family's ordinary closeness, not a promise that every future visit will be perfectly coordinated.
+
+---
+
+## Outcome and continuity ledger
+
+| Outcome | Owner | Later use | Must not imply |
+|---|---|---|---|
+| Lakshmi's visit timing and routine | Lakshmi | One family callback about keeping her own walk | She abandoned her independent routine |
+| Nandini's arrival and course deadline | Nandini | Optional callback about the project or choosing what to leave out | Candy completed or managed her course work |
+| Family dinner adjustment | Whole family | A later line about plans changing without blame | Every family member attended one complete dinner |
+| Ananya's client boundary | Ananya | Optional work/family scheduling callback | The client accepted the alternative or the project concluded |
+| Meera's narrower paid assignment | Meera | Optional callback about protecting personal work time | Her photo essay was abandoned or the assignment was completed |
+| Devika's professional limit | Devika | Optional boundary callback | She took on the referred matter |
+| Deepa/Kavitha event discussion | Deepa and Kavitha | Later discussion only if an event outcome is actually authored | Candy decided the event format |
+| Ajja's free afternoon | Ajja | A quiet later callback | He stopped being helpful to neighbours |
+
+### Missed-scene recovery
+
+- Missing C4-02 does not block Lakshmi's visit; C4-06 establishes the arrival naturally.
+- Missing C4-07 does not imply Lakshmi skipped her walk; the chapter close may mention only what Candy actually learned.
+- Missing C4-09 does not block Nandini's visit or imply that Candy knew her course deadline beforehand.
+- Missing C4-10 does not create a false memory of a shared dinner. Later scenes refer only to the visit changing shape generally.
+- Missing C4-12 does not change Meera's decision; the next encounter can establish the narrower assignment without claiming Candy advised her.
+- Missing C4-13 does not resolve the Deepa/Kavitha discussion or create a community-event commitment.
+- Missing C4-15 does not mean Candy saw Nandini's finished project.
+- C4-17 must use attendance and knowledge conditions so no one is described as present if their visit window or scene was missed.
+- C4-18 must not recap optional conversations as if they happened. It can close on the visit itself and what Candy personally experienced.
+
+## Draft production notes
+
+- The chapter spans eight calendar weeks but does not require a mandatory scene every day. Long stretches of ordinary play remain available.
+- Keep the immediate-family call arcs and their five-stage progression intact. Do not duplicate, reset or auto-complete them because Lakshmi and Nandini visit in person.
+- Do not introduce a family emergency, financial problem, marital conflict or hidden secret to manufacture stakes.
+- Do not make Candy responsible for booking travel, arranging every meal, mediating family members or ensuring everyone attends.
+- Raghav and Arjun remain supporting presences unless an independently approved later arc changes that scope.
+- No new locations, recurring NPCs, feature systems or minigames are required.
+- The screenplay is a first-pass draft. Do not add runtime flags, event windows, relationship effects or save-data fields until the full campaign has been drafted and the consolidated continuity pass begins.
+- Chapter Five should carry forward only the outcomes that were actually established: Meera's workload decision, Ananya's client boundary, Devika's professional limit and the residents' continuing shared-space discussions. Do not force a family visit callback into every later chapter.
