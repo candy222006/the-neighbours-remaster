@@ -465,3 +465,17 @@ A direct review of #220, #225 and #226 confirms this is one dependent stack and 
 - #220/#225/#226 all modify the central app shell/style surface. Preserve the dependency order and run their full test suites plus the existing phone/world suites on the exact combined head; individual branch CI is not combined integration evidence.
 
 Decision: retain the stack for Avi's review; do not rebase/merge any member independently. No manual playthrough, final-package asset check, merge or Android-device test performed in this audit. Avi remains the merge decision-maker.
+
+
+### Phase 0 audit — 27 Dec 2026, computer app stack reconciliation
+
+A direct patch review of #239–#244 confirms these are sibling changes against the same older main baseline, not a safe ready-made cumulative stack. Every PR changes the shared `src/main.ts` and `src/style.css` app shell; their active-app unions, desktop launcher arrays and routing must be reconciled cumulatively during serial integration.
+
+- #239 adds Notebooks; #240 adds the Projects manager; #241 adds offline Coastline Mail; #242 adds Spreadsheets; #243 adds user-managed Personal Files; #244 adds the Workspace hub/search/pinning.
+- #239–#243 each introduce their own app ID and renderer/launcher changes based on the older shell. Their isolated patches do not include the other sibling apps. Do not apply one patch over another or accept stale union/launcher definitions.
+- Concrete Workspace gap: #244's `WORKSPACE_APPS` catalogue currently contains only `projects`, `browser`, `files`, `notes`. It does not list the new Notebooks, Coastline Mail or Spreadsheets apps. When the hub is integrated after those apps, update the catalogue, pinning and search handoffs so every intended app is discoverable and launchable. Reconcile the personal-files entry point as well, rather than leaving duplicate/confusing Files destinations.
+- #239 also modifies `docs/CHATGPT-HANDOFF.md` and `docs/DEVELOPMENT-ROADMAP.md` with snapshots from its branch. Do not copy those stale documents over the canonical project roadmap or Mira's execution plan.
+- Preserve the apps' documented offline/save-slot boundaries and verify cross-app handoffs after integration: Projects ↔ Files/Notebooks, Mail drafts/sent state, spreadsheet formulas, Workspace search/pins, and the pre-existing Notes/Browser/Games entry points.
+- Run all six focused computer tests together, then the broader computer/phone/save-slot suites, story/relationship validation, type-check and production build on the exact cumulative head. Individual branch CI is not combined evidence.
+
+Decision: retain all six features, integrate serially on a controlled current-main candidate, expand the Workspace catalogue to include the accepted apps, and preserve the original Files/Notes/Browser/Games functionality. No PR retarget or merge performed; Avi remains the merge decision-maker.
