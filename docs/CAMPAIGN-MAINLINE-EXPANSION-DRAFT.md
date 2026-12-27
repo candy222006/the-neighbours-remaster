@@ -1,5 +1,19 @@
 # Campaign Mainline Expansion Draft — Four Central Payoffs
 
+## Integration status — Chapter Three
+
+The following C3 candidate scenes are integrated into the Chapter Three master screenplay. They are not separate triggers and must not be stacked on top of the corresponding master scenes:
+
+- **C3-M01 — The sequence goes to someone who was not there:** integrated into C3-14's first-edit decision and quiet-image reader feedback.
+- **C3-M02 — The room is used before the drawing is finished:** integrated into C3-11's client feedback and C3-17's practical handoff.
+- **C3-M03 — The rehearsal has to survive a different room:** integrated into C3-13's cue revision and C3-20's complete-run stopping point.
+- **C3-M04 — The sequence loses one photograph:** integrated into C3-18's proofing and layout-limit decision. The excluded photograph remains in Meera's private archive.
+
+Chapters Four–Seven candidates remain pending selective consolidation. Preserve the distinction between replacement/expansion material and additional encounters.
+
+---
+
+
 **Status:** First-draft mainline candidates for the later consolidated screenplay pass. These are not implemented runtime scenes and their exact dates/windows are provisional. They are written to advance existing central arcs, not to add new optional errands. During consolidation, use these as expansions or replacements where they improve the master chapter scripts; do not stack them on top of equivalent scenes.
 
 **Continuity rules:** Candy remains first-person. All characters retain their established agency. No new recurring NPCs, businesses, locations, systems, romance routes or permanent obligations are introduced. Chapter Two outcomes and missed-scene knowledge remain conditional.
