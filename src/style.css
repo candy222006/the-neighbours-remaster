@@ -1038,6 +1038,9 @@
 .mall-attractions h3{margin:8px 0;color:#425344;font:400 21px Georgia,serif}
 .mall-attractions p{min-height:40px;margin:0 0 12px;color:#62695b;font:12px/1.5 Georgia,serif}
 .mall-attractions strong{color:#596e59;font-size:9px;font-weight:900;letter-spacing:.08em}
+.mall-attractions article:nth-child(n+3){background:linear-gradient(145deg,#f7f4eb,#e8ecdf)}
+.mall-attractions article:nth-child(n+3) h3{font-size:19px}
+.mall-attractions article:nth-child(n+3) p{min-height:36px}
 .mall-atrium-note{padding:13px 15px;border-left:3px solid #82906f;background:#ffffff80;color:#465446}
 .mall-atrium-note strong{font:600 13px Georgia,serif}.mall-atrium-note p{margin:6px 0 0;font:12px/1.5 Georgia,serif}
 .mall-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;color:#788064;font-size:8px;font-weight:900;letter-spacing:.1em}
