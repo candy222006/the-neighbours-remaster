@@ -433,3 +433,8 @@ This plan does not authorise:
 - Starting Android packaging before the final milestone.
 
 **Production principle:** Make the neighbourhood feel larger by making its existing people and places more interconnected—not by filling the map with empty content.
+
+
+## Player-choice cadence — 28 December 2026
+
+The authored campaign should offer only a few important dialogue choices in each chapter, generally two to four. Ordinary conversations are continuous scenes, not repeated menus. A choice remains interactive only when Candy's response carries a meaningful stance, boundary, commitment or consequence; greetings, small talk, routine questions and scene-to-scene acknowledgements should flow without requiring input. Optional attendance is handled through the player's normal freedom to spend time and visit places. The chapter-level choice maps in Chapters Three–Seven are authoritative for the consolidation pass. The remaining first-draft response variants must be rewritten into natural dialogue rather than surfaced as prompts. The purpose is to let players experience the full central story without feeling they must constantly stop and choose a line.
