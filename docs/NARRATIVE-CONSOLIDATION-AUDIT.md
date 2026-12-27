@@ -7,7 +7,7 @@
 
 ## 1. First-draft inventory and count
 
-The dialogue-inclusive working scene-body count is approximately **116,944 words**, exceeding the 115,200-word first-draft benchmark by approximately **1,744 words**. The count includes dialogue (including bold speaker lines), choice text and stage directions; it excludes headings, metadata and integration-note sections. It is not a clean player-facing dialogue count and does not establish normal-route playtime.
+The aggregate first-draft benchmark was exceeded in an earlier consistent recount (at least **118,261 working story-body words**). Subsequent mainline expansions have added more master-script content, but a full aggregate recount has not yet been rerun. The measure includes dialogue (including bold speaker lines), choice text and stage directions; it excludes headings, metadata and integration-note sections. It is not a clean player-facing dialogue count and does not establish normal-route playtime.
 
 The draft set currently contains:
 
@@ -22,12 +22,12 @@ The draft set currently contains:
 |---|---:|---:|---:|---|
 | One | 264 runtime beats | — | — | Implemented; route crosswalks completed |
 | Two | 14 anchor scenes | 15 | 3 | Implemented; resolver and tests exist |
-| Three | 16 | 57 | 8 | Screenplay draft only |
-| Four | 18 | 68 | 9 | Screenplay draft only |
+| Three | 20 | 57 | 8 | Screenplay draft only |
+| Four | 20 | 68 | 9 | Screenplay draft only |
 | Five | 20 | 58 | 8 | Screenplay draft only |
 | Six | 16 | 45 | 6 | Screenplay draft only |
 | Seven | 18 | 51 | 7 | Screenplay draft only |
-| **Total** | **366 master beats/scenes** | **294** | **41** | Chapters Three–Seven not implemented |
+| **Total** | **372 master beats/scenes** | **294** | **41** | Chapters Three–Seven not implemented |
 
 The companion total is large enough that integration must be selective. Scene volume is not a reason to retain repetitive or inaccessible material.
 
