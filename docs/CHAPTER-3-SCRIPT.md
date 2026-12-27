@@ -77,13 +77,13 @@ Ajja lowers the paper just enough to look over it.
 
 Ajji asks whether Candy has plans for the day. The question is ordinary, not a prompt to accept a quest. She mentions that Deepa had sent over a plant cutting and that the market looked lively after the rain.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- Ask Ajja what the market road is like after rain.  
-  **AJJA:** Slower. People look down more. You learn where the stones are uneven.
-- Ask Ajji about the cutting.  
-  **AJJI:** This one needs shade first. People are always in a hurry to put a new plant in the sun.
-- Say you might go out later and leave it there.  
-  **AJJI:** Fine. Have breakfast before you disappear.
+Ajja says the market road is slower after rain because people watch where they step. He noticed two uneven stones near the junction and expects the morning crowd to find them before the day dries out. Ajji turns one of the cuttings towards the shade.
+
+**CANDY:** Deepa sent this one?
+
+**AJJI:** Haan. It needs a few days out of direct sun. People see a new leaf and immediately want to celebrate by putting the plant in the brightest place.
+
+Ajja folds the paper. He says the road is walkable, but Candy should not assume every wet patch has disappeared. Ajji reminds him to eat before going out. The morning continues without either grandparent assigning him a destination.
 
 The scene establishes that the town is accessible through ordinary decisions. No route is mandatory.
 
@@ -258,29 +258,17 @@ She says a professional matter has taken longer than expected. The work itself i
 
 She shows Candy the wording of a response, not the confidential details of the matter. It is short, polite and specific about when she can return to the request. She is considering whether to send it now or wait until she has completed the work in front of her.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- **Suggest she ask for the full details before agreeing.**  
-  **DEVIKA:** Sensible. Though I already know I don't have the time.
-- **Say she can simply decline.**  
-  **DEVIKA:** I can. The question is how clearly I need to say it.
-- **Ask whether she feels guilty saying no.**  
-  **DEVIKA:** Not guilty. Irritated that I have to explain a limit more than once.
+**CANDY:** You already know you don't have the time. Would asking for the full details change that?
+
+**DEVIKA:** No. It would only make the refusal longer.
+
+She looks at the message again. She is not guilty about declining; she is irritated that the other person keeps treating a limit as the opening of a negotiation. The reply can be clear without accusing anyone of bad intent.
 
 She reads the reply again. It does not accuse the other person of taking advantage. It says she cannot review the matter within the requested time and gives a realistic point at which she could respond if the person still needs help.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Devika decides to send the reply now, before she spends another hour rewriting it in her head. She moves the request into the 'not mine' column, then explains that the label is not a judgement of the person who asked. It only means she is not the right person to take the matter on.
 
-- **Send it now, then return to the work in front of her.**  
-  **DEVIKA:** That's probably best. One answer, then I stop reopening it.  
-  She sends the reply and puts the phone face down again.
-
-- **Finish the current task first.**  
-  **DEVIKA:** I can do that, as long as I don't spend the next hour rewriting the message in my head.  
-  She marks the next section of her document and leaves the reply ready to send when she finishes.
-
-- **Move the request into the "not mine" column.**  
-  Devika looks at the list. **DEVIKA:** That is what the column is for. It doesn't mean the person is unimportant. It means I am not the right person to take this on.  
-  She writes a short note beside the request and closes the document.
+She sends a short message saying she cannot review it within the requested time and gives a realistic point at which she could respond if the person still needs help. Then she puts the phone face down and returns to the document in front of her.
 
 There is no dramatic confrontation. The person may be disappointed, but Devika has not made a promise she cannot keep.
 
@@ -334,23 +322,15 @@ Meera notices it but does not lift the camera immediately.
 
 **MEERA:** That might be enough for one picture. A place can show that people have been here without showing their faces.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I watch the reflection near the entrance. The puddle has caught the striped awning, but the footprints crossing it make the surface look briefly crowded.
 
-- **Tell her the display itself has enough character.**  
-  **CANDY:** The flowers are already doing the work. You don't need a portrait to make the picture feel alive.  
-  **MEERA:** True. The hands arranging them might be enough, if the person is comfortable with that too.  
-  She makes a mental note of the display but does not take the photograph while the vendor is working.
+**CANDY:** You can tell people have been here without showing their faces.
 
-- **Ask whether the project becomes harder without portraits.**  
-  **MEERA:** Harder, maybe. Not impossible. I can show how a place is used without treating every person in it as part of my material.  
-  She points to the wet footprints near the entrance. Someone has carried something heavy through here. The place has evidence of people without needing to show their faces.
+Meera looks again, then lifts the camera only after the aisle clears. She takes one photograph of the reflection and checks it once.
 
-- **Ask whether a picture without people can still feel lived-in.**  
-  Meera looks at the puddle again. **MEERA:** Of course. The trick is not to pretend that an empty frame means nobody was here. It means I chose a moment when nobody was in the frame.
+**MEERA:** That's the difference, I think. An empty frame doesn't mean nobody was here. It means I chose the moment when nobody was in it.
 
-- **Stay quiet and let her work.**  
-  Meera waits until the aisle clears, takes one photograph of the reflection and checks it once. She lowers the camera without asking me whether it is good.  
-  **MEERA:** That's enough for today.
+She lowers the camera. The vendor's permission still applies only to the flower display; Meera does not treat it as permission to include anyone's face.
 
 If Candy joined her, Meera asks whether he wants to walk back by the longer road. If he declines, she heads home alone. If he joins, the conversation turns to ordinary things: a shop that has changed its sign, a road that is easier to cross now that the rain has eased, and whether the flowers will last until evening.
 
@@ -394,16 +374,11 @@ Isha has not decided that the colourful version is wrong. She is annoyed because
 
 She asks Candy to look at both sheets from the doorway.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- **Point to the place your eyes land first.**  
-  Candy points to the decorative title on the first version and the main information on the second.  
-  **ISHA:** So the first one wins attention. The second one wins usefulness. I need them to stop competing.
+I look at the first proof, then the second. My eyes land on the decorative title first on the colourful page; on the simpler one, they go straight to the date and main instruction.
 
-- **Ask which version the intended reader preferred.**  
-  **ISHA:** The simpler one. But they also said it felt less welcoming. That's fair feedback, even if it isn't the whole answer.
+**CANDY:** The first one catches my attention. The second tells me what I need.
 
-- **Say the first one feels more memorable.**  
-  **ISHA:** It does. I want to keep that quality, not the confusion.
+**ISHA:** That's what the reader said. They liked the first one, then couldn't find the information. I don't want to lose what makes it memorable. I need the memorable part to stop competing with the useful part.
 
 She takes the two proofs to the doorway and holds them at the distance from which someone would normally read them. The information on the first version is difficult to find. The second is easier, but the page feels less welcoming.
 
@@ -413,17 +388,17 @@ Isha explains that visual communication is not only making a page attractive. It
 
 She has not decided that the simple version is automatically better. She circles one decorative element that can remain without interfering with the information. She moves another to the bottom margin.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Isha decides not to ask the group which version they like better. She will put both proofs in front of them and ask them to find the date and main instruction first, then talk about the style. That gives her feedback she can actually use.
 
-- **Keep the stronger visual identity, but give the information more space.**  
-  Isha agrees. She keeps the colour and one illustration, but moves the decorative title away from the main instruction. The page still feels like the group's work, but the information has room.
+She keeps the colour and one illustration, moves the decorative title away from the main instruction and enlarges the information block. The page is less crowded without losing its identity.
 
-- **Prioritise the information and remove the decoration that competes with it.**  
-  She removes one element and enlarges the information block. The page is plainer, but the intended reader can find the important detail without being shown where to look.
+**ISHA:** I was treating criticism like a vote. One person likes this, another likes that, and I felt I had to choose which person wins.
 
-- **Take both versions to the group and ask them to test the reading order.**  
-  **ISHA:** That's better than asking which one they like. I can ask them to find the information first, then ask what they think of the style.  
-  She saves both proofs for the next discussion.
+**CANDY:** What are you doing now?
+
+**ISHA:** Asking what each person was trying to do when they looked at it.
+
+She places both proofs in a folder for the next group discussion. A note in the margin reads: 'Readable at a glance; still feels like ours.' It is a reminder, not a slogan.
 
 Isha says she was treating criticism like a vote. One person likes this, another person likes that, so she felt she had to choose which person wins.
 
@@ -529,20 +504,17 @@ I ask whether he thinks the road is unsafe.
 
 He says people often ask for the shortest route as if distance is the only thing that matters. A person carrying something, walking with a child or trying to avoid an uneven surface may choose differently. He does not want to recommend a route without knowing what the person needs.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- **Ask what information would make him use the shorter road.**  
-  **KIRAN:** A clear temporary access route and an update on which side is open. I don't need a guarantee that nothing will change. I need to know what is expected now.
+**CANDY:** What would make you use the shorter road?
 
-- **Say the longer route sounds more sensible.**  
-  **KIRAN:** For me, tomorrow, yes. Someone else may have a different reason to take the shorter road. I can explain my choice without making it a rule for everyone.
+**KIRAN:** A clear temporary access route and an update on which side is open. I don't need a guarantee that nothing will change. I need to know what is expected now.
 
-- **Ask whether he could check the notice with the people doing the work.**  
-  **KIRAN:** I could ask for clarification if I need to use that road. That doesn't make me responsible for the repair or the notice. I can ask a question as a resident.
+He says the longer route is the sensible one for tomorrow, given the information on the notice. Someone else may have a different reason to take the shorter road. He can explain his own choice without turning it into a rule for everyone.
 
-- **Say you would probably take the short route anyway.**  
-  Kiran smiles. **KIRAN:** You can. Just don't confuse a route being open with knowing exactly what you'll find there.
+**CANDY:** Could you ask the people doing the work if the notice is unclear?
 
-He folds the notice and puts it back beside his work bag. He has not made a technical judgement about the road. He has chosen the route that gives him the clearest information for tomorrow.
+**KIRAN:** If I need to use that road, yes. Asking a question as a resident doesn't make me responsible for the repair or the notice.
+
+He folds the noticeHe folds the notice and puts it back beside his work bag. He has not made a technical judgement about the road. He has chosen the route that gives him the clearest information for tomorrow.
 
 The conversation turns to his work. He says he has spent much of the week reviewing plans that look complete until someone asks how they will be used. He does not sound frustrated; he sounds careful. He would rather explain a limitation than pretend a drawing contains information it does not.
 
@@ -636,21 +608,15 @@ She types a short reply to Meera, then reads it aloud before sending.
 
 She suggests that the request state the intended use, where the image may appear, whether editing or reuse is allowed, and how the person can decline. The final form and any professional terms remain Meera's responsibility.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- **Emphasise that a person should be able to say no easily.**  
-  **CANDY:** They should not have to explain why they don't want their photograph used.  
-  **DEVIKA:** Yes. A request that makes refusal awkward is not a very good request.  
-  Devika adds one plain sentence saying that declining will not affect the person's relationship with Meera or the way she treats them.
+**CANDY:** They shouldn't have to explain why they don't want their photograph used.
 
-- **Ask whether the wording needs to sound formal.**  
-  **CANDY:** Would a more official-sounding message make people take it seriously?  
-  **DEVIKA:** It needs to be clear. Formality is not a substitute for clarity.  
-  She removes one phrase that sounds legal but does not explain anything.
+**DEVIKA:** Exactly. A request that makes refusal awkward is not a very good request.
 
-- **Say Meera can explain it in person.**  
-  **CANDY:** She could tell them what she wants to use it for.  
-  **DEVIKA:** She can. Written terms still help everyone remember what was agreed.  
-  Devika keeps the short written outline and says Meera can explain it in her own words when she asks.
+She adds one plain sentence saying that declining will not affect the person's relationship with Meera or the way Meera treats them. The message does not need to sound more official; it needs to say where the image may appear, whether it can be cropped or reused, and how to decline.
+
+**CANDY:** So the important part is that they understand what they're agreeing to.
+
+**DEVIKA:** Yes. Formality is not a substitute for clarity.
 
 Devika sends the reply and closes the message. She has not approved the publication contract, drafted a legal agreement or taken responsibility for the permission process. She has helped make the question understandable.
 
@@ -783,13 +749,13 @@ Tara gives him a look.
 
 Tara admits that she has been treating the performance as if one missed rehearsal will undo the work. She decides to simplify one transition and let the group rehearse the parts they can all attend.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- Tell Tara the adjustment sounds sensible.  
-  **TARA:** It is. I just needed to stop treating it like a defeat.
-- Ask Rohan whether he always makes comments like that.  
-  **ROHAN:** Only when the room is taking itself too seriously.
-- Suggest Tara ask the group what they can commit to.  
-  **TARA:** I'll ask. Then I'll plan around the answer, not the version I wish I had.
+Tara looks at the availability replies again. One person can make the earlier rehearsal, another can only join later, and nobody can commit to the extra session she originally imagined.
+
+**TARA:** I wanted everyone there at the same time. That's not the same as everyone being able to do it.
+
+**ROHAN:** You can plan around the people who answered. The others haven't let you down; they have other things to do.
+
+Tara nods. She will send one revised time and ask the group to confirm it, rather than keep negotiating against a version of the week that nobody has agreed to.
 
 No one is made to apologise for having other commitments.
 
@@ -799,14 +765,13 @@ Tara brings the rehearsal recording to Rohan. She wants to hear it once without 
 
 The recording makes the pause sound longer than it felt during rehearsal. Tara listens again and notices that the cue before the pause is late. The group may have followed the transition more naturally than the recording suggests.
 
-Candy can ask whether the recording reflects the room, suggest trying the transition without stopping, or ask what Tara wants to change.
+I listen to the recording with them. The pause sounds longer than it felt in the room, but I can hear that the cue before it arrives late.
 
-- Ask whether the recording reflects the room.  
-  **TARA:** Not completely. It catches the sound, not the way the others watched each other for the cue.
-- Suggest trying the transition once without stopping.  
-  They listen to the full section. The pause works, but one entry is still late. Tara marks that bar and leaves the rest alone.
-- Ask what she wants to change.  
-  **TARA:** One cue. I don't want to rewrite the whole arrangement because one person missed the entry.
+**CANDY:** The recording catches the sound, but not how everyone was watching each other for the cue.
+
+**TARA:** That's it. I was listening for the pause. The problem starts just before it.
+
+She marks the cue rather than rewriting the arrangement. Rohan had assumed the pause itself was wrong; Tara explains that the instruction needs to be clearer, not the music faster.
 
 Rohan says he had assumed the pause was the problem. Tara explains that the cue comes before it. They agree the instruction needs to be clearer, not the music faster.
 
@@ -824,14 +789,15 @@ A few days later, Tara and Rohan try the revised section in the order the group 
 
 Rohan adjusts the level and asks whether Tara wants to run it again. She says yes, but only once before they take a break. She is learning not to treat repetition as proof that everyone is committed.
 
-Candy can ask whether the change worked, ask how the rest of the group responded, or let them finish the test.
+A few days later, Tara and Rohan try the revised section in the order the group will use. The cue is clearer, but the transition still feels awkward when the previous section ends too loudly. Tara listens once, then asks for the volume to come down slightly before the pause.
 
-- Ask whether the change worked.  
-  **TARA:** Better. Not perfect. The entry is clear now, so the next issue is actually audible.
-- Ask how the group responded.  
-  **ROHAN:** They liked having one specific thing to try. Nobody had to guess which part of the arrangement was being discussed.
-- Let them finish.  
-  Tara and Rohan run the section once more. This time they stop at the planned point instead of continuing until somebody makes a mistake.
+**ROHAN:** That's a different problem from the one we started with.
+
+**TARA:** Yes. We fixed the cue. Now we can hear the next thing.
+
+They run the section once more. The entry is better, not perfect, and the group now has one specific thing to work on rather than a vague instruction to make the whole arrangement tighter. Tara saves the recording with a clear label and sends it as a reference, not a vote.
+
+**TARA:** I want them to hear it before I ask them to agree with me.
 
 Tara saves the recording with a clear label. She says the group can decide whether to keep the adjustment after everyone has heard it. Rohan reminds her that the recording is a reference, not a vote.
 
@@ -1118,22 +1084,15 @@ She points to the information that was difficult to read in the first proof. It 
 
 Isha says the group reviewed the revision. One person wanted the old version because it felt more complete. Another thought the new version looked too plain. Isha did not accept either reaction as a final answer. She asked them to read the page from a normal distance and find the information they needed without being told where to look.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- Ask what the group found first.  
-  **ISHA:** The date and the main instruction. That's what we needed. The illustration still catches the eye, just not before the information.
-- Ask whether she misses the original layout.  
-  **ISHA:** A little. I liked how full it looked. But I don't have to keep every part of a design just because I enjoyed making it.
-- Ask whether she will change anything else.  
-  **ISHA:** One spacing detail. Not another redesign. I want to stop when the page does its job.
+The group found the date and main instruction first. They also said the page felt less welcoming than the original. Isha has kept that feedback in mind without treating it as a demand to restore every decorative element.
 
-She marks the spacing adjustment. Candy can tell her that the page is clearer, ask whether she is comfortable defending the choice, or say that the group should decide together.
+**CANDY:** It's clearer now. I can see what I'm supposed to read first.
 
-- Say the page is clearer.  
-  **ISHA:** Thank you. That's useful feedback because it tells me what changed, not just whether you like it.
-- Ask whether she is comfortable defending the choice.  
-  **ISHA:** More than before. I can explain why the information needs room. I don't need everyone to prefer the same style.
-- Say the group should decide together.  
-  **ISHA:** They should have a say. But if I am responsible for the layout, I also have to make a recommendation. A group can give feedback without making every decision by committee.
+**ISHA:** That's useful feedback. It tells me what changed, not just whether you like it.
+
+She says she misses how full the original page looked, but she does not have to keep every part of a design simply because she enjoyed making it. She is comfortable explaining why the information needs room, even if not everyone prefers the same style.
+
+She marks one spacing adjustment and leaves the rest alone. The group has a say in the project, but Isha is responsible for making a recommendation. A group can give feedback without making every decision by committee.
 
 She saves the revised proof. The project still belongs to the group, but Isha has taken responsibility for the visual hierarchy. She is not asking Candy to approve it, and she is not presenting the disagreement as a friendship problem.
 
@@ -1174,18 +1133,17 @@ A person passes behind us carrying a folded umbrella. Meera shifts the prints so
 
 She says that the publication has accepted the shorter sequence with the corrected captions. The payment is modest, and the feature is small. She is pleased that the images will be seen, but she does not describe it as a major breakthrough.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- **Stay and look through the prints with whoever is present.**  
-  **MEERA:** I'm glad you came. It feels different when the photographs have to sit in a place with actual people moving through it.  
-  If Ananya or Devika is present, they may each offer one observation, but neither is asked to speak for the town.
+Meera watches the people looking at the prints without explaining every frame in advance.
 
-- **Ask Meera how it feels to see the sequence outside her own room.**  
-  **MEERA:** A little exposed. But not in a bad way. They're still mine. They're just not private anymore.  
-  She says she is learning to let people see the work without explaining every choice in advance.
+**MEERA:** I'm glad you came. It feels different when the photographs have to sit in a place with actual people moving through it.
 
-- **Congratulate her and leave her to the afternoon.**  
-  **MEERA:** Thanks. Go on, I'll see you later.  
-  She returns the prints to their sleeve and continues with her own plans. The scene does not require Candy to stay until every photograph has been discussed.
+**CANDY:** You don't have to explain every one.
+
+**MEERA:** I'm learning that. They're still mine. They're just not private anymore.
+
+A few people offer one observation each. Ananya and Devika, if independently present and already met, may notice different details, but neither speaks for the town. Meera listens without turning the gathering into a vote on the sequence.
+
+She puts the prints away. The square continues around us. Someone moves the bench slightly. A person crosses the open patch. A conversation ends and another begins. The photographs do not freeze the place or make it belong to the people who took part in the discussion.
 
 Meera puts the prints away. The square continues around us. Someone moves the bench slightly. A person crosses the open patch. A conversation ends and another begins. The photographs do not freeze the place or make it belong to the people who took part in the discussion.
 
@@ -1215,17 +1173,15 @@ Candy watches them move around each other. Neither asks the other to stop what t
 
 Ajji asks whether I have been going into town. Ajja asks whether I have taken the road past the bus shelter. The questions are not a test of how much of the town I have explored.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Ajja asks whether the town beyond the lane feels less unfamiliar now. I do not have a list of places or a complete answer. I mention one small detail I remember from the month: the way the road changes after rain, or the way an ordinary shopfront can look different when I have time to notice it. If I have learned about Meera's essay, I may mention that too, but only in terms of what I actually saw or heard.
 
-- **Tell them about a place you have started recognising.**  
-  Ajja asks what makes it familiar. Ajji asks whether it is somewhere I would go again. I can describe the route, a sound, a shopfront or a small detail. They listen without turning it into a list of places I should visit next.
+Ajji listens while moving one cutting closer to the wall, where it will get indirect light. She asks whether it looks better.
 
-- **Mention Meera's photographs, if Candy has met her and learned about the essay.**  
-  Ajji asks whether the photographs show the town as it is on an ordinary day. Ajja asks whether the person taking them liked the final sequence. The conversation refers only to details Candy actually learned; it does not claim he attended a private edit or saw a print he never encountered.
+**CANDY:** I can't really tell.
 
-- **Say it was an ordinary day and leave it there.**  
-  **AJJA:** Good. A place should have ordinary days too.  
-  Ajji nods and returns to the pots. Candy does not have to turn the month into a report.
+**AJJI:** Neither can I, sometimes. That's why we wait.
+
+She says the cutting is doing well enough, but she is not going to declare it ready just because a few leaves have appeared. If it grows, she will decide where it belongs. If it does not, she will try again with another one. She does not ask Candy to water it or take responsibility for it.
 
 Ajja says the town changes even when nobody is making a point of it. A shop changes its sign. A road gets easier to cross after the rain stops. Someone starts taking a different route because their usual one is crowded. None of these things means the town has become a different place overnight.
 
@@ -1241,16 +1197,9 @@ She says the cutting is doing well enough, but she is not going to declare it re
 
 Ajja watches the rain reach the edge of the lane. A person hurries past with an umbrella held at an angle. A scooter waits for the water to run off the road before turning. The town is not holding still for the chapter to end.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+The evening remains ordinary. Ajja watches the rain reach the edge of the lane. A person hurries past with an umbrella held at an angle. A scooter waits for the water to run off the road before turning. The town is not holding still for the chapter to end.
 
-- **Stay on the veranda with them.**  
-  The conversation moves to dinner, the weather and whether the radio is too loud. The ordinary evening continues without needing a final speech.
-
-- **Step to the gate and watch the rain for a moment.**  
-  Ajja remains on the veranda. He tells me to take care near the wet step. I look down the lane, then return when the rain gets heavier.
-
-- **Go inside and leave them to their routine.**  
-  Ajji says dinner will be ready soon. Ajja turns the radio back up slightly. Neither treats my leaving as a rejection.
+I can stay on the veranda while the conversation drifts towards dinner and the radio, step to the gate for a moment, or go inside and leave them to their routine. None of those small movements is treated as a relationship decision. Ajji reminds me to watch the wet step; Ajja turns the radio up slightly.
 
 The chapter does not end with a promise that I know the whole town. I have only spent a month moving through some of its places, and there are still roads I have not taken. I know a few people better than I did before. I have seen their work change, watched them disagree, and learned that the parts of their lives I witness are only pieces of much longer days.
 
