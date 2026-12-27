@@ -483,48 +483,6 @@ The scene closes on a plan that can be taken forward, not an event Candy is expe
 
 ---
 
-## C4-20 — Work that fits inside a week
-**Window:** Week Seven, after C4-12.  
-**Location:** Meera's home.  
-**Cast:** Meera; Candy.  
-**Thread:** Meera begins the narrower paid assignment and sees what the compromise actually costs.
-
-Meera has finished the first part of the photography assignment. The brief is still demanding, but the reduced availability window has made it possible to plan the work without surrendering the entire week. Her camera is on the table beside a notebook. She is checking the list of images she still needs, not editing the final selection.
-
-**MEERA:** I thought the hard part would be the shoot. It was the planning. I had to decide what I could do well in the time they were actually paying for.
-
-She explains that she has kept the agreed scope visible. The client has asked one additional question, but she has not treated it as automatically included. She has replied with what can be done within the current brief and what would require another arrangement.
-
-**CANDY:** Did they accept that?
-
-**MEERA:** They did. I think they were relieved to have a clear answer. Maybe they thought I would say yes to everything and then become impossible to reach.
-
-She laughs, then says the assignment is not glamorous. There is waiting, checking details, making sure the images are delivered in the requested format and confirming that the client has received them. The work is useful because she chose it, not because every part of it feels exciting.
-
-**CHOICE**
-- Ask whether the fee feels worth the effort.  
-  **MEERA:** Yes, for this scope. I would not say yes to the original version at the same price and timetable.
-- Ask whether she has kept time for her own photographs.  
-  **MEERA:** I kept one morning. I didn't do as much as I wanted, but I didn't let the assignment take every open space.
-- Ask whether she would accept another job like this.  
-  **MEERA:** If the brief is clear and the timing works. I don't want to turn one good decision into a rule.
-
-She checks the final delivery note and sends the remaining files. The client confirms receipt. Meera marks the assignment complete and closes the notebook. She does not claim the work has changed her career or solved her finances. It is one paid project, completed on terms she understood.
-
-Candy can ask what she wants to do with the rest of the day, congratulate her on holding the boundary, or leave her to rest.
-
-- Ask what she wants to do with the rest of the day.  
-  **MEERA:** Nothing that needs a deadline. Maybe I'll look at the monsoon essay again, but only if I feel like it.
-- Congratulate her on holding the boundary.  
-  **MEERA:** Thank you. It was easier because I made the boundary before I was tired.
-- Leave her to rest.  
-  She puts the camera away and says she will see Candy another day.
-
-The paid assignment has reached a clear end. Meera has earned the fee, completed the agreed work and kept a little time for herself. The next enquiry will be a new decision, not an automatic yes.
-
----
-
-
 ## C4-14 — A deadline and a door left open
 **Window:** Week Six, optional.  
 **Location:** Devika's home.  
@@ -643,6 +601,47 @@ He says the difference is important. He likes being useful, but he has begun to 
   **AJJA:** It was mine before you announced it.
 
 Ajja settles with his newspaper. Candy can stay or leave. The scene should allow silence.
+
+## C4-20 — Work that fits inside a week
+**Window:** Week Seven, after C4-12.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.  
+**Thread:** Meera begins the narrower paid assignment and sees what the compromise actually costs.
+
+Meera has finished the first part of the photography assignment. The brief is still demanding, but the reduced availability window has made it possible to plan the work without surrendering the entire week. Her camera is on the table beside a notebook. She is checking the list of images she still needs, not editing the final selection.
+
+**MEERA:** I thought the hard part would be the shoot. It was the planning. I had to decide what I could do well in the time they were actually paying for.
+
+She explains that she has kept the agreed scope visible. The client has asked one additional question, but she has not treated it as automatically included. She has replied with what can be done within the current brief and what would require another arrangement.
+
+**CANDY:** Did they accept that?
+
+**MEERA:** They did. I think they were relieved to have a clear answer. Maybe they thought I would say yes to everything and then become impossible to reach.
+
+She laughs, then says the assignment is not glamorous. There is waiting, checking details, making sure the images are delivered in the requested format and confirming that the client has received them. The work is useful because she chose it, not because every part of it feels exciting.
+
+**CHOICE**
+- Ask whether the fee feels worth the effort.  
+  **MEERA:** Yes, for this scope. I would not say yes to the original version at the same price and timetable.
+- Ask whether she has kept time for her own photographs.  
+  **MEERA:** I kept one morning. I didn't do as much as I wanted, but I didn't let the assignment take every open space.
+- Ask whether she would accept another job like this.  
+  **MEERA:** If the brief is clear and the timing works. I don't want to turn one good decision into a rule.
+
+She checks the final delivery note and sends the remaining files. The client confirms receipt. Meera marks the assignment complete and closes the notebook. She does not claim the work has changed her career or solved her finances. It is one paid project, completed on terms she understood.
+
+Candy can ask what she wants to do with the rest of the day, congratulate her on holding the boundary, or leave her to rest.
+
+- Ask what she wants to do with the rest of the day.  
+  **MEERA:** Nothing that needs a deadline. Maybe I'll look at the monsoon essay again, but only if I feel like it.
+- Congratulate her on holding the boundary.  
+  **MEERA:** Thank you. It was easier because I made the boundary before I was tired.
+- Leave her to rest.  
+  She puts the camera away and says she will see Candy another day.
+
+The paid assignment has reached a clear end. Meera has earned the fee, completed the agreed work and kept a little time for herself. The next enquiry will be a new decision, not an automatic yes.
+
+---
 
 ## C4-17 — The last evening changes
 **Window:** Week Eight, main story anchor.  
