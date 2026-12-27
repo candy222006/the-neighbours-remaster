@@ -1,14 +1,3 @@
-## Current handoff override — 27 December 2026 (Chapter Two shared-space close boundary)
-
-- **Branch:** `story/chapter-two-shared-space-close-guard`, based on main `a994b1934ddb00215f08665b550e4759fbc64263`; review PR to follow. This is a separate narrative correction from Tuesday-evening PR #190.
-- **Audit finding:** the shared-space resolver could still offer its unfinished opening or trial on a later Saturday after the C2-14 date-boundary close. The close event explicitly ends Chapter Two, so those Chapter Two-only stages must not reopen afterward.
-- **Correction:** `getSharedSpaceArcEvent` now returns no event when `chapter-two-complete` is present. Added regression coverage for both an unfinished opening and an unfinished trial after closure.
-- **Files:** `src/story/arcs/shared-space.ts`, `tests/chapter-two-shared-space.test.mjs`, this handoff.
-- **Verification:** exact-head CI pending after PR creation. No manual playthrough or device test claimed.
-- **Next:** continue the Chapter Two route/knowledge audit, especially outcomes that should remain available as long-form personal arcs versus scenes that belong strictly inside the two-week chapter window.
-
----
-
 ## Current handoff override — 27 December 2026 (wardrobe and Mitra Garments merged)
 
 - **Main baseline:** `7e3274736a718bda108d596d59305c0aa8365825`.
@@ -94,6 +83,19 @@
 - **Mira collaboration:** Mira's living-world social simulation brief merged in PR #161. Her pet-simulation research brief remains open in PR #165 on `research/pet-simulation-design`; Avi requested a correction because the existing character/NPC art hold has been lifted, while no pet-specific artwork or identity has been supplied/approved. PR #165 also needs its base refreshed to current `main`. Do not invent pet identity, species, owner, home or art. PR #153 audio work remains paused and unmerged. Continue coordination through repository comments/docs.
 - **Next:** continue the Chapter Two route-by-route audit, focusing on schedule collisions, arc priority, knowledge boundaries and optional-scene recovery. Then choose the next living-world simulation slice.
 - **Deferred:** camera staging, full character-art integration/cinematic overhaul, pet runtime implementation and Android packaging. No interim playthrough; the first full player experience remains reserved for the completed Android build.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two shared-space close boundary)
+
+- **Branch:** `story/chapter-two-shared-space-close-guard`, based on main `a994b1934ddb00215f08665b550e4759fbc64263`; review PR to follow. This is a separate narrative correction from Tuesday-evening PR #190.
+- **Audit finding:** the shared-space resolver could still offer its unfinished opening or trial on a later Saturday after the C2-14 date-boundary close. The close event explicitly ends Chapter Two, so those Chapter Two-only stages must not reopen afterward.
+- **Correction:** `getSharedSpaceArcEvent` now returns no event when `chapter-two-complete` is present. Added regression coverage for both an unfinished opening and an unfinished trial after closure.
+- **Files:** `src/story/arcs/shared-space.ts`, `tests/chapter-two-shared-space.test.mjs`, this handoff.
+- **Verification:** exact-head CI pending after PR creation. No manual playthrough or device test claimed.
+- **Next:** continue the Chapter Two route/knowledge audit, especially outcomes that should remain available as long-form personal arcs versus scenes that belong strictly inside the two-week chapter window.
+
+
+---
 
 ## Current handoff override — 27 December 2026 (C2-13 window closure hardening)
 
