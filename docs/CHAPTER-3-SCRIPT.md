@@ -367,7 +367,26 @@ She asks Candy whether the explanation is understandable, not whether the design
 - Suggest she keep both versions.  
   **ANANYA:** I will. Not as two equal recommendations. As a comparison.
 
-The client has not yet replied. The scene ends on Ananya sending the revised note.
+The client has not yet replied. Ananya sends the revised note, then returns to the measurements.
+
+A few days later, the room is being used. The client says the fold-away surface works, but the chair is often left near the doorway after the room changes purpose. Ananya reads the note twice.
+
+**ANANYA:** I keep drawing the chair where it should go. They keep leaving it where they finish using it.
+
+She is not annoyed with the client. The note has shown her a habit she did not account for. Candy can ask whether she will revise the plan, suggest that the client return the chair, or ask what the room is meant to make easier.
+
+- Ask whether she will revise the plan.  
+  **ANANYA:** Yes. I can make the storage position easier to reach. I don't want to solve a human habit by writing a stricter instruction.
+- Suggest the client return the chair.  
+  **ANANYA:** They could. But if the room makes the easiest action the wrong one, I should look at the room before I blame the person using it.
+- Ask what the room is meant to make easier.  
+  **ANANYA:** Moving between the work surface and the doorway. The chair is one part of that. I need to check the whole route again.
+
+She marks a new position and checks the measurements. The revision is smaller than the one she first imagined. She will explain the reason and let the client decide whether the change is useful.
+
+**ANANYA:** I don't want the final drawing to look clever. I want the room to stop asking people to work around it.
+
+The project has moved from a convincing drawing to a room that works in ordinary use.
 
 ## C3-12 — The picture that cannot be used
 **Window:** Week Three, main story anchor.  
@@ -424,6 +443,29 @@ Tara admits that she has been treating the performance as if one missed rehearsa
   **TARA:** I'll ask. Then I'll plan around the answer, not the version I wish I had.
 
 No one is made to apologise for having other commitments.
+
+Tara brings the rehearsal recording to Rohan. She wants to hear it once without explaining what she intended. Rohan listens, then asks whether the next section is supposed to begin immediately after the pause.
+
+**TARA:** It is supposed to feel immediate. Not rushed.
+
+The recording makes the pause sound longer than it felt during rehearsal. Tara listens again and notices that the cue before the pause is late. The group may have followed the transition more naturally than the recording suggests.
+
+Candy can ask whether the recording reflects the room, suggest trying the transition without stopping, or ask what Tara wants to change.
+
+- Ask whether the recording reflects the room.  
+  **TARA:** Not completely. It catches the sound, not the way the others watched each other for the cue.
+- Suggest trying the transition once without stopping.  
+  They listen to the full section. The pause works, but one entry is still late. Tara marks that bar and leaves the rest alone.
+- Ask what she wants to change.  
+  **TARA:** One cue. I don't want to rewrite the whole arrangement because one person missed the entry.
+
+Rohan says he had assumed the pause was the problem. Tara explains that the cue comes before it. They agree the instruction needs to be clearer, not the music faster.
+
+**ROHAN:** So the thing I noticed wasn't the thing that needed fixing.
+
+**TARA:** It helped me find the question. That's useful.
+
+She sends the group one short note with the revised cue and a reference recording. She does not apologise for changing the arrangement or blame anyone for misunderstanding it. The rehearsal moves forward through a specific adjustment, not a friendship conflict.
 
 ## C3-14 — The answer arrives
 **Window:** Week Four, main story anchor.  
