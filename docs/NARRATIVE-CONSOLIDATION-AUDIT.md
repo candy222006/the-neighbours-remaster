@@ -522,3 +522,8 @@ C2-58 now records one mutually exclusive invitation approach (`r2-invite-one-gam
 ## Chapter Two — Meera's independent freelance work
 
 Added C2-59 on Wednesday 24 June morning. It shows Meera negotiating the scope of an unrelated freelance assignment, while keeping the neighbourhood photo record and its consent rules separate. The professional decision remains hers; no client, fee or future contract is fixed.
+
+
+## Cross-chapter Meera callback — C2-59 to C4-04
+
+C2-59 establishes a small earlier freelance-scope negotiation in June. C4-04 now acknowledges that experience conditionally: if Candy saw C2-59, Meera remembers learning to separate the original agreement from added requests. The August enquiry in C4-04 is a different client and a new contract, not a continuation of the June job. If C2-59 was missed, C4-04 gives no false shared memory and stands on its own.
