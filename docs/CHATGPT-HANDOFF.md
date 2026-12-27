@@ -1762,3 +1762,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **C2-60 → C3-06 → C3-19:** one continuous college visual-communication project. C2-60 introduces Isha's personal page and first distance test; C3-06 tests the printed proof; C3-19 completes the usable version after group feedback.
 - **C2-22:** remains a separate optional neighbourhood-notice design scene. It is not a prerequisite for the college project.
 - **Agency:** Isha owns the design and group recommendation. Candy may offer observations but never becomes the editor or decision-maker.
+
+
+## Current handoff override — 28 December 2026 (Chapter Four choice cadence)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR [#224](https://github.com/candy222006/the-neighbours-remaster/pull/224), still open/draft/unmerged at this update.
+- **Change:** revised `docs/CHAPTER-4-SCRIPT.md`, scene C4-08 — “A room for one afternoon”. Removed its implied three-option dialogue list and replaced it with continuous conversation between Lakshmi, Ajji and Candy. Corrected an unsupported reference to Nandini's cooking-experiment ratings; the notebook is Lakshmi's.
+- **Choice contract:** Chapter Four retains exactly three major player-facing story-choice moments as declared in its chapter map: C4-04, C4-17 and C4-19. C4-08 is not a fourth menu. No new flags or runtime behavior are proposed.
+- **Audit:** appended the correction to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. Files changed in this task: `docs/CHAPTER-4-SCRIPT.md`, `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`, and this handoff.
+- **Verification:** PR #224 exact-head workflow run #52164433321 passed on head `e8c72f1e98629aeb5f3717e16e493a4932228987` before this documentation-only commit. No claim is made about CI on the new commit until a new exact-head run completes. No runtime build, manual playthrough, Android-device test or APK is claimed.
+- **Next step for Avi:** continue the chapter-by-chapter route/choice audit, beginning with Chapter Five: compare its declared choice map against every visible `CHOICE`/option block, remove unintended routine menus, and check that each of its mainline scenes advances a distinct character or campaign thread. Then proceed through Chapters Six and Seven and update this handoff again with the next concrete task. Environment-asset ownership remains Avi's responsibility; do not let this story audit erase the separate environment-asset inventory and production workstream.
+- **Creative authority:** Candy is the project owner/final authority; Avi is creative director with creative control over the game's overall direction, story, world presentation and environment art. Mira owns feature/system implementation. Do not review Mira's systems before Candy explicitly authorizes that phase.
