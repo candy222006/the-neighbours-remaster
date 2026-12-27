@@ -1,0 +1,78 @@
+# Full Campaign Route Inventory — First Diagnostic Pass
+
+**Date:** 28 December 2026  
+**Status:** Diagnostic inventory; not a verified playthrough route or runtime certification.  
+**Owner:** Avi — creative direction and narrative.  
+**Purpose:** Establish the honest size of the current mainline, separate aggregate draft volume from what one player can read, and identify the next expansion work without padding.
+
+## 1. Targets that govern the work
+
+- **Whole authored campaign:** at least **8 hours** of meaningful mainline story.
+- **Calculation basis:** 240 authored story words per minute; 8 × 60 × 240 = **115,200 words**.
+- **Chapter Two:** separately approved target of **5–6 hours** of player-facing main authored story, or **72,000–86,400 words** at the same calculation rate.
+- Optional scenes, free-roam, travel, everyday activities, time spent considering choices and replay-only branches do not close the mainline target.
+- A scene-body inventory is not a route. Mutually exclusive choice responses, conditional recovery text, metadata, continuity notes and stage directions must be separated before a final duration claim.
+
+## 2. Current source-derived inventory
+
+| Chapter | Current source evidence | What it measures | Route status |
+|---|---|---|---|
+| One — A Place to Stay | 264 beats; 23,654 all-branch words; 5,415 shortest declared path; 12,923 longest declared path | Executable Chapter One transition graph. Positive `requiresFlag` eligibility is not fully simulated by the structural graph metric. | Best current route metric, but still not proof every selectable player route has been simulated. |
+| Two — The Shape of Ordinary Days | 38 screenplay-designated main-story units; approximately 48,181 scene-body words. Earlier explicit-choice pass: 22,593 shortest, 27,115 average, 39,788 longest. | Mixed screenplay inventory and preliminary explicit-choice calculation. Counts include stage directions and some conditional recovery text; the latter pass is not a runtime simulation. | Significantly below the 72,000–86,400-word chapter target. Fresh path calculation is required after scene classification and branch parsing. |
+| Three — Beyond the Residential Lane | 16 designated main-story anchors; approximately 12,495 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
+| Four — What We Make Room For | 13 designated main-story anchors; approximately 5,605 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
+| Five — The Work Between Us | 8 designated main-story anchors; approximately 3,710 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
+| Six — A Season of Returning | 11 designated main-story anchors; approximately 4,403 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
+| Seven — The Lives We Continue | 12 designated main-story anchors; approximately 5,495 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
+
+The Chapter Three–Seven anchor inventories sum to approximately **31,708 scene-body words**. At 240 words per minute that is about **132 minutes of document-body text**, but it includes mutually exclusive branches and stage directions, so it is not 132 minutes on one player's route.
+
+A deliberately mixed-basis diagnostic — Chapter One's shortest declared path (5,415) + Chapter Two's preliminary shortest explicit-choice path (22,593) + every designated main-story body word in Chapters Three–Seven (31,708) — totals approximately **59,716 words / 4 hours 10 minutes**. This is **not a route measurement**: it combines shortest-path estimates for Chapters One and Two with all-branch body counts for later chapters. It is useful only as a warning that the current material is nowhere near a proven eight-hour normal route. The actual coherent route through Chapters Three–Seven will be shorter than their all-branch inventory.
+
+## 3. Chapter Two is the largest immediate content gap
+
+The current Chapter Two screenplay inventory is approximately 48,181 scene-body words across its designated main-story units. Even that aggregate includes mutually exclusive choice branches and stage directions. The earlier shortest explicit-choice estimate is approximately 22,593 words, or **1 hour 34 minutes** at 240 words per minute.
+
+Against the approved 5–6-hour target:
+
+- The shortest preliminary estimate is about **49,407 words below** the five-hour floor.
+- It is about **63,807 words below** the six-hour ceiling.
+- These are diagnostic differences, not final expansion quotas: a fresh route parser must first distinguish dialogue/narration the player sees from author notes, stage directions, conditional recovery and exclusive responses.
+
+Do not solve this by promoting optional scenes, inserting daily chores, repeating the shared-square debate, or making Candy attend every resident's private activity.
+
+## 4. Narrative expansion priorities
+
+The expansion should strengthen distinct, already-established progressions rather than add disconnected errands.
+
+1. **Shared-space arc:** retain the reversible trial and its outcome-aware close, but stop repeating the same no-rota/no-permanent-duty explanation. Future scenes should show the square being used in different ways and residents making small decisions without Candy as organiser.
+2. **Meera:** deepen the photo essay's actual editorial journey — selection, consent, sequencing, outside response and what she chooses not to publish. Keep it distinct from her separate freelance-scope decisions.
+3. **Ananya:** give her room/design work a complete client-facing progression: brief, observation, competing practical needs, feedback, adaptation and handoff. The client and household remain decision-makers.
+4. **Devika:** let the agreement's wording and exceptions develop through a concrete, bounded resident situation, not repeated abstract explanations or a legal crisis.
+5. **Isha and Tara:** preserve their separate college/creative work and group decisions. Candy may give feedback but never becomes their editor or group leader.
+6. **Rohan and Kabir:** give their friendship and child-led project distinct progression, without turning Rohan into a host/technician or Kabir's model into a lesson about the real square.
+7. **Family and grandparents:** keep Lakshmi, Nandini, Ajja and Ajji present as independent people with their own routines. Do not duplicate optional call stages or manufacture a family emergency.
+
+The normal route should carry the central story and the major arcs. Optional discoveries may deepen or personalise it, but they must not be hidden prerequisites.
+
+## 5. Route-counting method required before a duration claim
+
+For every chapter:
+
+- List the canonical scene keys/sections and classify each as mandatory, conditional mainline, optional, alternate route, or recovery.
+- Identify the actual entry and terminal conditions.
+- Model each major choice and mutually exclusive response branch.
+- Track positive and negative flag requirements; do not count a branch that cannot coexist with another selected outcome.
+- Include missed-introduction recovery only when the normal route can actually require it.
+- Count player-visible narration and dialogue separately from stage directions, labels, author notes, metadata and continuity rules.
+- Report shortest coherent route, representative route and longest coherent route separately.
+- For implemented chapters, validate against resolver priority and automated route tests. For screenplay-only chapters, label the result provisional.
+- Do not convert words to measured playtime until the final Android build has a timed playthrough.
+
+## 6. Immediate next work
+
+**Next narrative target:** Chapter Two mainline deepening, beginning with Meera's photo-essay progression and Ananya's client-room progression, while preserving the shared-space arc as the chapter spine. Before writing new material, classify the 38 designated main-story units against the 14 implemented anchor scenes and the current C2-15–C2-60 screenplay additions. Mark duplicates, conditional branches and truly mandatory progression. Then expand only gaps that create new information, character decisions or consequences.
+
+**Separate creative-production responsibility:** Avi owns environment-art direction and production, including the neighbourhood's visual identity, reusable location backgrounds, time/weather variants, foreground layers and scene-specific environmental storytelling. The environment asset inventory/production pass follows the route classification and must be tracked explicitly; it is not transferred to Mira. Do not inspect or alter uploaded artwork while the repository's asset hold remains active.
+
+**Current role boundary:** Candy is project owner/final authority. Avi is creative director with creative control over overall game direction, narrative, world presentation and environment art. Mira owns feature/system implementation. Do not review Mira's systems/features until Candy explicitly authorizes that phase.
