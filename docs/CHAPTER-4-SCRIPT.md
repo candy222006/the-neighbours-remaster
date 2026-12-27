@@ -669,13 +669,17 @@ She has already sent a message offering two alternative times. She is not angry 
 Ananya returns to her work. The client outcome is not assumed.
 
 ## C4-12 — A different kind of assignment
+
 **Window:** Week Five, Monday evening; main story anchor.  
 **Location:** Meera's home.  
-**Cast:** Meera; Candy. If Candy missed C4-04, Meera briefly recaps the enquiry and her request to narrow its scope.
+**Cast:** Meera; Candy. If Candy missed C4-04, Meera briefly recaps the enquiry and her request to narrow its scope.  
+**Thread:** Meera accepts a bounded paid assignment without pretending it has no cost to her personal work.
 
-If Candy missed C4-04, Meera explains that she received a photography enquiry with a better fee than her recent work, but the original brief asked for several days of availability and a tight turnaround. She asked whether the scope could be narrowed. The client can reduce the number of days but still wants a specific style and a fast turnaround. The fee remains attractive.
+Meera has the client's reply open on her laptop. If Candy missed C4-04, she explains that the original photography enquiry asked for several days of availability, a quick first selection and a tight final turnaround. She asked which parts were essential and whether the delivery and revision expectations could be made clearer.
 
-She has calculated what the job would actually take: preparation, travel, shooting, editing and revisions. It would leave less time for her personal work, but not necessarily erase it.
+The client has responded. They can reduce the number of shoot days and define a narrower delivery window. They still want a particular visual style and a fast first selection. The fee remains attractive, but the assignment will take a meaningful part of the week.
+
+Meera has written the revised terms in her notebook. She has listed preparation, travel, shooting, editing and the time needed to check the final files. She has also marked the time she wants to keep for her own monsoon essay.
 
 **MEERA:** I think I can do it if I stop pretending I can do both projects at full speed.
 
@@ -683,15 +687,64 @@ She has calculated what the job would actually take: preparation, travel, shooti
 
 **MEERA:** I'm leaning towards it. I want to try the work. I just need to decide what I am willing to pause.
 
-**CHOICE**
-- Ask what she wants to protect.  
-  **MEERA:** One day a week with no client deadline attached. If I can't protect that, I need to renegotiate.
-- Ask whether the fee makes the compromise worthwhile.  
-  **MEERA:** It makes it worth considering. It doesn't answer the rest.
-- Tell her not to sacrifice her own project.  
-  **MEERA:** I won't. But I may let it move more slowly.
+She explains that the client has not asked her to abandon her personal project. The time pressure comes from the amount of work and the deadline. If she accepts, she will need to reduce the time she spends on the essay for a little while.
 
-Meera decides to accept the narrower assignment with a clearly stated availability window. The decision is hers; Candy's response changes only the later conversational emphasis.
+**MEERA:** I don't want to say yes and then quietly resent the job for taking the time I gave it.
+
+She has three things to decide before replying:
+- Which days she can genuinely make available.
+- What the first selection and final delivery will include.
+- How many changes are covered by the agreed fee.
+
+She does not want to add a fourth question about every possible future request. She wants a clear enough brief to begin.
+
+**CHOICE — What should she protect first?**
+
+- **Ask what she wants to protect.**  
+  **CANDY:** What part of the week would you regret giving away?  
+  **MEERA:** One day with no client deadline attached. If I can't protect that, I need to renegotiate.  
+  She marks that day as unavailable and checks whether the reduced brief still fits.
+
+- **Ask whether the fee makes the compromise worthwhile.**  
+  **CANDY:** If the money is good, does that make the lost time acceptable?  
+  **MEERA:** It makes it worth considering. It doesn't answer the rest.  
+  She compares the fee with the work required, not with what she imagines she could earn if she accepted every request.
+
+- **Tell her not to sacrifice her own project.**  
+  **MEERA:** I won't. But I may let it move more slowly. I don't want to treat paid work as the enemy of personal work.
+
+- **Ask whether she can decline the extra revisions.**  
+  **MEERA:** I can ask for one defined round of changes. If they need more, we can agree on the extra work before I do it.
+
+Meera drafts a reply confirming the narrower availability window, the agreed delivery stages and the limit on revisions. She includes a sentence that makes clear the personal project is not part of the assignment and that she will not be available outside the agreed windows.
+
+She reads it once, then checks the client's original message again.
+
+**MEERA:** I don't want to sound defensive. I also don't want to make the boundary so polite that nobody notices it.
+
+She removes one apologetic phrase and sends the reply.
+
+The client confirms that the revised scope works. The assignment is accepted. Meera does not celebrate as if she has won a major contract. She closes the laptop and sits back.
+
+**CANDY:** Are you relieved?
+
+**MEERA:** A little. I am also aware that I have to do the work now.
+
+She says the choice feels different from accepting the original offer. She is not agreeing to be available all week. She is agreeing to a defined piece of work that fits inside a week.
+
+**CHOICE — What do you say after she accepts?**
+
+- **Tell her the boundary sounds clear.**  
+  **MEERA:** It is clear on paper. I'll have to remember to use it when the client asks for one more thing.
+- **Ask whether she is worried about the deadline.**  
+  **MEERA:** A little. But now I know what I have to deliver. That's better than worrying about an undefined week.
+- **Ask whether she wants to return to the essay tomorrow.**  
+  **MEERA:** Maybe. I don't want to turn the essay into another obligation. I'll see what the day feels like.
+
+She puts the notebook beside the camera. The monsoon essay remains unfinished, but it has not been abandoned. The paid assignment is now a real commitment with a clear scope, and Meera knows what she has chosen to pause.
+
+**Continuity and outcome:** Meera accepts the narrowed paid assignment with a defined availability window and bounded revisions. The original full-week request is not accepted. Candy's response changes only the conversational emphasis; Meera owns the negotiation and the final decision. C4-20 shows the work being completed and the boundary being used.
+
 
 ## C4-13 — The school activity
 
