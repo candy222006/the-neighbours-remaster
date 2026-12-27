@@ -32,7 +32,17 @@ export const SKILL_DEFINITIONS = [
   { id: 'organisation', label: 'Organisation', attribute: 'discipline' },
   { id: 'social-confidence', label: 'Social confidence', attribute: 'confidence' },
   { id: 'self-care', label: 'Self-care', attribute: 'discipline' },
-  { id: 'crafting', label: 'Crafting', attribute: 'creativity' }
+  { id: 'crafting', label: 'Crafting', attribute: 'creativity' },
+  { id: 'public-speaking', label: 'Public speaking', attribute: 'charisma' },
+  { id: 'teamwork', label: 'Teamwork', attribute: 'empathy' },
+  { id: 'leadership', label: 'Leadership', attribute: 'confidence' },
+  { id: 'research', label: 'Research', attribute: 'intelligence' },
+  { id: 'digital-literacy', label: 'Digital literacy', attribute: 'intelligence' },
+  { id: 'baking', label: 'Baking', attribute: 'creativity' },
+  { id: 'art-design', label: 'Art & design', attribute: 'creativity' },
+  { id: 'language', label: 'Language', attribute: 'intelligence' },
+  { id: 'cleaning', label: 'Cleaning', attribute: 'discipline' },
+  { id: 'pet-care', label: 'Pet care', attribute: 'empathy' }
 ] as const;
 
 export const NEED_DEFINITIONS = [
@@ -232,12 +242,17 @@ const ACTIVITY_REWARDS: Record<string, ActivityReward[]> = {
   'visit-clothing-store': [{ skill: 'financial-literacy', xp: 1 }],
   'ananya-garden': [{ skill: 'gardening', xp: 5 }, { skill: 'empathy', xp: 2 }],
   'ananya-lane-cleanup': [{ skill: 'household', xp: 5 }, { skill: 'fitness', xp: 4 }, { skill: 'listening', xp: 2 }],
+  'freshen-up': [{ skill: 'self-care', xp: 5, needs: { hygiene: 35, stress: -2 } }],
+  'sort-project-files': [{ skill: 'organisation', xp: 8 }, { skill: 'time-management', xp: 4 }, { skill: 'digital-literacy', xp: 4 }],
+  'neighbourhood-map-notes': [{ skill: 'writing', xp: 8 }, { skill: 'observation', xp: 4 }, { skill: 'organisation', xp: 2 }],
+  'photography-reference': [{ skill: 'photography', xp: 10 }, { skill: 'observation', xp: 4 }]
+
   'home-rest': [{ skill: 'self-care', xp: 6, needs: { energy: 22, sleep: 18, stress: -12 } }],
   'home-listen': [{ skill: 'self-care', xp: 2, needs: { fun: 12, stress: -6 } }],
   'home-sit': [{ skill: 'self-care', xp: 2, needs: { stress: -8, energy: 3 } }],
-  'sort-project-files': [{ skill: 'organisation', xp: 8 }, { skill: 'time-management', xp: 4 }, { skill: 'technology', xp: 2 }],
+  'sort-project-files': [{ skill: 'organisation', xp: 8 }, { skill: 'time-management', xp: 4 }, { skill: 'digital-literacy', xp: 4 }],
   'neighbourhood-map-notes': [{ skill: 'writing', xp: 8 }, { skill: 'observation', xp: 4 }, { skill: 'organisation', xp: 2 }],
-  'photography-reference': [{ skill: 'photography', xp: 10 }, { skill: 'observation', xp: 4 }] 
+  'photography-reference': [{ skill: 'photography', xp: 10 }, { skill: 'observation', xp: 4 }]
 };
 
 export function completeCharacterActivity(
