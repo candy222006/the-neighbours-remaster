@@ -1983,9 +1983,15 @@ I ask whether the rehearsal went badly.
 
 **TARA:** No. It went fine. That's why it was annoying. It was almost right, which means you can spend ages changing tiny things that nobody else notices.
 
-She says one part of the arrangement keeps pulling her attention. When she plays it alone, the transition feels smooth. When the group comes in, she has to choose between holding her part steady and listening for the others. She has recorded a few versions on her phone, but the more she compares them alone, the harder it becomes to tell which one works.
+She says one part of the arrangement keeps pulling her attention. When she plays it alone, the transition feels smooth. When the group comes in, she has to choose between holding her part steady and listening for the others. She remembers the two short versions she recorded earlier in the week.
 
-**TARA:** I can keep adjusting it forever if I don't stop myself.
+If Candy encouraged her to send one excerpt in C2-48, she says the replies were useful but incomplete: one person preferred the longer pause, another wanted to hear the shorter version with everyone playing. She has brought both to rehearsal rather than treating either message as a decision.
+
+If Candy suggested waiting until rehearsal in C2-48, she says she kept both versions in the folder and brought them to the group. She is glad she did not ask everyone to judge them separately over messages.
+
+If Candy encouraged her to stop revising or simply talk in C2-48, she says she left the recordings alone for a few days. Hearing the section with the group made the difference easier to understand than another private listen.
+
+**TARA:** I can keep adjusting it forever if I don't stop myself. But I don't have to decide alone, either.
 
 She is not asking me to judge the music. She is trying to decide when another revision is useful and when she is simply repeating the same question.
 
@@ -2007,21 +2013,18 @@ Tara takes her phone from her bag. She has a short recording from rehearsal, onl
 
 **TARA:** I kept changing this transition after everyone left. It sounded fine when I played it alone, but I couldn't tell whether it worked with the rest.
 
-She says the group has a version everyone understands now. It is not perfect, but if she keeps sending a new version every day, nobody will know which one they are meant to rehearse. She is deciding whether to leave it alone until they can hear it together.
+She says the group has a version everyone understands now. It is not perfect, but they have stopped treating every private recording as a new candidate. The question is whether the transition gives everyone enough room when they play it together.
 
-**CHOICE — What would you suggest about the recording?**
+**CHOICE — What would you suggest about the next rehearsal?**
 
-- **Tell her to keep the current version until the group hears it together.**  
-  Tara agrees. One shared reference is better than several private revisions. She saves the recording with a clear date and closes the file.
-
+- **Keep the current shared version for one more full run.**  
+  Tara agrees. They can listen for the same transition in context before changing it again. She will write down what the group notices rather than changing the recording after every run.
+- **Ask the group to compare the two versions once, then choose one to practise.**  
+  Tara says that could work if they agree to make the comparison during rehearsal and not turn it into another week of messages. She will bring both excerpts and let the group hear them in sequence.
 - **Ask whether she still likes the transition.**  
-  She listens once more. **TARA:** Yes. I just don't know if it's the best version yet. That can wait until we hear it in context.
-
-- **Suggest sending both versions with a short explanation.**  
-  Tara considers it, then decides not to create another round of messages. The group can compare them during rehearsal, when everyone can hear the sequence. She does not want to make the others choose between recordings without the rest of the arrangement.
-
+  She listens once more. **TARA:** I like the idea. I'm still learning whether the timing works for everybody. Those aren't quite the same question.
 - **Say it may be time to stop for today.**  
-  She smiles. **TARA:** You sound like someone who has heard me play the same eight seconds too many times. She closes the recording.
+  She smiles. **TARA:** You sound like someone who has heard me play the same eight seconds too many times. She closes the recording and says she will leave it until the next group session.
 
 She adjusts the strap on her bag and stands.
 
