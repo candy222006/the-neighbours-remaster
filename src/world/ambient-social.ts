@@ -43,8 +43,8 @@ const GRANDPARENTS_EVENING = [
 
 const SQUARE_GROUP_EXCHANGES = [
   'Ananya: “If the bench stays here, people can still pass without stepping onto the grass.”\nMeera: “The light is better from this side. You can see the whole path.”\nDevika: “And have the people who use the path actually agreed to this version?”',
-  'Meera: “I caught the shadow of the rain tree across the noticeboard.”\nAnanya: “That would make a lovely picture, but the date still needs to be readable.”\nDevika: “Good. We have managed to discuss a noticeboard without creating a committee.”',
-  'Ananya: “The first layout looked neat until people started walking through it.”\nMeera: “That is usually when a place tells you what it needs.”\nDevika: “As long as nobody decides on behalf of the people who use it.”'
+  'Meera: “The coffee at Corner Café was stronger today.”\nAnanya: “You say that every time you order filter coffee.”\nDevika: “Maybe it is stronger. You both review coffee more seriously than the square.”',
+  'Devika: “Did either of you catch the last over?”\nAnanya: “Only the noise from the houses. I knew something happened.”\nMeera: “I got the best photo of the whole lane cheering at once.”'
 ] as const;
 
 const YOUTH_GROUP_EXCHANGES = [
@@ -202,9 +202,9 @@ export function resolveAmbientSocialConversation(
       'A conversation at the square',
       'Ananya, Meera and Devika are talking near the edge of the square. They leave a little space as you approach, but the conversation was already going before you arrived.',
       [
-        { label: 'Ask Meera what caught her eye today.', response: 'Meera points to the shifting shadow across the noticeboard. Ananya immediately starts explaining how the board could be easier to read. Devika reminds both of them that the people using it should get a say.' },
-        { label: 'Ask Ananya how she decides whether a layout works.', response: 'Ananya says she watches how people move through a place before deciding where anything belongs. Meera agrees that the best details are often the ones nobody notices until they are missing.' },
-        { label: 'Ask Devika whether the volunteer rota is settled.', response: 'Devika says it is settled for now, not forever. “If it stops working for the people doing it, we change it.” Ananya says that sounds like a design principle too.' }
+        { label: 'Ask Meera about the photo she took of the lane.', response: 'Meera shows you the frame. Ananya spots a detail in the background, and Devika says the cheering was louder than the match commentary.' },
+        { label: 'Ask Ananya whether the café coffee was worth the walk.', response: 'Ananya says it was, although Meera insists the cup she got was stronger. Devika declares that neither of them is qualified to review coffee before lunch.' },
+        { label: 'Ask Devika whether she watched the match.', response: 'Devika says she caught the last over at a neighbour’s place. Ananya admits she only followed the score through the shouting, while Meera is still pleased with her photograph.' }
       ]
     );
   }
