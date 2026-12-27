@@ -3357,7 +3357,7 @@ She asks what I would choose if I were buying something for the walk home.
 - **Say you are only looking.**  
   Kavya nods and returns to her pad. She does not turn browsing into a failed sale.
 
-If I ask about the second batch, she says she is leaning towards making a smaller one. The people who asked for more may return, and the afternoon has enough time left for a short bake. She will not make the full morning quantity.
+Kavya looks at the notes on her pad again. She has decided to make a smaller second batch, not the full morning quantity. The people who asked for more may return, and the afternoon has enough time left for a short bake. A smaller batch gives her room to meet that demand without preparing more than she can sell fresh.
 
 **KAVYA:** A smaller batch gives me room to be wrong without throwing away half the work.
 
@@ -3373,7 +3373,7 @@ She looks through the front window at the lane.
 
 **KAVYA:** The bakery is part of the neighbourhood, but it doesn't have to be everybody's favourite place. It just has to be a good place to stop when someone wants it.
 
-She decides to prepare a smaller second batch. She writes the quantity on the pad and puts the tray away from the front display so she can clear the counter. The decision is hers; my purchase has not determined it.
+She writes the smaller quantity on the pad and puts the tray away from the front display so she can clear the counter. The decision is hers; my purchase has not determined it.
 
 Before I leave, she asks whether the buns are for me or for the house. If I say they are for the house, she wraps them separately so they do not get crushed. If I say they are for me, she hands over the small paper bag and reminds me that the filling is still warm.
 
