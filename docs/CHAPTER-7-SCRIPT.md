@@ -47,8 +47,8 @@ The emotional movement is **recognition → change without loss → choice → s
 # ACT I — A ROUTINE IS NOT A PROMISE
 
 ## C7-01 — February looks ordinary
-**Window:** Week One, early February.  
-**Location:** Grandparents' home, morning.  
+**Window:** Monday morning, 1 February 2027; main story anchor.  
+**Location:** Grandparents' home.  
 **Cast:** Ajja, Ajji, Candy.
 
 The first morning of the chapter is not marked by a special event. Ajja is reading the paper. Ajji is checking the plants. Candy notices that the calendar has fewer notes than it did in December.
@@ -149,8 +149,8 @@ Candy can ask whether she will show the prints to anyone, whether she wants to r
 She puts the sleeve away and returns to the work she had been doing before Candy arrived. The photographs remain part of her life without becoming another assignment.
 
 ## C7-04 — Devika's other interest
-**Window:** Week Two or Three, optional.  
-**Location:** Devika's home or balcony.  
+**Window:** Thursday evening, 11 February 2027; optional.  
+**Location:** Devika's home.  
 **Cast:** Devika; Candy.
 
 Devika has been spending some time on an interest unrelated to her work. It may be reading, a class, a small personal project or another established hobby if one has been introduced. Do not invent a specific recurring activity until the character bible establishes it.
@@ -212,7 +212,7 @@ She writes one small test beside each idea. The test is something she can do her
 She saves the notes and closes the brief. The next project has begun, but it remains hers to shape.
 
 ## C7-06 — Kabir has moved on
-**Window:** Week Three, optional.  
+**Window:** Saturday afternoon, 20 February 2027; optional.  
 **Location:** Shetty home.  
 **Cast:** Kabir; Candy.
 
@@ -387,7 +387,7 @@ Candy can ask whether Kiran finds it difficult to stop thinking about work, ask 
 He glances at his phone once, sees that nothing needs an immediate reply and puts it away. The work remains his responsibility, but it does not get the whole evening.
 
 ## C7-11 — Sandeep and the practical answer
-**Window:** Week Five or Six, optional.  
+**Window:** Week Five or Six, optional; use Sandeep's established Nayak-home availability.  
 **Location:** Nayak home.  
 **Cast:** Sandeep; Candy.
 
@@ -445,7 +445,7 @@ If Candy makes another plan, both grandparents accept it. Ajja says he will be b
 When Ajja returns, he and Ajji exchange a few ordinary remarks about the day. They have not been apart for long, but neither needs to account for the time. The household is close enough to allow separate afternoons.
 
 ## C7-13 — A message from home
-**Window:** Week Six or Seven, optional.  
+**Window:** Week Six or Seven, optional; use an established family-call window.  
 **Location:** Candy's room.  
 **Cast:** Lakshmi or Nandini by phone; Candy.
 
