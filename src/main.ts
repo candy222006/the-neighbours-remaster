@@ -3717,7 +3717,10 @@ function render(): void {
   updatePhoneBadge();
 }
 function begin(resume: boolean): void {
-  if (!resume) state = freshState();
+  if (!resume) {
+    state = freshState();
+    activeNeighbourVisit = null;
+  }
   $('#title-screen').hidden = true;
   if (state.mode === 'free-roam') {
     showDailyLife();
