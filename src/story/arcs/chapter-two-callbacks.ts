@@ -76,13 +76,23 @@ export function getChapterTwoCallbackEvent(
         : has(flags, 'c2-meera-light-order')
           ? 'She has grouped the frames by changing light rather than by location.'
           : 'She has chosen the order herself after laying the prints out several different ways.';
+    const boundaryWasCrossed = has(flags, 'meera-arc-crossed-boundary') || has(flags, 'meera-arc-pressed-candid');
+    const boundaryWasRepaired = has(flags, 'meera-arc-apologised') ||
+      has(flags, 'meera-arc-accepted-boundary') ||
+      has(flags, 'meera-arc-supported-boundary') ||
+      has(flags, 'meera-arc-creative-alternative');
+    const boundary = boundaryWasCrossed && !boundaryWasRepaired
+      ? 'She keeps the prints angled towards herself; she is willing to talk about the sequence, but not to have me handle them.'
+      : boundaryWasRepaired
+        ? 'The earlier disagreement has not vanished, but she lets me look through the prints again and keeps the conversation focused on the work.'
+        : 'She has left the prints within view, though she is still deciding which one should lead.';
     return callback(
       'c2-13-meera',
       'meera',
       'Meera',
       'A sequence she chose herself',
       locationId,
-      'Meera has a few small prints arranged beside her camera. ' + consent + ' ' + sequence +
+      'Meera has a few small prints arranged beside her camera. ' + consent + ' ' + sequence + ' ' + boundary +
         ' She moves one print back by a few millimetres. “I think the order is close. I still want to test it with someone who has not seen the brief.”',
       'Tell her the sequence feels clear without explaining every frame.',
       '“That is what I want. The pictures should give people somewhere to look, not tell them what they have to feel.”'
