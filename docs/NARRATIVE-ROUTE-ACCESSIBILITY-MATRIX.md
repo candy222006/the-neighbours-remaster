@@ -17,6 +17,8 @@
 
 **Current state:** 264 runtime beats. Monday–Sunday crosswalks cover all current scene keys. The structural graph audit records 23,654 all-branch words, a 5,415-word shortest declared path and a 12,923-word longest declared path. The longest path is a theoretical upper bound because positive flag eligibility is not simulated. These are not playtime figures.
 
+**Choice cadence target:** four major story-choice moments for the consolidated chapter: the Friday/Saturday decision about joining the neighbourhood gathering; the Saturday resident-led contribution; the Sunday family/solo/home route; and the Sunday closing reflection. The optional lane WhatsApp invitation remains an explicit social opt-in, not a story gate. Ordinary dialogue topics and routine follow-up questions should flow naturally. The current Chapter One runtime still contains more choice arrays than this editorial target, including optional dialogue and activity routing; the target is not yet implemented. Everyday activity decisions (walks, errands, time at home) remain valid life-simulation agency and are not counted as major story choices.
+
 **Mainline knowledge:**
 - Candy arrives at the grandparents' home and learns the immediate household rhythm.
 - The first meetings with Ananya, Meera and Devika establish who they are and what Candy knows about them.
@@ -171,7 +173,7 @@ Choose a small number of distinct closing scenes. Avoid repeating the same emoti
 
 The previous stateful route totals of **32,471 / 39,979 words** are superseded by subsequent screenplay promotions and revisions and must not be used as current duration estimates. Chapter Two's earlier 1,446-word route subtotal is also stale. The current Chapter Three all-branch scene-body count is listed below, but a fresh consolidated path audit is still required for the full campaign. Chapters Three–Seven currently contribute the following rough designated-mainline document counts:
 
-- Chapter Three: 12,542 words across 16 designated main-story scene sections in the current screenplay, including stage directions and mutually exclusive choice branches. This is an all-branch document count, not a shortest-path route count or verified playtime.
+- Chapter Three: 12,495 words across 16 designated main-story scene sections in the current screenplay, including stage directions and mutually exclusive choice branches. This is an all-branch document count, not a shortest-path route count or verified playtime.
 - Chapter Four: 5,605 words / 13 main-story anchors.
 - Chapter Five: 3,710 words / 8 main-story anchors.
 - Chapter Six: 4,403 words / 11 main-story anchors.
