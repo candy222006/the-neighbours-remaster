@@ -879,3 +879,13 @@ The Phase 1 audit found that the canonical six-principal-house directory already
 - Latest #267 exact head: 14dcba1d5e4d09a8fb97ace13957fe97aaf9fa7f; 67 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
 - This is an authored regression test only. It has not been executed. No exact-head CI, local build, manual playthrough, Android-device test or merge is claimed.
 - Overall roadmap estimate remains approximately 16%; this test addition does not change phase acceptance or verified completion.
+
+
+### Phase 1 resident-directory to schedule parity — 28 Dec 2026
+
+Extended the six-home registry regression check to compare each neighbour home's canonical resident IDs against the runtime `NEIGHBOUR_HOME_LOCATIONS` schedule mapping. This catches a subtle cross-registry drift where the home directory and visit-availability system could disagree about who belongs to a household even though both registries are individually valid.
+
+- Regression commits: `14dcba1d5e4d09a8fb97ace13957fe97aaf9fa7f` (six-home directory validation) and `ac29e87cbc08917f03df086fa6e91e3afbda75f3` (resident schedule parity assertion).
+- Latest #267 exact head: `ac29e87cbc08917f03df086fa6e91e3afbda75f3`; 69 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
+- Test is authored but not executed. No exact-head CI, local build, manual playthrough, Android-device test or merge is claimed.
+- Overall roadmap estimate remains approximately 16%; this is additional acceptance coverage, not a completed Phase 1 milestone.
