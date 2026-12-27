@@ -3018,20 +3018,18 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   if (!home || !room || !hotspot) return;
   const homeLocation = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id);
   const residents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : [];
-  const missingRequiredResidents = getMissingNeighbourHomeActionResidents(hotspot, action, residents.map(resident => resident.id));
-  if (missingRequiredResidents.length > 0) {
-    toast('The household member needed for this interaction is not around just now. You can try again when they are home.');
-    return;
-  }
-  if (neighbourHomeActionRequiresResident(action) && residents.length === 0) {
-    toast('Nobody is around to answer or talk just now. You can look around or come back at another time.');
-    return;
-  }
   const actionFlag = ['neighbour-home-action', state.world.dayIndex, home.id, room.id, hotspot.id, action].join(':');
   if (state.flags.includes(actionFlag)) { toast('You have already done that today.'); return; }
-  const result = applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action);
+  const result = applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action, residents.map(resident => resident.id));
   if (!result.ok) {
-    toast(result.reason === 'already-done' ? 'You have already spent time on that here.' : 'That action is not available here.');
+    const message = result.reason === 'already-done'
+      ? 'You have already spent time on that here.'
+      : result.reason === 'resident-unavailable'
+        ? 'Nobody is around to answer or talk just now. You can look around or come back at another time.'
+        : result.reason === 'required-resident-unavailable'
+          ? 'The household member needed for this interaction is not around just now. You can try again when they are home.'
+          : 'That action is not available here.';
+    toast(message);
     return;
   }
   activeNeighbourVisit = result.state;
