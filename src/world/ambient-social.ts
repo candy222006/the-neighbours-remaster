@@ -72,30 +72,30 @@ export const AMBIENT_SOCIAL_LOCATIONS: readonly LocationId[] = ['market', 'home'
 
 const SOCIAL_MEMORY_CALLBACKS: Record<string, Record<string, string>> = {
   'market-regulars': {
-    'market-ramesh-leela:topic-0': 'Leela: “The early delivery helped again.”\\nRamesh: “You are going to make me responsible for the weather next.”',
-    'market-ramesh-leela:topic-1': 'Ramesh: “The curry leaves sold quickly after you moved the basket.”\\nLeela: “I told you people notice the fresh ones.”',
-    'market-ramesh-leela:topic-2': 'Leela: “The greens were sorted before the first rush today.”\\nRamesh: “I am trying not to let the tomatoes fall behind.”',
-    'market-ramesh-leela:topic-3': 'Ramesh: “Everyone came early again to beat the heat.”\\nLeela: “Including you. You were here before me.”'
+    'market-ramesh-leela:topic-0': 'Leela: “The early delivery helped again.”\nRamesh: “You are going to make me responsible for the weather next.”',
+    'market-ramesh-leela:topic-1': 'Ramesh: “The curry leaves sold quickly after you moved the basket.”\nLeela: “I told you people notice the fresh ones.”',
+    'market-ramesh-leela:topic-2': 'Leela: “The greens were sorted before the first rush today.”\nRamesh: “I am trying not to let the tomatoes fall behind.”',
+    'market-ramesh-leela:topic-3': 'Ramesh: “Everyone came early again to beat the heat.”\nLeela: “Including you. You were here before me.”'
   },
   grandparents: {
-    'grandparents-morning:topic-0': 'Ajji: “The shelter roof held through the rain.”\\nAjja: “I said the repair would hold.”',
-    'grandparents-morning:topic-1': 'Ajji: “You checked the score before breakfast again.”\\nAjja: “I was only confirming what we discussed.”',
-    'grandparents-morning:topic-2': 'Ajja: “The clouds did clear for a while.”\\nAjji: “And then it rained, just as I said.”',
-    'grandparents-morning:topic-3': 'Ajji: “The radio sounds better from your chair now.”\\nAjja: “Because I moved the newspaper.”',
-    'grandparents-evening:topic-0': 'Ajji: “You still remember that film differently.”\\nAjja: “I still maintain I am right.”',
-    'grandparents-evening:topic-1': 'Ajja: “There are still tomatoes left from the market.”\\nAjji: “Then you know what is for dinner.”',
-    'grandparents-evening:topic-2': 'Ajji: “You read the bus notice twice again, did you?”\\nAjja: “I wanted to be certain.”',
-    'grandparents-evening:topic-3': 'Ajja: “That song has been in my head all day.”\\nAjji: “It has been in your head for forty years.”'
+    'grandparents-morning:topic-0': 'Ajji: “The shelter roof held through the rain.”\nAjja: “I said the repair would hold.”',
+    'grandparents-morning:topic-1': 'Ajji: “You checked the score before breakfast again.”\nAjja: “I was only confirming what we discussed.”',
+    'grandparents-morning:topic-2': 'Ajja: “The clouds did clear for a while.”\nAjji: “And then it rained, just as I said.”',
+    'grandparents-morning:topic-3': 'Ajji: “The radio sounds better from your chair now.”\nAjja: “Because I moved the newspaper.”',
+    'grandparents-evening:topic-0': 'Ajji: “You still remember that film differently.”\nAjja: “I still maintain I am right.”',
+    'grandparents-evening:topic-1': 'Ajja: “There are still tomatoes left from the market.”\nAjji: “Then you know what is for dinner.”',
+    'grandparents-evening:topic-2': 'Ajji: “You read the bus notice twice again, did you?”\nAjja: “I wanted to be certain.”',
+    'grandparents-evening:topic-3': 'Ajja: “That song has been in my head all day.”\nAjji: “It has been in your head for forty years.”'
   },
   'square-friends': {
-    'square-meera-devika-ananya:topic-0': 'Devika: “The path stayed clear after we moved the bench.”\\nAnanya: “A little space makes more difference than people expect.”\\nMeera: “And nobody had to move it twice.”',
-    'square-meera-devika-ananya:topic-1': 'Meera: “I still think that coffee was stronger.”\\nAnanya: “You say that every time.”\\nDevika: “At least your review is consistent.”',
-    'square-meera-devika-ananya:topic-2': 'Meera: “I kept that photograph of everyone cheering.”\\nAnanya: “You caught the whole lane at once.”\\nDevika: “A rare moment of unanimous agreement.”'
+    'square-meera-devika-ananya:topic-0': 'Devika: “The path stayed clear after we moved the bench.”\nAnanya: “A little space makes more difference than people expect.”\nMeera: “And nobody had to move it twice.”',
+    'square-meera-devika-ananya:topic-1': 'Meera: “I still think that coffee was stronger.”\nAnanya: “You say that every time.”\nDevika: “At least your review is consistent.”',
+    'square-meera-devika-ananya:topic-2': 'Meera: “I kept that photograph of everyone cheering.”\nAnanya: “You caught the whole lane at once.”\nDevika: “A rare moment of unanimous agreement.”'
   },
   'youth-friends': {
-    'cafe-tara-isha-rohan:topic-0': 'Isha: “At least the rules are written down now.”\\nRohan: “I said I would.”\\nTara: “You left out the part where you lose.”',
-    'cafe-tara-isha-rohan:topic-1': 'Tara: “I tried the title spacing you suggested.”\\nIsha: “And there is room for the music credit this time.”\\nRohan: “I am still waiting for my review of the poster.”',
-    'cafe-tara-isha-rohan:topic-2': 'Isha: “I brought snacks. I remembered the important rule.”\\nRohan: “That was never an official rule.”\\nTara: “It is now.”'
+    'cafe-tara-isha-rohan:topic-0': 'Isha: “At least the rules are written down now.”\nRohan: “I said I would.”\nTara: “You left out the part where you lose.”',
+    'cafe-tara-isha-rohan:topic-1': 'Tara: “I tried the title spacing you suggested.”\nIsha: “And there is room for the music credit this time.”\nRohan: “I am still waiting for my review of the poster.”',
+    'cafe-tara-isha-rohan:topic-2': 'Isha: “I brought snacks. I remembered the important rule.”\nRohan: “That was never an official rule.”\nTara: “It is now.”'
   }
 };
 
@@ -145,7 +145,7 @@ function conversation(
     locationId,
     participantIds,
     visibility: 'public',
-    text: callback ? callback + '\\n' + text : text,
+    text: callback ? callback + '\n' + text : text,
     joinEvent: makeJoinEvent(id, joinTitle, joinText, joinChoices)
   };
 }
