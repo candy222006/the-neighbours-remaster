@@ -660,7 +660,7 @@ Before changing home code, current-main source and canon were checked:
 
 - Created draft PR #267: https://github.com/candy222006/the-neighbours-remaster/pull/267.
 - Branch: `mira/phase1-shared-room-navigation-after-expanded-home`; exact head `44823a9d1feba6c87753354ab89a8c4d96f61439`.
-- Base is PR #256's exact branch/head `feature/expanded-grandparents-home` / `9ab6ca07ba774ccc8e5322bcb10d7d56503d7adc`. The new PR is currently nine commits ahead, zero behind its base, and GitHub reports it mergeable. It is intentionally stacked and must not be merged before #256 is approved/integrated.
+- Base is PR #256's exact branch/head `feature/expanded-grandparents-home` / `9ab6ca07ba774ccc8e5322bcb10d7d56503d7adc`. The new PR is currently ten commits ahead, zero behind its base, and GitHub reports it mergeable. It is intentionally stacked and must not be merged before #256 is approved/integrated.
 - Ported #227's shared navigation resolver, neighbour-home movement delegation and explorer wiring onto the expanded seven-room foundation. Existing room definitions and the five neighbour-home content blueprints remain the source of truth; the resolver derives direct exits and checks existing invitation/family-only access rules.
 - Updated the living-room exit expectation to include the entrance. Added explicit navigation coverage for kitchen→dining-room and veranda→garden, and confirmed the graph validator checks reciprocal links and reachability across the full registry.
 - Updated the neighbour-home visit test harness to load the shared resolver and grandparents' room registry without replacing the existing visit/access lifecycle.
@@ -681,6 +681,6 @@ Review of the first #267 draft caught a real integration issue before review: th
 
 A further source audit found that the shared neighbour-home action fallback constructed gerunds by appending `ing` to the action ID. This produced the misspelling “siting” for `sit` and generic feedback that ignored the selected hotspot. Corrected on PR #267: sit now produces natural “settle in” feedback; help and play receive explicit action-specific fallback wording tied to the selected hotspot. Authored hotspot responses still take precedence, and the existing time-cost rule remains unchanged (talk/sit/help/play advance one period; look/browse do not).
 
-- Added a regression assertion in `tests/story.test.mjs` for the natural sit/help/play fallback wording and removal of the broken suffix construction.
-- Updated PR #267 exact head: `48114fbd7aa2cb5bdd2d64bc12229767b3dfad60`.
+- Added regression assertions in `tests/story.test.mjs` for natural sit/help/play fallback wording, removal of the broken suffix construction, and the exact one-period time-cost rule (talk/sit/help/play only).
+- Updated PR #267 exact head: `0fe232354e1dcf08406ccebad89edcc4406f5aa9`.
 - PR remains mergeable and stacked on #256. No workflow run is available for its non-main base. No automated test execution, combined build, manual playthrough or Android-device test is claimed.
