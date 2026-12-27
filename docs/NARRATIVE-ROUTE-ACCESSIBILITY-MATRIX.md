@@ -161,11 +161,11 @@ Keep one progression from two memories to a shared decision, the outing itself a
 ### Consolidation and pacing
 Choose a small number of distinct closing scenes. Avoid repeating the same emotional function through several versions of a quiet afternoon, a declined invitation or a conversation that does not need a conclusion. The mainline candidate `C7-M01` can expand C7-18 if useful; it should not create another mandatory finale.
 
-## Current mandatory-route estimate — 27 December 2026
+## Current mandatory-route estimate — corrected scene-boundary pass
 
-The first-pass master-script scene-body estimate is approximately **14,784 words** using Chapter One's shortest declared path, or **22,292 words** using its longest declared path. Chapter Two contributes approximately 1,631 words from C2-01, C2-12 and C2-14; its other character arcs and C2-13 callbacks are optional. Chapters Three–Seven contribute approximately 7,738 words from their currently designated main-story scenes. These figures include stage directions and all choice branches inside mandatory scenes, so they overstate what one player can read on a single route.
+A stateful scene-body count gives approximately **12,530 words** using Chapter One's shortest declared path, or **20,038 words** using its longest declared path. Chapter Two contributes approximately 1,446 words from C2-01, C2-12 and C2-14; C2-02–C2-11 and C2-13 are optional arcs/callbacks. Chapters Three–Seven contribute approximately 5,669 words from their currently designated main-story scenes. These figures include stage directions and all choice branches inside mandatory scenes, so they overstate what one player can read on a single route.
 
-At 240 words per minute, this is roughly 62–93 minutes of scene-body text, not eight hours. The 116,944-word aggregate draft benchmark is met, but the normal-route target remains far from met. A route-length plan must promote or create meaningful central progression across Chapters Two–Seven while keeping optional discoveries optional and avoiding repetitive padding. Exact route word counts remain provisional until the scenes have runtime schedules and branch eligibility.
+At 240 words per minute, this is roughly 52–84 minutes of scene-body text, not eight hours. The aggregate first-draft benchmark is met at approximately **118,261 story-body words**, but the normal-route target remains far from met. A route-length plan must promote or create meaningful central progression across Chapters Two–Seven while keeping optional discoveries optional and avoiding repetitive padding. Exact route word counts remain provisional until scenes have runtime schedules and branch eligibility.
 
 ## Cross-chapter acceptance gates
 
