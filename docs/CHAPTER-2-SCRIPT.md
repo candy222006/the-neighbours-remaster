@@ -2640,7 +2640,7 @@ She closes the folder. She has not finished the essay or chosen a title. The tri
 
 Before she puts the folder away, she opens a blank caption field and types a first line: *A temporary arrangement at the square, photographed before the trial review.*
 
-She reads it and asks whether it sounds as though the trial is already finished. Candy can say that it sounds like a record of the current layout, that the phrase "before the trial review" could confuse someone who does not know the dates, or that the caption should name the time of day.
+I suggest naming the date and saying that the photographs show the temporary layout before the review. That makes the timing clearer without claiming the trial has been completed.
 
 Meera changes the sentence to include the date and the two sides from which she photographed the layout. She avoids words like *successful*, *improved* or *welcomed*. Those words would describe people's reactions, not the physical scene in the frame.
 
@@ -2654,7 +2654,11 @@ If Candy has not seen C2-49, Meera does not imply that he knows about the exchan
 
 She considers whether to include both empty-space photographs. One shows the bench and the route clearly. The other shows the tree and the shade. They are not duplicates, but they may be more useful as two separate records than as a single sequence.
 
-She asks Candy which one he would keep if she could use only one. The answer is not treated as a vote on the whole essay. If he chooses the bench image, she says it makes the route easier to understand. If he chooses the tree image, she says it shows why the shaded seat matters. If he says both are useful, she agrees that the pair tells a more complete story, but she will keep the selection small.
+I look at the two empty-space photographs again. The bench image explains the route; the tree image shows why the shaded seat matters.
+
+**CANDY:** They answer different questions. I wouldn't treat one as a replacement for the other.
+
+Meera agrees. She keeps both in the working selection for now and will decide the final sequence when she sees how they sit together on the page.
 
 She writes a note beside the two prints: *These images document the temporary layout at one time. They do not show attendance, consent or resident approval.* The sentence is not intended for a public caption. It is a reminder to herself when she edits the series later.
 
@@ -2664,7 +2668,7 @@ She puts the unconsented image in the private sleeve and the two empty-space ima
 
 
 
-Candy can ask whether she is disappointed about the unused print. Meera says a little. She liked the composition, and she would have liked to use it. But she is happier knowing that the decision is hers to make without asking someone else to carry the discomfort.
+I ask whether she is disappointed about the unused print. She says a little. She liked the composition and would have liked to use it, but she is happier knowing that the decision is hers to make without asking someone else to carry the discomfort.
 
 **Continuity:** The third print remains private unless a later explicit consent scene changes that status. No blanket consent, public opinion or resident approval flag is created. The two empty-space photographs may be used as records of the temporary layout, not as proof of how people felt.
 
@@ -2769,16 +2773,11 @@ She says the third box may be the most difficult. Designers are often asked to m
 
 She asks Candy to look at the three boxes and tell her which one he notices first. The answer changes depending on where the sheet is placed. When the heading is at the top, the first box is obvious. When the page is held at an angle, the second box draws attention. The third is easy to miss because it contains less text.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I ask what she would want a passer-by to notice first. Isha says the temporary status and the walking route need to be clear before anything decorative. If the contact method is still undecided, the page should show that honestly rather than filling the space with a guess.
 
-- **Make the temporary status the first thing people see.**  
-  Isha agrees. If someone reads only the heading, they should not mistake the trial for a permanent decision.
-- **Make the walking route easiest to understand.**  
-  She says the route needs a simple visual cue, but the text must still explain what the cue means. A line without context could be mistaken for a boundary that prevents people from stopping.
-- **Make the unresolved questions visible.**  
-  Isha says that may make the page look less finished, but it would be more honest. She writes a note to leave space for information that has not been agreed.
-- **Ask what a person who missed the discussion would need to know.**  
-  Isha says that is probably the best test. A notice should not require the reader to have been in the room when the idea was discussed.
+**CANDY:** Someone who missed the discussion should be able to understand what is being tried and what hasn't been decided.
+
+**ISHA:** That's probably the best test. A notice shouldn't require someone to have been in the room.
 
 She moves the boxes around. The page becomes less symmetrical, but the order makes more sense. She has not added colour or illustrations. She wants the structure to work before she makes it attractive.
 
@@ -2786,11 +2785,7 @@ She moves the boxes around. The page becomes less symmetrical, but the order mak
 
 She says she may offer to help with the trial notice if the residents want her to. She will not assume the job belongs to her because she has an interest in design. The content must come from the people making the decision; she can help them present it clearly.
 
-Candy can ask whether she enjoys this kind of work, whether she worries about making a mistake, or whether she wants to keep the page as a practice exercise.
-
-- If he asks whether she enjoys it, she says she likes making information easier to approach, especially when people have different amounts of time to read.
-- If he asks whether she worries about mistakes, she says she does. That is why she prefers testing a page with someone who has not seen the draft.
-- If he asks whether she will keep it as practice, she says she might. She can use the same questions on another project even if the residents do not ask her to make the notice.
+I ask whether she enjoys this kind of work. She says she likes making information easier to approach, but she worries about mistakes. That is why she prefers testing a page with someone who has not seen the draft. She may keep this sheet as practice even if the residents never ask her to make the notice.
 
 She places the sheet on the wall at eye level, then steps back towards the doorway. From the table, the three boxes look balanced. From the doorway, the heading is easy to see but the third box is almost invisible.
 
@@ -2798,11 +2793,7 @@ She places the sheet on the wall at eye level, then steps back towards the doorw
 
 She moves the third box higher and shortens the first heading. The page becomes less symmetrical, but the important information is easier to find. She asks Candy to look at it again without telling him what she changed.
 
-He can point to the first thing he noticed, ask what the page is meant to help someone do, or say that the page still needs the actual words before it can be tested properly. Isha agrees with the last point. A layout can only be tested against content that exists.
-
-She says she used to spend too much time choosing a colour before she knew whether the information itself was in the right order. A page could look finished and still make the reader search for the one thing they needed.
-
-**ISHA:** I like the visual part. I just don't want to use it to distract from a missing answer.
+I tell her the heading is easy to see, but the third box is still hard to notice from the doorway. Isha moves it higher and shortens the first heading. The page becomes less symmetrical, but the important information is easier to find.
 
 She writes a small reminder at the bottom of the page: *Test with someone who has not seen the draft.* She says she would rather hear that a page is confusing while it is still easy to change than after someone has printed twenty copies.
 
