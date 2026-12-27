@@ -48,7 +48,7 @@ The current src/story/chapter-1.ts contains many more choice arrays than this ed
 
 ---
 
-**Opening motivation anchor (not a fifth central story choice):** P02 records one of three reasons Candy is looking forward to the longer stay. It is a light memory lens only; it does not change the route, score a relationship or lock later content. The four central choices listed above remain the chapter's major story decisions.
+**Opening motivation choice:** P01 records one of three reasons Candy is looking forward to the longer stay. It is central story choice #1 in the four-choice Chapter One target, not a fifth choice. It is a light memory lens only; it does not change the route, score a relationship or lock later content. M02 and U04 may acknowledge it naturally.
 
 ## Initial state (first-pass illustration)
 
@@ -421,7 +421,7 @@ Amma looks at the bag, then at me.
    **AMMA:** You'll recognise some things and miss others. Let the place introduce itself properly.
 
 3. **Experiencing a different everyday rhythm for a while.**  
-   **CANDY:** I want to see what a few ordinary weeks feel like somewhere else. Not because anything is wrong here. I just don't want every day of the visit to be planned before I arrive.  
+   **CANDY:** I want to see what a few ordinary weeks feel like somewhere else. I don't want every day of the visit to be planned before I arrive.  
    **AMMA:** Then don't plan every day. You have time to settle in.
 
 [SCREENPLAY CONTINUITY] Record one motivation only: stay_motivation = grandparents | neighbourhood | rhythm. This is a narrative continuity marker, not the current runtime flag schema. It may colour a later reflection but must not change the campaign's events, schedule or character availability.
@@ -1601,6 +1601,11 @@ Candy: *A week ago, these houses were just houses. Now I know a few names, a few
 - If inspected_family_photo: Saraswathi mentions that the photograph was taken at a family gathering years ago, only if Candy asks.
 
 Keep callbacks to one or two per playthrough. Do not turn dinner into a checklist of everything the player did.
+
+[CALLBACK — show exactly one short line from the P01 motivation; this is not a menu or a fifth choice]
+- If stay_motivation = grandparents: **Saraswathi:** "ಈ ಸಲ ನಮ್ಮ ಜೊತೆ ಸಾಮಾನ್ಯ ದಿನಗಳನ್ನೂ ಕಳೆಯೋಕೆ ಆಯ್ತು. ಅದೇ ಚೆನ್ನಾಗಿದೆ." (This time we got to share the ordinary days too. That's what is nice.)
+- If stay_motivation = neighbourhood: **Srinivasa:** "ಈಗ ದಾರಿ ಮಾತ್ರ ಅಲ್ಲ, ಕೆಲವು ಮುಖಗಳೂ ಪರಿಚಯ ಆಗಿವೆ." (Now it isn't only the road that's familiar; a few faces are too.)
+- If stay_motivation = rhythm: **Saraswathi:** "ಪ್ರತಿ ದಿನಕ್ಕೂ ಒಂದು ಕೆಲಸ ತುಂಬಬೇಕಿಲ್ಲ ಅಂತ ಗೊತ್ತಾಯಿತಲ್ಲ." (You've seen that every day doesn't need to be filled with a task.)
 
 **Saraswathi:** "ಇಲ್ಲಿ ಆರಾಮಾಗಿ ಇರು. ಏನೂ ಆತುರ ಇಲ್ಲ." (Take it easy here. There's no hurry.)
 
