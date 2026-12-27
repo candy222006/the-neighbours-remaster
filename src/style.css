@@ -1025,3 +1025,20 @@
 @media(max-width:700px){.clothing-store-menu{grid-template-columns:1fr}.clothing-store-interior{max-height:94%;padding:14px}.clothing-store-card{padding:12px}.clothing-store-wallet{flex-wrap:wrap}.clothing-store-wallet>span:last-child{width:100%;margin-left:0}}
 
 .scene-bedroom .sky{inset:0;background:linear-gradient(180deg,#53616a 0%,#a58f7c 58%,#6e6254 100%)}.scene-bedroom .hills,.scene-bedroom .ground,.scene-bedroom .mango-tree{display:none}.scene-bedroom .house{width:100%;height:100%;left:0;bottom:0;clip-path:none;background:linear-gradient(180deg,#c9b99f 0%,#d8cbb4 72%,#795f4a 72%,#604a39 100%)}.scene-bedroom .house:before{inset:0 0 auto;height:8%;background:#8a7258;clip-path:none}.scene-bedroom .house:after{width:24%;height:34%;left:62%;bottom:27%;background:linear-gradient(180deg,#647d7b,#b2b6a2);border:9px solid #80694f}
+
+
+/* Modal close/leave controls: give Android users a reliable 44px hit area. */
+.modal header>button{
+  display:grid;
+  place-items:center;
+  min-width:44px;
+  min-height:44px;
+  padding:0;
+  flex:0 0 44px;
+  touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;
+}
+.modal header>button:focus-visible{
+  outline:2px solid #d5b58a;
+  outline-offset:2px;
+}
