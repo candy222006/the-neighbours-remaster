@@ -1115,42 +1115,37 @@ The two periods have not produced one perfect answer. They have given the reside
 **Cast:** Candy; no named resident is required.  
 **Mainline role:** Notice that people sometimes pause without using the bench. Keep this distinct from the route-width and time-of-day comparisons.
 
-The sun is lower now. The shade has moved away from the bench and fallen across a strip of paving near the tree. A person stands there to finish a phone call, then moves on. Someone else pauses to adjust a bag before continuing along the path.
+The sun is lower now. The shade has moved away from most of the bench and fallen across a strip of paving near the tree. The air is cooler, though the stone still holds some of the day's warmth.
 
-I had been thinking of the bench as the obvious place to pause. The person beneath the tree makes me reconsider that. A little shade, a view of the road or a moment to wait for someone can be enough. A person does not always need a seat.
+A person stands beneath the tree to finish a phone call, then moves on. Someone else pauses to adjust a bag before continuing along the path. Neither uses the bench. They are not staying long enough to need a seat; they only need somewhere to stop for a moment without standing in the middle of the route.
 
-I stand near the tree and look towards the entrance. The bench is visible, but the path feels narrower because the tree and the seat line up. I move a little to the side. The route opens.
+I had been thinking of the bench as the obvious place to pause. The people beneath the tree make me reconsider that. A little shade, a view of the road or a moment to wait for someone can be enough. A person does not always need a seat.
+
+I stand near the tree and look towards the entrance. The bench is visible, but the path feels narrower because the tree and the seat line up. I move a little to the side. The route opens. From that position, the shaded strip is still available without making the walking line feel like a place where people have to queue.
 
 The person who stopped beneath the tree has already moved on. The square has not been rearranged, but I have noticed a use that would be easy to miss if I only looked at the furniture.
 
-**CHOICE**
+I think about how a drawing might show a bench, a path and a tree as separate objects. It might not show the person who stops for twenty seconds, or the person who waits for someone without wanting to sit. Those moments are not dramatic enough to become a formal activity, but they are still part of how a public place works.
 
-- **Keep the shaded edge available rather than adding another seat.** The open area can be useful without being assigned a permanent function. People can pause there without being forced into the walking line.
+**CHOICE — What should remain possible here?**
 
-- **Consider moving the bench slightly so the tree-side space feels less crowded.** It may help one approach, but the other side still needs to be checked. This is an option, not a decision.
+- **Keep the shaded edge available rather than adding another seat.**  
+  The open area can be useful without being assigned a permanent function. People can pause there without being forced into the walking line. The square does not need another object to justify the space.
 
-- **Make room for a brief pause as well as a place to sit.** The design should not make every person who stops feel as though they are obstructing someone else.
+- **Consider moving the bench slightly so the tree-side space feels less crowded.**  
+  It may help one approach, but the other side still needs to be checked. This is an option, not a decision. A small movement could also change where the shade falls on the seat.
 
-- **Accept that the square is too small to accommodate every use.** The aim is not to promise everything, but to understand the trade-offs before the residents settle on an arrangement.
+- **Make room for a brief pause as well as a place to sit.**  
+  The design should not make every person who stops feel as though they are obstructing someone else. A person waiting for a call to connect or adjusting a bag should be able to step aside without needing a designated waiting area.
 
-I leave the square without deciding what should be moved. The open edge can remain useful without being assigned a permanent purpose.
+- **Accept that the square is too small to accommodate every use.**  
+  The aim is not to promise everything, but to understand the trade-offs before the residents settle on an arrangement. A place can be useful without being perfect for every person at every hour.
 
+I remain beneath the tree for another minute. The shade moves slowly across the paving. A person approaches the bench, looks at it, then chooses the low wall instead. The bench is not the only place to stop, and the low wall is not always the best one. The square offers a few possibilities, each with its own limits.
 
+I leave without deciding what should be moved. The open edge can remain useful without being assigned a permanent purpose. The residents may later decide to keep it clear, adjust the bench or leave the arrangement as it is. I do not need to turn one quiet evening into a final recommendation.
 
-## C2-30 — The way home with full hands
-
-**Status:** Integrated into C2-24. Do not schedule as a separate encounter.
-
-C2-24 now includes Candy carrying a market bag, an unnamed passer-by carrying a parcel, and the after-school movement around the square. Preserve the concrete observation that a route can remain technically open while becoming awkward for someone whose hands are occupied. Do not duplicate the same examples or add a separate Deepa conversation; Deepa is not scheduled for this period.
-
-
-
-## C2-31 — The thing a sign cannot do
-
-**Status:** Integrated into C2-22. Do not schedule as a separate encounter.
-
-C2-22 already establishes the limit of the notice: it can explain the temporary layout and show what remains undecided, but it cannot answer every personal question or replace a conversation. Preserve that boundary in Isha's scene. Do not create a second notice-design scene or repeat the same choice sequence.
-
+**Continuity and consequence:** This is a Candy-only observation. It must not create a new seat, a designated waiting area or a new NPC encounter. The selected perspective may be recalled in later scenes, but it does not determine the residents' final arrangement.
 
 
 ## C2-32 — The hour when nobody stops
