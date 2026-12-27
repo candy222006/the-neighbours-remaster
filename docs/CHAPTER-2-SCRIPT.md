@@ -4273,3 +4273,10 @@ The resulting **full-cast, all-mainline-attendance content sweep** is 38,576 sho
 The missed-scene and callback contracts are now explicit: C2-17 introduces Meera if earlier introductions were missed; C2-28 reuses that introduction and keeps its morning/afternoon visits independent; C2-47 has a final Meera first-meeting recovery and selects one C2-17 consent recap plus one C2-49/Isha callback; C2-58 introduces Rohan if needed and C2-26 reuses that introduction while displaying only the matching invitation callback; C2-48 introduces Tara if needed and C2-37 reuses it while selecting one C2-48 recap; C2-49 introduces Isha if needed and C2-60 reuses it, with its C2-22 callback only when Isha actually spoke with Candy. C2-21 uses one C2-44 callback. C2-14 now distinguishes not completing C2-12 from missing the entire shared-space thread.
 
 This remains a content-first script. The FLOWING DIALOGUE VARIATIONS are still writer-only alternatives awaiting the later dialogue-consolidation pass; they are never player menus. No runtime files were changed by this editorial pass.
+
+
+## Latest Chapter Two count and expansion update — 28 December 2026
+
+After the latest mainline expansions, the corrected full-attendance parser returns **40,045 shortest / 40,229 representative / 40,301 longest words** across the 39 designated mainline scene units (about **2 h 47 min / 2 h 48 min / 2 h 48 min** at 240 wpm). This continues to assume every designated scene is attended, both C2-28 periods are visited, one branch is selected at each of seven major choices, the full authored cast is available at C2-01/C2-12, and one valid conditional path is used. It is not a mandatory or typical route.
+
+New continuous story material deepens C2-19 (Ananya's lived-in family home), C2-26 (Rohan and Candy's cooperative game), C2-45 (Kavitha and Sandeep's work/family rhythms), C2-48 (Tara's musical reasoning), C2-51 (Ananya's sample/light evaluation), C2-57 (the family call), C2-59 (Meera's professional boundary), C2-60 (Isha's design test) and C2-61 (Meera's first photo-essay sequence). No new major choices were added. The 5–6-hour target remains unmet.
