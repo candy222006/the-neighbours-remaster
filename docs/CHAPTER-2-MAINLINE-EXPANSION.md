@@ -993,6 +993,20 @@ Before we leave, he asks whether I would rather walk back along the same path or
 
 The rain has given the residents one more observation, not a new responsibility.
 
+
+Ajja says he has sometimes been tempted to treat every puddle as a problem to solve. Then he remembers that water has to go somewhere, and the first question is whether it is moving as the ground was designed to let it move.
+
+**AJJA:** "A wet place is not automatically a damaged place. A dry place is not automatically a safe one."
+
+He says the residents should not use a photograph to decide what the drainage is doing. A photograph can preserve what was visible at one moment. A proper inspection belongs to someone qualified to assess the ground.
+
+If Meera is present, she agrees that she can record the visible condition without giving it a technical label. If she is absent, the observation remains a note in Candy's memory rather than a photograph.
+
+I ask whether the residents should keep the bench away from the wet patch.
+
+Ajja says the bench and the water should be considered separately. If the water makes the approach uncomfortable, that matters. But moving the bench will not fix a drainage problem. He wants the residents to avoid making one change look like a solution to something it cannot solve.
+
+We turn back along the road. The path will dry in its own time, and the residents can decide what needs attention after the right person has looked at it.
 ---
 
 ## C2-24 — The corner after school
@@ -1069,6 +1083,25 @@ She says the residents should avoid turning observations into rules about how ch
 
 When we leave, the paper spinner is back on the veranda table. Kabir has moved on to something else. Deepa returns to her own evening rather than staying behind to supervise the square.
 
+
+Deepa says she would like the residents to notice what happens when children are not playing too. The square should not be judged only during its busiest hour.
+
+**DEEPA:** "A child might use the open patch for ten minutes. Someone else might need it empty for the next hour. Both uses can matter."
+
+I ask whether she thinks the residents should add a small play object.
+
+She says she would not add something just to prove the square is child-friendly. Any object would need a clear purpose, a place that does not obstruct movement and someone who genuinely wants to look after it. She is not volunteering herself for that role.
+
+If Kabir is present, he says the square does not need a toy because he can bring something from home. Deepa smiles and says that is one child's preference, not a rule for everyone. If he is absent, she does not invent his opinion.
+
+**CHOICE — What should stay flexible?**
+
+- **The open patch.** Deepa says it should remain available for different uses.
+- **The bench position.** She says it can change if the route becomes awkward, but should not be moved casually every day.
+- **The time people use the square.** She says the residents should not assume the same arrangement works at every hour.
+- **The decision itself.** She agrees that a trial should allow revision, provided the residents explain what changed.
+
+She returns to her own plans for the evening. The square is not her project to supervise.
 ---
 
 
@@ -1145,6 +1178,20 @@ Kavitha says that should be agreed by the residents who are already handling the
 
 They do not volunteer to manage the notice. They have helped identify what a late reader needs, and the responsibility remains with the residents who choose to take it on.
 
+
+Kavitha says that people who miss a discussion sometimes hear about it later through a shortened version. The shorter version can be useful, but it can also turn a temporary idea into something that sounds settled.
+
+**KAVITHA:** "Someone says, 'They moved the bench.' Someone else hears, 'The residents decided the bench should stay there.' Those are not the same message."
+
+Sandeep says that a small update should explain what has happened, what is still being tested and when the residents will review it. It should not list every conversation or make people feel they missed an important vote.
+
+I ask whether they think everyone should be asked to respond.
+
+Kavitha says that would make the process heavier than the decision itself. People can be invited to share a concern, but they should not be made to complete a form or attend a meeting just to keep using the square.
+
+Sandeep says the most important thing is not to confuse silence with approval. A person may be busy, away or simply unaware.
+
+They agree that the notice should remain short and current. Neither offers to become the person who updates it; they have other responsibilities, and the residents must decide who wants to help.
 ---
 
 ## C2-26 — A game without a host
@@ -1219,6 +1266,23 @@ He says he still wants people to feel welcome. He simply does not want every awk
 
 If Candy declines to play, Rohan still shares the same thought while browsing the list. He is not disappointed or cold. The scene gives their friendship room to be ordinary.
 
+
+Rohan asks whether I think he should be more organised or less organised. I say maybe he should organise the parts that help and leave the rest alone.
+
+**ROHAN:** "That's annoyingly sensible."
+
+He laughs, then says he has a habit of treating a plan as a way to prevent disappointment. If he knows who is coming, what they will play and how long each round lasts, nobody has to feel awkward. But the plan cannot stop someone from arriving tired, changing their mind or wanting to watch instead.
+
+He says he would rather make it easy for people to join than make sure everyone participates equally.
+
+**CHOICE — What should a host be responsible for?**
+
+- **Making the invitation clear.** Rohan says that is fair; people should know what they are agreeing to.
+- **Making sure nobody feels pressured to play.** He says that matters more than making every person take a turn.
+- **Choosing something that can change when people arrive.** He likes that, provided the group knows the first choice is not permanent.
+- **Having a good time too.** Rohan says that may be the part he forgot. "If I'm hosting, I still get to be there."
+
+He asks whether I want another round. If I do, he plays without turning the result into a contest. If I do not, he saves the game. The friendship does not depend on a rematch.
 ---
 
 ## C2-27 — The rehearsal that can stop
@@ -1283,6 +1347,25 @@ She is not pretending the group agrees on everything. Another member may still p
 
 She closes the recording and asks whether I want tea. The scene does not make Candy the judge of her work. Tara has identified what she needs from the group and what she can leave until later.
 
+
+Tara says that one of the hardest parts of collaborating is knowing when to stop explaining. She used to think that if someone misunderstood her, the answer was to send a longer message. Sometimes that only gave everyone more sentences to interpret.
+
+**TARA:** "I don't want to become the person who sends a paragraph every time the group needs one clear instruction."
+
+She says the group has different ways of working. One person likes to hear a reference recording; another wants the written note; someone else understands the change only when they play it together. She cannot make everyone work the same way, but she can make sure they are all using the same version.
+
+I ask whether she worries that the simpler note makes her sound bossy.
+
+She says it can, if the wording tells people what to do without explaining why. She wants the note to describe the change, not judge the people who missed it.
+
+**CHOICE — What should the message include?**
+
+- **The exact section that changed.** Tara says this is the most useful detail.
+- **A short reference recording.** She agrees, as long as it is clearly labelled as the current version.
+- **A sentence about why the change was made.** She says that helps people understand the intention without making the note long.
+- **Nothing more until the next rehearsal.** She says the group already has enough information and can ask if something is unclear.
+
+She puts the phone down. The next rehearsal belongs to the group, not to the message thread.
 ---
 
 ## C2-28 — Two hours, two different squares
@@ -1355,6 +1438,22 @@ Ananya puts the drawings away without choosing one. She says the residents have 
 
 The two observations remain distinct in the story. Candy can remember what he saw, but he is not made responsible for reconciling every point of view.
 
+
+Ananya asks whether the residents should treat the trial as a search for the best layout or a way to understand what they are willing to trade.
+
+**ANANYA:** "I think the second question is more honest. The first one makes it sound as if there is a perfect answer waiting for us."
+
+She says the residents may decide that shade matters more than a little extra room, or that the path should take priority even if the bench is less comfortable. Neither choice is automatically selfish. The important part is whether they understand the effect on people who use the space differently.
+
+I ask whether she will be disappointed if they choose the option she likes less.
+
+She smiles.
+
+**ANANYA:** "I'll have an opinion. I don't have to win."
+
+She says she can explain why she prefers one arrangement, then help the residents test the other if that is what they choose. Her work is to make the options understandable, not to own the final decision.
+
+The two sheets remain in the sleeve. Ananya will bring the comparison to the trial, but she will not ask the residents to treat her preferred drawing as the answer.
 ---
 
 
