@@ -1059,3 +1059,102 @@ Candy can say it is only about tomorrow, say the larger question sometimes comes
 Ajja returns to his newspaper. If Ajji is present, she may ask whether Candy wants tea, then leave the choice to him. The scene does not reward a particular response or create a hidden "maturity" flag. Candy's uncertainty is not a failure state.
 
 The chapter's close should leave room for a player who has found a rhythm and a player who is still exploring. Both can continue in the neighbourhood without being told that one of them has reached the correct ending.
+
+
+---
+
+## C2-M03 — The path when two people pass
+
+**Campaign window:** Chapter Two, after the first shared-space trial and before the final review.  
+**Location:** Town square.  
+**Cast:** Ananya, Deepa, Kiran, Devika; include only residents whose attendance is established.
+
+The trial looked successful when the square was quiet. On a busier afternoon, two people approach the narrow turn from opposite directions. One has a bag and steps around the bench; the other pauses to let them through. Nobody falls or complains, but the pause is long enough for Ananya to notice.
+
+**ANANYA:** I measured the path. I didn't measure what happens when two people need it at once.
+
+Kiran says the surface itself is sound where they are standing. The problem is the turn, not a repair. Deepa says she had thought the bench was far enough away, but the second person needed more room than one person walking alone.
+
+Devika asks whether they are looking at a one-time inconvenience or a pattern. Ananya says they should not make a permanent change based on one passing moment, but she wants to test the bench position from the entrance rather than from the seat.
+
+Candy can suggest moving the bench immediately, ask them to observe another busy period, or ask whether the current arrangement is still useful.
+
+- **Move the bench a little now.**  
+  Ananya shifts it just far enough to widen the turn. Kiran checks that it remains stable and that the route is clear. Deepa says the shade is slightly reduced, but the plants still have enough space. The change is recorded as a trial, not a permanent measurement.
+
+- **Observe another busy period first.**  
+  Devika says they should write down what happened and look for the same issue again. She does not want one observation to become a rule, but she does not want it forgotten either.
+
+- **Say the arrangement is still useful.**  
+  **CANDY:** People got through. It just took a little longer.  
+  **ANANYA:** That matters too. A route can technically work and still make people wait.
+
+The group agrees on the practical test: keep the route open, check the turn when people approach from both directions, and do not treat the bench position as fixed. Kiran separates the furniture question from the paving inspection. Deepa moves one pot back from the edge. The square remains usable while the residents learn more.
+
+The scene adds a real use case to the trial. It does not create a new crisis, a permanent organiser or a repair job for Candy.
+
+---
+
+## C2-M04 — The notice that does not sound like a command
+
+**Campaign window:** Chapter Two, after the residents have agreed on the basic shared-space principles.  
+**Location:** Isha's home or another established conversation location.  
+**Cast:** Isha, Devika, Candy; Ananya only if present.
+
+Isha has prepared a short notice. It explains that the square is shared, asks people to keep the walking route clear, and gives a simple point of contact for a concern. Devika reads it and pauses at the first sentence.
+
+**DEVIKA:** It sounds as if the residents are issuing instructions to everyone else.
+
+Isha says she was trying to make the message direct. She does not want the notice to become so gentle that nobody understands what it means.
+
+**ISHA:** If I make every sentence softer, people may not know what they are being asked to do.
+
+Candy can ask whether the notice should sound welcoming, suggest making the request more specific, or ask who the notice is for.
+
+- **Make it more welcoming.**  
+  Isha changes the opening line, then reads it aloud. Devika says the tone is better, but the practical request still needs to be clear.
+
+- **Make the request more specific.**  
+  They replace a broad instruction with a simple request to keep the walking route open. The notice no longer implies that residents are monitoring everyone.
+
+- **Ask who the notice is for.**  
+  **ISHA:** People who use the square and don't know what the residents have been discussing. It shouldn't sound like an argument they missed.
+
+Devika says the notice must not promise that someone will always be present to answer questions. If a resident is there, they can help. If nobody is there, the notice should still make sense.
+
+Isha shortens the final version. She checks the type size and the spacing so the request can be read without crowding the page. The notice says what the residents have agreed, not what they expect every person to do.
+
+**ISHA:** It can be clear without sounding like a warning.
+
+Devika accepts the wording. The notice becomes a practical explanation of the shared-space arrangement, not a rulebook or a new duty for the residents.
+
+---
+
+## C2-M05 — An exception with a clear edge
+
+**Campaign window:** Chapter Two, after the first draft of the shared-space agreement.  
+**Location:** Devika's home.  
+**Cast:** Devika, Candy; Deepa or Kiran only if their actual attendance is established.
+
+Devika has received a request to make an exception to one part of the agreement. The request is reasonable in the moment, but she is concerned that the wording will become unclear if the exception is added without a limit.
+
+**DEVIKA:** I don't want to say no just because the first version says something different. I also don't want to write an exception that quietly removes the point of the agreement.
+
+She explains the distinction. A resident may need to move an item temporarily. That does not mean the route can be blocked as a regular arrangement. A one-time accommodation can be reasonable if the walking line remains usable and the person understands that the change is temporary.
+
+Candy can ask whether the exception should be accepted, ask what limit would make it clear, or suggest that Devika refuse it.
+
+- **Accept the exception with a clear limit.**  
+  Devika writes that the item can be moved temporarily, but the walking route must remain clear and the arrangement must return to the agreed position afterward.
+
+- **Ask what limit would make it clear.**  
+  **DEVIKA:** Time and purpose. We should know why the change is needed and when it ends. We don't need to demand a personal explanation beyond that.
+
+- **Suggest refusing the exception.**  
+  Devika considers it, then says a refusal would be easier to write but not necessarily fair. She will refuse only if the request makes the shared route unusable or creates a responsibility nobody has accepted.
+
+She reads the wording again. It allows a specific accommodation without turning the agreement into a list of permanent exceptions. She asks Candy whether the sentence is understandable, not whether he will approve it for the residents.
+
+**DEVIKA:** The agreement belongs to the people who use the space. I can make the wording clear. I cannot make the decision for them.
+
+The scene resolves the exception without creating a new legal process, a committee or an obligation for Candy. The residents retain the ability to make practical choices while keeping the shared principle intact.
