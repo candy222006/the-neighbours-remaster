@@ -541,3 +541,16 @@ test('an active home visit rolls into a new day, clears only daily actions and r
   const repeated = visits.performNeighbourHomeAction(restored, 'front-veranda', 'veranda-plants', 'look', []);
   assert.equal(repeated.ok, true, 'the same daily activity is available again after rollover and reload');
 });
+
+
+test('a saved visit cannot restore a family-only room for an invited guest', () => {
+  const familyAccess = { invited: false, familyAccess: true };
+  const started = visits.beginNeighbourHomeVisit('ananya-home', 4, familyAccess);
+  const livingRoom = visits.moveWithinNeighbourHome(started.state, 'living-room', familyAccess);
+  const familyRoom = visits.moveWithinNeighbourHome(livingRoom.state, 'family-room', familyAccess);
+  const privateStudy = visits.moveWithinNeighbourHome(familyRoom.state, 'ananya-study', familyAccess);
+  assert.equal(privateStudy.ok, true);
+  const snapshot = visits.getNeighbourHomeVisitSnapshot(privateStudy.state);
+  assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: true, familyAccess: false }), null, 'an invitation must not grant family-only access after reload');
+  assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, familyAccess).roomId, 'ananya-study');
+});
