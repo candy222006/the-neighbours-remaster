@@ -2243,6 +2243,27 @@ The resident says the next step should depend on the kind of question. If the is
 
 The resident leaves the bench where it is for now. The afternoon has not delivered a final answer, but it has made the disagreement more precise.
 
+
+The resident says the most useful part of the first attempt was not the position of the bench. It was that people could now point to the same moment and describe what happened.
+
+**RESIDENT:** "Before, we were arguing about what might happen. Now we can talk about what did happen."
+
+I ask whether the residents will remember the details accurately.
+
+They say that is why it helps to keep a short note while the experience is fresh. It does not need to name everyone or record every movement. It can say that the route felt narrow when the bench was occupied, or that the shade was useful at a particular hour.
+
+I ask whether a note could make a temporary impression look like a fact.
+
+The resident agrees. The wording should say who noticed it and when, without claiming that everyone experienced the same thing.
+
+**CHOICE — What belongs in the record?**
+
+- **The time and position of the bench.** This makes later comparisons more useful.
+- **The specific moment that felt awkward.** This preserves the observation without turning it into a general verdict.
+- **The different views residents expressed.** This shows that the trial did not produce universal agreement.
+- **Only the next step.** The resident says that may be enough if the notes become more complicated than the decision itself.
+
+The resident chooses a short note rather than a full report. The trial is a shared experience, not a study that needs to turn every person into a data point.
 ---
 
 ## C2-38 — The route at the busy hour
@@ -2312,6 +2333,25 @@ The resident points out that the same bench can feel different depending on whet
 
 The resident says the trial has shown that the question is not whether the square can work perfectly. It is whether the residents can make a modest arrangement that does not ask too much of the people using it.
 
+
+The resident says that people often describe a layout as "easy" or "difficult" without explaining what happened. The words are useful as impressions, but the residents need a little more detail before changing anything.
+
+**RESIDENT:** "If someone says it was awkward, ask what they had to do. Did they stop? Turn? Wait? Move closer to the edge?"
+
+I ask whether that risks making ordinary movement sound like an examination.
+
+The resident says it would if someone followed people around asking for explanations. That is not what they are proposing. The residents can notice the space while using it themselves and listen when someone volunteers a concern.
+
+They say the trial should not make people feel watched. No one needs to count how many people sit on the bench or photograph every person who passes.
+
+**CHOICE — How can the residents learn without making the square uncomfortable?**
+
+- **Use their own ordinary visits as observations.** The resident says that is the least intrusive starting point.
+- **Listen when someone offers a concern.** They agree, as long as the person is not pressed for more detail than they want to give.
+- **Ask for a formal response from every household.** They say that would be disproportionate to a temporary layout test.
+- **Use photographs of the empty space only.** They say that may help compare positions, but photographs still need accurate dates and captions.
+
+The resident says a shared place should not feel like a place where everyone is being assessed. The residents can learn from use while leaving people free to use it without explanation.
 ---
 
 ## C2-39 — What needs changing, and what does not
@@ -2371,6 +2411,25 @@ After the choice, the residents state the limit of what they have decided. They 
 
 The choice changes the next trial note, not the residents' entire routine. The square is ready to be used again.
 
+
+If Candy asks whether the residents have finally agreed, the person present says they have agreed on the next step, not on every preference.
+
+**RESIDENT:** "That's enough for now. We don't need one opinion."
+
+They explain the chosen adjustment in plain language. If the bench is moved, the notice will show the new temporary position and the date. If the notice is changed instead, the bench remains where it is and the page becomes easier to read from the green-path side. If the residents decide to wait, the current arrangement remains temporary and no one is assigned to monitor it.
+
+I ask whether that means the discussion will start again later.
+
+The resident says it may, if something changes or someone notices a new difficulty. That does not mean the residents have failed to decide. A shared space changes because people and seasons change.
+
+**CHOICE — What should the residents do if the same concern returns?**
+
+- **Review the observation before changing the layout again.** They agree; repetition matters, but it should be described accurately.
+- **Ask whether the problem has a different cause this time.** They say the same symptom can arise from different conditions.
+- **Keep the change reversible.** They agree that is the most important safeguard for this small trial.
+- **Leave the arrangement alone unless there is a clear reason to change it.** They say stability matters too; flexibility should not become constant movement.
+
+The chosen next step is recorded as a temporary action. The residents have not created a permanent programme, and Candy has not become responsible for reminding them when to review it.
 ---
 
 ## C2-40 — A place that stays open
@@ -2442,6 +2501,25 @@ C2-14 follows as the date-boundary close. It should refer only to the player's a
 
 C2-14 follows as the date-boundary close. Its narration must use only memories and choices actually established in the player's route.
 
+
+The resident asks what I would tell someone who arrives after the discussion and asks whether the square has changed.
+
+I say that the residents tried a different arrangement, noticed what worked and what did not, and are keeping the decision open to revision.
+
+**RESIDENT:** "That's fair. You don't have to tell them everyone agreed."
+
+They say that a good account of the chapter should include the disagreement as well as the small changes. The square became more familiar not because the residents reached a perfect consensus, but because Candy saw how people explained their preferences and respected one another's limits.
+
+If Candy participated, the resident may mention the specific observation he shared. If he did not, the conversation remains about what he can actually see now. No absent resident is credited with a private opinion.
+
+**CHOICE — How should Candy describe his place in the story?**
+
+- **I listened more than I decided.** The resident says that can be a real contribution.
+- **I shared one useful observation.** The resident says one observation is enough; it does not make Candy responsible for the outcome.
+- **I mostly watched the residents work it out.** The resident says that is honest, and the work belonged to the people who use the square.
+- **I am still learning the neighbourhood.** The resident says that is a good place to be. Familiarity does not need to arrive all at once.
+
+The resident says goodnight. The square remains ordinary: a place to pass through, sit, wait, or leave alone. The next chapter can build on the residents' actual choice without pretending that the small decision has changed the entire town.
 ---
 
 
