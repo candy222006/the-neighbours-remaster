@@ -551,3 +551,13 @@ Decision: retain #211 as a partial prototype/reference, do not count it as Phase
 - PR #247 exact head cb9b077f06036edb41b35cef9d23249c913b6b5c has no pull_request workflow run because it targets #246, not main. Keep it stacked and parked for Phase 10; do not retarget merely to trigger CI.
 - These are isolated branch checks only. They do not change the agreed feature-first order or establish combined integration / Android-device acceptance.
 
+### Phase 0 audit addendum — 27 Dec 2026, remaining design and ownership PRs
+
+A repository-wide open-PR search and focused ancestry review identified the remaining design/ownership items that should not be mistaken for ready runtime features:
+
+- **#217 main-menu visual direction:** documentation-only proposal, still open. The implementation candidate #220 is a separate branch that diverged from the proposal branch (6 commits ahead / 1 behind; its runtime diff is limited to `src/main.ts` and `src/style.css`). Preserve #217 as design history and review #220 as the actual implementation candidate under the already-recorded explicit main-menu-only approval boundary. Do not attempt to merge both branches or treat the proposal PR as a runtime feature.
+- **#185 premium-boutique research:** documentation-only proposal, still open. The implementation work originated separately in #186 and is represented by the fresh-main port #262. #185 is not a dependency to merge into runtime; keep its unapproved store details as proposals unless Avi adopts them. The #186 implementation branch diverged from the research branch (18 commits ahead / 1 behind) and changes runtime files plus stale shared roadmap documents, which is why #262 remains the safer current-main candidate.
+- **Ownership holds rechecked:** #224 remains Avi-owned story material; #1 remains artwork/environment continuity documentation under the upload/review hold; #153 remains paused audio work and is not reopened by this audit. #205 and #257 are documentation/handoff PRs, not game runtime features.
+- The current open-PR inventory contains the already-tracked feature families and these design/ownership items; no additional untracked runtime feature family was found in this pass. This is a repository search result, not proof that every idea in project notes has been implemented.
+
+Decision: keep design proposals as references, review their runtime candidates only in the established phase order, preserve Avi's story/merge authority, and keep art/audio holds intact. No merge, artwork change, audio change, story edit, manual playthrough or Android-device test performed.
