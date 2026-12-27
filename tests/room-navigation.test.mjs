@@ -95,3 +95,10 @@ test('expanded grandparents graph exposes the new dining and garden connections'
   );
   assert.equal(navigation.resolveRoomNavigation({ kind: 'grandparents', currentRoomId: 'dining-room' }, 'garden').ok, false);
 });
+
+test('grandparents explorer uses the shared navigation resolver for its rendered exits', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /kind: 'grandparents' as const, currentRoomId: room\.id/);
+  assert.match(main, /getRoomNavigationOptions\(navigationContext\)/);
+  assert.match(main, /resolveRoomNavigation\(navigationContext, option\.roomId\)/);
+});
