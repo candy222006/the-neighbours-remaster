@@ -23,6 +23,9 @@ test('first public-place visit is recorded without mutating existing save flags'
   const boathouse = visits.recordPublicPlaceVisit('boathouse', 4, 0, clothing.flags);
   assert.equal(boathouse.visitCount, 1);
   assert.equal(visits.getPublicPlaceVisitCount('boathouse', boathouse.flags), 1);
+  const boathouse = visits.recordPublicPlaceVisit('boathouse', 4, 0, clothing.flags);
+  assert.equal(boathouse.visitCount, 1);
+  assert.equal(visits.getPublicPlaceVisitCount('boathouse', boathouse.flags), 1);
 });
 
 test('the same business cannot gain extra visits from reopening during the same in-game period', () => {
