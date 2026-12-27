@@ -33,7 +33,7 @@ function record(overrides = {}) {
     period: 'EVENING',
     locationId: 'cafe',
     participantIds: ['tara-nayak', 'isha-shetty', 'rohan-nayak'],
-    topicId: 'cafe-tara-isha-rohan:topic-1',
+    topicId: 'cafe-tara-isha-rohan:poster-and-music',
     visibility: 'participants',
     knownBy: ['tara-nayak', 'isha-shetty', 'rohan-nayak'],
     ...overrides
