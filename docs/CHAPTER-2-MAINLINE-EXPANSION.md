@@ -841,128 +841,50 @@ The scene ends with the work still in progress and the next decision belonging t
 
 ## C2-28 — Two hours, two different squares
 
-**Provisional window:** Sunday 28 June, morning and late afternoon as two short linked observations; the scene can be resumed after the world advances.  
+**Provisional window:** Sunday 28 June, morning and late afternoon as two linked observations; the scene can resume after the world advances.  
 **Location:** Town square.  
-**Cast:** Ananya, if scheduled and already introduced; otherwise Candy observes the two time periods independently.  
-**Mainline role:** Bring the first observation phase together before the trial, showing that time of day changes the usefulness of the same layout.
+**Cast:** Ananya, if scheduled and already introduced; otherwise Candy observes both periods independently.  
+**Mainline role:** Compare the same layout at two real times before the residents begin the trial. This is the synthesis of earlier observations, not another design lecture.
 
-The first visit is quiet. The bench is mostly in shade, and the path is clear. I can see the noticeboard from the entrance, though the lower corner is partly hidden by a branch.
+In the morning, the bench is mostly in shade. The path is clear, and the noticeboard is easy to see from the entrance. The square looks as though the current arrangement is working.
 
-Ananya is there with a folded sheet. She does not open it immediately.
+Later, the light has shifted. More people are passing through. Someone stops to read the notice and steps back to let another person pass. The bench is still useful, but the route feels narrower when it is occupied.
 
-**ANANYA:** "If we judged it now, we'd say the arrangement works."
+Ananya arrives with two folded drawings. She does not open them immediately.
 
-She looks towards the bench.
+**ANANYA:** The first time I looked at this, I thought I was comparing two layouts. Now I think I was comparing two hours.
 
-**ANANYA:** "But this is not the only hour people use it."
+She asks what changed between the visits. I mention the shade, the number of people passing and the way the bench affects the route when someone is sitting there.
 
-We return later, when the light has shifted. The shade no longer covers the same part of the bench. More people are passing through. Someone stops to read the notice and steps back to let another person pass.
+Ananya opens the drawings. One keeps the bench closer to the tree; the other leaves more room along the walking line. Neither is marked as final.
 
-Ananya opens the sheet. The drawing shows two possible positions for the bench. Neither is labelled as final.
+**ANANYA:** I can make either one look convincing if I only show the paper. The useful question is what each one asks people to give up.
 
-**ANANYA:** "I thought I was comparing two layouts. I think I was comparing two times."
-
-She explains that a design can look successful at one hour and awkward at another. The residents do not need to make every hour identical. They do need to know which trade-offs they are accepting.
+She explains that the residents do not need to make every hour identical. They need to know which trade-offs they are accepting. A shaded seat matters. So does a clear route. The trial should help people see those differences in ordinary use.
 
 **CHOICE**
 
-- **Say the arrangement should work reasonably well across the day, even if it is not perfect at one hour.**  
-  Ananya agrees that a shared place should not be optimised for only one routine. She marks the option that preserves the clearest route at the busier time.
+- **Prioritise a route that works when the square is busy.**  
+  Ananya says that is a defensible priority. She marks the option that gives the clearest passage when the bench is occupied, while noting that the seat may lose some shade.
 
-- **Say the shaded seat matters because people may need a place to stop.**  
-  She agrees that a seat has value, but asks whether it can remain useful without narrowing the path. She keeps the alternative open for the trial.
+- **Prioritise a comfortable place to stop.**  
+  She agrees that a bench has value because people may want to rest. She keeps the shaded option open, but asks that the route be observed when someone is actually sitting there.
 
-- **Say the residents should test both positions before choosing.**  
-  Ananya prefers that to a vote based on drawings. She writes down the two observation times and leaves the final judgement for after people have used the space.
+- **Test both positions before deciding.**  
+  Ananya prefers this to a vote based only on drawings. She records the two observation periods and leaves the final judgement for after people have used the space.
 
-- **Say you are still not sure.**  
-  She folds the paper. "That's allowed. The trial is there because we don't know yet."
+- **Say you still cannot tell.**  
+  She folds the paper. **ANANYA:** That's allowed. The trial exists because we don't know yet.
 
-The scene does not resolve the layout. It establishes what the trial needs to compare: not one perfect picture against another, but how the space behaves at different hours with people actually using it.
+If Candy missed the morning observation, the later visit includes a brief description of what the square looked like then. It does not claim he attended both periods. If Ananya is absent, the two views remain available as first-person observation and no design preference is attributed to her.
 
-If Candy missed the first observation, the late-afternoon version includes a brief recap of what the morning looked like. It does not claim he attended both visits. If Ananya is absent, the two observations remain available as first-person narration and the choice concerns what Candy notices, not what Ananya decided.
+Ananya says she has become more comfortable showing two imperfect options. She can recommend one, but she does not want a polished drawing to make the residents think the difficult parts have already been solved.
 
-Ananya asks which version I prefer after seeing both times of day. I say the answer changes depending on what I imagine someone came to do.
+**ANANYA:** I'll have an opinion. I don't have to win.
 
-**ANANYA:** "That's the part I keep trying to hold on to. A design can have priorities. It can't pretend every priority is the same."
+She puts both drawings away. The residents have enough information to begin a reversible test, not enough to call the arrangement finished.
 
-She says she used to be uncomfortable presenting two options because a client might think she had not done enough work. Now she thinks showing the trade-off can be more useful than presenting one polished drawing with all the difficult decisions hidden.
-
-I ask whether the residents might become frustrated if the trial does not give them a clear winner.
-
-**ANANYA:** "They might. But the alternative is choosing a winner before we know what we're comparing."
-
-She points out that a bench is not only a seat. It can become a landmark, a place to wait, a place to put a bag down, or an informal boundary between two parts of the square. Moving it changes more than its position.
-
-**CHOICE — Which trade-off should the trial make visible?**
-
-- **Comfort at the bench versus room to pass.**  
-  Ananya says this is the clearest physical comparison. The residents can observe it without needing to agree on a preferred outcome first.
-- **Shade at one hour versus shade later in the day.**  
-  She says this is easy to overlook if the residents meet only once. She suggests noting the time whenever they compare the seat.
-- **A clear entrance view versus a comfortable route from the green path.**  
-  She agrees that both approaches matter. A layout that works from one side may feel awkward from the other.
-- **The convenience of a fixed arrangement versus the freedom to adjust it.**  
-  She likes the question, but says flexibility should not become an excuse to leave the layout confusing. A temporary arrangement still needs to be understandable.
-
-Ananya puts the drawings away without choosing one. She says the residents have enough information to try a small change, but not enough to call it final.
-
-The two observations remain distinct in the story. Candy can remember what he saw, but he is not made responsible for reconciling every point of view.
-
-
-Ananya asks whether the residents should treat the trial as a search for the best layout or a way to understand what they are willing to trade.
-
-**ANANYA:** "I think the second question is more honest. The first one makes it sound as if there is a perfect answer waiting for us."
-
-She says the residents may decide that shade matters more than a little extra room, or that the path should take priority even if the bench is less comfortable. Neither choice is automatically selfish. The important part is whether they understand the effect on people who use the space differently.
-
-I ask whether she will be disappointed if they choose the option she likes less.
-
-She smiles.
-
-**ANANYA:** "I'll have an opinion. I don't have to win."
-
-She says she can explain why she prefers one arrangement, then help the residents test the other if that is what they choose. Her work is to make the options understandable, not to own the final decision.
-
-The two sheets remain in the sleeve. Ananya will bring the comparison to the trial, but she will not ask the residents to treat her preferred drawing as the answer.
-
-Ananya says she will bring both drawings to the next discussion, but she will not place them on the table as if residents must choose immediately. She wants them to look at the physical space first.
-
-**ANANYA:** "If I put the drawing down first, everyone starts arguing with the paper. I'd rather they remember what they actually saw."
-
-She says the two time-of-day observations are a starting point. The trial should still leave room for someone to notice a different issue. A plan can organise what the residents know; it cannot decide what they have not yet seen.
-
-She folds the drawings so neither is on top of the other. It is a small gesture, but she is deliberately not giving one option the appearance of being preferred.
-
-The next conversation will begin with the place itself, not with a finished answer.
-
-Ananya says she is beginning to trust the residents to make a decision that is not identical to her recommendation. She can see the difference between helping someone choose and trying to make the choice for them.
-
-**ANANYA:** "It's a strange thing. You spend time making the options clear, then you have to let people choose the one you wouldn't."
-
-She says that is part of working with clients too. Her professional responsibility is to explain what each option does, what it costs and what it cannot solve. The client still has to decide which trade-off suits their life.
-
-I ask whether she thinks the residents are ready for the trial.
-
-She says they are ready to learn from it. She does not know whether they are ready to agree, and that is not the same thing.
-
-She closes the drawings and asks whether I want to see the square again before the trial begins. If I do, she walks with me and points out the two approaches. If I do not, she says she will bring the sheets when the residents next discuss them.
-
-Either way, the scene ends with the plan still open.
-
-Ananya says she wants the residents to feel that they can question her drawing without questioning whether she knows her work.
-
-**ANANYA:** "A good client doesn't agree with every idea. They help me understand what the room needs."
-
-She says she has learned not to treat disagreement as a rejection of her skill. The residents know how they use the square. She knows how to think about layout. The useful answer comes from putting those kinds of knowledge together.
-
-I ask whether she expects the residents to understand every design decision.
-
-She says no. They only need enough information to understand the options and their consequences. If the drawing becomes too technical, she has failed to communicate.
-
-She decides to keep the plan simple and explain the trade-offs in conversation. The residents can ask questions, disagree or decide that a different approach suits them better.
----
-
+The two visits remain distinct. Candy has seen the same place at two different hours, but he is not made responsible for reconciling every person's needs.
 
 
 ## C2-29 — The edge of the shade
