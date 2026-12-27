@@ -612,7 +612,9 @@ The scene is short enough to leave room for free-roam after the campaign close. 
 **Cast:** Ananya, Meera, Devika and Candy; include only residents Candy has met and who are around for this authored Saturday-afternoon convergence.  
 **Thread:** The square belongs to the ordinary day again. The last shared afternoon is a small overlap, not a final event.
 
-Candy passes through the square. It is being used, but not in the way it was used during the open afternoon in Chapter Five. One person is sitting alone. Two residents are talking near the edge. Someone crosses the open space without stopping. A small change from the earlier arrangement has remained; another has quietly disappeared.
+Candy passes through the square. It is being used, but not in the way it was used during the open afternoon in Chapter Five. One person is sitting alone. Two residents are talking near the edge. Someone crosses the open space without stopping. The square looks familiar, though nothing about it suggests that the residents have frozen one arrangement in place.
+
+If the residents chose a small reversible improvement after the Chapter Five open afternoon and that change was actually retained, Candy can notice that specific detail in use. If they chose to keep the existing arrangement, the space reflects that decision instead: the route remains clear, and the ordinary furniture is where people have found it useful. If the Chapter Five review or its outcome was not established on Candy's route, the scene stays with what he can see now and does not invent a lasting change or claim he remembers a decision.
 
 Ananya is looking at a note on her phone. Meera has a slim folder with a few prints inside. Devika has stopped for a moment before continuing with the rest of her afternoon. None of them has arranged to meet as a group. They happen to be there at the same time.
 
@@ -666,7 +668,7 @@ The afternoon matters because the people in it have lives that touch without bec
 
 No one declares that Candy is now the neighbourhood's centre. The square continues to belong to the people who use it, including those who were not present today.
 
-**Continuity:** This is the Saturday-afternoon square window shared by Ananya, Meera and Devika. Include only those Candy has met and who are actually around. If none of the three is available, the scene becomes a Candy-only observation of the square's ordinary use; do not invent a named conversation. Deepa, Kiran, Isha, Tara, Rohan, Sandeep and the grandparents are not inserted as co-present characters. Any callback to their lives must come from scenes Candy actually experienced or information someone actually shared.
+**Continuity:** This is the Saturday-afternoon square window shared by Ananya, Meera and Devika. Include only those Candy has met and who are actually around. If none of the three is available, the scene becomes a Candy-only observation of the square's ordinary use; do not invent a named conversation. The physical state of the square must follow the actual Chapter Two trial outcome and Chapter Five review outcome: never imply that a reversible improvement was adopted if residents chose to keep the arrangement, and never claim Candy witnessed or remembers a review he missed. If the outcome is unknown to Candy, the present-day observation or a resident's natural explanation establishes only what he can now see or hear. Deepa, Kiran, Isha, Tara, Rohan, Sandeep and the grandparents are not inserted as co-present characters. Any callback to their lives must come from scenes Candy actually experienced or information someone actually shared.
 
 
 
