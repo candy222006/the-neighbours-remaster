@@ -242,7 +242,7 @@ A revised section parser now models all 39 designated mainline screenplay units 
 
 | Route-text path | Words | At 240 wpm |
 |---|---:|---:|
-| Shortest selected-branch path | 38,094 | 2 h 42 min |
+| Shortest selected-branch path | 38,094 | 2 h 39 min |
 | Representative selected-branch path | 38,467 | 2 h 40 min |
 | Longest selected-branch path | 38,837 | 2 h 42 min |
 
