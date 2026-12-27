@@ -238,3 +238,8 @@ All remaining FLOWING DIALOGUE VARIATIONS labels in Chapters Two and Four throug
 - The first full-campaign diagnostic inventory is now in `docs/CAMPAIGN-ROUTE-INVENTORY.md`. It separates Chapter One's executable graph metric, Chapter Two's preliminary screenplay route estimate, and Chapters Three–Seven's all-branch designated-anchor inventories. These bases must not be added together and called a measured route.
 - The inventory confirms that Chapter Two's current 22,593-word preliminary shortest explicit-choice estimate is well below its approved 72,000–86,400-word player-facing target. Its 48,181-word designated scene-body inventory is itself all-branch text with stage directions, not a normal route.
 - **Next route task:** classify the 38 Chapter Two designated main-story units against the 14 implemented anchor scenes and the C2-15–C2-60 additions; identify mandatory progression, recovery, duplicate material and optional branches before expanding the shortest coherent route. Do not use free-roam or chores to close the gap.
+
+
+## Chapter Two scene-map reconciliation — 28 December 2026
+
+The 50 manuscript section headings are classified as **38 mainline units**, **3 genuinely optional/alternate sections** (C2-04, C2-13, C2-41), and **9 retired source sections** (C2-02, C2-03, C2-05–C2-11) whose material is integrated into newer mainline scenes. The runtime still exposes those nine older encounters as optional events. The screenplay now records their intended consolidated destinations; the later integration pass must decide how to retire or retain the old optional versions without double-counting or duplicate scheduling. See `docs/CAMPAIGN-ROUTE-INVENTORY.md` for the full mapping.
