@@ -3839,3 +3839,93 @@ Chapter Two is not ready to call playable until:
 
 
 
+
+
+## C2-60 — A page that belongs to her
+
+**Provisional window:** Saturday 27 June, morning.  
+**Location:** Shetty home.  
+**Cast:** Isha; Candy. Isha is scheduled at home on Saturday morning.  
+**Mainline role:** Give Isha a personal creative beat beyond the neighbourhood notice. She is a visual-communication student with her own coursework and preferences. Candy may offer an observation, but he does not become her editor or decide the final design.
+
+Isha has a laptop open on the dining table and three printed versions of the same page arranged beside it. A ruler lies across one corner. She has marked the margins in pencil, then erased the marks and drawn them again.
+
+**ISHA:** Don't look at the one on the left first.
+
+I ask why.
+
+**ISHA:** Because that's the version I already know is wrong.
+
+She turns the other two pages towards me. They are for a college exercise: communicate a simple idea using only type, spacing and a small set of shapes. No photographs. The brief is deliberately narrow, but she has found several ways to make it difficult.
+
+One version is easy to read but feels too much like a notice. Another has a stronger visual rhythm, but the most important line disappears when the page is viewed from a little distance. The third is somewhere between them.
+
+**ISHA:** I keep fixing one thing and breaking another.
+
+If Candy saw C2-22, Isha mentions that the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is different: it is not meant to tell someone where to go or what happened. If Candy missed that scene, she simply explains the college brief and the three versions.
+
+She points to the empty space at the bottom of the page.
+
+**ISHA:** I could fill this. It would make the layout look finished. But the page gets heavier every time I add something.
+
+I ask what the exercise is supposed to make someone notice.
+
+**ISHA:** That's the question. The brief says the idea should be clear, but it doesn't say the page has to explain everything.
+
+She is not asking for a mark or a professional judgement. She wants to see whether someone who has not spent the morning staring at the layout can tell what the page is doing.
+
+**CHOICE — How do you look at the three versions?**
+
+- **Describe what catches your eye first, without choosing a winner.**  
+  Candy can point to the large line, the shape, the empty space or the way the eye moves down the page. Isha asks one follow-up about whether that first impression matches the idea she intended. She writes the observation in the margin but does not change the design immediately.
+
+- **Ask what she wants the viewer to understand before anything else.**  
+  Isha explains the idea in one sentence. She notices that the third version communicates it more clearly, but she still likes the rhythm of the second. She decides to test whether the second can keep its personality without hiding the important line.
+
+- **Ask whether the page works from the doorway.**  
+  She looks up, carries the print to the doorway and holds it at arm's length. The smaller line disappears. She laughs because she had been checking it from a few inches away. She marks the type size for another test, not a complete redesign.
+
+- **Tell her you would rather not pretend to be the judge.**  
+  Isha nods. **ISHA:** Fair. I don't need another person telling me which one is pretty.  
+  She closes the laptop for a moment and explains the brief in her own words. The next decision becomes clearer once she says what she wants the page to do.
+
+Kabir passes through the room looking for a pencil. He stops when he sees the prints.
+
+**KABIR:** Is that a map?
+
+**ISHA:** No.
+
+**KABIR:** It looks like one.
+
+**ISHA:** That's because you think every page is a map.
+
+He looks at the three versions again, then points to the largest shape.
+
+**KABIR:** That one is a door.
+
+Isha starts to correct him, then pauses. She asks what makes it look like a door. Kabir says the shape is tall and the smaller line looks like a handle. He is not trying to help with the assignment; he is explaining what he sees.
+
+Isha looks at the page again.
+
+**ISHA:** I didn't intend that. But I can see why you thought it.
+
+Kabir takes the pencil he came for and leaves. Isha does not add a door or turn the exercise into a joke. She simply writes down the observation. A page can be read differently from the way its designer expects.
+
+**ISHA:** That's useful. Not because he's right about the assignment. Because I know what the shape is doing now.
+
+She places the three versions side by side again. The first is still too plain. The second is still difficult to read. The third is not finished, but she can see what needs to change.
+
+I ask whether she will submit it today.
+
+**ISHA:** No. I want to print it once more and look at it tomorrow. If I keep changing it while I'm tired, I'll start fixing things that aren't broken.
+
+She gathers the pages, but leaves the third version on the table. The noticeboard design and the coursework are separate. The first needed to be understood by people arriving late; this one needs to communicate an idea without losing its visual character.
+
+**ISHA:** I like doing the practical stuff. I just don't want every page I make to become a notice for somebody else.
+
+She says it lightly, without complaint. The neighbourhood notice was a real piece of work, and she is glad she could help. This assignment is hers in a different way.
+
+Before Candy leaves, she asks which version he would remember if he saw it again tomorrow. If he answers, she listens and writes down the reason, not the verdict. If he does not choose, she leaves the pages as they are.
+
+**Continuity:** This is Isha's independent college work, not a continuation of the neighbourhood notice. If C2-22 was seen, it may inform her thinking about first impressions, but the assignments remain distinct. Isha owns the design and final submission. Kabir's observation is a child's interpretation, not a design instruction. No new deadline or academic outcome is fixed.
+
