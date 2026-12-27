@@ -247,4 +247,9 @@ The 50 manuscript section headings are classified as **38 mainline units**, **3 
 
 ## Chapter Two expansion update — C2-61 — 28 December 2026
 
-C2-61, “The town between showers,” is now a screenplay-only mainline anchor at Meera's home on Wednesday 17 June evening. It introduces her independent monsoon photo essay and does not repeat the square's practical photo record or her freelance work. C3-02 conditionally recalls the working note only if Candy saw C2-61; otherwise the project is introduced without a false shared memory. The mainline screenplay inventory is now approximately 49,453 scene-body words across 39 designated units. The preliminary shortest explicit-choice estimate remains stale until this new conditional scene and its recovery path are included in a fresh route calculation.
+C2-61, “The town between showers,” is now a screenplay-only mainline anchor at Meera's home on Wednesday 17 June evening. It introduces her independent monsoon photo essay and does not repeat the square's practical photo record or her freelance work. C3-02 conditionally recalls the working note only if Candy saw C2-61; otherwise the project is introduced without a false shared memory. The mainline screenplay inventory is now approximately 48,146 scene-body words across 39 designated units. The preliminary shortest explicit-choice estimate remains stale until this new conditional scene and its recovery path are included in a fresh route calculation.
+
+
+## Chapter Two fresh section-count note — 28 December 2026
+
+The approximate 49,453-word figure is superseded by a fresh parser count of **48,146 section words across 39 designated mainline screenplay sections**, including C2-61. The count includes all authored branches, stage directions, metadata and continuity notes; it is not a player route. The previous 22,593 shortest explicit-choice estimate predates C2-61 and remains provisional until route accessibility and missed-scene recovery are modelled.
