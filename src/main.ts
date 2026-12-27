@@ -145,7 +145,7 @@ app.innerHTML = `
       <div class="title-composition">
         <div class="title-brand">
           <span class="title-kicker">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</span>
-          <h1>THE <em>NEIGHBOURS</em></h1>
+          <h1><span>THE</span><em>NEIGHBOURS</em></h1>
           <p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p>
         </div>
         <nav class="title-actions" aria-label="Main menu">
