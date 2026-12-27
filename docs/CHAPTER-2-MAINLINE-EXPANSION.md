@@ -853,12 +853,46 @@ C2-22 already establishes the limit of the notice: it can explain the temporary 
 
 **Provisional window:** Sunday 28 June, evening.  
 **Location:** Grandparents' veranda.  
-**Cast:** Candy and Ajja, who is home during the evening.  
-**Mainline role:** Give Candy and Ajja a quiet shared moment about being comfortable together without turning every evening into a conversation or a tour.
+**Cast:** Candy, Ajja and Ajji, both at home during the evening.  
+**Mainline role:** Give Candy a quiet family moment and show Ajja and Ajji disagreeing comfortably about a small household detail without turning every difference into a lesson.
 
 The square was nearly empty when I passed it on the way home. The bench was unoccupied. The tree moved slightly in the evening air. Nothing looked wrong. There simply wasn't anyone there at that moment.
 
-Ajja is on the veranda with the radio playing softly. He turns the volume down when I sit nearby, but does not switch it off.
+Ajja is on the veranda with the radio playing softly. Ajji is moving a small seat away from the doorway. Ajja looks up from his chair.
+
+**AJJA:** I thought we were keeping it there.
+
+**AJJI:** We were. It keeps getting in the way when someone carries something through.
+
+**AJJA:** It is easy enough to move.
+
+**AJJI:** Then it is easy enough to put back.
+
+They both pause. Ajja says he likes having the seat near the doorway because he can sit there after his walk. Ajji says she likes the passage clear, especially when she has a tray or a bag in her hands. Neither is angry. They are describing two ordinary uses of the same space.
+
+I ask whether they want me to move it.
+
+Ajji says I can if I want, but she does not want to make it my job. Ajja says it is not heavy. They look at each other, then at the seat.
+
+**CHOICE**
+
+- **Offer to move it to the side for tonight.**  
+  Ajji thanks me. Ajja says he can bring it back tomorrow if he wants it near the doorway. The arrangement remains temporary.
+
+- **Ask which position they prefer.**  
+  **AJJA:** I like it here.  
+  **AJJI:** I like the other place.  
+  **AJJA:** Then we have identified the disagreement.  
+  They leave it where Ajji has moved it for now.
+
+- **Suggest trying the other position for a few days.**  
+  Ajji says a few days is reasonable, not a permanent experiment. Ajja agrees that he can sit somewhere else in the meantime.
+
+- **Say you don't mind either way.**  
+  **AJJA:** Good. It isn't your decision to make.  
+  Ajji smiles and returns to what she was doing.
+
+The seat is left beside the veranda wall. Ajja turns the radio down when I sit nearby, but does not switch it off.
 
 After a while, he asks whether I expected the square to be busier.
 
@@ -876,16 +910,9 @@ He remembers that when I was younger, the visits were short. He used to point ou
 
 **AJJA:** You don't have to make a visit out of every evening.
 
-The radio continues at a low volume. We sit for a while without speaking. It feels different from being alone in a room; someone is there, but neither of us has to perform a conversation.
+The radio continues at a low volume. Ajji finishes her work and sits for a few minutes. The three of us share the veranda without needing to keep a conversation going.
 
-**CHOICE**
-
-- **Sit with Ajja for a little longer.** He shifts slightly to make room. The two of us listen to the radio without speaking.
-- **Ask him what he likes about the quiet hour.** He says there is no particular thing to do. That is the point. He can pause without needing to explain why.
-- **Say you would rather go inside.** Ajja accepts it. Leaving is not a rejection of the company.
-- **Tell him you are still getting used to being here for ordinary evenings.** He says that will happen gradually. A longer stay does not mean every day has to feel familiar at once.
-
-We remain on the veranda until the radio programme changes. Ajja does not turn the moment into a lesson about the neighbourhood. It was simply an evening he wanted to share, with enough quiet left in it for both of us.
+The small seat has not been permanently assigned to one place. Nobody has been given a new task. The evening ends with the ordinary comfort of a family that can disagree, adjust and leave one thing undecided.
 
 
 
