@@ -145,4 +145,18 @@ The game uses a **small number of consequential dialogue choices per chapter**, 
 - A choice should not make the player fear that selecting one response permanently locks away unrelated scenes. Preserve missed-scene recovery and conditional callbacks.
 - Where a first draft contains several response variants for one conversation, consolidate them into a single natural exchange unless one option creates a distinct, meaningful consequence.
 
-The chapter scripts' dated **Chapter-level choice maps** identify the intended player-facing prompts for Chapters Three–Seven. Their remaining provisional choice labels are response variations for editorial conversion, not permission to display a menu.
+The chapter scripts' dated **Chapter-level choice maps** identify the intended player-facing prompts for all seven chapters. The current campaign target is:
+
+| Chapter | Major story-choice moments | Reason |
+|---|---:|---|
+| One | 4 | Arrival and first-week participation, one meaningful contribution, Sunday route and closing reflection. |
+| Two | 7 | A longer two-week chapter with several distinct resident-led arcs and shared-space decisions. |
+| Three | 3 | Meera's paid-use request, Ananya's client explanation and Meera's consent boundary. |
+| Four | 3 | Meera's assignment scope, the family's final evening and the school-activity proposal. |
+| Five | 2 | Candy's participation in the open afternoon and one response to the residents' disagreement. |
+| Six | 3 | The grandparents' reflection, outing plan and Candy's attendance. |
+| Seven | 4 | Rohan's invitation, the grandparents' separate plans, Candy's open afternoon and a closing reflection. |
+
+These are **major dialogue/story choices**, not a cap on ordinary life-simulation activity. The player may still decide where to go, whether to join an outing, what to do with an afternoon or whether to leave a conversation. Those are everyday agency and should not be padded with extra dialogue menus. Ordinary greetings, follow-up questions and small-talk branches should flow as authored conversation.
+
+Chapter One's current runtime still contains more choice arrays than this editorial target, including optional dialogue topics and activity routing. The later narrative/runtime consolidation must separate meaningful story decisions from ordinary activity selection; do not claim the target is already implemented. Chapters Three–Seven's remaining provisional response variants are not permission to display menus.
