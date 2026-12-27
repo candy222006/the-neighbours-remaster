@@ -1,3 +1,12 @@
+## Current handoff override — 28 December 2026 (Chapter Two dialogue-choice consolidation)
+
+- **Chapter Two choice map:** five intended player-facing moments remain: C2-28 (reversible shared-space next step), C2-43 (Devika's agreement boundary), C2-47 (Meera's consent decision), C2-58 (Rohan's invitation approach), and C2-60 (Isha's design perspective).
+- **All other provisional Chapter Two CHOICE blocks** are now labelled as flowing-dialogue variations, not player prompts. This applies to the first-draft screenplay and is a target for the later consolidated screenplay/runtime pass; it does not claim the current partial runtime already follows the new cadence.
+- **Updated files:** docs/CHAPTER-2-SCRIPT.md and docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md.
+- **Next:** continue the mainline route expansion and integration. The 5–6-hour Chapter Two target and eight-hour normal-playthrough campaign target remain unmet. Chapter One's current runtime/story interaction density still needs its own audit.
+- **Scope:** narrative documentation only; no runtime choice resolver or save behaviour changed.
+
+
 ## Current handoff override — 28 December 2026 (chapter choice cadence and final-chapter consolidation)
 
 - **Branch:** story/chapter-three-first-draft; PR #224 remains the active narrative PR.
