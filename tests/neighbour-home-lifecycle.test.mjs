@@ -26,3 +26,11 @@ test('leaving a neighbour home clears the active visit and returns to the lane b
   assert.ok(leave.indexOf('activeNeighbourVisit = endNeighbourHomeVisit') < leave.indexOf('save(true)'));
   assert.match(leave, /\$\('#home-exploration-modal'\)\.hidden = true/);
 });
+
+test('restored neighbour-room access uses the same normalized flags retained in the loaded save', () => {
+  const restoreStart = main.indexOf('function restoreSave(raw: string): boolean');
+  const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
+  const restore = main.slice(restoreStart, restoreEnd);
+  assert.match(restore, /invited: state\.flags\.includes\('home-invited:'/);
+  assert.doesNotMatch(restore, /invited: typeof candidate\.flags === 'object'[\s\S]{0,180}candidate\.flags\.includes\('home-invited:'/);
+});
