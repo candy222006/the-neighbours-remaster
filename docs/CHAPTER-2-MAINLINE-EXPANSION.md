@@ -1227,131 +1227,36 @@ Before I leave, she says that a temporary trial can move forward without pretend
 **Provisional window:** Friday 26 June, evening.  
 **Location:** Town square, with only residents who are actually scheduled and available.  
 **Cast:** Variable; one resident can carry the scene. Do not force a full-cast meeting.  
-**Mainline role:** Establish the trial's limited purpose and observation questions without turning preparation into a committee meeting.
+**Mainline role:** Set the trial's limited purpose and a few observable questions without turning preparation into a committee meeting.
 
 The square looks almost unchanged. The bench is still where it was earlier in the week. The noticeboard has a cleaner sheet, but the old pinholes remain around its edges.
 
-A resident is checking the temporary chalk and the clear space beside the bench. Another person passes through without stopping. The scene selects whichever already-introduced resident is present; the others are not mentioned as if they attended.
-
-If Ananya is present, she says the trial should answer whether the route remains comfortable when the bench is occupied. If Meera is present, she says any photographs will record time and position, not approval. If Devika is present, she says the notice must continue to describe the arrangement as temporary. If Kiran is present, he repeats that a trial is not a professional safety inspection. If Deepa is present, she asks whether the open patch remains useful when children are around. These lines are independent and omitted when the speaker is absent.
-
-The resident who is present asks what Candy thinks the trial should prove.
+One resident checks the temporary mark beside the bench. Another person passes through without stopping. The resident asks what I think the trial should prove.
 
 I say it should show whether the arrangement works.
 
-**RESIDENT:** "Works for whom, and at what hour?"
+**RESIDENT:** Works for whom, and at what hour?
 
 The question is not hostile. It exposes how broad the word *works* can become.
 
+If Ananya is present, she says the residents should notice whether the route remains comfortable when the bench is occupied. If Meera is present, she says any photograph should record time and position, not approval. If Devika is present, she says the notice must continue to describe the arrangement as temporary. If Kiran is present, he says the trial is not a professional safety inspection. If Deepa is present, she asks whether the open patch remains useful when children are around. These comments are included only when the speaker is actually there.
+
 **CHOICE**
 
-- **Say the trial should check whether people can pass without moving around the bench.**  
-  The resident agrees that this is observable. It does not answer every question, but it gives the residents something concrete to notice.
+- **Check whether people can pass comfortably when the bench is occupied.** The resident agrees that this is observable. It does not answer every question, but it gives the trial a clear purpose.
+- **Check whether the shaded place remains useful as the light moves.** The resident says that matters too, provided the residents do not confuse comfort at one hour with comfort throughout the day.
+- **Leave room for an unexpected observation.** The resident likes that. The trial should not be so tightly defined that people ignore something they had not thought to ask.
+- **Say the residents should not expect a final answer tomorrow.** The resident agrees. A short trial can reveal a problem or suggest a better option. It cannot turn two weeks of discussion into certainty.
 
-- **Say it should check whether the bench remains useful when the shade moves.**  
-  The resident says that is also observable, provided people do not confuse comfort at one hour with comfort throughout the day.
+They agree to keep the observation simple. Nobody will be assigned to stand beside the bench, count people or collect a report from every passer-by. Residents can share what they notice when they naturally meet. If a specific concern needs a written report, that can be considered separately.
 
-- **Say the trial should reveal what the residents have not thought to ask.**  
-  The resident likes the humility of that answer. They can leave room for unexpected observations without pretending to predict them all.
+The resident checks that the temporary mark does not obstruct the path. No one is asked to stay at the square. Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
 
-- **Say the residents should not expect a final answer tomorrow.**  
-  The resident agrees. A short trial can reveal a problem or suggest a better option. It cannot turn two weeks of discussion into certainty.
+The resident says the trial should not become a test of whether people are considerate enough.
 
-Before leaving, the resident checks that the chalk is temporary and that the path is not obstructed. No one is assigned to remain at the square. The trial can begin when people naturally use the space.
+**RESIDENT:** We shouldn't need everybody to behave perfectly for the layout to work.
 
-The scene closes with Candy free to leave. Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
-
-
-The resident who is present asks whether Candy thinks people will remember what they are supposed to observe. I say they might remember the bench and forget the other questions.
-
-**RESIDENT:** "Then we should keep the questions short."
-
-They suggest three observations: whether people can pass when the bench is occupied, whether the shaded edge remains useful, and whether someone arriving from the green path can understand the temporary arrangement. The list is not a scorecard. Nobody will be asked to stand beside the bench and count people.
-
-If Ananya is present, she says the layout should be judged by how it works, not how closely it matches her drawing. If Meera is present, she says the camera will stay down unless someone has agreed to be included and the image has a clear purpose. If Devika is present, she says a person who raises a concern is not automatically volunteering to solve it. The scene includes only the lines supported by the characters actually present.
-
-I ask whether someone should be responsible for collecting the observations.
-
-**RESIDENT:** "We can each remember what we noticed. If we decide we need a written record, we can agree on that later. I don't want to appoint somebody before we know whether the trial needs one."
-
-The resident says the trial should not make the square feel like a workplace. People should be able to use it normally. They can notice what happens while going about their day.
-
-**CHOICE — How formal should the trial be?**
-
-- **Keep three simple questions and no assigned observer.**  
-  The resident agrees. People can share what they noticed when they have a chance, without turning the afternoon into a scheduled inspection.
-- **Ask one person to keep a short note.**  
-  The resident says that could help, but only if someone freely offers and the task stays small. No one should be nominated by default.
-- **Use photographs as the main record.**  
-  The resident says photographs can help with layout comparisons, but they cannot record every person's experience or imply consent. They should remain one optional source.
-- **Let people use the space without thinking about the trial.**  
-  The resident agrees that this is important. If the arrangement only works when everyone is concentrating on it, it may not work as an ordinary shared place.
-
-The resident looks towards the bench and then back at the notice. Nothing else needs to be prepared. The temporary layout can be tried without a ribbon, a speech or a person assigned to supervise it.
-
-Candy is free to leave. The next day will belong to the residents and to anyone who happens to use the square.
-
-
-The resident asks what would happen if the trial revealed that the bench should return to its earlier position. I say then the residents could move it back.
-
-**RESIDENT:** "Good. We should be able to say that without calling the trial a failure."
-
-They explain that the point of trying something is not to defend it afterwards. If the residents discover that the arrangement creates a new inconvenience, they should be able to reverse it. If they discover that one part works and another does not, they can keep the useful part and change the rest.
-
-I ask whether people might become frustrated by a process that keeps changing.
-
-The resident says they might, which is why the changes should be limited and explained. Constantly moving things without a reason would make the square confusing. A small number of deliberate tests is different from improvising every day.
-
-**CHOICE — What should make a change worth trying?**
-
-- **A repeated observation from more than one time of day.** The resident says that is useful, though a single serious concern may still need attention.
-- **A practical difficulty that can be described clearly.** They agree; a person should not need a perfect solution to raise a problem.
-- **A change that can be reversed without expense or damage.** They like this as a principle for the current trial.
-- **A preference shared by most residents.** They say preference matters, but it should not override a clear access or safety concern.
-
-The resident says the trial should leave the square easier to understand, not harder. If the residents cannot explain what changed and why, they should pause before changing anything else.
-
-The resident says that a useful trial should be small enough to understand and small enough to reverse. If the residents change the bench, the notice and the responsibility arrangement all at once, they will not know which change made the difference.
-
-**RESIDENT:** "One change at a time gives us a better chance of learning something."
-
-I ask whether that will make the trial too slow.
-
-The resident says it may take longer than a quick vote, but the trial is only useful if the residents can understand what they are testing. They do not need to keep every detail fixed. They need to know what changed and why.
-
-**CHOICE — What should remain constant during the first test?**
-
-- **The notice wording.** This makes the physical layout easier to compare.
-- **The bench position.** This makes the notice and route easier to evaluate.
-- **The open patch.** This keeps one existing use available while the bench is tested.
-- **The trial's temporary status.** This should remain clear regardless of what else changes.
-
-The resident says the residents can choose which element to test first, but they should not make several unrelated changes and then call the result evidence. The preparation is complete. The square can return to ordinary use until the trial begins.
-
-The resident says the trial should not require people to behave differently just because the residents are watching. If someone normally sits for five minutes, they should be able to sit for five minutes. If someone normally passes through, they should be able to pass through.
-
-**RESIDENT:** "The place should work when we're not standing beside it."
-
-I ask whether the residents need to explain the trial to everyone who uses the square.
-
-They say the notice should make the temporary arrangement understandable, but nobody needs to give a speech. A person who has a question can ask. A person who does not care about the trial can continue with their day.
-
-The resident says this is the last preparation they need: the trial should be visible enough to understand and ordinary enough to use.
-
-They check the path once more, then leave. No one is asked to remain on duty. The square is ready for the next day.
-
-The resident says the trial should not be treated as a test of whether residents are considerate enough. It is a test of whether the arrangement gives people room to use the square.
-
-**RESIDENT:** "We shouldn't need everybody to behave perfectly for the layout to work."
-
-They say that people will sometimes stop unexpectedly, move slowly, or come through at the same time. The residents should not treat ordinary movement as a failure. They should look for repeated difficulties that the layout can reasonably reduce.
-
-I ask whether the residents should write down every observation.
-
-The resident says no. A short note about a clear difficulty is enough. The trial should remain part of ordinary use, not become an exercise that makes people self-conscious.
-
-They decide not to assign an observer. The residents can share what they notice when they naturally meet. The square is ready for the next day.
----
+I leave the square with no task to complete. The residents have agreed on what they want to notice, not on what the result must be.
 
 
 
