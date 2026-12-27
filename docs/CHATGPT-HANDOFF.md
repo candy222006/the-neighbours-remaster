@@ -1,3 +1,14 @@
+## Current handoff override — 27 December 2026 (Chapter Two shared-space close boundary)
+
+- **Branch:** `story/chapter-two-shared-space-close-guard`, based on main `a994b1934ddb00215f08665b550e4759fbc64263`; review PR to follow. This is a separate narrative correction from Tuesday-evening PR #190.
+- **Audit finding:** the shared-space resolver could still offer its unfinished opening or trial on a later Saturday after the C2-14 date-boundary close. The close event explicitly ends Chapter Two, so those Chapter Two-only stages must not reopen afterward.
+- **Correction:** `getSharedSpaceArcEvent` now returns no event when `chapter-two-complete` is present. Added regression coverage for both an unfinished opening and an unfinished trial after closure.
+- **Files:** `src/story/arcs/shared-space.ts`, `tests/chapter-two-shared-space.test.mjs`, this handoff.
+- **Verification:** exact-head CI pending after PR creation. No manual playthrough or device test claimed.
+- **Next:** continue the Chapter Two route/knowledge audit, especially outcomes that should remain available as long-form personal arcs versus scenes that belong strictly inside the two-week chapter window.
+
+---
+
 ## Current handoff override — 27 December 2026 (wardrobe and Mitra Garments merged)
 
 - **Main baseline:** `7e3274736a718bda108d596d59305c0aa8365825`.
