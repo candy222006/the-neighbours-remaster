@@ -81,7 +81,7 @@ export function resolveRoomNavigation(
     if (!current) return { ok: false, reason: 'unknown-room' };
     const target = grandparentsRoom(targetRoomId);
     if (!target) return { ok: false, reason: 'unknown-room' };
-    if (!current.connections.includes(targetRoomId)) return { ok: false, reason: 'not-connected' };
+    if (!current.connections.some(connectionId => connectionId === targetRoomId)) return { ok: false, reason: 'not-connected' };
     return { ok: true, roomId: target.id, title: target.title };
   }
 
