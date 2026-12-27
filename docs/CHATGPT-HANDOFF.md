@@ -1,3 +1,16 @@
+## Current handoff override — 27 December 2026 (NPC social memory v1 in progress)
+
+- **Base main:** `9d34c6d1f14c89fa278be740223c967798c2325d`; post-merge main CI #52030640792 passed.
+- **Active branch:** `world/npc-social-memory-v1`.
+- **Runtime files:** `src/world/social-memory.ts` (new), `src/world/ambient-social.ts`, `src/main.ts`; test `tests/social-memory.test.mjs` (new).
+- **Documentation:** this handoff, roadmap, and the living-world social simulation research brief.
+- **Feature:** separate participant-only shared conversation memory. The daily-life view records eligible ambient conversations for the current world window across market, home, square and café; event IDs are idempotent. Each record stores group/topic, world window, location, participant IDs, visibility and an explicit participant-only `knownBy` audience. Later group conversations can include a short authored callback to a recent topic only if all current participants know it. Callback history expires after 14 in-game days; ledger cap 120.
+- **Save:** version 10; v9 and v8 slot-key prefixes migrate forward. Old saves with no `socialMemories` field load an empty ledger. The NPC ledger is not the player `MemoryBook`; no player relationship, story, journal, economy or pet state is changed by autonomous memory recording.
+- **Boundaries:** no private fact propagation, no global town gossip, no numeric NPC relationship graph, no continuous simulation, no pet runtime or invented pet canon.
+- **Verification:** CI not yet run for this branch. No manual playthrough or Android/desktop device test claimed.
+- **Coordination:** Mira's PR #165 pet research has its art-availability correction and is rebased to this base main; its exact-head CI is still running. Mira completed a read-only review of PR #174 and suggested an additional end-to-end test for completed-join UI suppression; no blocker was found.
+- **Next:** run exact-head CI, fix any type/test/build failures, ask Mira for a read-only knowledge-boundary and migration review on this branch, then merge only when green.
+
 ## Current handoff override — 27 December 2026 (ambient social Phase 2 merged)
 
 - **Latest merged main:** `e30ce41adca25a19cac0e2ee1bc559648722e340`. PR #174 adds deterministic NPC-to-NPC conversations for Ajja/Ajji at home, Meera/Devika/Ananya at the square after the shared-space trial and Chapter Two close, and Tara/Isha/Rohan at Corner Café on Wednesday evenings after Chapter Two close.
