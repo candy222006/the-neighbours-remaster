@@ -1,0 +1,37 @@
+export type FreelanceTask = {
+  id: string;
+  title: string;
+  description: string;
+  payout: number;
+};
+
+export const FREELANCE_TASKS: FreelanceTask[] = [
+  {
+    id: 'proofread-notice',
+    title: 'Proofread a short community notice',
+    description: 'Check a one-page notice for spelling, punctuation and clear wording. The brief is straightforward and the deadline is today.',
+    payout: 80
+  },
+  {
+    id: 'format-document',
+    title: 'Format a small document',
+    description: 'Tidy headings, spacing and paragraph styles in a short document so it is ready to share.',
+    payout: 100
+  },
+  {
+    id: 'organise-reference-sheet',
+    title: 'Organise a reference sheet',
+    description: 'Arrange a handful of supplied notes into a clean, readable reference sheet.',
+    payout: 120
+  }
+];
+
+export function getFreelanceTask(dayIndex: number): FreelanceTask | null {
+  if (!Number.isSafeInteger(dayIndex) || dayIndex < 0 || FREELANCE_TASKS.length === 0) return null;
+  return FREELANCE_TASKS[dayIndex % FREELANCE_TASKS.length];
+}
+
+export function getFreelanceCompletionFlag(dayIndex: number): string | null {
+  if (!Number.isSafeInteger(dayIndex) || dayIndex < 0) return null;
+  return 'freelance-work-completed:' + dayIndex;
+}
