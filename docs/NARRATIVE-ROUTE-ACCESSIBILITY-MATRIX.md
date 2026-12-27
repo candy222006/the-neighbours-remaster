@@ -30,6 +30,12 @@
 
 **Current state:** Fourteen implemented anchor scenes, plus a resolver and tests. The three companion packs and mainline candidates remain unimplemented.
 
+### Chapter Two duration and expansion status
+
+The approved chapter target is **5–6 hours of player-facing main authored story** (72,000–86,400 words at 240 wpm), excluding optional scenes, free-roam, travel and everyday activities. The new screenplay-only `docs/CHAPTER-2-MAINLINE-EXPANSION.md` contains 26 provisional candidates (C2-15–C2-40), approximately 23,968 scene-body words including all choice branches and stage directions. This is an initial draft volume, not the shortest route's player-facing count; it does not meet the target and is not implemented.
+
+The expansion must be deepened and its route measured before Chapter Two can be called complete. Keep C2-02–C2-11 and C2-13 optional unless a specific piece is selectively absorbed without losing its independent value. New scene windows and fallbacks are proposals pending schedule/resolver audit. C2-01 currently selects Ananya, Meera or Devika based on prior meeting flags; ensure a normal route always has a valid recovery path if none of those introductions was experienced.
+
 ### Mainline spine
 1. Residents reveal different uses and priorities for the square.
 2. The player learns the difference between a shared expectation and an assigned duty.
