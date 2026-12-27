@@ -64,6 +64,7 @@ export const WORLD_ACTIVITIES: DailyActivity[] = [
   { id: 'visit-store', label: 'Stop at Ravi Stores', description: 'The ceiling fan hums above the biscuit jars. Ravi uncle recognises you and asks how the grandparents are doing.', locationId: 'provision', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'visit-bakery', label: 'Stop at Kavya’s Bakery', description: 'Fresh trays are being brought out behind the glass counter. The smell of warm buns reaches the pavement.', locationId: 'bakery', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'visit-pharmacy', label: 'Stop at Sahana Pharmacy', description: 'A quick stop for everyday essentials. Sahana is behind the counter and the shelves are neatly labelled.', locationId: 'pharmacy', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
+  { id: 'visit-clothing-shop', label: 'Browse the everyday clothing shop', description: 'A small, carefully arranged shop with breathable shirts, comfortable trousers and complete outfits for ordinary days.', locationId: 'clothing-shop', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'visit-market', label: 'Browse the morning market', description: 'Canvas awnings rustle above the produce crates. Vendors are arranging the morning deliveries.', locationId: 'market', periods: ['MORNING', 'AFTERNOON'] },
   { id: 'visit-cafe', label: 'Stop at The Corner Café', description: 'The front windows are open to the breeze. A few tables are free, and the coffee machine is already running.', locationId: 'cafe', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'tea-break', label: 'Have tea at the old junction', description: 'A steel tumbler arrives warm. The regulars are halfway through a discussion that began before you got there.', locationId: 'tea', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
@@ -188,6 +189,7 @@ const PUBLIC_PLACE_ACTIVITY_IDS: Partial<Record<LocationId, string>> = {
   tea: 'tea-break',
   bakery: 'visit-bakery',
   pharmacy: 'visit-pharmacy',
+  'clothing-shop': 'visit-clothing-shop',
   market: 'visit-market',
   cafe: 'visit-cafe'
 };
