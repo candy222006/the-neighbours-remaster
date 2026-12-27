@@ -906,34 +906,47 @@ I continue towards the lane. I do not take a photograph or write a report. I sim
 **Provisional window:** Monday 22 June, afternoon.  
 **Location:** Town square noticeboard.  
 **Cast:** No face-to-face appearance; a short note signed by Kavitha and Sandeep is pinned to the existing board.  
-**Mainline role:** Make their availability constraint visible without inventing a new meeting, group chat or contact system.
+**Mainline role:** Make their availability constraint visible without inventing a new meeting, group chat or contact system. Show that a shared decision needs a way to remain understandable to people who cannot attend every conversation.
 
-The noticeboard now carries Devika's revised temporary-trial wording. The responsibility boundary is visible in the main text, and the page does not pretend that a permanent arrangement has been approved. Beneath it is a handwritten, dated note from Kavitha and Sandeep explaining that they could not attend the recent discussion because their evening routines did not line up with the meeting time.
+The noticeboard has collected another layer of paper. A faded tuition notice curls at one corner. Someone has pinned a lost-key message beneath a small advertisement for a tailoring service. The temporary-trial notice is near the middle, where it can be seen from the path without covering the older announcements.
 
-They do not ask the residents to stop the trial. They also do not want their absence counted as agreement.
+I stop because there is a handwritten note beneath it. It is dated and signed by Kavitha and Sandeep.
 
-The note says they would like the current arrangement to remain easy to understand when they pass through. If they notice a specific problem, they will raise it in the ordinary way they speak with neighbours. They are not volunteering to collect comments from other households or to maintain the noticeboard.
+They explain that they could not attend the recent discussion because their evening routines did not line up with the meeting time. They do not ask the residents to stop the trial. They also do not want their absence counted as agreement.
 
-Devika's updated notice keeps the trial separate from any future agreement. It says no resident has been assigned a permanent duty, and it leaves any later discussion about expenses or maintenance for a separate decision. The page points only to an existing way of speaking with neighbours; it does not invent a coordinator or a new contact system.
+The note is short, but I read it twice. It says they would like the current arrangement to remain easy to understand when they pass through. If they notice a specific problem, they will raise it in the ordinary way they speak with neighbours. They are not volunteering to collect comments from other households or to maintain the noticeboard.
 
-I read it twice. It is not a formal objection. It is a small correction to an assumption the residents might otherwise make.
+The wording is careful without sounding formal. They are not asking for a separate meeting or demanding that the trial wait for them. They are simply making sure nobody mistakes silence for approval.
 
-**CHOICE**
+The notice above it carries Devika's revised temporary-trial wording. The responsibility boundary is visible in the main text, and the page does not pretend that a permanent arrangement has been approved. It says what is being tested and keeps any later discussion about expenses or maintenance separate from the current trial.
 
-- **Treat the note as a reminder that absence is not consent.**  
-  Candy recognises that the residents can continue the temporary trial without claiming everyone has approved it.
+I look from one page to the other. The notice explains the arrangement. The handwritten note explains a limit on what the residents can assume about the people who were not in the room.
+
+It occurs to me that a meeting can be useful and still be a poor record of what everyone thinks. People have work, family routines, errands and reasons to be somewhere else. If only the people who attend are counted, the decision may look more settled than it is.
+
+The note does not say Kavitha and Sandeep oppose the trial. It does not say they support every part of it. It gives the residents a more accurate description: they know what is being tried, they can use the space, and they have not agreed to anything beyond that.
+
+**CHOICE — How do you read the note?**
+
+- **Treat it as a reminder that absence is not consent.**  
+  I understand that the residents can continue the temporary trial without claiming everyone has approved it. The note does not undo the work already done; it prevents the work from being described too confidently.
 
 - **Treat it as a request for clearer information.**  
-  Candy notices that the notice should explain what is currently being tested, not require people to reconstruct the earlier discussion.
+  I notice that the notice should explain what is currently being tested, not require people to reconstruct the earlier discussion. Someone arriving late should be able to understand the present arrangement without needing a full account of every conversation.
 
 - **Wonder whether the residents should arrange another meeting.**  
-  The note does not ask for one. A different meeting time might help some people and exclude others; the residents should not assume a new meeting solves every availability problem.
+  I consider it, then look at the note again. It does not ask for another meeting. A different time might help some people and exclude others. The residents can keep the information visible and let people raise concerns when they naturally meet.
 
 - **Leave the note where it is and continue on.**  
-  The message has been seen. Candy does not need to become its messenger or organise a response.
+  The message has been seen. I do not need to become its messenger or organise a response. The residents can decide what to do with the information.
+
+I read the notice once more. It still has a blank review-date space. Nobody has filled it in merely to make the page look complete. The contact line is also limited to what has actually been agreed; there is no new coordinator, group chat or promise that someone will always be available.
 
 The note remains pinned beside the trial notice. It does not create a new process. It simply makes clear that people can have their own schedules and still care about what happens in a shared place.
 
+As I leave the square, I think about the difference between being included in a conversation and being expected to attend one. The residents may need to speak again, but the next conversation does not have to be the only way to understand what has happened so far.
+
+**Continuity and consequence:** Kavitha and Sandeep's note is a written contribution, not a meeting or a request for Candy to respond. Their absence must not be recorded as agreement or opposition. Do not create a group chat, new contact channel, coordinator, meeting obligation or volunteer duty from this scene.
 
 
 ## C2-26 — A game without a host
