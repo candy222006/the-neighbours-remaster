@@ -388,7 +388,7 @@ These scenes are written for first-person Candy POV. The single player-facing ch
 
 I check the side pocket of the bag again. The charger is there. So is the book I keep saying I will read when I have time. This time I have packed for more than a weekend.
 
-The invitation came a few weeks ago. Ajja asked whether I would stay for a longer stretch, not just arrive for a meal and leave again after a couple of days. He and Ajji wanted me around for some ordinary weeks. They had their own routines and did not need me to look after anything. They simply wanted me there. I talked it through with Amma and said yes.
+The invitation came a few weeks ago. Ajja asked whether I would stay for a longer stretch, not just arrive for a meal and leave again after a couple of days. He and Ajji wanted me around for some ordinary weeks. They had their own routines and did not need me to look after anything. They simply wanted me there. We talked it through at home, and I said yes.
 
 **AMMA:** You have enough clothes for a few weeks?
 
