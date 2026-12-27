@@ -338,7 +338,7 @@ At the end of the path, Lakshmi pauses to look back at the stretch they have wal
 If Candy joined her, she thanks him for coming. If he chose to leave her to the walk, the scene still gives her the same independent morning; the later conversation is simply the short version she shares at home. The walk does not advance or complete any of Lakshmi's separate phone-call stages.
 
 ## C4-08 — A room for one afternoon
-**Window:** Week Three, Thursday afternoon; optional.  
+**Window:** Week Three, Wednesday afternoon; optional.  
 **Location:** Grandparents' home, dining room.  
 **Cast:** Lakshmi, Ajji, Candy.
 
@@ -985,13 +985,13 @@ The chapter closes on the family's ordinary closeness, not a promise that every 
 
 ## Main-story accessibility additions
 - C4-04 and C4-12 are now main-story anchors for Meera's narrowed paid assignment. C4-12 recaps the enquiry if C4-04 was missed; C4-20 shows the bounded delivery and completion.
-- C4-13 and new C4-19 make Deepa and Kavitha's school-community planning thread accessible in the main story. The activity remains a proposal pending the proper school timetable; no new event or school approval is assumed.
+- C4-13 and C4-19 make Deepa and Kavitha's school-community planning thread accessible in the main story through two schedule-valid visits: Deepa at the Shetty home on a Monday morning, then Kavitha at the Nayak home on a later Monday morning. Their disagreement is carried through a one-to-one written exchange, not invented co-presence. The activity remains a proposal pending the proper school timetable; no new event or school approval is assumed.
 
 
 - C4-07 is now a main-story anchor. Lakshmi's walk and her independent routine are available on the main route; this does not complete or replace any of her existing phone-call stages.
 - C4-15 is now a main-story anchor. Nandini's project explanation and the short-summary feedback are self-contained; they do not require Candy to have completed an optional family call or earlier project conversation.
 - Both scenes retain the family's independent schedules and do not make Candy responsible for organising the visit.
-- These are screenplay-only changes. Exact runtime dates/windows, scene keys, presence gates and knowledge flags remain for the later integration pass.
+- These are screenplay-only changes. Provisional windows have been aligned to the current resident schedule where characters use ordinary home routines; the family visit itself is an authored story-specific presence override. Exact runtime dates/windows, scene keys, presence gates and knowledge flags remain for the later integration pass.
 
 ## Outcome and continuity ledger
 
