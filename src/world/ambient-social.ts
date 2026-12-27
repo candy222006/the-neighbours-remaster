@@ -1,5 +1,6 @@
 import type { LocationId } from '../story/types';
-import { peopleAt, type WorldDay, type WorldPeriod } from './daily-loop';
+import { type WorldDay, type WorldPeriod } from './daily-loop';
+import { resolveResidentCoPresence } from './resident-autonomy';
 import type { PersonalActivityEvent } from './personal-activities';
 import { getLatestSharedSocialMemory, type SocialMemoryState } from './social-memory';
 
@@ -67,8 +68,8 @@ function has(flags: string[], flag: string): boolean {
   return flags.includes(flag);
 }
 
-function allPresent(present: Set<string>, participantIds: readonly string[]): boolean {
-  return participantIds.every(id => present.has(id));
+function allPresent(groups: readonly { residentIds: readonly string[] }[], participantIds: readonly string[]): boolean {
+  return groups.some(group => participantIds.every(id => group.residentIds.includes(id)));
 }
 
 function variantIndex(items: readonly unknown[], dayIndex: number): number {
@@ -172,13 +173,10 @@ export function resolveAmbientSocialConversation(
   dayIndex: number,
   socialMemories: SocialMemoryState = { version: 1, records: [] }
 ): AmbientSocialConversation | null {
-  const present = new Set(
-    peopleAt(day, period, locationId, flags, dayIndex)
-      .filter(person => person.status === 'around')
-      .map(person => person.id)
-  );
+  const coPresence = resolveResidentCoPresence(day, period, flags, dayIndex);
+  const presentGroups = coPresence.groups.filter(group => group.locationId === locationId);
 
-  if (locationId === 'market' && period === 'MORNING' && allPresent(present, MARKET_PAIR)) {
+  if (locationId === 'market' && period === 'MORNING' && allPresent(presentGroups, MARKET_PAIR)) {
     const index = variantIndex(MARKET_MORNING_EXCHANGES, dayIndex);
     return conversation(
       'market-ramesh-leela',
@@ -200,7 +198,7 @@ export function resolveAmbientSocialConversation(
     );
   }
 
-  if (locationId === 'home' && period === 'MORNING' && allPresent(present, GRANDPARENTS_PAIR)) {
+  if (locationId === 'home' && period === 'MORNING' && allPresent(presentGroups, GRANDPARENTS_PAIR)) {
     const index = variantIndex(GRANDPARENTS_MORNING, dayIndex);
     return conversation(
       'grandparents-morning',
@@ -222,7 +220,7 @@ export function resolveAmbientSocialConversation(
     );
   }
 
-  if (locationId === 'home' && period === 'EVENING' && allPresent(present, GRANDPARENTS_PAIR)) {
+  if (locationId === 'home' && period === 'EVENING' && allPresent(presentGroups, GRANDPARENTS_PAIR)) {
     const index = variantIndex(GRANDPARENTS_EVENING, dayIndex);
     return conversation(
       'grandparents-evening',
@@ -251,7 +249,7 @@ export function resolveAmbientSocialConversation(
     has(flags, 'chapter-two-complete') &&
     has(flags, 'c2-shared-space-2-complete') &&
     ['met-ananya', 'met-meera', 'met-devika'].every(flag => has(flags, flag)) &&
-    allPresent(present, SQUARE_TRIO)
+    allPresent(presentGroups, SQUARE_TRIO)
   ) {
     const index = variantIndex(SQUARE_GROUP_EXCHANGES, dayIndex);
     return conversation(
@@ -280,7 +278,7 @@ export function resolveAmbientSocialConversation(
     period === 'EVENING' &&
     has(flags, 'chapter-two-complete') &&
     ['met-tara', 'met-isha', 'met-rohan'].every(flag => has(flags, flag)) &&
-    allPresent(present, YOUTH_TRIO)
+    allPresent(presentGroups, YOUTH_TRIO)
   ) {
     const index = variantIndex(YOUTH_GROUP_EXCHANGES, dayIndex);
     return conversation(

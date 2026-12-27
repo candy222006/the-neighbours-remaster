@@ -1,0 +1,101 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
+
+async function loadModuleGraph(path, cache = new Map()) {
+  async function compile(moduleUrl) {
+    if (cache.has(moduleUrl.href)) return cache.get(moduleUrl.href);
+    const pending = (async () => {
+      const source = await readFile(moduleUrl, 'utf8');
+      let javascript = ts.transpileModule(source, {
+        compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+      }).outputText;
+      const imports = [...javascript.matchAll(/from\s+(['"])(\.[^'"]+)\1/g)];
+      for (const match of imports) {
+        const childUrl = new URL(match[2].endsWith('.ts') ? match[2] : match[2] + '.ts', moduleUrl);
+        const childDataUrl = await compile(childUrl);
+        javascript = javascript.replace(match[0], 'from ' + JSON.stringify(childDataUrl));
+      }
+      return 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+    })();
+    cache.set(moduleUrl.href, pending);
+    return pending;
+  }
+  return import(await compile(new URL('../' + path, import.meta.url)));
+}
+
+test('off-screen resident co-presence is deterministic and contains only residents actually around', async () => {
+  const autonomy = await loadModuleGraph('src/world/resident-autonomy.ts');
+  const first = autonomy.resolveResidentCoPresence('MONDAY', 'MORNING', [], 0);
+  const repeated = autonomy.resolveResidentCoPresence('MONDAY', 'MORNING', [], 0);
+  assert.deepEqual(repeated, first);
+  assert.deepEqual(first.ambiguousResidentIds, []);
+  const home = first.groups.find(group => group.locationId === 'home');
+  assert.ok(home);
+  assert.deepEqual(home.residentIds, ['ajja', 'ajji']);
+  assert.equal(home.residentNames.length, 2);
+  assert.equal(first.groups.every(group => group.residentIds.length >= 2), true);
+  assert.equal(first.groups.every(group => new Set(group.residentIds).size === group.residentIds.length), true);
+});
+
+test('co-presence respects discovery flags and excludes busy residents', async () => {
+  const autonomy = await loadModuleGraph('src/world/resident-autonomy.ts');
+  const undiscovered = autonomy.resolveResidentCoPresence('TUESDAY', 'MORNING', [], 1);
+  assert.equal(undiscovered.groups.some(group => group.residentIds.includes('ananya')), false);
+  const discovered = autonomy.resolveResidentCoPresence('TUESDAY', 'MORNING', ['met-ananya'], 1);
+  assert.equal(discovered.groups.some(group => group.residentIds.includes('ananya')), false);
+  assert.equal(discovered.groups.some(group => group.residentIds.includes('ajja') && group.residentIds.includes('ajji')), true);
+  const marketAfternoon = autonomy.resolveResidentCoPresence('TUESDAY', 'AFTERNOON', [], 1);
+  const marketGroup = marketAfternoon.groups.find(group => group.locationId === 'market');
+  assert.ok(marketGroup);
+  assert.ok(marketGroup.residentIds.includes('ramesh-market-vendor'));
+  assert.ok(marketGroup.residentIds.includes('ajji'));
+  assert.equal(marketGroup.residentIds.includes('leela-market-vendor'), false);
+});
+
+test('co-presence remains a schedule fact while story eligibility stays outside this resolver', async () => {
+  const autonomy = await loadModuleGraph('src/world/resident-autonomy.ts');
+  const flags = ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete', 'c2-shared-space-2-complete'];
+  const window = autonomy.resolveResidentCoPresence('SATURDAY', 'AFTERNOON', flags, 26);
+  const square = window.groups.find(group => group.locationId === 'square');
+  assert.ok(square);
+  assert.deepEqual(square.residentIds, ['ananya', 'devika', 'meera']);
+  const beforeStoryGate = autonomy.resolveResidentCoPresence('SATURDAY', 'AFTERNOON', flags.filter(flag => flag !== 'c2-shared-space-2-complete'), 26);
+  assert.deepEqual(beforeStoryGate.groups.find(group => group.locationId === 'square')?.residentIds, ['ananya', 'devika', 'meera']);
+});
+
+test('a solo scheduled resident does not become a co-presence group member', async () => {
+  const autonomy = await loadModuleGraph('src/world/resident-autonomy.ts');
+  const daily = await loadModuleGraph('src/world/daily-loop.ts');
+  const flags = ['met-ananya', 'objective:ananya-lane-cleanup:accepted'];
+  const window = autonomy.resolveResidentCoPresence('SATURDAY', 'MORNING', flags, 12);
+  assert.deepEqual(window.ambiguousResidentIds, []);
+  const ananya = daily.allScheduledPeople('SATURDAY', 'MORNING', flags, 12).find(person => person.id === 'ananya');
+  assert.equal(ananya?.locationId, 'lane');
+  assert.equal(window.groups.some(group => group.residentIds.includes('ananya')), false);
+});
+
+test('every authored weekly window is deterministic and never places one resident in two co-presence groups', async () => {
+  const autonomy = await loadModuleGraph('src/world/resident-autonomy.ts');
+  const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
+  const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
+  const flags = [
+    'met-ananya', 'met-meera', 'met-devika', 'met-tara', 'met-isha', 'met-rohan',
+    'chapter-two-complete', 'c2-shared-space-2-complete',
+    'objective:ananya-lane-cleanup:accepted'
+  ];
+
+  for (let dayIndex = 0; dayIndex < days.length; dayIndex += 1) {
+    for (const period of periods) {
+      const first = autonomy.resolveResidentCoPresence(days[dayIndex], period, flags, dayIndex);
+      const repeated = autonomy.resolveResidentCoPresence(days[dayIndex], period, flags, dayIndex);
+      assert.deepEqual(repeated, first, days[dayIndex] + ' ' + period + ' must be deterministic');
+      const groupedIds = first.groups.flatMap(group => group.residentIds);
+      assert.equal(new Set(groupedIds).size, groupedIds.length, days[dayIndex] + ' ' + period + ' duplicates a resident across groups');
+      assert.equal(first.groups.every(group => group.residentIds.length >= 2), true);
+      assert.equal(first.groups.every(group => group.residentIds.every(id => typeof id === 'string' && id.length > 0)), true);
+      assert.equal(first.ambiguousResidentIds.every(id => !groupedIds.includes(id)), true);
+    }
+  }
+});
