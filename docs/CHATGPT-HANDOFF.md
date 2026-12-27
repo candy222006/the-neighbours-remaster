@@ -11,6 +11,7 @@
 - **Chapter Seven:** four major choices remain. Secondary prompts in C7-09, C7-10, C7-12 and C7-15 were converted. The C7-15 invitation is an optional encounter, not a relationship gate.
 - **Writer-only variants:** remaining FLOWING DIALOGUE VARIATIONS labels in Chapters Two and Four–Seven must be folded into authored conversation during integration; they must never render as player-choice menus.
 - **Updated story/design files:** docs/CHAPTER-1-SCRIPT.md, docs/CHAPTER-2-SCRIPT.md, docs/CHAPTER-3-SCRIPT.md, docs/CHAPTER-4-SCRIPT.md, docs/CHAPTER-5-SCRIPT.md, docs/CHAPTER-6-SCRIPT.md, docs/CHAPTER-7-SCRIPT.md, docs/GAME-DESIGN.md, docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md and this handoff. Latest content commit before this handoff update: ba2daeb6e35f65a25301545978b38dfffb357fcc.
+- **Repository state:** PR #224 remains the active open draft and is unmerged. Do not merge until the exact current head has a completed green verification run.
 - **Scope:** narrative/design documentation only. No gameplay systems, runtime choice resolver, save behaviour, assets, tests, Android build, APK, device test or playthrough changed/performed. Chapter One's runtime remains to be consolidated later; do not claim the campaign-wide target is already implemented in the game.
 - **Next:** resume meaningful mainline expansion and the consolidated stateful route audit. Do not review Mira's feature/system work until Candy explicitly asks after story completion.
 
