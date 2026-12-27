@@ -326,3 +326,10 @@ Current selected-branch route-text estimates: **39,263 shortest / 39,636 represe
 C2-60 gained 222 words showing Isha's own design-testing process: she checks the page at thumbnail size, separates the visual shape from the heading and records two tests for her next revision. The final implied question asking Candy to choose a memorable version was removed; C2-60 retains its single declared major choice, and Isha owns the final design decision.
 
 Current selected-branch route-text estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 45 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,557 words**. The 72,000-word minimum remains **32,737 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Latest Chapter Two content count — 28 December 2026
+
+The corrected full-attendance content sweep is now **40,045 / 40,229 / 40,301 words** (shortest / representative / longest choice-text combinations), about **2 h 47 min / 2 h 48 min / 2 h 48 min** at 240 wpm. This includes all 39 designated mainline units, both C2-28 periods, one branch at each of seven major choices and one applicable callback path. It assumes all mainline scenes are attended and the full authored cast is present at C2-01/C2-12; it excludes writer-only flowing-dialogue variations, first-meeting recovery alternatives, author/continuity notes, optional C2-04/C2-13/C2-41 and integrated legacy material. It is a content sweep, not a guaranteed route.
+
+This supersedes the earlier 38,576 / 38,760 / 38,832 count. The 5–6-hour target remains short by approximately **31,955–46,099 words**. Recent expansions: C2-19, C2-26, C2-45, C2-48, C2-51, C2-57, C2-59, C2-60 and C2-61. Their additions deepen household life, professional agency, creative process and family connection without adding major menus.
