@@ -736,3 +736,8 @@ C2-53 and C2-42 were reviewed and intentionally left unchanged: their current sc
 ## Chapter One prologue and arrival screenplay pass — 28 December 2026
 
 Added a complete P01–P04 screenplay draft explaining why Candy is staying with his paternal grandparents for several weeks: they invited him, he accepted willingly, and his immediate family supports the plan. The one opening motivation anchor distinguishes time with grandparents, curiosity about the current neighbourhood and a different everyday rhythm without changing route or personality. Revised M01–M05 to remove low-information early menus and establish the longer stay through family-specific dialogue, a room prepared for weeks, and an unhurried first evening. The four central Chapter One choices remain unchanged. This is screenplay-only; runtime still begins at `arrival`, and no flags, scenes or tests were changed. Dialogue polish remains deferred.
+
+
+## Prologue motivation callback verification — 28 December 2026
+
+Verified the new P02 motivation anchor against Chapter One U04/U05 and Chapter Two–Seven scripts. It is acknowledged once at M02 gate through one conditional family response; U04/U05 do not assume or repeat the selected motivation, and Chapters Two–Seven have no dependency on it. The P04/M01 road transition is now non-duplicative. No additional choice, flag or runtime prerequisite is introduced. This remains screenplay-only.
