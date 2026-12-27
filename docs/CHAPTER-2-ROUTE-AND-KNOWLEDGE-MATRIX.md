@@ -26,7 +26,7 @@ C2-02, C2-03, C2-04, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10, C2-11 and C2-13 r
 
 ### Screenplay-only mainline candidates
 
-C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36–C2-37, C2-42–C2-59 are the current additional mainline progression draft. These scenes are not runtime-implemented. Their date windows below are intended production anchors, not proof that a player can currently encounter them.
+C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36–C2-37, C2-42–C2-60 are the current additional mainline progression draft. These scenes are not runtime-implemented. Their date windows below are intended production anchors, not proof that a player can currently encounter them.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
@@ -66,6 +66,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Fri 26 Jun, morning | C2-47 | Green path; Meera | Truthful editorial selection; no unconsented passer-by is used. |
 | Fri 26 Jun, afternoon | C2-36 | Shared-space area; Candy | Approach the trial as an ordinary user, not an organiser. |
 | Fri 26 Jun, evening | C2-21 | Shetty home; Kiran | Distinguish an observation from a professional inspection or promise. |
+| Sat 27 Jun, morning | C2-60 | Shetty home; Isha | Isha returns to her own visual-communication coursework, distinct from the neighbourhood notice. |
 | Sat 27 Jun, afternoon | C2-12 | Town square; eligible met residents | Existing trial anchor; retain four distinct participation outcomes. |
 | Sat 27 Jun, evening | C2-37 | Nayak home; Tara | A modest post-rehearsal reflection; Tara chooses when to stop revising. |
 | Sun 28 Jun, morning | C2-28 morning segment | Green path; Meera where available | Optional quiet-view route. It may be missed without blocking the afternoon segment. |
@@ -107,7 +108,7 @@ The date/location anchors in Section 2 were checked against the master screenpla
 
 ## 5. Route-length boundary
 
-The current screenplay inventory contains 37 designated main-story units and approximately 47,281 scene-body words. This includes mutually exclusive choice branches and stage directions. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
+The current screenplay inventory contains 38 designated main-story units and approximately 48,181 scene-body words. This includes mutually exclusive choice branches and stage directions. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
 
 The approved Chapter Two target is 72,000–86,400 player-facing words on a normal route at the agreed 240-words-per-minute calculation. The current inventory does not meet that target. Do not claim the 5–6-hour target until a route-level dialogue count and timed story-only playthrough verify it.
 
@@ -152,7 +153,7 @@ The scene windows were checked against the current resident schedule in `src/wor
 - C2-28 morning: Meera is at the green path Sunday morning. C2-41 alternate: Deepa and Kabir are at the Shetty home Sunday morning. C2-32: Ajja and Ajji are at home Sunday evening.
 - C2-04: Ajji is at home during the selected Tuesday, Wednesday or Friday evening optional window.
 
-C2-57 is a phone conversation with Lakshmi and Nandini; neither needs to be physically present in the neighbourhood. C2-59 is a Meera scene on the green path Wednesday morning. C2-58 is at the Nayak home on Saturday evening, when Rohan is scheduled to be there. It does not set any of the optional multi-stage family-call flags. The Candy-only observation scenes C2-23, C2-24, C2-25, C2-29 and C2-36 do not require a named resident to be present.
+C2-57 is a phone conversation with Lakshmi and Nandini; neither needs to be physically present in the neighbourhood. C2-59 is a Meera scene on the green path Wednesday morning. C2-60 is Isha at the Shetty home Saturday morning. C2-58 is at the Nayak home on Saturday evening, when Rohan is scheduled to be there. It does not set any of the optional multi-stage family-call flags. The Candy-only observation scenes C2-23, C2-24, C2-25, C2-29 and C2-36 do not require a named resident to be present.
 
 **Resolver caution:** schedule presence is not the same as event availability. `getCharacterArcEvent` returns the first matching event in a fixed priority chain, so the eventual integration must test every mainline scene against higher-priority personal arcs. In particular, combined-cast screenplay scenes must not assume that two independent character events can both win the same resolver slot. Move or combine events deliberately rather than suppressing an unfinished character arc.
 
@@ -170,13 +171,13 @@ C2-20 remains the mainline scene in which Kabir tests the road bend with Kiran's
 
 ## 10. Preliminary route-path estimate — explicit choices only
 
-A mechanical pass selected one branch per explicit player-choice block across the 37 screenplay-designated main-story units. It includes C2-01 and C2-12's numbered player choices, assumes the completed C2-12 path for C2-14, and counts only C2-28's afternoon mainline segment. It excludes C2-04, C2-13, C2-41 and the optional C2-28 morning segment.
+A mechanical pass selected one branch per explicit player-choice block across the 38 screenplay-designated main-story units. It includes C2-01 and C2-12's numbered player choices, assumes the completed C2-12 path for C2-14, and counts only C2-28's afternoon mainline segment. It excludes C2-04, C2-13, C2-41 and the optional C2-28 morning segment.
 
 | Route selection | Approx. words | At 240 words/min |
 |---|---:|---:|
-| Shortest explicit-choice branch | 22,162 | 1 h 32 min |
-| Average explicit-choice branch | 26,610 | 1 h 51 min |
-| Longest explicit-choice branch | 39,068 | 2 h 43 min |
+| Shortest explicit-choice branch | 22,593 | 1 h 34 min |
+| Average explicit-choice branch | 27,115 | 1 h 53 min |
+| Longest explicit-choice branch | 39,788 | 2 h 46 min |
 
 These are **not verified route counts or playtest times**. The mechanical pass counts scene directions and some conditional recovery text; it does not yet resolve every first-meeting variant, every conditional paragraph or runtime resolver collision. Because some mutually exclusive conditional text remains in the common count, the estimate may overstate what one player actually reads. It is useful as a warning, not as a final duration claim.
 
@@ -196,3 +197,8 @@ C2-58 (Saturday 20 June evening) introduces Rohan's choice about whether and how
 ## 13. Meera's independent freelance-work decision — C2-59
 
 C2-59 is a Wednesday-morning green-path scene about Meera deciding how to respond to a client who has changed the agreed scope. It is separate from the shared-space photo record and its consent rules. Candy may listen or offer a reaction, but Meera owns the professional decision. The scene must not fix a client identity, fee or future contract. It is one week after C2-17, not a simultaneous event: C2-17 establishes the consent method on 17 June; C2-59 covers Meera's separate freelance-work boundary on 24 June.
+
+
+## 14. Isha's independent coursework — C2-60
+
+C2-60 follows C2-22 but is not another notice-design scene. Isha returns to her own visual-communication coursework and tests how a page reads from a distance. If C2-22 was seen, she may carry forward the lesson about first impressions; the assignments remain separate. Isha owns the design and final submission. Kabir is not present in this Saturday-morning scene because his schedule does not place him at home in that window.
