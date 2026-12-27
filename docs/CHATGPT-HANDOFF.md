@@ -15,20 +15,11 @@
 - **Next:** resume meaningful mainline expansion and the consolidated stateful route audit. Do not review Mira's feature/system work until Candy explicitly asks after story completion.
 
 
-## Verification snapshot — 28 December 2026
-
-- PR #224 remains **open, draft and unmerged** against main.
-- Latest story branch head: 71b5b1b5a2fec229364c4e07ccff71a2e1cff9c8.
-- Exact-head GitHub Actions run #52162306919 (Verify game) is **in progress**; no pass or failure is claimed.
-- No Android build, APK, device test or player playthrough is claimed.
-- Story-only documentation updates do not alter runtime systems. Do not merge until exact-head CI is complete and the PR is otherwise ready.
-
-
 ## Current handoff override — 28 December 2026 (Chapter One and campaign-wide choice cadence)
 
 - **User-facing goal:** a handful of meaningful story choices per chapter, not a menu in every conversation and not a fear that one missed side conversation hides the central story.
 - **Campaign cadence target:** Chapter One 4; Chapter Two 7; Chapter Three 3; Chapter Four 3; Chapter Five 2; Chapter Six 3; Chapter Seven 4 major story-choice moments. Chapter Two's longer two-week structure justifies the higher count. These numbers exclude ordinary life-simulation activity choices such as going for a walk, choosing to stay home or deciding whether to attend an outing.
-- **Chapter One editorial map:** four major moments are (1) the Friday/Saturday decision about joining the neighbourhood gathering, with one fair Saturday reconsideration; (2) choosing one resident-led Saturday contribution; (3) the Sunday family/solo/home route; and (4) the Sunday closing reflection. The lane WhatsApp invitation remains a separate explicit opt-in; the grandparents' deeper memory conversations remain optional discoveries.
+- **Chapter One editorial map:** four major moments are (1) the Friday/Saturday decision about joining the neighbourhood gathering, with one fair Saturday reconsideration; (2) choosing one resident-led Saturday contribution; (3) choosing how to support the group as the work winds down; and (4) the Sunday closing reflection. The Sunday family/solo/home route remains an activity decision, not a major dialogue choice. The lane WhatsApp invitation remains a separate explicit opt-in; the grandparents' deeper memory conversations remain optional discoveries.
 - **Chapter One runtime status:** the current executable src/story/chapter-1.ts still contains many more choice arrays, including optional conversation topics and activity routing. This pass changes only the screenplay/design target; no Chapter One runtime data, choice resolver or tests were changed. A later narrative/runtime consolidation must turn routine dialogue menus into continuous conversation while preserving meaningful activity freedom and all route/recovery safeguards.
 - **Chapter Three current count:** 16 designated main-story scene sections, approximately 12,495 all-branch scene-body words including mutually exclusive branches and stage directions. This is not a shortest-path count or verified playtime.
 - **Updated files:** docs/CHAPTER-1-SCRIPT.md, docs/GAME-DESIGN.md, docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md and this handoff.
