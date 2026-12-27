@@ -42,7 +42,9 @@ export const SKILL_DEFINITIONS = [
   { id: 'art-design', label: 'Art & design', attribute: 'creativity' },
   { id: 'language', label: 'Language', attribute: 'intelligence' },
   { id: 'cleaning', label: 'Cleaning', attribute: 'discipline' },
-  { id: 'pet-care', label: 'Pet care', attribute: 'empathy' }
+  { id: 'pet-care', label: 'Pet care', attribute: 'empathy' },
+  { id: 'endurance', label: 'Endurance', attribute: 'stamina' },
+  { id: 'adaptability', label: 'Adaptability', attribute: 'adaptability' }
 ] as const;
 
 export const NEED_DEFINITIONS = [
