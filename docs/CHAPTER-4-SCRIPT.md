@@ -471,25 +471,45 @@ Lakshmi says she had expected the visit to feel busier. She thought there would 
 
 **AJJI:** We have already seen each other. We don't have to keep proving it.
 
-Lakshmi agrees. She likes having time with the family, but she also likes having a little time to herself. Candy can suggest going out later, say he thought everyone would want to spend the afternoon together, or sit with them without starting another activity.
+Lakshmi agrees. She likes having time with the family, but she also likes having a little time to herself.
 
-- **Ask whether they want to go out later.**  
-  **LAKSHMI:** Maybe. We can decide after tea.  
-  **AJJI:** That's a much better plan than deciding now.
-- **Say you thought everyone would want to spend the afternoon together.**  
-  **AJJI:** We are together. We are just not all doing the same thing.
-- **Suggest sitting outside for a while.**  
-  Lakshmi turns a page in her book. Ajji continues her task. Nobody needs to start a conversation immediately.
+I glance at the notebook again. Lakshmi notices.
+
+**LAKSHMI:** I wrote down what I changed after trying it at home. I thought I had only adjusted one measurement.
+
+**AJJI:** You adjusted two.
+
+**LAKSHMI:** One and a half.
+
+**AJJI:** Measurements do not have halves when you are explaining them afterwards.
+
+Lakshmi turns the notebook towards her. They compare the notes with the older version Ajji remembers. The difference is small, but the result would be softer if Lakshmi's version worked as intended. Ajji says she would still begin with the older proportion and change it only after tasting. Lakshmi says that is exactly what she did, except she changed it before tasting.
+
+**LAKSHMI:** I wanted to see whether it would work.
+
+**AJJI:** And now you know.
+
+There is no argument to settle. Lakshmi keeps the revised note, and Ajji leaves the old one in the notebook. They agree to try it another afternoon when neither of them has already planned to use the kitchen for something else.
+
+I ask whether they want to go out after tea.
+
+**LAKSHMI:** Maybe. I haven't decided.
+
+**AJJI:** If we feel like going, we can go. If not, this is also an afternoon.
+
+I admit I thought everyone would want to do something together while Amma was visiting.
+
+**LAKSHMI:** I do want to spend time with you. I also like being able to sit here without having to turn every quiet hour into a plan.
+
+Ajji closes the notebook and moves it away from the edge of the table.
+
+**AJJI:** We have time. We don't have to spend it all at once.
+
+The three of us settle with our tea. Lakshmi turns a page in her book while Ajji returns to the small household task she had left unfinished. Their attention moves in and out of the same conversation. Nobody is waiting for someone else to suggest the next activity.
+
+After a while, Lakshmi asks whether the rain has eased. Ajji looks towards the veranda and says it has stopped for now, though the path will still be wet. They leave the question of going out until they have finished their tea.
 
 The afternoon remains open. If someone later suggests an outing, it can happen naturally. If not, the visit is still going well.
-
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- Ask to see the notes.  
-  Lakshmi shows Candy the ratings Nandini has written beside a few experiments, but does not assume he should judge them.
-- Ask Ajji which version she prefers.  
-  **AJJI:** I prefer the one I remember. That doesn't mean it is the better one.
-- Suggest cooking another day.  
-  **LAKSHMI:** Exactly. We have managed to discover a second afternoon.
 
 The scene is about shared time, not a cooking activity or a recipe minigame.
 
