@@ -24,7 +24,7 @@ Keep seven player-facing dialogue-choice moments across this two-week chapter, i
 - **C2-58 — The invitation he keeps rewriting:** Candy helps Rohan choose how to frame his invitation. Preserve the four mutually exclusive invitation outcomes and their later conditional callback.
 - **C2-60 — A page that belongs to her:** Candy offers one useful perspective on Isha's college design exercise. Isha owns the final design decision.
 
-Every other provisional CHOICE block in this first-draft screenplay is response material for continuous dialogue, not a player prompt. Convert those variants into natural conversation during consolidation. In particular, the early observations, routine follow-up questions, greetings and quiet family exchanges should not interrupt the scene with menus. Optional attendance remains part of the player's ordinary freedom to visit or leave.
+Every other provisional CHOICE block in this first-draft screenplay is response material for continuous dialogue, not a player prompt. The prompt-like follow-ups in C2-22, C2-43, C2-44, C2-46, C2-47 and C2-49 have now been consolidated into authored conversation. The remaining FLOWING DIALOGUE VARIATIONS labels are writer-only alternatives and must be folded into natural dialogue, never displayed as menus. In particular, early observations, routine follow-up questions, greetings and quiet family exchanges should not interrupt the scene with choices. Optional attendance remains part of the player's ordinary freedom to visit or leave.
 
 ---
 
