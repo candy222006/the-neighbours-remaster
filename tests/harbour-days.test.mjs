@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import ts from 'typescript';
+import {readFile} from 'node:fs/promises';
+const source=await readFile(new URL('../src/world/harbour-days.ts',import.meta.url),'utf8');
+const js=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
+const game=await import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'));
+test('new harbour business starts with a modest budget, stock and reputation',()=>{const s=game.createHarbourState();assert.equal(s.cash,650);assert.equal(s.stock,18);assert.equal(s.reputation,50);});
+test('restocking spends business funds and adds supplies',()=>{const s=game.restockHarbour(game.createHarbourState(),10);assert.equal(s.cash,570);assert.equal(s.stock,28);});
+test('restock is rejected when funds or storage are insufficient',()=>{const s={...game.createHarbourState(),cash:20,stock:195};assert.equal(game.restockHarbour(s,10),s);});
+test('upgrades can only be purchased once and affect the business',()=>{const s=game.buyHarbourUpgrade(game.createHarbourState(),'seating');assert.ok(s.upgrades.includes('seating'));assert.equal(s.cash,300);assert.equal(game.buyHarbourUpgrade(s,'seating'),s);});
+test('prices stay within the supported menu range',()=>{assert.equal(game.setHarbourPrice(game.createHarbourState(),500).price,100);assert.equal(game.setHarbourPrice(game.createHarbourState(),1).price,35);});
+test('opening a day sells stock, accounts for costs and advances the simulation',()=>{const s=game.openHarbourDay(game.createHarbourState());assert.equal(s.day,2);assert.ok(s.lastReport);assert.equal(s.stock,18-s.lastReport.served);assert.equal(s.cash,650+s.lastReport.profit);});
+test('same business state produces the same simulated day',()=>{const s=game.createHarbourState();assert.deepEqual(game.openHarbourDay(s),game.openHarbourDay(s));});
+test('normalisation safely repairs invalid saved business state',()=>{const s=game.normaliseHarbourState({day:-2,cash:'bad',stock:999,price:2,reputation:140,upgrades:['seating','nope']});assert.equal(s.day,1);assert.equal(s.cash,650);assert.equal(s.stock,200);assert.equal(s.price,35);assert.equal(s.reputation,100);assert.deepEqual(s.upgrades,['seating']);});
