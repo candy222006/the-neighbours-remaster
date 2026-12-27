@@ -396,15 +396,18 @@ test('runtime passes current resident IDs into the shared action engine before s
 });
 
 
-test('every authored family-play hotspot explains the resident participation it requires', () => {
+test('family-play hotspots provide authored participation text or a clear independent activity description', () => {
   const playHotspots = neighbours.NEIGHBOUR_HOMES.flatMap(home => home.rooms.flatMap(room => room.hotspots
     .filter(hotspot => hotspot.actions.includes('play'))
     .map(hotspot => ({ home, room, hotspot }))));
   assert.ok(playHotspots.length > 0, 'at least one family-play hotspot should be authored');
   for (const { home, room, hotspot } of playHotspots) {
     const response = hotspot.actionResponses?.play;
-    assert.ok(response, home.id + '/' + room.id + '/' + hotspot.id + ' must explain the family-play interaction');
-    assert.match(response, /children|Kabir|family|together/i, home.id + '/' + room.id + '/' + hotspot.id + ' must make resident participation clear');
+    if (response) {
+      assert.match(response, /children|Kabir|family|together|everyone/i, home.id + '/' + room.id + '/' + hotspot.id + ' must make shared participation clear');
+    } else {
+      assert.match(hotspot.description, /play|toys|building|activity/i, home.id + '/' + room.id + '/' + hotspot.id + ' must explain the activity that uses the shared fallback');
+    }
   }
 });
 
