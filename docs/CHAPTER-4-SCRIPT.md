@@ -83,7 +83,7 @@ He says Lakshmi has asked whether the room will be ready. Ajji says it is ready 
 
 **AJJI:** I am not turning the room into an office. She can put her things away when she needs to.
 
-Ajja asks whether Candy would like them to plan one outing together. Candy can say yes, suggest keeping the days open, or ask what the grandparents would prefer.
+Ajja asks whether Candy would like them to plan one outing together. I say it might be nice, but we can decide when Lakshmi and Nandini arrive; there is no need to fill the visit in advance. Ajji agrees that keeping one day open is enough for now.
 
 **FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask what Ajja would like to do with Amma.**  
@@ -424,14 +424,11 @@ She says the route back home is familiar because she and her companion have repe
 
 She smiles at her own answer. She says that when she is away from home, people sometimes treat her usual routines as if they can be paused without consequence. They mean well. A visit, a family meal or a plan with relatives can take up a morning before she notices. She has learned to say when she wants to keep something for herself.
 
-Candy can ask whether she finds that difficult, tell her he likes having her along, or ask what she wants to do after the walk.
+I ask whether it is difficult to protect the routine when family plans come up. Lakshmi says it used to be; she thought saying no meant disappointing someone. Now she tries to say what she can do before she gets tired and cross.
 
-- Ask whether it is difficult to protect the routine.  
-  **LAKSHMI:** It used to be. I thought saying no to a plan meant I was disappointing someone. Now I try to say what I can do, instead of waiting until I'm tired and becoming cross.
-- Tell her you like having her along.  
-  **LAKSHMI:** I like being here with you too. That doesn't mean we have to spend every hour together. You can enjoy somebody's company and still let them have a morning.
-- Ask what she wants to do after the walk.  
-  **LAKSHMI:** Tea, probably. Then I'll call my friend and tell her the route here is lovely, but the company is not as good.
+**CANDY:** I like having you along.
+
+**LAKSHMI:** I like being here with you too. That doesn't mean we have to spend every hour together. You can enjoy somebody's company and still let them have a morning.
 
 She laughs before Candy can object.
 
@@ -889,16 +886,13 @@ She smiles, then explains the problem. She had tried to include every useful ide
 
 She turns the notebook so Candy can see the summary. It is shorter than the earlier version, but it has not removed the point she wants the reader to understand. One paragraph is still marked for review.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Nandini points to a section she liked but could not connect clearly to the central question. She may reuse it in another project; removing it here does not mean the work was wasted.
 
-- **Ask what she decided to leave out.**  
-  Nandini points to a section she liked but could not connect clearly to the central question. She may reuse it in another project; removing it here does not mean the work was wasted.
-- **Ask whether the summary makes sense without the earlier notes.**  
-  She asks Candy to read it once. He can point to the sentence that makes the central idea clearest, ask what a first-time reader might misunderstand, or say he would rather not review it. Nandini treats the response as one reader's reaction, not a grade.
-- **Ask whether she is ready to send it for review.**  
-  **NANDINI:** Almost. I want to check the order once more, then I'll send the version that actually answers the brief. I don't want to confuse being able to explain it with being finished.
-- **Sit with her without turning the afternoon into a project meeting.**  
-  Nandini closes the notebook for a while. She says she needed an hour where nobody expected her to finish anything.
+She asks me to read the summary once. I tell her the central idea is clear, though one sentence still assumes the reader knows the earlier context. Nandini marks it for review rather than treating my reaction as a grade.
+
+**NANDINI:** Almost ready. I want to check the order once more, then I'll send the version that actually answers the brief. I don't want to confuse being able to explain it with being finished.
+
+She closes the notebook for a while. She says she needed an hour where nobody expected her to finish anything.
 
 If Candy comments on the summary, Nandini notes the useful point and leaves the remaining questions for the person reviewing the project in its proper context. She is not asking her brother to approve the work or choose its direction.
 
@@ -989,14 +983,11 @@ A message arrives from the client thanking her for the work and asking whether s
 
 She says the important distinction is whether the request changes the scope. A crop of an image already delivered is part of the agreed edit. Another shoot or a new set of images would be different work.
 
-Candy can ask what she wants to do with the rest of the day, congratulate her on holding the boundary, or leave her to rest.
+I ask what she wants to do with the rest of the day.
 
-- **Ask what she wants to do with the rest of the day.**  
-  **MEERA:** Nothing that needs a deadline. Maybe I'll look at the monsoon essay again, but only if I feel like it.
-- **Congratulate her on holding the boundary.**  
-  **MEERA:** Thank you. It was easier because I made the boundary before I was tired.
-- **Leave her to rest.**  
-  She puts the camera away and says she will see Candy another day.
+**MEERA:** Nothing that needs a deadline. Maybe I'll look at the monsoon essay again tomorrow, but only if I feel like it.
+
+She puts the camera away. The assignment is finished for now, and she is not going to turn the rest of the day into another task.
 
 Meera has earned the fee, completed the agreed work and kept a little time for herself. The next enquiry will be a new decision, not an automatic yes.
 
@@ -1126,7 +1117,7 @@ A chair has been moved back to its usual place. The extra cup has been washed an
 
 **AJJA:** Yes. She said the journey was fine.
 
-Ajji asks whether Nandini sent the latest version of her project. Candy can say yes if that was established, or say he has not seen it yet. The scene must not assume he attended C4-15 or C4-17.
+Ajji asks whether Nandini sent the latest version of her project. If Candy saw the version in C4-15 or C4-17, he says he saw it; otherwise he tells her he has not seen the latest copy. The scene does not assume he attended either earlier conversation.
 
 **AJJI:** She took the folder with her?
 
@@ -1160,9 +1151,7 @@ They laugh. Ajja says he enjoyed having everyone around, but he is glad the next
 - **Say nothing more and sit with them.**  
   Ajja turns the radio down slightly. Ajji finishes checking the kitchen. The quiet does not need to be filled.
 
-Ajja asks whether the visit felt too short. Candy can say it did, that it was enough, or that he is not sure. The response changes the immediate conversation, not whether the family remains close.
-
-If Candy says it was too short, Ajja says visits are often shorter than the calendar suggests. If Candy says it was enough, Ajji says that is good; a visit should not leave everyone exhausted. If Candy is unsure, Ajja says there is no need to decide what the visit meant before going to sleep.
+Ajja asks whether the visit felt too short. I tell him it went quickly, but it was good to have everyone here. He nods, as if that is enough of an answer for tonight.
 
 **AJJA:** Visits are always shorter than the calendar says.
 
