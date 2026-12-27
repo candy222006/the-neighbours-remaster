@@ -518,3 +518,16 @@ Direct patch review of #260 and #266 confirms both are fresh-main consolidations
 - Keep #266's economy, interaction, clothing-store and story tests together. Verify malformed inventory additions fail atomically, valid shop stock survives normalization, service ledger metadata is retained and transaction sequences remain monotonic after trimming.
 
 Decision: retain both fresh-main PRs for Avi's review. They remain independent system slices but should be included in the whole-world/save integration pass before Phase 9 acceptance. No merge or manual/device test performed; Avi remains the merge decision-maker.
+
+### Phase 0 audit — 27 Dec 2026, browser and learning-centre integration
+
+Direct patch review of #229 and #232 adds two more computer surfaces to the cumulative integration inventory:
+
+- #229 turns the existing Browser app into an offline local-web directory with four fictional .local websites, linked pages, relevance-ranked search, empty/no-result states and saved-article compatibility. It does not access the real network. Ordinary browsing is read-only with respect to world time; reading a page may create the existing journal/history record.
+- #232 adds an offline Learning app with structured courses, lessons, progress and explanatory knowledge-check quizzes. A failed quiz does not complete the lesson or advance time; a passed quiz advances time only when the player explicitly chooses to complete the lesson. Treat these quizzes as optional learning checks, not as a separate puzzle/mini-game category.
+- Both branches are diverged from the current baseline and both touch the shared app shell/desktop launcher. Port them onto current main and integrate serially with #239–#244; keep the Browser app entry and its existing saved-article behaviour intact.
+- Cross-check the Workspace hub after all computer apps are present. Browser is already in its app catalogue; decide whether Learning belongs in that hub's scope rather than silently making it inaccessible. The hub must not replace or hide the distinct Learning app.
+- Combined tests should cover linked-site integrity/search, malformed/empty queries, lesson progress persistence, quiz pass/fail/retry, explicit completion time cost, and offline operation.
+
+Decision: retain Browser and Learning as separate useful apps; fresh-main port and include them in cumulative computer-shell verification. No merge or manual/device test performed; Avi remains the merge decision-maker.
+
