@@ -278,7 +278,7 @@ Before Candy leaves, Isha shows him a small note in the margin: *Readable at a g
 **Location:** Corner Café, where Tara and Rohan share their established post-Chapter-Two window.
 **Cast:** Tara, Rohan, Candy.
 
-Tara is listening to a recording with one earbud in. Rohan is sitting near the speaker with a notebook open. The equipment problem from their earlier conversation has been fixed, but now they are disagreeing about the order of two pieces.
+Tara is listening to a recording with one earbud in. Rohan is sitting across from her with a notebook open. The equipment problem from their earlier conversation has been fixed, but now they are disagreeing about the order of two pieces.
 
 **ROHAN:** If you put the slower one first, people will think the whole thing is going to be like that.
 
@@ -444,7 +444,7 @@ The convergence scene does not make Candy the reason the work succeeds. Meera ha
 
 Meera has sent the first edit. The publication has replied with a few practical questions and a proposed date for the final files. Nothing is fully settled yet. Meera is relieved, but she is also tired of looking at the same photographs.
 
-She has put the camera away for the afternoon. A book is open beside her, and a cup has gone cold.
+She has put the camera away for the afternoon. A small notebook is open beside her, and her tea has gone cold.
 
 **CANDY:** No photographs today?
 
