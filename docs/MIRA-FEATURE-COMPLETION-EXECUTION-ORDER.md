@@ -360,6 +360,11 @@ A fresh compare against the current main commit (`c826c4c301bae658492c2b7e5fc887
 - Keep #228/#258/#259 open and untouched until Avi decides whether #266 supersedes them. Do not merge any of them without Avi's approval.
 
 
+### Workspace hub catalogue gap — #244
+- A direct source-diff review of #244 confirms its workspace launcher currently lists only Projects, Browser, Files and Notes in `WORKSPACE_APPS`. The search index likewise covers only the older seeded project/article/reference-file records and the single personal note.
+- The separately proposed computer features add Notebooks (#239), Coastline Mail (#241), Spreadsheets (#242) and user-managed Personal Files (#243). Once those apps are reconciled into the shared computer shell, the workspace hub must expose the applicable app IDs and route search results to the correct app; otherwise the hub advertises itself as the home for computer tools while hiding several installed tools.
+- Treat this as a required follow-up in the serial computer integration slice, not a standalone merge of #244. Expand the workspace app ID/type safely, add searchable records for user notebooks/mail/workbooks/personal files where meaningful, and test open/pin/unpin/search behaviour against the integrated app registry. Preserve save-slot isolation and avoid copying stale documentation files from the stacked computer PRs.
+
 ### Phone and computer integration overlap audit
 - The phone PRs #230 (family video calls), #233 (player-authored messages), #234 (social-feed comments) and #238 (reminders/calendar) all modify both `src/main.ts` and `src/style.css`, alongside their separate domain modules and tests. They must be integrated serially with the current phone UI rechecked after each; do not merge as a parallel batch.
 - The computer PRs #229 (offline browser), #232 (learning centre), #239 (notebooks), #240 (projects), #241 (mail), #242 (spreadsheets), #243 (personal files) and #244 (workspace hub) also all modify `src/main.ts` and `src/style.css`. Integrate serially, checking app navigation, shared state, workspace entry points and CSS selectors after each slice.
