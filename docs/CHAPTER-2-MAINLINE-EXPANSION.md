@@ -1265,122 +1265,44 @@ I leave the square with no task to complete. The residents have agreed on what t
 **Provisional window:** Saturday 27 June, evening, after C2-12.  
 **Location:** Town square.  
 **Cast:** Candy and whichever already-introduced resident is naturally present; no group is required.  
-**Mainline role:** Show the trial as lived experience rather than a public success scene.
+**Mainline role:** Give the first trial a specific, modest result. Avoid turning it into a public success scene or a second planning meeting.
 
 The square is quieter now. The chalk is faint in one place where shoes have crossed it. The bench has shifted a little from where it began, not enough to make the layout unrecognisable, but enough to show that people have adjusted it while using the space.
 
-If Ananya is present, she looks at the bench and says the position is not exactly the one she drew. She sounds pleased rather than disappointed. If Meera is present, she checks the time on her phone and says she will not photograph the square as if the afternoon were a finished result. If Devika is present, she checks that the notice still describes a temporary trial. If none of them is available, Candy observes the same details without attributing decisions to anyone.
+If Ananya is present, she notices that the bench is not exactly where she drew it. If Meera is present, she checks the time and says she will not photograph the afternoon as if it were a finished result. If Devika is present, she checks that the notice still describes a temporary trial. If none of them is available, Candy observes the same details without attributing decisions to anyone.
 
 I ask whether the trial worked.
 
-The resident who is present does not answer immediately.
+The resident who is present thinks for a moment.
 
-**RESIDENT:** "Some parts did. One part needs another look."
+**RESIDENT:** Some parts did. One part needs another look.
 
 They describe a specific moment: someone passed comfortably when the bench was empty, but another person had to slow down when it was occupied. The path was not blocked. It simply became less comfortable for a few seconds.
 
 **CHOICE**
 
-- **Say that is useful information even if nothing failed.**  
-  The resident agrees. A trial is not a test that must produce a dramatic problem. It is a way to notice small differences before the arrangement becomes permanent.
+- **Say that is useful information even if nothing failed.** The resident agrees. A trial does not need a dramatic problem to teach the residents something.
+- **Ask whether the bench should be moved back immediately.** The resident says not yet. One observation is not enough to settle the question, and the arrangement is still reversible.
+- **Say the clear route should take priority over the seat.** The resident says that may be the right trade-off, but the residents should state it openly rather than pretending the seat has no value.
+- **Say you would rather not judge the result.** The resident accepts that. The people who use the square will continue to observe it whether Candy offers an opinion or not.
 
-- **Ask whether the bench should be moved back immediately.**  
-  The resident says not yet. One observation is not enough to settle the question, and the bench can remain movable while people compare the options.
+The resident does not announce that the trial succeeded or failed. The useful result is that the residents now have one real example to compare with the drawings.
 
-- **Say the clear route should take priority over the seat.**  
-  The resident says that may be the right trade-off, but the residents should state it openly rather than pretending the seat has no value.
+They ask whether I expected the first attempt to feel more organised. I say I thought there might be a clearer moment when everyone agreed that the arrangement worked.
 
-- **Say you would rather not judge the result.**  
-  The resident accepts that. The people who use the square will continue to observe it whether Candy offers an opinion or not.
+**RESIDENT:** That would be convenient. It wouldn't necessarily be true.
 
-The conversation stays specific. Nobody announces that the trial succeeded. Nobody says it failed. The useful result is that the residents now have a real example to compare with the drawings.
+They say the trial has changed the conversation. Before, residents were arguing from different pictures in their heads. Now they can describe the same moment and disagree about what it means. One person noticed the narrow passage; another noticed that the bench finally had enough shade.
 
+I ask whether they should take a vote.
 
-The resident asks whether I expected the first attempt to feel more organised. I say I thought there might be a clearer moment when everyone agreed that the arrangement worked.
+**RESIDENT:** A vote can tell us what people prefer. It can't tell us whether the route is comfortable.
 
-**RESIDENT:** "That would be convenient. It wouldn't necessarily be true."
+The resident suggests comparing the two bench positions once more before choosing. They do not move it now. They put the specific observation aside for the next review, without creating a list of who agreed or disagreed.
 
-They explain that the trial has already changed the conversation. Before, residents were arguing from different pictures in their heads. Now they can describe the same moment and disagree about what it means.
-
-One person thinks the bench should move because the path felt narrow. Another thinks the path was still usable and the seat finally had enough shade. Neither person is inventing the experience. They noticed different things.
-
-I ask whether the residents should take a vote.
-
-**RESIDENT:** "A vote can tell us what people prefer. It can't tell us whether the route is comfortable."
-
-The resident says the next step should depend on the kind of question. If the issue is preference, the residents can discuss priorities. If the issue is a physical constraint, they need another observation or a proper check. If the issue is a responsibility, they need to decide whether anyone actually wants to take it on.
-
-**CHOICE — What should happen next?**
-
-- **Compare the two bench positions again before choosing.**  
-  The resident agrees that another comparison may help, provided the residents record what changed and do not keep moving the bench without a reason.
-- **Keep the current position for a little longer.**  
-  The resident says that is possible, but the notice should continue to call it temporary. A short trial should not become permanent through silence.
-- **Move the bench back to its earlier position.**  
-  The resident says that is also reversible. The residents should be clear about why they are changing it, rather than treating the first attempt as a failure.
-- **Wait until the people who missed the afternoon have had a chance to see the result.**  
-  The resident agrees that people should be able to understand what was tried. That does not require a new meeting; it requires an honest explanation.
-
-The resident leaves the bench where it is for now. The afternoon has not delivered a final answer, but it has made the disagreement more precise.
+The note will record the trade-off, not the names of people who held different views. The residents can return to their ordinary routines without needing to defend the first attempt every time they meet.
 
 
-The resident says the most useful part of the first attempt was not the position of the bench. It was that people could now point to the same moment and describe what happened.
-
-**RESIDENT:** "Before, we were arguing about what might happen. Now we can talk about what did happen."
-
-I ask whether the residents will remember the details accurately.
-
-They say that is why it helps to keep a short note while the experience is fresh. It does not need to name everyone or record every movement. It can say that the route felt narrow when the bench was occupied, or that the shade was useful at a particular hour.
-
-I ask whether a note could make a temporary impression look like a fact.
-
-The resident agrees. The wording should say who noticed it and when, without claiming that everyone experienced the same thing.
-
-**CHOICE — What belongs in the record?**
-
-- **The time and position of the bench.** This makes later comparisons more useful.
-- **The specific moment that felt awkward.** This preserves the observation without turning it into a general verdict.
-- **The different views residents expressed.** This shows that the trial did not produce universal agreement.
-- **Only the next step.** The resident says that may be enough if the notes become more complicated than the decision itself.
-
-The resident chooses a short note rather than a full report. The trial is a shared experience, not a study that needs to turn every person into a data point.
-
-The resident says the notes should preserve disagreement without turning it into a score. If one person preferred the shaded seat and another preferred the wider route, the record should not reduce that to one side winning.
-
-**RESIDENT:** "We need to remember what each person was trying to protect."
-
-They say the residents can make a choice without pretending the other preference was unreasonable. A shared arrangement is a trade-off, and people may continue to value different things after the decision.
-
-I ask whether the residents should keep both options available.
-
-The resident says that may be possible during a trial, but not every option can remain in place forever. The residents should be honest about the limits of the space and about which use they are prioritising for now.
-
-The next note will record the choice and the reason, not a list of who agreed or disagreed. That way the decision can be revisited without turning disagreement into a personal grievance.
-
-The resident says they should not confuse a useful result with a unanimous one. A trial can help the residents decide what to do next even if people continue to prefer different layouts.
-
-**RESIDENT:** "If we know what each option gives us, we can make a choice without pretending everybody wanted the same thing."
-
-They say the notes should keep the reasons visible. Someone may prefer shade because they use the bench after a walk. Someone else may prefer the wider route because they pass through with bags or children. Those are not competing moral positions.
-
-I ask whether the residents should try to satisfy both.
-
-The resident says they should look for a workable balance, but not promise that every preference can be fully met. A small square has limits. The honest decision is the one that acknowledges them.
-
-The resident puts the notes away. The next discussion can begin with the trade-off rather than another round of guesses.
-
-The resident says that the most important part of the review is being able to explain the choice to someone who preferred the other option.
-
-**RESIDENT:** "If we can explain why we chose it, people can disagree without feeling ignored."
-
-They say the residents should not promise that the chosen arrangement will suit everyone. They can say what they prioritised and what they intend to review later. That is more honest than saying the decision is perfect.
-
-I ask whether that means the residents should keep a list of objections.
-
-The resident says a short note of the main concerns may help, but they do not want to create a permanent record of who disagreed. The point is to understand the place, not keep score.
-
-The note will record the trade-off and the next step. The residents can return to their ordinary routines without needing to defend the choice every time they meet.
----
 
 ## C2-38 — The route at the busy hour
 
