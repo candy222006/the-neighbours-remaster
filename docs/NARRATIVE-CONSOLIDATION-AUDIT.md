@@ -408,18 +408,18 @@ The following mechanical counts are useful for comparing authored scale. They ar
 | Chapter | Current screenplay scene-body estimate | Basis |
 |---|---:|---|
 | One | 5,415 shortest declared path; 12,923 longest declared path | Structural graph audit; longest path remains theoretical because positive-flag eligibility is not simulated |
-| Two | **45,538** | 34 screenplay-designated main-story units, including C2-14 close; excludes 12 optional/alternate sections. This is not a runtime mandatory-route count. |
+| Two | **44,668** | 34 screenplay-designated main-story units, including C2-14 close; excludes 12 optional/alternate sections. This is not a runtime mandatory-route count. |
 | Three | 11,019 | 13 designated anchors/closes, including Ananya's room handoff, Meera's publication proof, Isha's usable design proof and Tara/Rohan's full run |
 | Four | 11,395 | 13 designated anchors/closes, including the family visit, Meera's bounded paid assignment, Deepa/Kavitha's school planning and Nandini's project |
 | Five | 6,439 | 10 designated anchors/closes, including the trial review, Kabir's model, open-afternoon preparation/attendance/pack-down, resident review and chapter close |
 | Six | 5,429 | 10 designated anchors/closes, including Ananya/Devika/Meera continuations, both grandparents' memories, the conditional outing and its follow-up |
 | Seven | 6,626 | 13 designated anchors/closes, including the core neighbour continuations, the schedule-valid shared-square scene, Candy's final afternoon and separate evening close |
 
-**Chapter Two inventory correction:** the previous 21,100-word figure counted only the earlier 16 expansion units plus C2-01, C2-12 and C2-14. It became stale after C2-42–C2-56 were integrated into the master screenplay. The current mechanical count is **45,538 words across 34 screenplay-designated main-story units**. C2-04 is now explicitly optional, matching its runtime status. C2-28's morning segment is missable and C2-41 is an optional alternative; the afternoon C2-28 segment remains independently available. The new C2-42–C2-56 scenes are screenplay-only and their route/trigger status is not implemented. The 34-unit count must not be treated as 34 mandatory runtime scenes.
+**Chapter Two inventory correction:** the previous 21,100-word figure counted only the earlier 16 expansion units plus C2-01, C2-12 and C2-14. It became stale after C2-42–C2-56 were integrated into the master screenplay. The current mechanical count is **44,668 words across 34 screenplay-designated main-story units**. C2-04 is now explicitly optional, matching its runtime status. C2-28's morning segment is missable and C2-41 is an optional alternative; the afternoon C2-28 segment remains independently available. The new C2-42–C2-56 scenes are screenplay-only and their route/trigger status is not implemented. The 34-unit count must not be treated as 34 mandatory runtime scenes.
 
 The previous aggregate estimate of 67,423–74,931 words is **obsolete** because it used the stale Chapter Two count. A replacement aggregate is deliberately withheld until the scene-level route matrix distinguishes mandatory scenes, alternatives, optional scenes, recovery paths and mutually exclusive choices across all seven chapters.
 
-Chapter Two's **5–6-hour player-facing target** remains unmet. Its 45,538-word screenplay inventory includes branches and stage directions; the shortest coherent player-facing route is necessarily smaller. The overall eight-hour normal-playthrough target also remains unmet and unverified. The earlier 115,200-word first-draft benchmark is a separate aggregate drafting measure, not proof of route duration.
+Chapter Two's **5–6-hour player-facing target** remains unmet. Its 44,668-word screenplay inventory includes branches and stage directions; the shortest coherent player-facing route is necessarily smaller. The overall eight-hour normal-playthrough target also remains unmet and unverified. The earlier 115,200-word first-draft benchmark is a separate aggregate drafting measure, not proof of route duration.
 
 **Next work priority:** verify the Chapter Two route matrix against the actual runtime selector and resolver, mark mutually exclusive morning/afternoon routes, identify mandatory story progression and recovery scenes, and count only the actual shortest coherent player-facing route. Then update the all-chapter route total. Do not promote optional scenes or add filler to chase a timer.
 
@@ -474,7 +474,7 @@ This was a screenplay-order, chapter-boundary and structural de-duplication pass
 
 The new `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md` separates the existing runtime anchors, optional runtime encounters, screenplay-only mainline candidates, and the Sunday morning alternate. It records the intended 15–28 June sequence and the knowledge boundaries that must survive later integration.
 
-One classification correction is applied to the master script: **C2-04 is optional**, matching its existing runtime status. The former "main-story family beat" label was incorrect. The Chapter Two inventory is therefore **34 screenplay-designated main-story units / approximately 45,538 scene-body words**, with 12 optional or alternate sections among 46 total scene sections. C2-28's morning segment is missable; C2-41 remains an optional alternative; C2-28's afternoon segment is independently available. This remains an inventory, not a route-level count.
+One classification correction is applied to the master script: **C2-04 is optional**, matching its existing runtime status. The former "main-story family beat" label was incorrect. The Chapter Two inventory is therefore **34 screenplay-designated main-story units / approximately 44,668 scene-body words**, with 12 optional or alternate sections among 46 total scene sections. C2-28's morning segment is missable; C2-41 remains an optional alternative; C2-28's afternoon segment is independently available. This remains an inventory, not a route-level count.
 
 
 ## Chapter Two schedule verification addendum — 27 December 2026
@@ -485,3 +485,8 @@ The Chapter Two mainline scene windows were checked against `src/world/daily-loo
 ## Chapter Two duplicate-beat correction — Kabir's model
 
 Rewrote optional C2-41 as a bus-stop/access follow-up to C2-20's road-turn test. It no longer repeats the narrow-road/open-patch problem. If C2-20 was missed, C2-41 includes only a short state recovery; if seen, the optional scene advances Kabir's model by one separate decision. This keeps the Sunday alternate route distinct without making it mandatory.
+
+
+## Chapter Two editorial de-duplication — Meera's photo sequence
+
+C2-17 now establishes the photographic method, fixed viewpoint and consent boundary only. The caption and final editorial selection have been left for C2-47, which is the later scene where Meera decides what belongs in the working selection. This removes repeated caption-choice material from the earlier scene while preserving the progression from first observation to later editorial decision.
