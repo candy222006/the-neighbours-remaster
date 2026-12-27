@@ -93,6 +93,19 @@ She also mentions that family plans have become less formal. They decide what th
 
 Ananya's life continues beyond the conversation.
 
+Ananya has a new brief on the table, but she has not accepted it yet. She is writing down the questions she wants answered before she gives a fee or a date. One asks who will use the space most often. Another asks what the client is willing to change if the first idea does not work. She says the questions can make her sound less accommodating at the beginning, but they save both sides from pretending that every request can fit.
+
+Candy can ask whether clients ever dislike the questions, whether she misses saying yes immediately, or whether she has become stricter.
+
+- Ask whether clients ever dislike the questions.  
+  **ANANYA:** Sometimes. Usually they come back with better information. If someone wants me to promise before they explain the work, I need to know why.
+- Ask whether she misses saying yes immediately.  
+  **ANANYA:** I miss how easy it felt. I don't miss discovering the hidden problem three weeks later.
+- Ask whether she has become stricter.  
+  **ANANYA:** Clearer, I hope. I still want to be flexible. I just want the flexibility to be real.
+
+She puts the notes beside the brief and leaves it there until she has the answers. The scene does not assume the client accepts or rejects her proposal. Ananya has made a better first decision: she knows what she needs to know before committing.
+
 ## C7-03 — Meera keeps a few photographs
 **Window:** Week Two, main story anchor.  
 **Location:** Meera's home.  
@@ -117,6 +130,23 @@ She has chosen three photographs to keep working with and put the rest aside. On
   **MEERA:** So do I. They can wait.
 
 Meera decides what comes next without asking Candy to validate the selection.
+
+Meera lays the three prints in a row, then moves one to the other side of the table. The order changes the way the images speak to one another. She says she has been tempted to turn them into another series simply because they look related.
+
+**MEERA:** Sometimes three photographs are just three photographs. They don't need a title and a deadline.
+
+She chooses one print to keep where she can see it while she works. The other two go into a sleeve. She is not discarding them; she is giving them a place that does not require her to make a project out of them.
+
+Candy can ask whether she will show the prints to anyone, whether she wants to return to the monsoon essay, or whether she is comfortable leaving the selection unfinished.
+
+- Ask whether she will show the prints to anyone.  
+  **MEERA:** Maybe. I want to decide who sees them, not send them out because I have three good images.
+- Ask whether she wants to return to the essay.  
+  **MEERA:** I might. But I don't want to reopen it just because I have a quiet afternoon.
+- Ask whether she is comfortable leaving the selection unfinished.  
+  **MEERA:** More than I used to be. I can keep something without knowing what it will become.
+
+She puts the sleeve away and returns to the work she had been doing before Candy arrived. The photographs remain part of her life without becoming another assignment.
 
 ## C7-04 — Devika's other interest
 **Window:** Week Two or Three, optional.  
@@ -163,6 +193,23 @@ She says she wants to try a project where she has more control over the initial 
   **ISHA:** I do. I also want to test them.
 
 Isha keeps the next step open.
+
+Isha opens a blank page beside the brief. She has written down two possible directions, but neither has become a finished concept. One is visually strong but would take more explanation. The other is easier to understand but feels too close to work she has already done.
+
+**ISHA:** I don't want to choose the easy one just because I know how to make it look finished.
+
+She asks Candy to listen while she explains the difference. She is not asking him to choose the project. She wants to hear whether she can describe the idea without hiding behind the visual details.
+
+**CHOICE DETAIL**
+- If Candy asks what she would like to make, she describes the purpose and the kind of response she hopes the viewer will have. She keeps the exact subject undecided until she has tested the idea.
+- If Candy asks whether she wants feedback or independence, she says she wants feedback on the question and independence over the final visual solution.
+- If Candy tells her to trust her instincts, she says she does, but an instinct is a starting point rather than evidence that a design works.
+
+She writes one small test beside each idea. The test is something she can do herself before asking anyone else to review it. She does not promise to finish the project this week.
+
+**ISHA:** I think I want to make something before I explain what it is. Otherwise I'll spend the whole time defending an idea that hasn't met the page yet.
+
+She saves the notes and closes the brief. The next project has begun, but it remains hers to shape.
 
 ## C7-06 — Kabir has moved on
 **Window:** Week Three, optional.  
@@ -213,6 +260,21 @@ He says it casually, without guilt or apology. He expects Candy to have plans to
 
 Rohan's response is warm in every case. Friendship does not require permanent availability.
 
+Rohan checks the message thread with his college friends, then puts the phone down. He says the plan is not particularly important; it is simply the evening they all happened to be free. He does not want Candy to read the change as a test of how close they are.
+
+**ROHAN:** If we play tomorrow, good. If not, we'll find another evening. I don't want to turn a game into attendance.
+
+Candy can ask what he is playing with his friends, ask whether he still wants to make time for their game, or suggest leaving it open.
+
+- Ask what he is playing with his friends.  
+  Rohan describes the game briefly, then admits that the group spends almost as much time deciding what to play as actually playing.
+- Ask whether he still wants to make time for their game.  
+  **ROHAN:** Obviously. I just don't need to prove it by cancelling something else.
+- Suggest leaving it open.  
+  **ROHAN:** Works for me. Send me a message when you feel like it. I'll do the same.
+
+He returns to his plans. The conversation is not a friendship milestone with a hidden score. It is a small example of two people who can enjoy each other's company without requiring constant access.
+
 ## C7-08 — Tara owns the arrangement
 **Window:** Week Four, main story anchor.  
 **Location:** Nayak home or an established rehearsal setting.  
@@ -233,6 +295,23 @@ She admits another member has suggested a change that improves one section, even
   **TARA:** It is. Don't make me say that twice.
 
 The scene remains about creative collaboration and friendship.
+
+Tara plays the two versions for Candy. The first keeps her original transition. The second uses the change suggested by another member of the group. The difference is subtle until the full sequence reaches the next section.
+
+**TARA:** I still like mine. But this one gets us there without making the next person rush.
+
+She says she had wanted the group to accept her first version because she had spent time arranging it. When another member suggested a change, she heard it as a judgement on the work rather than a comment on one transition. She has since listened to the entire sequence and understands why the suggestion helps.
+
+**CHOICE DETAIL**
+- If Candy asks what changed her mind, Tara explains the practical effect of hearing the full arrangement rather than isolating the first few seconds.
+- If he asks whether she kept her original idea, she says the group can keep both versions for now and decide after a complete run.
+- If he tells her it sounds like progress, she accepts the compliment, then reminds him that she is still allowed to disagree with the next suggestion.
+
+She sends the group both recordings with a short note explaining what each version does. She does not label one as correct. The group will try them in rehearsal and make the decision together.
+
+**TARA:** I want people to hear what I'm hearing. I don't need them to agree before they have listened.
+
+She puts the phone away and asks Candy whether he wants tea. The arrangement can wait until the next rehearsal; the friendship does not need to be converted into another work session.
 
 ## C7-09 — Deepa keeps her own plants
 **Window:** Week Four or Five, main story anchor.  
@@ -255,6 +334,23 @@ She says she has learned to offer what she genuinely has spare, not what she thi
 
 Her interest continues without becoming a public service.
 
+Deepa shows Candy the plant she decided to keep. It is not the rarest or most impressive one. It is the one that has settled into the corner and grown steadily without needing much attention.
+
+**DEEPA:** I nearly gave this one away because somebody admired it. Then I realised I would miss it.
+
+She says she used to treat a request as if it were already a promise. If someone liked a cutting, she would start thinking about the pot, the soil and when to bring it over before asking whether she actually wanted to part with it. She has become more comfortable saying she will see when there is something spare.
+
+Candy can ask whether she feels selfish keeping it, ask how she decides what to share, or ask whether she still enjoys exchanging plants.
+
+- Ask whether she feels selfish.  
+  **DEEPA:** No. I like giving things away. I also like having a garden that belongs to my own household.
+- Ask how she decides what to share.  
+  **DEEPA:** If I have enough to spare and I genuinely want to offer it. Not because I think I should.
+- Ask whether she still enjoys exchanging plants.  
+  **DEEPA:** Very much. It is nicer when both people can say yes freely.
+
+She waters the plant and moves on to another part of the garden. The exchange is not a new promise to supply the square or anyone else's home.
+
 ## C7-10 — Kiran leaves the work at work
 **Window:** Week Five, main story anchor.  
 **Location:** Tea stall or Shetty home.  
@@ -272,6 +368,23 @@ He asks Candy whether he has found anything in the town that he likes doing simp
 - Ask what Kiran does when he is not working.
 
 Kiran answers with an ordinary personal preference grounded in his established character, not a new elaborate hobby. He is content to leave the conversation there.
+
+Kiran says he has been trying to leave his work phone alone during one part of the evening. He does not switch it off; there are practical reasons he may need to be reachable. He simply stops checking every message the moment it arrives.
+
+**KIRAN:** There is a difference between being available and being on call for every unfinished thought.
+
+He asks Candy what he does when he has time with no plan. If Candy names a place or activity, Kiran asks what he likes about it. If Candy says he is still exploring, Kiran says that is a perfectly good answer. He does not turn the question into advice about productivity.
+
+Candy can ask whether Kiran finds it difficult to stop thinking about work, ask what he does with the quiet time, or say he has not found a routine yet.
+
+- Ask whether it is difficult.  
+  **KIRAN:** Some days. I still notice a problem and start solving it in my head. I am getting better at leaving it for the morning if nobody needs an answer tonight.
+- Ask what he does with the time.  
+  **KIRAN:** Tea, usually. Sometimes I sit with the family. Sometimes I do absolutely nothing useful.
+- Say you have not found a routine yet.  
+  **KIRAN:** Then you haven't found one. That's not a fault that needs correcting.
+
+He glances at his phone once, sees that nothing needs an immediate reply and puts it away. The work remains his responsibility, but it does not get the whole evening.
 
 ## C7-11 — Sandeep and the practical answer
 **Window:** Week Five or Six, optional.  
@@ -317,6 +430,19 @@ Ajja smiles. They are comfortable doing different things and meeting again later
 - Make another plan of your own.
 
 The scene explicitly treats separate routines as a healthy part of a close household.
+
+If Candy joins Ajja, the walk begins at the pace Ajja chooses. They do not need to fill every minute with conversation. Ajja points out a change along the path and asks whether Candy remembers it from an earlier visit. If Candy does not, Ajja describes it without pretending the memory should belong to him.
+
+If Candy stays with Ajji, she shows him the part of the garden she has been working on. She explains which plant needs attention and which one is better left alone. She does not hand him a list of chores; he can look, ask a question or simply sit nearby.
+
+If Candy makes another plan, both grandparents accept it. Ajja says he will be back later. Ajji says the plants will still be here if Candy wants to see them another day.
+
+**CHOICE DETAIL**
+- Join Ajja: Candy spends time with him without becoming responsible for the route.
+- Stay with Ajji: the conversation can continue or fall quiet without becoming a gardening task.
+- Make another plan: the grandparents do not interpret his choice as a rejection.
+
+When Ajja returns, he and Ajji exchange a few ordinary remarks about the day. They have not been apart for long, but neither needs to account for the time. The household is close enough to allow separate afternoons.
 
 ## C7-13 — A message from home
 **Window:** Week Six or Seven, optional.  
