@@ -2077,7 +2077,7 @@ C2-14 follows as the date-boundary close. Its narration must use only memories a
 
 ## Editorial status
 
-- C2-15 through C2-40 are drafted as 26 new mainline candidates. The current scene-body count is approximately **23,968 words** across those candidates, including dialogue, choice branches, scene directions and provisional metadata. This is not a route-level player-facing count.
+- C2-15 through C2-40 are drafted as 26 new mainline candidates. The current scene-body count is approximately **24,041 words** across those candidates, including dialogue, choice branches, scene directions and provisional metadata. This is not a route-level player-facing count.
 - The Chapter Two duration target remains **5–6 hours / 72,000–86,400 player-facing words** at 240 words per minute. The current expansion is only an initial content pass and does not meet that target.
 - C2-40 is a candidate closing beat that may be selectively absorbed into C2-14 to avoid two endings.
 - New scenes do not require completion of optional C2-02–C2-11, family-call stages or relationship thresholds. The new scene windows and fallback casting remain provisional pending schedule/resolver audit.
