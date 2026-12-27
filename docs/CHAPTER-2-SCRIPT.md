@@ -3686,3 +3686,88 @@ Chapter Two is not ready to call playable until:
 - Actual playtime is measured in a real playthrough before any duration claim is made.
 
 **Production note:** This is a substantial script draft. It is not an assertion that Chapter Two has been implemented or that the dates are final. The next task is to reconcile every proposed availability window against the live schedules, resolve collisions, then implement a small playable slice with tests before expanding the rest.
+
+
+## C2-58 — The invitation he keeps rewriting
+
+**Provisional window:** Saturday 20 June, evening.  
+**Location:** Nayak home.  
+**Cast:** Rohan; other family members are not assumed to join.  
+**Mainline role:** Give Rohan an earlier, distinct step before C2-26. He wants to spend time with friends without making himself responsible for the entire evening. The scene establishes his decision about a future invitation; C2-26 later shows him practising a more relaxed kind of friendship with Candy.
+
+Rohan is sitting on the floor beside the low table. His phone is open to a message draft. A game controller lies near his knee, but the console is off.
+
+He reads the message, deletes a line and starts again.
+
+**ROHAN:** I have written this four times. It's an invitation, not a railway timetable.
+
+I ask what he is trying to organise.
+
+**ROHAN:** Another game night. Not a big one. Just a few people, something to play, maybe food if everyone is hungry. But every time I write it, I start adding details.
+
+He shows me the draft. It has a proposed start time, three game options, a backup game, a note about snacks and a question about how late everyone can stay. He has even written a line saying people can leave whenever they want, then added a second line explaining what time the last round might end.
+
+**CANDY:** You have already planned the part where people leave.
+
+**ROHAN:** I know. That's how bad it got.
+
+He laughs at himself, but he is not entirely joking. The last group evening was enjoyable. People arrived, played, talked and went home. The difficulty was that Rohan spent most of it checking the time and trying to keep the plan moving. When two people wanted different games, he treated it as a problem he had to solve immediately.
+
+**ROHAN:** Nobody asked me to do all that. I just thought if I didn't keep things moving, everyone would get bored.
+
+He says he wants another evening with the group, but he does not want to send a message that makes people feel they have agreed to a whole schedule. He also does not want the invitation to be so vague that nobody knows what he is asking.
+
+I ask whether he actually wants to play the games he listed.
+
+**ROHAN:** One of them. Maybe two. The rest are there because I thought someone else might prefer them.
+
+He looks at the screen again. The draft is not wrong; it is simply trying to answer every possible question before anyone has asked one.
+
+**CHOICE — What do you suggest he changes?**
+
+- **Keep one game and leave the rest for later.**  
+  **CANDY:** Tell them what you want to play first. If somebody wants something else, you can decide when they get there.  
+  Rohan removes the backup list. He keeps one game he actually wants to play and adds that people can bring another suggestion if they feel like it. The invitation becomes shorter without pretending everyone will want the same thing.
+
+- **Ask one friend to choose the second game.**  
+  **CANDY:** You don't have to be the person who picks every round. Ask someone else what they want to play.  
+  Rohan considers it, then adds a line asking one of the regulars to bring a choice. He says he likes having something to look forward to, but he does not need to control every part of the evening.
+
+- **Remove the start-to-finish schedule.**  
+  **CANDY:** Give them a time to arrive. Don't decide when every round has to end.  
+  Rohan deletes the round timings and keeps a simple start time. He leaves the end open. If someone needs to leave early, they can; if the group wants to keep playing, they can decide then.
+
+- **Leave the draft unsent tonight.**  
+  **CANDY:** You can wait until you actually feel like inviting people. It doesn't have to happen because you wrote the message.  
+  Rohan locks the phone and puts it beside the controller. He says he still wants to see the group, but he does not want to turn the invitation into another thing he has to finish before he can relax.
+
+Whichever approach he chooses, Rohan reads the message once more. He does not add a second explanation. If he sends it, the replies can arrive when people have time. If he leaves it unsent, the evening remains his and he can decide another day.
+
+**ROHAN:** I think I was trying to make sure nobody had a bad time before they even arrived.
+
+I say that nobody can promise that.
+
+**ROHAN:** Exactly. Someone might not like the game. Someone might get a call. Someone might leave after twenty minutes. It doesn't mean the whole evening failed.
+
+He says he likes being the person who invites people over. He likes seeing different friends in the same room, especially when they would not normally meet. He just does not want to spend the evening watching everyone for signs that they are bored.
+
+The controller is still beside him. He picks it up, checks the battery and puts it down again.
+
+**CANDY:** Do you want to play something now?
+
+Rohan looks at the screen, then at the phone.
+
+**ROHAN:** Maybe. But not the game-night version. Just one game.
+
+If Candy agrees, Rohan chooses something with short rounds. He explains the controls and lets Candy try without giving a running commentary. If Candy says he would rather talk, Rohan puts the controller aside. If Candy needs to leave, Rohan accepts it without treating the visit as a failed plan.
+
+The small activity does not replace the group invitation. It gives Rohan a chance to enjoy playing without managing anyone else.
+
+Before Candy leaves, Rohan checks the draft one last time. He has either sent a simpler invitation, asked a friend to choose one part, removed the schedule or left it unsent. He does not ask Candy to monitor the replies or help organise the evening.
+
+**ROHAN:** If it happens, it happens. If it doesn't, I'll still see people.
+
+He says it more to himself than to me. Then he puts the phone away and asks whether Candy wants to come by again sometime. The question is open; there is no date attached.
+
+**Continuity:** This is the earlier invitation decision. C2-26 is the later follow-up, where Rohan plays with Candy without turning the visit into a hosted event. If C2-58 was seen, C2-26 may reflect the chosen invitation approach; if it was missed, C2-26 stands alone. No weekly game-night schedule, attendance obligation or group-management duty is created.
+
