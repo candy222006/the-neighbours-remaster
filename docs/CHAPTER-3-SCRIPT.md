@@ -201,12 +201,12 @@ Meera respects that without making a scene.
 The scene reinforces that observation is not ownership.
 
 ## C3-06 — The print that looked right on a phone
-**Window:** Week Two, optional.  
+**Window:** Week Two, main story anchor.  
 **Location:** Isha's home.  
-**Cast:** Isha; Candy.  
+**Cast:** Isha; Candy. If Candy missed her earlier print-size conversation in Chapter Two, Isha briefly explains the project context before showing the proof.  
 **Thread:** Isha's visual communication work.
 
-Isha is reviewing a printed proof for a college project. The colours looked balanced on her laptop, but the smallest information is difficult to read at actual size.
+Isha is reviewing a printed proof for a college project. If Candy has not seen the earlier print-size test, she explains that the group is preparing a visual communication piece and that she has been trying to preserve its visual style while making the information readable. The colours looked balanced on her laptop, but the smallest information is difficult to read at actual size.
 
 **ISHA:** It looked fine on the screen.
 
@@ -445,9 +445,9 @@ She explains that the photograph can remain in her private contact sheet, but it
 The scene's core outcome is fixed: no permission means no public use. The player's choice changes the later conversation and Meera's memory of the discussion, not the person's consent.
 
 ## C3-13 — The rehearsal that moves
-**Window:** Week Four, optional.  
+**Window:** Week Four, main story anchor.  
 **Location:** Existing Nayak household or another already-supported rehearsal setting.  
-**Cast:** Tara, Rohan; Candy.  
+**Cast:** Tara, Rohan; Candy. The scene recaps the current rehearsal problem if Candy missed the optional Week Two sound check.  
 **Thread:** Music-group plans.
 
 Tara's group has changed its rehearsal plan because one member cannot make the original time. Tara is disappointed; she had arranged the sequence around everyone's availability. Rohan points out that the revised time is not a personal rejection of the plan.
@@ -493,7 +493,32 @@ Rohan says he had assumed the pause was the problem. Tara explains that the cue 
 
 **TARA:** It helped me find the question. That's useful.
 
-She sends the group one short note with the revised cue and a reference recording. She does not apologise for changing the arrangement or blame anyone for misunderstanding it. The rehearsal moves forward through a specific adjustment, not a friendship conflict.
+She sends the group one short note with the revised cue and a reference recording. She does not apologise for changing the arrangement or blame anyone for misunderstanding it.
+
+She sends the group one short note with the revised cue and a reference recording. She does not apologise for changing the arrangement or blame anyone for misunderstanding it.
+
+A few days later, Tara and Rohan try the revised section in the order the group will use. The cue is clearer, but the transition still feels awkward when the previous section ends too loudly. Tara listens once, then asks for the volume to come down slightly before the pause.
+
+**ROHAN:** That's a different problem from the one we started with.
+
+**TARA:** Yes. We fixed the cue. Now we can hear the next thing.
+
+Rohan adjusts the level and asks whether Tara wants to run it again. She says yes, but only once before they take a break. She is learning not to treat repetition as proof that everyone is committed.
+
+Candy can ask whether the change worked, ask how the rest of the group responded, or let them finish the test.
+
+- Ask whether the change worked.  
+  **TARA:** Better. Not perfect. The entry is clear now, so the next issue is actually audible.
+- Ask how the group responded.  
+  **ROHAN:** They liked having one specific thing to try. Nobody had to guess which part of the arrangement was being discussed.
+- Let them finish.  
+  Tara and Rohan run the section once more. This time they stop at the planned point instead of continuing until somebody makes a mistake.
+
+Tara saves the recording with a clear label. She says the group can decide whether to keep the adjustment after everyone has heard it. Rohan reminds her that the recording is a reference, not a vote.
+
+**TARA:** I know. I'm trying to let people hear it before I ask them to agree with me.
+
+The two siblings pack away the equipment. Their conversation moves on to something ordinary. The rehearsal has improved because they found the actual point of friction, not because they turned it into a test of who cared more. The rehearsal moves forward through a specific adjustment, not a friendship conflict.
 
 ## C3-14 — The answer arrives
 **Window:** Week Four, main story anchor.  
@@ -624,6 +649,97 @@ When she puts the pages away, she says she is ready for the coffee gathering. Sh
 The scene closes on the proof being approved and the work moving into the world on terms Meera can stand behind.
  
 
+## C3-19 — The page at reading distance
+**Window:** Week Four, after the first print-size test and before the chapter close.  
+**Location:** Shetty home.  
+**Cast:** Isha; Candy.  
+**Thread:** Isha's college design work reaches a usable proof. This scene does not require Candy to have completed the optional Chapter Two Isha arc.
+
+Isha has printed a revised version of the page. The decorative elements are still there, but the information has more room. She places it on the table, then steps back to the distance from which someone would normally read it.
+
+**ISHA:** It is less crowded. I still don't love the empty space.
+
+**CANDY:** Is the empty space the problem?
+
+**ISHA:** Not exactly. I'm used to filling it because I think the page looks unfinished otherwise.
+
+She points to the information that was difficult to read in the first proof. It is now easier to find. The decorative illustration has not been removed; it has been moved away from the instruction it was competing with.
+
+Isha says the group reviewed the revision. One person wanted the old version because it felt more complete. Another thought the new version looked too plain. Isha did not accept either reaction as a final answer. She asked them to read the page from a normal distance and find the information they needed without being told where to look.
+
+**CHOICE**
+- Ask what the group found first.  
+  **ISHA:** The date and the main instruction. That's what we needed. The illustration still catches the eye, just not before the information.
+- Ask whether she misses the original layout.  
+  **ISHA:** A little. I liked how full it looked. But I don't have to keep every part of a design just because I enjoyed making it.
+- Ask whether she will change anything else.  
+  **ISHA:** One spacing detail. Not another redesign. I want to stop when the page does its job.
+
+She marks the spacing adjustment. Candy can tell her that the page is clearer, ask whether she is comfortable defending the choice, or say that the group should decide together.
+
+- Say the page is clearer.  
+  **ISHA:** Thank you. That's useful feedback because it tells me what changed, not just whether you like it.
+- Ask whether she is comfortable defending the choice.  
+  **ISHA:** More than before. I can explain why the information needs room. I don't need everyone to prefer the same style.
+- Say the group should decide together.  
+  **ISHA:** They should have a say. But if I am responsible for the layout, I also have to make a recommendation. A group can give feedback without making every decision by committee.
+
+She saves the revised proof. The project still belongs to the group, but Isha has taken responsibility for the visual hierarchy. She is not asking Candy to approve it, and she is not presenting the disagreement as a friendship problem.
+
+**ISHA:** I think this is the version we can use. If somebody still wants the old one, they can tell me what information they think it communicates better.
+
+She places the proof beside the earlier version rather than throwing it away. The difference is visible. The scene ends with her ready to send the file to the group, not with an invented grade, award or finished career milestone.
+
+---
+
+## C3-20 — One complete run
+**Window:** Final week, after C3-13.  
+**Location:** Existing Nayak household or another already-supported rehearsal setting.  
+**Cast:** Tara, Rohan; Candy.  
+**Thread:** The rehearsal thread reaches a practical stopping point without turning a music-group activity into a relationship crisis.
+
+Tara has the revised sequence ready. Rohan checks that the sound is set up as it was during the previous test. They are waiting for the other group members to confirm their availability, but they have decided to run the full section once rather than keep adjusting the same transition.
+
+**TARA:** If we stop every time something feels slightly wrong, we'll never hear the whole thing.
+
+**ROHAN:** If we never stop, we'll miss the thing that is actually wrong.
+
+**TARA:** That's why we're doing one full run. Then we can decide what needs attention.
+
+They begin. The first transition is clean. A later entry is a little late, but Tara keeps going rather than stopping the whole sequence. Rohan watches the timing and makes a note. At the end, neither speaks immediately.
+
+**ROHAN:** It held together.
+
+**TARA:** Mostly.
+
+**ROHAN:** That's not the same as falling apart.
+
+Tara listens to the recording. She hears the late entry, but also notices that the rest of the group recovered without losing the rhythm. She says she wants to keep the recording as a reference and ask the group whether they want to adjust the entry or leave it for the next rehearsal.
+
+Candy can ask whether she is happy with the run, suggest another full run, or ask Rohan what he noticed.
+
+- Ask whether Tara is happy with it.  
+  **TARA:** I'm happy we got through it without stopping. I'm not pretending it's finished. That's a better place to be than where we started.
+- Suggest another full run.  
+  **ROHAN:** We can, but not right now. If we repeat it while we're tired, we'll start changing things just to feel busy.
+- Ask Rohan what he noticed.  
+  **ROHAN:** The late entry. Also that Tara didn't stop when it happened. That helped everyone else keep going.
+
+Tara considers the recording again. She decides not to send a long list of corrections. She writes one note about the late entry and one about the successful recovery. The group can decide what to work on at the next rehearsal.
+
+**TARA:** I used to think a good rehearsal was one where nobody made a mistake.
+
+**ROHAN:** That sounds exhausting.
+
+**TARA:** It was. A good rehearsal is one where we know what to do when something goes wrong.
+
+Rohan agrees, then reminds her that he has his own plans for the evening. Tara says she knows and starts packing the cables. Their sibling exchange is easy; neither needs the other to remain available until the work feels perfect.
+
+The rehearsal reaches a natural pause. The group has something usable to build on, and the next decision belongs to the people making the music. Candy has witnessed a piece of their process without becoming its organiser.
+
+---
+
+
 ## C3-15 — The town after the rain
 **Window:** Final weekend, main story close.  
 **Location:** Existing Corner Café or another already-established public place; no new gallery feature required.  
@@ -693,6 +809,11 @@ The chapter closes with a quiet sense of expanded familiarity, not a claim that 
 ---
 
 ## Main-story accessibility additions
+- C3-06 is now a main-story anchor. It gives a brief project recap if Candy missed the earlier Chapter Two print-size conversation.
+- C3-13 is now a main-story anchor and includes a short recap if Candy missed the optional sound check. The revised cue and later full run are a distinct creative progression, not a friendship conflict.
+- C3-19 completes Isha's current design thread with a usable proof and group feedback. It preserves her agency and friendship-only scope.
+- C3-20 gives Tara and Rohan's rehearsal thread a practical stopping point without implying that the music group has completed a performance or that Candy manages it.
+
 
 - C3-11 is now a main-story anchor. If C3-03 was missed, it opens with a concise recap of the client brief and the original measurement problem. It does not assume Candy attended the optional first discussion.
 - C3-17 completes Ananya's client-room thread through the client's actual choice and a bounded handoff. It does not require C3-03 or any optional Ananya scene.
