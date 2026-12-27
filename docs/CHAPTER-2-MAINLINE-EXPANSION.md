@@ -417,162 +417,70 @@ The square continues around us. The drawing has changed, but nothing in the real
 ## C2-20 — The patch children leave open
 
 **Provisional window:** Saturday 20 June, morning.  
-**Location:** Shetty home, family living area.  
-**Cast:** Deepa and Kabir; include only the household members whose presence is established by the actual schedule.  
-**Mainline role:** Give the child-use perspective real weight without turning Kabir into a miniature adult or making Deepa responsible for all children's needs.
+**Location:** Shetty home, family living area and veranda.  
+**Cast:** Deepa and Kabir; include only household members whose presence is established by the actual schedule.  
+**Mainline role:** Give a child's experience real weight without making Kabir a miniature adult or transferring responsibility for the shared space to him.
 
-Kabir has arranged a few cardboard pieces on the floor. One is a rectangle with a folded edge. Another is a small square that he keeps moving from one side to the other.
+Kabir has arranged cardboard pieces across the floor. A folded rectangle is a road. A small paper bus keeps getting stuck beside a tree made from a scrap of green card.
 
-**KABIR:** "This is the road. This is where the bus stops. And this is not a road."
+**KABIR:** This is the road. The bus comes here. It has to turn.
 
 He points to an empty patch in the middle of the model.
 
-**KABIR:** "That is where you turn."
+**CANDY:** Why is that part empty?
 
-I ask why the space needs to stay empty.
+**KABIR:** Because the bus needs space. If I put the tree there, it gets stuck.
 
-**KABIR:** "Because if the bus comes here, it has to turn. If the tree is here, it can't. So the tree goes there."
+He moves the tree, tries the bus again, then moves the tree back. He is testing two arrangements, not waiting for an adult to tell him which is correct.
 
-He moves a paper tree, then moves it back.
+Deepa is sorting papers nearby. She looks over when Kabir makes the bus turn successfully.
 
-Deepa is nearby, sorting a few papers. She listens without correcting the model.
+**DEEPA:** He has been working on that corner for ages. Every time he puts something there, the bus gets stuck.
 
-**DEEPA:** "He has been explaining that empty space all morning. I think he likes that it has a job without having anything in it."
+**KABIR:** It isn't empty. It's for turning.
 
-Kabir looks up.
+Deepa lets him explain. She says adults sometimes see an open patch and assume it is waiting for an object. Children may use that space to turn a bicycle, change direction in a game or wait without blocking the path. She does not want to claim that every open patch should be reserved for children. She wants the residents to ask what an addition would make harder.
 
-**KABIR:** "It has a job. It is turning."
+Kabir picks up the paper tree and studies the model.
 
-Deepa smiles and lets him continue.
+**KABIR:** If the tree goes here, the bus can turn. But then the bus stop is too close.
 
-She explains that adults often describe open space as if it is waiting to be filled. Children do not necessarily see it that way. A patch can be where they turn a bicycle, change direction in a game, or wait for someone without standing in the middle of the path.
+He moves the stop sign. The model becomes a little crooked, and he seems pleased with it.
 
-**DEEPA:** "I don't want to say every open patch must be for children. That would be just another adult deciding what a place is for. But if we put something in every empty corner, we should be able to say what the new thing makes harder."
-
-Kabir pushes the little bus around the model. It catches against the paper tree. He makes a small sound of annoyance, then moves the tree rather than widening the road.
-
-**KABIR:** "Now it works."
-
-He does not ask whether the adults agree. He has found a solution for his own model.
+Deepa says children should be listened to about how they use a place, but they should not be asked to solve an adult responsibility. Kabir can explain where he turns or plays. He does not need to decide who checks the paving or how the bench is maintained.
 
 **CHOICE**
 
-- **Ask Kabir what he would keep if he could only keep one thing.**  
-  He chooses the turning space, then changes his mind and says the bus stop is also important. The choice is not forced into a lesson; he is allowed to want both.
+- **Ask Kabir what he would miss if the open patch disappeared.**  
+  He says the turning space first, then adds that he sometimes uses it to wait for someone. He changes his answer when he remembers another game. He is allowed to want more than one thing.
 
-- **Ask Deepa how she decides whether a shared space needs another object.**  
-  She says she asks who will use it, who will look after it, and what existing use might be lost. She adds that not every useful object needs to be added immediately.
+- **Ask Deepa how she separates listening from handing over responsibility.**  
+  She says adults should ask children about their experience, then carry the practical decisions themselves. A child should not be made responsible for an answer that affects everyone.
 
-- **Say that an empty patch can be useful even when nobody is using it.**  
-  Deepa agrees. Kabir says, "I told you," with the confidence of someone who has been waiting for the adults to catch up.
+- **Say the empty patch already has a use, even if it looks unused.**  
+  Deepa agrees. Kabir gives me a look that suggests he has been waiting for someone to understand this all morning.
 
-- **Ask Kabir whether the tree should move or the road should change.**  
-  He considers both, then changes the road. He explains his choice in his own words. Deepa does not translate it into an adult design recommendation.
+- **Ask Kabir whether the tree or the road should move.**  
+  He tests both possibilities, then changes the road. He explains that the bus can turn if the bend is wider. Deepa does not translate his choice into a recommendation for the real square.
 
-The model remains on the floor when Candy leaves. Kabir may change it again later. The scene does not claim that his model determines the real square's layout. It gives the residents one more question to carry: what does an empty area allow someone to do?
+Kabir sets the model aside when he is ready. He has not finished it, and nobody asks him to present it. He takes the paper bus to the veranda and tries the turn again on a larger patch of floor.
 
+Deepa joins me by the doorway. She says that if the residents ask children about the square, the question should be simple: what do you use this space for, and what would you miss if it changed? They should not ask children to choose between adult priorities or promise to maintain anything.
 
-After Kabir has tried the paper spinner again, Deepa asks whether I would like to see the small garden outside. She does not leave the model behind as if it were a presentation. Kabir keeps working on it while we step towards the veranda.
+A small ball rolls from the veranda towards the step. Kabir retrieves it, then leaves the open patch clear so he can turn without knocking over the cardboard pieces.
 
-**DEEPA:** "He is very sure about the turning space. He is less sure about where the tree should go."
+**DEEPA:** That's the sort of thing I mean. He knows what he needs the space for. He doesn't need to write a maintenance plan.
 
-I ask whether she thinks children should be asked for their opinions about the square.
+I ask whether she thinks the residents should leave the square exactly as it is.
 
-**DEEPA:** "They should be heard. But we should not ask them to solve an adult problem. A child can tell us where they like to play. They should not have to decide who maintains the bench or what happens if the paving is loose."
+**DEEPA:** Not necessarily. Listening to one person doesn't mean the place can never change. It means we should understand what is already happening before we add something.
 
-She says she has seen adults ask children a question and then treat the first answer as a complete solution. Children can be imaginative, but they are not responsible for the practical consequences of an adult decision.
+She returns to her papers. Kabir is already changing the model again. His idea may give the residents a useful question, but the final arrangement remains theirs.
 
-Kabir calls from the living room to say the bus can turn now. Deepa answers that she will come and see in a minute. She does not interrupt him to make him repeat the idea for Candy.
+If Deepa or Kabir is not scheduled, the fallback is a self-contained observation of the model and its turning space only if the household is actually available. Do not place either character in the scene by assumption, and do not set a conversation flag when the player has not met them.
 
-**CHOICE — How should the adults use a child's observation?**
+The cardboard tree falls over. Kabir puts it back in a different place and carries on.
 
-- **Treat it as one useful perspective among several.**  
-  Deepa agrees. It should be heard clearly, not made to carry more authority than it can. "A child knows what it feels like to be a child there. They don't have to know every other person's needs."
-- **Ask children what they would miss if the space changed.**  
-  She likes the question because it begins with an existing use rather than asking them to design a new one. She would ask it casually, without turning it into a formal consultation.
-- **Keep the decision with the adults and leave children out of it.**  
-  Deepa says adults must carry the responsibility, but excluding children's experience would make the decision less informed. Listening is not the same as handing over the decision.
-- **Let the space remain open until the residents know more.**  
-  She agrees that doing less can be sensible. She adds that leaving it open should be an intentional choice, not a way to avoid discussing it.
-
-We return to the model. Kabir has moved the paper tree again. He has decided the bus can turn if the road bends slightly. He is pleased with the change and immediately starts thinking about where the bus stop sign should go.
-
-Deepa lets him work.
-
-**DEEPA:** "He can change his mind because it is his model. The residents need the same freedom to revise a trial, but they also need to be clear about what the change affects."
-
-The distinction stays with me. A child can move a cardboard tree without asking anyone. A shared space requires people to notice one another. Both deserve room to change, but the responsibility is not the same.
-
-
-Deepa asks whether I think adults sometimes hear a child's answer too literally. I say they might treat the first thing a child says as the whole answer.
-
-**DEEPA:** "Yes. A child can tell you what they want now. That doesn't mean they have thought about what they might want tomorrow."
-
-She says the opposite mistake is to dismiss the answer because it is not a complete plan. Kabir may not know how to arrange a shared space, but he knows when his model's road no longer works. That observation has value.
-
-If Kabir is present, he calls from the living room to say the bus has reached the stop. Deepa asks whether it can turn around. He says it can, then changes the road anyway. She does not correct him.
-
-**DEEPA:** "We should listen without making children responsible for the decision. That's true of adults too, actually. Someone can tell us what they experienced without being asked to solve it."
-
-She says the residents should not ask a child to choose between the bench and the path. They should ask what the child uses the space for, then consider that alongside other needs. The adult responsibility remains with the adults.
-
-The model stays on the floor when we leave. Kabir has another idea before the first one is finished, and Deepa lets him follow it.
-
-Deepa says that a child may describe a place in terms of what they can do there, while an adult may describe it in terms of what should be maintained. Both descriptions matter, but they answer different questions.
-
-**DEEPA:** "If Kabir says he needs room to turn his bus, I can understand that. I still have to think about whether the real path stays clear."
-
-I ask whether she worries that adults will take a child's suggestion and use it to justify something the child never meant.
-
-She says that can happen when adults are eager to find support for a decision they already prefer. The better approach is to ask the child what they meant, then keep the adult decision separate.
-
-If Kabir is present, he announces that the bus can now turn without moving the tree. He has changed the road again. Deepa asks him whether he likes the new version. He says yes, then immediately adds a second bus stop. She lets the model remain his.
-
-**CHOICE — What should Deepa take from his answer?**
-
-- **The child values open turning space.** She says that is one useful observation, not a complete design.
-- **The child likes changing the model.** She says that may be the real point; children can revise without treating an earlier idea as a failure.
-- **The child wants the adults to listen.** She agrees, but says listening does not mean promising to do everything suggested.
-- **The child is simply playing.** She says that is also true. The model does not need to become evidence for the residents' decision.
-
-Deepa returns to her papers. Kabir continues with the model, and neither is made responsible for the other's work.
-
-Deepa says she has learned not to turn every child observation into a lesson. Sometimes a child is simply enjoying a game and does not need an adult to explain what it means.
-
-**DEEPA:** "If we listen only because we want to extract a useful point, children notice that too."
-
-She says Kabir can change his model, leave it unfinished or abandon it for something else. His interest belongs to him. The adults can still learn from how he uses space, but they should not make him repeat an explanation whenever they need an example.
-
-If Kabir is present, he asks whether I have seen the bus stop he added. I can look, ask how the bus turns, or say I will look later. He accepts each answer and returns to the model. If he is absent, Deepa's reflection remains general and does not claim he showed Candy anything.
-
-**CHOICE — How should Candy respond to Kabir's project?**
-
-- **Ask him what he likes most about it.** He answers in his own terms, which may change from one day to the next.
-- **Ask how he decided where the road should go.** He explains the problem he was solving, without being asked to justify the whole model.
-- **Tell him the model looks good.** He accepts the compliment, then points out something he still wants to change.
-- **Let him continue without interrupting.** He keeps building. The scene does not require every encounter to become a conversation.
-
-Deepa says a shared place should leave room for the same kind of freedom: people can use it, change their minds and move on without being asked to explain themselves.
-
-Deepa says that adults sometimes forget how much of a child's play is made from the space between objects. A wall becomes a boundary, a gap becomes a road, and a bench can become a station. Adding a new object may change the game more than adults expect.
-
-**DEEPA:** "The empty bit is often where the idea happens."
-
-I ask whether she worries that children might use the square in a way adults did not intend.
-
-She says of course they might. That is why adults need to keep the basic route safe and clear, but they do not need to control every harmless game. The residents should distinguish between a genuine hazard and a use they simply did not anticipate.
-
-If Kabir is present, he demonstrates how his bus turns around the cardboard tree. He moves the tree, then moves the road, then decides the bus needs a second stop. Deepa watches without telling him which version is best.
-
-**CHOICE — What should the adults do when a child uses the space differently?**
-
-- **Ask what the child is trying to do.** Deepa says that can reveal a practical need without promising to change the layout.
-- **Check whether the use blocks someone else's route.** She says safety and access still matter.
-- **Allow harmless improvisation.** She agrees; a shared space should not feel over-managed.
-- **Leave the child to play unless there is a real concern.** She says that is often the kindest approach.
-
-The model remains unfinished. Kabir can keep changing it, and Deepa can return to her own work without being asked to supervise the square.
----
 
 ## C2-21 — The work that cannot be promised
 
