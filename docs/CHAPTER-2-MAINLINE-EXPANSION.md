@@ -403,64 +403,9 @@ The moment ends without a photograph being treated as a vote. The space remains 
 
 ## C2-18 — A sentence that sounds like an order
 
-**Provisional window:** Tuesday 16 June, evening.  
-**Location:** Devika's home, where she is scheduled to be available.  
-**Cast:** Devika, if already introduced; otherwise the draft is read in a self-contained narration and the choice concerns interpretation, not legal advice.  
-**Mainline role:** Make the difference between information, invitation and obligation concrete before the residents test an arrangement.
+**Status:** Integrated into C2-22. Do not schedule as a separate encounter.
 
-Devika has two versions of a short notice on the table. She asks me to read the first one as if I have never heard the residents' discussion.
-
-*Residents will keep the square clear and make sure the shared area is maintained.*
-
-It sounds reasonable until I try to explain what it asks me to do. Does it mean not leaving things in the walking route? Does it mean every household has to take a turn? Does it mean someone who notices a loose paving stone is expected to repair it?
-
-Devika waits while I read the sentence again.
-
-**DEVIKA:** The person who wrote it meant one thing. The sentence can be read as three others.
-
-She slides over the second version.
-
-*Please keep the marked walking route clear. If you notice a maintenance concern, report it through the usual channel. No resident is expected to carry out repairs.*
-
-It is more precise, but the important boundary comes after the first sentence.
-
-**DEVIKA:** People often read the first line and decide they understand the rest. If the first line sounds like an assignment, the smaller sentence underneath may not undo it.
-
-She explains that she is not drafting a legal agreement. It is a notice for people who may never attend a discussion. It should tell them what is being tried, what they can do if they notice a problem, and what nobody has promised to do.
-
-She asks me which part is most likely to be misunderstood.
-
-**CHOICE**
-
-- **The phrase “residents will maintain the area.”**  
-  **CANDY:** It sounds as if every resident has accepted a job, even if they only meant to keep the path clear.  
-  **DEVIKA:** Exactly. A general sentence can turn a small request into an open-ended duty.
-
-- **The instruction to report a concern.**  
-  **CANDY:** Someone might think reporting it means they have to follow up until it is fixed.  
-  **DEVIKA:** Then we should say where a concern goes, and make clear that reporting is not taking responsibility for the repair.
-
-- **The lack of a time limit.**  
-  **CANDY:** If this is a trial, people should know when the arrangement will be reviewed.  
-  **DEVIKA:** Yes. Temporary should mean something visible, not merely something we intend to remember.
-
-- **The whole notice feels too official.**  
-  **CANDY:** If it sounds like a rule, people may assume a decision has already been made.  
-  **DEVIKA:** Then the heading should say it is a trial and invite observations. It should not pretend the residents have settled every detail.
-
-Devika takes a pencil and crosses out the broad sentence. She writes three short points instead: the temporary arrangement, the route that should remain clear, and the way to report a concern. She adds a review date, leaving the exact wording for a later check.
-
-I ask whether she worries that someone will still read it as an order.
-
-**DEVIKA:** Someone might. We cannot control every interpretation. We can avoid writing a sentence that invites the wrong one.
-
-She puts the revised page beside the original. She will ask Isha to check whether the information is easy to scan, but she will not ask Isha to decide what the residents are responsible for. That distinction belongs to the people making the arrangement.
-
-Before I leave, Devika says she is glad someone read the notice without knowing the discussion behind it. That was the test she needed. She does not ask me to approve the wording or carry it to anyone.
-
-If Devika is not scheduled or Candy has not met her, the scene uses the two written versions as an observed example and lets Candy identify the possible meanings. It must not claim Devika personally explained the wording or that Candy has received legal advice.
-
-The revised notice remains on the table. It is not final, but it no longer asks a stranger to guess what “maintain the area” means.
+Devika's wording test is carried into Isha's notice-design scene as a short written note. It preserves the distinction between a voluntary request, a reporting channel and an obligation to perform maintenance. Devika is not placed at the Shetty home during a period when she is not scheduled to be there, and Candy does not receive legal advice from an unscheduled meeting.
 
 
 ## C2-19 — The drawing from the entrance
@@ -674,6 +619,18 @@ Isha has a draft notice on the table. It has a large heading, a simple diagram a
 - Keep the marked walking route clear.
 - No permanent arrangement has been decided.
 
+Beside the draft is a short note from Devika. Isha says Devika sent it earlier so the wording can be checked while the layout is still easy to change. It contains two versions of one sentence.
+
+*Residents will keep the square clear and make sure the shared area is maintained.*
+
+*Please keep the marked walking route clear. If you notice a maintenance concern, report it through the usual channel. No resident is expected to carry out repairs.*
+
+The first sentence sounds reasonable until I try to explain what it asks me to do. Does it mean not leaving things in the walking route? Does it mean every household has to take a turn? Does it mean someone who notices a loose paving stone is expected to repair it?
+
+Isha reads Devika's note aloud: the person who wrote a sentence may mean one thing, while the person arriving late can read three others into it. The notice should not turn a small request into an open-ended duty. It should explain what people can do, where a concern goes if a channel has been agreed, and what nobody has promised to do.
+
+**ISHA:** I can make the page clearer. I can't make the residents responsible for something they never agreed to.
+
 She turns it towards me.
 
 **ISHA:** Read it as if you have never heard anyone talk about the square.
@@ -686,9 +643,13 @@ Isha watches me scan the page.
 
 She points to the diagram. It shows the bench and the route, but the arrow is small. The word *trial* is large enough to notice, though the review date is missing. She has left a blank line where a contact method might go, but the residents have not agreed who, if anyone, should receive comments.
 
+The note from Devika makes another problem visible. A sentence can look friendly and still assign work. The notice must not imply that every resident has accepted a maintenance rota, or that reporting a concern means following it until it is fixed.
+
 **ISHA:** I don't want to solve that by inventing a coordinator. A clear page can still say what hasn't been decided.
 
-She asks which missing detail would make the notice hardest to use.
+She asks which missing detail would make the notice hardest to use. She also asks whether the wording should say that residents will maintain the square, or whether it should stay with the smaller request about keeping the route clear.
+
+
 
 **CHOICE**
 
@@ -709,6 +670,8 @@ She asks which missing detail would make the notice hardest to use.
   **ISHA:** True. But it still has to explain enough that asking a question feels possible.
 
 Isha revises the layout. She makes the route diagram larger, keeps the word *temporary* beside the heading, and leaves the review date and contact line visibly marked as awaiting confirmation. She removes a decorative border that was taking attention away from the information.
+
+She also replaces the broad maintenance sentence with the narrower request to keep the walking route clear. Devika's note stays beside the draft: a report is not a repair promise, and a temporary arrangement is not a permanent duty. The contact line remains blank until the residents decide whether there is a real channel to name.
 
 **ISHA:** The page should help someone understand where things stand. It doesn't have to pretend every question has an answer.
 
