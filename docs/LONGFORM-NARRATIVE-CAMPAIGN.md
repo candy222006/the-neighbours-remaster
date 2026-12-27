@@ -1,14 +1,14 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
-## Campaign-wide writing directive — 27 December 2026 (first-draft benchmark reached)
+## Campaign-wide writing directive — 27 December 2026 (first-draft benchmark met; initial audit in progress)
 
 The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. This is a content-drafting target, not a claim that a normal route currently delivers eight hours.
 
 A consistent scene-body recount of the seven master chapter scripts, all forty-one companion/expansion files and the campaign mainline expansion draft gives approximately **152,888 raw document words** and **116,944 working story-body words**, exceeding the benchmark by approximately **1,744 words**. The measure includes dialogue (including bold speaker lines), choice text and stage directions, while excluding headings, metadata and integration-note sections. It is not a clean player-facing dialogue count or proof of normal-route playtime.
 
-The forty-one companion/expansion files add **294 scenes / 96,834 raw words** across Chapters Two–Seven. `docs/CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` contains 17 mainline candidate scenes and extended dialogue branches (approximately 11,632 raw / 10,810 story-body words). These candidates should be integrated as expansions or replacements where they improve the master scripts, not stacked on top of equivalent scenes.
+The forty-one companion/expansion files add **294 scenes / 96,834 raw words** across Chapters Two–Seven. `docs/CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` contains 17 distinct mainline candidate scenes and extended dialogue branches (approximately 11,632 raw / 10,810 story-body words). Integrate these as expansions or replacements where they improve the master scripts, not as additional scenes on top of equivalent material.
 
-The first-draft writing stage is complete on the working measure. The next phase is the consolidated continuity, route-accessibility, missed-scene recovery, knowledge-boundary and pacing pass. The audit must be honest about what is implemented: Chapter Two has runtime scenes and resolver tests; Chapters Three–Seven remain screenplay drafts without runtime integration. Do not claim normal-route playtime until route content is measured and playtested.
+The initial editorial/route-architecture findings are recorded in `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. It identifies repeated-beat clusters, current Chapter Two resolver facts, chronology gaps and route/playtime evidence limits. It is not a complete line-by-line dialogue audit or playtest. Chapters Three–Seven remain screenplay drafts without runtime integration. The next work is selective consolidation and route/knowledge mapping; do not claim normal-route playtime until route content is measured and playtested.
 ---
 
 **Status:** Production proposal; Chapter Two inclusion and 5–6-hour story-only target approved by the user on 27 December 2026; individual proposed scenes remain subject to canon/continuity review.  
