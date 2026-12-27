@@ -42,6 +42,8 @@ test('neighbour-home activities do not introduce board games, card games or puzz
     ])
   ]).join(' ').toLowerCase();
   assert.doesNotMatch(authoredText, /board games?|card games?|puzzles?/);
+  assert.doesNotMatch(authoredText, /shelf of games|choose a game from the shelf/);
+  assert.match(authoredText, /storybooks, drawing materials and small craft projects/);
   assert.match(authoredText, /wooden blocks/);
   assert.match(authoredText, /paper model/);
 });
