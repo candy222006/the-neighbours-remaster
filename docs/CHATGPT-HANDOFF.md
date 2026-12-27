@@ -1492,3 +1492,4 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Scope:** documentation-only correction to `docs/CHAPTER-2-SCRIPT.md`; no runtime story, dialogue, flags, schedules, relationship effects or save data changed.
 - **Verification:** source windows were checked against the current arc selectors and the runtime implementation-status section. No new automated test or manual playthrough claimed.
 - **Next:** continue the route/priority audit for optional Chapter Two scenes and verify that the script's intended order remains achievable when the player follows different household and personal-arc paths.
+- **Priority nuance:** Kiran's selector accepts Monday/Wednesday/Friday evenings, but Wednesday's Shetty-home slot can be consumed by Kabir's higher-priority household arc. The map now marks Monday/Friday as the reliable windows and Wednesday as conditional on that scene being complete.
