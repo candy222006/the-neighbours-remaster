@@ -268,7 +268,7 @@ She reads the reply again. It does not accuse the other person of taking advanta
 
 Devika decides to send the reply now, before she spends another hour rewriting it in her head. She moves the request into the 'not mine' column, then explains that the label is not a judgement of the person who asked. It only means she is not the right person to take the matter on.
 
-She sends a short message saying she cannot review it within the requested time and gives a realistic point at which she could respond if the person still needs help. Then she puts the phone face down and returns to the document in front of her.
+She sends the reply, puts the phone face down and returns to the document in front of her.
 
 There is no dramatic confrontation. The person may be disappointed, but Devika has not made a promise she cannot keep.
 
@@ -399,8 +399,6 @@ She keeps the colour and one illustration, moves the decorative title away from 
 **ISHA:** Asking what each person was trying to do when they looked at it.
 
 She places both proofs in a folder for the next group discussion. A note in the margin reads: 'Readable at a glance; still feels like ours.' It is a reminder, not a slogan.
-
-Before Candy leaves, Isha shows him a small note in the margin: *Readable at a glance; still feels like ours.* She has written it as a reminder, not a slogan.
 
 The scene ends with a direction for the next revision, not a finished college project. Isha has kept responsibility for the visual hierarchy and has not asked Candy to approve it.
 
@@ -1168,7 +1166,7 @@ Ajja watches the rain reach the edge of the lane. A person hurries past with an 
 
 The evening remains ordinary. Ajja watches the rain reach the edge of the lane. A person hurries past with an umbrella held at an angle. A scooter waits for the water to run off the road before turning. The town is not holding still for the chapter to end.
 
-I can stay on the veranda while the conversation drifts towards dinner and the radio, step to the gate for a moment, or go inside and leave them to their routine. None of those small movements is treated as a relationship decision. Ajji reminds me to watch the wet step; Ajja turns the radio up slightly.
+I stay on the veranda while the conversation drifts towards dinner and the radio. When Ajji says dinner will be ready soon, I step inside carefully around the wet part of the veranda. Ajja turns the radio up slightly.
 
 The chapter does not end with a promise that I know the whole town. I have only spent a month moving through some of its places, and there are still roads I have not taken. I know a few people better than I did before. I have seen their work change, watched them disagree, and learned that the parts of their lives I witness are only pieces of much longer days.
 
