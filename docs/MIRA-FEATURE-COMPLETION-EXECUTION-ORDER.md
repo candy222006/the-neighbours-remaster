@@ -240,3 +240,8 @@ A fresh comparison against the current plan baseline `c826c4c301bae658492c2b7e5f
 - Opened fresh-main draft PR #259 to port transaction ID rollover protection from stale #210. It allocates IDs from the highest retained valid sequence for purchase and income records, preserving uniqueness through the 100-entry ledger window. Exact head: `b8ca4a7e5497982f6210977e8c37fb0c964dcd1e`; no workflow run was returned at the first exact-head lookup, so CI remains unverified. PR #259 is open, draft and currently mergeable.
 - These are replacement ports, not merges or rebases of stale branches. The original #208/#210 remain untouched pending Avi's review and later cleanup decision.
 - Phase 0 remains in progress: the boutique/Mitra and resident-autonomy stacks still need current-main reconciliation. Do not move to Phase 1 until the remaining active feature inventory/dependency audit is complete.
+
+
+- Opened fresh-main combined replacement PR #260 for the dependent resident autonomy #214 / ambient-social integration #215 work. It adds the deterministic co-presence resolver and makes the existing ambient-social eligibility consume it, without changing authored dialogue or story gates. Added exhaustive deterministic weekly-window checks with all relevant discovery flags. Exact head: `0b15f0fda3f77e49637008aaf43a0d4b62c13842`; no exact-head Verify run was returned at the first lookup, so CI remains unverified. PR #260 is open/draft and currently mergeable.
+- Exact-head Verify for fresh-main PR #258 passed (run #52127658374: story/relationship validation and type-check/production build all succeeded).
+- Exact-head Verify for fresh-main PR #259 passed (run #52127734920: story/relationship validation and type-check/production build all succeeded).
