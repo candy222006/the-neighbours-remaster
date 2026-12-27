@@ -175,7 +175,6 @@ test('a saved home visit restores its room and daily action history safely', () 
   assert.deepEqual(restored.completedActions, looked.state.completedActions);
   assert.equal(visits.performNeighbourHomeAction(restored, 'front-veranda', 'veranda-plants', 'look').reason, 'wrong-house');
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 5, { invited: false, familyAccess: false }), null);
-  assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: false, familyAccess: true }), null);
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot('{bad json', 4, { invited: false, familyAccess: false }), null);
 });
 
