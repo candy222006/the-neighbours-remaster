@@ -109,3 +109,18 @@ test('starting a new game in a save slot clears any previous neighbour-home visi
   assert.match(handler, /\$\('#home-exploration-modal'\)\.hidden = true/);
   assert.match(handler, /selectedHomeHotspot = null/);
 });
+
+
+test('resuming a save closes stale home UI and reopens it only for a restored active visit', () => {
+  const beginStart = main.indexOf('function begin(resume: boolean): void');
+  const beginEnd = main.indexOf('\nfunction advance()', beginStart);
+  const begin = main.slice(beginStart, beginEnd);
+  const clearFeedback = begin.indexOf('neighbourHomeActionFeedback = null');
+  const clearSelection = begin.indexOf('selectedHomeHotspot = null');
+  const hideModal = begin.indexOf("$('#home-exploration-modal').hidden = true");
+  const activeVisit = begin.indexOf('if (activeNeighbourVisit)');
+  const reopenModal = begin.indexOf("$('#home-exploration-modal').hidden = false");
+  assert.ok(clearFeedback >= 0 && clearSelection > clearFeedback && hideModal > clearSelection, 'stale feedback and hotspot selection must be cleared before rendering a loaded slot');
+  assert.ok(activeVisit > hideModal && reopenModal > activeVisit, 'only a restored active visit may reopen the home exploration modal');
+  assert.match(begin.slice(activeVisit, reopenModal), /renderHomeExploration\(\)/);
+});
