@@ -239,32 +239,49 @@ She is preparing to explain the problem to her group. One teammate likes the vis
 Isha decides to take two versions to the next group discussion: one with a clearer hierarchy and one with the original decorative balance. She will explain the trade-off rather than silently changing the design for everyone.
 
 ## C3-07 — Sound check, not a performance
+
 **Window:** Week Two, Wednesday evening; optional.  
 **Location:** Corner Café.  
-**Cast:** Tara, Rohan; Candy. The scene uses their established post-Chapter-Two café window and remains a conversation/sound check, not a performance.  
+**Cast:** Tara, Rohan; Candy. They share the established post-Chapter-Two café window.  
 **Thread:** Separate but intersecting sibling responsibilities.
 
-Tara is checking a rehearsal recording. Rohan is trying to work out why one speaker sounds lower than the other. They are not fighting, but both are tired of repeating the same test.
+Tara and Rohan have taken a small table near the side wall. Tara has one earbud in and is listening to a rehearsal recording on her phone. Rohan is looking at the same file, but he is not listening to it at the moment.
 
 **TARA:** It was balanced yesterday.
 
-**ROHAN:** Yesterday the left speaker was on the other side of the room.
+**ROHAN:** Yesterday you were listening through the left earbud.
 
 **TARA:** That should not matter this much.
 
-**ROHAN:** It matters when the cable is half under the sofa.
+**ROHAN:** It matters when you keep changing the volume between versions.
 
-Tara wants the group to rehearse with the sound they will actually have at the event. Rohan wants to fix the equipment before they waste another hour. Neither is wrong.
+Tara wants the group to hear the sound as it will be heard by someone sitting a little farther away. Rohan thinks the recording is not reliable enough to judge the balance. Neither is wrong. They are trying to answer different questions.
+
+He offers me the spare earbud. The recording begins halfway through a transition. The pause sounds longer than Tara expected, but the phone speaker is small and the café is not quiet enough to judge the full arrangement.
 
 **CHOICE**
-- Help Rohan check the cable route.  
-  **ROHAN:** Finally, a problem with a physical answer.
-- Ask Tara to play the recording once more from the intended audience position.  
-  **TARA:** That's what I've been trying to do. Stay there this time.
-- Suggest they take a break and come back to it.  
-  **TARA:** I hate that you're probably right.
+- **Ask Tara to play the recording once more without changing the volume.**  
+  **TARA:** That's what I've been trying to do. Stay on the same setting this time.  
+  She plays the same section again. The pause is still there, but the sound is easier to compare.
 
-The scene ends when the sound is good enough for another rehearsal, not when everything is perfect. Tara's music remains her group's work. Rohan has helped because he chose to, not because he has become the event technician.
+- **Ask Rohan what he thinks the recording can actually tell them.**  
+  **ROHAN:** Whether the cue is late. Maybe whether the levels are wildly different. Not how the whole room will sound.  
+  He says they need to hear it in the actual rehearsal space before making a bigger decision.
+
+- **Suggest they leave the technical question until rehearsal.**  
+  **TARA:** I hate that you're probably right.  
+  Rohan says they can still make a note of what to listen for next time. They do not need to solve it over a phone at a café.
+
+Tara writes one short note: check the pause and the level from the back of the room. She does not send a long message to the group or ask Rohan to take over the sound work.
+
+**TARA:** That's enough for today. I don't want to spend the whole evening listening to the same twelve seconds.
+
+Rohan puts the phone down. He says he can help again when they are at the rehearsal space, but he does not promise to manage every technical detail. Tara thanks him and changes the subject.
+
+The scene ends with the sound question still open. The next rehearsal can answer it better than a phone recording at a café.
+
+**Continuity and consequence:** This is an optional preliminary conversation, not a performance or a full sound check. C3-13 must recap the current rehearsal issue if this scene was missed. Rohan helps because he chooses to; he does not become the permanent event technician.
+
 
 ## C3-08 — The road Kiran does not take
 
