@@ -604,7 +604,7 @@ Created `docs/CAMPAIGN-ROUTE-INVENTORY.md` to keep the chapter metrics and their
 - Added **C2-61 — The town between showers** to `docs/CHAPTER-2-SCRIPT.md`, Wednesday 17 June evening at Meera's home. It seeds her independent monsoon photo essay through private contact sheets and a working question about how the town resumes ordinary life after rain.
 - The scene is separate from C2-17/C2-47's shared-square documentation and C2-59's freelance-scope decision. Candy offers one observation but does not choose the images, title or sequence. There is no new player-facing choice, client, publication or consent flag.
 - Updated C3-02 with a conditional callback: if C2-61 was experienced, Meera retains the working note and may remember Candy's observation; if missed, she introduces the project without inventing shared knowledge.
-- C2-61 adds 1,272 scene-body words. The approximate Chapter Two designated mainline inventory is now 49,453 words across 39 units; the previous 22,593 shortest explicit-choice estimate is stale until route parsing includes the new conditional scene.
+- C2-61 adds 1,272 scene-body words. The approximate Chapter Two designated mainline inventory is now 48,146 words across 39 units; the previous 22,593 shortest explicit-choice estimate is stale until route parsing includes the new conditional scene.
 - Updated the Chapter Two route/knowledge matrix, full campaign route inventory and long-form campaign record. Runtime implementation is not changed; the later integration must reconcile the new Meera-home anchor with the older optional C2-05 event in the same Wednesday-evening availability.
 
 
@@ -614,3 +614,8 @@ Created `docs/CAMPAIGN-ROUTE-INVENTORY.md` to keep the chapter metrics and their
 - C3-03 now explicitly continues the same client-room project. The client's initial request for a quieter room becomes a more specific flexible-room brief after Ananya observes actual use and hears from another household member.
 - If Candy saw C2-51, the sample-card conversation is a shared memory; if missed, C3-03 introduces the brief without inventing prior discussion. C3-11 and C3-17 continue the project through the client decision and handoff.
 - This is deliberately separate from Ananya's shared-square layout work in C2-19/C2-46. No new client identity, location, system or choice is created.
+
+
+## Chapter Two count correction — 28 December 2026
+
+The earlier 49,453-word estimate was an additive approximation and is superseded. A fresh section-boundary parser counts 48,146 words across the 39 designated mainline screenplay sections, including C2-61. This includes all branches and author-facing metadata/continuity text; it is not a player-facing route. The 22,593-word shortest explicit-choice estimate remains provisional because it predates C2-61 and does not model its conditional availability.
