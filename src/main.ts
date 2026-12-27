@@ -2786,11 +2786,19 @@ function renderHomeExploration(): void {
   } else homeStory.hidden = true;
   const navigation = $('#home-room-nav');
   navigation.innerHTML = '';
-  for (const candidate of HOME_ROOMS.filter(item => room.connections.includes(item.id))) {
+  const navigationContext = { kind: 'grandparents' as const, currentRoomId: room.id };
+  for (const option of getRoomNavigationOptions(navigationContext)) {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = candidate.title;
-    button.addEventListener('click', () => animateRoomTransition($('#home-room-layout'), () => openHomeExploration(candidate.id)));
+    button.textContent = option.title;
+    button.addEventListener('click', () => {
+      const moved = resolveRoomNavigation(navigationContext, option.roomId);
+      if (!moved.ok) {
+        toast('You cannot reach that room directly from here.');
+        return;
+      }
+      animateRoomTransition($('#home-room-layout'), () => openHomeExploration(moved.roomId));
+    });
     navigation.append(button);
   }
 
