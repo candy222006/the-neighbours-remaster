@@ -25,7 +25,7 @@ export type NeighbourHomeAccess = {
 
 export type NeighbourHomeResult =
   | { ok: true; state: NeighbourHomeVisit; hotspot?: NeighbourHomeHotspot; action?: NeighbourHomeAction; responseText?: string; storyFlag?: string; invited?: boolean }
-  | { ok: false; state: NeighbourHomeVisit | null; reason: 'not-visiting' | 'unknown-home' | 'unknown-room' | 'room-locked' | 'unknown-hotspot' | 'action-unavailable' | 'already-done' | 'not-connected' | 'wrong-house' };
+  | { ok: false; state: NeighbourHomeVisit | null; reason: 'not-visiting' | 'unknown-home' | 'unknown-room' | 'room-locked' | 'unknown-hotspot' | 'action-unavailable' | 'already-done' | 'not-connected' | 'wrong-house' | 'visit-number-exhausted' };
 
 export function beginNeighbourHomeVisit(
   homeId: NeighbourHouseId,
@@ -39,8 +39,11 @@ export function beginNeighbourHomeVisit(
   if (!room) return { ok: false, state: null, reason: 'unknown-room' };
   if (!canEnterNeighbourRoom(room, access)) return { ok: false, state: null, reason: 'room-locked' };
 
+  if (previousVisitNumber === Number.MAX_SAFE_INTEGER) {
+    return { ok: false, state: null, reason: 'visit-number-exhausted' };
+  }
   const safePreviousVisitNumber = Number.isSafeInteger(previousVisitNumber) && previousVisitNumber >= 0
-    ? Math.min(previousVisitNumber, Number.MAX_SAFE_INTEGER - 1)
+    ? previousVisitNumber
     : 0;
   return {
     ok: true,
@@ -194,10 +197,10 @@ export function getNextNeighbourHomeVisitNumber(
   flags: string[],
   homeId: NeighbourHouseId,
   previousNumber = 0
-): number {
+): number | null {
   const savedHighWater = Number.isSafeInteger(previousNumber) && previousNumber >= 0 ? previousNumber : 0;
   const highestKnownNumber = Math.max(savedHighWater, getHighestNeighbourHomeVisitNumber(flags, homeId));
-  return Math.min(highestKnownNumber, Number.MAX_SAFE_INTEGER - 1) + 1;
+  return highestKnownNumber >= Number.MAX_SAFE_INTEGER ? null : highestKnownNumber + 1;
 }
 
 
