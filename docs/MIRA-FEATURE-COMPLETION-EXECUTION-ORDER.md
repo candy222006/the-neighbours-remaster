@@ -667,3 +667,12 @@ Before changing home code, current-main source and canon were checked:
 - Historical #227 remains an older reference only; #267 is the fresh stacked candidate. The Verify workflow is configured for PRs targeting `main`, so this PR currently has no pull-request workflow run. Do not retarget it just to trigger CI; verify on the later controlled main-based integration candidate after Avi approves the dependency sequence.
 - Source diff review confirms five intended files only: `src/main.ts`, `src/world/neighbour-home-visits.ts`, new `src/world/room-navigation.ts`, `tests/neighbour-home-visits.test.mjs`, and new `tests/room-navigation.test.mjs`.
 - No combined build, local automated test execution, manual gameplay or Android-device test has been performed. No merge made; Avi approval remains required.
+
+### Phase 1 source-review correction — shared resolver wired into both home explorers — 27 Dec 2026
+
+Review of the first #267 draft caught a real integration issue before review: the neighbour-home explorer used the shared resolver, but the grandparents' explorer still iterated the old HOME_ROOMS list after its import had been removed. Corrected on #267 by routing grandparents' exits through getRoomNavigationOptions and resolveRoomNavigation as well. Added a source-wiring regression assertion to tests/room-navigation.test.mjs.
+
+- Updated exact head: `2e74f57b043334338d0082d4e264055926affbfc`.
+- Static source audit confirms zero remaining HOME_ROOMS references in src/main.ts, three getRoomNavigationOptions references and two resolveRoomNavigation references (imports plus both navigation flows). The old direct HOME_ROOMS filter is gone.
+- PR #267 remains a five-file stacked change based on #256, reports mergeable, and has no PR workflow run because its base is not main. No local automated test execution, combined build, manual playthrough or Android-device test is claimed.
+- The correction uses the same resolver for both the grandparents' seven-room explorer and all five neighbour-home explorers; the registries remain the only room-content sources.
