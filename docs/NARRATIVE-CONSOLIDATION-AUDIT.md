@@ -731,3 +731,8 @@ C2-53 and C2-42 were reviewed and intentionally left unchanged: their current sc
 
 - **C2-54:** Kavya's decision to prepare a smaller second batch is now stated in the mainline scene without requiring Candy to ask an optional follow-up. The decision remains based on the bakery's own afternoon demand and waste considerations; Candy's purchase does not determine it. The selected-branch route adds 60 words on the shortest path and 16 on representative/longer paths; the full-section manuscript increases by 9 words.
 - **C2-55:** corrected the continuity note from a morning lake-walk schedule to the established Monday/Wednesday/Friday afternoon routine (with Sunday when the week allows), matching the scene window and its own dialogue. No schedule change is created.
+
+
+## Chapter One prologue and arrival screenplay pass — 28 December 2026
+
+Added a complete P01–P04 screenplay draft explaining why Candy is staying with his paternal grandparents for several weeks: they invited him, he accepted willingly, and his immediate family supports the plan. The one opening motivation anchor distinguishes time with grandparents, curiosity about the current neighbourhood and a different everyday rhythm without changing route or personality. Revised M01–M05 to remove low-information early menus and establish the longer stay through family-specific dialogue, a room prepared for weeks, and an unhurried first evening. The four central Chapter One choices remain unchanged. This is screenplay-only; runtime still begins at `arrival`, and no flags, scenes or tests were changed. Dialogue polish remains deferred.
