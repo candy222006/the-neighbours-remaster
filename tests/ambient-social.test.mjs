@@ -48,7 +48,7 @@ test('every authored neighbour home has at least one real resident-available vis
     for (let dayIndex = 0; dayIndex < days.length; dayIndex++) {
       for (const period of periods) {
         const flags = [...progressionFlags, ...(entry.requiresFlag ? [entry.requiresFlag] : [])];
-        const people = world.allScheduledPeople(days[dayIndex], period, flags, dayIndex);
+        const people = world.allScheduledPeople(days[dayIndex], period, flags, dayIndex + 7);
         if (people.some(person => entry.residentIds.includes(person.id) && person.locationId === entry.locationId && person.status === 'around')) {
           available = true;
         }
