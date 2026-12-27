@@ -46,6 +46,20 @@ test('Meera keeps her prints private after a crossed boundary until Candy repair
 
   const accepted = atCallback(['meera-arc-pressed-candid', 'meera-arc-accepted-boundary']);
   assert.match(accepted.text, /lets me look through the prints again/);
+
+  const guardedSunday = callbacks.getChapterTwoCallbackEvent(
+    'SUNDAY', 'MORNING', 'green-path',
+    [...base, 'meera-arc-crossed-boundary'], 3
+  );
+  assert.equal(guardedSunday?.id, 'c2-13-meera');
+  assert.match(guardedSunday.text, /keeps the prints angled towards herself/);
+
+  const repairedSunday = callbacks.getChapterTwoCallbackEvent(
+    'SUNDAY', 'MORNING', 'green-path',
+    [...base, 'meera-arc-crossed-boundary', 'meera-arc-supported-boundary'], 3
+  );
+  assert.equal(repairedSunday?.id, 'c2-13-meera');
+  assert.match(repairedSunday.text, /lets me look through the prints again/);
 });
 
 test('Meera has no invented privacy conflict when no boundary was crossed', () => {
