@@ -1,24 +1,20 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
-## Campaign-wide writing directive — 27 December 2026 (first-draft raw benchmark crossed)
+## Campaign-wide writing directive — 27 December 2026 (consistent recount; target still in progress)
 
-The user's first-draft writing benchmark is **at least 115,200 story-document words**, calculated as 8 hours × 60 minutes × 240 words per minute. This is a content-drafting target, not a claim that a normal route currently delivers eight hours. The consolidated route/pacing acceptance check follows the first-draft writing stage.
+The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. This is a content-drafting target, not a claim that a normal route currently delivers eight hours. The consolidated route/pacing acceptance check follows the first-draft writing stage.
 
-The production order was explicit: **write the full campaign to the 115,200-word benchmark first, then perform the consolidated continuity, route-accessibility and pacing pass.** The current rough raw document count has crossed that threshold. Do not mistake the raw count for a clean count of unique authored dialogue or measured player experience. The next pass must identify and remove stage directions, metadata, repeated structural notes and mutually exclusive route text from any route-duration estimate.
+The production order remains explicit: **write the full campaign to the 115,200-word benchmark first, then perform the consolidated continuity, route-accessibility and pacing pass.** A consistent recount of the current seven chapter scripts and twenty-five companion/expansion files gives **118,167 raw document words**. After excluding headings, metadata, integration notes, outcome ledgers, structural sections and other non-story material, the current working story-body count is **94,871 words**, leaving approximately **20,329 words** to the target on this measure. This filtered count still includes stage directions; it is a screenplay-body measure, not a clean player-facing dialogue count or proof of route playtime. The earlier 101,789 / 115,279 raw estimates are superseded because they understated or misclassified the full current document set.
 
-The forward screenplay drafts are `docs/CHAPTER-3-SCRIPT.md` through `docs/CHAPTER-7-SCRIPT.md`, with twenty-five companion/expansion files. The previous baseline contained nineteen files / 170 additional scenes / 57,367 words. Six new files add **41 scenes / 13,490 words**:
-- `docs/CHAPTER-4-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,949 words.
-- `docs/CHAPTER-3-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,741 words.
-- `docs/CHAPTER-7-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,451 words.
-- `docs/CHAPTER-4-SIXTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,418 words.
-- `docs/CHAPTER-5-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,280 words.
-- `docs/CHAPTER-7-SIXTH-PASS-STORY-DRAFT.md` — 1 scene / 651 words.
+The seven chapter scripts are `docs/CHAPTER-1-SCRIPT.md` through `docs/CHAPTER-7-SCRIPT.md`. Twenty-five companion/expansion files add **211 scenes / 70,857 raw words**. The latest six-file batch adds 41 scenes / 13,490 raw words:
+- `docs/CHAPTER-4-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,949 raw words.
+- `docs/CHAPTER-3-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,741 raw words.
+- `docs/CHAPTER-7-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,451 raw words.
+- `docs/CHAPTER-4-SIXTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,418 raw words.
+- `docs/CHAPTER-5-FIFTH-PASS-STORY-DRAFT.md` — 8 scenes / 2,280 raw words.
+- `docs/CHAPTER-7-SIXTH-PASS-STORY-DRAFT.md` — 1 scene / 651 raw words.
 
-Current companion total: **25 files / 211 additional scenes / 70,857 words**. The rough raw count across the seven chapter screenplay documents and twenty-five companion/expansion files is **115,279 words**, approximately **79 words above the raw 115,200 benchmark**. This includes stage directions, metadata and repeated structural notes, so it is not a clean authored-dialogue count and does not prove eight hours of normal-route playtime.
-
-The latest material expands the family visit through Nandini, Lakshmi and the grandparents; gives Rohan, Tara, Isha and their families more ordinary interactions; adds cross-generational neighbourhood connections; and broadens Chapter Five into existing town destinations beyond the shared square. All new material remains provisional companion screenplay content, not locked canon or runtime implementation.
-
-The first-draft writing target is now crossed on the rough raw-document measure. Proceed to the planned consolidated pass: clean the authored-word count, integrate companion scenes selectively into master scripts, reconcile continuity and knowledge ownership, then audit route reachability, missed-scene recovery, major character-arc accessibility and pacing. Do not claim normal-route playtime until the route content is measured and playtested.
+Continue adding meaningful story content until the working story-body count reaches at least 115,200 words. Do not use raw metadata, integration notes or repeated structure to close the gap. Once the writing target is met, consolidate companion scenes into the master scripts selectively, then audit the central story spine, route eligibility, missed-scene recovery, major character-arc accessibility and pacing. Do not claim normal-route playtime until route content is measured and playtested.
 
 ---
 
