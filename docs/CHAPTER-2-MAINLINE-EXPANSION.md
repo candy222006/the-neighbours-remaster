@@ -296,14 +296,28 @@ The town is beginning to feel less like a map I have to memorise and more like a
 
 **Provisional window:** Wednesday 17 June, morning.  
 **Location:** Green path, where Meera is scheduled to look for local details and natural light.  
-**Cast:** Meera, if already introduced; otherwise a self-contained first-person observation with no attributed conversation.  
-**Mainline role:** Establish what a photograph can document, what it cannot prove, and why consent is separate from support for the shared-space trial.
+**Cast:** Meera when the first-meeting recovery or an earlier introduction makes her present; otherwise Candy alone.  
+**Mainline role:** Establish what a photograph can document, what it cannot prove, and why consent is separate from support for the shared-space trial. Keep the scene reachable if Candy missed Meera's first Chapter One introduction.
 
-Meera stands just beyond the tree's shade with her camera in one hand. The lens cap is still on. She has chosen a place where she can see the bench and most of the walking path without standing in anyone's way.
+The green path is cooler than the lane. The trees hold the morning shade close to the ground, and the narrow water channel carries a thin line of rainwater from somewhere further uphill. A bicycle leans against the wall near the bend. Someone has tied a small strip of cloth around a branch that hangs low over the path.
 
-**MEERA:** I came to take a photograph of the layout. I haven't decided whether I should.
+I notice a camera before I notice the person holding it.
 
-She shows me two pictures on the camera screen. The first is an empty view of the bench and path, taken earlier in the morning. The second includes a person crossing near the edge of the frame. The person's face is not clear, but their presence changes the feeling of the image.
+Meera stands just beyond the tree's shade with the camera lowered in one hand. The lens cap is still on. She has chosen a place where she can see the bench and most of the walking path without standing in anyone's way. She is looking at the space, not through the viewfinder.
+
+If Candy has already met her, she recognises him with an easy smile.
+
+**MEERA:** You came back to the green path. Either you like the shade or you're beginning to suspect this is where the interesting things happen.
+
+If this is their first meeting because the earlier introduction was missed, she introduces herself without pretending they have spoken before.
+
+**MEERA:** I'm Meera. I take photographs for work, mostly freelance. You're staying with Srinivasa uncle, right? I have seen you around, but we haven't properly met.
+
+She does not assume Candy knows her or owes her a conversation. She gestures towards the path.
+
+**MEERA:** I was going to take a photograph of the layout. I haven't decided whether I should.
+
+She turns the camera screen towards me. Two pictures are visible. The first is an empty view of the bench and path, taken earlier in the morning. The second includes a person crossing near the edge of the frame. The person's face is not clear, but their presence changes the feeling of the image.
 
 **MEERA:** The first one shows where things were. The second one looks more like the place actually feels when people are here. But I don't know whether that person would want to become part of my picture.
 
@@ -317,42 +331,75 @@ I ask whether she could simply photograph the space when it is empty.
 
 **MEERA:** Yes. But then I have to be careful about the caption. An empty square at three in the afternoon doesn't mean nobody uses it. It means I took the picture at three in the afternoon when nobody happened to be in that part of the frame.
 
-She looks back towards the bench. A cyclist passes, followed by two people walking in the opposite direction. Meera waits until they have gone before checking the view again.
+She says she has been asked to make a small photographic record of the shared-space trial. It is not a formal report and it is not a vote. The residents want to remember how the space looked at different times, especially if they adjust the bench or the open patch. Meera has offered to take a few pictures because she already carries a camera and knows how to make a consistent record.
 
-**MEERA:** I can show the position of the bench. I can show the shade. I can show whether the path is clear from this angle. I cannot show that everyone agrees with the arrangement.
+**MEERA:** I can show where the bench was. I can show the shade. I can show whether the path is clear from this angle. I cannot show that everyone agrees with the arrangement.
 
 She wants the photographs to help her remember what the place looked like during the trial, not to become evidence that the residents have reached a unanimous decision.
 
-**CHOICE**
+I ask whether she has a favourite frame.
+
+She scrolls back to the second photograph. The person is almost out of the frame. The image is visually stronger, but it also makes the path look busier than it was for most of the morning.
+
+**MEERA:** This one has more life in it. But I don't want to use somebody's ordinary morning as decoration just because the composition works.
+
+She says she could crop the person out, but that would change the amount of space visible near the bend. If she keeps the full frame, she needs to consider whether the person is identifiable to themselves or someone who knows them. If she waits for an empty moment, she needs to record that the image is an empty-moment view.
+
+**MEERA:** Sometimes the honest answer is that I haven't got the photograph yet.
+
+A cyclist passes, followed by two people walking in the opposite direction. Meera waits until they have gone before checking the view again. She does not ask them to repeat the walk or move aside for the camera.
+
+**MEERA:** I can take another one from the same place. If the bench moves, the difference will be visible. If it doesn't, that is useful to know too.
+
+**CHOICE — What would you suggest?**
 
 - **Recommend a fixed viewpoint and a clear date-and-time note.**  
   **CANDY:** If you take the same view again later, people can compare the layout without guessing when the picture was made.  
-  **MEERA:** That gives the photographs a fair purpose. They can show what changed, not tell people what to think about it.
+  **MEERA:** That gives the photographs a fair purpose. They can show what changed, not tell people what to think about it.  
+  She writes the camera position and time in her notebook. She keeps the frame wide enough to show the walking route, even if the bench is not the most attractive part of the composition.
 
 - **Suggest asking before including anyone recognisable.**  
   **CANDY:** If someone is part of the picture, they should be able to say no without having to explain why.  
-  **MEERA:** Yes. And agreeing to the photograph can't be treated as agreeing with the trial. I'll keep those questions separate.
+  **MEERA:** Yes. And agreeing to the photograph can't be treated as agreeing with the trial. I'll keep those questions separate.  
+  She marks the second photograph as private for now. If she wants to use a recognisable person later, she will explain where the image may appear and ask directly. A casual smile or a lack of objection will not count as permission.
 
 - **Say the camera can stay away from the discussion.**  
   **CANDY:** The residents can decide what they think without needing a photograph of every moment.  
-  **MEERA:** I may still document the space later. But I don't need to record the conversation itself.
+  **MEERA:** True. I can document the physical arrangement without recording the conversation. I don't need to turn every discussion into a picture.  
+  She decides to take only the empty layout frame today. The residents can speak for themselves; the camera does not need to sit between them.
 
 - **Ask whether the second photograph is worth keeping if the person cannot be identified.**  
-  Meera studies it again. **MEERA:** Maybe for my private notes. If I share it, I still need to think about whether the person would recognise themselves and whether the image suggests something I cannot know. I don't have to use every photograph I take.
+  Meera studies it again. **MEERA:** Maybe for my private notes. If I share it, I still need to think about whether the person would recognise themselves and whether the image suggests something I cannot know. I don't have to use every photograph I take.  
+  She keeps the image in her private working folder, without marking it for the final set. It may help her remember the morning, but it will not be used to make a claim about how people feel.
 
 She makes a short note beside the two images: the time, the weather and the camera position. The note is more useful than a dramatic caption. She marks the second image as private for now and keeps the first as a record of the physical layout.
-
-**MEERA:** I can take another one after the trial. Same place, same angle. If the bench moves, the difference will be visible. If it doesn't, that is useful to know too.
 
 I ask whether she is disappointed not to have a more interesting photograph.
 
 **MEERA:** Not really. A photograph doesn't have to be dramatic to be useful. And I would rather have one honest picture than a beautiful one that claims too much.
 
-She puts the camera away while people continue using the path. Nobody has been asked to pause or pose. The residents can discuss the trial on its own terms, and Meera can decide later whether the images belong in a wider project.
+Then, with a small grin, she adds:
 
-If Meera is not scheduled or Candy has not met her, the scene remains a first-person observation rather than an invented conversation. Candy notices the difference between an empty view of the square and a view that includes someone passing through. He can understand that neither image reveals what the person thinks. The scene must not set a Meera meeting flag or claim that she explained her process.
+**MEERA:** Besides, I have clients who pay me to make things look beautiful. I don't need to turn every corner of town into an advertisement.
+
+The conversation moves briefly to her work. She says freelance photography means some weeks are full and some are oddly quiet. She has a client deadline later in the week, so she cannot spend the whole morning waiting for the perfect light. She checks the time, but does not rush away as if Candy has interrupted her. She has chosen to pause; she can also choose when to leave.
+
+If Candy asks what she is photographing beyond the square, she mentions ordinary details along the green path: a repaired section of wall, the way water gathers at the base of a tree, the different colours of the same leaves after rain. She does not offer a grand explanation of the town. She likes that the camera lets her notice something without needing to make it important.
+
+If Candy asks whether she wants help finding locations, she says he can point out a place if he happens to notice one, but she does not need a guide. If he says nothing more, she is equally comfortable. The scene should not assign Candy a photography task or turn his local knowledge into a resource she depends on.
+
+Before she puts the camera away, Meera checks the path once more. A person approaches from the far end. She steps aside, giving them room to pass without having to move around her.
+
+**MEERA:** There. That's also part of the picture, even if I don't take it.
+
+She lets the person continue. The camera stays lowered.
+
+If Meera is not present because Candy has not yet reached the appropriate recovery encounter, the scene remains a self-contained first-person observation. Candy notices the difference between an empty view of the square and a view that includes someone passing through. He can understand that neither image reveals what the person thinks. The scene must not attribute Meera's words to an unseen character or set met-meera without an actual encounter. The first-meeting recovery remains available on the next eligible green-path window.
 
 The moment ends without a photograph being treated as a vote. The space remains in use, and the question of where the bench belongs stays with the residents.
+
+**Continuity and consequence:** Preserve the selected approach as a light callback in Meera's later photo-essay conversation. It does not determine whether the residents accept the shared-space trial. If the first-meeting recovery fires here, it must be the actual introduction and set met-meera; do not run a second introduction in the same visit. If Meera is already known, skip introductory dialogue. No photograph should imply consent, unanimous support or a conclusion the image cannot establish.
+
 
 ## C2-18 — A sentence that sounds like an order
 
