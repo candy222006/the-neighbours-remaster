@@ -1752,6 +1752,25 @@ I ask whether she finds that easier now.
 She says it is easier when she remembers that the group is not a jury. They are making music, not deciding whether she is good enough to continue.
 
 She closes the recording and leaves the next decision for the group. The rehearsal is allowed to remain unfinished until the people involved can hear it together.
+
+Tara says that when she was younger, she used to think a good collaborator was someone who could explain their idea until everyone agreed. Now she thinks a good collaborator is someone who can hear a different idea and decide whether it improves the work.
+
+**TARA:** "I don't have to like every suggestion. I do have to listen long enough to understand it."
+
+She says the group has started giving feedback in terms of what the music needs rather than what one person prefers. That has not removed disagreement, but it has made the disagreement more useful.
+
+I ask whether she ever feels that the group is changing her original idea too much.
+
+She says sometimes. When that happens, she needs to explain what matters to her and let the others respond. If the group chooses another direction, she can decide whether she still wants to be part of it. She does not need Candy to settle the question.
+
+**CHOICE — What matters most to her now?**
+
+- **Keeping the original intention.** She says the intention can remain even if the arrangement changes.
+- **Making the group version work.** She says collaboration sometimes means letting the result become different from the first idea.
+- **Being heard before the group decides.** She says that is important, but it does not guarantee agreement.
+- **Enjoying the rehearsal.** She says she does not want the process to become so serious that nobody enjoys making music.
+
+Tara puts the recording away. She will return to it with the group rather than keep revising it alone.
 ---
 
 ## C2-28 — Two hours, two different squares
@@ -1850,6 +1869,20 @@ She says the two time-of-day observations are a starting point. The trial should
 She folds the drawings so neither is on top of the other. It is a small gesture, but she is deliberately not giving one option the appearance of being preferred.
 
 The next conversation will begin with the place itself, not with a finished answer.
+
+Ananya says she is beginning to trust the residents to make a decision that is not identical to her recommendation. She can see the difference between helping someone choose and trying to make the choice for them.
+
+**ANANYA:** "It's a strange thing. You spend time making the options clear, then you have to let people choose the one you wouldn't."
+
+She says that is part of working with clients too. Her professional responsibility is to explain what each option does, what it costs and what it cannot solve. The client still has to decide which trade-off suits their life.
+
+I ask whether she thinks the residents are ready for the trial.
+
+She says they are ready to learn from it. She does not know whether they are ready to agree, and that is not the same thing.
+
+She closes the drawings and asks whether I want to see the square again before the trial begins. If I do, she walks with me and points out the two approaches. If I do not, she says she will bring the sheets when the residents next discuss them.
+
+Either way, the scene ends with the plan still open.
 ---
 
 
@@ -1959,6 +1992,25 @@ I ask whether she can show that in the drawing.
 She says she can leave the edge open and label it as an area to observe rather than a fixed function. The drawing will be less precise, but the real space is not a diagram.
 
 She folds the paper and says she will try not to make the next version look more certain than it is.
+
+Ananya asks whether I think the square should feel designed. I say perhaps it should feel comfortable rather than designed.
+
+**ANANYA:** "That's a good distinction. A place can be carefully designed without announcing itself."
+
+She says she does not want residents to notice the layout only because it has become an obstacle. A useful arrangement often disappears into the background. People can sit, pass or wait without having to think about the design.
+
+But she also says that a place should not hide the decisions that affect people. If the bench blocks the route or the notice is hard to read, those details should be visible enough to discuss.
+
+She is trying to find a balance between a design that supports ordinary use and a design that makes every action feel prescribed.
+
+**CHOICE — What should the space feel like?**
+
+- **Natural and unforced.** Ananya says that is the goal, provided the route remains clear.
+- **Easy to understand at a glance.** She says the layout should not require instructions for every movement.
+- **Flexible enough to change.** She agrees, but says flexibility should not make the place confusing.
+- **Quietly cared for.** She says care can be visible in a clean, useful space without turning it into a showpiece.
+
+She writes the phrase "easy to use, not easy to mistake for finished" on the back of the sketch. It is a note to herself, not a slogan for the noticeboard.
 ---
 
 ## C2-30 — The way home with full hands
@@ -2052,6 +2104,25 @@ I ask whether that is something she can tell by watching the square.
 She says she can notice where people adjust their route, but she should not guess why. If someone chooses to explain, she can listen. Otherwise the residents can describe the physical space without assigning private reasons to the person using it.
 
 She returns to the market street with her bag. The scene leaves one clear observation: the route should support people who are moving and people who need a brief pause, without forcing one use to become the other.
+
+Deepa says she sometimes thinks about the people who use the square only because it is on the way somewhere else. They may never sit down or read the notice. They still depend on the route being clear.
+
+**DEEPA:** "A place can be part of someone's day without being the reason they came out."
+
+I ask whether the residents should prioritise people who pass through over people who stop.
+
+She says it is not a competition. A bench that makes the route awkward is a problem, but removing the bench entirely may make the square less useful to someone who needs a place to rest.
+
+The residents need to understand what the space can reasonably support. If the path is too narrow for every possible use, they should decide which arrangement gives people the fairest access.
+
+**CHOICE — What is the fairest compromise?**
+
+- **Keep a clear route and a smaller sitting area.** Deepa says that may work if the seat remains comfortable.
+- **Keep the seat where it is and make the approach clearer.** She says that could help, but the physical space still needs to be tested.
+- **Leave the open patch untouched.** She agrees that not filling the area may preserve more uses than adding another object.
+- **Try the options before choosing.** She says that is what the temporary trial is for.
+
+She does not volunteer to manage the space. She has offered a perspective, and the residents can decide how to use it.
 ---
 
 ## C2-31 — The thing a sign cannot do
@@ -2154,6 +2225,25 @@ I ask whether she would change the design after only one reader test.
 She says she would treat one response as a clue, not a verdict. If the misunderstanding is serious, she would check the wording again. She does not need a large survey to notice that a sentence is ambiguous.
 
 She keeps the draft open and marks the line that needs to be tested. The design work remains hers; the residents still own the decision.
+
+Isha says that the hardest part of the outside-reader test may be resisting the urge to explain the notice while the person reads it.
+
+**ISHA:** "If I stand beside them and fill in every gap, I'm testing my ability to talk, not the page."
+
+She says she will let the reader look first. If they ask a question, she will note it rather than answer immediately. After they have finished, she can ask what they understood and where they became unsure.
+
+I ask whether she would ever keep a confusing line because it sounds better.
+
+She says she might like the line, but she cannot ask the reader to work around it. A notice is not a poem. The words need to do their job before they become elegant.
+
+**CHOICE — What should she do with a line that sounds good but confuses readers?**
+
+- **Rewrite it in ordinary language.** She says that is probably right.
+- **Keep it and add an explanation.** She says that may make the page too long.
+- **Remove it if it is not essential.** She says that is sometimes the cleanest solution.
+- **Test it with another reader.** She agrees if the first response is ambiguous, but not as a way to avoid a clear problem.
+
+Isha saves the draft and prepares to ask someone who has not been part of the discussion. The test is about comprehension, not approval.
 ---
 
 ## C2-32 — The hour when nobody stops
@@ -2258,6 +2348,20 @@ He laughs softly. "That would be a very long sign."
 He says the layout can help by leaving enough room for people to pass and pause without needing to negotiate every interaction. The rest belongs to ordinary courtesy.
 
 He asks whether I want to sit for a minute. If I do, he sits beside me. If I do not, he turns home. The choice is not treated as a measure of our relationship.
+
+Ajja says he likes that the residents are discussing the square without deciding that it needs to become more lively.
+
+**AJJA:** "People sometimes think a place is better when something is happening. I think a place is better when people can decide whether something happens."
+
+He says he has seen people use the bench for a conversation, a short rest or a few quiet minutes. The same person may use it differently on another day. A shared space should not demand a particular mood from the people who arrive.
+
+I ask whether he thinks the residents will remember that after the trial.
+
+He says they might forget for a while. That is why the arrangement should remain simple. If the residents have to organise the square every week to keep it useful, the arrangement is too demanding.
+
+He says the residents can make a decision, then let ordinary life test it. They do not need to stand around waiting for the result.
+
+We leave the square. Ajja asks whether I want to stop for tea on the way home or go straight back. The choice is ordinary, and that is the point.
 ---
 
 
