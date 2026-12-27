@@ -1379,20 +1379,19 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 ## Current handoff override — 27 December 2026 (C2-13 callback choice-knowledge coverage)
 
-- **PR:** #203, branch `story/chapter-two-callback-choice-knowledge-tests-mainline`, based on current main after PR #201 merged.
-- **Audit finding:** the C2-13 callback resolver already adapts follow-up text to the player's recorded approach, but direct regression coverage did not explicitly protect all Tara, Rohan and Deepa variants.
-- **Tests added:** `tests/chapter-two-callback-outcomes.test.mjs` checks the default and each recorded-choice branch for those three callbacks, and asserts unselected approaches are not presented as facts.
-- **Scope:** tests only; no runtime code, dialogue or save data changed.
-- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **PR:** #203 merged to main as `30b866ef9af93bcefe33633eee66859c5ffc9730`.
+- **Audit finding:** the C2-13 callback resolver already adapted follow-up text to the player's recorded approach, but direct regression coverage did not explicitly protect all Tara, Rohan and Deepa variants.
+- **Tests added:** `tests/chapter-two-callback-outcomes.test.mjs` checks default and recorded-choice branches for Tara, Rohan and Deepa, excluding unselected approaches.
+- **Scope:** tests only; no runtime code or dialogue changed.
+- **Verification:** exact-head CI run #52080163184 passed story/relationship validation, TypeScript checking and production build. No manual playthrough or Android-device test claimed.
 
 
 ## Current handoff override — 27 December 2026 (Meera and Devika callback knowledge audit)
 
-- **Branch:** `story/chapter-two-meera-devika-callback-knowledge`, based on main `30b866ef9af93bcefe33633eee66859c5ffc9730` after PR #203 merged.
+- **PR:** #204 merged to main as `f1fa8667758d4cbbc03081ae0f4491770e6d74a0`.
 - **Audit:** extended C2-13 choice-knowledge regression coverage to Meera's consent/sequence branches and Devika's exception/boundary-repair branches.
 - **Scope:** test-only addition to `tests/chapter-two-callback-outcomes.test.mjs`; no runtime or dialogue changes.
-- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
-- **Next:** review exact-head CI, then continue the Chapter Two continuity audit.
+- **Verification:** exact-head CI run #52080949996 passed story/relationship validation, TypeScript checking and production build. No manual playthrough or Android-device test claimed.
 
 
 ## Current handoff override — 27 December 2026 (Meera callback privacy-boundary continuity, mainline rebase)
