@@ -684,3 +684,13 @@ A further source audit found that the shared neighbour-home action fallback cons
 - Added regression assertions in `tests/story.test.mjs` for natural sit/help/play fallback wording, removal of the broken suffix construction, and the exact one-period time-cost rule (talk/sit/help/play only).
 - Updated PR #267 exact head: `0fe232354e1dcf08406ccebad89edcc4406f5aa9`.
 - PR remains mergeable and stacked on #256. No workflow run is available for its non-main base. No automated test execution, combined build, manual playthrough or Android-device test is claimed.
+
+
+### Phase 1 shared-movement audit correction — 27 Dec 2026
+
+A deeper source audit of the stacked #267 branch found that `neighbour-home-visits.ts` imported the shared resolver but its movement handler still repeated the old connection/access checks locally. This meant the rendered navigation and visit movement could drift apart in later changes. Corrected the handler to call `resolveRoomNavigation` directly and return the resolver's exact failure reason; successful movement changes only the room ID and preserves the rest of the visit snapshot.
+
+- Added an exhaustive parity test covering every authored doorway in all five neighbour homes under guest, invited and family-access contexts. The test compares `moveWithinNeighbourHome` with `resolveRoomNavigation` and checks that failed moves preserve the current room and successful moves do not alter day/action state.
+- Existing `validateNeighbourHomes()` coverage already checks every neighbour-home graph for unique rooms/hotspots, valid reciprocal edges, arrival-room reachability and authored hotspot/action integrity. The grandparents graph validator covers the equivalent reciprocal/reachability/hotspot checks for all seven rooms.
+- Updated #267 exact head: `b420e260bdef14d1aafeca2e17f89bbebb45db75`. GitHub reports the stacked PR open, draft and mergeable; #256 remains open/draft and has no Avi review. #267 remains ten commits ahead/zero behind #256's branch.
+- PR #267 still has no PR workflow run because its base is not `main`. No local test execution, combined build, manual playthrough or Android-device test is claimed. No merge made; Avi approval remains required.
