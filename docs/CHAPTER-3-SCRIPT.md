@@ -169,10 +169,11 @@ The contact sheets remain on the table. Meera has not found a title, a client or
 
 
 ## C3-03 — A room that works on paper
+
 **Window:** Week One, Friday morning; optional.  
 **Location:** Ananya's home.  
-**Cast:** Ananya; optional household presence only where already supported by runtime.  
-**Thread:** Ananya's design work.
+**Cast:** Ananya; Candy.  
+**Thread:** Ananya's design work and the gap between the person who commissions a room and the people who use it.
 
 Ananya is comparing a room plan with a set of measurements. A client has asked for a flexible room that can serve as a study, occasional guest room and quiet space. The drawing looks elegant. The measurements suggest the desk blocks the cupboard when the door is open.
 
@@ -186,15 +187,61 @@ She laughs, then points out that the client keeps describing the room as if only
 
 **ANANYA:** I can make a beautiful plan for the person who sent the brief. I need to know whether it will work for the people who actually live there.
 
+A second message has arrived from someone else in the household. They would like a place to work occasionally, but they do not want a permanent desk taking up the floor. Ananya has not answered yet.
+
+**ANANYA:** I thought we had agreed what the room needed to do.
+
+**CANDY:** They changed their mind?
+
+**ANANYA:** Maybe. Or maybe I didn't ask the right person the first time.
+
+She has drawn two alternatives. One gives the second user a proper workstation but makes the room feel crowded. The other uses a fold-away surface, but depends on the room being reset after each use.
+
+**ANANYA:** The second one is clever. I don't know if it is kind.
+
+**CANDY:** Kind?
+
+**ANANYA:** If a room only works when everyone remembers to fold things away perfectly, then the design is asking the people to behave like part of the furniture.
+
+She folds the full-size print along the line where the second desk would sit. She moves a chair to the other side of the room and asks me to imagine opening the cupboard while someone is seated there.
+
+**ANANYA:** Don't tell me whether it looks nice. Tell me whether you can get past it.
+
+I try. The chair is in the way.
+
+**ANANYA:** There. That's the answer I needed.
+
 **CHOICE**
-- Ask what happens if she pushes back on the brief.  
+- **Ask whether the second user has actually tried the fold-away arrangement.**  
+  **ANANYA:** Not yet. I should stop guessing what they will tolerate and show them the space at the right scale.
+- **Say the permanent desk looks more practical.**  
+  **ANANYA:** For one person, yes. For the room as a whole, I'm not convinced.
+- **Ask whether there is a third option.**  
+  **ANANYA:** There usually is. It may be less elegant and more honest.
+
+Ananya says the next step is to ask both users what they need the room to do at different times. She will not send a final drawing until she has heard from the person who did not write the original brief.
+
+**ANANYA:** I don't want to design for an imaginary version of a household where everyone uses the room in the same way.
+
+She checks the measurements again. The first drawing is still attractive. It is also still wrong when the cupboard door opens. She decides to keep it as a comparison rather than erase it.
+
+A message arrives from the client asking when they can expect the next version. Ananya replies with a realistic time. She does not promise to finish the plan that morning just because the client has asked.
+
+**CHOICE — How do you respond to her next step?**
+
+- **Ask what happens if she pushes back on the brief.**  
   **ANANYA:** Then I explain why. If they still want it, at least the decision is informed.
-- Notice the door-swing problem.  
+- **Notice the door-swing problem again.**  
   **ANANYA:** Exactly. The smallest line on a drawing can become the most annoying thing in a room.
-- Tell her the first layout looks good.  
+- **Tell her the first layout looks good.**  
   **ANANYA:** It does. That's why I don't trust it yet.
 
-Ananya decides to revisit the measurements before sending anything. The scene ends with her returning to work rather than turning the visit into a long personal conversation.
+Ananya decides to revisit the measurements before sending anything. She will show both users the practical trade-offs and ask which one matters most to them. The client may still choose the more crowded layout. That is their decision, provided they understand what it asks of the people using the room.
+
+The scene ends with Ananya returning to work rather than turning the visit into a long personal conversation.
+
+**Continuity and consequence:** This optional first discussion does not gate C3-11. If Candy misses it, C3-11 recaps the original brief and the measurement problem before moving to the client's feedback. Candy's observation can help test the drawing, but Ananya owns the professional recommendation.
+
 
 ## C3-04 — The professional version of no
 **Window:** Week One, Thursday evening; optional.  
