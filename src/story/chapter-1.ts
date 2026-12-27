@@ -2421,7 +2421,7 @@ export const chapterOneStory: Story = {
     next: 'wednesday-morning',
     text: `I help Ajji carry the plates in and place the water jug near the end of the table. She checks the arrangement once, then leaves it alone. “ಸಾಕು, ಚೆನ್ನಾಗಿದೆ. Nobody is coming to inspect it.” Ajja comes in with the newspaper folded under his arm and asks whether the table has passed the test. “ನಿಮ್ಮ paper ಓದಿ. Dinner will get cold,” she tells him.
 
-We eat without trying to turn the day into a report. Ajji asks whether the walk between the shop, tea stall and square felt manageable. I say I am beginning to recognise the turns, though I would still get lost if someone gave me directions too quickly. Ajja says that is how he knows I am learning: I have stopped pretending I remember every road. Ajji asks what I would like to see next, then adds that there is no need to decide tonight. The question is left open while they talk about tomorrow's vegetables and a neighbour who has promised to return a container.
+We eat without trying to turn the day into a report. Ajji asks whether getting around the places I stopped along the lane felt manageable. I say I am beginning to recognise the turns, though I would still get lost if someone gave me directions too quickly. Ajja says that is how he knows I am learning: I have stopped pretending I remember every road. Ajji asks what I would like to see next, then adds that there is no need to decide tonight. The question is left open while they talk about tomorrow's vegetables and a neighbour who has promised to return a container.
 
 After dinner I carry my plate to the sink. Ajji tells me to leave it; I rinse it anyway. She gives me a look that says she noticed, but does not make a ceremony of it.`
   },
@@ -2447,7 +2447,7 @@ Ajji calls from inside to ask whether we are planning to sit there until dinner 
     next: 'wednesday-morning',
     text: `I tell them I am going to take a little time upstairs. Ajji asks me to come down when dinner is ready; Ajja lifts his newspaper in acknowledgement. Neither makes the choice sound like a rejection.
 
-I put away the things I brought back from the shop and straighten the few items still sitting in my bag. The room is quieter now. Through the open window I can see the veranda light come on, and hear the low movement of the house below: a cupboard closing, Ajji speaking to Ajja, the tap running for a moment. I sit for a while without looking for something else to do. When dinner is ready, the call from downstairs is ordinary and familiar enough that I do not feel I have missed anything by taking the time.`
+I put away the things I brought back from the shop and straighten the few items still sitting in my bag. The room is quieter now. Through the open window I can see the veranda light come on, and hear the low movement of the house below: a cupboard closing, Ajji speaking to Ajja, the tap running for a moment. I sit for a while without looking for something else to do. When dinner is ready, I go downstairs and join them. The conversation has already moved on to tomorrow's breakfast, and nobody asks me to account for the time I spent upstairs.`
   },
   'wednesday-homecoming': {
     speaker: 'Srinivasa', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT',
