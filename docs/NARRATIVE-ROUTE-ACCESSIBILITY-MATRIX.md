@@ -303,3 +303,10 @@ The corrected Chapter Two parser returns **38,576 / 38,760 / 38,832 words** for 
 The updated Chapter Two knowledge paths are recorded in `CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`. The essential guards are: Meera's first meeting can recover at C2-17, C2-28 or C2-47; Rohan at C2-58 or C2-26; Tara at C2-48 or C2-37; Isha at C2-49 or C2-60. C2-47's consent callback, C2-26's Rohan invitation callback, C2-37's Tara rehearsal callback and C2-60's Isha noticeboard callback each select exactly one attended/missed path. C2-60 requires an actual conversation with Isha in C2-22, not merely reading the notice while she is absent. C2-61 remains missable and C3-02 must introduce Meera's essay without false shared memory when it is missed. C2-14 reflects whether C2-12 was completed, not whether Candy missed the entire shared-space thread.
 
 Chapter Two's 5–6-hour content target remains unmet. Continue mainline expansion through distinct character arcs; do not use optional attendance or exploration to disguise the gap.
+
+
+## Latest Chapter Two route update — 28 December 2026 (C2-25 and C2-57)
+
+C2-25 gained 44 words by displaying Kavitha and Sandeep's exact self-contained availability note. C2-57 gained 575 words showing Nandini's own room-corner/course thinking and Amma's independent evening walk and friendship. These additions do not create new choices, promises, schedules or Candy responsibilities.
+
+Current selected-branch route-text estimates: **39,041 shortest / 39,414 representative / 39,784 longest** (about **2 h 43 min / 2 h 44 min / 2 h 46 min** at 240 wpm). Full-section inventory: **50,335 words** across 39 designated mainline units. The 72,000-word minimum remains **32,959 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
