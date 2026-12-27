@@ -21,7 +21,7 @@ This document reconciles the current Chapter Two master screenplay with the exis
 C2-02, C2-03, C2-04, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10, C2-11 and C2-13 remain optional runtime content. They may add relationship texture and personal memories, but they do not gate the central Chapter Two close.
 
 - C2-04 is the Ajji plant-sharing conversation. It is optional, despite an earlier screenplay label calling it a main-story anchor. The master scene map now corrects that label.
-- C2-13 is the optional callback window for Meera, Tara, Rohan, Kabir, Deepa and Devika. It is not required exposition.
+- C2-13 is the optional callback window for Meera, Tara, Rohan, Kabir, Deepa and Devika. It is not required exposition. Its Saturday/Sunday window must not pre-empt C2-37 (Tara, Saturday evening) or C2-32 (grandparents, Sunday evening); keep the callbacks lower priority or omit them when the mainline scene occupies the period.
 - Earlier short versions of C2-02/C2-03/C2-05–C2-11 must not be scheduled as duplicate encounters when their longer screenplay material is later integrated. Preserve their distinct memories only when the player actually saw the optional runtime scene.
 
 ### Screenplay-only mainline candidates
@@ -71,7 +71,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 28 Jun, evening | C2-32 | Grandparents' veranda; Ajja and Ajji | Ordinary household close; preserve both grandparents' independent routines. |
 | After Sun 28 Jun | C2-14 | First-person date-boundary transition | Close only with knowledge actually recorded; no invented attendance or resident consensus. |
 
-**C2-04 optional window:** one of Ajji's available Tuesday, Wednesday or Friday evenings at the grandparents' home. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
+**C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
 
 ## 3. Knowledge and authorship invariants
 
@@ -152,3 +152,9 @@ The scene windows were checked against the current resident schedule in `src/wor
 The Candy-only observation scenes C2-23, C2-24, C2-25, C2-29 and C2-36 do not require a named resident to be present.
 
 **Resolver caution:** schedule presence is not the same as event availability. `getCharacterArcEvent` returns the first matching event in a fixed priority chain, so the eventual integration must test every mainline scene against higher-priority personal arcs. In particular, combined-cast screenplay scenes must not assume that two independent character events can both win the same resolver slot. Move or combine events deliberately rather than suppressing an unfinished character arc.
+
+
+## 8. Optional-scene collision decisions
+
+- **C2-04:** Wednesday 17 June evening is the preferred optional window. The other advertised evenings collide with mainline story visits: C2-56 at Ravi Stores on Tuesday 16 June and C2-48 with Tara on Friday 19 June. The optional plant scene must not displace either mainline encounter.
+- **C2-13:** optional callbacks may not take the Saturday 27 June evening slot from C2-37 or the Sunday 28 June evening slot from C2-32. If no separate free period is available, the callback is simply missed. No character should be pulled away from a mainline scene to deliver optional exposition.
