@@ -1,3 +1,17 @@
+## Current handoff override — 27 December 2026 (Chapter Six consolidation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged). Latest narrative commit before this handoff update: `46b99ea1efc745604d893784c1e90ae4a61853ab`.
+- **Chapter Six master screenplay:** `docs/CHAPTER-6-SCRIPT.md` now has 16 numbered scenes. Ten designated main-story anchors contain approximately **5,429 screenplay words** by mechanical count, including choice branches and stage directions. This is not a player-facing shortest-route count or playtime proof.
+- **Mainline work:** C6-05 uses an old photograph to introduce Ajji's memory of the preparation and workload behind the old outing; C6-06 preserves Ajja's different memory; C6-07 gives them a joint conversation and decision. C6-11 is the shared route decision; C6-12 is a conditional, weather-sensitive outing; C6-13 is a self-contained follow-up whether Candy attended or stayed home; C6-15 deepens Meera's personal photography thread; C6-16 is now a main-story close.
+- **Selective integrations:** C6-X01 is folded into C6-05; C6-X05 into C6-15. C6-M01 is consolidated into C6-11/C6-12; C6-M02 (“The route is not the memory”) into C6-13. C6-X07 is redundant with C6-05–C6-07; C6-X09 is covered by C6-11–C6-13; C6-X10 is covered by C6-16. Other extended scenes remain optional. The duplicate C6-M02 ID for Bhoora's separate pet-walk candidate is corrected to **C6-PET-01** and remains optional, not a new pet-care task.
+- **Schedule/chronology:** C6-02 is Thu 3 Dec (Ananya home evening); C6-04 Thu 10 Dec (Devika home evening); C6-05 Fri 18 Dec and C6-06 Sun 20 Dec at grandparents' home; C6-07 Tue 22 Dec at grandparents' home; C6-11 Mon 28 Dec evening; C6-12 Tue 29 Dec morning if weather permits; C6-13 Wed 30 Dec or the morning after a weather-postponed outing; C6-15 Fri 29 Jan at Meera's home; C6-16 Sun 31 Jan night. Optional C6-03 uses Meera's Wednesday-morning window; C6-14 uses Devika's Thursday-evening home window.
+- **Continuity rules:** The outing is not a recurring schedule or a test of Candy's attendance. Weather postponement is a valid outcome. No universal holiday observance is assumed. The grandparents' memories remain distinct; Meera's private-person photography choice remains hers. Existing Lakshmi/Nandini family-call stages are not reset or auto-completed.
+- **Scope:** Screenplay/documentation only. No runtime scene keys, flags, schedule code, save data, assets or gameplay features changed. No tests/build/playthrough/Android-device validation is claimed.
+- **Verification:** Recheck exact-head Actions after this handoff commit. PR #224 remains draft/unmerged; do not merge without exact-head CI green.
+- **Next:** Continue Chapter Seven consolidation, then build the cross-chapter chronology/knowledge/accessibility matrix and measure the shortest coherent campaign route. Dialogue polish remains deferred until all chapter stories are stitched together.
+
+---
+
 ## Current handoff override — 27 December 2026 (Chapter Five consolidation)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged). Latest narrative commit before this handoff update: `5c6c96feb472d412d940fa94b8fd51f04261a9a3`.
