@@ -1045,30 +1045,32 @@
 @media(max-width:540px){.pocket-pairs-board{gap:6px}.pocket-pairs-card{min-height:54px;font-size:22px}.pocket-game-footer{align-items:flex-start;flex-direction:column}}
 
 
-/* Reversi: one full strategy game shared by the phone and desktop arcade. */
-.reversi-intro{padding:14px 16px;border:1px solid #d5b58a38;background:linear-gradient(135deg,#d5b58a12,#ffffff03)}
-.reversi-intro>span{color:#c9ae86;font-size:8px;font-weight:900;letter-spacing:.16em}
-.reversi-intro h3{margin:7px 0;color:#f0e5d3;font:25px Georgia,serif}
-.reversi-intro p{margin:0;color:#c0c8bd;font:12px/1.55 Georgia,serif}
-.reversi-scoreline{display:flex;align-items:center;justify-content:center;gap:22px;margin:13px auto 8px;text-align:center}
-.reversi-scoreline>div:not(.reversi-score-divider){display:grid;gap:2px}
-.reversi-scoreline span{color:#c5b18f;font-size:8px;font-weight:900;letter-spacing:.15em}
-.reversi-scoreline strong{color:#f1e4cc;font:26px Georgia,serif}
-.reversi-score-divider{color:#8f9c8e;font-size:9px;font-weight:900;letter-spacing:.12em}
-.reversi-status{min-height:18px;margin:8px 0 12px;color:#d8c7a9;font:12px Georgia,serif;text-align:center}
-.reversi-board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px;width:min(100%,440px);aspect-ratio:1;margin:0 auto;padding:7px;border:1px solid #b9a27c88;border-radius:9px;background:linear-gradient(145deg,#315b43,#173b2b);box-shadow:0 12px 26px #0005,inset 0 1px #ffffff25}
-.reversi-board.is-desktop{width:min(100%,570px);gap:4px;padding:10px}
-.reversi-cell{display:grid;place-items:center;min-width:0;min-height:0;padding:0;border:1px solid #d6e3c00c;border-radius:3px;background:linear-gradient(145deg,#38714e,#285b3d);cursor:pointer}
-.reversi-cell:disabled{cursor:default}
-.reversi-cell.is-legal{background:#467c50;box-shadow:inset 0 0 0 1px #d6df9c66}
-.reversi-cell:focus-visible{outline:2px solid #f2d9a6;outline-offset:-2px;z-index:1}
-.reversi-disc{display:block;width:78%;height:78%;border-radius:50%;box-shadow:0 3px 5px #0007,inset 0 2px 3px #ffffff45;transition:transform .16s ease}
-.reversi-disc.is-player{background:radial-gradient(circle at 32% 25%,#fff 0%,#dfe2d8 20%,#aeb5aa 58%,#727b72 100%);border:1px solid #f4f0df}
-.reversi-disc.is-computer{background:radial-gradient(circle at 32% 25%,#69746b 0%,#26322b 34%,#101713 78%);border:1px solid #7f8e80}
-.reversi-disc.is-last{outline:2px solid #e3c78f;outline-offset:2px}
-.reversi-legal-dot{width:18%;height:18%;border-radius:50%;background:#dce6b2;box-shadow:0 0 8px #dce6b2aa}
-.reversi-controls{display:flex;align-items:end;justify-content:center;flex-wrap:wrap;gap:8px;margin:13px auto 0}
-.reversi-controls label{display:grid;gap:4px;color:#aebba8;font-size:8px;font-weight:900;letter-spacing:.1em}
-.reversi-controls select,.reversi-controls button{min-height:34px;padding:8px 10px;border:1px solid #b9c6a766;background:#182b22;color:#e5e4d6;font-size:8px;font-weight:900;letter-spacing:.08em}
-.reversi-controls button:disabled{opacity:.35;cursor:default}
-@media(max-width:540px){.reversi-scoreline{gap:15px}.reversi-board{gap:2px;padding:5px}.reversi-controls{gap:6px}.reversi-controls select,.reversi-controls button{padding:8px 7px;font-size:7px}}
+
+/* Last Stand: a real-time offline survival arena shared by phone and desktop. */
+.last-stand-shell{display:grid;gap:10px;color:#e8e4d5}
+.last-stand-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 15px;border:1px solid #c9b18a36;background:linear-gradient(120deg,#b99a6920,#ffffff03)}
+.last-stand-kicker{font-size:8px;font-weight:900;letter-spacing:.17em;color:#cdb68f}
+.last-stand-top h3{margin:5px 0 2px;font:26px Georgia,serif;color:#f2e7d4;letter-spacing:.04em}
+.last-stand-top p{margin:0;color:#b9c4b5;font:12px Georgia,serif}
+.last-stand-alive{display:grid;text-align:center;min-width:54px}.last-stand-alive strong{font:26px Georgia,serif;color:#f2d5a1}.last-stand-alive span{font-size:8px;letter-spacing:.15em;color:#bdc7b7}
+.last-stand-hud{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap;padding:8px 10px;background:#17251d;border:1px solid #81977a40;color:#d9dfd0;font-size:9px;letter-spacing:.05em}
+.last-stand-hud b{color:#f1d7a6;font-size:11px}
+.last-stand-canvas-wrap{position:relative;width:100%;overflow:hidden;border:1px solid #9fae8c88;background:#314d37;box-shadow:0 10px 28px #0005}
+.last-stand-canvas{display:block;width:100%;height:auto;aspect-ratio:8/5;touch-action:none}
+.last-stand-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#101b17d9;text-align:center}
+.last-stand-overlay[hidden]{display:none}
+.last-stand-overlay strong{font:clamp(24px,5vw,42px) Georgia,serif;letter-spacing:.1em;color:#f0dfbd}
+.last-stand-overlay span{font-size:9px;letter-spacing:.2em;color:#c3cdb8}
+.last-stand-overlay button,.last-stand-controls button{border:1px solid #c9ae7c99;background:linear-gradient(135deg,#786344,#4b3e2d);color:#fff0d4;padding:10px 16px;font-size:9px;font-weight:900;letter-spacing:.1em;cursor:pointer}
+.last-stand-message{min-height:17px;text-align:center;color:#dfc99e;font:12px Georgia,serif}
+.last-stand-controls{display:grid;gap:8px}
+.last-stand-mobile{display:none;align-items:center;justify-content:space-between;gap:16px}
+.last-stand-stick{position:relative;width:92px;height:92px;border:1px solid #c5d0b655;border-radius:50%;background:radial-gradient(circle,#8fa28c55,#23372d99);touch-action:none}
+.last-stand-stick span{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px;border:1px solid #d5dfc6aa;border-radius:50%;background:#d9e0c455;pointer-events:none}
+.last-stand-action-buttons{display:flex;align-items:center;gap:8px}
+.last-stand-controls .last-stand-fire{width:72px;height:72px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a95f4b,#63342d);border:2px solid #dfaa88;font-size:11px}
+.last-stand-desktop-help{text-align:center;color:#aebda9;font-size:8px;letter-spacing:.1em}
+.last-stand-new{justify-self:end}
+.last-stand-shell.is-desktop .last-stand-canvas{max-height:520px}
+@media(max-width:620px){.last-stand-mobile{display:flex}.last-stand-desktop-help{display:none}.last-stand-hud{font-size:8px}.last-stand-hud span{white-space:nowrap}.last-stand-shell{gap:8px}}
+@media(hover:none){.last-stand-canvas{touch-action:none}}

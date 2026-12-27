@@ -39,7 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
-import { createReversiState, getReversiLegalMoves, playReversiMove, chooseReversiMove, countReversiDiscs, type ReversiState } from './world/reversi';
+import { createBattleState, stepBattle, reloadBattleWeapon, battleAliveCount, type BattleState, type BattleInput } from './world/last-stand';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -208,10 +208,10 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
   { homeId: 'nayak-home', locationId: 'nayak-home', residentIds: ['sandeep-nayak', 'kavitha-nayak', 'rohan-nayak', 'tara-nayak'] }
 ];
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' | 'games' = 'messages';
-let reversiState: ReversiState = createReversiState();
-let reversiUndo: ReversiState[] = [];
-let reversiDifficulty: 2 | 3 | 4 = 3;
-let reversiCompletionRecorded = false;
+let battleState: BattleState = createBattleState();
+let battleFrame = 0;
+let battleStop: (() => void) | null = null;
+let battleCompletionRecorded = false;
 let selectedPhoneCalendarDay = '';
 let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' | 'arcade' = 'desktop';
 let activeCutscene: CutscenePlayback | null = null;
@@ -321,6 +321,7 @@ function renderPhoneTabs(): void {
   }
 }
 function renderPhone(): void {
+  if (activePhoneTab !== 'games') stopBattleArena();
   renderPhoneTabs();
   $('#phone-messages-view').hidden = activePhoneTab !== 'messages';
   $('#phone-private-view').hidden = activePhoneTab !== 'private';
@@ -950,112 +951,70 @@ function renderPhonePlans(): void {
   }
 }
 
+function stopBattleArena(): void { if (battleStop) { battleStop(); battleStop = null; } }
 function renderPhoneGames(): void {
   const container = $('#phone-games-content');
   container.innerHTML = '';
-  const intro = document.createElement('section');
-  intro.className = 'reversi-intro';
-  intro.innerHTML = '<span>OFFLINE STRATEGY · PLAYER VS COMPUTER</span><h3>Reversi</h3><p>Claim the board by trapping your opponent’s discs between your own. Corners are powerful, but every move changes the shape of the game.</p>';
-  container.append(intro);
-  renderReversiBoard(container, false);
+  renderBattleArena(container, false);
 }
-
-function renderReversiBoard(container: HTMLElement, desktop: boolean): void {
-  const counts = countReversiDiscs(reversiState.board);
-  const legal = reversiState.turn === 1 && !reversiState.finished ? getReversiLegalMoves(reversiState.board, 1) : [];
-  const header = document.createElement('div');
-  header.className = 'reversi-scoreline';
-  header.innerHTML = '<div><span>YOU</span><strong>' + counts.player + '</strong></div><div class="reversi-score-divider">VS</div><div><span>COMPUTER</span><strong>' + counts.computer + '</strong></div>';
-  container.append(header);
-  const status = document.createElement('p');
-  status.className = 'reversi-status';
-  status.setAttribute('aria-live', 'polite');
-  status.textContent = reversiState.finished
-    ? counts.player === counts.computer ? 'A perfectly even match.' : counts.player > counts.computer ? 'You win. Nicely played!' : 'The computer wins this round.'
-    : reversiState.turn === 1 ? 'Your turn — choose a glowing square.' : 'The computer is thinking…';
-  if (reversiState.passed && !reversiState.finished) status.textContent = 'No legal move for the previous player — play continues.';
-  container.append(status);
-  const board = document.createElement('div');
-  board.className = 'reversi-board' + (desktop ? ' is-desktop' : '');
-  board.setAttribute('role', 'grid');
-  board.setAttribute('aria-label', 'Reversi board');
-  for (let row = 0; row < 8; row++) for (let col = 0; col < 8; col++) {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'reversi-cell';
-    button.setAttribute('role', 'gridcell');
-    button.setAttribute('aria-label', 'Row ' + (row + 1) + ', column ' + (col + 1) + (reversiState.board[row][col] ? reversiState.board[row][col] === 1 ? ', your disc' : ', computer disc' : ''));
-    const disc = reversiState.board[row][col];
-    if (disc) {
-      const piece = document.createElement('span');
-      piece.className = 'reversi-disc ' + (disc === 1 ? 'is-player' : 'is-computer') + (reversiState.lastMove?.row === row && reversiState.lastMove?.col === col ? ' is-last' : '');
-      button.append(piece);
-    } else if (legal.some(move => move.row === row && move.col === col)) {
-      button.classList.add('is-legal');
-      const dot = document.createElement('span');
-      dot.className = 'reversi-legal-dot';
-      button.append(dot);
-    }
-    button.disabled = reversiState.finished || reversiState.turn !== 1 || (disc === 0 && !legal.some(move => move.row === row && move.col === col));
-    button.addEventListener('click', () => {
-      if (button.disabled) return;
-      reversiUndo.push(reversiState);
-      reversiState = playReversiMove(reversiState, { row, col });
-      if (!reversiState.finished && reversiState.turn === 2) {
-        let safety = 0;
-        while (!reversiState.finished && reversiState.turn === 2 && safety++ < 2) {
-          const aiMove = chooseReversiMove(reversiState.board, reversiDifficulty);
-          if (aiMove) reversiState = playReversiMove(reversiState, aiMove);
-          else break;
-        }
-      }
-      if (reversiState.finished && !reversiCompletionRecorded) {
-        reversiCompletionRecorded = true;
-        const final = countReversiDiscs(reversiState.board);
-        const summary = 'Finished a Reversi match: ' + final.player + '–' + final.computer + (final.player > final.computer ? ', a win.' : final.player < final.computer ? ', a loss.' : ', a draw.');
-        state.history.push('Computer game — ' + summary);
-        recordJournalEntry('personal', 'Reversi', summary);
-        save(true);
-      }
-      renderActiveReversi();
-    });
-    board.append(button);
-  }
-  container.append(board);
-  const controls = document.createElement('div');
-  controls.className = 'reversi-controls';
-  const difficulty = document.createElement('label');
-  difficulty.textContent = 'COMPUTER LEVEL';
-  const select = document.createElement('select');
-  select.innerHTML = '<option value="2">Casual</option><option value="3">Club</option><option value="4">Expert</option>';
-  select.value = String(reversiDifficulty);
-  select.addEventListener('change', () => { reversiDifficulty = Number(select.value) as 2 | 3 | 4; });
-  difficulty.append(select);
-  const undo = document.createElement('button');
-  undo.type = 'button';
-  undo.textContent = 'UNDO TURN';
-  undo.disabled = !reversiUndo.length;
-  undo.addEventListener('click', () => {
-    reversiState = reversiUndo.pop() ?? createReversiState();
-    reversiCompletionRecorded = false;
-    renderActiveReversi();
-  });
-  const restart = document.createElement('button');
-  restart.type = 'button';
-  restart.textContent = 'NEW MATCH';
-  restart.addEventListener('click', () => {
-    reversiState = createReversiState();
-    reversiUndo = [];
-    reversiCompletionRecorded = false;
-    renderActiveReversi();
-  });
-  controls.append(difficulty, undo, restart);
-  container.append(controls);
-}
-
-function renderActiveReversi(): void {
-  if (activePhoneTab === 'games' && !$('#phone-modal').hidden) renderPhoneGames();
-  else if (activeComputerApp === 'arcade' && !$('#computer-modal').hidden) renderComputerApp();
+function renderBattleArena(container: HTMLElement, desktop: boolean): void {
+  stopBattleArena();
+  battleState = createBattleState((Date.now() ^ Math.floor(Math.random()*100000)) >>> 0);
+  battleCompletionRecorded = false;
+  const shell=document.createElement('section');shell.className='last-stand-shell'+(desktop?' is-desktop':'');
+  shell.innerHTML='<div class="last-stand-top"><div><span class="last-stand-kicker">OFFLINE SURVIVAL ARENA</span><h3>LAST STAND</h3><p>12 drop in. Only one walks out.</p></div><div class="last-stand-alive"><strong data-alive>12</strong><span>ALIVE</span></div></div><div class="last-stand-hud"><span>♥ <b data-health>100</b></span><span>ARMOUR <b data-armour>0</b></span><span>ELIMS <b data-kills>0</b></span><span>⦿ <b data-ammo>12 / 48</b></span><span data-zone>ZONE 790m</span></div><div class="last-stand-canvas-wrap"><canvas class="last-stand-canvas" width="960" height="600" aria-label="Top-down survival battle arena"></canvas><div class="last-stand-overlay" data-overlay><strong>LAST STAND</strong><span>MOVE · LOOT · SURVIVE</span><button type="button" data-start>DROP INTO THE ARENA</button></div></div><div class="last-stand-message" data-message>Find supplies. Stay inside the safe zone.</div><div class="last-stand-controls"><div class="last-stand-mobile"><div class="last-stand-stick" data-stick><span></span></div><div class="last-stand-action-buttons"><button type="button" data-reload>↻ RELOAD</button><button type="button" class="last-stand-fire" data-fire>FIRE</button></div></div><div class="last-stand-desktop-help">WASD / ARROWS TO MOVE · MOUSE TO AIM · CLICK / SPACE TO FIRE · R TO RELOAD</div><button type="button" class="last-stand-new" data-restart>NEW MATCH</button></div></section>';
+  container.append(shell);
+  const canvas=shell.querySelector('canvas')!,ctx=canvas.getContext('2d')!;
+  const overlay=shell.querySelector<HTMLElement>('[data-overlay]')!,start=shell.querySelector<HTMLButtonElement>('[data-start]')!;
+  const message=shell.querySelector<HTMLElement>('[data-message]')!;
+  const hud={alive:shell.querySelector<HTMLElement>('[data-alive]')!,health:shell.querySelector<HTMLElement>('[data-health]')!,armour:shell.querySelector<HTMLElement>('[data-armour]')!,kills:shell.querySelector<HTMLElement>('[data-kills]')!,ammo:shell.querySelector<HTMLElement>('[data-ammo]')!,zone:shell.querySelector<HTMLElement>('[data-zone]')!};
+  const input:BattleInput={moveX:0,moveY:0,aimX:1,aimY:0,fire:false};
+  let running=false,last=0,raf=0,mouse={x:canvas.width/2,y:canvas.height/2},pointerDown=false,stickPointer=-1;
+  const keys=new Set<string>();
+  const setMessage=(value:string)=>{message.textContent=value;};
+  const draw=()=>{
+    const p=battleState.player,scale=Math.min(canvas.width/1500,canvas.height/1000),camX=p.x-canvas.width/2,camY=p.y-canvas.height/2;
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle='#426d4c';ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.save();ctx.translate(-camX,-camY);
+    ctx.fillStyle='#5d7650';
+    for(let x=0;x<1800;x+=90)for(let y=0;y<1200;y+=90){ctx.globalAlpha=((x/90+y/90)%2)*.06+.02;ctx.fillRect(x,y,88,88);}ctx.globalAlpha=1;
+    ctx.strokeStyle='#a9c58a';ctx.lineWidth=4;ctx.setLineDash([15,12]);ctx.beginPath();ctx.arc(battleState.zoneX,battleState.zoneY,battleState.zoneRadius,0,Math.PI*2);ctx.stroke();ctx.setLineDash([]);
+    ctx.fillStyle='#354e3c';for(let i=0;i<18;i++){const x=140+(i*271)%1500,y=100+(i*193)%1000;ctx.fillRect(x-30,y-22,60,44);ctx.strokeStyle='#8a9975';ctx.lineWidth=3;ctx.strokeRect(x-30,y-22,60,44);ctx.fillStyle='#354e3c';}
+    for(const item of battleState.loot){ctx.fillStyle=item.kind==='medkit'?'#d8e8dc':item.kind==='rifle'?'#d8b16c':item.kind==='armour'?'#6eb3b2':'#e5d18c';ctx.beginPath();ctx.arc(item.x,item.y,11,0,Math.PI*2);ctx.fill();ctx.fillStyle='#17251b';ctx.font='bold 12px sans-serif';ctx.textAlign='center';ctx.fillText(item.kind==='medkit'?'＋':item.kind==='rifle'?'R':item.kind==='armour'?'A':'•',item.x,item.y+4);}
+    for(const bullet of battleState.bullets){ctx.fillStyle=bullet.owner===0?'#f9e2a0':'#ff9c76';ctx.beginPath();ctx.arc(bullet.x,bullet.y,4,0,Math.PI*2);ctx.fill();}
+    const units=[...battleState.bots,p];for(const unit of units){if(!unit.alive)continue;ctx.save();ctx.translate(unit.x,unit.y);ctx.rotate(unit.angle);ctx.fillStyle=unit.id===0?'#e7d2a4':'#cf7868';ctx.strokeStyle=unit.id===0?'#fff0c8':'#5c2925';ctx.lineWidth=3;ctx.beginPath();ctx.arc(0,0,15,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.fillStyle='#26342b';ctx.fillRect(3,-4,22,8);ctx.restore();if(unit.id!==0){ctx.fillStyle='#1d2a20';ctx.fillRect(unit.x-17,unit.y-27,34,5);ctx.fillStyle='#d97c69';ctx.fillRect(unit.x-17,unit.y-27,34*unit.hp/100,5);}}
+    ctx.restore();
+    const pct=Math.max(0,p.hp)/100;hud.health.textContent=String(Math.ceil(p.hp));hud.armour.textContent=String(Math.ceil(battleState.armour));hud.kills.textContent=String(battleState.kills);hud.ammo.textContent=battleState.ammo+' / '+battleState.reserve;hud.alive.textContent=String(battleAliveCount(battleState));hud.zone.textContent='ZONE '+Math.round(battleState.zoneRadius)+'m';
+    if(battleState.messageTimer>0)setMessage(battleState.message);
+    const healthColor=pct<.3?'#e47a6d':'#d8e8ca';hud.health.style.color=healthColor;
+    if(battleState.ended){overlay.hidden=false;overlay.querySelector('strong')!.textContent=battleState.result==='victory'?'VICTORY':'ELIMINATED';overlay.querySelector('span')!.textContent=battleState.result==='victory'?'YOU ARE THE LAST ONE STANDING':'YOU SURVIVED '+Math.floor(battleState.elapsed)+' SECONDS';start.textContent='PLAY AGAIN';}
+  };
+  const aimAtNearest=()=>{const p=battleState.player;const target=battleState.bots.filter(b=>b.alive).sort((a,b)=>Math.hypot(a.x-p.x,a.y-p.y)-Math.hypot(b.x-p.x,b.y-p.y))[0];if(target){input.aimX=target.x-p.x;input.aimY=target.y-p.y;}};
+  const loop=(now:number)=>{if(!running)return;const dt=Math.min(.05,(now-last)/1000||0);last=now;
+    input.moveX=(keys.has('d')||keys.has('arrowright')?1:0)-(keys.has('a')||keys.has('arrowleft')?1:0);
+    input.moveY=(keys.has('s')||keys.has('arrowdown')?1:0)-(keys.has('w')||keys.has('arrowup')?1:0);
+    if(desktop){const rect=canvas.getBoundingClientRect(),wx=(mouse.x-rect.left)/rect.width*canvas.width,wy=(mouse.y-rect.top)/rect.height*canvas.height;input.aimX=wx-canvas.width/2;input.aimY=wy-canvas.height/2;}
+    else if(input.fire&&Math.hypot(input.aimX,input.aimY)<.1)aimAtNearest();
+    stepBattle(battleState,input,dt);draw();raf=requestAnimationFrame(loop);
+  };
+  const begin=()=>{if(running)return;overlay.hidden=true;running=true;last=performance.now();raf=requestAnimationFrame(loop);};
+  start.addEventListener('click',()=>{if(battleState.ended){battleState=createBattleState((Date.now()^Math.floor(Math.random()*99999))>>>0);battleCompletionRecorded=false;}begin();});
+  shell.querySelector('[data-restart]')!.addEventListener('click',()=>{running=false;cancelAnimationFrame(raf);battleState=createBattleState((Date.now()^Math.floor(Math.random()*99999))>>>0);battleCompletionRecorded=false;overlay.hidden=false;overlay.querySelector('strong')!.textContent='LAST STAND';overlay.querySelector('span')!.textContent='MOVE · LOOT · SURVIVE';start.textContent='DROP INTO THE ARENA';draw();});
+  shell.querySelector('[data-reload]')!.addEventListener('click',()=>reloadBattleWeapon(battleState));
+  const fire=shell.querySelector<HTMLButtonElement>('[data-fire]')!;
+  fire.addEventListener('pointerdown',e=>{e.preventDefault();input.fire=true;aimAtNearest();});['pointerup','pointercancel','pointerleave'].forEach(name=>fire.addEventListener(name,()=>input.fire=false));
+  const stick=shell.querySelector<HTMLElement>('[data-stick]')!;
+  stick.addEventListener('pointerdown',e=>{stickPointer=e.pointerId;stick.setPointerCapture(e.pointerId);});
+  stick.addEventListener('pointermove',e=>{if(stickPointer!==e.pointerId)return;const r=stick.getBoundingClientRect(),dx=(e.clientX-(r.left+r.width/2))/(r.width*.38),dy=(e.clientY-(r.top+r.height/2))/(r.height*.38);input.moveX=Math.max(-1,Math.min(1,dx));input.moveY=Math.max(-1,Math.min(1,dy));const knob=stick.querySelector<HTMLElement>('span')!;knob.style.transform='translate('+input.moveX*25+'px,'+input.moveY*25+'px)';});
+  const endStick=()=>{stickPointer=-1;input.moveX=0;input.moveY=0;stick.querySelector<HTMLElement>('span')!.style.transform='';};stick.addEventListener('pointerup',endStick);stick.addEventListener('pointercancel',endStick);
+  canvas.addEventListener('pointermove',e=>{mouse={x:e.clientX,y:e.clientY};});
+  canvas.addEventListener('pointerdown',e=>{if(desktop){pointerDown=true;input.fire=true;}});window.addEventListener('pointerup',()=>{pointerDown=false;input.fire=false;});
+  const keyDown=(e:KeyboardEvent)=>{const key=e.key.toLowerCase();if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright',' '].includes(key))e.preventDefault();keys.add(key);if(key==='r')reloadBattleWeapon(battleState);if(key===' '){input.fire=true;aimAtNearest();}};
+  const keyUp=(e:KeyboardEvent)=>{const key=e.key.toLowerCase();keys.delete(key);if(key===' ')input.fire=false;};
+  window.addEventListener('keydown',keyDown);window.addEventListener('keyup',keyUp);
+  draw();
+  battleStop=()=>{running=false;cancelAnimationFrame(raf);window.removeEventListener('keydown',keyDown);window.removeEventListener('keyup',keyUp);window.removeEventListener('pointerup',()=>{pointerDown=false;input.fire=false;});};
 }
 function renderPhoneContacts(): void {
   const contacts = $('#phone-contact-list');
@@ -3253,6 +3212,7 @@ function openComputer(): void {
 }
 
 function renderComputerDesktop(): void {
+  stopBattleArena();
   activeComputerApp = 'desktop';
   $('#computer-app-view').hidden = true;
   $('#computer-desktop').hidden = false;
@@ -3295,6 +3255,7 @@ function renderComputerDesktop(): void {
 }
 
 function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes' | 'arcade'): void {
+  if (appId !== 'arcade') stopBattleArena();
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -3315,12 +3276,7 @@ function renderComputerApp(): void {
 }
 
 function renderComputerArcade(container: HTMLElement): void {
-  const heading = document.createElement('h3');
-  heading.textContent = 'The Neighbourhood Arcade';
-  const intro = document.createElement('p');
-  intro.textContent = 'A quiet corner for a proper strategy match. Reversi runs entirely on this computer; choose your level and take your time.';
-  container.append(heading, intro);
-  renderReversiBoard(container, true);
+  renderBattleArena(container, true);
 }
 
 function renderComputerProjects(container: HTMLElement): void {
