@@ -145,42 +145,10 @@ She sends the reply and closes the calendar. No new client or legal case is name
 
 ## C3-V05 — Tara and Rohan hear the same rehearsal differently
 
-**Window:** Week Three, Friday evening; optional.  
-**Location:** Nayak home.  
-**Cast:** Tara, Rohan, Candy.
+**Status:** Integrated into C3-X06 in `CHAPTER-3-EXTENDED-SCENES.md`. Do not schedule as a separate encounter.
 
-Tara has a short recording ready. Rohan listens once, then asks whether the ending is meant to stop so sharply.
+Its distinct contribution—the disagreement about whether the slower piece should open the sequence, and the test of both orders—is now part of the schedule-valid Friday-evening Nayak-home scene. The same conversation must not be repeated as a second rehearsal argument.
 
-**TARA:** It isn't a stop. It's a pause.
-
-Rohan says the pause sounds longer than he expected. Tara replies that it is meant to give the next section room. They listen again. This time Rohan hears the transition, but says the pause still feels abrupt.
-
-**ROHAN:** Maybe I am expecting it to continue because I know the earlier version.
-
-**TARA:** Maybe. Or maybe I haven't made the change clear enough.
-
-They are discussing the same creative decision from different perspectives. Rohan is not trying to take over the arrangement, and Tara is not required to accept every suggestion.
-
-**CHOICE**
-
-- **Ask them to play the earlier version.**  
-  They do. The older transition is smoother, but the next section arrives with less emphasis. Tara says she prefers the new structure.
-
-- **Ask what a first-time listener would hear.**  
-  **TARA:** That's what I need to test. Rohan knows the earlier version, so he may be hearing the change rather than the result.
-
-- **Say the pause feels too long.**  
-  **TARA:** It might. I'll listen again tomorrow before changing it.
-
-Rohan suggests that they ask another group member for a first impression when the group next meets, if the timing works. Tara agrees that a fresh listener could help. She will decide what to change after hearing the response.
-
-**ROHAN:** I can tell you what I hear. I can't tell you what you meant.
-
-**TARA:** That's why I keep asking you to listen.
-
-They save the recording and move on. The disagreement is useful because they can explain what they hear without turning it into a conflict about their friendship. Isha's and Tara's friendship-only boundaries remain unchanged; no romance route is implied.
-
----
 
 ## Integration status
 
