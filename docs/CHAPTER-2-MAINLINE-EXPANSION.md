@@ -630,13 +630,15 @@ The model remains Kabir's. Kiran has not become its co-owner, and Candy has not 
 **Cast:** Kiran; Devika's written wording note may be present, but Devika is not physically in the scene.  
 **Mainline role:** Apply the boundary between noticing a concern and taking responsibility for it to one concrete report. This is not a second introductory lecture about maintenance.
 
-Kiran has a photograph open on his phone. It shows one paving stone near the edge of the square. The angle is close enough to show that the surface is uneven, but it does not show what lies beneath it.
+Kiran has returned from a site visit. His work bag is beside the chair, and a rolled drawing is tucked under one arm. He has changed out of his outdoor shoes but has not yet put his phone away. A photograph is open on the screen.
+
+It shows one paving stone near the edge of the square. The angle is close enough to show that the surface is uneven, but it does not show what lies beneath it.
 
 **KIRAN:** Someone sent this because the stone looks loose. That's useful. It tells me where they noticed something. It doesn't tell me what caused it.
 
 He turns the phone towards me, then puts it down.
 
-**KIRAN:** If I say, “I'll have a look,” someone may repeat that as, “Kiran checked it.” Those are not the same thing.
+**KIRAN:** If I say, "I'll have a look," someone may repeat that as, "Kiran checked it." Those are not the same thing.
 
 He is not irritated with the person who sent the photograph. They noticed something and passed it on. The difficulty begins when a casual offer becomes a promise that nobody actually made.
 
@@ -644,33 +646,69 @@ I ask whether he can tell from the image if the stone is dangerous.
 
 **KIRAN:** No. I can say it looks uneven in this photograph. I cannot certify that it is safe or unsafe from this angle.
 
-He explains that a useful report should give the location, what was observed and when it happened. The person responsible for the property or a qualified professional can decide what inspection is needed. Residents should not keep stepping on the stone to test it, and nobody should attempt an improvised repair.
+He enlarges the image, then returns it to its original size. The close view reveals the edge of the stone, but it removes the surrounding paving from sight. He says that is one reason a photograph can be useful and incomplete at the same time. It records what the camera saw, not everything that matters.
 
-A message arrives on his phone. Kiran checks it, then says he needs to finish a work note before dinner. He is willing to help the residents describe what they saw, but he will not let his professional role become an unspoken maintenance arrangement.
+He explains that a useful report should give the location, what was observed and when it happened. A photograph can help, but it cannot replace an inspection. The person responsible for the property or a qualified professional can decide what assessment is needed. Residents should not keep stepping on the stone to test it, and nobody should attempt an improvised repair.
 
-**CHOICE**
+I ask whether the person who sent the photograph should have done anything else.
 
-- **Ask what information should accompany the report.**  
-  Kiran says the exact location, a clear description and the time it was noticed are enough to begin. A photograph can help, but the person receiving the report decides what else is needed.
+**KIRAN:** No. They noticed something and reported it. That's enough for their part. We shouldn't turn a person who spotted a problem into the person responsible for solving it.
+
+He says this happens in his work too. Someone points out a crack, a damp patch or a door that no longer closes properly. Sometimes the cause is simple. Sometimes the visible symptom is not where the actual problem begins. He cannot tell someone to ignore it, but he also cannot announce a diagnosis before he has the right information.
+
+**KIRAN:** The difficult part is that people want a clear answer immediately. "Is it safe?" "Will it be fixed?" I understand why they ask. But a confident guess can cause more trouble than saying what we don't know.
+
+A message arrives on his phone. Kiran checks it, then puts the device face down. He needs to finish a work note before dinner. He is willing to help the residents describe what they saw, but he will not let his professional role become an unspoken maintenance arrangement.
+
+I ask whether he could simply go to the square and look at the stone himself.
+
+He considers the question rather than dismissing it.
+
+**KIRAN:** I could look at it as a neighbour. I could tell you whether I can see an obvious problem. But if I do that, I need to be clear about what I have and haven't done. A quick look isn't a professional inspection, and it doesn't transfer responsibility to me.
+
+He says he does not want to make himself unavailable to the people around him. He also does not want them relying on an assurance he never intended to give. Those two things can exist together: he can be helpful and still set a boundary.
+
+**CHOICE — What should happen with the report?**
+
+- **Ask what information should accompany it.**  
+  **CANDY:** What would make the report useful without asking the person to investigate it?  
+  **KIRAN:** The exact location, a clear description and the time it was noticed are enough to begin. A photograph can help. The person receiving the report decides what else is needed.  
+  He adds a short note beneath the image: the paving stone is uneven near the edge of the square; noticed this afternoon. He does not add a cause or a safety judgement.
 
 - **Suggest asking Kiran to confirm whether the stone is safe.**  
-  He declines to give that assurance from a photograph or a quick look. He can explain what is visible, but a safety assessment needs the proper inspection.
+  **CANDY:** People might feel better if someone who understands this work tells them whether it is safe.  
+  Kiran says he understands the wish for reassurance, but he declines to give that assurance from a photograph or a quick look. He can explain what is visible, but a safety assessment needs the proper inspection.  
+  **KIRAN:** I would rather disappoint someone with an honest limit than reassure them with something I haven't checked.  
+  He leaves the status as a reported concern.
 
 - **Say the residents should keep people away from the spot until it is checked.**  
-  Kiran agrees that nobody should be encouraged to step on a surface that appears loose. He adds that the warning should be limited to the specific spot; the whole path should not be described as unsafe without evidence.
+  Kiran agrees that nobody should be encouraged to step on a surface that appears loose. He adds that the warning should be limited to the specific spot; the whole path should not be described as unsafe without evidence.  
+  He suggests a simple temporary note if the person responsible for the area considers it appropriate. He does not create a barrier or claim that the route has been closed.
 
 - **Say the report should be sent without naming anyone as responsible for following it through.**  
-  Kiran agrees. The report needs a destination, but the person who noticed the problem does not automatically become its manager.
+  Kiran agrees. The report needs a destination, but the person who noticed the problem does not automatically become its manager.  
+  **KIRAN:** A concern needs a next step. It doesn't need an accidental volunteer.  
+  He keeps the note factual and leaves the follow-up to the proper person.
 
-He saves the photograph with the short description attached. He does not mark it “inspected” or “repaired.” The status remains what it is: a concern has been reported and needs the appropriate follow-up.
+He saves the photograph with the short description attached. He does not mark it "inspected" or "repaired." The status remains what it is: a concern has been reported and needs the appropriate follow-up.
 
 **KIRAN:** That's the honest version. We know where the concern is. We don't know the cause yet.
 
-If Candy asks whether this means Kiran will never help, he says he can offer practical information when he has it. What he will not do is let a neighbour mistake a friendly conversation for professional approval.
+I ask whether this means he will never help with something in the neighbourhood.
+
+**KIRAN:** I can offer practical information when I have it. I can tell someone what I noticed. I can help them understand what kind of person or process might be needed. What I won't do is let a neighbour mistake a friendly conversation for professional approval.
+
+He rolls the drawing from his site visit more tightly and puts it back in his bag. The workday is still in his head, but he is beginning to leave it there.
+
+**KIRAN:** There is a difference between being willing to help and agreeing to be responsible for the result. People should be able to offer the first without accidentally promising the second.
+
+He asks whether I have had dinner. I say not yet. He tells me Deepa usually keeps something aside if he is late, but he will check before assuming. He has not turned the whole evening into a discussion about the square. The report is one small part of a day that continues around it.
 
 If Kiran is absent, the scene uses the report and its wording as a self-contained example. It must not claim Candy spoke with him, that he inspected the stone, or that any repair has been scheduled.
 
 The photograph remains on the phone. The concern has a next step, but nobody has promised work they are not authorised or prepared to do.
+
+**Continuity and consequence:** Keep the report status factual and unresolved until a later scene or system confirms a real inspection. The selected response may affect how Candy describes the concern later, but it cannot set a repair-complete flag, create a volunteer duty or imply that Kiran has accepted responsibility.
 
 
 ## C2-22 — A notice for someone arriving late
