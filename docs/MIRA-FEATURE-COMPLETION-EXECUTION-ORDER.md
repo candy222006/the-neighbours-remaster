@@ -543,3 +543,11 @@ Direct patch review of #211 shows it is a useful starting hook, but not a comple
 
 Decision: retain #211 as a partial prototype/reference, do not count it as Phase 3 exit evidence, and do not blindly merge its stale shared-shell diff. No merge or manual/device test performed; Avi remains the merge decision-maker.
 
+
+### Phase 0 audit addendum — 27 Dec 2026, parked Android branch CI refresh
+
+- PR #254 exact head f9f3f6ee870c9bb31dd9389416a36d228abffacc now has completed Verify run #52125623358 with every build step successful (dependency install, story/relationship validation, type-check and production build).
+- PR #255 exact head 75249c4fce2f2bafbe2529277dacbf1bbf68c844 now has completed Verify run #52125682828 with every build step successful.
+- PR #247 exact head cb9b077f06036edb41b35cef9d23249c913b6b5c has no pull_request workflow run because it targets #246, not main. Keep it stacked and parked for Phase 10; do not retarget merely to trigger CI.
+- These are isolated branch checks only. They do not change the agreed feature-first order or establish combined integration / Android-device acceptance.
+
