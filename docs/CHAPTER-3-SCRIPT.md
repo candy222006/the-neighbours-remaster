@@ -521,32 +521,93 @@ Tara saves the recording with a clear label. She says the group can decide wheth
 The two siblings pack away the equipment. Their conversation moves on to something ordinary. The rehearsal has improved because they found the actual point of friction, not because they turned it into a test of who cared more. The rehearsal moves forward through a specific adjustment, not a friendship conflict.
 
 ## C3-14 — The answer arrives
+
 **Window:** Week Four, main story anchor.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
-**Thread:** Publication decision and final sequence.
+**Thread:** Publication decision and first complete sequence. This scene includes the main convergence beat C3-X08 and the reader's question from C3-M01; neither is a separate encounter.
 
-The publication replies. It is willing to use a smaller selection with Meera's captions, but wants the images to be arranged around a clearer theme. It will not use the photograph of the person under the awning unless Meera obtains explicit permission. Meera has not obtained permission, so that image is excluded from the public selection.
+The publication replies. It is willing to use a smaller selection with Meera's captions, but wants the images arranged around a clearer theme. It also asks whether she can make the town feel more recognisable and include a stronger opening image. The offer is still modest, but it is paid, and the deadline is now close enough that she has to decide what she is actually sending.
 
-Meera has made two sequences. One is more immediately attractive: bright market colour, a familiar landmark and a sunny walking path. The other is less obvious: shutters being opened after rain, a vendor arranging flowers, water being swept away from a threshold, a quiet bus shelter and the reflection image.
+The publication will not use the photograph of the person under the awning unless Meera obtains explicit permission. She has not obtained permission, so that image is excluded from the public selection. She does not argue with the condition. She has already decided that a person's face is not hers to use simply because the photograph is good.
 
-A reader who has not been present for the walks asks why one of the quieter photographs appears near the end. Meera says it gives the sequence a pause. The town is not only movement, rain and people going somewhere; sometimes the important thing is what remains after everyone has passed.
+Meera has two possible openings printed beside each other. One is the market after rain: bright flowers, movement, colour and a familiar landmark. The other is a quiet bus shelter with a person-shaped gap on the bench. The person is not visible, but the empty space gives the frame its shape.
 
-She considers adding a long explanation, then decides that one clear sentence is enough. The caption should give the reader a place to begin, not tell them what to feel.
+**MEERA:** The market picture is easier to understand. You look at it and know where you are.
+
+**CANDY:** And the shelter?
+
+**MEERA:** It makes you wonder who was there a moment ago. Or who is coming. It doesn't explain itself straight away.
+
+She says the publication's request is reasonable. A reader needs a way into the sequence. She just does not want the opening to make a louder promise than the rest of the work can keep.
+
+**MEERA:** I don't want to make the town look like it is waiting for somebody to arrive and admire it.
+
+She lays out two possible sequences. One is more immediately attractive: bright market colour, a familiar landmark and a sunny walking path. The other is less obvious: shutters being opened after rain, a vendor arranging flowers, water being swept away from a threshold, the quiet bus shelter and the reflection image.
+
+A reader who has not been present for the walks has looked at the second sequence. Their feedback is brief. They understand the movement through the town, but ask why one of the quieter photographs appears near the end when it seems calmer than the images around it.
+
+Meera reads the question again.
+
+**MEERA:** I put it there because it changes the pace. I wanted the viewer to stop before the last frame.
+
+She says the reader's question is useful, but she does not want to explain every photograph until nothing is left for the viewer to notice. She is deciding whether the sequence needs a clearer transition or whether the quiet image should move.
+
+**CHOICE — What should the opening do?**
+
+- **Say the market photograph makes the town feel open and immediately recognisable.**  
+  **CANDY:** It gives someone a place to begin. They can understand the setting before the quieter pictures arrive.  
+  **MEERA:** That's true. It could be the first image without becoming the whole story.  
+  She places the market frame second rather than first. It will still give the reader a recognisable place, but it will not define the entire essay before the quieter work begins.
+
+- **Say the bus shelter makes you curious about what happened before.**  
+  **CANDY:** It feels like something has just happened, or is about to. I want to look at the next picture.  
+  **MEERA:** That's why I keep it. It asks a question without promising an answer.  
+  She keeps the shelter as the opening frame. The market image follows it, so the reader moves from a quiet pause into the busier part of town.
+
+- **Ask whether she can send both openings and let the editor respond.**  
+  **CANDY:** They asked for a stronger opening. Maybe they can say which one helps the reader enter the sequence.  
+  **MEERA:** I can ask. But I don't want to avoid making my own decision by giving someone else two versions and hoping they choose for me.  
+  She keeps both on the table for another minute, then chooses the shelter. She can explain why the quieter opening is intentional.
+
+Meera turns to the reader's question about the quiet image near the end. She considers adding a long explanation, then decides that one clear sentence is enough. The caption should give the reader a place to begin, not tell them what to feel.
 
 **MEERA:** I thought the second one would be harder to explain. But it feels more like the month I've actually been photographing.
 
-She has decided to offer the second sequence, with a short introduction that makes the subject clear. The publication may still decline it. She is comfortable with that risk.
+She writes a single sentence about the transition. It does not claim that the photograph proves anything about the people who use the town. It simply gives the reader a way to notice the pause.
 
-**CHOICE**
-- Tell her the sequence feels honest.  
-  **MEERA:** That's what I wanted to hear. Not that it will sell.
-- Ask whether the introduction makes the idea clear enough.  
-  **MEERA:** I think so. I'll let someone else read it once before I send it.
-- Tell her the brighter sequence might reach more people.  
-  **MEERA:** It might. I can keep those photographs for another use. They don't have to carry this essay.
+**CHOICE — How much should the captions explain?**
 
-Meera sends the selection. The result is not shown immediately.
+- **Say the sequence feels connected without explaining every frame.**  
+  **CANDY:** The pictures already feel like they belong together. The captions can help, but they don't need to do all the looking.  
+  **MEERA:** Good. That's what I hoped. I don't want to write a paragraph beside every photograph defending why I noticed it.
+
+- **Ask whether the introduction makes the idea clear enough.**  
+  **CANDY:** Someone who wasn't there should still understand what the sequence is trying to show.  
+  **MEERA:** I think so. I'll let someone else read it once before I send it.  
+  She keeps the short introduction and asks the reader to check whether the first page gives enough context without explaining the whole essay.
+
+- **Say the brighter sequence might reach more people.**  
+  **CANDY:** The market pictures are easier to recognise. Maybe they would bring more people into the work.  
+  **MEERA:** They might. I can keep those photographs for another use. They don't have to carry this essay.  
+  She keeps the market image in the sequence but does not let it dictate the rest of the order.
+
+Meera looks at the full wall again. The sequence moves from the bus shelter to the market, from the market to a row of shutters, from the shutters to the green path, then back to a familiar street after rain. The final image is not the most beautiful one. It is a shop floor with a thin line of late sunlight and the shadow of someone just outside the frame.
+
+**CANDY:** It feels like the town is still going after the photographs stop.
+
+Meera looks at the final print again.
+
+**MEERA:** Good. I don't want the last image to pretend the day is over.
+
+She writes the sequence number on the back. It is the first version she is willing to send.
+
+Meera sends the selection with a short introduction and the corrected captions. She is comfortable with the risk that the publication may still decline it. The result is not shown immediately; proofing and the layout decision follow in C3-18.
+
+The convergence scene does not make Candy the reason the work succeeds. Meera has made the edit through her own observation, judgement, conversations and compromises. Candy has been present for part of that process. He has not been its author.
+
+**Continuity and outcome:** The identifiable awning portrait remains excluded unless explicit consent is later established. The bus-shelter frame is the chosen opening in the default path; the market frame remains in the sequence. The reader's quiet-image question is answered with a concise caption, not an explanatory essay. Meera owns the final order and may change it during proofing.
+
 
 ## C3-17 — The plan leaves the table
 **Window:** Week Four, before the final weekend.  
