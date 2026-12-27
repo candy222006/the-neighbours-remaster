@@ -1,3 +1,12 @@
+## Current handoff override — 27 December 2026 (Chapter One prologue screenplay draft)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative work:** Added a structural prologue (P01–P04) to `docs/CHAPTER-1-SCRIPT.md`, immediately before the existing Monday arrival section. It frames the longer stay as a choice Candy makes after an invitation from his grandparents, with immediate-family support and no crisis/escape premise. It defines meaningful motivation choices and gives the arrival/first-grandparent exchanges clearer dramatic jobs.
+- **Audit:** `docs/PROLOGUE-INTRO-AUDIT.md` now records that this first structural screenplay draft exists.
+- **Dialogue polish:** Deliberately deferred until the chapter stories are consolidated, as requested. The new prologue is not runtime-playable; no runtime scene keys, flags, messages, schedules, save data or assets changed.
+- **Next:** Continue campaign consolidation, treating the prologue as the opening foundation. Reconcile character knowledge and chronology across Chapters One–Seven; then perform the unified dialogue voice pass and only later implement the opening.
+- **Verification:** The branch has advanced since the last verified exact-head CI run. Check exact-head Actions before claiming a pass. No playthrough, Android-device test or playtime result is claimed.
+
 ## Current handoff override — 27 December 2026 (prologue and opening audit)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
