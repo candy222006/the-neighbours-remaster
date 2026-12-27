@@ -46,3 +46,15 @@ test('save restoration retains valid home state and current-day action limits be
   assert.match(restore, /retainNeighbourHomeCriticalFlags\(rawFlags, rawFlags\.slice\(0, 500\), restoredWorld\.dayIndex\)/);
   assert.match(restore, /invited: state\.flags\.includes\('home-invited:'/);
 });
+
+
+test('restoring a valid active visit raises its household high-water counter', () => {
+  const restoreStart = main.indexOf('function restoreSave(raw: string): boolean');
+  const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
+  const restore = main.slice(restoreStart, restoreEnd);
+  const activeVisitAssignment = restore.indexOf('activeNeighbourVisit = savedVisit && activeHomeLocation === restoredWorld.locationId ? savedVisit : null;');
+  const counterReconciliation = restore.indexOf('state.neighbourHomeVisitNumbers[activeNeighbourVisit.homeId] = Math.max(');
+  assert.ok(activeVisitAssignment >= 0);
+  assert.ok(counterReconciliation > activeVisitAssignment, 'the counter must be reconciled only after the saved visit passes validation and location checks');
+  assert.match(restore.slice(counterReconciliation), /state\.neighbourHomeVisitNumbers\[activeNeighbourVisit\.homeId\],[\s\S]{0,120}activeNeighbourVisit\.visitNumber/);
+});
