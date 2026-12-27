@@ -2301,6 +2301,10 @@ function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtL
     return;
   }
   const visitNumber = getNextNeighbourHomeVisitNumber(state.flags, home.homeId, state.neighbourHomeVisitNumbers[home.homeId]);
+  if (visitNumber === null) {
+    toast('This household’s visit history has reached its safe limit.');
+    return;
+  }
   const invited = state.flags.includes('home-invited:' + home.homeId);
   const result = beginNeighbourHomeVisit(home.homeId, state.world.dayIndex, { invited, familyAccess: false }, visitNumber - 1);
   if (!result.ok) {
