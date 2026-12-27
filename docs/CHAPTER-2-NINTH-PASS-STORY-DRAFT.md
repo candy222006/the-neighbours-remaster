@@ -208,3 +208,8 @@ They leave the seat where it is for now. The conversation ends with a small unre
 - Deepa supports Kabir without taking ownership of his model.
 - The grandparents' movable seat is an ordinary household detail, not a new system or permanent canon change.
 - Exact windows, schedule gates, scene priority and dialogue reuse must be checked in the later consolidated pass.
+
+
+## Editorial disposition — 28 December 2026
+
+Reviewed the resident-to-resident candidates against the consolidated Chapter Two master script. C2-N01 duplicates the Ananya/Devika wording progression; C2-N02's Meera/Isha page comparison is not yet schedule-grounded; C2-N03 is a useful but optional Kiran/Rohan path encounter whose presence window is unverified; C2-N04 is a Week Three follow-up to Kabir's model and belongs after the existing C2-20 beat; C2-N05 is a small grandparents' household preference, not a new mainline consequence. Keep all five as optional source material for now. Do not promote them into the Chapter Two normal route or inflate the 5–6-hour target with them. The existing mainline arcs already preserve the distinct decisions in the master script.
