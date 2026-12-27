@@ -28,7 +28,7 @@ C2-02, C2-03, C2-04, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10, C2-11 and C2-13 r
 
 C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36–C2-37 and C2-42–C2-56 are the current additional mainline progression draft. These scenes are not runtime-implemented. Their date windows below are intended production anchors, not proof that a player can currently encounter them.
 
-C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It is not an additional mandatory stop.
+C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
 ## 2. Intended main-story sequence
 
@@ -158,3 +158,8 @@ The Candy-only observation scenes C2-23, C2-24, C2-25, C2-29 and C2-36 do not re
 
 - **C2-04:** Wednesday 17 June evening is the preferred optional window. The other advertised evenings collide with mainline story visits: C2-56 at Ravi Stores on Tuesday 16 June and C2-48 with Tara on Friday 19 June. The optional plant scene must not displace either mainline encounter.
 - **C2-13:** optional callbacks may not take the Saturday 27 June evening slot from C2-37 or the Sunday 28 June evening slot from C2-32. If no separate free period is available, the callback is simply missed. No character should be pulled away from a mainline scene to deliver optional exposition.
+
+
+## 9. Duplicate-beat correction — Kabir's model
+
+C2-20 remains the mainline scene in which Kabir tests the road bend with Kiran's questions. C2-41 is now a genuinely later, optional step: the road already works well enough for the bus to pass, and Kabir is deciding where the bus stop and waiting path should go. If C2-20 was missed, C2-41 provides a brief explanation of the current model state without replaying the earlier road-width problem. The optional route therefore adds a distinct child-led decision instead of repeating the same scene.
