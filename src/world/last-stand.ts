@@ -31,7 +31,7 @@ export function createBattleState(seed = 42): BattleState {
 }
 export function battleAliveCount(state:BattleState):number{return (state.player.alive?1:0)+state.bots.filter(bot=>bot.alive).length;}
 export type BattleRadarContact = { kind:'player'|'opponent'|'loot'; x:number; y:number; lootKind?:BattleLoot['kind'] };
-export type BattleRadar = { contacts:BattleRadarContact[]; zone:{x:number;y:number;radius:number} };
+export type BattleRadar = { contacts:BattleRadarContact[]; zone:{x:number;y:number;radiusX:number;radiusY:number} };
 /** Compact full-arena tactical data; coordinates are normalized to the arena bounds. */
 export function getBattleRadar(state:BattleState):BattleRadar{
   const point=(x:number,y:number)=>({x:clamp(x/WORLD_W,0,1),y:clamp(y/WORLD_H,0,1)});
@@ -40,7 +40,7 @@ export function getBattleRadar(state:BattleState):BattleRadar{
   for(const bot of state.bots){if(!bot.alive)continue;const p=point(bot.x,bot.y);contacts.push({kind:'opponent',...p});}
   for(const item of state.loot){const p=point(item.x,item.y);contacts.push({kind:'loot',...p,lootKind:item.kind});}
   const zone=point(state.zoneX,state.zoneY);
-  return {contacts,zone:{...zone,radius:state.zoneRadius/Math.max(WORLD_W,WORLD_H)}};
+  return {contacts,zone:{...zone,radiusX:state.zoneRadius/WORLD_W,radiusY:state.zoneRadius/WORLD_H}};
 }
 
 export function reloadBattleWeapon(state:BattleState):BattleState{

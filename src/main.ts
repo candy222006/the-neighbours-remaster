@@ -991,7 +991,7 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
     ctx.fillStyle='#d9c79b';ctx.font='bold 9px system-ui';ctx.textAlign='left';ctx.fillText('TACTICAL RADAR',rx+pad,ry+13);
     const mx=rx+pad,my=ry+22,mw=rw-pad*2,mh=rh-31;
     ctx.strokeStyle='#a7b99455';ctx.lineWidth=1;ctx.strokeRect(mx,my,mw,mh);
-    ctx.strokeStyle='#c9d7a8';ctx.setLineDash([4,3]);ctx.beginPath();ctx.ellipse(mx+radar.zone.x*mw,my+radar.zone.y*mh,radar.zone.radius*mw,radar.zone.radius*mh,0,0,Math.PI*2);ctx.stroke();ctx.setLineDash([]);
+    ctx.strokeStyle='#c9d7a8';ctx.setLineDash([4,3]);ctx.beginPath();ctx.ellipse(mx+radar.zone.x*mw,my+radar.zone.y*mh,radar.zone.radiusX*mw,radar.zone.radiusY*mh,0,0,Math.PI*2);ctx.stroke();ctx.setLineDash([]);
     for(const contact of radar.contacts){
       ctx.beginPath();ctx.arc(mx+contact.x*mw,my+contact.y*mh,contact.kind==='player'?4:contact.kind==='opponent'?2.8:2,0,Math.PI*2);
       ctx.fillStyle=contact.kind==='player'?'#fff0ad':contact.kind==='opponent'?'#ed8c79':contact.lootKind==='medkit'?'#d8e8dc':contact.lootKind==='rifle'?'#d8b16c':contact.lootKind==='armour'?'#6eb3b2':'#e5d18c';ctx.fill();
