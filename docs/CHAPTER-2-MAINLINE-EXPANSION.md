@@ -197,6 +197,24 @@ I ask whether he misses the older version of the neighbourhood.
 **AJJA:** "Some things. Not all things. If I spend the whole day comparing today with twenty years ago, I won't notice what is good about today."
 
 He opens the gate and asks whether I want to walk with him again another morning. It is an invitation, not a scheduled obligation.
+
+Ajja says he has noticed that I sometimes wait for him to choose the route before I start walking. I say I am still learning which turn leads where.
+
+**AJJA:** "You can choose too. I don't have to be the one who knows every road."
+
+He says that when I was younger, he used to choose the route because I was visiting for a short time and he wanted to show me places. Now I am staying longer. He does not want every walk to become a guided tour.
+
+I ask whether he minds if I go out without him.
+
+**AJJA:** "Why would I mind? I have my own day. You should have yours."
+
+He explains that the house can be a shared place without everyone following the same routine. He and Ajji sometimes walk together, sometimes separately. One may want to sit outside while the other finishes something indoors. It is not distance; it is ordinary life.
+
+I say I am used to visiting rather than living here.
+
+Ajja nods. "Then you'll learn the difference slowly. You don't have to make every day a visit."
+
+The thought stays with me as we return. The path is part of the neighbourhood, but the walk is also part of the household's everyday rhythm. I can join it without making it an obligation for either of us.
 ---
 
 ## C2-16 — The route people take
@@ -293,6 +311,20 @@ The regular asks whether I have found my own route through the neighbourhood yet
 He says that is how most people learn: by trying a route, noticing what feels awkward, and remembering a small detail for next time. Nobody has to become an expert in the town to live in it.
 
 The conversation ends when another customer asks for tea. The regular returns to the newspaper or his next trip, and I leave with the sense that a useful route is partly made by the people who use it and partly by the information that helps them understand it.
+
+The regular says there is a difference between recognising a face and knowing a person. A familiar customer may come every morning and still prefer to read the paper without talking.
+
+If Shankar is present, he remembers passengers who always used the same stop but did not necessarily want conversation. If Basavaraj is present, he says some customers tell him their whole day and others only give the destination. Both kinds of interaction are normal.
+
+**REGULAR:** "A place becomes familiar when you can be there in your own way."
+
+I ask whether the tea stall is like that for him.
+
+Shankar says it is part of his morning, not the centre of his life. Basavaraj says it is a useful pause between trips. Neither treats the stall as a place where everyone must become friends.
+
+The conversation gives me another way to think about the square. A shared place does not have to create conversation. It can simply make it possible for different people to be nearby without demanding anything from one another.
+
+The regular returns to the newspaper or the road. I finish my tea and leave without needing to say more.
 ---
 
 ## C2-17 — A photograph can wait
@@ -396,6 +428,22 @@ She wants to make work that notices the town without asking everyone in it to pe
 - **A feeling rather than a conclusion.** Meera smiles. "That's the answer I expected from someone who doesn't have to submit the photographs." A feeling can be valid as long as the caption does not disguise it as evidence.
 
 She does not ask me to approve the sequence. She has a better question for herself now: what can the images honestly show, and what must remain outside the frame?
+
+Meera asks whether I want to see a small contact sheet she made from the square and the green path. She turns the phone towards me. The images are details rather than portraits: a strip of wet paving, the edge of the bench, the noticeboard seen from two approaches, the shadow of the tree crossing the path.
+
+**MEERA:** "I took these on different days. If I put them in a row, they start looking like one afternoon. They weren't."
+
+She says the order can create a false continuity. A viewer might assume the bench was in the same position or the same people were present. She wants the sequence to show that the place changes, not pretend that she captured one complete moment.
+
+I ask whether she plans to include dates.
+
+**MEERA:** "At least the time and the weather. Otherwise the pictures start telling a cleaner story than the place."
+
+She asks me which image I would put first. I can choose the one that shows the entrance, the one that shows the shade, or the one that shows the path after rain. She listens to the reason rather than treating the selection as a vote.
+
+**MEERA:** "That's useful. The first image teaches the viewer what to look for. It doesn't have to be the prettiest one."
+
+She saves the contact sheet without choosing a final order. The photographs are becoming a sequence, but the sequence still needs to be honest about time and context.
 ---
 
 ## C2-18 — A sentence that sounds like an order
@@ -515,6 +563,29 @@ The residents do not need a document full of legal terms. They need to know whic
 - **As short as possible.** She says brevity is useful only until it starts hiding the meaning.
 
 She sets the revised page aside. The wording is not final, but the distinction is now clear enough for the residents to discuss without confusing an invitation with an assignment.
+
+Devika says that she sometimes has to explain to clients that a clear boundary is not a personal rejection. It is a way of making sure she can do the work properly.
+
+**DEVIKA:** "If I say yes to something I cannot actually take on, I haven't helped anyone. I've only delayed the problem."
+
+I ask whether people usually understand that.
+
+She says some do immediately. Others need to hear the limit more than once. She has learned not to fill the silence after saying no with a long apology. The more she explains, the more people may assume the boundary is open to negotiation.
+
+I ask whether the residents might think she is being difficult if she refuses to manage the square's agreement.
+
+**DEVIKA:** "They may. But if I accept a role I don't have time to perform, they will have a much better reason to be disappointed later."
+
+She says she is happy to help make the wording clear and point out where a decision has not been made. She is not willing to become the person who checks the notice, answers every message and reminds households about tasks.
+
+**CHOICE — How should Candy respond?**
+
+- **Say that a clear limit is more useful than a promise she cannot keep.** She appreciates the distinction.
+- **Ask whether she would reconsider if the residents shared the work.** She says that is a different proposal, but nobody has made it yet.
+- **Say that some people may still misunderstand.** She agrees; clarity cannot control every reaction.
+- **Leave the subject there.** She accepts the change of topic without treating it as avoidance.
+
+Devika returns to her own evening. She has helped with the wording without accepting responsibility for the arrangement.
 ---
 
 
