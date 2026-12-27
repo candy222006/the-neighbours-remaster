@@ -1676,7 +1676,7 @@ I ask what happened to the game night.
 
 He puts the phone down and leans back.
 
-If Candy saw C2-58, Rohan gives a brief update on the invitation draft: he either sent the shorter version, asked a friend to choose one part, removed the schedule, or left the message unsent. The choice does not create a new group event or require attendance. If Candy missed that scene, Rohan simply describes the earlier group night as below.
+If Candy saw C2-58, use exactly one matching callback: `r2-invite-one-game` means he sent the short invitation with one game; `r2-invite-delegate` means he asked a friend to choose the second game; `r2-invite-open-time` means he removed the schedule and left the end open; `r2-invite-unsent` means he left the message unsent. Keep the update brief and do not imply that the group has already met again. If Candy missed C2-58, omit the callback and let Rohan describe the earlier group night as below.
 
 **ROHAN:** I had a list of games, a time for each one, a backup in case somebody didn't like the first one. I even thought about snacks. Then two people arrived late, one person wanted to leave early, and I started trying to rearrange everything while we were supposed to be playing.
 
@@ -3632,19 +3632,19 @@ He looks at the screen again. The draft is not wrong; it is simply trying to ans
 
 - **Keep one game and leave the rest for later.**  
   **CANDY:** Tell them what you want to play first. If somebody wants something else, you can decide when they get there.  
-  Rohan removes the backup list. He keeps one game he actually wants to play and adds that people can bring another suggestion if they feel like it. The invitation becomes shorter without pretending everyone will want the same thing.
+  Rohan removes the backup list. He keeps one game he actually wants to play and adds that people can bring another suggestion if they feel like it. The invitation becomes shorter without pretending everyone will want the same thing. Preserve `r2-invite-one-game` for the later callback.
 
 - **Ask one friend to choose the second game.**  
   **CANDY:** You don't have to be the person who picks every round. Ask someone else what they want to play.  
-  Rohan considers it, then adds a line asking one of the regulars to bring a choice. He says he likes having something to look forward to, but he does not need to control every part of the evening.
+  Rohan considers it, then adds a line asking one of the regulars to bring a choice. He says he likes having something to look forward to, but he does not need to control every part of the evening. Preserve `r2-invite-delegate` for the later callback.
 
 - **Remove the start-to-finish schedule.**  
   **CANDY:** Give them a time to arrive. Don't decide when every round has to end.  
-  Rohan deletes the round timings and keeps a simple start time. He leaves the end open. If someone needs to leave early, they can; if the group wants to keep playing, they can decide then.
+  Rohan deletes the round timings and keeps a simple start time. He leaves the end open. If someone needs to leave early, they can; if the group wants to keep playing, they can decide then. Preserve `r2-invite-open-time` for the later callback.
 
 - **Leave the draft unsent tonight.**  
   **CANDY:** You can wait until you actually feel like inviting people. It doesn't have to happen because you wrote the message.  
-  Rohan locks the phone and puts it beside the controller. He says he still wants to see the group, but he does not want to turn the invitation into another thing he has to finish before he can relax.
+  Rohan locks the phone and puts it beside the controller. He says he still wants to see the group, but he does not want to turn the invitation into another thing he has to finish before he can relax. Preserve `r2-invite-unsent` for the later callback.
 
 Whichever approach he chooses, Rohan reads the message once more. He does not add a second explanation. If he sends it, the replies can arrive when people have time. If he leaves it unsent, the evening remains his and he can decide another day.
 
@@ -3674,7 +3674,7 @@ Before Candy leaves, Rohan checks the draft one last time. He has either sent a 
 
 He says it more to himself than to me. Then he puts the phone away and asks whether Candy wants to come by again sometime. The question is open; there is no date attached.
 
-**Continuity:** This is the earlier invitation decision. C2-26 is the later follow-up, where Rohan plays with Candy without turning the visit into a hosted event. If C2-58 was seen, C2-26 may reflect the chosen invitation approach; if it was missed, C2-26 stands alone. No weekly game-night schedule, attendance obligation or group-management duty is created.
+**Continuity:** This is the earlier invitation decision. C2-26 is the later follow-up, where Rohan plays with Candy without turning the visit into a hosted event. If C2-58 was seen, C2-26 may reflect the chosen invitation approach; if it was missed, C2-26 stands alone. No weekly game-night schedule, attendance obligation or group-management duty is created. The four invitation outcomes are mutually exclusive narrative memories: `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time` or `r2-invite-unsent`.
 
 ## 4. Continuity and outcome ledger
 
