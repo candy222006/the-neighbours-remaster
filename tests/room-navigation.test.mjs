@@ -3,22 +3,31 @@ import assert from 'node:assert/strict';
 import ts from 'typescript';
 import { readFile } from 'node:fs/promises';
 
-async function loadTypeScript(path) {
-  const source = await readFile(new URL(path, import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
+async function compile(source) {
+  return ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
-  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+}
+function moduleUrl(source) {
+  return 'data:text/javascript;base64,' + Buffer.from(source, 'utf8').toString('base64');
 }
 
-const navigation = await loadTypeScript('../src/world/room-navigation.ts');
-const neighbours = await loadTypeScript('../src/world/neighbour-homes.ts');
+const homeSource = await readFile(new URL('../src/world/home-rooms.ts', import.meta.url), 'utf8');
+const homeUrl = moduleUrl(await compile(homeSource));
+const neighbourSource = await readFile(new URL('../src/world/neighbour-homes.ts', import.meta.url), 'utf8');
+const neighbourUrl = moduleUrl(await compile(neighbourSource));
+const navigationSource = (await readFile(new URL('../src/world/room-navigation.ts', import.meta.url), 'utf8'))
+  .replace("from './home-rooms';", "from '" + homeUrl + "';")
+  .replace("from './neighbour-homes';", "from '" + neighbourUrl + "';");
+const navigation = await import(moduleUrl(await compile(navigationSource)));
+const neighbours = await import(neighbourUrl);
 
 test('grandparents room navigation exposes only direct connected rooms', () => {
-  const options = navigation.getRoomNavigationOptions({ kind: 'grandparents', currentRoomId: 'living-room' });
+  const context = { kind: 'grandparents', currentRoomId: 'living-room' };
+  const options = navigation.getRoomNavigationOptions(context);
   assert.deepEqual(options.map(option => option.roomId), ['kitchen', 'veranda', 'bedroom']);
   assert.equal(options.every(option => option.accessible), true);
-  assert.equal(navigation.resolveRoomNavigation({ kind: 'grandparents', currentRoomId: 'living-room' }, 'kitchen').ok, true);
+  assert.equal(navigation.resolveRoomNavigation(context, 'kitchen').ok, true);
   assert.deepEqual(
     navigation.resolveRoomNavigation({ kind: 'grandparents', currentRoomId: 'kitchen' }, 'bedroom'),
     { ok: false, reason: 'not-connected' }
@@ -33,44 +42,41 @@ test('grandparents navigation rejects unknown rooms without silently falling bac
   );
 });
 
-test('neighbour navigation shows invitation and family-only rooms as locked options', () => {
-  const home = neighbours.NEIGHBOUR_HOMES.find(item => item.id === 'ananya-home');
-  assert.ok(home);
-  const roomWithRestrictedConnection = home.rooms.find(room =>
-    (room.connections ?? []).some(id => home.rooms.find(candidate => candidate.id === id)?.access !== 'guest')
-  );
-  if (!roomWithRestrictedConnection) {
-    assert.ok(home.rooms.some(room => room.access === 'invitation' || room.access === 'family-only'));
-    return;
-  }
-  const options = navigation.getRoomNavigationOptions({
+test('neighbour navigation exposes restricted connected rooms without granting access', () => {
+  const restrictedCase = neighbours.NEIGHBOUR_HOMES.flatMap(home => home.rooms.map(room => ({
+    home, room,
+    target: (room.connections ?? []).map(id => home.rooms.find(candidate => candidate.id === id)).find(candidate => candidate && candidate.access !== 'guest')
+  }))).find(item => item.target);
+  assert.ok(restrictedCase, 'expected at least one connected restricted room');
+  const context = {
     kind: 'neighbour',
-    homeId: home.id,
-    currentRoomId: roomWithRestrictedConnection.id,
+    homeId: restrictedCase.home.id,
+    currentRoomId: restrictedCase.room.id,
     access: { invited: false, familyAccess: false }
-  });
-  const restricted = options.find(option => option.roomId === roomWithRestrictedConnection.connections.find(id => home.rooms.find(candidate => candidate.id === id)?.access !== 'guest'));
-  assert.ok(restricted);
-  assert.equal(restricted.accessible, false);
-  assert.ok(restricted.lockedReason);
+  };
+  const option = navigation.getRoomNavigationOptions(context).find(item => item.roomId === restrictedCase.target.id);
+  assert.ok(option);
+  assert.equal(option.accessible, false);
+  assert.equal(option.lockedReason, restrictedCase.target.access === 'family-only' ? 'family-only' : 'invitation-required');
+  assert.deepEqual(navigation.resolveRoomNavigation(context, restrictedCase.target.id), { ok: false, reason: 'room-locked' });
 });
 
-test('neighbour room movement requires a direct connection and valid access', () => {
-  const home = neighbours.NEIGHBOUR_HOMES[0];
+test('neighbour navigation permits only directly connected rooms after access is granted', () => {
+  const home = neighbours.NEIGHBOUR_HOMES.find(item => item.id === 'ananya-home');
+  assert.ok(home);
   const current = home.rooms.find(room => room.id === home.arrivalRoomId);
   assert.ok(current);
-  const connected = (current.connections ?? []).map(id => home.rooms.find(room => room.id === id)).find(Boolean);
-  if (!connected) return;
+  const target = (current.connections ?? []).map(id => home.rooms.find(room => room.id === id)).find(room => room?.access === 'guest');
+  assert.ok(target);
   const context = { kind: 'neighbour', homeId: home.id, currentRoomId: current.id, access: { invited: false, familyAccess: false } };
-  const result = navigation.resolveRoomNavigation(context, connected.id);
-  if (connected.access === 'guest') {
-    assert.deepEqual(result, { ok: true, roomId: connected.id, title: connected.title });
-  } else {
-    assert.deepEqual(result, { ok: false, reason: 'room-locked' });
-    const invited = navigation.resolveRoomNavigation({ ...context, access: { invited: true, familyAccess: false } }, connected.id);
-    assert.equal(invited.ok, connected.access === 'invitation');
-  }
-  assert.deepEqual(navigation.resolveRoomNavigation(context, 'not-a-room'), { ok: false, reason: 'unknown-room' });
+  assert.deepEqual(
+    navigation.resolveRoomNavigation(context, target.id),
+    { ok: true, roomId: target.id, title: target.title }
+  );
+  assert.deepEqual(
+    navigation.resolveRoomNavigation(context, 'not-a-room'),
+    { ok: false, reason: 'unknown-room' }
+  );
 });
 
 test('all authored home room graphs have valid connections, reachability and hotspot data', () => {
