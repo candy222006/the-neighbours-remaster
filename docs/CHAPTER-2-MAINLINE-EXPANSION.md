@@ -1961,6 +1961,18 @@ She says sometimes. When that happens, she needs to explain what matters to her 
 - **Enjoying the rehearsal.** She says she does not want the process to become so serious that nobody enjoys making music.
 
 Tara puts the recording away. She will return to it with the group rather than keep revising it alone.
+
+Tara says she has started to understand that the group can disagree about an arrangement without disagreeing about whether they want to make music together.
+
+**TARA:** "I used to hear a different suggestion as someone saying my idea wasn't good. Now I try to hear what they're actually asking for."
+
+She says the group has different strengths. One person notices timing, another hears the transition, and someone else notices when the arrangement is too difficult to perform comfortably. She does not need to be the person who notices everything.
+
+I ask whether she feels more confident now.
+
+She says confidence is not the same as being certain. She is more willing to say what she thinks and more willing to change her mind when someone explains a useful reason.
+
+She says the next rehearsal will tell them more than another hour of messages. She closes the phone and leaves the work where it is.
 ---
 
 ## C2-28 — Two hours, two different squares
@@ -2073,6 +2085,18 @@ She says they are ready to learn from it. She does not know whether they are rea
 She closes the drawings and asks whether I want to see the square again before the trial begins. If I do, she walks with me and points out the two approaches. If I do not, she says she will bring the sheets when the residents next discuss them.
 
 Either way, the scene ends with the plan still open.
+
+Ananya says she wants the residents to feel that they can question her drawing without questioning whether she knows her work.
+
+**ANANYA:** "A good client doesn't agree with every idea. They help me understand what the room needs."
+
+She says she has learned not to treat disagreement as a rejection of her skill. The residents know how they use the square. She knows how to think about layout. The useful answer comes from putting those kinds of knowledge together.
+
+I ask whether she expects the residents to understand every design decision.
+
+She says no. They only need enough information to understand the options and their consequences. If the drawing becomes too technical, she has failed to communicate.
+
+She decides to keep the plan simple and explain the trade-offs in conversation. The residents can ask questions, disagree or decide that a different approach suits them better.
 ---
 
 
@@ -2201,6 +2225,18 @@ She is trying to find a balance between a design that supports ordinary use and 
 - **Quietly cared for.** She says care can be visible in a clean, useful space without turning it into a showpiece.
 
 She writes the phrase "easy to use, not easy to mistake for finished" on the back of the sketch. It is a note to herself, not a slogan for the noticeboard.
+
+Ananya says she is trying to design for the moment when someone arrives and the moment when someone is already there. Those are not always the same experience.
+
+**ANANYA:** "The first person sees an open space. The second person is already part of the space. The layout has to work for both."
+
+She says a bench can make a place more welcoming to someone who wants to stop, but it can also change how someone else passes through. The design should not make one person feel like a visitor in a place that is meant to be shared.
+
+I ask whether she thinks the bench itself is the problem.
+
+She says the bench is only one part. Its position, the tree, the noticeboard and the path all affect one another. Moving one object can make another part of the square easier or harder to use.
+
+She makes a small note beside the drawing: *Observe the occupied space, not only the empty layout.* It is a reminder to herself for the trial.
 ---
 
 ## C2-30 — The way home with full hands
@@ -2313,6 +2349,18 @@ The residents need to understand what the space can reasonably support. If the p
 - **Try the options before choosing.** She says that is what the temporary trial is for.
 
 She does not volunteer to manage the space. She has offered a perspective, and the residents can decide how to use it.
+
+Deepa says that when people carry things, they often have less freedom to adjust their movement. They may not be able to turn quickly or move an item from one hand to the other.
+
+**DEEPA:** "A route that works for someone walking empty-handed may not work as comfortably for someone carrying groceries."
+
+She says the residents should not assume that a person who changes direction is being careless. The space may be asking them to make a difficult adjustment.
+
+I ask whether the residents should make the route wider even if the bench becomes less useful.
+
+She says that is the trade-off they need to observe. The residents can decide which use matters more, but they should not pretend there is no cost.
+
+She leaves the question open. The route is shared by people whose days do not look alike.
 ---
 
 ## C2-31 — The thing a sign cannot do
@@ -2434,6 +2482,18 @@ She says she might like the line, but she cannot ask the reader to work around i
 - **Test it with another reader.** She agrees if the first response is ambiguous, but not as a way to avoid a clear problem.
 
 Isha saves the draft and prepares to ask someone who has not been part of the discussion. The test is about comprehension, not approval.
+
+Isha says the outside reader may not know the difference between a trial and a temporary rule. The page needs to make that distinction clear without using a paragraph of explanation.
+
+**ISHA:** "If they think they're being told what they must do, we've designed the wrong message."
+
+She says the notice should state what is being tested and what remains open to discussion. It should not sound as if the residents have already approved a permanent arrangement.
+
+I ask whether she will include the word "voluntary".
+
+She says only if it explains something real. Adding the word to every sentence will make the page feel defensive. The important thing is to say that no permanent duty has been created by the trial.
+
+She writes a shorter version and leaves space for the review date. The final layout will be checked after the residents agree on the exact wording.
 ---
 
 ## C2-32 — The hour when nobody stops
@@ -2552,6 +2612,18 @@ He says they might forget for a while. That is why the arrangement should remain
 He says the residents can make a decision, then let ordinary life test it. They do not need to stand around waiting for the result.
 
 We leave the square. Ajja asks whether I want to stop for tea on the way home or go straight back. The choice is ordinary, and that is the point.
+
+Ajja says he likes a place where he can be alone without feeling isolated. He can sit on the bench, hear the town moving around him and still keep to himself.
+
+**AJJA:** "Being alone in a public place is different from being alone at home. You are still part of the day."
+
+He says the square can offer that kind of quiet without needing to become a place where people gather. A person can be present for a few minutes and then leave.
+
+I ask whether he thinks the residents understand that.
+
+He says some do, some may not. The trial can show them that use is not always visible. A person who passes through without stopping is still using the route. A person who sits quietly is still using the bench.
+
+He says he hopes the residents do not make the square too complicated. A simple place can support many kinds of ordinary day.
 ---
 
 
