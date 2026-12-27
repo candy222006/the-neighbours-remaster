@@ -553,3 +553,11 @@ C2-60 introduces Isha's own college design page and its first distance/readabili
 - The screenplay contains exactly the two mapped player-facing choice points: C5-11 (“The afternoon is not a stage”) and C5-14 (“A disagreement that stays small”). No additional explicit dialogue-choice marker was found.
 - Both choice points preserve resident ownership: Candy's participation does not create a duty, and his response to the disagreement does not appoint a coordinator or create a rota.
 - **Result:** no screenplay edit required for the explicit choice-marker count. This is a text audit only; it does not certify route reachability, schedule validity, word count or runtime implementation.
+
+
+## Chapter Six choice-cadence correction — 28 December 2026
+
+- **Finding:** the chapter map declared C6-12 as Candy's one attendance decision, but the screenplay also contained a second conditional prompt asking where he spent the pause after joining. This made the outing contain two decisions despite the three-choice chapter contract.
+- **Change:** consolidated C6-12 into one player-facing decision at the grandparents' home: join Ajja and Ajji, or let them enjoy the outing together. The joined branch has no second pause/location menu. The stay-home branch remains first-person and does not pretend Candy witnessed the outing; he learns only what the grandparents choose to share after returning.
+- **Weather/comfort:** if the outing is unsuitable, it is postponed without penalty and C6-13 must not report an outing that did not occur.
+- **Choice map:** Chapter Six remains at three major choice moments: C6-07, C6-11 and C6-12. This is a screenplay-only correction; no runtime flags or implementation are claimed.
