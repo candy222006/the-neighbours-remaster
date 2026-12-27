@@ -1782,3 +1782,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Documentation:** appended the audit result to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. No runtime or screenplay text changed in this check.
 - **Verification:** source-text inspection only. No tests/build/CI/playthrough/device/APK claim is made for this audit.
 - **Next step for Avi:** audit Chapter Six's declared major-choice map against every explicit choice marker and any implied menu-like option lists. Preserve its quiet seasonal tone and the grandparents' independent authority over their outing. After that, audit Chapter Seven and then return to the whole-campaign route/accessibility and duration gap. Environment assets remain Avi-owned creative work and must be tracked as a separate production responsibility, not forgotten or reassigned.
+
+
+## Current handoff override — 28 December 2026 (Chapter Six outing choice consolidation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open/draft/unmerged.
+- **Finding:** C6-12 was counted as one major choice in the chapter map, but the scene asked a second conditional question about where Candy spent the pause after joining. The actual attendance decision was only implied in the setup.
+- **Change:** revised `docs/CHAPTER-6-SCRIPT.md` so C6-12 has one explicit combined attendance decision at the grandparents' home: join them or let them enjoy the outing together. The joined branch no longer has a second menu. The stay-home branch remains first-person and only includes details the grandparents later choose to share. Weather/comfort postponement remains a valid outcome without penalty.
+- **Choice contract:** the chapter retains three major choice points: C6-07, C6-11 and C6-12. The change is screenplay-only; no runtime flags or behavior are claimed.
+- **Documentation:** the correction is recorded in `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`.
+- **Verification:** source-level editorial review only. No runtime tests/build/CI/playthrough/device/APK claim is made for this documentation update.
+- **Next step for Avi:** audit Chapter Seven's declared choice map against its actual prompts and implied options, then perform a cross-chapter route/knowledge audit for Chapters Four–Seven. Preserve the open ending and avoid forced life decisions. After that, return to the mandatory-route duration gap and the separate environment-asset inventory/production workstream.
