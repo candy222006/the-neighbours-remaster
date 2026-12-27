@@ -47,24 +47,43 @@ The emotional movement is **recognition → change without loss → choice → s
 # ACT I — A ROUTINE IS NOT A PROMISE
 
 ## C7-01 — February looks ordinary
+
 **Window:** Monday morning, 1 February 2027; main story anchor.  
-**Location:** Grandparents' home.  
-**Cast:** Ajja, Ajji, Candy.
+**Location:** Grandparents' home, kitchen and veranda.  
+**Cast:** Ajja, Ajji, Candy.  
+**Thread:** The last chapter begins with a day that no longer needs to introduce the house.
 
-The first morning of the chapter is not marked by a special event. Ajja is reading the paper. Ajji is checking the plants. Candy notices that the calendar has fewer notes than it did in December.
+The morning begins without an announcement. Ajji is checking the kitchen shelf. Ajja is looking for his reading glasses, which are beside the newspaper. Candy comes in after both of them have already started their day.
 
-**AJJA:** Nothing urgent today.
+**AJJI:** You are late.
 
-**AJJI:** There is always something. We are choosing not to call it urgent.
+**CANDY:** For what?
 
-Ajja asks whether Candy has found a rhythm he likes. He does not mean a strict schedule. He means whether there are parts of the day that feel like his own.
+**AJJI:** Nothing. That's why I noticed.
+
+Ajja finds his glasses and says he is going out later. He has not decided which route. Ajji says she will stay home and finish something she began yesterday. Neither has arranged the day around Candy.
+
+The conversation turns to the way the house has settled into a rhythm. Candy knows which cupboard holds the cups. He knows when Ajja tends to leave. He knows that Ajji does not like the veranda door left open when the wind changes. None of this is announced as progress. It is simply what happens after living somewhere for a while.
+
+Ajji asks whether Candy has eaten. Ajja asks whether he has somewhere to go today. The questions are ordinary, not an invitation to account for every hour.
 
 **CHOICE**
-- Say you like having a reason to go out in the morning.
-- Say you prefer deciding when the day begins.
-- Say you are still figuring it out.
+- **Ask Ajja where he might walk.**  
+  **AJJA:** I will see how the weather looks. I don't need to decide now.
+- **Ask Ajji what she is finishing.**  
+  **AJJI:** Something small. If I tell you, you will ask whether it needs help.
+- **Say the house feels familiar now.**  
+  **AJJI:** Good. You should be able to find the cups without asking.
+- **Say you have no plan yet.**  
+  **AJJA:** Then the morning is still open. That is not a problem.
 
-Ajja accepts the answer without advice. Ajji says a routine should make a day easier, not turn it into a timetable that scolds you.
+Candy can offer to go with Ajja later, stay home, or make his own plan. The scene establishes the final chapter's question: what does an ordinary day look like when it is no longer entirely unfamiliar?
+
+The house continues around the conversation. Ajji returns to the shelf. Ajja folds the newspaper. Candy can leave the kitchen without anyone treating the moment as a formal beginning or asking him to promise what he will do next.
+
+**Continuity:** This is an ordinary opening, not a recap of every earlier chapter. The small household details may be used only if they are consistent with the established home layout and prior scenes.
+
+
 
 ## C7-02 — Ananya's next brief
 **Window:** Thursday evening, 4 February 2027; main story anchor.  
@@ -107,46 +126,47 @@ Candy can ask whether clients ever dislike the questions, whether she misses say
 She puts the notes beside the brief and leaves it there until she has the answers. The scene does not assume the client accepts or rejects her proposal. Ananya has made a better first decision: she knows what she needs to know before committing.
 
 ## C7-03 — Meera keeps a few photographs
+
 **Window:** Monday evening, 8 February 2027; main story anchor.  
 **Location:** Meera's home.  
-**Cast:** Meera; Candy.
+**Cast:** Meera; Candy.  
+**Thread:** Meera keeps working after the earlier essay without turning every new image into another public project.
 
-Meera has a small selection of prints and digital proofs from the previous months. Some belong to client work; others remain personal. She has not made a final project from all of them.
+Meera has a small selection of prints and digital proofs from the previous months. Some belong to client work; others remain personal. The old monsoon essay is stored separately. A new folder has accumulated beside it, with a name that sounds more ambitious than the collection currently is.
 
-**MEERA:** I thought I would have a neat collection by now.
+**CANDY:** Another project?
 
-**CANDY:** Do you need one?
+**MEERA:** Maybe. At the moment it's a folder with a very ambitious name.
 
-**MEERA:** No. That's the useful answer. I just like finishing things.
-
-She has chosen three photographs to keep working with and put the rest aside. One image may be revisited later; another may never be used.
-
-**CHOICE**
-- Ask which three she chose.  
-  She shows only the images she is comfortable sharing.
-- Ask whether she feels disappointed about the ones she set aside.  
-  **MEERA:** A little. But leaving something unfinished is not the same as wasting it.
-- Tell her you like the idea of keeping them separate.  
-  **MEERA:** So do I. They can wait.
-
-Meera decides what comes next without asking Candy to validate the selection.
-
-Meera lays the three prints in a row, then moves one to the other side of the table. The order changes the way the images speak to one another. She says she has been tempted to turn them into another series simply because they look related.
+She lays three prints in a row, then moves one to the other side of the table. The order changes the way the images speak to one another. She says she has been tempted to turn them into another series simply because they look related.
 
 **MEERA:** Sometimes three photographs are just three photographs. They don't need a title and a deadline.
 
-She chooses one print to keep where she can see it while she works. The other two go into a sleeve. She is not discarding them; she is giving them a place that does not require her to make a project out of them.
+One image is of a familiar place at a different time of day. Another is a detail of something repaired. A third is a picture she took and then decided not to use. She has kept it in the folder, but not in the selection.
 
-Candy can ask whether she will show the prints to anyone, whether she wants to return to the monsoon essay, or whether she is comfortable leaving the selection unfinished.
+Meera says the monsoon essay taught her that a project can have a shape without explaining everything. It also taught her how much time she needs to make a selection she can stand behind.
 
-- Ask whether she will show the prints to anyone.  
-  **MEERA:** Maybe. I want to decide who sees them, not send them out because I have three good images.
-- Ask whether she wants to return to the essay.  
-  **MEERA:** I might. But I don't want to reopen it just because I have a quiet afternoon.
-- Ask whether she is comfortable leaving the selection unfinished.  
-  **MEERA:** More than I used to be. I can keep something without knowing what it will become.
+**MEERA:** I used to think finishing a project meant I had to stop thinking about it. Now I think I can leave it finished and still notice what I missed.
 
-She puts the sleeve away and returns to the work she had been doing before Candy arrived. The photographs remain part of her life without becoming another assignment.
+**CHOICE**
+- **Ask whether she will publish the new set.**  
+  **MEERA:** I don't know. I may keep it private. Not every collection needs an audience.
+- **Ask whether she is still taking paid assignments.**  
+  **MEERA:** Yes, when the terms make sense. I am learning to ask better questions before I say yes.
+- **Ask if she wants your opinion on one image.**  
+  **MEERA:** One. Tell me what you notice before you tell me whether you like it.
+- **Ask whether she wants to return to the old essay.**  
+  **MEERA:** Maybe one day. I don't need to reopen it just because I have a quiet afternoon.
+
+If Candy asks to see the prints, Meera shows only the images she is comfortable sharing. She does not assume he has seen every photograph from the earlier essay. If he has not, she offers the new selection without a long recap. If he has, she may ask which image stayed with him, but she does not make his answer a verdict on the work.
+
+She chooses one print to keep working with and puts the others into a sleeve. The folder stays open. She has not decided whether it will become a project, remain private or simply be a record of days she wanted to remember.
+
+Meera decides what comes next without asking Candy to validate the selection.
+
+**Continuity:** Only images Meera explicitly shares may become part of Candy's memory. A photograph kept in a private folder is not public material or a new consent flag.
+
+
 
 ## C7-04 — Devika's other interest
 **Window:** Thursday evening, 11 February 2027; optional.  
