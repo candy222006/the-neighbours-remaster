@@ -154,7 +154,8 @@ function conversation(
  * Resolve one deterministic, public NPC-to-NPC conversation from the authored
  * schedule. Overhearing is presentation-only. Joining is a separate,
  * optional, time-costed personal event; it records a journal entry but does
- * not alter relationship statistics or NPC memories.
+ * not alter player relationship statistics. Prior participant-only memories
+ * are read from a separate ledger; this resolver remains pure.
  */
 export function resolveAmbientSocialConversation(
   day: WorldDay,
