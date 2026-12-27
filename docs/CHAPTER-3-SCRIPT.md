@@ -1412,3 +1412,8 @@ The chapter closes with a quiet sense of expanded familiarity, not a claim that 
 - Preserve Meera's agency and the consent boundary even if the chapter is shortened.
 - The final sharing scene is a small gathering, not a new event system or a large public exhibition.
 - Chapter Four should begin from the consequences of this month: Meera's work has reached beyond her private contact sheets; Ananya's client response and Devika's professional boundary can continue only if their scenes were actually seen; the younger residents' plans continue independently.
+
+
+## Chapter boundary note — transition to Chapter Four
+
+Chapter Three closes on Sunday 26 July 2026. The interval **Monday 27 July–Sunday 2 August** is intentionally left for ordinary free-roam and the player's own routines; no missing mandatory event or unrecorded character gathering is implied. Chapter Four's authored window begins Monday 3 August. The week between chapters is not counted as authored story time.
