@@ -712,14 +712,17 @@ Ananya writes a short comparison beside the revised drawing. She does not add a 
 The scene leaves the client with the decision. Ananya's work has become more useful, but the project is not declared complete until the handoff in C3-17.
 
 ## C3-12 — The picture that cannot be used
-**Window:** Week Three, Wednesday evening; main story anchor.  
-**Location:** Meera's home.  
-**Cast:** Meera; Candy.  
+
+**Window:** Week Three, Friday morning; main story anchor.  
+**Location:** Green path, during Meera's scheduled morning photography walk.  
+**Cast:** Meera; Candy. If Candy has not met Meera or missed C3-09, use the first-meeting recovery and a concise publication-request recap before the consent decision.  
 **Thread:** Consent and authorship.
 
-Meera has found a photograph she loves: a person waiting under the edge of a shop awning while rain runs off the roof. The person's face is visible. The image is quiet and strong, but Meera has not asked permission to use it.
+Meera is standing near the green path with her camera lowered. She has a photograph open on the screen. It shows a person waiting under the edge of a shop awning while rain runs off the roof. The person's face is visible. The image is quiet and strong, but Meera has not asked permission to use it.
 
-She has another photograph from the same moment: the reflection in a puddle, the person's shoes just outside the frame, and the shop's light stretched across the water.
+If Candy has not met Meera, she introduces herself through the existing first-meeting recovery before showing the photograph. If Candy has met her but missed C3-09, she gives a concise recap: the small local publication has asked for a selection for a seasonal town feature, and she is deciding what work she is willing to offer. Do not repeat either recap if the player already knows the context.
+
+Meera has another photograph from the same moment: the reflection in a puddle, the person's shoes just outside the frame, and the shop's light stretched across the water.
 
 **MEERA:** The first one is better. That's the irritating part.
 
@@ -729,15 +732,39 @@ She has another photograph from the same moment: the reflection in a puddle, the
 
 She explains that the photograph can remain in her private contact sheet, but it cannot go into the public selection without permission. The alternative image is less direct but may belong more naturally to the essay.
 
+She says she has not decided whether to contact the person. She does not know them well, and she does not want to make the request feel like an obligation. If she asks, she needs to explain where the photograph may appear and make it easy for the person to decline.
+
 **CHOICE**
-- Support asking, while accepting a no.  
-  **MEERA:** That's fair. I'll ask once and make it easy to decline.
-- Say the reflection is strong enough on its own.  
-  **MEERA:** I think so too. I just wanted the other one to work.
-- Ask whether the person would even know.  
-  **MEERA:** That's not the standard I'm using.
+- **Support asking, while accepting a no.**  
+  **CANDY:** You can ask once, as long as they can say no without having to explain.  
+  **MEERA:** That's fair. I'll ask once and make it easy to decline.  
+  She writes a short note to herself about what she would need to explain: the publication, the intended use and the fact that saying no will not affect how she treats the person.
+
+- **Say the reflection is strong enough on its own.**  
+  **CANDY:** The second one still has the moment in it. It just doesn't need the person's face.  
+  **MEERA:** I think so too. I just wanted the other one to work.  
+  She marks the reflection image as the likely public choice, but keeps the portrait in her private contact sheet.
+
+- **Ask whether the person would even know.**  
+  **MEERA:** That's not the standard I'm using. I don't want to rely on whether someone notices.  
+  She turns the screen off for a moment. The photograph remains private unless she obtains clear permission.
+
+- **Ask whether the image still matters if it is never published.**  
+  **MEERA:** Yes. I took it. I remember the moment. It doesn't stop being mine to keep just because I can't use it in this essay.  
+  She saves the image in her private archive and leaves the public selection undecided.
+
+A breeze moves through the trees. Meera lowers the camera and looks towards the path.
+
+**MEERA:** I think I wanted the photograph because it felt like the whole month in one frame. But the month is bigger than one person's face.
+
+She says the publication can still use the essay without that image. If it cannot, she will have to decide whether the offer is worth changing the work further. She does not want to make the consent question into a dramatic obstacle. It is simply a boundary she has to respect.
 
 The scene's core outcome is fixed: no permission means no public use. The player's choice changes the later conversation and Meera's memory of the discussion, not the person's consent.
+
+If Candy has already met Meera and knows about the publication request, she can continue the conversation without a recap. If he has not, this scene establishes the project and the consent boundary in one visit. Meera's later edit and proofing remain accessible.
+
+**Continuity and consequence:** The identifiable awning portrait is never used publicly without explicit consent. The reflection image is an available alternative. Candy cannot override the subject's decision or make Meera's final edit. This scene does not require the optional market outing or any prior photo-essay discussion.
+
 
 ## C3-13 — The rehearsal that moves
 **Window:** Week Three, Wednesday evening; main story anchor.  
