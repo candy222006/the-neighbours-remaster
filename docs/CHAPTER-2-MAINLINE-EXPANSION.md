@@ -1378,138 +1378,26 @@ The scene ends with one limited change or an explicit decision to wait. The resi
 
 ## C2-40 — A place that stays open
 
-**Provisional window:** Sunday 28 June, evening, before the chapter-boundary transition.  
-**Location:** Town square, or the grandparents' veranda if the square is no longer occupied.  
-**Cast:** Candy and one available resident; no full-cast gathering.  
-**Mainline role:** Give the chapter a human close before C2-14, while keeping the outcome dependent on what the player actually experienced.
+**Status:** Integration candidate; do not schedule as a separate mandatory scene. Its strongest closing material should be absorbed into the existing C2-14 date-boundary transition so Chapter Two does not end twice.
 
-The day is almost over. The square is quiet again, though not in the same way it was on the first evening. The bench has a slightly different position. The noticeboard has a fresh sheet. The open patch is still open.
+**Proposed C2-14 closing material:**
 
-The resident who is present asks whether I think the place feels different.
+- If Candy took part in the trial, the transition may recall one specific observation he actually made: the route when the bench was occupied, the shade at a different hour, the notice from the entrance, or the open patch.
+- If Candy stayed out of the decision, the transition should not pretend otherwise. It can state only what he actually saw or what residents later told him.
+- The shared-space outcome remains modest and revisable. No permanent rota, maintenance contract, recurring event, shared fund or new organiser is created.
+- The final reflection should leave room for the square to be used in different ways: pass through, sit, wait, pause or leave alone. It should not claim that the whole neighbourhood has become close or that Candy now knows everyone.
+- Preserve C2-14's existing date-boundary behaviour and conditional callbacks. Any added line must not imply a second time advance or duplicate the implemented journal transition.
 
-I say it does, though I am not sure I could point to one thing.
+**Candidate closing beat for selective adaptation:**
 
-**RESIDENT:** "That may be the useful part. It changed without becoming a project that needs someone to run it every day."
+The square is quiet again. The bench has shifted a little. The noticeboard carries one current sheet, and the open patch is still open. Nothing has been transformed into a project that needs someone to run it every day.
 
-If Candy took part in the trial, the resident can refer to the specific observation he made: the route when the bench was occupied, the shade at a different hour, the notice from the entrance, or the open patch. If he stayed out of the decisions, the resident does not pretend otherwise. They describe what the residents tried and what remains undecided.
+I cannot point to one thing that makes the place feel different. I have simply seen people use it, disagree about it and leave it alone when there was nothing more to decide.
 
-The resident says the arrangement is still open to adjustment. Nobody has promised to water plants, inspect paving, photograph the square, update notices every week or keep a permanent rota. If a real maintenance issue appears, it will be reported through the proper channel. If someone has a different idea, they can raise it without being treated as if they have broken an agreement.
+The residents have not solved every future problem. They have made one small arrangement understandable and left room to change it. The square remains a place to pass through, sit, wait or leave alone.
 
-**CHOICE**
+Do not use this as a standalone scene or a second ending. Fold only the route-accurate reflection into C2-14 during the later master-script integration pass.
 
-- **Say you liked being able to contribute without owning the decision.**  
-  The resident says that is how a shared place should work. People can offer something without becoming responsible for everything that follows.
-
-- **Say you would have liked a clearer final answer.**  
-  The resident agrees that a clear answer can be comforting. They explain which small decisions have been made and which remain open, without pretending the residents have solved every future problem.
-
-- **Say the square feels more familiar now.**  
-  The resident asks what made it feel familiar. Candy may mention the shade, the path, the bench, the noticeboard or the different people who use the place. The answer is personal rather than a universal statement about the neighbourhood.
-
-- **Say you are ready to head home.**  
-  The resident says goodnight. The conversation does not wait for a final speech.
-
-The scene closes on the ordinary place rather than a gathering. The residents have not become a committee. Candy has not become the person who holds the neighbourhood together. He has seen a small shared question move from assumption to observation, from observation to trial, and from trial to a decision that can still change.
-
-
-The resident asks whether I think the chapter has been about the bench.
-
-I say the bench has been the easiest thing to point at.
-
-**RESIDENT:** "Yes. It gave everyone something visible to disagree about."
-
-They say the more difficult part was discovering what each person meant by a useful shared place. One resident wanted a shaded seat. Another wanted a clear route. Someone else cared about the notice because they did not want a temporary trial to look like a permanent rule. A person who never stopped at the square still needed to know that the path remained open.
-
-The resident does not claim that everyone has been heard equally or that every concern has been resolved. They say the next step is to keep the arrangement understandable and reversible, and to avoid letting a small act of neighbourliness become an unpaid job.
-
-I ask whether they think the residents will keep discussing it.
-
-**RESIDENT:** "Probably. But not every day. That would be a strange way to live."
-
-They laugh softly. The residents can notice a problem when one appears, make a change when it is useful, and then return to their own lives. The square does not need a permanent committee to remain shared.
-
-**CHOICE — What will Candy remember?**
-
-- **The different reasons people gave for wanting the bench in different places.**  
-  The memory is about listening before assuming that disagreement means someone is being difficult.
-- **The importance of keeping the walking route clear.**  
-  The memory is practical and specific, without claiming that the layout is now perfect.
-- **The way people kept their own boundaries.**  
-  The memory is that contributing does not mean taking responsibility for everything.
-- **The quiet hours when nobody was there.**  
-  The memory is that a place can matter without being busy or requiring an audience.
-
-The resident says goodnight. The square is not transformed. It is more familiar because Candy has seen people use it, disagree about it and leave it alone when there was nothing more to decide.
-
-C2-14 follows as the date-boundary close. It should refer only to the player's actual participation, the observations they experienced and the choices they made. It must not claim Candy attended every encounter or heard every resident's opinion.
-
-C2-14 follows as the date-boundary close. Its narration must use only memories and choices actually established in the player's route.
-
-
-The resident asks what I would tell someone who arrives after the discussion and asks whether the square has changed.
-
-I say that the residents tried a different arrangement, noticed what worked and what did not, and are keeping the decision open to revision.
-
-**RESIDENT:** "That's fair. You don't have to tell them everyone agreed."
-
-They say that a good account of the chapter should include the disagreement as well as the small changes. The square became more familiar not because the residents reached a perfect consensus, but because Candy saw how people explained their preferences and respected one another's limits.
-
-If Candy participated, the resident may mention the specific observation he shared. If he did not, the conversation remains about what he can actually see now. No absent resident is credited with a private opinion.
-
-**CHOICE — How should Candy describe his place in the story?**
-
-- **I listened more than I decided.** The resident says that can be a real contribution.
-- **I shared one useful observation.** The resident says one observation is enough; it does not make Candy responsible for the outcome.
-- **I mostly watched the residents work it out.** The resident says that is honest, and the work belonged to the people who use the square.
-- **I am still learning the neighbourhood.** The resident says that is a good place to be. Familiarity does not need to arrive all at once.
-
-The resident says goodnight. The square remains ordinary: a place to pass through, sit, wait, or leave alone. The next chapter can build on the residents' actual choice without pretending that the small decision has changed the entire town.
-
-The resident says Candy's place in the neighbourhood does not depend on how many meetings he attended or how many decisions he influenced.
-
-**RESIDENT:** "You live here while you're here. That's enough to give you a point of view. It doesn't make you responsible for everything."
-
-I ask whether the residents noticed when I stayed out of the discussion.
-
-They say people noticed different things. Some remember the question I asked. Others remember that I listened. Some may not have noticed at all because they were busy with their own day. None of those possibilities changes the value of the arrangement.
-
-The resident says that familiarity grows through repeated ordinary moments: recognising a person at the tea stall, knowing which path is quieter after rain, remembering that someone prefers not to be interrupted, or seeing a familiar face without needing to stop.
-
-**CHOICE — What feels different now?**
-
-- **The square is easier to read.** Candy knows where the path and bench sit, even though the arrangement can still change.
-- **The residents are easier to understand.** He has seen that people can disagree without treating one another as difficult.
-- **The town feels less like a place he is visiting.** He is beginning to recognise its rhythms without claiming to know everything.
-- **Nothing dramatic has changed.** The resident agrees. "Most good changes aren't dramatic."
-
-The conversation ends without a group photograph or a declaration of belonging. C2-14 can carry the date transition using only the memories the player actually earned.
-
-The resident says that the most important change may be that the residents now have a way to disagree without having to make the disagreement personal.
-
-**RESIDENT:** "We can prefer different things and still use the same place."
-
-They say that is not a small achievement. Before the discussion, people were using the word "shared" as if it meant everyone wanted the same thing. Now they understand that sharing means making room for different routines, including routines they do not personally follow.
-
-I ask whether they think the residents will remember all these details.
-
-They say they will remember some. Other details will fade, and that is fine. The important thing is that the current arrangement remains understandable and can be revisited if it stops working.
-
-If Candy mentions a specific scene he experienced, the resident responds to that memory. If he did not attend, the resident gives a short, honest summary without claiming he was there.
-
-The square is not transformed into a symbol. It remains a useful place in a neighbourhood that is still learning how to share it.
-
-The resident says the neighbourhood will continue to change after this chapter. People will have different schedules, new routines and days when they do not want to stop and talk.
-
-**RESIDENT:** "The square should be able to keep up without needing a new plan every month."
-
-They say the residents have not solved every future question. They have only made the current arrangement clearer and given themselves permission to revise it if the need becomes real.
-
-I ask whether they think Candy will remember the details.
-
-They say some details will stay, others will fade. That is normal. The important thing is that Candy has seen people work through a small disagreement without turning it into a crisis or making one person responsible for everyone else.
-
-The resident says goodnight. The square is still a place to pass through, sit, wait or leave alone. It does not need a final speech to remain part of the neighbourhood.
----
 
 
 ## Editorial status
