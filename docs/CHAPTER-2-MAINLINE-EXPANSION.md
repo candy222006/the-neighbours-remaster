@@ -9,7 +9,7 @@
 
 At the agreed reading benchmark of 240 words per minute, 5–6 hours means **72,000–86,400 player-facing authored words on a normal route**. This is a route target, not an aggregate-document target. Stage directions, mutually exclusive branches, optional scenes and free-roam do not count toward it.
 
-The expansion is designed around twenty-six new mainline scenes plus the three existing anchors C2-01, C2-12 and C2-14 across the existing fourteen-day chapter. The route should average roughly 2,400–2,800 player-facing words per encounter, with some longer multi-character sequences and some shorter transitions. Do not meet the target by making every scene repeat the same bench discussion. Each encounter must move a different part of the residents' understanding, a character's independent arc, or the player's knowledge of the town.
+The expansion currently has twenty-five standalone mainline scene candidates (C2-15–C2-39) plus the three existing anchors C2-01, C2-12 and C2-14 across the fourteen-day chapter. C2-40 is no longer a separate scene; its route-accurate closing material is an integration note for C2-14. The route should average roughly 2,400–2,800 player-facing words per encounter, with some longer multi-character sequences and some shorter transitions. Do not meet the target by making every scene repeat the same bench discussion. Each encounter must move a different part of the residents' understanding, a character's independent arc, or the player's knowledge of the town.
 
 This is an ambitious production target. It is not yet achieved, measured or playtested. A later route audit must count the shortest complete path, not the sum of all scene branches.
 
@@ -66,7 +66,7 @@ The route below is arranged chronologically. The windows are editorial proposals
 | Sun 28 Jun, morning | C2-28 — Two hours, two different squares | Ananya compares different times of day and the trade-offs they reveal. |
 | Sun 28 Jun, late morning | C2-38 — The route at the busy hour | The arrangement is observed when several people use the space. |
 | Sun 28 Jun, afternoon | C2-39 — What needs changing, and what does not | One limited revision is chosen, or the residents decide to wait. |
-| Sun 28 Jun, evening | C2-40 — A place that stays open | Closing beat; candidate for selective absorption into C2-14 rather than a second ending. |
+| Sun 28 Jun, evening | C2-40 — Closing material only | No separate encounter; fold the route-accurate reflection into C2-14. |
 | After Sun 28 Jun | C2-14 — The square after the conversation | Existing date-boundary close; expand only after the preceding route is coherent. |
 
 The intended structure is approximately two substantial encounters per day, with the trial and its immediate aftermath using several adjacent periods. The exact schedule must be reconciled against the four-period daily loop and actual resident availability; no scene should displace an established personal arc or family check-in.
@@ -1402,10 +1402,10 @@ Do not use this as a standalone scene or a second ending. Fold only the route-ac
 
 ## Editorial status
 
-- C2-15 through C2-40 are drafted as 26 new mainline candidates. The current scene-body count is approximately **45,753 words** across those candidates, including dialogue, choice branches, scene directions and provisional metadata. This is not a route-level player-facing count.
+- C2-15 through C2-39 are **25 standalone mainline candidates**. C2-40 is an integration note for the existing C2-14 close, not a separate encounter. A fresh mechanical recount is approximately **15,763 words** across the 25 standalone scene sections (approximately **16,267** including the C2-40 integration note). These are all-branch screenplay words, not player-facing route words.
 - The Chapter Two duration target remains **5–6 hours / 72,000–86,400 player-facing words** at 240 words per minute. The current expansion is only an initial content pass and does not meet that target.
-- C2-40 is a candidate closing beat that may be selectively absorbed into C2-14 to avoid two endings.
+- C2-40 is explicitly not a separate mandatory scene; only its route-accurate reflection may be absorbed into C2-14 to avoid two endings.
 - New scenes do not require completion of optional C2-02–C2-11, family-call stages or relationship thresholds. The new scene windows and fallback casting remain provisional pending schedule/resolver audit.
 - Existing runtime scene keys, schedules, flags, resolver behaviour and save data are unchanged.
-- Next writing pass: deepen each scene's actual dialogue and choice consequences to meaningful route length, then expand the existing C2-01/C2-12 anchors and test the shortest coherent route. Do not use free-roam, errands, travel or optional encounters to close the duration gap.
+- Next writing pass: deepen the 25 scene candidates with distinct character interactions, concrete developments and meaningful choice consequences. The current material is far below the 5–6-hour target. Count one actual shortest coherent path after the scenes are expanded; do not use free-roam, errands, travel or optional encounters to close the duration gap.
 
