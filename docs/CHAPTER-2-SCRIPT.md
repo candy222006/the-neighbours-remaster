@@ -184,7 +184,21 @@ Ananya notices me.
 
 **ANANYA:** I know. I am asking what he notices, not appointing him.
 
-Before I answer, someone approaches the bench carrying a cloth bag. They pause, look at the seat and then choose the low wall instead. A few minutes later, another person sits on the bench and leaves enough room for someone to pass. Neither asks for the layout to change.
+Before I answer, someone approaches the bench carrying a cloth bag. They look at the sketchbook and ask whether the bench is going to be moved permanently.
+
+Ananya says the drawing is only a proposal. The residents are considering a temporary trial, and the bench can be moved back if the arrangement does not work. The person asks whether they need to attend a meeting to use the square.
+
+**DEVIKA:** No. The square is still open. You can use it as you normally would. The trial is about noticing whether the arrangement works, not about asking permission to sit.
+
+The person nods, but says they may not be around when the residents discuss it. They work different hours and often pass through quickly. They do not want their absence to be counted as agreement.
+
+Devika says that is fair. The residents should make sure the notice explains what is temporary and how someone can raise a concern later. She does not promise a contact method that has not been decided.
+
+The person thanks them and moves on. Ananya looks at the sketchbook again.
+
+**ANANYA:** That's a useful question. I was thinking about where the bench should go. I wasn't thinking about how someone would know they can still use the square.
+
+Meera says a photograph of the empty space will not explain that either. The notice and the layout need to make sense together. They pause, look at the seat and then choose the low wall instead. A few minutes later, another person sits on the bench and leaves enough room for someone to pass. Neither asks for the layout to change.
 
 Ananya watches the two moments.
 
@@ -229,6 +243,12 @@ The three women compare what they have noticed. Ananya talks about the physical 
 If only one neighbour is available, the same core question is carried by that person. Ananya can explain the layout trade-off, Meera can explain the limits of a photograph, or Devika can explain why wording matters. The missing residents do not appear as voices from nowhere.
 
 **Closing beat:** The neighbours continue talking to one another. Candy may stay or leave. The scene does not end with everyone turning to him for the answer.
+
+As the conversation breaks up, the person with the cloth bag returns to the bench. They ask whether they can sit for a minute while they wait for someone. Ananya says of course. The person sits, and another resident passes along the route without needing to change direction. The trial is still only a sketch and a discussion, but the square remains available to people who were not part of the conversation.
+
+If Candy is still nearby, the person may ask what he thinks of the arrangement. He can say he is still learning how the square is used, explain that the bench is temporary, or point to the residents who are making the decision. None of these answers changes the trial outcome. The important thing is that Candy does not pretend to know more than he does.
+
+The person says they will see how it feels when the bench is moved. They do not promise to attend the next discussion or give a formal opinion. They simply return to their day.
 
 **Continuity:** This scene establishes the player's participation style, not a final bench position. The trial remains reversible. No resident is assigned maintenance, photography or coordination duties by Candy's choice.
 
@@ -619,6 +639,24 @@ The trial has shown that the same arrangement can work differently depending on 
 The selected outcome changes what the residents keep for the next part of the trial, but it does not end the discussion. The arrangement remains temporary. A small adjustment is made only if it follows from the selected approach; no contractor is called and no permanent furniture is ordered.
 
 The trial is not a grand success montage. One person moves the bench back slightly. A child uses the open space to turn around on a small bicycle. Someone asks where the spare chalk went. The arrangement is useful because it can still change.
+
+A resident who has not been part of the earlier conversations reads the notice and asks whether the bench is staying in this position. Devika explains that it is temporary and that the residents are still comparing how the route feels when the bench is occupied. The resident asks whether the marked route means people cannot stop beside the seat.
+
+**DEVIKA:** No. It means the path should remain passable. People can pause beside the bench as long as they are not blocking someone who needs to get through.
+
+Ananya adds that the trial is meant to reveal whether the current position makes that easy. The resident says they understand and sits down for a moment. Another person passes, slows slightly and continues. The interaction is not a perfect test, but it gives the residents another ordinary use to consider.
+
+Meera does not photograph the exchange. She notes the time and the layout in her notebook. She says she can record the physical arrangement without making the people in the scene part of a public image.
+
+The resident asks whether there will be another discussion. Devika says the residents may review the observations, but no date has been set. The person says they may not be able to attend, then adds that they would still like to know what changes.
+
+**DEVIKA:** We should make sure the notice stays readable. People shouldn't have to be in the room to understand what is happening.
+
+Ananya agrees. The trial has to be understandable to someone who arrives halfway through it. That does not mean every decision can be explained in one sentence; it means the current status should be clear.
+
+The resident thanks them and leaves. The conversation returns to the trial, but the point has changed slightly. The layout is not only being tested by the people who planned it. It is being used by people who may never speak at a meeting.
+
+
 
 As the afternoon thins out, people leave when they need to. The scene does not hold everyone for a formal closing or imply that attendance is a measure of support. If Ananya and Devika are both present, Ananya folds the sketchbook and says, "I thought more people would stay until the end." Devika answers, "They had other things to do." If Meera is also present, she puts the camera away and adds, "People came when they could. Some stayed for a few minutes; others left before the discussion finished. That's useful information too." If only one or two residents are available, retain only the dialogue supported by those present; never force the full trio into the scene.
 
