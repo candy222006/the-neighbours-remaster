@@ -350,3 +350,11 @@ A fresh compare against the current main commit (`c826c4c301bae658492c2b7e5fc887
 - #227 compares as 8 commits ahead / 10 behind current main, with a five-file diff limited to `src/main.ts`, `src/world/neighbour-home-visits.ts`, new `src/world/room-navigation.ts`, and two room-navigation tests. Its room-navigation behavior must be reconciled with #256's expanded home room graph after the main base changes.
 - Both compare as diverged from current main even though GitHub reports mergeable. Treat mergeable as a conflict prediction only, not evidence of a clean semantic integration. Avi should review the actual diff and final combined verification.
 
+
+
+### Consolidated economy reliability port — PR #266
+- Opened fresh-main draft PR #266, **Consolidate economy inventory and transaction reliability**, exact head `514f7e4e77c169e65d35d2968529bcb3787aa892`, based on main `c826c4c301bae658492c2b7e5fc8874bf54b4787`.
+- It consolidates the needed runtime behavior from overlapping #228/#258/#259 into one five-file change: market/pharmacy inventory survives save normalization; service-expense ledger entries retain item IDs and quantities; blank/non-string inventory identifiers fail closed; purchase and income IDs remain monotonic after the rolling 100-entry ledger trims older rows.
+- Tests include the updated economy, clothing-store and story loaders, plus blank-ID validation and purchase/income rollover regressions.
+- #266 is open/draft/unmerged. The first PR metadata refresh reports mergeable=true; no workflow run was yet visible for the exact head at creation. Recheck exact-head Verify before claiming success.
+- Keep #228/#258/#259 open and untouched until Avi decides whether #266 supersedes them. Do not merge any of them without Avi's approval.
