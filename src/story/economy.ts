@@ -13,6 +13,17 @@ export const raviStoreItems: StoreItem[] = [
 export const STARTING_CASH = 500;
 const MAX_TRANSACTIONS = 100;
 
+function nextTransactionId(transactions: EconomyState['transactions'], prefix: 'purchase-' | 'income-'): string {
+  let highest = 0;
+  for (const transaction of transactions) {
+    if (!transaction.id.startsWith(prefix)) continue;
+    const suffix = transaction.id.slice(prefix.length);
+    const sequence = Number(suffix);
+    if (suffix && Number.isSafeInteger(sequence) && String(sequence) === suffix) highest = Math.max(highest, sequence);
+  }
+  return prefix + (highest + 1);
+}
+
 export function createEconomyState(startingCash = STARTING_CASH): EconomyState {
   return {
     wallet: Math.max(0, Math.floor(Number.isFinite(startingCash) ? startingCash : STARTING_CASH)),
@@ -62,7 +73,7 @@ export function purchaseStoreItem(
   }
 
   const transaction = {
-    id: 'purchase-' + (state.transactions.length + 1),
+    id: nextTransactionId(state.transactions, 'purchase-'),
     kind: 'purchase' as const,
     amount: -total,
     description: quantity === 1 ? item.name : quantity + ' × ' + item.name,
@@ -85,7 +96,7 @@ export function recordIncome(state: EconomyState, amount: number, description: s
   const wallet = state.wallet + amount;
   if (!Number.isSafeInteger(wallet)) return state;
   const transaction = {
-    id: 'income-' + (state.transactions.length + 1),
+    id: nextTransactionId(state.transactions, 'income-'),
     kind: 'income' as const,
     amount,
     description: description.trim().slice(0, 120),
@@ -139,7 +150,7 @@ export function recordExpense(
   }
 
   const transaction = {
-    id: 'purchase-' + (state.transactions.length + 1),
+    id: nextTransactionId(state.transactions, 'purchase-'),
     kind: 'purchase' as const,
     amount: -amount,
     description: description.trim().slice(0, 120),
