@@ -39,7 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
-import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUpgrade, setHarbourPrice, openHarbourDay, HARBOUR_UPGRADES } from './world/harbour-days';
+import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUpgrade, setHarbourPrice, openHarbourDay, getHarbourForecast, HARBOUR_UPGRADES } from './world/harbour-days';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -3218,6 +3218,12 @@ function renderComputerHarbour(container: HTMLElement): void {
     const values=[['CASH','₹'+sim.cash.toLocaleString('en-IN')],['REPUTATION',sim.reputation+'/100'],['SUPPLIES',String(sim.stock)],['DAY',String(sim.day)]];
     for(const [label,value] of values){const card=document.createElement('div');card.className='harbour-game-stat';const small=document.createElement('small');small.textContent=label;const strong=document.createElement('strong');strong.textContent=value;card.append(small,strong);stats.append(card);}
     dashboard.append(stats);
+    const forecast=getHarbourForecast(sim);
+    const forecastPanel=document.createElement('section');forecastPanel.className='harbour-game-forecast';
+    const forecastTitle=document.createElement('strong');forecastTitle.textContent='Tomorrow’s tide · demand forecast';
+    const forecastText=document.createElement('p');forecastText.textContent=forecast.visitors+' likely visitors · '+forecast.stockNeeded+' portions recommended · '+(forecast.stockGap>0?forecast.stockGap+' more portions needed':'current stock should cover demand');
+    const forecastHint=document.createElement('small');forecastHint.textContent=forecast.promotion?'Today’s promotion is included in the estimate.':'Forecast updates when you change price, stock, reputation or promotion.';
+    forecastPanel.append(forecastTitle,forecastText,forecastHint);dashboard.append(forecastPanel);
     const work=document.createElement('section');work.className='harbour-game-panel';
     const title=document.createElement('h3');title.textContent='Today at the counter';const intro=document.createElement('p');intro.textContent='Set your menu price, prepare enough supplies and decide whether to promote the café before opening.';work.append(title,intro);
     const priceRow=document.createElement('label');priceRow.className='harbour-game-price';priceRow.innerHTML='<span>Menu price per order</span><strong>₹'+sim.price+'</strong>';
@@ -3237,6 +3243,19 @@ function renderComputerHarbour(container: HTMLElement): void {
     if(sim.lastReport){const r=sim.lastReport;const summary=document.createElement('p');summary.textContent='Day '+r.day+' · '+r.note;report.append(summary);const ledger=document.createElement('div');ledger.className='harbour-game-ledger';for(const [label,value] of [['Visitors',r.visitors],['Orders served',r.served],['Revenue','₹'+r.revenue],['Expenses','₹'+r.expenses],['Net result',(r.profit>=0?'+':'')+'₹'+r.profit],['Reputation',(r.reputationChange>=0?'+':'')+r.reputationChange]] as [string,string|number][]){const line=document.createElement('div');const key=document.createElement('span');key.textContent=label;const val=document.createElement('strong');val.textContent=String(value);line.append(key,val);ledger.append(line);}report.append(ledger);}
     else{const empty=document.createElement('p');empty.textContent='Your first opening day is waiting. Stock the counter and see how the coast responds.';report.append(empty);}
     dashboard.append(report);
+    if(sim.reports.length>1){
+      const historyPanel=document.createElement('section');historyPanel.className='harbour-game-panel harbour-game-history';
+      const historyTitle=document.createElement('h3');historyTitle.textContent='Recent business days';historyPanel.append(historyTitle);
+      const historyList=document.createElement('div');historyList.className='harbour-game-history-list';
+      for(const item of [...sim.reports].reverse()){
+        const row=document.createElement('div');row.className='harbour-game-history-row';
+        const day=document.createElement('span');day.textContent='DAY '+item.day;
+        const served=document.createElement('span');served.textContent=item.served+'/'+item.visitors+' served';
+        const profit=document.createElement('strong');profit.textContent=(item.profit>=0?'+':'')+'₹'+item.profit;
+        profit.className=item.profit>=0?'is-positive':'is-negative';row.append(day,served,profit);historyList.append(row);
+      }
+      historyPanel.append(historyList);dashboard.append(historyPanel);
+    }
     const note=document.createElement('small');note.className='harbour-game-footnote';note.textContent='This is a self-contained computer game. Its business cash and upgrades do not affect your neighbourhood wallet or story progress.';dashboard.append(note);
   };
   render();

@@ -1058,3 +1058,13 @@
 .harbour-game-ledger strong{color:#35483b;font-variant-numeric:tabular-nums}
 .harbour-game-footnote{display:block;color:#827b6c;font-size:9px;line-height:1.45}
 @media(max-width:620px){.harbour-game-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.harbour-game-upgrades{grid-template-columns:1fr}.harbour-game-heading{padding:14px}.harbour-game-heading h2{font-size:24px}.harbour-game-mark{width:44px;height:44px;font-size:22px}}
+
+.harbour-game-forecast{display:grid;gap:5px;padding:13px 15px;border:1px solid #82917a66;background:#e7ecdf;color:#425344}
+.harbour-game-forecast strong{font:600 15px Georgia,serif}
+.harbour-game-forecast p{margin:0;font:12px/1.45 Georgia,serif}
+.harbour-game-forecast small{color:#6f7868;font-size:10px;line-height:1.4}
+.harbour-game-history-list{display:grid;gap:6px}
+.harbour-game-history-row{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:center;padding:9px;background:#e6dfd0;color:#6a6252;font-size:11px}
+.harbour-game-history-row strong{font-variant-numeric:tabular-nums}
+.harbour-game-history-row .is-positive{color:#3e6b49}
+.harbour-game-history-row .is-negative{color:#9b5143}
