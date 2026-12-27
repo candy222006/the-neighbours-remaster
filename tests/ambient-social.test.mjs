@@ -185,3 +185,20 @@ test('completing an ambient join records its one-shot flag and hides the join on
   assert.ok(main.includes('if (joinEvent && canJoinAmbientConversation(ambientConversation, state.flags))'));
   assert.ok(main.includes('applyPersonalActivityCompletionFlags(state.flags, event, choice)'));
 });
+
+test('the shared co-presence resolver keeps every authored weekly schedule window unambiguous', async () => {
+  const autonomy = await loadModuleGraph('src/world/resident-autonomy.ts');
+  const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
+  const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
+
+  for (let dayIndex = 0; dayIndex < days.length; dayIndex += 1) {
+    for (const period of periods) {
+      const window = autonomy.resolveResidentCoPresence(days[dayIndex], period, [], dayIndex);
+      assert.deepEqual(window.ambiguousResidentIds, [], days[dayIndex] + ' ' + period);
+      const residentIds = window.groups.flatMap(group => group.residentIds);
+      assert.equal(new Set(residentIds).size, residentIds.length, days[dayIndex] + ' ' + period + ' duplicates a resident across groups');
+      assert.equal(window.groups.every(group => group.residentIds.length >= 2), true);
+      assert.equal(window.groups.every(group => group.residentIds.every(id => typeof id === 'string' && id.length > 0)), true);
+    }
+  }
+});
