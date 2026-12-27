@@ -486,9 +486,9 @@ The photograph remains on the phone. The concern has a next step, but nobody has
 
 ## C2-22 — A notice for someone arriving late
 
-**Provisional window:** Monday 22 June, afternoon.  
-**Location:** Shetty home or another established meeting place where Isha is actually available.  
-**Cast:** Isha; if she is absent, the player can read the printed notice without an invented conversation.  
+**Provisional window:** Thursday 25 June, afternoon.  
+**Location:** Shetty home, where Isha is scheduled to be available.  
+**Cast:** Isha, if already introduced; otherwise the player can read the printed notice without an invented conversation.  
 **Mainline role:** Test whether someone who missed every earlier discussion can understand the current state without being given a false contact route or a history lesson.
 
 Isha has a draft notice on the table. It has a large heading, a simple diagram and three short lines:
@@ -935,51 +935,10 @@ She continues towards home. I carry the bag the rest of the way. The route is sh
 
 ## C2-31 — The thing a sign cannot do
 
-**Provisional window:** Wednesday 17 June, evening.  
-**Location:** Shetty home.  
-**Cast:** Isha, if scheduled and already introduced; fallback uses the printed draft without attributing a conversation.  
-**Mainline role:** Show the limit of a noticeboard: it can share settled information, but it cannot replace a real conversation when someone's situation does not fit the page.
+**Status:** Integrated into C2-22. Do not schedule as a separate encounter.
 
-Isha has pinned the latest notice beside the earlier version. The new one is shorter. It says what is being tested, shows the current route and leaves the review date visible.
+C2-22 already establishes the limit of the notice: it can explain the temporary layout and show what remains undecided, but it cannot answer every personal question or replace a conversation. Preserve that boundary in Isha's scene. Do not create a second notice-design scene or repeat the same choice sequence.
 
-A neighbour has read it and asked whether the bench will still be moved if someone needs the shaded seat for a longer rest. The notice does not answer that question.
-
-**ISHA:** I could add another paragraph. But then the next person will ask something the paragraph doesn't cover.
-
-She is not annoyed by the question. She thinks it reveals a limit in the design brief. The notice can explain the trial; it cannot predict every reason someone might use the square.
-
-I ask whether she wants to add a line saying people can ask questions.
-
-**ISHA:** That might help, if the residents decide where those questions should go. I don't want to print a contact name just because the page looks unfinished without one.
-
-She points to the diagram. It shows the bench and walking route, but not the length of time someone might want to sit, whether they are waiting for a friend, or whether they need shade for a particular reason.
-
-**ISHA:** A sign can tell someone where the bench is. It can't tell them whether another person needs it more.
-
-She says the notice should remain small enough to read. If the residents have a conversation about a specific concern, that conversation can carry the detail. The page should not pretend to be a substitute for listening.
-
-**CHOICE**
-
-- **Keep the notice limited to the facts of the trial.**  
-  **CANDY:** It can say what is changing and what remains undecided. The rest needs a conversation.  
-  **ISHA:** That's a clearer job for the page. It doesn't need to answer a question it cannot know.
-
-- **Add a short invitation to raise a concern, once the residents agree on the route.**  
-  Isha agrees, but leaves the line blank until there is an actual method. She will not invent a person to receive the comments.
-
-- **Try to include every possible situation.**  
-  She shows how quickly the page grows. The most important information gets pushed down. She decides not to turn the notice into a handbook.
-
-- **Leave the notice as it is and let the residents explain it when asked.**  
-  Isha accepts that for now. She says the page still needs to make the temporary status clear, but a conversation can handle the details that depend on the person.
-
-She removes one sentence that sounded like a promise about how the bench would be used. The notice now describes the trial and its limits. It does not tell people what they should want from the square.
-
-**ISHA:** The page can make the conversation easier to start. It can't have the conversation for us.
-
-If Isha is absent, Candy can read the same notice and see that it explains the layout but not every personal use. The fallback does not set a meeting flag or claim that a resident asked the question in Candy's presence.
-
-Isha saves the draft for the residents to review. The notice is useful because it is clear about what it knows and quiet about what it cannot decide.
 
 
 ## C2-32 — The hour when nobody stops
