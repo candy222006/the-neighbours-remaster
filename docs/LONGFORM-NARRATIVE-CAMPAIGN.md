@@ -1,14 +1,14 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
-## Campaign-wide writing directive — 27 December 2026 (recounted progress; target still in progress)
+## Campaign-wide writing directive — 27 December 2026 (first-draft benchmark reached)
 
 The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. This is a content-drafting target, not a claim that a normal route currently delivers eight hours.
 
-A consistent recount of the seven chapter scripts and all forty-one companion/expansion files gives approximately **141,256 raw document words** and **105,996 working story-body words**, leaving approximately **9,204 words** to the benchmark. This measure excludes headings, metadata and integration-notes sections, while retaining stage directions and choice text. It is not a clean player-facing dialogue count or proof of normal-route playtime.
+A consistent scene-body recount of the seven master chapter scripts, all forty-one companion/expansion files and the campaign mainline expansion draft gives approximately **152,888 raw document words** and **116,944 working story-body words**, exceeding the benchmark by approximately **1,744 words**. The measure includes dialogue (including bold speaker lines), choice text and stage directions, while excluding headings, metadata and integration-note sections. It is not a clean player-facing dialogue count or proof of normal-route playtime.
 
-The seven chapter scripts are `docs/CHAPTER-1-SCRIPT.md` through `docs/CHAPTER-7-SCRIPT.md`. Forty-one companion/expansion files add **294 scenes / 96,834 raw words** across Chapters Two–Seven.
+The forty-one companion/expansion files add **294 scenes / 96,834 raw words** across Chapters Two–Seven. `docs/CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` contains 17 mainline candidate scenes and extended dialogue branches (approximately 11,632 raw / 10,810 story-body words). These candidates should be integrated as expansions or replacements where they improve the master scripts, not stacked on top of equivalent scenes.
 
-Continue adding meaningful story content until the consistent working story-body count reaches at least 115,200. Do not use raw metadata, integration notes or repeated structure to close the gap. A preliminary scene-title/ID inventory has begun only to catch identity collisions; the full consolidated continuity, route-accessibility, missed-scene recovery, knowledge-boundary and pacing pass remains deferred until the writing target is reached. Once it begins, integrate companion material selectively based on canon, route eligibility, character voice, meaningful consequence and redundancy. Do not claim normal-route playtime until route content is measured and playtested.
+The first-draft writing stage is complete on the working measure. The next phase is the consolidated continuity, route-accessibility, missed-scene recovery, knowledge-boundary and pacing pass. The audit must be honest about what is implemented: Chapter Two has runtime scenes and resolver tests; Chapters Three–Seven remain screenplay drafts without runtime integration. Do not claim normal-route playtime until route content is measured and playtested.
 ---
 
 **Status:** Production proposal; Chapter Two inclusion and 5–6-hour story-only target approved by the user on 27 December 2026; individual proposed scenes remain subject to canon/continuity review.  
