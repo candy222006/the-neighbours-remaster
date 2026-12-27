@@ -880,33 +880,71 @@ Meera's closing line varies by choice:
 The scene ends without a group declaration of friendship. People drift back to their own plans.
 
 ## C3-16 — A place beyond the lane
-**Window:** Sunday night, 26 July 2026.  
+
+**Window:** Sunday evening, 26 July 2026; chapter-close transition after higher-priority scheduled character and family scenes have had their turn.  
 **Location:** Grandparents' home, veranda.  
-**Cast:** Ajja, Ajji; Candy.  
+**Cast:** Ajja and Ajji only when independently available and no unfinished higher-priority grandparent arc is being displaced; otherwise use the first-person closing narration without inventing a conversation.  
 **Thread:** Chapter close.
 
-Rain taps lightly against the veranda roof. Ajja is listening to the radio at a low volume. Ajji has moved the new cutting to a place where it gets indirect light.
+A light rain begins while I am on the veranda. Ajji moves a few pots farther under cover. Ajja folds the newspaper and looks towards the lane.
 
-Ajja asks whether Candy went into town today. The answer is up to the player.
+**AJJI:** It was sunny ten minutes ago.
 
-**CHOICE**
-- Tell him about the market and the places visited.
-- Mention Meera's photographs.
-- Say it was an ordinary day and leave it there.
+**AJJA:** It may be sunny again in ten minutes.
 
-Ajja does not turn the answer into a lesson.
+**AJJI:** That is not a forecast.
 
-**AJJA:** Good. A place should have ordinary days too.
+**AJJA:** I didn't say it was.
 
-Ajji asks whether the cutting looks better. Candy can say yes, or admit he cannot tell.
+Candy watches them move around each other. Neither asks the other to stop what they are doing. Ajji knows which pots need shelter. Ajja knows where the veranda leaks when the rain comes from this direction. Their routines overlap without becoming one routine.
+
+Ajji asks whether I have been going into town. Ajja asks whether I have taken the road past the bus shelter. The questions are not a test of how much of the town I have explored.
+
+**CHOICE — What do you tell them?**
+
+- **Tell them about a place you have started recognising.**  
+  Ajja asks what makes it familiar. Ajji asks whether it is somewhere I would go again. I can describe the route, a sound, a shopfront or a small detail. They listen without turning it into a list of places I should visit next.
+
+- **Mention Meera's photographs, if Candy has met her and learned about the essay.**  
+  Ajji asks whether the photographs show the town as it is on an ordinary day. Ajja asks whether the person taking them liked the final sequence. The conversation refers only to details Candy actually learned; it does not claim he attended a private edit or saw a print he never encountered.
+
+- **Say it was an ordinary day and leave it there.**  
+  **AJJA:** Good. A place should have ordinary days too.  
+  Ajji nods and returns to the pots. Candy does not have to turn the month into a report.
+
+Ajja says the town changes even when nobody is making a point of it. A shop changes its sign. A road gets easier to cross after the rain stops. Someone starts taking a different route because their usual one is crowded. None of these things means the town has become a different place overnight.
+
+**AJJA:** Sometimes you notice something because it changed. Sometimes you notice it because you finally had time to look.
+
+Ajji moves one cutting closer to the wall, where it will get indirect light. She asks whether it looks better.
+
+I can say yes, or admit I cannot tell.
 
 **AJJI:** Neither can I, sometimes. That's why we wait.
+
+She says the cutting is doing well enough, but she is not going to declare it ready just because a few leaves have appeared. If it grows, she will decide where it belongs. If it does not, she will try again with another one. She does not ask Candy to water it or take responsibility for it.
+
+Ajja watches the rain reach the edge of the lane. A person hurries past with an umbrella held at an angle. A scooter waits for the water to run off the road before turning. The town is not holding still for the chapter to end.
+
+**CHOICE — How do you spend the last few minutes of the evening?**
+
+- **Stay on the veranda with them.**  
+  The conversation moves to dinner, the weather and whether the radio is too loud. The ordinary evening continues without needing a final speech.
+
+- **Step to the gate and watch the rain for a moment.**  
+  Ajja remains on the veranda. He tells me to take care near the wet step. I look down the lane, then return when the rain gets heavier.
+
+- **Go inside and leave them to their routine.**  
+  Ajji says dinner will be ready soon. Ajja turns the radio back up slightly. Neither treats my leaving as a rejection.
+
+The chapter does not end with a promise that I know the whole town. I have only spent a month moving through some of its places, and there are still roads I have not taken. I know a few people better than I did before. I have seen their work change, watched them disagree, and learned that the parts of their lives I witness are only pieces of much longer days.
 
 **CANDY (thought):** A month ago, the town beyond this lane was mostly a direction. Now I have a few places I can picture without looking at a map. Not because I have seen everything. Because I have started to notice how people move between the things they already know.
 
 The chapter closes with a quiet sense of expanded familiarity, not a claim that Candy knows the whole town.
 
----
+**End-of-chapter knowledge rule:** Later dialogue may refer to the photo essay's first edit only if Candy encountered the relevant Meera convergence scene or learned about the outcome through an established shared conversation. No character may assume Candy saw a photograph, heard a private exchange, or accompanied an outing merely because the scene exists in this screenplay. This close must not pre-empt an unfinished Ajja/Ajji arc; if either is unavailable, retain the closing narration and let their established arc continue independently.
+
 
 ## Main-story accessibility additions
 - C3-06 is now a main-story anchor. It gives a brief project recap if Candy missed the earlier Chapter Two print-size conversation.
