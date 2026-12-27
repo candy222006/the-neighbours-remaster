@@ -95,3 +95,17 @@ test('successful home interactions save the updated active visit after any time 
   assert.ok(timeGate >= 0 && timeGateEnd > timeGate && saveCall > timeGateEnd, 'all successful actions save after the optional time advance, including no-cost actions');
   assert.ok(action.indexOf('activeNeighbourVisit = result.state') < saveCall, 'the updated visit state must be saved');
 });
+
+
+test('starting a new game in a save slot clears any previous neighbour-home visit before saving', () => {
+  const start = main.indexOf('function startNewGameInSlot(id: string): void');
+  const end = main.indexOf('\nfunction relationshipLabel', start);
+  const handler = main.slice(start, end);
+  const clearVisit = handler.indexOf('activeNeighbourVisit = endNeighbourHomeVisit(activeNeighbourVisit)');
+  const resetFeedback = handler.indexOf('neighbourHomeActionFeedback = null');
+  const resetWorld = handler.indexOf('state = freshState()');
+  const save = handler.indexOf('save(true)');
+  assert.ok(clearVisit >= 0 && resetFeedback > clearVisit && resetWorld > resetFeedback && save > resetWorld, 'the old visit and feedback must be cleared before a fresh state is saved');
+  assert.match(handler, /\$\('#home-exploration-modal'\)\.hidden = true/);
+  assert.match(handler, /selectedHomeHotspot = null/);
+});
