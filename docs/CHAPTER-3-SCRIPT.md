@@ -172,44 +172,64 @@ She drafts a short reply that is courteous and final. No legal advice is given t
 
 ## C3-05 — A town seen from the market
 
-**Window:** Week Two, any market morning; optional solo outing.  
-**Location:** Morning market.  
-**Cast:** Candy; background vendors. Meera is not placed at the market; any later reference to her project is conditional on Candy having met her.  
-**Thread:** A self-directed town observation that echoes Meera's photographic questions without turning Candy into her assistant.
+**Window:** Week Two, Wednesday morning; optional companion outing from Meera's scheduled green-path visit.  
+**Location:** Green path, then the morning market.  
+**Cast:** Meera, Candy; background vendors. If Candy has not met Meera, use the existing first-meeting recovery at the green path before the outing.  
+**Thread:** Meera's photographic research and the difference between observing a place and assuming ownership of its people.
 
-The market is already busy when I arrive. A vendor is lifting a tarpaulin away from a stack of crates. Someone is carrying a paper bag with both hands, holding it away from a wet patch on the ground. The flower stall is bright enough to catch my eye from the entrance, but the narrow aisle beside it is crowded.
+Meera is at the green path when I arrive. She has her camera in her bag, not in her hands. The morning light is soft, and she is looking at the path as if she is trying to decide whether she has seen it properly yet.
 
-I slow down before walking through. The first thing I notice is the colour: flowers, fruit, plastic baskets, the painted lettering on a shop sign. Then I notice the quieter details. A worker moves empty crates out of the path. Someone waits for a customer to finish counting coins. A child tries to keep a paper bag from touching the wet ground.
+If Candy has already met her, she recognises him and asks whether he is heading towards the market. If this is their first meeting because the earlier introduction was missed, she introduces herself and explains that she is a freelance photographer. She has been collecting images during the monsoon, but she is still deciding what the project is about.
 
-The market is not one scene. It is several small tasks happening close enough to interrupt one another.
+**MEERA:** I'm going to the market. Not for a photo walk. I need to buy something, and I want to see the place at this hour.
 
-I stop near the flower stall. The vendor is arranging the display, moving a few stems from one bucket to another. I do not take a photograph. I do not know whether the person would want to be included, and there is no reason to turn an ordinary purchase into an image.
+She asks whether I want to come. If I decline, she goes alone and the main chapter continues. If I join, we take the longer route towards the market.
 
-A little further along, water has gathered beneath an awning. The puddle reflects the striped fabric above it. A pair of footprints crosses the reflection, then disappears as someone steps around the edge.
+At the market, Meera takes time before lifting the camera. She watches the movement of customers, the way vendors move crates out of the rain, and the difference between a crowded aisle and a quiet one.
 
-I think about the photographs Meera showed me, if I have met her. She had been interested in what happens between the obvious moments. If I have not met her, the market still gives me the same thought on its own: a place is not only what catches the eye first.
+**MEERA:** The first time I came, I took the obvious picture. Flowers, colour, people, everything happening at once.
+
+**CANDY:** What's wrong with that?
+
+**MEERA:** Nothing. It's just the picture everyone expects. I want to see what happens between the obvious moments.
+
+A vendor she knows asks whether the photographs are for an advertisement. Meera says they are still part of a personal project. The vendor is comfortable with a photograph of the flower display, but does not want their face included. Meera accepts the distinction without making a scene.
+
+She puts the camera away again. A person is lifting a tarpaulin over a stack of crates. Someone else is carrying a paper bag with both hands, holding it away from a wet patch on the ground. A worker moves empty crates out of the aisle. The market is not one scene. It is several small tasks happening close enough to interrupt one another.
+
+**MEERA:** I can photograph the flowers. I can ask before including someone. Or I can wait until the aisle clears. I don't have to decide that a busy place means nobody gets a say.
+
+We stop near the edge of the market. Water has gathered beneath an awning. The puddle reflects the striped fabric above it. A pair of footprints crosses the reflection, then disappears as someone steps around the edge.
+
+Meera notices it but does not lift the camera immediately.
+
+**MEERA:** That might be enough for one picture. A place can show that people have been here without showing their faces.
 
 **CHOICE — What do you notice?**
 
-- **Watch the people moving things through the aisle.**  
-  The route changes each time a crate is moved or someone stops to pay. Nobody controls the whole space. People make small adjustments because they know what they are carrying and where they need to go.
+- **Tell her the display itself has enough character.**  
+  **CANDY:** The flowers are already doing the work. You don't need a portrait to make the picture feel alive.  
+  **MEERA:** True. The hands arranging them might be enough, if the person is comfortable with that too.  
+  She makes a mental note of the display but does not take the photograph while the vendor is working.
 
-- **Look at the details left behind after people move on.**  
-  Wet footprints, a folded sheet of cardboard and a cleared patch beneath the awning show that the market has been used even when nobody is standing in the frame. The absence of a person does not make the place empty.
+- **Ask whether the project becomes harder without portraits.**  
+  **MEERA:** Harder, maybe. Not impossible. I can show how a place is used without treating every person in it as part of my material.  
+  She points to the wet footprints near the entrance. Someone has carried something heavy through here. The place has evidence of people without needing to show their faces.
 
-- **Stay with the flower display.**  
-  The colours are easy to notice, but the work is in the hands arranging them and the buckets being shifted to make room. I can appreciate the display without assuming that the person making it wants to become part of a photograph.
+- **Ask whether a picture without people can still feel lived-in.**  
+  Meera looks at the puddle again. **MEERA:** Of course. The trick is not to pretend that an empty frame means nobody was here. It means I chose a moment when nobody was in the frame.
 
-- **Take the longer route through the market.**  
-  The wider aisle is less crowded, though it takes me past fewer stalls. I reach the other end without squeezing through the narrowest part. The longer route is not always slower in the ways that matter.
+- **Stay quiet and let her work.**  
+  Meera waits until the aisle clears, takes one photograph of the reflection and checks it once. She lowers the camera without asking me whether it is good.  
+  **MEERA:** That's enough for today.
 
-I buy something small, or leave without buying anything. The scene does not require a purchase. The market continues around me, with people arriving, leaving, carrying, waiting and changing direction.
+If Candy joined her, Meera asks whether he wants to walk back by the longer road. If he declines, she heads home alone. If he joins, the conversation turns to ordinary things: a shop that has changed its sign, a road that is easier to cross now that the rain has eased, and whether the flowers will last until evening.
 
-If Candy has met Meera, he may mention one of these observations the next time they meet during her scheduled home window. She can respond to the detail without claiming Candy has taken a photograph or completed research for her. If they have not met, the scene remains a self-contained town visit.
+If Candy declined the outing, the scene can be replayed only through the next eligible green-path window; do not imply that he accompanied Meera or saw the market photographs. The main chapter still proceeds through the scheduled Meera scenes and their own recaps.
 
-The market does not become a photo walk or an assignment. I leave with a better sense of how many different routines can occupy one narrow aisle at the same time.
+The scene closes on Meera putting the camera away. The chapter does not reward the player for persuading her to take more photographs. Her restraint is part of the work.
 
-**Continuity and consequence:** Candy is alone in this scene. Do not place Meera at the market outside her schedule or imply that a vendor has consented to a portrait. No photograph, client task or Meera-project flag is created.
+**Continuity and consequence:** Meera is available at the green path in her scheduled Wednesday-morning window; the market visit is a story-specific outing from that location, not an ambient market schedule. If Candy has not met her, this is the first-meeting recovery and must set the appropriate meeting flag once. If Candy declines, she goes alone. A vendor's permission applies only to the flower display, not to identifiable portraits. The outing does not make Candy Meera's assistant or co-author.
 
 
 ## C3-06 — The print that looked right on a phone
