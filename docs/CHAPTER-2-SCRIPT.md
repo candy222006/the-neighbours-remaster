@@ -2512,7 +2512,7 @@ He tells Candy about a site visit where a client had sent a close photograph of 
 
 **KIRAN:** If I had told them what I thought from the photograph, they might have paid to repair the wrong place.
 
-He says the first useful question is often not "what is broken?" but "what exactly did someone see, and when?" The next question belongs to the person qualified to inspect the issue. A neighbour can report a concern without becoming an investigator.
+The next question belongs to the person qualified to inspect the issue. A neighbour can report a concern without becoming an investigator.
 
 Candy asks whether people find that answer frustrating.
 
@@ -2520,7 +2520,31 @@ Candy asks whether people find that answer frustrating.
 
 He says he has learned to explain the boundary before anyone assumes he has taken responsibility. It can feel awkward, especially when the person is asking because they trust him. He does not want to punish that trust. He wants to keep it by being accurate.
 
-**KIRAN:** If I say "I can take a look," I need to say what kind of look. If I mean a neighbour's glance, I should not let someone hear "professional inspection."
+The phone vibrates again. Kiran turns it over and reads the message. It is a follow-up from the client. They have asked whether he can simply confirm that the surface is cosmetic so they can decide whether to postpone the work.
+
+He reads it once more, then opens the reply field.
+
+**CANDY:** They're asking the same question again?
+
+**KIRAN:** They're trying to make a decision with the information they have. I understand why. But repeating the question doesn't give me a better photograph.
+
+He types a sentence, pauses, and deletes it. The first version says that the change is probably superficial. He looks at the photograph again, then shakes his head.
+
+**KIRAN:** "Probably" is the word that gets repeated as "he said it was fine."
+
+He starts again. He writes that the photograph shows a visible surface change, but does not establish its cause or whether any underlying issue is present. He can discuss a site visit and the scope of an inspection separately; he cannot certify the condition from the image. He reads the message aloud, not to ask Candy to approve it, but to hear whether it says more than he knows.
+
+**CANDY:** It sounds less reassuring than the answer they wanted.
+
+**KIRAN:** It is less reassuring than a guess. It is more useful than one.
+
+He sends it. There is no dramatic relief afterwards. The message is delivered; the question remains open until someone with the right responsibility can inspect the place. Kiran puts the phone down and returns to the drawing.
+
+He explains that a professional boundary is not a way to avoid helping. It is a way to make sure the help offered is real. If he can inspect something, he will say what the inspection covers. If he can only make an observation, he will call it an observation. If the issue belongs to another specialist, he will say that too.
+
+**KIRAN:** People can decide what to do with an honest limit. They can't make a good decision with a promise I had no basis to give.
+
+He does not ask Candy to remember the wording or repeat it to anyone. It is simply how Kiran handles his work, even when a short answer would be easier.
 
 He closes the plan and leaves it beside his work bag.
 
