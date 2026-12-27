@@ -56,8 +56,8 @@ test('save v11 preserves legacy slot migration and supplies wardrobe defaults to
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /version: 11/);
   assert.match(main, /SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v11-'/);
-  assert.match(main, /PREVIOUS_SLOT_KEY_PREFIXES = \\['neighbours-remaster-slot-v10-', 'neighbours-remaster-slot-v9-', 'neighbours-remaster-slot-v8-'\\]/);
-  assert.match(main, /wardrobe: normalizeWardrobeState\\(candidate\\.wardrobe\\)/);
+  assert.match(main, /PREVIOUS_SLOT_KEY_PREFIXES = \['neighbours-remaster-slot-v10-', 'neighbours-remaster-slot-v9-', 'neighbours-remaster-slot-v8-'\]/);
+  assert.match(main, /wardrobe: normalizeWardrobeState\(candidate\.wardrobe\)/);
 });
 
 test('wardrobe preview remains first-person and does not add a player avatar', async () => {
