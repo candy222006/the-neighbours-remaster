@@ -1,5 +1,14 @@
 # Chapter Two — Mainline Expansion (First Draft)
 
+## Consolidation status — 27 December 2026
+
+The 16 standalone mainline scenes in this file have been copied into **Section 3A of `docs/CHAPTER-2-SCRIPT.md`**. The master screenplay is now the narrative source of truth; edit the master rather than this source draft to avoid divergent copies. C2-41 remains an optional alternate morning route and is also included in the master under the optional alternate-route subsection. The architecture table below is retained as a planning record. These scenes are not implemented in runtime.
+
+**Duration remains unmet:** the integrated Chapter Two mainline scene-body count is approximately 21,100 words including the three existing anchors, branches and stage directions. The target is 72,000–86,400 player-facing authored words on a normal route. Continue expanding meaningful progression; do not treat integration as proof of the 5–6-hour target.
+
+---
+
+
 **Status:** Active narrative draft; provisional, not locked canon and not implemented.  
 **Campaign window:** 15–28 June 2026.  
 **Purpose:** Build the user's approved **5–6 hours of main authored story** for Chapter Two, excluding free-roam, travel, everyday activities and optional side encounters.  
