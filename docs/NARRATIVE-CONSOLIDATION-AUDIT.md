@@ -694,7 +694,7 @@ Current selected-branch route-text estimates: **39,041 shortest / 39,414 represe
 
 C2-60 gained 222 words showing Isha's own visual-design tests at thumbnail and doorway scale. The implied second question asking Candy to select a version was removed; the scene retains one major choice and Isha's own design authority.
 
-Current selected-branch route-text estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,562 words** across 39 designated mainline units. The 72,000-word minimum remains **32,727 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+Current selected-branch route-text estimates: **39,333 shortest / 39,657 representative / 40,012 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,571 words** across 39 designated mainline units. The 72,000-word minimum remains **32,667 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
 
 
 ## Latest Chapter Two count and story expansion override — 28 December 2026
@@ -708,7 +708,7 @@ The latest content additions are C2-19 (Ananya's home/family rhythm), C2-26 (coo
 
 - **C2-53:** aligned all four writer-only dialogue variations with the continuity contract. Devika independently sends a short acknowledgment and reviews the actual question the next morning in every variation; Candy's response changes tone only. This removes a hidden outcome branch.
 - **C2-42:** reviewed for distinct personal consequence. Deepa's own school-work observations, her plant-care boundaries and her refusal to assume public-space maintenance already give the scene a clear arc. No expansion was added because more shade/plant explanation would repeat the square discussion.
-- **Route update:** C2-53's variation block increased by five net manuscript words. Current selected-branch route text is 39,273 shortest / 39,641 representative / 39,996 longest; full-section inventory is 50,562 words. This is a screenplay estimate, not runtime verification.
+- **Route update:** C2-53's variation block increased by five net manuscript words. Current selected-branch route text is 39,333 shortest / 39,657 representative / 40,012 longest; full-section inventory is 50,571 words. This is a screenplay estimate, not runtime verification.
 
 
 ## C2-59 and C2-53 review — 28 December 2026
@@ -722,6 +722,12 @@ The latest content additions are C2-19 (Ananya's home/family rhythm), C2-26 (coo
 
 A fresh parser selects one non-menu variation from each of 28 flowing-dialogue blocks, one branch at each of seven major choices and one attended callback per conditional state. It counts all 39 designated mainline units, C2-28 afternoon only, and excludes first-meeting recoveries, author/continuity notes, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy sections. Result: **40,710 shortest / 41,016 representative / 41,252 longest words** (about 2 h 50 min / 2 h 51 min / 2 h 52 min at 240 wpm).
 
-This is a full scheduled-mainline selected-path estimate, not a guaranteed/typical route or measured playtime. It assumes all 39 scenes are attended and full cast availability at C2-01/C2-12. It supersedes the 40,045 alternate count and the older 39,273/39,641/39,996 baseline. The 5–6-hour normal-playthrough target remains at least 31,290–45,148 words away; missed scenes increase the required content.
+This is a full scheduled-mainline selected-path estimate, not a guaranteed/typical route or measured playtime. It assumes all 39 scenes are attended and full cast availability at C2-01/C2-12. It supersedes the 40,045 alternate count and the older 39,333/39,657/40,012 baseline. The 5–6-hour normal-playthrough target remains at least 31,290–45,148 words away; missed scenes increase the required content.
 
 C2-53 and C2-42 were reviewed and intentionally left unchanged: their current scenes already express distinct personal decisions and consequences. The next priority is the Chapter One prologue/intro issue raised in prior playthrough feedback, followed by further mainline expansion where genuine character progression is missing.
+
+
+## C2-54 decision independence and C2-55 schedule correction — 28 December 2026
+
+- **C2-54:** Kavya's decision to prepare a smaller second batch is now stated in the mainline scene without requiring Candy to ask an optional follow-up. The decision remains based on the bakery's own afternoon demand and waste considerations; Candy's purchase does not determine it. The selected-branch route adds 60 words on the shortest path and 16 on representative/longer paths; the full-section manuscript increases by 9 words.
+- **C2-55:** corrected the continuity note from a morning lake-walk schedule to the established Monday/Wednesday/Friday afternoon routine (with Sunday when the week allows), matching the scene window and its own dialogue. No schedule change is created.
