@@ -755,132 +755,53 @@ The residents have one more observation to consider. Nobody has been made respon
 **Provisional window:** Wednesday 24 June, late afternoon.  
 **Location:** Town square, during a period when families and children are actually around.  
 **Cast:** Deepa; Kabir only if his presence is established. Other children remain unnamed background figures.  
-**Mainline role:** Show that the square is used by people who do not attend adult discussions, without treating children as a single group or making Deepa their permanent organiser.
+**Mainline role:** Show how the square is used by people who do not attend adult discussions, without treating children as one group or making Deepa their permanent organiser.
 
-The square sounds different after school. There are more voices, but they do not form one conversation. A child is explaining something with both hands. Another is trying to balance a bottle on the low wall. Someone has left a school bag beside the bench while tying a shoelace.
+The square sounds different after school. Several conversations overlap. A child is explaining something with both hands; another is trying to balance a bottle on the low wall. A school bag rests beside the bench while its owner ties a shoelace.
 
-Deepa is standing near the edge of the open patch. She is not supervising the whole square. She has come through with a bag and stopped because she recognised someone.
+Deepa has stopped near the edge of the open patch with a bag in her hand. She is not supervising the square. She has recognised someone and paused to speak.
 
-If Kabir is present, he is trying to make a small paper spinner work in the breeze. It keeps turning sideways. He changes the fold and tries again. If he is not present, the scene stays with the other children and Deepa does not mention what Kabir would have done.
+**DEEPA:** This is why I don't like deciding what the space is for when nobody is using it.
 
-**DEEPA:** "This is why I don't like deciding what the space is for when nobody is using it."
+A child steps away from the bench to let someone carrying a parcel pass. Another moves towards the wall, leaving the middle open. The children are not following a plan. They are making small adjustments as they play and move around one another.
 
-She watches a child step away from the bench to give another person room to pass.
-
-**DEEPA:** "At this hour, the open patch is useful. At another hour, someone may want to sit there. Neither use has to win forever."
+If Kabir is present, he is trying to make his paper spinner work in the breeze. It turns sideways, drops, and makes him laugh. He folds one edge and tries again. If he is absent, the scene stays with the children Candy can actually see; Deepa does not invent an example from Kabir.
 
 I ask whether the residents should ask children what they want.
 
-**DEEPA:** "Yes, if we can ask without making them responsible for the answer. They can tell us what they enjoy. Adults still have to think about safety, access and what can actually be maintained."
+**DEEPA:** They can ask what they use the space for. That's different from asking them to decide what everyone should do with it.
 
-She points out that children do not all use the space in the same way. Some want to run for a few minutes. Some prefer to sit with a parent. Some pass through without stopping. A layout that suits one child may make another child's route awkward.
+She says children do not all use the square in the same way. Some run for a few minutes. Some sit beside a parent. Some pass through without stopping. A layout that suits one child may make another person's route awkward.
 
-If Kabir is present, he comes over to show the paper spinner. It works for a few seconds, then drops. He laughs and picks it up.
+A child near the wall asks Deepa whether the bench is going to move. Deepa says the residents are trying a temporary arrangement and have not decided on anything permanent. She does not promise that it will stay where it is.
 
-**KABIR:** "It needs more wind."
+The child asks whether the open patch will remain.
 
-Deepa does not turn his comment into a design proposal. She asks whether he wants to try again or take it home. He chooses to try once more.
+**DEEPA:** I hope people remember that it is useful. But I can't promise what the residents will decide.
+
+The answer is honest. The child returns to the game without asking for a vote.
 
 **CHOICE**
 
-- **Ask Deepa what she thinks the adults should observe.**  
-  She says they should notice whether children can move without being pushed into the walking route, whether a parent can wait without blocking someone else, and whether the open patch remains useful when no activity is happening. She does not propose a permanent play area.
+- **Ask Deepa what adults should observe at this hour.**  
+  She says they should notice whether children can move without being pushed into the walking route, whether someone waiting nearby blocks the path, and whether the open patch remains useful when no activity is happening. She does not propose a permanent play area.
 
-- **Ask a child what they are doing, if the child is already comfortable speaking.**  
-  The child explains their own game. The answer is specific to that child and that moment; it is not presented as a vote from every child in the neighbourhood.
+- **Ask the child what they are using the space for, if they seem comfortable answering.**  
+  The child explains their own game. The answer belongs to that child and that moment; it is not presented as the opinion of every child in the neighbourhood.
 
 - **Say the open patch should remain open for now.**  
-  Deepa says that is a reasonable temporary choice, but the residents should be honest that leaving it open is still a decision about how the space is used.
+  Deepa says that is a reasonable temporary choice. She adds that leaving it open is still a decision about how the space is used, not an absence of a decision.
 
 - **Stay back and watch without joining.**  
   The children continue their own activity. Deepa does not recruit Candy to supervise, and nobody asks him to settle a question on their behalf.
 
 As the group thins, the square changes again. One child leaves with a parent. Another stays near the wall. The bench is used for a few minutes, then left empty. Deepa picks up nothing that does not belong to her.
 
-**DEEPA:** "A shared place doesn't need one perfect purpose. It needs enough room for people to use it without having to ask permission for every small thing."
+**DEEPA:** A shared place doesn't need one perfect purpose. It needs enough room for people to use it without asking permission for every small thing.
 
-The scene closes on the ordinary movement of the square. The adults have another perspective to consider, but the children have not been made responsible for designing it.
+If Kabir is present, he finally gets the paper spinner to turn for a few seconds. He looks pleased, then takes it home rather than leaving it in the square. If he is absent, the scene closes on the ordinary movement of the children who were already there.
 
-Deepa asks whether I noticed how the children changed their games when more people arrived. I say one group moved towards the wall while another stayed near the open patch.
-
-**DEEPA:** "They adjusted. That doesn't mean the space was perfect. It means they found a way to keep playing."
-
-She says she does not want the residents to make a layout that assumes children will always behave predictably. Children may run, stop, change direction, or leave something behind for a moment. Adults should make reasonable room for that without turning the square into a playground that excludes everyone else.
-
-If Kabir is present, he comes back with the paper spinner and asks whether the breeze is stronger near the entrance. He tries it once, then decides the veranda is better. Deepa lets him make the choice. If he is absent, she describes no specific Kabir activity; the conversation stays with the children Candy has actually seen.
-
-**CHOICE — What does a good shared space allow?**
-
-- **A child to change direction without crossing the main route.**  
-  Deepa agrees that this is worth observing, but says the layout should not assume children will use only one patch.
-- **A parent to wait nearby without blocking the path.**  
-  She says that matters too. A parent should not have to choose between watching a child and leaving room for someone else to pass.
-- **A person to pass through without joining the activity.**  
-  Deepa says that may be the most easily forgotten use. Someone can be in the square without wanting to participate.
-- **A quiet moment when nobody is playing.**  
-  She agrees. The square does not need to be busy to be useful.
-
-She says the residents should avoid turning observations into rules about how children ought to behave. The space can support considerate use, but it cannot make every person move in the same way.
-
-When we leave, the paper spinner is back on the veranda table. Kabir has moved on to something else. Deepa returns to her own evening rather than staying behind to supervise the square.
-
-
-Deepa says she would like the residents to notice what happens when children are not playing too. The square should not be judged only during its busiest hour.
-
-**DEEPA:** "A child might use the open patch for ten minutes. Someone else might need it empty for the next hour. Both uses can matter."
-
-I ask whether she thinks the residents should add a small play object.
-
-She says she would not add something just to prove the square is child-friendly. Any object would need a clear purpose, a place that does not obstruct movement and someone who genuinely wants to look after it. She is not volunteering herself for that role.
-
-If Kabir is present, he says the square does not need a toy because he can bring something from home. Deepa smiles and says that is one child's preference, not a rule for everyone. If he is absent, she does not invent his opinion.
-
-**CHOICE — What should stay flexible?**
-
-- **The open patch.** Deepa says it should remain available for different uses.
-- **The bench position.** She says it can change if the route becomes awkward, but should not be moved casually every day.
-- **The time people use the square.** She says the residents should not assume the same arrangement works at every hour.
-- **The decision itself.** She agrees that a trial should allow revision, provided the residents explain what changed.
-
-She returns to her own plans for the evening. The square is not her project to supervise.
-
-Deepa says that the residents should also notice what children do when the square is not arranged for them. A child may invent a game around an ordinary wall or use the bench as a place to wait, not because an adult has assigned it that purpose.
-
-**DEEPA:** "The useful thing is not always the thing we planned."
-
-She says she would rather the residents keep a little flexibility than install something that makes the space harder to share. But flexibility should not mean that children are blamed whenever their play becomes inconvenient. Adults can set reasonable boundaries while still allowing children to use the place.
-
-If Kabir is present, he asks whether the square could have a place for his paper spinner. Deepa asks where he would put it without blocking anyone. He points to the veranda at home instead and decides that is easier. She does not promise to make the public square into a play area.
-
-The scene closes with the children moving on to their own activity. Deepa has another perspective to consider, not another task to manage.
-
-Deepa says she sometimes sees adults praise children for being "well behaved" when what they really mean is that the children did not take up much space. She does not want the square to be designed around the idea that the best child is the one who can be invisible.
-
-**DEEPA:** "Children should be able to use a place without being treated as a problem. But they also need to learn that other people use it too."
-
-She says the balance is not achieved by giving children the whole square or by asking them to stay at the edge. It comes from a layout that allows movement, a little play and a clear route through.
-
-I ask whether the residents should make a rule about noise.
-
-She says there is no need to invent one before a problem exists. Ordinary voices and play are part of a neighbourhood. If something genuinely becomes disruptive, the residents can discuss that specific situation rather than writing a rule for every possible afternoon.
-
-The scene ends with Deepa returning to her own plans. She is not assigned to supervise the square, and the children are not required to entertain the residents.
-
-Deepa says that the square should not make children feel they need an adult's permission for every harmless activity. At the same time, it should not make other people feel they have to move out of the way every time a game begins.
-
-**DEEPA:** "The balance is in the space, not in asking one group to disappear."
-
-She says the residents can keep a clear route and leave an open patch without assigning either one a single permanent use. Children can play in the space, adults can wait nearby, and people can pass through without joining.
-
-I ask whether she thinks the adults should explain this to the children.
-
-She says they can explain the practical boundaries when needed, but they should not give a speech about community values every time a child plays. Children learn from how adults share the place.
-
-If Kabir is present, he has moved on from the paper spinner and is making a small sign for his model bus stop. Deepa asks him to keep the paper scraps on the table. He does, then returns to his own idea.
-
-The scene ends with ordinary household life continuing around the model. The square remains a place the children can use, not a programme Deepa has to run.
----
-
+Deepa continues on her way. The adults have another perspective to consider, but the children have not been made responsible for designing the space.
 
 
 ## C2-25 — The message for people who are busy
