@@ -2541,6 +2541,14 @@ They have heard that residents are discussing the temporary square arrangement. 
 
 Kavitha says she can read a notice or answer a question when she is home, but she does not want to be treated as the person who speaks for every household that misses a meeting.
 
+She turns the lesson plan towards herself and checks the next day's page. A note in the margin reminds her to bring a different set of examples for one class. She says she has been adjusting the lesson in small ways because the students do not all understand a new idea at the same speed. She can prepare the material, but she cannot make every person arrive at the same point at the same time.
+
+Sandeep's phone lights again. He reads the message, types a short reply and puts it face down. He says his work has been like that all week: a quiet hour can become busy without warning, and a free evening can disappear if something needs his attention. He does not want to say yes to a meeting and then cancel at the last minute.
+
+**SANDEEP:** I'd rather say I can't make it than tell someone I'll come and leave them waiting.
+
+Kavitha agrees. She says there are things she would like to attend, but she has learned not to treat every invitation as an obligation. Sometimes she can read what happened afterwards and understand enough to take part the next time. Their absence from one discussion does not mean they have stopped caring about the place.
+
 **KAVITHA:** If I say I can't come, I don't want someone writing down that I agree with whatever was decided. I also don't want the whole discussion stopped until I can attend.
 
 She explains that the family uses the square at different times. Sometimes she walks through after returning from school. Sometimes Sandeep passes by after work. They do not always use the bench or stay long enough to talk to anyone. Their needs are ordinary, and they may change with the weather or what they are carrying.
