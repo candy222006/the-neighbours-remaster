@@ -2027,6 +2027,26 @@ The notes do not say that everyone agrees. They describe what happened. The resi
 
 If I did not see the morning view, the noticeboard note gives me the basic comparison: the entrance view was clear, while the green-path approach made the bench look closer to the route. It does not pretend I witnessed it myself.
 
+I stop beside the noticeboard long enough to read the rest of the sheet. The first lines describe the trial in plain language: the arrangement is temporary, the bench may be adjusted, and the open patch has not been assigned a permanent use. There is no list of people responsible for watching the square. There is no suggestion that someone must attend every review to have an opinion.
+
+A man standing near the board reads the heading twice. He looks towards the bench, then back at the paper.
+
+**MAN:** So they're still trying it?
+
+I say that is how I understand it. The note describes what the residents are observing, not a final decision. He nods and says he sometimes sits there after walking back from the market. The shade reaches the bench at a useful time, but he has also had to move his bag when people pass close behind him. He does not ask me to decide which matters more. He reads the note once more and walks towards the shop lane.
+
+A little later, a woman arrives with a folded umbrella tucked beneath one arm. She pauses near the open patch while a child rides a small bicycle in a slow loop. The child turns before reaching the bench, then stops to look at something near the tree. The woman waits without calling across the square. When the child starts again, she moves towards the path.
+
+The open patch has not been given a special purpose. It is simply space that can be used in different ways without needing to be filled. I notice that the bicycle can turn there, while the person with the umbrella can wait without standing in the walking line. Neither use lasts very long. A few minutes later, both have moved on and the patch is empty again.
+
+Two people approach the bench from opposite directions. One slows and shifts towards the tree. The other moves their bag closer to their side. They pass without speaking. It is a small adjustment, not a dramatic obstruction, but I can see why someone might record it. The route works. It also asks people to notice one another for a moment.
+
+I look back at the notes. They are not trying to turn these moments into a score. One records the narrow turn when the bench is occupied. Another says the notice is easier to read from the entrance than from the green-path side. A third describes how the open patch remains useful when the square becomes busier. They are different observations, not three votes for one answer.
+
+The paper does not say that everyone who uses the square has been asked. It does not claim that the people passing through agree with the residents. It only tells someone arriving now what is being tried and what remains undecided. That seems more honest than a notice that sounds finished.
+
+I stand near the edge of the path for another minute. The bench is still useful to the person sitting there. The open patch is useful to the child who has already left. The route is usable, though not invisible; people adjust when they meet. I cannot tell from one afternoon whether the bench should move, whether the notice needs a different position or whether the residents should leave the arrangement alone for longer. I can see what each question is asking.
+
 **CHOICE — What should the residents try next?**
 
 - **Move the bench slightly and observe the route again.**  
