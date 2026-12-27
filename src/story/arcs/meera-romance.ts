@@ -85,7 +85,7 @@ export function getMeeraIntimateEvent(
     has(flags, 'meera-romance-intimate-evening-complete') ||
     locationId !== 'meera-home' ||
     period !== 'EVENING' ||
-    !availableDays.includes(day) ||
+    !availableDays.includes(day)
   ) return null;
 
   return {
