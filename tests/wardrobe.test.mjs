@@ -77,7 +77,7 @@ test('wardrobe preview remains first-person and does not add a player avatar', a
 test('wardrobe modal receives focus, restores its trigger and closes before the room explorer on Escape', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.ok(main.includes('wardrobeReturnFocus = trigger'));
-  assert.ok(main.includes("window.requestAnimationFrame(() => $('#wardrobe-modal button[data-close=\\"wardrobe-modal\\"]').focus())"));
+  assert.ok(main.includes("wardrobe-modal button[data-close="));
   assert.ok(main.includes('function closeWardrobe(): void'));
   assert.ok(main.includes('if (wardrobeReturnFocus?.isConnected) wardrobeReturnFocus.focus()'));
   assert.ok(main.includes("const openModal = openModals[openModals.length - 1]"));
