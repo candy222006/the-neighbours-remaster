@@ -265,3 +265,11 @@ Adding C2-61's full 1,272 section words to the earlier Chapter Two explicit-choi
 The seven declared major player-facing choices remain C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60. The first parser pass selects one branch per choice, excludes non-prompt flowing-dialogue variation blocks, counts only C2-28's afternoon mainline segment and uses C2-14's completed-C2-12 close. It returns 24,405 shortest / 25,280 average / 27,799 longest section words. It still includes unresolved conditional/recovery text and stage directions; do not treat it as a verified route or playtime.
 
 C2-48/C2-37 now let Tara independently choose to bring both versions to rehearsal; C2-59 leaves Meera's scope decision to her; C2-53 leaves Devika's professional boundary to her. These scenes no longer create hidden player-choice branches.
+
+
+## Chapter Two route-parser correction and C2-28 expansion — 28 December 2026
+
+- **Parser correction:** the earlier 24,405 / 25,280 / 27,799 estimate is superseded. That pass mishandled numbered choice lists and conditional sections. The revised parser follows all 39 designated mainline units, excludes optional C2-04/C2-13/C2-41 and C2-28's optional morning segment, chooses one branch at each of the seven major choices, selects one response per non-menu flowing-dialogue variation, and resolves callbacks from prior mainline scenes.
+- **Current selected-branch route-text estimate:** 37,397 shortest / 37,770 representative / 38,140 longest (about 2 h 36 min / 2 h 37 min / 2 h 39 min at 240 wpm). It assumes the full 39-unit route and all three core shared-space residents available at C2-01/C2-12. This is not a runtime simulation or timed playthrough; rendered narration is not perfectly separable from action-style prose in the screenplay.
+- **C2-28 expansion:** added 566 words to the afternoon busy-view segment. The added beat lets Candy read the temporary notice, observe different ordinary uses of the open patch and understand why a clear route, a usable seat and an unassigned open area are separate questions. No extra choice, named NPC, responsibility or permanent layout decision was introduced.
+- **Duration gap:** the 72,000-word Chapter Two minimum remains 34,603 words above the shortest estimate. Continue distinct mainline development; do not pad or promote optional scenes.
