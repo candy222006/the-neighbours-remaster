@@ -140,3 +140,26 @@ test('mall location and visit history survive the existing normalisation and vis
   assert.equal(repeated.visitCount, 1, 'reopening in the same in-game period must not double-count');
   assert.equal(visits.getPublicPlaceVisitCount('mall', repeated.flags), 1);
 });
+
+
+test('mall experiences have distinct opening windows instead of being available all day', () => {
+  const flags = ['visited-mall'];
+  const ids = period => daily.activitiesAt('mall', period, flags).map(item => item.id);
+  assert.deepEqual(ids('MORNING'), [
+    'mall-matinee', 'mall-atrium-browse', 'mall-bookshop-browse',
+    'mall-photo-booth', 'mall-craft-workshop'
+  ]);
+  assert.deepEqual(ids('AFTERNOON'), [
+    'mall-matinee', 'mall-arcade-session', 'mall-atrium-browse',
+    'mall-bookshop-browse', 'mall-rooftop-garden', 'mall-photo-booth',
+    'mall-craft-workshop', 'mall-mini-bowling'
+  ]);
+  assert.deepEqual(ids('EVENING'), [
+    'mall-arcade-session', 'mall-atrium-browse', 'mall-rooftop-garden',
+    'mall-photo-booth', 'mall-mini-bowling'
+  ]);
+  assert.deepEqual(ids('NIGHT'), []);
+  assert.equal(daily.isPublicPlaceOpen('mall', 'MORNING'), true);
+  assert.equal(daily.isPublicPlaceOpen('mall', 'EVENING'), true);
+  assert.equal(daily.isPublicPlaceOpen('mall', 'NIGHT'), false);
+});
