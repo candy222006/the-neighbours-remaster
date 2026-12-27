@@ -739,3 +739,12 @@ Latest #267 head: `9a51e5040a633443b0114c2ac5e5e90d58b8dfbc` (30 commits ahead/0
 ### Verification refresh — #267 exact dependency count
 
 Post-commit compare against #256's branch reports #267 at 31 commits ahead and 0 behind (the prior 30-ahead figure in the preceding note was stale by one commit after the final numeric-regex correction). Exact feature head remains `9a51e5040a633443b0114c2ac5e5e90d58b8dfbc`; seven changed files; draft/open/mergeable; no Avi review. No tests/build/CI/manual/device validation or merge claimed.
+
+
+### Phase 1 visit-entry regression and activity-content alignment — 27 Dec 2026
+
+A follow-up source audit caught a runtime regression from the visit-number helper refactor: the entry flow still referenced the removed local `visitPrefix` variable when recording a successful visit. Replaced it with the explicit household-scoped key `neighbour-home-visit:<homeId>:<visitNumber>` and added a source-level regression assertion for the helper call, key construction and absence of the stale identifier. This is an important entry-path correction; it has been committed but not executed in a running game.
+
+The same content audit found two household activities that contradicted the project's no-puzzle/board/card-game direction. The Shetty home now uses Kabir's wooden-block building activity instead of board games and half-finished puzzles. The Nayak home now offers a shared paper-model craft instead of board-game play. Existing stable hotspot IDs/story-memory keys were retained to avoid save compatibility breakage; only player-facing content changed. Added a content regression test across all neighbour-home descriptions, labels and authored responses.
+
+Latest #267 exact head: `691666ec0470fa5c5dab6ab732f3b78d3537adc1`; 35 commits ahead / 0 behind #256; eight files; open/draft/mergeable. PR description and changed-file list refreshed. #256 and #267 review lists remain empty. Tests are authored but not executed; no CI, build, manual playthrough, Android-device test or merge claimed.
