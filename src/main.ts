@@ -39,7 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
-import { WORKSPACE_APPS, getWorkspacePinnedAppIds, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceAppId, type WorkspaceSearchItem } from './world/computer-workspace';
+import { WORKSPACE_APPS, getWorkspacePinnedAppIds, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceSearchItem } from './world/computer-workspace';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -3225,7 +3225,7 @@ function renderComputerWorkspace(container: HTMLElement): void {
   container.append(searchPanel);
 
   const searchItems: WorkspaceSearchItem[] = [
-    ...COMPUTER_TASKS.map(item => ({ id: 'task:' + item.completionFlag, title: item.title, detail: item.description, appId: 'projects' as const, keywords: 'project task' })),
+    ...COMPUTER_TASKS.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag)).map(item => ({ id: 'task:' + item.completionFlag, title: item.title, detail: item.description, appId: 'projects' as const, keywords: 'project task' })),
     ...COMPUTER_ARTICLES.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag)).map(item => ({ id: 'article:' + item.id, title: item.title, detail: item.category + ' · ' + item.teaser, appId: 'browser' as const, keywords: 'article reading browser' })),
     ...COMPUTER_FILES.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag)).map(item => ({ id: 'file:' + item.id, title: item.name, detail: item.kind + ' · ' + item.description, appId: 'files' as const, keywords: 'file document reference' }))
   ];
