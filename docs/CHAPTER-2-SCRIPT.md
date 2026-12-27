@@ -3172,6 +3172,87 @@ I still do not know the names of the people who sat there. I know Nikhil's name,
 
 ---
 
+## C2-53 — The question that can wait until morning
+
+**Provisional window:** Tuesday 23 June, evening.  
+**Location:** Devika's home.  
+**Cast:** Devika; Candy. A client remains an unnamed voice/message and is not introduced as a recurring NPC.  
+**Mainline role:** Show Devika's professional life outside the shared-space agreement. She can be responsive without being available at every hour, and Candy's answer does not decide how she manages her work.
+
+Devika is at the dining table with a laptop open and a notebook beside it. A glass of water sits near the edge of the table. She has finished one document and is reading a second, moving between the screen and a printed page.
+
+She looks up when I arrive.
+
+**DEVIKA:** I'm almost done. Unless this page has decided to become longer while I wasn't looking.
+
+She saves the document and closes one tab. Another remains open with a few lines highlighted. She says she is checking a client's draft before sending it back tomorrow. It is not urgent, but she wants to leave a clear note rather than send a vague response.
+
+Her phone vibrates. She glances at the message, then turns the screen towards herself again.
+
+**DEVIKA:** That will be the same question in a different sentence.
+
+I ask what it is.
+
+She says a client has sent a message asking whether a small change to a document is acceptable. The question is not difficult, but the answer depends on a paragraph she has not finished reviewing. The client has also written that it should only take a minute.
+
+**DEVIKA:** It may take a minute to type. It might take twenty minutes to understand what the minute is attached to.
+
+She does not sound irritated with the person. She says people often ask for a quick answer because they do not know what information is needed. The problem begins when she replies before checking the context, then has to correct herself later.
+
+She turns the phone face down and returns to the printed page.
+
+**CANDY:** You could just answer tomorrow.
+
+**DEVIKA:** I could. I could also send a short message saying when I'll look at it. Those are different things.
+
+She says she has already told the client when she expects to review the draft. She does not want to ignore the message, but she also does not want to create the impression that every evening is an extension of the workday.
+
+She opens the message again and reads it once more. The client has added a second line: *Sorry, just thought I'd ask while I remembered.*
+
+Devika smiles slightly.
+
+**DEVIKA:** That part is familiar. People remember something at the exact moment you are trying to stop working.
+
+She says she does it herself sometimes. She has sent a message late in the evening because she did not want to forget a thought, then learned that the person receiving it might feel obliged to respond. She now tries to distinguish between writing something down for herself and expecting someone else to answer it immediately.
+
+**CHOICE — What do you say?**
+
+- **Suggest she acknowledge the message and give a clear time for the answer.**  
+  **CANDY:** You can let them know you saw it without answering the actual question tonight.  
+  Devika nods. She writes: *I've seen this. I'll check the paragraph with the rest of the draft and get back to you tomorrow.* She reads it once, removes an unnecessary apology and sends it.
+- **Ask whether the question is urgent enough to interrupt her evening.**  
+  Devika considers the message again. It does not mention a deadline or a decision that must be made tonight. She says she will leave it until morning and add it to the first part of tomorrow's work list.
+- **Suggest answering the simple part now and leaving the rest.**  
+  She says that can work when the simple part is genuinely separate. Here, the answer depends on the surrounding paragraph. She does not want to give a partial answer that sounds complete.
+- **Say nothing and let her decide.**  
+  She thanks me for not turning the message into another task. She puts the phone aside and finishes reading the page.
+
+She does not ask me to judge the client's request. The choice is about how she protects the quality of her own answer and the time she has already set aside.
+
+After a moment, she explains that the hardest part of professional boundaries is not saying no to a dramatic request. It is resisting the small exceptions that slowly become the normal arrangement.
+
+**DEVIKA:** One late message is not a problem. A hundred little exceptions can become a schedule you never agreed to.
+
+She says she likes her work. She likes being useful when a document is confusing or a person needs to understand what they are agreeing to. But if she answers everything immediately, she has less time to read carefully. The client receives a faster answer, not necessarily a better one.
+
+I ask whether people understand when she explains it.
+
+**DEVIKA:** Most do. Some need to hear it twice. That's all right. A boundary is not a punishment.
+
+She closes the laptop, but leaves the notebook open. There is one line on the page for tomorrow's work. She writes the client's name in the margin, then underlines the time she plans to review the document.
+
+The room feels quieter once the screen goes dark. Devika asks whether I have eaten. If I have, she offers tea; if not, she says there is food in the kitchen. She does not turn the evening into a work discussion again.
+
+Before I leave, her phone lights up once more. She glances at it, sees no new message and leaves it where it is.
+
+**DEVIKA:** Tomorrow is soon enough.
+
+She returns to the notebook, not to the client's message. The work is still there, but it can wait until the time she chose for it.
+
+**Continuity:** This is a personal work-boundary scene, separate from Devika's shared-space wording in C2-43. Do not make Candy responsible for managing her client, create a new client character, imply a legal emergency or grant Devika authority over the neighbourhood agreement. Her response choice may support a light friendship callback, not a professional obligation.
+
+---
+
 ### Optional alternate morning route — not an additional mandatory stop
 
 ## C2-41 — The road Kabir wants to keep
