@@ -819,47 +819,24 @@ The two visits have not produced one perfect answer. They have given the residen
 
 The sun is lower now. The shade has moved away from the bench and fallen across a strip of paving near the tree. A person stands there to finish a phone call, then moves on. Someone else pauses to adjust a bag before continuing along the path.
 
-I stop near the tree and look back towards the entrance.
+I had been thinking of the bench as the obvious place to pause. The person beneath the tree makes me reconsider that. A little shade, a view of the road or a moment to wait for someone can be enough. A person does not always need a seat.
 
-I had been thinking of the bench as the obvious place to pause. The person beneath the tree made me reconsider that.
+I stand near the tree and look towards the entrance. The bench is visible, but the path feels narrower because the tree and the seat line up. I move a little to the side. The route opens.
 
-She watches the person with the bag move away.
-
-**ANANYA:** But people pause wherever the place gives them a reason. A little shade. A view of the road. A moment to wait.
-
-I ask whether she wants more seating.
-
-**ANANYA:** Not necessarily. If we add a seat every time someone stops, the square will become furniture with a path left over.
-
-She asks me to stand near the tree and look towards the entrance. From there, the bench is visible, but the path feels narrower because the tree and the seat line up. I move a little to the side. The route opens.
-
-A person can stand somewhere for thirty seconds and still be using the space.
-
-She is trying to distinguish a place where someone pauses briefly from a place where they want to stay. A bench can support the second. It cannot be expected to solve the first.
+The person who stopped beneath the tree has already moved on. The square has not been rearranged, but I have noticed a use that would be easy to miss if I only looked at the furniture.
 
 **CHOICE**
 
-- **Keep the shaded edge open rather than adding another seat.**  
-  Ananya agrees that the open area can be useful without being assigned a permanent function. People can pause there without being forced into the walking line.
+- **Keep the shaded edge available rather than adding another seat.** The open area can be useful without being assigned a permanent function. People can pause there without being forced into the walking line.
 
-- **Move the bench slightly so the tree-side space feels less crowded.**  
-  She considers it, then asks whether the other approach would become narrower. She records the possibility without treating it as a decision.
+- **Consider moving the bench slightly so the tree-side space feels less crowded.** It may help one approach, but the other side still needs to be checked. This is an option, not a decision.
 
-- **Make room for a brief pause as well as a place to sit.**  
-  She likes the distinction. The design should not make every person who stops feel as though they are obstructing someone else.
+- **Make room for a brief pause as well as a place to sit.** The design should not make every person who stops feel as though they are obstructing someone else.
 
-- **Say the square is too small to accommodate every use.**  
-  She agrees. The aim is not to promise everything, but to make the trade-offs visible before the residents settle on an arrangement.
-
-I keep the thought in mind: *Keep the shaded edge available.* It does not need a painted boundary.
-
-Available is different from empty. Someone might need it for a minute. Someone else might need to pass through.
+- **Accept that the square is too small to accommodate every use.** The aim is not to promise everything, but to understand the trade-offs before the residents settle on an arrangement.
 
 I leave the square without deciding what should be moved. The open edge can remain useful without being assigned a permanent purpose.
 
-
-
-The person who stopped beneath the tree has already moved on. The square does not need to hold them there for the pause to have mattered.
 
 
 ## C2-30 — The way home with full hands
@@ -944,43 +921,9 @@ C2-19 now contains Ananya's two viable bench options, her professional recommend
 
 ## C2-35 — The wording before the trial
 
-**Provisional window:** Monday 22 June, evening.  
-**Location:** Devika's home.  
-**Cast:** Devika; Isha joins only if her actual schedule supports it and she has already been introduced.  
-**Mainline role:** Complete the communication handoff: the notice explains the trial, while any future agreement remains a separate decision.
+**Status:** Integrated into C2-25. Do not schedule as a separate encounter.
 
-Devika has placed the revised notice beside a blank sheet. The notice is short. It explains the temporary layout, shows the route and says that no permanent arrangement has been decided. The blank sheet is not a contract; it is where Devika has listed questions the residents may need to discuss later if they ever consider a shared contribution.
-
-**DEVIKA:** I want to keep these separate. The notice tells people what is happening now. The other questions only matter if the residents decide they want to make another arrangement.
-
-I ask whether anyone needs to sign anything before the trial.
-
-**DEVIKA:** Not for moving a temporary bench and observing how people use the space. If they later agree to an expense or a maintenance arrangement, that is a different decision. It needs clear terms and actual consent.
-
-If Isha is present, she reads the notice from a little distance. She says the temporary status is visible, but the sentence about no permanent duty is still too low on the page. Devika agrees that the boundary should not be hidden in small print.
-
-If Isha is absent, Devika reads the page aloud and notices the same issue herself. She moves the sentence into the main text and leaves the final layout for later review.
-
-**DEVIKA:** A disclaimer at the bottom can become a polite way of hoping nobody notices it.
-
-I ask whether the notice should say how people can raise a concern. I say it should, but only if the residents have actually chosen a contact route.
-
-**DEVIKA:** Exactly. We shouldn't invent a process because the page looks incomplete.
-
-She explains that the residents already have ordinary ways of speaking to one another. The notice can point to an established route once they confirm it, but it should not create a new official role or imply that one person must be available at all times.
-
-**CHOICE**
-
-- **Keep the notice limited to the temporary arrangement and the clear route.** Devika agrees. The notice can explain what is happening without pretending to settle future responsibilities.
-- **Make the no-permanent-duty boundary visible near the top.** She agrees. People should see the limit before they assume the trial has assigned them a task.
-- **Leave the contact line blank until the residents confirm the existing route.** Devika says that is better than naming someone who has not agreed to collect comments.
-- **Ask whether a short notice can prevent every misunderstanding.** Devika says it cannot. It can avoid creating one through careless wording and make it easier for someone to ask a question.
-
-If Isha is present, she adjusts the page hierarchy while Devika checks the meaning. Neither takes over the other's work. If she is absent, Devika keeps the wording and leaves the visual layout for a later check.
-
-The two sheets remain separate. Devika has not signed anything on behalf of the residents, and no agreement has been created. She has prepared language they can read, question and change.
-
-Before I leave, she says that a temporary trial can move forward without pretending the residents have already agreed to every possible future arrangement. The page should describe the present honestly and leave the future open.
+C2-25 now shows Devika's revised trial notice alongside Kavitha and Sandeep's note. Preserve the separation between a notice describing the present temporary arrangement and any future agreement about expenses or maintenance. No signatures, permanent duties, new coordinator or new contact system are created.
 
 
 
