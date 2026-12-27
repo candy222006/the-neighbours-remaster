@@ -3815,6 +3815,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'cafe') {
     if (!state.flags.includes('visited-cafe')) { toast('You have not visited the café yet.'); return; }
     if (state.mode === 'free-roam') {
+      if (!isPublicPlaceOpen('cafe', currentWorldPeriod(state.world))) { toast('The Corner Café is closed right now.'); return; }
       recordPublicPlaceMapEntry('cafe');
       state.world = travelToPlace(state.world, 'cafe');
       save(true);
@@ -3828,6 +3829,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'market') {
     if (!state.flags.includes('visited-market')) { toast('You have not visited the market yet.'); return; }
     if (state.mode === 'free-roam') {
+      if (!isPublicPlaceOpen('market', currentWorldPeriod(state.world))) { toast('The morning market is closed right now.'); return; }
       recordPublicPlaceMapEntry('market');
       state.world = travelToPlace(state.world, 'market');
       save(true);
@@ -3841,6 +3843,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'pharmacy') {
     if (!state.flags.includes('visited-pharmacy')) { toast('You have not visited the pharmacy yet.'); return; }
     if (state.mode === 'free-roam') {
+      if (!isPublicPlaceOpen('pharmacy', currentWorldPeriod(state.world))) { toast('Sahana Pharmacy is closed right now.'); return; }
       recordPublicPlaceMapEntry('pharmacy');
       state.world = travelToPlace(state.world, 'pharmacy');
       save(true);
@@ -3854,6 +3857,7 @@ $('#visit-location-button').addEventListener('click', () => {
   if (selectedMapLocation === 'bakery') {
     if (!state.flags.includes('visited-bakery')) { toast('You have not visited the bakery yet.'); return; }
     if (state.mode === 'free-roam') {
+      if (!isPublicPlaceOpen('bakery', currentWorldPeriod(state.world))) { toast('Kavya’s Bakery is closed right now.'); return; }
       recordPublicPlaceMapEntry('bakery');
       state.world = travelToPlace(state.world, 'bakery');
       save(true);
