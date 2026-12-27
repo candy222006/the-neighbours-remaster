@@ -1023,3 +1023,31 @@
 .clothing-store-wallet strong{color:#3c4b3c;font:600 20px Georgia,serif}
 .clothing-store-wallet>span:last-child{margin-left:auto;color:#746c5e;font-size:10px}
 @media(max-width:700px){.clothing-store-menu{grid-template-columns:1fr}.clothing-store-interior{max-height:94%;padding:14px}.clothing-store-card{padding:12px}.clothing-store-wallet{flex-wrap:wrap}.clothing-store-wallet>span:last-child{width:100%;margin-left:0}}
+
+
+/* Premium boutique: a quieter showroom presentation, deliberately distinct from Mitra Garments. */
+.boutique-interior{width:min(900px,96vw);max-height:92vh;overflow:auto;padding:clamp(16px,2.6vw,28px);border:1px solid #c5a56c66;background:linear-gradient(145deg,#29251f,#171a19 70%);color:#eee5d5;box-shadow:0 26px 80px #000a}
+.boutique-header{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;padding-bottom:16px;border-bottom:1px solid #c9ad7b33}
+.boutique-header h2{margin:6px 0;color:#e9d3ad;font:clamp(22px,3vw,32px) Georgia,serif;font-weight:400}
+.boutique-header p{max-width:650px;margin:0;color:#c8c0b2;font:12px/1.65 Georgia,serif}
+.boutique-header>button{flex:0 0 38px;width:38px;height:38px;border:1px solid #c9ad7b55;background:#ffffff08;color:#ead9bd;font-size:22px}
+.boutique-welcome{display:flex;align-items:center;gap:13px;margin:15px 0;padding:12px 14px;border:1px solid #c9ad7b33;background:linear-gradient(90deg,#c9ad7b12,#ffffff03)}
+.boutique-mark{display:grid;place-items:center;flex:0 0 38px;height:38px;border:1px solid #c9ad7b66;border-radius:50%;color:#d9bf91;font-size:18px}
+.boutique-welcome p{margin:0;color:#d5c9b4;font:12px/1.6 Georgia,serif}
+.boutique-rack>.map-eyebrow{display:block;margin-bottom:10px;color:#cdb58e}
+.boutique-menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.boutique-outfit-card{display:flex;flex-direction:column;gap:10px;min-width:0;padding:15px;border:1px solid #c9ad7b3d;background:linear-gradient(160deg,#302c25,#1c211f)}
+.boutique-outfit-card.is-owned{border-color:#c9ad7b88;background:linear-gradient(160deg,#3b3528,#202722)}
+.boutique-outfit-heading small{display:block;margin-bottom:7px;color:#c5ad82;font-size:8px;font-weight:900;letter-spacing:.12em;line-height:1.5}
+.boutique-outfit-heading h3{margin:0;color:#f0dfc2;font:18px Georgia,serif;font-weight:400}
+.boutique-outfit-card>p{margin:0;color:#c9c4b8;font:12px/1.55 Georgia,serif}
+.boutique-outfit-card ul{margin:0;padding-left:17px;color:#e4d9c7;font:12px/1.6 Georgia,serif}
+.boutique-buy-button{margin-top:auto;min-height:42px;padding:10px;border:1px solid #c9ad7b77;background:#c9ad7b15;color:#ead8b8;font-size:9px;font-weight:900;letter-spacing:.09em}
+.boutique-buy-button:disabled{border-color:#ffffff20;background:#ffffff05;color:#a8a294;cursor:not-allowed}
+.boutique-wallet{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:12px;margin-top:15px;padding:11px 13px;border:1px solid #ffffff20;background:#111816}
+.boutique-wallet span{color:#c4b18e;font-size:8px;font-weight:900;letter-spacing:.13em}
+.boutique-wallet strong{color:#f0d4a4;font:20px Georgia,serif}
+.boutique-wallet small{justify-self:end;color:#aeb5a9;font-size:9px;text-align:right}
+.boutique-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;color:#a9a99e;font-size:8px;font-weight:900;letter-spacing:.1em}
+.boutique-footer button{min-height:38px;padding:9px 13px;border:1px solid #ffffff30;background:#ffffff08;color:#e7dcc9;font-size:8px;font-weight:900;letter-spacing:.1em}
+@media(max-width:700px){.boutique-menu{grid-template-columns:1fr}.boutique-wallet{grid-template-columns:auto auto}.boutique-wallet small{grid-column:1/-1;justify-self:start;text-align:left}.boutique-footer{align-items:flex-start;flex-direction:column}}
