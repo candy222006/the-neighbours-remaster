@@ -244,10 +244,11 @@ The scene ends with Ananya returning to work rather than turning the visit into 
 
 
 ## C3-04 — The professional version of no
+
 **Window:** Week One, Thursday evening; optional.  
 **Location:** Devika's home.  
 **Cast:** Devika; Candy.  
-**Thread:** Devika's work boundary.
+**Thread:** Devika's work boundary and the ordinary effort of protecting time.
 
 Devika is preparing notes for a professional deadline. Her phone lights up with a message. She reads it, places the phone face down and continues marking a document.
 
@@ -255,23 +256,66 @@ Devika is preparing notes for a professional deadline. Her phone lights up with 
 
 **DEVIKA:** Yes. But I can spare a few minutes.
 
+Beside the document is a handwritten list with three headings: *must do*, *can wait* and *not mine*. She has crossed out two items under the first heading and moved one to the second.
+
+**CANDY:** What's the third one?
+
+**DEVIKA:** The most useful category.
+
 She explains that someone has asked her to look over a matter outside her current work. The request is framed as a quick favour, but the details are incomplete and the person expects an answer before the end of the day.
 
-**DEVIKA:** The phrase 'just a quick look' has a remarkable ability to become an entire afternoon.
+**DEVIKA:** The phrase "just a quick look" has a remarkable ability to become an entire afternoon.
 
 She is not asking Candy to decide for her. She is working out how to decline without being needlessly abrupt.
 
+She says a professional matter has taken longer than expected. The work itself is manageable. The difficulty is that several people have begun treating her availability as unlimited because she answered one message quickly.
+
+**DEVIKA:** I don't think they're malicious. I think they have learned that if they ask again, sometimes the answer changes.
+
+**CANDY:** Does it?
+
+**DEVIKA:** Sometimes. That's why I have to be careful about what I say.
+
+She shows Candy the wording of a response, not the confidential details of the matter. It is short, polite and specific about when she can return to the request. She is considering whether to send it now or wait until she has completed the work in front of her.
+
 **CHOICE**
-- Suggest she ask for the full details before agreeing.  
+- **Suggest she ask for the full details before agreeing.**  
   **DEVIKA:** Sensible. Though I already know I don't have the time.
-- Say she can simply decline.  
+- **Say she can simply decline.**  
   **DEVIKA:** I can. The question is how clearly I need to say it.
-- Ask whether she feels guilty saying no.  
+- **Ask whether she feels guilty saying no.**  
   **DEVIKA:** Not guilty. Irritated that I have to explain a limit more than once.
 
-She drafts a short reply that is courteous and final. No legal advice is given to Candy; this is Devika deciding how to manage her own time.
+She reads the reply again. It does not accuse the other person of taking advantage. It says she cannot review the matter within the requested time and gives a realistic point at which she could respond if the person still needs help.
 
----
+**CHOICE — When should she send it?**
+
+- **Send it now, then return to the work in front of her.**  
+  **DEVIKA:** That's probably best. One answer, then I stop reopening it.  
+  She sends the reply and puts the phone face down again.
+
+- **Finish the current task first.**  
+  **DEVIKA:** I can do that, as long as I don't spend the next hour rewriting the message in my head.  
+  She marks the next section of her document and leaves the reply ready to send when she finishes.
+
+- **Move the request into the "not mine" column.**  
+  Devika looks at the list. **DEVIKA:** That is what the column is for. It doesn't mean the person is unimportant. It means I am not the right person to take this on.  
+  She writes a short note beside the request and closes the document.
+
+There is no dramatic confrontation. The person may be disappointed, but Devika has not made a promise she cannot keep.
+
+She leans back and looks at the crossed-out items.
+
+**DEVIKA:** The difficult part is that saying no doesn't always feel like a victory. Sometimes it just means I have an ordinary amount of work left.
+
+She asks Candy what he has been doing that day. If he gives a detailed answer, she listens and asks one follow-up question. If he says not much, she does not turn it into a lecture about productivity.
+
+**DEVIKA:** A day doesn't need a report to count as a day.
+
+She returns to the document. Candy can stay a little longer or leave. The scene's outcome is not a new promise of future legal help. Devika has protected a piece of time for herself.
+
+**Continuity and consequence:** This optional scene is about Devika's own professional workload, not legal advice for Candy. Missing it does not create a false approval or an obligation to help. C3-10 can introduce the later plain-language issue independently.
+
 
 # ACT II — PEOPLE HAVE THEIR OWN PLANS
 
