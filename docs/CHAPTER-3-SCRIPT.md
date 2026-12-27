@@ -40,6 +40,18 @@ The emotional movement is **curiosity → wider perspective → competing expect
 
 ---
 
+## Chapter-level choice map — 28 December 2026
+
+This is the authoritative interaction plan for the consolidated player-facing chapter. Keep only these three dialogue-choice moments:
+
+- **C3-09 — The request:** Candy's response to Meera's commercial-use offer; the choice changes how he supports her weighing paid work against her personal essay, while Meera retains the decision.
+- **C3-11 — Two layouts, one room:** one consolidated choice about the practical recommendation Ananya should present. The two draft choice blocks become one decision, not two consecutive menus.
+- **C3-12 — The picture that cannot be used:** Candy's response to the consent question; the choice must preserve the subject's right to decline and Meera's final control over her work.
+
+Every other provisional CHOICE block in this first-draft screenplay is response material to be rewritten as continuous dialogue, observation or a natural pause. It must not become a player prompt. Optional attendance and free-roam decisions remain in the world flow and do not need dialogue menus. Do not add prompts merely to make a conversation interactive.
+
+---
+
 # ACT I — THE TOWN OPENS OUT
 
 ## C3-01 — Rain on the other side of the lane
@@ -65,7 +77,7 @@ Ajja lowers the paper just enough to look over it.
 
 Ajji asks whether Candy has plans for the day. The question is ordinary, not a prompt to accept a quest. She mentions that Deepa had sent over a plant cutting and that the market looked lively after the rain.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask Ajja what the market road is like after rain.  
   **AJJA:** Slower. People look down more. You learn where the stones are uneven.
 - Ask Ajji about the cutting.  
@@ -100,7 +112,7 @@ She explains that she has been collecting images during the monsoon without deci
 
 She shows two frames of the same market entrance, one taken before a shower and one after. The second is less dramatic but has more people moving through it.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Say the second frame feels more lived-in.**  
   **MEERA:** Yes. It has less of a headline and more of a day.
 - **Ask whether the photographs need to tell a story or simply sit together.**  
@@ -136,7 +148,7 @@ She turns to another group. A woman is lifting a tarpaulin over a stall. A narro
 
 She says she has a habit of leaving a selection overnight before deciding whether it still makes sense. The photographs look different when she is no longer remembering the moment she took them.
 
-**CHOICE — What do you ask about the sequence?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask whether the photographs need to make sense individually.**  
   **MEERA:** Some of them should. But a sequence can also make a quiet image feel more complete. I don't want to write a paragraph beside every photograph explaining why I noticed it.
@@ -211,7 +223,7 @@ I try. The chair is in the way.
 
 **ANANYA:** There. That's the answer I needed.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask whether the second user has actually tried the fold-away arrangement.**  
   **ANANYA:** Not yet. I should stop guessing what they will tolerate and show them the space at the right scale.
 - **Say the permanent desk looks more practical.**  
@@ -227,7 +239,7 @@ She checks the measurements again. The first drawing is still attractive. It is 
 
 A message arrives from the client asking when they can expect the next version. Ananya replies with a realistic time. She does not promise to finish the plan that morning just because the client has asked.
 
-**CHOICE — How do you respond to her next step?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask what happens if she pushes back on the brief.**  
   **ANANYA:** Then I explain why. If they still want it, at least the decision is informed.
@@ -278,7 +290,7 @@ She says a professional matter has taken longer than expected. The work itself i
 
 She shows Candy the wording of a response, not the confidential details of the matter. It is short, polite and specific about when she can return to the request. She is considering whether to send it now or wait until she has completed the work in front of her.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Suggest she ask for the full details before agreeing.**  
   **DEVIKA:** Sensible. Though I already know I don't have the time.
 - **Say she can simply decline.**  
@@ -288,7 +300,7 @@ She shows Candy the wording of a response, not the confidential details of the m
 
 She reads the reply again. It does not accuse the other person of taking advantage. It says she cannot review the matter within the requested time and gives a realistic point at which she could respond if the person still needs help.
 
-**CHOICE — When should she send it?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Send it now, then return to the work in front of her.**  
   **DEVIKA:** That's probably best. One answer, then I stop reopening it.  
@@ -354,7 +366,7 @@ Meera notices it but does not lift the camera immediately.
 
 **MEERA:** That might be enough for one picture. A place can show that people have been here without showing their faces.
 
-**CHOICE — What do you notice?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Tell her the display itself has enough character.**  
   **CANDY:** The flowers are already doing the work. You don't need a portrait to make the picture feel alive.  
@@ -414,7 +426,7 @@ Isha has not decided that the colourful version is wrong. She is annoyed because
 
 She asks Candy to look at both sheets from the doorway.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Point to the place your eyes land first.**  
   Candy points to the decorative title on the first version and the main information on the second.  
   **ISHA:** So the first one wins attention. The second one wins usefulness. I need them to stop competing.
@@ -433,7 +445,7 @@ Isha explains that visual communication is not only making a page attractive. It
 
 She has not decided that the simple version is automatically better. She circles one decorative element that can remain without interfering with the information. She moves another to the bottom margin.
 
-**CHOICE — What should she preserve?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Keep the stronger visual identity, but give the information more space.**  
   Isha agrees. She keeps the colour and one illustration, but moves the decorative title away from the main instruction. The page still feels like the group's work, but the information has room.
@@ -481,7 +493,7 @@ Tara wants the group to hear the sound as it will be heard by someone sitting a 
 
 He offers me the spare earbud. The recording begins halfway through a transition. The pause sounds longer than Tara expected, but the phone speaker is small and the café is not quiet enough to judge the full arrangement.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask Tara to play the recording once more without changing the volume.**  
   **TARA:** That's what I've been trying to do. Stay on the same setting this time.  
   She plays the same section again. The pause is still there, but the sound is easier to compare.
@@ -546,7 +558,7 @@ I ask whether he thinks the road is unsafe.
 
 He says people often ask for the shortest route as if distance is the only thing that matters. A person carrying something, walking with a child or trying to avoid an uneven surface may choose differently. He does not want to recommend a route without knowing what the person needs.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask what information would make him use the shorter road.**  
   **KIRAN:** A clear temporary access route and an update on which side is open. I don't need a guarantee that nothing will change. I need to know what is expected now.
 
@@ -653,7 +665,7 @@ She types a short reply to Meera, then reads it aloud before sending.
 
 She suggests that the request state the intended use, where the image may appear, whether editing or reuse is allowed, and how the person can decline. The final form and any professional terms remain Meera's responsibility.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Emphasise that a person should be able to say no easily.**  
   **CANDY:** They should not have to explain why they don't want their photograph used.  
   **DEVIKA:** Yes. A request that makes refusal awkward is not a very good request.  
@@ -735,7 +747,7 @@ She shows Candy the two versions side by side. One is visually cleaner when the 
 
 She points to the door swing. It is still there, unchanged. The difference is that the new plan does not ask the person using the room to work around it.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask whether she is comfortable recommending the less striking layout.  
   **ANANYA:** I am. The presentation is not the room. I can make the drawing attractive without making the design precious.
 - Ask whether she will explain both versions to the client.  
@@ -822,7 +834,7 @@ Tara gives him a look.
 
 Tara admits that she has been treating the performance as if one missed rehearsal will undo the work. She decides to simplify one transition and let the group rehearse the parts they can all attend.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Tell Tara the adjustment sounds sensible.  
   **TARA:** It is. I just needed to stop treating it like a defeat.
 - Ask Rohan whether he always makes comments like that.  
@@ -911,7 +923,7 @@ Meera reads the question again.
 
 She says the reader's question is useful, but she does not want to explain every photograph until nothing is left for the viewer to notice. She is deciding whether the sequence needs a clearer transition or whether the quiet image should move.
 
-**CHOICE — What should the opening do?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Say the market photograph makes the town feel open and immediately recognisable.**  
   **CANDY:** It gives someone a place to begin. They can understand the setting before the quieter pictures arrive.  
@@ -934,7 +946,7 @@ Meera turns to the reader's question about the quiet image near the end. She con
 
 She writes a single sentence about the transition. It does not claim that the photograph proves anything about the people who use the town. It simply gives the reader a way to notice the pause.
 
-**CHOICE — How much should the captions explain?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Say the sequence feels connected without explaining every frame.**  
   **CANDY:** The pictures already feel like they belong together. The captions can help, but they don't need to do all the looking.  
@@ -994,7 +1006,7 @@ She lays the prints out again. The photograph that cannot be used is one she lik
 
 She has three questions to settle: whether the captions are accurate, whether the sequence still works without the excluded image, and whether the publication is asking her to remove something essential or simply fit the work into a real page.
 
-**CHOICE — How do you help her think through the missing image?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask whether she wants to explain why the image matters.**  
   **CANDY:** If it carries something the other pictures cannot, maybe you can explain that before deciding to remove it.  
@@ -1015,7 +1027,7 @@ The decision is not painless. Meera looks at the print one more time before plac
 
 She turns back to the captions. One sentence says the market was at its busiest. Another describes the reflection image as an empty street. Meera marks both for correction. She does not ask the publication to restore every word she wrote.
 
-**CHOICE — How should she respond to the proof?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask her to accept the proof because the photographs remain unchanged.**  
   **MEERA:** I could. But the captions are part of the work. If I let them say something I don't mean, the images will be asked to carry the wrong story.
@@ -1089,7 +1101,7 @@ She has two alternatives beside each other. One gives the desk better light. The
 
 She laughs at herself. The client has asked whether there is a way to keep both advantages. Ananya has tried, but every version moves the inconvenience somewhere else.
 
-**CHOICE — What should she ask the client to decide?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask which use matters most to the person who lives there.**  
   **ANANYA:** That's what I need to confirm. I shouldn't decide that from the drawing.  
@@ -1121,7 +1133,7 @@ She has also written a note to the client explaining why the original layout doe
 
 She explains the final version without turning Candy into a client representative. She has not promised that every future use will fit. She has written down what the plan supports and what would require a new decision.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask whether the client accepted the recommendation.**  
   **ANANYA:** They accepted the layout with the storage adjustment. They haven't promised never to change it. That's fine. A design is not a prediction that people will stay the same.
 
@@ -1225,7 +1237,7 @@ She points to the information that was difficult to read in the first proof. It 
 
 Isha says the group reviewed the revision. One person wanted the old version because it felt more complete. Another thought the new version looked too plain. Isha did not accept either reaction as a final answer. She asked them to read the page from a normal distance and find the information they needed without being told where to look.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask what the group found first.  
   **ISHA:** The date and the main instruction. That's what we needed. The illustration still catches the eye, just not before the information.
 - Ask whether she misses the original layout.  
@@ -1281,7 +1293,7 @@ A person passes behind us carrying a folded umbrella. Meera shifts the prints so
 
 She says that the publication has accepted the shorter sequence with the corrected captions. The payment is modest, and the feature is small. She is pleased that the images will be seen, but she does not describe it as a major breakthrough.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Stay and look through the prints with whoever is present.**  
   **MEERA:** I'm glad you came. It feels different when the photographs have to sit in a place with actual people moving through it.  
   If Ananya or Devika is present, they may each offer one observation, but neither is asked to speak for the town.
@@ -1322,7 +1334,7 @@ Candy watches them move around each other. Neither asks the other to stop what t
 
 Ajji asks whether I have been going into town. Ajja asks whether I have taken the road past the bus shelter. The questions are not a test of how much of the town I have explored.
 
-**CHOICE — What do you tell them?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Tell them about a place you have started recognising.**  
   Ajja asks what makes it familiar. Ajji asks whether it is somewhere I would go again. I can describe the route, a sound, a shopfront or a small detail. They listen without turning it into a list of places I should visit next.
@@ -1348,7 +1360,7 @@ She says the cutting is doing well enough, but she is not going to declare it re
 
 Ajja watches the rain reach the edge of the lane. A person hurries past with an umbrella held at an angle. A scooter waits for the water to run off the road before turning. The town is not holding still for the chapter to end.
 
-**CHOICE — How do you spend the last few minutes of the evening?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Stay on the veranda with them.**  
   The conversation moves to dinner, the weather and whether the radio is too loud. The ordinary evening continues without needing a final speech.
