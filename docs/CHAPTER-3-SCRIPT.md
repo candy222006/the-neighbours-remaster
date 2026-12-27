@@ -968,14 +968,61 @@ The convergence scene does not make Candy the reason the work succeeds. Meera ha
 
 
 ## C3-17 — The plan leaves the table
+
 **Window:** Week Four, Friday morning.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.  
 **Thread:** The client-room project reaches a practical handoff. This scene is main story and does not require Candy to have attended C3-03 or any optional Ananya conversation.
 
-Ananya has the revised plan open beside the first version. The client has replied to the comparison. They want the flexible layout, with one adjustment to the storage position. They have also asked whether the room can be rearranged later without needing another full redesign.
+Ananya has the revised plan open beside the first version. The client has replied to the comparison. They have used the room for several days and sent back a short note about what works and what still feels awkward.
 
-Ananya has answered that it can, within the limits of the measurements. She has not promised that every future use will fit. She has written down what the plan supports and what would require a new decision.
+The fold-away surface is useful. The cupboard opens. The chair can be moved. But the light from the window falls directly across the screen at the time the second user usually works.
+
+**ANANYA:** I asked when they would use the room. They said mornings. I heard "morning" and imagined the light at the time I visited. That was my mistake.
+
+She is not annoyed with the client. They could not describe the problem before they had used the room. Ananya could not know what the first drawing would miss until someone tried it.
+
+A second user has sent a small sketch. It is not technically precise. It shows where the chair tends to end up and how much clear space they need beside it. Ananya has underlined one part of the sketch.
+
+**ANANYA:** This is better than another paragraph.
+
+She explains that the client has been describing the room in terms of furniture, while the second user has shown the movement they make every morning: sit down, turn towards the window, reach for a notebook, then get up to use the cupboard. The sequence matters more than the furniture list.
+
+Ananya redraws the layout with that movement in mind. She leaves more space beside the chair and accepts that the desk will not sit perfectly centred.
+
+**CANDY:** Does it look less balanced?
+
+**ANANYA:** On the page, yes. In the room, it might feel much better.
+
+She has two alternatives beside each other. One gives the desk better light. The other gives the cupboard more room. Neither solves every problem.
+
+**ANANYA:** I prefer the one that doesn't make me choose.
+
+She laughs at herself. The client has asked whether there is a way to keep both advantages. Ananya has tried, but every version moves the inconvenience somewhere else.
+
+**CHOICE — What should she ask the client to decide?**
+
+- **Ask which use matters most to the person who lives there.**  
+  **ANANYA:** That's what I need to confirm. I shouldn't decide that from the drawing.  
+  She writes the question beside the two options and prepares to show the trade-off clearly.
+
+- **Suggest a smaller desk.**  
+  **ANANYA:** It might work, if the person can still use it comfortably. I won't reduce the furniture just to make the plan look tidy.  
+  She marks a smaller option but leaves it as a comparison, not the recommendation.
+
+- **Say both options seem reasonable.**  
+  **ANANYA:** They are. That's why I need one more answer before I choose.  
+  She keeps both drawings and writes one sentence explaining what each one makes easier.
+
+Ananya says she has learned to stop treating a clean drawing as proof that the room will work. A room is used at different times, by people with different habits. The design should make ordinary movement easier rather than ask everyone to remember a perfect sequence of furniture resets.
+
+**ANANYA:** I don't want the final drawing to look clever. I want the room to stop asking people to work around it.
+
+The client replies later that morning. They prefer the flexible layout, with the storage position adjusted so the chair can be left where the second user naturally finishes working. They understand that the desk will not be centred and that the room cannot provide a separate permanent workstation without losing the clear path to the cupboard.
+
+Ananya checks the measurements again. The fold-away surface stays. The chair has a reachable place that does not block the doorway. The cupboard can open without moving the desk. The room can still be used as a guest space, but the client must decide what they want to store there between visits.
+
+She has also written a note to the client explaining why the original layout does not work for all the stated uses.
 
 **ANANYA:** I used to think a handoff meant the other person had finally stopped asking questions.
 
@@ -983,14 +1030,16 @@ Ananya has answered that it can, within the limits of the measurements. She has 
 
 **ANANYA:** Now I think it means they have enough information to ask better ones.
 
-She explains the final version without turning Candy into a client representative. The fold-away surface stays. The chair has a reachable place that does not block the doorway. The cupboard can open without moving the desk. The room can still be used as a guest space, but the client must decide what they want to store there between visits.
+She explains the final version without turning Candy into a client representative. She has not promised that every future use will fit. She has written down what the plan supports and what would require a new decision.
 
 **CHOICE**
-- Ask whether the client accepted the recommendation.  
+- **Ask whether the client accepted the recommendation.**  
   **ANANYA:** They accepted the layout with the storage adjustment. They haven't promised never to change it. That's fine. A design is not a prediction that people will stay the same.
-- Ask what she learned from the first version.  
+
+- **Ask what she learned from the first version.**  
   **ANANYA:** That a drawing can be internally consistent and still misunderstand the people who will use it. I need to ask what happens on an ordinary Tuesday, not only what the room should look like in a photograph.
-- Ask whether she feels relieved to finish.  
+
+- **Ask whether she feels relieved to finish.**  
   **ANANYA:** A little. Mostly I'm glad I didn't keep defending the first idea just because I had spent time on it.
 
 Ananya opens the final note and reads the last paragraph aloud. It is brief. It explains the change, identifies the remaining choice and gives the client the information needed to decide what happens next. She does not include a line congratulating herself for solving the room.
@@ -1009,14 +1058,17 @@ Candy can congratulate her, ask whether she is ready for the next brief, or let 
 
 - Congratulate her.  
   **ANANYA:** Thank you. I'll accept that one without arguing.
+
 - Ask whether she is ready for the next brief.  
   **ANANYA:** After lunch. I have learned not to start a new room while I'm still mentally moving the furniture in the last one.
+
 - Let her put the drawings away.  
   She closes the folder and asks whether Candy wants tea. The work is finished for today.
 
 The client-room thread reaches a clear outcome without claiming the room will never need adjustment. Ananya has completed the agreed work, the client understands the limits, and neither person has been made responsible for predicting every future use.
 
----
+**Continuity and outcome:** The client has accepted the flexible layout with the storage adjustment. The room's morning light, chair movement and cupboard clearance are now accounted for, but future uses may still require a new decision. Candy can comment on what he sees; Ananya owns the professional recommendation and the handoff.
+
 
 ## C3-18 — The proof is not the photograph
 
