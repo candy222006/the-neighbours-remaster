@@ -822,6 +822,186 @@ If Candy missed the first observation, the late-afternoon version includes a bri
 ---
 
 
+
+## C2-29 — The edge of the shade
+
+**Provisional window:** Monday 15 June, evening.  
+**Location:** Town square, from the tree side.  
+**Cast:** Ananya, if scheduled and already introduced; otherwise the observation and choice are self-contained.  
+**Mainline role:** Add a second viewpoint to the first day's walk: where people pause is not always where the furniture is.
+
+The sun is lower now. The shade has moved away from the bench and fallen across a strip of paving near the tree. A person stands there to finish a phone call, then moves on. Someone else pauses to adjust a bag before continuing along the path.
+
+Ananya is looking at the space between the bench and the tree. She has a pencil tucked behind one ear, but no sketchbook open.
+
+**ANANYA:** "I keep drawing the bench as if it is the only place someone might stop."
+
+She watches the person with the bag move away.
+
+**ANANYA:** "But people pause wherever the place gives them a reason. A little shade. A view of the road. A moment to wait for someone."
+
+I ask whether that means she wants more seating.
+
+**ANANYA:** "Not necessarily. If we add a seat every time someone stops, the square will become furniture with a path left over."
+
+She is trying to distinguish a place where someone pauses briefly from a place where they want to stay. A bench can support the second. It cannot be expected to solve the first.
+
+She asks me to stand near the tree and look towards the entrance. From there, the bench is visible, but the path feels narrower because the tree trunk and the seat line up. I move a little to the side. The route opens.
+
+**ANANYA:** "That is the problem with a drawing. You can make the lines correct and still miss where a person stands."
+
+**CHOICE**
+
+- **Say the shaded edge should remain clear even if it is not marked as a path.**  
+  Ananya agrees. People should not have to follow a painted line to understand where they can pause. She notes that the open edge is part of the usable space.
+
+- **Say the bench should be moved so the tree-side pause feels less crowded.**  
+  She considers it, then asks whether the bench would block another approach. She records it as an option, not a decision.
+
+- **Say people should be able to stop briefly without being treated as obstacles.**  
+  Ananya smiles. "That's a good way to put it." She says the layout should not make every pause feel like someone is doing something wrong.
+
+- **Say the square is too small to accommodate every use.**  
+  She agrees that there are limits. The point is not to promise everything, but to make the trade-offs visible before the residents settle on an arrangement.
+
+She closes the pencil between her fingers and looks once more at the changing shade.
+
+**ANANYA:** "I think I was designing the furniture. I should be designing the space around the people too."
+
+She does not ask Candy to decide where the bench belongs. The next version of the sketch will show more than one place where a person might naturally stop.
+
+---
+
+## C2-30 — The way home with full hands
+
+**Provisional window:** Tuesday 16 June, evening.  
+**Location:** Market street and the approach to the residential lane.  
+**Cast:** Candy; Deepa may appear only if her schedule supports it. Other shoppers remain unnamed background figures.  
+**Mainline role:** Consider the through-route from the perspective of someone carrying things, without inventing a resident's private circumstances.
+
+The market street is easing towards evening. A few shop shutters are half lowered; others are still busy. Someone carries a paper bag in each hand. A person with a cloth shopping bag pauses near the edge of the road to let a scooter pass.
+
+On the walk back towards the neighbourhood, I notice how often people adjust their route by a small amount. They step around a bag, leave room for someone coming the other way, or wait rather than squeeze through a narrow gap.
+
+If Deepa is present, she has a small bag of groceries and walks at an ordinary pace. She does not turn the walk into a demonstration. She simply notices that the path is easier when people can see where they are going and do not have to carry things close to their bodies to avoid brushing against the bench.
+
+**DEEPA:** "People don't always arrive with empty hands."
+
+She says it lightly, then points out that a clear route matters to someone carrying groceries just as much as it matters to a child on a small bicycle. A place can look spacious when nobody is carrying anything.
+
+If Deepa is absent, the same observation belongs to Candy. He sees a person adjust the bag to pass a narrow section and realises that a route can be technically open while still being uncomfortable to use.
+
+**CHOICE**
+
+- **Say the path should allow two people to pass without one having to turn sideways.**  
+  Deepa agrees that this is a useful thing to observe, though the residents should not assume every section can be widened. The important part is identifying where the pinch point occurs.
+
+- **Ask whether people should be encouraged to leave bags on the bench while they adjust them.**  
+  Deepa says that may work for a moment, but a bench should not become the only place where someone can safely pause. A clear edge or nearby open area can matter too.
+
+- **Say the layout should be tested with ordinary things people carry.**  
+  Deepa likes the practical framing. She says there is no need to stage a test with props; residents can simply notice what happens during normal use.
+
+- **Say you had never thought about it.**  
+  Deepa replies that most people do not until they need both hands. "That's why it's useful to look at the place from more than one person's day."
+
+The conversation does not turn into a request for Candy to carry groceries or measure the path. He continues home with the evening traffic moving around him. The route is not an abstract line. It is something people use while living the rest of their lives.
+
+---
+
+## C2-31 — The thing a sign cannot do
+
+**Provisional window:** Wednesday 17 June, evening.  
+**Location:** Shetty home.  
+**Cast:** Isha, if scheduled and already introduced; fallback version uses the printed draft without attributing an earlier meeting.  
+**Mainline role:** Define the limits of the noticeboard as a communication tool; avoid repeating the earlier typography test.
+
+Isha has pinned the draft notice to a board at eye level. She steps back, then walks past it without stopping. She does it again, this time slowing down.
+
+**ISHA:** "You can make a notice readable and still make it useless."
+
+She points to the heading. It says the layout is temporary. The second line explains the clear route. The third says residents can raise a concern through the usual contact point.
+
+**ISHA:** "That answers the first three questions. It doesn't tell someone what to do if their situation is different."
+
+I ask whether she can add another line.
+
+**ISHA:** "I can. But every extra line makes the important part harder to find. A notice can't become a conversation with someone who has a specific question."
+
+She explains that she has been thinking about what a printed notice can and cannot do. It can tell people what is happening. It can show where the temporary route is marked. It can tell them that the arrangement is being reviewed. It cannot explain every exception, listen to a concern, or make someone feel heard.
+
+**ISHA:** "If the notice tries to answer everything, it becomes a wall of text. If it answers too little, people have to guess. The trick is knowing which questions belong on the page and which need a person."
+
+She asks me to read the notice once while standing near the entrance, then once from the side where someone might approach from the green path. The heading remains visible from both positions. The smaller text does not.
+
+**CHOICE**
+
+- **Keep the heading and the temporary status visible from both approaches.**  
+  Isha agrees. The most important information should survive a quick glance. She moves the smaller details lower on the page, but does not reduce their font size to make the layout look cleaner.
+
+- **Keep the contact instruction short and use the existing route only.**  
+  She agrees that a notice should not invent a new coordinator. She marks the wording for Devika to check against the residents' actual agreement.
+
+- **Remove the explanatory paragraph and keep only the essential information.**  
+  Isha says that would make the notice easier to scan, but it may leave people uncertain about what is temporary. She creates a shorter version to compare rather than deleting the explanation immediately.
+
+- **Leave the notice as it is until someone tries to use it.**  
+  She likes the idea of testing the page in context. "A finished file isn't the same as a useful notice."
+
+She saves both versions. One is more complete; the other is easier to scan. The residents will need to decide which trade-off is acceptable.
+
+The scene does not give Isha ownership of the residents' communication. She is responsible for the design work she has agreed to do, not for collecting responses or answering every question.
+
+---
+
+## C2-32 — The hour when nobody stops
+
+**Provisional window:** Thursday 18 June, late evening.  
+**Location:** Town square, seen from the edge of the green path.  
+**Cast:** Candy and Ajja; no other named resident is required.  
+**Mainline role:** Prevent the story from treating an empty square as evidence that it has no value.
+
+The square is quiet. The bench is empty. The noticeboard catches a little light from the road, but there is nobody standing close enough to read it.
+
+Ajja is with me on the way back from a short walk. He does not sit down. We stand near the path for a moment and listen to the leaves moving above us.
+
+**AJJA:** "If you came now, you might say nobody uses this place."
+
+I say that it is quiet.
+
+**AJJA:** "Quiet is true. Unused is a different thing."
+
+He points towards the bench. Earlier in the day, someone had left a folded newspaper there. It is gone now. The path has no one on it, but the ground still shows the faint marks of recent rain and footprints.
+
+**AJJA:** "A place can be useful because someone knows they can come here later. They don't have to be here every hour for it to matter."
+
+He says that he has sometimes come to the square and found nobody there. That has never made him think the place should be removed or filled with something else. He likes being able to pass through without being expected to stop.
+
+I ask whether he thinks the residents are spending too much time discussing it.
+
+**AJJA:** "Perhaps. Or perhaps they are learning to ask a better question. We will know when they stop trying to make every person agree about every minute."
+
+He does not dismiss the discussion. He only wants the residents to remember that a shared place can serve people who use it differently, including people who prefer not to gather.
+
+**CHOICE**
+
+- **Say the empty square feels peaceful.**  
+  Ajja agrees. He says quiet should remain one of the possible uses, not something the residents need to fill.
+
+- **Say the bench looks unnecessary when nobody is sitting there.**  
+  He asks whether you would say the same about a bus shelter when no bus is arriving. He does not insist the bench must stay, but he asks you to consider the value of something being available.
+
+- **Say the path is still useful even when nobody is walking through it.**  
+  Ajja nods. "That is what I mean. A place doesn't need an audience to have a purpose."
+
+- **Say you would rather head home.**  
+  He turns with you immediately. The scene does not require Candy to stay and admire the quiet.
+
+We leave the square as it is. There is no dramatic final image and no promise that tomorrow will be busier. The place is allowed to be quiet.
+
+---
+
+
 ## Editorial status
 
 - C2-15 through C2-18 are first-draft mainline candidates. Their provisional windows and fallback casting must be checked against current schedules and resolver priority before implementation.
