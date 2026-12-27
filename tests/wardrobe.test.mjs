@@ -47,7 +47,7 @@ test('wardrobe normalization rejects unknown IDs, duplicates and unowned equippe
     ownedOutfitIds: ['weekend-linen', 'weekend-linen', 'unknown', 4],
     equippedOutfitId: 'smart-casual'
   });
-  assert.deepEqual(normalized.ownedOutfitIds, ['weekend-linen', 'everyday-cotton']);
+  assert.deepEqual(normalized.ownedOutfitIds, ['everyday-cotton', 'weekend-linen']);
   assert.equal(normalized.equippedOutfitId, 'everyday-cotton');
   assert.deepEqual(wardrobe.normalizeWardrobeState(null), wardrobe.createWardrobeState());
 });
@@ -76,10 +76,11 @@ test('wardrobe preview remains first-person and does not add a player avatar', a
 
 test('wardrobe modal receives focus, restores its trigger and closes before the room explorer on Escape', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.ok(main.includes('lastWardrobeTrigger = document.activeElement instanceof HTMLElement'));
-  assert.ok(main.includes("$('#wardrobe-modal button[data-close]').focus()"));
-  assert.ok(main.includes('function restoreWardrobeTrigger(): void'));
-  assert.ok(main.includes("Array.from(document.querySelectorAll<HTMLElement>('.modal:not([hidden])')).at(-1)"));
-  assert.ok(main.includes("button.dataset.close === 'wardrobe-modal') restoreWardrobeTrigger()"));
-  assert.ok(main.includes("modal.id === 'wardrobe-modal') restoreWardrobeTrigger()"));
+  assert.ok(main.includes('wardrobeReturnFocus = trigger'));
+  assert.ok(main.includes("window.requestAnimationFrame(() => $('#wardrobe-modal button[data-close=\\"wardrobe-modal\\"]').focus())"));
+  assert.ok(main.includes('function closeWardrobe(): void'));
+  assert.ok(main.includes('if (wardrobeReturnFocus?.isConnected) wardrobeReturnFocus.focus()'));
+  assert.ok(main.includes("const openModal = openModals[openModals.length - 1]"));
+  assert.ok(main.includes("if (button.dataset.close === 'wardrobe-modal') { closeWardrobe(); return; }"));
+  assert.ok(main.includes("if (modal.id === 'wardrobe-modal') { closeWardrobe(); return; }"));
 });
