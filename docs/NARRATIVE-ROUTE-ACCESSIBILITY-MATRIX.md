@@ -72,7 +72,7 @@ Kabir's Saturday-evening Shetty-home arc takes priority over the callback. After
 - Do not require all six C2-13 callbacks to complete the chapter.
 
 ## Chapter Three — The town opens out
-**Current state:** Twenty master-script scenes. Thirteen are now main-story anchors (C3-01, C3-06, C3-09, C3-11, C3-12, C3-13, C3-14, C3-15, C3-16, C3-17, C3-18, C3-19 and C3-20); seven optional scenes remain. Companion drafts add 57 scenes across eight files. No Chapter Three runtime scene keys, flags, schedules or resolver entries exist.
+**Current state:** Twenty master-script scenes. Sixteen are now main-story anchors (C3-01, C3-02, C3-03, C3-06, C3-07, C3-09, C3-11, C3-12, C3-13, C3-14, C3-15, C3-16, C3-17, C3-18, C3-19 and C3-20); four optional scenes remain. Companion drafts add 57 scenes across eight files. No Chapter Three runtime scene keys, flags, schedules or resolver entries exist.
 
 
 ### Mainline spine
@@ -83,9 +83,9 @@ Kabir's Saturday-evening Shetty-home arc takes priority over the callback. After
 - The chapter expands the town beyond the residential lane without turning Candy into the manager of other people's work.
 
 ### Required knowledge and recovery
-- Meera's essay must be understandable even if Candy missed an earlier optional photograph conversation. Use a concise recap before asking Candy to comment on a sequence.
+- Meera's essay now begins in mainline C3-02; if a first-meeting recovery is required, use the established C3-05/C3-09 paths without claiming Candy attended the missed scene.
 - Consent decisions must be based on what Meera actually asked and learned; do not assume an image is approved because Candy saw it.
-- Ananya's client feedback must be grounded in a prior meeting or a clear recap. Candy must not become the designer or the client's representative.
+- Ananya's room-design progression begins in mainline C3-03 and continues through C3-11/C3-17. Client feedback must be grounded in the actual prior scene or a clear recap; Candy must not become the designer or the client's representative.
 - Kiran and Deepa's professional work remains theirs; do not assign Candy technical or school-administration tasks.
 
 ### Consolidation and pacing
