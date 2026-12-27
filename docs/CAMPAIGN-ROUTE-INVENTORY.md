@@ -178,3 +178,12 @@ This supersedes the 38,576 / 38,760 / 38,832 estimate. The 5–6-hour content ta
 C2-53's four non-menu dialogue variations now all converge on Devika's independent decision to acknowledge the message and review the document tomorrow; no variation creates a hidden player choice or changes the outcome. C2-42 was reviewed and does not need further expansion: Deepa's school-work perspective and her boundary around plant care already form a distinct personal consequence.
 
 The five-word net addition to C2-53 updates the selected-branch route estimates to **39,273 / 39,641 / 39,996** and the full-section inventory to **50,562 words**. The 72,000-word minimum remains 32,727 words above the shortest estimate.
+
+
+## Latest Chapter Two selected-path estimate — 28 December 2026
+
+A fresh parser selects one non-menu dialogue variation from each of 28 `FLOWING DIALOGUE VARIATIONS` blocks, one option at each of seven major choices, and one valid attended callback per conditional block. It includes all 39 designated mainline units, C2-28 afternoon only, and excludes first-meeting recoveries, author/continuity notes, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy sections. Current result: **40,710 shortest / 41,016 representative / 41,252 longest words** (approximately **2 h 50 min / 2 h 51 min / 2 h 52 min** at 240 wpm).
+
+This is a full scheduled-mainline selected-path estimate, not a guaranteed or typical route; it assumes all 39 scenes are attended and the full cast is available at C2-01/C2-12. It supersedes 40,045 (which used a different incomplete method) and the older 39,273/39,641/39,996 baseline. The 5–6-hour normal-playthrough target remains at least 31,290–45,148 words away, with a larger gap if scenes are missed.
+
+**Next narrative task:** audit and improve the Chapter One prologue/intro so the reason Candy came to his grandparents' home is clear, specific and emotionally grounded before the campaign's first generic-feeling conversation. Then return to mainline expansion; don't pad C2-53 or C2-42, which are already complete enough.
