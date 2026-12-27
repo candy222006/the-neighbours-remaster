@@ -209,7 +209,6 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 ];
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' | 'games' = 'messages';
 let battleState: BattleState = createBattleState();
-let battleFrame = 0;
 let battleStop: (() => void) | null = null;
 let battleCompletionRecorded = false;
 let selectedPhoneCalendarDay = '';
@@ -1019,7 +1018,7 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   stick.addEventListener('pointermove',e=>{if(stickPointer!==e.pointerId)return;const r=stick.getBoundingClientRect(),dx=(e.clientX-(r.left+r.width/2))/(r.width*.38),dy=(e.clientY-(r.top+r.height/2))/(r.height*.38);input.moveX=Math.max(-1,Math.min(1,dx));input.moveY=Math.max(-1,Math.min(1,dy));const knob=stick.querySelector<HTMLElement>('span')!;knob.style.transform='translate('+input.moveX*25+'px,'+input.moveY*25+'px)';});
   const endStick=()=>{stickPointer=-1;input.moveX=0;input.moveY=0;stick.querySelector<HTMLElement>('span')!.style.transform='';};stick.addEventListener('pointerup',endStick);stick.addEventListener('pointercancel',endStick);
   canvas.addEventListener('pointermove',e=>{mouse={x:e.clientX,y:e.clientY};});
-  canvas.addEventListener('pointerdown',e=>{if(desktop){input.fire=true;}});const pointerUp=()=>{input.fire=false;};window.addEventListener('pointerup',pointerUp);
+  canvas.addEventListener('pointerdown',()=>{if(desktop){input.fire=true;}});const pointerUp=()=>{input.fire=false;};window.addEventListener('pointerup',pointerUp);
   const keyDown=(e:KeyboardEvent)=>{const key=e.key.toLowerCase();if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright',' '].includes(key))e.preventDefault();keys.add(key);if(key==='r')reloadBattleWeapon(battleState);if(key===' '){input.fire=true;aimAtNearest();}};
   const keyUp=(e:KeyboardEvent)=>{const key=e.key.toLowerCase();keys.delete(key);if(key===' ')input.fire=false;};
   window.addEventListener('keydown',keyDown);window.addEventListener('keyup',keyUp);
