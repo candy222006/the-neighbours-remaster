@@ -413,13 +413,15 @@ Devika's wording test is carried into Isha's notice-design scene as a short writ
 **Provisional window:** Friday 19 June, morning.  
 **Location:** Ananya's home and garden, where she is scheduled for a break between client calls.  
 **Cast:** Ananya, if already introduced; otherwise Candy examines the two-view drawing without an attributed conversation.  
-**Mainline role:** Let Ananya present two viable options with visible trade-offs, then test whether the drawing helps a person arriving from either approach understand the space.
+**Mainline role:** Let Ananya present two viable options with visible trade-offs, then test whether the drawing helps a person arriving from either approach understand the space. Show her professional confidence without making her preference a decision the residents must accept.
 
 Ananya has two sheets on the table. Neither is marked as final. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.
 
+A pencil lies across the first page. There are small measurements beside the bench, a note about the tree's shadow and two arrows showing the directions people usually approach from. Ananya has drawn the same square twice, but the drawings do not feel like copies. The first is seen from the residential entrance. The second is seen from the green path.
+
 **ANANYA:** I could make either one look convincing if I only showed you the drawing.
 
-She places them side by side. The first page shows the square from the residential entrance. The second shows it from the green path.
+She places them side by side.
 
 **ANANYA:** I used to draw the layout from the view that made the room—or the place—look balanced. But a person doesn't arrive from a drawing. They arrive from somewhere.
 
@@ -427,44 +429,82 @@ She asks me to look at the entrance view first. The bench is visible, the notice
 
 **ANANYA:** Same place. Different first impression.
 
-She explains that a plan can be technically neat and still hide the moment when someone has to change direction. She wants the next version to show both approaches, not just the one that makes the layout look most convincing.
+I look again. From the entrance, the open patch seems generous. From the green path, the bench appears closer to the turn. The drawing has not changed the square. It has changed what I notice first.
+
+Ananya says she has been working on interior spaces for clients long enough to know how easy it is to make a room look calm in a plan. A chair can be moved three centimetres on paper. A person carrying a laundry basket cannot always move three centimetres sideways in real life. A doorway may be wide enough according to a measurement and still feel awkward when two people meet at it.
+
+**ANANYA:** A drawing is useful because it lets you test an idea before you move anything. It becomes a problem when people start treating the drawing as if it has already tested the idea for them.
+
+She points to the bench. The shaded position is comfortable for someone sitting there. The farther position leaves more room for people walking through, but the seat loses some shade later in the day. Neither option is absurd. Neither solves every use at once.
 
 I ask which of the two bench positions she prefers.
 
 **ANANYA:** I have a preference. I think the route should remain comfortable when the bench is occupied, even if that means the seat loses some shade later in the day. But I don't want the residents to mistake my preference for a guarantee.
 
 She points to two questions beneath the sketches:
+
 - Can someone pass comfortably while the bench is occupied?
 - Is there still a useful place to pause when the shade moves?
 
-The trial should help answer those questions through ordinary use. Nobody needs to stage a demonstration.
+The trial should help answer those questions through ordinary use. Nobody needs to stage a demonstration. She wants to see the bench used at the hours when people actually pass through, not ask someone to carry a bag back and forth for the sake of a photograph.
 
-**CHOICE**
+A phone vibrates on the table. Ananya glances at the screen and turns it face down.
 
-- **Ask her to state her recommendation clearly.**  
-  Ananya says she prefers the option that gives the route more room. She will explain the loss of shade rather than hide it.
+**ANANYA:** I have about twenty minutes before my next call. Enough time to show you this, not enough time to redesign the whole square.
 
-- **Ask her to present both options without ranking them.**  
-  She agrees that residents should see both before reacting to her preference. She will still answer honestly if they ask what she recommends.
+She says one of her clients recently asked her to make a room feel larger without removing any furniture. She had to explain that the room could feel less crowded, but the furniture still occupied the same physical space. They ended up changing the route through the room instead of changing the number of things in it.
 
-- **Suggest waiting until the trial has been observed.**  
-  She says the trial should carry real weight, but the drawings can help residents know what to look for.
+**ANANYA:** People sometimes ask for more space when what they really need is a better way through the space they have.
 
-- **Say neither drawing should be treated as the answer.**  
-  Ananya agrees. The drawings are proposals. The residents' experience of the space matters more than how finished the paper looks.
+She pauses, then looks at the drawings.
 
-She marks her preferred option with a small note, not a tick. She is willing to be clear about her view without making it the only reasonable answer.
+**ANANYA:** That's not automatically the answer here. The square isn't a living room. People aren't in it for the same reasons or for the same length of time. I just don't want to assume that moving one object solves every problem.
 
-I ask whether she would be disappointed if the residents chose the other option.
+I ask whether she would be disappointed if the residents chose the option she likes less.
 
 **ANANYA:** I would have an opinion. I don't have to win.
 
-She folds both sheets and puts them in a clear sleeve. The next step is to let the residents compare the options with the real space, not to make the drawings more persuasive.
+She says that a professional recommendation should be clear enough for people to question. If she hides her preference, the residents may think both options have exactly the same advantages. If she presents her preference as the only sensible choice, they may feel the decision has already been made.
 
-If Ananya is absent, the two drawings can be presented as alternatives with their stated trade-offs, but no personal recommendation is attributed to her and no meeting flag is set.
+**CHOICE — How should Ananya present the two options?**
 
-The proposal is ready to be tested. It is not a final layout, and Candy has not been appointed to choose it.
+- **Ask her to state her recommendation clearly.**  
+  **CANDY:** If you think one option works better, you should say so. They can still disagree.  
+  **ANANYA:** I prefer the option that gives the route more room. I'll explain the loss of shade rather than hide it.  
+  She writes *Ananya's recommendation* beside the second drawing, then adds one sentence about the trade-off. The preference is visible, but it is not disguised as a measurement or a decision made by everyone.
 
+- **Ask her to present both options before giving her preference.**  
+  **CANDY:** Maybe they should see what each one changes before hearing which one you like.  
+  **ANANYA:** That's fair. I'll explain the advantages and the compromises first. If they ask what I recommend, I'll answer honestly.  
+  She moves the two sheets apart and writes a short comparison beneath each. The residents can look at the options without having to agree with her before they understand them.
+
+- **Suggest waiting until the trial has been observed.**  
+  **CANDY:** The drawings can show what might happen, but the trial should tell them what actually happens.  
+  **ANANYA:** Yes. I don't want to pretend a drawing can replace an afternoon in the square.  
+  She keeps both sheets provisional. The measurements remain useful, but the next version will be informed by the residents' observations rather than by another round of speculative adjustments.
+
+- **Say neither drawing should be treated as the answer.**  
+  **CANDY:** They are ways to compare the choices, not a final layout.  
+  **ANANYA:** Exactly. A neat drawing can make an unfinished decision look finished.  
+  She writes *proposal only* at the bottom of both pages. The drawings can guide the conversation without becoming a promise.
+
+Ananya asks me to stand near the doorway and look at the two sheets once more. From this angle, the second drawing is easier to understand. She says that is why she wanted the entrance view included. Someone arriving from the green path should not have to guess what the layout looks like from the other side.
+
+She gathers the pages and places them in a clear sleeve. She will bring them to the residents when the next review happens, but she will not ask Candy to carry them around or explain them on her behalf.
+
+**ANANYA:** If someone disagrees with the drawing, I want them to tell me what they actually need from the space. Not just which line they dislike.
+
+Her phone vibrates again. She checks the message, replies with a short note and closes the sketchbook.
+
+**ANANYA:** That's my twenty minutes gone. Very efficient. I managed to discuss a bench and avoid finishing my client work.
+
+She says it lightly, without making Candy feel he has kept her from something important. She has chosen to take the break. Now she is returning to her own day.
+
+If Ananya is absent because Candy has not yet met her, the two drawings can be presented as alternatives with their stated trade-offs. Candy can compare the entrance and green-path views and identify which details remain uncertain. No personal recommendation is attributed to Ananya, and no meeting flag is set. Her first-meeting recovery remains available through the appropriate Chapter One route.
+
+The drawings stay in their sleeve. They are ready to be tested, not ready to be obeyed.
+
+**Continuity and consequence:** The chosen presentation style may be recalled when the residents review the trial. It must not determine which layout they choose. Ananya's professional preference remains distinct from the residents' decision, and Candy is never made the person who delivers or defends her proposal.
 
 
 ## C2-20 — The road in Kabir's model
