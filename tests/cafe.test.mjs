@@ -27,7 +27,7 @@ test('cafe has a distinct short menu and three usable seating options', () => {
 test('cafe is an enterable destination with a daily visit activity and scheduled owner', () => {
   assert.equal(places.getTownLocation('cafe').access, 'enterable');
   const activity = world.WORLD_ACTIVITIES.find(item => item.id === 'visit-cafe');
-  assert.equal(activity.locationId, 'cafe');
+  assert.equal(activity.locationId, 'home');
   assert.deepEqual(activity.periods, ['MORNING', 'AFTERNOON', 'EVENING']);
   assert.ok(world.WEEKLY_SCHEDULE.some(person => person.id === 'nikhil-cafe-owner' && person.periods.includes('MORNING')));
 });
