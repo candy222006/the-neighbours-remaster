@@ -1,14 +1,3 @@
-## Current handoff override — 27 December 2026 (Tuesday evening story scene and CI correction)
-
-- **Branch/PR:** `story/tuesday-evening-family-rhythm-main`, PR #190, based on main `a994b1934ddb00215f08665b550e4759fbc64263`. PR #187 remains a separate story change; exact-head CI on #187 passed on `97627ab041cde007ed8d9142b404fe1e2862f493` (run #52076608150). No merge performed.
-- **Story addition:** after either Tuesday afternoon homecoming route, Candy can help Ajji set the table, spend a quiet veranda moment with Ajja, or take private time upstairs. The three choices converge on Wednesday morning; quiet time is not treated as rejection or a missed event.
-- **CI finding:** initial PR #190 run #52077359859 passed all 440 tests and story/relationship validation but failed TypeScript build because `bedroom` was not yet a valid `BackgroundKey`. Corrective change adds a dedicated first-person bedroom scene treatment to the existing CSS scene system and registers the key; it does not add a player avatar or new asset.
-- **Files:** `src/story/chapter-1.ts`, `src/story/types.ts`, `src/style.css`, `tests/chapter-one-tuesday-evening.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, this handoff.
-- **Verification:** exact-head code CI run #52078041781 passed on `8132bee83446b18a715ee6ad1816de0a2b29ac51`: story/relationship validation, all 440 tests, TypeScript checking and production build. The handoff-only update records that verified code head; no runtime source changed after it. No manual playthrough or Android-device test claimed.
-- **Next story task:** continue Chapter Two route/knowledge/voice audit after this fix is green; don't expand Week One with repetitive family scenes merely to add word count.
-
----
-
 ## Current handoff override — 27 December 2026 (wardrobe and Mitra Garments merged)
 
 - **Main baseline:** `7e3274736a718bda108d596d59305c0aa8365825`.
@@ -19,6 +8,19 @@
 - **Verification:** wardrobe exact-head CI #52071942575 passed. Mitra Garments exact-head CI #52072807186 and #52072847824 passed story/relationship validation, TypeScript checks and production build. Post-merge main run #52073278943 was queued when this handoff was written. No manual playthrough or Android-device test is claimed.
 - **Next implementation:** premium boutique, reusing the same outfit ownership and wallet contract. Gym progression and hotel booking remain deferred; Mira's research recommendations are not automatic canon. Audio PR #153 remains paused; camera/cinematic overhaul and Android packaging remain deferred.
 - **Assets:** no new character art was generated or integrated. Existing character-art hold remains lifted for supplied assets, but the broader art/cinematic overhaul is still deferred.
+
+
+## Current handoff override — 27 December 2026 (Tuesday evening story scene and CI correction)
+
+- **Branch/PR:** `story/tuesday-evening-family-rhythm-main`, PR #190, based on main `a994b1934ddb00215f08665b550e4759fbc64263`. PR #187 remains a separate story change; exact-head CI on #187 passed on `97627ab041cde007ed8d9142b404fe1e2862f493` (run #52076608150). No merge performed.
+- **Story addition:** after either Tuesday afternoon homecoming route, Candy can help Ajji set the table, spend a quiet veranda moment with Ajja, or take private time upstairs. The three choices converge on Wednesday morning; quiet time is not treated as rejection or a missed event.
+- **CI finding:** initial PR #190 run #52077359859 passed all 440 tests and story/relationship validation but failed TypeScript build because `bedroom` was not yet a valid `BackgroundKey`. Corrective change adds a dedicated first-person bedroom scene treatment to the existing CSS scene system and registers the key; it does not add a player avatar or new asset.
+- **Files:** `src/story/chapter-1.ts`, `src/story/types.ts`, `src/style.css`, `tests/chapter-one-tuesday-evening.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, this handoff.
+- **Verification:** exact-head code CI run #52078041781 passed on `8132bee83446b18a715ee6ad1816de0a2b29ac51`: story/relationship validation, all 440 tests, TypeScript checking and production build. The handoff-only update records that verified code head; no runtime source changed after it. No manual playthrough or Android-device test claimed.
+- **Next story task:** continue Chapter Two route/knowledge/voice audit after this fix is green; don't expand Week One with repetitive family scenes merely to add word count.
+
+
+---
 
 ## Current handoff override — 27 December 2026 (ambient conversation join regression in review)
 
