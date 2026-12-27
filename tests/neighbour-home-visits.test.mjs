@@ -522,3 +522,22 @@ test('neighbour-home action time costs are classified centrally and exhaustively
   assert.ok(timeGate >= 0 && timeAdvance > timeGate && timeAdvance < timeGateEnd, 'only actions inside the shared time-cost classification advance the clock');
   assert.equal((handler.match(/advanceWorldTimeWithinNeighbourHomeVisit\(\);/g) ?? []).length, 1, 'a time-costing home action advances exactly once');
 });
+
+
+test('an active home visit rolls into a new day, clears only daily actions and restores cleanly', () => {
+  const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
+  const completed = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'veranda-plants', 'look', []);
+  assert.equal(completed.ok, true);
+  const sameDay = visits.synchronizeNeighbourHomeVisitDay(completed.state, 4);
+  assert.deepEqual(sameDay, completed.state, 'same-day synchronization preserves the completed-action ledger');
+
+  const nextDay = visits.synchronizeNeighbourHomeVisitDay(completed.state, 5);
+  assert.equal(nextDay.dayIndex, 5);
+  assert.deepEqual(nextDay.completedActions, [], 'new day clears only the daily action ledger');
+  const snapshot = visits.getNeighbourHomeVisitSnapshot(nextDay);
+  const restored = visits.restoreNeighbourHomeVisitSnapshot(snapshot, 5, { invited: false, familyAccess: false });
+  assert.equal(restored.dayIndex, 5);
+  assert.deepEqual(restored.completedActions, []);
+  const repeated = visits.performNeighbourHomeAction(restored, 'front-veranda', 'veranda-plants', 'look', []);
+  assert.equal(repeated.ok, true, 'the same daily activity is available again after rollover and reload');
+});
