@@ -140,7 +140,7 @@ app.innerHTML = `
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <section class="title-screen" id="title-screen" aria-label="The Neighbours main menu">
-      <div class="title-backdrop" aria-hidden="true"><img src="${titleBackdropAsset}" alt=""></div>
+      <div class="title-backdrop" aria-hidden="true"><img src="${titleBackdropAsset}" alt="" fetchpriority="high" decoding="async" draggable="false"></div>
       <div class="title-vignette" aria-hidden="true"></div>
       <div class="title-composition">
         <div class="title-brand">
