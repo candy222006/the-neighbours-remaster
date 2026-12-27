@@ -48,14 +48,15 @@ The current src/story/chapter-1.ts contains many more choice arrays than this ed
 
 ---
 
+**Opening motivation anchor (not a fifth central story choice):** P02 records one of three reasons Candy is looking forward to the longer stay. It is a light memory lens only; it does not change the route, score a relationship or lock later content. The four central choices listed above remain the chapter's major story decisions.
+
 ## Initial state (first-pass illustration)
 
 All flags begin false unless specified otherwise.
 
 ```text
-arrival_style = unset
+stay_motivation = unset
 inspected_family_photo = false
-asked_about_town = false
 met_ananya = false
 met_meera = false
 met_devika = false
@@ -271,210 +272,280 @@ The player is not required to be instantly sociable. Quietness, curiosity, warmt
 
 This prologue is a structural addition to the Chapter One screenplay only. It does not yet define runtime scene keys, flags, message payloads, schedule periods or save migration. Those are deferred until the whole campaign is stitched and the opening's final dialogue is written. The eventual implementation must preserve first-person Candy POV, landscape scene presentation, the existing family check-in system, and clean save progression.
 
+## Screenplay draft — P01 to P04 — 28 December 2026
+
+This is a first-person, screenplay-level draft. The motivation choice is a memory lens, not a route gate or a diagnosis of Candy's personality. It does not add a fifth central Chapter One decision.
+
+### P01 — The longer invitation
+
+**Time:** Evening before departure.  
+**Location:** Candy's family home.  
+**Characters:** Candy, Amma (Lakshmi), Nandini.
+
+[BG] An open travel bag rests on the bed. A few folded shirts are stacked beside it. The room is familiar and lived-in; this is not a dramatic packing scene.
+
+The invitation came a few days ago. Ajja had said that if I was coming, I should stay longer this time. Ajji had interrupted to say that I could stay only if I wanted to. They had both made it sound simple, as if a few weeks were no more complicated than a weekend.
+
+I said yes.
+
+Amma stands by the bag, checking whether I have packed enough for more than two nights.
+
+**AMMA:** They asked if you could stay for a few weeks this time. Not just come, eat, sleep and leave before the house gets used to you.
+
+**CANDY:** I know. I said yes.
+
+**AMMA:** I know you did. I'm only making sure you remember what you agreed to when Ajji starts asking where you've put everything.
+
+Nandini leans against the doorframe. She looks at the bag, then at me.
+
+**NANDINI:** Usually you arrive with one bag, say you remember the place, and leave before you can tell which neighbour lives in which house.
+
+**CANDY:** I remember the house.
+
+**NANDINI:** Exactly. The house. Not the people who live around it now.
+
+I think about the last few visits. They were good, but they were short. There was always a meal, a walk, a conversation with Ajja, and then the return journey. I remember the shape of the veranda better than I remember what an ordinary Tuesday looked like there.
+
+**CANDY:** I don't think I've spent enough time there as an adult to know what their days are actually like.
+
+Amma nods. She says the invitation is not an assignment. Ajja and Ajji are not expecting me to entertain them, and I do not have to spend every hour with them. They want me there because they want me there.
+
+**AMMA:** You can have your own days. They'll have theirs. That's the point of staying longer. Nobody has to turn every visit into an occasion.
+
+### P02 — What I am looking forward to
+
+The bag remains open. Nandini picks up a folded shirt and puts it back where it was, as if she has contributed something useful.
+
+**NANDINI:** So what are you actually looking forward to?
+
+**CHOICE — What appeals most about staying longer?**
+
+1. **Having unhurried time with Ajja and Ajji.**  
+   **CANDY:** I want to be there for the ordinary parts too. Not just the meals and the one outing everyone plans because I'm visiting.  
+   **AMMA:** Then don't try to make every evening special. Sit with them when nothing particular is happening. They'll like that.
+   [MEMORY] `stay_motivation = grandparents`
+2. **Seeing the neighbourhood as it is now.**  
+   **CANDY:** I remember bits of it, but I don't know what has changed or who lives there now. I'd like to find out without being shown everything in one afternoon.  
+   **NANDINI:** Good. Ajja will give you directions to one shop and consider the tour complete. You'll have to discover the rest yourself.
+   [MEMORY] `stay_motivation = neighbourhood`
+3. **Living at a different everyday rhythm for a while.**  
+   **CANDY:** I want a few weeks where the days don't have to be planned around a visit. I can settle in and see what each day becomes.  
+   **AMMA:** Then give yourself time. You don't have to fill the first day, or prove that you made the most of it.
+   [MEMORY] `stay_motivation = rhythm`
+
+The three answers lead to the same stay. They only establish what Candy is quietly hoping to find in it. No option is treated as more mature, sociable or rewarding than another.
+
+### P03 — Before the car leaves
+
+**Time:** Departure day, before the journey.  
+**Location:** Family home, entrance.  
+**Characters:** Candy, Amma, Nandini.
+
+Amma checks the side pocket of the bag and finds the charger where I put it. She does not repack anything. She only points out that the water bottle is still on the table.
+
+**AMMA:** Call when you reach. Not every ten minutes. Just when you get there.
+
+**CANDY:** I know.
+
+**NANDINI:** And don't send me a photograph of every meal. I know what rice looks like.
+
+**CANDY:** Only the interesting ones, then.
+
+**NANDINI:** There are no interesting meals at Ajji's house. There are meals, and then there is more food.
+
+Amma smiles and adjusts the strap on the bag. There is no long farewell speech. They know where I am going, they know I want to go, and we will speak again after I arrive.
+
+I step outside with the bag. The door closes behind me, and the car is waiting.
+
+### P04 — The road
+
+**Time:** Journey, late afternoon.  
+**Location:** Car, town approach.
+
+The first part of the journey passes in familiar fragments: a road I recognise, a stretch of shops, a bus stop that seems to have moved farther from the junction. The town grows quieter as the car leaves the busier road.
+
+The bag beside me makes the length of the stay feel real. I have brought enough to unpack, not just enough to get through a weekend. Nobody has sent me away. I agreed to come, and I am glad I did.
+
+I remember the grandparents' house clearly in some ways. I remember the gate, the veranda and the tree near the lane. I am less certain about the streets between them, or what the neighbours' lives look like now.
+
+The car turns into the residential lane. The road narrows beneath the trees.
+
+[TRANSITION] Continue into M01 — The turn into the lane.
+
 ---
 
 # MONDAY — ARRIVAL
 
 ## M01 — The turn into the lane
 
-**Time:** Late afternoon  
-**Location:** Town road → residential lane  
-**Characters:** Candy, driver optional (not required to be shown)
+**Time:** Late afternoon.  
+**Location:** Town road → residential lane.  
+**Characters:** Candy, driver optional (not required to be shown).
 
-[BG] View through the car window. The town road is busy but not congested: a bus pulling away, scooters, shop fronts, a fruit cart beneath a faded awning. The car turns onto a quieter residential road. The soundscape softens.
-
-[SFX] Traffic recedes. Leaves move overhead. A distant pressure cooker whistle; a dog barks once.
+[BG] View through the car window. The town road is active without being congested: a bus pulling away, scooters passing a fruit cart, shop fronts beneath awnings. The car turns onto a quieter residential road. Traffic recedes; leaves move overhead.
 
 I remember this road being narrower. Or maybe I was smaller.
 
-The houses come into view between trees and compound walls. Some details are familiar. Others aren't.
+The houses appear between trees and compound walls. Some details are familiar, others have changed enough that I cannot match them to the memory straight away. A pressure cooker whistles somewhere behind a gate. A dog barks once and settles.
 
-[CHOICE]
-1. **Look out at the houses.**  
-   Candy: *I try to match the houses to the scraps of memory I have. Nothing lines up perfectly.*
-2. **Check the time on my phone.**  
-   Candy: *The drive felt longer than I expected. I put the phone away before the car stops.*
-3. **Ask if we're nearly there.**  
-   Candy: *I lean forward a little.*  
-   Candy: "We're close, right?"
+On the earlier visits, this was the point where I started thinking about the return journey. This time the bag is beside me because I will be waking up here tomorrow, and the day after that, and the day after that.
 
-The car slows outside the Rao home.
+The car slows outside the grandparents' home.
 
 ## M02 — At the gate
 
-**Time:** Late afternoon  
-**Location:** Grandparents' house, front gate  
-**Characters:** Srinivasa, Saraswathi
+**Time:** Late afternoon.  
+**Location:** Grandparents' house, front gate.  
+**Characters:** Srinivasa, Saraswathi.
 
-[BG] A lived-in two-storey-or-single-storey family home, depending on final art. Shaded veranda, mature plants, a slightly weathered gate. Avoid a luxury-showroom appearance.
+[BG] A lived-in family home: shaded veranda, mature plants, a weathered gate and signs of ordinary use. Avoid a luxury-showroom appearance.
 
 The gate opens before I can reach for the latch.
 
 [PORTRAIT: Srinivasa — reserved smile]
 
-**Srinivasa:** "There he is. Took you long enough."
+**SRINIVASA:** There he is. You brought enough luggage for a season.
 
 [PORTRAIT: Saraswathi — bright, affectionate]
 
-**Saraswathi:** "ಅವನ ಮಾತು ಕೇಳಬೇಡ. ಬಾ, ಒಳಗೆ ಬಾ. ತುಂಬಾ ಸುಸ್ತಾಗಿರಬೇಕು." (Don't listen to him. Come in. You must be tired.)
+**SARASWATHI:** ಅಯ್ಯೋ, ಅವನನ್ನ ಒಳಗೆ ಬರಲು ಬಿಡಿ. ಬಾ, ಒಳಗೆ ಬಾ. (Let him come inside first. Come in.)
 
-**Candy:** "ನಿಮ್ಮನ್ನಿಬ್ಬರನ್ನೂ ನೋಡಿ ಖುಷಿಯಾಯ್ತು. It's good to see you both."
+**CANDY:** It's good to see you both.
 
-**Srinivasa:** "ಆಯ್ತು, ಹಾಗಾದರೆ ಪ್ರಯಾಣ ಹೇಗಿತ್ತು ಹೇಳು. ಒಳ್ಳೆಯದಾ, ಕೆಟ್ಟದಾ? ನಿನ್ನ ಅಜ್ಜಿ ಈಗಾಗಲೇ ಕೆಟ್ಟದ್ದೇ ಅಂತ ತೀರ್ಮಾನ ಮಾಡಿದ್ದಾಳೆ." (So, tell us how the journey was. Good or bad? Your grandmother has already decided it was bad.)
+**SARASWATHI:** ನಮಗೂ ಖುಷಿ ಕಣೋ. ಈ ಸಲ ಸ್ವಲ್ಪ ದಿನ ಇರ್ತೀಯಲ್ಲ? (We're happy too. You'll stay for a while this time, won't you?)
 
-**Saraswathi:** "ಅಯ್ಯೋ, ಹತ್ತು ನಿಮಿಷಕ್ಕೊಮ್ಮೆ ಕಾರಿನಿಂದ ಫೋನ್ ಬಂದಿದೆಯಾ ಅಂತ ಕೇಳ್ತಿದ್ರಲ್ಲ!" (You kept asking every ten minutes whether the car had called!)
+**CANDY:** That's the plan.
 
-**Srinivasa:** "ಎರಡು ಸಲ ಕೇಳಿದೆ ಅಷ್ಟೇ." (I only asked twice.)
+**SRINIVASA:** Your grandmother has already decided where everything should go.
 
-**Saraswathi:** "ಆರು ಸಲಕ್ಕಿಂತ ಕಡಿಮೆ ಇಲ್ಲ." (At least six times.)
+**SARASWATHI:** I cleared a cupboard. That is not the same as deciding where everything goes.
 
-A small, familiar argument. Neither of them seems particularly interested in winning it.
+**SRINIVASA:** It is the beginning.
 
-[CHOICE]
-1. **"I missed this place."**  
-   **Saraswathi:** "ಹಾಗಾದರೆ ಈ ವಾರವೆಲ್ಲಾ ಕೋಣೆಯಲ್ಲೇ ಕೂತಿರೋಕೆ ಬಿಡಲ್ಲ. ಸ್ವಲ್ಪ ಹೊರಗೆ ಹೋಗಿ ಬಾ." (Then we won't let you sit in your room all week. Go out a little.)  
-   **Srinivasa:** "Let him put his bag down first."  
-   [FLAG] arrival_style = affectionate
-2. **"The drive wasn't too bad."**  
-   **Srinivasa:** "ಒಳ್ಳೆಯದು. ರಸ್ತೆ ಸ್ವಲ್ಪ ಚೆನ್ನಾಗಿದೆ. ಆದರೆ ಡ್ರೈವರ್‌ಗಳು ಮಾತ್ರ ಇನ್ನೂ ಹಾಗೆಯೇ ಇದ್ದಾರೆ." (The road has improved a little. The drivers haven't.)  
-   [FLAG] arrival_style = practical
-3. **"You two haven't changed."**  
-   **Saraswathi:** "We have. Your grandfather has become even more stubborn."  
-   **Srinivasa:** "That is called consistency."  
-   [FLAG] arrival_style = playful
+She gives him a look. He steps aside to let me through the gate.
+
+**CANDY:** I remember this gate being taller.
+
+**SRINIVASA:** You were shorter.
+
+**CANDY:** I was waiting for a more interesting explanation.
+
+**SRINIVASA:** You'll have to stay longer for one.
+
+A small, familiar argument begins and ends without either of them trying to win. I am not being welcomed like a stranger, but they are not pretending I know every part of their current life either.
+
+**[CALLBACK — use only the matching P02 motivation memory]**
+- **If `stay_motivation = grandparents`:** Saraswathi says there is no need to plan every evening with them; sitting together while the house carries on is enough.
+- **If `stay_motivation = neighbourhood`:** Srinivasa says he will point out the main road and the nearest shop, but the rest of the neighbourhood can introduce itself in its own time.
+- **If `stay_motivation = rhythm`:** Saraswathi says the house has its own pace and Candy does not need to learn it all on the first day.
+
+**SARASWATHI:** ಬಾ, ಮೊದಲು ಒಳಗೆ ಬಾ. ದಾರಿಯಲ್ಲಿ ನಿಂತುಕೊಂಡೇ ಮಾತಾಡಬೇಡ. (Come inside first. Don't stand talking in the lane.)
 
 ## M03 — The guest room
 
-**Time:** Early evening  
-**Location:** Guest bedroom  
-**Characters:** Saraswathi, Srinivasa briefly
+**Time:** Early evening.  
+**Location:** Guest bedroom.  
+**Characters:** Saraswathi, Srinivasa briefly.
 
-[BG] A comfortable guest room. Clean bedding, a desk, a cupboard and a window facing the garden. A few older objects remain, but the room has been kept usable.
+[BG] A comfortable room with a desk, cupboard and window facing the garden. Clean bedding is ready, but the room does not look preserved like a hotel. A few older objects remain among the practical things.
 
-**Saraswathi:** "ಹಾಸಿಗೆಗೆ ಹೊಸ ಬೆಡ್‌ಶೀಟ್ ಹಾಕಿದ್ದೀನಿ. ಕಪಾಟಿನಲ್ಲಿ ಕಂಬಳಿ ಬಿಟ್ಟರೆ ಬೇರೆ ಏನೂ ಇಲ್ಲ." (I've put fresh sheets on the bed. The cupboard is empty except for blankets.)
+Saraswathi opens the cupboard. There are empty hangers and a cleared drawer. A laundry basket sits beside it, and the desk has been moved closer to the window.
 
-**Candy:** "You didn't have to do all that."
+**SARASWATHI:** I cleared this drawer for you. Use it. Don't keep living out of the bag for three weeks.
 
-**Saraswathi:** "ಗೊತ್ತು ಕಣೋ. ನನಗೆ ಮಾಡಬೇಕು ಅನಿಸ್ತು, ಅಷ್ಟೇ." (I know. I wanted to, that's all.)
+**CANDY:** You didn't have to do all that.
 
-She places a bottle of water on the desk.
+**SARASWATHI:** ಗೊತ್ತು ಕಣೋ. ಮಾಡಬೇಕು ಅನಿಸ್ತು, ಅಷ್ಟೇ. (I know. I wanted to, that's all.)
 
-**Saraswathi:** "Freshen up. We'll eat later. Don't unpack everything now and then complain when you have to pack it again."
+She places a bottle of water on the desk and points out the extra blanket. The room has been prepared for someone who will be here long enough to need ordinary space, not just a bed for the night.
 
-**Candy:** "I wasn't planning to."
-
-**Saraswathi:** "Good. Your grandfather says that every time he travels."
+**SARASWATHI:** Freshen up. We'll eat later. No need to unpack everything today. The cupboard isn't going anywhere.
 
 She leaves the door partly open.
 
-[INTERACTION — inspect one optional object]
-- **Old family photograph:** A younger version of the grandparents stands beside Candy's parents at a family gathering. Candy is small enough to be carried.
-  - Candy: *I recognise the day only because of the shirt I was wearing. I remember almost nothing else.*
-  - [FLAG] inspected_family_photo = true
-  - [MEMORY] memory_family_photo
-- **Desk and window:** The desk has been moved closer to the window. The garden outside is fuller than Candy remembers.
-  - Candy: *Someone has taken care of this room without making it feel like a room preserved for a guest.*
+[INTERACTION — optional object inspection]
+- **Old family photograph:** A younger version of the grandparents stands beside Candy's parents at a family gathering. Candy is small enough to be carried.  
+  **CANDY:** I recognise the day only because of the shirt I was wearing. I remember almost nothing else.  
+  [FLAG] `inspected_family_photo = true`  
+  [MEMORY] `memory_family_photo`
+- **Desk and window:** The desk has been moved closer to the window. The garden outside is fuller than Candy remembers.  
+  **CANDY:** Someone has made room for me without making the room feel like it was waiting untouched.
 
 ## M04 — First look outside
 
-**Time:** Early evening  
-**Location:** Front veranda  
-**Characters:** Srinivasa; Ananya visible at a distance only if timing allows
+**Time:** Early evening.  
+**Location:** Front veranda.  
+**Characters:** Srinivasa.
 
-[BG] Warm late-afternoon light. The residential lane is quiet. A scooter passes. A woman across the road is watering plants near her veranda; she is not introduced yet.
+[BG] Warm evening light. The lane is quieter now. A scooter passes and a gate clicks shut farther down the road.
 
 Srinivasa sits with a newspaper folded beside him.
 
-**Srinivasa:** "ಬಾ, ಇಲ್ಲಿ ಕೂತ್ಕೋ. ಹೊರಗೆ ಬೆಳಕು ಚೆನ್ನಾಗಿದೆ." (Come, sit here. The light is nice outside.)
+**SRINIVASA:** ಬಾ, ಇಲ್ಲಿ ಕೂತ್ಕೋ. ಹೊರಗೆ ಬೆಳಕು ಚೆನ್ನಾಗಿದೆ. (Come, sit here. The light is nice outside.)
 
-**Candy:** "You still sit here every evening?"
+**CANDY:** You still sit here most evenings?
 
-**Srinivasa:** "Most evenings. Unless it rains sideways."
+**SRINIVASA:** Most evenings. Unless it rains sideways.
 
-He gestures toward the lane.
+He gestures towards the lane. The tree near the corner has grown over the low wall. The bakery he remembers is gone; another shop has taken its place farther down the road. The school road is busier now, but this stretch still becomes quiet after the evening traffic passes.
 
-**Srinivasa:** "That corner used to be a little less overgrown. The tree has taken over the place."
+**CANDY:** I remember that tree.
 
-**Candy:** "ಆ ಮರ ನೆನಪಿದೆ ನನಗೆ." (I remember that tree.)
+**SRINIVASA:** You remember climbing the low wall and getting scolded. The tree was already here.
 
-**Srinivasa:** "You remember climbing the low wall and getting scolded. The tree was already here."
+**CANDY:** I remember being told not to climb it.
 
-**Candy:** "That sounds like me."
+**SRINIVASA:** Several times.
 
-**Srinivasa:** "It was."
+He folds the newspaper and tells me the provision shop is still near the main road. There is a tea stall beside the junction. The narrow road behind it is not the road I want if I am walking back here.
 
-A comfortable pause. A gate clicks shut farther down the road.
+**CANDY:** I might have a look around tomorrow.
 
-**Srinivasa:** "The shop is still at the main road. The old one. You can walk there easily."
+**SRINIVASA:** ಸರಿ. ಒಂದೇ ಮಧ್ಯಾಹ್ನದಲ್ಲಿ ಇಡೀ ಊರು ಕಲಿತುಬಿಡಬೇಕು ಅಂತ ಹೊರಡಬೇಡ. (All right. Don't set out thinking you'll learn the whole town in one afternoon.)
 
-**Candy:** "I might have a look around tomorrow."
-
-**Srinivasa:** "ಸರಿ. ಒಂದೇ ಮಧ್ಯಾಹ್ನದಲ್ಲಿ ಇಡೀ ಊರು ಕಲಿತುಬಿಡಬೇಕು ಅಂತ ಹೊರಡಬೇಡ." (Don't set out thinking you'll learn the whole town in one afternoon.)
-
-[CHOICE]
-1. **Ask what has changed nearby.**
-   - **Srinivasa:** "A few houses. A few shops. The school road is busier. The old bakery is gone."
-   - **Candy:** "The bakery?"
-   - **Srinivasa:** "You'll survive."
-   - [FLAG] asked_about_town = true
-2. **Ask about the people living nearby.**
-   - **Srinivasa:** "Some have been here years. Some moved in more recently. You'll meet them when you meet them."
-   - **Candy:** "That's very informative."
-   - **Srinivasa:** "I thought so."
-3. **Just sit with him.**
-   - No additional dialogue. Let ambience play for a few seconds.
-   - Candy: *I don't feel the need to fill the silence.*
+He returns to the newspaper. I sit beside him. The silence is comfortable, but it is not the silence of a place I have already learned. I am beginning to notice what I do not know.
 
 ## M05 — Dinner at home
 
-**Time:** Night  
-**Location:** Dining area  
-**Characters:** Srinivasa, Saraswathi
+**Time:** Night.  
+**Location:** Dining area.  
+**Characters:** Srinivasa, Saraswathi.
 
 [SFX] Ceiling fan, plates, distant television from another house.
 
-**Saraswathi:** "ಇನ್ನೂ ಸ್ವಲ್ಪ ಹಾಕಲಾ? ತಗೋ, ತಗೋ." (Shall I serve you a little more? Go on.)
+**SARASWATHI:** ಇನ್ನೂ ಸ್ವಲ್ಪ ಹಾಕಲಾ? ತಗೋ, ತಗೋ. (Shall I serve you a little more? Go on.)
 
-**Candy:** "ಅಯ್ಯೋ, ತಟ್ಟೆಯಲ್ಲಿರೋದೇ ಇನ್ನೂ ಮುಗಿದಿಲ್ಲ." (I haven't even finished what's on my plate.)
+**CANDY:** There's still food on my plate.
 
-**Saraswathi:** "Then finish it first."
+**SARASWATHI:** Then finish that first.
 
-**Srinivasa:** "ಅವಳ ಜೊತೆ ಮಾತಾಡಿ ಗೆಲ್ಲೋಕೆ ಆಗಲ್ಲ." (You can't win an argument with her.)
+**SRINIVASA:** ಅವಳ ಜೊತೆ ಮಾತಾಡಿ ಗೆಲ್ಲೋಕೆ ಆಗಲ್ಲ. (You can't win an argument with her.)
 
-**Saraswathi:** "You can serve yourself."
+**SARASWATHI:** You can serve yourself.
 
-**Srinivasa:** "I have. For forty years."
+**SRINIVASA:** I have. For forty years.
 
-A few ordinary questions follow: how the journey went, whether Candy has settled into the room, whether he needs anything from town.
+The conversation moves through the ordinary things: the journey, the room, whether the cupboard has enough space, whether I need anything from town. I say I may walk around tomorrow.
 
-**Candy:** "I'll probably walk around tomorrow."
+**SRINIVASA:** The provision shop is easy to find. There's a tea stall beside the junction. If you reach the old bus stop, you've gone too far.
 
-**Srinivasa:** "The provision shop is easy to find. There's a tea stall beside the junction. Don't mistake the narrow road behind it for the main road."
+**SARASWATHI:** And take your phone. Not because you'll get lost. Because your mother will ask me whether you took it.
 
-**Saraswathi:** "And take your phone. Not because you'll get lost. Because your mother will ask me whether you took your phone."
+**CANDY:** She can ask me.
 
-**Candy:** "She can ask me."
+**SARASWATHI:** She will ask me.
 
-**Saraswathi:** "She will ask me."
+Ajja mentions that people have been talking about a small residents' activity on Saturday. It is not a formal event, and nobody is expecting me to attend. If I am interested, I can decide when the day comes.
 
-[CHOICE]
-1. **"I'll go out in the morning."**
-   - **Srinivasa:** "If you wake up in the morning."
-   - **Candy:** "I do wake up."
-   - **Srinivasa:** "Eventually."
-2. **"I'll see how I feel."**
-   - **Saraswathi:** "That's fine. There's no schedule waiting for you."
-3. **Ask whether anything is happening this week.**
-   - **Srinivasa:** "Nothing grand. There may be a small residents' activity on Saturday. People are discussing it."
-   - [FLAG] heard_about_gathering = true
+**SRINIVASA:** People are still discussing what they want to do. You'll hear more if you feel like going.
 
-**End-of-day narration:**
+**CANDY:** All right. I'll see how the week goes.
 
-The house settles slowly. A tap runs somewhere in the back. A television murmurs behind a closed door.
+Nobody treats that as a promise or a refusal. Dinner continues. The house settles slowly afterwards: a tap runs somewhere in the back, a television murmurs behind a closed door, and Ajji puts away the last of the dishes.
 
-I know this house. I think.
+I know this house from visits. I know where the veranda is, which room is mine tonight, and how Ajja sounds when he is pretending not to be amused.
 
-But knowing a place from visits is different from waking up in it every day.
+Tomorrow I will wake up here. That is a different kind of knowing.
 
 [END DAY]
 
