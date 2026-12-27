@@ -118,15 +118,15 @@ test('Meera, Devika and Ananya converse at the square after the shared-space tri
   assert.equal(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags.filter(flag => flag !== 'c2-shared-space-2-complete'), 26), null);
 });
 
-test('Tara, Isha and Rohan meet at the square on Saturday evening after Chapter Two', async () => {
+test('Tara, Isha and Rohan meet at the cafe on Wednesday evening after Chapter Two', async () => {
   const social = await loadModuleGraph('src/world/ambient-social.ts');
   const world = await loadModuleGraph('src/world/daily-loop.ts');
   const flags = ['met-tara', 'met-isha', 'met-rohan', 'chapter-two-complete'];
-  const people = world.peopleAt('SATURDAY', 'EVENING', 'square', flags, 26);
+  const people = world.peopleAt('WEDNESDAY', 'EVENING', 'cafe', flags, 23);
   for (const id of ['tara-nayak', 'isha-shetty', 'rohan-nayak']) {
     assert.ok(people.some(person => person.id === id && person.status === 'around'), id);
   }
-  const event = social.resolveAmbientSocialConversation('SATURDAY', 'EVENING', 'square', flags, 26);
+  const event = social.resolveAmbientSocialConversation('WEDNESDAY', 'EVENING', 'cafe', flags, 23);
   assert.ok(event);
   assert.deepEqual(event.participantIds, ['tara-nayak', 'isha-shetty', 'rohan-nayak']);
   assert.match(event.text, /Rohan:/);
@@ -134,9 +134,10 @@ test('Tara, Isha and Rohan meet at the square on Saturday evening after Chapter 
   assert.match(event.text, /Isha:/);
 
   const beforeClose = ['met-tara', 'met-isha', 'met-rohan'];
-  assert.equal(social.resolveAmbientSocialConversation('SATURDAY', 'EVENING', 'square', beforeClose, 19), null);
-  assert.ok(world.peopleAt('SATURDAY', 'EVENING', 'nayak-home', beforeClose, 19).some(person => person.id === 'rohan-nayak'));
-  assert.equal(world.peopleAt('SATURDAY', 'EVENING', 'nayak-home', flags, 26).some(person => person.id === 'rohan-nayak'), false);
+  assert.equal(social.resolveAmbientSocialConversation('WEDNESDAY', 'EVENING', 'cafe', beforeClose, 16), null);
+  assert.ok(world.peopleAt('WEDNESDAY', 'EVENING', 'cafe', beforeClose, 16).some(person => person.id === 'rohan-nayak'));
+  assert.equal(world.peopleAt('WEDNESDAY', 'EVENING', 'cafe', beforeClose, 16).some(person => person.id === 'tara-nayak' || person.id === 'isha-shetty'), false);
+  assert.ok(world.peopleAt('SATURDAY', 'EVENING', 'nayak-home', flags, 26).some(person => person.id === 'rohan-nayak'));
 });
 
 test('joining an ambient conversation is optional, one-shot for that world day and does not mutate resolver flags', async () => {
