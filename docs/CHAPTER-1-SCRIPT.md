@@ -31,12 +31,12 @@ The executable Chapter One source now gives Tuesday a short evening transition a
 
 **Editorial target for the consolidated campaign; not a description of the current runtime.** Chapter One should have four central story-choice moments:
 
-1. **Friday/Saturday — whether Candy joins the neighbourhood gathering.** Friday's answer may be accepted, undecided or declined; Saturday gives him one fair chance to reconsider. This is one participation decision with a recovery window, not two separate tests.
+1. **Prologue — what Candy is most looking forward to during the extended stay.** This is a motivation lens (unhurried time with Ajja and Ajji, getting to know the neighbourhood as it is now, or experiencing a different everyday rhythm). It must not diagnose his personality or imply a problem at home.
 2. **Saturday — which resident-led contribution Candy takes part in.** Choose one of the three distinct tasks (Ananya's saplings, Meera's documentation or Devika's sign-up table). The later contribution/maintenance discussion should flow naturally or be handled through ordinary world interaction, not another sequence of dialogue menus.
 3. **Saturday — how Candy supports the group as the work winds down.** One response may shape whether he helps record the rota, listens while residents settle the details, carries the tools or asks a practical follow-up. Preserve the residents' ownership; do not make Candy the organiser.
 4. **Sunday evening — what Candy chooses to carry forward from the week.** The closing response frames his current feeling; it must not set a permanent life direction or hide any character arc.
 
-The Sunday family/solo/home route remains an important activity decision, but it is not counted as a major dialogue/story choice.
+The Friday/Saturday gathering decision remains an explicit opt-in social/activity decision with a fair reconsideration window. It is not counted as a major dialogue/story choice and is not a main-story gate. The Sunday family/solo/home route is likewise an activity decision, not a major dialogue/story choice.
 
 The optional lane WhatsApp invitation remains an explicit opt-in because it is a social commitment. It is not a main-story gate. The two grandparents' deeper house-memory conversations remain optional discoveries and their callbacks must only appear if the relevant conversation was actually seen.
 
@@ -229,7 +229,7 @@ The first-pass U01–U05 outline remains useful as an intent record, but the pla
 
 # PROLOGUE — BEFORE THE STAY
 
-**Status:** New structural first-draft direction, pending campaign consolidation. Not runtime content and not dialogue-polished.  
+**Status:** Structural prologue screenplay drafted (P01–P03), pending campaign consolidation. Not runtime content and not dialogue-polished.  
 **Placement:** Immediately before Monday's existing `arrival` beat.  
 **Purpose:** Give the player a reason to care about this arrival before the game asks them to meet the neighbourhood.
 
@@ -374,6 +374,122 @@ I recognise the turn before the driver signals. The lane is closer than I rememb
 
 [TRANSITION] Continue into M01 — The turn into the lane.
 
+### First-draft screenplay — P01 to P03
+
+These scenes are written for first-person Candy POV. The single player-facing choice is the prologue motivation choice; the family exchanges and departure flow naturally without additional menus.
+
+## P01 — The plan is real
+
+**Time:** Monday morning, before departure.  
+**Location:** Family home, kitchen/dining area.  
+**Characters:** Candy, Amma.
+
+[BG] The house is already moving through its morning. A bag sits open near the dining chair. Amma is putting water and a small container of food beside it; she is not arranging a farewell ceremony.
+
+I check the side pocket of the bag again. The charger is there. So is the book I keep saying I will read when I have time. This time I have packed for more than a weekend.
+
+The invitation came a few weeks ago. Ajja asked whether I would stay for a longer stretch, not just arrive for a meal and leave again after a couple of days. He and Ajji wanted me around for some ordinary weeks. They had their own routines and did not need me to look after anything. They simply wanted me there. I talked it through with Amma and said yes.
+
+**AMMA:** You have enough clothes for a few weeks?
+
+**CANDY:** I think so.
+
+**AMMA:** That's more convincing than the bag you took last time.
+
+She checks the water bottle, then leaves it beside the bag. She does not ask whether I am sure. We have already talked about the plan; this is the practical part of getting out of the house.
+
+**AMMA:** Your Ajji has cleared a drawer. She said you can leave some things there instead of keeping everything in your bag.
+
+**CANDY:** She didn't have to do that.
+
+**AMMA:** ಗೊತ್ತು. She wanted to. And your Ajja has already told me he is not planning your days for you. So don't arrive thinking you have to make yourself useful every minute.
+
+I smile. That sounds like him: offering freedom while quietly preparing three suggestions for what I should see first.
+
+Amma looks at the bag, then at me.
+
+**AMMA:** What are you looking forward to most?
+
+[CHOICE — What has been on Candy's mind about the stay?]
+
+1. **Having unhurried time with Ajja and Ajji.**  
+   **CANDY:** I want to be there for the ordinary parts. Not just the meal, the stories everyone saves for a visit, and then the goodbye.  
+   **AMMA:** They'll like that. Your Ajja may pretend he has no time, but he'll make room for you.
+
+2. **Getting to know the neighbourhood as it is now.**  
+   **CANDY:** I remember the lane and a few places, but mostly from being driven around when I was younger. I want to see what it is like when I can walk through it myself.  
+   **AMMA:** You'll recognise some things and miss others. Let the place introduce itself properly.
+
+3. **Experiencing a different everyday rhythm for a while.**  
+   **CANDY:** I want to see what a few ordinary weeks feel like somewhere else. Not because anything is wrong here. I just don't want every day of the visit to be planned before I arrive.  
+   **AMMA:** Then don't plan every day. You have time to settle in.
+
+[SCREENPLAY CONTINUITY] Record one motivation only: stay_motivation = grandparents | neighbourhood | rhythm. This is a narrative continuity marker, not the current runtime flag schema. It may colour a later reflection but must not change the campaign's events, schedule or character availability.
+
+## P02 — Family shorthand
+
+**Time:** Monday morning, moments later.  
+**Location:** Family home, dining area/front doorway.  
+**Characters:** Candy, Amma, Nandini.
+
+Nandini is at the dining table with her own things spread out. She looks up when I lift the bag and checks the small container Amma has put beside it.
+
+**NANDINI:** That's a lot of food for a drive.
+
+**AMMA:** It's for the drive. The rest of the food is at their house.
+
+**NANDINI:** I know. I'm checking whether you've packed enough for the first hour or enough to feed the whole car.
+
+**CANDY:** I can hear both of you.
+
+**NANDINI:** Good. Saves us repeating it.
+
+She moves one of her papers so the bag can pass without catching the table. She does not stop what she is doing to supervise me. The house continues around the departure, which makes it feel less like I am being sent away and more like I am leaving for something everyone already knows about.
+
+**NANDINI:** A few weeks is long enough to learn the house again.
+
+**CANDY:** I know the house.
+
+**NANDINI:** You know where the rooms are. That's not the same as knowing how the days work now.
+
+Amma gives her a small approving look. I cannot tell whether Nandini meant it as advice or a challenge. Probably both.
+
+**AMMA:** You can call when you get there. No need to keep checking in every hour. Enjoy the time with them.
+
+**CANDY:** I will.
+
+**NANDINI:** And don't come back saying you only saw the inside of the house.
+
+**CANDY:** I haven't even left yet.
+
+**NANDINI:** I'm planning ahead.
+
+She returns to her own work. Amma picks up the container and places it securely beside my bag. There is no long list of instructions, no promise that I will call at a certain time, and no one asking me to make the visit worth the effort. The invitation was enough. My answer was enough.
+
+## P03 — Leaving
+
+**Time:** Monday morning.  
+**Location:** Family home, front step and car.  
+**Characters:** Candy, Amma, Nandini; driver optional and not required to be shown.
+
+The bag goes into the car. Amma checks that the water bottle is upright, then steps back. Nandini stays by the doorway, already half-turned towards the thing she was doing before I interrupted her.
+
+**AMMA:** Have a good journey. When you reach, tell them you're there. That's all.
+
+**CANDY:** I will.
+
+**NANDINI:** Try not to decide what the whole town is like before you've had breakfast there.
+
+**CANDY:** I'll try to wait until lunch.
+
+She laughs. Amma shakes her head, but she is smiling too.
+
+I get into the car. No one is watching as if I am leaving for the last time. The house will carry on with its morning, and I will be back after this stay. The difference is that I am not counting the days until the return journey before the first one has even begun.
+
+The car pulls away. The road out of the neighbourhood opens ahead of us.
+
+**Transition:** Continue to M01 — The turn into the lane. M01 is the existing sensory arrival scene and requires no additional player choice.
+
 ---
 
 # MONDAY — ARRIVAL
@@ -436,7 +552,7 @@ She gives him a look. He steps aside to let me through the gate.
 
 A small, familiar argument begins and ends without either of them trying to win. I am not being welcomed like a stranger, but they are not pretending I know every part of their current life either.
 
-**[CALLBACK — use only the matching P02 motivation memory]**
+**[CALLBACK — use only the matching P01 motivation memory]**
 - **If `stay_motivation = grandparents`:** Saraswathi says there is no need to plan every evening with them; sitting together while the house carries on is enough.
 - **If `stay_motivation = neighbourhood`:** Srinivasa says he will point out the main road and the nearest shop, but the rest of the neighbourhood can introduce itself in its own time.
 - **If `stay_motivation = rhythm`:** Saraswathi says the house has its own pace and Candy does not need to learn it all on the first day.
