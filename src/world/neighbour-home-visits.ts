@@ -17,6 +17,15 @@ export function neighbourHomeActionConsumesTime(action: NeighbourHomeAction): bo
   return action === 'talk' || action === 'sit' || action === 'help' || action === 'play';
 }
 
+/** Keep an in-progress visit aligned with the world day and reset only its daily action ledger. */
+export function synchronizeNeighbourHomeVisitDay(
+  state: NeighbourHomeVisit | null,
+  dayIndex: number
+): NeighbourHomeVisit | null {
+  if (!state || state.dayIndex === dayIndex) return state;
+  return { ...state, dayIndex, completedActions: [] };
+}
+
 export function getMissingNeighbourHomeActionResidents(
   hotspot: NeighbourHomeHotspot,
   action: NeighbourHomeAction,
