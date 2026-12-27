@@ -1395,3 +1395,87 @@ Tara's recording is saved. The residents' observation is still one observation. 
 
 **Continuity and consequence:** Tara's rehearsal decision belongs to her and her group. The scene must not make her responsible for the square or imply that her music-group members attended the trial. The selected response can be recalled in a later rehearsal conversation, but no permanent rehearsal version or neighbourhood decision is locked by Candy's advice.
 
+
+
+## C2-41 — The road Kabir wants to keep
+
+**Provisional window:** Sunday 28 June, morning; alternative to the green-path morning segment of C2-28.  
+**Location:** Shetty home.  
+**Cast:** Deepa and Kabir, both scheduled at home during the morning.  
+**Route role:** Optional household route for players who spend the morning with the Shetty family instead of visiting Meera on the green path. It feeds the afternoon C2-28 review with a child-led perspective but is not an additional mandatory encounter.
+
+Kabir is on the floor with his cardboard town spread around him. The bus has a new road to follow. It is wider than the old one, but the turn near the open patch is still narrow.
+
+Deepa is nearby, sorting a few things on the veranda table. She glances over when Kabir pushes the bus along the road and stops it at the same corner.
+
+**DEEPA:** You changed the road again.
+
+**KABIR:** The old one didn't work.
+
+**DEEPA:** Which part didn't work?
+
+Kabir points to two small pieces he has placed near the edge. He explains that one route was too narrow and the other went around the whole model. The new road reaches the second building, but it takes space away from the open patch.
+
+**DEEPA:** Which people couldn't get to the other side?
+
+Kabir points to the bus first, then to two little figures he has made from folded paper.
+
+**KABIR:** The bus. And these people.
+
+Deepa asks whether the road needs to be wider or simply easier to find. Kabir says both might help. He moves one piece and tries the route again.
+
+**DEEPA:** You changed the road before deciding what was wrong with it.
+
+**KABIR:** I know what was wrong. It was too small.
+
+Deepa smiles. She does not tell him he is wrong. She asks him to show her where the bus is meant to turn. She follows the route with her finger, then points out a turn he has not connected.
+
+Kabir looks at it, takes a narrow strip of cardboard and adds a short line. The bus reaches the second building without crossing the open patch. It is not a perfect turn, but the route makes more sense.
+
+I ask whether the road is finished.
+
+**KABIR:** No. I still have to decide where the bus stops.
+
+Deepa asks whether he wants the bus stop near the building or near the open patch. Kabir says he wants it close enough for the paper people to reach the other side without crossing the whole model.
+
+**DEEPA:** Then the road isn't the only thing you're deciding.
+
+Kabir nods. He moves one of the folded figures and tests the route again.
+
+Deepa tells me that Kabir has been working on the model in short bursts. Some days he changes one small thing; other days he leaves it alone. She has learned not to ask whether it is finished every time she sees it. If she asks too often, he starts explaining what he has not done instead of showing her what he has made.
+
+**DEEPA:** He knows what he wants to build. He doesn't always know how to explain it before he has tried.
+
+She says this is true of children at school too. An adult may hear an incomplete explanation and rush to supply the missing part. Sometimes the better question is to ask the child to show what they mean. That does not mean every idea is automatically right. It means the person making it should have a chance to explain the problem in their own words.
+
+**CHOICE — How do you join their conversation?**
+
+- **Ask Kabir to show the route from the beginning.**  
+  Kabir explains it carefully. He demonstrates where the old road failed, then shows how the new turn reaches the second building. He is pleased that he can explain the change without Deepa having to fill in the gaps.
+
+- **Ask Deepa what she noticed.**  
+  **DEEPA:** It works for the route he wanted. He should decide whether it works for the rest of his town.  
+  She says she can see why the road is wider, but she does not know what Kabir plans to build next. She leaves the next choice with him.
+
+- **Suggest moving the bus stop closer to the building.**  
+  Kabir tries it. The paper figures reach the building more easily, but the bus now blocks the narrow turn. He moves the stop back and says he will think about it.
+
+- **Leave them to work.**  
+  Deepa asks another question, and Kabir returns to the model with a new idea. The conversation continues without Candy needing to become part of it.
+
+Kabir moves the bus stop to a small open space beside the road. It is not where he first imagined it, but he says it works for now. Deepa does not praise the model as finished. She asks what he wants to add next.
+
+**KABIR:** Maybe a bridge. But not today.
+
+Deepa accepts that. She says he can leave the pieces where they are as long as they are not in the way of the people using the room. Kabir gathers the loose scraps into a box but leaves the model itself on the floor.
+
+I ask whether the model is meant to look like the real town.
+
+**KABIR:** A little. But I can change things.
+
+Deepa says that is the point of making a model. It can borrow ideas from a real place without having to copy every part of it. Kabir's town can have a bridge where he wants one, a road that turns differently and an open patch that belongs to nobody in particular.
+
+The scene ends with Kabir deciding what he wants to build next, not with an adult approving his layout. If the player takes this route instead of C2-28's morning green-path segment, the afternoon review remains available and can include a neutral note that the residents have heard a child's perspective on keeping an open patch useful. It must not claim Kabir's model proves anything about the real square.
+
+**Continuity and consequence:** This is an alternative Sunday-morning household scene, not an extra mandatory stop. Deepa and Kabir are both scheduled at the Shetty home. Kabir remains the author of his model; Deepa's role is to ask questions and give him room to explain. The scene may set a light Kabir/Deepa memory, but it cannot determine the residents' bench decision or turn the model into a design tool for the square.
+
