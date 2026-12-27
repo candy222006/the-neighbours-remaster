@@ -342,3 +342,11 @@ No item in this sequence is approved for merging by this document. Avi retains t
 
 - Exact-head follow-up: approved main-menu implementation #220 passed Verify #52091501561 on `b074a9cb45088279c09d59a768324556c0e0fb46`; expanded grandparents' home #256 passed #52126462129; public-place foundation #261 passed #52128924457; boutique #262 passed #52130449338. These passes cover automated story/relationship validation and TypeScript/production build, not visual/device playtesting. The main-menu background remains a prototype candidate requiring art review before release.
 - PR #263/#264/#265 remain intentionally unverified as independent main-targeted PRs because they are stacked on #261. Their combined result must be tested after Avi's foundation review and serial reconciliation; no claim of full gameplay or Android testing is made.
+
+
+### Dependency ancestry correction — #226 and #227
+A fresh compare against the current main commit (`c826c4c301bae658492c2b7e5fc8874bf54b4787`) clarified the branch relationships:
+- #226 is **not a standalone character-development-only patch**. Although its PR base is main, it carries 42 commits ahead / 14 behind and its current diff against main includes the main-menu redesign (#220), the Settings/developer-tools layer (#225), and the character-development implementation. The current diff is eight files: `src/main.ts`, `src/style.css`, `src/world/character-development.ts`, `src/world/daily-loop.ts`, `src/world/developer-tools.ts`, and three tests. This means #220/#225/#226 are overlapping stacked work. Avi should choose one ordered integration route and avoid independently merging duplicate copies of the menu/settings/developer-tools code.
+- #227 compares as 8 commits ahead / 10 behind current main, with a five-file diff limited to `src/main.ts`, `src/world/neighbour-home-visits.ts`, new `src/world/room-navigation.ts`, and two room-navigation tests. Its room-navigation behavior must be reconciled with #256's expanded home room graph after the main base changes.
+- Both compare as diverged from current main even though GitHub reports mergeable. Treat mergeable as a conflict prediction only, not evidence of a clean semantic integration. Avi should review the actual diff and final combined verification.
+
