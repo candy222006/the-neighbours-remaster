@@ -1,3 +1,16 @@
+## Current handoff override — 27 December 2026 (wardrobe foundation in review)
+
+- **Main baseline:** `e5206898fd0936171dcacd7e57a29c0fbc0d35f8`.
+- **Active branch:** `feature/wardrobe-foundation-v2`; preparing a clean PR from the current main baseline after detecting two newer main commits on the first attempt.
+- **Implementation:** new `src/world/wardrobe.ts` defines separate wardrobe state, three complete starter outfit descriptions, safe normalization and owned-only equip rules. The existing bedroom `bedroom-wardrobe` hotspot opens a wardrobe panel. Presentation remains first-person and descriptive; no Candy avatar or outfit artwork is added.
+- **Player boundary:** changing outfits is free and does not advance world time or alter relationships, story, economy or inventory. Clothing purchases and retail catalogues are deliberately outside this first slice.
+- **Save:** schema/slot prefix move from v10 to v11. v10, v9 and v8 slot keys copy forward in priority order without overwriting existing v11 slots. Legacy saves without wardrobe state receive the safe starter wardrobe.
+- **Tests:** wardrobe domain tests cover starter state, equip immutability, invalid/unowned rejection, normalization and the first-person UI boundary. Save-slot tests cover v10/v9/v8 → v11 priority and preservation.
+- **Verification:** exact-head CI pending; no manual playthrough or Android-device test claimed.
+- **Parallel research:** Mira's documentation-only PR #179 merged as `19b44fd49b90985286a85869b9bebe90a5db3088`, adding `docs/NEIGHBOURHOOD-EXPANSION-RESEARCH.md`. Recommendation: wardrobe → everyday clothing shop → premium boutique; gym progression and hotel bookings deferred.
+- **Pets:** Bhoora and Malli's deterministic home routines and optional interactions are already present on main; the former pet branch is behind main with no remaining diff. Main CI for `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc` passed in run #52070780754.
+- **Next:** verify this wardrobe branch's exact head, then decide whether to implement the everyday clothing shop as the dependent next slice. Keep audio PR #153 paused and camera/cinematic overhaul deferred.
+
 ## Current handoff override — 27 December 2026 (ambient conversation join regression in review)
 
 - **Latest merged main:** grandparents' pets v1 PR #178 merged as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. Post-merge push CI #52070780754 passed.
