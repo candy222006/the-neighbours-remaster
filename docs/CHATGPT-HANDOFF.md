@@ -1,6 +1,6 @@
 ## Current handoff override — 27 December 2026 (NPC social memory v1 in progress)
 
-- **Base main:** `9d34c6d1f14c89fa278be740223c967798c2325d`; post-merge main CI #52030640792 passed.
+- **Branch base main:** `9d34c6d1f14c89fa278be740223c967798c2325d`. Main has since advanced to `ca51c5b64a5ff30aa189e5a93509ee232f731fbd` when Mira's documentation-only pet research PR #165 merged; post-merge main CI #52067111363 passed.
 - **Active branch:** `world/npc-social-memory-v1`.
 - **Runtime files:** `src/world/social-memory.ts` (new), `src/world/ambient-social.ts`, `src/main.ts`; test `tests/social-memory.test.mjs` (new).
 - **Documentation:** this handoff, roadmap, and the living-world social simulation research brief.
