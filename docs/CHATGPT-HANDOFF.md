@@ -1689,7 +1689,7 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 - **C2-17:** shortened to establish the initial photographic method and consent boundary only; the caption and final editorial selection are deferred.
 - **C2-47:** retains the later decision about the private print, truthful caption and working selection. The two scenes now have distinct stages rather than repeating the same caption discussion.
-- **Chapter Two count:** re-counted after the edit: 34 screenplay-designated main-story units, approximately 43,894 scene-body words, 12 optional/alternate sections. This includes branches and stage directions, not a route count.
+- **Chapter Two count:** re-counted after the edit: 34 screenplay-designated main-story units, approximately 43,894 scene-body words, 9 integrated legacy source sections and 3 genuinely optional/alternate sections. This includes branches and stage directions, not a route count.
 - **Next:** continue auditing the remaining mainline scenes for repeated beats before expanding the route toward the approved 5–6-hour target.
 
 
@@ -1697,7 +1697,7 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 - **C2-44:** remains the general introduction to Kiran's professional boundary.
 - **C2-21:** shortened and refocused as a specific report about one uneven paving stone. It now records the visible condition, distinguishes a report from an inspection, and identifies the responsible person's next step without repeating C2-44's general explanation.
-- **Chapter Two count:** re-counted after both Meera and Kiran scene consolidations: 34 screenplay-designated main-story units, approximately 43,894 scene-body words, 12 optional/alternate sections. This includes branches and stage directions, not a route count.
+- **Chapter Two count:** re-counted after both Meera and Kiran scene consolidations: 34 screenplay-designated main-story units, approximately 43,894 scene-body words, 9 integrated legacy source sections and 3 genuinely optional/alternate sections. This includes branches and stage directions, not a route count.
 - **Next:** continue checking repeated beats in the remaining mainline pairs before adding more content. Keep the 5–6-hour route target honest and unclaimed until route-level counting is complete.
 
 
@@ -1713,7 +1713,7 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 - **New mainline scene:** C2-57, Sunday 21 June evening, at the grandparents' home with Lakshmi and Nandini by phone. It gives the family relationship a meaningful normal-route beat without becoming a daily status report.
 - **Separation:** C2-57 does not set or replace the existing optional multi-stage family-call flags. It does not promise a later visit date or require Appa to join.
-- **Chapter Two inventory:** 47 scene sections; 35 screenplay-designated main-story units; approximately 45,091 scene-body words; 12 optional/alternate sections. The 35-unit count includes branch text and stage directions, not a verified route count.
+- **Chapter Two inventory:** 47 scene sections; 35 screenplay-designated main-story units; approximately 45,091 scene-body words; 9 integrated legacy source sections and 3 genuinely optional/alternate sections. The 35-unit count includes branch text and stage directions, not a verified route count.
 - **Preliminary explicit-choice estimate:** shortest 21,241; average 25,461; longest 37,286 words (about 1h28m / 1h46m / 2h35m at 240 wpm). Not a verified route or playtest; conditional recovery text and runtime collisions remain unresolved. The 5–6-hour target is still far from met.
 - **Next:** expand distinct mainline character progression, then recalculate the shortest coherent route. No feature review or runtime implementation.
 
@@ -1722,7 +1722,7 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 - **C2-58:** new mainline scene, Saturday 20 June evening at Nayak home. Rohan decides how to approach a future group-game invitation without managing everyone's evening.
 - **C2-26:** now has a light conditional callback to C2-58; it remains self-contained if C2-58 was missed. The later game with Candy is a smaller, unhosted interaction, not a group event.
-- **Chapter Two inventory:** 48 scene sections; 36 screenplay-designated main-story units; approximately 46,299 scene-body words; 12 optional/alternate sections. This is not a verified route count.
+- **Chapter Two inventory:** 48 scene sections; 36 screenplay-designated main-story units; approximately 46,299 scene-body words; 9 integrated legacy source sections and 3 genuinely optional/alternate sections. This is not a verified route count.
 - **Preliminary explicit-choice estimate:** shortest 21,802; average 26,135; longest 38,273 words (about 1h31m / 1h49m / 2h39m at 240 wpm). The approved 5–6-hour target remains unmet.
 - **Next:** continue distinct mainline character progressions and keep recalculating the actual shortest route. Story-only; no feature review or runtime implementation.
 
@@ -1731,13 +1731,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 - **C2-58 choice outcomes:** `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time`, `r2-invite-unsent` are mutually exclusive narrative memories.
 - **C2-26:** uses only the matching short callback; it does not imply the next group event already happened. If C2-58 was missed, the later game scene remains self-contained.
-- **Latest Chapter Two inventory:** 48 sections; 36 screenplay-designated main-story units; approximately 46,299 scene-body words; 12 optional/alternate sections. Preliminary explicit-choice estimate: 21,802 / 26,135 / 38,273 words (shortest / average / longest). Not a verified route or playtest; 5–6-hour target remains unmet.
+- **Latest Chapter Two inventory:** 48 sections; 36 screenplay-designated main-story units; approximately 46,299 scene-body words; 9 integrated legacy source sections and 3 genuinely optional/alternate sections. Preliminary explicit-choice estimate: 21,802 / 26,135 / 38,273 words (shortest / average / longest). Not a verified route or playtest; 5–6-hour target remains unmet.
 
 
 ## Current handoff override — 27 December 2026 (Meera freelance-work scene)
 
 - **C2-59:** new mainline scene, Wednesday 24 June morning at the green path. Meera decides how to respond to a client who has expanded the agreed freelance scope. This is separate from the neighbourhood photo record and its consent rules; Candy does not make the professional decision for her.
-- **Chapter Two inventory:** 49 scene sections; 37 screenplay-designated main-story units; approximately 47,281 scene-body words; 12 optional/alternate sections.
+- **Chapter Two inventory:** 49 scene sections; 37 screenplay-designated main-story units; approximately 47,281 scene-body words; 9 integrated legacy source sections and 3 genuinely optional/alternate sections.
 - **Preliminary explicit-choice estimate:** shortest 22,162; average 26,610; longest 39,068 words (about 1h32m / 1h51m / 2h43m at 240 wpm). Still a diagnostic estimate, not a verified route or playtest. The 5–6-hour target remains unmet.
 - **Next:** continue expanding distinct mainline character arcs without turning every interaction into the shared-space project.
 
@@ -1752,7 +1752,7 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 ## Current handoff override — 27 December 2026 (Isha coursework scene)
 
 - **C2-60:** new mainline scene, Saturday 27 June morning at the Shetty home. Isha works on her own visual-communication coursework, distinct from the neighbourhood notice in C2-22. Candy offers an observation but does not edit or approve the work. Kabir is not present; his schedule does not place him at home in this window.
-- **Chapter Two inventory:** 50 scene sections; 38 screenplay-designated main-story units; approximately 48,181 scene-body words; 12 optional/alternate sections.
+- **Chapter Two inventory (current):** 51 scene sections; 39 screenplay-designated main-story units; 48,146 section words in the fresh boundary count; 9 integrated legacy source sections and 3 genuinely optional/alternate sections. This supersedes earlier 50/38/48,181 and 12-optional counts.
 - **Preliminary explicit-choice estimate:** shortest 22,593; average 27,115; longest 39,788 words (about 1h34m / 1h53m / 2h46m at 240 wpm). The approved 5–6-hour target remains unmet.
 - **Next:** continue developing distinct character progression, not padding or repeating the shared-space theme.
 
