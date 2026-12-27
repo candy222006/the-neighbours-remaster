@@ -1823,7 +1823,11 @@ It shows one paving stone near the edge of the square. The angle is close enough
 
 He turns the phone towards me, then puts it down.
 
-If Candy saw C2-44, Kiran briefly refers to their earlier conversation about what a photograph can and cannot establish. If not, he makes the distinction in one sentence: the image records an uneven surface; it does not reveal the cause or prove that an inspection has happened.
+**C2-44 callback — use exactly one path:**
+- **If Candy saw C2-44:** **KIRAN:** We spoke about this before. A photograph shows the surface; it doesn't tell us what's underneath.
+- **If Candy missed C2-44:** **KIRAN:** This image shows an uneven surface. It doesn't tell us the cause or whether anyone has inspected it.
+
+Do not include both lines.
 
 **KIRAN:** What can we actually say from this picture?
 
@@ -2667,11 +2671,11 @@ I suggest naming the date and saying that the photographs show the temporary lay
 
 Meera changes the sentence to include the date and the two sides from which she photographed the layout. She avoids words like *successful*, *improved* or *welcomed*. Those words would describe people's reactions, not the physical scene in the frame.
 
-If Candy has already seen Isha's design-thinking scene C2-49, Meera mentions that she sent Isha a picture of the draft caption the previous evening. She wanted to know whether the wording was easy to find beneath the image, not whether Isha approved the photograph. Isha replied that the photograph catches the eye first, while the caption gives the reader somewhere to go next. She suggested leaving a little space between the image and the text so the two do not compete.
+**Isha design-thinking callback — use exactly one path:**
+- **If Candy saw C2-49:** Meera mentions that she sent Isha a picture of the draft caption the previous evening. She wanted to know whether the wording was easy to find beneath the image, not whether Isha approved the photograph. Isha replied that the photograph catches the eye first, while the caption gives the reader somewhere to go next. She suggested leaving a little space between the image and the text so the two do not compete. Meera says she had been thinking about the caption as a sentence and Isha had been thinking about it as part of a page. Neither view was wrong; they were answering different questions. Isha did not ask to redesign the photo essay, and Meera did not ask her to choose the images. Their exchange ended with Meera moving the caption slightly lower and Isha saying she would like to see the printed version when it is ready.
+- **If Candy missed C2-49:** Meera does not imply that Candy knows about an exchange with Isha. She simply says she may ask someone who thinks about page layout to look at the caption later; the photograph and its editorial decision remain hers.
 
-Meera says she had been thinking about the caption as a sentence and Isha had been thinking about it as part of a page. Neither view was wrong. They were answering different questions. Isha did not ask to redesign the photo essay, and Meera did not ask her to choose the images. Their exchange ended with Meera moving the caption slightly lower and Isha saying she would like to see the printed version when it is ready.
-
-If Candy has not seen C2-49, Meera does not imply that he knows about the exchange. She simply says she may ask someone who thinks about page layout to look at the caption later; the photograph and its editorial decision remain hers.
+Do not combine the two paths.
 
 **MEERA:** I can say what the photograph shows. I can't use the caption to tell people what the residents think.
 
@@ -3765,9 +3769,11 @@ One version is easy to read but feels too much like a notice. Another has a stro
 
 **ISHA:** I keep fixing one thing and breaking another.
 
-**C2-22 knowledge callback — use only when Candy and Isha actually spoke during C2-22:** Isha mentions that the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is different: it is not meant to tell someone where to go or what happened.
+**C2-22 knowledge callback — use exactly one path:**
+- **If Candy and Isha actually spoke during C2-22:** Isha mentions that the noticeboard exercise made her think about what a newcomer needs to understand quickly. This assignment is different: it is not meant to tell someone where to go or what happened.
+- **If Candy only read the notice while Isha was absent, or missed C2-22:** Isha does not claim a shared conversation. She simply explains the college brief and the three versions.
 
-If Candy only read the notice while Isha was absent, or missed C2-22, she does not claim a shared conversation. She simply explains the college brief and the three versions.
+Do not use the callback merely because Candy visited the noticeboard; Isha must have been present and spoken with him.
 
 She points to the empty space at the bottom of the page.
 
