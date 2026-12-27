@@ -316,7 +316,7 @@ Current selected-branch route-text estimates: **39,041 shortest / 39,414 represe
 
 C2-60 gained 222 words showing Isha's own visual-design tests at thumbnail and doorway scale. The implied second question asking Candy to select a version was removed; the scene retains one major choice and Isha's own design authority.
 
-Current selected-branch route-text estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,562 words** across 39 designated mainline units. The 72,000-word minimum remains **32,727 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+Current selected-branch route-text estimates: **39,333 shortest / 39,657 representative / 40,012 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,571 words** across 39 designated mainline units. The 72,000-word minimum remains **32,667 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
 
 
 ## Latest Chapter Two route-content update — 28 December 2026
@@ -330,4 +330,4 @@ The remaining 5–6-hour target gap is approximately **31,955–46,099 words**. 
 
 The current parser returns **40,710 / 41,016 / 41,252 words** (shortest / representative / longest), about **2 h 50 min / 2 h 51 min / 2 h 52 min** at 240 wpm. It selects one of 28 non-menu flowing-dialogue variations, one branch at each of seven major choices and one attended callback per state; includes all 39 mainline units and C2-28 afternoon only; excludes first-meeting recovery alternatives, author/continuity notes, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy material. It assumes every designated mainline scene is attended and full cast availability at C2-01/C2-12. This is not measured playtime or a guaranteed normal route.
 
-This supersedes the 40,045 alternative count and the older 39,273/39,641/39,996 baseline. The 5–6-hour normal-playthrough target remains at least 31,290–45,148 words away relative to the full scheduled-mainline path; missed scenes increase the gap.
+This supersedes the 40,045 alternative count and the older 39,333/39,657/40,012 baseline. The 5–6-hour normal-playthrough target remains at least 31,290–45,148 words away relative to the full scheduled-mainline path; missed scenes increase the gap.
