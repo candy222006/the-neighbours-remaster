@@ -158,6 +158,35 @@ By the time we return, the bench is no longer empty. Someone has set a small bag
 
 He opens the gate and lets me go in first.
 
+ 
+
+Before we reach the gate, Ajja asks what I think makes a place feel familiar. I say it might be seeing the same people often enough to recognise them.
+
+**AJJA:** "That is one part. But you can recognise a person and still not know what their day looks like."
+
+He remembers when he first began walking the route regularly. At first he noticed only the obvious things: whether the path was clear, whether the bench was occupied, whether the rain had left the paving wet. Over time he began noticing smaller patterns. Someone who always paused at the same bend. Someone who used the path only when the market was quieter. A person who preferred to walk on the outer edge because they liked seeing the road.
+
+**AJJA:** "You don't have to know their names to respect the way they use the place."
+
+I ask whether watching people without speaking to them feels strange.
+
+**AJJA:** "It can, if you make them feel watched. But noticing a place is not the same as studying people. You can pay attention to the path, the shade, the way someone has to move around an object. You don't need to know their private business."
+
+He asks what I would do if I noticed the same person changing direction every day.
+
+**CHOICE — A second thought**
+
+- **Ask them whether the route is inconvenient.**  
+  Ajja says that might be kind if the moment feels natural, but it can also make someone feel that their ordinary movement is being examined. "You can offer help without demanding an explanation."
+- **Move the object that seems to be in the way.**  
+  He cautions against changing a shared arrangement without checking who owns it or why it is there. A well-meant adjustment can create another problem.
+- **Notice the pattern and bring it up without naming the person.**  
+  He thinks this is often the most respectful first step. Describe the route, not the individual. That gives the residents something practical to consider without turning a stranger into evidence.
+- **Leave it alone unless someone asks.**  
+  He agrees that this can be the right choice. "Not every thing you notice becomes your responsibility."
+
+Ajja's point is not that people should never intervene. It is that attention should begin with respect. We return to the house without having solved anything, but I have a clearer idea of what the residents need to observe: the place, not the private lives of the people passing through.
+
 ---
 
 ## C2-16 — The route people take
@@ -203,6 +232,35 @@ Shankar, if present, asks whether they are discussing how the place looks or how
 
 - **Ask whether people actually notice the noticeboard.**  
   Shankar says people read it when they are already waiting or have a reason to stop. Basavaraj says a notice can be perfectly visible and still be ignored if it does not answer the reader's first question. Neither claims to know what every resident reads.
+
+ 
+
+The regular turns the conversation towards the newspaper. There is a short item about a road closure farther across town. He reads the headline aloud, then gives a small shake of his head.
+
+If Shankar is present, he says a route notice is only useful when it reaches people before they need it. A bus passenger may see a notice at the stop and still have no idea whether the change affects the return journey. He learned to explain the same change in different ways depending on whether someone was waiting, boarding or asking after the fact.
+
+If Basavaraj is present, he says a person may hear about a road change from a passenger, then discover the next day that the information was incomplete. He does not blame the person who passed it on. "People repeat what they understood. That is why the first explanation should be simple."
+
+I ask whether that means the residents should make the notice longer.
+
+**REGULAR:** "Not longer. Clearer."
+
+The regular points out that a person arriving at the square may have only a few seconds to understand whether the bench has moved, whether the path is open and whether the arrangement is temporary. A person who wants more detail can stop and read. The first line should not make them work for the basic information.
+
+**CHOICE — What should the first line say?**
+
+- **Start with what is changing.**  
+  The regular agrees that a concrete change is easier to understand than a general statement about community use. The notice should name the temporary bench position or the marked route, not use a vague heading like "Neighbourhood Improvement".
+- **Start with what is not changing.**  
+  The regular considers this. It may reassure people that the path remains open, but the wording must not hide the fact that the bench is being tested in a new position.
+- **Start with the end date of the trial.**  
+  The regular likes having a time boundary. A temporary plan should not look indefinite. The date can be visible without being the largest thing on the page.
+- **Use a short heading and let the details follow.**  
+  The regular says that is often best, provided the heading is not so general that it tells the reader nothing.
+
+The tea stall grows louder for a moment as someone orders several cups. The regular pauses to let the order pass, then returns to the newspaper. The conversation has not turned him into a consultant. He has shared one practical lesson from a working life spent explaining changing routes: information is useful when a person can understand it at the moment they need it.
+
+I finish the tea and leave when I am ready. The stall continues without waiting for the conversation to end.
 
 - **Say you have not been involved much.**  
   The regular does not treat this as a confession. "Then you can still listen. You don't have to be in every conversation to live here."
@@ -261,6 +319,37 @@ A cyclist approaches. Meera steps back to leave the route clear. She does not li
 She puts the lens cap back on. The decision is not that photography is forbidden or necessary. It is that the camera has to serve the truth of the moment rather than make the moment look more settled than it is.
 
 If Candy has not met Meera before this scene, the fallback version keeps the observation in Candy's first-person narration and does not invent an introduction. The mainline information is still delivered through what he sees: a photograph can record a layout, but not the consent or agreement of the people who use it.
+
+ 
+
+If Meera is present, she asks whether I have ever taken a photograph that looked more certain than the moment felt.
+
+I think about it. A picture can make a room look calm when someone has just left an argument. It can make a busy street look empty if the shutter catches the gap between two vehicles. It can make a person appear to be looking directly at the camera when they were only turning their head.
+
+**MEERA:** "Exactly. The picture isn't lying by itself. The lie happens when someone tells the viewer what the picture proves."
+
+She says she has been thinking about a short sequence that shows the square without making the residents into subjects. She could photograph the bench before anyone arrives, then the same angle after people have used the space. But the second image might show a moved chair or a bag left behind, and someone could read that as approval or disapproval.
+
+**MEERA:** "I don't want to caption a bag as a vote."
+
+The line makes her laugh. The seriousness of the question has not removed her sense of humour.
+
+She asks whether I would rather see a photograph with a person in it or one that leaves the person outside the frame.
+
+**CHOICE — What makes the image honest?**
+
+- **A person who has chosen to be included.**  
+  Meera agrees that consent makes inclusion possible, but it does not automatically make the photograph representative. One person's expression cannot stand for the whole neighbourhood.
+- **A place shown without anyone in it.**  
+  She says that can be honest if the caption explains when the photograph was made. An empty frame is not proof that the place is usually empty.
+- **A sequence that shows more than one moment.**  
+  She likes this best as a way of showing change, though she warns that a sequence still reflects the photographer's selection. It should not pretend to be complete.
+- **No photograph at all.**  
+  Meera nods. "Sometimes the most accurate record is a note that says we were there and chose not to photograph." She is comfortable leaving the camera down.
+
+If Candy asks what she personally prefers, Meera says she likes photographs that let the viewer notice something rather than telling them what to feel. But this is not a personal portfolio exercise. If the images are used to explain the trial, the information must remain more important than the mood.
+
+She checks the camera battery, then puts it away. There is no photograph to review and no image to approve. The decision itself is the scene's outcome: the residents can learn from the place without needing to turn every moment into a picture.
 
 ---
 
@@ -322,6 +411,43 @@ She does not ask Candy to choose the final wording. She wants to know how the se
 **DEVIKA:** "A clear sentence does not make everyone agree. It gives them a fair chance to understand what they're being asked."
 
 When Candy leaves, the pages remain on the table. Devika has more work to do, but it is her work. No one has appointed her to administer the square.
+
+ 
+
+Devika asks me to imagine a resident reading the notice after a long day. They have not attended a discussion. They do not know who suggested the bench position or why the chalk is there. They only want to know whether they are expected to do something.
+
+**DEVIKA:** "The problem with a sentence like 'residents will maintain the area' is that it sounds reasonable until you ask what it actually means."
+
+She gives a few possibilities. Does it mean someone should pick up litter they happen to see? Does it mean every household is expected to take a turn? Does it mean a resident must pay for a repair? Does it mean someone has accepted responsibility for checking the space every day?
+
+**DEVIKA:** "Those are four different arrangements. A single pleasant-sounding sentence can hide all four."
+
+I ask whether people might be more willing to help if the notice simply says everyone should contribute.
+
+**DEVIKA:** "Perhaps. But willingness is not the same as consent to an undefined obligation."
+
+She says that a voluntary offer can be generous precisely because the person is free to decline. If the wording makes refusal sound selfish, the arrangement is not as voluntary as it claims.
+
+**CHOICE — Where should the boundary sit?**
+
+- **State only what residents can choose to do.**  
+  Devika says the notice should describe the trial and invite observations. Any later contribution should be discussed separately, with its own scope and limits.
+- **Mention that residents can report problems but are not expected to repair them.**  
+  She considers this the clearest practical boundary. Reporting a concern does not make the person who noticed it responsible for fixing it.
+- **Avoid mentioning responsibilities until the trial ends.**  
+  Devika says that may be acceptable if the notice does not imply that a responsibility already exists. Silence can be safer than vague wording, but it should not create confusion about a known hazard.
+- **Ask whether she is worried about someone taking advantage of the arrangement.**  
+  She says she is less concerned about bad intentions than about unclear expectations. "Most people don't set out to create an unfair system. They create one by assuming the same person will keep saying yes."
+
+I ask whether she ever finds it tiring to be the person who notices those distinctions.
+
+Devika gives a small, dry smile.
+
+**DEVIKA:** "I find it tiring when people want the distinction explained and then ask me to make the decision for them."
+
+She is not asking for credit. She is explaining why the residents need to own the arrangement themselves. She can make the language clearer; she cannot decide how much time another household should give.
+
+She returns to the two versions of the notice and crosses out the broad sentence. The page is less polished now, but it is more honest.
 
 ---
 
