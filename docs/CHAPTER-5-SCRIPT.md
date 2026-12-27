@@ -1,0 +1,518 @@
+# Chapter Five — The Work Between Us
+
+**Status:** First screenplay draft; not locked canon and not yet implemented.  
+**Campaign window:** Thursday 1 October–Monday 30 November 2026 (two in-game months).  
+**Perspective:** First-person Candy POV.  
+**Language:** English-led, with natural character-specific Kannada-English code-switching.  
+**Story ownership:** Narrative draft. Existing Chapter Two shared-space outcomes and implemented source remain authoritative.
+
+---
+
+## Chapter promise
+
+The shared-square arrangement introduced in Chapter Two has had time to become ordinary. That is precisely why the residents need to look at it again. A trial that works for two Saturdays may not work through a whole season of changing schedules, rain, school commitments and people using the space in different ways.
+
+The chapter's central question is not whether the neighbourhood can organise a perfect event. It is whether people can keep doing a small thing together without turning it into a permanent unpaid job for the same few residents.
+
+The residents decide to hold a modest open afternoon at the square: not a festival, not a fundraiser, not a stage show, and not a public launch for Candy. It is a chance for people to use the shared place in different ways and see what it needs. Some bring something to show; some help for an hour; some only stop by. The afternoon is useful because it reveals the difference between a plan that looks good on paper and a space people can actually share.
+
+The event's shape must respond to the Chapter Two outcome. If the player supported a reversible trial, the residents can compare the trial with what they have learned. If Candy listened and helped clarify needs, a few practical concerns may already be familiar. If he stayed out of it, the residents have still made their own arrangement. No route is treated as morally superior, and no scene pretends Candy attended a meeting he missed.
+
+The ensemble threads feed into the same theme:
+- Deepa and Ajji consider how to share plants without creating a new rota or obligation.
+- Kiran explains what needs qualified maintenance and what residents can reasonably observe themselves.
+- Devika helps the residents keep their agreement clear, while refusing to become its permanent administrator.
+- Ananya and Isha approach the information people need from different design perspectives.
+- Meera considers whether documenting the afternoon would help or turn a relaxed gathering into a performance.
+- Tara and Rohan decide how much of their creative work they want to contribute, and how to avoid becoming the default entertainment team.
+- Kabir's model town develops in its own child-led direction.
+- Candy's role depends on what he has actually done before: contributor, listener, occasional helper, or simply a neighbour who comes by.
+
+The emotional movement is **habit → friction → honest review → shared contribution → sustainable continuation**.
+
+## Structural rules
+
+1. The shared-square trial and all Chapter Two outcome variants remain authoritative. Chapter Five must adapt to them rather than replace or silently normalise them.
+2. The open afternoon is small and optional. It must not become a large festival, fundraiser, public performance requirement or new event system.
+3. No resident becomes responsible for all maintenance, planning, photography, sound, design, legal wording or childcare.
+4. Kiran is not a repair button. Qualified work remains with qualified people.
+5. Devika is not the neighbourhood's permanent lawyer or secretary.
+6. Meera's camera is optional; consent is required for identifiable portraits and public use.
+7. Isha and Tara remain friendship-only. Their collaboration must not imply romance.
+8. Kabir remains seven and childlike. His model town is his own project; adults do not turn it into a civic-planning assignment.
+9. Missed scenes cannot create false promises, attendance or knowledge.
+10. This is a content-first draft. Exact schedule windows, flags, resolver priority, relationship effects and runtime integration are deferred to the later full-campaign pass.
+
+---
+
+# ACT I — A TRIAL BECOMES A HABIT
+
+## C5-01 — The thing people stopped noticing
+**Window:** Week One, early October.  
+**Location:** Town square.  
+**Cast:** Ananya, Meera or Devika as available lead; Candy.  
+**Thread:** Shared-space review.
+
+The square is being used. That is the first thing Candy notices. Someone has paused in the shade. A person crosses the open area without having to weave around anything. The place is not busy, but it no longer feels like an empty point on the map.
+
+A resident who took part in the Chapter Two discussion remarks that the arrangement has become familiar. That is useful, but it can also hide problems.
+
+**ANANYA:** The first week, everyone noticed every little thing. Now people just use the space.
+
+**MEERA:** Which is good. Unless something is quietly not working and nobody thinks to mention it.
+
+**DEVIKA:** A trial is not a permanent agreement simply because people got used to it.
+
+The lead varies according to who is available and what Candy actually knows from Chapter Two. The scene does not replay the original debate. It asks whether anyone has noticed a practical issue worth reviewing.
+
+**CHOICE**
+- Mention one specific detail from the earlier trial, only if Candy knows it.
+- Ask what has changed since the arrangement began.
+- Listen without offering a verdict.
+
+The resident suggests that they ask a few regular users before deciding whether anything needs to change.
+
+## C5-02 — Deepa does not want a rota
+**Window:** Week One, optional morning.  
+**Location:** Shetty home.  
+**Cast:** Deepa, Ajji; Candy.  
+**Thread:** Plants and shared responsibility.
+
+Deepa is sorting a few plants with Ajji. One cutting has grown well; another has not. They are discussing whether a few plants could make the square feel more welcoming without creating a watering schedule that somebody has to maintain.
+
+**DEEPA:** I like the idea. I don't like the idea of a list with six names and one person quietly doing all the work.
+
+**AJJI:** Then don't make a list with six names.
+
+Deepa says she would rather have two or three plants that can tolerate being missed for a day than a large display that needs constant attention.
+
+**CHOICE**
+- Support keeping the planting modest.  
+  **DEEPA:** That is what I was thinking. Start with what can survive our actual routines.
+- Ask Ajji whether she wants to share a cutting.  
+  **AJJI:** I might. I will decide which one.
+- Suggest a rota.  
+  **DEEPA:** A rota can work if people genuinely want it. I don't want to use one to make the plan look more organised than it is.
+
+They agree to offer a small number of cuttings only if someone volunteers to care for them. No one is assigned a job.
+
+## C5-03 — The line between looking and repairing
+**Window:** Week One, optional.  
+**Location:** Shetty home or tea stall.  
+**Cast:** Kiran; Candy.
+
+Kiran has heard that someone noticed a loose edge near the square. He asks what was actually seen, not what people think might be wrong.
+
+**KIRAN:** If it is just something to keep an eye on, residents can report it. If it needs repair, somebody qualified has to inspect it. Those are different things.
+
+He does not promise to inspect it himself. He is between work commitments and does not want a casual conversation to be mistaken for professional approval.
+
+**CHOICE**
+- Ask what details a useful report should include.  
+  **KIRAN:** Exact location, what seems loose, whether anyone can trip. No guesswork about the cause.
+- Ask whether residents should avoid the area.  
+  **KIRAN:** If there is an immediate hazard, keep clear and report it. Don't improvise a fix.
+- Tell him the square seems fine.  
+  **KIRAN:** Good. Then we don't need to invent a problem.
+
+The scene establishes a sensible boundary without creating a repair quest.
+
+## C5-04 — The agreement has an edge
+**Window:** Week One or Two, optional.  
+**Location:** Devika's home.  
+**Cast:** Devika; Candy.
+
+Devika has been asked whether she can keep a record of the shared-space decisions. She is willing to clarify the wording once, but does not want to become the permanent keeper of every update.
+
+**DEVIKA:** If I write the first version, people may begin sending every small change to me. That is not what we agreed.
+
+She suggests that the residents keep a short record of what they decided and who volunteered for a specific task, if anyone. The record should also say what has not been agreed.
+
+**CHOICE**
+- Suggest the record include what residents are not responsible for.  
+  **DEVIKA:** Good. A boundary is useful only if people can see it.
+- Ask whether one person should keep the notes.  
+  **DEVIKA:** One person can write this version. The group should decide who keeps it afterwards.
+- Tell her to refuse the task entirely.  
+  **DEVIKA:** I don't mind helping once. I mind an open-ended obligation being smuggled in.
+
+Devika prepares a concise note and asks the residents to own it from there.
+
+## C5-05 — A notice people can read
+**Window:** Week Two, optional.  
+**Location:** Shetty home.  
+**Cast:** Isha; Candy.
+
+Isha is looking at a draft notice for the open afternoon. It has too many details, three different type sizes and a decorative border that makes the date harder to find.
+
+**ISHA:** Everyone wants to add one more line. Nobody wants to remove one.
+
+She asks Candy to read it from a little distance and tell her what information stands out first.
+
+**CHOICE**
+- Say the date and place are easy to find.  
+  **ISHA:** Good. Then the hierarchy is doing its job.
+- Say the decorative border catches the eye first.  
+  **ISHA:** I know. I like it, but I can reduce it.
+- Ask whether the notice needs every detail.  
+  **ISHA:** It doesn't. The rest can be explained when people arrive.
+
+Isha keeps the design simple. She is responsible for the visual choices; Candy is only a test reader.
+
+## C5-06 — A photograph is not a receipt
+**Window:** Week Two, optional.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.
+
+Someone has asked whether Meera can photograph the open afternoon so residents can remember how the square was used. Meera is considering it, but does not want the request to turn the gathering into a documented event where everyone feels watched.
+
+**MEERA:** A photograph can remember a place. It can also make people behave as if they're being observed.
+
+She suggests taking a few pictures of the space before people arrive, and perhaps some detail shots later. Portraits would require asking first, and she may decide not to take any.
+
+**CHOICE**
+- Suggest she photograph the space rather than the people.  
+  **MEERA:** That may be enough. The empty space tells part of the story too.
+- Ask whether she wants to take part without a camera.  
+  **MEERA:** I might. I don't have to turn every afternoon into work.
+- Tell her the residents will enjoy seeing themselves in photographs.  
+  **MEERA:** Some might. I'll ask. I won't assume.
+
+Meera leaves the decision open until the day.
+
+---
+
+# ACT II — CONTRIBUTION IS NOT OWNERSHIP
+
+## C5-07 — Kabir changes the model
+**Window:** Week Two or Three, optional Saturday afternoon.  
+**Location:** Shetty home.  
+**Cast:** Kabir; Candy; Deepa or Kiran may be nearby.  
+**Thread:** Child-led model town.
+
+Kabir has moved the bridge in his cardboard town. He says the old position made the bus stop too far away. The model is not meant to represent the real square exactly; he has mixed a few places together because he likes the idea of a town where everything is close.
+
+**KABIR:** If the bridge is here, the bus can go there. But then the river is too short.
+
+**CANDY:** What are you going to change?
+
+**KABIR:** I don't know yet. Maybe the bus stop.
+
+He is not asking Candy to solve the layout. He wants someone to look at the new version.
+
+**CHOICE**
+- Ask him which part he likes best.  
+  **KABIR:** The bridge. It took the longest.
+- Ask whether he wants the river to be longer or the bus stop closer.  
+  **KABIR:** Both. But I can't make both happen.
+- Let him keep experimenting.  
+  Kabir returns to moving the cardboard pieces, narrating his plan to himself.
+
+The model remains his project. No adult turns it into a lesson about urban planning.
+
+## C5-08 — Tara's version of helping
+**Window:** Week Three, optional.  
+**Location:** Nayak home.  
+**Cast:** Tara; Candy.
+
+Tara has been asked whether her music group can play at the open afternoon. She likes the idea, but she does not want the group treated as a guaranteed performance slot. They have exams and other commitments.
+
+**TARA:** I can ask. I can't promise everyone will be free.
+
+She is considering a short, informal contribution if the group wants it. She is also comfortable simply attending.
+
+**CHOICE**
+- Tell her an informal set would be enough.  
+  **TARA:** If we do it, I want it to feel like we're playing because we want to.
+- Ask whether she would rather not perform.  
+  **TARA:** I haven't decided. I like playing. I don't like being booked without asking.
+- Suggest she ask the group before answering.  
+  **TARA:** Obviously. I am not a one-person band.
+
+Tara messages the group with the invitation and leaves the answer open.
+
+## C5-09 — Rohan is not the equipment desk
+**Window:** Week Three, optional.  
+**Location:** Nayak home.  
+**Cast:** Rohan; Candy.
+
+Rohan has been asked whether he can bring a speaker and help set it up. He is willing to help if the equipment is available, but does not want to spend the whole afternoon troubleshooting for people.
+
+**ROHAN:** I can bring it. I can check it works. I don't want to become the person everyone finds when a phone won't connect.
+
+**CANDY:** Fair.
+
+**ROHAN:** Also, if it starts raining, I am taking the speaker inside. I am not sacrificing it to community spirit.
+
+**CHOICE**
+- Offer to help test the connection before the afternoon.  
+  **ROHAN:** That would actually help. Ten minutes, not a full sound check.
+- Tell him he should just enjoy the afternoon.  
+  **ROHAN:** I can do both if people don't assume I am on call.
+- Ask whether Tara expects him to help.  
+  **ROHAN:** She hasn't asked. That's a good sign.
+
+Rohan agrees to bring the speaker only if the weather and his schedule allow it. No permanent technical responsibility is created.
+
+## C5-10 — The version Ananya would keep
+**Window:** Week Three or Four, optional.  
+**Location:** Ananya's home.  
+**Cast:** Ananya; Candy.
+
+Ananya has seen Isha's notice and suggests one practical adjustment: the notice should say that people can drop in briefly. She does not want the wording to imply that families must stay for the whole afternoon.
+
+**ANANYA:** If people think they have to arrive at the beginning and remain until the end, some won't come at all.
+
+She explains that her own family schedule is unpredictable. She can attend for part of the afternoon, but she does not want to promise the entire time.
+
+**CHOICE**
+- Agree that a drop-in invitation is more welcoming.  
+  **ANANYA:** It gives people room to decide.
+- Ask whether she is planning to bring her children.  
+  **ANANYA:** Maybe. I'll see what they want to do that day.
+- Suggest she help organise the afternoon.  
+  **ANANYA:** I can offer an idea. I don't want another role with a title.
+
+Ananya sends Isha one concise wording suggestion and leaves the design with her.
+
+## C5-11 — The afternoon is not a stage
+**Window:** Week Four, main story anchor.  
+**Location:** Town square.  
+**Cast:** Ananya, Meera, Devika and other residents only if actually available; Candy.
+
+A few residents meet briefly to confirm the shape of the open afternoon. The plan is intentionally modest:
+- people may drop in and leave when they like;
+- no one is expected to perform or display work;
+- any practical maintenance concern is recorded and referred to the right person;
+- any plants or shared materials are offered voluntarily;
+- no single resident is responsible for the whole event.
+
+The Chapter Two trial outcome changes the details of the conversation. The scene should recognise the existing arrangement and ask what needs adjusting, not reopen every old argument.
+
+**DEVIKA:** We should be precise about what this afternoon is not.
+
+**MEERA:** It isn't a launch.
+
+**ANANYA:** It isn't a three-hour attendance requirement.
+
+**DEVIKA:** Good. That removes most of the language people usually put on invitations.
+
+**CHOICE**
+- Suggest keeping the plan small and reversible.
+- Ask who will be responsible for the practical concerns.
+- Say little and let the residents settle the plan.
+
+The residents agree on the broad shape. Any specific task is accepted by a named volunteer only if that person is present and agrees. Candy is not assigned a role by default.
+
+---
+
+# ACT III — THE DAY ITSELF
+
+## C5-12 — Before anyone arrives
+**Window:** Open-afternoon day, main story anchor.  
+**Location:** Town square.  
+**Cast:** Candy; one or two residents who volunteered and are actually present.
+
+The square is quiet. A few things have been placed where people can see them: a small display of plants if Deepa or Ajji chose to bring them, Isha's simple notice, perhaps Meera's photographs of the empty space if she decided to take them. The scene must not materialise props from optional scenes the player missed.
+
+A resident asks whether Candy can help move one light item. If no one has asked him, he is free to arrive and look around.
+
+**CHOICE**
+- Help with the small task.
+- Ask whether everything is ready.
+- Find a place to stand and watch people arrive.
+
+No time-consuming chore chain is created. The setup takes a few minutes in story time.
+
+## C5-13 — People arrive in their own time
+**Window:** Same afternoon, main story anchor.  
+**Location:** Town square.  
+**Cast:** Available residents; variable attendance.
+
+People arrive in small groups. Some stay near the edge and talk. Someone leaves to collect a family member. A child becomes interested in something that was not part of the plan. A resident who said they could only stay briefly does exactly that.
+
+The scene uses a variable cast. It must never imply that all named characters attended. If Tara's group chose not to perform, no music set is inserted. If Meera chose not to photograph, she participates without a camera. If Ananya's family cannot attend, nobody comments on their absence.
+
+A few exchanges establish the atmosphere:
+
+**DEEPA:** I thought it would be busier.
+
+**KIRAN:** It might be later.
+
+**DEEPA:** I'm not complaining. I can hear myself think.
+
+**ROHAN:** That's because nobody has asked me to connect anything yet.
+
+**TARA:** Give it time.
+
+The moment is warm, not chaotic. People are allowed to be present without being assigned a task.
+
+## C5-14 — A disagreement that stays small
+**Window:** Same afternoon, optional branch within the gathering.  
+**Location:** Town square.  
+**Cast:** Two available residents; Candy may be present.
+
+Two residents disagree about whether a particular practical change should be made permanent. One values consistency; the other has noticed that the current arrangement makes it easier for people to pass through. The exact detail depends on the Chapter Two trial outcome and any approved feature state. Do not invent a new physical asset or a maintenance issue.
+
+**CHOICE**
+- Ask what each person has actually observed.
+- Suggest leaving the arrangement unchanged until there is more experience.
+- Say that both preferences can be recorded without forcing an immediate decision.
+
+The residents do not need Candy to settle it. They agree to keep the current arrangement for now and review after another period of use, unless an actual safety concern requires action sooner.
+
+## C5-15 — The work behind the work
+**Window:** Same afternoon, optional.  
+**Location:** Town square.  
+**Cast:** Meera, Isha, Devika or Ananya as available.
+
+A small conversation forms around how the afternoon has been presented. Isha says the notice was easy to read because they removed most of the information. Meera says she took a few pictures of the empty square but did not feel like photographing people. Devika says the agreement was useful because it named limits. Ananya remarks that the afternoon felt easier because no one had to stay for all of it.
+
+They notice that different kinds of work supported the same afternoon without becoming one person's job.
+
+**MEERA:** We didn't need to document every person to remember that people came.
+
+**ISHA:** And the notice didn't need to explain the entire afternoon before it happened.
+
+**DEVIKA:** A rare victory for fewer paragraphs.
+
+The scene can vary based on who is actually present and which choices occurred. No one is credited for work they did not do.
+
+## C5-16 — Packing away
+**Window:** Same afternoon, late.  
+**Location:** Town square.  
+**Cast:** Available residents; Candy.
+
+The gathering winds down without a formal closing. A few residents put away what they brought. Someone leaves early. One person stays to finish a conversation. Any borrowed equipment is returned to its owner.
+
+**CHOICE**
+- Help put away one item.
+- Say goodbye and head home.
+- Stay for the last conversation.
+
+If Candy helps, the task is small and bounded. Nobody says the whole event would have failed without him.
+
+A resident observes that the square looks much the same as it did before. Another replies that perhaps that is a good sign: the point was to use the place, not transform it into a monument to the afternoon.
+
+---
+
+# ACT IV — WHAT CONTINUES
+
+## C5-17 — The day after
+**Window:** Following morning, optional.  
+**Location:** Existing tea stall or grandparents' veranda.  
+**Cast:** Ajja, Kiran or another resident as available; Candy.
+
+Ajja has heard that the open afternoon went ahead. If he attended, he mentions one detail he noticed. If he did not, he does not pretend to know what happened; he may ask Candy how it went.
+
+Kiran says the most useful outcome was that people identified what needs professional attention and what does not. Ajja says he liked that nobody made a speech.
+
+**CHOICE**
+- Mention a small moment you remember.
+- Say you liked that people could come and go.
+- Say you did not stay long.
+
+The response acknowledges Candy's actual participation only.
+
+## C5-18 — A thing Deepa keeps
+**Window:** Week Eight, optional.  
+**Location:** Shetty home.  
+**Cast:** Deepa, Ajji; Candy.
+
+Deepa has kept one plant cutting for herself rather than sharing every available one. Ajji approves.
+
+**DEEPA:** I nearly gave all of them away.
+
+**AJJI:** You can like sharing and still keep something.
+
+Deepa says she enjoyed seeing people use the square, but she does not want the plants to become a promise she has to maintain indefinitely. She will decide later whether to offer another cutting.
+
+This small choice reflects the chapter's central idea: a contribution remains generous when the person is free to stop.
+
+## C5-19 — The message after the music
+**Window:** Week Eight, optional.  
+**Location:** Nayak home.  
+**Cast:** Tara, Rohan; Candy.
+
+Tara and Rohan discuss the open afternoon. If Tara's group played, they talk about one part that felt relaxed and one part that was awkward. If they did not play, Tara says she was glad she could attend without having to turn the afternoon into another rehearsal. Rohan is relieved that he was not needed as a full-time technician.
+
+**ROHAN:** Nobody asked me to fix a cable.
+
+**TARA:** You look disappointed.
+
+**ROHAN:** I had prepared a speech.
+
+**CHOICE**
+- Ask Tara whether she wants to play at another gathering.  
+  **TARA:** Maybe. I want the next one to be our choice too.
+- Ask Rohan whether he enjoyed not being responsible.  
+  **ROHAN:** I enjoyed being responsible for exactly one speaker.
+- Tell them it was good to see them there.  
+  They accept the comment without turning it into a grand friendship moment.
+
+Their lives continue beyond the square.
+
+## C5-20 — The work between us
+**Window:** Sunday night, 30 November 2026.  
+**Location:** Grandparents' home, veranda.  
+**Cast:** Ajja, Ajji; Candy.
+
+The evening is calm. The square is no longer being discussed every day. It has returned to being part of the neighbourhood rather than the subject of every conversation.
+
+Ajja asks whether Candy thought the open afternoon was worthwhile.
+
+**CHOICE**
+- Say it helped people notice how the space is used.
+- Say the best part was that nobody had to stay.
+- Say it was a pleasant afternoon, nothing more.
+
+Ajja nods.
+
+**AJJA:** That is usually how useful things become ordinary.
+
+Ajji says she may share another cutting next season, but only if she has enough to spare. Candy can ask whether she has chosen one. She says not yet.
+
+**CANDY (thought):** I used to think doing something together meant everyone had to do the same thing. This afternoon had worked because people brought different amounts of time, attention and effort. Some came. Some helped. Some left. The place stayed shared.
+
+The chapter ends with the shared space remaining resident-owned and imperfect. No final declaration is made that the neighbourhood has solved community life.
+
+---
+
+## Outcome and continuity ledger
+
+| Outcome | Owner | Later use | Must not imply |
+|---|---|---|---|
+| Shared-square review detail | Residents; exact knowledge varies by Chapter Two outcome | Future small callback about what was learned | Chapter Two's trial was replaced or erased |
+| Plant-sharing boundary | Deepa and Ajji | Seasonal plant callback | Either woman accepted a permanent rota |
+| Maintenance boundary | Kiran and residents | Future safety/maintenance wording | Kiran performed an inspection or repair |
+| Agreement ownership | Devika and residents | Future note/decision callback | Devika became permanent administrator or legal adviser |
+| Notice design | Isha | Optional design-process callback | Candy designed or authored the notice |
+| Photography choice | Meera | Future documentation/consent callback | Meera photographed everyone or obtained blanket consent |
+| Music participation | Tara and her group | Optional future collaboration | Tara's group was booked without agreement |
+| Equipment support | Rohan | Optional friendship callback | Rohan became permanent event technician |
+| Gathering attendance | Each resident individually | Only where attendance was actually recorded | Every resident attended |
+| Candy's participation | Candy | First-person memory and relevant character callbacks | Candy organised or saved the afternoon |
+
+### Missed-scene recovery
+
+- Missing C5-01 does not block the open afternoon; C5-11 re-establishes the current arrangement using the actual Chapter Two outcome.
+- Missing C5-02 does not imply that Deepa or Ajji donated plants.
+- Missing C5-03 does not create a repair promise or inspection.
+- Missing C5-04 does not make Devika responsible for the agreement.
+- Missing C5-05 does not imply Isha designed the notice.
+- Missing C5-06 does not imply Meera photographed or consented to anything.
+- Missing C5-08 or C5-09 means Tara's group and Rohan's equipment are not assumed to be part of the afternoon.
+- The gathering's cast is assembled only from actual availability/attendance; no absent character is described as present.
+- Missing C5-17 through C5-19 does not create false memories for the closing scene.
+- The final close acknowledges the afternoon only if Candy attended; otherwise it closes on the residents' ongoing arrangement through what Candy actually knows.
+
+## Draft production notes
+
+- Reuse the existing town square and green path. Do not add a new map pin, stage, display system, permanent noticeboard or event minigame for this chapter.
+- The open afternoon is a story scene, not a new feature requirement. It should be presented with the systems already available when implemented.
+- The event must be small enough to support variable attendance and to remain coherent if most optional setup scenes were missed.
+- The exact Chapter Two shared-space outcome must be carried forward. Never overwrite it with a single default outcome for convenience.
+- No one is made permanently responsible for a shared task. Voluntary help has a clear beginning and end.
+- Do not create romance progression for Isha or Tara.
+- This is a first-pass screenplay. Defer the full route, schedule, flag, pacing, voice and continuity audit until the campaign draft is complete.
+- Chapter Six should move into the holiday season through family memory and chosen routines, not by escalating the shared-space project into a larger event.
