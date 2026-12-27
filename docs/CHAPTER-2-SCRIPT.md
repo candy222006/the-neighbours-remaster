@@ -969,6 +969,33 @@ A cyclist passes, followed by two people walking in the opposite direction. Meer
 
 She makes a short note beside the two images: the time, the weather and the camera position. The note is more useful than a dramatic caption. She marks the second image as private for now and keeps the first as a record of the physical layout.
 
+Then she opens a small text file on her phone. She has been trying to write a caption that explains the photograph without making it sound like a conclusion.
+
+**MEERA:** "The square after the new bench was installed." That's what someone suggested.
+
+She reads it again and shakes her head.
+
+**MEERA:** It sounds like the bench is permanent. It also makes it sound as if the photograph shows what happened because of the bench.
+
+She tries another version: *The temporary bench position at the square, photographed on Wednesday morning after rain.* It is less elegant, but it says what the image actually contains.
+
+I ask whether people will find that too plain.
+
+**MEERA:** Maybe. But the caption isn't supposed to make the photograph more important than it is. If someone wants to know whether the arrangement works, they need more than a picture and a confident sentence.
+
+She asks me to look at the two captions and say what I think each one tells a reader.
+
+**CHOICE — Which caption is more honest?**
+
+- **Choose the version that names the temporary position and time.**  
+  Meera nods. **MEERA:** It gives the reader something they can check. It doesn't claim the bench solved anything.
+- **Say the first caption is shorter and easier to understand.**  
+  **MEERA:** It is easier. But it quietly changes the status of the arrangement. I can make the accurate version shorter without making it less accurate.
+- **Suggest that the caption should say the residents support the trial.**  
+  **MEERA:** I can't say that from a photograph. Some people may support it, some may not, and some may not have seen it yet. The image doesn't answer that question.
+
+She edits the caption to keep the date, the temporary status and the physical subject. She leaves the question of residents' opinions to the residents themselves. The picture is a record of one view at one time. It is not a poll, a testimonial or a before-and-after claim.
+
 I ask whether she is disappointed not to have a more interesting photograph.
 
 **MEERA:** Not really. A photograph doesn't have to be dramatic to be useful. And I would rather have one honest picture than a beautiful one that claims too much.
@@ -1078,6 +1105,34 @@ She says that a professional recommendation should be clear enough for people to
   She writes *proposal only* at the bottom of both pages. The drawings can guide the conversation without becoming a promise.
 
 Ananya asks me to stand near the doorway and look at the two sheets once more. From this angle, the second drawing is easier to understand. She says that is why she wanted the entrance view included. Someone arriving from the green path should not have to guess what the layout looks like from the other side.
+
+She takes a thin sheet of tracing paper and lays it over the drawings. With a pencil, she marks two simple lines: one for a person approaching from the residential entrance, and one for someone coming from the green path. The lines meet near the bench.
+
+**ANANYA:** This is where a drawing can help. I can see that the paths meet. But I still don't know what happens when two people arrive at the same time.
+
+She places a small paper rectangle over the bench position. It is not a scale model; it is just a way to compare the two options without redrawing the whole square.
+
+She moves the rectangle a little farther from the tree. The walking line opens, but the shaded area no longer covers as much of the seat. She moves it back. The shade improves, but the two approach lines come closer together.
+
+**ANANYA:** There. I can make one problem smaller by making another one bigger.
+
+I ask whether there is a position that avoids the trade-off.
+
+**ANANYA:** Maybe. But if I keep searching for a perfect position on paper, I'll start believing it exists. The trial is there because the drawing cannot tell us how people actually move.
+
+She says the residents do not need to test every possible arrangement. They need to test the two realistic options and notice the difference that matters most: whether someone can pass comfortably while another person is sitting, and whether the shaded seat remains useful at the hours people actually use it.
+
+She writes two questions beside the tracing paper:
+- What happens when someone is sitting and another person passes from the green-path side?
+- Does the shaded position remain useful when the afternoon sun moves?
+
+She adds a third note beneath them: *Do not ask people to repeat a movement for the drawing.* If the residents observe ordinary use, the observation should not interfere with the people using the square.
+
+**ANANYA:** I don't want to make someone carry a bag through the same gap five times just so I can feel certain.
+
+The tracing paper makes the uncertainty visible. It does not solve it. Ananya folds it carefully and places it between the two drawings so she can bring the questions with her.
+
+
 
 She gathers the pages and places them in a clear sleeve. She will bring them to the residents when the next review happens, but she will not ask Candy to carry them around or explain them on her behalf.
 
