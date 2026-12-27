@@ -20,7 +20,7 @@ async function loadModule(path) {
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
 
-const daily = await loadModule('../src/world/daily-loop.ts');
+const daily = await loadModule('src/world/daily-loop.ts');
 const social = await loadModule('../src/world/social-dialogue.ts');
 
 test('Shankar follows a recurring but non-daily tea-stall routine', () => {
