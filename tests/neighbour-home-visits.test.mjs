@@ -229,6 +229,31 @@ test('next visit numbers use the highest retained valid number, not the number o
   assert.equal(visits.getNextNeighbourHomeVisitNumber([], 'ananya-home'), 1);
 });
 
+test('per-household visit high-water marks survive history flags being trimmed from old saves', () => {
+  const cappedFlags = Array.from({ length: 500 }, (_, index) => 'older-flag:' + index);
+  const normalized = visits.normalizeNeighbourHomeVisitNumbers({
+    'ananya-home': 41,
+    'meera-home': 8,
+    'devika-home': -4,
+    'shetty-home': 'not-a-number',
+    'nayak-home': Number.MAX_SAFE_INTEGER + 1,
+    unknown: 900
+  }, cappedFlags);
+  assert.equal(normalized['ananya-home'], 41);
+  assert.equal(normalized['meera-home'], 8);
+  assert.equal(normalized['devika-home'], 0);
+  assert.equal(normalized['shetty-home'], 0);
+  assert.equal(normalized['nayak-home'], 0);
+  assert.equal(visits.getNextNeighbourHomeVisitNumber(cappedFlags, 'ananya-home', normalized['ananya-home']), 42);
+});
+
+test('older saves recover visit high-water marks from any retained household history', () => {
+  const flags = ['neighbour-home-visit:ananya-home:3', 'neighbour-home-visit:ananya-home:12'];
+  const normalized = visits.normalizeNeighbourHomeVisitNumbers(null, flags);
+  assert.equal(normalized['ananya-home'], 12);
+  assert.equal(visits.getNextNeighbourHomeVisitNumber(flags, 'ananya-home', normalized['ananya-home']), 13);
+});
+
 test('visit lifecycle rejects unknown homes and supports the two newly authored households', () => {
   const unknown = visits.beginNeighbourHomeVisit('not-a-home', 4, { invited: false, familyAccess: false });
   assert.equal(unknown.ok, false);
