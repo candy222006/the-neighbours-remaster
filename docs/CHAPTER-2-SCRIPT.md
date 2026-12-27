@@ -1609,27 +1609,13 @@ She explains that visual communication is not only making a page attractive. It 
 
 She asks which missing detail would make the notice hardest to use. She also asks whether the wording should say that residents will maintain the square, or whether it should stay with the smaller request about keeping the route clear.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I look at the page from the doorway again. The route line is the part that disappears first, so I tell her it needs to be easier to see. The contact box is also still empty.
 
-- **Make the physical change easier to understand.**  
-  **CANDY:** Someone should be able to tell where the bench is during the trial and which part of the path needs to stay clear.  
-  **ISHA:** Then the diagram needs a clearer route line. The words can stay short.  
-  She thickens the route line and removes one unnecessary arrow. The bench is drawn in its temporary position, with a small note that it may be adjusted during the trial.
+**CANDY:** The diagram should show where the bench is during the trial. And if there isn't a contact route yet, the page should say that instead of leaving a blank box.
 
-- **Make the temporary status and review point more visible.**  
-  **CANDY:** If it is a trial, people should know when the residents will look at it again.  
-  **ISHA:** I can leave a clear space for the date until the residents confirm it. I won't make one up to fill the page.  
-  She moves the word *temporary* closer to the heading and gives the review date its own line. The space remains blank until the residents agree on the date.
+**ISHA:** That gives me two real edits. I can make the route line clearer. I can't invent the person who receives comments.
 
-- **Make it clear that the contact method is not settled yet.**  
-  **CANDY:** It is better to say that than point people towards someone who never agreed to collect messages.  
-  **ISHA:** Exactly. The design should show a real next step, not decorate an assumption.  
-  She removes the empty contact box and replaces it with a short line saying that the residents are still deciding how to receive comments. She does not invent a phone number, group chat or coordinator.
-
-- **Keep the page simple and let people ask questions in person.**  
-  **CANDY:** A notice can't explain every part of the discussion.  
-  **ISHA:** True. But it still has to explain enough that asking a question feels possible.  
-  She keeps the three short points and adds one plain sentence that says the arrangement is temporary. She does not add a long explanation of how the residents reached the decision.
+She thickens the route line, moves the word *temporary* closer to the heading and leaves the review date blank until the residents confirm it. She removes the empty contact box and replaces it with a short sentence saying that the residents are still deciding how to receive comments. The notice now explains what is known without pretending the remaining questions have been settled.
 
 Isha revises the layout. She makes the route diagram larger, keeps the word *temporary* beside the heading, and leaves the review date visibly marked as awaiting confirmation. She removes a decorative border that was taking attention away from the information.
 
@@ -1647,11 +1633,11 @@ She tries a second layout with the contact sentence moved higher. It becomes eas
 
 **ISHA:** I can make the contact line larger. But if there isn't a real contact route, making the blank space bigger doesn't solve anything.
 
-She asks whether she should leave the contact line out completely or explain that the residents are still deciding. Candy can say that a blank space may look like an error, that an unfinished contact route should be stated plainly, or that the notice should focus on the physical layout for now.
+I look at the sentence about the contact method. It is better than a blank box because it tells someone the question has not been forgotten.
 
-- If Candy says a blank space may look like an error, Isha replaces the empty box with a short sentence: *A contact method for comments has not yet been agreed.*
-- If Candy says the unfinished route should be stated plainly, she keeps that sentence near the bottom and gives it enough space to read.
-- If Candy says the notice should focus on the layout, she keeps the contact question in the residents' draft note rather than on the public page. The notice still does not invent a person or channel.
+**CANDY:** I'd say plainly that the residents are still deciding. A blank space looks like an error.
+
+**ISHA:** Then that's what I'll keep. No name, no phone number, no imaginary group chat.
 
 She pins both print sizes side by side for a moment and compares them from the doorway. The larger version is easier to read, but it takes more space. The smaller version fits neatly, but the route line and the temporary status become less obvious.
 
@@ -2344,24 +2330,23 @@ She draws a small line on the page to show the walking route and a separate shad
 
 *Please keep the marked walking route clear. People may pause beside the bench when doing so does not block the route.*
 
-Candy can say the sentence is clearer, that it still sounds like a rule, or that the physical line needs to be visible before the words will make sense. Devika accepts each response as a reading, not a vote.
+I read the sentence again. The distinction makes sense, but the line on the ground will need to match it. Otherwise someone could understand the words and still not know where the route is.
 
-- If Candy says it is clearer, Devika keeps the sentence as a draft.
-- If Candy says it still sounds like a rule, Devika changes "may pause" to "the trial should leave room for people to pause."
-- If Candy says the line needs to be visible, Devika adds a note that the temporary route marking must be clear before the notice is displayed.
+**CANDY:** The wording works if the temporary route is visible too.
+
+**DEVIKA:** Then I will keep that as a condition for the draft. The sentence cannot do the work of the layout.
 
 She does not publish the wording. The residents need to decide whether they want a marked route and how it will be maintained. Devika can explain the difference between a clear path and a no-stopping rule, but she cannot make the residents agree.
 
 The note remains beside the draft. It gives the group a more precise question to discuss, and it prevents a broad phrase from becoming an unintended prohibition.
 
-The conversation turns briefly to her own evening. She has other work to finish and does not intend to spend the whole night revising a document for a trial that is still changing. Candy can ask whether she is satisfied, ask whether she expects disagreement, or leave the subject there.
+The conversation turns briefly to her own evening. She has other work to finish and does not intend to spend the whole night revising a document for a trial that is still changing.
 
-- **Ask whether she is satisfied with the draft.**  
-  **DEVIKA:** Satisfied enough to let people read it. Not so satisfied that I think it cannot change.
-- **Ask whether she expects disagreement.**  
-  **DEVIKA:** Probably. But disagreement is easier to handle when people are clear about what they are disagreeing with.
-- **Leave the subject there.**  
-  She closes the tablet and asks whether Candy wants tea. The draft can wait until the next conversation.
+**CANDY:** Are you satisfied enough to let the residents read it?
+
+**DEVIKA:** Satisfied enough to let people read it. Not so satisfied that I think it cannot change.
+
+She closes the tablet and asks whether Candy wants tea. The draft can wait until the next conversation.
 
 The scene ends with a document that is clearer but not final. Devika has not become the neighbourhood's lawyer, secretary or permanent coordinator. She has made the current question easier to discuss.
 
@@ -2400,17 +2385,13 @@ He has seen people turn a friendly comment into a promise. Someone asks whether 
 
 He puts the ruler down and looks at the drawing again. He likes his work, especially the part where a problem becomes understandable after the right measurements and questions. He does not enjoy being treated as if his job is to know the answer before he has seen the site.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Kiran explains that a person can safely note the location, describe what they actually observed and avoid making the condition worse. They should not keep stepping on a loose surface or remove material to see what is underneath. If he is passing through as a neighbour, he may notice something, but that is not a professional inspection or a repair commitment.
 
-- **Ask what can be checked safely before a professional inspection.**  
-  Kiran says a person can note the location, describe what they observed and avoid making the condition worse. They should not step on a loose surface repeatedly or remove material to see what is underneath. A report can help the responsible person decide what inspection is needed.
-- **Ask whether he has time to look at the square himself.**  
-  Kiran says he may pass through as a neighbour, but he will not turn a casual look into a professional commitment. If something appears to need attention, the person responsible for the area should arrange the proper assessment.
-- **Ask whether he likes this part of his work.**  
-  **KIRAN:** I like understanding why something behaves the way it does. I don't like pretending I know before I have checked.  
-  He says the most satisfying part is often explaining the result to someone who thought the problem was something else.
-- **Say the residents should decide the layout before anyone starts work.**  
-  He agrees. **KIRAN:** Otherwise somebody pays to move a bench twice. First decide what people are trying to do. Then see whether anything actually needs work.
+**CANDY:** So the useful thing is to report what happened, not guess at the cause.
+
+**KIRAN:** Exactly. A report helps the responsible person decide what inspection is needed. It doesn't replace that inspection.
+
+He says he likes understanding why something behaves the way it does. The part he dislikes is pretending he knows before he has checked. He would rather explain a limit than give someone a confident answer that sends them towards the wrong repair.
 
 He folds the drawing again. The phone vibrates a second time. He checks the message, makes a short note and puts it away.
 
@@ -2418,7 +2399,11 @@ He opens the site plan once more and points to a small arrow near the edge. It m
 
 **KIRAN:** If I draw the arrow too confidently, people may think I have found the source. I haven't. I have recorded what was visible.
 
-He asks Candy to look at the plan and tell him what it proves. Candy can say that water was seen moving towards the edge, that the surface is uneven, or that the cause is still unknown. Kiran says the first two are observations; the last is a limit. None is a failure.
+I study the arrow on the plan.
+
+**CANDY:** It shows that water was seen moving towards the edge. It doesn't tell us where it began.
+
+Kiran nods. The surface is uneven too, but neither observation proves the cause. He says the first useful question is often not "what is broken?" but "what exactly did someone see, and when?"
 
 He tells Candy about a site visit where a client had sent a close photograph of a damp patch. The photograph made it look as if the problem was directly below the mark. When Kiran visited, the water had travelled from a different part of the building. The visible patch was real, but the assumed cause was wrong.
 
@@ -2436,7 +2421,9 @@ He says he has learned to explain the boundary before anyone assumes he has take
 
 He closes the plan and leaves it beside his work bag.
 
-He asks whether Candy has been using the square much. Candy can say yes, say only a little, or explain that he has mostly been passing through. Kiran listens without asking him to monitor anything.
+I tell him I've mostly been passing through the square. I haven't noticed anything that I could describe confidently.
+
+Kiran accepts that without asking me to monitor the place. If I do notice something later, I can describe what I saw and when; I do not need to investigate it.
 
 If Candy says he noticed the paving near the tree, Kiran asks what he actually saw. He does not diagnose it from the description. If Candy says nothing seemed wrong, Kiran says that is useful too; there is no need to invent a concern to make the conversation relevant.
 
@@ -2559,22 +2546,19 @@ She has written three questions beside the drawings:
 
 She does not want to test every possible situation. That would turn a small trial into a formal study that nobody has agreed to run. She wants to compare two realistic versions and learn enough to decide whether a small adjustment is worth making.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I tell her the clear route is the part that could make someone change direction, but the shaded seat is useful too. Ananya darkens the walking line on both versions and leaves the bench position as the variable.
 
-- **Keep the clear route as the primary test.**  
-  Candy says the route is the part that could make someone change direction. Ananya agrees that it should remain obvious in both drawings. She marks the walking line in a darker colour and leaves the bench position as the variable.
-- **Keep the shaded seat as the primary test.**  
-  Candy says a place to sit matters if someone needs to pause. Ananya agrees, but says the approach must still work when someone is already sitting. She marks the shaded area and draws a second line for the walking route.
-- **Compare both without choosing a priority yet.**  
-  Ananya says that is reasonable as long as the trial remains small. She keeps the two versions side by side and writes the same questions beneath each.
-- **Ask whether the residents should decide before testing.**  
-  Ananya says the residents should choose what they are willing to try. The drawing can show the trade-off; it cannot make the decision for them.
+**CANDY:** They need to be compared with the same questions, not judged by which one looks better on the table.
+
+**ANANYA:** That's what I was trying to get to. The drawing should make the trade-off visible, then the residents decide what they're willing to test.
 
 She then notices that the second drawing has a small label reading *clear passage*. The phrase sounds more final than she intended. She changes it to *temporary route to keep open during the trial*. The wording is longer, but it does not imply that the whole area is permanently restricted.
 
 **ANANYA:** A drawing can make something look settled before anyone has tried it. I don't want the line to become a rule just because I drew it neatly.
 
-She asks Candy whether the two drawings are understandable without her explanation. He can say the first is easier to read, that the second needs a clearer route line, or that both make sense but show different priorities. She listens and makes one small correction to the labels.
+I tell her both drawings make sense, but the labels need to explain that the route is temporary. The first is easier to read from the doorway; the second gives the seat more shade.
+
+Ananya changes the label to *temporary route to keep open during the trial*. She does not call either drawing the approved version.
 
 The drawings are now ready to be compared, not ready to be approved. Ananya puts them into a folder and writes the date on the front.
 
@@ -2596,7 +2580,7 @@ She reads both aloud. The second line sounds like a warning, so she changes it t
 
 **ANANYA:** I don't want to sell one version. I want them to understand what they are choosing.
 
-She asks whether the drawings should be shown side by side or one at a time. Candy can say side by side makes the trade-off clearer, one at a time keeps people from comparing details too early, or that the residents should choose how they want to review them.
+I tell her that seeing the two drawings side by side makes the trade-off easier to understand, as long as nobody treats the comparison as a vote.
 
 Ananya agrees that side by side is useful for a first look, but she will not present the drawings as a vote. If the residents prefer neither, she can make another version. She does not need to defend a drawing simply because she spent time on it.
 
