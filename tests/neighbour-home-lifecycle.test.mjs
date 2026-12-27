@@ -66,6 +66,7 @@ test('all time advances while a neighbour visit is active keep its snapshot on t
   const sync = main.slice(syncStart, syncEnd);
   assert.match(sync, /state\.world = advanceWorldTime\(state\.world\)/);
   assert.match(sync, /activeNeighbourVisit = synchronizeNeighbourHomeVisitDay\(activeNeighbourVisit, state\.world\.dayIndex\)/);
+  const visits = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
   assert.match(visits, /export function synchronizeNeighbourHomeVisitDay/);
 
   const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
