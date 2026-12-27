@@ -47,7 +47,7 @@ Keep three player-facing dialogue-choice moments:
 
 - **C6-07 — A conversation without a verdict:** Candy's response as Ajja and Ajji compare what the old outing meant and decide what they want now.
 - **C6-11 — The route changes:** the grandparents' chosen version of the outing is shaped by one meaningful decision about route, length or postponement. Preserve weather and comfort as valid constraints.
-- **C6-12 — The outing itself:** Candy chooses whether to join. His attendance changes only his own memory and the scene's perspective; the grandparents' day matters either way.
+- **C6-12 — The outing itself:** one combined player-facing decision lets Candy join the outing or leave the grandparents to enjoy it together. If he joins, the scene continues without a second pause/location menu; if he stays home, the first-person scene does not pretend he witnessed their outing.
 
 All other draft CHOICE blocks are response variations to be absorbed into natural dialogue. Ordinary questions, observations and quiet companionship should not stop for a menu.
 
@@ -465,53 +465,45 @@ The map stays open on the table. Ajja has not written a date beside it. The deci
 ## C6-12 — The outing itself
 
 **Window:** Tuesday morning, 29 December 2026, conditional on suitable weather; main story anchor.  
-**Location:** An already-established lakeside route, market or another established short outing location selected for the actual weather.  
-**Cast:** Ajja and Ajji; Candy only if he chose to join.  
+**Location:** An already-established lakeside route, market or another established short outing location selected by the grandparents for the actual weather.  
+**Cast:** Ajja and Ajji; Candy if he chooses to join.  
 **Thread:** The new outing becomes its own memory instead of a recreation of the old one.
 
-The morning is clear enough. Ajja checks the weather once, then puts the phone away. Ajji has packed a small amount of food, but not enough to turn the outing into a picnic that requires preparation. She has brought water and a light bag. Nothing else needs to be carried.
+The morning is clear enough. Ajja checks the weather once, then puts the phone away. Ajji has packed a small amount of food, water and a light bag. Nothing else needs to be carried.
 
-If Candy chose to accompany them, the grandparents ask whether he is ready. If he chose to stay home, they leave without making him explain. Their decision is not delayed until he appears.
+They are ready near the front veranda. Ajja checks that Ajji has everything she wants, then looks towards Candy.
 
-They take the shorter route. Ajja recognises a place that has changed. Ajji notices a bench or shaded spot that makes the stop easier. They do not spend the whole outing comparing the present with the past.
+**AJJA:** We're going to take the short route. You can come if you feel like it.
 
-**AJJI:** This is better than I expected.
+**AJJI:** And if you have something else to do, don't make a ceremony of staying home.
 
-**AJJA:** You expected it to be terrible.
+The invitation is genuine, but the outing is not waiting for Candy to make it complete.
 
-**AJJI:** I expected you to choose the longest route.
+**CHOICE — Do you join them?**
 
-They share tea if the selected location supports it. If it does not, they sit for a while and have something when they return home. The outing is not judged by whether it contains every familiar detail.
+- **Go with Ajja and Ajji.**  
+  I take my place beside them. We use the shorter route, at a pace that lets Ajji stop when she wants. Ajja recognises a place that has changed; Ajji notices a bench or shaded spot that makes the pause comfortable. They do not spend the whole outing comparing the present with the past.  
+  **AJJI:** This is better than I expected.  
+  **AJJA:** You expected it to be terrible.  
+  **AJJI:** I expected you to choose the longest route.  
+  We share tea if the selected location supports it. If it does not, we sit for a while and have something when we return home. At one point Ajja pauses to look towards the water. He recognises the general shape of the view but not the exact place where they used to stop. Ajji says that is all right; she remembers the feeling more clearly than the position.  
+  Ajja asks whether the stop is comfortable. Ajji says it is, then adds that she would rather not stay until the afternoon becomes hot. He agrees without bargaining for another ten minutes. Their conversation moves between a small change in the town, a familiar route and whether tea at home should be made before or after they rest. I am there with them, but I am not asked to navigate or supervise. The grandparents decide when to move.
 
-At one point Ajja pauses to look towards the water. He recognises the general shape of the view but not the exact place where they used to stop. Ajji says that is all right; she remembers the feeling more clearly than the position.
+- **Stay home and let them have the outing together.**  
+  I tell them to enjoy the morning. Ajja nods as if that was always an ordinary possibility. Ajji reminds me that they will be back before the day gets too warm. They leave without asking me to explain the decision.  
+  The house is quieter while they are out. I do not follow their route in my imagination or pretend to know what they are discussing. When they return, Ajji says the place was comfortable and the shorter route was enough. Ajja mentions one small change he noticed. They share only the details they choose to tell me; the outing belongs to them as well as to the day.
 
-They choose a place to sit. Ajja asks whether the stop is comfortable. Ajji says it is, then adds that she would rather not stay until the afternoon becomes hot. He agrees without bargaining for another ten minutes.
+If the weather changes or either grandparent's energy makes the outing unsuitable, they postpone it without penalty. The scene then stays at home: Ajja closes the map, Ajji puts the small bag away, and neither treats the postponed plan as a failure. They can choose another morning if they still want to.
 
-If Candy joined, the conversation moves naturally between the three of them. They talk about a small change in the town, a familiar route and whether the tea they will have at home should be made before or after they rest. Candy is not asked to navigate or supervise. The grandparents decide when to move.
+Before the day moves on, Ajja asks whether they should take the longer path another time. Ajji says they can decide when another time arrives.
 
-**CHOICE — If Candy joined, where does he spend the pause?**
+**AJJA:** Short way was enough today.
 
-- **Walk with Ajja for a little while.**  
-  Ajja points out one small change along the route. He does not turn it into a history lesson; he is simply pleased that Candy noticed it too.
-- **Sit with Ajji and talk.**  
-  Ajji says she likes that they left enough time to sit without watching the clock. She asks Candy what he has been doing lately, then listens without trying to plan his answer.
-- **Let the grandparents enjoy the stop together.**  
-  Candy gives them room. Their conversation continues without needing him to carry it.
+**AJJI:** Then today was enough.
 
-If Candy did not join, the scene follows their conversation and choices without inserting him into the journey. They talk about the route, the weather and a small detail from the walk. They do not assume Candy knows what they discussed.
+The outing has not recreated the old day. It has given them a new memory that belongs to both of them, whether Candy joined or heard about it afterwards.
 
-Before leaving, Ajja asks whether they should take the longer path back. Ajji says no. He looks at the route once more, then nods.
-
-**AJJA:** Short way, then. We can come again another day.
-
-**AJJI:** If we want to.
-
-They return when they are ready. The outing has not recreated the old day. It has given them a new memory that belongs to both of them.
-
-**Continuity:** If the weather or either grandparent's energy makes the outing unsuitable, it is postponed without penalty. C6-13 remains available as a self-contained follow-up to the decision, not as a false report of an outing that did not occur.
-
-
-
+**Continuity:** This is the chapter's single player-facing attendance decision for the outing. Do not add a second choice about where Candy spends the pause. If Candy stays home, later narration and callbacks may use only what the grandparents actually tell him. If weather or either grandparent's comfort makes the outing unsuitable, it is postponed and C6-13 must not report that it occurred.
 ## C6-13 — The day after
 
 **Window:** Wednesday morning, 30 December 2026, or the morning after a weather-postponed outing; main story anchor.  
