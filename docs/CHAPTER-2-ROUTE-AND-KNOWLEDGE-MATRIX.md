@@ -176,9 +176,9 @@ A mechanical pass selected one branch per explicit player-choice block across th
 
 | Route selection | Approx. words | At 240 words/min |
 |---|---:|---:|
-| Shortest selected-branch route-text estimate | 39,041 | 2 h 40 min |
-| Representative selected-branch route-text estimate | 39,414 | 2 h 42 min |
-| Longest selected-branch route-text estimate | 39,784 | 2 h 43 min |
+| Shortest selected-branch route-text estimate | 39,041 | 2 h 43 min |
+| Representative selected-branch route-text estimate | 39,414 | 2 h 44 min |
+| Longest selected-branch route-text estimate | 39,784 | 2 h 46 min |
 
 The three figures above add C2-61's full 1,272 section words to the earlier mechanical pass. They are a provisional additive update, not a rerun of the branch parser. These are **not verified route counts or playtest times**. The mechanical pass counts scene directions and some conditional recovery text; it does not yet resolve every first-meeting variant, every conditional paragraph or runtime resolver collision. Because some mutually exclusive conditional text remains in the common count, the estimate may overstate what one player actually reads. It is useful as a warning, not as a final duration claim.
 
@@ -242,9 +242,9 @@ A revised section parser now models all 39 designated mainline screenplay units 
 
 | Route-text path | Words | At 240 wpm |
 |---|---:|---:|
-| Shortest selected-branch path | 39,041 | 2 h 40 min |
-| Representative selected-branch path | 39,414 | 2 h 42 min |
-| Longest selected-branch path | 39,784 | 2 h 43 min |
+| Shortest selected-branch path | 39,041 | 2 h 43 min |
+| Representative selected-branch path | 39,414 | 2 h 44 min |
+| Longest selected-branch path | 39,784 | 2 h 46 min |
 
 **Assumptions and limits:** all three core shared-space residents are introduced and available for the two shared-space anchors; the route experiences all 39 designated units; the scene-specific first-meeting and callback states follow the prior mainline introductions; and one non-menu dialogue variation is selected per scene where such variations exist. This is a script-text estimate, not a runtime simulation or timed playthrough. The screenplay does not consistently distinguish rendered narration from every action-style sentence, so the count should not be presented as an exact player-visible word total. It excludes free-roam, travel, ordinary simulation and optional discoveries.
 
@@ -257,9 +257,9 @@ The refined parser baseline is increased by **697 words** from two unbranched ma
 
 | Route-text path | Words | At 240 wpm |
 |---|---:|---:|
-| Shortest | **39,041** | **2 h 40 min** |
-| Representative | **39,414** | **2 h 42 min** |
-| Longest | **39,784** | **2 h 43 min** |
+| Shortest | **39,041** | **2 h 43 min** |
+| Representative | **39,414** | **2 h 44 min** |
+| Longest | **39,784** | **2 h 46 min** |
 
 The 50,335 full-section inventory remains an all-branch count including metadata and continuity notes. The shortest selected-branch route-text estimate remains 32,959 words below the 72,000-word minimum. These remain script estimates, not runtime or timed-playthrough results.
 
@@ -282,7 +282,7 @@ Current selected-branch route estimates: **39,041 shortest / 39,414 representati
 
 ### Current content sweep
 
-A corrected parser counts **38,576 shortest / 38,760 representative / 38,832 longest words** (about **2 h 41 min / 2 h 42 min / 2 h 42 min** at 240 wpm) across all 39 designated mainline screenplay units. It assumes every designated mainline scene is attended, includes both C2-28 periods, selects one branch at each of the seven major choices and one matching conditional callback. It excludes author/continuity notes, first-meeting recovery alternatives on the already-introduced path, all writer-only `FLOWING DIALOGUE VARIATIONS`, optional C2-04/C2-13/C2-41 and integrated legacy sections. It is a **full-cast content sweep**, not a mandatory or typical player route; C2-01/C2-12 cast gating and any missed scene can reduce an actual path. The 5–6-hour content target remains unmet by roughly 33,400–47,800 words.
+**Historical full-cast content sweep (superseded):** the earlier 38,576 / 38,760 / 38,832-word calculation included both C2-28 periods and excluded all writer-only `FLOWING DIALOGUE VARIATIONS`. It used a different route basis and is not the current selected-branch estimate. The current estimate is documented below and supersedes that earlier calculation.
 
 ### Attended / missed knowledge contract
 
