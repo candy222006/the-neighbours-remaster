@@ -1023,10 +1023,10 @@ Do not use this as a standalone scene or a second ending. Fold only the route-ac
 
 ## Editorial status
 
-- C2-15 through C2-39 are **25 standalone mainline candidates**. C2-40 is an integration note for the existing C2-14 close, not a separate encounter. A fresh mechanical recount is approximately **15,763 words** across the 25 standalone scene sections (approximately **16,267** including the C2-40 integration note). These are all-branch screenplay words, not player-facing route words.
-- The Chapter Two duration target remains **5–6 hours / 72,000–86,400 player-facing words** at 240 words per minute. The current expansion is only an initial content pass and does not meet that target.
+- C2-15 through C2-29, C2-32, C2-36 and C2-37 are **18 standalone mainline scene units** after schedule reconciliation. Their sections contain approximately **10,323 words** by mechanical count. C2-30, C2-31, C2-33, C2-34, C2-35, C2-38 and C2-39 are integration notes folded into the 18 units; C2-40 is an integration note for the existing C2-14 close. These are all-branch screenplay words, not player-facing route words.
+- The Chapter Two duration target remains **5–6 hours / 72,000–86,400 player-facing words** at 240 words per minute. The current 18 scene units are short structural screenplay passes and are far below that target.
 - C2-40 is explicitly not a separate mandatory scene; only its route-accurate reflection may be absorbed into C2-14 to avoid two endings.
-- New scenes do not require completion of optional C2-02–C2-11, family-call stages or relationship thresholds. The new scene windows and fallback casting remain provisional pending schedule/resolver audit.
+- New scenes do not require completion of optional C2-02–C2-11, family-call stages or relationship thresholds. Scene windows have been reconciled against the four-period daily loop and the current resident schedule, but the two-period C2-28 sequence still needs a split trigger or safe resume rule before implementation.
 - Existing runtime scene keys, schedules, flags, resolver behaviour and save data are unchanged.
-- Next writing pass: deepen the 25 scene candidates with distinct character interactions, concrete developments and meaningful choice consequences. The current material is far below the 5–6-hour target. Count one actual shortest coherent path after the scenes are expanded; do not use free-roam, errands, travel or optional encounters to close the duration gap.
+- Next writing pass: deepen the 18 standalone scene units with distinct character interactions, concrete developments and meaningful choice consequences. The current material is far below the 5–6-hour target. Count one actual shortest coherent path after the scenes are expanded; do not use free-roam, errands, travel or optional encounters to close the duration gap.
 
