@@ -2587,6 +2587,18 @@ The resident agrees. The wording should say who noticed it and when, without cla
 - **Only the next step.** The resident says that may be enough if the notes become more complicated than the decision itself.
 
 The resident chooses a short note rather than a full report. The trial is a shared experience, not a study that needs to turn every person into a data point.
+
+The resident says the notes should preserve disagreement without turning it into a score. If one person preferred the shaded seat and another preferred the wider route, the record should not reduce that to one side winning.
+
+**RESIDENT:** "We need to remember what each person was trying to protect."
+
+They say the residents can make a choice without pretending the other preference was unreasonable. A shared arrangement is a trade-off, and people may continue to value different things after the decision.
+
+I ask whether the residents should keep both options available.
+
+The resident says that may be possible during a trial, but not every option can remain in place forever. The residents should be honest about the limits of the space and about which use they are prioritising for now.
+
+The next note will record the choice and the reason, not a list of who agreed or disagreed. That way the decision can be revisited without turning disagreement into a personal grievance.
 ---
 
 ## C2-38 — The route at the busy hour
@@ -2675,6 +2687,25 @@ They say the trial should not make people feel watched. No one needs to count ho
 - **Use photographs of the empty space only.** They say that may help compare positions, but photographs still need accurate dates and captions.
 
 The resident says a shared place should not feel like a place where everyone is being assessed. The residents can learn from use while leaving people free to use it without explanation.
+
+The resident asks whether I noticed that the busiest moment was not the moment when the square had the most people. It was the moment when two people needed the same narrow part of the route.
+
+**RESIDENT:** "A crowd isn't always the problem. Sometimes it's just two people arriving at once."
+
+They say that is why the residents should not measure success by how many people are present. A layout can work for a large group if everyone has room, and feel awkward with only two people if the approach is narrow.
+
+I ask whether the residents should widen the route even if it makes the bench less comfortable.
+
+The resident says that is a trade-off to discuss. They do not want to pretend the seat is unimportant, but they also do not want someone to have to wait every time another person passes.
+
+**CHOICE — What would make the route feel more comfortable?**
+
+- **A wider approach to the bench.** The resident says this is the clearest physical adjustment.
+- **A different bench angle.** They say that may help without moving it far.
+- **A more visible open route.** They say a visual cue could help, but it should not become a rigid boundary.
+- **A second observation before changing anything.** They agree that one busy moment is not enough to settle the layout.
+
+The resident does not ask Candy to test the route again. The square continues to be used by people who have their own reasons for being there.
 ---
 
 ## C2-39 — What needs changing, and what does not
@@ -2753,6 +2784,20 @@ The resident says it may, if something changes or someone notices a new difficul
 - **Leave the arrangement alone unless there is a clear reason to change it.** They say stability matters too; flexibility should not become constant movement.
 
 The chosen next step is recorded as a temporary action. The residents have not created a permanent programme, and Candy has not become responsible for reminding them when to review it.
+
+The resident says that changing the notice instead of the bench may be the more useful decision if the main problem is that people do not understand what is being tested.
+
+**RESIDENT:** "We should not move furniture to solve a sentence."
+
+If the chosen action is physical, Ananya's drawing is updated to show the new position and the trade-off it addresses. If the action is informational, Isha's notice is updated without changing the bench. If the residents choose to wait, the current arrangement remains temporary and no one is assigned to observe it.
+
+Devika, if present, says that any revised wording should describe what has actually changed. Kiran, if present, says the surface concern still needs its own proper report. No one claims the technical question has been resolved.
+
+I ask whether the residents will be disappointed if the next version is only a small improvement.
+
+**RESIDENT:** "A small improvement that people understand is better than a big change nobody can explain."
+
+The decision is written as a next step, not a permanent rule. The residents can return to their own routines.
 ---
 
 ## C2-40 — A place that stays open
@@ -2843,6 +2888,25 @@ If Candy participated, the resident may mention the specific observation he shar
 - **I am still learning the neighbourhood.** The resident says that is a good place to be. Familiarity does not need to arrive all at once.
 
 The resident says goodnight. The square remains ordinary: a place to pass through, sit, wait, or leave alone. The next chapter can build on the residents' actual choice without pretending that the small decision has changed the entire town.
+
+The resident says Candy's place in the neighbourhood does not depend on how many meetings he attended or how many decisions he influenced.
+
+**RESIDENT:** "You live here while you're here. That's enough to give you a point of view. It doesn't make you responsible for everything."
+
+I ask whether the residents noticed when I stayed out of the discussion.
+
+They say people noticed different things. Some remember the question I asked. Others remember that I listened. Some may not have noticed at all because they were busy with their own day. None of those possibilities changes the value of the arrangement.
+
+The resident says that familiarity grows through repeated ordinary moments: recognising a person at the tea stall, knowing which path is quieter after rain, remembering that someone prefers not to be interrupted, or seeing a familiar face without needing to stop.
+
+**CHOICE — What feels different now?**
+
+- **The square is easier to read.** Candy knows where the path and bench sit, even though the arrangement can still change.
+- **The residents are easier to understand.** He has seen that people can disagree without treating one another as difficult.
+- **The town feels less like a place he is visiting.** He is beginning to recognise its rhythms without claiming to know everything.
+- **Nothing dramatic has changed.** The resident agrees. "Most good changes aren't dramatic."
+
+The conversation ends without a group photograph or a declaration of belonging. C2-14 can carry the date transition using only the memories the player actually earned.
 ---
 
 
