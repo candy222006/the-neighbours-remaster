@@ -1029,22 +1029,26 @@ As I leave, he calls after me to remember that the second controller is still ch
 
 ## C2-28 — Two hours, two different squares
 
-**Provisional window:** Sunday 28 June, morning and afternoon as one linked observation sequence.  
-**Location:** Green path in the morning, then the town square in the afternoon.  
-**Cast:** Meera, if already introduced and available on the green path in the morning; the later observation is Candy's.  
-**Mainline role:** Bring the trial observations together across two different periods and choose one limited next step. This absorbs the busy-hour and revision candidates C2-38 and C2-39.
+**Provisional window:** Sunday 28 June, with two independent segments: morning on the green path, then afternoon at the town square if the player visits.  
+**Location:** Green path in the morning; town square in the afternoon.  
+**Cast:** Meera may be present on the green path if her first-meeting recovery or prior introduction makes her available; the afternoon observation is Candy's.  
+**Mainline role:** Bring the trial observations together across two different periods and choose one limited next step. This absorbs the busy-hour and revision candidates C2-38 and C2-39. The two segments must use separate triggers and safe resume behaviour; never hold one scene open across a world-period advance.
 
-The morning begins on the green path. Meera is checking the light near the trees, but she has not lifted her camera. She asks whether I want to walk towards the square.
+### Morning segment — The quiet view
+
+The morning begins on the green path. The trees are still holding the cooler air from the night, and the square is quiet beyond them. If Meera is present, she is checking the light near the trees, but she has not lifted her camera. She asks whether I want to walk towards the square.
+
+If this is Candy's first proper meeting with Meera because the earlier introduction was missed, the existing first-meeting recovery is used here. It sets the meeting flag and gives her the same agency and introduction as the Chapter One recovery. Do not run a second introduction after it. If Meera is already known, skip the introductory exchange and let the conversation begin with the photographs. If she is unavailable, Candy makes the walk alone.
 
 The first visit is quiet. The bench is mostly in shade, and the path is clear. From the entrance, the noticeboard is easy to see. The route looks comfortable.
 
-Meera asks what the picture would leave out if she photographed it now.
+If Meera is with me, she asks what a photograph would leave out if she recorded the square now.
 
-I say it would not show how the square feels when people are there.
+I say it would not show how the place feels when people are there.
 
 **MEERA:** Exactly. An empty view can show the layout. It cannot tell us whether the layout works when people use it.
 
-She keeps the camera down. We walk towards the square and look at the bench from the green-path side. The tree and the seat line up differently from this angle. The route is still open, but the approach feels narrower than it did from the entrance.
+She keeps the camera down. We look at the bench from the green-path side. The tree and the seat line up differently from this angle. The route is still open, but the approach feels narrower than it did from the entrance.
 
 Meera says she can record the physical arrangement later, but she does not want to use a photograph as a substitute for watching how people move. She also does not want the camera to turn an ordinary passer-by into evidence for a decision they never agreed to.
 
@@ -1052,13 +1056,17 @@ I ask whether she thinks the residents should choose the bench position today.
 
 **MEERA:** They can choose a next step. They don't have to pretend it answers every question.
 
-We part before the afternoon. Meera continues along the green path, and I return home.
+If Meera is not present, I make the same comparison on my own. The square looks clear from the entrance. From the green path, the tree and bench overlap. Neither view is false, but each leaves something out.
 
-Later, the square is busier. A person is reading the noticeboard. Someone else is waiting near the tree. Two people approach from opposite directions and slow down as they reach the bench.
+I leave the path before the day gets busy. The morning segment ends here. The game does not keep me in the location or advance time automatically. I can go home, visit another place or spend the rest of the morning however I like.
+
+### Afternoon segment — The busy view
+
+If I visit the town square later that afternoon, the scene begins independently. It does not assume I stayed on the green path or followed Meera. The square is busier now. A person is reading the noticeboard. Someone else is waiting near the tree. Two people approach from opposite directions and slow down as they reach the bench.
 
 The temporary arrangement has not stopped them passing. It has made one of them step closer to the edge than they expected. A person turns back to retrieve something left beside the bench, and the route changes again.
 
-I remember the morning view. The same space looks different now.
+I remember the morning view if I saw it. If I did not, I can still understand the afternoon on its own: the path is open, but the turn is tighter when two people approach at once.
 
 The bench has shifted a little from where it began. Someone has moved it to make room for a bag, then left it in a position that still keeps the route open. Nobody has called a meeting to correct it. The adjustment is small, and the space is still usable.
 
@@ -1066,19 +1074,21 @@ The residents' notes are short. One describes the route near the occupied bench.
 
 The notes do not say that everyone agrees. They describe what happened. The residents have learned that the bench can move a little without becoming a new rule, provided the walking route remains clear. The exact position is still adjustable; the point is not to freeze the square in a diagram.
 
-**CHOICE**
+If I did not see the morning view, the noticeboard note gives me the basic comparison: the entrance view was clear, while the green-path approach made the bench look closer to the route. It does not pretend I witnessed it myself.
+
+**CHOICE — What should the residents try next?**
 
 - **Move the bench slightly and observe the route again.**  
-  The adjustment is reversible. It gives the residents a clear comparison without claiming the new position is final.
+  The adjustment is reversible. It gives the residents a clear comparison without claiming the new position is final. The seat may lose a little shade, but the path has more room near the turn.
 
 - **Keep the bench where it is and improve the notice from the green-path side.**  
-  That may solve an information problem without changing the physical arrangement. The two questions should not be confused.
+  That may solve an information problem without changing the physical arrangement. The two questions should not be confused. The notice can be made easier to see while the bench remains in its current position.
 
 - **Leave the open patch untouched and record that as an intentional choice.**  
-  Not adding furniture is not the same as forgetting the space. The open area remains available for passing, pausing or play.
+  Not adding furniture is not the same as forgetting the space. The open area remains available for passing, pausing or play. Nobody is asked to give it a permanent purpose.
 
 - **Make no further change until the residents have more observations.**  
-  Waiting is also a decision. The current arrangement remains temporary, and nobody is assigned to monitor it.
+  Waiting is also a decision. The current arrangement remains temporary, and nobody is assigned to monitor it. The residents can continue using the space without treating every small movement as a new test.
 
 If Candy chooses not to contribute, the residents still review the notes and agree on a limited next step. The scene does not make Candy the organiser or the person responsible for collecting observations.
 
@@ -1088,8 +1098,14 @@ The residents settle on a modest arrangement: keep a clear route, preserve a usa
 
 If Candy supported the clear route as the first priority, the note records that priority plainly while keeping the seat usable. If he supported the shaded place, the note records the need to preserve a comfortable seat without blocking the route. If he chose to wait, the exact position remains provisional for another short period. If he declined to contribute, the residents still make the same practical decision from the observations they have.
 
-The two visits have not produced one perfect answer. They have given the residents something more useful: a shared description of what changes between a quiet hour and a busy one, and a modest arrangement they can use tomorrow without appointing anyone to supervise it.
+The two periods have not produced one perfect answer. They have given the residents something more useful: a shared description of what changes between a quiet hour and a busy one, and a modest arrangement they can use tomorrow without appointing anyone to supervise it.
 
+**Safe resume and continuity rules:**
+- Morning and afternoon are separate scene triggers. The morning segment completes within the morning period; it never waits for the afternoon.
+- The afternoon segment can run whether or not the morning segment was seen. If the morning segment was missed, the noticeboard note supplies a neutral summary without claiming Candy witnessed it.
+- If Meera is unavailable, the morning remains a Candy-only comparison. Do not spawn her outside her scheduled window.
+- The selected afternoon choice is the resident's provisional next step, not a permanent layout flag or a repair status.
+- C2-38 and C2-39 are absorbed here. They must not create extra encounters or repeat the same bench discussion.
 
 
 ## C2-29 — The edge of the shade
