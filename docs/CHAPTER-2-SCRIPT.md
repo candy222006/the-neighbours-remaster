@@ -2909,7 +2909,7 @@ She puts the sheet into her folder. It is not a public notice and has not been a
 ## C2-50 — The list Ajji already knows
 
 **Provisional window:** Tuesday 16 June, afternoon.  
-**Location:** Morning market stalls, during the afternoon grocery run.  
+**Location:** Town market.  
 **Cast:** Ajji, Ramesh (produce seller), Leela (greens and spice seller, busy packing the last bundles); Candy.  
 **Mainline role:** Give Candy time with Ajji outside the house and show how she navigates a familiar place through relationships and judgement rather than a rigid shopping list. This is shared time, not an errand assignment.
 
@@ -2917,7 +2917,7 @@ Ajji is already near the gate when I come downstairs. She has a cloth bag folded
 
 **AJJI:** If you're coming, come now. I want to check what is left before Leela packs up.
 
-She says it lightly, as if the market is a place she visits often enough that the timing is part of the morning. I ask whether she has a list.
+She says it lightly, as if the market is a place she visits often enough that the timing is part of her afternoon. I ask whether she has a list.
 
 She taps the side of her purse.
 
@@ -3004,7 +3004,7 @@ She takes the folded list from her purse and checks it. One item is still missin
 
 **AJJI:** We can manage without it today.
 
-The list goes back into the purse. The morning has not changed her routine or made me responsible for it. I have simply seen how much of her ordinary knowledge lives in small decisions she makes without announcing them. I also know two names now that I used to pass without noticing: Ramesh, who remembers the produce by the batch, and Leela, who knows how much Ajji will actually use.
+The list goes back into the purse. The visit has not changed her routine or made me responsible for it. I have simply seen how much of her ordinary knowledge lives in small decisions she makes without announcing them. I also know two names now that I used to pass without noticing: Ramesh, who remembers the produce by the batch, and Leela, who knows how much Ajji will actually use.
 
 **Continuity and consequence:** Ajji's market familiarity is shown through existing recurring vendors Ramesh and Leela, without inventing a new business or permanent shopping schedule. Candy's purchase choice may be recalled in a later meal scene only if that item is actually used. Do not create a chore, household-duty flag or new recurring market event from this encounter. The scene is a shared outing, not a test of whether Candy remembers childhood details.
 
