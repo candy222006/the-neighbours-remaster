@@ -215,6 +215,25 @@ I say I am used to visiting rather than living here.
 Ajja nods. "Then you'll learn the difference slowly. You don't have to make every day a visit."
 
 The thought stays with me as we return. The path is part of the neighbourhood, but the walk is also part of the household's everyday rhythm. I can join it without making it an obligation for either of us.
+
+Ajja tells me that when he first retired, he tried to keep the same routine he had followed while working. He would wake at the same time, walk the same route and return home as if he still had somewhere to report.
+
+**AJJA:** "It took me a while to understand that a free morning is not an empty morning."
+
+He says he began taking a different turn sometimes, not because the old route was wrong but because he wanted to see what else had become familiar. He still likes routine. He simply does not want it to become a rule he cannot change.
+
+I ask whether he thinks I should make a routine while staying here.
+
+He says it may help, but it should be mine. I can walk with him, go alone, stay home or discover another part of town. The household does not need to turn my stay into a schedule.
+
+**CHOICE — What would Candy like the next morning to look like?**
+
+- **Walk with Ajja again.** He says he would enjoy that, but adds that he may choose the shorter loop next time.
+- **Go out alone and learn the route.** He says that is sensible; he will be at home later.
+- **Stay in and take the morning slowly.** He says a quiet morning is still a way to spend the day.
+- **Decide when I wake up.** He smiles. "That is also a plan."
+
+Ajja does not record the answer or make it a promise. The scene gives Candy room to develop a rhythm without making the grandparents responsible for supplying one.
 ---
 
 ## C2-16 — The route people take
@@ -325,6 +344,22 @@ Shankar says it is part of his morning, not the centre of his life. Basavaraj sa
 The conversation gives me another way to think about the square. A shared place does not have to create conversation. It can simply make it possible for different people to be nearby without demanding anything from one another.
 
 The regular returns to the newspaper or the road. I finish my tea and leave without needing to say more.
+
+The regular asks whether I have started recognising the people who come through the stall. I say I recognise a few faces, but I don't know their names.
+
+**REGULAR:** "That's normal. A familiar place is full of people you don't know."
+
+If Shankar is present, he says that when he worked on the buses, he recognised regular passengers by the way they approached the stop. He did not need to know their names to notice that someone was late or that a familiar face had not appeared for a while. He also knew that noticing did not give him a right to ask personal questions.
+
+If Basavaraj is present, he says that some passengers become familiar because they use the same route. Some talk, some do not. He tries to remember practical preferences without assuming that a regular customer wants friendship.
+
+I ask whether that makes the town feel smaller.
+
+Shankar says it makes certain parts of it feel familiar. Basavaraj says the town is still larger than the routes he drives. Both agree that knowing one corner does not mean knowing the whole place.
+
+The regular asks if I have found a favourite place yet. I can mention the tea stall, the green path or say I am still deciding. Each answer is accepted without turning it into a permanent preference.
+
+The conversation ends as another customer arrives. I leave with a sense that familiarity can grow quietly, without needing everyone to become close.
 ---
 
 ## C2-17 — A photograph can wait
@@ -444,6 +479,25 @@ She asks me which image I would put first. I can choose the one that shows the e
 **MEERA:** "That's useful. The first image teaches the viewer what to look for. It doesn't have to be the prettiest one."
 
 She saves the contact sheet without choosing a final order. The photographs are becoming a sequence, but the sequence still needs to be honest about time and context.
+
+Meera asks whether I would like to compare two photographs that look almost identical. One was taken before the rain and one after. The bench has not moved, but the path has a darker strip along the edge and the leaves hang lower.
+
+**MEERA:** "If I show these without the dates, someone might think the second one is a different place."
+
+She says that is the difficulty with a sequence. The photographer knows the order, but the viewer only sees what the page tells them. A caption can explain the context, but too much explanation can make the image feel like evidence in an argument rather than a photograph.
+
+I ask whether she wants the viewer to notice the weather or the layout.
+
+She says she wants them to notice how the same layout changes under different conditions. The weather is part of the place, but it should not become a dramatic excuse for a decision.
+
+**CHOICE — Which pair tells the clearer story?**
+
+- **The same angle in two kinds of weather.** Meera says the comparison is clear, provided the dates are visible.
+- **Two angles taken at the same time.** She says this shows how viewpoint changes the apparent space.
+- **A photograph before people arrive and after they leave.** She says that can show use without identifying anyone, but it cannot prove what people thought.
+- **A single image with a precise caption.** She says one photograph can be enough if the question is narrow.
+
+She saves both pairs. She has not chosen the final sequence, but she knows what each pair can honestly communicate.
 ---
 
 ## C2-18 — A sentence that sounds like an order
@@ -586,6 +640,20 @@ She says she is happy to help make the wording clear and point out where a decis
 - **Leave the subject there.** She accepts the change of topic without treating it as avoidance.
 
 Devika returns to her own evening. She has helped with the wording without accepting responsibility for the arrangement.
+
+Devika says that she used to believe a boundary needed a long explanation to sound reasonable. She has learned that a clear limit can be kinder than a detailed apology.
+
+**DEVIKA:** "If I say I cannot take something on, I don't need to give someone a list of reasons they can argue with."
+
+She says this does not mean she refuses every request. She can offer a smaller form of help, point someone towards the right person, or explain what would be needed before she could accept a task. The important thing is not to let a neighbourly conversation become an undefined professional responsibility.
+
+I ask whether she finds it easier to set boundaries with clients or with people she knows.
+
+She says it depends. A client may understand that time is part of the work. A neighbour may assume that a small favour will remain small. The relationship can make it harder to say no because she does not want to sound distant.
+
+**DEVIKA:** "But if I say yes because I don't want to sound distant, I may become unavailable in a much less pleasant way."
+
+She gives a small smile and closes the draft. She has said enough for today. The residents can ask for clarity without assuming that Devika has agreed to manage the project.
 ---
 
 
@@ -698,6 +766,25 @@ I ask whether she wants to show the residents a finished plan before the trial.
 She says the next drawing should make the trade-offs visible. If residents choose a different layout, she can help them understand what changes. Her work is not invalidated by a different choice.
 
 The folded sheet goes back into her bag. The next time she brings it out, she wants the residents to be able to disagree with it without feeling they are disagreeing with her.
+
+Ananya says the hardest part of a shared design is that there is no single moment when it is finished. A room can be handed over to a client. A shared square continues to change because people use it.
+
+**ANANYA:** "I can finish the drawing. I can't finish the place."
+
+She says this does not make design pointless. It means the design should support use rather than try to control it. A bench can be positioned well, but someone may still move it slightly to make room for a person carrying something. The residents can decide which changes are acceptable and which should be reviewed.
+
+I ask whether she worries that a flexible arrangement will look unfinished.
+
+She says it might, but she would rather a place work than look like a photograph of a finished project.
+
+**CHOICE — What should the drawing communicate?**
+
+- **The intended layout.** Ananya says the residents need a clear starting point.
+- **The parts that can be adjusted.** She says this helps people understand that the trial is reversible.
+- **The limits of the drawing.** She says the plan should not claim to show drainage, safety or every person's experience.
+- **The next review point.** She says a time boundary helps keep a temporary arrangement from becoming permanent by accident.
+
+She folds the page and puts it away. The drawing is a tool for the next conversation, not a promise that the square will remain unchanged.
 ---
 
 ## C2-20 — The patch children leave open
@@ -822,6 +909,23 @@ If Kabir is present, he announces that the bus can now turn without moving the t
 - **The child is simply playing.** She says that is also true. The model does not need to become evidence for the residents' decision.
 
 Deepa returns to her papers. Kabir continues with the model, and neither is made responsible for the other's work.
+
+Deepa says she has learned not to turn every child observation into a lesson. Sometimes a child is simply enjoying a game and does not need an adult to explain what it means.
+
+**DEEPA:** "If we listen only because we want to extract a useful point, children notice that too."
+
+She says Kabir can change his model, leave it unfinished or abandon it for something else. His interest belongs to him. The adults can still learn from how he uses space, but they should not make him repeat an explanation whenever they need an example.
+
+If Kabir is present, he asks whether I have seen the bus stop he added. I can look, ask how the bus turns, or say I will look later. He accepts each answer and returns to the model. If he is absent, Deepa's reflection remains general and does not claim he showed Candy anything.
+
+**CHOICE — How should Candy respond to Kabir's project?**
+
+- **Ask him what he likes most about it.** He answers in his own terms, which may change from one day to the next.
+- **Ask how he decided where the road should go.** He explains the problem he was solving, without being asked to justify the whole model.
+- **Tell him the model looks good.** He accepts the compliment, then points out something he still wants to change.
+- **Let him continue without interrupting.** He keeps building. The scene does not require every encounter to become a conversation.
+
+Deepa says a shared place should leave room for the same kind of freedom: people can use it, change their minds and move on without being asked to explain themselves.
 ---
 
 ## C2-21 — The work that cannot be promised
