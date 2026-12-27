@@ -1853,3 +1853,19 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Duration gap:** the approved Chapter Two minimum is 72,000 words. The shortest route-text estimate is still **34,603 words short**. The 5–6-hour target is not complete.
 - **Next step for Avi:** deepen C2-36, “The day before the trial,” only where it can add a distinct Candy-perspective observation and emotional understanding without turning him into an organiser or repeating C2-29/C2-23/C2-28. Then audit the next thinnest mainline scenes and continue route expansion toward the 72,000-word minimum. Environment-art direction and production remain Avi-owned; do not review Mira's feature/system work until Candy explicitly authorizes that phase.
 - **Verification:** source-text/parser review and screenplay edit only. No runtime integration, tests, build, playthrough, device or APK claim is made.
+
+
+## Latest Chapter Two route update — 28 December 2026
+
+Two unbranched mainline additions increased the refined route baseline by 697 words: C2-36 gained a 301-word noticeboard encounter that keeps Candy an ordinary passer-by, and C2-48 gained a 396-word rehearsal-process beat that deepens Tara's distinction between listening alone and playing with the group. Current selected-branch route-text estimates are **38,094 shortest / 38,467 representative / 38,837 longest** (about **2 h 39 min / 2 h 40 min / 2 h 42 min** at 240 wpm). The full screenplay-section inventory is **49,388 words** across 39 designated mainline units, including all branches and author-facing text.
+
+The 72,000-word Chapter Two minimum remains **33,906 words above the shortest estimate**. These are screenplay estimates, not runtime simulation or timed playthrough results. Continue meaningful mainline development; do not count optional content or add repetitive filler.
+
+
+## Current handoff override — 28 December 2026 (C2-36 and C2-48 expansions)
+
+- **Story edits:** C2-28 afternoon gained 566 words; C2-36 gained 301 words with a brief passer-by exchange about the temporary notice (Candy explains only what is written and does not become a spokesperson); C2-48 gained 396 words clarifying Tara's creative problem and why the transition must be heard with the group. These additions create no extra major choices, flags, named residents, duties or permanent decisions.
+- **Current route estimate:** baseline 37,397 / 37,770 / 38,140 plus 697 unbranched words = **38,094 shortest / 38,467 representative / 38,837 longest** selected-branch route text (about 2 h 39 min / 2 h 40 min / 2 h 42 min at 240 wpm). Full-section inventory: **49,388 words** across 39 designated mainline units. The route count assumes the full 39-unit route and the documented introduction/callback states; it is not a runtime simulation or timed playthrough.
+- **Duration gap:** shortest route-text estimate remains **33,906 words below** the 72,000-word minimum for Chapter Two. The 5–6-hour target is still unmet.
+- **Next step for Avi:** deepen C2-23, “The rain changes the route,” by adding a distinct rainy-day perspective on how the square and approach are used, without turning a wet-surface observation into a technical diagnosis or repeating C2-29's shade observation, C2-36's notice encounter or C2-28's busy-hour review. Then continue through the remaining short mainline scenes where a genuine new observation or character consequence can be added. Environment-art direction and production remain Avi-owned; do not review Mira's feature/system work until Candy explicitly authorizes that phase.
+- **Verification:** screenplay and route-documentation edits only. No runtime integration, tests, build, playthrough, device or APK claim is made.
