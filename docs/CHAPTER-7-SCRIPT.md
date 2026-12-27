@@ -688,7 +688,37 @@ No one declares that Candy is now the neighbourhood's centre. The square continu
 
 
 
-## C7-18 — A week of your own
+## C7-18 — The afternoon Candy keeps
+
+**Window:** Friday afternoon, 30 April 2027; main story anchor.  
+**Location:** Player-selected established destination or grandparents' home.  
+**Cast:** Candy; Ajji if Candy stays home; a resident only if the selected location and actual schedule support their presence.  
+**Thread:** The final afternoon belongs to Candy without becoming a test of personal growth.
+
+There is no scheduled gathering and no message asking Candy to attend something. The day is open. The choice is not whether Candy has become a different person; it is simply what he feels like doing with the afternoon.
+
+Ajji is at home. Ajja has gone for his usual Friday afternoon walk by the lake. Neither has arranged the day around Candy. If Candy stays home, Ajji may bring tea to the veranda. If he goes out, the house continues without him.
+
+**CHOICE — Where do you spend the afternoon?**
+
+- **Stay home.**  
+  Candy can sit with Ajji, spend time alone or move between the veranda and his room. Ajji may ask whether he wants tea, but she does not turn the afternoon into a conversation about the campaign. Ajja is not shown at home during his scheduled lake walk.
+- **Go somewhere familiar.**  
+  Candy chooses an established place he has visited before. The route feels easier because he knows where the turns are, but the conversation or small observation is different from the last time. No resident is inserted unless their actual schedule and introduction flags support it.
+- **Visit someone who is available.**  
+  Candy chooses a resident whose actual schedule allows the visit. The conversation is ordinary and current; it does not force a final confession, promise or summary of the relationship.
+- **Leave the afternoon undecided.**  
+  Candy does not need to fill the day simply because it is open. He can decide later, or let the afternoon pass quietly.
+
+The scene reflects the player's choice rather than rewarding one option as the correct sign of growth. If Candy goes out, he returns when he is ready. If he stays, the light changes across the veranda. If he visits someone, only that resident's actual conversation and availability are used.
+
+The afternoon ends without a message telling Candy that this was his last chance to do something. There is no checklist to complete before evening. The world remains available, and the final conversation with the grandparents can happen when Candy returns home.
+
+**Continuity:** This is a single Friday-afternoon scene, not a new free-roam mode or permanent schedule. Do not force a resident encounter or grant relationship progression merely for visiting. It must not continue running across the evening period.
+
+---
+
+## C7-19 — A week of your own
 
 **Window:** Friday evening, 30 April 2027; main story anchor and authored campaign close.  
 **Location:** Grandparents' home, veranda.  
