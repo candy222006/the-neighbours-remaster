@@ -1553,7 +1553,7 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open and draft.
 - **Chapter Four:** consolidated C4-15 to remove repeated project-explanation/choice beats. Nandini's scene now moves once from her edited summary to Candy's optional reader response and then to an independent sibling conversation. No new canon or runtime behavior.
-- **Chapter Two inventory:** current master screenplay has 46 scene sections; 35 are screenplay-designated main-story units including C2-14 close, with a mechanical 44,668 scene-body words across dialogue, branches and stage directions. Eleven sections are optional/alternate. This is not a mandatory runtime route count. C2-04 is a known mismatch: screenplay says main-story anchor while runtime status says optional. C2-42–C2-56 remain screenplay-only.
+- **Chapter Two inventory:** current master screenplay has 46 scene sections; 35 are screenplay-designated main-story units including C2-14 close, with a mechanical 43,894 scene-body words across dialogue, branches and stage directions. Eleven sections are optional/alternate. This is not a mandatory runtime route count. C2-04 is a known mismatch: screenplay says main-story anchor while runtime status says optional. C2-42–C2-56 remain screenplay-only.
 - **Count correction:** the old 21,100-word Chapter Two figure and 67,423–74,931 all-chapter aggregate are obsolete. Do not repeat them. A new aggregate is withheld until the route matrix classifies mandatory, optional, alternative and recovery scenes.
 - **Targets:** Chapter Two's approved 5–6-hour player-facing route and the overall eight-hour normal-playthrough target remain unmet. The 115,200-word aggregate first-draft benchmark is separate from route playtime.
 - **Files:** `docs/CHAPTER-4-SCRIPT.md`, `docs/LONGFORM-NARRATIVE-CAMPAIGN.md`, `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`, this handoff.
@@ -1564,7 +1564,7 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 - **New document:** `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md` records the intended 15–28 June route, current runtime anchors, optional encounters, screenplay-only scenes, schedule windows, knowledge ownership and missed-scene rules.
 - **Classification correction:** C2-04 is optional, matching the current runtime. It is no longer counted as a main-story route beat. C2-28's morning segment is missable; C2-41 is an optional alternate; the afternoon C2-28 segment remains independently available.
-- **Chapter Two inventory:** 46 sections; 34 screenplay-designated main-story units; approximately 44,668 scene-body words. Twelve sections are optional/alternate. This is not a clean route count and includes mutually exclusive branches/stage directions.
+- **Chapter Two inventory:** 46 sections; 34 screenplay-designated main-story units; approximately 43,894 scene-body words. Twelve sections are optional/alternate. This is not a clean route count and includes mutually exclusive branches/stage directions.
 - **Targets:** 5–6-hour Chapter Two normal-route target and overall eight-hour normal-route target remain unmet.
 - **Next:** verify each scene window against the resolver/schedule and remove repeated explanations before adding more content. Then calculate the shortest coherent player-facing route. Story-only; no feature review or runtime implementation.
 
@@ -1598,5 +1598,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 - **C2-17:** shortened to establish the initial photographic method and consent boundary only; the caption and final editorial selection are deferred.
 - **C2-47:** retains the later decision about the private print, truthful caption and working selection. The two scenes now have distinct stages rather than repeating the same caption discussion.
-- **Chapter Two count:** re-counted after the edit: 34 screenplay-designated main-story units, approximately 44,668 scene-body words, 12 optional/alternate sections. This includes branches and stage directions, not a route count.
+- **Chapter Two count:** re-counted after the edit: 34 screenplay-designated main-story units, approximately 43,894 scene-body words, 12 optional/alternate sections. This includes branches and stage directions, not a route count.
 - **Next:** continue auditing the remaining mainline scenes for repeated beats before expanding the route toward the approved 5–6-hour target.
+
+
+## Current handoff override — 27 December 2026 (Kiran report progression)
+
+- **C2-44:** remains the general introduction to Kiran's professional boundary.
+- **C2-21:** shortened and refocused as a specific report about one uneven paving stone. It now records the visible condition, distinguishes a report from an inspection, and identifies the responsible person's next step without repeating C2-44's general explanation.
+- **Chapter Two count:** re-counted after both Meera and Kiran scene consolidations: 34 screenplay-designated main-story units, approximately 43,894 scene-body words, 12 optional/alternate sections. This includes branches and stage directions, not a route count.
+- **Next:** continue checking repeated beats in the remaining mainline pairs before adding more content. Keep the 5–6-hour route target honest and unclaimed until route-level counting is complete.
