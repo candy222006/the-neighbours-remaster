@@ -18,7 +18,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
-import { resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
+import { canJoinAmbientConversation, resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
 import { copyForwardSaveSlots } from './world/save-slots';
 import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
@@ -27,7 +27,7 @@ import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
-import { getPersonalActivityEvent } from './world/personal-activities';
+import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent } from './world/personal-activities';
 import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
@@ -1096,8 +1096,7 @@ function renderMarket(): void {
   $('#market-ambient-social-text').textContent = ambientConversation?.text ?? '';
   const marketJoinButton = $('#market-ambient-social-join') as HTMLButtonElement;
   const marketJoinEvent = ambientConversation?.joinEvent;
-  const marketAlreadyJoined = Boolean(marketJoinEvent?.completeFlag && state.flags.includes(marketJoinEvent.completeFlag));
-  marketJoinButton.hidden = !marketJoinEvent || marketAlreadyJoined;
+  marketJoinButton.hidden = !canJoinAmbientConversation(ambientConversation, state.flags);
   marketJoinButton.onclick = () => {
     if (!marketJoinEvent) return;
     $('#market-modal').hidden = true;
@@ -2521,8 +2520,7 @@ function renderDailyLife(): void {
       dialogue.textContent = ambientConversation.text;
       panel.append(eyebrow, dialogue);
       const joinEvent = ambientConversation.joinEvent;
-      const alreadyJoined = Boolean(joinEvent?.completeFlag && state.flags.includes(joinEvent.completeFlag));
-      if (joinEvent && !alreadyJoined) {
+      if (joinEvent && canJoinAmbientConversation(ambientConversation, state.flags)) {
         const joinButton = document.createElement('button');
         joinButton.type = 'button';
         joinButton.textContent = 'JOIN THE CONVERSATION';
@@ -3269,8 +3267,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
         state.history.push('Candy — ' + event.title + ': ' + event.text);
         state.history.push('You chose: ' + choice.label);
         state.history.push(choice.response);
-        if (!state.flags.includes(choice.flag)) state.flags.push(choice.flag);
-        if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
+        applyPersonalActivityCompletionFlags(state.flags, event, choice);
         recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
         if (state.mode === 'free-roam' && advanceTime) state.world = advanceWorldTime(state.world);
         $('#personal-activity-modal').hidden = true;
