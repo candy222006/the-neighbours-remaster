@@ -39,6 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { deleteComputerProject, getComputerProjects, MAX_COMPUTER_PROJECTS, MAX_PROJECT_DESCRIPTION, MAX_PROJECT_TASKS, MAX_PROJECT_TASK_TITLE, MAX_PROJECT_TITLE, saveComputerProject, type ComputerProject, type ProjectPriority } from './world/computer-projects';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -209,6 +210,8 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
 let selectedPhoneCalendarDay = '';
 let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
+let activeComputerProjectId = '';
+let computerProjectSequence = 0;
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -3201,23 +3204,238 @@ function renderComputerApp(): void {
 }
 
 function renderComputerProjects(container: HTMLElement): void {
+  const projects = getComputerProjects(state.flags);
   const heading = document.createElement('h3');
   heading.textContent = 'Personal projects';
   const intro = document.createElement('p');
-  intro.textContent = 'Small things you can return to when you have a little time. Finished tasks stay finished.';
+  intro.textContent = 'A quiet workspace for things you want to make, learn or organise. Plan at your own pace; opening and organising projects does not move the neighbourhood clock.';
   container.append(heading, intro);
+
+  const createForm = document.createElement('form');
+  createForm.className = 'computer-project-create';
+  const titleInput = document.createElement('input');
+  titleInput.type = 'text';
+  titleInput.maxLength = MAX_PROJECT_TITLE;
+  titleInput.required = true;
+  titleInput.placeholder = 'Project name';
+  titleInput.setAttribute('aria-label', 'Project name');
+  const descriptionInput = document.createElement('input');
+  descriptionInput.type = 'text';
+  descriptionInput.maxLength = MAX_PROJECT_DESCRIPTION;
+  descriptionInput.placeholder = 'A short description (optional)';
+  descriptionInput.setAttribute('aria-label', 'Project description');
+  const priority = document.createElement('select');
+  priority.setAttribute('aria-label', 'Project priority');
+  for (const value of ['normal', 'high', 'low'] as ProjectPriority[]) {
+    const option = document.createElement('option');
+    option.value = value;
+    option.textContent = value.toUpperCase() + ' PRIORITY';
+    priority.append(option);
+  }
+  const create = document.createElement('button');
+  create.type = 'submit';
+  create.textContent = 'CREATE PROJECT';
+  create.disabled = projects.length >= MAX_COMPUTER_PROJECTS;
+  createForm.append(titleInput, descriptionInput, priority, create);
+  createForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const title = titleInput.value.trim();
+    if (!title) { toast('Give your project a name first.'); return; }
+    const id = 'project-' + Date.now() + '-' + (++computerProjectSequence);
+    const project: ComputerProject = { id, title, description: descriptionInput.value.trim(), priority: priority.value as ProjectPriority, completed: false, updatedAt: Date.now(), tasks: [] };
+    const result = saveComputerProject(state.flags, project);
+    if (!result.saved) { toast('Project limit reached or details are invalid.'); return; }
+    state.flags = result.flags;
+    activeComputerProjectId = id;
+    state.history.push('Computer — created project: ' + title + '.');
+    save(true);
+    renderComputerApp();
+    toast('Project created.');
+  });
+  container.append(createForm);
+
+  const selected = projects.find(project => project.id === activeComputerProjectId);
+  if (selected) {
+    const editor = document.createElement('section');
+    editor.className = 'computer-project-editor';
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.className = 'computer-project-back';
+    back.textContent = '← ALL PROJECTS';
+    back.addEventListener('click', () => { activeComputerProjectId = ''; renderComputerApp(); });
+
+    const title = document.createElement('input');
+    title.type = 'text';
+    title.maxLength = MAX_PROJECT_TITLE;
+    title.value = selected.title;
+    title.setAttribute('aria-label', 'Project title');
+    const description = document.createElement('textarea');
+    description.maxLength = MAX_PROJECT_DESCRIPTION;
+    description.rows = 2;
+    description.value = selected.description;
+    description.placeholder = 'What is this project about?';
+    description.setAttribute('aria-label', 'Project description');
+    const prioritySelect = document.createElement('select');
+    prioritySelect.setAttribute('aria-label', 'Project priority');
+    for (const value of ['low', 'normal', 'high'] as ProjectPriority[]) {
+      const option = document.createElement('option');
+      option.value = value;
+      option.textContent = value.toUpperCase() + ' PRIORITY';
+      option.selected = selected.priority === value;
+      prioritySelect.append(option);
+    }
+    const saveDetails = document.createElement('button');
+    saveDetails.type = 'button';
+    saveDetails.textContent = 'SAVE PROJECT DETAILS';
+    saveDetails.addEventListener('click', () => {
+      const updated = { ...selected, title: title.value, description: description.value, priority: prioritySelect.value as ProjectPriority, updatedAt: Date.now() };
+      const result = saveComputerProject(state.flags, updated);
+      if (!result.saved) { toast('Check the project name and description length.'); return; }
+      state.flags = result.flags;
+      save(true);
+      renderComputerApp();
+      toast('Project details saved.');
+    });
+
+    const taskHeading = document.createElement('h4');
+    taskHeading.textContent = 'TASK LIST · ' + selected.tasks.filter(task => task.completed).length + '/' + selected.tasks.length + ' DONE';
+    const taskForm = document.createElement('form');
+    taskForm.className = 'computer-project-task-form';
+    const taskInput = document.createElement('input');
+    taskInput.type = 'text';
+    taskInput.maxLength = MAX_PROJECT_TASK_TITLE;
+    taskInput.required = true;
+    taskInput.placeholder = 'Add a task…';
+    taskInput.setAttribute('aria-label', 'New task');
+    const addTask = document.createElement('button');
+    addTask.type = 'submit';
+    addTask.textContent = 'ADD TASK';
+    addTask.disabled = selected.tasks.length >= MAX_PROJECT_TASKS;
+    taskForm.append(taskInput, addTask);
+    taskForm.addEventListener('submit', event => {
+      event.preventDefault();
+      const taskTitle = taskInput.value.trim();
+      if (!taskTitle || selected.tasks.length >= MAX_PROJECT_TASKS) return;
+      const updated = { ...selected, updatedAt: Date.now(), tasks: [...selected.tasks, { id: 'task-' + Date.now() + '-' + (++computerProjectSequence), title: taskTitle, completed: false }] };
+      const result = saveComputerProject(state.flags, updated);
+      if (!result.saved) { toast('This project has reached its task limit.'); return; }
+      state.flags = result.flags;
+      save(true);
+      renderComputerApp();
+    });
+    const taskList = document.createElement('div');
+    taskList.className = 'computer-project-task-list';
+    for (const task of selected.tasks) {
+      const row = document.createElement('div');
+      row.className = 'computer-project-task';
+      const label = document.createElement('label');
+      const checkbox = document.createElement('input');
+      checkbox.type = 'checkbox';
+      checkbox.checked = task.completed;
+      checkbox.addEventListener('change', () => {
+        const updated = { ...selected, updatedAt: Date.now(), tasks: selected.tasks.map(item => item.id === task.id ? { ...item, completed: checkbox.checked } : item) };
+        const result = saveComputerProject(state.flags, updated);
+        if (!result.saved) return;
+        state.flags = result.flags;
+        save(true);
+        renderComputerApp();
+      });
+      const text = document.createElement('span');
+      text.textContent = task.title;
+      label.append(checkbox, text);
+      const removeTask = document.createElement('button');
+      removeTask.type = 'button';
+      removeTask.textContent = 'REMOVE';
+      removeTask.setAttribute('aria-label', 'Remove task ' + task.title);
+      removeTask.addEventListener('click', () => {
+        const updated = { ...selected, updatedAt: Date.now(), tasks: selected.tasks.filter(item => item.id !== task.id) };
+        const result = saveComputerProject(state.flags, updated);
+        if (!result.saved) return;
+        state.flags = result.flags;
+        save(true);
+        renderComputerApp();
+      });
+      row.append(label, removeTask);
+      taskList.append(row);
+    }
+
+    const actions = document.createElement('div');
+    actions.className = 'computer-project-actions';
+    const finish = document.createElement('button');
+    finish.type = 'button';
+    finish.textContent = selected.completed ? 'REOPEN PROJECT' : 'MARK PROJECT COMPLETE';
+    finish.addEventListener('click', () => {
+      const result = saveComputerProject(state.flags, { ...selected, completed: !selected.completed, updatedAt: Date.now() });
+      if (!result.saved) return;
+      state.flags = result.flags;
+      activeComputerProjectId = '';
+      save(true);
+      renderComputerApp();
+    });
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.textContent = 'DELETE PROJECT';
+    remove.addEventListener('click', () => {
+      state.flags = deleteComputerProject(state.flags, selected.id);
+      activeComputerProjectId = '';
+      save(true);
+      renderComputerApp();
+      toast('Project deleted.');
+    });
+    actions.append(finish, remove);
+    editor.append(back, title, description, prioritySelect, saveDetails, taskHeading, taskForm, taskList, actions);
+    container.append(editor);
+    return;
+  }
+  if (activeComputerProjectId) activeComputerProjectId = '';
+
+  const listHeading = document.createElement('h4');
+  listHeading.textContent = 'YOUR PROJECTS · ' + projects.length + '/' + MAX_COMPUTER_PROJECTS;
+  container.append(listHeading);
+  if (!projects.length) {
+    const empty = document.createElement('p');
+    empty.className = 'computer-project-empty';
+    empty.textContent = 'No projects yet. Start with something small: a photo collection, a learning goal or a plan for the week.';
+    container.append(empty);
+  }
+  for (const project of projects) {
+    const card = document.createElement('article');
+    card.className = 'computer-project-card' + (project.completed ? ' is-complete' : '');
+    const title = document.createElement('strong');
+    title.textContent = project.title;
+    const detail = document.createElement('p');
+    detail.textContent = project.description || 'No description yet.';
+    const meta = document.createElement('small');
+    const done = project.tasks.filter(task => task.completed).length;
+    meta.textContent = project.priority.toUpperCase() + ' PRIORITY · ' + done + '/' + project.tasks.length + ' TASKS DONE · ' + (project.completed ? 'COMPLETED' : 'ACTIVE');
+    const progress = document.createElement('progress');
+    progress.max = Math.max(1, project.tasks.length);
+    progress.value = done;
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = 'OPEN PROJECT';
+    open.addEventListener('click', () => { activeComputerProjectId = project.id; renderComputerApp(); });
+    card.append(title, detail, meta, progress, open);
+    container.append(card);
+  }
+
+  const activitiesHeading = document.createElement('h4');
+  activitiesHeading.textContent = 'SMALL ACTIVITIES';
+  const activitiesIntro = document.createElement('p');
+  activitiesIntro.textContent = 'These one-off activities are separate from your own project boards.';
+  container.append(activitiesHeading, activitiesIntro);
   for (const task of COMPUTER_TASKS.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
     const card = document.createElement('article');
     card.className = 'computer-content-card';
-    const title = document.createElement('strong');
-    title.textContent = task.title;
+    const taskTitle = document.createElement('strong');
+    taskTitle.textContent = task.title;
     const detail = document.createElement('p');
     detail.textContent = task.description;
-    const done = state.flags.includes(task.completionFlag);
+    const doneFlag = state.flags.includes(task.completionFlag);
     const action = document.createElement('button');
     action.type = 'button';
-    action.textContent = done ? 'COMPLETED' : 'WORK ON THIS · USES THIS PART OF THE DAY';
-    action.disabled = done;
+    action.textContent = doneFlag ? 'COMPLETED' : 'WORK ON THIS · USES THIS PART OF THE DAY';
+    action.disabled = doneFlag;
     action.addEventListener('click', () => {
       if (state.flags.includes(task.completionFlag)) return;
       state.flags.push(task.completionFlag);
@@ -3227,7 +3445,7 @@ function renderComputerProjects(container: HTMLElement): void {
       save(true);
       renderComputerApp();
     });
-    card.append(title, detail, action);
+    card.append(taskTitle, detail, action);
     container.append(card);
   }
 }

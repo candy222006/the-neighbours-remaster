@@ -1025,3 +1025,30 @@
 @media(max-width:700px){.clothing-store-menu{grid-template-columns:1fr}.clothing-store-interior{max-height:94%;padding:14px}.clothing-store-card{padding:12px}.clothing-store-wallet{flex-wrap:wrap}.clothing-store-wallet>span:last-child{width:100%;margin-left:0}}
 
 .scene-bedroom .sky{inset:0;background:linear-gradient(180deg,#53616a 0%,#a58f7c 58%,#6e6254 100%)}.scene-bedroom .hills,.scene-bedroom .ground,.scene-bedroom .mango-tree{display:none}.scene-bedroom .house{width:100%;height:100%;left:0;bottom:0;clip-path:none;background:linear-gradient(180deg,#c9b99f 0%,#d8cbb4 72%,#795f4a 72%,#604a39 100%)}.scene-bedroom .house:before{inset:0 0 auto;height:8%;background:#8a7258;clip-path:none}.scene-bedroom .house:after{width:24%;height:34%;left:62%;bottom:27%;background:linear-gradient(180deg,#647d7b,#b2b6a2);border:9px solid #80694f}
+
+/* Personal project manager on the computer. */
+.computer-project-create{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) auto auto;gap:8px;margin:14px 0;padding:12px;border:1px solid #a9c1aa44;background:#0e181566}
+.computer-project-create input,.computer-project-create select,.computer-project-editor>input,.computer-project-editor>textarea,.computer-project-editor>select,.computer-project-task-form input{width:100%;min-width:0;padding:10px;border:1px solid #a9c1aa55;background:#17231f;color:#e3e9dc;font:12px Georgia,serif;color-scheme:dark}
+.computer-project-create button,.computer-project-editor button,.computer-project-card button{min-height:36px;padding:8px 10px;border:1px solid #a9c1aa77;background:#a9c1aa10;color:#dbe5d6;font-size:8px;font-weight:900;letter-spacing:.08em}
+.computer-project-create button:disabled{opacity:.4}
+.computer-project-card{display:grid;gap:8px;margin:9px 0;padding:13px;border:1px solid #ffffff20;background:#ffffff07}
+.computer-project-card>strong{color:#e1d5bb;font:17px Georgia,serif}
+.computer-project-card>p{margin:0;color:#c6cebf;font:12px/1.5 Georgia,serif}
+.computer-project-card>small{color:#a8c0aa;font-size:8px;font-weight:900;letter-spacing:.09em}
+.computer-project-card progress{width:100%;height:7px;accent-color:#a9c1aa}
+.computer-project-card.is-complete{opacity:.68}
+.computer-project-empty{padding:16px;border:1px dashed #a9c1aa55;color:#aebbad;font:13px/1.6 Georgia,serif}
+.computer-project-editor{display:grid;gap:10px;margin-top:14px;padding:14px;border:1px solid #a9c1aa55;background:#0e1815}
+.computer-project-editor>textarea{resize:vertical;min-height:60px}
+.computer-project-editor h4{margin:8px 0 0;color:#e1d5bb;font:12px Georgia,serif;letter-spacing:.1em}
+.computer-project-back{justify-self:start}
+.computer-project-task-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.computer-project-task-list{display:grid;gap:6px}
+.computer-project-task{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px;border:1px solid #ffffff18;background:#ffffff06}
+.computer-project-task label{display:flex;align-items:center;gap:9px;min-width:0;color:#d9e2d4;font:13px/1.4 Georgia,serif}
+.computer-project-task label span{overflow-wrap:anywhere}
+.computer-project-task label input{accent-color:#a9c1aa}
+.computer-project-task>button{min-height:30px;padding:5px 8px;border-color:#b77d7066;color:#e1aaa0}
+.computer-project-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.computer-project-actions button:last-child{border-color:#b77d7066;color:#e1aaa0}
+@media(max-width:560px){.computer-project-create{grid-template-columns:1fr}.computer-project-task-form{grid-template-columns:1fr}.computer-project-create button,.computer-project-task-form button{width:100%}}

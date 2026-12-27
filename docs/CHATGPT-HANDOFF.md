@@ -1,3 +1,11 @@
+## Current handoff override — 27 December 2026 (computer project manager)
+
+- **Branch:** `feature/computer-project-workspace`, based on main `c826c4c301bae658492c2b7e5fc8874bf54b4787`.
+- **Implementation:** adds `src/world/computer-projects.ts` with validated project/task CRUD; upgrades the existing computer Projects app in `src/main.ts` with creation, editing, priority, checklist tasks, progress, completion/reopen and deletion; adds responsive styling; adds `tests/computer-projects.test.mjs`.
+- **Persistence:** up to 12 projects/save slot and 30 tasks/project, stored in existing `state.flags`; no schema migration. Malformed records are ignored and preserved. Project organisation does not advance time; original one-off activity actions remain below the new workspace with their existing time cost.
+- **Boundaries:** offline, no story or relationship edits, no new dependencies or artwork. No manual playthrough or Android-device test claimed.
+- **Status:** branch implementation committed; draft PR and CI to follow. Continue email client design only after exact-head CI.
+
 ## Current handoff override — 27 December 2026 (C2-14 knowledge-gated close wording)
 
 - **Audit finding:** runtime `src/story/chapter-two-close.ts` correctly requires both a meeting flag and supporting personal-arc/choice knowledge before adding Meera, Devika or Ananya reflections. The C2-14 script wording could be read as adding those reflections after a meeting alone.

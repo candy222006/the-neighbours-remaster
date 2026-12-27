@@ -1,3 +1,7 @@
+## Computer personal project manager — 27 December 2026
+
+The desktop Projects app now supports player-created project boards with title, description, priority, active/completed status, up to 30 checklist tasks per project, progress display, editing, task removal, project deletion and reopen. Up to 12 projects are stored per save slot in the existing `flags` collection. Project organisation does not advance world time; the pre-existing one-off computer activities remain available in a separate section and retain their original time cost. Offline; no story, relationship or save-schema changes.
+
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
 PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.
