@@ -1273,6 +1273,33 @@ She closes the pencil between her fingers and looks once more at the changing sh
 
 She does not ask Candy to decide where the bench belongs. The next version of the sketch will show more than one place where a person might naturally stop.
 
+Ananya asks whether I noticed that the person who stopped beneath the tree did not use the bench at all. I say the shade may have been enough.
+
+**ANANYA:** "Exactly. A seat is a useful object. It isn't the only way a person can use a place."
+
+She tells me that in interior design, a client sometimes asks for more seating because they assume every visitor needs to sit. But a room can feel more welcoming when there is a clear place to stand, put something down or wait briefly without blocking someone else.
+
+She does not want to apply a private home's rules to a public square. In a home, the owner can decide what the room is for. In a shared place, the residents need to understand the different ways people already use it.
+
+I ask whether she thinks the shaded edge should remain completely empty.
+
+**ANANYA:** "Not empty. Available. Those are different things."
+
+She says that leaving a space open can be an active choice. It gives people room to pause, turn, pass or wait. But if the residents want the area to remain open, they should understand why and communicate it without making the space feel forbidden.
+
+**CHOICE — What does the shaded edge need?**
+
+- **A clear route through it.**  
+  Ananya agrees that movement should remain possible, but she says a clear route does not mean every person must keep moving.
+- **Room to pause without being in the way.**  
+  She likes this distinction. The layout can allow someone to stop briefly without requiring a seat or a marked waiting area.
+- **A visible boundary between the bench and the path.**  
+  She says a subtle visual cue may help, but it should not create a rigid line that makes the square feel divided.
+- **No additional object at all.**  
+  Ananya says that may be the strongest design choice. She will leave the area open in the next sketch and see whether the residents find that useful.
+
+She takes one more look at the shade, then closes the sleeve. The next drawing will show the open edge as a deliberate part of the plan rather than a blank space she forgot to fill.
+
 ---
 
 ## C2-30 — The way home with full hands
@@ -1309,6 +1336,33 @@ If Deepa is absent, the same observation belongs to Candy. He sees a person adju
   Deepa replies that most people do not until they need both hands. "That's why it's useful to look at the place from more than one person's day."
 
 The conversation does not turn into a request for Candy to carry groceries or measure the path. He continues home with the evening traffic moving around him. The route is not an abstract line. It is something people use while living the rest of their lives.
+
+If Deepa is present, she asks whether I ever notice how much people carry when they are walking home. I say I notice it more when the path is narrow.
+
+**DEEPA:** "That's usually when you notice. When everything fits, nobody thinks about the space."
+
+She says that is why a shared route should be judged by ordinary use rather than by a staged demonstration. Someone may carry groceries, hold a child's hand, keep an umbrella from turning inside out, or stop to check a message. The residents do not need to create a test for every situation. They need to notice where the layout makes an ordinary action unnecessarily difficult.
+
+If Deepa is absent, Candy sees the same point through the people passing along the market street. No private circumstances are assigned to them.
+
+I ask whether the residents should leave more room than they think they need.
+
+**DEEPA:** "If they can, yes. But space is limited. The honest thing is to say what the arrangement makes easier and what it makes harder."
+
+She is careful not to speak for every family. Some people may prefer the bench near the shade. Others may want the open patch. The residents can listen to those differences without treating any one person as the representative of everyone else.
+
+**CHOICE — What should the observation record?**
+
+- **Where someone has to turn sideways or change direction.**  
+  Deepa says that is concrete and can be described without guessing why the person moved.
+- **Whether someone can pause while carrying something.**  
+  She agrees, as long as nobody is asked to perform a test or carry an object for the residents.
+- **Whether people can pass without speaking to one another.**  
+  She says that is worth noticing. A shared place should not require strangers to negotiate every movement aloud.
+- **Whether the space still feels welcoming.**  
+  Deepa says that matters, but it is harder to describe. She suggests pairing the impression with one observable detail so it does not become a vague vote.
+
+She leaves the question open rather than making a list of instructions. The walk home continues at its own pace, and the people carrying bags remain people going about their day, not examples in a design exercise.
 
 ---
 
@@ -1354,6 +1408,37 @@ She asks me to read the notice once while standing near the entrance, then once 
 She saves both versions. One is more complete; the other is easier to scan. The residents will need to decide which trade-off is acceptable.
 
 The scene does not give Isha ownership of the residents' communication. She is responsible for the design work she has agreed to do, not for collecting responses or answering every question.
+
+Isha asks me to imagine that I have arrived at the square for the first time. I have not heard about the trial, and I do not know who has been discussing it.
+
+**ISHA:** "You see the notice. What do you think is happening?"
+
+I say I would understand that the bench is being moved temporarily, but I might not know whether the path is open or whether I am allowed to move the bench myself.
+
+She nods. The first part is a useful reading; the second reveals a problem. The notice must not invite residents to make changes individually if the arrangement is being tested by the group.
+
+**ISHA:** "A sentence can be clear and still create the wrong action."
+
+She adds a line explaining that the bench should remain in the marked position during the trial unless the residents make a shared adjustment. Then she stops. The line may be too controlling. She does not want to make the temporary layout sound like a rule that nobody can question.
+
+I ask whether she can explain the difference between moving the bench for a test and moving it because someone wants it elsewhere.
+
+**ISHA:** "Maybe the notice should say who to speak to before changing it. But then we need to know whether there is actually a person taking that role."
+
+She does not want to invent a contact person. She suggests that the existing noticeboard can carry the current update, while any resident can raise a concern through the contact route already used by the neighbourhood. If that route is not clear, the notice should not pretend it is.
+
+**CHOICE — How should the page handle the uncertainty?**
+
+- **State that the bench is being tested and ask residents not to move it independently.**  
+  Isha says that is clear, but it must also explain how a resident can request a change. Otherwise the instruction may sound like a prohibition.
+- **Say the layout can be adjusted after residents compare observations.**  
+  She likes this because it explains why the bench is not being moved every time someone has a preference.
+- **Avoid giving an instruction about the bench at all.**  
+  Isha says that may be safest if the residents have not agreed on who will manage the test. The notice can describe the current position without pretending to control every action.
+- **Leave the wording provisional until Devika confirms the arrangement.**  
+  Isha agrees. Design should not turn an unresolved decision into a confident sentence.
+
+She saves the page with a visible "draft" label. It is better to show that a line is unfinished than to make a temporary assumption look official.
 
 ---
 
@@ -1401,6 +1486,33 @@ He does not dismiss the discussion. He only wants the residents to remember that
   He turns with you immediately. The scene does not require Candy to stay and admire the quiet.
 
 We leave the square as it is. There is no dramatic final image and no promise that tomorrow will be busier. The place is allowed to be quiet.
+
+Ajja asks whether I think the square is more useful when people are there. I say it is easier to understand what it is for when I can see people using it.
+
+**AJJA:** "That is true. But the people who come later are not less real because you cannot see them now."
+
+He says a quiet place can give someone a moment between one part of the day and another. A person might stop for a minute, sit without speaking, or pass through without meeting anyone. Those uses are difficult to capture in a photograph or a meeting note because they do not look like an activity.
+
+I ask whether the residents should make a special effort to keep the square lively.
+
+**AJJA:** "No. A place is not a television programme. It does not need to entertain people every hour."
+
+He smiles at his own comparison. He says a shared space can be welcoming without being busy. The residents should not add an event or activity simply to prove that the arrangement is being used.
+
+**CHOICE — What should the residents protect?**
+
+- **The option to sit without having to join a group.**  
+  Ajja says that is important. A bench can be useful even when nobody is talking.
+- **The option to pass through without being asked to stop.**  
+  He agrees. Familiarity should not become an expectation that every neighbour must greet or explain themselves.
+- **The option to use the open patch without a scheduled activity.**  
+  He says an unprogrammed space can be valuable precisely because nobody has to book it.
+- **The option to leave when you want.**  
+  Ajja says that is the simplest form of freedom in a shared place. People should not need an excuse to go home.
+
+He asks whether I would like to stay a little longer. If I do, we sit without filling the silence. If I leave, he walks back with me. Neither choice changes the meaning of the scene.
+
+The square is quiet when we turn away. It has not failed to become a community space. It is simply having a quiet hour.
 
 ---
 
