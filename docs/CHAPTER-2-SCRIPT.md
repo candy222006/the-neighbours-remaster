@@ -4086,6 +4086,24 @@ She takes the two prints from the bus shelter and footbridge and lays them side 
 
 Meera nods, but she does not write the phrase down immediately. She looks at the images for another moment, then adds a small mark beside each one.
 
+She takes the print of the open shutters and places it after the bus shelter. The road image comes first, then the shelter, then the shop beginning to open again. She adds the photograph of the chairs drying at the end.
+
+**MEERA:** That feels closer. Not because it happened in that order. It gives the eye somewhere to go.
+
+She tries the footbridge between the shelter and the shutters. The sequence changes. It begins to feel like a walk from one place to another, which is not quite what she wants. She removes it and places it beside the notebook instead.
+
+**CANDY:** The shutters make it feel like the day has started again.
+
+**MEERA:** Yes. The chairs make it feel as if someone has finished putting things back. I think I was treating them as the same moment because both happen after the rain. They aren't.
+
+She writes a small number beside the four prints, then crosses it out. The order is useful, but she does not want a pencilled sequence to become a rule before she has looked at the photographs again. She puts the footbridge in a separate pile, not rejected, just waiting for a better neighbour.
+
+**MEERA:** Maybe the essay isn't about rain. Maybe rain is only what makes the changes easier to notice.
+
+She looks at the row once more. The first image is almost empty. The last has evidence of people returning to their routines, though nobody appears in the frame. Between them, the town has not transformed. It has simply begun again in small ways.
+
+
+
 **MEERA:** Maybe. I want to see whether that still feels true tomorrow.
 
 She explains that she sometimes leaves a contact sheet on the table overnight. When she returns to it, she no longer remembers every detail of taking the photograph. That makes it easier to see whether the image works on its own. If it only makes sense because she remembers the weather, the person she spoke to or the exact route she walked, it may not belong in a sequence yet.
