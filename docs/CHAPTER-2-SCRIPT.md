@@ -114,7 +114,7 @@ The dates below are intended anchors. During implementation, availability window
 | Fri 19 Jun, afternoon | C2-55 — The walk that can turn back early | Candy joins Ajja's established lake walk without turning it into a duty. |
 | Fri 19 Jun, evening | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
-| Sat 20 Jun, evening | C2-04 — A few cuttings, no committee | Optional Ajji family beat; does not gate the central route. |
+
 | Sun 21 Jun, morning | C2-45 — The time they can actually give | Kavitha and Sandeep explain their availability and create the written note later seen at the noticeboard. |
 | Sun 21 Jun, afternoon | C2-54 — The last tray isn't the last batch | Kavya makes a small-batch decision based on the bakery's actual afternoon rhythm. |
 | Mon 22 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
@@ -3332,7 +3332,7 @@ The next customer arrives before I reach the door. Kavya turns to them with the 
 **Provisional window:** Friday 19 June, afternoon.  
 **Location:** Lake walking path.  
 **Cast:** Ajja; Candy. Other walkers remain unnamed and incidental.  
-**Mainline role:** Let Candy join one of Ajja's established morning walks and see a part of his life that does not revolve around hosting family. The walk has no destination or task to complete.
+**Mainline role:** Let Candy join one of Ajja's established lake walks and see a part of his life that does not revolve around hosting family. The walk has no destination or task to complete.
 
 Ajja is already near the gate when I come out. He has his walking shoes on and a folded handkerchief tucked into one pocket.
 
@@ -3342,7 +3342,7 @@ He says it as an invitation, not a plan he expects me to accept. I fall into ste
 
 The road is still quiet. A scooter passes near the junction, and someone is sweeping the front of a shop. Ajja walks at a steady pace, not especially fast. He does not keep checking whether I am behind him.
 
-When we reach the lake path, the water is pale under the morning light. A few people are already walking. One man is standing near the railing with a paper cup. Two women pass in the opposite direction, talking about something that happened at a school. A cyclist slows near the bend and rings the bell once before passing.
+When we reach the lake path, the water is pale under the afternoon light. A few people are already walking. One man is standing near the railing with a paper cup. Two women pass in the opposite direction, talking about something that happened at a school. A cyclist slows near the bend and rings the bell once before passing.
 
 Ajja nods to one of the walkers. The man nods back but does not stop. They seem to know each other well enough to recognise one another without needing to turn every meeting into a conversation.
 
@@ -3356,9 +3356,9 @@ We continue along the water. Ajja points out a section where the path becomes un
 
 **AJJA:** I come here to walk. If I notice something, I can mention it to the right person. I don't need to turn every walk into an inspection.
 
-I ask whether he comes every morning.
+I ask whether he comes here every day.
 
-He says he comes several times a week, usually Monday, Wednesday and Friday. If he slept badly or the weather is unpleasant, he stays home. If he has something else to do, he changes the day. He does not want the walk to become another appointment that he has to keep.
+He says he comes several afternoons a week, usually Monday, Wednesday and Friday, with Sunday when the week allows. If he slept badly or the weather is unpleasant, he stays home. If he has something else to do, he changes the day. He does not want the walk to become another appointment that he has to keep.
 
 **AJJA:** A routine is useful because it makes the day easier. It becomes annoying when you start serving the routine instead of the other way around.
 
