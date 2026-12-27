@@ -703,119 +703,52 @@ She keeps the draft open for an outside-reader test. The design is becoming clea
 **Provisional window:** Tuesday 23 June, late afternoon, after a natural rain shower.  
 **Location:** Green walking path and the approach to the square.  
 **Cast:** Candy and Ajja; Meera may be present only if her schedule supports it.  
-**Mainline role:** Let weather reveal a practical difference without turning the scene into a repair emergency.
+**Mainline role:** Let weather reveal a practical difference while keeping a wet surface observation separate from a technical diagnosis or the bench decision.
 
 The rain has stopped, but the path is still dark with water. Drops fall from the leaves at uneven intervals. Near the bend, a shallow stream crosses the edge of the paving and disappears into the soil beside the green strip.
 
 Ajja slows before reaching it.
 
-**AJJA:** "This is the part people forget when they draw the path."
+**AJJA:** This is the part people forget when they draw the path.
 
-He points to the water, not the paving.
+He points to the water, not the paving. We stay on the dry side. There is no reason to test the wet surface by walking through it.
 
-**AJJA:** "The drawing shows where the path is. The rain shows where the water wants to go."
+A person approaching from the far end takes the wider turn around the damp patch. Someone else waits beneath the tree until a scooter passes on the road. The route has changed for the moment, but nobody seems surprised by it.
 
-We stay on the dry side. There is no reason to test the wet surface by walking through it. A person approaching from the far end takes the wider turn around the damp patch. Another waits beneath the tree until a scooter passes on the road.
+I ask Ajja whether the residents should move the bench.
 
-If Meera is present, she watches the water move and keeps the camera down. She says the light is beautiful, but she does not want a pretty photograph to make the route look safer or easier than it is. If she is absent, the observation remains Candy's: the wet patch is visible, but its cause is not obvious from the path.
+**AJJA:** The bench didn't make the water. We shouldn't solve one question by pretending it is another.
 
-I ask Ajja whether this means the residents should move the bench.
+He says the wet patch is worth recording, but the people discussing the bench cannot diagnose the drainage from a walk through the square. The layout trial can still be discussed, provided nobody treats a dry afternoon as proof that the path works in every condition.
 
-**AJJA:** "Maybe. Maybe not. The bench is not causing the water. We should not solve one question by pretending it is another."
+If Meera is present, she watches the water and keeps her camera down.
 
-He explains that people sometimes move an object because it is the only thing they can change. That does not mean the object caused the inconvenience. The water needs to be understood by someone who can assess the drainage; the bench position is a separate decision about how people pass and pause.
+**MEERA:** I could photograph where it collects. But the picture would show the water, not tell us why it is there.
+
+If she is absent, Candy's observation remains the same: the water is visible, but its cause is not obvious from the path.
 
 **CHOICE**
 
-- **Say the wet patch should be recorded and reported separately from the bench discussion.**  
-  Ajja agrees. A visible concern can be described without claiming to know the cause. If Meera is present, she suggests a photograph of the location from a safe, dry position, clearly captioned as an observation after rain.
+- **Record the wet patch as a separate observation.**  
+  Ajja agrees. It can be reported with the time and weather, without claiming to know the cause. If Meera is present, she offers to take a photograph from the dry side with a factual caption.
 
-- **Ask whether the trial should wait for a dry day.**  
-  Ajja says the layout can be tested in ordinary conditions, but the residents should not treat one dry afternoon as proof that it works in every kind of weather. They can record the limitation without cancelling the entire trial.
+- **Ask whether the trial should pause until the path is dry.**  
+  Ajja says the residents can continue observing ordinary use, but they should not ask anyone to walk across a wet patch to prove a point. The temporary layout and the drainage concern can be considered separately.
 
-- **Say the path should be judged by the most difficult ordinary conditions.**  
-  Ajja agrees with the principle but cautions against designing from one unusual shower. "We need to know what happens often, not only what happened today."
+- **Say the arrangement should be judged in more than one kind of weather.**  
+  Ajja agrees, with one qualification: one shower is not a complete picture either. The residents can keep the weather in mind without turning this afternoon into a final verdict.
 
 - **Choose not to comment.**  
-  Ajja does not ask for an answer. We watch the water reach the soil and spread thinly beneath the leaves. The scene still records the difference between seeing a problem and knowing its cause.
+  Ajja accepts that. We watch the water move towards the soil and take the road back rather than crossing the damp section.
+
+If Meera is present, she says she will keep any photograph limited to what it shows. She will not caption it as proof of a drainage fault or use it to argue for moving the bench. Ajja agrees that those are separate questions.
 
 We turn back before the light fades. The rain has changed the route for this hour. It has not delivered a verdict on the whole design.
 
-Ajja asks whether I noticed how quickly people changed their route when the rain stopped. I say they seemed to know where the water would collect.
+At the gate, Ajja asks whether I want to take the same path tomorrow if it is dry. I can say yes, choose another route, or decide in the morning. He accepts each answer.
 
-**AJJA:** "Some of them know from experience. Others are seeing it for the first time. You cannot assume they all know the same thing."
+The residents have one more observation to consider. Nobody has been made responsible for diagnosing or repairing the path, and the ordinary trial can continue without pretending the weather does not matter.
 
-He remembers that the path can look dry from the entrance while a damp patch remains beneath the tree. He does not claim that every rainy day is the same. The direction of the wind, the length of the shower and the condition of the ground can all change what happens.
-
-If Meera is present, she says she could make a small sequence from the same location in different weather. Ajja asks whether she would need to show the people who use it.
-
-**MEERA:** "No. I can show the water and the path. I don't need to make anyone part of the picture."
-
-She considers whether a photograph of the damp patch might be misunderstood as proof of a drainage problem. She decides that a caption should say only what she knows: it rained, the water crossed this section, and the image was taken from a safe position. The cause remains unconfirmed.
-
-I ask whether the residents should wait until the next rain before changing the layout.
-
-**AJJA:** "They can learn from this rain without pretending it answers every question. If something needs a technical check, that should happen through the proper route. The bench discussion can continue separately."
-
-He says that people sometimes want one decision to solve several problems because it is easier to explain. But a good decision begins by keeping different questions separate.
-
-Before we leave, he asks whether I would rather walk back along the same path or take the road. The path is still damp. I can choose the longer road without it being treated as avoidance.
-
-The rain has given the residents one more observation, not a new responsibility.
-
-
-Ajja says he has sometimes been tempted to treat every puddle as a problem to solve. Then he remembers that water has to go somewhere, and the first question is whether it is moving as the ground was designed to let it move.
-
-**AJJA:** "A wet place is not automatically a damaged place. A dry place is not automatically a safe one."
-
-He says the residents should not use a photograph to decide what the drainage is doing. A photograph can preserve what was visible at one moment. A proper inspection belongs to someone qualified to assess the ground.
-
-If Meera is present, she agrees that she can record the visible condition without giving it a technical label. If she is absent, the observation remains a note in Candy's memory rather than a photograph.
-
-I ask whether the residents should keep the bench away from the wet patch.
-
-Ajja says the bench and the water should be considered separately. If the water makes the approach uncomfortable, that matters. But moving the bench will not fix a drainage problem. He wants the residents to avoid making one change look like a solution to something it cannot solve.
-
-We turn back along the road. The path will dry in its own time, and the residents can decide what needs attention after the right person has looked at it.
-
-Meera, if present, says she wants to keep the photograph and the technical report separate. She can show where the water crossed the path, but she cannot say whether the drain is blocked or whether the water is following its usual route.
-
-**MEERA:** "I can make the picture clear. I can't make the cause clear by choosing a better angle."
-
-Ajja agrees. He says the residents should be careful not to treat a well-composed image as a complete explanation. A picture can be persuasive even when the information behind it is incomplete.
-
-I ask whether Meera will include the image in her sequence.
-
-She says perhaps, but only if it adds something beyond atmosphere. She does not want to use rain as decoration. If the image helps show that the square changes under ordinary weather, it may belong. If it only makes the page look dramatic, she can leave it out.
-
-The decision remains hers. The weather has given them a useful observation, but it does not have to become a photograph or a new project.
-
-Ajja says he does not want the residents to use the rain as a reason to stop the whole discussion. Weather is part of the place, but one shower should not become the only condition they design around.
-
-**AJJA:** "If we wait for a day when nothing changes, we'll be waiting a long time."
-
-He says the residents can record the wet patch and report it if it needs checking. They can still compare the bench positions on a dry day. One question does not have to block the other.
-
-I ask whether he thinks the square should be designed for the monsoon.
-
-He says it should be used sensibly through the monsoon, but that does not mean every ordinary activity must continue during heavy rain. People can choose a different route or wait until the weather eases. The layout should not promise comfort in every condition.
-
-If Meera is present, she says that is also why she wants the photograph captions to include weather and time. A viewer should know the conditions rather than infer them.
-
-The rain has made one thing visible. It has not turned the residents into drainage experts.
-
-Ajja says the residents should not feel embarrassed if the first trial happens on a dry day and the next rain reveals something they did not consider. A trial cannot include every possible condition.
-
-**AJJA:** "You learn what you can from the day you have. Then you learn again when the day changes."
-
-He says that is true of ordinary life too. People make plans based on what they know, then adjust when the weather or someone's schedule changes. The residents do not need to make the square perfect before they use it.
-
-I ask whether that means the residents should keep changing the layout whenever something unexpected happens.
-
-He says no. They should distinguish between an unusual moment and a repeated problem. If a condition creates an immediate concern, it should be reported properly. If it simply changes how people use the space for an hour, the residents can observe it without rushing to move the bench.
-
-The rain is not a verdict. It is one part of the place's ordinary life.
----
 
 ## C2-24 — The corner after school
 
