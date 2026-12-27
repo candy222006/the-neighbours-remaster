@@ -967,6 +967,95 @@ The convergence scene does not make Candy the reason the work succeeds. Meera ha
 **Continuity and outcome:** The identifiable awning portrait remains excluded unless explicit consent is later established. The bus-shelter frame is the chosen opening in the default path; the market frame remains in the sequence. The reader's quiet-image question is answered with a concise caption, not an explanatory essay. Meera owns the final order and may change it during proofing.
 
 
+## C3-18 — The proof is not the photograph
+
+**Window:** Week Four, Wednesday evening, after C3-14 and before C3-15; main story anchor.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.  
+**Thread:** Publication proofing, authorship and the difference between keeping an image and publishing it. This is a main-story scene; it does not require Candy to have attended the optional market outing or Devika's wording conversation.
+
+A proof of the seasonal feature has arrived. Meera has printed the pages and placed them beside her own sequence. The photographs are the ones she submitted. The layout is clean, but the captions have been shortened to fit the available space.
+
+Meera is not angry. She is reading carefully.
+
+**MEERA:** The pictures are mine. The page is theirs. Somewhere between those two things, a sentence has lost its meaning.
+
+She points to a caption that describes a market photograph as if it were taken during the busiest hour. It was not. The market was quieter when she made the image, and the distinction matters to the sequence. Another caption calls the reflection image an empty street. Meera says that is not what the photograph shows. It shows a street after people have passed through it.
+
+The proof also has one less image than the sequence she sent. The layout is smaller than the editor expected, and one photograph cannot fit without reducing the size of the others. The image is not technically wrong. It simply does not fit the space available.
+
+Meera reads the note twice.
+
+**MEERA:** I knew one might go. I just didn't know which one.
+
+She lays the prints out again. The photograph that cannot be used is one she likes, but she can see why the layout does not have room for it. She could crop another image to make space, but that would weaken the transition. She could insist on keeping the full sequence, but then the project might not be used in the form she prepared.
+
+**MEERA:** The sequence is not the same thing as the folder of photographs. I know that. I just need to decide whether this one belongs in the public version.
+
+She has three questions to settle: whether the captions are accurate, whether the sequence still works without the excluded image, and whether the publication is asking her to remove something essential or simply fit the work into a real page.
+
+**CHOICE — How do you help her think through the missing image?**
+
+- **Ask whether she wants to explain why the image matters.**  
+  **CANDY:** If it carries something the other pictures cannot, maybe you can explain that before deciding to remove it.  
+  **MEERA:** I want to understand why it matters to me. If it carries something the others cannot, I can explain that. If I only like it because I worked hard to get it, that isn't enough.  
+  She writes one sentence about what the image contributes, then compares it with the other photographs. The sentence helps her see that the same pause exists elsewhere in the sequence, though in a different form.
+
+- **Suggest replacing it with another image.**  
+  Meera tests two alternatives. One repeats information already present; the other changes the pace too sharply. She sets both aside.  
+  **MEERA:** I don't want to fill the space just because it is empty. If the sequence works better with a pause, the pause can stay even if the photograph changes.
+
+- **Ask what the sequence loses without it.**  
+  **MEERA:** A pause. But maybe the pause can happen somewhere else. The sequence is not the same thing as the folder of photographs.  
+  She moves the neighbouring images closer and tests the order. The sequence still works, though it has a different rhythm. She decides to keep the excluded photograph in her own archive and send the shorter sequence for the intended layout.
+
+The decision is not painless. Meera looks at the print one more time before placing it in a separate folder. She writes a note on the back, not as a caption but as a reminder of why she kept it.
+
+**MEERA:** I can be disappointed and still think it's the right edit.
+
+She turns back to the captions. One sentence says the market was at its busiest. Another describes the reflection image as an empty street. Meera marks both for correction. She does not ask the publication to restore every word she wrote.
+
+**CHOICE — How should she respond to the proof?**
+
+- **Ask her to accept the proof because the photographs remain unchanged.**  
+  **MEERA:** I could. But the captions are part of the work. If I let them say something I don't mean, the images will be asked to carry the wrong story.
+
+- **Suggest correcting only the factual details.**  
+  **MEERA:** That's the cleanest place to start. I don't need to fight every edit. I need to protect the meaning that would otherwise become inaccurate.
+
+- **Ask whether removing one image would be easier than correcting the page.**  
+  **MEERA:** The layout has already shown me that one image has to go. That doesn't mean the captions can say whatever they like. Those are separate decisions.
+
+She opens the original note she sent with the sequence. It is not a contract or a long defence. It records the order, the intended context and the reason the quieter image belongs near the end. She compares it with the proof and marks two captions for correction. She accepts the shortened introduction because it still describes the essay honestly.
+
+Meera drafts a reply that is specific and courteous. She asks for the market caption to describe the time of day accurately and for the reflection image not to be labelled as an empty street. She confirms that the shorter sequence is the one she is willing to publish. She does not ask the publication to restore every word she wrote or every image she likes.
+
+**MEERA:** I don't need the page to sound exactly like me. I need it not to say something I didn't photograph.
+
+Candy can ask whether she is worried the publication will reject the changes, tell her the corrections seem reasonable, or ask what she would do if the proof comes back unchanged.
+
+- Ask whether she is worried about rejection.  
+  **MEERA:** A little. But if a factual correction is enough to make the whole thing impossible, then we were not agreeing about the same work.
+
+- Say the corrections seem reasonable.  
+  **MEERA:** They are small. That's why I want to make them now, while the page is still a proof and not something people have already read.
+
+- Ask what she will do if the proof comes back unchanged.  
+  **MEERA:** I'll decide then. I won't threaten to withdraw it just to sound firm. But I won't pretend a wrong caption becomes right because it is already printed.
+
+She sends the reply and places the proof beside the contact sheet. For a moment she looks at the photograph she chose not to use. It remains private. The publication does not get it; the reader does not get it; Meera still has it.
+
+**MEERA:** I think that's the part I like about keeping the contact sheets. The work can have a public version without every photograph becoming public.
+
+The corrected proof arrives later with the two captions fixed and the shorter sequence intact. Meera checks the details, confirms the order and sends the approval. She does not call it a victory. It is a small professional exchange in which she has kept the work accurate, accepted a real layout limit and kept ownership of the final edit.
+
+When she puts the pages away, she says she is ready for the coffee gathering. She wants people to see the finished sequence, not the argument over two captions. If Candy missed earlier parts of the essay, she can explain the idea in a few sentences before showing the prints. No one is expected to know the whole process.
+
+The scene closes on the proof being approved and the work moving into the world on terms Meera can stand behind.
+
+**Continuity and outcome:** The excluded photograph remains in Meera's private archive and is not treated as a failure or a lost relationship outcome. The published sequence is shorter, with corrected factual captions. Candy may support her reasoning, but Meera makes the final edit. No identifiable person is added to the public work without explicit consent.
+
+
 ## C3-17 — The plan leaves the table
 
 **Window:** Week Four, Friday morning; main story anchor.  
@@ -1070,138 +1159,6 @@ The client-room thread reaches a clear outcome without claiming the room will ne
 **Continuity and outcome:** The client has accepted the flexible layout with the storage adjustment. The room's morning light, chair movement and cupboard clearance are now accounted for, but future uses may still require a new decision. Candy can comment on what he sees; Ananya owns the professional recommendation and the handoff.
 
 
-## C3-18 — The proof is not the photograph
-
-**Window:** Week Four, Wednesday evening, after C3-14 and before C3-15; main story anchor.  
-**Location:** Meera's home.  
-**Cast:** Meera; Candy.  
-**Thread:** Publication proofing, authorship and the difference between keeping an image and publishing it. This is a main-story scene; it does not require Candy to have attended the optional market outing or Devika's wording conversation.
-
-A proof of the seasonal feature has arrived. Meera has printed the pages and placed them beside her own sequence. The photographs are the ones she submitted. The layout is clean, but the captions have been shortened to fit the available space.
-
-Meera is not angry. She is reading carefully.
-
-**MEERA:** The pictures are mine. The page is theirs. Somewhere between those two things, a sentence has lost its meaning.
-
-She points to a caption that describes a market photograph as if it were taken during the busiest hour. It was not. The market was quieter when she made the image, and the distinction matters to the sequence. Another caption calls the reflection image an empty street. Meera says that is not what the photograph shows. It shows a street after people have passed through it.
-
-The proof also has one less image than the sequence she sent. The layout is smaller than the editor expected, and one photograph cannot fit without reducing the size of the others. The image is not technically wrong. It simply does not fit the space available.
-
-Meera reads the note twice.
-
-**MEERA:** I knew one might go. I just didn't know which one.
-
-She lays the prints out again. The photograph that cannot be used is one she likes, but she can see why the layout does not have room for it. She could crop another image to make space, but that would weaken the transition. She could insist on keeping the full sequence, but then the project might not be used in the form she prepared.
-
-**MEERA:** The sequence is not the same thing as the folder of photographs. I know that. I just need to decide whether this one belongs in the public version.
-
-She has three questions to settle: whether the captions are accurate, whether the sequence still works without the excluded image, and whether the publication is asking her to remove something essential or simply fit the work into a real page.
-
-**CHOICE — How do you help her think through the missing image?**
-
-- **Ask whether she wants to explain why the image matters.**  
-  **CANDY:** If it carries something the other pictures cannot, maybe you can explain that before deciding to remove it.  
-  **MEERA:** I want to understand why it matters to me. If it carries something the others cannot, I can explain that. If I only like it because I worked hard to get it, that isn't enough.  
-  She writes one sentence about what the image contributes, then compares it with the other photographs. The sentence helps her see that the same pause exists elsewhere in the sequence, though in a different form.
-
-- **Suggest replacing it with another image.**  
-  Meera tests two alternatives. One repeats information already present; the other changes the pace too sharply. She sets both aside.  
-  **MEERA:** I don't want to fill the space just because it is empty. If the sequence works better with a pause, the pause can stay even if the photograph changes.
-
-- **Ask what the sequence loses without it.**  
-  **MEERA:** A pause. But maybe the pause can happen somewhere else. The sequence is not the same thing as the folder of photographs.  
-  She moves the neighbouring images closer and tests the order. The sequence still works, though it has a different rhythm. She decides to keep the excluded photograph in her own archive and send the shorter sequence for the intended layout.
-
-The decision is not painless. Meera looks at the print one more time before placing it in a separate folder. She writes a note on the back, not as a caption but as a reminder of why she kept it.
-
-**MEERA:** I can be disappointed and still think it's the right edit.
-
-She turns back to the captions. One sentence says the market was at its busiest. Another describes the reflection image as an empty street. Meera marks both for correction. She does not ask the publication to restore every word she wrote.
-
-**CHOICE — How should she respond to the proof?**
-
-- **Ask her to accept the proof because the photographs remain unchanged.**  
-  **MEERA:** I could. But the captions are part of the work. If I let them say something I don't mean, the images will be asked to carry the wrong story.
-
-- **Suggest correcting only the factual details.**  
-  **MEERA:** That's the cleanest place to start. I don't need to fight every edit. I need to protect the meaning that would otherwise become inaccurate.
-
-- **Ask whether removing one image would be easier than correcting the page.**  
-  **MEERA:** The layout has already shown me that one image has to go. That doesn't mean the captions can say whatever they like. Those are separate decisions.
-
-She opens the original note she sent with the sequence. It is not a contract or a long defence. It records the order, the intended context and the reason the quieter image belongs near the end. She compares it with the proof and marks two captions for correction. She accepts the shortened introduction because it still describes the essay honestly.
-
-Meera drafts a reply that is specific and courteous. She asks for the market caption to describe the time of day accurately and for the reflection image not to be labelled as an empty street. She confirms that the shorter sequence is the one she is willing to publish. She does not ask the publication to restore every word she wrote or every image she likes.
-
-**MEERA:** I don't need the page to sound exactly like me. I need it not to say something I didn't photograph.
-
-Candy can ask whether she is worried the publication will reject the changes, tell her the corrections seem reasonable, or ask what she would do if the proof comes back unchanged.
-
-- Ask whether she is worried about rejection.  
-  **MEERA:** A little. But if a factual correction is enough to make the whole thing impossible, then we were not agreeing about the same work.
-
-- Say the corrections seem reasonable.  
-  **MEERA:** They are small. That's why I want to make them now, while the page is still a proof and not something people have already read.
-
-- Ask what she will do if the proof comes back unchanged.  
-  **MEERA:** I'll decide then. I won't threaten to withdraw it just to sound firm. But I won't pretend a wrong caption becomes right because it is already printed.
-
-She sends the reply and places the proof beside the contact sheet. For a moment she looks at the photograph she chose not to use. It remains private. The publication does not get it; the reader does not get it; Meera still has it.
-
-**MEERA:** I think that's the part I like about keeping the contact sheets. The work can have a public version without every photograph becoming public.
-
-The corrected proof arrives later with the two captions fixed and the shorter sequence intact. Meera checks the details, confirms the order and sends the approval. She does not call it a victory. It is a small professional exchange in which she has kept the work accurate, accepted a real layout limit and kept ownership of the final edit.
-
-When she puts the pages away, she says she is ready for the coffee gathering. She wants people to see the finished sequence, not the argument over two captions. If Candy missed earlier parts of the essay, she can explain the idea in a few sentences before showing the prints. No one is expected to know the whole process.
-
-The scene closes on the proof being approved and the work moving into the world on terms Meera can stand behind.
-
-**Continuity and outcome:** The excluded photograph remains in Meera's private archive and is not treated as a failure or a lost relationship outcome. The published sequence is shorter, with corrected factual captions. Candy may support her reasoning, but Meera makes the final edit. No identifiable person is added to the public work without explicit consent.
-
-
-## C3-19 — The page at reading distance
-**Window:** Week Four, Saturday morning, after the first print-size test and before the chapter close; main story anchor.  
-**Location:** Shetty home.  
-**Cast:** Isha; Candy.  
-**Thread:** Isha's college design work reaches a usable proof. This scene does not require Candy to have completed the optional Chapter Two Isha arc.
-
-Isha has printed a revised version of the page. The decorative elements are still there, but the information has more room. She places it on the table, then steps back to the distance from which someone would normally read it.
-
-**ISHA:** It is less crowded. I still don't love the empty space.
-
-**CANDY:** Is the empty space the problem?
-
-**ISHA:** Not exactly. I'm used to filling it because I think the page looks unfinished otherwise.
-
-She points to the information that was difficult to read in the first proof. It is now easier to find. The decorative illustration has not been removed; it has been moved away from the instruction it was competing with.
-
-Isha says the group reviewed the revision. One person wanted the old version because it felt more complete. Another thought the new version looked too plain. Isha did not accept either reaction as a final answer. She asked them to read the page from a normal distance and find the information they needed without being told where to look.
-
-**CHOICE**
-- Ask what the group found first.  
-  **ISHA:** The date and the main instruction. That's what we needed. The illustration still catches the eye, just not before the information.
-- Ask whether she misses the original layout.  
-  **ISHA:** A little. I liked how full it looked. But I don't have to keep every part of a design just because I enjoyed making it.
-- Ask whether she will change anything else.  
-  **ISHA:** One spacing detail. Not another redesign. I want to stop when the page does its job.
-
-She marks the spacing adjustment. Candy can tell her that the page is clearer, ask whether she is comfortable defending the choice, or say that the group should decide together.
-
-- Say the page is clearer.  
-  **ISHA:** Thank you. That's useful feedback because it tells me what changed, not just whether you like it.
-- Ask whether she is comfortable defending the choice.  
-  **ISHA:** More than before. I can explain why the information needs room. I don't need everyone to prefer the same style.
-- Say the group should decide together.  
-  **ISHA:** They should have a say. But if I am responsible for the layout, I also have to make a recommendation. A group can give feedback without making every decision by committee.
-
-She saves the revised proof. The project still belongs to the group, but Isha has taken responsibility for the visual hierarchy. She is not asking Candy to approve it, and she is not presenting the disagreement as a friendship problem.
-
-**ISHA:** I think this is the version we can use. If somebody still wants the old one, they can tell me what information they think it communicates better.
-
-She places the proof beside the earlier version rather than throwing it away. The difference is visible. The scene ends with her ready to send the file to the group, not with an invented grade, award or finished career milestone.
-
----
-
 ## C3-20 — One complete run
 **Window:** Week Four, Friday evening, after C3-13; main story anchor.  
 **Location:** Nayak home, where Tara and Rohan are both back for the evening.  
@@ -1249,6 +1206,49 @@ The rehearsal reaches a natural pause. The group has something usable to build o
 
 ---
 
+
+## C3-19 — The page at reading distance
+**Window:** Week Four, Saturday morning, after the first print-size test and before the chapter close; main story anchor.  
+**Location:** Shetty home.  
+**Cast:** Isha; Candy.  
+**Thread:** Isha's college design work reaches a usable proof. This scene does not require Candy to have completed the optional Chapter Two Isha arc.
+
+Isha has printed a revised version of the page. The decorative elements are still there, but the information has more room. She places it on the table, then steps back to the distance from which someone would normally read it.
+
+**ISHA:** It is less crowded. I still don't love the empty space.
+
+**CANDY:** Is the empty space the problem?
+
+**ISHA:** Not exactly. I'm used to filling it because I think the page looks unfinished otherwise.
+
+She points to the information that was difficult to read in the first proof. It is now easier to find. The decorative illustration has not been removed; it has been moved away from the instruction it was competing with.
+
+Isha says the group reviewed the revision. One person wanted the old version because it felt more complete. Another thought the new version looked too plain. Isha did not accept either reaction as a final answer. She asked them to read the page from a normal distance and find the information they needed without being told where to look.
+
+**CHOICE**
+- Ask what the group found first.  
+  **ISHA:** The date and the main instruction. That's what we needed. The illustration still catches the eye, just not before the information.
+- Ask whether she misses the original layout.  
+  **ISHA:** A little. I liked how full it looked. But I don't have to keep every part of a design just because I enjoyed making it.
+- Ask whether she will change anything else.  
+  **ISHA:** One spacing detail. Not another redesign. I want to stop when the page does its job.
+
+She marks the spacing adjustment. Candy can tell her that the page is clearer, ask whether she is comfortable defending the choice, or say that the group should decide together.
+
+- Say the page is clearer.  
+  **ISHA:** Thank you. That's useful feedback because it tells me what changed, not just whether you like it.
+- Ask whether she is comfortable defending the choice.  
+  **ISHA:** More than before. I can explain why the information needs room. I don't need everyone to prefer the same style.
+- Say the group should decide together.  
+  **ISHA:** They should have a say. But if I am responsible for the layout, I also have to make a recommendation. A group can give feedback without making every decision by committee.
+
+She saves the revised proof. The project still belongs to the group, but Isha has taken responsibility for the visual hierarchy. She is not asking Candy to approve it, and she is not presenting the disagreement as a friendship problem.
+
+**ISHA:** I think this is the version we can use. If somebody still wants the old one, they can tell me what information they think it communicates better.
+
+She places the proof beside the earlier version rather than throwing it away. The difference is visible. The scene ends with her ready to send the file to the group, not with an invented grade, award or finished career milestone.
+
+---
 
 ## C3-15 — The town after the rain
 
