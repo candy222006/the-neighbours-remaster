@@ -44,6 +44,8 @@ The optional lane WhatsApp invitation remains an explicit opt-in because it is a
 
 The current src/story/chapter-1.ts contains many more choice arrays than this editorial target, including optional dialogue topics and activity routing. The runtime remains authoritative today; the later narrative/runtime consolidation must distinguish true story choices from ordinary activity selection and convert routine dialogue menus to flowing conversation. Do not claim this target is already implemented.
 
+**High-priority menu consolidation:** The current Sunday evening callback hub exposes up to seventeen optional callbacks as separate prompts. Do not make the player browse or select every remembered detail. During the later story/runtime pass, surface a small number of the most relevant callbacks naturally in the veranda conversation, strictly gated by what Candy actually experienced; leave the remaining details available for later ordinary interactions or the People journal. The final closing reflection remains one separate choice. Likewise, the four non-task follow-up options in the Saturday task selector are callback material, not additional task choices.
+
 ---
 
 ## Initial state (first-pass illustration)
