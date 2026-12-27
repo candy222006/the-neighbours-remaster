@@ -50,6 +50,13 @@ const SQUARE_GROUP_EXCHANGES = [
   'Devika: “Did either of you catch the last over?”\nAnanya: “Only the noise from the houses. I knew something happened.”\nMeera: “I got the best photo of the whole lane cheering at once.”'
 ] as const;
 
+// These IDs are persistent save data. Keep each list aligned with its authored exchange list.
+const MARKET_TOPIC_IDS = ['delivery-timing', 'fresh-curry-leaves', 'sorting-greens', 'morning-market-rush'] as const;
+const GRANDPARENTS_MORNING_TOPIC_IDS = ['bus-shelter-roof', 'cricket-score', 'clouds-and-rain', 'radio-placement'] as const;
+const GRANDPARENTS_EVENING_TOPIC_IDS = ['old-film', 'market-tomatoes', 'bus-route', 'old-song'] as const;
+const SQUARE_TOPIC_IDS = ['bench-and-path', 'filter-coffee', 'cricket-photograph'] as const;
+const YOUTH_TOPIC_IDS = ['game-rules', 'poster-and-music', 'match-and-snacks'] as const;
+
 const YOUTH_GROUP_EXCHANGES = [
   'Rohan: “If we change the rules halfway through, it is not a rematch.”\nTara: “You changed them last time.”\nIsha: “Both of you are arguing about rules nobody wrote down.”\nRohan: “That is why I am writing them down now.”',
   'Tara hums a short melody under her breath.\nIsha: “That would work as a title card if the text had enough room.”\nRohan: “I came here for a game and somehow we are reviewing a poster.”\nTara: “You can help by choosing the music.”',
@@ -72,30 +79,30 @@ export const AMBIENT_SOCIAL_LOCATIONS: readonly LocationId[] = ['market', 'home'
 
 const SOCIAL_MEMORY_CALLBACKS: Record<string, Record<string, string>> = {
   'market-regulars': {
-    'market-ramesh-leela:topic-0': 'Leela: “The early delivery helped again.”\nRamesh: “You are going to make me responsible for the weather next.”',
-    'market-ramesh-leela:topic-1': 'Ramesh: “The curry leaves sold quickly after you moved the basket.”\nLeela: “I told you people notice the fresh ones.”',
-    'market-ramesh-leela:topic-2': 'Leela: “The greens were sorted before the first rush today.”\nRamesh: “I am trying not to let the tomatoes fall behind.”',
-    'market-ramesh-leela:topic-3': 'Ramesh: “Everyone came early again to beat the heat.”\nLeela: “Including you. You were here before me.”'
+    'market-ramesh-leela:delivery-timing': 'Leela: “The early delivery helped again.”\nRamesh: “You are going to make me responsible for the weather next.”',
+    'market-ramesh-leela:fresh-curry-leaves': 'Ramesh: “The curry leaves sold quickly after you moved the basket.”\nLeela: “I told you people notice the fresh ones.”',
+    'market-ramesh-leela:sorting-greens': 'Leela: “The greens were sorted before the first rush today.”\nRamesh: “I am trying not to let the tomatoes fall behind.”',
+    'market-ramesh-leela:morning-market-rush': 'Ramesh: “Everyone came early again to beat the heat.”\nLeela: “Including you. You were here before me.”'
   },
   grandparents: {
-    'grandparents-morning:topic-0': 'Ajji: “The shelter roof held through the rain.”\nAjja: “I said the repair would hold.”',
-    'grandparents-morning:topic-1': 'Ajji: “You checked the score before breakfast again.”\nAjja: “I was only confirming what we discussed.”',
-    'grandparents-morning:topic-2': 'Ajja: “The clouds did clear for a while.”\nAjji: “And then it rained, just as I said.”',
-    'grandparents-morning:topic-3': 'Ajji: “The radio sounds better from your chair now.”\nAjja: “Because I moved the newspaper.”',
-    'grandparents-evening:topic-0': 'Ajji: “You still remember that film differently.”\nAjja: “I still maintain I am right.”',
-    'grandparents-evening:topic-1': 'Ajja: “There are still tomatoes left from the market.”\nAjji: “Then you know what is for dinner.”',
-    'grandparents-evening:topic-2': 'Ajji: “You read the bus notice twice again, did you?”\nAjja: “I wanted to be certain.”',
-    'grandparents-evening:topic-3': 'Ajja: “That song has been in my head all day.”\nAjji: “It has been in your head for forty years.”'
+    'grandparents-morning:bus-shelter-roof': 'Ajji: “The shelter roof held through the rain.”\nAjja: “I said the repair would hold.”',
+    'grandparents-morning:cricket-score': 'Ajji: “You checked the score before breakfast again.”\nAjja: “I was only confirming what we discussed.”',
+    'grandparents-morning:clouds-and-rain': 'Ajja: “The clouds did clear for a while.”\nAjji: “And then it rained, just as I said.”',
+    'grandparents-morning:radio-placement': 'Ajji: “The radio sounds better from your chair now.”\nAjja: “Because I moved the newspaper.”',
+    'grandparents-evening:old-film': 'Ajji: “You still remember that film differently.”\nAjja: “I still maintain I am right.”',
+    'grandparents-evening:market-tomatoes': 'Ajja: “There are still tomatoes left from the market.”\nAjji: “Then you know what is for dinner.”',
+    'grandparents-evening:bus-route': 'Ajji: “You read the bus notice twice again, did you?”\nAjja: “I wanted to be certain.”',
+    'grandparents-evening:old-song': 'Ajja: “That song has been in my head all day.”\nAjji: “It has been in your head for forty years.”'
   },
   'square-friends': {
-    'square-meera-devika-ananya:topic-0': 'Devika: “The path stayed clear after we moved the bench.”\nAnanya: “A little space makes more difference than people expect.”\nMeera: “And nobody had to move it twice.”',
-    'square-meera-devika-ananya:topic-1': 'Meera: “I still think that coffee was stronger.”\nAnanya: “You say that every time.”\nDevika: “At least your review is consistent.”',
-    'square-meera-devika-ananya:topic-2': 'Meera: “I kept that photograph of everyone cheering.”\nAnanya: “You caught the whole lane at once.”\nDevika: “A rare moment of unanimous agreement.”'
+    'square-meera-devika-ananya:bench-and-path': 'Devika: “The path stayed clear after we moved the bench.”\nAnanya: “A little space makes more difference than people expect.”\nMeera: “And nobody had to move it twice.”',
+    'square-meera-devika-ananya:filter-coffee': 'Meera: “I still think that coffee was stronger.”\nAnanya: “You say that every time.”\nDevika: “At least your review is consistent.”',
+    'square-meera-devika-ananya:cricket-photograph': 'Meera: “I kept that photograph of everyone cheering.”\nAnanya: “You caught the whole lane at once.”\nDevika: “A rare moment of unanimous agreement.”'
   },
   'youth-friends': {
-    'cafe-tara-isha-rohan:topic-0': 'Isha: “At least the rules are written down now.”\nRohan: “I said I would.”\nTara: “You left out the part where you lose.”',
-    'cafe-tara-isha-rohan:topic-1': 'Tara: “I tried the title spacing you suggested.”\nIsha: “And there is room for the music credit this time.”\nRohan: “I am still waiting for my review of the poster.”',
-    'cafe-tara-isha-rohan:topic-2': 'Isha: “I brought snacks. I remembered the important rule.”\nRohan: “That was never an official rule.”\nTara: “It is now.”'
+    'cafe-tara-isha-rohan:game-rules': 'Isha: “At least the rules are written down now.”\nRohan: “I said I would.”\nTara: “You left out the part where you lose.”',
+    'cafe-tara-isha-rohan:poster-and-music': 'Tara: “I tried the title spacing you suggested.”\nIsha: “And there is room for the music credit this time.”\nRohan: “I am still waiting for my review of the poster.”',
+    'cafe-tara-isha-rohan:match-and-snacks': 'Isha: “I brought snacks. I remembered the important rule.”\nRohan: “That was never an official rule.”\nTara: “It is now.”'
   }
 };
 
@@ -176,7 +183,7 @@ export function resolveAmbientSocialConversation(
     return conversation(
       'market-ramesh-leela',
       'market-regulars',
-      'market-ramesh-leela:topic-' + index,
+      'market-ramesh-leela:' + MARKET_TOPIC_IDS[index],
       dayIndex,
       period,
       locationId,
@@ -198,7 +205,7 @@ export function resolveAmbientSocialConversation(
     return conversation(
       'grandparents-morning',
       'grandparents',
-      'grandparents-morning:topic-' + index,
+      'grandparents-morning:' + GRANDPARENTS_MORNING_TOPIC_IDS[index],
       dayIndex,
       period,
       locationId,
@@ -220,7 +227,7 @@ export function resolveAmbientSocialConversation(
     return conversation(
       'grandparents-evening',
       'grandparents',
-      'grandparents-evening:topic-' + index,
+      'grandparents-evening:' + GRANDPARENTS_EVENING_TOPIC_IDS[index],
       dayIndex,
       period,
       locationId,
@@ -250,7 +257,7 @@ export function resolveAmbientSocialConversation(
     return conversation(
       'square-meera-devika-ananya',
       'square-friends',
-      'square-meera-devika-ananya:topic-' + index,
+      'square-meera-devika-ananya:' + SQUARE_TOPIC_IDS[index],
       dayIndex,
       period,
       locationId,
@@ -279,7 +286,7 @@ export function resolveAmbientSocialConversation(
     return conversation(
       'cafe-tara-isha-rohan',
       'youth-friends',
-      'cafe-tara-isha-rohan:topic-' + index,
+      'cafe-tara-isha-rohan:' + YOUTH_TOPIC_IDS[index],
       dayIndex,
       period,
       locationId,
