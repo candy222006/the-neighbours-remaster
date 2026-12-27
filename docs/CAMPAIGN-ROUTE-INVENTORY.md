@@ -27,7 +27,7 @@
 
 The Chapter Three–Seven anchor inventories sum to approximately **31,708 scene-body words**. At 240 words per minute that is about **132 minutes of document-body text**, but it includes mutually exclusive branches and stage directions, so it is not 132 minutes on one player's route.
 
-A deliberately mixed-basis diagnostic — Chapter One's shortest declared path (5,415) + Chapter Two's refined shortest selected-branch route-text estimate (39,273) + every designated main-story body word in Chapters Three–Seven (31,708) — totals approximately **76,386 words / 5 hours 19 minutes**. This is **not a route measurement**: it combines shortest-path estimates for Chapters One and Two with all-branch body counts for later chapters. It is useful only as a warning that the current material is nowhere near a proven eight-hour normal route. The actual coherent route through Chapters Three–Seven will be shorter than their all-branch inventory.
+A deliberately mixed-basis diagnostic — Chapter One's shortest declared path (5,415) + Chapter Two's refined shortest selected-branch route-text estimate (39,273) + every designated main-story body word in Chapters Three–Seven (31,708) — totals approximately **76,396 words / 5 hours 19 minutes**. This is **not a route measurement**: it combines shortest-path estimates for Chapters One and Two with all-branch body counts for later chapters. It is useful only as a warning that the current material is nowhere near a proven eight-hour normal route. The actual coherent route through Chapters Three–Seven will be shorter than their all-branch inventory.
 
 ## 3. Chapter Two is the largest immediate content gap
 
