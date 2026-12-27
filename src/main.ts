@@ -20,6 +20,7 @@ import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } fr
 import { getDailySocialExchange } from './world/social-dialogue';
 import { resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
+import { copyForwardSaveSlots } from './world/save-slots';
 import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
@@ -1691,14 +1692,7 @@ function load(): boolean {
   try {
     const storedActive = localStorage.getItem(ACTIVE_SLOT_KEY);
     if (isValidSlotId(storedActive)) activeSlotId = storedActive;
-    for (const previousPrefix of PREVIOUS_SLOT_KEY_PREFIXES) {
-      for (const id of slotIds) {
-        const previousSlot = localStorage.getItem(previousPrefix + id);
-        if (previousSlot && !localStorage.getItem(slotStorageKey(id))) {
-          localStorage.setItem(slotStorageKey(id), previousSlot);
-        }
-      }
-    }
+    copyForwardSaveSlots(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES);
     const legacy = LEGACY_SAVE_KEYS.map(key => localStorage.getItem(key)).find((value): value is string => !!value);
     if (legacy && !localStorage.getItem(slotStorageKey('slot-1'))) {
       localStorage.setItem(slotStorageKey('slot-1'), legacy);
