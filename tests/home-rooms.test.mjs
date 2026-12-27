@@ -28,7 +28,7 @@ test('grandparents home navigation follows reciprocal connected doorways', () =>
 });
 
 test('every room hotspot has a unique ID, usable screen position and at least one action', () => {
-  const allowedActions = new Set(['inspect', 'computer', 'phone', 'rest', 'cook', 'listen', 'sit']);
+  const allowedActions = new Set(['inspect', 'computer', 'phone', 'rest', 'cook', 'listen', 'sit', 'wardrobe']);
   for (const room of rooms.HOME_ROOMS) {
     const ids = room.hotspots.map(hotspot => hotspot.id);
     assert.equal(new Set(ids).size, ids.length, 'duplicate hotspot in ' + room.id);
