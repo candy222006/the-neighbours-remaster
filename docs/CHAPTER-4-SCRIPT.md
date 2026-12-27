@@ -750,11 +750,27 @@ The paid assignment has reached a clear end. Meera has earned the fee, completed
 ---
 
 ## C4-17 — The last evening changes
-**Window:** Week Eight, main story anchor.  
-**Location:** Grandparents' home.  
-**Cast:** Lakshmi, Nandini, Ajja, Ajji, Candy; Raghav or Arjun only if the current family schedule and story continuity establish their presence.
 
-The family had loosely imagined one final shared evening before Lakshmi and Nandini return. The plan changes again. Lakshmi has arranged her return around a commitment at home. Nandini has a course obligation and may leave earlier. Ajja has a morning appointment of his own. Nobody is upset; they are simply looking at different clocks.
+**Window:** Week Eight, Saturday evening, 26 September 2026; main story anchor.  
+**Location:** Grandparents' home, kitchen, dining area and veranda.  
+**Cast:** Lakshmi, Nandini, Ajja, Ajji, Candy; Raghav or Arjun only if the current family schedule and story continuity establish their presence.  
+**Thread:** The final family evening makes room for separate plans without turning departure into a test of closeness.
+
+There is no decorated room or formal programme. The evening has gathered around a meal that took longer to prepare than expected. One person is still washing a vessel. Someone has stepped outside to take a call. Nandini is checking the time because she has an early commitment. Lakshmi is helping Ajji put away what will keep.
+
+Ajji has put an extra cup on the counter. She notices it after the others have started sitting down.
+
+**LAKSHMI:** We keep taking out one too many.
+
+**AJJI:** Better than one too few.
+
+Nandini looks at Candy.
+
+**NANDINI:** Apparently that makes it essential.
+
+Ajji says the cup can be washed and put away later. Nobody needs to stop dinner to discuss it. Ajja asks whether everyone has eaten. Ajji says asking the question is not the same as counting the plates. Lakshmi tells him to sit down. He says he is sitting, although he is standing.
+
+The family had loosely imagined one final shared evening before Lakshmi and Nandini return to their separate routines. The plan has changed again. Lakshmi has arranged her return around a commitment at home. Nandini has a course obligation and may leave earlier. Ajja has an appointment the following morning. Nobody is upset; they are simply looking at different clocks.
 
 Lakshmi says she would like to sit with Ajji before packing. Nandini wants to show Candy one part of her finished project, but does not want a formal family presentation. Ajja suggests tea on the veranda rather than a large dinner.
 
@@ -766,38 +782,60 @@ Lakshmi says she would like to sit with Ajji before packing. Nandini wants to sh
 
 They sit together. Conversation moves between the project, a small change in Lakshmi's walking route, Ajja's decision to keep an afternoon free, and an ordinary story from the market. No one recaps the entire chapter.
 
-**CHOICE**
-- Stay with the family conversation.
-- Ask Nandini to show the part of the project she wanted to share.
-- Help Ajji with the tea and listen from the kitchen doorway.
-- Step outside for a few minutes and return when ready.
+**CHOICE — Where do you spend the first part of the evening?**
 
-Each choice changes the immediate focus, not whether the family remains close.
+- **Sit with Ajja and ask about his week.**  
+  He tells Candy about a small change to his walking route and a neighbour he has not seen recently. He is content with the shorter route. If Candy asks whether he misses the longer walk, Ajja says he can take it another day; there is no need to make every afternoon the same.
 
-The evening does not require everyone to leave at the same time. Lakshmi checks her own timing and says she may head back earlier. Nandini has a separate commitment and may leave later. Nobody treats the difference as a problem to solve.
+- **Help Lakshmi and Ajji finish in the kitchen.**  
+  They talk about a recipe, then about how each of them prefers to organise the cupboards. Neither agrees to change the other's system. Lakshmi says she remembers where the containers used to be; Ajji says she remembers why she moved them.
+
+- **Ask Nandini to show the part of the project she wanted to share.**  
+  Nandini explains the central idea in plain language. She does not present the whole project or ask the family to approve it. If Candy has already heard the explanation in C4-15, she shows only the part she has changed since then.
+
+- **Step outside for a few minutes and return when ready.**  
+  The family continues talking. Nobody calls Candy back or treats his absence as a rejection.
+
+The meal changes shape as the evening goes on. Ajja eats earlier than the others. Lakshmi sits with Ajji for a while, then checks a message from home. Nandini joins the table, leaves to collect her folder and returns with it. The family is together, but not all at once in the same way.
+
+At one point, Lakshmi looks around and realises that the extra cup is still on the counter. She picks it up and puts it away.
+
+**LAKSHMI:** We keep taking out one too many.
+
+**AJJI:** Better than one too few.
+
+Nandini checks her bag and says she should finish packing before it gets late. Amma says she may leave earlier the next day. Nandini has arranged her travel around a commitment that begins later, and Amma is deciding whether to leave with her or go earlier.
 
 **AMMA:** We don't have to travel together just because we came together.
 
-**NANDINI:** I can manage my timing. I don't want everyone waiting around for me.
+**NANDINI:** I can manage the later departure. I don't want Amma to wait around for my timing.
 
-**AJJA:** Then nobody waits around. We can have tea while we are here.
+Amma says she knows, but she wants to make sure they have not accidentally created two complicated plans when one simple plan would do.
 
-Candy can ask whether they would enjoy travelling together, ask what each person prefers, or offer to help with the bags.
+**CHOICE — How do you respond to their separate departure times?**
 
-- Ask whether they would enjoy travelling together.  
+- **Ask whether they would enjoy the journey together.**  
   **NANDINI:** I would. But I don't want Amma to change her plans just to make the departure look tidy.  
-  **AMMA:** And I don't want her to rush because I am ready.
-- Ask what each person prefers.  
-  **AMMA:** I would rather leave when I am ready.  
+  **AMMA:** And I don't want her to rush because I am ready.  
+  They consider the timing again without treating travelling together as the only good outcome.
+
+- **Ask what each of them actually wants.**  
+  **AMMA:** I would rather leave when I'm ready.  
   **NANDINI:** I would rather finish what I need to do and leave later.  
   They look at each other, then laugh at how simple the answer sounds.
-- Offer to help with the bags.  
+
+- **Offer to help with the bags.**  
   **NANDINI:** You can take mine to the veranda. I'll bring the rest.  
   **AMMA:** Don't carry everything at once. We have time.
 
-They settle on the timing that works for each of them. If they leave together, it is because the timing happens to fit, not because the story requires a joint departure. If they leave separately, the visit remains warm. Ajji saves a portion without making anyone's absence a symbol.
+They agree to separate the departures. Amma says they will speak later that evening, and Nandini says she will send a message when she has started her journey. Nobody treats the difference as a sign that the visit has gone badly.
 
-The evening closes on people choosing their own clocks while remaining close to one another.
+Ajji saves a portion without making anyone's absence a symbol. Ajja checks whether the bags are ready. Amma says they are nearly ready. Nandini says she has already checked her things. They are not rushing, but the departure has become practical rather than ceremonial.
+
+The evening closes with people choosing their own clocks while remaining close to one another. If Raghav or Arjun are present under established canon, their presence is ordinary and specific: a brief update, a practical question, a shared meal. They do not suddenly take over the emotional centre or become required for the scene to make sense.
+
+**Continuity and outcome:** The family may travel together if the timing naturally fits, but separate departures are the default outcome of this scene. No one is made to wait as proof of loyalty. Nandini's project remains hers and is not declared complete by the family conversation. The extra cup is a small household detail, not a new system or a permanent ritual.
+
 
 ## C4-18 — What stays after a visit
 **Window:** Sunday night, 27 September 2026.  
