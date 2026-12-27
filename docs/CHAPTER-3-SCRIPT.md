@@ -385,10 +385,10 @@ The scene closes on Meera putting the camera away. The chapter does not reward t
 
 **Window:** Week Two, Tuesday or Thursday afternoon; main story anchor.  
 **Location:** Shetty home.  
-**Cast:** Isha; Candy. If Candy missed her earlier print-size conversation in Chapter Two, Isha briefly explains the project context before showing the proof.  
+**Cast:** Isha; Candy. If Candy missed C2-60's mainline coursework conversation in Chapter Two, Isha briefly explains the project context before showing the proof. C2-22's optional neighbourhood-notice design is separate and is not a prerequisite.  
 **Thread:** Isha's visual communication work and the difference between a design that attracts attention and one that can be used.
 
-Isha is reviewing a printed proof for a college project. If Candy has not seen the earlier print-size test, she explains that the group is preparing a visual communication piece and that she has been trying to preserve its visual style while making the information readable.
+Isha is reviewing a printed proof for the same college project she was testing in C2-60. If Candy saw that scene, she mentions that she kept the note about the page's doorway-like shape and tried to preserve its visual character without letting it obscure the information. If C2-60 was missed, she gives the short context: the group is preparing a visual communication piece, and she is trying to preserve its style while making the information readable.
 
 The colours looked balanced on her laptop, but the smallest information is difficult to read at actual size.
 
@@ -457,7 +457,7 @@ Before Candy leaves, Isha shows him a small note in the margin: *Readable at a g
 
 The scene ends with a direction for the next revision, not a finished college project. Isha has kept responsibility for the visual hierarchy and has not asked Candy to approve it.
 
-**Continuity and consequence:** If Candy missed the Chapter Two print-size conversation, Isha gives the short project recap before showing the proofs. This scene does not require C2-22 or any optional prior Isha meeting. The chosen design priority may be recalled in C3-19, but Candy does not become the designer or the group's decision-maker.
+**Continuity and consequence:** C2-60 is the mainline introduction to this college project; C3-06 advances it into an actual print-size test. If C2-60 was missed, Isha gives the short project recap. C2-22 remains optional neighbourhood-notice work and is not a prerequisite. The chosen design priority may be recalled in C3-19, but Candy does not become the designer or the group's decision-maker.
 
 
 ## C3-07 — Sound check, not a performance
@@ -1211,9 +1211,9 @@ The rehearsal reaches a natural pause. The group has something usable to build o
 **Window:** Week Four, Saturday morning, after the first print-size test and before the chapter close; main story anchor.  
 **Location:** Shetty home.  
 **Cast:** Isha; Candy.  
-**Thread:** Isha's college design work reaches a usable proof. This scene does not require Candy to have completed the optional Chapter Two Isha arc.
+**Thread:** Isha's college design work reaches a usable proof, continuing the project introduced in C2-60 and tested in C3-06. It does not require the optional C2-22 neighbourhood-notice scene.
 
-Isha has printed a revised version of the page. The decorative elements are still there, but the information has more room. She places it on the table, then steps back to the distance from which someone would normally read it.
+Isha has printed a revised version of the page. If Candy saw C2-60, she may refer to the original shape that looked like a doorway and how she decided to keep its character while changing the hierarchy. If he missed it, she explains that she has been testing the page from a normal reading distance. The decorative elements are still there, but the information has more room. She places it on the table, then steps back to the distance from which someone would normally read it.
 
 **ISHA:** It is less crowded. I still don't love the empty space.
 
@@ -1371,7 +1371,7 @@ The chapter closes with a quiet sense of expanded familiarity, not a claim that 
 ## Main-story accessibility additions
 - C3-06 is now a main-story anchor. It gives a brief project recap if Candy missed the earlier Chapter Two print-size conversation.
 - C3-13 is now a main-story anchor and includes a short recap if Candy missed the optional sound check. The revised cue and later full run are a distinct creative progression, not a friendship conflict.
-- C3-19 completes Isha's current design thread with a usable proof and group feedback. It preserves her agency and friendship-only scope.
+- C2-60 introduces Isha's independent college page; C3-06 tests the print at actual reading distance; C3-19 completes the same design thread with a usable proof and group feedback. C2-22 remains a separate optional neighbourhood-notice scene. Isha retains agency and friendship-only scope.
 - C3-20 gives Tara and Rohan's rehearsal thread a practical stopping point without implying that the music group has completed a performance or that Candy manages it.
 
 
