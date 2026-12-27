@@ -1905,11 +1905,7 @@ I ask whether the rehearsal went badly.
 
 She says one part of the arrangement keeps pulling her attention. When she plays it alone, the transition feels smooth. When the group comes in, she has to choose between holding her part steady and listening for the others. She remembers the two short versions she recorded earlier in the week.
 
-If Candy encouraged her to send one excerpt in C2-48, she says the replies were useful but incomplete: one person preferred the longer pause, another wanted to hear the shorter version with everyone playing. She has brought both to rehearsal rather than treating either message as a decision.
-
-If Candy suggested waiting until rehearsal in C2-48, she says she kept both versions in the folder and brought them to the group. She is glad she did not ask everyone to judge them separately over messages.
-
-If Candy encouraged her to stop revising or simply talk in C2-48, she says she left the recordings alone for a few days. Hearing the section with the group made the difference easier to understand than another private listen.
+If Candy saw C2-48, Tara says she brought both versions to rehearsal as planned. If he missed it, she gives a brief recap: she had been deciding whether to send a preview or wait until the group could hear the transition together. The group listened to both versions in context. One player preferred the longer pause because it made the transition clearer; another preferred the shorter because the full arrangement carried the phrase forward. Tara did not turn those comments into a vote. They tried both during the run-through and noticed that the longer pause worked when the previous phrase was soft, while the shorter worked when the full section had more energy. She has not settled the final arrangement, but she has learned that the answer depends on context, not on which isolated recording sounds cleaner.
 
 **TARA:** I can keep adjusting it forever if I don't stop myself. But I don't have to decide alone, either.
 
@@ -2716,29 +2712,21 @@ She says she does not want to take over the arrangement. She can suggest a chang
 - **Tell her to stop revising and let the group decide.**  
   **TARA:** I can let them help. I don't want to pretend I have no opinion, though. I made the change for a reason.
 
-If Tara chooses to send the excerpt, she waits for a reply without refreshing the screen. If she chooses to bring it to rehearsal, she puts the two versions side by side in the folder. If she is still undecided, she closes the recordings and makes tea.
+Tara decides to bring both versions to rehearsal instead of sending a preview. She says the transition needs to be heard beside the other instruments; a phone reply would tell her how one person hears it in isolation, not whether the group can play it together. She writes one question in the folder: *Which pause carries the transition without slowing the next phrase?*
 
-She says she wants the group to have a shared version, not a version that everyone accepts because she has worked on it for too long. She is learning that a useful contribution is not the same as being the only person who can keep the work moving.
+She says she wants the group to have a shared version, not one everyone accepts because she has worked on it for too long. She is learning that a useful contribution is not the same as being the only person who can keep the work moving.
 
 **TARA:** I want to be able to say, "This part isn't working for me," and still let someone else have a better idea.
 
-If Tara sends the excerpt, a reply arrives later. It is brief: one member says the longer pause makes the transition easier to hear, while another wants to try the shorter version with the full group. Nobody declares one version correct.
+She closes the message draft without sending it. There is no group reply to interpret yet. Both recordings stay in the folder, and she leaves the decision open until the next rehearsal, where the full arrangement can answer a question that a phone speaker cannot.
 
-Tara reads the messages and does not immediately record a third version.
-
-**TARA:** That's actually useful. They heard different things. We can try both when we're together.
-
-She begins typing a reply, then pauses. She could explain why she prefers one version, but she decides the next rehearsal will tell them more than another paragraph on the phone. She sends a simple message saying she will bring both.
-
-If she chose not to send the excerpt, she still keeps both versions in the folder and writes a note to try them with the group. The scene does not punish her for waiting.
-
-She asks Candy whether he thinks she should keep working on the transition before rehearsal. He can say she has already done enough for now, that one more listen may help, or that she should leave it until the group can hear it. Tara accepts the response without treating it as a final decision.
+She asks whether I think she should keep working on the transition before rehearsal. I tell her the next rehearsal will probably tell her more than another solo listen. She nods. She has already decided to leave both versions alone until the group can hear them.
 
 **TARA:** I think I keep editing because I want to arrive with an answer. Maybe I can arrive with a question instead.
 
-She puts the phone down. The recording remains unfinished. The group will hear it when they have a chance, and the next rehearsal will show whether the change works in context.
+She puts the phone down. The recording remains unfinished. The group will hear both versions together, and the next rehearsal will show whether the change works in context.
 
-**Continuity:** This is a first mainline rehearsal-process scene. It does not establish that the group has chosen a final arrangement. C2-37 remains the later post-trial follow-up where Tara reflects on the group's actual response. No other group member is physically present.
+**Continuity:** This is a first mainline rehearsal-process scene. Tara independently decides to bring both versions to rehearsal; Candy's conversational response does not create a hidden choice or friendship flag. It does not establish that the group has chosen a final arrangement. C2-37 remains the later post-trial follow-up where Tara reflects on the group's actual response. No other group member is physically present.
 
 ---
 
@@ -3149,7 +3137,7 @@ Before I leave, her phone lights up once more. She glances at it, sees no new me
 
 She returns to the notebook, not to the client's message. The work is still there, but it can wait until the time she chose for it.
 
-**Continuity:** This is a personal work-boundary scene, separate from Devika's shared-space wording in C2-43. Do not make Candy responsible for managing her client, create a new client character, imply a legal emergency or grant Devika authority over the neighbourhood agreement. Her response choice may support a light friendship callback, not a professional obligation.
+**Continuity:** This is a personal work-boundary scene, separate from Devika's shared-space wording in C2-43. Do not make Candy responsible for managing her client, create a new client character, imply a legal emergency or grant Devika authority over the neighbourhood agreement. Devika independently decides to acknowledge the message and review the document tomorrow; Candy's conversational response changes tone only and creates no hidden player choice or professional obligation.
 
 ---
 
@@ -3710,9 +3698,9 @@ Meera puts the phone down and opens her notebook. She writes two short lines: wh
 
 **MEERA:** I used to think being easy to work with meant saying yes quickly. It mostly means being clear before either person gets annoyed.
 
-If Candy suggested a revised scope, she drafts a concise reply that separates the original delivery from the extra work and offers a new timeline. If he suggested declining, she writes a polite refusal while confirming that the original images will still be delivered as agreed. If he asked whether she wanted the extra work, she decides after looking at the time it would take. The client can accept the revised terms or leave the original agreement unchanged.
+Meera reads her two notes again. She decides not to accept the additional work on the requested deadline. She will confirm the original delivery and explain that any extra images would need a separate scope and a realistic timeline. It is not a dramatic refusal or a judgement of the client; she is protecting the work she has already agreed to complete.
 
-She sends the reply only when she is comfortable with it. She does not wait for an answer before returning to the photographs she came here to take.
+She writes the reply in her own words, checks that it does not sound apologetic for a request she never accepted, and sends it when she is comfortable. The client may decide whether a separate arrangement is useful, but that answer is not needed for Meera to keep the original work on schedule. She returns to the photographs she came here to take.
 
 I ask whether she ever misses having a fixed job.
 
