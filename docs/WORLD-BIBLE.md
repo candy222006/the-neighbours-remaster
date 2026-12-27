@@ -41,6 +41,10 @@ Humid tropical climate with seasonal monsoon weather. Establish visual reference
 ## Local texture
 English is the primary player-facing language. Kannada appears naturally in local contexts and occasional familiar exchanges. Avoid caricature or filling every line with untranslated slang. Food, plants, architecture, transport, shops, festivals and social etiquette should be represented specifically rather than through generic “South Indian” shorthand.
 
+## Implemented neighbourhood clothing business
+
+**Mitra Garments** is a modest, family-run everyday clothing shop on the playable neighbourhood map. It carries complete ready-to-wear combinations in breathable, practical fabrics rather than luxury labels or separate inventory pieces. Its current in-game catalogue contains three affordable outfit sets priced at ₹299, ₹449 and ₹599. The shop is open in the morning, afternoon and evening, and closed at night. The shopkeeper remains an unnamed supporting local; no additional character backstory or portrait is established by this implementation.
+
 ## Open canon
 Town name, street names, exact map layout, six property owners and final landmark list remain undecided. Record proposals as proposals until approved.
 

@@ -1,15 +1,13 @@
-## Current handoff override — 27 December 2026 (wardrobe foundation in review)
+## Current handoff override — 27 December 2026 (wardrobe and Mitra Garments merged)
 
-- **Main baseline:** `e5206898fd0936171dcacd7e57a29c0fbc0d35f8`.
-- **Active branch:** `feature/wardrobe-foundation-v2`; preparing a clean PR from the current main baseline after detecting two newer main commits on the first attempt.
-- **Implementation:** new `src/world/wardrobe.ts` defines separate wardrobe state, three complete starter outfit descriptions, safe normalization and owned-only equip rules. The existing bedroom `bedroom-wardrobe` hotspot opens a wardrobe panel. Presentation remains first-person and descriptive; no Candy avatar or outfit artwork is added.
-- **Player boundary:** changing outfits is free and does not advance world time or alter relationships, story, economy or inventory. Clothing purchases and retail catalogues are deliberately outside this first slice.
-- **Save:** schema/slot prefix move from v10 to v11. v10, v9 and v8 slot keys copy forward in priority order without overwriting existing v11 slots. Legacy saves without wardrobe state receive the safe starter wardrobe.
-- **Tests:** wardrobe domain tests cover starter state, equip immutability, invalid/unowned rejection, normalization and the first-person UI boundary. Save-slot tests cover v10/v9/v8 → v11 priority and preservation.
-- **Verification:** exact-head CI pending; no manual playthrough or Android-device test claimed.
-- **Parallel research:** Mira's documentation-only PR #179 merged as `19b44fd49b90985286a85869b9bebe90a5db3088`, adding `docs/NEIGHBOURHOOD-EXPANSION-RESEARCH.md`. Recommendation: wardrobe → everyday clothing shop → premium boutique; gym progression and hotel bookings deferred.
-- **Pets:** Bhoora and Malli's deterministic home routines and optional interactions are already present on main; the former pet branch is behind main with no remaining diff. Main CI for `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc` passed in run #52070780754.
-- **Next:** verify this wardrobe branch's exact head, then decide whether to implement the everyday clothing shop as the dependent next slice. Keep audio PR #153 paused and camera/cinematic overhaul deferred.
+- **Main baseline:** `7e3274736a718bda108d596d59305c0aa8365825`.
+- **Wardrobe foundation:** PR #183 merged as `8be25cc826476ee719b52c18300f5ad47ec014dc`. `src/world/wardrobe.ts` holds save-backed ownership/equipped state and six complete outfit descriptions. Three are starter-owned; three are shop unlocks. The bedroom wardrobe hotspot remains first-person and descriptive, with no player avatar or unapproved outfit art. Changing clothes is free.
+- **Save migration:** schema and slot namespace are v11. v10, v9 and v8 slot keys copy forward in priority order without overwriting existing v11 slots. Legacy saves without wardrobe state receive safe defaults.
+- **Everyday clothing shop:** PR #184 merged as `7e3274736a718bda108d596d59305c0aa8365825`. Mitra Garments is a discoverable enterable neighbourhood business. It sells three complete sets for ₹299, ₹449 and ₹599. Purchases use the existing wallet and transaction ledger and add ownership to the wardrobe; they do not auto-equip, create consumable inventory items or consume another world period. First discovery costs one period; later map visits respect opening hours and existing public-place visit tracking.
+- **Ambient join regression:** PR #180 is merged to main as `ce79707d8a18c4e57da90daa83b2c1c68e102c88`; exact-head CI passed in #52071985157 and post-merge main CI passed in #52072233616. The change hardens one-shot completion flags and next-day availability; it does not add autonomous ambient dialogue.
+- **Verification:** wardrobe exact-head CI #52071942575 passed. Mitra Garments exact-head CI #52072807186 and #52072847824 passed story/relationship validation, TypeScript checks and production build. Post-merge main run #52073278943 was queued when this handoff was written. No manual playthrough or Android-device test is claimed.
+- **Next implementation:** premium boutique, reusing the same outfit ownership and wallet contract. Gym progression and hotel booking remain deferred; Mira's research recommendations are not automatic canon. Audio PR #153 remains paused; camera/cinematic overhaul and Android packaging remain deferred.
+- **Assets:** no new character art was generated or integrated. Existing character-art hold remains lifted for supplied assets, but the broader art/cinematic overhaul is still deferred.
 
 ## Current handoff override — 27 December 2026 (ambient conversation join regression in review)
 

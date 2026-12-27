@@ -1,8 +1,12 @@
-## Wardrobe foundation — 27 December 2026
+## Wardrobe and everyday clothing shop — 27 December 2026
 
-A first persistent wardrobe slice is being implemented on `feature/wardrobe-foundation-v2`. The existing bedroom wardrobe hotspot will open a dedicated panel with three complete starter outfit descriptions. Equipping an owned outfit is free and does not advance time. The wardrobe is separate from consumable inventory and remains first-person compatible; no third-person avatar or unapproved outfit art is used. Save schema advances to v11 with v10/v9/v8 slot-key migration and safe default normalization. Clothing purchases and shops are deferred until this foundation is verified. Exact-head CI is pending; no playthrough or Android-device test is claimed.
+PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.
 
-Mira's neighbourhood expansion research merged in PR #179. It recommends wardrobe first, then an everyday clothing shop and premium boutique using one atomic ownership/purchase contract; gym progression should be deferred, and the hotel should begin as a modest lobby/reception only if it earns a meaningful revisit purpose. These are proposals, not approved canon.
+PR #184, “Add Mitra Garments affordable clothing shop,” merged as `7e3274736a718bda108d596d59305c0aa8365825`. The new enterable neighbourhood shop is open morning through evening and closed at night. Its complete outfit sets cost ₹299, ₹449 and ₹599. Purchases atomically charge the existing wallet/transaction ledger and add wardrobe ownership; they do not auto-equip clothes, pollute consumable inventory or spend another world period. The first discovery costs one period; map returns use existing business-hours and visit-count rules.
+
+Exact-head CI passed on wardrobe run #52071942575 and clothing-shop runs #52072807186 and #52072847824. Post-merge main verification run #52073278943 was queued when this entry was written. No manual playthrough or Android-device test is claimed.
+
+Mira's neighbourhood expansion research merged in PR #179. It recommends a premium boutique as the next clothing-system slice, reusing the same purchase/ownership contract. Gym progression should be deferred; the hotel should begin only as a modest lobby/reception if it earns a meaningful revisit purpose. These remain design recommendations, not approved canon.
 
 ## Living-world — grandparents' household pets v1 merged (27 December 2026)
 
