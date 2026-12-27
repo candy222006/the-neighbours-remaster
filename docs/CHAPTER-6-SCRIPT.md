@@ -150,9 +150,9 @@ The scene allows the player to stay briefly or leave. No urgent legal matter int
 # ACT II — TWO MEMORIES OF ONE TRADITION
 
 ## C6-05 — Ajji's version
-**Window:** Week Three, optional.  
+**Window:** Week Three, main story anchor.  
 **Location:** Grandparents' home, kitchen or veranda.  
-**Cast:** Ajji; Candy.
+**Cast:** Ajji; Candy. This scene establishes her perspective without requiring an earlier optional family conversation.
 
 Ajji describes the old year-end outing. She remembers the preparation: deciding what to carry, checking the weather, making sure the house was settled before leaving. She liked going out, but she did not like how the outing sometimes became a responsibility she had to organise.
 
@@ -170,10 +170,31 @@ She is not criticising him. She simply remembers a different part of the day.
 
 Ajji says she will talk to Ajja when she has thought about it.
 
+Ajji remembers one particular year when the outing nearly did not happen. The weather had changed twice, somebody had called with a family errand, and she had already prepared food to take along. Ajja remembers the day as the one when they finally found a quiet place to sit. Ajji remembers spending the morning trying to decide whether they should leave at all.
+
+**AJJI:** I wasn't angry that the plan changed. I was tired of being the person who had to make every version of the plan possible.
+
+She says she liked the outing once they were there. She also remembers that the return journey felt longer because she had spent the day thinking about what needed to be done at home. At the time, she did not say much. It seemed easier to keep the day pleasant than to explain why she was tired.
+
+Candy can ask whether she wishes she had said something, whether Ajja knew, or what would make a new outing feel worthwhile.
+
+- Ask whether she wishes she had said something.  
+  **AJJI:** Perhaps. But I also understand why I didn't. We were both trying to have a nice day. I thought mentioning the work would spoil it.
+- Ask whether Ajja knew.  
+  **AJJI:** He knew I was tired. I don't think he knew how much of the preparation I was carrying. I didn't show him all of it.
+- Ask what would make a new outing worthwhile.  
+  **AJJI:** Leaving without rushing. Taking less. Knowing I can come home when I've had enough. And not having to decide every detail alone.
+
+She does not ask Candy to take her side. She says Ajja remembers the same day through the part he enjoyed, and that memory is real too. She wants to tell him what she remembers without making him feel that the outing was a mistake.
+
+**AJJI:** I want to go somewhere with him. I just don't want to repeat the whole arrangement because it used to be ours.
+
+She folds the note she has been using to remember the route and puts it away. She will speak to Ajja when they are both ready.
+
 ## C6-06 — Ajja's version
-**Window:** Week Three, optional.  
+**Window:** Week Three, main story anchor.  
 **Location:** Existing lakeside route or grandparents' veranda.  
-**Cast:** Ajja; Candy.
+**Cast:** Ajja; Candy. This scene establishes his perspective without requiring Candy to have heard Ajji's account first.
 
 Ajja remembers the people they used to meet and the way the route changed over time. He admits he had not thought much about how much preparation Ajji carried.
 
@@ -195,6 +216,27 @@ He says he does not want to insist on the old route if Ajji no longer enjoys it.
 
 The scene ends with Ajja planning to ask Ajji what she would enjoy now.
 
+Ajja remembers a stop where they used to sit after walking. He can still picture the shade and the sound of traffic farther away, but he cannot remember whether it was the first year they went or a later one. He has told the story so many times that several outings have become one in his mind.
+
+**AJJA:** I remember being happy there. I assumed she remembered the same thing.
+
+He says he never thought of the preparation as separate work. If Ajji packed food, checked the weather or made sure the house was settled, he treated those things as part of getting ready together. He understands now that sharing a destination does not mean sharing every task.
+
+Candy can ask whether he would still go if Ajji preferred to stay home, whether he wants to keep the tradition, or what he would change.
+
+- Ask whether he would still go if Ajji preferred to stay home.  
+  **AJJA:** I could go another day. But I would miss going with her. I don't want the old outing more than I want the person I went with.
+- Ask whether he wants to keep the tradition.  
+  **AJJA:** I want to keep the memory. The tradition can change. I don't want to make her repeat something just because I remember it fondly.
+- Ask what he would change.  
+  **AJJA:** I would decide less in advance. We can choose somewhere short, see how the day feels, and come home when we want.
+
+He admits that he had begun thinking about the route before asking Ajji what she wanted. He had already imagined where they might stop and how long the walk would take. Now he sees that he had started planning the old version again.
+
+**AJJA:** I should ask her what kind of afternoon she wants before I draw a route around it.
+
+He puts the newspaper aside. The conversation does not resolve the outing; it gives him a more honest question to take to Ajji.
+
 ## C6-07 — A conversation without a verdict
 **Window:** Week Four, main story anchor.  
 **Location:** Grandparents' home, veranda.  
@@ -214,6 +256,29 @@ They realise that they have been speaking about the tradition as if it were one 
 - Say you would enjoy hearing more stories, whether or not they go.
 
 The grandparents agree not to decide immediately. They will each think about what they want now, not what the old habit is supposed to mean.
+
+Ajja asks what Ajji remembers most clearly. She tells him about the preparation and the stop where they waited for the rain. Ajja listens without correcting the year. Then he tells her what he remembers: the walk, the conversation and the feeling that they had gone somewhere together without needing a reason beyond the day itself.
+
+**AJJA:** I thought the route was the tradition.
+
+**AJJI:** I thought getting everyone ready was the tradition.
+
+They look at one another and laugh, not because either memory is silly, but because they have been protecting different parts of the same thing.
+
+Candy can ask them what they want to keep, suggest that they choose a new place, or say that they do not have to preserve the outing every year.
+
+- Ask what they want to keep.  
+  **AJJI:** Going together, if we both want to.  
+  **AJJA:** And being able to come home before it becomes tiring.
+- Suggest choosing a new place.  
+  **AJJA:** We can. But let's choose it because we want to see it, not because it is different.  
+  **AJJI:** A new place can still become another long day if we plan too much.
+- Say they do not have to preserve the outing every year.  
+  **AJJI:** We know. I don't want to stop because someone tells us traditions are old-fashioned. I also don't want to continue because someone says they must be protected.
+
+They decide on one short outing, with no promise that it will become annual. They will choose the day after checking the weather and their own energy. If either would rather stay home, the other can still go for a walk another time. The shared tea afterward matters more than a fixed route.
+
+The decision is small, but it is theirs. Candy has helped them talk, not chosen for them.
 
 ## C6-08 — Nandini's own plans
 **Window:** Week Four or Five, optional.  
@@ -343,10 +408,26 @@ They share tea if the location supports it. If Candy is absent, the scene is rec
 
 The outing ends when they are ready to go home, not when a target is reached.
 
+At one point Ajja pauses to look towards the water. He recognises the general shape of the view but not the exact place where they used to stop. Ajji says that is all right; she remembers the feeling more clearly than the position.
+
+They choose a place to sit. Ajja asks whether the stop is comfortable. Ajji says it is, then adds that she would rather not stay until the afternoon becomes hot. He agrees without bargaining for another ten minutes.
+
+If Candy joined, the conversation moves naturally between the three of them. They talk about a small change in the town, a familiar route and whether the tea they will have at home should be made before or after they rest. Candy is not asked to navigate or supervise. The grandparents decide when to move.
+
+If Candy did not join, the outing remains their own. The scene follows their conversation and choices without inserting Candy into the journey. Later dialogue can refer to it only as something they choose to tell him.
+
+Before leaving, Ajja asks whether they should take the longer path back. Ajji says no. He looks at the route once more, then nods.
+
+**AJJA:** Short way, then. We can come again another day.
+
+**AJJI:** If we want to.
+
+The outing has not recreated the old day. It has given them a new memory that belongs to both of them.
+
 ## C6-13 — The day after
-**Window:** Following morning, optional.  
+**Window:** Following morning, main story anchor.  
 **Location:** Grandparents' home.  
-**Cast:** Ajja, Ajji; Candy.
+**Cast:** Ajja, Ajji; Candy. This scene is the outcome check whether or not Candy attended the outing.
 
 Ajja and Ajji talk about the outing. They each liked different parts. Ajja enjoyed the route; Ajji liked that they returned before it became tiring.
 
@@ -362,6 +443,25 @@ Ajja admits he had been tempted to turn the outing into a new regular schedule. 
 - Say it was nice that they went, even if Candy stayed home.
 
 The scene does not make Candy's attendance the measure of whether the outing mattered.
+
+The next morning, Ajja asks whether Ajji slept well. She says yes, though she was glad they did not stay out longer. Ajja says he enjoyed the route, but the best part was not having to hurry her.
+
+**AJJA:** I used to think a good outing meant we had gone far enough to feel we had gone somewhere.
+
+**AJJI:** Yesterday we went far enough.
+
+They talk about what they would change if they went again. Ajja says he would check the weather later rather than planning the day several days ahead. Ajji says she would carry less and decide the food at home. Neither suggests a new schedule.
+
+Candy can ask whether they want to go again soon, whether the day felt different from the old outings, or whether they would rather leave the memory where it is.
+
+- Ask whether they want to go again soon.  
+  **AJJA:** Not soon because we have to. Some other day if we both feel like it.
+- Ask whether it felt different.  
+  **AJJI:** It did. I was not thinking about the next thing I had to do. I could just be there.
+- Ask whether they would rather leave the memory where it is.  
+  **AJJA:** We have a new memory now. We don't have to keep testing it.
+
+Ajji says she is glad they went, and also glad to be home. Ajja agrees. The house has its familiar sounds again, and the outing can remain a good day without becoming another obligation.
 
 ## C6-14 — A quiet evening with Devika
 **Window:** Early January, optional.  
@@ -423,6 +523,14 @@ Ajja asks whether Candy thinks the old habit should continue. The answer is his 
 The chapter ends without declaring a permanent new family ritual.
 
 ---
+
+## Main-story accessibility additions
+
+- C6-05 and C6-06 are now main-story anchors, making Ajji's and Ajja's distinct memories accessible without optional-scene completion.
+- C6-07 now contains the joint conversation and the actual decision to choose one short outing together.
+- C6-13 is now a main-story anchor with an outcome that does not depend on Candy attending C6-12.
+- The grandparents' outing remains a single chosen event, not a recurring schedule or a test of Candy's attendance.
+- These are screenplay-only changes. Exact runtime scene keys, date windows, attendance gates and resolver priority remain for the later integration pass.
 
 ## Outcome and continuity ledger
 
