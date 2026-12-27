@@ -232,3 +232,11 @@ A fresh comparison against the current plan baseline `c826c4c301bae658492c2b7e5f
 - **Roadmap rule:** current-main freshness and exact-head verification are separate checks. A green old-branch CI run does not clear a branch that is materially behind or conflicts with current code.
 
 **Next Phase 0 actions:** inspect current-main implementations and the exact feature diffs, identify which changes are still needed, then create small fresh-main replacement slices in dependency order. Keep Avi informed in the handoff thread. Phase 0 remains open until the active branch inventory and dependency paths are reconciled; do not start duplicate feature work while this is underway.
+
+
+### Phase 0 implementation reconciliation — 27 Dec 2026
+
+- Opened fresh-main draft PR #258 to port the still-needed inventory identifier validation from stale #208. It rejects blank/non-string item IDs in both effects and requirements, with regression coverage. Exact head: `c8562f0feadeac857a76f747b896bae5a4b16a58`; Verify run #52127658374 is in progress (story/relationship validation running; type-check/build pending). PR #258 is open, draft and currently mergeable.
+- Opened fresh-main draft PR #259 to port transaction ID rollover protection from stale #210. It allocates IDs from the highest retained valid sequence for purchase and income records, preserving uniqueness through the 100-entry ledger window. Exact head: `b8ca4a7e5497982f6210977e8c37fb0c964dcd1e`; no workflow run was returned at the first exact-head lookup, so CI remains unverified. PR #259 is open, draft and currently mergeable.
+- These are replacement ports, not merges or rebases of stale branches. The original #208/#210 remain untouched pending Avi's review and later cleanup decision.
+- Phase 0 remains in progress: the boutique/Mitra and resident-autonomy stacks still need current-main reconciliation. Do not move to Phase 1 until the remaining active feature inventory/dependency audit is complete.
