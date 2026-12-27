@@ -30,6 +30,19 @@ export function createBattleState(seed = 42): BattleState {
   return {player,bots,bullets:[],loot,elapsed:0,zoneRadius:790,zoneX:900,zoneY:600,ammo:12,reserve:48,weapon:'pistol',armour:0,kills:0,seed,ended:false,result:'playing',fireCooldown:0,reloadTimer:0,message:'DROP IN. STAY INSIDE THE SAFE ZONE.',messageTimer:3};
 }
 export function battleAliveCount(state:BattleState):number{return (state.player.alive?1:0)+state.bots.filter(bot=>bot.alive).length;}
+export type BattleRadarContact = { kind:'player'|'opponent'|'loot'; x:number; y:number; lootKind?:BattleLoot['kind'] };
+export type BattleRadar = { contacts:BattleRadarContact[]; zone:{x:number;y:number;radius:number} };
+/** Compact full-arena tactical data; coordinates are normalized to the arena bounds. */
+export function getBattleRadar(state:BattleState):BattleRadar{
+  const point=(x:number,y:number)=>({x:clamp(x/WORLD_W,0,1),y:clamp(y/WORLD_H,0,1)});
+  const contacts:BattleRadarContact[]=[];
+  if(state.player.alive){const p=point(state.player.x,state.player.y);contacts.push({kind:'player',...p});}
+  for(const bot of state.bots){if(!bot.alive)continue;const p=point(bot.x,bot.y);contacts.push({kind:'opponent',...p});}
+  for(const item of state.loot){const p=point(item.x,item.y);contacts.push({kind:'loot',...p,lootKind:item.kind});}
+  const zone=point(state.zoneX,state.zoneY);
+  return {contacts,zone:{...zone,radius:state.zoneRadius/Math.max(WORLD_W,WORLD_H)}};
+}
+
 export function reloadBattleWeapon(state:BattleState):BattleState{
   if(state.ended||state.reloadTimer>0||state.reserve<=0)return state;
   const capacity=state.weapon==='rifle'?30:12, needed=capacity-state.ammo;
