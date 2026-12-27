@@ -1,3 +1,12 @@
+## Current handoff override — 27 December 2026 (C2-13 one-shot resolver coverage merged)
+
+- **PR:** #216 merged to main as `a41668c13d92e13af59e63d070c5a6237d533840`.
+- **Audit gap:** the six C2-13 callback completion flags were covered in callback-level tests, but the integrated character-event resolver did not explicitly prove they stay closed on revisits.
+- **Coverage added:** Meera, Tara, Rohan, Kabir, Deepa and Devika are each tested at their authored day/location/period after their own completion flag; the resolver must return no event.
+- **Scope:** test-only addition to `tests/chapter-two-callbacks.test.mjs` plus handoff documentation. No runtime or dialogue changes.
+- **Verification:** exact-head CI run #52085205543 passed on `bc90e3f6f3716392345daac3d76744cace794605`; merged. No manual playthrough or Android-device test claimed.
+- **Next:** continue Chapter Two narrative route, knowledge-boundary and pacing review. UI redesign is a separate Mira-owned workstream; Avi remains story-only.
+
 ## Current handoff override — 27 December 2026 (story department split and family continuity audit)
 
 - **Main baseline for this story branch:** `a994b1934ddb00215f08665b550e4759fbc64263`.
