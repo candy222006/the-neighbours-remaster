@@ -1358,3 +1358,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Files:** `src/story/arcs/shared-space.ts`, `tests/chapter-two-shared-space.test.mjs`, this handoff.
 - **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
 - **Next:** continue the Chapter Two route-priority and knowledge-boundary audit.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two callback priority regression, rebased)
+
+- **Branch:** `story/chapter-two-callback-priority-test-rebased`, based on current main `3b28c3841b40046c9e980817b894c7065a933152`; clean replacement for stale PR #197 after the shared-space close guard merge.
+- **Audit:** C2-13 callbacks resolve after personal arcs. Kabir's Saturday-evening show-and-tell intentionally takes priority at the same Shetty-home slot; after its completion flag is applied, the callback becomes the next event on the same period's re-render. Added an integrated-resolver test for this sequence.
+- **Files:** `tests/chapter-two-callbacks.test.mjs`, this handoff. No runtime or dialogue change.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
