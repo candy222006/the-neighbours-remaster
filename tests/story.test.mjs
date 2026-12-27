@@ -1163,9 +1163,21 @@ test('economy purchases validate funds, update inventory and preserve a transact
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
   const interactionUrl = 'data:text/javascript;base64,' + Buffer.from(interactionJavascript).toString('base64');
+  const marketSource = await readFile(new URL('../src/world/market.ts', import.meta.url), 'utf8');
+  const pharmacySource = await readFile(new URL('../src/world/pharmacy.ts', import.meta.url), 'utf8');
+  const marketJavascript = ts.transpileModule(marketSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const pharmacyJavascript = ts.transpileModule(pharmacySource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const marketUrl = 'data:text/javascript;base64,' + Buffer.from(marketJavascript).toString('base64');
+  const pharmacyUrl = 'data:text/javascript;base64,' + Buffer.from(pharmacyJavascript).toString('base64');
   const linkedSource = source
     .replace("import type { EconomyState, StoreItem } from './types';", '')
-    .replace("from '../world/interactions'", "from '" + interactionUrl + "'");
+    .replace("from '../world/interactions'", "from '" + interactionUrl + "'")
+    .replace("from '../world/market'", "from '" + marketUrl + "'")
+    .replace("from '../world/pharmacy'", "from '" + pharmacyUrl + "'");
   const javascript = ts.transpileModule(linkedSource, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
@@ -1473,7 +1485,13 @@ test('Ananya Chapter One outcomes are provisional, saved and gated by trust and 
 
 test('weekly NPC schedules use known places, non-overlapping time slots and believable activities', async () => {
   const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
+  const placesSource = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  const placesJavascript = ts.transpileModule(placesSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const placesUrl = 'data:text/javascript;base64,' + Buffer.from(placesJavascript).toString('base64');
+  const linkedSource = source.replace("from './places'", "from '" + placesUrl + "'");
+  const javascript = ts.transpileModule(linkedSource, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
   const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
