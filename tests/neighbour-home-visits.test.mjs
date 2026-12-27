@@ -393,3 +393,16 @@ test('resident-dependent actions are rejected before recording a household inter
   assert.match(main, /neighbourHomeActionRequiresResident, type NeighbourHomeVisit/);
   assert.match(main, /Nobody is around to answer or talk just now/);
 });
+
+
+test('every authored family-play hotspot explains the resident participation it requires', () => {
+  const playHotspots = neighbours.NEIGHBOUR_HOMES.flatMap(home => home.rooms.flatMap(room => room.hotspots
+    .filter(hotspot => hotspot.actions.includes('play'))
+    .map(hotspot => ({ home, room, hotspot }))));
+  assert.ok(playHotspots.length > 0, 'at least one family-play hotspot should be authored');
+  for (const { home, room, hotspot } of playHotspots) {
+    const response = hotspot.actionResponses?.play;
+    assert.ok(response, home.id + '/' + room.id + '/' + hotspot.id + ' must explain the family-play interaction');
+    assert.match(response, /children|Kabir|family|together/i, home.id + '/' + room.id + '/' + hotspot.id + ' must make resident participation clear');
+  }
+});
