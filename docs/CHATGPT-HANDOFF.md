@@ -1358,3 +1358,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Files:** `src/story/arcs/shared-space.ts`, `tests/chapter-two-shared-space.test.mjs`, this handoff.
 - **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
 - **Next:** continue the Chapter Two route-priority and knowledge-boundary audit.
+
+
+## Current handoff override — 27 December 2026 (Tuesday evening family rhythm, final rebase)
+
+- **Branch:** `story/tuesday-evening-family-rhythm-final`, based on current main `3b28c3841b40046c9e980817b894c7065a933152`; clean replacement for superseded PRs #190 and #196.
+- **Addition:** after either Tuesday afternoon homecoming route, Candy can help Ajji set the table, sit with Ajja on the veranda, or take private time upstairs. All routes converge on Wednesday morning; quiet time carries no relationship penalty or hidden gate.
+- **Files:** `src/story/chapter-1.ts`, `src/story/types.ts`, `src/style.css`, `tests/chapter-one-tuesday-evening.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, this handoff.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** continue the Chapter Two route-priority and knowledge-boundary audit.
