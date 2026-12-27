@@ -1253,3 +1253,8 @@ The chapter closes on the family's ordinary closeness, not a promise that every 
 - No new locations, recurring NPCs, feature systems or minigames are required.
 - The screenplay is a first-pass draft. Do not add runtime flags, event windows, relationship effects or save-data fields until the full campaign has been drafted and the consolidated continuity pass begins.
 - Chapter Five should carry forward only the outcomes that were actually established: Meera's workload decision, Ananya's client boundary, Devika's professional limit and the residents' continuing shared-space discussions. Do not force a family visit callback into every later chapter.
+
+
+## Chapter boundary note — transition to Chapter Five
+
+Chapter Four closes on Sunday 27 September 2026. **Monday 28–Wednesday 30 September** remain ordinary free-roam days, not an omitted chapter or an assumed event. Chapter Five's campaign window begins Thursday 1 October; its first designated main-story anchor is Saturday 3 October. The opening two days remain available for the player's own routine and are not counted as authored story time.
