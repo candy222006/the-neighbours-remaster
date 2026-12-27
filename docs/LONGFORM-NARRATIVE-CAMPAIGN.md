@@ -1,5 +1,17 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
+## Campaign-wide writing directive — 27 December 2026
+
+The user's current minimum is **at least eight hours of main-story playtime on a normal complete playthrough**, excluding free-roam, exploration, shopping, everyday activities, travel/idle time and other non-story play. This is a campaign-wide floor, not an eight-hour requirement for Chapter Two alone. The earlier Chapter Two 5–6-hour target remains a separate chapter-level planning target unless a later campaign-wide route model shows that it must be revised; neither target is achieved or measured yet.
+
+The production order has changed. **Write the complete campaign first, then perform the large continuity, pacing, route-accessibility and dialogue-polish passes.** Do not keep reopening earlier scenes for small refinements while later chapters remain unwritten. Fix an issue immediately only when it threatens canon, creates a structural contradiction, or makes new writing impossible. Otherwise record it for the later consolidation pass.
+
+The first new screenplay draft is `docs/CHAPTER-3-SCRIPT.md`. It advances the campaign from the end of Chapter Two, uses established cast and locations, and deliberately leaves exact schedule windows, flags, resolver priority and implementation details for the later integration pass. It is a first-pass draft, not approved canon or runtime content.
+
+For the eight-hour acceptance target, eventual measurement must use a reachable normal complete route through the central campaign, not all-branch word totals or a completionist maximum. Major character arcs and the central through-line must be available in one playthrough; optional scenes may enrich the experience but cannot be the only way to reach the minimum. Estimate with route-level authored content and a transparent reading/interaction model, then validate with a timed story-only playthrough when the finished Android build is ready. Do not claim the target met from word counts alone.
+
+---
+
 **Status:** Production proposal; Chapter Two inclusion and 5–6-hour story-only target approved by the user on 27 December 2026; individual proposed scenes remain subject to canon/continuity review.  
 **Branch:** `story/longform-campaign-architecture`  
 **Purpose:** Establish a coherent, character-led campaign beyond Chapter One without turning the game into an endless checklist or inflating playtime with repeated dialogue.  
