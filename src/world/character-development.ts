@@ -245,14 +245,10 @@ const ACTIVITY_REWARDS: Record<string, ActivityReward[]> = {
   'freshen-up': [{ skill: 'self-care', xp: 5, needs: { hygiene: 35, stress: -2 } }],
   'sort-project-files': [{ skill: 'organisation', xp: 8 }, { skill: 'time-management', xp: 4 }, { skill: 'digital-literacy', xp: 4 }],
   'neighbourhood-map-notes': [{ skill: 'writing', xp: 8 }, { skill: 'observation', xp: 4 }, { skill: 'organisation', xp: 2 }],
-  'photography-reference': [{ skill: 'photography', xp: 10 }, { skill: 'observation', xp: 4 }]
-
+  'photography-reference': [{ skill: 'photography', xp: 10 }, { skill: 'observation', xp: 4 }],
   'home-rest': [{ skill: 'self-care', xp: 6, needs: { energy: 22, sleep: 18, stress: -12 } }],
   'home-listen': [{ skill: 'self-care', xp: 2, needs: { fun: 12, stress: -6 } }],
-  'home-sit': [{ skill: 'self-care', xp: 2, needs: { stress: -8, energy: 3 } }],
-  'sort-project-files': [{ skill: 'organisation', xp: 8 }, { skill: 'time-management', xp: 4 }, { skill: 'digital-literacy', xp: 4 }],
-  'neighbourhood-map-notes': [{ skill: 'writing', xp: 8 }, { skill: 'observation', xp: 4 }, { skill: 'organisation', xp: 2 }],
-  'photography-reference': [{ skill: 'photography', xp: 10 }, { skill: 'observation', xp: 4 }]
+  'home-sit': [{ skill: 'self-care', xp: 2, needs: { stress: -8, energy: 3 } }]
 };
 
 export function completeCharacterActivity(
