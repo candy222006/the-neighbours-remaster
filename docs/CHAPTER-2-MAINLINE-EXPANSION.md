@@ -1760,6 +1760,18 @@ She says that is one possible priority, but if the bench becomes uncomfortable o
 - **The option of leaving the area unchanged.** She says a design proposal should include the possibility that no new object is needed.
 
 She takes the sleeve with her. The next sketch will not be more decorative; it will be more honest about the way people move.
+
+Ananya says she is beginning to think of the shaded edge as a kind of "soft space": not a path that must remain empty, and not a seat that belongs to one person. It is somewhere people can pause without being asked to move along.
+
+**ANANYA:** "I don't want to draw a boundary around it. The moment we do that, it stops being flexible."
+
+She says the bench still matters. A person who wants to sit should not have to stand in the shade because the seat is too exposed. But the bench should not claim every useful patch of ground around it.
+
+I ask whether she can show that in the drawing.
+
+She says she can leave the edge open and label it as an area to observe rather than a fixed function. The drawing will be less precise, but the real space is not a diagram.
+
+She folds the paper and says she will try not to make the next version look more certain than it is.
 ---
 
 ## C2-30 — The way home with full hands
@@ -1841,6 +1853,18 @@ She says they cannot know every reason, and should not invent one. But if the sa
 - **Leave it alone unless someone raises a concern.** She says that can be respectful, but residents should still pay attention to obvious access problems.
 
 The conversation does not ask Candy to interview anyone. It gives the residents a reason to keep the route under consideration without turning strangers into evidence.
+
+Deepa says that people carrying things often need a moment to stop, but they may not want to sit. A person may simply shift a bag, adjust an umbrella or wait for someone to catch up.
+
+**DEEPA:** "If the only place to pause is the bench, then the bench is doing too many jobs."
+
+She says the residents should not add another seat just because someone pauses. The first question is whether the layout leaves enough room for a brief stop without blocking movement.
+
+I ask whether that is something she can tell by watching the square.
+
+She says she can notice where people adjust their route, but she should not guess why. If someone chooses to explain, she can listen. Otherwise the residents can describe the physical space without assigning private reasons to the person using it.
+
+She returns to the market street with her bag. The scene leaves one clear observation: the route should support people who are moving and people who need a brief pause, without forcing one use to become the other.
 ---
 
 ## C2-31 — The thing a sign cannot do
@@ -1931,6 +1955,18 @@ I ask whether the reader might misunderstand the page simply because they are un
 She says the design should not depend on knowing the people who wrote it. A noticeboard is often read by someone who has no idea who is involved.
 
 The test will not make the reader responsible for the final wording. Isha will compare what they understood with what the residents intended to say, then revise the page herself.
+
+Isha says she has learned to separate a reader's confusion from a reader's preference. Someone may dislike the colours and still understand the notice perfectly. Someone else may love the layout and misunderstand what is being asked.
+
+**ISHA:** "I need to know which problem I'm solving before I change anything."
+
+She explains that if a reader believes the bench has been permanently moved, the hierarchy has failed. If the reader cannot find the date, the information is too hidden. If the reader asks who is responsible for repairs, the wording may have created an expectation that was never agreed.
+
+I ask whether she would change the design after only one reader test.
+
+She says she would treat one response as a clue, not a verdict. If the misunderstanding is serious, she would check the wording again. She does not need a large survey to notice that a sentence is ambiguous.
+
+She keeps the draft open and marks the line that needs to be tested. The design work remains hers; the residents still own the decision.
 ---
 
 ## C2-32 — The hour when nobody stops
@@ -2021,6 +2057,20 @@ He says no. That would turn one possible use into a rule. A quiet hour is not a 
 **AJJA:** "The place should be able to hold both."
 
 He asks whether I want to sit for a minute. I can, or I can head home. Neither choice becomes a statement about how social Candy is. The square is allowed to offer a pause without asking for anything in return.
+
+Ajja says that he likes the square most when he can choose whether to stop. He does not want the bench removed, but he also does not want the place to become a social obligation.
+
+**AJJA:** "Sometimes I want to sit and talk. Sometimes I want to sit and look at the road. Sometimes I don't want to stop at all."
+
+He says a shared place should not make any of those choices feel rude. Familiarity can make people more comfortable, but it can also create expectations. Someone may assume that if they see a neighbour, they should stop and talk. That is not always what the other person wants.
+
+I ask whether he thinks the residents should put a sign asking people to respect one another's space.
+
+He laughs softly. "That would be a very long sign."
+
+He says the layout can help by leaving enough room for people to pass and pause without needing to negotiate every interaction. The rest belongs to ordinary courtesy.
+
+He asks whether I want to sit for a minute. If I do, he sits beside me. If I do not, he turns home. The choice is not treated as a measure of our relationship.
 ---
 
 
