@@ -177,4 +177,8 @@ test('service expenses reject malformed inventory identifiers atomically', () =>
     assert.equal(result.reason, 'invalid-inventory');
     assert.equal(result.state, initial);
   }
+  const nullAddition = economy.recordExpense(initial, 25, 'Malformed inventory expense', null);
+  assert.equal(nullAddition.ok, false);
+  assert.equal(nullAddition.reason, 'invalid-inventory');
+  assert.equal(nullAddition.state, initial);
 });
