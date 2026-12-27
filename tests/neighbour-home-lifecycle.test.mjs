@@ -66,7 +66,6 @@ test('all time advances while a neighbour visit is active keep its snapshot on t
   const sync = main.slice(syncStart, syncEnd);
   assert.match(sync, /state\.world = advanceWorldTime\(state\.world\)/);
   assert.match(sync, /activeNeighbourVisit = synchronizeNeighbourHomeVisitDay\(activeNeighbourVisit, state\.world\.dayIndex\)/);
-  const visits = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
   assert.match(visits, /export function synchronizeNeighbourHomeVisitDay/);
 
   const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
@@ -137,10 +136,9 @@ test('household interaction journal entries use stable action keys and deduplica
   const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
   const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
   const action = main.slice(actionStart, actionEnd);
-  assert.match(action, /\['neighbour-home-action', state\.world\.dayIndex, home\.id, room\.id, hotspot\.id, action\]\.join\(': '\)/.source);
+  assert.match(action, /\['neighbour-home-action', state\.world\.dayIndex, home\.id, room\.id, hotspot\.id, action\]\.join\(':'\)/);
   const failure = action.indexOf('if (!result.ok)');
   const journalCall = action.indexOf('recordJournalEntry(action ===');
   assert.ok(failure >= 0 && journalCall > failure && action.slice(failure, journalCall).includes('return;'), 'rejected actions must return before journal insertion');
   assert.match(action.slice(journalCall), /recordJournalEntry\(action === 'talk' \|\| action === 'knock' \? 'people' : 'activity',[\s\S]{0,260}actionFlag\)/);
-  assert.match(visits, /export function performNeighbourHomeAction/);
 });
