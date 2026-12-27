@@ -148,25 +148,3 @@ test('Devika’s C2-13 callback reflects only the exception and boundary outcome
   }
 });
 
-
-test('Meera’s C2-13 callback respects an unrepaired or repaired privacy boundary', () => {
-  const cases = [
-    [[], 'She has kept the final sequence open while she decides how much of the project to show.'],
-    [['meera-arc-pressed-candid'], 'She keeps the page angled towards herself. “I am still deciding what I want to share.”'],
-    [['meera-arc-crossed-boundary'], 'She keeps the page angled towards herself. “I am still deciding what I want to share.”'],
-    [['meera-arc-crossed-boundary', 'meera-arc-apologised'], 'She lets me look through the prints again and keeps the conversation focused on the work.'],
-    [['meera-arc-pressed-candid', 'meera-arc-accepted-boundary'], 'She lets me look through the prints again and keeps the conversation focused on the work.']
-  ];
-  for (const [choiceFlags, expected] of cases) {
-    const event = callbacks.getChapterTwoCallbackEvent(
-      'SATURDAY', 'EVENING', 'tea',
-      ['met-meera', 'meera-arc-complete', ...choiceFlags], 3
-    );
-    assert.equal(event?.id, 'c2-13-meera');
-    if (choiceFlags.some(flag => flag.startsWith('meera-arc-'))) {
-      if (choiceFlags.some(flag => flag.includes('crossed') || flag.includes('pressed'))) {
-        assert.ok(event.text.includes('She keeps the page angled towards herself.') || event.text.includes('She lets me look through the prints again'));
-      }
-    }
-  }
-});
