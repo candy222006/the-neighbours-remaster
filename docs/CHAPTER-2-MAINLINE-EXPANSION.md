@@ -1349,114 +1349,32 @@ The observation ends without a decision. The residents have a clearer question t
 **Provisional window:** Sunday 28 June, afternoon.  
 **Location:** Town square or an established resident's home, depending on actual availability.  
 **Cast:** Variable; Ananya, Devika or Kiran may carry the scene independently.  
-**Mainline role:** Convert observations into one limited revision without turning the trial into a permanent programme.
+**Mainline role:** Convert the observations into one limited next step without turning the trial into a permanent programme.
 
-The resident present has the notes from the trial. They are not a long list. One describes the path near the occupied bench. Another records that the notice was easy to see from the entrance but harder to read from the green-path side. A third says the open patch remained useful after the afternoon became busy.
+The resident present has the notes from the trial. They are short. One describes the route near the occupied bench. Another records that the notice was easy to see from the entrance but harder to read from the green-path side. A third says the open patch remained useful after the afternoon became busy.
 
-If Ananya is present, she says the bench can move a little without changing the whole layout. If Devika is present, she says the notice can be updated to describe the next version as another temporary adjustment. If Kiran is present, he repeats that the surface concern remains separate and should go through the proper inspection route. No absent resident is credited with a decision.
+If Ananya is present, she says the bench can move a little without changing the whole layout. If Devika is present, she says the notice can be updated to describe the next version as another temporary adjustment. If Kiran is present, he repeats that the surface concern remains separate and needs the proper inspection route. No absent resident is credited with a decision.
 
-**RESIDENT:** "We have three observations. We don't need to turn them into twelve new rules."
+**RESIDENT:** We have three observations. We don't need to turn them into twelve new rules.
 
 I ask what should change first.
 
 **CHOICE**
 
-- **Move the bench slightly and observe the route again.**  
-  The resident agrees that this is reversible. The change is small enough to compare with the previous position.
+- **Move the bench slightly and observe the route again.** The resident agrees that this is reversible. The change is small enough to compare with the previous position.
+- **Keep the bench where it is and improve the notice from the green-path side.** The resident says that may solve an information problem without changing the physical arrangement. The two questions should not be confused.
+- **Leave the open patch untouched and record that as an intentional choice.** The resident agrees. Not adding furniture is not the same as forgetting the space.
+- **Make no further change until the residents have more observations.** The resident accepts the caution. The trial has already shown that the arrangement can be reviewed without a rushed final decision.
 
-- **Keep the bench where it is and improve the notice from the green-path side.**  
-  The resident says that may solve an information problem without changing the physical arrangement. The two questions should not be confused.
+The resident writes down the chosen next step in plain language. It is a note of what the residents intend to try, not a permanent instruction. If Candy chooses not to contribute, the resident still records the observations and continues the discussion with whoever is available.
 
-- **Leave the open patch untouched and record that as an intentional choice.**  
-  The resident agrees. Not adding furniture is not the same as forgetting the space.
+If Ananya is present, she offers to redraw the layout only if the residents need a clearer comparison. She does not want a new drawing to delay a small adjustment that is already clear enough to test. If Devika is present, she checks that the notice will describe the change without creating a new duty. If Kiran is present, he confirms that the surface concern has not been assessed by the layout trial.
 
-- **Make no further change until the residents have more observations.**  
-  The resident accepts the caution. The trial has already shown that the current arrangement can be reviewed without a rushed final decision.
-
-The resident writes down the chosen next step, if one is made, in plain language. It is a note of what the residents intend to try, not a permanent instruction. If Candy chooses not to contribute, the resident still records the observations and continues the discussion with whoever is available.
+The resident asks whether I think the next step should be physical or informational. I can repeat my choice, say that the residents should decide, or leave the question open. No new decision is created by the second answer.
 
 The scene ends with one limited change or an explicit decision to wait. The residents do not attempt to solve drainage, create a rota or appoint a permanent organiser.
 
 
-If Ananya is present, she asks whether the residents want her to redraw the layout before they make a small adjustment. She says she can do that, but she does not want the drawing to delay a change that is already clear enough to test.
-
-If Devika is present, she asks whether the notice needs to change before the bench moves. If the residents choose to keep the current position, the notice can remain as it is. If they change it, the wording should say what changed and when.
-
-If Kiran is present, he confirms that the surface concern has not been assessed by the trial. He does not allow the group to treat the layout observation as a safety inspection.
-
-The resident asks whether Candy thinks the next change should be physical or informational.
-
-**CHOICE — Where should the next effort go?**
-
-- **Adjust the bench position.**  
-  Ananya, if present, marks a small alternative. The residents agree to observe it without calling it final.
-- **Improve the notice from the green-path approach.**  
-  The wording remains the same; the page is repositioned so someone approaching from the other side can read it more easily.
-- **Leave the open patch unchanged.**  
-  The residents record that the space is intentionally left available. No object is added just to make the area look finished.
-- **Wait and gather one more ordinary observation.**  
-  The resident agrees that waiting is a decision too. The current arrangement remains temporary, and nobody is assigned to watch it.
-
-After the choice, the residents state the limit of what they have decided. They have not agreed to a permanent rota, a shared fund, a maintenance contract or a recurring event. Any future decision about those matters would need its own conversation.
-
-The choice changes the next trial note, not the residents' entire routine. The square is ready to be used again.
-
-
-If Candy asks whether the residents have finally agreed, the person present says they have agreed on the next step, not on every preference.
-
-**RESIDENT:** "That's enough for now. We don't need one opinion."
-
-They explain the chosen adjustment in plain language. If the bench is moved, the notice will show the new temporary position and the date. If the notice is changed instead, the bench remains where it is and the page becomes easier to read from the green-path side. If the residents decide to wait, the current arrangement remains temporary and no one is assigned to monitor it.
-
-I ask whether that means the discussion will start again later.
-
-The resident says it may, if something changes or someone notices a new difficulty. That does not mean the residents have failed to decide. A shared space changes because people and seasons change.
-
-**CHOICE — What should the residents do if the same concern returns?**
-
-- **Review the observation before changing the layout again.** They agree; repetition matters, but it should be described accurately.
-- **Ask whether the problem has a different cause this time.** They say the same symptom can arise from different conditions.
-- **Keep the change reversible.** They agree that is the most important safeguard for this small trial.
-- **Leave the arrangement alone unless there is a clear reason to change it.** They say stability matters too; flexibility should not become constant movement.
-
-The chosen next step is recorded as a temporary action. The residents have not created a permanent programme, and Candy has not become responsible for reminding them when to review it.
-
-The resident says that changing the notice instead of the bench may be the more useful decision if the main problem is that people do not understand what is being tested.
-
-**RESIDENT:** "We should not move furniture to solve a sentence."
-
-If the chosen action is physical, Ananya's drawing is updated to show the new position and the trade-off it addresses. If the action is informational, Isha's notice is updated without changing the bench. If the residents choose to wait, the current arrangement remains temporary and no one is assigned to observe it.
-
-Devika, if present, says that any revised wording should describe what has actually changed. Kiran, if present, says the surface concern still needs its own proper report. No one claims the technical question has been resolved.
-
-I ask whether the residents will be disappointed if the next version is only a small improvement.
-
-**RESIDENT:** "A small improvement that people understand is better than a big change nobody can explain."
-
-The decision is written as a next step, not a permanent rule. The residents can return to their own routines.
-
-The resident says that the next change should be described in a way that someone who missed the discussion can understand. If the bench moves, the notice should show the new position. If only the wording changes, the notice should say the layout itself has not changed.
-
-**RESIDENT:** "People shouldn't have to guess whether the picture is current."
-
-I ask whether the residents should keep old versions of the notice.
-
-The resident says they can keep a copy for their own reference, but the public board should show the current version. Leaving several old pages pinned up would make the trial harder to understand.
-
-If Isha is present, she agrees and says the old layout can remain in her working file without remaining on the noticeboard. If Devika is present, she says the update should not create a new responsibility for one resident to check the board every day.
-
-The decision is modest: one current page, one clear description of the temporary arrangement, and no promise that the same person will maintain it indefinitely.
-
-The resident says the current notice should not make the next arrangement sound more settled than it is. If the residents move the bench, the page should say the new position is being tested. If they keep it where it is, the page should say the trial continues.
-
-**RESIDENT:** "The words should follow the place, not get ahead of it."
-
-If Isha is present, she says that is a useful rule for the design too. The drawing should show the current arrangement and carry a clear date. If Devika is present, she agrees that the notice must not imply a permanent duty or final agreement.
-
-The resident says there is no need for a history of every version on the public board. One current notice is easier to understand. Older drafts can remain with the people who are working on them.
-
-The update will be small and factual. It will not turn the noticeboard into an archive or create a new administrator.
----
 
 ## C2-40 — A place that stays open
 
