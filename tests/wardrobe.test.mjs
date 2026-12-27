@@ -72,3 +72,14 @@ test('wardrobe preview remains first-person and does not add a player avatar', a
   assert.match(main, /performHomeAction\(action\.id, selected, button\)/);
   assert.doesNotMatch(main, /wardrobe-avatar|third-person-player/);
 });
+
+
+test('wardrobe modal receives focus, restores its trigger and closes before the room explorer on Escape', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.ok(main.includes('lastWardrobeTrigger = document.activeElement instanceof HTMLElement'));
+  assert.ok(main.includes("$('#wardrobe-modal button[data-close]').focus()"));
+  assert.ok(main.includes('function restoreWardrobeTrigger(): void'));
+  assert.ok(main.includes("Array.from(document.querySelectorAll<HTMLElement>('.modal:not([hidden])')).at(-1)"));
+  assert.ok(main.includes("button.dataset.close === 'wardrobe-modal') restoreWardrobeTrigger()"));
+  assert.ok(main.includes("modal.id === 'wardrobe-modal') restoreWardrobeTrigger()"));
+});
