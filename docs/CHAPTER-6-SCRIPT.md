@@ -714,3 +714,8 @@ The chapter ends without declaring a permanent new family ritual. The next chapt
 - Do not force a large family gathering or a new year-end event.
 - The chapter is a first-pass screenplay. Defer full schedule, route, flag, voice and continuity integration until the campaign draft is complete.
 - Chapter Seven should move from seasonal memory into long-term routine and the question of what Candy chooses to continue.
+
+
+## Chapter boundary note — transition to Chapter Seven
+
+Chapter Six closes on Sunday 31 January 2027. Chapter Seven begins Monday 1 February, the following day. This is a continuous chapter handoff; no time skip or unrecorded farewell is implied.
