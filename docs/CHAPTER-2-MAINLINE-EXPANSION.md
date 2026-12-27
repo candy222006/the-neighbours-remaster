@@ -902,6 +902,26 @@ He remembers that when I was younger, the visits were short. He used to point ou
 
 **AJJA:** You don't have to make a visit out of every evening.
 
+Before she sits, Ajji carries a tray through the doorway. The seat is out of the way now, but Ajja has shifted it just enough that he can sit without blocking the passage. Ajji checks the space as she walks past and gives a small nod. The compromise is not perfect, but it works for both of them tonight.
+
+Ajja asks whether the house feels different now that I am staying longer.
+
+I say I am still getting used to the ordinary parts of it. When I visited as a child, there was always a plan: a meal, a place to go, someone to see. Now there are hours in between.
+
+**AJJA:** That's the part you didn't get to see before.
+
+He says the house has its own routines, but I do not have to adopt all of them. I can join him for a walk, stay in my room, or sit on the veranda without needing a reason. He does not want the longer stay to become a schedule of things I am expected to do.
+
+I ask whether he had imagined I would spend more time with him.
+
+**AJJA:** I hoped we would. I didn't imagine we had to fill every hour.
+
+Ajji hears him from the doorway.
+
+**AJJI:** Good. Because I am not cooking for a tour group every day.
+
+Ajja laughs. I do too. She leaves the tray and returns inside.
+
 The radio continues at a low volume. Ajji finishes her work and sits for a few minutes. The three of us share the veranda without needing to keep a conversation going.
 
 The small seat has not been permanently assigned to one place. Nobody has been given a new task. The evening ends with the ordinary comfort of a family that can disagree, adjust and leave one thing undecided.
