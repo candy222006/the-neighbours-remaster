@@ -1002,6 +1002,186 @@ We leave the square as it is. There is no dramatic final image and no promise th
 ---
 
 
+
+## C2-33 — The quiet objection
+
+**Provisional window:** Friday 19 June, evening.  
+**Location:** Grandparents' veranda or another established place where the resident is actually available.  
+**Cast:** Devika and Kiran, if both are scheduled; otherwise use one self-contained version.  
+**Mainline role:** Introduce a substantive disagreement about the practical limits of the proposal, without making either character unreasonable.
+
+Kiran has a small note beside his phone. Devika is reading a draft sentence, then looking back at the note.
+
+**KIRAN:** "I don't think the route is as wide as the drawing says."
+
+**DEVIKA:** "The drawing says it is a proposal. It doesn't claim the measurement has been checked."
+
+**KIRAN:** "I know. I'm saying people may read it as if the space has already been checked."
+
+He explains that the route looks wide when the bench is empty and the path is dry. When someone sits at the end of the bench, the usable space changes. If a person approaches from the opposite side, they may need to adjust their direction. He is not claiming that the layout is unsafe. He is saying that a drawing cannot establish the practical clearance.
+
+Devika puts the page down.
+
+**DEVIKA:** "Then the notice should not describe it as a clear route until the trial has actually shown that."
+
+Kiran nods, but he does not want the residents to abandon the idea of a temporary layout because one measurement is uncertain.
+
+**KIRAN:** "We can mark what we're trying. We just shouldn't write the result before we've seen it."
+
+I ask whether the residents should postpone the trial.
+
+**DEVIKA:** "That depends on what they are trying to learn. If the trial is a way to observe a reversible arrangement, it can proceed with clear limits. If they are treating it as proof that the layout is safe and final, it should not."
+
+Kiran says that any actual maintenance or safety concern still needs the proper inspection. The trial is about use and arrangement, not a substitute for technical assessment.
+
+**CHOICE**
+
+- **Say the notice should call it an observation period, not a successful layout.**  
+  Devika agrees. The language can state what is being tested and avoid announcing a result before the residents have seen it.
+
+- **Say the bench should remain movable during the trial.**  
+  Kiran agrees that reversibility is useful, provided no one moves it into a route that blocks access. The residents should not improvise a change without checking the path.
+
+- **Ask whether the trial can answer every safety question.**  
+  Kiran says no. It can reveal how people move around the space. It cannot establish what lies beneath the paving or replace a professional inspection.
+
+- **Say you are not qualified to judge the measurements.**  
+  Kiran replies that you are not being asked to. "You can tell us where you had to change direction. The technical check belongs to the person doing the inspection."
+
+Devika marks one sentence for revision. Kiran puts the note away. They have not reached a single preferred layout, but they agree on a limit: the residents must not describe an observation as a technical approval.
+
+---
+
+## C2-34 — A sketch with two honest limits
+
+**Provisional window:** Saturday 20 June, morning.  
+**Location:** Ananya's home, then the square entrance if time and schedule allow.  
+**Cast:** Ananya; family members appear only if naturally present.  
+**Mainline role:** Let Ananya present two viable options with visible trade-offs, rather than a perfect design.
+
+Ananya has two sheets on the table. Neither is marked as the final version. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.
+
+**ANANYA:** "I could make either one look convincing if I only showed you the drawing."
+
+She places them side by side.
+
+**ANANYA:** "This one is better for shade. This one is better for the route. Neither is better for every person."
+
+She explains that she has been trying to find a position that does not make one use feel like an inconvenience to another. She has stopped looking for a perfect arrangement because the square is not a room with one fixed purpose. People pass through, wait, sit, talk and leave. A design can support those things, but it cannot decide how long someone should stay.
+
+I ask whether she wants the residents to choose between the two.
+
+**ANANYA:** "I want them to see what each choice changes. If we ask for a vote before we understand the trade-off, the drawing becomes a popularity contest."
+
+She has written two questions beneath the sketches:
+- Can someone pass comfortably while the bench is occupied?
+- Is there still a useful place to pause when the shade moves?
+
+She wants the trial to answer those questions through ordinary use. No one needs to stage a demonstration.
+
+**CHOICE**
+
+- **Prefer the option that gives the walking route more room.**  
+  Ananya says that is a defensible priority, but she wants the residents to observe whether the seat remains useful. The option stays in the trial.
+
+- **Prefer the option that keeps the bench in the shade.**  
+  She says shade is a real benefit, not a decorative extra. The question is whether the approach can remain clear.
+
+- **Say both options should be tried at different times.**  
+  Ananya likes this best as a test, though she warns that the residents should not move the bench repeatedly without recording what changed.
+
+- **Say neither drawing answers the question yet.**  
+  She agrees. "Then the next version should be a record of what we learn, not a more polished guess."
+
+She folds both sheets and puts them in a clear sleeve. The drawings are useful because they show the choices honestly. They are not a promise that one layout will work for everyone.
+
+---
+
+## C2-35 — The wording before the trial
+
+**Provisional window:** Monday 22 June, evening.  
+**Location:** Devika's home.  
+**Cast:** Devika; Isha joins only if her schedule supports it and she has already been introduced.  
+**Mainline role:** Bring the communication and responsibility threads together without creating a binding agreement or new administrator.
+
+Devika has placed the revised notice beside the short agreement draft. They are separate pages.
+
+**DEVIKA:** "I want to keep them separate. The notice tells people what is happening. The agreement records what the residents actually decide. If we combine them, the notice starts looking more official than the trial is."
+
+She points to the first sentence. It says the bench and walking route will be observed during a temporary trial. The next sentence says that residents may share practical concerns through the existing channel. The last line says that no permanent duty or maintenance responsibility is created by the trial.
+
+If Isha is present, she reads the notice from a distance and says the last line is easy to miss. She suggests moving it higher rather than shrinking the other text. Devika agrees that the boundary should not be hidden in small print.
+
+If Isha is absent, Devika reads the page aloud and notices the same problem herself. She moves the sentence into the main text and leaves the layout for later review.
+
+**DEVIKA:** "A disclaimer at the bottom can become a polite way of hoping nobody notices it."
+
+I ask whether the residents need to sign anything before the trial.
+
+**DEVIKA:** "Not for moving a temporary bench and observing how people use the space. If they later agree to an expense or a maintenance arrangement, that is a separate decision and needs clear terms."
+
+She does not want a casual experiment to acquire the appearance of a contract. She also does not want the word *voluntary* used to disguise an expectation that people will feel unable to refuse.
+
+**CHOICE**
+
+- **Keep the notice and the agreement separate.**  
+  Devika says that is the clearest approach. A notice can explain the trial without pretending to settle future responsibilities.
+
+- **Put the responsibility boundary near the top.**  
+  She agrees. The most important limit should be visible before someone assumes they have been assigned a task.
+
+- **Remove any reference to future contributions.**  
+  Devika agrees that the trial notice does not need to discuss money. If residents later consider a shared cost, they can discuss it openly at that time.
+
+- **Ask whether a short notice can really prevent misunderstanding.**  
+  She says it cannot prevent every misunderstanding. It can avoid creating one through careless wording, and it can make it easier for someone to ask a question.
+
+The pages remain separate. Devika has not signed anything on behalf of the residents. She has prepared language they can read, question and change.
+
+---
+
+## C2-36 — The day before the trial
+
+**Provisional window:** Friday 26 June, evening.  
+**Location:** Town square, with only residents who are actually scheduled and available.  
+**Cast:** Variable; one resident can carry the scene. Do not force a full-cast meeting.  
+**Mainline role:** Establish the trial's limited purpose and observation questions without turning preparation into a committee meeting.
+
+The square looks almost unchanged. The bench is still where it was earlier in the week. The noticeboard has a cleaner sheet, but the old pinholes remain around its edges.
+
+A resident is checking the temporary chalk and the clear space beside the bench. Another person passes through without stopping. The scene selects whichever already-introduced resident is present; the others are not mentioned as if they attended.
+
+If Ananya is present, she says the trial should answer whether the route remains comfortable when the bench is occupied. If Meera is present, she says any photographs will record time and position, not approval. If Devika is present, she says the notice must continue to describe the arrangement as temporary. If Kiran is present, he repeats that a trial is not a professional safety inspection. If Deepa is present, she asks whether the open patch remains useful when children are around. These lines are independent and omitted when the speaker is absent.
+
+The resident who is present asks what Candy thinks the trial should prove.
+
+I say it should show whether the arrangement works.
+
+**RESIDENT:** "Works for whom, and at what hour?"
+
+The question is not hostile. It exposes how broad the word *works* can become.
+
+**CHOICE**
+
+- **Say the trial should check whether people can pass without moving around the bench.**  
+  The resident agrees that this is observable. It does not answer every question, but it gives the residents something concrete to notice.
+
+- **Say it should check whether the bench remains useful when the shade moves.**  
+  The resident says that is also observable, provided people do not confuse comfort at one hour with comfort throughout the day.
+
+- **Say the trial should reveal what the residents have not thought to ask.**  
+  The resident likes the humility of that answer. They can leave room for unexpected observations without pretending to predict them all.
+
+- **Say the residents should not expect a final answer tomorrow.**  
+  The resident agrees. A short trial can reveal a problem or suggest a better option. It cannot turn two weeks of discussion into certainty.
+
+Before leaving, the resident checks that the chalk is temporary and that the path is not obstructed. No one is assigned to remain at the square. The trial can begin when people naturally use the space.
+
+The scene closes with Candy free to leave. Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
+
+---
+
+
 ## Editorial status
 
 - C2-15 through C2-18 are first-draft mainline candidates. Their provisional windows and fallback casting must be checked against current schedules and resolver priority before implementation.
