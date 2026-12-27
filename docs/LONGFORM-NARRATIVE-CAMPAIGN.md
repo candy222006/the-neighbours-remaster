@@ -438,3 +438,14 @@ This plan does not authorise:
 ## Player-choice cadence — 28 December 2026
 
 The authored campaign should offer only a few important dialogue choices in each chapter, generally two to four, with a longer multi-week chapter allowed five to seven when they serve distinct central arcs. Ordinary conversations are continuous scenes, not repeated menus. A choice remains interactive only when Candy's response carries a meaningful stance, boundary, commitment or consequence; greetings, small talk, routine questions and scene-to-scene acknowledgements should flow without requiring input. Optional attendance is handled through the player's normal freedom to spend time and visit places. The chapter-level choice maps in Chapters Three–Seven are authoritative for the consolidation pass. The remaining first-draft response variants must be rewritten into natural dialogue rather than surfaced as prompts. The purpose is to let players experience the full central story without feeling they must constantly stop and choose a line.
+
+
+## Full-campaign route diagnostic — 28 December 2026
+
+The earlier **135–167 minute** estimate for Chapters Three–Seven is retired as a duration statement. The current source inventory lists approximately 12,495 + 5,605 + 3,710 + 4,403 + 5,495 = **31,708 scene-body words** across their designated main-story anchors. At 240 words per minute this is approximately 132 minutes of document-body text, but it includes mutually exclusive branches and stage directions; it is not a shortest route or player-facing dialogue total.
+
+Chapter One's current structural shortest declared path is 5,415 words (264-beat graph; positive flag eligibility is not fully simulated). Chapter Two's previous explicit-choice pass estimated 22,593 words on the shortest branch, 27,115 average and 39,788 longest; it includes conditional recovery text/stage directions and is not a runtime route simulation. Chapter Two's designated main-story screenplay inventory is approximately 48,181 scene-body words across 38 units, still below its approved 72,000–86,400 player-facing-word target even before removing mutually exclusive branches.
+
+The mixed-basis sum of Chapter One shortest + Chapter Two preliminary shortest + all Chapter Three–Seven designated anchor body words is approximately 59,716 words (about 4 h 10 min at 240 wpm). This is **not a coherent route** and must not be advertised as playtime; it only demonstrates that the current authored material has not established the eight-hour normal-route target. See `docs/CAMPAIGN-ROUTE-INVENTORY.md` for the method, caveats and next expansion priorities.
+
+The next step is to classify Chapter Two's 38 designated main-story units against its 14 implemented anchors and C2-15–C2-60 additions, then expand distinct mandatory progression where the actual shortest route is thin. Optional encounters and everyday activities remain excluded from the duration target.
