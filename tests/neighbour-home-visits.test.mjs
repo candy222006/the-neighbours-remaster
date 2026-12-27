@@ -439,12 +439,14 @@ test('specific resident requirements refer only to members of their own principa
   }
 });
 
-test('runtime checks named residents before applying or recording an interaction', async () => {
+test('runtime passes resident IDs to the shared named-resident action gate', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  const guard = main.indexOf('const missingRequiredResidents = getMissingNeighbourHomeActionResidents(hotspot, action, residents.map(resident => resident.id))');
-  const apply = main.indexOf('applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action)');
-  assert.ok(guard >= 0 && apply > guard, 'named resident availability must be checked before the action is applied');
+  const engine = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
+  assert.match(main, /applyNeighbourHomeVisitAction\(activeNeighbourVisit, room\.id, hotspot\.id, action, residents\.map\(resident => resident\.id\)\)/);
   assert.match(main, /The household member needed for this interaction is not around just now/);
+  const guard = engine.indexOf('getMissingNeighbourHomeActionResidents(hotspot, action, availableResidentIds).length > 0');
+  const record = engine.indexOf('completedActions: [...state.completedActions, actionKey]');
+  assert.ok(guard >= 0 && record > guard, 'named resident availability must be checked before the action is recorded');
 });
 
 
