@@ -110,7 +110,10 @@ test('Mitra Garments is discoverable through free-roam and map re-entry uses the
 
 test('the first clothing-shop visit uses one world period and the shop is closed at night', async () => {
   const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
-  const world = await import(toUrl(await transpile(source)));
+  const placesSource = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  const placesUrl = toUrl(await transpile(placesSource));
+  const linkedSource = source.replace("from './places'", "from '" + placesUrl + "'");
+  const world = await import(toUrl(await transpile(linkedSource)));
   const morning = { dayIndex: 7, week: 2, periodIndex: 0, locationId: 'clothing-store', started: true };
   const visit = world.performDailyActivity(morning, 'visit-clothing-store', []);
   assert.ok(visit);
