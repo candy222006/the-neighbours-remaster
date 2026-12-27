@@ -4016,6 +4016,18 @@ Isha looks at the three versions again. The tall shape in the second one catches
 
 She writes the word in the margin, not as an instruction to keep or remove it, but as a note about what the shape communicates. She wants to look at the page again tomorrow before deciding whether that reading helps the assignment or distracts from it.
 
+She opens a reduced preview on her laptop. At full size, the text and the shape seem to belong together. When she makes the page small enough to fit in the corner of the screen, the words become difficult to read and the open shape takes over.
+
+**ISHA:** That's the part I need to check. If the shape is the only thing people notice, it isn't helping the idea.
+
+She places a blank sheet over the shape. The heading becomes easier to follow, but the page loses the visual rhythm she liked. Then she covers the heading instead. The shape still resembles a doorway, but without the words it could mean almost anything.
+
+She removes the paper and moves the print a little farther away. The exercise is not to make every element equally strong. She wants the first thing someone notices to lead them towards the idea, not compete with it.
+
+**ISHA:** I can test the order without rebuilding the whole page. Maybe the heading needs a little more room before I change the shape.
+
+She writes two small checks in the margin: read it from the doorway, then look at it as a thumbnail. She does not call either version finished. The tests are specific enough that she can return to them without starting the design again from the beginning.
+
 She places the second and third versions side by side, then moves them to the far end of the table. From the chair, the second catches the eye first. From the doorway, the third is easier to understand because its important line sits closer to the shape. The difference is not in the words; it is in how much effort the reader has to make before the words become clear.
 
 **ISHA:** I keep treating the page like something people will study. Most people will only give it a few seconds.
@@ -4032,7 +4044,7 @@ She gathers the pages, but leaves the third version on the table. The noticeboar
 
 She says it lightly, without complaint. The neighbourhood notice was a real piece of work, and she is glad she could help. This assignment is hers in a different way.
 
-Before I leave, she asks which version I would remember if I saw it again tomorrow. I tell her the second one, because the open shape looks like a door even though she did not intend it that way. Isha writes the observation in the margin, not as a verdict or an instruction to keep the design. She leaves the final decision for another look tomorrow.
+Before I leave, I glance at the second version again. The open shape still looks like a door, even though she did not intend it that way. Isha notices where my eyes go and adds one more mark beside the shape. It is an observation, not a verdict or an instruction to keep the design. She leaves the final decision for another look tomorrow.
 
 **Continuity:** This is Isha's independent college work, not a continuation of the neighbourhood notice. If C2-22 was seen, it may inform her thinking about first impressions, but the assignments remain distinct. Isha owns the design and final submission. No new deadline or academic outcome is fixed.
 
