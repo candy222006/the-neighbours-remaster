@@ -495,3 +495,10 @@ C2-17 now establishes the photographic method, fixed viewpoint and consent bound
 ## Chapter Two editorial de-duplication — Kiran's report
 
 C2-44 remains the general explanation of Kiran's professional boundary. C2-21 is now a focused follow-through on one reported uneven paving stone: it records only what the photograph shows, identifies who must arrange the next assessment, and does not repeat the earlier introductory explanation. No repair or inspection is implied.
+
+
+## Chapter Two preliminary route-length estimate — 27 December 2026
+
+A mechanical explicit-choice pass across the 34 screenplay-designated main-story units gives approximately 18,794 words on the shortest explicit-choice branches, 22,916 at average branch length and 34,453 on the longest explicit-choice branches. At 240 words per minute, that is roughly 1 h 18 min, 1 h 35 min and 2 h 24 min respectively. The pass assumes the completed C2-12 route for C2-14, counts only C2-28's afternoon segment and excludes C2-04, C2-13, C2-41 and the optional C2-28 morning segment.
+
+This is a diagnostic estimate, not a verified route count: it still includes some conditional recovery text and stage directions, and does not simulate runtime availability. It may overstate a real player's path. Even its longest explicit-choice estimate is well below the approved 5–6-hour Chapter Two target (72,000–86,400 player-facing words). More meaningful mandatory progression is required; do not pad or relabel optional scenes.
