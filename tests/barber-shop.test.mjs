@@ -83,7 +83,8 @@ test('map re-entry, save compatibility and compact landscape layout are wired', 
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
   assert.match(main, /result\.activity\.id === 'visit-barber-shop'.*visited-barber-shop/);
-  assert.match(main, /result\.activity\.id === 'visit-barber-shop'\) state\.world = travelToPlace\(state\.world, 'barber-shop'\)/);
+  assert.match(main, /'visit-barber-shop': 'barber-shop'/);
+  assert.match(main, /if \(firstVisitDestination\) state\.world = travelToPlace\(state\.world, firstVisitDestination\)/);
   assert.match(main, /recordPublicPlaceMapEntry\('barber-shop'\)/);
   assert.ok(main.includes("const canVisitBarberShop = state.flags.includes('visited-barber-shop')"));
   assert.ok(main.includes("!(selected.id === 'barber-shop' && canVisitBarberShop)"));
