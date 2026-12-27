@@ -493,3 +493,16 @@ Direct patch review of #230, #233, #234 and #238 confirms the four features are 
 - Cross-feature acceptance: complete an invited and non-invited family call; verify a newer non-invitation closes the video-call window; send and reload a player text; comment on two different posts and verify separation; create/complete/reopen/remove reminders and confirm matching calendar days; confirm opening apps and sending texts/comments/reminder edits never advances time; verify all data remains save-slot scoped and unrelated story history is preserved.
 
 Decision: retain all four features; port the three stale phone changes onto the current baseline and integrate all four serially. Run the combined phone, calendar, save-slot and story tests plus full Verify on the exact cumulative head. No merge or manual/device test performed; Avi remains the merge decision-maker.
+
+
+### Phase 0 audit — 27 Dec 2026, substantial computer-game branches
+
+Direct patch review confirms two distinct computer games are worth retaining and must remain separate experiences:
+
+- #236 Last Stand is an offline battle-royale loop with a player, 11 opponents, loot, movement, aiming/firing, ammunition/reload, health/armour, a shrinking safe zone and match outcomes. #246 adds tactical radar data/rendering on top of #236. Preserve the dependency #236 → #246 and verify the combined simulation/radar tests together.
+- #237 Harbour Days is a separate business-management simulation with cash, stock, pricing, reputation, upgrades, daily visitor/service outcomes and profit/loss. #245 adds forecast and report history on top of #237. Preserve #237 → #245 and test that forecasts match deterministic day outcomes and report history survives normalization.
+- Both foundations are diverged from current main and need fresh-main ports; both touch the shared computer launcher/app shell and styles. Reconcile app IDs, desktop launchers, game navigation and save-slot persistence serially with the other computer apps. Do not collapse the games into one generic mini-game screen.
+- These are substantive simulation/action experiences, not puzzle/board/card games. Keep their own loops, meaningful player controls, progression/session outcomes and clear exit/resume behaviour.
+- #247 Last Stand touch controls are a separate later-phase dependency on #246. Keep it parked for Phase 10 Android optimization; its coarse-pointer and landscape CSS checks do not count as physical Android testing.
+
+Decision: retain both games and their follow-on branches; port #236/#246 and #237/#245 onto the current baseline as two internally ordered chains, then verify them within the cumulative computer integration. #247 remains deferred. No merge, manual playthrough or Android-device test performed; Avi remains the merge decision-maker.
