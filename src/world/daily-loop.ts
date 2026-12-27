@@ -75,6 +75,10 @@ export const WORLD_ACTIVITIES: DailyActivity[] = [
   { id: 'green-walk', label: 'Walk beneath the trees', description: 'The green path follows a narrow water channel. The shade changes as the breeze moves through the branches.', locationId: 'green-path', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'square-visit', label: 'Spend time at the town square', description: 'A few people occupy the benches. The noticeboard carries fresh paper among older, sun-faded announcements.', locationId: 'square', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'lake-walk', label: 'Walk beside the lake', description: 'The water shifts between green and grey beneath the trees. A few walkers follow the path around the bank.', locationId: 'lake', periods: ['MORNING', 'EVENING'] },
+  { id: 'visit-mall', label: 'Find Greenway Mall', description: 'You have heard about a small indoor shopping centre in town and set aside time to find the entrance.', locationId: 'home', periods: ['MORNING', 'AFTERNOON', 'EVENING'], blockedByFlag: 'visited-mall' },
+  { id: 'mall-matinee', label: 'Catch a matinee screening · ₹150', description: 'Settle into the small cinema for a screening and a comfortable break from the afternoon heat.', locationId: 'mall', periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'visited-mall' },
+  { id: 'mall-arcade-session', label: 'Spend time at the arcade · ₹80', description: 'Try a few rounds on the small arcade floor. The machines are cheerful, the games are quick and there is no pressure to stay.', locationId: 'mall', periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'visited-mall' },
+  { id: 'mall-atrium-browse', label: 'Browse the mall atrium', description: 'Take an unhurried look around the open atrium and its window displays before heading back out.', locationId: 'mall', periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'visited-mall' },
   { id: 'ananya-garden', label: 'Visit the garden next door', description: 'You stop by the garden gate. A visit is welcome when Ananya is around; otherwise, you leave the family to its day.', locationId: 'ananya', periods: ['MORNING', 'AFTERNOON', 'EVENING'], requiresFlag: 'met-ananya' },
   { id: 'ananya-lane-cleanup', label: 'Join the neighbours for the lane clean-up', description: 'A few neighbours have gathered with gloves, bags and drinking water. Ananya is there, helping organise the morning.', locationId: 'lane', periods: ['MORNING'], days: ['SATURDAY'], requiresFlag: 'objective:ananya-lane-cleanup:accepted', availableOnDayIndex: 12, blockedByFlag: 'ananya-lane-cleanup-complete' }
 ];
@@ -194,6 +198,7 @@ const PUBLIC_PLACE_ACTIVITY_IDS: Partial<Record<LocationId, string>> = {
   bakery: 'visit-bakery',
   pharmacy: 'visit-pharmacy',
   'clothing-store': 'visit-clothing-store',
+  mall: 'visit-mall',
   market: 'visit-market',
   cafe: 'visit-cafe'
 };
