@@ -141,7 +141,7 @@ The 16 standalone schedule-aware mainline scene units (C2-15–C2-17, C2-19–C2
 
 ### C2-01 — A place people use differently
 
-**Setting:** Saturday afternoon, town square.  
+**Setting:** Saturday 20 June, afternoon, town square; main story anchor.  
 **Potential participants:** Ananya, Meera and Devika, but include only those who are met, scheduled at the square and marked around. One available neighbour can carry the scene; do not fabricate the presence of the others.  
 **Entry:** The player has met at least one of the three neighbours and has reached the second chapter. Do not require completion of all three Chapter One routes.
 
@@ -149,58 +149,85 @@ The square is busier than it was the first time I came through. A child is tryin
 
 Ananya is holding a sketchbook open against her forearm. If Meera is present, she is looking at the path through the viewfinder of her camera, though she has not taken a picture. If Devika is present, she has a thin folder tucked beneath one arm.
 
-**Ananya:** "Before anyone says it, no, I have not designed a committee."
+**ANANYA:** Before anyone says it, no, I have not designed a committee.
 
-**Devika:** "You have drawn three versions of a bench."
+**DEVIKA:** You have drawn three versions of a bench.
 
-**Ananya:** "That is not the same thing."
+**ANANYA:** That is not the same thing.
 
-**Meera:** "One of the benches is in the middle of the walking line."
+**MEERA:** One of the benches is in the middle of the walking line.
 
-**Ananya:** "It is a sketch. The bench can move. The walking line is the part I am trying to understand."
+**ANANYA:** It is a sketch. The bench can move. The walking line is the part I am trying to understand.
 
-Meera lowers the camera.
+Meera lowers the camera. She says people keep stopping near the tree because there is shade. Then someone comes through with a bicycle, and everyone shifts. It works, mostly. Until it rains.
 
-**Meera:** "People keep stopping near the tree because there is shade. Then someone comes through with a bicycle, and everyone shifts. It works, mostly. Until it rains."
+**DEVIKA:** And the noticeboard has become a place where people leave instructions for one another. Some of them are suggestions. Some are being read as rules.
 
-**Devika:** "And the noticeboard has become a place where people leave instructions for one another. Some of them are suggestions. Some are being read as rules."
+Ananya turns a page. The sketches are simple: a wider clear route, a shaded sitting area and a small place for notices. None of them solves everything.
 
-Ananya turns a page. The sketches are simple: a wider clear route, a shaded sitting area, and a small place for notices. None of them solves everything.
+**ANANYA:** The first version makes the path easier. The second gives people somewhere to sit. The third makes the information visible. I can combine them, but then the space gets crowded again.
 
-**Ananya:** "The first version makes the path easier. The second gives people somewhere to sit. The third makes the information visible. I can combine them, but then the space gets crowded again."
+**DEVIKA:** There is also the question of who maintains it. A drawing does not water a plant or replace a loose paving stone.
 
-**Devika:** "There is also the question of who maintains it. A drawing does not water a plant or replace a loose paving stone."
-
-**Meera:** "And a photograph of a tidy square does not mean the people who use it want to be in the photograph."
+**MEERA:** And a photograph of a tidy square does not mean the people who use it want to be in the photograph.
 
 Ananya notices me.
 
-**Ananya:** "You have arrived at exactly the point where everyone has an opinion. Convenient."
+**ANANYA:** You have arrived at exactly the point where everyone has an opinion. Convenient.
 
-**Devika:** "He is not required to have one."
+**DEVIKA:** He is not required to have one.
 
-**Ananya:** "I know. I am asking what he notices, not appointing him."
+**ANANYA:** I know. I am asking what he notices, not appointing him.
 
-**Player choices:**
+Before I answer, someone approaches the bench carrying a cloth bag. They pause, look at the seat and then choose the low wall instead. A few minutes later, another person sits on the bench and leaves enough room for someone to pass. Neither asks for the layout to change.
+
+Ananya watches the two moments.
+
+**ANANYA:** That's the part I can't draw. The same bench is useful to one person and not useful to another.
+
+Meera says she could photograph the empty path, but she does not want to take a picture of people without asking. Devika says the noticeboard should explain what is being tried, but it should not sound as if residents have already agreed to a permanent arrangement.
+
+**MEERA:** If I photograph the empty square, people might think nobody uses it. If I photograph people, I need to ask first. Neither picture tells the whole story.
+
+**DEVIKA:** And if the notice says "keep the area clear", someone may read that as a rule about where they can sit. The wording has to be more specific.
+
+Ananya taps the sketchbook.
+
+**ANANYA:** I can make the route wider. I can move the bench. I can make a place for notices. I can't tell which one matters most without seeing how people use it.
+
+She asks whether I have noticed anything since arriving in the neighbourhood. She is not asking for a design solution. She wants to know what I have seen from the perspective of someone who is still learning the place.
+
+**PLAYER CHOICES:**
 
 1. **Ask what people find inconvenient when they actually use the space.**  
-   **Response — Ananya:** "Good. We should start with the part that makes someone change direction, not the part that looks untidy in a sketch."  
-   **Response — Devika:** "I can write down the concerns without turning them into a decision yet."  
+   **ANANYA:** Good. We should start with the part that makes someone change direction, not the part that looks untidy in a sketch.  
+   **DEVIKA:** I can write down the concerns without turning them into a decision yet.  
+   If Meera is present, she says she can observe the path without photographing people. The group agrees to pay attention to a specific moment rather than count every passer-by.  
    **Outcome:** `c2-participation-listened`. Remember that Candy helped surface needs rather than choosing a design.
 
 2. **Suggest trying one small change for a week before agreeing to anything permanent.**  
-   **Response — Meera:** "A before-and-after set might help, as long as we photograph the space and not people who have not agreed to be included."  
-   **Response — Ananya:** "A temporary layout. Chalk, a movable bench, nothing that needs a contractor. That I can work with."  
+   **MEERA:** A before-and-after set might help, as long as we photograph the space and not people who have not agreed to be included.  
+   **ANANYA:** A temporary layout. Chalk, a movable bench, nothing that needs a contractor. That I can work with.  
+   **DEVIKA:** Then the notice must say it is temporary, and we must not describe the trial as approval.  
    **Outcome:** `c2-participation-trial`. Remember the reversible-trial approach.
 
 3. **Say you are still getting used to the place and would rather hear what the residents decide.**  
-   **Response — Devika:** "That is a perfectly reasonable position. Being present does not make you responsible for every decision."  
-   **Response — Ananya:** "Fair. We will argue about the bench without you, then."  
+   **DEVIKA:** That is a perfectly reasonable position. Being present does not make you responsible for every decision.  
+   **ANANYA:** Fair. We will argue about the bench without you, then.  
+   If Meera is present, she says she can still record what the empty space looks like, but she will not assume Candy wants to take part.  
    **Outcome:** `c2-participation-observed`. Remember that Candy chose not to take a role; do not penalise him.
 
-The conversation continues for another minute, but it does not resolve itself. A woman asks whether the bench can stay where it is until the weekend. Ananya says yes. Devika writes down the question. Meera takes a photograph of the empty stretch of path after everyone has moved aside.
+The conversation continues for another minute, but it does not resolve itself. A woman asks whether the bench can stay where it is until the weekend. Ananya says yes. Devika writes down the question, but does not promise that the bench will stay there permanently. Meera takes a photograph of the empty stretch of path after everyone has moved aside.
 
-**Closing beat:** The three women continue talking to one another. Candy may stay or leave. The scene does not end with everyone turning to him for the answer.
+The three women compare what they have noticed. Ananya talks about the physical route. Meera talks about what can be documented honestly. Devika talks about the difference between a suggestion and a rule. Their priorities overlap, but they are not identical.
+
+If only one neighbour is available, the same core question is carried by that person. Ananya can explain the layout trade-off, Meera can explain the limits of a photograph, or Devika can explain why wording matters. The missing residents do not appear as voices from nowhere.
+
+**Closing beat:** The neighbours continue talking to one another. Candy may stay or leave. The scene does not end with everyone turning to him for the answer.
+
+**Continuity:** This scene establishes the player's participation style, not a final bench position. The trial remains reversible. No resident is assigned maintenance, photography or coordination duties by Candy's choice.
+
+
 
 ### C2-02 — What the shade is for
 
@@ -534,37 +561,57 @@ No one wins an argument. The draft changes because a real concern was raised.
 
 ### C2-12 — A week on the ground
 
-**Setting:** Saturday afternoon, town square.  
+**Setting:** Saturday 27 June, afternoon, town square; main story anchor.  
 **Present:** Only residents who are actually scheduled, around and already met; do not force the whole cast into one scene. The event lead must be selected from the available CharacterKeys, and optional dialogue fragments must be omitted when that character is absent.  
-**Purpose:** Pay off the shared-space thread through a reversible trial.
+**Purpose:** Pay off the shared-space thread through a reversible trial, with enough room for ordinary use and disagreement.
 
 The bench has been moved a little. A clear strip of path is marked with temporary chalk. The noticeboard has one clean sheet with three headings. Nothing is fixed permanently.
 
-Ananya checks the distance between the bench and the path. Kiran's earlier safety note has been passed on only if Candy or the residents actually shared it; otherwise someone else has arranged an inspection. Meera compares the empty-space photographs from the previous week. Devika has the short draft ready, but she does not read it aloud unless people ask.
+The square does not look like an event venue. There is no stage, no line of chairs facing a speaker and no one checking names at the entrance. People arrive when they are free. A person stops to read the notice, another walks straight through, and someone sits on the low wall before deciding to leave.
 
-**Ananya:** "It looks less finished than the sketch."
+Ananya checks the distance between the bench and the path. Kiran's earlier safety note has been passed on only if Candy or the residents actually shared it; otherwise someone else has arranged the appropriate follow-up. Meera compares the empty-space photographs from the previous week. Devika has the short draft ready, but she does not read it aloud unless people ask.
 
-**Meera:** "It looks more like somewhere people are using."
+**ANANYA:** It looks less finished than the sketch.
 
-**Devika:** "Those are not mutually exclusive."
+**MEERA:** It looks more like somewhere people are using.
 
-A resident asks whether the bench can stay where it is. Another says the path is clearer. Someone else points out that the noticeboard still needs a cover when the rain comes sideways.
+**DEVIKA:** Those are not mutually exclusive.
+
+A resident asks whether the bench can stay where it is. Another says the path is clearer. Someone else points out that the noticeboard still needs a cover when the rain comes sideways. The comments do not arrive as a single list. They come in the middle of ordinary conversations.
 
 When two or more of the three core residents have already been met and are scheduled at the square, the trial includes their own exchange rather than making Candy the only person they address. Ananya checks the physical layout with Meera, who tests the walking line against what she observes; Devika keeps the temporary notice distinct from a binding agreement; Meera and Devika agree that photographs can document a trial but cannot imply resident approval. Each exchange is omitted when either participant has not been introduced. The single-resident versions remain self-contained.
 
-**Player choices:**
+A person carrying a bag approaches while someone is sitting on the bench. They slow down, wait for the seated person to move their bag, then pass. The route is usable, but it is not as effortless as it looked when the bench was empty.
 
-1. Support keeping the clear path as the first priority.  
-   The group agrees to review the bench position after a week. Outcome: `c2-trial-clear-path`.
+Ananya notices the pause. She does not immediately move the bench.
 
-2. Support keeping a shaded sitting place, with the path marked clearly around it.  
-   The group keeps the bench but adjusts the approach. Outcome: `c2-trial-shade`.
+**ANANYA:** That's the moment we need to understand. The path isn't blocked. But the person had to wait.
 
-3. Suggest that the residents try both layouts on different days before deciding.  
-   The group agrees to compare use rather than vote on a drawing. Outcome: `c2-trial-compare`.
+Meera says she could record the empty route again, but that would not show the interaction. She does not take a picture of the people without asking. Devika says the observation can be written down without identifying anyone.
 
-4. Stay out of the decision and help only if someone asks.  
-   The residents make the decision themselves. Outcome: `c2-trial-observer`.
+A child crosses the open patch on a small bicycle. The child turns near the tree, then rides towards the lane. The bench does not interfere with that movement. Someone else sits down after the child has left.
+
+The trial has shown that the same arrangement can work differently depending on what people are doing. It has not shown that the bench must stay or move. The residents have a clearer question now: can the approach remain comfortable when the bench is occupied, and can the shaded seat still be useful if it moves a little?
+
+**PLAYER CHOICES:**
+
+1. **Support keeping the clear path as the first priority.**  
+   Ananya agrees that the route should remain the easiest part of the layout to understand. Meera says the shaded seat can be tested without narrowing the path. Devika says the note should describe the temporary arrangement without calling it final.  
+   **Outcome:** `c2-trial-clear-path`.
+
+2. **Support keeping a shaded sitting place, with the path marked clearly around it.**  
+   Meera says a place to sit matters, especially for someone who needs to pause. Ananya agrees, but asks that the approach be tested while the bench is occupied. Devika says the route must remain clear in the wording as well as on the ground.  
+   **Outcome:** `c2-trial-shade`.
+
+3. **Suggest that the residents try both layouts on different days before deciding.**  
+   Ananya says that is possible if the changes remain small and easy to reverse. Meera says the photographs should record the layout and conditions, not be treated as evidence that everyone agrees. Devika says the review date must be chosen by the residents rather than filled in to make the notice look complete.  
+   **Outcome:** `c2-trial-compare`.
+
+4. **Stay out of the decision and help only if someone asks.**  
+   The residents make the decision themselves. Candy can help with one small task if a resident asks, or simply use the square as usual. Nobody interprets his distance as disinterest.  
+   **Outcome:** `c2-trial-observer`.
+
+The selected outcome changes what the residents keep for the next part of the trial, but it does not end the discussion. The arrangement remains temporary. A small adjustment is made only if it follows from the selected approach; no contractor is called and no permanent furniture is ordered.
 
 The trial is not a grand success montage. One person moves the bench back slightly. A child uses the open space to turn around on a small bicycle. Someone asks where the spare chalk went. The arrangement is useful because it can still change.
 
@@ -575,6 +622,10 @@ Ananya admits she had imagined a clearer ending. Devika points out that the arra
 If Candy asks whether they should repeat the trial, Ananya says perhaps in a smaller way, but only if there is a question worth testing. If he asks what they learned, Devika says they learned that people use the space at different times and that no single arrangement answers every need. If he says he expected more people to stay, Meera says she did too at first, then noticed how many people came and went without needing the whole group to be there.
 
 They agree that the next step does not need to be another gathering. The residents can let the arrangement settle and respond if something practical changes. Nobody is appointed to manage it. The square returns to its ordinary rhythm, with each person continuing their separate plans.
+
+**Continuity:** The four trial outcomes remain distinct. The trial does not create a permanent bench position, maintenance rota, committee, recurring event or volunteer duty. Attendance is not treated as consent. The scene can run with one eligible resident or no named resident; the latter becomes a Candy-only use of the square with no invented dialogue.
+
+
 
 ### C2-13 — What people did while you were elsewhere
 
