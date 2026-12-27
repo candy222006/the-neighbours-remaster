@@ -2213,6 +2213,24 @@ Ajja asks whether the house feels different now that I am staying longer.
 
 I say I am still getting used to the ordinary parts of it. When I visited as a child, there was always a plan: a meal, a place to go, someone to see. Now there are hours in between.
 
+Ajja asks whether I remember the old visits clearly. I say I remember the outings better than the time spent at home. He says that makes sense. When I was younger, he used to plan the walk around what I might enjoy seeing. He remembers stopping at places that seemed ordinary to him because I wanted to know what was there.
+
+**AJJA:** You used to ask what was around the next turn. Now you know some of the turns already.
+
+Ajji says he is making it sound as if he took me on a grand tour every time. Some days they only went to the shop and came back. Ajja says those were the days when I asked the most questions because there was nothing else to distract me.
+
+She remembers that I used to fall asleep in the car after a long outing. She does not describe it as a special memory; she says it was convenient because the house was quiet for a little while.
+
+**AJJI:** We liked having you here. We also liked when you slept.
+
+Ajja laughs. He says the longer stay is different because he can see what the days are like when nobody is trying to show me something. He likes that I can sit on the veranda without needing a destination. He does not want to turn that into a new expectation.
+
+**AJJA:** You can come for a walk because you want to. You can also stay home because you want to. I don't need to keep you entertained.
+
+Ajji says she has no intention of changing her cooking schedule to make every evening a family gathering. She likes having company, but she also likes finishing the kitchen and sitting down when she is ready. If Candy wants to help, he can. If he wants to eat and leave, that is fine too.
+
+The conversation is not about whether the longer stay has made Candy a better grandson. It is about the fact that they have more ordinary time together than they used to, and they are learning how to let that time be ordinary.
+
 **AJJA:** That's the part you didn't get to see before.
 
 He says the house has its own routines, but I do not have to adopt all of them. I can join him for a walk, stay in my room, or sit on the veranda without needing a reason. He does not want the longer stay to become a schedule of things I am expected to do.
