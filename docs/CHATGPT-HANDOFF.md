@@ -1408,7 +1408,7 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 - **PR:** #207, branch `story/meera-callback-boundary-mainline`.
 - **Review correction:** supporting Meera's later consent standard or offering a creative alternative does not by itself repair an earlier crossed privacy boundary. Only the explicit apology or acceptance choices (`meera-arc-apologised`, `meera-arc-accepted-boundary`) reopen the prints in C2-13.
-- **Regression coverage:** crossed-boundary + supported-boundary and crossed-boundary + creative-alternative remain guarded; explicit apology/acceptance reopen access; no-conflict baseline remains unchanged.
+- **Regression coverage:** crossed-boundary + supported-boundary and crossed-boundary + creative-alternative remain guarded in both callback windows; explicit apology/acceptance reopen access; no-conflict baseline remains unchanged.
 - **Files:** `src/story/arcs/chapter-two-callbacks.ts`, `tests/chapter-two-meera-callback-boundary.test.mjs`, this handoff.
 - **Verification:** new exact-head CI pending. No manual playthrough or Android-device test claimed.
 - **Next:** verify PR #207 exact-head CI and continue remaining Chapter Two route/knowledge audit.
