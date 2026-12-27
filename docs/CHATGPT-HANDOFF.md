@@ -1431,11 +1431,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Verification:** exact-head CI run #52084073817 passed; PR merged. No manual playthrough or Android-device test claimed.
 - **Next:** verify integrated resolver coverage and continue the Chapter Two route/knowledge audit.
 
-## Current handoff override — 27 December 2026 (integrated shared-space single-lead routes)
+## Current handoff override — 27 December 2026 (integrated shared-space single-lead routes merged)
 
-- **Branch:** `story/shared-space-integrated-single-lead-routes`, based on main after PR #212.
-- **Audit gap:** direct shared-space and schedule tests now cover Ananya-only, Meera-only and Devika-only variants, but the main character-event resolver had only source-order coverage rather than runtime assertions for those three routes.
-- **Coverage added:** the integrated resolver must return the shared-space opening and later trial, with the correct single-resident lead, for all three flag configurations.
+- **PR:** #213 merged to main as `c0c3a19f5a396df7ebed40f3ff8b651a0f58c142`.
+- **Audit gap:** direct shared-space and schedule tests cover Ananya-only, Meera-only and Devika-only variants, but the integrated resolver had not been exercised with those three independent meeting states.
+- **Coverage added:** the integrated resolver must return the shared-space opening and later trial with the correct single-resident lead for each configuration.
 - **Scope:** test-only addition to `tests/chapter-two-shared-space.test.mjs` plus this handoff. No runtime or dialogue changes.
-- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
-- **Next:** verify exact-head CI; continue the remaining Chapter Two route/knowledge audit.
+- **Verification:** exact-head CI run #52084785501 passed after correcting the relative-import matcher; PR merged. No manual playthrough or Android-device test claimed.
+- **Next:** continue the remaining Chapter Two route, knowledge and pacing audit.
