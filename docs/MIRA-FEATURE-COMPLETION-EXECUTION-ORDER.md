@@ -748,3 +748,10 @@ A follow-up source audit caught a runtime regression from the visit-number helpe
 The same content audit found two household activities that contradicted the project's no-puzzle/board/card-game direction. The Shetty home now uses Kabir's wooden-block building activity instead of board games and half-finished puzzles. The Nayak home now offers a shared paper-model craft instead of board-game play. Existing stable hotspot IDs/story-memory keys were retained to avoid save compatibility breakage; only player-facing content changed. Added a content regression test across all neighbour-home descriptions, labels and authored responses.
 
 Latest #267 exact head: `691666ec0470fa5c5dab6ab732f3b78d3537adc1`; 35 commits ahead / 0 behind #256; eight files; open/draft/mergeable. PR description and changed-file list refreshed. #256 and #267 review lists remain empty. Tests are authored but not executed; no CI, build, manual playthrough, Android-device test or merge claimed.
+
+
+### Phase 1 home-visit dismissal lifecycle coverage — 27 Dec 2026
+
+Audited all ordinary dismissal routes for the neighbour-home exploration modal. The close controls, backdrop click and Escape-key handler all call the shared leave routine while a neighbour visit is active. The leave routine clears the active visit, returns the world location to the lane, closes the panel and saves the cleared state. This behaviour was already implemented correctly; added tests/neighbour-home-lifecycle.test.mjs to protect all three dismissal routes and the clear-before-save ordering from future UI regressions.
+
+Latest #267 head: 13405aca683a30acfb9f655e06207c54ff61c533; 36 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable. #256 and #267 review lists remain empty. The new regression test is authored but has not been executed. No CI, local build, manual playthrough, Android-device test or merge claimed.
