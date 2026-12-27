@@ -46,6 +46,12 @@ test('co-presence respects discovery flags and excludes busy residents', async (
   const discovered = autonomy.resolveResidentCoPresence('TUESDAY', 'MORNING', ['met-ananya'], 1);
   assert.equal(discovered.groups.some(group => group.residentIds.includes('ananya')), false);
   assert.equal(discovered.groups.some(group => group.residentIds.includes('ajja') && group.residentIds.includes('ajji')), true);
+  const marketAfternoon = autonomy.resolveResidentCoPresence('TUESDAY', 'AFTERNOON', [], 1);
+  const marketGroup = marketAfternoon.groups.find(group => group.locationId === 'market');
+  assert.ok(marketGroup);
+  assert.ok(marketGroup.residentIds.includes('ramesh-market-vendor'));
+  assert.ok(marketGroup.residentIds.includes('ajji'));
+  assert.equal(marketGroup.residentIds.includes('leela-market-vendor'), false);
 });
 
 test('co-presence remains a schedule fact while story eligibility stays outside this resolver', async () => {
@@ -59,7 +65,7 @@ test('co-presence remains a schedule fact while story eligibility stays outside 
   assert.deepEqual(beforeStoryGate.groups.find(group => group.locationId === 'square')?.residentIds, ['ananya', 'devika', 'meera']);
 });
 
-test('the resolver exposes ambiguous schedule placements instead of placing a resident in two groups', async () => {
+test('a solo scheduled resident does not become a co-presence group member', async () => {
   const autonomy = await loadModuleGraph('src/world/resident-autonomy.ts');
   const daily = await loadModuleGraph('src/world/daily-loop.ts');
   const flags = ['met-ananya', 'objective:ananya-lane-cleanup:accepted'];
