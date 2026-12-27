@@ -79,6 +79,7 @@ type SaveData = {
   memories: MemoryBook;
   socialMemories: SocialMemoryState;
   flags: string[];
+  activeNeighbourVisit?: string | null;
 };
 
 const SLOT_COUNT = 5;
