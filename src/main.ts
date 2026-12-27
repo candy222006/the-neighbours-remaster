@@ -24,7 +24,7 @@ import { copyForwardSaveSlots } from './world/save-slots';
 import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
-import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
+import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, recordIncome, raviStoreItems } from './story/economy';
 import { MITRA_GARMENTS_CATALOGUE, purchaseClothingOutfit } from './world/clothing-store';
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
@@ -40,6 +40,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { getFreelanceCompletionFlag, getFreelanceTask } from './world/freelance-work';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -211,7 +212,7 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 ];
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
 let selectedPhoneCalendarDay = '';
-let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
+let activeComputerApp: 'desktop' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' = 'desktop';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -3200,6 +3201,7 @@ function renderComputerDesktop(): void {
   desktop.innerHTML = '';
   const apps = [
     { id: 'projects', title: 'PROJECTS', detail: 'Personal work and saved tasks', icon: '▤' },
+    { id: 'freelance', title: 'WORK', detail: 'Small remote paid tasks', icon: '₹' },
     { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
     { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' },
     { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' }
@@ -3236,7 +3238,7 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes'): void {
+function openComputerApp(appId: 'projects' | 'freelance' | 'browser' | 'files' | 'notes'): void {
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -3250,6 +3252,7 @@ function renderComputerApp(): void {
   content.innerHTML = '';
   $('#computer-status').textContent = activeComputerApp.toUpperCase() + ' · ' + currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world);
   if (activeComputerApp === 'projects') renderComputerProjects(content);
+  else if (activeComputerApp === 'freelance') renderFreelanceWork(content);
   else if (activeComputerApp === 'browser') renderComputerBrowser(content);
   else if (activeComputerApp === 'files') renderComputerFiles(content);
   else if (activeComputerApp === 'notes') renderComputerNotes(content);
@@ -3286,6 +3289,49 @@ function renderComputerProjects(container: HTMLElement): void {
     container.append(card);
   }
 }
+
+function renderFreelanceWork(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'Small remote jobs';
+  const intro = document.createElement('p');
+  intro.textContent = 'A modest noticeboard of one-off digital tasks. Choose one when you have a free part of the day; completed work is paid straight into your wallet.';
+  container.append(heading, intro);
+
+  const task = getFreelanceTask(state.world.dayIndex);
+  if (!task) return;
+  const completedFlag = getFreelanceCompletionFlag(state.world.dayIndex);
+  if (!completedFlag) return;
+
+  const card = document.createElement('article');
+  card.className = 'computer-content-card';
+  const title = document.createElement('strong');
+  title.textContent = task.title;
+  const detail = document.createElement('p');
+  detail.textContent = task.description;
+  const payment = document.createElement('p');
+  payment.textContent = 'Payment on completion · ₹' + task.payout.toLocaleString('en-IN');
+  const action = document.createElement('button');
+  action.type = 'button';
+  const done = state.flags.includes(completedFlag);
+  action.textContent = done ? 'COMPLETED · PAYMENT RECEIVED' : 'COMPLETE TASK · USES THIS PART OF THE DAY';
+  action.disabled = done;
+  action.addEventListener('click', () => {
+    if (state.flags.includes(completedFlag)) return;
+    const nextEconomy = recordIncome(state.economy, task.payout, 'Remote work: ' + task.title);
+    if (nextEconomy === state.economy) return;
+    state.economy = nextEconomy;
+    state.flags.push(completedFlag);
+    state.history.push('Computer — completed ' + task.title + ' and received ₹' + task.payout + '.');
+    recordJournalEntry('personal', 'Remote work · ' + task.title, task.description + ' Payment received: ₹' + task.payout + '.');
+    advanceWorldTimeWithinNeighbourHomeVisit();
+    save(true);
+    renderStoreEconomy();
+    renderComputerApp();
+  });
+  card.append(title, detail, payment, action);
+  container.append(card);
+}
+
 
 function renderComputerNotes(container: HTMLElement): void {
   const heading = document.createElement('h3');
