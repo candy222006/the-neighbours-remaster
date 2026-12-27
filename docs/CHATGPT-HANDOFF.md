@@ -1,3 +1,15 @@
+## Current handoff override — 27 December 2026 (ambient social Phase 2 in progress)
+
+- **Latest merged main at branch start:** `cd8209b3c347392dc9ee218c69cd2b50dfa7a926`. Chapter Two route coverage includes PR #172's integrated tests for all six C2-13 callbacks (399-test CI pass), PR #170's integrated C2-01/C2-12 coverage (397-test CI pass), and PR #169's week-three-only callback guard (395-test CI pass).
+- **Current branch:** `world/ambient-social-groups-and-joining`.
+- **Files being changed:** `src/world/ambient-social.ts`, `src/world/daily-loop.ts`, `src/main.ts`, `src/style.css`, `tests/ambient-social.test.mjs`, plus this roadmap/handoff.
+- **Ambient social Phase 2:** add deterministic, schedule-grounded conversations between Ajja/Ajji at home (morning/evening); Meera/Devika/Ananya at the square after both the shared-space trial and Chapter Two close; and Tara/Isha/Rohan at Corner Café on Wednesday evenings after Chapter Two close. Tara and Isha gain a post-close Wednesday-evening café routine alongside Rohan's existing café schedule; Rohan's Saturday-evening Nayak-home routine remains unchanged. Overhearing is free. Joining opens a one-shot time-costed personal event, records a journal entry and does not change relationship statistics. The market exchange also gains a join action.
+- **Existing one-to-one social interaction:** the daily “spend a few minutes” interaction already supports Candy chatting with Rohan and other available residents; do not duplicate it.
+- **Architecture boundary:** the resolver remains deterministic and stateless, using existing schedules/presence. It does not add persistent NPC-NPC memories, a second relationship graph, continuous simulation or pet entities. Those are later phases.
+- **Verification:** exact-head CI #52030102187 passed all 403 tests, story/relationship validation, TypeScript checking and production build. No manual playthrough or Android device test claimed.
+- **Coordination:** Avi posted on PR #153 that this branch owns the listed runtime files until merge. Mira's pet-research document remains independent; PR #153 audio work remains paused.
+- **Next:** run exact-head CI, resolve failures, then merge only when green. Afterward, continue the wider social simulation with explicit NPC social memory only as a separately designed slice.
+
 ## Current handoff override — 27 December 2026 (all Chapter Two callbacks integrated)
 
 - **Latest merged main:** `3ebcab0adfc553948e5506c6f0186980f40e09b3`. PR #172 adds integrated-resolver reachability tests for all six C2-13 callbacks, including both Meera windows, and verifies they cannot reopen after the chapter close. Exact-head CI #52028226757 passed all 399 tests, story/relationship validation, TypeScript checking and production build.

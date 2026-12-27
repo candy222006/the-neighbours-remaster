@@ -40,6 +40,9 @@ test('the ambient market exchange requires both residents to be around at the sa
   assert.equal(morning.visibility, 'public');
   assert.match(morning.text, /Ramesh:/);
   assert.match(morning.text, /Leela:/);
+  assert.ok(morning.joinEvent);
+  assert.equal(morning.joinEvent.choices.length, 3);
+  assert.equal(morning.joinEvent.category, 'personal');
 
   assert.equal(social.resolveAmbientSocialConversation('MONDAY', 'AFTERNOON', 'market', [], 0), null);
   assert.equal(social.resolveAmbientSocialConversation('MONDAY', 'MORNING', 'tea', [], 0), null);
@@ -53,7 +56,7 @@ test('the same world window resolves the same exchange and a later day can selec
   const nextDay = social.resolveAmbientSocialConversation('TUESDAY', 'MORNING', 'market', [], 1);
 
   assert.deepEqual(repeated, first);
-  assert.equal(first.id, 'ambient-social:v1:day-0:morning:market:ramesh-leela');
+  assert.equal(first.id, 'ambient-social:market-ramesh-leela:day-0');
   assert.notEqual(nextDay.text, first.text);
 });
 
@@ -69,9 +72,92 @@ test('the presentation-only resolver does not mutate flags or include Candy as a
   assert.equal(event.dayIndex, 3);
 });
 
-test('the market renders the ambient exchange as a passive observation, not a player interaction', async () => {
+test('market and daily locations render ambient exchanges with optional join actions', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /resolveAmbientSocialConversation\(currentWorldDay\(state\.world\), currentWorldPeriod\(state\.world\), state\.world\.locationId, state\.flags, state\.world\.dayIndex\)/);
   assert.match(main, /id="market-ambient-social" hidden aria-label="A conversation nearby"/);
   assert.match(main, /id="market-ambient-social-text"/);
+  assert.match(main, /id="market-ambient-social-join"/);
+  assert.match(main, /className = 'daily-ambient-social'/);
+  assert.match(main, /openPersonalActivity\(joinEvent\)/);
+  assert.match(main, /openPersonalActivity\(marketJoinEvent\)/);
+  assert.match(main, /marketJoinButton\.hidden = !marketJoinEvent \|\| marketAlreadyJoined/);
+});
+
+
+test('Ajja and Ajji have deterministic morning and evening conversations at home', async () => {
+  const social = await loadModuleGraph('src/world/ambient-social.ts');
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  for (const period of ['MORNING', 'EVENING']) {
+    const people = world.peopleAt('MONDAY', period, 'home', [], 0);
+    assert.ok(people.some(person => person.id === 'ajja' && person.status === 'around'));
+    assert.ok(people.some(person => person.id === 'ajji' && person.status === 'around'));
+    const event = social.resolveAmbientSocialConversation('MONDAY', period, 'home', [], 0);
+    assert.ok(event);
+    assert.deepEqual(event.participantIds, ['ajja', 'ajji']);
+    assert.match(event.text, /Ajja:/);
+    assert.match(event.text, /Ajji:/);
+    assert.equal(event.joinEvent.category, 'personal');
+    assert.equal(event.joinEvent.choices.length, 3);
+  }
+});
+
+test('Meera, Devika and Ananya converse at the square after the shared-space trial and chapter close', async () => {
+  const social = await loadModuleGraph('src/world/ambient-social.ts');
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const flags = ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete', 'c2-shared-space-2-complete'];
+  const people = world.peopleAt('SATURDAY', 'AFTERNOON', 'square', flags, 26);
+  for (const id of ['ananya', 'meera', 'devika']) {
+    assert.ok(people.some(person => person.id === id && person.status === 'around'), id);
+  }
+  const event = social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 26);
+  assert.ok(event);
+  assert.deepEqual(event.participantIds, ['ananya', 'meera', 'devika']);
+  assert.match(event.text, /Ananya:/);
+  assert.match(event.text, /Meera:/);
+  assert.match(event.text, /Devika:/);
+  assert.match(event.text, /last over/);
+  assert.match(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 33).text, /bench/);
+  assert.match(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 40).text, /coffee/);
+  assert.equal(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags.filter(flag => flag !== 'chapter-two-complete'), 26), null);
+  assert.equal(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags.filter(flag => flag !== 'c2-shared-space-2-complete'), 26), null);
+});
+
+test('Tara, Isha and Rohan meet at the cafe on Wednesday evening after Chapter Two', async () => {
+  const social = await loadModuleGraph('src/world/ambient-social.ts');
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const flags = ['met-tara', 'met-isha', 'met-rohan', 'chapter-two-complete'];
+  const people = world.peopleAt('WEDNESDAY', 'EVENING', 'cafe', flags, 23);
+  for (const id of ['tara-nayak', 'isha-shetty', 'rohan-nayak']) {
+    assert.ok(people.some(person => person.id === id && person.status === 'around'), id);
+  }
+  const event = social.resolveAmbientSocialConversation('WEDNESDAY', 'EVENING', 'cafe', flags, 23);
+  assert.ok(event);
+  assert.deepEqual(event.participantIds, ['tara-nayak', 'isha-shetty', 'rohan-nayak']);
+  assert.match(event.text, /Rohan:/);
+  assert.match(event.text, /Tara:/);
+  assert.match(event.text, /Isha:/);
+
+  const beforeClose = ['met-tara', 'met-isha', 'met-rohan'];
+  assert.equal(social.resolveAmbientSocialConversation('WEDNESDAY', 'EVENING', 'cafe', beforeClose, 16), null);
+  assert.ok(world.peopleAt('WEDNESDAY', 'EVENING', 'cafe', beforeClose, 16).some(person => person.id === 'rohan-nayak'));
+  assert.equal(world.peopleAt('WEDNESDAY', 'EVENING', 'cafe', beforeClose, 16).some(person => person.id === 'tara-nayak' || person.id === 'isha-shetty'), false);
+  assert.ok(world.peopleAt('SATURDAY', 'EVENING', 'nayak-home', flags, 26).some(person => person.id === 'rohan-nayak'));
+});
+
+test('joining an ambient conversation is optional, one-shot for that world day and does not mutate resolver flags', async () => {
+  const social = await loadModuleGraph('src/world/ambient-social.ts');
+  const flags = ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete', 'c2-shared-space-2-complete'];
+  const before = [...flags];
+  const event = social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 26);
+  assert.ok(event?.joinEvent);
+  assert.deepEqual(flags, before);
+  assert.ok(event.joinEvent.completeFlag.startsWith('ambient-social-joined:'));
+  assert.equal(new Set(event.joinEvent.choices.map(choice => choice.flag)).size, 3);
+  assert.equal(event.joinEvent.choices.every(choice => choice.flag.startsWith('ambient-social-choice:')), true);
+  assert.deepEqual(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 26), event);
+  assert.equal(flags.includes(event.joinEvent.completeFlag), false);
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /state\.flags\.includes\(joinEvent\.completeFlag\)/);
+  assert.match(main, /state\.flags\.includes\(marketJoinEvent\.completeFlag\)/);
 });
