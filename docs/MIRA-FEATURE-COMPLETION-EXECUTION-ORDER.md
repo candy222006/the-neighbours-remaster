@@ -633,3 +633,25 @@ Additional branch reconciliation decisions:
 
 Decision: Phase 0 remains in progress because the full current-main integration candidate has not been assembled and the remaining dependencies/overlaps are still awaiting Avi's review. Preserve one fresh-main port per consolidated feature family, retain historical PRs as references, and do not merge without Avi's explicit approval. No combined build, manual playthrough or Android-device test performed.
 
+### Phase 0 exit — 27 Dec 2026
+
+The Phase 0 inventory/reconciliation audit is complete:
+- Current main SHA, all open runtime/design/ownership PRs, exact heads, branch ancestry, known exact-head CI and stacked dependencies have been refreshed.
+- Consolidated candidates and superseded historical branches are identified (#260 over #214/#215; #266 over #228/#258/#259; #262 over old boutique branches; #261→#263/#264/#265 for public destinations).
+- Phone, computer, game, home, economy and presentation overlaps have explicit serial integration rules. No duplicate feature implementation was started.
+- All unresolved merge decisions remain with Avi. Phase 0 completion does not mean branches are merged or combined integration has passed.
+
+**Phase 0 exit condition met:** there is now one reliable feature inventory and a documented integration order. Proceed to Phase 1 while preserving the rule that only Avi approves merges.
+
+### Phase 1 start — connected homes baseline audit — 27 Dec 2026
+
+Before changing home code, current-main source and canon were checked:
+- The canonical six homes are the grandparents' home plus Ananya, Meera, Devika, Shetty and Nayak. The five neighbour-home blueprints already have distinct household layouts, room access levels, hotspots and room-connection data; preserve their authored descriptions and privacy rules.
+- The grandparents' explorer is still a separate four-room implementation on main (living-room, kitchen, veranda, bedroom). Its living room links to all three other rooms; kitchen, veranda and bedroom each link back only to the living room. PR #256 expands this to seven rooms by adding entrance, dining room and back garden with reciprocal graph links.
+- PR #227 supplies the shared room-navigation resolver for the grandparents' registry and neighbour-home registry. It is the correct common navigation foundation, but must be freshly reconciled after #256 and its old three-exit test expectation updated for the expanded graph.
+- Phase 1 must retain first-person, landscape-first presentation and the existing first-person no-player-portrait rule. Room layouts should remain distinct and grounded in the World/Character Bibles; do not invent art assets or change character artwork during the active upload hold.
+- Preserve schedule/invitation/family-only access, resident availability, one-action-per-day rules and existing story flags. Navigation itself must not spend a period; only meaningful room actions may advance time through their owning action handlers.
+- The five neighbour homes already have a visit lifecycle and room-level action validation. The outstanding work is the shared connected-room navigation and deeper household simulation, not replacing their registries or visit model.
+- Next implementation slice: reconcile the seven-room grandparents' graph (#256) with the shared resolver from #227, then run combined graph reachability, reciprocal-edge, access-control, home-hotspot, pet-room and save/load tests. After that, inspect each of the five neighbour homes for disconnected rooms, inaccessible-but-valid rooms, missing return paths and hotspot actions that currently fall through to generic feedback. Do not rewrite authored dialogue/story content.
+
+**Phase 1 status:** in progress. No home code has been merged; #256/#227 remain unmerged and Avi's review authority is unchanged. No combined home test, manual playthrough or Android-device test is claimed.
