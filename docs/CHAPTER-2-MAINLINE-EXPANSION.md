@@ -640,6 +640,188 @@ The scene closes on the ordinary movement of the square. The adults have another
 ---
 
 
+
+## C2-25 — The message for people who are busy
+
+**Provisional window:** Thursday 25 June, evening.  
+**Location:** Nayak home.  
+**Cast:** Kavitha and Sandeep; Tara or Rohan only if their actual schedules place them in the shared room.  
+**Mainline role:** Make absence visible as an ordinary scheduling reality, not a lack of interest or consent.
+
+Kavitha is correcting a stack of school papers at the dining table. Sandeep has a delivery note open on his phone. Neither looks particularly interrupted when Candy arrives; they simply make room for the conversation without pretending they have an entire evening free.
+
+Kavitha has heard that the residents are trying a temporary arrangement in the square. She asks what the notice says, not because she wants a report from Candy, but because she wants to know whether someone who missed the discussion could understand the current plan.
+
+**KAVITHA:** "People are not always absent because they don't care. Sometimes the timing is simply impossible."
+
+Sandeep nods without looking up from the note.
+
+**SANDEEP:** "If you ask everyone to attend one meeting, you mostly hear from the people who can attend that meeting."
+
+Kavitha says that does not mean every decision needs another meeting. It means the residents should be careful about treating silence as agreement. Someone may read the notice later, notice a problem, and need a simple way to say so.
+
+I ask whether they think the arrangement should be delayed until everyone has responded.
+
+**KAVITHA:** "Not necessarily. A temporary trial can begin with the people who are available, as long as it stays temporary and people know how to raise a concern."
+
+Sandeep adds that a plan which waits for perfect attendance may never be tested. But a plan that moves ahead without explaining itself can make people feel that the decision was already made.
+
+They are not arguing. They are describing two risks that can exist at the same time.
+
+**CHOICE**
+
+- **Say the notice should explain what is being tested and how long the trial lasts.**  
+  Kavitha agrees. A person arriving late should be able to understand the current state without hearing the whole history. Sandeep adds that the end date matters; otherwise a temporary arrangement can quietly become permanent.
+
+- **Say people should be able to raise a concern without attending a meeting.**  
+  Kavitha says that is important, but the residents should use an existing contact route rather than creating a new committee or making one neighbour responsible for collecting every response.
+
+- **Say the residents should wait for everyone before changing anything.**  
+  Sandeep understands the instinct, then asks whether waiting is fair to the people who use the space every day and have already described a practical problem. Kavitha suggests a middle ground: make the trial reversible and make the invitation to comment clear.
+
+- **Say you do not know what would be fair.**  
+  Kavitha accepts that. "It is a real question. You don't have to solve it because we have talked about it for five minutes."
+
+A message arrives on Sandeep's phone. He checks it, replies with a short confirmation and puts the phone away.
+
+**SANDEEP:** "A plan should survive people having their own lives."
+
+Kavitha returns to her papers. The scene does not establish a new survey, a group chat or a formal consultation process. It adds one principle to the discussion: people who are not present still deserve an honest explanation, and their absence should not be treated as consent.
+
+---
+
+## C2-26 — A game without a host
+
+**Provisional window:** Friday 26 June, evening.  
+**Location:** Nayak home.  
+**Cast:** Rohan; other family members only if naturally present.  
+**Mainline role:** Give the peer friendship a distinct beat about reciprocity and unstructured time, separate from the optional group game-night logistics.
+
+Rohan has a controller beside him, but the screen is paused. He is looking through a list of games and seems less interested in choosing one than in deciding what kind of evening he wants.
+
+**ROHAN:** "I keep making plans that need a spreadsheet."
+
+I ask what he means.
+
+**ROHAN:** "The game night. Who's coming, which game, how long everyone gets, what happens if someone doesn't like the first one. I thought I was making it easier. Then I spent the whole time checking whether everyone was having fun."
+
+He scrolls once, then puts the phone down.
+
+**ROHAN:** "I want to play something without being the person responsible for the evening."
+
+He asks whether I feel like playing now. It is not an invitation to a large event. There is no list, no start time to announce, and no expectation that the evening has to become a regular plan.
+
+If Candy accepts, Rohan chooses a game with a short first round. He explains the controls without assuming Candy knows them. When Candy makes a mistake, Rohan laughs, but he does not turn it into a lecture. If Candy wins, Rohan asks for another round. If Candy loses, he does not insist that they keep playing until the result changes.
+
+If Candy declines, Rohan accepts it and returns to browsing. The conversation still reaches its point; the friendship is not measured by whether Candy accepts every invitation.
+
+**CHOICE**
+
+- **Ask Rohan to choose the game.**  
+  He picks something he actually wants to play rather than the game he thinks will suit the largest group. He admits that he sometimes hides his own preference behind the word "everyone".
+
+- **Suggest taking turns choosing.**  
+  He likes the idea, but says it should remain a casual arrangement rather than a rule they have to remember. The next choice can be made when they feel like playing again.
+
+- **Ask whether he misses the group nights.**  
+  He says he does. The problem was not the people; it was the feeling that every pause was his responsibility to fill. He wants to host sometimes, not every time.
+
+- **Say you would rather just talk tonight.**  
+  Rohan sets the controller aside. The conversation drifts to a game he used to play, a college friend who keeps recommending difficult titles, and the strange way people can spend twenty minutes choosing something and then play for only ten.
+
+The scene ends without a promise to meet on a fixed evening. Rohan saves the game and leaves the controller where it is.
+
+**ROHAN:** "Next time we can play. Or not. It doesn't need a booking."
+
+The friendship becomes a little more comfortable because neither person has to turn a free evening into an obligation.
+
+---
+
+## C2-27 — The rehearsal that can stop
+
+**Provisional window:** Saturday 27 June, late morning.  
+**Location:** Nayak home, only if Tara's schedule supports the visit.  
+**Cast:** Tara; no group members are invented or assumed present.  
+**Mainline role:** Give Tara a personal continuation that is not another instruction about the shared-space event.
+
+Tara has a recording open on her phone. She plays a short section, stops it, and listens again. The room is quiet after the sound ends.
+
+**TARA:** "I think I have listened to this transition enough times to start hearing problems that aren't there."
+
+She says the group has a working version now. It is not perfect, but everyone understands the arrangement. She is deciding whether to keep rehearsing or leave it alone until the next group session.
+
+I ask whether she is worried that stopping now will make the next rehearsal worse.
+
+**TARA:** "A little. But if I keep changing it on my own, I'll send them a different version every day. Then nobody knows which one we're trying."
+
+She puts the phone down and stretches her fingers. The choice is not whether she cares about the music. It is whether she can trust the work to remain unfinished for a while.
+
+**CHOICE**
+
+- **Tell her to keep the current version until the group hears it together.**  
+  Tara agrees that one shared reference is better than several private revisions. She saves the recording with a clear date and closes the file.
+
+- **Ask whether she still likes the transition.**  
+  She listens once more. "Yes. I just don't know if it is the best version yet." She says that can wait until the group hears it in context.
+
+- **Suggest she send one final note explaining what changed.**  
+  Tara says the group already has the necessary information. She does not send another message merely to soothe her own uncertainty.
+
+- **Say it may be time to stop for today.**  
+  She smiles. "You sound like someone who has heard me play the same eight seconds too many times." She closes the recording.
+
+If Candy has not experienced the earlier optional rehearsal conversation, Tara gives the context herself: the group has been adjusting a transition, and she is satisfied that everyone now understands the current version. She does not claim Candy helped write the earlier message.
+
+The scene ends with Tara choosing to leave the recording alone. She can still care about getting it right without spending the whole day proving that she cares.
+
+---
+
+## C2-28 — Two hours, two different squares
+
+**Provisional window:** Sunday 28 June, morning and late afternoon as two short linked observations; the scene can be resumed after the world advances.  
+**Location:** Town square.  
+**Cast:** Ananya, if scheduled and already introduced; otherwise Candy observes the two time periods independently.  
+**Mainline role:** Bring the first observation phase together before the trial, showing that time of day changes the usefulness of the same layout.
+
+The first visit is quiet. The bench is mostly in shade, and the path is clear. I can see the noticeboard from the entrance, though the lower corner is partly hidden by a branch.
+
+Ananya is there with a folded sheet. She does not open it immediately.
+
+**ANANYA:** "If we judged it now, we'd say the arrangement works."
+
+She looks towards the bench.
+
+**ANANYA:** "But this is not the only hour people use it."
+
+We return later, when the light has shifted. The shade no longer covers the same part of the bench. More people are passing through. Someone stops to read the notice and steps back to let another person pass.
+
+Ananya opens the sheet. The drawing shows two possible positions for the bench. Neither is labelled as final.
+
+**ANANYA:** "I thought I was comparing two layouts. I think I was comparing two times."
+
+She explains that a design can look successful at one hour and awkward at another. The residents do not need to make every hour identical. They do need to know which trade-offs they are accepting.
+
+**CHOICE**
+
+- **Say the arrangement should work reasonably well across the day, even if it is not perfect at one hour.**  
+  Ananya agrees that a shared place should not be optimised for only one routine. She marks the option that preserves the clearest route at the busier time.
+
+- **Say the shaded seat matters because people may need a place to stop.**  
+  She agrees that a seat has value, but asks whether it can remain useful without narrowing the path. She keeps the alternative open for the trial.
+
+- **Say the residents should test both positions before choosing.**  
+  Ananya prefers that to a vote based on drawings. She writes down the two observation times and leaves the final judgement for after people have used the space.
+
+- **Say you are still not sure.**  
+  She folds the paper. "That's allowed. The trial is there because we don't know yet."
+
+The scene does not resolve the layout. It establishes what the trial needs to compare: not one perfect picture against another, but how the space behaves at different hours with people actually using it.
+
+If Candy missed the first observation, the late-afternoon version includes a brief recap of what the morning looked like. It does not claim he attended both visits. If Ananya is absent, the two observations remain available as first-person narration and the choice concerns what Candy notices, not what Ananya decided.
+
+---
+
+
 ## Editorial status
 
 - C2-15 through C2-18 are first-draft mainline candidates. Their provisional windows and fallback casting must be checked against current schedules and resolver priority before implementation.
