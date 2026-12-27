@@ -1,3 +1,16 @@
+## Current handoff override — 27 December 2026 (Chapter Two scene consolidation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest head after this pass:** `56e38355f7b707079912734a5abd456355cb0537`.
+- **Latest exact-head Actions:** workflow run #1673 was queued when checked. Do not claim a pass until it completes on this exact SHA.
+- **Narrative work:** revised `docs/CHAPTER-2-MAINLINE-EXPANSION.md` scenes C2-15 and C2-16. C2-15 now centres on one bounded observation Ajja and Candy actually witness at the square; it no longer repeats the same “different hours / observe before deciding / Candy can choose his own routine” point in several separate endings. C2-16 now uses one distinct tea-stall exchange about choosing routes for actual needs, with Shankar/Basavaraj cast fallback; removed repeated road-closure, familiarity and “notice should be clear” passages that duplicated later scenes.
+- **Current draft size:** 26 candidate scenes remain. A fresh mechanical recount is approximately 43,311 words across the scene sections after the edits. This is all-branch screenplay text, not player-facing route length; it includes alternatives and stage directions. Do not use it as evidence of the approved Chapter Two 5–6-hour target.
+- **Editorial principle:** repeated explanation is not main-story duration. Continue checking the remaining 24 scenes for duplicated beats, distinct dramatic work, and a genuine playable path before expanding the route. The shortest coherent route still needs an explicit count; the eight-hour campaign target remains unmet.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** continue scene-by-scene consolidation of C2-17–C2-40, then integrate the selected mainline progression into the master Chapter Two screenplay and perform the route/knowledge/schedule audit. Dialogue polish remains deferred until the chapter stories are stitched together.
+
+---
+
 ## Current handoff override — 27 December 2026 (Chapter One prologue screenplay draft)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
