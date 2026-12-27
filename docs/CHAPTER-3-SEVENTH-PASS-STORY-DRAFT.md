@@ -11,7 +11,7 @@ All scenes use established characters and locations. No new recurring clients, b
 
 ## C3-V01 — The room has to work on an ordinary Tuesday
 
-**Window:** Week Two or Three; optional.  
+**Window:** Week Two, Tuesday morning; optional.  
 **Location:** Ananya's home.  
 **Cast:** Ananya, Candy.
 
@@ -44,7 +44,7 @@ She adds a small note beside the revised drawing. The work is not finished, but 
 
 ## C3-V02 — Kiran marks the line twice
 
-**Window:** Week Two or Three; optional.  
+**Status:** Integrated into C3-08. Do not schedule as a separate encounter.  
 **Location:** Shetty home.  
 **Cast:** Kiran, Candy.
 
@@ -79,7 +79,7 @@ The scene is a professional detail, not a repair task or an invitation for Candy
 
 ## C3-V03 — Deepa changes the order
 
-**Window:** Week Three; optional.  
+**Window:** Week Three, Saturday morning; optional.  
 **Location:** Shetty home.  
 **Cast:** Deepa, Candy.
 
@@ -112,7 +112,7 @@ The task remains hers. Candy has not become responsible for school communication
 
 ## C3-V04 — Devika gives a deadline an honest answer
 
-**Window:** Week Three or Four; optional.  
+**Window:** Week Four, Thursday evening; optional.  
 **Location:** Devika's home.  
 **Cast:** Devika, Candy.
 
@@ -145,7 +145,7 @@ She sends the reply and closes the calendar. No new client or legal case is name
 
 ## C3-V05 — Tara and Rohan hear the same rehearsal differently
 
-**Window:** Week Three or Four; optional.  
+**Window:** Week Three, Friday evening; optional.  
 **Location:** Nayak home.  
 **Cast:** Tara, Rohan, Candy.
 
@@ -181,6 +181,11 @@ Rohan suggests that they ask another group member for a first impression when th
 They save the recording and move on. The disagreement is useful because they can explain what they hear without turning it into a conflict about their friendship. Isha's and Tara's friendship-only boundaries remain unchanged; no romance route is implied.
 
 ---
+
+## Integration status
+
+- C3-V02 — Kiran marks the line twice — is integrated into C3-08's drawing-check and route-choice scene. It is not a separate encounter.
+- C3-V01, C3-V03, C3-V04 and C3-V05 remain optional companion scenes with schedule-aligned windows. They do not gate the main-story outcomes.
 
 ## Integration notes
 
