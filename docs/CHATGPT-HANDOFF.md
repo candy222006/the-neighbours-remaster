@@ -1,3 +1,12 @@
+## Computer Spreadsheets app — 27 December 2026
+
+- **Branch:** `feature/computer-spreadsheets`, based on main `c826c4c301bae658492c2b7e5fc8874bf54b4787`.
+- **Implementation:** adds `src/world/computer-spreadsheets.ts` and a desktop Spreadsheets app with up to 10 workbooks, rename/delete, an 8-column × 12-row editable grid, cell selection and a formula bar.
+- **Formula support:** arithmetic, parentheses, cell references, ranges, and SUM, AVERAGE, MIN, MAX and COUNT. Formula errors are shown safely; formulas are parsed without eval.
+- **Persistence:** workbook data is stored per save slot in existing `state.flags`; no save-schema migration. Limits are 10 workbooks, 96 cells each, 48-character titles and 180-character cell inputs.
+- **Scope:** offline, no world-time advancement, story/relationship/economy changes, new dependencies or artwork. Tests cover formula calculation, aggregate ranges, error handling, validation and persistence.
+- **Status:** implementation committed; draft PR and exact-head CI pending. No manual playthrough or device test claimed.
+
 ## Current handoff override — 27 December 2026 (C2-14 knowledge-gated close wording)
 
 - **Audit finding:** runtime `src/story/chapter-two-close.ts` correctly requires both a meeting flag and supporting personal-arc/choice knowledge before adding Meera, Devika or Ananya reflections. The C2-14 script wording could be read as adding those reflections after a meeting alone.

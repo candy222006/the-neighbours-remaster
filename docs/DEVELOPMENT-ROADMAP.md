@@ -1,3 +1,7 @@
+## Computer Spreadsheets app — 27 December 2026
+
+Added a desktop spreadsheet workspace on branch `feature/computer-spreadsheets`: up to 10 save-slot workbooks, editable 8×12 cells, formula bar, rename/delete, safe formula parser with arithmetic, cell references, ranges and SUM/AVERAGE/MIN/MAX/COUNT. Offline; existing save flags; no schema migration or story/time/economy changes. Draft PR and exact-head CI pending.
+
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
 PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.

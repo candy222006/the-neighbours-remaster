@@ -39,6 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { columnLabel, createSpreadsheetId, getCellDisplay, getSpreadsheets, MAX_CELL_INPUT, MAX_SHEET_TITLE, MAX_SPREADSHEETS, saveSpreadsheets, SHEET_COLUMNS, SHEET_ROWS, type Spreadsheet } from './world/computer-spreadsheets';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -209,6 +210,8 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
 let selectedPhoneCalendarDay = '';
 let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
+let activeSpreadsheetId = '';
+let selectedSpreadsheetCell = 'A1';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -3147,7 +3150,8 @@ function renderComputerDesktop(): void {
     { id: 'projects', title: 'PROJECTS', detail: 'Personal work and saved tasks', icon: '▤' },
     { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
     { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' },
-    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' }
+    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' },
+    { id: 'sheets', title: 'SHEETS', detail: 'Workbooks, cells and formulas', icon: '▦' }
   ] as const;
   for (const app of apps) {
     const button = document.createElement('button');
@@ -3181,7 +3185,7 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes'): void {
+function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes' | 'sheets'): void {
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -3198,6 +3202,7 @@ function renderComputerApp(): void {
   else if (activeComputerApp === 'browser') renderComputerBrowser(content);
   else if (activeComputerApp === 'files') renderComputerFiles(content);
   else if (activeComputerApp === 'notes') renderComputerNotes(content);
+  else if (activeComputerApp === 'sheets') renderComputerSpreadsheets(content);
 }
 
 function renderComputerProjects(container: HTMLElement): void {
@@ -3230,6 +3235,96 @@ function renderComputerProjects(container: HTMLElement): void {
     card.append(title, detail, action);
     container.append(card);
   }
+}
+
+function renderComputerSpreadsheets(container: HTMLElement): void {
+  let sheets = getSpreadsheets(state.flags);
+  const heading = document.createElement('h3');
+  heading.textContent = 'Spreadsheets';
+  const intro = document.createElement('p');
+  intro.textContent = 'A private offline workspace for lists, plans and calculations. Formulas recalculate whenever you change a cell.';
+  container.append(heading,intro);
+  const toolbar=document.createElement('div');
+  toolbar.className='computer-sheets-toolbar';
+  const titleInput=document.createElement('input');
+  titleInput.type='text';titleInput.maxLength=MAX_SHEET_TITLE;titleInput.placeholder='New workbook name';
+  titleInput.setAttribute('aria-label','New workbook name');
+  const create=document.createElement('button');
+  create.type='button';create.textContent='＋ NEW WORKBOOK';create.disabled=sheets.length>=MAX_SPREADSHEETS;
+  create.addEventListener('click',()=>{
+    const title=titleInput.value.trim()||'Untitled spreadsheet';
+    const workbook:Spreadsheet={id:createSpreadsheetId(),title:title.slice(0,MAX_SHEET_TITLE),updatedAt:Date.now(),cells:{}};
+    const result=saveSpreadsheets(state.flags,[...sheets,workbook]);
+    if(!result.saved){toast('Could not create workbook.');return;}
+    state.flags=result.flags;activeSpreadsheetId=workbook.id;selectedSpreadsheetCell='A1';save(true);renderComputerApp();toast('Workbook created.');
+  });
+  toolbar.append(titleInput,create);container.append(toolbar);
+  sheets=getSpreadsheets(state.flags);
+  const selected=sheets.find(item=>item.id===activeSpreadsheetId);
+  if(!selected){
+    const list=document.createElement('div');list.className='computer-sheets-list';
+    if(!sheets.length){
+      const empty=document.createElement('p');empty.className='computer-sheets-empty';empty.textContent='No workbooks yet. Create one to start a budget, plan, inventory or any table you need.';list.append(empty);
+    }
+    for(const workbook of [...sheets].sort((a,b)=>b.updatedAt-a.updatedAt)){
+      const card=document.createElement('article');card.className='computer-sheets-card';
+      const open=document.createElement('button');open.type='button';open.className='computer-sheets-open';
+      const name=document.createElement('strong');name.textContent=workbook.title;
+      const meta=document.createElement('small');meta.textContent=Object.keys(workbook.cells).length+' filled cells · edited '+new Date(workbook.updatedAt).toLocaleDateString();
+      open.append(name,meta);open.addEventListener('click',()=>{activeSpreadsheetId=workbook.id;selectedSpreadsheetCell='A1';renderComputerApp();});
+      const remove=document.createElement('button');remove.type='button';remove.className='computer-sheets-delete';remove.textContent='DELETE';
+      remove.addEventListener('click',()=>{if(!window.confirm('Delete “'+workbook.title+'”? This cannot be undone.'))return;const result=saveSpreadsheets(state.flags,sheets.filter(item=>item.id!==workbook.id));if(!result.saved)return;state.flags=result.flags;save(true);renderComputerApp();});
+      card.append(open,remove);list.append(card);
+    }
+    container.append(list);return;
+  }
+  const workbookBar=document.createElement('div');workbookBar.className='computer-sheets-workbook-bar';
+  const back=document.createElement('button');back.type='button';back.textContent='← ALL WORKBOOKS';back.addEventListener('click',()=>{activeSpreadsheetId='';renderComputerApp();});
+  const rename=document.createElement('input');rename.type='text';rename.maxLength=MAX_SHEET_TITLE;rename.value=selected.title;rename.setAttribute('aria-label','Workbook title');
+  const renameButton=document.createElement('button');renameButton.type='button';renameButton.textContent='RENAME';
+  renameButton.addEventListener('click',()=>{const title=rename.value.trim();if(!title){toast('Workbook needs a title.');return;}const result=saveSpreadsheets(state.flags,sheets.map(item=>item.id===selected.id?{...item,title,updatedAt:Date.now()}:item));if(!result.saved){toast('Could not rename workbook.');return;}state.flags=result.flags;save(true);renderComputerApp();});
+  workbookBar.append(back,rename,renameButton);container.append(workbookBar);
+
+  const activeCell=selectedSpreadsheetCell;
+  const formulaBar=document.createElement('div');formulaBar.className='computer-sheets-formula-bar';
+  const nameBox=document.createElement('strong');nameBox.textContent=activeCell;
+  const fx=document.createElement('span');fx.textContent='fx';
+  const editor=document.createElement('input');editor.type='text';editor.maxLength=MAX_CELL_INPUT;editor.value=selected.cells[activeCell]??'';editor.placeholder='Enter a value or formula, e.g. =SUM(A1:A4)';editor.setAttribute('aria-label','Selected cell value or formula');
+  const apply=document.createElement('button');apply.type='button';apply.textContent='APPLY';
+  const applyValue=()=>{
+    const value=editor.value;
+    if(value.length>MAX_CELL_INPUT){toast('Cell content is too long.');return;}
+    const cells={...selected.cells};
+    if(value==='')delete cells[activeCell];else cells[activeCell]=value;
+    const result=saveSpreadsheets(state.flags,sheets.map(item=>item.id===selected.id?{...item,cells,updatedAt:Date.now()}:item));
+    if(!result.saved){toast('Could not save this cell.');return;}
+    state.flags=result.flags;save(true);renderComputerApp();
+  };
+  apply.addEventListener('click',applyValue);
+  editor.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();applyValue();}});
+  formulaBar.append(nameBox,fx,editor,apply);container.append(formulaBar);
+  const gridWrap=document.createElement('div');gridWrap.className='computer-sheets-grid-wrap';
+  const grid=document.createElement('table');grid.className='computer-sheets-grid';grid.setAttribute('aria-label','Spreadsheet grid');
+  const head=document.createElement('thead'),headRow=document.createElement('tr');
+  const corner=document.createElement('th');corner.textContent='';headRow.append(corner);
+  for(let col=0;col<SHEET_COLUMNS;col++){const th=document.createElement('th');th.textContent=columnLabel(col);headRow.append(th);}
+  head.append(headRow);grid.append(head);
+  const body=document.createElement('tbody');
+  for(let row=1;row<=SHEET_ROWS;row++){
+    const tr=document.createElement('tr');const rowHead=document.createElement('th');rowHead.textContent=String(row);tr.append(rowHead);
+    for(let col=0;col<SHEET_COLUMNS;col++){
+      const cell=columnLabel(col)+row,td=document.createElement('td'),button=document.createElement('button');
+      button.type='button';button.className='computer-sheets-cell'+(cell===activeCell?' is-selected':'');
+      const display=getCellDisplay(selected,cell);button.textContent=display||' ';
+      button.title=cell+': '+(selected.cells[cell]??'empty');
+      if(display.startsWith('#'))button.classList.add('has-error');
+      button.addEventListener('click',()=>{selectedSpreadsheetCell=cell;renderComputerApp();const next=document.querySelector<HTMLInputElement>('.computer-sheets-formula-bar input');next?.focus();next?.select();});
+      td.append(button);tr.append(td);
+    }
+    body.append(tr);
+  }
+  grid.append(body);gridWrap.append(grid);container.append(gridWrap);
+  const footer=document.createElement('p');footer.className='computer-sheets-help';footer.textContent='Select a cell, enter text or a formula above, then press Apply. Supported formulas: + − × ÷, parentheses, cell references and SUM, AVERAGE, MIN, MAX, COUNT ranges.';container.append(footer);
 }
 
 function renderComputerNotes(container: HTMLElement): void {
