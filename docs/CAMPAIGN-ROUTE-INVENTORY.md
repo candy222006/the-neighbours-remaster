@@ -139,3 +139,14 @@ Current selected-branch route-text estimates: **38,422 shortest / 38,795 represe
 C2-29 gained 192 words showing two unnamed passers-by using the tree-side shade for brief pauses without taking the bench. This deepens the scene's distinct observation without creating a designated waiting area or new NPC relationship.
 
 Current selected-branch route-text estimates: **38,422 shortest / 38,795 representative / 39,165 longest** (about **2 h 40 min / 2 h 42 min / 2 h 43 min** at 240 wpm). Full-section inventory: **49,716 words** across 39 designated mainline units, including all branches and author-facing text. The shortest estimate remains 33,578 words below the 72,000-word minimum. These are screenplay estimates, not measured playtime.
+
+
+## Chapter Two corrected full-attendance content sweep — 28 December 2026
+
+The previous 24,405 / 25,280 / 27,799 first-pass estimate was undercounted: the parser stopped at the first writer-only variation block in some scenes and skipped later player-facing narration/dialogue. A corrected parser now returns **38,576 shortest / 38,760 representative / 38,832 longest words** across all 39 designated mainline screenplay units (about **2 h 41 min / 2 h 42 min / 2 h 42 min** at 240 wpm).
+
+This is a **full-attendance content sweep**, not a mandatory or typical route. It assumes the player attends all 39 designated mainline scenes, includes both C2-28 periods, selects one branch at each of seven major choices, and uses one conditional callback path per state. It excludes author/continuity notes, first-meeting recovery alternatives on the already-introduced path, all `FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT` blocks, genuinely optional C2-04/C2-13/C2-41, and legacy source sections already integrated into mainline scenes. It assumes the full authored cast is available for C2-01/C2-12; the actual runtime presence gates may shorten those scenes. Missing a designated mainline scene also shortens the player's experience, while its later recap preserves continuity.
+
+The 5–6-hour Chapter Two content target is still unmet by approximately **33,400–47,800 words**. Do not claim the chapter is five or six hours, and do not relabel optional scenes as mandatory to inflate the number. The next expansion must deepen distinct resident/family arcs and new consequences rather than repeat the shared-square discussion.
+
+**Next writing target:** expand Meera's independent photo-essay progression from the C2-61 seed, then deepen Ananya's client-room follow-through without merging it with her shared-square layout work. Continue the family and younger-resident arcs where a distinct character decision is still missing. Re-run this same full-attendance parser after each meaningful batch.
