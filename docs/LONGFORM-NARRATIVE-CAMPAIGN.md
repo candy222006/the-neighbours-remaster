@@ -201,6 +201,10 @@ The following companion screenplay files add substantial scene material to the c
 
 These are not locked canon, not implemented, and their schedule windows remain provisional. They should be integrated with the master chapter scripts after the full first-draft writing target is reached.
 
+Additional second first-draft sequences:
+- `docs/CHAPTER-3-SECOND-PASS-STORY-DRAFT.md` — eleven additional scenes continuing Meera's photo-essay decision, consent and commercial negotiation, alongside Ananya, Devika, Deepa, Rohan and Tara.
+- `docs/CHAPTER-4-SECOND-PASS-STORY-DRAFT.md` — twelve additional scenes expanding Lakshmi and Nandini's visit, the grandparents' independent routines, and the ensemble's competing commitments.
+
 ## 5. Chapters Three to Seven — campaign direction
 
 These are story engines and character trajectories, not finished scripts. They should be refined only after Chapter Two's systems and pacing are playable.
