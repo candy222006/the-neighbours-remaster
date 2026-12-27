@@ -615,30 +615,54 @@ She puts the phone in her bag and continues along the path. The conversation doe
 
 
 ## C3-10 — A sentence that can be understood
+
 **Window:** Week Three, Thursday evening; optional.  
 **Location:** Devika's home.  
-**Cast:** Devika; Meera may be present only if the scene explicitly establishes the meeting.  
-**Thread:** Plain-language usage terms.
+**Cast:** Devika; Candy. Meera is not physically present. If Candy has met Meera, Devika has received a short written question from her.  
+**Thread:** Plain-language usage terms, without creating a legal retainer or an unscheduled meeting.
 
-Meera asks Devika a narrow question about how to make a written permission request clear. Devika makes the boundary explicit: she is not taking on the publication's contract or providing professional representation. She can help Meera identify what the wording should communicate in ordinary language.
+Devika has a short message open on her phone. It is from Meera, who wants to make sure a written permission request is clear before she asks anyone whether a photograph may be used.
 
-**DEVIKA:** What do you want the person to understand before they say yes?
+Devika reads the question once, then puts the phone down.
 
-**MEERA:** Where the image might appear. Whether it can be cropped. Whether it can be used again later.
+**DEVIKA:** She wants to know what a person should understand before they say yes. That's a sensible question.
 
-**DEVIKA:** Then say those things. Don't hide them in a paragraph that sounds official.
+If Candy has met Meera, Devika explains that the question concerns the photograph of the person under the awning. If Candy has not met Meera, the message is not treated as a personal introduction; Devika simply explains the general wording problem without claiming Candy knows the photographer.
 
-She suggests that Meera state the intended use, where the image may appear, whether editing or reuse is allowed, and how the person can decline. The final form and any professional terms remain Meera's responsibility.
+Devika is not taking on the publication's contract or providing professional representation. She is helping identify what the wording should communicate in ordinary language.
+
+**DEVIKA:** What does the person need to know before agreeing? Where the image might appear. Whether it can be cropped. Whether it can be used again later.
+
+She types a short reply to Meera, then reads it aloud before sending.
+
+**DEVIKA:** Say those things. Don't hide them in a paragraph that sounds official.
+
+She suggests that the request state the intended use, where the image may appear, whether editing or reuse is allowed, and how the person can decline. The final form and any professional terms remain Meera's responsibility.
 
 **CHOICE**
-- Emphasise that a person should be able to say no easily.  
-  **DEVIKA:** Yes. A request that makes refusal awkward is not a very good request.
-- Ask whether the wording needs to sound formal.  
-  **DEVIKA:** It needs to be clear. Formality is not a substitute for clarity.
-- Say Meera can explain it in person.  
-  **DEVIKA:** She can. Written terms still help everyone remember what was agreed.
+- **Emphasise that a person should be able to say no easily.**  
+  **CANDY:** They should not have to explain why they don't want their photograph used.  
+  **DEVIKA:** Yes. A request that makes refusal awkward is not a very good request.  
+  Devika adds one plain sentence saying that declining will not affect the person's relationship with Meera or the way she treats them.
 
-Devika returns to her own work. Her help is bounded and voluntary.
+- **Ask whether the wording needs to sound formal.**  
+  **CANDY:** Would a more official-sounding message make people take it seriously?  
+  **DEVIKA:** It needs to be clear. Formality is not a substitute for clarity.  
+  She removes one phrase that sounds legal but does not explain anything.
+
+- **Say Meera can explain it in person.**  
+  **CANDY:** She could tell them what she wants to use it for.  
+  **DEVIKA:** She can. Written terms still help everyone remember what was agreed.  
+  Devika keeps the short written outline and says Meera can explain it in her own words when she asks.
+
+Devika sends the reply and closes the message. She has not approved the publication contract, drafted a legal agreement or taken responsibility for the permission process. She has helped make the question understandable.
+
+**DEVIKA:** Clear wording doesn't guarantee someone will say yes. It gives them a fair chance to decide.
+
+She returns to her own work. Her help is bounded and voluntary.
+
+**Continuity and consequence:** Meera is not physically present and no co-presence is invented. If Candy has not met Meera, this optional scene does not set a meeting flag or imply a prior relationship. Devika's note is practical language guidance, not legal representation or a contract approval.
+
 
 ## C3-11 — Two layouts, one room
 **Window:** Week Three, Tuesday morning; main story anchor.  
