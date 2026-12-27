@@ -767,8 +767,6 @@ Rohan says he had assumed the pause was the problem. Tara explains that the cue 
 
 She sends the group one short note with the revised cue and a reference recording. She does not apologise for changing the arrangement or blame anyone for misunderstanding it.
 
-She sends the group one short note with the revised cue and a reference recording. She does not apologise for changing the arrangement or blame anyone for misunderstanding it.
-
 A few days later, Tara and Rohan try the revised section in the order the group will use. The cue is clearer, but the transition still feels awkward when the previous section ends too loudly. Tara listens once, then asks for the volume to come down slightly before the pause.
 
 **ROHAN:** That's a different problem from the one we started with.
