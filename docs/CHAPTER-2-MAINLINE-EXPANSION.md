@@ -512,11 +512,15 @@ The drawings stay in their sleeve. They are ready to be tested, not ready to be 
 **Provisional window:** Wednesday 24 June, evening.  
 **Location:** Shetty home, where Kabir and Kiran are both scheduled to be present.  
 **Cast:** Kabir and Kiran; Deepa is not assumed to be present.  
-**Mainline role:** Give Kabir's model-town arc a mainline step while letting Kiran offer questions rather than taking ownership of the child's project.
+**Mainline role:** Give Kabir's model-town arc a mainline step while letting Kiran offer questions rather than taking ownership of the child's project. The model should reveal Kabir's own priorities, not become a miniature version of the adults' shared-space discussion.
 
 Kabir has arranged cardboard pieces across the floor. A folded rectangle is a road. A small paper bus keeps getting stuck beside a tree made from a scrap of green card. Two buildings sit at the far end, close enough that the road has to turn sharply between them.
 
+The model is not neat in the way a finished school display might be. There are pencil marks where something used to stand, a strip of tape holding one corner together and a small pile of spare pieces beside Kabir's knee. He has left an open patch near the tree. It is not labelled. When I ask what it is for, he says he has not decided yet.
+
 **KABIR:** This is the road. The bus comes here. It has to turn.
+
+He pushes the bus along the folded cardboard. Its front edge catches against the tree. He tries again, turning the bus more sharply. One wheel slips off the road.
 
 Kiran is nearby, finishing a short note on his phone. He looks over when the bus gets stuck again.
 
@@ -530,7 +534,9 @@ Kiran crouches beside the model, but does not touch it.
 
 **KABIR:** Let the bus turn. And people should still be able to walk there.
 
-Kiran asks whether the bus needs the whole width or whether the turn itself is the problem. Kabir tries moving the tree. The bus gets through, but the open patch becomes smaller. He moves it back and tries a different angle.
+**KIRAN:** Does the bus need the whole width, or is the turn itself the problem?
+
+Kabir thinks about it. He moves the tree. The bus gets through, but the open patch becomes smaller. He moves the tree back and tries a different angle.
 
 **KIRAN:** You changed two things at once. Now you don't know which one helped.
 
@@ -540,58 +546,81 @@ I ask whether he wants Kiran to help him draw the road.
 
 **KABIR:** I can draw it. I want to know if it makes sense.
 
-Kiran says he can ask questions, but Kabir is the person building the model. He will not choose the layout for him.
+Kiran says he can ask questions, but Kabir is the person building the model. He will not choose the layout for him. He asks Kabir whether the bus is meant to represent a large vehicle or simply the bus he imagines travelling through his town.
 
-**CHOICE**
+**KABIR:** A normal bus. Not a giant one.
+
+**KIRAN:** Then test it with the bus you have. You don't need to make the road wide enough for something you haven't put in the model.
+
+Kabir considers that. He uses a ruler to check the narrowest point, then compares it with the width of the paper bus. He does not announce a measurement. He just looks at the two and decides to shift the bend a little.
+
+**CHOICE — What do you pay attention to?**
 
 - **Ask Kabir which part of the model he most wants to keep.**  
-  Kabir points to the open patch. He wants the bus to turn without taking away the place where he can add something later.
+  Kabir points to the open patch. He wants the bus to turn without taking away the place where he can add something later.  
+  **CANDY:** Then maybe the road has to fit around that, not take it over.  
+  **KABIR:** Yes. I don't want everything to become road.  
+  He keeps the tree where it is and works on the bend instead.
 
 - **Ask Kiran what he notices about the route.**  
-  Kiran says the turn is the tight point. He can identify what he sees, but the best arrangement depends on what Kabir wants the model to do.
+  Kiran says the turn is the tight point. He can identify what he sees, but the best arrangement depends on what Kabir wants the model to do. He suggests testing one change at a time so Kabir can tell what helped.  
+  Kabir moves the road strip slightly and tries the bus again. It catches less, though it still needs a careful turn.
 
 - **Suggest widening the road and moving the tree.**  
-  Kabir tests it. The bus turns more easily, but he says the model looks less like the town he imagined. He decides to try a smaller change instead.
+  Kabir tests it. The bus turns more easily, but the open patch almost disappears and the model looks less like the town he imagined.  
+  **KABIR:** It works for the bus, but I don't like the whole thing now.  
+  He restores the tree and tries a smaller change. The suggestion was possible, but it was not the choice he wanted.
 
 - **Leave them to work it out.**  
-  Kiran returns to his note. Kabir keeps testing the turn, changing one piece at a time.
+  Kiran returns to his note. Kabir keeps testing the turn, changing one piece at a time. He moves the road, pushes the bus through, then shifts the tree back when he sees that the open patch is too small. Nobody treats his quiet concentration as a problem to solve.
 
 Kabir moves the tree by a small amount and redraws the bend. The bus passes through. The open patch is smaller than before, but it is still there.
 
 **KABIR:** It works now. I might change it again later.
 
-Kiran nods. He says that is the advantage of a model: Kabir can test a choice without pretending the first version is permanent.
+Kiran looks at the route without touching it.
 
-He checks the time and returns to his work. Before he leaves the room, he tells Kabir that the model is clear enough for someone else to understand the route. He does not call it finished.
+**KIRAN:** That's a useful version. Not a final answer. A version you can test.
 
-When Kiran has gone, Kabir looks at the bus again.
+I ask whether he would make the same choice in a real place.
+
+**KIRAN:** A model can show a question. A real path has people, weather and surfaces that cardboard can't copy. I wouldn't treat one as proof of the other. But it can help you notice what you need to ask.
+
+He says that a drawing or model is useful when it helps people explain what they are trying to do. It becomes misleading when someone forgets what has been left out. Kabir's model has one bus, one tree and a few buildings. A real town has people arriving from different directions, carrying different things, at different times. The model cannot represent all of that, and it does not have to.
+
+Kiran checks the time and returns to his work. Before he leaves the room, he tells Kabir that the route is clear enough for someone else to understand what he is testing. He does not call it finished or offer to redraw it.
+
+When Kiran has gone, Kabir looks at the bus again. He picks it up and holds it above the road, checking the turn from a slightly different angle.
 
 **KABIR:** Do you think it's good?
 
 The question is not really about the cardboard. He wants to know whether the idea makes sense before he changes it again.
 
-**CHOICE**
+**CHOICE — How do you answer him?**
 
 - **Tell him the route is easier to understand now.**  
+  **CANDY:** I can see where the bus is going now. The turn makes more sense.  
   Kabir smiles and puts the bus beside the road. He decides to keep this version for the moment.
 
 - **Ask him to explain the route without pointing at the model.**  
-  He tries. He gets stuck once, then explains where the road turns and why the open patch matters. He decides to add one small label later.
+  He tries. He gets stuck once, then explains where the road turns and why the open patch matters.  
+  **KABIR:** I should add one small label. Not too many.  
+  He finds a scrap of paper and writes the name of the road in careful letters.
 
 - **Say the model belongs to him, so he can change it when he wants.**  
-  Kabir nods. He seems relieved that he does not have to defend every choice.
+  **CANDY:** You don't have to defend every version. You can change it if you think of something better.  
+  Kabir nods. He seems relieved that he does not have to keep the current arrangement just because it finally works.
 
 - **Suggest leaving it overnight before changing anything else.**  
-  He agrees. The next time he looks at it, he may notice something new.
+  **CANDY:** Maybe look at it again tomorrow before you move anything.  
+  **KABIR:** I might notice something.  
+  He puts the spare pieces in a small pile but leaves the model where it is.
 
-I ask whether Kiran would make the same choice in a real place.
-
-**KIRAN:** A model can show a question. A real path has people, weather and surfaces that cardboard can't copy. I wouldn't treat one as proof of the other.
-
-Kabir keeps the bus beside the road. He has made one decision, but the town is still his to change.
+He asks whether I think the town needs a bigger bus stop. I say I have not seen enough of his model to know. He says he has not decided where the bus should stop either. It can wait.
 
 The model remains Kabir's. Kiran has not become its co-owner, and Candy has not been asked to settle the design. The scene gives Kabir a visible step in his own project while preserving the difference between a child's model and a real shared space.
 
+**Continuity and consequence:** Preserve the selected response as a light callback to Kabir's model-building, not as a score or adult approval. Kabir's choices remain his. Kiran can offer questions during this scheduled Wednesday-evening visit, but do not make him the model's designer or use this scene to claim that a cardboard layout validates a real-world path.
 
 
 ## C2-21 — The work that cannot be promised
