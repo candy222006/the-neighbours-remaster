@@ -1889,6 +1889,20 @@ Kiran agrees. He says people who use a place may know exactly what feels awkward
 
 The disagreement ends without a winner. Kiran keeps the technical question separate. Devika keeps the wording honest. Neither asks Candy to carry the concern to another resident.
 
+
+Kiran says he is comfortable disagreeing with the layout, but he does not want the residents to mistake his concern for a technical conclusion. Devika agrees that the distinction needs to remain visible.
+
+**KIRAN:** "If I say the route feels narrow, that's an observation. If I say the paving is unsafe, that's a different statement. I shouldn't use the second one unless I've actually assessed it."
+
+Devika says the same care applies to the notice. It should not use the word "approved" when the residents have only tried an arrangement. It should not say "maintained" when nobody has accepted a maintenance role.
+
+I ask whether being precise makes the discussion slower.
+
+**DEVIKA:** "Sometimes. It also prevents people from spending the next month arguing about what they thought they agreed to."
+
+Kiran says he would rather have a small disagreement now than a confident statement that later needs to be withdrawn. Neither wants the residents to become afraid of making a decision. They simply want the decision to describe what has actually happened.
+
+The conversation ends with the technical concern recorded separately and the layout question still open. Both can move forward without pretending to be the same problem.
 ---
 
 ## C2-34 — A sketch with two honest limits
@@ -1962,6 +1976,27 @@ She does have a preference, but she is careful to say why. She prefers the layou
 
 Ananya marks her preferred option with a small note, not a tick. She is willing to be clear about her view without pretending that the residents have already accepted it.
 
+
+Ananya says that if she were designing a private room, she could ask the person who owns it what matters most. A shared square has no single owner in the conversation, and a resident's preference may change depending on the time of day.
+
+**ANANYA:** "I can ask people what they want. I can't promise that every answer can fit."
+
+She explains that this is not a failure of consultation. It is the reality of limited space. The residents need to see which uses compete and decide which trade-offs they can accept.
+
+I ask whether she would be comfortable if they chose the option she had not recommended.
+
+**ANANYA:** "Yes. I'd rather they choose it knowing what it changes than choose mine because the drawing looks more finished."
+
+She points to the two notes under the sketches. One describes the clearer route; the other describes the more comfortable seat. She says those are not moral positions. A person who wants shade is not selfish, and a person who wants more room to pass is not unfriendly.
+
+**CHOICE — How should Ananya present her preference?**
+
+- **State it clearly and explain why.** She says that is honest and gives the residents something concrete to consider.
+- **Wait until the trial has been observed.** She says she can do that, but does not want to pretend she has no professional view.
+- **Ask residents to describe their own priorities first.** She likes this because it prevents her drawing from setting the terms of the discussion.
+- **Show the trade-offs without ranking them.** She says that is a useful first step, though the residents may still ask for a recommendation later.
+
+She leaves the two options side by side. Neither is labelled the answer.
 ---
 
 ## C2-35 — The wording before the trial
@@ -2035,6 +2070,22 @@ She reads the page one more time. The revised wording is less impressive than th
 
 She puts the notice with the agreement draft, keeping the two documents separate.
 
+
+Devika asks whether I think a resident should be able to refuse a voluntary contribution without explaining why. I say yes.
+
+**DEVIKA:** "Then the wording should not ask for a reason."
+
+She says a person may be away, busy, unable to contribute, or simply unwilling to take on another task. The residents do not need to know the private reason in order to respect the answer.
+
+She is careful not to turn this into a discussion about money when no shared expense has been agreed. The current trial requires no new contribution. If a future expense is proposed, it should be a separate decision with a clear amount, purpose and way to decline.
+
+I ask whether that sounds too formal for neighbours.
+
+**DEVIKA:** "Clarity is not the same as formality. You can be kind and still say exactly what you mean."
+
+She removes a sentence that says residents "will help maintain the area when needed." It is broad enough to sound generous and broad enough to become an expectation.
+
+The replacement says that residents may share observations and that any future maintenance arrangement would be discussed separately. The distinction is small on the page, but it prevents the trial from quietly becoming a job.
 ---
 
 ## C2-36 — The day before the trial
@@ -2106,6 +2157,25 @@ The resident looks towards the bench and then back at the notice. Nothing else n
 
 Candy is free to leave. The next day will belong to the residents and to anyone who happens to use the square.
 
+
+The resident asks what would happen if the trial revealed that the bench should return to its earlier position. I say then the residents could move it back.
+
+**RESIDENT:** "Good. We should be able to say that without calling the trial a failure."
+
+They explain that the point of trying something is not to defend it afterwards. If the residents discover that the arrangement creates a new inconvenience, they should be able to reverse it. If they discover that one part works and another does not, they can keep the useful part and change the rest.
+
+I ask whether people might become frustrated by a process that keeps changing.
+
+The resident says they might, which is why the changes should be limited and explained. Constantly moving things without a reason would make the square confusing. A small number of deliberate tests is different from improvising every day.
+
+**CHOICE — What should make a change worth trying?**
+
+- **A repeated observation from more than one time of day.** The resident says that is useful, though a single serious concern may still need attention.
+- **A practical difficulty that can be described clearly.** They agree; a person should not need a perfect solution to raise a problem.
+- **A change that can be reversed without expense or damage.** They like this as a principle for the current trial.
+- **A preference shared by most residents.** They say preference matters, but it should not override a clear access or safety concern.
+
+The resident says the trial should leave the square easier to understand, not harder. If the residents cannot explain what changed and why, they should pause before changing anything else.
 ---
 
 
