@@ -2033,6 +2033,207 @@ The small seat has not been permanently assigned to one place. Nobody has been g
 
 **Continuity and consequence:** The seat's position is a temporary household detail, not a new furniture system or player chore. The conversation about the longer stay should reinforce that Candy is welcome without making family time an obligation. Ajja and Ajji remain affectionate and comfortable disagreeing; neither needs to become a source of constant wisdom or exposition.
 
+## C2-42 — The shade changes before the day does
+
+**Provisional window:** Thursday 18 June, morning.  
+**Location:** Shetty home, veranda.  
+**Cast:** Deepa; Candy. Kabir is not assumed to be present.  
+**Mainline role:** Give Deepa a distinct main-story perspective on shade, plants and the needs of people who use the square, without turning her into its gardener or organiser.
+
+Deepa is moving two pots away from the edge of the veranda. One has a new shoot; the other has leaves with small rain marks. A school folder is open on the table, and a steel tumbler sits beside it. She shifts the first pot, checks the soil with one finger and turns it a little so the leaves face the light.
+
+**DEEPA:** The square gets a lot of sun after eleven. People think the tree is enough shade, but the bench is on the wrong side once the light moves.
+
+She is not talking about a design drawing. She has noticed the light changing across the place at different times, and she has seen people pause near the tree rather than use the bench. She says the shade is not a fixed object. The tree gives one kind of shelter in the morning; later, the shadow moves and the ground near the trunk can become crowded.
+
+**CANDY:** Would more plants help?
+
+**DEEPA:** Maybe. But plants need care, and people need room. I don't want to turn the place into a garden that nobody can walk through.
+
+She points to the two pots. One would tolerate more sun than the other, but neither is suited to being left in a place where people might knock it over. She says a plant can make a corner pleasant, but it can also narrow a route if it is placed without thinking about how people pass.
+
+The school folder catches her eye. She closes it, then explains that they have been discussing how children use shared spaces. Adults often decide what a place is for before asking the children who spend time there. Kabir thinks every empty patch is somewhere he can build something. Other children use the open area to invent games that change as soon as someone new arrives.
+
+**DEEPA:** Sometimes the empty part is what lets them change the game.
+
+She has seen children move away when someone needs to pass with a bag. They do not always need a marked play area. They need enough room to make a game, stop it, and start something else without being told that they are using the wrong part of the square.
+
+She does not speak for every child. Some want to sit; some want to run; some only pass through with an older family member. A single plant or bench cannot solve all those needs.
+
+**CHOICE — What do you ask Deepa about the square?**
+
+- **Ask whether she has a plant that could tolerate the changing light.**  
+  She names a hardy option, then explains that the residents should decide where it would go and who can realistically care for it. She may offer a small cutting if the place and responsibility are clear, but she does not promise daily watering or ongoing maintenance.
+- **Ask what Kabir and the other children do when they are there.**  
+  She describes how they use the open patch to invent games, and how a clear path matters when someone is carrying a bag or walking slowly. She says the adults should not assign the children a fixed purpose for the space.
+- **Say the square probably needs fewer things rather than more.**  
+  Deepa agrees that a useful empty area is still a design decision. She says an open patch can be valuable even when nobody has put an object in it.
+- **Ask whether the bench should be moved to follow the shade.**  
+  Deepa says she would not move it based only on one hour of sunlight. The residents need to notice who uses the bench and when. A shaded seat is useful, but not if it makes the route difficult for someone else.
+
+She takes the school folder back and opens it to a page with a few notes. One is about children having room to make choices. Another is about adults asking questions before deciding what a space is for. She does not show Candy the whole folder; it is her work, and she has not finished it.
+
+**CANDY:** Do you think the square needs a garden?
+
+**DEEPA:** I think it needs to stay usable. A plant might help one corner. It won't make the whole place better by itself.
+
+She says she enjoys looking after plants at home because she can see when they need water and move them if the light changes. A shared space is different. If she brings a plant there, someone else may have to notice when it dries out. She does not want a kind offer to become a silent obligation.
+
+**DEEPA:** I can give something. I can't promise to be there every day to look after it.
+
+She asks whether Candy has noticed the shade himself. He can say he has seen people stand beneath the tree, that he has not paid attention, or that he thought the bench was the obvious place to sit. Deepa listens without correcting him. She says the point is not to collect one perfect opinion. It is to remember that people use the same place differently.
+
+She returns to the school folder. The conversation ends because she has work to finish, not because Candy has exhausted her story. The two pots remain on the veranda, where she can care for them herself.
+
+**Continuity and consequence:** Deepa's perspective is part of the mainline route. It does not create a gardening rota, assign her maintenance of the square or guarantee that a plant will be donated. Any later reference to a cutting requires a separate explicit offer and acceptance. Kabir's model and the children's use of the square remain distinct from adult layout decisions.
+
+---
+
+## C2-43 — What an agreement can actually promise
+
+**Provisional window:** Thursday 18 June, evening.  
+**Location:** Devika's home.  
+**Cast:** Devika; Candy. The exception request is described from an earlier resident conversation; no second named resident is inserted into the room.  
+**Mainline role:** Give Devika's wording and exception work a real progression. The agreement must remain understandable and voluntary without making Devika the decision-maker.
+
+Devika has a draft on her tablet. It is shorter than the first version, with three headings: access, upkeep and decisions. A second page contains a few notes from a conversation with residents who are trying to understand what the temporary layout means for them.
+
+**DEVIKA:** I have tried to keep the document to things residents can actually agree to. It does not decide who is allowed to sit on a bench. It says what is being tried, how a concern can be raised and when the residents might look at the arrangement again.
+
+She scrolls down. There is a sentence about contributions. She has crossed out a line that made the shared-space arrangement sound compulsory.
+
+**DEVIKA:** If people agree to share a small cost, the agreement should say what happens when someone cannot contribute that month. It should not pretend that everyone has the same income or the same availability.
+
+She says she is not trying to turn a temporary layout trial into a legal document. She wants the wording to be plain enough that a resident can understand what is being asked without needing to interpret a hidden obligation.
+
+She reads one sentence aloud: *Residents will keep the square clear and make sure the shared area is maintained.*
+
+**DEVIKA:** It sounds reasonable. But what does it ask someone to do? Does it mean not leaving things in the walking route? Does it mean every household has to take a turn? Does it mean a person who notices a loose paving stone is expected to repair it?
+
+She replaces it with a narrower sentence: *Please keep the marked walking route clear. If you notice a maintenance concern, report it through the agreed channel. No resident is expected to carry out repairs.*
+
+She pauses at the last phrase.
+
+**DEVIKA:** I want to keep that sentence. Not because I think people are careless. Because people are often generous, and a vague request can make generosity feel like a duty.
+
+She has also written a note about exceptions. A resident has asked whether a household that is away for a week can be excused from a voluntary rota. Another resident wondered whether that would make the arrangement unfair to people who remain nearby.
+
+Devika says the first question is whether a rota has actually been agreed. It has not. The residents are discussing a temporary layout and a possible way to raise concerns; they have not accepted a maintenance schedule.
+
+**DEVIKA:** An exception is not a loophole if the arrangement was never compulsory.
+
+She wants to avoid writing rules for a system that does not exist. At the same time, she does not want to dismiss the underlying concern. If the residents later agree to a small shared task, they will need to decide what happens when someone is away or unable to help.
+
+**CHOICE — What should the draft make clear first?**
+
+- **Keep the exception visible rather than hiding it in a footnote.**  
+  **CANDY:** If people cannot contribute every time, they should know that before they agree.  
+  **DEVIKA:** Yes. The exception should be part of the explanation, not something people have to ask permission to use.  
+  She adds a plain sentence that any future voluntary arrangement would need a way for people to say they are unavailable without being treated as unreliable.
+
+- **Separate the current trial from any future maintenance agreement.**  
+  **CANDY:** They are testing the layout now. They haven't agreed to a rota.  
+  **DEVIKA:** Exactly. The paper should not make tomorrow's possible decision sound like today's obligation.  
+  She moves the contribution paragraph into a separate section marked *not part of the current trial*.
+
+- **Keep the document short enough that people will actually read it.**  
+  **CANDY:** A page full of exceptions may make people stop reading.  
+  **DEVIKA:** Brevity is useful only if it does not conceal a real obligation.  
+  She removes repeated wording but keeps the sentence that protects people from being assigned repairs.
+
+- **Ask whether a task-based arrangement would be easier to swap.**  
+  **CANDY:** If people ever agree to help, maybe the task matters more than the name beside it.  
+  **DEVIKA:** That could work later. But we should not design a rota before the residents decide they want one.  
+  She writes the idea in a separate note for a future discussion, not in the current trial notice.
+
+Devika scrolls back to the first page. The draft now says what is being tested, what residents can do if they notice a concern, and what has not been agreed. It does not name a coordinator, promise a contact response time or set a review date that the residents have not chosen.
+
+She asks Candy to read the document as if he has missed every earlier conversation. He understands that the bench position is temporary, the walking route should remain clear, and residents have not agreed to maintain the square as a group.
+
+He still does not know who will receive comments. Devika agrees that this is a real gap. She will not fill it with her own name just because she wrote the draft.
+
+**DEVIKA:** A document can say what is known. It should also be honest about what is still undecided.
+
+She saves the revised version. She will send the wording to the residents who are reviewing the trial, but she does not announce it as a final agreement. The residents still own the decision. Devika's contribution is to make the options and limits understandable.
+
+The conversation turns briefly to her own evening. She has other work to finish and does not intend to spend the whole night revising a document for a trial that is still changing. Candy can ask whether she is satisfied, ask whether she expects disagreement, or leave the subject there.
+
+- **Ask whether she is satisfied with the draft.**  
+  **DEVIKA:** Satisfied enough to let people read it. Not so satisfied that I think it cannot change.
+- **Ask whether she expects disagreement.**  
+  **DEVIKA:** Probably. But disagreement is easier to handle when people are clear about what they are disagreeing with.
+- **Leave the subject there.**  
+  She closes the tablet and asks whether Candy wants tea. The draft can wait until the next conversation.
+
+The scene ends with a document that is clearer but not final. Devika has not become the neighbourhood's lawyer, secretary or permanent coordinator. She has made the current question easier to discuss.
+
+**Continuity and consequence:** This scene integrates the earlier C2-06 and C2-11 source material; do not schedule those short scenes as separate encounters. The exception concerns a possible future voluntary arrangement, not an existing rota. Devika has no authority to approve the layout, collect money, assign tasks or promise maintenance.
+
+---
+
+## C2-44 — A professional answer has edges
+
+**Provisional window:** Monday 22 June, evening.  
+**Location:** Shetty home.  
+**Cast:** Kiran; Candy. Deepa and Kabir are not assumed to be present.  
+**Mainline role:** Establish Kiran's working boundary before the later report in C2-21. The scene is about how he thinks, not an invitation to use him as an on-demand inspector.
+
+Kiran has a folded site plan on the table. It is not a plan of the square; it is work he has brought home and is checking before sending it to a client. A ruler lies beside the paper. His phone is face down, though it vibrates once against the table.
+
+He notices Candy looking at the drawing.
+
+**KIRAN:** Not the square. This one is for a site visit tomorrow.
+
+He turns the page so Candy can see a small mark near the edge. He explains that a client has asked whether a surface change is cosmetic or whether it points to something underneath. The photograph they sent is clear enough to show the surface, but not enough to show the cause.
+
+**KIRAN:** A photograph can tell me where to look. It can't always tell me what I'm looking at.
+
+He says people often want a quick answer because they are worried about the cost or the time involved. He understands that. But a confident guess can create a worse problem if someone treats it as an inspection.
+
+**CANDY:** Can't you usually tell from experience?
+
+**KIRAN:** Experience helps me know what questions to ask. It doesn't make the missing information appear.
+
+He explains the difference between noticing a concern, making a preliminary observation and carrying out a professional inspection. They are not three names for the same action. A person can notice a loose surface or a damp patch and report it. Someone with the right responsibility and qualifications can decide what needs to be inspected. Only after that can anyone make a reliable statement about repair.
+
+He has seen people turn a friendly comment into a promise. Someone asks whether he can look at a problem. He says he might be able to tell them what kind of issue it resembles. Later, the person tells another neighbour that Kiran has agreed to fix it.
+
+**KIRAN:** I don't blame them for wanting a clear answer. I do have to correct the sentence before it becomes a promise I never made.
+
+He puts the ruler down and looks at the drawing again. He likes his work, especially the part where a problem becomes understandable after the right measurements and questions. He does not enjoy being treated as if his job is to know the answer before he has seen the site.
+
+**CHOICE — What do you ask him about his work?**
+
+- **Ask what can be checked safely before a professional inspection.**  
+  Kiran says a person can note the location, describe what they observed and avoid making the condition worse. They should not step on a loose surface repeatedly or remove material to see what is underneath. A report can help the responsible person decide what inspection is needed.
+- **Ask whether he has time to look at the square himself.**  
+  Kiran says he may pass through as a neighbour, but he will not turn a casual look into a professional commitment. If something appears to need attention, the person responsible for the area should arrange the proper assessment.
+- **Ask whether he likes this part of his work.**  
+  **KIRAN:** I like understanding why something behaves the way it does. I don't like pretending I know before I have checked.  
+  He says the most satisfying part is often explaining the result to someone who thought the problem was something else.
+- **Say the residents should decide the layout before anyone starts work.**  
+  He agrees. **KIRAN:** Otherwise somebody pays to move a bench twice. First decide what people are trying to do. Then see whether anything actually needs work.
+
+He folds the drawing again. The phone vibrates a second time. He checks the message, makes a short note and puts it away.
+
+**KIRAN:** I can tell you what I notice. I can't promise that a quick look is the same as a proper inspection.
+
+He asks whether Candy has been using the square much. Candy can say yes, say only a little, or explain that he has mostly been passing through. Kiran listens without asking him to monitor anything.
+
+If Candy says he noticed the paving near the tree, Kiran asks what he actually saw. He does not diagnose it from the description. If Candy says nothing seemed wrong, Kiran says that is useful too; there is no need to invent a concern to make the conversation relevant.
+
+He says he has no wish to make the residents afraid of using the square. A visible concern should be reported and assessed, but ordinary use should continue unless the responsible person says otherwise. He does not want a loose stone to become a rumour that the whole path is unsafe.
+
+**KIRAN:** The point is to be careful about what we know, not to make people afraid of what we don't.
+
+The scene establishes how he will respond later when a specific photograph is sent to him. He can explain what is visible, but he will not claim to have inspected or repaired anything until that has actually happened.
+
+Kiran returns to his site plan. The workday has not ended just because he is home, but he is beginning to put it away. He tells Candy he can ask him a question if he is genuinely curious, but he does not want the square to become a second job.
+
+**Continuity and consequence:** This scene integrates the earlier C2-03 source material; do not schedule it separately. It creates no inspection, repair, maintenance rota or professional approval. C2-21 remains a later, distinct application of this boundary to a reported paving concern.
+
+---
+
 ### Optional alternate morning route — not an additional mandatory stop
 
 ## C2-41 — The road Kabir wants to keep
