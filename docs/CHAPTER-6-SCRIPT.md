@@ -73,7 +73,7 @@ Ajja says they used to go out together during the last week of the year. The rou
 The scene plants a memory without making it a quest.
 
 ## C6-02 — A different kind of holiday rhythm
-**Window:** Week One, optional.  
+**Window:** Week One, main story anchor.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy; household members only where naturally available.
 
@@ -97,6 +97,16 @@ She says she likes having a few traditions, but has stopped trying to make every
 
 Ananya returns to her calendar. The scene does not promise Candy an invitation.
 
+Ananya points to the days she has left open. They are not empty because nothing is happening; they are open because she wants room for the ordinary parts of the season. One child may want to see friends. Another household plan may take shape later. Her husband may be away for part of the period, but she does not yet know which days will change.
+
+**ANANYA:** I used to think if I didn't plan something, the day would disappear. Now I think if I plan every hour, I don't notice the day at all.
+
+She asks Candy whether he prefers knowing what is happening in advance or deciding when the day arrives. His answer does not become advice for her. She says she is trying to leave enough structure for the household without making everyone follow one version of a good holiday.
+
+If Candy asks about a neighbour visit, Ananya says she may invite someone for tea if the timing works, but she has not sent an invitation. If he asks about the children, she speaks only about what they have actually chosen to do. The scene does not assume they are all present or free.
+
+She closes the calendar and leaves one square blank. It is not a secret plan. It is simply space she has decided not to fill yet.
+
 ## C6-03 — The place after closing
 **Window:** Week Two, optional.  
 **Location:** An already-established town location Meera has photographed; choose the location from her actual prior work.  
@@ -119,7 +129,7 @@ She is considering whether to include a new image in a later personal sequence. 
 The scene belongs to Meera's practice, not a new commission.
 
 ## C6-04 — A day Devika keeps
-**Window:** Week Two or Three, optional.  
+**Window:** Week Two or Three, main story anchor.  
 **Location:** Devika's home or balcony.  
 **Cast:** Devika; Candy.
 
@@ -144,6 +154,23 @@ She says the last few months have reminded her that rest needs to be chosen befo
   **DEVIKA:** Thank you. You are welcome to sit for a few minutes if you can also be quiet.
 
 The scene allows the player to stay briefly or leave. No urgent legal matter interrupts it.
+
+Devika turns the phone face down when a notification appears. She checks the name, confirms that nothing is urgent, and leaves the message unanswered until tomorrow.
+
+**DEVIKA:** I used to think being dependable meant answering quickly. It turns out it also means being clear about when I can answer properly.
+
+She explains that she has not disappeared from work. She has completed what needed to be done before taking the afternoon, and she has told the people who may need her when she will be available again. The rest of the time is not a waiting room for the next request.
+
+Candy can ask whether she finds the quiet uncomfortable, whether she has planned the whole day, or whether she would like company for a little while.
+
+- Ask whether the quiet feels uncomfortable.  
+  **DEVIKA:** At first. I kept thinking of something I could organise. Then I realised I was inventing work to avoid sitting still.
+- Ask whether she planned the whole day.  
+  **DEVIKA:** No. That would defeat the purpose. I have a book and a general intention to remain where I am.
+- Ask whether she would like company.  
+  **DEVIKA:** For a little while. If you need to talk, talk. If you want silence, that is also acceptable.
+
+She returns to the book. Candy may stay for a few minutes or leave. The scene ends without an urgent matter interrupting her or a revelation about her private life. Her choice to rest is itself the meaningful action.
 
 ---
 
@@ -483,7 +510,7 @@ Devika has kept another evening clear. She is reading, but this time she has als
 The scene is quiet and complete without a plot twist.
 
 ## C6-15 — The season moves on
-**Window:** Late January, optional.  
+**Window:** Late January, main story anchor.  
 **Location:** Meera's home or an established public place.  
 **Cast:** Meera; Candy.
 
@@ -499,6 +526,28 @@ She asks Candy which image he remembers, if any. If he has not seen the photogra
 - Say you like that she has kept them separate.
 
 Meera says she may return to the project later. She does not need to finish it just because the year has changed.
+
+Meera lays the prints in two loose groups. One contains photographs she made while working. The other contains images she took because something caught her attention and she wanted to remember it. The groups are not perfectly separate; one photograph could belong to either.
+
+**MEERA:** I kept trying to make the personal ones justify themselves. Like they needed a reason to exist beyond being good photographs.
+
+She has chosen not to combine them into a second essay. She may use one for a future project, keep another in a private folder, and leave the rest as records of days she would otherwise forget.
+
+If Candy has seen the monsoon essay, she may ask which image stayed with him. If he has not, she offers the prints without pretending they share a history. He can point to one that catches his eye, ask what she remembers about it, or decline to choose.
+
+**CHOICE DETAIL**
+- Mention a photograph actually shown earlier.  
+  Meera recalls the moment only if the relevant image was shared. She does not claim Candy saw a print he missed.
+- Ask what she plans to do with the personal images.  
+  **MEERA:** Keep them. Maybe look again later. I don't need to decide their future today.
+- Say you like that she has kept them separate.  
+  **MEERA:** It feels lighter. Work can be work. A photograph can also just be something I wanted to keep.
+
+She chooses one print to leave on the table and puts the others away. The one she leaves is not necessarily the strongest image. It is the one she wants to see again tomorrow.
+
+**MEERA:** I think I'm getting better at letting a photograph finish its day without giving it another job.
+
+She turns the print face down before returning to her editing work. The season is moving on; the photographs do not need to become a new deadline.
 
 ## C6-16 — What we keep
 **Window:** Sunday night, 31 January 2027.  
@@ -531,6 +580,12 @@ The chapter ends without declaring a permanent new family ritual.
 - C6-13 is now a main-story anchor with an outcome that does not depend on Candy attending C6-12.
 - The grandparents' outing remains a single chosen event, not a recurring schedule or a test of Candy's attendance.
 - These are screenplay-only changes. Exact runtime scene keys, date windows, attendance gates and resolver priority remain for the later integration pass.
+
+## Main-story accessibility additions
+
+- C6-02 (Ananya), C6-04 (Devika) and C6-15 (Meera) are now main-story anchors, providing distinct seasonal continuations without assuming a shared holiday observance or a new family event.
+- C6-08 (Nandini's own plans), C6-14 (Devika's later quiet evening) and the other character-specific seasonal scenes remain optional.
+- These additions do not change existing family-call stages, schedules or relationships. They are screenplay-only; runtime scene keys and availability gates remain for later integration.
 
 ## Outcome and continuity ledger
 
