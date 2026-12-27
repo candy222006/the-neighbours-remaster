@@ -176,11 +176,11 @@ A mechanical pass selected one branch per explicit player-choice block across th
 
 | Route selection | Approx. words | At 240 words/min |
 |---|---:|---:|
-| Shortest explicit-choice branch | 22,593 | 1 h 34 min |
-| Average explicit-choice branch | 27,115 | 1 h 53 min |
-| Longest explicit-choice branch | 39,788 | 2 h 46 min |
+| Shortest explicit-choice branch (provisional additive update) | 23,865 | 1 h 39 min |
+| Average explicit-choice branch (provisional additive update) | 28,387 | 1 h 58 min |
+| Longest explicit-choice branch (provisional additive update) | 41,060 | 2 h 51 min |
 
-These are **not verified route counts or playtest times**. The mechanical pass counts scene directions and some conditional recovery text; it does not yet resolve every first-meeting variant, every conditional paragraph or runtime resolver collision. Because some mutually exclusive conditional text remains in the common count, the estimate may overstate what one player actually reads. It is useful as a warning, not as a final duration claim.
+The three figures above add C2-61's full 1,272 section words to the earlier mechanical pass. They are a provisional additive update, not a rerun of the branch parser. These are **not verified route counts or playtest times**. The mechanical pass counts scene directions and some conditional recovery text; it does not yet resolve every first-meeting variant, every conditional paragraph or runtime resolver collision. Because some mutually exclusive conditional text remains in the common count, the estimate may overstate what one player actually reads. It is useful as a warning, not as a final duration claim.
 
 The approved Chapter Two target is 5–6 hours (72,000–86,400 player-facing words at 240 words/min). Even the longest explicit-choice estimate is far below it. The route therefore needs substantial meaningful expansion. Do not attempt to close this gap by forcing optional scenes into the route, stretching short connective observations or repeating the same explanation. Expand distinct character progression, consequential decisions and scenes that change what the player understands or what a resident chooses to do.
 
@@ -217,4 +217,4 @@ C2-51 and C3-03 are now explicitly the same client-room project. C2-51 remains t
 
 ## Chapter Two fresh section-count note — 28 December 2026
 
-A fresh section-boundary parser counts **48,146 words** across the 39 designated mainline screenplay sections, including C2-61. This includes mutually exclusive choice branches, narration, stage directions, metadata and continuity notes; it is not a player-facing route count. The earlier 22,593 shortest explicit-choice estimate predates C2-61 and must be recalculated with its conditional availability and recovery logic.
+A fresh section-boundary parser counts **48,146 words** across the 39 designated mainline screenplay sections, including C2-61. This includes mutually exclusive choice branches, narration, stage directions, metadata and continuity notes; it is not a player-facing route count. The additive 23,865 shortest estimate includes C2-61's full section text, but the branch parser still must be rerun with its conditional availability and missed-scene recovery logic.
