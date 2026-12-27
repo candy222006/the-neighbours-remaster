@@ -1,5 +1,22 @@
 ## Editorial consolidation update — 27 December 2026
 
+The Chapter Two candidate scenes C2-15–C2-39 have now received a first structural repetition pass.
+
+- **C2-15–C2-17:** one bounded square observation with Ajja; one tea-stall route conversation; one Meera photography/consent decision.
+- **C2-18–C2-24:** one practical wording test with Devika; one entrance-view design test with Ananya; one child-led model scene with Kabir and Deepa; one bounded report about the paving concern; one Isha notice test; one weather observation; one after-school view of the square.
+- **C2-25–C2-27:** Kavitha and Sandeep's availability is treated as a real scheduling constraint, not consent; Rohan gets an unstructured friendship moment; Tara makes a rehearsal decision that remains hers and the group's.
+- **C2-28–C2-34:** the two-hour comparison, shaded-edge observation, carrying-things route, notice/conversation boundary, Ajja's quiet evening, Devika/Kiran's bounded disagreement and Ananya's recommendation are each kept to a distinct dramatic job.
+- **C2-35–C2-39:** separate notice from any future agreement; establish limited trial questions; record one modest first result; observe the busy-hour route; choose one limited revision or wait.
+- **C2-40:** converted from a second ending into an integration note. Only route-accurate reflection may be folded into existing C2-14.
+- **Count check:** the 25 standalone Chapter Two scene sections now contain approximately **15,763 words** by mechanical count; including the C2-40 integration note gives approximately 16,267. This is all-branch screenplay text, not a shortest-route count. It is far below the approved 5–6-hour Chapter Two target (72,000–86,400 player-facing words at 240 wpm).
+- **Editorial finding:** the earlier 45,753-word estimate was inflated by repeated explanatory passages. Those repetitions have been removed rather than treated as story duration. The remaining gap must be filled with distinct character developments and meaningful interactions, not padding.
+
+This is a screenplay-only structural pass. The new scenes remain unimplemented, their schedule windows and cast fallbacks remain provisional, and no playtime verification has occurred.
+
+---
+
+## Editorial consolidation update — 27 December 2026
+
 The first three Chapter Two mainline candidates have received a structural repetition pass.
 
 - **C2-15 — The hour before the square fills:** narrowed to one observed incident involving the bench and a person carrying shopping bags. Ajja acknowledges that his own morning use is only one perspective. Candy may report the observation with appropriate uncertainty, support checking the space at a busier hour, decline to judge, or ask about Ajja's attachment to the bench. Removed repeated conversations that restated the same lesson about observation, familiarity and independent routines.
