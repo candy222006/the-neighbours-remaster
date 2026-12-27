@@ -212,10 +212,10 @@ const ananyaHome: NeighbourHome = {
           id: 'family-room-shelf',
           label: 'The low shelf',
           description:
-            'A shelf of games, storybooks and objects used by the whole family.',
+            'A shelf of storybooks, drawing materials and small craft projects used by the whole family.',
           actions: ['browse', 'play'],
-          actionResponses: { browse: "You look through the storybooks and games on the low shelf. Several have clearly been brought out and put away many times.",
-            play: "You choose a game from the shelf and spend a little time playing. The room becomes lively without anyone needing to organise it." },
+          actionResponses: { browse: "You look through the storybooks and craft materials on the low shelf. Several projects have clearly been started, enjoyed and carefully put away.",
+            play: "You choose a small craft project from the shelf and spend a little time making something together. The room becomes lively without anyone needing to organise it." },
           storyFlag: 'home-memory:ananya-home:family-shelf'
         }
       ]
