@@ -71,7 +71,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 28 Jun, evening | C2-32 | Grandparents' veranda; Ajja and Ajji | Ordinary household close; preserve both grandparents' independent routines. |
 | After Sun 28 Jun | C2-14 | First-person date-boundary transition | Close only with knowledge actually recorded; no invented attendance or resident consensus. |
 
-**C2-04 optional window:** Saturday 20 June evening at the grandparents' home. Keep the plant-sharing scene available as an optional family moment, but do not count it as a mandatory main-story scene.
+**C2-04 optional window:** one of Ajji's available Tuesday, Wednesday or Friday evenings at the grandparents' home. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
 
 ## 3. Knowledge and authorship invariants
 
