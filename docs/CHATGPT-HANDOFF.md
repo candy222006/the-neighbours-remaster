@@ -1,3 +1,12 @@
+## Current handoff override — 27 December 2026 (Meera callback alternate-window continuity)
+
+- **Branch:** `story/meera-callback-cross-window-once`, based on main `7385c567ac6085898e28c0d3a58e002a53781f06`.
+- **Audit finding:** Meera's C2-13 callback is intentionally available at either Saturday-evening tea or Sunday-morning green path. Existing tests proved both windows are reachable and that the callback is one-shot at the selected window, but did not prove completion at one window suppresses the other.
+- **Change:** added an integrated-resolver regression that runs both visit orders, verifies Meera is actually around at both windows, and confirms `c2-13-meera-complete` prevents a second appearance.
+- **Scope:** test-only change to `tests/chapter-two-callbacks.test.mjs`; no runtime, dialogue or canon changes.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** run exact-head CI, then continue the Chapter Two route/knowledge/pacing audit.
+
 ## Current handoff override — 27 December 2026 (C2-13 one-shot resolver coverage merged)
 
 - **PR:** #216 merged to main as `a41668c13d92e13af59e63d070c5a6237d533840`.
