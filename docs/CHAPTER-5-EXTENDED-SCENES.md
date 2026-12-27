@@ -1,5 +1,19 @@
 # Chapter Five — Extended Story Scenes
 
+## Integration status — 27 December 2026
+
+- **C5-X04** is integrated into C5-05, with the invitation's practical details, optional attendance and no implied volunteer duty.
+- **C5-X05** is integrated into C5-06, including the distinction between a distant image and consent, and the option to attend without photographing.
+- **C5-X03** remains optional and separate: Deepa's private plant-care time is not a prerequisite for her shared-space contribution.
+- **C5-X01 and C5-X02** remain optional observations. They must not be stacked onto C5-01 or C5-03 as extra mandatory encounters.
+- **C5-X06** remains optional; Ananya's flexible attendance is not a requirement for the open afternoon.
+- **C5-X07** is source material for C5-13 and must not create a second open-afternoon trigger.
+- **C5-X08** is not promoted; its after-event reflection overlaps C5-17 and the later mainline review.
+- No scene is allowed to imply that a missed optional encounter created a promise, consent or resident responsibility.
+
+---
+
+
 **Status:** Additional first-draft screenplay material. Not locked canon and not implemented.
 **Campaign window:** 1 October–30 November 2026.
 **Perspective:** First-person Candy POV.
