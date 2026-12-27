@@ -378,3 +378,11 @@ A fresh compare against the current main commit (`c826c4c301bae658492c2b7e5fc887
 
 
 - **Final exact-head verification for economy consolidation #266:** Verify run #52132711620 completed successfully on `ac99fd8c97108a4f7089eca5888c34910f54b3ed`. The build job completed every step successfully, including dependency installation, story/relationship validation, TypeScript type-check and production build. This is automated verification only; it is not a manual gameplay/save migration test or Android-device test. PR #266 remains open/draft/unmerged for Avi's review. Older #228/#258/#259 remain untouched pending Avi's supersession decision.
+
+
+### Public-destination dependent-branch audit — 27 Dec 2026
+- Compared each destination branch directly with `feature/public-place-first-discovery-current-main` (the #261 foundation). All three are clean descendants with 9 commits ahead and 0 behind; no hidden rebase/divergence is present in these branch comparisons.
+- #263 barber adds seven changed paths: shared main/UI and daily-loop/place registration plus a dedicated barber service module and tests. The service module uses the shared atomic expense ledger; tests cover prices, successful/failed purchases, save normalization, home discovery, period cost, opening hours, map re-entry and compact landscape CSS contracts.
+- #264 boating adds seven changed paths: shared main/UI and daily-loop/place registration plus a dedicated boating module and tests. The module offers three quiet rowing routes; tests cover fare/ledger behavior, failed purchases, home discovery, one-period trip cost, morning/afternoon hours and map-return wiring.
+- #265 mall adds seven changed paths: shared main/UI and daily-loop/place registration plus a dedicated mall module and tests. Tests cover paid and free activities, wallet/ledger behavior, one-period costs, per-activity opening windows, location/visit normalization and map re-entry.
+- These are source/test inspections and ancestry comparisons only. They do not replace a combined integration build or in-game playthrough. The three branches all touch shared `src/main.ts`, `src/style.css`, `src/world/daily-loop.ts`, `src/world/places.ts` and place-registry tests; Avi must review #261 first, then reconcile #262–#265 one at a time and verify each resulting combined head. No merge performed.
