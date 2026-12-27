@@ -26,6 +26,7 @@ import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
 import { MITRA_GARMENTS_CATALOGUE, purchaseClothingOutfit } from './world/clothing-store';
+import { BARBER_SERVICES, purchaseBarberService } from './world/barber-shop';
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent } from './world/personal-activities';
@@ -152,6 +153,7 @@ app.innerHTML = `
     <div class="modal store-modal" id="store-modal" hidden><section class="store-interior" role="dialog" aria-modal="true" aria-labelledby="store-title"><header class="store-header"><div><span class="map-eyebrow">RAVI STORES · EST. 1998</span><h2 id="store-title">A little bit of everything</h2><p>Ceiling fan hums overhead. Somewhere behind the counter, a radio plays an old Kannada song.</p></div><button type="button" data-close="store-modal" aria-label="Leave Ravi Stores">×</button></header><div class="store-room"><div class="store-shelf"><span class="store-sign">BISCUITS · SNACKS</span><div class="store-goods"><button data-store-action="parle-g" type="button"><span class="goods-packet packet-yellow">PARLE-G</span><strong>Parle-G</strong><small>₹10 · biscuit</small></button><button data-store-action="good-day" type="button"><span class="goods-packet packet-brown">GOOD DAY</span><strong>Good Day</strong><small>₹20 · cookies</small></button><button data-store-action="mixture" type="button"><span class="goods-packet packet-red">MIXTURE</span><strong>Spicy mixture</strong><small>₹15 · savoury</small></button></div></div><div class="store-counter"><div class="counter-note">A small bell rests beside the weighing scale.</div><div class="counter-owner"><div class="owner-avatar">R</div><div><strong>Ravi uncle</strong><span>Shopkeeper · always in the middle of three things</span></div></div><button class="store-talk" data-store-action="talk-ravi" type="button">SAY HELLO <span>→</span></button></div><div class="store-shelf household-shelf"><span class="store-sign">HOUSEHOLD ESSENTIALS</span><div class="household-goods"><button data-store-action="soap" type="button">Soap <small>₹28</small></button><button data-store-action="tea-powder" type="button">Tea powder <small>₹65</small></button><button data-store-action="notebook" type="button">Ruled notebook <small>₹35</small></button></div></div></div><div class="store-finances"><div><span>YOUR WALLET</span><strong id="store-wallet">₹500</strong></div><div><span>YOUR BAG</span><strong id="store-inventory">Empty</strong></div></div><div class="store-detail" aria-live="polite"><span class="map-eyebrow">A CLOSER LOOK</span><p id="store-detail-text">The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.</p><button id="store-buy-button" class="store-buy-button" type="button" hidden>BUY ITEM</button></div><footer class="store-footer"><span>OPEN MOST DAYS · MORNING TO EVENING</span><button type="button" data-close="store-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal tea-stall-modal" id="tea-stall-modal" hidden><section class="tea-stall-interior" role="dialog" aria-modal="true" aria-labelledby="tea-stall-title"><header class="tea-stall-header"><div><span class="map-eyebrow">THE OLD JUNCTION · EST. 1987</span><h2 id="tea-stall-title">A cup before the road</h2><p>The kettle hisses behind the counter. Rain taps the blue tarpaulin roof while two regulars argue over the morning paper.</p></div><button type="button" data-close="tea-stall-modal" aria-label="Leave the tea stall">×</button></header><div class="tea-stall-scene"><div class="tea-stall-counter"><span class="tea-stall-sign">HOT TEA · COFFEE · TIFFIN</span><div class="tea-kettle" aria-hidden="true">♨</div><div><strong>The tea-stall owner</strong><p>“ಬನ್ನಿ, ಕೂತ್ಕೊಳ್ಳಿ. Tea ಬೇಕಾ? Fresh batch just now.”</p></div></div><div class="tea-stall-regulars"><span class="tea-stall-sign">THE REGULAR TABLE · PEOPLE COME AND GO</span><div id="tea-stall-regulars-live" aria-live="polite"><p>The familiar faces change with the hour. Someone usually has a newspaper open beside the tea glasses.</p></div></div><div class="tea-stall-menu"><span class="tea-stall-sign">TODAY’S CHALK MENU</span><button type="button" data-tea-order="tea" data-price="15"><strong>Ginger tea</strong><span>₹15</span></button><button type="button" data-tea-order="coffee" data-price="20"><strong>Filter coffee</strong><span>₹20</span></button><button type="button" data-tea-order="bajji" data-price="25"><strong>Onion bajji</strong><span>₹25</span></button></div><div class="tea-stall-seat"><span class="tea-stall-sign">A MOMENT TO YOURSELF</span><p id="tea-stall-detail" aria-live="polite">A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.</p><button type="button" data-tea-talk="owner">ASK WHAT’S FRESH</button><button type="button" data-tea-talk="seat">TAKE THE WINDOW SEAT</button></div></div><div class="tea-stall-wallet"><span>YOUR WALLET</span><strong id="tea-stall-wallet">₹500</strong><span id="tea-stall-wallet-note">Orders are recorded as purchases, not added to your bag.</span></div><footer class="store-footer"><span>A SMALL PLACE WITH A LONG MEMORY</span><button type="button" data-close="tea-stall-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal bakery-modal" id="bakery-modal" hidden><section class="bakery-interior" role="dialog" aria-modal="true" aria-labelledby="bakery-title"><header class="bakery-header"><div><span class="map-eyebrow">KAVYA’S BAKERY · FRESH EVERY MORNING</span><h2 id="bakery-title">Something warm from the oven</h2><p>The glass counter catches the light. A tray is cooling near the back, and the room smells faintly of butter and toasted coconut.</p></div><button type="button" data-close="bakery-modal" aria-label="Leave the bakery">×</button></header><div class="bakery-scene"><div class="bakery-display"><span class="bakery-sign">TODAY’S COUNTER</span><div id="bakery-menu" class="bakery-menu"></div></div><aside class="bakery-counter"><div class="bakery-owner"><div class="bakery-owner-avatar">K</div><div><strong>Kavya</strong><span>Baker · remembers what regulars usually order</span></div></div><button type="button" id="bakery-talk-button">ASK KAVYA WHAT’S FRESH</button><div class="bakery-detail" aria-live="polite"><span class="map-eyebrow">YOUR ORDER</span><p id="bakery-detail-text">Have a look through the counter. Kavya has just brought out a fresh tray.</p><button type="button" id="bakery-collect-button" hidden>COLLECT YOUR ORDER</button></div></aside></div><div class="bakery-wallet"><span>YOUR WALLET</span><strong id="bakery-wallet">₹500</strong></div><footer class="store-footer"><span>SMALL BATCHES · MADE FRESH · TAKE YOUR TIME</span><button type="button" data-close="bakery-modal">BACK TO TOWN MAP</button></footer></section></div>
+    <div class="modal barber-shop-modal" id="barber-shop-modal" hidden><section class="barber-shop-interior" role="dialog" aria-modal="true" aria-labelledby="barber-shop-title"><header class="barber-shop-header"><div><span class="map-eyebrow">THE CORNER BARBER · GROOMING SERVICES</span><h2 id="barber-shop-title">A little time for yourself</h2><p>A clean mirror catches the daylight. The barber sets a comb beside the chair and invites you to look through the simple service menu.</p></div><button type="button" data-close="barber-shop-modal" aria-label="Leave the barber shop">×</button></header><div class="barber-shop-welcome"><div class="barber-shop-mark" aria-hidden="true">✂</div><div><strong>“No rush. Tell me what you’d like today.”</strong><p>Choose a service below. Each service is charged at the displayed price and recorded in your spending history.</p></div></div><div class="barber-shop-services"><span class="map-eyebrow">GROOMING MENU</span><div id="barber-shop-menu" class="barber-shop-menu"></div></div><p id="barber-shop-feedback" class="barber-shop-feedback" aria-live="polite">The barber is ready when you are.</p><div class="barber-shop-wallet"><span>YOUR WALLET</span><strong id="barber-shop-wallet">₹500</strong></div><footer class="barber-shop-footer"><span>FIRST-PERSON BUILD · NO HAIRSTYLE PREVIEW YET</span><button type="button" data-close="barber-shop-modal">BACK TO TOWN</button></footer></section></div>
     <div class="modal clothing-store-modal" id="clothing-store-modal" hidden><section class="clothing-store-interior" role="dialog" aria-modal="true" aria-labelledby="clothing-store-title"><header class="clothing-store-header"><div><span class="map-eyebrow">MITRA GARMENTS · EVERYDAY CLOTHING</span><h2 id="clothing-store-title">Something comfortable for the week</h2><p>Folded cotton shirts sit beside neatly arranged trousers. The shop is modest, bright and practical, with complete outfit combinations marked at straightforward prices.</p></div><button type="button" data-close="clothing-store-modal" aria-label="Leave Mitra Garments">×</button></header><div class="clothing-store-welcome"><div class="clothing-store-owner" aria-hidden="true">M</div><div><strong>The shopkeeper looks up from the counter.</strong><p>“Take your time. These are complete sets, so you can see exactly what comes with each one.”</p></div></div><div class="clothing-store-rack"><span class="map-eyebrow">READY-TO-WEAR SETS</span><div id="clothing-store-menu" class="clothing-store-menu"></div></div><div class="clothing-store-wallet"><span>YOUR WALLET</span><strong id="clothing-store-wallet">₹500</strong><span>Purchased outfits are saved directly to your wardrobe at home.</span></div><footer class="store-footer"><span>EVERYDAY FABRICS · CLEAR PRICES · NO PRESSURE</span><button type="button" data-close="clothing-store-modal">BACK TO TOWN</button></footer></section></div>
     <div class="modal pharmacy-modal" id="pharmacy-modal" hidden><section class="pharmacy-interior" role="dialog" aria-modal="true" aria-labelledby="pharmacy-title"><header class="pharmacy-header"><div><span class="map-eyebrow">SAHANA PHARMACY · EVERYDAY ESSENTIALS</span><h2 id="pharmacy-title">A tidy little neighbourhood pharmacy</h2><p>Labels face forward on the shelves. Sahana is sorting a delivery behind the counter and looks up as you come in.</p></div><button type="button" data-close="pharmacy-modal" aria-label="Leave the pharmacy">×</button></header><div class="pharmacy-layout"><div class="pharmacy-shelves"><span class="pharmacy-shelf-label">PRODUCTS & EVERYDAY SUPPLIES</span><div id="pharmacy-menu" class="pharmacy-menu"></div></div><aside class="pharmacy-counter"><div class="pharmacist-profile"><div class="pharmacist-avatar">S</div><div><strong>Sahana</strong><span>Pharmacist · helpful with product information</span></div></div><p id="pharmacy-detail-text">You can browse the shelves or ask Sahana a general question about the products here.</p><div id="pharmacy-questions" class="pharmacy-questions"><button type="button" data-pharmacy-question="first-aid">Where are the first-aid supplies?</button><button type="button" data-pharmacy-question="sunscreen">How should I compare sunscreen labels?</button><button type="button" data-pharmacy-question="thermometer">Do you have a household thermometer?</button></div></aside></div><div class="pharmacy-wallet"><span>YOUR WALLET</span><strong id="pharmacy-wallet">₹500</strong><span id="pharmacy-bag-note">Purchased essentials are added to your bag.</span></div><footer class="store-footer"><span>GENERAL PRODUCT INFORMATION · FOLLOW LABEL DIRECTIONS</span><button type="button" data-close="pharmacy-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal market-modal" id="market-modal" hidden><section class="market-interior" role="dialog" aria-modal="true" aria-labelledby="market-title"><header class="market-header"><div><span class="map-eyebrow">MORNING MARKET · OPEN-AIR STALLS</span><h2 id="market-title">The market is already awake</h2><p>Canvas awnings move in the breeze. Crates are stacked beside the stalls, and the air smells of wet leaves and fresh produce.</p></div><button type="button" data-close="market-modal" aria-label="Leave the market">×</button></header><section class="market-ambient-social" id="market-ambient-social" hidden aria-label="A conversation nearby" aria-live="polite"><span class="map-eyebrow">A CONVERSATION NEARBY</span><p id="market-ambient-social-text"></p><button type="button" id="market-ambient-social-join" hidden>JOIN THE CONVERSATION</button></section><nav class="market-stall-tabs" id="market-stall-tabs" aria-label="Market stalls"></nav><div class="market-layout"><aside class="market-vendor-card"><div class="market-vendor-avatar" id="market-vendor-avatar">R</div><strong id="market-vendor-name">Ramesh</strong><span id="market-vendor-role">Produce seller</span><p id="market-vendor-greeting"></p><button type="button" id="market-ask-vendor">ASK WHAT’S FRESH TODAY</button><p class="market-vendor-answer" id="market-vendor-answer"></p></aside><section class="market-products-area"><span class="map-eyebrow">ON THE STALL TODAY</span><div id="market-products" class="market-products"></div></section></div><div class="market-wallet"><span>YOUR WALLET</span><strong id="market-wallet">₹500</strong><span>Purchases are added to your bag.</span></div><footer class="store-footer"><span>LOCAL PRODUCE · MORNING DELIVERIES</span><button type="button" data-close="market-modal">BACK TO TOWN MAP</button></footer></section></div>
@@ -1188,6 +1190,7 @@ function recordPublicPlaceActivityVisit(activityId: string): void {
     'visit-bakery': 'bakery',
     'visit-pharmacy': 'pharmacy',
     'visit-clothing-store': 'clothing-store',
+    'visit-barber-shop': 'barber-shop',
     'visit-market': 'market',
     'visit-cafe': 'cafe'
   };
@@ -1229,6 +1232,47 @@ function askMarketVendor(): void {
     recordJournalEntry('people', 'A word with ' + stall.vendor, marketVendorAnswer);
   }
   save(true);
+}
+
+function renderBarberShop(): void {
+  $('#barber-shop-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const menu = $('#barber-shop-menu');
+  menu.innerHTML = '';
+  for (const service of BARBER_SERVICES) {
+    const card = document.createElement('article');
+    card.className = 'barber-service-card';
+    const category = document.createElement('small');
+    category.textContent = service.category;
+    const title = document.createElement('h3');
+    title.textContent = service.name;
+    const detail = document.createElement('p');
+    detail.textContent = service.description;
+    const price = document.createElement('strong');
+    price.textContent = '₹' + service.price;
+    const choose = document.createElement('button');
+    choose.type = 'button';
+    choose.className = 'barber-service-button';
+    choose.disabled = state.economy.wallet < service.price;
+    choose.textContent = choose.disabled ? 'NOT ENOUGH CASH' : 'CHOOSE SERVICE · ₹' + service.price;
+    choose.addEventListener('click', () => {
+      const purchase = purchaseBarberService(state.economy, service.id);
+      if (!purchase.ok) {
+        toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that service.' : 'That service is unavailable.');
+        renderBarberShop();
+        return;
+      }
+      state.economy = purchase.economy;
+      state.history.push(currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world) + ' — ' + purchase.service.resultText);
+      recordJournalEntry('personal', purchase.service.name + ' at The Corner Barber', purchase.service.resultText);
+      save(true);
+      $('#barber-shop-feedback').textContent = purchase.service.resultText;
+      renderBarberShop();
+      toast(purchase.service.name + ' recorded in your spending history.');
+    });
+    card.append(category, title, detail, price, choose);
+    menu.append(card);
+  }
+  $('#barber-shop-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
 }
 
 function renderClothingStore(): void {
@@ -2640,6 +2684,8 @@ function renderDailyLife(): void {
       if (result.activity.id === 'visit-cafe') state.world = travelToPlace(state.world, 'cafe');
       if (result.activity.id === 'visit-clothing-store' && !state.flags.includes('visited-clothing-store')) state.flags.push('visited-clothing-store');
       if (result.activity.id === 'visit-clothing-store') state.world = travelToPlace(state.world, 'clothing-store');
+      if (result.activity.id === 'visit-barber-shop' && !state.flags.includes('visited-barber-shop')) state.flags.push('visited-barber-shop');
+      if (result.activity.id === 'visit-barber-shop') state.world = travelToPlace(state.world, 'barber-shop');
       save(true);
       renderDailyLife();
       if (result.activity.id === 'visit-store') {
@@ -2668,6 +2714,9 @@ function renderDailyLife(): void {
       } else if (result.activity.id === 'visit-clothing-store') {
         renderClothingStore();
         $('#clothing-store-modal').hidden = false;
+      } else if (result.activity.id === 'visit-barber-shop') {
+        renderBarberShop();
+        $('#barber-shop-modal').hidden = false;
       }
     });
     activities.append(button);
@@ -3798,6 +3847,20 @@ $('#town-life-button').addEventListener('click', () => { clearAutoSkipTimer(); r
 $('#visit-location-button').addEventListener('click', () => {
   const selectedNeighbourHome = neighbourHomeAtLocation(selectedMapLocation);
   if (selectedNeighbourHome) { enterNeighbourHome(selectedNeighbourHome); return; }
+  if (selectedMapLocation === 'barber-shop') {
+    if (!state.flags.includes('visited-barber-shop')) { toast('You have not discovered the barber shop yet.'); return; }
+    if (state.mode === 'free-roam') {
+      if (!isPublicPlaceOpen('barber-shop', currentWorldPeriod(state.world))) { toast('The barber shop is closed right now.'); return; }
+      recordPublicPlaceMapEntry('barber-shop');
+      state.world = travelToPlace(state.world, 'barber-shop');
+      save(true);
+      renderDailyLife();
+    }
+    $('#town-map-modal').hidden = true;
+    renderBarberShop();
+    $('#barber-shop-modal').hidden = false;
+    return;
+  }
   if (selectedMapLocation === 'clothing-store') {
     if (!state.flags.includes('visited-clothing-store')) { toast('You have not discovered Mitra Garments yet.'); return; }
     if (state.mode === 'free-roam') {
