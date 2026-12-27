@@ -524,3 +524,10 @@ Current selected-branch route-text estimates: **39,041 shortest / 39,414 represe
 C2-60 gained 222 words showing Isha's own visual-design tests at thumbnail and doorway scale. The implied second question asking Candy to select a version was removed; the scene retains one major choice and Isha's own design authority.
 
 Current selected-branch route-text estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 45 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,557 words** across 39 designated mainline units. The 72,000-word minimum remains **32,737 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Latest Chapter Two content sweep — 28 December 2026
+
+The current corrected full-attendance screenplay count is **40,045 shortest / 40,229 representative / 40,301 longest words** (approximately 2 h 47 min / 2 h 48 min / 2 h 48 min at 240 wpm). It assumes all 39 designated mainline scenes are visited, both C2-28 periods are attended, one branch is chosen at each of seven major choices, one applicable callback is selected and the full authored cast is available at C2-01/C2-12. It excludes writer-only variations, author/continuity notes, first-meeting recovery alternatives, optional C2-04/C2-13/C2-41 and integrated legacy material. It is not a mandatory or typical route. The 5–6-hour Chapter Two target remains unmet by approximately 31,955–46,099 words.
+
+Recent expansions deepen Ananya's home and client work, Meera's photo essay and freelance boundaries, Rohan's friendship, Tara's music, Isha's design work, the family call and the Nayak parents' independent routines. Future additions must preserve character agency and avoid padding the shared-square thread.
