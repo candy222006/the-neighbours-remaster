@@ -3986,20 +3986,6 @@ $('#visit-location-button').addEventListener('click', () => {
     $('#boutique-modal').hidden = false;
     return;
   }
-  if (selectedMapLocation === 'boutique') {
-    if (!state.flags.includes('visited-boutique')) { toast('You have not discovered the boutique yet.'); return; }
-    if (state.mode === 'free-roam') {
-      if (!isPublicPlaceOpen('boutique', currentWorldPeriod(state.world))) { toast('The Premium Boutique is closed right now.'); return; }
-      recordPublicPlaceMapEntry('boutique');
-      state.world = travelToPlace(state.world, 'boutique');
-      save(true);
-      renderDailyLife();
-    }
-    $('#town-map-modal').hidden = true;
-    renderBoutique();
-    $('#boutique-modal').hidden = false;
-    return;
-  }
   if (selectedMapLocation === 'clothing-store') {
     if (!state.flags.includes('visited-clothing-store')) { toast('You have not discovered Mitra Garments yet.'); return; }
     if (state.mode === 'free-roam') {
