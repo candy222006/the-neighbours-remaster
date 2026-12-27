@@ -114,3 +114,17 @@ export const HOME_ROOMS: HomeRoom[] = [
 export function getHomeRoom(roomId: HomeRoom['id']): HomeRoom {
   return HOME_ROOMS.find(room => room.id === roomId) ?? HOME_ROOMS[0];
 }
+
+
+/** Preserve one-time inspection records when the general save flag list reaches its cap. */
+export function retainHomeInspectionFlags(flags: string[], retainedFlags: string[]): string[] {
+  const validInspectionFlags = new Set(
+    HOME_ROOMS.flatMap(room => room.hotspots
+      .filter(hotspot => hotspot.actions.some(action => action.id === 'inspect'))
+      .map(hotspot => 'home-inspected:' + room.id + ':' + hotspot.id))
+  );
+  return [...new Set([
+    ...retainedFlags,
+    ...flags.filter(flag => validInspectionFlags.has(flag))
+  ])];
+}
