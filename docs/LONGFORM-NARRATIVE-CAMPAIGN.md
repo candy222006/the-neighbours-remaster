@@ -510,3 +510,10 @@ Current selected-branch route-text estimates: **38,422 shortest / 38,795 represe
 The corrected screenplay parser counts **38,576 shortest / 38,760 representative / 38,832 longest words** across the 39 designated mainline scene units, about **2 h 41 min / 2 h 42 min / 2 h 42 min** at 240 wpm. This assumes all 39 scenes are attended, both C2-28 periods are visited, one branch is selected at each of seven major choices, one valid callback path is used for each state and the full authored cast is available for C2-01/C2-12. It excludes author and continuity notes, first-meeting recovery alternatives, writer-only flowing-dialogue variations, optional C2-04/C2-13/C2-41 and integrated legacy source sections.
 
 This is a full-attendance content sweep, not a mandatory or typical player route and not measured playtime. Missed scenes and runtime cast-presence rules can shorten it. The Chapter Two 5–6-hour target remains unmet by approximately 33,400–47,800 words. Expansion should deepen the distinct resident and family arcs already promised in this architecture; it must not pad the shared-square thread with repeated meetings or turn optional encounters into compulsory stops.
+
+
+## Latest Chapter Two route update — 28 December 2026 (C2-25 and C2-57)
+
+C2-25 gained 44 words by displaying Kavitha and Sandeep's exact self-contained availability note. C2-57 gained 575 words showing Nandini's own room-corner/course thinking and Amma's independent evening walk and friendship. These additions do not create new choices, promises, schedules or Candy responsibilities.
+
+Current selected-branch route-text estimates: **39,041 shortest / 39,414 representative / 39,784 longest** (about **2 h 43 min / 2 h 44 min / 2 h 46 min** at 240 wpm). Full-section inventory: **50,335 words** across 39 designated mainline units. The 72,000-word minimum remains **32,959 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
