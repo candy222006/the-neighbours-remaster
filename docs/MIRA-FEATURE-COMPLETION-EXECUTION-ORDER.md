@@ -899,3 +899,40 @@ Continued the cross-registry audit after adding the initial six-home directory t
 - Latest #267 exact head: `50a1902ab29f42d1eeb58e6809373ccf87e00953`; 73 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
 - Test remains authored but not executed. No exact-head CI, local build, manual playthrough, Android-device test or merge is claimed.
 - Overall roadmap completion remains approximately 16%; Phase 1 acceptance is not complete.
+
+
+### Progress accounting reset — deliverable-weighted scorecard — 28 Dec 2026
+
+The previous equal-phase estimate (16%) hid progress inside Phase 1 and was too coarse. Replace it going forward with a fixed 100-point roadmap budget weighted by phase scope, then score each phase's explicit acceptance bullets. This is a planning index, not elapsed time or a claim that code is merged.
+
+**Scoring rules**
+
+- Each phase has a fixed share of 100 points; the shares below sum to 100 and remain fixed so the bar cannot be inflated by changing weights mid-project.
+- Acceptance bullets within a phase share that phase's weight equally.
+- Each bullet earns 0 when not implemented; 0.5 when an implementation candidate exists and has been source-audited but is awaiting executed verification/integration; 0.75 after relevant automated checks pass on the exact candidate; 1.0 only after Avi-approved integration and the applicable acceptance evidence is complete.
+- Authored-but-unexecuted tests alone earn no points. A source-inspected implementation may earn only the half-credit stage. Manual/device evidence is required only where the acceptance item actually requires it; no device-testing credit is awarded during Phases 1–9.
+- The displayed overall percentage is the sum of earned points, rounded to the nearest whole percent. Phase weights are not changed to make the bar move faster.
+
+| Phase | Weight | Acceptance bullets | Current earned points | Current status |
+|---|---:|---:|---:|---|
+| 0 — Reconcile project state | 5 | 5 | 5.00 | Complete audit and inventory |
+| 1 — Homes and interiors | 20 | 7 | 10.00 | Seven implementation areas have source-audited candidates; verification/integration remains pending |
+| 2 — Shared world simulation | 10 | 6 | 0.00 | Not started |
+| 3 — Public places and economy | 10 | 7 | 0.00 | Not started in execution order |
+| 4 — Phone | 10 | 6 | 0.00 | Not started in execution order |
+| 5 — Computer and computer games | 10 | 6 | 0.00 | Not started in execution order |
+| 6 — Activities and progression | 8 | 6 | 0.00 | Not started in execution order |
+| 7 — Story integration | 8 | 6 | 0.00 | Not started in execution order; narrative remains Avi-owned |
+| 8 — Presentation and audio | 7 | 6 | 0.00 | Not started in execution order |
+| 9 — Whole-game acceptance | 7 | 6 | 0.00 | Not started |
+| 10 — Android optimization and device acceptance | 5 | 15 | 0.00 | Deferred until the final phase |
+| **Total** | **100** | **76** | **15.00** | **15%** |
+
+Phase 1's current half-credit is intentionally provisional: the connected-room candidate, six-home layouts/interactions, grandparents expansion dependency, schedule-aware action handling, save/restore and journal/memory hooks are present and source-inspected in the active candidate. Its tests have not been executed on this exact head, and the stacked changes have not been integrated by Avi. Therefore none of those seven bullets receives the 0.75 or 1.0 stage yet. The next real progress movement comes from executed exact-head verification (up to 0.75 per bullet), followed by Avi-approved integration and acceptance (the remaining credit).
+
+**Current score: 15/100 = 15%.** This replaces the earlier coarse 16% estimate; the one-point recalibration is not a loss of work. It is a more honest accounting system that exposes the difference between implemented candidates, verified changes and integrated acceptance. Recompute this scorecard after each meaningful evidence change, without counting the same work twice.
+
+- Phase 0: 5/5 points.
+- Phase 1: 10/20 points (seven acceptance bullets × half-credit).
+- Phases 2–10: 0 points until their turn in the fixed execution order.
+- Latest #267 candidate at this snapshot: `50a1902ab29f42d1eeb58e6809373ccf87e00953`, 73 commits ahead / 0 behind #256, ten changed files; open/draft. Tests authored but not executed; no build, manual playthrough, Android-device test or merge claimed.
