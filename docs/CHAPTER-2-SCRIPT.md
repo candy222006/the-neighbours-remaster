@@ -2648,6 +2648,120 @@ Candy can ask whether she is disappointed about the unused print. Meera says a l
 
 ---
 
+## C2-48 — The version she hasn't sent
+
+**Provisional window:** Tuesday 16 June, afternoon.  
+**Location:** Nayak home.  
+**Cast:** Tara; Candy. Rohan is not assumed to be present.  
+**Mainline role:** Introduce Tara's rehearsal arc before the later group run. She is learning to ask for useful feedback without making herself responsible for every version.
+
+Tara has a phone propped against a stack of books. Two short audio recordings are open on the screen. She plays the first, stops it, then plays the second.
+
+The difference is small. One version holds the transition for a moment longer. The other moves into the next section sooner.
+
+**TARA:** I have listened to these so many times that I can't tell whether either one sounds normal anymore.
+
+She explains that the group has been trying to make the transition smoother. Everyone agrees that it needs a little more space, but they have different ideas about where the pause should sit. Tara has recorded several versions at home. She has not sent them to the group because she is worried they will spend the next rehearsal discussing a detail that might disappear once everyone plays together.
+
+**CANDY:** Why not send both?
+
+**TARA:** Because then they'll ask which one I prefer. I don't know. I want them to tell me what they hear before I decide.
+
+She says she used to send a recording only when she thought it was finished. That made feedback feel like a judgement on the whole thing. Now she is trying to share an unfinished section with one clear question, but she is not sure how to do it without making the group listen to every version she has tried.
+
+She plays the first recording again. The pause feels longer when heard alone. The second version sounds cleaner, but the next phrase arrives a little too quickly.
+
+**TARA:** The problem is that I can make the transition sound right on my phone and still have it feel wrong when everyone is playing.
+
+She says she does not want to take over the arrangement. She can suggest a change, but the group has to hear whether it works together. She also does not want to send so many recordings that the others feel they have to answer immediately.
+
+**CHOICE — How do you help her think about sharing the recording?**
+
+- **Suggest sending one short excerpt with a specific question.**  
+  **CANDY:** Ask whether the pause feels too long, not which whole version they prefer.  
+  Tara nods. She trims the recording to the transition and writes one question beneath it. She does not send the full rehearsal or ask for an immediate answer.
+- **Suggest playing both versions at the next rehearsal.**  
+  **TARA:** That might be better. The others can hear the difference when the instruments are together.  
+  She keeps both recordings in the folder and writes a note to try them in the room.
+- **Ask which version she likes more.**  
+  **TARA:** I like parts of both. That's why I keep changing them.  
+  She listens once more and says she may need to hear the section with the next phrase attached before choosing.
+- **Tell her to stop revising and let the group decide.**  
+  **TARA:** I can let them help. I don't want to pretend I have no opinion, though. I made the change for a reason.
+
+If Tara chooses to send the excerpt, she waits for a reply without refreshing the screen. If she chooses to bring it to rehearsal, she puts the two versions side by side in the folder. If she is still undecided, she closes the recordings and makes tea.
+
+She says she wants the group to have a shared version, not a version that everyone accepts because she has worked on it for too long. She is learning that a useful contribution is not the same as being the only person who can keep the work moving.
+
+**TARA:** I want to be able to say, "This part isn't working for me," and still let someone else have a better idea.
+
+She puts the phone down. The recording remains unfinished. The group will hear it when they have a chance, and the next rehearsal will show whether the change works in context.
+
+**Continuity:** This is a first mainline rehearsal-process scene. It does not establish that the group has chosen a final arrangement. C2-37 remains the later post-trial follow-up where Tara reflects on the group's actual response. No other group member is physically present.
+
+---
+
+## C2-49 — The page before the notice
+
+**Provisional window:** Thursday 18 June, afternoon.  
+**Location:** Shetty home.  
+**Cast:** Isha; Candy.  
+**Mainline role:** Establish Isha's design instincts before she tests the actual trial notice in C2-22. This is a personal conversation and a small prototype, not a finished assignment.
+
+Isha has a sheet of paper on the table with three blocks of text and a few lines around them. She has not written the words yet. She is comparing the space each block might need.
+
+**ISHA:** I know what I want the page to say. I don't know what someone will read first.
+
+She explains that she likes the moment when a page becomes easier to understand after moving one small thing. A heading can be technically clear but still hard to notice. A picture can make a page look finished while hiding the one detail someone needs.
+
+She has been looking at the noticeboard near the square. It has several old sheets pinned at different heights. Some are easy to read up close, but not from the path. Others have large headings and tiny details. She has not been asked to redesign it. She is thinking about how she would approach the problem if the residents wanted help.
+
+**CANDY:** Would you make a new notice?
+
+**ISHA:** Not until I know what it needs to say. I don't want to make a beautiful page for information nobody has agreed on.
+
+She says the first question is not colour or type size. It is what a person needs to understand after looking at the notice for a few seconds. If the trial is temporary, that fact should be visible. If the route must remain clear, the notice should explain which route. If residents have not agreed on a contact method, the page should not invent one.
+
+She draws three boxes:
+- What is being tried.
+- What people should know while using it.
+- What has not yet been decided.
+
+She says the third box may be the most difficult. Designers are often asked to make a page look complete. But if the information is unfinished, making it look complete can create a false impression.
+
+**ISHA:** I can make a blank space look intentional. I can't make an undecided answer true.
+
+She asks Candy to look at the three boxes and tell her which one he notices first. The answer changes depending on where the sheet is placed. When the heading is at the top, the first box is obvious. When the page is held at an angle, the second box draws attention. The third is easy to miss because it contains less text.
+
+**CHOICE — What should Isha prioritise?**
+
+- **Make the temporary status the first thing people see.**  
+  Isha agrees. If someone reads only the heading, they should not mistake the trial for a permanent decision.
+- **Make the walking route easiest to understand.**  
+  She says the route needs a simple visual cue, but the text must still explain what the cue means. A line without context could be mistaken for a boundary that prevents people from stopping.
+- **Make the unresolved questions visible.**  
+  Isha says that may make the page look less finished, but it would be more honest. She writes a note to leave space for information that has not been agreed.
+- **Ask what a person who missed the discussion would need to know.**  
+  Isha says that is probably the best test. A notice should not require the reader to have been in the room when the idea was discussed.
+
+She moves the boxes around. The page becomes less symmetrical, but the order makes more sense. She has not added colour or illustrations. She wants the structure to work before she makes it attractive.
+
+**ISHA:** I like making things look good. I just don't want the good-looking part to hide the useful part.
+
+She says she may offer to help with the trial notice if the residents want her to. She will not assume the job belongs to her because she has an interest in design. The content must come from the people making the decision; she can help them present it clearly.
+
+Candy can ask whether she enjoys this kind of work, whether she worries about making a mistake, or whether she wants to keep the page as a practice exercise.
+
+- If he asks whether she enjoys it, she says she likes making information easier to approach, especially when people have different amounts of time to read.
+- If he asks whether she worries about mistakes, she says she does. That is why she prefers testing a page with someone who has not seen the draft.
+- If he asks whether she will keep it as practice, she says she might. She can use the same questions on another project even if the residents do not ask her to make the notice.
+
+She puts the sheet into her folder. It is not a public notice and has not been approved by anyone. It is a way of thinking through a problem before the actual content is ready.
+
+**Continuity:** This scene does not create a design assignment or grant Isha authority over the trial. C2-22 remains the later, separate test of the actual notice using Devika's agreed wording. Isha's personal design interest is established without forcing a career decision.
+
+---
+
 ### Optional alternate morning route — not an additional mandatory stop
 
 ## C2-41 — The road Kabir wants to keep
