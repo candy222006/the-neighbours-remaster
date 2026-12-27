@@ -41,6 +41,18 @@ The emotional movement is **remembering → comparing → choosing → sharing w
 
 ---
 
+## Chapter-level choice map — 28 December 2026
+
+Keep three player-facing dialogue-choice moments:
+
+- **C6-07 — A conversation without a verdict:** Candy's response as Ajja and Ajji compare what the old outing meant and decide what they want now.
+- **C6-11 — The route changes:** the grandparents' chosen version of the outing is shaped by one meaningful decision about route, length or postponement. Preserve weather and comfort as valid constraints.
+- **C6-12 — The outing itself:** Candy chooses whether to join. His attendance changes only his own memory and the scene's perspective; the grandparents' day matters either way.
+
+All other draft CHOICE blocks are response variations to be absorbed into natural dialogue. Ordinary questions, observations and quiet companionship should not stop for a menu.
+
+---
+
 # ACT I — THE SEASON CHANGES THE RHYTHM
 
 ## C6-02 — A different kind of holiday rhythm
@@ -58,7 +70,7 @@ Ananya is checking a family calendar. One of the children has a plan with friend
 
 She says she likes having a few traditions, but has stopped trying to make every day feel special.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask which part of the season she looks forward to.  
   **ANANYA:** The quieter mornings. When nobody has to be anywhere immediately.
 - Ask whether she plans to invite neighbours over.  
@@ -97,7 +109,7 @@ Ajja says they used to go out together during the last week of the year. The rou
 
 **AJJI:** It was. Some years it was also a lot of walking for no particular reason.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask where they used to go.  
   Ajja describes the route, while Ajji remembers the parts that made it tiring.
 - Ask whether they want to do it again.  
@@ -118,7 +130,7 @@ Meera is revisiting a familiar place at a quieter hour. The light is different; 
 
 She is considering whether to include a new image in a later personal sequence. She has not decided whether it belongs with the older work.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask what changed most.  
   **MEERA:** The sound. I didn't realise how much of the photograph I was remembering came from noise.
 - Ask whether she is working for a client.  
@@ -145,7 +157,7 @@ Devika has deliberately left a day clear. Her phone is on silent. A book is open
 
 She says the last few months have reminded her that rest needs to be chosen before she becomes exhausted, not after.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask what she plans to read.  
   **DEVIKA:** Something with no professional relevance. I recommend it.
 - Ask whether she finds it difficult to switch off.  
@@ -203,7 +215,7 @@ Ajji describes the old year-end outing. She remembers the preparation: deciding 
 
 She is not criticising him. She simply remembers a different part of the day.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask what they remember most clearly about the photograph.**  
   Ajja remembers the road being dusty. Ajji remembers someone spilling tea and trying to hide it. Their memories describe different parts of the same afternoon.
 - **Ask whether she enjoyed the outing anyway.**  
@@ -249,7 +261,7 @@ Ajja remembers the people they used to meet and the way the route changed over t
 
 He says he does not want to insist on the old route if Ajji no longer enjoys it. He would still like to go somewhere together.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Suggest a shorter route.  
   **AJJA:** That would be sensible. I don't need to prove I can still walk the whole distance.
 - Ask whether he would go alone.  
@@ -338,7 +350,7 @@ Nandini talks about her plans for the end of the year. She may have course work,
 
 She laughs. She says she can join part of the family plan if the date works, but does not want anyone to hold the whole day open for her.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask what she would like to do together.  
   **NANDINI:** Something simple. A walk, maybe. Or tea. I don't need a programme.
 - Ask whether she has finished her project from the previous visit.  
@@ -363,7 +375,7 @@ Rohan and Tara are comparing plans for the holiday period. Rohan wants to spend 
 
 Tara says she likes having a family evening when it happens naturally, but she does not want every free evening booked in advance.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask whether they have chosen a day together.  
   **TARA:** Not yet. We'll see which one survives the calendar.
 - Ask Rohan about his friends' plan.  
@@ -386,7 +398,7 @@ Deepa and Kavitha are talking about plants and the changing weather. Deepa wants
 
 They laugh. Each decides to keep her own plan separate.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask Deepa what she hopes to find.  
   **DEEPA:** Something that grows well without demanding attention every day.
 - Ask Kavitha what makes a good nature walk.  
@@ -524,7 +536,7 @@ If the outing happened, they each liked different parts. Ajja enjoyed the route;
 
 Ajja admits he had been tempted to turn the outing into a new regular schedule. He agrees to let it remain something they can choose again.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Say you enjoyed joining them, if you attended.**  
   Ajja asks which part you liked. Ajji says she is glad you came, but she is also glad the outing did not depend on you.
 - **Ask whether they would change anything next time.**  
@@ -560,7 +572,7 @@ Devika has kept another evening clear. She is reading, but this time she has als
 
 **DEVIKA:** I don't need a new version of myself in January. I need a calendar that leaves me alone occasionally.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask whether she has made any resolutions.  
   **DEVIKA:** One. To stop calling ordinary boundaries resolutions.
 - Ask what she is reading.  
@@ -595,7 +607,7 @@ She explains that she has been returning to places at different times of day, tr
 
 She admits she felt a little disappointed. She could see the frame clearly in her mind. But she does not regret leaving the person alone.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask if she regrets missing the photograph.**  
   **MEERA:** A little. But I don't regret leaving the person alone. Those are different feelings.
 - **Ask whether the project is about the town again.**  
@@ -642,7 +654,7 @@ Ajja has put the old photographs back into their envelope. Three selected images
 
 Ajja asks whether Candy thinks the old habit should continue. The answer is his own.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Say the new version was better.**  
   **AJJA:** Better for this year, perhaps. I don't know what next year will feel like.
 - **Say the old memory is worth keeping too.**  
