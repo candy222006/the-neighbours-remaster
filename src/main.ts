@@ -2791,6 +2791,7 @@ function renderDailyLife(): void {
       recordPublicPlaceActivityVisit(result.activity.id);
       state.world = result.state;
       recordCharacterActivity(result.activity.id);
+      state.player = advanceCharacterNeedsPeriod(state.player);
       if (result.activity.id === 'visit-store' && !state.flags.includes('visited-provision')) state.flags.push('visited-provision');
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
       if (result.activity.id === 'visit-bakery' && !state.flags.includes('visited-bakery')) state.flags.push('visited-bakery');
@@ -3286,6 +3287,7 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
       : 'You sit for a few minutes and watch the day move past the veranda.';
   state.history.push(day + ' · ' + period + ' — ' + response);
   recordJournalEntry('activity', hotspot.name, response);
+  recordCharacterActivity(actionId === 'rest' ? 'home-rest' : actionId === 'listen' ? 'home-listen' : 'home-sit');
   advanceCharacterTime();
   save(true);
   renderDailyLife();
@@ -3384,6 +3386,7 @@ function renderComputerProjects(container: HTMLElement): void {
     action.addEventListener('click', () => {
       if (state.flags.includes(task.completionFlag)) return;
       state.flags.push(task.completionFlag);
+      recordCharacterActivity(task.id);
       state.history.push('Computer — ' + task.title + '.');
       recordJournalEntry('personal', task.title, task.description);
       advanceCharacterTime();
