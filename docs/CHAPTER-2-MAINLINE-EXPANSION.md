@@ -499,6 +499,38 @@ She does not ask me to measure anything. Instead, she watches two people approac
 
 The scene ends with Ananya taking the sheet home. She has not chosen a final layout. She has learned that the drawing must account for the person who arrives, the person who is already there, and the person who simply wants to pass through.
 
+
+Ananya asks me to look at the two approaches again. From the entrance, the bench seems to sit naturally against the tree. From the green path, it appears closer to the walking line. Neither view is wrong; each reveals a different relationship between the same objects.
+
+**ANANYA:** "When a client says a room feels cramped, the first instinct is to remove something. But sometimes the room feels cramped because the route through it is awkward. The furniture isn't necessarily the problem."
+
+She tells me about a project where a client wanted a larger table. The room had enough floor area on paper, but the door opened into the chair someone needed to pull out. The solution was not a smaller table or a bigger room. It was changing the approach.
+
+She does not describe the client or the home in detail. The point is the method: before changing an object, understand what people are trying to do around it.
+
+I ask whether she is applying the same method to the square.
+
+**ANANYA:** "I am trying to. The difference is that a home has people who know they belong there. A shared place has people arriving with different expectations. You can't assume everyone knows where to stand."
+
+She says that is why she wants to keep the trial reversible. If the residents discover that the bench is in the wrong place, they should be able to move it without treating the first sketch as a failure.
+
+**CHOICE — What should the next drawing show?**
+
+- **Show the route from both approaches.**  
+  Ananya says that is the minimum. A single plan view can hide a narrow turn. She adds a small inset showing the entrance and the green-path approach.
+- **Show the bench occupied, not just empty.**  
+  She likes this because an occupied seat changes the usable space. She sketches a simple outline of a seated person without making assumptions about who will use it.
+- **Show where someone can pause without sitting.**  
+  She says that may be harder to draw, but it matters. She marks the shaded edge as open space rather than treating it as leftover area.
+- **Keep the drawing simple and explain the rest in person.**  
+  She agrees that a drawing cannot contain every detail. The important thing is not to let a simplified picture look like a final promise.
+
+Ananya rolls the sheet back into its sleeve.
+
+**ANANYA:** "I like the part of design where you can make a place feel obvious. I have to remember that obvious to me isn't always obvious to someone arriving for the first time."
+
+She has not asked Candy to become a design assistant. The conversation has given her a clearer question to take into the next version.
+
 ---
 
 ## C2-20 — The patch children leave open
@@ -558,6 +590,38 @@ He does not ask whether the adults agree. He has found a solution for his own mo
 
 The model remains on the floor when Candy leaves. Kabir may change it again later. The scene does not claim that his model determines the real square's layout. It gives the residents one more question to carry: what does an empty area allow someone to do?
 
+
+After Kabir has tried the paper spinner again, Deepa asks whether I would like to see the small garden outside. She does not leave the model behind as if it were a presentation. Kabir keeps working on it while we step towards the veranda.
+
+**DEEPA:** "He is very sure about the turning space. He is less sure about where the tree should go."
+
+I ask whether she thinks children should be asked for their opinions about the square.
+
+**DEEPA:** "They should be heard. But we should not ask them to solve an adult problem. A child can tell us where they like to play. They should not have to decide who maintains the bench or what happens if the paving is loose."
+
+She says she has seen adults ask children a question and then treat the first answer as a complete solution. Children can be imaginative, but they are not responsible for the practical consequences of an adult decision.
+
+Kabir calls from the living room to say the bus can turn now. Deepa answers that she will come and see in a minute. She does not interrupt him to make him repeat the idea for Candy.
+
+**CHOICE — How should the adults use a child's observation?**
+
+- **Treat it as one useful perspective among several.**  
+  Deepa agrees. It should be heard clearly, not made to carry more authority than it can. "A child knows what it feels like to be a child there. They don't have to know every other person's needs."
+- **Ask children what they would miss if the space changed.**  
+  She likes the question because it begins with an existing use rather than asking them to design a new one. She would ask it casually, without turning it into a formal consultation.
+- **Keep the decision with the adults and leave children out of it.**  
+  Deepa says adults must carry the responsibility, but excluding children's experience would make the decision less informed. Listening is not the same as handing over the decision.
+- **Let the space remain open until the residents know more.**  
+  She agrees that doing less can be sensible. She adds that leaving it open should be an intentional choice, not a way to avoid discussing it.
+
+We return to the model. Kabir has moved the paper tree again. He has decided the bus can turn if the road bends slightly. He is pleased with the change and immediately starts thinking about where the bus stop sign should go.
+
+Deepa lets him work.
+
+**DEEPA:** "He can change his mind because it is his model. The residents need the same freedom to revise a trial, but they also need to be clear about what the change affects."
+
+The distinction stays with me. A child can move a cardboard tree without asking anyone. A shared space requires people to notice one another. Both deserve room to change, but the responsibility is not the same.
+
 ---
 
 ## C2-21 — The work that cannot be promised
@@ -604,6 +668,36 @@ A message arrives. Kiran checks it, then tells Candy he needs to finish a client
 **KIRAN:** "A good report gives the right person enough information to act. It doesn't quietly make the person reporting it responsible for the whole problem."
 
 The conversation ends there. No repair is promised, no inspection is claimed, and no new obligation is assigned to Candy.
+
+
+Kiran asks whether I want to see the difference between the photograph and the place itself. He does not take me to the uneven paving. Instead, he shows me two pictures on his phone: one taken from close to the ground, the other from several steps away.
+
+**KIRAN:** "The first one makes the stone look worse. The second makes it look almost flat. Neither tells you whether it moves."
+
+He explains that a photograph is useful for identifying a location and recording what someone saw. It cannot establish the depth of a problem. Even a person standing beside the stone may not know what is happening beneath it.
+
+I ask whether he ever gets frustrated when people expect him to know the answer immediately.
+
+**KIRAN:** "Not when they ask. I get concerned when they assume I have already checked."
+
+He says a professional answer requires a defined question. If he is asked for a quick opinion while passing through, he can say what is visible. If he is asked to inspect something as part of his work, he needs to treat it as a proper task. He will not give a casual assurance that someone might later repeat as a technical approval.
+
+**CHOICE — What is a fair request?**
+
+- **Ask him to identify what information a proper inspection would need.**  
+  Kiran says a clear location, a description of what was noticed and the conditions under which it happened are useful. The qualified person then decides what further inspection is necessary.
+- **Ask whether he can simply tell the residents if it looks safe.**  
+  He declines to give a safety assurance from a photograph or a brief look. "I can tell you what I notice. I can't turn that into a certificate."
+- **Ask whether the residents should avoid the area until it is checked.**  
+  He says any immediate hazard should be kept clear and reported through the proper channel. He will not invent an assessment of this particular spot from the available information.
+- **Say that residents should not be expected to know the technical answer.**  
+  Kiran agrees. "They should be able to describe what they noticed. The person doing the inspection is responsible for the technical assessment."
+
+He closes the photographs.
+
+**KIRAN:** "The best thing a neighbour can do is give the right person a useful observation. The best thing a professional can do is not pretend that an observation is a completed inspection."
+
+He returns to the work plan on his table. The square remains a shared place, not an extension of his office.
 
 ---
 
@@ -662,6 +756,40 @@ She saves the draft under a new filename. The earlier version stays in the folde
 **ISHA:** "The person arriving late is not less entitled to understand what's happening. We can't write the notice only for the people who were already in the conversation."
 
 That is the test she has been trying to make. The notice is not a record of who attended. It is an invitation to understand the current state without pretending that every decision has been made.
+
+
+Isha asks whether the notice feels like it is speaking to someone who already knows the residents. I say the phrase "usual contact point" might be confusing if the reader has never been told what that means.
+
+**ISHA:** "That's the sort of thing people leave in because it makes sense to the people who wrote it."
+
+She says she has been trying to avoid designing for the person who already understands the brief. The notice needs to work for someone who sees it while walking past, someone who stops to read, and someone who returns a day later after the bench has moved.
+
+She shows me a small alternative layout. The first version puts the diagram at the centre. The second puts the trial date and temporary status at the top. The third is mostly text, but the hierarchy is easier to follow.
+
+**ISHA:** "I like the first one. I think the second one works better."
+
+She is not embarrassed by the difference. She says she used to treat the version she liked visually as the version she should defend. Now she is trying to separate her attachment to a design from the question of whether it works.
+
+I ask whether she wants to ask someone else to read it.
+
+**ISHA:** "Yes. Someone who hasn't heard us talk about the square for a week. But I need to ask them what they understood, not whether they like the colours."
+
+**CHOICE — How should the notice be tested?**
+
+- **Ask a reader to explain what is happening in their own words.**  
+  Isha likes this. If the reader repeats the meaning accurately, the hierarchy is working. If they invent a rule, the wording needs attention.
+- **Ask a reader to find the date and the temporary status quickly.**  
+  She agrees that those details should be easy to locate. She adds a small visual cue but keeps the text readable.
+- **Ask whether the notice looks attractive.**  
+  She laughs. "You can ask, but that's not the test." She still wants it to look considered; she just refuses to confuse polish with clarity.
+- **Ask whether the notice needs to explain every possible situation.**  
+  Isha says no. It should tell the reader what is happening and where a genuine question belongs. A printed page cannot replace a conversation.
+
+She puts the two strongest versions side by side and writes a note to test them with an outside reader. She does not ask Candy to approve the final design.
+
+**ISHA:** "If somebody understands it without knowing us, then I've done my part."
+
+The design is not finished. The test has become more precise, and that is progress.
 
 ---
 
