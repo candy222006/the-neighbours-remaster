@@ -3828,7 +3828,7 @@ $('#visit-location-button').addEventListener('click', () => {
     save(true);
     renderDailyLife();
     $('#town-map-modal').hidden = true;
-    openClothingShop($<HTMLButtonElement>('#visit-location-button'));
+    openClothingShop($<HTMLButtonElement>('#map-button'));
     return;
   }
   const selectedNeighbourHome = neighbourHomeAtLocation(selectedMapLocation);
