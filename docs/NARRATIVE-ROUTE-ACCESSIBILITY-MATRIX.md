@@ -198,3 +198,10 @@ After implementation:
 - Add route tests for the shortest plausible normal path and important outcome combinations.
 - Measure player-facing dialogue separately from stage directions and optional branches.
 - Validate playtime on the final Android build; no current draft count substitutes for that measurement.
+
+
+## Dialogue-choice cadence audit — 28 December 2026
+
+The consolidated screenplay direction for Chapters Three–Seven now limits the intended player-facing dialogue choices to a small set of consequential moments: Chapter Three (3), Chapter Four (3), Chapter Five (2), Chapter Six (3) and Chapter Seven (4). Each chapter script has an authoritative choice map identifying those moments. Other first-draft response variants are explicitly marked as flowing dialogue material and must not be implemented as menus.
+
+This is a screenplay-level interaction contract, not a claim that Chapters Three–Seven are runtime implemented. During the later integration pass, verify that the selected choices have clear consequences and that ordinary dialogue advances without a prompt. Optional attendance remains a free-roam/time decision rather than an extra dialogue menu. Chapters One and Two still need a matching interaction-density audit against their current runtime/story material.
