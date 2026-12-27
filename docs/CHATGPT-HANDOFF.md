@@ -1656,3 +1656,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **C2-59 → C4-04:** the June freelance-scope conversation now has a conditional callback in the later August assignment scene. Meera recalls learning to separate original scope from added requests.
 - **Separate clients:** C4-04 is a new enquiry and a different client, not the continuation of the small June job. If C2-59 was missed, C4-04 does not invent a shared memory.
 - **C2-17 / C2-59 schedule:** both are Wednesday-morning green-path scenes, one week apart (17 June and 24 June), not simultaneous events.
+
+
+## Current handoff override — 27 December 2026 (Isha coursework scene)
+
+- **C2-60:** new mainline scene, Saturday 27 June morning at the Shetty home. Isha works on her own visual-communication coursework, distinct from the neighbourhood notice in C2-22. Candy offers an observation but does not edit or approve the work. Kabir is not present; his schedule does not place him at home in this window.
+- **Chapter Two inventory:** 50 scene sections; 38 screenplay-designated main-story units; approximately 48,181 scene-body words; 12 optional/alternate sections.
+- **Preliminary explicit-choice estimate:** shortest 22,593; average 27,115; longest 39,788 words (about 1h34m / 1h53m / 2h46m at 240 wpm). The approved 5–6-hour target remains unmet.
+- **Next:** continue developing distinct character progression, not padding or repeating the shared-space theme.
