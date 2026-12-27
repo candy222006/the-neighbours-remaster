@@ -146,31 +146,31 @@ test('visit movement matches the shared navigation resolver across every neighbo
 
 test('actions must belong to the current room and the selected hotspot', () => {
   const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
-  const wrongRoom = visits.performNeighbourHomeAction(started.state, 'living-room', 'living-room-sofa', 'sit');
+  const wrongRoom = visits.performNeighbourHomeAction(started.state, 'living-room', 'living-room-sofa', 'sit', []);
   assert.equal(wrongRoom.ok, false);
   assert.equal(wrongRoom.reason, 'wrong-house');
 
-  const unavailable = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'front-door', 'play');
+  const unavailable = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'front-door', 'play', []);
   assert.equal(unavailable.ok, false);
   assert.equal(unavailable.reason, 'action-unavailable');
 
-  const unknown = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'not-a-hotspot', 'look');
+  const unknown = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'not-a-hotspot', 'look', []);
   assert.equal(unknown.ok, false);
   assert.equal(unknown.reason, 'unknown-hotspot');
 });
 
 test('the same authored action cannot be repeated twice on the same in-game day', () => {
   const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
-  const first = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'veranda-plants', 'look');
+  const first = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'veranda-plants', 'look', []);
   assert.equal(first.ok, true);
   assert.equal(first.hotspot.label, 'The potted plants');
 
-  const second = visits.performNeighbourHomeAction(first.state, 'front-veranda', 'veranda-plants', 'look');
+  const second = visits.performNeighbourHomeAction(first.state, 'front-veranda', 'veranda-plants', 'look', []);
   assert.equal(second.ok, false);
   assert.equal(second.reason, 'already-done');
 
   const nextDay = visits.beginNeighbourHomeVisit('ananya-home', 5, { invited: false, familyAccess: false });
-  const nextDayAction = visits.performNeighbourHomeAction(nextDay.state, 'front-veranda', 'veranda-plants', 'look');
+  const nextDayAction = visits.performNeighbourHomeAction(nextDay.state, 'front-veranda', 'veranda-plants', 'look', []);
   assert.equal(nextDayAction.ok, true);
 });
 
@@ -187,14 +187,14 @@ test('visit state serialises into a compact save-friendly snapshot and can be en
 
 test('a saved home visit restores its room and daily action history safely', () => {
   const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
-  const looked = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'veranda-plants', 'look');
+  const looked = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'veranda-plants', 'look', []);
   const moved = visits.moveWithinNeighbourHome(looked.state, 'living-room', { invited: false, familyAccess: false });
   const snapshot = visits.getNeighbourHomeVisitSnapshot(moved.state);
   const restored = visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: false, familyAccess: false });
   assert.equal(restored.homeId, 'ananya-home');
   assert.equal(restored.roomId, 'living-room');
   assert.deepEqual(restored.completedActions, looked.state.completedActions);
-  assert.equal(visits.performNeighbourHomeAction(restored, 'front-veranda', 'veranda-plants', 'look').reason, 'wrong-house');
+  assert.equal(visits.performNeighbourHomeAction(restored, 'front-veranda', 'veranda-plants', 'look', []).reason, 'wrong-house');
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 5, { invited: false, familyAccess: false }), null);
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot('{bad json', 4, { invited: false, familyAccess: false }), null);
 
@@ -271,7 +271,7 @@ test('visit lifecycle rejects unknown homes and supports the two newly authored 
 
 test('home actions return authored responses, persistent memory flags and invitation state', () => {
   const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
-  const knocked = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'front-door', 'knock');
+  const knocked = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'front-door', 'knock', ['ananya']);
   assert.equal(knocked.ok, true);
   assert.equal(knocked.invited, true);
   assert.equal(knocked.responseText, '{resident} answers the door and welcomes you into the shared part of the house.');
@@ -281,12 +281,12 @@ test('home actions return authored responses, persistent memory flags and invita
   assert.equal(welcomedInside.state.roomId, 'living-room');
 
   const livingRoom = visits.moveWithinNeighbourHome(started.state, 'living-room', { invited: false, familyAccess: false });
-  const talked = visits.performNeighbourHomeAction(livingRoom.state, 'living-room', 'living-room-sofa', 'talk');
+  const talked = visits.performNeighbourHomeAction(livingRoom.state, 'living-room', 'living-room-sofa', 'talk', ['ananya']);
   assert.equal(talked.ok, true);
   assert.equal(talked.invited, true);
   assert.match(talked.responseText, /talking with the household/);
 
-  const seated = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'veranda-seating', 'sit');
+  const seated = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'veranda-seating', 'sit', []);
   assert.equal(seated.ok, true);
   assert.equal(seated.invited, false);
   assert.match(seated.responseText, /shaded veranda bench/);
@@ -444,4 +444,23 @@ test('runtime checks named residents before applying or recording an interaction
   const apply = main.indexOf('applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action)');
   assert.ok(guard >= 0 && apply > guard, 'named resident availability must be checked before the action is applied');
   assert.match(main, /The household member needed for this interaction is not around just now/);
+});
+
+
+test('the shared action engine rejects resident-dependent actions without household presence', () => {
+  const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
+  const absent = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'front-door', 'knock', []);
+  assert.equal(absent.ok, false);
+  assert.equal(absent.reason, 'resident-unavailable');
+  const present = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'front-door', 'knock', ['ananya']);
+  assert.equal(present.ok, true);
+});
+
+test('the shared action engine rejects named interactions when the required person is absent', () => {
+  const started = visits.beginNeighbourHomeVisit('shetty-home', 4, { invited: false, familyAccess: false });
+  const absent = visits.performNeighbourHomeAction(started.state, 'living-room', 'game-shelf', 'play', ['isha-shetty']);
+  assert.equal(absent.ok, false);
+  assert.equal(absent.reason, 'required-resident-unavailable');
+  const present = visits.performNeighbourHomeAction(started.state, 'living-room', 'game-shelf', 'play', ['kabir-shetty']);
+  assert.equal(present.ok, true);
 });
