@@ -315,3 +315,30 @@ test('authored neighbour-home state and current-day action limits survive the ge
     { invited: retained.includes('home-invited:ananya-home'), familyAccess: false }
   ).roomId, 'kitchen');
 });
+
+
+test('neighbour visit numbering never overflows JavaScript safe integers', () => {
+  const maximum = Number.MAX_SAFE_INTEGER;
+  assert.equal(visits.getNextNeighbourHomeVisitNumber([], 'ananya-home', maximum), maximum);
+  assert.equal(visits.getNextNeighbourHomeVisitNumber(
+    ['neighbour-home-visit:ananya-home:' + maximum],
+    'ananya-home'
+  ), maximum);
+  const saturated = visits.beginNeighbourHomeVisit(
+    'ananya-home',
+    4,
+    { invited: false, familyAccess: false },
+    maximum
+  );
+  assert.equal(saturated.ok, true);
+  assert.equal(saturated.state.visitNumber, maximum);
+  assert.ok(Number.isSafeInteger(saturated.state.visitNumber));
+  const malformed = visits.beginNeighbourHomeVisit(
+    'ananya-home',
+    4,
+    { invited: false, familyAccess: false },
+    Number.MAX_SAFE_INTEGER + 1
+  );
+  assert.equal(malformed.ok, true);
+  assert.equal(malformed.state.visitNumber, 1);
+});
