@@ -1195,6 +1195,33 @@ The scene does not resolve the layout. It establishes what the trial needs to co
 
 If Candy missed the first observation, the late-afternoon version includes a brief recap of what the morning looked like. It does not claim he attended both visits. If Ananya is absent, the two observations remain available as first-person narration and the choice concerns what Candy notices, not what Ananya decided.
 
+Ananya asks which version I prefer after seeing both times of day. I say the answer changes depending on what I imagine someone came to do.
+
+**ANANYA:** "That's the part I keep trying to hold on to. A design can have priorities. It can't pretend every priority is the same."
+
+She says she used to be uncomfortable presenting two options because a client might think she had not done enough work. Now she thinks showing the trade-off can be more useful than presenting one polished drawing with all the difficult decisions hidden.
+
+I ask whether the residents might become frustrated if the trial does not give them a clear winner.
+
+**ANANYA:** "They might. But the alternative is choosing a winner before we know what we're comparing."
+
+She points out that a bench is not only a seat. It can become a landmark, a place to wait, a place to put a bag down, or an informal boundary between two parts of the square. Moving it changes more than its position.
+
+**CHOICE — Which trade-off should the trial make visible?**
+
+- **Comfort at the bench versus room to pass.**  
+  Ananya says this is the clearest physical comparison. The residents can observe it without needing to agree on a preferred outcome first.
+- **Shade at one hour versus shade later in the day.**  
+  She says this is easy to overlook if the residents meet only once. She suggests noting the time whenever they compare the seat.
+- **A clear entrance view versus a comfortable route from the green path.**  
+  She agrees that both approaches matter. A layout that works from one side may feel awkward from the other.
+- **The convenience of a fixed arrangement versus the freedom to adjust it.**  
+  She likes the question, but says flexibility should not become an excuse to leave the layout confusing. A temporary arrangement still needs to be understandable.
+
+Ananya puts the drawings away without choosing one. She says the residents have enough information to try a small change, but not enough to call it final.
+
+The two observations remain distinct in the story. Candy can remember what he saw, but he is not made responsible for reconciling every point of view.
+
 ---
 
 
