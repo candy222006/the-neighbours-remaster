@@ -889,3 +889,13 @@ Extended the six-home registry regression check to compare each neighbour home's
 - Latest #267 exact head: `ac29e87cbc08917f03df086fa6e91e3afbda75f3`; 68 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
 - Test is authored but not executed. No exact-head CI, local build, manual playthrough, Android-device test or merge is claimed.
 - Overall roadmap estimate remains approximately 16%; this is additional acceptance coverage, not a completed Phase 1 milestone.
+
+
+### Phase 1 six-home schedule parity regression hardening — 28 Dec 2026
+
+Continued the cross-registry audit after adding the initial six-home directory test. The first version of the source-text check used over-escaped matching and a fragile resident-list parser; these were corrected before treating the coverage as ready for review. The test now reads `src/main.ts` into lines, locates the explicit `NEIGHBOUR_HOME_LOCATIONS` block, parses each authored resident list, asserts the complete ordered set of five neighbour-home schedule entries, and compares each schedule resident list with its canonical principal-house record. This remains source-level regression coverage, not executed verification.
+
+- Regression commits: `14dcba1d5e4d09a8fb97ace13957fe97aaf9fa7f`, `ac29e87cbc08917f03df086fa6e91e3afbda75f3`, `534c3aceb43687f2766a88d49f7c603340d7a713`, `eb7df653d224a7751412ab50f589d512727c10a6`, `eadb0ab3c0cb09af5cff14715798eed2e3f90819`, `04ffdbd11b201ff82bb9f1d1a0c626dfbb4928a1`, `50a1902ab29f42d1eeb58e6809373ccf87e00953`.
+- Latest #267 exact head: `50a1902ab29f42d1eeb58e6809373ccf87e00953`; 73 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
+- Test remains authored but not executed. No exact-head CI, local build, manual playthrough, Android-device test or merge is claimed.
+- Overall roadmap completion remains approximately 16%; Phase 1 acceptance is not complete.
