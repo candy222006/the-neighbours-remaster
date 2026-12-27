@@ -2263,7 +2263,7 @@ The small seat has not been permanently assigned to one place. Nobody has been g
 
 ## C2-42 — The shade changes before the day does
 
-**Provisional window:** Tuesday 23 June, morning.  
+**Provisional window:** Monday 22 June, morning.  
 **Location:** Shetty home, veranda.  
 **Cast:** Deepa; Candy. Kabir is not assumed to be present.  
 **Mainline role:** Give Deepa a distinct main-story perspective on shade, plants and the needs of people who use the square, without turning her into its gardener or organiser.
@@ -2609,7 +2609,7 @@ Kavitha returns to her lesson plan. Sandeep answers one final work message and p
 
 ## C2-46 — A drawing that leaves room
 
-**Provisional window:** Monday 22 June, morning.  
+**Provisional window:** Tuesday 23 June, morning.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.  
 **Mainline role:** Advance Ananya's design process after the first round of observations. The drawing must remain a tool for comparing trade-offs, not a final answer.
@@ -2766,7 +2766,7 @@ Candy can ask whether she is disappointed about the unused print. Meera says a l
 
 ## C2-48 — The version she hasn't sent
 
-**Provisional window:** Tuesday 16 June, afternoon.  
+**Provisional window:** Friday 19 June, evening.  
 **Location:** Nayak home.  
 **Cast:** Tara; Candy. Rohan is not assumed to be present.  
 **Mainline role:** Introduce Tara's rehearsal arc before the later group run. She is learning to ask for useful feedback without making herself responsible for every version.
@@ -2908,7 +2908,7 @@ She puts the sheet into her folder. It is not a public notice and has not been a
 
 ## C2-50 — The list Ajji already knows
 
-**Provisional window:** Wednesday 17 June, morning.  
+**Provisional window:** Tuesday 16 June, afternoon.  
 **Location:** Morning market.  
 **Cast:** Ajji, Ramesh (produce seller), Leela (greens and spice seller); Candy.  
 **Mainline role:** Give Candy time with Ajji outside the house and show how she navigates a familiar place through relationships and judgement rather than a rigid shopping list. This is shared time, not an errand assignment.
@@ -3331,7 +3331,7 @@ The next customer arrives before I reach the door. Kavya turns to them with the 
 
 ## C2-55 — The walk that can turn back early
 
-**Provisional window:** Wednesday 24 June, morning.  
+**Provisional window:** Friday 19 June, afternoon.  
 **Location:** Lake walking path.  
 **Cast:** Ajja; Candy. Other walkers remain unnamed and incidental.  
 **Mainline role:** Let Candy join one of Ajja's established morning walks and see a part of his life that does not revolve around hosting family. The walk has no destination or task to complete.
