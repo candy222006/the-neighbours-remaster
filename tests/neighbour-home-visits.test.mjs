@@ -383,3 +383,13 @@ test('talk, knock and family play require a resident to be present', () => {
   assert.equal(visits.neighbourHomeActionRequiresResident('help'), false);
   assert.equal(visits.neighbourHomeActionRequiresResident('leave'), false);
 });
+
+
+test('resident-dependent actions are rejected before recording a household interaction', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const guard = main.indexOf('if (neighbourHomeActionRequiresResident(action) && residents.length === 0)');
+  const action = main.indexOf('applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action)');
+  assert.ok(guard >= 0 && action > guard, 'resident presence must be checked before the action is applied');
+  assert.match(main, /neighbourHomeActionRequiresResident, type NeighbourHomeVisit/);
+  assert.match(main, /Nobody is around to answer or talk just now/);
+});
