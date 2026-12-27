@@ -93,6 +93,24 @@ test('the whole-window resolver materialises off-screen conversations without a 
   assert.equal(events.some(event => event.locationId === 'home' && event.participantIds.includes('ajja') && event.participantIds.includes('ajji')), true);
 });
 
+test('shared memory is usable at day fourteen and expires at day fifteen', async () => {
+  const memory = await loadModuleGraph('src/world/social-memory.ts');
+  const state = memory.normalizeSocialMemoryState({ version: 1, records: [record()] });
+  assert.equal(memory.getLatestSharedSocialMemory(state, 'youth-friends', record().participantIds, 30, 'EVENING')?.id, record().id);
+  assert.equal(memory.getLatestSharedSocialMemory(state, 'youth-friends', record().participantIds, 31, 'EVENING'), null);
+});
+
+test('same-day memory is visible only to later periods, never the same or a future period', async () => {
+  const memory = await loadModuleGraph('src/world/social-memory.ts');
+  const morning = record({ period: 'MORNING' });
+  const state = memory.normalizeSocialMemoryState({ version: 1, records: [morning] });
+  assert.equal(memory.getLatestSharedSocialMemory(state, 'youth-friends', morning.participantIds, 16, 'EVENING')?.id, morning.id);
+  assert.equal(memory.getLatestSharedSocialMemory(state, 'youth-friends', morning.participantIds, 16, 'MORNING'), null);
+  const evening = { ...morning, id: 'ambient-social:cafe-tara-isha-rohan:day-16-evening', period: 'EVENING' };
+  const futureState = memory.normalizeSocialMemoryState({ version: 1, records: [evening] });
+  assert.equal(memory.getLatestSharedSocialMemory(futureState, 'youth-friends', evening.participantIds, 16, 'MORNING'), null);
+});
+
 test('the youth group recalls a previous shared topic only when every participant knows it', async () => {
   const social = await loadModuleGraph('src/world/ambient-social.ts');
   const flags = ['met-tara', 'met-isha', 'met-rohan', 'chapter-two-complete'];
