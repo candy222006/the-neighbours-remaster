@@ -191,7 +191,7 @@ C2-57 is a one-time mainline call with Lakshmi and Nandini on Sunday 21 June eve
 
 ## 12. Rohan's two-step friendship progression
 
-C2-58 (Saturday 20 June evening) introduces Rohan's choice about whether and how to send a future group-game invitation. It records one mutually exclusive narrative memory: `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time` or `r2-invite-unsent`. C2-26 (Thursday 25 June evening) follows with a smaller, unhosted game between Rohan and Candy and uses only the matching callback if C2-58 was seen; if missed, C2-26 stands alone. Neither scene creates a fixed weekly event, attendance obligation or permanent hosting role.
+C2-58 (Saturday 20 June evening) introduces Rohan's choice about whether and how to send a future group-game invitation. It records one mutually exclusive narrative memory: `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time` or `r2-invite-unsent`. C2-26 (Thursday 25 June evening) is now a continuous, menu-free scene: Candy and Rohan share a short game, then talk about enjoying company without managing every pause. It uses only the matching callback if C2-58 was seen; if missed, C2-26 stands alone. Neither scene creates a fixed weekly event, attendance obligation or permanent hosting role.
 
 
 ## 13. Meera's independent freelance-work decision — C2-59
