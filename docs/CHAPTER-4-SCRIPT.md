@@ -353,9 +353,11 @@ Ajji closes the notebook and says she would rather sit with Lakshmi for a while.
 The scene is about shared time, not a cooking activity or a recipe minigame.
 
 ## C4-09 — Nandini's later arrival
+
 **Window:** Week Four, main story anchor.  
-**Location:** Grandparents' home.  
-**Cast:** Nandini, Lakshmi, Ajja, Ajji, Candy.
+**Location:** Grandparents' home, living area and veranda.  
+**Cast:** Nandini, Lakshmi, Ajja, Ajji, Candy.  
+**Thread:** Nandini joins the visit on her own timetable and brings her existing course work without making the visit revolve around it.
 
 Nandini arrives later than Lakshmi, carrying her own bag and a folder with course material. She apologises for arriving after the time she originally mentioned.
 
@@ -369,21 +371,74 @@ Nandini explains that she has a project she wants to finish before returning. Sh
 
 **NANDINI:** I want to spend time here. I also don't want to pretend the deadline disappeared because I crossed a district.
 
-**AJJA:** Deadlines are very good at travelling.
+Ajja asks whether she has brought the same notebook she used last time. Nandini says she has, but the pages are in a different order. Ajja says he remembers her working on something similar during an earlier visit.
 
-**AJJI:** Let her put her things down first.
+**NANDINI:** You remember the wrong detail.
 
-Later, Nandini asks whether there is a quiet corner where she can work for an hour. The family helps her find one without turning the room into a permanent office.
+**AJJA:** I remember the notebook.
+
+**NANDINI:** You remember the notebook because you kept asking whether I had finished.
+
+Ajja says he remembers a power cut one afternoon when they were all sitting near the veranda. Nandini says that was a different day. She remembers being annoyed because the power came back before she finished a game. Ajja says it was raining and she was upset because he had won.
+
+**NANDINI:** No, that was another day.
+
+**AJJA:** I remember the board.
+
+**NANDINI:** You remember the board because you kept winning.
+
+Ajja looks at Candy as if asking him to settle the matter. Candy was not there for the part they are describing, and Nandini notices.
+
+**NANDINI:** Don't recruit him. He can't possibly know.
+
+She laughs. Ajja says he is not recruiting anyone; he is simply stating what he remembers. Nandini insists that she remembers the game ending differently. They each give their version, and the disagreement becomes increasingly amused.
 
 **CHOICE**
-- Offer to leave her alone while she works.  
+- **Say you believe Nandini.**  
+  **NANDINI:** Thank you. At least one person here respects historical accuracy.  
+  **AJJA:** A bold claim from someone who has changed the ending twice.
+- **Say Ajja sounds very certain.**  
+  **NANDINI:** He always sounds certain. That is not the same as being right.
+- **Refuse to choose because you weren't there.**  
+  **NANDINI:** Sensible. Annoyingly sensible.  
+  **AJJA:** The only honest answer.
+
+Nandini asks Ajja whether he still has the old board game. He says he thinks so, but does not promise to find it immediately. She says they can look another day. The conversation moves on without turning the memory into a mandatory activity or a new family tradition.
+
+Later, Nandini asks whether there is a quiet corner where she can work for an hour. The family helps her find one without turning the room into a permanent office. She has a course session to attend the following day and wants to finish one small task before leaving.
+
+**CHOICE**
+- **Offer to leave her alone while she works.**  
   **NANDINI:** You can. I may come find you when I'm done.
-- Ask what the project is about.  
+- **Ask what the project is about.**  
   She gives a brief explanation, then says she will show him when it is less unfinished.
-- Tell her she should take the evening off.  
+- **Tell her she should take the evening off.**  
   **NANDINI:** I might. Let me look at the work first.
 
-No one treats her late arrival or need to work as a rejection of the family.
+A message arrives. Nandini checks the time and gathers the papers she needs. She has somewhere to be later, and the visit has not erased that plan.
+
+**CANDY:** Going out?
+
+**NANDINI:** In a bit. I also had plans before I got here.
+
+She says it lightly, not defensively. She has a course session and wants to finish one small task before leaving. She does not want to spend every weekend working, but she also does not want to skip something she has already arranged simply because she is visiting.
+
+**CHOICE — How do you respond?**
+- **Ask what she wants to do with her free time later.**  
+  **NANDINI:** I haven't decided. That's the point. If I plan it too carefully, it becomes another task.
+- **Ask whether she is enjoying the course.**  
+  **NANDINI:** Mostly. Some parts are interesting, some parts are just work. I don't need to love every minute to keep going.
+- **Tell her she could skip the session and stay.**  
+  **NANDINI:** I could. But I don't want to skip it just because I'm visiting. I'll come back later.
+
+She puts the papers into a folder and checks that she has the right one. Before leaving, she asks Candy whether he has been going out more often. If he says yes, she asks where he likes spending time. If he says no, she doesn't make a project out of it.
+
+**NANDINI:** We can do something another day. It doesn't have to be today.
+
+She leaves for her session. Her departure is not framed as rejection or a failed opportunity. The family visit contains separate lives, not a demand that everyone be available at once.
+
+**Continuity and consequence:** Nandini's childhood memory is subjective and may remain unresolved; do not establish a definitive historical version. Her course project remains the existing project; do not invent its subject, institution, instructor or deadline. Her leaving for a session is ordinary and does not lower family relationship values.
+
 
 ## C4-10 — The dinner that changes shape
 **Window:** Week Four, main story anchor.  
