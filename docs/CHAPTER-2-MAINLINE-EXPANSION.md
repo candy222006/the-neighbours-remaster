@@ -922,38 +922,26 @@ C2-25 now shows Devika's revised trial notice alongside Kavitha and Sandeep's no
 ## C2-36 — The day before the trial
 
 **Provisional window:** Friday 26 June, evening.  
-**Location:** Town square, with only residents who are actually scheduled and available.  
-**Cast:** Variable; one resident can carry the scene. Do not force a full-cast meeting.  
-**Mainline role:** Set the trial's limited purpose and a few observable questions without turning preparation into a committee meeting.
+**Location:** Town square.  
+**Cast:** Candy alone; no resident is required.  
+**Mainline role:** Let Candy approach the trial as an ordinary user, not as an organiser or assigned observer.
 
 The square looks almost unchanged. The bench is still where it was earlier in the week. The noticeboard has a cleaner sheet, but the old pinholes remain around its edges.
 
-One resident checks the temporary mark beside the bench. Another person passes through without stopping. The resident asks what I think the trial should prove.
+A temporary mark sits beside the bench. I stop near it, then walk through the space as I normally would. The path is clear. From the entrance, the notice is easy to see. From the green-path side, I have to turn slightly to read it.
 
-I say it should show whether the arrangement works.
+I try the route once more, this time imagining someone sitting at the end of the bench. I cannot know exactly how much room they would leave. I can only see that the path and the seat affect each other.
 
-**RESIDENT:** Works for whom, and at what hour?
-
-The question is not hostile. It exposes how broad the word *works* can become.
-
-If Ananya is present, she says the residents should notice whether the route remains comfortable when the bench is occupied. If Meera is present, she says any photograph should record time and position, not approval. If Devika is present, she says the notice must continue to describe the arrangement as temporary. If Kiran is present, he says the trial is not a professional safety inspection. If Deepa is present, she asks whether the open patch remains useful when children are around. These comments are included only when the speaker is actually there.
+The trial is meant to show what happens when people use the space. It is not a performance, and nobody is waiting for me to arrive with a report.
 
 **CHOICE**
 
-- **Check whether people can pass comfortably when the bench is occupied.** The resident agrees that this is observable. It does not answer every question, but it gives the trial a clear purpose.
-- **Check whether the shaded place remains useful as the light moves.** The resident says that matters too, provided the residents do not confuse comfort at one hour with comfort throughout the day.
-- **Leave room for an unexpected observation.** The resident likes that. The trial should not be so tightly defined that people ignore something they had not thought to ask.
-- **Say the residents should not expect a final answer tomorrow.** The resident agrees. A short trial can reveal a problem or suggest a better option. It cannot turn two weeks of discussion into certainty.
+- **Decide to notice how the route feels when the bench is occupied.** Candy keeps the question in mind without planning to count people or monitor the square.
+- **Decide to notice the shade at a different hour.** The bench may feel useful at one time and exposed at another.
+- **Decide to leave the question open.** The trial may reveal something the residents have not thought to ask.
+- **Decide not to make the trial your responsibility.** The residents can observe the place while Candy goes about his own day.
 
-They agree to keep the observation simple. Nobody will be assigned to stand beside the bench, count people or collect a report from every passer-by. Residents can share what they notice when they naturally meet. If a specific concern needs a written report, that can be considered separately.
-
-The resident checks that the temporary mark does not obstruct the path. No one is asked to stay at the square. Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
-
-The resident says the trial should not become a test of whether people are considerate enough.
-
-**RESIDENT:** We shouldn't need everybody to behave perfectly for the layout to work.
-
-I leave the square with no task to complete. The residents have agreed on what they want to notice, not on what the result must be.
+I leave the square. Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
 
 
 
@@ -961,43 +949,41 @@ I leave the square with no task to complete. The residents have agreed on what t
 
 **Provisional window:** Saturday 27 June, evening, after C2-12.  
 **Location:** Town square.  
-**Cast:** Candy and whichever already-introduced resident is naturally present; no group is required.  
-**Mainline role:** Give the first trial a specific, modest result. Avoid turning it into a public success scene or a second planning meeting.
+**Cast:** Tara, who is scheduled to be taking a break after music-group rehearsal; no other group member is assumed present.  
+**Mainline role:** Give the first trial a specific, modest result and let Tara's own creative perspective enter naturally without making her part of the residents' decision.
 
 The square is quieter now. The chalk is faint in one place where shoes have crossed it. The bench has shifted a little from where it began, not enough to make the layout unrecognisable, but enough to show that people have adjusted it while using the space.
 
-If Ananya is present, she notices that the bench is not exactly where she drew it. If Meera is present, she checks the time and says she will not photograph the afternoon as if it were a finished result. If Devika is present, she checks that the notice still describes a temporary trial. If none of them is available, Candy observes the same details without attributing decisions to anyone.
+Tara is sitting near the edge of the square with her bag beside her. She has come from rehearsal and is taking a few minutes before heading home.
 
-I ask whether the trial worked.
+**TARA:** I saw the bench was in a different place when I came through earlier. Is that part of the trial?
 
-The resident who is present thinks for a moment.
+I explain that the residents are trying a temporary arrangement. The first day has not produced a final answer. One person passed comfortably when the bench was empty, but another had to slow down when it was occupied.
 
-**RESIDENT:** Some parts did. One part needs another look.
+Tara looks towards the path.
 
-They describe a specific moment: someone passed comfortably when the bench was empty, but another person had to slow down when it was occupied. The path was not blocked. It simply became less comfortable for a few seconds.
+**TARA:** So it worked, but not in exactly the same way for everyone.
+
+I say that is about right.
+
+She tells me the group had a similar moment during rehearsal. They tried a transition that sounded fine when one person played it alone, then felt crowded when everyone joined in. Nobody had made a mistake. The arrangement simply needed another look.
+
+**TARA:** You only find that out when people actually use it.
+
+She is not offering to advise the residents. She is recognising the difference between an idea on paper and something shared by several people.
 
 **CHOICE**
 
-- **Say that is useful information even if nothing failed.** The resident agrees. A trial does not need a dramatic problem to teach the residents something.
-- **Ask whether the bench should be moved back immediately.** The resident says not yet. One observation is not enough to settle the question, and the arrangement is still reversible.
-- **Say the clear route should take priority over the seat.** The resident says that may be the right trade-off, but the residents should state it openly rather than pretending the seat has no value.
-- **Say you would rather not judge the result.** The resident accepts that. The people who use the square will continue to observe it whether Candy offers an opinion or not.
+- **Share the specific moment when the occupied bench narrowed the route.** Tara says that is more useful than calling the whole trial a success or failure.
+- **Say the residents should move the bench back immediately.** Tara asks whether one moment is enough to settle it. She does not insist on an answer.
+- **Say the first attempt was useful even though it was imperfect.** Tara agrees. A first version can reveal what needs another try.
+- **Say you would rather not judge it.** Tara accepts that. The residents can continue observing without Candy having to take a side.
 
-The resident does not announce that the trial succeeded or failed. The useful result is that the residents now have one real example to compare with the drawings.
+Tara adjusts the strap on her bag and stands.
 
-They ask whether I expected the first attempt to feel more organised. I say I thought there might be a clearer moment when everyone agreed that the arrangement worked.
+**TARA:** We kept our rehearsal version for now. We'll hear it again with everyone next time. No point changing it five times before we know what the group needs.
 
-**RESIDENT:** That would be convenient. It wouldn't necessarily be true.
-
-They say the trial has changed the conversation. Before, residents were arguing from different pictures in their heads. Now they can describe the same moment and disagree about what it means. One person noticed the narrow passage; another noticed that the bench finally had enough shade.
-
-I ask whether they should take a vote.
-
-**RESIDENT:** A vote can tell us what people prefer. It can't tell us whether the route is comfortable.
-
-The resident suggests comparing the two bench positions once more before choosing. They do not move it now. They put the specific observation aside for the next review, without creating a list of who agreed or disagreed.
-
-The note will record the trade-off, not the names of people who held different views. The residents can return to their ordinary routines without needing to defend the first attempt every time they meet.
+She says goodnight and heads home. The residents have one real observation to compare with the drawings. Tara has her own unfinished work to return to. Neither has to turn a first attempt into a final answer tonight.
 
 
 
