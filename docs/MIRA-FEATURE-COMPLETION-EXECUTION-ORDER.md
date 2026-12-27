@@ -531,3 +531,15 @@ Direct patch review of #229 and #232 adds two more computer surfaces to the cumu
 
 Decision: retain Browser and Learning as separate useful apps; fresh-main port and include them in cumulative computer-shell verification. No merge or manual/device test performed; Avi remains the merge decision-maker.
 
+
+### Phase 0 audit — 27 Dec 2026, freelance-income loop completeness
+
+Direct patch review of #211 shows it is a useful starting hook, but not a completed work/income feature:
+
+- It adds three rotating daily remote-task descriptions and a one-button completion action paying ₹80–₹120 through the existing income ledger, with a per-day completion flag and journal entry.
+- The current player interaction does not actually perform the described task (proofreading, document formatting or reference-sheet organisation); it is a one-click claim. Treat it as a prototype/partial loop, not as the finished meaningful work system in Phase 3.
+- It modifies the shared computer launcher and imports recordIncome from the economy module. Reconcile it only after the current-main economy reliability consolidation (#266) and the cumulative computer app-shell integration, so it inherits current transaction-ID/ledger rules and does not overwrite the newer app catalogue.
+- Any eventual completion must remain optional and low-pressure, fit Candy's established comfortable background, and avoid daily grind or forced income chores. Add a real player-facing task workflow or otherwise make the described work honest before marking the feature complete.
+
+Decision: retain #211 as a partial prototype/reference, do not count it as Phase 3 exit evidence, and do not blindly merge its stale shared-shell diff. No merge or manual/device test performed; Avi remains the merge decision-maker.
+
