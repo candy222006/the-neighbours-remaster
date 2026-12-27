@@ -963,3 +963,99 @@ Devika changes the wording. The residents read it again. It now describes a shar
 **KIRAN:** And something I can actually do.
 
 They leave the list short. It records what residents have chosen, not what someone hopes they will do. The open afternoon has produced a clearer understanding of responsibility, not a new unpaid job.
+
+
+### C2-M01 — The choice is carried into the next ordinary day
+
+After the residents settle on the arrangement, the square does not change all at once. The next time Candy passes through, the bench is in a slightly different position. The route is still clear. A person is sitting with a bag beside them, and another person walks past without needing to move around the seat.
+
+Ananya notices Candy looking at the bench.
+
+**ANANYA:** It moved again. Not much.
+
+She explains that the residents agreed on a clear route, not a precise measurement for the bench. The distinction has made it easier to use the space without asking permission for every small adjustment.
+
+Candy can ask whether the arrangement is working, ask whether the residents have changed their minds, or say that it seems more natural now.
+
+- **Ask whether it is working.**  
+  **ANANYA:** It is working today. That is enough to keep trying it. I don't want to promise that it will work in every situation.
+
+- **Ask whether the residents have changed their minds.**  
+  **DEVIKA:** We have refined the wording. We haven't reversed the decision. The important part is that the route stays clear and nobody is given a duty they didn't accept.
+
+- **Say it feels more natural.**  
+  **MEERA:** Because people are using it instead of arranging themselves around the plan.
+
+Kiran points out that the surface near the entrance still needs a separate inspection. He has not forgotten it, but he is not treating it as part of the bench decision. Deepa says the plants are still in a manageable place. The residents have not solved every detail, but they have a way to distinguish an ordinary adjustment from a real problem.
+
+The scene gives the Chapter Two decision a visible consequence: the square becomes easier to use because the residents chose a clear principle and left the details flexible. It does not create a permanent schedule or a maintenance role.
+
+### C4-M01 — A family member can understand without deciding
+
+Nandini asks Amma whether she thinks the project should include one more example. Amma says she understands why Nandini is considering it, but she cannot tell her whether the extra example belongs in the final version.
+
+**AMMA:** I can tell you what I understood. I can't decide what your work needs.
+
+Nandini says that is exactly the kind of feedback she wanted. She has been tempted to add more material because she worries that the current version looks too small. Amma asks whether the extra example would clarify the idea or simply make the project longer.
+
+Nandini thinks for a moment. She says the existing example already demonstrates the point, but the second one would show that the idea works in a different situation.
+
+Candy can ask whether that difference matters, suggest keeping the shorter version, or ask Nandini what she wants the reader to learn.
+
+- **Ask whether the difference matters.**  
+  **NANDINI:** It matters if I want the reader to see the range. It doesn't matter if I'm only trying to prove that I did more work.
+
+- **Suggest keeping the shorter version.**  
+  **NANDINI:** I might. I want to compare them before I decide. Shorter isn't automatically better either.
+
+- **Ask what she wants the reader to learn.**  
+  Nandini explains the central point again, then says the second example may be useful if it reveals something the first cannot.
+
+Amma listens without telling her which version to submit. Nandini writes a note beside the second example and leaves the decision for the next time she opens the project.
+
+**NANDINI:** I don't need to decide just because we're talking about it.
+
+The family conversation has helped her clarify the purpose of the addition. It has not turned Amma into a supervisor or Candy into a marker of academic progress.
+
+### C6-M01 — The old route remains part of the story
+
+On the way home, Ajja mentions the old route once more. He says he would still like to walk it again. Ajji says she would too, but she does not want the next outing to become a test of whether they can still do exactly what they used to do.
+
+**AJJA:** I wasn't suggesting a test.
+
+**AJJI:** I know. I am reminding myself.
+
+They talk about how memory can make an ordinary place seem fixed. The old stopping point is still there, but the trees have grown and the road feels different. Ajja says he likes noticing those changes. Ajji says she likes having enough time to sit afterwards.
+
+Candy can ask whether they want to plan another outing, ask what they would miss if they never took the old route again, or say that they can keep both options.
+
+- **Plan another outing.**  
+  Ajja suggests a day when the weather is comfortable. Ajji says they can decide closer to the time.
+
+- **Ask what they would miss.**  
+  **AJJA:** The quiet stretch.  
+  **AJJI:** I would miss the feeling of having nowhere urgent to be.
+
+- **Keep both routes as options.**  
+  **AJJI:** That is what we have now. We can choose what suits the day.
+
+The conversation settles without a fixed date. Their tradition is not a route that must be repeated. It is the decision to make time for one another, in a form that can change as their lives change.
+
+### C7-M01 — Not knowing is a complete answer
+
+If Candy says he does not know what he wants to do next, Ajja does not try to turn the answer into a plan. He asks whether Candy means he has no idea where to go tomorrow, or whether he is worried that he should have a larger answer by now.
+
+Candy can say it is only about tomorrow, say the larger question sometimes comes to mind, or say he would rather not discuss it.
+
+- **Only tomorrow is undecided.**  
+  **AJJA:** Then tomorrow can stay undecided. You can choose after breakfast.
+
+- **The larger question sometimes comes to mind.**  
+  **AJJA:** It can. You don't have to answer it all at once. A life is not a form with every box due on the same day.
+
+- **You would rather not discuss it.**  
+  **AJJA:** All right. I asked because I was curious, not because you owe me an answer.
+
+Ajja returns to his newspaper. If Ajji is present, she may ask whether Candy wants tea, then leave the choice to him. The scene does not reward a particular response or create a hidden "maturity" flag. Candy's uncertainty is not a failure state.
+
+The chapter's close should leave room for a player who has found a rhythm and a player who is still exploring. Both can continue in the neighbourhood without being told that one of them has reached the correct ending.
