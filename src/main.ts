@@ -1623,6 +1623,7 @@ function grantCheatFunds(amount: number): void {
   state.economy = result.state;
   save(true);
   renderDeveloperCheats();
+  if (!$('#daily-life-screen').hidden) renderDailyLife();
   toast('Added ₹' + amount.toLocaleString('en-IN') + ' to the active save.');
 }
 
