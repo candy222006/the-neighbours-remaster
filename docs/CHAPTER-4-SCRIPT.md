@@ -510,84 +510,118 @@ She has calculated what the job would actually take: preparation, travel, shooti
 Meera decides to accept the narrower assignment with a clearly stated availability window. The decision is hers; Candy's response changes only the later conversational emphasis.
 
 ## C4-13 — The school activity
-**Window:** Week Five or Six, main story anchor.  
-**Location:** Shetty or Nayak household, whichever is established by the scene setup.  
-**Cast:** Deepa, Kavitha; Kiran may be nearby; Candy. This scene does not require an earlier optional school conversation.
 
-Deepa and Kavitha are discussing a school-community activity. Deepa thinks the plan should be short and easy for families to attend. Kavitha thinks the proposed activity needs enough time for students to explain what they have made, otherwise the educational point becomes a quick display.
+**Window:** Week Five, Monday morning; main story anchor.  
+**Location:** Shetty home.  
+**Cast:** Deepa; Candy. Kavitha contributes through an existing one-to-one message thread and is not physically present.  
+**Thread:** The school-community activity begins as a disagreement about how much time families can realistically give.
 
-**DEEPA:** If we make it three hours, half the families will leave before the end.
+Deepa is at the veranda table with a notebook and her phone. A message from Kavitha is open on the screen. Kavitha thinks the proposed school-community activity needs enough time for students to explain what they have made; otherwise the educational point becomes a quick display.
 
-**KAVITHA:** If we make it forty minutes, the students won't have time to explain anything.
+Deepa reads the message once more, then looks at the notes she has been making.
+
+**DEEPA:** I agree that the students should have time. I don't agree that every family can stay for the whole afternoon.
+
+She explains that the activity is still only a proposal. She has not asked the school to approve a date or booked a space. Before she replies to Kavitha, she wants to be clear about the practical problem.
+
+**DEEPA:** If we make it three hours, half the families will leave before the end. If we make it forty minutes, the students may not have time to explain anything.
+
+She opens the message again. Kavitha has suggested a continuous session with a short introduction, student presentations and time for questions. Deepa has been thinking about parents who have to coordinate school pickup, meals, travel and younger children.
 
 **DEEPA:** I am not saying the work is unimportant. I'm saying parents have other commitments.
 
-Kiran listens while sorting a few papers. He points out that the event can have a fixed main session and an optional period afterwards, but neither woman immediately accepts the suggestion.
+Candy asks whether she thinks the event should be shorter.
 
-**KIRAN:** I have offered one idea. I am not volunteering to run it.
+**DEEPA:** Maybe. But shorter is not automatically easier. Someone who can only arrive late might miss the part they wanted to see. Someone who has to leave early might feel they have not attended properly.
 
-Deepa laughs. Kavitha says she does not want the student presentations rushed. They agree to ask a few families what time they can realistically attend before deciding.
+She has written three possible approaches:
+- A single fixed session with a clear start and end.
+- A short formal session followed by optional time.
+- A flexible arrival window where families can see the work in smaller groups.
+
+She has not decided which one is fairest.
 
 **CHOICE**
-- Support Deepa's concern about family time.  
-  **DEEPA:** Thank you. I want people to come without feeling trapped for the afternoon.
-- Support Kavitha's concern about students being heard.  
-  **KAVITHA:** Exactly. They have put work into it; let them explain it properly.
-- Suggest splitting the formal part from the optional time.  
-  **KIRAN:** There. Now both of you can disagree with the same proposal.
+- **Support Deepa's concern about family time.**  
+  **CANDY:** People should be able to come without feeling trapped for the afternoon.  
+  **DEEPA:** Yes. I want the activity to be possible for families with different schedules.
+- **Support Kavitha's concern about students being heard.**  
+  **CANDY:** They have put work into it. It shouldn't become a quick walk past a table.  
+  **DEEPA:** I agree. That's why I don't want to solve the problem by simply cutting the time.
+- **Suggest splitting the formal part from the optional time.**  
+  **DEEPA:** That might work. But we need to be clear about what happens in each part.
 
-The scene ends before the event plan is final. Candy is not made the deciding vote.
+Deepa types a reply to Kavitha. She says she agrees about giving students enough time, but asks whether the formal presentations could have a fixed window followed by optional time for families who want to stay longer. She does not present it as a final plan.
 
-Deepa says she wants to hear from families before deciding how much time the activity should take. Kavitha agrees, but asks that the questions be specific. If they only ask whether people prefer a short or long event, they may learn nothing about why.
+A reply arrives later. Kavitha says she is willing to consider it, but wants the students to know when their work will be presented. She does not want the flexible period to make the formal part feel optional.
 
-**KAVITHA:** Someone might want a shorter visit because they have another child to collect. Someone else might need more time because they are coming from work. Those are not the same answer.
+Deepa reads the message and nods.
 
-**DEEPA:** Then we ask what part they want to attend, not only how long they can stay.
+**DEEPA:** That's fair. We need to tell families what they can expect, not just say they can come whenever.
 
-Kiran says he can look at the proposed timing once they have a draft, but he is not going to take responsibility for the school arrangements. Deepa tells him nobody has asked him to. He replies that he is establishing the boundary before somebody hands him a clipboard.
+She asks Candy whether the draft sounds reasonable. The question is about clarity, not asking him to decide for the school.
 
-The three laugh. The conversation remains a planning discussion between people who know one another, not a formal committee meeting.
+**CHOICE**
+- **Suggest asking families which part they would most want to attend.**  
+  Deepa adds that as a question for the next round of feedback. She will not treat a few replies as a formal vote.
+- **Suggest confirming the student presentation window first.**  
+  Deepa agrees. The students need to know when their work will be shown before the rest of the format is settled.
+- **Say the plan needs to stay provisional until the school checks it.**  
+  **DEEPA:** Exactly. We can make a sensible proposal. The timetable still belongs to the school.
+
+She saves the draft and puts the phone down. The activity has a clearer question to resolve, but it has not been approved, scheduled or announced.
+
+**Continuity and consequence:** This scene is Deepa-only at the Shetty home during her morning availability. Kavitha contributes through a one-to-one message; do not show her physically present. Kiran is not present in this window. Candy is not the deciding vote, and no event, school approval or volunteer role is created.
+
+
 
 ## C4-19 — A shape people can actually attend
-**Window:** Week Six, after C4-13.  
-**Location:** Shetty or Nayak household, using the same established setting as the planning conversation.  
-**Cast:** Deepa, Kavitha; Kiran only if already present; Candy.  
-**Thread:** The school-community activity receives a practical format without claiming that the school has approved or held it.
 
-Deepa and Kavitha have spoken with a few families about the proposed school-community activity. The replies are not unanimous. Some families can only stay for a short time. Others want the students to have enough space to explain what they have made. A few say they would rather arrive late than miss the whole thing because of a fixed start.
+**Window:** Week Six, Monday morning, after C4-13.  
+**Location:** Nayak home.  
+**Cast:** Kavitha; Candy. Deepa's response is in the existing one-to-one message thread; she is not physically present.  
+**Thread:** Kavitha turns the earlier disagreement into a practical draft without claiming that the school has approved or held the activity.
 
-Deepa has written the responses in a small list. She has not counted them as a vote.
+Kavitha is at the table with a notebook open. Deepa's reply is on her phone. She has read it a few times and has written two possible structures beneath the original idea.
 
-**DEEPA:** The useful part is that people explained what makes the timing difficult. The number of people who prefer one option doesn't tell us everything.
+Some families have said they can only stay for a short time. Others want the students to have enough space to explain what they have made. A few say they would rather arrive late than miss the whole thing because of a fixed start.
 
-**KAVITHA:** One parent said they could come for the formal part but not stay afterwards. Another said the informal time would be the only part they could manage.
+Kavitha has not counted the replies as a vote.
 
-They compare the options. A short formal session would give the students a clear time to present. An optional period afterwards would let families ask questions or look more closely without making the whole afternoon compulsory. The exact length still needs to be checked against the school timetable.
+**KAVITHA:** The useful part is that people explained what makes the timing difficult. The number of people who prefer one option doesn't tell us everything.
+
+She explains that one parent could attend the formal part but not stay afterwards. Another could only arrive during a later window. Neither answer means the family is uninterested in the students' work.
+
+**KAVITHA:** If we make everything flexible, people who need to plan ahead won't know when to arrive. If we make everything fixed, people who arrive late may feel they have missed the whole thing.
+
+She compares the options. A short formal session would give students a clear time to present. An optional period afterwards would let families ask questions or look more closely without making the whole afternoon compulsory. The exact length still needs to be checked against the school timetable.
 
 **CHOICE**
-- Support a clear main session with optional time afterwards.  
-  **DEEPA:** That gives people a reliable start and a way to leave without feeling they missed everything.  
+- **Support a clear main session with optional time afterwards.**  
+  **CANDY:** That gives people a reliable start and a way to leave without feeling they missed everything.  
   **KAVITHA:** As long as the students still have enough time to explain their work.
-- Ask whether the activity should be shorter overall.  
+- **Ask whether the activity should be shorter overall.**  
   **KAVITHA:** It can be concise without being rushed. I want the students to be heard, not hurried through a row of displays.
-- Ask whether families should choose which part to attend.  
-  **DEEPA:** Yes. We can tell them what happens when, then let them decide. We don't need to make attendance look like a test of interest.
+- **Ask whether families should choose which part to attend.**  
+  **KAVITHA:** Yes. We can tell them what happens when, then let them decide. We don't need to make attendance look like a test of interest.
 
-If Kiran is present, he looks at the proposed timing and points out that the arrival window should not overlap with the school pickup period. He does not take over the plan. If he is absent, Deepa and Kavitha keep that timing question on their list for the person who manages the timetable.
+Kavitha drafts a reply to Deepa. It proposes a defined student presentation period followed by an optional time for families to look around and speak with them. She asks Deepa to check whether the format addresses the family-time concern without making the student presentations feel like an afterthought.
 
-The women agree on a draft structure: a defined student presentation period, followed by an optional time for families to look around and speak with them. It is a proposal to take through the proper school process, not a confirmed event. They will not announce a date until the timetable is checked.
+Deepa replies that the structure is clearer. She asks that the arrival window not overlap with school pickup and says the final timing still needs to be checked by the person responsible for the timetable.
+
+Kavitha adds that note to the draft. She does not announce a date or tell families the plan is confirmed.
 
 **CANDY:** Does that feel settled?
 
-**DEEPA:** The shape feels clearer. The details still need the right people to confirm them.
+**KAVITHA:** The shape feels clearer. The details still need the right people to confirm them.
 
-**KAVITHA:** That's a better place to be than pretending we know the answer already.
+She saves the proposal. The plan now has a fixed part and an optional part, but the school still needs to review the timing and approve the activity. Kavitha is satisfied that the students' work has not been reduced to a quick display, and that families are not being asked to give an entire afternoon.
 
-They put the list away. Deepa says she is glad they asked families before deciding. Kavitha says she is glad the students' work has not been reduced to a quick display. Both have kept the part they cared about without demanding that every family attend in the same way.
+She sends the draft to Deepa and closes the notebook. The scene closes on a proposal that can be taken through the proper school process, not an event Candy is expected to organise or attend.
 
-The scene closes on a plan that can be taken forward, not an event Candy is expected to organise or attend.
+**Continuity and consequence:** This is Kavitha-only at the Nayak home during her morning availability. Deepa contributes through a one-to-one message; she is not physically present. Kiran is not assumed to be nearby. The activity remains a proposal pending school timetable review and approval. Do not create a confirmed date, event system or volunteer duty.
 
----
+
 
 ## C4-14 — A deadline and a door left open
 **Window:** Week Six, optional.  
