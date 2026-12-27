@@ -1348,3 +1348,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - CI run 51940093763 passed story/relationship validation, TypeScript and production build.
 - Latest route audit: 258 beats, 23,229 all-branch words, 5,357 shortest-route words, 10,880 longest-route words, 254,931,115,052,630,016,000 complete routes. The 54-word increase from the previous audit is the additional call-choice copy; shortest/longest route word counts are unchanged.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two callback priority regression)
+
+- **Branch:** `story/chapter-two-callback-priority-test`, based on current main `5d91518b07fc6caec558cfc4e19a69905b6d13c5`.
+- **Audit:** C2-13 callbacks are resolved after personal arcs. Kabir's Saturday-evening show-and-tell intentionally has priority at the same Shetty-home slot; after its completion flag is applied, the callback becomes the next available event on the same re-rendered period. Added an integrated-resolver regression test for this sequence so the callback cannot silently become unreachable through priority changes.
+- **Files:** `tests/chapter-two-callbacks.test.mjs`, this handoff. No runtime behavior or story dialogue changed.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** continue integrated resolver checks for other C2-13 callback windows and review branch outcomes/knowledge boundaries.
