@@ -25,6 +25,7 @@ import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlace
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, raviStoreItems } from './story/economy';
+import { grantDeveloperFunds, setDeveloperRelationshipStat } from './world/developer-tools';
 import { MITRA_GARMENTS_CATALOGUE, purchaseClothingOutfit } from './world/clothing-store';
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
@@ -180,7 +181,7 @@ app.innerHTML = `
     <div class="modal town-life-modal" id="town-life-modal" hidden><div class="modal-card town-life-card" role="dialog" aria-modal="true" aria-labelledby="town-life-title"><header><div><span class="map-eyebrow">CHAPTER ONE · AUTHORED ROUTINES</span><h2 id="town-life-title">Who’s around</h2></div><button data-close="town-life-modal" aria-label="Close town life">×</button></header><p class="small-note">A small view of the neighbours’ established plans for this story moment. It shows authored availability, not live tracking.</p><div id="town-life-presence" class="town-life-presence"></div><footer class="phone-footer"><span>THE TOWN KEEPS ITS OWN RHYTHM</span><button type="button" data-close="town-life-modal">BACK TO STORY</button></footer></div></div>
     <div class="modal" id="history-modal" hidden><div class="modal-card"><header><h2>Dialogue history</h2><button data-close="history-modal">×</button></header><div id="history-content"></div></div></div>
     <div class="modal" id="people-modal" hidden><div class="modal-card"><header><h2>People I've met</h2><button data-close="people-modal">×</button></header><p class="small-note">A few faces are becoming familiar. The rest takes time.</p><div id="people-content"></div></div></div>
-    <div class="modal" id="settings-modal" hidden><div class="modal-card settings-card"><header><h2>Settings</h2><button data-close="settings-modal">×</button></header><label>Dialogue text size <select id="text-size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></label><label>Text speed <select id="text-speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option><option value="instant">Instant</option></select></label><label class="settings-checkbox"><input type="checkbox" id="skip-read-text" checked> Skip text I've already read</label><div class="settings-slot-note" id="settings-slot-note">ACTIVE SAVE · SLOT 1</div><p class="small-note">Autosave records story choices, activities and completed dialogue. Settings apply to every save slot.</p><p class="small-note">When enabled, previously read passages without choices advance automatically. Choice scenes and endings still wait for you.</p></div></div>
+    <div class="modal settings-modal" id="settings-modal" hidden><section class="modal-card settings-card" role="dialog" aria-modal="true" aria-labelledby="settings-title"><header class="settings-header"><div><span class="settings-kicker">THE NEIGHBOURS · PREFERENCES</span><h2 id="settings-title">Settings</h2></div><button type="button" data-close="settings-modal" aria-label="Close settings">×</button></header><nav class="settings-tabs" role="tablist" aria-label="Settings categories"><button type="button" class="settings-tab is-active" role="tab" aria-selected="true" aria-controls="settings-panel-display" data-settings-tab="display">DISPLAY</button><button type="button" class="settings-tab" role="tab" aria-selected="false" aria-controls="settings-panel-dialogue" data-settings-tab="dialogue">DIALOGUE</button><button type="button" class="settings-tab" role="tab" aria-selected="false" aria-controls="settings-panel-developer" data-settings-tab="developer">DEVELOPER TOOLS</button></nav><section class="settings-panel" id="settings-panel-display" role="tabpanel" data-settings-panel="display"><div class="settings-section"><div class="settings-section-heading"><span>READABILITY</span><p>Make conversations comfortable to read.</p></div><div class="settings-row"><div class="settings-copy"><strong>Dialogue text size</strong><small>Changes the size of story dialogue.</small></div><select id="text-size" aria-label="Dialogue text size"><option value="1">Normal</option><option value="1.12">Large</option><option value="1.24">Extra large</option></select></div></div><div class="settings-slot-card"><span class="settings-slot-note" id="settings-slot-note">ACTIVE SAVE · SLOT 1</span><p>Preferences are shared across all five local save slots. Your story progress is saved separately.</p></div></section><section class="settings-panel" id="settings-panel-dialogue" role="tabpanel" data-settings-panel="dialogue" hidden><div class="settings-section"><div class="settings-section-heading"><span>STORY FLOW</span><p>Choose how dialogue appears and advances.</p></div><div class="settings-row"><div class="settings-copy"><strong>Text speed</strong><small>Control the dialogue reveal speed.</small></div><select id="text-speed" aria-label="Text speed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option><option value="instant">Instant</option></select></div><label class="settings-toggle"><span><strong>Skip text I've already read</strong><small>Previously read passages without choices advance automatically. Choice scenes and endings still wait.</small></span><input type="checkbox" id="skip-read-text" checked></label></div></section><section class="settings-panel" id="settings-panel-developer" role="tabpanel" data-settings-panel="developer" hidden><div class="settings-developer-intro"><span>LOCAL TESTING</span><p>These tools change the active save on this device. Use them to test the economy and relationship systems without replaying long sections.</p></div><div class="settings-cheat-card"><div class="settings-cheat-heading"><div><span>01 · ECONOMY</span><h3>Wallet funds</h3></div><strong id="settings-cheat-wallet">₹0</strong></div><p>Add money to the active save. A developer transaction is recorded in the ledger.</p><div class="settings-money-controls"><label class="settings-input-label" for="cheat-money-amount">Amount to add</label><input id="cheat-money-amount" type="number" min="1" max="1000000" step="100" value="1000" inputmode="numeric"><button type="button" id="cheat-money-apply" class="settings-action-button">ADD FUNDS</button></div><div class="settings-quick-actions"><button type="button" data-cheat-money="500">+ ₹500</button><button type="button" data-cheat-money="1000">+ ₹1,000</button><button type="button" data-cheat-money="5000">+ ₹5,000</button></div></div><div class="settings-cheat-card"><div class="settings-cheat-heading"><div><span>02 · RELATIONSHIPS</span><h3>Relationship values</h3></div><strong id="settings-relationship-current">0 / 10</strong></div><p>Set an individual relationship stat for a character. This does not unlock story flags or dialogue scenes.</p><div class="settings-relationship-controls"><label class="settings-input-label" for="cheat-character">Character</label><select id="cheat-character"></select><label class="settings-input-label" for="cheat-relationship-stat">Relationship stat</label><select id="cheat-relationship-stat"><option value="familiarity">Familiarity</option><option value="trust">Trust</option><option value="chemistry">Chemistry</option><option value="affection">Affection</option><option value="respect">Respect</option></select><label class="settings-input-label" for="cheat-relationship-value">Set value <output id="cheat-relationship-output" for="cheat-relationship-value">0 / 10</output></label><input id="cheat-relationship-value" type="range" min="0" max="10" step="1" value="0"><button type="button" id="cheat-relationship-apply" class="settings-action-button">APPLY VALUE</button></div></div><p class="settings-cheat-footnote">Developer tools are optional testing controls. Changes are saved to the currently active slot and can affect story reactions that depend on relationship scores.</p></section></section></div>
     <div class="modal world-calendar-modal" id="calendar-modal" hidden><section class="modal-card world-calendar-card" role="dialog" aria-modal="true" aria-labelledby="calendar-month-title"><header><div><span class="map-eyebrow">THE TOWN · CALENDAR & WEATHER</span><h2 id="calendar-month-title"></h2></div><button data-close="calendar-modal" aria-label="Close calendar">×</button></header><div class="calendar-toolbar"><button id="calendar-prev" type="button" aria-label="Previous month">←</button><span id="calendar-current-date"></span><button id="calendar-next" type="button" aria-label="Next month">→</button></div><div class="calendar-weekdays"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div><div id="calendar-grid" class="calendar-grid"></div><div id="calendar-day-detail" class="calendar-day-detail"></div><div id="calendar-upcoming" class="calendar-upcoming"></div></section></div>
     <div class="modal journal-modal" id="journal-modal" hidden><section class="modal-card journal-card" role="dialog" aria-modal="true" aria-labelledby="journal-title"><header><div><span class="map-eyebrow">CANDY · PRIVATE NOTES</span><h2 id="journal-title">Journal</h2></div><button data-close="journal-modal" aria-label="Close journal">×</button></header><div class="journal-toolbar"><span id="journal-count">0 ENTRIES</span><select id="journal-filter" aria-label="Filter journal entries"><option value="all">All entries</option><option value="story">Story</option><option value="people">People</option><option value="personal">Personal</option><option value="activity">Activities</option><option value="festival">Festivals</option></select></div><div id="journal-entry-list" class="journal-entry-list"></div></section></div>
     <div class="modal save-slots-modal" id="save-slots-modal" hidden><div class="modal-card save-slots-card" role="dialog" aria-modal="true" aria-labelledby="save-slots-title"><header><div><span class="map-eyebrow">LOCAL SAVES · FIVE SLOTS</span><h2 id="save-slots-title">Save slots</h2></div><button data-close="save-slots-modal" aria-label="Close save slots">×</button></header><p id="save-slots-note" class="small-note">Choose a saved story to continue.</p><div id="save-slot-list" class="save-slot-list"></div><footer class="save-slots-footer"><span id="save-slots-active">ACTIVE SLOT · SLOT 1</span><button type="button" data-close="save-slots-modal">CLOSE</button></footer></div></div>
@@ -1566,6 +1567,58 @@ function saveUserSettings(): void {
   } catch {
     toast('Settings could not be saved in this browser.');
   }
+}
+
+function renderDeveloperCheats(): void {
+  const characterSelect = $('#cheat-character') as HTMLSelectElement;
+  if (!characterSelect.options.length) {
+    for (const person of peopleDirectory) {
+      const option = document.createElement('option');
+      option.value = person.key;
+      option.textContent = person.name;
+      characterSelect.append(option);
+    }
+  }
+  $('#settings-cheat-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  updateRelationshipCheatPreview();
+}
+
+function updateRelationshipCheatPreview(): void {
+  const character = ($('#cheat-character') as HTMLSelectElement).value as CharacterKey;
+  const stat = ($('#cheat-relationship-stat') as HTMLSelectElement).value as keyof RelationshipStats;
+  const current = state.relationships[character]?.[stat] ?? 0;
+  const range = $('#cheat-relationship-value') as HTMLInputElement;
+  range.value = String(current);
+  $('#settings-relationship-current').textContent = current + ' / 10';
+  $('#cheat-relationship-output').textContent = current + ' / 10';
+}
+
+function grantCheatFunds(amount: number): void {
+  const result = grantDeveloperFunds(state.economy, amount);
+  if (!result.ok) {
+    toast(result.reason === 'invalid-amount' ? 'Enter an amount from ₹1 to ₹10,00,000.' : 'Wallet balance is at its safe limit.');
+    return;
+  }
+  state.economy = result.state;
+  save(true);
+  renderDeveloperCheats();
+  toast('Added ₹' + amount.toLocaleString('en-IN') + ' to the active save.');
+}
+
+function applyRelationshipCheat(): void {
+  const character = ($('#cheat-character') as HTMLSelectElement).value as CharacterKey;
+  const stat = ($('#cheat-relationship-stat') as HTMLSelectElement).value as keyof RelationshipStats;
+  const value = Number(($('#cheat-relationship-value') as HTMLInputElement).value);
+  const updated = setDeveloperRelationshipStat(state.relationships, character, stat, value);
+  if (!updated) {
+    toast('Choose a valid character, stat and value.');
+    return;
+  }
+  state.relationships = updated;
+  save(true);
+  renderDeveloperCheats();
+  if (!$('#people-modal').hidden) renderPeople();
+  toast('Relationship value updated for ' + peopleDirectory.find(person => person.key === character)?.name + '.');
 }
 
 function updateDialogueControls(): void {
@@ -4105,6 +4158,29 @@ $('#skip-read-text').addEventListener('change', (event) => {
   if (!skipReadText) clearAutoSkipTimer();
   saveUserSettings();
 });
+document.querySelectorAll<HTMLButtonElement>('[data-settings-tab]').forEach((button) => button.addEventListener('click', () => {
+  const tab = button.dataset.settingsTab;
+  document.querySelectorAll<HTMLButtonElement>('[data-settings-tab]').forEach((item) => {
+    const active = item === button;
+    item.classList.toggle('is-active', active);
+    item.setAttribute('aria-selected', String(active));
+  });
+  document.querySelectorAll<HTMLElement>('[data-settings-panel]').forEach((panel) => {
+    panel.hidden = panel.dataset.settingsPanel !== tab;
+  });
+  if (tab === 'developer') renderDeveloperCheats();
+}));
+$('#cheat-character').addEventListener('change', updateRelationshipCheatPreview);
+$('#cheat-relationship-stat').addEventListener('change', updateRelationshipCheatPreview);
+$('#cheat-relationship-value').addEventListener('input', () => {
+  const value = Number($('#cheat-relationship-value').value);
+  $('#cheat-relationship-output').textContent = value + ' / 10';
+});
+$('#cheat-money-apply').addEventListener('click', () => grantCheatFunds(Number($('#cheat-money-amount').value)));
+document.querySelectorAll<HTMLButtonElement>('[data-cheat-money]').forEach((button) => button.addEventListener('click', () => {
+  grantCheatFunds(Number(button.dataset.cheatMoney));
+}));
+$('#cheat-relationship-apply').addEventListener('click', applyRelationshipCheat);
 document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) => button.addEventListener('click', () => {
   if (button.dataset.close === 'wardrobe-modal') { closeWardrobe(); return; }
   if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
