@@ -3004,7 +3004,13 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
       ? residentName + ' answers the door and welcomes you into the shared part of the house.'
       : action === 'look' || action === 'browse'
         ? hotspot.description
-        : 'You spend a little time ' + action + 'ing at ' + home.displayName + '.');
+        : action === 'sit'
+          ? 'You settle in at ' + hotspot.label.toLowerCase() + ' for a while.'
+          : action === 'help'
+            ? 'You lend a hand with ' + hotspot.label.toLowerCase() + '.'
+            : action === 'play'
+              ? 'You spend a little time playing at ' + hotspot.label.toLowerCase() + '.'
+              : 'You spend a little time at ' + hotspot.label.toLowerCase() + '.');
   neighbourHomeActionFeedback = { homeId: home.id, roomId: room.id, hotspotId: hotspot.id, text: body };
   recordJournalEntry(action === 'talk' || action === 'knock' ? 'people' : 'activity', title, body, actionFlag);
   if (['talk', 'sit', 'help', 'play'].includes(action)) {
