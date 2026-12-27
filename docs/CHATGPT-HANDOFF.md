@@ -1,3 +1,16 @@
+## Current handoff override — 27 December 2026 (wardrobe foundation in review)
+
+- **Main baseline for PR #182:** `e5206898fd0936171dcacd7e57a29c0fbc0d35f8`.
+- **Active branch:** `feature/wardrobe-foundation`; draft PR #182, “Add a persistent first-person wardrobe”.
+- **Implementation:** new `src/world/wardrobe.ts` defines a separate wardrobe state, three complete starter outfit descriptions, safe normalization and owned-only equip rules. The existing bedroom `bedroom-wardrobe` hotspot now opens a wardrobe panel. The preview is descriptive/first-person compatible; no Candy avatar or outfit artwork is added.
+- **Player boundary:** changing outfits is free, does not advance world time and has no relationship/story/economy effect. Clothing purchases and retail catalogues are deliberately not part of this slice.
+- **Save:** schema and slot prefix move from v10 to v11. v10, v9 and v8 slot keys copy forward in priority order without overwriting existing v11 slots. Legacy saves without wardrobe state receive the safe starter wardrobe.
+- **Tests:** `tests/wardrobe.test.mjs` covers starter state, equip immutability, unknown/unowned rejection, normalization and first-person UI boundary. `tests/save-slots.test.mjs` covers v10/v9/v8 → v11 priority and current-slot preservation.
+- **Verification:** exact-head CI has not yet returned a run for PR #182. Do not claim test/build success until the exact head is verified. No manual playthrough or Android device test claimed.
+- **Parallel research:** Mira's documentation-only PR #179, `docs/NEIGHBOURHOOD-EXPANSION-RESEARCH.md`, has merged as `19b44fd49b90985286a85869b9bebe90a5db3088`. It recommends wardrobe → everyday clothing shop → premium boutique, with gym and hotel considered separately; gym progression and hotel bookings are deferred. All proposed names/prices/staff remain non-canon.
+- **Pets:** Bhoora and Malli's deterministic home routines and optional interactions are present on main. The former pet branch is behind main with no remaining diff; its open draft PR #178 is stale and should be reconciled/closed after confirming the current main CI. Main verification for commit `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc` passed in run #52070780754.
+- **Next:** verify PR #182 exact-head CI; fix any failures; then review wardrobe scope and decide whether to add the everyday clothing shop as the next dependent slice. Keep audio PR #153 paused and camera/cinematic overhaul deferred.
+
 ## Current handoff override — 27 December 2026 (grandparents' pets v1 merged)
 
 - **Latest merged main:** PR #178, “Add the grandparents' dog and cat,” merged as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. Branch `world/grandparents-pets-v1` was 11 commits ahead of and not behind main at merge.
