@@ -652,63 +652,41 @@ Deepa continues on her way. The adults have another perspective to consider, but
 
 ## C2-25 — The message for people who are busy
 
-**Provisional window:** Thursday 25 June, evening.  
-**Location:** Nayak home.  
-**Cast:** Kavitha and Sandeep; Tara or Rohan only if their actual schedules place them in the shared room.  
-**Mainline role:** Show that residents can be interested in a shared decision without having time to attend every discussion; their absence is neither consent nor a veto.
+**Provisional window:** Monday 22 June, afternoon.  
+**Location:** Town square noticeboard.  
+**Cast:** No face-to-face appearance; a short note signed by Kavitha and Sandeep is pinned to the existing board.  
+**Mainline role:** Make their availability constraint visible without inventing a new meeting, group chat or contact system.
 
-Kavitha is correcting a stack of school papers at the dining table. Sandeep has a delivery note open on his phone. They make room for me, but neither pretends the evening is free.
+A new note has been pinned beneath the temporary layout notice. It is handwritten and dated. Kavitha and Sandeep explain that they could not attend the recent discussion because their evening routines did not line up with the meeting time.
 
-Kavitha has heard that the residents are trying a temporary arrangement in the square. She asks what has changed since the last time she passed through.
+They do not ask the residents to stop the trial. They also do not want their absence counted as agreement.
 
-I explain what I know. If I have not seen the trial myself, I say so; the conversation does not invent an observation for me.
+The note says they would like the current arrangement to remain easy to understand when they pass through. If they notice a specific problem, they will raise it in the ordinary way they speak with neighbours. They are not volunteering to collect comments from other households or to maintain the noticeboard.
 
-**KAVITHA:** People are not always absent because they don't care. Sometimes the timing is simply impossible.
-
-Sandeep puts his phone down.
-
-**SANDEEP:** If every question needs everyone in one room at the same time, the people with the least flexible evenings will always be missing.
-
-Kavitha says she does not want another meeting added to a week that is already full. She would rather understand the current arrangement when she passes through and know that she can raise a concern if something genuinely does not work.
-
-Sandeep adds that he also does not want the residents to wait forever for perfect attendance. The trial is temporary. It can begin with the people who are available, as long as nobody treats silence as approval.
-
-I ask whether they want the residents to delay the trial until they can attend.
-
-**KAVITHA:** No. I don't want my schedule to stop everyone else's. I just don't want someone saying I agreed because I wasn't there to disagree.
-
-Sandeep says a person who misses a discussion should be able to understand what is happening without receiving a long account of every earlier conversation. If they have a concern, it should be possible to say so without joining a committee or taking on a permanent role.
+I read it twice. It is not a formal objection. It is a small correction to an assumption the residents might otherwise make.
 
 **CHOICE**
 
-- **Keep the trial moving, but make its temporary status clear.**  
-  Kavitha agrees. She can see how it works when she passes through and decide whether she has anything useful to add.  
-  **SANDEEP:** A trial is allowed to teach us something before everyone has an opinion.
+- **Treat the note as a reminder that absence is not consent.**  
+  Candy recognises that the residents can continue the temporary trial without claiming everyone has approved it.
 
-- **Make sure a missed discussion is not recorded as agreement.**  
-  Kavitha says that matters more than being counted as present. She does not need a special vote; she needs the residents not to put words in her mouth.
+- **Treat it as a request for clearer information.**  
+  Candy notices that the notice should explain what is currently being tested, not require people to reconstruct the earlier discussion.
 
-- **Suggest waiting for a time when more residents can attend.**  
-  Sandeep understands the wish to hear more people, but asks how long the group should wait and whose routine gets to define a suitable time. He prefers a reversible trial with an honest review.
+- **Wonder whether the residents should arrange another meeting.**  
+  The note does not ask for one. A different meeting time might help some people and exclude others; the residents should not assume a new meeting solves every availability problem.
 
-- **Say you do not know what would be fairest.**  
-  Kavitha accepts that. **KAVITHA:** It's a real question. You don't have to solve it because we've talked about it for five minutes.
+- **Leave the note where it is and continue on.**  
+  The message has been seen. Candy does not need to become its messenger or organise a response.
 
-A message arrives on Sandeep's phone. He checks it, replies with a short confirmation and returns to the delivery note.
+The note remains pinned beside the trial notice. It does not create a new process. It simply makes clear that people can have their own schedules and still care about what happens in a shared place.
 
-**SANDEEP:** A plan should survive people having their own lives.
-
-Kavitha returns to her papers. Neither of them volunteers to collect feedback, maintain the noticeboard or represent every busy household. They have made one thing clear: their absence should not be treated as consent, but it should not prevent a temporary arrangement from being tried.
-
-Before I leave, Kavitha says she will notice the bench when she passes through next. If something makes the route awkward, she can mention the specific problem. She does not promise to monitor the square or report every small change.
-
-The scene ends with the household returning to its evening. The neighbourhood discussion continues, but it does not take over their time.
 
 
 ## C2-26 — A game without a host
 
-**Provisional window:** Friday 26 June, evening.  
-**Location:** Nayak home.  
+**Provisional window:** Thursday 25 June, evening.  
+**Location:** Nayak home, where Rohan is scheduled to be around.  
 **Cast:** Rohan; other family members only if naturally present.  
 **Mainline role:** Let Candy and Rohan share an activity without making Rohan responsible for hosting or Candy responsible for accepting every invitation.
 
@@ -753,8 +731,8 @@ He saves the game and puts the controller down. There is no promise to meet on a
 
 ## C2-27 — The rehearsal that can stop
 
-**Provisional window:** Saturday 27 June, late morning.  
-**Location:** Nayak home, only if Tara's schedule supports the visit.  
+**Provisional window:** Friday 26 June, afternoon.  
+**Location:** Nayak home, where Tara is scheduled to be around after campus.  
 **Cast:** Tara; no group members are invented or assumed present.  
 **Mainline role:** Give Tara a personal creative decision: stop revising alone and let the group hear one shared version before changing it again.
 
