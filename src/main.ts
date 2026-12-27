@@ -1011,7 +1011,7 @@ function renderCafe(): void {
       state.flags.push('cafe-order-pending:' + orderKey + ':' + product.id);
       state.history.push('The Corner Café — Ordered ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Café order · ' + product.name, 'You ordered ' + product.name + ' for ₹' + product.price + ' and waited while it was prepared.');
-      state.world = advanceWorldTime(state.world);
+      advanceWorldTimeWithinNeighbourHomeVisit();
       save(true);
       renderDailyLife();
       renderCafe();
@@ -1067,7 +1067,7 @@ function chooseCafeSeat(seatId: string): void {
   state.flags.push(flag);
   state.history.push('The Corner Café — ' + seat.name + '.');
   recordJournalEntry('activity', seat.name + ' at The Corner Café', seat.description);
-  state.world = advanceWorldTime(state.world);
+  advanceWorldTimeWithinNeighbourHomeVisit();
   save(true);
   renderDailyLife();
   renderCafe();
@@ -1402,7 +1402,7 @@ function renderBakery(): void {
       state.flags.push('bakery-order-pending:' + orderKey + ':' + product.id);
       state.history.push('Kavya’s Bakery — Ordered ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Bakery order · ' + product.name, 'You paid ₹' + product.price + ' and waited while Kavya prepared your order.');
-      state.world = advanceWorldTime(state.world);
+      advanceWorldTimeWithinNeighbourHomeVisit();
       save(true);
       renderDailyLife();
       renderBakery();
@@ -3173,7 +3173,7 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
       : 'You sit for a few minutes and watch the day move past the veranda.';
   state.history.push(day + ' · ' + period + ' — ' + response);
   recordJournalEntry('activity', hotspot.name, response);
-  state.world = advanceWorldTime(state.world);
+  advanceWorldTimeWithinNeighbourHomeVisit();
   save(true);
   renderDailyLife();
   renderHomeExploration();
@@ -3273,7 +3273,7 @@ function renderComputerProjects(container: HTMLElement): void {
       state.flags.push(task.completionFlag);
       state.history.push('Computer — ' + task.title + '.');
       recordJournalEntry('personal', task.title, task.description);
-      state.world = advanceWorldTime(state.world);
+      advanceWorldTimeWithinNeighbourHomeVisit();
       save(true);
       renderComputerApp();
     });
@@ -3364,7 +3364,7 @@ function renderComputerArticle(container: HTMLElement, article: typeof COMPUTER_
     state.flags.push(readFlag);
     state.history.push('Computer browser — Read “' + article.title + '”.');
     recordJournalEntry('personal', article.title, article.body);
-    state.world = advanceWorldTime(state.world);
+    advanceWorldTimeWithinNeighbourHomeVisit();
     save(true);
     renderComputerApp();
   });
@@ -3449,7 +3449,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
         state.history.push(choice.response);
         applyPersonalActivityCompletionFlags(state.flags, event, choice);
         recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
-        if (state.mode === 'free-roam' && advanceTime) state.world = advanceWorldTime(state.world);
+        if (state.mode === 'free-roam' && advanceTime) advanceWorldTimeWithinNeighbourHomeVisit();
         $('#personal-activity-modal').hidden = true;
         save(true);
         if (state.mode === 'free-roam') renderDailyLife();
@@ -3526,7 +3526,7 @@ function spendTimeWithPerson(person: VisiblePerson): void {
     ?? 'You exchange a few friendly words before getting on with the day.';
   state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + exchange);
   recordJournalEntry('people', 'A little time with ' + person.name, exchange);
-  state.world = advanceWorldTime(state.world);
+  advanceWorldTimeWithinNeighbourHomeVisit();
   save(true);
   renderDailyLife();
 }
@@ -3817,7 +3817,7 @@ $('#explore-button').addEventListener('click', () => { clearAutoSkipTimer(); sho
 $('#daily-wait-button').addEventListener('click', () => {
   const oldDay = currentWorldDay(state.world);
   const oldPeriod = currentWorldPeriod(state.world);
-  state.world = advanceWorldTime(state.world);
+  advanceWorldTimeWithinNeighbourHomeVisit();
   state.history.push('Waited through ' + oldPeriod.toLowerCase() + ' on ' + oldDay.toLowerCase() + '.');
   recordJournalEntry('activity', 'A quiet stretch of time', 'Candy waited through ' + oldPeriod.toLowerCase() + ' on ' + oldDay.toLowerCase() + '.');
   save(true);
@@ -3996,7 +3996,7 @@ function spendTimeWithTeaRegular(person: VisiblePerson): void {
     ?? 'You exchange a few friendly words before the next customer steps up to the counter.';
   state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + exchange);
   recordJournalEntry('people', 'A little time with ' + person.name, exchange);
-  state.world = advanceWorldTime(state.world);
+  advanceWorldTimeWithinNeighbourHomeVisit();
   save(true);
   renderDailyLife();
   renderTeaStallRegulars();
