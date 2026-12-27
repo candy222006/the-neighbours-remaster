@@ -1,6 +1,6 @@
 ## Current handoff override — 27 December 2026 (Premium boutique in progress)
 
-- **Latest main baseline:** `24528ec6a5eca3cd10bb4d079beef36edd95a30a`.
+- **Latest main baseline:** `a994b1934ddb00215f08665b550e4759fbc64263`.
 - **Completed clothing foundation:** PR #183 wardrobe and PR #184 Mitra Garments are merged. Mitra sells cotton-polo, monsoon-overshirt and indigo-weekend at ₹299/₹449/₹599, with atomic wallet/ledger/wardrobe ownership and no bag inventory.
 - **Active branch:** `feature/premium-boutique`, based on the latest main. This is the next separate premium-retail slice; it reuses the same wardrobe ownership and expense ledger.
 - **Boutique catalogue:** tailored-linen ₹699, evening-oxford ₹899, heritage-weave ₹1,199. Three additional complete outfits are added to the wardrobe catalogue. These are authored game catalogue prices, not branded goods or stat upgrades.
