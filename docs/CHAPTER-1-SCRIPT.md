@@ -243,10 +243,10 @@ The prologue should make this clear through a small, specific family moment rath
 
 | Beat | Dramatic job | Player-facing interaction |
 |---|---|---|
-| P01 — The plan is real | Establish that the invitation and longer stay were discussed before departure. Convey the length as several weeks / an extended stay, without locking the entire campaign to a fixed return date. | The player chooses which part of the arrangement Candy has been thinking about most: unhurried time with Ajja and Ajji; seeing the neighbourhood as it is now; or experiencing a different everyday rhythm for a while. These are motivation lenses, not personality labels. |
-| P02 — Family shorthand | Show that Candy's immediate family knows about the plan and supports it. The interaction should feel like an existing family relationship, not a formal permission scene. | One small response can establish whether Candy is excited, curious, or still taking the change in. Do not make any option sound troubled or imply the family needs convincing. |
-| P03 — Leaving | Make the departure feel like the beginning of a chosen stay, not a dramatic escape. A practical detail (what Candy has packed, what he has left for later, or a familiar family remark) can carry the scene. | A final optional interaction can let Candy respond to a familiar family member or simply leave without another conversation. No relationship penalty for the quiet option. |
-| P04 — The road | Transition into the existing `arrival` scene. The road and lane observations now carry the context that Candy is returning to a familiar place for a different kind of visit. | No extra menu is needed here. Let the established sensory arrival breathe. |
+| P01 — The plan is real | Establish that the invitation and longer stay were discussed before departure. Convey several weeks / an extended stay without fixing a return date. | One major motivation choice: unhurried time with Ajja and Ajji; getting to know the neighbourhood as it is now; or experiencing a different everyday rhythm. These are motivation lenses, not personality labels. |
+| P02 — Family shorthand | Show that Amma and Nandini know about the plan and support it. The interaction should feel like an existing family relationship, not a permission scene. | Flowing family exchange; no additional player prompt or menu. |
+| P03 — Leaving | Make departure feel like the beginning of a chosen stay, not a dramatic escape. A practical detail and familiar family remark carry the scene. | No additional choice. The quiet farewell is valid and has no relationship penalty. |
+| P04 — The road | Transition into the existing M01 arrival scene. The road and lane observations carry the context that Candy is returning to a familiar place for a different kind of visit. | No extra menu. Let the established sensory arrival breathe. |
 
 ### Motivation continuity
 
@@ -1602,7 +1602,7 @@ Candy: *A week ago, these houses were just houses. Now I know a few names, a few
 
 Keep callbacks to one or two per playthrough. Do not turn dinner into a checklist of everything the player did.
 
-[CALLBACK — show exactly one short line from the P01 motivation; this is not a menu or a fifth choice]
+[CALLBACK — show exactly one short line from the P01 motivation; this is not a menu or an additional choice. Draft Kannada; final proofreading deferred.]
 - If stay_motivation = grandparents: **Saraswathi:** "ಈ ಸಲ ನಮ್ಮ ಜೊತೆ ಸಾಮಾನ್ಯ ದಿನಗಳನ್ನೂ ಕಳೆಯೋಕೆ ಆಯ್ತು. ಅದೇ ಚೆನ್ನಾಗಿದೆ." (This time we got to share the ordinary days too. That's what is nice.)
 - If stay_motivation = neighbourhood: **Srinivasa:** "ಈಗ ದಾರಿ ಮಾತ್ರ ಅಲ್ಲ, ಕೆಲವು ಮುಖಗಳೂ ಪರಿಚಯ ಆಗಿವೆ." (Now it isn't only the road that's familiar; a few faces are too.)
 - If stay_motivation = rhythm: **Saraswathi:** "ಪ್ರತಿ ದಿನಕ್ಕೂ ಒಂದು ಕೆಲಸ ತುಂಬಬೇಕಿಲ್ಲ ಅಂತ ಗೊತ್ತಾಯಿತಲ್ಲ." (You've seen that every day doesn't need to be filled with a task.)
