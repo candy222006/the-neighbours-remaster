@@ -682,6 +682,22 @@ I ask whether she thinks the residents are expecting too much from one small cha
 She says a good first version should be honest about what it improves. If it gives the path more room but makes the seat less shaded, the residents should know that. If it makes the notice easier to see but leaves the route unchanged, that is still a useful change.
 
 She takes the sheet home with the two approaches marked separately. She is not trying to win an argument about the bench. She is trying to make sure the next drawing gives people something real to respond to.
+
+Ananya asks whether I think a drawing should show the way people move or the way they might feel when they arrive. I say those things are connected, but not identical.
+
+**ANANYA:** "Yes. You can draw a clear route and still make someone feel as if they are in the way."
+
+She says that is why she watches how people use a room before deciding where furniture belongs. A person may technically have enough space but still feel awkward if the route makes them turn around someone who is sitting. The same can happen in a public square.
+
+She is careful not to claim she can design away every awkward moment. People will still need to notice one another. The goal is to avoid making the physical arrangement add unnecessary difficulty.
+
+I ask whether she wants to show the residents a finished plan before the trial.
+
+**ANANYA:** "No. I want to show them a plan that is ready to be questioned."
+
+She says the next drawing should make the trade-offs visible. If residents choose a different layout, she can help them understand what changes. Her work is not invalidated by a different choice.
+
+The folded sheet goes back into her bag. The next time she brings it out, she wants the residents to be able to disagree with it without feeling they are disagreeing with her.
 ---
 
 ## C2-20 — The patch children leave open
@@ -787,6 +803,25 @@ If Kabir is present, he calls from the living room to say the bus has reached th
 She says the residents should not ask a child to choose between the bench and the path. They should ask what the child uses the space for, then consider that alongside other needs. The adult responsibility remains with the adults.
 
 The model stays on the floor when we leave. Kabir has another idea before the first one is finished, and Deepa lets him follow it.
+
+Deepa says that a child may describe a place in terms of what they can do there, while an adult may describe it in terms of what should be maintained. Both descriptions matter, but they answer different questions.
+
+**DEEPA:** "If Kabir says he needs room to turn his bus, I can understand that. I still have to think about whether the real path stays clear."
+
+I ask whether she worries that adults will take a child's suggestion and use it to justify something the child never meant.
+
+She says that can happen when adults are eager to find support for a decision they already prefer. The better approach is to ask the child what they meant, then keep the adult decision separate.
+
+If Kabir is present, he announces that the bus can now turn without moving the tree. He has changed the road again. Deepa asks him whether he likes the new version. He says yes, then immediately adds a second bus stop. She lets the model remain his.
+
+**CHOICE — What should Deepa take from his answer?**
+
+- **The child values open turning space.** She says that is one useful observation, not a complete design.
+- **The child likes changing the model.** She says that may be the real point; children can revise without treating an earlier idea as a failure.
+- **The child wants the adults to listen.** She agrees, but says listening does not mean promising to do everything suggested.
+- **The child is simply playing.** She says that is also true. The model does not need to become evidence for the residents' decision.
+
+Deepa returns to her papers. Kabir continues with the model, and neither is made responsible for the other's work.
 ---
 
 ## C2-21 — The work that cannot be promised
@@ -885,6 +920,22 @@ He says he can explain a general distinction without inspecting the specific sit
 - **A concern should not be ignored just because it is uncertain.** He agrees. Uncertainty is a reason to ask the right person, not a reason to pretend nothing happened.
 
 He returns to his work. The square remains outside his professional responsibility unless someone formally asks him to take on a defined task.
+
+Kiran says that people sometimes think a professional boundary means a person is unwilling to help. He sees it differently.
+
+**KIRAN:** "If I say I'll inspect something, I need to do it properly. If I can't do that, I should say so."
+
+He explains that a casual look can be useful, but it should not be confused with a professional assessment. The same person can be a neighbour in one conversation and a consultant in another. The difference matters because the expectations are different.
+
+I ask whether he would rather the residents not ask him anything about the square.
+
+He says they can ask. He simply wants the question to be clear. If they want his general view on a layout, he can offer one within reason. If they want a technical inspection, that needs a defined scope and the appropriate arrangement.
+
+**KIRAN:** "I don't want to become the shortcut that makes everyone think the proper check has happened."
+
+He says that would be unfair to the residents and to the person who eventually has to do the work. A neighbourly conversation should not create an assurance nobody intended to give.
+
+He closes the phone and returns to his client note. His boundary is not a refusal to be part of the neighbourhood. It is a way to remain part of it without making promises he cannot keep.
 ---
 
 ## C2-22 — A notice for someone arriving late
@@ -995,6 +1046,25 @@ She asks whether a reader should have to study the page to understand that the l
 She writes that beside the second version. She also notes that the page should not imply that the residents have agreed to a maintenance rota or a permanent contact person. Those details belong to decisions that have not been made.
 
 Isha saves both versions. The next reader test will not ask which one looks better; it will ask what each one leads a person to believe.
+
+Isha asks whether I would rather read the notice on a phone or on the board. I say the board makes sense because someone can see it while passing the square, but a phone might be easier if they want to read the details later.
+
+**ISHA:** "The medium changes what people expect. A noticeboard is a glance. A phone is something they choose to open."
+
+She says the residents should not assume that everyone will scan a code or look for an online update. The printed notice needs to stand on its own. If a digital copy exists, it can repeat the same information, but it should not be the only place where an important change is explained.
+
+I ask whether she wants to make two versions.
+
+She says she can prepare a clean digital copy from the same layout, but the board version needs to remain readable at a distance. The page should not rely on a tiny line of text that only works when zoomed in.
+
+**CHOICE — What should the printed version prioritise?**
+
+- **The temporary status and date.** Isha says those details prevent the page from looking permanent.
+- **The clear route and current bench position.** She says those are the practical details people need when they arrive.
+- **Where to raise a concern.** She agrees, provided the contact route is real and already agreed.
+- **A simple diagram.** She says the diagram helps, but it cannot replace the words.
+
+She writes down the two formats as a production task for herself, not as an ongoing duty. The residents will still need to keep the information current if the arrangement changes.
 ---
 
 
