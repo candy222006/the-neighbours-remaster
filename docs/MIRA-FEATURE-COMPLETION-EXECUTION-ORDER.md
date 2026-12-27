@@ -506,3 +506,15 @@ Direct patch review confirms two distinct computer games are worth retaining and
 - #247 Last Stand touch controls are a separate later-phase dependency on #246. Keep it parked for Phase 10 Android optimization; its coarse-pointer and landscape CSS checks do not count as physical Android testing.
 
 Decision: retain both games and their follow-on branches; port #236/#246 and #237/#245 onto the current baseline as two internally ordered chains, then verify them within the cumulative computer integration. #247 remains deferred. No merge, manual playthrough or Android-device test performed; Avi remains the merge decision-maker.
+
+
+### Phase 0 audit — 27 Dec 2026, resident co-presence and economy reliability
+
+Direct patch review of #260 and #266 confirms both are fresh-main consolidations that should be retained:
+
+- #260 adds one deterministic co-presence resolver over authored schedules. Busy residents are excluded; residents appearing in multiple locations in the same window are excluded as ambiguous rather than being assigned an arbitrary location. Existing ambient-social conversations consume these groups, keeping authored conversation content and story gates unchanged. This is a shared presence foundation, not yet the complete deeper NPC autonomy requested in Phase 2.
+- #266 consolidates inventory identifier validation, market/pharmacy inventory persistence, service-expense item/quantity ledger details and monotonic purchase/income transaction IDs across the 100-entry rolling history. Its tests link the economy module to current market/pharmacy/interactions modules, so preserve that module graph in the combined test harness.
+- Keep #260's resolver tests and existing ambient-social/story-gate tests together. Check every authored day/period window, discovery gating, busy residents, deterministic output and duplicate-location exclusion.
+- Keep #266's economy, interaction, clothing-store and story tests together. Verify malformed inventory additions fail atomically, valid shop stock survives normalization, service ledger metadata is retained and transaction sequences remain monotonic after trimming.
+
+Decision: retain both fresh-main PRs for Avi's review. They remain independent system slices but should be included in the whole-world/save integration pass before Phase 9 acceptance. No merge or manual/device test performed; Avi remains the merge decision-maker.
