@@ -2005,3 +2005,23 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - **Ananya arc audit:** no additional Chapter Two scene is needed after C2-51. Its client-room thread already continues in C3-03, reaches a meaningful framing choice in C3-11 and completes the practical handoff in C3-17. C3-03 includes a missed-C2-51 recap. A new C2 follow-up would duplicate or prematurely resolve the next chapter's progression.
 - **Chapter One choice count:** prologue motivation is central story choice 1 of the four-choice editorial target; the remaining three are Saturday contribution, Saturday support response and Sunday closing reflection. It is not a fifth choice. Earlier handoff phrasing that said the four existing choices remained unchanged was imprecise; the narrative audit now records the resolved interpretation.
 - **Next step for Avi:** continue Chapter Two mainline expansion by finding another real character or Candy progression gap, not by adding a redundant Ananya scene. Keep the 72,000-word minimum as a selected-route target, not an aggregate file target; don't claim the route parser has been rerun after the C2-44 addition. Environment art remains Avi-owned under the current production gate; do not review Mira's systems/features until Candy authorizes that phase.
+
+
+## Current handoff override — 28 December 2026 (Mira Phase 1 home/navigation integration candidate)
+
+- **Story phase:** paused at Candy's instruction to review Mira's work.
+- **Merged:** PR #256 (seven-room grandparents' home) merged to main as `52dce6f92dbd75f24c3495c99b6ab5daaa1534a0`; exact-head Verify run #52126462129 passed.
+- **Merged:** Avi's story PR #224 merged to main as `ed99dbcc33578974e9b68f17c48e04a4066906b7`; exact-head Verify run #52179283086 passed. This is screenplay/documentation integration, not runtime implementation of every drafted scene.
+- **Mira review:** PR #267 was reviewed at head `95934cc3571b01e685034541434ee0e4679a611e`. Its scope covers shared room-navigation resolution, guest/family access checks, resident-presence and named-resident requirements, save/restore of active home visits, daily action limits, visit numbering and lifecycle cleanup. No blocking design defect was identified in the source review. It was not merged directly because it had been stacked on #256 and had no exact-head CI; after retargeting it to main, GitHub reported a dirty merge state because #256 had been squash-merged.
+- **Integration candidate:** branch `integration/mira-home-navigation-mainline`, created from main after #224/#256 integration. The 14 source/test files from #267 were transplanted onto current main without copying the old stacked base history. This candidate now needs exact-head CI and conflict/status verification before any merge.
+- **Next step:** open a main-based PR from `integration/mira-home-navigation-mainline`, inspect its exact diff, run Verify, fix any failures, then merge only if the exact head is green and GitHub reports clean/mergeable. Do not claim manual playthrough, Android-device test or APK.
+- **Creative scope:** Mira owns feature implementation; Avi retains creative direction. Environment-art production remains Avi-owned but is not part of this systems PR. No Mira features beyond the authorised review were assessed.
+
+
+### Phase 1 mainline integration candidate — 28 December 2026
+
+- Opened PR #268 from `integration/mira-home-navigation-mainline` to `main`: https://github.com/candy222006/the-neighbours-remaster/pull/268
+- Exact head: `497a41e67c7a207f802f45e6f7cb313e0b99f0c8`; based on main `ed99dbcc33578974e9b68f17c48e04a4066906b7`; 12 changed files (11 implementation/test files plus this handoff).
+- GitHub Actions Verify run #52180714573 is running on this exact head. At the latest check, story/relationship validation was in progress; type-check/build had not started.
+- The original stacked PR #267 was closed as superseded, with a link to #268. Its source branch remains available.
+- **Next step:** wait for exact-head Verify; inspect any failure and fix it on this candidate. Merge only if the exact head passes and the PR is clean/mergeable. No playthrough/device/APK claim.

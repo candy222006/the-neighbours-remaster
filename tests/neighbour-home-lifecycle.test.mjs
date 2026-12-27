@@ -1,0 +1,147 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+
+const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+
+test('every home-exploration dismissal ends the visit before closing the panel', () => {
+  const closeHandler = main.slice(main.indexOf("document.querySelectorAll<HTMLButtonElement>('[data-close]')"), main.indexOf("document.querySelectorAll<HTMLElement>('.modal')"));
+  assert.match(closeHandler, /button\.dataset\.close === 'home-exploration-modal' && activeNeighbourVisit\) leaveNeighbourHomeVisit\(\)/);
+
+  const backdropHandler = main.slice(main.indexOf("document.querySelectorAll<HTMLElement>('.modal')"), main.indexOf("document.addEventListener('keydown'"));
+  assert.match(backdropHandler, /modal\.id === 'home-exploration-modal' && activeNeighbourVisit\) leaveNeighbourHomeVisit\(\)/);
+
+  const escapeHandler = main.slice(main.indexOf("document.addEventListener('keydown'"), main.indexOf('loadUserSettings();'));
+  assert.match(escapeHandler, /openModal\.id === 'home-exploration-modal' && activeNeighbourVisit\) leaveNeighbourHomeVisit\(\)/);
+});
+
+test('leaving a neighbour home clears the active visit and returns to the lane before saving', () => {
+  const leaveStart = main.indexOf('function leaveNeighbourHomeVisit(): void');
+  const leaveEnd = main.indexOf('\n}\n', leaveStart) + 3;
+  const leave = main.slice(leaveStart, leaveEnd);
+  assert.ok(leaveStart >= 0 && leaveEnd > leaveStart);
+  assert.match(leave, /activeNeighbourVisit = endNeighbourHomeVisit\(activeNeighbourVisit\)/);
+  assert.match(leave, /state\.world = travelToPlace\(state\.world, 'lane'\)/);
+  assert.match(leave, /save\(true\)/);
+  assert.ok(leave.indexOf('activeNeighbourVisit = endNeighbourHomeVisit') < leave.indexOf('save(true)'));
+  assert.match(leave, /\$\('#home-exploration-modal'\)\.hidden = true/);
+});
+
+test('restored neighbour-room access uses the same normalized flags retained in the loaded save', () => {
+  const restoreStart = main.indexOf('function restoreSave(raw: string): boolean');
+  const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
+  const restore = main.slice(restoreStart, restoreEnd);
+  assert.match(restore, /invited: state\.flags\.includes\('home-invited:'/);
+  assert.doesNotMatch(restore, /invited: typeof candidate\.flags === 'object'[\s\S]{0,180}candidate\.flags\.includes\('home-invited:'/);
+});
+
+
+test('save restoration retains valid home state and current-day action limits beyond the general 500-flag cap', () => {
+  const restoreStart = main.indexOf('function restoreSave(raw: string): boolean');
+  const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
+  const restore = main.slice(restoreStart, restoreEnd);
+  assert.match(main, /retainNeighbourHomeCriticalFlags/);
+  assert.match(main, /retainHomeInspectionFlags\(rawFlags, retainNeighbourHomeCriticalFlags/);
+  assert.match(restore, /const rawFlags = Array\.isArray\(candidate\.flags\)/);
+  assert.match(restore, /retainNeighbourHomeCriticalFlags\(rawFlags, rawFlags\.slice\(0, 500\), restoredWorld\.dayIndex\)/);
+  assert.match(restore, /invited: state\.flags\.includes\('home-invited:'/);
+});
+
+
+test('restoring a valid active visit raises its household high-water counter', () => {
+  const restoreStart = main.indexOf('function restoreSave(raw: string): boolean');
+  const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
+  const restore = main.slice(restoreStart, restoreEnd);
+  const activeVisitAssignment = restore.indexOf('activeNeighbourVisit = savedVisit && activeHomeLocation === restoredWorld.locationId ? savedVisit : null;');
+  const counterReconciliation = restore.indexOf('state.neighbourHomeVisitNumbers[activeNeighbourVisit.homeId] = Math.max(');
+  assert.ok(activeVisitAssignment >= 0);
+  assert.ok(counterReconciliation > activeVisitAssignment, 'the counter must be reconciled only after the saved visit passes validation and location checks');
+  assert.match(restore.slice(counterReconciliation), /state\.neighbourHomeVisitNumbers\[activeNeighbourVisit\.homeId\],[\s\S]{0,120}activeNeighbourVisit\.visitNumber/);
+});
+
+
+test('all time advances while a neighbour visit is active keep its snapshot on the current day', async () => {
+  const syncStart = main.indexOf('function advanceWorldTimeWithinNeighbourHomeVisit(): void');
+  const syncEnd = main.indexOf('\nfunction performNeighbourHomeAction', syncStart);
+  const sync = main.slice(syncStart, syncEnd);
+  assert.match(sync, /state\.world = advanceWorldTime\(state\.world\)/);
+  assert.match(sync, /activeNeighbourVisit = synchronizeNeighbourHomeVisitDay\(activeNeighbourVisit, state\.world\.dayIndex\)/);
+  const visits = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
+  assert.match(visits, /export function synchronizeNeighbourHomeVisitDay/);
+
+  const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
+  const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
+  assert.match(main.slice(actionStart, actionEnd), /advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
+
+  const arcStart = main.indexOf('function openCharacterArc(event: CharacterArcEvent): void');
+  const arcEnd = main.indexOf('\nfunction spendTimeWithPerson', arcStart);
+  assert.match(main.slice(arcStart, arcEnd), /if \(state\.mode === 'free-roam'\) advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
+});
+
+
+test('successful home interactions save the updated active visit after any time advance', () => {
+  const saveStart = main.indexOf('function save(quiet = false): void');
+  const saveEnd = main.indexOf('\nfunction restoreSave', saveStart);
+  const save = main.slice(saveStart, saveEnd);
+  assert.match(save, /state\.activeNeighbourVisit = getNeighbourHomeVisitSnapshot\(activeNeighbourVisit\)/);
+  assert.ok(save.indexOf('state.activeNeighbourVisit = getNeighbourHomeVisitSnapshot(activeNeighbourVisit)') < save.indexOf('localStorage.setItem(slotStorageKey(activeSlotId)'));
+
+  const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
+  const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
+  const action = main.slice(actionStart, actionEnd);
+  const timeGate = action.indexOf('if (neighbourHomeActionConsumesTime(action)) {');
+  const timeGateEnd = action.indexOf('\n  }', timeGate);
+  const saveCall = action.indexOf('save(true);');
+  assert.ok(timeGate >= 0 && timeGateEnd > timeGate && saveCall > timeGateEnd, 'all successful actions save after the optional time advance, including no-cost actions');
+  assert.ok(action.indexOf('activeNeighbourVisit = result.state') < saveCall, 'the updated visit state must be saved');
+});
+
+
+test('starting a new game in a save slot clears any previous neighbour-home visit before saving', () => {
+  const start = main.indexOf('function startNewGameInSlot(id: string): void');
+  const end = main.indexOf('\nfunction relationshipLabel', start);
+  const handler = main.slice(start, end);
+  const clearVisit = handler.indexOf('activeNeighbourVisit = endNeighbourHomeVisit(activeNeighbourVisit)');
+  const resetFeedback = handler.indexOf('neighbourHomeActionFeedback = null');
+  const resetWorld = handler.indexOf('state = freshState()');
+  const save = handler.indexOf('save(true)');
+  assert.ok(clearVisit >= 0 && resetFeedback > clearVisit && resetWorld > resetFeedback && save > resetWorld, 'the old visit and feedback must be cleared before a fresh state is saved');
+  assert.match(handler, /\$\('#home-exploration-modal'\)\.hidden = true/);
+  assert.match(handler, /selectedHomeHotspot = null/);
+});
+
+
+test('resuming a save closes stale home UI and reopens it only for a restored active visit', () => {
+  const beginStart = main.indexOf('function begin(resume: boolean): void');
+  const beginEnd = main.indexOf('\nfunction advance()', beginStart);
+  const begin = main.slice(beginStart, beginEnd);
+  const clearFeedback = begin.indexOf('neighbourHomeActionFeedback = null');
+  const clearSelection = begin.indexOf('selectedHomeHotspot = null');
+  const hideModal = begin.indexOf("$('#home-exploration-modal').hidden = true");
+  const activeVisit = begin.indexOf('if (activeNeighbourVisit)');
+  const reopenModal = begin.indexOf("$('#home-exploration-modal').hidden = false");
+  assert.ok(clearFeedback >= 0 && clearSelection > clearFeedback && hideModal > clearSelection, 'stale feedback and hotspot selection must be cleared before rendering a loaded slot');
+  assert.ok(activeVisit > hideModal && reopenModal > activeVisit, 'only a restored active visit may reopen the home exploration modal');
+  assert.match(begin.slice(activeVisit, reopenModal), /renderHomeExploration\(\)/);
+});
+
+
+test('household interaction journal entries use stable action keys and deduplicate on reload', () => {
+  const journalStart = main.indexOf('function recordJournalEntry(');
+  const journalEnd = main.indexOf('\nfunction renderJournal()', journalStart);
+  const journal = main.slice(journalStart, journalEnd);
+  assert.match(journal, /if \(sourceId && state\.journal\.some\(entry => entry\.id === sourceId\)\) return/);
+  assert.match(journal, /id: sourceId \?\? Date\.now\(\)/);
+
+  const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
+  const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
+  const action = main.slice(actionStart, actionEnd);
+  assert.match(action, /\['neighbour-home-action', state\.world\.dayIndex, home\.id, room\.id, hotspot\.id, action\]\.join\(':'\)/);
+  const duplicateCheck = action.indexOf('if (state.flags.includes(actionFlag))');
+  const engineCall = action.indexOf('applyNeighbourHomeVisitAction(activeNeighbourVisit');
+  const failure = action.indexOf('if (!result.ok)');
+  const journalCall = action.indexOf('recordJournalEntry(action ===');
+  assert.ok(duplicateCheck >= 0 && engineCall > duplicateCheck && journalCall > engineCall, 'repeated actions must be blocked before they reach journal insertion');
+  assert.ok(failure >= 0 && journalCall > failure && action.slice(failure, journalCall).includes('return;'), 'rejected actions must return before journal insertion');
+  assert.match(action.slice(journalCall), /recordJournalEntry\(action === 'talk' \|\| action === 'knock' \? 'people' : 'activity',[\s\S]{0,260}actionFlag\)/);
+});

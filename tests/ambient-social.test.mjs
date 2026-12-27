@@ -25,6 +25,39 @@ async function loadModuleGraph(path, cache = new Map()) {
   return import(await compile(new URL('../' + path, import.meta.url)));
 }
 
+test('every authored neighbour home has at least one real resident-available visit window', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
+  const homes = await loadModuleGraph('src/world/neighbour-homes.ts');
+  const mapping = main.match(/const NEIGHBOUR_HOME_LOCATIONS:[\s\S]*?= \[([\s\S]*?)\n\];/);
+  assert.ok(mapping, 'the home-to-world-location registry must exist');
+  const entries = [...mapping[1].matchAll(/\{ homeId: '([^']+)', locationId: '([^']+)', residentIds: \[([^\]]+)\](?:, requiresFlag: '([^']+)')? \}/g)]
+    .map(match => ({
+      homeId: match[1],
+      locationId: match[2],
+      residentIds: [...match[3].matchAll(/'([^']+)'/g)].map(item => item[1]),
+      requiresFlag: match[4]
+    }));
+  assert.equal(entries.length, homes.NEIGHBOUR_HOMES.length);
+  const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
+  const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
+  const progressionFlags = ['met-ananya', 'met-meera', 'met-devika', 'returned-devika-folder'];
+  for (const entry of entries) {
+    assert.ok(homes.getNeighbourHome(entry.homeId), entry.homeId + ' must resolve to authored room content');
+    let available = false;
+    for (let dayIndex = 0; dayIndex < days.length; dayIndex++) {
+      for (const period of periods) {
+        const flags = [...progressionFlags, ...(entry.requiresFlag ? [entry.requiresFlag] : [])];
+        const people = world.allScheduledPeople(days[dayIndex], period, flags, dayIndex + 7);
+        if (people.some(person => entry.residentIds.includes(person.id) && person.locationId === entry.locationId && person.status === 'around')) {
+          available = true;
+        }
+      }
+    }
+    assert.ok(available, entry.homeId + ' must have at least one visit window with a resident around');
+  }
+});
+
 test('Ramesh and Leela have a valid shared morning presence at the market', async () => {
   const world = await loadModuleGraph('src/world/daily-loop.ts');
   const people = world.peopleAt('MONDAY', 'MORNING', 'market', [], 0);
