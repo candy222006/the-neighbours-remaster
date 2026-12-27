@@ -2893,6 +2893,98 @@ She puts the sheet into her folder. It is not a public notice and has not been a
 
 ---
 
+## C2-50 — The list Ajji already knows
+
+**Provisional window:** Wednesday 17 June, morning.  
+**Location:** Morning market.  
+**Cast:** Ajji; Candy. Market vendors remain incidental and are not promoted into new named recurring NPCs.  
+**Mainline role:** Give Candy time with Ajji outside the house and show how she navigates a familiar place through relationships and judgement rather than a rigid shopping list. This is shared time, not an errand assignment.
+
+Ajji is already near the gate when I come downstairs. She has a cloth bag folded over one arm and a small purse tucked into the other.
+
+**AJJI:** If you're coming, come now. The good greens won't wait for us.
+
+She says it lightly, as if the market is a place she visits often enough that the timing is part of the morning. I ask whether she has a list.
+
+She taps the side of her purse.
+
+**AJJI:** I have a list. I also have eyes. The list doesn't know what the vegetables look like today.
+
+On the way, she tells me what she expects to buy, but the order changes as she remembers what is already at home. She is not asking me to carry the bag or keep track of the prices. She wants company, and she seems happy to explain the small decisions as they occur.
+
+The market is busy without feeling crowded. A vendor is arranging tomatoes in shallow rows. Someone is rinsing coriander at a tap. A man near the entrance is negotiating over a basket of bananas while a child waits beside him, looking at a packet of biscuits.
+
+Ajji greets a woman selling greens. They exchange a few words about the weather and a relative who has been away. The conversation is brief, but neither treats it as a transaction that must be finished before the next customer arrives.
+
+Ajji checks the greens, turns one bunch over and sets it back.
+
+**AJJI:** These are fresh, but I don't need this much.
+
+The vendor says she can make a smaller bundle. Ajji agrees, then asks whether the leaves will keep until the following day. The vendor says they will if kept wrapped in a damp cloth. Ajji nods and chooses a smaller amount.
+
+I ask why she did not simply buy the first bunch.
+
+**AJJI:** Because we would have thrown some away. Buying something is easy. Using it properly is the part that matters.
+
+At the next stall, the tomatoes are larger than she expected. She picks up two, checks their firmness and puts one back. She says she wants enough for today's meal, but not so many that the remaining ones soften before she gets to them.
+
+The list in her purse is still folded. She has not needed to open it.
+
+**CANDY:** Then why bring the list?
+
+**AJJI:** So I remember what we are low on. Not so I stop thinking.
+
+She says she used to make a longer list when the household was busier. Now she buys less at a time. Some things are easier to get fresh, and some things are not worth carrying home if nobody has asked for them. She has learned to leave a stall without buying anything, even when the seller knows her.
+
+A familiar vendor offers her a little extra coriander. Ajji thanks her but says the smaller bundle is enough. The vendor laughs and says she has become very exact. Ajji replies that she has always been exact; people only notice when she says no.
+
+We move towards the fruit stalls. Ajji pauses at a display of guavas. She presses one gently and asks the seller which ones will be ready today and which need another day. He points out a smaller pile. She chooses two from it.
+
+**AJJI:** If I buy the ones that need another day, I have to remember them tomorrow. I would rather buy what we can eat now.
+
+She asks whether I want anything. The question is casual. She is not testing whether I remember a childhood favourite.
+
+**CHOICE — What do you choose?**
+
+- **Pick something familiar that you remember eating here.**  
+  Ajji asks whether it is still your favourite or simply the first thing you remembered. If you say you still like it, she adds a small amount to the bag. If you admit you are curious whether it tastes the same, she says the only way to find out is to try it without expecting it to be exactly as you remember.
+- **Choose something you have not tried before.**  
+  She looks at the display and asks the vendor which variety is easiest to eat today. She does not turn the choice into a challenge. You can try it at home if you like; there is no requirement to finish it.
+- **Say you do not need anything.**  
+  Ajji nods and continues choosing what she came for. She does not insist that a market visit needs a special purchase for you.
+- **Ask her what she would choose.**  
+  She picks a fruit she likes when it is in season, then explains that she does not buy it every week. Some things are enjoyable partly because they do not appear on the table every day.
+
+At the next stall, Ajji notices that the price of a familiar item has changed. She asks the vendor whether the quality is different or whether the price has simply gone up. He says the supply has been uneven. She considers it, buys a smaller quantity and says she will see how it lasts.
+
+I ask whether she minds having to adjust what she buys.
+
+**AJJI:** Why would I mind? The market changes. I change what I bring home. That's ordinary.
+
+She says she does not need every visit to be exactly the same. Some days she finds what she wants quickly. Other days she comes home without one thing and makes something else. The kitchen is not a fixed plan that the market must obey.
+
+On the way back, she asks whether the market feels different from the one I remember. I say I remember the colours and the noise more clearly than the stalls themselves.
+
+**AJJI:** You were smaller. You mostly watched the people and asked for something sweet.
+
+She remembers that I used to walk a little ahead, then turn around to check whether she was still behind me. She says I stopped doing that once I became familiar with the route. I do not remember the exact moment.
+
+**AJJI:** You don't have to remember every visit. I remember enough for both of us.
+
+She does not make the line sentimental. She is watching the road while she says it, checking for a scooter before crossing.
+
+When we reach the house, she puts the bag on the kitchen counter and begins sorting what needs to be washed first. She does not ask me to unpack everything. If I offer, she gives me one small thing to put away. If I do not, she continues at her own pace.
+
+She takes the folded list from her purse and checks it. One item is still missing. She looks at the kitchen shelf, considers what is already there and crosses it off.
+
+**AJJI:** We can manage without it today.
+
+The list goes back into the purse. The morning has not changed her routine or made me responsible for it. I have simply seen how much of her ordinary knowledge lives in small decisions she makes without announcing them.
+
+**Continuity and consequence:** Ajji's market familiarity is established without inventing a new vendor relationship or a permanent shopping schedule. Candy's purchase choice may be recalled in a later meal scene only if that item is actually used. Do not create a chore, household-duty flag or new recurring market event from this encounter. The scene is a shared outing, not a test of whether Candy remembers childhood details.
+
+---
+
 ### Optional alternate morning route — not an additional mandatory stop
 
 ## C2-41 — The road Kabir wants to keep
