@@ -400,14 +400,6 @@ She keeps the colour and one illustration, moves the decorative title away from 
 
 She places both proofs in a folder for the next group discussion. A note in the margin reads: 'Readable at a glance; still feels like ours.' It is a reminder, not a slogan.
 
-Isha says she was treating criticism like a vote. One person likes this, another person likes that, so she felt she had to choose which person wins.
-
-**CANDY:** What are you doing now?
-
-**ISHA:** Asking what each person was trying to do when they looked at it.
-
-She places the two proofs in a folder. The next group discussion will include a specific test rather than a vague question about whether everyone likes the design.
-
 Before Candy leaves, Isha shows him a small note in the margin: *Readable at a glance; still feels like ours.* She has written it as a reminder, not a slogan.
 
 The scene ends with a direction for the next revision, not a finished college project. Isha has kept responsibility for the visual hierarchy and has not asked Candy to approve it.
@@ -514,7 +506,7 @@ He says the longer route is the sensible one for tomorrow, given the information
 
 **KIRAN:** If I need to use that road, yes. Asking a question as a resident doesn't make me responsible for the repair or the notice.
 
-He folds the noticeHe folds the notice and puts it back beside his work bag. He has not made a technical judgement about the road. He has chosen the route that gives him the clearest information for tomorrow.
+He folds the notice and puts it back beside his work bag. He has not made a technical judgement about the road. He has chosen the route that gives him the clearest information for tomorrow.
 
 The conversation turns to his work. He says he has spent much of the week reviewing plans that look complete until someone asks how they will be used. He does not sound frustrated; he sounds careful. He would rather explain a limitation than pretend a drawing contains information it does not.
 
@@ -606,7 +598,7 @@ She types a short reply to Meera, then reads it aloud before sending.
 
 **DEVIKA:** Say those things. Don't hide them in a paragraph that sounds official.
 
-She suggests that the request state the intended use, where the image may appear, whether editing or reuse is allowed, and how the person can decline. The final form and any professional terms remain Meera's responsibility.
+The final form and any professional terms remain Meera's responsibility.
 
 **CANDY:** They shouldn't have to explain why they don't want their photograph used.
 
@@ -737,73 +729,53 @@ If Candy has already met Meera and knows about the publication request, she can 
 **Cast:** Tara, Rohan; Candy. The scene recaps the current rehearsal problem if Candy missed the optional Week Two sound check.  
 **Thread:** Music-group plans.
 
-Tara's group has changed its rehearsal plan because one member cannot make the original time. Tara is disappointed; she had arranged the sequence around everyone's availability. Rohan points out that the revised time is not a personal rejection of the plan.
-
-**TARA:** I know people have other things. I just wish they had said it earlier.
-
-**ROHAN:** They probably wish the same about you.
-
-Tara gives him a look.
-
-**ROHAN:** I'm saying everyone has a calendar. Nobody's calendar is the main character.
-
-Tara admits that she has been treating the performance as if one missed rehearsal will undo the work. She decides to simplify one transition and let the group rehearse the parts they can all attend.
-
-Tara looks at the availability replies again. One person can make the earlier rehearsal, another can only join later, and nobody can commit to the extra session she originally imagined.
+Tara and Rohan have taken a small table near the side wall. Tara has her phone open to the group's availability messages. One member can make the earlier rehearsal, another can only join later, and nobody can commit to the extra session she originally imagined.
 
 **TARA:** I wanted everyone there at the same time. That's not the same as everyone being able to do it.
 
 **ROHAN:** You can plan around the people who answered. The others haven't let you down; they have other things to do.
 
-Tara nods. She will send one revised time and ask the group to confirm it, rather than keep negotiating against a version of the week that nobody has agreed to.
+Tara gives him a look, but she knows he is right. She had arranged the sequence around the assumption that the whole group would be available. Now she has to simplify one transition and let the group rehearse the parts they can actually attend.
 
-No one is made to apologise for having other commitments.
+**TARA:** I know people have other things. I just wish they had said it earlier.
 
-Tara brings the rehearsal recording to Rohan. She wants to hear it once without explaining what she intended. Rohan listens, then asks whether the next section is supposed to begin immediately after the pause.
+**ROHAN:** They probably wish the same about you.
+
+She laughs despite herself. He adds that nobody's calendar is the main character. Tara shakes her head, then sends one revised time to the group and asks them to confirm it. She does not apologise for changing the plan or make anyone defend why they cannot attend.
+
+She brings up the rehearsal recording. She wants to hear it once without explaining what she intended. Rohan listens through one earbud, then looks at the short section she has marked.
+
+**ROHAN:** I thought the pause was the problem.
 
 **TARA:** It is supposed to feel immediate. Not rushed.
 
-The recording makes the pause sound longer than it felt during rehearsal. Tara listens again and notices that the cue before the pause is late. The group may have followed the transition more naturally than the recording suggests.
+They listen again. The pause itself is fine; the cue before it arrives late. The group may have followed the transition more naturally in the room than the recording suggests, but the instruction still needs to be clearer.
 
-I listen to the recording with them. The pause sounds longer than it felt in the room, but I can hear that the cue before it arrives late.
+I listen with them. The recording catches the sound, but not the way the others watched one another for the cue.
 
-**CANDY:** The recording catches the sound, but not how everyone was watching each other for the cue.
+**CANDY:** The problem starts just before the pause.
 
-**TARA:** That's it. I was listening for the pause. The problem starts just before it.
+Tara nods. She had been listening for the pause and missed the late cue that led into it.
 
-She marks the cue rather than rewriting the arrangement. Rohan had assumed the pause itself was wrong; Tara explains that the instruction needs to be clearer, not the music faster.
+**TARA:** That's it. I was trying to fix the part everyone noticed instead of the part that caused it.
 
-Rohan says he had assumed the pause was the problem. Tara explains that the cue comes before it. They agree the instruction needs to be clearer, not the music faster.
+She marks the cue rather than rewriting the arrangement. The change is small enough to explain in one message. She sends the group the revised cue and a reference recording, with a note that they can test it at the next rehearsal.
 
 **ROHAN:** So the thing I noticed wasn't the thing that needed fixing.
 
 **TARA:** It helped me find the question. That's useful.
 
-She sends the group one short note with the revised cue and a reference recording. She does not apologise for changing the arrangement or blame anyone for misunderstanding it.
+She reads the message once before sending. It names the bar, describes the new cue and does not blame anyone for missing it. The group can try it and decide whether it works for them.
 
-A few days later, Tara and Rohan try the revised section in the order the group will use. The cue is clearer, but the transition still feels awkward when the previous section ends too loudly. Tara listens once, then asks for the volume to come down slightly before the pause.
+**ROHAN:** You don't have to solve the whole arrangement tonight.
 
-**ROHAN:** That's a different problem from the one we started with.
+**TARA:** I know. I just wanted to leave with one thing that was actually clearer.
 
-**TARA:** Yes. We fixed the cue. Now we can hear the next thing.
+The café grows quieter around them. Tara puts her phone away and asks Rohan whether he has eaten. He says he was about to ask her the same thing. Their conversation moves on to an ordinary disagreement about what to order.
 
-Rohan adjusts the level and asks whether Tara wants to run it again. She says yes, but only once before they take a break. She is learning not to treat repetition as proof that everyone is committed.
+The rehearsal problem is not magically solved. Tara has made the next step smaller and more useful: a real time people can attend and one specific cue to test. The full section will get its run in C3-20, when they have the space and equipment at home.
 
-A few days later, Tara and Rohan try the revised section in the order the group will use. The cue is clearer, but the transition still feels awkward when the previous section ends too loudly. Tara listens once, then asks for the volume to come down slightly before the pause.
-
-**ROHAN:** That's a different problem from the one we started with.
-
-**TARA:** Yes. We fixed the cue. Now we can hear the next thing.
-
-They run the section once more. The entry is better, not perfect, and the group now has one specific thing to work on rather than a vague instruction to make the whole arrangement tighter. Tara saves the recording with a clear label and sends it as a reference, not a vote.
-
-**TARA:** I want them to hear it before I ask them to agree with me.
-
-Tara saves the recording with a clear label. She says the group can decide whether to keep the adjustment after everyone has heard it. Rohan reminds her that the recording is a reference, not a vote.
-
-**TARA:** I know. I'm trying to let people hear it before I ask them to agree with me.
-
-The two siblings pack away the equipment. Their conversation moves on to something ordinary. The rehearsal has improved because they found the actual point of friction, not because they turned it into a test of who cared more. The rehearsal moves forward through a specific adjustment, not a friendship conflict.
+**Continuity and outcome:** If Candy missed the optional C3-07 sound check, Tara gives only the short context needed to understand the recording. No member is blamed for a scheduling conflict. The revised cue is a test for the next rehearsal, not a completed performance or a new group obligation. Tara and Rohan retain ownership of their shared preparation.
 
 ## C3-14 — The answer arrives
 
