@@ -1,3 +1,14 @@
+## Current handoff override — 27 December 2026 (prologue and opening audit)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Exact-head verification before this audit:** GitHub Actions run #1667 completed successfully on prior head `3fb22612b3ff187bd6ebe17e9042462ef8235dbb`. The audit commit advances the branch; check a matching run before claiming current-head CI.
+- **Opening review:** `docs/PROLOGUE-INTRO-AUDIT.md` records the review of `src/story/chapter-1.ts`, the Chapter One screenplay and canon/voice documents.
+- **Finding:** Chapter One has no separate prologue. The playable opening begins directly with the car entering the lane and does not explain why Candy is coming now or why this is an extended stay. Early choices mostly vary generic greeting/traffic/coffee tones rather than establishing his motivation or specific family history.
+- **Proposed direction (not locked canon):** grandparents invite Candy for a genuinely extended stay; he willingly accepts to spend unhurried time with them and get to know the neighbourhood beyond his occasional childhood visits. His family supports the arrangement. No crisis, family breakdown, ultimatum, career/education premise or escape narrative.
+- **Next narrative action:** integrate a short playable prologue and rebuild the arrival's choice architecture during campaign consolidation. Dialogue polishing remains deliberately deferred until all chapter stories are stitched together.
+- **Scope of this audit:** documentation only. No runtime scenes, flags, schedules, save data, assets or dialogue were changed. The new prologue is not playable.
+- **PR status:** PR #224 remains open, draft and unmerged. No merge is authorized by this audit.
+
 ## Current handoff override — 27 December 2026 (Chapter Two mainline expansion pass)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
