@@ -845,3 +845,13 @@ Reviewed the in-home action clock against the visit snapshot lifecycle. The runt
 - Regression commit: 9274269e39f807eed0ac65eea8ccb3a1bdac8205.
 - Latest #267 exact head: 9274269e39f807eed0ac65eea8ccb3a1bdac8205; 64 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
 - The behavior is source-inspected and the regression test is authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
+
+
+### Phase 1 character-arc time advance while inside a neighbour home — 27 Dec 2026
+
+The cross-midnight audit found one bypass in an otherwise-correct rollover path: completing a character-arc choice advanced free-roam time directly, even when the player had an active neighbour-home visit. If that choice crossed midnight, the visit snapshot could retain yesterday's day index and be rejected on reload; its daily action ledger would also remain stale. Centralized active-visit-aware time advancement and routed both home actions and character-arc completion through it. The helper advances world time normally, and only when the day changes does it update the active visit day and clear that visit's daily completed-action ledger.
+
+- Runtime commit: 899ac7b28f3dce646212f51edb41315764333ec6.
+- Regression commit: fcfb7fdd3e2dfc2380eff07ca92bb99055aca630.
+- Latest #267 exact head: fcfb7fdd3e2dfc2380eff07ca92bb99055aca630; 66 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
+- Source inspection confirms home actions and character-arc completion share the day-sync helper. Tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
