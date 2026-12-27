@@ -295,9 +295,17 @@ test('Candy can spend personal time on the computer, games, cooking, walks and f
 
 test('personal activities are available only at sensible places and times', async () => {
   const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
+  const placesSource = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  const placesJavascript = ts.transpileModule(placesSource, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText.replace("import type { LocationId } from '../story/types';", '');
+  }).outputText;
+  const placesUrl = 'data:text/javascript;base64,' + Buffer.from(placesJavascript).toString('base64');
+  const linkedSource = source
+    .replace("import type { LocationId } from '../story/types';", '')
+    .replace("from './places'", "from '" + placesUrl + "'");
+  const javascript = ts.transpileModule(linkedSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
   const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
   const afternoonHome = world.activitiesAt('home', 'AFTERNOON', []);
   assert.ok(afternoonHome.some(activity => activity.id === 'computer-time'));
@@ -322,9 +330,17 @@ test('personal activity choices save their result and advance the daily clock', 
 
 test('daily life engine cycles through four periods and rolls into a new week', async () => {
   const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
+  const placesSource = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  const placesJavascript = ts.transpileModule(placesSource, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText.replace("import type { LocationId } from '../story/types';", '');
+  }).outputText;
+  const placesUrl = 'data:text/javascript;base64,' + Buffer.from(placesJavascript).toString('base64');
+  const linkedSource = source
+    .replace("import type { LocationId } from '../story/types';", '')
+    .replace("from './places'", "from '" + placesUrl + "'");
+  const javascript = ts.transpileModule(linkedSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
   const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
   let state = { ...world.DEFAULT_WORLD_STATE };
   assert.equal(world.currentWorldDay(state), 'MONDAY');
@@ -344,9 +360,17 @@ test('daily life engine cycles through four periods and rolls into a new week', 
 
 test('daily activities depend on the selected place and current time period', async () => {
   const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
+  const placesSource = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  const placesJavascript = ts.transpileModule(placesSource, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText.replace("import type { LocationId } from '../story/types';", '');
+  }).outputText;
+  const placesUrl = 'data:text/javascript;base64,' + Buffer.from(placesJavascript).toString('base64');
+  const linkedSource = source
+    .replace("import type { LocationId } from '../story/types';", '')
+    .replace("from './places'", "from '" + placesUrl + "'");
+  const javascript = ts.transpileModule(linkedSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
   const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
   const morningHome = world.activitiesAt('home', 'MORNING', []);
   assert.ok(morningHome.some(activity => activity.id === 'veranda-morning'));
@@ -394,9 +418,17 @@ test('daily life is unlocked at the first-week ending and resumes from its saved
 
 test('weekly NPC schedules change by day and period and respect story unlock flags', async () => {
   const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
+  const placesSource = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  const placesJavascript = ts.transpileModule(placesSource, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
-  }).outputText.replace("import type { LocationId } from '../story/types';", '');
+  }).outputText;
+  const placesUrl = 'data:text/javascript;base64,' + Buffer.from(placesJavascript).toString('base64');
+  const linkedSource = source
+    .replace("import type { LocationId } from '../story/types';", '')
+    .replace("from './places'", "from '" + placesUrl + "'");
+  const javascript = ts.transpileModule(linkedSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
   const world = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
   const mondayMorning = world.allScheduledPeople('MONDAY', 'MORNING', []);
   assert.ok(mondayMorning.some(person => person.id === 'ajja' && person.locationId === 'home'));
