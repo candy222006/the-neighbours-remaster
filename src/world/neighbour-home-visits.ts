@@ -9,6 +9,10 @@ import {
 } from './neighbour-homes';
 import { resolveRoomNavigation } from './room-navigation';
 
+export function neighbourHomeActionRequiresResident(action: NeighbourHomeAction): boolean {
+  return action === 'talk' || action === 'knock' || action === 'play';
+}
+
 export type NeighbourHomeVisit = {
   homeId: NeighbourHouseId;
   roomId: string;
