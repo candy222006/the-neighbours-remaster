@@ -28,6 +28,38 @@ function effect(
   return [{ character, changes, memory, flag }];
 }
 
+
+function sharedResidentDialogue(flags: string[], stage: 'opening' | 'trial'): string {
+  const ananya = has(flags, 'met-ananya');
+  const meera = has(flags, 'met-meera');
+  const devika = has(flags, 'met-devika');
+  const lines: string[] = [];
+
+  if (stage === 'opening') {
+    if (ananya && meera) {
+      lines.push('Ananya tilts the sketchbook towards Meera. “If I move the bench closer to the tree, the path opens up.” Meera studies the drawing. “Only if the corner stays wide enough for someone coming through with a bicycle.” Ananya shifts the pencil line. “That is why I brought the sketch instead of a final plan.”');
+    }
+    if (ananya && devika) {
+      lines.push('Devika taps the blank space beneath the noticeboard sketch. “A place for notices is useful. A list of instructions is something else.” Ananya nods. “Then the board needs room for information, not rules nobody agreed to.”');
+    }
+    if (meera && devika) {
+      lines.push('Meera asks whether the photographs could help residents compare the layouts. Devika answers, “They can show how the space is used. They cannot show that everyone has agreed.” Meera nods. “Good. I would rather keep those two things separate.”');
+    }
+  } else {
+    if (ananya && meera) {
+      lines.push('Ananya measures the gap beside the bench with the edge of her sketchbook. Meera watches a cyclist pass. “That turn is easier now. The photograph will not tell us whether it stays easy when the square is busier.” Ananya looks up. “Then we check it when it is busy too.”');
+    }
+    if (ananya && devika) {
+      lines.push('Devika checks the wording on the temporary notice. “It says this is a trial. It does not assign anyone a permanent duty.” Ananya answers, “That is what I intended. I want the space tested, not a new committee created by accident.”');
+    }
+    if (meera && devika) {
+      lines.push('Meera offers to make a second set of photographs after the bench has been used for a few days. Devika asks her to keep the captions observational. “A picture can make a temporary arrangement look officially approved.” Meera replies, “Then the caption will say when it was taken and what was still being tested.”');
+    }
+  }
+
+  return lines.join(' ');
+}
+
 function openingText(flags: string[]): string {
 
   const lead = leadFor(flags) ?? 'ananya';
@@ -52,7 +84,7 @@ function openingText(flags: string[]): string {
   };
 
   return 'The square is busy this afternoon. A child is balancing a paper cup on the low wall. Someone has left a folded newspaper on the bench, and one corner of the noticeboard is lifting in the breeze. ' +
-    observations +
+    observations + ' ' + sharedResidentDialogue(flags, 'opening') +
     ' The residents have different ideas about what the space needs. Nobody is arguing for the sake of it; they are describing different parts of the same place. ' +
     leadLine[lead] +
     ' The conversation continues between them. I am invited to offer an observation, not appointed to settle the question.';
@@ -145,7 +177,7 @@ function trialText(flags: string[]): string {
     devika: '“We have enough to review the arrangement. We should record what worked and leave the parts that need adjustment open.”'
   };
 
-  return callback + ' ' + observations + ' ' + householdNotes +
+  return callback + ' ' + observations + ' ' + sharedResidentDialogue(flags, 'trial') + ' ' + householdNotes +
     ' Someone asks whether the bench can stay where it is. Another resident says the path is easier to pass. A third points out that the noticeboard still needs a cover when the rain comes sideways. ' +
     'The arrangement is useful because it can still change. ' +
     leadLine[lead];
