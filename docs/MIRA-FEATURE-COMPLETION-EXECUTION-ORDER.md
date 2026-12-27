@@ -826,3 +826,13 @@ The save-cap audit was extended to the original grandparents' home, not just the
 - Regression commits: f1e7cea95997aba39506386b3a20d9107bd1ee94 (valid/invalid inspection flag coverage) and ed909f41fb4502781b90a6abc8f1f5a1c5173df5 (save-restore wiring assertion).
 - Latest #267 exact head: ed909f41fb4502781b90a6abc8f1f5a1c5173df5; 61 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
 - Source inspection confirms only authored inspect-capable grandparents' hotspots are retained and the restore path composes both home registries. Tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
+
+
+### Phase 1 active-visit counter reconciliation for older saves — 27 Dec 2026
+
+Save compatibility review found that an older save can contain a valid active neighbour-home visit snapshot but lack the newer per-household high-water counter. If its visit-history flag had also fallen outside the old 500-flag retention window, the next visit could reuse a previous number. After the saved visit passes snapshot validation, access checks and saved-location matching, restore now raises that household's normalized high-water counter to at least the active visit's number. Invalid or inaccessible snapshots cannot influence the counter.
+
+- Runtime commit: c15cb6b29829dcdf83db6d39278859251435024f.
+- Regression commit: 7c07f9246db2804b4f07565d98fbc318d679c680.
+- Latest #267 exact head: 7c07f9246db2804b4f07565d98fbc318d679c680; 63 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
+- Source inspection confirms reconciliation happens only after active visit validation and location matching. Tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
