@@ -438,8 +438,8 @@ The convergence scene does not make Candy the reason the work succeeds. Meera ha
 
 ## C3-X09 — The reply can wait
 
-**Window:** Week Four, Wednesday evening; optional.
-**Location:** Meera's home.
+**Window:** Week Four, Tuesday evening; optional.
+**Location:** Old Junction tea stall, where Meera is scheduled to stop for tea after packing her camera.
 **Cast:** Meera, Candy.
 
 Meera has sent the first edit. The publication has replied with a few practical questions and a proposed date for the final files. Nothing is fully settled yet. Meera is relieved, but she is also tired of looking at the same photographs.
