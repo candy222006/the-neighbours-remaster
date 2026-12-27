@@ -32,9 +32,10 @@ import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent } from '
 import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
-import { canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
+import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
-import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
+import { getHomeRoom } from './world/home-rooms';
+import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
@@ -2785,11 +2786,19 @@ function renderHomeExploration(): void {
   } else homeStory.hidden = true;
   const navigation = $('#home-room-nav');
   navigation.innerHTML = '';
-  for (const candidate of HOME_ROOMS.filter(item => room.connections.includes(item.id))) {
+  const navigationContext = { kind: 'grandparents' as const, currentRoomId: room.id };
+  for (const option of getRoomNavigationOptions(navigationContext)) {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = candidate.title;
-    button.addEventListener('click', () => animateRoomTransition($('#home-room-layout'), () => openHomeExploration(candidate.id)));
+    button.textContent = option.title;
+    button.addEventListener('click', () => {
+      const movement = resolveRoomNavigation(navigationContext, option.roomId);
+      if (!movement.ok) {
+        toast('You cannot reach that room directly from here.');
+        return;
+      }
+      animateRoomTransition($('#home-room-layout'), () => openHomeExploration(movement.roomId as HomeRoom['id']));
+    });
     navigation.append(button);
   }
 
@@ -2904,16 +2913,17 @@ function renderNeighbourHomeExploration(): void {
   hotspotList.innerHTML = '';
   const navigation = $('#home-room-nav');
   navigation.innerHTML = '';
-  const connectedRoomIds = new Set(room.connections ?? []);
-  for (const candidate of home.rooms.filter(item => connectedRoomIds.has(item.id))) {
-    const canEnter = canEnterNeighbourRoom(candidate, access);
+  const navigationContext = { kind: 'neighbour' as const, homeId: home.id, currentRoomId: room.id, access };
+  for (const option of getRoomNavigationOptions(navigationContext)) {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = candidate.title + (canEnter ? '' : ' · LOCKED');
-    button.disabled = !canEnter;
+    button.textContent = option.title + (option.accessible ? '' : ' · LOCKED');
+    button.disabled = !option.accessible;
+    if (option.lockedReason === 'family-only') button.title = 'This is a private family space.';
+    else if (option.lockedReason === 'invitation-required') button.title = 'You need an invitation to enter this room.';
     button.addEventListener('click', () => {
       if (!activeNeighbourVisit) return;
-      const moved = moveWithinNeighbourHome(activeNeighbourVisit, candidate.id, access);
+      const moved = moveWithinNeighbourHome(activeNeighbourVisit, option.roomId, access);
       if (!moved.ok) {
         toast(moved.reason === 'room-locked' ? 'The household has not invited you into that room yet.' : 'You cannot reach that room directly from here.');
         return;
@@ -2922,7 +2932,7 @@ function renderNeighbourHomeExploration(): void {
       animateRoomTransition($('#home-room-layout'), () => {
         if (activeNeighbourVisit !== visitBeforeTransition) return;
         activeNeighbourVisit = moved.state;
-        selectedHomeHotspot = getNeighbourRoom(home.id, candidate.id)?.hotspots[0]?.id ?? null;
+        selectedHomeHotspot = getNeighbourRoom(home.id, option.roomId)?.hotspots[0]?.id ?? null;
         neighbourHomeActionFeedback = null;
         renderHomeExploration();
       });
