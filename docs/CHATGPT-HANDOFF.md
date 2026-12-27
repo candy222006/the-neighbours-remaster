@@ -1631,6 +1631,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 - **C2-58:** new mainline scene, Saturday 20 June evening at Nayak home. Rohan decides how to approach a future group-game invitation without managing everyone's evening.
 - **C2-26:** now has a light conditional callback to C2-58; it remains self-contained if C2-58 was missed. The later game with Candy is a smaller, unhosted interaction, not a group event.
-- **Chapter Two inventory:** 48 scene sections; 36 screenplay-designated main-story units; approximately 46,241 scene-body words; 12 optional/alternate sections. This is not a verified route count.
-- **Preliminary explicit-choice estimate:** shortest 21,776; average 26,106; longest 38,233 words (about 1h31m / 1h49m / 2h39m at 240 wpm). The approved 5–6-hour target remains unmet.
+- **Chapter Two inventory:** 48 scene sections; 36 screenplay-designated main-story units; approximately 46,299 scene-body words; 12 optional/alternate sections. This is not a verified route count.
+- **Preliminary explicit-choice estimate:** shortest 21,802; average 26,135; longest 38,273 words (about 1h31m / 1h49m / 2h39m at 240 wpm). The approved 5–6-hour target remains unmet.
 - **Next:** continue distinct mainline character progressions and keep recalculating the actual shortest route. Story-only; no feature review or runtime implementation.
+
+
+## Current handoff override — 27 December 2026 (Rohan callback state)
+
+- **C2-58 choice outcomes:** `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time`, `r2-invite-unsent` are mutually exclusive narrative memories.
+- **C2-26:** uses only the matching short callback; it does not imply the next group event already happened. If C2-58 was missed, the later game scene remains self-contained.
+- **Latest Chapter Two inventory:** 48 sections; 36 screenplay-designated main-story units; approximately 46,299 scene-body words; 12 optional/alternate sections. Preliminary explicit-choice estimate: 21,802 / 26,135 / 38,273 words (shortest / average / longest). Not a verified route or playtest; 5–6-hour target remains unmet.
