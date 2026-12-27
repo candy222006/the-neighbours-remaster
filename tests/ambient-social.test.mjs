@@ -80,6 +80,8 @@ test('market and daily locations render ambient exchanges with optional join act
   assert.match(main, /id="market-ambient-social-join"/);
   assert.match(main, /className = 'daily-ambient-social'/);
   assert.match(main, /openPersonalActivity\(joinEvent\)/);
+  assert.match(main, /openPersonalActivity\(marketJoinEvent\)/);
+  assert.match(main, /marketJoinButton\.hidden = !marketJoinEvent \|\| marketAlreadyJoined/);
 });
 
 
