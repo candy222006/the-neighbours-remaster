@@ -807,15 +807,20 @@ The authored campaign ends. The world does not. Free-roam continues with the est
 | Kiran/Sandeep's work-life boundaries | Each resident | Optional adult-life callback | Either became a neighbourhood service provider |
 | Grandparents' independent routines | Ajja and Ajji | Closing and post-campaign free-roam | Their lives stop at the campaign ending |
 | Candy's chosen routine | Candy | First-person campaign memory | A permanent personality or life decision is imposed |
+| Candy's final-week approach | Candy | C7-19 reflection only when established | A binding weekly schedule or productivity goal |
+| Final shared-afternoon observation | Candy and the resident actually present | First-person callback only for what Candy witnessed | A full-cast meeting or shared opinion |
+| Final-afternoon destination | Candy | The immediate C7-18 scene only | A permanent routine or relationship gain |
+| Campaign-close response | Candy | Closing narration and free-roam tone | A career, education, romance, move-out or stay decision |
 
 ### Missed-scene recovery
 
 - No optional character scene is required to understand the final week or closing scene.
 - If a character's earlier project outcome was not established, their C7 scene begins from the current state without claiming success or failure.
 - Lakshmi/Nandini callbacks use only actual family-call and visit memories. No missed call is retroactively completed.
-- The variable final-afternoon cast includes only residents actually available. Do not force all major characters into one scene.
+- The variable final-afternoon cast in C7-17 includes only Ananya, Meera and Devika when introduced and schedule-valid; if none is available, use the Candy-only square observation. Do not force all major characters into one scene.
+- C7-18's afternoon choice is local to that scene. A missed visit or a decision to stay home creates no relationship penalty or permanent schedule.
 - A declined invitation is remembered only by the inviter if the scene occurred; it does not create resentment.
-- The closing scene does not claim Candy chose a routine he did not choose. Its variants should reflect the player's answer without locking free-roam behaviour.
+- C7-19 does not claim Candy chose a routine he did not choose. Its variants reflect the player's answer without locking free-roam behaviour.
 
 ## Draft production notes
 
