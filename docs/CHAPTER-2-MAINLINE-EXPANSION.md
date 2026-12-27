@@ -2465,6 +2465,18 @@ I ask whether that makes the notice harder to write.
 Devika says it makes the notice more honest. It can state the current arrangement and its temporary status without pretending to explain every future change.
 
 Kiran says the technical concern should be reported separately, and the layout discussion should not claim that the concern has been resolved. They leave the two questions distinct.
+
+Kiran says he is not uncomfortable with residents disagreeing with him. What he wants to avoid is a conversation where a practical observation is treated as a technical conclusion.
+
+**KIRAN:** "You can tell me the route feels narrow. I can listen. But I won't say the paving is safe or unsafe without checking it."
+
+Devika says the same principle applies to her work. She can explain what the wording appears to require, but she cannot make the residents agree to it. A clear explanation does not transfer responsibility to the person who wrote it.
+
+I ask whether that means both of them are trying to avoid being responsible.
+
+Kiran says no. They are trying to be responsible for the part they actually know how to do. He can take responsibility for a professional inspection if one is properly arranged. Devika can take responsibility for making the language clear. Neither should quietly take responsibility for the whole square.
+
+The distinction makes the disagreement less personal. They can question the proposal without questioning each other's intentions.
 ---
 
 ## C2-34 — A sketch with two honest limits
@@ -2578,6 +2590,20 @@ She says she is responsible for explaining her recommendation and its limits. Th
 - **What she would change after the trial.** She says she can describe possible revisions, but should not promise one before seeing the result.
 
 Ananya keeps the two sheets together. The residents will see the options as options, not as a test of whether they trust her.
+
+Ananya says she has been thinking about how to explain the trade-off without making one option sound like a compromise and the other like a failure.
+
+**ANANYA:** "If I call one version the practical option, everyone will assume the other one is impractical. That's not what I mean."
+
+She says the shaded seat has a real benefit. The wider route has a real benefit. The residents can decide which matters more to them, but the discussion should not make one preference sound foolish.
+
+I ask whether she would put both benefits on the drawing.
+
+She says she will put the benefits and the limitations beside each option. That way a resident can see what they are choosing rather than guessing what the designer prefers.
+
+She also wants to keep the scale honest. A drawing that exaggerates the walking route or the bench area would make the comparison unfair.
+
+Ananya checks the measurements once more, then puts the ruler away. She is not going to polish the drawing until the residents forget that it is a proposal.
 ---
 
 ## C2-35 — The wording before the trial
@@ -2683,6 +2709,20 @@ I ask whether a person who volunteers once can be asked again.
 Devika says they can be asked, but the previous yes should not be treated as a permanent yes. A new request needs a new answer.
 
 She leaves that distinction in the draft notes. The residents can be generous without making generosity compulsory.
+
+Devika says that people sometimes accept a task because they believe the relationship will become awkward if they refuse. She does not want the residents' arrangement to rely on that kind of pressure.
+
+**DEVIKA:** "A neighbour should be able to say no and still feel welcome the next morning."
+
+She says that is why the current notice should not use language that praises people who volunteer or implies that everyone ought to contribute. Praise can become pressure when it is attached to a public expectation.
+
+I ask whether the residents can still thank someone who helps.
+
+She says of course. Gratitude is not the problem. The problem is when one person's generosity becomes the standard everyone else is measured against.
+
+She writes a short note in the margin: *A voluntary offer can be declined or changed later.* It is not a legal clause. It is a reminder of the kind of arrangement the residents are trying to preserve.
+
+She leaves the note visible for the next discussion.
 ---
 
 ## C2-36 — The day before the trial
@@ -2790,6 +2830,18 @@ The resident says it may take longer than a quick vote, but the trial is only us
 - **The trial's temporary status.** This should remain clear regardless of what else changes.
 
 The resident says the residents can choose which element to test first, but they should not make several unrelated changes and then call the result evidence. The preparation is complete. The square can return to ordinary use until the trial begins.
+
+The resident says the trial should not require people to behave differently just because the residents are watching. If someone normally sits for five minutes, they should be able to sit for five minutes. If someone normally passes through, they should be able to pass through.
+
+**RESIDENT:** "The place should work when we're not standing beside it."
+
+I ask whether the residents need to explain the trial to everyone who uses the square.
+
+They say the notice should make the temporary arrangement understandable, but nobody needs to give a speech. A person who has a question can ask. A person who does not care about the trial can continue with their day.
+
+The resident says this is the last preparation they need: the trial should be visible enough to understand and ordinary enough to use.
+
+They check the path once more, then leave. No one is asked to remain on duty. The square is ready for the next day.
 ---
 
 
