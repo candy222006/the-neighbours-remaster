@@ -57,13 +57,14 @@ export function moveWithinNeighbourHome(
 ): NeighbourHomeResult {
   if (!state) return { ok: false, state: null, reason: 'not-visiting' };
   if (!getNeighbourHome(state.homeId)) return { ok: false, state, reason: 'unknown-home' };
-  const current = getNeighbourRoom(state.homeId, state.roomId);
-  if (!current) return { ok: false, state, reason: 'unknown-room' };
-  const target = getNeighbourRoom(state.homeId, targetRoomId);
-  if (!target) return { ok: false, state, reason: 'unknown-room' };
-  if (!(current.connections ?? []).includes(targetRoomId)) return { ok: false, state, reason: 'not-connected' };
-  if (!canEnterNeighbourRoom(target, access)) return { ok: false, state, reason: 'room-locked' };
-  return { ok: true, state: { ...state, roomId: target.id } };
+  const navigation = resolveRoomNavigation({
+    kind: 'neighbour',
+    homeId: state.homeId,
+    currentRoomId: state.roomId,
+    access
+  }, targetRoomId);
+  if (!navigation.ok) return { ok: false, state, reason: navigation.reason };
+  return { ok: true, state: { ...state, roomId: navigation.roomId } };
 }
 
 export function performNeighbourHomeAction(
