@@ -4022,7 +4022,6 @@ document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) =>
   if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
   $('#' + button.dataset.close).hidden = true;
   if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
-  if (button.dataset.close === 'wardrobe-modal') restoreWardrobeTrigger();
 }));
 document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
   if (event.target !== modal) return;
