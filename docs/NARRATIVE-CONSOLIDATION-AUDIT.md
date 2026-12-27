@@ -756,3 +756,12 @@ P01–P03 are now drafted in docs/CHAPTER-1-SCRIPT.md, with P04 transitioning in
 ## Kiran professional-boundary scene refinement — 28 December 2026
 
 C2-44 now demonstrates Kiran applying his own professional standard in a concrete moment: a client asks for a remote assurance based on a photograph, Kiran catches and deletes his own speculative wording, then sends a bounded reply distinguishing visible evidence from an inspection. This gives the scene an action and a small internal correction rather than relying only on explanation. It preserves the later C2-21 application to the reported paving concern. Removed a duplicated sentence about the first useful question. No new choice, character, client identity, appointment, repair, promise, flag or runtime behavior was introduced. This is screenplay-only; selected-route parser not rerun.
+
+
+## Ananya client-arc continuity decision — 28 December 2026
+
+The handoff question about a possible follow-through after C2-51 was checked against the current Chapter Three master script. The follow-through already exists: C3-03 continues the same client-room brief and introduces the second household user's needs; C3-11 carries Ananya's recommendation into a consequential presentation choice; C3-17 completes the client handoff after actual use and feedback. C2-51 therefore remains the correct seed scene. Do not add another Chapter Two client follow-up: it would duplicate C3-03 or prematurely resolve information that belongs to the next chapter. The continuity path already has a missed-C2-51 recap in C3-03.
+
+## Chapter One choice-count clarification — 28 December 2026
+
+The prologue motivation is **central story choice 1 of the four-choice Chapter One editorial target**, not a fifth choice. The remaining three are Saturday contribution, Saturday support response and Sunday closing reflection. Earlier notes saying the four existing choices remained unchanged were imprecise; they refer to the four-choice target after the prologue was included. The prologue motivation remains a framing lens, not a personality diagnosis or route gate.
