@@ -67,7 +67,7 @@ Ajja asks whether Candy has found a rhythm he likes. He does not mean a strict s
 Ajja accepts the answer without advice. Ajji says a routine should make a day easier, not turn it into a timetable that scolds you.
 
 ## C7-02 — Ananya's next brief
-**Window:** Week One or Two, optional.  
+**Window:** Week One or Two, main story anchor.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.
 
@@ -94,7 +94,7 @@ She also mentions that family plans have become less formal. They decide what th
 Ananya's life continues beyond the conversation.
 
 ## C7-03 — Meera keeps a few photographs
-**Window:** Week Two, optional.  
+**Window:** Week Two, main story anchor.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.
 
@@ -144,7 +144,7 @@ She laughs at herself. She says the point is not to become good quickly; she wan
 The scene does not reveal private professional information.
 
 ## C7-05 — A different project for Isha
-**Window:** Week Three, optional.  
+**Window:** Week Three, main story anchor.  
 **Location:** Shetty home.  
 **Cast:** Isha; Candy.
 
@@ -196,7 +196,7 @@ The scene treats changing interests as normal.
 # ACT II — PEOPLE KEEP MOVING
 
 ## C7-07 — Rohan's evening is already full
-**Window:** Week Three or Four, optional.  
+**Window:** Week Three or Four, main story anchor.  
 **Location:** Nayak home.  
 **Cast:** Rohan; Candy.
 
@@ -214,7 +214,7 @@ He says it casually, without guilt or apology. He expects Candy to have plans to
 Rohan's response is warm in every case. Friendship does not require permanent availability.
 
 ## C7-08 — Tara owns the arrangement
-**Window:** Week Four, optional.  
+**Window:** Week Four, main story anchor.  
 **Location:** Nayak home or an established rehearsal setting.  
 **Cast:** Tara; Candy.
 
@@ -235,7 +235,7 @@ She admits another member has suggested a change that improves one section, even
 The scene remains about creative collaboration and friendship.
 
 ## C7-09 — Deepa keeps her own plants
-**Window:** Week Four or Five, optional.  
+**Window:** Week Four or Five, main story anchor.  
 **Location:** Shetty home.  
 **Cast:** Deepa; Candy.
 
@@ -256,7 +256,7 @@ She says she has learned to offer what she genuinely has spare, not what she thi
 Her interest continues without becoming a public service.
 
 ## C7-10 — Kiran leaves the work at work
-**Window:** Week Five, optional.  
+**Window:** Week Five, main story anchor.  
 **Location:** Tea stall or Shetty home.  
 **Cast:** Kiran; Candy.
 
@@ -295,7 +295,7 @@ He says the same applies to family plans, but he does not turn it into advice fo
 This is a small supporting scene, not a new Sandeep arc.
 
 ## C7-12 — The grandparents' separate afternoons
-**Window:** Week Six, optional.  
+**Window:** Week Six, main story anchor.  
 **Location:** Grandparents' home.  
 **Cast:** Ajja, Ajji; Candy.
 
@@ -523,6 +523,13 @@ The final image remains ordinary: the veranda, the lane, the familiar sounds of 
 - C7-17 has expanded variable-cast resident-to-resident exchanges. It selects only characters whose presence and prior knowledge are established; it does not stage a full-cast roll call. Isha and Tara remain friendship-only.
 - C7-18 now reflects Candy's chosen routine/person/place/open-ended answer without forcing a move, career, education, romance or family decision.
 - These additions are screenplay-only. Exact runtime scene keys, cast selection, schedule/presence gates and outcome flags remain for the later integration pass.
+
+## Main-story accessibility additions
+
+- C7-02 (Ananya), C7-03 (Meera), C7-05 (Isha), C7-07 (Rohan), C7-08 (Tara), C7-09 (Deepa), C7-10 (Kiran) and C7-12 (Ajja/Ajji) are now main-story anchors. These are separate encounters spread across the chapter's weeks, not a single full-cast roll call.
+- Each continuation must be self-contained and conditional on actual prior knowledge. A character may refer to a previous project outcome only when that outcome exists; otherwise use the scene's existing alternate opening.
+- C7-04 (Devika's unspecified personal interest), C7-06 (Kabir's new activity), C7-11 (Sandeep) and C7-13 (family phone call) remain optional. Do not invent Devika's hobby or duplicate the existing family check-in system.
+- The main route now includes a distinct continuation for the core neighbour ensemble while preserving optional discoveries and individual schedules.
 
 ## Outcome and continuity ledger
 
