@@ -324,3 +324,10 @@ Current selected-branch route-text estimates: **39,273 shortest / 39,641 represe
 The corrected full-attendance parser now returns **40,045 / 40,229 / 40,301 words** (about **2 h 47 min / 2 h 48 min / 2 h 48 min**) across the 39 designated mainline units. It assumes all scenes attended, both C2-28 periods visited, one branch at each of seven major choices, one valid callback per state, and full cast availability for C2-01/C2-12. It excludes writer-only flowing variations, first-meeting recovery alternatives, author/continuity notes, optional C2-04/C2-13/C2-41 and integrated legacy material. It is not a mandatory route or measured playtime. This supersedes 38,576 / 38,760 / 38,832.
 
 The remaining 5–6-hour target gap is approximately **31,955–46,099 words**. Recent story expansions are recorded in the Chapter Two script and route matrix; they add household texture and character-specific progression without increasing the seven-choice contract. Continue mainline expansion only where a new decision, relationship shift or consequence exists.
+
+
+## Latest Chapter Two selected-path parser — 28 December 2026
+
+The current parser returns **40,710 / 41,016 / 41,252 words** (shortest / representative / longest), about **2 h 50 min / 2 h 51 min / 2 h 52 min** at 240 wpm. It selects one of 28 non-menu flowing-dialogue variations, one branch at each of seven major choices and one attended callback per state; includes all 39 mainline units and C2-28 afternoon only; excludes first-meeting recovery alternatives, author/continuity notes, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy material. It assumes every designated mainline scene is attended and full cast availability at C2-01/C2-12. This is not measured playtime or a guaranteed normal route.
+
+This supersedes the 40,045 alternative count and the older 39,273/39,641/39,996 baseline. The 5–6-hour normal-playthrough target remains at least 31,290–45,148 words away relative to the full scheduled-mainline path; missed scenes increase the gap.
