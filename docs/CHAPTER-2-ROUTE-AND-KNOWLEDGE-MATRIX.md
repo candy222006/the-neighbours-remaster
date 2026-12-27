@@ -1,0 +1,120 @@
+# Chapter Two — Route and Knowledge Matrix
+
+**Status:** Editorial route specification; screenplay-only additions are not runtime content.  
+**Campaign window:** Monday 15 June–Sunday 28 June 2026.  
+**Purpose:** Separate the intended main story from optional encounters, alternative routes, and facts Candy is not entitled to know.
+
+This document reconciles the current Chapter Two master screenplay with the existing runtime status and scene map. It is not an implementation contract for flags or resolver code. The runtime remains authoritative for what is currently playable.
+
+## 1. Route layers
+
+### Existing runtime anchors
+
+| Scene | Current status | Route treatment |
+|---|---|---|
+| C2-01 — A place people use differently | Implemented shared-space opening | Main story anchor. Only residents already met and actually around may appear. |
+| C2-12 — A week on the ground | Implemented shared-space trial | Main story anchor after the opening route. Preserve all four outcomes; do not imply a trial result if the player missed it. |
+| C2-14 — The square after the conversation | Implemented date-boundary close | Main story close after Sunday 28 June. First-person text and journal transition; no NPC event or extra time advance. |
+
+### Existing optional runtime encounters
+
+C2-02, C2-03, C2-04, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10, C2-11 and C2-13 remain optional runtime content. They may add relationship texture and personal memories, but they do not gate the central Chapter Two close.
+
+- C2-04 is the Ajji plant-sharing conversation. It is optional, despite an earlier screenplay label calling it a main-story anchor. The master scene map now corrects that label.
+- C2-13 is the optional callback window for Meera, Tara, Rohan, Kabir, Deepa and Devika. It is not required exposition.
+- Earlier short versions of C2-02/C2-03/C2-05–C2-11 must not be scheduled as duplicate encounters when their longer screenplay material is later integrated. Preserve their distinct memories only when the player actually saw the optional runtime scene.
+
+### Screenplay-only mainline candidates
+
+C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36–C2-37 and C2-42–C2-56 are the current additional mainline progression draft. These scenes are not runtime-implemented. Their date windows below are intended production anchors, not proof that a player can currently encounter them.
+
+C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It is not an additional mandatory stop.
+
+## 2. Intended main-story sequence
+
+| Date / period | Scene | Location / cast | Route and story purpose |
+|---|---|---|---|
+| Mon 15 Jun, morning | C2-15 | Ajja; home / square observation | Establish that one observation is not the whole story. |
+| Mon 15 Jun, evening | C2-29 | Square edge / Candy | A brief independent observation; do not repeat Ananya's design conversation. |
+| Tue 16 Jun, morning | C2-16 | Old Junction tea stall; Basavaraj | Practical route knowledge shaped by the traveller's needs. |
+| Tue 16 Jun, afternoon | C2-50 | Morning market; Ajji, Ramesh, Leela | Family familiarity and Ajji's independent market routine. |
+| Tue 16 Jun, evening | C2-56 | Ravi Stores; Ravi | Ravi recognises Candy through the grandparents' long-standing connection. |
+| Wed 17 Jun, morning | C2-17 | Green path; Meera | First-meeting recovery or established photography conversation; consent and context. |
+| Wed 17 Jun, afternoon | C2-52 | Corner Café; Nikhil | First unhurried café visit; the café has its own rhythm. |
+| Thu 18 Jun, morning | C2-51 | Morning market; Ananya | Ananya tests samples against a room's actual use. |
+| Thu 18 Jun, afternoon | C2-49 | Isha's design work | Introduce the page/proof before the later notice test. |
+| Thu 18 Jun, evening | C2-43 | Devika's home; Devika | Plain-language agreement limits; no rota or assumed consent. |
+| Fri 19 Jun, morning | C2-19 | Ananya's home; Ananya | Two viable layout options and a clear professional recommendation. |
+| Fri 19 Jun, afternoon | C2-55 | Lake path; Ajja | Candy joins an established walk without creating an obligation. |
+| Fri 19 Jun, evening | C2-48 | Nayak home; Tara | Tara's rehearsal process and a focused feedback request. |
+| Sat 20 Jun, afternoon | C2-01 | Town square; eligible met residents | Existing shared-space opening anchor. |
+| Sun 21 Jun, morning | C2-45 | Nayak home; Kavitha and Sandeep | Family availability and a written note; neither speaks for absent residents. |
+| Sun 21 Jun, afternoon | C2-54 | Kavya's Bakery; Kavya | Small-batch decision based on the bakery's actual afternoon rhythm. |
+| Mon 22 Jun, morning | C2-42 | Shetty home; Deepa | Shade, plants and children's use; no maintenance duty. |
+| Mon 22 Jun, afternoon | C2-25 | Noticeboard; Candy | Written update carries Devika's revised wording and the availability note; absence is not consent. |
+| Mon 22 Jun, evening | C2-44 | Shetty home; Kiran | Distinguish observation, report and professional inspection. |
+| Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Compare design trade-offs without treating either drawing as final. |
+| Tue 23 Jun, afternoon | C2-23 | Rain-affected route; Candy | Weather observation only; no repair diagnosis or emergency. |
+| Tue 23 Jun, evening | C2-53 | Devika's home; Devika | Protect work quality and personal time. |
+| Wed 24 Jun, afternoon | C2-24 | Corner / after-school space | Show shared everyday use without forcing a named resident into the scene. |
+| Wed 24 Jun, evening | C2-20 | Shetty home; Kabir, Kiran | Kabir tests his own model; Kiran asks questions but does not take over. |
+| Thu 25 Jun, afternoon | C2-22 | Noticeboard / Isha's design work | Test newcomer readability; Devika's wording arrives as a written contribution. |
+| Thu 25 Jun, evening | C2-26 | Nayak home; Rohan | Friendship develops through reciprocal unstructured time, not a hosting duty. |
+| Fri 26 Jun, morning | C2-47 | Green path; Meera | Truthful editorial selection; no unconsented passer-by is used. |
+| Fri 26 Jun, afternoon | C2-36 | Shared-space area; Candy | Approach the trial as an ordinary user, not an organiser. |
+| Fri 26 Jun, evening | C2-21 | Shetty home; Kiran | Distinguish an observation from a professional inspection or promise. |
+| Sat 27 Jun, afternoon | C2-12 | Town square; eligible met residents | Existing trial anchor; retain four distinct participation outcomes. |
+| Sat 27 Jun, evening | C2-37 | Nayak home; Tara | A modest post-rehearsal reflection; Tara chooses when to stop revising. |
+| Sun 28 Jun, morning | C2-28 morning segment | Green path; Meera where available | Optional quiet-view route. It may be missed without blocking the afternoon segment. |
+| Sun 28 Jun, morning (alternate) | C2-41 | Shetty home; Deepa and Kabir | Optional household alternative to C2-28 morning; not an extra mandatory stop. |
+| Sun 28 Jun, afternoon | C2-28 afternoon segment | Square; Candy | Independent busy-view observation; can run even if the morning was missed. |
+| Sun 28 Jun, evening | C2-32 | Grandparents' veranda; Ajja and Ajji | Ordinary household close; preserve both grandparents' independent routines. |
+| After Sun 28 Jun | C2-14 | First-person date-boundary transition | Close only with knowledge actually recorded; no invented attendance or resident consensus. |
+
+**C2-04 optional window:** Saturday 20 June evening at the grandparents' home. Keep the plant-sharing scene available as an optional family moment, but do not count it as a mandatory main-story scene.
+
+## 3. Knowledge and authorship invariants
+
+- **Shared-space attendance:** C2-01 and C2-12 include only residents who are actually around and whom Candy has met. A scene outline is not permission to spawn a character.
+- **Participation:** listening, observing, helping briefly and declining to take responsibility remain valid approaches. Candy does not become the organiser or the person who must solve the square.
+- **Meera:** consent belongs to the photographed person and Meera. A private contact sheet, unshared conversation or unconsented portrait cannot become public knowledge or public material.
+- **Devika:** draft wording is not public until she or the residents actually share it. Her professional explanation is not legal authority over the residents.
+- **Kiran:** noticing a possible maintenance issue is not a completed inspection, repair or safety certification.
+- **Deepa and Ajji:** plant suggestions and cuttings do not create a public maintenance rota or permanent responsibility.
+- **Kabir:** the model town remains his project. It is not evidence about the real square and adults do not take over its design.
+- **Isha and Tara:** their work remains theirs; Candy may offer feedback but does not become designer, group leader or romantic partner.
+- **Rohan:** a game-night or equipment conversation does not make him the permanent host or technical support person.
+- **Family:** Lakshmi and Nandini callbacks use only the actual completed call-stage flags. Daily messages are not duplicated by scripted scenes.
+- **Missed encounters:** absence is not rejection. No later line may claim Candy attended, heard or saw an optional scene he missed.
+
+## 4. Resolver and schedule constraints
+
+The current character-event resolver checks existing personal arcs and character-specific Chapter Two events before shared-space, household and callback events. New screenplay scenes must not be integrated by suppressing an unfinished higher-priority arc. The current resolver order in `src/story/arcs/index.ts` is:
+
+1. Ananya's existing arc.
+2. Meera's existing and Chapter Two arcs.
+3. Devika's existing, Chapter Two and exception arcs.
+4. Youth arcs, then Isha, Tara, Kabir and Rohan Chapter Two arcs.
+5. Grandparent arcs and Ajji's Chapter Two arc.
+6. Shared-space arc.
+7. Shetty-household arc.
+8. Chapter Two callback events.
+
+The date/location anchors in Section 2 were checked against the master screenplay's current scene map. They still require a complete resolver-priority pass before runtime implementation. Where a scene shares a window with an existing arc, move it to another valid window or retain it as a written/conditional contribution; do not force two people to appear together.
+
+## 5. Route-length boundary
+
+The current screenplay inventory contains 34 designated main-story units and approximately 45,531 scene-body words. This includes mutually exclusive choice branches and stage directions. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
+
+The approved Chapter Two target is 72,000–86,400 player-facing words on a normal route at the agreed 240-words-per-minute calculation. The current inventory does not meet that target. Do not claim the 5–6-hour target until a route-level dialogue count and timed story-only playthrough verify it.
+
+## 6. Next editorial pass
+
+1. Confirm every scene's intended route status against the actual runtime selector and resolver.
+2. Resolve the C2-04 classification in all script references; it remains optional.
+3. Check that each date/period has only one mandatory location commitment and that travel assumptions do not create impossible same-period visits.
+4. Audit the 34 main-story units for distinct progression and remove repeated explanations before adding new scenes.
+5. Identify which new scenes need first-meeting recovery or a short recap, and which can begin independently.
+6. Calculate the shortest coherent player-facing route after mutually exclusive branches are removed.
+7. Expand only the genuine central route toward 72,000–86,400 words. Do not add errands, shopping, idle time, or optional discoveries to reach the target.
+8. Defer line-level dialogue polish until the complete campaign stories are stitched together.
