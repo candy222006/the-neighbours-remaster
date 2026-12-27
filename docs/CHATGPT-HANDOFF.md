@@ -1421,3 +1421,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Scope:** test-only addition to `tests/chapter-two-callbacks.test.mjs` plus this handoff. No runtime or dialogue changes.
 - **Verification:** exact-head CI run #52082142482 passed; PR merged. No manual playthrough or Android-device test claimed.
 - **Next:** continue remaining Chapter Two route, knowledge and pacing audit.
+
+## Current handoff override — 27 December 2026 (shared-space single-lead schedule coverage)
+
+- **Branch:** `story/shared-space-single-lead-schedule-coverage`, based on main after PR #209 and the handoff refresh.
+- **Audit gap:** shared-space tests checked the three-resident gathering and Devika's single-resident route, but did not verify Ananya-only and Meera-only lead routes against the live schedule, or assert all three residents' presence at both opening and trial windows.
+- **Coverage added:** Ananya, Meera and Devika are each tested as the only met lead at the week-two opening and week-three trial; `peopleAt` must show that chosen lead as `around` at both windows.
+- **Scope:** test-only addition to `tests/chapter-two-shared-space.test.mjs` plus this handoff. No runtime or dialogue changes.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** verify CI and continue the Chapter Two route/knowledge audit.
