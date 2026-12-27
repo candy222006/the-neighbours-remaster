@@ -78,7 +78,7 @@ test('insufficient funds leave both wallet and wardrobe unchanged', () => {
 test('unknown or premium-only outfit IDs cannot be bought at Mitra Garments', () => {
   const cash = economy.createEconomyState(5000);
   const closet = wardrobe.createWardrobeState();
-  for (const id of ['unknown-outfit', 'smart-casual', 'weekend-linen']) {
+  for (const id of ['unknown-outfit', 'smart-casual', 'weekend-linen', 'tailored-linen', 'evening-oxford', 'heritage-weave']) {
     const result = store.purchaseClothingOutfit(cash, closet, id);
     assert.equal(result.ok, false);
     assert.equal(result.reason, 'not-for-sale');
