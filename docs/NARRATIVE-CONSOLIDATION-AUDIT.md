@@ -401,29 +401,29 @@ The first selective integration pass has begun in the master screenplay drafts:
 These edits change screenplay documentation only. They do not add runtime scene keys, flags, schedules, resolver behaviour or save data. The mainline expansion document retains the source wording as an editorial reference and records which parts must not be scheduled twice.
 
 
-## 10. Mandatory-route word-count check — Chapter Two integration and Chapter Three–Seven consolidation
+## 10. Main-story screenplay inventory and route-count status — 27 December 2026
 
-A fresh mechanical count of the current master scripts gives the following mandatory-scene-body estimates. For Chapters Three–Seven, every scene explicitly designated as a main-story anchor or close is counted, including all choice branches and stage directions. Chapter Two now includes its 16 standalone mainline expansion scenes plus the three existing anchors. These branches are mutually exclusive, so the figures overstate what one player reads on a single route. They are not clean dialogue-only counts or verified playtime.
+The following mechanical counts are useful for comparing authored scale. They are **not** a clean player-facing shortest-route count: choice branches and stage directions are included, and the screenplay designation still needs reconciliation against runtime optionality and route recovery.
 
-| Chapter | Current mandatory scene-body estimate | Basis |
+| Chapter | Current screenplay scene-body estimate | Basis |
 |---|---:|---|
 | One | 5,415 shortest declared path; 12,923 longest declared path | Structural graph audit; longest path remains theoretical because positive-flag eligibility is not simulated |
-| Two | 21,100 | 16 consolidated mainline scene units plus C2-01, C2-12 and C2-14; C2-41 is an optional alternate, not an extra mandatory stop |
+| Two | **46,247** | 35 screenplay-designated main-story units, including C2-14 close; excludes 11 optional/alternate sections. This is not a runtime mandatory-route count. |
 | Three | 11,019 | 13 designated anchors/closes, including Ananya's room handoff, Meera's publication proof, Isha's usable design proof and Tara/Rohan's full run |
 | Four | 11,395 | 13 designated anchors/closes, including the family visit, Meera's bounded paid assignment, Deepa/Kavitha's school planning and Nandini's project |
 | Five | 6,439 | 10 designated anchors/closes, including the trial review, Kabir's model, open-afternoon preparation/attendance/pack-down, resident review and chapter close |
 | Six | 5,429 | 10 designated anchors/closes, including Ananya/Devika/Meera continuations, both grandparents' memories, the conditional outing and its follow-up |
 | Seven | 6,626 | 13 designated anchors/closes, including the core neighbour continuations, the schedule-valid shared-square scene, Candy's final afternoon and separate evening close |
 
-Using Chapter One's shortest declared path, the current mandatory scene-body estimate is approximately **67,423 words**. Using its longest declared path, it is approximately **74,931 words**. At 240 words per minute, that is approximately **281–312 minutes** (4 hours 41 minutes to 5 hours 12 minutes). Actual player-facing route text will be lower because the counts include mutually exclusive choices and stage directions.
+**Chapter Two inventory correction:** the previous 21,100-word figure in this audit counted only the earlier 16 expansion units plus C2-01, C2-12 and C2-14. It became stale after the additional C2-42–C2-56 material was integrated into the master screenplay. The current mechanical count is 46,247 words across 35 screenplay-designated main-story units. C2-04 is a known designation conflict: the screenplay labels it a main-story anchor, while the runtime status describes the Ajji veranda scene as optional. The new C2-42–C2-56 scenes are screenplay-only and their route/trigger status is not implemented. Therefore the 35-unit count must not be treated as 35 mandatory runtime scenes.
 
-The aggregate first-draft writing benchmark was met earlier, but the separate eight-hour normal-playthrough target is still not met. Chapter Two's own **5–6-hour player-facing target** is also not met: the integrated Chapter Two scene-body estimate is only about 21,100 words, and even that includes all branch text and stage directions. The 16-scene integration is a structural improvement, not evidence that the duration target has been achieved.
+The previous aggregate estimate of 67,423–74,931 words is **obsolete** because it used the stale Chapter Two count. A replacement aggregate is deliberately withheld until the scene-level route matrix distinguishes mandatory scenes, alternatives, optional scenes, recovery paths and mutually exclusive choices across all seven chapters.
 
-**Next work priority:** Expand Chapter Two's 16 mainline scenes into full-length, distinct player-facing progression. Each scene must change the player's understanding, a resident's independent arc, the practical trial or a relationship through a different event. Do not repeat the same bench discussion, turn Candy into an organiser, or count mutually exclusive branches as if one player reads them all. After meaningful expansion, recalculate the shortest coherent route across all seven chapters.
+Chapter Two's **5–6-hour player-facing target** remains unmet. Its 46,247-word screenplay inventory includes branches and stage directions; the shortest coherent player-facing route is necessarily smaller. The overall eight-hour normal-playthrough target also remains unmet and unverified. The earlier 115,200-word first-draft benchmark is a separate aggregate drafting measure, not proof of route duration.
 
-**Counting boundary:** The Chapter Three–Seven counts are mechanical scene-body counts, including choice text, stage directions and repeated conditional branches within each mandatory scene. Chapter Two's count includes the same material from the 16 consolidated scene units plus the three original anchors. They are useful for comparing authored scale, not a substitute for a route resolver simulation or an actual timed playthrough.
+**Next work priority:** build a route matrix for Chapter Two first. Reconcile screenplay labels with runtime status, mark mutually exclusive morning/afternoon routes, identify mandatory story progression and recovery scenes, and count only the actual shortest coherent player-facing route. Then update the all-chapter route total. Do not promote optional scenes or add filler to chase a timer.
 
-
+**Counting boundary:** mechanical scene-body counts include choice text, stage directions and conditional branches within each designated scene. They are useful for comparing authored scale, not a substitute for route resolver simulation or an actual timed playthrough.
 
 ## 11. Cross-chapter chronology and manuscript-order correction — 27 December 2026
 
@@ -439,11 +439,11 @@ The aggregate first-draft writing benchmark was met earlier, but the separate ei
 | Six | 1 December 2026–31 January 2027 | Chapter Seven begins 1 February |
 | Seven | 1 February–30 April 2027 | Current authored campaign closes 30 April |
 
-Two open-calendar intervals are intentional and are now stated in the chapter manuscripts:
+Two open-calendar intervals are intentional and are stated in the chapter manuscripts:
 - **27 July–2 August 2026**, between Chapters Three and Four.
 - **28–30 September 2026**, between Chapters Four and Five.
 
-These are ordinary free-roam intervals, not missing mandatory scenes. Chapter Five's first main-story anchor is 3 October even though its campaign window begins 1 October; 1–2 October remain ordinary days. Chapter Six's first main-story anchor is 3 December even though its campaign window begins 1 December; 1–2 December remain ordinary days. The chapter-boundary notes do not add authored playtime.
+These are ordinary free-roam intervals, not missing mandatory scenes. Chapter Five's first main-story anchor is 3 October even though its campaign window begins 1 October; 1–2 October remain ordinary days. Chapter Six's first main-story anchor is 3 December even though its campaign window begins 1 December; 1–2 December remain ordinary days. The boundary notes do not add authored playtime.
 
 ### Definite manuscript-order corrections
 
@@ -456,12 +456,16 @@ The following scene sections were reordered to follow their stated calendar wind
 
 ### Pacing intervals to inspect next
 
-The calendar is valid, but some long stretches have few or no designated main-story anchors:
 - Chapter Six: after C6-13 on 30 December, C6-14 is optional on 7 January and the next main-story anchor C6-15 is 29 January.
 - Chapter Seven: after C7-12 on 17 March, the next main-story anchor C7-14 is 19 April. C7-13 is an optional family message with no fixed date.
 
-These are not automatically defects: ordinary days and free-roam remain part of the life-simulation design. The next route pass must decide whether each interval feels like a deliberate breathing space or needs a meaningful main-story beat. Do not fill it with repetitive check-ins or calendar padding.
+These are pacing questions, not automatic defects. The next route pass must decide whether each interval feels like a deliberate breathing space or needs a distinct main-story beat. Do not fill it with repetitive check-ins or calendar padding.
+
+### Additional story consolidation
+
+- **Chapter Four C4-15:** removed duplicated project-explanation and repeated-choice beats. The scene now progresses once from Nandini's edited summary, through Candy's optional reader response, to a separate sibling conversation. Her project remains hers and is not treated as finished or approved.
+- The scene remains a screenplay draft; no runtime, schedule, flag or relationship implementation was changed.
 
 ### Scope and verification
 
-This was a screenplay-order and chapter-boundary documentation pass only. No dialogue was polished; no scene IDs, runtime triggers, schedules, flags, relationship effects, save data, features or gameplay code changed. The mandatory-route estimate in Section 10 remains unchanged: the eight-hour normal-route target and Chapter Two's 5–6-hour player-facing target are still unmet. Exact-head CI must be checked again after the resulting commits.
+This was a screenplay-order, chapter-boundary and structural de-duplication pass only. No scene IDs, runtime triggers, schedules, flags, relationship effects, save data, features or gameplay code changed. Dialogue polish remains deferred. The route-level total must be recalculated after scene accessibility is classified.
