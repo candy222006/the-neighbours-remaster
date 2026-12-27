@@ -1309,131 +1309,40 @@ The note will record the trade-off, not the names of people who held different v
 **Provisional window:** Sunday 28 June, morning.  
 **Location:** Town square and the entrance to the green path.  
 **Cast:** Variable; include only residents who are present and already introduced.  
-**Mainline role:** Check the arrangement when the place is being used by several people, not only when it is quiet.
+**Mainline role:** Observe the arrangement when several people use the square at once, not only when it is quiet.
 
 The square is busier than it was yesterday evening. A person is reading the noticeboard. Someone else is waiting near the tree. Two people approach from opposite directions and slow down as they reach the bench.
 
-The temporary arrangement has not prevented them from passing. It has made one of them step closer to the edge than they expected.
+The temporary arrangement has not stopped them passing. It has made one of them step closer to the edge than they expected.
 
-If Ananya is present, she watches the approach rather than the bench itself. If Meera is present, she describes the sequence in words and does not assume a photograph is needed. If Devika is present, she asks whether the notice makes the temporary route clear to someone arriving for the first time. The scene uses only the available character dialogue; the observation remains complete without any particular resident.
+If Ananya is present, she watches the approach rather than the bench itself. If Meera is present, she describes the sequence in words and does not assume a photograph is needed. If Devika is present, she checks whether the notice is clear from the green-path side. Only available residents speak; the observation remains complete without a particular character.
 
-A person passes through, then turns back to retrieve something they left near the bench. The movement changes the route again.
+A person passes through, then turns back to retrieve something left near the bench. The route changes again.
 
-**RESIDENT:** "It's not that nobody can get through. It's that the space asks people to notice one another sooner."
+**RESIDENT:** It's not that nobody can get through. It's that the space asks people to notice one another sooner.
 
 I ask whether that is a problem.
 
-**RESIDENT:** "Sometimes. Sometimes it is just how a shared place works. The question is whether the layout makes it harder than it needs to be."
+**RESIDENT:** Sometimes. Sometimes it's just how a shared place works. The question is whether the layout makes it harder than it needs to be.
 
 **CHOICE**
 
-- **Say the route should feel comfortable without people having to negotiate every pass.**  
-  The resident agrees that the layout should reduce unnecessary adjustments, while acknowledging that a shared public space can never remove every small negotiation.
-
-- **Say the arrangement works if people remain considerate.**  
-  The resident says consideration matters, but the design should not rely on everyone behaving perfectly. A good layout gives people room to make ordinary mistakes.
-
-- **Ask whether the bench should move farther from the path.**  
-  The resident says that remains an option. It may improve movement but reduce shade or make the seat less inviting. The residents need to decide which trade-off matters most.
-
-- **Say the observation is too brief to settle anything.**  
-  The resident agrees. The scene records a specific moment, not a final verdict.
+- **Say the route should feel comfortable without people negotiating every pass.** The resident agrees that the layout should reduce unnecessary adjustments, while accepting that a shared space can never remove every small negotiation.
+- **Say the arrangement works if people remain considerate.** The resident says consideration matters, but the design should not rely on everyone behaving perfectly. A good layout gives people room to make ordinary mistakes.
+- **Ask whether the bench should move farther from the path.** The resident says that remains an option. It may improve movement but reduce shade or make the seat less inviting.
+- **Say the observation is too brief to settle anything.** The resident agrees. The scene records a specific moment, not a final verdict.
 
 The square returns to its ordinary movement. No one is asked to repeat the test for Candy. The route has been observed at a busier hour, and the result is more complicated than a simple yes or no.
 
+The resident points out that a person may adjust without saying anything. Someone may stop, move aside or choose another path rather than ask a stranger to move. That does not automatically mean the arrangement is uncomfortable, but it is worth noticing where the route repeatedly narrows.
 
-A woman who has been reading the notice steps aside to let someone pass. The second person slows, then moves through the space without touching the bench. It is a small exchange, but it changes the shape of the route for a moment.
+**RESIDENT:** If the only way through is to ask, the layout may be asking too much.
 
-The resident with me asks whether I would describe that as the layout working.
+They are careful not to claim they know what every passer-by felt. They can record where the path narrowed and what movement they observed. They cannot turn a person's silence into a vote.
 
-I say it worked, but it required both people to notice one another.
-
-**RESIDENT:** "That's true of most shared spaces. The question is whether the arrangement makes that easy enough."
-
-They say the residents should not expect a path where nobody ever has to adjust. A person may stop unexpectedly, a child may change direction, or someone may arrive carrying more than they can comfortably manage. But the layout should not make ordinary movement unnecessarily awkward.
-
-I ask whether the bench position is the main issue.
-
-**RESIDENT:** "Maybe. Or maybe the approach is the issue. We should not decide that from one moment."
-
-The resident points out that the same bench can feel different depending on whether someone is sitting at the end, standing beside it or leaving a bag nearby. The trial is useful because it exposes those small changes. It would be less useful if the residents treated every moment as a verdict.
-
-**CHOICE — Which observation matters most?**
-
-- **The person passing without needing to change direction.**  
-  The resident says that is a clear sign of comfort, but it cannot be the only measure.
-- **The person sitting without feeling exposed or in the way.**  
-  The resident agrees that the seat should remain useful, not merely present.
-- **The two people adjusting without feeling inconvenienced.**  
-  The resident says that is a realistic goal. A shared place allows small adjustments without making them feel like a problem.
-- **The person arriving from the green path understanding where to go.**  
-  The resident agrees that the route should be legible from both approaches, not only from the entrance.
-
-The resident says the trial has shown that the question is not whether the square can work perfectly. It is whether the residents can make a modest arrangement that does not ask too much of the people using it.
+The observation ends without a decision. The residents have a clearer question to compare with the quieter-hour visit.
 
 
-The resident says that people often describe a layout as "easy" or "difficult" without explaining what happened. The words are useful as impressions, but the residents need a little more detail before changing anything.
-
-**RESIDENT:** "If someone says it was awkward, ask what they had to do. Did they stop? Turn? Wait? Move closer to the edge?"
-
-I ask whether that risks making ordinary movement sound like an examination.
-
-The resident says it would if someone followed people around asking for explanations. That is not what they are proposing. The residents can notice the space while using it themselves and listen when someone volunteers a concern.
-
-They say the trial should not make people feel watched. No one needs to count how many people sit on the bench or photograph every person who passes.
-
-**CHOICE — How can the residents learn without making the square uncomfortable?**
-
-- **Use their own ordinary visits as observations.** The resident says that is the least intrusive starting point.
-- **Listen when someone offers a concern.** They agree, as long as the person is not pressed for more detail than they want to give.
-- **Ask for a formal response from every household.** They say that would be disproportionate to a temporary layout test.
-- **Use photographs of the empty space only.** They say that may help compare positions, but photographs still need accurate dates and captions.
-
-The resident says a shared place should not feel like a place where everyone is being assessed. The residents can learn from use while leaving people free to use it without explanation.
-
-The resident asks whether I noticed that the busiest moment was not the moment when the square had the most people. It was the moment when two people needed the same narrow part of the route.
-
-**RESIDENT:** "A crowd isn't always the problem. Sometimes it's just two people arriving at once."
-
-They say that is why the residents should not measure success by how many people are present. A layout can work for a large group if everyone has room, and feel awkward with only two people if the approach is narrow.
-
-I ask whether the residents should widen the route even if it makes the bench less comfortable.
-
-The resident says that is a trade-off to discuss. They do not want to pretend the seat is unimportant, but they also do not want someone to have to wait every time another person passes.
-
-**CHOICE — What would make the route feel more comfortable?**
-
-- **A wider approach to the bench.** The resident says this is the clearest physical adjustment.
-- **A different bench angle.** They say that may help without moving it far.
-- **A more visible open route.** They say a visual cue could help, but it should not become a rigid boundary.
-- **A second observation before changing anything.** They agree that one busy moment is not enough to settle the layout.
-
-The resident does not ask Candy to test the route again. The square continues to be used by people who have their own reasons for being there.
-
-The resident asks whether I think a person should have to slow down to let someone pass. I say that happens in many places, but it should not happen because the layout leaves no room.
-
-**RESIDENT:** "Exactly. Courtesy is part of sharing a place. It shouldn't be used to excuse a design that makes every pass awkward."
-
-They say that the residents cannot remove every moment of negotiation. Someone may stop unexpectedly or turn around. But a good layout should leave enough space for people to respond without feeling that they have blocked the whole square.
-
-I ask whether the bench can remain near the shade and still leave room.
-
-The resident says that is the question the next small adjustment should answer. They do not want to move the bench just to make a drawing look better. They want to see whether the actual approach becomes easier.
-
-The observation ends without a vote. The residents have a clearer question to test, not a final verdict.
-
-The resident says that the route should not depend on a person being willing to speak up. Some people will ask someone to move; others will quietly change direction and continue.
-
-**RESIDENT:** "If the only way through is to ask, the layout is asking too much."
-
-They say that is why the residents should watch the physical route, not only listen to verbal feedback. A person may not complain even when the arrangement is awkward.
-
-I ask whether the residents can know what people feel without asking them.
-
-The resident says they cannot know everything. They can notice where people have to change direction, where the route narrows, and whether the bench makes a normal pass difficult. They should not assume that every adjustment means someone was uncomfortable.
-
-The observation is useful because it gives the residents something to compare, not because it reveals what every person thought.
----
 
 ## C2-39 — What needs changing, and what does not
 
