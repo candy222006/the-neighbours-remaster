@@ -340,3 +340,12 @@ This supersedes the earlier 38,576 / 38,760 / 38,832 count. The 5–6-hour targe
 C2-53's four writer-only dialogue variations previously implied different actions (send an acknowledgment, defer without acknowledging, answer partially or say nothing), while its continuity contract required Devika to independently acknowledge the message and review the document the next morning. The variations now converge on that same decision; Candy's conversational response changes tone only. C2-42 was reviewed against its mainline role: Deepa's school-folder observations, her own plant-care limits and her refusal to assume public-space maintenance already provide a distinct personal consequence. No additional expansion is warranted there; adding more would risk repeating the square's shade discussion.
 
 The C2-53 variation block increased by five total manuscript words. Updated selected-branch route estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,562 words**. The 72,000-word minimum remains **32,727 words above** the shortest estimate.
+
+
+## Latest selected-path parser correction — 28 December 2026
+
+The current parser now selects one response from each of 28 non-menu flowing-dialogue variation blocks, one branch at each of seven major choices, and one valid attended callback per conditional block. It includes all 39 designated mainline units, C2-28 afternoon only, and excludes first-meeting recovery alternatives, author/continuity notes, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy material. The result is **40,710 shortest / 41,016 representative / 41,252 longest words** (about **2 h 50 min / 2 h 51 min / 2 h 52 min** at 240 wpm).
+
+This is the full scheduled-mainline selected-path estimate, not a mandatory/typical route or measured playtime. It assumes all 39 scenes are attended and full cast availability at C2-01/C2-12. It supersedes the 40,045 alternative count (which excluded every flowing variation and included optional C2-28 morning) and the older 39,273/39,641/39,996 baseline. The 5–6-hour normal-playthrough target remains unmet by at least **31,290–45,148 words**; missed scenes make the true requirement larger.
+
+C2-53 and C2-42 were reviewed against their existing character arcs. Both already have a distinct decision and consequence; further expansion would pad rather than deepen them. Keep their current versions.
