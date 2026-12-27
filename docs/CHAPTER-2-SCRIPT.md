@@ -2909,13 +2909,13 @@ She puts the sheet into her folder. It is not a public notice and has not been a
 ## C2-50 — The list Ajji already knows
 
 **Provisional window:** Tuesday 16 June, afternoon.  
-**Location:** Morning market.  
-**Cast:** Ajji, Ramesh (produce seller), Leela (greens and spice seller); Candy.  
+**Location:** Morning market stalls, during the afternoon grocery run.  
+**Cast:** Ajji, Ramesh (produce seller), Leela (greens and spice seller, busy packing the last bundles); Candy.  
 **Mainline role:** Give Candy time with Ajji outside the house and show how she navigates a familiar place through relationships and judgement rather than a rigid shopping list. This is shared time, not an errand assignment.
 
 Ajji is already near the gate when I come downstairs. She has a cloth bag folded over one arm and a small purse tucked into the other.
 
-**AJJI:** If you're coming, come now. The good greens won't wait for us.
+**AJJI:** If you're coming, come now. I want to check what is left before Leela packs up.
 
 She says it lightly, as if the market is a place she visits often enough that the timing is part of the morning. I ask whether she has a list.
 
@@ -2925,23 +2925,21 @@ She taps the side of her purse.
 
 On the way, she tells me what she expects to buy, but the order changes as she remembers what is already at home. She is not asking me to carry the bag or keep track of the prices. She wants company, and she seems happy to explain the small decisions as they occur.
 
-The market is busy without feeling crowded. Ramesh is arranging tomatoes in shallow rows at his stall. Leela is rinsing coriander and sorting greens at the next one. A man near the entrance is negotiating over a basket of bananas while a child waits beside him, looking at a packet of biscuits.
+The market is easing towards its quieter afternoon stretch. Ramesh is serving customers and weighing produce at his stall. Leela is packing the last bundles and checking the greens at the next one. A man near the entrance is negotiating over a basket of bananas while a child waits beside him, looking at a packet of biscuits.
 
-Ajji greets Leela by name. They exchange a few words about the weather and a relative who has been away. Leela asks whether Ajji is buying for the whole household today. Ajji says only for the next couple of meals. Leela nods as if she expected that answer.
+Ajji greets Leela by name. They exchange a quick remark about the weather and a relative who has been away. Leela asks whether Ajji is buying for the whole household today. Ajji says only for the next couple of meals. Leela nods and continues packing a bundle for the customer waiting beside her.
 
-Leela looks at me for a moment, then back at Ajji.
+Leela glances at me as she ties the paper around the greens.
 
-**LEELA:** Is this the grandson who used to ask for the smallest bunch and then eat half of it on the way home?
+**LEELA:** Is this your grandson? He's grown.
 
-Ajji says that sounds like me, though she is not sure I ever asked for the smallest bunch. I remember the market more as a collection of colours and voices than as a place where I had a specific job. Leela says that is probably because Ajji did the choosing while I watched everything else.
-
-She does not make a show of remembering me. A customer steps closer, and she turns back to the greens.
+Ajji says yes. Leela smiles, says hello, and turns back to the next customer. She is busy, but the greeting is familiar enough to make it clear that Ajji has been coming here for years.
 
 Ajji checks the greens, turns one bunch over and sets it back.
 
 **AJJI:** These are fresh, but I don't need this much.
 
-The vendor says she can make a smaller bundle. Ajji agrees, then asks whether the leaves will keep until the following day. The vendor says they will if kept wrapped in a damp cloth. Ajji nods and chooses a smaller amount.
+Leela says she can make a smaller bundle. Ajji agrees, then asks whether the leaves will keep until the following day. Leela says they will if kept wrapped in a damp cloth. Ajji nods and chooses a smaller amount.
 
 I ask why she did not simply buy the first bunch.
 
