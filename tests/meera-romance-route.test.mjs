@@ -45,15 +45,13 @@ test('Meera’s adult romance opener requires a completed arc, mutual history an
   const romance = await loadModule('src/story/arcs/meera-romance.ts');
   const world = await loadModule('src/world/daily-loop.ts');
 
-  assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'meera-home', flags, stats, 3), null);
-  assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'meera-home', ['met-meera'], stats, 4), null);
-  assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'meera-home', flags, { ...stats, chemistry: 1 }, 4), null);
-  assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'meera-home', flags, { ...stats, trust: 0 }, 4), null);
-  assert.equal(romance.getMeeraRomanceEvent('TUESDAY', 'EVENING', 'meera-home', flags, stats, 4), null);
-  assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'AFTERNOON', 'meera-home', flags, stats, 4), null);
-  assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'tea', flags, stats, 4), null);
+  assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'meera-home', flags, 3), null);
+  assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'meera-home', ['met-meera'], 4), null);
+  assert.equal(romance.getMeeraRomanceEvent('TUESDAY', 'EVENING', 'meera-home', flags, 4), null);
+  assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'AFTERNOON', 'meera-home', flags, 4), null);
+  assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'tea', flags, 4), null);
 
-  const event = romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'meera-home', flags, stats, 4);
+  const event = romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'meera-home', flags, 4);
   assert.ok(event);
   assert.equal(event.id, 'meera-romance-first-step');
   assert.equal(event.completeFlag, 'meera-romance-first-step-complete');
@@ -67,7 +65,7 @@ test('Meera’s adult romance opener requires a completed arc, mutual history an
 test('Meera’s romantic response is opt-in and the friendship choice does not create romance', async () => {
   const romance = await loadModule('src/story/arcs/meera-romance.ts');
   const progression = await loadModule('src/story/progression.ts');
-  const event = romance.getMeeraRomanceEvent('WEDNESDAY', 'EVENING', 'meera-home', flags, stats, 4);
+  const event = romance.getMeeraRomanceEvent('WEDNESDAY', 'EVENING', 'meera-home', flags, 4);
   assert.ok(event);
 
   const romantic = { relationships: { meera: { ...stats } }, memories: { meera: [] }, flags: [] };
@@ -85,7 +83,7 @@ test('Meera’s romantic response is opt-in and the friendship choice does not c
   assert.equal(friendship.memories.meera.length, 1);
 });
 
-test('the integrated resolver exposes the romance opener only after Meera’s existing arc and invitation', async () => {
+test('the integrated resolver exposes the romance opener after Meera’s invitation without hidden stat gates', async () => {
   const arcs = await loadModuleGraph('src/story/arcs/index.ts');
   const keys = [
     'ananya', 'meera', 'devika', 'isha-shetty', 'kabir-shetty',
@@ -107,34 +105,36 @@ test('the integrated resolver exposes the romance opener only after Meera’s ex
   assert.equal(beforeInvitation, null);
 });
 
-
-test('Meera’s adult intimate scene requires mutual interest, an explicit opt-in and a later visit', async () => {
+test('Meera’s adult intimate scene requires mutual interest and a fresh explicit player choice', async () => {
   const romance = await loadModule('src/story/arcs/meera-romance.ts');
   const progression = await loadModule('src/story/progression.ts');
   const readyFlags = [...flags, 'meera-romance-first-step-complete', 'meera-romance-mutual-interest'];
-  const readyStats = { ...stats, trust: 2, chemistry: 3, affection: 1 };
 
-  assert.equal(romance.getMeeraIntimateEvent('MONDAY', 'EVENING', 'meera-home', readyFlags, readyStats, 4), null);
-  assert.equal(romance.getMeeraIntimateEvent('MONDAY', 'EVENING', 'meera-home', flags, readyStats, 5), null);
-  assert.equal(romance.getMeeraIntimateEvent('MONDAY', 'EVENING', 'meera-home', readyFlags, { ...readyStats, affection: 0 }, 5), null);
+  assert.equal(romance.getMeeraIntimateEvent('MONDAY', 'EVENING', 'meera-home', readyFlags, 4), null);
+  assert.equal(romance.getMeeraIntimateEvent('MONDAY', 'EVENING', 'meera-home', flags, 5), null);
 
-  const event = romance.getMeeraIntimateEvent('MONDAY', 'EVENING', 'meera-home', readyFlags, readyStats, 5);
+  const event = romance.getMeeraIntimateEvent('MONDAY', 'EVENING', 'meera-home', readyFlags, 5);
   assert.ok(event);
   assert.equal(event.id, 'meera-romance-intimate-evening');
   assert.equal(event.completeFlag, 'meera-romance-intimate-evening-complete');
   assert.match(event.choices[0].response, /We take our time undressing each other/);
   assert.match(event.choices[0].response, /both chosen it/);
 
-  const intimate = { relationships: { meera: { ...readyStats } }, memories: { meera: [] }, flags: [] };
+  const intimate = { relationships: { meera: { ...stats } }, memories: { meera: [] }, flags: [] };
   progression.applyChoiceEffects(intimate, event.choices[0].effects);
   assert.ok(intimate.flags.includes('meera-romance-intimacy-consensual'));
-  assert.equal(intimate.relationships.meera.affection, 2);
+  assert.equal(intimate.relationships.meera.affection, 1);
   assert.equal(intimate.memories.meera.length, 1);
 
-  const deferred = { relationships: { meera: { ...readyStats } }, memories: { meera: [] }, flags: [] };
+  const deferred = { relationships: { meera: { ...stats } }, memories: { meera: [] }, flags: [] };
   progression.applyChoiceEffects(deferred, event.choices[1].effects);
   assert.ok(deferred.flags.includes('meera-romance-intimacy-deferred'));
-  assert.equal(deferred.relationships.meera.affection, 2);
+  assert.equal(deferred.relationships.meera.affection, 1);
+
+  assert.equal(
+    romance.getMeeraIntimateEvent('MONDAY', 'EVENING', 'meera-home', [...readyFlags, 'meera-romance-intimate-evening-complete'], 5),
+    null
+  );
 });
 
 test('the integrated resolver prioritises Meera’s intimate follow-up after mutual interest', async () => {
@@ -145,7 +145,7 @@ test('the integrated resolver prioritises Meera’s intimate follow-up after mut
     'sandeep-nayak', 'kavitha-nayak', 'lakshmi', 'raghav',
     'nandini', 'arjun', 'ajja', 'ajji'
   ];
-  const relationships = Object.fromEntries(keys.map(key => [key, { ...stats, trust: 2, chemistry: 3, affection: 1 }]));
+  const relationships = Object.fromEntries(keys.map(key => [key, { ...stats }]));
   const readyFlags = [...flags, 'meera-romance-first-step-complete', 'meera-romance-mutual-interest'];
   const event = arcs.getCharacterArcEvent('MONDAY', 'EVENING', 'meera-home', readyFlags, relationships, 5);
   assert.ok(event);
