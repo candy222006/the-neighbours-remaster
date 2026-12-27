@@ -32,9 +32,10 @@ import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent } from '
 import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
-import { canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
-import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
-import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
+import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
+import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, synchronizeNeighbourHomeVisitDay, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
+import { describeHomeActionOutcome, getHomeRoom, retainHomeInspectionFlags } from './world/home-rooms';
+import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
@@ -78,6 +79,8 @@ type SaveData = {
   memories: MemoryBook;
   socialMemories: SocialMemoryState;
   flags: string[];
+  activeNeighbourVisit?: string | null;
+  neighbourHomeVisitNumbers: NeighbourHomeVisitNumbers;
 };
 
 const SLOT_COUNT = 5;
@@ -126,7 +129,7 @@ const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meer
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
   version: 11, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), wardrobe: createWardrobeState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
-  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), flags: []
+  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), flags: [], neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(null)
 });
 
 const app = document.querySelector<HTMLDivElement>('#app');
@@ -1008,7 +1011,7 @@ function renderCafe(): void {
       state.flags.push('cafe-order-pending:' + orderKey + ':' + product.id);
       state.history.push('The Corner Café — Ordered ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Café order · ' + product.name, 'You ordered ' + product.name + ' for ₹' + product.price + ' and waited while it was prepared.');
-      state.world = advanceWorldTime(state.world);
+      advanceWorldTimeWithinNeighbourHomeVisit();
       save(true);
       renderDailyLife();
       renderCafe();
@@ -1064,7 +1067,7 @@ function chooseCafeSeat(seatId: string): void {
   state.flags.push(flag);
   state.history.push('The Corner Café — ' + seat.name + '.');
   recordJournalEntry('activity', seat.name + ' at The Corner Café', seat.description);
-  state.world = advanceWorldTime(state.world);
+  advanceWorldTimeWithinNeighbourHomeVisit();
   save(true);
   renderDailyLife();
   renderCafe();
@@ -1399,7 +1402,7 @@ function renderBakery(): void {
       state.flags.push('bakery-order-pending:' + orderKey + ':' + product.id);
       state.history.push('Kavya’s Bakery — Ordered ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Bakery order · ' + product.name, 'You paid ₹' + product.price + ' and waited while Kavya prepared your order.');
-      state.world = advanceWorldTime(state.world);
+      advanceWorldTimeWithinNeighbourHomeVisit();
       save(true);
       renderDailyLife();
       renderBakery();
@@ -1627,6 +1630,7 @@ function save(quiet = false): void {
   try {
     state.version = 11;
     state.savedAt = Date.now();
+    state.activeNeighbourVisit = getNeighbourHomeVisitSnapshot(activeNeighbourVisit);
     localStorage.setItem(slotStorageKey(activeSlotId), JSON.stringify(state));
     localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
     $('#active-slot-indicator').textContent = activeSlotId.toUpperCase();
@@ -1672,6 +1676,13 @@ function restoreSave(raw: string): boolean {
       restoredWorld.dayIndex = Math.max(restoredWorld.dayIndex, (restoredWorld.week - 1) * 7);
       restoredWorld.week = Math.floor(restoredWorld.dayIndex / 7) + 1;
     }
+    const rawFlags = Array.isArray(candidate.flags)
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))]
+      : [];
+    const restoredFlags = migrateAnanyaChapterFlags(
+      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, rawFlags.slice(0, 500), restoredWorld.dayIndex)),
+      relationshipFor('ananya')
+    );
     state = {
       version: 11,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -1733,13 +1744,25 @@ function restoreSave(raw: string): boolean {
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
-      flags: migrateAnanyaChapterFlags(
-        Array.isArray(candidate.flags)
-          ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))].slice(0, 500)
-          : [],
-        relationshipFor('ananya')
-      )
+      flags: restoredFlags,
+      neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlags)
     };
+    const savedVisit = state.mode === 'free-roam' && restoredWorld.started
+      ? restoreNeighbourHomeVisitSnapshot(candidate.activeNeighbourVisit, restoredWorld.dayIndex, {
+          invited: state.flags.includes('home-invited:' + String((candidate.activeNeighbourVisit as Record<string, unknown> | null)?.homeId ?? '')),
+          familyAccess: false
+        })
+      : null;
+    const activeHomeLocation = savedVisit
+      ? NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === savedVisit.homeId)?.locationId
+      : null;
+    activeNeighbourVisit = savedVisit && activeHomeLocation === restoredWorld.locationId ? savedVisit : null;
+    if (activeNeighbourVisit) {
+      state.neighbourHomeVisitNumbers[activeNeighbourVisit.homeId] = Math.max(
+        state.neighbourHomeVisitNumbers[activeNeighbourVisit.homeId],
+        activeNeighbourVisit.visitNumber
+      );
+    }
     return true;
   } catch {
     return false;
@@ -2136,6 +2159,10 @@ function loadSlot(id: string): void {
 
 function startNewGameInSlot(id: string): void {
   activeSlotId = id;
+  activeNeighbourVisit = endNeighbourHomeVisit(activeNeighbourVisit);
+  neighbourHomeActionFeedback = null;
+  selectedHomeHotspot = null;
+  $('#home-exploration-modal').hidden = true;
   state = freshState();
   save(true);
   $('#save-slots-modal').hidden = true;
@@ -2277,17 +2304,21 @@ function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtL
     toast('Nobody is free to receive visitors at this time.');
     return;
   }
-  const visitPrefix = 'neighbour-home-visit:' + home.homeId + ':';
-  const previousVisitNumber = state.flags.filter(flag => flag.startsWith(visitPrefix)).length;
+  const visitNumber = getNextNeighbourHomeVisitNumber(state.flags, home.homeId, state.neighbourHomeVisitNumbers[home.homeId]);
+  if (visitNumber === null) {
+    toast('This household’s visit history has reached its safe limit.');
+    return;
+  }
   const invited = state.flags.includes('home-invited:' + home.homeId);
-  const result = beginNeighbourHomeVisit(home.homeId, state.world.dayIndex, { invited, familyAccess: false }, previousVisitNumber);
+  const result = beginNeighbourHomeVisit(home.homeId, state.world.dayIndex, { invited, familyAccess: false }, visitNumber - 1);
   if (!result.ok) {
     toast(result.reason === 'room-locked' ? 'The household is not receiving visitors inside just now.' : 'That home is not available for a visit.');
     return;
   }
   activeNeighbourVisit = result.state;
+  state.neighbourHomeVisitNumbers[home.homeId] = result.state.visitNumber;
   neighbourHomeActionFeedback = null;
-  state.flags.push(visitPrefix + result.state.visitNumber);
+  state.flags.push('neighbour-home-visit:' + home.homeId + ':' + result.state.visitNumber);
   state.world = travelToPlace(state.world, home.locationId);
   if (!state.flags.includes('visited-neighbour-home:' + home.homeId)) {
     state.flags.push('visited-neighbour-home:' + home.homeId);
@@ -2785,11 +2816,19 @@ function renderHomeExploration(): void {
   } else homeStory.hidden = true;
   const navigation = $('#home-room-nav');
   navigation.innerHTML = '';
-  for (const candidate of HOME_ROOMS.filter(item => room.connections.includes(item.id))) {
+  const navigationContext = { kind: 'grandparents' as const, currentRoomId: room.id };
+  for (const option of getRoomNavigationOptions(navigationContext)) {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = candidate.title;
-    button.addEventListener('click', () => animateRoomTransition($('#home-room-layout'), () => openHomeExploration(candidate.id)));
+    button.textContent = option.title;
+    button.addEventListener('click', () => {
+      const moved = resolveRoomNavigation(navigationContext, option.roomId);
+      if (!moved.ok) {
+        toast('You cannot reach that room directly from here.');
+        return;
+      }
+      animateRoomTransition($('#home-room-layout'), () => openHomeExploration(moved.roomId));
+    });
     navigation.append(button);
   }
 
@@ -2904,16 +2943,17 @@ function renderNeighbourHomeExploration(): void {
   hotspotList.innerHTML = '';
   const navigation = $('#home-room-nav');
   navigation.innerHTML = '';
-  const connectedRoomIds = new Set(room.connections ?? []);
-  for (const candidate of home.rooms.filter(item => connectedRoomIds.has(item.id))) {
-    const canEnter = canEnterNeighbourRoom(candidate, access);
+  const navigationContext = { kind: 'neighbour' as const, homeId: home.id, currentRoomId: room.id, access };
+  for (const option of getRoomNavigationOptions(navigationContext)) {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = candidate.title + (canEnter ? '' : ' · LOCKED');
-    button.disabled = !canEnter;
+    button.textContent = option.title + (option.accessible ? '' : ' · LOCKED');
+    button.disabled = !option.accessible;
+    if (option.lockedReason === 'family-only') button.title = 'This is a private family space.';
+    else if (option.lockedReason === 'invitation-required') button.title = 'You need an invitation to enter this room.';
     button.addEventListener('click', () => {
       if (!activeNeighbourVisit) return;
-      const moved = moveWithinNeighbourHome(activeNeighbourVisit, candidate.id, access);
+      const moved = moveWithinNeighbourHome(activeNeighbourVisit, option.roomId, access);
       if (!moved.ok) {
         toast(moved.reason === 'room-locked' ? 'The household has not invited you into that room yet.' : 'You cannot reach that room directly from here.');
         return;
@@ -2922,8 +2962,9 @@ function renderNeighbourHomeExploration(): void {
       animateRoomTransition($('#home-room-layout'), () => {
         if (activeNeighbourVisit !== visitBeforeTransition) return;
         activeNeighbourVisit = moved.state;
-        selectedHomeHotspot = getNeighbourRoom(home.id, candidate.id)?.hotspots[0]?.id ?? null;
+        selectedHomeHotspot = getNeighbourRoom(home.id, option.roomId)?.hotspots[0]?.id ?? null;
         neighbourHomeActionFeedback = null;
+        save(true);
         renderHomeExploration();
       });
     });
@@ -2965,6 +3006,11 @@ function renderNeighbourHomeExploration(): void {
   }
 }
 
+function advanceWorldTimeWithinNeighbourHomeVisit(): void {
+  state.world = advanceWorldTime(state.world);
+  activeNeighbourVisit = synchronizeNeighbourHomeVisitDay(activeNeighbourVisit, state.world.dayIndex);
+}
+
 function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   if (!activeNeighbourVisit) return;
   if (action === 'leave') { leaveNeighbourHomeVisit(); return; }
@@ -2972,19 +3018,26 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   const room = getNeighbourRoom(activeNeighbourVisit.homeId, activeNeighbourVisit.roomId);
   const hotspot = room?.hotspots.find(item => item.id === selectedHomeHotspot);
   if (!home || !room || !hotspot) return;
+  const homeLocation = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id);
+  const residents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : [];
   const actionFlag = ['neighbour-home-action', state.world.dayIndex, home.id, room.id, hotspot.id, action].join(':');
   if (state.flags.includes(actionFlag)) { toast('You have already done that today.'); return; }
-  const result = applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action);
+  const result = applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action, residents.map(resident => resident.id));
   if (!result.ok) {
-    toast(result.reason === 'already-done' ? 'You have already spent time on that here.' : 'That action is not available here.');
+    const message = result.reason === 'already-done'
+      ? 'You have already spent time on that here.'
+      : result.reason === 'resident-unavailable'
+        ? 'Nobody is around to answer or talk just now. You can look around or come back at another time.'
+        : result.reason === 'required-resident-unavailable'
+          ? 'The household member needed for this interaction is not around just now. You can try again when they are home.'
+          : 'That action is not available here.';
+    toast(message);
     return;
   }
   activeNeighbourVisit = result.state;
   state.flags.push(actionFlag);
   if (result.storyFlag && !state.flags.includes(result.storyFlag)) state.flags.push(result.storyFlag);
   if (result.invited && !state.flags.includes('home-invited:' + home.id)) state.flags.push('home-invited:' + home.id);
-  const homeLocation = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id);
-  const residents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : [];
   const residentName = residents[0]?.name ?? 'Someone from the household';
   const authoredResponse = result.responseText?.replace('{resident}', residentName);
   const title = action === 'talk' ? 'A conversation at ' + home.displayName : hotspot.label;
@@ -2994,11 +3047,17 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
       ? residentName + ' answers the door and welcomes you into the shared part of the house.'
       : action === 'look' || action === 'browse'
         ? hotspot.description
-        : 'You spend a little time ' + action + 'ing at ' + home.displayName + '.');
+        : action === 'sit'
+          ? 'You settle in at ' + hotspot.label.toLowerCase() + ' for a while.'
+          : action === 'help'
+            ? 'You lend a hand with ' + hotspot.label.toLowerCase() + '.'
+            : action === 'play'
+              ? 'You spend a little time playing at ' + hotspot.label.toLowerCase() + '.'
+              : 'You spend a little time at ' + hotspot.label.toLowerCase() + '.');
   neighbourHomeActionFeedback = { homeId: home.id, roomId: room.id, hotspotId: hotspot.id, text: body };
   recordJournalEntry(action === 'talk' || action === 'knock' ? 'people' : 'activity', title, body, actionFlag);
-  if (['talk', 'sit', 'help', 'play'].includes(action)) {
-    state.world = advanceWorldTime(state.world);
+  if (neighbourHomeActionConsumesTime(action)) {
+    advanceWorldTimeWithinNeighbourHomeVisit();
     renderDailyLife();
   }
   save(true);
@@ -3116,14 +3175,10 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
     return;
   }
   state.flags.push(actionFlag);
-  const response = actionId === 'rest'
-    ? 'You lie down for a while and let the house carry on around you.'
-    : actionId === 'listen'
-      ? 'The radio settles on a familiar station. A song plays between two short pieces of local news.'
-      : 'You sit for a few minutes and watch the day move past the veranda.';
+  const response = describeHomeActionOutcome(actionId, hotspot);
   state.history.push(day + ' · ' + period + ' — ' + response);
   recordJournalEntry('activity', hotspot.name, response);
-  state.world = advanceWorldTime(state.world);
+  advanceWorldTimeWithinNeighbourHomeVisit();
   save(true);
   renderDailyLife();
   renderHomeExploration();
@@ -3223,7 +3278,7 @@ function renderComputerProjects(container: HTMLElement): void {
       state.flags.push(task.completionFlag);
       state.history.push('Computer — ' + task.title + '.');
       recordJournalEntry('personal', task.title, task.description);
-      state.world = advanceWorldTime(state.world);
+      advanceWorldTimeWithinNeighbourHomeVisit();
       save(true);
       renderComputerApp();
     });
@@ -3314,7 +3369,7 @@ function renderComputerArticle(container: HTMLElement, article: typeof COMPUTER_
     state.flags.push(readFlag);
     state.history.push('Computer browser — Read “' + article.title + '”.');
     recordJournalEntry('personal', article.title, article.body);
-    state.world = advanceWorldTime(state.world);
+    advanceWorldTimeWithinNeighbourHomeVisit();
     save(true);
     renderComputerApp();
   });
@@ -3399,7 +3454,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
         state.history.push(choice.response);
         applyPersonalActivityCompletionFlags(state.flags, event, choice);
         recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
-        if (state.mode === 'free-roam' && advanceTime) state.world = advanceWorldTime(state.world);
+        if (state.mode === 'free-roam' && advanceTime) advanceWorldTimeWithinNeighbourHomeVisit();
         $('#personal-activity-modal').hidden = true;
         save(true);
         if (state.mode === 'free-roam') renderDailyLife();
@@ -3445,7 +3500,7 @@ function openCharacterArc(event: CharacterArcEvent): void {
           const outcomeMemory = 'Ananya Chapter One outcome: ' + (event.ending ?? 'cordial') + '. Key choices are preserved in the chapter flags.';
           if (!state.memories.ananya.includes(outcomeMemory)) state.memories.ananya.push(outcomeMemory);
         }
-        if (state.mode === 'free-roam') state.world = advanceWorldTime(state.world);
+        if (state.mode === 'free-roam') advanceWorldTimeWithinNeighbourHomeVisit();
         $('#character-arc-modal').hidden = true;
         save(true);
         if (state.mode === 'free-roam') renderDailyLife();
@@ -3476,7 +3531,7 @@ function spendTimeWithPerson(person: VisiblePerson): void {
     ?? 'You exchange a few friendly words before getting on with the day.';
   state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + exchange);
   recordJournalEntry('people', 'A little time with ' + person.name, exchange);
-  state.world = advanceWorldTime(state.world);
+  advanceWorldTimeWithinNeighbourHomeVisit();
   save(true);
   renderDailyLife();
 }
@@ -3685,10 +3740,20 @@ function render(): void {
   updatePhoneBadge();
 }
 function begin(resume: boolean): void {
-  if (!resume) state = freshState();
+  if (!resume) {
+    state = freshState();
+    activeNeighbourVisit = null;
+  }
+  neighbourHomeActionFeedback = null;
+  selectedHomeHotspot = null;
+  $('#home-exploration-modal').hidden = true;
   $('#title-screen').hidden = true;
   if (state.mode === 'free-roam') {
     showDailyLife();
+    if (activeNeighbourVisit) {
+      renderHomeExploration();
+      $('#home-exploration-modal').hidden = false;
+    }
     return;
   }
   $('#daily-life-screen').hidden = true;
@@ -3760,7 +3825,7 @@ $('#explore-button').addEventListener('click', () => { clearAutoSkipTimer(); sho
 $('#daily-wait-button').addEventListener('click', () => {
   const oldDay = currentWorldDay(state.world);
   const oldPeriod = currentWorldPeriod(state.world);
-  state.world = advanceWorldTime(state.world);
+  advanceWorldTimeWithinNeighbourHomeVisit();
   state.history.push('Waited through ' + oldPeriod.toLowerCase() + ' on ' + oldDay.toLowerCase() + '.');
   recordJournalEntry('activity', 'A quiet stretch of time', 'Candy waited through ' + oldPeriod.toLowerCase() + ' on ' + oldDay.toLowerCase() + '.');
   save(true);
@@ -3939,7 +4004,7 @@ function spendTimeWithTeaRegular(person: VisiblePerson): void {
     ?? 'You exchange a few friendly words before the next customer steps up to the counter.';
   state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + exchange);
   recordJournalEntry('people', 'A little time with ' + person.name, exchange);
-  state.world = advanceWorldTime(state.world);
+  advanceWorldTimeWithinNeighbourHomeVisit();
   save(true);
   renderDailyLife();
   renderTeaStallRegulars();
