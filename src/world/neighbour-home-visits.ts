@@ -195,3 +195,10 @@ export function getNextNeighbourHomeVisitNumber(
   const savedHighWater = Number.isSafeInteger(previousNumber) && previousNumber >= 0 ? previousNumber : 0;
   return Math.max(savedHighWater, getHighestNeighbourHomeVisitNumber(flags, homeId)) + 1;
 }
+
+
+/** Keep valid invitation flags even when the general save flag list reaches its cap. */
+export function retainNeighbourHomeInvitationFlags(flags: string[], retainedFlags: string[]): string[] {
+  const validInvitations = new Set(NEIGHBOUR_HOMES.map(home => 'home-invited:' + home.id));
+  return [...new Set([...retainedFlags, ...flags.filter(flag => validInvitations.has(flag))])];
+}
