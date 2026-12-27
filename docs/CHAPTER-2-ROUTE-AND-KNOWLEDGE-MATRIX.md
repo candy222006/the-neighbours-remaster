@@ -117,7 +117,7 @@ The approved Chapter Two target is 72,000–86,400 player-facing words on a norm
 1. Confirm every scene's intended route status against the actual runtime selector and resolver.
 2. Resolve the C2-04 classification in all script references; it remains optional.
 3. Check that each date/period has only one mandatory location commitment and that travel assumptions do not create impossible same-period visits.
-4. Audit the 34 main-story units for distinct progression and remove repeated explanations before adding new scenes.
+4. Audit the 38 screenplay-designated main-story units for distinct progression and remove repeated explanations before adding new scenes.
 5. Identify which new scenes need first-meeting recovery or a short recap, and which can begin independently.
 6. Calculate the shortest coherent player-facing route after mutually exclusive branches are removed.
 7. Expand only the genuine central route toward 72,000–86,400 words. Do not add errands, shopping, idle time, or optional discoveries to reach the target.
