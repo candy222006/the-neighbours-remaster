@@ -1,3 +1,17 @@
+## Current handoff override — 27 December 2026 (Chapter Two structural consolidation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `910fbbfed9d3b250af480db13afd5e890768742a`.
+- **Narrative work:** structurally consolidated Chapter Two mainline candidates C2-15–C2-39 in `docs/CHAPTER-2-MAINLINE-EXPANSION.md`. The pass removes repeated explanatory loops and gives each scene one clear dramatic task. It preserves the schedule-dependent cast fallbacks and avoids treating Candy as organiser, designer, lawyer, caretaker or technical inspector.
+- **Distinct progression retained:** Ajja/Candy's bounded observation; local route knowledge; Meera's photo/consent boundary; Devika's wording and responsibility boundary; Ananya's entrance, shade and layout comparisons; Deepa/Kabir's child-use perspective; Kiran's technical-report boundary; Isha's notice design; Kavitha/Sandeep's realistic availability; Rohan's unstructured friendship; Tara's rehearsal decision; trial preparation, first result, busy-hour observation and one limited revision.
+- **C2-40:** no longer a separate mandatory scene. It is an integration note; only route-accurate closing material may be folded into the existing C2-14 date-boundary transition.
+- **Current draft size:** 25 standalone scene sections contain approximately **15,763 words** by mechanical count; including the C2-40 integration note gives approximately 16,267. These are all-branch screenplay words, not player-facing route words. The approved Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing words at 240 wpm; the current material is far below that target.
+- **Editorial conclusion:** earlier aggregate counts were inflated by repeated explanatory blocks. Removing padding is necessary, but it exposes a substantial content gap. Continue by adding distinct character developments and meaningful scene interaction, not by restoring repetitive paragraphs. A shortest coherent route count has not yet been completed.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** continue reviewing the Chapter Two material for repeated dramatic work, then deepen the strongest scenes with concrete interactions and consequences. Integrate selected material into the master screenplay only after the route is coherent. Dialogue polish remains deferred until the chapter stories are stitched together.
+
+---
+
 ## Current handoff override — 27 December 2026 (Chapter Two scene consolidation)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
