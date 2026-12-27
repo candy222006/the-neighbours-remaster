@@ -1,21 +1,16 @@
-## Current handoff override — 27 December 2026 (first-draft writing benchmark reached)
+## Current handoff override — 27 December 2026 (recounted first-draft progress)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
-- **Campaign material:** seven chapter screenplay documents plus **forty companion/expansion files** across Chapters Two–Seven.
-- **Companion total:** **289 additional scenes / 96,321 raw words across 40 files**.
-- **Working first-draft count:** approximately **142,143 raw document words** and **115,255 story-body words**. The 115,200-word benchmark is reached by 55 words on the current working measure. The filter excludes headings, metadata, integration notes, outcome ledgers and structural sections, but still includes stage directions; it is not a clean player-facing dialogue count or proof of normal-route playtime.
-- **Latest additions:**
-  - `docs/CHAPTER-6-SEVENTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,406 raw / 1,127 working story-body words, extending the grandparents' year-end outing and distinct resident routines.
-  - `docs/CHAPTER-4-NINTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,542 raw / 1,221 working story-body words, expanding Nandini's established course-project thread during the family visit.
-  - `docs/CHAPTER-2-NINTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,509 raw / 1,127 working story-body words, adding resident-to-resident interactions.
-  - `docs/CHAPTER-7-EIGHTH-PASS-STORY-DRAFT.md` — 6 optional scenes / 1,890 raw / 1,544 working story-body words, adding ordinary resident-to-resident continuation near the campaign close.
-  - `docs/CHAPTER-5-EIGHTH-PASS-STORY-DRAFT.md` — 5 optional scenes / 1,484 raw / 1,184 working story-body words, developing Kabir's model-town contribution at the open afternoon.
-  - `docs/CHAPTER-3-EIGHTH-PASS-STORY-DRAFT.md` — 1 optional scene / 407 raw / 245 working story-body words, with a 107-word continuation, extending Meera's caption process.
-- **Latest story-content commit:** `b1812f76c2a36a6b3a7672a0215479371a5489cd`. The latest exact-head workflow must be checked before claiming verification.
-- **Next phase:** begin the consolidated continuity, route-accessibility, missed-scene recovery, knowledge-boundary and pacing audit. Do not claim normal-route playtime until route content is measured and playtested.
-- **Scope:** documentation-only. No runtime scenes, flags, schedules, save data, features, assets or locked canon changed. No playthrough, Android validation or playtime result is claimed.
+- **Campaign material:** seven chapter screenplay documents plus **forty-one companion/expansion files** across Chapters Two–Seven.
+- **Companion total:** **294 additional scenes / 96,834 raw words across 41 files**.
+- **Recounted working first-draft total:** approximately **141,256 raw document words** and **105,996 story-body words**, leaving approximately **9,204 words** to the 115,200 benchmark. This consistent measure counts the seven chapter scripts plus all 41 companion files; it excludes headings, metadata and the integration-notes sections, while retaining stage directions and choice text. It is not a clean player-facing dialogue count or proof of normal-route playtime.
+- **Preflight inventory corrections:** duplicate companion IDs were found and corrected before runtime integration: Chapter Four sixth-pass scenes are now `C4-U01`–`C4-U08` (rather than colliding with the second-pass `C4-SX` IDs), and Chapter Six sixth-pass scenes are now `C6-U01`–`C6-U06` (rather than colliding with third-pass `C6-T` IDs). These are documentation-only renames; no runtime IDs were changed.
+- **Next:** continue meaningful first-draft writing until the consistent story-body measure reaches 115,200. The full consolidated route/continuity/pacing audit remains deferred until then. A preliminary title/ID inventory has identified repeated beats that must be consolidated later; do not integrate every companion scene just to preserve the word count.
+- **Scope:** documentation-only. No runtime scenes, flags, schedules, save data, features or assets changed. No playthrough, Android validation or playtime result is claimed.
 
 ## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
+
+
 
 
 
