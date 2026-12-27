@@ -231,7 +231,13 @@ const ACTIVITY_REWARDS: Record<string, ActivityReward[]> = {
   'visit-pharmacy': [{ skill: 'first-aid', xp: 1 }],
   'visit-clothing-store': [{ skill: 'financial-literacy', xp: 1 }],
   'ananya-garden': [{ skill: 'gardening', xp: 5 }, { skill: 'empathy', xp: 2 }],
-  'ananya-lane-cleanup': [{ skill: 'household', xp: 5 }, { skill: 'fitness', xp: 4 }, { skill: 'listening', xp: 2 }]
+  'ananya-lane-cleanup': [{ skill: 'household', xp: 5 }, { skill: 'fitness', xp: 4 }, { skill: 'listening', xp: 2 }],
+  'home-rest': [{ skill: 'self-care', xp: 6, needs: { energy: 22, sleep: 18, stress: -12 } }],
+  'home-listen': [{ skill: 'self-care', xp: 2, needs: { fun: 12, stress: -6 } }],
+  'home-sit': [{ skill: 'self-care', xp: 2, needs: { stress: -8, energy: 3 } }],
+  'sort-project-files': [{ skill: 'organisation', xp: 8 }, { skill: 'time-management', xp: 4 }, { skill: 'technology', xp: 2 }],
+  'neighbourhood-map-notes': [{ skill: 'writing', xp: 8 }, { skill: 'observation', xp: 4 }, { skill: 'organisation', xp: 2 }],
+  'photography-reference': [{ skill: 'photography', xp: 10 }, { skill: 'observation', xp: 4 }] 
 };
 
 export function completeCharacterActivity(
