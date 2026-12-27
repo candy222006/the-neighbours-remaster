@@ -2937,7 +2937,7 @@ She shows me two sample cards. One is warmer and more familiar. The other is coo
 
 She says she could choose the sample that photographs better, but the room is not being designed for a photograph. She wants to understand what the client means by "quiet". It could mean fewer colours, less glare, a place where a person can read without being interrupted, or simply a room where the furniture does not feel as if it is waiting to be moved.
 
-She has asked the client to show her the room at the time it feels most crowded. That will tell her more than a list of preferred colours.
+She has asked the client to show her the room at the time it feels most crowded. That will tell her more than a list of preferred colours. She wants to watch how people move through it before suggesting a new layout, and she has not promised that a different table or a new finish will solve the problem. The sample cards are only one part of a brief that still needs to become specific.
 
 A vendor calls to ask whether she wants another bag. Ananya folds the samples back into the envelope and buys a small amount of vegetables for home. She thanks him and steps aside so another customer can reach the stall.
 
