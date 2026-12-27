@@ -1,7 +1,7 @@
 # Prologue and Opening Audit — THE NEIGHBOURS
 
 **Date:** 27 December 2026  
-**Status:** Structural review complete; a new prologue and arrival design has been drafted into `docs/CHAPTER-1-SCRIPT.md`. Dialogue polish deliberately deferred.  
+**Status:** Structural review complete; screenplay draft P01–P04 and revised M01–M05 added to `docs/CHAPTER-1-SCRIPT.md` on 28 December 2026. Runtime unchanged. Dialogue polish deliberately deferred.  
 **Source reviewed:** `src/story/chapter-1.ts`, `docs/CHAPTER-1-SCRIPT.md`, `docs/GAME-DESIGN.md`, `docs/WORLD-BIBLE.md`, `docs/CHARACTER-BIBLE.md`, and `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`.  
 **Runtime changes:** None.
 
@@ -98,3 +98,12 @@ The immediate result of this audit is a clear opening problem and a canon-safe s
 ## Drafting progress — 27 December 2026
 
 A structural prologue sequence (P01–P04) is now included in the Chapter One screenplay before Monday's existing arrival material. It establishes the agreed longer stay, Candy's willing choice, family support, and a motivation choice that can be paid off later without locking his personality. The arrival redesign notes now give Ajji and Ajja distinct dramatic jobs and identify low-information choices to replace during the later dialogue pass. This remains screenplay planning only; the runtime opening is unchanged.
+
+
+## Screenplay draft completed — 28 December 2026
+
+The Chapter One master screenplay now contains a drafted P01–P04 prologue before the road arrival. It establishes that the grandparents invited Candy to stay for several weeks, that he accepted willingly, and that his immediate family supports the arrangement. P02 gives one motivation lens—unhurried time with grandparents, curiosity about the present-day neighbourhood, or a different everyday rhythm. This is not a fifth central story choice, route gate or personality diagnosis; it is a small memory callback only.
+
+The Monday M01–M05 screenplay has also been revised. The arrival now carries the extended-stay context; Ajja and Ajji greet Candy with specific family familiarity; the guest room is prepared for a longer stay; the veranda exchange introduces one changed detail about the neighbourhood; and dinner mentions Saturday's resident activity without asking Candy to commit. The former low-information arrival/greeting/coffee/town-question menus have been removed from the screenplay. The four central Chapter One choices remain unchanged.
+
+**Boundary:** screenplay only. The executable runtime still starts at `arrival`; no runtime scene key, flag, save state, schedule or test was changed. The proposed `stay_motivation` is a screenplay memory placeholder, not an implemented runtime flag. Dialogue polish and Kannada proofreading remain deferred until campaign stitching is complete.
