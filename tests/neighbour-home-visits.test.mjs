@@ -554,3 +554,26 @@ test('a saved visit cannot restore a family-only room for an invited guest', () 
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: true, familyAccess: false }), null, 'an invitation must not grant family-only access after reload');
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, familyAccess).roomId, 'ananya-study');
 });
+
+
+test('each neighbour household keeps its own authored room and activity signature', () => {
+  const signatures = {
+    'ananya-home': { rooms: ['ananya-study', 'family-room', 'garden'], hotspots: ['family-noticeboard', 'tulsi-plant'] },
+    'meera-home': { rooms: ['workroom', 'balcony'], hotspots: ['photo-wall', 'editing-desk', 'print-rack'] },
+    'devika-home': { rooms: ['study', 'balcony-garden'], hotspots: ['library-shelves', 'reading-chair', 'tea-tray'] },
+    'shetty-home': { rooms: ['family-room', 'back-garden'], hotspots: ['isha-design-board', 'game-shelf', 'kabir-builds'] },
+    'nayak-home': { rooms: ['study', 'back-garden'], hotspots: ['music-shelf', 'board-games', 'bird-feeder'] }
+  };
+  const roomSignatures = new Set();
+  for (const [homeId, signature] of Object.entries(signatures)) {
+    const home = neighbours.getNeighbourHome(homeId);
+    assert.ok(home, homeId + ' must exist');
+    assert.ok(home.architecturalNote.length > 40, homeId + ' must retain its authored architectural identity');
+    const roomIds = home.rooms.map(room => room.id);
+    const hotspotIds = home.rooms.flatMap(room => room.hotspots.map(hotspot => hotspot.id));
+    for (const roomId of signature.rooms) assert.ok(roomIds.includes(roomId), homeId + ' must retain signature room ' + roomId);
+    for (const hotspotId of signature.hotspots) assert.ok(hotspotIds.includes(hotspotId), homeId + ' must retain signature hotspot ' + hotspotId);
+    roomSignatures.add(roomIds.join('|'));
+  }
+  assert.equal(roomSignatures.size, Object.keys(signatures).length, 'each household must retain a distinct room layout');
+});
