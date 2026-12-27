@@ -431,3 +431,10 @@ All listed workflow runs below were fetched by exact commit SHA and their indivi
 - Computer #243 personal files: `1550d889152946e63395db02fc6de26c08eac921`, Verify #52112251524.
 - Computer #244 workspace hub: `b623203800bbe7c8b66e1631fe5c871fe5233662`, Verify #52117890014.
 These results are branch-head automated checks only. They do not prove that features have been integrated together, manually played, or tested on Android. Branch divergence and shared-shell overlap documented above remain the gating reconciliation work. No merge performed.
+
+
+### Public destination chain CI trigger audit — 27 Dec 2026
+- Rechecked exact heads and job steps for #261 (`df5ead4854be4adebee7190e6abde1487b635c23`, Verify #52128924457) and #262 (`b72c0e4c1d929168554543b65741ae03bf850b55`, Verify #52130449338). Both build jobs completed successfully through story/relationship validation and type-check/production build.
+- Current exact heads for #263–#265 are #263 `bd829de5713712f4c55ad6a16fbe31d80f5e4c1c`, #264 `3f2727cee38f1aa39823d669ccfc8f233b296800`, #265 `6ac9cff88b9d9c19622431d2b75aead3bbcf24f6`. No workflow runs exist for these heads under the `pull_request` event.
+- Inspected `.github/workflows/verify.yml`: Verify is configured only for pushes to `main` and pull requests whose base is `main`. Since #263–#265 intentionally target the #261 foundation branch, GitHub does not trigger this workflow for them. Do not misreport missing runs as failures or as successful verification. Avoid retargeting those dependent PRs to `main` merely to force CI because that would duplicate the foundation diff in separate review requests. The correct verification point is a controlled combined main-based integration branch after Avi approves the integration sequence.
+- No merge performed; #261–#265 remain open.
