@@ -84,6 +84,15 @@ test('shared memory is available only to all current participants and only in la
   assert.equal(memory.getLatestSharedSocialMemory(state, 'youth-friends', record().participantIds, 40, 'EVENING'), null);
 });
 
+test('the whole-window resolver materialises off-screen conversations without a player location', async () => {
+  const social = await loadModuleGraph('src/world/ambient-social.ts');
+  const flags = ['met-tara', 'met-isha', 'met-rohan', 'chapter-two-complete'];
+  const events = social.resolveAmbientSocialConversationsForWindow('WEDNESDAY', 'EVENING', flags, 23);
+  assert.deepEqual(events.map(event => event.groupId), ['grandparents', 'youth-friends']);
+  assert.equal(events.some(event => event.locationId === 'cafe' && event.participantIds.includes('candy')), false);
+  assert.equal(events.some(event => event.locationId === 'home' && event.participantIds.includes('ajja') && event.participantIds.includes('ajji')), true);
+});
+
 test('the youth group recalls a previous shared topic only when every participant knows it', async () => {
   const social = await loadModuleGraph('src/world/ambient-social.ts');
   const flags = ['met-tara', 'met-isha', 'met-rohan', 'chapter-two-complete'];
@@ -116,7 +125,7 @@ test('the save layer records each eligible group event once per world window and
   assert.match(main, /neighbours-remaster-slot-v10-/);
   assert.match(main, /PREVIOUS_SLOT_KEY_PREFIXES = \['neighbours-remaster-slot-v9-', 'neighbours-remaster-slot-v8-'\]/);
   assert.match(main, /socialMemories: normalizeSocialMemoryState\(candidate\.socialMemories\)/);
-  assert.match(main, /for \(const locationId of AMBIENT_SOCIAL_LOCATIONS\)/);
+  assert.match(main, /resolveAmbientSocialConversationsForWindow\(day, period, state\.flags, state\.world\.dayIndex, state\.socialMemories\)/);
   assert.match(main, /rememberSocialConversation\(state\.socialMemories/);
   assert.match(main, /recordAmbientSocialMemoriesForCurrentWindow\(\)/);
   assert.match(main, /visibility: 'participants'/);
