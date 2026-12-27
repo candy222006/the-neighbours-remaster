@@ -124,3 +124,23 @@ test('resuming a save closes stale home UI and reopens it only for a restored ac
   assert.ok(activeVisit > hideModal && reopenModal > activeVisit, 'only a restored active visit may reopen the home exploration modal');
   assert.match(begin.slice(activeVisit, reopenModal), /renderHomeExploration\(\)/);
 });
+
+
+test('household interaction journal entries use stable action keys and deduplicate on reload', async () => {
+  const visits = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
+  const journalStart = main.indexOf('function recordJournalEntry(');
+  const journalEnd = main.indexOf('\nfunction renderJournal()', journalStart);
+  const journal = main.slice(journalStart, journalEnd);
+  assert.match(journal, /if \(sourceId && state\.journal\.some\(entry => entry\.id === sourceId\)\) return/);
+  assert.match(journal, /id: sourceId \?\? Date\.now\(\)/);
+
+  const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
+  const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
+  const action = main.slice(actionStart, actionEnd);
+  assert.match(action, /\['neighbour-home-action', state\.world\.dayIndex, home\.id, room\.id, hotspot\.id, action\]\.join\(': '\)/.source);
+  const failure = action.indexOf('if (!result.ok)');
+  const journalCall = action.indexOf('recordJournalEntry(action ===');
+  assert.ok(failure >= 0 && journalCall > failure && action.slice(failure, journalCall).includes('return;'), 'rejected actions must return before journal insertion');
+  assert.match(action.slice(journalCall), /recordJournalEntry\(action === 'talk' \|\| action === 'knock' \? 'people' : 'activity',[\s\S]{0,260}actionFlag\)/);
+  assert.match(visits, /export function performNeighbourHomeAction/);
+});
