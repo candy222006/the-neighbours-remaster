@@ -40,6 +40,9 @@ test('the ambient market exchange requires both residents to be around at the sa
   assert.equal(morning.visibility, 'public');
   assert.match(morning.text, /Ramesh:/);
   assert.match(morning.text, /Leela:/);
+  assert.ok(morning.joinEvent);
+  assert.equal(morning.joinEvent.choices.length, 3);
+  assert.equal(morning.joinEvent.category, 'personal');
 
   assert.equal(social.resolveAmbientSocialConversation('MONDAY', 'AFTERNOON', 'market', [], 0), null);
   assert.equal(social.resolveAmbientSocialConversation('MONDAY', 'MORNING', 'tea', [], 0), null);
