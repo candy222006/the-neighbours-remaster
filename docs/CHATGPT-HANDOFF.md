@@ -1483,3 +1483,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Verification:** regression coverage added for the three-person ensemble, both stages, a two-person combination and a single-resident fallback. Exact-head CI has not yet run. No manual playthrough or device test claimed.
 - **Scope:** story/dialogue and tests/documentation only; no gameplay schedule, relationship effects, flags, save schema or UI changes.
 - **Next:** review route-level Chapter Two content depth and expand another central character sequence without making optional scenes mandatory.
+
+## Current handoff override — 27 December 2026 (Chapter Two scene-map/runtime reconciliation)
+
+- **Branch:** `docs/chapter-two-scene-map-runtime-reconciliation`, based on main `4c295bfac0dbd3894a3d0c49ce7c5ebd6f8ba90d`.
+- **Audit finding:** the playable-order scene map retained several original intended windows that no longer matched the implemented availability: C2-03 Kiran, C2-05 Meera, C2-06 Devika, C2-07 Kabir and C2-08 Rohan. C2-02's morning recovery window was also underspecified.
+- **Change:** corrected the scene-map table to the current runtime windows. In particular, C2-07 is week three onward (not week two's first-meeting slot), and Rohan's scene is Monday/Thursday evening (not Tuesday/Thursday/Saturday).
+- **Scope:** documentation-only correction to `docs/CHAPTER-2-SCRIPT.md`; no runtime story, dialogue, flags, schedules, relationship effects or save data changed.
+- **Verification:** source windows were checked against the current arc selectors and the runtime implementation-status section. No new automated test or manual playthrough claimed.
+- **Next:** continue the route/priority audit for optional Chapter Two scenes and verify that the script's intended order remains achievable when the player follows different household and personal-arc paths.
+- **Priority nuance:** Kiran's selector accepts Monday/Wednesday/Friday evenings, but Wednesday's Shetty-home slot can be consumed by Kabir's higher-priority household arc. The map now marks Monday/Friday as the reliable windows and Wednesday as conditional on that scene being complete.

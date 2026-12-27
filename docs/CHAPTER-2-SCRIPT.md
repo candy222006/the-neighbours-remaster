@@ -82,13 +82,13 @@ The dates below are intended anchors. During implementation, availability window
 | ID | Intended window | Place / present character | Purpose | Required outcome |
 |---|---|---|---|---|
 | C2-01 | Week 2, Saturday afternoon | Town square; Ananya, Meera, Devika | Open the shared-space thread | Participation style |
-| C2-02 | Week 2, early week; morning | Shetty home; Deepa | Planting, shade and family use | Practical need remembered |
-| C2-03 | Week 2, weekday evening | Shetty home; Kiran | Repair versus ongoing maintenance | Safe repair boundary |
+| C2-02 | Week 2 onward, any morning | Shetty home; Deepa | Planting, shade and family use | Practical need remembered |
+| C2-03 | Week 2 onward, Monday / Friday evening; Wednesday only after Kabir's higher-priority household scene is complete | Shetty home; Kiran | Repair versus ongoing maintenance | Safe repair boundary |
 | C2-04 | Week 2, Tuesday / Wednesday / Friday evening | Grandparents' home; Ajji | A small plant exchange, not a new job | Optional plant-sharing detail |
-| C2-05 | Week 2, flexible evening | Meera's home; Meera | Photographing use without turning people into props | Consent / observation choice |
-| C2-06 | Week 2, Tuesday evening | Devika's home; Devika | Plain-language responsibilities and limits | Agreement approach |
-| C2-07 | Week 2, Saturday afternoon after his first meeting | Shetty home; Kabir | His model town changes because he noticed a real place | Child-led callback |
-| C2-08 | Week 3, Tuesday / Thursday / Saturday evening | Nayak home; Rohan | A second game-night plan and making room for different people | Friendship memory |
+| C2-05 | Week 2 onward, Monday / Wednesday / Friday evening | Meera's home; Meera | Photographing use without turning people into props | Consent / observation choice |
+| C2-06 | Week 2 onward, Tuesday / Thursday evening | Devika's home; Devika | Plain-language responsibilities and limits | Agreement approach |
+| C2-07 | Week 3 onward, Saturday afternoon, after his first meeting | Shetty home; Kabir | His model town changes because he noticed a real place | Child-led callback |
+| C2-08 | Week 3 onward, Monday / Thursday evening | Nayak home; Rohan | A second game-night plan and making room for different people | Friendship memory |
 | C2-09 | Week 3, Monday / Wednesday / Thursday afternoon | Nayak home; Tara | Rehearsal communication and collaboration | Friendship memory |
 | C2-10 | Week 3, Tuesday / Thursday afternoon or Saturday morning, after her existing arc | Shetty home; Isha | Testing her design at real size | Design reasoning memory |
 | C2-11 | Week 3, Thursday evening | Devika's home; Devika | A resident challenges the draft arrangement | Disagreement remembered without hostility |
