@@ -1,4 +1,4 @@
-export type OutfitId = 'everyday-cotton' | 'weekend-linen' | 'smart-casual';
+export type OutfitId = 'everyday-cotton' | 'weekend-linen' | 'smart-casual' | 'monsoon-casual';
 
 export type WardrobeOutfit = {
   id: OutfitId;
@@ -42,6 +42,14 @@ export const WARDROBE_OUTFITS: readonly WardrobeOutfit[] = [
     pieces: ['Pale blue button-down shirt', 'Dark tailored trousers', 'Clean low-top shoes'],
     palette: 'Pale blue · dark slate',
     mood: 'Neat and understated'
+  },
+  {
+    id: 'monsoon-casual',
+    name: 'Monsoon casual',
+    description: 'A relaxed, practical set for a breezy coastal afternoon when the sky cannot quite make up its mind.',
+    pieces: ['Deep teal cotton overshirt', 'Soft grey crew-neck T-shirt', 'Dark olive trousers', 'Easy everyday sneakers'],
+    palette: 'Deep teal · grey · olive',
+    mood: 'Easygoing and practical'
   }
 ];
 
@@ -50,7 +58,7 @@ const DEFAULT_OUTFIT: OutfitId = 'everyday-cotton';
 
 export function createWardrobeState(): WardrobeState {
   return {
-    ownedOutfitIds: [DEFAULT_OUTFIT, 'weekend-linen', 'smart-casual'],
+    ownedOutfitIds: [DEFAULT_OUTFIT],
     equippedOutfitId: DEFAULT_OUTFIT
   };
 }
