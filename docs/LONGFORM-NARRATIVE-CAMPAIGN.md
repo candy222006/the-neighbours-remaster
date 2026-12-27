@@ -189,6 +189,18 @@ The chapter closes with a small shared moment at the residential corner or anoth
 
 The emotional payoff is recognition: the neighbourhood now has a few details that Candy understands because he has paid attention.
 
+## 5. Extended screenplay material — first-draft expansion
+
+The following companion screenplay files add substantial scene material to the corresponding chapter drafts. They are draft content to integrate during the later consolidated pass, not implemented runtime scenes:
+
+- `docs/CHAPTER-3-EXTENDED-SCENES.md` — ten additional scenes deepening Meera's photo-essay thread and the Ananya, Devika, Isha, Tara, Rohan and Ajja ensemble.
+- `docs/CHAPTER-4-EXTENDED-SCENES.md` — eight additional scenes expanding Lakshmi and Nandini's visit, household autonomy, and the independent work/life threads.
+- `docs/CHAPTER-5-EXTENDED-SCENES.md` — eight additional scenes deepening the shared-space aftermath while preserving Chapter Two outcome variants.
+- `docs/CHAPTER-6-EXTENDED-SCENES.md` — ten additional scenes about memory, varied calendars, rest and the grandparents' flexible tradition.
+- `docs/CHAPTER-7-EXTENDED-SCENES.md` — sixteen additional scenes giving the long campaign ending more accumulated character change and Candy-focused closure.
+
+These are not locked canon, not implemented, and their schedule windows remain provisional. They should be integrated with the master chapter scripts after the full first-draft writing target is reached.
+
 ## 5. Chapters Three to Seven — campaign direction
 
 These are story engines and character trajectories, not finished scripts. They should be refined only after Chapter Two's systems and pacing are playable.
