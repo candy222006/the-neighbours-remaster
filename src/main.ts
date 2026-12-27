@@ -39,7 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
-import { createPocketPairsState, flipPocketPairsCard, resolvePocketPairsMismatch, type PocketPairsState } from './world/pocket-pairs';
+import { createReversiState, getReversiLegalMoves, playReversiMove, chooseReversiMove, countReversiDiscs, type ReversiState } from './world/reversi';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -208,11 +208,12 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
   { homeId: 'nayak-home', locationId: 'nayak-home', residentIds: ['sandeep-nayak', 'kavitha-nayak', 'rohan-nayak', 'tara-nayak'] }
 ];
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' | 'games' = 'messages';
-let pocketPairsState: PocketPairsState = createPocketPairsState(1);
-let pocketPairsMismatchTimer: number | null = null;
-let pocketPairsCompletionRecorded = false;
+let reversiState: ReversiState = createReversiState();
+let reversiUndo: ReversiState[] = [];
+let reversiDifficulty: 2 | 3 | 4 = 3;
+let reversiCompletionRecorded = false;
 let selectedPhoneCalendarDay = '';
-let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
+let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' | 'arcade' = 'desktop';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -953,81 +954,106 @@ function renderPhoneGames(): void {
   const container = $('#phone-games-content');
   container.innerHTML = '';
   const intro = document.createElement('section');
-  intro.className = 'pocket-game-intro';
-  const kicker = document.createElement('span');
-  kicker.textContent = 'OFFLINE MINI-GAME · 6 PAIRS';
-  const title = document.createElement('h3');
-  title.textContent = 'Pocket Pairs';
-  const description = document.createElement('p');
-  description.textContent = 'Find the matching pairs of little things from around town. Take your time — this game does not use an in-game period.';
-  const stats = document.createElement('div');
-  stats.className = 'pocket-game-stats';
-  const moves = document.createElement('strong');
-  moves.textContent = 'MOVES · ' + pocketPairsState.moves;
-  const matches = document.createElement('strong');
-  matches.textContent = 'PAIRS · ' + pocketPairsState.cards.filter(card => card.matched).length + ' / 6';
-  stats.append(moves, matches);
-  intro.append(kicker, title, description, stats);
+  intro.className = 'reversi-intro';
+  intro.innerHTML = '<span>OFFLINE STRATEGY · PLAYER VS COMPUTER</span><h3>Reversi</h3><p>Claim the board by trapping your opponent’s discs between your own. Corners are powerful, but every move changes the shape of the game.</p>';
   container.append(intro);
+  renderReversiBoard(container, false);
+}
 
+function renderReversiBoard(container: HTMLElement, desktop: boolean): void {
+  const counts = countReversiDiscs(reversiState.board);
+  const legal = reversiState.turn === 1 && !reversiState.finished ? getReversiLegalMoves(reversiState.board, 1) : [];
+  const header = document.createElement('div');
+  header.className = 'reversi-scoreline';
+  header.innerHTML = '<div><span>YOU</span><strong>' + counts.player + '</strong></div><div class="reversi-score-divider">VS</div><div><span>COMPUTER</span><strong>' + counts.computer + '</strong></div>';
+  container.append(header);
+  const status = document.createElement('p');
+  status.className = 'reversi-status';
+  status.setAttribute('aria-live', 'polite');
+  status.textContent = reversiState.finished
+    ? counts.player === counts.computer ? 'A perfectly even match.' : counts.player > counts.computer ? 'You win. Nicely played!' : 'The computer wins this round.'
+    : reversiState.turn === 1 ? 'Your turn — choose a glowing square.' : 'The computer is thinking…';
+  if (reversiState.passed && !reversiState.finished) status.textContent = 'No legal move for the previous player — play continues.';
+  container.append(status);
   const board = document.createElement('div');
-  board.className = 'pocket-pairs-board';
-  board.setAttribute('role', 'group');
-  board.setAttribute('aria-label', 'Pocket Pairs memory game');
-  for (const card of pocketPairsState.cards) {
+  board.className = 'reversi-board' + (desktop ? ' is-desktop' : '');
+  board.setAttribute('role', 'grid');
+  board.setAttribute('aria-label', 'Reversi board');
+  for (let row = 0; row < 8; row++) for (let col = 0; col < 8; col++) {
     const button = document.createElement('button');
     button.type = 'button';
-    button.className = 'pocket-pairs-card' + (card.matched ? ' is-matched' : card.revealed ? ' is-revealed' : '');
-    button.textContent = card.matched || card.revealed ? card.symbol : '?';
-    button.setAttribute('aria-label', card.matched ? 'Matched ' + card.symbol : card.revealed ? 'Revealed ' + card.symbol : 'Hidden card');
-    button.disabled = card.matched || card.revealed || pocketPairsState.locked || pocketPairsState.completed;
+    button.className = 'reversi-cell';
+    button.setAttribute('role', 'gridcell');
+    button.setAttribute('aria-label', 'Row ' + (row + 1) + ', column ' + (col + 1) + (reversiState.board[row][col] ? reversiState.board[row][col] === 1 ? ', your disc' : ', computer disc' : ''));
+    const disc = reversiState.board[row][col];
+    if (disc) {
+      const piece = document.createElement('span');
+      piece.className = 'reversi-disc ' + (disc === 1 ? 'is-player' : 'is-computer') + (reversiState.lastMove?.row === row && reversiState.lastMove?.col === col ? ' is-last' : '');
+      button.append(piece);
+    } else if (legal.some(move => move.row === row && move.col === col)) {
+      button.classList.add('is-legal');
+      const dot = document.createElement('span');
+      dot.className = 'reversi-legal-dot';
+      button.append(dot);
+    }
+    button.disabled = reversiState.finished || reversiState.turn !== 1 || (disc === 0 && !legal.some(move => move.row === row && move.col === col));
     button.addEventListener('click', () => {
-      pocketPairsState = flipPocketPairsCard(pocketPairsState, card.id);
-      renderPhoneGames();
-      if (pocketPairsState.locked) {
-        if (pocketPairsMismatchTimer !== null) window.clearTimeout(pocketPairsMismatchTimer);
-        pocketPairsMismatchTimer = window.setTimeout(() => {
-          pocketPairsState = resolvePocketPairsMismatch(pocketPairsState);
-          pocketPairsMismatchTimer = null;
-          renderPhoneGames();
-        }, 700);
+      if (button.disabled) return;
+      reversiUndo.push(reversiState);
+      reversiState = playReversiMove(reversiState, { row, col });
+      if (!reversiState.finished && reversiState.turn === 2) {
+        const aiMove = chooseReversiMove(reversiState.board, reversiDifficulty);
+        if (aiMove) reversiState = playReversiMove(reversiState, aiMove);
       }
-      if (pocketPairsState.completed && !pocketPairsCompletionRecorded) {
-        pocketPairsCompletionRecorded = true;
-        const summary = 'Completed Pocket Pairs in ' + pocketPairsState.moves + ' moves.';
-        state.history.push('Pocket Pairs — ' + summary);
-        recordJournalEntry('personal', 'Pocket Pairs', summary);
+      if (reversiState.finished && !reversiCompletionRecorded) {
+        reversiCompletionRecorded = true;
+        const final = countReversiDiscs(reversiState.board);
+        const summary = 'Finished a Reversi match: ' + final.player + '–' + final.computer + (final.player > final.computer ? ', a win.' : final.player < final.computer ? ', a loss.' : ', a draw.');
+        state.history.push('Computer game — ' + summary);
+        recordJournalEntry('personal', 'Reversi', summary);
         save(true);
-        toast(summary);
       }
+      renderActiveReversi();
     });
     board.append(button);
   }
   container.append(board);
-
-  const footer = document.createElement('div');
-  footer.className = 'pocket-game-footer';
-  const status = document.createElement('p');
-  status.setAttribute('aria-live', 'polite');
-  status.textContent = pocketPairsState.completed
-    ? 'All six pairs found. Lovely work!'
-    : pocketPairsState.locked
-      ? 'Not a match — have another look.'
-      : 'Turn over two cards to find a pair.';
+  const controls = document.createElement('div');
+  controls.className = 'reversi-controls';
+  const difficulty = document.createElement('label');
+  difficulty.textContent = 'COMPUTER LEVEL';
+  const select = document.createElement('select');
+  select.innerHTML = '<option value="2">Casual</option><option value="3">Club</option><option value="4">Expert</option>';
+  select.value = String(reversiDifficulty);
+  select.disabled = reversiUndo.length > 0;
+  select.addEventListener('change', () => { reversiDifficulty = Number(select.value) as 2 | 3 | 4; });
+  difficulty.append(select);
+  const undo = document.createElement('button');
+  undo.type = 'button';
+  undo.textContent = 'UNDO TURN';
+  undo.disabled = !reversiUndo.length;
+  undo.addEventListener('click', () => {
+    reversiState = reversiUndo.pop() ?? createReversiState();
+    reversiCompletionRecorded = false;
+    renderActiveReversi();
+  });
   const restart = document.createElement('button');
   restart.type = 'button';
-  restart.textContent = pocketPairsState.completed ? 'PLAY AGAIN' : 'SHUFFLE & RESTART';
+  restart.textContent = 'NEW MATCH';
   restart.addEventListener('click', () => {
-    if (pocketPairsMismatchTimer !== null) window.clearTimeout(pocketPairsMismatchTimer);
-    pocketPairsMismatchTimer = null;
-    pocketPairsState = createPocketPairsState(Date.now());
-    pocketPairsCompletionRecorded = false;
-    renderPhoneGames();
+    reversiState = createReversiState();
+    reversiUndo = [];
+    reversiCompletionRecorded = false;
+    renderActiveReversi();
   });
-  footer.append(status, restart);
-  container.append(footer);
+  controls.append(difficulty, undo, restart);
+  container.append(controls);
 }
 
+function renderActiveReversi(): void {
+  if (activePhoneTab === 'games' && !$('#phone-modal').hidden) renderPhoneGames();
+  else if (activeComputerApp === 'arcade' && !$('#computer-modal').hidden) renderComputerApp();
+}
 function renderPhoneContacts(): void {
   const contacts = $('#phone-contact-list');
   contacts.innerHTML = '';
@@ -3261,15 +3287,11 @@ function renderComputerDesktop(): void {
   const gameDetail = document.createElement('small');
   gameDetail.textContent = 'Take a break';
   games.append(gameIcon, gameTitle, gameDetail);
-  games.addEventListener('click', () => {
-    $('#computer-modal').hidden = true;
-    const event = getPersonalActivityEvent('gaming-time');
-    if (event) openPersonalActivity(event);
-  });
+  games.addEventListener('click', () => openComputerApp('arcade'));
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes'): void {
+function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes' | 'arcade'): void {
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -3286,6 +3308,16 @@ function renderComputerApp(): void {
   else if (activeComputerApp === 'browser') renderComputerBrowser(content);
   else if (activeComputerApp === 'files') renderComputerFiles(content);
   else if (activeComputerApp === 'notes') renderComputerNotes(content);
+  else if (activeComputerApp === 'arcade') renderComputerArcade(content);
+}
+
+function renderComputerArcade(container: HTMLElement): void {
+  const heading = document.createElement('h3');
+  heading.textContent = 'The Neighbourhood Arcade';
+  const intro = document.createElement('p');
+  intro.textContent = 'A quiet corner for a proper strategy match. Reversi runs entirely on this computer; choose your level and take your time.';
+  container.append(heading, intro);
+  renderReversiBoard(container, true);
 }
 
 function renderComputerProjects(container: HTMLElement): void {
