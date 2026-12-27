@@ -196,7 +196,7 @@ The first selective integration pass has begun in the master screenplay drafts:
 These edits change screenplay documentation only. They do not add runtime scene keys, flags, schedules, resolver behaviour or save data. The mainline expansion document retains the source wording as an editorial reference and records which parts must not be scheduled twice.
 
 
-## 10. Mandatory-route word-count check — expanded mainline pass
+## 10. Mandatory-route word-count check — expanded ensemble pass
 
 A stateful scene-body count of the current master scripts gives the following estimates. The figures include stage directions and all choice branches inside a mandatory scene, so they overstate what one player can read on a single route. They are not clean dialogue-only counts or verified playtime.
 
@@ -204,13 +204,13 @@ A stateful scene-body count of the current master scripts gives the following es
 |---|---:|---|
 | One | 5,415 shortest declared path; 12,923 longest declared path | Structural graph audit; longest path remains theoretical because positive-flag eligibility is not simulated |
 | Two | 1,446 | C2-01, C2-12 and C2-14; the other character arcs/callbacks remain optional |
-| Three | 6,397 | Thirteen main-story anchors, including expanded Ananya, Isha, Meera and Tara/Rohan progressions |
-| Four | 5,605 | Thirteen main-story anchors, including Lakshmi, Nandini, Meera and Deepa/Kavitha progressions |
-| Five | 2,815 | Eight main-story anchors, including the open-afternoon responsibility discussion and aftermath |
-| Six | 3,110 | Eight main-story anchors, including both grandparents' perspectives and the outing aftermath |
-| Seven | 2,390 | Four main-story anchors, with expanded variable-cast ensemble and Candy's close |
+| Three | 6,397 | 13 main-story anchors; Ananya, Isha, Meera and Tara/Rohan progressions |
+| Four | 5,605 | 13 main-story anchors; family visit, Meera's paid assignment, Deepa/Kavitha's school planning and Nandini's project |
+| Five | 3,710 | 8 main-story anchors; open-afternoon planning, event, responsibility discussion and attended/missed aftermath |
+| Six | 4,403 | 11 main-story anchors; seasonal routines, both grandparents' perspectives, outing and aftermath, plus Ananya/Devika/Meera continuations |
+| Seven | 5,495 | 12 main-story anchors; core neighbour continuations, variable-cast ensemble and Candy's close |
 
-The current mandatory scene-body estimate across Chapters One–Seven is approximately **27,178 words** using Chapter One's shortest declared path, or **34,686 words** using its longest declared path. At 240 words per minute, that is approximately **113–145 minutes** (1 hour 53 minutes to 2 hours 25 minutes). Actual player-facing route text will be lower because the counts include mutually exclusive choices and stage directions.
+The current mandatory scene-body estimate across Chapters One–Seven is approximately **32,471 words** using Chapter One's shortest declared path, or **39,979 words** using its longest declared path. At 240 words per minute, that is approximately **135–167 minutes** (2 hours 15 minutes to 2 hours 47 minutes). Actual player-facing route text will be lower because the counts include mutually exclusive choices and stage directions.
 
-The mainline has grown substantially, but it remains well short of the intended eight-hour normal-playthrough story. The aggregate first-draft benchmark is already met; the separate route-length target is not. The next work must keep adding meaningful central progression and interwoven character arcs. Do not close the gap by relabelling every optional scene, padding with repetitive conversations, or counting free-roam, errands and everyday activities.
+The mainline has grown, but it remains well short of the intended eight-hour normal-playthrough story. The aggregate first-draft benchmark was already met in an earlier recount; the separate route-length target is not. The next work must keep adding meaningful central progression and interwoven character arcs. Do not close the gap by relabelling every optional scene, padding with repetitive conversations, or counting free-roam, errands and everyday activities.
 
