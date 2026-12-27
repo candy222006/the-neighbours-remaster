@@ -2418,7 +2418,8 @@ function renderTownMap(): void {
   const canVisitMarket = state.flags.includes('visited-market');
   const canVisitCafe = state.flags.includes('visited-cafe');
   const canVisitClothingStore = state.flags.includes('visited-clothing-store');
-  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !(selected.id === 'clothing-store' && canVisitClothingStore) && !selectedHome;
+  const canVisitBarberShop = state.flags.includes('visited-barber-shop');
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !(selected.id === 'clothing-store' && canVisitClothingStore) && !(selected.id === 'barber-shop' && canVisitBarberShop) && !selectedHome;
   if (selectedHome) {
     const available = canVisitNeighbourHome(selectedHome);
     visitButton.disabled = !available;
@@ -2441,6 +2442,9 @@ function renderTownMap(): void {
   } else if (selected.id === 'clothing-store') {
     visitButton.disabled = !canVisitClothingStore || closedNow;
     visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER MITRA GARMENTS  →';
+  } else if (selected.id === 'barber-shop') {
+    visitButton.disabled = !canVisitBarberShop || closedNow;
+    visitButton.textContent = closedNow ? 'BARBER SHOP CLOSED · COME BACK LATER' : 'ENTER THE CORNER BARBER  →';
   } else {
     visitButton.disabled = !canVisitStore || closedNow;
     visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : canVisitStore ? 'ENTER RAVI STORES  →' : 'VISIT AFTER YOUR FIRST INTRODUCTION';
