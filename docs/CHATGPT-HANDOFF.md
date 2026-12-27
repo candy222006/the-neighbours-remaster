@@ -1375,3 +1375,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **CI finding:** PR #200's first integrated Kabir priority fixture omitted `kabir-arc-1-complete`, so the resolver correctly offered the earlier Kabir stage rather than the Saturday-evening show-and-tell. The fixture now represents the actual progression state: first and second Kabir stages complete, third stage pending. This tests the intended priority rather than bypassing it.
 - **Scope:** test fixture and handoff only; no runtime or dialogue changes.
 - **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+
+
+## Current handoff override — 27 December 2026 (C2-13 callback choice-knowledge coverage)
+
+- **PR:** #203, branch `story/chapter-two-callback-choice-knowledge-tests-mainline`, based on current main after PR #201 merged.
+- **Audit finding:** the C2-13 callback resolver already adapts follow-up text to the player's recorded approach, but direct regression coverage did not explicitly protect all Tara, Rohan and Deepa variants.
+- **Tests added:** `tests/chapter-two-callback-outcomes.test.mjs` checks the default and each recorded-choice branch for those three callbacks, and asserts unselected approaches are not presented as facts.
+- **Scope:** tests only; no runtime code, dialogue or save data changed.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
