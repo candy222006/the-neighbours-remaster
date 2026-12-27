@@ -1,5 +1,18 @@
 # Campaign Mainline Expansion Draft — Four Central Payoffs
 
+## Integration status — Chapter Two
+
+The following five provisional candidates are **not integrated** into the Chapter Two master screenplay. The master script and schedule/knowledge matrix remain the source of truth; do not stack these drafts on top of existing scenes merely to increase word count.
+
+- **C2-M01 — The residents decide what stays:** hold, not a standalone encounter. Its five-person cast (Ananya, Meera, Devika, Deepa and Kiran) has no confirmed shared Chapter Two window. Its decision also overlaps the current C2-28 afternoon review and C2-14 date-boundary close. Revisit only if a genuinely schedule-valid window and a distinct consequence can be established; do not spawn the full group.
+- **C2-M02 — The space is used before anyone agrees what it means:** do not add separately. Its everyday-use follow-up is already represented by C2-29 and C2-28; adding it would repeat the same bench/open-patch question.
+- **C2-M03 — The path when two people pass:** do not add separately. C2-28 already contains the busy-hour route observation and its practical consequence. Preserve any unique sentence only if it can be integrated without duplicating that test.
+- **C2-M04 — The notice that does not sound like a command:** its readability/tone problem is already covered in C2-22 and the existing Devika wording. Do not add the proposed generic point-of-contact channel; no new contact channel is approved by the current canon.
+- **C2-M05 — An exception with a clear edge:** hold as an unintegrated idea. It introduces a new exception request and a separate agreement procedure. It requires a specific, schedule-valid trigger and a distinct consequence before it can be considered; do not turn the neighbourhood agreement into a legal workflow.
+
+These are editorial disposition decisions, not runtime integration. The candidates remain preserved below for reference.
+
+
 ## Integration status — Chapter Seven
 
 - **C7-M01 — The next afternoon is not already decided** is consolidated into C7-14's final-week choices. It is a non-binding plan, not a permanent schedule.
