@@ -1,3 +1,15 @@
+## Current handoff override — 27 December 2026 (Chapter Five first draft)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (draft).
+- **New screenplay:** `docs/CHAPTER-5-SCRIPT.md` — first-pass Chapter Five, 1 October–30 November 2026, 20 scenes across two in-game months.
+- **Central thread:** The Chapter Two shared-square trial has become ordinary. Residents review what is and is not working, then hold a modest optional open afternoon. The scene adapts to actual Chapter Two outcomes and variable attendance; it is not a new event feature or large festival.
+- **Ensemble threads:** Deepa/Ajji plant-sharing boundaries; Kiran's maintenance-versus-repair distinction; Devika's limited agreement help; Isha's readable notice; Meera's consent-aware documentation choice; Tara/Rohan's optional contribution; Kabir's independent model-town play; Ananya's drop-in invitation.
+- **Continuity protections:** Chapter Two outcome variants remain authoritative. No optional scene creates false attendance, consent, promises, or task ownership. No resident becomes permanent organiser, technician, lawyer, photographer or caretaker. Isha/Tara remain friendship-only.
+- **Status:** Documentation-only first draft; not locked canon, not implemented, no tests or playthrough claimed.
+- **Production order remains:** write forward through the remaining campaign; consolidate continuity, route accessibility, pacing and dialogue polish after the full campaign exists.
+
+---
+
 ## Current handoff override — 27 December 2026 (Chapter Four first draft)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (draft).
