@@ -13,6 +13,15 @@ export function neighbourHomeActionRequiresResident(action: NeighbourHomeAction)
   return action === 'talk' || action === 'knock' || action === 'play';
 }
 
+export function getMissingNeighbourHomeActionResidents(
+  hotspot: NeighbourHomeHotspot,
+  action: NeighbourHomeAction,
+  availableResidentIds: string[]
+): string[] {
+  const available = new Set(availableResidentIds);
+  return (hotspot.requiredResidentIds?.[action] ?? []).filter(residentId => !available.has(residentId));
+}
+
 export type NeighbourHomeVisit = {
   homeId: NeighbourHouseId;
   roomId: string;
