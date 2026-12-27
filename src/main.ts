@@ -33,7 +33,7 @@ import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
-import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, neighbourHomeActionRequiresResident, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
+import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, neighbourHomeActionRequiresResident, getMissingNeighbourHomeActionResidents, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
 import { describeHomeActionOutcome, getHomeRoom, retainHomeInspectionFlags } from './world/home-rooms';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -3018,6 +3018,11 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   if (!home || !room || !hotspot) return;
   const homeLocation = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id);
   const residents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : [];
+  const missingRequiredResidents = getMissingNeighbourHomeActionResidents(hotspot, action, residents.map(resident => resident.id));
+  if (missingRequiredResidents.length > 0) {
+    toast('The household member needed for this interaction is not around just now. You can try again when they are home.');
+    return;
+  }
   if (neighbourHomeActionRequiresResident(action) && residents.length === 0) {
     toast('Nobody is around to answer or talk just now. You can look around or come back at another time.');
     return;
