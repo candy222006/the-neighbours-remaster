@@ -1,3 +1,16 @@
+## Current handoff override — 28 December 2026 (Chapter Three sparse-choice and dialogue-flow pass)
+
+- **User direction:** Keep only a few consequential dialogue choices per chapter. Ordinary conversations should flow without repeatedly opening a choice menu; the player should not feel they must inspect every conversation to avoid missing the central story.
+- **Chapter Three choice map:** exactly three player-facing dialogue-choice moments remain: C3-09 (Meera's paid-use request), C3-11 (Candy's perspective on how Ananya frames the room-design trade-off), and C3-12 (Meera's consent boundary). All other first-draft response variants across the chapter have been converted into continuous dialogue or ordinary scene flow. A screenplay audit found exactly three CHOICE markers and no remaining FLOWING DIALOGUE VARIATIONS labels or 'Candy can ask' menu prompts.
+- **C3-11 / C3-17 continuity:** C3-11 now records one of three narrative memories: c3-ananya-route-first, c3-ananya-flexibility-first or c3-ananya-tradeoff-first. C3-17 uses only the matching explanatory callback; if C3-11 was missed, it uses a neutral recap. Candy influences the framing of the explanation, not the client's decision or Ananya's professional ownership.
+- **Chapter Three scenes:** C3-13 was consolidated into one continuous rehearsal progression: availability changes, one specific cue is identified and sent for testing; C3-20 carries the later full run. C3-17 was rewritten as a flowing handoff payoff. Ordinary dialogue variants in C3-01, C3-04–C3-06, C3-08, C3-10, C3-13, C3-15, C3-16, C3-19 and C3-20 no longer appear as menu-like screenplay blocks.
+- **Chapter cadence audit:** Chapter Two has seven major moments (two existing PLAYER CHOICES anchors C2-01/C2-12 plus five additional CHOICE markers C2-28/C2-43/C2-47/C2-58/C2-60); Chapter Three 3; Chapter Four 3; Chapter Five 2; Chapter Six 3; Chapter Seven 4. This is the screenplay target, not proof of runtime implementation outside the already implemented Chapter Two foundation.
+- **Route count correction:** Chapter Three now has 16 designated main-story anchors and approximately 12,542 all-branch scene-body words by mechanical section count. This includes mutually exclusive branches and stage directions, not a shortest-path count or verified playtime. Earlier campaign route totals in the matrix are retired pending a fresh consolidated path audit; the eight-hour normal-playthrough target remains unmet.
+- **Files changed in this pass:** docs/CHAPTER-3-SCRIPT.md; docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md; this handoff.
+- **Scope:** story screenplay and narrative documentation only. No runtime choice resolver, flags, schedule, save behaviour, feature, asset, tests, Android build, APK, device test or playthrough was changed/performed by this pass.
+- **Next:** continue the same sparse-choice audit through remaining screenplay material, then resume mainline expansion and the full consolidated route audit. Do not start reviewing Mira's feature/system work until Candy explicitly asks after story completion.
+
+
 ## Current handoff override — 28 December 2026 (Chapter Two choice-map correction)
 
 - Corrected the Chapter Two choice count to **seven**, not five: existing implemented anchors C2-01 and C2-12, plus screenplay anchors C2-28, C2-43, C2-47, C2-58 and C2-60.
