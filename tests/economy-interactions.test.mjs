@@ -14,11 +14,19 @@ const interactionSource = await readFile(new URL('../src/world/interactions.ts',
 const interactionUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(interactionSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText).toString('base64');
+const marketSource = await readFile(new URL('../src/world/market.ts', import.meta.url), 'utf8');
+const marketUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(marketSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText).toString('base64');
+const pharmacySource = await readFile(new URL('../src/world/pharmacy.ts', import.meta.url), 'utf8');
+const pharmacyUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(pharmacySource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText).toString('base64');
 const economySource = await readFile(new URL('../src/story/economy.ts', import.meta.url), 'utf8');
 const linkedEconomySource = economySource.replace(
   "from '../world/interactions'",
   "from '" + interactionUrl + "'"
-);
+).replace("from '../world/market'", "from '" + marketUrl + "'").replace("from '../world/pharmacy'", "from '" + pharmacyUrl + "'");
 const economy = await loadModule(linkedEconomySource);
 const { createEconomyState, purchaseStoreItem } = economy;
 
