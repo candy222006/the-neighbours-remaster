@@ -74,7 +74,7 @@ test('the presentation-only resolver does not mutate flags or include Candy as a
 
 test('market and daily locations render ambient exchanges with optional join actions', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /resolveAmbientSocialConversation\(currentWorldDay\(state\.world\), currentWorldPeriod\(state\.world\), state\.world\.locationId, state\.flags, state\.world\.dayIndex\)/);
+  assert.match(main, /resolveAmbientSocialConversation\(currentWorldDay\(state\.world\), currentWorldPeriod\(state\.world\), state\.world\.locationId, state\.flags, state\.world\.dayIndex, state\.socialMemories\)/);
   assert.match(main, /id="market-ambient-social" hidden aria-label="A conversation nearby"/);
   assert.match(main, /id="market-ambient-social-text"/);
   assert.match(main, /id="market-ambient-social-join"/);
