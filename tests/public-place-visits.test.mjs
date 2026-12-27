@@ -20,6 +20,9 @@ test('first public-place visit is recorded without mutating existing save flags'
   const clothing = visits.recordPublicPlaceVisit('clothing-store', 4, 0, result.flags);
   assert.equal(clothing.visitCount, 1);
   assert.equal(visits.getPublicPlaceVisitCount('clothing-store', clothing.flags), 1);
+  const boutique = visits.recordPublicPlaceVisit('boutique', 4, 0, clothing.flags);
+  assert.equal(boutique.visitCount, 1);
+  assert.equal(visits.getPublicPlaceVisitCount('boutique', boutique.flags), 1);
 });
 
 test('the same business cannot gain extra visits from reopening during the same in-game period', () => {
@@ -80,7 +83,7 @@ test('free-roam daily activities and map entries record visits once per in-game 
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /recordPublicPlaceActivityVisit\(result\.activity\.id\)/);
   assert.match(main, /function recordPublicPlaceMapEntry\(placeId: PublicPlaceId\): void \{\s*if \(state\.world\.locationId !== placeId\) recordPublicPlaceVisitNow\(placeId\);/);
-  for (const placeId of ['provision', 'tea', 'bakery', 'pharmacy', 'market', 'cafe', 'clothing-store']) {
+  for (const placeId of ['provision', 'tea', 'bakery', 'pharmacy', 'market', 'cafe', 'clothing-store', 'boutique']) {
     assert.match(main, new RegExp("recordPublicPlaceMapEntry\\('" + placeId + "'\\)"));
     assert.match(main, new RegExp("travelToPlace\\(state\\.world, '" + placeId + "'\\)"));
   }
