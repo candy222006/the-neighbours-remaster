@@ -103,7 +103,7 @@ The dates below are intended anchors. During implementation, availability window
 | Mon 15 Jun, morning | C2-15 — The hour before the square fills | Candy observes one specific moment, then discusses its limits with Ajja at home during his morning routine. |
 | Mon 15 Jun, evening | C2-29 — The edge of the shade | Candy notices a brief pause beneath the tree without turning it into another Ananya design conversation. |
 | Tue 16 Jun, morning | C2-16 — The route people take | Basavaraj explains route choices according to the traveller's actual needs. |
-| Tue 16 Jun, afternoon | C2-50 — The list Ajji already knows | A shared market outing shows Ajji's ordinary judgement and Candy's changing childhood familiarity. |
+| Tue 16 Jun, afternoon | C2-50 — The list Ajji already knows | Ajji shops at her established market time with Ramesh and Leela; Candy sees the family connections behind the routine. |
 | Tue 16 Jun, evening | C2-56 — Ravi uncle remembers the house | Ravi's familiarity with the grandparents gives Candy a natural first reconnection with the provision store. |
 | Wed 17 Jun, morning | C2-17 — A photograph can wait | Meera's first-meeting recovery or an established conversation frames photography and consent. |
 | Wed 17 Jun, afternoon | C2-52 — The window table changes hands | Candy's first unhurried café visit establishes Nikhil's practical hospitality and the café's daily rhythm. |
