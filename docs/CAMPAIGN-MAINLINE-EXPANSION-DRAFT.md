@@ -723,3 +723,74 @@ Candy can ask whether the residents should organise another afternoon, ask what 
 They choose not to schedule another event immediately. The next step is to keep using the square and notice whether a real problem emerges. Deepa takes her notes home; Ananya keeps the sketch; Meera keeps the photographs; Devika saves the wording. Each has a different part of the work, and none of them has been appointed to manage the whole place.
 
 The afternoon mattered because it brought residents together long enough to learn something. It does not need to become a permanent programme to count.
+
+
+---
+
+## C6-M02 — Bhoora chooses the slower route
+
+**Campaign window:** Chapter Six, after the grandparents' outing.  
+**Location:** Grandparents' home and the familiar lane.  
+**Cast:** Srinivasa, Candy, Bhoora; Saraswathi may be present.
+
+Ajja is getting ready for his usual walk. Bhoora is already waiting near the gate, but Ajja has not picked up the lead. He looks at the dog, then at the lane.
+
+**AJJA:** He thinks every walk is the same walk.
+
+Bhoora wags his tail and waits. Ajja says the dog has become used to turning at the same corner. Today he wants to take the shorter route, partly because the afternoon is warm and partly because he wants to stop at the garden gate on the way back.
+
+Candy can ask whether Bhoora should come, suggest taking the usual route, or ask Ajja why he wants to change it.
+
+- **Take Bhoora along the shorter route.**  
+  Ajja clips the lead on. Bhoora starts quickly, then slows when the path turns away from the usual corner. He sniffs the ground and looks back once, as if checking whether the route has been changed by mistake. Ajja waits rather than pulling him forward.
+
+- **Take the usual route.**  
+  Ajja agrees that the familiar route is comfortable for Bhoora. He says they can try the shorter one another day, when there is no reason to hurry.
+
+- **Ask why Ajja wants to change the route.**  
+  **AJJA:** Because I want to notice something different. The dog is allowed to have a preference. So am I.
+
+They walk at an easy pace. Bhoora stops at a patch of shade and drinks from the water Ajja has brought. Ajja says he used to think a routine was useful because it saved time. Now he is noticing that a routine can also make him stop looking around.
+
+**AJJA:** I don't want to change everything. I just don't want to walk the same way without knowing why.
+
+When they return, Ajja gives Bhoora water and takes the lead off. The dog settles near the gate, content with the shorter walk. The scene is not a pet-care task or a new activity system. It is a small moment of shared life in which both the older man and the dog are allowed to prefer a different pace.
+
+---
+
+## C7-M03 — The afternoon Candy keeps
+
+**Campaign window:** Chapter Seven, in the final days of the authored campaign.  
+**Location:** Grandparents' home, then one player-chosen established destination.  
+**Cast:** Candy, Saraswathi or Srinivasa; the selected destination's residents only if present.
+
+The afternoon is open. There is no scheduled gathering and no message asking Candy to attend something. Ajji asks whether he is going out. Candy can say yes, say no, or say he has not decided.
+
+If Candy chooses to go out, the scene asks where he wants to spend the afternoon among destinations already available in the game. The narrative must not invent a new location or imply a character is present when the schedule says otherwise.
+
+If Candy chooses to stay home, Ajja asks whether he wants to sit outside or take a quiet break inside. Neither option is framed as the correct choice.
+
+**CHOICE**
+
+- **Go somewhere familiar.**  
+  Candy chooses a place he has visited before. The route feels easier because he knows where the turns are, but the conversation or small observation is different from the last time.
+
+- **Visit someone who is available.**  
+  Candy chooses a resident whose actual schedule allows the visit. The conversation is ordinary and current; it does not force a final confession or promise.
+
+- **Stay home for the afternoon.**  
+  Ajji brings tea to the veranda. Ajja continues reading. Candy can sit with them or spend the time alone. The house remains active around him without requiring him to join every conversation.
+
+The scene closes according to the choice. If Candy went out, he returns when he is ready. If he stayed, the light changes across the veranda and the afternoon passes without needing a special event.
+
+Ajja asks one simple question:
+
+**AJJA:** Was it a good afternoon?
+
+Candy can say it was, say it was ordinary, or say he is not sure yet. Ajja accepts each answer.
+
+**AJJA:** Good. Not every day has to explain itself.
+
+The campaign's authored ending remains a point where the player can continue living in the neighbourhood. Candy has not been forced into a career, education, romantic, family or move-out decision. The final choice is simply that the day belongs to him.
+
+**Continuity requirements:** This scene must respect the player's selected destination and actual resident availability. It cannot grant relationship progression merely for visiting. It is a bridge to free-roam, not a new permanent routine.
