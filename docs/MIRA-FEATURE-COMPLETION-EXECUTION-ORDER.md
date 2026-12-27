@@ -763,3 +763,13 @@ A deeper save-normalization audit found that active neighbour-home restore deriv
 - #267 exact new commits: a7d4e5f59e4c2e6c94d45f6f11a07cdbdcdf0a1a (runtime fix) and f659232ce419a1db983bf5f263d7c434790ab91a (test).
 - Compare against #256 exact head 9ab6ca07ba774ccc8e5322bcb10d7d56503d7adc: 38 commits ahead / 0 behind; nine changed files.
 - Source review confirms the restored access check now reads state.flags. The new test is authored but has not been executed. No CI, local build, manual playthrough, Android-device test or merge claimed. #256 and #267 remain awaiting Avi's review; no merge made.
+
+
+### Phase 1 home-content policy clarification — 27 Dec 2026
+
+A full-text pass across all five neighbour-home registries and the grandparents' home found no explicit board-game, card-game or puzzle references. It did uncover one ambiguous family shelf description in Ananya's home that offered an unspecified "game" from a shelf. To avoid leaving room for a board-game interpretation, the shelf is now explicitly a storybook/drawing/craft area; its stable hotspot ID and story-memory flag remain unchanged for save compatibility. Strengthened the neighbour-home content regression test to reject the old ambiguous shelf wording and require the craft wording. The separate outdoor garden activity remains a physical group game, not a board/card/puzzle activity.
+
+- #267 content commit: `b98b2cd7634c7059b914a50522193dfee2048659`.
+- #267 regression-test commit: `8982caa21af80346189515c94d1980d91c09baa8`.
+- Both home registries were scanned; no explicit board-game/card-game/puzzle terms remain in authored home content.
+- This is source inspection and authored regression coverage only. The Node test suite, CI, build, manual playthrough and Android-device test have not been run. No merge made.
