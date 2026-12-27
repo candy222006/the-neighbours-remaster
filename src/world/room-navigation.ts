@@ -130,7 +130,8 @@ export function validateGrandparentsRoomGraph(rooms: readonly HomeRoom[] = HOME_
     const reached = new Set<string>([arrival.id]);
     const queue = [arrival.id];
     while (queue.length) {
-      const current = rooms.find(room => room.id === queue.shift());
+      const currentId = queue.shift();
+      const current = rooms.find(room => room.id === currentId);
       for (const targetId of current?.connections ?? []) {
         if (roomIds.has(targetId) && !reached.has(targetId)) {
           reached.add(targetId);
