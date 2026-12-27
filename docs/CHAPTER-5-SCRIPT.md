@@ -205,7 +205,7 @@ She saves the revision. The design remains hers. Candy has helped test whether t
 
 ## C5-06 — A photograph is not a receipt
 
-**Window:** Week Two, Thursday evening; optional.  
+**Window:** Week Two, Wednesday evening, 7 October 2026; optional.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
 **Thread:** Documentation is a choice, not proof that everybody attended.
@@ -359,7 +359,7 @@ Ananya sends Isha one concise wording suggestion and leaves the design with her.
 
 ## C5-11 — The afternoon is not a stage
 
-**Window:** Week Four, Saturday afternoon, before the open afternoon; main story anchor.  
+**Window:** Week Four, Saturday morning, 24 October 2026; main story anchor.  
 **Location:** Town square.  
 **Cast:** Ananya, Meera and Devika when scheduled and introduced; other residents only if independently available. Candy.  
 **Thread:** The residents settle the event's boundaries before they decide what to display.
@@ -411,7 +411,7 @@ The residents agree on the broad shape. Any specific task is accepted by a named
 
 ## C5-12 — Before anyone arrives
 
-**Window:** Open-afternoon day, Saturday afternoon; main story anchor.  
+**Window:** Week Four, Saturday afternoon, 24 October 2026; main story anchor.  
 **Location:** Town square.  
 **Cast:** Candy; one or two residents who volunteered and are actually present.  
 **Thread:** The player arrives before the gathering has become a crowd, and decides how much to take part.
