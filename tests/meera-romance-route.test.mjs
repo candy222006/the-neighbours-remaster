@@ -43,7 +43,7 @@ const stats = { familiarity: 2, trust: 1, chemistry: 2, affection: 0, respect: 1
 
 test('Meera’s adult romance opener requires a completed arc, mutual history and the photo-walk invitation', async () => {
   const romance = await loadModule('src/story/arcs/meera-romance.ts');
-  const world = await loadModule('src/world/daily-loop.ts');
+  const world = await loadModuleGraph('src/world/daily-loop.ts');
 
   assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'meera-home', flags, 3), null);
   assert.equal(romance.getMeeraRomanceEvent('MONDAY', 'EVENING', 'meera-home', ['met-meera'], 4), null);
