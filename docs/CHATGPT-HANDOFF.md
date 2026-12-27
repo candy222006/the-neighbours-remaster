@@ -1,3 +1,12 @@
+## Current handoff override — 27 December 2026 (grandparents' pets v1 merged)
+
+- **Latest merged main:** PR #178, “Add the grandparents' dog and cat,” merged as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. Branch `world/grandparents-pets-v1` was 11 commits ahead of and not behind main at merge.
+- **Canon:** Bhoora (adult male Indian indie dog; sandy-brown, affectionate and steady, especially fond of Ajja) and Malli (adult female Indian domestic short-haired cat; charcoal tabby, independent and observant) live at Srinivasa and Saraswathi Rao's home. See `docs/PET-CANON.md`.
+- **Runtime:** `src/world/pets/{types,registry,behavior}.ts` defines authored four-period routines and a pure deterministic room-presence resolver. `src/main.ts` adds accessible pet name/activity markers and optional interactions to the grandparents' four-room explorer; `src/style.css` styles them.
+- **Boundaries:** Interactions are repeatable, optional and free; no care meters, chores, neglect penalties, pet relationship graph, continuous simulation, background timers, save-schema changes or effects on human relationships/story/economy/inventory/journal. No pet artwork was supplied or generated; name/activity markers are temporary presentation until Candy supplies or approves pet art.
+- **Tests/CI:** Exact-head GitHub Actions run #52069866132 passed on `96129a38b3fe384b1c727d1c2e95cdcf5cca3043`. Merge succeeded. A post-merge main workflow run had not appeared at handoff time. No manual playthrough or Android/desktop device test is claimed.
+- **Next:** continue living-world work with a bounded end-to-end regression test for one-shot ambient conversation joining, then expand NPC routine/topic continuity. Mira has an isolated research/design-only brief in the repository for wardrobe/clothing management, affordable and premium clothing shops, gym and hotel; no runtime/shared-file changes are authorised for that brief. Mira was asked for a read-only pet review before merge; Avi completed source review and merged after exact-head CI passed. Keep audio PR #153 paused; defer cinematic/art overhaul and Android packaging.
+
 ## Current handoff override — 27 December 2026 (grandparents pets v1 in review)
 
 - **Main baseline:** `15310dd9f8b1df1003b62ceb8141c4ebba77fa51`; post-merge CI for the NPC social-memory docs is green. PR #176 remains merged.
