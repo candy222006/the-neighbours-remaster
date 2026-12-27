@@ -451,3 +451,17 @@ A direct patch review of PR #227 (shared room-navigation resolver) and PR #256 (
 - Integration acceptance must run the complete home-room, room-navigation, neighbour-home-visit and pet suites together, then story/relationship validation, type-check and production build on the exact combined head. Do not claim a combined result until that run exists.
 
 Decision: retain both PRs; sequence the shared resolver with the seven-room graph, update the stale living-room expectation, and add/retain cross-checks that all seven rooms are reachable and every connection is reciprocal. No branch retarget, merge or manual gameplay/device test performed. Avi remains the merge decision-maker.
+
+
+### Phase 0 audit — 27 Dec 2026, menu/settings/progression dependency stack
+
+A direct review of #220, #225 and #226 confirms this is one dependent stack and should be reviewed/integrated in order, not cherry-picked independently:
+
+- #220 is the approved main-menu visual redesign. It adds a full-scene menu and references the existing `art-bible/bg07_green_walking_path.png` asset; preserve the explicit approval boundary (main-menu redesign only) and verify the asset is present in the final package.
+- #225 builds on the redesigned menu and adds tabbed settings plus optional local developer controls. The developer panel changes only the active save, records wallet adjustments in the transaction ledger, and explicitly states relationship-score edits do not unlock story flags/dialogue.
+- #226 builds on the same stack and adds player progression/profile state, activity rewards, needs, save normalization and developer-only test controls. The player-facing profile includes attributes, skills and daily condition; quick water/snack care is labelled no-time-cost. Period advancement applies needs changes through the shared character-time helper, while activity rewards are recorded separately.
+- #226 therefore needs integration-level checks beyond its pure-module tests: profile state must persist independently in each save slot; every time-consuming player action must advance world time and needs exactly once; free/read-only actions and quick care must not advance time; failed purchases/actions must not consume needs/time; and snack use must be atomic with inventory.
+- Keep the needs layer low-pressure and optional in practice. The project rule remains no forced chores, punitive neglect loop, or grind. Verify a normal day can be played freely without a mandatory maintenance checklist before treating progression as complete.
+- #220/#225/#226 all modify the central app shell/style surface. Preserve the dependency order and run their full test suites plus the existing phone/world suites on the exact combined head; individual branch CI is not combined integration evidence.
+
+Decision: retain the stack for Avi's review; do not rebase/merge any member independently. No manual playthrough, final-package asset check, merge or Android-device test performed in this audit. Avi remains the merge decision-maker.
