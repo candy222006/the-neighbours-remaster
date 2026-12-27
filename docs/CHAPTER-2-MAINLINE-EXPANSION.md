@@ -142,57 +142,46 @@ The observation is small. It gives the residents a reason to look again, not a r
 
 **Provisional window:** Tuesday 16 June, morning.  
 **Location:** Old Junction tea stall.  
-**Cast:** Shankar or Basavaraj, according to the existing authored schedule; never force both into the same visit.  
-**Mainline role:** Let Candy discover that a route is chosen for a person's actual needs, not simply because it is shorter. This is a town-life encounter, not another square-design discussion.
+**Cast:** Basavaraj, who is present between his morning trips.  
+**Mainline role:** Let Candy discover that a route is chosen for a person's actual needs, not simply because it is shorter.
 
-The tea stall is busy without being crowded. A newspaper lies folded beside an empty glass. The road beyond the counter is still damp from the previous night's rain.
+Basavaraj has stopped for tea between the morning school and market trips. His auto is parked where it will not block the stall entrance. He is checking the road while the tea cools.
 
-If Shankar is present, he has the local page open and is following a short item about a bus diversion. A customer asks whether the usual stop is still being used. Shankar checks the details before answering. He explains that the bus is taking a different turn for now, but the stop itself has not moved. He does not pretend to know when the road work will finish.
+A customer asks whether it is quicker to reach the market by the main road or by the narrower lane behind the shops. Basavaraj asks what time they need to arrive and whether they are carrying anything. The answer changes his recommendation.
 
-If Basavaraj is present, he has just returned from a short trip. A customer asks whether it is quicker to reach the market by the main road or by the narrower lane behind the shops. Basavaraj asks what time they need to arrive and whether they are carrying anything. The answer changes his recommendation. He explains that the lane can save a few minutes when it is clear, but it is awkward when people are unloading goods.
+**BASAVARAJ:** The lane can save a few minutes when it is clear. But if you have bags, or someone is getting down near the shops, the main road is easier.
 
-The customer thanks him and leaves with a clear answer. The exchange is ordinary, but I realise that neither man answered the question with a single rule. They asked what the person needed.
-
-Shankar notices me looking at the newspaper.
-
-**SHANKAR:** "A route can be correct on paper and still be wrong for the person using it."
-
-If Basavaraj is present, he gives a small nod towards the road.
-
-**BASAVARAJ:** "The shortest road is not always the easiest one. Depends on the hour, the traffic, and what you are carrying."
+The customer thanks him and leaves with a clear answer. Basavaraj has not given one route as the rule. He has asked what the person needs.
 
 I mention that I am still learning the neighbourhood. I can recognise the turn towards the grandparents' lane, the tea stall and the green path, but I do not always know which route makes sense for a particular errand.
 
-Shankar says that is normal. When he worked with bus routes, he learned that people chose stops for different reasons. Some wanted the shortest walk. Some preferred a stop with shade. Some needed a familiar crossing, even if another stop was closer. The timetable could tell him when a bus was due; it could not tell him why a passenger had chosen that stop.
+Basavaraj says that is normal. A passenger may ask for the fastest way, then remember they have a parcel or someone waiting at the other end. He does not treat that as indecision. The route has to fit the trip.
 
-Basavaraj describes the same difference from the road. A passenger might ask for the fastest route, then change their mind when they remember they have a parcel or someone waiting at the other end. He does not treat that as indecision. The route has to fit the trip.
-
-Neither man claims that his work makes him an authority on the shared square. They are talking about the ordinary decisions people make while moving through town.
+He points out that the shortest route can be awkward when traffic is moving or when someone needs to get out safely. A slightly longer road may be easier. Another person may prefer the familiar lane because they know where the turn is.
 
 **CHOICE**
 
 - **Ask how to choose a route when you don't know the area.**  
-  If Shankar is present, he suggests starting with the destination and asking which stop or turn makes the rest of the journey easiest. He warns against memorising a route without knowing where it leads.  
-  If Basavaraj is present, he says to explain what matters—time, shade, carrying something, or avoiding a busy crossing—rather than asking only for the shortest way.
+  Basavaraj says to explain what matters: time, carrying something, avoiding a busy crossing or reaching a particular entrance. Asking only for the shortest way leaves out the important part.
 
 - **Say you usually prefer the route that feels familiar.**  
-  Shankar understands. A known stop can make a journey feel simpler, even when another route is technically faster.  
-  Basavaraj says familiarity matters, especially when someone is tired or in a hurry. He adds that it is useful to learn one alternative before the usual route becomes unavailable.
+  He understands. A known turn can make a journey feel simpler, even when another route is technically faster. It is still useful to learn one alternative before the usual route becomes unavailable.
 
 - **Say you would rather take the longer route if it is less crowded.**  
-  Shankar says that is a reasonable trade-off, provided the extra distance is manageable.  
-  Basavaraj says quieter roads can be easier, but they are not automatically safer or more convenient at every hour. It is worth seeing them in daylight before relying on them.
+  Basavaraj says that can be a good trade-off, but quieter roads are not automatically easier at every hour. It is worth seeing them in daylight before relying on them.
 
 - **Admit that you have been following other people rather than choosing your own way.**  
-  The regular does not tease me. Shankar says that following someone once can teach a route, but it is worth making the return journey deliberately so the place becomes familiar. Basavaraj says there is no shame in asking for directions; pretending to know can waste more time.
+  He does not tease me. Following someone once can teach a route, but making the return journey deliberately is how it becomes familiar. There is no shame in asking for directions.
 
-The conversation moves away from directions. The regular asks whether I have found a place in town where I like to pause. I mention the tea stall, or say I have not decided yet. Either answer is accepted.
+The conversation moves away from directions. Basavaraj asks whether I have found a place in town where I like to pause. I mention the tea stall, or say I have not decided yet. Either answer is accepted.
 
-A customer comes to the counter and asks for a tea parcel. The regular turns to help. I finish my drink without feeling that I have to keep the conversation going.
+A customer comes to the counter and asks for a tea parcel. Basavaraj turns to help. I finish my drink without feeling that I have to keep the conversation going.
 
 As I leave, I notice the road dividing around a parked delivery vehicle. One person waits; another takes the wider side. Neither route is universally right. They make a small adjustment and continue.
 
 The town is beginning to feel less like a map I have to memorise and more like a set of places connected by reasons. I do not know every road yet. I know a little more about how to choose one.
+
+
 
 ## C2-17 — A photograph can wait
 
