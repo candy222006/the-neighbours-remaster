@@ -67,6 +67,8 @@ export const WORLD_ACTIVITIES: DailyActivity[] = [
   { id: 'visit-pharmacy', label: 'Find Sahana Pharmacy for the first time', description: 'You make a note to find the neighbourhood pharmacy and see where everyday essentials are kept.', locationId: 'home', periods: ['MORNING', 'AFTERNOON', 'EVENING'], blockedByFlag: 'visited-pharmacy' },
   { id: 'browse-pharmacy-shelves', label: 'Look through the everyday essentials', description: 'You check the labelled shelves and take a moment to find where the usual household items are kept.', locationId: 'pharmacy', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'visit-clothing-store', label: 'Find Mitra Garments for the first time', description: 'You have heard about a practical clothing shop nearby. Set aside time to find it and have a look around.', locationId: 'home', periods: ['MORNING', 'AFTERNOON', 'EVENING'], blockedByFlag: 'visited-clothing-store' },
+  { id: 'visit-barber-shop', label: 'Find the neighbourhood barber', description: 'You have been meaning to find a nearby barber. Set aside a little time to locate the shop and look over its grooming services.', locationId: 'home', periods: ['MORNING', 'AFTERNOON', 'EVENING'], blockedByFlag: 'visited-barber-shop' },
+  { id: 'browse-barber-menu', label: 'Look through the barber’s service menu', description: 'You take a moment to consider the straightforward grooming services on offer.', locationId: 'barber-shop', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'browse-clothing-racks', label: 'Browse the clothing racks', description: 'You look through the folded everyday pieces and consider whether anything would be useful for the week.', locationId: 'clothing-store', periods: ['MORNING', 'AFTERNOON', 'EVENING'] },
   { id: 'visit-market', label: 'Find the morning market for the first time', description: 'You have heard about the produce market and set aside time to find the stalls beneath the canvas awnings.', locationId: 'home', periods: ['MORNING', 'AFTERNOON'], blockedByFlag: 'visited-market' },
   { id: 'browse-market-stalls', label: 'Browse the market stalls', description: 'You take your time looking through the seasonal produce and checking what has arrived today.', locationId: 'market', periods: ['MORNING', 'AFTERNOON'] },
@@ -195,6 +197,7 @@ const PUBLIC_PLACE_ACTIVITY_IDS: Partial<Record<LocationId, string>> = {
   bakery: 'visit-bakery',
   pharmacy: 'visit-pharmacy',
   'clothing-store': 'visit-clothing-store',
+  'barber-shop': 'visit-barber-shop',
   market: 'visit-market',
   cafe: 'visit-cafe'
 };
