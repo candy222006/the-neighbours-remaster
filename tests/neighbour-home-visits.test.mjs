@@ -164,6 +164,30 @@ test('visit state serialises into a compact save-friendly snapshot and can be en
 });
 
 
+test('a saved home visit restores its room and daily action history safely', () => {
+  const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: false, familyAccess: false });
+  const looked = visits.performNeighbourHomeAction(started.state, 'front-veranda', 'veranda-plants', 'look');
+  const moved = visits.moveWithinNeighbourHome(looked.state, 'living-room', { invited: false, familyAccess: false });
+  const snapshot = visits.getNeighbourHomeVisitSnapshot(moved.state);
+  const restored = visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: false, familyAccess: false });
+  assert.equal(restored.homeId, 'ananya-home');
+  assert.equal(restored.roomId, 'living-room');
+  assert.deepEqual(restored.completedActions, looked.state.completedActions);
+  assert.equal(visits.performNeighbourHomeAction(restored, 'front-veranda', 'veranda-plants', 'look').reason, 'wrong-house');
+  assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 5, { invited: false, familyAccess: false }), null);
+  assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: false, familyAccess: true }), null);
+  assert.equal(visits.restoreNeighbourHomeVisitSnapshot('{bad json', 4, { invited: false, familyAccess: false }), null);
+});
+
+test('a saved visit cannot restore an invitation-only room without its invitation', () => {
+  const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: true, familyAccess: false });
+  const privateRoom = visits.moveWithinNeighbourHome(started.state, 'ananya-study', { invited: true, familyAccess: false });
+  assert.equal(privateRoom.ok, true);
+  const snapshot = visits.getNeighbourHomeVisitSnapshot(privateRoom.state);
+  assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: false, familyAccess: false }), null);
+  assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: true, familyAccess: false }).roomId, 'ananya-study');
+});
+
 test('visit lifecycle rejects unknown homes and supports the two newly authored households', () => {
   const unknown = visits.beginNeighbourHomeVisit('not-a-home', 4, { invited: false, familyAccess: false });
   assert.equal(unknown.ok, false);
