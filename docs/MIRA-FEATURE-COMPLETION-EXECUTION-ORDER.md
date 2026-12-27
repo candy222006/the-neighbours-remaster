@@ -773,3 +773,6 @@ A full-text pass across all five neighbour-home registries and the grandparents'
 - #267 regression-test commit: `8982caa21af80346189515c94d1980d91c09baa8`.
 - Both home registries were scanned; no explicit board-game/card-game/puzzle terms remain in authored home content.
 - This is source inspection and authored regression coverage only. The Node test suite, CI, build, manual playthrough and Android-device test have not been run. No merge made.
+
+
+**Comparison refresh after the content commits:** PR #267 is now exactly 40 commits ahead / 0 behind #256 (not 38); the exact head is `8982caa21af80346189515c94d1980d91c09baa8`. The changed-file list remains the same nine files. The earlier 38-ahead figure was accurate before the two latest content/test commits and is superseded by this refreshed comparison.
