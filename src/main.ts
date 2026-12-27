@@ -3744,6 +3744,9 @@ function begin(resume: boolean): void {
     state = freshState();
     activeNeighbourVisit = null;
   }
+  neighbourHomeActionFeedback = null;
+  selectedHomeHotspot = null;
+  $('#home-exploration-modal').hidden = true;
   $('#title-screen').hidden = true;
   if (state.mode === 'free-roam') {
     showDailyLife();
