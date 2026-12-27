@@ -188,7 +188,6 @@ let calendarMonthOffset = 0;
 let selectedCalendarDate: Date | null = null;
 let toastTimer = 0;
 let lastInspectionTrigger: HTMLButtonElement | null = null;
-let lastWardrobeTrigger: HTMLElement | null = null;
 let selectedMapLocation = 'home';
 let selectedStoreItem: string | null = null;
 let selectedHomeRoom: HomeRoom['id'] = 'living-room';
