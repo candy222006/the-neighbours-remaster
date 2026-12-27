@@ -4282,3 +4282,12 @@ This remains a content-first script. The FLOWING DIALOGUE VARIATIONS are still w
 After the latest mainline expansions, the corrected full-attendance parser returns **40,045 shortest / 40,229 representative / 40,301 longest words** across the 39 designated mainline scene units (about **2 h 47 min / 2 h 48 min / 2 h 48 min** at 240 wpm). This continues to assume every designated scene is attended, both C2-28 periods are visited, one branch is selected at each of seven major choices, the full authored cast is available at C2-01/C2-12, and one valid conditional path is used. It is not a mandatory or typical route.
 
 New continuous story material deepens C2-19 (Ananya's lived-in family home), C2-26 (Rohan and Candy's cooperative game), C2-45 (Kavitha and Sandeep's work/family rhythms), C2-48 (Tara's musical reasoning), C2-51 (Ananya's sample/light evaluation), C2-57 (the family call), C2-59 (Meera's professional boundary), C2-60 (Isha's design test) and C2-61 (Meera's first photo-essay sequence). No new major choices were added. The 5–6-hour target remains unmet.
+
+
+## Latest selected-path parser — 28 December 2026
+
+A fresh parser now selects one response from each of the 28 `FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT` blocks, one branch at each of the seven major choices (C2-01, C2-12, C2-28, C2-43, C2-47, C2-58, C2-60), and one valid attended callback per conditional block. It includes all 39 designated mainline units, counts C2-28 afternoon only (morning is an optional alternate), and excludes author/continuity notes, first-meeting recovery alternatives, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy source sections.
+
+The resulting full scheduled-mainline selected-path estimate is **40,710 shortest / 41,016 representative / 41,252 longest words** (about **2 h 50 min / 2 h 51 min / 2 h 52 min** at 240 wpm). It assumes all 39 mainline scenes are attended and the full authored cast is present for C2-01/C2-12; it is not a guaranteed or typical route, and actual play can be shorter. This supersedes the earlier 40,045 estimate, which excluded all flowing-dialogue variants and counted C2-28 morning. It also supersedes the older 39,273/39,641/39,996 baseline, which predates the latest story expansions.
+
+The 5–6-hour normal-playthrough target remains unmet by at least **31,290–45,148 words** relative to this full scheduled-mainline path; a route that misses scenes requires more content still. Do not count daily activities/free-roam or relabel optional material to close the gap.
