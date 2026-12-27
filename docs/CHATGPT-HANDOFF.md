@@ -1664,3 +1664,10 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Chapter Two inventory:** 50 scene sections; 38 screenplay-designated main-story units; approximately 48,181 scene-body words; 12 optional/alternate sections.
 - **Preliminary explicit-choice estimate:** shortest 22,593; average 27,115; longest 39,788 words (about 1h34m / 1h53m / 2h46m at 240 wpm). The approved 5–6-hour target remains unmet.
 - **Next:** continue developing distinct character progression, not padding or repeating the shared-space theme.
+
+
+## Current handoff override — 27 December 2026 (Isha cross-chapter continuity)
+
+- **C2-60 → C3-06 → C3-19:** one continuous college visual-communication project. C2-60 introduces Isha's personal page and first distance test; C3-06 tests the printed proof; C3-19 completes the usable version after group feedback.
+- **C2-22:** remains a separate optional neighbourhood-notice design scene. It is not a prerequisite for the college project.
+- **Agency:** Isha owns the design and group recommendation. Candy may offer observations but never becomes the editor or decision-maker.
