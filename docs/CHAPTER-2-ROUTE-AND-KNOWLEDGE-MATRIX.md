@@ -129,7 +129,7 @@ The scene windows were checked against the current resident schedule in `src/wor
 
 - C2-15: Ajja is at the grandparents' home Monday morning.
 - C2-16: Basavaraj is at the Old Junction tea stall Tuesday morning.
-- C2-17 and C2-59: Meera is at the green path Wednesday morning. C2-17's header was corrected from Saturday to Wednesday; C2-59 uses a separate freelance-work conversation in the same scheduled window only if the route sequence places it before C2-24, not as an additional simultaneous event.
+- C2-17 and C2-59: Meera is scheduled at the green path on Wednesday mornings. C2-17 is Wednesday 17 June; C2-59 is Wednesday 24 June. They are separate weeks and separate story beats.
 - C2-19: Ananya is at home Friday morning.
 - C2-20: Kabir and Kiran are both scheduled at the Shetty home Wednesday evening.
 - C2-22 and C2-49: Isha is at the Shetty home Thursday afternoon.
@@ -195,4 +195,4 @@ C2-58 (Saturday 20 June evening) introduces Rohan's choice about whether and how
 
 ## 13. Meera's independent freelance-work decision — C2-59
 
-C2-59 is a Wednesday-morning green-path scene about Meera deciding how to respond to a client who has changed the agreed scope. It is separate from the shared-space photo record and its consent rules. Candy may listen or offer a reaction, but Meera owns the professional decision. The scene must not fix a client identity, fee or future contract, and it must not be mistaken for a second simultaneous Meera event: it occupies the Wednesday-morning slot in the screenplay route and should be integrated as the single Meera scene for that period, with C2-17 remaining on its earlier Wednesday 17 June window.
+C2-59 is a Wednesday-morning green-path scene about Meera deciding how to respond to a client who has changed the agreed scope. It is separate from the shared-space photo record and its consent rules. Candy may listen or offer a reaction, but Meera owns the professional decision. The scene must not fix a client identity, fee or future contract. It is one week after C2-17, not a simultaneous event: C2-17 establishes the consent method on 17 June; C2-59 covers Meera's separate freelance-work boundary on 24 June.
