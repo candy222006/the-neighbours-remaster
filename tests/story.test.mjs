@@ -315,7 +315,7 @@ test('personal activity choices save their result and advance the daily clock', 
   assert.match(main, /getPersonalActivityEvent\(activity\.id\)/);
   assert.match(main, /openPersonalActivity\(personalEvent\)/);
   assert.match(main, /id="personal-activity-modal"/);
-  assert.match(main, /applyPersonalActivityCompletionFlags\\(state\\.flags, event, choice\\)/);
+  assert.ok(main.includes('applyPersonalActivityCompletionFlags(state.flags, event, choice)'));
   assert.match(main, /state\.history\.push\(choice\.response\)/);
   assert.match(main, /state\.world = advanceWorldTime\(state\.world\)/);
 });
@@ -369,7 +369,7 @@ test('Character story moments appear only at scheduled locations and persist the
   assert.match(main, /applyChoiceEffects\(state, choice\.effects\)/);
   assert.match(main, /event\.speaker \+ ': ' \+ choice\.response/);
   assert.match(main, /continueButton\.textContent = 'CONTINUE'/);
-  assert.match(main, /applyPersonalActivityCompletionFlags\\(state\\.flags, event, choice\\)/);
+  assert.ok(main.includes('applyPersonalActivityCompletionFlags(state.flags, event, choice)'));
   assert.match(main, /state\.world = advanceWorldTime\(state\.world\)/);
   assert.match(main, /You chose: ' \+ choice\.label/);
 });
@@ -686,7 +686,7 @@ test('journal entries persist story choices, people, personal activities and fes
   assert.match(main, /recordJournalEntry\('people'/);
   assert.match(main, /recordJournalEntry\('activity'/);
   assert.match(main, /recordJournalEntry\(event\.category \?\? \(event\.completeFlag \? 'festival' : 'personal'\)/);
-  assert.match(main, /applyPersonalActivityCompletionFlags\\(state\\.flags, event, choice\\)/);
+  assert.ok(main.includes('applyPersonalActivityCompletionFlags(state.flags, event, choice)'));
   assert.match(main, /id="journal-modal"/);
   assert.match(main, /id="journal-filter"/);
   assert.match(main, /id="journal-entry-list"/);
