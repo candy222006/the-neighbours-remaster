@@ -247,14 +247,9 @@ She drafts a short message. It thanks the client, confirms that she is intereste
 
 She pauses before sending it.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I tell her the questions are already clear. Sending them does not commit her to the job; it only gives her the information she needs to decide.
 
-- **Encourage her to send the questions now.**  
-  She sends the message. The decision can wait until the client answers.
-- **Ask whether she wants to sleep on it.**  
-  **MEERA:** I can. But I already know the questions. Waiting won't make them disappear.
-- **Say the offer will still be there tomorrow.**  
-  **MEERA:** Maybe. Maybe not. I can be interested without pretending I have to answer immediately.
+**MEERA:** That's true. I can be interested without pretending I have already agreed.
 
 Meera sends the enquiry and puts the phone down. She has not accepted or declined. The next step belongs to the client as well as to her.
 
@@ -1097,21 +1092,13 @@ Nandini checks her bag and says she should finish packing before it gets late. A
 
 Amma says she knows, but she wants to make sure they have not accidentally created two complicated plans when one simple plan would do.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I look at Amma and Nandini. Neither seems upset by the different timing now that they have said it aloud.
 
-- **Ask whether they would enjoy the journey together.**  
-  **NANDINI:** I would. But I don't want Amma to change her plans just to make the departure look tidy.  
-  **AMMA:** And I don't want her to rush because I am ready.  
-  They consider the timing again without treating travelling together as the only good outcome.
+**CANDY:** You both sound like you already know what works.
 
-- **Ask what each of them actually wants.**  
-  **AMMA:** I would rather leave when I'm ready.  
-  **NANDINI:** I would rather finish what I need to do and leave later.  
-  They look at each other, then laugh at how simple the answer sounds.
+**AMMA:** I would rather leave when I'm ready.
 
-- **Offer to help with the bags.**  
-  **NANDINI:** You can take mine to the veranda. I'll bring the rest.  
-  **AMMA:** Don't carry everything at once. We have time.
+**NANDINI:** And I would rather finish what I need to do before I leave. We can still talk on the way.
 
 They agree to separate the departures. Amma says they will speak later that evening, and Nandini says she will send a message when she has started her journey. Nobody treats the difference as a sign that the visit has gone badly.
 
