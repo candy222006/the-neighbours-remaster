@@ -1960,6 +1960,15 @@ test('active neighbour-home visits survive save-slot reloads without bypassing r
   assert.match(visits, /canEnterNeighbourRoom\(room, access\)/);
 });
 
+test('neighbour-home talk and door answers require a resident to be around at that moment', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const guard = main.indexOf("if ((action === 'talk' || action === 'knock') && residents.length === 0)");
+  const action = main.indexOf("applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action)");
+  assert.ok(guard >= 0 && action > guard, 'resident availability must be checked before recording the action');
+  assert.match(main, /Nobody is around to answer or talk just now/);
+  assert.match(main, /function availableNeighbourHomeResidents[\s\S]*?person\.status === 'around'/);
+});
+
 test('only meaningful neighbour-home actions advance one world period', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /if \(\['talk', 'sit', 'help', 'play'\]\.includes\(action\)\) \{\s*state\.world = advanceWorldTime\(state\.world\);/);
