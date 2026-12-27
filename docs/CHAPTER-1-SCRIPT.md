@@ -85,6 +85,8 @@ Do not expose these flags to the player. They exist to support authored callback
 
 This index maps the first-pass screenplay to the current playable structure. It records important route differences so future edits do not reintroduce continuity errors. It is a navigation aid, **not** a line-by-line replacement of the screenplay below.
 
+**Opening screenplay status:** P01–P04 and the revised M01–M05 above are editorial screenplay drafts only. The executable runtime still begins at `arrival`; no prologue, new `stay_motivation` flag or revised gate/dinner dialogue has been implemented or tested. The runtime remains authoritative until the later story/runtime reconciliation.
+
 | Day | Runtime structure and current behaviour |
 |---|---|
 | Monday | Runtime begins at `arrival` and expands the first-pass M01–M05 into the gate welcome, room, kitchen/coffee, afternoon veranda, evening veranda and dinner. The two optional family-memory conversations set `asked-ajjas-house-memory` and `asked-ajjis-house-changes`, which unlock their matching Sunday callbacks. The first-pass travel choices, family-photo inspection, distant Ananya cameo and Monday gathering-introduction choice are not current runtime beats. See the detailed crosswalk below. |
@@ -368,7 +370,7 @@ The bag beside me makes the length of the stay feel real. I have brought enough 
 
 I remember the grandparents' house clearly in some ways. I remember the gate, the veranda and the tree near the lane. I am less certain about the streets between them, or what the neighbours' lives look like now.
 
-The car turns into the residential lane. The road narrows beneath the trees.
+I recognise the turn before the driver signals. The lane is closer than I remember, or I am simply paying more attention now.
 
 [TRANSITION] Continue into M01 — The turn into the lane.
 
