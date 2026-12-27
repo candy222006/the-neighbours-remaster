@@ -479,3 +479,17 @@ A direct patch review of #239–#244 confirms these are sibling changes against 
 - Run all six focused computer tests together, then the broader computer/phone/save-slot suites, story/relationship validation, type-check and production build on the exact cumulative head. Individual branch CI is not combined evidence.
 
 Decision: retain all six features, integrate serially on a controlled current-main candidate, expand the Workspace catalogue to include the accepted apps, and preserve the original Files/Notes/Browser/Games functionality. No PR retarget or merge performed; Avi remains the merge decision-maker.
+
+
+### Phase 0 audit — 27 Dec 2026, phone feature reconciliation
+
+Direct patch review of #230, #233, #234 and #238 confirms the four features are complementary but require serial integration through the shared phone shell:
+
+- #230 adds a family Calls tab and invitation-gated video-call action. It reuses existing authored family-call activity scenes and must preserve the rule that video calls appear only when the latest authored check-in explicitly invites one; no fabricated live presence or NPC response.
+- #233 adds player-authored outgoing text messages reconstructed from the existing per-save history log. It deliberately does not fabricate replies and sending does not advance time.
+- #234 adds player-authored comments to existing neighbourhood posts, also stored in history with per-post separation; no fabricated neighbour replies and no time cost.
+- #238 adds private save-slot reminders and calendar visibility; reminder CRUD is read-only with respect to world time. It is the clean current-main descendant among this group; #230/#233/#234 are diverged from the current baseline and need fresh-main ports, not blind merges.
+- All four touch `src/main.ts` / `src/style.css` and the phone navigation/rendering surface. When porting serially, reconcile the `activePhoneTab` union, tab buttons, view visibility, footer messaging, unread/badge state and shared conversation/feed rendering so Calls, Reminders, outgoing texts and comments remain reachable together.
+- Cross-feature acceptance: complete an invited and non-invited family call; verify a newer non-invitation closes the video-call window; send and reload a player text; comment on two different posts and verify separation; create/complete/reopen/remove reminders and confirm matching calendar days; confirm opening apps and sending texts/comments/reminder edits never advances time; verify all data remains save-slot scoped and unrelated story history is preserved.
+
+Decision: retain all four features; port the three stale phone changes onto the current baseline and integrate all four serially. Run the combined phone, calendar, save-slot and story tests plus full Verify on the exact cumulative head. No merge or manual/device test performed; Avi remains the merge decision-maker.
