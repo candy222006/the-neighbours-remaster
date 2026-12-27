@@ -857,14 +857,14 @@ C2-22 already establishes the limit of the notice: it can explain the temporary 
 
 ## C2-32 — The hour when nobody stops
 
-**Provisional window:** Thursday 18 June, late evening.  
-**Location:** Town square, seen from the edge of the green path.  
-**Cast:** Candy and Ajja; no other named resident is required.  
-**Mainline role:** Give Candy and Ajja a quiet shared moment that is about their own comfort with silence, not another explanation of how the square should be used.
+**Provisional window:** Sunday 28 June, evening.  
+**Location:** Grandparents' veranda.  
+**Cast:** Candy and Ajja, who is home during the evening.  
+**Mainline role:** Give Candy and Ajja a quiet shared moment about being comfortable together without turning every evening into a conversation or a tour.
 
-The square is nearly empty. A scooter passes on the road, then the sound fades. The bench is unoccupied. The tree moves slightly in the evening air.
+The square was nearly empty when I passed it on the way home. The bench was unoccupied. The tree moved slightly in the evening air. Nothing looked wrong. There simply wasn't anyone there at that moment.
 
-Ajja sits at one end of the bench and leaves the other side open. He does not begin a conversation straight away. I sit beside him, or stand nearby if I would rather not stop.
+Ajja is on the veranda with the radio playing softly. He turns the volume down when I sit nearby, but does not switch it off.
 
 After a while, he asks whether I expected the square to be busier.
 
@@ -872,35 +872,27 @@ I say I had imagined people would be there most evenings.
 
 **AJJA:** Some evenings, yes. Not every evening.
 
-He looks towards the road. He says he likes having somewhere nearby where he can sit for a few minutes without needing to make plans with anyone. Sometimes he wants to talk. Sometimes he wants to watch the road and go home.
+He says he likes having somewhere nearby where he can sit for a few minutes without needing to make plans with anyone. Sometimes he wants to talk. Sometimes he wants to watch the lane and go home.
 
 I ask whether he minds when someone he knows walks past without stopping.
 
 **AJJA:** Not at all. They may have somewhere to be. I may have nothing to say. We can still be neighbours.
 
-He smiles slightly. He remembers that when Candy was younger, he used to point out things along the walk because the visits were short. Now Candy is staying longer. Ajja does not need to fill every quiet moment with a tour or an explanation.
+He remembers that when I was younger, the visits were short. He used to point out things along the walk because there was always another place to show me before I went home. Now I am staying longer. He does not need to fill every quiet moment with a tour or an explanation.
 
 **AJJA:** You don't have to make a visit out of every evening.
 
-The silence returns for a moment. It feels different from being alone in a room; someone is there, but neither of us has to perform a conversation.
+The radio continues at a low volume. We sit for a while without speaking. It feels different from being alone in a room; someone is there, but neither of us has to perform a conversation.
 
 **CHOICE**
 
-- **Sit with Ajja for a little longer.**  
-  He shifts slightly to make room. The two of us watch the road without speaking. When we stand, he asks whether I want to walk home together.
+- **Sit with Ajja for a little longer.** He shifts slightly to make room. The two of us listen to the radio without speaking.
+- **Ask him what he likes about the quiet hour.** He says there is no particular thing to do. That is the point. He can pause without needing to explain why.
+- **Say you would rather go inside.** Ajja accepts it. Leaving is not a rejection of the company.
+- **Tell him you are still getting used to being here for ordinary evenings.** He says that will happen gradually. A longer stay does not mean every day has to feel familiar at once.
 
-- **Ask him what he likes about this quiet hour.**  
-  He says there is no particular thing to do here. That is the point. He can pause without needing to explain why.
+We remain on the veranda until the radio programme changes. Ajja does not turn the moment into a lesson about the neighbourhood. It was simply an evening he wanted to share, with enough quiet left in it for both of us.
 
-- **Say you would rather walk home.**  
-  Ajja stands immediately. He does not treat leaving as a rejection of the company.
-
-- **Tell him you are still getting used to being here for ordinary evenings.**  
-  He says that will happen gradually. A longer stay does not mean every day has to feel familiar at once.
-
-We walk back towards the house. Ajja does not turn the moment into a lesson about the neighbourhood. It was simply an evening he wanted to share, with enough quiet left in it for both of us.
-
-The square was empty for a while. Nothing was missing from it.
 
 
 ## C2-33 — The quiet objection
