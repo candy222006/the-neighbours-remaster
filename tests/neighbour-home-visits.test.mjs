@@ -514,6 +514,9 @@ test('neighbour-home action time costs are classified centrally and exhaustively
   const handlerStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
   const handlerEnd = main.indexOf('\nfunction ', handlerStart + 10);
   const handler = main.slice(handlerStart, handlerEnd);
-  assert.match(handler, /if \(neighbourHomeActionConsumesTime\(action\)\) \{/);
+  const timeGate = handler.indexOf('if (neighbourHomeActionConsumesTime(action)) {');
+  const timeAdvance = handler.indexOf('advanceWorldTimeWithinNeighbourHomeVisit();');
+  const timeGateEnd = handler.indexOf('\n  }', timeGate);
+  assert.ok(timeGate >= 0 && timeAdvance > timeGate && timeAdvance < timeGateEnd, 'only actions inside the shared time-cost classification advance the clock');
   assert.equal((handler.match(/advanceWorldTimeWithinNeighbourHomeVisit\(\);/g) ?? []).length, 1, 'a time-costing home action advances exactly once');
 });
