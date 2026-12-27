@@ -1264,25 +1264,45 @@ C2-25 now shows Devika's revised trial notice alongside Kavitha and Sandeep's no
 **Provisional window:** Friday 26 June, afternoon.  
 **Location:** Town square.  
 **Cast:** Candy alone; no resident is required.  
-**Mainline role:** Let Candy approach the trial as an ordinary user, not as an organiser or assigned observer.
+**Mainline role:** Let Candy approach the trial as an ordinary user, not as an organiser or assigned observer. Bring the different kinds of information together without making him responsible for the result.
 
-The square looks almost unchanged. The bench is still where it was earlier in the week. The noticeboard has a cleaner sheet, but the old pinholes remain around its edges.
+The square looks almost unchanged. The bench is still where it was earlier in the week. The noticeboard has a cleaner sheet, but the old pinholes remain around its edges. A temporary mark sits beside the bench, faint enough that someone could miss it if they were not looking.
 
-A temporary mark sits beside the bench. I stop near it, then walk through the space as I normally would. The path is clear. From the entrance, the notice is easy to see. From the green-path side, I have to turn slightly to read it.
+I stop near the entrance and read the notice. It says the layout is being tried, not finalised. The walking route should remain clear. The bench may be adjusted. The review date is still waiting to be confirmed.
 
-I try the route once more, this time imagining someone sitting at the end of the bench. I cannot know exactly how much room they would leave. I can only see that the path and the seat affect each other.
+The page is easier to read than the first version. I can understand what is happening without knowing every conversation that led to it. I still do not know what the residents will decide afterwards, and the notice does not pretend otherwise.
+
+I walk through the space as I normally would. The path is clear. From the entrance, the notice is easy to see. From the green-path side, I have to turn slightly to read it. I stop beside the bench, then walk around it with enough distance to avoid brushing the edge.
+
+I sit for a moment. The shade is comfortable. From the seat, I can see the lane and the entrance. When I stand, the route looks narrower than it did while I was sitting. I try the approach from the other side. It is not difficult, but I notice that I naturally move closer to the tree.
+
+The drawings Ananya showed me come back to mind. They made the trade-off visible, but they could not tell me how it would feel to sit here and then stand up while someone else was passing. The photographs Meera considered taking could preserve a view, but they could not tell anyone what a person in the frame thought. The notice can explain the trial, but it cannot make every question disappear.
+
+I look at the temporary mark beside the bench. It is only a reference. It does not mean that every movement away from it is a mistake. Someone may need to shift the bench slightly to make room for a bag or to sit in a different patch of shade. The useful question is whether the route remains clear and whether the place still works for the people using it.
 
 The trial is meant to show what happens when people use the space. It is not a performance, and nobody is waiting for me to arrive with a report.
 
-**CHOICE**
+**CHOICE — What will you keep in mind tomorrow?**
 
-- **Decide to notice how the route feels when the bench is occupied.** Candy keeps the question in mind without planning to count people or monitor the square.
-- **Decide to notice the shade at a different hour.** The bench may feel useful at one time and exposed at another.
-- **Decide to leave the question open.** The trial may reveal something the residents have not thought to ask.
-- **Decide not to make the trial your responsibility.** The residents can observe the place while Candy goes about his own day.
+- **Notice how the route feels when the bench is occupied.**  
+  I keep the question in mind without planning to count people or monitor the square. If I happen to pass through while someone is sitting there, I can notice whether the route remains comfortable.
 
-I leave the square. Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
+- **Notice the shade at a different hour.**  
+  The bench may feel useful at one time and exposed at another. I do not need to measure the shade or photograph it; I can simply remember that a seat has more than one kind of use.
 
+- **Leave the question open.**  
+  The trial may reveal something the residents have not thought to ask. I do not need to decide in advance which result would count as success.
+
+- **Decide not to make the trial your responsibility.**  
+  The residents can observe the place while I go about my own day. I can use the square without turning every visit into an inspection.
+
+I walk towards the green path and look back once. The square is still a place where someone can sit, wait, cross or pause. Tomorrow may change how the residents understand it, but it does not have to become a special event.
+
+I do not promise myself that I will attend the trial for a certain amount of time. I do not volunteer to record anything. If I pass through, I will use the place as I normally would. If I do not, the residents can still learn from the people who are there.
+
+Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
+
+**Continuity and consequence:** This is a Candy-only preparation beat. It must not set attendance, observation or volunteer flags. The selected intention is a light callback, not a task tracker. The Saturday trial proceeds whether Candy attends or not.
 
 
 ## C2-37 — The hour after the first try
