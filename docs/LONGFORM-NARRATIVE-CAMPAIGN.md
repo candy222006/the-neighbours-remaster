@@ -471,3 +471,14 @@ The previous explicit-choice pass was 22,593 shortest / 27,115 average / 39,788 
 The earlier additive estimate is superseded. The current parser recognises the seven declared player-facing choice moments, selects one option per choice, excludes non-prompt flowing-dialogue variation blocks, counts only C2-28's afternoon mainline segment and uses C2-14's completed-C2-12 close. It returns **24,405 shortest / 25,280 average / 27,799 longest** section words (about 1 h 42 min / 1 h 45 min / 1 h 56 min at 240 wpm). This remains provisional because unresolved conditional/recovery text and stage directions are still included; it is not a verified route or measured playtime.
 
 The seven major choices remain C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60. C2-48 now leaves Tara's rehearsal decision to Tara, C2-59 leaves Meera's scope decision to Meera, and C2-53 leaves Devika's work boundary to Devika. No extra player menus are introduced.
+
+
+## Chapter Two refined selected-branch route estimate — 28 December 2026
+
+The earlier 24,405 / 25,280 / 27,799 figures are superseded; that first parser mishandled numbered choice lists and some conditional blocks. The revised parser follows all 39 designated mainline units, excludes optional C2-04/C2-13/C2-41 and C2-28's optional morning segment, chooses one branch at each of the seven major choices, selects one response per non-menu flowing-dialogue variation, and resolves the documented callbacks from preceding mainline scenes. It counts the newly expanded C2-28 afternoon segment (566 added words).
+
+- Shortest selected-branch route text: **37,397 words** (~2 h 36 min at 240 wpm).
+- Representative selected-branch route text: **37,770 words** (~2 h 37 min).
+- Longest selected-branch route text: **38,140 words** (~2 h 39 min).
+
+This is a script-text estimate, not a runtime route simulation or timed playthrough. It assumes all three core residents are introduced/available at C2-01 and C2-12 and that the full 39-unit mainline is experienced. The screenplay does not yet separate every rendered line from action-style prose, so do not call it an exact player-visible word count. The 72,000-word minimum remains 34,603 words above the shortest estimate.
