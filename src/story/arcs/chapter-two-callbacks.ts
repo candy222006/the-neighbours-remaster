@@ -78,9 +78,7 @@ export function getChapterTwoCallbackEvent(
           : 'She has chosen the order herself after laying the prints out several different ways.';
     const boundaryWasCrossed = has(flags, 'meera-arc-crossed-boundary') || has(flags, 'meera-arc-pressed-candid');
     const boundaryWasRepaired = has(flags, 'meera-arc-apologised') ||
-      has(flags, 'meera-arc-accepted-boundary') ||
-      has(flags, 'meera-arc-supported-boundary') ||
-      has(flags, 'meera-arc-creative-alternative');
+      has(flags, 'meera-arc-accepted-boundary');
     const boundary = boundaryWasCrossed && !boundaryWasRepaired
       ? 'She keeps the prints angled towards herself; she is willing to talk about the sequence, but not to have me handle them.'
       : boundaryWasRepaired
