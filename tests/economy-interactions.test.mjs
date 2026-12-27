@@ -14,11 +14,19 @@ const interactionSource = await readFile(new URL('../src/world/interactions.ts',
 const interactionUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(interactionSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText).toString('base64');
+const marketSource = await readFile(new URL('../src/world/market.ts', import.meta.url), 'utf8');
+const pharmacySource = await readFile(new URL('../src/world/pharmacy.ts', import.meta.url), 'utf8');
+const marketUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(marketSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText).toString('base64');
+const pharmacyUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(pharmacySource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText).toString('base64');
 const economySource = await readFile(new URL('../src/story/economy.ts', import.meta.url), 'utf8');
-const linkedEconomySource = economySource.replace(
-  "from '../world/interactions'",
-  "from '" + interactionUrl + "'"
-);
+const linkedEconomySource = economySource
+  .replace("from '../world/interactions'", "from '" + interactionUrl + "'")
+  .replace("from '../world/market'", "from '" + marketUrl + "'")
+  .replace("from '../world/pharmacy'", "from '" + pharmacyUrl + "'");
 const economy = await loadModule(linkedEconomySource);
 const { createEconomyState, purchaseStoreItem } = economy;
 
@@ -117,4 +125,45 @@ test('service expenses without inventory still use the same atomic engine and pr
   assert.equal(first.state.wallet, 35);
   assert.deepEqual(first.state.inventory, {});
   assert.equal(first.state.transactions[0].description, 'Ginger tea at the tea stall');
+});
+
+
+test('market and pharmacy purchases keep their item identity in the ledger and survive save normalization', () => {
+  const initial = createEconomyState(500);
+  const market = economy.recordExpense(initial, 30, 'Small bananas at the morning market', { itemId: 'market-bananas' });
+  assert.equal(market.ok, true);
+  assert.deepEqual(market.state.inventory, { 'market-bananas': 1 });
+  assert.equal(market.state.transactions[0].itemId, 'market-bananas');
+  assert.equal(market.state.transactions[0].quantity, 1);
+
+  const pharmacy = economy.recordExpense(market.state, 180, 'Everyday sunscreen at Sahana Pharmacy', { itemId: 'sunscreen' });
+  assert.equal(pharmacy.ok, true);
+  assert.deepEqual(pharmacy.state.inventory, { 'market-bananas': 1, sunscreen: 1 });
+  assert.equal(pharmacy.state.transactions[1].itemId, 'sunscreen');
+
+  const restored = economy.normalizeEconomyState(JSON.parse(JSON.stringify(pharmacy.state)));
+  assert.deepEqual(restored.inventory, { 'market-bananas': 1, sunscreen: 1 });
+  assert.deepEqual(restored.transactions.map(row => row.itemId), ['market-bananas', 'sunscreen']);
+  assert.deepEqual(restored.transactions.map(row => row.quantity), [1, 1]);
+});
+
+test('inventory normalization retains known shop goods, clamps quantities and rejects unknown item IDs', () => {
+  const restored = economy.normalizeEconomyState({
+    wallet: 120,
+    inventory: {
+      'parle-g': 2,
+      'market-coconut': 3,
+      'digital-thermometer': 1,
+      'unknown-item': 9,
+      'market-bananas': -1,
+      sunscreen: 1001
+    },
+    transactions: []
+  });
+  assert.deepEqual(restored.inventory, {
+    'parle-g': 2,
+    'market-coconut': 3,
+    'digital-thermometer': 1,
+    sunscreen: 999
+  });
 });
