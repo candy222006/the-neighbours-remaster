@@ -2692,6 +2692,7 @@ function renderDailyLife(): void {
       if (result.activity.id === 'visit-cafe' && !state.flags.includes('visited-cafe')) state.flags.push('visited-cafe');
       if (result.activity.id === 'visit-clothing-store' && !state.flags.includes('visited-clothing-store')) state.flags.push('visited-clothing-store');
       if (result.activity.id === 'visit-boutique' && !state.flags.includes('visited-boutique')) state.flags.push('visited-boutique');
+      if (result.activity.id === 'visit-boutique') state.world = travelToPlace(state.world, 'boutique');
       save(true);
       renderDailyLife();
       if (result.activity.id === 'visit-store') {
