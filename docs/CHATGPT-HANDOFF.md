@@ -1,3 +1,16 @@
+## Current handoff override — 27 December 2026 (campaign-first writing begins)
+
+- **Main baseline:** `fd8ce2e42c7b029e559d5731cb2904135cd0f39f`; latest main push verification run #52090408121 completed successfully.
+- **Branch:** `story/chapter-three-first-draft`.
+- **User direction:** write the complete campaign before spending time polishing earlier chapters scene by scene. Keep updates to meaningful milestones; do not send routine progress messages.
+- **Campaign target:** at least **8 hours of main-story playtime on a normal complete playthrough**, excluding free-roam, exploration, shopping, everyday activities, travel/idle time and other non-story play. This is a campaign-wide minimum, not a claim about current content. The earlier Chapter Two 5–6-hour planning target remains recorded separately; neither duration is verified.
+- **Production change:** continue writing forward through the campaign. Defer broad continuity, pacing, route-accessibility, voice, Kannada-English and dialogue-polish passes until the full campaign draft exists. Fix only structural/canon-breaking issues immediately.
+- **New screenplay:** `docs/CHAPTER-3-SCRIPT.md` — first-pass Chapter Three screenplay, 29 June–26 July 2026. It centres on Meera's monsoon town photo essay and interweaves independent work threads for Ananya, Devika, Isha, Rohan and Tara, with supporting scenes for the grandparents and Kiran. It reuses established locations and does not require new features or named NPCs.
+- **Boundaries:** screenplay is not locked canon, runtime implementation or schedule/flag contract. No tests or playthrough are claimed for this documentation-only draft.
+- **Next:** keep writing the remaining campaign chapters and their central character arcs; after the complete story exists, perform the consolidated continuity and pacing pass, then translate approved scenes into runtime.
+
+---
+
 ## Current handoff override — 27 December 2026 (C2-14 knowledge-gated close wording)
 
 - **Audit finding:** runtime `src/story/chapter-two-close.ts` correctly requires both a meeting flag and supporting personal-arc/choice knowledge before adding Meera, Devika or Ananya reflections. The C2-14 script wording could be read as adding those reflections after a meeting alone.
