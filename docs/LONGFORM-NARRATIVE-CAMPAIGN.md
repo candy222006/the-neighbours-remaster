@@ -9,6 +9,12 @@ The separate eight-hour normal-route target remains unmet. A stateful scene-body
 Current Chapter Three–Seven mainline estimates: Chapter Three 6,397 words / 13 anchors; Chapter Four 5,605 / 13; Chapter Five 3,710 / 8; Chapter Six 4,403 / 11; Chapter Seven 5,495 / 12. The next work must continue to add distinct central progression and develop the character arcs. Do not close the gap by relabelling every optional scene, using repetitive padding, or counting free-roam and everyday activities.
 
 The current work is screenplay-only. Chapters Three–Seven have no runtime scene keys, schedules, flags or resolver integration. Continue writing and selective consolidation, then build the runtime route/knowledge specifications. Do not claim normal-route playtime until route content is measured and playtested.
+## Chapter Two mainline expansion status — 27 December 2026
+
+The user-approved Chapter Two target remains **5–6 hours of main authored story on a normal playthrough**, excluding free-roam, travel, everyday activities and optional encounters. At 240 words per minute, that is 72,000–86,400 player-facing words on the shortest coherent route.
+
+A new screenplay-only document, `docs/CHAPTER-2-MAINLINE-EXPANSION.md`, now contains 26 provisional scene candidates (C2-15–C2-40), approximately **23,968 scene-body words** across dialogue, stage directions and choice branches. This is an initial writing pass, not a route count, and it does not meet the duration target. The new scenes are not implemented; their windows and fallback casting still need schedule/resolver reconciliation. Continue deepening the actual route rather than promoting optional scenes or counting mutually exclusive branches.
+
 ---
 
 **Status:** Production proposal; Chapter Two inclusion and 5–6-hour story-only target approved by the user on 27 December 2026; individual proposed scenes remain subject to canon/continuity review.  
