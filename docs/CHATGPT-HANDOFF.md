@@ -1412,3 +1412,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Files:** `src/story/arcs/chapter-two-callbacks.ts`, `tests/chapter-two-meera-callback-boundary.test.mjs`, this handoff.
 - **Verification:** PR #207 exact-head CI #52081851441 passed all 451 tests, TypeScript checking and production build; merged to main as `c34a93448a1caa57fe24807cf539b736de7f4312`. No manual playthrough or Android-device test claimed.
 - **Next:** continue remaining Chapter Two route/knowledge audit.
+
+## Current handoff override — 27 December 2026 (C2-13 personal-arc priority coverage)
+
+- **Branch:** `story/chapter-two-callback-priority-coverage`, based on main after PR #207 and its handoff update.
+- **Audit gap:** integrated-resolver tests protected Tara, Kabir and Deepa priority, but did not explicitly prove Meera's and Devika's final personal-arc scenes resolve before their same-window C2-13 callbacks.
+- **Coverage added:** both residents must be scheduled and present; their final arc ending wins while incomplete, and the callback becomes available after the matching completion flag is recorded.
+- **Scope:** test-only addition to `tests/chapter-two-callbacks.test.mjs` plus this handoff. No runtime or dialogue changes.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** verify exact-head CI, then continue remaining Chapter Two route and knowledge audit.
