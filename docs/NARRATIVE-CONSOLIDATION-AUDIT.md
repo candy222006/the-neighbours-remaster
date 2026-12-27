@@ -681,3 +681,10 @@ This is a full-attendance content sweep, not a mandatory/typical route or a veri
 ### Next acceptance gate
 
 Continue expanding the actual mainline story through Meera's independent photo essay and Ananya's client-room progression, then revisit the remaining short scenes only where a distinct character decision, relationship change or consequence is missing. Recalculate with the same parser after each batch. Keep environment-art production on Avi's creative-director worklist; do not review Mira's systems/features until Candy explicitly authorizes that phase.
+
+
+## Latest Chapter Two route update — 28 December 2026 (C2-25 and C2-57)
+
+C2-25 gained 44 words by displaying Kavitha and Sandeep's exact self-contained availability note. C2-57 gained 575 words showing Nandini's own room-corner/course thinking and Amma's independent evening walk and friendship. These additions do not create new choices, promises, schedules or Candy responsibilities.
+
+Current selected-branch route-text estimates: **39,041 shortest / 39,414 representative / 39,784 longest** (about **2 h 43 min / 2 h 44 min / 2 h 46 min** at 240 wpm). Full-section inventory: **50,335 words** across 39 designated mainline units. The 72,000-word minimum remains **32,959 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
