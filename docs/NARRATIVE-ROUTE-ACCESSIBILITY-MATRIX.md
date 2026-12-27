@@ -294,3 +294,12 @@ Current selected-branch route-text estimates: **38,230 shortest / 38,603 represe
 C2-29 gained 192 words showing two unnamed passers-by using the tree-side shade for brief pauses without taking the bench. This adds a distinct everyday use of the square without a new named character, designated waiting area or persistent flag.
 
 Current selected-branch route-text estimates: **38,422 shortest / 38,795 representative / 39,165 longest** (about **2 h 40 min / 2 h 42 min / 2 h 43 min** at 240 wpm). Full-section inventory: **49,716 words** across 39 designated mainline units. The 72,000-word minimum remains **33,578 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Chapter Two corrected full-attendance content and knowledge audit — 28 December 2026
+
+The corrected Chapter Two parser returns **38,576 / 38,760 / 38,832 words** for shortest / representative / longest choice-text combinations across all 39 designated mainline scene units (about 2 h 41 min / 2 h 42 min / 2 h 42 min at 240 wpm). This is not a mandatory route or measured playtime. It assumes every designated mainline scene is attended, includes both C2-28 periods, chooses one of seven major-choice branches and one valid callback path per state, and uses the full authored cast at C2-01/C2-12. It excludes writer-only dialogue variations, first-meeting recovery alternatives, author notes, continuity notes, C2-04/C2-13/C2-41 and integrated legacy material. Missed scenes and cast-presence gates make a real route shorter.
+
+The updated Chapter Two knowledge paths are recorded in `CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`. The essential guards are: Meera's first meeting can recover at C2-17, C2-28 or C2-47; Rohan at C2-58 or C2-26; Tara at C2-48 or C2-37; Isha at C2-49 or C2-60. C2-47's consent callback, C2-26's Rohan invitation callback, C2-37's Tara rehearsal callback and C2-60's Isha noticeboard callback each select exactly one attended/missed path. C2-60 requires an actual conversation with Isha in C2-22, not merely reading the notice while she is absent. C2-61 remains missable and C3-02 must introduce Meera's essay without false shared memory when it is missed. C2-14 reflects whether C2-12 was completed, not whether Candy missed the entire shared-space thread.
+
+Chapter Two's 5–6-hour content target remains unmet. Continue mainline expansion through distinct character arcs; do not use optional attendance or exploration to disguise the gap.
