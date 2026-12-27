@@ -34,3 +34,14 @@ test('restored neighbour-room access uses the same normalized flags retained in 
   assert.match(restore, /invited: state\.flags\.includes\('home-invited:'/);
   assert.doesNotMatch(restore, /invited: typeof candidate\.flags === 'object'[\s\S]{0,180}candidate\.flags\.includes\('home-invited:'/);
 });
+
+
+test('save restoration retains valid neighbour invitations beyond the general 500-flag cap', () => {
+  const restoreStart = main.indexOf('function restoreSave(raw: string): boolean');
+  const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
+  const restore = main.slice(restoreStart, restoreEnd);
+  assert.match(main, /retainNeighbourHomeInvitationFlags/);
+  assert.match(restore, /const rawFlags = Array\.isArray\(candidate\.flags\)/);
+  assert.match(restore, /retainNeighbourHomeInvitationFlags\(rawFlags, rawFlags\.slice\(0, 500\)\)/);
+  assert.match(restore, /invited: state\.flags\.includes\('home-invited:'/);
+});
