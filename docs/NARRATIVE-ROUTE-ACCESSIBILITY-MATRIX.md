@@ -253,3 +253,8 @@ C2-61, “The town between showers,” is now a screenplay-only mainline anchor 
 ## Chapter Two fresh section-count note — 28 December 2026
 
 The approximate 49,453-word figure is superseded by a fresh parser count of **48,146 section words across 39 designated mainline screenplay sections**, including C2-61. The count includes all authored branches, stage directions, metadata and continuity notes; it is not a player route. The previous 22,593 shortest explicit-choice estimate predates C2-61 and remains provisional until route accessibility and missed-scene recovery are modelled.
+
+
+## Provisional route estimate after C2-61 — 28 December 2026
+
+Adding C2-61's full 1,272 section words to the earlier Chapter Two explicit-choice pass gives a provisional 23,865 shortest / 28,387 average / 41,060 longest estimate. This is an additive approximation only, not a rerun of route branches or a player-facing word count. The next parser pass must model conditional availability and missed-scene recovery.
