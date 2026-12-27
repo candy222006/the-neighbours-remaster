@@ -13,7 +13,7 @@ The current work is screenplay-only. Chapters Three–Seven have no runtime scen
 
 The user-approved Chapter Two target remains **5–6 hours of main authored story on a normal playthrough**, excluding free-roam, travel, everyday activities and optional encounters. At 240 words per minute, that is 72,000–86,400 player-facing words on the shortest coherent route.
 
-A new screenplay-only document, `docs/CHAPTER-2-MAINLINE-EXPANSION.md`, now contains 26 provisional scene candidates (C2-15–C2-40), approximately **23,968 scene-body words** across dialogue, stage directions and choice branches. This is an initial writing pass, not a route count, and it does not meet the duration target. The new scenes are not implemented; their windows and fallback casting still need schedule/resolver reconciliation. Continue deepening the actual route rather than promoting optional scenes or counting mutually exclusive branches.
+A new screenplay-only document, `docs/CHAPTER-2-MAINLINE-EXPANSION.md`, now contains 26 provisional scene candidates (C2-15–C2-40), approximately **24,041 scene-body words** across dialogue, stage directions and choice branches. This is an initial writing pass, not a route count, and it does not meet the duration target. The new scenes are not implemented; their windows and fallback casting still need schedule/resolver reconciliation. Continue deepening the actual route rather than promoting optional scenes or counting mutually exclusive branches.
 
 ---
 
