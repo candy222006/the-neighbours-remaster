@@ -273,3 +273,10 @@ C2-48/C2-37 now let Tara independently choose to bring both versions to rehearsa
 - **Current selected-branch route-text estimate:** 37,397 shortest / 37,770 representative / 38,140 longest (about 2 h 36 min / 2 h 37 min / 2 h 39 min at 240 wpm). It assumes the full 39-unit route and all three core shared-space residents available at C2-01/C2-12. This is not a runtime simulation or timed playthrough; rendered narration is not perfectly separable from action-style prose in the screenplay.
 - **C2-28 expansion:** added 566 words to the afternoon busy-view segment. The added beat lets Candy read the temporary notice, observe different ordinary uses of the open patch and understand why a clear route, a usable seat and an unassigned open area are separate questions. No extra choice, named NPC, responsibility or permanent layout decision was introduced.
 - **Duration gap:** the 72,000-word Chapter Two minimum remains 34,603 words above the shortest estimate. Continue distinct mainline development; do not pad or promote optional scenes.
+
+
+## Latest Chapter Two route update — 28 December 2026
+
+Two unbranched mainline additions increased the refined route baseline by 697 words: C2-36 gained a 301-word noticeboard encounter that keeps Candy an ordinary passer-by, and C2-48 gained a 396-word rehearsal-process beat that deepens Tara's distinction between listening alone and playing with the group. Current selected-branch route-text estimates are **38,094 shortest / 38,467 representative / 38,837 longest** (about **2 h 39 min / 2 h 40 min / 2 h 42 min** at 240 wpm). The full screenplay-section inventory is **49,388 words** across 39 designated mainline units, including all branches and author-facing text.
+
+The 72,000-word Chapter Two minimum remains **33,906 words above the shortest estimate**. These are screenplay estimates, not runtime simulation or timed playthrough results. Continue meaningful mainline development; do not count optional content or add repetitive filler.
