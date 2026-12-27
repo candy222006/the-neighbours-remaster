@@ -8,7 +8,8 @@
 - **Initial audit:** `docs/NARRATIVE-CONSOLIDATION-AUDIT.md` records chapter inventory, repeated-beat clusters, Chapter Two resolver/route facts, date gaps and route/playtime evidence limits.
 - **Route/knowledge plan:** `docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md` records each chapter's intended mainline spine, required knowledge/recovery, current Chapter Two schedule windows and cross-chapter acceptance gates. Chapters Three–Seven remain draft-only.
 - **Preflight ID corrections:** Chapter Four sixth-pass scenes now use `C4-U01`–`C4-U08`; Chapter Six sixth-pass scenes now use `C6-U01`–`C6-U06`. These avoid collisions with earlier passes; no runtime IDs changed.
-- **Next:** selective scene consolidation against the route matrix, starting with Chapter Three's Ananya/Meera threads, Chapter Four's Nandini project, Chapter Five's shared-space/Kabir threads, Chapter Six's outing and Chapter Seven's repeated closure beats. Then convert accepted material into explicit runtime scene/knowledge/schedule specifications.
+- **Consolidation progress:** Chapter Three's Ananya/Tara/Meera follow-through has been folded into C3-11/C3-13/C3-14; Chapter Four's Nandini/family-visit beats into C4-15/C4-17; Chapter Five's fixed-duty and open-afternoon outcomes into C5-14/C5-20. Redundant Chapter Two and Chapter Seven candidates were rejected as separate scenes; Chapter Six duplicates remain held. Details are in the consolidation audit and expansion-draft status log.
+- **Next:** continue selective consolidation against the route matrix, then convert accepted material into explicit runtime scene/knowledge/schedule specifications.
 - **Scope:** documentation-only. No runtime scenes, flags, schedules, save data, features or assets changed. No playthrough, Android validation or playtime result is claimed.
 
 ## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
