@@ -618,6 +618,7 @@ test('save system migrates previous versions and older slots to version ten', as
   assert.match(source, /neighbours-remaster-slot-v9-/);
   assert.match(source, /neighbours-remaster-slot-v8-/);
   assert.match(source, /PREVIOUS_SLOT_KEY_PREFIXES/);
+  assert.match(source, /copyForwardSaveSlots\(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES\)/);
   assert.match(source, /const SLOT_COUNT = 5/);
   assert.match(source, /legacy && !localStorage\.getItem\(slotStorageKey\('slot-1'\)\)/);
   assert.match(source, /version: 10/);
