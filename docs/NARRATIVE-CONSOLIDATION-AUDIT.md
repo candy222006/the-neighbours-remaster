@@ -480,3 +480,8 @@ One classification correction is applied to the master script: **C2-04 is option
 ## Chapter Two schedule verification addendum — 27 December 2026
 
 The Chapter Two mainline scene windows were checked against `src/world/daily-loop.ts`. Two manuscript mismatches were corrected: C2-17 now uses Wednesday 17 June morning, when Meera is scheduled at the green path; C2-55 now describes Ajja's Friday-afternoon lake walk and afternoon light. Leela's Tuesday-afternoon market appearance in C2-50 remains a brief greeting because her schedule marks her busy packing. Other named-character windows in the route matrix align with the current schedule. The first-match resolver priority still requires later collision tests; presence alone does not prove an event can win its slot.
+
+
+## Chapter Two duplicate-beat correction — Kabir's model
+
+Rewrote optional C2-41 as a bus-stop/access follow-up to C2-20's road-turn test. It no longer repeats the narrow-road/open-patch problem. If C2-20 was missed, C2-41 includes only a short state recovery; if seen, the optional scene advances Kabir's model by one separate decision. This keeps the Sunday alternate route distinct without making it mandatory.
