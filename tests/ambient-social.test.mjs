@@ -152,6 +152,6 @@ test('joining an ambient conversation is optional, one-shot for that world day a
   assert.deepEqual(social.resolveAmbientSocialConversation('SATURDAY', 'AFTERNOON', 'square', flags, 26), event);
   assert.equal(flags.includes(event.joinEvent.completeFlag), false);
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /state\\.flags\\.includes\\(joinEvent\\.completeFlag\\)/);
-  assert.match(main, /state\\.flags\\.includes\\(marketJoinEvent\\.completeFlag\\)/);
+  assert.match(main, /state\.flags\.includes\(joinEvent\.completeFlag\)/);
+  assert.match(main, /state\.flags\.includes\(marketJoinEvent\.completeFlag\)/);
 });
