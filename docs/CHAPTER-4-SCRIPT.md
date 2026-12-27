@@ -107,8 +107,8 @@ She asks whether the grandparents seem well. Candy can answer from what he has a
 The call ends with a possible date, not a fixed itinerary.
 
 ## C4-03 — The calendar on the fridge
-**Window:** Week One, optional.  
-**Location:** Nayak home.  
+**Window:** Week One, Friday evening; optional.  
+**Location:** Nayak home, when Tara and Rohan share their established home window.  
 **Cast:** Tara, Rohan; Candy.
 
 A paper calendar is on the fridge. Tara has marked a college rehearsal and a group meeting. Rohan has added a game night with friends, then crossed it out and written a different date.
@@ -134,7 +134,7 @@ Tara says she has agreed to help with a college music-group activity, but the re
 The scene ends with Tara sending a message asking whether the rehearsal can start a little earlier. The answer is not shown; she will make a decision when she has it.
 
 ## C4-04 — The job that wants the whole week
-**Window:** Week One or Two, main story anchor.  
+**Window:** Week Two, Monday evening; main story anchor.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy. This scene establishes the assignment question without requiring an optional Chapter Three conversation.
 
@@ -159,7 +159,7 @@ She is considering whether to ask for a narrower brief, decline, or accept and m
 Meera drafts a question about the scope. She has not accepted or declined.
 
 ## C4-05 — A limit written down
-**Window:** Week Two, optional.  
+**Window:** Week Two, Thursday evening; optional.  
 **Location:** Devika's home.  
 **Cast:** Devika; Candy.
 
@@ -268,7 +268,7 @@ The first evening is ordinary. Lakshmi is present, but she has not surrendered h
 
 
 ## C4-07 — The walk that stays hers
-**Window:** Week Three, main story anchor.  
+**Window:** Week Three, Tuesday morning; main story anchor.  
 **Location:** Existing green walking path.  
 **Cast:** Lakshmi, Candy; Ajja may join only if the scene's setup establishes that he chose to come.
 
@@ -338,7 +338,7 @@ At the end of the path, Lakshmi pauses to look back at the stretch they have wal
 If Candy joined her, she thanks him for coming. If he chose to leave her to the walk, the scene still gives her the same independent morning; the later conversation is simply the short version she shares at home. The walk does not advance or complete any of Lakshmi's separate phone-call stages.
 
 ## C4-08 — A room for one afternoon
-**Window:** Week Three, optional.  
+**Window:** Week Three, Thursday afternoon; optional.  
 **Location:** Grandparents' home, dining room.  
 **Cast:** Lakshmi, Ajji, Candy.
 
@@ -480,7 +480,7 @@ Lakshmi suggests that they eat in two small sittings if necessary. Nandini says 
 The scene resolves with a meal that is less symmetrical than planned. People still share the table at different moments. Nobody is punished for being late.
 
 ## C4-11 — The answer Ananya gives
-**Window:** Week Four or Five, optional.  
+**Window:** Week Four, Tuesday morning; optional.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.
 
@@ -501,7 +501,7 @@ She has already sent a message offering two alternative times. She is not angry 
 Ananya returns to her work. The client outcome is not assumed.
 
 ## C4-12 — A different kind of assignment
-**Window:** Week Five, main story anchor.  
+**Window:** Week Five, Monday evening; main story anchor.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy. If Candy missed C4-04, Meera briefly recaps the enquiry and her request to narrow its scope.
 
@@ -640,7 +640,7 @@ She sends the draft to Deepa and closes the notebook. The scene closes on a prop
 
 
 ## C4-14 — A deadline and a door left open
-**Window:** Week Six, optional.  
+**Window:** Week Six, Thursday evening; optional.  
 **Location:** Devika's home.  
 **Cast:** Devika; Candy.
 
@@ -661,7 +661,7 @@ She is considering whether to offer one short clarification or leave the matter 
 Devika sends a final, courteous message. She returns to her work with visible relief, but not triumph.
 
 ## C4-15 — An hour that belongs to Nandini
-**Window:** Week Six, main story anchor.  
+**Window:** Week Six, Wednesday afternoon; main story anchor.  
 **Location:** Grandparents' home, veranda or quiet sitting area.  
 **Cast:** Nandini; Candy. This scene stands on its own and does not require an earlier optional family call or project conversation.
 
@@ -736,8 +736,8 @@ This scene does not claim completion of an existing optional family-call stage. 
 
 
 ## C4-16 — Ajja's afternoon
-**Window:** Week Seven, optional.  
-**Location:** Existing lakeside route or grandparents' veranda.  
+**Window:** Week Seven, Sunday afternoon; optional.  
+**Location:** Existing lakeside route.  
 **Cast:** Ajja; Candy.
 
 Ajja has decided not to join a neighbourhood errand he would usually take on. Someone else is handling it, and he has chosen to keep the afternoon free.
@@ -759,7 +759,7 @@ He says the difference is important. He likes being useful, but he has begun to 
 Ajja settles with his newspaper. Candy can stay or leave. The scene should allow silence.
 
 ## C4-20 — Work that fits inside a week
-**Window:** Week Seven, after C4-12.  
+**Window:** Week Seven, Monday evening, after C4-12.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
 **Thread:** Meera begins the narrower paid assignment and sees what the compromise actually costs.
