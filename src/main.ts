@@ -2641,7 +2641,7 @@ function renderDailyLife(): void {
         'visit-market': 'market',
         'visit-cafe': 'cafe',
         'visit-clothing-store': 'clothing-store'
-      };
+      } as const;
       const firstVisitDestination = firstVisitDestinations[result.activity.id as keyof typeof firstVisitDestinations];
       if (firstVisitDestination) state.world = travelToPlace(state.world, firstVisitDestination);
       save(true);
