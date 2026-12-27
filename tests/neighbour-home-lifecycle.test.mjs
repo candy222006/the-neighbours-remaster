@@ -60,13 +60,14 @@ test('restoring a valid active visit raises its household high-water counter', (
 });
 
 
-test('all time advances while a neighbour visit is active keep its snapshot on the current day', () => {
+test('all time advances while a neighbour visit is active keep its snapshot on the current day', async () => {
   const syncStart = main.indexOf('function advanceWorldTimeWithinNeighbourHomeVisit(): void');
   const syncEnd = main.indexOf('\nfunction performNeighbourHomeAction', syncStart);
   const sync = main.slice(syncStart, syncEnd);
   assert.match(sync, /state\.world = advanceWorldTime\(state\.world\)/);
   assert.match(sync, /activeNeighbourVisit = synchronizeNeighbourHomeVisitDay\(activeNeighbourVisit, state\.world\.dayIndex\)/);
-  assert.match(main, /function synchronizeNeighbourHomeVisitDay/);
+  const visits = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
+  assert.match(visits, /export function synchronizeNeighbourHomeVisitDay/);
 
   const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
   const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
