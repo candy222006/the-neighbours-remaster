@@ -39,6 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { deleteComputerNotebook, getComputerNotebooks, MAX_NOTEBOOK_BODY, MAX_NOTEBOOK_TITLE, saveComputerNotebook } from './world/computer-notebooks';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -208,7 +209,8 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 ];
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
 let selectedPhoneCalendarDay = '';
-let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
+let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' | 'notebooks' = 'desktop';
+let activeComputerNotebookId = '';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -3147,7 +3149,8 @@ function renderComputerDesktop(): void {
     { id: 'projects', title: 'PROJECTS', detail: 'Personal work and saved tasks', icon: '▤' },
     { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
     { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' },
-    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' }
+    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' },
+    { id: 'notebooks', title: 'NOTEBOOKS', detail: 'Organise longer notes and ideas', icon: '▤' }
   ] as const;
   for (const app of apps) {
     const button = document.createElement('button');
@@ -3181,7 +3184,7 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes'): void {
+function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes' | 'notebooks'): void {
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -3198,6 +3201,7 @@ function renderComputerApp(): void {
   else if (activeComputerApp === 'browser') renderComputerBrowser(content);
   else if (activeComputerApp === 'files') renderComputerFiles(content);
   else if (activeComputerApp === 'notes') renderComputerNotes(content);
+  else if (activeComputerApp === 'notebooks') renderComputerNotebooks(content);
 }
 
 function renderComputerProjects(container: HTMLElement): void {
@@ -3230,6 +3234,106 @@ function renderComputerProjects(container: HTMLElement): void {
     card.append(title, detail, action);
     container.append(card);
   }
+}
+
+function renderComputerNotebooks(container: HTMLElement): void {
+  const notebooks = getComputerNotebooks(state.flags);
+  const heading = document.createElement('h3');
+  heading.textContent = 'Notebooks';
+  const intro = document.createElement('p');
+  intro.textContent = 'A small collection of private notebooks for longer ideas, plans and lists. Everything stays in this save slot and works offline.';
+  const create = document.createElement('button');
+  create.type = 'button';
+  create.textContent = 'NEW NOTEBOOK';
+  create.disabled = notebooks.length >= 20;
+  create.addEventListener('click', () => {
+    const id = 'notebook-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8);
+    const result = saveComputerNotebook(state.flags, { id, title: 'Untitled notebook', body: '', updatedAt: Date.now() });
+    if (!result.saved) { toast('Notebook limit reached.'); return; }
+    state.flags = result.flags;
+    activeComputerNotebookId = id;
+    save(true);
+    renderComputerApp();
+  });
+  container.append(heading, intro, create);
+  if (!notebooks.length) {
+    const empty = document.createElement('p');
+    empty.className = 'computer-notebook-empty';
+    empty.textContent = 'No notebooks yet. Create one for an idea, a project or a list you want to keep.';
+    container.append(empty);
+    return;
+  }
+  if (activeComputerNotebookId) {
+    const selected = notebooks.find(item => item.id === activeComputerNotebookId);
+    if (selected) {
+      const editor = document.createElement('section');
+      editor.className = 'computer-notebook-editor';
+      const title = document.createElement('input');
+      title.type = 'text';
+      title.maxLength = MAX_NOTEBOOK_TITLE;
+      title.value = selected.title;
+      title.setAttribute('aria-label', 'Notebook title');
+      title.placeholder = 'Notebook title';
+      const body = document.createElement('textarea');
+      body.maxLength = MAX_NOTEBOOK_BODY;
+      body.rows = 12;
+      body.value = selected.body;
+      body.placeholder = 'Start writing…';
+      body.setAttribute('aria-label', 'Notebook content');
+      const actions = document.createElement('div');
+      actions.className = 'computer-notebook-actions';
+      const saveButton = document.createElement('button');
+      saveButton.type = 'button';
+      saveButton.textContent = 'SAVE NOTEBOOK';
+      saveButton.addEventListener('click', () => {
+        const result = saveComputerNotebook(state.flags, { id: selected.id, title: title.value, body: body.value, updatedAt: Date.now() });
+        if (!result.saved) { toast('Check the title and content length.'); return; }
+        state.flags = result.flags;
+        state.history.push('Computer — updated notebook: ' + title.value.trim() + '.');
+        save(true);
+        toast('Notebook saved.');
+        renderComputerApp();
+      });
+      const deleteButton = document.createElement('button');
+      deleteButton.type = 'button';
+      deleteButton.textContent = 'DELETE';
+      deleteButton.addEventListener('click', () => {
+        state.flags = deleteComputerNotebook(state.flags, selected.id);
+        activeComputerNotebookId = '';
+        save(true);
+        renderComputerApp();
+        toast('Notebook deleted.');
+      });
+      const back = document.createElement('button');
+      back.type = 'button';
+      back.textContent = 'ALL NOTEBOOKS';
+      back.addEventListener('click', () => { activeComputerNotebookId = ''; renderComputerApp(); });
+      actions.append(saveButton, back, deleteButton);
+      editor.append(title, body, actions);
+      container.append(editor);
+      return;
+    }
+    activeComputerNotebookId = '';
+  }
+  const list = document.createElement('div');
+  list.className = 'computer-notebook-list';
+  for (const notebook of notebooks) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const name = document.createElement('strong');
+    name.textContent = notebook.title;
+    const preview = document.createElement('p');
+    preview.textContent = notebook.body.trim().slice(0, 150) || 'No writing yet.';
+    const updated = document.createElement('small');
+    updated.textContent = 'UPDATED ' + new Date(notebook.updatedAt).toLocaleString();
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = 'OPEN NOTEBOOK';
+    open.addEventListener('click', () => { activeComputerNotebookId = notebook.id; renderComputerApp(); });
+    card.append(name, preview, updated, open);
+    list.append(card);
+  }
+  container.append(list);
 }
 
 function renderComputerNotes(container: HTMLElement): void {

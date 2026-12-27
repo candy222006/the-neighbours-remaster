@@ -1,3 +1,7 @@
+## Computer notebooks — 27 December 2026
+
+The desktop gains a separate Notebooks app alongside the original single-note app. Players can create up to 20 named documents, edit longer text, review previews and delete individual notebooks. Records are stored in the existing per-save `flags` collection, with validation and malformed-record tolerance; no save-schema migration, network dependency, story changes or time advancement.
+
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
 PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.
@@ -340,7 +344,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Local files with story-unlocked documents.
 - [x] Games entry point reuses the current gaming activity flow.
 - [x] Editable Notes app with persistent text.
-- [ ] Multiple notes/notebooks, richer file management and a proper personal-project workspace.
+- [~] Multiple notes/notebooks: the computer now has an offline, save-slot-backed Notebooks app with up to 20 editable documents, title/body validation, previews, update ordering and deletion. Richer file management and a fuller personal-project workspace remain outstanding.
 - [ ] Email/messaging and more substantial computer-based activities.
 - [ ] Media player and additional game activities where they support the life-simulation experience.
 - [ ] Share relevant fictional content between computer and phone where it makes narrative sense.

@@ -1,3 +1,11 @@
+## Current handoff override — 27 December 2026 (computer notebooks)
+
+- **Branch:** `feature/computer-notebooks`, based on main `c826c4c301bae658492c2b7e5fc8874bf54b4787`.
+- **Implementation:** adds `src/world/computer-notebooks.ts` with validated save-flag CRUD; `src/main.ts` adds a desktop Notebooks launcher and multi-document editor; `src/style.css` adds responsive editor/list styling; `tests/computer-notebooks.test.mjs` covers persistence, sorting, validation, malformed data, deletion and the 20-notebook cap.
+- **Boundaries:** save-slot scoped, offline, no save-schema migration, no world-time advancement and no story/relationship edits. Existing single-note app remains untouched.
+- **Status:** branch implementation committed; draft PR and CI to follow. No manual playthrough or Android-device test claimed.
+- **Next:** finish email/messaging or richer file management after exact-head verification.
+
 ## Current handoff override — 27 December 2026 (C2-14 knowledge-gated close wording)
 
 - **Audit finding:** runtime `src/story/chapter-two-close.ts` correctly requires both a meeting flag and supporting personal-arc/choice knowledge before adding Meera, Devika or Ananya reflections. The C2-14 script wording could be read as adding those reflections after a meeting alone.
