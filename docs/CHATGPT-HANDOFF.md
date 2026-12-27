@@ -6,7 +6,7 @@
 - **Ambient social Phase 2:** add deterministic, schedule-grounded conversations between Ajja/Ajji at home (morning/evening); Meera/Devika/Ananya at the square after both the shared-space trial and Chapter Two close; and Tara/Isha/Rohan at Corner Café on Wednesday evenings after Chapter Two close. Tara and Isha gain a post-close Wednesday-evening café routine alongside Rohan's existing café schedule; Rohan's Saturday-evening Nayak-home routine remains unchanged. Overhearing is free. Joining opens a one-shot time-costed personal event, records a journal entry and does not change relationship statistics. The market exchange also gains a join action.
 - **Existing one-to-one social interaction:** the daily “spend a few minutes” interaction already supports Candy chatting with Rohan and other available residents; do not duplicate it.
 - **Architecture boundary:** the resolver remains deterministic and stateless, using existing schedules/presence. It does not add persistent NPC-NPC memories, a second relationship graph, continuous simulation or pet entities. Those are later phases.
-- **Verification:** exact-head CI pending. No manual playthrough or Android device test claimed.
+- **Verification:** exact-head CI #52030102187 passed all 403 tests, story/relationship validation, TypeScript checking and production build. No manual playthrough or Android device test claimed.
 - **Coordination:** Avi posted on PR #153 that this branch owns the listed runtime files until merge. Mira's pet-research document remains independent; PR #153 audio work remains paused.
 - **Next:** run exact-head CI, resolve failures, then merge only when green. Afterward, continue the wider social simulation with explicit NPC social memory only as a separately designed slice.
 
