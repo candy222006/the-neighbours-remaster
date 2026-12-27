@@ -869,3 +869,13 @@ The cross-midnight audit found one bypass in an otherwise-correct rollover path:
 - No merge or review request was made; Avi remains the merge decision-maker.
 
 Recalculate this estimate whenever a phase reaches a documented acceptance milestone. Do not count authored-but-unexecuted tests or unmerged work as verified completion.
+
+
+### Phase 1 six-home directory integrity coverage — 28 Dec 2026
+
+The Phase 1 audit found that the canonical six-principal-house directory already had a validator for duplicate house IDs, duplicate resident ownership, missing residents and invalid interior links, but the navigation regression suite did not call it directly. Added a regression test that validates all six authored house IDs, checks each has residents, and confirms each neighbour-home entry resolves to the matching household schedule key.
+
+- Regression commit: 14dcba1d5e4d09a8fb97ace13957fe97aaf9fa7f.
+- Latest #267 exact head: 14dcba1d5e4d09a8fb97ace13957fe97aaf9fa7f; 67 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
+- This is an authored regression test only. It has not been executed. No exact-head CI, local build, manual playthrough, Android-device test or merge is claimed.
+- Overall roadmap estimate remains approximately 16%; this test addition does not change phase acceptance or verified completion.
