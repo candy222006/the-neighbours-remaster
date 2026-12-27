@@ -103,6 +103,40 @@ export function endNeighbourHomeVisit(_state: NeighbourHomeVisit | null): Neighb
   return null;
 }
 
+/** Restore a saved visit only when its household, room, day and access still agree. */
+export function restoreNeighbourHomeVisitSnapshot(
+  raw: unknown,
+  dayIndex: number,
+  access: NeighbourHomeAccess
+): NeighbourHomeVisit | null {
+  if (typeof raw !== 'string' || raw.length > 12000) return null;
+  try {
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== 'object') return null;
+    const value = parsed as Record<string, unknown>;
+    if (typeof value.homeId !== 'string' || typeof value.roomId !== 'string') return null;
+    if (!Number.isInteger(value.dayIndex) || value.dayIndex !== dayIndex) return null;
+    if (!Number.isInteger(value.visitNumber) || (value.visitNumber as number) < 1) return null;
+    if (!Array.isArray(value.completedActions) || value.completedActions.length > 500) return null;
+    const home = getNeighbourHome(value.homeId as NeighbourHouseId);
+    if (!home) return null;
+    const room = getNeighbourRoom(home.id, value.roomId);
+    if (!room || !canEnterNeighbourRoom(room, access)) return null;
+    const completedActions = value.completedActions.filter((item): item is string =>
+      typeof item === 'string' && item.length <= 300
+    );
+    return {
+      homeId: home.id,
+      roomId: room.id,
+      dayIndex,
+      visitNumber: value.visitNumber as number,
+      completedActions: [...new Set(completedActions)]
+    };
+  } catch {
+    return null;
+  }
+}
+
 /** A compact, serialisable snapshot suitable for the existing save flags. */
 export function getNeighbourHomeVisitSnapshot(state: NeighbourHomeVisit | null): string | null {
   if (!state) return null;
