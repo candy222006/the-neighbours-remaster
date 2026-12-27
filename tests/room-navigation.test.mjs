@@ -121,6 +121,23 @@ test('the six principal-house directory stays aligned with authored homes and re
       assert.deepEqual(schedule.residentIds, house.residentIds, house.id + ' schedule residents must match the canonical house directory');
     }
   }
+
+  const dailyLoopSource = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
+  const dailyLoop = await import(moduleUrl(await compile(dailyLoopSource)));
+  const grandparents = neighbours.getPrincipalHouse('grandparents-home');
+  for (const residentId of grandparents.residentIds) {
+    let hasAvailableHomeWindow = false;
+    for (let dayIndex = 7; dayIndex < 14; dayIndex += 1) {
+      const day = dailyLoop.WORLD_DAYS[dayIndex % dailyLoop.WORLD_DAYS.length];
+      for (const period of dailyLoop.WORLD_PERIODS) {
+        const residentsAtHome = dailyLoop.peopleAt(day, period, 'home', [], dayIndex);
+        if (residentsAtHome.some(person => person.id === residentId && person.status === 'around')) {
+          hasAvailableHomeWindow = true;
+        }
+      }
+    }
+    assert.equal(hasAvailableHomeWindow, true, residentId + ' must have an around-at-home window in free-roam week two');
+  }
 });
 
 test('expanded grandparents graph exposes the new dining and garden connections', () => {
