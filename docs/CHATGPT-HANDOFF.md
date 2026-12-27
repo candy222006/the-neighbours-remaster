@@ -1,3 +1,15 @@
+## Current handoff override — 28 December 2026 (Chapter One and campaign-wide choice cadence)
+
+- **User-facing goal:** a handful of meaningful story choices per chapter, not a menu in every conversation and not a fear that one missed side conversation hides the central story.
+- **Campaign cadence target:** Chapter One 4; Chapter Two 7; Chapter Three 3; Chapter Four 3; Chapter Five 2; Chapter Six 3; Chapter Seven 4 major story-choice moments. Chapter Two's longer two-week structure justifies the higher count. These numbers exclude ordinary life-simulation activity choices such as going for a walk, choosing to stay home or deciding whether to attend an outing.
+- **Chapter One editorial map:** four major moments are (1) the Friday/Saturday decision about joining the neighbourhood gathering, with one fair Saturday reconsideration; (2) choosing one resident-led Saturday contribution; (3) the Sunday family/solo/home route; and (4) the Sunday closing reflection. The lane WhatsApp invitation remains a separate explicit opt-in; the grandparents' deeper memory conversations remain optional discoveries.
+- **Chapter One runtime status:** the current executable src/story/chapter-1.ts still contains many more choice arrays, including optional conversation topics and activity routing. This pass changes only the screenplay/design target; no Chapter One runtime data, choice resolver or tests were changed. A later narrative/runtime consolidation must turn routine dialogue menus into continuous conversation while preserving meaningful activity freedom and all route/recovery safeguards.
+- **Chapter Three current count:** 16 designated main-story scene sections, approximately 12,495 all-branch scene-body words including mutually exclusive branches and stage directions. This is not a shortest-path count or verified playtime.
+- **Updated files:** docs/CHAPTER-1-SCRIPT.md, docs/GAME-DESIGN.md, docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md and this handoff.
+- **Scope:** narrative design and screenplay documentation only. No runtime code, tests, features, save behaviour, assets, Android build, APK, device test or playthrough changed/performed.
+- **Next:** continue the same choice-density and dialogue-flow consolidation across the remaining chapters, then perform the full stateful route audit and mainline expansion. Do not review Mira's systems/features until Candy explicitly asks after story completion.
+
+
 ## Current handoff override — 28 December 2026 (Chapter Three sparse-choice and dialogue-flow pass)
 
 - **User direction:** Keep only a few consequential dialogue choices per chapter. Ordinary conversations should flow without repeatedly opening a choice menu; the player should not feel they must inspect every conversation to avoid missing the central story.
