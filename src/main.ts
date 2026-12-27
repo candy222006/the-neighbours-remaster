@@ -3079,6 +3079,12 @@ function renderHomeExploration(): void {
       button.addEventListener('click', () => {
         const response = resolvePetInteraction(selectedPet.pet.id, interaction.id);
         selectedPetFeedback = response?.response ?? null;
+        const petTrainingFlag = 'pet-care-training:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + selectedPet.pet.id;
+        if (!state.flags.includes(petTrainingFlag)) {
+          state.flags.push(petTrainingFlag);
+          state.player = awardSkillExperience(state.player, 'pet-care', 3);
+          save(true);
+        }
         renderHomeExploration();
       });
       actions.append(button);
