@@ -996,7 +996,17 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
     input.moveY=(keys.has('s')||keys.has('arrowdown')?1:0)-(keys.has('w')||keys.has('arrowup')?1:0);
     if(desktop){const rect=canvas.getBoundingClientRect(),wx=(mouse.x-rect.left)/rect.width*canvas.width,wy=(mouse.y-rect.top)/rect.height*canvas.height;input.aimX=wx-canvas.width/2;input.aimY=wy-canvas.height/2;}
     else if(input.fire&&Math.hypot(input.aimX,input.aimY)<.1)aimAtNearest();
-    stepBattle(battleState,input,dt);draw();raf=requestAnimationFrame(loop);
+    stepBattle(battleState,input,dt);
+    if (battleState.ended && !battleCompletionRecorded) {
+      battleCompletionRecorded = true;
+      const summary = battleState.result === 'victory'
+        ? 'Won Last Stand with ' + battleState.kills + ' eliminations.'
+        : 'Played Last Stand for ' + Math.floor(battleState.elapsed) + ' seconds with ' + battleState.kills + ' eliminations.';
+      state.history.push('Computer game — ' + summary);
+      recordJournalEntry('personal', 'Last Stand', summary);
+      save(true);
+    }
+    draw();raf=requestAnimationFrame(loop);
   };
   const begin=()=>{if(running)return;overlay.hidden=true;running=true;last=performance.now();raf=requestAnimationFrame(loop);};
   start.addEventListener('click',()=>{if(battleState.ended){battleState=createBattleState((Date.now()^Math.floor(Math.random()*99999))>>>0);battleCompletionRecorded=false;}begin();});
@@ -1009,12 +1019,12 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   stick.addEventListener('pointermove',e=>{if(stickPointer!==e.pointerId)return;const r=stick.getBoundingClientRect(),dx=(e.clientX-(r.left+r.width/2))/(r.width*.38),dy=(e.clientY-(r.top+r.height/2))/(r.height*.38);input.moveX=Math.max(-1,Math.min(1,dx));input.moveY=Math.max(-1,Math.min(1,dy));const knob=stick.querySelector<HTMLElement>('span')!;knob.style.transform='translate('+input.moveX*25+'px,'+input.moveY*25+'px)';});
   const endStick=()=>{stickPointer=-1;input.moveX=0;input.moveY=0;stick.querySelector<HTMLElement>('span')!.style.transform='';};stick.addEventListener('pointerup',endStick);stick.addEventListener('pointercancel',endStick);
   canvas.addEventListener('pointermove',e=>{mouse={x:e.clientX,y:e.clientY};});
-  canvas.addEventListener('pointerdown',e=>{if(desktop){pointerDown=true;input.fire=true;}});window.addEventListener('pointerup',()=>{pointerDown=false;input.fire=false;});
+  canvas.addEventListener('pointerdown',e=>{if(desktop){pointerDown=true;input.fire=true;}});const pointerUp=()=>{pointerDown=false;input.fire=false;};window.addEventListener('pointerup',pointerUp);
   const keyDown=(e:KeyboardEvent)=>{const key=e.key.toLowerCase();if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright',' '].includes(key))e.preventDefault();keys.add(key);if(key==='r')reloadBattleWeapon(battleState);if(key===' '){input.fire=true;aimAtNearest();}};
   const keyUp=(e:KeyboardEvent)=>{const key=e.key.toLowerCase();keys.delete(key);if(key===' ')input.fire=false;};
   window.addEventListener('keydown',keyDown);window.addEventListener('keyup',keyUp);
   draw();
-  battleStop=()=>{running=false;cancelAnimationFrame(raf);window.removeEventListener('keydown',keyDown);window.removeEventListener('keyup',keyUp);window.removeEventListener('pointerup',()=>{pointerDown=false;input.fire=false;});};
+  battleStop=()=>{running=false;cancelAnimationFrame(raf);window.removeEventListener('keydown',keyDown);window.removeEventListener('keyup',keyUp);window.removeEventListener('pointerup',pointerUp);};
 }
 function renderPhoneContacts(): void {
   const contacts = $('#phone-contact-list');
