@@ -276,3 +276,39 @@ The selected-branch route estimate therefore increases to **38,422 shortest / 38
 C2-29 gained 192 words of quiet, ordinary interaction: two unnamed passers-by briefly share the tree-side shade without needing the bench. This develops the scene's distinct point that a public place can support short pauses as well as sitting, without adding a designated waiting area or new NPC relationship.
 
 Current selected-branch route estimates: **38,422 shortest / 38,795 representative / 39,165 longest** (about **2 h 40 min / 2 h 42 min / 2 h 43 min** at 240 wpm). Full-section inventory: **49,716 words**. The 72,000-word minimum remains **33,578 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Full-attendance route and missed-scene audit — 28 December 2026
+
+### Current content sweep
+
+A corrected parser counts **38,576 shortest / 38,760 representative / 38,832 longest words** (about **2 h 41 min / 2 h 42 min / 2 h 42 min** at 240 wpm) across all 39 designated mainline screenplay units. It assumes every designated mainline scene is attended, includes both C2-28 periods, selects one branch at each of the seven major choices and one matching conditional callback. It excludes author/continuity notes, first-meeting recovery alternatives on the already-introduced path, all writer-only `FLOWING DIALOGUE VARIATIONS`, optional C2-04/C2-13/C2-41 and integrated legacy sections. It is a **full-cast content sweep**, not a mandatory or typical player route; C2-01/C2-12 cast gating and any missed scene can reduce an actual path. The 5–6-hour content target remains unmet by roughly 33,400–47,800 words.
+
+### Attended / missed knowledge contract
+
+| Scene / dependency | If attended or state exists | If missed / state absent |
+|---|---|---|
+| C2-01 / C2-12 resident presence | Include only residents whose met/presence conditions are valid; use only their dialogue. | No absent resident speaks or is credited with a view. A Candy-only observation remains possible where authored. |
+| C2-14 shared-space close | Use the completed-C2-12 branch and only callbacks supported by flags. | Use the neutral “did not complete C2-12” reflection; do not imply Candy missed every earlier conversation. |
+| C2-17 / C2-28 Meera introduction | Play the already-known greeting once; C2-28 does not repeat the introduction. | C2-17 supplies the first-meeting recovery; if C2-17 was missed, C2-28 reuses it once. |
+| C2-47 Meera consent | If C2-17 was seen, use its one-line consent-method callback. | Use the concise method recap; if Meera is still unknown, C2-47 supplies the first-meeting recovery. |
+| C2-58 / C2-26 Rohan | C2-58 introduces Rohan if needed; C2-26 uses only the one callback matching the selected invitation outcome. | If C2-58 was missed, C2-26 omits the invitation callback and reuses the Rohan introduction only if still needed. No second group gathering is invented. |
+| C2-48 / C2-37 Tara | C2-48 introduces Tara if needed; C2-37 uses the attended callback. | C2-37 reuses the C2-48 introduction if still needed and gives a short recap of the rehearsal decision. |
+| C2-49 / C2-60 Isha | C2-49 introduces Isha if needed; C2-60 reuses it. C2-22 callback is used only if Isha actually spoke with Candy. | C2-60 supplies the first-meeting recovery; reading a notice while Isha was absent does not create shared knowledge. |
+| C2-21 / C2-44 Kiran | Use the earlier boundary callback. | Use the one-sentence surface/cause distinction; do not claim prior discussion. |
+| C2-28 morning / afternoon | Full content sweep may include both independent visits; afternoon uses the selected C2-28 outcome. | If morning was missed but afternoon is attended, use the neutral noticeboard recap. If afternoon is missed, set no C2-28 outcome or memory. |
+| C2-61 / C3-02 Meera essay | C2-61 seeds the personal monsoon essay; later callbacks may recall it. | If C2-61 is missed, C3-02 introduces Meera's current project without claiming Candy saw the June prints. |
+| C2-19 Ananya | Use the conversation only when Ananya is met and present. | The drawing is a Candy-only observation; do not set a meeting flag or invent dialogue. |
+| C2-22 Isha | Isha's dialogue is available only if she is already introduced and present. | Candy may read the notice alone; this does not set `met-isha` or a shared-conversation memory. |
+
+C2-26, C2-37, C2-47 and C2-60 callbacks are mutually exclusive blocks. Never render both the attended and missed variants. The ordinary activity variations in C2-50/C2-52/C2-54/C2-56 remain simulation interactions, not extra major dialogue choices.
+
+### Editorial changes in this pass
+
+- Added exact Rohan invitation callbacks and first-meeting recovery at C2-58/C2-26.
+- Added Tara first-meeting recovery at C2-48 and a single attended/missed callback at C2-37.
+- Added Isha first-meeting recovery at C2-49/C2-60 and corrected C2-60 so a notice read without Isha does not become a shared memory.
+- Added Meera's first-meeting/consent recovery at C2-47 and explicit C2-17/C2-49 callback alternatives.
+- Clarified C2-21's C2-44 recap, C2-28's single selected outcome and C2-14's C2-12 completion state.
+- Removed the hidden second activity branch from C2-58 and the minor response-dependent prompt from C2-60.
+- Expanded C2-26, C2-48, C2-45, C2-57, C2-59 and C2-60 with continuous character material, not additional choice menus.
