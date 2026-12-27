@@ -1,3 +1,26 @@
+## Chapter Two schedule reconciliation — 27 December 2026
+
+The screenplay candidate map was checked against the live world model's four periods (`MORNING`, `AFTERNOON`, `EVENING`, `NIGHT`) and resident windows in `src/world/daily-loop.ts`.
+
+- **Ajja:** C2-15 now uses his Monday-morning home routine; C2-32 uses his Sunday-evening veranda routine.
+- **Basavaraj:** C2-16 is Tuesday morning at the tea stall; Shankar was removed from that window because he is not scheduled there.
+- **Meera:** C2-17 is Wednesday morning on the green path; C2-28 may include her Sunday-morning green-path presence, then continues as Candy's afternoon observation.
+- **Devika:** C2-18 is Tuesday evening at home. C2-35's final notice wording is folded into the Monday-afternoon noticeboard scene C2-25 rather than creating a second unscheduled Devika meeting.
+- **Ananya:** C2-19 is Friday morning at her home/garden, when she is scheduled between client calls. C2-34's two-option recommendation is integrated into that scene.
+- **Deepa:** C2-20 is Saturday morning at the Shetty home. Kabir is not placed there because his current Saturday availability is afternoon; his independent model-building arc remains separate.
+- **Kiran:** C2-21 is Wednesday evening at the Shetty home. C2-33's disagreement is integrated as Devika's written wording note; Devika is not falsely shown attending the same scene.
+- **Isha:** C2-22 is Thursday afternoon at the Shetty home. C2-31's point about the limits of a notice is integrated there.
+- **Rohan and Tara:** C2-26 is Thursday evening at the Nayak home; C2-27 is Friday afternoon at the Nayak home; C2-37 is Saturday evening at the square, matching their current windows.
+- **Candy-only / written beats:** C2-23, C2-24, C2-25, C2-29 and C2-36 do not force an unavailable named character into the scene. C2-25 uses a note on the existing noticeboard, not a new group chat or administrator.
+- **Merged route units:** C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into C2-14. These are cross-references, not extra triggers.
+- **C2-28 caution:** the Sunday morning/afternoon sequence crosses two world periods. It needs a split trigger and safe resume behaviour before implementation; a player must not be forced to remain at one location across a time advance.
+
+The 18 standalone scene sections currently total approximately **10,323 screenplay words** by mechanical count. This is far below the approved 5–6-hour Chapter Two route target. The earlier 45,753-word estimate was inflated by repeated explanatory blocks; those have been removed. The target must be reached through new meaningful character and story material, not padding.
+
+No runtime schedules, flags, scene keys, resolver behaviour or save data were changed. This was a narrative-document audit only.
+
+---
+
 ## Editorial consolidation update — 27 December 2026
 
 The Chapter Two candidate scenes C2-15–C2-39 have now received a first structural repetition pass.
