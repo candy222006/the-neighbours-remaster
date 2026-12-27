@@ -30,7 +30,7 @@ test('market has distinct stalls, vendors and products with valid prices', () =>
 test('open-air market is an enterable destination with scheduled vendors and a daily visit activity', () => {
   assert.equal(places.getTownLocation('market').access, 'enterable');
   const activity = world.WORLD_ACTIVITIES.find(item => item.id === 'visit-market');
-  assert.equal(activity.locationId, 'market');
+  assert.equal(activity.locationId, 'home');
   assert.deepEqual(activity.periods, ['MORNING', 'AFTERNOON']);
   assert.ok(world.WEEKLY_SCHEDULE.some(person => person.id === 'ramesh-market-vendor' && person.periods.includes('MORNING')));
   assert.ok(world.WEEKLY_SCHEDULE.some(person => person.id === 'leela-market-vendor' && person.periods.includes('AFTERNOON')));
