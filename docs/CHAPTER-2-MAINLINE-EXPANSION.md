@@ -232,158 +232,63 @@ The town is beginning to feel less like a map I have to memorise and more like a
 
 **Provisional window:** Wednesday 17 June, afternoon.  
 **Location:** Green walking path and the edge of the town square.  
-**Cast:** Meera, if scheduled and already introduced; otherwise a self-contained observation scene with Candy and no attributed conversation.  
-**Mainline role:** Distinguish documentation from consent, and observation from a claim that the residents have agreed.
+**Cast:** Meera, if scheduled and already introduced; otherwise a self-contained first-person observation with no attributed conversation.  
+**Mainline role:** Establish what a photograph can document, what it cannot prove, and why consent is separate from support for the shared-space trial.
 
-Meera is standing just beyond the shade of the tree. Her camera is in her hand, but the lens cap is still on. A few people are moving through the square. One person stops to adjust a bag. Another turns back towards the road after noticing someone they know.
+Meera stands just beyond the tree's shade with her camera in one hand. The lens cap is still on. She has chosen a place where she can see the bench and most of the walking path without standing in anyone's way.
 
-**MEERA:** "I thought I would take a picture of the bench from here. Then I realised the frame would make the space look quieter than it is."
+**MEERA:** I came to take a photograph of the layout. I haven't decided whether I should.
 
-She lowers the camera.
+She shows me two pictures on the camera screen. The first is an empty view of the bench and path, taken earlier in the morning. The second includes a person crossing near the edge of the frame. The person's face is not clear, but their presence changes the feeling of the image.
 
-**MEERA:** "Not because the people are in the way. They're the reason the place exists. But if I photograph them without asking, the picture says something about them that they never agreed to say."
+**MEERA:** The first one shows where things were. The second one looks more like the place actually feels when people are here. But I don't know whether that person would want to become part of my picture.
 
-She shows me the view on the screen without taking a photograph. From this angle, the bench and path seem to fit neatly together. The view is attractive. It is also incomplete: a person approaching from the far side would have to change direction slightly.
+She is not asking whether the person supports the trial. Those are different questions. Someone might agree with the temporary arrangement and still not want to be photographed. Someone might agree to be photographed and still dislike the bench position.
 
-**MEERA:** "A photograph freezes the part I chose. It doesn't show the person who walked past just before I pressed the button. It doesn't show the person who decided not to sit."
+Meera turns the camera off.
 
-I ask whether she wants to document the trial at all.
+**MEERA:** I don't want the picture to answer a question nobody asked the person in it.
 
-**MEERA:** "Maybe. But I want to be precise about what the picture is evidence of. It can show where the bench was at one particular hour. It cannot show that everybody likes it there."
+I ask whether she could simply photograph the space when it is empty.
 
-She moves a few steps to the side. The frame changes. A portion of the walking line becomes clearer, but the tree is partly cut off.
+**MEERA:** Yes. But then I have to be careful about the caption. An empty square at three in the afternoon doesn't mean nobody uses it. It means I took the picture at three in the afternoon when nobody happened to be in that part of the frame.
 
-**MEERA:** "That's the annoying part. Every frame leaves something out. You can choose what you leave out honestly, or pretend you captured the whole place."
+She looks back towards the bench. A cyclist passes, followed by two people walking in the opposite direction. Meera waits until they have gone before checking the view again.
 
-A cyclist approaches. Meera steps back to leave the route clear. She does not lift the camera until the cyclist has passed.
+**MEERA:** I can show the position of the bench. I can show the shade. I can show whether the path is clear from this angle. I cannot show that everyone agrees with the arrangement.
+
+She wants the photographs to help her remember what the place looked like during the trial, not to become evidence that the residents have reached a unanimous decision.
 
 **CHOICE**
 
-- **Suggest photographing the space before and after the trial, from the same marked position.**  
-  Meera likes the comparison, with one condition: the caption must record the date and time. The images can show a change in layout, not prove a change in public opinion.
+- **Recommend a fixed viewpoint and a clear date-and-time note.**  
+  **CANDY:** If you take the same view again later, people can compare the layout without guessing when the picture was made.  
+  **MEERA:** That gives the photographs a fair purpose. They can show what changed, not tell people what to think about it.
 
-- **Suggest asking people whether they want to be included.**  
-  She agrees, but says the request must be easy to decline and separate from whether someone supports the trial. "A person can agree to a photograph and still dislike the bench. Those are different answers."
+- **Suggest asking before including anyone recognisable.**  
+  **CANDY:** If someone is part of the picture, they should be able to say no without having to explain why.  
+  **MEERA:** Yes. And agreeing to the photograph can't be treated as agreeing with the trial. I'll keep those questions separate.
 
-- **Say the empty frame may be enough.**  
-  Meera considers it. An empty frame can show the physical arrangement, but it should not be used to imply that the square is unused. She may take a photograph later when no one is in frame, with a caption that explains the moment.
+- **Say the camera can stay away from the discussion.**  
+  **CANDY:** The residents can decide what they think without needing a photograph of every moment.  
+  **MEERA:** I may still document the space later. But I don't need to record the conversation itself.
 
-- **Say the camera should stay away from the discussion.**  
-  Meera does not take offence. "That may be right for some parts of it. I don't need a photograph of every decision."
+- **Ask whether the second photograph is worth keeping if the person cannot be identified.**  
+  Meera studies it again. **MEERA:** Maybe for my private notes. If I share it, I still need to think about whether the person would recognise themselves and whether the image suggests something I cannot know. I don't have to use every photograph I take.
 
-She puts the lens cap back on. The decision is not that photography is forbidden or necessary. It is that the camera has to serve the truth of the moment rather than make the moment look more settled than it is.
+She makes a short note beside the two images: the time, the weather and the camera position. The note is more useful than a dramatic caption. She marks the second image as private for now and keeps the first as a record of the physical layout.
 
-If Candy has not met Meera before this scene, the fallback version keeps the observation in Candy's first-person narration and does not invent an introduction. The mainline information is still delivered through what he sees: a photograph can record a layout, but not the consent or agreement of the people who use it.
+**MEERA:** I can take another one after the trial. Same place, same angle. If the bench moves, the difference will be visible. If it doesn't, that is useful to know too.
 
- 
+I ask whether she is disappointed not to have a more interesting photograph.
 
-If Meera is present, she asks whether I have ever taken a photograph that looked more certain than the moment felt.
+**MEERA:** Not really. A photograph doesn't have to be dramatic to be useful. And I would rather have one honest picture than a beautiful one that claims too much.
 
-I think about it. A picture can make a room look calm when someone has just left an argument. It can make a busy street look empty if the shutter catches the gap between two vehicles. It can make a person appear to be looking directly at the camera when they were only turning their head.
+She puts the camera away while people continue using the path. Nobody has been asked to pause or pose. The residents can discuss the trial on its own terms, and Meera can decide later whether the images belong in a wider project.
 
-**MEERA:** "Exactly. The picture isn't lying by itself. The lie happens when someone tells the viewer what the picture proves."
+If Meera is not scheduled or Candy has not met her, the scene remains a first-person observation rather than an invented conversation. Candy notices the difference between an empty view of the square and a view that includes someone passing through. He can understand that neither image reveals what the person thinks. The scene must not set a Meera meeting flag or claim that she explained her process.
 
-She says she has been thinking about a short sequence that shows the square without making the residents into subjects. She could photograph the bench before anyone arrives, then the same angle after people have used the space. But the second image might show a moved chair or a bag left behind, and someone could read that as approval or disapproval.
-
-**MEERA:** "I don't want to caption a bag as a vote."
-
-The line makes her laugh. The seriousness of the question has not removed her sense of humour.
-
-She asks whether I would rather see a photograph with a person in it or one that leaves the person outside the frame.
-
-**CHOICE — What makes the image honest?**
-
-- **A person who has chosen to be included.**  
-  Meera agrees that consent makes inclusion possible, but it does not automatically make the photograph representative. One person's expression cannot stand for the whole neighbourhood.
-- **A place shown without anyone in it.**  
-  She says that can be honest if the caption explains when the photograph was made. An empty frame is not proof that the place is usually empty.
-- **A sequence that shows more than one moment.**  
-  She likes this best as a way of showing change, though she warns that a sequence still reflects the photographer's selection. It should not pretend to be complete.
-- **No photograph at all.**  
-  Meera nods. "Sometimes the most accurate record is a note that says we were there and chose not to photograph." She is comfortable leaving the camera down.
-
-If Candy asks what she personally prefers, Meera says she likes photographs that let the viewer notice something rather than telling them what to feel. But this is not a personal portfolio exercise. If the images are used to explain the trial, the information must remain more important than the mood.
-
-She checks the camera battery, then puts it away. There is no photograph to review and no image to approve. The decision itself is the scene's outcome: the residents can learn from the place without needing to turn every moment into a picture.
-
-
-Meera asks whether I think she is being too cautious. I say that asking before photographing people seems reasonable, but I wonder whether it limits what she can show.
-
-**MEERA:** "It limits what I can take without asking. That's not the same as limiting the work."
-
-She says she has photographed public places for years, and she knows how quickly a picture can become a story about a person the photographer does not know. Someone standing alone may be waiting for a friend, trying to get out of the rain, or simply enjoying the shade. A photograph cannot tell the viewer which explanation is true.
-
-She is not against candid photography in every context. She is deciding what is appropriate for this particular project and what the images might be used to claim.
-
-I ask whether the camera makes people behave differently.
-
-**MEERA:** "Sometimes. Some people become very aware of it. Others ignore me. The moment I lift it, I'm part of the scene whether I want to be or not."
-
-She wants to make work that notices the town without asking everyone in it to perform for the frame. That may mean photographing a wet bench, light on the noticeboard, a path after the crowd has passed, or a detail that would normally be ignored.
-
-**CHOICE — What should the sequence leave with the viewer?**
-
-- **A sense of how the place changes through the day.** Meera says that gives the photographs a clear structure without claiming to represent every resident.
-- **A sense that the place belongs to the people who use it.** She likes the idea but says the images must show ordinary use rather than turn people into symbols.
-- **A record of small practical details.** She says that may be less dramatic, but it could be the most honest way to show how the square works.
-- **A feeling rather than a conclusion.** Meera smiles. "That's the answer I expected from someone who doesn't have to submit the photographs." A feeling can be valid as long as the caption does not disguise it as evidence.
-
-She does not ask me to approve the sequence. She has a better question for herself now: what can the images honestly show, and what must remain outside the frame?
-
-Meera asks whether I want to see a small contact sheet she made from the square and the green path. She turns the phone towards me. The images are details rather than portraits: a strip of wet paving, the edge of the bench, the noticeboard seen from two approaches, the shadow of the tree crossing the path.
-
-**MEERA:** "I took these on different days. If I put them in a row, they start looking like one afternoon. They weren't."
-
-She says the order can create a false continuity. A viewer might assume the bench was in the same position or the same people were present. She wants the sequence to show that the place changes, not pretend that she captured one complete moment.
-
-I ask whether she plans to include dates.
-
-**MEERA:** "At least the time and the weather. Otherwise the pictures start telling a cleaner story than the place."
-
-She asks me which image I would put first. I can choose the one that shows the entrance, the one that shows the shade, or the one that shows the path after rain. She listens to the reason rather than treating the selection as a vote.
-
-**MEERA:** "That's useful. The first image teaches the viewer what to look for. It doesn't have to be the prettiest one."
-
-She saves the contact sheet without choosing a final order. The photographs are becoming a sequence, but the sequence still needs to be honest about time and context.
-
-Meera asks whether I would like to compare two photographs that look almost identical. One was taken before the rain and one after. The bench has not moved, but the path has a darker strip along the edge and the leaves hang lower.
-
-**MEERA:** "If I show these without the dates, someone might think the second one is a different place."
-
-She says that is the difficulty with a sequence. The photographer knows the order, but the viewer only sees what the page tells them. A caption can explain the context, but too much explanation can make the image feel like evidence in an argument rather than a photograph.
-
-I ask whether she wants the viewer to notice the weather or the layout.
-
-She says she wants them to notice how the same layout changes under different conditions. The weather is part of the place, but it should not become a dramatic excuse for a decision.
-
-**CHOICE — Which pair tells the clearer story?**
-
-- **The same angle in two kinds of weather.** Meera says the comparison is clear, provided the dates are visible.
-- **Two angles taken at the same time.** She says this shows how viewpoint changes the apparent space.
-- **A photograph before people arrive and after they leave.** She says that can show use without identifying anyone, but it cannot prove what people thought.
-- **A single image with a precise caption.** She says one photograph can be enough if the question is narrow.
-
-She saves both pairs. She has not chosen the final sequence, but she knows what each pair can honestly communicate.
-
-Meera says that she sometimes spends longer choosing the first image than editing the rest of a sequence. The opening photograph sets the viewer's expectations. If she begins with a tidy, sunlit square, the viewer may assume the essay is about a pleasant public place. If she begins with a wet path, they may expect a story about weather or access.
-
-**MEERA:** "The first image is like the first sentence. It tells people what kind of attention to bring."
-
-She asks whether I would begin with a wide photograph or a detail. A wide image gives context but can hide the small things. A detail can create curiosity but may leave the viewer unsure where they are.
-
-I say perhaps the sequence could begin with a wide view, then move closer.
-
-Meera considers that. She says it is a familiar structure, but familiar is not automatically bad. The important thing is whether the images add something as they move.
-
-**CHOICE — How should the sequence open?**
-
-- **A wide view of the square.** Meera says it gives the viewer a place to stand before showing the details.
-- **The bench and its changing shadow.** She says it introduces time and use without claiming to show the whole place.
-- **The green path after rain.** She says it begins with a condition that changes the way people move.
-- **A close detail of the noticeboard.** She says it might be an unexpected opening, but only if the later images explain why the notice matters.
-
-She saves the possible order rather than choosing a final one. The photographs are not simply records; the sequence itself makes an argument, and Meera wants to know what that argument is before she shares it.
----
+The moment ends without a photograph being treated as a vote. The space remains in use, and the question of where the bench belongs stays with the residents.
 
 ## C2-18 — A sentence that sounds like an order
 
