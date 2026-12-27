@@ -1,26 +1,22 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
-## Campaign-wide writing directive — 27 December 2026 (aggregate benchmark met; normal route still expanding)
+## Campaign-wide writing directive — 27 December 2026 (first-draft benchmark met; normal route still expanding)
 
-The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. The aggregate benchmark was exceeded in an earlier consistent recount (at least 118,261 working story-body words); the latest mainline additions have not yet been included in a full aggregate recount.
+The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. An earlier consistent working recount exceeded this benchmark at 118,261 story-body words. The latest mainline additions and consolidation edits have not yet been included in a fresh aggregate recount.
 
-The separate eight-hour normal-route target remains unmet. A stateful scene-body count currently estimates approximately **32,471 words** using Chapter One's shortest declared path, or **39,979 words** using its longest declared path (about 135–167 minutes at 240 wpm). This is an upper estimate because it includes mutually exclusive choice branches and stage directions. It is not a clean dialogue-only route count or verified playtime.
+The separate eight-hour normal-playthrough target remains unmet. The previous route estimates of 32,471 / 39,979 words are obsolete because Chapter Two and Chapters Three–Seven have since been expanded. A new route-level total must not be published until the scene inventory distinguishes mandatory scenes, mutually exclusive branches, optional scenes, recovery routes, and stage directions.
 
-Current Chapter Three–Seven mainline estimates: Chapter Three 6,397 words / 13 anchors; Chapter Four 5,605 / 13; Chapter Five 3,710 / 8; Chapter Six 4,403 / 11; Chapter Seven 5,495 / 12. The next work must continue to add distinct central progression and develop the character arcs. Do not close the gap by relabelling every optional scene, using repetitive padding, or counting free-roam and everyday activities.
+Current screenplay inventory estimates are recorded in `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. They are document-body counts, not dialogue-only route counts or verified playtime. Do not close the gap by relabelling optional scenes, using repetitive padding, or counting free-roam and everyday activities.
 
 The current work is screenplay-only. Chapters Three–Seven have no runtime scene keys, schedules, flags or resolver integration. Continue writing and selective consolidation, then build the runtime route/knowledge specifications. Do not claim normal-route playtime until route content is measured and playtested.
+
 ## Chapter Two mainline expansion status — 27 December 2026
 
 The user-approved Chapter Two target remains **5–6 hours of main authored story on a normal playthrough**, excluding free-roam, travel, everyday activities and optional encounters. At 240 words per minute, that is 72,000–86,400 player-facing words on the shortest coherent route.
 
-A new screenplay-only document, `docs/CHAPTER-2-MAINLINE-EXPANSION.md`, now contains 26 provisional scene candidates (C2-15–C2-40), approximately **45,753 scene-body words** across dialogue, stage directions and choice branches. This is an initial writing pass, not a route count, and it does not meet the duration target. The new scenes are not implemented; their windows and fallback casting still need schedule/resolver reconciliation. Continue deepening the actual route rather than promoting optional scenes or counting mutually exclusive branches.
+The current Chapter Two master screenplay contains **46 scene sections**. Mechanical counting identifies **35 screenplay-designated main-story units**, including the C2-14 close, with approximately **46,247 scene-body words** across dialogue, stage directions and choice branches. Eleven sections are currently marked optional or alternate. This is an inventory count, not a mandatory-route count: at least one screenplay label (C2-04) conflicts with its optional runtime status, and the new C2-42–C2-56 scenes have not been route-integrated. The older 21,100-word estimate is obsolete.
 
----
-
-**Status:** Production proposal; Chapter Two inclusion and 5–6-hour story-only target approved by the user on 27 December 2026; individual proposed scenes remain subject to canon/continuity review.  
-**Branch:** `story/longform-campaign-architecture`  
-**Purpose:** Establish a coherent, character-led campaign beyond Chapter One without turning the game into an endless checklist or inflating playtime with repeated dialogue.  
-**Canon authority:** `GAME-DESIGN.md`, `WORLD-BIBLE.md`, `CHARACTER-BIBLE.md`, the current Chapter One script and implemented source remain authoritative. This document proposes structure; it does not silently change established facts.
+The 46,247-word inventory includes mutually exclusive choices and stage directions, so the player-facing route is shorter. It does not meet the 72,000–86,400-word target. Continue deepening distinct central progression, then classify every scene against the actual route and recovery logic. Do not promote optional encounters merely to increase the count.
 
 ---
 
