@@ -1685,3 +1685,8 @@ These are current source-derived authoring metrics, not measured playtime. They 
 The in-world phone already provides distinct daily check-ins from Amma and Nandini from Day One through the first six weeks. Those messages have character-specific prompts and optional replies, with family chats, contacts, notifications and direct calls available from the start. Chapter One's Monday closing narration now acknowledges the two incoming family check-ins without reproducing their content in the screenplay. The Friday individual calls and Sunday group video call remain optional; the daily phone system carries the ordinary contact on days when Candy does not call.
 
 The executable story source is `src/story/chapter-1.ts`. The daily message system and its six-week coverage are implemented in `src/story/family-checkins.ts` and tested in `tests/family-checkins.test.mjs`. The Monday narrative acknowledgement is covered in `tests/story.test.mjs`.
+
+
+## Runtime addition — Tuesday evening (27 December 2026)
+
+The executable Chapter One source now gives Tuesday a short evening transition after either afternoon homecoming route. Candy may help Ajji set the table and stay with the family, sit with Ajja on the veranda, or take quiet time upstairs. Each route is self-contained and converges on Wednesday morning. The quiet option is treated as a valid choice, not a missed scene or relationship penalty. These scenes are a runtime addition; this first-pass screenplay remains a planning reference rather than a verbatim export. See `src/story/chapter-1.ts` and `tests/chapter-one-tuesday-evening.test.mjs`.
