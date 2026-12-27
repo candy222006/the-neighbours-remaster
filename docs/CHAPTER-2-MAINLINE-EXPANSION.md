@@ -423,7 +423,7 @@ The model remains Kabir's. Kiran has not become its co-owner, and Candy has not 
 
 ## C2-21 — The work that cannot be promised
 
-**Provisional window:** Wednesday 24 June, evening.  
+**Provisional window:** Friday 26 June, evening.  
 **Location:** Shetty home, where Kiran is scheduled to be available.  
 **Cast:** Kiran; Devika's written wording note may be present, but Devika is not physically in the scene.  
 **Mainline role:** Apply the boundary between noticing a concern and taking responsibility for it to one concrete report. This is not a second introductory lecture about maintenance.
@@ -700,42 +700,10 @@ He saves the game and puts the controller down. There is no promise to meet on a
 
 ## C2-27 — The rehearsal that can stop
 
-**Provisional window:** Friday 26 June, afternoon.  
-**Location:** Nayak home, where Tara is scheduled to be around after campus.  
-**Cast:** Tara; no group members are invented or assumed present.  
-**Mainline role:** Give Tara a personal creative decision: stop revising alone and let the group hear one shared version before changing it again.
+**Status:** Integrated into C2-37. Do not schedule as a separate encounter.
 
-Tara has a recording open on her phone. She plays a short transition, stops it, and listens once more. The room is quiet after the sound ends.
+C2-37 now includes Tara's post-rehearsal perspective and a specific choice about leaving an unfinished creative arrangement alone until the group can hear it together. Preserve her independent agency: Candy may respond, but he does not approve the music or become responsible for the group.
 
-**TARA:** I think I've listened to these eight seconds enough times to start hearing problems that aren't there.
-
-She says the group has a working version now. It is not perfect, but everyone understands the current arrangement. She is deciding whether to keep rehearsing alone or leave it until the next group session.
-
-I ask whether she is worried that stopping now will make the next rehearsal worse.
-
-**TARA:** A little. But if I keep changing it on my own, I'll send them a different version every day. Then nobody knows which one we're trying.
-
-She has one recording that everyone can use as a reference. A member of the group suggested keeping that version and writing any change in a single sentence. Tara resisted because she thought the note would make the arrangement sound simpler than it was. Later she realised the note did not need to contain the music. It only needed to tell people what to listen for.
-
-**CHOICE**
-
-- **Keep the current version until the group hears it together.**  
-  Tara agrees. One shared reference is better than several private revisions. She saves the recording with a clear date and closes the file.
-
-- **Ask whether she still likes the transition.**  
-  She listens once more. **TARA:** Yes. I just don't know if it's the best version yet. That can wait until we hear it in context.
-
-- **Suggest sending both versions with a short explanation.**  
-  Tara considers it, then decides not to create another round of messages. The group can compare them during rehearsal, when everyone can hear the sequence.
-
-- **Say it may be time to stop for today.**  
-  She smiles. **TARA:** You sound like someone who has heard me play the same eight seconds too many times. She closes the recording.
-
-If Candy has not experienced the earlier optional rehearsal conversation, Tara gives the context herself: the group has been adjusting a transition, and she is satisfied that everyone understands the current version. She does not claim Candy helped write an earlier message.
-
-Tara puts the phone away. She is not giving up on the arrangement. She is choosing to let the next rehearsal provide information that another hour alone cannot.
-
-The scene ends with the work still in progress and the next decision belonging to the people making the music.
 
 
 ## C2-28 — Two hours, two different squares
@@ -935,7 +903,7 @@ C2-25 now shows Devika's revised trial notice alongside Kavitha and Sandeep's no
 
 ## C2-36 — The day before the trial
 
-**Provisional window:** Friday 26 June, evening.  
+**Provisional window:** Friday 26 June, afternoon.  
 **Location:** Town square.  
 **Cast:** Candy alone; no resident is required.  
 **Mainline role:** Let Candy approach the trial as an ordinary user, not as an organiser or assigned observer.
