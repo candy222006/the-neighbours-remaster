@@ -550,16 +550,13 @@ They agree not to create a fixed attendance rota. The notice can explain the ord
 
 The disagreement has not produced a winner. Deepa's concern about welcome remains valid; Kiran's concern about responsibility remains valid. The residents have kept both needs visible without turning either into an obligation.
 
-Candy can ask whether they are satisfied, say that the compromise sounds less tidy than a rota, or leave them to continue the conversation.
+I look at the notice again. It is less tidy than a rota, but it does not promise that someone will always be available.
 
-- Ask whether they are satisfied.  
-  **DEEPA:** Satisfied for today. We can notice how it works before making another decision.  
-  **KIRAN:** That's enough. We don't need to solve a future problem before it exists.
-- Say the compromise sounds less tidy than a rota.  
-  **KIRAN:** It is less tidy. It is also more honest about what people can promise.  
-  **DEEPA:** And we can still be friendly without putting it on a calendar.
-- Leave them to continue.  
-  They return to the afternoon. Deepa answers a visitor's question because she is already there; when she leaves, nobody takes her place.
+**CANDY:** So you can still answer someone when you're here, without turning it into a duty.
+
+**DEEPA:** Exactly. Satisfied for today. We can notice how it works before making another decision.
+
+**KIRAN:** It is less tidy. It is also more honest about what people can promise.
 
 The event continues without a permanent host.
 
