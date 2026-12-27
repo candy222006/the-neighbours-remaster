@@ -105,7 +105,7 @@ test('the six principal-house directory stays aligned with authored homes and re
       const residents = line.split('residentIds: [')[1]?.split(']')[0];
       return {
         homeId,
-        residentIds: (residents ?? '').replace(/^\\[/, '').split(',').map(value => value.trim().replace(/^'|'$/g, '')).filter(Boolean)
+        residentIds: (residents ?? '').replace('[', '').split(',').map(value => value.trim().replaceAll("'", '')).filter(Boolean)
       };
     });
 
