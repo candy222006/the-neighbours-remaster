@@ -243,3 +243,8 @@ All remaining FLOWING DIALOGUE VARIATIONS labels in Chapters Two and Four throug
 ## Chapter Two scene-map reconciliation — 28 December 2026
 
 The 50 manuscript section headings are classified as **38 mainline units**, **3 genuinely optional/alternate sections** (C2-04, C2-13, C2-41), and **9 retired source sections** (C2-02, C2-03, C2-05–C2-11) whose material is integrated into newer mainline scenes. The runtime still exposes those nine older encounters as optional events. The screenplay now records their intended consolidated destinations; the later integration pass must decide how to retire or retain the old optional versions without double-counting or duplicate scheduling. See `docs/CAMPAIGN-ROUTE-INVENTORY.md` for the full mapping.
+
+
+## Chapter Two expansion update — C2-61 — 28 December 2026
+
+C2-61, “The town between showers,” is now a screenplay-only mainline anchor at Meera's home on Wednesday 17 June evening. It introduces her independent monsoon photo essay and does not repeat the square's practical photo record or her freelance work. C3-02 conditionally recalls the working note only if Candy saw C2-61; otherwise the project is introduced without a false shared memory. The mainline screenplay inventory is now approximately 49,453 scene-body words across 39 designated units. The preliminary shortest explicit-choice estimate remains stale until this new conditional scene and its recovery path are included in a fresh route calculation.
