@@ -1,5 +1,14 @@
 # Campaign Mainline Expansion Draft — Four Central Payoffs
 
+## Integration status — Chapter Five
+
+- **C5-M01 — The first thing the residents choose not to add** and **C5-M04 — The afternoon did not answer every question** are consolidated into the new C5-21 — The first thing they choose not to add. The scene uses the Saturday-morning schedule-valid square window for Ananya, Meera and Devika; Deepa and Kiran are referenced only through established earlier information, never as invented co-present characters.
+- **C5-M02 — The model is not a promise** is integrated into C5-07 — Kabir changes the model. The model remains child-led and unfinished by design.
+- **C5-M03 — The suggestion that nobody takes** is not added separately; its fixed-duty/rota question is already resolved in C5-14. Do not create a duplicate encounter.
+- C5-21 is a main-story anchor, not an optional meeting. It adapts to the actual Chapter Two arrangement and the player's known Chapter Five contributions; it does not create a permanent committee, rota, caretaker or recurring event.
+
+---
+
 ## Integration status — Chapter Four
 
 The following C4 candidate scenes are integrated into the Chapter Four master screenplay. They are not separate triggers and must not be stacked on top of the corresponding master scenes:
