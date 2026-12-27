@@ -3327,6 +3327,95 @@ The next customer arrives before I reach the door. Kavya turns to them with the 
 
 ---
 
+## C2-55 — The walk that can turn back early
+
+**Provisional window:** Wednesday 24 June, morning.  
+**Location:** Lake walking path.  
+**Cast:** Ajja; Candy. Other walkers remain unnamed and incidental.  
+**Mainline role:** Let Candy join one of Ajja's established morning walks and see a part of his life that does not revolve around hosting family. The walk has no destination or task to complete.
+
+Ajja is already near the gate when I come out. He has his walking shoes on and a folded handkerchief tucked into one pocket.
+
+**AJJA:** I'm going as far as the lake. You can come if you feel like it.
+
+He says it as an invitation, not a plan he expects me to accept. I fall into step beside him.
+
+The road is still quiet. A scooter passes near the junction, and someone is sweeping the front of a shop. Ajja walks at a steady pace, not especially fast. He does not keep checking whether I am behind him.
+
+When we reach the lake path, the water is pale under the morning light. A few people are already walking. One man is standing near the railing with a paper cup. Two women pass in the opposite direction, talking about something that happened at a school. A cyclist slows near the bend and rings the bell once before passing.
+
+Ajja nods to one of the walkers. The man nods back but does not stop. They seem to know each other well enough to recognise one another without needing to turn every meeting into a conversation.
+
+**CANDY:** Do you know him?
+
+**AJJA:** I've seen him here for years. I know his face. I don't know what he does for a living.
+
+He says that is normal. They sometimes exchange a few words, usually about the weather or the path. They do not need to become friends simply because they walk at the same hour.
+
+We continue along the water. Ajja points out a section where the path becomes uneven after heavy rain. He says he usually steps around it, but he does not know whether it has been repaired recently. He has not checked.
+
+**AJJA:** I come here to walk. If I notice something, I can mention it to the right person. I don't need to turn every walk into an inspection.
+
+I ask whether he comes every morning.
+
+He says he comes several times a week, usually Monday, Wednesday and Friday. If he slept badly or the weather is unpleasant, he stays home. If he has something else to do, he changes the day. He does not want the walk to become another appointment that he has to keep.
+
+**AJJA:** A routine is useful because it makes the day easier. It becomes annoying when you start serving the routine instead of the other way around.
+
+He slows near a bench. A woman is sitting there with a small bag on her lap. Ajja does not take the seat beside her immediately. He waits until she looks up, then asks whether the other end is free.
+
+She says it is. He sits down, leaving a comfortable space between them. I remain standing for a moment, then sit on the low wall nearby.
+
+The woman recognises Ajja and asks whether he has been walking less. He says he has been walking the same amount, but she may have changed her timing. She laughs and says she has been coming later because the mornings have been cooler.
+
+They exchange a few ordinary remarks. She asks whether his grandson is visiting. Ajja says I am staying with them for a longer stretch this time. She looks at me and says I have grown since the last time she saw me. I do not know whether she remembers me or is simply being polite.
+
+Ajja does not fill in the silence. He lets me answer.
+
+**CHOICE — How do you respond?**
+
+- **Say you remember the lake from earlier visits.**  
+  The woman asks whether I used to come with Ajja. I say I remember the water and the walk more clearly than the people. She says that is fair; the path looks different when you are small.
+- **Say you are still getting used to the town.**  
+  She nods and says the lake is a good place to start, though it can be busy later in the day. Ajja says I do not need to learn every route at once.
+- **Ask how long she has been walking here.**  
+  She says she started coming regularly after her work hours changed. Some weeks she comes often; other weeks she misses several days. She does not treat it as a strict routine.
+- **Smile and let Ajja continue the conversation.**  
+  Ajja and the woman exchange another brief remark about the path. I can listen without needing to introduce myself or make the conversation longer.
+
+After a few minutes, the woman stands and continues along the path. Ajja waits until she has moved away before getting up. He does not follow her or call after her.
+
+We walk a little farther, then reach a point where the path curves back towards the road. Ajja asks whether I want to continue to the far end or turn back.
+
+**CHOICE — How far do you go?**
+
+- **Continue to the far end.**  
+  The walk takes a little longer. Ajja points out a place where the water catches the light between the trees, then turns back without making the extra distance feel like an achievement.
+- **Turn back now.**  
+  He nods and changes direction. He says there is no point walking farther just to say we did.
+- **Stop for a minute and watch the lake.**  
+  Ajja stands beside the railing. A bird moves across the water and disappears behind the reeds. He does not try to identify it. He says he used to know more of the local birds, but he has forgotten a few names.
+- **Ask whether he wants to sit longer.**  
+  He says he is comfortable for a few minutes. We sit without needing to fill the time with conversation.
+
+On the way home, Ajja asks whether I liked the walk. I say it was quieter than I expected.
+
+**AJJA:** It depends on the hour. Some days there are more people. Some days you hardly see anyone.
+
+He says he likes the fact that he can come here without arranging to meet someone. If he sees a familiar face, he says hello. If nobody is around, the walk is still worth doing.
+
+I ask whether he ever gets bored of the same route.
+
+**AJJA:** Sometimes. Then I take the other side. I don't need to invent a new life every Wednesday.
+
+He says the lake is not a place he has to show me. It is simply somewhere he goes. If I want to come again, I can. If I prefer another part of town, that is fine too.
+
+When we reach the gate, he checks the time and says he will read the newspaper before lunch. The walk has not changed his day or made me responsible for keeping him company. I have seen a small part of his routine, and he has let me join it without turning it into a special occasion.
+
+**Continuity:** This scene uses Ajja's established Monday/Wednesday/Friday morning lake-walk schedule. The other walkers are incidental and do not become new named NPCs. The scene must not create a daily walking obligation, a repair task or a promise that Candy will accompany Ajja again.
+
+---
+
 ### Optional alternate morning route — not an additional mandatory stop
 
 ## C2-41 — The road Kabir wants to keep
