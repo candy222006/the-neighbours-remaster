@@ -861,79 +861,51 @@ She sends the draft to Deepa and closes the notebook. The scene closes on a prop
 
 
 ## C4-15 — An hour that belongs to Nandini
+
 **Window:** Week Six, Wednesday afternoon; main story anchor.  
 **Location:** Grandparents' home, veranda or quiet sitting area.  
 **Cast:** Nandini; Candy. This scene stands on its own and does not require an earlier optional family call or project conversation.
 
-Nandini has finished a section of her course project. She is sitting outside with a drink, looking at the notes she made. She is not in a hurry to explain the whole project.
+Nandini has a notebook open beside her drink. A section of her course project is finished, but she has not sent it for review yet. She is looking at a short summary beside several pages of notes.
 
-**NANDINI:** I think I finally know what I want to do with the last part.
+**NANDINI:** I think I finally know what I want the last part to say.
 
-**CANDY:** Was it difficult?
+**CANDY:** Is it finished?
 
-**NANDINI:** The work wasn't. Choosing what to leave out was.
+**NANDINI:** This section is. The whole thing still needs a proper review. Don't start celebrating.
 
-She explains that she had been trying to include every idea because each one seemed useful on its own. The final version is clearer after she removed a section she liked.
+She smiles, then explains the problem. She had tried to include every useful idea because each one had taken time to develop. The result was thorough but difficult to follow. The latest version keeps the central question near the beginning and moves the supporting detail behind it.
 
-**CHOICE**
-- Ask what she removed.  
-  She describes it briefly and admits she may reuse it in another project.
-- Ask whether she is happy with the result.  
-  **NANDINI:** More than I was yesterday. I'll decide tomorrow if that still holds.
-- Sit with her without asking for a presentation.  
-  Nandini relaxes. After a while she says, **NANDINI:** This is nice. I needed an hour where nobody asked me to finish anything.
+**NANDINI:** I kept explaining how I got here. Someone reading it for the first time doesn't need my entire route before they know where I'm going.
 
-Nandini turns the notebook so Candy can see the short explanation she has written beside the project section.
+She turns the notebook so Candy can see the summary. It is shorter than the earlier version, but it has not removed the point she wants the reader to understand. One paragraph is still marked for review.
 
-**NANDINI:** I think I can finally explain the point without explaining every step I took to get there.
+**CHOICE — How do you respond to the draft?**
 
-She describes the central idea in plain language, then gives one example. She stops once to correct herself, but does not restart the explanation from the beginning.
+- **Ask what she decided to leave out.**  
+  Nandini points to a section she liked but could not connect clearly to the central question. She may reuse it in another project; removing it here does not mean the work was wasted.
+- **Ask whether the summary makes sense without the earlier notes.**  
+  She asks Candy to read it once. He can point to the sentence that makes the central idea clearest, ask what a first-time reader might misunderstand, or say he would rather not review it. Nandini treats the response as one reader's reaction, not a grade.
+- **Ask whether she is ready to send it for review.**  
+  **NANDINI:** Almost. I want to check the order once more, then I'll send the version that actually answers the brief. I don't want to confuse being able to explain it with being finished.
+- **Sit with her without turning the afternoon into a project meeting.**  
+  Nandini closes the notebook for a while. She says she needed an hour where nobody expected her to finish anything.
 
-**CANDY:** Was it difficult?
+If Candy comments on the summary, Nandini notes the useful point and leaves the remaining questions for the person reviewing the project in its proper context. She is not asking her brother to approve the work or choose its direction.
 
-**NANDINI:** The work wasn't. Choosing what to leave out was. I kept trying to prove that I had done a lot of work instead of explaining what the work actually says.
+She writes one question in the margin: whether the order of the sections is clear to someone who has not seen the earlier drafts. It is a question she can take to the reviewer. She does not ask Candy to solve it.
 
-Candy can ask what made the explanation clearer, ask whether she is ready to show it to someone outside the family, or simply let her finish.
-
-- Ask what made it clearer.  
-  **NANDINI:** I stopped trying to include every thought. The details should help the main idea, not compete with it.
-- Ask whether she is ready for outside feedback.  
-  **NANDINI:** I think so. I still expect questions. I just don't feel like every question means I failed to explain it.
-- Let her finish.  
-  Nandini reaches the end of the example and looks up. **NANDINI:** That's enough project talk for now. I want an hour where nobody asks me to finish anything.
-
-She closes the notebook. The project has a next step, but the visit is not turned into a work session. Nandini retains ownership of the project and her time.
-
-A little later, she opens the notebook again—not because Candy has asked, but because she wants to test the explanation while it is still fresh. She has written a short summary beside the longer notes. The summary is not a substitute for the project. It is a way for someone who has not followed every stage to understand what the work is trying to do.
-
-**NANDINI:** I used to start by explaining how I got here. It made sense to me because I remember every step. But someone reading it for the first time doesn't need my entire route before they know where I'm going.
-
-She asks Candy to read the summary once. He can tell her which sentence is clearest, ask what she wants the reader to understand, or say that he would rather not review it.
-
-**CHOICE**
-- Point to the sentence that makes the central idea easiest to follow.  
-  Nandini reads it again and says she had almost removed it because it looked too simple. She keeps it.
-- Ask what she most wants the reader to understand.  
-  **NANDINI:** What the project is asking, and why the answer isn't obvious. The supporting details can come after that.
-- Decline to review it and keep the hour personal.  
-  **NANDINI:** That's fine. I wasn't asking because I need everyone to read it. I just wanted to show you where I got to.
-
-If Candy comments, Nandini does not treat his reaction as a grade. She notes the point that helped and leaves the rest for the person who will review the work in its proper context. She is not asking her brother to approve the project or choose its direction.
-
-**CANDY:** Are you going to send it now?
-
-**NANDINI:** The summary, maybe. The whole thing still needs its proper review. I don't want to confuse being able to explain it with being finished.
-
-She writes one question in the margin: whether the order of the sections is clear to someone who has not seen the earlier drafts. It is a question she can take to the person who is actually reviewing the work. She does not ask Candy to solve it.
-
-The notebook stays open on the page for a moment. The family visit has given her a quiet place to work, but she has not made the family responsible for the result. When she puts the notebook away, she chooses to sit outside and talk about something else.
+After a moment, she closes the notebook. The project has a next step, but the visit is not required to become a work session. Nandini chooses to sit outside and talk about something else.
 
 **NANDINI:** Enough. Tell me what has changed around here since I was last here. Properly changed. Not the version where you say everything is the same.
 
-Candy can describe a place he has visited, a routine that has become familiar, or admit that he has not been paying attention to the details. Nandini listens without turning the answer into a comparison with her own life.
+Candy can describe a place he has visited, a routine that has become familiar, or admit that he has not been paying attention to the details. Nandini listens without turning his answer into a comparison with her own life. She asks one follow-up because she is genuinely curious, not because she is collecting material for her project.
 
-This scene does not claim completion of an existing optional family-call stage. It is a separate visit moment.
+If Candy describes a person he has come to know, she asks what that person is like. She does not assume she knows them through the story. If he mentions a place, she asks whether he would go there again. If he says nothing much has changed, she accepts that too.
 
+The afternoon moves away from the notebook. Nandini has made progress on her own work and has also had time with her brother that was not organised around the project.
+
+**Continuity:** This scene does not claim completion of an existing optional family-call stage. Nandini retains ownership of the project and its review. Candy's response is informal feedback, not an academic approval or a decision about the final submission.
 
 ## C4-14 — A deadline and a door left open
 **Window:** Week Six, Thursday evening; optional.  
