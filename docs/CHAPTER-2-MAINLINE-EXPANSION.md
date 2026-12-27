@@ -1847,6 +1847,34 @@ They describe a specific moment: someone passed comfortably when the bench was e
 
 The conversation stays specific. Nobody announces that the trial succeeded. Nobody says it failed. The useful result is that the residents now have a real example to compare with the drawings.
 
+
+The resident asks whether I expected the first attempt to feel more organised. I say I thought there might be a clearer moment when everyone agreed that the arrangement worked.
+
+**RESIDENT:** "That would be convenient. It wouldn't necessarily be true."
+
+They explain that the trial has already changed the conversation. Before, residents were arguing from different pictures in their heads. Now they can describe the same moment and disagree about what it means.
+
+One person thinks the bench should move because the path felt narrow. Another thinks the path was still usable and the seat finally had enough shade. Neither person is inventing the experience. They noticed different things.
+
+I ask whether the residents should take a vote.
+
+**RESIDENT:** "A vote can tell us what people prefer. It can't tell us whether the route is comfortable."
+
+The resident says the next step should depend on the kind of question. If the issue is preference, the residents can discuss priorities. If the issue is a physical constraint, they need another observation or a proper check. If the issue is a responsibility, they need to decide whether anyone actually wants to take it on.
+
+**CHOICE — What should happen next?**
+
+- **Compare the two bench positions again before choosing.**  
+  The resident agrees that another comparison may help, provided the residents record what changed and do not keep moving the bench without a reason.
+- **Keep the current position for a little longer.**  
+  The resident says that is possible, but the notice should continue to call it temporary. A short trial should not become permanent through silence.
+- **Move the bench back to its earlier position.**  
+  The resident says that is also reversible. The residents should be clear about why they are changing it, rather than treating the first attempt as a failure.
+- **Wait until the people who missed the afternoon have had a chance to see the result.**  
+  The resident agrees that people should be able to understand what was tried. That does not require a new meeting; it requires an honest explanation.
+
+The resident leaves the bench where it is for now. The afternoon has not delivered a final answer, but it has made the disagreement more precise.
+
 ---
 
 ## C2-38 — The route at the busy hour
@@ -1886,6 +1914,36 @@ I ask whether that is a problem.
 
 The square returns to its ordinary movement. No one is asked to repeat the test for Candy. The route has been observed at a busier hour, and the result is more complicated than a simple yes or no.
 
+
+A woman who has been reading the notice steps aside to let someone pass. The second person slows, then moves through the space without touching the bench. It is a small exchange, but it changes the shape of the route for a moment.
+
+The resident with me asks whether I would describe that as the layout working.
+
+I say it worked, but it required both people to notice one another.
+
+**RESIDENT:** "That's true of most shared spaces. The question is whether the arrangement makes that easy enough."
+
+They say the residents should not expect a path where nobody ever has to adjust. A person may stop unexpectedly, a child may change direction, or someone may arrive carrying more than they can comfortably manage. But the layout should not make ordinary movement unnecessarily awkward.
+
+I ask whether the bench position is the main issue.
+
+**RESIDENT:** "Maybe. Or maybe the approach is the issue. We should not decide that from one moment."
+
+The resident points out that the same bench can feel different depending on whether someone is sitting at the end, standing beside it or leaving a bag nearby. The trial is useful because it exposes those small changes. It would be less useful if the residents treated every moment as a verdict.
+
+**CHOICE — Which observation matters most?**
+
+- **The person passing without needing to change direction.**  
+  The resident says that is a clear sign of comfort, but it cannot be the only measure.
+- **The person sitting without feeling exposed or in the way.**  
+  The resident agrees that the seat should remain useful, not merely present.
+- **The two people adjusting without feeling inconvenienced.**  
+  The resident says that is a realistic goal. A shared place allows small adjustments without making them feel like a problem.
+- **The person arriving from the green path understanding where to go.**  
+  The resident agrees that the route should be legible from both approaches, not only from the entrance.
+
+The resident says the trial has shown that the question is not whether the square can work perfectly. It is whether the residents can make a modest arrangement that does not ask too much of the people using it.
+
 ---
 
 ## C2-39 — What needs changing, and what does not
@@ -1920,6 +1978,30 @@ I ask what should change first.
 The resident writes down the chosen next step, if one is made, in plain language. It is a note of what the residents intend to try, not a permanent instruction. If Candy chooses not to contribute, the resident still records the observations and continues the discussion with whoever is available.
 
 The scene ends with one limited change or an explicit decision to wait. The residents do not attempt to solve drainage, create a rota or appoint a permanent organiser.
+
+
+If Ananya is present, she asks whether the residents want her to redraw the layout before they make a small adjustment. She says she can do that, but she does not want the drawing to delay a change that is already clear enough to test.
+
+If Devika is present, she asks whether the notice needs to change before the bench moves. If the residents choose to keep the current position, the notice can remain as it is. If they change it, the wording should say what changed and when.
+
+If Kiran is present, he confirms that the surface concern has not been assessed by the trial. He does not allow the group to treat the layout observation as a safety inspection.
+
+The resident asks whether Candy thinks the next change should be physical or informational.
+
+**CHOICE — Where should the next effort go?**
+
+- **Adjust the bench position.**  
+  Ananya, if present, marks a small alternative. The residents agree to observe it without calling it final.
+- **Improve the notice from the green-path approach.**  
+  The wording remains the same; the page is repositioned so someone approaching from the other side can read it more easily.
+- **Leave the open patch unchanged.**  
+  The residents record that the space is intentionally left available. No object is added just to make the area look finished.
+- **Wait and gather one more ordinary observation.**  
+  The resident agrees that waiting is a decision too. The current arrangement remains temporary, and nobody is assigned to watch it.
+
+After the choice, the residents state the limit of what they have decided. They have not agreed to a permanent rota, a shared fund, a maintenance contract or a recurring event. Any future decision about those matters would need its own conversation.
+
+The choice changes the next trial note, not the residents' entire routine. The square is ready to be used again.
 
 ---
 
@@ -1957,6 +2039,38 @@ The resident says the arrangement is still open to adjustment. Nobody has promis
   The resident says goodnight. The conversation does not wait for a final speech.
 
 The scene closes on the ordinary place rather than a gathering. The residents have not become a committee. Candy has not become the person who holds the neighbourhood together. He has seen a small shared question move from assumption to observation, from observation to trial, and from trial to a decision that can still change.
+
+
+The resident asks whether I think the chapter has been about the bench.
+
+I say the bench has been the easiest thing to point at.
+
+**RESIDENT:** "Yes. It gave everyone something visible to disagree about."
+
+They say the more difficult part was discovering what each person meant by a useful shared place. One resident wanted a shaded seat. Another wanted a clear route. Someone else cared about the notice because they did not want a temporary trial to look like a permanent rule. A person who never stopped at the square still needed to know that the path remained open.
+
+The resident does not claim that everyone has been heard equally or that every concern has been resolved. They say the next step is to keep the arrangement understandable and reversible, and to avoid letting a small act of neighbourliness become an unpaid job.
+
+I ask whether they think the residents will keep discussing it.
+
+**RESIDENT:** "Probably. But not every day. That would be a strange way to live."
+
+They laugh softly. The residents can notice a problem when one appears, make a change when it is useful, and then return to their own lives. The square does not need a permanent committee to remain shared.
+
+**CHOICE — What will Candy remember?**
+
+- **The different reasons people gave for wanting the bench in different places.**  
+  The memory is about listening before assuming that disagreement means someone is being difficult.
+- **The importance of keeping the walking route clear.**  
+  The memory is practical and specific, without claiming that the layout is now perfect.
+- **The way people kept their own boundaries.**  
+  The memory is that contributing does not mean taking responsibility for everything.
+- **The quiet hours when nobody was there.**  
+  The memory is that a place can matter without being busy or requiring an audience.
+
+The resident says goodnight. The square is not transformed. It is more familiar because Candy has seen people use it, disagree about it and leave it alone when there was nothing more to decide.
+
+C2-14 follows as the date-boundary close. It should refer only to the player's actual participation, the observations they experienced and the choices they made. It must not claim Candy attended every encounter or heard every resident's opinion.
 
 C2-14 follows as the date-boundary close. Its narration must use only memories and choices actually established in the player's route.
 
