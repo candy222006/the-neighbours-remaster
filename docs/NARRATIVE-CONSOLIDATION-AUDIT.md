@@ -569,3 +569,26 @@ C2-60 introduces Isha's own college design page and its first distance/readabili
 - Exactly four markers are present and match the map: C7-07 (Rohan's invitation), C7-12 (Candy's own plan alongside the grandparents' separate routines), C7-18 (the open afternoon) and C7-19 (one closing reflection).
 - The remaining scene prompts are explicitly labelled flowing dialogue variations, not player-facing menus. The ending remains open and does not force a career, education, move-out, permanent-stay or romantic decision.
 - **Result:** no screenplay edit required for the explicit choice-marker count. This text audit does not certify route accessibility, schedule validity, route length or runtime implementation.
+
+
+## Cross-chapter route and knowledge audit — 28 December 2026 (Chapters Four–Seven)
+
+**Scope:** compared the current route/knowledge matrix with the Chapter Four–Seven master scripts, chapter windows, declared choice maps, missed-scene recovery notes and cross-chapter callback statements. This is an editorial screenplay audit; Chapters Three–Seven remain unimplemented in runtime.
+
+### Confirmed continuity protections
+
+- **Chapter Four:** C4-04/C4-12/C4-20 form a recoverable Meera assignment progression; C4-12 recaps the enquiry if C4-04 was missed. C4-13/C4-19 keep Deepa and Kavitha in separate schedule-valid homes and carry their discussion by message rather than invented co-presence. C4-15 stands without an optional family call. C4-18 limits specific Nandini knowledge to what Candy actually saw or was told.
+- **Chapter Five:** C5-01 re-establishes the actual Chapter Two trial outcome rather than requiring optional callbacks. C5-07 does not require Kabir to have attended the open afternoon. C5-17 has an attended/missed aftermath. C5-20 does not claim Candy knows the C5-21 review outcome unless he attended or received it through an established conversation. Deepa/Kiran agreements, Meera's consent and optional contributions remain conditional.
+- **Chapter Six:** the grandparents' outing progresses from separate memories to a shared decision, conditional attendance and an outcome check. C6-13/C6-16 distinguish an outing that occurred from a weather postponement and restrict later detail to what Candy heard. Lakshmi/Nandini call memories remain flag-specific.
+- **Chapter Seven:** character continuations use conditional prior outcomes for Ananya's room project, Meera's shared photographs and Isha's proof; the final shared-afternoon cast is presence- and introduction-gated; the final afternoon is local to its scene; the ending does not force a life decision or claim every optional arc was completed.
+
+### Concrete issue found and corrected
+
+- **C7-17 — The last shared afternoon:** its opening previously asserted that one small change from the Chapter Five arrangement had remained and another had disappeared. That was not safe across all Chapter Two trial outcomes and the Chapter Five review's reversible-improvement versus keep-and-observe possibilities.
+- **Correction:** the scene now describes the current square neutrally by default and permits a retained physical change only when the actual Chapter Five outcome supports it. If residents kept the existing arrangement, the scene reflects that instead. If the review outcome is unknown to Candy, he does not claim to remember it; present observation or a resident's current explanation is the knowledge source.
+- **No new canon, flags or runtime behaviour** are asserted. The later integration pass must map the conditional wording to the actual Chapter Two and Chapter Five outcome state.
+
+### Remaining acceptance gates
+
+- This pass found no additional definite cross-chapter false prerequisite in the reviewed Chapters Four–Seven text. That is not runtime route certification: Chapters Three–Seven have no runtime scene keys/resolvers yet, and Chapter Two's implementation still needs a full end-to-end route test.
+- Next, perform the full-campaign route inventory and shortest coherent path calculation using mandatory scenes, conditional branches, missed-scene recovery, and mutually exclusive outcomes. Count player-facing dialogue separately from stage directions. Do not convert the eight-hour target into a claim until the route itself supports it.
