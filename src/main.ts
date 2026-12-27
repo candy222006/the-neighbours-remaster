@@ -2995,6 +2995,12 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   const room = getNeighbourRoom(activeNeighbourVisit.homeId, activeNeighbourVisit.roomId);
   const hotspot = room?.hotspots.find(item => item.id === selectedHomeHotspot);
   if (!home || !room || !hotspot) return;
+  const homeLocation = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id);
+  const residents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : [];
+  if ((action === 'talk' || action === 'knock') && residents.length === 0) {
+    toast('Nobody is around to answer or talk just now. You can look around or come back at another time.');
+    return;
+  }
   const actionFlag = ['neighbour-home-action', state.world.dayIndex, home.id, room.id, hotspot.id, action].join(':');
   if (state.flags.includes(actionFlag)) { toast('You have already done that today.'); return; }
   const result = applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action);
@@ -3006,8 +3012,6 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   state.flags.push(actionFlag);
   if (result.storyFlag && !state.flags.includes(result.storyFlag)) state.flags.push(result.storyFlag);
   if (result.invited && !state.flags.includes('home-invited:' + home.id)) state.flags.push('home-invited:' + home.id);
-  const homeLocation = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id);
-  const residents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : [];
   const residentName = residents[0]?.name ?? 'Someone from the household';
   const authoredResponse = result.responseText?.replace('{resident}', residentName);
   const title = action === 'talk' ? 'A conversation at ' + home.displayName : hotspot.label;
