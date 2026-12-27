@@ -786,7 +786,7 @@ function renderPhoneCalendar(): void {
   }
 
   const currentDate = getCurrentGameDate();
-  const selectedDate = new Date(currentDate);
+  const selectedDate = new Date(currentDate.getTime());
   selectedDate.setDate(selectedDate.getDate() + WORLD_DAYS.indexOf(selectedPhoneCalendarDay as typeof WORLD_DAYS[number]) - WORLD_DAYS.indexOf(currentDay));
   const selectedDateKey = [selectedDate.getFullYear(), String(selectedDate.getMonth() + 1).padStart(2, '0'), String(selectedDate.getDate()).padStart(2, '0')].join('-');
   const dayReminders = getPhoneReminders(state.flags).filter(reminder => reminder.date === selectedDateKey);
