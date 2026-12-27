@@ -1035,131 +1035,47 @@ Isha saves the draft for the residents to review. The notice is useful because i
 **Provisional window:** Thursday 18 June, late evening.  
 **Location:** Town square, seen from the edge of the green path.  
 **Cast:** Candy and Ajja; no other named resident is required.  
-**Mainline role:** Prevent the story from treating an empty square as evidence that it has no value.
+**Mainline role:** Give Candy and Ajja a quiet shared moment that is about their own comfort with silence, not another explanation of how the square should be used.
 
-The square is quiet. The bench is empty. The noticeboard catches a little light from the road, but there is nobody standing close enough to read it.
+The square is nearly empty. A scooter passes on the road, then the sound fades. The bench is unoccupied. The tree moves slightly in the evening air.
 
-Ajja is with me on the way back from a short walk. He does not sit down. We stand near the path for a moment and listen to the leaves moving above us.
+Ajja sits at one end of the bench and leaves the other side open. He does not begin a conversation straight away. I sit beside him, or stand nearby if I would rather not stop.
 
-**AJJA:** "If you came now, you might say nobody uses this place."
+After a while, he asks whether I expected the square to be busier.
 
-I say that it is quiet.
+I say I had imagined people would be there most evenings.
 
-**AJJA:** "Quiet is true. Unused is a different thing."
+**AJJA:** Some evenings, yes. Not every evening.
 
-He points towards the bench. Earlier in the day, someone had left a folded newspaper there. It is gone now. The path has no one on it, but the ground still shows the faint marks of recent rain and footprints.
+He looks towards the road. He says he likes having somewhere nearby where he can sit for a few minutes without needing to make plans with anyone. Sometimes he wants to talk. Sometimes he wants to watch the road and go home.
 
-**AJJA:** "A place can be useful because someone knows they can come here later. They don't have to be here every hour for it to matter."
+I ask whether he minds when someone he knows walks past without stopping.
 
-He says that he has sometimes come to the square and found nobody there. That has never made him think the place should be removed or filled with something else. He likes being able to pass through without being expected to stop.
+**AJJA:** Not at all. They may have somewhere to be. I may have nothing to say. We can still be neighbours.
 
-I ask whether he thinks the residents are spending too much time discussing it.
+He smiles slightly. He remembers that when Candy was younger, he used to point out things along the walk because the visits were short. Now Candy is staying longer. Ajja does not need to fill every quiet moment with a tour or an explanation.
 
-**AJJA:** "Perhaps. Or perhaps they are learning to ask a better question. We will know when they stop trying to make every person agree about every minute."
+**AJJA:** You don't have to make a visit out of every evening.
 
-He does not dismiss the discussion. He only wants the residents to remember that a shared place can serve people who use it differently, including people who prefer not to gather.
+The silence returns for a moment. It feels different from being alone in a room; someone is there, but neither of us has to perform a conversation.
 
 **CHOICE**
 
-- **Say the empty square feels peaceful.**  
-  Ajja agrees. He says quiet should remain one of the possible uses, not something the residents need to fill.
+- **Sit with Ajja for a little longer.**  
+  He shifts slightly to make room. The two of us watch the road without speaking. When we stand, he asks whether I want to walk home together.
 
-- **Say the bench looks unnecessary when nobody is sitting there.**  
-  He asks whether you would say the same about a bus shelter when no bus is arriving. He does not insist the bench must stay, but he asks you to consider the value of something being available.
+- **Ask him what he likes about this quiet hour.**  
+  He says there is no particular thing to do here. That is the point. He can pause without needing to explain why.
 
-- **Say the path is still useful even when nobody is walking through it.**  
-  Ajja nods. "That is what I mean. A place doesn't need an audience to have a purpose."
+- **Say you would rather walk home.**  
+  Ajja stands immediately. He does not treat leaving as a rejection of the company.
 
-- **Say you would rather head home.**  
-  He turns with you immediately. The scene does not require Candy to stay and admire the quiet.
+- **Tell him you are still getting used to being here for ordinary evenings.**  
+  He says that will happen gradually. A longer stay does not mean every day has to feel familiar at once.
 
-We leave the square as it is. There is no dramatic final image and no promise that tomorrow will be busier. The place is allowed to be quiet.
+We walk back towards the house. Ajja does not turn the moment into a lesson about the neighbourhood. It was simply an evening he wanted to share, with enough quiet left in it for both of us.
 
-Ajja asks whether I think the square is more useful when people are there. I say it is easier to understand what it is for when I can see people using it.
-
-**AJJA:** "That is true. But the people who come later are not less real because you cannot see them now."
-
-He says a quiet place can give someone a moment between one part of the day and another. A person might stop for a minute, sit without speaking, or pass through without meeting anyone. Those uses are difficult to capture in a photograph or a meeting note because they do not look like an activity.
-
-I ask whether the residents should make a special effort to keep the square lively.
-
-**AJJA:** "No. A place is not a television programme. It does not need to entertain people every hour."
-
-He smiles at his own comparison. He says a shared space can be welcoming without being busy. The residents should not add an event or activity simply to prove that the arrangement is being used.
-
-**CHOICE — What should the residents protect?**
-
-- **The option to sit without having to join a group.**  
-  Ajja says that is important. A bench can be useful even when nobody is talking.
-- **The option to pass through without being asked to stop.**  
-  He agrees. Familiarity should not become an expectation that every neighbour must greet or explain themselves.
-- **The option to use the open patch without a scheduled activity.**  
-  He says an unprogrammed space can be valuable precisely because nobody has to book it.
-- **The option to leave when you want.**  
-  Ajja says that is the simplest form of freedom in a shared place. People should not need an excuse to go home.
-
-He asks whether I would like to stay a little longer. If I do, we sit without filling the silence. If I leave, he walks back with me. Neither choice changes the meaning of the scene.
-
-The square is quiet when we turn away. It has not failed to become a community space. It is simply having a quiet hour.
-
-
-Ajja asks whether I would sit on the bench if nobody else were there. I say probably, if I wanted to rest.
-
-**AJJA:** "Then you understand why the place doesn't need to be busy."
-
-He says people sometimes judge a public space by how many people they can see in it. That can make quiet use seem less important. A person sitting alone may be getting exactly what they came for.
-
-He remembers taking a short break on the bench after a walk. He did not want a conversation that day. Someone else sat at the far end and read. They shared the space without needing to share an activity.
-
-I ask whether he would want the residents to add a sign asking people to keep the square quiet.
-
-He says no. That would turn one possible use into a rule. A quiet hour is not a permanent requirement any more than a busy afternoon is.
-
-**AJJA:** "The place should be able to hold both."
-
-He asks whether I want to sit for a minute. I can, or I can head home. Neither choice becomes a statement about how social Candy is. The square is allowed to offer a pause without asking for anything in return.
-
-Ajja says that he likes the square most when he can choose whether to stop. He does not want the bench removed, but he also does not want the place to become a social obligation.
-
-**AJJA:** "Sometimes I want to sit and talk. Sometimes I want to sit and look at the road. Sometimes I don't want to stop at all."
-
-He says a shared place should not make any of those choices feel rude. Familiarity can make people more comfortable, but it can also create expectations. Someone may assume that if they see a neighbour, they should stop and talk. That is not always what the other person wants.
-
-I ask whether he thinks the residents should put a sign asking people to respect one another's space.
-
-He laughs softly. "That would be a very long sign."
-
-He says the layout can help by leaving enough room for people to pass and pause without needing to negotiate every interaction. The rest belongs to ordinary courtesy.
-
-He asks whether I want to sit for a minute. If I do, he sits beside me. If I do not, he turns home. The choice is not treated as a measure of our relationship.
-
-Ajja says he likes that the residents are discussing the square without deciding that it needs to become more lively.
-
-**AJJA:** "People sometimes think a place is better when something is happening. I think a place is better when people can decide whether something happens."
-
-He says he has seen people use the bench for a conversation, a short rest or a few quiet minutes. The same person may use it differently on another day. A shared space should not demand a particular mood from the people who arrive.
-
-I ask whether he thinks the residents will remember that after the trial.
-
-He says they might forget for a while. That is why the arrangement should remain simple. If the residents have to organise the square every week to keep it useful, the arrangement is too demanding.
-
-He says the residents can make a decision, then let ordinary life test it. They do not need to stand around waiting for the result.
-
-We leave the square. Ajja asks whether I want to stop for tea on the way home or go straight back. The choice is ordinary, and that is the point.
-
-Ajja says he likes a place where he can be alone without feeling isolated. He can sit on the bench, hear the town moving around him and still keep to himself.
-
-**AJJA:** "Being alone in a public place is different from being alone at home. You are still part of the day."
-
-He says the square can offer that kind of quiet without needing to become a place where people gather. A person can be present for a few minutes and then leave.
-
-I ask whether he thinks the residents understand that.
-
-He says some do, some may not. The trial can show them that use is not always visible. A person who passes through without stopping is still using the route. A person who sits quietly is still using the bench.
-
-He says he hopes the residents do not make the square too complicated. A simple place can support many kinds of ordinary day.
----
-
+The square was empty for a while. Nothing was missing from it.
 
 
 ## C2-33 — The quiet objection
