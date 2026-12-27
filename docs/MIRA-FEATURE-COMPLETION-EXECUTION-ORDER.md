@@ -338,3 +338,7 @@ The audit now accounts for all currently open non-story feature branches discove
 8. **Android-only work:** #248–#255 and #247 remain parked until Phase 6; preserve basic compatibility while feature work proceeds.
 
 No item in this sequence is approved for merging by this document. Avi retains the review/merge decision. The current review APIs show no submitted reviews or inline review threads on the handoff PRs checked (#205, #257, #256, #261, #262, #220); therefore no Avi approval is recorded yet.
+
+
+- Exact-head follow-up: approved main-menu implementation #220 passed Verify #52091501561 on `b074a9cb45088279c09d59a768324556c0e0fb46`; expanded grandparents' home #256 passed #52126462129; public-place foundation #261 passed #52128924457; boutique #262 passed #52130449338. These passes cover automated story/relationship validation and TypeScript/production build, not visual/device playtesting. The main-menu background remains a prototype candidate requiring art review before release.
+- PR #263/#264/#265 remain intentionally unverified as independent main-targeted PRs because they are stacked on #261. Their combined result must be tested after Avi's foundation review and serial reconciliation; no claim of full gameplay or Android testing is made.
