@@ -180,7 +180,7 @@ She returns to the book. Candy may stay for a few minutes or leave. The scene en
 
 **Window:** Week Three, Friday evening, 18 December 2026; main story anchor.  
 **Location:** Grandparents' home, kitchen or veranda.  
-**Cast:** Ajji; Candy. This scene establishes her perspective without requiring an earlier optional family conversation.  
+**Cast:** Ajja, Ajji; Candy. This scene establishes her perspective without requiring an earlier optional family conversation.  
 **Thread:** The old outing is remembered through the work that made it possible, not only the destination.
 
 Ajji is sorting a small stack of photographs. They are not arranged chronologically. A few have been placed beside a notebook, while others are still inside an old envelope. She has set one photograph aside because the date on the back is difficult to read.
@@ -236,7 +236,7 @@ She does not ask Candy to tell Ajja what she said. She may speak to him herself 
 
 ## C6-06 — Ajja's version
 **Window:** Sunday evening, 20 December 2026; main story anchor.  
-**Location:** Existing lakeside route or grandparents' veranda.  
+**Location:** Grandparents' home, veranda.  
 **Cast:** Ajja; Candy. This scene establishes his perspective without requiring Candy to have heard Ajji's account first.
 
 Ajja remembers the people they used to meet and the way the route changed over time. He admits he had not thought much about how much preparation Ajji carried.
