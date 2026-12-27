@@ -76,7 +76,7 @@ Ajji asks whether Candy has plans for the day. The question is ordinary, not a p
 The scene establishes that the town is accessible through ordinary decisions. No route is mandatory.
 
 ## C3-02 — A sequence without a title
-**Window:** Week One, Monday or Tuesday afternoon; optional.  
+**Window:** Week One, Wednesday evening; optional.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.
 
@@ -111,7 +111,7 @@ Meera asks Candy not to give every image a score. She wants to know what he noti
 The visit can end with Candy helping stack the prints, looking at one more sequence, or leaving her to work. The chosen response records only the kind of feedback Meera heard; it does not make Candy a co-author.
 
 ## C3-03 — A room that works on paper
-**Window:** Week One, Tuesday–Thursday; optional.  
+**Window:** Week One, Friday morning; optional.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; optional household presence only where already supported by runtime.  
 **Thread:** Ananya's design work.
@@ -139,8 +139,8 @@ She laughs, then points out that the client keeps describing the room as if only
 Ananya decides to revisit the measurements before sending anything. The scene ends with her returning to work rather than turning the visit into a long personal conversation.
 
 ## C3-04 — The professional version of no
-**Window:** Week One, Wednesday–Friday; optional.  
-**Location:** Devika's home or another already-established private conversation setting.  
+**Window:** Week One, Thursday evening; optional.  
+**Location:** Devika's home.  
 **Cast:** Devika; Candy.  
 **Thread:** Devika's work boundary.
 
@@ -171,9 +171,9 @@ She drafts a short reply that is courteous and final. No legal advice is given t
 # ACT II — PEOPLE HAVE THEIR OWN PLANS
 
 ## C3-05 — A town seen from the market
-**Window:** Week Two, any suitable market morning; optional companion outing.  
+**Window:** Week Two, any market morning; optional solo outing.  
 **Location:** Morning market.  
-**Cast:** Meera; Candy; background vendors.  
+**Cast:** Candy; background vendors. Meera is not placed at the market; any later reference to her project is conditional on Candy having met her.  
 **Thread:** Meera's photographic research.
 
 Meera asks whether Candy is already heading towards the market. She wants to revisit a location, not stage a photo walk for him. If Candy declines, she goes alone and the main chapter continues.
@@ -201,8 +201,8 @@ Meera respects that without making a scene.
 The scene reinforces that observation is not ownership.
 
 ## C3-06 — The print that looked right on a phone
-**Window:** Week Two, main story anchor.  
-**Location:** Isha's home.  
+**Window:** Week Two, Tuesday or Thursday afternoon; main story anchor.  
+**Location:** Shetty home.  
 **Cast:** Isha; Candy. If Candy missed her earlier print-size conversation in Chapter Two, Isha briefly explains the project context before showing the proof.  
 **Thread:** Isha's visual communication work.
 
@@ -227,9 +227,9 @@ She is preparing to explain the problem to her group. One teammate likes the vis
 Isha decides to take two versions to the next group discussion: one with a clearer hierarchy and one with the original decorative balance. She will explain the trade-off rather than silently changing the design for everyone.
 
 ## C3-07 — Sound check, not a performance
-**Window:** Week Two, optional.  
-**Location:** Nayak home.  
-**Cast:** Tara, Rohan; Candy.  
+**Window:** Week Two, Wednesday evening; optional.  
+**Location:** Corner Café.  
+**Cast:** Tara, Rohan; Candy. The scene uses their established post-Chapter-Two café window and remains a conversation/sound check, not a performance.  
 **Thread:** Separate but intersecting sibling responsibilities.
 
 Tara is checking a rehearsal recording. Rohan is trying to work out why one speaker sounds lower than the other. They are not fighting, but both are tired of repeating the same test.
@@ -255,9 +255,9 @@ Tara wants the group to rehearse with the sound they will actually have at the e
 The scene ends when the sound is good enough for another rehearsal, not when everything is perfect. Tara's music remains her group's work. Rohan has helped because he chose to, not because he has become the event technician.
 
 ## C3-08 — The road Kiran does not take
-**Window:** Week Two or Three, optional.  
-**Location:** Existing tea stall or grandparents' veranda.  
-**Cast:** Kiran, Ajja; Candy may be present.  
+**Window:** Week Two, Monday or Friday evening; optional.  
+**Location:** Shetty home.  
+**Cast:** Kiran; Candy. Ajja is not placed in this scene because their regular schedules do not overlap.  
 **Thread:** Kiran's work and Ajja's judgement.
 
 Kiran and Ajja are discussing a road repair notice. Kiran has seen the location through work, but he is not responsible for the job. Ajja thinks the temporary route is inconvenient for older pedestrians.
@@ -285,7 +285,7 @@ This is a short cross-character scene. It does not create a new repair quest or 
 # ACT III — THE WORK CHANGES SHAPE
 
 ## C3-09 — The request
-**Window:** Week Three, early in the week.  
+**Window:** Week Three, Monday evening.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
 **Thread:** The photo essay's first external opportunity.
@@ -320,8 +320,8 @@ She does not decide in this scene.
 The choice records what Candy asked her to consider, not the final outcome.
 
 ## C3-10 — A sentence that can be understood
-**Window:** Week Three, optional.  
-**Location:** Devika's home or tea stall, if her schedule permits.  
+**Window:** Week Three, Thursday evening; optional.  
+**Location:** Devika's home.  
 **Cast:** Devika; Meera may be present only if the scene explicitly establishes the meeting.  
 **Thread:** Plain-language usage terms.
 
@@ -346,7 +346,7 @@ She suggests that Meera state the intended use, where the image may appear, whet
 Devika returns to her own work. Her help is bounded and voluntary.
 
 ## C3-11 — Two layouts, one room
-**Window:** Week Three, main story anchor.  
+**Window:** Week Three, Tuesday morning; main story anchor.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.  
 **Thread:** Ananya's client decision. This scene includes a concise recap if Candy missed C3-03; it must not assume that optional conversation happened.
@@ -417,7 +417,7 @@ Ananya writes a short comparison beside the revised drawing. She does not add a 
 The scene leaves the client with the decision. Ananya's work has become more useful, but the project is not declared complete until the handoff in C3-17.
 
 ## C3-12 — The picture that cannot be used
-**Window:** Week Three, main story anchor.  
+**Window:** Week Three, Wednesday evening; main story anchor.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
 **Thread:** Consent and authorship.
@@ -445,8 +445,8 @@ She explains that the photograph can remain in her private contact sheet, but it
 The scene's core outcome is fixed: no permission means no public use. The player's choice changes the later conversation and Meera's memory of the discussion, not the person's consent.
 
 ## C3-13 — The rehearsal that moves
-**Window:** Week Four, main story anchor.  
-**Location:** Existing Nayak household or another already-supported rehearsal setting.  
+**Window:** Week Three, Wednesday evening; main story anchor.  
+**Location:** Corner Café, where Tara and Rohan share their established post-Chapter-Two window.  
 **Cast:** Tara, Rohan; Candy. The scene recaps the current rehearsal problem if Candy missed the optional Week Two sound check.  
 **Thread:** Music-group plans.
 
@@ -522,7 +522,7 @@ The two siblings pack away the equipment. Their conversation moves on to somethi
 
 ## C3-14 — The answer arrives
 
-**Window:** Week Four, main story anchor.  
+**Window:** Week Four, Monday evening; main story anchor.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
 **Thread:** Publication decision and first complete sequence. This scene includes the main convergence beat C3-X08 and the reader's question from C3-M01; neither is a separate encounter.
@@ -610,7 +610,7 @@ The convergence scene does not make Candy the reason the work succeeds. Meera ha
 
 
 ## C3-17 — The plan leaves the table
-**Window:** Week Four, before the final weekend.  
+**Window:** Week Four, Friday morning.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.  
 **Thread:** The client-room project reaches a practical handoff. This scene is main story and does not require Candy to have attended C3-03 or any optional Ananya conversation.
@@ -662,7 +662,7 @@ The client-room thread reaches a clear outcome without claiming the room will ne
 
 ## C3-18 — The proof is not the photograph
 
-**Window:** Week Four, after C3-14 and before C3-15.  
+**Window:** Week Four, Friday evening, after C3-14 and before C3-15.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
 **Thread:** Publication proofing, authorship and the difference between keeping an image and publishing it. This is a main-story scene; it does not require Candy to have attended the optional market outing or Devika's wording conversation.
@@ -750,7 +750,7 @@ The scene closes on the proof being approved and the work moving into the world 
 
 
 ## C3-19 — The page at reading distance
-**Window:** Week Four, after the first print-size test and before the chapter close.  
+**Window:** Week Four, Saturday morning, after the first print-size test and before the chapter close.  
 **Location:** Shetty home.  
 **Cast:** Isha; Candy.  
 **Thread:** Isha's college design work reaches a usable proof. This scene does not require Candy to have completed the optional Chapter Two Isha arc.
@@ -793,8 +793,8 @@ She places the proof beside the earlier version rather than throwing it away. Th
 ---
 
 ## C3-20 — One complete run
-**Window:** Final week, after C3-13.  
-**Location:** Existing Nayak household or another already-supported rehearsal setting.  
+**Window:** Week Four, Wednesday evening, after C3-13.  
+**Location:** Corner Café, where Tara and Rohan share their established window.  
 **Cast:** Tara, Rohan; Candy.  
 **Thread:** The rehearsal thread reaches a practical stopping point without turning a music-group activity into a relationship crisis.
 
@@ -841,9 +841,9 @@ The rehearsal reaches a natural pause. The group has something usable to build o
 
 
 ## C3-15 — The town after the rain
-**Window:** Final weekend, main story close.  
-**Location:** Existing Corner Café or another already-established public place; no new gallery feature required.  
-**Cast:** Meera, Ananya, Devika, Isha, Tara, Rohan and any other residents whose presence is naturally available.  
+**Window:** Final weekend, Saturday afternoon; main story close.  
+**Location:** Town square, where Ananya, Meera and Devika are scheduled for the community activity. No new gallery feature or public event is required.  
+**Cast:** Meera, Candy, and only Ananya or Devika if each is independently present and already met. Isha, Tara and Rohan are not assumed to attend.  
 **Thread:** A modest, optional first sharing of the work.
 
 Meera has received confirmation that the publication will use the essay with her chosen sequence and captions. The images will appear in a small seasonal feature. She has printed a few copies for herself and asks whether a few people would like to look through them over coffee. This is not a public launch or a neighbourhood event. It is a small gathering of people whose conversations helped her notice different parts of the town.
