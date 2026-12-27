@@ -597,6 +597,20 @@ Ananya rolls the sheet back into its sleeve.
 
 She has not asked Candy to become a design assistant. The conversation has given her a clearer question to take into the next version.
 
+
+Ananya asks whether I think a person should be able to understand a place without being told where to stand. I say that depends on how familiar the place is.
+
+**ANANYA:** "Exactly. A regular visitor learns the small rules without anyone writing them down. A new person sees only the objects."
+
+She says that is one reason she likes to stand at the entrance before opening a drawing. A designer can become attached to the plan and forget that a visitor does not see the plan. They see a bench, a tree, a path and other people already using them.
+
+I ask whether she thinks the residents are expecting too much from one small change.
+
+**ANANYA:** "Maybe. But we can make one thing easier without promising to make everything perfect."
+
+She says a good first version should be honest about what it improves. If it gives the path more room but makes the seat less shaded, the residents should know that. If it makes the notice easier to see but leaves the route unchanged, that is still a useful change.
+
+She takes the sheet home with the two approaches marked separately. She is not trying to win an argument about the bench. She is trying to make sure the next drawing gives people something real to respond to.
 ---
 
 ## C2-20 — The patch children leave open
@@ -688,6 +702,20 @@ Deepa lets him work.
 
 The distinction stays with me. A child can move a cardboard tree without asking anyone. A shared space requires people to notice one another. Both deserve room to change, but the responsibility is not the same.
 
+
+Deepa asks whether I think adults sometimes hear a child's answer too literally. I say they might treat the first thing a child says as the whole answer.
+
+**DEEPA:** "Yes. A child can tell you what they want now. That doesn't mean they have thought about what they might want tomorrow."
+
+She says the opposite mistake is to dismiss the answer because it is not a complete plan. Kabir may not know how to arrange a shared space, but he knows when his model's road no longer works. That observation has value.
+
+If Kabir is present, he calls from the living room to say the bus has reached the stop. Deepa asks whether it can turn around. He says it can, then changes the road anyway. She does not correct him.
+
+**DEEPA:** "We should listen without making children responsible for the decision. That's true of adults too, actually. Someone can tell us what they experienced without being asked to solve it."
+
+She says the residents should not ask a child to choose between the bench and the path. They should ask what the child uses the space for, then consider that alongside other needs. The adult responsibility remains with the adults.
+
+The model stays on the floor when we leave. Kabir has another idea before the first one is finished, and Deepa lets him follow it.
 ---
 
 ## C2-21 — The work that cannot be promised
@@ -765,6 +793,27 @@ He closes the photographs.
 
 He returns to the work plan on his table. The square remains a shared place, not an extension of his office.
 
+
+Kiran asks whether I think it is fair for residents to report something they cannot explain. I say it should be enough to describe what happened.
+
+**KIRAN:** "It has to be. If people waited until they understood the cause, many problems would never get reported."
+
+He says a useful report does not need technical language. It should identify where the concern is, what the person noticed and whether it happened once or repeatedly. A qualified person can then decide what further checks are needed.
+
+I ask whether he worries that residents will misinterpret his comments because he works in engineering.
+
+**KIRAN:** "That's why I try to be precise about when I'm speaking casually and when I'm doing professional work."
+
+He says he can explain a general distinction without inspecting the specific site. If he says a loose stone should be checked, that is not the same as saying he has checked it. He wants the residents to understand that difference rather than treating him as a shortcut around a proper process.
+
+**CHOICE — What should Candy take from this?**
+
+- **A report can be useful without a diagnosis.** Kiran says that is exactly right.
+- **A professional opinion needs a clear scope.** He agrees; otherwise people may repeat a casual comment as an assurance.
+- **A neighbour can help without taking ownership.** Kiran says that is the boundary he wants to keep.
+- **A concern should not be ignored just because it is uncertain.** He agrees. Uncertainty is a reason to ask the right person, not a reason to pretend nothing happened.
+
+He returns to his work. The square remains outside his professional responsibility unless someone formally asks him to take on a defined task.
 ---
 
 ## C2-22 — A notice for someone arriving late
@@ -857,6 +906,24 @@ She puts the two strongest versions side by side and writes a note to test them 
 
 The design is not finished. The test has become more precise, and that is progress.
 
+
+Isha asks whether I would trust the notice if I had not heard the residents discussing it. I say I would trust the words, but I might still wonder whether the people using the square had agreed.
+
+**ISHA:** "That's a different question from whether the page is clear."
+
+She says design can make information easy to understand, but it cannot make the information true. If the residents have not made a final decision, the notice must not use a layout that looks like an official announcement of a permanent arrangement.
+
+She shows me two versions. One has a bold heading and a large diagram. The other has a smaller diagram and more visible text explaining that the trial is temporary.
+
+**ISHA:** "The first one looks more finished. The second one tells the truth faster."
+
+She asks whether a reader should have to study the page to understand that the layout is still being tested. I say no.
+
+**ISHA:** "Then the temporary part needs to be part of the hierarchy, not a footnote."
+
+She writes that beside the second version. She also notes that the page should not imply that the residents have agreed to a maintenance rota or a permanent contact person. Those details belong to decisions that have not been made.
+
+Isha saves both versions. The next reader test will not ask which one looks better; it will ask what each one leads a person to believe.
 ---
 
 
