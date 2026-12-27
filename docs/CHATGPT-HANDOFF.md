@@ -1,3 +1,10 @@
+## Current handoff override — 27 December 2026 (C2-14 knowledge-gated close wording)
+
+- **Audit finding:** runtime `src/story/chapter-two-close.ts` correctly requires both a meeting flag and supporting personal-arc/choice knowledge before adding Meera, Devika or Ananya reflections. The C2-14 script wording could be read as adding those reflections after a meeting alone.
+- **Change:** clarified the Chapter Two script so each closing reflection requires the corresponding supporting flag; the existing `tests/chapter-two-date-boundary-close.test.mjs` already guards the no-support and supported cases.
+- **Scope:** documentation-only correction to `docs/CHAPTER-2-SCRIPT.md`; no runtime dialogue/canon change.
+- **Verification:** exact-head CI pending on PR #219; the existing mainline date-boundary close test covers this knowledge boundary. No manual playthrough or Android-device test claimed.
+
 ## Current handoff override — 27 December 2026 (Meera callback alternate-window continuity)
 
 - **Branch:** `story/meera-callback-cross-window-once`, based on main `7385c567ac6085898e28c0d3a58e002a53781f06`.
