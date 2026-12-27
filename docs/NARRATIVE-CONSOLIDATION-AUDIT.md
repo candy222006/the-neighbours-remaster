@@ -31,6 +31,10 @@ The draft set currently contains:
 
 The companion total is large enough that integration must be selective. Scene volume is not a reason to retain repetitive or inaccessible material.
 
+## Chapter Two mainline expansion — 27 December 2026
+
+A new `docs/CHAPTER-2-MAINLINE-EXPANSION.md` contains 26 provisional mainline scene candidates (C2-15–C2-40), approximately **45,753 scene-body words** across dialogue, stage directions, choice branches and provisional metadata. This is an all-branch draft count, not player-facing route length. It is additional material not included in the earlier aggregate first-draft recount. The approved 5–6-hour normal-route target remains unmet; the scenes are not implemented and their windows/fallbacks remain provisional.
+
 ## 2. Identity and continuity corrections
 
 The preliminary scene-ID inventory found two collisions between passes. Both have been corrected in the draft branch:
