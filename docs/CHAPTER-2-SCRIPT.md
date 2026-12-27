@@ -579,7 +579,11 @@ A little later, a woman comes through carrying two full shopping bags. A cyclist
 
 Nothing dramatic happens. Nobody argues. The cyclist moves on a moment later. The square becomes quiet again.
 
-I cannot tell whether the woman found the detour irritating, whether she takes that route every day, or whether the cyclist happened to stop in an awkward place. I do not know if the bench made the path difficult or if the timing did. By the time I leave, the paper cup is still there and the shade has moved a little.
+I stay a little longer. A man comes from the lane and sits on the bench. He leaves enough room for someone to pass, but his bag rests near the edge. A woman approaches from the other side carrying a folded umbrella. She slows, waits until he lifts the bag onto his lap, then walks through without changing direction. Neither speaks. The man returns to looking at his phone.
+
+A few minutes later, a child runs across the open patch and stops near the tree. The child looks back towards the lane, then moves on when someone calls from beyond the gate. The bench has not moved. The same path has felt narrow to one person, comfortable to another and irrelevant to someone who only crossed the open patch.
+
+I cannot tell whether the woman with the shopping bags found the detour irritating, whether she takes that route every day, or whether the cyclist happened to stop in an awkward place. I do not know if the bench made the path difficult or if the timing did. I also cannot say that the bench always blocks the route; I have just watched two people use the same space in different ways. By the time I leave, the paper cup is still there and the shade has moved a little.
 
 At home, Ajja is in his usual chair with the newspaper open. His reading glasses sit low on his nose. He has not been to the square this morning; he is keeping an eye on the lane from the veranda between pages.
 
@@ -647,6 +651,26 @@ The longer stay changes that. It does not mean Candy has become a local authorit
   **CANDY:** It looked fine when I first passed. Maybe the same spot feels different later.  
   **AJJA:** Then we should not decide from the quiet hour alone.  
   He says the square is busier after school, but he does not promise to go and inspect it. He has his own routine and does not need to turn it into a duty. If he happens to pass later, he may notice. Someone else may have a better view of that hour.
+- **Tell him both people seemed able to use the space, but not in the same way.**  
+  **CANDY:** The man could sit there. The woman could pass once he moved his bag. I don't know if either of them thought about it.  
+  **AJJA:** That is a fair description. You don't need to turn every difference into a problem. You only need to remember that a place can work differently for two people at the same time.  
+  He says the residents should be careful not to treat one person's comfortable use as proof that everyone has enough room. The same is true in reverse: one awkward moment does not prove that the whole arrangement has failed.
+
+I tell him about the man who sat on the bench and moved his bag when someone approached. Ajja nods.
+
+**AJJA:** That is another part of it. The seat was useful to him. The path was still usable for the woman. They both made a small adjustment.
+
+He asks whether either person seemed annoyed. I say I couldn't tell. They did not speak, and I don't know what either of them thought.
+
+**AJJA:** Good. Then don't add a feeling for them. You can describe what you saw without deciding what they meant.
+
+He says that people often describe a place by the thing they were doing there. Someone who sat comfortably may say the bench works. Someone who had to turn sideways may say it gets in the way. Both accounts can be true. The question is whether the arrangement gives people enough room to do what they came to do, and whether the same arrangement changes at a different hour.
+
+I ask whether he would move the bench if he were deciding alone.
+
+**AJJA:** If I were deciding alone, I would put it where I like it. That is exactly why I shouldn't decide alone.
+
+He says he has a preference, not a complete picture. The residents will need to hear from people who use the square at different times, and even then they may not agree on every detail. A small trial can show them what to look at; it cannot promise that one position will suit everyone.
 
 - **Say you would rather not offer an opinion yet.**  
   **CANDY:** I have only seen a small part of the day.  
