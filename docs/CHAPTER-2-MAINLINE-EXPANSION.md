@@ -1184,132 +1184,43 @@ The proposal is ready to be tested. It is not a final layout, and Candy has not 
 
 **Provisional window:** Monday 22 June, evening.  
 **Location:** Devika's home.  
-**Cast:** Devika; Isha joins only if her schedule supports it and she has already been introduced.  
-**Mainline role:** Bring the communication and responsibility threads together without creating a binding agreement or new administrator.
+**Cast:** Devika; Isha joins only if her actual schedule supports it and she has already been introduced.  
+**Mainline role:** Complete the communication handoff: the notice explains the trial, while any future agreement remains a separate decision.
 
-Devika has placed the revised notice beside the short agreement draft. They are separate pages.
+Devika has placed the revised notice beside a blank sheet. The notice is short. It explains the temporary layout, shows the route and says that no permanent arrangement has been decided. The blank sheet is not a contract; it is where Devika has listed questions the residents may need to discuss later if they ever consider a shared contribution.
 
-**DEVIKA:** "I want to keep them separate. The notice tells people what is happening. The agreement records what the residents actually decide. If we combine them, the notice starts looking more official than the trial is."
+**DEVIKA:** I want to keep these separate. The notice tells people what is happening now. The other questions only matter if the residents decide they want to make another arrangement.
 
-She points to the first sentence. It says the bench and walking route will be observed during a temporary trial. The next sentence says that residents may share practical concerns through the existing channel. The last line says that no permanent duty or maintenance responsibility is created by the trial.
+I ask whether anyone needs to sign anything before the trial.
 
-If Isha is present, she reads the notice from a distance and says the last line is easy to miss. She suggests moving it higher rather than shrinking the other text. Devika agrees that the boundary should not be hidden in small print.
+**DEVIKA:** Not for moving a temporary bench and observing how people use the space. If they later agree to an expense or a maintenance arrangement, that is a different decision. It needs clear terms and actual consent.
 
-If Isha is absent, Devika reads the page aloud and notices the same problem herself. She moves the sentence into the main text and leaves the layout for later review.
+If Isha is present, she reads the notice from a little distance. She says the temporary status is visible, but the sentence about no permanent duty is still too low on the page. Devika agrees that the boundary should not be hidden in small print.
 
-**DEVIKA:** "A disclaimer at the bottom can become a polite way of hoping nobody notices it."
+If Isha is absent, Devika reads the page aloud and notices the same issue herself. She moves the sentence into the main text and leaves the final layout for later review.
 
-I ask whether the residents need to sign anything before the trial.
+**DEVIKA:** A disclaimer at the bottom can become a polite way of hoping nobody notices it.
 
-**DEVIKA:** "Not for moving a temporary bench and observing how people use the space. If they later agree to an expense or a maintenance arrangement, that is a separate decision and needs clear terms."
+I ask whether the notice should say how people can raise a concern. I say it should, but only if the residents have actually chosen a contact route.
 
-She does not want a casual experiment to acquire the appearance of a contract. She also does not want the word *voluntary* used to disguise an expectation that people will feel unable to refuse.
+**DEVIKA:** Exactly. We shouldn't invent a process because the page looks incomplete.
+
+She explains that the residents already have ordinary ways of speaking to one another. The notice can point to an established route once they confirm it, but it should not create a new official role or imply that one person must be available at all times.
 
 **CHOICE**
 
-- **Keep the notice and the agreement separate.**  
-  Devika says that is the clearest approach. A notice can explain the trial without pretending to settle future responsibilities.
+- **Keep the notice limited to the temporary arrangement and the clear route.** Devika agrees. The notice can explain what is happening without pretending to settle future responsibilities.
+- **Make the no-permanent-duty boundary visible near the top.** She agrees. People should see the limit before they assume the trial has assigned them a task.
+- **Leave the contact line blank until the residents confirm the existing route.** Devika says that is better than naming someone who has not agreed to collect comments.
+- **Ask whether a short notice can prevent every misunderstanding.** Devika says it cannot. It can avoid creating one through careless wording and make it easier for someone to ask a question.
 
-- **Put the responsibility boundary near the top.**  
-  She agrees. The most important limit should be visible before someone assumes they have been assigned a task.
+If Isha is present, she adjusts the page hierarchy while Devika checks the meaning. Neither takes over the other's work. If she is absent, Devika keeps the wording and leaves the visual layout for a later check.
 
-- **Remove any reference to future contributions.**  
-  Devika agrees that the trial notice does not need to discuss money. If residents later consider a shared cost, they can discuss it openly at that time.
+The two sheets remain separate. Devika has not signed anything on behalf of the residents, and no agreement has been created. She has prepared language they can read, question and change.
 
-- **Ask whether a short notice can really prevent misunderstanding.**  
-  She says it cannot prevent every misunderstanding. It can avoid creating one through careless wording, and it can make it easier for someone to ask a question.
-
-The pages remain separate. Devika has not signed anything on behalf of the residents. She has prepared language they can read, question and change.
+Before I leave, she says that a temporary trial can move forward without pretending the residents have already agreed to every possible future arrangement. The page should describe the present honestly and leave the future open.
 
 
-Devika asks what I think someone might do if they disagree with the temporary arrangement. I say they could tell the residents, but I am not sure how the notice should say that.
-
-**DEVIKA:** "Then we should not invent a process because the page looks incomplete."
-
-She says the residents already have ordinary ways of speaking to one another. The notice can direct people to the established contact route, but it should not create a new official role or imply that one person must be available at all times.
-
-I ask whether someone who strongly disagrees should be able to stop the trial.
-
-**DEVIKA:** "That depends on the concern. A safety issue is different from a preference. A preference deserves to be heard; it does not automatically give one person a veto over every temporary change."
-
-She is careful not to turn that into legal advice. The residents are making a small practical arrangement, not signing a contract. The important thing is to distinguish a concern that requires immediate action from a difference of opinion that can be discussed.
-
-**CHOICE — What should the notice promise?**
-
-- **Promise that every concern will be heard.**  
-  Devika says that is reasonable if it means people can raise concerns without being dismissed. It should not promise that every suggestion will be adopted.
-- **Promise that the layout can be changed.**  
-  She says the trial should remain reversible, but the notice should explain that changes will be considered together rather than made by anyone at any moment.
-- **Promise that no resident will be assigned a duty.**  
-  She says this is important, but the wording should not imply that nobody can ever volunteer. A voluntary offer remains possible.
-- **Avoid promises and state only what is happening now.**  
-  Devika likes the restraint. A notice should not guarantee outcomes the residents have not agreed to.
-
-She reads the page one more time. The revised wording is less impressive than the earlier draft, but it makes fewer assumptions.
-
-**DEVIKA:** "A good sentence should leave less room for someone to be surprised by what it means."
-
-She puts the notice with the agreement draft, keeping the two documents separate.
-
-
-Devika asks whether I think a resident should be able to refuse a voluntary contribution without explaining why. I say yes.
-
-**DEVIKA:** "Then the wording should not ask for a reason."
-
-She says a person may be away, busy, unable to contribute, or simply unwilling to take on another task. The residents do not need to know the private reason in order to respect the answer.
-
-She is careful not to turn this into a discussion about money when no shared expense has been agreed. The current trial requires no new contribution. If a future expense is proposed, it should be a separate decision with a clear amount, purpose and way to decline.
-
-I ask whether that sounds too formal for neighbours.
-
-**DEVIKA:** "Clarity is not the same as formality. You can be kind and still say exactly what you mean."
-
-She removes a sentence that says residents "will help maintain the area when needed." It is broad enough to sound generous and broad enough to become an expectation.
-
-The replacement says that residents may share observations and that any future maintenance arrangement would be discussed separately. The distinction is small on the page, but it prevents the trial from quietly becoming a job.
-
-Devika says a voluntary arrangement can still be unfair if the same person is always the one who feels unable to say no. She has seen people accept a task because nobody else speaks first, then find it difficult to stop.
-
-**DEVIKA:** "The word 'voluntary' doesn't do all the work. The arrangement has to make refusal possible."
-
-I ask whether the residents should take turns offering help.
-
-She says that could become a rota even if nobody calls it one. If the residents want a rota, they should discuss it openly and decide whether it is appropriate. If they do not, they should avoid language that quietly recreates one.
-
-She says the current trial does not require a maintenance schedule. Residents can report concerns and make small temporary observations without accepting an ongoing duty.
-
-I ask whether a person who volunteers once can be asked again.
-
-Devika says they can be asked, but the previous yes should not be treated as a permanent yes. A new request needs a new answer.
-
-She leaves that distinction in the draft notes. The residents can be generous without making generosity compulsory.
-
-Devika says that people sometimes accept a task because they believe the relationship will become awkward if they refuse. She does not want the residents' arrangement to rely on that kind of pressure.
-
-**DEVIKA:** "A neighbour should be able to say no and still feel welcome the next morning."
-
-She says that is why the current notice should not use language that praises people who volunteer or implies that everyone ought to contribute. Praise can become pressure when it is attached to a public expectation.
-
-I ask whether the residents can still thank someone who helps.
-
-She says of course. Gratitude is not the problem. The problem is when one person's generosity becomes the standard everyone else is measured against.
-
-She writes a short note in the margin: *A voluntary offer can be declined or changed later.* It is not a legal clause. It is a reminder of the kind of arrangement the residents are trying to preserve.
-
-She leaves the note visible for the next discussion.
-
-Devika says that a boundary can be made clearer by saying what a person is not being asked to do. That does not mean listing every possible duty. It means removing the ambiguity that could create one.
-
-**DEVIKA:** "If the residents are not agreeing to a rota, the notice should not use a sentence that sounds like one."
-
-She says the same applies to repairs. A resident may report a concern, but that does not mean they have agreed to inspect or fix it. A person may offer a plant, but that does not make them responsible for watering it. A person may help once, but that does not create a recurring duty.
-
-I ask whether the notice should include all those examples.
-
-She says no. The notice should remain about the trial. The residents can keep the broader principle in mind when they discuss any future arrangement.
-
-She crosses out the broad sentence and leaves the simpler wording in place.
----
 
 ## C2-36 — The day before the trial
 
