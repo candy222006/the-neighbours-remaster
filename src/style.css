@@ -1025,3 +1025,15 @@
 @media(max-width:700px){.clothing-store-menu{grid-template-columns:1fr}.clothing-store-interior{max-height:94%;padding:14px}.clothing-store-card{padding:12px}.clothing-store-wallet{flex-wrap:wrap}.clothing-store-wallet>span:last-child{width:100%;margin-left:0}}
 
 .scene-bedroom .sky{inset:0;background:linear-gradient(180deg,#53616a 0%,#a58f7c 58%,#6e6254 100%)}.scene-bedroom .hills,.scene-bedroom .ground,.scene-bedroom .mango-tree{display:none}.scene-bedroom .house{width:100%;height:100%;left:0;bottom:0;clip-path:none;background:linear-gradient(180deg,#c9b99f 0%,#d8cbb4 72%,#795f4a 72%,#604a39 100%)}.scene-bedroom .house:before{inset:0 0 auto;height:8%;background:#8a7258;clip-path:none}.scene-bedroom .house:after{width:24%;height:34%;left:62%;bottom:27%;background:linear-gradient(180deg,#647d7b,#b2b6a2);border:9px solid #80694f}
+
+
+/* Additional grandparents-home rooms: entrance, dining room and back garden. */
+.home-room-art.room-entrance{background:linear-gradient(180deg,#c8b89d 0%,#d9c9ad 66%,#765b42 66%,#584331 100%)}
+.home-room-art.room-entrance:before{inset:8% 32% 35%;border:9px solid #674b35;background:linear-gradient(180deg,#8c9d8c,#c4b99d 58%,#7a684f)}
+.home-room-art.room-entrance:after{left:8%;right:8%;bottom:11%;height:15%;background:linear-gradient(180deg,#b58b5d,#76563a)}
+.home-room-art.room-dining-room{background:linear-gradient(180deg,#c9b99f 0%,#d8c8ac 65%,#795e44 65%,#57412f 100%)}
+.home-room-art.room-dining-room:before{inset:9% 8% 39%;border:8px solid #71543a;background:linear-gradient(90deg,#a2b2a1 0 30%,#d9c8a8 30% 33%,#9eaf9d 33% 67%,#d9c8a8 67% 70%,#879b86 70%)}
+.home-room-art.room-dining-room:after{left:20%;right:20%;bottom:19%;height:19%;border-radius:8px;background:linear-gradient(180deg,#c49b6c,#8b6340)}
+.home-room-art.room-garden{background:linear-gradient(180deg,#9db39a 0%,#c0c5a0 48%,#82936f 49%,#5f704f 100%)}
+.home-room-art.room-garden:before{inset:8% 5% 37%;border:7px solid #6e573d;background:linear-gradient(90deg,#789477 0 28%,#b9c7a2 28% 31%,#91a889 31% 68%,#c4c7a3 68% 71%,#708a6d 71%)}
+.home-room-art.room-garden:after{left:8%;right:8%;bottom:10%;height:18%;background:linear-gradient(180deg,#a98a62,#70533a)}
