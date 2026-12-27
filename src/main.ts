@@ -1002,8 +1002,12 @@ function renderReversiBoard(container: HTMLElement, desktop: boolean): void {
       reversiUndo.push(reversiState);
       reversiState = playReversiMove(reversiState, { row, col });
       if (!reversiState.finished && reversiState.turn === 2) {
-        const aiMove = chooseReversiMove(reversiState.board, reversiDifficulty);
-        if (aiMove) reversiState = playReversiMove(reversiState, aiMove);
+        let safety = 0;
+        while (!reversiState.finished && reversiState.turn === 2 && safety++ < 2) {
+          const aiMove = chooseReversiMove(reversiState.board, reversiDifficulty);
+          if (aiMove) reversiState = playReversiMove(reversiState, aiMove);
+          else break;
+        }
       }
       if (reversiState.finished && !reversiCompletionRecorded) {
         reversiCompletionRecorded = true;
@@ -1025,7 +1029,6 @@ function renderReversiBoard(container: HTMLElement, desktop: boolean): void {
   const select = document.createElement('select');
   select.innerHTML = '<option value="2">Casual</option><option value="3">Club</option><option value="4">Expert</option>';
   select.value = String(reversiDifficulty);
-  select.disabled = reversiUndo.length > 0;
   select.addEventListener('change', () => { reversiDifficulty = Number(select.value) as 2 | 3 | 4; });
   difficulty.append(select);
   const undo = document.createElement('button');
