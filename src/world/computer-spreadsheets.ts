@@ -60,6 +60,7 @@ function cellRange(start:string,end:string):string[]|null {
   return cells;
 }
 function numeric(value:EvalResult):number {
+  if(value.display.startsWith('#')) throw new Error(value.display);
   if(value.display==='' ) return 0;
   if(value.number!==undefined) return value.number;
   const n=Number(value.display);
