@@ -347,6 +347,40 @@ A few exchanges establish the atmosphere:
 
 The moment is warm, not chaotic. People are allowed to be present without being assigned a task.
 
+Candy moves through the square at his own pace. The scene selects only the conversations supported by the residents who are actually present and by the choices established earlier.
+
+If Ananya and Meera are both present, Ananya asks whether Meera wants the prints laid out on the table or kept in the sleeve until someone asks. Meera chooses the sleeve. She is not displaying the essay today, and Ananya does not treat that as a missed opportunity.
+
+**ANANYA:** I thought you might bring the sequence.
+
+**MEERA:** I brought it. I didn't bring a display.
+
+**ANANYA:** Fair distinction.
+
+Meera says she wants to spend the afternoon without looking at the square through a frame. Ananya says she understands; she has spent enough time looking at the shared space as a design problem. Today she would rather see how people use it without measuring every movement.
+
+If Deepa and Kiran are both present, Deepa points out that one plant has been moved away from the clearer walking route. Kiran says the space around it is easier to pass now. Deepa asks whether the plant is still visible. He says yes, but he is not making a professional assessment of the arrangement. They agree to leave it as it is for the afternoon and see whether anyone has difficulty moving through.
+
+If Isha is present, she notices that people read the notice from different directions. She does not immediately redesign it. She watches where people pause and asks whether the information is clear. If Candy offers an opinion, she asks what he saw first rather than whether he liked the decoration.
+
+If Tara and Rohan are present, they discuss whether a short music contribution would suit the afternoon. If the group chose not to perform, they do not insert a performance. Tara may play a brief section quietly while Rohan listens, or they may decide that the square is too busy for it today. Either choice is treated as their own judgement.
+
+If Kabir's model-town project has reached a show-and-tell stage and he is present, he may show one part of it to a small group. He explains the piece in his own way, changes the explanation halfway through and decides which question he wants to answer. No adult takes over the model or turns it into an official display. If the project is not at that stage, the model is not materialised simply to make the afternoon feel fuller.
+
+Candy can choose one interaction to stay with, move between two conversations, or remain at the edge of the gathering. The event continues around him.
+
+**CHOICE**
+- Stay with one resident's conversation.  
+  The other people continue talking nearby. Candy is not asked to report back or carry information between groups.
+- Move between two small groups.  
+  The conversations overlap naturally. Someone pauses to greet him; another person is already leaving.
+- Spend a little time watching without joining.  
+  The square feels active without becoming loud. People use the place differently, and none of them needs to explain why.
+- Leave before the afternoon ends.  
+  The residents acknowledge him and continue. The event does not wait for Candy to complete a final interaction.
+
+The afternoon is not a stage and does not need a single memorable performance. Its value is that the residents can share a place without agreeing to share every minute of it.
+
 ## C5-14 — A disagreement that stays small
 **Window:** Same afternoon, main story anchor within the gathering.  
 **Location:** Town square.  
@@ -423,6 +457,24 @@ The scene can vary based on who is actually present and which choices occurred. 
 **Cast:** Available residents; Candy.
 
 The gathering winds down without a formal closing. A few residents put away what they brought. Someone leaves early. One person stays to finish a conversation. Any borrowed equipment is returned to its owner.
+
+The end of the afternoon is not announced. Deepa takes home the plants she brought, except for any cutting she explicitly offered to someone who accepted it. Isha collects the notice and checks whether it can be reused or should simply be recycled. If Tara and Rohan brought equipment, they pack it themselves. If Kabir showed part of his model, he takes it home or leaves it with his family according to what he decided; nobody assumes the square is a storage place.
+
+Kiran looks over the space without turning the moment into an inspection. He says the walking route is clear. If something requires professional attention later, residents can report it through the proper channel. There is no improvised repair and no one is asked to stay behind as a caretaker.
+
+Ananya asks whether the arrangement should be returned exactly to its previous position. Deepa says the furniture can stay where it is for now, provided the route remains clear. They agree that the residents can adjust it during ordinary use if a real need appears. They do not write a new rule for every possible situation.
+
+A resident who has to leave early says goodbye while others are still talking. Nobody asks them to wait for a group photograph. Another resident stays for a few more minutes, then leaves too.
+
+**CHOICE**
+- Help put away one item.  
+  The task is small and specific. The owner tells Candy where it belongs, and the work is finished without creating a new responsibility.
+- Say goodbye and head home.  
+  The residents respond naturally. Nobody asks Candy to stay until the last item is moved.
+- Stay for the last conversation.  
+  The conversation is about an ordinary detail from the afternoon, not a formal review. When it ends, the remaining residents leave in their own time.
+
+The square looks much as it did before. The difference is not a new structure or a permanent programme. People have spent an afternoon using the place, noticed what worked and left it ready for ordinary use.
 
 **CHOICE**
 - Help put away one item.
