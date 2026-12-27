@@ -14,8 +14,10 @@ The chapter is a two-week slice, not a promise of two weeks packed with mandator
 
 ## Chapter-level choice map — 28 December 2026
 
-Keep five player-facing dialogue-choice moments across this two-week chapter:
+Keep seven player-facing dialogue-choice moments across this two-week chapter, including the two existing shared-space anchors:
 
+- **C2-01 — A place people use differently:** the opening perspective choice. It establishes how Candy contributes to the residents' first conversation without making him responsible for the square.
+- **C2-12 — A week on the ground:** the central reversible trial outcome. It shapes what residents try next while preserving their ownership of the space.
 - **C2-28 — Two hours, two different squares:** Candy's contribution to the residents' limited next step after comparing the quiet and busy periods. The outcome stays reversible and does not make him the organiser.
 - **C2-43 — What an agreement can actually promise:** Candy's response to Devika's wording and exception boundary. Devika retains authorship and the residents retain authority over what they agree to.
 - **C2-47 — The photograph that stays in the folder:** Candy's response to Meera's consent dilemma. A subject's refusal remains valid; no choice can override consent.
