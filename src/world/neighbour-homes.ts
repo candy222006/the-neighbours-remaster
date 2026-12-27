@@ -400,7 +400,7 @@ const shettyHome: NeighbourHome = {
       'A comfortable shared room with family photographs, a practical sofa and a low shelf that Kabir seems to regard as an extension of his play area.',
       [
         hotspot('family-photographs', 'Family photographs', 'The photographs show ordinary family occasions and a few trips. They make the household feel close without turning the room into a display.', ['look']),
-        hotspot('game-shelf', 'The game shelf', 'Board games and a few half-finished puzzles share the shelf with books and everyday objects.', ['browse', 'play'], { play: 'You choose a board game from the shelf. The first few moves are cautious; then the room fills with the easy back-and-forth of a family game.' }, 'home-memory:shetty-home:game-shelf'),
+        hotspot('game-shelf', 'Kabir’s building shelf', 'Wooden blocks and a few unfinished model pieces share the shelf with picture books and everyday objects.', ['browse', 'play'], { play: 'Kabir shows you the little structure he has been building. You help steady the base while he adds another piece, then he proudly explains what he wants to build next.' }, 'home-memory:shetty-home:game-shelf'),
         hotspot('living-sofa', 'The sofa', 'A natural place to sit and talk when Kiran and Deepa have a moment between responsibilities.', ['sit', 'talk'], { talk: 'You spend a little time talking with Kiran and Deepa. The conversation stays practical and warm, with family routines filling in the details.' }, 'home-memory:shetty-home:living-sofa')
       ]),
     room('kitchen', 'Kitchen and dining area', 'invitation',
@@ -445,7 +445,7 @@ const nayakHome: NeighbourHome = {
       'A relaxed shared space where family members can read, listen to music or talk without needing to make an occasion of it.',
       [
         hotspot('music-shelf', 'The music shelf', 'A small collection of speakers, albums and everyday devices reflects different tastes in the household.', ['look', 'browse'], { browse: 'You look over the speakers, albums and small devices. The collection suggests that music is something the household shares in different ways.' }, 'home-memory:nayak-home:music-shelf'),
-        hotspot('board-games', 'The board games', 'A few games are stacked within reach. Some have been played often enough for the boxes to show it.', ['browse', 'play'], { play: 'You pick a game from the stack and spend a little time playing. The rules come back quickly once the first round begins.' }, 'home-memory:nayak-home:board-games'),
+        hotspot('board-games', 'The family craft shelf', 'Sketchbooks, coloured pencils and a few small model-making materials are kept together for relaxed afternoons at home.', ['browse', 'play'], { play: 'You and the family choose a small paper model to make together. The conversation wanders as you fold and shape the pieces, leaving the finished little craft on the shelf.' }, 'home-memory:nayak-home:board-games'),
         hotspot('living-sofa', 'The sofa', 'A comfortable seat with a clear view of the garden side of the house.', ['sit', 'talk'], { talk: 'You spend a little time talking with the household. The conversation drifts between ordinary plans and the small things everyone has been doing lately.' }, 'home-memory:nayak-home:living-sofa')
       ]),
     room('study', 'Study and work corner', 'invitation',
