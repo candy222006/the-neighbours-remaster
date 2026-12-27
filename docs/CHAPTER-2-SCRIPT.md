@@ -2732,6 +2732,12 @@ She reads it and asks whether it sounds as though the trial is already finished.
 
 Meera changes the sentence to include the date and the two sides from which she photographed the layout. She avoids words like *successful*, *improved* or *welcomed*. Those words would describe people's reactions, not the physical scene in the frame.
 
+If Candy has already seen Isha's design-thinking scene C2-49, Meera mentions that she sent Isha a picture of the draft caption the previous evening. She wanted to know whether the wording was easy to find beneath the image, not whether Isha approved the photograph. Isha replied that the photograph catches the eye first, while the caption gives the reader somewhere to go next. She suggested leaving a little space between the image and the text so the two do not compete.
+
+Meera says she had been thinking about the caption as a sentence and Isha had been thinking about it as part of a page. Neither view was wrong. They were answering different questions. Isha did not ask to redesign the photo essay, and Meera did not ask her to choose the images. Their exchange ended with Meera moving the caption slightly lower and Isha saying she would like to see the printed version when it is ready.
+
+If Candy has not seen C2-49, Meera does not imply that he knows about the exchange. She simply says she may ask someone who thinks about page layout to look at the caption later; the photograph and its editorial decision remain hers.
+
 **MEERA:** I can say what the photograph shows. I can't use the caption to tell people what the residents think.
 
 She considers whether to include both empty-space photographs. One shows the bench and the route clearly. The other shows the tree and the shade. They are not duplicates, but they may be more useful as two separate records than as a single sequence.
