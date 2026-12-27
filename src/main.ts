@@ -1579,6 +1579,7 @@ function renderDeveloperCheats(): void {
       characterSelect.append(option);
     }
   }
+  $('#settings-slot-note').textContent = 'ACTIVE SAVE · ' + activeSlotId.toUpperCase();
   $('#settings-cheat-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
   updateRelationshipCheatPreview();
 }
