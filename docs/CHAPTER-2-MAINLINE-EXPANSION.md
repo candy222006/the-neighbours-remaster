@@ -1081,127 +1081,50 @@ The square was empty for a while. Nothing was missing from it.
 ## C2-33 — The quiet objection
 
 **Provisional window:** Friday 19 June, evening.  
-**Location:** Grandparents' veranda or another established place where the resident is actually available.  
+**Location:** Grandparents' veranda or another established place where the residents are actually available.  
 **Cast:** Devika and Kiran, if both are scheduled; otherwise use one self-contained version.  
-**Mainline role:** Introduce a substantive disagreement about the practical limits of the proposal, without making either character unreasonable.
+**Mainline role:** Let two reasonable concerns meet in one real disagreement: Devika wants the trial described without creating obligations; Kiran wants practical observations kept separate from technical claims.
 
-Kiran has a small note beside his phone. Devika is reading a draft sentence, then looking back at the note.
+Kiran has a short note beside his phone. Devika is reading a draft sentence.
 
-**KIRAN:** "I don't think the route is as wide as the drawing says."
+**KIRAN:** I don't think we should call the route clear until people have used it with the bench occupied.
 
-**DEVIKA:** "The drawing says it is a proposal. It doesn't claim the measurement has been checked."
+**DEVIKA:** I agree we shouldn't call it proven. But if the notice says nothing about the route, people won't know what the trial is trying to protect.
 
-**KIRAN:** "I know. I'm saying people may read it as if the space has already been checked."
+Kiran explains that the path looks wide when the bench is empty. When someone sits at the end, the usable space changes. He is not saying the arrangement is unsafe. He is saying a drawing cannot establish the practical clearance.
 
-He explains that the route looks wide when the bench is empty and the path is dry. When someone sits at the end of the bench, the usable space changes. If a person approaches from the opposite side, they may need to adjust their direction. He is not claiming that the layout is unsafe. He is saying that a drawing cannot establish the practical clearance.
+Devika says the wording should make that uncertainty visible. She does not want the residents to read a temporary proposal as a rule they are now responsible for enforcing.
 
-Devika puts the page down.
+**DEVIKA:** We can tell people what we're testing without telling them they have accepted a duty.
 
-**DEVIKA:** "Then the notice should not describe it as a clear route until the trial has actually shown that."
+Kiran agrees with the distinction, but he worries that a notice full of qualifications will be too vague to help anyone.
 
-Kiran nods, but he does not want the residents to abandon the idea of a temporary layout because one measurement is uncertain.
+**KIRAN:** If the route needs to stay clear, say that. Just don't write it as if every resident has become its caretaker.
 
-**KIRAN:** "We can mark what we're trying. We just shouldn't write the result before we've seen it."
-
-I ask whether the residents should postpone the trial.
-
-**DEVIKA:** "That depends on what they are trying to learn. If the trial is a way to observe a reversible arrangement, it can proceed with clear limits. If they are treating it as proof that the layout is safe and final, it should not."
-
-Kiran says that any actual maintenance or safety concern still needs the proper inspection. The trial is about use and arrangement, not a substitute for technical assessment.
+The disagreement is not about whether the trial should happen. It is about how to describe it without overstating what the residents know or what they have promised.
 
 **CHOICE**
 
-- **Say the notice should call it an observation period, not a successful layout.**  
-  Devika agrees. The language can state what is being tested and avoid announcing a result before the residents have seen it.
+- **Keep the route as the trial's practical focus, but call the result untested.**  
+  Kiran agrees. The residents can observe whether people pass comfortably without claiming the question is settled.
 
-- **Say the bench should remain movable during the trial.**  
-  Kiran agrees that reversibility is useful, provided no one moves it into a route that blocks access. The residents should not improvise a change without checking the path.
+- **Make the voluntary nature of the arrangement more visible.**  
+  Devika agrees, provided the wording still tells people what is being tested. A boundary should clarify the plan, not hide it.
 
-- **Ask whether the trial can answer every safety question.**  
-  Kiran says no. It can reveal how people move around the space. It cannot establish what lies beneath the paving or replace a professional inspection.
+- **Separate the layout question from any technical concern.**  
+  Both agree. The residents can observe movement around the bench; a concern about paving or safety needs its own report and appropriate assessment.
 
-- **Say you are not qualified to judge the measurements.**  
-  Kiran replies that you are not being asked to. "You can tell us where you had to change direction. The technical check belongs to the person doing the inspection."
+- **Say the notice should wait until the residents have tried the arrangement.**  
+  Devika says the notice can explain that the trial is beginning, but it should not describe an outcome in advance. Kiran agrees that the distinction matters.
 
-Devika marks one sentence for revision. Kiran puts the note away. They have not reached a single preferred layout, but they agree on a limit: the residents must not describe an observation as a technical approval.
+Devika crosses out the phrase *residents will maintain the route*. Kiran suggests *keep the marked route clear during the trial*. They leave the wording provisional until Isha checks that it is readable.
 
+Neither character gets everything they wanted. The notice will be more direct than Devika first imagined and more limited than Kiran first preferred. Both accept the result because it describes the actual agreement rather than an ideal version of it.
 
-Kiran asks whether the concern is about the bench or the paving. Devika says the resident who raised it may not have separated the two questions.
+If only one resident is present, the other person's concern appears as a note already shared in the draft, not as a fabricated conversation. The scene must not claim both attended or agreed in person.
 
-**DEVIKA:** "Someone can dislike the route and also worry about the surface. If we answer only one part, they may think we ignored the other."
+The note stays on the table. The trial can move forward with its limits visible, and the disagreement has not turned either resident into the problem.
 
-Kiran says the resident's observation should be recorded in ordinary language. They do not need to decide whether the stone is unsafe; they need to identify the location and describe what happened. The layout discussion can continue, but nobody should use the trial to imply that a technical issue has been checked.
-
-I ask whether a person can object to the trial even if they have no alternative to suggest.
-
-**DEVIKA:** "Of course. A concern does not become invalid because the person raising it has not designed a solution."
-
-Kiran agrees. He says people who use a place may know exactly what feels awkward without knowing what arrangement would improve it. That is why the residents need to listen before deciding what the observation means.
-
-**CHOICE — How should the concern be handled?**
-
-- **Record the concern separately from the layout preference.**  
-  Devika says this prevents a practical report from being treated as a vote for one bench position. Kiran agrees that the technical issue should follow the proper reporting route.
-- **Ask the resident what happened, without asking them to diagnose it.**  
-  Kiran says that is useful. "Tell me what moved, where you were standing and what you felt. Don't tell me what the foundation is doing."
-- **Pause the layout trial until the concern is checked.**  
-  Devika says that may be necessary if there is an immediate hazard, but the available information does not establish one. The residents should not invent a safety conclusion either way.
-- **Keep the trial moving but state its limits clearly.**  
-  Both agree that a reversible layout observation can continue only if any immediate concern is kept clear and reported through the proper channel.
-
-The disagreement ends without a winner. Kiran keeps the technical question separate. Devika keeps the wording honest. Neither asks Candy to carry the concern to another resident.
-
-
-Kiran says he is comfortable disagreeing with the layout, but he does not want the residents to mistake his concern for a technical conclusion. Devika agrees that the distinction needs to remain visible.
-
-**KIRAN:** "If I say the route feels narrow, that's an observation. If I say the paving is unsafe, that's a different statement. I shouldn't use the second one unless I've actually assessed it."
-
-Devika says the same care applies to the notice. It should not use the word "approved" when the residents have only tried an arrangement. It should not say "maintained" when nobody has accepted a maintenance role.
-
-I ask whether being precise makes the discussion slower.
-
-**DEVIKA:** "Sometimes. It also prevents people from spending the next month arguing about what they thought they agreed to."
-
-Kiran says he would rather have a small disagreement now than a confident statement that later needs to be withdrawn. Neither wants the residents to become afraid of making a decision. They simply want the decision to describe what has actually happened.
-
-The conversation ends with the technical concern recorded separately and the layout question still open. Both can move forward without pretending to be the same problem.
-
-Kiran says the residents should not be embarrassed if they discover that their first description was incomplete. He has seen projects change because someone noticed a condition that was not visible in the first inspection.
-
-**KIRAN:** "The useful thing is to update the understanding, not defend the first sentence."
-
-Devika agrees. She says a correction is not the same as a contradiction if the earlier statement was clearly provisional. The residents can say what they observed, then say what they learned later.
-
-I ask whether that makes the notice harder to write.
-
-Devika says it makes the notice more honest. It can state the current arrangement and its temporary status without pretending to explain every future change.
-
-Kiran says the technical concern should be reported separately, and the layout discussion should not claim that the concern has been resolved. They leave the two questions distinct.
-
-Kiran says he is not uncomfortable with residents disagreeing with him. What he wants to avoid is a conversation where a practical observation is treated as a technical conclusion.
-
-**KIRAN:** "You can tell me the route feels narrow. I can listen. But I won't say the paving is safe or unsafe without checking it."
-
-Devika says the same principle applies to her work. She can explain what the wording appears to require, but she cannot make the residents agree to it. A clear explanation does not transfer responsibility to the person who wrote it.
-
-I ask whether that means both of them are trying to avoid being responsible.
-
-Kiran says no. They are trying to be responsible for the part they actually know how to do. He can take responsibility for a professional inspection if one is properly arranged. Devika can take responsibility for making the language clear. Neither should quietly take responsibility for the whole square.
-
-The distinction makes the disagreement less personal. They can question the proposal without questioning each other's intentions.
-
-Devika says a disagreement becomes personal when people start arguing about who should have known better instead of asking what the sentence or layout actually caused.
-
-**DEVIKA:** "We should be able to say, 'That wording was unclear,' without saying, 'You were careless.'"
-
-Kiran agrees. He says a person can notice a problem and describe it imperfectly. The right response is to ask what they experienced, not dismiss the report because the wording was imprecise.
-
-I ask whether the residents can keep the discussion calm if they continue to disagree.
-
-Devika says calm does not mean avoiding disagreement. It means not treating disagreement as proof of bad intent. Kiran says the practical question still needs an answer, but it can be answered without making someone the problem.
-
-They leave the note open for revision. The residents can change the wording and still respect the person who first raised the concern.
----
 
 ## C2-34 — A sketch with two honest limits
 
