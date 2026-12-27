@@ -1314,7 +1314,7 @@ Tomorrow is not a launch, a performance or a vote. It is an ordinary day on whic
 
 The square is quieter now. The chalk is faint in one place where shoes have crossed it. The bench has shifted a little from where it began, not enough to make the layout unrecognisable, but enough to show that people have adjusted it while using the space.
 
-Tara is sitting near the edge of the square with her bag beside her. She has come from rehearsal and is taking a few minutes before heading home.
+Tara is sitting near the edge of the square with her bag beside her. She has come from rehearsal and is taking a few minutes before heading home. A folded sheet of music sticks out of the side pocket. She is rubbing a small mark from her thumb, probably ink or pencil.
 
 **TARA:** I saw the bench was in a different place when I came through earlier. Is that part of the trial?
 
@@ -1326,18 +1326,39 @@ Tara looks towards the path.
 
 I say that is about right.
 
+She watches someone cross the square, then looks back at me.
+
+**TARA:** That's a useful difference. If you only ask whether people got through, the answer is yes. If you ask whether they had to change what they were doing, you get a little more information.
+
 She tells me the group had a similar moment during rehearsal. They tried a transition that sounded fine when one person played it alone, then felt crowded when everyone joined in. Nobody had made a mistake. The arrangement simply needed another look.
 
 **TARA:** You only find that out when people actually use it.
 
 She is not offering to advise the residents. She is recognising the difference between an idea on paper and something shared by several people.
 
-**CHOICE**
+I ask whether the rehearsal went badly.
 
-- **Share the specific moment when the occupied bench narrowed the route.** Tara says that is more useful than calling the whole trial a success or failure.
-- **Say the residents should move the bench back immediately.** Tara asks whether one moment is enough to settle it. She does not insist on an answer.
-- **Say the first attempt was useful even though it was imperfect.** Tara agrees. A first version can reveal what needs another try.
-- **Say you would rather not judge it.** Tara accepts that. The residents can continue observing without Candy having to take a side.
+**TARA:** No. It went fine. That's why it was annoying. It was almost right, which means you can spend ages changing tiny things that nobody else notices.
+
+She says one part of the arrangement keeps pulling her attention. When she plays it alone, the transition feels smooth. When the group comes in, she has to choose between holding her part steady and listening for the others. She has recorded a few versions on her phone, but the more she compares them alone, the harder it becomes to tell which one works.
+
+**TARA:** I can keep adjusting it forever if I don't stop myself.
+
+She is not asking me to judge the music. She is trying to decide when another revision is useful and when she is simply repeating the same question.
+
+**CHOICE — How do you respond to the first trial?**
+
+- **Share the specific moment when the occupied bench narrowed the route.**  
+  Tara says that is more useful than calling the whole trial a success or failure. One moment can show where the next observation should happen without claiming the entire arrangement is wrong.
+
+- **Say the residents should move the bench back immediately.**  
+  Tara asks whether one moment is enough to settle it. She does not insist on an answer. She says a first rehearsal would not normally make her rewrite the whole arrangement; she would check whether the same problem appeared again.
+
+- **Say the first attempt was useful even though it was imperfect.**  
+  Tara agrees. A first version can reveal what needs another try. She says it is easier to improve something once everyone has experienced it than to keep guessing from the page.
+
+- **Say you would rather not judge it.**  
+  Tara accepts that. The residents can continue observing without Candy having to take a side. She says sometimes the most useful thing a person can do is not pretend to know more than they do.
 
 Tara takes her phone from her bag. She has a short recording from rehearsal, only a few seconds long. She plays it quietly enough that it does not take over the square.
 
@@ -1345,7 +1366,7 @@ Tara takes her phone from her bag. She has a short recording from rehearsal, onl
 
 She says the group has a version everyone understands now. It is not perfect, but if she keeps sending a new version every day, nobody will know which one they are meant to rehearse. She is deciding whether to leave it alone until they can hear it together.
 
-**CHOICE**
+**CHOICE — What would you suggest about the recording?**
 
 - **Tell her to keep the current version until the group hears it together.**  
   Tara agrees. One shared reference is better than several private revisions. She saves the recording with a clear date and closes the file.
@@ -1354,65 +1375,20 @@ She says the group has a version everyone understands now. It is not perfect, bu
   She listens once more. **TARA:** Yes. I just don't know if it's the best version yet. That can wait until we hear it in context.
 
 - **Suggest sending both versions with a short explanation.**  
-  Tara considers it, then decides not to create another round of messages. The group can compare them during rehearsal, when everyone can hear the sequence.
+  Tara considers it, then decides not to create another round of messages. The group can compare them during rehearsal, when everyone can hear the sequence. She does not want to make the others choose between recordings without the rest of the arrangement.
 
 - **Say it may be time to stop for today.**  
   She smiles. **TARA:** You sound like someone who has heard me play the same eight seconds too many times. She closes the recording.
 
-Tara adjusts the strap on her bag and stands.
+She adjusts the strap on her bag and stands.
 
 **TARA:** We kept our rehearsal version for now. We'll hear it again with everyone next time. No point changing it five times before we know what the group needs.
 
 She says goodnight and heads home. The residents have one real observation to compare with the drawings. Tara has her own unfinished work to return to. Neither has to turn a first attempt into a final answer tonight.
 
+I look once more at the square. The bench is not exactly where it started. The route is still open. The chalk mark is fading. Tomorrow, people may move the bench again for reasons that have nothing to do with the trial. That will not automatically mean the arrangement has failed.
 
+Tara's recording is saved. The residents' observation is still one observation. Both can be useful without becoming a verdict.
 
-## C2-38 — The route at the busy hour
-
-**Status:** Integrated into C2-28. Do not schedule as a separate encounter.
-
-C2-28 now includes the busier-hour observation from the square. Preserve the concrete moment when two people approach from opposite directions and one adjusts around the occupied bench. Do not treat a silent adjustment as proof of discomfort; record only what Candy can actually observe.
-
-
-
-## C2-39 — What needs changing, and what does not
-
-**Status:** Integrated into C2-28. Do not schedule as a separate encounter.
-
-C2-28 now carries the review of the observations and the choice of one limited next step. Preserve the distinction between a physical adjustment, an information improvement and a deliberate decision to leave the open patch unchanged. Do not create a second decision scene or assign Candy responsibility for carrying it out.
-
-
-
-## C2-40 — A place that stays open
-
-**Status:** Integration candidate; do not schedule as a separate mandatory scene. Its strongest closing material should be absorbed into the existing C2-14 date-boundary transition so Chapter Two does not end twice.
-
-**Proposed C2-14 closing material:**
-
-- If Candy took part in the trial, the transition may recall one specific observation he actually made: the route when the bench was occupied, the shade at a different hour, the notice from the entrance, or the open patch.
-- If Candy stayed out of the decision, the transition should not pretend otherwise. It can state only what he actually saw or what residents later told him.
-- The shared-space outcome remains modest and revisable. No permanent rota, maintenance contract, recurring event, shared fund or new organiser is created.
-- The final reflection should leave room for the square to be used in different ways: pass through, sit, wait, pause or leave alone. It should not claim that the whole neighbourhood has become close or that Candy now knows everyone.
-- Preserve C2-14's existing date-boundary behaviour and conditional callbacks. Any added line must not imply a second time advance or duplicate the implemented journal transition.
-
-**Candidate closing beat for selective adaptation:**
-
-The square is quiet again. The bench has shifted a little. The noticeboard carries one current sheet, and the open patch is still open. Nothing has been transformed into a project that needs someone to run it every day.
-
-I cannot point to one thing that makes the place feel different. I have simply seen people use it, disagree about it and leave it alone when there was nothing more to decide.
-
-The residents have not solved every future problem. They have made one small arrangement understandable and left room to change it. The square remains a place to pass through, sit, wait or leave alone.
-
-Do not use this as a standalone scene or a second ending. Fold only the route-accurate reflection into C2-14 during the later master-script integration pass.
-
-
-
-## Editorial status
-
-- C2-15 through C2-26, C2-28, C2-29, C2-32, C2-36 and C2-37 are **17 standalone mainline scene units** after schedule reconciliation. Their sections contain approximately **10,039 words** by mechanical count. C2-27, C2-30, C2-31, C2-33, C2-34, C2-35, C2-38 and C2-39 are integration notes folded into the 17 units; C2-40 is an integration note for the existing C2-14 close. These are all-branch screenplay words, not player-facing route words.
-- The Chapter Two duration target remains **5–6 hours / 72,000–86,400 player-facing words** at 240 words per minute. The current 18 scene units are short structural screenplay passes and are far below that target.
-- C2-40 is explicitly not a separate mandatory scene; only its route-accurate reflection may be absorbed into C2-14 to avoid two endings.
-- New scenes do not require completion of optional C2-02–C2-11, family-call stages or relationship thresholds. Scene windows have been reconciled against the four-period daily loop and the current resident schedule, but the two-period C2-28 sequence still needs a split trigger or safe resume rule before implementation.
-- Existing runtime scene keys, schedules, flags, resolver behaviour and save data are unchanged.
-- Next writing pass: deepen the 17 standalone scene units with distinct character interactions, concrete developments and meaningful choice consequences. The current material is far below the 5–6-hour target. Count one actual shortest coherent path after the scenes are expanded; do not use free-roam, errands, travel or optional encounters to close the duration gap.
+**Continuity and consequence:** Tara's rehearsal decision belongs to her and her group. The scene must not make her responsible for the square or imply that her music-group members attended the trial. The selected response can be recalled in a later rehearsal conversation, but no permanent rehearsal version or neighbourhood decision is locked by Candy's advice.
 
