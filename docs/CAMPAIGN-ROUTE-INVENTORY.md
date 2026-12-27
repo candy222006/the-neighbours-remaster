@@ -71,7 +71,9 @@ For every chapter:
 
 ## 6. Immediate next work
 
-**Next narrative target:** Chapter Two mainline deepening, beginning with Meera's photo-essay progression and Ananya's client-room progression, while preserving the shared-space arc as the chapter spine. Before writing new material, classify the 38 designated main-story units against the 14 implemented anchor scenes and the current C2-15–C2-60 screenplay additions. Mark duplicates, conditional branches and truly mandatory progression. Then expand only gaps that create new information, character decisions or consequences.
+**Classification completed:** the Chapter Two screenplay has 39 designated mainline units, 9 integrated legacy source sections and 3 genuinely optional/alternate sections. The current runtime still exposes some of the legacy source material as optional events; this remains an implementation reconciliation item, not a reason to double-count it in the route.
+
+**Next narrative target:** complete the continuity bridge between Ananya's Chapter Two client-room introduction (C2-51) and Chapter Three's room-design progression (C3-03, C3-11 and C3-17). Keep this client-room project distinct from her shared-square layout work (C2-19/C2-46). Then continue the fresh shortest-route calculation and expand only the central progression that the route actually lacks.
 
 **Separate creative-production responsibility:** Avi owns environment-art direction and production, including the neighbourhood's visual identity, reusable location backgrounds, time/weather variants, foreground layers and scene-specific environmental storytelling. The environment asset inventory/production pass follows the route classification and must be tracked explicitly; it is not transferred to Mira. Do not inspect or alter uploaded artwork while the repository's asset hold remains active.
 
@@ -80,7 +82,7 @@ For every chapter:
 
 ## Chapter Two scene-map reconciliation — 28 December 2026
 
-The 51 `C2-*` section headings in `docs/CHAPTER-2-SCRIPT.md` are not 50 independent route stops. Their correct editorial classification is:
+The 51 `C2-*` section headings in `docs/CHAPTER-2-SCRIPT.md` are not 51 independent route stops. Their correct editorial classification is:
 
 - **39 designated mainline units:** C2-01, C2-12, C2-14 and 36 additional mainline sections from C2-15–C2-61.
 - **3 genuinely optional/alternate sections:** C2-04, C2-13 and C2-41 (C2-41 is an alternative to C2-28's optional morning segment).
