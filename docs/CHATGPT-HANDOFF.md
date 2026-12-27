@@ -1,14 +1,3 @@
-## Current handoff override — 27 December 2026 (Tuesday evening story expansion)
-
-- **Main baseline:** `a994b1934ddb00215f08665b550e4759fbc64263`. This is an independent story branch; PR #187 remains a separate ready-for-review change and is not a dependency.
-- **Current task branch:** `story/tuesday-evening-family-rhythm-main`. It adds an evening choice after both existing Tuesday afternoon homecoming routes: help Ajji set the table, spend quiet time with Ajja on the veranda, or take private time upstairs. All three routes converge on Wednesday morning and carry no relationship/stat effects or new story flags.
-- **Files changed:** `src/story/chapter-1.ts`; `tests/chapter-one-tuesday-evening.test.mjs`; `docs/CHAPTER-1-SCRIPT.md`; this handoff.
-- **Design boundary:** no calendar expansion, new NPC, feature, forced family call or relationship gate. The quiet route is a valid choice, not a failure state. The screenplay has an additive runtime note; runtime source remains authoritative.
-- **Verification:** exact-head CI pending. Regression coverage checks both afternoon entry routes, all three evening routes, convergence, quiet-time boundaries and route independence. No manual playthrough or device test claimed.
-- **Next story work:** continue the route/knowledge/voice audit across Chapter Two. Saturday already has a substantial evening family homecoming; assess any later-night addition separately and only if it contributes something distinct.
-
----
-
 ## Current handoff override — 27 December 2026 (wardrobe and Mitra Garments merged)
 
 - **Main baseline:** `7e3274736a718bda108d596d59305c0aa8365825`.
@@ -1345,3 +1334,15 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - CI run 51940093763 passed story/relationship validation, TypeScript and production build.
 - Latest route audit: 258 beats, 23,229 all-branch words, 5,357 shortest-route words, 10,880 longest-route words, 254,931,115,052,630,016,000 complete routes. The 54-word increase from the previous audit is the additional call-choice copy; shortest/longest route word counts are unchanged.
 - User's first playthrough remains reserved for the completed Android build; no interim browser playtest.
+
+## Current handoff override — 27 December 2026 (Tuesday evening story expansion)
+
+- **Main baseline:** `a994b1934ddb00215f08665b550e4759fbc64263`. This is an independent story branch; PR #187 remains a separate ready-for-review change and is not a dependency.
+- **Current task branch:** `story/tuesday-evening-family-rhythm-main`. It adds an evening choice after both existing Tuesday afternoon homecoming routes: help Ajji set the table, spend quiet time with Ajja on the veranda, or take private time upstairs. All three routes converge on Wednesday morning and carry no relationship/stat effects or new story flags.
+- **Files changed:** `src/story/chapter-1.ts`; `tests/chapter-one-tuesday-evening.test.mjs`; `docs/CHAPTER-1-SCRIPT.md`; this handoff.
+- **Design boundary:** no calendar expansion, new NPC, feature, forced family call or relationship gate. The quiet route is a valid choice, not a failure state. The screenplay has an additive runtime note; runtime source remains authoritative.
+- **Verification:** exact-head CI pending. Regression coverage checks both afternoon entry routes, all three evening routes, convergence, quiet-time boundaries and route independence. No manual playthrough or device test claimed.
+- **Next story work:** continue the route/knowledge/voice audit across Chapter Two. Saturday already has a substantial evening family homecoming; assess any later-night addition separately and only if it contributes something distinct.
+
+---
+
