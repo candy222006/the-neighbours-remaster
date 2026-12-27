@@ -1,6 +1,21 @@
 ## Current handoff override — 27 December 2026 (Chapter Two schedule-aware consolidation)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `f735976bba292b214aa3edd9990e94bd29e01a6a`.
+- **Structural work:** Chapter Two's provisional material is now consolidated into **17 standalone schedule-aware scene units**: C2-15–C2-26, C2-28, C2-29, C2-32, C2-36 and C2-37. Their sections contain approximately **10,039 words** by mechanical count. This is all-branch screenplay text, not player-facing route length.
+- **Integrated cross-references:** C2-27 is folded into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into the existing C2-14 close. These IDs must not create extra schedule triggers or encounters.
+- **Schedule reconciliation:** checked against `WORLD_PERIODS = MORNING / AFTERNOON / EVENING / NIGHT` and `WEEKLY_SCHEDULE` in `src/world/daily-loop.ts`. The map now places Ajja, Basavaraj, Meera, Devika, Ananya, Kabir, Kiran, Isha, Rohan and Tara in windows consistent with their current routines. Where no named resident is available, the scene uses Candy's observation or a written note instead of inventing attendance.
+- **Multi-period caution:** C2-28 links a Sunday morning observation on the green path with an afternoon observation at the square. It needs a safe split trigger/resume rule before runtime implementation; do not implement it as a single scene that assumes the player can remain in two periods.
+- **Duration reality:** the approved Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing words at 240 wpm. The current 17 scene units are short structural passes and are far below the target. Earlier larger counts were inflated by repeated explanatory passages, which have been removed. The remaining gap must be filled with distinct character development and meaningful interactions, not restored padding.
+- **Creative decisions preserved:** Candy is not made the organiser, designer, lawyer, photographer, caretaker or mediator. Residents continue their own lives. Optional prior conversations and relationship thresholds do not gate mainline information. Kabir's model remains child-led; Kiran offers questions, not ownership. Tara's rehearsal choice remains hers and her group's.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** deepen the 17 schedule-aware scene units with meaningful interactions and consequences; then perform a shortest-route word count and continuity audit before integrating them into the master screenplay. Dialogue polish remains deferred until the chapter stories are stitched together.
+
+---
+
+## Current handoff override — 27 December 2026 (Chapter Two schedule-aware consolidation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
 - **Latest narrative commit before this handoff update:** `1d914965f1a495e4b0701bf57fc6a9f1216fd31a`.
 - **Structural work:** Chapter Two's provisional material has been consolidated into **18 standalone scene units**: C2-15–C2-29, C2-32, C2-36 and C2-37. Their sections contain approximately **10,323 words** by mechanical count. This is all-branch screenplay text, not player-facing route length.
 - **Integrated cross-references:** C2-30 is folded into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into the existing C2-14 close. These IDs must not create extra schedule triggers or encounters.
