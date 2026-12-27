@@ -8,12 +8,14 @@
   - `docs/CHAPTER-6-EXTENDED-SCENES.md` — 10 scenes, 2,663 words.
   - `docs/CHAPTER-7-EXTENDED-SCENES.md` — 16 scenes, 3,750 words.
 - **Added in this pass:** 52 scenes and 17,444 words across the five initial companion files.
+- **Latest additional sequence:** `docs/CHAPTER-3-THIRD-PASS-STORY-DRAFT.md` — 8 scenes / 3,710 words. It broadens the monsoon chapter with established town voices, public-place rhythms and grounded work-life encounters; it adds no new recurring characters, locations or systems.
 - **Latest added story sequence:** `docs/CHAPTER-5-SECOND-PASS-STORY-DRAFT.md` — 8 scenes / 2,552 words, deepening Kabir's model-town work, Kiran's maintenance judgement, Deepa and Kavitha's practical disagreement, and ordinary resident use of the shared space.
 - **Latest added story sequences:** `docs/CHAPTER-3-SECOND-PASS-STORY-DRAFT.md` — 11 scenes / 4,366 words; `docs/CHAPTER-4-SECOND-PASS-STORY-DRAFT.md` — 12 scenes / 3,723 words. These are additional first-draft companion sequences, not consolidated or implemented.
 - **Added in this writing stretch:** 23 scenes and 8,089 words.
-- **Current rough screenplay-document count:** 72,507 words across Chapter One, Chapter Two, the first-pass Chapter Three–Seven scripts, and the eight companion expansion files. This is a raw document word count, not yet a clean count of unique, player-experienced dialogue; some stage directions, metadata and repeated structural notes are included.
+- **Current rough screenplay-document count:** 76,217 words across Chapter One, Chapter Two, the first-pass Chapter Three–Seven scripts, and the nine companion/expansion files. This is a raw document word count, not yet a clean count of unique, player-experienced dialogue; some stage directions, metadata and repeated structural notes are included.
 - **User's writing benchmark:** at least **115,200 authored story words**, using 240 words per minute × 480 minutes. This is the first-draft content target. Do not claim it is eight hours of normal-route playtime. Do not begin the consolidated route/pacing pass until the full writing benchmark has been drafted.
-- **Current rough gap:** approximately 42,693 words to the raw 115,200-word benchmark, before a later clean authored-story count.
+- **Current rough gap:** approximately 38,983 words to the raw 115,200-word benchmark, before a later clean authored-story count.
+- **Latest branch update:** `e5b14e5b7b1437281cfc4da7e4acaeb589f7ba6d` adds the Chapter Three third-pass scene pack. Previous exact-head PR workflow for `becf6c706f203401c403e97ff2e04a889da29ac6` completed successfully (run #52095485611); the new head has not yet been verified by CI.
 - **Next:** continue drafting substantial story scenes and character arcs across the campaign. Integrate companion scenes into their master chapter files only when useful; avoid premature continuity polishing. Once the first-draft benchmark is met, perform one consolidated route, pacing, continuity and accessibility pass.
 - **Scope remains documentation-only:** no runtime scenes, flags, schedules, save data, assets or features changed. No tests, playthrough, Android validation or playtime measurement claimed.
 
