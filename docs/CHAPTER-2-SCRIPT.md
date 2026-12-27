@@ -1925,7 +1925,7 @@ He does not ask me to check the square again or keep track of the report. The co
 
 The square is quieter now. The chalk is faint in one place where shoes have crossed it. The bench has shifted a little from where it began, not enough to make the layout unrecognisable, but enough to show that people have adjusted it while using the space.
 
-**First-meeting recovery:** If Candy has not met Tara before this scene, use a brief natural introduction before the trial conversation: **TARA:** I'm Tara. I live at the Nayak house. We've crossed paths, but I don't think we've properly met. Set `met-tara` and the first-meeting memory. Do not imply that Candy attended an earlier rehearsal.
+**First-meeting recovery:** If Candy has not met Tara before this scene, reuse the introduction from C2-48 exactly once, set `met-tara` and the first-meeting memory, and do not imply that Candy attended an earlier rehearsal.
 
 Tara is sitting near the edge of the square with her bag beside her. She has come from rehearsal and is taking a few minutes before heading home. A folded sheet of music sticks out of the side pocket. She is rubbing a small mark from her thumb, probably ink or pencil.
 
@@ -2763,6 +2763,8 @@ She pauses with her hand on the private sleeve. I tell her she can like the phot
 **Location:** Nayak home.  
 **Cast:** Tara; Candy. Rohan is not assumed to be present.  
 **Mainline role:** Introduce Tara's rehearsal arc before the later group run. She is learning to ask for useful feedback without making herself responsible for every version.
+
+**First-meeting recovery:** If Candy has not met Tara before this scene, use a brief natural introduction before the trial conversation: **TARA:** I'm Tara. I live at the Nayak house. We've crossed paths, but I don't think we've properly met. Set `met-tara` and the first-meeting memory. Do not imply that Candy attended an earlier rehearsal.
 
 Tara has a phone propped against a stack of books. Two short audio recordings are open on the screen. She plays the first, stops it, then plays the second.
 
