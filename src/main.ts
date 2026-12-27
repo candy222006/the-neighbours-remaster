@@ -34,7 +34,7 @@ import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
-import { getHomeRoom } from './world/home-rooms';
+import { getHomeRoom, retainHomeInspectionFlags } from './world/home-rooms';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
@@ -1680,7 +1680,7 @@ function restoreSave(raw: string): boolean {
       ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))]
       : [];
     const restoredFlags = migrateAnanyaChapterFlags(
-      retainNeighbourHomeCriticalFlags(rawFlags, rawFlags.slice(0, 500), restoredWorld.dayIndex),
+      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, rawFlags.slice(0, 500), restoredWorld.dayIndex)),
       relationshipFor('ananya')
     );
     state = {
