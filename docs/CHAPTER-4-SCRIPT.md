@@ -838,11 +838,15 @@ The evening closes with people choosing their own clocks while remaining close t
 
 
 ## C4-18 — What stays after a visit
-**Window:** Sunday night, 27 September 2026.  
-**Location:** Grandparents' home, veranda.  
-**Cast:** Ajja, Ajji; Candy.
+
+**Window:** Sunday night, 27 September 2026; chapter close.  
+**Location:** Grandparents' home, veranda and kitchen.  
+**Cast:** Ajja, Ajji; Candy.  
+**Thread:** The family visit ends, and the house returns to its own rhythm without treating the quiet as loss.
 
 The bags are gone. The house has returned to its ordinary rhythm. Ajji has put the notebook away. Ajja is listening to the radio.
+
+A chair has been moved back to its usual place. The extra cup has been washed and put away. Ajji checks the kitchen before turning off the light, then looks at the veranda to see whether the plants need to be moved farther from the rain.
 
 **AJJA:** Your mother got home safely.
 
@@ -850,9 +854,43 @@ The bags are gone. The house has returned to its ordinary rhythm. Ajji has put t
 
 **AJJA:** Yes. She said the journey was fine.
 
-Ajji asks whether Nandini sent the final version of her project. Candy can say yes if that was established, or say he has not seen it yet. The scene must not assume he attended C4-15 or C4-17.
+Ajji asks whether Nandini sent the latest version of her project. Candy can say yes if that was established, or say he has not seen it yet. The scene must not assume he attended C4-15 or C4-17.
 
-Ajja asks whether the visit felt too short. Candy can say it did, that it was enough, or that he is not sure.
+**AJJI:** She took the folder with her?
+
+**CANDY:** Yes.
+
+**AJJI:** Good. She would have forgotten it if we had put it near the door.
+
+Ajja says he thought Nandini had checked her things twice. Ajji replies that checking twice and remembering everything are different activities.
+
+Candy asks whether the house feels quiet now.
+
+**AJJI:** It is a house. It becomes quiet when people leave.
+
+**AJJA:** And noisy when they come.
+
+Ajji gives him a look.
+
+**AJJI:** Very useful observation.
+
+They laugh. Ajja says he enjoyed having everyone around, but he is glad the next morning will be ordinary. Ajji agrees. She likes a full house in small doses. She also likes knowing where everything is.
+
+**CHOICE — What do you say about the visit?**
+
+- **Ask whether they would like another visit soon.**  
+  **AJJA:** We can ask when everyone's free. There is no need to decide tonight.  
+  **AJJI:** First let the containers return to their proper cupboards.
+
+- **Say you liked having everyone around, even in pieces.**  
+  **AJJI:** That is how most families are. People come in, go out, eat at different times. It doesn't mean they are less together.
+
+- **Say nothing more and sit with them.**  
+  Ajja turns the radio down slightly. Ajji finishes checking the kitchen. The quiet does not need to be filled.
+
+Ajja asks whether the visit felt too short. Candy can say it did, that it was enough, or that he is not sure. The response changes the immediate conversation, not whether the family remains close.
+
+If Candy says it was too short, Ajja says visits are often shorter than the calendar suggests. If Candy says it was enough, Ajji says that is good; a visit should not leave everyone exhausted. If Candy is unsure, Ajja says there is no need to decide what the visit meant before going to sleep.
 
 **AJJA:** Visits are always shorter than the calendar says.
 
@@ -860,16 +898,16 @@ Ajja asks whether the visit felt too short. Candy can say it did, that it was en
 
 She smiles; it is not a complaint.
 
+Candy looks at the chair that has been moved back, the clear counter and the extra cup now in its place. The house has not been returned to the exact state it had before the visit. A few things are different. The containers have been rearranged, a new recipe has been tried, and the family has left a few small details behind. But the house is not waiting for them to return before it can continue.
+
 **CANDY (thought):** I had thought making room meant finding enough hours for everyone. The visit had been full of small changes: a walk moved, a meal started without waiting, an hour kept quiet, a plan left unfinished. Nobody had cared less because the day had changed shape.
 
-**CHOICE**
-- Say you would like another visit soon.
-- Say you liked having everyone around, even in pieces.
-- Say nothing more and sit with them.
+Ajja folds his paper. Ajji turns off the kitchen light. The radio continues for another minute before Ajja switches it off.
 
-The chapter closes on the family's ordinary closeness, not a promise that every future visit will be perfectly coordinated.
+The chapter closes on the family's ordinary closeness, not a promise that every future visit will be perfectly coordinated. Lakshmi and Nandini return to their own lives. Ajja and Ajji return to theirs. Candy remains in the house, carrying the visit as part of the ordinary life that continues after it.
 
----
+**Continuity and knowledge rule:** Later scenes may reference a specific family conversation only when Candy was present or the information was shared through an established family-call thread. The existence of this chapter's scenes does not grant universal family knowledge. Do not imply estrangement, a permanent departure or a final family reconciliation.
+
 
 ## Main-story accessibility additions
 - C4-04 and C4-12 are now main-story anchors for Meera's narrowed paid assignment. C4-12 recaps the enquiry if C4-04 was missed; C4-20 shows the bounded delivery and completion.
