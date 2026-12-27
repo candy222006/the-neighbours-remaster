@@ -84,12 +84,21 @@ test('all authored home room graphs have valid connections, reachability and hot
   assert.deepEqual(neighbours.validateNeighbourHomes(), []);
 });
 
-test('the six principal-house directory stays aligned with all authored home registries', () => {
+test('the six principal-house directory stays aligned with authored homes and resident schedules', async () => {
   assert.deepEqual(neighbours.validatePrincipalHouses(), []);
   assert.deepEqual(
     neighbours.PRINCIPAL_HOUSES.map(house => house.id),
     ['grandparents-home', 'ananya-home', 'devika-home', 'meera-home', 'shetty-home', 'nayak-home']
   );
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const mapping = main.match(/const NEIGHBOUR_HOME_LOCATIONS:[\\s\\S]*?= \\[([\\s\\S]*?)\\n\\];/);
+  assert.ok(mapping, 'the neighbour-home resident schedule registry must exist');
+  const scheduledHomes = [...mapping[1].matchAll(/\\{ homeId: '([^']+)', locationId: '([^']+)', residentIds: \\[([^\\]]+)\\](?:, requiresFlag: '([^']+)')? \\}/g)]
+    .map(match => ({
+      homeId: match[1],
+      residentIds: [...match[3].matchAll(/'([^']+)'/g)].map(item => item[1])
+    }));
 
   for (const house of neighbours.PRINCIPAL_HOUSES) {
     assert.ok(house.residentIds.length > 0, house.id + ' must list its residents');
@@ -97,6 +106,9 @@ test('the six principal-house directory stays aligned with all authored home reg
       const home = neighbours.getNeighbourHome(house.interior.homeId);
       assert.ok(home, house.id + ' must resolve to its authored interior');
       assert.equal(home.householdId, house.householdId, house.id + ' must use the matching household schedule key');
+      const schedule = scheduledHomes.find(entry => entry.homeId === house.id);
+      assert.ok(schedule, house.id + ' must have a resident schedule mapping');
+      assert.deepEqual(schedule.residentIds, house.residentIds, house.id + ' schedule residents must match the canonical house directory');
     }
   }
 });
