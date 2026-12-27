@@ -43,7 +43,7 @@ The emotional movement is **curiosity → wider perspective → competing expect
 # ACT I — THE TOWN OPENS OUT
 
 ## C3-01 — Rain on the other side of the lane
-**Window:** Week One, Monday morning.  
+**Window:** Week One, Monday morning; main story anchor.  
 **Location:** Grandparents' home, veranda / living room.  
 **Cast:** Ajja, Ajji; Candy.
 
@@ -572,7 +572,7 @@ He checks the time and asks whether I have eaten. The road notice stays folded o
 
 ## C3-09 — The request
 
-**Window:** Week Three, Monday morning.  
+**Window:** Week Three, Monday morning; main story anchor.  
 **Location:** Green path, during Meera's scheduled morning walk.  
 **Cast:** Meera; Candy. If Candy has not met Meera, use the existing first-meeting recovery before the project conversation.  
 **Thread:** The photo essay's first external opportunity.
@@ -969,7 +969,7 @@ The convergence scene does not make Candy the reason the work succeeds. Meera ha
 
 ## C3-17 — The plan leaves the table
 
-**Window:** Week Four, Friday morning.  
+**Window:** Week Four, Friday morning; main story anchor.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.  
 **Thread:** The client-room project reaches a practical handoff. This scene is main story and does not require Candy to have attended C3-03 or any optional Ananya conversation.
@@ -1072,7 +1072,7 @@ The client-room thread reaches a clear outcome without claiming the room will ne
 
 ## C3-18 — The proof is not the photograph
 
-**Window:** Week Four, Wednesday evening, after C3-14 and before C3-15.  
+**Window:** Week Four, Wednesday evening, after C3-14 and before C3-15; main story anchor.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
 **Thread:** Publication proofing, authorship and the difference between keeping an image and publishing it. This is a main-story scene; it does not require Candy to have attended the optional market outing or Devika's wording conversation.
@@ -1160,7 +1160,7 @@ The scene closes on the proof being approved and the work moving into the world 
 
 
 ## C3-19 — The page at reading distance
-**Window:** Week Four, Saturday morning, after the first print-size test and before the chapter close.  
+**Window:** Week Four, Saturday morning, after the first print-size test and before the chapter close; main story anchor.  
 **Location:** Shetty home.  
 **Cast:** Isha; Candy.  
 **Thread:** Isha's college design work reaches a usable proof. This scene does not require Candy to have completed the optional Chapter Two Isha arc.
@@ -1203,7 +1203,7 @@ She places the proof beside the earlier version rather than throwing it away. Th
 ---
 
 ## C3-20 — One complete run
-**Window:** Week Four, Friday evening, after C3-13.  
+**Window:** Week Four, Friday evening, after C3-13; main story anchor.  
 **Location:** Nayak home, where Tara and Rohan are both back for the evening.  
 **Cast:** Tara, Rohan; Candy.  
 **Thread:** The rehearsal thread reaches a practical stopping point without turning a music-group activity into a relationship crisis.
@@ -1303,7 +1303,7 @@ The scene ends without a group declaration of friendship. People return to their
 
 ## C3-16 — A place beyond the lane
 
-**Window:** Sunday evening, 26 July 2026; chapter-close transition after higher-priority scheduled character and family scenes have had their turn.  
+**Window:** Sunday evening, 26 July 2026; main-story chapter-close transition after higher-priority scheduled character and family scenes have had their turn.  
 **Location:** Grandparents' home, veranda.  
 **Cast:** Ajja and Ajji only when independently available and no unfinished higher-priority grandparent arc is being displaced; otherwise use the first-person closing narration without inventing a conversation.  
 **Thread:** Chapter close.
