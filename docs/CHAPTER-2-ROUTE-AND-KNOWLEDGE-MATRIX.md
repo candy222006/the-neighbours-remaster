@@ -176,7 +176,7 @@ A mechanical pass selected one branch per explicit player-choice block across th
 
 | Route selection | Approx. words | At 240 words/min |
 |---|---:|---:|
-| Shortest selected-branch route-text estimate | 39,041 | 2 h 43 min |
+| Shortest selected-branch route-text estimate | 39,041 | 2 h 46 min |
 | Representative selected-branch route-text estimate | 39,414 | 2 h 44 min |
 | Longest selected-branch route-text estimate | 39,784 | 2 h 46 min |
 
@@ -242,7 +242,7 @@ A revised section parser now models all 39 designated mainline screenplay units 
 
 | Route-text path | Words | At 240 wpm |
 |---|---:|---:|
-| Shortest selected-branch path | 39,041 | 2 h 43 min |
+| Shortest selected-branch path | 39,041 | 2 h 46 min |
 | Representative selected-branch path | 39,414 | 2 h 44 min |
 | Longest selected-branch path | 39,784 | 2 h 46 min |
 
@@ -257,7 +257,7 @@ The refined parser baseline is increased by **697 words** from two unbranched ma
 
 | Route-text path | Words | At 240 wpm |
 |---|---:|---:|
-| Shortest | **39,041** | **2 h 43 min** |
+| Shortest | **39,041** | **2 h 46 min** |
 | Representative | **39,414** | **2 h 44 min** |
 | Longest | **39,784** | **2 h 46 min** |
 
@@ -268,14 +268,14 @@ The 50,335 full-section inventory remains an all-branch count including metadata
 
 C2-23 gained a 136-word rainy-route exchange. An unnamed passer-by asks whether the shallow water is deep; Candy admits he cannot assess it and points only to what appears drier. The passer-by chooses the wider approach. No safety judgement, repair diagnosis, report duty or persistent flag is created.
 
-The selected-branch route estimate therefore increases to **39,041 shortest / 39,414 representative / 39,784 longest** words (about **2 h 40 min / 2 h 42 min / 2 h 43 min** at 240 wpm). The full-section inventory is now **50,335 words**. The 72,000-word minimum remains **32,959 words above** the shortest estimate.
+The selected-branch route estimate therefore increases to **39,041 shortest / 39,414 representative / 39,784 longest** words (about **2 h 43 min / 2 h 44 min / 2 h 46 min** at 240 wpm). The full-section inventory is now **50,335 words**. The 72,000-word minimum remains **32,959 words above** the shortest estimate.
 
 
 ## Latest route-count adjustment after C2-29 — 28 December 2026
 
 C2-29 gained 192 words of quiet, ordinary interaction: two unnamed passers-by briefly share the tree-side shade without needing the bench. This develops the scene's distinct point that a public place can support short pauses as well as sitting, without adding a designated waiting area or new NPC relationship.
 
-Current selected-branch route estimates: **39,041 shortest / 39,414 representative / 39,784 longest** (about **2 h 40 min / 2 h 42 min / 2 h 43 min** at 240 wpm). Full-section inventory: **50,335 words**. The 72,000-word minimum remains **32,959 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
+Current selected-branch route estimates: **39,041 shortest / 39,414 representative / 39,784 longest** (about **2 h 43 min / 2 h 44 min / 2 h 46 min** at 240 wpm). Full-section inventory: **50,335 words**. The 72,000-word minimum remains **32,959 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
 
 
 ## Full-attendance route and missed-scene audit — 28 December 2026
@@ -318,4 +318,4 @@ C2-26, C2-37, C2-47 and C2-60 callbacks are mutually exclusive blocks. Never ren
 
 Two unbranched additions increased the selected-branch baseline by **619 words**: C2-25 now displays Kavitha and Sandeep's exact self-contained availability note (44 words), and C2-57 adds 575 words showing Nandini's independent room-corner/course thinking and Amma's own evening walk and friendship. Neither addition creates a new choice, promise, schedule flag or obligation.
 
-Current selected-branch route-text estimates: **39,041 shortest / 39,414 representative / 39,784 longest** (about **2 h 43 min / 2 h 44 min / 2 h 46 min** at 240 wpm). Full-section inventory: **50,335 words**. The 72,000-word minimum remains **32,959 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
+Current selected-branch route-text estimates: **39,041 shortest / 39,414 representative / 39,784 longest** (about **2 h 46 min / 2 h 44 min / 2 h 46 min** at 240 wpm). Full-section inventory: **50,335 words**. The 72,000-word minimum remains **32,959 words above** the shortest estimate. These remain screenplay estimates, not runtime or timed-playthrough results.
