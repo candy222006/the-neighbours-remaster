@@ -725,3 +725,12 @@ Latest #267 head: `b93dd5d9efbeaebc92eb729427ad8f141e2b3f7a` (24 commits ahead/0
 Added an integration-level regression test that reads the actual home-to-location/resident mapping and checks it against the daily schedule. It verifies all five authored neighbour homes map to real home definitions and each has at least one period in the free-roam week (week two, day indices 7–13) when one of its mapped residents is actually `around`, with progression gates supplied where required. This guards against a home becoming permanently unvisitable because a location, resident ID, or prerequisite flag drifts out of sync.
 
 Latest #267 exact head: `a2396b0e8c0d499c02bb3ebe6a4df71ddde489e0` (27 commits ahead/0 behind #256, seven files, open/draft/mergeable). New schedule test and resident-action guard are committed; tests are authored but not executed. No Avi review, CI run, local build, manual playthrough, Android-device test or merge claimed.
+
+
+### Phase 1 visit-history and save-snapshot hardening — 27 Dec 2026
+
+A save-data audit found two resilience gaps. Restored completed-action keys were previously accepted as arbitrary strings (subject only to a length cap), meaning malformed or edited save data could mark unrelated/nonexistent actions as already completed. Restore now builds the valid action-key set from the authored household hotspots and accepts only exact keys for the saved day/home/room/hotspot/action combinations. Day and visit counters are also checked as safe integers.
+
+Visit numbering previously used the count of retained visit-history flags. Because save normalization keeps a bounded recent flag list, older rows can eventually be trimmed and the count can fall, producing repeated visit numbers. Added a helper that derives the next number from the highest valid numeric suffix retained for that household; unrelated households and malformed suffixes are ignored. Added regression tests for tampered action history and sparse/trimmed visit histories.
+
+Latest #267 head: `9a51e5040a633443b0114c2ac5e5e90d58b8dfbc` (30 commits ahead/0 behind #256, seven files, open/draft/mergeable). Changes are committed and source-wiring checks were performed; authored tests have not been executed. No CI, local build, manual playthrough, Android-device test or merge claimed.
