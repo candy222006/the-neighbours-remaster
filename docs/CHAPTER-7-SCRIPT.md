@@ -393,6 +393,27 @@ Candy can ask whether she feels selfish keeping it, ask how she decides what to 
 
 She waters the plant and moves on to another part of the garden. The exchange is not a new promise to supply the square or anyone else's home.
 
+## C7-11 — Sandeep and the practical answer
+**Window:** Sunday morning, 7 March 2027; optional.  
+**Location:** Nayak home.  
+**Cast:** Sandeep; Candy.
+
+Sandeep is sorting a few work notes before putting them away. He mentions that logistics often involves changing a plan without making the change feel like a failure.
+
+**SANDEEP:** A route is useful because it gets you somewhere. If the road is closed, you choose another route. You don't argue with the road.
+
+He says the same applies to family plans, but he does not turn it into advice for Candy unless asked.
+
+**CHOICE**
+- Ask whether he enjoys the unpredictability.  
+  **SANDEEP:** Some days. Other days I enjoy a plan that stays put.
+- Ask whether he finds it difficult to stop working.  
+  **SANDEEP:** I did. I am better at it now.
+- Thank him and let him finish.  
+  He nods and returns to his notes.
+
+This is a small supporting scene, not a new Sandeep arc.
+
 ## C7-10 — Kiran leaves the work at work
 **Window:** Friday evening, 12 March 2027; main story anchor.  
 **Location:** Shetty home.  
@@ -427,27 +448,6 @@ Candy can ask whether Kiran finds it difficult to stop thinking about work, ask 
   **KIRAN:** Then you haven't found one. That's not a fault that needs correcting.
 
 He glances at his phone once, sees that nothing needs an immediate reply and puts it away. The work remains his responsibility, but it does not get the whole evening.
-
-## C7-11 — Sandeep and the practical answer
-**Window:** Sunday morning, 7 March 2027; optional.  
-**Location:** Nayak home.  
-**Cast:** Sandeep; Candy.
-
-Sandeep is sorting a few work notes before putting them away. He mentions that logistics often involves changing a plan without making the change feel like a failure.
-
-**SANDEEP:** A route is useful because it gets you somewhere. If the road is closed, you choose another route. You don't argue with the road.
-
-He says the same applies to family plans, but he does not turn it into advice for Candy unless asked.
-
-**CHOICE**
-- Ask whether he enjoys the unpredictability.  
-  **SANDEEP:** Some days. Other days I enjoy a plan that stays put.
-- Ask whether he finds it difficult to stop working.  
-  **SANDEEP:** I did. I am better at it now.
-- Thank him and let him finish.  
-  He nods and returns to his notes.
-
-This is a small supporting scene, not a new Sandeep arc.
 
 ## C7-12 — The grandparents' separate afternoons
 **Window:** Wednesday morning, 17 March 2027; main story anchor.  
