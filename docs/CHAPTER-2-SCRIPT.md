@@ -3650,6 +3650,34 @@ Nandini says she has been collecting ideas for her course but has not settled on
 
 The exchange is light, but I can hear that they have been talking about it without needing me to take part. Amma asks one question about the course, Nandini answers, then asks Amma whether she has finished the task she mentioned. Their conversation moves back and forth without either of them waiting for me to keep it going.
 
+Nandini shifts the phone and turns the camera towards a corner of her room. There is a small table against the wall, a chair pulled slightly away from it and a sketchbook resting beside a lamp. A few sheets of paper are pinned above the table, but the arrangement is still loose.
+
+**NANDINI:** This is the corner I'm trying to sort out. Not the whole room. Just this bit.
+
+She explains that she wants somewhere to leave her course work open without having to clear the table every time someone needs the space. She has been looking at different ways to use the wall above it. One idea gives her more shelf space; another leaves the wall clear and brings the lamp closer to the chair. She has drawn both, but neither feels quite right yet.
+
+**CANDY:** What do you want it to be like when you're actually using it?
+
+Nandini looks at the corner again. She says she wants it to feel like a place where she can stop halfway through something and return to it later. She does not want to arrange it so neatly that she becomes afraid to leave a notebook open. The course is part of the reason she is thinking about it, but she also wants a small space that belongs to something she is choosing for herself.
+
+**NANDINI:** I keep finding pictures that look nice. Then I look at my table and remember I still need to sit there.
+
+Amma laughs. She says a room corner has to work on an ordinary weekday, not only in a photograph. Nandini agrees, but says she still wants it to look like hers. She is not asking me to choose the shelf or tell her where the lamp should go. She is showing me what she has been thinking about.
+
+She turns the camera back towards herself and says she has not enrolled in the course yet. She wants to look at the time commitment and see whether the lessons fit around the rest of her week. She is interested, but she does not want to sign up just because she has postponed it for so long.
+
+**AMMA:** That's sensible. You can be interested and still take a little time to decide.
+
+Nandini says she knows. She has already put the course information somewhere she can find it again. For now, she wants to try one small change to the corner and see whether she actually uses it.
+
+Amma says she went for her own evening walk earlier in the week and ended up talking with a neighbour longer than she expected. She had planned to return home quickly, but the conversation was pleasant and she let the evening run on. She says it felt good not to turn the walk into another task to complete.
+
+**NANDINI:** You always say you don't have time, and then you come back with a whole story.
+
+**AMMA:** I had time because I stopped trying to fit three other things into it.
+
+She smiles as she says it. She has not made a new routine or promised to meet the neighbour every evening. She simply enjoyed the walk and the conversation. Nandini asks what they talked about, and Amma begins explaining before remembering that the call is supposed to include me too. She asks whether I have anything else to tell them, but the question feels open rather than like a turn in an interview.
+
 I realise I have been listening more than speaking. Nobody seems to mind. The call is not an interview, and the silence between replies is not a problem to fill.
 
 Nandini asks whether Candy has found a place he would take them if they came to visit. If he has described the market, the café or the lake, she asks which one he would choose first. If he has not named a place, she says they can decide when they are there. She does not assume a date or ask him to organise the visit.
