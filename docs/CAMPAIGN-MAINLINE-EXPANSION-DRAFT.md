@@ -208,3 +208,174 @@ Ananya folds the list.
 The residents choose a small next step and leave the rest open. The square is not a finished project. It is a shared place that can continue to change through use, without requiring Candy to organise it or any one resident to carry it.
 
 **Continuity requirements:** The open-afternoon state and attendance must be respected. Do not claim Candy saw conversations he missed. The outcome must adapt to the actual Chapter Two shared-space choice and Chapter Five event attendance. No permanent committee, paid repair, caretaker, rota or recurring event is created by this scene.
+
+
+---
+
+## C3-M02 — The room is used before the drawing is finished
+
+**Campaign window:** Chapter Three, after the first client feedback and before the final professional handoff.  
+**Location:** Ananya's home.  
+**Cast:** Ananya, Candy.
+
+Ananya has received another short note from the client. The revised room is being used, and the person who works there has found a way to make the new arrangement function. One detail is still awkward: the chair is often left in the path after the fold-away surface is cleared.
+
+**ANANYA:** I keep drawing the chair in the place where it should go. They keep leaving it where they finish using it.
+
+She is not irritated with the client. The note has shown her a habit she did not account for. She says a design can be technically correct and still fail to notice what a person does when they are tired, busy or carrying something.
+
+Candy can ask whether she plans to revise the drawing, ask whether the client should be told to put the chair back, or ask what the room is supposed to make easier.
+
+- **Ask whether she will revise the drawing.**  
+  **ANANYA:** Yes. I can make the storage position easier to reach. I don't want to solve a human habit by writing a stricter instruction.
+
+- **Ask whether the client should simply return the chair.**  
+  **ANANYA:** They could. But if the room makes the easiest action the wrong one, I should look at the room before I blame the person using it.
+
+- **Ask what the room is supposed to make easier.**  
+  **ANANYA:** Moving between the work surface and the doorway. The chair is only one part of that. I need to check the whole route again.
+
+She marks a new position and checks the measurements. The revision is smaller than the one she first imagined. She says she will explain the reason and let the client decide whether the change is useful.
+
+**ANANYA:** I don't want the final drawing to look clever. I want the room to stop asking people to work around it.
+
+The scene gives Ananya's project a practical resolution without declaring that every future use has been solved. Candy can offer an observation, but Ananya owns the professional decision.
+
+---
+
+## C4-M02 — Amma and Nandini leave at different times
+
+**Campaign window:** Chapter Four, near the end of Lakshmi and Nandini's visit.  
+**Location:** Grandparents' home.  
+**Cast:** Lakshmi, Nandini, Candy; Ajji and Ajja only if independently present.
+
+Amma is checking what needs to be packed. Nandini has her own things ready, but she is not leaving at the same time. She has arranged her travel around a commitment that begins later, and Amma is deciding whether to leave with her or go earlier.
+
+**AMMA:** We don't have to travel together just because we came together.
+
+Nandini says she can manage the later departure. Amma says she knows, but she wants to make sure they have not accidentally created two complicated plans when one simple plan would do.
+
+Candy can ask whether they want to leave together, ask what each of them prefers, or offer to help with the bags.
+
+- **Ask whether they would enjoy the journey together.**  
+  **NANDINI:** I would. But I don't want Amma to wait around for my timing.  
+  **AMMA:** And I don't want her to change her plans just to make the departure look tidy.
+
+- **Ask what each of them actually wants.**  
+  **AMMA:** I would rather leave when I'm ready.  
+  **NANDINI:** I would rather finish what I need to do and leave later.  
+  They look at each other, then laugh at how simple the answer sounds.
+
+- **Offer to help with the bags.**  
+  **NANDINI:** You can take mine to the veranda. I'll bring the rest.  
+  **AMMA:** Don't carry everything at once. We have time.
+
+They agree to separate the departures. Amma says they will speak later that evening, and Nandini says she will send a message when she has started her journey. Nobody treats the difference as a sign that the visit has gone badly.
+
+The scene closes on the family returning to their own schedules. A visit can end in pieces without becoming a farewell ceremony.
+
+---
+
+## C5-M02 — The model is not a promise
+
+**Campaign window:** Chapter Five, after the open afternoon.  
+**Location:** Shetty home.  
+**Cast:** Kabir, Deepa, Isha, Candy.
+
+Kabir has brought his model town out again. Someone at the open afternoon suggested that he add another road, and he has been thinking about it. He has not added the road yet.
+
+**KABIR:** They said it would make the town easier to get around.
+
+Deepa asks whether he thinks it would. Kabir says he is not sure. The suggestion makes sense if the town is meant to have more than one way through, but the new road would cut across a space he wants to keep open.
+
+Isha asks him what he wants that open space to do.
+
+**KABIR:** I haven't decided. That's why I left it.
+
+Candy can ask whether he wants to try the new road, ask whether the suggestion came from someone who understood the model, or say that he does not have to use every suggestion.
+
+- **Ask whether he wants to test the road before deciding.**  
+  **KABIR:** I can put a piece of paper there first. If it works, I can build it. If it doesn't, I can take it away.
+
+- **Ask whether the person understood the model.**  
+  **KABIR:** They understood the road. They didn't know why I left that part empty.
+
+- **Say he does not have to use every suggestion.**  
+  **DEEPA:** That's true. Listening to an idea doesn't mean you have to accept it.  
+  **ISHA:** You can keep the part that helps and leave the rest.
+
+Kabir places a narrow paper strip where the road might go. He moves it twice, then removes it. He says he wants the open space to stay for now.
+
+**KABIR:** I can change it later. I don't need to decide because somebody asked.
+
+Deepa smiles. Isha helps him put the spare pieces away. The model remains unfinished by design. The open afternoon gave Kabir feedback, not an obligation to rebuild his town around someone else's preference.
+
+---
+
+## C6-M01 — They do not repeat the old outing exactly
+
+**Campaign window:** Chapter Six, after the grandparents have discussed the year-end outing.  
+**Location:** Grandparents' home, then the chosen outing route.  
+**Cast:** Srinivasa, Saraswathi, Candy.
+
+Ajja has suggested the familiar route. Ajji has suggested a shorter one. Neither is trying to win. They are deciding what would make the outing enjoyable now, not what would best reproduce an old memory.
+
+**AJJA:** The longer route is quieter.
+
+**AJJI:** The shorter route leaves us time to sit afterwards.
+
+Candy can ask which part of the outing matters most, suggest that they take the old route, or ask whether they can choose once they see the weather.
+
+- **Ask which part they most want to keep.**  
+  **AJJI:** The time together.  
+  **AJJA:** And the walk.  
+  **AJJI:** Yes. The walk too.
+
+- **Suggest the familiar route.**  
+  **AJJA:** I would like that.  
+  **AJJI:** I would, if we do not turn it into a race to reach the old stopping place.
+
+- **Suggest deciding after looking at the weather.**  
+  **AJJA:** That is sensible. We can choose when we know what the day is doing.
+
+They choose a route that gives them a comfortable walk and time to sit afterwards. Along the way, Ajja notices something he might once have stopped to inspect. He looks at it, then keeps walking. Ajji notices and smiles but does not comment.
+
+At the end, they sit together for a while. They talk about the route, the weather and a small detail from the walk. Nobody declares the outing a success because it matched an earlier year.
+
+**AJJI:** We can do this again if we want to. We don't have to make it exactly the same.
+
+**AJJA:** Next year we can decide next year.
+
+The scene gives the grandparents' tradition a clear emotional payoff: it continues because they choose it, and it is allowed to change. Candy accompanies them without becoming the organiser of their time.
+
+---
+
+## C7-M01 — The next afternoon is not already decided
+
+**Campaign window:** Chapter Seven, during the final stretch before the free-roam continuation.  
+**Location:** Grandparents' home, veranda.  
+**Cast:** Candy, Srinivasa; Saraswathi may be present if independently available.
+
+Ajja asks whether Candy has plans for the next afternoon. He is not asking about work, study, moving away or any permanent decision. He is simply checking whether Candy wants to go somewhere or keep the day open.
+
+**AJJA:** You have been going out more often. I wondered whether you had somewhere in mind.
+
+Candy can say he wants to revisit a familiar place, spend time with someone, or leave the afternoon unplanned.
+
+- **Choose a familiar place.**  
+  **CANDY:** I might go back to the path. I like knowing where I'm going.  
+  **AJJA:** Then go. Familiar places are not less interesting because you know them.
+
+- **Choose to spend time with someone.**  
+  **CANDY:** I could ask one of the neighbours if they're free.  
+  **AJJA:** Good. Ask them. They can say yes or no, and you can still have a day.
+
+- **Leave the afternoon open.**  
+  **CANDY:** I don't know yet.  
+  **AJJA:** That is an answer too. You don't need to fill the calendar just because it is empty.
+
+Ajja returns to his newspaper. Candy is free to make a plan later, or not. If Ajji is present, she may ask whether he wants tea, but she does not turn the conversation into advice.
+
+The moment is deliberately modest. Candy's life does not need a career declaration, romantic resolution, family ultimatum or move-out decision to feel as though it has moved. He has learned the neighbourhood, made connections and found that an afternoon can belong to him without being empty.
+
+**Continuity requirements:** This scene must not assert a specific activity or relationship progression that the player has not chosen. It is a closing reflection, not a permanent schedule or a new objective.
