@@ -125,7 +125,7 @@ test('resuming a save closes stale home UI and reopens it only for a restored ac
 });
 
 
-test('household interaction journal entries use stable action keys and deduplicate on reload', async () => {
+test('household interaction journal entries use stable action keys and deduplicate on reload', () => {
   const journalStart = main.indexOf('function recordJournalEntry(');
   const journalEnd = main.indexOf('\nfunction renderJournal()', journalStart);
   const journal = main.slice(journalStart, journalEnd);
@@ -136,8 +136,11 @@ test('household interaction journal entries use stable action keys and deduplica
   const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
   const action = main.slice(actionStart, actionEnd);
   assert.match(action, /\['neighbour-home-action', state\.world\.dayIndex, home\.id, room\.id, hotspot\.id, action\]\.join\(':'\)/);
+  const duplicateCheck = action.indexOf('if (state.flags.includes(actionFlag))');
+  const engineCall = action.indexOf('applyNeighbourHomeVisitAction(activeNeighbourVisit');
   const failure = action.indexOf('if (!result.ok)');
   const journalCall = action.indexOf('recordJournalEntry(action ===');
+  assert.ok(duplicateCheck >= 0 && engineCall > duplicateCheck && journalCall > engineCall, 'repeated actions must be blocked before they reach journal insertion');
   assert.ok(failure >= 0 && journalCall > failure && action.slice(failure, journalCall).includes('return;'), 'rejected actions must return before journal insertion');
   assert.match(action.slice(journalCall), /recordJournalEntry\(action === 'talk' \|\| action === 'knock' \? 'people' : 'activity',[\s\S]{0,260}actionFlag\)/);
 });
