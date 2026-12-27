@@ -401,25 +401,25 @@ The first selective integration pass has begun in the master screenplay drafts:
 These edits change screenplay documentation only. They do not add runtime scene keys, flags, schedules, resolver behaviour or save data. The mainline expansion document retains the source wording as an editorial reference and records which parts must not be scheduled twice.
 
 
-## 10. Mandatory-route word-count check — consolidated Chapter Three–Seven pass
+## 10. Mandatory-route word-count check — Chapter Two integration and Chapter Three–Seven consolidation
 
-A fresh mechanical count of the current master scripts gives the following mandatory-scene-body estimates. For Chapters Three–Seven, every scene explicitly designated as a main-story anchor or close is counted, including all choice branches and stage directions. Those branches are mutually exclusive, so these figures overstate what one player reads on a single route. They are not clean dialogue-only counts or verified playtime.
+A fresh mechanical count of the current master scripts gives the following mandatory-scene-body estimates. For Chapters Three–Seven, every scene explicitly designated as a main-story anchor or close is counted, including all choice branches and stage directions. Chapter Two now includes its 16 standalone mainline expansion scenes plus the three existing anchors. These branches are mutually exclusive, so the figures overstate what one player reads on a single route. They are not clean dialogue-only counts or verified playtime.
 
 | Chapter | Current mandatory scene-body estimate | Basis |
 |---|---:|---|
 | One | 5,415 shortest declared path; 12,923 longest declared path | Structural graph audit; longest path remains theoretical because positive-flag eligibility is not simulated |
-| Two | 1,446 | C2-01, C2-12 and C2-14; the other character arcs/callbacks remain optional or unintegrated |
+| Two | 21,100 | 16 consolidated mainline scene units plus C2-01, C2-12 and C2-14; C2-41 is an optional alternate, not an extra mandatory stop |
 | Three | 11,019 | 13 designated anchors/closes, including Ananya's room handoff, Meera's publication proof, Isha's usable design proof and Tara/Rohan's full run |
 | Four | 11,395 | 13 designated anchors/closes, including the family visit, Meera's bounded paid assignment, Deepa/Kavitha's school planning and Nandini's project |
 | Five | 6,439 | 10 designated anchors/closes, including the trial review, Kabir's model, open-afternoon preparation/attendance/pack-down, resident review and chapter close |
 | Six | 5,429 | 10 designated anchors/closes, including Ananya/Devika/Meera continuations, both grandparents' memories, the conditional outing and its follow-up |
 | Seven | 6,626 | 13 designated anchors/closes, including the core neighbour continuations, the schedule-valid shared-square scene, Candy's final afternoon and separate evening close |
 
-Using Chapter One's shortest declared path, the current mandatory scene-body estimate is approximately **47,769 words**. Using its longest declared path, it is approximately **55,277 words**. At 240 words per minute, that is approximately **199–230 minutes** (3 hours 19 minutes to 3 hours 50 minutes). Actual player-facing route text will be lower because the counts include mutually exclusive choices and stage directions.
+Using Chapter One's shortest declared path, the current mandatory scene-body estimate is approximately **67,423 words**. Using its longest declared path, it is approximately **74,931 words**. At 240 words per minute, that is approximately **281–312 minutes** (4 hours 41 minutes to 5 hours 12 minutes). Actual player-facing route text will be lower because the counts include mutually exclusive choices and stage directions.
 
-The aggregate first-draft writing benchmark was met earlier, but the separate eight-hour normal-playthrough target is still not met. The gap is substantial: even this generous all-branches scene-body estimate is less than half of the 115,200-word benchmark. Chapter Two is the largest immediate structural weakness: only three of its fourteen mapped scenes currently carry the mandatory route, while its mainline expansion candidates remain separate and unintegrated.
+The aggregate first-draft writing benchmark was met earlier, but the separate eight-hour normal-playthrough target is still not met. Chapter Two's own **5–6-hour player-facing target** is also not met: the integrated Chapter Two scene-body estimate is only about 21,100 words, and even that includes all branch text and stage directions. The 16-scene integration is a structural improvement, not evidence that the duration target has been achieved.
 
-**Next work priority:** Expand Chapter Two's accessible main story by integrating distinct, schedule-valid progression from its existing character threads. Do not simply stack every candidate scene onto the route. Then recalculate the shortest coherent route across all seven chapters. Do not close the gap by relabelling every optional scene, padding with repetitive conversations, or counting free-roam, errands and everyday activities.
+**Next work priority:** Expand Chapter Two's 16 mainline scenes into full-length, distinct player-facing progression. Each scene must change the player's understanding, a resident's independent arc, the practical trial or a relationship through a different event. Do not repeat the same bench discussion, turn Candy into an organiser, or count mutually exclusive branches as if one player reads them all. After meaningful expansion, recalculate the shortest coherent route across all seven chapters.
 
-**Counting boundary:** The Chapter Three–Seven counts are mechanical scene-body counts, including choice text, stage directions and repeated conditional branches within each mandatory scene. They are useful for comparing the current authored route's scale, not a substitute for a route resolver simulation or an actual timed playthrough.
+**Counting boundary:** The Chapter Three–Seven counts are mechanical scene-body counts, including choice text, stage directions and repeated conditional branches within each mandatory scene. Chapter Two's count includes the same material from the 16 consolidated scene units plus the three original anchors. They are useful for comparing authored scale, not a substitute for a route resolver simulation or an actual timed playthrough.
 
