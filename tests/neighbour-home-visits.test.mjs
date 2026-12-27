@@ -467,3 +467,13 @@ test('the shared action engine rejects named interactions when the required pers
   const present = visits.performNeighbourHomeAction(started.state, 'living-room', 'game-shelf', 'play', ['kabir-shetty']);
   assert.equal(present.ok, true);
 });
+
+
+test('the shared action engine requires every named participant in a joint conversation', () => {
+  const started = visits.beginNeighbourHomeVisit('shetty-home', 4, { invited: false, familyAccess: false });
+  const onePresent = visits.performNeighbourHomeAction(started.state, 'living-room', 'living-sofa', 'talk', ['kiran-shetty']);
+  assert.equal(onePresent.ok, false);
+  assert.equal(onePresent.reason, 'required-resident-unavailable');
+  const bothPresent = visits.performNeighbourHomeAction(started.state, 'living-room', 'living-sofa', 'talk', ['kiran-shetty', 'deepa-shetty']);
+  assert.equal(bothPresent.ok, true);
+});
