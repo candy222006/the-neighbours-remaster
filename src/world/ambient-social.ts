@@ -298,3 +298,20 @@ export function resolveAmbientSocialConversation(
 
   return null;
 }
+
+/**
+ * Materialise the eligible conversations for a complete world window rather
+ * than only the place Candy is visiting. This keeps off-screen NPC activity
+ * deterministic and bounded to the four authored social locations.
+ */
+export function resolveAmbientSocialConversationsForWindow(
+  day: WorldDay,
+  period: WorldPeriod,
+  flags: string[],
+  dayIndex: number,
+  socialMemories: SocialMemoryState = { version: 1, records: [] }
+): AmbientSocialConversation[] {
+  return AMBIENT_SOCIAL_LOCATIONS
+    .map(locationId => resolveAmbientSocialConversation(day, period, locationId, flags, dayIndex, socialMemories))
+    .filter((event): event is AmbientSocialConversation => event !== null);
+}
