@@ -171,34 +171,46 @@ She drafts a short reply that is courteous and final. No legal advice is given t
 # ACT II — PEOPLE HAVE THEIR OWN PLANS
 
 ## C3-05 — A town seen from the market
+
 **Window:** Week Two, any market morning; optional solo outing.  
 **Location:** Morning market.  
 **Cast:** Candy; background vendors. Meera is not placed at the market; any later reference to her project is conditional on Candy having met her.  
-**Thread:** Meera's photographic research.
+**Thread:** A self-directed town observation that echoes Meera's photographic questions without turning Candy into her assistant.
 
-Meera asks whether Candy is already heading towards the market. She wants to revisit a location, not stage a photo walk for him. If Candy declines, she goes alone and the main chapter continues.
+The market is already busy when I arrive. A vendor is lifting a tarpaulin away from a stack of crates. Someone is carrying a paper bag with both hands, holding it away from a wet patch on the ground. The flower stall is bright enough to catch my eye from the entrance, but the narrow aisle beside it is crowded.
 
-At the market, she takes time before lifting the camera. She watches the movement of customers, the way vendors move crates out of the rain, and the difference between a crowded aisle and a quiet one.
+I slow down before walking through. The first thing I notice is the colour: flowers, fruit, plastic baskets, the painted lettering on a shop sign. Then I notice the quieter details. A worker moves empty crates out of the path. Someone waits for a customer to finish counting coins. A child tries to keep a paper bag from touching the wet ground.
 
-**MEERA:** The first time I came, I took the obvious picture. Flowers, colour, people, everything happening at once.
+The market is not one scene. It is several small tasks happening close enough to interrupt one another.
 
-**CANDY:** What's wrong with that?
+I stop near the flower stall. The vendor is arranging the display, moving a few stems from one bucket to another. I do not take a photograph. I do not know whether the person would want to be included, and there is no reason to turn an ordinary purchase into an image.
 
-**MEERA:** Nothing. It's just the picture everyone expects. I want to see what happens between the obvious moments.
+A little further along, water has gathered beneath an awning. The puddle reflects the striped fabric above it. A pair of footprints crosses the reflection, then disappears as someone steps around the edge.
 
-A vendor she knows asks whether the photographs are for an advertisement. Meera says they are still part of a personal project and explains that she will ask before using any identifiable portrait. The vendor is comfortable with a photograph of the flower display, but does not want their face included.
+I think about the photographs Meera showed me, if I have met her. She had been interested in what happens between the obvious moments. If I have not met her, the market still gives me the same thought on its own: a place is not only what catches the eye first.
 
-Meera respects that without making a scene.
+**CHOICE — What do you notice?**
 
-**CHOICE**
-- Tell her the display itself has enough character.  
-  **MEERA:** It does. The hands arranging it might be enough, if the person is comfortable with that too.
-- Ask whether the project becomes harder without portraits.  
-  **MEERA:** Harder, maybe. Not impossible.
-- Stay quiet and let her work.  
-  Meera notices Candy has stepped out of the frame and gives him a small nod.
+- **Watch the people moving things through the aisle.**  
+  The route changes each time a crate is moved or someone stops to pay. Nobody controls the whole space. People make small adjustments because they know what they are carrying and where they need to go.
 
-The scene reinforces that observation is not ownership.
+- **Look at the details left behind after people move on.**  
+  Wet footprints, a folded sheet of cardboard and a cleared patch beneath the awning show that the market has been used even when nobody is standing in the frame. The absence of a person does not make the place empty.
+
+- **Stay with the flower display.**  
+  The colours are easy to notice, but the work is in the hands arranging them and the buckets being shifted to make room. I can appreciate the display without assuming that the person making it wants to become part of a photograph.
+
+- **Take the longer route through the market.**  
+  The wider aisle is less crowded, though it takes me past fewer stalls. I reach the other end without squeezing through the narrowest part. The longer route is not always slower in the ways that matter.
+
+I buy something small, or leave without buying anything. The scene does not require a purchase. The market continues around me, with people arriving, leaving, carrying, waiting and changing direction.
+
+If Candy has met Meera, he may mention one of these observations the next time they meet during her scheduled home window. She can respond to the detail without claiming Candy has taken a photograph or completed research for her. If they have not met, the scene remains a self-contained town visit.
+
+The market does not become a photo walk or an assignment. I leave with a better sense of how many different routines can occupy one narrow aisle at the same time.
+
+**Continuity and consequence:** Candy is alone in this scene. Do not place Meera at the market outside her schedule or imply that a vendor has consented to a portrait. No photograph, client task or Meera-project flag is created.
+
 
 ## C3-06 — The print that looked right on a phone
 **Window:** Week Two, Tuesday or Thursday afternoon; main story anchor.  
@@ -255,34 +267,55 @@ Tara wants the group to rehearse with the sound they will actually have at the e
 The scene ends when the sound is good enough for another rehearsal, not when everything is perfect. Tara's music remains her group's work. Rohan has helped because he chose to, not because he has become the event technician.
 
 ## C3-08 — The road Kiran does not take
+
 **Window:** Week Two, Monday or Friday evening; optional.  
 **Location:** Shetty home.  
-**Cast:** Kiran; Candy. Ajja is not placed in this scene because their regular schedules do not overlap.  
-**Thread:** Kiran's work and Ajja's judgement.
+**Cast:** Kiran; Candy.  
+**Thread:** Kiran's professional judgement and the difference between a route that exists on a map and one he is willing to recommend.
 
-Kiran and Ajja are discussing a road repair notice. Kiran has seen the location through work, but he is not responsible for the job. Ajja thinks the temporary route is inconvenient for older pedestrians.
+Kiran has a folded road notice beside his work bag. It has been on the noticeboard for several days. The repair work is being done in stages, but the notice does not make it clear which side of the road will remain open at each point.
 
-**KIRAN:** The notice says the work should be finished in stages. If they keep the access open, it will take longer.
+He has been looking at the map on his phone.
 
-**AJJA:** Longer is fine. Closing the whole path is the problem.
+**CANDY:** Are you going somewhere?
 
-**KIRAN:** I agree. But I don't know what the contractor has planned.
+**KIRAN:** I was thinking about taking the shorter road tomorrow. I probably won't.
 
-Ajja says he will use the other route for now rather than argue from incomplete information. Kiran appreciates that Ajja has identified the practical concern without pretending to know the engineering details.
+He shows me the route. It is not closed, as far as the notice says. It is simply unclear where people are expected to pass while the work is underway.
+
+**KIRAN:** The map says the road is there. It doesn't tell me whether the temporary path is comfortable to use.
+
+He says he could take the shorter route and find out when he reaches the work area. He would rather take the wider road until the notice is clearer. It adds a few minutes, but he does not have to guess whether the path is open or step around equipment.
+
+I ask whether he thinks the road is unsafe.
+
+**KIRAN:** I don't know that. I haven't inspected the work area today. I only know the information I have is incomplete.
+
+He says people often ask for the shortest route as if distance is the only thing that matters. A person carrying something, walking with a child or trying to avoid an uneven surface may choose differently. He does not want to recommend a route without knowing what the person needs.
 
 **CHOICE**
-- Ask Kiran what a proper temporary route should consider.  
-  **KIRAN:** Surface, width, drainage, and whether someone can pass without stepping into the work area.
-- Ask Ajja if the detour is manageable.  
-  **AJJA:** For me, yes. That doesn't mean it is easy for everyone.
-- Let them continue.  
-  Their conversation moves on to the rain and the market.
+- **Ask what information would make him use the shorter road.**  
+  **KIRAN:** A clear temporary access route and an update on which side is open. I don't need a guarantee that nothing will change. I need to know what is expected now.
 
-This is a short cross-character scene. It does not create a new repair quest or make Candy responsible for the road.
+- **Say the longer route sounds more sensible.**  
+  **KIRAN:** For me, tomorrow, yes. Someone else may have a different reason to take the shorter road. I can explain my choice without making it a rule for everyone.
 
----
+- **Ask whether he could check the notice with the people doing the work.**  
+  **KIRAN:** I could ask for clarification if I need to use that road. That doesn't make me responsible for the repair or the notice. I can ask a question as a resident.
 
-# ACT III — THE WORK CHANGES SHAPE
+- **Say you would probably take the short route anyway.**  
+  Kiran smiles. **KIRAN:** You can. Just don't confuse a route being open with knowing exactly what you'll find there.
+
+He folds the notice and puts it back beside his work bag. He has not made a technical judgement about the road. He has chosen the route that gives him the clearest information for tomorrow.
+
+The conversation turns to his work. He says he has spent much of the week reviewing plans that look complete until someone asks how they will be used. He does not sound frustrated; he sounds careful. He would rather explain a limitation than pretend a drawing contains information it does not.
+
+**KIRAN:** Sometimes the responsible answer is not the most impressive one. It's the one you can actually stand behind.
+
+He checks the time and asks whether I have eaten. The road notice stays folded on the table. It will be there if he needs to look at it again, but the conversation has not created a new repair task.
+
+**Continuity and consequence:** This is a Kiran-only conversation at the Shetty home. Ajja is not present; their regular schedules do not overlap in this window. Kiran's choice is personal and provisional, not a safety assessment or an official route recommendation. Do not create a repair quest or make Candy responsible for checking the notice.
+
 
 ## C3-09 — The request
 **Window:** Week Three, Monday evening.  
@@ -793,8 +826,8 @@ She places the proof beside the earlier version rather than throwing it away. Th
 ---
 
 ## C3-20 — One complete run
-**Window:** Week Four, Wednesday evening, after C3-13.  
-**Location:** Corner Café, where Tara and Rohan share their established window.  
+**Window:** Week Four, Friday evening, after C3-13.  
+**Location:** Nayak home, where Tara and Rohan are both back for the evening.  
 **Cast:** Tara, Rohan; Candy.  
 **Thread:** The rehearsal thread reaches a practical stopping point without turning a music-group activity into a relationship crisis.
 
