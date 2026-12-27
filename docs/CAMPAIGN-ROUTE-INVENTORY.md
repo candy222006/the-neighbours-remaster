@@ -18,7 +18,7 @@
 | Chapter | Current source evidence | What it measures | Route status |
 |---|---|---|---|
 | One — A Place to Stay | 264 beats; 23,654 all-branch words; 5,415 shortest declared path; 12,923 longest declared path | Executable Chapter One transition graph. Positive `requiresFlag` eligibility is not fully simulated by the structural graph metric. | Best current route metric, but still not proof every selectable player route has been simulated. |
-| Two — The Shape of Ordinary Days | 39 screenplay-designated main-story units; 50,557 full-section words in the latest complete-section count, including headings, metadata, all branches, stage directions and continuity notes. Refined selected-branch route-text estimate: 39,263 shortest, 39,636 representative, 40,006 longest; this is not a runtime simulation. | Mixed screenplay inventory and preliminary explicit-choice calculation. Counts include stage directions and some conditional recovery text; the latter pass is not a runtime simulation. | Significantly below the 72,000–86,400-word chapter target. Fresh path calculation is required after scene classification and branch parsing. |
+| Two — The Shape of Ordinary Days | 39 screenplay-designated main-story units; 50,562 full-section words in the latest complete-section count, including headings, metadata, all branches, stage directions and continuity notes. Refined selected-branch route-text estimate: 39,273 shortest, 39,641 representative, 39,996 longest; this is not a runtime simulation. | Mixed screenplay inventory and preliminary explicit-choice calculation. Counts include stage directions and some conditional recovery text; the latter pass is not a runtime simulation. | Significantly below the 72,000–86,400-word chapter target. Fresh path calculation is required after scene classification and branch parsing. |
 | Three — Beyond the Residential Lane | 16 designated main-story anchors; approximately 12,495 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Four — What We Make Room For | 13 designated main-story anchors; approximately 5,605 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Five — The Work Between Us | 8 designated main-story anchors; approximately 3,710 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
@@ -27,7 +27,7 @@
 
 The Chapter Three–Seven anchor inventories sum to approximately **31,708 scene-body words**. At 240 words per minute that is about **132 minutes of document-body text**, but it includes mutually exclusive branches and stage directions, so it is not 132 minutes on one player's route.
 
-A deliberately mixed-basis diagnostic — Chapter One's shortest declared path (5,415) + Chapter Two's refined shortest selected-branch route-text estimate (39,263) + every designated main-story body word in Chapters Three–Seven (31,708) — totals approximately **76,386 words / 5 hours 19 minutes**. This is **not a route measurement**: it combines shortest-path estimates for Chapters One and Two with all-branch body counts for later chapters. It is useful only as a warning that the current material is nowhere near a proven eight-hour normal route. The actual coherent route through Chapters Three–Seven will be shorter than their all-branch inventory.
+A deliberately mixed-basis diagnostic — Chapter One's shortest declared path (5,415) + Chapter Two's refined shortest selected-branch route-text estimate (39,273) + every designated main-story body word in Chapters Three–Seven (31,708) — totals approximately **76,386 words / 5 hours 19 minutes**. This is **not a route measurement**: it combines shortest-path estimates for Chapters One and Two with all-branch body counts for later chapters. It is useful only as a warning that the current material is nowhere near a proven eight-hour normal route. The actual coherent route through Chapters Three–Seven will be shorter than their all-branch inventory.
 
 ## 3. Chapter Two is the largest immediate content gap
 
@@ -124,21 +124,21 @@ Current estimates: **37,397 shortest / 37,770 representative / 38,140 longest** 
 
 ## Latest Chapter Two route update — 28 December 2026
 
-The refined route baseline increased by 697 words after C2-36 gained a 301-word Candy/passers-by exchange and C2-48 gained a 396-word Tara rehearsal-process beat. Current selected-branch estimates are **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). The full-section inventory is now **49,388 words** across 39 designated mainline units, including all branches and author-facing material. This remains a text estimate, not a runtime route or timed playthrough; the 72,000-word minimum is still 32,737 words above the shortest path.
+The refined route baseline increased by 697 words after C2-36 gained a 301-word Candy/passers-by exchange and C2-48 gained a 396-word Tara rehearsal-process beat. Current selected-branch estimates are **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). The full-section inventory is now **49,388 words** across 39 designated mainline units, including all branches and author-facing material. This remains a text estimate, not a runtime route or timed playthrough; the 72,000-word minimum is still 32,727 words above the shortest path.
 
 
 ## Latest Chapter Two route update — 28 December 2026 (C2-23)
 
 C2-23 gained 136 words through a brief rainy-route exchange: Candy answers an unnamed passer-by honestly that he cannot assess the wet surface and identifies only the visibly drier alternative. This preserves the scene's observation-versus-diagnosis boundary.
 
-Current selected-branch route-text estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **49,524 words** across 39 designated mainline units, including all branches and author-facing text. The shortest estimate remains 33,770 words below the 72,000-word minimum. These are screenplay estimates, not measured playtime.
+Current selected-branch route-text estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **49,524 words** across 39 designated mainline units, including all branches and author-facing text. The shortest estimate remains 33,770 words below the 72,000-word minimum. These are screenplay estimates, not measured playtime.
 
 
 ## Latest Chapter Two route update — 28 December 2026 (C2-29)
 
 C2-29 gained 192 words showing two unnamed passers-by using the tree-side shade for brief pauses without taking the bench. This deepens the scene's distinct observation without creating a designated waiting area or new NPC relationship.
 
-Current selected-branch route-text estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,557 words** across 39 designated mainline units, including all branches and author-facing text. The shortest estimate remains 32,737 words below the 72,000-word minimum. These are screenplay estimates, not measured playtime.
+Current selected-branch route-text estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,562 words** across 39 designated mainline units, including all branches and author-facing text. The shortest estimate remains 32,727 words below the 72,000-word minimum. These are screenplay estimates, not measured playtime.
 
 
 ## Chapter Two corrected full-attendance content sweep — 28 December 2026
@@ -156,14 +156,14 @@ The 5–6-hour Chapter Two content target is still unmet by approximately **33,4
 
 C2-25 gained 44 words by showing the exact self-contained note Kavitha and Sandeep pinned beside the trial notice. C2-57 gained 575 words to show Nandini's own room-corner/course thinking and Amma's independent evening walk and friendship, without turning either into Candy's project.
 
-Current selected-branch route-text estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,557 words**. The shortest estimate remains 32,737 words below the 72,000-word minimum. These are screenplay estimates, not measured playtime.
+Current selected-branch route-text estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,562 words**. The shortest estimate remains 32,727 words below the 72,000-word minimum. These are screenplay estimates, not measured playtime.
 
 
 ## Latest Chapter Two route update — 28 December 2026 (C2-60)
 
 C2-60 gained 222 words for Isha's own visual-design tests at thumbnail and doorway scale. Its second implied question to Candy was removed, leaving the one declared major choice and Isha's own final decision intact.
 
-Current selected-branch route-text estimates: **39,263 shortest / 39,636 representative / 40,006 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,557 words**. The shortest estimate remains 32,737 words below the 72,000-word minimum. These are screenplay estimates, not measured playtime.
+Current selected-branch route-text estimates: **39,273 shortest / 39,641 representative / 39,996 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,562 words**. The shortest estimate remains 32,727 words below the 72,000-word minimum. These are screenplay estimates, not measured playtime.
 
 
 ## Latest Chapter Two count override — 28 December 2026
@@ -171,3 +171,10 @@ Current selected-branch route-text estimates: **39,263 shortest / 39,636 represe
 After the latest story expansions, the corrected full-attendance parser returns **40,045 shortest / 40,229 representative / 40,301 longest words** across all 39 designated mainline units (approximately **2 h 47 min / 2 h 48 min / 2 h 48 min** at 240 wpm). This assumes all mainline scenes are visited, both C2-28 periods are attended, one option is selected at each of seven major choices, one matching conditional callback is used, and the full authored cast is available at C2-01/C2-12. It excludes writer-only variations, first-meeting recovery alternatives, author/continuity notes, optional C2-04/C2-13/C2-41 and integrated legacy source sections. It is not a mandatory/typical route or measured playtime.
 
 This supersedes the 38,576 / 38,760 / 38,832 estimate. The 5–6-hour content target remains unmet by approximately **31,955–46,099 words**. Latest expansions: C2-19, C2-26, C2-45, C2-48, C2-51, C2-57, C2-59, C2-60 and C2-61. Next, deepen Devika's work-boundary arc (C2-53) and Deepa's plant/routine arc (C2-42) only where a distinct personal consequence can be added; do not pad scenes or repeat the square debate.
+
+
+## C2-53 branch correction and C2-42 review — 28 December 2026
+
+C2-53's four non-menu dialogue variations now all converge on Devika's independent decision to acknowledge the message and review the document tomorrow; no variation creates a hidden player choice or changes the outcome. C2-42 was reviewed and does not need further expansion: Deepa's school-work perspective and her boundary around plant care already form a distinct personal consequence.
+
+The five-word net addition to C2-53 updates the selected-branch route estimates to **39,273 / 39,641 / 39,996** and the full-section inventory to **50,562 words**. The 72,000-word minimum remains 32,727 words above the shortest estimate.
