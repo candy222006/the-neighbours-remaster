@@ -1,3 +1,23 @@
+## Chapter Two schedule-aware character integration — 27 December 2026
+
+The Chapter Two route map has been revised again after comparing candidate scenes with the actual resident schedule.
+
+- **C2-15–C2-19:** Ajja's observation is now discussed at home during his Monday-morning routine; Basavaraj is the Tuesday-morning tea-stall regular; Meera is on the green path Wednesday morning; Devika is at home Tuesday evening; Ananya presents the two layout options at home Friday morning.
+- **C2-20:** Kabir's model-town arc is now a mainline scene on Wednesday evening at the Shetty home, when both Kabir and Kiran are scheduled there. Kiran asks questions but does not take over the project.
+- **C2-21:** Kiran's practical-report boundary is Friday evening at the Shetty home. Devika's concern about wording is present as a written note; she is not falsely shown attending.
+- **C2-22:** Isha's notice test is Thursday afternoon at the Shetty home. The notice's limits are integrated; no second sign-design encounter is scheduled.
+- **C2-23–C2-25:** rain observation is Tuesday afternoon; the after-school/carrying-things observation is Wednesday afternoon; Kavitha and Sandeep's availability note plus Devika's revised wording appear on the existing noticeboard Monday afternoon, without a new communication system.
+- **C2-26–C2-29:** Rohan's unstructured game scene is Thursday evening at the Nayak home; Ananya's design presentation remains Friday morning; the quiet/occupied square observations remain Candy-only where no named resident is scheduled; C2-28 uses Meera's Sunday-morning green-path availability and Candy's later afternoon observation.
+- **C2-32:** the Sunday-evening quiet scene now includes Ajja and Ajji's small household disagreement about a movable seat, based on the ninth-pass companion material. It remains an ordinary family detail, not a new system.
+- **C2-36–C2-37:** Candy's pre-trial observation is Friday afternoon; Tara's post-rehearsal conversation and decision to stop revising alone are integrated into Saturday evening's first-trial aftermath.
+- **Merged references:** C2-27 into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into C2-14.
+- **Count check:** the 17 standalone scene sections contain approximately **10,039 screenplay words** by mechanical count. This is all-branch draft text, not a shortest-route count. It is far below the approved 5–6-hour Chapter Two target (72,000–86,400 player-facing words at 240 wpm). Earlier higher estimates included repeated explanations that have now been removed.
+- **C2-28 caution:** the Sunday morning/afternoon sequence crosses two world periods. It needs a split trigger and safe resume behaviour before implementation; a player must not be forced to remain at one location across a time advance.
+
+No runtime schedules, flags, scene keys, resolver behaviour or save data were changed. This was a narrative-document audit only.
+
+---
+
 ## Chapter Two schedule reconciliation — 27 December 2026
 
 The screenplay candidate map was checked against the live world model's four periods (`MORNING`, `AFTERNOON`, `EVENING`, `NIGHT`) and resident windows in `src/world/daily-loop.ts`.
