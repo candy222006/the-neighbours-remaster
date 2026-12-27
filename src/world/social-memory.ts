@@ -128,6 +128,7 @@ export function getLatestSharedSocialMemory(
   const candidates = state.records.filter(record =>
     record.groupId === groupId &&
     participants.every(id => record.knownBy.includes(id)) &&
+    dayIndex - record.dayIndex <= 14 &&
     compareWindow(record, currentWindow) < 0
   );
   candidates.sort((a, b) => compareWindow(a, b) || a.id.localeCompare(b.id));
