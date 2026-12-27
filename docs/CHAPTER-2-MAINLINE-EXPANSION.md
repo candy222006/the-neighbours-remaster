@@ -45,18 +45,17 @@ The route below is arranged chronologically. The windows are editorial proposals
 | Tue 16 Jun, evening | C2-18 — A sentence that sounds like an order | Devika tests how neutral wording can accidentally imply an obligation. |
 | Wed 17 Jun, morning | C2-17 — A photograph can wait | Meera distinguishes documentation from proof of consent or agreement. |
 | Fri 19 Jun, morning | C2-19 — The drawing from the entrance | Ananya presents two viable layout options and states her recommendation with its trade-off. |
-| Fri 26 Jun, evening | C2-21 — The work that cannot be promised | Kiran separates an observation, a report and a professional inspection; Devika's wording concern arrives in writing. |
 | Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
-| Mon 22 Jun, afternoon | C2-25 — The message for people who are busy | A noticeboard update includes Kavitha and Sandeep's note; absence is not treated as consent. |
+| Mon 22 Jun, afternoon | C2-25 — The message for people who are busy | A noticeboard update includes Devika's revised wording and Kavitha/Sandeep's note; absence is not treated as consent. |
 | Tue 23 Jun, afternoon | C2-23 — The rain changes the route | Weather reveals a practical difference without becoming a repair emergency. |
 | Wed 24 Jun, afternoon | C2-24 — The corner after school | Children, people carrying things and passers-by share the same space; no named NPC is forced into the encounter. |
 | Wed 24 Jun, evening | C2-20 — The road in Kabir's model | Kabir tests his own design with questions from Kiran, who does not take over the project. |
 | Thu 25 Jun, afternoon | C2-22 — A notice for someone arriving late | Isha tests whether a newcomer can understand the current state; the sign's limits remain explicit. |
 | Thu 25 Jun, evening | C2-26 — A game without a host | Rohan's friendship develops through reciprocal, unstructured time. |
 | Fri 26 Jun, afternoon | C2-36 — The day before the trial | Candy approaches the trial as an ordinary user, not an organiser or assigned observer. |
-| Sat 27 Jun, evening | C2-37 — The hour after the first try | Tara and Candy discuss one modest observation after rehearsal and Tara's decision to stop revising alone. |
+| Fri 26 Jun, evening | C2-21 — The work that cannot be promised | Kiran separates an observation, a report and a professional inspection; Devika's wording concern arrives in writing. |
 | Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
-| Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
+| Sat 27 Jun, evening | C2-37 — The hour after the first try | Tara and Candy discuss one modest observation after rehearsal and Tara's decision to stop revising alone. |
 | Sun 28 Jun, morning and afternoon | C2-28 — Two hours, two different squares | Meera and Candy compare a quiet and a busy period, then choose one limited next step. |
 | Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
 | After Sun 28 Jun | C2-14 — The square after the conversation | Existing date-boundary close; absorb only route-accurate reflection from C2-40. |
