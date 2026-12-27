@@ -597,3 +597,12 @@ C2-60 introduces Isha's own college design page and its first distance/readabili
 ## Full-campaign route inventory — 28 December 2026
 
 Created `docs/CAMPAIGN-ROUTE-INVENTORY.md` to keep the chapter metrics and their definitions together. The diagnostic keeps Chapter One's structural graph metric, Chapter Two's preliminary explicit-choice route estimate, and Chapters Three–Seven's designated-anchor body counts separate. It does not claim an eight-hour route or measured playtime. The former 135–167-minute Chapter Three–Seven estimate is retired; the current listed anchor body counts sum to 31,708 words (about 132 minutes at 240 wpm before removing branches/stage directions). The mixed-basis diagnostic across chapters is 59,716 words, not a coherent route. Chapter Two's approved 5–6-hour route remains the largest immediate gap.
+
+
+## Chapter Two mainline expansion — C2-61 — 28 December 2026
+
+- Added **C2-61 — The town between showers** to `docs/CHAPTER-2-SCRIPT.md`, Wednesday 17 June evening at Meera's home. It seeds her independent monsoon photo essay through private contact sheets and a working question about how the town resumes ordinary life after rain.
+- The scene is separate from C2-17/C2-47's shared-square documentation and C2-59's freelance-scope decision. Candy offers one observation but does not choose the images, title or sequence. There is no new player-facing choice, client, publication or consent flag.
+- Updated C3-02 with a conditional callback: if C2-61 was experienced, Meera retains the working note and may remember Candy's observation; if missed, she introduces the project without inventing shared knowledge.
+- C2-61 adds 1,272 scene-body words. The approximate Chapter Two designated mainline inventory is now 49,453 words across 39 units; the previous 22,593 shortest explicit-choice estimate is stale until route parsing includes the new conditional scene.
+- Updated the Chapter Two route/knowledge matrix, full campaign route inventory and long-form campaign record. Runtime implementation is not changed; the later integration must reconcile the new Meera-home anchor with the older optional C2-05 event in the same Wednesday-evening availability.
