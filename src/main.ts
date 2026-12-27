@@ -33,7 +33,7 @@ import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
-import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, type NeighbourHomeVisit } from './world/neighbour-home-visits';
+import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
 import { getHomeRoom } from './world/home-rooms';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -80,6 +80,7 @@ type SaveData = {
   socialMemories: SocialMemoryState;
   flags: string[];
   activeNeighbourVisit?: string | null;
+  neighbourHomeVisitNumbers: NeighbourHomeVisitNumbers;
 };
 
 const SLOT_COUNT = 5;
@@ -128,7 +129,7 @@ const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meer
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
   version: 11, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), wardrobe: createWardrobeState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
-  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), flags: []
+  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), flags: [], neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(null)
 });
 
 const app = document.querySelector<HTMLDivElement>('#app');
@@ -1675,6 +1676,12 @@ function restoreSave(raw: string): boolean {
       restoredWorld.dayIndex = Math.max(restoredWorld.dayIndex, (restoredWorld.week - 1) * 7);
       restoredWorld.week = Math.floor(restoredWorld.dayIndex / 7) + 1;
     }
+    const restoredFlags = migrateAnanyaChapterFlags(
+      Array.isArray(candidate.flags)
+        ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))].slice(0, 500)
+        : [],
+      relationshipFor('ananya')
+    );
     state = {
       version: 11,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -1736,12 +1743,8 @@ function restoreSave(raw: string): boolean {
         ajja: memoriesFor('ajja'),
         ajji: memoriesFor('ajji')
       },
-      flags: migrateAnanyaChapterFlags(
-        Array.isArray(candidate.flags)
-          ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))].slice(0, 500)
-          : [],
-        relationshipFor('ananya')
-      )
+      flags: restoredFlags,
+      neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlags)
     };
     const savedVisit = state.mode === 'free-roam' && restoredWorld.started
       ? restoreNeighbourHomeVisitSnapshot(candidate.activeNeighbourVisit, restoredWorld.dayIndex, {
@@ -2290,7 +2293,7 @@ function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtL
     toast('Nobody is free to receive visitors at this time.');
     return;
   }
-  const visitNumber = getNextNeighbourHomeVisitNumber(state.flags, home.homeId);
+  const visitNumber = getNextNeighbourHomeVisitNumber(state.flags, home.homeId, state.neighbourHomeVisitNumbers[home.homeId]);
   const invited = state.flags.includes('home-invited:' + home.homeId);
   const result = beginNeighbourHomeVisit(home.homeId, state.world.dayIndex, { invited, familyAccess: false }, visitNumber - 1);
   if (!result.ok) {
@@ -2298,6 +2301,7 @@ function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtL
     return;
   }
   activeNeighbourVisit = result.state;
+  state.neighbourHomeVisitNumbers[home.homeId] = result.state.visitNumber;
   neighbourHomeActionFeedback = null;
   state.flags.push('neighbour-home-visit:' + home.homeId + ':' + result.state.visitNumber);
   state.world = travelToPlace(state.world, home.locationId);
