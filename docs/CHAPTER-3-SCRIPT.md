@@ -112,17 +112,11 @@ She explains that she has been collecting images during the monsoon without deci
 
 She shows two frames of the same market entrance, one taken before a shower and one after. The second is less dramatic but has more people moving through it.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- **Say the second frame feels more lived-in.**  
-  **MEERA:** Yes. It has less of a headline and more of a day.
-- **Ask whether the photographs need to tell a story or simply sit together.**  
-  **MEERA:** That's the part I'm avoiding deciding.
-- **Ask if she is making it for a client.**  
-  **MEERA:** Not yet. At the moment it's mine, which is both useful and inconvenient.
+**CANDY:** The second one feels like the day kept going.
 
-Meera asks Candy not to give every image a score. She wants to know what he notices, not whether he likes her work.
+Meera studies the print again.
 
-**MEERA:** You can tell me something isn't working. Just don't turn into a committee of one.
+**MEERA:** Yes. Less of a headline, more of a day.
 
 She moves to another group: a bus shelter, a shop shutter, a row of sandals outside a doorway. They are all ordinary scenes. Nothing dramatic is happening in any of them.
 
@@ -134,7 +128,7 @@ She points to the bus shelter. The bench is almost empty. One person has left a 
 
 **MEERA:** The bus was late. Nobody was looking at the road anymore. They had all found something else to do. One person was reading a message, another was counting coins, and the little boy was trying to keep his shoe out of a puddle. It was only a few minutes. I liked that nobody was waiting in quite the same way.
 
-She writes *different kinds of waiting* beside the frame, then draws a line through it.
+She writes different kinds of waiting beside the frame, then draws a line through the words.
 
 **MEERA:** Too explanatory. I'll leave the note for now.
 
@@ -142,28 +136,15 @@ She turns to another group. A woman is lifting a tarpaulin over a stall. A narro
 
 **MEERA:** I keep putting these together because they happened close to each other. But that's not a reason for them to belong together.
 
-**CANDY:** Maybe the connection is what happened before and after.
+**CANDY:** Someone looking at the page won't know they happened close together.
 
-**MEERA:** That's a possibility. But the pictures don't show the before. I know it because I was there. Someone looking at the page won't.
+**MEERA:** Exactly. I know the day. They only get the photographs.
 
-She says she has a habit of leaving a selection overnight before deciding whether it still makes sense. The photographs look different when she is no longer remembering the moment she took them.
+She says she has a habit of leaving a selection overnight before deciding whether it still makes sense. The photographs look different when she is no longer remembering the moment she took them. A sequence should work for someone who was not there.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+She lays the prints in a new order. The market frames move closer together. The shelter stays near the end, where the quiet moment can interrupt the movement without pretending to explain it. Meera looks at the arrangement from the doorway, then returns to the table and moves one print back.
 
-- **Ask whether the photographs need to make sense individually.**  
-  **MEERA:** Some of them should. But a sequence can also make a quiet image feel more complete. I don't want to write a paragraph beside every photograph explaining why I noticed it.
-
-- **Say the pictures feel like different parts of one ordinary day.**  
-  **MEERA:** That's closer. Not one literal day, though. I don't want to pretend the town stops and starts according to my camera.
-
-- **Ask whether she wants the project to have a title yet.**  
-  **MEERA:** Not until I know what it is. If I name it too early, I'll start choosing photographs that fit the name instead of the other way around.
-
-Meera asks Candy to move one print away from the group. If he chooses the image of the closed shutter, she studies the gap it leaves.
-
-**MEERA:** Interesting. It was acting like a full stop. Without it, the page keeps moving.
-
-She doesn't declare the choice correct. She makes a note to compare both arrangements tomorrow. If Candy chooses another image, she tests that gap instead. The result is a new possible order, not a final edit.
+**MEERA:** I don't think I have a title yet.
 
 A notification appears on her phone. She reads it, then places the phone face down.
 
@@ -171,13 +152,13 @@ A notification appears on her phone. She reads it, then places the phone face do
 
 **MEERA:** A message asking if I can send a preview. I can. I just don't want to send the first thing that looks finished because someone else has a deadline.
 
-She returns to the photographs. Candy can stay and help gather the prints, ask to see the sequence again, or leave her to work. Whatever he chooses, Meera keeps the two arrangements rather than treating one conversation as a final decision.
+She returns to the photographs. Candy helps gather the loose prints into two neat groups while Meera writes a small note beside the new arrangement. She keeps both versions for another day rather than treating this conversation as the final edit.
 
-**MEERA (if Candy leaves):** I'll show you when I've stopped changing my mind every twenty minutes.
+**MEERA:** I want to look at it tomorrow when I don't remember exactly why I put everything here.
 
 The contact sheets remain on the table. Meera has not found a title, a client or a final sequence. She has found a question worth following: what can a photograph show about a place without pretending to explain the whole place?
 
-**Continuity and consequence:** This is an optional first conversation, not a gate on Meera's photo essay. If Candy misses it, C3-05's green-path introduction or C3-09's project recap supplies the necessary context. Candy's feedback records only what he noticed; he is not a co-author, editor or photographer.
+**Continuity and consequence:** This is a main-story introduction to Meera's photo essay. If Candy misses the scene, C3-05's green-path introduction or C3-09's project recap supplies the necessary context before any project-specific response is requested. Candy's observation records only what he notices; he is not a co-author, editor or photographer.
 
 
 ## C3-03 — A room that works on paper
@@ -203,9 +184,11 @@ A second message has arrived from someone else in the household. They would like
 
 **ANANYA:** I thought we had agreed what the room needed to do.
 
-**CANDY:** They changed their mind?
+**CANDY:** Maybe the first person was answering for the room, not for everyone using it.
 
-**ANANYA:** Maybe. Or maybe I didn't ask the right person the first time.
+Ananya looks at the message again.
+
+**ANANYA:** That's possible. Or maybe I didn't ask the right person the first time.
 
 She has drawn two alternatives. One gives the second user a proper workstation but makes the room feel crowded. The other uses a fold-away surface, but depends on the room being reset after each use.
 
@@ -223,36 +206,21 @@ I try. The chair is in the way.
 
 **ANANYA:** There. That's the answer I needed.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- **Ask whether the second user has actually tried the fold-away arrangement.**  
-  **ANANYA:** Not yet. I should stop guessing what they will tolerate and show them the space at the right scale.
-- **Say the permanent desk looks more practical.**  
-  **ANANYA:** For one person, yes. For the room as a whole, I'm not convinced.
-- **Ask whether there is a third option.**  
-  **ANANYA:** There usually is. It may be less elegant and more honest.
+She moves the chair, then opens the cupboard door fully. The drawing has not changed, but the room is easier to understand when she tests it at the scale of an ordinary movement. She makes a note beside the measurement and circles the door swing.
 
-Ananya says the next step is to ask both users what they need the room to do at different times. She will not send a final drawing until she has heard from the person who did not write the original brief.
+Ananya says she is going to show both users the alternatives at the same scale. She will ask when they need the room, what they need to reach and which inconvenience they would rather avoid. She will not send a final drawing until she has heard from the person who did not write the original brief.
 
 **ANANYA:** I don't want to design for an imaginary version of a household where everyone uses the room in the same way.
 
-She checks the measurements again. The first drawing is still attractive. It is also still wrong when the cupboard door opens. She decides to keep it as a comparison rather than erase it.
-
 A message arrives from the client asking when they can expect the next version. Ananya replies with a realistic time. She does not promise to finish the plan that morning just because the client has asked.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+She keeps the first drawing rather than throwing it away. It is useful as a comparison: attractive, tidy and not quite workable. The next version will not necessarily look as elegant, but it will have to make sense when someone opens a cupboard, moves a chair or needs the room for a different purpose.
 
-- **Ask what happens if she pushes back on the brief.**  
-  **ANANYA:** Then I explain why. If they still want it, at least the decision is informed.
-- **Notice the door-swing problem again.**  
-  **ANANYA:** Exactly. The smallest line on a drawing can become the most annoying thing in a room.
-- **Tell her the first layout looks good.**  
-  **ANANYA:** It does. That's why I don't trust it yet.
+**ANANYA:** Sometimes the useful answer is less impressive on the page.
 
-Ananya decides to revisit the measurements before sending anything. She will show both users the practical trade-offs and ask which one matters most to them. The client may still choose the more crowded layout. That is their decision, provided they understand what it asks of the people using the room.
+She returns to the measurements. The professional recommendation remains hers, and the household will decide which trade-off they are willing to live with.
 
-The scene ends with Ananya returning to work rather than turning the visit into a long personal conversation.
-
-**Continuity and consequence:** This optional first discussion does not gate C3-11. If Candy misses it, C3-11 recaps the original brief and the measurement problem before moving to the client's feedback. Candy's observation can help test the drawing, but Ananya owns the professional recommendation.
+**Continuity and consequence:** This main-story introduction establishes the original brief and measurement problem for C3-11 and C3-17. If Candy misses it, C3-11 must recap the brief and the door-swing issue before moving to the client's feedback. Candy's observation can help test the drawing, but Ananya owns the professional recommendation.
 
 
 ## C3-04 — The professional version of no
@@ -493,28 +461,31 @@ Tara wants the group to hear the sound as it will be heard by someone sitting a 
 
 He offers me the spare earbud. The recording begins halfway through a transition. The pause sounds longer than Tara expected, but the phone speaker is small and the café is not quiet enough to judge the full arrangement.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-- **Ask Tara to play the recording once more without changing the volume.**  
-  **TARA:** That's what I've been trying to do. Stay on the same setting this time.  
-  She plays the same section again. The pause is still there, but the sound is easier to compare.
+**CANDY:** It sounds different through this than it probably does in the room.
 
-- **Ask Rohan what he thinks the recording can actually tell them.**  
-  **ROHAN:** Whether the cue is late. Maybe whether the levels are wildly different. Not how the whole room will sound.  
-  He says they need to hear it in the actual rehearsal space before making a bigger decision.
+Tara takes the earbud back.
 
-- **Suggest they leave the technical question until rehearsal.**  
-  **TARA:** I hate that you're probably right.  
-  Rohan says they can still make a note of what to listen for next time. They do not need to solve it over a phone at a café.
+**TARA:** That's the problem. I can hear the pause. I can't tell whether it's the pause itself or the recording making it feel bigger.
 
-Tara writes one short note: check the pause and the level from the back of the room. She does not send a long message to the group or ask Rohan to take over the sound work.
+Rohan suggests they play the same section once more without changing the volume. Tara does. The second listen makes the timing easier to compare, but the café noise still hides the quieter part.
 
-**TARA:** That's enough for today. I don't want to spend the whole evening listening to the same twelve seconds.
+**ROHAN:** We can tell whether the cue is late. Maybe whether the levels are wildly different. We can't tell how the whole room will sound.
 
-Rohan puts the phone down. He says he can help again when they are at the rehearsal space, but he does not promise to manage every technical detail. Tara thanks him and changes the subject.
+Tara nods. She has been trying to solve the question from a phone recording because the next rehearsal is several days away. She does not want the group to arrive and discover that the transition still feels crowded, but she also does not want to send a long message asking everyone to judge a recording that cannot answer the real question.
 
-The scene ends with the sound question still open. The next rehearsal can answer it better than a phone recording at a café.
+**TARA:** I don't want to turn one unfinished detail into a whole group discussion.
 
-**Continuity and consequence:** This is an optional preliminary conversation, not a performance or a full sound check. C3-13 must recap the current rehearsal issue if this scene was missed. Rohan helps because he chooses to; he does not become the permanent event technician.
+She writes one short note: check the pause and the level from the back of the room. The note is for the next rehearsal, not a message asking Rohan to take over the sound work.
+
+**ROHAN:** That's enough for today. We can hear it properly when everyone's there.
+
+**TARA:** I hate that you're probably right.
+
+Rohan puts the phone down. He says he can help again when they are at the rehearsal space, but he does not promise to manage every technical detail. Tara thanks him and changes the subject. She asks whether he has finished the game he was talking about last week. He says he has, although he is not sure the ending deserves the amount of explanation people keep giving it online.
+
+The conversation drifts away from rehearsal. The recording remains on Tara's phone, but neither of them replays it. The sound question is still open. It can wait for the room where the music is actually being played.
+
+**Continuity and consequence:** This is a main-story introduction to the rehearsal's sound question, not a performance or a full sound check. If Candy misses it, C3-13 must recap the issue before asking for any response. Rohan helps because he chooses to; he does not become the permanent event technician.
 
 
 ## C3-08 — The road Kiran does not take
