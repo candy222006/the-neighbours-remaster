@@ -247,9 +247,9 @@ The moment ends without a photograph being treated as a vote. The space remains 
 
 ## C2-18 — A sentence that sounds like an order
 
-**Provisional window:** Thursday 18 June, evening.  
-**Location:** Devika's home.  
-**Cast:** Devika, if scheduled and already introduced; otherwise the notice is read in a self-contained narration and the choice concerns interpretation, not legal advice.  
+**Provisional window:** Tuesday 16 June, evening.  
+**Location:** Devika's home, where she is scheduled to be available.  
+**Cast:** Devika, if already introduced; otherwise the draft is read in a self-contained narration and the choice concerns interpretation, not legal advice.  
 **Mainline role:** Make the difference between information, invitation and obligation concrete before the residents test an arrangement.
 
 Devika has two versions of a short notice on the table. She asks me to read the first one as if I have never heard the residents' discussion.
@@ -309,9 +309,9 @@ The revised notice remains on the table. It is not final, but it no longer asks 
 
 ## C2-19 — The drawing from the entrance
 
-**Provisional window:** Friday 19 June, afternoon.  
-**Location:** Town square, approached from the residential entrance.  
-**Cast:** Ananya, if scheduled and already introduced; otherwise Candy's observation remains self-contained.  
+**Provisional window:** Friday 19 June, morning.  
+**Location:** Ananya's home and garden, where she is scheduled for a break between client calls.  
+**Cast:** Ananya, if already introduced; otherwise Candy examines the two-view drawing without an attributed conversation.  
 **Mainline role:** Test the same layout from two real approaches, so Ananya's next drawing responds to how people arrive rather than how clean the plan looks on paper.
 
 Ananya has brought a folded sheet. She keeps it closed while we stand at the residential entrance.
