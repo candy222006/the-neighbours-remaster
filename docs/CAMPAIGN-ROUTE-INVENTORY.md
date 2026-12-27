@@ -18,7 +18,7 @@
 | Chapter | Current source evidence | What it measures | Route status |
 |---|---|---|---|
 | One — A Place to Stay | 264 beats; 23,654 all-branch words; 5,415 shortest declared path; 12,923 longest declared path | Executable Chapter One transition graph. Positive `requiresFlag` eligibility is not fully simulated by the structural graph metric. | Best current route metric, but still not proof every selectable player route has been simulated. |
-| Two — The Shape of Ordinary Days | 38 screenplay-designated main-story units; approximately 48,181 scene-body words. Earlier explicit-choice pass: 22,593 shortest, 27,115 average, 39,788 longest. | Mixed screenplay inventory and preliminary explicit-choice calculation. Counts include stage directions and some conditional recovery text; the latter pass is not a runtime simulation. | Significantly below the 72,000–86,400-word chapter target. Fresh path calculation is required after scene classification and branch parsing. |
+| Two — The Shape of Ordinary Days | 39 screenplay-designated main-story units; approximately 49,453 scene-body words (the previous approximate inventory plus C2-61's 1,272 words; a parser-based recount is still required). Earlier explicit-choice pass: 22,593 shortest, 27,115 average, 39,788 longest. | Mixed screenplay inventory and preliminary explicit-choice calculation. Counts include stage directions and some conditional recovery text; the latter pass is not a runtime simulation. | Significantly below the 72,000–86,400-word chapter target. Fresh path calculation is required after scene classification and branch parsing. |
 | Three — Beyond the Residential Lane | 16 designated main-story anchors; approximately 12,495 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Four — What We Make Room For | 13 designated main-story anchors; approximately 5,605 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Five — The Work Between Us | 8 designated main-story anchors; approximately 3,710 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
@@ -80,10 +80,17 @@ For every chapter:
 
 ## Chapter Two scene-map reconciliation — 28 December 2026
 
-The 50 `C2-*` section headings in `docs/CHAPTER-2-SCRIPT.md` are not 50 independent route stops. Their correct editorial classification is:
+The 51 `C2-*` section headings in `docs/CHAPTER-2-SCRIPT.md` are not 50 independent route stops. Their correct editorial classification is:
 
-- **38 designated mainline units:** C2-01, C2-12, C2-14 and 35 additional mainline sections from C2-15–C2-60.
+- **39 designated mainline units:** C2-01, C2-12, C2-14 and 36 additional mainline sections from C2-15–C2-61.
 - **3 genuinely optional/alternate sections:** C2-04, C2-13 and C2-41 (C2-41 is an alternative to C2-28's optional morning segment).
 - **9 retired source sections integrated into newer mainline scenes:** C2-02, C2-03 and C2-05–C2-11. Their material is consolidated into C2-42, C2-44, C2-17, C2-43, C2-20, C2-26, C2-37 and C2-22. C2-06 and C2-11 both feed C2-43.
 
 This corrects the earlier loose description of the 12 non-mainline sections as “optional/alternate”: nine are integrated source material, not independent optional scenes. The current runtime still contains separate optional events for C2-02, C2-03 and C2-05–C2-11, while the expanded screenplay has consolidated their material into mainline sections. That implementation divergence must be reconciled during the later Chapter Two runtime integration. Until then, do not count the legacy optional runtime encounters as part of the 38-unit mainline route and do not double-schedule them beside their consolidated screenplay versions.
+
+
+## Chapter Two expansion addition — C2-61 — 28 December 2026
+
+Added **C2-61 — The town between showers** on Wednesday 17 June evening at Meera's home, after her Wednesday-morning green-path introduction and before the next chapter. It seeds Meera's independent monsoon photo essay through her private contact sheets and working question about how the town resumes ordinary life after rain. It is separate from the shared-square documentation (C2-17/C2-47) and the freelance-scope decision (C2-59). No player choice, client, publication, consent status or final title is created.
+
+C3-02 now has a conditional callback: if Candy saw C2-61, Meera retains the working note and may remember his observation; if he missed it, she introduces the project without inventing shared knowledge. This adds 1,272 authored scene-body words. The scene is screenplay-only; its later runtime integration must use Meera's Wednesday-evening home availability and must not duplicate the legacy optional C2-05 event. The Chapter Two route estimate has not yet been recalculated to include this conditional scene.
