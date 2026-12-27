@@ -1774,6 +1774,20 @@ I stop near the entrance and read the notice. It says the layout is being tried,
 
 The page is easier to read than the first version. I can understand what is happening without knowing every conversation that led to it. I still do not know what the residents will decide afterwards, and the notice does not pretend otherwise.
 
+A person comes through from the lane with a folded shopping bag. They stop at the board and read the heading, then look towards the bench.
+
+**PASSER-BY:** Are they moving that tomorrow?
+
+I say the residents are trying a temporary arrangement. The note says the bench may be adjusted, but it does not say that a permanent change has been decided. I do not know who will be here tomorrow or exactly what they will try.
+
+The person looks at the seat again. They say they sometimes wait there for someone after work. The shade is useful at that hour, but they have also had to move their bag when people come through behind them. They are not asking me to take a message or promise that the bench will stay. They only want to know whether the notice means the seat is no longer for ordinary use.
+
+I read the line again. It says the route should remain clear; it does not say that people cannot sit or pause. I tell them that is how I understand it. The person nods, folds the shopping bag more tightly and continues towards the market lane.
+
+I could try to explain what the residents should do with that comment. I don't know enough to do that. I also don't need to turn the person's question into a report. They have read the notice and can decide whether they want to speak to one of the residents when they happen to meet.
+
+For a moment I wonder whether the note should say more. Then I remember that it is meant to describe a temporary trial, not answer every possible question before anyone has used the space. It can be clear about what is happening and still leave room for people to ask something later.
+
 I walk through the space as I normally would. The path is clear. From the entrance, the notice is easy to see. From the green-path side, I have to turn slightly to read it. I stop beside the bench, then walk around it with enough distance to avoid brushing the edge.
 
 I sit for a moment. The shade is comfortable. From the seat, I can see the lane and the entrance. When I stand, the route looks narrower than it did while I was sitting. I try the approach from the other side. It is not difficult, but I notice that I naturally move closer to the tree.
