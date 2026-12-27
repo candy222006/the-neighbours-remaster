@@ -294,173 +294,62 @@ The moment ends without a photograph being treated as a vote. The space remains 
 
 **Provisional window:** Thursday 18 June, evening.  
 **Location:** Devika's home.  
-**Cast:** Devika, if scheduled and already introduced; otherwise the notice is read in a self-contained narration and the scene's choice remains about interpretation, not legal advice.  
-**Mainline role:** Make the difference between information, invitation and obligation concrete before the residents test any arrangement.
+**Cast:** Devika, if scheduled and already introduced; otherwise the notice is read in a self-contained narration and the choice concerns interpretation, not legal advice.  
+**Mainline role:** Make the difference between information, invitation and obligation concrete before the residents test an arrangement.
 
-Devika has two versions of the same notice on her table. One is shorter. The other is more carefully qualified. She has not chosen between them.
-
-**DEVIKA:** "Read this as if you had never heard the conversation."
-
-She turns the page towards me. The first version says:
+Devika has two versions of a short notice on the table. She asks me to read the first one as if I have never heard the residents' discussion.
 
 *Residents will keep the square clear and make sure the shared area is maintained.*
 
-I read it once, then again.
+It sounds reasonable until I try to explain what it asks me to do. Does it mean not leaving things in the walking route? Does it mean every household has to take a turn? Does it mean someone who notices a loose paving stone is expected to repair it?
 
-**DEVIKA:** "What does it ask you to do?"
+Devika waits while I read the sentence again.
 
-I say it sounds as if every resident is responsible for keeping the square clear.
+**DEVIKA:** The person who wrote it meant one thing. The sentence can be read as three others.
 
-**DEVIKA:** "That is what I thought. The person who wrote it meant, 'Please don't leave things in the walking route.' The sentence sounds like a general duty. Those are not the same thing."
-
-She slides the second version across.
+She slides over the second version.
 
 *Please keep the marked walking route clear. If you notice a maintenance concern, report it through the usual channel. No resident is expected to carry out repairs.*
 
-**DEVIKA:** "This one is more precise. It is also longer. People may read only the first line."
+It is more precise, but the important boundary comes after the first sentence.
 
-I ask whether that means the first line should be the most important part.
+**DEVIKA:** People often read the first line and decide they understand the rest. If the first line sounds like an assignment, the smaller sentence underneath may not undo it.
 
-**DEVIKA:** "Yes. But we should not hide the second part. If the notice says 'keep the route clear' and says nothing about repairs, someone may decide that maintenance is now everyone's informal responsibility."
+She explains that she is not drafting a legal agreement. It is a notice for people who may never attend a discussion. It should tell them what is being tried, what they can do if they notice a problem, and what nobody has promised to do.
 
-She looks at the pages, then at me.
-
-**DEVIKA:** "This is not a legal document. It is a notice. I don't want to dress it up as something more authoritative than it is."
-
-She explains that she is trying to separate three things: what residents can do voluntarily, what they can ask a property manager or qualified contractor to inspect, and what nobody has agreed to do. A short sentence can blur those categories if it assumes the reader already knows the conversation.
+She asks me which part is most likely to be misunderstood.
 
 **CHOICE**
 
-- **Keep the first line short and put the repair boundary immediately beneath it.**  
-  Devika says the visual order matters. She will ask Isha to test whether the two lines are read together, but she will not assume that a smaller font makes the boundary optional.
+- **The phrase “residents will maintain the area.”**  
+  **CANDY:** It sounds as if every resident has accepted a job, even if they only meant to keep the path clear.  
+  **DEVIKA:** Exactly. A general sentence can turn a small request into an open-ended duty.
 
-- **Use a heading that says this is a temporary trial.**  
-  Devika agrees. The heading should make the status visible before the reader reaches the details. A temporary arrangement must not look like a permanent rule.
+- **The instruction to report a concern.**  
+  **CANDY:** Someone might think reporting it means they have to follow up until it is fixed.  
+  **DEVIKA:** Then we should say where a concern goes, and make clear that reporting is not taking responsibility for the repair.
 
-- **Remove any sentence that sounds like an assignment.**  
-  Devika says that is sensible, provided the notice still tells people what to do when they see a genuine problem. Removing an obligation should not remove useful information.
+- **The lack of a time limit.**  
+  **CANDY:** If this is a trial, people should know when the arrangement will be reviewed.  
+  **DEVIKA:** Yes. Temporary should mean something visible, not merely something we intend to remember.
 
-- **Ask whether the residents need a notice at all.**  
-  Devika pauses. "That is a fair question. If the only purpose is to make the plan look official, then no. If people need to know what is being tested and where to raise a concern, then a small notice may help."
+- **The whole notice feels too official.**  
+  **CANDY:** If it sounds like a rule, people may assume a decision has already been made.  
+  **DEVIKA:** Then the heading should say it is a trial and invite observations. It should not pretend the residents have settled every detail.
 
-She does not ask Candy to choose the final wording. She wants to know how the sentence reads to someone who was not in the room. She marks the first version for revision and leaves the second beside it.
+Devika takes a pencil and crosses out the broad sentence. She writes three short points instead: the temporary arrangement, the route that should remain clear, and the way to report a concern. She adds a review date, leaving the exact wording for a later check.
 
-**DEVIKA:** "A clear sentence does not make everyone agree. It gives them a fair chance to understand what they're being asked."
+I ask whether she worries that someone will still read it as an order.
 
-When Candy leaves, the pages remain on the table. Devika has more work to do, but it is her work. No one has appointed her to administer the square.
+**DEVIKA:** Someone might. We cannot control every interpretation. We can avoid writing a sentence that invites the wrong one.
 
- 
+She puts the revised page beside the original. She will ask Isha to check whether the information is easy to scan, but she will not ask Isha to decide what the residents are responsible for. That distinction belongs to the people making the arrangement.
 
-Devika asks me to imagine a resident reading the notice after a long day. They have not attended a discussion. They do not know who suggested the bench position or why the chalk is there. They only want to know whether they are expected to do something.
+Before I leave, Devika says she is glad someone read the notice without knowing the discussion behind it. That was the test she needed. She does not ask me to approve the wording or carry it to anyone.
 
-**DEVIKA:** "The problem with a sentence like 'residents will maintain the area' is that it sounds reasonable until you ask what it actually means."
+If Devika is not scheduled or Candy has not met her, the scene uses the two written versions as an observed example and lets Candy identify the possible meanings. It must not claim Devika personally explained the wording or that Candy has received legal advice.
 
-She gives a few possibilities. Does it mean someone should pick up litter they happen to see? Does it mean every household is expected to take a turn? Does it mean a resident must pay for a repair? Does it mean someone has accepted responsibility for checking the space every day?
-
-**DEVIKA:** "Those are four different arrangements. A single pleasant-sounding sentence can hide all four."
-
-I ask whether people might be more willing to help if the notice simply says everyone should contribute.
-
-**DEVIKA:** "Perhaps. But willingness is not the same as consent to an undefined obligation."
-
-She says that a voluntary offer can be generous precisely because the person is free to decline. If the wording makes refusal sound selfish, the arrangement is not as voluntary as it claims.
-
-**CHOICE — Where should the boundary sit?**
-
-- **State only what residents can choose to do.**  
-  Devika says the notice should describe the trial and invite observations. Any later contribution should be discussed separately, with its own scope and limits.
-- **Mention that residents can report problems but are not expected to repair them.**  
-  She considers this the clearest practical boundary. Reporting a concern does not make the person who noticed it responsible for fixing it.
-- **Avoid mentioning responsibilities until the trial ends.**  
-  Devika says that may be acceptable if the notice does not imply that a responsibility already exists. Silence can be safer than vague wording, but it should not create confusion about a known hazard.
-- **Ask whether she is worried about someone taking advantage of the arrangement.**  
-  She says she is less concerned about bad intentions than about unclear expectations. "Most people don't set out to create an unfair system. They create one by assuming the same person will keep saying yes."
-
-I ask whether she ever finds it tiring to be the person who notices those distinctions.
-
-Devika gives a small, dry smile.
-
-**DEVIKA:** "I find it tiring when people want the distinction explained and then ask me to make the decision for them."
-
-She is not asking for credit. She is explaining why the residents need to own the arrangement themselves. She can make the language clearer; she cannot decide how much time another household should give.
-
-She returns to the two versions of the notice and crosses out the broad sentence. The page is less polished now, but it is more honest.
-
-
-Devika asks whether I think the shorter sentence sounds unfriendly. I say it sounds more direct, but perhaps a little less welcoming.
-
-**DEVIKA:** "A welcoming sentence can still be unclear. A clear sentence can still be polite. We shouldn't make those opposites."
-
-She says people sometimes soften a request until the actual instruction disappears. Other times they make a sentence sound firm because they are worried nobody will take it seriously. Both habits can create confusion.
-
-I ask whether the residents will find the distinction too technical.
-
-**DEVIKA:** "Then we should explain it in ordinary words. We don't need to remove the distinction."
-
-The residents do not need a document full of legal terms. They need to know which actions are optional, which concerns should be reported and which decisions have not yet been made. If the wording is too short to explain that, it is not actually simple.
-
-**CHOICE — How should the notice sound?**
-
-- **Direct and neutral.** Devika says this gives information without praising or scolding the reader.
-- **Warm and inviting.** She says warmth is welcome, provided the invitation does not become an implied obligation.
-- **Firm about the walking route, gentle about everything else.** She agrees that a practical instruction can be clear without making the notice sound like a warning.
-- **As short as possible.** She says brevity is useful only until it starts hiding the meaning.
-
-She sets the revised page aside. The wording is not final, but the distinction is now clear enough for the residents to discuss without confusing an invitation with an assignment.
-
-Devika says that she sometimes has to explain to clients that a clear boundary is not a personal rejection. It is a way of making sure she can do the work properly.
-
-**DEVIKA:** "If I say yes to something I cannot actually take on, I haven't helped anyone. I've only delayed the problem."
-
-I ask whether people usually understand that.
-
-She says some do immediately. Others need to hear the limit more than once. She has learned not to fill the silence after saying no with a long apology. The more she explains, the more people may assume the boundary is open to negotiation.
-
-I ask whether the residents might think she is being difficult if she refuses to manage the square's agreement.
-
-**DEVIKA:** "They may. But if I accept a role I don't have time to perform, they will have a much better reason to be disappointed later."
-
-She says she is happy to help make the wording clear and point out where a decision has not been made. She is not willing to become the person who checks the notice, answers every message and reminds households about tasks.
-
-**CHOICE — How should Candy respond?**
-
-- **Say that a clear limit is more useful than a promise she cannot keep.** She appreciates the distinction.
-- **Ask whether she would reconsider if the residents shared the work.** She says that is a different proposal, but nobody has made it yet.
-- **Say that some people may still misunderstand.** She agrees; clarity cannot control every reaction.
-- **Leave the subject there.** She accepts the change of topic without treating it as avoidance.
-
-Devika returns to her own evening. She has helped with the wording without accepting responsibility for the arrangement.
-
-Devika says that she used to believe a boundary needed a long explanation to sound reasonable. She has learned that a clear limit can be kinder than a detailed apology.
-
-**DEVIKA:** "If I say I cannot take something on, I don't need to give someone a list of reasons they can argue with."
-
-She says this does not mean she refuses every request. She can offer a smaller form of help, point someone towards the right person, or explain what would be needed before she could accept a task. The important thing is not to let a neighbourly conversation become an undefined professional responsibility.
-
-I ask whether she finds it easier to set boundaries with clients or with people she knows.
-
-She says it depends. A client may understand that time is part of the work. A neighbour may assume that a small favour will remain small. The relationship can make it harder to say no because she does not want to sound distant.
-
-**DEVIKA:** "But if I say yes because I don't want to sound distant, I may become unavailable in a much less pleasant way."
-
-She gives a small smile and closes the draft. She has said enough for today. The residents can ask for clarity without assuming that Devika has agreed to manage the project.
-
-Devika says she has learned to ask one question before accepting a request: what will the person expect after she says yes?
-
-**DEVIKA:** "Sometimes they hear yes to one small thing as yes to the entire problem."
-
-She gives the example of someone asking her to look at a paragraph. They may later expect her to review the whole document, explain every decision and remain available until it is finished. She does not blame them for asking. The misunderstanding begins when neither person says where the request ends.
-
-I ask whether she thinks the residents might make the same mistake with the shared-space arrangement.
-
-She says that is possible. A person who agrees to bring one plant may later be treated as the person who waters all the plants. Someone who checks a notice once may become the person expected to update it every week.
-
-**DEVIKA:** "A small offer should stay small unless the person chooses to make it larger."
-
-She says the residents can avoid that by describing each offer clearly and checking again before assuming it continues. It is not unfriendly to ask whether someone still wants to help. It is respectful.
-
-She puts the draft aside. The residents have a principle to discuss, but no one has been assigned to carry it out.
----
+The revised notice remains on the table. It is not final, but it no longer asks a stranger to guess what “maintain the area” means.
 
 
 ## C2-19 — The drawing from the entrance
