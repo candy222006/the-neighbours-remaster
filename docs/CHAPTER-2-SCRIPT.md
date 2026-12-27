@@ -179,7 +179,7 @@ The 16 standalone schedule-aware mainline scene units (C2-15–C2-17, C2-19–C2
 ### C2-01 — A place people use differently
 
 **Setting:** Saturday 20 June, afternoon, town square; main story anchor.  
-**Potential participants:** Ananya, Meera and Devika, but include only those who are met, scheduled at the square and marked around. One available neighbour can carry the scene; do not fabricate the presence of the others.  
+**Potential participants:** Ananya, Meera and Devika, but include only those who are met, scheduled at the square and marked around. One available neighbour can carry the scene; do not fabricate the presence of the others. **Presence gating:** omit every line and exchange belonging to an absent resident. With one resident, retain only that resident's dialogue and the neutral first-person observations; do not leave another resident's reply in the scene or attribute an absent resident's view to the person present. With no eligible resident, use a Candy-only square visit and do not invent a conversation.  
 **Entry:** The player has met at least one of the three neighbours and has reached the second chapter. Do not require completion of all three Chapter One routes.
 
 The square is busier than it was the first time I came through. A child is trying to balance a paper cup on the low wall. Someone has left a folded newspaper on the bench. The noticeboard has two new sheets pinned over an older announcement, and one corner is lifting in the breeze.
@@ -619,7 +619,7 @@ No one wins an argument. The draft changes because a real concern was raised.
 ### C2-12 — A week on the ground
 
 **Setting:** Saturday 27 June, afternoon, town square; main story anchor.  
-**Present:** Only residents who are actually scheduled, around and already met; do not force the whole cast into one scene. The event lead must be selected from the available CharacterKeys, and optional dialogue fragments must be omitted when that character is absent.  
+**Present:** Only residents who are actually scheduled, around and already met; do not force the whole cast into one scene. The event lead must be selected from the available CharacterKeys, and optional dialogue fragments must be omitted when that character is absent. **Presence gating:** include only dialogue spoken by characters actually in the scene. If one resident is available, that resident carries the observations and Candy's exchange; omit all two-person and group exchanges requiring absent residents. If none is available, use the Candy-only trial observation and do not invent a resident decision in his presence.  
 **Purpose:** Pay off the shared-space thread through a reversible trial, with enough room for ordinary use and disagreement.
 
 The bench has been moved a little. A clear strip of path is marked with temporary chalk. The noticeboard has one clean sheet with three headings. Nothing is fixed permanently.
@@ -1088,13 +1088,13 @@ I notice a camera before I notice the person holding it.
 
 Meera stands just beyond the tree's shade with the camera lowered in one hand. The lens cap is still on. She has chosen a place where she can see the bench and most of the walking path without standing in anyone's way. She is looking at the space, not through the viewfinder.
 
-If Candy has already met her, she recognises him with an easy smile.
+**Already-known variation:** If Candy has already met her, she recognises him with an easy smile.
 
 **MEERA:** You came back to the green path. Either you like the shade or you're beginning to suspect this is where the interesting things happen.
 
-If this is their first meeting because the earlier introduction was missed, she introduces herself without pretending they have spoken before.
+**First-meeting recovery — use only if Meera has not yet been introduced:**
 
-**MEERA:** I'm Meera. I take photographs for work, mostly freelance. You're staying with Srinivasa uncle, right? I have seen you around, but we haven't properly met.
+**MEERA:** I'm Meera. I take photographs for work, mostly freelance. You're staying with Srinivasa uncle, right? I have seen you around, but we haven't properly met. Set `met-meera` and the first-meeting memory. Do not also play the already-known greeting.
 
 She gestures towards the path.
 
@@ -1977,7 +1977,9 @@ If this is Candy's first proper meeting with Meera because the earlier introduct
 
 The first visit is quiet. The bench is mostly in shade, and the path is clear. From the entrance, the noticeboard is easy to see. The route looks comfortable.
 
-If Meera is with me, she asks what a photograph would leave out if she recorded the square now.
+**Meera-present variation — include only when Meera is met and scheduled at the green path:**
+
+Meera asks what a photograph would leave out if she recorded the square now.
 
 I say it would not show how the place feels when people are there.
 
@@ -1991,7 +1993,9 @@ I ask whether she thinks the residents should choose the bench position today.
 
 **MEERA:** They can choose a next step. They don't have to pretend it answers every question.
 
-If Meera is not present, I make the same comparison on my own. The square looks clear from the entrance. From the green path, the tree and bench overlap. Neither view is false, but each leaves something out.
+**Candy-only variation — include only when Meera is unavailable:**
+
+I make the same comparison on my own. The square looks clear from the entrance. From the green path, the tree and bench overlap. Neither view is false, but each leaves something out.
 
 I leave the path before the day gets busy. The morning segment ends here. The game does not keep me in the location or advance time automatically. I can go home, visit another place or spend the rest of the morning however I like.
 
