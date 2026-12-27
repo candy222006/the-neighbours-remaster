@@ -188,9 +188,11 @@ Devika sends a concise reply. The scene does not disclose the client's matter or
 # ACT II — ARRIVALS AND ADJUSTMENTS
 
 ## C4-06 — Amma arrives first
+
 **Window:** Week Three, main story anchor.  
-**Location:** Grandparents' home, front veranda and living room.  
-**Cast:** Lakshmi, Ajja, Ajji, Candy.
+**Location:** Grandparents' home, front veranda, kitchen and living room.  
+**Cast:** Lakshmi, Ajja, Ajji, Candy.  
+**Thread:** Lakshmi's visit begins as an ordinary return to a familiar house, while the household makes room without assuming she will resume her old routines.
 
 Lakshmi arrives with a modest overnight bag and a container she has brought for Ajji. There is no dramatic entrance. Ajji takes the bag before Lakshmi can insist she is fine.
 
@@ -204,17 +206,66 @@ Ajja asks about the journey. Lakshmi says it was comfortable and mentions that s
 
 Candy offers to carry the bag upstairs. Lakshmi thanks him, then asks where the room has been prepared. The house is ready for her; nothing needs to be rearranged.
 
-Later, over tea, Ajja asks whether she wants to go for a walk the next morning. Lakshmi says yes, if the rain holds. Ajji says she may stay home and finish something in the garden.
+In the kitchen, Ajji has put an extra cup on the counter. It is not part of a formal arrangement. She has simply taken out one more than she needs.
+
+Lakshmi is looking for a familiar container. She opens one cupboard, closes it, then checks another.
+
+**LAKSHMI:** I thought this used to be here.
+
+**AJJI:** It was. Then you moved it.
+
+**LAKSHMI:** I moved it because you said it was in the wrong place.
+
+**AJJI:** It was in the wrong place.
+
+They look at each other for a moment and laugh. Candy is asked to reach a shelf that neither woman wants to climb for. The container is found behind a stack of steel plates.
+
+Lakshmi has brought a small quantity of something she made at home. She says it is not a gift, just something she wanted the grandparents to taste. Ajji immediately asks whether she has eaten.
+
+**LAKSHMI:** I came from home. Of course I ate.
+
+**AJJI:** That is not an answer.
+
+**CANDY:** It sounds like an answer.
+
+**AJJI:** You stay out of this. You are also capable of saying you ate when you only had tea.
+
+Lakshmi asks where Ajji keeps the containers now. Ajji shows her the new arrangement. The things used often are easier to reach; the larger ones have been moved to the lower shelf. Lakshmi remembers the old system and asks whether Ajji prefers the new one.
+
+**AJJI:** I do. For now.
+
+Lakshmi says she will learn where everything is. She does not try to restore the old arrangement simply because she remembers it.
+
+They take tea to the veranda. Ajja asks whether Lakshmi wants to go for a walk the next morning. She says yes, if the rain holds. Ajji says she may stay home and finish something in the garden.
 
 **CHOICE**
-- Offer to join the walk.  
+- **Offer to join Lakshmi's walk.**  
   **LAKSHMI:** If you feel like it. We don't need to turn it into a family photograph.
-- Ask Ajji about the garden.  
+- **Ask Ajji about the garden.**  
   **AJJI:** Come and look later. I may need another opinion, but I haven't decided.
-- Let them talk and settle in.  
+- **Ask Lakshmi about the walking companion she mentioned.**  
+  **LAKSHMI:** We have a route we usually take. It is partly closed at the moment, so we are changing it for a few days.
+- **Let them talk and settle in.**  
   The conversation continues without Candy having to fill every pause.
 
-The first evening is ordinary. Lakshmi is present, but she has not surrendered her own routines.
+Lakshmi says she wants to keep a few ordinary parts of her week while she is visiting. She has already told her walking companion that she will call later, and she may need to step away for that conversation. She does not want the family to interpret a phone call or a quiet morning as a refusal to spend time together.
+
+**LAKSHMI:** I came to see everyone. I didn't come to stop being myself for a week.
+
+Ajja nods. He says he would like her to join him for a walk, but she does not have to join every time he goes out. Ajji says the same about the kitchen: Lakshmi can help if she wants, but the containers will remain where Ajji put them.
+
+**AJJA:** We can have a visit without changing the whole house.
+
+**AJJI:** We already changed the cupboards.
+
+**AJJA:** One cupboard. The house remains standing.
+
+Lakshmi laughs. The conversation turns to a small change in her walking route and a neighbour she has not seen recently. She does not name the companion unless the established family-call arc has already made that information known.
+
+The first evening is ordinary. Lakshmi is present, but she has not surrendered her own routines. The extra cup is used, then washed and put away. The kitchen remains Ajji's working space, and Lakshmi does not become a visitor who must be hosted every minute.
+
+**Continuity and consequence:** This scene begins Lakshmi's visit but does not complete any optional family-call stage. The kitchen arrangement is a small subjective household detail, not a permanent change to the house. Lakshmi retains her walking and social routines; family members may invite her, but they do not assume her time is automatically available.
+
 
 ## C4-07 — The walk that stays hers
 **Window:** Week Three, main story anchor.  
