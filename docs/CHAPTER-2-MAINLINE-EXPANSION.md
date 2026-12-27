@@ -2942,6 +2942,18 @@ I ask whether the residents should keep both options available.
 The resident says that may be possible during a trial, but not every option can remain in place forever. The residents should be honest about the limits of the space and about which use they are prioritising for now.
 
 The next note will record the choice and the reason, not a list of who agreed or disagreed. That way the decision can be revisited without turning disagreement into a personal grievance.
+
+The resident says they should not confuse a useful result with a unanimous one. A trial can help the residents decide what to do next even if people continue to prefer different layouts.
+
+**RESIDENT:** "If we know what each option gives us, we can make a choice without pretending everybody wanted the same thing."
+
+They say the notes should keep the reasons visible. Someone may prefer shade because they use the bench after a walk. Someone else may prefer the wider route because they pass through with bags or children. Those are not competing moral positions.
+
+I ask whether the residents should try to satisfy both.
+
+The resident says they should look for a workable balance, but not promise that every preference can be fully met. A small square has limits. The honest decision is the one that acknowledges them.
+
+The resident puts the notes away. The next discussion can begin with the trade-off rather than another round of guesses.
 ---
 
 ## C2-38 — The route at the busy hour
@@ -3049,6 +3061,18 @@ The resident says that is a trade-off to discuss. They do not want to pretend th
 - **A second observation before changing anything.** They agree that one busy moment is not enough to settle the layout.
 
 The resident does not ask Candy to test the route again. The square continues to be used by people who have their own reasons for being there.
+
+The resident asks whether I think a person should have to slow down to let someone pass. I say that happens in many places, but it should not happen because the layout leaves no room.
+
+**RESIDENT:** "Exactly. Courtesy is part of sharing a place. It shouldn't be used to excuse a design that makes every pass awkward."
+
+They say that the residents cannot remove every moment of negotiation. Someone may stop unexpectedly or turn around. But a good layout should leave enough space for people to respond without feeling that they have blocked the whole square.
+
+I ask whether the bench can remain near the shade and still leave room.
+
+The resident says that is the question the next small adjustment should answer. They do not want to move the bench just to make a drawing look better. They want to see whether the actual approach becomes easier.
+
+The observation ends without a vote. The residents have a clearer question to test, not a final verdict.
 ---
 
 ## C2-39 — What needs changing, and what does not
@@ -3141,6 +3165,18 @@ I ask whether the residents will be disappointed if the next version is only a s
 **RESIDENT:** "A small improvement that people understand is better than a big change nobody can explain."
 
 The decision is written as a next step, not a permanent rule. The residents can return to their own routines.
+
+The resident says that the next change should be described in a way that someone who missed the discussion can understand. If the bench moves, the notice should show the new position. If only the wording changes, the notice should say the layout itself has not changed.
+
+**RESIDENT:** "People shouldn't have to guess whether the picture is current."
+
+I ask whether the residents should keep old versions of the notice.
+
+The resident says they can keep a copy for their own reference, but the public board should show the current version. Leaving several old pages pinned up would make the trial harder to understand.
+
+If Isha is present, she agrees and says the old layout can remain in her working file without remaining on the noticeboard. If Devika is present, she says the update should not create a new responsibility for one resident to check the board every day.
+
+The decision is modest: one current page, one clear description of the temporary arrangement, and no promise that the same person will maintain it indefinitely.
 ---
 
 ## C2-40 — A place that stays open
@@ -3250,6 +3286,20 @@ The resident says that familiarity grows through repeated ordinary moments: reco
 - **Nothing dramatic has changed.** The resident agrees. "Most good changes aren't dramatic."
 
 The conversation ends without a group photograph or a declaration of belonging. C2-14 can carry the date transition using only the memories the player actually earned.
+
+The resident says that the most important change may be that the residents now have a way to disagree without having to make the disagreement personal.
+
+**RESIDENT:** "We can prefer different things and still use the same place."
+
+They say that is not a small achievement. Before the discussion, people were using the word "shared" as if it meant everyone wanted the same thing. Now they understand that sharing means making room for different routines, including routines they do not personally follow.
+
+I ask whether they think the residents will remember all these details.
+
+They say they will remember some. Other details will fade, and that is fine. The important thing is that the current arrangement remains understandable and can be revisited if it stops working.
+
+If Candy mentions a specific scene he experienced, the resident responds to that memory. If he did not attend, the resident gives a short, honest summary without claiming he was there.
+
+The square is not transformed into a symbol. It remains a useful place in a neighbourhood that is still learning how to share it.
 ---
 
 
