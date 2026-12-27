@@ -27,7 +27,7 @@ const daily = await import(toUrl(await transpile(dailySource)));
 
 test('Greenway Mall offers a matinee and arcade session without duplicating existing town shops', () => {
   assert.deepEqual(mall.MALL_EXPERIENCES.map(item => [item.id, item.price]), [
-    ['matinee', 150], ['arcade-session', 80]
+    ['matinee', 150], ['arcade-session', 80], ['photo-booth', 60], ['craft-workshop', 120], ['mini-bowling', 100]
   ]);
 });
 
@@ -39,9 +39,13 @@ test('paid mall experiences use the shared ledger and preserve transactions in s
   assert.equal(result.economy.transactions.length, 1);
   assert.equal(result.economy.transactions[0].amount, -150);
   assert.equal(result.economy.transactions[0].description, 'Matinee screening at Greenway Mall');
-  const restored = economy.normalizeEconomyState(JSON.parse(JSON.stringify(result.economy)));
-  assert.equal(restored.wallet, 350);
-  assert.deepEqual(restored.transactions, result.economy.transactions);
+  const photo = mall.purchaseMallExperience(result.economy, 'photo-booth');
+  assert.equal(photo.ok, true);
+  assert.equal(photo.economy.wallet, 290);
+  assert.equal(photo.economy.transactions.length, 2);
+  const restored = economy.normalizeEconomyState(JSON.parse(JSON.stringify(photo.economy)));
+  assert.equal(restored.wallet, 290);
+  assert.deepEqual(restored.transactions, photo.economy.transactions);
   assert.equal(original.wallet, 500);
 });
 
@@ -66,7 +70,7 @@ test('mall discovery starts at home and each paid or free activity consumes one 
   assert.equal(discovery.activity.locationId, 'home');
   const atMall = { ...discovery.state, locationId: 'mall' };
   const available = daily.activitiesAt('mall', 'AFTERNOON', ['visited-mall']);
-  assert.deepEqual(available.map(item => item.id), ['mall-matinee', 'mall-arcade-session', 'mall-atrium-browse']);
+  assert.deepEqual(available.map(item => item.id), ['mall-matinee', 'mall-arcade-session', 'mall-atrium-browse', 'mall-bookshop-browse', 'mall-rooftop-garden', 'mall-photo-booth', 'mall-craft-workshop', 'mall-mini-bowling']);
   const matinee = daily.performDailyActivity(atMall, 'mall-matinee', ['visited-mall']);
   assert.ok(matinee);
   assert.equal(matinee.state.periodIndex, 2);
@@ -84,6 +88,11 @@ test('mall map re-entry, hours, save compatibility and compact landscape layout 
   assert.match(main, /isPublicPlaceOpen\('mall', currentWorldPeriod\(state\.world\)\)/);
   assert.match(main, /state\.economy = purchase\.economy/);
   assert.match(main, /economy: normalizeEconomyState\(candidate\.economy\)/);
+  assert.match(main, /Paper Lantern Bookshop/);
+  assert.match(main, /Little Moments/);
+  assert.match(main, /Make &amp; Mend|Make & Mend/);
+  assert.match(main, /Pinwheel Lanes/);
+  assert.match(main, /Sky Garden/);
   assert.match(css, /@media\(max-height:520px\) and \(min-width:701px\)/);
   assert.match(css, /@media\(max-width:700px\)/);
 });
