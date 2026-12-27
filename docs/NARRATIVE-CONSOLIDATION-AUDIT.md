@@ -194,3 +194,22 @@ The first selective integration pass has begun in the master screenplay drafts:
 - **Chapter Seven:** C7-M01/C7-M03 duplicate C7-18's player-agency close; C7-M02 duplicates C7-15's invitation-that-can-be-declined scene. None is added as a separate scene.
 
 These edits change screenplay documentation only. They do not add runtime scene keys, flags, schedules, resolver behaviour or save data. The mainline expansion document retains the source wording as an editorial reference and records which parts must not be scheduled twice.
+
+
+## 10. Mandatory-route word-count check — 27 December 2026
+
+A first-pass count of the currently designated main-story scene sections gives the following **scene-body estimates**. These include stage directions and all authored choice branches inside a mandatory scene, so they are an upper estimate of the text a single player can actually see; they are not a clean dialogue-only route count.
+
+| Chapter | Current mandatory scene-body estimate | Notes |
+|---|---:|---|
+| One | 5,415 shortest declared path; 12,923 longest declared path | Structural graph audit; longest path is theoretical because positive-flag eligibility is not simulated |
+| Two | 1,631 | C2-01, C2-12 and C2-14; C2-02–C2-11 and C2-13 are optional arcs/callbacks |
+| Three | 1,998 | Six designated main-story scenes; remaining master-script scenes are optional |
+| Four | 2,090 | Six designated main-story scenes; remaining master-script scenes are optional |
+| Five | 1,480 | Six designated main-story scenes; remaining master-script scenes are optional |
+| Six | 1,160 | Five designated main-story scenes; remaining master-script scenes are optional |
+| Seven | 1,010 | Four designated main-story scenes; remaining master-script scenes are optional |
+
+Using the shortest declared Chapter One path, the current mandatory scene-body estimate across Chapters One–Seven is approximately **14,784 words**. Using Chapter One's longest declared path gives approximately **22,292 words**. At the user's 240-words-per-minute planning rate, those are approximately **62 minutes** and **93 minutes**, respectively. Because the counts include mutually exclusive choices and stage directions, actual player-facing route text will be lower.
+
+This is a major gap against the intended eight-hour normal-playthrough story. The aggregate 116,944-word first-draft benchmark is met, but the normal route is not. Most of the remaining draft volume sits in optional companion scenes, mutually exclusive dialogue and unintegrated candidate material. The next story phase must convert enough distinct, meaningful material into accessible mainline progression, not relabel every optional scene as mandatory. Do not use free-roam, exploration, errands or repeated filler to close the gap.
