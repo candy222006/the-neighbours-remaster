@@ -944,124 +944,42 @@ The person who stopped beneath the tree has already moved on. The square does no
 **Provisional window:** Tuesday 16 June, evening.  
 **Location:** Market street and the approach to the residential lane.  
 **Cast:** Candy; Deepa may appear only if her schedule supports it. Other shoppers remain unnamed background figures.  
-**Mainline role:** Consider the through-route from the perspective of someone carrying things, without inventing a resident's private circumstances.
+**Mainline role:** Consider how a route feels when someone's hands are occupied. Keep the observation grounded in one ordinary walk rather than turning it into a list of hypothetical users.
 
-The market street is easing towards evening. A few shop shutters are half lowered; others are still busy. Someone carries a paper bag in each hand. A person with a cloth shopping bag pauses near the edge of the road to let a scooter pass.
+I am carrying a paper bag on the walk back towards the residential lane. It is not especially heavy, but it changes how I move. I cannot shift it out of the way as quickly when someone approaches from the opposite direction.
 
-On the walk back towards the neighbourhood, I notice how often people adjust their route by a small amount. They step around a bag, leave room for someone coming the other way, or wait rather than squeeze through a narrow gap.
+Near the market corner, a person carrying two full bags waits for a scooter to pass before taking the wider side of the pavement. Another person steps back to let them through. Neither says anything. The movement is small, but it takes more room than it would if both were walking empty-handed.
 
-If Deepa is present, she has a small bag of groceries and walks at an ordinary pace. She does not turn the walk into a demonstration. She simply notices that the path is easier when people can see where they are going and do not have to carry things close to their bodies to avoid brushing against the bench.
+If Deepa is present, she is carrying groceries too. She notices me adjusting the bag and smiles.
 
-**DEEPA:** "People don't always arrive with empty hands."
+**DEEPA:** People don't always arrive with empty hands.
 
-She says it lightly, then points out that a clear route matters to someone carrying groceries just as much as it matters to a child on a small bicycle. A place can look spacious when nobody is carrying anything.
+She says a route can look wide enough when nobody is carrying anything. The difficulty appears when someone has to hold a bag close, keep a child's hand in theirs or stop without blocking the next person.
 
-If Deepa is absent, the same observation belongs to Candy. He sees a person adjust the bag to pass a narrow section and realises that a route can be technically open while still being uncomfortable to use.
+If Deepa is absent, Candy makes the observation himself. No private circumstances are assigned to the people passing along the market street.
 
 **CHOICE**
 
-- **Say the path should allow two people to pass without one having to turn sideways.**  
-  Deepa agrees that this is a useful thing to observe, though the residents should not assume every section can be widened. The important part is identifying where the pinch point occurs.
+- **Notice where someone has to turn sideways or change direction.**  
+  If Deepa is present, she says that is useful because it describes what happened without guessing why. If she is absent, Candy simply remembers the pinch point.
 
-- **Ask whether people should be encouraged to leave bags on the bench while they adjust them.**  
-  Deepa says that may work for a moment, but a bench should not become the only place where someone can safely pause. A clear edge or nearby open area can matter too.
+- **Notice whether someone can pause without blocking the route.**  
+  Deepa says a person may need a moment to adjust a bag or wait for someone. A shared path should leave some room for that, even if the space is limited.
 
-- **Say the layout should be tested with ordinary things people carry.**  
-  Deepa likes the practical framing. She says there is no need to stage a test with props; residents can simply notice what happens during normal use.
+- **Say the route should be tested during ordinary use, not staged with props.**  
+  Deepa agrees. Nobody needs to carry something just to demonstrate a problem. The residents can notice what happens while people go about their day.
 
-- **Say you had never thought about it.**  
-  Deepa replies that most people do not until they need both hands. "That's why it's useful to look at the place from more than one person's day."
+- **Admit you had never thought about it before carrying something yourself.**  
+  Deepa says that is often how people notice the space. When everything fits, nobody thinks about the route.
 
-The conversation does not turn into a request for Candy to carry groceries or measure the path. He continues home with the evening traffic moving around him. The route is not an abstract line. It is something people use while living the rest of their lives.
+At the entrance to the lane, I shift the bag to my other hand. The path is not blocked, but I understand why a person carrying two bags might choose the wider turn.
 
-If Deepa is present, she asks whether I ever notice how much people carry when they are walking home. I say I notice it more when the path is narrow.
+If Deepa is present, she does not ask me to report anything or measure the path. She says the residents can keep the observation in mind when they look at the layout. A route that works for someone walking empty-handed may still be awkward for someone carrying things.
 
-**DEEPA:** "That's usually when you notice. When everything fits, nobody thinks about the space."
+**DEEPA:** The useful part is noticing where it gets difficult. We don't have to invent a reason for every person who changes direction.
 
-She says that is why a shared route should be judged by ordinary use rather than by a staged demonstration. Someone may carry groceries, hold a child's hand, keep an umbrella from turning inside out, or stop to check a message. The residents do not need to create a test for every situation. They need to notice where the layout makes an ordinary action unnecessarily difficult.
+She continues towards home. I carry the bag the rest of the way. The route is shared by people whose days do not look alike, and the small adjustments they make are part of its ordinary use.
 
-If Deepa is absent, Candy sees the same point through the people passing along the market street. No private circumstances are assigned to them.
-
-I ask whether the residents should leave more room than they think they need.
-
-**DEEPA:** "If they can, yes. But space is limited. The honest thing is to say what the arrangement makes easier and what it makes harder."
-
-She is careful not to speak for every family. Some people may prefer the bench near the shade. Others may want the open patch. The residents can listen to those differences without treating any one person as the representative of everyone else.
-
-**CHOICE — What should the observation record?**
-
-- **Where someone has to turn sideways or change direction.**  
-  Deepa says that is concrete and can be described without guessing why the person moved.
-- **Whether someone can pause while carrying something.**  
-  She agrees, as long as nobody is asked to perform a test or carry an object for the residents.
-- **Whether people can pass without speaking to one another.**  
-  She says that is worth noticing. A shared place should not require strangers to negotiate every movement aloud.
-- **Whether the space still feels welcoming.**  
-  Deepa says that matters, but it is harder to describe. She suggests pairing the impression with one observable detail so it does not become a vague vote.
-
-She leaves the question open rather than making a list of instructions. The walk home continues at its own pace, and the people carrying bags remain people going about their day, not examples in a design exercise.
-
-
-Deepa says that a route can be technically open and still feel awkward. Someone carrying a bag may not want to turn sideways; someone holding a child's hand may not want to let go; someone in a hurry may choose a different path rather than ask another person to move.
-
-**DEEPA:** "You don't always see the person who decides not to use a place."
-
-I ask whether residents can know what people avoid.
-
-She says they cannot know every reason, and should not invent one. But if the same route is repeatedly bypassed, it may be worth asking whether the layout is confusing or uncomfortable.
-
-**CHOICE — How should the residents treat a route people avoid?**
-
-- **Notice the pattern without guessing why.** Deepa says that is the fairest starting point.
-- **Ask someone if they want to explain.** She says that can be kind if it is natural and easy to decline.
-- **Assume the route is unsuitable and change it immediately.** She says that may be premature; a pattern needs more than one observation.
-- **Leave it alone unless someone raises a concern.** She says that can be respectful, but residents should still pay attention to obvious access problems.
-
-The conversation does not ask Candy to interview anyone. It gives the residents a reason to keep the route under consideration without turning strangers into evidence.
-
-Deepa says that people carrying things often need a moment to stop, but they may not want to sit. A person may simply shift a bag, adjust an umbrella or wait for someone to catch up.
-
-**DEEPA:** "If the only place to pause is the bench, then the bench is doing too many jobs."
-
-She says the residents should not add another seat just because someone pauses. The first question is whether the layout leaves enough room for a brief stop without blocking movement.
-
-I ask whether that is something she can tell by watching the square.
-
-She says she can notice where people adjust their route, but she should not guess why. If someone chooses to explain, she can listen. Otherwise the residents can describe the physical space without assigning private reasons to the person using it.
-
-She returns to the market street with her bag. The scene leaves one clear observation: the route should support people who are moving and people who need a brief pause, without forcing one use to become the other.
-
-Deepa says she sometimes thinks about the people who use the square only because it is on the way somewhere else. They may never sit down or read the notice. They still depend on the route being clear.
-
-**DEEPA:** "A place can be part of someone's day without being the reason they came out."
-
-I ask whether the residents should prioritise people who pass through over people who stop.
-
-She says it is not a competition. A bench that makes the route awkward is a problem, but removing the bench entirely may make the square less useful to someone who needs a place to rest.
-
-The residents need to understand what the space can reasonably support. If the path is too narrow for every possible use, they should decide which arrangement gives people the fairest access.
-
-**CHOICE — What is the fairest compromise?**
-
-- **Keep a clear route and a smaller sitting area.** Deepa says that may work if the seat remains comfortable.
-- **Keep the seat where it is and make the approach clearer.** She says that could help, but the physical space still needs to be tested.
-- **Leave the open patch untouched.** She agrees that not filling the area may preserve more uses than adding another object.
-- **Try the options before choosing.** She says that is what the temporary trial is for.
-
-She does not volunteer to manage the space. She has offered a perspective, and the residents can decide how to use it.
-
-Deepa says that when people carry things, they often have less freedom to adjust their movement. They may not be able to turn quickly or move an item from one hand to the other.
-
-**DEEPA:** "A route that works for someone walking empty-handed may not work as comfortably for someone carrying groceries."
-
-She says the residents should not assume that a person who changes direction is being careless. The space may be asking them to make a difficult adjustment.
-
-I ask whether the residents should make the route wider even if the bench becomes less useful.
-
-She says that is the trade-off they need to observe. The residents can decide which use matters more, but they should not pretend there is no cost.
-
-She leaves the question open. The route is shared by people whose days do not look alike.
----
 
 ## C2-31 — The thing a sign cannot do
 
