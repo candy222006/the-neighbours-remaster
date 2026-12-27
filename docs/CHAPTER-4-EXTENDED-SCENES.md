@@ -1,5 +1,20 @@
 # Chapter Four — Extended Story Scenes
 
+## Integration status — 27 December 2026
+
+The following extended scenes have been folded into the Chapter Four master screenplay and are not separate scene triggers:
+
+- C4-X01 into C4-06 (the extra cup and kitchen arrangement during Lakshmi's arrival).
+- C4-X02 into C4-09 (Nandini's independent course schedule during her arrival).
+- C4-X05 into C4-13 and C4-19 (Deepa and Kavitha's different priorities, now handled in separate schedule-valid visits with a written exchange).
+- C4-X07 into C4-17 (the informal final family evening and separate departures).
+- C4-X08 into C4-18 (the quiet house after the visit).
+
+C4-X03 and C4-X04 remain optional with schedule-aligned windows. C4-X06 is not integrated: its Kiran/Ajja co-presence is not supported by their regular schedules and its repair-boundary material overlaps earlier chapters. Do not spawn it as an ambient encounter; it would need a deliberately authored visit to become usable.
+
+---
+
+
 **Status:** Additional first-draft screenplay material. Not locked canon and not implemented.
 **Campaign window:** 3 August–27 September 2026.
 **Perspective:** First-person Candy POV.
@@ -96,7 +111,7 @@ She leaves for her session. Her departure is not framed as rejection or a failed
 
 ## C4-X03 — A plan with two calendars
 
-**Window:** Middle chapter; optional.
+**Window:** Week Five, Tuesday morning; optional.
 **Location:** Ananya's home.
 **Cast:** Ananya, Candy.
 
@@ -136,7 +151,7 @@ The scene ends with Ananya returning to her work. Her family commitments remain 
 
 ## C4-X04 — A good offer at the wrong time
 
-**Window:** Middle chapter; optional.
+**Window:** Week Seven, Wednesday evening; optional.
 **Location:** Meera's home.
 **Cast:** Meera, Candy.
 
@@ -205,7 +220,7 @@ The scene makes their disagreement specific and productive. It does not create a
 
 ## C4-X06 — The repair that can wait
 
-**Window:** Late chapter; optional.
+**Status:** Not integrated; no shared ambient schedule window. Do not schedule without an explicit story-specific visit.
 **Location:** Grandparents' veranda.
 **Cast:** Kiran, Ajja, Candy.
 
