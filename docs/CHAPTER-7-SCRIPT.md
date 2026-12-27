@@ -429,7 +429,7 @@ Candy can ask whether Kiran finds it difficult to stop thinking about work, ask 
 He glances at his phone once, sees that nothing needs an immediate reply and puts it away. The work remains his responsibility, but it does not get the whole evening.
 
 ## C7-11 — Sandeep and the practical answer
-**Window:** Week Five or Six, optional; use Sandeep's established Nayak-home availability.  
+**Window:** Sunday morning, 7 March 2027; optional.  
 **Location:** Nayak home.  
 **Cast:** Sandeep; Candy.
 
