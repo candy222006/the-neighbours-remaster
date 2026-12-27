@@ -66,5 +66,9 @@ test('wardrobe preview remains first-person and does not add a player avatar', a
   assert.match(main, /id="wardrobe-outfits"/);
   assert.match(main, /function renderWardrobe\(/);
   assert.match(main, /function openWardrobe\(/);
+  assert.match(main, /function closeWardrobe\(/);
+  assert.match(main, /wardrobeReturnFocus/);
+  assert.match(main, /openModals\[openModals\.length - 1\]/);
+  assert.match(main, /performHomeAction\(action\.id, selected, button\)/);
   assert.doesNotMatch(main, /wardrobe-avatar|third-person-player/);
 });
