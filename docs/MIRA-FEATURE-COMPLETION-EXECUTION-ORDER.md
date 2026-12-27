@@ -372,3 +372,6 @@ A fresh compare against the current main commit (`c826c4c301bae658492c2b7e5fc887
 
 
 - Additional edge-case hardening in #266: `recordExpense` previously called `.trim()` directly on a typed string field, which could throw if malformed runtime data supplied a non-string item ID. It now checks the value's type before trimming and returns the existing atomic `invalid-inventory` failure. Added regression coverage for empty, whitespace-only, null, numeric and missing IDs. New current head `502b91391fa9b2e9c4cea850741ee043f67b7d8a`; prior queued Verify runs target superseded heads, so only a new run on this exact head can verify the final patch.
+
+
+- Final input-boundary check in #266: `recordExpense` now also rejects an explicitly null inventory-addition object instead of silently treating it as an ordinary expense. Regression coverage checks null object, null/missing/non-string/blank IDs. Current exact head `ac99fd8c97108a4f7089eca5888c34910f54b3ed`; Verify #52132711620 is queued. Runs #52132315499, #52132526637 and #52132629502 all target superseded heads and must not be counted as final verification.
