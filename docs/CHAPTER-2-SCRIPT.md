@@ -4186,3 +4186,14 @@ Chapter Two is not ready to call playable until:
 
 
 
+
+
+## Chapter Two attended-mainline branch audit — 28 December 2026
+
+The current screenplay has **39 designated mainline scene units**. A route-content parser now counts one branch at each of the seven major choices (C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60), one applicable callback path per state, and both C2-28 morning and afternoon segments. It removes author metadata, continuity/safe-resume notes, first-meeting recovery alternatives for the already-introduced path, and blocks explicitly labelled `FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT`. It also excludes the genuinely optional C2-04, C2-13 and C2-41 sections and does not double-count the nine legacy source sections already integrated into mainline scenes.
+
+The resulting **full-cast, all-mainline-attendance content sweep** is 38,576 shortest / 38,760 representative / 38,832 longest section words (approximately 2 h 41 min / 2 h 42 min / 2 h 42 min at 240 wpm). This assumes the player attends all 39 designated mainline scenes and that the full authored cast is available for C2-01/C2-12. It is not a mandatory or typical route, a verified playtime or proof that all characters will be present in a runtime scene. A player can miss scenes and still reach the chapter close; runtime presence gates can make an actual path shorter. The 5–6-hour Chapter Two content target remains unmet.
+
+The missed-scene and callback contracts are now explicit: C2-17 introduces Meera if earlier introductions were missed; C2-28 reuses that introduction and keeps its morning/afternoon visits independent; C2-47 has a final Meera first-meeting recovery and selects one C2-17 consent recap plus one C2-49/Isha callback; C2-58 introduces Rohan if needed and C2-26 reuses that introduction while displaying only the matching invitation callback; C2-48 introduces Tara if needed and C2-37 reuses it while selecting one C2-48 recap; C2-49 introduces Isha if needed and C2-60 reuses it, with its C2-22 callback only when Isha actually spoke with Candy. C2-21 uses one C2-44 callback. C2-14 now distinguishes not completing C2-12 from missing the entire shared-space thread.
+
+This remains a content-first script. The FLOWING DIALOGUE VARIATIONS are still writer-only alternatives awaiting the later dialogue-consolidation pass; they are never player menus. No runtime files were changed by this editorial pass.
