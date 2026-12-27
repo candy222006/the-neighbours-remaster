@@ -269,28 +269,50 @@ He folds the work plan again. A message arrives from a client. He checks it, sig
 
 ### C2-04 — A few cuttings, no committee
 
-**Setting:** Grandparents' veranda, evening.  
-**Present:** Saraswathi.  
-**Purpose:** Let Ajji's existing gardening interest touch the shared-space thread without making her its organiser.
+**Window:** Saturday 20 June, evening; main story anchor.  
+**Location:** Grandparents' home, veranda.  
+**Present:** Ajji; Ajja may be nearby but is not required.  
+**Purpose:** Give Ajji a personal gardening moment that touches the shared-space thread without making her its organiser.
 
-Ajji has put three small pots beside the veranda rail. A folded sheet of paper is tucked beneath one of them so it will not blow away.
+Ajji has put three small cuttings on the veranda table. One is in a glass of water. Another has been wrapped in a damp cloth. The third is already in a small pot with fresh soil. She is checking the leaves before she decides where each one should go.
 
-**Saraswathi:** "Deepa asked whether I would bring a few cuttings if they decide to put something near the square. I told her I can bring a few. I am not starting a register."
+**AJJI:** This one is doing well. The other one needs another day.
 
-She says it with the mild satisfaction of someone who has already prevented a task from becoming larger than it needs to be.
+She asks whether Candy wants a cutting. She says it is easy enough to grow, but he should take it only if he actually wants to look after it. She does not want to give him a plant that becomes another thing he feels he has to do.
 
-**Choices:**
+**CANDY:** Do you give them to people often?
 
-1. Ask which cutting she would be happiest to share.  
-   She chooses one she has grown herself and explains why it is hardy. Outcome: `c2-ajji-share`.
+**AJJI:** When I have enough. I don't cut a plant just because someone asks once.
 
-2. Ask whether the square should have plants at all.  
-   She says plants are lovely, but only if someone actually wants to care for them. Outcome: `c2-ajji-practical`.
+She explains that she likes seeing a plant settle into a new pot. She also likes knowing where it is. If someone takes a cutting, she may ask how it is doing later, but she does not expect to visit their room and inspect it.
 
-3. Tell her it is good that she has kept the exchange small.  
-   She smiles: "A small thing can still be a nice thing." Outcome: `c2-ajji-small`.
+The conversation turns to the square. Ajji has heard that people are discussing the shade and the bench. She says plants might make one corner pleasant, but they can also take up space and need water. A plant that looks good on the day it is placed may not survive the next week if nobody knows who is responsible for it.
 
-Ajji waters the pots. She does not ask Candy to carry them anywhere.
+**AJJI:** I can look after the plants here because I know where they are. I can move them when the light changes. The square is different.
+
+She says she would be happy to offer a small cutting if the residents chose a suitable place and someone genuinely wanted to care for it. She will not promise to water it every day, and she will not bring several pots just to make the square look finished.
+
+**CHOICE — What do you ask her?**
+
+- **Ask which cutting she would recommend.**  
+  She points to the one with the strongest roots. She explains how much light it needs and says it should be allowed to settle before being moved again. She offers it to Candy if he wants it.
+- **Ask whether she would give one to the square.**  
+  **AJJI:** Maybe one. If there is a place for it and someone has actually agreed to look after it. Not because an empty corner makes people uncomfortable.
+- **Ask whether the square needs more plants at all.**  
+  **AJJI:** It may need shade. That doesn't mean it needs a garden. The tree is already doing something useful.
+- **Say you don't know if you can look after a plant.**  
+  **AJJI:** Then don't take one. You can enjoy looking at mine without owning one.
+
+If Candy accepts a cutting, Ajji wraps the roots carefully and tells him where to place it for the first few days. She does not assign a daily watering schedule; she gives only the basic care information and says he can ask if he is unsure. If he declines, she puts the cutting back in its pot without disappointment.
+
+Ajja passes through and asks whether the plants are being given away again. Ajji says only one, and only if Candy wants it. Ajja says he once took a cutting and forgot to water it. Ajji replies that she remembers, which is why she has not offered him another.
+
+They laugh. The exchange is not a family lecture. It is a small household moment that lets Ajji share something she enjoys without turning it into a responsibility for anyone else.
+
+She returns the remaining cuttings to their usual place. The square's layout remains undecided. Ajji has not joined a committee, promised maintenance or made herself responsible for public planting.
+
+**Continuity and consequence:** If Candy accepts the cutting, it is a personal household detail, not a daily-care task or a public-square plant flag. Ajji's possible offer to the square requires a separate explicit resident decision. Do not treat her as the square's gardener or coordinator.
+
 
 ### C2-05 — The frame without the faces
 
@@ -1404,6 +1426,18 @@ Kabir considers that. He uses a ruler to check the narrowest point, then compare
   Kiran returns to his note. Kabir keeps testing the turn, changing one piece at a time. He moves the road, pushes the bus through, then shifts the tree back when he sees that the open patch is too small. Nobody treats his quiet concentration as a problem to solve.
 
 Kabir moves the tree by a small amount and redraws the bend. The bus passes through. The open patch is smaller than before, but it is still there.
+
+He then folds a small paper figure from a scrap. It is not very detailed: a body, a head and two narrow legs. He places it beside the road and pushes the bus along the bend again. The bus passes, but the figure has to move closer to the edge.
+
+**KABIR:** The bus can turn now. But the person has to stand here.
+
+Kiran asks whether the figure is meant to be waiting or walking. Kabir says it is walking to the building. Kiran asks him to show where the person would go if the bus were already on the road.
+
+Kabir moves the figure to the open patch, then tries the route again. He realises that the open patch is not just empty space. It is the place where the person can step aside without standing in the road.
+
+He changes the bend slightly. The bus still passes, and the figure can move beside it. The model is not a scale drawing of a real road, but Kabir has found a way to test two uses without letting one erase the other.
+
+
 
 **KABIR:** It works now. I might change it again later.
 
