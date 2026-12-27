@@ -1,9 +1,22 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
-**Status:** Production proposal; Chapter Two inclusion and 5–6-hour story-only target approved by the user on 27 December 2026; individual proposed scenes remain subject to canon/continuity review.  
-**Branch:** `story/longform-campaign-architecture`  
-**Purpose:** Establish a coherent, character-led campaign beyond Chapter One without turning the game into an endless checklist or inflating playtime with repeated dialogue.  
-**Canon authority:** `GAME-DESIGN.md`, `WORLD-BIBLE.md`, `CHARACTER-BIBLE.md`, the current Chapter One script and implemented source remain authoritative. This document proposes structure; it does not silently change established facts.
+## Campaign-wide writing directive — 27 December 2026 (first-draft benchmark met; normal route still expanding)
+
+The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. An earlier consistent working recount exceeded this benchmark at 118,261 story-body words. The latest mainline additions and consolidation edits have not yet been included in a fresh aggregate recount.
+
+The separate eight-hour normal-playthrough target remains unmet. The previous route estimates of 32,471 / 39,979 words are obsolete because Chapter Two and Chapters Three–Seven have since been expanded. A new route-level total must not be published until the scene inventory distinguishes mandatory scenes, mutually exclusive branches, optional scenes, recovery routes, and stage directions.
+
+Current screenplay inventory estimates are recorded in `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. They are document-body counts, not dialogue-only route counts or verified playtime. Do not close the gap by relabelling optional scenes, using repetitive padding, or counting free-roam and everyday activities.
+
+The current work is screenplay-only. Chapters Three–Seven have no runtime scene keys, schedules, flags or resolver integration. Continue writing and selective consolidation, then build the runtime route/knowledge specifications. Do not claim normal-route playtime until route content is measured and playtested.
+
+## Chapter Two mainline expansion status — 27 December 2026
+
+The user-approved Chapter Two target remains **5–6 hours of main authored story on a normal playthrough**, excluding free-roam, travel, everyday activities and optional encounters. At 240 words per minute, that is 72,000–86,400 player-facing words on the shortest coherent route.
+
+The current Chapter Two master screenplay contains **51 scene sections**. Mechanical counting identifies **39 screenplay-designated main-story units**, including the C2-14 close, with approximately **48,146 scene-body words** across dialogue, stage directions and choice branches. Three sections are genuinely optional/alternate (C2-04, C2-13 and C2-41); nine legacy source sections (C2-02, C2-03 and C2-05–C2-11) are marked as integrated into newer mainline scenes and are not independent route stops. The runtime still exposes those nine as optional encounters pending later reconciliation. This is an inventory count, not a mandatory-route count: C2-04 is explicitly optional, C2-28's morning segment is missable, and C2-41 is an optional alternative. The new C2-42–C2-61 scenes remain screenplay-only; their runtime keys, resolver priority and route reachability have not been integrated. The older 21,100-word estimate is obsolete. C2-57 is a one-time mainline family call with Lakshmi and Nandini; C2-58 adds Rohan's earlier invitation decision before C2-26; C2-59 shows Meera's independent freelance-scope decision, separate from the shared-space photo record; C2-60 gives Isha an independent coursework beat beyond the neighbourhood notice; C3-06 and C3-19 continue that same college design project, while C2-22 remains separate optional noticeboard work. Both are separate from optional discoveries and do not create attendance obligations. See `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md` for the current route and knowledge classification.
+
+The 43,894-word inventory includes mutually exclusive choices and stage directions, so the player-facing route is shorter. It does not meet the 72,000–86,400-word target. Continue deepening distinct central progression, then classify every scene against the actual route and recovery logic. Do not promote optional encounters merely to increase the count.
 
 ---
 
@@ -173,9 +186,30 @@ The existing five-stage optional call arcs across Weeks Two–Six remain the fou
 
 ### Chapter Two ending
 
-The chapter closes with a small shared moment at the residential corner or another already-established place. It should not be a grand festival or a declaration that Candy belongs to everyone. Several residents may be present for different reasons. Some leave early. One person has to answer a call. A child interrupts a conversation. Candy can stay, help for a few minutes, or head home.
+The shared-space thread reaches its authored payoff through the opening conversation, the reversible trial, the post-trial observations and the outcome-aware date-boundary close. It does not need a second full-cast gathering.
 
-The emotional payoff is recognition: the neighbourhood now has a few details that Candy understands because he has paid attention.
+The final in-world evening is C2-32 at the grandparents' veranda. Candy sees Ajja and Ajji disagree comfortably about an ordinary household detail, and the conversation turns to the difference between a short childhood visit and having enough time to share unplanned hours. The square can be quiet when Candy passes it; the neighbourhood does not need to stage a crowd to prove that the trial mattered.
+
+C2-14 then closes the chapter after Sunday 28 June through first-person reflection and the journal transition. It must use only what Candy actually saw or heard. If he missed the opening or trial, the close acknowledges that the neighbourhood carried on without him rather than inventing attendance or consensus.
+
+This ending keeps the campaign's emotional payoff modest and earned: Candy recognises more of the routines around him, while the residents continue making their own decisions. There is no grand festival, forced farewell, full-cast roll call or declaration that Candy belongs to everyone.
+
+## 5. Extended screenplay material — first-draft expansion
+
+The following companion screenplay files add substantial scene material to the corresponding chapter drafts. They are draft content to integrate during the later consolidated pass, not implemented runtime scenes:
+
+- `docs/CHAPTER-3-EXTENDED-SCENES.md` — ten additional scenes deepening Meera's photo-essay thread and the Ananya, Devika, Isha, Tara, Rohan and Ajja ensemble.
+- `docs/CHAPTER-4-EXTENDED-SCENES.md` — eight additional scenes expanding Lakshmi and Nandini's visit, household autonomy, and the independent work/life threads.
+- `docs/CHAPTER-5-EXTENDED-SCENES.md` — eight additional scenes deepening the shared-space aftermath while preserving Chapter Two outcome variants.
+- `docs/CHAPTER-6-EXTENDED-SCENES.md` — ten additional scenes about memory, varied calendars, rest and the grandparents' flexible tradition.
+- `docs/CHAPTER-7-EXTENDED-SCENES.md` — sixteen additional scenes giving the long campaign ending more accumulated character change and Candy-focused closure.
+
+These are not locked canon, not implemented, and their schedule windows remain provisional. They should be integrated with the master chapter scripts after the full first-draft writing target is reached.
+
+Additional second first-draft sequences:
+- `docs/CHAPTER-3-SECOND-PASS-STORY-DRAFT.md` — eleven additional scenes continuing Meera's photo-essay decision, consent and commercial negotiation, alongside Ananya, Devika, Deepa, Rohan and Tara.
+- `docs/CHAPTER-4-SECOND-PASS-STORY-DRAFT.md` — twelve additional scenes expanding Lakshmi and Nandini's visit, the grandparents' independent routines, and the ensemble's competing commitments.
+- `docs/CHAPTER-5-SECOND-PASS-STORY-DRAFT.md` — eight additional scenes on the shared-space arrangement, Kabir's model town, Kiran's maintenance judgement, and resident use without forced participation.
 
 ## 5. Chapters Three to Seven — campaign direction
 
@@ -399,3 +433,108 @@ This plan does not authorise:
 - Starting Android packaging before the final milestone.
 
 **Production principle:** Make the neighbourhood feel larger by making its existing people and places more interconnected—not by filling the map with empty content.
+
+
+## Player-choice cadence — 28 December 2026
+
+The authored campaign should offer only a few important dialogue choices in each chapter, generally two to four, with a longer multi-week chapter allowed five to seven when they serve distinct central arcs. Ordinary conversations are continuous scenes, not repeated menus. A choice remains interactive only when Candy's response carries a meaningful stance, boundary, commitment or consequence; greetings, small talk, routine questions and scene-to-scene acknowledgements should flow without requiring input. Optional attendance is handled through the player's normal freedom to spend time and visit places. The chapter-level choice maps in Chapters Three–Seven are authoritative for the consolidation pass. The remaining first-draft response variants must be rewritten into natural dialogue rather than surfaced as prompts. The purpose is to let players experience the full central story without feeling they must constantly stop and choose a line.
+
+
+## Full-campaign route diagnostic — 28 December 2026
+
+The earlier **135–167 minute** estimate for Chapters Three–Seven is retired as a duration statement. The current source inventory lists approximately 12,495 + 5,605 + 3,710 + 4,403 + 5,495 = **31,708 scene-body words** across their designated main-story anchors. At 240 words per minute this is approximately 132 minutes of document-body text, but it includes mutually exclusive branches and stage directions; it is not a shortest route or player-facing dialogue total.
+
+Chapter One's current structural shortest declared path is 5,415 words (264-beat graph; positive flag eligibility is not fully simulated). Chapter Two's previous explicit-choice pass estimated 22,593 words on the shortest branch, 27,115 average and 39,788 longest; it includes conditional recovery text/stage directions and is not a runtime route simulation. Chapter Two's designated main-story screenplay inventory is approximately 48,146 scene-body words across 39 units, still below its approved 72,000–86,400 player-facing-word target even before removing mutually exclusive branches.
+
+The mixed-basis sum of Chapter One shortest + Chapter Two preliminary shortest + all Chapter Three–Seven designated anchor body words is approximately 59,716 words (about 4 h 10 min at 240 wpm). This is **not a coherent route** and must not be advertised as playtime; it only demonstrates that the current authored material has not established the eight-hour normal-route target. See `docs/CAMPAIGN-ROUTE-INVENTORY.md` for the method, caveats and next expansion priorities.
+
+The classification is complete. The next step is a fresh parser-based Chapter Two shortest-route calculation including C2-61, then targeted expansion where the shortest coherent route is thin. Optional encounters and everyday activities remain excluded from the duration target.
+
+
+## Chapter Two mainline expansion — C2-61 — 28 December 2026
+
+Added C2-61, **“The town between showers,”** as a Wednesday-evening Meera-home scene after C2-17. It seeds Meera's self-directed monsoon photo essay with a distinct personal-project beat, separate from the shared-square documentation and her freelance work. C3-02 conditionally recalls the scene only when Candy experienced it; the missed-scene path remains self-contained. The addition contributes 1,272 authored scene-body words and is included in the fresh 48,146-word section count across 39 designated mainline units. The earlier 22,593-word shortest explicit-choice estimate has not been recalculated; do not add this scene mechanically to a route until its availability and miss/recovery logic are modelled.
+
+
+## Chapter Two count reconciliation — 28 December 2026
+
+The approximate 49,453-word figure in the earlier C2-61 update was an additive estimate and is superseded. A fresh section-boundary parser now counts **48,146 section words** across the 39 designated mainline screenplay sections, including dialogue, narration, choice branches, metadata and continuity notes. C2-61's 1,272 words are included. This remains an all-branch manuscript count, not a route or player-facing word count. The earlier 22,593 shortest explicit-choice estimate predates C2-61 and remains provisional until the new conditional scene and missed-scene route are modelled.
+
+
+## Provisional Chapter Two route estimate after C2-61 — 28 December 2026
+
+The previous explicit-choice pass was 22,593 shortest / 27,115 average / 39,788 longest. Adding C2-61's full 1,272 section words gives a provisional additive estimate of 23,865 / 28,387 / 41,060 (about 1 h 39 min / 1 h 58 min / 2 h 51 min at 240 wpm). This is not a fresh branch-parser run; the full section includes author-facing continuity text, and C2-61's conditional availability/missed-scene path still needs modelling. Do not use it as a verified route or playtime claim.
+
+
+## Chapter Two first-pass route parser — 28 December 2026
+
+The earlier additive estimate is superseded. The current parser recognises the seven declared player-facing choice moments, selects one option per choice, excludes non-prompt flowing-dialogue variation blocks, counts only C2-28's afternoon mainline segment and uses C2-14's completed-C2-12 close. It returns **24,405 shortest / 25,280 average / 27,799 longest** section words (about 1 h 42 min / 1 h 45 min / 1 h 56 min at 240 wpm). This remains provisional because unresolved conditional/recovery text and stage directions are still included; it is not a verified route or measured playtime.
+
+The seven major choices remain C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60. C2-48 now leaves Tara's rehearsal decision to Tara, C2-59 leaves Meera's scope decision to Meera, and C2-53 leaves Devika's work boundary to Devika. No extra player menus are introduced.
+
+
+## Chapter Two refined selected-branch route estimate — 28 December 2026
+
+The earlier 24,405 / 25,280 / 27,799 figures are superseded; that first parser mishandled numbered choice lists and some conditional blocks. The revised parser follows all 39 designated mainline units, excludes optional C2-04/C2-13/C2-41 and C2-28's optional morning segment, chooses one branch at each of the seven major choices, selects one response per non-menu flowing-dialogue variation, and resolves the documented callbacks from preceding mainline scenes. It counts the newly expanded C2-28 afternoon segment (566 added words).
+
+- Shortest selected-branch route text: **37,397 words** (~2 h 36 min at 240 wpm).
+- Representative selected-branch route text: **37,770 words** (~2 h 37 min).
+- Longest selected-branch route text: **38,140 words** (~2 h 39 min).
+
+This is a script-text estimate, not a runtime route simulation or timed playthrough. It assumes all three core residents are introduced/available at C2-01 and C2-12 and that the full 39-unit mainline is experienced. The screenplay does not yet separate every rendered line from action-style prose, so do not call it an exact player-visible word count. The 72,000-word minimum remains 34,603 words above the shortest estimate.
+
+
+## Latest Chapter Two route update — 28 December 2026
+
+Two unbranched mainline additions increased the refined route baseline by 697 words: C2-36 gained a 301-word noticeboard encounter that keeps Candy an ordinary passer-by, and C2-48 gained a 396-word rehearsal-process beat that deepens Tara's distinction between listening alone and playing with the group. Current selected-branch route-text estimates are **38,094 shortest / 38,467 representative / 38,837 longest** (about **2 h 39 min / 2 h 40 min / 2 h 42 min** at 240 wpm). The full screenplay-section inventory is **49,388 words** across 39 designated mainline units, including all branches and author-facing text.
+
+The 72,000-word Chapter Two minimum remains **33,906 words above the shortest estimate**. These are screenplay estimates, not runtime simulation or timed playthrough results. Continue meaningful mainline development; do not count optional content or add repetitive filler.
+
+
+## Latest Chapter Two route update — 28 December 2026 (C2-23)
+
+C2-23 gained a 136-word rainy-route exchange. An unnamed passer-by asks whether the shallow water is deep; Candy does not guess or assess safety and points only to the visibly drier alternative. The passer-by chooses the wider approach. No diagnosis, repair duty or persistent flag is created.
+
+Current selected-branch route-text estimates: **38,230 shortest / 38,603 representative / 38,973 longest** (about **2 h 39 min / 2 h 41 min / 2 h 42 min** at 240 wpm). Full-section inventory: **49,524 words** across 39 designated mainline units. The 72,000-word minimum remains **33,770 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Latest Chapter Two route update — 28 December 2026 (C2-29)
+
+C2-29 gained 192 words showing two unnamed passers-by using the tree-side shade for brief pauses without taking the bench. This adds a distinct everyday use of the square without a new named character, designated waiting area or persistent flag.
+
+Current selected-branch route-text estimates: **38,422 shortest / 38,795 representative / 39,165 longest** (about **2 h 40 min / 2 h 42 min / 2 h 43 min** at 240 wpm). Full-section inventory: **49,716 words** across 39 designated mainline units. The 72,000-word minimum remains **33,578 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Chapter Two corrected full-attendance content sweep — 28 December 2026
+
+The corrected screenplay parser counts **38,576 shortest / 38,760 representative / 38,832 longest words** across the 39 designated mainline scene units, about **2 h 41 min / 2 h 42 min / 2 h 42 min** at 240 wpm. This assumes all 39 scenes are attended, both C2-28 periods are visited, one branch is selected at each of seven major choices, one valid callback path is used for each state and the full authored cast is available for C2-01/C2-12. It excludes author and continuity notes, first-meeting recovery alternatives, writer-only flowing-dialogue variations, optional C2-04/C2-13/C2-41 and integrated legacy source sections.
+
+This is a full-attendance content sweep, not a mandatory or typical player route and not measured playtime. Missed scenes and runtime cast-presence rules can shorten it. The Chapter Two 5–6-hour target remains unmet by approximately 33,400–47,800 words. Expansion should deepen the distinct resident and family arcs already promised in this architecture; it must not pad the shared-square thread with repeated meetings or turn optional encounters into compulsory stops.
+
+
+## Latest Chapter Two route update — 28 December 2026 (C2-25 and C2-57)
+
+C2-25 gained 44 words by displaying Kavitha and Sandeep's exact self-contained availability note. C2-57 gained 575 words showing Nandini's own room-corner/course thinking and Amma's independent evening walk and friendship. These additions do not create new choices, promises, schedules or Candy responsibilities.
+
+Current selected-branch route-text estimates: **39,041 shortest / 39,414 representative / 39,784 longest** (about **2 h 46 min / 2 h 44 min / 2 h 46 min** at 240 wpm). Full-section inventory: **50,335 words** across 39 designated mainline units. The 72,000-word minimum remains **32,959 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Latest Chapter Two route update — 28 December 2026 (C2-60)
+
+C2-60 gained 222 words showing Isha's own visual-design tests at thumbnail and doorway scale. The implied second question asking Candy to select a version was removed; the scene retains one major choice and Isha's own design authority.
+
+Current selected-branch route-text estimates: **39,333 shortest / 39,657 representative / 40,012 longest** (about **2 h 44 min / 2 h 45 min / 2 h 47 min** at 240 wpm). Full-section inventory: **50,571 words** across 39 designated mainline units. The 72,000-word minimum remains **32,667 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Latest Chapter Two content sweep — 28 December 2026
+
+The current corrected full-attendance screenplay count is **40,045 shortest / 40,229 representative / 40,301 longest words** (approximately 2 h 47 min / 2 h 48 min / 2 h 48 min at 240 wpm). It assumes all 39 designated mainline scenes are visited, both C2-28 periods are attended, one branch is chosen at each of seven major choices, one applicable callback is selected and the full authored cast is available at C2-01/C2-12. It excludes writer-only variations, author/continuity notes, first-meeting recovery alternatives, optional C2-04/C2-13/C2-41 and integrated legacy material. It is not a mandatory or typical route. The 5–6-hour Chapter Two target remains unmet by approximately 31,955–46,099 words.
+
+Recent expansions deepen Ananya's home and client work, Meera's photo essay and freelance boundaries, Rohan's friendship, Tara's music, Isha's design work, the family call and the Nayak parents' independent routines. Future additions must preserve character agency and avoid padding the shared-square thread.
+
+
+## Chapter Two latest selected-path estimate — 28 December 2026
+
+The updated selected-path parser counts **40,710 shortest / 41,016 representative / 41,252 longest words** (approximately 2 h 50 min / 2 h 51 min / 2 h 52 min at 240 wpm). It includes all 39 designated mainline units, C2-28 afternoon only, one response from each of 28 non-menu flowing-dialogue variation blocks, one option at each of seven major choices and one attended callback per state. It excludes first-meeting recovery alternatives, author/continuity notes, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy material.
+
+This is a full scheduled-mainline selected path, not a mandatory or typical route and not measured playtime. It assumes all 39 scenes are attended and full cast availability at C2-01/C2-12. The 5–6-hour normal-playthrough target remains at least 31,290–45,148 words away, with additional content needed to protect against missed scenes.

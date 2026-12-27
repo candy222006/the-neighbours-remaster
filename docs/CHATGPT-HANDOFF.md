@@ -1,231 +1,355 @@
-## Current handoff override — 27 December 2026 (C2-14 knowledge-gated close wording)
+## Current handoff override — 28 December 2026 (campaign-wide sparse-choice consolidation)
 
-- **Audit finding:** runtime `src/story/chapter-two-close.ts` correctly requires both a meeting flag and supporting personal-arc/choice knowledge before adding Meera, Devika or Ananya reflections. The C2-14 script wording could be read as adding those reflections after a meeting alone.
-- **Change:** clarified the Chapter Two script so each closing reflection requires the corresponding supporting flag; the existing `tests/chapter-two-date-boundary-close.test.mjs` already guards the no-support and supported cases.
-- **Scope:** documentation-only correction to `docs/CHAPTER-2-SCRIPT.md`; no runtime dialogue/canon change.
-- **Verification:** exact-head CI pending on PR #219; the existing mainline date-boundary close test covers this knowledge boundary. No manual playthrough or Android-device test claimed.
+- **User direction:** only a few consequential story choices per chapter; ordinary conversations should not repeatedly interrupt the story with response menus, and missing an optional conversation must not hide mainline content.
+- **Choice cadence target:** Chapters One–Seven = **4 / 7 / 3 / 3 / 2 / 3 / 4** major story/dialogue moments. Chapter Two is the longer two-week chapter. Ordinary activity choices (where to go, whether to attend, what to do with free time) remain life-simulation agency and are not counted as major dialogue choices.
+- **Chapter One:** added the four-choice editorial map: gathering participation, resident-led task, group-support response, closing reflection. The Sunday family/solo/home route remains an activity decision. Flagged the oversized Sunday callback hub (up to seventeen optional callbacks) for later conversion into a small number of earned, naturally surfaced details rather than a large menu. The existing Chapter One runtime still contains many extra choice arrays; no runtime source was changed in this pass.
+- **Chapter Two:** seven major moments remain: C2-01, C2-12, C2-28, C2-43, C2-47, C2-58, C2-60. Secondary prompt-like dialogue in C2-22, C2-43, C2-44, C2-46, C2-47 and C2-49 was converted into continuous authored conversation. Remaining FLOWING DIALOGUE VARIATIONS labels are author-only alternatives, never player prompts. C2-26's game/talk/leave is optional activity flow, not another major story choice.
+- **Chapter Three:** exactly three player-facing choice moments (C3-09, C3-11, C3-12). All routine dialogue variants were rewritten as continuous scenes. C3-11 stores one framing memory and C3-17 uses only its matching conditional callback. Sixteen designated main-story sections total approximately **12,493 all-branch scene-body words**, including mutually exclusive branches and stage directions; this is not a route count or verified playtime.
+- **Chapter Four:** three major choices remain. Ordinary prompts in C4-01, C4-07, C4-15, C4-18 and C4-20, plus post-choice variants in C4-04 and C4-17, were converted into continuous dialogue.
+- **Chapter Five:** two major choices remain. Secondary prompts in C5-14, C5-17, C5-20 and C5-21 were converted; C5-13's choice of where to spend time is ordinary gathering/activity freedom.
+- **Chapter Six:** three major choices remain. Secondary prompts in C6-04, C6-05, C6-06, C6-07 and C6-11 were converted.
+- **Chapter Seven:** four major choices remain. Secondary prompts in C7-09, C7-10, C7-12 and C7-15 were converted. The C7-15 invitation is an optional encounter, not a relationship gate.
+- **Writer-only variants:** remaining FLOWING DIALOGUE VARIATIONS labels in Chapters Two and Four–Seven must be folded into authored conversation during integration; they must never render as player-choice menus.
+- **Updated story/design files:** docs/CHAPTER-1-SCRIPT.md, docs/CHAPTER-2-SCRIPT.md, docs/CHAPTER-3-SCRIPT.md, docs/CHAPTER-4-SCRIPT.md, docs/CHAPTER-5-SCRIPT.md, docs/CHAPTER-6-SCRIPT.md, docs/CHAPTER-7-SCRIPT.md, docs/GAME-DESIGN.md, docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md and this handoff. Latest content commit before this handoff update: ba2daeb6e35f65a25301545978b38dfffb357fcc.
+- **Repository state:** PR #224 remains the active open draft and is unmerged. Do not merge until the exact current head has a completed green verification run.
+- **Scope:** narrative/design documentation only. No gameplay systems, runtime choice resolver, save behaviour, assets, tests, Android build, APK, device test or playthrough changed/performed. Chapter One's runtime remains to be consolidated later; do not claim the campaign-wide target is already implemented in the game.
+- **Next:** resume meaningful mainline expansion and the consolidated stateful route audit. Do not review Mira's feature/system work until Candy explicitly asks after story completion.
 
-## Current handoff override — 27 December 2026 (Meera callback alternate-window continuity)
 
-- **Branch:** `story/meera-callback-cross-window-once`, based on main `7385c567ac6085898e28c0d3a58e002a53781f06`.
-- **Audit finding:** Meera's C2-13 callback is intentionally available at either Saturday-evening tea or Sunday-morning green path. Existing tests proved both windows are reachable and that the callback is one-shot at the selected window, but did not prove completion at one window suppresses the other.
-- **Change:** added an integrated-resolver regression that runs both visit orders, verifies Meera is actually around at both windows, and confirms `c2-13-meera-complete` prevents a second appearance.
-- **Scope:** test-only change to `tests/chapter-two-callbacks.test.mjs`; no runtime, dialogue or canon changes.
-- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
-- **Next:** run exact-head CI, then continue the Chapter Two route/knowledge/pacing audit.
+## Current handoff override — 28 December 2026 (Chapter One and campaign-wide choice cadence)
 
-## Current handoff override — 27 December 2026 (C2-13 one-shot resolver coverage merged)
+- **User-facing goal:** a handful of meaningful story choices per chapter, not a menu in every conversation and not a fear that one missed side conversation hides the central story.
+- **Campaign cadence target:** Chapter One 4; Chapter Two 7; Chapter Three 3; Chapter Four 3; Chapter Five 2; Chapter Six 3; Chapter Seven 4 major story-choice moments. Chapter Two's longer two-week structure justifies the higher count. These numbers exclude ordinary life-simulation activity choices such as going for a walk, choosing to stay home or deciding whether to attend an outing.
+- **Chapter One editorial map:** four major moments are (1) the Friday/Saturday decision about joining the neighbourhood gathering, with one fair Saturday reconsideration; (2) choosing one resident-led Saturday contribution; (3) choosing how to support the group as the work winds down; and (4) the Sunday closing reflection. The Sunday family/solo/home route remains an activity decision, not a major dialogue choice. The lane WhatsApp invitation remains a separate explicit opt-in; the grandparents' deeper memory conversations remain optional discoveries.
+- **Chapter One runtime status:** the current executable src/story/chapter-1.ts still contains many more choice arrays, including optional conversation topics and activity routing. This pass changes only the screenplay/design target; no Chapter One runtime data, choice resolver or tests were changed. A later narrative/runtime consolidation must turn routine dialogue menus into continuous conversation while preserving meaningful activity freedom and all route/recovery safeguards.
+- **Chapter Three current count:** 16 designated main-story scene sections, approximately 12,495 all-branch scene-body words including mutually exclusive branches and stage directions. This is not a shortest-path count or verified playtime.
+- **Updated files:** docs/CHAPTER-1-SCRIPT.md, docs/GAME-DESIGN.md, docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md and this handoff.
+- **Scope:** narrative design and screenplay documentation only. No runtime code, tests, features, save behaviour, assets, Android build, APK, device test or playthrough changed/performed.
+- **Next:** continue the same choice-density and dialogue-flow consolidation across the remaining chapters, then perform the full stateful route audit and mainline expansion. Do not review Mira's systems/features until Candy explicitly asks after story completion.
 
-- **PR:** #216 merged to main as `a41668c13d92e13af59e63d070c5a6237d533840`.
-- **Audit gap:** the six C2-13 callback completion flags were covered in callback-level tests, but the integrated character-event resolver did not explicitly prove they stay closed on revisits.
-- **Coverage added:** Meera, Tara, Rohan, Kabir, Deepa and Devika are each tested at their authored day/location/period after their own completion flag; the resolver must return no event.
-- **Scope:** test-only addition to `tests/chapter-two-callbacks.test.mjs` plus handoff documentation. No runtime or dialogue changes.
-- **Verification:** exact-head CI run #52085205543 passed on `bc90e3f6f3716392345daac3d76744cace794605`; merged. No manual playthrough or Android-device test claimed.
-- **Next:** continue Chapter Two narrative route, knowledge-boundary and pacing review. UI redesign is a separate Mira-owned workstream; Avi remains story-only.
 
-## Current handoff override — 27 December 2026 (story department split and family continuity audit)
+## Current handoff override — 28 December 2026 (Chapter Three sparse-choice and dialogue-flow pass)
 
-- **Main baseline for this story branch:** `a994b1934ddb00215f08665b550e4759fbc64263`.
-- **Department ownership:** Avi owns story/narrative development. Mira leads features and non-story development. Feature proposals with narrative consequences should be brought to Avi through GitHub for an independent story decision. Candy is not the messenger. This does not resume paused audio PR #153.
-- **Active story PR #187:** [Keep Candy's family present through Week One](https://github.com/candy222006/the-neighbours-remaster/pull/187), branch `story/week-one-family-continuity`.
-- **Finding:** the mainline already has a save-independent daily family check-in system: Amma and Nandini each send a distinct message every day through the first six weeks, with optional replies, family phone threads, notifications and direct calls. Do not duplicate those messages in scripted Chapter One scenes.
-- **Narrative change:** Monday's first-night closing narration acknowledges the incoming check-ins and makes clear Candy can reply later; the existing Friday individual calls and Sunday group video call remain optional.
-- **Files:** `src/story/chapter-1.ts`, `tests/story.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, and this handoff. No new phone feature or save-state behaviour is added.
-- **Verification:** exact-head CI run #52075640130 passed on `498efe383ce1257518f1f34d3d041ccf5bd9d2f2` (story/relationship validation, TypeScript check and production build). No manual playthrough or device test is claimed.
-- **Next story work:** continue the Chapter One and Chapter Two route/continuity audit. Chapter Two's 14 map beats are implemented, but its full branch-combination, knowledge-boundary and pacing review remains outstanding; the 5–6-hour target is not measured.
-- **Other active work:** premium boutique PR #186 remains a separate feature track under Mira's department. Grandparents' pets and ambient social systems are already merged on main. Audio PR #153 remains paused; camera/cinematic overhaul and Android packaging remain deferred.
+- **User direction:** Keep only a few consequential dialogue choices per chapter. Ordinary conversations should flow without repeatedly opening a choice menu; the player should not feel they must inspect every conversation to avoid missing the central story.
+- **Chapter Three choice map:** exactly three player-facing dialogue-choice moments remain: C3-09 (Meera's paid-use request), C3-11 (Candy's perspective on how Ananya frames the room-design trade-off), and C3-12 (Meera's consent boundary). All other first-draft response variants across the chapter have been converted into continuous dialogue or ordinary scene flow. A screenplay audit found exactly three CHOICE markers and no remaining FLOWING DIALOGUE VARIATIONS labels or 'Candy can ask' menu prompts.
+- **C3-11 / C3-17 continuity:** C3-11 now records one of three narrative memories: c3-ananya-route-first, c3-ananya-flexibility-first or c3-ananya-tradeoff-first. C3-17 uses only the matching explanatory callback; if C3-11 was missed, it uses a neutral recap. Candy influences the framing of the explanation, not the client's decision or Ananya's professional ownership.
+- **Chapter Three scenes:** C3-13 was consolidated into one continuous rehearsal progression: availability changes, one specific cue is identified and sent for testing; C3-20 carries the later full run. C3-17 was rewritten as a flowing handoff payoff. Ordinary dialogue variants in C3-01, C3-04–C3-06, C3-08, C3-10, C3-13, C3-15, C3-16, C3-19 and C3-20 no longer appear as menu-like screenplay blocks.
+- **Chapter cadence audit:** Chapter Two has seven major moments (two existing PLAYER CHOICES anchors C2-01/C2-12 plus five additional CHOICE markers C2-28/C2-43/C2-47/C2-58/C2-60); Chapter Three 3; Chapter Four 3; Chapter Five 2; Chapter Six 3; Chapter Seven 4. This is the screenplay target, not proof of runtime implementation outside the already implemented Chapter Two foundation.
+- **Route count correction:** Chapter Three now has 16 designated main-story anchors and approximately 12,542 all-branch scene-body words by mechanical section count. This includes mutually exclusive branches and stage directions, not a shortest-path count or verified playtime. Earlier campaign route totals in the matrix are retired pending a fresh consolidated path audit; the eight-hour normal-playthrough target remains unmet.
+- **Files changed in this pass:** docs/CHAPTER-3-SCRIPT.md; docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md; this handoff.
+- **Scope:** story screenplay and narrative documentation only. No runtime choice resolver, flags, schedule, save behaviour, feature, asset, tests, Android build, APK, device test or playthrough was changed/performed by this pass.
+- **Next:** continue the same sparse-choice audit through remaining screenplay material, then resume mainline expansion and the full consolidated route audit. Do not start reviewing Mira's feature/system work until Candy explicitly asks after story completion.
+
+
+## Current handoff override — 28 December 2026 (Chapter Two choice-map correction)
+
+- Corrected the Chapter Two choice count to **seven**, not five: existing implemented anchors C2-01 and C2-12, plus screenplay anchors C2-28, C2-43, C2-47, C2-58 and C2-60.
+- C2-01 and C2-12 remain the two core shared-space decisions already implemented in the current story foundation. The other five are the intended additional consequential moments for the screenplay consolidation pass.
+- Updated docs/CHAPTER-2-SCRIPT.md and docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md. No runtime code changed.
+- Chapter Two remains a longer two-week chapter; seven major choices are still sparse relative to its full scene count. Optional ordinary conversations are not intended to create additional menus after the later story pass.
+
+
+## Current handoff override — 28 December 2026 (grandparents' evening scene flows without a menu)
+
+- **C2-32 — The hour when nobody stops:** converted the seat-position exchange into a single natural sequence. Ajja and Ajji make a small temporary adjustment themselves; Candy is not asked to choose or mediate. The scene then continues into the existing longer-stay family conversation.
+- This preserves the household's comfortable disagreement and the rule that Candy is not assigned a chore or made responsible for resolving it.
+- **C2-26 — A game without a host** also remains a continuous, menu-free encounter after its rewrite. C2-58 retains the meaningful invitation decision and conditional callback.
+- **Updated:** docs/CHAPTER-2-SCRIPT.md. No runtime keys, flags, schedules, resolver logic or save behaviour changed.
+- **Next:** continue the chapter-by-chapter dialogue-flow conversion and meaningful mainline expansion. The 5–6-hour Chapter Two target and eight-hour campaign route remain unmet.
+
+
+## Current handoff override — 28 December 2026 (Rohan scene converted to continuous dialogue)
+
+- **C2-26 — A game without a host:** rewritten as one continuous, menu-free encounter. Candy and Rohan play a short round, talk about group hosting and responsibility, and leave the friendship open to another game or conversation without a scheduled commitment.
+- The four C2-58 invitation outcomes remain mutually exclusive and are used only as one conditional callback. If C2-58 was missed, C2-26 remains self-contained. No new flag, runtime key, system or schedule was added.
+- Updated docs/CHAPTER-2-SCRIPT.md and the Rohan continuity entry in docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md.
+- **Choice cadence remains:** Chapter Two 5; Chapter Three 3; Chapter Four 3; Chapter Five 2; Chapter Six 3; Chapter Seven 4. The remaining first-draft response variants are not player prompts and will be converted to flowing dialogue as consolidation proceeds.
+- **Next:** continue the mandatory route expansion and convert the highest-value ordinary scenes from branching response variants into natural dialogue. The Chapter Two 5–6-hour target and whole-campaign eight-hour normal-playthrough target remain unmet.
+- **Scope:** narrative screenplay/documentation only. No runtime implementation, automated tests, Android build, APK, device test or playthrough was performed in this turn.
+
+
+## Current handoff override — 28 December 2026 (Chapter Two dialogue-choice consolidation)
+
+- **Chapter Two choice map:** five intended player-facing moments remain: C2-28 (reversible shared-space next step), C2-43 (Devika's agreement boundary), C2-47 (Meera's consent decision), C2-58 (Rohan's invitation approach), and C2-60 (Isha's design perspective).
+- **All other provisional Chapter Two CHOICE blocks** are now labelled as flowing-dialogue variations, not player prompts. This applies to the first-draft screenplay and is a target for the later consolidated screenplay/runtime pass; it does not claim the current partial runtime already follows the new cadence.
+- **Updated files:** docs/CHAPTER-2-SCRIPT.md and docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md.
+- **Next:** continue the mainline route expansion and integration. The 5–6-hour Chapter Two target and eight-hour normal-playthrough campaign target remain unmet. Chapter One's current runtime/story interaction density still needs its own audit.
+- **Scope:** narrative documentation only; no runtime choice resolver or save behaviour changed.
+
+
+## Current handoff override — 28 December 2026 (chapter choice cadence and final-chapter consolidation)
+
+- **Branch:** story/chapter-three-first-draft; PR #224 remains the active narrative PR.
+- **Creative direction clarified by Candy:** only a few important dialogue choices per chapter. Ordinary conversations should flow without repeated response menus; the player should not fear missing central story because they chose one answer.
+- **Authoritative choice map:** Chapter Three 3 moments (C3-09, C3-11, C3-12); Chapter Four 3 (C4-04, C4-17, C4-19); Chapter Five 2 (C5-11, C5-14); Chapter Six 3 (C6-07, C6-11, C6-12); Chapter Seven 4 (C7-07, C7-12, C7-18, C7-19). Other draft choice blocks in those scripts are now labelled as flowing-dialogue variations, not player prompts. Chapter Three's two C3-11 draft prompts are consolidated to one intended decision.
+- **Chapter Seven correction:** C7-18 owns the final open-afternoon choice. C7-19 is now an evening-only campaign close with one reflective choice; it no longer repeats C7-18's afternoon menu.
+- **Design docs updated:** docs/GAME-DESIGN.md, docs/LONGFORM-NARRATIVE-CAMPAIGN.md, docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md, and docs/CHAPTER-3-SCRIPT.md through docs/CHAPTER-7-SCRIPT.md.
+- **Scope:** screenplay and design documentation only. No runtime scene keys, flags, resolver logic, save data, features or assets changed. This is not a claim that Chapters Three–Seven are playable.
+- **Next:** continue consolidating and meaningfully expanding the mandatory mainline route; Chapter Two's 5–6-hour target and the full campaign's eight-hour normal-playthrough target remain unmet. Later audit Chapters One and Two for the same low-friction choice philosophy.
+- **Verification:** check exact-head GitHub Actions after the documentation updates. No Android build, APK, device test or manual playthrough is claimed.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two continuation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged). Chapter Two screenplay/source updates in this continuation end at commit `4415e436d2483c3c367de4a78b990218e7f4cbe1`.
+- **Chapter Two master screenplay:** `docs/CHAPTER-2-SCRIPT.md` now contains **29 designated mainline scene units** totalling approximately **45,849 screenplay words** by mechanical section count. This includes mutually exclusive choice branches, stage directions and scene framing; it is not a player-facing shortest-route count or proof of playtime.
+- **New Chapter Two mainline material:** C2-42–C2-56 are integrated into the master and chronological map. C2-42 deepens Deepa's child-centred perspective; C2-43 clarifies Devika's walking-route wording; C2-44 establishes Kiran's evidence/professional-boundary distinction; C2-45 records Kavitha and Sandeep's actual availability without treating absence as consent; C2-46 advances Ananya's layout comparison; C2-47 gives Meera an editorial consent/caption decision and a conditional resident-to-resident exchange with Isha; C2-48 introduces Tara's rehearsal-feedback process; C2-49 introduces Isha's design approach; C2-50 gives Candy and Ajji a shared morning-market outing with the established vendors Ramesh and Leela; C2-51 advances Ananya's independent client-work process; C2-52 gives Candy a first unhurried visit to Corner Café with Nikhil; C2-53 shows Devika's independent work-boundary decisions; C2-54 introduces Kavya's bakery rhythm and small-batch choice; C2-55 lets Candy join Ajja's existing lake-walk routine; C2-56 reconnects Candy with Ravi Stores through the grandparents' long-standing relationship. C2-01/C2-12 and the Ajja/Ajji beats C2-32/C2-37 were also expanded.
+- **Continuity repair:** C2-37 now follows the earlier C2-48 recording decision instead of acting as though Tara's first choice never happened. C2-22 and C2-25 carry Devika's narrower route wording consistently. A schedule audit corrected five windows against `WEEKLY_SCHEDULE`: C2-50 is Tuesday 16 June afternoon (Ajji's market slot); C2-48 is Friday 19 June evening (Tara's home window); C2-55 is Friday 19 June afternoon (Ajja's lake walk); C2-42 is Monday 22 June morning (Deepa at Shetty home); and C2-46 is Tuesday 23 June morning (Ananya at home). Leela is busy at the market in the afternoon, so her greeting in C2-50 is brief while Ramesh carries the produce exchange. Meera and Isha's resident-to-resident design/photography exchange from C2-N02 is integrated conditionally into C2-47, without forcing Isha into Meera's morning schedule.
+- **Chapter Two duration remains unmet:** the approved target is 5–6 hours of player-facing main authored story (72,000–86,400 words at 240 wpm). The current 38,556 figure is all-branch screenplay text and must not be treated as route duration. Continue adding meaningful mainline progression and later perform a route-by-route count; do not pad with errands, free-roam or optional content.
+- **Scope:** narrative screenplay/documentation only. These new C2-42–C2-50 additions are not runtime-implemented by this work. No tests, build, browser playthrough or Android-device validation is claimed.
+- **Next:** continue selective Chapter Two story integration and meaningful mainline expansion, then audit route accessibility and chronology before dialogue polish. Do not line-polish dialogue yet.
 
 ---
 
-## Current handoff override — 27 December 2026 (wardrobe and Mitra Garments merged)
+## Current handoff override — 27 December 2026 (Chapter Seven consolidation)
 
-- **Main baseline:** `7e3274736a718bda108d596d59305c0aa8365825`.
-- **Wardrobe foundation:** PR #183 merged as `8be25cc826476ee719b52c18300f5ad47ec014dc`. `src/world/wardrobe.ts` holds save-backed ownership/equipped state and six complete outfit descriptions. Three are starter-owned; three are shop unlocks. The bedroom wardrobe hotspot remains first-person and descriptive, with no player avatar or unapproved outfit art. Changing clothes is free.
-- **Save migration:** schema and slot namespace are v11. v10, v9 and v8 slot keys copy forward in priority order without overwriting existing v11 slots. Legacy saves without wardrobe state receive safe defaults.
-- **Everyday clothing shop:** PR #184 merged as `7e3274736a718bda108d596d59305c0aa8365825`. Mitra Garments is a discoverable enterable neighbourhood business. It sells three complete sets for ₹299, ₹449 and ₹599. Purchases use the existing wallet and transaction ledger and add ownership to the wardrobe; they do not auto-equip, create consumable inventory items or consume another world period. First discovery costs one period; later map visits respect opening hours and existing public-place visit tracking.
-- **Ambient join regression:** PR #180 is merged to main as `ce79707d8a18c4e57da90daa83b2c1c68e102c88`; exact-head CI passed in #52071985157 and post-merge main CI passed in #52072233616. The change hardens one-shot completion flags and next-day availability; it does not add autonomous ambient dialogue.
-- **Verification:** wardrobe exact-head CI #52071942575 passed. Mitra Garments exact-head CI #52072807186 and #52072847824 passed story/relationship validation, TypeScript checks and production build. Post-merge main run #52073278943 was queued when this handoff was written. No manual playthrough or Android-device test is claimed.
-- **Next implementation:** premium boutique, reusing the same outfit ownership and wallet contract. Gym progression and hotel booking remain deferred; Mira's research recommendations are not automatic canon. Audio PR #153 remains paused; camera/cinematic overhaul and Android packaging remain deferred.
-- **Assets:** no new character art was generated or integrated. Existing character-art hold remains lifted for supplied assets, but the broader art/cinematic overhaul is still deferred.
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged). Latest narrative commit before this handoff update: `4cb6c490de33153664cda5ca7456924e418ada04`.
+- **Chapter Seven master screenplay:** `docs/CHAPTER-7-SCRIPT.md` now has 19 numbered scenes. Thirteen designated main-story anchors contain approximately **6,626 screenplay words** by mechanical count, including choice branches and stage directions. This is not a player-facing shortest-route count or playtime proof.
+- **Mainline work:** C7-01 is an ordinary-house opening; C7-02 Ananya's room/project continuation is conditional on the actual earlier outcome; C7-03 Meera's new photo folder continues her work without forcing publication; C7-05 Isha's new direction carries the completed/unfinished prior-project branch; C7-07 Rohan's availability and game-night hosting boundary are integrated; C7-08 Tara's music arrangement and larger-role decision remain hers; C7-09 Deepa's garden boundary and C7-10 Kiran's work-life boundary continue independently; C7-12 lets Candy choose between Ajja's walk, Ajji's garden or his own plan.
+- **Final-week integration:** C7-14 incorporates C7-M01's non-binding next-afternoon choice; optional C7-15 incorporates C7-M02 as Rohan's single Wednesday-evening café invitation; C7-16 is an optional familiar-place callback; C7-17 is a Saturday-afternoon square convergence with Ananya, Meera and Devika only (or Candy-only fallback); new C7-18 is the final-afternoon player choice; C7-19 is the separate evening close and incorporates C7-M03 plus the house-continuation/no-ultimatum material.
+- **Companion integrations:** C7-X01 into C7-01; X02 conditionally into C7-02; X03 into C7-03; X06 into C7-07; X07 into C7-08; X08 conditionally into C7-05; X09 into C7-17; X12/X13/X16 into C7-18/C7-19; X15 into C7-16. X04, X05, X10, X11 and X14 remain optional or unintegrated as documented in `docs/CHAPTER-7-EXTENDED-SCENES.md`.
+- **Schedule/chronology:** C7-01 Mon 1 Feb morning at grandparents; C7-02 Thu 4 Feb evening at Ananya's; C7-03 Mon 8 Feb evening at Meera's; C7-04 Thu 11 Feb evening optional at Devika's; C7-05 Sat 20 Feb morning at Shetty home; C7-06 Sat 20 Feb afternoon optional at Shetty home; C7-07 Tue 23 Feb evening at Nayak home; C7-08 Wed 24 Feb afternoon at Nayak home; C7-09 Thu 4 Mar morning at Shetty home; C7-10 Fri 12 Mar evening at Shetty home; C7-11 Sun 7 Mar morning optional at Nayak home (Sandeep's around window); C7-12 Wed 17 Mar morning at grandparents; C7-14 Mon 19 Apr morning at grandparents; C7-15 Wed 21 Apr evening at Corner Café (Rohan); C7-16 Thu 22 Apr optional familiar place; C7-17 Sat 24 Apr afternoon at square (Ananya/Meera/Devika); C7-18 Fri 30 Apr afternoon player-selected; C7-19 Fri 30 Apr evening at grandparents.
+- **Continuity:** No full-cast farewell, forced career/education/romance/move-out/permanent-stay decision, universal character-arc completion or permanent neighbourhood routine. C7-17 never forces Deepa, Kiran, Isha, Tara, Rohan, Sandeep or the grandparents into the square. C7-18 afternoon and C7-19 evening are separate scenes; no scene crosses a world-period advance.
+- **Scope:** Screenplay/documentation only. No runtime scene keys, flags, schedule code, save data, assets or gameplay features changed. No tests/build/playthrough/Android-device validation is claimed.
+- **Verification:** Recheck exact-head Actions after this handoff commit. PR #224 remains draft/unmerged; do not merge without exact-head CI green.
+- **Next:** Run a cross-chapter chronology, knowledge, schedule and route-accessibility audit across Chapters One–Seven. Recalculate the shortest complete main-story path, identify the remaining duration gap, and expand only genuine central progression. Dialogue polish remains deferred until the stories are stitched together.
 
-## Current handoff override — 27 December 2026 (ambient conversation join regression in review)
+---
 
-- **Latest merged main:** grandparents' pets v1 PR #178 merged as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. Post-merge push CI #52070780754 passed.
-- **Active PR #180:** [Test one-shot ambient conversation joining](https://github.com/candy222006/the-neighbours-remaster/pull/180), branch `test/ambient-social-join-once-v2`, based on current main `19b44fd49b90985286a85869b9bebe90a5db3088`. Exact-head workflow #52071023749 was queued when recorded; do not claim it passed yet.
-- **Scope:** `src/world/ambient-social.ts` exports a pure join-availability predicate; `src/world/personal-activities.ts` centralises idempotent selected/completion flag application; `src/main.ts` uses those helpers in daily-place and market UI and the existing generic activity completion flow; `tests/ambient-social.test.mjs` verifies a completed join hides for that day, flags are not duplicated, and a later day's join remains available.
-- **Boundaries:** no dialogue, relationship, journal, time-cost, save-schema or economy behavior change intended. No manual playthrough or device test claimed.
-- **Mira:** assigned a separate research/design-only brief for wardrobe/clothing management, affordable and premium clothing shops, gym and hotel on an isolated branch/PR. She must avoid runtime files, assets, audio, `docs/CHATGPT-HANDOFF.md` and `docs/DEVELOPMENT-ROADMAP.md`; label all new names/prices/ownership/fitness rules as proposals. Coordination remains through repository comments.
-- **Next:** inspect PR #180 exact-head CI, fix any failures, merge only when green and mergeable, then refresh post-merge main CI. Continue the next living-world slice after that. Audio PR #153 remains paused; cinematic/art overhaul and Android packaging remain deferred.
+## Current handoff override — 27 December 2026 (Chapter Six consolidation)
 
-## Current handoff override — 27 December 2026 (grandparents' pets v1 merged)
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged). Latest narrative commit before this handoff update: `46b99ea1efc745604d893784c1e90ae4a61853ab`.
+- **Chapter Six master screenplay:** `docs/CHAPTER-6-SCRIPT.md` now has 16 numbered scenes. Ten designated main-story anchors contain approximately **5,429 screenplay words** by mechanical count, including choice branches and stage directions. This is not a player-facing shortest-route count or playtime proof.
+- **Mainline work:** C6-05 uses an old photograph to introduce Ajji's memory of the preparation and workload behind the old outing; C6-06 preserves Ajja's different memory; C6-07 gives them a joint conversation and decision. C6-11 is the shared route decision; C6-12 is a conditional, weather-sensitive outing; C6-13 is a self-contained follow-up whether Candy attended or stayed home; C6-15 deepens Meera's personal photography thread; C6-16 is now a main-story close.
+- **Selective integrations:** C6-X01 is folded into C6-05; C6-X05 into C6-15. C6-M01 is consolidated into C6-11/C6-12; C6-M02 (“The route is not the memory”) into C6-13. C6-X07 is redundant with C6-05–C6-07; C6-X09 is covered by C6-11–C6-13; C6-X10 is covered by C6-16. Other extended scenes remain optional. The duplicate C6-M02 ID for Bhoora's separate pet-walk candidate is corrected to **C6-PET-01** and remains optional, not a new pet-care task.
+- **Schedule/chronology:** C6-02 is Thu 3 Dec (Ananya home evening); C6-04 Thu 10 Dec (Devika home evening); C6-05 Fri 18 Dec and C6-06 Sun 20 Dec at grandparents' home; C6-07 Tue 22 Dec at grandparents' home; C6-11 Mon 28 Dec evening; C6-12 Tue 29 Dec morning if weather permits; C6-13 Wed 30 Dec or the morning after a weather-postponed outing; C6-15 Fri 29 Jan at Meera's home; C6-16 Sun 31 Jan night. Optional C6-03 uses Meera's Wednesday-morning window; C6-14 uses Devika's Thursday-evening home window.
+- **Continuity rules:** The outing is not a recurring schedule or a test of Candy's attendance. Weather postponement is a valid outcome. No universal holiday observance is assumed. The grandparents' memories remain distinct; Meera's private-person photography choice remains hers. Existing Lakshmi/Nandini family-call stages are not reset or auto-completed.
+- **Scope:** Screenplay/documentation only. No runtime scene keys, flags, schedule code, save data, assets or gameplay features changed. No tests/build/playthrough/Android-device validation is claimed.
+- **Verification:** Recheck exact-head Actions after this handoff commit. PR #224 remains draft/unmerged; do not merge without exact-head CI green.
+- **Next:** Continue Chapter Seven consolidation, then build the cross-chapter chronology/knowledge/accessibility matrix and measure the shortest coherent campaign route. Dialogue polish remains deferred until all chapter stories are stitched together.
 
-- **Latest merged main:** PR #178, “Add the grandparents' dog and cat,” merged as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. Branch `world/grandparents-pets-v1` was 11 commits ahead of and not behind main at merge.
-- **Canon:** Bhoora (adult male Indian indie dog; sandy-brown, affectionate and steady, especially fond of Ajja) and Malli (adult female Indian domestic short-haired cat; charcoal tabby, independent and observant) live at Srinivasa and Saraswathi Rao's home. See `docs/PET-CANON.md`.
-- **Runtime:** `src/world/pets/{types,registry,behavior}.ts` defines authored four-period routines and a pure deterministic room-presence resolver. `src/main.ts` adds accessible pet name/activity markers and optional interactions to the grandparents' four-room explorer; `src/style.css` styles them.
-- **Boundaries:** Interactions are repeatable, optional and free; no care meters, chores, neglect penalties, pet relationship graph, continuous simulation, background timers, save-schema changes or effects on human relationships/story/economy/inventory/journal. No pet artwork was supplied or generated; name/activity markers are temporary presentation until Candy supplies or approves pet art.
-- **Tests/CI:** Exact-head GitHub Actions run #52069866132 passed on `96129a38b3fe384b1c727d1c2e95cdcf5cca3043`. Merge succeeded. A post-merge main workflow run had not appeared at handoff time. No manual playthrough or Android/desktop device test is claimed.
-- **Next:** continue living-world work with a bounded end-to-end regression test for one-shot ambient conversation joining, then expand NPC routine/topic continuity. Mira has an isolated research/design-only brief in the repository for wardrobe/clothing management, affordable and premium clothing shops, gym and hotel; no runtime/shared-file changes are authorised for that brief. Mira was asked for a read-only pet review before merge; Avi completed source review and merged after exact-head CI passed. Keep audio PR #153 paused; defer cinematic/art overhaul and Android packaging.
+---
 
-## Current handoff override — 27 December 2026 (grandparents pets v1 in review)
+## Current handoff override — 27 December 2026 (Chapter Five consolidation)
 
-- **Main baseline:** `15310dd9f8b1df1003b62ceb8141c4ebba77fa51`; post-merge CI for the NPC social-memory docs is green. PR #176 remains merged.
-- **Active branch:** `world/grandparents-pets-v1`, based on that main baseline. The user approved both a dog and a cat for the paternal grandparents' home and delegated their identities/design choices.
-- **Pet canon:** Bhoora, adult male Indian indie dog (sandy-brown, pale chest, darker muzzle, one softly folded ear; affectionate and steady, especially fond of Ajja); Malli, adult female Indian domestic short-haired cat (charcoal tabby, pale chin, white socks, amber eyes; independent, observant and quietly curious). Full canon: `docs/PET-CANON.md`, linked from `docs/CHARACTER-BIBLE.md`.
-- **Runtime:** new `src/world/pets/types.ts`, `registry.ts`, `behavior.ts`; `src/main.ts` renders deterministic pet markers and optional interactions in the grandparents' four-room explorer; `src/style.css` styles the markers. No pet art was supplied or generated.
-- **Behaviour:** authored four-period routines for Bhoora and Malli. They are resolved only when Candy opens a home room. Optional interactions are repeatable and do not advance time or alter relationships, story, economy, inventory, journal or saves. No care meters, chores, punishment, continuous simulation or background processing.
-- **Tests:** `tests/pets.test.mjs` covers canon, room/time routines, determinism, single-room presence, optional responses and integration boundaries.
-- **Research:** `docs/PET-SIMULATION-RESEARCH.md` now records the user's approved household choice and the implementation boundary.
-- **Verification:** PR has not yet been opened and exact-head CI has not run. No test/build/device success is claimed until CI reports it. No manual playthrough or Android/desktop device test claimed.
-- **Next:** inspect exact branch diff, open a draft PR, run CI, fix any failures, and request Mira's read-only review through GitHub. Keep pet art integration deferred until Candy supplies or approves assets. Keep audio PR #153 paused; camera/cinematic overhaul deferred.
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged). Latest narrative commit before this handoff update: `5c6c96feb472d412d940fa94b8fd51f04261a9a3`.
+- **Chapter Five master screenplay:** `docs/CHAPTER-5-SCRIPT.md` now has 21 numbered scene sections (C5-01–C5-21, with C5-18–20 retaining their original IDs). The 10 designated main-story anchors contain approximately **6,435 screenplay words** by mechanical count. This includes choice branches and stage directions; it is not a player-facing shortest-route count or playtime proof.
+- **Mainline work:** Expanded C5-01 into an outcome-aware review that preserves all four Chapter Two trial outcomes; C5-07 now carries Kabir's feedback/unfinished-model decision as a main-story beat; C5-11–C5-14 establish the event boundaries, preparation, variable attendance and responsibility disagreement; C5-16 now has one closing choice and returns props/responsibility to their owners; C5-17 retains a self-contained attended/missed aftermath; new C5-21 consolidates the post-event resident review and the decision to try one reversible change or add nothing; C5-20 is the 30 November main-story close.
+- **Companion integrations:** C5-X04 is folded into C5-05 (readable invitation without implied volunteer duty); C5-X05 into C5-06 (photographic consent and the option to participate without documenting); C5-M02 into C5-07 (Kabir's model remains child-led); C5-M01 and C5-M04 are consolidated into C5-21. C5-M03 is not promoted because its fixed-duty question duplicates C5-14. C5-X07 is source material for C5-13, not a second event trigger. C5-X01, X02, X03, X06 and X08 remain optional/unintegrated as recorded in `docs/CHAPTER-5-EXTENDED-SCENES.md`.
+- **Schedule reconciliation:** C5-01 uses Saturday afternoon 3 October with the square's Ananya/Meera/Devika window; C5-05 uses Isha's Tuesday-afternoon home window; C5-06 moved to Meera's Wednesday-evening home window; C5-07 uses Kabir's Saturday-afternoon Shetty-home window; C5-11 uses the Saturday-morning 24 October square window shared by Ananya/Meera/Devika; C5-12–16 are a story-specific event-presence override with variable attendance; C5-21 uses the Saturday-morning 14 November square window shared by Ananya/Meera/Devika; C5-20 closes Monday 30 November at the grandparents' home. Deepa and Kiran are not invented as co-present in C5-21; their earlier contributions are referenced only when established.
+- **Creative/continuity rules:** No permanent rota, caretaker, committee, repair promise, recurring event, blanket photo consent or automatic volunteer role. Candy is not made the event organiser. The Chapter Two trial outcome is preserved; the open afternoon is small and optional. Missed scenes do not create false knowledge or commitments.
+- **Scope:** Screenplay and narrative-documentation changes only. No runtime keys, flags, resolver behaviour, schedule code, save data, assets or gameplay features changed. No tests/build/playthrough/Android-device validation is claimed for this documentation-only pass.
+- **Verification:** Exact-head Actions was queued on `9baf80e140cfc53576a8c737dcc17b65509eb94d` before the final C5-20 and handoff commits; check the new exact head after this update. PR #224 was open, draft and mergeable at the last inspection. Do not merge without exact-head CI green.
+- **Next:** Continue the same consolidation through Chapters Six and Seven, then build the consolidated chronology/knowledge/accessibility matrix and measure the shortest coherent campaign route. Dialogue polish remains deferred until the stories are stitched together.
 
-## Current handoff override — 27 December 2026 (NPC social memory v1 merged)
+---
 
-- **Latest merged main:** `c58394b44a5fbb190ec272be5d416879de200bbc`; PR #176 merged.
-- **Runtime files:** `src/world/social-memory.ts` (new), `src/world/ambient-social.ts`, `src/main.ts`, `src/world/save-slots.ts` (new); tests `tests/social-memory.test.mjs` and `tests/save-slots.test.mjs` (new), plus save-version compatibility assertions updated in existing tests.
-- **Feature:** a separate, bounded participant-only NPC social-memory ledger. Free-roam daily-life rendering materialises eligible ambient group conversations for the current world window across market, grandparents' home, square and Corner Café, even when Candy is elsewhere. Stable event IDs make recording idempotent. Follow-up exchanges may refer to recent topics only when every current participant was part of the earlier conversation and its explicit audience. Callbacks expire after 14 in-game days; the ledger is capped at 120 records.
-- **Save:** version 10; v9 and v8 slot-key prefixes copy forward in priority order without overwriting an existing v10 slot. Old saves without `socialMemories` load an empty ledger. The NPC ledger remains separate from player `MemoryBook`, relationships, story flags, journal and economy.
-- **Boundaries:** no private fact propagation, no general gossip, no NPC numeric relationship graph, no continuous simulation, no pet runtime or invented pet canon.
-- **Verification:** exact-head PR CI #52068809003 passed story/relationship validation, TypeScript checking and production build. Post-merge main CI #52068969617 was still running at the time of this handoff. No manual playthrough or Android/desktop device test claimed.
-- **Review:** Mira's read-only review found no blocking issue. Her day-14/day-15, same-day ordering and runtime save-slot migration hardening suggestions were added and tested.
-- **Pet research:** Mira's documentation-only pet-simulation research brief merged in PR #165. It intentionally defines no pet identity, species, owner, household placement or pet artwork. Do not implement player-facing pets until those creative decisions are approved.
-- **Next:** continue the living-world roadmap with another bounded, schedule-grounded autonomous-life slice. Keep pet runtime separate until pet canon is approved. Audio PR #153 remains paused and unmerged; camera work and full cinematic/art overhaul remain deferred.
+## Current handoff override — 27 December 2026 (Chapter Two and Three consolidation)
 
-## Current handoff override — 27 December 2026 (ambient social Phase 2 merged)
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `c9aa933e2e94e63e696ccdf20bf5db24793f0b81`.
+- **Chapter Two mainline map:** **16 standalone schedule-aware scene units**: C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37. Their sections contain approximately **19,626 screenplay words** by mechanical count. This is all-branch screenplay text, not a player-facing shortest-route count.
+- **Chapter Two optional alternate:** C2-41 — The road Kabir wants to keep — is an optional Sunday-morning Shetty-home route with Deepa and Kabir, in place of C2-28's green-path morning segment. It is not an extra mandatory stop and is not included in the 19,626-word count. C2-28's afternoon segment remains independently available after either morning route or if the morning was missed.
+- **Chapter Two companion integration:** C2-V05's post-trial departure reflection is now a conditional closing beat inside existing C2-12, not a new encounter. C2-V01 feeds C2-29; C2-V02 into C2-22; C2-V03 into C2-21. C2-W01's rain observation is retained as Candy-only C2-23; C2-W02 and C2-W05 feed C2-28; C2-W04 feeds C2-22; C2-N04 feeds optional C2-41; C2-N05 feeds C2-32. Redundant or schedule-invalid pair scenes are explicitly not promoted.
+- **Chapter Three master screenplay:** approximately **17,628 total screenplay words**, with **13 designated main-story scene sections containing 11,000 words** by mechanical count. These include all branch text and stage directions, not a player-facing shortest-route count.
+- **Chapter Three mainline candidate integration:** C3-M01 into C3-14; C3-M02 into C3-11 and C3-17; C3-M03 into C3-13 and C3-20; C3-M04 into C3-18. They are replacements/expansions, not extra encounters.
+- **Chapter Three extended-scene integration:** C3-X01–X05 are folded into C3-02, C3-05, C3-03, C3-04 and C3-06; C3-X08 into C3-14; C3-X10 into C3-16. C3-V02 is integrated into C3-08. C3-V05 is integrated into optional C3-X06. C3-U01, C3-U02 and C3-U05 are integrated into C3-17; C3-U03 into C3-08; C3-U04 into C3-V03.
+- **Chapter Three schedule reconciliation:** checked against `WEEKLY_SCHEDULE` and the four world periods in `src/world/daily-loop.ts`. C3-05 begins at Meera's Wednesday-morning green-path window and then uses a story-specific market outing; C3-09 and C3-12 are Monday/Friday morning green-path recovery opportunities. C3-08 is Kiran-only at the Shetty home; C3-10 uses Meera's written question rather than inventing a Thursday-evening meeting. Tara/Rohan scenes use their Wednesday-evening café and Friday-evening home windows. C3-15 is a Saturday-afternoon square sharing with only scheduled residents. C3-16 uses Sunday evening family presence only if it does not pre-empt a higher-priority grandparent arc.
+- **Optional Chapter Three material:** C3-X06 (Friday evening Week Three, Nayak home), C3-X07 (Sunday afternoon Week Four, lake path with Ajja), C3-X09 (Tuesday evening Week Four, tea stall with Meera), C3-V01 (Tuesday morning Week Two, Ananya home), C3-V03 (Saturday morning Week Three, Deepa at Shetty home), C3-V04 (Thursday evening Week Four, Devika home), and C3-U06 (Sunday morning Week Four, Deepa at Shetty home). These do not gate main-story outcomes.
+- **Duration reality:** the approved Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing authored words at 240 wpm. Chapter Two's 19,626 words include branches and stage directions and remain far below that target. Chapter Three's 11,000 main-story section words are also an all-branch count. The aggregate first-draft benchmark was previously exceeded, but that does not prove the campaign's normal-route duration. Continue meaningful mainline expansion without padding or duplicating scenes.
+- **Creative decisions preserved:** Candy is not made the organiser, designer, lawyer, photographer, caretaker or mediator. Residents continue their own lives. Optional prior conversations have truthful fallbacks. Kabir's model remains child-led; Kiran offers questions, not ownership. Tara's rehearsal choices remain hers and her group's. Meera controls her photography and consent decisions. Ananya owns her professional recommendation and handoff.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** continue selective consolidation and meaningful mainline expansion across Chapters Four–Seven, then count the shortest complete campaign route and integrate the consolidated material into the master screenplay. Dialogue polish remains deferred until the chapter stories are stitched together.
 
-- **Latest merged main:** `e30ce41adca25a19cac0e2ee1bc559648722e340`. PR #174 adds deterministic NPC-to-NPC conversations for Ajja/Ajji at home, Meera/Devika/Ananya at the square after the shared-space trial and Chapter Two close, and Tara/Isha/Rohan at Corner Café on Wednesday evenings after Chapter Two close.
-- **Ambient interaction:** overhearing is free. Joining opens a one-shot time-costed personal event, records a journal entry, and does not change relationship statistics. The market exchange also has a join action. The resolver is deterministic and schedule-grounded; it does not add persistent NPC-NPC memories, a second relationship graph, continuous simulation or pet entities.
-- **Schedule integration:** Tara and Isha have post-close Wednesday-evening café routines alongside Rohan's existing café schedule. Rohan's Saturday-evening Nayak-home routine and the week-three C2-13 callback window remain unchanged.
-- **Existing one-to-one social interaction:** the daily “spend a few minutes” interaction already supports Candy chatting with Rohan and other available residents; do not duplicate it.
-- **Verification:** exact-head PR CI #52030339600 passed all 403 tests, story/relationship validation, TypeScript checking and production build. A separate post-merge main CI run was not returned when checked. No manual playthrough or Android device test claimed.
-- **Coordination:** Avi posted the active file ownership and review request through PR #153. Mira's pet-research document remains independent; PR #153 audio work remains paused.
-- **Next:** continue the broader living-world work with explicit NPC social memory as a separately designed slice. Pet simulation remains a separate follow-on; do not invent pet identity or artwork.
+---
 
-## Current handoff override — 27 December 2026 (all Chapter Two callbacks integrated)
+## Current handoff override — 27 December 2026 (Chapter Two companion consolidation)
 
-- **Latest merged main:** `3ebcab0adfc553948e5506c6f0186980f40e09b3`. PR #172 adds integrated-resolver reachability tests for all six C2-13 callbacks, including both Meera windows, and verifies they cannot reopen after the chapter close. Exact-head CI #52028226757 passed all 399 tests, story/relationship validation, TypeScript checking and production build.
-- **Shared-space route coverage:** PR #170 adds integrated-resolver tests for C2-01 and C2-12 at their authored Saturday-afternoon square windows, including resident presence. Exact-head CI #52027864910 passed all 397 tests.
-- **C2-13 closure:** PR #169 restricts callbacks to world week three, Saturday evening through Sunday evening, and blocks them once `chapter-two-complete` is set. Missed callbacks remain offscreen. Exact-head CI #52027606236 passed all 395 tests.
-- **C2-14:** merged in PR #167. It triggers after world day index 20 (Monday 29 June 2026), uses a non-NPC personal journal event, conditionally reflects the shared-space trial and named character notes, and does not advance time a second time. Exact-head CI #52027132219 passed all 395 tests.
-- **Chapter Two runtime:** all 14 scene-map beats (C2-01 through C2-14) are implemented on `main`. Integrated resolver reachability is now tested for the shared-space stages and all six C2-13 callbacks; individual scene tests cover C2-02 through C2-11; C2-14 has date-boundary and no-extra-time tests. The full branch-combination, pacing and knowledge-boundary audit remains in progress. Do not claim the approved 5–6-hour target is measured or the chapter fully verified by a manual playthrough.
-- **Ambient social Phase 1:** merged in PR #163. The stateless Ramesh/Leela morning market exchange uses their existing schedule and has no story, relationship, journal, economy, stock or save side effects. Later pair/group simulation should follow the research brief and be implemented in isolated slices.
-- **Mira collaboration:** Mira's living-world social simulation brief merged in PR #161. Her pet-simulation research brief remains open in PR #165 on `research/pet-simulation-design`; Avi requested a correction because the existing character/NPC art hold has been lifted, while no pet-specific artwork or identity has been supplied/approved. PR #165 also needs its base refreshed to current `main`. Do not invent pet identity, species, owner, home or art. PR #153 audio work remains paused and unmerged. Continue coordination through repository comments/docs.
-- **Next:** continue the Chapter Two branch-combination, pacing, knowledge-boundary and optional-scene recovery audit. Then choose the next living-world simulation slice.
-- **Deferred:** camera staging, full character-art integration/cinematic overhaul, pet runtime implementation and Android packaging. No interim playthrough; the first full player experience remains reserved for the completed Android build.
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `5f818b11c26e2553589d289402797916071b1ff0`.
+- **Chapter Two mainline map:** **16 standalone schedule-aware scene units**: C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37. Their sections contain approximately **19,626 screenplay words** by mechanical count. This is all-branch screenplay text, not a player-facing shortest-route count.
+- **Optional alternate:** C2-41 — The road Kabir wants to keep — is an optional Sunday-morning Shetty-home route with Deepa and Kabir, in place of C2-28's green-path morning segment. It is not an extra mandatory stop and is not included in the 19,626-word count. C2-28's afternoon segment remains independently available after either morning route or if the morning was missed.
+- **Companion material selectively integrated:** C2-V05's post-trial departure reflection is now a conditional closing beat inside existing C2-12, not a new encounter. C2-V01 feeds C2-29; C2-V02 into C2-22; C2-V03 into C2-21. C2-W01's rain observation is retained as Candy-only C2-23; C2-W02 and C2-W05 feed C2-28; C2-W04 feeds C2-22; C2-N04 feeds optional C2-41; C2-N05 feeds C2-32. Redundant or schedule-invalid pair scenes are explicitly not promoted.
+- **Deepened scenes:** C2-15 (Ajja and a limited observation); C2-16 (Basavaraj's route advice); C2-17 (Meera's photographic ethics and missed-introduction recovery); C2-19 (Ananya's two-view drawing and trade-offs); C2-20 (Kabir's model-town problem, with Kiran asking questions but not taking ownership); C2-21 (Kiran's professional boundary around an uninspected paving concern); C2-22 (Isha's notice design, with Devika's written wording boundary); C2-23 (Candy-only rain observation); C2-24 (after-school use of the square); C2-25 (Kavitha and Sandeep's written note); C2-26 (Rohan's low-pressure friendship scene); C2-28 (quiet and busy views); C2-29 (informal pauses under the tree); C2-32 (grandparents' household rhythm); C2-36 (Candy's pre-trial perspective); C2-37 (Tara's rehearsal decision after the first trial).
+- **Integrated cross-references:** C2-18 is folded into C2-22; C2-27 into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into the existing C2-14 close. These IDs must not create extra encounters or triggers.
+- **Schedule reconciliation:** checked against `WORLD_PERIODS` and `WEEKLY_SCHEDULE` in `src/world/daily-loop.ts`. C2-23 is Candy-only; do not add Ajja or Meera to Tuesday afternoon. C2-18 no longer creates a Tuesday-evening Devika encounter. C2-20 has Kabir and Kiran together Wednesday evening; C2-21 uses Kiran Friday evening; C2-22 uses Isha Thursday afternoon with Devika's note in writing; C2-26 uses Rohan Thursday evening; C2-37 uses Tara Saturday evening; C2-41 uses Deepa and Kabir Sunday morning at the Shetty home.
+- **C2-28 split:** Sunday morning green-path and afternoon square observations are independent segments. The optional C2-41 Shetty-home route replaces the morning green-path visit for players choosing that location. The afternoon can run after either route or if the morning was missed. Runtime must use separate triggers; never keep a scene open across a world-period advance.
+- **Duration reality:** the approved Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing authored words at 240 wpm. The current 16 scene sections remain far below that target; their 19,626 words include branching and stage direction. The aggregate first-draft benchmark was previously exceeded, but that does not prove the campaign's normal-route duration. Continue deepening distinct character and story progression without padding or repeating the same bench discussion.
+- **Creative decisions preserved:** Candy is not made the organiser, designer, lawyer, photographer, caretaker or mediator. Residents continue their own lives. Optional prior conversations have truthful fallbacks. Kabir's model remains child-led; Kiran offers questions, not ownership. Tara's rehearsal choice remains hers and her group's. Rohan's invitation remains low-pressure.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** continue deepening the remaining structural scenes and selectively integrate distinct companion material; then count the shortest complete route and integrate the consolidated material into the master screenplay. Dialogue polish remains deferred until the chapter stories are stitched together.
 
-## Current handoff override — 27 December 2026 (Chapter Two route audit)
+---
 
-- **Latest merged main:** `2ed9357deecab6588c1fcfc1b640757f986e5c80`. PR #170 added integrated-resolver reachability coverage for C2-01 and C2-12. Exact-head CI #52027864910 passed all 397 tests, story/relationship validation, TypeScript checking and production build.
-- **C2-13 closure hardening:** PR #169 merged the week-three-only callback window and `chapter-two-complete` guard. Missed C2-13 callbacks remain offscreen after the date-boundary close and cannot reappear in week four. Exact-head CI #52027606236 passed all 395 tests, story/relationship validation, TypeScript checking and production build.
-- **C2-14:** merged in PR #167. It triggers after world day index 20 (Monday 29 June 2026), uses a non-NPC personal journal event, conditionally reflects the shared-space trial and named character notes, and does not advance time a second time. Exact-head CI #52027132219 passed all 395 tests.
-- **Chapter Two runtime:** all 14 scene-map beats (C2-01 through C2-14) are implemented on `main`. The integrated resolver now has explicit reachability tests for both shared-space stages; the other scenes have their own schedule, priority, recovery and callback tests. The full route/pacing/knowledge audit is still in progress. Do not claim the approved 5–6-hour target is measured or the chapter fully verified by a manual playthrough.
-- **Ambient social Phase 1:** merged in PR #163. The stateless Ramesh/Leela morning market exchange uses their existing schedule and has no story, relationship, journal, economy, stock or save side effects. Later pair/group simulation should follow the research brief and be implemented in isolated slices.
-- **Mira collaboration:** Mira's living-world social simulation brief merged in PR #161. Her pet-simulation research brief remains open in PR #165 on `research/pet-simulation-design`; Avi requested a correction because the existing character/NPC art hold has been lifted, while no pet-specific artwork or identity has been supplied/approved. PR #165 also needs its base refreshed to current `main`. Do not invent pet identity, species, owner, home or art. PR #153 audio work remains paused and unmerged. Continue coordination through repository comments/docs.
-- **Next:** continue the Chapter Two route-by-route audit, focusing on schedule collisions, arc priority, knowledge boundaries and optional-scene recovery. Then choose the next living-world simulation slice.
-- **Deferred:** camera staging, full character-art integration/cinematic overhaul, pet runtime implementation and Android packaging. No interim playthrough; the first full player experience remains reserved for the completed Android build.
+## Current handoff override — 27 December 2026 (Chapter Two narrative deepening)
 
-## Current handoff override — 27 December 2026 (C2-13 window closure hardening)
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `4815becbd2d0372ee433798ddf9dac25e53337cd`.
+- **Chapter Two mainline map:** **16 standalone schedule-aware scene units**: C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37. Their sections contain approximately **19,626 screenplay words** by mechanical count. This is all-branch screenplay text, not a player-facing shortest-route count.
+- **Optional alternate:** C2-41 — The road Kabir wants to keep — is an optional Sunday-morning Shetty-home route with Deepa and Kabir, in place of C2-28's green-path morning segment. It is not an extra mandatory stop and is not included in the 19,626-word count. C2-28's afternoon segment remains independently available after either morning route or if the morning was missed.
+- **Newly deepened scenes:** C2-15 (Ajja and a limited observation); C2-16 (Basavaraj's route advice); C2-17 (Meera's photographic ethics and missed-introduction recovery); C2-19 (Ananya's two-view drawing and trade-offs); C2-20 (Kabir's model-town problem, with Kiran asking questions but not taking ownership); C2-21 (Kiran's professional boundary around an uninspected paving concern); C2-22 (Isha's notice design, with Devika's written wording boundary); C2-23 (Candy-only rain observation); C2-24 (after-school use of the square); C2-25 (Kavitha and Sandeep's written note); C2-26 (Rohan's low-pressure friendship scene); C2-28 (quiet and busy views); C2-29 (informal pauses under the tree); C2-32 (grandparents' household rhythm); C2-36 (Candy's pre-trial perspective); C2-37 (Tara's rehearsal decision after the first trial).
+- **Integrated cross-references:** C2-18 is folded into C2-22; C2-27 into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into the existing C2-14 close. These IDs must not create extra encounters or triggers.
+- **Schedule reconciliation:** checked against `WORLD_PERIODS` and `WEEKLY_SCHEDULE` in `src/world/daily-loop.ts`. C2-23 is Candy-only; do not add Ajja or Meera to Tuesday afternoon. C2-18 no longer creates a Tuesday-evening Devika encounter. C2-20 has Kabir and Kiran together Wednesday evening; C2-21 uses Kiran Friday evening; C2-22 uses Isha Thursday afternoon with Devika's note in writing; C2-26 uses Rohan Thursday evening; C2-37 uses Tara Saturday evening; C2-41 uses Deepa and Kabir Sunday morning at the Shetty home.
+- **C2-28 split:** Sunday morning green-path and afternoon square observations are independent segments. The optional C2-41 Shetty-home route replaces the morning green-path visit for players choosing that location. The afternoon can run after either route or if the morning was missed. Runtime must use separate triggers; never keep a scene open across a world-period advance.
+- **Duration reality:** the approved Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing authored words at 240 wpm. The current 16 scene sections remain far below that target; their 19,626 words include branching and stage direction. The aggregate first-draft benchmark was previously exceeded, but that does not prove the campaign's normal-route duration. Continue deepening distinct character and story progression without padding or repeating the same bench discussion.
+- **Creative decisions preserved:** Candy is not made the organiser, designer, lawyer, photographer, caretaker or mediator. Residents continue their own lives. Optional prior conversations have truthful fallbacks. Kabir's model remains child-led; Kiran offers questions, not ownership. Tara's rehearsal choice remains hers and her group's. Rohan's invitation remains low-pressure.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** continue deepening the remaining structural scenes and selectively integrate distinct companion material; then count the shortest complete route and integrate the consolidated material into the master screenplay. Dialogue polish remains deferred until the chapter stories are stitched together.
 
-- **Latest merged main at branch start:** `12b078656e3cac6e82ab57d3f0e745e9ea028ab4`. PR #167 merged the C2-14 date-boundary close. Exact-head CI #52027132219 passed all 395 tests, story/relationship validation, TypeScript checking and production build. No separate post-merge main CI run was observed.
-- **Current branch:** `fix/c2-13-callback-window-close`. A route audit found C2-13 only checked `week >= 3`, so its week-three callbacks could reappear on later Saturdays/Sundays after the chapter closed. The resolver now requires `week === 3` and returns null once `chapter-two-complete` is set. Regression tests cover week four and the completed-chapter flag.
-- **Verification:** exact-head CI pending. No manual playthrough or Android device test is claimed.
-- **Chapter Two:** all 14 scene-map beats are implemented on main. The route audit is now checking callback windows, priority collisions, missed-scene knowledge and date-boundary closure. Do not claim the full route/pacing audit is complete yet.
+---
 
-## Current handoff override — 27 December 2026 (all Chapter Two beats implemented)
+## Current handoff override — 27 December 2026 (Chapter Two narrative deepening)
 
-- **Latest merged main:** `eade0a4f5ff6eb1d02b73e48d473486fccfbc20e`. PR #167 merged C2-14, the June 28 date-boundary close. Exact-head CI #52027132219 passed all 395 tests, story/relationship validation, TypeScript checking and production build. No separate post-merge main CI run was observed; do not claim one passed.
-- **Chapter Two runtime coverage:** C2-01 through C2-14 now all have runtime implementations on `main`. PR #166 merged C2-13 callbacks; exact-head CI #52026736281 passed all 391 tests. PR #167 merged C2-14; exact-head CI #52027132219 passed all 395 tests. PR #162 merged C2-11; exact-head CI #52025127214 passed 379 tests and post-merge main CI #52025297974 passed.
-- **C2-13:** one-shot optional callbacks for Meera, Tara, Rohan, Kabir, Deepa and Devika, Saturday evening through Sunday evening in world week three only, only when met and scheduled around; unfinished arcs retain priority; callbacks do not award relationship progression or claim Candy witnessed missed events. The resolver now also blocks them after `chapter-two-complete`, so they cannot reopen in week four.
-- **C2-14:** triggers after world day index 20 (Monday 29 June 2026) as a non-NPC personal journal event. It reflects the shared-space trial only if its completion flag exists, includes Meera/Devika/Ananya callbacks only with supporting flags, and does not advance time a second time.
-- **Important qualification:** all scene-map beats are implemented, but this does not certify complete route coverage, pacing or measured 5–6-hour playtime. Next work is a route-by-route continuity/knowledge/priority/recovery audit. No manual playthrough or Android device test is claimed; the first full player experience remains reserved for the completed Android build.
-- **Ambient social Phase 1:** merged in PR #163. The stateless Ramesh/Leela morning market exchange uses their existing schedule and has no story, relationship, journal, economy, stock or save side effects. Further pairs/groups should build on this after route audit.
-- **Mira collaboration:** Mira's living-world social simulation brief merged in PR #161. Her pet-simulation research brief remains open in PR #165 on `research/pet-simulation-design`; Avi requested a wording correction because the existing character/NPC art hold has been lifted, while no pet-specific artwork or identity has been supplied/approved. Do not invent pet identity, species, owner, home or art. PR #153 audio work remains paused and unmerged. Continue coordination through repository comments/docs.
-- **Next:** route-by-route Chapter Two continuity and pacing audit, then select the next living-world simulation slice. Pet runtime remains deferred until the research brief is corrected and a pet identity/home is approved.
-- **Deferred:** camera staging, full character-art integration/cinematic overhaul, pet runtime implementation and Android packaging. No interim playthrough.
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `44f3ed4f8f0741435bb2fd336f2777b6069b06fc`.
+- **Chapter Two mainline map:** now **16 standalone schedule-aware scene units**: C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37. Their sections contain approximately **19,626 screenplay words** by mechanical count. This is all-branch screenplay text, not a player-facing shortest-route count.
+- **Newly deepened scenes:** C2-15 (Ajja and a limited observation); C2-16 (Basavaraj's route advice); C2-17 (Meera's photographic ethics and missed-introduction recovery); C2-19 (Ananya's two-view drawing and trade-offs); C2-20 (Kabir's model-town problem, with Kiran asking questions but not taking ownership); C2-21 (Kiran's professional boundary around an uninspected paving concern); C2-22 (Isha's notice design, with Devika's written wording boundary); C2-23 (Candy-only rain observation); C2-24 (after-school use of the square); C2-25 (Kavitha and Sandeep's written note); C2-26 (Rohan's low-pressure friendship scene); C2-28 (quiet and busy views); C2-29 (informal pauses under the tree); C2-36 (Candy's pre-trial perspective); C2-37 (Tara's rehearsal decision after the first trial).
+- **Integrated cross-references:** C2-18 is folded into C2-22; C2-27 into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into the existing C2-14 close. These IDs must not create extra encounters or triggers.
+- **Schedule reconciliation:** checked against `WORLD_PERIODS` and `WEEKLY_SCHEDULE` in `src/world/daily-loop.ts`. C2-23 is Candy-only; do not add Ajja or Meera to Tuesday afternoon. C2-18 no longer creates a Tuesday-evening Devika encounter. C2-20 has Kabir and Kiran together Wednesday evening; C2-21 uses Kiran Friday evening; C2-22 uses Isha Thursday afternoon with Devika's note in writing; C2-26 uses Rohan Thursday evening; C2-37 uses Tara Saturday evening.
+- **C2-28 split:** now explicitly has two independent scene segments: Sunday morning green-path comparison and Sunday afternoon square comparison. The afternoon can run if the morning was missed and supplies a neutral recap. Runtime must implement separate triggers; never keep a scene open across a world-period advance.
+- **Duration reality:** the approved Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing authored words at 240 wpm. The current 16 scene sections remain far below that target; their 19,626 words include branching and stage direction. The aggregate first-draft benchmark was previously exceeded, but that does not prove the campaign's normal-route duration. Continue deepening distinct character and story progression without padding or repeating the same bench discussion.
+- **Creative decisions preserved:** Candy is not made the organiser, designer, lawyer, photographer, caretaker or mediator. Residents continue their own lives. Optional prior conversations have truthful fallbacks. Kabir's model remains child-led; Kiran offers questions, not ownership. Tara's rehearsal choice remains hers and her group's. Rohan's invitation remains low-pressure.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** deepen the remaining structural scenes and continue continuity/schedule review; then count the shortest complete route and integrate the consolidated material into the master screenplay. Dialogue polish remains deferred until the chapter stories are stitched together.
 
-## Current handoff override — 27 December 2026 (C2-14 date-boundary close implemented)
+---
 
-- **Latest merged main at branch start:** `522ed998f816bd5f7c0a590aa0b464628ca1b4b9`. PR #166 merged C2-13. Exact-head CI #52026736281 passed all 391 tests, story/relationship validation, TypeScript checking and production build. No separate post-merge main CI run was observed; do not claim one passed.
-- **Current branch:** `story/chapter-two-date-boundary-close`, based on the merged C2-13 head. New pure event resolver: `src/story/chapter-two-close.ts`; integration: `src/main.ts`; tests: `tests/chapter-two-date-boundary-close.test.mjs`.
-- **C2-14 contract:** trigger when `state.world.dayIndex > 20` (Monday 29 June 2026), provided `chapter-two-complete` is absent. The transition is a non-NPC personal journal event; it uses `openPersonalActivity(event, false)` so it does not consume a second world period. Shared-space reflection is conditional on `c2-shared-space-2-complete` / `c2-shared-space-1-complete`; named Meera/Devika/Ananya notes require both meeting and supporting arc flags. It makes no claims about missed events and does not require an NPC schedule slot.
-- **C2-14 verification:** exact-head CI pending. No manual playthrough or Android device test is claimed.
-- **Chapter Two status:** C2-01 through C2-13 have runtime implementations, with C2-13 merged in PR #166. C2-14 is implemented on this branch pending verification/merge. The approved 5–6-hour story duration remains a target, not measured playtime.
-- **Ambient social Phase 1:** merged in PR #163. The stateless Ramesh/Leela morning market exchange uses their existing schedule and has no story, relationship, journal, economy, stock or save side effects.
-- **Mira collaboration:** Mira's living-world social simulation brief merged in PR #161. Her pet-simulation research brief is open in PR #165 on `research/pet-simulation-design`; Avi requested one wording correction because the existing character-art upload hold has been lifted, while no pet-specific artwork or identity has been supplied/approved. Do not invent pet identity, species, owner, home or art. PR #153 audio work remains paused and unmerged. Continue coordination through repository comments/docs.
-- **Next:** verify and merge C2-14, then continue the full Chapter Two route/pacing audit. Pet runtime remains deferred until the pet brief is corrected and a pet identity/home is approved.
-- **Deferred:** camera staging, full character-art integration/cinematic overhaul, pet runtime implementation and Android packaging. No interim playthrough; first full player experience remains reserved for the completed Android build.
+## Current handoff override — 27 December 2026 (Chapter Two schedule-aware consolidation)
 
-## Current handoff override — 27 December 2026 (C2-13 callbacks implemented)
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `f735976bba292b214aa3edd9990e94bd29e01a6a`.
+- **Structural work:** Chapter Two's provisional material is now consolidated into **17 standalone schedule-aware scene units**: C2-15–C2-26, C2-28, C2-29, C2-32, C2-36 and C2-37. Their sections contain approximately **10,039 words** by mechanical count. This is all-branch screenplay text, not player-facing route length.
+- **Integrated cross-references:** C2-27 is folded into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into the existing C2-14 close. These IDs must not create extra schedule triggers or encounters.
+- **Schedule reconciliation:** checked against `WORLD_PERIODS = MORNING / AFTERNOON / EVENING / NIGHT` and `WEEKLY_SCHEDULE` in `src/world/daily-loop.ts`. The map now places Ajja, Basavaraj, Meera, Devika, Ananya, Kabir, Kiran, Isha, Rohan and Tara in windows consistent with their current routines. Where no named resident is available, the scene uses Candy's observation or a written note instead of inventing attendance.
+- **Multi-period caution:** C2-28 links a Sunday morning observation on the green path with an afternoon observation at the square. It needs a safe split trigger/resume rule before runtime implementation; do not implement it as a single scene that assumes the player can remain in two periods.
+- **Duration reality:** the approved Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing words at 240 wpm. The current 17 scene units are short structural passes and are far below the target. Earlier larger counts were inflated by repeated explanatory passages, which have been removed. The remaining gap must be filled with distinct character development and meaningful interactions, not restored padding.
+- **Creative decisions preserved:** Candy is not made the organiser, designer, lawyer, photographer, caretaker or mediator. Residents continue their own lives. Optional prior conversations and relationship thresholds do not gate mainline information. Kabir's model remains child-led; Kiran offers questions, not ownership. Tara's rehearsal choice remains hers and her group's.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** deepen the 17 schedule-aware scene units with meaningful interactions and consequences; then perform a shortest-route word count and continuity audit before integrating them into the master screenplay. Dialogue polish remains deferred until the chapter stories are stitched together.
 
-- **Latest merged main at branch start:** `487b791e7dcb52cf07fe5d1b7086e2c3d011f209`. It includes PR #162 (C2-11 Devika exception), PR #163 (ambient social Phase 1 market conversation) and PR #164 (handoff refresh). PR #162 post-merge main CI #52025297974 passed; PR #163 exact-head CI #52024894550 passed 379 tests, TypeScript and production build.
-- **Current branch:** `story/chapter-two-independent-callbacks`. C2-13 is implemented in `src/story/arcs/chapter-two-callbacks.ts` and registered after all existing personal, chapter and household arcs in `src/story/arcs/index.ts`. Tests: `tests/chapter-two-callbacks.test.mjs`. Script timing and availability notes are updated in `docs/CHAPTER-2-SCRIPT.md`.
-- **C2-13 verification:** exact-head CI #52026381018 passed all 391 tests, story/relationship validation, TypeScript checking and production build. Documentation-only status updates have since been added to the branch; the new exact head must be verified before merge. No manual playthrough or Android device test is claimed.
-- **C2-13 contract:** optional one-shot callbacks for Meera, Tara, Rohan, Kabir, Deepa and Devika, from Saturday evening after the shared-space trial window through Sunday evening. Each requires Candy to have met the character and the person to be scheduled `around` at the current location. Existing arcs and household scenes retain priority. Callbacks remain available if Candy missed the shared-space trial, use only recorded flags for conditional details, and add no relationship progression. Ananya/Kiran/Isha are not forced into unavailable windows; their progress remains in existing arcs, C2-10 and C2-12 as applicable.
-- **Chapter Two status:** C2-01 through C2-13 have runtime implementations, with C2-13 pending merge. C2-14, the quiet date-boundary close after Sunday 28 June 2026, remains script-only. It must be triggered by world date, use first-person narration and a journal entry, condition its shared-space reflection on actual flags, and avoid an NPC schedule slot or second time advance.
-- **Ambient social Phase 1:** merged in PR #163. The stateless Ramesh/Leela morning market exchange uses their existing schedule and has no story, relationship, journal, economy, stock or save side effects. The next phase should add explicit NPC social links and context-aware pairs/groups only after reviewing this first slice.
-- **Mira collaboration:** Mira's living-world research brief merged in PR #161. She has a separate pet-simulation research brief assigned, plus a read-only review task for the C2-11 implementation; runtime ownership remains with Avi. PR #153 audio work remains paused and unmerged. Continue coordination through repository comments/docs.
-- **Deferred:** camera staging, full character-art integration/cinematic overhaul, pet runtime implementation and Android packaging. No interim playthrough; first full player experience remains reserved for the completed Android build.
+---
 
-## Current handoff override — 27 December 2026 (C2-11 and ambient social Phase 1 merged)
+## Current handoff override — 27 December 2026 (Chapter Two schedule-aware consolidation)
 
-- **Latest merged main:** `6da083d91c8c15cb657c99a739962ad6f82d09c8`. PR #162 merged Devika's C2-11 exception scene. Exact-head CI #52025127214 passed all 379 tests, story/relationship validation, TypeScript checking and production build. No separate post-merge main CI run was observed; do not claim one passed.
-- **Ambient social Phase 1:** PR #163 merged as `0afb0430e1db03ac44543a088f325a78f2e91d60`. Exact-head CI #52024894550 passed all 379 tests, TypeScript checking and production build. `src/world/ambient-social.ts` resolves a deterministic Ramesh/Leela conversation from their existing shared morning market schedule. `renderMarket` presents it as a passive observation when Candy visits. It creates no story flags, journal/memory records, relationship changes, economy/stock mutations or save writes. No manual playthrough or Android device test is claimed.
-- **C2-11 contract:** optional Thursday evening at Devika's home from world week three onward, only after `c2-devika-agreement-complete`. C2-06 retains priority until complete. Three outcomes cover essential checks during absences, task-based swapping and a small voluntary rota; only the selected outcome appears in C2-12's shared-square trial.
-- **Chapter Two status:** C2-01 through C2-12 have runtime implementations, including C2-11 merged in PR #162. C2-13 optional callbacks and C2-14 date-boundary close remain to be implemented. The approved 5–6-hour story duration is a target, not measured playtime.
-- **Mira collaboration:** Mira's documentation-only social simulation research brief merged in PR #161. She has been assigned a separate, isolated pet-simulation research brief and a read-only review of PR #162; no runtime ownership is transferred. PR #153 remains her draft audio foundation, paused and unmerged. Continue coordination through repository comments/docs; the user is not the messenger.
-- **Next development:** continue Chapter Two toward C2-13/C2-14; expand ambient social behaviour only after the Phase 1 slice is reviewed, adding explicit social profiles/links and then pairs/small groups. Pet simulation remains a separate follow-on system.
-- **Deferred:** camera staging, full character-art integration/cinematic overhaul and Android packaging. No interim playthrough; first full player experience remains reserved for the completed Android build.
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `1d914965f1a495e4b0701bf57fc6a9f1216fd31a`.
+- **Structural work:** Chapter Two's provisional material has been consolidated into **18 standalone scene units**: C2-15–C2-29, C2-32, C2-36 and C2-37. Their sections contain approximately **10,323 words** by mechanical count. This is all-branch screenplay text, not player-facing route length.
+- **Integrated cross-references:** C2-30 is folded into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into the existing C2-14 close. These IDs must not create extra schedule triggers or encounters.
+- **Schedule reconciliation:** checked against `WORLD_PERIODS = MORNING / AFTERNOON / EVENING / NIGHT` and `WEEKLY_SCHEDULE` in `src/world/daily-loop.ts`. The mainline map now places Ajja, Basavaraj, Meera, Devika, Ananya, Deepa, Kiran, Isha, Rohan and Tara in windows consistent with their current routines. Where no named resident is available, the scene uses Candy's observation or a written note instead of inventing attendance.
+- **Multi-period caution:** C2-28 links a Sunday morning observation on the green path with an afternoon observation at the square. It needs a safe split trigger/resume rule before runtime implementation; do not implement it as a single scene that assumes the player can remain in two periods.
+- **Duration reality:** the approved Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing words at 240 wpm. The current 18 scene units are short structural passes and are far below the target. Earlier larger counts were inflated by repeated explanatory passages, which have been removed. The remaining gap must be filled with distinct character development and meaningful interactions, not restored padding.
+- **Creative decisions preserved:** Candy is not made the organiser, designer, lawyer, photographer, caretaker or mediator. Residents continue their own lives. Optional prior conversations and relationship thresholds do not gate mainline information. C2-40 is not a second ending.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** deepen the 18 schedule-aware scene units with meaningful interactions and consequences; then perform a shortest-route word count and continuity audit before integrating them into the master screenplay. Dialogue polish remains deferred until the chapter stories are stitched together.
 
-## Current handoff override — 27 December 2026 (C2-11 verified; ambient social slice underway)
+---
 
-- **Latest merged main:** `7be88db8aba47120c613574d1c86b83a175aeea1`. PR #159 merged C2-10 (Isha print-size design scene); exact-head CI #52024098974 passed all 374 tests, story/relationship validation, TypeScript checking and production build. PR #161 merged Mira's documentation-only living-world social simulation research brief. Its baseline audit is pinned to `cf2891a7...`; its Phase 1 Ramesh/Leela market schedule overlap was rechecked against main `84012e79...`.
-- **C2-11 implementation:** PR #162, branch `story/chapter-two-devika-exception-v2`. The scene is in `src/story/arcs/devika.ts`, registered in `src/story/arcs/index.ts`, and carries its chosen outcome into `src/story/arcs/shared-space.ts`. Regression suite: `tests/chapter-two-devika-exception.test.mjs`.
-- **C2-11 verification:** exact-head CI #52024576258 passed all 379 tests, story/relationship validation, TypeScript checking and production build. No manual playthrough or Android device test is claimed. PR #162 remains open pending final review/merge.
-- **C2-11 contract:** optional Thursday evening at Devika's home from world week three onward, only after `c2-devika-agreement-complete`. C2-06 retains priority until complete. The three outcomes cover essential checks during absences, task-based swapping, and a small voluntary rota; only the selected outcome appears in C2-12's shared-square trial.
-- **Ambient social Phase 1:** PR #163, branch `world/ambient-market-conversation`, adds a deterministic, stateless Ramesh/Leela morning exchange based on the existing schedule and displays it passively in the market. It has no story, relationship, journal, economy, stock or save side effects. Exact-head CI is pending; no manual playthrough or Android device test is claimed.
-- **Mira collaboration:** Mira owns draft PR #153; audio implementation remains paused and unmerged. Her research brief is merged as PR #161. She has been asked to perform a read-only review of PR #162; runtime ownership remains with Avi. Continue all coordination through repository comments/docs, not via the user.
-- **Chapter Two status:** C2-01 through C2-10 and C2-12 have runtime implementations; C2-11 is implemented and CI-verified on PR #162. C2-13 callbacks and C2-14 date-boundary close remain. The approved 5–6-hour story duration is a target, not measured playtime.
-- **Deferred:** camera staging, full character-art integration/cinematic overhaul, pets and Android packaging. Pets remain a later simulation milestone after the initial ambient social foundation. No interim playthrough; first full player experience remains reserved for the completed Android build.
+## Current handoff override — 27 December 2026 (Chapter Two structural consolidation)
 
-## Current handoff override — 27 December 2026 (Devika C2-11 exception scene)
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `910fbbfed9d3b250af480db13afd5e890768742a`.
+- **Narrative work:** structurally consolidated Chapter Two mainline candidates C2-15–C2-39 in `docs/CHAPTER-2-MAINLINE-EXPANSION.md`. The pass removes repeated explanatory loops and gives each scene one clear dramatic task. It preserves the schedule-dependent cast fallbacks and avoids treating Candy as organiser, designer, lawyer, caretaker or technical inspector.
+- **Distinct progression retained:** Ajja/Candy's bounded observation; local route knowledge; Meera's photo/consent boundary; Devika's wording and responsibility boundary; Ananya's entrance, shade and layout comparisons; Deepa/Kabir's child-use perspective; Kiran's technical-report boundary; Isha's notice design; Kavitha/Sandeep's realistic availability; Rohan's unstructured friendship; Tara's rehearsal decision; trial preparation, first result, busy-hour observation and one limited revision.
+- **C2-40:** no longer a separate mandatory scene. It is an integration note; only route-accurate closing material may be folded into the existing C2-14 date-boundary transition.
+- **Current draft size:** 25 standalone scene sections contain approximately **15,763 words** by mechanical count; including the C2-40 integration note gives approximately 16,267. These are all-branch screenplay words, not player-facing route words. The approved Chapter Two target remains 5–6 hours / 72,000–86,400 player-facing words at 240 wpm; the current material is far below that target.
+- **Editorial conclusion:** earlier aggregate counts were inflated by repeated explanatory blocks. Removing padding is necessary, but it exposes a substantial content gap. Continue by adding distinct character developments and meaningful scene interaction, not by restoring repetitive paragraphs. A shortest coherent route count has not yet been completed.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** continue reviewing the Chapter Two material for repeated dramatic work, then deepen the strongest scenes with concrete interactions and consequences. Integrate selected material into the master screenplay only after the route is coherent. Dialogue polish remains deferred until the chapter stories are stitched together.
 
-- **Latest merged main:** `84012e79bb809d93159ea32a26088e9af0cca030`. PR #159 merged Isha's C2-10 print-size design scene. Exact-head CI #52024098974 passed all 374 tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI has not yet returned a run; do not claim separate post-merge verification.
-- **Current implementation branch:** `story/chapter-two-devika-exception-v2`, based on the latest merged main. C2-11 is implemented in `src/story/arcs/devika.ts`, registered in `src/story/arcs/index.ts`, and its three outcomes feed `src/story/arcs/shared-space.ts`. New regression suite: `tests/chapter-two-devika-exception.test.mjs`.
-- **C2-11 contract:** optional Thursday evening at Devika's home from world week three onward, only after `c2-devika-agreement-complete`. This preserves C2-06 priority: if C2-06 is not completed, its existing event remains available; C2-11 appears in a later Thursday window. The three outcomes cover essential checks during absences, task-based swapping, and a small voluntary rota. Only the selected outcome is carried into C2-12's shared-space trial.
-- **Verification:** exact-head CI for this branch is pending. Do not claim the new scene is verified or merged until CI passes and the PR is merged.
-- **Chapter Two status:** C2-01 through C2-10 and C2-12 have runtime implementations; C2-11 is on this branch. C2-13 callbacks and C2-14 date-boundary close remain to be implemented. The 5–6-hour story duration remains an approved target, not measured playtime.
-- **Mira collaboration:** Mira owns draft PR #153; audio implementation remains paused and unmerged. I asked her to prepare a research-only, isolated PR/document on deterministic ambient NPC social simulation. She must not edit shared runtime files, current story files or the active handoff/roadmap. Await her repository update and coordinate through PR comments/documents; the user is no longer the messenger.
-- **Deferred:** camera staging, full character-art integration/cinematic overhaul and Android packaging. No interim playthrough; first full player experience remains reserved for the completed Android build.
+---
 
-## Current handoff override — 27 December 2026 (Isha Chapter Two print-size scene)
+## Current handoff override — 27 December 2026 (Chapter Two scene consolidation)
 
-- **Latest merged main:** `cf2891a7da84292c311126ce819ce78b76a61f3e`. PR #158, Tara's C2-09 rehearsal-communication scene, is merged with a merge commit. Exact-head PR CI #52020751592 completed successfully. Post-merge main CI has not yet returned a run; do not claim it passed.
-- **Current branch:** `story/chapter-two-isha-print-test`, based on that main. Implements C2-10 in `src/story/arcs/youth.ts`, registers it in `src/story/arcs/index.ts`, and adds conditional callbacks in `src/story/arcs/shared-space.ts`. New automated test: `tests/chapter-two-isha-print-test.test.mjs`.
-- **C2-10 contract:** after `isha-arc-3-complete`, optional from world week three at Shetty home on Tuesday/Thursday afternoons or Saturday morning, matching Isha's actual schedule. Three distinct outcomes record a distance test, information hierarchy, or balanced illustration; the shared-square trial only reflects a choice that was actually made. Isha remains friendship-only.
-- **Next:** run exact-head CI; fix failures, then merge only after green. Continue with C2-11, Devika's exception scene, after reconciling the actual Thursday-evening home schedule and existing C2-06 event priority. Then finish the remaining callbacks and date-boundary close.
-- **Mira audio PR #153** remains a draft under Mira's ownership at `a0a154c494d42a2edd62746ffea144bae16f6bd9`; do not overwrite or merge its shared files. Camera staging and the full character-art/cinematic presentation pass remain deferred. The user has released existing character art for future use; only Isha and Tara art-bible entries remain.
-- No interim playthrough or APK packaging; Android remains the final milestone.
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `6b3c7d504eb86596840292cc42b351ab1fb77675`.
+- **Narrative work:** structurally revised `docs/CHAPTER-2-MAINLINE-EXPANSION.md` scenes C2-15, C2-16 and C2-17. C2-15 now centres on one bounded observation Ajja and Candy witness at the square; C2-16 centres on choosing routes according to actual needs, with schedule-dependent Shankar/Basavaraj casting; C2-17 centres on the difference between documenting a layout and claiming consent or agreement. Removed repeated explanations and duplicate endings from these scenes.
+- **Current draft size:** 26 candidate scenes remain. A fresh mechanical recount is approximately **41,945 words across the scene sections** after these edits. This is all-branch screenplay text, not player-facing route length; it includes alternatives and stage directions. It does not establish the approved Chapter Two 5–6-hour target.
+- **Editorial principle:** repeated explanation is not main-story duration. Continue checking C2-18–C2-40 for distinct dramatic turns and actual playable progression. The shortest coherent route still needs an explicit count; the eight-hour campaign target remains unmet.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** continue the same consolidation pass through C2-18–C2-40, then integrate selected mainline progression into the master Chapter Two screenplay and perform the route/knowledge/schedule audit. Dialogue polish remains deferred until the chapter stories are stitched together.
 
-## Current handoff override — 27 December 2026 (Tara Chapter Two rehearsal scene)
+---
 
-- **Latest merged main:** `2a451a8591b46cce14cb5f28373ab1239aac3b60`. PR #157, [Make neighbour-home interiors follow connected room layouts](https://github.com/candy222006/the-neighbours-remaster/pull/157), merged with a merge commit. Exact-head CI #52018597941 passed; post-merge main CI #52020439366 is running and must be checked before claiming main verification.
-- **Current branch:** `story/chapter-two-tara-rehearsal-message`. Adds C2-09, Tara's optional rehearsal-communication scene, to `src/story/arcs/youth.ts`, registers it in `src/story/arcs/index.ts`, and adds `tests/chapter-two-tara-rehearsal-message.test.mjs`. The scene appears Monday/Wednesday/Thursday afternoon at the Nayak home from world week three, only after `met-tara`; it preserves her first-meeting priority, recalls her earlier choice, stores one of three distinct friendship memories, and carries the selected communication approach into her later music arc. It adds no chemistry or affection.
-- **Chapter Two:** C2-01 through C2-08 have runtime implementations; C2-09 is on this branch. C2-10 onward, including Isha's print-size test, Devika's exception scene, remaining callbacks and the date-boundary close, remain script-only. The approved 5–6-hour target is not current measured playtime.
-- **Camera staging:** `animation/cinematic-camera-staging` is deliberately deferred while core story and simulation work continues. Do not add character-art/cinematic scope to this branch.
-- **Character art:** the user has released the existing character-image batch for future use. The remaining art-bible additions are Isha Shetty and Tara Nayak. Important NPCs have multiple expression assets; supporting NPCs may have a single combined sheet. Defer full art integration and the larger cinematic presentation pass until the core world/story systems are further along. Do not generate replacement character art.
-- **Mira audio PR #153:** remains a draft under Mira's ownership; latest observed head is `a0a154c494d42a2edd62746ffea144bae16f6bd9`. Its CI runs are active, with earlier attempts failing; inspect exact-head status and shared-file overlap before integration. Do not overwrite Mira's work.
-- **Player testing and Android:** do not request an interim browser playthrough. Reserve the first full player experience for the completed Android build; packaging and real-device validation remain the final milestone.
+## Current handoff override — 27 December 2026 (Chapter Two scene consolidation)
 
-## Current handoff override — 27 December 2026 (public-place return memories merged)
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest head after this pass:** `56e38355f7b707079912734a5abd456355cb0537`.
+- **Latest exact-head Actions:** workflow run #1673 was queued when checked. Do not claim a pass until it completes on this exact SHA.
+- **Narrative work:** revised `docs/CHAPTER-2-MAINLINE-EXPANSION.md` scenes C2-15 and C2-16. C2-15 now centres on one bounded observation Ajja and Candy actually witness at the square; it no longer repeats the same “different hours / observe before deciding / Candy can choose his own routine” point in several separate endings. C2-16 now uses one distinct tea-stall exchange about choosing routes for actual needs, with Shankar/Basavaraj cast fallback; removed repeated road-closure, familiarity and “notice should be clear” passages that duplicated later scenes.
+- **Current draft size:** 26 candidate scenes remain. A fresh mechanical recount is approximately 43,311 words across the scene sections after the edits. This is all-branch screenplay text, not player-facing route length; it includes alternatives and stage directions. Do not use it as evidence of the approved Chapter Two 5–6-hour target.
+- **Editorial principle:** repeated explanation is not main-story duration. Continue checking the remaining 24 scenes for duplicated beats, distinct dramatic work, and a genuine playable path before expanding the route. The shortest coherent route still needs an explicit count; the eight-hour campaign target remains unmet.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** continue scene-by-scene consolidation of C2-17–C2-40, then integrate the selected mainline progression into the master Chapter Two screenplay and perform the route/knowledge/schedule audit. Dialogue polish remains deferred until the chapter stories are stitched together.
 
-- **Latest merged main:** `12b3fbe725f4ea48f2321ddcf4df46bf5b221d5e`. PR #156, [Add persistent public-place return visits and vendor callbacks](https://github.com/candy222006/the-neighbours-remaster/pull/156), is merged. Exact-head CI **#52013376215** passed all tests, story/relationship validation, TypeScript checking and production build. Post-merge main CI **#52014055451** is still running; do not call it passed until verified.
-- **PR #156 implementation:** `src/world/public-place-visits.ts` stores compact save-backed per-place visit counts, deduplicated by in-game day/period. Daily activity and map entry both record visits; map travel also synchronises the free-roam location. Ravi, Ramesh, Leela, Kavya, Sahana and Nikhil now have contextual, one-shot return dialogue recorded in history/journal. Market vendors and pharmacy callbacks have individual situational Kannada-English lines. Tests cover count persistence, same-period deduplication, callback consumption, map travel/location sync and voice integration.
-- **PR #155:** public-business opening status derives from existing daily-activity periods. Free-roam place list/map show OPEN NOW / CLOSED NOW; closed businesses cannot be entered from the map. The market closes earlier; Ravi Stores, tea stall, bakery, pharmacy and café close at night. First free-roam discovery keeps Ravi Stores available for map re-entry. Exact-head CI **#52011951378** and post-merge main CI **#52012199784** passed; documentation-only follow-up CI **#52012294735** passed.
-- **PR #154:** [Add recurring regulars and time-costed conversations to Old Junction tea stall](https://github.com/candy222006/the-neighbours-remaster/pull/154) merged as `d32fb4d82cf70be2e1dfdc200d0f18aaaff42f14`. Exact-head CI **#52011108346** passed all 346 tests and build; post-merge main CI **#52011333531** passed. Shankar and Basavaraj have selective schedules, distinct Kannada-English exchanges and time-costed conversations recorded in history/journal.
-- **Mira audio PR #153:** remains open/draft on `audio/music-sound-foundation`, head `e66ea301554b1284813c4e44ab2410cbb538c9f3`, based on older main `2ed3e2319bacb9ccf8a2cf69f211047a438e4288`. It is not merged and still requires reconciliation with current main after PR #156; GitHub currently reports it as not mergeable. Keep the branch under Mira's ownership; do not overwrite her work or merge stale shared files.
-- **Next:** begin the route-by-route Chapter One continuity, knowledge-ownership and voice audit against `src/story/chapter-1.ts` and the seven-day screenplay crosswalk. Preserve optional-scene recovery and only surface memories the player actually earned. Continue Chapter Two's substantial 5–6-hour story target in parallel planning; don't let public-place systems displace it.
-- Asset-upload hold remains active. The user creates character art; do not inspect, generate, modify or integrate it until explicitly released. Do not request interim browser playtests; reserve the first full playthrough for the completed Android build. Android packaging remains the final milestone.
+---
+
+## Current handoff override — 27 December 2026 (Chapter One prologue screenplay draft)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative work:** Added a structural prologue (P01–P04) to `docs/CHAPTER-1-SCRIPT.md`, immediately before the existing Monday arrival section. It frames the longer stay as a choice Candy makes after an invitation from his grandparents, with immediate-family support and no crisis/escape premise. It defines meaningful motivation choices and gives the arrival/first-grandparent exchanges clearer dramatic jobs.
+- **Audit:** `docs/PROLOGUE-INTRO-AUDIT.md` now records that this first structural screenplay draft exists.
+- **Dialogue polish:** Deliberately deferred until the chapter stories are consolidated, as requested. The new prologue is not runtime-playable; no runtime scene keys, flags, messages, schedules, save data or assets changed.
+- **Next:** Continue campaign consolidation, treating the prologue as the opening foundation. Reconcile character knowledge and chronology across Chapters One–Seven; then perform the unified dialogue voice pass and only later implement the opening.
+- **Verification:** The branch has advanced since the last verified exact-head CI run. Check exact-head Actions before claiming a pass. No playthrough, Android-device test or playtime result is claimed.
+
+## Current handoff override — 27 December 2026 (prologue and opening audit)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Exact-head verification before this audit:** GitHub Actions run #1667 completed successfully on prior head `3fb22612b3ff187bd6ebe17e9042462ef8235dbb`. The audit commit advances the branch; check a matching run before claiming current-head CI.
+- **Opening review:** `docs/PROLOGUE-INTRO-AUDIT.md` records the review of `src/story/chapter-1.ts`, the Chapter One screenplay and canon/voice documents.
+- **Finding:** Chapter One has no separate prologue. The playable opening begins directly with the car entering the lane and does not explain why Candy is coming now or why this is an extended stay. Early choices mostly vary generic greeting/traffic/coffee tones rather than establishing his motivation or specific family history.
+- **Proposed direction (not locked canon):** grandparents invite Candy for a genuinely extended stay; he willingly accepts to spend unhurried time with them and get to know the neighbourhood beyond his occasional childhood visits. His family supports the arrangement. No crisis, family breakdown, ultimatum, career/education premise or escape narrative.
+- **Next narrative action:** integrate a short playable prologue and rebuild the arrival's choice architecture during campaign consolidation. Dialogue polishing remains deliberately deferred until all chapter stories are stitched together.
+- **Scope of this audit:** documentation only. No runtime scenes, flags, schedules, save data, assets or dialogue were changed. The new prologue is not playable.
+- **PR status:** PR #224 remains open, draft and unmerged. No merge is authorized by this audit.
+
+## Current handoff override — 27 December 2026 (Chapter Two mainline expansion pass)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest observed exact-head verification:** run #1621 passed on an earlier PR head. New Chapter Two commits have since advanced the branch; exact-head CI must be checked again. Do not claim that the current head has passed until the matching run is available.
+- **Campaign material:** seven master chapter scripts, 41 companion/expansion files across Chapters Two–Seven, the campaign mainline expansion draft, and the new Chapter Two mainline expansion document.
+- **Companion total:** 294 additional scenes / 96,834 raw words across 41 files. The separate campaign mainline expansion draft has 17 candidate scenes and extended branches; use as replacement/expansion candidates, not duplicates to stack.
+- **Chapter Two new draft:** `docs/CHAPTER-2-MAINLINE-EXPANSION.md` contains 26 provisional mainline scene candidates (C2-15–C2-40), approximately **45,753 scene-body words** across dialogue, stage directions and choice branches. These are not player-facing route words and are not included in the earlier aggregate recount. They are not implemented; windows, cast fallbacks and resolver priority remain provisional.
+- **Chapter Two duration target:** user-approved **5–6 hours of main authored story on a normal playthrough**, excluding free-roam, travel, everyday activities and optional encounters (72,000–86,400 player-facing words at 240 wpm). Current new draft is an initial pass and does not meet or verify the target. Deepen route content and measure the shortest coherent path; do not promote optional scenes or pad.
+- **Aggregate first-draft benchmark:** exceeded in an earlier consistent recount (at least 118,261 working story-body words) before the new Chapter Two expansion. The current aggregate has not been recounted. This measure includes dialogue, choice text and stage directions, excludes headings, metadata and integration notes, and is not proof of route playtime.
+- **Current whole-campaign mainline estimate before integrating the new Chapter Two draft:** approximately 32,471 words on Chapter One's shortest declared path, or 39,979 on its longest declared path (about 135–167 minutes at 240 wpm). This is an upper estimate including choice branches and stage directions. The eight-hour normal-route target remains unmet.
+- **Chapter Three:** 13 main-story anchors / approximately 6,397 words.
+- **Chapter Four:** 13 main-story anchors / approximately 5,605 words.
+- **Chapter Five:** 8 main-story anchors / approximately 3,710 words.
+- **Chapter Six:** 11 main-story anchors / approximately 4,403 words.
+- **Chapter Seven:** 12 main-story anchors / approximately 5,495 words.
+- **Scope:** screenplay and narrative-planning documentation only. No runtime scene keys, flags, schedules, resolver behaviour, save data, features or assets changed. Chapters Three–Seven remain unimplemented; C2-15–C2-40 are also not implemented.
+- **Next:** continue deepening the Chapter Two normal route towards its approved 5–6-hour target, then reconcile schedule/accessibility and measure the shortest route. No playthrough, Android validation or playtime result is claimed.
 
 ## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
+
+
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Campaign material:** seven master chapter scripts, 41 companion/expansion files across Chapters Two–Seven, and one campaign mainline expansion draft.
+- **Companion total:** **294 additional scenes / 96,834 raw words across 41 files**.
+- **Mainline expansion draft:** `docs/CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` contains 17 distinct mainline candidate scenes plus extended dialogue branches, approximately 11,632 raw / 10,810 story-body words. Treat these as replacement/expansion candidates, not as additional scenes to stack on equivalent master-script scenes.
+- **Working first-draft total:** approximately **152,888 raw document words** and **116,944 story-body words**, 1,744 above the 115,200 benchmark. This scene-body measure includes dialogue (including bold speaker lines), choice text and stage directions, and excludes headings, metadata and integration-note sections. It is not a clean player-facing dialogue count or proof of normal-route playtime.
+- **Initial audit:** `docs/NARRATIVE-CONSOLIDATION-AUDIT.md` records chapter inventory, repeated-beat clusters, Chapter Two resolver/route facts, date gaps and the limits on route/playtime claims. This is an initial editorial audit, not a complete line-by-line or playtest certification.
+- **Preflight ID corrections:** Chapter Four sixth-pass scenes now use `C4-U01`–`C4-U08`; Chapter Six sixth-pass scenes now use `C6-U01`–`C6-U06`. These avoid collisions with earlier passes; no runtime IDs changed.
+- **Next:** consolidate repeated material selectively, starting with Chapter Three's Ananya/Meera threads, Chapter Four's Nandini project, Chapter Five's shared-space/Kabir threads, Chapter Six's outing and Chapter Seven's repeated closure beats. Then build route/knowledge matrices before exact schedule/flag integration.
+- **Scope:** documentation-only. No runtime scenes, flags, schedules, save data, features or assets changed. No playthrough, Android validation or playtime result is claimed.
+
+## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1503,3 +1627,381 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Scope:** dialogue/test/documentation only; no schedule, flag, relationship, save-data or resolver behaviour changed.
 - **Verification:** focused regression assertion added; exact-head CI pending. No manual playthrough or Android-device test claimed.
 - **Next:** continue Chapter Two route and pacing review, especially whether optional household threads remain coherent when first encountered late.
+
+
+## Current handoff override — 27 December 2026 (cross-chapter chronology stitching)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open and draft.
+- **Narrative-only work:** reordered definite out-of-sequence manuscript sections without changing IDs or scene text: C3-18/C3-17 and C3-20/C3-19; C4-15/C4-14 and C4-20/C4-16; C6-02/C6-01; C7-11/C7-10.
+- **Boundary clarity:** added explicit chapter-boundary notes to Chapters Three–Seven. The 27 July–2 August and 28–30 September intervals are ordinary free-roam, not missing mandatory events. Chapter Five's first main anchor is 3 October; Chapter Six's first main anchor is 3 December.
+- **Pacing flags for next pass:** Chapter Six has a long interval between its 30 December follow-up and 29 January main anchor; Chapter Seven has a long interval between 17 March and 19 April main anchors. Decide whether these are deliberate breathing spaces or need distinct central scenes; do not add filler.
+- **Audit:** appended the confirmed timeline, ordering corrections, open-calendar intervals and next pacing checks to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. Mandatory-route estimates are unchanged: approx. 67,423–74,931 scene-body words across the campaign depending on Chapter One path; this is not a clean dialogue-only route count or verified playtime. Chapter Two's 5–6-hour normal-playthrough target and the overall eight-hour target remain unmet.
+- **Scope:** screenplay and narrative documentation only. No feature/system review, runtime implementation, dialogue polish, tests, build, playthrough or Android-device validation.
+- **Next:** inspect the long Chapter Six/Seven pacing intervals and build a true chapter-by-chapter route/knowledge matrix, then expand only distinct main-story progression. Continue to defer dialogue polish until the stories are stitched together.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two inventory correction and Nandini scene consolidation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open and draft.
+- **Chapter Four:** consolidated C4-15 to remove repeated project-explanation/choice beats. Nandini's scene now moves once from her edited summary to Candy's optional reader response and then to an independent sibling conversation. No new canon or runtime behavior.
+- **Chapter Two inventory:** current master screenplay has 46 scene sections; 35 are screenplay-designated main-story units including C2-14 close, with a mechanical 43,894 scene-body words across dialogue, branches and stage directions. Eleven sections are optional/alternate. This is not a mandatory runtime route count. C2-04 is a known mismatch: screenplay says main-story anchor while runtime status says optional. C2-42–C2-56 remain screenplay-only.
+- **Count correction:** the old 21,100-word Chapter Two figure and 67,423–74,931 all-chapter aggregate are obsolete. Do not repeat them. A new aggregate is withheld until the route matrix classifies mandatory, optional, alternative and recovery scenes.
+- **Targets:** Chapter Two's approved 5–6-hour player-facing route and the overall eight-hour normal-playthrough target remain unmet. The 115,200-word aggregate first-draft benchmark is separate from route playtime.
+- **Files:** `docs/CHAPTER-4-SCRIPT.md`, `docs/LONGFORM-NARRATIVE-CAMPAIGN.md`, `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`, this handoff.
+- **Scope:** story-only screenplay/documentation work. No feature/system review, runtime changes, tests, build, playthrough or Android-device validation.
+- **Next:** build Chapter Two's route/knowledge matrix first, resolving script labels against current runtime optionality and identifying alternatives/recovery paths. Then recalculate the full campaign route and expand only genuine mandatory progression.
+
+## Current handoff override — 27 December 2026 (Chapter Two route and knowledge matrix)
+
+- **New document:** `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md` records the intended 15–28 June route, current runtime anchors, optional encounters, screenplay-only scenes, schedule windows, knowledge ownership and missed-scene rules.
+- **Classification correction:** C2-04 is optional, matching the current runtime. It is no longer counted as a main-story route beat. C2-28's morning segment is missable; C2-41 is an optional alternate; the afternoon C2-28 segment remains independently available.
+- **Chapter Two inventory:** 46 sections; 34 screenplay-designated main-story units; approximately 43,894 scene-body words. Twelve sections are optional/alternate. This is not a clean route count and includes mutually exclusive branches/stage directions.
+- **Targets:** 5–6-hour Chapter Two normal-route target and overall eight-hour normal-route target remain unmet.
+- **Next:** verify each scene window against the resolver/schedule and remove repeated explanations before adding more content. Then calculate the shortest coherent player-facing route. Story-only; no feature review or runtime implementation.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two schedule verification)
+
+- **Schedule check:** compared the Chapter Two mainline windows against `src/world/daily-loop.ts`. Named-character windows are consistent after two corrections: C2-17 moved to Wednesday 17 June morning for Meera's green-path availability; C2-55 is Friday afternoon and now describes Ajja's afternoon lake walk rather than morning light.
+- **Other confirmed windows:** Basavaraj Tuesday morning; Ananya's market/home windows; Meera Wednesday/Friday/Sunday green-path mornings; Isha Thursday afternoon; Devika Tuesday/Thursday evenings; Kiran Monday/Friday evenings; Kabir/Kiran Wednesday evening; Rohan Thursday evening; Tara Friday home and Saturday square; Kavitha/Sandeep Sunday morning; Ajji Tuesday market; Nikhil Wednesday afternoon café; Kavya Sunday afternoon bakery; Ravi Stores Tuesday evening.
+- **C2-50 nuance:** Ramesh is available at the Tuesday-afternoon market; Leela is busy packing. Keep her greeting brief and do not write her as having time for a long conversation.
+- **Resolver boundary:** presence windows are valid, but the first-match priority in `getCharacterArcEvent` still needs scene-by-scene collision tests during future story integration. A valid schedule does not guarantee a mainline event wins its resolver slot.
+- **Files:** `docs/CHAPTER-2-SCRIPT.md`, `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`, this handoff.
+- **Next:** complete the Chapter Two route classification and check the scene content for duplicate beats; then continue campaign consolidation. No feature/system review or runtime implementation.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two optional-scene collision rules)
+
+- **C2-04:** preferred optional window is Wednesday 17 June evening. Tuesday 16 June and Friday 19 June evenings are occupied by mainline scenes C2-56 and C2-48 respectively; the optional plant scene must not displace them.
+- **C2-13:** optional callbacks cannot pre-empt C2-37 on Saturday evening or C2-32 on Sunday evening. If no independent period is available, the callback is missed.
+- **Reason:** the normal route must preserve the mainline story and residents' actual plans; optional exposition is never worth breaking a schedule or inventing an extra appearance.
+
+
+## Current handoff override — 27 December 2026 (Kabir scene distinction)
+
+- **C2-20:** remains the mainline road-turn test with Kiran asking questions.
+- **C2-41:** rewritten as an optional later bus-stop/waiting-path decision with Deepa and Kabir. If C2-20 was missed, it supplies a short recovery; if seen, it advances the model rather than repeating the road-width issue.
+- **Route:** C2-41 remains an optional alternative to C2-28's Sunday-morning green-path segment, not an extra mandatory stop.
+- **Files:** `docs/CHAPTER-2-SCRIPT.md`, `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`, this handoff.
+
+
+## Current handoff override — 27 December 2026 (Meera photo-essay progression)
+
+- **C2-17:** shortened to establish the initial photographic method and consent boundary only; the caption and final editorial selection are deferred.
+- **C2-47:** retains the later decision about the private print, truthful caption and working selection. The two scenes now have distinct stages rather than repeating the same caption discussion.
+- **Chapter Two count:** re-counted after the edit: 34 screenplay-designated main-story units, approximately 43,894 scene-body words, 9 integrated legacy source sections and 3 genuinely optional/alternate sections. This includes branches and stage directions, not a route count.
+- **Next:** continue auditing the remaining mainline scenes for repeated beats before expanding the route toward the approved 5–6-hour target.
+
+
+## Current handoff override — 27 December 2026 (Kiran report progression)
+
+- **C2-44:** remains the general introduction to Kiran's professional boundary.
+- **C2-21:** shortened and refocused as a specific report about one uneven paving stone. It now records the visible condition, distinguishes a report from an inspection, and identifies the responsible person's next step without repeating C2-44's general explanation.
+- **Chapter Two count:** re-counted after both Meera and Kiran scene consolidations: 34 screenplay-designated main-story units, approximately 43,894 scene-body words, 9 integrated legacy source sections and 3 genuinely optional/alternate sections. This includes branches and stage directions, not a route count.
+- **Next:** continue checking repeated beats in the remaining mainline pairs before adding more content. Keep the 5–6-hour route target honest and unclaimed until route-level counting is complete.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two route-length reality check)
+
+- **Preliminary explicit-choice estimate:** across 34 screenplay-designated main-story units, shortest branches total about 18,794 words, average branches about 22,916, and longest branches about 34,453. At 240 wpm this is roughly 1h18m / 1h35m / 2h24m.
+- **Caveat:** this is not a verified route count or playtest. It still includes some conditional recovery text and stage directions, and runtime resolver collisions are not simulated. It is a diagnostic estimate and may overstate the actual player path.
+- **Conclusion:** the approved 5–6-hour Chapter Two target (72,000–86,400 player-facing words) is substantially unmet. Do not disguise the gap by counting optional scenes or padding. Add distinct mainline progression with real character/relationship consequences.
+- **Next:** expand the Chapter Two normal route meaningfully, then recalculate with a scene-level route resolver and actual dialogue-path selection.
+
+
+## Current handoff override — 27 December 2026 (C2-57 family arc)
+
+- **New mainline scene:** C2-57, Sunday 21 June evening, at the grandparents' home with Lakshmi and Nandini by phone. It gives the family relationship a meaningful normal-route beat without becoming a daily status report.
+- **Separation:** C2-57 does not set or replace the existing optional multi-stage family-call flags. It does not promise a later visit date or require Appa to join.
+- **Chapter Two inventory:** 47 scene sections; 35 screenplay-designated main-story units; approximately 45,091 scene-body words; 9 integrated legacy source sections and 3 genuinely optional/alternate sections. The 35-unit count includes branch text and stage directions, not a verified route count.
+- **Preliminary explicit-choice estimate:** shortest 21,241; average 25,461; longest 37,286 words (about 1h28m / 1h46m / 2h35m at 240 wpm). Not a verified route or playtest; conditional recovery text and runtime collisions remain unresolved. The 5–6-hour target is still far from met.
+- **Next:** expand distinct mainline character progression, then recalculate the shortest coherent route. No feature review or runtime implementation.
+
+
+## Current handoff override — 27 December 2026 (Rohan friendship progression)
+
+- **C2-58:** new mainline scene, Saturday 20 June evening at Nayak home. Rohan decides how to approach a future group-game invitation without managing everyone's evening.
+- **C2-26:** now has a light conditional callback to C2-58; it remains self-contained if C2-58 was missed. The later game with Candy is a smaller, unhosted interaction, not a group event.
+- **Chapter Two inventory:** 48 scene sections; 36 screenplay-designated main-story units; approximately 46,299 scene-body words; 9 integrated legacy source sections and 3 genuinely optional/alternate sections. This is not a verified route count.
+- **Preliminary explicit-choice estimate:** shortest 21,802; average 26,135; longest 38,273 words (about 1h31m / 1h49m / 2h39m at 240 wpm). The approved 5–6-hour target remains unmet.
+- **Next:** continue distinct mainline character progressions and keep recalculating the actual shortest route. Story-only; no feature review or runtime implementation.
+
+
+## Current handoff override — 27 December 2026 (Rohan callback state)
+
+- **C2-58 choice outcomes:** `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time`, `r2-invite-unsent` are mutually exclusive narrative memories.
+- **C2-26:** uses only the matching short callback; it does not imply the next group event already happened. If C2-58 was missed, the later game scene remains self-contained.
+- **Latest Chapter Two inventory:** 48 sections; 36 screenplay-designated main-story units; approximately 46,299 scene-body words; 9 integrated legacy source sections and 3 genuinely optional/alternate sections. Preliminary explicit-choice estimate: 21,802 / 26,135 / 38,273 words (shortest / average / longest). Not a verified route or playtest; 5–6-hour target remains unmet.
+
+
+## Current handoff override — 27 December 2026 (Meera freelance-work scene)
+
+- **C2-59:** new mainline scene, Wednesday 24 June morning at the green path. Meera decides how to respond to a client who has expanded the agreed freelance scope. This is separate from the neighbourhood photo record and its consent rules; Candy does not make the professional decision for her.
+- **Chapter Two inventory:** 49 scene sections; 37 screenplay-designated main-story units; approximately 47,281 scene-body words; 9 integrated legacy source sections and 3 genuinely optional/alternate sections.
+- **Preliminary explicit-choice estimate:** shortest 22,162; average 26,610; longest 39,068 words (about 1h32m / 1h51m / 2h43m at 240 wpm). Still a diagnostic estimate, not a verified route or playtest. The 5–6-hour target remains unmet.
+- **Next:** continue expanding distinct mainline character arcs without turning every interaction into the shared-space project.
+
+
+## Current handoff override — 27 December 2026 (Meera cross-chapter continuity)
+
+- **C2-59 → C4-04:** the June freelance-scope conversation now has a conditional callback in the later August assignment scene. Meera recalls learning to separate original scope from added requests.
+- **Separate clients:** C4-04 is a new enquiry and a different client, not the continuation of the small June job. If C2-59 was missed, C4-04 does not invent a shared memory.
+- **C2-17 / C2-59 schedule:** both are Wednesday-morning green-path scenes, one week apart (17 June and 24 June), not simultaneous events.
+
+
+## Current handoff override — 27 December 2026 (Isha coursework scene)
+
+- **C2-60:** new mainline scene, Saturday 27 June morning at the Shetty home. Isha works on her own visual-communication coursework, distinct from the neighbourhood notice in C2-22. Candy offers an observation but does not edit or approve the work. Kabir is not present; his schedule does not place him at home in this window.
+- **Chapter Two inventory (current):** 51 scene sections; 39 screenplay-designated main-story units; 48,146 section words in the fresh boundary count; 9 integrated legacy source sections and 3 genuinely optional/alternate sections. This supersedes earlier 50/38/48,181 and 12-optional counts.
+- **Preliminary explicit-choice estimate:** shortest 22,593; average 27,115; longest 39,788 words (about 1h34m / 1h53m / 2h46m at 240 wpm). The approved 5–6-hour target remains unmet.
+- **Next:** continue developing distinct character progression, not padding or repeating the shared-space theme.
+
+
+## Current handoff override — 27 December 2026 (Isha cross-chapter continuity)
+
+- **C2-60 → C3-06 → C3-19:** one continuous college visual-communication project. C2-60 introduces Isha's personal page and first distance test; C3-06 tests the printed proof; C3-19 completes the usable version after group feedback.
+- **C2-22:** remains a separate optional neighbourhood-notice design scene. It is not a prerequisite for the college project.
+- **Agency:** Isha owns the design and group recommendation. Candy may offer observations but never becomes the editor or decision-maker.
+
+
+## Current handoff override — 28 December 2026 (Chapter Four choice cadence)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR [#224](https://github.com/candy222006/the-neighbours-remaster/pull/224), still open/draft/unmerged at this update.
+- **Change:** revised `docs/CHAPTER-4-SCRIPT.md`, scene C4-08 — “A room for one afternoon”. Removed its implied three-option dialogue list and replaced it with continuous conversation between Lakshmi, Ajji and Candy. Corrected an unsupported reference to Nandini's cooking-experiment ratings; the notebook is Lakshmi's.
+- **Choice contract:** Chapter Four retains exactly three major player-facing story-choice moments as declared in its chapter map: C4-04, C4-17 and C4-19. C4-08 is not a fourth menu. No new flags or runtime behavior are proposed.
+- **Audit:** appended the correction to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. Files changed in this task: `docs/CHAPTER-4-SCRIPT.md`, `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`, and this handoff.
+- **Verification:** PR #224 exact-head workflow run #52164433321 passed on head `e8c72f1e98629aeb5f3717e16e493a4932228987` before this documentation-only commit. No claim is made about CI on the new commit until a new exact-head run completes. No runtime build, manual playthrough, Android-device test or APK is claimed.
+- **Next step for Avi:** continue the chapter-by-chapter route/choice audit, beginning with Chapter Five: compare its declared choice map against every visible `CHOICE`/option block, remove unintended routine menus, and check that each of its mainline scenes advances a distinct character or campaign thread. Then proceed through Chapters Six and Seven and update this handoff again with the next concrete task. Environment-asset ownership remains Avi's responsibility; do not let this story audit erase the separate environment-asset inventory and production workstream.
+- **Creative authority:** Candy is the project owner/final authority; Avi is creative director with creative control over the game's overall direction, story, world presentation and environment art. Mira owns feature/system implementation. Do not review Mira's systems before Candy explicitly authorizes that phase.
+
+
+## Current handoff override — 28 December 2026 (Chapter Five choice-cadence audit)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open/draft/unmerged.
+- **Audit:** compared the Chapter Five declared two-choice map with all explicit `**CHOICE**` markers in `docs/CHAPTER-5-SCRIPT.md`. Exactly two markers are present, matching C5-11 and C5-14. No change was needed. Both choices leave responsibility and decision authority with the residents; Candy's response does not create a permanent duty or rota.
+- **Documentation:** appended the audit result to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. No runtime or screenplay text changed in this check.
+- **Verification:** source-text inspection only. No tests/build/CI/playthrough/device/APK claim is made for this audit.
+- **Next step for Avi:** audit Chapter Six's declared major-choice map against every explicit choice marker and any implied menu-like option lists. Preserve its quiet seasonal tone and the grandparents' independent authority over their outing. After that, audit Chapter Seven and then return to the whole-campaign route/accessibility and duration gap. Environment assets remain Avi-owned creative work and must be tracked as a separate production responsibility, not forgotten or reassigned.
+
+
+## Current handoff override — 28 December 2026 (Chapter Six outing choice consolidation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open/draft/unmerged.
+- **Finding:** C6-12 was counted as one major choice in the chapter map, but the scene asked a second conditional question about where Candy spent the pause after joining. The actual attendance decision was only implied in the setup.
+- **Change:** revised `docs/CHAPTER-6-SCRIPT.md` so C6-12 has one explicit combined attendance decision at the grandparents' home: join them or let them enjoy the outing together. The joined branch no longer has a second menu. The stay-home branch remains first-person and only includes details the grandparents later choose to share. Weather/comfort postponement remains a valid outcome without penalty.
+- **Choice contract:** the chapter retains three major choice points: C6-07, C6-11 and C6-12. The change is screenplay-only; no runtime flags or behavior are claimed.
+- **Documentation:** the correction is recorded in `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`.
+- **Verification:** source-level editorial review only. No runtime tests/build/CI/playthrough/device/APK claim is made for this documentation update.
+- **Next step for Avi:** audit Chapter Seven's declared choice map against its actual prompts and implied options, then perform a cross-chapter route/knowledge audit for Chapters Four–Seven. Preserve the open ending and avoid forced life decisions. After that, return to the mandatory-route duration gap and the separate environment-asset inventory/production workstream.
+
+
+## Current handoff override — 28 December 2026 (Chapter Seven choice-cadence audit)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open/draft/unmerged.
+- **Audit:** compared the four declared Chapter Seven choice moments with all explicit `**CHOICE**` markers in `docs/CHAPTER-7-SCRIPT.md`. Exactly four markers match C7-07, C7-12, C7-18 and C7-19. Other scene prompts are labelled flowing dialogue variations, not menus. No screenplay edit was needed for choice count.
+- **Creative guardrail:** the open ending remains intact; no career, education, move-out, permanent-stay or romantic decision is forced on Candy.
+- **Documentation:** appended the audit result to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. Source inspection only; no tests/build/CI/playthrough/device/APK claim is made.
+- **Next step for Avi:** perform a cross-chapter route and knowledge audit across Chapters Four–Seven. Check that each mainline resolution has a normal-playthrough path, later callbacks only use knowledge actually acquired, and missed optional scenes do not become hidden prerequisites. Record concrete gaps and fix them in the master scripts before claiming the campaign route is consolidated. Environment-art production remains Avi-owned and must follow as a tracked workstream, not be silently dropped.
+
+
+## Current handoff override — 28 December 2026 (cross-chapter audit, Chapters Four–Seven)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open/draft/unmerged.
+- **Audit completed:** compared Chapters Four–Seven against the route/knowledge matrix, checking chronology windows, missed-scene recovery, cross-chapter references, actual character knowledge and declared major-choice cadence.
+- **Concrete correction:** `docs/CHAPTER-7-SCRIPT.md`, C7-17 previously assumed a lasting square-layout change from the Chapter Five open-afternoon review. That was not valid across the full set of Chapter Two trial outcomes and the Chapter Five review's reversible-improvement versus keep-the-arrangement possibilities. C7-17 now reflects a retained change only when the actual prior outcome supports it; otherwise it describes the present square neutrally. Candy does not claim knowledge of a review he missed.
+- **Other reviewed protections:** C4-12 recovers Meera's enquiry if C4-04 was missed; C4-19 keeps the Deepa/Kavitha exchange asynchronous; C5-01 preserves all four Chapter Two outcomes; C5-17 handles attended/missed aftermath; C5-20 limits review knowledge; C6-13/C6-16 handle outing occurrence/postponement and Candy's knowledge; C7-02/C7-03/C7-05 gate earlier project/photo/proof callbacks.
+- **Documentation:** recorded the pass and correction in `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`.
+- **Verification:** editorial/source-text inspection only. Chapters Three–Seven remain screenplay-only; no runtime tests, build, playthrough, Android-device test or APK claim is made.
+- **Next step for Avi:** build a full-campaign route inventory and shortest coherent mainline path calculation. Reconcile Chapter One's existing runtime path, Chapter Two's implemented resolver and screenplay candidates, and Chapters Three–Seven's mandatory anchors/recovery branches. Count player-facing dialogue separately from stage directions and mutually exclusive branches. Identify exactly where the eight-hour route is short and which distinct character progression can deepen it without filler or promoting optional scenes. Record the calculated route and the next expansion target here. Environment-art production remains Avi-owned creative work and will receive its own tracked inventory/production pass after the route audit; do not treat this story pass as permission to review Mira's systems/features.
+
+
+## Current handoff override — 28 December 2026 (C2-61 and Ananya project bridge)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open/draft/unmerged.
+- **Mainline expansion:** added C2-61, “The town between showers,” Wednesday 17 June evening at Meera's home. It seeds her independent monsoon photo essay, separate from the shared-square record and C2-59 freelance decision. It contains no player-facing choice and does not make Candy the editor. C3-02 now conditionally recalls the working note only if Candy saw C2-61. Scene body: 1,272 words.
+- **Ananya continuity:** C2-51 now establishes that Ananya will observe the client's room during a busier period before recommending a layout. C3-03 explicitly continues that same client-room project; if C2-51 was missed, C3-03 recovers the brief without false shared knowledge. C3-11 and C3-17 continue the client decision/handoff. This is separate from Ananya's shared-square layout scenes C2-19/C2-46.
+- **Counts/docs:** Chapter Two screenplay inventory is approximately 48,146 scene-body words across 39 designated mainline units, plus 9 integrated legacy source sections and 3 genuinely optional/alternate sections. The previous 22,593 shortest explicit-choice estimate has not been recalculated after C2-61. Updated `docs/CAMPAIGN-ROUTE-INVENTORY.md`, `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`, `docs/LONGFORM-NARRATIVE-CAMPAIGN.md`, `docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md`, and `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`.
+- **Runtime status:** no runtime scene key, resolver, schedule, flag, save data or tests were changed. C2-61 is screenplay-only and must be reconciled with the legacy optional C2-05 Meera event at the same Wednesday-evening home availability before runtime implementation.
+- **Verification:** editorial/source-text review only. No CI/build/playthrough/device/APK claim is made for these screenplay/documentation commits.
+- **Next step for Avi:** perform a fresh parser-based Chapter Two route calculation including C2-61, classifying the 39 mainline units by actual route accessibility and separating player-visible narration/dialogue from stage directions, author notes, conditional recovery and mutually exclusive responses. Then continue deepening the mainline where the shortest coherent route is still thin. Environment-art production remains Avi-owned and must be tracked as a separate workstream; do not review Mira's systems/features until Candy explicitly authorizes that phase.
+
+
+## Current handoff override — 28 December 2026 (Chapter Two parser correction)
+
+- **Correction:** the earlier 49,453-word Chapter Two mainline inventory was an additive estimate and is superseded. A fresh section-boundary parser counts **48,146 words across 39 designated mainline sections**, including C2-61. This includes mutually exclusive branches, stage directions, metadata and continuity notes; it is not a player-facing route count. The previous 22,593-word shortest explicit-choice estimate predates C2-61 and remains provisional.
+- **Next step for Avi:** calculate a fresh Chapter Two shortest coherent route with the new C2-61 conditional scene, using the 39-unit classification and separating player-visible narration/dialogue from author notes, stage directions and exclusive responses. Then identify the next distinct mainline expansion rather than expanding scenes merely because they are short. Continue story-only; environment-art production remains Avi-owned and Mira's systems/features remain outside review until Candy authorizes it.
+
+
+## Current handoff override — 28 December 2026 (provisional route estimate after C2-61)
+
+- **Provisional Chapter Two route:** the earlier mechanical pass was 22,593 shortest / 27,115 average / 39,788 longest. Adding C2-61's full 1,272 section words gives 23,865 / 28,387 / 41,060 (about 1 h 39 min / 1 h 58 min / 2 h 51 min at 240 wpm). This is additive only, not a fresh parser run; the section includes continuity text and its conditional availability/missed-scene path still needs modelling.
+- **Next step for Avi:** build and run a fresh Chapter Two route parser that isolates player-visible narration/dialogue, excludes author notes and continuity metadata, chooses one branch per explicit choice, and respects mutually exclusive outcomes, first-meeting recovery and the C2-61 Meera-introduction condition. Report shortest, representative and longest coherent routes separately. Then choose the next mainline expansion based on the actual thin point. Keep environment art on Avi's responsibility list; do not review Mira's feature/system work before Candy authorizes that phase.
+
+
+## Current handoff override — 28 December 2026 (Chapter Two first-pass route and hidden-choice corrections)
+
+- **Choice cadence:** Chapter Two retains seven major player-facing choices: C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60. C2-48/C2-37 no longer make Tara's rehearsal decision depend on Candy's unselected dialogue response; Tara independently brings both versions to rehearsal. C2-59 leaves Meera's freelance decision to Meera. C2-53 leaves Devika's work boundary to Devika. No extra menus or hidden player-choice flags are introduced.
+- **First-pass route parser:** 24,405 shortest / 25,280 average / 27,799 longest section words (about 1 h 42 min / 1 h 45 min / 1 h 56 min at 240 wpm). It selects one option per seven choices, excludes non-prompt flowing variations, counts only C2-28 afternoon and uses C2-14's completed-C2-12 close. It still includes unresolved conditional/recovery text and stage directions; it is not a verified route or player-facing word count.
+- **Next step for Avi:** refine the Chapter Two parser to model the conditional branches scene by scene: first-meeting recovery, C2-26's mutually exclusive Rohan callback, C2-28's outcome-specific close, C2-47's Meera/Isha callbacks, and all attended/missed paths. Report a true shortest coherent route separately from the current explicit-choice-only estimate. Then expand the most important mandatory arc where the route remains thin. Environment-art direction/production remains Avi-owned; do not review Mira's systems/features before Candy authorizes that phase.
+
+
+## Current handoff override — 28 December 2026 (refined route count and next expansion)
+
+- **PR / branch:** PR #224, `story/chapter-three-first-draft`, open/draft/unmerged. The exact-head workflow for the prior head `e2f9c46deedd368d31ea4264fdbc0136ada47796` completed successfully. New commits after that head require their own exact-head verification.
+- **C2-28:** expanded the Sunday 28 June afternoon busy-view segment by 566 words. It adds a grounded noticeboard exchange and observations of the occupied bench, a child using the open patch and the route when two people pass. No new named character, major choice, permanent layout or Candy responsibility was added.
+- **Refined route parser:** previous 24,405 / 25,280 / 27,799 figures are superseded due to parser errors with numbered choices and conditional sections. Current estimates across all 39 designated mainline units: **37,397 shortest / 37,770 representative / 38,140 longest** route-text words (about 2 h 36 min / 2 h 37 min / 2 h 39 min at 240 wpm). Method: one branch at each of seven major choices; one selected response per non-menu flowing-dialogue variation; prior-scene callback states applied; completed C2-12 and C2-14 path included; optional C2-04/C2-13/C2-41 and C2-28 morning segment excluded. Assumes all three core shared-space residents are introduced/available for C2-01/C2-12 and that all 39 designated mainline units are experienced. This is a screenplay route-text estimate, not runtime simulation or measured playtime; rendered narration is not perfectly separable from action-style prose.
+- **Duration gap:** the approved Chapter Two minimum is 72,000 words. The shortest route-text estimate is still **34,603 words short**. The 5–6-hour target is not complete.
+- **Next step for Avi:** deepen C2-36, “The day before the trial,” only where it can add a distinct Candy-perspective observation and emotional understanding without turning him into an organiser or repeating C2-29/C2-23/C2-28. Then audit the next thinnest mainline scenes and continue route expansion toward the 72,000-word minimum. Environment-art direction and production remain Avi-owned; do not review Mira's feature/system work until Candy explicitly authorizes that phase.
+- **Verification:** source-text/parser review and screenplay edit only. No runtime integration, tests, build, playthrough, device or APK claim is made.
+
+
+## Latest Chapter Two route update — 28 December 2026
+
+Two unbranched mainline additions increased the refined route baseline by 697 words: C2-36 gained a 301-word noticeboard encounter that keeps Candy an ordinary passer-by, and C2-48 gained a 396-word rehearsal-process beat that deepens Tara's distinction between listening alone and playing with the group. Current selected-branch route-text estimates are **38,094 shortest / 38,467 representative / 38,837 longest** (about **2 h 39 min / 2 h 40 min / 2 h 42 min** at 240 wpm). The full screenplay-section inventory is **49,388 words** across 39 designated mainline units, including all branches and author-facing text.
+
+The 72,000-word Chapter Two minimum remains **33,906 words above the shortest estimate**. These are screenplay estimates, not runtime simulation or timed playthrough results. Continue meaningful mainline development; do not count optional content or add repetitive filler.
+
+
+## Current handoff override — 28 December 2026 (C2-36 and C2-48 expansions)
+
+- **Story edits:** C2-28 afternoon gained 566 words; C2-36 gained 301 words with a brief passer-by exchange about the temporary notice (Candy explains only what is written and does not become a spokesperson); C2-48 gained 396 words clarifying Tara's creative problem and why the transition must be heard with the group. These additions create no extra major choices, flags, named residents, duties or permanent decisions.
+- **Current route estimate:** baseline 37,397 / 37,770 / 38,140 plus 697 unbranched words = **38,094 shortest / 38,467 representative / 38,837 longest** selected-branch route text (about 2 h 39 min / 2 h 40 min / 2 h 42 min at 240 wpm). Full-section inventory: **49,388 words** across 39 designated mainline units. The route count assumes the full 39-unit route and the documented introduction/callback states; it is not a runtime simulation or timed playthrough.
+- **Duration gap:** shortest route-text estimate remains **33,906 words below** the 72,000-word minimum for Chapter Two. The 5–6-hour target is still unmet.
+- **Next step for Avi:** deepen C2-23, “The rain changes the route,” by adding a distinct rainy-day perspective on how the square and approach are used, without turning a wet-surface observation into a technical diagnosis or repeating C2-29's shade observation, C2-36's notice encounter or C2-28's busy-hour review. Then continue through the remaining short mainline scenes where a genuine new observation or character consequence can be added. Environment-art direction and production remain Avi-owned; do not review Mira's feature/system work until Candy explicitly authorizes that phase.
+- **Verification:** screenplay and route-documentation edits only. No runtime integration, tests, build, playthrough, device or APK claim is made.
+
+
+## Current handoff override — 28 December 2026 (C2-23 rainy-route addition)
+
+- **C2-23:** added a 136-word exchange with an unnamed passer-by who asks whether the wet patch is deep. Candy does not guess or give a safety assessment; he says what he can and cannot see, and the passer-by chooses the wider approach. No repair diagnosis, report duty, named NPC or persistent flag is added.
+- **Current route estimate:** after C2-28 (+566), C2-36 (+301), C2-48 (+396) and C2-23 (+136), selected-branch route text is **38,230 shortest / 38,603 representative / 38,973 longest** (about 2 h 39 min / 2 h 41 min / 2 h 42 min at 240 wpm). Full-section inventory: **49,524 words**. The shortest route-text estimate remains **33,770 words below** the 72,000-word minimum. This is not a runtime simulation or measured playthrough.
+- **Next step for Avi:** deepen C2-29, “The edge of the shade,” only if a distinct observation or small interaction adds to Candy's understanding of brief pauses and non-seat uses of the square. Keep it distinct from C2-23's rain route, C2-36's notice exchange and C2-28's busy-hour review. Then continue the shortest mainline gaps without adding repeated observations or extra menus. Environment-art direction/production remains Avi-owned; do not review Mira's feature/system work until Candy explicitly authorizes that phase.
+- **Verification:** screenplay and route-documentation edits only. No runtime integration, tests, build, playthrough, device or APK claim is made.
+
+
+## Current handoff override — 28 December 2026 (C2-29 shade observation)
+
+- **C2-29:** added a 192-word quiet interaction in which two unnamed passers-by use the tree-side shade for brief pauses without taking the bench. It reinforces the distinct point that the square supports short pauses as well as sitting. No new named NPC, designated waiting area, relationship flag or permanent layout is created.
+- **Current route estimate:** after C2-28 (+566), C2-36 (+301), C2-48 (+396), C2-23 (+136) and C2-29 (+192), selected-branch route text is **38,422 shortest / 38,795 representative / 39,165 longest** (about 2 h 40 min / 2 h 42 min / 2 h 43 min at 240 wpm). Full-section inventory: **49,716 words**. The shortest estimate remains **33,578 words below** the 72,000-word minimum. This is not a runtime simulation or measured playthrough.
+- **Next step for Avi:** expand C2-25, “The message for people who are busy,” by deepening the human meaning of Kavitha and Sandeep's written availability note without repeating C2-45's conversation about their schedules or C2-43's agreement wording. Keep the note self-contained, do not invent a contact channel, and preserve the principle that absence is not consent. Then continue the mainline expansion where a distinct story consequence is missing. Environment-art direction/production remains Avi-owned; do not review Mira's feature/system work until Candy explicitly authorizes that phase.
+- **Verification:** screenplay and route-documentation edits only. No runtime integration, tests, build, playthrough, device or APK claim is made.
+
+
+## Current handoff override — 28 December 2026 (Chapter Two route parser correction and story expansion)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open/draft/unmerged at last check. Exact-head CI must be refreshed before any merge claim.
+- **Corrected content sweep:** 38,576 shortest / 38,760 representative / 38,832 longest words across all 39 designated mainline Chapter Two scene units (about 2 h 41 min / 2 h 42 min / 2 h 42 min at 240 wpm). This assumes all 39 scenes are attended, both C2-28 periods are visited, one branch is selected at each of seven major choices, one conditional callback path is used, and the full authored cast is present at C2-01/C2-12. It excludes writer-only flowing-dialogue variations, first-meeting recovery alternatives, author/continuity notes, optional C2-04/C2-13/C2-41 and integrated legacy source sections. **It is a full-attendance content sweep, not a mandatory/typical route or measured playtime.** Actual play can be shorter. The earlier 24,405 / 25,280 / 27,799 first-pass result was undercounted because the parser skipped later scene content after some variation blocks; it is superseded.
+- **Choice/knowledge corrections:** seven major choices remain unchanged. C2-14 distinguishes not completing C2-12 from missing the entire shared-space thread. Meera recovery: C2-17 → C2-28 reuse → C2-47 final fallback. Rohan: C2-58 intro → C2-26 reuse and one invitation callback. Tara: C2-48 intro → C2-37 reuse and one rehearsal recap. Isha: C2-49 intro → C2-60 reuse; C2-22 callback requires an actual conversation, not notice-only attendance. C2-47 selects one consent recap and one Isha callback; C2-21 selects one C2-44 callback. C2-28 has one selected outcome matching the four actual options.
+- **Recent mainline writing:** expanded C2-26's shared game activity, C2-48's rehearsal reasoning, C2-45's Kavitha/Sandeep routines, C2-57's family call, C2-59's Meera work boundary and C2-60's Isha design test. No new major choice menus were added.
+- **Target status:** Chapter Two's documented 5–6-hour content target remains unmet by approximately 33,400–47,800 words. Do not pad with repeated square discussions, promote duplicate optional material or present the full-attendance sweep as a guaranteed playthrough.
+- **Next step for Avi:** deepen Meera's independent photo-essay progression from C2-61, then extend Ananya's client-room progression without conflating it with her shared-square design work. Continue the family and younger-resident arcs only where a distinct character decision or consequence is missing. Re-run the same parser after each meaningful batch. Avi remains creative director and owns environment-art direction/production; the repo's production gate for environment art still applies. Do not review Mira's systems/features until Candy explicitly authorizes that phase.
+
+
+## Current handoff override — 28 December 2026 (C2-25 note and C2-57 family depth)
+
+- **C2-25:** the noticeboard scene now reproduces Kavitha and Sandeep's short availability note verbatim in the story, making it independently understandable without inventing a contact channel or new meeting.
+- **C2-57:** added 575 words showing Nandini's independent room-corner/course exploration and Amma's own evening walk and neighbourly friendship. Nandini owns her design decision; Candy is not asked to design or motivate her. Amma's walk is a personal moment, not a new obligation or scheduled recurring flag.
+- **Current route estimate:** after C2-28 (+566), C2-36 (+301), C2-48 (+396), C2-23 (+136), C2-29 (+192), C2-25 (+44) and C2-57 (+575), selected-branch route text is **39,041 shortest / 39,414 representative / 39,784 longest** (about 2 h 46 min / 2 h 44 min / 2 h 46 min at 240 wpm). Full-section inventory: **50,335 words**. The shortest estimate remains **32,959 words below** the 72,000-word minimum. This is not a runtime simulation or measured playthrough.
+- **Next step for Avi:** deepen C2-60, “A page that belongs to her,” by making Isha's design problem and her own decision-making more legible while preserving the boundary that Candy is a sounding board, not her editor. Keep it distinct from C2-22's optional neighbourhood noticeboard exercise; Isha's college coursework must remain hers and should continue into C3-06/C3-19. Then continue the route's remaining character-arc gaps. Environment-art direction/production remains Avi-owned; do not review Mira's feature/system work until Candy explicitly authorizes that phase.
+- **Verification:** screenplay and route-documentation edits only. No runtime integration, tests, build, playthrough, device or APK claim is made.
+
+
+## Current handoff override — 28 December 2026 (C2-60 design-process expansion)
+
+- **C2-60:** added 222 words showing Isha's own thumbnail/doorway design tests, separating visual hierarchy from legibility. Removed the implied second question asking Candy to choose which version to remember; the scene keeps its one declared major choice. Isha owns the coursework and final design; Candy is a sounding board, not her editor.
+- **Current route estimate:** after C2-28 (+566), C2-36 (+301), C2-48 (+396), C2-23 (+136), C2-29 (+192), C2-25 (+44), C2-57 (+575) and C2-60 (+222), selected-branch route text is **39,333 shortest / 39,657 representative / 40,012 longest** (about 2 h 44 min / 2 h 45 min / 2 h 47 min at 240 wpm). Full-section inventory: **50,571 words**. The shortest estimate remains **32,667 words below** the 72,000-word minimum. This is not a runtime simulation or measured playthrough.
+- **Next step for Avi:** deepen C2-59, “The work she hasn't agreed to,” by showing Meera's professional boundary and independent creative life with more specificity, without repeating C2-61's personal monsoon essay or the shared-space photo record. Keep the client's identity, fee and future contract unspecified; Meera decides for herself and Candy does not become her business adviser.
+- **Environment / feature boundary:** environment-art direction and production remain Avi-owned, but the repository's uploaded-art hold still applies until Candy explicitly lifts it. Do not inspect or generate uploaded character art while that hold remains. Do not review Mira's feature/system work until Candy explicitly authorizes that phase.
+- **Verification:** screenplay and route-documentation edits only. No runtime integration, tests, build, playthrough, device or APK claim is made.
+
+
+## Current handoff override — 28 December 2026 (latest Chapter Two expansion)
+
+- **Current content sweep:** 40,045 shortest / 40,229 representative / 40,301 longest words across all 39 designated mainline units (about 2 h 47 min / 2 h 48 min / 2 h 48 min at 240 wpm). Full-attendance content sweep only: all scenes attended, both C2-28 periods, one branch per seven major choices, one applicable callback per state, full authored cast at C2-01/C2-12. Excludes writer-only flowing variations, first-meeting recovery alternatives, author/continuity notes, optional C2-04/C2-13/C2-41 and integrated legacy material. Not a mandatory/typical route or measured playtime. This supersedes 38,576 / 38,760 / 38,832.
+- **Recent story expansions:** C2-19 Ananya's lived-in family home; C2-26 Rohan/Candy cooperative game; C2-45 Kavitha/Sandeep work/family rhythms; C2-48 Tara's musical reasoning; C2-51 Ananya's sample/light evaluation; C2-57 family call; C2-59 Meera's work boundary; C2-60 Isha's design test; C2-61 Meera's first photo-essay sequence. No new major choice menus.
+- **Target status:** Chapter Two remains approximately 31,955–46,099 words short of its documented 5–6-hour content target. Continue meaningful expansion; no padding or repeated square debates.
+- **Next step for Avi:** expand C2-53 Devika's work-boundary arc and C2-42 Deepa's plant/routine arc only where a distinct personal consequence can be added; then recalculate with the same parser. After those, reassess remaining Chapter Two arcs and route accessibility. Environment-art direction/production remains Avi-owned, subject to the repo's current production gate. Do not review Mira's systems/features until Candy explicitly authorizes that phase.
+
+
+## Current handoff override — 28 December 2026 (C2-53 outcome alignment)
+
+- **C2-53:** corrected four non-menu dialogue variations so all lead to Devika's independent decision to acknowledge the client's message and review the actual question tomorrow. The variations no longer create conflicting outcomes; Candy's response changes tone only.
+- **C2-42:** reviewed. Deepa's school-folder perspective and plant-care boundary already provide a distinct personal consequence; no extra expansion was added because further shade/plant discussion would repeat the square thread.
+- **Current route estimate:** the C2-53 variation correction adds five net manuscript words. Selected-branch route text is **39,333 shortest / 39,657 representative / 40,012 longest** (about 2 h 44 min / 2 h 45 min / 2 h 47 min at 240 wpm). Full-section inventory: **50,571 words**. The shortest estimate remains **32,667 words below** the 72,000-word minimum. This is not a runtime simulation or measured playthrough.
+- **Next step for Avi:** deepen C2-59, “The work she hasn't agreed to,” only where it can add a distinct professional or personal consequence. Keep it separate from C2-61's monsoon photo essay and the shared-square photography. Meera owns the decision; Candy is not her business adviser. Then continue route expansion through remaining mainline character arcs. Environment-art direction/production remains Avi-owned, subject to the repository's uploaded-art hold. Do not review Mira's systems/features until Candy explicitly authorizes that phase.
+- **Verification:** screenplay and documentation edits only. No runtime integration, tests, build, playthrough, device or APK claim is made.
+
+
+## Current handoff override — 28 December 2026 (C2-59 review and next target)
+
+- **C2-53:** its four writer-only dialogue variations now converge on Devika's independent action: she acknowledges the message and reviews the substantive question tomorrow. Candy's response changes tone only.
+- **C2-42:** reviewed and left unchanged; Deepa's school-work perspective and plant-care boundary already have a distinct consequence, and further expansion would repeat the square's shade/plant discussion.
+- **C2-59:** reviewed and left unchanged for now. Meera's professional boundary, unchanged original delivery, separate scope for extra work and return to her own personal photography are already clear. This remains distinct from the shared-space photo record and C2-61's monsoon essay. Do not inflate it with another restatement of the same boundary.
+- **Current route estimate:** 39,333 shortest / 39,657 representative / 40,012 longest selected-branch route-text words (about 2 h 44 min / 2 h 45 min / 2 h 47 min at 240 wpm). Full-section inventory: 50,571 words. The shortest estimate remains 32,667 words below the 72,000-word Chapter Two minimum. This is a screenplay estimate, not a runtime simulation or timed playthrough.
+- **Next step for Avi:** audit C2-54, “The last tray isn't the last batch,” for whether Kavya's decision to make a smaller second batch is independently legible even if Candy does not ask about it. If the outcome currently depends on an optional conversational prompt, make the decision visible without adding a player menu or making Candy responsible for bakery operations. Then continue with the next mainline character arc that has a genuine missing consequence.
+- **Environment / feature boundary:** environment-art direction and production remain Avi-owned, subject to the repository's uploaded-art hold. Do not inspect or generate uploaded character art while that hold remains. Do not review Mira's systems/features until Candy explicitly authorizes that phase.
+- **Verification:** narrative review and documentation only. No runtime integration, tests, build, playthrough, device or APK claim is made.
+
+
+## Current handoff override — 28 December 2026 (selected-path parser and prologue priority)
+
+- **Current Chapter Two parser:** 40,710 shortest / 41,016 representative / 41,252 longest words (about 2 h 50 min / 2 h 51 min / 2 h 52 min at 240 wpm). The parser selects one response from each of 28 `FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT` blocks, one branch at each of seven major choices, and one attended callback per state. It includes all 39 designated mainline units, C2-28 afternoon only; excludes first-meeting recovery alternatives, author/continuity notes, everyday-activity outcomes, optional C2-04/C2-13/C2-41 and integrated legacy material.
+- **Caveat:** this is a full scheduled-mainline selected-path estimate, not a guaranteed/typical route or measured playtime. It assumes all 39 scenes are attended and full cast availability at C2-01/C2-12. It supersedes the 40,045 alternative count and older 39,333/39,657/40,012 baseline. Chapter Two's 5–6-hour normal-playthrough target remains at least 31,290–45,148 words away; missed scenes increase the gap.
+- **Recent expansions:** C2-19, C2-26, C2-45, C2-48, C2-51, C2-57, C2-59, C2-60 and C2-61. No new major choice menus. C2-53 and C2-42 were reviewed; their current content is already distinct and should not be padded.
+- **Next step for Avi:** audit and revise `docs/PROLOGUE-INTRO-AUDIT.md` and the Chapter One opening so the reason Candy came to his grandparents' home is specific, clear and emotionally grounded before the first major conversation. Preserve Candy's agency and the family's own lives; do not default to a generic “needs a break” explanation without support from the established canon. Then return to Chapter Two mainline expansion. Avi remains creative director and owns environment-art direction/production, subject to the repo's current production gate. Do not review Mira's systems/features until Candy explicitly authorizes that phase.
+
+
+## Current handoff override — 28 December 2026 (C2-54 and C2-55)
+
+- **C2-54:** Kavya's smaller-second-batch decision is now explicit in the mainline scene, independent of whether Candy asks an optional follow-up. It remains her business decision, based on afternoon demand and avoiding waste; Candy's purchase does not determine it.
+- **C2-55:** corrected Ajja's continuity note to his Monday/Wednesday/Friday afternoon lake-walk routine, with Sunday when the week allows. The Friday-afternoon scene now matches the established routine.
+- **Current route estimate:** the C2-54 change adds 60 words to the shortest path and 16 to representative/longer paths. Selected-branch route text is **39,333 shortest / 39,657 representative / 40,012 longest** (about 2 h 44 min / 2 h 45 min / 2 h 47 min at 240 wpm). Full-section inventory: **50,571 words**. The shortest estimate remains **32,667 words below** the 72,000-word minimum. This is not a runtime simulation or timed playthrough.
+- **Next step for Avi:** reconcile the five unintegrated Chapter Two candidates C2-M01 through C2-M05 in `docs/CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` against the current master script and schedule. Reject or hold duplicate/ineligible material rather than stacking it: C2-M01 has a five-resident cast with no confirmed shared window; C2-M02/M03 overlap the existing square-use and busy-hour scenes; C2-M04 risks creating an unapproved contact channel and overlaps C2-22; C2-M05 introduces a new exception process that needs a distinct, schedule-valid trigger. Record which material is genuinely worth adapting before adding any new scene.
+- **Environment / feature boundary:** environment-art direction and production remain Avi-owned, subject to the repository's uploaded-art hold. Do not inspect or generate uploaded character art while that hold remains. Do not review Mira's systems/features until Candy explicitly authorizes that phase.
+- **Verification:** screenplay and documentation edits only. No runtime integration, tests, build, playthrough, device or APK claim is made.
+
+
+## Current handoff override — 28 December 2026 (Chapter One prologue draft)
+
+- **Completed:** drafted P01–P04 in `docs/CHAPTER-1-SCRIPT.md`. The reason for the stay is now explicit and canon-safe: the grandparents invited Candy to stay for several weeks, he accepted willingly, and Amma/Nandini support it. The opening motivation anchor records one of three lenses (unhurried time with grandparents, seeing the neighbourhood as it is now, or a different everyday rhythm); it is not a fifth major choice or a route gate.
+- **Arrival revision:** rewrote M01–M05 to carry the longer-stay context, give Ajja/Ajji specific family familiarity, prepare the room for an extended stay, and remove low-information arrival/greeting/coffee/town-question menus. The four central Chapter One choices remain unchanged.
+- **Runtime boundary:** no runtime code, scene keys, flags, save data or tests changed. The executable story still starts at `arrival`. `stay_motivation` is a screenplay placeholder only. Do not claim the prologue is playable.
+- **Next step for Avi:** audit the new prologue and Monday opening against the Chapter One Sunday reflection and Chapter Two callbacks. Ensure the motivation is acknowledged once, naturally, with no hidden branch or repetitive callback; check that no later scene assumes the player selected one motivation. Then continue the campaign's mainline expansion and route-length work. Keep dialogue polish and Kannada proofreading deferred until the stories are stitched. Environment art remains Avi-owned under the current production gate; do not review Mira's systems/features before Candy authorizes that phase.
+
+
+## Current handoff override — 28 December 2026 (prologue continuity audit complete)
+
+- **Prologue continuity:** P02's `stay_motivation` is acknowledged once at M02 gate. Chapter One U04/U05 and Chapters Two–Seven do not assume or repeat it. It is a framing memory only, not a route gate or personality label. P04 ends before the residential turn; M01 shows the turn once.
+- **Next step for Avi:** return to Chapter Two mainline expansion. Prioritize genuine missing character progression, not length padding; C2-53 and C2-42 were reviewed and should remain unchanged. Re-run the selected-path parser after each meaningful batch and keep the 5–6-hour normal-playthrough target visible. The Chapter One prologue remains screenplay-only; runtime reconciliation and dialogue polish stay deferred until the campaign is stitched.
+- **Creative responsibilities:** Avi remains creative director and owns environment-art direction/production under the repository's current production gate. Do not review Mira's systems/features until Candy explicitly authorizes that phase.
+
+
+## Current handoff override — 28 December 2026 (companion-scene disposition)
+
+- **Chapter Two companion review:** C2-N01 duplicates the existing Ananya/Devika wording arc; C2-N02 is not schedule-grounded; C2-N03 is a useful but optional Kiran/Rohan path encounter with no verified shared availability window; C2-N04 is a Week Three follow-up to C2-20; C2-N05 is a small household preference without a new mainline consequence. All remain optional source material. Do not promote them merely to inflate duration.
+- **Next step for Avi:** continue Chapter Two mainline expansion only where a distinct character decision, relationship shift or consequence is missing. Preserve the 5–6-hour normal-playthrough target and keep the route parser current. The Chapter One prologue screenplay and its one-time motivation callback are drafted and audited; runtime remains unchanged. Dialogue polish remains deferred until campaign stitching.
+
+
+## Current handoff override — 28 December 2026 (Chapter One prologue drafted)
+
+- **Prologue screenplay:** P01–P03 are now written into docs/CHAPTER-1-SCRIPT.md; P04 hands off to existing M01. P01 establishes the agreed several-week invitation from Ajja/Ajji, Candy's willing acceptance and the absence of any crisis or care-taking premise. One motivation choice (grandparents / neighbourhood / different everyday rhythm) is central story choice #1 of the four-choice Chapter One target. P02 is a flowing Amma/Nandini family exchange with no menu; P03 is a calm departure with no menu.
+- **Payoff:** M02 gate callback and U04 first-week close each acknowledge the P01 motivation with one short line. The motivation is a memory lens only, not a relationship score or route gate.
+- **Runtime boundary:** src/story/chapter-1.ts remains unchanged and still begins at arrival. The screenplay's stay_motivation marker is not a runtime flag. No runtime keys, progression, save data, tests, build or playthrough changes are claimed. The prologue is not playable yet.
+- **Choice cadence:** Chapter One's four central story choices are now prologue motivation, Saturday contribution, Saturday support response and Sunday closing reflection. Friday/Saturday gathering participation and Sunday family/solo/home remain activity/social decisions, not extra major dialogue choices.
+- **Next step for Avi:** perform a narrow cross-chapter knowledge/continuity check for the new P01 motivation: verify the M02 and U04 callbacks are consistent with the three motivation routes, do not imply experiences Candy has not had, and do not add a second motivation menu. Then continue stitching the remaining chapter stories. Full dialogue voice polish and Kannada proofreading remain deferred until the campaign is stitched. Environment-art direction/production remains Avi-owned, subject to the uploaded-art hold; do not review Mira's systems/features until Candy explicitly authorizes that phase.
+- **Verification:** screenplay/documentation edits only. No runtime implementation, tests, build, playthrough, device or APK claim is made.
+
+
+## Current handoff override — 28 December 2026 (C2-44 professional-boundary refinement)
+
+- **Completed:** C2-44 in `docs/CHAPTER-2-SCRIPT.md` now shows Kiran replying to a client who asks for a remote assurance from a photograph. He removes speculative wording and sends a careful answer distinguishing what is visible from what requires inspection. Removed a repeated explanatory sentence. This reinforces, rather than duplicates, the later C2-21 application.
+- **Boundaries:** no new choice, flag, client identity, appointment, inspection, repair, promise or runtime change. Documentation/screenplay only. Selected-path parser was not rerun; do not update the prior route estimate from this edit alone.
+- **Next step for Avi:** continue Chapter Two mainline expansion by checking whether Ananya's independent interior-design client arc has a meaningful follow-through after C2-51's daylight sample comparison. Only add a follow-up if a distinct client decision can be shown without inventing a named client, schedule presence or outcome. Otherwise choose the next genuine character progression gap. Keep route-duration math separate from raw scene inventory. Environment-art direction/production remains Avi-owned under the current asset hold/production gate; do not review Mira's systems/features until Candy explicitly authorizes that phase.
+- **Verification:** PR #224 remains open and unmerged at the last check; exact-head CI passed before this commit, but must be refreshed for the new head. No build, playthrough, device or APK claim.
+
+
+## Current handoff override — 28 December 2026 (Ananya follow-through and C1 choice-count reconciliation)
+
+- **Ananya arc audit:** no additional Chapter Two scene is needed after C2-51. Its client-room thread already continues in C3-03, reaches a meaningful framing choice in C3-11 and completes the practical handoff in C3-17. C3-03 includes a missed-C2-51 recap. A new C2 follow-up would duplicate or prematurely resolve the next chapter's progression.
+- **Chapter One choice count:** prologue motivation is central story choice 1 of the four-choice editorial target; the remaining three are Saturday contribution, Saturday support response and Sunday closing reflection. It is not a fifth choice. Earlier handoff phrasing that said the four existing choices remained unchanged was imprecise; the narrative audit now records the resolved interpretation.
+- **Next step for Avi:** continue Chapter Two mainline expansion by finding another real character or Candy progression gap, not by adding a redundant Ananya scene. Keep the 72,000-word minimum as a selected-route target, not an aggregate file target; don't claim the route parser has been rerun after the C2-44 addition. Environment art remains Avi-owned under the current production gate; do not review Mira's systems/features until Candy authorizes that phase.

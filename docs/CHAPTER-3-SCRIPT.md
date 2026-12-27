@@ -1,0 +1,1230 @@
+# Chapter Three — Beyond the Residential Lane
+
+**Status:** First screenplay draft; not locked canon and not yet implemented.  
+**Campaign window:** Monday 29 June–Sunday 26 July 2026 (four in-game weeks).  
+**Perspective:** First-person Candy POV.  
+**Language:** English-led, with natural character-specific Kannada-English code-switching.  
+**Story ownership:** Avi / narrative department. This draft uses established characters and locations; any new recurring business, named resident, festival or feature remains out of scope unless separately approved.
+
+---
+
+## Chapter promise
+
+The first two chapters teach Candy the shape of one neighbourhood. Chapter Three lets that neighbourhood lead him outward.
+
+The town is not revealed through a tour or a list of new map pins. It becomes larger because the people Candy knows already have reasons to go elsewhere: work, errands, college, a photograph, a delivery, a walk, a meeting, or simply a change of mind. The same place can feel different when seen from another person's routine.
+
+The chapter's central story follows Meera as she develops a self-directed photographic essay about the town during the monsoon. The project begins as a collection of images she has been making for herself. A possible paid use gives it a practical complication: someone likes the photographs but wants a cleaner, more marketable version of the place. Meera must decide what the work is actually about, which images she has permission to use, and whether the offered opportunity is worth changing the sequence.
+
+This is not a story in which Candy becomes Meera's creative director. He can be a sounding board, a companion on one outing, a useful second pair of eyes, or someone who lets her think aloud without offering an answer. Meera makes the final edit and owns the result.
+
+The ensemble stories move alongside that thread:
+- Ananya has a client brief that looks simple until the actual room and its users disagree with the drawings.
+- Devika has a demanding professional deadline and must decide what she can responsibly take on outside work.
+- Isha has to explain a visual decision to people who do not share her design vocabulary.
+- Rohan and Tara have separate responsibilities around a music-group event; they disagree about preparation without turning it into a friendship crisis.
+- Deepa, Kiran, Ajja and Ajji continue their own routines and offer different perspectives on how the town works.
+- Lakshmi and Nandini's established family-call arcs continue independently. No new call stage is invented here.
+
+The emotional movement is **curiosity → wider perspective → competing expectations → authorship → a more personal sense of place**.
+
+## Structural rules
+
+1. The photo essay is Meera's project. Candy never chooses the final photographs, speaks for her, or promises that another person has consented.
+2. A photograph of an identifiable person is not usable merely because it was taken in a public place. Consent and the subject's comfort must be established in the story before any display or paid use.
+3. A client or editor may request changes, but must not be turned into a villain. Commercial clarity is a real consideration; Meera's decision is hers.
+4. Ananya, Devika, Isha, Rohan and Tara retain independent goals. Their scenes are not errands assigned by Meera.
+5. No optional scene may be required to understand the chapter's central outcome. Missed conversations are not treated as promises made.
+6. Candy may be quiet, decline an outing, or leave early. The chapter must not punish reserved play.
+7. This screenplay is a content-first draft. Schedule windows, event resolver priority, flags and exact runtime integration are deliberately deferred to the later continuity pass.
+
+---
+
+## Chapter-level choice map — 28 December 2026
+
+This is the authoritative interaction plan for the consolidated player-facing chapter. Keep only these three dialogue-choice moments:
+
+- **C3-09 — The request:** Candy's response to Meera's commercial-use offer; the choice changes how he supports her weighing paid work against her personal essay, while Meera retains the decision.
+- **C3-11 — Two layouts, one room:** one consolidated choice about the practical recommendation Ananya should present. The two draft choice blocks become one decision, not two consecutive menus.
+- **C3-12 — The picture that cannot be used:** Candy's response to the consent question; the choice must preserve the subject's right to decline and Meera's final control over her work.
+
+Every other provisional CHOICE block in this first-draft screenplay is response material to be rewritten as continuous dialogue, observation or a natural pause. It must not become a player prompt. Optional attendance and free-roam decisions remain in the world flow and do not need dialogue menus. Do not add prompts merely to make a conversation interactive.
+
+---
+
+# ACT I — THE TOWN OPENS OUT
+
+## C3-01 — Rain on the other side of the lane
+**Window:** Week One, Monday morning; main story anchor.  
+**Location:** Grandparents' home, veranda / living room.  
+**Cast:** Ajja, Ajji; Candy.
+
+Rain has passed during the night. The veranda is damp, but the morning is brightening. Ajja is reading a local paper. Ajji is sorting a small tray of cuttings she has been given.
+
+**AJJI:** Don't put your hand there. The pot is still wet.
+
+**CANDY (thought):** I had only been looking.
+
+**AJJI:** Looking is how people start. Then suddenly there is soil on the newspaper.
+
+Ajja lowers the paper just enough to look over it.
+
+**AJJA:** The road past the market was flooded for a little while. Not badly. It cleared before breakfast.
+
+**CANDY:** You went that far already?
+
+**AJJA:** I went to the junction. The road went the rest of the way without me.
+
+Ajji asks whether Candy has plans for the day. The question is ordinary, not a prompt to accept a quest. She mentions that Deepa had sent over a plant cutting and that the market looked lively after the rain.
+
+Ajja says the market road is slower after rain because people watch where they step. He noticed two uneven stones near the junction and expects the morning crowd to find them before the day dries out. Ajji turns one of the cuttings towards the shade.
+
+**CANDY:** Deepa sent this one?
+
+**AJJI:** Haan. It needs a few days out of direct sun. People see a new leaf and immediately want to celebrate by putting the plant in the brightest place.
+
+Ajja folds the paper. He says the road is walkable, but Candy should not assume every wet patch has disappeared. Ajji reminds him to eat before going out. The morning continues without either grandparent assigning him a destination.
+
+The scene establishes that the town is accessible through ordinary decisions. No route is mandatory.
+
+## C3-02 — A sequence without a title
+
+**Window:** Week One, Wednesday evening; main story anchor.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.  
+**Thread:** The early, self-directed stage of Meera's photographic essay.
+
+If Candy saw C2-61, the small June group of photographs he saw is now part of a larger collection. Meera has kept the working note *After the rain, the day carries on* beside the contact sheets, though she has not adopted it as a title. She may remember his observation that the pictures felt like two different kinds of waiting; it remains a useful impression, not a direction he chose for her. If he missed that visit, she introduces the photographs and the question behind them from the beginning, without claiming they discussed the images earlier.
+
+Meera has prints and contact sheets spread across the table. Several show familiar neighbourhood details, but the newer photographs extend beyond the residential lane: a wet market awning, a bus shelter after rain, a row of closed shutters, a person carrying flowers seen from behind, and a patch of late sunlight on a shop floor.
+
+She is not waiting for Candy. She is working when I arrive.
+
+**MEERA:** Careful. That one is still loose.
+
+I stop before moving the nearest print. The photographs are arranged in small groups, but the groups do not line up. Meera has drawn circles around some frames, arrows between others and question marks beside a few she has not decided whether to keep.
+
+**CANDY:** You have been going all over town.
+
+**MEERA:** Not all over. Enough to realise I keep photographing the same three streets.
+
+She explains that she has been collecting images during the monsoon without deciding what the project is. At first she thought it might be about rain. Now she is less sure.
+
+**MEERA:** Rain is the obvious part. Everyone can photograph rain. I think I'm more interested in what people do around it. What changes, what doesn't.
+
+She shows two frames of the same market entrance, one taken before a shower and one after. The second is less dramatic but has more people moving through it.
+
+**CANDY:** The second one feels like the day kept going.
+
+Meera studies the print again.
+
+**MEERA:** Yes. Less of a headline, more of a day.
+
+She moves to another group: a bus shelter, a shop shutter, a row of sandals outside a doorway. They are all ordinary scenes. Nothing dramatic is happening in any of them.
+
+**MEERA:** These are the ones I keep returning to. I don't know if that's because they're good or because I remember taking them.
+
+She points to the bus shelter. The bench is almost empty. One person has left a little space between themselves and the next person. Another is looking down at a phone. The photograph is not especially beautiful, but Meera keeps placing it near the end of the sequence.
+
+**CANDY:** What made you keep that one?
+
+**MEERA:** The bus was late. Nobody was looking at the road anymore. They had all found something else to do. One person was reading a message, another was counting coins, and the little boy was trying to keep his shoe out of a puddle. It was only a few minutes. I liked that nobody was waiting in quite the same way.
+
+She writes different kinds of waiting beside the frame, then draws a line through the words.
+
+**MEERA:** Too explanatory. I'll leave the note for now.
+
+She turns to another group. A woman is lifting a tarpaulin over a stall. A narrow strip of sunlight lies across the wet road. The same stall appears again after the rain, with the tarpaulin lowered and a customer waiting.
+
+**MEERA:** I keep putting these together because they happened close to each other. But that's not a reason for them to belong together.
+
+**CANDY:** Someone looking at the page won't know they happened close together.
+
+**MEERA:** Exactly. I know the day. They only get the photographs.
+
+She says she has a habit of leaving a selection overnight before deciding whether it still makes sense. The photographs look different when she is no longer remembering the moment she took them. A sequence should work for someone who was not there.
+
+She lays the prints in a new order. The market frames move closer together. The shelter stays near the end, where the quiet moment can interrupt the movement without pretending to explain it. Meera looks at the arrangement from the doorway, then returns to the table and moves one print back.
+
+**MEERA:** I don't think I have a title yet.
+
+A notification appears on her phone. She reads it, then places the phone face down.
+
+**CANDY:** Something important?
+
+**MEERA:** A message asking if I can send a preview. I can. I just don't want to send the first thing that looks finished because someone else has a deadline.
+
+She returns to the photographs. Candy helps gather the loose prints into two neat groups while Meera writes a small note beside the new arrangement. She keeps both versions for another day rather than treating this conversation as the final edit.
+
+**MEERA:** I want to look at it tomorrow when I don't remember exactly why I put everything here.
+
+The contact sheets remain on the table. Meera has not found a title, a client or a final sequence. She has found a question worth following: what can a photograph show about a place without pretending to explain the whole place?
+
+**Continuity and consequence:** This is a main-story introduction to Meera's photo essay. If Candy misses the scene, C3-05's green-path introduction or C3-09's project recap supplies the necessary context before any project-specific response is requested. Candy's observation records only what he notices; he is not a co-author, editor or photographer.
+
+
+## C3-03 — A room that works on paper
+
+**Window:** Week One, Friday morning; main story anchor.  
+**Location:** Ananya's home.  
+**Cast:** Ananya; Candy.  
+**Thread:** Ananya's design work and the gap between the person who commissions a room and the people who use it.
+
+Ananya is comparing a room plan with a set of measurements. This is the client project she first described while checking sample cards at the morning market in Chapter Two. The client originally asked for a room that felt quieter; after Ananya observed the room during a busier part of the day and heard from another household member, the brief has become more specific. It now needs to serve as a study, occasional guest room and quiet space. The drawing looks elegant. The measurements suggest the desk blocks the cupboard when the door is open.
+
+**ANANYA:** On paper, this is a very cooperative room.
+
+**CANDY:** And in real life?
+
+**ANANYA:** In real life, the cupboard refuses to move.
+
+She laughs, then points out that the client keeps describing the room as if only one person will use it. Ananya has asked a few practical questions and received three different answers.
+
+**ANANYA:** I can make a beautiful plan for the person who sent the brief. I need to know whether it will work for the people who actually live there.
+
+A second message has arrived from someone else in the household. They would like a place to work occasionally, but they do not want a permanent desk taking up the floor. Ananya has not answered yet.
+
+**ANANYA:** I thought we had agreed what the room needed to do.
+
+**CANDY:** Maybe the first person was answering for the room, not for everyone using it.
+
+Ananya looks at the message again.
+
+**ANANYA:** That's possible. Or maybe I didn't ask the right person the first time.
+
+She has drawn two alternatives. One gives the second user a proper workstation but makes the room feel crowded. The other uses a fold-away surface, but depends on the room being reset after each use.
+
+**ANANYA:** The second one is clever. I don't know if it is kind.
+
+**CANDY:** Kind?
+
+**ANANYA:** If a room only works when everyone remembers to fold things away perfectly, then the design is asking the people to behave like part of the furniture.
+
+She folds the full-size print along the line where the second desk would sit. She moves a chair to the other side of the room and asks me to imagine opening the cupboard while someone is seated there.
+
+**ANANYA:** Don't tell me whether it looks nice. Tell me whether you can get past it.
+
+I try. The chair is in the way.
+
+**ANANYA:** There. That's the answer I needed.
+
+She moves the chair, then opens the cupboard door fully. The drawing has not changed, but the room is easier to understand when she tests it at the scale of an ordinary movement. She makes a note beside the measurement and circles the door swing.
+
+Ananya says she is going to show both users the alternatives at the same scale. She will ask when they need the room, what they need to reach and which inconvenience they would rather avoid. She will not send a final drawing until she has heard from the person who did not write the original brief.
+
+**ANANYA:** I don't want to design for an imaginary version of a household where everyone uses the room in the same way.
+
+A message arrives from the client asking when they can expect the next version. Ananya replies with a realistic time. She does not promise to finish the plan that morning just because the client has asked.
+
+She keeps the first drawing rather than throwing it away. It is useful as a comparison: attractive, tidy and not quite workable. The next version will not necessarily look as elegant, but it will have to make sense when someone opens a cupboard, moves a chair or needs the room for a different purpose.
+
+**ANANYA:** Sometimes the useful answer is less impressive on the page.
+
+She returns to the measurements. The professional recommendation remains hers, and the household will decide which trade-off they are willing to live with.
+
+**Continuity and consequence:** This main-story scene continues the client-room project introduced in Chapter Two C2-51. If Candy saw C2-51, the sample-card conversation is a shared memory and Ananya can refer to the client's original request for a quieter room. If he missed it, she explains the brief and how it became more specific without claiming they discussed the samples. This scene establishes the measurement problem for C3-11 and C3-17. Candy's observation can help test the drawing, but Ananya owns the professional recommendation.
+
+
+## C3-04 — The professional version of no
+
+**Window:** Week One, Thursday evening; optional.  
+**Location:** Devika's home.  
+**Cast:** Devika; Candy.  
+**Thread:** Devika's work boundary and the ordinary effort of protecting time.
+
+Devika is preparing notes for a professional deadline. Her phone lights up with a message. She reads it, places the phone face down and continues marking a document.
+
+**CANDY:** Busy?
+
+**DEVIKA:** Yes. But I can spare a few minutes.
+
+Beside the document is a handwritten list with three headings: *must do*, *can wait* and *not mine*. She has crossed out two items under the first heading and moved one to the second.
+
+**CANDY:** What's the third one?
+
+**DEVIKA:** The most useful category.
+
+She explains that someone has asked her to look over a matter outside her current work. The request is framed as a quick favour, but the details are incomplete and the person expects an answer before the end of the day.
+
+**DEVIKA:** The phrase "just a quick look" has a remarkable ability to become an entire afternoon.
+
+She is not asking Candy to decide for her. She is working out how to decline without being needlessly abrupt.
+
+She says a professional matter has taken longer than expected. The work itself is manageable. The difficulty is that several people have begun treating her availability as unlimited because she answered one message quickly.
+
+**DEVIKA:** I don't think they're malicious. I think they have learned that if they ask again, sometimes the answer changes.
+
+**CANDY:** Does it?
+
+**DEVIKA:** Sometimes. That's why I have to be careful about what I say.
+
+She shows Candy the wording of a response, not the confidential details of the matter. It is short, polite and specific about when she can return to the request. She is considering whether to send it now or wait until she has completed the work in front of her.
+
+**CANDY:** You already know you don't have the time. Would asking for the full details change that?
+
+**DEVIKA:** No. It would only make the refusal longer.
+
+She looks at the message again. She is not guilty about declining; she is irritated that the other person keeps treating a limit as the opening of a negotiation. The reply can be clear without accusing anyone of bad intent.
+
+She reads the reply again. It does not accuse the other person of taking advantage. It says she cannot review the matter within the requested time and gives a realistic point at which she could respond if the person still needs help.
+
+Devika decides to send the reply now, before she spends another hour rewriting it in her head. She moves the request into the 'not mine' column, then explains that the label is not a judgement of the person who asked. It only means she is not the right person to take the matter on.
+
+She sends the reply, puts the phone face down and returns to the document in front of her.
+
+There is no dramatic confrontation. The person may be disappointed, but Devika has not made a promise she cannot keep.
+
+She leans back and looks at the crossed-out items.
+
+**DEVIKA:** The difficult part is that saying no doesn't always feel like a victory. Sometimes it just means I have an ordinary amount of work left.
+
+She asks Candy what he has been doing that day. If he gives a detailed answer, she listens and asks one follow-up question. If he says not much, she does not turn it into a lecture about productivity.
+
+**DEVIKA:** A day doesn't need a report to count as a day.
+
+She returns to the document. Candy can stay a little longer or leave. The scene's outcome is not a new promise of future legal help. Devika has protected a piece of time for herself.
+
+**Continuity and consequence:** This optional scene is about Devika's own professional workload, not legal advice for Candy. Missing it does not create a false approval or an obligation to help. C3-10 can introduce the later plain-language issue independently.
+
+
+# ACT II — PEOPLE HAVE THEIR OWN PLANS
+
+## C3-05 — A town seen from the market
+
+**Window:** Week Two, Wednesday morning; optional companion outing from Meera's scheduled green-path visit.  
+**Location:** Green path, then the morning market.  
+**Cast:** Meera, Candy; background vendors. If Candy has not met Meera, use the existing first-meeting recovery at the green path before the outing.  
+**Thread:** Meera's photographic research and the difference between observing a place and assuming ownership of its people.
+
+Meera is at the green path when I arrive. She has her camera in her bag, not in her hands. The morning light is soft, and she is looking at the path as if she is trying to decide whether she has seen it properly yet.
+
+If Candy has already met her, she recognises him and asks whether he is heading towards the market. If this is their first meeting because the earlier introduction was missed, she introduces herself and explains that she is a freelance photographer. She has been collecting images during the monsoon, but she is still deciding what the project is about.
+
+**MEERA:** I'm going to the market. Not for a photo walk. I need to buy something, and I want to see the place at this hour.
+
+She asks whether I want to come. If I decline, she goes alone and the main chapter continues. If I join, we take the longer route towards the market.
+
+At the market, Meera takes time before lifting the camera. She watches the movement of customers, the way vendors move crates out of the rain, and the difference between a crowded aisle and a quiet one.
+
+**MEERA:** The first time I came, I took the obvious picture. Flowers, colour, people, everything happening at once.
+
+**CANDY:** What's wrong with that?
+
+**MEERA:** Nothing. It's just the picture everyone expects. I want to see what happens between the obvious moments.
+
+A vendor she knows asks whether the photographs are for an advertisement. Meera says they are still part of a personal project. The vendor is comfortable with a photograph of the flower display, but does not want their face included. Meera accepts the distinction without making a scene.
+
+She puts the camera away again. A person is lifting a tarpaulin over a stack of crates. Someone else is carrying a paper bag with both hands, holding it away from a wet patch on the ground. A worker moves empty crates out of the aisle. The market is not one scene. It is several small tasks happening close enough to interrupt one another.
+
+**MEERA:** I can photograph the flowers. I can ask before including someone. Or I can wait until the aisle clears. I don't have to decide that a busy place means nobody gets a say.
+
+We stop near the edge of the market. Water has gathered beneath an awning. The puddle reflects the striped fabric above it. A pair of footprints crosses the reflection, then disappears as someone steps around the edge.
+
+Meera notices it but does not lift the camera immediately.
+
+**MEERA:** That might be enough for one picture. A place can show that people have been here without showing their faces.
+
+I watch the reflection near the entrance. The puddle has caught the striped awning, but the footprints crossing it make the surface look briefly crowded.
+
+**CANDY:** You can tell people have been here without showing their faces.
+
+Meera looks again, then lifts the camera only after the aisle clears. She takes one photograph of the reflection and checks it once.
+
+**MEERA:** That's the difference, I think. An empty frame doesn't mean nobody was here. It means I chose the moment when nobody was in it.
+
+She lowers the camera. The vendor's permission still applies only to the flower display; Meera does not treat it as permission to include anyone's face.
+
+If Candy joined her, Meera asks whether he wants to walk back by the longer road. If he declines, she heads home alone. If he joins, the conversation turns to ordinary things: a shop that has changed its sign, a road that is easier to cross now that the rain has eased, and whether the flowers will last until evening.
+
+If Candy declined the outing, the scene can be replayed only through the next eligible green-path window; do not imply that he accompanied Meera or saw the market photographs. The main chapter still proceeds through the scheduled Meera scenes and their own recaps.
+
+The scene closes on Meera putting the camera away. The chapter does not reward the player for persuading her to take more photographs. Her restraint is part of the work.
+
+**Continuity and consequence:** Meera is available at the green path in her scheduled Wednesday-morning window; the market visit is a story-specific outing from that location, not an ambient market schedule. If Candy has not met her, this is the first-meeting recovery and must set the appropriate meeting flag once. If Candy declines, she goes alone. A vendor's permission applies only to the flower display, not to identifiable portraits. The outing does not make Candy Meera's assistant or co-author.
+
+
+## C3-06 — The print that looked right on a phone
+
+**Window:** Week Two, Tuesday or Thursday afternoon; main story anchor.  
+**Location:** Shetty home.  
+**Cast:** Isha; Candy. If Candy missed C2-60's mainline coursework conversation in Chapter Two, Isha briefly explains the project context before showing the proof. C2-22's optional neighbourhood-notice design is separate and is not a prerequisite.  
+**Thread:** Isha's visual communication work and the difference between a design that attracts attention and one that can be used.
+
+Isha is reviewing a printed proof for the same college project she was testing in C2-60. If Candy saw that scene, she mentions that she kept the note about the page's doorway-like shape and tried to preserve its visual character without letting it obscure the information. If C2-60 was missed, she gives the short context: the group is preparing a visual communication piece, and she is trying to preserve its style while making the information readable.
+
+The colours looked balanced on her laptop, but the smallest information is difficult to read at actual size.
+
+**ISHA:** It looked fine on the screen.
+
+**CANDY:** It doesn't now?
+
+**ISHA:** It looks fine if the person reading it has excellent eyesight and no reason to be in a hurry.
+
+She has two printed versions of the same design on the table. One is colourful and visually busy. The other has fewer decorative elements and a larger information block. She has placed them far enough apart that they can be viewed without comparing every small detail.
+
+**ISHA:** I showed the first one to my group. They liked it.
+
+**CANDY:** That's good.
+
+**ISHA:** Then I showed it to someone who had to use it. They asked me where to look first.
+
+She says the question was simple, but she could not answer it without pointing to three different places. The group had been discussing whether the design looked distinctive. The outside reader had been trying to understand it quickly.
+
+Isha has not decided that the colourful version is wrong. She is annoyed because both versions solve one problem and create another.
+
+**ISHA:** I don't want to become the person who removes everything interesting because someone might not understand it. But I also don't want to defend a design that makes people work harder than they need to.
+
+She asks Candy to look at both sheets from the doorway.
+
+I look at the first proof, then the second. My eyes land on the decorative title first on the colourful page; on the simpler one, they go straight to the date and main instruction.
+
+**CANDY:** The first one catches my attention. The second tells me what I need.
+
+**ISHA:** That's what the reader said. They liked the first one, then couldn't find the information. I don't want to lose what makes it memorable. I need the memorable part to stop competing with the useful part.
+
+She takes the two proofs to the doorway and holds them at the distance from which someone would normally read them. The information on the first version is difficult to find. The second is easier, but the page feels less welcoming.
+
+Isha explains that visual communication is not only making a page attractive. It is deciding what a person sees first, what they can understand quickly and what they might mistake for something else. A large heading can make a page look official even when it is only a draft. A decorative border can make a design feel finished before the information is ready.
+
+**ISHA:** If I make it look too final, people may think the decision is final. The design can accidentally say something the words don't.
+
+She has not decided that the simple version is automatically better. She circles one decorative element that can remain without interfering with the information. She moves another to the bottom margin.
+
+Isha decides not to ask the group which version they like better. She will put both proofs in front of them and ask them to find the date and main instruction first, then talk about the style. That gives her feedback she can actually use.
+
+She keeps the colour and one illustration, moves the decorative title away from the main instruction and enlarges the information block. The page is less crowded without losing its identity.
+
+**ISHA:** I was treating criticism like a vote. One person likes this, another likes that, and I felt I had to choose which person wins.
+
+**CANDY:** What are you doing now?
+
+**ISHA:** Asking what each person was trying to do when they looked at it.
+
+She places both proofs in a folder for the next group discussion. A note in the margin reads: 'Readable at a glance; still feels like ours.' It is a reminder, not a slogan.
+
+The scene ends with a direction for the next revision, not a finished college project. Isha has kept responsibility for the visual hierarchy and has not asked Candy to approve it.
+
+**Continuity and consequence:** C2-60 is the mainline introduction to this college project; C3-06 advances it into an actual print-size test. If C2-60 was missed, Isha gives the short project recap. C2-22 remains optional neighbourhood-notice work and is not a prerequisite. The print-size test and reader feedback may be recalled in C3-19, but Candy does not become the designer or the group's decision-maker.
+
+
+## C3-07 — Sound check, not a performance
+
+**Window:** Week Two, Wednesday evening; main story anchor.  
+**Location:** Corner Café.  
+**Cast:** Tara, Rohan; Candy. They share the established post-Chapter-Two café window.  
+**Thread:** Separate but intersecting sibling responsibilities.
+
+Tara and Rohan have taken a small table near the side wall. Tara has one earbud in and is listening to a rehearsal recording on her phone. Rohan is looking at the same file, but he is not listening to it at the moment.
+
+**TARA:** It was balanced yesterday.
+
+**ROHAN:** Yesterday you were listening through the left earbud.
+
+**TARA:** That should not matter this much.
+
+**ROHAN:** It matters when you keep changing the volume between versions.
+
+Tara wants the group to hear the sound as it will be heard by someone sitting a little farther away. Rohan thinks the recording is not reliable enough to judge the balance. Neither is wrong. They are trying to answer different questions.
+
+He offers me the spare earbud. The recording begins halfway through a transition. The pause sounds longer than Tara expected, but the phone speaker is small and the café is not quiet enough to judge the full arrangement.
+
+**CANDY:** It sounds different through this than it probably does in the room.
+
+Tara takes the earbud back.
+
+**TARA:** That's the problem. I can hear the pause. I can't tell whether it's the pause itself or the recording making it feel bigger.
+
+Rohan suggests they play the same section once more without changing the volume. Tara does. The second listen makes the timing easier to compare, but the café noise still hides the quieter part.
+
+**ROHAN:** We can tell whether the cue is late. Maybe whether the levels are wildly different. We can't tell how the whole room will sound.
+
+Tara nods. She has been trying to solve the question from a phone recording because the next rehearsal is several days away. She does not want the group to arrive and discover that the transition still feels crowded, but she also does not want to send a long message asking everyone to judge a recording that cannot answer the real question.
+
+**TARA:** I don't want to turn one unfinished detail into a whole group discussion.
+
+She writes one short note: check the pause and the level from the back of the room. The note is for the next rehearsal, not a message asking Rohan to take over the sound work.
+
+**ROHAN:** That's enough for today. We can hear it properly when everyone's there.
+
+**TARA:** I hate that you're probably right.
+
+Rohan puts the phone down. He says he can help again when they are at the rehearsal space, but he does not promise to manage every technical detail. Tara thanks him and changes the subject. She asks whether he has finished the game he was talking about last week. He says he has, although he is not sure the ending deserves the amount of explanation people keep giving it online.
+
+The conversation drifts away from rehearsal. The recording remains on Tara's phone, but neither of them replays it. The sound question is still open. It can wait for the room where the music is actually being played.
+
+**Continuity and consequence:** This is a main-story introduction to the rehearsal's sound question, not a performance or a full sound check. If Candy misses it, C3-13 must recap the issue before asking for any response. Rohan helps because he chooses to; he does not become the permanent event technician.
+
+
+## C3-08 — The road Kiran does not take
+
+**Window:** Week Two, Monday or Friday evening; optional.  
+**Location:** Shetty home.  
+**Cast:** Kiran; Candy.  
+**Thread:** Kiran's professional judgement, checking information twice and the difference between a route that exists on a map and one he is willing to recommend.
+
+Kiran has a folded road notice beside his work bag. A drawing is open on the table. One measurement has been crossed out and written again. He checks the reference page, then returns to the drawing.
+
+**CANDY:** Something doesn't match?
+
+**KIRAN:** The line is right. The label is wrong.
+
+He explains that the revised drawing uses the updated measurement, but one note still refers to the earlier version. It is a small mismatch, easy to miss if someone looks only at the diagram.
+
+**KIRAN:** If I send it like this, the person reading it has to guess which part I meant.
+
+He compares the page with the previous revision. The drawing looks familiar, which is exactly why he checked the labels. He corrects the note, then checks the other references that depend on it. He accepts a second look from Candy at the visible wording, but keeps responsibility for the technical content and verifies any possible inconsistency against the source.
+
+**KIRAN:** It might not cause a dangerous problem. It could still waste someone's time. Better to correct it now.
+
+The road notice beside the drawing concerns a repair being done in stages. It has been on the noticeboard for several days. The notice does not make it clear which side of the road will remain open at each point.
+
+Kiran has been looking at the route on his phone.
+
+**CANDY:** Are you going somewhere?
+
+**KIRAN:** I was thinking about taking the shorter road tomorrow. I probably won't.
+
+He shows me the route. It is not closed, as far as the notice says. It is simply unclear where people are expected to pass while the work is underway.
+
+**KIRAN:** The map says the road is there. It doesn't tell me whether the temporary path is comfortable to use.
+
+He says he could take the shorter route and find out when he reaches the work area. He would rather take the wider road until the notice is clearer. It adds a few minutes, but he does not have to guess whether the path is open or step around equipment.
+
+I ask whether he thinks the road is unsafe.
+
+**KIRAN:** I don't know that. I haven't inspected the work area today. I only know the information I have is incomplete.
+
+He says people often ask for the shortest route as if distance is the only thing that matters. A person carrying something, walking with a child or trying to avoid an uneven surface may choose differently. He does not want to recommend a route without knowing what the person needs.
+
+**CANDY:** What would make you use the shorter road?
+
+**KIRAN:** A clear temporary access route and an update on which side is open. I don't need a guarantee that nothing will change. I need to know what is expected now.
+
+He says the longer route is the sensible one for tomorrow, given the information on the notice. Someone else may have a different reason to take the shorter road. He can explain his own choice without turning it into a rule for everyone.
+
+**CANDY:** Could you ask the people doing the work if the notice is unclear?
+
+**KIRAN:** If I need to use that road, yes. Asking a question as a resident doesn't make me responsible for the repair or the notice.
+
+He folds the notice and puts it back beside his work bag. He has not made a technical judgement about the road. He has chosen the route that gives him the clearest information for tomorrow.
+
+The conversation turns to his work. He says he has spent much of the week reviewing plans that look complete until someone asks how they will be used. He does not sound frustrated; he sounds careful. He would rather explain a limitation than pretend a drawing contains information it does not.
+
+**KIRAN:** Sometimes the responsible answer is not the most impressive one. It's the one you can actually stand behind.
+
+He checks the time and asks whether I have eaten. The road notice stays folded on the table. It will be there if he needs to look at it again, but the conversation has not created a new repair task.
+
+**Continuity and consequence:** This is a Kiran-only conversation at the Shetty home. Ajja is not present; their regular schedules do not overlap in this window. Kiran's choice is personal and provisional, not a safety assessment or an official route recommendation. The drawing correction is his professional work, not a repair task for Candy. Do not create a repair quest or make Candy responsible for checking the notice.
+
+
+## C3-09 — The request
+
+**Window:** Week Three, Monday morning; main story anchor.  
+**Location:** Green path, during Meera's scheduled morning walk.  
+**Cast:** Meera; Candy. If Candy has not met Meera, use the existing first-meeting recovery before the project conversation.  
+**Thread:** The photo essay's first external opportunity.
+
+Meera is near the green path when I arrive. She has her camera in her bag and her phone in one hand. She is looking at a message, then at the path, as if she is deciding whether to answer now or wait until she gets home.
+
+If Candy has already met her, she greets him and asks whether he has a minute. If this is their first meeting because earlier introductions were missed, she introduces herself and explains that she is a freelance photographer. She has been collecting photographs during the monsoon, mostly for herself, and is still deciding what the project is about. The recovery sets the meeting flag once; do not repeat the introduction if it has already happened.
+
+**MEERA:** I got a message about the photographs. Not a client exactly. A small local publication has seen a few through a contact.
+
+She turns the phone so I can read the request. The publication is interested in using a selection in a seasonal town feature. The offer is modest but paid, and the deadline is short.
+
+The request asks for images that make the town look inviting and easy to understand. It also suggests that the final selection should avoid photographs that feel too quiet, too wet or too crowded.
+
+**MEERA:** They like the photographs. They also have a very specific idea of what a photograph of a town should look like.
+
+**CANDY:** Is that a problem?
+
+**MEERA:** Not automatically. If someone is paying for a clear brief, I should understand the brief. I just don't want to pretend it's the same project I've been making.
+
+She says the publication is not asking her to lie. It wants a recognisable seasonal feature that a reader can understand quickly. That is a real purpose. Her own project is slower and less tidy. She has not decided whether she can make a version that serves both without flattening the work.
+
+She has three possible directions:
+- Prepare a separate, more commercial selection for the publication.
+- Offer a smaller set that keeps the essay's original point of view.
+- Decline the use and keep the work independent.
+
+She does not decide in this scene.
+
+**CHOICE**
+- **Ask whether a separate selection would protect the personal essay.**  
+  **MEERA:** It might. But I need to be honest about the difference. I don't want to send a commercial set and pretend it is the same sequence I've been making for myself.
+
+- **Ask what she would regret changing.**  
+  **MEERA:** Removing every image that makes the place feel inconvenient. If I do that, I'm not showing the town I actually walked through.
+
+- **Tell her to take the money.**  
+  **MEERA:** Money matters. So does knowing what I'm agreeing to. I don't want to reject a fair offer just because it is practical, but I won't accept it without understanding the use.
+
+- **Tell her to refuse.**  
+  **MEERA:** I haven't decided that the offer is wrong. I need to know whether the brief leaves enough room for the work I want to make.
+
+A breeze moves through the trees. Meera locks her phone but does not put it away.
+
+**MEERA:** I don't need to answer them while I'm standing here. I can read it properly at home and decide what questions to ask.
+
+She says the deadline is short, but not so short that she has to answer before understanding the terms. She will check how many images they want, where the photographs will appear and whether the use is limited to the feature. She does not ask Candy to negotiate or write the reply.
+
+If Candy asks whether she is excited, Meera says a little. She is also wary of the feeling that a paid opportunity must automatically be good. If he asks whether she is nervous, she says she would be more worried if she were not. The work matters to her, and the decision is real.
+
+She puts the phone in her bag and continues along the path. The conversation does not produce an answer. It gives her a better set of questions to take home.
+
+**Continuity and consequence:** The selected response records what Candy encouraged Meera to consider, not the publication outcome. If the first-meeting recovery fires here, it must be the only introduction in this visit. The publication remains unnamed and is not a new recurring business or NPC. Meera makes the decision herself.
+
+
+## C3-10 — A sentence that can be understood
+
+**Window:** Week Three, Thursday evening; optional.  
+**Location:** Devika's home.  
+**Cast:** Devika; Candy. Meera is not physically present. If Candy has met Meera, Devika has received a short written question from her.  
+**Thread:** Plain-language usage terms, without creating a legal retainer or an unscheduled meeting.
+
+Devika has a short message open on her phone. It is from Meera, who wants to make sure a written permission request is clear before she asks anyone whether a photograph may be used.
+
+Devika reads the question once, then puts the phone down.
+
+**DEVIKA:** She wants to know what a person should understand before they say yes. That's a sensible question.
+
+If Candy has met Meera, Devika explains that the question concerns the photograph of the person under the awning. If Candy has not met Meera, the message is not treated as a personal introduction; Devika simply explains the general wording problem without claiming Candy knows the photographer.
+
+Devika is not taking on the publication's contract or providing professional representation. She is helping identify what the wording should communicate in ordinary language.
+
+**DEVIKA:** What does the person need to know before agreeing? Where the image might appear. Whether it can be cropped. Whether it can be used again later.
+
+She types a short reply to Meera, then reads it aloud before sending.
+
+**DEVIKA:** Say those things. Don't hide them in a paragraph that sounds official.
+
+The final form and any professional terms remain Meera's responsibility.
+
+**CANDY:** They shouldn't have to explain why they don't want their photograph used.
+
+**DEVIKA:** Exactly. A request that makes refusal awkward is not a very good request.
+
+She adds one plain sentence saying that declining will not affect the person's relationship with Meera or the way Meera treats them. The message does not need to sound more official; it needs to say where the image may appear, whether it can be cropped or reused, and how to decline.
+
+**CANDY:** So the important part is that they understand what they're agreeing to.
+
+**DEVIKA:** Yes. Formality is not a substitute for clarity.
+
+Devika sends the reply and closes the message. She has not approved the publication contract, drafted a legal agreement or taken responsibility for the permission process. She has helped make the question understandable.
+
+**DEVIKA:** Clear wording doesn't guarantee someone will say yes. It gives them a fair chance to decide.
+
+She returns to her own work. Her help is bounded and voluntary.
+
+**Continuity and consequence:** Meera is not physically present and no co-presence is invented. If Candy has not met Meera, this optional scene does not set a meeting flag or imply a prior relationship. Devika's note is practical language guidance, not legal representation or a contract approval.
+
+
+## C3-11 — Two layouts, one room
+
+**Window:** Week Three, Tuesday morning; main story anchor.  
+**Location:** Ananya's home.  
+**Cast:** Ananya; Candy.  
+**Thread:** Ananya's client decision. This scene includes a concise recap if Candy missed C3-03; it must not assume that optional conversation happened.
+
+If Candy missed the earlier conversation, Ananya gives him the context without pretending they have already discussed it. A client asked her to design one room that could serve as a study, occasional guest room and quiet space. The first drawing looked elegant, but the measurements exposed a problem with the cupboard door and the room's different uses. If Candy saw the earlier plan, she simply says the client has now answered the questions she was waiting on.
+
+Ananya has revised the room plan. The new version is less visually striking, but it allows the room to change purpose without moving half the furniture. She has also written a note explaining why the original layout does not work for all the stated uses.
+
+**ANANYA:** I used to think a good presentation made people trust the idea. Now I think it should make it easier for them to question the idea.
+
+She turns the two drawings so Candy can see them at the same angle. One gives the room a proper fixed workstation, but the desk narrows the route to the cupboard. The other uses a fold-away surface. It leaves more space, but only works if the storage and chair have places people can reach without having to reset the whole room.
+
+**ANANYA:** I know which one I prefer. I haven't decided how to explain the trade-off without making the other version sound foolish.
+
+She taps the note she has drafted. It describes the measurements, but it does not yet say what she wants the client to understand first. She asks Candy which part of the explanation feels most important to lead with.
+
+**CHOICE**
+- **Put everyday movement first: the cupboard and doorway need to work without moving furniture.**  
+  **CANDY:** If someone has to move a chair just to open the cupboard, they'll notice that every day.  
+  **ANANYA:** Yes. The room has to work before anyone starts arranging it for a photograph. I'll lead with the clear route and show what the fixed desk takes away.
+  Ananya marks the doorway and cupboard clearance at the top of the note.
+- **Put flexibility first: the room has to change purpose without becoming a daily project.**  
+  **CANDY:** The fold-away surface sounds useful only if putting it away is actually easy.  
+  **ANANYA:** Exactly. Flexibility isn't a feature if it creates another task every time someone uses the room. I'll explain what needs to be reachable and where the chair can go.
+  Ananya adds a small sequence showing how the room changes from work space to guest space.
+- **Put the trade-off first: show both versions honestly and state what neither can do.**  
+  **CANDY:** Maybe the useful part is knowing what each version asks the people using it to give up.  
+  **ANANYA:** That's fair. I can recommend one without pretending it solves everything. I'll make the compromise visible instead of hiding it in the measurements.
+  Ananya adds a short comparison and underlines the one decision the client still needs to make.
+
+She reads the note again. It is shorter now, but more direct. The recommendation remains hers. Candy has helped her decide how to explain the practical difference, not which room the client must accept.
+
+**ANANYA:** I don't want to design for an imaginary household where everyone remembers to put everything back exactly where I drew it.
+
+She sends the revised note with both layouts attached and a clear statement of her current recommendation. She asks the client to confirm which uses matter most before she finalises the plan. The message does not ask them to choose between two attractive pictures; it asks them to describe the room they actually need.
+
+Ananya closes the file rather than checking for a reply every few minutes. She has other work to do, and the client needs time to consider the options.
+
+**ANANYA:** The drawing is mine. The room belongs to the people who have to live with it.
+
+She keeps the original version in the folder. It is useful evidence of what the first brief seemed to ask for and what the measurements later revealed. She does not treat the revision as proof that the first idea was foolish. It was incomplete because the information was incomplete.
+
+The client has not yet replied. The practical outcome remains open until they have used the room and can describe what works. Ananya returns to her measurements, confident about the recommendation but not attached to being right about every detail.
+
+**Continuity and consequence:** Record exactly one of 'c3-ananya-route-first', 'c3-ananya-flexibility-first' or 'c3-ananya-tradeoff-first'. The selected memory changes how Ananya frames the client explanation and receives one brief conditional callback in C3-17. It does not let Candy decide the design, override the household or guarantee the client's later preference. If C3-11 is missed, C3-17 proceeds with a neutral recap and no invented Candy preference.
+
+## C3-12 — The picture that cannot be used
+
+**Window:** Week Three, Friday morning; main story anchor.  
+**Location:** Green path, during Meera's scheduled morning photography walk.  
+**Cast:** Meera; Candy. If Candy has not met Meera or missed C3-09, use the first-meeting recovery and a concise publication-request recap before the consent decision.  
+**Thread:** Consent and authorship.
+
+Meera is standing near the green path with her camera lowered. She has a photograph open on the screen. It shows a person waiting under the edge of a shop awning while rain runs off the roof. The person's face is visible. The image is quiet and strong, but Meera has not asked permission to use it.
+
+If Candy has not met Meera, she introduces herself through the existing first-meeting recovery before showing the photograph. If Candy has met her but missed C3-09, she gives a concise recap: the small local publication has asked for a selection for a seasonal town feature, and she is deciding what work she is willing to offer. Do not repeat either recap if the player already knows the context.
+
+Meera has another photograph from the same moment: the reflection in a puddle, the person's shoes just outside the frame, and the shop's light stretched across the water.
+
+**MEERA:** The first one is better. That's the irritating part.
+
+**CANDY:** Can you ask them?
+
+**MEERA:** I can try. They might say no. And if they do, that's the answer.
+
+She explains that the photograph can remain in her private contact sheet, but it cannot go into the public selection without permission. The alternative image is less direct but may belong more naturally to the essay.
+
+She says she has not decided whether to contact the person. She does not know them well, and she does not want to make the request feel like an obligation. If she asks, she needs to explain where the photograph may appear and make it easy for the person to decline.
+
+**CHOICE**
+- **Support asking, while accepting a no.**  
+  **CANDY:** You can ask once, as long as they can say no without having to explain.  
+  **MEERA:** That's fair. I'll ask once and make it easy to decline.  
+  She writes a short note to herself about what she would need to explain: the publication, the intended use and the fact that saying no will not affect how she treats the person.
+
+- **Say the reflection is strong enough on its own.**  
+  **CANDY:** The second one still has the moment in it. It just doesn't need the person's face.  
+  **MEERA:** I think so too. I just wanted the other one to work.  
+  She marks the reflection image as the likely public choice, but keeps the portrait in her private contact sheet.
+
+- **Ask whether the person would even know.**  
+  **MEERA:** That's not the standard I'm using. I don't want to rely on whether someone notices.  
+  She turns the screen off for a moment. The photograph remains private unless she obtains clear permission.
+
+- **Ask whether the image still matters if it is never published.**  
+  **MEERA:** Yes. I took it. I remember the moment. It doesn't stop being mine to keep just because I can't use it in this essay.  
+  She saves the image in her private archive and leaves the public selection undecided.
+
+A breeze moves through the trees. Meera lowers the camera and looks towards the path.
+
+**MEERA:** I think I wanted the photograph because it felt like the whole month in one frame. But the month is bigger than one person's face.
+
+She says the publication can still use the essay without that image. If it cannot, she will have to decide whether the offer is worth changing the work further. She does not want to make the consent question into a dramatic obstacle. It is simply a boundary she has to respect.
+
+The scene's core outcome is fixed: no permission means no public use. The player's choice changes the later conversation and Meera's memory of the discussion, not the person's consent.
+
+If Candy has already met Meera and knows about the publication request, she can continue the conversation without a recap. If he has not, this scene establishes the project and the consent boundary in one visit. Meera's later edit and proofing remain accessible.
+
+**Continuity and consequence:** The identifiable awning portrait is never used publicly without explicit consent. The reflection image is an available alternative. Candy cannot override the subject's decision or make Meera's final edit. This scene does not require the optional market outing or any prior photo-essay discussion.
+
+
+## C3-13 — The rehearsal that moves
+**Window:** Week Three, Wednesday evening; main story anchor.  
+**Location:** Corner Café, where Tara and Rohan share their established post-Chapter-Two window.  
+**Cast:** Tara, Rohan; Candy. The scene recaps the current rehearsal problem if Candy missed the optional Week Two sound check.  
+**Thread:** Music-group plans.
+
+Tara and Rohan have taken a small table near the side wall. Tara has her phone open to the group's availability messages. One member can make the earlier rehearsal, another can only join later, and nobody can commit to the extra session she originally imagined.
+
+**TARA:** I wanted everyone there at the same time. That's not the same as everyone being able to do it.
+
+**ROHAN:** You can plan around the people who answered. The others haven't let you down; they have other things to do.
+
+Tara gives him a look, but she knows he is right. She had arranged the sequence around the assumption that the whole group would be available. Now she has to simplify one transition and let the group rehearse the parts they can actually attend.
+
+**TARA:** I know people have other things. I just wish they had said it earlier.
+
+**ROHAN:** They probably wish the same about you.
+
+She laughs despite herself. He adds that nobody's calendar is the main character. Tara shakes her head, then sends one revised time to the group and asks them to confirm it. She does not apologise for changing the plan or make anyone defend why they cannot attend.
+
+She brings up the rehearsal recording. She wants to hear it once without explaining what she intended. Rohan listens through one earbud, then looks at the short section she has marked.
+
+**ROHAN:** I thought the pause was the problem.
+
+**TARA:** It is supposed to feel immediate. Not rushed.
+
+They listen again. The pause itself is fine; the cue before it arrives late. The group may have followed the transition more naturally in the room than the recording suggests, but the instruction still needs to be clearer.
+
+I listen with them. The recording catches the sound, but not the way the others watched one another for the cue.
+
+**CANDY:** The problem starts just before the pause.
+
+Tara nods. She had been listening for the pause and missed the late cue that led into it.
+
+**TARA:** That's it. I was trying to fix the part everyone noticed instead of the part that caused it.
+
+She marks the cue rather than rewriting the arrangement. The change is small enough to explain in one message. She sends the group the revised cue and a reference recording, with a note that they can test it at the next rehearsal.
+
+**ROHAN:** So the thing I noticed wasn't the thing that needed fixing.
+
+**TARA:** It helped me find the question. That's useful.
+
+She reads the message once before sending. It names the bar, describes the new cue and does not blame anyone for missing it. The group can try it and decide whether it works for them.
+
+**ROHAN:** You don't have to solve the whole arrangement tonight.
+
+**TARA:** I know. I just wanted to leave with one thing that was actually clearer.
+
+The café grows quieter around them. Tara puts her phone away and asks Rohan whether he has eaten. He says he was about to ask her the same thing. Their conversation moves on to an ordinary disagreement about what to order.
+
+The rehearsal problem is not magically solved. Tara has made the next step smaller and more useful: a real time people can attend and one specific cue to test. The full section will get its run in C3-20, when they have the space and equipment at home.
+
+**Continuity and outcome:** If Candy missed C3-07, Tara gives only the short context needed to understand the recording. No member is blamed for a scheduling conflict. The revised cue is a test for the next rehearsal, not a completed performance or a new group obligation. Tara and Rohan retain ownership of their shared preparation.
+
+## C3-14 — The answer arrives
+
+**Window:** Week Four, Monday evening; main story anchor.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.  
+**Thread:** Publication decision and first complete sequence. This scene includes the main convergence beat C3-X08 and the reader's question from C3-M01; neither is a separate encounter.
+
+The publication has replied. It is willing to use a smaller selection with Meera's captions, but wants the images arranged around a clearer theme. It also asks whether she can make the town feel more recognisable and include a stronger opening image. The offer is still modest, but it is paid, and the deadline is now close enough that she has to decide what she is actually sending.
+
+Meera has printed the reply and placed it beside the contact sheets. A line near the bottom asks her to confirm that every recognisable person in the selected photographs has agreed to be included.
+
+The photograph of the person under the awning is not eligible without explicit permission. Meera has not obtained permission, so that image is excluded from the public selection. She does not argue with the condition. She has already decided that a person's face is not hers to use simply because the photograph is good.
+
+**MEERA:** They are right to ask. I would ask the same thing if I were receiving the work.
+
+She moves the excluded print to a separate sleeve. It is still part of her private record of the month, but it will not be sent. The remaining photographs are enough to make a sequence. She does not need to pretend that the missing frame was never taken; she only needs to be clear about what she is willing to share.
+
+Two possible opening images sit beside each other. One is the market after rain: bright flowers, movement, colour and a familiar landmark. The other is a quiet bus shelter with a person-shaped gap on the bench. The person is not visible, but the empty space gives the frame its shape.
+
+**MEERA:** The market picture is easier to understand. You look at it and know where you are.
+
+**CANDY:** And the shelter makes me wonder what happened just before the picture.
+
+Meera looks at him, then back at the prints.
+
+**MEERA:** That's what I like about it. It doesn't explain itself straight away.
+
+She says the publication's request is reasonable. A reader needs a way into the sequence. She just does not want the opening to make a louder promise than the rest of the work can keep.
+
+**MEERA:** I don't want to make the town look like it is waiting for somebody to arrive and admire it.
+
+She lays out two possible sequences. One is immediately attractive: bright market colour, a familiar landmark and a sunny walking path. The other is less obvious: shutters being opened after rain, a vendor arranging flowers, water being swept away from a threshold, the quiet bus shelter and the reflection image.
+
+A reader who has not been present for the walks has looked at the second sequence. Their feedback is brief. They understand the movement through the town, but ask why one of the quieter photographs appears near the end when it seems calmer than the images around it.
+
+Meera reads the question again.
+
+**MEERA:** I put it there because it changes the pace. I wanted the viewer to stop before the last frame.
+
+She considers moving it earlier. She places it beside the market image, then returns it to its original position. The sequence becomes easier to understand if the quiet photograph arrives after the reader has seen the busier parts of town. Moving it too early would make the pause feel like an introduction rather than a change in rhythm.
+
+**MEERA:** The reader is not wrong. If someone has to ask why the photograph is there, I should check whether the sequence gives them enough to understand it.
+
+**CANDY:** But you don't have to explain every frame.
+
+**MEERA:** No. I only need to make sure the transition is visible.
+
+She picks up the market print again. It is the strongest image if the goal is to make the place immediately recognisable. The shelter is stronger if the goal is to invite someone to look for what is missing. Meera does not want to choose between clarity and curiosity as if one has to cancel the other.
+
+She places the shelter first and the market second. The reader gets a quiet question, then a recognisable part of the town. The remaining images can move through the everyday details without becoming a tourist brochure.
+
+**MEERA:** The market can help someone enter the sequence. It doesn't have to introduce every photograph that comes after it.
+
+She turns to the reader's question about the quiet image near the end. A long explanation would make the caption heavier than the photograph. She writes one sentence about the change in pace, then reads it aloud. It describes the pause without telling the viewer what to feel or claiming that the image proves anything about the people who use the town.
+
+She crosses out one adjective and keeps the sentence plain.
+
+**MEERA:** If I have to defend the photograph for a whole paragraph, maybe I haven't made the sequence clear enough. One sentence should be enough to let someone look again.
+
+Candy looks at the full wall. The sequence moves from the bus shelter to the market, from the market to a row of shutters, from the shutters to the green path, then back to a familiar street after rain. The final image is not the most beautiful one. It is a shop floor with a thin line of late sunlight and the shadow of someone just outside the frame.
+
+**CANDY:** It feels like the town is still going after the photographs stop.
+
+Meera looks at the final print again.
+
+**MEERA:** Good. I don't want the last image to pretend the day is over.
+
+She checks the captions against the order. One describes a place at the wrong time of day, so she changes it. Another makes the market sound busier than it was. She removes a phrase that turns an ordinary vendor into a symbol of the whole town. The photographs should be allowed to show specific moments without carrying claims they cannot support.
+
+The work takes longer than she expected. She stops twice to look at the sequence from the doorway rather than from directly in front of it. The order feels different when she is not standing close enough to read every caption. She moves one print a little lower, then leaves the rest where they are.
+
+**MEERA:** I thought the difficult part would be choosing the photographs. It turns out the difficult part is deciding how much to say about them.
+
+She writes the sequence number on the back of each selected print. It is the first version she is willing to send. The market image remains in the sequence, but it does not dictate the whole order. The shelter is the opening, and the quiet photograph stays near the end with its shorter caption.
+
+Meera sends the selection with a concise introduction and the corrected captions. She is comfortable with the risk that the publication may still decline it. The result is not shown immediately; proofing and the layout decision follow in C3-18.
+
+The convergence scene does not make Candy the reason the work succeeds. Meera has made the edit through her own observation, judgement, conversations and compromises. Candy has been present for part of that process. He has not been its author.
+
+**Continuity and outcome:** The identifiable awning portrait remains excluded unless explicit consent is later established. The bus-shelter frame is the chosen opening in the default path; the market frame remains in the sequence. The reader's quiet-image question is answered with a concise caption, not an explanatory essay. Meera owns the final order and may change it during proofing.
+
+## C3-18 — The proof is not the photograph
+
+**Window:** Week Four, Wednesday evening, after C3-14 and before C3-15; main story anchor.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.  
+**Thread:** Publication proofing, authorship and the difference between keeping an image and publishing it. This is a main-story scene; it does not require Candy to have attended the optional market outing or Devika's wording conversation.
+
+A proof of the seasonal feature has arrived. Meera has printed the pages and placed them beside her own sequence. The photographs are the ones she submitted. The layout is clean, but the captions have been shortened to fit the available space.
+
+Meera is not angry. She is reading carefully, moving a pencil from one line to the next.
+
+**MEERA:** The pictures are mine. The page is theirs. Somewhere between those two things, a sentence has lost its meaning.
+
+She points to a caption that describes a market photograph as if it were taken during the busiest hour. It was not. The market was quieter when she made the image, and the distinction matters to the sequence. Another caption calls the reflection image an empty street. Meera says that is not what the photograph shows. It shows a street after people have passed through it.
+
+The proof also has one less image than the sequence she sent. The layout is smaller than the editor expected, and one photograph cannot fit without reducing the size of the others. The image is not technically wrong. It simply does not fit the space available.
+
+Meera reads the note twice.
+
+**MEERA:** I knew one might go. I just didn't know which one.
+
+She lays the prints out again. The photograph that cannot be used is one she likes, but she can see why the layout does not have room for it. She tests a crop from another image, then puts the original back beside it. The crop would make space, but it would remove the small detail that connects the photograph to the one before it.
+
+**MEERA:** I could make it fit. I don't think that means I should.
+
+She studies the image that has to go. It gives the sequence a pause, but the same kind of pause exists in another frame, though in a different form. The question is not whether she likes the photograph. She does. The question is whether the public sequence needs this particular image to make its point.
+
+**CANDY:** If the pause is still there without it, maybe the photograph can stay yours.
+
+Meera looks at the two prints again. She moves the neighbouring images closer and reads the sequence from left to right. The rhythm changes, but it does not collapse. The shorter version is more direct. It loses one detail she wanted to keep, but it still shows the movement through the town.
+
+**MEERA:** I can be disappointed and still think it's the right edit.
+
+She places the excluded print in a separate folder. She writes a note on the back, not as a caption but as a reminder of why she kept it. The photograph remains part of her private archive. It is not being discarded, and it is not being used as a bargaining chip with the publication.
+
+She turns back to the captions. One sentence says the market was at its busiest. Another describes the reflection image as an empty street. Meera marks both for correction. She does not ask the publication to restore every word she wrote.
+
+**MEERA:** These are not style changes. They're factual. I don't need the page to sound exactly like me, but I need it not to say something I didn't photograph.
+
+She opens the original note she sent with the sequence. It is not a contract or a long defence. It records the order, the intended context and the reason the quieter image belongs near the end. She compares it with the proof and marks two captions for correction. She accepts the shortened introduction because it still describes the essay honestly.
+
+The reply takes a little longer than she expected. Meera drafts a sentence, deletes it, and starts again. The first version sounds defensive. The second sounds as if she is apologising for asking. She settles on a short message: the shorter sequence is acceptable, but the market caption needs to reflect the time of day, and the reflection image should not be labelled as an empty street.
+
+**CANDY:** That seems clear.
+
+**MEERA:** It is. I just don't want to turn two corrections into a fight about the whole page.
+
+She sends the reply and places the proof beside the contact sheet. For a moment she looks at the photograph she chose not to use. It remains private. The publication does not get it; the reader does not get it; Meera still has it.
+
+**MEERA:** I think that's the part I like about keeping the contact sheets. The work can have a public version without every photograph becoming public.
+
+She explains that she used to think finishing a project meant choosing the best images and removing everything else. Now she is beginning to understand that the private folder and the published sequence have different purposes. A photograph can matter to her without needing to be seen by everyone. A shorter sequence can be more honest than a complete archive.
+
+The corrected proof arrives later with the two captions fixed and the shorter sequence intact. Meera checks the details, confirms the order and sends the approval. She reads the captions once more after sending, then closes the laptop.
+
+She does not call it a victory. It is a small professional exchange in which she has kept the work accurate, accepted a real layout limit and kept ownership of the final edit.
+
+**MEERA:** I don't need to win every sentence. I need to be able to recognise the work when someone else reads it.
+
+She says she is ready for the coffee gathering. She wants people to see the finished sequence, not the argument over two captions. If Candy missed earlier parts of the essay, she can explain the idea in a few sentences before showing the prints. No one is expected to know the whole process.
+
+The scene closes on the proof being approved and the work moving into the world on terms Meera can stand behind.
+
+**Continuity and outcome:** The excluded photograph remains in Meera's private archive and is not treated as a failure or a lost relationship outcome. The published sequence is shorter, with corrected factual captions. Candy may support her reasoning, but Meera makes the final edit. No identifiable person is added to the public work without explicit consent.
+
+## C3-17 — The plan leaves the table
+
+**Window:** Week Four, Friday morning; main story anchor.  
+**Location:** Ananya's home.  
+**Cast:** Ananya; Candy.  
+**Thread:** The client-room project reaches a practical handoff. This scene does not require Candy to have attended C3-03 or C3-11; missed context is recapped without inventing his earlier involvement.
+
+Ananya has the revised plan open beside the first version. The client has replied to the comparison after using the room for several days. The fold-away surface is useful. The cupboard opens. The chair can be moved. But the light from the window falls directly across the screen at the time the second user usually works.
+
+**ANANYA:** I asked when they would use the room. They said mornings. I heard "morning" and imagined the light at the time I visited. That was my mistake.
+
+She is not annoyed with the client. They could not describe the problem before they had used the room. Ananya could not know what the first drawing would miss until someone tried it.
+
+A second user has sent a small sketch. It is not technically precise. It shows where the chair tends to end up and how much clear space they need beside it. Ananya has underlined one part of the sketch.
+
+**ANANYA:** This is better than another paragraph.
+
+She explains that the client had been describing the room in terms of furniture, while the second user has shown the movement they make every morning: sit down, turn towards the window, reach for a notebook, then get up to use the cupboard. The sequence matters more than the furniture list.
+
+Ananya redraws the layout with that movement in mind. She leaves more space beside the chair and accepts that the desk will not sit perfectly centred.
+
+**CANDY:** Does it look less balanced?
+
+**ANANYA:** On the page, yes. In the room, it might feel much better.
+
+She has two alternatives beside each other. One gives the desk better light. The other gives the cupboard more room. Neither solves every problem.
+
+**ANANYA:** I prefer the one that doesn't make me choose.
+
+She laughs at herself. The client has asked whether there is a way to keep both advantages. Ananya has tried, but every version moves the inconvenience somewhere else.
+
+If Candy remembers C3-11, Ananya makes one brief callback to the way they framed the earlier explanation. If the recorded memory is 'c3-ananya-route-first', she says she led with the everyday route through the room. If it is 'c3-ananya-flexibility-first', she says she explained how the fold-away surface would work without creating another daily task. If it is 'c3-ananya-tradeoff-first', she says she showed both versions and made the compromise explicit. She does not claim Candy chose the design or that the client followed his advice. If C3-11 was missed, she simply says she sent a comparison with a clear recommendation and waited for the people using the room to respond.
+
+Ananya says she has learned to stop treating a clean drawing as proof that the room will work. A room is used at different times, by people with different habits. The design should make ordinary movement easier rather than ask everyone to remember a perfect sequence of furniture resets.
+
+**ANANYA:** I don't want the final drawing to look clever. I want the room to stop asking people to work around it.
+
+The client replies later that morning. They prefer the flexible layout, with the storage position adjusted so the chair can be left where the second user naturally finishes working. They understand that the desk will not be centred and that the room cannot provide a separate permanent workstation without losing the clear path to the cupboard.
+
+Ananya checks the measurements again. The fold-away surface stays. The chair has a reachable place that does not block the doorway. The cupboard can open without moving the desk. The room can still be used as a guest space, but the client must decide what they want to store there between visits.
+
+**ANANYA:** I used to think a handoff meant the other person had finally stopped asking questions.
+
+**CANDY:** And now?
+
+**ANANYA:** Now I think it means they have enough information to ask better ones.
+
+She explains the final version without turning Candy into a client representative. She has not promised that every future use will fit. She has written down what the plan supports and what would require a new decision.
+
+The client has accepted the flexible layout with the storage adjustment. Ananya reads the final note once more. It explains the change, identifies the remaining limits and gives the household enough information to decide what happens next. The client has thanked her for making the trade-offs understandable.
+
+**CANDY:** Sounds like they know what they're getting.
+
+**ANANYA:** And what they're not getting. That's important too.
+
+She saves the final plan and moves the first drawing into an archive folder rather than deleting it. She wants to remember what the original idea missed. The old version is not a failure; it is evidence of what changed after somebody described how they actually lived.
+
+A message arrives from the client. They may come back with a small question after the room has been used for a while. Ananya says that is reasonable, but she will not keep the project permanently open. If a new need appears, it can become a new piece of work.
+
+**ANANYA:** I can care about whether it works without carrying it around in my head every evening.
+
+She closes the folder and asks whether Candy wants tea before he goes. The project is finished for today. She has another brief to look at after lunch, but she is not going to open it while she is still mentally moving furniture in the last room.
+
+The client-room thread reaches a clear outcome without claiming the room will never need adjustment. Ananya has completed the agreed work, the client understands the limits, and neither person has been made responsible for predicting every future use.
+
+**Continuity and outcome:** The client has accepted the flexible layout with the storage adjustment. The room's morning light, chair movement and cupboard clearance are now accounted for, but future uses may still require a new decision. If C3-11 was seen, use only its matching explanatory callback; if missed, do not invent Candy's earlier preference. Ananya owns the professional recommendation and the handoff; Candy's earlier input changes only the framing callback.
+
+## C3-20 — One complete run
+**Window:** Week Four, Friday evening, after C3-13; main story anchor.  
+**Location:** Nayak home, where Tara and Rohan are both back for the evening.  
+**Cast:** Tara, Rohan; Candy.  
+**Thread:** The rehearsal thread reaches a practical stopping point without turning a music-group activity into a relationship crisis.
+
+Tara has the revised sequence ready. Rohan checks that the sound is set up as it was during the previous test. They are waiting for the other group members to confirm their availability, but they have decided to run the full section once rather than keep adjusting the same transition.
+
+**TARA:** If we stop every time something feels slightly wrong, we'll never hear the whole thing.
+
+**ROHAN:** If we never stop, we'll miss the thing that is actually wrong.
+
+**TARA:** That's why we're doing one full run. Then we can decide what needs attention.
+
+They begin. The first transition is clean. A later entry is a little late, but Tara keeps going rather than stopping the whole sequence. Rohan watches the timing and makes a note. At the end, neither speaks immediately.
+
+**ROHAN:** It held together.
+
+**TARA:** Mostly.
+
+**ROHAN:** That's not the same as falling apart.
+
+Tara listens to the recording. She hears the late entry, but also notices that the rest of the group recovered without losing the rhythm. She says she wants to keep the recording as a reference and ask the group whether they want to adjust the entry or leave it for the next rehearsal.
+
+**CANDY:** It held together better than you expected.
+
+**TARA:** I was glad we got through it without stopping. I'm not pretending it's finished. That's a better place to be than where we started.
+
+**ROHAN:** The late entry is still there. But Tara didn't stop when it happened, and that helped everyone else keep going.
+
+Tara considers the recording again. She decides not to send a long list of corrections. She writes one note about the late entry and one about the successful recovery. The group can decide what to work on at the next rehearsal.
+
+**TARA:** I used to think a good rehearsal was one where nobody made a mistake.
+
+**ROHAN:** That sounds exhausting.
+
+**TARA:** It was. A good rehearsal is one where we know what to do when something goes wrong.
+
+Rohan agrees, then reminds her that he has his own plans for the evening. Tara says she knows and starts packing the cables. Their sibling exchange is easy; neither needs the other to remain available until the work feels perfect.
+
+The rehearsal reaches a natural pause. The group has something usable to build on, and the next decision belongs to the people making the music. Candy has witnessed a piece of their process without becoming its organiser.
+
+---
+
+
+## C3-19 — The page at reading distance
+**Window:** Week Four, Saturday morning, after the first print-size test and before the chapter close; main story anchor.  
+**Location:** Shetty home.  
+**Cast:** Isha; Candy.  
+**Thread:** Isha's college design work reaches a usable proof, continuing the project introduced in C2-60 and tested in C3-06. It does not require the optional C2-22 neighbourhood-notice scene.
+
+Isha has printed a revised version of the page. If Candy saw C2-60, she may refer to the original shape that looked like a doorway and how she decided to keep its character while changing the hierarchy. If he missed it, she explains that she has been testing the page from a normal reading distance. The decorative elements are still there, but the information has more room. She places it on the table, then steps back to the distance from which someone would normally read it.
+
+**ISHA:** It is less crowded. I still don't love the empty space.
+
+**CANDY:** Is the empty space the problem?
+
+**ISHA:** Not exactly. I'm used to filling it because I think the page looks unfinished otherwise.
+
+She points to the information that was difficult to read in the first proof. It is now easier to find. The decorative illustration has not been removed; it has been moved away from the instruction it was competing with.
+
+Isha says the group reviewed the revision. One person wanted the old version because it felt more complete. Another thought the new version looked too plain. Isha did not accept either reaction as a final answer. She asked them to read the page from a normal distance and find the information they needed without being told where to look.
+
+The group found the date and main instruction first. They also said the page felt less welcoming than the original. Isha has kept that feedback in mind without treating it as a demand to restore every decorative element.
+
+**CANDY:** It's clearer now. I can see what I'm supposed to read first.
+
+**ISHA:** That's useful feedback. It tells me what changed, not just whether you like it.
+
+She says she misses how full the original page looked, but she does not have to keep every part of a design simply because she enjoyed making it. She is comfortable explaining why the information needs room, even if not everyone prefers the same style.
+
+She marks one spacing adjustment and leaves the rest alone. The group has a say in the project, but Isha is responsible for making a recommendation. A group can give feedback without making every decision by committee.
+
+She saves the revised proof. The project still belongs to the group, but Isha has taken responsibility for the visual hierarchy. She is not asking Candy to approve it, and she is not presenting the disagreement as a friendship problem.
+
+**ISHA:** I think this is the version we can use. If somebody still wants the old one, they can tell me what information they think it communicates better.
+
+She places the proof beside the earlier version rather than throwing it away. The difference is visible. The scene ends with her ready to send the file to the group, not with an invented grade, award or finished career milestone.
+
+---
+
+## C3-15 — The town after the rain
+
+**Window:** Final weekend, Saturday afternoon; main story close.  
+**Location:** Town square, during the established community-activity window. No new gallery feature or public event is required.  
+**Cast:** Meera, Candy, and only Ananya or Devika if each is independently present and already met. Isha, Tara and Rohan are not assumed to attend.  
+**Thread:** A modest first sharing of Meera's work with people who know the places in it.
+
+Meera has brought a small paper sleeve of prints to the square. She is not setting up a display or asking people to gather. She has a few minutes between the ordinary things happening around the square and wants to show the finished sequence to anyone who is already there.
+
+The prints are small enough to hold in one hand. She lays them across the bench for a moment, then picks them up again when someone needs the seat. She does not ask anyone to stop what they are doing.
+
+**MEERA:** I thought I'd bring them here. It felt strange to finish a set of photographs about the town and only look at them in my room.
+
+If Ananya is present, she looks through the sequence and notices the way it moves from a crowded place to a quieter one.
+
+**ANANYA:** It doesn't feel like a list of places. It feels like the day is moving.
+
+If Devika is present, she reads the short introduction before commenting.
+
+**DEVIKA:** It tells me what I'm looking at without telling me what I have to think.
+
+Meera listens. She does not ask either of them to praise the work. One of them may point out a photograph they would have chosen differently. Meera considers the comment without changing the sequence on the spot.
+
+If neither Ananya nor Devika is present, the scene remains a small exchange between Meera and Candy. Meera shows him the first and last images and explains that she wanted the sequence to feel as if the town continued after the photographs stopped. The scene must not name or quote a resident who is absent.
+
+A person passes behind us carrying a folded umbrella. Meera shifts the prints so they do not catch the breeze.
+
+**MEERA:** I keep thinking the work is finished, then I see one of these and remember something else about the day.
+
+She says that the publication has accepted the shorter sequence with the corrected captions. The payment is modest, and the feature is small. She is pleased that the images will be seen, but she does not describe it as a major breakthrough.
+
+Meera watches the people looking at the prints without explaining every frame in advance.
+
+**MEERA:** I'm glad you came. It feels different when the photographs have to sit in a place with actual people moving through it.
+
+**CANDY:** You don't have to explain every one.
+
+**MEERA:** I'm learning that. They're still mine. They're just not private anymore.
+
+A few people offer one observation each. Ananya and Devika, if independently present and already met, may notice different details, but neither speaks for the town. Meera listens without turning the gathering into a vote on the sequence.
+
+She puts the prints away. The square continues around us. Someone moves the bench slightly. A person crosses the open patch. A conversation ends and another begins. The photographs do not freeze the place or make it belong to the people who took part in the discussion.
+
+Meera puts the prints away. The square continues around us. Someone moves the bench slightly. A person crosses the open patch. A conversation ends and another begins. The photographs do not freeze the place or make it belong to the people who took part in the discussion.
+
+The scene ends without a group declaration of friendship. People return to their own plans. Meera has shared the work with a few people who recognise the places in it; she has not staged a launch or turned the square into a gallery.
+
+**Continuity and consequence:** This is an informal sharing during a time when Meera is already scheduled at the square. Only include residents who are independently present and already met. Do not spawn Isha, Tara or Rohan here. No new event system, public exhibition or gallery feature is created. Meera's publication outcome is established by C3-18; this scene is the personal sharing, not a second approval event.
+
+
+## C3-16 — A place beyond the lane
+
+**Window:** Sunday evening, 26 July 2026; main story close, after higher-priority scheduled character and family scenes have had their turn.  
+**Location:** Grandparents' home, veranda.  
+**Cast:** Ajja and Ajji only when independently available and no unfinished higher-priority grandparent arc is being displaced; otherwise use the first-person closing narration without inventing a conversation.  
+**Thread:** Chapter close.
+
+A light rain begins while I am on the veranda. Ajji moves a few pots farther under cover. Ajja folds the newspaper and looks towards the lane.
+
+**AJJI:** It was sunny ten minutes ago.
+
+**AJJA:** It may be sunny again in ten minutes.
+
+**AJJI:** That is not a forecast.
+
+**AJJA:** I didn't say it was.
+
+Candy watches them move around each other. Neither asks the other to stop what they are doing. Ajji knows which pots need shelter. Ajja knows where the veranda leaks when the rain comes from this direction. Their routines overlap without becoming one routine.
+
+Ajji asks whether I have been going into town. Ajja asks whether I have taken the road past the bus shelter. The questions are not a test of how much of the town I have explored.
+
+Ajja asks whether the town beyond the lane feels less unfamiliar now. I do not have a list of places or a complete answer. I mention one small detail I remember from the month: the way the road changes after rain, or the way an ordinary shopfront can look different when I have time to notice it. If I have learned about Meera's essay, I may mention that too, but only in terms of what I actually saw or heard.
+
+Ajji listens while moving one cutting closer to the wall, where it will get indirect light. She asks whether it looks better.
+
+**CANDY:** I can't really tell.
+
+**AJJI:** Neither can I, sometimes. That's why we wait.
+
+She says the cutting is doing well enough, but she is not going to declare it ready just because a few leaves have appeared. If it grows, she will decide where it belongs. If it does not, she will try again with another one. She does not ask Candy to water it or take responsibility for it.
+
+Ajja says the town changes even when nobody is making a point of it. A shop changes its sign. A road gets easier to cross after the rain stops. Someone starts taking a different route because their usual one is crowded. None of these things means the town has become a different place overnight.
+
+**AJJA:** Sometimes you notice something because it changed. Sometimes you notice it because you finally had time to look.
+
+Ajji moves one cutting closer to the wall, where it will get indirect light. She asks whether it looks better.
+
+I study the cutting, but I cannot tell whether the leaves have shifted towards the light.
+
+**AJJI:** Neither can I, sometimes. That's why we wait.
+
+She says the cutting is doing well enough, but she is not going to declare it ready just because a few leaves have appeared. If it grows, she will decide where it belongs. If it does not, she will try again with another one. She does not ask Candy to water it or take responsibility for it.
+
+Ajja watches the rain reach the edge of the lane. A person hurries past with an umbrella held at an angle. A scooter waits for the water to run off the road before turning. The town is not holding still for the chapter to end.
+
+The evening remains ordinary. Ajja watches the rain reach the edge of the lane. A person hurries past with an umbrella held at an angle. A scooter waits for the water to run off the road before turning. The town is not holding still for the chapter to end.
+
+I stay on the veranda while the conversation drifts towards dinner and the radio. When Ajji says dinner will be ready soon, I step inside carefully around the wet part of the veranda. Ajja turns the radio up slightly.
+
+The chapter does not end with a promise that I know the whole town. I have only spent a month moving through some of its places, and there are still roads I have not taken. I know a few people better than I did before. I have seen their work change, watched them disagree, and learned that the parts of their lives I witness are only pieces of much longer days.
+
+**CANDY (thought):** A month ago, the town beyond this lane was mostly a direction. Now I have a few places I can picture without looking at a map. Not because I have seen everything. Because I have started to notice how people move between the things they already know.
+
+The chapter closes with a quiet sense of expanded familiarity, not a claim that Candy knows the whole town.
+
+**End-of-chapter knowledge rule:** Later dialogue may refer to the photo essay's first edit only if Candy encountered the relevant Meera convergence scene or learned about the outcome through an established shared conversation. No character may assume Candy saw a photograph, heard a private exchange, or accompanied an outing merely because the scene exists in this screenplay. This close must not pre-empt an unfinished Ajja/Ajji arc; if either is unavailable, retain the closing narration and let their established arc continue independently.
+
+
+## Main-story accessibility additions
+- C3-06 is now a main-story anchor. It gives a brief project recap if Candy missed the earlier Chapter Two print-size conversation.
+- C3-13 is now a main-story anchor and includes a short recap if Candy missed the optional sound check. The revised cue and later full run are a distinct creative progression, not a friendship conflict.
+- C2-60 introduces Isha's independent college page; C3-06 tests the print at actual reading distance; C3-19 completes the same design thread with a usable proof and group feedback. C2-22 remains a separate optional neighbourhood-notice scene. Isha retains agency and friendship-only scope.
+- C3-20 gives Tara and Rohan's rehearsal thread a practical stopping point without implying that the music group has completed a performance or that Candy manages it.
+
+
+- C3-11 is now a main-story anchor. If C3-03 was missed, it opens with a concise recap of the client brief and the original measurement problem. It does not assume Candy attended the optional first discussion.
+- C3-17 completes Ananya's client-room thread through the client's actual choice and a bounded handoff. It does not require C3-03 or any optional Ananya scene.
+- C3-18 adds a distinct publication-proof stage after Meera's sequence decision and before the small sharing in C3-15. It is about factual captions and proof approval, not another image-selection or consent debate.
+- C3-18 does not require the optional market outing or Devika's optional wording conversation. Meera's proof notes and professional judgement carry the context.
+- These additions are screenplay-only. Provisional windows have been aligned to the current four-period resident schedule, but exact runtime triggers, resolver priority, first-meeting recovery wiring and knowledge flags remain for the later integration pass.
+
+## Outcome and continuity ledger
+
+| Outcome | Owner | Later use | Must not imply |
+|---|---|---|---|
+| Meera's feedback preference | Meera | One later callback about how Candy responds to unfinished work | Candy co-authored the essay |
+| Meera's publication direction | Meera | Chapter close / future work callback | The publication accepted every proposed image |
+| Consent decision for awning portrait | Meera and the photographed subject | Public image eligibility | A player's preference can override consent |
+| Devika's boundary conversation | Devika | Optional work-life callback | Devika accepted an unpaid legal matter |
+| Ananya's revised room plan | Ananya | Optional work callback | The client approved the design |
+| Isha's proof-testing choice | Isha | Optional visual-communication callback | Candy designed the project |
+| Tara's rehearsal adjustment | Tara | Optional music-group callback | The group performed perfectly or all members agreed |
+| Rohan's equipment help | Rohan | Optional sibling/friendship callback | Rohan became responsible for all future sound work |
+| Ajja/Kiran road conversation | Ajja and Kiran | Local observation callback | Kiran inspected or repaired the road |
+
+### Missed-scene recovery
+
+- Missing C3-02 does not block Meera's photo essay. C3-05 offers a first-meeting recovery at the green path before a story-specific market outing; C3-09 is a second main-story recovery opportunity and introduces the publication request without assuming a prior meeting.
+- Missing C3-05 does not block the publication request or consent decision. C3-12 can recover the first meeting and recap the publication request before the consent decision.
+- Missing C3-10 does not create a false legal approval; Meera can independently prepare clear permission wording.
+- Missing C3-12 never permits the unconsented portrait to enter public use; C3-18 still excludes it.
+- Missing any Ananya, Devika, Isha, Tara or Rohan optional scene does not create resentment or a false memory.
+- The chapter close does not list characters Candy did not meet or claim that he attended scenes he missed.
+
+## Draft production notes
+
+- The screenplay is a forward-writing draft, not a runtime contract. Do not add flags, schedule windows or relationship effects until the later full-campaign integration pass.
+- Reuse existing locations wherever possible. The chapter does not require a new map pin, named business owner, new recurring NPC, or new feature.
+- The publication remains unnamed and is not a new recurring character or business. If a future implementation needs a specific organisation, keep it generic until canon is approved.
+- Preserve Meera's agency and the consent boundary even if the chapter is shortened.
+- The final sharing scene is a small gathering, not a new event system or a large public exhibition.
+- Chapter Four should begin from the consequences of this month: Meera's work has reached beyond her private contact sheets; Ananya's client response and Devika's professional boundary can continue only if their scenes were actually seen; the younger residents' plans continue independently.
+
+
+## Chapter boundary note — transition to Chapter Four
+
+Chapter Three closes on Sunday 26 July 2026. The interval **Monday 27 July–Sunday 2 August** is intentionally left for ordinary free-roam and the player's own routines; no missing mandatory event or unrecorded character gathering is implied. Chapter Four's authored window begins Monday 3 August. The week between chapters is not counted as authored story time.
