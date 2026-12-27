@@ -375,3 +375,6 @@ A fresh compare against the current main commit (`c826c4c301bae658492c2b7e5fc887
 
 
 - Final input-boundary check in #266: `recordExpense` now also rejects an explicitly null inventory-addition object instead of silently treating it as an ordinary expense. Regression coverage checks null object, null/missing/non-string/blank IDs. Current exact head `ac99fd8c97108a4f7089eca5888c34910f54b3ed`; Verify #52132711620 is queued. Runs #52132315499, #52132526637 and #52132629502 all target superseded heads and must not be counted as final verification.
+
+
+- **Final exact-head verification for economy consolidation #266:** Verify run #52132711620 completed successfully on `ac99fd8c97108a4f7089eca5888c34910f54b3ed`. The build job completed every step successfully, including dependency installation, story/relationship validation, TypeScript type-check and production build. This is automated verification only; it is not a manual gameplay/save migration test or Android-device test. PR #266 remains open/draft/unmerged for Avi's review. Older #228/#258/#259 remain untouched pending Avi's supersession decision.
