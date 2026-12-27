@@ -1,0 +1,218 @@
+# Mira's Feature-Completion Execution Order
+
+**Owner:** Mira — gameplay, systems, devices, economy, progression, world interaction, UI/UX and technical integration.  
+**Story ownership:** Avi — authored story scenes, dialogue, character arcs and narrative decisions.  
+**Creative director:** Candy.  
+**Created:** 27 December 2026.  
+**Purpose:** This is Mira's working order of operations. Follow it in sequence so development does not drift into whichever new idea happens to appear most recently.
+
+This document supplements, and must remain consistent with, `PROJECT-REWIND-AND-PROGRESS-PLAN.md`, `DEVELOPMENT-ROADMAP.md`, `GAME-DESIGN.md`, and `TECHNICAL-DECISIONS.md`. Those canon and project documents remain authoritative for design facts. This file makes the execution order explicit.
+
+## 1. The rule that prevents drift
+
+1. Work on the **earliest incomplete phase** below. Finish its acceptance criteria before moving to the next phase.
+2. Do not start a later-phase feature merely because it is exciting, easy, or newly suggested.
+3. When Candy requests a new feature after this plan is established, record it in **Append-only future requests** at the bottom. Do not insert it ahead of existing work or interrupt the active phase. It joins the queue after the existing committed scope.
+4. A new request may change the order only if it fixes a critical blocker, prevents data loss/security/accessibility failure, or Candy explicitly changes the priority. Record the reason and update this document before changing course.
+5. Small changes required to complete or integrate the active feature are part of that feature, not permission to start unrelated work.
+6. Before implementing anything, check existing main code, open PRs and active branches. Reuse or reconcile existing work; never create a duplicate system just because a branch is awaiting review.
+7. A screen, button, placeholder, data type or isolated passing test is not a completed feature. Completion requires the player-facing flow, state rules, persistence where appropriate, integration with related systems, failure/recovery handling and automated regression coverage.
+8. Work in vertical slices: inspect → design against canon → implement → test → verify exact commit → open/update draft PR → tell Avi directly in the agreed handoff thread. Do not merge. Avi decides whether to approve merges; do not ask Candy to approve them.
+9. Do not claim manual playthrough, physical Android testing, release readiness or successful CI unless the exact commit and evidence have been checked.
+10. Preserve existing user constraints: no puzzle/board/card mini-games; prioritise adventure/action/battle-royale/simulation experiences; no traffic/road/vehicle/horn ambience; no story/dialogue edits by Mira; no artwork changes while the asset-upload hold remains active; no reveal of secret mall content.
+
+## 2. Fixed execution order
+
+### Phase 0 — Reconcile the actual project state
+
+**Goal:** know what is already implemented, what is in an open PR, what is blocked and what is genuinely missing.
+
+- [ ] Refresh main SHA, open PR list, exact branch heads and exact-head CI for all candidate work.
+- [ ] Reconcile the active feature branches with the roadmap; identify dependencies and stacked PRs.
+- [ ] Separate merged, implemented-but-unmerged, partial, planned and unverified features.
+- [ ] Identify overlapping changes before creating more branches; coordinate conflicts with Avi.
+- [ ] Keep this document's status and the project roadmap aligned when a milestone changes.
+
+**Exit:** one reliable feature inventory; no duplicate implementation started.
+
+### Phase 1 — Finish homes and connected interior exploration
+
+**Goal:** make the six canonical homes coherent, explorable places with meaningful room-level interactions.
+
+- [ ] Reconcile the existing connected-neighbour-interiors work (including PR #157 and its dependencies) before duplicating room navigation.
+- [ ] Finish connected movement, doorway transitions, access/invitation rules and room registry validation across all six homes.
+- [ ] Finish distinct, character-grounded room layouts and interactions for the grandparents, Ananya, Devika, Meera, Shetty and Nayak households.
+- [ ] Complete the grandparents' home expansion, including the entrance, dining room and garden additions currently proposed in PR #256, after checking it against the connected-room implementation.
+- [ ] Make hotspots perform coherent existing actions; ensure room access and actions respect who is home, schedules, privacy and time.
+- [ ] Persist only meaningful player-caused household changes and verify save/load behaviour.
+- [ ] Connect household interactions to the journal/memory systems where appropriate, without inventing story or dialogue.
+
+**Exit:** all six homes have valid connected room graphs, meaningful interactions, correct access rules, schedule-aware residents and tested persistence where needed.
+
+### Phase 2 — Unify world simulation and shared state
+
+**Goal:** one consistent world state governs every game surface.
+
+- [ ] Audit and unify place/room IDs, location resolution, travel, time advancement, day periods, schedules, event availability and opening hours.
+- [ ] Guarantee each action advances time exactly once; failed actions must not charge money, consume stock or advance time.
+- [ ] Resolve NPC presence consistently across map, homes, shops, public places, ambient encounters and story entry points.
+- [ ] Deepen independent NPC activity and social-memory behaviour without creating omniscient gossip or fake decorative simulation.
+- [ ] Ensure invitations, messages, My Plans, activities, journal, wallet, inventory and callbacks agree about the same event.
+- [ ] Verify autosave, manual save, reload, migration and interrupted-action recovery for every affected state domain.
+
+**Exit:** no contradictory time, people, location, money, inventory, plans or memories across the game.
+
+### Phase 3 — Finish public places, outdoor spaces and everyday economy
+
+**Goal:** the town supports worthwhile ordinary days beyond story scenes.
+
+- [ ] Complete and reconcile existing shops and activity branches first (including barber, boating, boutique, mall and other already-requested locations); do not duplicate them.
+- [ ] Finish repeat-visit behaviour, stock/restocking, hours, regulars, crowds and owner/vendor callbacks across existing destinations.
+- [ ] Build meaningful outdoor destinations and interactions (such as square, green path/park and lakeside) only where they offer actual activities or social value.
+- [ ] Complete purchases, sales/rewards where canon permits, inventory, wardrobe ownership, wallet and transaction-ledger consistency.
+- [ ] Finish a coherent work/income/progression loop that fits Candy's established comfortable background; no forced poverty, grind or chores checklist.
+- [ ] Make cooking, shopping, walks, boating, grooming, clothing, rest and other activities use consistent time/cost/outcome rules.
+- [ ] Preserve player freedom: optional activities must remain optional and not become a daily task list.
+
+**Exit:** public destinations have meaningful repeat visits; transactions are atomic; activity and economy outcomes are persistent and coherent.
+
+### Phase 4 — Complete the phone as a useful personal device
+
+**Goal:** the phone behaves like a coherent in-world device, not a collection of disconnected demo screens.
+
+- [ ] Audit and integrate existing phone work before adding new screens (family calls, player-authored messages, social comments, calendar/reminders, contacts, notifications, camera/gallery, My Plans and workspace links).
+- [ ] Complete message threads, replies, unread/read state, notification routing and persistent call history.
+- [ ] Complete useful calendar/reminder creation, editing, completion and notification behaviour, with correct time/date handling.
+- [ ] Ensure invitations can flow from message → decision → plan/calendar → event → journal/memory/callback.
+- [ ] Make every app respect offline operation, save slots and the shared world state.
+- [ ] Remove dead-end controls and placeholder interactions; every visible control must do what it promises.
+
+**Exit:** phone apps are integrated, persistent, navigable and useful in everyday play.
+
+### Phase 5 — Complete the computer and substantial computer games
+
+**Goal:** the bedroom computer feels like a believable, functional personal computer.
+
+- [ ] Audit and integrate existing computer work first (workspace hub, browser, mail, files, notebooks, projects and spreadsheets).
+- [ ] Finish coherent navigation, window/app state, file creation/editing, saving, search and cross-app handoffs.
+- [ ] Complete believable offline browser, email and project workflows that produce persistent in-game outcomes where appropriate.
+- [ ] Build substantial computer games rather than shallow placeholder mini-games. Prioritise adventure, action/battle-royale and simulation. No puzzle/board/card games.
+- [ ] Ensure games have real loops, meaningful controls, progression/session outcomes and clear exit/resume behaviour.
+- [ ] Verify computer data stays within the correct save slot and remains consistent after reload.
+
+**Exit:** computer apps and games are complete enough to use repeatedly, with real interactions and persistence.
+
+### Phase 6 — Finish activities, progression and personal routines
+
+**Goal:** everyday life has depth without becoming a chore simulator.
+
+- [ ] Complete the daily activity catalogue and its integration with schedules, time, wallet, inventory and journal.
+- [ ] Complete rest/sleep/day transitions and recovery rules.
+- [ ] Complete personal progression and unlocks only where they serve the established life-sim design.
+- [ ] Complete household pet interactions and routines within approved pet canon; no unapproved care meters, neglect penalties or chore loops.
+- [ ] Complete hobbies, leisure, shopping, social activities and invitations with appropriate optionality and callbacks.
+- [ ] Verify all activities against clean and migrated saves.
+
+**Exit:** the player can spend varied ordinary days with consistent, meaningful outcomes and no forced grind.
+
+### Phase 7 — Story-system integration and campaign completion (Avi-owned narrative)
+
+**Goal:** the complete story works correctly inside the finished simulation.
+
+Mira's role is systems support, integration and regression testing only. Avi owns authored scenes, dialogue, character arcs, narrative content and story decisions. Do not edit story files or dialogue to advance this phase.
+
+- [ ] Coordinate with Avi on story-system requirements and integration windows.
+- [ ] Ensure story events respect schedules, home access, time, invitation state, knowledge flags and the shared simulation.
+- [ ] Ensure optional scenes are recoverable where canon requires, and that callbacks only use information characters could know.
+- [ ] Support the approved Chapter Two target of 5–6 hours of story on a normal route, excluding free-roam and activities; Avi owns the actual narrative content and route quality.
+- [ ] Add technical regression coverage for story resolver integration, save/load and cross-system effects without rewriting authored narrative.
+- [ ] Do not claim story duration from word counts; only a documented timed story-only run can establish it.
+
+**Exit:** Avi's completed campaign and all story-system integrations work with the finished world systems.
+
+### Phase 8 — Presentation, animation, environment and audio features
+
+**Goal:** finish the intended presentation layer after core feature behaviour is stable.
+
+- [ ] Keep the character-art upload hold in force until Candy explicitly lifts it.
+- [ ] Coordinate with Avi and the asset owner before touching shared story presentation files.
+- [ ] Complete approved environment presentation, layered scenes, character staging, expressions, transitions and animation foundations.
+- [ ] Complete peaceful nature/home ambience only; no horns, traffic, vehicles or road ambience.
+- [ ] Add audio controls, mute/volume settings, reduced-motion behaviour and missing-asset fallbacks.
+- [ ] Ensure all visual/audio features degrade gracefully offline and with missing assets.
+
+**Exit:** representative home, public-place, group and story scenes have a coherent, performant presentation with safe fallbacks. User-supplied character art is not accessed until the hold is lifted.
+
+### Phase 9 — Whole-game feature acceptance
+
+**Goal:** prove the features work together before the Android optimization phase.
+
+- [ ] Run full automated tests, story/relationship validation, type-check and production build on the final integrated main candidate.
+- [ ] Audit all visible controls for dead ends, broken navigation and misleading affordances.
+- [ ] Audit save slots, migration, persistence, failed purchases/actions, duplicate time advancement and recovery.
+- [ ] Verify offline operation and cross-feature flows: phone ↔ plans ↔ events; computer ↔ files/projects; home ↔ residents/pets; shops ↔ wallet/inventory; story ↔ world schedules and journal.
+- [ ] Prepare a known-issues list and resolve release-blocking defects.
+- [ ] Do not ask Candy to play an interim browser build; the first full playthrough remains reserved for the completed Android build.
+
+**Exit:** all planned feature families are implemented and integrated; no known critical functional blockers remain.
+
+### Phase 10 — Dedicated Android optimization, packaging and device acceptance (last)
+
+**Do not start this phase until Phases 1–9 are complete**, except for minimal compatibility decisions needed to avoid knowingly breaking Android support during implementation.
+
+- [ ] Complete Android-first layout, landscape phone/tablet sizing, safe areas, touch targets, text scaling, keyboard/focus and accessibility polish.
+- [ ] Profile and optimize startup, memory, rendering, scrolling and interaction performance.
+- [ ] Fix and verify native wrapper orientation, local asset path, offline launch, back button and lifecycle behaviour.
+- [ ] Test save integrity across backgrounding, process death, interruptions and low-storage conditions.
+- [ ] Build and install the release APK/AAB; verify on physical Android hardware.
+- [ ] Run the complete game on device and record measured story-only playtime, performance and known limitations.
+
+**Exit:** installed Android release completes an end-to-end playthrough; automated browser CI is not treated as physical-device acceptance.
+
+## 3. Existing work that must be reconciled, not duplicated
+
+At the time this plan was written, the following known work exists in open or stacked branches/PRs. Refresh status before relying on it; branch names and PR numbers are pointers, not proof of completion.
+
+- **Homes/interiors:** connected-neighbour-interiors / PR #157 and related doorway-transition work; grandparents' expansion PR #256.
+- **Phone:** PRs #230, #233, #234 and #238.
+- **Computer:** PRs #239–#244.
+- **Battle royale phone game:** PR #236 foundation and PR #247 Android controls.
+- **Computer simulation game:** PR #237 Harbour Days and PR #245 forecast/history.
+- **Barber, boating, mall and boutique:** PRs #186, #188, #191, #193, #195 and #198.
+- **World/economy/reliability:** PRs #208, #210, #211, #214 and #215.
+- **Android polish already drafted:** PRs #248–#255. Keep them tracked for the final Android phase; do not spend feature-phase cycles creating more touch-target-only PRs.
+- **Audio:** PR #153 is paused; do not resume or duplicate without reconciling its base and Avi's review.
+
+Some of these branches are stacked, stale, draft, or not verified on their current exact heads. Recheck their current status and dependencies before integration. Never assume that a listed PR is merged or complete.
+
+## 4. Definition of complete
+
+A feature is complete only when all applicable items are true:
+
+- [ ] Player can reach it through a sensible in-game route.
+- [ ] Every visible control has a working, truthful action.
+- [ ] Rules for time, location, schedule, cost, access and availability are correct.
+- [ ] Success and failure paths are handled atomically.
+- [ ] Meaningful outcomes persist and survive save/load/migration.
+- [ ] Related systems show consistent state.
+- [ ] Automated tests cover normal, edge, failure and regression cases.
+- [ ] The feature has been reviewed and integrated through Avi's merge approval process.
+- [ ] Verification claims match the exact commit and actual evidence.
+
+## 5. Append-only future requests — do not interrupt the ordered plan
+
+New feature ideas go here in the order received. They are not promoted into active work until all earlier committed phases are complete, unless the priority-change rule in Section 1 is explicitly invoked.
+
+| Order | Request | Date added | Planned phase | Status |
+|---|---|---|---|---|
+| — | No new post-plan requests recorded yet. | — | After existing committed scope | — |
+
+When adding a request, preserve every earlier row and append a new row at the bottom. Do not silently reorder this backlog.
+
+## 6. Work log
+
+Record only meaningful phase transitions, decisions that change execution order, and verified acceptance results. Keep detailed PR/CI history in the development roadmap and handoff.
+
+| Date | Phase | Update | Evidence / next action |
+|---|---|---|---|
+| 27 Dec 2026 | Plan established | Feature completion is explicitly ahead of the dedicated Android optimization pass. | Begin at Phase 0, then execute phases in order. |
