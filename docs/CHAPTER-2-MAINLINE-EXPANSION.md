@@ -536,166 +536,60 @@ The photograph remains on the phone. The concern has a next step, but nobody has
 
 **Provisional window:** Monday 22 June, afternoon.  
 **Location:** Shetty home or another established meeting place where Isha is actually available.  
-**Cast:** Isha; if she is absent, the player receives the same information through the printed notice and a short self-contained narration.  
-**Mainline role:** Test whether a person who missed every earlier discussion can understand what is happening.
+**Cast:** Isha; if she is absent, the player can read the printed notice without an invented conversation.  
+**Mainline role:** Test whether someone who missed every earlier discussion can understand the current state without being given a false contact route or a history lesson.
 
-Isha has a draft notice on the table. It is not the same as the version Devika showed me. This one has a large heading, a simple diagram and three short lines beneath it.
+Isha has a draft notice on the table. It has a large heading, a simple diagram and three short lines:
 
-**ISHA:** "I was told to make it clear. That is not the same as making it obvious."
+*Shared square — temporary layout trial.*
 
-She turns the page towards me.
-
-The heading says: *Shared square — temporary layout trial.*
-
-Below it are three lines:
 - The bench may be moved during the trial.
 - Keep the marked walking route clear.
-- Residents can share observations; no permanent arrangement has been decided.
+- No permanent arrangement has been decided.
 
-Isha watches me read.
+She turns it towards me.
 
-**ISHA:** "What would you ask if you arrived today and knew nothing about the discussion?"
+**ISHA:** Read it as if you have never heard anyone talk about the square.
 
-I ask who decided to move the bench.
+I understand that something temporary is happening. I do not know where the marked route begins, who decided to move the bench, or how long the trial will last. I also do not know where I should take a concern if I have one.
 
-**ISHA:** "Good. The notice doesn't say that. It says the layout is being tested. We need to be careful not to make a trial sound like a decision that has already happened."
+Isha watches me scan the page.
 
-I ask whether someone who has not met the residents would understand what to do.
+**ISHA:** That's useful. The people who wrote it know the background. The person arriving late doesn't.
 
-She points to the second line.
+She points to the diagram. It shows the bench and the route, but the arrow is small. The word *trial* is large enough to notice, though the review date is missing. She has left a blank line where a contact method might go, but the residents have not agreed who, if anyone, should receive comments.
 
-**ISHA:** "They can keep the route clear. But if the chalk mark is gone, the instruction becomes less useful. And 'share observations' is polite but vague. Where do they share them? With whom?"
+**ISHA:** I don't want to solve that by inventing a coordinator. A clear page can still say what hasn't been decided.
 
-She does not want to add a long paragraph. A notice that explains every detail may be ignored before the reader reaches the important part.
+She asks which missing detail would make the notice hardest to use.
 
 **CHOICE**
 
-- **Ask her to make the next step explicit.**  
-  Isha adds a short line directing residents to the usual noticeboard contact point, provided that contact method is actually established by the residents. She marks the wording as provisional until Devika confirms it does not imply a new administrator.
+- **Make the physical change easier to understand.**  
+  **CANDY:** Someone should be able to tell where the bench is during the trial and which part of the path needs to stay clear.  
+  **ISHA:** Then the diagram needs a clearer route line. The words can stay short.
 
-- **Ask her to make the temporary status more visible.**  
-  She increases the prominence of the word *trial* and reduces the decorative border. "If someone only glances at it, they should still understand that this is not permanent."
+- **Make the temporary status and review point more visible.**  
+  **CANDY:** If it is a trial, people should know when the residents will look at it again.  
+  **ISHA:** I can leave a clear space for the date until the residents confirm it. I won't make one up to fill the page.
 
-- **Ask her to test the diagram without the text.**  
-  She covers the words with another sheet. The diagram communicates where the bench is, but not why the path is being kept clear. She decides that the visual and the words need each other.
+- **Make it clear that the contact method is not settled yet.**  
+  **CANDY:** It is better to say that than point people towards someone who never agreed to collect messages.  
+  **ISHA:** Exactly. The design should show a real next step, not decorate an assumption.
 
-- **Say the notice should not pretend to answer every question.**  
-  Isha agrees. "It should answer the first question honestly and show where the next question belongs. It doesn't have to become a tiny handbook."
+- **Keep the page simple and let people ask questions in person.**  
+  **CANDY:** A notice can't explain every part of the discussion.  
+  **ISHA:** True. But it still has to explain enough that asking a question feels possible.
 
-She saves the draft under a new filename. The earlier version stays in the folder so she can compare the hierarchy later.
+Isha revises the layout. She makes the route diagram larger, keeps the word *temporary* beside the heading, and leaves the review date and contact line visibly marked as awaiting confirmation. She removes a decorative border that was taking attention away from the information.
 
-**ISHA:** "The person arriving late is not less entitled to understand what's happening. We can't write the notice only for the people who were already in the conversation."
+**ISHA:** The page should help someone understand where things stand. It doesn't have to pretend every question has an answer.
 
-That is the test she has been trying to make. The notice is not a record of who attended. It is an invitation to understand the current state without pretending that every decision has been made.
+She saves the draft for the residents to review. She does not send it as a final notice or claim the contact method has been settled. Devika can check the wording later; the residents still own the decision about how they want to receive comments.
 
+If Isha is absent, Candy can inspect the same printed draft and notice what it explains and what remains unclear. The fallback does not set an Isha meeting flag or claim that she accepted a design suggestion.
 
-Isha asks whether the notice feels like it is speaking to someone who already knows the residents. I say the phrase "usual contact point" might be confusing if the reader has never been told what that means.
-
-**ISHA:** "That's the sort of thing people leave in because it makes sense to the people who wrote it."
-
-She says she has been trying to avoid designing for the person who already understands the brief. The notice needs to work for someone who sees it while walking past, someone who stops to read, and someone who returns a day later after the bench has moved.
-
-She shows me a small alternative layout. The first version puts the diagram at the centre. The second puts the trial date and temporary status at the top. The third is mostly text, but the hierarchy is easier to follow.
-
-**ISHA:** "I like the first one. I think the second one works better."
-
-She is not embarrassed by the difference. She says she used to treat the version she liked visually as the version she should defend. Now she is trying to separate her attachment to a design from the question of whether it works.
-
-I ask whether she wants to ask someone else to read it.
-
-**ISHA:** "Yes. Someone who hasn't heard us talk about the square for a week. But I need to ask them what they understood, not whether they like the colours."
-
-**CHOICE — How should the notice be tested?**
-
-- **Ask a reader to explain what is happening in their own words.**  
-  Isha likes this. If the reader repeats the meaning accurately, the hierarchy is working. If they invent a rule, the wording needs attention.
-- **Ask a reader to find the date and the temporary status quickly.**  
-  She agrees that those details should be easy to locate. She adds a small visual cue but keeps the text readable.
-- **Ask whether the notice looks attractive.**  
-  She laughs. "You can ask, but that's not the test." She still wants it to look considered; she just refuses to confuse polish with clarity.
-- **Ask whether the notice needs to explain every possible situation.**  
-  Isha says no. It should tell the reader what is happening and where a genuine question belongs. A printed page cannot replace a conversation.
-
-She puts the two strongest versions side by side and writes a note to test them with an outside reader. She does not ask Candy to approve the final design.
-
-**ISHA:** "If somebody understands it without knowing us, then I've done my part."
-
-The design is not finished. The test has become more precise, and that is progress.
-
-
-Isha asks whether I would trust the notice if I had not heard the residents discussing it. I say I would trust the words, but I might still wonder whether the people using the square had agreed.
-
-**ISHA:** "That's a different question from whether the page is clear."
-
-She says design can make information easy to understand, but it cannot make the information true. If the residents have not made a final decision, the notice must not use a layout that looks like an official announcement of a permanent arrangement.
-
-She shows me two versions. One has a bold heading and a large diagram. The other has a smaller diagram and more visible text explaining that the trial is temporary.
-
-**ISHA:** "The first one looks more finished. The second one tells the truth faster."
-
-She asks whether a reader should have to study the page to understand that the layout is still being tested. I say no.
-
-**ISHA:** "Then the temporary part needs to be part of the hierarchy, not a footnote."
-
-She writes that beside the second version. She also notes that the page should not imply that the residents have agreed to a maintenance rota or a permanent contact person. Those details belong to decisions that have not been made.
-
-Isha saves both versions. The next reader test will not ask which one looks better; it will ask what each one leads a person to believe.
-
-Isha asks whether I would rather read the notice on a phone or on the board. I say the board makes sense because someone can see it while passing the square, but a phone might be easier if they want to read the details later.
-
-**ISHA:** "The medium changes what people expect. A noticeboard is a glance. A phone is something they choose to open."
-
-She says the residents should not assume that everyone will scan a code or look for an online update. The printed notice needs to stand on its own. If a digital copy exists, it can repeat the same information, but it should not be the only place where an important change is explained.
-
-I ask whether she wants to make two versions.
-
-She says she can prepare a clean digital copy from the same layout, but the board version needs to remain readable at a distance. The page should not rely on a tiny line of text that only works when zoomed in.
-
-**CHOICE — What should the printed version prioritise?**
-
-- **The temporary status and date.** Isha says those details prevent the page from looking permanent.
-- **The clear route and current bench position.** She says those are the practical details people need when they arrive.
-- **Where to raise a concern.** She agrees, provided the contact route is real and already agreed.
-- **A simple diagram.** She says the diagram helps, but it cannot replace the words.
-
-She writes down the two formats as a production task for herself, not as an ongoing duty. The residents will still need to keep the information current if the arrangement changes.
-
-Isha says she is trying to make the notice readable without making it feel like a warning. She wants a person to understand what is happening and feel free to ask a question, not feel that they have arrived after a decision has been made.
-
-**ISHA:** "The page has to tell the truth about how unfinished the plan still is."
-
-She asks whether the word *trial* sounds too temporary, as if the residents do not know what they are doing. I say it sounds honest.
-
-She nods. The residents are testing a layout. They are not pretending to have solved every issue. The notice can say that clearly without apologising for it.
-
-She also wants to avoid language that makes the reader feel they have missed something important. A person who arrives late should not have to reconstruct the previous conversations to understand the current arrangement.
-
-**CHOICE — What should the notice make clear first?**
-
-- **What is being tested.** The reader can understand the current physical change.
-- **How long the trial is expected to last.** The reader knows it is not indefinite.
-- **What has not been decided.** The reader does not mistake the trial for a permanent rule.
-- **How to raise a concern.** The reader knows there is a way to be heard without joining a meeting.
-
-Isha keeps all four points in the working file, but she will test which order makes the page easiest to understand.
-
-Isha says she has started thinking about the person who reads the notice while carrying something or walking with someone else. They may not stop long enough to read every line.
-
-**ISHA:** "The page has to work for a glance and still reward someone who stops."
-
-She says the heading should communicate the temporary status quickly. The diagram should show the current arrangement without suggesting that it is permanent. The detailed text can explain where to raise a concern, but it should not be the only place where the trial is described.
-
-I ask whether she would use icons.
-
-She says a simple symbol might help, but only if it is familiar and does not replace the words. She does not want the page to become a puzzle. A person should not need to interpret a series of symbols to understand where the path is.
-
-She sketches a layout with a large heading, one clear diagram and a short block of text. The design looks less decorative than the earlier version, but she thinks it is easier to read.
-
-**ISHA:** "I can make it interesting without making it complicated."
-
-She keeps the draft open for an outside-reader test. The design is becoming clearer because she is willing to remove things she likes.
----
-
+The person arriving late has not been asked to catch up on every conversation. They can understand that a temporary layout is being tested, what the visible change is, and which details are still awaiting a decision.
 
 
 ## C2-23 — The rain changes the route
