@@ -4,15 +4,24 @@ import { readFile } from 'node:fs/promises';
 import ts from 'typescript';
 
 async function loadModule(path) {
-  const source = await readFile(new URL(path, import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
+  const source = await readFile(new URL('../' + path, import.meta.url), 'utf8');
+  let javascript = ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
+  if (path.endsWith('daily-loop.ts')) {
+    const placesSource = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+    const placesJavascript = ts.transpileModule(placesSource, {
+      compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+    }).outputText;
+    const placesUrl = 'data:text/javascript;base64,' + Buffer.from(placesJavascript).toString('base64');
+    javascript = javascript.replaceAll("'./places'", JSON.stringify(placesUrl));
+    javascript = javascript.replaceAll('"./places"', JSON.stringify(placesUrl));
+  }
   return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 }
 
-const daily = await loadModule('../src/world/daily-loop.ts');
-const social = await loadModule('../src/world/social-dialogue.ts');
+const daily = await loadModule('src/world/daily-loop.ts');
+const social = await loadModule('src/world/social-dialogue.ts');
 
 test('Shankar follows a recurring but non-daily tea-stall routine', () => {
   assert.equal(daily.peopleAt('MONDAY', 'MORNING', 'tea', [], 0).some(person => person.id === 'shankar-tea-regular'), true);

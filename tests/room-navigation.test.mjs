@@ -123,7 +123,10 @@ test('the six principal-house directory stays aligned with authored homes and re
   }
 
   const dailyLoopSource = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
-  const dailyLoop = await import(moduleUrl(await compile(dailyLoopSource)));
+  const placesSource = await readFile(new URL('../src/world/places.ts', import.meta.url), 'utf8');
+  const placesUrl = moduleUrl(await compile(placesSource));
+  const linkedDailyLoop = dailyLoopSource.replace("from './places'", "from '" + placesUrl + "'");
+  const dailyLoop = await import(moduleUrl(await compile(linkedDailyLoop)));
   const grandparents = neighbours.getPrincipalHouse('grandparents-home');
   for (const residentId of grandparents.residentIds) {
     let hasAvailableHomeWindow = false;

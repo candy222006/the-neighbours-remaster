@@ -1,4 +1,5 @@
 import type { LocationId } from '../story/types';
+import { isKnownTownLocation } from './places';
 
 export const WORLD_DAYS = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'] as const;
 export const WORLD_PERIODS = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'] as const;
@@ -156,12 +157,12 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
 export function normalizeWorldState(value: unknown): WorldState {
   if (!value || typeof value !== 'object') return { ...DEFAULT_WORLD_STATE };
   const candidate = value as Partial<WorldState>;
-  const validLocation = WORLD_ACTIVITIES.some(activity => activity.locationId === candidate.locationId);
+  const locationId = typeof candidate.locationId === 'string' && isKnownTownLocation(candidate.locationId) ? candidate.locationId : 'home';
   return {
     dayIndex: Number.isSafeInteger(candidate.dayIndex) && (candidate.dayIndex as number) >= 0 ? candidate.dayIndex as number : 0,
     week: Number.isSafeInteger(candidate.week) && (candidate.week as number) > 0 ? candidate.week as number : 1,
     periodIndex: Number.isSafeInteger(candidate.periodIndex) && (candidate.periodIndex as number) >= 0 && (candidate.periodIndex as number) < WORLD_PERIODS.length ? candidate.periodIndex as number : 0,
-    locationId: validLocation || ['ananya', 'meera-home', 'devika-home', 'shetty-home', 'nayak-home'].includes(String(candidate.locationId)) ? candidate.locationId as LocationId : 'home',
+    locationId,
     started: candidate.started === true
   };
 }
