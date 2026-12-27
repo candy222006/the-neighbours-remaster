@@ -1503,3 +1503,14 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Scope:** dialogue/test/documentation only; no schedule, flag, relationship, save-data or resolver behaviour changed.
 - **Verification:** focused regression assertion added; exact-head CI pending. No manual playthrough or Android-device test claimed.
 - **Next:** continue Chapter Two route and pacing review, especially whether optional household threads remain coherent when first encountered late.
+
+
+## Current handoff override — 27 December 2026 (Last Stand Android touch and landscape compatibility)
+
+- **PR:** #247, branch `feature/last-stand-android-controls`, stacked on #246 → #236. Initial implementation commit: `befecfd5aec85304c5c9142b40449c64aec9e469`.
+- **Audit findings:** Last Stand's touch controls were shown only below a 620px viewport width, which could hide them on a phone in landscape. The global pointer-up handler could also stop firing when the movement-stick finger lifted.
+- **Changes:** coarse-pointer detection now exposes touch controls independent of viewport width; short landscape screens get a compact arena; buttons receive 44px minimum targets; fire and movement use independent pointer capture/release; held controls clear on focus loss or document visibility changes. Added `tests/last-stand-android.test.mjs` source-level regression checks.
+- **Files:** `src/main.ts`, `src/style.css`, `tests/last-stand-android.test.mjs`, this handoff.
+- **Verification:** source/branch content was checked through GitHub; no workflow run is attached because the PR targets the #246 feature branch rather than main. Regression tests were added but not executed in this session. No Android handset/emulator playtest is claimed.
+- **Boundaries:** no story, save-schema, dependency, APK packaging, merge or rebase changes. Android packaging remains a later milestone per project instructions.
+- **Next:** continue the Android UX audit across the phone/computer and core landscape UI; verify through CI when the dependency stack reaches a main-targeted PR, then arrange real-device testing before calling Android support complete.
