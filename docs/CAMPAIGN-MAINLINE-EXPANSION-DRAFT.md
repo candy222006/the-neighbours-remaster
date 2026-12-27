@@ -622,3 +622,104 @@ Amma says she is proud that Nandini has found a way to explain the work in her o
 **NANDINI:** I'll send it when I'm ready. I want the next version to be mine before it becomes everybody's opinion.
 
 The family moves on to another subject. Nandini has gained clarity and support, but the project remains hers to complete.
+
+
+---
+
+## C2-M02 — The space is used before anyone agrees what it means
+
+**Campaign window:** Chapter Two, after the residents have chosen a provisional shared-space arrangement.  
+**Location:** Town square.  
+**Cast:** Ananya, Deepa, Kiran, Meera; Candy may observe or join.
+
+The residents return to the square on an ordinary afternoon. Nobody has called a meeting. A person has moved the bench slightly to make room for a bag, and a child has left a small toy on the low wall. The path is clear, but the space is not arranged exactly as it was when the residents last discussed it.
+
+Ananya notices the bench first. She starts to move it back, then stops.
+
+**ANANYA:** I was about to correct it.
+
+**DEEPA:** Was it wrong?
+
+Ananya looks at the path. The bench is not blocking anyone. Deepa says the person who moved it may have needed the space for a few minutes. Kiran says that if the bench is stable and the route is clear, there may be nothing to correct.
+
+Meera points out that the square looks different in every photograph because people use it differently. She does not take a picture. She wants to see whether the arrangement still works when nobody is trying to demonstrate it.
+
+Candy can ask whether the bench should return to its marked position, ask whether the trial has become too loose, or say that the space seems comfortable.
+
+- **Return the bench to the agreed position.**  
+  Ananya checks the route before moving it. Deepa says the position is useful, but she does not want the mark to become a rule that nobody can adjust. Ananya agrees to treat it as a reference point, not a fixed boundary.
+
+- **Leave it where it is if the route remains clear.**  
+  Kiran checks the walking line and nods.  
+  **KIRAN:** If it is safe and usable, we do not need to move it just to prove the plan is being followed.
+
+- **Ask whether the trial is too loose.**  
+  **DEVIKA:** A trial should let people use the space. If every small change needs approval, we have created a committee without calling it one.
+
+The residents agree on one practical limit: the walking route must remain clear. The exact bench position can shift when people use the space, provided the route stays usable. Deepa checks the plants and moves one pot back from the edge. Kiran leaves the paving concern on the maintenance list rather than treating it as part of the furniture arrangement.
+
+The square is not a finished design. It is a place that can be used without someone supervising every movement. Candy's role is to notice and participate if he wants, not to enforce the arrangement.
+
+---
+
+## C3-M04 — The sequence loses one photograph
+
+**Campaign window:** Chapter Three, after Meera has sent the revised sequence for review.  
+**Location:** Meera's home.  
+**Cast:** Meera, Candy.
+
+The response arrives with a practical request. The person reviewing the sequence likes the overall movement but cannot use one photograph in the intended layout. The image is not technically wrong. It simply does not fit the space available.
+
+Meera reads the note twice.
+
+**MEERA:** I knew one might go. I just didn't know which one.
+
+She lays the prints out again. The photograph that cannot be used is one she likes, but she can see why the layout does not have room for it. She could crop another image to make space, but that would weaken the transition. She could insist on keeping the full sequence, but then the project might not be used in the form she prepared.
+
+Candy can ask whether she wants to fight for the image, suggest replacing it with another, or ask what the sequence loses without it.
+
+- **Ask whether she wants to fight for it.**  
+  **MEERA:** I want to understand why it matters to me. If it carries something the other pictures cannot, I can explain that. If I only like it because I worked hard to get it, that isn't enough.
+
+- **Suggest replacing it with another image.**  
+  Meera tests two alternatives. One repeats information already present; the other changes the pace too sharply. She sets both aside.
+
+- **Ask what the sequence loses without it.**  
+  **MEERA:** A pause. But maybe the pause can happen somewhere else. The sequence is not the same thing as the folder of photographs.
+
+She moves the neighbouring images closer and tests the order. The sequence still works, though it has a different rhythm. She decides to keep the excluded photograph in her own archive and send the shorter sequence for the intended layout.
+
+**MEERA:** I can be disappointed and still think it's the right edit.
+
+She writes a note beside the print, not as a caption but as a reminder of why she kept it. The project moves forward without pretending that every image she values must be published. The decision belongs to Meera; Candy has helped her articulate the trade-off, not choose on her behalf.
+
+---
+
+## C5-M04 — The afternoon did not answer every question
+
+**Campaign window:** Chapter Five, after the open afternoon and the residents' first review.  
+**Location:** Town square.  
+**Cast:** Ananya, Devika, Deepa, Meera; Candy may observe or join.
+
+The residents are looking at the notes from the open afternoon. There were useful conversations, but the event did not answer every question. Ananya says some people wanted more seating. Deepa says others used the open patch because it was not filled with furniture. Meera says several people came and left without staying for the whole afternoon.
+
+**ANANYA:** I thought we would come away with a clearer picture.
+
+**DEVIKA:** We did. It is just not one picture.
+
+Deepa says the open afternoon showed that the square can hold several kinds of use at once. It did not show that everyone wants the same thing. Meera adds that the photographs only show moments, not the full reason someone chose to stay or leave.
+
+Candy can ask whether the residents should organise another afternoon, ask what they can decide now, or say that the event was still useful.
+
+- **Organise another afternoon.**  
+  **ANANYA:** Maybe, but only if we have a question worth testing. I don't want to repeat the event because we enjoyed the first one.
+
+- **Decide what can be kept now.**  
+  Devika suggests keeping the clear route and the flexible seating arrangement. The residents can leave the less certain suggestions open rather than forcing a vote.
+
+- **Say the event was useful even without a final answer.**  
+  **MEERA:** It showed us how people use the space when nobody is asking them to demonstrate it. That is useful information.
+
+They choose not to schedule another event immediately. The next step is to keep using the square and notice whether a real problem emerges. Deepa takes her notes home; Ananya keeps the sketch; Meera keeps the photographs; Devika saves the wording. Each has a different part of the work, and none of them has been appointed to manage the whole place.
+
+The afternoon mattered because it brought residents together long enough to learn something. It does not need to become a permanent programme to count.
