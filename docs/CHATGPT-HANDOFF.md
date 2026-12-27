@@ -1,17 +1,17 @@
-## Current handoff override — 27 December 2026 (mainline expansion pass)
+## Current handoff override — 27 December 2026 (expanded mainline ensemble pass)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
 - **Campaign material:** seven master chapter scripts, 41 companion/expansion files across Chapters Two–Seven, and one campaign mainline expansion draft.
 - **Companion total:** 294 additional scenes / 96,834 raw words across 41 files. The mainline expansion draft has 17 candidate scenes and extended branches; use these as replacement/expansion candidates, not duplicate scenes.
-- **Aggregate first-draft benchmark:** already exceeded the 115,200-word target in the previous consistent recount (at least 118,261 working story-body words). The current pass adds more master-script content; a full aggregate recount has not yet been rerun. The measure includes dialogue, choice text and stage directions, and excludes headings, metadata and integration notes. It is not proof of normal-route playtime.
-- **Current mainline estimate:** approximately **27,178 words** on Chapter One's shortest declared path, or **34,686 words** on its longest declared path (about 113–145 minutes at 240 wpm). This is an upper estimate because it includes choice branches and stage directions. The eight-hour normal-route target remains unmet.
-- **Chapter Three:** C3-06, C3-11 and C3-13 are now main-story anchors with missed-scene recaps; C3-17 completes Ananya's client-room handoff; C3-18 adds publication proof approval; C3-19 completes Isha's design proof; C3-20 gives Tara/Rohan's rehearsal a practical stopping point. Meera's central essay sequence remains mainline.
-- **Chapter Four:** C4-04/C4-12/C4-20 make Meera's narrower paid assignment a mainline progression; C4-07 is Lakshmi's mainline walk; C4-13/C4-19 carry Deepa/Kavitha's school-community plan to a proposed format; C4-15 makes Nandini's project explanation accessible in the mainline. The family visit remains non-crisis and flexible.
-- **Chapter Five:** C5-14's responsibility disagreement and C5-17's attended/missed aftermath are mainline; no fixed rota, permanent host, caretaker or recurring event is created.
-- **Chapter Six:** C6-05/C6-06 make both grandparents' memories mainline; C6-13 is the outing aftermath. Their outing remains a single chosen event, not a recurring schedule.
-- **Chapter Seven:** C7-14/C7-17/C7-18 have expanded choices and variable-cast resident interactions; Isha and Tara remain friendship-only.
+- **Aggregate first-draft benchmark:** exceeded in an earlier consistent recount (at least 118,261 working story-body words). This pass adds more master-script content; a full aggregate recount has not been rerun. The measure includes dialogue, choice text and stage directions, and excludes headings, metadata and integration notes. It is not proof of normal-route playtime.
+- **Current mainline estimate:** approximately **32,471 words** on Chapter One's shortest declared path, or **39,979 words** on its longest declared path (about 135–167 minutes at 240 wpm). This is an upper estimate because it includes choice branches and stage directions. The eight-hour normal-route target remains unmet.
+- **Chapter Three:** 13 main-story anchors / approximately 6,397 words. C3-06/C3-13 have missed-scene recaps; C3-17 completes Ananya's client-room handoff; C3-18 adds publication proof approval; C3-19 completes Isha's design proof; C3-20 gives Tara/Rohan's rehearsal a practical stopping point.
+- **Chapter Four:** 13 main-story anchors / approximately 5,605 words. Meera's paid assignment is a self-contained C4-04/C4-12/C4-20 progression; C4-07 is Lakshmi's walk; C4-13/C4-19 carry Deepa/Kavitha's school-community proposal to a draft format; C4-15 makes Nandini's project explanation accessible.
+- **Chapter Five:** 8 main-story anchors / approximately 3,710 words. C5-14's responsibility discussion and C5-17's attended/missed aftermath are mainline; no fixed rota, permanent host, caretaker or recurring event is created.
+- **Chapter Six:** 11 main-story anchors / approximately 4,403 words. C6-02/C6-04/C6-15 add seasonal continuations for Ananya, Devika and Meera; C6-05/C6-06 make both grandparents' memories mainline; C6-13 is the outing aftermath.
+- **Chapter Seven:** 12 main-story anchors / approximately 5,495 words. Ananya, Meera, Isha, Rohan, Tara, Deepa, Kiran and the grandparents each have distinct continuations across the chapter's weeks; the full cast is not gathered for a roll call.
 - **Scope:** screenplay and narrative-planning documentation only. No runtime scene keys, flags, schedules, resolver behaviour or save data changed. Chapters Three–Seven remain unimplemented.
-- **Next:** continue substantial mainline writing and route development; the current normal route is still far below eight hours. Do not use free-roam, errands or repetitive padding to close the gap. No playthrough, Android validation or playtime result is claimed.
+- **Next:** continue substantial mainline writing and route development. The current normal route remains below eight hours. Do not use free-roam, errands or repetitive padding to close the gap. No playthrough, Android validation or playtime result is claimed.
 
 ## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
 
