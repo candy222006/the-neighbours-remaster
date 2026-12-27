@@ -3027,7 +3027,6 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   neighbourHomeActionFeedback = { homeId: home.id, roomId: room.id, hotspotId: hotspot.id, text: body };
   recordJournalEntry(action === 'talk' || action === 'knock' ? 'people' : 'activity', title, body, actionFlag);
   if (['talk', 'sit', 'help', 'play'].includes(action)) {
-    const previousDayIndex = state.world.dayIndex;
     state.world = advanceWorldTime(state.world);
     if (activeNeighbourVisit && activeNeighbourVisit.dayIndex !== state.world.dayIndex) {
       activeNeighbourVisit = { ...activeNeighbourVisit, dayIndex: state.world.dayIndex, completedActions: [] };
