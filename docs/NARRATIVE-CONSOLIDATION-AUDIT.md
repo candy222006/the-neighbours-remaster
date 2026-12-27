@@ -656,3 +656,28 @@ Current selected-branch route-text estimates: **38,230 shortest / 38,603 represe
 C2-29 gained 192 words showing two unnamed passers-by using the tree-side shade for brief pauses without taking the bench. This adds a distinct everyday use of the square without a new named character, designated waiting area or persistent flag.
 
 Current selected-branch route-text estimates: **38,422 shortest / 38,795 representative / 39,165 longest** (about **2 h 40 min / 2 h 42 min / 2 h 43 min** at 240 wpm). Full-section inventory: **49,716 words** across 39 designated mainline units. The 72,000-word minimum remains **33,578 words above** the shortest estimate. These are screenplay estimates, not runtime or timed-playthrough results.
+
+
+## Chapter Two full-attendance parser and missed-scene audit — 28 December 2026
+
+### Corrected content count
+
+The first parser result (24,405 / 25,280 / 27,799) was undercounted because it skipped all material after the first writer-only flowing-dialogue block in several scenes. A corrected section parser now counts **38,576 shortest / 38,760 representative / 38,832 longest words** across the 39 designated mainline units (approximately 2 h 41 min / 2 h 42 min / 2 h 42 min at 240 wpm). It selects one branch at each of seven major choices and one valid callback path, includes both C2-28 segments, and excludes author/continuity notes, first-meeting recovery alternatives, writer-only flowing-dialogue variations, optional C2-04/C2-13/C2-41 and integrated legacy source material.
+
+This is a full-attendance content sweep, not a mandatory/typical route or a verified playtime. It assumes all 39 mainline scenes are visited and the full authored cast is present for C2-01/C2-12. Actual play can be shorter due to missed scenes and cast-presence gates. Chapter Two remains well below its 5–6-hour target; the approximate remaining gap is 33,400–47,800 words. Do not inflate the count by promoting duplicated optional material or repeating the shared-square debate.
+
+### Attended/missed continuity corrections
+
+- C2-14 now uses “did not complete C2-12” rather than implying the player missed the entire shared-space thread.
+- C2-17 introduces Meera if earlier introduction was missed; C2-28 reuses that first-meeting exchange; C2-47 supplies a final recovery if Meera is still unknown and uses exactly one C2-17 consent recap.
+- C2-58 introduces Rohan if needed; C2-26 reuses that introduction and uses only one of the four matching invitation callbacks. The callback reports the invitation decision, not a new group gathering.
+- C2-48 introduces Tara if needed; C2-37 reuses the introduction and selects one attended/missed rehearsal recap.
+- C2-49 introduces Isha if needed; C2-60 reuses that introduction. Its C2-22 memory callback only runs if Isha actually spoke with Candy, not if he merely read the notice while she was absent.
+- C2-21 now has one C2-44 callback or a short missed-scene recap. C2-28's four outcome paragraphs are mutually exclusive and now match the actual four choices; the former reference to “supporting the shaded place” was removed because it was not a C2-28 option.
+- C2-58's second implied activity choice was removed; C2-60's minor response-dependent follow-up was consolidated into continuous dialogue. The seven-choice map remains unchanged.
+- C2-01/C2-12 explicitly gate dialogue by resident presence. C2-19's absent-Ananya path remains a Candy-only drawing observation with no meeting flag.
+- C2-26, C2-48, C2-45, C2-57, C2-59 and C2-60 received content expansions while preserving continuous dialogue and resident agency.
+
+### Next acceptance gate
+
+Continue expanding the actual mainline story through Meera's independent photo essay and Ananya's client-room progression, then revisit the remaining short scenes only where a distinct character decision, relationship change or consequence is missing. Recalculate with the same parser after each batch. Keep environment-art production on Avi's creative-director worklist; do not review Mira's systems/features until Candy explicitly authorizes that phase.
