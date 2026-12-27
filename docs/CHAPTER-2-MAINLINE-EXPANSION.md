@@ -325,6 +325,221 @@ When Candy leaves, the pages remain on the table. Devika has more work to do, bu
 
 ---
 
+
+## C2-19 — The drawing from the entrance
+
+**Provisional window:** Friday 19 June, afternoon.  
+**Location:** Town square, approached from the residential entrance.  
+**Cast:** Ananya, if scheduled and already introduced; otherwise Candy's observation remains self-contained.  
+**Mainline role:** Test a design from the point of view of someone arriving, rather than judging the drawing from the page.
+
+Ananya has brought a folded sheet rather than the sketchbook. She keeps it closed while we stand near the entrance to the square.
+
+**ANANYA:** "I want you to look at the place before you look at the drawing."
+
+The request is simple. She asks me to walk a few steps forward and stop where I naturally would. From here, the bench is visible, but the path behind it is partly hidden by the tree. The noticeboard is easy to miss unless I turn my head.
+
+Ananya asks what I noticed first. She does not write the answer down immediately. She wants to know whether I noticed the same thing twice, so she asks me to look away and then look back.
+
+**ANANYA:** "The first thing you see is not necessarily the thing you need. But if the useful information is always the last thing you notice, we should ask why."
+
+She opens the sheet. The drawing is cleaner than the earlier versions. It shows the bench shifted slightly, the walking route kept open, and the noticeboard turned a little towards the entrance.
+
+I point out that the drawing makes the route look wider than it feels when someone is standing near the tree.
+
+**ANANYA:** "That's because I drew the line as if nobody were there."
+
+She looks at the space again.
+
+**ANANYA:** "A plan can show where a person might go. It can't show how comfortable they feel when another person is already standing there."
+
+She does not ask me to measure anything. Instead, she watches two people approach from opposite sides. One slows down. The other steps aside. They pass without speaking.
+
+**ANANYA:** "That worked. But it worked because both of them noticed each other. The drawing doesn't get credit for that."
+
+**CHOICE**
+
+- **Say the noticeboard should be easier to see from the entrance.**  
+  Ananya agrees that information should be visible before someone has to cross the square to read it. She marks a possible adjustment, but says Isha should test the wording and size separately.
+
+- **Say the bench should be judged when someone is already sitting there.**  
+  Ananya agrees. An empty bench takes up less emotional space than an occupied one. She wants to see whether the route still feels comfortable when someone is using the seat.
+
+- **Say the drawing is useful, but the real place needs more than one viewpoint.**  
+  She smiles. "That's the sentence I was trying not to put in the title." She folds the sheet again and decides to compare the entrance view with the view from the green path.
+
+- **Say you cannot tell yet.**  
+  Ananya does not press. "Then we need another observation, not a stronger opinion." She keeps the drawing open for another day.
+
+The scene ends with Ananya taking the sheet home. She has not chosen a final layout. She has learned that the drawing must account for the person who arrives, the person who is already there, and the person who simply wants to pass through.
+
+---
+
+## C2-20 — The patch children leave open
+
+**Provisional window:** Saturday 20 June, morning.  
+**Location:** Shetty home, family living area.  
+**Cast:** Deepa and Kabir; include only the household members whose presence is established by the actual schedule.  
+**Mainline role:** Give the child-use perspective real weight without turning Kabir into a miniature adult or making Deepa responsible for all children's needs.
+
+Kabir has arranged a few cardboard pieces on the floor. One is a rectangle with a folded edge. Another is a small square that he keeps moving from one side to the other.
+
+**KABIR:** "This is the road. This is where the bus stops. And this is not a road."
+
+He points to an empty patch in the middle of the model.
+
+**KABIR:** "That is where you turn."
+
+I ask why the space needs to stay empty.
+
+**KABIR:** "Because if the bus comes here, it has to turn. If the tree is here, it can't. So the tree goes there."
+
+He moves a paper tree, then moves it back.
+
+Deepa is nearby, sorting a few papers. She listens without correcting the model.
+
+**DEEPA:** "He has been explaining that empty space all morning. I think he likes that it has a job without having anything in it."
+
+Kabir looks up.
+
+**KABIR:** "It has a job. It is turning."
+
+Deepa smiles and lets him continue.
+
+She explains that adults often describe open space as if it is waiting to be filled. Children do not necessarily see it that way. A patch can be where they turn a bicycle, change direction in a game, or wait for someone without standing in the middle of the path.
+
+**DEEPA:** "I don't want to say every open patch must be for children. That would be just another adult deciding what a place is for. But if we put something in every empty corner, we should be able to say what the new thing makes harder."
+
+Kabir pushes the little bus around the model. It catches against the paper tree. He makes a small sound of annoyance, then moves the tree rather than widening the road.
+
+**KABIR:** "Now it works."
+
+He does not ask whether the adults agree. He has found a solution for his own model.
+
+**CHOICE**
+
+- **Ask Kabir what he would keep if he could only keep one thing.**  
+  He chooses the turning space, then changes his mind and says the bus stop is also important. The choice is not forced into a lesson; he is allowed to want both.
+
+- **Ask Deepa how she decides whether a shared space needs another object.**  
+  She says she asks who will use it, who will look after it, and what existing use might be lost. She adds that not every useful object needs to be added immediately.
+
+- **Say that an empty patch can be useful even when nobody is using it.**  
+  Deepa agrees. Kabir says, "I told you," with the confidence of someone who has been waiting for the adults to catch up.
+
+- **Ask Kabir whether the tree should move or the road should change.**  
+  He considers both, then changes the road. He explains his choice in his own words. Deepa does not translate it into an adult design recommendation.
+
+The model remains on the floor when Candy leaves. Kabir may change it again later. The scene does not claim that his model determines the real square's layout. It gives the residents one more question to carry: what does an empty area allow someone to do?
+
+---
+
+## C2-21 — The work that cannot be promised
+
+**Provisional window:** Sunday 21 June, late afternoon.  
+**Location:** Shetty home veranda.  
+**Cast:** Kiran, if scheduled and already introduced; otherwise the professional boundary is conveyed through an authored note from him, without inventing a conversation.  
+**Mainline role:** Distinguish noticing, reporting and repairing; do not repeat the optional C2-03 explanation as a second introductory lecture.
+
+Kiran has a photograph open on his phone. It shows a section of paving near the edge of the square. The angle is close enough to show the surface, but not enough to show what lies beneath it.
+
+**KIRAN:** "Someone sent this because the stone looks uneven. That's useful. It tells me where to look. It doesn't tell me why it moved."
+
+He enlarges the image, then puts the phone down.
+
+**KIRAN:** "If the surface is loose, someone qualified needs to check it. If the issue is simply that the bench makes the turn awkward, that's a different conversation. People keep using the word 'maintenance' for both."
+
+I ask whether he can take a look himself.
+
+**KIRAN:** "I can tell someone what I can see when I'm passing. But if I inspect it professionally, that becomes work. I need to know who has asked, what they're asking me to do, and whether I have the right information."
+
+He says it without irritation. His work is not a favour he resents; it is a responsibility that needs a clear boundary.
+
+**KIRAN:** "The dangerous thing is not that a neighbour notices a problem. The dangerous thing is when everyone thinks somebody else has checked it because one person said they would have a look."
+
+He explains the difference between a temporary observation and a proper assessment. A photograph can point out a location. A person can report that the stone rocks underfoot. Neither establishes the cause or the repair.
+
+**CHOICE**
+
+- **Ask what a resident should do after noticing something unsafe.**  
+  Kiran says to keep clear of the immediate hazard and report it through the appropriate property or maintenance channel. Nobody should test it repeatedly or attempt an improvised repair.
+
+- **Ask whether a photograph is enough information.**  
+  He says it is a useful starting point, not a substitute for an inspection. The angle, scale and conditions matter. He would rather ask for one more clear detail than pretend the image proves something it cannot.
+
+- **Say that residents should not be expected to know the technical answer.**  
+  Kiran agrees. "They should be able to describe what they noticed. The person doing the inspection is responsible for the technical assessment."
+
+- **Ask whether he wants to be involved in the layout discussion.**  
+  He says he can comment on practical constraints if asked, but he does not want his professional role to be mistaken for ownership of the residents' decision. He is not the person who decides where everyone should sit.
+
+A message arrives. Kiran checks it, then tells Candy he needs to finish a client note before dinner.
+
+**KIRAN:** "A good report gives the right person enough information to act. It doesn't quietly make the person reporting it responsible for the whole problem."
+
+The conversation ends there. No repair is promised, no inspection is claimed, and no new obligation is assigned to Candy.
+
+---
+
+## C2-22 — A notice for someone arriving late
+
+**Provisional window:** Monday 22 June, afternoon.  
+**Location:** Shetty home or another established meeting place where Isha is actually available.  
+**Cast:** Isha; if she is absent, the player receives the same information through the printed notice and a short self-contained narration.  
+**Mainline role:** Test whether a person who missed every earlier discussion can understand what is happening.
+
+Isha has a draft notice on the table. It is not the same as the version Devika showed me. This one has a large heading, a simple diagram and three short lines beneath it.
+
+**ISHA:** "I was told to make it clear. That is not the same as making it obvious."
+
+She turns the page towards me.
+
+The heading says: *Shared square — temporary layout trial.*
+
+Below it are three lines:
+- The bench may be moved during the trial.
+- Keep the marked walking route clear.
+- Residents can share observations; no permanent arrangement has been decided.
+
+Isha watches me read.
+
+**ISHA:** "What would you ask if you arrived today and knew nothing about the discussion?"
+
+I ask who decided to move the bench.
+
+**ISHA:** "Good. The notice doesn't say that. It says the layout is being tested. We need to be careful not to make a trial sound like a decision that has already happened."
+
+I ask whether someone who has not met the residents would understand what to do.
+
+She points to the second line.
+
+**ISHA:** "They can keep the route clear. But if the chalk mark is gone, the instruction becomes less useful. And 'share observations' is polite but vague. Where do they share them? With whom?"
+
+She does not want to add a long paragraph. A notice that explains every detail may be ignored before the reader reaches the important part.
+
+**CHOICE**
+
+- **Ask her to make the next step explicit.**  
+  Isha adds a short line directing residents to the usual noticeboard contact point, provided that contact method is actually established by the residents. She marks the wording as provisional until Devika confirms it does not imply a new administrator.
+
+- **Ask her to make the temporary status more visible.**  
+  She increases the prominence of the word *trial* and reduces the decorative border. "If someone only glances at it, they should still understand that this is not permanent."
+
+- **Ask her to test the diagram without the text.**  
+  She covers the words with another sheet. The diagram communicates where the bench is, but not why the path is being kept clear. She decides that the visual and the words need each other.
+
+- **Say the notice should not pretend to answer every question.**  
+  Isha agrees. "It should answer the first question honestly and show where the next question belongs. It doesn't have to become a tiny handbook."
+
+She saves the draft under a new filename. The earlier version stays in the folder so she can compare the hierarchy later.
+
+**ISHA:** "The person arriving late is not less entitled to understand what's happening. We can't write the notice only for the people who were already in the conversation."
+
+That is the test she has been trying to make. The notice is not a record of who attended. It is an invitation to understand the current state without pretending that every decision has been made.
+
+---
+
+
 ## Editorial status
 
 - C2-15 through C2-18 are first-draft mainline candidates. Their provisional windows and fallback casting must be checked against current schedules and resolver priority before implementation.
