@@ -980,6 +980,7 @@ He says the difference is important. He likes being useful, but he has begun to 
 Ajja settles with his newspaper. Candy can stay or leave. The scene should allow silence.
 
 ## C4-20 — Work that fits inside a week
+
 **Window:** Week Seven, Monday evening, after C4-12.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
@@ -989,239 +990,59 @@ Meera has finished the first part of the photography assignment. The brief is st
 
 **MEERA:** I thought the hard part would be the shoot. It was the planning. I had to decide what I could do well in the time they were actually paying for.
 
-She explains that she has kept the agreed scope visible. The client has asked one additional question, but she has not treated it as automatically included. She has replied with what can be done within the current brief and what would require another arrangement.
+She explains that she kept the agreed scope visible. The client asked one additional question during the shoot, and she checked whether it was part of the brief before promising anything. It was not a difficult request, but it would have required another short visit and a new set of images.
+
+**MEERA:** I could have said yes. It would have been easier in the moment. Then I would have had to fit the extra work into a week that was already full.
+
+She replied with what could be done within the current brief and what would require another arrangement. The client accepted the boundary and chose to keep the original scope.
+
+Meera says she was surprised by how ordinary the exchange felt. She had expected the client to be disappointed or to ask why she was being difficult. Instead, they clarified what they needed and moved on.
 
 **CANDY:** Did they accept that?
 
 **MEERA:** They did. I think they were relieved to have a clear answer. Maybe they thought I would say yes to everything and then become impossible to reach.
 
-She laughs, then says the assignment is not glamorous. There is waiting, checking details, making sure the images are delivered in the requested format and confirming that the client has received them. The work is useful because she chose it, not because every part of it feels exciting.
+She laughs, then says the assignment is not glamorous. There is waiting, checking details, making sure the images are delivered in the requested format and confirming that the client has received them. She has spent time renaming files, comparing the selection against the brief and checking that the final images do not include something the client did not ask to use.
 
-**CHOICE**
-- Ask whether the fee feels worth the effort.  
-  **MEERA:** Yes, for this scope. I would not say yes to the original version at the same price and timetable.
-- Ask whether she has kept time for her own photographs.  
-  **MEERA:** I kept one morning. I didn't do as much as I wanted, but I didn't let the assignment take every open space.
-- Ask whether she would accept another job like this.  
-  **MEERA:** If the brief is clear and the timing works. I don't want to turn one good decision into a rule.
+The work is useful because she chose it, not because every part of it feels exciting.
+
+**CHOICE — What do you ask about the work?**
+
+- **Ask whether the fee feels worth the effort.**  
+  **MEERA:** Yes, for this scope. I would not say yes to the original version at the same price and timetable.  
+  She says the fee reflects the work she agreed to, not the work she might have added if she had been afraid to say no.
+
+- **Ask whether she has kept time for her own photographs.**  
+  **MEERA:** I kept one morning. I didn't do as much as I wanted, but I didn't let the assignment take every open space.  
+  She says the monsoon essay is moving more slowly, but she has not stopped looking at the town in her own way.
+
+- **Ask whether she would accept another job like this.**  
+  **MEERA:** If the brief is clear and the timing works. I don't want to turn one good decision into a rule.  
+  She says the next enquiry will need to be judged on its own terms.
+
+- **Ask whether she regrets taking the assignment.**  
+  **MEERA:** No. I'm tired, but I don't regret it. I would regret saying yes to the original version and then pretending I could do everything.
 
 She checks the final delivery note and sends the remaining files. The client confirms receipt. Meera marks the assignment complete and closes the notebook. She does not claim the work has changed her career or solved her finances. It is one paid project, completed on terms she understood.
 
+A message arrives from the client thanking her for the work and asking whether she can send one additional image in a different crop. Meera checks the brief. The requested crop is within the agreed edit, so she makes it and sends it. She does not reopen the whole selection or add new images.
+
+**MEERA:** That is a small change inside the work I agreed to. I don't have to refuse every request to keep a boundary.
+
+She says the important distinction is whether the request changes the scope. A crop of an image already delivered is part of the agreed edit. Another shoot or a new set of images would be different work.
+
 Candy can ask what she wants to do with the rest of the day, congratulate her on holding the boundary, or leave her to rest.
 
-- Ask what she wants to do with the rest of the day.  
+- **Ask what she wants to do with the rest of the day.**  
   **MEERA:** Nothing that needs a deadline. Maybe I'll look at the monsoon essay again, but only if I feel like it.
-- Congratulate her on holding the boundary.  
+- **Congratulate her on holding the boundary.**  
   **MEERA:** Thank you. It was easier because I made the boundary before I was tired.
-- Leave her to rest.  
+- **Leave her to rest.**  
   She puts the camera away and says she will see Candy another day.
 
-The paid assignment has reached a clear end. Meera has earned the fee, completed the agreed work and kept a little time for herself. The next enquiry will be a new decision, not an automatic yes.
+Meera has earned the fee, completed the agreed work and kept a little time for herself. The next enquiry will be a new decision, not an automatic yes.
 
----
+She looks at the camera, then at the notebook. She could begin sorting the monsoon photographs now, but she decides to leave them until tomorrow. The work is still hers when she returns to it.
 
-## C4-17 — The last evening changes
+**Continuity and outcome:** The narrowed assignment is completed within the agreed scope. One crop request is handled because it falls inside the agreed edit; no extra shoot or new set is added. Meera's personal essay continues at its own pace. This is a completed project, not a career breakthrough or a permanent change in her finances.
 
-**Window:** Week Eight, Saturday evening, 26 September 2026; main story anchor.  
-**Location:** Grandparents' home, kitchen, dining area and veranda.  
-**Cast:** Lakshmi, Nandini, Ajja, Ajji, Candy; Raghav or Arjun only if the current family schedule and story continuity establish their presence.  
-**Thread:** The final family evening makes room for separate plans without turning departure into a test of closeness.
-
-There is no decorated room or formal programme. The evening has gathered around a meal that took longer to prepare than expected. One person is still washing a vessel. Someone has stepped outside to take a call. Nandini is checking the time because she has an early commitment. Lakshmi is helping Ajji put away what will keep.
-
-Ajji has put an extra cup on the counter. She notices it after the others have started sitting down.
-
-**LAKSHMI:** We keep taking out one too many.
-
-**AJJI:** Better than one too few.
-
-Nandini looks at Candy.
-
-**NANDINI:** Apparently that makes it essential.
-
-Ajji says the cup can be washed and put away later. Nobody needs to stop dinner to discuss it. Ajja asks whether everyone has eaten. Ajji says asking the question is not the same as counting the plates. Lakshmi tells him to sit down. He says he is sitting, although he is standing.
-
-The family had loosely imagined one final shared evening before Lakshmi and Nandini return to their separate routines. The plan has changed again. Lakshmi has arranged her return around a commitment at home. Nandini has a course obligation and may leave earlier. Ajja has an appointment the following morning. Nobody is upset; they are simply looking at different clocks.
-
-Lakshmi says she would like to sit with Ajji before packing. Nandini wants to show Candy one part of her finished project, but does not want a formal family presentation. Ajja suggests tea on the veranda rather than a large dinner.
-
-**LAKSHMI:** We keep trying to make one evening hold the whole visit.
-
-**NANDINI:** It is not going to.
-
-**AJJI:** Then let it hold this evening.
-
-They sit together. Conversation moves between the project, a small change in Lakshmi's walking route, Ajja's decision to keep an afternoon free, and an ordinary story from the market. No one recaps the entire chapter.
-
-**CHOICE — Where do you spend the first part of the evening?**
-
-- **Sit with Ajja and ask about his week.**  
-  He tells Candy about a small change to his walking route and a neighbour he has not seen recently. He is content with the shorter route. If Candy asks whether he misses the longer walk, Ajja says he can take it another day; there is no need to make every afternoon the same.
-
-- **Help Lakshmi and Ajji finish in the kitchen.**  
-  They talk about a recipe, then about how each of them prefers to organise the cupboards. Neither agrees to change the other's system. Lakshmi says she remembers where the containers used to be; Ajji says she remembers why she moved them.
-
-- **Ask Nandini to show the part of the project she wanted to share.**  
-  Nandini explains the central idea in plain language. She does not present the whole project or ask the family to approve it. If Candy has already heard the explanation in C4-15, she shows only the part she has changed since then.
-
-- **Step outside for a few minutes and return when ready.**  
-  The family continues talking. Nobody calls Candy back or treats his absence as a rejection.
-
-The meal changes shape as the evening goes on. Ajja eats earlier than the others. Lakshmi sits with Ajji for a while, then checks a message from home. Nandini joins the table, leaves to collect her folder and returns with it. The family is together, but not all at once in the same way.
-
-At one point, Lakshmi looks around and realises that the extra cup is still on the counter. She picks it up and puts it away.
-
-**LAKSHMI:** We keep taking out one too many.
-
-**AJJI:** Better than one too few.
-
-Nandini checks her bag and says she should finish packing before it gets late. Amma says she may leave earlier the next day. Nandini has arranged her travel around a commitment that begins later, and Amma is deciding whether to leave with her or go earlier.
-
-**AMMA:** We don't have to travel together just because we came together.
-
-**NANDINI:** I can manage the later departure. I don't want Amma to wait around for my timing.
-
-Amma says she knows, but she wants to make sure they have not accidentally created two complicated plans when one simple plan would do.
-
-**CHOICE — How do you respond to their separate departure times?**
-
-- **Ask whether they would enjoy the journey together.**  
-  **NANDINI:** I would. But I don't want Amma to change her plans just to make the departure look tidy.  
-  **AMMA:** And I don't want her to rush because I am ready.  
-  They consider the timing again without treating travelling together as the only good outcome.
-
-- **Ask what each of them actually wants.**  
-  **AMMA:** I would rather leave when I'm ready.  
-  **NANDINI:** I would rather finish what I need to do and leave later.  
-  They look at each other, then laugh at how simple the answer sounds.
-
-- **Offer to help with the bags.**  
-  **NANDINI:** You can take mine to the veranda. I'll bring the rest.  
-  **AMMA:** Don't carry everything at once. We have time.
-
-They agree to separate the departures. Amma says they will speak later that evening, and Nandini says she will send a message when she has started her journey. Nobody treats the difference as a sign that the visit has gone badly.
-
-Ajji saves a portion without making anyone's absence a symbol. Ajja checks whether the bags are ready. Amma says they are nearly ready. Nandini says she has already checked her things. They are not rushing, but the departure has become practical rather than ceremonial.
-
-The evening closes with people choosing their own clocks while remaining close to one another. If Raghav or Arjun are present under established canon, their presence is ordinary and specific: a brief update, a practical question, a shared meal. They do not suddenly take over the emotional centre or become required for the scene to make sense.
-
-**Continuity and outcome:** The family may travel together if the timing naturally fits, but separate departures are the default outcome of this scene. No one is made to wait as proof of loyalty. Nandini's project remains hers and is not declared complete by the family conversation. The extra cup is a small household detail, not a new system or a permanent ritual.
-
-
-## C4-18 — What stays after a visit
-
-**Window:** Sunday night, 27 September 2026; chapter close.  
-**Location:** Grandparents' home, veranda and kitchen.  
-**Cast:** Ajja, Ajji; Candy.  
-**Thread:** The family visit ends, and the house returns to its own rhythm without treating the quiet as loss.
-
-The bags are gone. The house has returned to its ordinary rhythm. Ajji has put the notebook away. Ajja is listening to the radio.
-
-A chair has been moved back to its usual place. The extra cup has been washed and put away. Ajji checks the kitchen before turning off the light, then looks at the veranda to see whether the plants need to be moved farther from the rain.
-
-**AJJA:** Your mother got home safely.
-
-**CANDY:** She messaged?
-
-**AJJA:** Yes. She said the journey was fine.
-
-Ajji asks whether Nandini sent the latest version of her project. Candy can say yes if that was established, or say he has not seen it yet. The scene must not assume he attended C4-15 or C4-17.
-
-**AJJI:** She took the folder with her?
-
-**CANDY:** Yes.
-
-**AJJI:** Good. She would have forgotten it if we had put it near the door.
-
-Ajja says he thought Nandini had checked her things twice. Ajji replies that checking twice and remembering everything are different activities.
-
-Candy asks whether the house feels quiet now.
-
-**AJJI:** It is a house. It becomes quiet when people leave.
-
-**AJJA:** And noisy when they come.
-
-Ajji gives him a look.
-
-**AJJI:** Very useful observation.
-
-They laugh. Ajja says he enjoyed having everyone around, but he is glad the next morning will be ordinary. Ajji agrees. She likes a full house in small doses. She also likes knowing where everything is.
-
-**CHOICE — What do you say about the visit?**
-
-- **Ask whether they would like another visit soon.**  
-  **AJJA:** We can ask when everyone's free. There is no need to decide tonight.  
-  **AJJI:** First let the containers return to their proper cupboards.
-
-- **Say you liked having everyone around, even in pieces.**  
-  **AJJI:** That is how most families are. People come in, go out, eat at different times. It doesn't mean they are less together.
-
-- **Say nothing more and sit with them.**  
-  Ajja turns the radio down slightly. Ajji finishes checking the kitchen. The quiet does not need to be filled.
-
-Ajja asks whether the visit felt too short. Candy can say it did, that it was enough, or that he is not sure. The response changes the immediate conversation, not whether the family remains close.
-
-If Candy says it was too short, Ajja says visits are often shorter than the calendar suggests. If Candy says it was enough, Ajji says that is good; a visit should not leave everyone exhausted. If Candy is unsure, Ajja says there is no need to decide what the visit meant before going to sleep.
-
-**AJJA:** Visits are always shorter than the calendar says.
-
-**AJJI:** And longer than the house expects. It takes a day to put everything back where it belongs.
-
-She smiles; it is not a complaint.
-
-Candy looks at the chair that has been moved back, the clear counter and the extra cup now in its place. The house has not been returned to the exact state it had before the visit. A few things are different. The containers have been rearranged, a new recipe has been tried, and the family has left a few small details behind. But the house is not waiting for them to return before it can continue.
-
-**CANDY (thought):** I had thought making room meant finding enough hours for everyone. The visit had been full of small changes: a walk moved, a meal started without waiting, an hour kept quiet, a plan left unfinished. Nobody had cared less because the day had changed shape.
-
-Ajja folds his paper. Ajji turns off the kitchen light. The radio continues for another minute before Ajja switches it off.
-
-The chapter closes on the family's ordinary closeness, not a promise that every future visit will be perfectly coordinated. Lakshmi and Nandini return to their own lives. Ajja and Ajji return to theirs. Candy remains in the house, carrying the visit as part of the ordinary life that continues after it.
-
-**Continuity and knowledge rule:** Later scenes may reference a specific family conversation only when Candy was present or the information was shared through an established family-call thread. The existence of this chapter's scenes does not grant universal family knowledge. Do not imply estrangement, a permanent departure or a final family reconciliation.
-
-
-## Main-story accessibility additions
-- C4-04 and C4-12 are now main-story anchors for Meera's narrowed paid assignment. C4-12 recaps the enquiry if C4-04 was missed; C4-20 shows the bounded delivery and completion.
-- C4-13 and C4-19 make Deepa and Kavitha's school-community planning thread accessible in the main story through two schedule-valid visits: Deepa at the Shetty home on a Monday morning, then Kavitha at the Nayak home on a later Monday morning. Their disagreement is carried through a one-to-one written exchange, not invented co-presence. The activity remains a proposal pending the proper school timetable; no new event or school approval is assumed.
-
-
-- C4-07 is now a main-story anchor. Lakshmi's walk and her independent routine are available on the main route; this does not complete or replace any of her existing phone-call stages.
-- C4-15 is now a main-story anchor. Nandini's project explanation and the short-summary feedback are self-contained; they do not require Candy to have completed an optional family call or earlier project conversation.
-- Both scenes retain the family's independent schedules and do not make Candy responsible for organising the visit.
-- These are screenplay-only changes. Provisional windows have been aligned to the current resident schedule where characters use ordinary home routines; the family visit itself is an authored story-specific presence override. Exact runtime dates/windows, scene keys, presence gates and knowledge flags remain for the later integration pass.
-
-## Outcome and continuity ledger
-
-| Outcome | Owner | Later use | Must not imply |
-|---|---|---|---|
-| Lakshmi's visit timing and routine | Lakshmi | One family callback about keeping her own walk | She abandoned her independent routine |
-| Nandini's arrival and course deadline | Nandini | Optional callback about the project or choosing what to leave out | Candy completed or managed her course work |
-| Family dinner adjustment | Whole family | A later line about plans changing without blame | Every family member attended one complete dinner |
-| Ananya's client boundary | Ananya | Optional work/family scheduling callback | The client accepted the alternative or the project concluded |
-| Meera's narrower paid assignment | Meera | Optional callback about protecting personal work time | Her photo essay was abandoned or the assignment was completed |
-| Devika's professional limit | Devika | Optional boundary callback | She took on the referred matter |
-| Deepa/Kavitha event discussion | Deepa and Kavitha | Later discussion only if an event outcome is actually authored | Candy decided the event format |
-| Ajja's free afternoon | Ajja | A quiet later callback | He stopped being helpful to neighbours |
-
-### Missed-scene recovery
-
-- Missing C4-02 does not block Lakshmi's visit; C4-06 establishes the arrival naturally.
-- Missing C4-07 does not imply Lakshmi skipped her walk; the chapter close may mention only what Candy actually learned.
-- Missing C4-09 does not block Nandini's visit or imply that Candy knew her course deadline beforehand.
-- Missing C4-10 does not create a false memory of a shared dinner. Later scenes refer only to the visit changing shape generally.
-- Missing C4-12 does not change Meera's decision; the next encounter can establish the narrower assignment without claiming Candy advised her.
-- Missing C4-13 does not resolve the Deepa/Kavitha discussion or create a community-event commitment.
-- Missing C4-15 does not mean Candy saw Nandini's finished project.
-- C4-17 must use attendance and knowledge conditions so no one is described as present if their visit window or scene was missed.
-- C4-18 must not recap optional conversations as if they happened. It can close on the visit itself and what Candy personally experienced.
-
-## Draft production notes
-
-- The chapter spans eight calendar weeks but does not require a mandatory scene every day. Long stretches of ordinary play remain available.
-- Keep the immediate-family call arcs and their five-stage progression intact. Do not duplicate, reset or auto-complete them because Lakshmi and Nandini visit in person.
-- Do not introduce a family emergency, financial problem, marital conflict or hidden secret to manufacture stakes.
-- Do not make Candy responsible for booking travel, arranging every meal, mediating family members or ensuring everyone attends.
-- Raghav and Arjun remain supporting presences unless an independently approved later arc changes that scope.
-- No new locations, recurring NPCs, feature systems or minigames are required.
-- The screenplay is a first-pass draft. Do not add runtime flags, event windows, relationship effects or save-data fields until the full campaign has been drafted and the consolidated continuity pass begins.
-- Chapter Five should carry forward only the outcomes that were actually established: Meera's workload decision, Ananya's client boundary, Devika's professional limit and the residents' continuing shared-space discussions. Do not force a family visit callback into every later chapter.
