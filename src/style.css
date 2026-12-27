@@ -1092,3 +1092,25 @@
 .title-actions:has(#continue-button:not([hidden])) #continue-button{order:-1;color:#17251d;background:linear-gradient(110deg,#ead2ad,#d8b98d);border-color:rgba(226,197,153,.9)}
 .title-actions:has(#continue-button:not([hidden])) #start-button{color:#f5e7d1;background:rgba(17,31,23,.58);border-color:rgba(229,208,175,.5)}
 .title-actions:has(#continue-button:not([hidden])) #start-button:hover{background:rgba(30,51,37,.88)}
+
+
+/* Compact landscape phones: preserve readable controls without letting the menu spill off-screen. */
+@media(orientation:landscape) and (max-height:430px){
+  .title-screen{align-content:center;padding:12px clamp(14px,3vw,28px)}
+  .title-brand{margin-bottom:10px}
+  .title-kicker{margin-bottom:6px;font-size:7px;letter-spacing:.18em}
+  .title-brand h1{font-size:clamp(26px,4.6vw,38px);line-height:.94}
+  .title-brand p{margin-top:7px;font-size:clamp(10px,2.3vh,12px);line-height:1.3}
+  .title-actions{gap:2px}
+  .title-primary,.title-continue{min-height:42px}
+  .title-secondary{min-height:38px}
+  .title-footnote{margin-top:8px;font-size:6px}
+}
+@media(hover:none) and (pointer:coarse){
+  .title-primary,.title-continue{min-height:48px}
+  .title-secondary{min-height:44px}
+  .title-secondary span{opacity:.72;transform:none}
+  .title-secondary:active{background:rgba(235,213,179,.14);color:#f1d5ac}
+  .title-primary:active,.title-continue:active{transform:scale(.99)}
+}
+.title-backdrop img{user-select:none;-webkit-user-drag:none}
