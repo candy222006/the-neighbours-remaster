@@ -1,3 +1,12 @@
+## Current handoff override — 27 December 2026 (ambient conversation join regression in review)
+
+- **Latest merged main:** grandparents' pets v1 PR #178 merged as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. Post-merge push CI #52070780754 passed.
+- **Active PR #180:** [Test one-shot ambient conversation joining](https://github.com/candy222006/the-neighbours-remaster/pull/180), branch `test/ambient-social-join-once-v2`, based on current main `19b44fd49b90985286a85869b9bebe90a5db3088`. Exact-head workflow #52071023749 was queued when recorded; do not claim it passed yet.
+- **Scope:** `src/world/ambient-social.ts` exports a pure join-availability predicate; `src/world/personal-activities.ts` centralises idempotent selected/completion flag application; `src/main.ts` uses those helpers in daily-place and market UI and the existing generic activity completion flow; `tests/ambient-social.test.mjs` verifies a completed join hides for that day, flags are not duplicated, and a later day's join remains available.
+- **Boundaries:** no dialogue, relationship, journal, time-cost, save-schema or economy behavior change intended. No manual playthrough or device test claimed.
+- **Mira:** assigned a separate research/design-only brief for wardrobe/clothing management, affordable and premium clothing shops, gym and hotel on an isolated branch/PR. She must avoid runtime files, assets, audio, `docs/CHATGPT-HANDOFF.md` and `docs/DEVELOPMENT-ROADMAP.md`; label all new names/prices/ownership/fitness rules as proposals. Coordination remains through repository comments.
+- **Next:** inspect PR #180 exact-head CI, fix any failures, merge only when green and mergeable, then refresh post-merge main CI. Continue the next living-world slice after that. Audio PR #153 remains paused; cinematic/art overhaul and Android packaging remain deferred.
+
 ## Current handoff override — 27 December 2026 (grandparents' pets v1 merged)
 
 - **Latest merged main:** PR #178, “Add the grandparents' dog and cat,” merged as `5014a862b0c7fa5d5ddfeebb055dd91333c8a7bc`. Branch `world/grandparents-pets-v1` was 11 commits ahead of and not behind main at merge.
