@@ -11,6 +11,10 @@
 
 ---
 
+## Runtime addition — Tuesday evening (27 December 2026)
+
+The executable Chapter One source now gives Tuesday a short evening transition after either afternoon homecoming route. Candy may help Ajji set the table and stay with the family, sit with Ajja on the veranda, or take quiet time upstairs. Each route is self-contained and converges on Wednesday morning. The quiet option is treated as a valid choice, not a missed scene or relationship penalty. These scenes are a runtime addition; this first-pass screenplay remains a planning reference rather than a verbatim export. See `src/story/chapter-1.ts` and `tests/chapter-one-tuesday-evening.test.mjs`.
+
 ## Script conventions
 
 - **[BG]** Background / scene composition.
