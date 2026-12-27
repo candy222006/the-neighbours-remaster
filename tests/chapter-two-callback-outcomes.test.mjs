@@ -78,3 +78,72 @@ test('Deepa’s C2-13 callback reflects only the practical space consideration s
     for (const [, other] of cases) if (other !== expected) assert.ok(!event.text.includes(other));
   }
 });
+
+
+test('Meera’s C2-13 callback reflects only the consent and sequence choices recorded', () => {
+  const consentCases = [
+    [[], 'She has left identifiable portraits aside until she can ask; the sequence works with places and ordinary details for now.'],
+    [['meera-arc-privacy-first'], 'She has kept identifiable faces out unless the people involved agreed to be included.'],
+    [['meera-arc-consent-first'], 'She has kept identifiable faces out unless the people involved agreed to be included.']
+  ];
+  for (const [choiceFlags, expected] of consentCases) {
+    const event = callbacks.getChapterTwoCallbackEvent(
+      'SATURDAY', 'EVENING', 'tea',
+      ['met-meera', 'meera-arc-complete', ...choiceFlags], 3
+    );
+    assert.equal(event?.id, 'c2-13-meera');
+    assert.ok(event.text.includes(expected));
+    for (const [, other] of consentCases) if (other !== expected) assert.ok(!event.text.includes(other));
+  }
+
+  const sequenceCases = [
+    [[], 'She has chosen the order herself after laying the prints out several different ways.'],
+    [['c2-meera-route-order'], 'The prints follow a route through town, with room for the viewer to pause.'],
+    [['c2-meera-quiet-first'], 'She starts with a quiet frame, giving the viewer room before the rest of the sequence.'],
+    [['c2-meera-light-order'], 'She has grouped the frames by changing light rather than by location.']
+  ];
+  for (const [choiceFlags, expected] of sequenceCases) {
+    const event = callbacks.getChapterTwoCallbackEvent(
+      'SATURDAY', 'EVENING', 'tea',
+      ['met-meera', 'meera-arc-complete', ...choiceFlags], 3
+    );
+    assert.equal(event?.id, 'c2-13-meera');
+    assert.ok(event.text.includes(expected));
+    for (const [, other] of sequenceCases) if (other !== expected) assert.ok(!event.text.includes(other));
+  }
+});
+
+test('Devika’s C2-13 callback reflects only the exception and boundary outcomes recorded', () => {
+  const exceptionCases = [
+    [[], 'She has left the exception question visible for the residents to discuss; she has not recorded a decision on their behalf.'],
+    [['c2-exception-essential'], 'The draft now names a fallback for essential checks when a household is away.'],
+    [['c2-exception-swap'], 'The rota names tasks rather than fixed households, so residents can swap when needed.'],
+    [['c2-exception-voluntary'], 'The arrangement is short and explicitly voluntary.']
+  ];
+  for (const [choiceFlags, expected] of exceptionCases) {
+    const event = callbacks.getChapterTwoCallbackEvent(
+      'SUNDAY', 'EVENING', 'tea',
+      ['met-devika', 'devika-arc-complete', 'c2-devika-agreement-complete', ...choiceFlags], 3
+    );
+    assert.equal(event?.id, 'c2-13-devika');
+    assert.ok(event.text.includes(expected));
+    for (const [, other] of exceptionCases) if (other !== expected) assert.ok(!event.text.includes(other));
+  }
+
+  const boundaryCases = [
+    [[], 'She has kept the final decision with the residents and made the wording easier to explain.'],
+    [['devika-arc-pressured-decision'], 'The decision belongs to the residents. I can explain the options; I cannot choose for them.'],
+    [['devika-arc-crossed-boundary'], 'The decision belongs to the residents. I can explain the options; I cannot choose for them.'],
+    [['devika-arc-pressured-decision', 'devika-arc-apologised'], 'She turns the page towards me, though she is still careful to keep the final decision with the residents.'],
+    [['devika-arc-crossed-boundary', 'devika-arc-accepted-boundary'], 'She turns the page towards me, though she is still careful to keep the final decision with the residents.']
+  ];
+  for (const [choiceFlags, expected] of boundaryCases) {
+    const event = callbacks.getChapterTwoCallbackEvent(
+      'SUNDAY', 'EVENING', 'tea',
+      ['met-devika', 'devika-arc-complete', 'c2-devika-agreement-complete', ...choiceFlags], 3
+    );
+    assert.equal(event?.id, 'c2-13-devika');
+    assert.ok(event.text.includes(expected));
+    for (const [, other] of boundaryCases) if (other !== expected) assert.ok(!event.text.includes(other));
+  }
+});
