@@ -114,20 +114,33 @@ export function normalizeCharacterDevelopmentState(value: unknown): CharacterDev
   const skills = { ...defaults.skills };
   const needs = { ...defaults.needs };
   for (const item of ATTRIBUTE_DEFINITIONS) {
-    attributes[item.id] = clamp(Number(rawAttributes[item.id] ?? attributes[item.id]), 1, 100);
-    attributeExperience[item.id] = clamp(Number(rawAttributeXp[item.id] ?? 0), 0, 999999);
+    const value = rawAttributes[item.id];
+    const storedXp = rawAttributeXp[item.id];
+    let attribute = typeof value === 'number' && Number.isFinite(value) ? Math.round(clamp(value, 1, 100)) : attributes[item.id];
+    let xp = typeof storedXp === 'number' && Number.isFinite(storedXp) ? Math.floor(clamp(storedXp, 0, 999999)) : 0;
+    while (attribute < 100 && xp >= 200) { attribute += 1; xp -= 200; }
+    attributes[item.id] = attribute;
+    attributeExperience[item.id] = xp;
   }
   for (const item of SKILL_DEFINITIONS) {
     const candidate = rawSkills[item.id];
     if (candidate && typeof candidate === 'object') {
       const progress = candidate as Record<string, unknown>;
-      skills[item.id] = {
-        level: Math.round(clamp(Number(progress.level ?? 1), 1, 100)),
-        xp: clamp(Number(progress.xp ?? 0), 0, 999999)
-      };
+      let level = typeof progress.level === 'number' && Number.isFinite(progress.level) ? Math.round(clamp(progress.level, 1, 100)) : 1;
+      let xp = typeof progress.xp === 'number' && Number.isFinite(progress.xp) ? Math.floor(clamp(progress.xp, 0, 999999)) : 0;
+      while (level < 100) {
+        const threshold = 50 + level * 20;
+        if (xp < threshold) break;
+        xp -= threshold;
+        level += 1;
+      }
+      skills[item.id] = { level, xp };
     }
   }
-  for (const item of NEED_DEFINITIONS) needs[item.id] = clamp(Number(rawNeeds[item.id] ?? needs[item.id]));
+  for (const item of NEED_DEFINITIONS) {
+    const value = rawNeeds[item.id];
+    needs[item.id] = typeof value === 'number' && Number.isFinite(value) ? clamp(value) : needs[item.id];
+  }
   const experience = Math.floor(clamp(Number(raw.experience ?? 0), 0, Number.MAX_SAFE_INTEGER));
   return {
     level: levelForExperience(experience),
