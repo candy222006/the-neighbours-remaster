@@ -2075,23 +2075,23 @@ I ask whether they want me to move it.
 
 Ajji says I can if I want, but she does not want to make it my job. Ajja says it is not heavy. They look at each other, then at the seat.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I reach for the seat, but Ajji lifts one hand.
 
-- **Offer to move it to the side for tonight.**  
-  Ajji thanks me. Ajja says he can bring it back tomorrow if he wants it near the doorway. The arrangement remains temporary. Ajji reminds him not to leave it halfway across the passage again.
+**AJJI:** Leave it. If we move it every time someone passes, we will spend the evening moving furniture.
 
-- **Ask which position they prefer.**  
-  **AJJA:** I like it here.  
-  **AJJI:** I like the other place.  
-  **AJJA:** Then we have identified the disagreement.  
-  They leave it where Ajji has moved it for now. Ajja says he can sit in the other chair for one evening without filing a complaint.
+Ajja looks at the narrow space beside the doorway.
 
-- **Suggest trying the other position for a few days.**  
-  Ajji says a few days is reasonable, not a permanent experiment. Ajja agrees that he can sit somewhere else in the meantime. She says they can move it back if the new position becomes inconvenient.
+**AJJA:** It was fine there yesterday.
 
-- **Say you don't mind either way.**  
-  **AJJA:** Good. It isn't your decision to make.  
-  Ajji smiles and returns to what she was doing. They continue the discussion themselves, quietly and without needing me to settle it.
+**AJJI:** Yesterday nobody carried the tray through while you were sitting on it.
+
+He glances at the seat, then at the doorway. I move it towards the veranda wall, leaving enough room for Ajja to pull it closer when he wants to sit. Ajji walks through the passage with the empty tray she has been carrying. She does not have to turn sideways.
+
+**AJJI:** That works for tonight.
+
+**AJJA:** Tonight, then.
+
+He tests the seat, moving it a little nearer to the wall. Ajji checks the passage once more and returns to the kitchen. Neither of them treats the small adjustment as a permanent decision. The seat can move again tomorrow if the space asks for something different.
 
 The seat is left beside the veranda wall. Ajja turns the radio down when I sit nearby, but does not switch it off.
 
