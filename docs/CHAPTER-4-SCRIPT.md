@@ -85,19 +85,49 @@ He says Lakshmi has asked whether the room will be ready. Ajji says it is ready 
 
 Ajja asks whether Candy would like them to plan one outing together. Candy can say yes, suggest keeping the days open, or ask what the grandparents would prefer.
 
-I tell her the questions are already clear. Sending them does not commit her to the job; it only gives her the information she needs to decide.
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+- **Ask what Ajja would like to do with Amma.**  
+  **AJJA:** A walk, if the weather is decent. We can talk while walking. We don't need a destination.  
+  He says they can choose the route on the day. He does not want to promise a long walk if Lakshmi would rather take a short one.
 
-**MEERA:** That's true. I can be interested without pretending I have already agreed.
+- **Ask Ajji what she wants to show Nandini.**  
+  **AJJI:** Nothing in particular. I would like to sit with her. She talks faster when she is comfortable.  
+  Ajji says she may show Nandini the new kitchen arrangement if she asks, but she does not intend to give her a tour of every cupboard.
 
-Meera sends the enquiry and puts the phone down. She has not accepted or declined. The next step belongs to the client as well as to her.
+- **Offer to help arrange the visit.**  
+  **AJJI:** You can help when there is something to do. Don't invent work for yourself.  
+  Ajja says Candy can check whether the room needs anything after the dates are confirmed. There is no need to start moving furniture before anyone arrives.
 
-She looks at the prints from her monsoon essay. She does not pack them away or declare that she will finish them first. She simply moves the assignment message to one side so she can see both.
+- **Suggest making a list of things everyone can do together.**  
+  Ajja looks at the calendar. **AJJA:** We can make one thing, perhaps. Not a programme.  
+  Ajji says she would rather ask what people want when they get here than make a list that turns into a duty.
 
-**MEERA:** I want to be able to take paid work and still recognise my own work when I come back to it.
+The conversation moves to the practical details. Lakshmi has not confirmed the exact date. Nandini may travel separately. Ajji wants to know whether she should prepare the guest room with the lighter blanket or the thicker one. Ajja says the weather can decide that closer to the time.
 
-The scene ends with the enquiry open and Meera waiting for a clearer scope. C4-12 carries the decision forward after the client responds.
+Candy notices that he has started imagining the visit as a set of days that need to be filled. He asks whether the grandparents are looking forward to it.
 
-**Continuity and consequence:** Meera has not accepted the original full-week brief. The client has not yet agreed to reduce it. If C2-59 was seen, this is a separate new enquiry and the earlier small assignment is a lesson in scope clarity, not the same client. The selected response records Candy's conversational emphasis, not the contract outcome. Meera owns the decision and the negotiation.
+**AJJA:** Of course. Your mother has her own life. It is nice when she has time to come here.
+
+**AJJI:** And Nandini will bring her work. We can have her here without making her put it away every time we enter the room.
+
+Ajja says the family can have meals together when the timing works. If someone has a call or needs to finish something, the meal can start without them and a portion can be kept aside. He says this as if it is obvious, because to him it is.
+
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+
+- **Say you want everyone to spend more time together.**  
+  **AJJA:** We can try. Just remember that time together is better when people are allowed to choose it.
+- **Say you want to show them the places you have started recognising.**  
+  **AJJI:** That would be nice. They may know some of them already. You can show them what you noticed.
+- **Say you don't know yet.**  
+  **AJJA:** That's a perfectly good answer. The visit hasn't happened.
+
+Ajji closes the notebook. She has not added an itinerary. The dates remain pencilled in, waiting for Lakshmi to confirm them. Nandini's arrival may be separate. The grandparents have made room without turning the visit into a mission for Candy.
+
+**AJJI:** When they come, we'll see what the days need.
+
+The scene establishes the family visit as a shared possibility shaped by the people involved, not a mission assigned to Candy. It does not require him to organise outings, keep everyone entertained or make every meal a group event.
+
+**Continuity and consequence:** The dates remain provisional until Lakshmi confirms them. Nandini may arrive later. The scene does not set a fixed itinerary or complete any optional family-call stage. Family members retain their own schedules during the visit.
 
 
 ## C4-05 — A limit written down
@@ -115,22 +145,17 @@ Devika is reviewing a work calendar. A professional contact has asked whether sh
 
 She is weighing whether to decline, suggest another qualified person, or ask for a different deadline. She is not asking Candy to assess the legal work.
 
-I look at Amma and Nandini. Neither seems upset by the different timing now that they have said it aloud.
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+- Suggest she give a clear answer before the other person plans around her.  
+  **DEVIKA:** Yes. A late no is often worse than an early one.
+- Ask whether recommending someone else would help.  
+  **DEVIKA:** If I know someone suitable and have permission to pass on their details, perhaps.
+- Say she should not have to justify her calendar.  
+  **DEVIKA:** I agree. I still need to communicate the decision.
 
-**CANDY:** You both sound like you already know what works.
+Devika sends a concise reply. The scene does not disclose the client's matter or turn it into a neighbourhood problem.
 
-**AMMA:** I would rather leave when I'm ready.
-
-**NANDINI:** And I would rather finish what I need to do before I leave. We can still talk on the way.
-
-They agree to separate the departures.They agree to separate the departures. Amma says they will speak later that evening, and Nandini says she will send a message when she has started her journey. Nobody treats the difference as a sign that the visit has gone badly.
-
-Ajji saves a portion without making anyone's absence a symbol. Ajja checks whether the bags are ready. Amma says they are nearly ready. Nandini says she has already checked her things. They are not rushing, but the departure has become practical rather than ceremonial.
-
-The evening closes with people choosing their own clocks while remaining close to one another. If Raghav or Arjun are present under established canon, their presence is ordinary and specific: a brief update, a practical question, a shared meal. They do not suddenly take over the emotional centre or become required for the scene to make sense.
-
-**Continuity and outcome:** The family may travel together if the timing naturally fits, but separate departures are the default outcome of this scene. No one is made to wait as proof of loyalty. Nandini's project remains hers and is not declared complete by the family conversation. The extra cup is a small household detail, not a new system or a permanent ritual.
-
+---
 
 ## C4-18 — What stays after a visit
 
