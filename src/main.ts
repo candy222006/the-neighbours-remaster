@@ -2538,7 +2538,7 @@ function renderDailyLife(): void {
 
   const activities = $('#daily-activities');
   activities.innerHTML = '';
-  const localPeople = peopleAt(day, period, state.world.locationId, state.flags, state.world.dayIndex, state.socialMemories);
+  const localPeople = peopleAt(day, period, state.world.locationId, state.flags, state.world.dayIndex);
   const arcCandidate = getCharacterArcEvent(day, period, state.world.locationId, state.flags, state.relationships, state.world.week);
   const characterArc = arcCandidate && localPeople.some(person => person.id === arcCandidate.character && person.status === 'around')
     ? arcCandidate
