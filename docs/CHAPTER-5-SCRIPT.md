@@ -637,16 +637,13 @@ If Candy attended, he can describe a conversation, the way people used the squar
 
 Ajji joins them with tea. She asks whether anyone brought home the extra plants. If Deepa's planting outcome was established, they can mention the plants that were actually offered. If not, Ajja says he has only heard that people kept the arrangement modest. Neither claims to know a detail Candy did not witness.
 
-Candy can ask whether the residents will hold another afternoon, whether the square needs more changes, or whether the event is finished.
+I ask whether the residents will hold another afternoon.
 
-- Ask whether there will be another afternoon.  
-  **AJJA:** Perhaps. But nobody needs to decide that because one afternoon went well.  
-  **AJJI:** If people want to do it again, they will speak about it. If not, the square will still be here.
-- Ask whether the square needs more changes.  
-  **AJJI:** We will notice if it does. There is no use moving things around just to prove we are improving them.  
-  **AJJA:** A place can be useful without looking newly arranged.
-- Ask whether the event is finished.  
-  **AJJA:** The afternoon is finished. The place is not. People will use it today for whatever they came to do.
+**AJJA:** Perhaps. But nobody needs to decide that because one afternoon went well.
+
+**AJJI:** If people want to do it again, they will speak about it. If not, the square will still be here.
+
+Ajji says they can notice whether the square needs any changes through ordinary use. There is no point moving things around just to prove that something is improving. A place can be useful without looking newly arranged.
 
 Ajja says he liked that nobody had to stay until the end to prove they cared. Ajji says she liked that the house was quiet again by evening. They are not dismissing the gathering; they are glad it did not demand to become a permanent feature of the calendar.
 
@@ -698,7 +695,13 @@ Ananya removes the suggestion for a permanent rota. Nobody volunteered to manage
 
 The residents record the decision in a short note. It distinguishes what they are keeping, what they are trying temporarily if applicable, and what remains undecided. No one is appointed to manage the whole square. The note is not a constitution, a public promise or a permanent schedule.
 
-Candy can ask whether the decision feels final. Ananya says it is clear enough for now, not permanent. Meera says they can learn from ordinary use instead of staging another event to test every idea. Devika says they can revisit a specific concern if one actually appears.
+**CANDY:** Is that final, then?
+
+**ANANYA:** Clear enough for now. Not permanent.
+
+**MEERA:** We can learn from ordinary use instead of staging another event to test every idea.
+
+**DEVIKA:** And revisit a specific concern if one actually appears. We don't need to keep the whole question open just because something might change.
 
 The conversation ends without a group photograph or a declaration that the neighbourhood has solved shared space. Ananya folds the list and takes it home. Meera puts her camera away. Devika leaves the short note with the residents rather than carrying it as her new responsibility.
 
@@ -761,7 +764,9 @@ Ajja asks whether Candy thought the open afternoon was worthwhile. He does not a
 - **Say it was a pleasant afternoon, nothing more.**  
   **AJJA:** That is enough. Not every pleasant thing has to become a project.
 
-Ajji says she may share another cutting next season, but only if she has enough to spare. Candy can ask whether she has chosen one. She says not yet.
+Ajji says she may share another cutting next season, but only if she has enough to spare. I ask whether she has chosen which cutting she might share next season.
+
+**AJJI:** Not yet. I'll see what grows. I only want to offer one if I have enough to spare.
 
 If Candy attended C5-21 or received its outcome through a conversation that was actually established, he can mention the residents' decision to keep the arrangement as it is or try one small reversible change. If he missed it, he does not know the details. Ajja says he has heard the residents are letting the space settle, but does not claim to know which suggestion was chosen.
 
