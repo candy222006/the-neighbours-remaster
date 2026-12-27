@@ -402,7 +402,7 @@ She places both proofs in a folder for the next group discussion. A note in the 
 
 The scene ends with a direction for the next revision, not a finished college project. Isha has kept responsibility for the visual hierarchy and has not asked Candy to approve it.
 
-**Continuity and consequence:** C2-60 is the mainline introduction to this college project; C3-06 advances it into an actual print-size test. If C2-60 was missed, Isha gives the short project recap. C2-22 remains optional neighbourhood-notice work and is not a prerequisite. The chosen design priority may be recalled in C3-19, but Candy does not become the designer or the group's decision-maker.
+**Continuity and consequence:** C2-60 is the mainline introduction to this college project; C3-06 advances it into an actual print-size test. If C2-60 was missed, Isha gives the short project recap. C2-22 remains optional neighbourhood-notice work and is not a prerequisite. The print-size test and reader feedback may be recalled in C3-19, but Candy does not become the designer or the group's decision-maker.
 
 
 ## C3-07 — Sound check, not a performance
@@ -773,7 +773,7 @@ The café grows quieter around them. Tara puts her phone away and asks Rohan whe
 
 The rehearsal problem is not magically solved. Tara has made the next step smaller and more useful: a real time people can attend and one specific cue to test. The full section will get its run in C3-20, when they have the space and equipment at home.
 
-**Continuity and outcome:** If Candy missed the optional C3-07 sound check, Tara gives only the short context needed to understand the recording. No member is blamed for a scheduling conflict. The revised cue is a test for the next rehearsal, not a completed performance or a new group obligation. Tara and Rohan retain ownership of their shared preparation.
+**Continuity and outcome:** If Candy missed C3-07, Tara gives only the short context needed to understand the recording. No member is blamed for a scheduling conflict. The revised cue is a test for the next rehearsal, not a completed performance or a new group obligation. Tara and Rohan retain ownership of their shared preparation.
 
 ## C3-14 — The answer arrives
 
