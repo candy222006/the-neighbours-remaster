@@ -65,8 +65,8 @@ test('all time advances while a neighbour visit is active keep its snapshot on t
   const syncEnd = main.indexOf('\nfunction performNeighbourHomeAction', syncStart);
   const sync = main.slice(syncStart, syncEnd);
   assert.match(sync, /state\.world = advanceWorldTime\(state\.world\)/);
-  assert.match(sync, /activeNeighbourVisit\.dayIndex !== state\.world\.dayIndex/);
-  assert.match(sync, /activeNeighbourVisit = \{ \.\.\.activeNeighbourVisit, dayIndex: state\.world\.dayIndex, completedActions: \[\] \}/);
+  assert.match(sync, /activeNeighbourVisit = synchronizeNeighbourHomeVisitDay\(activeNeighbourVisit, state\.world\.dayIndex\)/);
+  assert.match(main, /function synchronizeNeighbourHomeVisitDay/);
 
   const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
   const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
