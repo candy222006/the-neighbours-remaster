@@ -114,3 +114,17 @@ The Monday M01–M05 screenplay has also been revised. The arrival now carries t
 P02's `stay_motivation` is acknowledged once at the gate in M02 through one short, speaker-appropriate response from Ajja or Ajji. The Sunday U04 reflection and U05 closing image do not assume or repeat the selected motivation; they remain valid for all three paths. Chapters Two–Seven contain no `stay_motivation` dependency. The choice is therefore a framing memory, not a hidden prerequisite, personality label or route branch. Do not add further callbacks unless a later scene gains a genuinely new consequence from one of the motivations.
 
 The revised P04 ends before the residential-lane turn, which is then shown once in M01. The first-week four-choice contract is unchanged. The screenplay is still not runtime content.
+
+
+## Drafting result — 28 December 2026
+
+The prologue now has actual first-draft screenplay text in the Chapter One master script:
+
+- **P01 — The plan is real:** establishes that Ajja and Ajji invited Candy to stay for a few weeks, that he accepted willingly, and that they want him present rather than needing him to provide care or solve a problem. One motivation choice asks what he is looking forward to most: unhurried time with his grandparents, getting to know the neighbourhood as it is now, or experiencing a different everyday rhythm. No crisis, escape, poverty, illness, career/education break or romantic premise is introduced.
+- **P02 — Family shorthand:** Amma and Nandini support the plan through an ordinary family exchange. No additional player menu or permission scene is used.
+- **P03 — Leaving:** the departure is calm and chosen, with no extra choice or forced goodbye.
+- **P04 — The road:** is the handoff into existing M01, not a separate menu or repeated arrival scene.
+
+The motivation choice is now central story choice #1 in the four-choice Chapter One target. Friday/Saturday participation remains an explicit opt-in activity/social decision, not a fifth major dialogue choice. M02 at the gate and U04 at the first-week close have short motivation callbacks; neither changes the route or relationship scores.
+
+**Runtime boundary:** src/story/chapter-1.ts remains unchanged and still begins at arrival. The screenplay's stay_motivation marker is not a runtime flag. No runtime scene keys, flags, save data, progression or tests were changed. The prologue is not yet playable. Dialogue polish and Kannada proofreading remain deferred until the campaign stories are stitched.
