@@ -102,6 +102,7 @@ function evaluateCell(sheet:Spreadsheet,cell:string,stack:Set<string>):EvalResul
       if(/^[A-Z]{1,2}[0-9]{1,2}$/.test(token)) { if(!CELL_RE.test(token)) throw new Error('#REF!'); return numeric(evaluateCell(sheet,token,next)); }
       if(/^[A-Z]+$/.test(token)){
         const fn=token.toUpperCase();
+        if(!['SUM','AVERAGE','MIN','MAX','COUNT'].includes(fn)) throw new Error('#NAME?');
         if(take()!=='(') throw new Error('#NAME?');
         const values:number[]=[];
         if(peek()!==')'){
