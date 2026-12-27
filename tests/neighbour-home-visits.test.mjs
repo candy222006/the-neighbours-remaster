@@ -179,12 +179,15 @@ test('a saved home visit restores its room and daily action history safely', () 
 });
 
 test('a saved visit cannot restore an invitation-only room without its invitation', () => {
-  const started = visits.beginNeighbourHomeVisit('ananya-home', 4, { invited: true, familyAccess: false });
-  const privateRoom = visits.moveWithinNeighbourHome(started.state, 'ananya-study', { invited: true, familyAccess: false });
-  assert.equal(privateRoom.ok, true);
-  const snapshot = visits.getNeighbourHomeVisitSnapshot(privateRoom.state);
+  const access = { invited: true, familyAccess: false };
+  const started = visits.beginNeighbourHomeVisit('ananya-home', 4, access);
+  const livingRoom = visits.moveWithinNeighbourHome(started.state, 'living-room', access);
+  const diningArea = visits.moveWithinNeighbourHome(livingRoom.state, 'dining-area', access);
+  const invitedRoom = visits.moveWithinNeighbourHome(diningArea.state, 'kitchen', access);
+  assert.equal(invitedRoom.ok, true);
+  const snapshot = visits.getNeighbourHomeVisitSnapshot(invitedRoom.state);
   assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: false, familyAccess: false }), null);
-  assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, { invited: true, familyAccess: false }).roomId, 'ananya-study');
+  assert.equal(visits.restoreNeighbourHomeVisitSnapshot(snapshot, 4, access).roomId, 'kitchen');
 });
 
 test('visit lifecycle rejects unknown homes and supports the two newly authored households', () => {
