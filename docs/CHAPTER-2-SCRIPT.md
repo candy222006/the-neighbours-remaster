@@ -2359,6 +2359,60 @@ Kiran returns to his site plan. The workday has not ended just because he is hom
 
 ---
 
+## C2-45 — The time they can actually give
+
+**Provisional window:** Sunday 21 June, morning.  
+**Location:** Nayak home.  
+**Cast:** Kavitha and Sandeep; Rohan is not assumed to be present.  
+**Mainline role:** Make their availability visible before the noticeboard note appears. Their absence from a discussion is not indifference or consent.
+
+Kavitha is at the table with a lesson plan open beside her tea. Sandeep is checking a few work messages before the day gets busy. He has put his phone face down between replies, but it lights up again.
+
+They have heard that residents are discussing the temporary square arrangement. They have not attended the conversation. Kavitha says she has not had a free evening that lined up with the time people chose. Sandeep says his work schedule changes often enough that he cannot promise to be available at the same hour every week.
+
+**SANDEEP:** I can be free one evening and completely tied up the next. It isn't a statement about whether I care.
+
+Kavitha says she can read a notice or answer a question when she is home, but she does not want to be treated as the person who speaks for every household that misses a meeting.
+
+**KAVITHA:** If I say I can't come, I don't want someone writing down that I agree with whatever was decided. I also don't want the whole discussion stopped until I can attend.
+
+She explains that the family uses the square at different times. Sometimes she walks through after returning from school. Sometimes Sandeep passes by after work. They do not always use the bench or stay long enough to talk to anyone. Their needs are ordinary, and they may change with the weather or what they are carrying.
+
+Sandeep says he would like to know what is actually being tried. He does not need a full account of every conversation. He wants to know where the temporary bench is, which route should remain clear and whether the arrangement is still being tested.
+
+**SANDEEP:** If I know what is happening, I can use the place. If something doesn't work for me, I can say so when I see someone. I don't need a meeting for every small thing.
+
+Kavitha agrees, but says the information should not make it sound as though every resident has already approved the layout. A notice can explain the trial without claiming that the trial is a permanent decision.
+
+**CHOICE — What do you suggest they do?**
+
+- **Suggest leaving a short written note for the residents.**  
+  Kavitha says she can write what they need to know without asking for a separate meeting. Sandeep suggests making clear that they are not objecting to the trial, but their absence should not be counted as agreement.
+- **Suggest asking for another meeting at a different time.**  
+  Sandeep says a different time may help some people and exclude others. He would attend if he could, but he does not want the residents to keep moving the discussion around his work schedule.
+- **Suggest waiting until the trial is over.**  
+  Kavitha says she would rather understand the arrangement while it is happening. If she notices a problem, she wants to know whether the bench is temporary and whether the route is meant to stay clear.
+- **Say they can simply use the square and raise a concern if one appears.**  
+  Sandeep agrees that ordinary use is part of the trial. Kavitha says the written information still matters for someone who arrives late and has not heard the earlier discussion.
+
+They decide to write a short note. It will say that they could not attend the discussion, that they understand the layout is temporary, and that their absence should not be treated as approval or opposition. They will not ask for a special meeting, volunteer to collect comments or take responsibility for the noticeboard.
+
+Kavitha drafts the first version. Sandeep reads it and asks her to remove a sentence that sounds as if they are requesting an exception for themselves. They are not asking to be excused from a rota; no rota exists. They simply want the residents to avoid inventing a commitment on their behalf.
+
+**KAVITHA:** We can say what we know and what we haven't agreed to. That should be enough.
+
+Sandeep suggests adding that they will raise a specific concern through the ordinary neighbourly route if one appears. They do not name a coordinator or create a new contact channel.
+
+The note is dated and signed by both. They will pin it beside the trial notice when they pass the square. They are not asking Candy to carry it or explain it.
+
+**SANDEEP:** If someone asks, we can tell them ourselves. We don't need you to be the messenger.
+
+Kavitha returns to her lesson plan. Sandeep answers one final work message and puts the phone away. The conversation ends because they have other things to do, not because they have settled the residents' decision.
+
+**Continuity and consequence:** This scene establishes the source of the note later seen in C2-25. It does not create a group chat, meeting, coordinator or volunteer duty. Their absence is neither approval nor opposition. Candy is not asked to deliver the note.
+
+---
+
 ### Optional alternate morning route — not an additional mandatory stop
 
 ## C2-41 — The road Kabir wants to keep
