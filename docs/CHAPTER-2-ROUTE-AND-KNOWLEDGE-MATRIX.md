@@ -41,6 +41,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Tue 16 Jun, evening | C2-56 | Ravi Stores; Ravi | Ravi recognises Candy through the grandparents' long-standing connection. |
 | Wed 17 Jun, morning | C2-17 | Green path; Meera | First-meeting recovery or established photography conversation; consent and context. |
 | Wed 17 Jun, afternoon | C2-52 | Corner Café; Nikhil | First unhurried café visit; the café has its own rhythm. |
+| Wed 17 Jun, evening | C2-61 | Meera's home; Meera | Independent monsoon photo-essay seed, separate from the shared-square record and freelance work. |
 | Thu 18 Jun, morning | C2-51 | Morning market; Ananya | Ananya tests samples against a room's actual use. |
 | Thu 18 Jun, afternoon | C2-49 | Isha's design work | Introduce the page/proof before the later notice test. |
 | Thu 18 Jun, evening | C2-43 | Devika's home; Devika | Plain-language agreement limits; no rota or assumed consent. |
@@ -202,3 +203,8 @@ C2-59 is a Wednesday-morning green-path scene about Meera deciding how to respon
 ## 14. Isha's independent coursework — C2-60
 
 C2-60 follows C2-22 but is not another notice-design scene. Isha returns to her own visual-communication coursework and tests how a page reads from a distance. If C2-22 was seen, she may carry forward the lesson about first impressions; the assignments remain separate. Isha owns the design and final submission. Kabir is not present in this Saturday-morning scene because his schedule does not place him at home in that window.
+
+
+## C2-61 — Meera's independent monsoon photo essay
+
+C2-61 occurs Wednesday 17 June evening at Meera's home, within her established Monday/Wednesday/Friday home availability. It follows C2-17's Wednesday-morning introduction but is not a prerequisite for C3-02: if Candy misses C2-61, C3-02 introduces the developing project without claiming he saw the June contact sheets. If seen, C3-02 may recall the working note and Candy's observation. C2-61 is distinct from the shared-square photo record and C2-59 freelance negotiation. During runtime integration, reconcile this mainline screenplay anchor with the older optional C2-05 Meera event in the same evening-home availability; do not schedule duplicate Meera scenes in one period.
