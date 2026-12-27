@@ -162,7 +162,7 @@ export function getNextNeighbourHomeVisitNumber(flags: string[], homeId: Neighbo
   for (const flag of flags) {
     if (!flag.startsWith(prefix)) continue;
     const suffix = flag.slice(prefix.length);
-    if (!/^\\d+$/.test(suffix)) continue;
+    if (!/^\d+$/.test(suffix)) continue;
     const value = Number(suffix);
     if (Number.isSafeInteger(value) && value > highest) highest = value;
   }
