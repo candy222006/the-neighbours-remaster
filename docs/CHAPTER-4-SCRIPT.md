@@ -177,9 +177,11 @@ Tara says she has agreed to help with a college music-group activity, but the re
 The scene ends with Tara sending a message asking whether the rehearsal can start a little earlier. The answer is not shown; she will make a decision when she has it.
 
 ## C4-04 — The job that wants the whole week
+
 **Window:** Week Two, Monday evening; main story anchor.  
 **Location:** Meera's home.  
-**Cast:** Meera; Candy. This scene establishes the assignment question without requiring an optional Chapter Three conversation.
+**Cast:** Meera; Candy. This scene establishes the assignment question without requiring an optional Chapter Three conversation.  
+**Thread:** A paid opportunity that looks attractive until Meera counts what it asks her to give up.
 
 Meera has received a new photography enquiry. The fee is better than her recent work, but the brief includes several days of availability and a tight turnaround. She has laid the message beside the prints from her monsoon essay.
 
@@ -189,17 +191,67 @@ Meera has received a new photography enquiry. The fee is better than her recent 
 
 **MEERA:** It wants the week. Maybe more. I have other work, and I was hoping to keep some time for the essay.
 
+She turns the phone so Candy can see the practical parts of the brief. The client wants her available across several shoot windows, including a day when the weather may change the plan. They want a first selection quickly, then a larger edited set soon after. The images may be used in more than one place, and the brief does not yet make clear how many rounds of changes are included.
+
+Nothing in the request is unreasonable on its own. The problem is the combination.
+
+**MEERA:** If I say yes to all of it, I need to be available even when nothing is happening. If I say no to the schedule, they may decide they need someone else.
+
+She checks the calendar. One of the requested days overlaps with a morning she had kept for her own work. Another would leave little time between travel and editing. She has not written down how much the extra revisions could take.
+
+**CANDY:** Is the fee worth the time?
+
+**MEERA:** It is worth considering. I don't know if it is worth the whole week.
+
+She explains that the job would be useful professionally. It is paid work with a clear client and a visible result. She does not want to pretend that personal projects are the only work that matters. At the same time, she has been trying to build a body of work that is not shaped entirely by what someone else asks her to photograph.
+
+**MEERA:** I don't want to reach the end of the month and realise I did a lot of work but none of the work I wanted to do.
+
 She is considering whether to ask for a narrower brief, decline, or accept and move her personal project aside for a while.
 
 **CHOICE**
-- Ask whether the client would accept fewer days.  
-  **MEERA:** I can ask. If they need the whole week, at least I will know.
-- Ask whether she wants to take the work.  
-  **MEERA:** I want the fee. I don't know if I want the schedule.
-- Tell her the essay should come first.  
-  **MEERA:** It matters to me. That doesn't mean every paid job is a betrayal of it.
+- **Ask whether the client would accept fewer days.**  
+  **CANDY:** You could ask which parts actually need you there and which parts are just convenient for them.  
+  **MEERA:** I can ask. If they need the whole week, at least I will know.  
+  She writes down the days that are essential and the days that might be combined.
 
-Meera drafts a question about the scope. She has not accepted or declined.
+- **Ask whether the revision rounds are included in the fee.**  
+  **CANDY:** The shoot might be manageable. The editing could take the time you haven't counted.  
+  **MEERA:** That's true. I need to ask how many changes they expect and when the final files are due.  
+  She adds a question about revisions and delivery format to her draft reply.
+
+- **Ask whether she wants to take the work.**  
+  **MEERA:** I want the fee. I don't know if I want the schedule. Those are two different answers.
+- **Tell her the essay should come first.**  
+  **MEERA:** It matters to me. That doesn't mean every paid job is a betrayal of it. I don't want to make the decision sound more dramatic than it is.
+
+Meera says she is not ready to accept or decline. She wants to know whether the client is open to changing the scope. If they are, she can compare the narrower version with the time she has available. If they are not, she can decide whether the original offer is worth taking.
+
+She drafts a short message. It thanks the client, confirms that she is interested and asks three practical questions: which shoot windows are essential, how many revision rounds are included, and whether the delivery date can move if weather changes the schedule.
+
+**MEERA:** I don't need to sound difficult. I need to know what I'm agreeing to.
+
+She pauses before sending it.
+
+**CHOICE — What do you say before she replies?**
+
+- **Encourage her to send the questions now.**  
+  She sends the message. The decision can wait until the client answers.
+- **Ask whether she wants to sleep on it.**  
+  **MEERA:** I can. But I already know the questions. Waiting won't make them disappear.
+- **Say the offer will still be there tomorrow.**  
+  **MEERA:** Maybe. Maybe not. I can be interested without pretending I have to answer immediately.
+
+Meera sends the enquiry and puts the phone down. She has not accepted or declined. The next step belongs to the client as well as to her.
+
+She looks at the prints from her monsoon essay. She does not pack them away or declare that she will finish them first. She simply moves the assignment message to one side so she can see both.
+
+**MEERA:** I want to be able to take paid work and still recognise my own work when I come back to it.
+
+The scene ends with the enquiry open and Meera waiting for a clearer scope. C4-12 carries the decision forward after the client responds.
+
+**Continuity and consequence:** Meera has not accepted the original full-week brief. The client has not yet agreed to reduce it. The selected response records Candy's conversational emphasis, not the contract outcome. Meera owns the decision and the negotiation.
+
 
 ## C4-05 — A limit written down
 **Window:** Week Two, Thursday evening; optional.  
