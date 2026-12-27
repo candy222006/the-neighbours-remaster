@@ -503,10 +503,10 @@ test('rejected resident-dependent actions leave visit state and runtime time-cos
 
 
 test('neighbour-home action time costs are classified centrally and exhaustively', async () => {
-  const actions = ['talk', 'knock', 'look', 'browse', 'sit', 'help', 'play'];
+  const actions = ['look', 'talk', 'knock', 'sit', 'browse', 'help', 'play', 'leave'];
   const expected = new Map([
-    ['talk', true], ['knock', false], ['look', false], ['browse', false],
-    ['sit', true], ['help', true], ['play', true]
+    ['look', false], ['talk', true], ['knock', false], ['sit', true],
+    ['browse', false], ['help', true], ['play', true], ['leave', false]
   ]);
   for (const action of actions) assert.equal(visits.neighbourHomeActionConsumesTime(action), expected.get(action), action + ' time-cost rule');
 
