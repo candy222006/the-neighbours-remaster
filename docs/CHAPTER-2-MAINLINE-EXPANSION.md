@@ -716,7 +716,7 @@ The photograph remains on the phone. The concern has a next step, but nobody has
 **Provisional window:** Thursday 25 June, afternoon.  
 **Location:** Shetty home, where Isha is scheduled to be available.  
 **Cast:** Isha, if already introduced; otherwise the player can read the printed notice without an invented conversation.  
-**Mainline role:** Test whether someone who missed every earlier discussion can understand the current state without being given a false contact route or a history lesson.
+**Mainline role:** Test whether someone who missed every earlier discussion can understand the current state without being given a false contact route or a history lesson. Integrate Devika's wording boundary as a written note, not an unscheduled appearance.
 
 Isha has a draft notice on the table. It has a large heading, a simple diagram and three short lines:
 
@@ -738,7 +738,7 @@ Isha reads Devika's note aloud: the person who wrote a sentence may mean one thi
 
 **ISHA:** I can make the page clearer. I can't make the residents responsible for something they never agreed to.
 
-She turns it towards me.
+She turns the notice towards me.
 
 **ISHA:** Read it as if you have never heard anyone talk about the square.
 
@@ -752,41 +752,59 @@ She points to the diagram. It shows the bench and the route, but the arrow is sm
 
 The note from Devika makes another problem visible. A sentence can look friendly and still assign work. The notice must not imply that every resident has accepted a maintenance rota, or that reporting a concern means following it until it is fixed.
 
-**ISHA:** I don't want to solve that by inventing a coordinator. A clear page can still say what hasn't been decided.
+Isha asks what I notice first when I stand a few steps back. The heading is easy to read. The diagram is not. The small print is crowded at the bottom, where the review date and contact line are supposed to go.
+
+**ISHA:** I keep looking at it from here, where I know what it says. I need to see it from where somebody actually reads it.
+
+She takes the page to the doorway and holds it at about eye level. From there, the diagram loses detail. The route line is too thin, and the words beneath the heading look like one block.
+
+She explains that visual communication is not only making a page attractive. It is deciding what a person sees first, what they can understand quickly and what they might mistake for something else. A large heading can make a notice look official even when it is only describing a temporary trial. A decorative border can make a page feel finished before the information is ready.
+
+**ISHA:** If I make it look too final, people may think the decision is final. The design can accidentally say something the words don't.
 
 She asks which missing detail would make the notice hardest to use. She also asks whether the wording should say that residents will maintain the square, or whether it should stay with the smaller request about keeping the route clear.
 
-
-
-**CHOICE**
+**CHOICE — What should the notice explain first?**
 
 - **Make the physical change easier to understand.**  
   **CANDY:** Someone should be able to tell where the bench is during the trial and which part of the path needs to stay clear.  
-  **ISHA:** Then the diagram needs a clearer route line. The words can stay short.
+  **ISHA:** Then the diagram needs a clearer route line. The words can stay short.  
+  She thickens the route line and removes one unnecessary arrow. The bench is drawn in its temporary position, with a small note that it may be adjusted during the trial.
 
 - **Make the temporary status and review point more visible.**  
   **CANDY:** If it is a trial, people should know when the residents will look at it again.  
-  **ISHA:** I can leave a clear space for the date until the residents confirm it. I won't make one up to fill the page.
+  **ISHA:** I can leave a clear space for the date until the residents confirm it. I won't make one up to fill the page.  
+  She moves the word *temporary* closer to the heading and gives the review date its own line. The space remains blank until the residents agree on the date.
 
 - **Make it clear that the contact method is not settled yet.**  
   **CANDY:** It is better to say that than point people towards someone who never agreed to collect messages.  
-  **ISHA:** Exactly. The design should show a real next step, not decorate an assumption.
+  **ISHA:** Exactly. The design should show a real next step, not decorate an assumption.  
+  She removes the empty contact box and replaces it with a short line saying that the residents are still deciding how to receive comments. She does not invent a phone number, group chat or coordinator.
 
 - **Keep the page simple and let people ask questions in person.**  
   **CANDY:** A notice can't explain every part of the discussion.  
-  **ISHA:** True. But it still has to explain enough that asking a question feels possible.
+  **ISHA:** True. But it still has to explain enough that asking a question feels possible.  
+  She keeps the three short points and adds one plain sentence that says the arrangement is temporary. She does not add a long explanation of how the residents reached the decision.
 
-Isha revises the layout. She makes the route diagram larger, keeps the word *temporary* beside the heading, and leaves the review date and contact line visibly marked as awaiting confirmation. She removes a decorative border that was taking attention away from the information.
+Isha revises the layout. She makes the route diagram larger, keeps the word *temporary* beside the heading, and leaves the review date visibly marked as awaiting confirmation. She removes a decorative border that was taking attention away from the information.
 
 She also replaces the broad maintenance sentence with the narrower request to keep the walking route clear. Devika's note stays beside the draft: a report is not a repair promise, and a temporary arrangement is not a permanent duty. The contact line remains blank until the residents decide whether there is a real channel to name.
 
-**ISHA:** The page should help someone understand where things stand. It doesn't have to pretend every question has an answer.
+I ask whether she is happy with it now.
+
+**ISHA:** I'm happier with the reading order. The content still has questions. That's not a design failure.
+
+She explains that she could make the page look polished in another hour, but polishing the wrong information would only make it harder to change later. She is learning to separate a layout that is ready to be reviewed from a layout that is ready to publish.
+
+If Isha is already known, she says she has been trying to make the notice readable from the entrance without turning it into a warning. If Candy has not met her, the draft can still be read as a self-contained notice. The scene must not claim that Isha personally explained it or set a meeting flag unless the actual introduction occurs.
 
 She saves the draft for the residents to review. She does not send it as a final notice or claim the contact method has been settled. Devika can check the wording later; the residents still own the decision about how they want to receive comments.
 
-If Isha is absent, Candy can inspect the same printed draft and notice what it explains and what remains unclear. The fallback does not set an Isha meeting flag or claim that she accepted a design suggestion.
+**ISHA:** The page should help someone understand where things stand. It doesn't have to pretend every question has an answer.
 
 The person arriving late has not been asked to catch up on every conversation. They can understand that a temporary layout is being tested, what the visible change is, and which details are still awaiting a decision.
+
+**Continuity and consequence:** The selected design priority may be recalled in later visual-material scenes, but it does not create a new notice system or assign Isha responsibility for public communication. Devika's wording remains a written contribution, not a meeting. Do not invent a contact channel, review date, rota or repair obligation.
 
 
 ## C2-23 — The rain changes the route
