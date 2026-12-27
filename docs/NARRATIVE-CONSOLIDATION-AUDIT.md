@@ -532,3 +532,8 @@ C2-59 establishes a small earlier freelance-scope negotiation in June. C4-04 now
 ## Chapter Two — Isha's independent coursework
 
 Added C2-60 on Saturday 27 June morning. Isha returns to her own visual-communication coursework after the neighbourhood notice work, testing the page's visual hierarchy without turning Candy into her editor. The scene is schedule-valid for Isha; Kabir is not present.
+
+
+## Cross-chapter Isha coursework progression — C2-60 to C3-06 to C3-19
+
+C2-60 introduces Isha's own college design page and its first distance/readability test. C3-06 now explicitly continues the same project with a printed proof that looked fine on a phone but fails at actual reading distance. C3-19 resolves the project with a usable proof and group feedback. C2-22 remains optional neighbourhood-notice design and is not a prerequisite. Isha retains ownership; Candy is a sounding board, not the designer.
