@@ -45,6 +45,17 @@ The emotional movement is **habit → friction → honest review → shared cont
 
 ---
 
+## Chapter-level choice map — 28 December 2026
+
+Keep two central dialogue-choice moments:
+
+- **C5-11 — The afternoon is not a stage:** Candy chooses how, or whether, to take part in the open afternoon. This is a personal participation choice, not a test of friendship or a duty.
+- **C5-14 — A disagreement that stays small:** Candy may offer one response to the disagreement about welcoming visitors versus creating an assumed duty. The residents retain ownership of the decision; Candy does not appoint anyone or create a rota.
+
+Other draft CHOICE blocks become continuous dialogue or natural scene flow. The event's attendance variation is handled by actual presence and the player's ordinary freedom to leave, not by repeated menus. Do not turn every setup, observation or goodbye into a prompt.
+
+---
+
 # ACT I — A TRIAL BECOMES A HABIT
 
 ## C5-01 — The thing people stopped noticing
@@ -74,7 +85,7 @@ If Candy chose to **observe**, the residents still made their own decision. The 
 
 The lead asks Candy what he has noticed. The question is not a test and there is no expectation that he has been watching the square every day.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Mention one specific detail from the earlier trial, if you remember it.**  
   Candy can mention the bench, the route or the way people arrived and left. The resident responds to the actual detail he names. If he does not remember, he can say so; nobody treats it as a failure.
 - **Ask what has changed since the arrangement began.**  
@@ -110,7 +121,7 @@ Deepa is sorting a few plants with Ajji. One cutting has grown well; another has
 
 Deepa says she would rather have two or three plants that can tolerate being missed for a day than a large display that needs constant attention.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Support keeping the planting modest.  
   **DEEPA:** That is what I was thinking. Start with what can survive our actual routines.
 - Ask Ajji whether she wants to share a cutting.  
@@ -131,7 +142,7 @@ Kiran has heard that someone noticed a loose edge near the square. He asks what 
 
 He does not promise to inspect it himself. He is between work commitments and does not want a casual conversation to be mistaken for professional approval.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask what details a useful report should include.  
   **KIRAN:** Exact location, what seems loose, whether anyone can trip. No guesswork about the cause.
 - Ask whether residents should avoid the area.  
@@ -152,7 +163,7 @@ Devika has been asked whether she can keep a record of the shared-space decision
 
 She suggests that the residents keep a short record of what they decided and who volunteered for a specific task, if anyone. The record should also say what has not been agreed.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Suggest the record include what residents are not responsible for.  
   **DEVIKA:** Good. A boundary is useful only if people can see it.
 - Ask whether one person should keep the notes.  
@@ -181,7 +192,7 @@ She has been trying to fit the date, place, basic purpose and practical informat
 
 She asks Candy to read both versions from a little distance. The first thing he notices may be the date, the decorative border, or the line about helping. She listens without treating his reaction as a survey of the whole neighbourhood.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Say the date and place are easy to find.**  
   **ISHA:** Good. Then the hierarchy is doing its job. I'll keep the practical details where they are.
 - **Say the decorative border catches the eye first.**  
@@ -222,7 +233,7 @@ She has considered taking a few pictures of the space before anyone arrives, the
 
 She explains that a wide photograph can still include identifiable people. Distance is not the same as consent. If she wants to take a portrait or a recognisable group image, she needs to ask the people involved and explain how the image will be used. A person can agree to one photograph and decline another.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Suggest she photograph the space before people arrive.**  
   **MEERA:** That may be enough. The empty space tells part of the story too.
 - **Suggest photographing objects and details instead of faces.**  
@@ -267,7 +278,7 @@ He points to a space between two buildings. He has not decided what belongs ther
 
 He is not asking Candy to solve the layout. He wants someone to look at the new version and understand why he has left one part unfinished.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask him which part he likes best.**  
   **KABIR:** The bridge. It took the longest.  
   He says he may move the road later, but he does not want to change the bridge just because the bus stop is awkward.
@@ -303,7 +314,7 @@ Tara has been asked whether her music group can play at the open afternoon. She 
 
 She is considering a short, informal contribution if the group wants it. She is also comfortable simply attending.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Tell her an informal set would be enough.  
   **TARA:** If we do it, I want it to feel like we're playing because we want to.
 - Ask whether she would rather not perform.  
@@ -326,7 +337,7 @@ Rohan has been asked whether he can bring a speaker and help set it up. He is wi
 
 **ROHAN:** Also, if it starts raining, I am taking the speaker inside. I am not sacrificing it to community spirit.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Offer to help test the connection before the afternoon.  
   **ROHAN:** That would actually help. Ten minutes, not a full sound check.
 - Tell him he should just enjoy the afternoon.  
@@ -347,7 +358,7 @@ Ananya has seen Isha's notice and suggests one practical adjustment: the notice 
 
 She explains that her own family schedule is unpredictable. She can attend for part of the afternoon, but she does not want to promise the entire time.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Agree that a drop-in invitation is more welcoming.  
   **ANANYA:** It gives people room to decide.
 - Ask whether she is planning to bring her children.  
@@ -424,7 +435,7 @@ Candy can see the difference between preparation and a performance. There is no 
 
 A resident asks whether Candy can help move one light item. If nobody has asked him, he is free to arrive and look around.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Help with the small task.**  
   The owner tells Candy where the item belongs. It takes a moment, and the task ends there. Helping does not make him responsible for the rest of the setup.
 - **Ask whether everything is ready.**  
@@ -487,7 +498,7 @@ If Kabir's model-town project has reached a show-and-tell stage and he is presen
 
 Candy can choose one interaction to stay with, move between two conversations, or remain at the edge of the gathering. The event continues around him.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Stay with one resident's conversation.  
   The other people continue talking nearby. Candy is not asked to report back or carry information between groups.
 - Move between two small groups.  
@@ -586,7 +597,7 @@ Ananya asks whether the arrangement should be returned exactly to its previous p
 
 A resident who has to leave early says goodbye while others are still talking. Nobody asks them to wait for a group photograph. Another resident stays for a few more minutes, then leaves too.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Help put away one item.**  
   The task is small and specific. The owner tells Candy where it belongs, and the work is finished without creating a new responsibility.
 - **Say goodbye and head home.**  
@@ -619,7 +630,7 @@ Ajja asks Candy whether he went. If Candy attended, Ajja asks what he noticed. I
 
 If Candy attended, he can describe a conversation, the way people used the square, or say that he mostly watched. If he did not, he can ask Ajja what he heard or simply say he had other plans.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Mention a small moment you remember.  
   Ajja listens to the detail rather than asking for a summary of the whole event. If Candy describes the disagreement about having someone present, Ajja says he understands both sides: a welcoming place is useful, but a neighbour should not become an unpaid attendant.
 - Say you liked that people could come and go.  
@@ -667,7 +678,7 @@ Ananya says some people wanted more seating. Others used the open patch precisel
 
 If Candy completed the earlier Deepa scene, Ananya can refer to the small number of plants Deepa was willing to share, not a permanent garden. If Candy completed Kiran's maintenance-boundary scene, Devika can refer to the agreed distinction between reporting a concern and promising a repair. Otherwise these points are presented as unresolved notes, not established agreements.
 
-**CHOICE — What should the residents do with the suggestions?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Choose one small, reversible improvement.**  
   Ananya asks which suggestion can be tested without creating a new duty. Devika says the limit needs to be written plainly. Meera suggests trying the change for a short period and observing whether it helps ordinary use. They select only a change that does not narrow the clear route or require a named person to maintain it. The exact improvement depends on the Chapter Two arrangement and the earlier plant/seating outcomes.
@@ -724,7 +735,7 @@ Tara and Rohan discuss the open afternoon. If Tara's group played, they talk abo
 
 **ROHAN:** I had prepared a speech.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask Tara whether she wants to play at another gathering.  
   **TARA:** Maybe. I want the next one to be our choice too.
 - Ask Rohan whether he enjoyed not being responsible.  
@@ -745,7 +756,7 @@ The evening is calm. The square is no longer being discussed every day. It has r
 
 Ajja asks whether Candy thought the open afternoon was worthwhile. He does not ask for a report. He wants to know what Candy took from it.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Say it helped people notice how the space is used.**  
   **AJJA:** That is useful. People can notice different things without needing the same conclusion.
 - **Say the best part was that nobody had to stay.**  
