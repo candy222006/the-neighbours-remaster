@@ -92,7 +92,7 @@ test('map re-entry, save compatibility and compact landscape layout are wired', 
   assert.match(main, /state\.economy = purchase\.economy/);
   assert.match(main, /state\.version = 11/);
   assert.match(main, /economy: normalizeEconomyState\(candidate\.economy\)/);
-  assert.match(main, /flags: migrateAnanyaChapterFlags\(/);
+  assert.match(main, /const restoredFlags = migrateAnanyaChapterFlags\(/);
   assert.match(css, /@media\(max-height:520px\) and \(min-width:701px\)/);
   assert.match(css, /@media\(max-width:700px\)/);
 });
