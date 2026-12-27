@@ -8,7 +8,7 @@
 - **Save:** version 10; v9 and v8 slot-key prefixes migrate forward. Old saves with no `socialMemories` field load an empty ledger. The NPC ledger is not the player `MemoryBook`; no player relationship, story, journal, economy or pet state is changed by autonomous memory recording.
 - **Boundaries:** no private fact propagation, no global town gossip, no numeric NPC relationship graph, no continuous simulation, no pet runtime or invented pet canon.
 - **Verification:** CI not yet run for this branch. No manual playthrough or Android/desktop device test claimed.
-- **Coordination:** Mira's PR #165 pet research has its art-availability correction and is rebased to this base main; its exact-head CI is still running. Mira completed a read-only review of PR #174 and suggested an additional end-to-end test for completed-join UI suppression; no blocker was found.
+- **Coordination:** Mira's pet-simulation research brief merged in PR #165 after the art-availability correction; it defines no pet identity, species, owner or household placement. Mira completed a read-only review of PR #174 and suggested an additional end-to-end test for completed-join UI suppression; no blocker was found. A read-only review of this PR #176 has been requested from Mira.
 - **Next:** run exact-head CI, fix any type/test/build failures, ask Mira for a read-only knowledge-boundary and migration review on this branch, then merge only when green.
 
 ## Current handoff override — 27 December 2026 (ambient social Phase 2 merged)
