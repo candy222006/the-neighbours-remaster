@@ -1176,6 +1176,16 @@ She closes the notebook. The square is still being used by people who have their
 
 Ananya has two sheets on the table. Neither is marked as final. One keeps the bench closer to the tree, where the shade reaches it earlier. The other moves it farther from the walking line, but leaves the seat exposed for part of the afternoon.
 
+The room around the table is clearly used for more than one thing. A pencil case and a water bottle have been moved to the far end, and a child's drawing is held to the refrigerator with a magnet. A small plant sits near the window, where the morning light reaches its leaves. The table has been cleared just enough for the two drawings; there is still a folded piece of fabric and a school notebook near the wall.
+
+Ananya notices me looking at the table.
+
+**ANANYA:** It becomes a homework table again when everyone gets back. I have a little window before the afternoon starts.
+
+She says the samples and drawings move depending on who needs the space. When the children are home, she does not expect them to work around her client material. She puts the samples away and takes them out again when she has time. The room is not a permanent work studio, even when a project occupies the table for an hour.
+
+I stay near the table while she turns the drawings towards me. She does not take me through the rest of the house or turn the visit into a tour. The work is what she chose to share, and the rest of the home carries on around it.
+
 A pencil lies across the first page. There are small measurements beside the bench, a note about the tree's shadow and two arrows showing the directions people usually approach from. Ananya has drawn the same square twice, but the drawings do not feel like copies. The first is seen from the residential entrance. The second is seen from the green path.
 
 **ANANYA:** I could make either one look convincing if I only showed you the drawing.
