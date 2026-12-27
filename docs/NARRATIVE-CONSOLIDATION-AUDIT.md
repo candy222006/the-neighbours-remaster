@@ -592,3 +592,8 @@ C2-60 introduces Isha's own college design page and its first distance/readabili
 
 - This pass found no additional definite cross-chapter false prerequisite in the reviewed Chapters Four–Seven text. That is not runtime route certification: Chapters Three–Seven have no runtime scene keys/resolvers yet, and Chapter Two's implementation still needs a full end-to-end route test.
 - Next, perform the full-campaign route inventory and shortest coherent path calculation using mandatory scenes, conditional branches, missed-scene recovery, and mutually exclusive outcomes. Count player-facing dialogue separately from stage directions. Do not convert the eight-hour target into a claim until the route itself supports it.
+
+
+## Full-campaign route inventory — 28 December 2026
+
+Created `docs/CAMPAIGN-ROUTE-INVENTORY.md` to keep the chapter metrics and their definitions together. The diagnostic keeps Chapter One's structural graph metric, Chapter Two's preliminary explicit-choice route estimate, and Chapters Three–Seven's designated-anchor body counts separate. It does not claim an eight-hour route or measured playtime. The former 135–167-minute Chapter Three–Seven estimate is retired; the current listed anchor body counts sum to 31,708 words (about 132 minutes at 240 wpm before removing branches/stage directions). The mixed-basis diagnostic across chapters is 59,716 words, not a coherent route. Chapter Two's approved 5–6-hour route remains the largest immediate gap.
