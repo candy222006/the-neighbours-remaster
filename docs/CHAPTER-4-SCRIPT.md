@@ -860,27 +860,6 @@ She sends the draft to Deepa and closes the notebook. The scene closes on a prop
 
 
 
-## C4-14 — A deadline and a door left open
-**Window:** Week Six, Thursday evening; optional.  
-**Location:** Devika's home.  
-**Cast:** Devika; Candy.
-
-Devika has declined the additional professional matter from earlier in the chapter and referred the contact elsewhere, with permission. The person has thanked her and asked whether she can still answer a few informal questions.
-
-**DEVIKA:** That is the part I need to be careful about. A boundary does not become meaningless because someone is polite.
-
-She is considering whether to offer one short clarification or leave the matter with the person she recommended.
-
-**CHOICE**
-- Suggest she keep the referral clean and let the other professional take over.  
-  **DEVIKA:** That is probably the fairest arrangement.
-- Ask whether she wants to help because she feels responsible.  
-  **DEVIKA:** I feel responsible for being clear. I am not responsible for remaining available indefinitely.
-- Say she can decide after her deadline.  
-  **DEVIKA:** I could. But then I would be leaving an expectation open. Better to answer now.
-
-Devika sends a final, courteous message. She returns to her work with visible relief, but not triumph.
-
 ## C4-15 — An hour that belongs to Nandini
 **Window:** Week Six, Wednesday afternoon; main story anchor.  
 **Location:** Grandparents' home, veranda or quiet sitting area.  
@@ -956,28 +935,26 @@ Candy can describe a place he has visited, a routine that has become familiar, o
 This scene does not claim completion of an existing optional family-call stage. It is a separate visit moment.
 
 
-## C4-16 — Ajja's afternoon
-**Window:** Week Seven, Sunday afternoon; optional.  
-**Location:** Existing lakeside route.  
-**Cast:** Ajja; Candy.
+## C4-14 — A deadline and a door left open
+**Window:** Week Six, Thursday evening; optional.  
+**Location:** Devika's home.  
+**Cast:** Devika; Candy.
 
-Ajja has decided not to join a neighbourhood errand he would usually take on. Someone else is handling it, and he has chosen to keep the afternoon free.
+Devika has declined the additional professional matter from earlier in the chapter and referred the contact elsewhere, with permission. The person has thanked her and asked whether she can still answer a few informal questions.
 
-**CANDY:** You're not going?
+**DEVIKA:** That is the part I need to be careful about. A boundary does not become meaningless because someone is polite.
 
-**AJJA:** I was invited. I did not accept.
-
-He says the difference is important. He likes being useful, but he has begun to notice that if he says yes automatically, he never finds out whether he actually wanted to go.
+She is considering whether to offer one short clarification or leave the matter with the person she recommended.
 
 **CHOICE**
-- Ask whether he feels guilty declining.  
-  **AJJA:** Not guilty. A little curious about what I will do with the time.
-- Suggest a walk instead.  
-  **AJJA:** Maybe later. First I am going to sit here.
-- Tell him the afternoon is his.  
-  **AJJA:** It was mine before you announced it.
+- Suggest she keep the referral clean and let the other professional take over.  
+  **DEVIKA:** That is probably the fairest arrangement.
+- Ask whether she wants to help because she feels responsible.  
+  **DEVIKA:** I feel responsible for being clear. I am not responsible for remaining available indefinitely.
+- Say she can decide after her deadline.  
+  **DEVIKA:** I could. But then I would be leaving an expectation open. Better to answer now.
 
-Ajja settles with his newspaper. Candy can stay or leave. The scene should allow silence.
+Devika sends a final, courteous message. She returns to her work with visible relief, but not triumph.
 
 ## C4-20 — Work that fits inside a week
 
@@ -1047,6 +1024,29 @@ She looks at the camera, then at the notebook. She could begin sorting the monso
 **Continuity and outcome:** The narrowed assignment is completed within the agreed scope. One crop request is handled because it falls inside the agreed edit; no extra shoot or new set is added. Meera's personal essay continues at its own pace. This is a completed project, not a career breakthrough or a permanent change in her finances.
 
 
+
+## C4-16 — Ajja's afternoon
+**Window:** Week Seven, Sunday afternoon; optional.  
+**Location:** Existing lakeside route.  
+**Cast:** Ajja; Candy.
+
+Ajja has decided not to join a neighbourhood errand he would usually take on. Someone else is handling it, and he has chosen to keep the afternoon free.
+
+**CANDY:** You're not going?
+
+**AJJA:** I was invited. I did not accept.
+
+He says the difference is important. He likes being useful, but he has begun to notice that if he says yes automatically, he never finds out whether he actually wanted to go.
+
+**CHOICE**
+- Ask whether he feels guilty declining.  
+  **AJJA:** Not guilty. A little curious about what I will do with the time.
+- Suggest a walk instead.  
+  **AJJA:** Maybe later. First I am going to sit here.
+- Tell him the afternoon is his.  
+  **AJJA:** It was mine before you announced it.
+
+Ajja settles with his newspaper. Candy can stay or leave. The scene should allow silence.
 
 ## C4-17 — The last evening changes
 
