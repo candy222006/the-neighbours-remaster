@@ -106,7 +106,8 @@ The dates below are intended anchors. During implementation, availability window
 | Tue 16 Jun, afternoon | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
 | Sat 20 Jun, morning | C2-50 — The list Ajji already knows | A shared market outing shows Ajji's ordinary judgement and Candy's changing childhood familiarity, ahead of the afternoon square conversation. |
 | Wed 17 Jun, morning | C2-17 — A photograph can wait | Meera's first-meeting recovery or an established conversation frames photography and consent. |
-| Thu 18 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
+| Tue 23 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
+| Thu 18 Jun, morning | C2-51 — The sample in the daylight | Ananya continues her client work by testing how samples relate to a room's actual use. |
 | Thu 18 Jun, afternoon | C2-49 — The page before the notice | Isha's design approach is introduced before the later notice test. |
 | Thu 18 Jun, evening | C2-43 — What an agreement can actually promise | Devika's plain-language limits and a voluntary exception; no rota is assumed. |
 | Fri 19 Jun, morning | C2-19 — The drawing from the entrance | Ananya presents two viable layout options and states her recommendation with its trade-off. |
