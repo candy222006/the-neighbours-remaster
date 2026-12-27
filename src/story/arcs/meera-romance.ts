@@ -1,4 +1,3 @@
-import type { RelationshipStats } from '../types';
 import type { WorldDay, WorldPeriod } from '../../world/daily-loop';
 import type { CharacterArcEvent } from './types';
 
@@ -19,7 +18,6 @@ export function getMeeraRomanceEvent(
   period: WorldPeriod,
   locationId: string,
   flags: string[],
-  stats: RelationshipStats,
   week = 1
 ): CharacterArcEvent | null {
   const boundaryWasCrossed = has(flags, 'meera-arc-crossed-boundary') || has(flags, 'meera-arc-pressed-candid');
@@ -33,9 +31,6 @@ export function getMeeraRomanceEvent(
     locationId !== 'meera-home' ||
     period !== 'EVENING' ||
     !availableDays.includes(day) ||
-    stats.familiarity < 2 ||
-    stats.trust < 1 ||
-    stats.chemistry < 2
   ) return null;
 
   return {
@@ -92,9 +87,6 @@ export function getMeeraIntimateEvent(
     locationId !== 'meera-home' ||
     period !== 'EVENING' ||
     !availableDays.includes(day) ||
-    stats.trust < 2 ||
-    stats.chemistry < 3 ||
-    stats.affection < 1
   ) return null;
 
   return {
