@@ -2000,7 +2000,7 @@ test('every free-roam time advance keeps an active neighbour-home visit aligned 
   assert.match(helper, /state\.world = advanceWorldTime\(state\.world\)/);
   assert.match(main, /if \(state\.mode === 'free-roam' && advanceTime\) advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
 
-  const lines = main.split('\\n');
+  const lines = main.split('\n');
   const callLines = lines.map((line, index) => line.includes('advanceWorldTimeWithinNeighbourHomeVisit();') ? index : -1).filter(index => index >= 0);
   assert.ok(callLines.length >= 10, 'the shared helper should cover the existing free-roam time-cost paths');
   for (const index of callLines) {
