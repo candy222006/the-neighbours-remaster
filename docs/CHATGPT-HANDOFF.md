@@ -1,3 +1,14 @@
+## Current handoff override — 27 December 2026 (Tuesday evening story expansion)
+
+- **Dependency:** this branch is stacked on story PR #187 at `97627ab041cde007ed8d9142b404fe1e2862f493`. PR #187 is ready for review; exact-head CI passed on its prior head `498efe383ce1257518f1f34d3d041ccf5bd9d2f2`. Merge #187 before merging this follow-up, then retarget/rebase this PR onto main and rerun exact-head CI.
+- **Current task branch:** `story/tuesday-evening-family-rhythm`. It adds a short Tuesday-evening choice after both existing afternoon homecoming routes: family table with Ajji, veranda conversation with Ajja, or valid quiet time upstairs. All three routes converge on Wednesday morning and carry no relationship/stat effects.
+- **Files changed:** `src/story/chapter-1.ts`; `tests/chapter-one-tuesday-evening.test.mjs`; `docs/CHAPTER-1-SCRIPT.md`; this handoff.
+- **Design boundary:** no calendar expansion, new NPC, new feature, forced family call, or new story flag. The quiet route is not a failure state. The screenplay is updated with an additive runtime note; runtime source remains authoritative.
+- **Verification:** exact-head CI for this branch is pending. The new regression test checks both afternoon entry routes, all three evening routes, convergence, the quiet-time boundary and route independence. No manual playthrough or device test claimed.
+- **Next story work:** continue the route/knowledge/voice audit across Chapter Two and assess Saturday-night decompression separately; existing Saturday evening family scenes already provide a substantial homecoming, so do not add another scene without finding a distinct narrative purpose.
+
+---
+
 ## Current handoff override — 27 December 2026 (story department split and family continuity audit)
 
 - **Main baseline for this story branch:** `a994b1934ddb00215f08665b550e4759fbc64263`.
