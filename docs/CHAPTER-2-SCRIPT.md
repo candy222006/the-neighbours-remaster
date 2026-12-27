@@ -2758,6 +2758,34 @@ She says she used to send a recording only when she thought it was finished. Tha
 
 She plays the first recording again. The pause feels longer when heard alone. The second version sounds cleaner, but the next phrase arrives a little too quickly.
 
+She places the phone between us and plays each excerpt once more, this time without looking at the screen. I listen for the point where the next phrase begins. In the longer version, there is room to breathe before it arrives. In the shorter one, the movement feels more natural, but the change happens almost before I expect it.
+
+**CANDY:** They don't feel like two different answers. More like two different ways of getting into the same next part.
+
+Tara looks at the waveform and nods.
+
+**TARA:** That's what I keep missing when I listen alone. I hear the pause as a gap that needs fixing. In rehearsal, someone else might hear it as the moment they need to come in.
+
+She taps a quiet rhythm against the edge of the table. The first pattern leaves a little space; the second carries straight through. She stops before either one reaches the next phrase.
+
+**TARA:** If I make it longer because I want room, I might be taking room away from somebody else. If I shorten it because I want the whole thing to move, someone may not get the breath they need.
+
+She says that the group has become better at telling one another when something feels difficult, but it is still easy to hear a suggestion as criticism when everyone has spent time practising. She does not want to arrive with a recording that sounds like a finished instruction. She wants to bring something they can try together.
+
+I ask whether she usually notices these things while they are playing or only afterwards.
+
+**TARA:** Both. Sometimes I feel it in the room and can't explain it until I hear the recording. Other times the recording sounds fine, and then the whole thing feels crowded when we're together.
+
+She scrolls back to the start of the excerpt. The recordings are short enough to compare without replaying the entire piece. She has not written down which one she prefers. Instead, she adds a small note beside the question: *listen to the next phrase, not only the pause.*
+
+**TARA:** I don't want to make the group perfect. I just want the transition to stop distracting everyone from the part they're trying to play.
+
+**CANDY:** That sounds like something you can test together.
+
+She smiles, relieved that the question has become smaller.
+
+**TARA:** Yes. One thing at a time.
+
 **TARA:** The problem is that I can make the transition sound right on my phone and still have it feel wrong when everyone is playing.
 
 She says she does not want to take over the arrangement. She can suggest a change, but the group has to hear whether it works together. She also does not want to send so many recordings that the others feel they have to answer immediately.
