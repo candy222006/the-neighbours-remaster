@@ -115,16 +115,21 @@ export function restoreNeighbourHomeVisitSnapshot(
     if (!parsed || typeof parsed !== 'object') return null;
     const value = parsed as Record<string, unknown>;
     if (typeof value.homeId !== 'string' || typeof value.roomId !== 'string') return null;
-    if (!Number.isInteger(value.dayIndex) || value.dayIndex !== dayIndex) return null;
-    if (!Number.isInteger(value.visitNumber) || (value.visitNumber as number) < 1) return null;
+    if (!Number.isSafeInteger(value.dayIndex) || value.dayIndex !== dayIndex) return null;
+    if (!Number.isSafeInteger(value.visitNumber) || (value.visitNumber as number) < 1) return null;
     if (!Array.isArray(value.completedActions) || value.completedActions.length > 500) return null;
     const home = getNeighbourHome(value.homeId as NeighbourHouseId);
     if (!home) return null;
     const room = getNeighbourRoom(home.id, value.roomId);
     if (!room || !canEnterNeighbourRoom(room, access)) return null;
-    const completedActions = value.completedActions.filter((item): item is string =>
-      typeof item === 'string' && item.length <= 300
-    );
+    const validActionKeys = new Set(home.rooms.flatMap(candidateRoom =>
+      candidateRoom.hotspots.flatMap(hotspot =>
+        hotspot.actions.map(action => [dayIndex, home.id, candidateRoom.id, hotspot.id, action].join(':'))
+      )
+    ));
+    const completedActions = [...new Set(value.completedActions.filter((item): item is string =>
+      typeof item === 'string' && item.length <= 300 && validActionKeys.has(item)
+    ))];
     return {
       homeId: home.id,
       roomId: room.id,
@@ -147,4 +152,19 @@ export function getNeighbourHomeVisitSnapshot(state: NeighbourHomeVisit | null):
     visitNumber: state.visitNumber,
     completedActions: state.completedActions
   });
+}
+
+
+/** Derive the next visit number from retained history without depending on its length. */
+export function getNextNeighbourHomeVisitNumber(flags: string[], homeId: NeighbourHouseId): number {
+  const prefix = 'neighbour-home-visit:' + homeId + ':';
+  let highest = 0;
+  for (const flag of flags) {
+    if (!flag.startsWith(prefix)) continue;
+    const suffix = flag.slice(prefix.length);
+    if (!/^\\d+$/.test(suffix)) continue;
+    const value = Number(suffix);
+    if (Number.isSafeInteger(value) && value > highest) highest = value;
+  }
+  return highest + 1;
 }
