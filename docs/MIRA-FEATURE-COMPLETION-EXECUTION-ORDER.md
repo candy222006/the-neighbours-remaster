@@ -816,3 +816,13 @@ A final pass over the per-household visit high-water counter found a boundary ca
 - Regression commit: 51138bc51e83faf6b72171cf7c2c495062d5fb6e.
 - Latest #267 exact head: 51138bc51e83faf6b72171cf7c2c495062d5fb6e; 57 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable.
 - Source inspection confirms both next-number calculation and visit creation keep the stored value within the safe-integer range. Regression tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
+
+
+### Phase 1 grandparents' home inspection persistence — 27 Dec 2026
+
+The save-cap audit was extended to the original grandparents' home, not just the five neighbour homes. Its one-time `home-inspected:<roomId>:<hotspotId>` records were also subject to the general 500-flag cap; losing one could make a previously inspected hotspot look new again and add duplicate journal/history entries after reload. Added a registry-backed retention helper that preserves only flags for authored grandparents' hotspots that actually offer the `inspect` action. Unknown room/hotspot combinations remain rejected. Save restoration now composes this with the neighbour-home critical-state retention while keeping the first 500 unrelated flags unchanged.
+
+- Runtime commits: c28650dde618bf62a886ce095dd117ecf5be6122 (registry-backed helper) and 04f3ac78c264f1b38be6edbe99e1423fb59ef413 (restore integration).
+- Regression commits: f1e7cea95997aba39506386b3a20d9107bd1ee94 (valid/invalid inspection flag coverage) and ed909f41fb4502781b90a6abc8f1f5a1c5173df5 (save-restore wiring assertion).
+- Latest #267 exact head: ed909f41fb4502781b90a6abc8f1f5a1c5173df5; 61 commits ahead / 0 behind #256; ten changed files; open/draft/mergeable.
+- Source inspection confirms only authored inspect-capable grandparents' hotspots are retained and the restore path composes both home registries. Tests are authored but not executed. No exact-head PR workflow, local test run, build, manual playthrough, Android-device test or merge is claimed.
