@@ -41,6 +41,7 @@ test('save restoration retains valid home state and current-day action limits be
   const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
   const restore = main.slice(restoreStart, restoreEnd);
   assert.match(main, /retainNeighbourHomeCriticalFlags/);
+  assert.match(main, /retainHomeInspectionFlags\(rawFlags, retainNeighbourHomeCriticalFlags/);
   assert.match(restore, /const rawFlags = Array\.isArray\(candidate\.flags\)/);
   assert.match(restore, /retainNeighbourHomeCriticalFlags\(rawFlags, rawFlags\.slice\(0, 500\), restoredWorld\.dayIndex\)/);
   assert.match(restore, /invited: state\.flags\.includes\('home-invited:'/);
