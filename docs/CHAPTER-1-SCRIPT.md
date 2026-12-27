@@ -33,8 +33,10 @@ The executable Chapter One source now gives Tuesday a short evening transition a
 
 1. **Friday/Saturday — whether Candy joins the neighbourhood gathering.** Friday's answer may be accepted, undecided or declined; Saturday gives him one fair chance to reconsider. This is one participation decision with a recovery window, not two separate tests.
 2. **Saturday — which resident-led contribution Candy takes part in.** Choose one of the three distinct tasks (Ananya's saplings, Meera's documentation or Devika's sign-up table). The later contribution/maintenance discussion should flow naturally or be handled through ordinary world interaction, not another sequence of dialogue menus.
-3. **Sunday — how Candy spends the morning.** Join the grandparents, go alone or stay home. All three are valid routes and the main chapter continues.
+3. **Saturday — how Candy supports the group as the work winds down.** One response may shape whether he helps record the rota, listens while residents settle the details, carries the tools or asks a practical follow-up. Preserve the residents' ownership; do not make Candy the organiser.
 4. **Sunday evening — what Candy chooses to carry forward from the week.** The closing response frames his current feeling; it must not set a permanent life direction or hide any character arc.
+
+The Sunday family/solo/home route remains an important activity decision, but it is not counted as a major dialogue/story choice.
 
 The optional lane WhatsApp invitation remains an explicit opt-in because it is a social commitment. It is not a main-story gate. The two grandparents' deeper house-memory conversations remain optional discoveries and their callbacks must only appear if the relevant conversation was actually seen.
 
