@@ -1148,6 +1148,18 @@ I ask whether the residents should keep the bench away from the wet patch.
 Ajja says the bench and the water should be considered separately. If the water makes the approach uncomfortable, that matters. But moving the bench will not fix a drainage problem. He wants the residents to avoid making one change look like a solution to something it cannot solve.
 
 We turn back along the road. The path will dry in its own time, and the residents can decide what needs attention after the right person has looked at it.
+
+Meera, if present, says she wants to keep the photograph and the technical report separate. She can show where the water crossed the path, but she cannot say whether the drain is blocked or whether the water is following its usual route.
+
+**MEERA:** "I can make the picture clear. I can't make the cause clear by choosing a better angle."
+
+Ajja agrees. He says the residents should be careful not to treat a well-composed image as a complete explanation. A picture can be persuasive even when the information behind it is incomplete.
+
+I ask whether Meera will include the image in her sequence.
+
+She says perhaps, but only if it adds something beyond atmosphere. She does not want to use rain as decoration. If the image helps show that the square changes under ordinary weather, it may belong. If it only makes the page look dramatic, she can leave it out.
+
+The decision remains hers. The weather has given them a useful observation, but it does not have to become a photograph or a new project.
 ---
 
 ## C2-24 — The corner after school
@@ -1243,6 +1255,16 @@ If Kabir is present, he says the square does not need a toy because he can bring
 - **The decision itself.** She agrees that a trial should allow revision, provided the residents explain what changed.
 
 She returns to her own plans for the evening. The square is not her project to supervise.
+
+Deepa says that the residents should also notice what children do when the square is not arranged for them. A child may invent a game around an ordinary wall or use the bench as a place to wait, not because an adult has assigned it that purpose.
+
+**DEEPA:** "The useful thing is not always the thing we planned."
+
+She says she would rather the residents keep a little flexibility than install something that makes the space harder to share. But flexibility should not mean that children are blamed whenever their play becomes inconvenient. Adults can set reasonable boundaries while still allowing children to use the place.
+
+If Kabir is present, he asks whether the square could have a place for his paper spinner. Deepa asks where he would put it without blocking anyone. He points to the veranda at home instead and decides that is easier. She does not promise to make the public square into a play area.
+
+The scene closes with the children moving on to their own activity. Deepa has another perspective to consider, not another task to manage.
 ---
 
 
@@ -1333,6 +1355,18 @@ Kavitha says that would make the process heavier than the decision itself. Peopl
 Sandeep says the most important thing is not to confuse silence with approval. A person may be busy, away or simply unaware.
 
 They agree that the notice should remain short and current. Neither offers to become the person who updates it; they have other responsibilities, and the residents must decide who wants to help.
+
+Kavitha says she would rather a resident see a short, accurate update than a long explanation that arrives too late. Sandeep agrees, but adds that the notice should not change so often that people stop trusting it.
+
+**SANDEEP:** "If the page changes every few hours, nobody knows which version to believe."
+
+They suggest that an update should be made when the arrangement changes or a review point is reached. Small movements during ordinary use do not need a new announcement unless they affect the trial.
+
+I ask whether that means the notice should show a version date.
+
+Kavitha says a date could help, provided it is clear what the date refers to. Sandeep says the current position matters more than a history of every adjustment.
+
+They settle on a simple principle: keep the present information visible, and do not leave an outdated page in place after the residents have made a meaningful change. Neither volunteers to own the noticeboard. They have helped clarify the principle, and the residents can decide who wants to act on it.
 ---
 
 ## C2-26 — A game without a host
@@ -1424,6 +1458,18 @@ He says he would rather make it easy for people to join than make sure everyone 
 - **Having a good time too.** Rohan says that may be the part he forgot. "If I'm hosting, I still get to be there."
 
 He asks whether I want another round. If I do, he plays without turning the result into a contest. If I do not, he saves the game. The friendship does not depend on a rematch.
+
+Rohan says he has noticed that when he hosts a group night, he sometimes forgets to ask whether he wants to play the game himself.
+
+**ROHAN:** "I end up watching everyone else have fun and checking whether I'm doing a good job."
+
+He says he likes being welcoming, but he also wants to enjoy the evening. He is learning that people can take responsibility for their own comfort. If someone does not like a game, they can say so. If someone arrives late, the group can make room without rebuilding the whole plan.
+
+I ask whether he would ever tell a guest that he wants to stop playing.
+
+He says yes. He does not think being a host means staying available until everyone else is finished. A good evening can end while people are still having a good time.
+
+He asks whether I want to choose the next game. If I do, he plays it with me. If I don't, he closes the list and we talk. The scene does not force a game choice or a future invitation.
 ---
 
 ## C2-27 — The rehearsal that can stop
@@ -1507,6 +1553,18 @@ She says it can, if the wording tells people what to do without explaining why. 
 - **Nothing more until the next rehearsal.** She says the group already has enough information and can ask if something is unclear.
 
 She puts the phone down. The next rehearsal belongs to the group, not to the message thread.
+
+Tara says the group has also learned that not every disagreement needs to be solved before rehearsal. Sometimes they need to hear both versions in the same room.
+
+**TARA:** "A message can explain what changed. It can't tell you how it feels when everyone plays it together."
+
+She says she used to treat a disagreement in the group chat as if it meant the rehearsal had gone badly. Now she sees that some decisions need a shared attempt. People can arrive with different preferences and still make something together.
+
+I ask whether she finds that easier now.
+
+She says it is easier when she remembers that the group is not a jury. They are making music, not deciding whether she is good enough to continue.
+
+She closes the recording and leaves the next decision for the group. The rehearsal is allowed to remain unfinished until the people involved can hear it together.
 ---
 
 ## C2-28 — Two hours, two different squares
@@ -1595,6 +1653,16 @@ She smiles.
 She says she can explain why she prefers one arrangement, then help the residents test the other if that is what they choose. Her work is to make the options understandable, not to own the final decision.
 
 The two sheets remain in the sleeve. Ananya will bring the comparison to the trial, but she will not ask the residents to treat her preferred drawing as the answer.
+
+Ananya says she will bring both drawings to the next discussion, but she will not place them on the table as if residents must choose immediately. She wants them to look at the physical space first.
+
+**ANANYA:** "If I put the drawing down first, everyone starts arguing with the paper. I'd rather they remember what they actually saw."
+
+She says the two time-of-day observations are a starting point. The trial should still leave room for someone to notice a different issue. A plan can organise what the residents know; it cannot decide what they have not yet seen.
+
+She folds the drawings so neither is on top of the other. It is a small gesture, but she is deliberately not giving one option the appearance of being preferred.
+
+The next conversation will begin with the place itself, not with a finished answer.
 ---
 
 
