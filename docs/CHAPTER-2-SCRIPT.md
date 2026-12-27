@@ -1706,6 +1706,28 @@ He says he does not want to make himself unavailable to the people around him. H
 
 He saves the photograph with the short description attached. He does not mark it "inspected" or "repaired." The status remains what it is: a concern has been reported and needs the appropriate follow-up.
 
+A new message appears from the person who sent the photograph. They thank him and say they will let the others know that Kiran is checking the paving.
+
+Kiran reads it twice. He does not look annoyed, but he does not leave the wording alone.
+
+**KIRAN:** That's the part I need to correct. I haven't agreed to inspect it. I said I could explain what the photograph shows.
+
+He types a short reply. He says the concern has been recorded, that he has not carried out an inspection, and that the person responsible for the area should decide what follow-up is needed. He avoids making the sender feel foolish for misunderstanding. The message was an understandable assumption; it still needs correcting before it spreads.
+
+**CHOICE — How would you phrase the correction?**
+
+- **Keep it direct and factual.**  
+  **CANDY:** Say exactly what you have and haven't done.  
+  Kiran sends the short version. It is clear, even if it feels a little formal.
+- **Make sure the sender doesn't feel blamed.**  
+  **CANDY:** Maybe say you understand why they thought that, but you haven't inspected it.  
+  Kiran adds one sentence thanking them for reporting it. He does not soften the boundary until it becomes unclear.
+- **Say nothing unless someone asks again.**  
+  Kiran considers that, then shakes his head. **KIRAN:** If I leave it, someone may repeat the wrong version. Better to correct it while the message is still small.  
+  He sends the clarification himself.
+
+He puts the phone down. The report now has a clear status, and the sender knows not to tell others that a professional inspection is underway. Nobody has been promised a repair or asked to follow the issue until it is fixed.
+
 **KIRAN:** That's the honest version. We know where the concern is. We don't know the cause yet.
 
 I ask whether this means he will never help with something in the neighbourhood.
