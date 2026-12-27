@@ -89,7 +89,7 @@ The scene establishes that the town is accessible through ordinary decisions. No
 
 ## C3-02 — A sequence without a title
 
-**Window:** Week One, Wednesday evening; optional.  
+**Window:** Week One, Wednesday evening; main story anchor.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
 **Thread:** The early, self-directed stage of Meera's photographic essay.
@@ -182,7 +182,7 @@ The contact sheets remain on the table. Meera has not found a title, a client or
 
 ## C3-03 — A room that works on paper
 
-**Window:** Week One, Friday morning; optional.  
+**Window:** Week One, Friday morning; main story anchor.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.  
 **Thread:** Ananya's design work and the gap between the person who commissions a room and the people who use it.
@@ -474,7 +474,7 @@ The scene ends with a direction for the next revision, not a finished college pr
 
 ## C3-07 — Sound check, not a performance
 
-**Window:** Week Two, Wednesday evening; optional.  
+**Window:** Week Two, Wednesday evening; main story anchor.  
 **Location:** Corner Café.  
 **Cast:** Tara, Rohan; Candy. They share the established post-Chapter-Two café window.  
 **Thread:** Separate but intersecting sibling responsibilities.
