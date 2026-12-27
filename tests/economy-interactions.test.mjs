@@ -118,3 +118,43 @@ test('service expenses without inventory still use the same atomic engine and pr
   assert.deepEqual(first.state.inventory, {});
   assert.equal(first.state.transactions[0].description, 'Ginger tea at the tea stall');
 });
+
+
+test('purchase and expense transaction IDs stay unique after the rolling ledger reaches its limit', () => {
+  const history = Array.from({ length: 100 }, (_, index) => ({
+    id: 'purchase-' + (index + 1),
+    kind: 'purchase',
+    amount: -1,
+    description: 'Earlier purchase',
+    balanceAfter: 500 - index
+  }));
+  const initial = { wallet: 500, inventory: {}, transactions: history };
+  const first = purchaseStoreItem(initial, 'parle-g');
+  assert.equal(first.ok, true);
+  assert.equal(first.state.transactions.length, 100);
+  assert.equal(first.state.transactions.at(-1).id, 'purchase-101');
+
+  const second = economy.recordExpense(first.state, 1, 'A second small purchase');
+  assert.equal(second.ok, true);
+  assert.equal(second.state.transactions.at(-1).id, 'purchase-102');
+  assert.equal(new Set(second.state.transactions.map(row => row.id)).size, 100);
+  assert.equal(initial.transactions.length, 100);
+});
+
+test('income transaction IDs also advance after the rolling ledger reaches its limit', () => {
+  const history = Array.from({ length: 100 }, (_, index) => ({
+    id: 'income-' + (index + 1),
+    kind: 'income',
+    amount: 1,
+    description: 'Earlier income',
+    balanceAfter: 400 + index
+  }));
+  const initial = { wallet: 500, inventory: {}, transactions: history };
+  const first = economy.recordIncome(initial, 10, 'A small payment');
+  const second = economy.recordIncome(first, 10, 'Another small payment');
+  assert.equal(first.transactions.at(-1).id, 'income-101');
+  assert.equal(second.transactions.at(-1).id, 'income-102');
+  assert.equal(second.transactions.length, 100);
+  assert.equal(new Set(second.transactions.map(row => row.id)).size, 100);
+  assert.equal(initial.transactions.length, 100);
+});
