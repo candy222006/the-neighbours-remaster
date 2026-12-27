@@ -1793,3 +1793,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Documentation:** the correction is recorded in `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`.
 - **Verification:** source-level editorial review only. No runtime tests/build/CI/playthrough/device/APK claim is made for this documentation update.
 - **Next step for Avi:** audit Chapter Seven's declared choice map against its actual prompts and implied options, then perform a cross-chapter route/knowledge audit for Chapters Four–Seven. Preserve the open ending and avoid forced life decisions. After that, return to the mandatory-route duration gap and the separate environment-asset inventory/production workstream.
+
+
+## Current handoff override — 28 December 2026 (Chapter Seven choice-cadence audit)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open/draft/unmerged.
+- **Audit:** compared the four declared Chapter Seven choice moments with all explicit `**CHOICE**` markers in `docs/CHAPTER-7-SCRIPT.md`. Exactly four markers match C7-07, C7-12, C7-18 and C7-19. Other scene prompts are labelled flowing dialogue variations, not menus. No screenplay edit was needed for choice count.
+- **Creative guardrail:** the open ending remains intact; no career, education, move-out, permanent-stay or romantic decision is forced on Candy.
+- **Documentation:** appended the audit result to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. Source inspection only; no tests/build/CI/playthrough/device/APK claim is made.
+- **Next step for Avi:** perform a cross-chapter route and knowledge audit across Chapters Four–Seven. Check that each mainline resolution has a normal-playthrough path, later callbacks only use knowledge actually acquired, and missed optional scenes do not become hidden prerequisites. Record concrete gaps and fix them in the master scripts before claiming the campaign route is consolidated. Environment-art production remains Avi-owned and must follow as a tracked workstream, not be silently dropped.
