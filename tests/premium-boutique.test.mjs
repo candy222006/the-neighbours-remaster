@@ -95,21 +95,26 @@ test('the boutique is registered, enterable and open only during daytime busines
   assert.equal(daily.isPublicPlaceOpen('boutique', 'NIGHT'), false);
 });
 
-test('first boutique discovery costs one period; the map return path uses the tracked business visit system', async () => {
-  const morning = { dayIndex: 7, week: 2, periodIndex: 0, locationId: 'boutique', started: true };
+test('the boutique can be discovered from home for one period, then revisited through the map', async () => {
+  const morning = { dayIndex: 7, week: 2, periodIndex: 0, locationId: 'home', started: true };
+  assert.ok(daily.activitiesAt('home', 'MORNING', []).some(activity => activity.id === 'visit-boutique'));
   const visit = daily.performDailyActivity(morning, 'visit-boutique', []);
   assert.ok(visit);
+  assert.equal(visit.activity.locationId, 'home');
   assert.equal(visit.state.periodIndex, 1);
   assert.equal(daily.currentWorldPeriod(visit.state), 'AFTERNOON');
+  assert.ok(!daily.activitiesAt('home', 'AFTERNOON', ['visited-boutique']).some(activity => activity.id === 'visit-boutique'));
+  assert.ok(!daily.activitiesAt('boutique', 'MORNING', []).some(activity => activity.id === 'visit-boutique'));
   assert.equal(daily.performDailyActivity({ ...morning, periodIndex: 3 }, 'visit-boutique', []), null);
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /result\.activity\.id === 'visit-boutique'.*visited-boutique/);
+  assert.match(main, /result\\.activity\\.id === 'visit-boutique'.*visited-boutique/);
+  assert.match(main, /result\\.activity\\.id === 'visit-boutique'\\) state\\.world = travelToPlace\\(state\\.world, 'boutique'\\)/);
   assert.match(main, /'visit-boutique': 'boutique'/);
   assert.match(main, /selectedMapLocation === 'boutique'/);
-  assert.match(main, /recordPublicPlaceMapEntry\('boutique'\)/);
-  assert.match(main, /renderBoutique\(\)/);
-  assert.match(main, /purchaseBoutiqueOutfit\(state\.economy, state\.wardrobe, item\.outfitId\)/);
-  assert.match(main, /state\.wardrobe = purchase\.wardrobe/);
-  assert.match(main, /state\.economy = purchase\.economy/);
+  assert.match(main, /recordPublicPlaceMapEntry\\('boutique'\\)/);
+  assert.match(main, /renderBoutique\\(\\)/);
+  assert.match(main, /purchaseBoutiqueOutfit\\(state\\.economy, state\\.wardrobe, item\\.outfitId\\)/);
+  assert.match(main, /state\\.wardrobe = purchase\\.wardrobe/);
+  assert.match(main, /state\\.economy = purchase\\.economy/);
   assert.match(main, /id="boutique-modal"/);
 });
