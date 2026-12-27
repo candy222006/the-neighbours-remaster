@@ -60,12 +60,19 @@ test('restoring a valid active visit raises its household high-water counter', (
 });
 
 
-test('a neighbour visit rolls its action ledger forward when a period advances into a new day', () => {
+test('all time advances while a neighbour visit is active keep its snapshot on the current day', () => {
+  const syncStart = main.indexOf('function advanceWorldTimeWithinNeighbourHomeVisit(): void');
+  const syncEnd = main.indexOf('\nfunction performNeighbourHomeAction', syncStart);
+  const sync = main.slice(syncStart, syncEnd);
+  assert.match(sync, /state\.world = advanceWorldTime\(state\.world\)/);
+  assert.match(sync, /activeNeighbourVisit\.dayIndex !== state\.world\.dayIndex/);
+  assert.match(sync, /activeNeighbourVisit = \{ \.\.\.activeNeighbourVisit, dayIndex: state\.world\.dayIndex, completedActions: \[\] \}/);
+
   const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
   const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
-  const action = main.slice(actionStart, actionEnd);
-  const advance = action.indexOf('state.world = advanceWorldTime(state.world);');
-  const rollover = action.indexOf('activeNeighbourVisit = { ...activeNeighbourVisit, dayIndex: state.world.dayIndex, completedActions: [] };');
-  assert.ok(advance >= 0 && rollover > advance, 'the visit day and action ledger must roll forward after the world clock advances');
-  assert.match(action.slice(advance, rollover), /activeNeighbourVisit\.dayIndex !== state\.world\.dayIndex/);
+  assert.match(main.slice(actionStart, actionEnd), /advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
+
+  const arcStart = main.indexOf('function openCharacterArc(event: CharacterArcEvent): void');
+  const arcEnd = main.indexOf('\nfunction spendTimeWithPerson', arcStart);
+  assert.match(main.slice(arcStart, arcEnd), /if \(state\.mode === 'free-roam'\) advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
 });
