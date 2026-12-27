@@ -55,10 +55,12 @@ The route below is arranged chronologically. The windows are editorial proposals
 | Fri 26 Jun, evening | C2-21 — The work that cannot be promised | Kiran separates an observation, a report and a professional inspection; Devika's wording concern is not a second meeting. |
 | Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
 | Sat 27 Jun, evening | C2-37 — The hour after the first try | Tara and Candy discuss one modest observation after rehearsal and Tara's decision to stop revising alone. |
-| Sun 28 Jun, morning | C2-28 — Quiet-view segment | Meera may be available for the morning comparison; the segment completes within the morning period. |
+| Sun 28 Jun, morning | C2-28 — Quiet-view segment, or optional C2-41 — The road Kabir wants to keep | The green-path route may include Meera; the Shetty-home alternative gives Deepa and Kabir a child-led household scene. Both complete within the morning period. |
 | Sun 28 Jun, afternoon | C2-28 — Busy-view segment | Candy's independent square visit can run even if the morning segment was missed; a noticeboard note supplies a truthful recap. |
 | Sun 28 Jun, evening | C2-32 — The hour when nobody stops | Ajja and Ajji share an ordinary quiet evening with Candy on the veranda. |
 | After Sun 28 Jun | C2-14 — The square after the conversation | Existing date-boundary close; absorb only route-accurate reflection from C2-40. |
+
+**Optional alternate route:** C2-41 is a Sunday-morning Shetty-home scene with Deepa and Kabir. It is an alternative to the green-path morning segment of C2-28, not an extra mandatory stop and not included in the 19,626-word standalone mainline count. The Sunday-afternoon C2-28 segment remains independently available after either morning choice.
 
 **Integrated candidates — not separate encounters:** C2-18 is folded into C2-22; C2-27 into C2-37; C2-30 into C2-24; C2-31 into C2-22; C2-33 into C2-21; C2-34 into C2-19; C2-35 into C2-25; C2-38 and C2-39 into C2-28; C2-40 into C2-14. These IDs remain cross-references only and must not create extra schedule triggers.
 
@@ -1102,7 +1104,8 @@ The two periods have not produced one perfect answer. They have given the reside
 
 **Safe resume and continuity rules:**
 - Morning and afternoon are separate scene triggers. The morning segment completes within the morning period; it never waits for the afternoon.
-- The afternoon segment can run whether or not the morning segment was seen. If the morning segment was missed, the noticeboard note supplies a neutral summary without claiming Candy witnessed it.
+- The player may take the green-path morning segment or the optional Shetty-home C2-41 route with Deepa and Kabir. Do not require both in the same period.
+- The afternoon segment can run after either morning route or if the morning was missed. If the morning segment was missed, the noticeboard note supplies a neutral summary without claiming Candy witnessed it.
 - If Meera is unavailable, the morning remains a Candy-only comparison. Do not spawn her outside her scheduled window.
 - The selected afternoon choice is the resident's provisional next step, not a permanent layout flag or a repair status.
 - C2-38 and C2-39 are absorbed here. They must not create extra encounters or repeat the same bench discussion.
