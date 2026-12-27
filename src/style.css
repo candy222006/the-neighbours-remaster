@@ -1180,3 +1180,47 @@
 }
 
 .settings-card button:disabled,.settings-card input:disabled,.settings-card select:disabled{opacity:.42;cursor:not-allowed}
+
+/* Character development profile */
+.character-profile-modal{padding:clamp(8px,2.5vw,24px);background:linear-gradient(135deg,#07100dd9,#111b16ed)}
+.character-profile-card{width:min(820px,100%);max-height:90%;padding:clamp(16px,3vw,28px);overflow:auto;border:1px solid #d5bd9855;background:linear-gradient(145deg,#28382f,#19261f 68%,#142019);box-shadow:0 24px 90px #0009}
+.character-profile-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:17px}
+.character-profile-kicker{display:block;color:#c6a77e;font-size:9px;font-weight:800;letter-spacing:.18em}
+.character-profile-header h2{margin:5px 0 3px;color:#f4e9d9;font-family:Georgia,serif;font-size:clamp(25px,4vw,34px);font-weight:400}
+.character-profile-header p{margin:0;color:#aeb9ac;font-size:11px}
+.character-profile-header>button{width:40px;height:40px;flex:0 0 auto;border:1px solid #ffffff25;border-radius:50%;background:#ffffff08;color:#f0e6d7;font-size:22px}
+.character-xp-card{display:grid;gap:9px;padding:15px 17px;border:1px solid #ffffff1c;background:#0d191355}
+.character-xp-card>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.character-xp-card>div:first-child span{color:#b6c0b2;font-size:9px;font-weight:800;letter-spacing:.12em}
+.character-xp-card>div:first-child strong{color:#e4c69e;font-family:Georgia,serif;font-size:18px;font-weight:400}
+.character-xp-card>small{color:#aeb9ac;font-size:9px;letter-spacing:.08em}
+.character-xp-track,.character-stat-track{height:6px;overflow:hidden;background:#ffffff18}
+.character-xp-track span,.character-stat-track span{display:block;height:100%;background:linear-gradient(90deg,#b48d63,#e2c69d);transition:width .25s ease}
+.character-profile-tabs{display:flex;gap:7px;overflow-x:auto;padding:15px 0 12px;border-bottom:1px solid #ffffff20}
+.character-profile-tab{min-height:42px;flex:0 0 auto;padding:0 15px;border:1px solid #ffffff1d;background:#ffffff06;color:#aeb9ac;font-size:9px;font-weight:800;letter-spacing:.12em}
+.character-profile-tab.is-active{border-color:#d1b18888;background:#c6a77b20;color:#f1dfc5}
+.character-profile-panel{padding-top:16px}
+.character-profile-panel[hidden]{display:none!important}
+.character-profile-intro{margin-bottom:13px}
+.character-profile-intro span{color:#c6a77e;font-size:9px;font-weight:800;letter-spacing:.16em}
+.character-profile-intro p{margin:5px 0 0;color:#aeb9ac;font-size:10px;line-height:1.5}
+.character-stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.character-stat-card{display:grid;gap:8px;min-width:0;padding:12px 13px;border:1px solid #ffffff19;background:#0d191333}
+.character-stat-heading{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.character-stat-heading strong{color:#f0e6d7;font-size:11px;font-weight:650}
+.character-stat-heading span{flex:0 0 auto;color:#e0c29a;font-size:10px;font-variant-numeric:tabular-nums}
+.character-stat-card small{color:#9eaa9d;font-size:9px;line-height:1.45}
+.character-stat-track{height:5px}
+.character-need-card[data-direction="low"] .character-stat-track span{background:linear-gradient(90deg,#b48d63,#c58d70)}
+.character-need-card[data-direction="high"] .character-stat-track span{background:linear-gradient(90deg,#8caa8a,#c6b58a)}
+.character-needs-note{margin:13px 0 0;color:#9eaa9d;font-size:9px;line-height:1.5}
+.character-profile-footer{display:flex;justify-content:space-between;gap:10px;margin-top:16px;padding-top:12px;border-top:1px solid #ffffff1b;color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.1em}
+.character-profile-tab:focus-visible,.character-profile-header>button:focus-visible{outline:2px solid #e8c99d;outline-offset:3px}
+@media(max-width:600px){
+  .character-profile-card{max-height:93%;padding:14px}
+  .character-profile-tabs{gap:5px}
+  .character-profile-tab{min-height:44px;padding:0 10px;font-size:8px}
+  .character-stat-grid{grid-template-columns:1fr}
+  .character-profile-footer{flex-direction:column}
+}
+@media(hover:none) and (pointer:coarse){.character-profile-tab{min-height:44px}}
