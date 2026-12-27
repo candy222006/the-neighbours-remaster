@@ -44,6 +44,19 @@ The emotional movement is **recognition → change without loss → choice → s
 
 ---
 
+## Chapter-level choice map — 28 December 2026
+
+Keep four player-facing choice moments for the final chapter:
+
+- **C7-07 — Rohan's evening is already full:** Candy answers the invitation honestly; no answer is treated as rejection.
+- **C7-12 — The grandparents' separate afternoons:** Candy chooses his own use of the morning, including the option to make another plan.
+- **C7-18 — The afternoon Candy keeps:** the final open afternoon remains a genuine player-directed choice, with no “correct” growth answer.
+- **C7-19 — A week of your own:** one closing reflection choice about what Candy wants to carry forward. It must not demand a career, education, move-out or permanent-stay decision.
+
+Every other provisional CHOICE block is dialogue variation, not a player prompt. The ending should feel like a conversation winding down, not a final questionnaire.
+
+---
+
 # ACT I — A ROUTINE IS NOT A PROMISE
 
 ## C7-01 — February looks ordinary
@@ -67,7 +80,7 @@ The conversation turns to the way the house has settled into a rhythm. Candy kno
 
 Ajji asks whether Candy has eaten. Ajja asks whether he has somewhere to go today. The questions are ordinary, not an invitation to account for every hour.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask Ajja where he might walk.**  
   **AJJA:** I will see how the weather looks. I don't need to decide now.
 - **Ask Ajji what she is finishing.**  
@@ -114,7 +127,7 @@ She has a new brief on the table, but she has not accepted it yet. She is writin
 
 She says the questions can make her sound less accommodating at the beginning, but they save both sides from pretending that every request can fit.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask whether clients ever dislike the questions.**  
   **ANANYA:** Sometimes. Usually they come back with better information. If someone wants me to promise before they explain the work, I need to know why.
 - **Ask whether she misses saying yes immediately.**  
@@ -155,7 +168,7 @@ Meera says the monsoon essay taught her that a project can have a shape without 
 
 **MEERA:** I used to think finishing a project meant I had to stop thinking about it. Now I think I can leave it finished and still notice what I missed.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask whether she will publish the new set.**  
   **MEERA:** I don't know. I may keep it private. Not every collection needs an audience.
 - **Ask whether she is still taking paid assignments.**  
@@ -190,7 +203,7 @@ Devika has been spending some time on an interest unrelated to her work. It may 
 
 She laughs at herself. She says the point is not to become good quickly; she wants to have something in her week that does not depend on competence or responsibility.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask whether she enjoys it anyway.  
   **DEVIKA:** More than I expected.
 - Offer advice.  
@@ -219,7 +232,7 @@ She is looking at a new brief or deciding what kind of work she wants to pursue 
 
 She says she wants to try a project where she has more control over the initial idea, but she is not sure whether she is ready to defend every choice.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask what she would like to make.**  
   She explains the purpose and the kind of response she hopes the viewer will have. She keeps the exact subject undecided until she has tested the idea.
 - **Ask whether she wants more feedback or more independence.**  
@@ -256,7 +269,7 @@ Kabir's cardboard model town is no longer the centre of his attention. It may st
 
 He says the bridge was fun, but he has a new idea. He might come back to the town later.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask what the new idea is.  
   Kabir explains it with enthusiasm, even if the explanation changes halfway through.
 - Ask whether he misses the old project.  
@@ -335,7 +348,7 @@ She plays two versions of a short section for Candy. One keeps her original tran
 
 She admits another member's suggestion improves one part, even though she did not like hearing it at first. She had heard it as a judgement on the whole arrangement rather than a comment on one transition.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask what she wants to contribute.**  
   **TARA:** I want to shape the music. I can help with planning, but I don't want planning to replace the reason I joined.
 - **Ask whether she will accept the larger role.**  
@@ -366,7 +379,7 @@ Deepa is working in her garden. A few plants she once considered sharing have be
 
 She says she has learned to offer what she genuinely has spare, not what she thinks a neighbourly person is supposed to give.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask which plant she likes most.  
   She points one out and explains why it has done well.
 - Ask whether she still exchanges cuttings with Ajji.  
@@ -404,7 +417,7 @@ Sandeep is sorting a few work notes before putting them away. He mentions that l
 
 He says the same applies to family plans, but he does not turn it into advice for Candy unless asked.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask whether he enjoys the unpredictability.  
   **SANDEEP:** Some days. Other days I enjoy a plan that stays put.
 - Ask whether he finds it difficult to stop working.  
@@ -425,7 +438,7 @@ Kiran has finished a demanding work period and is taking an evening without chec
 
 He asks Candy whether he has found anything in the town that he likes doing simply because he likes it.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Mention a recurring place or activity Candy has actually visited.
 - Say you are still exploring.
 - Ask what Kiran does when he is not working.
@@ -479,7 +492,7 @@ If Candy stays with Ajji, she shows him the part of the garden she has been work
 
 If Candy makes another plan, both grandparents accept it. Ajja says he will be back later. Ajji says the plants will still be here if Candy wants to see them another day.
 
-**CHOICE DETAIL**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Join Ajja: Candy spends time with him without becoming responsible for the route.
 - Stay with Ajji: the conversation can continue or fall quiet without becoming a gardening task.
 - Make another plan: the grandparents do not interpret his choice as a rejection.
@@ -495,7 +508,7 @@ A family call arrives. The content varies only according to the established call
 
 They ask how Candy's days have been. Candy can describe the neighbourhood, mention a person he has spent time with, or say that he has mostly been keeping to himself.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Talk about a routine that has become familiar.
 - Mention something that changed recently.
 - Keep the conversation light and ask about their week.
@@ -525,7 +538,7 @@ Ajja has a paper calendar open on the veranda table. There are a few marks on it
 
 He asks what Candy wants from the week: not what he should achieve, or what he should finish before the campaign ends, but what he would like an ordinary day to contain.
 
-**CHOICE — How do you want to approach the week?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Keep one familiar routine.**  
   Candy names a place he returns to, a time of day he likes, or something small such as having tea before deciding where to go. Ajja asks what makes him return to it. Candy may say it is comfortable, that he knows what to expect, or that he likes seeing who happens to be there. Ajja accepts any answer.
@@ -574,7 +587,7 @@ They discuss the neighbourhood as it has become familiar: which places Candy ret
 
 Candy can say he would like to stay, say he has somewhere else to be, or suggest meeting another day.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Stay for a while.**  
   **CANDY:** Sure. I have time.  
   **ROHAN:** Good. Then you can help me decide whether this place makes its tea too strong.  
@@ -609,7 +622,7 @@ If Candy has often visited the tea stall, the scene may begin with the familiar 
 
 The thought is used only if it fits the player's actual visit history. Otherwise the narration stays neutral: the place is recognisable, and Candy can decide whether to stay.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Stay for a little while.**  
   Candy notices one small detail that would have been easy to miss on a first visit.
 - **Speak to someone who is actually available.**  
@@ -656,7 +669,7 @@ Ananya laughs. Meera says she is keeping a few prints for herself and has stoppe
 
 Candy joins them or stays nearby. Nobody asks him to provide a final opinion on the square.
 
-**CHOICE — How do you spend the overlap?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask Ananya what she notices about the layout now.**  
   She points out one place where the route is clearer and one detail she would still watch. She does not propose another redesign.
@@ -673,7 +686,7 @@ A resident passes through and greets them. The conversation pauses, then resumes
 
 The afternoon matters because the people in it have lives that touch without becoming one shared schedule. They can talk, disagree about a chair, exchange a few observations and then go on with their own plans.
 
-**CHOICE — When do you leave?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Leave after the conversation.**  
   The three residents return to their own afternoon. Nobody asks Candy to stay.
@@ -723,32 +736,19 @@ The afternoon ends without a message telling Candy that this was his last chance
 **Window:** Friday evening, 30 April 2027; main story anchor and authored campaign close.  
 **Location:** Grandparents' home, veranda.  
 **Cast:** Ajja, Ajji; Candy.  
-**Thread:** The final authored day belongs to Candy, and the house continues after the story ends.
+**Thread:** The final evening gives the day a quiet ending without turning the campaign close into a verdict on Candy's life.
 
-The day has been left open. There is no scheduled gathering and no message asking Candy to attend something. Ajji asks whether he is going out. Candy can say yes, say no, or say he has not decided.
+Candy returns from the afternoon, or comes downstairs after spending it at home. The house has carried on while he was elsewhere. Ajja has put away the newspaper; Ajji is checking whether the veranda light needs to be switched on. Neither asks for a report of where he went.
 
-**CHOICE — How do you spend the afternoon?**
+**AJJI:** Was the afternoon all right?
 
-- **Go somewhere familiar.**  
-  Candy chooses an established place he has visited before. The route feels easier because he knows where the turns are, but the conversation or small observation is different from the last time.
-- **Visit someone who is available.**  
-  Candy chooses a resident whose actual schedule allows the visit. The conversation is ordinary and current; it does not force a final confession or promise.
-- **Stay home for the afternoon.**  
-  Ajji brings tea to the veranda. Ajja continues reading. Candy can sit with them or spend the time alone. The house remains active around him without requiring him to join every conversation.
-- **Leave the afternoon undecided.**  
-  Candy does not need to fill the day simply because it is open. He can decide later, or let the afternoon pass quietly.
-
-The scene reflects the player's choice rather than rewarding one option as the correct sign of growth. If Candy goes out, he returns when he is ready. If he stays, the light changes across the veranda. If he visits someone, only that resident's actual conversation and availability are used.
-
-That evening, Ajja puts away the newspaper. Ajji checks the veranda once. A light is left on in the room where Candy has been staying. Nobody gathers for a final speech.
-
-**AJJA:** Was it a good afternoon?
-
-Candy can say it was, say it was ordinary, or say he is not sure yet. Ajja accepts each answer.
+Candy can answer in his own words. If he stayed home, there is no need to pretend he had an outing. If he visited someone, the grandparents do not ask him to summarise the relationship. If he left the afternoon open, that is a complete answer too.
 
 **AJJA:** Good. Not every day has to explain itself.
 
-Ajja asks whether Candy found a routine he wants to keep. Ajji asks whether he found something he would rather not repeat. The question is not a test of how much he has changed.
+They sit for a little while. The conversation moves through ordinary things: a change in the weather, a neighbour Ajja has not seen recently, something Ajji wants to finish in the garden. Nothing is arranged as a farewell. The campaign is ending for the player; the household is not ending its life.
+
+Ajja asks whether Candy has found anything in the neighbourhood that he would like to return to. Ajji asks whether there is a routine he wants to keep, or one he has decided does not suit him. They are curious, not conducting an assessment.
 
 **CHOICE — What do you want to carry forward?**
 
@@ -764,15 +764,13 @@ Ajja asks whether Candy found a routine he wants to keep. Ajji asks whether he f
 
 If Candy brings up what comes next, the grandparents do not demand a career plan, an education decision, a move-out date or a promise to stay. Ajja says he can share practical thoughts if Candy asks, but Candy is the one who has to live his choices. Ajji says that "for now" is a real amount of time.
 
-The radio continues inside. Ajji asks whether Candy wants more tea. Ajja folds the newspaper and looks towards the lane. The house has not been rearranged to mark an ending. Tomorrow will have its own small decisions: an errand, a walk if the weather holds, a meal that needs one ingredient. The grandparents have plans that do not depend on Candy, and they have made room for his.
+The radio continues inside. Ajji asks whether Candy wants more tea. Ajja folds the newspaper and looks towards the lane. Tomorrow will have its own small decisions: an errand, a walk if the weather holds, a meal that needs one ingredient. The grandparents have plans that do not depend on Candy, and they have made room for his.
 
 **CANDY (thought):** I had arrived thinking I was staying somewhere. Somewhere along the way, the days stopped feeling like time between other plans. They became my days too. Not because every person knew me, or because every story had an ending. Because I had begun to choose what I wanted to return to. And because the people here had kept choosing their own lives while making room for mine.
 
 The authored campaign ends. The world does not. Free-roam continues with the established routines, relationships and unresolved possibilities. No relationship is declared complete merely because the chapter has ended.
 
 **Final continuity rule:** The ending may reflect Candy's demonstrated familiarity, but must not claim that every character arc was completed, every resident was met, or every optional scene was seen. It closes the authored campaign without closing the neighbourhood.
-
-
 
 ## Main-story presentation additions
 
