@@ -506,7 +506,7 @@ The neighbourhood has carried on while I have been doing other things. The squar
 
 **Shared closing narration:**
 
-I know which part of the shade moves first in the evening. I have seen people disagree about a small place and still come back to it the next week. If I met Meera, add her specific photography callback; if I met Devika, add her specific question about who agreed to a rule; if I met Ananya, add her specific design disagreement callback. Never include a named callback for someone Candy has not met.
+I know which part of the shade moves first in the evening. I have seen people disagree about a small place and still come back to it the next week. Add Meera's photography reflection only when a supporting consent or photo-sequence flag exists; add Devika's reflection only when her boundary or agreement flags exist; and add Ananya's design reflection only when a supporting arc flag exists. Meeting a resident alone is not enough to claim a meaningful callback. Never include a named reflection for someone Candy has not met.
 
 A place does not become familiar all at once. Sometimes it happens because you see the same people disagree, then see them come back the next week and try again.
 
