@@ -76,3 +76,21 @@ test('all time advances while a neighbour visit is active keep its snapshot on t
   const arcEnd = main.indexOf('\nfunction spendTimeWithPerson', arcStart);
   assert.match(main.slice(arcStart, arcEnd), /if \(state\.mode === 'free-roam'\) advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
 });
+
+
+test('successful home interactions save the updated active visit after any time advance', () => {
+  const saveStart = main.indexOf('function save(quiet = false): void');
+  const saveEnd = main.indexOf('\nfunction restoreSave', saveStart);
+  const save = main.slice(saveStart, saveEnd);
+  assert.match(save, /state\.activeNeighbourVisit = getNeighbourHomeVisitSnapshot\(activeNeighbourVisit\)/);
+  assert.ok(save.indexOf('state.activeNeighbourVisit = getNeighbourHomeVisitSnapshot(activeNeighbourVisit)') < save.indexOf('localStorage.setItem(slotStorageKey(activeSlotId)'));
+
+  const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
+  const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
+  const action = main.slice(actionStart, actionEnd);
+  const timeGate = action.indexOf('if (neighbourHomeActionConsumesTime(action)) {');
+  const timeGateEnd = action.indexOf('\n  }', timeGate);
+  const saveCall = action.indexOf('save(true);');
+  assert.ok(timeGate >= 0 && timeGateEnd > timeGate && saveCall > timeGateEnd, 'all successful actions save after the optional time advance, including no-cost actions');
+  assert.ok(action.indexOf('activeNeighbourVisit = result.state') < saveCall, 'the updated visit state must be saved');
+});
