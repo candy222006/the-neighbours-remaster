@@ -185,9 +185,9 @@ The town is beginning to feel less like a map I have to memorise and more like a
 
 ## C2-17 — A photograph can wait
 
-**Provisional window:** Wednesday 17 June, afternoon.  
-**Location:** Green walking path and the edge of the town square.  
-**Cast:** Meera, if scheduled and already introduced; otherwise a self-contained first-person observation with no attributed conversation.  
+**Provisional window:** Wednesday 17 June, morning.  
+**Location:** Green path, where Meera is scheduled to look for local details and natural light.  
+**Cast:** Meera, if already introduced; otherwise a self-contained first-person observation with no attributed conversation.  
 **Mainline role:** Establish what a photograph can document, what it cannot prove, and why consent is separate from support for the shared-space trial.
 
 Meera stands just beyond the tree's shade with her camera in one hand. The lens cap is still on. She has chosen a place where she can see the bench and most of the walking path without standing in anyone's way.
