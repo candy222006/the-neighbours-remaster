@@ -1,15 +1,18 @@
-## Current handoff override — 27 December 2026 (first-draft writing benchmark reached)
+## Current handoff override — 27 December 2026 (first-draft benchmark met; initial consolidation audit added)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
-- **Campaign material:** seven chapter screenplay documents, **forty-one companion/expansion files** across Chapters Two–Seven, and one campaign mainline expansion draft.
+- **Campaign material:** seven master chapter scripts, 41 companion/expansion files across Chapters Two–Seven, and one campaign mainline expansion draft.
 - **Companion total:** **294 additional scenes / 96,834 raw words across 41 files**.
-- **Mainline expansion draft:** `docs/CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` contains 17 mainline candidate scenes plus extended dialogue branches, approximately 11,632 raw words / 10,810 story-body words. These are draft candidates to integrate selectively, not extra scenes to stack onto equivalent master-script scenes.
-- **Recounted working first-draft total:** approximately **152,888 raw document words** and **116,944 story-body words**, exceeding the 115,200 benchmark by approximately **1,744 words**. This consistent measure counts scene sections from the seven master scripts, all 41 companion files and the mainline expansion draft. It includes dialogue (including bold speaker lines), choice text and stage directions, while excluding headings, metadata and integration-note sections. It is not a clean player-facing dialogue count or proof of normal-route playtime.
-- **Preflight inventory corrections:** duplicate companion IDs were corrected before runtime integration: Chapter Four sixth-pass scenes are now `C4-U01`–`C4-U08` (rather than colliding with second-pass `C4-SX` IDs), and Chapter Six sixth-pass scenes are now `C6-U01`–`C6-U06` (rather than colliding with third-pass `C6-T` IDs). Documentation-only renames; no runtime IDs changed.
-- **Next:** begin the consolidated continuity, route-accessibility, missed-scene recovery, knowledge-boundary and pacing audit. Integrate companion material selectively; do not preserve redundant scenes merely to retain the word count.
+- **Mainline expansion draft:** `docs/CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` contains 17 distinct mainline candidate scenes plus extended dialogue branches, approximately 11,632 raw / 10,810 story-body words. Treat these as replacement/expansion candidates, not as additional scenes to stack on equivalent master-script scenes.
+- **Working first-draft total:** approximately **152,888 raw document words** and **116,944 story-body words**, 1,744 above the 115,200 benchmark. This scene-body measure includes dialogue (including bold speaker lines), choice text and stage directions, and excludes headings, metadata and integration-note sections. It is not a clean player-facing dialogue count or proof of normal-route playtime.
+- **Initial audit:** `docs/NARRATIVE-CONSOLIDATION-AUDIT.md` records chapter inventory, repeated-beat clusters, Chapter Two resolver/route facts, date gaps and the limits on route/playtime claims. This is an initial editorial audit, not a complete line-by-line or playtest certification.
+- **Preflight ID corrections:** Chapter Four sixth-pass scenes now use `C4-U01`–`C4-U08`; Chapter Six sixth-pass scenes now use `C6-U01`–`C6-U06`. These avoid collisions with earlier passes; no runtime IDs changed.
+- **Next:** consolidate repeated material selectively, starting with Chapter Three's Ananya/Meera threads, Chapter Four's Nandini project, Chapter Five's shared-space/Kabir threads, Chapter Six's outing and Chapter Seven's repeated closure beats. Then build route/knowledge matrices before exact schedule/flag integration.
 - **Scope:** documentation-only. No runtime scenes, flags, schedules, save data, features or assets changed. No playthrough, Android validation or playtime result is claimed.
 
 ## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
+
+
 
 
 
