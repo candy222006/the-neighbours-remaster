@@ -1,3 +1,13 @@
+## Current handoff override — 28 December 2026 (Rohan scene converted to continuous dialogue)
+
+- **C2-26 — A game without a host:** rewritten as one continuous, menu-free encounter. Candy and Rohan play a short round, talk about group hosting and responsibility, and leave the friendship open to another game or conversation without a scheduled commitment.
+- The four C2-58 invitation outcomes remain mutually exclusive and are used only as one conditional callback. If C2-58 was missed, C2-26 remains self-contained. No new flag, runtime key, system or schedule was added.
+- Updated docs/CHAPTER-2-SCRIPT.md and the Rohan continuity entry in docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md.
+- **Choice cadence remains:** Chapter Two 5; Chapter Three 3; Chapter Four 3; Chapter Five 2; Chapter Six 3; Chapter Seven 4. The remaining first-draft response variants are not player prompts and will be converted to flowing dialogue as consolidation proceeds.
+- **Next:** continue the mandatory route expansion and convert the highest-value ordinary scenes from branching response variants into natural dialogue. The Chapter Two 5–6-hour target and whole-campaign eight-hour normal-playthrough target remain unmet.
+- **Scope:** narrative screenplay/documentation only. No runtime implementation, automated tests, Android build, APK, device test or playthrough was performed in this turn.
+
+
 ## Current handoff override — 28 December 2026 (Chapter Two dialogue-choice consolidation)
 
 - **Chapter Two choice map:** five intended player-facing moments remain: C2-28 (reversible shared-space next step), C2-43 (Devika's agreement boundary), C2-47 (Meera's consent decision), C2-58 (Rohan's invitation approach), and C2-60 (Isha's design perspective).
