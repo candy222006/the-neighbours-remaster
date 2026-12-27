@@ -1114,3 +1114,67 @@
   .title-primary:active,.title-continue:active{transform:scale(.99)}
 }
 .title-backdrop img{user-select:none;-webkit-user-drag:none}
+
+
+/* Settings: a compact, game-native preferences panel with a separate testing area. */
+.settings-modal{padding:clamp(10px,2.5vw,28px);background:linear-gradient(135deg,#07100dcc,#101a16e8)}
+.settings-card{width:min(760px,100%);max-height:88%;padding:clamp(18px,3vw,30px);border:1px solid #d9c19b55;background:linear-gradient(145deg,#26362d 0%,#1b2821 55%,#17221d 100%);box-shadow:0 24px 90px #0009}
+.settings-header{margin-bottom:18px!important}
+.settings-kicker,.settings-section-heading>span,.settings-cheat-heading>div>span,.settings-developer-intro>span{display:block;color:#c5a77e;font-size:9px;font-weight:800;letter-spacing:.18em}
+.settings-header h2{margin-top:5px!important;font-size:clamp(25px,4vw,34px)!important}
+.settings-header>button{width:40px;height:40px;border:1px solid #ffffff24!important;border-radius:50%;background:#ffffff08!important}
+.settings-tabs{display:flex;gap:7px;overflow-x:auto;padding:0 0 13px;border-bottom:1px solid #ffffff20}
+.settings-tab{flex:0 0 auto;min-height:42px;padding:0 16px;border:1px solid #ffffff18;background:#ffffff05;color:#aeb8aa;font-size:9px;font-weight:800;letter-spacing:.12em}
+.settings-tab.is-active{border-color:#d1b18888;background:linear-gradient(110deg,#c6a77b25,#c6a77b0a);color:#f1dfc5}
+.settings-panel{display:grid;gap:16px;padding-top:18px}
+.settings-panel[hidden]{display:none!important}
+.settings-section{padding:17px;border:1px solid #ffffff1c;background:#0d191333}
+.settings-section-heading{margin-bottom:14px}
+.settings-section-heading p,.settings-developer-intro p{margin:6px 0 0;color:#aeb9ac;font-size:11px;line-height:1.55}
+.settings-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0;border-top:1px solid #ffffff16}
+.settings-copy{display:grid;gap:5px;min-width:0}
+.settings-copy strong,.settings-toggle strong{color:#f0e6d7;font-size:12px;font-weight:650}
+.settings-copy small,.settings-toggle small{color:#9eaa9d;font-size:10px;line-height:1.5}
+.settings-row select,.settings-relationship-controls select,.settings-money-controls input{min-width:145px;min-height:42px;padding:9px 12px;border:1px solid #ffffff2b;border-radius:2px;background:#17251e;color:#f2eadf;font-size:12px}
+.settings-slot-card{padding:14px 17px;border-left:2px solid #b99a70;background:#ffffff08}
+.settings-slot-card p{margin:7px 0 0;padding:0;border:0;color:#aeb8aa;font-family:inherit;font-size:10px;line-height:1.5}
+.settings-slot-note{margin:0;color:#d7bc94;font-size:9px;font-weight:800;letter-spacing:.13em}
+.settings-toggle{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-top:1px solid #ffffff16}
+.settings-toggle>span{display:grid;gap:5px}
+.settings-toggle input{width:20px;height:20px;flex:0 0 auto;accent-color:#c9aa80}
+.settings-developer-intro{padding:0 2px 2px}
+.settings-cheat-card{padding:17px;border:1px solid #ffffff20;background:linear-gradient(130deg,#101c17aa,#0b1511aa)}
+.settings-cheat-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.settings-cheat-heading h3{margin:5px 0 0;color:#f1e4d1;font-family:Georgia,serif;font-size:20px;font-weight:400}
+.settings-cheat-heading>strong{color:#e1c39b;font-family:Georgia,serif;font-size:20px;font-weight:400}
+.settings-cheat-card>p{margin:9px 0 14px;padding:0;border:0;color:#aab5a8;font-family:inherit;font-size:10px;line-height:1.5}
+.settings-money-controls{display:grid;grid-template-columns:1fr minmax(110px,150px) auto;align-items:center;gap:9px}
+.settings-input-label{color:#c6cfc1;font-size:10px;font-weight:700;letter-spacing:.05em}
+.settings-money-controls input{min-width:0;width:100%}
+.settings-action-button{min-height:42px;padding:0 16px;border:1px solid #c7a77c99;background:#c7a77c1b;color:#f0dec4;font-size:9px;font-weight:800;letter-spacing:.12em}
+.settings-action-button:hover,.settings-quick-actions button:hover{background:#c7a77c32;border-color:#d9b98f}
+.settings-quick-actions{display:flex;gap:8px;margin-top:10px}
+.settings-quick-actions button{min-height:36px;padding:0 12px;border:1px solid #ffffff20;background:#ffffff08;color:#d5c4aa;font-size:10px}
+.settings-relationship-controls{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px;align-items:center}
+.settings-relationship-controls select{width:100%;min-width:0}
+.settings-relationship-controls input[type=range]{grid-column:1 / -1;width:100%;accent-color:#c9aa80}
+.settings-relationship-controls .settings-input-label[for=cheat-relationship-value]{grid-column:1 / -1;display:flex;justify-content:space-between}
+.settings-relationship-controls .settings-action-button{grid-column:1 / -1}
+.settings-cheat-footnote{margin:0!important;padding:0!important;border:0!important;color:#9ca99b!important;font-family:inherit!important;font-size:10px!important;line-height:1.5!important}
+.settings-tab:focus-visible,.settings-action-button:focus-visible,.settings-quick-actions button:focus-visible{outline:2px solid #e8c99d;outline-offset:3px}
+@media(max-width:600px){
+  .settings-modal{padding:8px}
+  .settings-card{max-height:92%;padding:15px}
+  .settings-tab{min-height:40px;padding:0 12px;font-size:8px}
+  .settings-row{align-items:flex-start;flex-direction:column;gap:9px}
+  .settings-row select{width:100%}
+  .settings-money-controls{grid-template-columns:1fr 1fr}
+  .settings-money-controls .settings-input-label{grid-column:1 / -1}
+  .settings-money-controls .settings-action-button{grid-column:1 / -1}
+  .settings-relationship-controls{grid-template-columns:1fr}
+  .settings-relationship-controls .settings-input-label[for=cheat-relationship-value],.settings-relationship-controls input[type=range],.settings-relationship-controls .settings-action-button{grid-column:1}
+  .settings-quick-actions{flex-wrap:wrap}
+}
+@media(hover:none) and (pointer:coarse){
+  .settings-tab,.settings-action-button,.settings-quick-actions button{min-height:44px}
+}
