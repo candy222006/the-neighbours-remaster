@@ -317,3 +317,29 @@ test('the integrated resolver exposes each single-resident shared-space lead aft
     assert.equal(trial?.character, resident, resident + ' trial lead');
   }
 });
+
+
+test('shared-space scenes include resident-to-resident exchanges only for people Candy has met', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const groupFlags = ['met-ananya', 'met-meera', 'met-devika'];
+  const opening = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', groupFlags, 2);
+  assert.match(opening.text, /Ananya tilts the sketchbook towards Meera/);
+  assert.match(opening.text, /Devika taps the blank space beneath the noticeboard sketch/);
+  assert.match(opening.text, /Meera asks whether the photographs could help residents compare the layouts/);
+
+  const trial = arc.getSharedSpaceArcEvent(
+    'SATURDAY', 'AFTERNOON', 'square',
+    [...groupFlags, 'c2-shared-space-1-complete'], 3
+  );
+  assert.match(trial.text, /Ananya measures the gap beside the bench/);
+  assert.match(trial.text, /Devika checks the wording on the temporary notice/);
+  assert.match(trial.text, /Meera offers to make a second set of photographs/);
+
+  const ananyaOnly = arc.getSharedSpaceArcEvent('SATURDAY', 'AFTERNOON', 'square', ['met-ananya'], 2);
+  assert.doesNotMatch(ananyaOnly.text, /Meera|Devika/);
+  const ananyaMeera = arc.getSharedSpaceArcEvent(
+    'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'met-meera'], 2
+  );
+  assert.match(ananyaMeera.text, /Ananya tilts the sketchbook towards Meera/);
+  assert.doesNotMatch(ananyaMeera.text, /Devika/);
+});

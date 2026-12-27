@@ -453,6 +453,8 @@ Ananya checks the distance between the bench and the path. Kiran's earlier safet
 
 A resident asks whether the bench can stay where it is. Another says the path is clearer. Someone else points out that the noticeboard still needs a cover when the rain comes sideways.
 
+When two or more of the three core residents have already been met and are scheduled at the square, the trial includes their own exchange rather than making Candy the only person they address. Ananya checks the physical layout with Meera, who tests the walking line against what she observes; Devika keeps the temporary notice distinct from a binding agreement; Meera and Devika agree that photographs can document a trial but cannot imply resident approval. Each exchange is omitted when either participant has not been introduced. The single-resident versions remain self-contained.
+
 **Player choices:**
 
 1. Support keeping the clear path as the first priority.  

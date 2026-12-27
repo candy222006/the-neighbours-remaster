@@ -1457,3 +1457,13 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Scope:** test-only addition to `tests/chapter-two-callbacks.test.mjs` plus this handoff. No runtime or dialogue changes.
 - **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
 - **Next:** verify CI; continue the Chapter Two route and pacing audit.
+
+## Current handoff override — 27 December 2026 (Chapter Two shared-space ensemble writing pass)
+
+- **Branch:** `story/chapter-two-shared-space-ensemble-dialogue`, based on current main after PR #216.
+- **Narrative finding:** the shared-square opening and trial had conditional observations for Ananya, Meera and Devika, but their runtime dialogue still largely addressed Candy through one selected lead. The scene promised a resident discussion more than it staged one.
+- **Change:** added conditional resident-to-resident exchanges for Ananya/Meera, Ananya/Devika and Meera/Devika in both stages. Their dialogue reflects their distinct concerns: physical access and layout, consent and documentation, and the difference between a reversible trial and a binding agreement. Exchanges appear only when both residents have been met; single-resident versions remain self-contained.
+- **Files:** `src/story/arcs/shared-space.ts`, `tests/chapter-two-shared-space.test.mjs`, `docs/CHAPTER-2-SCRIPT.md`, this handoff.
+- **Verification:** regression coverage added for the three-person ensemble, both stages, a two-person combination and a single-resident fallback. Exact-head CI has not yet run. No manual playthrough or device test claimed.
+- **Scope:** story/dialogue and tests/documentation only; no gameplay schedule, relationship effects, flags, save schema or UI changes.
+- **Next:** review route-level Chapter Two content depth and expand another central character sequence without making optional scenes mandatory.
