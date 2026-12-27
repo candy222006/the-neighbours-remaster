@@ -676,3 +676,11 @@ Review of the first #267 draft caught a real integration issue before review: th
 - Static source audit confirms zero remaining HOME_ROOMS references in src/main.ts, three getRoomNavigationOptions references and two resolveRoomNavigation references (imports plus both navigation flows). The old direct HOME_ROOMS filter is gone.
 - PR #267 remains a five-file stacked change based on #256, reports mergeable, and has no PR workflow run because its base is not main. No local automated test execution, combined build, manual playthrough or Android-device test is claimed.
 - The correction uses the same resolver for both the grandparents' seven-room explorer and all five neighbour-home explorers; the registries remain the only room-content sources.
+
+### Phase 1 home-action feedback correction — 27 Dec 2026
+
+A further source audit found that the shared neighbour-home action fallback constructed gerunds by appending `ing` to the action ID. This produced the misspelling “siting” for `sit` and generic feedback that ignored the selected hotspot. Corrected on PR #267: sit now produces natural “settle in” feedback; help and play receive explicit action-specific fallback wording tied to the selected hotspot. Authored hotspot responses still take precedence, and the existing time-cost rule remains unchanged (talk/sit/help/play advance one period; look/browse do not).
+
+- Added a regression assertion in `tests/story.test.mjs` for the natural sit/help/play fallback wording and removal of the broken suffix construction.
+- Updated PR #267 exact head: `48114fbd7aa2cb5bdd2d64bc12229767b3dfad60`.
+- PR remains mergeable and stacked on #256. No workflow run is available for its non-main base. No automated test execution, combined build, manual playthrough or Android-device test is claimed.
