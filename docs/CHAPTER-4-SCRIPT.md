@@ -44,7 +44,7 @@ The emotional movement is **anticipation → assumption → adjustment → hones
 
 ## C4-01 — A date that works for now
 
-**Window:** Week One, Monday or Tuesday evening.  
+**Window:** Week One, Monday or Tuesday evening; main story anchor.  
 **Location:** Grandparents' home, veranda.  
 **Cast:** Ajja, Ajji, Candy.  
 **Thread:** The family visit begins as a possibility, not a calendar full of obligations.
@@ -814,7 +814,7 @@ She saves the draft and puts the phone down. The activity has a clearer question
 
 ## C4-19 — A shape people can actually attend
 
-**Window:** Week Six, Monday morning, after C4-13.  
+**Window:** Week Six, Monday morning, after C4-13; main story anchor.  
 **Location:** Nayak home.  
 **Cast:** Kavitha; Candy. Deepa's response is in the existing one-to-one message thread; she is not physically present.  
 **Thread:** Kavitha turns the earlier disagreement into a practical draft without claiming that the school has approved or held the activity.
@@ -981,7 +981,7 @@ Ajja settles with his newspaper. Candy can stay or leave. The scene should allow
 
 ## C4-20 — Work that fits inside a week
 
-**Window:** Week Seven, Monday evening, after C4-12.  
+**Window:** Week Seven, Monday evening, after C4-12; main story anchor.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
 **Thread:** Meera begins the narrower paid assignment and sees what the compromise actually costs.
@@ -1138,7 +1138,7 @@ The evening closes with people choosing their own clocks while remaining close t
 
 ## C4-18 — What stays after a visit
 
-**Window:** Sunday night, 27 September 2026; chapter close.  
+**Window:** Sunday night, 27 September 2026; main story close.  
 **Location:** Grandparents' home, veranda and kitchen.  
 **Cast:** Ajja, Ajji; Candy.  
 **Thread:** The family visit ends, and the house returns to its own rhythm without treating the quiet as loss.
