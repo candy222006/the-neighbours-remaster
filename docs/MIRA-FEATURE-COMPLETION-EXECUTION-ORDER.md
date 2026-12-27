@@ -694,3 +694,18 @@ A deeper source audit of the stacked #267 branch found that `neighbour-home-visi
 - Existing `validateNeighbourHomes()` coverage already checks every neighbour-home graph for unique rooms/hotspots, valid reciprocal edges, arrival-room reachability and authored hotspot/action integrity. The grandparents graph validator covers the equivalent reciprocal/reachability/hotspot checks for all seven rooms.
 - Updated #267 exact head: `b420e260bdef14d1aafeca2e17f89bbebb45db75`. GitHub reports the stacked PR open, draft and mergeable; #256 remains open/draft and has no Avi review. #267 remains ten commits ahead/zero behind #256's branch.
 - PR #267 still has no PR workflow run because its base is not `main`. No local test execution, combined build, manual playthrough or Android-device test is claimed. No merge made; Avi approval remains required.
+
+
+### Phase 1 home-visit persistence audit — 27 Dec 2026
+
+The next pass confirmed the two authored pets (Bhoora and Malli) belong only to the grandparents' household and have deterministic routines in valid existing rooms; no pet/story content changes were needed. The existing pet tests cover identities, routines across all four periods, deterministic co-presence and optional interactions.
+
+A real save-state gap was found in neighbour-home visits: a visit had a save-friendly snapshot helper, but the main save/load path never used it. Leaving/reloading mid-visit therefore discarded the current household room and in-visit daily action history. Corrected on #267:
+
+- Save slots now persist the active visit snapshot as an optional save field, preserving compatibility with older saves.
+- Restore validates the saved home, room, current world day, current world location and invitation/family access before reopening the visit. Invalid or stale snapshots safely fall back to no active visit.
+- Room transitions save after the transition; continuing/loading a valid free-roam save reopens the home exploration panel in the saved room.
+- If a meaningful action advances the world into a new day, the active visit's day index and daily action keys reset together, so the next day's actions are available and the snapshot remains restorable.
+- Added unit coverage for valid restoration, action-history retention, wrong-day/malformed snapshots and invitation-only room access, plus source-level save/load wiring assertions.
+
+Latest #267 exact head at the time of this update: `d0032212dfefd9294e846640d1ce71782186a365` (21 commits ahead/0 behind #256, six changed files, GitHub reports mergeable). PR remains draft and stacked on #256. No Avi review/approval, CI run, local test/build, manual playthrough or Android-device test is claimed. No merge made.
