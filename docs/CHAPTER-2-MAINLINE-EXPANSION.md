@@ -738,9 +738,11 @@ The temporary arrangement has not stopped them passing. It has made one of them 
 
 I remember the morning view. The same space looks different now.
 
+The bench has shifted a little from where it began. Someone has moved it to make room for a bag, then left it in a position that still keeps the route open. Nobody has called a meeting to correct it. The adjustment is small, and the space is still usable.
+
 The residents' notes are short. One describes the route near the occupied bench. Another records that the notice was easy to see from the entrance but harder to read from the green-path side. A third says the open patch remained useful after the afternoon became busy.
 
-The notes do not say that everyone agrees. They describe what happened.
+The notes do not say that everyone agrees. They describe what happened. The residents have learned that the bench can move a little without becoming a new rule, provided the walking route remains clear. The exact position is still adjustable; the point is not to freeze the square in a diagram.
 
 **CHOICE**
 
@@ -760,7 +762,11 @@ If Candy chooses not to contribute, the residents still review the notes and agr
 
 The next step is written in plain language. It is a note of what the residents intend to try, not a permanent instruction. The surface concern remains separate and still needs the appropriate inspection route. The trial has not solved drainage or created a maintenance duty.
 
-The two visits have not produced one perfect answer. They have given the residents something more useful: a shared description of what changes between a quiet hour and a busy one, and a small next step they can explain to someone who preferred another option.
+The residents settle on a modest arrangement: keep a clear route, preserve a usable place to sit, and leave the exact bench position open to small adjustments. The open patch remains free rather than being assigned a permanent purpose. The notice describes the temporary arrangement without promising that nobody will ever need to move the bench again.
+
+If Candy supported the clear route as the first priority, the note records that priority plainly while keeping the seat usable. If he supported the shaded place, the note records the need to preserve a comfortable seat without blocking the route. If he chose to wait, the exact position remains provisional for another short period. If he declined to contribute, the residents still make the same practical decision from the observations they have.
+
+The two visits have not produced one perfect answer. They have given the residents something more useful: a shared description of what changes between a quiet hour and a busy one, and a modest arrangement they can use tomorrow without appointing anyone to supervise it.
 
 
 
