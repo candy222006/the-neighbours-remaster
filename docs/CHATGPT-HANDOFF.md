@@ -1,16 +1,17 @@
-## Current handoff override — 27 December 2026 (first-draft benchmark met; route gap quantified)
+## Current handoff override — 27 December 2026 (mainline expansion pass)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
 - **Campaign material:** seven master chapter scripts, 41 companion/expansion files across Chapters Two–Seven, and one campaign mainline expansion draft.
-- **Companion total:** **294 additional scenes / 96,834 raw words across 41 files**.
-- **Mainline expansion draft:** `docs/CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` contains 17 distinct mainline candidate scenes plus extended dialogue branches, approximately 11,632 raw / 10,810 story-body words. Treat these as replacement/expansion candidates, not as additional scenes to stack on equivalent master-script scenes.
-- **Recounted working first-draft total:** approximately **154,318 raw document words** and **118,261 story-body words**, 3,061 above the 115,200 benchmark. This scene-body measure includes dialogue (including bold speaker lines), choice text and stage directions, and excludes headings, metadata and integration-note sections. It is not a clean player-facing dialogue count or proof of normal-route playtime.
-- **Initial audit:** `docs/NARRATIVE-CONSOLIDATION-AUDIT.md` records chapter inventory, repeated-beat clusters, Chapter Two resolver/route facts, date gaps and route/playtime evidence limits.
-- **Route/knowledge plan:** `docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md` records each chapter's intended mainline spine, required knowledge/recovery, current Chapter Two schedule windows and cross-chapter acceptance gates.
-- **Route-length finding:** current mandatory scene-body estimate is approximately **12,530 words** using Chapter One's shortest declared path, or **20,038 words** using its longest declared path (about 52–84 minutes at 240 wpm; an upper estimate because mandatory scene counts include choice branches and stage directions). The eight-hour normal-route target is not met. Most draft volume remains optional or unintegrated.
-- **Consolidation progress:** Chapter Three C3-11/C3-13/C3-14, Chapter Four C4-15/C4-17 and Chapter Five C5-14/C5-20 absorb selected mainline candidate beats. Redundant Chapter Two and Chapter Seven candidates were rejected as separate scenes; Chapter Six duplicates remain held.
-- **Next:** plan and write substantial, distinct mainline progression across Chapters Two–Seven; do not simply relabel optional scenes or use filler. Continue selective consolidation and route/knowledge mapping before runtime specifications.
-- **Scope:** documentation-only. No runtime scenes, flags, schedules, save data, features or assets changed. No playthrough, Android validation or playtime result is claimed.
+- **Companion total:** 294 additional scenes / 96,834 raw words across 41 files. The mainline expansion draft has 17 candidate scenes and extended branches; use these as replacement/expansion candidates, not duplicate scenes.
+- **Aggregate first-draft benchmark:** already exceeded the 115,200-word target in the previous consistent recount (at least 118,261 working story-body words). The current pass adds more master-script content; a full aggregate recount has not yet been rerun. The measure includes dialogue, choice text and stage directions, and excludes headings, metadata and integration notes. It is not proof of normal-route playtime.
+- **Current mainline estimate:** approximately **27,178 words** on Chapter One's shortest declared path, or **34,686 words** on its longest declared path (about 113–145 minutes at 240 wpm). This is an upper estimate because it includes choice branches and stage directions. The eight-hour normal-route target remains unmet.
+- **Chapter Three:** C3-06, C3-11 and C3-13 are now main-story anchors with missed-scene recaps; C3-17 completes Ananya's client-room handoff; C3-18 adds publication proof approval; C3-19 completes Isha's design proof; C3-20 gives Tara/Rohan's rehearsal a practical stopping point. Meera's central essay sequence remains mainline.
+- **Chapter Four:** C4-04/C4-12/C4-20 make Meera's narrower paid assignment a mainline progression; C4-07 is Lakshmi's mainline walk; C4-13/C4-19 carry Deepa/Kavitha's school-community plan to a proposed format; C4-15 makes Nandini's project explanation accessible in the mainline. The family visit remains non-crisis and flexible.
+- **Chapter Five:** C5-14's responsibility disagreement and C5-17's attended/missed aftermath are mainline; no fixed rota, permanent host, caretaker or recurring event is created.
+- **Chapter Six:** C6-05/C6-06 make both grandparents' memories mainline; C6-13 is the outing aftermath. Their outing remains a single chosen event, not a recurring schedule.
+- **Chapter Seven:** C7-14/C7-17/C7-18 have expanded choices and variable-cast resident interactions; Isha and Tara remain friendship-only.
+- **Scope:** screenplay and narrative-planning documentation only. No runtime scene keys, flags, schedules, resolver behaviour or save data changed. Chapters Three–Seven remain unimplemented.
+- **Next:** continue substantial mainline writing and route development; the current normal route is still far below eight hours. Do not use free-roam, errands or repetitive padding to close the gap. No playthrough, Android validation or playtime result is claimed.
 
 ## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
 
