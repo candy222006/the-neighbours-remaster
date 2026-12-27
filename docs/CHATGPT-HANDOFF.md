@@ -1396,12 +1396,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 
 ## Current handoff override — 27 December 2026 (Meera callback privacy-boundary continuity, mainline rebase)
 
-- **Branch:** `story/meera-callback-boundary-mainline`, based on main `f1fa8667758d4cbbc03081ae0f4491770e6d74a0` after PR #204 merged.
+- **PR:** #207 merged to main as `c34a93448a1caa57fe24807cf539b736de7f4312`.
 - **Audit finding:** C2-13's Meera callback reflected her consent and sequence choices but ignored whether Candy had crossed and repaired a personal privacy boundary in her earlier arc.
-- **Correction:** the callback keeps prints angled towards Meera while a crossed boundary remains unrepaired; after an apology/accepted boundary or supported professional boundary, she lets Candy look through the prints again. With no prior boundary issue, the prints remain in view without inventing conflict.
+- **Correction:** the callback keeps prints angled towards Meera while a crossed boundary remains unrepaired. Only explicit apology/acceptance choices reopen access; later support or a creative alternative does not erase the breach. With no prior boundary issue, the prints remain in view without inventing conflict.
 - **Files:** `src/story/arcs/chapter-two-callbacks.ts`, `tests/chapter-two-meera-callback-boundary.test.mjs`, this handoff.
-- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
-- **Next:** verify exact-head CI, then continue the remaining Chapter Two continuity audit.
+- **Verification:** exact-head PR CI #52081851441 passed all 451 tests, story/relationship validation, TypeScript checking and production build. No manual playthrough or Android-device test claimed.
+- **Next:** continue the remaining Chapter Two route, knowledge and pacing audit.
 
 
 ## Current handoff override — 27 December 2026 (Meera callback repair-state correction)
@@ -1410,5 +1410,5 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Review correction:** supporting Meera's later consent standard or offering a creative alternative does not by itself repair an earlier crossed privacy boundary. Only the explicit apology or acceptance choices (`meera-arc-apologised`, `meera-arc-accepted-boundary`) reopen the prints in C2-13.
 - **Regression coverage:** crossed-boundary + supported-boundary and crossed-boundary + creative-alternative remain guarded in both callback windows; explicit apology/acceptance reopen access; no-conflict baseline remains unchanged.
 - **Files:** `src/story/arcs/chapter-two-callbacks.ts`, `tests/chapter-two-meera-callback-boundary.test.mjs`, this handoff.
-- **Verification:** new exact-head CI pending. No manual playthrough or Android-device test claimed.
-- **Next:** verify PR #207 exact-head CI and continue remaining Chapter Two route/knowledge audit.
+- **Verification:** PR #207 exact-head CI #52081851441 passed all 451 tests, TypeScript checking and production build; merged to main as `c34a93448a1caa57fe24807cf539b736de7f4312`. No manual playthrough or Android-device test claimed.
+- **Next:** continue remaining Chapter Two route/knowledge audit.
