@@ -709,3 +709,10 @@ The latest content additions are C2-19 (Ananya's home/family rhythm), C2-26 (coo
 - **C2-53:** aligned all four writer-only dialogue variations with the continuity contract. Devika independently sends a short acknowledgment and reviews the actual question the next morning in every variation; Candy's response changes tone only. This removes a hidden outcome branch.
 - **C2-42:** reviewed for distinct personal consequence. Deepa's own school-work observations, her plant-care boundaries and her refusal to assume public-space maintenance already give the scene a clear arc. No expansion was added because more shade/plant explanation would repeat the square discussion.
 - **Route update:** C2-53's variation block increased by five net manuscript words. Current selected-branch route text is 39,273 shortest / 39,641 representative / 39,996 longest; full-section inventory is 50,562 words. This is a screenplay estimate, not runtime verification.
+
+
+## C2-59 and C2-53 review — 28 December 2026
+
+- **C2-53:** corrected the four non-menu dialogue variations so each converges on Devika's independent decision to acknowledge the message and review the actual question tomorrow. Candy's response changes tone only; no hidden choice or outcome flag is implied.
+- **C2-42:** reviewed and left unchanged. Deepa's school-folder perspective, her distinction between private plant care and public-space maintenance, and her refusal to promise daily care already provide a distinct personal consequence. More material would repeat the shade/plant discussion.
+- **C2-59:** reviewed and left unchanged for now. Meera's professional decision is explicit, the original delivery remains intact, extra work requires a separate scope and realistic timeline, and she returns to a personal photograph unrelated to the shared-space record or C2-61's monsoon essay. Additional expansion would currently repeat the same boundary rather than add a new consequence.
