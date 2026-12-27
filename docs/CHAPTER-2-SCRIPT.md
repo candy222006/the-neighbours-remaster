@@ -3320,6 +3320,87 @@ When we reach the gate, he checks the time and says he will read the newspaper b
 
 ---
 
+## C2-57 — A call that isn't a report
+
+**Provisional window:** Sunday 21 June, evening.  
+**Location:** Grandparents' home, in the sitting room or veranda.  
+**Cast:** Lakshmi (Amma) and Nandini by phone; Candy. Appa is not assumed to join the call.  
+**Mainline role:** Give the family relationship a substantial, accessible beat during the longer stay without turning the call into a daily status report. Let Amma and Nandini have their own lives and questions. This is separate from the optional multi-stage call arcs; it does not complete or replace any of those stages.
+
+The house has settled into its evening rhythm. Ajji is finishing something in the kitchen, and Ajja has taken his newspaper to the veranda. My phone lights up with Amma's name.
+
+I answer from the sitting room. Nandini is already beside her on the video call, leaning into the edge of the frame.
+
+**NANDINI:** There he is. The temporary resident.
+
+**CANDY:** Temporary?
+
+**NANDINI:** You have been there a week. I need a more official title.
+
+Amma tells her not to start. She asks whether the call is coming through clearly and adjusts the phone so both of them fit on the screen. They are at home in Bengaluru. A half-folded cloth and a steel tumbler sit on the table beside them; the evening has not stopped just because they are calling.
+
+**AMMA:** We thought we'd call properly today. The short messages are useful, but they don't tell us much.
+
+She does not ask for a list of places Candy has visited or people he has met. She asks whether the longer stay is beginning to feel different from the usual short visit.
+
+**AMMA:** When you came for a week, you were always looking at the calendar. This time you don't have to fit everything into two or three days.
+
+I say it is different, though I am still learning which parts of the day belong to which people. Some places are familiar from childhood. The way people use them now is not.
+
+Nandini asks whether the neighbourhood has changed or whether Candy is only noticing it because he has more time.
+
+**NANDINI:** Maybe both. You used to come home and say you went to the shop and then came back. Now you're learning which person is at the shop and when.
+
+**CANDY:** That sounds like a very detailed report.
+
+**NANDINI:** I'm trying to understand the research.
+
+Amma laughs and asks Nandini to let him answer in his own way. She says the point of the stay was never to collect experiences or prove that he could become part of a place. His grandparents wanted more time with him, and he wanted to spend it with them. Everything else could happen naturally.
+
+**AMMA:** If you have a good day, tell us. If you have an ordinary day, that's also a day. You don't need to make it sound interesting for us.
+
+**CHOICE — What do you tell them about the week?**
+
+- **Tell them about one person or place that has started to feel familiar.**  
+  Candy can describe the tea stall, the market, the square or a resident he has spoken with. He does not need to claim a friendship or say he knows the neighbourhood well.  
+  Amma listens and asks one practical question about the place. Nandini wants to know what the person was like, not just what happened. They are interested without turning the story into a list of achievements.
+
+- **Admit that some days still feel unfamiliar.**  
+  **CANDY:** I know the roads, but I don't always know what people are doing or whether I'm interrupting.  
+  Amma says that is normal when a short visit becomes a longer stay. She reminds him that he can ask, observe or leave people to their plans. Nandini says she still feels that way when she visits a place where everyone else already knows the routine. Neither treats the uncertainty as a problem that needs fixing.
+
+- **Ask what has been happening at home.**  
+  The conversation turns towards them. Amma mentions an ordinary piece of work she has been putting off and says she finally made time for it. Nandini talks about a few ideas she has been collecting for her course, though she has not decided which ones are worth developing. She is not asking Candy to solve the project. She is still at the stage where she is deciding what interests her.
+
+- **Keep it light and let Nandini tease you.**  
+  **CANDY:** I have been promoted from visitor to temporary resident. I expect the title to come with benefits.  
+  **NANDINI:** You get the same benefits as before. You still have to listen when Ajji tells you to eat.  
+  Amma says that part of the arrangement is non-negotiable. The teasing stays familiar and easy; nobody uses it to dismiss the fact that the stay is longer.
+
+Nandini asks whether Candy has found a place he would take them if they came to visit. If he has described the market, the café or the lake, she asks which one he would choose first. If he has not named a place, she says they can decide when they are there. She does not assume a date or ask him to organise the visit.
+
+Amma says they may come down later in the year if work and Nandini's plans allow. It is a possibility, not a promise. She does not ask Candy to reserve a weekend or make arrangements with the grandparents.
+
+**AMMA:** We'll see when it works. No need to plan the whole thing tonight.
+
+Nandini asks whether Ajja and Ajji are nearby. I say they are in the house. Amma asks me to tell them she called, and Nandini adds that she wants to hear about the lake walk when she visits. It is a simple message, not a new task.
+
+The call has lasted longer than the usual check-in. Nobody has asked me to account for every afternoon, and nobody has tried to turn the stay into a project. Amma and Nandini have shared a little of their own week, too.
+
+Before hanging up, Nandini leans closer to the camera.
+
+**NANDINI:** Don't become so local that you forget us.
+
+**CANDY:** I was planning to forget the Wi-Fi password first.
+
+She laughs. Amma tells us both to stop and says goodnight.
+
+I put the phone down. Ajji asks whether that was Amma. I say yes and pass on her message. Ajji answers that she will call back when she has a quiet minute. She does not stop what she is doing to make a performance of the call.
+
+The house returns to its ordinary evening. The conversation has not changed the plan for the stay. It has made the distance between two homes feel a little less like a separation and a little more like two parts of the same week.
+
+**Continuity:** This is a one-time mainline family conversation, separate from the optional multi-stage calls. It does not set any optional call-stage flags, promise a family visit date, or assume Appa joined. Amma and Nandini retain their own independent plans. The later Chapter Four visit remains subject to its established schedule and is not guaranteed by this conversation.
+
 ## C2-56 — Ravi uncle remembers the house
 
 **Provisional window:** Tuesday 16 June, evening.  
