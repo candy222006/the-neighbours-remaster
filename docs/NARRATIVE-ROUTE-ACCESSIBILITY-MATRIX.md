@@ -211,5 +211,7 @@ This is a screenplay-level interaction contract, not a claim that Chapters Three
 
 ### Chapter Two choice cadence — 28 December 2026
 
+The screenplay-level Chapter Two choice map keeps seven consequential moments: the two existing shared-space anchors C2-01 and C2-12, plus C2-28, C2-43, C2-47, C2-58 and C2-60. The first two use the legacy PLAYER CHOICES format; the remaining five use CHOICE markers. Secondary prompt-style follow-ups in C2-22, C2-43, C2-44, C2-46, C2-47 and C2-49 have been rewritten as continuous dialogue. Remaining FLOWING DIALOGUE VARIATIONS are author-only alternatives, not player prompts.
+
 The Chapter Two choice map keeps seven consequential moments: C2-01 and C2-12 are the two shared-space anchor choices, with five additional screenplay choice moments at C2-28, C2-43, C2-47, C2-58 and C2-60. The script expresses the first two with its existing PLAYER CHOICES format and the other five with CHOICE markers. Ordinary conversation variants are not additional player prompts. This is a screenplay target, not a claim that all seven are implemented in the current runtime.
 
