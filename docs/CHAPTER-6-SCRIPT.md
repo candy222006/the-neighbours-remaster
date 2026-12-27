@@ -44,7 +44,7 @@ The emotional movement is **remembering → comparing → choosing → sharing w
 # ACT I — THE SEASON CHANGES THE RHYTHM
 
 ## C6-01 — The calendar turns
-**Window:** Week One, early December.  
+**Window:** Monday evening, 7 December 2026; optional.  
 **Location:** Grandparents' home, veranda.  
 **Cast:** Ajja, Ajji, Candy.
 
@@ -73,7 +73,7 @@ Ajja says they used to go out together during the last week of the year. The rou
 The scene plants a memory without making it a quest.
 
 ## C6-02 — A different kind of holiday rhythm
-**Window:** Week One, main story anchor.  
+**Window:** Thursday evening, 3 December 2026; main story anchor.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy; household members only where naturally available.
 
@@ -108,7 +108,7 @@ If Candy asks about a neighbour visit, Ananya says she may invite someone for te
 She closes the calendar and leaves one square blank. It is not a secret plan. It is simply space she has decided not to fill yet.
 
 ## C6-03 — The place after closing
-**Window:** Week Two, optional.  
+**Window:** Wednesday morning, 9 December 2026; optional.  
 **Location:** An already-established town location Meera has photographed; choose the location from her actual prior work.  
 **Cast:** Meera; Candy only if invited or present by a valid scene setup.
 
@@ -129,7 +129,7 @@ She is considering whether to include a new image in a later personal sequence. 
 The scene belongs to Meera's practice, not a new commission.
 
 ## C6-04 — A day Devika keeps
-**Window:** Week Two or Three, main story anchor.  
+**Window:** Thursday evening, 10 December 2026; main story anchor.  
 **Location:** Devika's home or balcony.  
 **Cast:** Devika; Candy.
 
@@ -235,7 +235,7 @@ She does not ask Candy to tell Ajja what she said. She may speak to him herself 
 
 
 ## C6-06 — Ajja's version
-**Window:** Week Three, main story anchor.  
+**Window:** Sunday evening, 20 December 2026; main story anchor.  
 **Location:** Existing lakeside route or grandparents' veranda.  
 **Cast:** Ajja; Candy. This scene establishes his perspective without requiring Candy to have heard Ajji's account first.
 
@@ -281,7 +281,7 @@ He admits that he had begun thinking about the route before asking Ajji what she
 He puts the newspaper aside. The conversation does not resolve the outing; it gives him a more honest question to take to Ajji.
 
 ## C6-07 — A conversation without a verdict
-**Window:** Week Four, main story anchor.  
+**Window:** Tuesday evening, 22 December 2026; main story anchor.  
 **Location:** Grandparents' home, veranda.  
 **Cast:** Ajja, Ajji, Candy.
 
@@ -402,7 +402,7 @@ The scene reinforces that friendship does not require identical interests.
 
 ## C6-11 — The route changes
 
-**Window:** Final week of December, Monday 28 December 2026; main story anchor.  
+**Window:** Monday evening, 28 December 2026; main story anchor.  
 **Location:** Grandparents' home.  
 **Cast:** Ajja, Ajji; Candy.  
 **Thread:** They choose the outing they want now, rather than reproducing the old one.
@@ -460,7 +460,7 @@ The map stays open on the table. Ajja has not written a date beside it. The deci
 
 ## C6-12 — The outing itself
 
-**Window:** Final week of December, conditional on the grandparents choosing a suitable day after C6-11; main story anchor.  
+**Window:** Tuesday morning, 29 December 2026, conditional on suitable weather; main story anchor.  
 **Location:** An already-established lakeside route, market or another established short outing location selected for the actual weather.  
 **Cast:** Ajja and Ajji; Candy only if he chose to join.  
 **Thread:** The new outing becomes its own memory instead of a recreation of the old one.
@@ -510,7 +510,7 @@ They return when they are ready. The outing has not recreated the old day. It ha
 
 ## C6-13 — The day after
 
-**Window:** Morning after the outing, or the next suitable morning if weather postponed it; main story anchor.  
+**Window:** Wednesday morning, 30 December 2026, or the morning after a weather-postponed outing; main story anchor.  
 **Location:** Grandparents' home, veranda.  
 **Cast:** Ajja, Ajji; Candy. This scene is the outcome check whether or not Candy attended the outing.
 
@@ -552,7 +552,7 @@ The scene does not make Candy's attendance the measure of whether the outing mat
 
 
 ## C6-14 — A quiet evening with Devika
-**Window:** Early January, optional.  
+**Window:** Thursday evening, 7 January 2027; optional.  
 **Location:** Devika's home.  
 **Cast:** Devika; Candy.
 
