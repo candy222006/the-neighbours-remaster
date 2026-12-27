@@ -3,16 +3,22 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import ts from 'typescript';
 
-async function loadModule(path) {
+async function loadModule(path, importOverrides = {}) {
   const source = await readFile(new URL('../' + path, import.meta.url), 'utf8');
-  const javascript = ts.transpileModule(source, {
+  let javascript = ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
-  return import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  for (const [specifier, replacement] of Object.entries(importOverrides)) {
+    javascript = javascript.replaceAll(`'${specifier}'`, JSON.stringify(replacement));
+    javascript = javascript.replaceAll(`"${specifier}"`, JSON.stringify(replacement));
+  }
+  const url = 'data:text/javascript;base64,' + Buffer.from(javascript).toString('base64');
+  return { module: await import(url), url };
 }
 
-const youth = await loadModule('src/story/arcs/youth.ts');
-const world = await loadModule('src/world/daily-loop.ts');
+const { module: places, url: placesUrl } = await loadModule('src/world/places.ts');
+const { module: youth } = await loadModule('src/story/arcs/youth.ts');
+const { module: world } = await loadModule('src/world/daily-loop.ts', { './places': placesUrl });
 
 const paths = [
   {
