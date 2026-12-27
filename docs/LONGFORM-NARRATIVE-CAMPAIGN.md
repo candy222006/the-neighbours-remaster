@@ -1,17 +1,15 @@
 # THE NEIGHBOURS — Long-form Narrative Campaign Architecture
 
-## Campaign-wide writing directive — 27 December 2026 (consistent recount; target still in progress)
+## Campaign-wide writing directive — 27 December 2026 (first-draft target still in progress)
 
 The user's first-draft writing benchmark is **at least 115,200 authored story words**, calculated as 8 hours × 60 minutes × 240 words per minute. This is a content-drafting target, not a claim that a normal route currently delivers eight hours. The consolidated route/pacing acceptance check follows the first-draft writing stage.
 
-The production order remains explicit: **write the full campaign to the 115,200-word benchmark first, then perform the consolidated continuity, route-accessibility and pacing pass.** The previous consistent recount of the seven chapter scripts and twenty-six companion/expansion files gave 120,379 raw document words and a 96,708-word working story-body count. Two further files add twelve scenes / 4,219 raw words / 3,436 working story-body words. Updated totals are approximately **124,598 raw document words** and **100,144 story-body words**, leaving approximately **15,056 words** to the target on the working measure. The story-body filter excludes headings, metadata, integration notes, outcome ledgers and structural sections, but still includes stage directions. It is not a clean player-facing dialogue count or proof of route playtime.
+The production order remains explicit: **write the full campaign to the 115,200-word benchmark first, then perform the consolidated continuity, route-accessibility and pacing pass.** The current working measure is approximately **126,961 raw document words** and **102,089 story-body words**, leaving approximately **13,111 words** to the target. The story-body filter excludes headings, metadata, integration notes, outcome ledgers and structural sections, but still includes stage directions. It is not a clean player-facing dialogue count or proof of route playtime.
 
-The seven chapter scripts are `docs/CHAPTER-1-SCRIPT.md` through `docs/CHAPTER-7-SCRIPT.md`. Twenty-eight companion/expansion files add **231 scenes / 77,288 raw words**. The latest additions are:
-- `docs/CHAPTER-4-SEVENTH-PASS-STORY-DRAFT.md` — 6 scenes / 2,231 raw words / 1,766 working story-body words, adding brief Appa/Arjun contact during the family visit without turning them into parallel multi-week leads.
-- `docs/CHAPTER-3-SIXTH-PASS-STORY-DRAFT.md` — 6 scenes / 1,988 raw words / 1,670 working story-body words, adding concrete follow-through to Ananya's client-room design, Kiran's drawing revision and Deepa's school-administration work.
+The seven chapter scripts are `docs/CHAPTER-1-SCRIPT.md` through `docs/CHAPTER-7-SCRIPT.md`. Twenty-nine companion/expansion files add **237 scenes / 79,651 raw words**. The latest addition is:
+- `docs/CHAPTER-6-SIXTH-PASS-STORY-DRAFT.md` — 6 optional scenes / 2,363 raw words / approximately 1,945 working story-body words, adding distinct seasonal follow-through for the grandparents, Devika, Tara and Rohan, Kiran and Deepa, and Isha and Kabir.
 
 Continue adding meaningful story content until the working story-body count reaches at least 115,200 words. Do not use raw metadata, integration notes or repeated structure to close the gap. Once the writing target is met, consolidate companion scenes into the master scripts selectively, then audit the central story spine, route eligibility, missed-scene recovery, major character-arc accessibility and pacing. Do not claim normal-route playtime until route content is measured and playtested.
-
 ---
 
 **Status:** Production proposal; Chapter Two inclusion and 5–6-hour story-only target approved by the user on 27 December 2026; individual proposed scenes remain subject to canon/continuity review.  
