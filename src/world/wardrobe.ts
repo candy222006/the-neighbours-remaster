@@ -1,4 +1,4 @@
-export type OutfitId = 'everyday-cotton' | 'weekend-linen' | 'smart-casual';
+export type OutfitId = 'everyday-cotton' | 'weekend-linen' | 'smart-casual' | 'cotton-polo' | 'monsoon-overshirt' | 'indigo-weekend';
 
 export type WardrobeOutfit = {
   id: OutfitId;
@@ -42,6 +42,30 @@ export const WARDROBE_OUTFITS: readonly WardrobeOutfit[] = [
     pieces: ['Pale blue button-down shirt', 'Dark tailored trousers', 'Clean low-top shoes'],
     palette: 'Pale blue · dark slate',
     mood: 'Neat and understated'
+  },
+  {
+    id: 'cotton-polo',
+    name: 'Everyday polo set',
+    description: 'A soft cotton polo with easy straight-fit trousers for errands, an ordinary afternoon or a relaxed café stop.',
+    pieces: ['Dusty teal cotton polo', 'Stone-coloured straight-fit trousers', 'Neutral everyday sneakers'],
+    palette: 'Dusty teal · stone · off-white',
+    mood: 'Simple and comfortable'
+  },
+  {
+    id: 'monsoon-overshirt',
+    name: 'Monsoon overshirt',
+    description: 'A light overshirt layered over a plain tee, comfortable for a breezy wet-season day without feeling heavy.',
+    pieces: ['Muted rust cotton overshirt', 'Soft charcoal crew-neck tee', 'Dark olive casual trousers'],
+    palette: 'Rust · charcoal · olive',
+    mood: 'Layered and relaxed'
+  },
+  {
+    id: 'indigo-weekend',
+    name: 'Indigo weekend set',
+    description: 'A clean indigo shirt with relaxed dark trousers, a little neater than everyday wear but still easy to move in.',
+    pieces: ['Washed indigo casual shirt', 'Deep navy relaxed trousers', 'Canvas low-top shoes'],
+    palette: 'Washed indigo · navy · canvas',
+    mood: 'Quiet weekend style'
   }
 ];
 
