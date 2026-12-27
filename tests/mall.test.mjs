@@ -96,3 +96,47 @@ test('mall map re-entry, hours, save compatibility and compact landscape layout 
   assert.match(css, /@media\(max-height:520px\) and \(min-width:701px\)/);
   assert.match(css, /@media\(max-width:700px\)/);
 });
+
+
+test('every mall activity costs exactly one period and free browsing never charges the wallet', () => {
+  const freeActivities = ['mall-atrium-browse', 'mall-bookshop-browse', 'mall-rooftop-garden'];
+  const paidActivities = [
+    ['mall-matinee', 'matinee', 150],
+    ['mall-arcade-session', 'arcade-session', 80],
+    ['mall-photo-booth', 'photo-booth', 60],
+    ['mall-craft-workshop', 'craft-workshop', 120],
+    ['mall-mini-bowling', 'mini-bowling', 100]
+  ];
+  const start = { dayIndex: 7, week: 2, periodIndex: 1, locationId: 'mall', started: true };
+
+  assert.deepEqual(daily.activitiesAt('mall', 'AFTERNOON', []).map(item => item.id), []);
+  for (const activityId of freeActivities) {
+    const result = daily.performDailyActivity(start, activityId, ['visited-mall']);
+    assert.ok(result, activityId + ' should be available after discovery');
+    assert.equal(result.state.periodIndex, 2, activityId + ' should consume one period');
+  }
+  for (const [activityId, experienceId, price] of paidActivities) {
+    const result = daily.performDailyActivity(start, activityId, ['visited-mall']);
+    assert.ok(result, activityId + ' should be available after discovery');
+    assert.equal(result.state.periodIndex, 2, activityId + ' should consume one period');
+    const purchase = mall.purchaseMallExperience(economy.createEconomyState(500), experienceId);
+    assert.equal(purchase.ok, true, experienceId + ' should be purchasable with sufficient funds');
+    assert.equal(purchase.economy.wallet, 500 - price);
+    assert.equal(purchase.economy.transactions.length, 1);
+  }
+});
+
+test('mall location and visit history survive the existing normalisation and visit-flag contracts', async () => {
+  const restoredWorld = daily.normalizeWorldState({
+    dayIndex: 9, week: 2, periodIndex: 2, locationId: 'mall', started: true
+  });
+  assert.equal(restoredWorld.locationId, 'mall');
+
+  const visitsSource = await readFile(new URL('../src/world/public-place-visits.ts', import.meta.url), 'utf8');
+  const visits = await import(toUrl(await transpile(visitsSource)));
+  const first = visits.recordPublicPlaceVisit('mall', 9, 2, ['visited-mall']);
+  assert.equal(first.visitCount, 1);
+  const repeated = visits.recordPublicPlaceVisit('mall', 9, 2, first.flags);
+  assert.equal(repeated.visitCount, 1, 'reopening in the same in-game period must not double-count');
+  assert.equal(visits.getPublicPlaceVisitCount('mall', repeated.flags), 1);
+});

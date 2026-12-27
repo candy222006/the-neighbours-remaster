@@ -1,3 +1,7 @@
+## Greenway Mall — expanded activity verification coverage (27 December 2026)
+
+PR #198, `feature/greenway-mall`, adds a compact two-level town-centre destination with a cinema, arcade, bookshop, photo booth, craft workshop, mini-bowling corner and rooftop garden. Its five paid experiences use the shared economy ledger; three browsing/garden activities are free, and all eight consume one in-game period. Discovery costs one period, map re-entry is gated by the existing visit flag and business hours, and the destination uses the existing public-place visit tracking. This branch is stacked on PR #188, which fixes the first-discovery route for existing businesses. A follow-up expanded `tests/mall.test.mjs` to cover every activity's time cost, free/paid wallet behavior, location normalisation and same-period visit deduplication. PR #198 has no exact-head CI run yet because it targets the prerequisite branch. No local test execution, manual playthrough or Android-device test is claimed.
+
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
 PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.

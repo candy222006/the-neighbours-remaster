@@ -1,3 +1,11 @@
+## Current handoff override — 27 December 2026 (Greenway Mall regression coverage)
+
+- **Branch/PR:** `feature/greenway-mall`, PR #198, stacked on prerequisite PR #188 (`fix/mitra-first-discovery`).
+- **Scope:** expanded `tests/mall.test.mjs` to exercise all eight mall activities: free activities do not charge the wallet, each activity consumes exactly one period, all five paid activities use the shared transaction ledger, the mall location survives world-state normalisation, and repeated map visits are deduplicated within one in-game period.
+- **Runtime:** no runtime code, story, named NPC schedule, art, audio or save-schema change in this follow-up.
+- **Verification:** the branch remains stacked on #188, so an exact-head Actions run is not yet available for #198. PR #188's exact current head `46ee2147cd84bc0cf2a5d260559de946a29cd173` has successful Verify game run #52078590560. No local test execution, manual playthrough or Android-device test is claimed.
+- **Next:** after Avi reviews and approves the prerequisite, integrate/retarget the stack and run exact-head CI for the mall, barber and boating slices. No merge has been performed.
+ 
 ## Current handoff override — 27 December 2026 (wardrobe and Mitra Garments merged)
 
 - **Main baseline:** `7e3274736a718bda108d596d59305c0aa8365825`.
