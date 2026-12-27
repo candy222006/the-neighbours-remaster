@@ -1619,6 +1619,30 @@ Isha revises the layout. She makes the route diagram larger, keeps the word *tem
 
 She also replaces the broad maintenance sentence with the narrower request to keep the walking route clear. Devika's note stays beside the draft: a report is not a repair promise, and a temporary arrangement is not a permanent duty. The contact line remains blank until the residents decide whether there is a real channel to name.
 
+Isha prints the revised page in two sizes. The first is the size she would normally use for a noticeboard. The second is smaller, because she wants to see whether the page can remain readable without taking over the board.
+
+She places the larger version on the wall near the doorway and steps back. The heading is easy to read. The diagram is clearer, but the line showing the route still disappears where it crosses the bench. She thickens that section and moves the label to the side.
+
+Then she asks me to stand farther away and read the notice as if I were passing the board on my way somewhere else. I can read the heading and the temporary status. I can see the bench. I cannot read the smaller sentence about the contact method.
+
+**ISHA:** That's the part people will want when something goes wrong.
+
+She tries a second layout with the contact sentence moved higher. It becomes easier to read, but the diagram is pushed lower. She does not immediately decide which version is better.
+
+**ISHA:** I can make the contact line larger. But if there isn't a real contact route, making the blank space bigger doesn't solve anything.
+
+She asks whether she should leave the contact line out completely or explain that the residents are still deciding. Candy can say that a blank space may look like an error, that an unfinished contact route should be stated plainly, or that the notice should focus on the physical layout for now.
+
+- If Candy says a blank space may look like an error, Isha replaces the empty box with a short sentence: *A contact method for comments has not yet been agreed.*
+- If Candy says the unfinished route should be stated plainly, she keeps that sentence near the bottom and gives it enough space to read.
+- If Candy says the notice should focus on the layout, she keeps the contact question in the residents' draft note rather than on the public page. The notice still does not invent a person or channel.
+
+She pins both print sizes side by side for a moment and compares them from the doorway. The larger version is easier to read, but it takes more space. The smaller version fits neatly, but the route line and the temporary status become less obvious.
+
+**ISHA:** The page doesn't have to look elegant from here. It has to make sense to the person who sees it for five seconds.
+
+She chooses the larger version for the trial notice. The smaller version can remain in her folder as a reference. The decision is based on the reading distance, not on which page looks more finished on the table.
+
 I ask whether she is happy with it now.
 
 **ISHA:** I'm happier with the reading order. The content still has questions. That's not a design failure.
