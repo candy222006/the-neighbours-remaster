@@ -1625,3 +1625,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Chapter Two inventory:** 47 scene sections; 35 screenplay-designated main-story units; approximately 45,091 scene-body words; 12 optional/alternate sections. The 35-unit count includes branch text and stage directions, not a verified route count.
 - **Preliminary explicit-choice estimate:** shortest 21,241; average 25,461; longest 37,286 words (about 1h28m / 1h46m / 2h35m at 240 wpm). Not a verified route or playtest; conditional recovery text and runtime collisions remain unresolved. The 5–6-hour target is still far from met.
 - **Next:** expand distinct mainline character progression, then recalculate the shortest coherent route. No feature review or runtime implementation.
+
+
+## Current handoff override — 27 December 2026 (Rohan friendship progression)
+
+- **C2-58:** new mainline scene, Saturday 20 June evening at Nayak home. Rohan decides how to approach a future group-game invitation without managing everyone's evening.
+- **C2-26:** now has a light conditional callback to C2-58; it remains self-contained if C2-58 was missed. The later game with Candy is a smaller, unhosted interaction, not a group event.
+- **Chapter Two inventory:** 48 scene sections; 36 screenplay-designated main-story units; approximately 46,241 scene-body words; 12 optional/alternate sections. This is not a verified route count.
+- **Preliminary explicit-choice estimate:** shortest 21,776; average 26,106; longest 38,233 words (about 1h31m / 1h49m / 2h39m at 240 wpm). The approved 5–6-hour target remains unmet.
+- **Next:** continue distinct mainline character progressions and keep recalculating the actual shortest route. Story-only; no feature review or runtime implementation.
