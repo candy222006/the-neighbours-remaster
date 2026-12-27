@@ -1,3 +1,7 @@
+## Computer email client — 27 December 2026
+
+The computer now has a dedicated Coastline Mail app concept: inbox, starred, sent, drafts, archive and trash; generic system/library inbox messages; compose and save drafts; edit drafts; local send copies; reply, read/unread, star, archive, restore and permanent deletion. The mailbox is save-slot scoped using existing flags and works offline. It does not deliver externally or message story characters, and it does not advance world time. Draft PR and exact-head CI are pending.
+
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
 PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.

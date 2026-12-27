@@ -39,6 +39,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
+import { createComputerEmailId, deleteComputerEmail, getComputerEmails, MAX_EMAIL_ADDRESS, MAX_EMAIL_BODY, MAX_EMAIL_SUBJECT, moveComputerEmail, saveComputerEmails, updateComputerEmail, type ComputerEmail, type MailFolder } from './world/computer-email';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -208,7 +209,10 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 ];
 let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
 let selectedPhoneCalendarDay = '';
-let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' = 'desktop';
+let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' | 'email' = 'desktop';
+let activeComputerMailFolder: 'inbox' | 'starred' | 'sent' | 'drafts' | 'archive' | 'trash' = 'inbox';
+let selectedComputerMailId = '';
+let editingComputerMailId = '';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -3147,7 +3151,8 @@ function renderComputerDesktop(): void {
     { id: 'projects', title: 'PROJECTS', detail: 'Personal work and saved tasks', icon: '▤' },
     { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
     { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' },
-    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' }
+    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' },
+    { id: 'email', title: 'EMAIL', detail: 'Your offline personal mailbox', icon: '✉' }
   ] as const;
   for (const app of apps) {
     const button = document.createElement('button');
@@ -3181,7 +3186,7 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes'): void {
+function openComputerApp(appId: 'projects' | 'browser' | 'files' | 'notes' | 'email'): void {
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -3198,6 +3203,7 @@ function renderComputerApp(): void {
   else if (activeComputerApp === 'browser') renderComputerBrowser(content);
   else if (activeComputerApp === 'files') renderComputerFiles(content);
   else if (activeComputerApp === 'notes') renderComputerNotes(content);
+  else if (activeComputerApp === 'email') renderComputerEmail(content);
 }
 
 function renderComputerProjects(container: HTMLElement): void {
@@ -3229,6 +3235,286 @@ function renderComputerProjects(container: HTMLElement): void {
     });
     card.append(title, detail, action);
     container.append(card);
+  }
+}
+
+function renderComputerEmail(container: HTMLElement): void {
+  const emails = getComputerEmails(state.flags);
+  const unreadCount = emails.filter(email => email.folder === 'inbox' && email.unread).length;
+  const header = document.createElement('div');
+  header.className = 'computer-mail-header';
+  const heading = document.createElement('div');
+  const title = document.createElement('h3');
+  title.textContent = 'Coastline Mail';
+  const address = document.createElement('p');
+  address.textContent = 'CANDY@COASTLINE.MAIL · LOCAL OFFLINE MAILBOX';
+  heading.append(title, address);
+  const compose = document.createElement('button');
+  compose.type = 'button';
+  compose.textContent = '＋ COMPOSE';
+  compose.addEventListener('click', () => { editingComputerMailId = ''; selectedComputerMailId = ''; renderComputerMailCompose(container); });
+  header.append(heading, compose);
+  container.append(header);
+
+  const layout = document.createElement('div');
+  layout.className = 'computer-mail-layout';
+  const sidebar = document.createElement('nav');
+  sidebar.className = 'computer-mail-folders';
+  sidebar.setAttribute('aria-label', 'Email folders');
+  const folders: { id: typeof activeComputerMailFolder; label: string; count?: number }[] = [
+    { id: 'inbox', label: 'Inbox', count: unreadCount },
+    { id: 'starred', label: 'Starred' },
+    { id: 'sent', label: 'Sent' },
+    { id: 'drafts', label: 'Drafts' },
+    { id: 'archive', label: 'Archive' },
+    { id: 'trash', label: 'Trash' }
+  ];
+  for (const folder of folders) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'computer-mail-folder' + (activeComputerMailFolder === folder.id ? ' is-active' : '');
+    button.textContent = folder.label + (folder.count ? ' · ' + folder.count : '');
+    button.addEventListener('click', () => { activeComputerMailFolder = folder.id; selectedComputerMailId = ''; editingComputerMailId = ''; renderComputerApp(); });
+    sidebar.append(button);
+  }
+  layout.append(sidebar);
+  const panel = document.createElement('section');
+  panel.className = 'computer-mail-panel';
+  const selected = emails.find(email => email.id === selectedComputerMailId && (activeComputerMailFolder === 'starred' ? email.starred && email.folder !== 'trash' : email.folder === activeComputerMailFolder));
+  if (selected && !editingComputerMailId) {
+    const actions = document.createElement('div');
+    actions.className = 'computer-mail-actions';
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.textContent = '← MESSAGE LIST';
+    back.addEventListener('click', () => { selectedComputerMailId = ''; renderComputerApp(); });
+    actions.append(back);
+    const star = document.createElement('button');
+    star.type = 'button';
+    star.textContent = selected.starred ? '★ STARRED' : '☆ STAR';
+    star.addEventListener('click', () => updateMail(selected.id, email => ({ ...email, starred: !email.starred })));
+    actions.append(star);
+    if (selected.folder === 'drafts') {
+      const edit = document.createElement('button');
+      edit.type = 'button';
+      edit.textContent = 'EDIT DRAFT';
+      edit.addEventListener('click', () => { editingComputerMailId = selected.id; renderComputerMailCompose(container, selected); });
+      actions.append(edit);
+    } else if (selected.folder === 'trash') {
+      const restore = document.createElement('button');
+      restore.type = 'button';
+      restore.textContent = 'RESTORE';
+      restore.addEventListener('click', () => moveMail(selected.id, selected.direction === 'outgoing' ? 'sent' : 'inbox'));
+      actions.append(restore);
+      const erase = document.createElement('button');
+      erase.type = 'button';
+      erase.textContent = 'DELETE FOREVER';
+      erase.addEventListener('click', () => permanentlyDeleteMail(selected.id));
+      actions.append(erase);
+    } else {
+      const move = document.createElement('button');
+      move.type = 'button';
+      move.textContent = selected.folder === 'archive' ? 'MOVE TO INBOX' : 'ARCHIVE';
+      move.addEventListener('click', () => moveMail(selected.id, selected.folder === 'archive' ? 'inbox' : 'archive'));
+      actions.append(move);
+      const trash = document.createElement('button');
+      trash.type = 'button';
+      trash.textContent = 'TRASH';
+      trash.addEventListener('click', () => moveMail(selected.id, 'trash'));
+      actions.append(trash);
+      if (selected.direction === 'incoming') {
+        const reply = document.createElement('button');
+        reply.type = 'button';
+        reply.textContent = 'REPLY';
+        reply.addEventListener('click', () => {
+          editingComputerMailId = '';
+          selectedComputerMailId = '';
+          renderComputerMailCompose(container, { to: selected.fromAddress, subject: selected.subject.startsWith('Re:') ? selected.subject : 'Re: ' + selected.subject, body: '' });
+        });
+        actions.append(reply);
+      }
+    }
+    const detail = document.createElement('article');
+    detail.className = 'computer-mail-detail';
+    const subject = document.createElement('h4');
+    subject.textContent = selected.subject || '(no subject)';
+    const meta = document.createElement('p');
+    meta.className = 'computer-mail-meta';
+    meta.textContent = selected.direction === 'incoming' ? 'FROM ' + selected.from + ' <' + selected.fromAddress + '> · TO ' + selected.to + ' · ' + selected.dateLabel : 'TO ' + selected.to + ' · FROM ' + selected.fromAddress + ' · ' + selected.dateLabel;
+    const body = document.createElement('pre');
+    body.className = 'computer-mail-body';
+    body.textContent = selected.body;
+    detail.append(subject, meta, body);
+    panel.append(actions, detail);
+  } else if (editingComputerMailId) {
+    const draft = emails.find(email => email.id === editingComputerMailId && email.folder === 'drafts');
+    renderComputerMailCompose(panel, draft);
+  } else {
+    const folderEmails = emails.filter(email => activeComputerMailFolder === 'starred'
+      ? email.starred && email.folder !== 'trash'
+      : email.folder === activeComputerMailFolder)
+      .sort((a, b) => Number(a.unread) - Number(b.unread) || a.dateLabel.localeCompare(b.dateLabel));
+    const listHeading = document.createElement('h4');
+    listHeading.textContent = activeComputerMailFolder === 'starred' ? 'Starred messages' : activeComputerMailFolder[0].toUpperCase() + activeComputerMailFolder.slice(1);
+    panel.append(listHeading);
+    if (!folderEmails.length) {
+      const empty = document.createElement('p');
+      empty.className = 'computer-mail-empty';
+      empty.textContent = activeComputerMailFolder === 'drafts' ? 'No drafts yet. Compose a message and save it to finish later.' : 'Nothing here right now.';
+      panel.append(empty);
+    }
+    for (const email of folderEmails) {
+      const row = document.createElement('button');
+      row.type = 'button';
+      row.className = 'computer-mail-row' + (email.unread ? ' is-unread' : '');
+      const top = document.createElement('span');
+      top.className = 'computer-mail-row-top';
+      const sender = document.createElement('strong');
+      sender.textContent = email.direction === 'incoming' ? email.from : 'To: ' + email.to;
+      const date = document.createElement('small');
+      date.textContent = email.dateLabel;
+      top.append(sender, date);
+      const subject = document.createElement('span');
+      subject.className = 'computer-mail-row-subject';
+      subject.textContent = (email.starred ? '★ ' : '') + (email.subject || '(no subject)');
+      const preview = document.createElement('span');
+      preview.className = 'computer-mail-row-preview';
+      preview.textContent = email.body.replace(/\s+/g, ' ').slice(0, 105);
+      row.append(top, subject, preview);
+      row.addEventListener('click', () => {
+        selectedComputerMailId = email.id;
+        editingComputerMailId = '';
+        if (email.unread) updateMail(email.id, item => ({ ...item, unread: false }));
+        else renderComputerApp();
+      });
+      panel.append(row);
+    }
+  }
+  layout.append(panel);
+  container.append(layout);
+
+  function updateMail(id: string, update: (email: ComputerEmail) => ComputerEmail): void {
+    const result = updateComputerEmail(state.flags, id, update);
+    if (!result.saved) { toast('Could not update this message.'); return; }
+    state.flags = result.flags;
+    save(true);
+    renderComputerApp();
+  }
+  function moveMail(id: string, folder: MailFolder): void {
+    const result = moveComputerEmail(state.flags, id, folder);
+    if (!result.saved) { toast('Could not move this message.'); return; }
+    state.flags = result.flags;
+    selectedComputerMailId = '';
+    save(true);
+    renderComputerApp();
+  }
+  function permanentlyDeleteMail(id: string): void {
+    const result = deleteComputerEmail(state.flags, id);
+    if (!result.saved) return;
+    state.flags = result.flags;
+    selectedComputerMailId = '';
+    save(true);
+    renderComputerApp();
+  }
+}
+
+function renderComputerMailCompose(container: HTMLElement, existing?: ComputerEmail | { to: string; subject: string; body: string }): void {
+  container.innerHTML = '';
+  const form = document.createElement('form');
+  form.className = 'computer-mail-compose';
+  const heading = document.createElement('h4');
+  heading.textContent = existing && 'id' in existing ? 'Edit draft' : 'New message';
+  const to = document.createElement('input');
+  to.type = 'email';
+  to.required = true;
+  to.maxLength = MAX_EMAIL_ADDRESS;
+  to.placeholder = 'Recipient email address';
+  to.setAttribute('aria-label', 'Recipient email address');
+  to.value = existing?.to ?? '';
+  const subject = document.createElement('input');
+  subject.type = 'text';
+  subject.maxLength = MAX_EMAIL_SUBJECT;
+  subject.placeholder = 'Subject';
+  subject.setAttribute('aria-label', 'Subject');
+  subject.value = existing?.subject ?? '';
+  const body = document.createElement('textarea');
+  body.required = true;
+  body.maxLength = MAX_EMAIL_BODY;
+  body.rows = 10;
+  body.placeholder = 'Write your message…';
+  body.setAttribute('aria-label', 'Message body');
+  body.value = existing?.body ?? '';
+  const note = document.createElement('p');
+  note.className = 'computer-mail-offline-note';
+  note.textContent = 'OFFLINE MAILBOX · SENDING SAVES A COPY IN SENT. NOTHING IS DELIVERED OUTSIDE THIS DEVICE.';
+  const actions = document.createElement('div');
+  actions.className = 'computer-mail-actions';
+  const send = document.createElement('button');
+  send.type = 'submit';
+  send.textContent = 'SEND LOCALLY';
+  const draft = document.createElement('button');
+  draft.type = 'button';
+  draft.textContent = 'SAVE DRAFT';
+  draft.addEventListener('click', () => saveDraft());
+  const cancel = document.createElement('button');
+  cancel.type = 'button';
+  cancel.textContent = 'CANCEL';
+  cancel.addEventListener('click', () => { editingComputerMailId = ''; selectedComputerMailId = ''; renderComputerApp(); });
+  actions.append(send, draft, cancel);
+  form.append(heading, to, subject, body, note, actions);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const recipient = to.value.trim();
+    const content = body.value.trim();
+    if (!recipient || !content) { toast('Add a recipient and message first.'); return; }
+    const email: ComputerEmail = {
+      id: existing && 'id' in existing ? existing.id : createComputerEmailId(),
+      folder: 'sent',
+      direction: 'outgoing',
+      from: 'Candy',
+      fromAddress: 'candy@coastline.mail',
+      to: recipient,
+      subject: subject.value.trim(),
+      body: content,
+      dateLabel: 'JUST NOW',
+      unread: false,
+      starred: false
+    };
+    const current = getComputerEmails(state.flags);
+    const withoutDraft = current.filter(item => item.id !== email.id);
+    if (withoutDraft.length >= 100) { toast('Mailbox is full. Clear old mail before sending.'); return; }
+    const result = saveComputerEmails(state.flags, [...withoutDraft, email]);
+    if (!result.saved) { toast('Could not save this message.'); return; }
+    state.flags = result.flags;
+    activeComputerMailFolder = 'sent';
+    editingComputerMailId = '';
+    selectedComputerMailId = email.id;
+    save(true);
+    renderComputerApp();
+    toast('Saved to Sent. This offline mailbox does not deliver externally.');
+  });
+  container.append(form);
+
+  function saveDraft(): void {
+    const recipient = to.value.trim();
+    const content = body.value.trim();
+    if (!recipient && !content && !subject.value.trim()) { toast('Write something before saving a draft.'); return; }
+    const current = getComputerEmails(state.flags);
+    const id = existing && 'id' in existing ? existing.id : createComputerEmailId();
+    const email: ComputerEmail = {
+      id, folder: 'drafts', direction: 'outgoing', from: 'Candy', fromAddress: 'candy@coastline.mail',
+      to: recipient, subject: subject.value.trim(), body: body.value, dateLabel: 'DRAFT', unread: false, starred: false
+    };
+    const withoutDraft = current.filter(item => item.id !== id);
+    const result = saveComputerEmails(state.flags, [...withoutDraft, email]);
+    if (!result.saved) { toast('Could not save this draft.'); return; }
+    state.flags = result.flags;
+    activeComputerMailFolder = 'drafts';
+    editingComputerMailId = '';
+    selectedComputerMailId = id;
+    save(true);
+    renderComputerApp();
+    toast('Draft saved.');
   }
 }
 

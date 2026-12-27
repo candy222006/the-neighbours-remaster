@@ -1,3 +1,12 @@
+## Computer email client — 27 December 2026
+
+- **Branch:** `feature/computer-email-client`, based on main `c826c4c301bae658492c2b7e5fc8874bf54b4787`.
+- **Implementation:** adds `src/world/computer-email.ts` and upgrades the computer desktop with Coastline Mail: inbox, starred, sent, drafts, archive and trash; seeded generic service/library messages; read/unread and star state; archive/restore/permanent delete; compose, save draft, edit draft, reply and local sent copies.
+- **Persistence:** mailbox data is stored per save slot in the existing `state.flags` collection; no schema migration. Limits: 100 messages, 120-character addresses, 140-character subjects, 5,000-character bodies.
+- **Offline boundary:** this is an in-game local mailbox. Sending stores a Sent copy on this device and does not deliver to real addresses or characters. No NPC or story communications are added.
+- **Scope:** no story files, relationship state, world-time advancement, new dependencies or artwork. Tests cover validation, persistence, folders, deletion and identifiers.
+- **Status:** implementation committed; draft PR and CI to follow. No manual playthrough or Android/desktop-device test claimed.
+
 ## Current handoff override — 27 December 2026 (C2-14 knowledge-gated close wording)
 
 - **Audit finding:** runtime `src/story/chapter-two-close.ts` correctly requires both a meeting flag and supporting personal-arc/choice knowledge before adding Meera, Devika or Ananya reflections. The C2-14 script wording could be read as adding those reflections after a meeting alone.
