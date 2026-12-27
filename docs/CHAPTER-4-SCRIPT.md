@@ -43,11 +43,13 @@ The emotional movement is **anticipation → assumption → adjustment → hones
 # ACT I — A VISIT IS NOT A PROGRAMME
 
 ## C4-01 — A date that works for now
+
 **Window:** Week One, Monday or Tuesday evening.  
 **Location:** Grandparents' home, veranda.  
-**Cast:** Ajja, Ajji, Candy.
+**Cast:** Ajja, Ajji, Candy.  
+**Thread:** The family visit begins as a possibility, not a calendar full of obligations.
 
-Ajja is looking at a small calendar near the radio. Ajji has a notebook open beside her, with a few household reminders written in the margin.
+Ajja is looking at a small calendar near the radio. Ajji has a notebook open beside her, with a few household reminders written in the margin. A pen rests across the page.
 
 **AJJA:** Your mother is thinking of coming later this month.
 
@@ -61,19 +63,60 @@ Ajja explains that Lakshmi is checking her own schedule. Nandini may come with h
 
 **AJJI:** We could. Or we could see what they feel like doing when they arrive.
 
-Ajja taps the calendar.
+Ajja taps the calendar. There are two possible arrival windows written in pencil. One gives Lakshmi a little more time before her next commitment. The other would let Nandini finish a course session before travelling.
 
 **AJJA:** A date is useful. It is not a promise that every hour belongs to it.
 
-**CHOICE**
-- Ask what Ajja would like to do with Amma.  
-  **AJJA:** A walk, if the weather is decent. We can talk while walking. We don't need a destination.
-- Ask Ajji what she wants to show Nandini.  
-  **AJJI:** Nothing in particular. I would like to sit with her. She talks faster when she is comfortable.
-- Offer to help arrange the visit.  
-  **AJJI:** You can help when there is something to do. Don't invent work for yourself.
+He says Lakshmi has asked whether the room will be ready. Ajji says it is ready already, though she will move a few things from the cupboard if Nandini needs space for her course materials.
 
-The scene establishes the visit as a possibility shaped by the family, not a mission assigned to Candy.
+**AJJI:** I am not turning the room into an office. She can put her things away when she needs to.
+
+Ajja asks whether Candy would like them to plan one outing together. Candy can say yes, suggest keeping the days open, or ask what the grandparents would prefer.
+
+**CHOICE**
+- **Ask what Ajja would like to do with Amma.**  
+  **AJJA:** A walk, if the weather is decent. We can talk while walking. We don't need a destination.  
+  He says they can choose the route on the day. He does not want to promise a long walk if Lakshmi would rather take a short one.
+
+- **Ask Ajji what she wants to show Nandini.**  
+  **AJJI:** Nothing in particular. I would like to sit with her. She talks faster when she is comfortable.  
+  Ajji says she may show Nandini the new kitchen arrangement if she asks, but she does not intend to give her a tour of every cupboard.
+
+- **Offer to help arrange the visit.**  
+  **AJJI:** You can help when there is something to do. Don't invent work for yourself.  
+  Ajja says Candy can check whether the room needs anything after the dates are confirmed. There is no need to start moving furniture before anyone arrives.
+
+- **Suggest making a list of things everyone can do together.**  
+  Ajja looks at the calendar. **AJJA:** We can make one thing, perhaps. Not a programme.  
+  Ajji says she would rather ask what people want when they get here than make a list that turns into a duty.
+
+The conversation moves to the practical details. Lakshmi has not confirmed the exact date. Nandini may travel separately. Ajji wants to know whether she should prepare the guest room with the lighter blanket or the thicker one. Ajja says the weather can decide that closer to the time.
+
+Candy notices that he has started imagining the visit as a set of days that need to be filled. He asks whether the grandparents are looking forward to it.
+
+**AJJA:** Of course. Your mother has her own life. It is nice when she has time to come here.
+
+**AJJI:** And Nandini will bring her work. We can have her here without making her put it away every time we enter the room.
+
+Ajja says the family can have meals together when the timing works. If someone has a call or needs to finish something, the meal can start without them and a portion can be kept aside. He says this as if it is obvious, because to him it is.
+
+**CHOICE — What do you hope the visit feels like?**
+
+- **Say you want everyone to spend more time together.**  
+  **AJJA:** We can try. Just remember that time together is better when people are allowed to choose it.
+- **Say you want to show them the places you have started recognising.**  
+  **AJJI:** That would be nice. They may know some of them already. You can show them what you noticed.
+- **Say you don't know yet.**  
+  **AJJA:** That's a perfectly good answer. The visit hasn't happened.
+
+Ajji closes the notebook. She has not added an itinerary. The dates remain pencilled in, waiting for Lakshmi to confirm them. Nandini's arrival may be separate. The grandparents have made room without turning the visit into a mission for Candy.
+
+**AJJI:** When they come, we'll see what the days need.
+
+The scene establishes the family visit as a shared possibility shaped by the people involved, not a mission assigned to Candy. It does not require him to organise outings, keep everyone entertained or make every meal a group event.
+
+**Continuity and consequence:** The dates remain provisional until Lakshmi confirms them. Nandini may arrive later. The scene does not set a fixed itinerary or complete any optional family-call stage. Family members retain their own schedules during the visit.
+
 
 ## C4-02 — A call with no report card
 **Window:** Week One, optional; any established family-call window.  
