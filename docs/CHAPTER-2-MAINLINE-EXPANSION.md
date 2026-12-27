@@ -811,52 +811,42 @@ The person arriving late has not been asked to catch up on every conversation. T
 
 **Provisional window:** Tuesday 23 June, afternoon, after the day's rain.  
 **Location:** Green path and the approach to the square.  
-**Cast:** Candy; no named resident is required.  
-**Mainline role:** Let weather reveal a practical difference while keeping a wet surface observation separate from a technical diagnosis or the bench decision.
+**Cast:** Candy alone; no named resident is required.  
+**Mainline role:** Let weather reveal a practical difference while keeping a wet-surface observation separate from a technical diagnosis or the bench decision.
 
 The rain has stopped, but the path is still dark with water. Drops fall from the leaves at uneven intervals. Near the bend, a shallow stream crosses the edge of the paving and disappears into the soil beside the green strip.
 
-Ajja slows before reaching it.
+I stop before reaching it. The wet patch is not especially wide, but it changes the route. The dry strip on the other side is narrow, and a person coming from the opposite direction would have to choose where to pass.
 
-**AJJA:** This is the part people forget when they draw the path.
+A cyclist slows near the bend, looks at the water and takes the wider turn. A little later, someone walking with a folded umbrella waits beneath the tree until a scooter has passed on the road. Nobody seems surprised. They make small adjustments and continue.
 
-He points to the water, not the paving. We stay on the dry side. There is no reason to test the wet surface by walking through it.
+I stay on the dry side. There is no reason to test the wet surface by walking through it. From here I can see where the water gathers, but not where it comes from. It may have run down from the path, spilled from somewhere nearby or collected because the soil is already saturated. I cannot tell.
 
-A person approaching from the far end takes the wider turn around the damp patch. Someone else waits beneath the tree until a scooter passes on the road. The route has changed for the moment, but nobody seems surprised by it.
+The bench is a little farther along. Its legs are dry, though the ground around the tree is damp. The rain has changed how much of the square is comfortable to use, but it has not told me whether the bench should move.
 
-I ask Ajja whether the residents should move the bench.
+I think about the drawings Ananya showed me. A dry plan can show the width of a route and the position of a bench. It cannot show exactly how water will travel after a particular shower. The photograph Meera considered taking could record the wet patch, but it could not explain its cause. A single observation can be useful without being a complete answer.
 
-**AJJA:** The bench didn't make the water. We shouldn't solve one question by pretending it is another.
-
-He says the wet patch is worth recording, but the people discussing the bench cannot diagnose the drainage from a walk through the square. The layout trial can still be discussed, provided nobody treats a dry afternoon as proof that the path works in every condition.
-
-If Meera is present, she watches the water and keeps her camera down.
-
-**MEERA:** I could photograph where it collects. But the picture would show the water, not tell us why it is there.
-
-If she is absent, Candy's observation remains the same: the water is visible, but its cause is not obvious from the path.
-
-**CHOICE**
+**CHOICE — What do you take from the moment?**
 
 - **Record the wet patch as a separate observation.**  
-  Ajja agrees. It can be reported with the time and weather, without claiming to know the cause. If Meera is present, she offers to take a photograph from the dry side with a factual caption.
+  I make a note of the location, the time and the fact that it rained earlier. I do not write that the drainage is faulty or that the paving is unsafe. The note describes what I can actually see.
 
-- **Ask whether the trial should pause until the path is dry.**  
-  Ajja says the residents can continue observing ordinary use, but they should not ask anyone to walk across a wet patch to prove a point. The temporary layout and the drainage concern can be considered separately.
+- **Treat the wet route as a reason to avoid crossing it for now.**  
+  I take the wider dry approach and leave the wet section alone. The route is still usable, but I do not need to prove that by stepping through the water.
 
-- **Say the arrangement should be judged in more than one kind of weather.**  
-  Ajja agrees, with one qualification: one shower is not a complete picture either. The residents can keep the weather in mind without turning this afternoon into a final verdict.
+- **Remember that the trial should be observed in more than one kind of weather.**  
+  A dry afternoon cannot tell the residents everything about a rainy one. At the same time, one shower is not a complete picture. I keep the weather in mind without turning this afternoon into a final verdict.
 
 - **Choose not to comment.**  
-  Ajja accepts that. We watch the water move towards the soil and take the road back rather than crossing the damp section.
+  I watch the water move towards the soil and take the road back rather than crossing the damp section. Not every observation needs to become a report.
 
-If Meera is present, she says she will keep any photograph limited to what it shows. She will not caption it as proof of a drainage fault or use it to argue for moving the bench. Ajja agrees that those are separate questions.
+I look at the wet patch once more before leaving. It has begun to shrink at the edges, though water still runs along the shallow groove. The path will probably look different by evening. That does not mean the observation was useless; it means the conditions have changed.
 
-We turn back before the light fades. The rain has changed the route for this hour. It has not delivered a verdict on the whole design.
+At the entrance to the square, the bench is still where it was. Someone has left enough room to pass, but I cannot tell whether the same would be true if two people approached from opposite directions while the ground was wet.
 
-At the gate, Ajja asks whether I want to take the same path tomorrow if it is dry. I can say yes, choose another route, or decide in the morning. He accepts each answer.
+The rain has changed the route for this hour. It has not delivered a verdict on the whole design. I leave the question separate from the bench discussion and continue towards home.
 
-The residents have one more observation to consider. Nobody has been made responsible for diagnosing or repairing the path, and the ordinary trial can continue without pretending the weather does not matter.
+**Continuity and consequence:** This is a Candy-only observation. Do not insert Ajja, Meera or another named resident into the scene; their schedules do not establish a conversation here. The selected response may be recalled as Candy's own observation, but it cannot set a drainage fault, safety assessment, repair or bench-move decision. Any later technical follow-up must come from an appropriate source.
 
 
 ## C2-24 — The corner after school
