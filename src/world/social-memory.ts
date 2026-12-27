@@ -55,7 +55,7 @@ function compareWindow(
 export function normalizeSocialMemoryState(value: unknown): SocialMemoryState {
   if (!value || typeof value !== 'object') return emptySocialMemoryState();
   const candidate = value as Record<string, unknown>;
-  if (!Array.isArray(candidate.records)) return emptySocialMemoryState();
+  if (candidate.version !== 1 || !Array.isArray(candidate.records)) return emptySocialMemoryState();
 
   const records: SocialMemoryRecord[] = [];
   const seen = new Set<string>();
@@ -73,7 +73,9 @@ export function normalizeSocialMemoryState(value: unknown): SocialMemoryState {
       !VALID_LOCATIONS.has(raw.locationId as LocationId) ||
       raw.visibility !== 'participants' ||
       !Array.isArray(raw.participantIds) ||
-      !Array.isArray(raw.knownBy)
+      !Array.isArray(raw.knownBy) ||
+      raw.participantIds.length > 4 ||
+      raw.knownBy.length > 4
     ) continue;
 
     const participantIds = [...new Set(raw.participantIds.filter(validId))].slice(0, 4);
