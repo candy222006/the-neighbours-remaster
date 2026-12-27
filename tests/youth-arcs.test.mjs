@@ -114,13 +114,13 @@ test('the youth arc resolver exposes only the next unfinished event for a charac
   assert.equal(youth.getYouthCharacterArcEvent('THURSDAY', 'AFTERNOON', 'shetty-home', ['met-isha', 'isha-arc-1-complete']), null);
 });
 
-test('existing version-nine saves gain empty youth relationship and memory records without a schema bump', async () => {
+test('existing version-nine saves gain empty youth relationship and memory records while retaining earlier relationship and memory fields', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /const emptyRelationships = \(\): RelationshipBook => \(\{[\s\S]*?'isha-shetty': emptyStats\(\)[\s\S]*?'tara-nayak': emptyStats\(\)/);
   assert.match(main, /const emptyMemories = \(\): MemoryBook => \(\{[\s\S]*?'isha-shetty': \[\][\s\S]*?'tara-nayak': \[\]/);
   assert.match(main, /'isha-shetty': relationshipFor\('isha-shetty'\)/);
   assert.match(main, /'tara-nayak': memoriesFor\('tara-nayak'\)/);
-  assert.match(main, /version: 9/);
+  assert.match(main, /version: 10/);
 });
 
 test('the People directory includes the four younger residents and uses placeholders without touching held art', async () => {

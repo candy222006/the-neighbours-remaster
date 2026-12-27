@@ -18,7 +18,9 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getDailySocialExchange } from './world/social-dialogue';
-import { resolveAmbientSocialConversation } from './world/ambient-social';
+import { resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
+import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
+import { copyForwardSaveSlots } from './world/save-slots';
 import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
@@ -57,7 +59,7 @@ type JournalEntry = {
   body: string;
 };
 type SaveData = {
-  version: 9;
+  version: 10;
   mode: 'story' | 'free-roam';
   readBeats: string[];
   savedAt: number;
@@ -69,13 +71,14 @@ type SaveData = {
   history: string[];
   relationships: RelationshipBook;
   memories: MemoryBook;
+  socialMemories: SocialMemoryState;
   flags: string[];
 };
 
 const SLOT_COUNT = 5;
 const ACTIVE_SLOT_KEY = 'neighbours-remaster-active-slot';
-const SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v9-';
-const PREVIOUS_SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v8-';
+const SLOT_KEY_PREFIX = 'neighbours-remaster-slot-v10-';
+const PREVIOUS_SLOT_KEY_PREFIXES = ['neighbours-remaster-slot-v9-', 'neighbours-remaster-slot-v8-'];
 const LEGACY_SAVE_KEYS = [
   'neighbours-remaster-save-v7',
   'neighbours-remaster-save-v6',
@@ -117,8 +120,8 @@ const emptyStats = (): RelationshipStats => ({ familiarity: 0, trust: 0, chemist
 const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meera: emptyStats(), devika: emptyStats(), 'isha-shetty': emptyStats(), 'kabir-shetty': emptyStats(), 'kiran-shetty': emptyStats(), 'deepa-shetty': emptyStats(), 'rohan-nayak': emptyStats(), 'tara-nayak': emptyStats(), 'sandeep-nayak': emptyStats(), 'kavitha-nayak': emptyStats(), lakshmi: emptyStats(), raghav: emptyStats(), nandini: emptyStats(), arjun: emptyStats(), ajja: emptyStats(), ajji: emptyStats() });
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
-  version: 9, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
-  relationships: emptyRelationships(), memories: emptyMemories(), flags: []
+  version: 10, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'arrival', history: [], economy: createEconomyState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
+  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), flags: []
 });
 
 const app = document.querySelector<HTMLDivElement>('#app');
@@ -1084,7 +1087,7 @@ function talkToNikhil(): void {
 
 function renderMarket(): void {
   $('#market-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
-  const ambientConversation = resolveAmbientSocialConversation(currentWorldDay(state.world), currentWorldPeriod(state.world), state.world.locationId, state.flags, state.world.dayIndex);
+  const ambientConversation = resolveAmbientSocialConversation(currentWorldDay(state.world), currentWorldPeriod(state.world), state.world.locationId, state.flags, state.world.dayIndex, state.socialMemories);
   $('#market-ambient-social').hidden = !ambientConversation;
   $('#market-ambient-social-text').textContent = ambientConversation?.text ?? '';
   const marketJoinButton = $('#market-ambient-social-join') as HTMLButtonElement;
@@ -1565,7 +1568,7 @@ function startDialogueText(text: string, beatId: string): void {
 
 function save(quiet = false): void {
   try {
-    state.version = 9;
+    state.version = 10;
     state.savedAt = Date.now();
     localStorage.setItem(slotStorageKey(activeSlotId), JSON.stringify(state));
     localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
@@ -1613,7 +1616,7 @@ function restoreSave(raw: string): boolean {
       restoredWorld.week = Math.floor(restoredWorld.dayIndex / 7) + 1;
     }
     state = {
-      version: 9,
+      version: 10,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
       world: restoredWorld,
       beatId: candidate.beatId,
@@ -1652,6 +1655,7 @@ function restoreSave(raw: string): boolean {
         ajja: relationshipFor('ajja'),
         ajji: relationshipFor('ajji')
       },
+      socialMemories: normalizeSocialMemoryState(candidate.socialMemories),
       memories: {
         ananya: memoriesFor('ananya'),
         meera: memoriesFor('meera'),
@@ -1688,12 +1692,7 @@ function load(): boolean {
   try {
     const storedActive = localStorage.getItem(ACTIVE_SLOT_KEY);
     if (isValidSlotId(storedActive)) activeSlotId = storedActive;
-    for (const id of slotIds) {
-      const previousSlot = localStorage.getItem(PREVIOUS_SLOT_KEY_PREFIX + id);
-      if (previousSlot && !localStorage.getItem(slotStorageKey(id))) {
-        localStorage.setItem(slotStorageKey(id), previousSlot);
-      }
-    }
+    copyForwardSaveSlots(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES);
     const legacy = LEGACY_SAVE_KEYS.map(key => localStorage.getItem(key)).find((value): value is string => !!value);
     if (legacy && !localStorage.getItem(slotStorageKey('slot-1'))) {
       localStorage.setItem(slotStorageKey('slot-1'), legacy);
@@ -2385,6 +2384,28 @@ function renderTownLife(): void {
     container.append(card);
   }
 }
+function recordAmbientSocialMemoriesForCurrentWindow(): void {
+  if (state.mode !== 'free-roam') return;
+  const day = currentWorldDay(state.world);
+  const period = currentWorldPeriod(state.world);
+  let changed = false;
+  const events = resolveAmbientSocialConversationsForWindow(day, period, state.flags, state.world.dayIndex, state.socialMemories);
+  for (const event of events) {
+    changed = rememberSocialConversation(state.socialMemories, {
+      id: event.id,
+      groupId: event.groupId,
+      dayIndex: event.dayIndex,
+      period: event.period,
+      locationId: event.locationId,
+      participantIds: [...event.participantIds],
+      topicId: event.topicId,
+      visibility: 'participants',
+      knownBy: [...event.participantIds]
+    }) || changed;
+  }
+  if (changed) save(true);
+}
+
 function renderDailyLife(): void {
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
@@ -2396,6 +2417,7 @@ function renderDailyLife(): void {
   $('#daily-weather-icon').textContent = weather.icon;
   $('#daily-weather-label').textContent = weather.label.toUpperCase() + ' · ' + weather.temperature + '°C';
   $('#daily-weather-detail').textContent = weather.description;
+  recordAmbientSocialMemoriesForCurrentWindow();
   const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags);
   if (chapterTwoClose) {
     openPersonalActivity(chapterTwoClose, false);
@@ -2482,7 +2504,7 @@ function renderDailyLife(): void {
   }
 
   if (place.id !== 'market') {
-    const ambientConversation = resolveAmbientSocialConversation(day, period, place.id, state.flags, state.world.dayIndex);
+    const ambientConversation = resolveAmbientSocialConversation(day, period, place.id, state.flags, state.world.dayIndex, state.socialMemories);
     if (ambientConversation) {
       const panel = document.createElement('section');
       panel.className = 'daily-ambient-social';

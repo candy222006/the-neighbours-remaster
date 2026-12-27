@@ -517,3 +517,19 @@ No runtime files, tests, save data, shared handoff/roadmap documents, audio file
 ---
 
 **Recommendation:** approve the Phase 1 stateless market encounter as the first vertical slice, then review its feel before committing to NPC relationship scores or a persistent knowledge graph. The neighbourhood should feel inhabited through small, believable moments—not through a heavyweight simulation running invisibly all the time.
+
+## 14. Phase 4 first implementation slice — participant-only shared conversation memory (27 December 2026)
+
+**Status:** Runtime implementation in progress on `world/npc-social-memory-v1`; not yet merged.
+
+This first persistence step records only the fact that a scheduled NPC group shared a conversation and which topic they discussed. It does not attempt to create a general gossip system or a numeric NPC relationship graph.
+
+- The free-roam daily-life view materialises eligible ambient conversations for the current world day/period across the four authored social locations: market, grandparents' home, town square and Corner Café. It records them once per stable event ID, including when Candy is elsewhere. There is no background timer or continuous simulation.
+- Each record stores stable event/group/topic IDs, world day/period, location, participants, `visibility: 'participants'`, and an explicit `knownBy` list containing only those participants.
+- A later conversation may include a short authored callback only when every current participant is included in the earlier record's audience. Records more than 14 in-game days old are not used for callbacks.
+- The independent ledger is capped at 120 records and normalised on load. It is separate from `MemoryBook`, player relationships, story flags, journal entries, and the economy.
+- Save version advances from 9 to 10. Existing v9 and v8 slot keys are copied forward; saves without the new field load with an empty social-memory ledger.
+- No private facts, secrets, relationship details, or Candy-only knowledge are propagated. The current callbacks refer only to the shared everyday topics authored in the corresponding public conversation.
+- Pet identity/ownership and pet runtime remain separate and unimplemented until canon is approved.
+
+The next review should verify save migration, bounded history, stable callbacks after reload, and the participant-only knowledge gate. This is a narrow first persistence slice, not the complete social knowledge system described in Phase 4.
