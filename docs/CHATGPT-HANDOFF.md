@@ -91,7 +91,7 @@
 - **Audit finding:** the shared-space resolver could still offer its unfinished opening or trial on a later Saturday after the C2-14 date-boundary close. The close event explicitly ends Chapter Two, so those Chapter Two-only stages must not reopen afterward.
 - **Correction:** `getSharedSpaceArcEvent` now returns no event when `chapter-two-complete` is present. Added regression coverage for both an unfinished opening and an unfinished trial after closure.
 - **Files:** `src/story/arcs/shared-space.ts`, `tests/chapter-two-shared-space.test.mjs`, this handoff.
-- **Verification:** exact-head CI pending after PR creation. No manual playthrough or device test claimed.
+- **Verification:** exact-head code CI run #52078195623 passed on `57d93582c22990cc9143a66c9dc42db02c218ee1`: story/relationship validation, all 437 tests, TypeScript checking and production build. The handoff-only placement update does not change runtime source. No manual playthrough or device test claimed.
 - **Next:** continue the Chapter Two route/knowledge audit, especially outcomes that should remain available as long-form personal arcs versus scenes that belong strictly inside the two-week chapter window.
 
 
