@@ -794,3 +794,107 @@ Candy can say it was, say it was ordinary, or say he is not sure yet. Ajja accep
 The campaign's authored ending remains a point where the player can continue living in the neighbourhood. Candy has not been forced into a career, education, romantic, family or move-out decision. The final choice is simply that the day belongs to him.
 
 **Continuity requirements:** This scene must respect the player's selected destination and actual resident availability. It cannot grant relationship progression merely for visiting. It is a bridge to free-roam, not a new permanent routine.
+
+
+---
+
+## Extended dialogue branches — central decisions
+
+### C2-M01 — When the useful arrangement inconveniences someone
+
+After the residents agree on the clear route and flexible seating, a later conversation reveals that the arrangement is not equally convenient for everyone. One resident prefers the bench closer to the tree; another needs more room to turn into the path. Neither preference is unreasonable.
+
+Ananya is tempted to defend the layout because it is the first one that has worked for most people. Devika reminds her that "most people" is not the same as everyone.
+
+**ANANYA:** If I keep changing it every time someone dislikes it, we will never settle on anything.
+
+**DEVIKA:** And if we stop changing it because we are tired of discussing it, we will call an unfinished decision final.
+
+Meera says the photographs can help them see the difference between the two positions, but they cannot tell them which inconvenience matters more. Deepa says the route should remain accessible even if that means the bench has to move. Kiran says they should not confuse a preference about furniture with a safety issue.
+
+Candy can ask whether the group should prioritise access, ask whether the bench can be moved temporarily, or ask who should decide.
+
+- **Prioritise the clear route.**  
+  Ananya accepts that the bench may need to move farther from the tree. She says she can preserve some shade without keeping the exact position she first imagined.
+
+- **Try a temporary position for a few days.**  
+  Devika says the trial should have a clear limit: residents can move the bench when needed, but they should review whether the route remains usable.
+
+- **Leave the decision with the residents.**  
+  Kiran says that is appropriate, provided the residents distinguish a personal preference from a maintenance concern. Nobody should be asked to repair a surface or carry a heavy object simply because they happen to be nearby.
+
+The group settles on a practical compromise. The bench remains movable, the clear route stays the first priority, and the residents agree to revisit the position only if a real difficulty appears. The result is not perfect for every person, but it is clear enough to use.
+
+### C3-M01 — The publication's final note
+
+After Meera sends the sequence, the publication asks for one small change to the introduction. It wants the opening sentence to identify the subject more quickly. Meera agrees that the current version takes too long to arrive at the point, but she does not want to replace it with a slogan.
+
+She writes two alternatives. One is very direct; the other preserves the rhythm of the original. She reads both aloud.
+
+**MEERA:** The first tells you what the essay is about. The second lets you enter it.
+
+Candy can ask which one sounds more like her, ask whether a reader needs the direct version, or suggest combining them.
+
+- **Ask which one sounds more like her.**  
+  **MEERA:** The second. But I can make the first sentence clearer without losing the rest of it.
+
+- **Ask whether the reader needs the direct version.**  
+  **MEERA:** They need to know what they are looking at. They don't need to be told what to think.
+
+- **Suggest combining the two.**  
+  Meera tries the combination, then removes one phrase. The result is shorter and still recognisably hers.
+
+She sends the revised introduction. The publication confirms the smaller selection and the captions. Meera is pleased, but she does not pretend the process was effortless. One photograph remains outside the public sequence, and another was moved to a different place. She keeps both decisions in her notes.
+
+**MEERA:** The work is going out into the world. It doesn't mean I have to stop caring about the parts that stayed with me.
+
+The publication outcome is now clear, but Meera's relationship with photography continues beyond it.
+
+### C4-M01 — The question Nandini chooses not to answer yet
+
+After Nandini explains her project, Amma asks what she plans to do after she finishes it. Nandini starts to answer, then stops. She has been thinking about the next stage, but she has not decided what it should be.
+
+**NANDINI:** I don't know yet. I want to finish this properly before I turn it into a plan for the next thing.
+
+Amma says that is reasonable. She is not asking Nandini to choose a career or a course on the spot. She is curious about what Nandini wants.
+
+Candy can ask whether she has any ideas, say she does not need to decide now, or ask whether the project has changed what she is interested in.
+
+- **Ask what possibilities she has considered.**  
+  Nandini names a couple of directions she might explore, but says she wants to understand what each would involve before choosing.
+
+- **Say she does not need to decide now.**  
+  **NANDINI:** Thank you. I want the space to finish one thing before everyone starts asking what comes next.
+
+- **Ask whether the project changed her interests.**  
+  **NANDINI:** It made me more certain about the questions I like thinking about. It hasn't given me one obvious answer.
+
+Amma says she is happy to hear that. She does not turn the conversation into advice. Nandini returns to her notes for a moment, then closes the notebook.
+
+**NANDINI:** I can think about the next thing when I have actually finished this one.
+
+The scene protects Nandini's agency. It does not add a new education route, deadline, career promise or family expectation.
+
+### C5-M01 — The question of who looks after the space
+
+During the residents' review, someone asks who will keep an eye on the square once the open afternoon is over. The question is practical, but the first answers begin to sound like assignments.
+
+Deepa says she can check the plants when she is already passing. Kiran says he can mention a visible maintenance concern, but he cannot promise to inspect the whole space. Devika says the residents should not mistake a willingness to help once for a standing commitment.
+
+**DEEPA:** I can water the plants I brought. I can't become responsible for every plant anyone adds.
+
+**KIRAN:** I can tell you when something looks wrong. I cannot guarantee that every problem is a job I can take.
+
+Candy can suggest a rota, suggest leaving responsibilities informal, or ask what tasks actually need to be covered.
+
+- **Suggest a rota.**  
+  Devika asks who has volunteered for it. Nobody has. She says a rota should not be created first and filled with people's names later.
+
+- **Keep help informal and specific.**  
+  Deepa agrees to care for her own plants. Kiran agrees to raise a maintenance concern if he notices one. Neither becomes responsible for the whole square.
+
+- **Ask what tasks genuinely need a named person.**  
+  Kiran says any qualified repair should go through the appropriate maintenance route. Devika says the residents can record who to contact without assigning the work to a neighbour.
+
+The group leaves with a clearer distinction between noticing, helping and taking responsibility. The open afternoon has not created a permanent unpaid job for anyone.
+
