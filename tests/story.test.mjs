@@ -1940,3 +1940,11 @@ test('Monday arrival acknowledges the existing daily family check-ins without fo
   assert.ok(story['friday-end'].choices.some(choice => choice.next === 'friday-personal-evening'));
   assert.ok(story['sunday-morning'].choices.some(choice => choice.next === 'sunday-home'));
 });
+
+test('neighbour-home fallback feedback uses natural wording for sit, help and play actions', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /action === 'sit'\s*\?\s*'You settle in at '/);
+  assert.match(main, /action === 'help'\s*\?\s*'You lend a hand with '/);
+  assert.match(main, /action === 'play'\s*\?\s*'You spend a little time playing at '/);
+  assert.doesNotMatch(main, /action \+ 'ing at '/);
+});
