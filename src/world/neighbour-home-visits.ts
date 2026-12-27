@@ -13,6 +13,10 @@ export function neighbourHomeActionRequiresResident(action: NeighbourHomeAction)
   return action === 'talk' || action === 'knock' || action === 'play';
 }
 
+export function neighbourHomeActionConsumesTime(action: NeighbourHomeAction): boolean {
+  return action === 'talk' || action === 'sit' || action === 'help' || action === 'play';
+}
+
 export function getMissingNeighbourHomeActionResidents(
   hotspot: NeighbourHomeHotspot,
   action: NeighbourHomeAction,
