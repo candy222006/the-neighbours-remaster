@@ -557,12 +557,19 @@ He checks the time and asks whether I have eaten. The road notice stays folded o
 
 
 ## C3-09 — The request
-**Window:** Week Three, Monday evening.  
-**Location:** Meera's home.  
-**Cast:** Meera; Candy.  
+
+**Window:** Week Three, Monday morning.  
+**Location:** Green path, during Meera's scheduled morning walk.  
+**Cast:** Meera; Candy. If Candy has not met Meera, use the existing first-meeting recovery before the project conversation.  
 **Thread:** The photo essay's first external opportunity.
 
-Meera has received a message from a small local publication that has seen a few of her photographs through a contact. It is interested in using a selection in a seasonal town feature. The offer is modest but paid, and the deadline is short.
+Meera is near the green path when I arrive. She has her camera in her bag and her phone in one hand. She is looking at a message, then at the path, as if she is deciding whether to answer now or wait until she gets home.
+
+If Candy has already met her, she greets him and asks whether he has a minute. If this is their first meeting because earlier introductions were missed, she introduces herself and explains that she is a freelance photographer. She has been collecting photographs during the monsoon, mostly for herself, and is still deciding what the project is about. The recovery sets the meeting flag once; do not repeat the introduction if it has already happened.
+
+**MEERA:** I got a message about the photographs. Not a client exactly. A small local publication has seen a few through a contact.
+
+She turns the phone so I can read the request. The publication is interested in using a selection in a seasonal town feature. The offer is modest but paid, and the deadline is short.
 
 The request asks for images that make the town look inviting and easy to understand. It also suggests that the final selection should avoid photographs that feel too quiet, too wet or too crowded.
 
@@ -572,6 +579,8 @@ The request asks for images that make the town look inviting and easy to underst
 
 **MEERA:** Not automatically. If someone is paying for a clear brief, I should understand the brief. I just don't want to pretend it's the same project I've been making.
 
+She says the publication is not asking her to lie. It wants a recognisable seasonal feature that a reader can understand quickly. That is a real purpose. Her own project is slower and less tidy. She has not decided whether she can make a version that serves both without flattening the work.
+
 She has three possible directions:
 - Prepare a separate, more commercial selection for the publication.
 - Offer a smaller set that keeps the essay's original point of view.
@@ -580,16 +589,30 @@ She has three possible directions:
 She does not decide in this scene.
 
 **CHOICE**
-- Ask whether a separate selection would protect the personal essay.  
-  **MEERA:** It might. But I need to be honest about the difference.
-- Ask what she would regret changing.  
-  **MEERA:** Removing every image that makes the place feel inconvenient.
-- Tell her to take the money.  
-  **MEERA:** Money matters. So does knowing what I'm agreeing to.
-- Tell her to refuse.  
-  **MEERA:** I haven't decided that the offer is wrong.
+- **Ask whether a separate selection would protect the personal essay.**  
+  **MEERA:** It might. But I need to be honest about the difference. I don't want to send a commercial set and pretend it is the same sequence I've been making for myself.
 
-The choice records what Candy asked her to consider, not the final outcome.
+- **Ask what she would regret changing.**  
+  **MEERA:** Removing every image that makes the place feel inconvenient. If I do that, I'm not showing the town I actually walked through.
+
+- **Tell her to take the money.**  
+  **MEERA:** Money matters. So does knowing what I'm agreeing to. I don't want to reject a fair offer just because it is practical, but I won't accept it without understanding the use.
+
+- **Tell her to refuse.**  
+  **MEERA:** I haven't decided that the offer is wrong. I need to know whether the brief leaves enough room for the work I want to make.
+
+A breeze moves through the trees. Meera locks her phone but does not put it away.
+
+**MEERA:** I don't need to answer them while I'm standing here. I can read it properly at home and decide what questions to ask.
+
+She says the deadline is short, but not so short that she has to answer before understanding the terms. She will check how many images they want, where the photographs will appear and whether the use is limited to the feature. She does not ask Candy to negotiate or write the reply.
+
+If Candy asks whether she is excited, Meera says a little. She is also wary of the feeling that a paid opportunity must automatically be good. If he asks whether she is nervous, she says she would be more worried if she were not. The work matters to her, and the decision is real.
+
+She puts the phone in her bag and continues along the path. The conversation does not produce an answer. It gives her a better set of questions to take home.
+
+**Continuity and consequence:** The selected response records what Candy encouraged Meera to consider, not the publication outcome. If the first-meeting recovery fires here, it must be the only introduction in this visit. The publication remains unnamed and is not a new recurring business or NPC. Meera makes the decision herself.
+
 
 ## C3-10 — A sentence that can be understood
 **Window:** Week Three, Thursday evening; optional.  
