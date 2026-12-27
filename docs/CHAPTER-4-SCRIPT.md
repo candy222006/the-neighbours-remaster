@@ -358,6 +358,30 @@ They compare notes. Lakshmi wants to try the revised version while she is here, 
 
 Ajji closes the notebook and says she would rather sit with Lakshmi for a while. The recipe can wait.
 
+The afternoon is quiet. No one has arranged an outing. Ajji is sitting with a small household task. Amma has a book nearby, and Candy is standing at the doorway without a specific suggestion.
+
+**CANDY:** Does anyone want to do something later?
+
+**LAKSHMI:** Maybe. We can decide after tea.
+
+**AJJI:** It is all right if nobody has a plan.
+
+Lakshmi says she had expected the visit to feel busier. She thought there would be more outings, more meals together and more time when everyone was in the same room. Ajji says the days have become more comfortable now that nobody is trying to fill them.
+
+**AJJI:** We have already seen each other. We don't have to keep proving it.
+
+Lakshmi agrees. She likes having time with the family, but she also likes having a little time to herself. Candy can suggest going out later, say he thought everyone would want to spend the afternoon together, or sit with them without starting another activity.
+
+- **Ask whether they want to go out later.**  
+  **LAKSHMI:** Maybe. We can decide after tea.  
+  **AJJI:** That's a much better plan than deciding now.
+- **Say you thought everyone would want to spend the afternoon together.**  
+  **AJJI:** We are together. We are just not all doing the same thing.
+- **Suggest sitting outside for a while.**  
+  Lakshmi turns a page in her book. Ajji continues her task. Nobody needs to start a conversation immediately.
+
+The afternoon remains open. If someone later suggests an outing, it can happen naturally. If not, the visit is still going well.
+
 **CHOICE**
 - Ask to see the notes.  
   Lakshmi shows Candy the ratings Nandini has written beside a few experiments, but does not assume he should judge them.
