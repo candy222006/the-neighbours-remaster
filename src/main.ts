@@ -2423,12 +2423,12 @@ function renderDailyLife(): void {
   $('#daily-weather-icon').textContent = weather.icon;
   $('#daily-weather-label').textContent = weather.label.toUpperCase() + ' · ' + weather.temperature + '°C';
   $('#daily-weather-detail').textContent = weather.description;
+  recordAmbientSocialMemoriesForCurrentWindow();
   const chapterTwoClose = getChapterTwoCloseEvent(state.world.dayIndex, state.flags);
   if (chapterTwoClose) {
     openPersonalActivity(chapterTwoClose, false);
     return;
   }
-  recordAmbientSocialMemoriesForCurrentWindow();
   const festival = getFestivalsForDate(currentDate)[0] ?? null;
   const festivalBanner = $('#daily-festival-banner');
   festivalBanner.hidden = !festival;
