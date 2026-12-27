@@ -2209,7 +2209,31 @@ She says she enjoys looking after plants at home because she can see when they n
 
 She asks whether Candy has noticed the shade himself. He can say he has seen people stand beneath the tree, that he has not paid attention, or that he thought the bench was the obvious place to sit. Deepa listens without correcting him. She says the point is not to collect one perfect opinion. It is to remember that people use the same place differently.
 
-She returns to the school folder. The conversation ends because she has work to finish, not because Candy has exhausted her story. The two pots remain on the veranda, where she can care for them herself.
+She returns to the school folder, but pauses when she sees a page with children's drawings. She has been asking students to draw a place they use often and mark where they like to wait, where they feel crowded and where they can move freely. The drawings are not being used as a formal survey. She wanted to see what children notice before an adult explains what the space is supposed to be.
+
+One child drew the tree much larger than the bench. Another drew the open patch as a blank space and wrote that it was where games could change. A third drew a route from the gate to the shop and marked the place where they usually wait for someone.
+
+**DEEPA:** They don't all use the square in the same way. That's what I wanted to see.
+
+She says one child drew the bench but left the seat empty. When Deepa asked why, the child said they liked sitting there when a parent was nearby, but not when older children were playing around it. Deepa does not treat that as a rule about who may sit. It is one child's description of how the place feels at one time.
+
+**DEEPA:** If I tell the child what the bench is for, I might miss what they were trying to show me.
+
+Candy asks whether she would take the drawings to the residents.
+
+**DEEPA:** Only if the school and the children are comfortable with that. They are not public plans. I can talk about what I learned without showing anyone's work.
+
+She explains that a child's drawing can reveal a question adults have not thought to ask. It cannot represent every child, and it should not be used to decide the whole layout. She wants the residents to remember that the open patch may be useful precisely because it does not have a fixed purpose.
+
+Candy asks whether she will come to the trial.
+
+**DEEPA:** If I can. I have my own schedule, and I don't want to promise that I will stay the whole afternoon. I can use the square when I am there. That is different from being responsible for watching it.
+
+She says the same is true of the plants. She can offer a cutting if she has one to spare. She can explain what kind of light it needs. She cannot promise to visit every day, and she does not want anyone to interpret her interest in plants as agreement to maintain the public space.
+
+**DEEPA:** I can contribute something without becoming the person who has to keep it alive.
+
+The school folder stays on the table. Deepa has work to finish, and she returns to it. The two pots remain on the veranda, where she can care for them herself.
 
 **Continuity and consequence:** Deepa's perspective is part of the mainline route. It does not create a gardening rota, assign her maintenance of the square or guarantee that a plant will be donated. Any later reference to a cutting requires a separate explicit offer and acceptance. Kabir's model and the children's use of the square remain distinct from adult layout decisions.
 
@@ -2281,6 +2305,30 @@ He still does not know who will receive comments. Devika agrees that this is a r
 **DEVIKA:** A document can say what is known. It should also be honest about what is still undecided.
 
 She saves the revised version. She will send the wording to the residents who are reviewing the trial, but she does not announce it as a final agreement. The residents still own the decision. Devika's contribution is to make the options and limits understandable.
+
+A second note sits beside the tablet. It is a short question from a resident who wants to know whether someone may set a bag down beside the bench while waiting for another person. The question sounds small, but Devika says it exposes a problem in the phrase "keep the area clear."
+
+**DEVIKA:** If we write that too broadly, people may think nobody can stop anywhere. That isn't what the trial is for.
+
+She explains that a walking route should remain passable. That does not mean every person must keep moving, or that a person cannot pause beside the bench. The question is where the pause happens and whether it prevents someone else from passing.
+
+A second resident has suggested marking the whole area around the bench as a no-stopping zone. Devika does not like that either. It would turn a temporary layout trial into a rule that controls ordinary behaviour.
+
+**DEVIKA:** A shared place needs room for people to stop. The route needs room for people to move. Those two needs are not opposites, but the wording can make them sound like they are.
+
+She draws a small line on the page to show the walking route and a separate shaded patch where someone might wait. The sketch is not a final layout; it helps her explain the distinction. She asks Candy to read the revised sentence again.
+
+*Please keep the marked walking route clear. People may pause beside the bench when doing so does not block the route.*
+
+Candy can say the sentence is clearer, that it still sounds like a rule, or that the physical line needs to be visible before the words will make sense. Devika accepts each response as a reading, not a vote.
+
+- If Candy says it is clearer, Devika keeps the sentence as a draft.
+- If Candy says it still sounds like a rule, Devika changes "may pause" to "the trial should leave room for people to pause."
+- If Candy says the line needs to be visible, Devika adds a note that the temporary route marking must be clear before the notice is displayed.
+
+She does not publish the wording. The residents need to decide whether they want a marked route and how it will be maintained. Devika can explain the difference between a clear path and a no-stopping rule, but she cannot make the residents agree.
+
+The note remains beside the draft. It gives the group a more precise question to discuss, and it prevents a broad phrase from becoming an unintended prohibition.
 
 The conversation turns briefly to her own evening. She has other work to finish and does not intend to spend the whole night revising a document for a trial that is still changing. Candy can ask whether she is satisfied, ask whether she expects disagreement, or leave the subject there.
 
