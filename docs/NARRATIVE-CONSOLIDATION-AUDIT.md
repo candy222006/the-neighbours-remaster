@@ -1,3 +1,23 @@
+## Chapter Two companion-scene consolidation — 27 December 2026
+
+Selected companion material has now been integrated into existing mainline scenes or given a schedule-valid alternate route. This avoids adding redundant encounters just to preserve every draft.
+
+- **C2-V05 — The people who leave before the end:** integrated into the closing beat of the existing C2-12 trial in `CHAPTER-2-SCRIPT.md`. The dialogue is conditional on which of Ananya, Devika and Meera are actually present. It explicitly treats early departures as ordinary availability, not opposition or lack of support. No new scene trigger.
+- **C2-V01:** the observation that the square has uses beyond the bench informs C2-29's tree-side pause scene.
+- **C2-V02:** Isha's newcomer-readable notice concern is folded into C2-22.
+- **C2-V03:** Kiran's distinction between a discussion and an actual commitment is folded into C2-21.
+- **C2-W01:** the rain/wet-route observation is retained as Candy-only C2-23. The proposed Meera/Kiran conversation was removed because their schedule does not establish that meeting.
+- **C2-W02 and C2-W05:** the reversible bench movement and different-hours comparison inform C2-28's independent afternoon segment.
+- **C2-W04:** the distinction between a temporary trial and a promise is folded into C2-22.
+- **C2-W03:** not repeated in the expansion because the master script already has C2-02 (Deepa's shade/plant perspective) and C2-04 (Ajji's small cutting exchange).
+- **C2-N04:** adapted into optional C2-41, the Sunday-morning Shetty-home alternative with Deepa and Kabir.
+- **C2-N05:** adapted into C2-32's veranda scene with Ajja and Ajji.
+- **C2-N01, C2-N02 and C2-N03:** not promoted as standalone scenes because the current schedule does not place the proposed character pairs together in the stated windows, and their distinct information is already represented through individual scenes or written contributions. C2-V04's Rohan/Kabir exchange is also not forced into an unavailable shared window.
+
+C2-41 remains an optional alternative to C2-28's green-path morning segment, not an extra mandatory stop. The afternoon segment can run after either morning route or if the player misses the morning. No runtime schedule or trigger was changed.
+
+---
+
 ## Chapter Two optional Sunday route — 27 December 2026
 
 Added **C2-41 — The road Kabir wants to keep** as an optional Sunday-morning Shetty-home route. Deepa and Kabir are both scheduled at home in that period. It adapts the ninth-pass Deepa/Kabir material into a child-led scene: Deepa asks what Kabir is trying to solve, and Candy can listen, ask questions or leave them to work. The model remains Kabir's project and is not treated as proof about the real square.
