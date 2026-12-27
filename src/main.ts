@@ -968,7 +968,7 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   const message=shell.querySelector<HTMLElement>('[data-message]')!;
   const hud={alive:shell.querySelector<HTMLElement>('[data-alive]')!,health:shell.querySelector<HTMLElement>('[data-health]')!,armour:shell.querySelector<HTMLElement>('[data-armour]')!,kills:shell.querySelector<HTMLElement>('[data-kills]')!,ammo:shell.querySelector<HTMLElement>('[data-ammo]')!,zone:shell.querySelector<HTMLElement>('[data-zone]')!};
   const input:BattleInput={moveX:0,moveY:0,aimX:1,aimY:0,fire:false};
-  let running=false,last=0,raf=0,mouse={x:canvas.width/2,y:canvas.height/2},stickPointer=-1;
+  let running=false,last=0,raf=0,mouse={x:canvas.width/2,y:canvas.height/2},stickPointer=-1,firePointer=-1;
   const keys=new Set<string>();
   const setMessage=(value:string)=>{message.textContent=value;};
   const draw=()=>{
@@ -1025,18 +1025,25 @@ function renderBattleArena(container: HTMLElement, desktop: boolean): void {
   shell.querySelector('[data-restart]')!.addEventListener('click',()=>{running=false;cancelAnimationFrame(raf);battleState=createBattleState((Date.now()^Math.floor(Math.random()*99999))>>>0);battleCompletionRecorded=false;overlay.hidden=false;overlay.querySelector('strong')!.textContent='LAST STAND';overlay.querySelector('span')!.textContent='MOVE · LOOT · SURVIVE';start.textContent='DROP INTO THE ARENA';draw();});
   shell.querySelector('[data-reload]')!.addEventListener('click',()=>reloadBattleWeapon(battleState));
   const fire=shell.querySelector<HTMLButtonElement>('[data-fire]')!;
-  fire.addEventListener('pointerdown',e=>{e.preventDefault();input.fire=true;aimAtNearest();});['pointerup','pointercancel','pointerleave'].forEach(name=>fire.addEventListener(name,()=>input.fire=false));
+  fire.addEventListener('pointerdown',e=>{e.preventDefault();firePointer=e.pointerId;fire.setPointerCapture(e.pointerId);input.fire=true;aimAtNearest();});
+  const stopFire=(e?:PointerEvent)=>{if(e&&e.pointerId!==firePointer)return;input.fire=false;firePointer=-1;};
+  ['pointerup','pointercancel','lostpointercapture'].forEach(name=>fire.addEventListener(name,e=>stopFire(e as PointerEvent)));
   const stick=shell.querySelector<HTMLElement>('[data-stick]')!;
   stick.addEventListener('pointerdown',e=>{stickPointer=e.pointerId;stick.setPointerCapture(e.pointerId);});
   stick.addEventListener('pointermove',e=>{if(stickPointer!==e.pointerId)return;const r=stick.getBoundingClientRect(),dx=(e.clientX-(r.left+r.width/2))/(r.width*.38),dy=(e.clientY-(r.top+r.height/2))/(r.height*.38);input.moveX=Math.max(-1,Math.min(1,dx));input.moveY=Math.max(-1,Math.min(1,dy));const knob=stick.querySelector<HTMLElement>('span')!;knob.style.transform='translate('+input.moveX*25+'px,'+input.moveY*25+'px)';});
-  const endStick=()=>{stickPointer=-1;input.moveX=0;input.moveY=0;stick.querySelector<HTMLElement>('span')!.style.transform='';};stick.addEventListener('pointerup',endStick);stick.addEventListener('pointercancel',endStick);
+  const endStick=(e?:PointerEvent)=>{if(e&&e.pointerId!==stickPointer)return;stickPointer=-1;input.moveX=0;input.moveY=0;stick.querySelector<HTMLElement>('span')!.style.transform='';};
+  ['pointerup','pointercancel','lostpointercapture'].forEach(name=>stick.addEventListener(name,e=>endStick(e as PointerEvent)));
+  const releaseControls=()=>{input.fire=false;firePointer=-1;keys.clear();endStick();};
+  const visibilityChange=()=>{if(document.hidden)releaseControls();};
+  window.addEventListener('blur',releaseControls);
+  document.addEventListener('visibilitychange',visibilityChange);
   canvas.addEventListener('pointermove',e=>{mouse={x:e.clientX,y:e.clientY};});
-  canvas.addEventListener('pointerdown',()=>{if(desktop){input.fire=true;}});const pointerUp=()=>{input.fire=false;};window.addEventListener('pointerup',pointerUp);
+  canvas.addEventListener('pointerdown',()=>{if(desktop){input.fire=true;}});const pointerUp=(e:PointerEvent)=>{if(desktop||e.pointerId===firePointer){input.fire=false;if(e.pointerId===firePointer)firePointer=-1;}};window.addEventListener('pointerup',pointerUp);
   const keyDown=(e:KeyboardEvent)=>{const key=e.key.toLowerCase();if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright',' '].includes(key))e.preventDefault();keys.add(key);if(key==='r')reloadBattleWeapon(battleState);if(key===' '){input.fire=true;aimAtNearest();}};
   const keyUp=(e:KeyboardEvent)=>{const key=e.key.toLowerCase();keys.delete(key);if(key===' ')input.fire=false;};
   window.addEventListener('keydown',keyDown);window.addEventListener('keyup',keyUp);
   draw();
-  battleStop=()=>{running=false;cancelAnimationFrame(raf);window.removeEventListener('keydown',keyDown);window.removeEventListener('keyup',keyUp);window.removeEventListener('pointerup',pointerUp);};
+  battleStop=()=>{running=false;cancelAnimationFrame(raf);releaseControls();window.removeEventListener('blur',releaseControls);document.removeEventListener('visibilitychange',visibilityChange);window.removeEventListener('keydown',keyDown);window.removeEventListener('keyup',keyUp);window.removeEventListener('pointerup',pointerUp);};
 }
 function renderPhoneContacts(): void {
   const contacts = $('#phone-contact-list');

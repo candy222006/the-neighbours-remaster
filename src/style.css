@@ -1078,3 +1078,23 @@
 /* Last Stand tactical radar is drawn inside the arena canvas; keep the map legible on narrow screens. */
 .last-stand-canvas-wrap{isolation:isolate}
 @media(max-width:420px){.last-stand-canvas{aspect-ratio:8/5}.last-stand-hud{gap:5px;padding:7px}.last-stand-hud span{font-size:7px}}
+
+/* Touch-first controls must remain available on Android phones in either orientation. */
+@media (hover: none) and (pointer: coarse) {
+  .last-stand-mobile { display: flex; }
+  .last-stand-desktop-help { display: none; }
+  .last-stand-controls button,
+  .last-stand-overlay button { min-width: 44px; min-height: 44px; touch-action: manipulation; }
+  .last-stand-stick { width: 100px; height: 100px; }
+}
+
+/* Keep the arena and both touch controls usable on short landscape phone screens. */
+@media (hover: none) and (pointer: coarse) and (orientation: landscape) {
+  .last-stand-top { padding: 7px 10px; }
+  .last-stand-top h3 { font-size: 21px; }
+  .last-stand-shell { gap: 6px; }
+  .last-stand-canvas-wrap { display: flex; justify-content: center; }
+  .last-stand-canvas { width: auto; height: min(42vh, 230px); max-width: 100%; }
+  .last-stand-stick { width: 76px; height: 76px; }
+  .last-stand-stick span { width: 30px; height: 30px; margin: -15px; }
+}
