@@ -1,0 +1,180 @@
+# Narrative Route and Knowledge Matrix — Planning Pass
+
+**Status:** Editorial route plan based on current scripts and implemented Chapter Two resolver. Chapters Three–Seven are not runtime implemented; their entries are requirements, not claims about current playability.  
+**Purpose:** Protect the central story from optional-scene gating and establish what must be tested when later chapters are implemented.
+
+## Route-wide rules
+
+1. The main story and major character arcs must be understandable in one normal playthrough. Optional scenes may deepen relationships, add context or reward revisits, but must not contain the only explanation of a required event.
+2. A missed introduction must not silently become prior knowledge. Recovery scenes should reintroduce the relevant person or topic in a natural way.
+3. Choices can change tone, order, preference or outcome, but a later scene must not assume a choice the player did not make.
+4. Resident presence and schedule availability are separate from "met" flags. A character must not speak in a scene simply because the player met them earlier if the character is not actually present.
+5. No character's unrelated optional activity should block another character's core arc.
+6. Family calls and messages are separate from scripted visit scenes. Do not duplicate or auto-complete existing daily check-in stages.
+7. Mainline word counts must be measured along a real route, excluding mutually exclusive branches and optional scenes. Aggregate draft word count is not playtime.
+
+## Chapter One — Arrival and first-week introductions
+
+**Current state:** 264 runtime beats. Monday–Sunday crosswalks cover all current scene keys. The structural graph audit records 23,654 all-branch words, a 5,415-word shortest declared path and a 12,923-word longest declared path. The longest path is a theoretical upper bound because positive flag eligibility is not simulated. These are not playtime figures.
+
+**Mainline knowledge:**
+- Candy arrives at the grandparents' home and learns the immediate household rhythm.
+- The first meetings with Ananya, Meera and Devika establish who they are and what Candy knows about them.
+- Later callbacks must not assume a conversation that the player missed.
+
+**Recovery:** Week Two recovery paths exist for missed first meetings with Ananya, Meera and Devika. This is not full campaign accessibility certification; later chapter scenes must still gate their knowledge on what Candy actually learned.
+
+**Pacing risk:** The shortest declared path is far below the eight-hour benchmark. Chapter One is an introduction week, not a route-length substitute for the full campaign. Do not pad it with mandatory errands.
+
+## Chapter Two — The shared-space question
+
+**Current state:** Fourteen implemented anchor scenes, plus a resolver and tests. The three companion packs and mainline candidates remain unimplemented.
+
+### Mainline spine
+1. Residents reveal different uses and priorities for the square.
+2. The player learns the difference between a shared expectation and an assigned duty.
+3. Residents test a reversible arrangement.
+4. The trial is reviewed and the square returns to ordinary use.
+5. The chapter closes without making Candy the permanent organiser.
+
+### Implemented schedule facts
+- C2-02 Deepa: morning windows from Week Two onward.
+- C2-03 Kiran: Monday/Friday evenings are reliable; Wednesday is conditional on Kabir's higher-priority household scene completing.
+- C2-05 Meera: Monday/Wednesday/Friday evenings from Week Two onward.
+- C2-06 Devika: Tuesday/Thursday evenings from Week Two onward.
+- C2-07 Kabir: Saturday afternoon from Week Three onward after the first meeting.
+- C2-08 Rohan: Monday/Thursday evenings from Week Three onward.
+- The shared-space opening/trial uses Saturday afternoon at the town square. Lead selection is Ananya, then Meera, then Devika, according to the relevant meeting flags.
+- Resolver order is personal character arcs first, then youth arcs, grandparents, shared-space scenes, Shetty-household scenes, and finally Chapter Two callbacks.
+
+### Callback knowledge and presence
+C2-13 callbacks are one-shot and schedule/presence gated:
+- Tara — Saturday evening, town square.
+- Rohan — Saturday evening, Nayak home.
+- Kabir — Saturday evening, Shetty home.
+- Meera — Saturday afternoon at the tea stall, or Sunday morning on the green path.
+- Deepa — Sunday morning, Shetty home.
+- Devika — Sunday evening, tea stall.
+
+Kabir's Saturday-evening Shetty-home arc takes priority over the callback. After `kabir-arc-3-complete`, the callback may appear on the same period re-render. Meera's alternate windows share one completion state. Do not create separate completion flags for the two windows.
+
+### Route risks and requirements
+- The 14 anchor scenes are not proof of a five-to-six-hour normal route. Measure the actual route after all choices and callbacks are reconciled.
+- Companion scenes must not compete with or duplicate the implemented 14 scenes.
+- The shared-space trial outcome must be carried into Chapter Five. If the player missed a trial conversation, later scenes must use resident summaries rather than claim Candy witnessed it.
+- Keep the square's arrangement reversible. Do not create a permanent rota, caretaker or repair job.
+- Do not require all six C2-13 callbacks to complete the chapter.
+
+## Chapter Three — The town opens out
+
+**Current state:** Sixteen first-pass screenplay scenes. Companion drafts add 57 scenes across eight files. No Chapter Three runtime scene keys, flags, schedules or resolver entries exist.
+
+### Mainline spine
+- Meera's monsoon photo essay moves from observation and brief through consent, selection, outside feedback and submission.
+- Ananya's client-room work moves from a plan to real use, feedback and practical revision.
+- Devika's professional boundary, Kiran's work and Deepa's communication thread continue independently.
+- Tara and Rohan's rehearsal thread resolves through creative feedback, not a relationship crisis.
+- The chapter expands the town beyond the residential lane without turning Candy into the manager of other people's work.
+
+### Required knowledge and recovery
+- Meera's essay must be understandable even if Candy missed an earlier optional photograph conversation. Use a concise recap before asking Candy to comment on a sequence.
+- Consent decisions must be based on what Meera actually asked and learned; do not assume an image is approved because Candy saw it.
+- Ananya's client feedback must be grounded in a prior meeting or a clear recap. Candy must not become the designer or the client's representative.
+- Kiran and Deepa's professional work remains theirs; do not assign Candy technical or school-administration tasks.
+
+### Consolidation and pacing
+Merge the repeated Ananya room revisions into one progression. Merge repeated Kiran drawing corrections and Deepa sentence edits. Preserve distinct stages of Meera's essay; do not schedule multiple scenes that ask the same caption/crop question. Keep the submission outcome in the mainline so the essay does not remain an endless optional project.
+
+## Chapter Four — What we make room for
+
+**Current state:** Eighteen first-pass screenplay scenes. Companion drafts add 68 scenes across nine files. No runtime implementation exists.
+
+### Mainline spine
+- The family visit is arranged in pieces and adapts to actual availability.
+- Lakshmi and Nandini remain independent people with their own plans.
+- Ananya's professional boundary, Nandini's course project and the residents' separate work threads continue without becoming a single family programme.
+- The visit ends without a forced reunion, crisis or permanent family decision.
+
+### Required knowledge and recovery
+- Do not assume Lakshmi or Nandini completed an optional call before appearing in a visit scene.
+- Do not make the family visit contingent on the player completing every optional call or project conversation.
+- Nandini's project must retain its established subject and context. Do not invent an institution, grade, deadline or future career choice.
+- If Candy missed an earlier project conversation, Nandini can explain the current state without claiming they discussed it before.
+
+### Consolidation and pacing
+Merge Nandini's repeated project explanations into one clear progression: work in progress, explanation, useful feedback, self-directed next step. Choose one strong scene for the family visit's flexible schedule and one for its closing. Avoid repeated "quiet afternoon" scenes that deliver the same message.
+
+## Chapter Five — The work between us
+
+**Current state:** Twenty first-pass screenplay scenes. Companion drafts add 58 scenes across eight files. No runtime implementation exists.
+
+### Mainline spine
+- The Chapter Two shared-space trial has become ordinary use.
+- Residents review the arrangement and hold a modest open afternoon.
+- Deepa's plants, Kiran's maintenance boundary, Devika's wording, Meera's photography, Ananya's layout, Tara/Rohan's contribution and Kabir's model-town project retain distinct purposes.
+- The event adapts to actual Chapter Two outcomes and actual attendance.
+
+### Required knowledge and recovery
+- Never assume Candy attended the open afternoon if he did not.
+- Do not claim that a resident agreed to a responsibility unless the relevant conversation and choice occurred.
+- The event must not create a permanent rota, caretaker, technician, lawyer, photographer or organiser.
+- Kabir's model remains child-led; adult feedback cannot become ownership.
+- Meera's photography must respect actual consent state. Not taking a photograph is a valid outcome.
+
+### Consolidation and pacing
+Reduce repeated "no rota/maintenance is not repair" scenes to one clear explanation and one meaningful application. Consolidate Kabir's model-town thread into build, test, show, feedback and choice. The open afternoon is one event, not a sequence of repeated planning meetings.
+
+## Chapter Six — A season of returning
+
+**Current state:** Sixteen first-pass screenplay scenes. Companion drafts add 45 scenes across six files. No runtime implementation exists.
+
+### Mainline spine
+- Seasonal routines change without assuming one shared holiday or observance.
+- Ajja and Ajji remember the old outing differently.
+- They choose an outing that fits their present preferences, take it, and decide what they want to keep.
+- Devika, Nandini, Rohan and other residents continue their own plans.
+
+### Required knowledge and recovery
+- The outing is the grandparents' decision. Candy may accompany them but does not organise or compel it.
+- Do not imply Lakshmi or Nandini joined unless their actual visit/call state supports it.
+- Do not assume every character celebrates the same holiday.
+- Pet scenes with Bhoora and Malli must not become chore tasks or duplicate existing pet moments.
+
+### Consolidation and pacing
+Keep one progression from two memories to a shared decision, the outing itself and a short after-reflection. Merge repeated route-choice and "next year can be different" scenes. Retain pet moments only where they add distinct character or atmosphere.
+
+## Chapter Seven — The lives we continue
+
+**Current state:** Eighteen first-pass screenplay scenes. Companion drafts add 51 scenes across seven files. No runtime implementation exists.
+
+### Mainline spine
+- Major character arcs receive a meaningful continuation or close.
+- Candy can choose an ordinary next rhythm without being forced into a career, education, romance, family or move-out ultimatum.
+- The campaign ends as an authored story while free-roam continues.
+
+### Required knowledge and recovery
+- A final scene may reference only relationships and conversations the player actually experienced.
+- No optional scene should contain the only explanation of a character's ending.
+- Do not create permanent meeting schedules or relationship gates from a casual invitation.
+- The final free-roam transition must preserve the player's ability to continue ordinary activities.
+
+### Consolidation and pacing
+Choose a small number of distinct closing scenes. Avoid repeating the same emotional function through several versions of a quiet afternoon, a declined invitation or a conversation that does not need a conclusion. The mainline candidate `C7-M01` can expand C7-18 if useful; it should not create another mandatory finale.
+
+## Cross-chapter acceptance gates
+
+Before runtime implementation:
+- Every scene has one unique key and one canonical home in a master chapter script.
+- Every scene's availability and knowledge requirements are explicit.
+- Major arcs have a reachable mainline path without unrelated optional flags.
+- Missed introductions and missed knowledge have deliberate recovery.
+- Choices are outcome-aware; later scenes never assume a mutually exclusive branch.
+- Schedule collisions and same-period re-render priorities are tested.
+- Companion scenes are integrated only when they add new information, consequence, character texture or replay value.
+- Route word counts are calculated from one actual path, not the aggregate of every branch.
+
+After implementation:
+- Add deterministic offline resolver tests for schedule, presence, one-shot and priority behaviour.
+- Add route tests for the shortest plausible normal path and important outcome combinations.
+- Measure player-facing dialogue separately from stage directions and optional branches.
+- Validate playtime on the final Android build; no current draft count substitutes for that measurement.
