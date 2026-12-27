@@ -1384,3 +1384,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Tests added:** `tests/chapter-two-callback-outcomes.test.mjs` checks the default and each recorded-choice branch for those three callbacks, and asserts unselected approaches are not presented as facts.
 - **Scope:** tests only; no runtime code, dialogue or save data changed.
 - **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+
+
+## Current handoff override — 27 December 2026 (Meera and Devika callback knowledge audit)
+
+- **Branch:** `story/chapter-two-meera-devika-callback-knowledge`, based on main `30b866ef9af93bcefe33633eee66859c5ffc9730` after PR #203 merged.
+- **Audit:** extended C2-13 choice-knowledge regression coverage to Meera's consent/sequence branches and Devika's exception/boundary-repair branches.
+- **Scope:** test-only addition to `tests/chapter-two-callback-outcomes.test.mjs`; no runtime or dialogue changes.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** review exact-head CI, then continue the Chapter Two continuity audit.
