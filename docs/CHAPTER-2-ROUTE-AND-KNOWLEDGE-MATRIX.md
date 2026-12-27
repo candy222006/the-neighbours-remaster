@@ -109,7 +109,7 @@ The date/location anchors in Section 2 were checked against the master screenpla
 
 ## 5. Route-length boundary
 
-The current screenplay inventory contains 38 designated main-story units and approximately 48,181 scene-body words. This includes mutually exclusive choice branches and stage directions. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
+The current screenplay inventory contains 39 designated main-story units and approximately 49,453 scene-body words. This includes mutually exclusive choice branches and stage directions. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
 
 The approved Chapter Two target is 72,000–86,400 player-facing words on a normal route at the agreed 240-words-per-minute calculation. The current inventory does not meet that target. Do not claim the 5–6-hour target until a route-level dialogue count and timed story-only playthrough verify it.
 
@@ -118,7 +118,7 @@ The approved Chapter Two target is 72,000–86,400 player-facing words on a norm
 1. Confirm every scene's intended route status against the actual runtime selector and resolver.
 2. Resolve the C2-04 classification in all script references; it remains optional.
 3. Check that each date/period has only one mandatory location commitment and that travel assumptions do not create impossible same-period visits.
-4. Audit the 38 screenplay-designated main-story units for distinct progression and remove repeated explanations before adding new scenes.
+4. Audit the 39 screenplay-designated main-story units for distinct progression and remove repeated explanations before adding new scenes.
 5. Identify which new scenes need first-meeting recovery or a short recap, and which can begin independently.
 6. Calculate the shortest coherent player-facing route after mutually exclusive branches are removed.
 7. Expand only the genuine central route toward 72,000–86,400 words. Do not add errands, shopping, idle time, or optional discoveries to reach the target.
@@ -172,7 +172,7 @@ C2-20 remains the mainline scene in which Kabir tests the road bend with Kiran's
 
 ## 10. Preliminary route-path estimate — explicit choices only
 
-A mechanical pass selected one branch per explicit player-choice block across the 38 screenplay-designated main-story units. It includes C2-01 and C2-12's numbered player choices, assumes the completed C2-12 path for C2-14, and counts only C2-28's afternoon mainline segment. It excludes C2-04, C2-13, C2-41 and the optional C2-28 morning segment.
+A mechanical pass selected one branch per explicit player-choice block across the 39 screenplay-designated main-story units. It includes C2-01 and C2-12's numbered player choices, assumes the completed C2-12 path for C2-14, and counts only C2-28's afternoon mainline segment. It excludes C2-04, C2-13, C2-41 and the optional C2-28 morning segment.
 
 | Route selection | Approx. words | At 240 words/min |
 |---|---:|---:|
@@ -208,3 +208,8 @@ C2-60 follows C2-22 but is not another notice-design scene. Isha returns to her 
 ## C2-61 — Meera's independent monsoon photo essay
 
 C2-61 occurs Wednesday 17 June evening at Meera's home, within her established Monday/Wednesday/Friday home availability. It follows C2-17's Wednesday-morning introduction but is not a prerequisite for C3-02: if Candy misses C2-61, C3-02 introduces the developing project without claiming he saw the June contact sheets. If seen, C3-02 may recall the working note and Candy's observation. C2-61 is distinct from the shared-square photo record and C2-59 freelance negotiation. During runtime integration, reconcile this mainline screenplay anchor with the older optional C2-05 Meera event in the same evening-home availability; do not schedule duplicate Meera scenes in one period.
+
+
+## Ananya client-room continuity bridge — C2-51 to C3-03 — 28 December 2026
+
+C2-51 and C3-03 are now explicitly the same client-room project. C2-51 remains the initial market conversation about the client's request for a quieter room and Ananya's decision to observe its actual use before choosing samples or a layout. C3-03 now explains that the brief became more specific after she observed the room during a busier period and heard from another household member. If Candy saw C2-51, the sample-card conversation is a shared memory; if missed, C3-03 introduces the brief without claiming prior discussion. C3-11 and C3-17 continue the same project through the client's decision and practical handoff. This client-room progression remains separate from the shared-square drawings in C2-19/C2-46.
