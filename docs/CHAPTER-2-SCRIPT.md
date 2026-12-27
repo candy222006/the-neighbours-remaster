@@ -731,9 +731,9 @@ The next time I pass the square, I notice the bench has shifted a little. The no
 
 I remember the chalk line, the different reasons people gave for wanting the space kept clear, and the way the conversation continued after I left. The residents did not need me to settle it. They needed a chance to try something and decide what to change.
 
-**If the player missed the shared-space thread:**
+**If the player did not complete C2-12:**
 
-The neighbourhood has carried on while I have been doing other things. The square is still there, and the people who use it have made a few small adjustments. I do not know every discussion that led to them. I only notice that the place looks a little different the next time I pass through.
+I wasn't there for the trial itself. The square is still there, and the people who use it have made a few small adjustments. I do not know every discussion that led to them. I only notice that the place looks a little different the next time I pass through.
 
 **Shared closing narration:**
 
@@ -1685,7 +1685,13 @@ I ask what happened to the game night.
 
 He puts the phone down and leans back.
 
-If Candy saw C2-58, use exactly one matching callback: r2-invite-one-game means he sent the short invitation with one game; r2-invite-delegate means he asked a friend to choose the second game; r2-invite-open-time means he removed the schedule and left the end open; r2-invite-unsent means he left the message unsent. Keep the update brief and do not imply that the group has already met again. If Candy missed C2-58, omit the callback and let Rohan describe the earlier group night as below.
+**C2-58 callback — display exactly one line when its matching memory exists; otherwise omit this block. These are updates to Rohan's invitation, not evidence that the group has met again:**
+- `r2-invite-one-game`: **ROHAN:** I kept the invitation to one game. It feels less like I'm trying to plan everybody's evening.
+- `r2-invite-delegate`: **ROHAN:** I left room for someone else to choose the next game. I don't have to decide every round.
+- `r2-invite-open-time`: **ROHAN:** I removed the schedule. People can decide when they're ready to leave.
+- `r2-invite-unsent`: **ROHAN:** I left the message unsent. I still want to see them; I just don't need to force a plan tonight.
+
+If Candy missed C2-58, omit the callback entirely and let Rohan describe the earlier group night as below.
 
 **ROHAN:** I had a list of games, a time for each one, a backup in case somebody didn't like the first one. I even thought about snacks. Then two people arrived late, one person wanted to leave early, and I started trying to rearrange everything while we were supposed to be playing.
 
@@ -1967,7 +1973,7 @@ Tara's recording is saved. The residents' observation is still one observation. 
 
 The morning begins on the green path. The trees are still holding the cooler air from the night, and the square is quiet beyond them. If Meera is present, she is checking the light near the trees, but she has not lifted her camera. She asks whether I want to walk towards the square.
 
-If this is Candy's first proper meeting with Meera because the earlier introduction was missed, the existing first-meeting recovery is used here. It sets the meeting flag and gives her the same agency and introduction as the Chapter One recovery. Do not run a second introduction after it. If Meera is already known, skip the introductory exchange and let the conversation begin with the photographs. If she is unavailable, Candy makes the walk alone.
+If this is Candy's first proper meeting with Meera because the earlier introduction was missed, reuse the first-meeting dialogue from C2-17 exactly once before the quiet-view conversation. Set the meeting flag. Do not add a second introduction or imply that Candy has already seen her photographs. If Meera is already known, skip the introduction and begin with the photographs. If she is unavailable, Candy makes the walk alone.
 
 The first visit is quiet. The bench is mostly in shade, and the path is clear. From the entrance, the noticeboard is easy to see. The route looks comfortable.
 
@@ -2019,15 +2025,17 @@ If I did not see the morning view, the noticeboard note gives me the basic compa
 - **Make no further change until the residents have more observations.**  
   Waiting is also a decision. The current arrangement remains temporary, and nobody is assigned to monitor it. The residents can continue using the space without treating every small movement as a new test.
 
-If Candy chooses not to contribute, the residents still review the notes and agree on a limited next step. The scene does not make Candy the organiser or the person responsible for collecting observations.
+If Candy chooses to wait for more observations, the residents still review the notes and decide what information would help them later. The scene does not make Candy the organiser or the person responsible for collecting observations.
 
-The next step is written in plain language. It is a note of what the residents intend to try, not a permanent instruction. The surface concern remains separate and still needs the appropriate inspection route. The trial has not solved drainage or created a maintenance duty.
+The next step is written in plain language. It records the selected limited action, not a permanent instruction. The surface concern remains separate and still needs the appropriate inspection route. The trial has not solved drainage or created a maintenance duty.
 
-The residents settle on a modest arrangement: keep a clear route, preserve a usable place to sit, and leave the exact bench position open to small adjustments. The open patch remains free rather than being assigned a permanent purpose. The notice describes the temporary arrangement without promising that nobody will ever need to move the bench again.
+**Conditional outcome — use only the paragraph matching Candy's C2-28 choice; never combine these outcomes:**
+- **Bench moved:** The note records a small, reversible bench adjustment and another look at the walking route. The seat may lose a little shade, but the turn has more room.
+- **Notice improved:** The bench stays where it is. The note records that the next test is making the notice easier to see from the green-path approach, without treating a visibility problem as a layout problem.
+- **Open patch preserved:** The note records that the open patch will remain unassigned. It stays available for passing, pausing or play rather than receiving furniture simply to make the plan look complete.
+- **Wait for more observations:** The current arrangement remains provisional. The residents make no new physical or notice change until they have a clearer reason to do so.
 
-If Candy supported the clear route as the first priority, the note records that priority plainly while keeping the seat usable. If he supported the shaded place, the note records the need to preserve a comfortable seat without blocking the route. If he chose to wait, the exact position remains provisional for another short period. If he declined to contribute, the residents still make the same practical decision from the observations they have.
-
-The two periods have not produced one perfect answer. They have given the residents something more useful: a shared description of what changes between a quiet hour and a busy one, and a modest arrangement they can use tomorrow without appointing anyone to supervise it.
+Whichever limited step is selected, nobody orders permanent furniture, calls a contractor or receives a new maintenance duty. The two periods have not produced one perfect answer. They have given the residents a more useful description of what changes between a quiet hour and a busy one, and a next step that remains reversible.
 
 **Safe resume and continuity rules:**
 - Morning and afternoon are separate scene triggers. The morning segment completes within the morning period; it never waits for the afternoon.
@@ -2596,6 +2604,8 @@ She does not ask Candy to choose the final layout or to persuade the residents. 
 **Cast:** Meera; Candy.  
 **Mainline role:** Advance Meera's editorial decision before the trial. A photograph can document the layout without claiming consent, approval or a complete account of the people who use the square.
 
+**First-meeting recovery:** If Candy has not met Meera before this scene, she introduces herself naturally before discussing the photographs: **MEERA:** I'm Meera. I take photographs for work, mostly freelance. I have been recording the temporary layout here, but I don't think we've properly met. Set the meeting flag and continue without replaying the Chapter One introduction.
+
 Meera has a small folder with three prints and a few contact sheets. She is not photographing the path at this moment. She has already taken the images she wanted of the empty layout and is deciding which ones are useful enough to keep in the working selection.
 
 One print shows the bench from the entrance. Another shows the tree and the shaded patch. A third includes a person at the far edge of the frame, too distant to recognise clearly, but close enough that Meera is not comfortable using it without asking.
@@ -2614,7 +2624,11 @@ She has considered asking the person later, but she does not know whether she wi
 
 She turns to the other two prints. They show the layout without identifiable people. They are less dramatic, but they show the bench, the route and the shade clearly. They do not prove how many people used the space or whether everyone liked it.
 
-If Candy discussed consent with her in C2-17, Meera may refer to that conversation. If not, she explains the decision from the beginning. She does not assume Candy remembers an earlier photograph or a private exchange.
+**Consent-method callback — use exactly one path:**
+- **If Candy saw C2-17:** **MEERA:** You remember the empty-layout frame I took from the green path? I kept that one. There's another frame with a passer-by, and I'm still not comfortable using it without asking.
+- **If Candy missed C2-17:** **MEERA:** I've been recording the temporary layout from the same viewpoints. One frame includes a passer-by. It is a stronger composition, but that person never agreed to be part of a public photo essay, so I haven't used it.
+
+Do not include both lines. The second path is a concise recovery of the photographic method, not a claim that Candy witnessed the earlier conversation.
 
 **CHOICE — What should she do with the third print?**
 
@@ -3636,15 +3650,11 @@ He says he likes being the person who invites people over. He likes seeing diffe
 
 The controller is still beside him. He picks it up, checks the battery and puts it down again.
 
-**CANDY:** Do you want to play something now?
+**ROHAN:** I still want to play something. I just don't need to turn tonight into a test run for the next group evening.
 
-Rohan looks at the screen, then at the phone.
+We talk for a little while about the games he actually enjoys, rather than the ones he listed because he thought someone else might prefer them. He admits that he had almost forgotten to choose something for himself. The controller stays beside him; tonight's visit does not need to become a second game night.
 
-**ROHAN:** Maybe. But not the game-night version. Just one game.
-
-If Candy agrees, Rohan chooses something with short rounds. He explains the controls and lets Candy try without giving a running commentary. If Candy says he would rather talk, Rohan puts the controller aside. If Candy needs to leave, Rohan accepts it without treating the visit as a failed plan.
-
-The small activity does not replace the group invitation. It gives Rohan a chance to enjoy playing without managing anyone else.
+The later C2-26 visit gives Candy and Rohan room to share a short game without making this invitation conversation carry a second player decision.
 
 Before Candy leaves, Rohan checks the draft one last time. He has either sent a simpler invitation, asked a friend to choose one part, removed the schedule or left it unsent. He does not ask Candy to monitor the replies or help organise the evening.
 
