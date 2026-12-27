@@ -1949,6 +1949,17 @@ test('neighbour-home fallback feedback uses natural wording for sit, help and pl
   assert.doesNotMatch(main, /action \+ 'ing at '/);
 });
 
+test('active neighbour-home visits survive save-slot reloads without bypassing room access', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const visits = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
+  assert.match(main, /state\.activeNeighbourVisit = getNeighbourHomeVisitSnapshot\(activeNeighbourVisit\)/);
+  assert.match(main, /restoreNeighbourHomeVisitSnapshot\(candidate\.activeNeighbourVisit, restoredWorld\.dayIndex/);
+  assert.match(main, /activeHomeLocation === restoredWorld\.locationId/);
+  assert.match(main, /if \(activeNeighbourVisit\) \{\s*renderHomeExploration\(\);\s*\$\('#home-exploration-modal'\)\.hidden = false;/);
+  assert.match(main, /activeNeighbourVisit = \{ \.\.\.activeNeighbourVisit, dayIndex: state\.world\.dayIndex, completedActions: \[\] \}/);
+  assert.match(visits, /canEnterNeighbourRoom\(room, access\)/);
+});
+
 test('only meaningful neighbour-home actions advance one world period', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /if \(\['talk', 'sit', 'help', 'play'\]\.includes\(action\)\) \{\s*state\.world = advanceWorldTime\(state\.world\);/);
