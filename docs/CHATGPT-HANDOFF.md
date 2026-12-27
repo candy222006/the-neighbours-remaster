@@ -1457,3 +1457,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Scope:** test-only addition to `tests/chapter-two-callbacks.test.mjs` plus this handoff. No runtime or dialogue changes.
 - **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
 - **Next:** verify CI; continue the Chapter Two route and pacing audit.
+
+## Current handoff override — 27 December 2026 (Devika exception-outcome continuity guard)
+
+- **Branch:** `story/chapter-two-exception-outcome-coverage`, based on main `7385c567ac6085898e28c0d3a58e002a53781f06`.
+- **Audit finding:** C2-11 stores three distinct outcomes for handling absences and rota exceptions. The shared-space trial already contains conditional follow-through for all three, but the shared-space regression suite did not assert that any of those outcomes reached the later trial text.
+- **Coverage added:** each C2-11 outcome is independently passed through the week-three shared-space event resolver and must produce its corresponding trial detail.
+- **Scope:** test-only; `tests/chapter-two-shared-space.test.mjs`. No runtime dialogue, story gates, relationship effects or save data changed.
+- **Verification:** PR not yet opened; exact-head CI has not yet run. No manual playthrough or Android-device test claimed.
+- **Next:** verify this focused coverage, then continue the Chapter Two route/knowledge audit beyond resolver one-shot and callback-priority checks.
