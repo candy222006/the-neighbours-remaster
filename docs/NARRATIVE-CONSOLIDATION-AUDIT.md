@@ -545,3 +545,11 @@ C2-60 introduces Isha's own college design page and its first distance/readabili
 - The chapter's declared three major player-facing choice moments remain C4-04, C4-17 and C4-19. C4-08 is not a fourth major choice and no relationship flag or new runtime behaviour is proposed.
 - The revision also removes an unsupported detail about Nandini's ratings beside cooking experiments; the notebook belongs to Lakshmi and the scene stays within established family knowledge.
 - **Scope:** screenplay-only change on the open story PR branch. No runtime scene key, resolver, schedule, save data or feature changed.
+
+
+## Chapter Five choice-cadence check — 28 December 2026
+
+- Compared the chapter's declared two-choice map against every explicit `**CHOICE**` marker in `docs/CHAPTER-5-SCRIPT.md`.
+- The screenplay contains exactly the two mapped player-facing choice points: C5-11 (“The afternoon is not a stage”) and C5-14 (“A disagreement that stays small”). No additional explicit dialogue-choice marker was found.
+- Both choice points preserve resident ownership: Candy's participation does not create a duty, and his response to the disagreement does not appoint a coordinator or create a rota.
+- **Result:** no screenplay edit required for the explicit choice-marker count. This is a text audit only; it does not certify route reachability, schedule validity, word count or runtime implementation.
