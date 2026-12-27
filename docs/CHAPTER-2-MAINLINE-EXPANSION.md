@@ -1498,3 +1498,8 @@ The scene ends with Kabir deciding what he wants to build next, not with an adul
 
 **Continuity and consequence:** This is an alternative Sunday-morning household scene, not an extra mandatory stop. Deepa and Kabir are both scheduled at the Shetty home. Kabir remains the author of his model; Deepa's role is to ask questions and give him room to explain. The scene may set a light Kabir/Deepa memory, but it cannot determine the residents' bench decision or turn the model into a design tool for the square.
 
+
+
+## Current master-script selected-path reference — 28 December 2026
+
+This document remains source material; `docs/CHAPTER-2-SCRIPT.md` is the current master screenplay. The latest parser of the master script returns 40,710 shortest / 41,016 representative / 41,252 longest words across all 39 designated mainline units, selecting one non-menu dialogue variation from each of 28 variation blocks, one option at each of seven major choices and one attended callback per state. It excludes optional scenes, first-meeting recoveries, author notes and everyday-activity outcomes. The count is a full scheduled-mainline selected path, not measured playtime or a guarantee of a normal route. Do not treat the older 45,849 full-section inventory in this draft as a player-facing route count.
