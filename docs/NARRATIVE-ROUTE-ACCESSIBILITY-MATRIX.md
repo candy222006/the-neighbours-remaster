@@ -67,12 +67,12 @@ Kabir's Saturday-evening Shetty-home arc takes priority over the callback. After
 
 ## Chapter Three — The town opens out
 **Current state:** Twenty master-script scenes. Thirteen are now main-story anchors (C3-01, C3-06, C3-09, C3-11, C3-12, C3-13, C3-14, C3-15, C3-16, C3-17, C3-18, C3-19 and C3-20); seven optional scenes remain. Companion drafts add 57 scenes across eight files. No Chapter Three runtime scene keys, flags, schedules or resolver entries exist.
-**Current state:** Sixteen first-pass screenplay scenes. Companion drafts add 57 scenes across eight files. No Chapter Three runtime scene keys, flags, schedules or resolver entries exist.
+
 
 ### Mainline spine
 - Meera's monsoon photo essay moves from observation and brief through consent, selection, outside feedback and submission.
-- Ananya's client-room work moves from a plan to real use, feedback and practical revision.
-- Devika's professional boundary, Kiran's work and Deepa's communication thread continue independently.
+- Ananya's client-room work moves from a plan to real use, feedback and practical handoff; Isha's design proof and Tara/Rohan's rehearsal each reach a practical next step.
+- Meera's publication proof is checked before sharing; Devika's professional boundary, Kiran's work and Deepa's communication thread continue independently.
 - Tara and Rohan's rehearsal thread resolves through creative feedback, not a relationship crisis.
 - The chapter expands the town beyond the residential lane without turning Candy into the manager of other people's work.
 
@@ -87,13 +87,13 @@ Merge the repeated Ananya room revisions into one progression. Merge repeated Ki
 
 ## Chapter Four — What we make room for
 **Current state:** Twenty master-script scenes. Thirteen are now main-story anchors, including Lakshmi's walk, Nandini's project, Meera's narrowed paid assignment and Deepa/Kavitha's school-planning progression. Seven optional scenes remain. Companion drafts add 68 scenes across nine files. No runtime implementation exists.
-**Current state:** Eighteen first-pass screenplay scenes. Companion drafts add 68 scenes across nine files. No runtime implementation exists.
+
 
 ### Mainline spine
 - The family visit is arranged in pieces and adapts to actual availability.
 - Lakshmi and Nandini remain independent people with their own plans.
 - Ananya's professional boundary, Nandini's course project and the residents' separate work threads continue without becoming a single family programme.
-- The visit ends without a forced reunion, crisis or permanent family decision.
+- Lakshmi's independent walking routine and Nandini's project explanation are mainline. Meera's narrowed paid assignment and Deepa/Kavitha's school-community proposal continue alongside the visit. The visit ends without a forced reunion, crisis or permanent family decision.
 
 ### Required knowledge and recovery
 - Do not assume Lakshmi or Nandini completed an optional call before appearing in a visit scene.
@@ -106,11 +106,11 @@ Merge Nandini's repeated project explanations into one clear progression: work i
 
 ## Chapter Five — The work between us
 **Current state:** Twenty master-script scenes. Eight main-story anchors now cover the planning, open afternoon, variable attendance, responsibility disagreement and attended/missed aftermath. Twelve optional scenes remain. Companion drafts add 58 scenes across eight files. No runtime implementation exists.
-**Current state:** Twenty first-pass screenplay scenes. Companion drafts add 58 scenes across eight files. No runtime implementation exists.
+
 
 ### Mainline spine
 - The Chapter Two shared-space trial has become ordinary use.
-- Residents review the arrangement and hold a modest open afternoon.
+- Residents review the arrangement, hold a modest open afternoon, discuss the difference between welcome and permanent duty, and reflect on the event whether Candy attended or not.
 - Deepa's plants, Kiran's maintenance boundary, Devika's wording, Meera's photography, Ananya's layout, Tara/Rohan's contribution and Kabir's model-town project retain distinct purposes.
 - The event adapts to actual Chapter Two outcomes and actual attendance.
 
@@ -126,12 +126,12 @@ Reduce repeated "no rota/maintenance is not repair" scenes to one clear explanat
 
 ## Chapter Six — A season of returning
 **Current state:** Sixteen master-script scenes. Eleven main-story anchors now cover Ananya, Devika, Meera, both grandparents' perspectives, the outing and its aftermath. Five optional scenes remain. Companion drafts add 45 scenes across six files. No runtime implementation exists.
-**Current state:** Sixteen first-pass screenplay scenes. Companion drafts add 45 scenes across six files. No runtime implementation exists.
+
 
 ### Mainline spine
 - Seasonal routines change without assuming one shared holiday or observance.
 - Ajja and Ajji remember the old outing differently.
-- They choose an outing that fits their present preferences, take it, and decide what they want to keep.
+- They choose an outing that fits their present preferences, take it, and decide what they want to keep. Ananya, Devika and Meera each have a separate seasonal continuation.
 - Devika, Nandini, Rohan and other residents continue their own plans.
 
 ### Required knowledge and recovery
@@ -145,10 +145,10 @@ Keep one progression from two memories to a shared decision, the outing itself a
 
 ## Chapter Seven — The lives we continue
 **Current state:** Eighteen master-script scenes. Twelve main-story anchors now give the core neighbour ensemble distinct continuations across the chapter's weeks; six optional scenes remain. Companion drafts add 51 scenes across seven files. No runtime implementation exists.
-**Current state:** Eighteen first-pass screenplay scenes. Companion drafts add 51 scenes across seven files. No runtime implementation exists.
+
 
 ### Mainline spine
-- Major character arcs receive a meaningful continuation or close.
+- Ananya, Meera, Isha, Rohan, Tara, Deepa, Kiran and the grandparents receive distinct continuations across separate weeks; the main route does not gather the whole cast for a roll call.
 - Candy can choose an ordinary next rhythm without being forced into a career, education, romance, family or move-out ultimatum.
 - The campaign ends as an authored story while free-roam continues.
 
