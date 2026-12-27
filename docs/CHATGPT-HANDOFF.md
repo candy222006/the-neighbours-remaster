@@ -1,3 +1,15 @@
+## Current handoff override — 27 December 2026 (Chapter Four first draft)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (draft).
+- **New screenplay:** `docs/CHAPTER-4-SCRIPT.md` — first-pass Chapter Four, 3 August–27 September 2026, 18 scenes across eight in-game weeks.
+- **Central thread:** Lakshmi and Nandini visit the grandparents in pieces rather than as one perfect family programme. The chapter explores time, routines, family closeness and ordinary adjustment without inventing crisis or estrangement.
+- **Ensemble threads:** Ananya's work/family boundary; Meera's narrower paid assignment and protected personal time; Devika's professional capacity; Deepa/Kavitha's disagreement over a school-community activity; Tara's and Rohan's independent commitments; Ajja's choice to keep time for himself.
+- **Continuity protections:** Lakshmi/Nandini's existing five-stage optional call arcs remain separate and are not reset or auto-completed. No scene assumes Candy attended a missed optional conversation. Raghav and Arjun remain supporting presences. No new locations, NPCs, features, flags or runtime behaviour are introduced.
+- **Status:** Documentation-only first draft; not locked canon, not implemented, no tests or playthrough claimed.
+- **Production order remains:** write forward through the remaining campaign; consolidate continuity, route accessibility, pacing and dialogue polish after the full campaign exists.
+
+---
+
 ## Current handoff override — 27 December 2026 (campaign-first writing begins)
 
 - **Main baseline:** `fd8ce2e42c7b029e559d5731cb2904135cd0f39f`; latest main push verification run #52090408121 completed successfully.
