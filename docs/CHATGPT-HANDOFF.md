@@ -1547,3 +1547,15 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Audit:** appended the confirmed timeline, ordering corrections, open-calendar intervals and next pacing checks to `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`. Mandatory-route estimates are unchanged: approx. 67,423–74,931 scene-body words across the campaign depending on Chapter One path; this is not a clean dialogue-only route count or verified playtime. Chapter Two's 5–6-hour normal-playthrough target and the overall eight-hour target remain unmet.
 - **Scope:** screenplay and narrative documentation only. No feature/system review, runtime implementation, dialogue polish, tests, build, playthrough or Android-device validation.
 - **Next:** inspect the long Chapter Six/Seven pacing intervals and build a true chapter-by-chapter route/knowledge matrix, then expand only distinct main-story progression. Continue to defer dialogue polish until the stories are stitched together.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two inventory correction and Nandini scene consolidation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224, open and draft.
+- **Chapter Four:** consolidated C4-15 to remove repeated project-explanation/choice beats. Nandini's scene now moves once from her edited summary to Candy's optional reader response and then to an independent sibling conversation. No new canon or runtime behavior.
+- **Chapter Two inventory:** current master screenplay has 46 scene sections; 35 are screenplay-designated main-story units including C2-14 close, with a mechanical 46,247 scene-body words across dialogue, branches and stage directions. Eleven sections are optional/alternate. This is not a mandatory runtime route count. C2-04 is a known mismatch: screenplay says main-story anchor while runtime status says optional. C2-42–C2-56 remain screenplay-only.
+- **Count correction:** the old 21,100-word Chapter Two figure and 67,423–74,931 all-chapter aggregate are obsolete. Do not repeat them. A new aggregate is withheld until the route matrix classifies mandatory, optional, alternative and recovery scenes.
+- **Targets:** Chapter Two's approved 5–6-hour player-facing route and the overall eight-hour normal-playthrough target remain unmet. The 115,200-word aggregate first-draft benchmark is separate from route playtime.
+- **Files:** `docs/CHAPTER-4-SCRIPT.md`, `docs/LONGFORM-NARRATIVE-CAMPAIGN.md`, `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`, this handoff.
+- **Scope:** story-only screenplay/documentation work. No feature/system review, runtime changes, tests, build, playthrough or Android-device validation.
+- **Next:** build Chapter Two's route/knowledge matrix first, resolving script labels against current runtime optionality and identifying alternatives/recovery paths. Then recalculate the full campaign route and expand only genuine mandatory progression.
