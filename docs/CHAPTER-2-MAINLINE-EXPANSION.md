@@ -985,134 +985,50 @@ She continues towards home. I carry the bag the rest of the way. The route is sh
 
 **Provisional window:** Wednesday 17 June, evening.  
 **Location:** Shetty home.  
-**Cast:** Isha, if scheduled and already introduced; fallback version uses the printed draft without attributing an earlier meeting.  
-**Mainline role:** Define the limits of the noticeboard as a communication tool; avoid repeating the earlier typography test.
+**Cast:** Isha, if scheduled and already introduced; fallback uses the printed draft without attributing a conversation.  
+**Mainline role:** Show the limit of a noticeboard: it can share settled information, but it cannot replace a real conversation when someone's situation does not fit the page.
 
-Isha has pinned the draft notice to a board at eye level. She steps back, then walks past it without stopping. She does it again, this time slowing down.
+Isha has pinned the latest notice beside the earlier version. The new one is shorter. It says what is being tested, shows the current route and leaves the review date visible.
 
-**ISHA:** "You can make a notice readable and still make it useless."
+A neighbour has read it and asked whether the bench will still be moved if someone needs the shaded seat for a longer rest. The notice does not answer that question.
 
-She points to the heading. It says the layout is temporary. The second line explains the clear route. The third says residents can raise a concern through the usual contact point.
+**ISHA:** I could add another paragraph. But then the next person will ask something the paragraph doesn't cover.
 
-**ISHA:** "That answers the first three questions. It doesn't tell someone what to do if their situation is different."
+She is not annoyed by the question. She thinks it reveals a limit in the design brief. The notice can explain the trial; it cannot predict every reason someone might use the square.
 
-I ask whether she can add another line.
+I ask whether she wants to add a line saying people can ask questions.
 
-**ISHA:** "I can. But every extra line makes the important part harder to find. A notice can't become a conversation with someone who has a specific question."
+**ISHA:** That might help, if the residents decide where those questions should go. I don't want to print a contact name just because the page looks unfinished without one.
 
-She explains that she has been thinking about what a printed notice can and cannot do. It can tell people what is happening. It can show where the temporary route is marked. It can tell them that the arrangement is being reviewed. It cannot explain every exception, listen to a concern, or make someone feel heard.
+She points to the diagram. It shows the bench and walking route, but not the length of time someone might want to sit, whether they are waiting for a friend, or whether they need shade for a particular reason.
 
-**ISHA:** "If the notice tries to answer everything, it becomes a wall of text. If it answers too little, people have to guess. The trick is knowing which questions belong on the page and which need a person."
+**ISHA:** A sign can tell someone where the bench is. It can't tell them whether another person needs it more.
 
-She asks me to read the notice once while standing near the entrance, then once from the side where someone might approach from the green path. The heading remains visible from both positions. The smaller text does not.
+She says the notice should remain small enough to read. If the residents have a conversation about a specific concern, that conversation can carry the detail. The page should not pretend to be a substitute for listening.
 
 **CHOICE**
 
-- **Keep the heading and the temporary status visible from both approaches.**  
-  Isha agrees. The most important information should survive a quick glance. She moves the smaller details lower on the page, but does not reduce their font size to make the layout look cleaner.
+- **Keep the notice limited to the facts of the trial.**  
+  **CANDY:** It can say what is changing and what remains undecided. The rest needs a conversation.  
+  **ISHA:** That's a clearer job for the page. It doesn't need to answer a question it cannot know.
 
-- **Keep the contact instruction short and use the existing route only.**  
-  She agrees that a notice should not invent a new coordinator. She marks the wording for Devika to check against the residents' actual agreement.
+- **Add a short invitation to raise a concern, once the residents agree on the route.**  
+  Isha agrees, but leaves the line blank until there is an actual method. She will not invent a person to receive the comments.
 
-- **Remove the explanatory paragraph and keep only the essential information.**  
-  Isha says that would make the notice easier to scan, but it may leave people uncertain about what is temporary. She creates a shorter version to compare rather than deleting the explanation immediately.
+- **Try to include every possible situation.**  
+  She shows how quickly the page grows. The most important information gets pushed down. She decides not to turn the notice into a handbook.
 
-- **Leave the notice as it is until someone tries to use it.**  
-  She likes the idea of testing the page in context. "A finished file isn't the same as a useful notice."
+- **Leave the notice as it is and let the residents explain it when asked.**  
+  Isha accepts that for now. She says the page still needs to make the temporary status clear, but a conversation can handle the details that depend on the person.
 
-She saves both versions. One is more complete; the other is easier to scan. The residents will need to decide which trade-off is acceptable.
+She removes one sentence that sounded like a promise about how the bench would be used. The notice now describes the trial and its limits. It does not tell people what they should want from the square.
 
-The scene does not give Isha ownership of the residents' communication. She is responsible for the design work she has agreed to do, not for collecting responses or answering every question.
+**ISHA:** The page can make the conversation easier to start. It can't have the conversation for us.
 
-Isha asks me to imagine that I have arrived at the square for the first time. I have not heard about the trial, and I do not know who has been discussing it.
+If Isha is absent, Candy can read the same notice and see that it explains the layout but not every personal use. The fallback does not set a meeting flag or claim that a resident asked the question in Candy's presence.
 
-**ISHA:** "You see the notice. What do you think is happening?"
+Isha saves the draft for the residents to review. The notice is useful because it is clear about what it knows and quiet about what it cannot decide.
 
-I say I would understand that the bench is being moved temporarily, but I might not know whether the path is open or whether I am allowed to move the bench myself.
-
-She nods. The first part is a useful reading; the second reveals a problem. The notice must not invite residents to make changes individually if the arrangement is being tested by the group.
-
-**ISHA:** "A sentence can be clear and still create the wrong action."
-
-She adds a line explaining that the bench should remain in the marked position during the trial unless the residents make a shared adjustment. Then she stops. The line may be too controlling. She does not want to make the temporary layout sound like a rule that nobody can question.
-
-I ask whether she can explain the difference between moving the bench for a test and moving it because someone wants it elsewhere.
-
-**ISHA:** "Maybe the notice should say who to speak to before changing it. But then we need to know whether there is actually a person taking that role."
-
-She does not want to invent a contact person. She suggests that the existing noticeboard can carry the current update, while any resident can raise a concern through the contact route already used by the neighbourhood. If that route is not clear, the notice should not pretend it is.
-
-**CHOICE — How should the page handle the uncertainty?**
-
-- **State that the bench is being tested and ask residents not to move it independently.**  
-  Isha says that is clear, but it must also explain how a resident can request a change. Otherwise the instruction may sound like a prohibition.
-- **Say the layout can be adjusted after residents compare observations.**  
-  She likes this because it explains why the bench is not being moved every time someone has a preference.
-- **Avoid giving an instruction about the bench at all.**  
-  Isha says that may be safest if the residents have not agreed on who will manage the test. The notice can describe the current position without pretending to control every action.
-- **Leave the wording provisional until Devika confirms the arrangement.**  
-  Isha agrees. Design should not turn an unresolved decision into a confident sentence.
-
-She saves the page with a visible "draft" label. It is better to show that a line is unfinished than to make a temporary assumption look official.
-
-
-Isha says she wants to show the two notice versions to someone who has not heard about the trial. She is careful to separate the test from a request for design approval.
-
-**ISHA:** "If they say it looks nice, I learn almost nothing. If they tell me what they think is happening, I learn whether the page works."
-
-She plans to ask the reader to explain the notice in their own words, then point to the sentence that made them think that. If they believe the bench has been permanently moved, the temporary status is not visible enough. If they believe residents must repair the path, the responsibility boundary is unclear.
-
-I ask whether the reader might misunderstand the page simply because they are unfamiliar with the square.
-
-**ISHA:** "That's exactly who it needs to work for."
-
-She says the design should not depend on knowing the people who wrote it. A noticeboard is often read by someone who has no idea who is involved.
-
-The test will not make the reader responsible for the final wording. Isha will compare what they understood with what the residents intended to say, then revise the page herself.
-
-Isha says she has learned to separate a reader's confusion from a reader's preference. Someone may dislike the colours and still understand the notice perfectly. Someone else may love the layout and misunderstand what is being asked.
-
-**ISHA:** "I need to know which problem I'm solving before I change anything."
-
-She explains that if a reader believes the bench has been permanently moved, the hierarchy has failed. If the reader cannot find the date, the information is too hidden. If the reader asks who is responsible for repairs, the wording may have created an expectation that was never agreed.
-
-I ask whether she would change the design after only one reader test.
-
-She says she would treat one response as a clue, not a verdict. If the misunderstanding is serious, she would check the wording again. She does not need a large survey to notice that a sentence is ambiguous.
-
-She keeps the draft open and marks the line that needs to be tested. The design work remains hers; the residents still own the decision.
-
-Isha says that the hardest part of the outside-reader test may be resisting the urge to explain the notice while the person reads it.
-
-**ISHA:** "If I stand beside them and fill in every gap, I'm testing my ability to talk, not the page."
-
-She says she will let the reader look first. If they ask a question, she will note it rather than answer immediately. After they have finished, she can ask what they understood and where they became unsure.
-
-I ask whether she would ever keep a confusing line because it sounds better.
-
-She says she might like the line, but she cannot ask the reader to work around it. A notice is not a poem. The words need to do their job before they become elegant.
-
-**CHOICE — What should she do with a line that sounds good but confuses readers?**
-
-- **Rewrite it in ordinary language.** She says that is probably right.
-- **Keep it and add an explanation.** She says that may make the page too long.
-- **Remove it if it is not essential.** She says that is sometimes the cleanest solution.
-- **Test it with another reader.** She agrees if the first response is ambiguous, but not as a way to avoid a clear problem.
-
-Isha saves the draft and prepares to ask someone who has not been part of the discussion. The test is about comprehension, not approval.
-
-Isha says the outside reader may not know the difference between a trial and a temporary rule. The page needs to make that distinction clear without using a paragraph of explanation.
-
-**ISHA:** "If they think they're being told what they must do, we've designed the wrong message."
-
-She says the notice should state what is being tested and what remains open to discussion. It should not sound as if the residents have already approved a permanent arrangement.
-
-I ask whether she will include the word "voluntary".
-
-She says only if it explains something real. Adding the word to every sentence will make the page feel defensive. The important thing is to say that no permanent duty has been created by the trial.
-
-She writes a shorter version and leaves space for the review date. The final layout will be checked after the residents agree on the exact wording.
----
 
 ## C2-32 — The hour when nobody stops
 
