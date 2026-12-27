@@ -776,3 +776,13 @@ A full-text pass across all five neighbour-home registries and the grandparents'
 
 
 **Comparison refresh after the content commits:** PR #267 is now exactly 40 commits ahead / 0 behind #256 (not 38); the exact head is `8982caa21af80346189515c94d1980d91c09baa8`. The changed-file list remains the same nine files. The earlier 38-ahead figure was accurate before the two latest content/test commits and is superseded by this refreshed comparison.
+
+
+### Phase 1 visit-history high-water persistence — 27 Dec 2026
+
+The save-normalization audit found that neighbour-home visit numbers were derived only from retained visit-history flags. The save loader caps flags at 500 entries and currently retains the first 500, so a later household visit flag can be absent after reload. Counting or scanning retained history alone could then reuse an old visit number. Added a separate save-backed high-water counter for each of the five neighbour households. Fresh saves initialise all counters; older saves reconstruct the best available value from retained flags; malformed, negative, unsafe and unknown values normalize safely; each successful entry updates only that household's counter. This is additive within save version 11 and does not require a migration that discards existing slots.
+
+- Runtime commits: `daedf8965921e75cc6aaa490fcb4b561dca3e7c4`, `7f722e1bc9dfad0d91733f24409e3ad11ccaea99`, `df621e0caea0cd27bf734e82e49276d4c1c7c8c0`.
+- Regression coverage: `acf844b99fe855c2e144fc67c2fca0f8b642c261`, `4d9fe4a99d872b667782b2d5b133d479cf9c6638`.
+- Current #267 head: `4d9fe4a99d872b667782b2d5b133d479cf9c6638`; 45 commits ahead / 0 behind #256; nine changed files; open/draft/mergeable.
+- Exact-head pull-request workflow query returned no run because #267 remains stacked on #256. Tests are authored but not executed. No local test suite, build, manual playthrough, Android-device test or merge is claimed.
