@@ -1,0 +1,182 @@
+# Narrative Consolidation Audit — First Pass
+
+**Date:** 27 December 2026  
+**Status:** Initial audit after first-draft benchmark. Not a final route certification.  
+**Scope:** Chapter scripts, companion screenplay drafts, mainline expansion candidates, current Chapter Two runtime resolver and existing Chapter One route metrics.  
+**Runtime changes:** None. This document does not implement scenes, flags, schedules, resolver changes or save-data changes.
+
+## 1. First-draft inventory and count
+
+The dialogue-inclusive working scene-body count is approximately **116,944 words**, exceeding the 115,200-word first-draft benchmark by approximately **1,744 words**. The count includes dialogue (including bold speaker lines), choice text and stage directions; it excludes headings, metadata and integration-note sections. It is not a clean player-facing dialogue count and does not establish normal-route playtime.
+
+The draft set currently contains:
+
+- Seven master chapter scripts.
+- Forty-one companion/expansion files containing **294 additional scenes**.
+- One `CAMPAIGN-MAINLINE-EXPANSION-DRAFT.md` containing **17 distinct mainline candidate scenes** and extended dialogue branches. These are replacement/expansion candidates, not 32 additional scenes; repeated subheadings in that document expand existing candidate scenes.
+- Approximately **152,888 raw document words** across the seven master scripts, companion drafts and mainline expansion draft.
+
+### Chapter inventory
+
+| Chapter | Master-script scenes/beats | Companion scenes | Companion files | Runtime status |
+|---|---:|---:|---:|---|
+| One | 264 runtime beats | — | — | Implemented; route crosswalks completed |
+| Two | 14 anchor scenes | 15 | 3 | Implemented; resolver and tests exist |
+| Three | 16 | 57 | 8 | Screenplay draft only |
+| Four | 18 | 68 | 9 | Screenplay draft only |
+| Five | 20 | 58 | 8 | Screenplay draft only |
+| Six | 16 | 45 | 6 | Screenplay draft only |
+| Seven | 18 | 51 | 7 | Screenplay draft only |
+| **Total** | **366 master beats/scenes** | **294** | **41** | Chapters Three–Seven not implemented |
+
+The companion total is large enough that integration must be selective. Scene volume is not a reason to retain repetitive or inaccessible material.
+
+## 2. Identity and continuity corrections
+
+The preliminary scene-ID inventory found two collisions between passes. Both have been corrected in the draft branch:
+
+- Chapter Four sixth-pass IDs changed from `C4-SX01`–`C4-SX08` to `C4-U01`–`C4-U08`, avoiding collisions with Chapter Four second-pass `C4-SX` scenes.
+- Chapter Six sixth-pass IDs changed from `C6-T01`–`C6-T06` to `C6-U01`–`C6-U06`, avoiding collisions with Chapter Six third-pass `C6-T` scenes.
+
+These are documentation-only changes. No runtime scene keys were changed. A final cross-document key audit is still required before any scene is integrated.
+
+## 3. Redundancy clusters to consolidate
+
+### Chapter Two — the shared-space trial
+
+The three companion packs add 15 scenes around the square, the bench, the route, planting, resident-to-resident exchanges, weather and responsibility. Several repeat the same conclusion: keep the walking route clear, leave furniture flexible, do not create a rota, and distinguish noticing a problem from being responsible for repairing it.
+
+**Consolidation direction:** retain one coherent progression:
+1. Residents identify competing uses.
+2. The trial tests a reversible arrangement.
+3. Residents review what actually happened, including different hours and weather.
+4. They make a modest decision while keeping the arrangement adjustable.
+5. A small number of optional resident conversations add genuinely new perspectives.
+
+Do not schedule multiple versions of the same bench/route review. The mainline candidates `C2-M01` and `C2-M02` should expand or replace equivalent parts of C2-12/C2-14 only if they add distinct consequences.
+
+### Chapter Three — Meera's essay and Ananya's room
+
+Ananya's room redesign appears in several passes: early plan, competing layouts, client use, feedback, chair placement and revision. The same practical issue is revisited in multiple optional scenes. Kiran's drawing-label correction and Deepa's sentence-order revision also recur in closely related forms.
+
+Meera's photo essay has a useful natural progression—brief, observation, consent, selection, outside feedback, revision and submission—but multiple passes revisit captions, crops, excluded images and whether a photograph belongs in the sequence.
+
+**Consolidation direction:**
+- Ananya: one escalating client-room arc—initial plan, real use, feedback, practical revision, handoff.
+- Kiran: one clear drawing-review scene with a concrete correction, not repeated versions of "check the label twice."
+- Deepa: one communication revision that changes how the reader understands the request.
+- Meera: preserve distinct stages of the essay. Merge repeated caption/crop conversations into the final sequence and submission beats. The excluded photograph can remain a meaningful personal archive detail, not a second version of the same decision.
+
+The mainline candidates `C3-M01`–`C3-M04` should be reconciled against C3-09, C3-12 and C3-14 rather than appended as extra mandatory visits.
+
+### Chapter Four — Nandini's project and the family visit
+
+Nandini's course-project thread is repeated across early companion scenes, the eighth/ninth passes and the mainline expansion draft. Many versions ask her to explain the work, revise a paragraph, receive family feedback or decide what comes next. The family visit also has several quiet-afternoon, flexible-meal and non-obligation scenes with overlapping emotional purpose.
+
+**Consolidation direction:** keep one clear Nandini progression—work in progress, explanation to someone outside the project, useful family feedback, her own next step. Do not make every family conversation another project review. Preserve the visit's relaxed structure, but choose the strongest one or two scenes that show the family can share time without requiring everyone to follow the same plan.
+
+The mainline candidates `C4-M01` and `C4-M02` should expand existing C4-15/C4-17/C4-18 material where appropriate, not create a second family dinner or a second farewell.
+
+### Chapter Five — the open afternoon and Kabir's model town
+
+The shared-space thread repeats several ideas: no permanent rota, maintenance is not a neighbour's automatic job, a good afternoon does not require a recurring event, and the space should remain flexible. Kabir's model-town project also appears in multiple passes, often returning to the same road/bridge/open-space question.
+
+**Consolidation direction:**
+- Shared square: one review of the trial, one open afternoon, one meaningful disagreement, one clear responsibility boundary and a concise follow-through.
+- Kabir: build, test, show, hear feedback, decide which suggestion to keep. His model remains child-led; do not turn every conversation into another explanation of the same road.
+- Keep Meera's decision not to photograph as a valid outcome, but avoid repeating the same consent explanation in every scene.
+
+The mainline candidates `C5-M01`–`C5-M04` should be merged with C5-14 through C5-20 where they add new consequences, not stacked as another event or review.
+
+### Chapter Six — the grandparents' outing
+
+The old route, two memories of the same tradition, the decision about whether to go, the outing and the reflection afterward recur across several passes and the mainline expansion draft. The pet scenes are distinct tonal material, but the Chapter Six sixth-pass ID collision has now been corrected.
+
+**Consolidation direction:** preserve one complete arc: competing memories, a choice that belongs to both grandparents, the outing they actually choose, and a short reflection that lets the tradition change. Do not schedule multiple scenes that each re-decide the route or re-explain that next year can be different. Keep Bhoora and Malli moments only where they add a new lived-in detail rather than repeat an existing pet beat.
+
+### Chapter Seven — campaign close
+
+Several late scenes repeat a similar emotional function: a quiet afternoon, an invitation that can be declined, a conversation without a conclusion, or reassurance that nothing needs to be decided. The tone is appropriate, but too many versions flatten the ending.
+
+**Consolidation direction:** select a small number of distinct closing beats:
+- one scene showing a character's independent continuation;
+- one scene showing Candy's own agency without a career, education, romance, family or move-out ultimatum;
+- one ending that opens naturally into free-roam.
+
+The mainline candidate `C7-M01` should be reconciled with C7-18, not added as another final conversation. Keep the ending warm and open, but avoid repeating the same "you do not need to decide today" message.
+
+## 4. Route accessibility and implementation status
+
+### Chapter One
+
+Chapter One has 264 runtime beats and Monday–Sunday route crosswalks against all current runtime scene keys. The structural graph audit records 23,654 all-branch words, a 5,415-word shortest declared path and a 12,923-word longest declared path. The longest figure is a theoretical upper bound because positive flag eligibility is not simulated. These numbers are not playtime measurements. Chapter One is not an eight-hour route.
+
+### Chapter Two
+
+Chapter Two has 14 implemented anchor scenes and an established resolver. Current schedule and priority facts:
+
+- Personal character arcs are resolved before shared-space scenes; shared-space scenes are resolved before the Chapter Two callback layer.
+- The shared-space opening and trial use the Saturday-afternoon town-square window. The lead selection is Ananya, then Meera, then Devika, based on the relevant meeting flags.
+- C2-13 callbacks are one-shot and use schedule/presence checks. Tara is available Saturday evening at the square; Rohan Saturday evening at the Nayak home; Kabir Saturday evening at the Shetty home; Meera has alternate tea-stall/green-path windows; Deepa Sunday morning at the Shetty home; Devika Sunday evening at the tea stall.
+- The Kabir Saturday-evening household arc has priority over the Shetty-home callback; the callback becomes available after that arc is complete on the same period re-render.
+- The production scene map was reconciled to current runtime windows in PR #222. Devika's exception follow-up was bridged in PR #223. Shared-space resident dialogue and callback priority/one-shot behaviour have dedicated tests.
+
+The Chapter Two companion scenes and mainline candidates are not implemented. They must not be treated as currently playable or used to claim a 5–6-hour route. A proper route matrix still needs to measure which anchor scenes and choices can coexist in one playthrough.
+
+### Chapters Three–Seven
+
+These chapters are screenplay drafts only. They have no runtime scene keys, flags, schedule entries, resolver order, save-data representation or missed-scene recovery implementation. Their broad campaign windows do not establish exact availability. Therefore:
+
+- no normal-route word count can yet be certified;
+- no schedule-collision claim can be made;
+- no character-arc accessibility guarantee can be made;
+- no normal-route playtime can be claimed.
+
+The later implementation plan must give each major arc a reachable mainline path that does not depend on completing unrelated optional scenes. Missed introductions and missed knowledge must have deliberate recovery paths. Optional scenes can deepen or vary an arc, but must not hold information required to understand the main story hostage.
+
+## 5. Campaign chronology
+
+The current chapter dates are:
+
+- Chapter One: 8–14 June 2026.
+- Chapter Two: 15–28 June 2026.
+- Chapter Three: 29 June–26 July 2026.
+- Chapter Four: 3 August–27 September 2026.
+- Chapter Five: 1 October–30 November 2026.
+- Chapter Six: 1 December 2026–31 January 2027.
+- Chapter Seven: 1 February–30 April 2027.
+
+Two gaps need an explicit editorial decision:
+- 27 July–2 August 2026.
+- 28–30 September 2026.
+
+They may remain ordinary free-roam intervals, but the master scripts should say so deliberately rather than leaving the reader to infer whether a chapter transition or story event is missing.
+
+## 6. Pacing conclusions and limits
+
+The 115,200-word benchmark is a first-draft content target derived from the user's 240-words-per-minute calculation. Reaching it does **not** prove that a normal playthrough contains eight hours of authored story.
+
+The current aggregate includes mutually exclusive choices, optional scenes, stage directions and candidate expansions. A normal route can contain only one branch at a time. Before making any playtime claim, the project needs:
+
+1. A route matrix for each chapter, identifying mandatory scenes, mutually exclusive branches, optional scenes and recovery paths.
+2. A dialogue-only word count for the shortest plausible normal route, excluding stage directions, metadata and mutually exclusive alternatives.
+3. A chapter-by-chapter pacing pass that checks scene density, repeated emotional beats, long gaps and abrupt transitions.
+4. Implementation and resolver tests for every accepted scene.
+5. A measured playthrough on the final Android build, excluding free-roam, exploration and everyday simulation as the user specified.
+
+The current scripts are not ready for a claim of eight hours of normal-route story. The draft benchmark is met; route duration remains unverified.
+
+## 7. Recommended consolidation order
+
+1. Freeze the first-draft count and stop adding scenes solely to increase the number.
+2. Build a canonical scene inventory with unique IDs and mark each companion scene as: integrate, merge into existing scene, retain as optional, rewrite, or cut.
+3. Resolve repeated character beats chapter by chapter, starting with Chapter Three's Ananya/Meera threads, Chapter Four's Nandini project, Chapter Five's shared-space/Kabir threads, Chapter Six's outing, and Chapter Seven's repeated closure beats.
+4. Reconcile Chapter Two candidate scenes against its 14 runtime anchors and existing resolver/tests.
+5. Fill or explicitly designate the two calendar gaps.
+6. Create a route/knowledge matrix for Chapters Two–Seven before assigning exact schedules and flags.
+7. Only after this editorial pass, implement accepted scenes and add schedule, collision, one-shot, knowledge and missed-scene tests.
+8. Measure normal-route dialogue volume and playtime after the final Android build is ready.
+
+## 8. Verification boundary
+
+This is an initial editorial and route-architecture audit, not a complete line-by-line dialogue audit or playtest. It uses the current master scripts, companion inventories, Chapter Two resolver/source and existing Chapter One structural metrics. No new runtime behaviour has been tested. The latest exact-head CI result must be checked separately; this document makes no claim that the current PR head has passed CI.
