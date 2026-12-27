@@ -11,6 +11,7 @@ export type ComputerEmail = {
   dateLabel: string;
   unread: boolean;
   starred: boolean;
+  previousFolder?: MailFolder;
 };
 const PREFIX = 'computer-email-state:';
 export const MAX_EMAILS = 100;
@@ -71,7 +72,8 @@ function validEmail(email: ComputerEmail): boolean {
     && typeof email.subject === 'string' && email.subject.length <= MAX_EMAIL_SUBJECT
     && typeof email.body === 'string' && email.body.length <= MAX_EMAIL_BODY
     && typeof email.dateLabel === 'string' && email.dateLabel.length <= 60
-    && typeof email.unread === 'boolean' && typeof email.starred === 'boolean';
+    && typeof email.unread === 'boolean' && typeof email.starred === 'boolean'
+    && (email.previousFolder === undefined || allowedFolders.includes(email.previousFolder));
 }
 function decodeFlag(flag: string): ComputerEmail[] | null {
   if (!flag.startsWith(PREFIX)) return null;
@@ -104,7 +106,9 @@ export function updateComputerEmail(flags: string[], id: string, update: (email:
   return saveComputerEmails(flags, next);
 }
 export function moveComputerEmail(flags: string[], id: string, folder: MailFolder): { flags: string[]; saved: boolean } {
-  return updateComputerEmail(flags, id, email => ({ ...email, folder, unread: folder === 'trash' ? false : email.unread }));
+  return updateComputerEmail(flags, id, email => folder === 'trash'
+    ? ({ ...email, previousFolder: email.folder, folder, unread: false })
+    : ({ ...email, previousFolder: undefined, folder }));
 }
 export function deleteComputerEmail(flags: string[], id: string): { flags: string[]; saved: boolean } {
   const emails = getComputerEmails(flags);

@@ -213,6 +213,7 @@ let activeComputerApp: 'desktop' | 'projects' | 'browser' | 'files' | 'notes' | 
 let activeComputerMailFolder: 'inbox' | 'starred' | 'sent' | 'drafts' | 'archive' | 'trash' = 'inbox';
 let selectedComputerMailId = '';
 let editingComputerMailId = '';
+let newComputerMailSeed: { to: string; subject: string; body: string } | null = null;
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -3152,7 +3153,7 @@ function renderComputerDesktop(): void {
     { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
     { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' },
     { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' },
-    { id: 'email', title: 'EMAIL', detail: 'Your offline personal mailbox', icon: '✉' }
+    { id: 'email', title: 'EMAIL', detail: getComputerEmails(state.flags).filter(email => email.folder === 'inbox' && email.unread).length + ' unread · personal mailbox', icon: '✉' }
   ] as const;
   for (const app of apps) {
     const button = document.createElement('button');
@@ -3252,7 +3253,7 @@ function renderComputerEmail(container: HTMLElement): void {
   const compose = document.createElement('button');
   compose.type = 'button';
   compose.textContent = '＋ COMPOSE';
-  compose.addEventListener('click', () => { editingComputerMailId = ''; selectedComputerMailId = ''; renderComputerMailCompose(container); });
+  compose.addEventListener('click', () => { editingComputerMailId = 'new'; newComputerMailSeed = null; selectedComputerMailId = ''; renderComputerApp(); });
   header.append(heading, compose);
   container.append(header);
 
@@ -3274,7 +3275,7 @@ function renderComputerEmail(container: HTMLElement): void {
     button.type = 'button';
     button.className = 'computer-mail-folder' + (activeComputerMailFolder === folder.id ? ' is-active' : '');
     button.textContent = folder.label + (folder.count ? ' · ' + folder.count : '');
-    button.addEventListener('click', () => { activeComputerMailFolder = folder.id; selectedComputerMailId = ''; editingComputerMailId = ''; renderComputerApp(); });
+    button.addEventListener('click', () => { activeComputerMailFolder = folder.id; selectedComputerMailId = ''; editingComputerMailId = ''; newComputerMailSeed = null; renderComputerApp(); });
     sidebar.append(button);
   }
   layout.append(sidebar);
@@ -3298,13 +3299,13 @@ function renderComputerEmail(container: HTMLElement): void {
       const edit = document.createElement('button');
       edit.type = 'button';
       edit.textContent = 'EDIT DRAFT';
-      edit.addEventListener('click', () => { editingComputerMailId = selected.id; renderComputerMailCompose(container, selected); });
+      edit.addEventListener('click', () => { editingComputerMailId = selected.id; selectedComputerMailId = ''; newComputerMailSeed = null; renderComputerApp(); });
       actions.append(edit);
     } else if (selected.folder === 'trash') {
       const restore = document.createElement('button');
       restore.type = 'button';
       restore.textContent = 'RESTORE';
-      restore.addEventListener('click', () => moveMail(selected.id, selected.direction === 'outgoing' ? 'sent' : 'inbox'));
+      restore.addEventListener('click', () => moveMail(selected.id, selected.previousFolder && selected.previousFolder !== 'trash' ? selected.previousFolder : selected.direction === 'outgoing' ? 'sent' : 'inbox'));
       actions.append(restore);
       const erase = document.createElement('button');
       erase.type = 'button';
@@ -3327,9 +3328,10 @@ function renderComputerEmail(container: HTMLElement): void {
         reply.type = 'button';
         reply.textContent = 'REPLY';
         reply.addEventListener('click', () => {
-          editingComputerMailId = '';
+          editingComputerMailId = 'new';
+          newComputerMailSeed = { to: selected.fromAddress, subject: selected.subject.startsWith('Re:') ? selected.subject : 'Re: ' + selected.subject, body: '' };
           selectedComputerMailId = '';
-          renderComputerMailCompose(container, { to: selected.fromAddress, subject: selected.subject.startsWith('Re:') ? selected.subject : 'Re: ' + selected.subject, body: '' });
+          renderComputerApp();
         });
         actions.append(reply);
       }
@@ -3347,13 +3349,13 @@ function renderComputerEmail(container: HTMLElement): void {
     detail.append(subject, meta, body);
     panel.append(actions, detail);
   } else if (editingComputerMailId) {
-    const draft = emails.find(email => email.id === editingComputerMailId && email.folder === 'drafts');
+    const draft = editingComputerMailId === 'new' ? newComputerMailSeed ?? undefined : emails.find(email => email.id === editingComputerMailId && email.folder === 'drafts');
     renderComputerMailCompose(panel, draft);
   } else {
     const folderEmails = emails.filter(email => activeComputerMailFolder === 'starred'
       ? email.starred && email.folder !== 'trash'
       : email.folder === activeComputerMailFolder)
-      .sort((a, b) => Number(a.unread) - Number(b.unread) || a.dateLabel.localeCompare(b.dateLabel));
+      .sort((a, b) => Number(b.unread) - Number(a.unread));
     const listHeading = document.createElement('h4');
     listHeading.textContent = activeComputerMailFolder === 'starred' ? 'Starred messages' : activeComputerMailFolder[0].toUpperCase() + activeComputerMailFolder.slice(1);
     panel.append(listHeading);
@@ -3384,6 +3386,7 @@ function renderComputerEmail(container: HTMLElement): void {
       row.addEventListener('click', () => {
         selectedComputerMailId = email.id;
         editingComputerMailId = '';
+        newComputerMailSeed = null;
         if (email.unread) updateMail(email.id, item => ({ ...item, unread: false }));
         else renderComputerApp();
       });
@@ -3459,7 +3462,7 @@ function renderComputerMailCompose(container: HTMLElement, existing?: ComputerEm
   const cancel = document.createElement('button');
   cancel.type = 'button';
   cancel.textContent = 'CANCEL';
-  cancel.addEventListener('click', () => { editingComputerMailId = ''; selectedComputerMailId = ''; renderComputerApp(); });
+  cancel.addEventListener('click', () => { editingComputerMailId = ''; newComputerMailSeed = null; selectedComputerMailId = ''; renderComputerApp(); });
   actions.append(send, draft, cancel);
   form.append(heading, to, subject, body, note, actions);
   form.addEventListener('submit', event => {
@@ -3488,6 +3491,7 @@ function renderComputerMailCompose(container: HTMLElement, existing?: ComputerEm
     state.flags = result.flags;
     activeComputerMailFolder = 'sent';
     editingComputerMailId = '';
+    newComputerMailSeed = null;
     selectedComputerMailId = email.id;
     save(true);
     renderComputerApp();
@@ -3511,6 +3515,7 @@ function renderComputerMailCompose(container: HTMLElement, existing?: ComputerEm
     state.flags = result.flags;
     activeComputerMailFolder = 'drafts';
     editingComputerMailId = '';
+    newComputerMailSeed = null;
     selectedComputerMailId = id;
     save(true);
     renderComputerApp();

@@ -62,3 +62,15 @@ test('new email identifiers are distinct and stable strings',()=>{
  assert.ok(first.startsWith('mail-rs-'));
  assert.notEqual(first,second);
 });
+
+test('trash remembers the original folder so drafts can be restored correctly',()=>{
+ let current=mail.saveComputerEmails(flags,mail.getComputerEmails(flags)).flags;
+ const draft={id:'draft-1',folder:'drafts',direction:'outgoing',from:'Candy',fromAddress:'candy@coastline.mail',to:'friend@example.test',subject:'Hello',body:'A note',dateLabel:'DRAFT',unread:false,starred:false};
+ current=mail.saveComputerEmails(current,[...mail.getComputerEmails(current),draft]).flags;
+ const trashed=mail.moveComputerEmail(current,'draft-1','trash');
+ assert.equal(trashed.saved,true);
+ const item=mail.getComputerEmails(trashed.flags).find(email=>email.id==='draft-1');
+ assert.equal(item.previousFolder,'drafts');
+ const restored=mail.moveComputerEmail(trashed.flags,'draft-1',item.previousFolder);
+ assert.equal(mail.getComputerEmails(restored.flags).find(email=>email.id==='draft-1').folder,'drafts');
+});
