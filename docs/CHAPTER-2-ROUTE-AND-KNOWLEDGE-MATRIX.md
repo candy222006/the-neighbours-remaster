@@ -176,9 +176,9 @@ A mechanical pass selected one branch per explicit player-choice block across th
 
 | Route selection | Approx. words | At 240 words/min |
 |---|---:|---:|
-| Shortest explicit-choice branch (provisional additive update) | 23,865 | 1 h 39 min |
-| Average explicit-choice branch (provisional additive update) | 28,387 | 1 h 58 min |
-| Longest explicit-choice branch (provisional additive update) | 41,060 | 2 h 51 min |
+| Shortest explicit-choice-only first pass | 24,405 | 1 h 42 min |
+| Average explicit-choice-only first pass | 25,280 | 1 h 45 min |
+| Longest explicit-choice-only first pass | 27,799 | 1 h 56 min |
 
 The three figures above add C2-61's full 1,272 section words to the earlier mechanical pass. They are a provisional additive update, not a rerun of the branch parser. These are **not verified route counts or playtest times**. The mechanical pass counts scene directions and some conditional recovery text; it does not yet resolve every first-meeting variant, every conditional paragraph or runtime resolver collision. Because some mutually exclusive conditional text remains in the common count, the estimate may overstate what one player actually reads. It is useful as a warning, not as a final duration claim.
 
@@ -218,3 +218,17 @@ C2-51 and C3-03 are now explicitly the same client-room project. C2-51 remains t
 ## Chapter Two fresh section-count note — 28 December 2026
 
 A fresh section-boundary parser counts **48,146 words** across the 39 designated mainline screenplay sections, including C2-61. This includes mutually exclusive choice branches, narration, stage directions, metadata and continuity notes; it is not a player-facing route count. The additive 23,865 shortest estimate includes C2-61's full section text, but the branch parser still must be rerun with its conditional availability and missed-scene recovery logic.
+
+
+## First-pass parser result after choice-cadence corrections — 28 December 2026
+
+A fresh text parser now recognises all seven declared player-facing choice moments (C2-01, C2-12, C2-28, C2-43, C2-47, C2-58 and C2-60), selects the shortest/average/longest option at each, excludes the blocks explicitly labelled `FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT`, counts only C2-28's afternoon mainline segment, and uses C2-14's completed-C2-12 closing path. It returns **24,405 shortest / 25,280 average / 27,799 longest** section words (about 1 h 42 min / 1 h 45 min / 1 h 56 min at 240 wpm).
+
+This is still a **first-pass estimate, not a verified route**. It continues to count unresolved conditional dialogue/recovery text and some stage directions, and it does not yet model every first-meeting state or every flag-specific callback. The previous 22,593/27,115/39,788 and 23,865/28,387/41,060 estimates are superseded by this more consistent choice-only pass, but must not be advertised as measured playtime.
+
+### Choice-cadence corrections
+
+- C2-48 no longer makes Tara's rehearsal decision depend on Candy's unselected conversational response. Tara independently brings both versions to rehearsal; C2-37 reports the actual group comparison and has an attended/missed recap.
+- C2-59 no longer branches Meera's professional decision according to an implied Candy menu. She independently declines the extra work on the requested deadline while preserving the original delivery.
+- C2-53 explicitly keeps Devika's work-boundary decision hers; Candy's conversational response creates no hidden player choice or professional obligation.
+- The chapter remains at seven major player-facing choices. Ordinary dialogue variations are not additional menus.
