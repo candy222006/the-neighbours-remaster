@@ -76,15 +76,19 @@ Ajji asks whether Candy has plans for the day. The question is ordinary, not a p
 The scene establishes that the town is accessible through ordinary decisions. No route is mandatory.
 
 ## C3-02 — A sequence without a title
+
 **Window:** Week One, Wednesday evening; optional.  
 **Location:** Meera's home.  
-**Cast:** Meera; Candy.
+**Cast:** Meera; Candy.  
+**Thread:** The early, self-directed stage of Meera's photographic essay.
 
-Meera has prints and contact sheets spread across a table. Several show familiar neighbourhood details, but the newer photographs extend beyond the residential lane: a wet market awning, a bus shelter after rain, a row of closed shutters, a person carrying flowers seen from behind, and a patch of late sunlight on a shop floor.
+Meera has prints and contact sheets spread across the table. Several show familiar neighbourhood details, but the newer photographs extend beyond the residential lane: a wet market awning, a bus shelter after rain, a row of closed shutters, a person carrying flowers seen from behind, and a patch of late sunlight on a shop floor.
 
-She is not waiting for Candy. She is working when he arrives.
+She is not waiting for Candy. She is working when I arrive.
 
 **MEERA:** Careful. That one is still loose.
+
+I stop before moving the nearest print. The photographs are arranged in small groups, but the groups do not line up. Meera has drawn circles around some frames, arrows between others and question marks beside a few she has not decided whether to keep.
 
 **CANDY:** You have been going all over town.
 
@@ -97,18 +101,72 @@ She explains that she has been collecting images during the monsoon without deci
 She shows two frames of the same market entrance, one taken before a shower and one after. The second is less dramatic but has more people moving through it.
 
 **CHOICE**
-- Say the second frame feels more lived-in.  
+- **Say the second frame feels more lived-in.**  
   **MEERA:** Yes. It has less of a headline and more of a day.
-- Ask whether she wants the photographs to tell a story or simply sit together.  
+- **Ask whether the photographs need to tell a story or simply sit together.**  
   **MEERA:** That's the part I'm avoiding deciding.
-- Ask if she is making it for a client.  
+- **Ask if she is making it for a client.**  
   **MEERA:** Not yet. At the moment it's mine, which is both useful and inconvenient.
 
 Meera asks Candy not to give every image a score. She wants to know what he notices, not whether he likes her work.
 
 **MEERA:** You can tell me something isn't working. Just don't turn into a committee of one.
 
-The visit can end with Candy helping stack the prints, looking at one more sequence, or leaving her to work. The chosen response records only the kind of feedback Meera heard; it does not make Candy a co-author.
+She moves to another group: a bus shelter, a shop shutter, a row of sandals outside a doorway. They are all ordinary scenes. Nothing dramatic is happening in any of them.
+
+**MEERA:** These are the ones I keep returning to. I don't know if that's because they're good or because I remember taking them.
+
+She points to the bus shelter. The bench is almost empty. One person has left a little space between themselves and the next person. Another is looking down at a phone. The photograph is not especially beautiful, but Meera keeps placing it near the end of the sequence.
+
+**CANDY:** What made you keep that one?
+
+**MEERA:** The bus was late. Nobody was looking at the road anymore. They had all found something else to do. One person was reading a message, another was counting coins, and the little boy was trying to keep his shoe out of a puddle. It was only a few minutes. I liked that nobody was waiting in quite the same way.
+
+She writes *different kinds of waiting* beside the frame, then draws a line through it.
+
+**MEERA:** Too explanatory. I'll leave the note for now.
+
+She turns to another group. A woman is lifting a tarpaulin over a stall. A narrow strip of sunlight lies across the wet road. The same stall appears again after the rain, with the tarpaulin lowered and a customer waiting.
+
+**MEERA:** I keep putting these together because they happened close to each other. But that's not a reason for them to belong together.
+
+**CANDY:** Maybe the connection is what happened before and after.
+
+**MEERA:** That's a possibility. But the pictures don't show the before. I know it because I was there. Someone looking at the page won't.
+
+She says she has a habit of leaving a selection overnight before deciding whether it still makes sense. The photographs look different when she is no longer remembering the moment she took them.
+
+**CHOICE — What do you ask about the sequence?**
+
+- **Ask whether the photographs need to make sense individually.**  
+  **MEERA:** Some of them should. But a sequence can also make a quiet image feel more complete. I don't want to write a paragraph beside every photograph explaining why I noticed it.
+
+- **Say the pictures feel like different parts of one ordinary day.**  
+  **MEERA:** That's closer. Not one literal day, though. I don't want to pretend the town stops and starts according to my camera.
+
+- **Ask whether she wants the project to have a title yet.**  
+  **MEERA:** Not until I know what it is. If I name it too early, I'll start choosing photographs that fit the name instead of the other way around.
+
+Meera asks Candy to move one print away from the group. If he chooses the image of the closed shutter, she studies the gap it leaves.
+
+**MEERA:** Interesting. It was acting like a full stop. Without it, the page keeps moving.
+
+She doesn't declare the choice correct. She makes a note to compare both arrangements tomorrow. If Candy chooses another image, she tests that gap instead. The result is a new possible order, not a final edit.
+
+A notification appears on her phone. She reads it, then places the phone face down.
+
+**CANDY:** Something important?
+
+**MEERA:** A message asking if I can send a preview. I can. I just don't want to send the first thing that looks finished because someone else has a deadline.
+
+She returns to the photographs. Candy can stay and help gather the prints, ask to see the sequence again, or leave her to work. Whatever he chooses, Meera keeps the two arrangements rather than treating one conversation as a final decision.
+
+**MEERA (if Candy leaves):** I'll show you when I've stopped changing my mind every twenty minutes.
+
+The contact sheets remain on the table. Meera has not found a title, a client or a final sequence. She has found a question worth following: what can a photograph show about a place without pretending to explain the whole place?
+
+**Continuity and consequence:** This is an optional first conversation, not a gate on Meera's photo essay. If Candy misses it, C3-05's green-path introduction or C3-09's project recap supplies the necessary context. Candy's feedback records only what he noticed; he is not a co-author, editor or photographer.
+
 
 ## C3-03 — A room that works on paper
 **Window:** Week One, Friday morning; optional.  
