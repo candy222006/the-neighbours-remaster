@@ -300,7 +300,7 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     background: 'living-room',
     next: 'tuesday-breakfast',
-    text: "The house settles slowly. A tap runs somewhere near the back. A television murmurs behind a closed door. I know this house from visits, but waking up here every day might feel different. Before going upstairs, Ajji checks whether I have kept my phone charger near the bed and reminds me where the extra towel is. Ajja turns off the veranda light, then turns it back on because he has forgotten his newspaper. From the landing I hear them exchange a few quiet words in Kannada about tomorrow's breakfast. The sounds are small and familiar, and I realise I have not once checked how late it is."
+    text: "The house settles slowly. A tap runs somewhere near the back. A television murmurs behind a closed door. I know this house from visits, but waking up here every day might feel different. Before going upstairs, Ajji checks whether I have kept my phone charger near the bed and reminds me where the extra towel is. Ajja turns off the veranda light, then turns it back on because he has forgotten his newspaper. From the landing I hear them exchange a few quiet words in Kannada about tomorrow's breakfast. The sounds are small and familiar, and I realise I have not once checked how late it is. My phone shows two new family check-ins, one from Amma and one from Nandini. I can open their messages now or answer later; nobody is waiting for a report tonight. I put the phone on charge and let the house settle."
   },
   'tuesday-breakfast': {
     speaker: 'Saraswathi',

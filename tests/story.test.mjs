@@ -1930,3 +1930,13 @@ test('Week One story transitions never move backwards in the calendar', () => {
     }
   }
 });
+
+
+test('Monday arrival acknowledges the existing daily family check-ins without forcing a call', () => {
+  assert.match(story['day-end'].text, /two new family check-ins, one from Amma and one from Nandini/i);
+  assert.match(story['day-end'].text, /answer later/);
+  assert.equal(story['day-end'].next, 'tuesday-breakfast');
+  assert.ok(story['friday-end'].choices.some(choice => choice.next === 'friday-call-home'));
+  assert.ok(story['friday-end'].choices.some(choice => choice.next === 'friday-personal-evening'));
+  assert.ok(story['sunday-morning'].choices.some(choice => choice.next === 'sunday-home'));
+});

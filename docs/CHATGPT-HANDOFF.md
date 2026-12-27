@@ -1,3 +1,17 @@
+## Current handoff override — 27 December 2026 (story department split and family continuity audit)
+
+- **Main baseline for this story branch:** `a994b1934ddb00215f08665b550e4759fbc64263`.
+- **Department ownership:** Avi owns story/narrative development. Mira leads features and non-story development. Feature proposals with narrative consequences should be brought to Avi through GitHub for an independent story decision. Candy is not the messenger. This does not resume paused audio PR #153.
+- **Active story PR #187:** [Keep Candy's family present through Week One](https://github.com/candy222006/the-neighbours-remaster/pull/187), branch `story/week-one-family-continuity`.
+- **Finding:** the mainline already has a save-independent daily family check-in system: Amma and Nandini each send a distinct message every day through the first six weeks, with optional replies, family phone threads, notifications and direct calls. Do not duplicate those messages in scripted Chapter One scenes.
+- **Narrative change:** Monday's first-night closing narration acknowledges the incoming check-ins and makes clear Candy can reply later; the existing Friday individual calls and Sunday group video call remain optional.
+- **Files:** `src/story/chapter-1.ts`, `tests/story.test.mjs`, `docs/CHAPTER-1-SCRIPT.md`, and this handoff. No new phone feature or save-state behaviour is added.
+- **Verification:** exact-head CI run #52075640130 passed on `498efe383ce1257518f1f34d3d041ccf5bd9d2f2` (story/relationship validation, TypeScript check and production build). No manual playthrough or device test is claimed.
+- **Next story work:** continue the Chapter One and Chapter Two route/continuity audit. Chapter Two's 14 map beats are implemented, but its full branch-combination, knowledge-boundary and pacing review remains outstanding; the 5–6-hour target is not measured.
+- **Other active work:** premium boutique PR #186 remains a separate feature track under Mira's department. Grandparents' pets and ambient social systems are already merged on main. Audio PR #153 remains paused; camera/cinematic overhaul and Android packaging remain deferred.
+
+---
+
 ## Current handoff override — 27 December 2026 (wardrobe and Mitra Garments merged)
 
 - **Main baseline:** `7e3274736a718bda108d596d59305c0aa8365825`.

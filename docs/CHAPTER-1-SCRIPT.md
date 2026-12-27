@@ -1678,3 +1678,10 @@ The current executable Chapter One source was measured by the automated route-me
 
 These are current source-derived authoring metrics, not measured playtime. They supersede the earlier 259-beat audit immediately above, which predates the latest Chapter One additions. The merge of PR #131 changed route regression coverage and handoff documentation only; it did not alter runtime story content. The test suite on this main commit passed 282 tests, story/relationship validation, TypeScript checking and production build. This is automated verification, not a manual playthrough.
 
+
+
+## Runtime continuity addition — 27 December 2026
+
+The in-world phone already provides distinct daily check-ins from Amma and Nandini from Day One through the first six weeks. Those messages have character-specific prompts and optional replies, with family chats, contacts, notifications and direct calls available from the start. Chapter One's Monday closing narration now acknowledges the two incoming family check-ins without reproducing their content in the screenplay. The Friday individual calls and Sunday group video call remain optional; the daily phone system carries the ordinary contact on days when Candy does not call.
+
+The executable story source is `src/story/chapter-1.ts`. The daily message system and its six-week coverage are implemented in `src/story/family-checkins.ts` and tested in `tests/family-checkins.test.mjs`. The Monday narrative acknowledgement is covered in `tests/story.test.mjs`.
