@@ -1,3 +1,16 @@
+## Editorial consolidation update — 27 December 2026
+
+The first two Chapter Two mainline candidates have received a structural repetition pass.
+
+- **C2-15 — The hour before the square fills:** narrowed to one observed incident involving the bench and a person carrying shopping bags. Ajja acknowledges that his own morning use is only one perspective. Candy may report the observation with appropriate uncertainty, support checking the space at a busier hour, decline to judge, or ask about Ajja's attachment to the bench. Removed repeated second/third conversations that restated the same lesson about observation, familiarity and independent routines.
+- **C2-16 — The route people take:** now centres on one tea-stall exchange about choosing routes according to the traveller's actual needs. Shankar and Basavaraj remain schedule-dependent alternatives. Removed repeated road-closure explanations, repeated “clear notice” advice that belongs to later Isha/Devika scenes, and multiple endings that restated the same point about familiarity.
+- **Count check:** the 26-scene Chapter Two expansion now contains approximately 43,311 words within its scene sections by a mechanical word count. This is still all-branch screenplay text, not a shortest-route count or proof of the approved 5–6-hour Chapter Two target.
+- **Next editorial test:** apply the same review to C2-17–C2-40: each scene must have a distinct dramatic turn, not repeat a previous scene's conclusion, and must advance an independent character or the shared-space thread in a way the player can actually experience. Keep the main route coherent if optional conversations are missed.
+
+This is a screenplay-only editorial pass. No runtime implementation or playtime verification has occurred.
+
+---
+
 # Narrative Consolidation Audit — First Pass
 
 **Date:** 27 December 2026  
