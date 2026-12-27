@@ -1349,6 +1349,16 @@ I stop before reaching it. The wet patch is not especially wide, but it changes 
 
 A cyclist slows near the bend, looks at the water and takes the wider turn. A little later, someone walking with a folded umbrella waits beneath the tree until a scooter has passed on the road. Nobody seems surprised. They make small adjustments and continue.
 
+The person with the umbrella glances towards me, then at the shallow stream crossing the paving.
+
+**PASSER-BY:** Is it deep there?
+
+I say I cannot tell from where I am standing. I have not crossed it, and I do not know how slippery the surface is. The wider strip beyond the bend looks drier, but I cannot promise what it feels like underfoot.
+
+They look along the path, then choose the wider approach. There is no complaint, only a small nod before they continue. I have not given them a safety assessment. I have only been honest about what I can see.
+
+The water keeps moving along the edge of the paving. A few drops fall from the leaves and join it. The person is already past the bend by the time I look up again.
+
 I stay on the dry side. There is no reason to test the wet surface by walking through it. From here I can see where the water gathers, but not where it comes from. It may have run down from the path, spilled from somewhere nearby or collected because the soil is already saturated. I cannot tell.
 
 The bench is a little farther along. Its legs are dry, though the ground around the tree is damp. The rain has changed how much of the square is comfortable to use, but it has not told me whether the bench should move.
