@@ -703,124 +703,55 @@ Deepa continues on her way. The adults have another perspective to consider, but
 **Provisional window:** Thursday 25 June, evening.  
 **Location:** Nayak home.  
 **Cast:** Kavitha and Sandeep; Tara or Rohan only if their actual schedules place them in the shared room.  
-**Mainline role:** Make absence visible as an ordinary scheduling reality, not a lack of interest or consent.
+**Mainline role:** Show that residents can be interested in a shared decision without having time to attend every discussion; their absence is neither consent nor a veto.
 
-Kavitha is correcting a stack of school papers at the dining table. Sandeep has a delivery note open on his phone. Neither looks particularly interrupted when Candy arrives; they simply make room for the conversation without pretending they have an entire evening free.
+Kavitha is correcting a stack of school papers at the dining table. Sandeep has a delivery note open on his phone. They make room for me, but neither pretends the evening is free.
 
-Kavitha has heard that the residents are trying a temporary arrangement in the square. She asks what the notice says, not because she wants a report from Candy, but because she wants to know whether someone who missed the discussion could understand the current plan.
+Kavitha has heard that the residents are trying a temporary arrangement in the square. She asks what has changed since the last time she passed through.
 
-**KAVITHA:** "People are not always absent because they don't care. Sometimes the timing is simply impossible."
+I explain what I know. If I have not seen the trial myself, I say so; the conversation does not invent an observation for me.
 
-Sandeep nods without looking up from the note.
+**KAVITHA:** People are not always absent because they don't care. Sometimes the timing is simply impossible.
 
-**SANDEEP:** "If you ask everyone to attend one meeting, you mostly hear from the people who can attend that meeting."
+Sandeep puts his phone down.
 
-Kavitha says that does not mean every decision needs another meeting. It means the residents should be careful about treating silence as agreement. Someone may read the notice later, notice a problem, and need a simple way to say so.
+**SANDEEP:** If every question needs everyone in one room at the same time, the people with the least flexible evenings will always be missing.
 
-I ask whether they think the arrangement should be delayed until everyone has responded.
+Kavitha says she does not want another meeting added to a week that is already full. She would rather understand the current arrangement when she passes through and know that she can raise a concern if something genuinely does not work.
 
-**KAVITHA:** "Not necessarily. A temporary trial can begin with the people who are available, as long as it stays temporary and people know how to raise a concern."
+Sandeep adds that he also does not want the residents to wait forever for perfect attendance. The trial is temporary. It can begin with the people who are available, as long as nobody treats silence as approval.
 
-Sandeep adds that a plan which waits for perfect attendance may never be tested. But a plan that moves ahead without explaining itself can make people feel that the decision was already made.
+I ask whether they want the residents to delay the trial until they can attend.
 
-They are not arguing. They are describing two risks that can exist at the same time.
+**KAVITHA:** No. I don't want my schedule to stop everyone else's. I just don't want someone saying I agreed because I wasn't there to disagree.
+
+Sandeep says a person who misses a discussion should be able to understand what is happening without receiving a long account of every earlier conversation. If they have a concern, it should be possible to say so without joining a committee or taking on a permanent role.
 
 **CHOICE**
 
-- **Say the notice should explain what is being tested and how long the trial lasts.**  
-  Kavitha agrees. A person arriving late should be able to understand the current state without hearing the whole history. Sandeep adds that the end date matters; otherwise a temporary arrangement can quietly become permanent.
+- **Keep the trial moving, but make its temporary status clear.**  
+  Kavitha agrees. She can see how it works when she passes through and decide whether she has anything useful to add.  
+  **SANDEEP:** A trial is allowed to teach us something before everyone has an opinion.
 
-- **Say people should be able to raise a concern without attending a meeting.**  
-  Kavitha says that is important, but the residents should use an existing contact route rather than creating a new committee or making one neighbour responsible for collecting every response.
+- **Make sure a missed discussion is not recorded as agreement.**  
+  Kavitha says that matters more than being counted as present. She does not need a special vote; she needs the residents not to put words in her mouth.
 
-- **Say the residents should wait for everyone before changing anything.**  
-  Sandeep understands the instinct, then asks whether waiting is fair to the people who use the space every day and have already described a practical problem. Kavitha suggests a middle ground: make the trial reversible and make the invitation to comment clear.
+- **Suggest waiting for a time when more residents can attend.**  
+  Sandeep understands the wish to hear more people, but asks how long the group should wait and whose routine gets to define a suitable time. He prefers a reversible trial with an honest review.
 
-- **Say you do not know what would be fair.**  
-  Kavitha accepts that. "It is a real question. You don't have to solve it because we have talked about it for five minutes."
+- **Say you do not know what would be fairest.**  
+  Kavitha accepts that. **KAVITHA:** It's a real question. You don't have to solve it because we've talked about it for five minutes.
 
-A message arrives on Sandeep's phone. He checks it, replies with a short confirmation and puts the phone away.
+A message arrives on Sandeep's phone. He checks it, replies with a short confirmation and returns to the delivery note.
 
-**SANDEEP:** "A plan should survive people having their own lives."
+**SANDEEP:** A plan should survive people having their own lives.
 
-Kavitha returns to her papers. The scene does not establish a new survey, a group chat or a formal consultation process. It adds one principle to the discussion: people who are not present still deserve an honest explanation, and their absence should not be treated as consent.
+Kavitha returns to her papers. Neither of them volunteers to collect feedback, maintain the noticeboard or represent every busy household. They have made one thing clear: their absence should not be treated as consent, but it should not prevent a temporary arrangement from being tried.
 
-Kavitha asks whether the notice will remain on the board after the trial begins. She says a person who passes the square once a week may see it only after the bench has already moved.
+Before I leave, Kavitha says she will notice the bench when she passes through next. If something makes the route awkward, she can mention the specific problem. She does not promise to monitor the square or report every small change.
 
-Sandeep says that information has a useful life. A notice that explains yesterday's decision but not today's arrangement can create more confusion than no notice at all.
+The scene ends with the household returning to its evening. The neighbourhood discussion continues, but it does not take over their time.
 
-**SANDEEP:** "If the plan changes, the page has to change. Otherwise people keep following the version they saw first."
-
-Kavitha is careful not to turn this into a demand for daily updates. She says the residents should update the notice when something material changes, not every time someone moves a chair a few inches.
-
-I ask who should be responsible for changing it.
-
-Kavitha says that should be agreed by the residents who are already handling the notice, but the role must remain small and voluntary. Sandeep adds that it should not become an expectation that the same person is always available.
-
-**CHOICE — How much information should stay visible?**
-
-- **Keep the current trial status and the next review point.**  
-  Kavitha agrees that these are the two details most likely to help someone arriving later.
-- **Keep a short record of what changed.**  
-  Sandeep says a brief note may help, as long as it does not become a minutes document nobody reads.
-- **Remove old details once they are no longer useful.**  
-  Kavitha says that is sensible. A noticeboard should not become an archive of every version.
-- **Leave the page unchanged until the residents agree on the next step.**  
-  Sandeep says that can be fair for a short period, but the page should still say the current arrangement is temporary.
-
-They do not volunteer to manage the notice. They have helped identify what a late reader needs, and the responsibility remains with the residents who choose to take it on.
-
-
-Kavitha says that people who miss a discussion sometimes hear about it later through a shortened version. The shorter version can be useful, but it can also turn a temporary idea into something that sounds settled.
-
-**KAVITHA:** "Someone says, 'They moved the bench.' Someone else hears, 'The residents decided the bench should stay there.' Those are not the same message."
-
-Sandeep says that a small update should explain what has happened, what is still being tested and when the residents will review it. It should not list every conversation or make people feel they missed an important vote.
-
-I ask whether they think everyone should be asked to respond.
-
-Kavitha says that would make the process heavier than the decision itself. People can be invited to share a concern, but they should not be made to complete a form or attend a meeting just to keep using the square.
-
-Sandeep says the most important thing is not to confuse silence with approval. A person may be busy, away or simply unaware.
-
-They agree that the notice should remain short and current. Neither offers to become the person who updates it; they have other responsibilities, and the residents must decide who wants to help.
-
-Kavitha says she would rather a resident see a short, accurate update than a long explanation that arrives too late. Sandeep agrees, but adds that the notice should not change so often that people stop trusting it.
-
-**SANDEEP:** "If the page changes every few hours, nobody knows which version to believe."
-
-They suggest that an update should be made when the arrangement changes or a review point is reached. Small movements during ordinary use do not need a new announcement unless they affect the trial.
-
-I ask whether that means the notice should show a version date.
-
-Kavitha says a date could help, provided it is clear what the date refers to. Sandeep says the current position matters more than a history of every adjustment.
-
-They settle on a simple principle: keep the present information visible, and do not leave an outdated page in place after the residents have made a meaningful change. Neither volunteers to own the noticeboard. They have helped clarify the principle, and the residents can decide who wants to act on it.
-
-Sandeep says a temporary plan should have a visible review point. Otherwise people may stop noticing that it is temporary.
-
-**SANDEEP:** "A date gives the arrangement an end to answer to. It doesn't mean the residents must make a final decision on that exact day."
-
-Kavitha agrees. The review point can be a time to ask whether the layout should stay, change or return to its earlier position. It should not be a deadline that forces agreement.
-
-I ask whether the notice should include the names of people involved.
-
-Kavitha says that would make the page feel like a list of responsible parties. Unless the residents have agreed to a named contact, the notice should not invent one. Sandeep says the information should describe the arrangement rather than advertise who organised it.
-
-They agree that the residents should be able to read the notice without feeling they are entering someone else's project. It is a shared place, not a campaign.
-
-Kavitha says that the noticeboard is not the only way people learn what is happening. They hear from neighbours, see a change when they pass, or notice that the bench is in a different place.
-
-**KAVITHA:** "The notice should help those conversations. It shouldn't pretend to replace them."
-
-Sandeep says that is why the wording should be plain. If the page uses formal language, people may assume there is a rule or an authority behind it. If it is too casual, they may not understand what is being tested.
-
-I ask whether they think a person should be able to question the arrangement without being treated as difficult.
-
-Kavitha says yes. A question can be a sign that the information has not reached someone clearly. Sandeep says a person who asks may be pointing out something the residents missed.
-
-They do not volunteer to become the contact point. They have helped define the purpose of the notice: it should make the current arrangement understandable and leave room for a real conversation.
----
 
 ## C2-26 — A game without a host
 
