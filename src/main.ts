@@ -34,7 +34,7 @@ import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
-import { getHomeRoom, retainHomeInspectionFlags } from './world/home-rooms';
+import { describeHomeActionOutcome, getHomeRoom, retainHomeInspectionFlags } from './world/home-rooms';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
@@ -3170,11 +3170,7 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
     return;
   }
   state.flags.push(actionFlag);
-  const response = actionId === 'rest'
-    ? 'You lie down for a while and let the house carry on around you.'
-    : actionId === 'listen'
-      ? 'The radio settles on a familiar station. A song plays between two short pieces of local news.'
-      : 'You sit for a few minutes and watch the day move past the veranda.';
+  const response = describeHomeActionOutcome(actionId, hotspot);
   state.history.push(day + ' · ' + period + ' — ' + response);
   recordJournalEntry('activity', hotspot.name, response);
   advanceWorldTimeWithinNeighbourHomeVisit();
