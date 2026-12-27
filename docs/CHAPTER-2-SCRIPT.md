@@ -3417,6 +3417,97 @@ When we reach the gate, he checks the time and says he will read the newspaper b
 
 ---
 
+## C2-56 — Ravi uncle remembers the house
+
+**Provisional window:** Tuesday 16 June, evening.  
+**Location:** Ravi Stores.  
+**Cast:** Ravi, the existing provision-store owner; Candy.  
+**Mainline role:** Let Candy experience being recognised through his grandparents' everyday connections. Ravi remembers the family more clearly than Candy remembers him; the scene should be warm without pretending they were close.
+
+The store is bright under its tube lights. A ceiling fan hums above the biscuit jars, and a small radio is playing behind the counter. The shelves are close together, with packets of rice and lentils stacked near the back and household essentials arranged beside the counter.
+
+Ravi looks up when I enter.
+
+**RAVI:** Ah. You're Saraswathi aunty's grandson, aren't you?
+
+I stop for a moment. He smiles as if he has already decided that I am.
+
+**RAVI:** I thought so. You used to come here with your grandparents. Smaller than the counter, I think.
+
+I say I remember the store, but not every visit.
+
+**RAVI:** That's all right. You were here for the biscuits. I was the person asking your grandfather whether he needed anything else.
+
+He does not seem offended that I cannot place him immediately. He asks how Ajja and Ajji are doing. I tell him they are well, and that I am staying with them for a longer stretch this time.
+
+**RAVI:** Good. They like having someone around. Your grandfather still walks past in the mornings?
+
+I say he does. Ravi nods and says he sees him now and then, though they do not always stop to talk. Sometimes Ajja buys something small; sometimes he only waves from the road.
+
+Ravi asks whether I need anything. I look at the shelves. I came in because I wanted to see the store properly, but now that I am here I realise I do not have a particular item in mind.
+
+**CANDY:** Has the store changed much?
+
+**RAVI:** Enough that you won't find everything where you remember it. Not that you were old enough to remember the shelves.
+
+He points towards the back. The rice and flour used to be on the other side. He moved them after changing the counter layout. The biscuit jars are still near the front because children can see them, though he says he has learned not to keep the expensive packets at the lowest shelf.
+
+He explains that the store changes in small ways. A brand disappears, a new one arrives, a shelf gets moved because customers keep asking for something from the back. He does not rearrange everything at once. If he changes too much, regular customers spend a week asking where things have gone.
+
+**RAVI:** People come here because they know where things are. I can improve the layout without making them search for their usual rice.
+
+A customer enters and asks for a particular packet. Ravi reaches for it without looking, then notices the shelf is empty. He checks the stock list and says the delivery should arrive tomorrow. The customer asks whether another brand is similar. Ravi points to two options and explains the difference without insisting on the more expensive one.
+
+The customer chooses the familiar brand in a smaller packet and leaves.
+
+Ravi returns to me.
+
+**RAVI:** That's the problem with changing shelves. I know where everything is. The person who comes in once a week doesn't.
+
+I ask whether he remembers every customer.
+
+**RAVI:** Not every name. I remember what helps me serve them. Some people want the same thing every time. Some ask me to recommend something. Some want to look without being followed around.
+
+He says he remembers my grandparents because they have been coming to the store for years. He remembers me as a child only in pieces: a small figure near the counter, a question about biscuits, and a habit of looking at the shelves while the adults talked.
+
+**RAVI:** You don't have to remember me. I remember the house. That's enough to start.
+
+The sentence is casual. He turns to straighten a stack of packets, leaving me room to decide whether to continue the conversation.
+
+**CHOICE — How do you respond?**
+
+- **Admit that you only remember the store vaguely.**  
+  **CANDY:** I remember the jars and the fan. Not much else.  
+  Ravi laughs and says the fan has been there longer than most of the shelves. He tells me which counter used to stand near the entrance, then asks whether I want to look around.
+- **Ask what Ajja and Ajji usually buy.**  
+  Ravi says he will not list their shopping for me, but he can tell me that they usually buy only what they need for the next few days. Ajji prefers checking produce herself at the market; the store is for the things that keep. He says that is how many households shop.
+- **Ask whether the neighbourhood has changed.**  
+  Ravi says some families have moved, some children have grown up and some shops have changed hands. The lane is still familiar, but the people using it are not frozen in the same year. He says he notices the changes most when an old customer brings a younger family member.
+- **Choose something small to buy.**  
+  Ravi asks what I feel like having. He points out a few familiar packets and one newer snack. He does not insist that I buy anything just to make the visit worthwhile.
+
+If I choose to buy something, he places it in a small paper bag and tells me the price. If I leave without buying, he simply says to come by whenever I need something. He does not turn the invitation into an expectation.
+
+I ask whether he ever gets tired of people asking him where things are.
+
+**RAVI:** Only when I move something and forget to tell myself.
+
+He smiles and says a shopkeeper has to remember both the shelves and the people who use them. He does not need to know everyone's business. He needs to know enough to make the next visit easier.
+
+A familiar customer comes in and greets him. Ravi answers by asking whether the customer found the item he had bought the previous week useful. The customer says yes and asks for another. Ravi reaches for the shelf.
+
+I step aside so they can finish. The store continues around me, not because I have become part of it, but because it was already running before I arrived.
+
+When I leave, Ravi calls after me.
+
+**RAVI:** Tell your Ajji I said hello. And tell your Ajja the fan still works.
+
+I say I will. Outside, the lane looks the same as it did when I entered, but I know one more person who belongs to its ordinary rhythm.
+
+**Continuity:** Ravi is the established Ravi Stores owner already referenced by the provision-store activity. Do not invent a new shop, new business system or a close childhood friendship. Ravi's recognition comes from his long familiarity with the grandparents, not from Candy remembering every visit. No errand or household shopping duty is created.
+
+---
+
 ### Optional alternate morning route — not an additional mandatory stop
 
 ## C2-41 — The road Kabir wants to keep
