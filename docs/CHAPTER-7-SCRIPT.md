@@ -684,7 +684,7 @@ The afternoon matters because the people in it have lives that touch without bec
 
 No one declares that Candy is now the neighbourhood's centre. The square continues to belong to the people who use it, including those who were not present today.
 
-**Continuity:** This is the Saturday-afternoon square window shared by Ananya, Meera and Devika. Deepa, Kiran, Isha, Tara, Rohan, Sandeep and the grandparents are not inserted as co-present characters. Any callback to their lives must come from scenes Candy actually experienced or information someone actually shared.
+**Continuity:** This is the Saturday-afternoon square window shared by Ananya, Meera and Devika. Include only those Candy has met and who are actually around. If none of the three is available, the scene becomes a Candy-only observation of the square's ordinary use; do not invent a named conversation. Deepa, Kiran, Isha, Tara, Rohan, Sandeep and the grandparents are not inserted as co-present characters. Any callback to their lives must come from scenes Candy actually experienced or information someone actually shared.
 
 
 
@@ -776,17 +776,21 @@ The authored campaign ends. The world does not. Free-roam continues with the est
 
 ## Main-story presentation additions
 
-- C7-14 now gives the three opening choices distinct, non-binding follow-through without turning the final week into a task list.
-- C7-17 has expanded variable-cast resident-to-resident exchanges. It selects only characters whose presence and prior knowledge are established; it does not stage a full-cast roll call. Isha and Tara remain friendship-only.
-- C7-18 now reflects Candy's chosen routine/person/place/open-ended answer without forcing a move, career, education, romance or family decision.
+- **C7-14** now gives the three opening choices distinct, non-binding follow-through. Candy may name a familiar routine, leave room for something new or keep the week open; none becomes a task list or permanent schedule.
+- **C7-17** is a schedule-valid Saturday-afternoon square convergence for Ananya, Meera and Devika only. It includes the ordinary shared-space observation from C7-X09 and does not stage a full-cast roll call.
+- **C7-18** is a separate Friday-afternoon player-choice scene. **C7-19** is the evening close. They are separate authored periods; no scene remains open across a world-period advance.
+- **C7-19** reflects Candy's chosen routine/person/place/open-ended answer without forcing a move, career, education, romance or family decision. It includes the house-continuation and no-ultimatum material without duplicating the closing thought.
 - These additions are screenplay-only. Exact runtime scene keys, cast selection, schedule/presence gates and outcome flags remain for the later integration pass.
 
 ## Main-story accessibility additions
 
-- C7-02 (Ananya), C7-03 (Meera), C7-05 (Isha), C7-07 (Rohan), C7-08 (Tara), C7-09 (Deepa), C7-10 (Kiran) and C7-12 (Ajja/Ajji) are now main-story anchors. These are separate encounters spread across the chapter's weeks, not a single full-cast roll call.
+- **C7-01** is the main-story opening: an ordinary morning in the grandparents' home, not a recap or a new arrival scene.
+- **C7-02 (Ananya), C7-03 (Meera), C7-05 (Isha), C7-07 (Rohan), C7-08 (Tara), C7-09 (Deepa), C7-10 (Kiran) and C7-12 (Ajja/Ajji)** are main-story anchors. These are separate encounters spread across the chapter's weeks, not a single full-cast roll call.
+- **C7-14** is the final-week choice about Candy's own rhythm; **C7-17** is the variable, schedule-valid shared-square scene; **C7-18** is the player-chosen final afternoon; **C7-19** is the final evening close.
+- **C7-04 (Devika's unspecified personal interest), C7-06 (Kabir's new activity), C7-11 (Sandeep) and C7-13 (family phone call)** remain optional. Do not invent Devika's hobby or duplicate the existing family check-in system.
 - Each continuation must be self-contained and conditional on actual prior knowledge. A character may refer to a previous project outcome only when that outcome exists; otherwise use the scene's existing alternate opening.
-- C7-04 (Devika's unspecified personal interest), C7-06 (Kabir's new activity), C7-11 (Sandeep) and C7-13 (family phone call) remain optional. Do not invent Devika's hobby or duplicate the existing family check-in system.
-- The main route now includes a distinct continuation for the core neighbour ensemble while preserving optional discoveries and individual schedules.
+- The main route includes a distinct continuation for the core neighbour ensemble while preserving optional discoveries and individual schedules.
+
 
 ## Outcome and continuity ledger
 
