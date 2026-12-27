@@ -1577,3 +1577,10 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Resolver boundary:** presence windows are valid, but the first-match priority in `getCharacterArcEvent` still needs scene-by-scene collision tests during future story integration. A valid schedule does not guarantee a mainline event wins its resolver slot.
 - **Files:** `docs/CHAPTER-2-SCRIPT.md`, `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`, this handoff.
 - **Next:** complete the Chapter Two route classification and check the scene content for duplicate beats; then continue campaign consolidation. No feature/system review or runtime implementation.
+
+
+## Current handoff override — 27 December 2026 (Chapter Two optional-scene collision rules)
+
+- **C2-04:** preferred optional window is Wednesday 17 June evening. Tuesday 16 June and Friday 19 June evenings are occupied by mainline scenes C2-56 and C2-48 respectively; the optional plant scene must not displace them.
+- **C2-13:** optional callbacks cannot pre-empt C2-37 on Saturday evening or C2-32 on Sunday evening. If no independent period is available, the callback is missed.
+- **Reason:** the normal route must preserve the mainline story and residents' actual plans; optional exposition is never worth breaking a schedule or inventing an extra appearance.
