@@ -108,15 +108,21 @@ test('Mitra Garments is discoverable through free-roam and map re-entry uses the
 });
 
 
-test('the first clothing-shop visit uses one world period and the shop is closed at night', async () => {
+test('Mitra Garments can be discovered from the normal home location, once, at the cost of one period', async () => {
   const source = await readFile(new URL('../src/world/daily-loop.ts', import.meta.url), 'utf8');
   const world = await import(toUrl(await transpile(source)));
-  const morning = { dayIndex: 7, week: 2, periodIndex: 0, locationId: 'clothing-store', started: true };
+  const morning = { dayIndex: 7, week: 2, periodIndex: 0, locationId: 'home', started: true };
+  const available = world.activitiesAt('home', 'MORNING', []);
+  assert.ok(available.some(activity => activity.id === 'visit-clothing-store'));
   const visit = world.performDailyActivity(morning, 'visit-clothing-store', []);
   assert.ok(visit);
-  assert.equal(visit.activity.id, 'visit-clothing-store');
+  assert.equal(visit.activity.locationId, 'home');
   assert.equal(visit.state.periodIndex, 1);
   assert.equal(world.currentWorldPeriod(visit.state), 'AFTERNOON');
+  assert.ok(!world.activitiesAt('home', 'AFTERNOON', ['visited-clothing-store']).some(activity => activity.id === 'visit-clothing-store'));
+  assert.ok(!world.activitiesAt('clothing-store', 'MORNING', []).some(activity => activity.id === 'visit-clothing-store'));
   const night = { ...morning, periodIndex: 3 };
   assert.equal(world.performDailyActivity(night, 'visit-clothing-store', []), null);
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /result\.activity\.id === 'visit-clothing-store'\) state\.world = travelToPlace\(state\.world, 'clothing-store'\)/);
 });
