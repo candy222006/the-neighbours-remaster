@@ -385,13 +385,14 @@ test('talk, knock and family play require a resident to be present', () => {
 });
 
 
-test('resident-dependent actions are rejected before recording a household interaction', async () => {
+test('runtime passes current resident IDs into the shared action engine before saving', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  const guard = main.indexOf('if (neighbourHomeActionRequiresResident(action) && residents.length === 0)');
-  const action = main.indexOf('applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action)');
-  assert.ok(guard >= 0 && action > guard, 'resident presence must be checked before the action is applied');
-  assert.match(main, /neighbourHomeActionRequiresResident, type NeighbourHomeVisit/);
-  assert.match(main, /Nobody is around to answer or talk just now/);
+  const visitsSource = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
+  assert.match(main, /applyNeighbourHomeVisitAction\(activeNeighbourVisit, room\.id, hotspot\.id, action, residents\.map\(resident => resident\.id\)\)/);
+  const residentGuard = visitsSource.indexOf('if (neighbourHomeActionRequiresResident(action) && availableResidentIds.length === 0)');
+  const requiredGuard = visitsSource.indexOf('getMissingNeighbourHomeActionResidents(hotspot, action, availableResidentIds).length > 0');
+  const actionRecord = visitsSource.indexOf('completedActions: [...state.completedActions, actionKey]');
+  assert.ok(residentGuard >= 0 && requiredGuard > residentGuard && actionRecord > requiredGuard, 'the shared action engine must validate presence before recording the action');
 });
 
 
