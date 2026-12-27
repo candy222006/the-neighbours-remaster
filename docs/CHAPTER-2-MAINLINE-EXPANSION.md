@@ -637,11 +637,13 @@ The square does not need one perfect purpose. It needs enough room for people to
 **Cast:** No face-to-face appearance; a short note signed by Kavitha and Sandeep is pinned to the existing board.  
 **Mainline role:** Make their availability constraint visible without inventing a new meeting, group chat or contact system.
 
-A new note has been pinned beneath the temporary layout notice. It is handwritten and dated. Kavitha and Sandeep explain that they could not attend the recent discussion because their evening routines did not line up with the meeting time.
+The noticeboard now carries Devika's revised temporary-trial wording. The responsibility boundary is visible in the main text, and the page does not pretend that a permanent arrangement has been approved. Beneath it is a handwritten, dated note from Kavitha and Sandeep explaining that they could not attend the recent discussion because their evening routines did not line up with the meeting time.
 
 They do not ask the residents to stop the trial. They also do not want their absence counted as agreement.
 
 The note says they would like the current arrangement to remain easy to understand when they pass through. If they notice a specific problem, they will raise it in the ordinary way they speak with neighbours. They are not volunteering to collect comments from other households or to maintain the noticeboard.
+
+Devika's updated notice keeps the trial separate from any future agreement. It says no resident has been assigned a permanent duty, and it leaves any later discussion about expenses or maintenance for a separate decision. The page points only to an existing way of speaking with neighbours; it does not invent a coordinator or a new contact system.
 
 I read it twice. It is not a formal objection. It is a small correction to an assumption the residents might otherwise make.
 
@@ -812,14 +814,14 @@ The two visits have not produced one perfect answer. They have given the residen
 
 **Provisional window:** Monday 15 June, evening.  
 **Location:** Town square, from the tree side.  
-**Cast:** Ananya, if scheduled and already introduced; otherwise the observation and choice are self-contained.  
+**Cast:** Candy; no named resident is required.  
 **Mainline role:** Notice that people sometimes pause without using the bench. Keep this distinct from the route-width and time-of-day comparisons.
 
 The sun is lower now. The shade has moved away from the bench and fallen across a strip of paving near the tree. A person stands there to finish a phone call, then moves on. Someone else pauses to adjust a bag before continuing along the path.
 
-Ananya is looking at the space between the bench and the tree. She has a pencil tucked behind one ear, but no sketchbook open.
+I stop near the tree and look back towards the entrance.
 
-**ANANYA:** I keep drawing the bench as if it is the only place someone might stop.
+I had been thinking of the bench as the obvious place to pause. The person beneath the tree made me reconsider that.
 
 She watches the person with the bag move away.
 
@@ -831,7 +833,7 @@ I ask whether she wants more seating.
 
 She asks me to stand near the tree and look towards the entrance. From there, the bench is visible, but the path feels narrower because the tree and the seat line up. I move a little to the side. The route opens.
 
-**ANANYA:** That's the part I can't see from the drawing. A person can stand somewhere for thirty seconds and still be using the space.
+A person can stand somewhere for thirty seconds and still be using the space.
 
 She is trying to distinguish a place where someone pauses briefly from a place where they want to stay. A bench can support the second. It cannot be expected to solve the first.
 
@@ -849,13 +851,13 @@ She is trying to distinguish a place where someone pauses briefly from a place w
 - **Say the square is too small to accommodate every use.**  
   She agrees. The aim is not to promise everything, but to make the trade-offs visible before the residents settle on an arrangement.
 
-Ananya makes one note on the back of the folded sheet: *Keep the shaded edge available.* She does not draw a boundary around it.
+I keep the thought in mind: *Keep the shaded edge available.* It does not need a painted boundary.
 
-**ANANYA:** Available is different from empty. Someone might need it for a minute. Someone else might need to pass through.
+Available is different from empty. Someone might need it for a minute. Someone else might need to pass through.
 
-She takes the sheet home. The next drawing will show the open edge as part of the usable space rather than as a blank area waiting to be filled.
+I leave the square without deciding what should be moved. The open edge can remain useful without being assigned a permanent purpose.
 
-If Ananya is absent, Candy can still notice the person pausing in the shade and the way the view changes when he stands beside the tree. The fallback does not claim a conversation or set a meeting flag.
+
 
 The person who stopped beneath the tree has already moved on. The square does not need to hold them there for the pause to have mattered.
 
