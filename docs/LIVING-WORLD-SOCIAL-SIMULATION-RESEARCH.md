@@ -520,7 +520,7 @@ No runtime files, tests, save data, shared handoff/roadmap documents, audio file
 
 ## 14. Phase 4 first implementation slice — participant-only shared conversation memory (27 December 2026)
 
-**Status:** Runtime implementation in progress on `world/npc-social-memory-v1`; not yet merged.
+**Status:** Implemented and merged in PR #176 as `c58394b44a5fbb190ec272be5d416879de200bbc`.
 
 This first persistence step records only the fact that a scheduled NPC group shared a conversation and which topic they discussed. It does not attempt to create a general gossip system or a numeric NPC relationship graph.
 
@@ -532,4 +532,4 @@ This first persistence step records only the fact that a scheduled NPC group sha
 - No private facts, secrets, relationship details, or Candy-only knowledge are propagated. The current callbacks refer only to the shared everyday topics authored in the corresponding public conversation.
 - Pet identity/ownership and pet runtime remain separate and unimplemented until canon is approved.
 
-The next review should verify save migration, bounded history, stable callbacks after reload, and the participant-only knowledge gate. This is a narrow first persistence slice, not the complete social knowledge system described in Phase 4.
+Exact-head CI #52068809003 passed story/relationship validation, TypeScript checking and production build. Mira's read-only review found no blocker; her additional boundary and migration test suggestions were incorporated. Post-merge main CI #52068969617 was running when recorded. This is a narrow first persistence slice, not the complete social knowledge system described in Phase 4. No manual playthrough or Android/desktop device test is claimed.
