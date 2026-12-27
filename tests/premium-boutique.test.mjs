@@ -13,10 +13,15 @@ const toUrl = source => 'data:text/javascript;base64,' + Buffer.from(source).toS
 const interactionSource = await readFile(new URL('../src/world/interactions.ts', import.meta.url), 'utf8');
 const interactionUrl = toUrl(await transpile(interactionSource));
 const economySource = await readFile(new URL('../src/story/economy.ts', import.meta.url), 'utf8');
-const economyUrl = toUrl(await transpile(economySource.replace(
-  "from '../world/interactions'",
-  "from '" + interactionUrl + "'"
-)));
+const marketSource = await readFile(new URL('../src/world/market.ts', import.meta.url), 'utf8');
+const marketUrl = toUrl(await transpile(marketSource));
+const pharmacySource = await readFile(new URL('../src/world/pharmacy.ts', import.meta.url), 'utf8');
+const pharmacyUrl = toUrl(await transpile(pharmacySource));
+const linkedEconomy = economySource
+  .replace("from '../world/interactions'", "from '" + interactionUrl + "'")
+  .replace("from '../world/market'", "from '" + marketUrl + "'")
+  .replace("from '../world/pharmacy'", "from '" + pharmacyUrl + "'");
+const economyUrl = toUrl(await transpile(linkedEconomy));
 const wardrobeSource = await readFile(new URL('../src/world/wardrobe.ts', import.meta.url), 'utf8');
 const wardrobeUrl = toUrl(await transpile(wardrobeSource));
 const storeSource = await readFile(new URL('../src/world/clothing-store.ts', import.meta.url), 'utf8');
