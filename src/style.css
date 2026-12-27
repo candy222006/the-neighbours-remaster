@@ -995,3 +995,38 @@
 .wardrobe-equip-button{margin-top:auto;min-height:38px;border:1px solid #d8b58d;padding:9px 10px;color:#f2dfc6;background:#d8b58d12;font-size:9px;font-weight:800;letter-spacing:.1em}
 .wardrobe-equip-button:disabled{border-color:#ffffff20;color:#9ca69b;background:#ffffff08;cursor:default}
 @media(max-width:700px){.wardrobe-outfits{grid-template-columns:1fr}.wardrobe-card{max-height:92%;padding:16px}.wardrobe-outfit-card{padding:12px}}
+
+
+/* Everyday clothing shop: a small, touch-first retail interior using garment swatches until approved shop art exists. */
+.clothing-shop-card{width:min(900px,96vw);max-height:92vh;overflow:auto;padding:clamp(15px,2.5vw,26px);border:1px solid #b9a27d66;background:linear-gradient(145deg,#26332d,#17231f 72%);color:#eee5d4;box-shadow:0 24px 70px #0009}
+.clothing-shop-header{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;padding-bottom:14px;border-bottom:1px solid #ffffff20}
+.clothing-shop-header h2{margin:5px 0 6px;color:#f0d6ae;font:clamp(21px,3vw,30px) Georgia,serif}
+.clothing-shop-header p{margin:0;color:#c5c5b6;font:12px/1.5 Georgia,serif}
+.clothing-shop-header>button{flex:0 0 38px;width:38px;height:38px;border:1px solid #ffffff30;background:#ffffff08;color:#f2e6d2;font-size:22px}
+.clothing-shop-note{display:flex;align-items:center;gap:12px;margin:14px 0;padding:10px 12px;border:1px solid #d7bd8a44;background:#d7bd8a0c}
+.clothing-shop-note span{color:#c8b48f;font-size:8px;font-weight:900;letter-spacing:.14em}
+.clothing-shop-note strong{color:#f4d6a7;font:20px Georgia,serif}
+.clothing-shop-note small{margin-left:auto;color:#aeb8a9;font-size:9px}
+.clothing-shop-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.clothing-product-card{display:grid;grid-template-columns:48px minmax(0,1fr);grid-template-rows:auto auto;align-items:center;gap:9px 11px;min-width:0;padding:12px;border:1px solid #ffffff22;background:#ffffff08;color:#eee5d4;text-align:left}
+.clothing-product-card.is-selected{border-color:#d9bd8d;background:#d9bd8d18}
+.clothing-product-swatch{grid-row:span 2;width:48px;height:64px;border:1px solid #ffffff40;background:linear-gradient(155deg,#c4b08a 0 24%,#5d705a 24% 68%,#303b36 68%)}
+.clothing-product-weekend-linen .clothing-product-swatch{background:linear-gradient(155deg,#d4c4a1 0 35%,#243b56 35% 72%,#c8bba0 72%)}
+.clothing-product-smart-casual .clothing-product-swatch{background:linear-gradient(155deg,#a7c5d4 0 38%,#34434b 38% 74%,#c4c8c1 74%)}
+.clothing-product-monsoon-casual .clothing-product-swatch{background:linear-gradient(155deg,#176a67 0 35%,#adb1a6 35% 68%,#4b5740 68%)}
+.clothing-product-copy{display:grid;gap:5px;min-width:0}
+.clothing-product-copy strong{color:#f2dfc1;font:15px Georgia,serif}
+.clothing-product-copy small{color:#b9c2b4;font-size:9px}
+.clothing-product-price{grid-column:2;color:#e3c99e;font-size:10px;font-weight:900;letter-spacing:.08em}
+.clothing-shop-detail{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;margin-top:14px;padding:15px;border:1px solid #ffffff20;background:#101a16}
+.clothing-shop-detail h3{margin:5px 0;color:#f0d6ae;font:20px Georgia,serif}
+.clothing-shop-detail p{margin:0;color:#c7c9bd;font:12px/1.55 Georgia,serif}
+.clothing-shop-detail ul{margin:9px 0 0;padding-left:18px;color:#e0d8c8;font:12px/1.6 Georgia,serif}
+.clothing-shop-purchase{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:9px;min-width:150px}
+.clothing-shop-purchase>strong{color:#f2d5a7;font:20px Georgia,serif}
+.clothing-shop-purchase button{min-height:42px;padding:10px 15px;border:1px solid #d7bd8a;background:#d7bd8a18;color:#f6dfba;font-size:9px;font-weight:900;letter-spacing:.12em}
+.clothing-shop-purchase button:disabled{opacity:.45;cursor:not-allowed}
+.clothing-shop-purchase span{max-width:180px;color:#aeb8a9;font-size:9px;line-height:1.4;text-align:right}
+.clothing-shop-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;color:#aeb8a9;font-size:8px;font-weight:900;letter-spacing:.12em}
+.clothing-shop-footer button{min-height:38px;padding:9px 12px;border:1px solid #ffffff30;background:#ffffff08;color:#e7dcc9;font-size:8px;font-weight:900;letter-spacing:.1em}
+@media(max-width:650px){.clothing-shop-products{grid-template-columns:1fr}.clothing-shop-detail{grid-template-columns:1fr}.clothing-shop-purchase{align-items:stretch;min-width:0}.clothing-shop-purchase span{text-align:left}.clothing-shop-note{flex-wrap:wrap}.clothing-shop-note small{flex-basis:100%;margin-left:0}}
