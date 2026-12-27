@@ -29,6 +29,7 @@ import { MITRA_GARMENTS_CATALOGUE, purchaseClothingOutfit } from './world/clothi
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent } from './world/personal-activities';
+import { getVideoCallInvitation } from './world/video-calls';
 import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
@@ -388,23 +389,33 @@ function renderPhone(): void {
   }
   updatePhoneBadge();
 }
-function openFamilyCall(character: FamilyCheckInCharacter): void {
+function openFamilyCall(character: FamilyCheckInCharacter, mode: 'voice' | 'video' = 'voice'): void {
   const activity = getPersonalActivityEvent('family-call');
   if (!activity) return;
   const flag = character === 'lakshmi' ? 'personal-call-lakshmi' : 'personal-call-nandini';
   const baseChoice = activity.choices.find(choice => choice.flag === flag);
   if (!baseChoice) return;
-  const latest = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => message.character === character).at(-1);
+  const checkIns = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => message.character === character);
+  const latest = checkIns.at(-1);
+  const invitation = getVideoCallInvitation(checkIns, character);
+  if (mode === 'video' && !invitation) {
+    toast('There is no current video-call invitation from this contact.');
+    return;
+  }
+  const selected = mode === 'video' ? invitation : latest;
   const isAmma = character === 'lakshmi';
+  const contactName = isAmma ? 'Amma' : 'Akka';
   const event: PersonalActivityEvent = {
     ...activity,
-    title: isAmma ? 'A call with Amma' : 'A call with Akka',
-    text: isAmma
-      ? 'You call Amma. She answers after the second ring, and the familiar rhythm settles in almost immediately. She has been going about her day, but she makes time to hear your voice. ' + (latest?.prompt ?? 'She asks how you are settling in.')
-      : 'You call Nandini. She answers with a half-finished thought, then laughs and starts again. There is no formal reason for the call; you are both simply making room for each other in the day. ' + (latest?.prompt ?? 'She asks what you have been doing.')
-    ,
-    choices: latest
-      ? latest.replies.map(reply => ({ label: reply.label, response: reply.response, flag }))
+    title: mode === 'video' ? 'A video call with ' + contactName : 'A call with ' + contactName,
+    completeFlag: mode === 'video' ? 'personal-video-call-' + character : undefined,
+    text: mode === 'video'
+      ? 'You start a video call with ' + contactName + '. ' + (selected?.prompt ?? 'You make time to catch up.')
+      : isAmma
+        ? 'You call Amma. She answers after the second ring, and the familiar rhythm settles in almost immediately. She has been going about her day, but she makes time to hear your voice. ' + (latest?.prompt ?? 'She asks how you are settling in.')
+        : 'You call Nandini. She answers with a half-finished thought, then laughs and starts again. There is no formal reason for the call; you are both simply making room for each other in the day. ' + (latest?.prompt ?? 'She asks what you have been doing.'),
+    choices: selected
+      ? selected.replies.map(reply => ({ label: reply.label, response: reply.response, flag }))
       : [baseChoice]
   };
   openPersonalActivity(event);
@@ -962,12 +973,22 @@ function renderPhoneCalls(): void {
     const name = document.createElement('strong');
     name.textContent = contact.name;
     const detail = document.createElement('span');
-    detail.textContent = contact.called ? 'A call has been recorded in this save.' : contact.role + ' · No calls recorded yet.';
+    detail.textContent = contact.called ? 'A voice call has been recorded in this save.' : contact.role + ' · No calls recorded yet.';
+    const actions = document.createElement('div');
+    actions.className = 'phone-call-actions';
     const call = document.createElement('button');
     call.type = 'button';
-    call.textContent = contact.called ? 'CALL AGAIN' : 'CALL';
-    call.addEventListener('click', () => openFamilyCall(contact.id));
-    card.append(name, detail, call);
+    call.textContent = contact.called ? 'VOICE CALL AGAIN' : 'VOICE CALL';
+    call.addEventListener('click', () => openFamilyCall(contact.id, 'voice'));
+    const videoInvitation = getVideoCallInvitation(getFamilyCheckIns(getObjectiveDayIndex()), contact.id);
+    const video = document.createElement('button');
+    video.type = 'button';
+    video.textContent = state.flags.includes('personal-video-call-' + contact.id) ? 'VIDEO CALL AGAIN' : 'VIDEO CALL';
+    video.disabled = !videoInvitation;
+    video.title = videoInvitation ? 'A recent family check-in invited a video call.' : 'Available when the latest family check-in invites a video call.';
+    video.addEventListener('click', () => openFamilyCall(contact.id, 'video'));
+    actions.append(call, video);
+    card.append(name, detail, actions);
     container.append(card);
   }
   const note = document.createElement('p');

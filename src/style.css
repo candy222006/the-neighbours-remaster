@@ -1028,3 +1028,8 @@
 
 /* Phone calling: a compact family call log that reuses authored call scenes. */
 .phone-calls-content{display:grid;gap:12px}.phone-section-heading{margin:0;color:#d8b58d;font-size:10px;letter-spacing:.16em}.phone-call-contact{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:7px 14px}.phone-call-contact strong{grid-column:1}.phone-call-contact span{grid-column:1;color:#aeb7aa;font-size:11px}.phone-call-contact button{grid-column:2;grid-row:1 / span 2;min-width:94px;border:1px solid #cda77d;padding:9px 12px;color:#f2dfc6;background:#ddbe9714;font-size:9px;font-weight:700;letter-spacing:.1em}.phone-call-contact button:hover{background:#ddbe972b}.phone-call-contact button:focus-visible{outline:2px solid #e9c99b;outline-offset:3px}@media(max-width:600px){.phone-call-contact{gap:6px 9px}.phone-call-contact button{min-width:82px;padding:8px;font-size:8px}}
+
+.phone-call-actions{grid-column:2;grid-row:1 / span 2;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
+.phone-call-contact .phone-call-actions button{min-width:94px}
+.phone-call-contact .phone-call-actions button:disabled{opacity:.38;cursor:not-allowed;border-color:#ffffff30;color:#aab0a5;background:#ffffff06}
+@media(max-width:600px){.phone-call-actions{grid-column:1 / -1;grid-row:auto;justify-content:flex-start}.phone-call-contact .phone-call-actions button{min-width:0;flex:1}}
