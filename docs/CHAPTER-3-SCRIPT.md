@@ -982,7 +982,7 @@ The client-room thread reaches a clear outcome without claiming the room will ne
 
 ## C3-18 — The proof is not the photograph
 
-**Window:** Week Four, Friday evening, after C3-14 and before C3-15.  
+**Window:** Week Four, Wednesday evening, after C3-14 and before C3-15.  
 **Location:** Meera's home.  
 **Cast:** Meera; Candy.  
 **Thread:** Publication proofing, authorship and the difference between keeping an image and publishing it. This is a main-story scene; it does not require Candy to have attended the optional market outing or Devika's wording conversation.
