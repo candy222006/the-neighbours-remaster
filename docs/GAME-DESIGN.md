@@ -135,7 +135,7 @@ The campaign has a broad ensemble, but individual story arcs do not all carry eq
 
 ## Choice cadence and conversational flow — 28 December 2026
 
-The game uses a **small number of consequential dialogue choices per chapter**, not a menu in every conversation. Aim for roughly **2–4 major choice moments per chapter**; a fifth is justified only when it changes a genuinely separate outcome. This is a pacing guide, not a quota to fill.
+The game uses a **small number of consequential dialogue choices per chapter**, not a menu in every conversation. Aim for roughly **2–4 major choice moments in a standard chapter**. A longer, multi-week chapter may need **5–7** when those choices belong to distinct central arcs; do not add choices merely to meet a number. This is a pacing guide, not a quota to fill.
 
 - Ordinary conversations flow as authored dialogue. Candy may listen, react briefly, observe, or let a pause stand without being asked to choose a line.
 - Keep a player prompt when Candy's response meaningfully expresses a boundary, commitment, preference or stance that changes a later scene, memory, relationship dimension or concrete outcome.
