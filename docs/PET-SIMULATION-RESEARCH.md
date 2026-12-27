@@ -392,3 +392,20 @@ The following current repository sources informed this proposal:
 ---
 
 **Recommendation:** approve one pet identity and home before any implementation. Build a deterministic, stateless ambient slice first. Let the animal feel present because it has a believable routine—not because the game constantly asks the player to feed, pet or manage it.
+
+
+---
+
+## 17. Feature-owner decision — grandparents' dog and cat (27 December 2026)
+
+Candy delegated the first pet choices and confirmed that the paternal grandparents' home should have **both a dog and a cat**. The following authored canon and implementation boundary supersede the earlier open questions in Sections 4, 11 and the original recommendation above:
+
+- The household dog is **Bhoora**, an adult male Indian indie dog: sandy-brown coat, pale chest, darker muzzle and one softly folded ear. He is affectionate, steady and quietly alert; he is especially fond of Ajja and often stays near Ajji while she tends the veranda.
+- The household cat is **Malli**, an adult female Indian domestic short-haired cat: charcoal tabby coat, pale chin, white socks and amber eyes. She is independent, observant and quietly curious; she likes sunny ledges and keeps Ajji in sight without following her constantly.
+- Both belong to the existing grandparents' household. Their detailed canon is recorded in `docs/PET-CANON.md` and linked from `docs/CHARACTER-BIBLE.md`.
+- The first runtime slice uses authored four-period room routines in the existing grandparents' home: Bhoora keeps Ajja company in the morning, rests on the veranda in the afternoon, stays near Ajji's plant-watering in the evening and sleeps on his mat at night. Malli watches breakfast from the kitchen window, rests in a living-room sun patch, inspects the veranda plants and claims the living-room armchair at night.
+- Candy can select a visible pet marker and make a brief optional interaction: greet or gently scratch Bhoora; offer a hand or sit quietly near Malli. These responses are observational and do not advance time or change player/NPC relationships, story flags, economy, inventory, journal or save state.
+- Pet presence is a pure deterministic result of day, period and room. There is no continuous simulation, need meter, care chore, punishment for absence, pet-to-pet relationship system or background processing.
+- No pet illustrations were supplied or approved. The initial UI uses accessible name/activity markers over the existing room presentation; do not generate or fabricate replacement pet artwork.
+
+Runtime implementation is on `world/grandparents-pets-v1`, pending PR review and exact-head CI. The first slice includes the pet registry, deterministic resolver, room-scene integration, optional responses and automated tests. No manual playthrough or device test is claimed.

@@ -190,3 +190,8 @@ This is an explicit canon correction and takes precedence over any wording that 
 - The existing five-stage Lakshmi and Nandini arcs across Weeks Two–Six remain intact. They are deeper, optional developments layered on top of daily contact, not the beginning of contact. Missing an arc call must not make ordinary family messages disappear.
 - Preserve the existing Friday individual calls and Sunday group video call in Chapter One. The daily phone conversations complement those authored scenes rather than replacing them.
 - Raghav and Arjun remain supporting family characters, with their existing story appearances and no equivalent five-stage arcs unless separately approved.
+
+
+## Grandparents' household pets
+
+Srinivasa and Saraswathi Rao's home has two resident pets: **Bhoora**, a calm, affectionate Indian indie dog, and **Malli**, an independent, observant domestic short-haired cat. Their appearances, household ties, daily routines and interaction boundaries are recorded in [PET-CANON.md](PET-CANON.md). They are household residents, not chores or progression gates.

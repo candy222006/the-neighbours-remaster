@@ -34,6 +34,8 @@ import { townLocations } from './world/places';
 import { canEnterNeighbourRoom, getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
 import { HOME_ROOMS, getHomeRoom } from './world/home-rooms';
+import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
+import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
 import { PHARMACY_PRODUCTS } from './world/pharmacy';
@@ -137,7 +139,7 @@ app.innerHTML = `
     <div class="character" id="character" hidden><div class="portrait-placeholder"><img id="character-portrait" alt="" hidden><span id="portrait-initial">S</span><div class="portrait-motion" aria-hidden="true"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span><span class="portrait-mouth"></span></div></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span><button id="start-free-roam" type="button">CONTINUE INTO DAILY LIFE →</button></div></div></div>
     <section class="daily-life-screen" id="daily-life-screen" hidden aria-label="Daily life in the neighbourhood"><div class="daily-life-shell"><header class="daily-life-header"><div><span class="map-eyebrow">THE NEIGHBOURHOOD · DAILY LIFE</span><h2 id="daily-date">WEEK 2 · MONDAY</h2><p id="daily-time">MORNING</p></div><div class="daily-clock-track" id="daily-clock-track"><span class="is-current">MORNING</span><span>AFTERNOON</span><span>EVENING</span><span>NIGHT</span></div></header><div class="daily-weather-card" id="daily-weather-card"><span id="daily-weather-icon">🌦️</span><div><strong id="daily-weather-label">LOCAL WEATHER</strong><small id="daily-weather-detail"></small></div></div><section class="daily-festival-banner" id="daily-festival-banner" hidden><div><span class="map-eyebrow">HAPPENING TODAY</span><strong id="daily-festival-title"></strong><p id="daily-festival-description"></p></div><button id="daily-festival-action" type="button">GO TO EVENT</button></section><div class="daily-life-grid"><section class="daily-places-panel"><span class="map-eyebrow">PLACES</span><div id="daily-places" class="daily-place-list"></div></section><section class="daily-current-panel"><div id="daily-current-place" class="daily-current-place"></div><div class="daily-section-heading"><span class="map-eyebrow">WHAT TO DO</span><small>Activities take time</small></div><div id="daily-activities" class="daily-activity-list"></div><div class="daily-section-heading daily-people-heading"><span class="map-eyebrow">AT THIS PLACE</span><small>People have their own plans</small></div><div id="daily-people" class="daily-people-list"></div></section><aside class="daily-schedule-panel"><span class="map-eyebrow">AROUND TOWN RIGHT NOW</span><div id="daily-schedule" class="daily-schedule-list"></div></aside></div><footer class="daily-life-footer"><span>TIME MOVES WHEN YOU SPEND IT · THE TOWN DOESN’T WAIT</span><div><button id="daily-wait-button" type="button">WAIT FOR NEXT PERIOD</button><button id="daily-return-story" type="button">BACK TO CHAPTER ONE ENDING</button></div></footer></div></section>
-    <div class="modal home-exploration-modal" id="home-exploration-modal" hidden><section class="home-exploration-card" role="dialog" aria-modal="true" aria-labelledby="home-room-title"><header><div><span class="map-eyebrow" id="home-house-label">GRANDPARENTS’ HOME · ROOM EXPLORATION</span><h2 id="home-room-title">The living room</h2><p id="home-room-subtitle">THE HEART OF THE HOUSE</p></div><button type="button" data-close="home-exploration-modal" aria-label="Leave the house exploration">×</button></header><nav class="home-room-nav" id="home-room-nav" aria-label="Rooms in the house"></nav><div class="home-room-layout" id="home-room-layout"><div class="home-room-art room-living-room" id="home-room-art" role="group" aria-label="Interactive room illustration"><div class="home-room-hotspots" id="home-room-hotspots"></div></div><aside class="home-room-info"><span class="map-eyebrow">THIS ROOM</span><p id="home-room-description"></p><div id="neighbour-home-hotspots" class="neighbour-home-hotspot-list" hidden></div><div id="neighbour-home-story" class="neighbour-home-story" hidden></div><div class="home-object-detail"><span class="map-eyebrow">OBJECT / AREA</span><h3 id="home-hotspot-name">Choose something to look at</h3><p id="home-hotspot-detail" aria-live="polite">Select an object in the room to see what catches your attention.</p><div id="home-hotspot-actions" class="home-hotspot-actions"></div></div></aside></div><footer><span>TAKE YOUR TIME · THE HOUSE REMEMBERS</span><button type="button" data-close="home-exploration-modal">BACK TO THE DAY</button></footer></section></div>
+    <div class="modal home-exploration-modal" id="home-exploration-modal" hidden><section class="home-exploration-card" role="dialog" aria-modal="true" aria-labelledby="home-room-title"><header><div><span class="map-eyebrow" id="home-house-label">GRANDPARENTS’ HOME · ROOM EXPLORATION</span><h2 id="home-room-title">The living room</h2><p id="home-room-subtitle">THE HEART OF THE HOUSE</p></div><button type="button" data-close="home-exploration-modal" aria-label="Leave the house exploration">×</button></header><nav class="home-room-nav" id="home-room-nav" aria-label="Rooms in the house"></nav><div class="home-room-layout" id="home-room-layout"><div class="home-room-art room-living-room" id="home-room-art" role="group" aria-label="Interactive room illustration"><div class="home-room-hotspots" id="home-room-hotspots"></div><div class="home-room-pets" id="home-room-pets" aria-label="Household pets in this room"></div></div><aside class="home-room-info"><span class="map-eyebrow">THIS ROOM</span><p id="home-room-description"></p><div id="neighbour-home-hotspots" class="neighbour-home-hotspot-list" hidden></div><div id="neighbour-home-story" class="neighbour-home-story" hidden></div><div class="home-object-detail"><span class="map-eyebrow">OBJECT / AREA</span><h3 id="home-hotspot-name">Choose something to look at</h3><p id="home-hotspot-detail" aria-live="polite">Select an object in the room to see what catches your attention.</p><div id="home-hotspot-actions" class="home-hotspot-actions"></div></div></aside></div><footer><span>TAKE YOUR TIME · THE HOUSE REMEMBERS</span><button type="button" data-close="home-exploration-modal">BACK TO THE DAY</button></footer></section></div>
     <div class="modal computer-modal" id="computer-modal" hidden><section class="computer-shell" role="dialog" aria-modal="true" aria-labelledby="computer-title"><header><div><span class="map-eyebrow">CANDY’S DESKTOP · OFFLINE WORKSPACE</span><h2 id="computer-title">Personal computer</h2></div><button type="button" data-close="computer-modal" aria-label="Close computer">×</button></header><div class="computer-toolbar"><span id="computer-status">DESKTOP · READY</span><button type="button" id="computer-back-button" hidden>← DESKTOP</button></div><div class="computer-desktop" id="computer-desktop"></div><section class="computer-app-view" id="computer-app-view" hidden><div id="computer-app-content"></div></section><footer><span>LOCAL FILES · NO INTERNET CONNECTION REQUIRED</span><button type="button" data-close="computer-modal">CLOSE COMPUTER</button></footer></section></div>
     <div class="modal personal-activity-modal" id="personal-activity-modal" hidden><section class="modal-card personal-activity-card" role="dialog" aria-modal="true" aria-labelledby="personal-activity-title"><header><div><span class="map-eyebrow">CANDY · PERSONAL TIME</span><h2 id="personal-activity-title"></h2></div><button type="button" data-close="personal-activity-modal" aria-label="Close personal activity">×</button></header><p id="personal-activity-text"></p><div id="personal-activity-choices" class="personal-activity-choices"></div><footer>YOUR TIME · YOUR CHOICE</footer></section></div>
     <div class="modal character-arc-modal" id="character-arc-modal" hidden><section class="modal-card character-arc-card" role="dialog" aria-modal="true" aria-labelledby="character-arc-title"><header><div><span class="map-eyebrow" id="character-arc-speaker">A NEIGHBOURHOOD STORY</span><h2 id="character-arc-title"></h2></div><button type="button" data-close="character-arc-modal" aria-label="Close story moment">×</button></header><p id="character-arc-text"></p><div id="character-arc-choices" class="character-arc-choices"></div><footer>YOUR CHOICE WILL BE REMEMBERED</footer></section></div>
@@ -187,6 +189,8 @@ let selectedMapLocation = 'home';
 let selectedStoreItem: string | null = null;
 let selectedHomeRoom: HomeRoom['id'] = 'living-room';
 let selectedHomeHotspot: string | null = null;
+let selectedPetId: PetId | null = null;
+let selectedPetFeedback: string | null = null;
 let activeNeighbourVisit: NeighbourHomeVisit | null = null;
 let neighbourHomeActionFeedback: { homeId: string; roomId: string; hotspotId: string; text: string } | null = null;
 const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldState['locationId']; residentIds: string[]; requiresFlag?: string }[] = [
@@ -2687,6 +2691,8 @@ function openHomeExploration(roomId: HomeRoom['id'] = 'living-room'): void {
   $('#home-room-layout').classList.remove('is-neighbour-home');
   selectedHomeRoom = roomId;
   selectedHomeHotspot = getHomeRoom(roomId).hotspots[0]?.id ?? null;
+  selectedPetId = null;
+  selectedPetFeedback = null;
   renderHomeExploration();
   $('#home-exploration-modal').hidden = false;
 }
@@ -2731,6 +2737,30 @@ function renderHomeExploration(): void {
   art.setAttribute('aria-label', room.title + ' — select an object or area');
   const layer = $('#home-room-hotspots');
   layer.innerHTML = '';
+  const petLayer = $('#home-room-pets');
+  petLayer.innerHTML = '';
+  const petsHere = resolvePetsInRoom(day, period, room.id);
+  for (const presence of petsHere) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'home-room-pet' + (selectedPetId === presence.pet.id ? ' is-selected' : '');
+    button.style.left = presence.routine.x + '%';
+    button.style.top = presence.routine.y + '%';
+    button.textContent = (presence.pet.species === 'dog' ? '🐕 ' : '🐈 ') + presence.pet.name;
+    button.title = presence.routine.activityLabel;
+    button.setAttribute('aria-label', presence.pet.name + ', ' + presence.routine.activityLabel);
+    button.setAttribute('aria-pressed', String(selectedPetId === presence.pet.id));
+    button.addEventListener('click', () => {
+      selectedPetId = presence.pet.id;
+      selectedPetFeedback = null;
+      renderHomeExploration();
+    });
+    petLayer.append(button);
+  }
+  if (selectedPetId && !petsHere.some(presence => presence.pet.id === selectedPetId)) {
+    selectedPetId = null;
+    selectedPetFeedback = null;
+  }
   for (const hotspot of room.hotspots) {
     const button = document.createElement('button');
     button.type = 'button';
@@ -2741,17 +2771,36 @@ function renderHomeExploration(): void {
     button.setAttribute('aria-pressed', String(hotspot.id === selectedHomeHotspot));
     button.addEventListener('click', () => {
       selectedHomeHotspot = hotspot.id;
+      selectedPetId = null;
+      selectedPetFeedback = null;
       renderHomeExploration();
     });
     layer.append(button);
   }
 
+  const actions = $('#home-hotspot-actions');
+  actions.innerHTML = '';
+  const selectedPet = petsHere.find(presence => presence.pet.id === selectedPetId);
+  if (selectedPet) {
+    $('#home-hotspot-name').textContent = selectedPet.pet.name + ' · ' + selectedPet.routine.activityLabel;
+    $('#home-hotspot-detail').textContent = selectedPetFeedback ?? (selectedPet.pet.appearance + ' ' + selectedPet.routine.description);
+    for (const interaction of selectedPet.pet.interactions) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = interaction.label;
+      button.addEventListener('click', () => {
+        const response = resolvePetInteraction(selectedPet.pet.id, interaction.id);
+        selectedPetFeedback = response?.response ?? null;
+        renderHomeExploration();
+      });
+      actions.append(button);
+    }
+    return;
+  }
   const selected = room.hotspots.find(hotspot => hotspot.id === selectedHomeHotspot) ?? room.hotspots[0];
   if (!selected) return;
   $('#home-hotspot-name').textContent = selected.name;
   $('#home-hotspot-detail').textContent = selected.detail;
-  const actions = $('#home-hotspot-actions');
-  actions.innerHTML = '';
   for (const action of selected.actions) {
     const button = document.createElement('button');
     button.type = 'button';
