@@ -66,3 +66,21 @@ test('new household spaces offer distinct, non-story interactions', () => {
   assert.ok(garden.hotspots.some(hotspot => hotspot.id === 'tulsi-plant'));
   assert.ok([entrance, dining, garden].every(room => room.hotspots.every(hotspot => hotspot.actions.every(action => action.id !== 'computer' && action.id !== 'phone'))));
 });
+
+test('sitting feedback names the selected grandparents-home seat or area', () => {
+  const cases = [
+    ['dining-table', 'The dining table', 'You settle in at the dining table for a few minutes and let the day move at its own pace.'],
+    ['garden-bench', 'The garden bench', 'You settle in at the garden bench for a few minutes and let the day move at its own pace.'],
+    ['veranda-chair', 'The wooden chair', 'You settle in at the wooden chair for a few minutes and let the day move at its own pace.']
+  ];
+  for (const [hotspotId, name, expected] of cases) {
+    const hotspot = rooms.HOME_ROOMS.flatMap(room => room.hotspots).find(item => item.id === hotspotId);
+    assert.ok(hotspot, hotspotId + ' must exist');
+    assert.equal(rooms.describeHomeActionOutcome('sit', hotspot), expected);
+  }
+});
+
+test('rest and radio actions retain their distinct contextual outcomes', () => {
+  assert.match(rooms.describeHomeActionOutcome('rest', { name: 'The bed' }), /lie down/);
+  assert.match(rooms.describeHomeActionOutcome('listen', { name: 'The old radio' }), /familiar station/);
+});
