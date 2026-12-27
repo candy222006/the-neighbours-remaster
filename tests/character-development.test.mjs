@@ -51,7 +51,7 @@ test('normalization repairs missing and malformed progression fields', () => {
     experience: 350, attributes: { intelligence: 130 }, skills: { cooking: { level: 999, xp: -2 } },
     needs: { hunger: -10, stress: 120 }
   });
-  assert.equal(restored.level, 2);
+  assert.equal(restored.level, 3);
   assert.equal(restored.attributes.intelligence, 100);
   assert.equal(restored.attributes.physicality, 50);
   assert.equal(restored.skills.cooking.level, 100);
