@@ -106,7 +106,7 @@ The date/location anchors in Section 2 were checked against the master screenpla
 
 ## 5. Route-length boundary
 
-The current screenplay inventory contains 36 designated main-story units and approximately 46,241 scene-body words. This includes mutually exclusive choice branches and stage directions. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
+The current screenplay inventory contains 36 designated main-story units and approximately 46,299 scene-body words. This includes mutually exclusive choice branches and stage directions. C2-04, C2-13, C2-41 and the C2-28 morning segment are optional or alternate, and the short C2-02/C2-03/C2-05–C2-11 runtime encounters remain optional. This count is not the shortest coherent player-facing route.
 
 The approved Chapter Two target is 72,000–86,400 player-facing words on a normal route at the agreed 240-words-per-minute calculation. The current inventory does not meet that target. Do not claim the 5–6-hour target until a route-level dialogue count and timed story-only playthrough verify it.
 
@@ -173,9 +173,9 @@ A mechanical pass selected one branch per explicit player-choice block across th
 
 | Route selection | Approx. words | At 240 words/min |
 |---|---:|---:|
-| Shortest explicit-choice branch | 21,776 | 1 h 31 min |
-| Average explicit-choice branch | 26,106 | 1 h 49 min |
-| Longest explicit-choice branch | 38,233 | 2 h 39 min |
+| Shortest explicit-choice branch | 21,802 | 1 h 31 min |
+| Average explicit-choice branch | 26,135 | 1 h 49 min |
+| Longest explicit-choice branch | 38,273 | 2 h 39 min |
 
 These are **not verified route counts or playtest times**. The mechanical pass counts scene directions and some conditional recovery text; it does not yet resolve every first-meeting variant, every conditional paragraph or runtime resolver collision. Because some mutually exclusive conditional text remains in the common count, the estimate may overstate what one player actually reads. It is useful as a warning, not as a final duration claim.
 
@@ -189,4 +189,4 @@ C2-57 is a one-time mainline call with Lakshmi and Nandini on Sunday 21 June eve
 
 ## 12. Rohan's two-step friendship progression
 
-C2-58 (Saturday 20 June evening) introduces Rohan's choice about whether and how to send a future group-game invitation. C2-26 (Thursday 25 June evening) follows with a smaller, unhosted game between Rohan and Candy. If C2-58 was seen, C2-26 may acknowledge the invitation approach; if missed, C2-26 stands alone. Neither scene creates a fixed weekly event, attendance obligation or permanent hosting role.
+C2-58 (Saturday 20 June evening) introduces Rohan's choice about whether and how to send a future group-game invitation. It records one mutually exclusive narrative memory: `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time` or `r2-invite-unsent`. C2-26 (Thursday 25 June evening) follows with a smaller, unhosted game between Rohan and Candy and uses only the matching callback if C2-58 was seen; if missed, C2-26 stands alone. Neither scene creates a fixed weekly event, attendance obligation or permanent hosting role.
