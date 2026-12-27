@@ -751,3 +751,8 @@ Reviewed C2-N01 through C2-N05 in the ninth-pass source. C2-N01 duplicates the e
 ## Chapter One prologue first-draft — 28 December 2026
 
 P01–P03 are now drafted in docs/CHAPTER-1-SCRIPT.md, with P04 transitioning into M01. The agreed extended stay is established as a voluntary invitation from Ajja/Ajji; Candy's motivation choice is now central choice #1 of Chapter One's four-choice target. P02/P03 add no extra menus. M02 and U04 carry motivation callbacks. The executable runtime still begins at arrival; no runtime implementation or tests changed. Dialogue polish and final Kannada proofreading remain deferred until the campaign is stitched.
+
+
+## Kiran professional-boundary scene refinement — 28 December 2026
+
+C2-44 now demonstrates Kiran applying his own professional standard in a concrete moment: a client asks for a remote assurance based on a photograph, Kiran catches and deletes his own speculative wording, then sends a bounded reply distinguishing visible evidence from an inspection. This gives the scene an action and a small internal correction rather than relying only on explanation. It preserves the later C2-21 application to the reported paving concern. Removed a duplicated sentence about the first useful question. No new choice, character, client identity, appointment, repair, promise, flag or runtime behavior was introduced. This is screenplay-only; selected-route parser not rerun.
