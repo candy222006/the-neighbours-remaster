@@ -228,7 +228,7 @@ export function getComputerWebPage(pageId: string): ComputerWebPage | undefined 
 export function searchComputerWeb(query: string): ComputerWebPage[] {
   const normalized = query.trim().toLocaleLowerCase();
   if (!normalized) return [];
-  const terms = normalized.split(/\\s+/).filter(Boolean);
+  const terms = normalized.split(/\s+/).filter(Boolean);
   return COMPUTER_WEB_PAGES.map(page => {
     const site = getComputerWebsite(page.siteId);
     const searchable = [page.title, page.category, page.teaser, page.body, ...page.keywords, site?.name ?? ''].join(' ').toLocaleLowerCase();
