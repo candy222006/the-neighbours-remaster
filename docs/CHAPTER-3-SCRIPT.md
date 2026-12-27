@@ -346,10 +346,12 @@ She suggests that Meera state the intended use, where the image may appear, whet
 Devika returns to her own work. Her help is bounded and voluntary.
 
 ## C3-11 — Two layouts, one room
-**Window:** Week Three, optional.  
+**Window:** Week Three, main story anchor.  
 **Location:** Ananya's home.  
 **Cast:** Ananya; Candy.  
-**Thread:** Ananya's client decision.
+**Thread:** Ananya's client decision. This scene includes a concise recap if Candy missed C3-03; it must not assume that optional conversation happened.
+
+If Candy missed the earlier conversation, Ananya gives him the context without pretending they have already discussed it. A client asked her to design one room that could serve as a study, occasional guest room and quiet space. The first drawing looked elegant, but the measurements exposed a problem with the cupboard door and the room's different uses. If Candy saw the earlier plan, she simply says the client has now answered the questions she was waiting on.
 
 Ananya has revised the room plan. The new version is less visually striking but allows the room to change purpose without moving half the furniture.
 
@@ -387,6 +389,32 @@ She marks a new position and checks the measurements. The revision is smaller th
 **ANANYA:** I don't want the final drawing to look clever. I want the room to stop asking people to work around it.
 
 The project has moved from a convincing drawing to a room that works in ordinary use.
+
+The client replies later that day. They like the clearer route through the room, but ask whether the fold-away work surface can remain in the plan. Ananya checks the dimensions again. It can, provided the storage position is changed and the chair is not expected to live in the doorway.
+
+She shows Candy the two versions side by side. One is visually cleaner when the room is empty. The other leaves more space for the room to be used badly, quickly or by someone who has not memorised the drawing.
+
+**ANANYA:** A room doesn't get to ask everyone to learn its rules before they can use it.
+
+**CANDY:** Is that what you were missing at first?
+
+**ANANYA:** Partly. I was designing for the version of the room I could control. Empty floor, furniture exactly where I put it, nobody arriving with a bag or changing their mind halfway through the day.
+
+She points to the door swing. It is still there, unchanged. The difference is that the new plan does not ask the person using the room to work around it.
+
+**CHOICE**
+- Ask whether she is comfortable recommending the less striking layout.  
+  **ANANYA:** I am. The presentation is not the room. I can make the drawing attractive without making the design precious.
+- Ask whether she will explain both versions to the client.  
+  **ANANYA:** Yes, but I will be clear about which one I recommend and why. Giving someone options doesn't mean pretending they are equally practical.
+- Tell her the client should decide because it is their room.  
+  **ANANYA:** They should decide. My responsibility is to make sure they understand what each choice asks of them.
+
+Ananya writes a short comparison beside the revised drawing. She does not add a long defence of her work. The note names the practical difference, the trade-off and the one question she still needs the client to answer. She sends it, then closes the file rather than checking for a reply every few minutes.
+
+**ANANYA:** There. Now they can disagree with the actual recommendation instead of guessing what I meant.
+
+The scene leaves the client with the decision. Ananya's work has become more useful, but the project is not declared complete until the handoff in C3-17.
 
 ## C3-12 — The picture that cannot be used
 **Window:** Week Three, main story anchor.  
@@ -495,6 +523,107 @@ She has decided to offer the second sequence, with a short introduction that mak
 
 Meera sends the selection. The result is not shown immediately.
 
+## C3-17 — The plan leaves the table
+**Window:** Week Four, before the final weekend.  
+**Location:** Ananya's home.  
+**Cast:** Ananya; Candy.  
+**Thread:** The client-room project reaches a practical handoff. This scene is main story and does not require Candy to have attended C3-03 or any optional Ananya conversation.
+
+Ananya has the revised plan open beside the first version. The client has replied to the comparison. They want the flexible layout, with one adjustment to the storage position. They have also asked whether the room can be rearranged later without needing another full redesign.
+
+Ananya has answered that it can, within the limits of the measurements. She has not promised that every future use will fit. She has written down what the plan supports and what would require a new decision.
+
+**ANANYA:** I used to think a handoff meant the other person had finally stopped asking questions.
+
+**CANDY:** And now?
+
+**ANANYA:** Now I think it means they have enough information to ask better ones.
+
+She explains the final version without turning Candy into a client representative. The fold-away surface stays. The chair has a reachable place that does not block the doorway. The cupboard can open without moving the desk. The room can still be used as a guest space, but the client must decide what they want to store there between visits.
+
+**CHOICE**
+- Ask whether the client accepted the recommendation.  
+  **ANANYA:** They accepted the layout with the storage adjustment. They haven't promised never to change it. That's fine. A design is not a prediction that people will stay the same.
+- Ask what she learned from the first version.  
+  **ANANYA:** That a drawing can be internally consistent and still misunderstand the people who will use it. I need to ask what happens on an ordinary Tuesday, not only what the room should look like in a photograph.
+- Ask whether she feels relieved to finish.  
+  **ANANYA:** A little. Mostly I'm glad I didn't keep defending the first idea just because I had spent time on it.
+
+Ananya opens the final note and reads the last paragraph aloud. It is brief. It explains the change, identifies the remaining choice and gives the client the information needed to decide what happens next. She does not include a line congratulating herself for solving the room.
+
+**CANDY:** You sound less excited than I expected.
+
+**ANANYA:** I am pleased. I just don't think every finished piece of work needs a speech. The client has a room to live in. I have another brief to look at. That's a good result.
+
+She saves the final plan and moves the first drawing into an archive folder rather than deleting it. She wants to remember what the original idea missed. The old version is not a failure; it is evidence of what changed after somebody described how they actually lived.
+
+A message arrives from the client thanking her for explaining the trade-offs. They may come back with a small question after the room has been used for a while. Ananya says that is reasonable, but she will not keep the project permanently open. If a new need appears, it can become a new piece of work.
+
+**ANANYA:** I can care about whether it works without carrying it around in my head every evening.
+
+Candy can congratulate her, ask whether she is ready for the next brief, or let her put the drawings away.
+
+- Congratulate her.  
+  **ANANYA:** Thank you. I'll accept that one without arguing.
+- Ask whether she is ready for the next brief.  
+  **ANANYA:** After lunch. I have learned not to start a new room while I'm still mentally moving the furniture in the last one.
+- Let her put the drawings away.  
+  She closes the folder and asks whether Candy wants tea. The work is finished for today.
+
+The client-room thread reaches a clear outcome without claiming the room will never need adjustment. Ananya has completed the agreed work, the client understands the limits, and neither person has been made responsible for predicting every future use.
+
+---
+
+## C3-18 — The proof is not the photograph
+**Window:** Week Four, after C3-14 and before C3-15.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.  
+**Thread:** Publication proofing and authorship. This is a main-story scene; it does not require Candy to have attended the optional market outing or Devika's wording conversation.
+
+A proof of the seasonal feature has arrived. Meera has printed the pages and placed them beside her own sequence. The photographs are the ones she submitted. The layout is clean, but the captions have been shortened to fit the available space.
+
+Meera is not angry. She is reading carefully.
+
+**MEERA:** The pictures are mine. The page is theirs. Somewhere between those two things, a sentence has lost its meaning.
+
+She points to a caption that describes a market photograph as if it were taken during the busiest hour. It was not. The market was quieter when she made the image, and the distinction matters to the sequence. Another caption calls the reflection image an empty street. Meera says that is not what the photograph shows. It shows a street after people have passed through it.
+
+She has three possible responses: accept the proof as it is, ask for a correction to the captions, or withdraw one image whose context has been flattened. The publication has asked for a quick reply, but not an immediate one.
+
+**CHOICE**
+- Ask her to accept the proof because the photographs remain unchanged.  
+  **MEERA:** I could. But the captions are part of the work. If I let them say something I don't mean, the images will be asked to carry the wrong story.
+- Suggest correcting only the factual details.  
+  **MEERA:** That's the cleanest place to start. I don't need to fight every edit. I need to protect the meaning that would otherwise become inaccurate.
+- Ask whether removing one image would be easier.  
+  **MEERA:** Easier for the page, maybe. I don't want to remove a photograph just because the caption needs another sentence.
+
+She opens the original note she sent with the sequence. It is not a contract or a long defence. It records the order, the intended context and the reason the quieter image belongs near the end. She compares it with the proof and marks two captions for correction.
+
+Meera drafts a reply that is specific and courteous. She asks for the market caption to describe the time of day accurately and for the reflection image not to be labelled as an empty street. She accepts the shortened introduction because it still describes the essay honestly. She does not ask the publication to restore every word she wrote.
+
+**MEERA:** I don't need the page to sound exactly like me. I need it not to say something I didn't photograph.
+
+Candy can ask whether she is worried the publication will reject the changes, tell her the corrections seem reasonable, or ask what she would do if the proof comes back unchanged.
+
+- Ask whether she is worried about rejection.  
+  **MEERA:** A little. But if a factual correction is enough to make the whole thing impossible, then we were not agreeing about the same work.
+- Say the corrections seem reasonable.  
+  **MEERA:** They are small. That's why I want to make them now, while the page is still a proof and not something people have already read.
+- Ask what she will do if the proof comes back unchanged.  
+  **MEERA:** I'll decide then. I won't threaten to withdraw it just to sound firm. But I won't pretend a wrong caption becomes right because it is already printed.
+
+She sends the reply and places the proof beside the contact sheet. For a moment she looks at the photograph she chose not to use. It remains private. The publication does not get it; the reader does not get it; Meera still has it.
+
+**MEERA:** I think that's the part I like about keeping the contact sheets. The work can have a public version without every photograph becoming public.
+
+The corrected proof arrives later with the two captions fixed. Meera checks the details, confirms the sequence and sends the approval. She does not call it a victory. It is a small professional exchange in which she has kept the work accurate without turning a manageable edit into a fight.
+
+When she puts the pages away, she says she is ready for the coffee gathering. She wants people to see the finished sequence, not the argument over two captions. If Candy missed earlier parts of the essay, she can explain the idea in a few sentences before showing the prints. No one is expected to know the whole process.
+
+The scene closes on the proof being approved and the work moving into the world on terms Meera can stand behind.
+ 
+
 ## C3-15 — The town after the rain
 **Window:** Final weekend, main story close.  
 **Location:** Existing Corner Café or another already-established public place; no new gallery feature required.  
@@ -562,6 +691,14 @@ Ajji asks whether the cutting looks better. Candy can say yes, or admit he canno
 The chapter closes with a quiet sense of expanded familiarity, not a claim that Candy knows the whole town.
 
 ---
+
+## Main-story accessibility additions
+
+- C3-11 is now a main-story anchor. If C3-03 was missed, it opens with a concise recap of the client brief and the original measurement problem. It does not assume Candy attended the optional first discussion.
+- C3-17 completes Ananya's client-room thread through the client's actual choice and a bounded handoff. It does not require C3-03 or any optional Ananya scene.
+- C3-18 adds a distinct publication-proof stage after Meera's sequence decision and before the small sharing in C3-15. It is about factual captions and proof approval, not another image-selection or consent debate.
+- C3-18 does not require the optional market outing or Devika's optional wording conversation. Meera's proof notes and professional judgement carry the context.
+- These additions are screenplay-only. Exact runtime windows, scene keys, presence gates and knowledge flags remain for the later integration pass.
 
 ## Outcome and continuity ledger
 
