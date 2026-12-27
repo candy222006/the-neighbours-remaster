@@ -66,7 +66,7 @@ Kabir's Saturday-evening Shetty-home arc takes priority over the callback. After
 - Do not require all six C2-13 callbacks to complete the chapter.
 
 ## Chapter Three — The town opens out
-
+**Current state:** Twenty master-script scenes. Thirteen are now main-story anchors (C3-01, C3-06, C3-09, C3-11, C3-12, C3-13, C3-14, C3-15, C3-16, C3-17, C3-18, C3-19 and C3-20); seven optional scenes remain. Companion drafts add 57 scenes across eight files. No Chapter Three runtime scene keys, flags, schedules or resolver entries exist.
 **Current state:** Sixteen first-pass screenplay scenes. Companion drafts add 57 scenes across eight files. No Chapter Three runtime scene keys, flags, schedules or resolver entries exist.
 
 ### Mainline spine
@@ -86,7 +86,7 @@ Kabir's Saturday-evening Shetty-home arc takes priority over the callback. After
 Merge the repeated Ananya room revisions into one progression. Merge repeated Kiran drawing corrections and Deepa sentence edits. Preserve distinct stages of Meera's essay; do not schedule multiple scenes that ask the same caption/crop question. Keep the submission outcome in the mainline so the essay does not remain an endless optional project.
 
 ## Chapter Four — What we make room for
-
+**Current state:** Twenty master-script scenes. Thirteen are now main-story anchors, including Lakshmi's walk, Nandini's project, Meera's narrowed paid assignment and Deepa/Kavitha's school-planning progression. Seven optional scenes remain. Companion drafts add 68 scenes across nine files. No runtime implementation exists.
 **Current state:** Eighteen first-pass screenplay scenes. Companion drafts add 68 scenes across nine files. No runtime implementation exists.
 
 ### Mainline spine
@@ -105,7 +105,7 @@ Merge the repeated Ananya room revisions into one progression. Merge repeated Ki
 Merge Nandini's repeated project explanations into one clear progression: work in progress, explanation, useful feedback, self-directed next step. Choose one strong scene for the family visit's flexible schedule and one for its closing. Avoid repeated "quiet afternoon" scenes that deliver the same message.
 
 ## Chapter Five — The work between us
-
+**Current state:** Twenty master-script scenes. Eight main-story anchors now cover the planning, open afternoon, variable attendance, responsibility disagreement and attended/missed aftermath. Twelve optional scenes remain. Companion drafts add 58 scenes across eight files. No runtime implementation exists.
 **Current state:** Twenty first-pass screenplay scenes. Companion drafts add 58 scenes across eight files. No runtime implementation exists.
 
 ### Mainline spine
@@ -125,7 +125,7 @@ Merge Nandini's repeated project explanations into one clear progression: work i
 Reduce repeated "no rota/maintenance is not repair" scenes to one clear explanation and one meaningful application. Consolidate Kabir's model-town thread into build, test, show, feedback and choice. The open afternoon is one event, not a sequence of repeated planning meetings.
 
 ## Chapter Six — A season of returning
-
+**Current state:** Sixteen master-script scenes. Eleven main-story anchors now cover Ananya, Devika, Meera, both grandparents' perspectives, the outing and its aftermath. Five optional scenes remain. Companion drafts add 45 scenes across six files. No runtime implementation exists.
 **Current state:** Sixteen first-pass screenplay scenes. Companion drafts add 45 scenes across six files. No runtime implementation exists.
 
 ### Mainline spine
@@ -144,7 +144,7 @@ Reduce repeated "no rota/maintenance is not repair" scenes to one clear explanat
 Keep one progression from two memories to a shared decision, the outing itself and a short after-reflection. Merge repeated route-choice and "next year can be different" scenes. Retain pet moments only where they add distinct character or atmosphere.
 
 ## Chapter Seven — The lives we continue
-
+**Current state:** Eighteen master-script scenes. Twelve main-story anchors now give the core neighbour ensemble distinct continuations across the chapter's weeks; six optional scenes remain. Companion drafts add 51 scenes across seven files. No runtime implementation exists.
 **Current state:** Eighteen first-pass screenplay scenes. Companion drafts add 51 scenes across seven files. No runtime implementation exists.
 
 ### Mainline spine
@@ -161,17 +161,17 @@ Keep one progression from two memories to a shared decision, the outing itself a
 ### Consolidation and pacing
 Choose a small number of distinct closing scenes. Avoid repeating the same emotional function through several versions of a quiet afternoon, a declined invitation or a conversation that does not need a conclusion. The mainline candidate `C7-M01` can expand C7-18 if useful; it should not create another mandatory finale.
 
-## Current mandatory-route estimate — expanded mainline pass
+## Current mandatory-route estimate — expanded ensemble pass
 
-A stateful scene-body count gives approximately **27,178 words** using Chapter One's shortest declared path, or **34,686 words** using its longest declared path. Chapter Two contributes approximately 1,446 words from C2-01, C2-12 and C2-14; the other character arcs and callbacks remain optional. Chapters Three–Seven currently contribute approximately 20,317 words from their designated main-story scenes:
+A stateful scene-body count gives approximately **32,471 words** using Chapter One's shortest declared path, or **39,979 words** using its longest declared path. Chapter Two contributes approximately 1,446 words from C2-01, C2-12 and C2-14; the other character arcs and callbacks remain optional. Chapters Three–Seven currently contribute approximately 25,610 words from their designated main-story scenes:
 
 - Chapter Three: 6,397 words / 13 main-story anchors.
 - Chapter Four: 5,605 words / 13 main-story anchors.
-- Chapter Five: 2,815 words / 8 main-story anchors.
-- Chapter Six: 3,110 words / 8 main-story anchors.
-- Chapter Seven: 2,390 words / 4 main-story anchors.
+- Chapter Five: 3,710 words / 8 main-story anchors.
+- Chapter Six: 4,403 words / 11 main-story anchors.
+- Chapter Seven: 5,495 words / 12 main-story anchors.
 
-At 240 words per minute, the estimated mainline is approximately **113–145 minutes**. This remains an upper estimate because mandatory scene counts include stage directions and mutually exclusive choice branches. It is not a verified playtime result.
+At 240 words per minute, the estimated mainline is approximately **135–167 minutes**. This remains an upper estimate because mandatory scene counts include stage directions and mutually exclusive choice branches. It is not a verified playtime result.
 
 The eight-hour normal-route target remains unmet. The next pass must add substantial, distinct mainline progression rather than simply relabel optional scenes or use filler. The route needs a stronger authored middle and more developed character arcs, while optional discoveries remain optional.
 
