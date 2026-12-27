@@ -1303,7 +1303,7 @@ The scene ends without a group declaration of friendship. People return to their
 
 ## C3-16 — A place beyond the lane
 
-**Window:** Sunday evening, 26 July 2026; main-story chapter-close transition after higher-priority scheduled character and family scenes have had their turn.  
+**Window:** Sunday evening, 26 July 2026; main story close, after higher-priority scheduled character and family scenes have had their turn.  
 **Location:** Grandparents' home, veranda.  
 **Cast:** Ajja and Ajji only when independently available and no unfinished higher-priority grandparent arc is being displaced; otherwise use the first-person closing narration without inventing a conversation.  
 **Thread:** Chapter close.
