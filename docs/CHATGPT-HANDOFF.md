@@ -1649,3 +1649,10 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Chapter Two inventory:** 49 scene sections; 37 screenplay-designated main-story units; approximately 47,281 scene-body words; 12 optional/alternate sections.
 - **Preliminary explicit-choice estimate:** shortest 22,162; average 26,610; longest 39,068 words (about 1h32m / 1h51m / 2h43m at 240 wpm). Still a diagnostic estimate, not a verified route or playtest. The 5–6-hour target remains unmet.
 - **Next:** continue expanding distinct mainline character arcs without turning every interaction into the shared-space project.
+
+
+## Current handoff override — 27 December 2026 (Meera cross-chapter continuity)
+
+- **C2-59 → C4-04:** the June freelance-scope conversation now has a conditional callback in the later August assignment scene. Meera recalls learning to separate original scope from added requests.
+- **Separate clients:** C4-04 is a new enquiry and a different client, not the continuation of the small June job. If C2-59 was missed, C4-04 does not invent a shared memory.
+- **C2-17 / C2-59 schedule:** both are Wednesday-morning green-path scenes, one week apart (17 June and 24 June), not simultaneous events.
