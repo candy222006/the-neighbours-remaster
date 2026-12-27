@@ -131,3 +131,18 @@ The campaign has a broad ensemble, but individual story arcs do not all carry eq
 - **Supporting household adults — Kiran, Deepa, Sandeep and Kavitha.** Their presence should give the Shetty and Nayak homes depth, routines and believable adult perspectives. They are not automatically campaign leads simply because they have character profiles.
 
 **Balance rule:** Give every recurring character enough specificity to feel like a person with a life beyond Candy, but reserve the strongest campaign emphasis for the core neighbour leads and household/family anchors. A character having an independent arc does not automatically make that character more important to the overall story.
+
+
+## Choice cadence and conversational flow — 28 December 2026
+
+The game uses a **small number of consequential dialogue choices per chapter**, not a menu in every conversation. Aim for roughly **2–4 major choice moments per chapter**; a fifth is justified only when it changes a genuinely separate outcome. This is a pacing guide, not a quota to fill.
+
+- Ordinary conversations flow as authored dialogue. Candy may listen, react briefly, observe, or let a pause stand without being asked to choose a line.
+- Keep a player prompt when Candy's response meaningfully expresses a boundary, commitment, preference or stance that changes a later scene, memory, relationship dimension or concrete outcome.
+- Do not turn routine questions, greetings, small talk, repeated clarifications, or every conversational beat into a choice menu.
+- Optional attendance and free-roam decisions belong to the player's ordinary control of time and movement; they do not need an extra dialogue prompt.
+- All central story information and major character arcs remain accessible on one normal playthrough. Choices may alter tone, memories and outcomes, but ordinary missed or neutral answers must not hide essential story.
+- A choice should not make the player fear that selecting one response permanently locks away unrelated scenes. Preserve missed-scene recovery and conditional callbacks.
+- Where a first draft contains several response variants for one conversation, consolidate them into a single natural exchange unless one option creates a distinct, meaningful consequence.
+
+The chapter scripts' dated **Chapter-level choice maps** identify the intended player-facing prompts for Chapters Three–Seven. Their remaining provisional choice labels are response variations for editorial conversion, not permission to display a menu.
