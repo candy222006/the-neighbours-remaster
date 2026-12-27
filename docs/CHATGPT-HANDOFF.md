@@ -1,3 +1,15 @@
+## Current handoff override — 27 December 2026 (Everyday clothing shop slice in progress)
+
+- Parent wardrobe foundation remains PR #183, branch `feature/wardrobe-foundation-v2`, based on main `e5206898fd0936171dcacd7e57a29c0fbc0d35f8`. Mira's read-only review found no data/persistence/equip blockers; she flagged modal stacking/focus, which was fixed and covered by regression assertions. Its latest observed exact-head workflow #52071942575 was still in progress at the checkout step; do not claim verification or merge until a completed exact-head run is observed.
+- Dependent branch: `feature/everyday-clothing-shop`, based on the wardrobe branch so the shop cannot merge ahead of its wardrobe dependency.
+- The new-game wardrobe now starts with only `everyday-cotton` owned. Existing saves retain any valid previously-owned outfit IDs through normalization.
+- Added three shop catalogue entries using complete outfit sets: `weekend-linen` (₹220), `monsoon-casual` (₹280), and `smart-casual` (₹320). These are initial game catalogue values, not premium/boutique content. No named shopkeeper, owner or brand has been invented.
+- Added a separate pure purchase contract in `src/world/clothing-shop.ts`: checks catalogue identity, ownership, wallet validity and funds; returns economy and wardrobe together; duplicate and failed purchases do not mutate either state. Purchases write a ledger description but never put clothing into consumable inventory.
+- Added an enterable generic `Everyday Clothing Shop` town destination, with morning/afternoon/evening opening windows. It is exposed only in free-roam, and the UI uses local CSS garment swatches/descriptions until approved retail art exists. Entry does not consume a period; purchases are time-free and have no relationship/stat bonuses.
+- Tests added in `tests/clothing-shop.test.mjs` for atomic purchases, duplicate/unknown/insufficient-funds rejection, inventory separation, location registration and opening windows. Wardrobe tests now expect only the default outfit on a fresh save.
+- Exact-head CI for the dependent branch has not yet been observed. No manual playthrough or Android device test claimed.
+- Next: inspect the exact dependent PR diff and CI; obtain Mira's read-only review of atomic purchase, save-normalization interaction and narrow landscape UI; after parent PR #183 passes and merges, retarget this PR to main and verify its new exact head.
+
 ## Current handoff override — 27 December 2026 (wardrobe foundation in review)
 
 - **Main baseline:** `e5206898fd0936171dcacd7e57a29c0fbc0d35f8`.
