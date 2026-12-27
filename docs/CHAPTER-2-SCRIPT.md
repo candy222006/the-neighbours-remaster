@@ -2739,6 +2739,20 @@ She says she wants the group to have a shared version, not a version that everyo
 
 **TARA:** I want to be able to say, "This part isn't working for me," and still let someone else have a better idea.
 
+If Tara sends the excerpt, a reply arrives later. It is brief: one member says the longer pause makes the transition easier to hear, while another wants to try the shorter version with the full group. Nobody declares one version correct.
+
+Tara reads the messages and does not immediately record a third version.
+
+**TARA:** That's actually useful. They heard different things. We can try both when we're together.
+
+She begins typing a reply, then pauses. She could explain why she prefers one version, but she decides the next rehearsal will tell them more than another paragraph on the phone. She sends a simple message saying she will bring both.
+
+If she chose not to send the excerpt, she still keeps both versions in the folder and writes a note to try them with the group. The scene does not punish her for waiting.
+
+She asks Candy whether he thinks she should keep working on the transition before rehearsal. He can say she has already done enough for now, that one more listen may help, or that she should leave it until the group can hear it. Tara accepts the response without treating it as a final decision.
+
+**TARA:** I think I keep editing because I want to arrive with an answer. Maybe I can arrive with a question instead.
+
 She puts the phone down. The recording remains unfinished. The group will hear it when they have a chance, and the next rehearsal will show whether the change works in context.
 
 **Continuity:** This is a first mainline rehearsal-process scene. It does not establish that the group has chosen a final arrangement. C2-37 remains the later post-trial follow-up where Tara reflects on the group's actual response. No other group member is physically present.
@@ -2799,6 +2813,20 @@ Candy can ask whether she enjoys this kind of work, whether she worries about ma
 - If he asks whether she enjoys it, she says she likes making information easier to approach, especially when people have different amounts of time to read.
 - If he asks whether she worries about mistakes, she says she does. That is why she prefers testing a page with someone who has not seen the draft.
 - If he asks whether she will keep it as practice, she says she might. She can use the same questions on another project even if the residents do not ask her to make the notice.
+
+She places the sheet on the wall at eye level, then steps back towards the doorway. From the table, the three boxes look balanced. From the doorway, the heading is easy to see but the third box is almost invisible.
+
+**ISHA:** If someone is walking past, they won't read the page the way I do while I'm sitting here.
+
+She moves the third box higher and shortens the first heading. The page becomes less symmetrical, but the important information is easier to find. She asks Candy to look at it again without telling him what she changed.
+
+He can point to the first thing he noticed, ask what the page is meant to help someone do, or say that the page still needs the actual words before it can be tested properly. Isha agrees with the last point. A layout can only be tested against content that exists.
+
+She says she used to spend too much time choosing a colour before she knew whether the information itself was in the right order. A page could look finished and still make the reader search for the one thing they needed.
+
+**ISHA:** I like the visual part. I just don't want to use it to distract from a missing answer.
+
+She writes a small reminder at the bottom of the page: *Test with someone who has not seen the draft.* She says she would rather hear that a page is confusing while it is still easy to change than after someone has printed twenty copies.
 
 She puts the sheet into her folder. It is not a public notice and has not been approved by anyone. It is a way of thinking through a problem before the actual content is ready.
 
