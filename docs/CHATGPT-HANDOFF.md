@@ -1616,3 +1616,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Caveat:** this is not a verified route count or playtest. It still includes some conditional recovery text and stage directions, and runtime resolver collisions are not simulated. It is a diagnostic estimate and may overstate the actual player path.
 - **Conclusion:** the approved 5–6-hour Chapter Two target (72,000–86,400 player-facing words) is substantially unmet. Do not disguise the gap by counting optional scenes or padding. Add distinct mainline progression with real character/relationship consequences.
 - **Next:** expand the Chapter Two normal route meaningfully, then recalculate with a scene-level route resolver and actual dialogue-path selection.
+
+
+## Current handoff override — 27 December 2026 (C2-57 family arc)
+
+- **New mainline scene:** C2-57, Sunday 21 June evening, at the grandparents' home with Lakshmi and Nandini by phone. It gives the family relationship a meaningful normal-route beat without becoming a daily status report.
+- **Separation:** C2-57 does not set or replace the existing optional multi-stage family-call flags. It does not promise a later visit date or require Appa to join.
+- **Chapter Two inventory:** 47 scene sections; 35 screenplay-designated main-story units; approximately 45,091 scene-body words; 12 optional/alternate sections. The 35-unit count includes branch text and stage directions, not a verified route count.
+- **Preliminary explicit-choice estimate:** shortest 21,241; average 25,461; longest 37,286 words (about 1h28m / 1h46m / 2h35m at 240 wpm). Not a verified route or playtest; conditional recovery text and runtime collisions remain unresolved. The 5–6-hour target is still far from met.
+- **Next:** expand distinct mainline character progression, then recalculate the shortest coherent route. No feature review or runtime implementation.
