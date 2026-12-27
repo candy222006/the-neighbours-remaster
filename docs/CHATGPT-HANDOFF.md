@@ -1,3 +1,11 @@
+## Current handoff override — 28 December 2026 (Chapter Two choice-map correction)
+
+- Corrected the Chapter Two choice count to **seven**, not five: existing implemented anchors C2-01 and C2-12, plus screenplay anchors C2-28, C2-43, C2-47, C2-58 and C2-60.
+- C2-01 and C2-12 remain the two core shared-space decisions already implemented in the current story foundation. The other five are the intended additional consequential moments for the screenplay consolidation pass.
+- Updated docs/CHAPTER-2-SCRIPT.md and docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md. No runtime code changed.
+- Chapter Two remains a longer two-week chapter; seven major choices are still sparse relative to its full scene count. Optional ordinary conversations are not intended to create additional menus after the later story pass.
+
+
 ## Current handoff override — 28 December 2026 (grandparents' evening scene flows without a menu)
 
 - **C2-32 — The hour when nobody stops:** converted the seat-position exchange into a single natural sequence. Ajja and Ajji make a small temporary adjustment themselves; Candy is not asked to choose or mediate. The scene then continues into the existing longer-stay family conversation.
