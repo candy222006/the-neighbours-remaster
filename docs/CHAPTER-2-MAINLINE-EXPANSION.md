@@ -177,138 +177,56 @@ The invitation is ordinary. It is not an assignment, and neither of us has to tu
 **Provisional window:** Tuesday 16 June, morning.  
 **Location:** Old Junction tea stall.  
 **Cast:** Shankar or Basavaraj, according to the existing authored schedule; never force both into the same visit.  
-**Mainline role:** Introduce a town user's practical perspective without making a supporting local the authority on the neighbourhood decision.
+**Mainline role:** Let Candy discover that a route is chosen for a person's actual needs, not simply because it is shorter. This is a town-life encounter, not another square-design discussion.
 
-The tea stall is busy in the loose way it gets busy in the morning. A few people are standing rather than sitting. Someone has left a newspaper folded beside an empty glass. The steel counter carries the warm smell of tea and something fried, and the road beyond it keeps interrupting the conversation with passing scooters.
+The tea stall is busy without being crowded. A newspaper lies folded beside an empty glass. The road beyond the counter is still damp from the previous night's rain.
 
-If Shankar is present, he has the newspaper open to the local page. He notices me looking towards the road.
+If Shankar is present, he has the local page open and is following a short item about a bus diversion. A customer asks whether the usual stop is still being used. Shankar checks the details before answering. He explains that the bus is taking a different turn for now, but the stop itself has not moved. He does not pretend to know when the road work will finish.
 
-**SHANKAR:** "You are trying to work out where everyone is going?"
+If Basavaraj is present, he has just returned from a short trip. A customer asks whether it is quicker to reach the market by the main road or by the narrower lane behind the shops. Basavaraj asks what time they need to arrive and whether they are carrying anything. The answer changes his recommendation. He explains that the lane can save a few minutes when it is clear, but it is awkward when people are unloading goods.
 
-I say I was watching the traffic.
+The customer thanks him and leaves with a clear answer. The exchange is ordinary, but I realise that neither man answered the question with a single rule. They asked what the person needed.
 
-**SHANKAR:** "Traffic is easy. People are harder. They change their route for one puddle and then keep using the new route for six months."
+Shankar notices me looking at the newspaper.
 
-He folds the newspaper and points towards the road that leads back towards the residential lane.
+**SHANKAR:** "A route can be correct on paper and still be wrong for the person using it."
 
-**SHANKAR:** "When I was working on the buses, I learnt not to assume the shortest route was the one people wanted. Someone might walk farther because the shade is better. Someone else might take the wider road because they are carrying something. The timetable tells you when the bus should arrive. It does not tell you why a passenger is standing at that stop."
+If Basavaraj is present, he gives a small nod towards the road.
 
-If Basavaraj is present instead, he is between trips and has parked his auto where it does not obstruct the stall. He follows my glance.
+**BASAVARAJ:** "The shortest road is not always the easiest one. Depends on the hour, the traffic, and what you are carrying."
 
-**BASAVARAJ:** "You can look at a road all day and still miss the reason someone crosses it there."
+I mention that I am still learning the neighbourhood. I can recognise the turn towards the grandparents' lane, the tea stall and the green path, but I do not always know which route makes sense for a particular errand.
 
-He describes the small adjustments drivers make when a familiar stretch is crowded: not a new route every time, just a different approach depending on who is moving and what is happening around them. He does not claim that his work gives him the right to decide how pedestrians should use the square.
+Shankar says that is normal. When he worked with bus routes, he learned that people chose stops for different reasons. Some wanted the shortest walk. Some preferred a stop with shade. Some needed a familiar crossing, even if another stop was closer. The timetable could tell him when a bus was due; it could not tell him why a passenger had chosen that stop.
 
-In either version, the point is not that a tea-stall regular knows the answer. It is that a route is not just a line on a map.
+Basavaraj describes the same difference from the road. A passenger might ask for the fastest route, then change their mind when they remember they have a parcel or someone waiting at the other end. He does not treat that as indecision. The route has to fit the trip.
 
-I mention that people are discussing the shared square and the green path.
-
-Shankar, if present, asks whether they are discussing how the place looks or how people move through it. Basavaraj, if present, asks whether anyone has watched it at more than one hour. Neither asks me to carry a message. Neither claims to have attended a meeting.
+Neither man claims that his work makes him an authority on the shared square. They are talking about the ordinary decisions people make while moving through town.
 
 **CHOICE**
 
-- **Explain that the residents are trying to understand both sitting space and the walking route.**  
-  The regular says those needs can coexist, but the path should not depend on people guessing where to move. He gives a practical example from his own experience without turning it into a design instruction.
+- **Ask how to choose a route when you don't know the area.**  
+  If Shankar is present, he suggests starting with the destination and asking which stop or turn makes the rest of the journey easiest. He warns against memorising a route without knowing where it leads.  
+  If Basavaraj is present, he says to explain what matters—time, shade, carrying something, or avoiding a busy crossing—rather than asking only for the shortest way.
 
-- **Say the group is still deciding what the real problem is.**  
-  The regular approves of the uncertainty. "Good. Better to be unsure for one more day than certain about the wrong thing." The conversation remains open.
+- **Say you usually prefer the route that feels familiar.**  
+  Shankar understands. A known stop can make a journey feel simpler, even when another route is technically faster.  
+  Basavaraj says familiarity matters, especially when someone is tired or in a hurry. He adds that it is useful to learn one alternative before the usual route becomes unavailable.
 
-- **Ask whether people actually notice the noticeboard.**  
-  Shankar says people read it when they are already waiting or have a reason to stop. Basavaraj says a notice can be perfectly visible and still be ignored if it does not answer the reader's first question. Neither claims to know what every resident reads.
+- **Say you would rather take the longer route if it is less crowded.**  
+  Shankar says that is a reasonable trade-off, provided the extra distance is manageable.  
+  Basavaraj says quieter roads can be easier, but they are not automatically safer or more convenient at every hour. It is worth seeing them in daylight before relying on them.
 
- 
+- **Admit that you have been following other people rather than choosing your own way.**  
+  The regular does not tease me. Shankar says that following someone once can teach a route, but it is worth making the return journey deliberately so the place becomes familiar. Basavaraj says there is no shame in asking for directions; pretending to know can waste more time.
 
-The regular turns the conversation towards the newspaper. There is a short item about a road closure farther across town. He reads the headline aloud, then gives a small shake of his head.
+The conversation moves away from directions. The regular asks whether I have found a place in town where I like to pause. I mention the tea stall, or say I have not decided yet. Either answer is accepted.
 
-If Shankar is present, he says a route notice is only useful when it reaches people before they need it. A bus passenger may see a notice at the stop and still have no idea whether the change affects the return journey. He learned to explain the same change in different ways depending on whether someone was waiting, boarding or asking after the fact.
+A customer comes to the counter and asks for a tea parcel. The regular turns to help. I finish my drink without feeling that I have to keep the conversation going.
 
-If Basavaraj is present, he says a person may hear about a road change from a passenger, then discover the next day that the information was incomplete. He does not blame the person who passed it on. "People repeat what they understood. That is why the first explanation should be simple."
+As I leave, I notice the road dividing around a parked delivery vehicle. One person waits; another takes the wider side. Neither route is universally right. They make a small adjustment and continue.
 
-I ask whether that means the residents should make the notice longer.
-
-**REGULAR:** "Not longer. Clearer."
-
-The regular points out that a person arriving at the square may have only a few seconds to understand whether the bench has moved, whether the path is open and whether the arrangement is temporary. A person who wants more detail can stop and read. The first line should not make them work for the basic information.
-
-**CHOICE — What should the first line say?**
-
-- **Start with what is changing.**  
-  The regular agrees that a concrete change is easier to understand than a general statement about community use. The notice should name the temporary bench position or the marked route, not use a vague heading like "Neighbourhood Improvement".
-- **Start with what is not changing.**  
-  The regular considers this. It may reassure people that the path remains open, but the wording must not hide the fact that the bench is being tested in a new position.
-- **Start with the end date of the trial.**  
-  The regular likes having a time boundary. A temporary plan should not look indefinite. The date can be visible without being the largest thing on the page.
-- **Use a short heading and let the details follow.**  
-  The regular says that is often best, provided the heading is not so general that it tells the reader nothing.
-
-The tea stall grows louder for a moment as someone orders several cups. The regular pauses to let the order pass, then returns to the newspaper. The conversation has not turned him into a consultant. He has shared one practical lesson from a working life spent explaining changing routes: information is useful when a person can understand it at the moment they need it.
-
-I finish the tea and leave when I am ready. The stall continues without waiting for the conversation to end.
-
-- **Say you have not been involved much.**  
-  The regular does not treat this as a confession. "Then you can still listen. You don't have to be in every conversation to live here."
-
-The tea arrives. We talk briefly about the morning's rain and a bus that seems to have changed its usual timing. The conversation does not turn into a formal interview. When the regular is ready to return to the newspaper or his next trip, I am free to leave.
-
-As I step away, I notice two people approaching the same corner from different directions. One pauses to let the other pass. Neither seems to think anything of it.
-
-The route works for them because they can read one another's movement. A sign or a drawing cannot do all of that work.
-
-
-The regular turns the conversation towards the newspaper. There is a short item about a road closure farther across town. If Shankar is present, he says a route notice is useful when it reaches people before they need it; a passenger may see a notice at the stop and still not know whether the return journey is affected. If Basavaraj is present, he says a person may hear about a road change from a passenger, then discover the next day that the information was incomplete.
-
-**REGULAR:** "People don't always need more information. Sometimes they need the right information first."
-
-I ask whether people are patient when they have to wait. Shankar says some are, some are not. Basavaraj says the important thing is to make the reason for the wait understandable. Neither turns the answer into a complaint about the town.
-
-The regular asks whether I have found my own route through the neighbourhood yet. I say I am still learning which places are close and which paths are comfortable at different times.
-
-He says that is how most people learn: by trying a route, noticing what feels awkward, and remembering a small detail for next time. Nobody has to become an expert in the town to live in it.
-
-The conversation ends when another customer asks for tea. The regular returns to the newspaper or his next trip, and I leave with the sense that a useful route is partly made by the people who use it and partly by the information that helps them understand it.
-
-The regular says there is a difference between recognising a face and knowing a person. A familiar customer may come every morning and still prefer to read the paper without talking.
-
-If Shankar is present, he remembers passengers who always used the same stop but did not necessarily want conversation. If Basavaraj is present, he says some customers tell him their whole day and others only give the destination. Both kinds of interaction are normal.
-
-**REGULAR:** "A place becomes familiar when you can be there in your own way."
-
-I ask whether the tea stall is like that for him.
-
-Shankar says it is part of his morning, not the centre of his life. Basavaraj says it is a useful pause between trips. Neither treats the stall as a place where everyone must become friends.
-
-The conversation gives me another way to think about the square. A shared place does not have to create conversation. It can simply make it possible for different people to be nearby without demanding anything from one another.
-
-The regular returns to the newspaper or the road. I finish my tea and leave without needing to say more.
-
-The regular asks whether I have started recognising the people who come through the stall. I say I recognise a few faces, but I don't know their names.
-
-**REGULAR:** "That's normal. A familiar place is full of people you don't know."
-
-If Shankar is present, he says that when he worked on the buses, he recognised regular passengers by the way they approached the stop. He did not need to know their names to notice that someone was late or that a familiar face had not appeared for a while. He also knew that noticing did not give him a right to ask personal questions.
-
-If Basavaraj is present, he says that some passengers become familiar because they use the same route. Some talk, some do not. He tries to remember practical preferences without assuming that a regular customer wants friendship.
-
-I ask whether that makes the town feel smaller.
-
-Shankar says it makes certain parts of it feel familiar. Basavaraj says the town is still larger than the routes he drives. Both agree that knowing one corner does not mean knowing the whole place.
-
-The regular asks if I have found a favourite place yet. I can mention the tea stall, the green path or say I am still deciding. Each answer is accepted without turning it into a permanent preference.
-
-The conversation ends as another customer arrives. I leave with a sense that familiarity can grow quietly, without needing everyone to become close.
-
-If Shankar is present, he says he used to think his job was to remember every passenger's routine. Later he realised that remembering a person's route did not mean he knew what was happening in their life. If Basavaraj is present, he says that regular passengers sometimes change their destination without explaining why. He does not ask unless the change affects the trip.
-
-**REGULAR:** "You can notice a change without demanding the reason."
-
-I ask whether that makes it difficult to be helpful.
-
-Shankar says it makes the help more precise. If someone asks which bus to take, he can answer. If they are quiet, he does not need to invent a reason. Basavaraj says the same is true when driving: a passenger may want conversation or may want to sit quietly. The destination is enough.
-
-The regular asks whether I prefer talking to people I recognise or meeting someone new. I can say I like familiar faces, enjoy new conversations, or am still deciding. The response stays light; nobody turns the answer into a personality test.
-
-Before I leave, the regular gives a small nod towards the road. A bus passes, and the morning continues. The tea stall is familiar enough to return to, but it does not require me to become a regular before I belong there.
----
+The town is beginning to feel less like a map I have to memorise and more like a set of places connected by reasons. I do not know every road yet. I know a little more about how to choose one.
 
 ## C2-17 — A photograph can wait
 
