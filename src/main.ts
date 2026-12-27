@@ -1757,6 +1757,12 @@ function restoreSave(raw: string): boolean {
       ? NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === savedVisit.homeId)?.locationId
       : null;
     activeNeighbourVisit = savedVisit && activeHomeLocation === restoredWorld.locationId ? savedVisit : null;
+    if (activeNeighbourVisit) {
+      state.neighbourHomeVisitNumbers[activeNeighbourVisit.homeId] = Math.max(
+        state.neighbourHomeVisitNumbers[activeNeighbourVisit.homeId],
+        activeNeighbourVisit.visitNumber
+      );
+    }
     return true;
   } catch {
     return false;
