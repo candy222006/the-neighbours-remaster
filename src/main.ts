@@ -207,7 +207,7 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
   { homeId: 'shetty-home', locationId: 'shetty-home', residentIds: ['kiran-shetty', 'deepa-shetty', 'isha-shetty', 'kabir-shetty'] },
   { homeId: 'nayak-home', locationId: 'nayak-home', residentIds: ['sandeep-nayak', 'kavitha-nayak', 'rohan-nayak', 'tara-nayak'] }
 ];
-let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'messages';
+let activePhoneTab: 'messages' | 'private' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' | 'games' = 'messages';
 let pocketPairsState: PocketPairsState = createPocketPairsState(1);
 let pocketPairsMismatchTimer: number | null = null;
 let pocketPairsCompletionRecorded = false;
