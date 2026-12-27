@@ -50,4 +50,6 @@ test('Tuesday evening routes do not assume which afternoon homecoming option Can
   for (const id of ['tuesday-evening', 'tuesday-evening-table', 'tuesday-evening-veranda', 'tuesday-evening-quiet']) {
     assert.doesNotMatch(story[id].text, /the vegetables I sorted|the tea stall story I told him/i);
   }
+  assert.doesNotMatch(story['tuesday-evening-table'].text, /the shop, tea stall and square/i);
+  assert.match(story['tuesday-evening-quiet'].text, /I go downstairs and join them/);
 });
