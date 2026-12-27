@@ -500,3 +500,20 @@ test('rejected resident-dependent actions leave visit state and runtime time-cos
   assert.ok(failure >= 0 && stateCommit > failure && flagCommit > failure && timeAdvance > failure, 'failed resident checks must return before state, flags or time are committed');
   assert.match(handler.slice(failure, stateCommit), /return;/);
 });
+
+
+test('neighbour-home action time costs are classified centrally and exhaustively', async () => {
+  const actions = ['talk', 'knock', 'look', 'browse', 'sit', 'help', 'play'];
+  const expected = new Map([
+    ['talk', true], ['knock', false], ['look', false], ['browse', false],
+    ['sit', true], ['help', true], ['play', true]
+  ]);
+  for (const action of actions) assert.equal(visits.neighbourHomeActionConsumesTime(action), expected.get(action), action + ' time-cost rule');
+
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const handlerStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
+  const handlerEnd = main.indexOf('\nfunction ', handlerStart + 10);
+  const handler = main.slice(handlerStart, handlerEnd);
+  assert.match(handler, /if \(neighbourHomeActionConsumesTime\(action\)\) \{/);
+  assert.equal((handler.match(/advanceWorldTimeWithinNeighbourHomeVisit\(\);/g) ?? []).length, 1, 'a time-costing home action advances exactly once');
+});
