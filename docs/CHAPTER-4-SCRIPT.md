@@ -217,9 +217,9 @@ Later, over tea, Ajja asks whether she wants to go for a walk the next morning. 
 The first evening is ordinary. Lakshmi is present, but she has not surrendered her own routines.
 
 ## C4-07 — The walk that stays hers
-**Window:** Week Three, optional morning.  
+**Window:** Week Three, main story anchor.  
 **Location:** Existing green walking path.  
-**Cast:** Lakshmi, Candy; Ajja may join if the scene's setup supports it.
+**Cast:** Lakshmi, Candy; Ajja may join only if the scene's setup establishes that he chose to come.
 
 Lakshmi is already tying her walking shoes when Candy reaches the veranda. She has received a message from her walking companion back home. The route they usually take is partly closed, so they have agreed to meet on a different street later in the week.
 
@@ -240,6 +240,35 @@ They walk at a comfortable pace. Lakshmi talks about the difference between walk
   Lakshmi does not force conversation. At the end she says, **LAKSHMI:** This was nice. We can do it again, or not. No need to decide now.
 
 The walk is a moment between mother and son, not a new stage in her existing call arc.
+
+The path is damp in places, and Lakshmi adjusts her pace without making a point of it. She knows the route well enough to avoid the slick edge near the bend. Candy asks whether she has walked here before.
+
+**LAKSHMI:** Once or twice, when I visited. I remembered the trees. I didn't remember the turn after them.
+
+She says the route back home is familiar because she and her companion have repeated it for years. The walk is not important because it is exercise alone. It is a small piece of the week that belongs to them, even when the conversation is about groceries or somebody's stubborn plant.
+
+**CANDY:** Do you ever get bored of the same route?
+
+**LAKSHMI:** Sometimes. Then we change one street. We don't need to invent a new life every Monday.
+
+She smiles at her own answer. She says that when she is away from home, people sometimes treat her usual routines as if they can be paused without consequence. They mean well. A visit, a family meal or a plan with relatives can take up a morning before she notices. She has learned to say when she wants to keep something for herself.
+
+Candy can ask whether she finds that difficult, tell her he likes having her along, or ask what she wants to do after the walk.
+
+- Ask whether it is difficult to protect the routine.  
+  **LAKSHMI:** It used to be. I thought saying no to a plan meant I was disappointing someone. Now I try to say what I can do, instead of waiting until I'm tired and becoming cross.
+- Tell her you like having her along.  
+  **LAKSHMI:** I like being here with you too. That doesn't mean we have to spend every hour together. You can enjoy somebody's company and still let them have a morning.
+- Ask what she wants to do after the walk.  
+  **LAKSHMI:** Tea, probably. Then I'll call my friend and tell her the route here is lovely, but the company is not as good.
+
+She laughs before Candy can object.
+
+At the end of the path, Lakshmi pauses to look back at the stretch they have walked. She does not ask Candy to remember it as a special mother-and-son moment. She says she might come this way again if she feels like it, and might choose another route if she doesn't.
+
+**LAKSHMI:** I don't want to turn a nice walk into an obligation. That's how people make a thing they enjoy feel like work.
+
+If Candy joined her, she thanks him for coming. If he chose to leave her to the walk, the scene still gives her the same independent morning; the later conversation is simply the short version she shares at home. The walk does not advance or complete any of Lakshmi's separate phone-call stages.
 
 ## C4-08 — A room for one afternoon
 **Window:** Week Three, optional.  
@@ -425,9 +454,9 @@ She is considering whether to offer one short clarification or leave the matter 
 Devika sends a final, courteous message. She returns to her work with visible relief, but not triumph.
 
 ## C4-15 — An hour that belongs to Nandini
-**Window:** Week Six, optional.  
+**Window:** Week Six, main story anchor.  
 **Location:** Grandparents' home, veranda or quiet sitting area.  
-**Cast:** Nandini; Candy.
+**Cast:** Nandini; Candy. This scene stands on its own and does not require an earlier optional family call or project conversation.
 
 Nandini has finished a section of her course project. She is sitting outside with a drink, looking at the notes she made. She is not in a hurry to explain the whole project.
 
@@ -467,6 +496,34 @@ Candy can ask what made the explanation clearer, ask whether she is ready to sho
   Nandini reaches the end of the example and looks up. **NANDINI:** That's enough project talk for now. I want an hour where nobody asks me to finish anything.
 
 She closes the notebook. The project has a next step, but the visit is not turned into a work session. Nandini retains ownership of the project and her time.
+
+A little later, she opens the notebook again—not because Candy has asked, but because she wants to test the explanation while it is still fresh. She has written a short summary beside the longer notes. The summary is not a substitute for the project. It is a way for someone who has not followed every stage to understand what the work is trying to do.
+
+**NANDINI:** I used to start by explaining how I got here. It made sense to me because I remember every step. But someone reading it for the first time doesn't need my entire route before they know where I'm going.
+
+She asks Candy to read the summary once. He can tell her which sentence is clearest, ask what she wants the reader to understand, or say that he would rather not review it.
+
+**CHOICE**
+- Point to the sentence that makes the central idea easiest to follow.  
+  Nandini reads it again and says she had almost removed it because it looked too simple. She keeps it.
+- Ask what she most wants the reader to understand.  
+  **NANDINI:** What the project is asking, and why the answer isn't obvious. The supporting details can come after that.
+- Decline to review it and keep the hour personal.  
+  **NANDINI:** That's fine. I wasn't asking because I need everyone to read it. I just wanted to show you where I got to.
+
+If Candy comments, Nandini does not treat his reaction as a grade. She notes the point that helped and leaves the rest for the person who will review the work in its proper context. She is not asking her brother to approve the project or choose its direction.
+
+**CANDY:** Are you going to send it now?
+
+**NANDINI:** The summary, maybe. The whole thing still needs its proper review. I don't want to confuse being able to explain it with being finished.
+
+She writes one question in the margin: whether the order of the sections is clear to someone who has not seen the earlier drafts. It is a question she can take to the person who is actually reviewing the work. She does not ask Candy to solve it.
+
+The notebook stays open on the page for a moment. The family visit has given her a quiet place to work, but she has not made the family responsible for the result. When she puts the notebook away, she chooses to sit outside and talk about something else.
+
+**NANDINI:** Enough. Tell me what has changed around here since I was last here. Properly changed. Not the version where you say everything is the same.
+
+Candy can describe a place he has visited, a routine that has become familiar, or admit that he has not been paying attention to the details. Nandini listens without turning the answer into a comparison with her own life.
 
 This scene does not claim completion of an existing optional family-call stage. It is a separate visit moment.
 
@@ -576,6 +633,13 @@ She smiles; it is not a complaint.
 The chapter closes on the family's ordinary closeness, not a promise that every future visit will be perfectly coordinated.
 
 ---
+
+## Main-story accessibility additions
+
+- C4-07 is now a main-story anchor. Lakshmi's walk and her independent routine are available on the main route; this does not complete or replace any of her existing phone-call stages.
+- C4-15 is now a main-story anchor. Nandini's project explanation and the short-summary feedback are self-contained; they do not require Candy to have completed an optional family call or earlier project conversation.
+- Both scenes retain the family's independent schedules and do not make Candy responsible for organising the visit.
+- These are screenplay-only changes. Exact runtime dates/windows, scene keys, presence gates and knowledge flags remain for the later integration pass.
 
 ## Outcome and continuity ledger
 
