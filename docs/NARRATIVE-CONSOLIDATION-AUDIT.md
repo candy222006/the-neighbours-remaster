@@ -561,3 +561,11 @@ C2-60 introduces Isha's own college design page and its first distance/readabili
 - **Change:** consolidated C6-12 into one player-facing decision at the grandparents' home: join Ajja and Ajji, or let them enjoy the outing together. The joined branch has no second pause/location menu. The stay-home branch remains first-person and does not pretend Candy witnessed the outing; he learns only what the grandparents choose to share after returning.
 - **Weather/comfort:** if the outing is unsuitable, it is postponed without penalty and C6-13 must not report an outing that did not occur.
 - **Choice map:** Chapter Six remains at three major choice moments: C6-07, C6-11 and C6-12. This is a screenplay-only correction; no runtime flags or implementation are claimed.
+
+
+## Chapter Seven choice-cadence check — 28 December 2026
+
+- Compared the chapter's declared four-choice map against every explicit `**CHOICE**` marker in `docs/CHAPTER-7-SCRIPT.md`.
+- Exactly four markers are present and match the map: C7-07 (Rohan's invitation), C7-12 (Candy's own plan alongside the grandparents' separate routines), C7-18 (the open afternoon) and C7-19 (one closing reflection).
+- The remaining scene prompts are explicitly labelled flowing dialogue variations, not player-facing menus. The ending remains open and does not force a career, education, move-out, permanent-stay or romantic decision.
+- **Result:** no screenplay edit required for the explicit choice-marker count. This text audit does not certify route accessibility, schedule validity, route length or runtime implementation.
