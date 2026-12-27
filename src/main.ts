@@ -188,6 +188,7 @@ let calendarMonthOffset = 0;
 let selectedCalendarDate: Date | null = null;
 let toastTimer = 0;
 let lastInspectionTrigger: HTMLButtonElement | null = null;
+let lastWardrobeTrigger: HTMLElement | null = null;
 let selectedMapLocation = 'home';
 let selectedStoreItem: string | null = null;
 let selectedHomeRoom: HomeRoom['id'] = 'living-room';
@@ -4022,6 +4023,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((button) =>
   if (button.dataset.close === 'home-exploration-modal' && activeNeighbourVisit) leaveNeighbourHomeVisit();
   $('#' + button.dataset.close).hidden = true;
   if (button.dataset.close === 'interaction-modal') restoreInspectionTarget();
+  if (button.dataset.close === 'wardrobe-modal') restoreWardrobeTrigger();
 }));
 document.querySelectorAll<HTMLElement>('.modal').forEach((modal) => modal.addEventListener('click', (event) => {
   if (event.target !== modal) return;
