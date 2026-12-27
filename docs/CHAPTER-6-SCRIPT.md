@@ -320,16 +320,13 @@ Ajja asks what Ajji remembers most clearly. She tells him about the preparation 
 
 They look at one another and laugh, not because either memory is silly, but because they have been protecting different parts of the same thing.
 
-Candy can ask them what they want to keep, suggest that they choose a new place, or say that they do not have to preserve the outing every year.
+I ask what they want to keep.
 
-- Ask what they want to keep.  
-  **AJJI:** Going together, if we both want to.  
-  **AJJA:** And being able to come home before it becomes tiring.
-- Suggest choosing a new place.  
-  **AJJA:** We can. But let's choose it because we want to see it, not because it is different.  
-  **AJJI:** A new place can still become another long day if we plan too much.
-- Say they do not have to preserve the outing every year.  
-  **AJJI:** We know. I don't want to stop because someone tells us traditions are old-fashioned. I also don't want to continue because someone says they must be protected.
+**AJJI:** Going together, if we both want to.
+
+**AJJA:** And being able to come home before it becomes tiring.
+
+They sit with that answer for a moment. Neither needs the route to be exactly the same as before.
 
 They decide on one short outing, with no promise that it will become annual. They will choose the day after checking the weather and their own energy. If either would rather stay home, the other can still go for a walk another time. The shared tea afterward matters more than a fixed route.
 
@@ -456,7 +453,7 @@ They look at one another and laugh, not because either memory is silly, but beca
 
 Ajji says she wants to leave later than they used to. She does not want a packed bag waiting by the door from the night before. Ajja says he can check the weather in the morning and they can decide whether to go. If she wants to come home early, they will come home early.
 
-Candy can ask whether they want him to join them. Ajja says he would be happy if he came, but the outing does not depend on him. Ajji says he can decide when they know the day and the route. She does not want him to feel that he has been assigned to accompany them.
+They tell Candy he is welcome if he wants to join, but they will not build the outing around him. His attendance can be decided once they know the day and route; neither grandparent wants him to feel assigned to accompany them.
 
 They settle on a short outing with a place to sit and an easy return route. They do not choose the exact destination yet; it must be an already-established town location and must suit the weather. They will decide on the morning.
 
