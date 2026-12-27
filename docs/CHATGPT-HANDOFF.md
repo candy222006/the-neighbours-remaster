@@ -1,6 +1,18 @@
 ## Current handoff override — 27 December 2026 (Chapter Two scene consolidation)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
+- **Latest narrative commit before this handoff update:** `6b3c7d504eb86596840292cc42b351ab1fb77675`.
+- **Narrative work:** structurally revised `docs/CHAPTER-2-MAINLINE-EXPANSION.md` scenes C2-15, C2-16 and C2-17. C2-15 now centres on one bounded observation Ajja and Candy witness at the square; C2-16 centres on choosing routes according to actual needs, with schedule-dependent Shankar/Basavaraj casting; C2-17 centres on the difference between documenting a layout and claiming consent or agreement. Removed repeated explanations and duplicate endings from these scenes.
+- **Current draft size:** 26 candidate scenes remain. A fresh mechanical recount is approximately **41,945 words across the scene sections** after these edits. This is all-branch screenplay text, not player-facing route length; it includes alternatives and stage directions. It does not establish the approved Chapter Two 5–6-hour target.
+- **Editorial principle:** repeated explanation is not main-story duration. Continue checking C2-18–C2-40 for distinct dramatic turns and actual playable progression. The shortest coherent route still needs an explicit count; the eight-hour campaign target remains unmet.
+- **Scope:** documentation-only. No runtime keys, flags, schedules, resolver behaviour, save data, assets or features changed. No tests/build/playthrough/device result is claimed from these screenplay edits.
+- **Next:** continue the same consolidation pass through C2-18–C2-40, then integrate selected mainline progression into the master Chapter Two screenplay and perform the route/knowledge/schedule audit. Dialogue polish remains deferred until the chapter stories are stitched together.
+
+---
+
+## Current handoff override — 27 December 2026 (Chapter Two scene consolidation)
+
+- **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
 - **Latest head after this pass:** `56e38355f7b707079912734a5abd456355cb0537`.
 - **Latest exact-head Actions:** workflow run #1673 was queued when checked. Do not claim a pass until it completes on this exact SHA.
 - **Narrative work:** revised `docs/CHAPTER-2-MAINLINE-EXPANSION.md` scenes C2-15 and C2-16. C2-15 now centres on one bounded observation Ajja and Candy actually witness at the square; it no longer repeats the same “different hours / observe before deciding / Candy can choose his own routine” point in several separate endings. C2-16 now uses one distinct tea-stall exchange about choosing routes for actual needs, with Shankar/Basavaraj cast fallback; removed repeated road-closure, familiarity and “notice should be clear” passages that duplicated later scenes.
