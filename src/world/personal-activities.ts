@@ -174,3 +174,14 @@ const activities: Record<string, PersonalActivityEvent> = {
 export function getPersonalActivityEvent(activityId: string): PersonalActivityEvent | null {
   return activities[activityId] ?? null;
 }
+
+
+/** Apply a personal activity's selected and completion flags exactly once. */
+export function applyPersonalActivityCompletionFlags(
+  flags: string[],
+  event: Pick<PersonalActivityEvent, 'completeFlag'>,
+  choice: Pick<PersonalActivityChoice, 'flag'>
+): void {
+  if (!flags.includes(choice.flag)) flags.push(choice.flag);
+  if (event.completeFlag && !flags.includes(event.completeFlag)) flags.push(event.completeFlag);
+}
