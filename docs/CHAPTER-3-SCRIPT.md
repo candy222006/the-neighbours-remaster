@@ -477,6 +477,10 @@ The publication replies. It is willing to use a smaller selection with Meera's c
 
 Meera has made two sequences. One is more immediately attractive: bright market colour, a familiar landmark and a sunny walking path. The other is less obvious: shutters being opened after rain, a vendor arranging flowers, water being swept away from a threshold, a quiet bus shelter and the reflection image.
 
+A reader who has not been present for the walks asks why one of the quieter photographs appears near the end. Meera says it gives the sequence a pause. The town is not only movement, rain and people going somewhere; sometimes the important thing is what remains after everyone has passed.
+
+She considers adding a long explanation, then decides that one clear sentence is enough. The caption should give the reader a place to begin, not tell them what to feel.
+
 **MEERA:** I thought the second one would be harder to explain. But it feels more like the month I've actually been photographing.
 
 She has decided to offer the second sequence, with a short introduction that makes the subject clear. The publication may still decline it. She is comfortable with that risk.
