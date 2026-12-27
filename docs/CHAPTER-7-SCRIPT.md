@@ -831,3 +831,8 @@ The authored campaign ends. The world does not. Free-roam continues with the est
 - Reuse existing locations and systems. No new map pins, named NPCs, major features or cinematic assets are required by this screenplay.
 - The final shared-afternoon cast must be variable and knowledge-safe.
 - This is a first-pass screenplay. The full continuity, route accessibility, pacing, character-voice, Kannada-English and playtime audit happens after all campaign chapters have been drafted.
+
+
+## Campaign endpoint note
+
+The authored campaign closes on Friday 30 April 2027. This closes the current long-form story, not the neighbourhood simulation or the residents' lives. Free-roam and ordinary character routines continue beyond the authored close; no permanent life decision is imposed on Candy.
