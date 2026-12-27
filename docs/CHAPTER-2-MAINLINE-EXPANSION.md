@@ -758,136 +758,46 @@ The scene ends with the household returning to its evening. The neighbourhood di
 **Provisional window:** Friday 26 June, evening.  
 **Location:** Nayak home.  
 **Cast:** Rohan; other family members only if naturally present.  
-**Mainline role:** Give the peer friendship a distinct beat about reciprocity and unstructured time, separate from the optional group game-night logistics.
+**Mainline role:** Let Candy and Rohan share an activity without making Rohan responsible for hosting or Candy responsible for accepting every invitation.
 
-Rohan has a controller beside him, but the screen is paused. He is looking through a list of games and seems less interested in choosing one than in deciding what kind of evening he wants.
+Rohan has a controller beside him, but the screen is paused. He is scrolling through a list of games without choosing one.
 
-**ROHAN:** "I keep making plans that need a spreadsheet."
+**ROHAN:** I keep making plans that need a spreadsheet.
 
-I ask what he means.
+I ask what happened to the game night.
 
-**ROHAN:** "The game night. Who's coming, which game, how long everyone gets, what happens if someone doesn't like the first one. I thought I was making it easier. Then I spent the whole time checking whether everyone was having fun."
+**ROHAN:** Nothing happened. That's the problem. I planned it so carefully that I spent the whole evening checking whether everyone was having fun.
 
-He scrolls once, then puts the phone down.
+He puts the phone down.
 
-**ROHAN:** "I want to play something without being the person responsible for the evening."
+**ROHAN:** I want to play something without being the person responsible for the evening.
 
-He asks whether I feel like playing now. It is not an invitation to a large event. There is no list, no start time to announce, and no expectation that the evening has to become a regular plan.
+He asks whether I feel like playing now. It is not a group event. There is no list, no start time to announce and no expectation that the evening has to become a regular plan.
 
-If Candy accepts, Rohan chooses a game with a short first round. He explains the controls without assuming Candy knows them. When Candy makes a mistake, Rohan laughs, but he does not turn it into a lecture. If Candy wins, Rohan asks for another round. If Candy loses, he does not insist that they keep playing until the result changes.
+If Candy accepts, Rohan chooses a game with a short first round. He explains the controls without assuming I know them. When I make a mistake, he laughs, but he does not stop the game to explain every detail. If I ask for help, he shows me once and lets me try again.
 
-If Candy declines, Rohan accepts it and returns to browsing. The conversation still reaches its point; the friendship is not measured by whether Candy accepts every invitation.
+If Candy declines, Rohan accepts it and returns to browsing. The scene still advances through the conversation; the friendship is not measured by whether I accept every invitation.
 
 **CHOICE**
 
 - **Ask Rohan to choose the game.**  
-  He picks something he actually wants to play rather than the game he thinks will suit the largest group. He admits that he sometimes hides his own preference behind the word "everyone".
+  He picks something he actually wants to play rather than the game he thinks will suit the largest group. He admits that he sometimes hides his own preference behind the word *everyone*.
 
 - **Suggest taking turns choosing.**  
-  He likes the idea, but says it should remain a casual arrangement rather than a rule they have to remember. The next choice can be made when they feel like playing again.
+  He likes the idea, but says it should stay casual. The next choice can be made when they feel like playing again.
 
 - **Ask whether he misses the group nights.**  
-  He says he does. The problem was not the people; it was the feeling that every pause was his responsibility to fill. He wants to host sometimes, not every time.
+  He says he does. The problem was not the people; it was the feeling that every pause was his responsibility to fill.
 
 - **Say you would rather just talk tonight.**  
-  Rohan sets the controller aside. The conversation drifts to a game he used to play, a college friend who keeps recommending difficult titles, and the strange way people can spend twenty minutes choosing something and then play for only ten.
+  Rohan sets the controller aside. The conversation drifts to a game he used to play and a friend who keeps recommending difficult titles. Neither of us has to turn the evening into an activity.
 
-The scene ends without a promise to meet on a fixed evening. Rohan saves the game and leaves the controller where it is.
+If we play, the first round ends without either of us insisting on another. Rohan asks whether I want a rematch. I can say yes, suggest another game, or leave it there. He accepts the answer without trying to rescue the evening.
 
-**ROHAN:** "Next time we can play. Or not. It doesn't need a booking."
+**ROHAN:** I want people to feel welcome. I don't want them to feel trapped.
 
-The friendship becomes a little more comfortable because neither person has to turn a free evening into an obligation.
+He saves the game and puts the controller down. There is no promise to meet on a fixed evening. The friendship has room for another game, another conversation or a quiet night when neither of us feels like arranging anything.
 
-If we play, Rohan lets the first round finish without stopping to explain every mistake. When I ask about one control, he shows me once, then lets me try again. The game is not the point of the scene; it is a way for the two of us to share an activity without arranging an audience.
-
-After the round, Rohan asks whether I prefer games where the rules are clear from the start or games where you learn by trying. He has a preference, but he does not assume mine should match it.
-
-**ROHAN:** "I like knowing enough to start. I don't need to know every possible thing before I play."
-
-I say that sounds like the opposite of how he planned the group night.
-
-He laughs.
-
-**ROHAN:** "I know. I turned a casual evening into an event plan. I thought if I organised it properly, nobody would feel left out. Then I spent so much time managing the plan that I wasn't really there."
-
-He says he still wants people to feel welcome. He simply does not want every awkward pause to become his responsibility.
-
-**CHOICE — What would make a future game night easier?**
-
-- **Let people arrive and join without a fixed order.**  
-  Rohan says that works for games where the group can change naturally. He would still explain the rules, but he would not track everyone's turns like a tournament.
-- **Choose one game in advance and let people opt out.**  
-  He likes the clarity, provided nobody treats opting out as a problem.
-- **Have a smaller evening with only a couple of people.**  
-  He says he enjoys that too. A group is fun, but it is not automatically better.
-- **Don't plan another one yet.**  
-  Rohan agrees. He can decide later whether he wants to host again. He does not need to turn this conversation into a promise.
-
-If Candy declines to play, Rohan still shares the same thought while browsing the list. He is not disappointed or cold. The scene gives their friendship room to be ordinary.
-
-
-Rohan asks whether I think he should be more organised or less organised. I say maybe he should organise the parts that help and leave the rest alone.
-
-**ROHAN:** "That's annoyingly sensible."
-
-He laughs, then says he has a habit of treating a plan as a way to prevent disappointment. If he knows who is coming, what they will play and how long each round lasts, nobody has to feel awkward. But the plan cannot stop someone from arriving tired, changing their mind or wanting to watch instead.
-
-He says he would rather make it easy for people to join than make sure everyone participates equally.
-
-**CHOICE — What should a host be responsible for?**
-
-- **Making the invitation clear.** Rohan says that is fair; people should know what they are agreeing to.
-- **Making sure nobody feels pressured to play.** He says that matters more than making every person take a turn.
-- **Choosing something that can change when people arrive.** He likes that, provided the group knows the first choice is not permanent.
-- **Having a good time too.** Rohan says that may be the part he forgot. "If I'm hosting, I still get to be there."
-
-He asks whether I want another round. If I do, he plays without turning the result into a contest. If I do not, he saves the game. The friendship does not depend on a rematch.
-
-Rohan says he has noticed that when he hosts a group night, he sometimes forgets to ask whether he wants to play the game himself.
-
-**ROHAN:** "I end up watching everyone else have fun and checking whether I'm doing a good job."
-
-He says he likes being welcoming, but he also wants to enjoy the evening. He is learning that people can take responsibility for their own comfort. If someone does not like a game, they can say so. If someone arrives late, the group can make room without rebuilding the whole plan.
-
-I ask whether he would ever tell a guest that he wants to stop playing.
-
-He says yes. He does not think being a host means staying available until everyone else is finished. A good evening can end while people are still having a good time.
-
-He asks whether I want to choose the next game. If I do, he plays it with me. If I don't, he closes the list and we talk. The scene does not force a game choice or a future invitation.
-
-Rohan says he is learning that a good host does not need to fill every silence. Sometimes people are thinking about the game. Sometimes they are waiting for someone to finish a round. Sometimes they are simply comfortable.
-
-**ROHAN:** "I used to think a quiet room meant I had forgotten to do something."
-
-I ask whether he still feels responsible when someone is not having fun.
-
-He says he notices, but he no longer assumes the solution is to change everything. He can ask whether the person wants another game or would rather watch. He cannot make every person enjoy the same evening.
-
-He asks what I would do if I arrived at a gathering and did not want to play. I can say I would watch, talk or leave. Rohan says those are all normal choices.
-
-**ROHAN:** "I want people to feel welcome. I don't want them to feel trapped."
-
-He saves the game and puts the controller down. The friendship remains open without a fixed schedule.
-
-Rohan says he sometimes worries that if he stops organising the evening, people will think he has stopped caring about them.
-
-**ROHAN:** "I know that's not logical. But when you're the person who invited everyone, you feel responsible for the whole mood."
-
-He says he is learning that friendship does not require constant hosting. He can invite someone over, play a game, or spend time talking without turning it into a regular event. If someone is busy, they can meet another time.
-
-I ask whether he finds it difficult to let a plan change at the last minute.
-
-He says it depends on the plan. If he has prepared something complicated, it can be frustrating. If the plan is simple, a change is just a change.
-
-**CHOICE — What would Candy prefer?**
-
-- **A planned evening with a clear start.** Rohan says that can be comfortable when people know what to expect.
-- **A loose plan where people can arrive when they like.** He says that suits some groups better.
-- **A one-to-one game without a group.** He says he enjoys that too.
-- **No plan until both feel like playing.** He says that may be the easiest option.
-
-He smiles and puts the controller aside. They can decide another day.
----
 
 ## C2-27 — The rehearsal that can stop
 
