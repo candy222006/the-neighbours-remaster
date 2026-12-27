@@ -1,17 +1,20 @@
-## Current handoff override — 27 December 2026 (expanded mainline ensemble pass)
+## Current handoff override — 27 December 2026 (Chapter Two mainline expansion pass)
 
 - **Branch / PR:** `story/chapter-three-first-draft`, PR #224 (open, draft, unmerged).
-- **Campaign material:** seven master chapter scripts, 41 companion/expansion files across Chapters Two–Seven, and one campaign mainline expansion draft.
-- **Companion total:** 294 additional scenes / 96,834 raw words across 41 files. The mainline expansion draft has 17 candidate scenes and extended branches; use these as replacement/expansion candidates, not duplicate scenes.
-- **Aggregate first-draft benchmark:** exceeded in an earlier consistent recount (at least 118,261 working story-body words). This pass adds more master-script content; a full aggregate recount has not been rerun. The measure includes dialogue, choice text and stage directions, and excludes headings, metadata and integration notes. It is not proof of normal-route playtime.
-- **Current mainline estimate:** approximately **32,471 words** on Chapter One's shortest declared path, or **39,979 words** on its longest declared path (about 135–167 minutes at 240 wpm). This is an upper estimate because it includes choice branches and stage directions. The eight-hour normal-route target remains unmet.
-- **Chapter Three:** 13 main-story anchors / approximately 6,397 words. C3-06/C3-13 have missed-scene recaps; C3-17 completes Ananya's client-room handoff; C3-18 adds publication proof approval; C3-19 completes Isha's design proof; C3-20 gives Tara/Rohan's rehearsal a practical stopping point.
-- **Chapter Four:** 13 main-story anchors / approximately 5,605 words. Meera's paid assignment is a self-contained C4-04/C4-12/C4-20 progression; C4-07 is Lakshmi's walk; C4-13/C4-19 carry Deepa/Kavitha's school-community proposal to a draft format; C4-15 makes Nandini's project explanation accessible.
-- **Chapter Five:** 8 main-story anchors / approximately 3,710 words. C5-14's responsibility discussion and C5-17's attended/missed aftermath are mainline; no fixed rota, permanent host, caretaker or recurring event is created.
-- **Chapter Six:** 11 main-story anchors / approximately 4,403 words. C6-02/C6-04/C6-15 add seasonal continuations for Ananya, Devika and Meera; C6-05/C6-06 make both grandparents' memories mainline; C6-13 is the outing aftermath.
-- **Chapter Seven:** 12 main-story anchors / approximately 5,495 words. Ananya, Meera, Isha, Rohan, Tara, Deepa, Kiran and the grandparents each have distinct continuations across the chapter's weeks; the full cast is not gathered for a roll call.
-- **Scope:** screenplay and narrative-planning documentation only. No runtime scene keys, flags, schedules, resolver behaviour or save data changed. Chapters Three–Seven remain unimplemented.
-- **Next:** continue substantial mainline writing and route development. The current normal route remains below eight hours. Do not use free-roam, errands or repetitive padding to close the gap. No playthrough, Android validation or playtime result is claimed.
+- **Latest observed exact-head verification:** run #1621 passed on an earlier PR head. New Chapter Two commits have since advanced the branch; exact-head CI must be checked again. Do not claim that the current head has passed until the matching run is available.
+- **Campaign material:** seven master chapter scripts, 41 companion/expansion files across Chapters Two–Seven, the campaign mainline expansion draft, and the new Chapter Two mainline expansion document.
+- **Companion total:** 294 additional scenes / 96,834 raw words across 41 files. The separate campaign mainline expansion draft has 17 candidate scenes and extended branches; use as replacement/expansion candidates, not duplicates to stack.
+- **Chapter Two new draft:** `docs/CHAPTER-2-MAINLINE-EXPANSION.md` contains 26 provisional mainline scene candidates (C2-15–C2-40), approximately **23,968 scene-body words** across dialogue, stage directions and choice branches. These are not player-facing route words and are not included in the earlier aggregate recount. They are not implemented; windows, cast fallbacks and resolver priority remain provisional.
+- **Chapter Two duration target:** user-approved **5–6 hours of main authored story on a normal playthrough**, excluding free-roam, travel, everyday activities and optional encounters (72,000–86,400 player-facing words at 240 wpm). Current new draft is an initial pass and does not meet or verify the target. Deepen route content and measure the shortest coherent path; do not promote optional scenes or pad.
+- **Aggregate first-draft benchmark:** exceeded in an earlier consistent recount (at least 118,261 working story-body words) before the new Chapter Two expansion. The current aggregate has not been recounted. This measure includes dialogue, choice text and stage directions, excludes headings, metadata and integration notes, and is not proof of route playtime.
+- **Current whole-campaign mainline estimate before integrating the new Chapter Two draft:** approximately 32,471 words on Chapter One's shortest declared path, or 39,979 on its longest declared path (about 135–167 minutes at 240 wpm). This is an upper estimate including choice branches and stage directions. The eight-hour normal-route target remains unmet.
+- **Chapter Three:** 13 main-story anchors / approximately 6,397 words.
+- **Chapter Four:** 13 main-story anchors / approximately 5,605 words.
+- **Chapter Five:** 8 main-story anchors / approximately 3,710 words.
+- **Chapter Six:** 11 main-story anchors / approximately 4,403 words.
+- **Chapter Seven:** 12 main-story anchors / approximately 5,495 words.
+- **Scope:** screenplay and narrative-planning documentation only. No runtime scene keys, flags, schedules, resolver behaviour, save data, features or assets changed. Chapters Three–Seven remain unimplemented; C2-15–C2-40 are also not implemented.
+- **Next:** continue deepening the Chapter Two normal route towards its approved 5–6-hour target, then reconcile schedule/accessibility and measure the shortest route. No playthrough, Android validation or playtime result is claimed.
 
 ## Previous handoff update — 27 December 2026 (Chapter Two Kabir model-town scene)
 
