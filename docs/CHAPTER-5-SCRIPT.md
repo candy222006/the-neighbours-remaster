@@ -48,14 +48,23 @@ The emotional movement is **habit → friction → honest review → shared cont
 # ACT I — A TRIAL BECOMES A HABIT
 
 ## C5-01 — The thing people stopped noticing
-**Window:** Week One, early October.  
+
+**Window:** Week One, Saturday afternoon, 3 October 2026; main story anchor.  
 **Location:** Town square.  
-**Cast:** Ananya, Meera or Devika as available lead; Candy.  
-**Thread:** Shared-space review.
+**Cast:** Ananya, Meera and Devika only when each has been introduced and is scheduled around; at least one available resident leads the exchange. Candy.  
+**Thread:** A trial becomes familiar, but familiarity is not proof that every detail works.
 
-The square is being used. That is the first thing Candy notices. Someone has paused in the shade. A person crosses the open area without having to weave around anything. The place is not busy, but it no longer feels like an empty point on the map.
+The square is being used. That is the first thing Candy notices. Someone has paused in the shade. A person crosses the open area without having to weave around anything. A child changes direction near the bench. A resident sits for a few minutes, then leaves without speaking to anyone.
 
-A resident who took part in the Chapter Two discussion remarks that the arrangement has become familiar. That is useful, but it can also hide problems.
+The arrangement has become familiar enough that people no longer inspect it every time they pass. That is useful. It also means a small inconvenience could become part of the routine without anyone deciding that it should.
+
+If the Chapter Two outcome was **clear path**, the bench remains near the edge and the open route is easy to read. Ananya notices that people pass through without slowing down, but she wonders whether the sitting place is too far from the shade.
+
+If the outcome was **shade**, the bench remains in the shaded position with a clear approach. Meera notices that people use it for short pauses, but one person walks around the longer side rather than passing close to someone already seated.
+
+If the outcome was **compare**, the arrangement reflects the version the residents kept after trying both. Devika says the comparison helped them stop arguing from drawings alone, though it did not make every preference identical.
+
+If Candy chose to **observe**, the residents still made their own decision. The scene does not suggest that the arrangement waited for him or that he owes them a later contribution.
 
 **ANANYA:** The first week, everyone noticed every little thing. Now people just use the space.
 
@@ -63,14 +72,29 @@ A resident who took part in the Chapter Two discussion remarks that the arrangem
 
 **DEVIKA:** A trial is not a permanent agreement simply because people got used to it.
 
-The lead varies according to who is available and what Candy actually knows from Chapter Two. The scene does not replay the original debate. It asks whether anyone has noticed a practical issue worth reviewing.
+The lead asks Candy what he has noticed. The question is not a test and there is no expectation that he has been watching the square every day.
 
 **CHOICE**
-- Mention one specific detail from the earlier trial, only if Candy knows it.
-- Ask what has changed since the arrangement began.
-- Listen without offering a verdict.
+- **Mention one specific detail from the earlier trial, if you remember it.**  
+  Candy can mention the bench, the route or the way people arrived and left. The resident responds to the actual detail he names. If he does not remember, he can say so; nobody treats it as a failure.
+- **Ask what has changed since the arrangement began.**  
+  The resident points out one practical change that has emerged through ordinary use. It is not presented as a crisis or proof that the original choice was wrong.
+- **Ask whether anyone has found the arrangement inconvenient.**  
+  The resident says that nobody has raised a serious issue yet. That does not mean everyone uses the space in the same way; it means they have no reason to invent a complaint.
+- **Listen without offering a verdict.**  
+  The residents compare what they have noticed. Candy is allowed to understand the discussion without becoming its judge.
 
-The resident suggests that they ask a few regular users before deciding whether anything needs to change.
+Ananya says she had expected the first version of the arrangement to feel more finished. Meera says she is glad it does not. A photograph or a sketch can show where things are; it cannot show every reason someone chooses to sit, pass through or leave.
+
+Devika says the residents do not need to write a new rule because a chair moved a few inches. If a practical concern appears, they can describe it clearly and decide who is actually able to respond. She does not volunteer to keep a permanent record.
+
+They agree on a limited next step: keep using the square and pay attention to one specific question raised by the current layout. They do not call a new meeting yet. The open afternoon later in the chapter will be an opportunity to see the place in use, not a public test of Candy's Chapter Two decision.
+
+The resident turns back to the ordinary afternoon. Someone asks where the tea stall has moved its spare chairs. A child crosses the open strip again. The square is not waiting for another formal decision.
+
+**Continuity and outcome:** The scene preserves all four Chapter Two trial outcomes. It adds a review question, not a new layout choice or a replacement trial. Candy's memory is limited to scenes and outcomes actually established. No resident becomes a caretaker or organiser.
+
+
 
 ## C5-02 — Deepa does not want a rota
 **Window:** Week One, optional morning.  
@@ -334,18 +358,15 @@ She explains that her own family schedule is unpredictable. She can attend for p
 Ananya sends Isha one concise wording suggestion and leaves the design with her.
 
 ## C5-11 — The afternoon is not a stage
-**Window:** Week Four, main story anchor.  
+
+**Window:** Week Four, Saturday afternoon, before the open afternoon; main story anchor.  
 **Location:** Town square.  
-**Cast:** Ananya, Meera, Devika and other residents only if actually available; Candy.
+**Cast:** Ananya, Meera and Devika when scheduled and introduced; other residents only if independently available. Candy.  
+**Thread:** The residents settle the event's boundaries before they decide what to display.
 
-A few residents meet briefly to confirm the shape of the open afternoon. The plan is intentionally modest:
-- people may drop in and leave when they like;
-- no one is expected to perform or display work;
-- any practical maintenance concern is recorded and referred to the right person;
-- any plants or shared materials are offered voluntarily;
-- no single resident is responsible for the whole event.
+A few residents meet briefly at the square to confirm the shape of the open afternoon. They have heard different suggestions. Someone would like more seating. Someone else thinks the space should remain open. A few people are interested in bringing something small to show; others would rather arrive, talk for ten minutes and go home.
 
-The Chapter Two trial outcome changes the details of the conversation. The scene should recognise the existing arrangement and ask what needs adjusting, not reopen every old argument.
+The Chapter Two trial outcome remains visible in the arrangement. They do not move everything back to the beginning or reopen the original debate. They are deciding how to use the space for one afternoon without turning that afternoon into a permanent programme.
 
 **DEVIKA:** We should be precise about what this afternoon is not.
 
@@ -355,32 +376,71 @@ The Chapter Two trial outcome changes the details of the conversation. The scene
 
 **DEVIKA:** Good. That removes most of the language people usually put on invitations.
 
+Ananya has a short list of possible additions. Meera asks which ones are actually needed for people to enjoy the afternoon. Devika points out that a list of tasks can make a casual invitation sound like a volunteer contract.
+
+They settle five boundaries:
+- people may drop in and leave when they like;
+- no one is expected to perform, display work or bring anything;
+- any practical maintenance concern is recorded and referred to the right person;
+- plants or shared materials are offered voluntarily and only when the person bringing them is comfortable;
+- no single resident is responsible for the whole event.
+
+The details vary with the Chapter Two outcome. If the clear-path arrangement was chosen, they keep that route open and place anything brought to the square outside it. If the shade arrangement was chosen, they preserve the shaded sitting place and make sure people can approach it without squeezing past one another. If the residents compared layouts, they use the version they actually kept. If Candy observed rather than participating, the residents explain only the current arrangement; they do not ask him to defend a choice he did not make.
+
 **CHOICE**
-- Suggest keeping the plan small and reversible.
-- Ask who will be responsible for the practical concerns.
-- Say little and let the residents settle the plan.
+- **Suggest keeping the plan small and reversible.**  
+  Ananya agrees that the afternoon should not create new permanent furniture or a recurring schedule. She asks the others to keep any additions easy to remove.
+- **Ask who will be responsible for practical concerns.**  
+  Devika says the person who notices a concern can report it through the appropriate route. Nobody is on duty, and no one is promising to repair anything.
+- **Ask whether people can bring something without agreeing to stay.**  
+  Meera says yes. Bringing a plant, print or instrument does not make someone responsible for the whole afternoon.
+- **Say little and let the residents settle the plan.**  
+  The residents continue their discussion. Candy is not required to provide the deciding opinion.
 
-The residents agree on the broad shape. Any specific task is accepted by a named volunteer only if that person is present and agrees. Candy is not assigned a role by default.
+Ananya asks whether they should announce a timetable. Devika says a simple start window is enough. If they schedule every contribution, people will feel they have missed something by arriving late. Meera suggests that the gathering can have a clear beginning without a formal programme.
 
----
+They also decide what not to promise. There will be no fixed host, no public sign-up sheet, no group photograph requirement, no repair demonstration and no expectation that the same residents will repeat the work next month. If someone offers to bring something, the offer is specific to that afternoon.
 
-# ACT III — THE DAY ITSELF
+A resident who has been listening says that sounds less organised than the first draft. Devika replies that it is more honest about what people can actually offer.
+
+The residents agree on the broad shape. Any specific task is accepted by a named volunteer only if that person is present and agrees. Candy is not assigned a role by default. The event has enough structure to be understandable and enough freedom to remain ordinary.
+
+**Continuity and outcome:** The open afternoon reflects the actual Chapter Two arrangement and the player's known contributions. It is one optional community gathering, not a recurring event or a new system. Attendance and props remain conditional on established choices.
+
+
 
 ## C5-12 — Before anyone arrives
-**Window:** Open-afternoon day, main story anchor.  
+
+**Window:** Open-afternoon day, Saturday afternoon; main story anchor.  
 **Location:** Town square.  
-**Cast:** Candy; one or two residents who volunteered and are actually present.
+**Cast:** Candy; one or two residents who volunteered and are actually present.  
+**Thread:** The player arrives before the gathering has become a crowd, and decides how much to take part.
 
-The square is quiet. A few things have been placed where people can see them: a small display of plants if Deepa or Ajji chose to bring them, Isha's simple notice, perhaps Meera's photographs of the empty space if she decided to take them. The scene must not materialise props from optional scenes the player missed.
+The square is quiet. The ordinary arrangement is still recognisable. A few things have been placed where people can see them: a small display of plants if Deepa or Ajji chose to bring them, Isha's notice if she completed it, and perhaps Meera's photographs of the empty space if she decided to take them. Nothing appears simply because it would make the scene look more complete.
 
-A resident asks whether Candy can help move one light item. If no one has asked him, he is free to arrive and look around.
+A resident is checking that the clear route remains open. Another is placing a light item on a table. They are not rushing. The first people are expected to arrive over a broad window, not at one exact minute.
+
+Candy can see the difference between preparation and a performance. There is no stage, no microphone check, no row of chairs facing a single point. The space has been left open so people can decide where to stand or sit.
+
+A resident asks whether Candy can help move one light item. If nobody has asked him, he is free to arrive and look around.
 
 **CHOICE**
-- Help with the small task.
-- Ask whether everything is ready.
-- Find a place to stand and watch people arrive.
+- **Help with the small task.**  
+  The owner tells Candy where the item belongs. It takes a moment, and the task ends there. Helping does not make him responsible for the rest of the setup.
+- **Ask whether everything is ready.**  
+  The resident checks the route and the table, then says they are ready enough. Anything else can be handled if a real need appears.
+- **Find a place to stand and watch people arrive.**  
+  Candy stays near the edge. The first arrivals can greet him or pass by without being drawn into a conversation.
 
-No time-consuming chore chain is created. The setup takes a few minutes in story time.
+If the player chose to observe the Chapter Two trial, the scene does not frame this small act of help as a reversal of that choice. Candy can still choose to help today, or not. If he was deeply involved in the earlier trial, the residents do not automatically assume he will take charge again.
+
+The first person to arrive is not announced. Someone comes from the market side, pauses to read the notice, and asks whether they can leave before the afternoon ends. The resident says of course. Another person arrives carrying nothing. They are welcomed just the same.
+
+The gathering begins without a speech. Candy has not been asked to introduce it, explain the trial or tell people what they should do. The space is ready for ordinary use.
+
+**Continuity:** Only props and volunteers established by earlier scenes may appear. Candy's choice here is local to this afternoon and creates no standing responsibility.
+
+
 
 ## C5-13 — People arrive in their own time
 **Window:** Same afternoon, main story anchor.  
@@ -510,9 +570,11 @@ They notice that different kinds of work supported the same afternoon without be
 The scene can vary based on who is actually present and which choices occurred. No one is credited for work they did not do.
 
 ## C5-16 — Packing away
-**Window:** Same afternoon, late.  
+
+**Window:** Same afternoon, late; main story anchor.  
 **Location:** Town square.  
-**Cast:** Available residents; Candy.
+**Cast:** Available residents; Candy.  
+**Thread:** The gathering ends by returning ownership to the people who brought things.
 
 The gathering winds down without a formal closing. A few residents put away what they brought. Someone leaves early. One person stays to finish a conversation. Any borrowed equipment is returned to its owner.
 
@@ -525,27 +587,24 @@ Ananya asks whether the arrangement should be returned exactly to its previous p
 A resident who has to leave early says goodbye while others are still talking. Nobody asks them to wait for a group photograph. Another resident stays for a few more minutes, then leaves too.
 
 **CHOICE**
-- Help put away one item.  
+- **Help put away one item.**  
   The task is small and specific. The owner tells Candy where it belongs, and the work is finished without creating a new responsibility.
-- Say goodbye and head home.  
+- **Say goodbye and head home.**  
   The residents respond naturally. Nobody asks Candy to stay until the last item is moved.
-- Stay for the last conversation.  
+- **Stay for the last conversation.**  
   The conversation is about an ordinary detail from the afternoon, not a formal review. When it ends, the remaining residents leave in their own time.
-
-The square looks much as it did before. The difference is not a new structure or a permanent programme. People have spent an afternoon using the place, noticed what worked and left it ready for ordinary use.
-
-**CHOICE**
-- Help put away one item.
-- Say goodbye and head home.
-- Stay for the last conversation.
 
 If Candy helps, the task is small and bounded. Nobody says the whole event would have failed without him.
 
 A resident observes that the square looks much the same as it did before. Another replies that perhaps that is a good sign: the point was to use the place, not transform it into a monument to the afternoon.
 
----
+The last table is cleared. The plants return to the people who brought them, the borrowed equipment goes home with its owners, and the notice is taken down or saved according to Isha's choice. No one stays behind to guard the square. The residents leave in their own time.
 
-# ACT IV — WHAT CONTINUES
+Candy can see that the afternoon has ended without needing a final group photograph or a vote on whether it was a success. The square is ready for ordinary use again.
+
+**Continuity:** The player's selected closing action is the only one used; the choice is not repeated. Attendance, props and borrowed equipment must follow the established event state. No new caretaker or recurring event is created.
+
+
 
 ## C5-17 — The day after
 **Window:** Following morning, main story anchor.  
@@ -676,32 +735,45 @@ Tara and Rohan discuss the open afternoon. If Tara's group played, they talk abo
 Their lives continue beyond the square.
 
 ## C5-20 — The work between us
-**Window:** Sunday night, 30 November 2026.  
+
+**Window:** Monday night, 30 November 2026; chapter close.  
 **Location:** Grandparents' home, veranda.  
-**Cast:** Ajja, Ajji; Candy.
+**Cast:** Ajja, Ajji; Candy.  
+**Thread:** The square returns to ordinary life, and Candy can recognise what the residents chose to leave unfinished.
 
 The evening is calm. The square is no longer being discussed every day. It has returned to being part of the neighbourhood rather than the subject of every conversation.
 
-Ajja asks whether Candy thought the open afternoon was worthwhile.
+Ajja asks whether Candy thought the open afternoon was worthwhile. He does not ask for a report. He wants to know what Candy took from it.
 
 **CHOICE**
-- Say it helped people notice how the space is used.
-- Say the best part was that nobody had to stay.
-- Say it was a pleasant afternoon, nothing more.
-
-Ajja nods.
-
-**AJJA:** That is usually how useful things become ordinary.
+- **Say it helped people notice how the space is used.**  
+  **AJJA:** That is useful. People can notice different things without needing the same conclusion.
+- **Say the best part was that nobody had to stay.**  
+  **AJJA:** Then people were able to come honestly. They did not have to pretend they had an empty afternoon.
+- **Say it was a pleasant afternoon, nothing more.**  
+  **AJJA:** That is enough. Not every pleasant thing has to become a project.
 
 Ajji says she may share another cutting next season, but only if she has enough to spare. Candy can ask whether she has chosen one. She says not yet.
 
-The residents' notes have been shortened. They keep the clear route and flexible seating arrangement, but do not add a fixed duty roster or promise another open afternoon immediately. Deepa is willing to care for the plants she brought, not every plant someone might add. Kiran can point out a maintenance concern, but qualified repair remains a separate responsibility. Ananya can revise the layout if actual use reveals a problem. None of those offers makes one resident responsible for the whole square.
+If Candy attended C5-21 or received its outcome through a conversation that was actually established, he can mention the residents' decision to keep the arrangement as it is or try one small reversible change. If he missed it, he does not know the details. Ajja says he has heard the residents are letting the space settle, but does not claim to know which suggestion was chosen.
 
-**CANDY (thought):** I used to think doing something together meant everyone had to do the same thing. This afternoon had worked because people brought different amounts of time, attention and effort. Some came. Some helped. Some left. The place stayed shared.
+The residents' notes have been shortened. They keep the clear route and flexible use of the space, but do not add a fixed duty roster or promise another open afternoon immediately. Deepa is willing to care for the plants she brought, not every plant someone might add. Kiran can point out a maintenance concern, but qualified repair remains a separate responsibility. Ananya can revise the layout if actual use reveals a problem. None of those offers makes one resident responsible for the whole square.
 
-The chapter ends with the shared space remaining resident-owned and imperfect. No final declaration is made that the neighbourhood has solved community life.
+The note distinguishes what they are keeping, what they are trying temporarily if the residents chose that route, and what remains undecided. Devika is not expected to keep updating it. The residents can revisit a specific concern if one actually appears.
 
----
+**AJJA:** So they decided not to add everything people suggested.
+
+**CANDY:** They left some things open.
+
+**AJJA:** That's often more useful than pretending the first answer is permanent.
+
+Ajji says she likes that the square is still a place people can use without checking a calendar. She does not want every afternoon to become an organised activity. Ajja agrees, though he says he would go if someone invited him for a walk.
+
+**CANDY (thought):** I used to think doing something together meant everyone had to do the same thing. The afternoon had worked because people brought different amounts of time, attention and effort. Some came. Some helped. Some left. The place stayed shared.
+
+The chapter ends with the shared space remaining resident-owned and imperfect. The residents have made one bounded decision and left the rest open. There is no final declaration that the neighbourhood has solved community life, and no promise that the same people will organise another afternoon.
+
+
 
 ## Main-story accessibility additions
 
