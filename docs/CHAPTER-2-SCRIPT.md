@@ -104,7 +104,7 @@ The dates below are intended anchors. During implementation, availability window
 | Mon 15 Jun, evening | C2-29 — The edge of the shade | Candy notices a brief pause beneath the tree without turning it into another Ananya design conversation. |
 | Tue 16 Jun, morning | C2-16 — The route people take | Basavaraj explains route choices according to the traveller's actual needs. |
 | Tue 16 Jun, afternoon | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
-| Wed 17 Jun, morning | C2-50 — The list Ajji already knows | A shared market outing shows Ajji's ordinary judgement and Candy's changing childhood familiarity. |
+| Sat 20 Jun, morning | C2-50 — The list Ajji already knows | A shared market outing shows Ajji's ordinary judgement and Candy's changing childhood familiarity, ahead of the afternoon square conversation. |
 | Wed 17 Jun, morning | C2-17 — A photograph can wait | Meera's first-meeting recovery or an established conversation frames photography and consent. |
 | Thu 18 Jun, morning | C2-42 — The shade changes before the day does | Deepa's plant, shade and children's-use perspective; no gardening duty is created. |
 | Thu 18 Jun, afternoon | C2-49 — The page before the notice | Isha's design approach is introduced before the later notice test. |
@@ -1046,7 +1046,7 @@ The town is beginning to feel less like a map I have to memorise and more like a
 
 ## C2-17 — A photograph can wait
 
-**Provisional window:** Wednesday 17 June, morning.  
+**Provisional window:** Saturday 20 June, morning.  
 **Location:** Green path, where Meera is scheduled to look for local details and natural light.  
 **Cast:** Meera when the first-meeting recovery or an earlier introduction makes her present; otherwise Candy alone.  
 **Mainline role:** Establish what a photograph can document, what it cannot prove, and why consent is separate from support for the shared-space trial. Keep the scene reachable if Candy missed Meera's first Chapter One introduction.
