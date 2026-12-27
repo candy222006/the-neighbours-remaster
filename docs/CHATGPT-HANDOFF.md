@@ -1584,3 +1584,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **C2-04:** preferred optional window is Wednesday 17 June evening. Tuesday 16 June and Friday 19 June evenings are occupied by mainline scenes C2-56 and C2-48 respectively; the optional plant scene must not displace them.
 - **C2-13:** optional callbacks cannot pre-empt C2-37 on Saturday evening or C2-32 on Sunday evening. If no independent period is available, the callback is missed.
 - **Reason:** the normal route must preserve the mainline story and residents' actual plans; optional exposition is never worth breaking a schedule or inventing an extra appearance.
+
+
+## Current handoff override — 27 December 2026 (Kabir scene distinction)
+
+- **C2-20:** remains the mainline road-turn test with Kiran asking questions.
+- **C2-41:** rewritten as an optional later bus-stop/waiting-path decision with Deepa and Kabir. If C2-20 was missed, it supplies a short recovery; if seen, it advances the model rather than repeating the road-width issue.
+- **Route:** C2-41 remains an optional alternative to C2-28's Sunday-morning green-path segment, not an extra mandatory stop.
+- **Files:** `docs/CHAPTER-2-SCRIPT.md`, `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md`, this handoff.
