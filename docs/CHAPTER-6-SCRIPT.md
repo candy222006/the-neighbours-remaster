@@ -673,17 +673,15 @@ The chapter ends without declaring a permanent new family ritual. The next chapt
 
 ## Main-story accessibility additions
 
-- C6-05 and C6-06 are now main-story anchors, making Ajji's and Ajja's distinct memories accessible without optional-scene completion.
-- C6-07 now contains the joint conversation and the actual decision to choose one short outing together.
-- C6-13 is now a main-story anchor with an outcome that does not depend on Candy attending C6-12.
+- **C6-02 (Ananya), C6-04 (Devika) and C6-15 (Meera)** are main-story anchors, providing distinct seasonal continuations without assuming a shared holiday observance or a new family event.
+- **C6-05 and C6-06** are main-story anchors, making Ajji's and Ajja's different memories accessible without optional-scene completion. C6-05 uses an old photograph as a prompt but does not invent its date or location.
+- **C6-07** contains the joint conversation and the actual decision to choose one short outing together.
+- **C6-11–C6-13** carry the outing decision, conditional outing and self-contained outcome check. Candy's attendance does not determine whether the grandparents' day matters; postponement due to weather remains a valid outcome.
+- **C6-16** is the main-story chapter close. It carries forward only the outing and memories actually established and does not impose a new annual ritual.
+- **C6-08, C6-09, C6-10 and C6-14** remain optional. They do not gate the central grandparents' arc or require every household to share one holiday schedule.
 - The grandparents' outing remains a single chosen event, not a recurring schedule or a test of Candy's attendance.
 - These are screenplay-only changes. Exact runtime scene keys, date windows, attendance gates and resolver priority remain for the later integration pass.
 
-## Main-story accessibility additions
-
-- C6-02 (Ananya), C6-04 (Devika) and C6-15 (Meera) are now main-story anchors, providing distinct seasonal continuations without assuming a shared holiday observance or a new family event.
-- C6-08 (Nandini's own plans), C6-14 (Devika's later quiet evening) and the other character-specific seasonal scenes remain optional.
-- These additions do not change existing family-call stages, schedules or relationships. They are screenplay-only; runtime scene keys and availability gates remain for later integration.
 
 ## Outcome and continuity ledger
 
