@@ -2299,7 +2299,7 @@ function enterNeighbourHome(home: NonNullable<ReturnType<typeof neighbourHomeAtL
   }
   activeNeighbourVisit = result.state;
   neighbourHomeActionFeedback = null;
-  state.flags.push(visitPrefix + result.state.visitNumber);
+  state.flags.push('neighbour-home-visit:' + home.homeId + ':' + result.state.visitNumber);
   state.world = travelToPlace(state.world, home.locationId);
   if (!state.flags.includes('visited-neighbour-home:' + home.homeId)) {
     state.flags.push('visited-neighbour-home:' + home.homeId);
