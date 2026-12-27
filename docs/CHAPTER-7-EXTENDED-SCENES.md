@@ -1,5 +1,22 @@
 # Chapter Seven — Extended Story Scenes
 
+## Integration status — 27 December 2026
+
+- **C7-X01** is integrated into C7-01 as the ordinary-house opening.
+- **C7-X02** is integrated conditionally into C7-02 only when the earlier room project was actually completed and put into use.
+- **C7-X03** is integrated into C7-03's evolving photo-folder thread.
+- **C7-X06** is integrated into C7-07's decision not to host a game night every week.
+- **C7-X07** is integrated into C7-08's larger-role question and Tara's rehearsal arrangement.
+- **C7-X08** is integrated conditionally into C7-05 when Isha's earlier project was completed.
+- **C7-X09** is integrated into C7-17 as ordinary use of the square after the Chapter Five gathering.
+- **C7-X12, X13 and X16** are consolidated into C7-18 (Candy's final afternoon) and C7-19 (the separate evening close).
+- **C7-X15** is integrated into optional C7-16, which selects a familiar place from actual visit history.
+- **C7-X04, X05, X10, X11 and X14** remain optional or unintegrated; they must not be stacked as extra mandatory encounters or used to create unsupported character knowledge.
+- These are selective integrations, not extra scene triggers. The campaign's final day is split into an afternoon scene and an evening scene so no scene crosses a world-period advance.
+
+---
+
+
 **Status:** Additional first-draft screenplay material. Not locked canon and not implemented.
 **Campaign window:** 1 February–30 April 2027.
 **Perspective:** First-person Candy POV.
