@@ -1163,9 +1163,21 @@ test('economy purchases validate funds, update inventory and preserve a transact
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
   const interactionUrl = 'data:text/javascript;base64,' + Buffer.from(interactionJavascript).toString('base64');
+  const marketSource = await readFile(new URL('../src/world/market.ts', import.meta.url), 'utf8');
+  const pharmacySource = await readFile(new URL('../src/world/pharmacy.ts', import.meta.url), 'utf8');
+  const marketJavascript = ts.transpileModule(marketSource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const pharmacyJavascript = ts.transpileModule(pharmacySource, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const marketUrl = 'data:text/javascript;base64,' + Buffer.from(marketJavascript).toString('base64');
+  const pharmacyUrl = 'data:text/javascript;base64,' + Buffer.from(pharmacyJavascript).toString('base64');
   const linkedSource = source
     .replace("import type { EconomyState, StoreItem } from './types';", '')
-    .replace("from '../world/interactions'", "from '" + interactionUrl + "'");
+    .replace("from '../world/interactions'", "from '" + interactionUrl + "'")
+    .replace("from '../world/market'", "from '" + marketUrl + "'")
+    .replace("from '../world/pharmacy'", "from '" + pharmacyUrl + "'");
   const javascript = ts.transpileModule(linkedSource, {
     compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
   }).outputText;
