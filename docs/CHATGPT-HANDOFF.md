@@ -1,3 +1,20 @@
+## Current handoff override — 28 December 2026 (campaign-wide sparse-choice consolidation)
+
+- **User direction:** only a few consequential story choices per chapter; ordinary conversations should not repeatedly interrupt the story with response menus, and missing an optional conversation must not hide mainline content.
+- **Choice cadence target:** Chapters One–Seven = **4 / 7 / 3 / 3 / 2 / 3 / 4** major story/dialogue moments. Chapter Two is the longer two-week chapter. Ordinary activity choices (where to go, whether to attend, what to do with free time) remain life-simulation agency and are not counted as major dialogue choices.
+- **Chapter One:** added the four-choice editorial map: gathering participation, resident-led task, group-support response, closing reflection. The Sunday family/solo/home route remains an activity decision. Flagged the oversized Sunday callback hub (up to seventeen optional callbacks) for later conversion into a small number of earned, naturally surfaced details rather than a large menu. The existing Chapter One runtime still contains many extra choice arrays; no runtime source was changed in this pass.
+- **Chapter Two:** seven major moments remain: C2-01, C2-12, C2-28, C2-43, C2-47, C2-58, C2-60. Secondary prompt-like dialogue in C2-22, C2-43, C2-44, C2-46, C2-47 and C2-49 was converted into continuous authored conversation. Remaining FLOWING DIALOGUE VARIATIONS labels are author-only alternatives, never player prompts. C2-26's game/talk/leave is optional activity flow, not another major story choice.
+- **Chapter Three:** exactly three player-facing choice moments (C3-09, C3-11, C3-12). All routine dialogue variants were rewritten as continuous scenes. C3-11 stores one framing memory and C3-17 uses only its matching conditional callback. Sixteen designated main-story sections total approximately **12,493 all-branch scene-body words**, including mutually exclusive branches and stage directions; this is not a route count or verified playtime.
+- **Chapter Four:** three major choices remain. Ordinary prompts in C4-01, C4-07, C4-15, C4-18 and C4-20, plus post-choice variants in C4-04 and C4-17, were converted into continuous dialogue.
+- **Chapter Five:** two major choices remain. Secondary prompts in C5-14, C5-17, C5-20 and C5-21 were converted; C5-13's choice of where to spend time is ordinary gathering/activity freedom.
+- **Chapter Six:** three major choices remain. Secondary prompts in C6-04, C6-05, C6-06, C6-07 and C6-11 were converted.
+- **Chapter Seven:** four major choices remain. Secondary prompts in C7-09, C7-10, C7-12 and C7-15 were converted. The C7-15 invitation is an optional encounter, not a relationship gate.
+- **Writer-only variants:** remaining FLOWING DIALOGUE VARIATIONS labels in Chapters Two and Four–Seven must be folded into authored conversation during integration; they must never render as player-choice menus.
+- **Updated story/design files:** docs/CHAPTER-1-SCRIPT.md, docs/CHAPTER-2-SCRIPT.md, docs/CHAPTER-3-SCRIPT.md, docs/CHAPTER-4-SCRIPT.md, docs/CHAPTER-5-SCRIPT.md, docs/CHAPTER-6-SCRIPT.md, docs/CHAPTER-7-SCRIPT.md, docs/GAME-DESIGN.md, docs/NARRATIVE-ROUTE-ACCESSIBILITY-MATRIX.md and this handoff. Latest content commit before this handoff update: ba2daeb6e35f65a25301545978b38dfffb357fcc.
+- **Scope:** narrative/design documentation only. No gameplay systems, runtime choice resolver, save behaviour, assets, tests, Android build, APK, device test or playthrough changed/performed. Chapter One's runtime remains to be consolidated later; do not claim the campaign-wide target is already implemented in the game.
+- **Next:** resume meaningful mainline expansion and the consolidated stateful route audit. Do not review Mira's feature/system work until Candy explicitly asks after story completion.
+
+
 ## Verification snapshot — 28 December 2026
 
 - PR #224 remains **open, draft and unmerged** against main.
