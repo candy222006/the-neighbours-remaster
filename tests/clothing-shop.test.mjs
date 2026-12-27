@@ -76,5 +76,7 @@ test('clothing shop UI remains first-person and sends purchases to wardrobe rath
   assert.match(main, /purchaseClothingOutfit\(state\.economy, state\.wardrobe, selectedClothingOutfitId\)/);
   assert.match(main, /state\.wardrobe = result\.wardrobe/);
   assert.match(main, /state\.economy = result\.economy/);
+  assert.match(main, /selected\.id === 'clothing-shop' && canVisitClothingShop/);
+  assert.match(main, /openClothingShop\(\$<HTMLButtonElement>\('#map-button'\)\)/);
   assert.doesNotMatch(main, /state\.economy\.inventory\[.*clothing/);
 });
