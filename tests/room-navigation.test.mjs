@@ -108,6 +108,7 @@ test('the six principal-house directory stays aligned with authored homes and re
         residentIds: (residents ?? '').replace('[', '').split(',').map(value => value.trim().replaceAll("'", '')).filter(Boolean)
       };
     });
+  assert.deepEqual(scheduledHomes.map(entry => entry.homeId), ['ananya-home', 'meera-home', 'devika-home', 'shetty-home', 'nayak-home']);
 
   for (const house of neighbours.PRINCIPAL_HOUSES) {
     assert.ok(house.residentIds.length > 0, house.id + ' must list its residents');
