@@ -3774,3 +3774,67 @@ Chapter Two is not ready to call playable until:
 **Production note:** This is a substantial script draft. It is not an assertion that Chapter Two has been implemented or that the dates are final. The next task is to reconcile every proposed availability window against the live schedules, resolve collisions, then implement a small playable slice with tests before expanding the rest.
 
 
+
+
+## C2-59 — The work she hasn't agreed to
+
+**Provisional window:** Wednesday 24 June, morning.  
+**Location:** Green path.  
+**Cast:** Meera, scheduled at the green path on Wednesday morning; Candy.  
+**Mainline role:** Show Meera's independent freelance life outside the shared-space photographs. She has a client request that changes the agreed scope. Candy may listen or offer a reaction, but Meera makes the professional decision herself. This scene does not turn the neighbourhood photo record into paid client work.
+
+Meera is standing near the low wall with her camera bag open beside her. She has taken a few photographs of the leaves where the morning light breaks through, but the camera is resting in her lap. Her phone vibrates.
+
+She reads the message, then reads it again.
+
+**MEERA:** I thought this job was finished.
+
+I ask what happened.
+
+She shows me the message, keeping the client's name and the actual photographs turned away. The original agreement was for a small set of images. The client now wants several additional frames, with a much earlier delivery, and has asked whether Meera can include them without changing the fee.
+
+**MEERA:** It's not an unreasonable thing to ask. They can ask. I just haven't agreed to it.
+
+She explains that the extra images are not simply a matter of pressing the shutter a few more times. They would require another visit, different lighting and another round of editing. The original delivery is already prepared. If she accepts the new request as written, she will have to rearrange work she has already promised to someone else.
+
+**MEERA:** Freelance work gives me freedom over what I take on. It also means I have to notice when a small request has quietly become a different job.
+
+She is not angry. She likes the client and the original assignment. She is deciding how to answer without making the conversation unnecessarily difficult.
+
+**CHOICE — What do you ask her?**
+
+- **Ask whether she actually wants to do the extra work.**  
+  Meera looks at the message again. She says she might enjoy the additional photographs, but not on the requested timeline. She wants to keep the assignment if the client can agree to a separate delivery date and fee. The decision becomes less about pleasing the client and more about whether the work is worth taking on.
+
+- **Ask what the extra images would involve.**  
+  She explains that the client wants a different set of angles, not minor corrections to the existing photographs. She would need to return to the location and plan the light again. Saying that clearly helps her see why the request is a new piece of work rather than a small adjustment.
+
+- **Suggest she explain the original agreement and offer a revised scope.**  
+  Meera nods. She says she can reply with what was included, what the new request would add, and the earliest realistic delivery date. If the client wants the extra work, they can decide whether the revised arrangement suits them.
+
+- **Tell her she can decline if the new terms do not work.**  
+  She smiles. **MEERA:** I can. I don't need to make it sound like a dramatic refusal, either.  
+  She decides to keep the original delivery as agreed and say that she cannot take on the additional images at that deadline. She will not apologise for work she never accepted.
+
+Meera puts the phone down and opens her notebook. She writes two short lines: what was included in the original assignment, and what the new request would require. She does not draft a long explanation or ask Candy to approve the wording.
+
+**MEERA:** I used to think being easy to work with meant saying yes quickly. It mostly means being clear before either person gets annoyed.
+
+If Candy suggested a revised scope, she drafts a concise reply that separates the original delivery from the extra work and offers a new timeline. If he suggested declining, she writes a polite refusal while confirming that the original images will still be delivered as agreed. If he asked whether she wanted the extra work, she decides after looking at the time it would take. The client can accept the revised terms or leave the original agreement unchanged.
+
+She sends the reply only when she is comfortable with it. She does not wait for an answer before returning to the photographs she came here to take.
+
+I ask whether she ever misses having a fixed job.
+
+**MEERA:** Sometimes. Mostly when an invoice is late or three people decide the same week is urgent. But I like choosing what I look at. I like that a job can take me somewhere I wouldn't have gone otherwise.
+
+She lifts the camera and checks the green path again. A person walks past the far end of the wall, outside the frame. Meera waits until the path is clear, then takes a photograph of the light on the leaves. She is not collecting evidence for the square or trying to turn the morning into a client deliverable. It is a photograph she wanted to make.
+
+**MEERA:** This one doesn't need to be useful to anybody.
+
+She shows me the screen. The image is simple: the wall, the leaves and a patch of sunlight that will move before the afternoon. She does not ask whether it is good. She puts the camera away when she is ready.
+
+The client may reply later. The original work remains on schedule, and the extra request has a clear answer. Meera has not solved anyone else's problem; she has decided what work she is willing to accept.
+
+**Continuity:** This is Meera's independent freelance-work decision, separate from the neighbourhood photo record. No client identity, fee, deadline or future contract is fixed beyond the terms she is considering. Candy's response is informal conversation, not professional advice or approval. The shared-space photographs remain governed by their separate consent and editorial rules.
+
