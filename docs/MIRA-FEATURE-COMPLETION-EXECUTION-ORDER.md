@@ -252,3 +252,8 @@ A fresh comparison against the current plan baseline `c826c4c301bae658492c2b7e5f
 
 
 - PR #261 exact-head Verify #52128708569 has started. Dependency installation completed; story/relationship validation is running, with type-check and production build pending. The PR remains open/draft/mergeable. Do not treat it as verified until the run completes successfully on exact head `d501f4387f911b8a81e555f673e6613743e58eae`.
+
+
+- PR #261's initial exact-head build exposed a TypeScript widening issue in the destination lookup object. The lookup was changed to a const-literal map; corrected exact head `df5ead4854be4adebee7190e6abde1487b635c23` passed Verify run #52128924457 (all 460 tests, story/relationship validation, type-check and production build succeeded). PR #261 remains open/draft and mergeable.
+- Opened fresh-main boutique replacement PR #262 from the current wardrobe/Mitra foundation. It ports the three premium complete outfits, boutique-only atomic purchases, a registered daytime destination and a separate showroom UI from stale #186, without touching the old #186/#191 branches. Exact head `62f6b83fefc8865090e8888f9be5e9a55c3504d9`; Verify #52129214157 is in progress. PR #262 is open/draft/mergeable.
+- Audited the remaining #188-dependent PRs: #193 barber, #195 boating and #198 mall. Their dedicated source modules do not exist on current main, so these are genuinely unported feature slices rather than duplicates. All three depend on the old #188 public-place stack; port them only after the fresh-main discovery foundation is reviewed, preserving their existing tests and avoiding blind rebase.
