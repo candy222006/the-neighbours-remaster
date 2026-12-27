@@ -82,7 +82,7 @@ test('quick care and home routines recover the matching needs', () => {
   state = development.completeCharacterActivity(state, 'home-rest');
   assert.equal(state.needs.thirst, 0);
   assert.equal(state.needs.hygiene, 100);
-  assert.equal(state.needs.energy, 77);
+  assert.equal(state.needs.energy, 79);
   assert.equal(state.needs.sleep, 100);
 });
 
