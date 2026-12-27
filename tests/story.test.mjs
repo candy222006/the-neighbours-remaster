@@ -1962,8 +1962,9 @@ test('active neighbour-home visits survive save-slot reloads without bypassing r
 
 test('entering a neighbour home records the visit number using the household-specific history key', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /const visitNumber = getNextNeighbourHomeVisitNumber\(state\.flags, home\.homeId\)/);
-  assert.match(main, /state\.flags\.push\('neighbour-home-visit:' \+ home\.homeId \+ ':' \+ result\.state\.visitNumber\)/);
+  assert.match(main, /const visitNumber = getNextNeighbourHomeVisitNumber\\(state\\.flags, home\\.homeId, state\\.neighbourHomeVisitNumbers\\[home\\.homeId\\]\\)/);
+  assert.match(main, /state\\.neighbourHomeVisitNumbers\\[home\\.homeId\\] = result\\.state\\.visitNumber/);
+  assert.match(main, /neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers\\(candidate\\.neighbourHomeVisitNumbers, restoredFlags\\)/);
   assert.doesNotMatch(main, /visitPrefix/);
 });
 
