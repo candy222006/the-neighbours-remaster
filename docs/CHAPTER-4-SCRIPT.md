@@ -185,6 +185,8 @@ The scene ends with Tara sending a message asking whether the rehearsal can star
 
 Meera has received a new photography enquiry. The fee is better than her recent work, but the brief includes several days of availability and a tight turnaround. She has laid the message beside the prints from her monsoon essay.
 
+If Candy saw C2-59, Meera briefly mentions a smaller assignment earlier in June where the request grew after the original agreement. She handled that conversation by separating the original work from the additional request. It was a useful reminder, not the same client or contract. If Candy missed C2-59, she does not invent that shared memory; she simply explains why she is reading the new brief carefully.
+
 **MEERA:** It is a good offer. I don't want to pretend it isn't.
 
 **CANDY:** But?
@@ -250,7 +252,7 @@ She looks at the prints from her monsoon essay. She does not pack them away or d
 
 The scene ends with the enquiry open and Meera waiting for a clearer scope. C4-12 carries the decision forward after the client responds.
 
-**Continuity and consequence:** Meera has not accepted the original full-week brief. The client has not yet agreed to reduce it. The selected response records Candy's conversational emphasis, not the contract outcome. Meera owns the decision and the negotiation.
+**Continuity and consequence:** Meera has not accepted the original full-week brief. The client has not yet agreed to reduce it. If C2-59 was seen, this is a separate new enquiry and the earlier small assignment is a lesson in scope clarity, not the same client. The selected response records Candy's conversational emphasis, not the contract outcome. Meera owns the decision and the negotiation.
 
 
 ## C4-05 — A limit written down
