@@ -3812,7 +3812,7 @@ She gathers the pages, but leaves the third version on the table. The noticeboar
 
 She says it lightly, without complaint. The neighbourhood notice was a real piece of work, and she is glad she could help. This assignment is hers in a different way.
 
-Before Candy leaves, she asks which version he would remember if he saw it again tomorrow. If he answers, she listens and writes down the reason, not the verdict. If he does not choose, she leaves the pages as they are.
+Before I leave, she asks which version I would remember if I saw it again tomorrow. I tell her the second one, because the open shape looks like a door even though she did not intend it that way. Isha writes the observation in the margin, not as a verdict or an instruction to keep the design. She leaves the final decision for another look tomorrow.
 
 **Continuity:** This is Isha's independent college work, not a continuation of the neighbourhood notice. If C2-22 was seen, it may inform her thinking about first impressions, but the assignments remain distinct. Isha owns the design and final submission. No new deadline or academic outcome is fixed.
 
