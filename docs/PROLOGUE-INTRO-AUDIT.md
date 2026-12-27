@@ -1,7 +1,7 @@
 # Prologue and Opening Audit — THE NEIGHBOURS
 
 **Date:** 27 December 2026  
-**Status:** Structural review and proposed revision plan; dialogue polish deliberately deferred.  
+**Status:** Structural review complete; a new prologue and arrival design has been drafted into `docs/CHAPTER-1-SCRIPT.md`. Dialogue polish deliberately deferred.  
 **Source reviewed:** `src/story/chapter-1.ts`, `docs/CHAPTER-1-SCRIPT.md`, `docs/GAME-DESIGN.md`, `docs/WORLD-BIBLE.md`, `docs/CHARACTER-BIBLE.md`, and `docs/KANNADA-ENGLISH-VOICE-GUIDE.md`.  
 **Runtime changes:** None.
 
@@ -93,3 +93,8 @@ Not every choice needs a relationship-score effect. A remembered detail, a diffe
 - Runtime implementation and route tests.
 
 The immediate result of this audit is a clear opening problem and a canon-safe structural direction. It is not a rewritten or playable prologue.
+
+
+## Drafting progress — 27 December 2026
+
+A structural prologue sequence (P01–P04) is now included in the Chapter One screenplay before Monday's existing arrival material. It establishes the agreed longer stay, Candy's willing choice, family support, and a motivation choice that can be paid off later without locking his personality. The arrival redesign notes now give Ajji and Ajja distinct dramatic jobs and identify low-information choices to replace during the later dialogue pass. This remains screenplay planning only; the runtime opening is unchanged.
