@@ -1430,3 +1430,12 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **Scope:** test-only addition to `tests/chapter-two-shared-space.test.mjs` plus this handoff. No runtime or dialogue changes.
 - **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
 - **Next:** verify CI and continue the Chapter Two route/knowledge audit.
+
+## Current handoff override — 27 December 2026 (integrated shared-space single-lead routes)
+
+- **Branch:** `story/shared-space-integrated-single-lead-routes`, based on main after PR #212.
+- **Audit gap:** direct shared-space and schedule tests now cover Ananya-only, Meera-only and Devika-only variants, but the main character-event resolver had only source-order coverage rather than runtime assertions for those three routes.
+- **Coverage added:** the integrated resolver must return the shared-space opening and later trial, with the correct single-resident lead, for all three flag configurations.
+- **Scope:** test-only addition to `tests/chapter-two-shared-space.test.mjs` plus this handoff. No runtime or dialogue changes.
+- **Verification:** exact-head CI pending. No manual playthrough or Android-device test claimed.
+- **Next:** verify exact-head CI; continue the remaining Chapter Two route/knowledge audit.
