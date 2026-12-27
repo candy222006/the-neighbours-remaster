@@ -163,3 +163,18 @@ The Candy-only observation scenes C2-23, C2-24, C2-25, C2-29 and C2-36 do not re
 ## 9. Duplicate-beat correction — Kabir's model
 
 C2-20 remains the mainline scene in which Kabir tests the road bend with Kiran's questions. C2-41 is now a genuinely later, optional step: the road already works well enough for the bus to pass, and Kabir is deciding where the bus stop and waiting path should go. If C2-20 was missed, C2-41 provides a brief explanation of the current model state without replaying the earlier road-width problem. The optional route therefore adds a distinct child-led decision instead of repeating the same scene.
+
+
+## 10. Preliminary route-path estimate — explicit choices only
+
+A mechanical pass selected one branch per explicit player-choice block across the 34 screenplay-designated main-story units. It includes C2-01 and C2-12's numbered player choices, assumes the completed C2-12 path for C2-14, and counts only C2-28's afternoon mainline segment. It excludes C2-04, C2-13, C2-41 and the optional C2-28 morning segment.
+
+| Route selection | Approx. words | At 240 words/min |
+|---|---:|---:|
+| Shortest explicit-choice branch | 18,794 | 1 h 18 min |
+| Average explicit-choice branch | 22,916 | 1 h 35 min |
+| Longest explicit-choice branch | 34,453 | 2 h 24 min |
+
+These are **not verified route counts or playtest times**. The mechanical pass counts scene directions and some conditional recovery text; it does not yet resolve every first-meeting variant, every conditional paragraph or runtime resolver collision. Because some mutually exclusive conditional text remains in the common count, the estimate may overstate what one player actually reads. It is useful as a warning, not as a final duration claim.
+
+The approved Chapter Two target is 5–6 hours (72,000–86,400 player-facing words at 240 words/min). Even the longest explicit-choice estimate is far below it. The route therefore needs substantial meaningful expansion. Do not attempt to close this gap by forcing optional scenes into the route, stretching short connective observations or repeating the same explanation. Expand distinct character progression, consequential decisions and scenes that change what the player understands or what a resident chooses to do.
