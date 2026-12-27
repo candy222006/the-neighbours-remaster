@@ -1641,3 +1641,11 @@ Inspect PR #26's full source/test diff and current CI against the latest main. I
 - **C2-58 choice outcomes:** `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time`, `r2-invite-unsent` are mutually exclusive narrative memories.
 - **C2-26:** uses only the matching short callback; it does not imply the next group event already happened. If C2-58 was missed, the later game scene remains self-contained.
 - **Latest Chapter Two inventory:** 48 sections; 36 screenplay-designated main-story units; approximately 46,299 scene-body words; 12 optional/alternate sections. Preliminary explicit-choice estimate: 21,802 / 26,135 / 38,273 words (shortest / average / longest). Not a verified route or playtest; 5–6-hour target remains unmet.
+
+
+## Current handoff override — 27 December 2026 (Meera freelance-work scene)
+
+- **C2-59:** new mainline scene, Wednesday 24 June morning at the green path. Meera decides how to respond to a client who has expanded the agreed freelance scope. This is separate from the neighbourhood photo record and its consent rules; Candy does not make the professional decision for her.
+- **Chapter Two inventory:** 49 scene sections; 37 screenplay-designated main-story units; approximately 47,281 scene-body words; 12 optional/alternate sections.
+- **Preliminary explicit-choice estimate:** shortest 22,162; average 26,610; longest 39,068 words (about 1h32m / 1h51m / 2h43m at 240 wpm). Still a diagnostic estimate, not a verified route or playtest. The 5–6-hour target remains unmet.
+- **Next:** continue expanding distinct mainline character arcs without turning every interaction into the shared-space project.
