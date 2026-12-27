@@ -447,6 +447,27 @@ She explains that she had been trying to include every idea because each one see
 - Sit with her without asking for a presentation.  
   Nandini relaxes. After a while she says, **NANDINI:** This is nice. I needed an hour where nobody asked me to finish anything.
 
+Nandini turns the notebook so Candy can see the short explanation she has written beside the project section.
+
+**NANDINI:** I think I can finally explain the point without explaining every step I took to get there.
+
+She describes the central idea in plain language, then gives one example. She stops once to correct herself, but does not restart the explanation from the beginning.
+
+**CANDY:** Was it difficult?
+
+**NANDINI:** The work wasn't. Choosing what to leave out was. I kept trying to prove that I had done a lot of work instead of explaining what the work actually says.
+
+Candy can ask what made the explanation clearer, ask whether she is ready to show it to someone outside the family, or simply let her finish.
+
+- Ask what made it clearer.  
+  **NANDINI:** I stopped trying to include every thought. The details should help the main idea, not compete with it.
+- Ask whether she is ready for outside feedback.  
+  **NANDINI:** I think so. I still expect questions. I just don't feel like every question means I failed to explain it.
+- Let her finish.  
+  Nandini reaches the end of the example and looks up. **NANDINI:** That's enough project talk for now. I want an hour where nobody asks me to finish anything.
+
+She closes the notebook. The project has a next step, but the visit is not turned into a work session. Nandini retains ownership of the project and her time.
+
 This scene does not claim completion of an existing optional family-call stage. It is a separate visit moment.
 
 ## C4-16 — Ajja's afternoon
@@ -496,6 +517,31 @@ They sit together. Conversation moves between the project, a small change in Lak
 - Step outside for a few minutes and return when ready.
 
 Each choice changes the immediate focus, not whether the family remains close.
+
+The evening does not require everyone to leave at the same time. Lakshmi checks her own timing and says she may head back earlier. Nandini has a separate commitment and may leave later. Nobody treats the difference as a problem to solve.
+
+**AMMA:** We don't have to travel together just because we came together.
+
+**NANDINI:** I can manage my timing. I don't want everyone waiting around for me.
+
+**AJJA:** Then nobody waits around. We can have tea while we are here.
+
+Candy can ask whether they would enjoy travelling together, ask what each person prefers, or offer to help with the bags.
+
+- Ask whether they would enjoy travelling together.  
+  **NANDINI:** I would. But I don't want Amma to change her plans just to make the departure look tidy.  
+  **AMMA:** And I don't want her to rush because I am ready.
+- Ask what each person prefers.  
+  **AMMA:** I would rather leave when I am ready.  
+  **NANDINI:** I would rather finish what I need to do and leave later.  
+  They look at each other, then laugh at how simple the answer sounds.
+- Offer to help with the bags.  
+  **NANDINI:** You can take mine to the veranda. I'll bring the rest.  
+  **AMMA:** Don't carry everything at once. We have time.
+
+They settle on the timing that works for each of them. If they leave together, it is because the timing happens to fit, not because the story requires a joint departure. If they leave separately, the visit remains warm. Ajji saves a portion without making anyone's absence a symbol.
+
+The evening closes on people choosing their own clocks while remaining close to one another.
 
 ## C4-18 — What stays after a visit
 **Window:** Sunday night, 27 September 2026.  
