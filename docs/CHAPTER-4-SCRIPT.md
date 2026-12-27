@@ -134,9 +134,9 @@ Tara says she has agreed to help with a college music-group activity, but the re
 The scene ends with Tara sending a message asking whether the rehearsal can start a little earlier. The answer is not shown; she will make a decision when she has it.
 
 ## C4-04 — The job that wants the whole week
-**Window:** Week One or Two, optional.  
+**Window:** Week One or Two, main story anchor.  
 **Location:** Meera's home.  
-**Cast:** Meera; Candy.
+**Cast:** Meera; Candy. This scene establishes the assignment question without requiring an optional Chapter Three conversation.
 
 Meera has received a new photography enquiry. The fee is better than her recent work, but the brief includes several days of availability and a tight turnaround. She has laid the message beside the prints from her monsoon essay.
 
@@ -379,11 +379,11 @@ She has already sent a message offering two alternative times. She is not angry 
 Ananya returns to her work. The client outcome is not assumed.
 
 ## C4-12 — A different kind of assignment
-**Window:** Week Five, optional.  
+**Window:** Week Five, main story anchor.  
 **Location:** Meera's home.  
-**Cast:** Meera; Candy.
+**Cast:** Meera; Candy. If Candy missed C4-04, Meera briefly recaps the enquiry and her request to narrow its scope.
 
-Meera has received a reply to her scope question. The client can reduce the number of days but still wants a specific style and a fast turnaround. The fee remains attractive.
+If Candy missed C4-04, Meera explains that she received a photography enquiry with a better fee than her recent work, but the original brief asked for several days of availability and a tight turnaround. She asked whether the scope could be narrowed. The client can reduce the number of days but still wants a specific style and a fast turnaround. The fee remains attractive.
 
 She has calculated what the job would actually take: preparation, travel, shooting, editing and revisions. It would leave less time for her personal work, but not necessarily erase it.
 
@@ -404,9 +404,9 @@ She has calculated what the job would actually take: preparation, travel, shooti
 Meera decides to accept the narrower assignment with a clearly stated availability window. The decision is hers; Candy's response changes only the later conversational emphasis.
 
 ## C4-13 — The school activity
-**Window:** Week Five or Six, optional.  
-**Location:** Shetty or Nayak household, whichever is already established for the conversation.  
-**Cast:** Deepa, Kavitha; Kiran may be nearby; Candy.
+**Window:** Week Five or Six, main story anchor.  
+**Location:** Shetty or Nayak household, whichever is established by the scene setup.  
+**Cast:** Deepa, Kavitha; Kiran may be nearby; Candy. This scene does not require an earlier optional school conversation.
 
 Deepa and Kavitha are discussing a school-community activity. Deepa thinks the plan should be short and easy for families to attend. Kavitha thinks the proposed activity needs enough time for students to explain what they have made, otherwise the educational point becomes a quick display.
 
@@ -431,6 +431,99 @@ Deepa laughs. Kavitha says she does not want the student presentations rushed. T
   **KIRAN:** There. Now both of you can disagree with the same proposal.
 
 The scene ends before the event plan is final. Candy is not made the deciding vote.
+
+Deepa says she wants to hear from families before deciding how much time the activity should take. Kavitha agrees, but asks that the questions be specific. If they only ask whether people prefer a short or long event, they may learn nothing about why.
+
+**KAVITHA:** Someone might want a shorter visit because they have another child to collect. Someone else might need more time because they are coming from work. Those are not the same answer.
+
+**DEEPA:** Then we ask what part they want to attend, not only how long they can stay.
+
+Kiran says he can look at the proposed timing once they have a draft, but he is not going to take responsibility for the school arrangements. Deepa tells him nobody has asked him to. He replies that he is establishing the boundary before somebody hands him a clipboard.
+
+The three laugh. The conversation remains a planning discussion between people who know one another, not a formal committee meeting.
+
+## C4-19 — A shape people can actually attend
+**Window:** Week Six, after C4-13.  
+**Location:** Shetty or Nayak household, using the same established setting as the planning conversation.  
+**Cast:** Deepa, Kavitha; Kiran only if already present; Candy.  
+**Thread:** The school-community activity receives a practical format without claiming that the school has approved or held it.
+
+Deepa and Kavitha have spoken with a few families about the proposed school-community activity. The replies are not unanimous. Some families can only stay for a short time. Others want the students to have enough space to explain what they have made. A few say they would rather arrive late than miss the whole thing because of a fixed start.
+
+Deepa has written the responses in a small list. She has not counted them as a vote.
+
+**DEEPA:** The useful part is that people explained what makes the timing difficult. The number of people who prefer one option doesn't tell us everything.
+
+**KAVITHA:** One parent said they could come for the formal part but not stay afterwards. Another said the informal time would be the only part they could manage.
+
+They compare the options. A short formal session would give the students a clear time to present. An optional period afterwards would let families ask questions or look more closely without making the whole afternoon compulsory. The exact length still needs to be checked against the school timetable.
+
+**CHOICE**
+- Support a clear main session with optional time afterwards.  
+  **DEEPA:** That gives people a reliable start and a way to leave without feeling they missed everything.  
+  **KAVITHA:** As long as the students still have enough time to explain their work.
+- Ask whether the activity should be shorter overall.  
+  **KAVITHA:** It can be concise without being rushed. I want the students to be heard, not hurried through a row of displays.
+- Ask whether families should choose which part to attend.  
+  **DEEPA:** Yes. We can tell them what happens when, then let them decide. We don't need to make attendance look like a test of interest.
+
+If Kiran is present, he looks at the proposed timing and points out that the arrival window should not overlap with the school pickup period. He does not take over the plan. If he is absent, Deepa and Kavitha keep that timing question on their list for the person who manages the timetable.
+
+The women agree on a draft structure: a defined student presentation period, followed by an optional time for families to look around and speak with them. It is a proposal to take through the proper school process, not a confirmed event. They will not announce a date until the timetable is checked.
+
+**CANDY:** Does that feel settled?
+
+**DEEPA:** The shape feels clearer. The details still need the right people to confirm them.
+
+**KAVITHA:** That's a better place to be than pretending we know the answer already.
+
+They put the list away. Deepa says she is glad they asked families before deciding. Kavitha says she is glad the students' work has not been reduced to a quick display. Both have kept the part they cared about without demanding that every family attend in the same way.
+
+The scene closes on a plan that can be taken forward, not an event Candy is expected to organise or attend.
+
+---
+
+## C4-20 — Work that fits inside a week
+**Window:** Week Seven, after C4-12.  
+**Location:** Meera's home.  
+**Cast:** Meera; Candy.  
+**Thread:** Meera begins the narrower paid assignment and sees what the compromise actually costs.
+
+Meera has finished the first part of the photography assignment. The brief is still demanding, but the reduced availability window has made it possible to plan the work without surrendering the entire week. Her camera is on the table beside a notebook. She is checking the list of images she still needs, not editing the final selection.
+
+**MEERA:** I thought the hard part would be the shoot. It was the planning. I had to decide what I could do well in the time they were actually paying for.
+
+She explains that she has kept the agreed scope visible. The client has asked one additional question, but she has not treated it as automatically included. She has replied with what can be done within the current brief and what would require another arrangement.
+
+**CANDY:** Did they accept that?
+
+**MEERA:** They did. I think they were relieved to have a clear answer. Maybe they thought I would say yes to everything and then become impossible to reach.
+
+She laughs, then says the assignment is not glamorous. There is waiting, checking details, making sure the images are delivered in the requested format and confirming that the client has received them. The work is useful because she chose it, not because every part of it feels exciting.
+
+**CHOICE**
+- Ask whether the fee feels worth the effort.  
+  **MEERA:** Yes, for this scope. I would not say yes to the original version at the same price and timetable.
+- Ask whether she has kept time for her own photographs.  
+  **MEERA:** I kept one morning. I didn't do as much as I wanted, but I didn't let the assignment take every open space.
+- Ask whether she would accept another job like this.  
+  **MEERA:** If the brief is clear and the timing works. I don't want to turn one good decision into a rule.
+
+She checks the final delivery note and sends the remaining files. The client confirms receipt. Meera marks the assignment complete and closes the notebook. She does not claim the work has changed her career or solved her finances. It is one paid project, completed on terms she understood.
+
+Candy can ask what she wants to do with the rest of the day, congratulate her on holding the boundary, or leave her to rest.
+
+- Ask what she wants to do with the rest of the day.  
+  **MEERA:** Nothing that needs a deadline. Maybe I'll look at the monsoon essay again, but only if I feel like it.
+- Congratulate her on holding the boundary.  
+  **MEERA:** Thank you. It was easier because I made the boundary before I was tired.
+- Leave her to rest.  
+  She puts the camera away and says she will see Candy another day.
+
+The paid assignment has reached a clear end. Meera has earned the fee, completed the agreed work and kept a little time for herself. The next enquiry will be a new decision, not an automatic yes.
+
+---
+
 
 ## C4-14 — A deadline and a door left open
 **Window:** Week Six, optional.  
@@ -526,6 +619,7 @@ The notebook stays open on the page for a moment. The family visit has given her
 Candy can describe a place he has visited, a routine that has become familiar, or admit that he has not been paying attention to the details. Nandini listens without turning the answer into a comparison with her own life.
 
 This scene does not claim completion of an existing optional family-call stage. It is a separate visit moment.
+
 
 ## C4-16 — Ajja's afternoon
 **Window:** Week Seven, optional.  
@@ -635,6 +729,9 @@ The chapter closes on the family's ordinary closeness, not a promise that every 
 ---
 
 ## Main-story accessibility additions
+- C4-04 and C4-12 are now main-story anchors for Meera's narrowed paid assignment. C4-12 recaps the enquiry if C4-04 was missed; C4-20 shows the bounded delivery and completion.
+- C4-13 and new C4-19 make Deepa and Kavitha's school-community planning thread accessible in the main story. The activity remains a proposal pending the proper school timetable; no new event or school approval is assumed.
+
 
 - C4-07 is now a main-story anchor. Lakshmi's walk and her independent routine are available on the main route; this does not complete or replace any of her existing phone-call stages.
 - C4-15 is now a main-story anchor. Nandini's project explanation and the short-summary feedback are self-contained; they do not require Candy to have completed an optional family call or earlier project conversation.
