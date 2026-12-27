@@ -40,6 +40,18 @@ The emotional movement is **anticipation → assumption → adjustment → hones
 
 ---
 
+## Chapter-level choice map — 28 December 2026
+
+Keep only three player-facing dialogue-choice moments in the consolidated chapter:
+
+- **C4-04 — The job that wants the whole week:** Candy's response to Meera's new paid assignment and its scope; Meera makes the professional decision.
+- **C4-17 — The last evening changes:** Candy chooses where to spend the first part of the family's final evening. The rest of the family continues naturally around that choice.
+- **C4-19 — A shape people can actually attend:** Candy gives one meaningful response to Kavitha's proposed school-activity structure. Consolidate the draft discussion into one decision point; the school retains authority over approval and timing.
+
+All other provisional CHOICE blocks are dialogue variations for the screenplay consolidation pass, not player prompts. Turn them into natural conversation, brief Candy reactions or unprompted character exchanges. A player should not have to select a response in every scene.
+
+---
+
 # ACT I — A VISIT IS NOT A PROGRAMME
 
 ## C4-01 — A date that works for now
@@ -73,7 +85,7 @@ He says Lakshmi has asked whether the room will be ready. Ajji says it is ready 
 
 Ajja asks whether Candy would like them to plan one outing together. Candy can say yes, suggest keeping the days open, or ask what the grandparents would prefer.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask what Ajja would like to do with Amma.**  
   **AJJA:** A walk, if the weather is decent. We can talk while walking. We don't need a destination.  
   He says they can choose the route on the day. He does not want to promise a long walk if Lakshmi would rather take a short one.
@@ -100,7 +112,7 @@ Candy notices that he has started imagining the visit as a set of days that need
 
 Ajja says the family can have meals together when the timing works. If someone has a call or needs to finish something, the meal can start without them and a portion can be kept aside. He says this as if it is obvious, because to him it is.
 
-**CHOICE — What do you hope the visit feels like?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Say you want everyone to spend more time together.**  
   **AJJA:** We can try. Just remember that time together is better when people are allowed to choose it.
@@ -139,7 +151,7 @@ She mentions that her walking companion has suggested changing their usual route
 
 She asks whether the grandparents seem well. Candy can answer from what he has actually observed, not from assumptions.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Tell her the house is much the same, with a few small changes.  
   **LAKSHMI:** Good. I don't want them changing everything for us.
 - Tell her Ajja mentioned going for a walk together.  
@@ -166,7 +178,7 @@ Tara says she has agreed to help with a college music-group activity, but the re
 
 **TARA:** I know. I don't want to ask as if they owe me a yes.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Suggest she tell the group what time she can genuinely commit to.  
   **TARA:** That is probably better than pretending I can stretch the day.
 - Ask Rohan why he crossed out his game night.  
@@ -235,7 +247,7 @@ She drafts a short message. It thanks the client, confirms that she is intereste
 
 She pauses before sending it.
 
-**CHOICE — What do you say before she replies?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Encourage her to send the questions now.**  
   She sends the message. The decision can wait until the client answers.
@@ -270,7 +282,7 @@ Devika is reviewing a work calendar. A professional contact has asked whether sh
 
 She is weighing whether to decline, suggest another qualified person, or ask for a different deadline. She is not asking Candy to assess the legal work.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Suggest she give a clear answer before the other person plans around her.  
   **DEVIKA:** Yes. A late no is often worse than an early one.
 - Ask whether recommending someone else would help.  
@@ -335,7 +347,7 @@ Lakshmi says she will learn where everything is. She does not try to restore the
 
 They take tea to the veranda. Ajja asks whether Lakshmi wants to go for a walk the next morning. She says yes, if the rain holds. Ajji says she may stay home and finish something in the garden.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Offer to join Lakshmi's walk.**  
   **LAKSHMI:** If you feel like it. We don't need to turn it into a family photograph.
 - **Ask Ajji about the garden.**  
@@ -379,7 +391,7 @@ They walk at a comfortable pace. Lakshmi talks about the difference between walk
 
 **LAKSHMI:** When I walk with her, we talk about everything and nothing. If one of us is quiet, the other doesn't panic.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask what they usually talk about.  
   **LAKSHMI:** Small things. A shop that changed hands, somebody's new plant, a recipe that didn't work.
 - Ask whether she misses the routine while travelling.  
@@ -479,7 +491,7 @@ Lakshmi agrees. She likes having time with the family, but she also likes having
 
 The afternoon remains open. If someone later suggests an outing, it can happen naturally. If not, the visit is still going well.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask to see the notes.  
   Lakshmi shows Candy the ratings Nandini has written beside a few experiments, but does not assume he should judge them.
 - Ask Ajji which version she prefers.  
@@ -530,7 +542,7 @@ Ajja looks at Candy as if asking him to settle the matter. Candy was not there f
 
 She laughs. Ajja says he is not recruiting anyone; he is simply stating what he remembers. Nandini insists that she remembers the game ending differently. They each give their version, and the disagreement becomes increasingly amused.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Say you believe Nandini.**  
   **NANDINI:** Thank you. At least one person here respects historical accuracy.  
   **AJJA:** A bold claim from someone who has changed the ending twice.
@@ -544,7 +556,7 @@ Nandini asks Ajja whether he still has the old board game. He says he thinks so,
 
 Later, Nandini asks whether there is a quiet corner where she can work for an hour. The family helps her find one without turning the room into a permanent office. She has a course session to attend the following day and wants to finish one small task before leaving.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Offer to leave her alone while she works.**  
   **NANDINI:** You can. I may come find you when I'm done.
 - **Ask what the project is about.**  
@@ -560,7 +572,7 @@ A message arrives. Nandini checks the time and gathers the papers she needs. She
 
 She says it lightly, not defensively. She has a course session and wants to finish one small task before leaving. She does not want to spend every weekend working, but she also does not want to skip something she has already arranged simply because she is visiting.
 
-**CHOICE — How do you respond?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Ask what she wants to do with her free time later.**  
   **NANDINI:** I haven't decided. That's the point. If I plan it too carefully, it becomes another task.
 - **Ask whether she is enjoying the course.**  
@@ -604,7 +616,7 @@ Ajji says she can keep a portion aside, but she will not make a second dinner fr
 
 Candy notices that the original plan had been to have everyone at the table at the same time. He is tempted to find a way to make that happen, even though nobody else seems upset.
 
-**CHOICE — What do you do?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Encourage everyone to eat when they are ready.**  
   The meal begins without waiting for a perfect group. Ajja sits down first. Lakshmi joins after her call, and Nandini comes later with her notes put away. The table is shared in two small stretches rather than one long sitting.
@@ -635,7 +647,7 @@ The family talks about the next day. Nobody tries to schedule every hour. Ajja s
 
 The dinner is not the symmetrical family evening Candy imagined. It is a few overlapping moments around the same table. People still share the food, the conversation and the ordinary jokes.
 
-**CHOICE — How do you end the evening?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Stay at the table while everyone finishes.**  
   The conversation drifts from the meal to a small story from Nandini's course and then to a recipe Lakshmi remembers. Nobody asks for a full recap of the day.
@@ -660,7 +672,7 @@ Ananya has a client meeting scheduled near a family commitment. The client has a
 
 She has already sent a message offering two alternative times. She is not angry with the client; she simply wants the arrangement to remain clear.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask whether the client accepted the alternatives.  
   **ANANYA:** Not yet. They can choose one, or we can find another date.
 - Say it is good that she kept the family plan.  
@@ -700,7 +712,7 @@ She has three things to decide before replying:
 
 She does not want to add a fourth question about every possible future request. She wants a clear enough brief to begin.
 
-**CHOICE — What should she protect first?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask what she wants to protect.**  
   **CANDY:** What part of the week would you regret giving away?  
@@ -734,7 +746,7 @@ The client confirms that the revised scope works. The assignment is accepted. Me
 
 She says the choice feels different from accepting the original offer. She is not agreeing to be available all week. She is agreeing to a defined piece of work that fits inside a week.
 
-**CHOICE — What do you say after she accepts?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Tell her the boundary sounds clear.**  
   **MEERA:** It is clear on paper. I'll have to remember to use it when the client asks for one more thing.
@@ -780,7 +792,7 @@ She has written three possible approaches:
 
 She has not decided which one is fairest.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Support Deepa's concern about family time.**  
   **CANDY:** People should be able to come without feeling trapped for the afternoon.  
   **DEEPA:** Yes. I want the activity to be possible for families with different schedules.
@@ -800,7 +812,7 @@ Deepa reads the message and nods.
 
 She asks Candy whether the draft sounds reasonable. The question is about clarity, not asking him to decide for the school.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - **Suggest asking families which part they would most want to attend.**  
   Deepa adds that as a question for the next round of feedback. She will not treat a few replies as a formal vote.
 - **Suggest confirming the student presentation window first.**  
@@ -882,7 +894,7 @@ She smiles, then explains the problem. She had tried to include every useful ide
 
 She turns the notebook so Candy can see the summary. It is shorter than the earlier version, but it has not removed the point she wants the reader to understand. One paragraph is still marked for review.
 
-**CHOICE — How do you respond to the draft?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask what she decided to leave out.**  
   Nandini points to a section she liked but could not connect clearly to the central question. She may reuse it in another project; removing it here does not mean the work was wasted.
@@ -920,7 +932,7 @@ Devika has declined the additional professional matter from earlier in the chapt
 
 She is considering whether to offer one short clarification or leave the matter with the person she recommended.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Suggest she keep the referral clean and let the other professional take over.  
   **DEVIKA:** That is probably the fairest arrangement.
 - Ask whether she wants to help because she feels responsible.  
@@ -957,7 +969,7 @@ She laughs, then says the assignment is not glamorous. There is waiting, checkin
 
 The work is useful because she chose it, not because every part of it feels exciting.
 
-**CHOICE — What do you ask about the work?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask whether the fee feels worth the effort.**  
   **MEERA:** Yes, for this scope. I would not say yes to the original version at the same price and timetable.  
@@ -1012,7 +1024,7 @@ Ajja has decided not to join a neighbourhood errand he would usually take on. So
 
 He says the difference is important. He likes being useful, but he has begun to notice that if he says yes automatically, he never finds out whether he actually wanted to go.
 
-**CHOICE**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 - Ask whether he feels guilty declining.  
   **AJJA:** Not guilty. A little curious about what I will do with the time.
 - Suggest a walk instead.  
@@ -1085,7 +1097,7 @@ Nandini checks her bag and says she should finish packing before it gets late. A
 
 Amma says she knows, but she wants to make sure they have not accidentally created two complicated plans when one simple plan would do.
 
-**CHOICE — How do you respond to their separate departure times?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask whether they would enjoy the journey together.**  
   **NANDINI:** I would. But I don't want Amma to change her plans just to make the departure look tidy.  
@@ -1149,7 +1161,7 @@ Ajji gives him a look.
 
 They laugh. Ajja says he enjoyed having everyone around, but he is glad the next morning will be ordinary. Ajji agrees. She likes a full house in small doses. She also likes knowing where everything is.
 
-**CHOICE — What do you say about the visit?**
+**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Ask whether they would like another visit soon.**  
   **AJJA:** We can ask when everyone's free. There is no need to decide tonight.  
