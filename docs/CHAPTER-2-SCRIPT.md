@@ -2390,7 +2390,27 @@ He puts the ruler down and looks at the drawing again. He likes his work, especi
 
 He folds the drawing again. The phone vibrates a second time. He checks the message, makes a short note and puts it away.
 
-**KIRAN:** I can tell you what I notice. I can't promise that a quick look is the same as a proper inspection.
+He opens the site plan once more and points to a small arrow near the edge. It marks the direction from which water was seen moving. The arrow does not say where the water began. It only records where someone noticed it.
+
+**KIRAN:** If I draw the arrow too confidently, people may think I have found the source. I haven't. I have recorded what was visible.
+
+He asks Candy to look at the plan and tell him what it proves. Candy can say that water was seen moving towards the edge, that the surface is uneven, or that the cause is still unknown. Kiran says the first two are observations; the last is a limit. None is a failure.
+
+He tells Candy about a site visit where a client had sent a close photograph of a damp patch. The photograph made it look as if the problem was directly below the mark. When Kiran visited, the water had travelled from a different part of the building. The visible patch was real, but the assumed cause was wrong.
+
+**KIRAN:** If I had told them what I thought from the photograph, they might have paid to repair the wrong place.
+
+He says the first useful question is often not "what is broken?" but "what exactly did someone see, and when?" The next question belongs to the person qualified to inspect the issue. A neighbour can report a concern without becoming an investigator.
+
+Candy asks whether people find that answer frustrating.
+
+**KIRAN:** Of course. They want to know whether they can use the place safely. I want to give them an answer. I just don't want to give them one that sounds certain and turns out to be wrong.
+
+He says he has learned to explain the boundary before anyone assumes he has taken responsibility. It can feel awkward, especially when the person is asking because they trust him. He does not want to punish that trust. He wants to keep it by being accurate.
+
+**KIRAN:** If I say "I can take a look," I need to say what kind of look. If I mean a neighbour's glance, I should not let someone hear "professional inspection."
+
+He closes the plan and leaves it beside his work bag.
 
 He asks whether Candy has been using the square much. Candy can say yes, say only a little, or explain that he has mostly been passing through. Kiran listens without asking him to monitor anything.
 
@@ -2453,6 +2473,29 @@ Kavitha drafts the first version. Sandeep reads it and asks her to remove a sent
 Sandeep suggests adding that they will raise a specific concern through the ordinary neighbourly route if one appears. They do not name a coordinator or create a new contact channel.
 
 The note is dated and signed by both. They will pin it beside the trial notice when they pass the square. They are not asking Candy to carry it or explain it.
+
+Kavitha reads the note once more. She says the first version sounded as if they were asking the residents to wait for them. She does not want that. The trial can continue. They simply want the information to remain honest.
+
+**KAVITHA:** If I am not there, someone else can still use the square. I don't need them to stop until I arrive.
+
+Sandeep says he often comes through when he is carrying something or thinking about the next day's work. He does not always have time to stop. He would still like to know whether the bench is temporary and whether the route is meant to stay clear.
+
+**SANDEEP:** I don't need to be part of every conversation to understand what is happening. But I don't want my silence used as a vote.
+
+Kavitha says she has seen people misunderstand notices when they are written by the people who already know the background. A sentence that seems obvious to the writer may be confusing to someone who arrives later. She would rather have a short note that says what has not been decided than a polished notice that sounds final.
+
+They compare the note with the trial notice. The trial notice explains the layout. Their note explains their availability. Neither document replaces the other.
+
+**CHOICE — What should they leave out of the note?**
+
+- **Leave out any suggestion that they want the trial delayed.**  
+  They agree. The trial can continue while they are busy. Their absence is not a request for the residents to stop.
+- **Leave out a promise to attend the next discussion.**  
+  Sandeep says he cannot promise a date that depends on work. He would rather say he will speak when he is available.
+- **Leave out a request for someone to contact them.**  
+  Kavitha says they can raise a concern themselves. They do not need to create a new contact system just to make the note feel complete.
+
+The note stays short. It says they could not attend, that they understand the layout is temporary, and that their absence should not be counted as approval or opposition. They will raise a specific concern if one appears. They have not volunteered to collect comments, maintain the noticeboard or manage the trial.
 
 **SANDEEP:** If someone asks, we can tell them ourselves. We don't need you to be the messenger.
 
