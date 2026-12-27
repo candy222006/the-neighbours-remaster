@@ -33,7 +33,7 @@ import { getObjectiveStatus, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
-import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, type NeighbourHomeVisit } from './world/neighbour-home-visits';
+import { beginNeighbourHomeVisit, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, type NeighbourHomeVisit } from './world/neighbour-home-visits';
 import { getHomeRoom } from './world/home-rooms';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -1628,6 +1628,7 @@ function save(quiet = false): void {
   try {
     state.version = 11;
     state.savedAt = Date.now();
+    state.activeNeighbourVisit = getNeighbourHomeVisitSnapshot(activeNeighbourVisit);
     localStorage.setItem(slotStorageKey(activeSlotId), JSON.stringify(state));
     localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
     $('#active-slot-indicator').textContent = activeSlotId.toUpperCase();
@@ -1741,6 +1742,16 @@ function restoreSave(raw: string): boolean {
         relationshipFor('ananya')
       )
     };
+    const savedVisit = state.mode === 'free-roam' && restoredWorld.started
+      ? restoreNeighbourHomeVisitSnapshot(candidate.activeNeighbourVisit, restoredWorld.dayIndex, {
+          invited: typeof candidate.flags === 'object' && Array.isArray(candidate.flags) && candidate.flags.includes('home-invited:' + String((candidate.activeNeighbourVisit as Record<string, unknown> | null)?.homeId ?? '')),
+          familyAccess: false
+        })
+      : null;
+    const activeHomeLocation = savedVisit
+      ? NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === savedVisit.homeId)?.locationId
+      : null;
+    activeNeighbourVisit = savedVisit && activeHomeLocation === restoredWorld.locationId ? savedVisit : null;
     return true;
   } catch {
     return false;
@@ -2932,8 +2943,9 @@ function renderNeighbourHomeExploration(): void {
       animateRoomTransition($('#home-room-layout'), () => {
         if (activeNeighbourVisit !== visitBeforeTransition) return;
         activeNeighbourVisit = moved.state;
-        selectedHomeHotspot = getNeighbourRoom(home.id, candidate.id)?.hotspots[0]?.id ?? null;
+        selectedHomeHotspot = getNeighbourRoom(home.id, option.roomId)?.hotspots[0]?.id ?? null;
         neighbourHomeActionFeedback = null;
+        save(true);
         renderHomeExploration();
       });
     });
@@ -3705,6 +3717,10 @@ function begin(resume: boolean): void {
   $('#title-screen').hidden = true;
   if (state.mode === 'free-roam') {
     showDailyLife();
+    if (activeNeighbourVisit) {
+      renderHomeExploration();
+      $('#home-exploration-modal').hidden = false;
+    }
     return;
   }
   $('#daily-life-screen').hidden = true;
