@@ -14,11 +14,19 @@ const interactionSource = await readFile(new URL('../src/world/interactions.ts',
 const interactionUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(interactionSource, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText).toString('base64');
+const marketSource = await readFile(new URL('../src/world/market.ts', import.meta.url), 'utf8');
+const marketUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(marketSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText).toString('base64');
+const pharmacySource = await readFile(new URL('../src/world/pharmacy.ts', import.meta.url), 'utf8');
+const pharmacyUrl = 'data:text/javascript;base64,' + Buffer.from(ts.transpileModule(pharmacySource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+}).outputText).toString('base64');
 const economySource = await readFile(new URL('../src/story/economy.ts', import.meta.url), 'utf8');
 const linkedEconomySource = economySource.replace(
   "from '../world/interactions'",
   "from '" + interactionUrl + "'"
-);
+).replace("from '../world/market'", "from '" + marketUrl + "'").replace("from '../world/pharmacy'", "from '" + pharmacyUrl + "'");
 const economy = await loadModule(linkedEconomySource);
 const { createEconomyState, purchaseStoreItem } = economy;
 
@@ -91,6 +99,8 @@ test('service purchase applies wallet, inventory and ledger changes in one inter
     kind: 'purchase',
     amount: -25,
     description: 'Fresh beans at the morning market',
+    itemId: 'fresh-beans',
+    quantity: 1,
     balanceAfter: 75
   }]);
   assert.deepEqual(initial, { wallet: 100, inventory: { 'old-item': 2 }, transactions: [] });
@@ -117,4 +127,43 @@ test('service expenses without inventory still use the same atomic engine and pr
   assert.equal(first.state.wallet, 35);
   assert.deepEqual(first.state.inventory, {});
   assert.equal(first.state.transactions[0].description, 'Ginger tea at the tea stall');
+});
+
+test('purchase and expense transaction IDs stay unique after the rolling ledger reaches its limit', () => {
+  const history = Array.from({ length: 100 }, (_, index) => ({
+    id: 'purchase-' + (index + 1),
+    kind: 'purchase',
+    amount: -1,
+    description: 'Earlier purchase',
+    balanceAfter: 500 - index
+  }));
+  const initial = { wallet: 500, inventory: {}, transactions: history };
+  const first = purchaseStoreItem(initial, 'parle-g');
+  assert.equal(first.ok, true);
+  assert.equal(first.state.transactions.length, 100);
+  assert.equal(first.state.transactions.at(-1).id, 'purchase-101');
+
+  const second = economy.recordExpense(first.state, 1, 'A second small purchase');
+  assert.equal(second.ok, true);
+  assert.equal(second.state.transactions.at(-1).id, 'purchase-102');
+  assert.equal(new Set(second.state.transactions.map(row => row.id)).size, 100);
+  assert.equal(initial.transactions.length, 100);
+});
+
+test('income transaction IDs also advance after the rolling ledger reaches its limit', () => {
+  const history = Array.from({ length: 100 }, (_, index) => ({
+    id: 'income-' + (index + 1),
+    kind: 'income',
+    amount: 1,
+    description: 'Earlier income',
+    balanceAfter: 400 + index
+  }));
+  const initial = { wallet: 500, inventory: {}, transactions: history };
+  const first = economy.recordIncome(initial, 10, 'A small payment');
+  const second = economy.recordIncome(first, 10, 'Another small payment');
+  assert.equal(first.transactions.at(-1).id, 'income-101');
+  assert.equal(second.transactions.at(-1).id, 'income-102');
+  assert.equal(second.transactions.length, 100);
+  assert.equal(new Set(second.transactions.map(row => row.id)).size, 100);
+  assert.equal(initial.transactions.length, 100);
 });
