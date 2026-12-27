@@ -88,89 +88,55 @@ The intended structure is approximately two substantial encounters per day, with
 ## C2-15 — The hour before the square fills
 
 **Provisional window:** Monday 15 June, morning.  
-**Location:** Green walking path, beginning near the residential square.  
-**Cast:** Ajja; Candy. Other walkers remain unlabelled background presence.  
-**Mainline role:** Give Candy and Ajja a specific shared observation that can inform the residents' later discussion, while showing that Ajja's own routine is only one perspective.
+**Location:** Grandparents' home, with Candy's short walk through the nearby lane as the observation.  
+**Cast:** Ajja; Candy.  
+**Mainline role:** Give Candy a first observation of the square and let Ajja respond from his actual morning routine without pretending he witnessed the same moment.
 
-The morning is still cool enough that Ajja has brought his light towel over one shoulder. He walks at his usual pace, not quite slow and not quite brisk. I match him after taking two steps ahead without noticing.
+I have been out for a short walk before the house gets busy. The square is quiet. The bench is mostly in shade, and the path beside it looks wide enough for someone to pass without slowing down.
 
-The square is quiet. The bench sits beneath the tree, its far end in shade. Ajja pauses beside it and looks at the open path.
+A little later, a woman comes through carrying two full shopping bags. A cyclist has stopped near the bend to check his phone. She waits, then takes the narrow strip beside the bench. One bag brushes the edge. She adjusts her grip and continues without saying anything.
 
-**AJJA:** I usually come through before the school rush. At this hour, that bench is exactly where I want it.
+I do not know whether this happens often. It is one moment, and the square is quiet again by the time I turn back.
 
-He sits for a moment, then shifts to make room as a cyclist rolls past. The cyclist gives a small nod. Ajja returns it.
+Ajja is at home with the newspaper open when I return. He has not been to the square this morning. He folds the paper when I mention what I saw.
 
-**AJJA:** In the evening, I might say something different.
+**AJJA:** You saw one person having to change direction?
 
-I ask whether the bench gets in the way later.
+I say yes.
 
-**AJJA:** I don't know that it does. I know I don't see the busiest part of the day from here.
+**AJJA:** Then that is what you know. Not that the bench is wrong. Not that the path is always narrow. Just that one person had to adjust.
 
-A woman approaches with two full shopping bags. The cyclist has stopped near the bend to check something on his phone. She waits, then takes the narrow strip beside the bench. One bag brushes the edge. She adjusts her grip and continues without saying anything.
+He asks whether I think the bench should move.
 
-Ajja watches her go. He does not call after her or turn the moment into a complaint.
+**AJJA:** I use it sometimes after my walk. I like being able to sit where I can see the lane. But I don't want my morning convenience to become everybody else's rule.
 
-**AJJA:** I have walked this path for years. I still managed to miss that.
-
-I ask if he wants the bench moved.
-
-**AJJA:** Not from one person having to turn sideways. We should find out whether it happens often, and whether moving the bench would make something else worse.
-
-He stands. We walk towards the far end, where the path widens again. The tree cover changes the light every few steps. From here, the bench looks less central than it did from the entrance.
-
-Ajja tells me he likes sitting there after his morning walk. He can see the lane without feeling as though he is in the middle of it. He has never thought of the bench as an obstacle. That does not mean the woman with the bags was wrong to need more room.
-
-**AJJA:** Both things can be true. I use it. Someone else needs to get past it.
-
-I ask whether he has spoken to Ananya or the others about it.
-
-**AJJA:** Not yet. I don't want to arrive with a conclusion and call it an observation.
-
-He says the residents have been discussing the square, but the conversation is still at the stage where people are collecting what they notice. He is willing to share what happened this morning, as long as he describes it accurately: one person had to adjust her route once. He will not claim that the path is always blocked.
-
-A pair of schoolchildren appear at the far entrance, talking over each other. They move around the bench without stopping. One cuts across the edge of the shade; the other follows the path. By the time they reach us, they are arguing about something unrelated.
-
-Ajja smiles.
-
-**AJJA:** And now two more people have used it without giving us a report.
-
-I laugh. He does too, quietly.
-
-The conversation turns to Candy's own impression of the place. Ajja asks whether the square feels familiar yet. I can recognise the route, but I still don't know what the day looks like here when I'm not walking beside him.
-
-**AJJA:** That's all right. You don't have to become an expert because you are staying here for a while.
-
-He asks what I would tell the residents about the bench.
+He says a place can look different depending on the hour. He usually sees the square before it fills. Someone who comes later may have a different experience. He does not want to speak for them, and he does not want Candy to turn one observation into a verdict.
 
 **CHOICE**
 
-- **Describe the moment with the shopping bags, without claiming it happens all the time.**  
-  **CANDY:** Someone had to turn sideways when the path was busy. I only saw it once, so I wouldn't call it a pattern yet.  
-  **AJJA:** Good. Tell them what happened, not what you think must happen next.  
-  *Continuity:* Candy contributes a bounded observation. No one treats it as proof that the bench must move.
+- **Tell him exactly what happened, without adding a conclusion.**  
+  **CANDY:** She had to turn sideways when the cyclist stopped near the bend. I don't know if it happens often.  
+  **AJJA:** That's a useful thing to tell the residents. They can decide whether they need to look again.
 
-- **Say the bench is useful, but its position should be checked at a busier hour.**  
-  **CANDY:** You use it in the morning. Maybe someone who comes later sees a different problem.  
-  **AJJA:** That is fair. I can like the bench and still be willing to look again.  
-  *Continuity:* Candy recognises Ajja's use without making it the only priority.
+- **Ask whether he would miss the bench if it moved.**  
+  **CANDY:** You use it after your walk. Would you be disappointed if it changed position?  
+  **AJJA:** A little. I would find another place to sit. I can like it here and still listen to someone who needs more room.
 
-- **Say you would rather not give an opinion yet.**  
-  **CANDY:** I have only seen a small part of the day. I don't know enough to suggest a change.  
-  **AJJA:** Then don't. Listening is still a way of being present.  
-  *Continuity:* Candy remains outside the decision. The residents continue independently.
+- **Say the path should be checked at a busier hour.**  
+  **CANDY:** It looked fine when I first passed. Maybe the same spot feels different later.  
+  **AJJA:** Then we should not decide from the quiet hour alone.
 
-- **Ask Ajja whether he would miss the bench if it moved.**  
-  **CANDY:** You sit here often. Would you be disappointed if they moved it?  
-  **AJJA:** A little. I would find another place to sit. I don't want my convenience to become everybody else's rule.  
-  *Continuity:* The scene records that the bench matters to Ajja personally, without making him oppose any later adjustment.
+- **Say you would rather not offer an opinion yet.**  
+  **CANDY:** I have only seen a small part of the day.  
+  **AJJA:** That's all right. You can live here without becoming the person who has an answer for every corner.
 
-We turn back towards home. Ajja does not ask me to inspect the square again or promise to report anything. He says he will mention the single incident if the residents ask what he has noticed. The decision belongs to the people who use the space, and one morning cannot settle it.
+Ajja returns to the newspaper. He does not ask me to inspect the square again or report back. If the residents ask what he thinks, he will tell them that he likes the bench where it is in the morning. He will not claim that his routine is the only one that matters.
 
-At the gate, he lets me go in first.
+Before I leave the room, he asks whether I want to walk with him another day. I can say yes, suggest taking a different route, or decide when the morning comes. He accepts each answer.
 
-**AJJA:** Next time, we can take the longer path. Or not. We'll see how the morning feels.
+The observation is small. It gives the residents a reason to look again, not a reason to move anything immediately.
 
-The invitation is ordinary. It is not an assignment, and neither of us has to turn a walk into a project.
+
 
 ## C2-16 — The route people take
 
