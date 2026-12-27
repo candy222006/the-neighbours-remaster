@@ -1283,7 +1283,7 @@ The note is short, but I read it twice. It says they would like the current arra
 
 The wording is careful without sounding formal. They are not asking for a separate meeting or demanding that the trial wait for them. They are simply making sure nobody mistakes silence for approval.
 
-The notice above it carries Devika's revised temporary-trial wording. The responsibility boundary is visible in the main text, and the page does not pretend that a permanent arrangement has been approved. It says what is being tested and keeps any later discussion about expenses or maintenance separate from the current trial.
+The notice above it carries Devika's revised temporary-trial wording. It says the marked route should remain clear while people may still pause beside the bench if they do not block the route. The contact method for maintenance concerns is not yet settled, and no resident is expected to carry out repairs. The page does not pretend that a permanent arrangement has been approved; any later discussion about expenses or maintenance remains separate from the current trial.
 
 I look from one page to the other. The notice explains the arrangement. The handwritten note explains a limit on what the residents can assume about the people who were not in the room.
 
@@ -1559,7 +1559,7 @@ Beside the draft is a short note from Devika. Isha says Devika sent it earlier s
 
 *Residents will keep the square clear and make sure the shared area is maintained.*
 
-*Please keep the marked walking route clear. If you notice a maintenance concern, report it through the usual channel. No resident is expected to carry out repairs.*
+*Please keep the marked walking route clear. People may pause beside the bench when doing so does not block the route. The residents have not yet agreed a contact route for maintenance concerns. No resident is expected to carry out repairs.*
 
 The first sentence sounds reasonable until I try to explain what it asks me to do. Does it mean not leaving things in the walking route? Does it mean every household has to take a turn? Does it mean someone who notices a loose paving stone is expected to repair it?
 
