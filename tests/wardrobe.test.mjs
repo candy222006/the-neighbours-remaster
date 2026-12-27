@@ -15,7 +15,10 @@ test('new games receive a valid starter wardrobe with complete outfit sets', asy
   const wardrobe = await loadWardrobe();
   const state = wardrobe.createWardrobeState();
   assert.deepEqual(state.ownedOutfitIds, ['everyday-cotton', 'weekend-linen', 'smart-casual']);
-  assert.equal(wardrobe.WARDROBE_OUTFITS.length, 6);
+  assert.equal(wardrobe.WARDROBE_OUTFITS.length, 9);
+  assert.ok(!state.ownedOutfitIds.includes('tailored-linen'));
+  assert.ok(!state.ownedOutfitIds.includes('evening-oxford'));
+  assert.ok(!state.ownedOutfitIds.includes('heritage-weave'));
   assert.ok(!state.ownedOutfitIds.includes('cotton-polo'));
   assert.equal(state.equippedOutfitId, 'everyday-cotton');
   assert.ok(state.ownedOutfitIds.every(id => wardrobe.getWardrobeOutfit(id)));
