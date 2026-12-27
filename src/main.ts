@@ -2827,7 +2827,7 @@ function renderHomeExploration(): void {
         toast('You cannot reach that room directly from here.');
         return;
       }
-      animateRoomTransition($('#home-room-layout'), () => openHomeExploration(moved.roomId));
+      animateRoomTransition($('#home-room-layout'), () => openHomeExploration(moved.roomId as HomeRoom['id']));
     });
     navigation.append(button);
   }
