@@ -208,3 +208,42 @@ test('the new event uses Saturday afternoon and leaves Ananya’s Saturday-morni
   assert.match(ananya, /sceneReady\(c, 2, 'SATURDAY', 'MORNING', 'square'\)/);
 });
 
+
+
+test('Chapter Two shared-space stages do not reopen after the date-boundary close', async () => {
+  const arc = await loadModule('src/story/arcs/shared-space.ts');
+  const closedOpening = arc.getSharedSpaceArcEvent(
+    'SATURDAY', 'AFTERNOON', 'square', ['met-ananya', 'chapter-two-complete'], 4
+  );
+  assert.equal(closedOpening, null);
+
+  const closedTrial = arc.getSharedSpaceArcEvent(
+    'SATURDAY', 'AFTERNOON', 'square', [
+      'met-ananya', 'c2-shared-space-1-complete', 'c2-participation-trial', 'chapter-two-complete'
+    ], 4
+  );
+  assert.equal(closedTrial, null);
+});
+
+
+test('Chapter Two closure does not suppress longer-form resident arcs that remain schedule-grounded', async () => {
+  const youth = await loadModule('src/story/arcs/youth.ts');
+
+  const isha = youth.getIshaChapterTwoEvent(
+    'TUESDAY', 'AFTERNOON', 'shetty-home',
+    ['met-isha', 'isha-arc-3-complete', 'chapter-two-complete'], 4
+  );
+  assert.equal(isha?.id, 'c2-isha-print-test');
+
+  const tara = youth.getTaraChapterTwoEvent(
+    'WEDNESDAY', 'AFTERNOON', 'nayak-home',
+    ['met-tara', 'tara-arc-1-complete', 'tara-arc-2-complete', 'tara-arc-3-complete', 'chapter-two-complete'], 4
+  );
+  assert.equal(tara?.id, 'c2-tara-rehearsal-message');
+
+  const rohan = youth.getRohanChapterTwoEvent(
+    'MONDAY', 'EVENING', 'nayak-home',
+    ['met-rohan', 'chapter-two-complete'], 4
+  );
+  assert.equal(rohan?.id, 'c2-rohan-game-night');
+});
