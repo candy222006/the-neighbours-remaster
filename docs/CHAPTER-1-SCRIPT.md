@@ -203,6 +203,55 @@ The first-pass U01–U05 outline remains useful as an intent record, but the pla
 
 **Still outstanding:** The route-level crosswalk does not certify dialogue line by line, stage directions, Kannada-English naturalness, character knowledge, optional-scene pacing or every callback's narrative accuracy. Continue those editorial passes against the current runtime. Do not copy first-pass text into the engine without checking the runtime.
 
+# PROLOGUE — BEFORE THE STAY
+
+**Status:** New structural first-draft direction, pending campaign consolidation. Not runtime content and not dialogue-polished.  
+**Placement:** Immediately before Monday's existing `arrival` beat.  
+**Purpose:** Give the player a reason to care about this arrival before the game asks them to meet the neighbourhood.
+
+### Dramatic premise
+
+The grandparents have invited Candy to stay for a longer stretch than his usual occasional visits. The invitation was discussed in advance; Candy has chosen to accept. His immediate family is supportive, and the arrangement is ordinary and flexible rather than a response to a crisis. Candy is twenty and knows his grandparents, but most of his memories of the house come from shorter visits when he was younger. This time he will share their routines instead of passing through them.
+
+The prologue should make this clear through a small, specific family moment rather than a block of explanatory narration. It must not invent a reason such as being expelled from home, financial difficulty, family conflict, an academic or career break, illness, or a romantic situation. No one is sending Candy away. He is choosing to go.
+
+### Proposed playable beat sequence
+
+| Beat | Dramatic job | Player-facing interaction |
+|---|---|---|
+| P01 — The plan is real | Establish that the invitation and longer stay were discussed before departure. Convey the length as several weeks / an extended stay, without locking the entire campaign to a fixed return date. | The player chooses which part of the arrangement Candy has been thinking about most: unhurried time with Ajja and Ajji; seeing the neighbourhood as it is now; or experiencing a different everyday rhythm for a while. These are motivation lenses, not personality labels. |
+| P02 — Family shorthand | Show that Candy's immediate family knows about the plan and supports it. The interaction should feel like an existing family relationship, not a formal permission scene. | One small response can establish whether Candy is excited, curious, or still taking the change in. Do not make any option sound troubled or imply the family needs convincing. |
+| P03 — Leaving | Make the departure feel like the beginning of a chosen stay, not a dramatic escape. A practical detail (what Candy has packed, what he has left for later, or a familiar family remark) can carry the scene. | A final optional interaction can let Candy respond to a familiar family member or simply leave without another conversation. No relationship penalty for the quiet option. |
+| P04 — The road | Transition into the existing `arrival` scene. The road and lane observations now carry the context that Candy is returning to a familiar place for a different kind of visit. | No extra menu is needed here. Let the established sensory arrival breathe. |
+
+### Motivation continuity
+
+Record only the selected motivation if a later scene can pay it off naturally. The choice must not become a hidden personality diagnosis or lock Candy into a single emotional interpretation. It can colour a later first-week reflection, but all three routes must remain compatible with the same events and relationships.
+
+The family interaction should use the established Amma/Nandini relationship voices. Avoid duplicating the daily family check-in messages, direct calls, or multi-week family arcs already present from Day One. If the eventual presentation cannot support an in-person family scene cleanly, use a concise pre-departure message exchange instead; do not invent a new messaging feature or a new character.
+
+### Arrival and first conversation redesign
+
+The current runtime's `arrival` → `gate` → `grandmother` → `grandfather` sequence remains the implementation reference until revised. In the consolidated screenplay, revise its dramatic function as follows:
+
+- **Arrival:** Keep the road, lane, pressure cooker and familiar gate details. Add the contrast between a short childhood visit and arriving to join the household's ordinary weeks.
+- **Ajji:** Her welcome should reveal that she has prepared for a longer stay and knows Candy's habits. Care comes through a practical detail, not a generic greeting followed by repeated questions about tiredness or hunger.
+- **Ajja:** His first exchange should carry their established dry, affectionate familiarity. Replace the two near-identical traffic answers with choices that lead to genuinely different subjects or remembered details.
+- **Guest room:** Show one thoughtful adjustment for a longer stay and one detail that has changed since Candy last spent meaningful time there. Avoid describing the room as if it were a hotel.
+- **First afternoon:** Preserve the existing help/rest and kitchen/veranda material where it contributes new information. Remove redundant choices whose only difference is whether coffee or unpacking happens first, unless the choice produces a distinct scene or callback.
+
+### Opening choice quality bar
+
+A choice in the first ten minutes should reveal motivation, memory, curiosity, a boundary, or a relationship dynamic. It should change what the next character says or what Candy learns. Two phrasings that lead to the same generic response are not meaningful branches.
+
+The player is not required to be instantly sociable. Quietness, curiosity, warmth and teasing are all valid ways to arrive; none should be framed as the correct or more rewarding personality.
+
+### Consolidation and implementation boundary
+
+This prologue is a structural addition to the Chapter One screenplay only. It does not yet define runtime scene keys, flags, message payloads, schedule periods or save migration. Those are deferred until the whole campaign is stitched and the opening's final dialogue is written. The eventual implementation must preserve first-person Candy POV, landscape scene presentation, the existing family check-in system, and clean save progression.
+
+---
+
 # MONDAY — ARRIVAL
 
 ## M01 — The turn into the lane
