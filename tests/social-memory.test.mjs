@@ -167,6 +167,10 @@ test('the save layer records each eligible group event once per world window and
   assert.match(main, /resolveAmbientSocialConversationsForWindow\(day, period, state\.flags, state\.world\.dayIndex, state\.socialMemories\)/);
   assert.match(main, /rememberSocialConversation\(state\.socialMemories/);
   assert.match(main, /recordAmbientSocialMemoriesForCurrentWindow\(\)/);
+  const dailyLifeStart = main.indexOf('function renderDailyLife()');
+  const recordWindow = main.indexOf('recordAmbientSocialMemoriesForCurrentWindow();', dailyLifeStart);
+  const chapterClose = main.indexOf('const chapterTwoClose', dailyLifeStart);
+  assert.ok(recordWindow >= 0 && recordWindow < chapterClose);
   assert.match(main, /visibility: 'participants'/);
   assert.match(main, /save\(true\)/);
 });
