@@ -892,138 +892,52 @@ The two visits remain distinct. Candy has seen the same place at two different h
 **Provisional window:** Monday 15 June, evening.  
 **Location:** Town square, from the tree side.  
 **Cast:** Ananya, if scheduled and already introduced; otherwise the observation and choice are self-contained.  
-**Mainline role:** Add a second viewpoint to the first day's walk: where people pause is not always where the furniture is.
+**Mainline role:** Notice that people sometimes pause without using the bench. Keep this distinct from the route-width and time-of-day comparisons.
 
 The sun is lower now. The shade has moved away from the bench and fallen across a strip of paving near the tree. A person stands there to finish a phone call, then moves on. Someone else pauses to adjust a bag before continuing along the path.
 
 Ananya is looking at the space between the bench and the tree. She has a pencil tucked behind one ear, but no sketchbook open.
 
-**ANANYA:** "I keep drawing the bench as if it is the only place someone might stop."
+**ANANYA:** I keep drawing the bench as if it is the only place someone might stop.
 
 She watches the person with the bag move away.
 
-**ANANYA:** "But people pause wherever the place gives them a reason. A little shade. A view of the road. A moment to wait for someone."
+**ANANYA:** But people pause wherever the place gives them a reason. A little shade. A view of the road. A moment to wait.
 
-I ask whether that means she wants more seating.
+I ask whether she wants more seating.
 
-**ANANYA:** "Not necessarily. If we add a seat every time someone stops, the square will become furniture with a path left over."
+**ANANYA:** Not necessarily. If we add a seat every time someone stops, the square will become furniture with a path left over.
+
+She asks me to stand near the tree and look towards the entrance. From there, the bench is visible, but the path feels narrower because the tree and the seat line up. I move a little to the side. The route opens.
+
+**ANANYA:** That's the part I can't see from the drawing. A person can stand somewhere for thirty seconds and still be using the space.
 
 She is trying to distinguish a place where someone pauses briefly from a place where they want to stay. A bench can support the second. It cannot be expected to solve the first.
 
-She asks me to stand near the tree and look towards the entrance. From there, the bench is visible, but the path feels narrower because the tree trunk and the seat line up. I move a little to the side. The route opens.
-
-**ANANYA:** "That is the problem with a drawing. You can make the lines correct and still miss where a person stands."
-
 **CHOICE**
 
-- **Say the shaded edge should remain clear even if it is not marked as a path.**  
-  Ananya agrees. People should not have to follow a painted line to understand where they can pause. She notes that the open edge is part of the usable space.
+- **Keep the shaded edge open rather than adding another seat.**  
+  Ananya agrees that the open area can be useful without being assigned a permanent function. People can pause there without being forced into the walking line.
 
-- **Say the bench should be moved so the tree-side pause feels less crowded.**  
-  She considers it, then asks whether the bench would block another approach. She records it as an option, not a decision.
+- **Move the bench slightly so the tree-side space feels less crowded.**  
+  She considers it, then asks whether the other approach would become narrower. She records the possibility without treating it as a decision.
 
-- **Say people should be able to stop briefly without being treated as obstacles.**  
-  Ananya smiles. "That's a good way to put it." She says the layout should not make every pause feel like someone is doing something wrong.
+- **Make room for a brief pause as well as a place to sit.**  
+  She likes the distinction. The design should not make every person who stops feel as though they are obstructing someone else.
 
 - **Say the square is too small to accommodate every use.**  
-  She agrees that there are limits. The point is not to promise everything, but to make the trade-offs visible before the residents settle on an arrangement.
+  She agrees. The aim is not to promise everything, but to make the trade-offs visible before the residents settle on an arrangement.
 
-She closes the pencil between her fingers and looks once more at the changing shade.
+Ananya makes one note on the back of the folded sheet: *Keep the shaded edge available.* She does not draw a boundary around it.
 
-**ANANYA:** "I think I was designing the furniture. I should be designing the space around the people too."
+**ANANYA:** Available is different from empty. Someone might need it for a minute. Someone else might need to pass through.
 
-She does not ask Candy to decide where the bench belongs. The next version of the sketch will show more than one place where a person might naturally stop.
+She takes the sheet home. The next drawing will show the open edge as part of the usable space rather than as a blank area waiting to be filled.
 
-Ananya asks whether I noticed that the person who stopped beneath the tree did not use the bench at all. I say the shade may have been enough.
+If Ananya is absent, Candy can still notice the person pausing in the shade and the way the view changes when he stands beside the tree. The fallback does not claim a conversation or set a meeting flag.
 
-**ANANYA:** "Exactly. A seat is a useful object. It isn't the only way a person can use a place."
+The person who stopped beneath the tree has already moved on. The square does not need to hold them there for the pause to have mattered.
 
-She tells me that in interior design, a client sometimes asks for more seating because they assume every visitor needs to sit. But a room can feel more welcoming when there is a clear place to stand, put something down or wait briefly without blocking someone else.
-
-She does not want to apply a private home's rules to a public square. In a home, the owner can decide what the room is for. In a shared place, the residents need to understand the different ways people already use it.
-
-I ask whether she thinks the shaded edge should remain completely empty.
-
-**ANANYA:** "Not empty. Available. Those are different things."
-
-She says that leaving a space open can be an active choice. It gives people room to pause, turn, pass or wait. But if the residents want the area to remain open, they should understand why and communicate it without making the space feel forbidden.
-
-**CHOICE — What does the shaded edge need?**
-
-- **A clear route through it.**  
-  Ananya agrees that movement should remain possible, but she says a clear route does not mean every person must keep moving.
-- **Room to pause without being in the way.**  
-  She likes this distinction. The layout can allow someone to stop briefly without requiring a seat or a marked waiting area.
-- **A visible boundary between the bench and the path.**  
-  She says a subtle visual cue may help, but it should not create a rigid line that makes the square feel divided.
-- **No additional object at all.**  
-  Ananya says that may be the strongest design choice. She will leave the area open in the next sketch and see whether the residents find that useful.
-
-She takes one more look at the shade, then closes the sleeve. The next drawing will show the open edge as a deliberate part of the plan rather than a blank space she forgot to fill.
-
-
-Ananya says she has a habit of noticing furniture first because furniture is easy to draw. People are more complicated. A chair can be measured; a person may change their mind halfway through sitting down.
-
-**ANANYA:** "I don't want to design a place where everyone has to behave correctly for it to work."
-
-She says a useful layout should leave room for ordinary movement: someone turning to greet a friend, someone stopping to check a message, someone waiting for a child. These are not mistakes in the design. They are part of the way people use a shared place.
-
-I ask whether that means the bench should be placed where it interferes least.
-
-She says that is one possible priority, but if the bench becomes uncomfortable or isolated, people may stop using it. The residents should not call a seat useful only because it is out of the way.
-
-**CHOICE — What should the next sketch include?**
-
-- **The space around an occupied bench.** Ananya says that makes the route easier to judge.
-- **The shaded edge where someone might pause briefly.** She agrees that not every pause needs a seat.
-- **The entrance view and the green-path view.** She says both should be shown, even if the drawing becomes less elegant.
-- **The option of leaving the area unchanged.** She says a design proposal should include the possibility that no new object is needed.
-
-She takes the sleeve with her. The next sketch will not be more decorative; it will be more honest about the way people move.
-
-Ananya says she is beginning to think of the shaded edge as a kind of "soft space": not a path that must remain empty, and not a seat that belongs to one person. It is somewhere people can pause without being asked to move along.
-
-**ANANYA:** "I don't want to draw a boundary around it. The moment we do that, it stops being flexible."
-
-She says the bench still matters. A person who wants to sit should not have to stand in the shade because the seat is too exposed. But the bench should not claim every useful patch of ground around it.
-
-I ask whether she can show that in the drawing.
-
-She says she can leave the edge open and label it as an area to observe rather than a fixed function. The drawing will be less precise, but the real space is not a diagram.
-
-She folds the paper and says she will try not to make the next version look more certain than it is.
-
-Ananya asks whether I think the square should feel designed. I say perhaps it should feel comfortable rather than designed.
-
-**ANANYA:** "That's a good distinction. A place can be carefully designed without announcing itself."
-
-She says she does not want residents to notice the layout only because it has become an obstacle. A useful arrangement often disappears into the background. People can sit, pass or wait without having to think about the design.
-
-But she also says that a place should not hide the decisions that affect people. If the bench blocks the route or the notice is hard to read, those details should be visible enough to discuss.
-
-She is trying to find a balance between a design that supports ordinary use and a design that makes every action feel prescribed.
-
-**CHOICE — What should the space feel like?**
-
-- **Natural and unforced.** Ananya says that is the goal, provided the route remains clear.
-- **Easy to understand at a glance.** She says the layout should not require instructions for every movement.
-- **Flexible enough to change.** She agrees, but says flexibility should not make the place confusing.
-- **Quietly cared for.** She says care can be visible in a clean, useful space without turning it into a showpiece.
-
-She writes the phrase "easy to use, not easy to mistake for finished" on the back of the sketch. It is a note to herself, not a slogan for the noticeboard.
-
-Ananya says she is trying to design for the moment when someone arrives and the moment when someone is already there. Those are not always the same experience.
-
-**ANANYA:** "The first person sees an open space. The second person is already part of the space. The layout has to work for both."
-
-She says a bench can make a place more welcoming to someone who wants to stop, but it can also change how someone else passes through. The design should not make one person feel like a visitor in a place that is meant to be shared.
-
-I ask whether she thinks the bench itself is the problem.
-
-She says the bench is only one part. Its position, the tree, the noticeboard and the path all affect one another. Moving one object can make another part of the square easier or harder to use.
-
-She makes a small note beside the drawing: *Observe the occupied space, not only the empty layout.* It is a reminder to herself for the trial.
----
 
 ## C2-30 — The way home with full hands
 
