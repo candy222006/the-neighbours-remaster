@@ -1570,3 +1570,9 @@ The subsequent C2-63 no-slot correction is on screenplay commit `1f8bad82388f56c
 
 - C2-23 and C2-24 received a 2,340-character repetition/continuity polish. Preserved the rainy route observation and drainage uncertainty; the children's game, disagreement and smaller child's walking-pace participation. No route structure, choices, cast, schedules, flags or systems changed.
 - Six-scene repetition consolidation total is now **6,150 characters** (C2-29, C2-25, C2-46, C2-52, C2-23 and C2-24). Latest screenplay commit: `f1cdd8d9e06c22479b97ede677f4b300f5afef85`. Exact-head verification and route recount pending.
+
+
+## Chronological editorial checkpoint — C2-26 — 28 December 2026
+
+- C2-26 tightened by 994 characters, consolidating repeated hosting/routine reflections while preserving Rohan's route callbacks, the shared game beats, Candy's mobile-game reflection and the low-pressure invitation.
+- Seven-scene repetition consolidation total: **7,144 characters**. Latest screenplay commit: `4816d6abf2121f82cec4d2015d71a338ef35da53`; exact-head verification and route recount pending.
