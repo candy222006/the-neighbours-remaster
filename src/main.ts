@@ -2567,7 +2567,11 @@ function load(): boolean {
   try {
     const storedActive = localStorage.getItem(ACTIVE_SLOT_KEY);
     if (isValidSlotId(storedActive)) activeSlotId = storedActive;
-    copyForwardSaveSlots(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES);
+    try {
+      copyForwardSaveSlots(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES);
+    } catch {
+      // Loading can still use an older namespace directly if migration writes are blocked.
+    }
 
     const orderedSlotIds = [activeSlotId, ...slotIds.filter(id => id !== activeSlotId)];
     for (const id of orderedSlotIds) {
@@ -2576,6 +2580,19 @@ function load(): boolean {
         activeSlotId = id;
         save(true);
         return true;
+      }
+    }
+
+    // If copying an older slot namespace failed (for example, storage is full),
+    // restore its contents directly instead of making migration a load prerequisite.
+    for (const prefix of PREVIOUS_SLOT_KEY_PREFIXES) {
+      for (const id of orderedSlotIds) {
+        const candidate = localStorage.getItem(prefix + id);
+        if (candidate && restoreSave(candidate)) {
+          activeSlotId = id;
+          save(true);
+          return true;
+        }
       }
     }
 
