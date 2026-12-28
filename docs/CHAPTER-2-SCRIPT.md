@@ -1177,6 +1177,14 @@ Ananya notices me looking at the table.
 
 She says the samples and drawings move depending on who needs the space. When the children are home, she does not expect them to work around her client material. She puts the samples away and takes them out again when she has time. The room is not a permanent work studio, even when a project occupies the table for an hour.
 
+Her phone lights with a message. She reads it and gives a small, familiar sigh.
+
+**ANANYA:** His return time has shifted again. Work travel. We'll decide the weekend when he knows for certain.
+
+She puts the phone face down. She says she has learned not to promise the children a plan around a travel time that may change, but she does not leave the whole weekend empty either. They make ordinary plans and adjust when they need to. It is a small piece of household timing, not a problem she is asking me to solve.
+
+She moves the school notebook a little farther from the client drawings. The table can hold both, but not at the same time.
+
 I stay near the table while she turns the drawings towards me. She does not take me through the rest of the house or turn the visit into a tour. The work is what she chose to share, and the rest of the home carries on around it.
 
 A pencil lies across the first page. There are small measurements beside the bench, a note about the tree's shadow and two arrows showing the directions people usually approach from. Ananya has drawn the same square twice, but the drawings do not feel like copies. The first is seen from the residential entrance. The second is seen from the green path.
