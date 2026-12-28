@@ -184,6 +184,7 @@ C2-57 is a phone conversation with Lakshmi and Nandini; neither needs to be phys
 
 - **C2-04:** Wednesday 17 June evening is the preferred optional window. The other advertised evenings collide with mainline story visits: C2-56 at Ravi Stores on Tuesday 16 June and C2-48 with Tara on Friday 19 June. The optional plant scene must not displace either mainline encounter.
 - **C2-13:** optional callbacks may not take the Saturday 27 June evening slot from C2-37 or the Sunday 28 June evening slot from C2-32. If no separate free period is available, the callback is simply missed. No character should be pulled away from a mainline scene to deliver optional exposition.
+- **C2-07 / `c2-kabir-bridge`:** the optional Shetty-home callback is available on Saturday afternoons from week three onward, which overlaps C2-12's Saturday 27 June afternoon square review. It must not win that period or suppress the mainline trial. Keep it optional and allow it to be missed unless a separate, schedule-valid window is verified; do not move C2-12 or force a second visit.
 
 
 ## 9. Duplicate-beat correction — Kabir's model
