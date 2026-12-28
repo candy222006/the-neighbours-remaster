@@ -2132,3 +2132,13 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Both additions remain inside existing mainline scene slots. No new choices, locations, schedules, tasks, systems or Candy responsibilities. The seven major choices and all attendance/knowledge gates remain unchanged.
 - Latest screenplay commit: `6a2ebd9a708f8e1a6788aef96fd6ffd7fb800716`. Exact-head Verify is pending; do not reuse a prior pass as verification of this commit. The last confirmed route count is 54,171 / 54,209 / 54,294 from #2602, before these additions; refresh the count from the exact-head run.
 - Chapter Two only. The 72,000–86,400 player-facing-word target remains unmet until the parser confirms otherwise. No timed runtime claim. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase PR #283 during this pass.
+
+
+## Latest verified handoff — 28 December 2026 (Verify #2614)
+
+- PR #283 remains open, draft and unmerged. Latest verified head: `c425391b46972dc06173694b22ca9ebc481ee516`.
+- Verify game #2614 completed successfully on that exact head. `Validate story and relationships` and `Type-check and build` both passed.
+- Route-counter output: **54,793 shortest / 54,831 representative / 54,916 longest** player-facing words. Full-attendance/full-cast selected-path estimates, not typical-playthrough totals or measured runtime. The parser covers 40 required mainline entries and seven major choices; optional C2-41/C2-63 and C2-28 morning segment are excluded; known-Isha state at C2-22 is included.
+- The shortest route remains 17,207 words below the approved 72,000-word minimum. Chapter Two target remains 72,000–86,400 player-facing words. No timed story-only playthrough exists, so do not claim a 5–6 hour runtime.
+- Recent C2-37 Tara collaborative-authorship and C2-24 child-led square-play expansions are included in this count. No new characters, choices, schedules, flags, tasks, systems or Candy responsibilities were added.
+- Continue Chapter Two only. Preserve existing seven-choice structure and continuity gates. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase PR #283 during this story pass.
