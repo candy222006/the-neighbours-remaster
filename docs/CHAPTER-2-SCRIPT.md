@@ -1465,6 +1465,8 @@ Nothing has been settled by the afternoon, but I have seen more than one version
 
 ## C2-20 — The road in Kabir's model
 
+**First-meeting recovery:** If Candy has not met Kabir, he gives his name naturally before showing the model: **KABIR:** I'm Kabir. This is my town. Set `met-kabir` and the first-meeting memory. If Candy also missed C2-44 and has not met Kiran, Kiran briefly introduces himself before asking about the model and sets the existing `met-kiran-shetty` flag. Do not replay either introduction if that resident is already known.
+
 **Provisional window:** Wednesday 24 June, evening.  
 **Location:** Shetty home, where Kabir and Kiran are both scheduled to be present.  
 **Cast:** Kabir and Kiran; Deepa is not assumed to be present.  
@@ -2448,6 +2450,8 @@ The small seat has not been permanently assigned to one place. Nobody has been g
 
 ## C2-42 — The shade changes before the day does
 
+**First-meeting recovery:** If Candy has not met Deepa, she gives a brief natural introduction before discussing the square: **DEEPA:** I'm Deepa, Isha and Kabir's mother. We've seen each other around, but I don't think we've properly met. Set the existing `met-deepa-shetty` flag and first-meeting memory. Do not replay the introduction if Candy already knows her.
+
 **Provisional window:** Monday 22 June, morning.  
 **Location:** Shetty home, veranda.  
 **Cast:** Deepa; Candy. Kabir is not assumed to be present.  
@@ -2615,6 +2619,8 @@ The scene ends with a document that is clearer but not final. Devika has not bec
 
 ## C2-44 — A professional answer has edges
 
+**First-meeting recovery:** If Candy has not met Kiran, he introduces himself before showing the site plan: **KIRAN:** I'm Kiran, Isha and Kabir's father. I don't think we've properly met. Set the existing `met-kiran-shetty` flag and first-meeting memory. Do not replay the introduction if Candy already knows him.
+
 **Provisional window:** Monday 22 June, evening.  
 **Location:** Shetty home.  
 **Cast:** Kiran; Candy. Deepa and Kabir are not assumed to be present.  
@@ -2715,6 +2721,8 @@ Kiran returns to his site plan. The workday has not ended just because he is hom
 ---
 
 ## C2-45 — The time they can actually give
+
+**First-meeting recovery:** If Candy has not met Kavitha and/or Sandeep, introduce only the unfamiliar adult before the work conversation begins. If both are unfamiliar, Kavitha says, **KAVITHA:** I'm Kavitha, Rohan and Tara's mother. Rohan mentioned you were staying with your grandparents. Sandeep adds, **SANDEEP:** I'm Sandeep. We've crossed paths, but I don't think we've properly met. Record the ordinary first-meeting memories in their existing resident acquaintance records; do not create a new romance route or persistent route flag. If Candy already knows one adult, only the other introduces themself.
 
 **Provisional window:** Sunday 21 June, morning.  
 **Location:** Nayak home.  
