@@ -225,3 +225,7 @@ The final scene-level presence pass now gates each named resident's response and
 
 The final dialogue scan added explicit met-and-present conditions to two remaining Meera/Devika lines in C2-12. Each named resident's speech is individually gated; a preceding character's conditional action cannot carry over to the next speaker. No route or choice changed.
 
+## C2-14 witnessed-outcome correction — 28 December 2026
+
+The date-boundary reflection now distinguishes a resident-led C2-12 outcome Candy heard from a private Candy-only observation or a missed trial. It no longer implies that the bench had already moved or that passing had been proven easier after the clear-path choice. The remembered details describe only the temporary next step actually chosen by the residents. No route or choice is added.
+
