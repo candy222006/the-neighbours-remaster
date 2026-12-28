@@ -6775,7 +6775,7 @@ The distinction is small, but it feels honest. I can be comfortable here without
 
 ## C2-14 — The next week begins
 
-**Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
+**Provisional window:** Monday 6 July, later morning, after C2-84; date boundary after Sunday 5 July.  
 **Location:** Candy's room and the grandparents' home.  
 **Cast:** Candy; no NPC event is required.  
 **Mainline role:** Close the three-week slice without manufacturing a finale. The date changes, but the neighbourhood continues. Candy carries forward what he actually experienced and leaves the decisions he did not witness with the people who made them.
