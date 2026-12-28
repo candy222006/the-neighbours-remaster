@@ -18,6 +18,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getPhoneCallHistory } from './world/phone-calls';
+import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhoneReminders, setPhoneReminderCompleted, updatePhoneReminder, type PhoneReminder, type PhoneReminderPeriod } from './world/phone-reminders';
 import { getDailySocialExchange } from './world/social-dialogue';
 import { canJoinAmbientConversation, resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
@@ -292,7 +293,8 @@ function updatePhoneBadge(): void {
   const unreadPrivate = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
   const unseenPosts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
   const unreadFamily = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => !state.readMessages.includes(message.id)).length;
-  const unread = unreadGroup + unreadPrivate + unseenPosts + unreadFamily;
+  const dueReminders = getDuePhoneReminders(state.flags, state.world.dayIndex, currentWorldPeriod(state.world)).length;
+  const unread = unreadGroup + unreadPrivate + unseenPosts + unreadFamily + dueReminders;
   const badge = $('#phone-unread');
   badge.hidden = unread === 0;
   badge.textContent = unread > 9 ? '9+' : String(unread);
@@ -786,6 +788,158 @@ function renderPhoneGallery(): void {
   container.append(grid);
 }
 
+function phoneReminderDate(dayIndex: number): Date {
+  return new Date(WORLD_START_DATE.getFullYear(), WORLD_START_DATE.getMonth(), WORLD_START_DATE.getDate() + dayIndex);
+}
+
+function phoneReminderDateInputValue(date: Date): string {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return year + '-' + month + '-' + day;
+}
+
+function phoneReminderDayIndex(value: string): number | null {
+  const parts = value.split('-').map(Number);
+  if (parts.length !== 3 || parts.some(part => !Number.isInteger(part))) return null;
+  const selected = new Date(parts[0], parts[1] - 1, parts[2]);
+  if (selected.getFullYear() !== parts[0] || selected.getMonth() !== parts[1] - 1 || selected.getDate() !== parts[2]) return null;
+  const start = new Date(WORLD_START_DATE.getFullYear(), WORLD_START_DATE.getMonth(), WORLD_START_DATE.getDate());
+  return Math.round((selected.getTime() - start.getTime()) / 86400000);
+}
+
+function createPhoneReminderEditor(existing?: PhoneReminder): HTMLFormElement {
+  const form = document.createElement('form');
+  form.className = 'phone-reminder-form';
+  const titleLabel = document.createElement('label');
+  titleLabel.textContent = 'REMINDER';
+  const title = document.createElement('input');
+  title.type = 'text';
+  title.maxLength = 60;
+  title.required = true;
+  title.placeholder = 'e.g. Call Amma';
+  title.value = existing?.title ?? '';
+  titleLabel.append(title);
+  const dateLabel = document.createElement('label');
+  dateLabel.textContent = 'DATE';
+  const date = document.createElement('input');
+  date.type = 'date';
+  date.required = true;
+  date.min = phoneReminderDateInputValue(getWorldDate(state.world));
+  date.max = phoneReminderDateInputValue(phoneReminderDate(state.world.dayIndex + 90));
+  date.value = phoneReminderDateInputValue(phoneReminderDate(existing?.dayIndex ?? state.world.dayIndex));
+  dateLabel.append(date);
+  const periodLabel = document.createElement('label');
+  periodLabel.textContent = 'TIME';
+  const period = document.createElement('select');
+  const options: Array<{ value: PhoneReminderPeriod; label: string }> = [
+    { value: 'ANYTIME', label: 'Any time' },
+    { value: 'MORNING', label: 'Morning' },
+    { value: 'AFTERNOON', label: 'Afternoon' },
+    { value: 'EVENING', label: 'Evening' },
+    { value: 'NIGHT', label: 'Night' }
+  ];
+  for (const option of options) {
+    const item = document.createElement('option');
+    item.value = option.value;
+    item.textContent = option.label;
+    period.append(item);
+  }
+  period.value = existing?.period ?? 'ANYTIME';
+  periodLabel.append(period);
+  const actions = document.createElement('div');
+  actions.className = 'phone-reminder-form-actions';
+  const submit = document.createElement('button');
+  submit.type = 'submit';
+  submit.textContent = existing ? 'SAVE CHANGES' : 'ADD REMINDER';
+  actions.append(submit);
+  if (existing) {
+    const cancel = document.createElement('button');
+    cancel.type = 'button';
+    cancel.textContent = 'CANCEL';
+    cancel.addEventListener('click', renderPhoneCalendar);
+    actions.append(cancel);
+  }
+  form.append(titleLabel, dateLabel, periodLabel, actions);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const dayIndex = phoneReminderDayIndex(date.value);
+    if (dayIndex === null || dayIndex < state.world.dayIndex || dayIndex > state.world.dayIndex + 90) {
+      toast('Choose a date from today through the next 90 in-game days.');
+      return;
+    }
+    const nextFlags = existing
+      ? updatePhoneReminder(state.flags, existing.id, { title: title.value, dayIndex, period: period.value as PhoneReminderPeriod })
+      : createPhoneReminder(state.flags, title.value, dayIndex, period.value as PhoneReminderPeriod);
+    if (!nextFlags) {
+      toast('Check the reminder details. You can keep up to 20 active reminders.');
+      return;
+    }
+    state.flags = nextFlags;
+    save(true);
+    renderPhoneCalendar();
+    updatePhoneBadge();
+  });
+  return form;
+}
+
+function renderPhoneReminderList(container: HTMLElement): void {
+  const section = document.createElement('section');
+  section.className = 'phone-reminders-section';
+  const heading = document.createElement('h4');
+  heading.textContent = 'Your reminders';
+  const intro = document.createElement('p');
+  intro.textContent = 'Private notes for your own plans. They never change anyone else’s schedule.';
+  section.append(heading, intro);
+  section.append(createPhoneReminderEditor());
+  const reminders = getPhoneReminders(state.flags);
+  if (!reminders.length) {
+    const empty = document.createElement('p');
+    empty.className = 'phone-empty';
+    empty.textContent = 'No reminders yet. Add one when there is something you want to remember.';
+    section.append(empty);
+  }
+  for (const reminder of reminders) {
+    const card = document.createElement('article');
+    card.className = 'phone-reminder-card' + (reminder.completed ? ' is-complete' : '');
+    const title = document.createElement('strong');
+    title.textContent = reminder.title;
+    const meta = document.createElement('small');
+    meta.textContent = formatWorldDate(phoneReminderDate(reminder.dayIndex)) + ' · ' + reminder.period;
+    card.append(title, meta);
+    const actions = document.createElement('div');
+    actions.className = 'phone-reminder-actions';
+    const edit = document.createElement('button');
+    edit.type = 'button';
+    edit.textContent = 'EDIT';
+    edit.addEventListener('click', () => {
+      card.replaceChildren(createPhoneReminderEditor(reminder));
+    });
+    const complete = document.createElement('button');
+    complete.type = 'button';
+    complete.textContent = reminder.completed ? 'REOPEN' : 'DONE';
+    complete.addEventListener('click', () => {
+      state.flags = setPhoneReminderCompleted(state.flags, reminder.id, !reminder.completed);
+      save(true);
+      renderPhoneCalendar();
+      updatePhoneBadge();
+    });
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.textContent = 'DELETE';
+    remove.addEventListener('click', () => {
+      state.flags = deletePhoneReminder(state.flags, reminder.id);
+      save(true);
+      renderPhoneCalendar();
+      updatePhoneBadge();
+    });
+    actions.append(edit, complete, remove);
+    card.append(actions);
+    section.append(card);
+  }
+  container.append(section);
+}
+
 function renderPhoneCalendar(): void {
   const container = $('#phone-calendar-content');
   container.innerHTML = '';
@@ -815,6 +969,26 @@ function renderPhoneCalendar(): void {
   const selectedHeading = document.createElement('h4');
   selectedHeading.textContent = selectedPhoneCalendarDay + (selectedPhoneCalendarDay === currentDay ? ' · TODAY' : '');
   container.append(selectedHeading);
+  const selectedDayIndex = Math.floor(state.world.dayIndex / WORLD_DAYS.length) * WORLD_DAYS.length + WORLD_DAYS.indexOf(selectedPhoneCalendarDay as typeof WORLD_DAYS[number]);
+  const selectedReminders = getPhoneReminders(state.flags).filter(reminder => reminder.dayIndex === selectedDayIndex && !reminder.completed);
+  if (selectedReminders.length) {
+    const reminderSection = document.createElement('section');
+    reminderSection.className = 'phone-calendar-period phone-calendar-reminders';
+    const reminderTitle = document.createElement('strong');
+    reminderTitle.textContent = 'YOUR REMINDERS';
+    reminderSection.append(reminderTitle);
+    for (const reminder of selectedReminders) {
+      const entry = document.createElement('article');
+      entry.className = 'phone-calendar-entry';
+      const name = document.createElement('strong');
+      name.textContent = reminder.title;
+      const detail = document.createElement('p');
+      detail.textContent = reminder.period === 'ANYTIME' ? 'Any time' : reminder.period;
+      entry.append(name, detail);
+      reminderSection.append(entry);
+    }
+    container.append(reminderSection);
+  }
   const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'] as const;
   for (const period of periods) {
     const section = document.createElement('section');
@@ -822,7 +996,7 @@ function renderPhoneCalendar(): void {
     const title = document.createElement('strong');
     title.textContent = period;
     section.append(title);
-    const people = allScheduledPeople(selectedPhoneCalendarDay as typeof WORLD_DAYS[number], period, state.flags, Math.floor(state.world.dayIndex / WORLD_DAYS.length) * WORLD_DAYS.length + WORLD_DAYS.indexOf(selectedPhoneCalendarDay as typeof WORLD_DAYS[number]));
+    const people = allScheduledPeople(selectedPhoneCalendarDay as typeof WORLD_DAYS[number], period, state.flags, selectedDayIndex);
     if (!people.length) {
       const empty = document.createElement('p');
       empty.textContent = 'No scheduled neighbourhood activity.';
@@ -844,12 +1018,13 @@ function renderPhoneCalendar(): void {
     }
     container.append(section);
   }
+  renderPhoneReminderList(container);
 }
 
 function renderPhoneNotifications(): void {
   const container = $('#phone-notifications-content');
   container.innerHTML = '';
-  const notifications: { title: string; detail: string; tab: 'messages' | 'private' | 'feed' }[] = [];
+  const notifications: { title: string; detail: string; tab: 'messages' | 'private' | 'feed' | 'calendar' }[] = [];
   for (const message of unlockedPhoneMessages()) {
     if (!state.readMessages.includes(message.id)) {
       notifications.push({ title: 'Lane Residents · ' + message.sender, detail: message.body, tab: 'messages' });
@@ -870,13 +1045,16 @@ function renderPhoneNotifications(): void {
       notifications.push({ title: 'New neighbourhood post · ' + post.author, detail: post.body, tab: 'feed' });
     }
   }
+  for (const reminder of getDuePhoneReminders(state.flags, state.world.dayIndex, currentWorldPeriod(state.world))) {
+    notifications.push({ title: 'Reminder · ' + reminder.title, detail: formatWorldDate(phoneReminderDate(reminder.dayIndex)) + ' · ' + reminder.period, tab: 'calendar' });
+  }
   const heading = document.createElement('h3');
   heading.textContent = 'Notifications';
   container.append(heading);
   if (!notifications.length) {
     const empty = document.createElement('p');
     empty.className = 'phone-empty';
-    empty.textContent = 'You’re all caught up. New messages and posts will appear here as the story unfolds.';
+    empty.textContent = 'You’re all caught up. New messages, posts and due reminders will appear here as the story unfolds.';
     container.append(empty);
     return;
   }
