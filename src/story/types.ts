@@ -68,6 +68,8 @@ export type Beat = {
   period?: StoryPeriod;
   next?: string;
   choices?: Choice[];
+  /** Replace a low-stakes conversational menu with a single continue action. */
+  autoChoice?: number;
 };
 
 export type Story = Record<string, Beat>;
