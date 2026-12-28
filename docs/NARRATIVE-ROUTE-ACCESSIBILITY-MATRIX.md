@@ -15,7 +15,7 @@
 
 ## Chapter One — Arrival and first-week introductions
 
-**Current state — 29 December 2026:** 260 runtime beats. A source-derived flag-aware route scan finds 23,412 all-branch player-visible words, a 5,978-word shortest route and an 12,036-word longest route. All 260 beats are reachable; no missing destinations or backward calendar transitions were found. The scan applies positive/negative gates, entry flags, choice effects and the renderer's next-beat fallback. These are static source counts, not a test run or playtime measurement; exact-head CI is still pending.
+**Current state — 29 December 2026:** 260 runtime beats. A source-derived flag-aware route scan finds 23,412 all-branch player-visible words, a 5,978-word shortest route and a 12,036-word longest route. All 260 beats are reachable; no missing destinations or backward calendar transitions were found. The scan applies positive/negative gates, entry flags, choice effects and the renderer's next-beat fallback. These are static source counts, not a test run or playtime measurement; exact-head CI is still pending.
 
 **Choice cadence target:** four major story-choice moments for the consolidated chapter: the prologue motivation lens; the Saturday resident-led contribution; the Saturday group-support response as the work winds down; and the Sunday closing reflection. The Friday/Saturday gathering decision remains an explicit attendance/activity opt-in, not a major dialogue/story choice. The Sunday family/solo/home route is likewise an activity decision. The optional lane WhatsApp invitation remains an explicit social opt-in, not a story gate. Ordinary greetings, routine follow-up questions and repeated ask-about-X prompts should flow naturally, while distinct discoveries and meaningful personal responses remain available. The current runtime still has many optional dialogue and activity choices. The overly broad 25-beat conversion was reversed: 22 distinct-content alternatives were restored, while three low-stakes Saturday neighbour exchanges remain narrated CONTINUE scenes. Do not collapse further choices merely because they lack relationship/flag effects; preserve distinct information and agency. Everyday activity decisions (walks, errands, time at home) remain valid life-simulation agency.
 
@@ -25,6 +25,8 @@
 - Later callbacks must not assume a conversation that the player missed.
 
 **Recovery:** Week Two recovery paths exist for missed first meetings with Ananya, Meera and Devika. The Sunday walk can also introduce each neighbour if an earlier encounter was missed; entering the visit records the meeting and memory. The Sunday callback hub exposes only six earned one-shot callbacks (three neighbour meetings, the attended Saturday gathering and the two grandparents' memory conversations). This is not full campaign accessibility certification; later chapter scenes must still gate their knowledge on what Candy actually learned.
+
+**Shortest-route read-through:** the 89-beat, 5,978-word flag-valid route was read in sequence. It declines the tea stall, misses Meera's first encounter, stays home on Saturday and chooses a quiet Sunday. Four continuity mismatches were found and corrected; a final re-read after those edits remains due.
 
 **Pacing risk:** Even the longest current Chapter One route is far below the full-campaign eight-hour benchmark. Chapter One is an introduction week, not a route-length substitute for the full campaign. Do not pad it with mandatory errands or force optional encounters solely to increase word count.
 
