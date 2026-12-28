@@ -846,15 +846,18 @@ test('chapter one maintains a growing minimum narrative length', () => {
     if (memo.has(key)) return memo.get(key);
     assert.ok(!active.has(key), 'unbounded story cycle detected at ' + id);
     active.add(key);
-    const own = countWords(beat.text) + playerChoices(beat).reduce((sum, choice) => sum + countWords(visibleChoiceLabel(beat, choice)), 0);
+    const own = countWords(beat.text);
     const choices = availablePlayerChoices(beat, flags);
     const routes = choices.length
       ? choices.map(choice => ({
           destination: choice.next,
-          flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
+          flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag)),
+          words: countWords(visibleChoiceLabel(beat, choice)) + countWords(choice.response ?? '')
         }))
-      : beat.next ? [{ destination: beat.next, flags }] : [];
-    const result = own + (routes.length ? Math.max(...routes.map(route => longestRoute(route.destination, route.flags))) : 0);
+      : beat.next ? [{ destination: beat.next, flags, words: 0 }] : [];
+    const result = own + (routes.length ? Math.max(...routes.map(route =>
+      route.words + longestRoute(route.destination, route.flags)
+    )) : 0);
     active.delete(key);
     memo.set(key, result);
     return result;
