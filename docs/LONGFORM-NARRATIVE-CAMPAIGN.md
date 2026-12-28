@@ -559,3 +559,12 @@ Five writer-only variation blocks were consolidated into continuous dialogue/nar
 The 28 writer-only variation blocks on the normal mainline route have been converted into continuous dialogue or first-person narration across the Chapter Two scenes. The five remaining variation blocks belong only to optional/legacy scenes C2-04, C2-41 and C2-61. The chapter remains at seven major player-facing choices; routine conversation no longer asks the player to choose among small phrasings or ordinary responses.
 
 The previous additive route estimate (43,993 / 44,299 / 44,535) is superseded because it was calculated before this consolidation. Recalculate the 37-anchor normal route from the current script, choosing one branch at each of the seven major decisions and excluding the three optional/alternate entries, legacy recovery variants and author/continuity notes. The route target remains open until that calculation and an editorial playthrough are complete.
+
+
+## Chapter Two differential route-length update — 28 December 2026
+
+After adding C2-62 and 1,635 words of unbranched scene deepening, the 28 mainline writer-only variation blocks were replaced by continuous dialogue. Using the previous selected-path parser's seven-choice and callback rules, the route was recalculated differentially: the new unified text was compared with the old route's shortest, representative and longest selected responses. This yields **45,416 shortest / 45,493 representative / 45,509 longest words** (approximately **3 h 09 min / 3 h 10 min / 3 h 10 min** at 240 wpm).
+
+This is a differential recount from the prior 40,710 / 41,016 / 41,252 baseline, not an independent fresh parser run. It assumes all 40 mainline units are attended, the full authored cast is available at C2-01/C2-12, one branch is selected at each of the seven major choices, one valid callback path is used, and only the C2-28 afternoon segment is counted. It excludes optional C2-04/C2-13/C2-41, author/continuity notes and legacy recovery alternatives. It is not a mandatory or typical route, and it does not establish actual playtime.
+
+The approved Chapter Two target remains **72,000–86,400 player-facing words**. The current differential shortest estimate is therefore about **26,584 words below the 72,000-word minimum**. Do not close the gap by promoting optional scenes, counting free-roam activities as authored story, or repeating the shared-square explanation. Continue with distinct resident/family progression and then run an independent parser plus an end-to-end editorial route read.
