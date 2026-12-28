@@ -249,3 +249,8 @@ The latest editorial pass consolidated C2-48 after finding that the rehearsal pr
 ## Current route-count verification — 28 December 2026
 
 Verify game run #2681 passed the route-counter test, all 690 tests, TypeScript and the production build on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`. The current selected-path totals are **55,461 / 55,516 / 55,600** shortest / representative / longest. This does not establish a timed runtime or typical playthrough.
+
+
+## Kabir first-meeting / optional callback distinction — 28 December 2026
+
+The earlier Saturday-afternoon Kabir first meeting is separate from C2-07. If it is missed, required C2-20 supplies the introduction. C2-07 / `c2-kabir-bridge` is a later optional week-three callback and must not suppress C2-12's Saturday 27 June afternoon square review.
