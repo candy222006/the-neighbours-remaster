@@ -1382,7 +1382,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-evening-followup',
-    text: `I tell them the shared corner looked different by the time everyone finished on Saturday: the weeds were cleared, the pots were grouped near the wall, and Devika's sign-up sheet had stayed dry. Ajji says she wrote down who offered to water the plants, but wants to confirm the names before adding them to the rota. “I will check with them tomorrow. A list is only useful if people know what they agreed to.” Ajja glances towards the lane. “I'll check the drain by the pots before the next rain. The water always collects there.”`
+    text: `I tell them the shared corner looked different by the time everyone finished on Saturday: the weeds were cleared, the pots were grouped near the wall, and Devika's sign-up sheet had stayed dry. Ajji says she wrote down who offered to water the plants. Devika has a draft rota, but Ajji wants to check that the days still work for everyone before treating it as settled. “A list is only useful if people know what they agreed to.” Ajja glances towards the lane. The drain by the pots always collects water before the next rain, he says; it is worth keeping an eye on.`
   },
 
   'sunday-evening': {
