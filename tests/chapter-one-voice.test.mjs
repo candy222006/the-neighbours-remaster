@@ -493,7 +493,7 @@ test('Thursday market and Devika scenes separate spoken dialogue from Candy POV 
 });
 
 test('Friday and Saturday mixed exchanges use narration while direct replies retain their speakers', () => {
-  for (const id of ['friday-reading', 'friday-garden', 'saturday-arrival-undecided', 'saturday-arrival-reconsidered', 'saturday-supplies', 'saturday-home-kitchen', 'saturday-home-tools', 'saturday-home-later', 'saturday-home-return-work', 'saturday-home-return-people', 'saturday-ananya', 'saturday-meera', 'saturday-devika']) {
+  for (const id of ['friday-reading', 'friday-garden', 'friday-call-appa-response', 'saturday-arrival-undecided', 'saturday-arrival-reconsidered', 'saturday-supplies', 'saturday-home-kitchen', 'saturday-home-tools', 'saturday-home-later', 'saturday-home-return-work', 'saturday-home-return-people', 'saturday-ananya', 'saturday-meera', 'saturday-devika']) {
     assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains Candy POV action or multiple speakers');
   }
   for (const id of ['friday-prepare', 'friday-undecided', 'friday-decline', 'saturday-arrival-accepted']) {
