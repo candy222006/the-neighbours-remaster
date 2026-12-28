@@ -1168,3 +1168,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Corrected the earlier Monday 22 June suggestion after the full chronological schedule check exposed C2-44 at Shetty home in that same evening period. The other Monday/Wednesday/Friday Meera-home evenings are also occupied by required mainline scenes: C2-29 (15 June), C2-61 (17 June), C2-48 (19 June), C2-20 (24 June) and C2-21 (26 June).
 - C2-63 therefore has no approved Chapter Two window. It remains optional, screenplay-only, unscheduled and excluded from the 40-entry route count until a genuinely free future period is identified. Do not displace a mainline scene, higher-priority Meera arc or legacy C2-05.
 - No runtime event, schedule, flag or route gate changed. Screenplay commit: `1f8bad82388f56cb712ba92d4bf13b42f6ee4941`; route-matrix commit: `7f918f0da0ff5226e1834985de406c942a63b545`. Exact-head verification and route recount pending.
+
+
+## Batch verification — 28 December 2026
+
+Verify game **#2943 passed** on screenplay commit `47808a7d1569e791ea1b930387e690ed910d776e`: story/relationship validation, **732/732 tests**, TypeScript and Vite production build passed. Parser output: **52,859 / 52,920 / 53,047** shortest/representative/longest across 40 required entries and seven major choices; exclusions are 15 first-meeting recovery blocks / 866 words, one household-memory catalogue / 40 words, and the C2-22 presence fallback / 340 words. Optional C2-41/C2-63 and author/continuity text are excluded. The later C2-63 schedule wording correction is optional-only and does not affect this count; Verify #2947 on the latest handoff head remains in progress.
+
+Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047), C2-25 (1,240), C2-46 (729) and C2-52 (794). No player choice, cast, location, schedule, flag, task or system was added. C2-63 remains optional and unscheduled because all remaining Meera home evenings are occupied by required mainline scenes.
