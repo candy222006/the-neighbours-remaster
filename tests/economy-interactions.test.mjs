@@ -240,7 +240,7 @@ test('market basket rejects empty, duplicate, unknown and invalid quantity lines
   ]).reason, 'duplicate-item');
   assert.equal(economy.purchaseMarketBasket(initial, flags, 1, 'MORNING', [{ itemId: 'unknown', quantity: 1 }]).reason, 'unknown-item');
   for (const quantity of [0, -1, 1.5, 100, Number.NaN]) {
-    assert.equal(economy.purchaseMarketBasket(initial, flags, 1, [{ itemId: 'market-bananas', quantity }]).reason, 'invalid-quantity');
+    assert.equal(economy.purchaseMarketBasket(initial, flags, 1, 'MORNING', [{ itemId: 'market-bananas', quantity }]).reason, 'invalid-quantity');
   }
   assert.deepEqual(initial, { wallet: 500, inventory: {}, transactions: [] });
   assert.deepEqual(flags, ['keep-this']);
