@@ -103,7 +103,7 @@ test('private family and neighbour threads expose local composers without adding
   assert.match(main, /This note does not create an automatic reply or story effect/);
   assert.match(main, /createPlayerPhoneMessage\(state\.flags, recipientId, recipientName/);
   assert.match(main, /label\.htmlFor = draft\.id/);
-  assert.match(main, /state\.history\.push\('Phone — sent a private message to '/);
+  assert.match(main, /state\.history\.push\(mode === 'comment'/);
 });
 
 
