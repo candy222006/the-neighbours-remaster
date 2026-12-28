@@ -189,7 +189,7 @@ app.innerHTML = `
     <figure class="menu-character-card" data-menu-character="meera"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Meera</figcaption></figure>
     <figure class="menu-character-card" data-menu-character="devika"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Devika</figcaption></figure>
   </div>
-  <div class="boot-mark">THE <span>NEIGHBOURS</span></div>
+  <img class="boot-game-logo" src="/assets/branding/the-neighbours-animated-logo.svg" alt="The Neighbours" fetchpriority="high">
   <p>SETTING THE SCENE</p>
   <span class="boot-caption">A LITTLE WORLD IS WAKING UP</span>
   <span class="boot-loading-rule" aria-hidden="true"></span>
