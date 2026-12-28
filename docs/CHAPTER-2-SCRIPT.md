@@ -4329,31 +4329,31 @@ A child retrieves the paper cup from the wall. The cyclist moves on. The newspap
 
 The chalk marks are still visible from the first conversation. The bench has been moved just enough to test the walking line, and nobody has fixed anything permanently. The square looks familiar, but I notice the small differences now: the gap beside the bench, the open patch near the tree and the noticeboard cover that has not yet been settled.
 
-Ananya checks the distance between the bench and the path, then steps back to see it from the entrance. Meera compares the empty-space photographs from the previous week and points out where people naturally pause. Devika has a short draft ready, but she does not read it aloud unless someone asks.
+If Ananya is both known to me and present, she checks the distance between the bench and the path, then steps back to see it from the entrance. If Meera is both known and present, she compares the empty-space photographs from the previous week and points out where people naturally pause. If Devika is both known and present, she has a short draft ready, but does not read it aloud unless someone asks.
 
-The residents have not treated the trial as a performance. People have come through at different hours. Some have stopped; others have crossed without looking at the bench. A person carrying a bag used the wider side. Someone else sat beneath the tree. The observations are useful because they are ordinary, not because every person has been asked to repeat the same movement.
+If at least one eligible resident is present, the trial is discussed as an ordinary arrangement rather than a performance. People have come through at different hours. Some have stopped; others have crossed without looking at the bench. A person carrying a bag used the wider side. Someone else sat beneath the tree. The observations are useful because they are ordinary, not because every person has been asked to repeat the same movement.
 
 The first conversation still shapes how the group talks about the arrangement. If Candy suggested a temporary trial, the chalk marks and movable bench are visible reminders that the arrangement was never permanent. If he asked residents about practical inconvenience, the notes preserve the concerns in the words people used rather than rewriting them as a design brief. If he chose to observe without taking a side, the residents have continued the discussion without treating his absence as a problem.
 
-Where Ananya and Meera are both known, Ananya measures the gap beside the bench with the edge of her sketchbook. Meera watches a cyclist pass.
+Where Ananya and Meera are both known to Candy and actually present, Ananya measures the gap beside the bench with the edge of her sketchbook. Meera watches a cyclist pass.
 
 **MEERA:** That turn is easier now. The photograph will not tell us whether it stays easy when the square is busier.
 
 **ANANYA:** Then we check it when it is busy too.
 
-Where Ananya and Devika are both known, Devika checks the wording on the temporary notice.
+Where Ananya and Devika are both known to Candy and actually present, Devika checks the wording on the temporary notice.
 
 **DEVIKA:** It says this is a trial. It does not assign anyone a permanent duty.
 
 **ANANYA:** That is what I intended. I want the space tested, not a new committee created by accident.
 
-Where Meera and Devika are both known, Meera offers to make a second set of photographs after the bench has been used for a few days.
+Where Meera and Devika are both known to Candy and actually present, Meera offers to make a second set of photographs after the bench has been used for a few days.
 
 **DEVIKA:** Keep the captions observational. A picture can make a temporary arrangement look officially approved.
 
 **MEERA:** Then the caption will say when it was taken and what was still being tested.
 
-If an eligible lead resident is present, they turn towards me. The question is not whether I can decide for everyone. It is what I think the residents should pay attention to before they settle the next version. If no eligible resident is present, omit the lead dialogue and all exchanges that require a resident to be physically there. I can still observe the temporary arrangement and make the same choice privately, but the choice cannot be recorded as a recommendation heard by the residents or as a change to their next step.
+If an eligible lead resident is present, they turn towards me. The question is not whether I can decide for everyone. It is what I think the residents should pay attention to before they settle the next version. If no eligible resident is present, omit all resident descriptions, dialogue and exchanges that require someone to be physically there. The scene remains my own observation of the temporary arrangement, and the major choice is private; it cannot be recorded as a recommendation heard by the residents or as a change to their next step.
 
 If Ananya leads, she says:
 
@@ -4367,7 +4367,7 @@ If Devika leads, she says:
 
 **DEVIKA:** We have enough to review the arrangement. We should record what worked and leave the parts that need adjustment open.
 
-A few household observations are present only when their existing flags are set. They are reminders of what residents have already said, not evidence that Candy attended an optional conversation or that one person speaks for everyone.
+When the relevant household-memory flag is set, one brief observation may recall what that resident previously contributed. These are memories of earlier conversations, not evidence that the resident is physically present now or that Candy attended an optional scene.
 
 - Deepa's point may be about the shade moving after eleven, children's use of the open patch, or the usefulness of leaving some space unassigned.
 - Kiran's point may distinguish a visibly uneven surface from a professional inspection or repair promise.
@@ -4378,11 +4378,11 @@ A few household observations are present only when their existing flags are set.
 - Rohan's game plan may keep an open joining point, a slower game he enjoys, or something that works if Candy cannot attend.
 - Isha's print test may focus on distance, hierarchy or the balance between illustration and essential information.
 
-Someone asks whether the bench can stay where it is. Another resident says the path is easier to pass. A third points out that the noticeboard still needs a cover when the rain comes sideways. The arrangement is useful because it can still change.
+If an eligible resident is present, the group considers whether the bench can stay where it is. One person says the path is easier to pass; another points out that the noticeboard still needs a cover when the rain comes sideways. The arrangement is useful because it can still change.
 
-The lead resident asks everyone to separate what they saw from what they think should happen next. It is a small distinction, but it changes the tone of the conversation. Nobody is asked to defend a preference as though it were a fact.
+If an eligible resident is present, the lead asks everyone to separate what they saw from what they think should happen next. It is a small distinction, but it changes the tone of the conversation. Nobody is asked to defend a preference as though it were a fact.
 
-One resident says the bench was easier to reach when it stayed closer to the tree. Another says the wider route mattered more when the bench was occupied. A third remembers that the shade had moved by the time they came through later in the day. The observations do not cancel one another. They describe different moments and different ways of using the same space.
+The resident-led discussion, when present, keeps different observations distinct: the bench was easier to reach closer to the tree; the wider route mattered more when it was occupied; and the shade had moved by a later visit. The observations do not cancel one another. They describe different moments and different ways of using the same space.
 
 Ananya places the two drawings beside each other. She points to the route line, then to the space where someone might stand before sitting down. She says the drawings were never meant to predict every movement. They show the trade-off clearly enough that the residents can decide what they want to test again.
 
@@ -4396,13 +4396,13 @@ Devika turns the temporary notice towards the group. The wording says the layout
 
 **DEVIKA:** We can record what we decided to try. We shouldn't write that everyone has agreed to maintain it indefinitely.
 
-A short pause follows. Nobody rushes to fill it. The lead resident looks at the bench and then at the path. The next question is not who will take charge. It is what would make another trial useful.
+If an eligible resident is present, a short pause follows. Nobody rushes to fill it. The lead looks at the bench and then at the path. The next question is not who will take charge. It is what would make another trial useful.
 
 One resident suggests keeping the bench where it is for a few more days and checking the route when it is occupied. Another asks whether the noticeboard cover can be looked at separately, since the rain issue does not depend on the bench. The group agrees that these are two different questions. Solving one does not have to wait for the other.
 
 I notice how much of the conversation is about keeping the work small. A bench can be moved. A notice can be rewritten. A concern can be raised. Nobody needs to create a committee, collect a fee or promise a weekly shift before the residents know whether the arrangement works.
 
-The lead resident asks whether anyone has a reason the trial should stop immediately. Nobody raises an urgent safety concern. That does not mean every detail is settled; it means the current version can remain in place while the next observation is made.
+If an eligible resident is present, the lead asks whether anyone has a reason the trial should stop immediately. Nobody raises an urgent safety concern. That does not mean every detail is settled; it means the current version can remain in place while the next observation is made.
 
 **MEERA:** We should be careful not to call the quiet hour proof that the path is clear. We need to see it when people are actually passing through.
 
@@ -4410,9 +4410,9 @@ The lead resident asks whether anyone has a reason the trial should stop immedia
 
 Devika writes down the two points without adding a deadline that nobody has chosen. The note is brief: check the route with the bench occupied; review the noticeboard cover separately. The residents can return to those questions when they have another ordinary day of use to compare.
 
-I ask whether that means the current arrangement stays.
+If an eligible resident is present, I ask whether that means the current arrangement stays.
 
-The lead resident says it stays as a trial, not as a final answer. If someone finds the route difficult, they can say so. If the shade becomes uncomfortable, the bench can move. If the noticeboard cover needs attention, that can be discussed on its own. The group does not need to solve every problem in the same conversation.
+The lead says it stays as a trial, not as a final answer. If someone finds the route difficult, they can say so. If the shade becomes uncomfortable, the bench can move. If the noticeboard cover needs attention, that can be discussed on its own. The group does not need to solve every problem in the same conversation.
 
 The residents look at the square again. It is not suddenly more organised. The bench is still a bench, the tree still gives shade that moves, and the noticeboard still needs a better cover. What has changed is that the people discussing it have a clearer way to tell one another what they noticed without pretending that one person's experience settles the question for everyone.
 
@@ -4455,7 +4455,7 @@ The selected response does not become a binding decision. **If an eligible resid
 
 **If no eligible resident was present:** Skip the resident discussion and outcome summary entirely. I leave the square with my own preference still private. The trial remains whatever arrangement the residents had already put in place; my observation has not changed it, and I do not know what they will examine next.
 
-I step away while the conversation continues. A person crosses the square without stopping. Another sits beneath the tree. The place has not become a project that needs everyone to watch it. It is still part of the neighbourhood's ordinary day.
+If an eligible resident was present, I step away while the conversation continues. A person crosses the square without stopping. Another sits beneath the tree. The place has not become a project that needs everyone to watch it. It is still part of the neighbourhood's ordinary day. If no eligible resident was present, I leave after observing the temporary arrangement on my own. Nothing I thought or noticed has changed the residents' next step.
 
 **Continuity:** C2-12 is the existing second major shared-space choice. Include only residents who are both met and actually present; if none are eligible, keep the scene Candy-only and treat his choice as a private perspective that does not change the residents' next step. Household callbacks require their actual flags and must not imply optional-scene attendance. The selected resident-led outcome is reflected later by C2-14 only when Candy was present for and heard it; do not announce a final permanent layout here. Missing optional scenes must never be described as attended.
 
