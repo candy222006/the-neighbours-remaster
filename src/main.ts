@@ -47,6 +47,7 @@ import type { PetId } from './world/pets/types';
 import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUpgrade, setHarbourPrice, openHarbourDay, getHarbourForecast, HARBOUR_UPGRADES } from './world/harbour-days';
 import { createBattleState, stepBattle, reloadBattleWeapon, battleAliveCount, getBattleRadar, type BattleState, type BattleInput } from './world/last-stand';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile, retainComputerTaskFlags } from './world/computer';
+import { COMPUTER_WEBSITES, getComputerWebsite, getComputerWebPage, searchComputerWeb, retainComputerWebReadFlags } from './world/computer-web';
 import { getFreelanceCompletionFlag, getFreelanceTask, retainFreelanceCompletionFlags } from './world/freelance-work';
 import { WORKSPACE_APPS, getWorkspacePinnedAppIds, getWorkspaceTaskSearchItems, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceSearchItem } from './world/computer-workspace';
 import { addComputerHandoff, getComputerHandoffs, removeComputerHandoff } from './world/computer-handoffs';
@@ -2418,7 +2419,7 @@ function restoreSave(raw: string): boolean {
     const rawFlags = Array.isArray(candidate.flags)
       ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
-    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))];
+    const retainedFlags = retainComputerWebReadFlags(rawFlags, [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-email-state:') || flag.startsWith('computer-device-handoffs:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))]);
     const retainedActivityFlags = retainFestivalActivityFlags(
       rawFlags,
       retainPersonalActivityFlags(
@@ -4780,10 +4781,70 @@ function renderComputerNotes(container: HTMLElement): void {
 }
 function renderComputerBrowser(container: HTMLElement): void {
   const heading = document.createElement('h3');
-  heading.textContent = 'Offline reading';
+  heading.textContent = 'Harbour Web';
   const intro = document.createElement('p');
-  intro.textContent = 'A small collection of saved articles and reference notes. No network connection is needed.';
+  intro.textContent = 'Browse a small collection of local websites. Everything is stored on this computer, so the pages work offline.';
   container.append(heading, intro);
+
+  const searchForm = document.createElement('form');
+  searchForm.className = 'computer-browser-search';
+  const searchInput = document.createElement('input');
+  searchInput.type = 'search';
+  searchInput.placeholder = 'Search local websites and pages…';
+  searchInput.setAttribute('aria-label', 'Search local websites and pages');
+  const searchButton = document.createElement('button');
+  searchButton.type = 'submit';
+  searchButton.textContent = 'SEARCH';
+  const results = document.createElement('div');
+  results.className = 'computer-browser-results';
+  searchForm.append(searchInput, searchButton);
+  searchForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const query = searchInput.value.trim();
+    results.innerHTML = '';
+    if (!query) {
+      const hint = document.createElement('p');
+      hint.textContent = 'Type a topic to search the local web.';
+      results.append(hint);
+      return;
+    }
+    const matches = searchComputerWeb(query);
+    const label = document.createElement('small');
+    label.textContent = matches.length + ' RESULT' + (matches.length === 1 ? '' : 'S') + ' FOR “' + query.toUpperCase() + '”';
+    results.append(label);
+    if (!matches.length) {
+      const empty = document.createElement('p');
+      empty.textContent = 'No local pages matched that search. Try a broader word such as nature, learning or photography.';
+      results.append(empty);
+      return;
+    }
+    for (const page of matches) appendComputerWebPageCard(results, page.id);
+  });
+  container.append(searchForm, results);
+
+  const directoryHeading = document.createElement('h4');
+  directoryHeading.textContent = 'LOCAL WEBSITES';
+  container.append(directoryHeading);
+  for (const site of COMPUTER_WEBSITES) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const title = document.createElement('strong');
+    title.textContent = site.name;
+    const address = document.createElement('small');
+    address.textContent = site.address + ' · ' + site.category;
+    const detail = document.createElement('p');
+    detail.textContent = site.description;
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = 'VISIT WEBSITE';
+    open.addEventListener('click', () => renderComputerWebsite(container, site.id));
+    card.append(title, address, detail, open);
+    container.append(card);
+  }
+
+  const savedHeading = document.createElement('h4');
+  savedHeading.textContent = 'SAVED READING';
+  container.append(savedHeading);
   for (const article of COMPUTER_ARTICLES.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
     const card = document.createElement('article');
     card.className = 'computer-content-card';
@@ -4800,6 +4861,88 @@ function renderComputerBrowser(container: HTMLElement): void {
     card.append(title, category, teaser, open);
     container.append(card);
   }
+}
+
+function appendComputerWebPageCard(container: HTMLElement, pageId: string): void {
+  const page = getComputerWebPage(pageId);
+  if (!page) return;
+  const site = getComputerWebsite(page.siteId);
+  const card = document.createElement('article');
+  card.className = 'computer-content-card';
+  const title = document.createElement('strong');
+  title.textContent = page.title;
+  const category = document.createElement('small');
+  category.textContent = (site?.name ?? 'LOCAL WEB') + ' · ' + page.category;
+  const teaser = document.createElement('p');
+  teaser.textContent = page.teaser;
+  const open = document.createElement('button');
+  open.type = 'button';
+  open.textContent = 'OPEN PAGE';
+  open.addEventListener('click', () => renderComputerWebPage(container, pageId));
+  card.append(title, category, teaser, open);
+  container.append(card);
+}
+
+function renderComputerWebsite(container: HTMLElement, siteId: string): void {
+  const site = getComputerWebsite(siteId);
+  if (!site) return;
+  container.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = site.name;
+  const address = document.createElement('small');
+  address.textContent = '⌁ ' + site.address + ' · ' + site.category;
+  const intro = document.createElement('p');
+  intro.textContent = site.description;
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'BACK TO WEB HOME';
+  back.addEventListener('click', () => renderComputerBrowser(container));
+  container.append(heading, address, intro, back);
+  for (const pageId of site.pageIds) appendComputerWebPageCard(container, pageId);
+}
+
+function renderComputerWebPage(container: HTMLElement, pageId: string): void {
+  const page = getComputerWebPage(pageId);
+  if (!page) return;
+  const site = getComputerWebsite(page.siteId);
+  container.innerHTML = '';
+  const heading = document.createElement('h3');
+  heading.textContent = page.title;
+  const address = document.createElement('small');
+  address.textContent = (site?.address ?? 'harbourweb.local') + ' / ' + page.id;
+  const category = document.createElement('small');
+  category.textContent = page.category;
+  const body = document.createElement('p');
+  body.className = 'computer-reading-text';
+  body.textContent = page.body;
+  const readFlag = 'computer-web-read:' + page.id;
+  const alreadyRead = state.flags.includes(readFlag);
+  const finish = document.createElement('button');
+  finish.type = 'button';
+  finish.textContent = alreadyRead ? 'READ · OPEN AGAIN ANYTIME' : 'SAVE TO READING HISTORY · USES THIS PART OF THE DAY';
+  finish.disabled = alreadyRead;
+  finish.addEventListener('click', () => {
+    if (state.flags.includes(readFlag)) return;
+    state.flags.push(readFlag);
+    state.history.push('Computer browser — Read “' + page.title + '”.');
+    recordJournalEntry('personal', page.title, page.body);
+    advanceWorldTimeWithinNeighbourHomeVisit();
+    save(true);
+    renderComputerApp();
+  });
+  const relatedHeading = document.createElement('h4');
+  relatedHeading.textContent = 'YOU MIGHT ALSO LIKE';
+  const home = document.createElement('button');
+  home.type = 'button';
+  home.textContent = 'WEB HOME';
+  home.addEventListener('click', () => renderComputerBrowser(container));
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'BACK TO ' + (site?.name ?? 'WEBSITE').toUpperCase();
+  back.addEventListener('click', () => renderComputerWebsite(container, page.siteId));
+  container.append(heading, address, category, body, finish, relatedHeading);
+  for (const relatedId of page.relatedPageIds ?? []) appendComputerWebPageCard(container, relatedId);
+  container.append(back, home);
 }
 
 function renderComputerArticle(container: HTMLElement, article: typeof COMPUTER_ARTICLES[number]): void {
