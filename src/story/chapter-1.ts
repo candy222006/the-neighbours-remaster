@@ -780,8 +780,8 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     text: 'A slim folder slips from a woman’s open tote and lands near the edge of the pavement. She has already taken two steps before noticing. I pick it up before the passing scooters can splash it.',
     choices: [
-      { label: 'Call out and hand it back.', next: 'thursday-devika-hello', effects: [{ character: 'devika', changes: { familiarity: 1, trust: 1 }, memory: 'Candy returns Devika’s folder before it gets caught in the rain.', flag: 'returned-devika-folder' }] },
-      { label: 'Walk over and return it quietly.', next: 'thursday-devika-return', effects: [{ character: 'devika', changes: { familiarity: 1, respect: 1 }, memory: 'Candy quietly returns Devika’s folder in the market.', flag: 'returned-devika-folder' }] }
+      { label: 'Call out and hand it back.', next: 'thursday-devika-hello', effects: [{ character: 'devika', changes: { familiarity: 2, trust: 1 }, memory: 'Candy returns Devika’s folder before it gets caught in the rain.', flag: 'returned-devika-folder' }] },
+      { label: 'Walk over and return it quietly.', next: 'thursday-devika-return', effects: [{ character: 'devika', changes: { familiarity: 2, respect: 1 }, memory: 'Candy quietly returns Devika’s folder in the market.', flag: 'returned-devika-folder' }] }
     ]
   },
   'thursday-devika-hello': {
@@ -806,11 +806,8 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'nanu Devika menan. illee hattira kelasa ide. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.”',
-    choices: [
-      { label: '“Candy. I’m staying with my grandparents for a while.”', next: 'thursday-devika-chat', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika learns Candy is staying with Srinivasa and Saraswathi.' }] },
-      { label: '“howdu, avara maneyallee iddiini. (Yes, I’m staying at their house.)”', next: 'thursday-devika-chat', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika learns Candy is staying with Srinivasa and Saraswathi.' }] }
-    ]
+    text: 'nanu Devika menan. illee hattira kelasa ide. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.” I tell her I’m staying with my grandparents for a while. “Howdu, avara maneyallee iddiini.”',
+    next: 'thursday-devika-chat'
   },
   'thursday-devika-chat': {
     speaker: 'Devika',
