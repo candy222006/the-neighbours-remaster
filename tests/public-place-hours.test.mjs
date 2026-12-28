@@ -29,6 +29,9 @@ test('public business opening windows follow the authored daily activity periods
     bakery: 'visit-bakery',
     pharmacy: 'visit-pharmacy',
     'clothing-store': 'visit-clothing-store',
+    boutique: 'visit-boutique',
+    'barber-shop': 'visit-barber-shop',
+    boathouse: 'visit-boathouse',
     market: 'visit-market',
     cafe: 'visit-cafe'
   };
@@ -52,7 +55,7 @@ test('the market closes earlier while neighbourhood businesses close at night', 
   assert.equal(world.isPublicPlaceOpen('market', 'EVENING'), false);
   assert.equal(world.isPublicPlaceOpen('market', 'NIGHT'), false);
 
-  for (const locationId of ['provision', 'tea', 'bakery', 'pharmacy', 'cafe', 'clothing-store']) {
+  for (const locationId of ['provision', 'tea', 'bakery', 'pharmacy', 'cafe', 'clothing-store', 'boutique', 'barber-shop', 'boathouse']) {
     assert.equal(world.isPublicPlaceOpen(locationId, 'MORNING'), true, locationId);
     assert.equal(world.isPublicPlaceOpen(locationId, 'AFTERNOON'), true, locationId);
     assert.equal(world.isPublicPlaceOpen(locationId, 'EVENING'), true, locationId);
