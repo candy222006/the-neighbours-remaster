@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-61 Meera photo-essay progression)
+
+- Integrated a distinct editorial step from archived C2-63 into C2-61: Meera tests the bus-shelter print's position, records the different capture dates, and writes *Between showers* as a provisional working title. She retains full authorship; no publication or client deliverable is implied.
+- C2-63 is now archived source-only, not a separate Chapter Two visit. Do not schedule it without a new window/duplication review.
+- Screenplay head: `d23aadfc1718558f4d64d372c1468cb571aa2073`; screenplay blob: `fc1d846c2cbba9c2171be5dc11e787f2a6bcc239`.
+- Added **150** common tokens under the committed parser tokenizer. Arithmetic route estimate: **49,798 / 49,859 / 49,986**; shortest is 22,202 below 72,000. Not a fresh parser run or measured runtime.
+- Continue Chapter Two only; no merge/rebase, Chapter Three or Mira systems review. Exact-head parser/CI verification pending.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-01 group texture)
 
 - Added a short presence-gated group beat to C2-01 for the route where Ananya, Meera and Devika are all known/present: a gust catches Ananya's sketchbook; Meera and Devika help keep it open; the three share a small joke. It does not begin the square discussion, add a choice or assign Candy responsibility.
