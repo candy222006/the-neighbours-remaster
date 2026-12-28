@@ -99,3 +99,13 @@ test('every authored weekly window is deterministic and never places one residen
     }
   }
 });
+
+
+test('town map, town presence and daily schedule pass the current day index to schedule resolution', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const currentWindow = 'allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags, state.world.dayIndex)';
+  assert.equal(main.split(currentWindow).length - 1, 2, 'town map and town-life presence must use the current world day index');
+  assert.match(main, /const townPeople = allScheduledPeople\(day, period, state\.flags, state\.world\.dayIndex\)/, 'daily schedule must use the current world day index');
+  assert.doesNotMatch(main, /allScheduledPeople\(currentWorldDay\(state\.world\), currentWorldPeriod\(state\.world\), state\.flags\)/, 'no current-window display may omit the day index');
+  assert.doesNotMatch(main, /allScheduledPeople\(day, period, state\.flags\)/, 'daily schedule must not omit the day index');
+});
