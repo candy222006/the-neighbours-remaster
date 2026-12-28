@@ -124,3 +124,12 @@ test('save restoration preserves objective lifecycle flags and My Plans derives 
 test('calendar scheduled plans use the shared day-and-status resolver', () => {
   assert.match(main, /getScheduledObjectivesForDay\(OBJECTIVES, dayIndex, \{ flags: state\.flags, dayIndex: currentDayIndex \}\)/);
 });
+
+
+test('scheduled phone calendar commitments can open their canonical destination on the town map', () => {
+  assert.match(main, /locationId: 'lane'/);
+  assert.match(main, /if \(plan\.locationId\)/);
+  assert.match(main, /selectedMapLocation = plan\.locationId!/);
+  assert.match(main, /renderTownMap\(\);[\s\S]*?\$\('#phone-modal'\)\.hidden = true;[\s\S]*?\$\('#town-map-modal'\)\.hidden = false;/);
+  assert.match(main, /locationButton\.textContent = 'VIEW LOCATION ON MAP'/);
+});
