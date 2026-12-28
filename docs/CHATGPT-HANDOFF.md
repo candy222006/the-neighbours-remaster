@@ -1,3 +1,14 @@
+# Latest execution handoff — 28 December 2026 (C2-45 exact-head verification)
+
+- **PR #283** remains open, draft and unmerged. Current branch head at this checkpoint: `554cc2ebfd28356cb15eea92da225d222c4582a1`; latest screenplay head: `30a97290f12775ac4fde173c0bc35e4a924b1fad`.
+- **Verify game #2863 passed** on the exact screenplay head `30a97290f12775ac4fde173c0bc35e4a924b1fad`: story/relationship validation passed, **717/717 tests passed**, TypeScript checking and Vite production build succeeded.
+- Fresh route parser output from #2863: **54,900 shortest / 54,961 representative / 55,088 longest** player-facing words across 40 required entries and seven major choices. Full-attendance/full-cast selected-path estimates, not measured runtime. The shortest path is **17,100 words below** the 72,000-word minimum target. Do not pad merely to close the gap.
+- C2-45's repeated teaching explanation was trimmed by 1,430 characters. Its delivery decision, Tara pickup uncertainty, Kavitha's classroom detail, couple chemistry and note source for C2-25 remain.
+- **Verify game #2864** is running on the latest documentation-only head `554cc2ebfd28356cb15eea92da225d222c4582a1`. #2863 is the exact screenplay verification; #2864 must complete before claiming the latest documentation head is green.
+- Chapter Two only. Keep the seven major choices, continuity/presence gates, cast and scene windows intact. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase.
+
+---
+
 # Latest execution handoff — 28 December 2026 (C2-45 Nayak scene pass)
 
 - **PR #283** remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Latest screenplay head: `30a97290f12775ac4fde173c0bc35e4a924b1fad`.
