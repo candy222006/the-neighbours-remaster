@@ -2590,3 +2590,9 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Added an explicit author-facing attendance gate above the C2-46 → C2-14 client-room callback. Missed-C2-46 routes omit the callback rather than showing a hypothetical memory.
 - Updated the route matrix timeline and Ananya arc note, the narrative audit, and the route parser's author-marker list. No new named NPC, route flag, choice, schedule, location, task, system or romance milestone.
 - Route count remains **unverified** after the prior screenplay edits. The arithmetic 52,776 / 52,837 / 52,964 estimate is withdrawn pending a clean parser run against the exact current screenplay and independent audit. Do not quote it as current.
+
+
+## C2-29 cast/location continuity — 28 December 2026
+
+- Clarified that C2-29's square observation is Candy-only, while Ajji appears only in the return-home coda at the grandparents' home.
+- Updated the screenplay continuity note, route-matrix entry and regression test. No schedule, flag, new character, task or system was added.
