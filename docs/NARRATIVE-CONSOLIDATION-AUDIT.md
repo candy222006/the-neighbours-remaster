@@ -1,3 +1,11 @@
+## C2-41 missed-introduction recovery — 28 December 2026
+
+The optional C2-41 Shetty-home route now introduces Deepa and/or Kabir only if Candy has not met them, using their existing `met-deepa-shetty` and `met-kabir` flags and first-meeting memories. If C2-42 or C2-20 was missed, the scene remains self-contained without inventing prior knowledge. Known residents do not repeat introductions.
+
+No new flag or route. C2-41 remains optional and excluded from selected-path word totals.
+
+---
+
 ## Meera first-meeting recovery flag consistency — 28 December 2026
 
 C2-47 and C2-28 now explicitly reference the existing `met-meera` flag and first-meeting memory, consistent with C2-17/C2-59. No new flag or duplicate introduction. No selected-path word-count change because the recovery text is excluded.
