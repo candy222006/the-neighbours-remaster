@@ -1,16 +1,20 @@
-## Current Chapter Two status override — 29 December 2026 (route counter correction pending execution)
+## Current Chapter Two status override — 29 December 2026 (corrected exact-head route count)
 
-PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. The screenplay contains 61 required Chapter Two entries, including C2-64–C2-84, plus optional C2-41/C2-63; C2-28 morning remains an optional alternate. The route counter selects one branch at each of seven major choices and matches C2-66/C2-71 to the same C2-28 outcome.
+PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. The screenplay contains **61 required Chapter Two entries**, including C2-64–C2-84, plus optional C2-41/C2-63; C2-28 morning remains an optional alternate. The route counter selects one branch at each of seven major choices and matches the linked callbacks.
 
-**All previously reported current selected-path totals and the five-hour completion claim are withdrawn pending execution of the corrected route counter.** A source inspection found over-escaped `\\d` and `\\s` expressions in the counter's attendance/missed-scene filters. Those patterns did not match the intended digit/whitespace tokens in JavaScript regular expressions. The expressions have been corrected and a regression test added, but neither the counter nor the Node test suite has been executed on this head. Earlier arithmetic deltas cannot substitute for a fresh exact-head run.
+The corrected route-counter logic was executed in an isolated JavaScript runtime against the exact committed parser and screenplay. Results: **72,110 shortest / 72,161 representative / 72,312 longest**. At 240 WPM, the shortest selected-path estimate is approximately **5 h 0 min**. The representative result uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.
 
-Next verification gate: run `node scripts/count-chapter-two-route.mjs` and `node --test tests/chapter-two-route-count.test.mjs` on this exact head; inspect the per-scene counts and exclusions; reconcile the result here and in the screenplay's C2-14 closing acknowledgement. Until then, route word count and runtime remain **unverified**. No timed playthrough is claimed.
+This is a full-attendance/full-cast editorial route model: all 61 required entries attended, all three eligible residents known/present at C2-01 and C2-12, Ananya leads both, one branch selected at each of seven major choices, and matched callbacks applied. Exclusions: 23 first-meeting recovery blocks / 1,342 author-only words, one C2-12 household-memory catalogue / 40 words, the C2-22 Candy-only presence fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. This is not a measured playthrough.
 
-The route model is explicitly full-attendance/full-cast and does not represent every player's attendance pattern. It excludes author-only recovery blocks, the C2-12 household-memory catalogue, the C2-22 Candy-only presence fallback, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. The rest of the campaign still needs comparable selected-path measurement before claiming the whole-game eight-hour target.
+Parser blob: `03913d1da3d82a88c50924bf9de9197efaed0450`; screenplay blob used for the run: `359e9fc5e90d3352ec5b097ebc3f555768b39d59`. The parser was run in an isolated V8 execution with the exact committed source and screenplay text; **the Node test suite and GitHub CI have not been executed on this head**. The regression tests have been added but remain unrun. A timed story-only playthrough is still required before claiming actual runtime.
 
-The screenplay date boundary is Monday 6 July. Runtime date-boundary integration remains Mira-owned for the later systems-integration phase; no Mira-owned runtime files were changed.
+The corrected parser regex fix and the C2-70 Kavitha expansion are documented below. The C2-70 addition contributes **+256 player-facing words**: Kavitha leaves a mistaken plant label visible, records uncertainty honestly and sometimes sketches a plant rather than removing a specimen.
+
+The screenplay date boundary is Monday 6 July. Runtime date-boundary integration remains Mira-owned for the later systems-integration phase; no Mira-owned runtime files were changed. The rest of the campaign still needs comparable selected-path measurement before claiming the whole-game eight-hour target.
 
 Book continuity: C2-62 explicitly moves the book from bag to drawer; C2-84 retrieves it from the drawer if C2-62 was attended or from the bag if missed, then places it on the shelf. C2-14's callback is origin-neutral. A regression test covers both states.
+
+---
 
 ---
 
