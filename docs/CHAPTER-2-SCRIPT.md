@@ -3658,25 +3658,25 @@ Nandini says she has been collecting ideas for her course but has not settled on
 
 The exchange is light, but I can hear that they have been talking about it without needing me to take part. Amma asks one question about the course, Nandini answers, then asks Amma whether she has finished the task she mentioned. Their conversation moves back and forth without either of them waiting for me to keep it going.
 
-Nandini shifts the phone and turns the camera towards a corner of her room. There is a small table against the wall, a chair pulled slightly away from it and a sketchbook resting beside a lamp. A few sheets of paper are pinned above the table, but the arrangement is still loose.
+Nandini shifts the phone and turns the camera towards the small table beside her. A notebook is open next to a page of course information. Several questions are written in the margin, each with a small tick or a line beside it.
 
-**NANDINI:** This is the corner I'm trying to sort out. Not the whole room. Just this bit.
+**NANDINI:** This is the course I'm looking at. I keep reading the same page and noticing a different thing I haven't checked.
 
-She explains that she wants somewhere to leave her course work open without having to clear the table every time someone needs the space. She has been looking at different ways to use the wall above it. One idea gives her more shelf space; another leaves the wall clear and brings the lamp closer to the chair. She has drawn both, but neither feels quite right yet.
+She turns the notebook so I can see the headings. She has separated what interests her from what she still needs to find out: how much time the lessons take, whether the material is available when she is free, and what she would be expected to finish before moving on. She has not written a decision at the bottom.
 
-**CANDY:** What do you want it to be like when you're actually using it?
+**CANDY:** So what part is making you hesitate?
 
-Nandini looks at the corner again. She says she wants it to feel like a place where she can stop halfway through something and return to it later. She does not want to arrange it so neatly that she becomes afraid to leave a notebook open. The course is part of the reason she is thinking about it, but she also wants a small space that belongs to something she is choosing for herself.
+Nandini taps the list. She says the subject interests her, but she does not want to choose it only because the description sounds impressive. She wants to know what the ordinary week would look like once the first burst of enthusiasm has passed.
 
-**NANDINI:** I keep finding pictures that look nice. Then I look at my table and remember I still need to sit there.
+**NANDINI:** I keep imagining the version where I do everything on time. I should probably check whether the actual version of me has room for it.
 
-Amma laughs. She says a room corner has to work on an ordinary weekday, not only in a photograph. Nandini agrees, but says she still wants it to look like hers. She is not asking me to choose the shelf or tell her where the lamp should go. She is showing me what she has been thinking about.
+Amma laughs. She says that is a better question than asking whether Nandini can somehow make time appear. Nandini agrees. She has not enrolled yet, and she is not asking anyone to decide for her. She wants to compare the time commitment with the rest of her week before making a promise to herself.
 
-She turns the camera back towards herself and says she has not enrolled in the course yet. She wants to look at the time commitment and see whether the lessons fit around the rest of her week. She is interested, but she does not want to sign up just because she has postponed it for so long.
+She turns the page back towards herself and adds one more question beneath the others: whether she can look at a sample lesson before signing up. The list is not a plan she has to finish tonight. It is a way to make the decision less vague.
 
 **AMMA:** That's sensible. You can be interested and still take a little time to decide.
 
-Nandini says she knows. She has already put the course information somewhere she can find it again. For now, she wants to try one small change to the corner and see whether she actually uses it.
+Nandini says she knows. She has saved the course information somewhere she can find it again. She will check the sample and the time commitment when she has a quiet hour, then decide whether it fits.
 
 Amma says she went for her own evening walk earlier in the week and ended up talking with a neighbour longer than she expected. She had planned to return home quickly, but the conversation was pleasant and she let the evening run on. She says it felt good not to turn the walk into another task to complete.
 
