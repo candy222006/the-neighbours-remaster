@@ -1285,19 +1285,7 @@ The wording is careful without sounding formal. They are not asking for a separa
 
 The notice above it carries Devika's revised temporary-trial wording. It says the marked route should remain clear while people may still pause beside the bench if they do not block the route. The contact method for maintenance concerns is not yet settled, and no resident is expected to carry out repairs. The page does not pretend that a permanent arrangement has been approved; any later discussion about expenses or maintenance remains separate from the current trial.
 
-I look from one page to the other. The notice explains the arrangement. The handwritten note explains a limit on what the residents can assume about the people who were not in the room.
-
-It occurs to me that a meeting can be useful and still be a poor record of what everyone thinks. People have work, family routines, errands and reasons to be somewhere else. If only the people who attend are counted, the decision may look more settled than it is.
-
-The note does not say Kavitha and Sandeep oppose the trial. It does not say they support every part of it. It gives the residents a more accurate description: they know what is being tried, they can use the space, and they have not agreed to anything beyond that.
-
-I read the notice once more. It explains what is currently being tested, but it does not pretend that everyone has approved it. Someone arriving late can understand the present arrangement without reconstructing every earlier conversation. The blank review-date space remains blank; nobody has filled it in merely to make the page look complete.
-
-The contact line is limited to what has actually been agreed. There is no new coordinator, group chat or promise that someone will always be available. The note does not ask for another meeting. A different time might help some people and exclude others, and the residents can keep the information visible while people raise concerns through ordinary conversations.
-
-I think about the difference between being included in a discussion and being expected to attend one. The trial can continue without claiming that absence is consent. It can also continue without making me its messenger. The residents can decide what to do with the information; I do not need to organise a response.
-
-The notice remains pinned beside the trial description. It does not create a new process. It simply makes clear that people can have their own schedules and still care about what happens in a shared place.
+I look from one page to the other. The notice explains the temporary arrangement; the handwritten note explains what cannot be inferred from the people who missed the discussion. People have work, family routines and reasons to be elsewhere. A meeting can be useful without representing everyone. Kavitha and Sandeep's note is neither approval nor opposition: they know what is being tried, can use the space and have not agreed to anything beyond that. The review-date space remains blank; the contact route is unsettled and no coordinator has been invented. The trial can continue without treating absence as consent or making me its messenger. The note stays beside the notice for anyone who needs that context.
 
 A person comes through the entrance carrying a folded umbrella. They stop near the board and read the larger heading, then lean closer to the smaller lines. I move a little to one side so they can see the page without having to ask me to move.
 
