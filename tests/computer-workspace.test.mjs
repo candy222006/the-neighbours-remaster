@@ -10,7 +10,7 @@ const javascript = ts.transpileModule(source, {
 const workspace = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
 test('workspace catalogue exposes the existing computer tools without placeholder apps', () => {
-  assert.deepEqual(workspace.WORKSPACE_APPS.map(app => app.id), ['projects', 'freelance', 'browser', 'files', 'notes', 'notebooks', 'spreadsheets', 'email', 'harbour', 'arcade']);
+  assert.deepEqual(workspace.WORKSPACE_APPS.map(app => app.id), ['projects', 'freelance', 'browser', 'files', 'notes', 'notebooks', 'spreadsheets', 'email', 'harbour', 'arcade', 'learning']);
   assert.equal(new Set(workspace.WORKSPACE_APPS.map(app => app.id)).size, workspace.WORKSPACE_APPS.length);
 });
 
@@ -66,6 +66,10 @@ test('workspace is integrated with current computer apps, personal content and s
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.ok(main.includes("id: 'workspace', title: 'WORKSPACE'"));
   assert.ok(main.includes("id: 'email', title: 'EMAIL'"));
+  assert.ok(main.includes("id: 'learning', title: 'LEARNING'"));
+  assert.ok(main.includes("renderComputerLearning(content, activeComputerLearningTargetId)"));
+  assert.ok(main.includes("openComputerApp('learning', 'lesson:' + item.id.slice('learning-lesson:'.length))"));
+  assert.ok(main.includes("flag.startsWith('learning-lesson-complete:')"));
   assert.ok(main.includes("renderComputerEmail(content)"));
   assert.ok(main.includes("openComputerApp('email', item.id.slice('email:'.length))"));
   assert.ok(main.includes("activeComputerMailFolder = targetMail.folder"));
