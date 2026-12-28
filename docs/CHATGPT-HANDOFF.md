@@ -1,3 +1,14 @@
+# Latest execution handoff — 28 December 2026 (exact-head verification refresh)
+
+- **PR #283** remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Exact current head: `063415132518285fb932f88fd5ec8378949b6ae8`; current `main`: `dce537c9825da631275ce800a52ef2ce2f6fca5b`. Do not merge or rebase during the Chapter Two story pass.
+- **Verify game #2855** completed successfully on the exact current head. Story and relationship validation passed; **712/712 tests passed**; TypeScript checking and the Vite production build succeeded. The build retains a non-fatal large-chunk warning. This is CI evidence only, not a manual playthrough, Android-device test or APK verification.
+- **Fresh Chapter Two route parser output from that exact head:** **55,506 shortest / 55,567 representative / 55,694 longest** player-facing words across 40 required entries and seven major choices. Full-attendance/full-cast selected-path estimates; not typical-playthrough totals or measured runtime. The representative path uses the lower median-length branch in each matched choice group.
+- **Target gap:** shortest route is **16,494 words below** the approved 72,000-word minimum (72,000–86,400 target). This is a diagnostic gap, not a quota to pad. No 5–6 hour runtime claim; no timed story-only playthrough exists.
+- **Latest narrative pass:** C2-54, C2-56, C2-57 and C2-58 repetition/continuity trims are included. No choices, scene windows, cast, locations, flags, schedules, systems or Candy responsibilities changed.
+- **Next:** continue Chapter Two only, one chapter at a time. Keep the seven major choices, presence/knowledge gates, optional-scene status and character ownership intact. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, merge/rebase, or claim runtime/APK validation.
+
+---
+
 # Latest execution handoff — 28 December 2026
 
 ## Latest continuation checkpoint — 28 December 2026 (C2-54 / C2-56 / C2-57 / C2-58 editorial pass)
