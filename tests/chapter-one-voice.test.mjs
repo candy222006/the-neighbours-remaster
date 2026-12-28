@@ -13,7 +13,7 @@ test('Romanised Kannada uses simple spoken spellings and normal English loanword
   const playerText = Object.values(chapterOneStory)
     .flatMap(beat => [beat.text ?? '', ...(beat.choices ?? []).map(choice => choice.label ?? '')])
     .join(' ');
-  assert.doesNotMatch(playerText, /\b(?:aaytaa|aaytu|ii|haay|saari|saasive|beeda|glauvs|biskat|hoogoona|hoogoonavaa|hooguva|hoogi|kaanuttide|hagadare|badalaayitaa|bandiddiiyaa|badukideyaa|aagtideyaa|maadtiiyaa|parishiilisabahudaa|biiloo|nijavaagiyuu|iirulli|tunbikondittu|tunbide)\b/i);
+  assert.doesNotMatch(playerText, /\b(?:aaytaa|aytu|ii|haay|saari|saasive|beeda|glauvs|biskat|hoogoona|hoogoonavaa|hooguva|hoogi|kaanuttide|hagadare|badalaayitaa|bandiddiiyaa|badukideyaa|aagtideyaa|maadtiiyaa|parishiilisabahudaa|biiloo|nijavaagiyuu|iirulli|tunbikondittu|tunbide)\b/i);
   assert.match(playerText, /\bgloves\b/i);
   assert.match(playerText, /\bbiscuit\b/i);
   assert.match(playerText, /\bsorry\b/i);
@@ -40,7 +40,7 @@ test('every day of Week One includes readable Romanised Kannada in authored dial
       .filter(beat => beat.day === day && beat.speaker !== 'Narration')
       .map(beat => beat.text)
       .join(' ');
-    assert.match(dialogue, /\b(?:ayyo|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aaytu|oppikondu|baradiddare|ulidavarige|tondare|sanje|aadmeele|phoon)\b/i, day + ' should retain Romanised spoken Kannada, not only English narration');
+    assert.match(dialogue, /\b(?:ayyo|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aytu|oppikondu|baradiddare|ulidavarige|tondare|sanje|amele|phone)\b/i, day + ' should retain Romanised spoken Kannada, not only English narration');
   }
 });
 
@@ -185,7 +185,7 @@ test('Devika uses measured Kannada in familiar conversations, not only her intro
   ]) {
     assert.match(
       chapterOneStory[id].text,
-      /\b(?:ayyo|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aaytu|oppikondu|baradiddare|ulidavarige|tondare|sanje|aadmeele|phoon)\b/i,
+      /\b(?:ayyo|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aytu|oppikondu|baradiddare|ulidavarige|tondare|sanje|amele|phone)\b/i,
       id + ' should carry Devika’s natural Kannada-English voice'
     );
   }
