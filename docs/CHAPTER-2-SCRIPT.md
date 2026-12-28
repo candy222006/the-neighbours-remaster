@@ -3328,7 +3328,23 @@ I ask whether people understand when she explains it.
 
 She closes the laptop, but leaves the notebook open. There is one line on the page for tomorrow's work. She writes the client's name in the margin, then underlines the time she plans to review the document.
 
-The room feels quieter once the screen goes dark. Devika asks whether I have eaten. I say I have. She offers tea, and I accept. She does not turn the evening into a work discussion again.
+The room feels quieter once the screen goes dark. Devika asks whether I have eaten. I say I have. She offers tea, and I accept.
+
+While the water heats, she steps out onto the balcony to move a small pot away from the edge where the rain has been reaching it. There are a few plants arranged along the wall, not in matching containers. One has a new leaf folded tightly at the centre.
+
+**DEVIKA:** This one has been pretending to die for a month. Now it has decided to continue.
+
+I ask whether she knows what it is called.
+
+**DEVIKA:** I did. I have a note somewhere. The plant seems to be doing perfectly well without my remembering its name.
+
+She checks the soil and turns the pot a little. She says she used to choose plants because they looked attractive at the nursery, then discover that the balcony gave them too much sun or too much rain. Now she asks what conditions they need before bringing one home. It has made the collection less impressive and much easier to keep alive.
+
+**CANDY:** So you learned from experience.
+
+**DEVIKA:** Mostly from the plants that refused to cooperate.
+
+She gives the pot a little more room and comes back inside. The tea is ready. She does not connect the balcony to the client's document or turn the conversation into another lesson. She simply enjoys having something growing outside the room where she works. She does not turn the evening into a work discussion again.
 
 Before I leave, her phone lights up once more. She glances at it, sees no new message and leaves it where it is.
 
