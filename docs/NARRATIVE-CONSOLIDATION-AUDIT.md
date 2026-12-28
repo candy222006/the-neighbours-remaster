@@ -1,3 +1,11 @@
+## C2-21 repetition and character-specificity pass — 28 December 2026
+
+C2-21 was reviewed against Kiran's earlier C2-44 introduction. The later scene retains its specific paving-photo report, the distinction between visible evidence and an unverified cause, and Kiran's refusal to accept an undefined repair obligation. Repeated explanations that had restated C2-44's professional-boundary lesson were removed. A shorter, distinct consultancy example now shows how a measured drawing can still fail to answer how a room is used in practice. This keeps Kiran's expertise concrete without adding a new named client, location, job system, task or Candy responsibility.
+
+Exact-head Verify game #2859 was queued/running on screenplay commit `c012f62b5b2711d58cbc5ac1551b5c0923746435` at the time of this note. The route count must be refreshed from that exact-head run before it is published. The previous confirmed count (55,506 / 55,567 / 55,694) predates this trim.
+
+---
+
 ## Chapter Two editorial continuity pass — 28 December 2026 (C2-54 / C2-56 / C2-57 / C2-58)
 
 - C2-54 was shortened by removing three repeated explanatory passages. Kavya's practical choice, customer boundary and weather-responsive dough check remain.
