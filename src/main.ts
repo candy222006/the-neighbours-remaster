@@ -182,12 +182,40 @@ const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
+<div class="boot-screen" id="boot-screen" role="status" aria-live="polite">
+  <div class="boot-mark">THE <span>NEIGHBOURS</span></div>
+  <div class="boot-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+  <p>SETTING THE SCENE</p>
+  <span class="boot-caption">A LITTLE WORLD IS WAKING UP</span>
+</div>
 <main class="vn-shell">
   <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="calendar-button">CALENDAR</button><button id="journal-button">JOURNAL</button><button id="explore-button" hidden>EXPLORE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
   <section class="stage">
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
-    <div class="title-screen" id="title-screen"><div class="eyebrow">A STORY OF PEOPLE, PLACES & EVERYDAY LIFE</div><h1>THE<br><em>NEIGHBOURS</em></h1><p>A quiet town. A familiar house. A life that is about to feel a little less familiar.</p><div class="title-actions"><button class="primary-button" id="start-button">NEW GAME <span>→</span></button><button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY</button><button class="title-link" id="save-slots-button">SAVE SLOTS</button><button class="title-link" id="title-settings-button">SETTINGS</button><button class="title-link" id="credits-button">CREDITS</button></div></div>
+    <div class="title-screen" id="title-screen">
+      <div class="title-backdrop-grain" aria-hidden="true"></div>
+      <section class="title-menu-panel" aria-label="Main menu">
+        <div class="title-brand-kicker"><span class="brand-rule"></span> A NEIGHBOURHOOD STORY <span class="brand-rule"></span></div>
+        <div class="title-brand"><span class="title-brand-small">THE</span><h1>NEIGHBOURS</h1><span class="title-brand-edition">REMASTERED · COASTAL KARNATAKA</span></div>
+        <p class="title-tagline">A familiar place. A thousand little stories.</p>
+        <div class="title-actions">
+          <button class="primary-button" id="start-button"><span class="menu-button-label">NEW GAME</span><span class="menu-button-arrow">↗</span></button>
+          <button class="continue-button" id="continue-button" hidden>CONTINUE SAVED STORY <span>→</span></button>
+          <button class="title-link" id="save-slots-button"><span class="title-link-index">02</span> LOAD GAME <span class="title-link-arrow">→</span></button>
+          <button class="title-link" id="title-settings-button"><span class="title-link-index">03</span> SETTINGS <span class="title-link-arrow">→</span></button>
+          <button class="title-link" id="credits-button"><span class="title-link-index">04</span> CREDITS <span class="title-link-arrow">→</span></button>
+        </div>
+        <div class="title-menu-footer"><span>FIRST-PERSON · STORY & DAILY LIFE</span><span>V 0.3 · OFFLINE READY</span></div>
+      </section>
+      <aside class="title-world-note" aria-label="About the setting">
+        <span class="world-note-line"></span>
+        <span class="world-note-kicker">SOMEWHERE BY THE COAST</span>
+        <strong>Make yourself<br>at home.</strong>
+        <span class="world-note-caption">The kettle is on. The front door is open. Your story begins here.</span>
+      </aside>
+      <div class="title-bottom-note"><span>THE NEIGHBOURS</span><span>PEOPLE · PLACES · EVERYDAY LIFE</span></div>
+    </div>
     <div class="character" id="character" hidden><div class="portrait-placeholder"><img id="character-portrait" alt="" hidden><span id="portrait-initial">S</span><div class="portrait-motion" aria-hidden="true"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span><span class="portrait-mouth"></span></div></div><div id="character-name"></div></div>
     <div class="dialogue-wrap" id="dialogue-wrap" hidden><div class="dialogue-panel"><div class="speaker-row"><strong id="speaker"></strong><span id="scene-period">LATE AFTERNOON</span></div><p id="dialogue"></p><div id="choices"></div><button id="next-button">CONTINUE　⌄</button><div class="chapter-complete" id="chapter-complete" hidden><strong>CHAPTER ONE COMPLETE</strong><span>A PLACE TO STAY · THE FIRST WEEK</span><button id="start-free-roam" type="button">CONTINUE INTO DAILY LIFE →</button></div></div></div>
     <section class="daily-life-screen" id="daily-life-screen" hidden aria-label="Daily life in the neighbourhood"><div class="daily-life-shell"><header class="daily-life-header"><div><span class="map-eyebrow">THE NEIGHBOURHOOD · DAILY LIFE</span><h2 id="daily-date">WEEK 2 · MONDAY</h2><p id="daily-time">MORNING</p></div><div class="daily-clock-track" id="daily-clock-track"><span class="is-current">MORNING</span><span>AFTERNOON</span><span>EVENING</span><span>NIGHT</span></div></header><div class="daily-weather-card" id="daily-weather-card"><span id="daily-weather-icon">🌦️</span><div><strong id="daily-weather-label">LOCAL WEATHER</strong><small id="daily-weather-detail"></small></div></div><section class="daily-festival-banner" id="daily-festival-banner" hidden><div><span class="map-eyebrow">HAPPENING TODAY</span><strong id="daily-festival-title"></strong><p id="daily-festival-description"></p></div><button id="daily-festival-action" type="button">GO TO EVENT</button></section><div class="daily-life-grid"><section class="daily-places-panel"><span class="map-eyebrow">PLACES</span><div id="daily-places" class="daily-place-list"></div></section><section class="daily-current-panel"><div id="daily-current-place" class="daily-current-place"></div><div class="daily-section-heading"><span class="map-eyebrow">WHAT TO DO</span><small>Activities take time</small></div><div id="daily-activities" class="daily-activity-list"></div><div class="daily-section-heading daily-people-heading"><span class="map-eyebrow">AT THIS PLACE</span><small>People have their own plans</small></div><div id="daily-people" class="daily-people-list"></div></section><aside class="daily-schedule-panel"><span class="map-eyebrow">AROUND TOWN RIGHT NOW</span><div id="daily-schedule" class="daily-schedule-list"></div></aside></div><footer class="daily-life-footer"><span>TIME MOVES WHEN YOU SPEND IT · THE TOWN DOESN’T WAIT</span><div><button id="daily-wait-button" type="button">WAIT FOR NEXT PERIOD</button><button id="daily-return-story" type="button">BACK TO CHAPTER ONE ENDING</button></div></footer></div></section>
@@ -7913,3 +7941,9 @@ document.addEventListener('keydown', (event) => {
 });
 loadUserSettings();
 if (load()) $('#continue-button').hidden = false;
+
+const dismissBootScreen = (): void => {
+  window.setTimeout(() => document.getElementById('boot-screen')?.classList.add('is-ready'), 420);
+};
+if (document.readyState === 'complete') dismissBootScreen();
+else window.addEventListener('load', dismissBootScreen, { once: true });
