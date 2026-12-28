@@ -2574,3 +2574,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - No named NPC, choice, flag, schedule, relationship milestone, system or Candy responsibility was added. Existing client follow-through and Candy's personal-room exchange remain.
 - Screenplay commit: `c5724f8a8d74785e01ff26d33332f8f97bd89ce6`. Expansion plan updated. Exact-head parser and CI verification pending; previous 52,581 / 52,642 / 52,769 remains an arithmetic estimate from the older prose-only batch and is not current after this screenplay edit.
 - PR #283 remains open/draft/unmerged. Chapter Two only; no Chapter Three, systems work, Mira coordination, merge/rebase or APK packaging.
+
+
+## Latest screenplay checkpoint — 28 December 2026 (C2-29 Candy personal routine)
+
+- C2-29 now includes a short return-home beat: Candy opens his laptop to follow a question about low-light phone cameras, then loses track of time while reading about sensor size, exposure and image processing. This reflects established interests and routine without creating a task, productivity goal or new activity system.
+- C2-46 also includes the brief offscreen family-model exchange for Ananya. These two additions contribute +114 and +81 parser-token words respectively.
+- Combined with the previous +758-word arithmetic update, the current arithmetic selected-path estimate is **52,776 shortest / 52,837 representative / 52,964 longest**. The shortest remains 19,224 words below the 72,000-word lower target. This is not a fresh route-parser run or measured runtime.
+- Latest screenplay commit: `d586f45d9fe455ea6e0788818d88575a8818100a`. Expansion plan refreshed; exact-head CI and parser verification pending. No new choice, flag, cast member, location, schedule or system.
