@@ -1813,7 +1813,7 @@ The current Chapter One runtime remains `src/story/chapter-1.ts`; this screenpla
 
 - Kannada is written only in Roman letters. No Kannada Unicode characters remain in the Chapter One runtime source.
 - Spellings favour immediate readability (for example, `Howdu`, `tumba`, `nanu`, `ninu`, `hogbeku`) rather than academic-looking doubled vowels.
-- Three routine neighbour-response beats now present one **CONTINUE** action instead of a menu. They are the only beats whose alternatives all converge on the same next scene and carry no relationship, memory, flag or conditional effects.
+- Three low-stakes neighbour-response menus were rewritten as concise first-person narrated exchanges. Their selected responses remain visible in the scene, and each beat advances through the ordinary **CONTINUE** action without hiding a dialogue line.
 - Meaningful choices and actual activity decisions remain interactive. The four central story-choice target remains the editorial authority; routine topic prompts are not to be counted as central choices.
 - Regression tests were updated for Romanised Kannada, missed-scene dialogue and the continue-only beats. The last recorded CI run before these corrections failed four tests; the corrections have not yet received a new exact-head CI run. Do not claim verification until a fresh run passes.
 
@@ -1836,11 +1836,16 @@ The exact-head result confirms that the Romanised Kannada assertions, missed-enc
 
 The initial 25-beat collapse was too broad: several no-effect choices still led to distinct dialogue, information or activity branches. Those alternatives are meaningful even when they do not change relationship stats. They have been restored as interactive choices.
 
-Only three beats remain continue-only: `saturday-ananya-personal`, `saturday-meera-personal` and `saturday-devika-personal`. In each, the authored responses lead to the same next beat and have no effects or access conditions. The renderer now selects the indexed authored response before availability filtering. Regression coverage checks the exact three-beat allowlist, convergence, absence of effects/gates, and player-visible reachability/route metrics.
+The three rewritten beats are `saturday-ananya-personal`, `saturday-meera-personal` and `saturday-devika-personal`. Each now contains its chosen first-person response in visible narration and uses the existing next-beat CONTINUE action. The temporary `autoChoice` mechanism was removed from the story type and renderer so no authored response can be silently hidden. Regression coverage checks that the selected response remains visible and no choice menu is shown.
 
-This correction supersedes the earlier 25-beat scope. The graph tests now follow the choice the player actually sees rather than counting hidden alternatives as playable routes.
+This correction supersedes the earlier 25-beat scope. The graph tests now follow the choices the player actually sees rather than counting hidden alternatives as playable routes.
 
 
 ## Romanised Kannada readability pass — 29 December 2026
 
 A conservative spelling pass now uses the agreed familiar forms consistently across the runtime: `howdu`, `nod-` forms, `hog-` forms, `hel-` forms and simpler everyday spellings where the longer transliteration was unnecessarily academic. English loanwords inside Kannada sentences retain normal English spelling (for example, `traffic`, `room`, `camera`, `photo`, `brand`, `paper`, `notice` and `bakery`). Proper names use their established English spellings. The voice test guards representative examples and rejects the most distracting phonetic English spellings. This is a readability standard, not a claim of formal linguistic transliteration.
+
+
+## Visible-response correction — 29 December 2026
+
+The three remaining low-stakes response beats no longer use a hidden automatic-choice field. Each is authored as a first-person narrated exchange containing the chosen Candy response, then advances through the standard CONTINUE button. This preserves the dialogue instead of silently dropping the response label. The renderer and Beat type no longer contain the temporary `autoChoice` mechanism.
