@@ -362,7 +362,7 @@ test('Candy’s direct Chapter One dialogue avoids casual bro filler and repeate
 
 test('Romanised Kannada uses the agreed simple spellings and readable English loanwords', () => {
   assert.match(chapterOneStory.grandfather.text, /howdu, maharaya bandiddane/i);
-  assert.match(chapterOneStory['road-reply'].text, /traffic/i);
+  assert.match(chapterOneStory['traffic-reply'].text, /traffic/i);
   assert.match(chapterOneStory.room.text, /room melgade ide/i);
   assert.match(chapterOneStory['wednesday-meera-intro'].text, /nanu Meera/i);
   assert.doesNotMatch(source, /\\b(?:traaphik|ruum|phootoo|kyaameraa|bryaandaa|peepar|nootis|beekari|mahaaraaya|bandiddaane|sudhaarisilla)\\b/i);
