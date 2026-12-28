@@ -5055,9 +5055,12 @@ If at least one eligible resident is present, the trial is discussed as an ordin
 If C2-01 was a resident-led conversation, the participants may carry forward the point Candy actually shared.
 
 **C2-01 choice callback — include only the matching resident-led outcome:**
-- **Asked about practical inconvenience:** The notes preserve the concerns the participants discussed in the words people used rather than rewriting them as a design brief.
-- **Suggested a temporary trial:** The chalk marks and movable bench are visible reminders that the arrangement was never permanent.
-- **Chose to hear the residents' decision:** They have continued without assigning Candy a role.
+- **Asked about practical inconvenience:**  
+  The notes preserve the concerns the participants discussed in the words people used rather than rewriting them as a design brief.
+- **Suggested a temporary trial:**  
+  The chalk marks and movable bench are visible reminders that the arrangement was never permanent.
+- **Chose to hear the residents' decision:**  
+  They have continued without assigning Candy a role.
 
 If C2-01 was Candy-only because no eligible resident was present, or if he missed it, no C2-01 choice was communicated to the residents. The trial and notes visible now reflect decisions the residents made independently. Candy can observe the arrangement, but neither the bench nor the notes should be described as a response to his private perspective.
 
