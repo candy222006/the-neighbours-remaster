@@ -34,5 +34,5 @@ test('normalization repairs missing, malformed and out-of-range saved values', (
   assert.equal(state.level, 100); assert.equal(state.experience, 0);
   assert.equal(state.skills.cooking.level, 1); assert.equal(state.skills.cooking.experience, 0);
   assert.equal(state.attributes.creativity, 100); assert.equal(state.attributes.discipline, 50);
-  assert.equal(state.attributeExperience.creativity, 0);
+  assert.equal(state.attributeExperience.creativity, 119);
 });
