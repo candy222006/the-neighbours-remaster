@@ -1,3 +1,7 @@
+## Phase 4 — player-created computer files (28 December 2026)
+
+PR #303, [Add editable personal documents to the computer file manager](https://github.com/candy222006/the-neighbours-remaster/pull/303), merged to `main` as `daa520d5b84dc596e05b8c818066a652edc864ff`. Exact-head Verify run #52212854915 passed all 596 automated tests, story/relationship validation, TypeScript checking and production build. The Files app now lists authored story documents alongside up to eight player-created private documents, with previews and create/edit/rename/delete actions. Documents use one UTF-8-safe save-backed payload and survive the general flag-count/length retention limits. Contents are not copied into the journal. No save-version bump, external dependency, manual gameplay or Android-device test was added.
+
 ## Phase 4 — phone navigation acceptance and computer notebook (28 December 2026)
 
 PR #299, [Open phone notifications and contacts at their exact item](https://github.com/candy222006/the-neighbours-remaster/pull/299), merged to `main` as `6c4c5c98a9c3370ae7e5d1ea9ec907ccc2e718f1`. Exact-head Verify run #52210493933 passed all 590 automated tests, story/relationship validation, TypeScript checking and production build. Group/private/family/feed/reminder alerts route to their saved target; reminder alerts select the corresponding calendar day; contact cards open the matching private conversation. No manual gameplay or Android-device test is claimed.
@@ -18,7 +22,7 @@ PR #297, [Add a phone home screen and app launcher](https://github.com/candy2220
 
 PR #298, [Add state-derived indicators to phone app launcher](https://github.com/candy222006/the-neighbours-remaster/pull/298), is merged to `main` as `a1354e1d94bfd05cef7c01ccfb4bf8c829a608da`. Exact-head Verify run #52209674207 passed all automated tests, story/relationship validation, TypeScript checking and production build. Messages, Private, Neighbourhood, Calendar and Alerts now show state-derived unread/due counts; the top-level PHONE badge uses the same helper. Counts are recalculated from existing state, with no duplicate persisted counters or save-schema changes. No manual gameplay or Android-device test is claimed. New authored social/call content remains Avi-owned.
 
-Phone navigation/read-state integration acceptance is complete through PRs #299–#300 above. The next technical computer slice is richer local file management (player-created files with edit/rename/delete and save/load continuity), reusing existing save state and avoiding authored narrative content. New story, dialogue and authored call content remain Avi-owned.
+Phone navigation/read-state integration acceptance is complete through PRs #299–#300 above. Player-created file management is now integrated through PR #303. The remaining computer items (email/messaging, media and richer project/cross-device experiences) should be added only when they have meaningful interactions and, where authored messages or scenes are involved, Avi-owned content is available. Keep the next work in roadmap order and avoid filler apps.
 
 ## Phase 4 — complete immediate-family call coverage merged (28 December 2026)
 
@@ -374,10 +378,10 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] In-world desktop opened from Candy’s bedroom.
 - [x] Projects workspace with saved task completion.
 - [x] Offline browser with authored reference articles and read-state progression.
-- [x] Local files with story-unlocked documents.
+- [x] Local files with story-unlocked documents plus up to eight player-created private documents with previews and create/edit/rename/delete (PR #303).
 - [x] Games entry point reuses the current gaming activity flow.
 - [x] Private Notes app with up to eight titled notes, create/edit/delete, previews, Unicode-safe save persistence and legacy single-note migration (PR #301).
-- [ ] Richer local file management and a proper personal-project workspace.
+- [ ] Advanced folder organization and a more connected personal-project workspace.
 - [ ] Email/messaging and more substantial computer-based activities.
 - [ ] Media player and additional game activities where they support the life-simulation experience.
 - [ ] Share relevant fictional content between computer and phone where it makes narrative sense.
