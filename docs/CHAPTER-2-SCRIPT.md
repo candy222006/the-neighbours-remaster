@@ -4290,7 +4290,7 @@ I look across the square again. I can see the bench, the tree and the narrow tur
 
 **MAJOR PLAYER CHOICE — C2-01**
 
-If no eligible resident is present, show the three choice labels as Candy's private reflections and omit every resident-specific response line beneath them. Do not stage a voice or message from a resident who is absent.
+If no eligible resident is present, show the three choice labels as Candy's private reflections and omit every resident-specific response line beneath them. Do not stage a voice or message from a resident who is absent. When one or more residents are present, show each named response below only if that specific resident is both already known to Candy and actually present; omit the other residents' lines. The selected lead's response is eligible because the lead was selected through the same met-and-present rule.
 
 1. **Ask what people find inconvenient when they actually use the space.**  
    Candy asks the lead resident to describe the practical moments that make someone change direction or wait.  
@@ -4329,7 +4329,7 @@ A child retrieves the paper cup from the wall. The cyclist moves on. The newspap
 
 The chalk marks are still visible from the first conversation. The bench has been moved just enough to test the walking line, and nobody has fixed anything permanently. The square looks familiar, but I notice the small differences now: the gap beside the bench, the open patch near the tree and the noticeboard cover that has not yet been settled.
 
-If Ananya is both known to me and present, she checks the distance between the bench and the path, then steps back to see it from the entrance. If Meera is both known and present, she compares the empty-space photographs from the previous week and points out where people naturally pause. If Devika is both known and present, she has a short draft ready, but does not read it aloud unless someone asks.
+If Ananya is both known to me and present, she checks the distance between the bench and the path, then steps back to see it from the entrance. If Meera is both known and present, she compares the empty-space photographs from the previous week and points out where people naturally pause. If Devika is both known and present, she has a short draft ready, but does not read it aloud unless someone asks. These individual observations are omitted for any resident who is absent or not yet known.
 
 If at least one eligible resident is present, the trial is discussed as an ordinary arrangement rather than a performance. People have come through at different hours. Some have stopped; others have crossed without looking at the bench. A person carrying a bag used the wider side. Someone else sat beneath the tree. The observations are useful because they are ordinary, not because every person has been asked to repeat the same movement.
 
@@ -4384,15 +4384,15 @@ If an eligible resident is present, the lead asks everyone to separate what they
 
 The resident-led discussion, when present, keeps different observations distinct: the bench was easier to reach closer to the tree; the wider route mattered more when it was occupied; and the shade had moved by a later visit. The observations do not cancel one another. They describe different moments and different ways of using the same space.
 
-Ananya places the two drawings beside each other. She points to the route line, then to the space where someone might stand before sitting down. She says the drawings were never meant to predict every movement. They show the trade-off clearly enough that the residents can decide what they want to test again.
+If Ananya is both known to Candy and present, she places the two drawings beside each other. She points to the route line, then to the space where someone might stand before sitting down. She says the drawings were never meant to predict every movement. They show the trade-off clearly enough that the residents can decide what they want to test again.
 
-**ANANYA:** If we move the bench, we should check the turn while somebody is sitting there. An empty bench makes every route look wider.
+If Ananya is both known to Candy and present: **ANANYA:** If we move the bench, we should check the turn while somebody is sitting there. An empty bench makes every route look wider.
 
-Meera looks at the photographs on her camera. She has not included faces or framed anyone as an example. The pictures show the bench, the path and the changing shade. She says a photograph can help people remember where something was, but it cannot tell them whether a person felt comfortable passing through.
+If Meera is both known to Candy and present, she looks at the photographs on her camera. She has not included faces or framed anyone as an example. The pictures show the bench, the path and the changing shade. She says a photograph can help people remember where something was, but it cannot tell them whether a person felt comfortable passing through.
 
 **MEERA:** I can show where the space changed. I can't claim the picture tells us what everyone thought.
 
-Devika turns the temporary notice towards the group. The wording says the layout is still being tested and that residents can raise a concern without accepting a permanent duty. She says she will change the text if the group chooses another arrangement, but she will not write a promise that nobody has agreed to keep.
+If Devika is both known to Candy and present, she turns the temporary notice towards the group. The wording says the layout is still being tested and that residents can raise a concern without accepting a permanent duty. She says she will change the text if the group chooses another arrangement, but she will not write a promise that nobody has agreed to keep.
 
 **DEVIKA:** We can record what we decided to try. We shouldn't write that everyone has agreed to maintain it indefinitely.
 
@@ -4404,11 +4404,11 @@ I notice how much of the conversation is about keeping the work small. A bench c
 
 If an eligible resident is present, the lead asks whether anyone has a reason to pause the temporary trial before the next observation. Nobody asks to stop it outright. That is not a safety assessment or a claim that the layout has been professionally checked; it only means the residents are willing to continue observing the arrangement while its unresolved details remain open.
 
-**MEERA:** We should be careful not to call the quiet hour proof that the path is clear. We need to see it when people are actually passing through.
+If Meera is both known to Candy and present: **MEERA:** We should be careful not to call the quiet hour proof that the path is clear. We need to see it when people are actually passing through.
 
-**ANANYA:** And we should not move the bench every time one person has a different preference. We need to compare the same things more than once.
+If Ananya is both known to Candy and present: **ANANYA:** And we should not move the bench every time one person has a different preference. We need to compare the same things more than once.
 
-Devika writes down the two points without adding a deadline that nobody has chosen. The note is brief: check the route with the bench occupied; review the noticeboard cover separately. The residents can return to those questions when they have another ordinary day of use to compare.
+If Devika is both known to Candy and present, she writes down the two points without adding a deadline that nobody has chosen. The note is brief: check the route with the bench occupied; review the noticeboard cover separately. The residents can return to those questions when they have another ordinary day of use to compare.
 
 If an eligible resident is present, I ask whether that means the current arrangement stays.
 
@@ -4418,7 +4418,7 @@ The residents look at the square again. It is not suddenly more organised. The b
 
 **MAJOR PLAYER CHOICE — C2-12**
 
-If no eligible resident is present, show the four choice labels as Candy's private reflections and omit every resident-specific response line beneath them. Do not stage a voice or message from a resident who is absent.
+If no eligible resident is present, show the four choice labels as Candy's private reflections and omit every resident-specific response line beneath them. Do not stage a voice or message from a resident who is absent. When one or more residents are present, show each named response below only if that specific resident is both already known to Candy and actually present; omit all other residents' lines. The selected lead's response is eligible because the lead was selected through the same met-and-present rule.
 
 1. **Keep the clear path as the first priority.**  
    Candy says the route should remain easy to pass, even if the exact bench position changes.  
@@ -4446,10 +4446,10 @@ If no eligible resident is present, show the four choice labels as Candy's priva
 
 The selected response does not become a binding decision. **If an eligible resident was present**, it changes what the residents agree to examine next. **If no eligible resident was present**, omit all four resident-led outcome paragraphs below; the choice records only Candy's private view and changes no resident action.
 
-- **If Candy kept the clear path as the first priority:** Ananya returns to the chalk line and adjusts the bench just enough to preserve the wider turn. She asks the residents to check that route while the bench is occupied, not only when it is empty. Meera offers to photograph the layout from the same entrance point after that check, so the comparison shows the space rather than anyone using it.
-- **If Candy kept the shaded sitting place as a priority:** The bench remains beneath the tree for the next part of the trial. Ananya marks the walking edge around it, then checks the turn from the entrance. Meera points out that the shade will move during the day, so the group should not treat one comfortable hour as proof that the position works at every hour.
-- **If Candy asked to compare both layouts on different days:** Ananya keeps both sketches and marks the two positions as alternatives rather than moving the bench back and forth without a reason. The residents can compare the same route in ordinary use at different periods before choosing which arrangement deserves another trial. Nobody sets a daily inspection or asks Candy to attend.
-- **If Candy stayed out of the decision:** Ananya and Meera continue discussing the practical trade-off, while Devika records the residents' own next step rather than adding Candy's preference to the note. They agree to keep the current arrangement temporary and consider the bench position separately from the noticeboard cover. The residents make the call without treating Candy's absence from the decision as a problem.
+- **If Candy kept the clear path as the first priority:** If Ananya is both known to Candy and present, she returns to the chalk line and adjusts the bench just enough to preserve the wider turn. If Meera is both known to Candy and present, she offers to photograph the layout from the same entrance point after that check, so the comparison shows the space rather than anyone using it. The resident-led next step remains a temporary review of the route while the bench is occupied.
+- **If Candy kept the shaded sitting place as a priority:** The bench remains beneath the tree for the next part of the trial. If Ananya is both known to Candy and present, she marks the walking edge around it and checks the turn from the entrance. If Meera is both known to Candy and present, she points out that the shade will move during the day, so the group should not treat one comfortable hour as proof that the position works at every hour.
+- **If Candy asked to compare both layouts on different days:** If Ananya is both known to Candy and present, she keeps both sketches and marks the two positions as alternatives rather than moving the bench back and forth without a reason. The residents can compare the same route in ordinary use at different periods before choosing which arrangement deserves another trial. Nobody sets a daily inspection or asks Candy to attend.
+- **If Candy stayed out of the decision:** If Ananya and Meera are both known to Candy and present, they continue discussing the practical trade-off. If Devika is both known to Candy and present, she records the residents' own next step rather than adding Candy's preference to the note. The residents keep the current arrangement temporary and consider the bench position separately from the noticeboard cover. They make the call without treating Candy's absence from the decision as a problem.
 
 **If an eligible resident was present:** The four outcomes differ in what the residents examine first, but none makes the layout permanent. The noticeboard cover remains a separate question. Devika can clarify wording, Ananya can adjust the drawings when there is something specific to compare, and Meera can document a later version if the group wants a visual record with captions that identify it as a trial. Nobody declares the square finished. The residents have chosen a useful next step and left the parts that need more observation open. Candy is not asked to maintain the chalk marks, check the bench or collect comments.
 
