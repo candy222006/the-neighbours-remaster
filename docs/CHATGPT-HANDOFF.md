@@ -1,3 +1,15 @@
+# Latest execution checkpoint — 29 December 2026 (corrected Chapter Two count + Kavitha progression)
+
+- Corrected the over-escaped digit/whitespace regexes in `scripts/count-chapter-two-route.mjs`; added a regression test that checks the exact source escapes.
+- Executed the exact committed parser logic in an isolated JavaScript runtime against the exact screenplay text. Selected-path counts: **72,110 shortest / 72,161 representative / 72,312 longest**. At 240 WPM, shortest is approximately **5 h 0 min**. This is an editorial full-attendance/full-cast route estimate, not a measured playthrough.
+- Assumptions: all 61 required entries attended; all three eligible residents known/present at C2-01/C2-12 with Ananya leading; one branch at each of seven major choices; linked callbacks matched. Exclusions: 23 first-meeting recovery blocks / 1,342 words, C2-12 household-memory catalogue / 40 words, C2-22 Candy-only fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. Representative is the lower median branch, not a typical-playthrough prediction.
+- Added **256 player-facing words** to C2-70: Kavitha's notebook now preserves a corrected plant label, explains why she records uncertainty, and shows her sketching rather than collecting a scarce specimen. Added a regression assertion.
+- Parser blob: `03913d1da3d82a88c50924bf9de9197efaed0450`; screenplay blob counted: `359e9fc5e90d3352ec5b097ebc3f555768b39d59`; test blob: `42fc374269f717b217dc9881b03c0e470a43de36`.
+- The route counter was executed in isolated V8 using the exact repository source and screenplay. **Node test suite and GitHub CI have not been executed**; no timed playthrough is claimed.
+- Next gate: execute `node --test tests/chapter-two-route-count.test.mjs` and the project story/relationship validation on the exact head, then continue the full chapter quality pass.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (route counter regex correction)
 
 - Found over-escaped `\\d` and `\\s` patterns in `scripts/count-chapter-two-route.mjs`. Corrected the digit and whitespace expressions used by attendance/missed-scene filters.
