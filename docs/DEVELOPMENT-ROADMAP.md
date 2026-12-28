@@ -438,18 +438,25 @@ PR #305, [Preserve daily, personal and festival activity outcomes in saves](http
 
 **Phase 5 technical acceptance:** the first invitation's lifecycle, save persistence, calendar surfacing and activity repeat/expiry behaviour are now covered. Further expansion to more story objectives, personal plans and optional discoveries is a narrative/content handoff to Avi; do not invent filler objectives. The next technical phase can begin with a bounded Phase 6 world-state consistency audit.
 
+## Phase 6 — public-business navigation and opening-hour consistency (28 December 2026)
+
+PR #307, [Prevent daily place navigation into closed businesses](https://github.com/candy222006/the-neighbours-remaster/pull/307), merged to `main` as `163d8489c7d61d3d725e458a3d05b6ffc9a0e7f4`. Exact-head Verify run #52215824321 passed all 607 automated tests, story/relationship validation, TypeScript checking and production build. The daily-life place selector now disables closed businesses and rechecks the current period before travel. The town-map routes for the tea stall and Ravi Stores now apply the same opening-hour guard already used by the other public businesses. Homes and open-air destinations remain navigable when business-hours status is not applicable. No travel-time cost or save-schema change was introduced. No manual gameplay or Android-device test is claimed.
+
 ## Phase 6 — Living-world simulation and continuity
 
 **Goal:** make the same world state apply consistently across the map, people, rooms, devices and activities.
 
-- [~] Shared daily periods, travel, authored NPC schedules, weather/calendar and location presence.
-- [ ] Unify time, room/place availability, travel, schedules and event scheduling.
+- [~] Shared daily periods, travel, authored NPC schedules, weather/calendar and location presence; public-business opening hours are now consistent across daily-place and map navigation (PR #307).
+- [x] Apply the same public-business availability rule to daily-place and map navigation, including tea stall and Ravi Stores (PR #307).
+- [ ] Further unify time, room/place availability, travel, schedules and event scheduling.
 - [ ] Make NPCs perform authored activities independently of the player’s current scene.
 - [ ] Add contextual encounters, recurring routines and revisits with memory.
 - [ ] Connect devices, shops, household spaces, journal, economy, activity commitments and story progression.
 - [ ] Ensure consequences are visible later through dialogue, availability, messages, inventory, journal or world state.
 - [ ] Add robust save migration and recovery tests for every new persistent system.
 - [ ] Audit time advancement so an activity, travel, wait or event changes the day consistently and never double-advances it.
+
+**Next technical slice:** audit every time-costed activity, travel, wait and event path for exactly one period advance, with zero-time navigation explicitly distinguished from time-consuming actions. Reuse the shared time finalizer and add regression coverage only where a concrete inconsistency appears.
 
 **Acceptance:** the same day and world state are respected across map, rooms, scenes, devices, shops, schedules, story and save/load.
 
