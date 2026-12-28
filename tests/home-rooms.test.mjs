@@ -163,3 +163,16 @@ test('the latest computer or gaming routine is visible on later bedroom visits',
   assert.match(rooms.getHomeRoomDescription('bedroom', ['personal-computer-project', 'personal-gaming-explored']), /unfamiliar game or mode/);
   assert.match(rooms.getHomeRoomDescription('bedroom', ['personal-gaming-explored', 'personal-computer-project']), /personal computer project/);
 });
+
+
+test('recent plant care is visible in the matching veranda and garden descriptions', () => {
+  const jasmine = rooms.getHomeRoomDescription('veranda', ['home-plant-watered:v1:18:jasmine-pot']);
+  const tulsi = rooms.getHomeRoomDescription('garden', ['home-plant-watered:v1:20:tulsi-plant']);
+  const pots = rooms.getHomeRoomDescription('garden', ['home-plant-watered:v1:19:garden-pots']);
+  assert.match(jasmine, /jasmine pot has been watered/);
+  assert.match(tulsi, /tulsi has been watered/);
+  assert.match(pots, /row of pots has been watered/);
+  assert.equal(rooms.getHomeRoomDescription('garden', ['home-plant-watered:v1:20:jasmine-pot']), rooms.getHomeRoom('garden').description);
+  assert.equal(rooms.getHomeRoomDescription('veranda', ['home-plant-watered:v1:20:tulsi-plant']), rooms.getHomeRoom('veranda').description);
+  assert.equal(rooms.getHomeRoomDescription('garden', ['home-plant-watered:v1:20:unknown-plant']), rooms.getHomeRoom('garden').description);
+});
