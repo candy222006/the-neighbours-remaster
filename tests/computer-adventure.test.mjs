@@ -33,7 +33,7 @@ test('Tidebound movement is bounded by rocks and dash increases movement distanc
   const dashedMove = game.stepTideboundState(dashed, { moveX: 1, moveY: 0, dash: true }, 0.05);
   assert.ok(dashedMove.player.x - dashed.player.x > moved.player.x - normal.player.x);
   let state = game.createTideboundState(1);
-  state.player.x = 4.75 * game.TIDEBOUND_TILE_SIZE;
+  state.player.x = 5.7 * game.TIDEBOUND_TILE_SIZE;
   state.player.y = 1.5 * game.TIDEBOUND_TILE_SIZE;
   const blocked = game.stepTideboundState(state, { moveX: 1, moveY: 0 }, 0.05);
   assert.equal(blocked.player.x, state.player.x);
