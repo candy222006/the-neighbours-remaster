@@ -490,7 +490,7 @@ export const chapterOneStory: Story = {
     day: 'TUESDAY',
     period: 'MORNING',
     background: 'shop',
-    text: 'oohoo, raav avara mommaganaa? chikkavaniddaga biscuit dabbigalannee nodtidde! Still the same, ah?',
+    text: 'oohoo, Rao avara mommaganaa? chikkavaniddaga biscuit dabbigalannee nodtidde! Still the same, ah?',
     next: 'tuesday-shop-chat'
   },
   'tuesday-shop-chat': {
@@ -806,7 +806,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'nanu Devika menan. illee hattira kelasa ide. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.” I tell her I’m staying with my grandparents for a while. “Howdu, avara maneyallee iddiini.”',
+    text: 'nanu Devika Menon. illee hattira kelasa ide. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.” I tell her I’m staying with my grandparents for a while. “Howdu, avara maneyallee iddiini.”',
     next: 'thursday-devika-chat'
   },
   'thursday-devika-chat': {
@@ -863,7 +863,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: 'Devika menan alva? kelasadalli tumba kattunittu, adare olleyavaru. He returns to his newspaper before the comment can become a full explanation.'
+    text: 'Devika Menon alva? kelasadalli tumba kattunittu, adare olleyavaru. He returns to his newspaper before the comment can become a full explanation.'
   },
   'thursday-quiet': {
     speaker: 'Saraswathi',
