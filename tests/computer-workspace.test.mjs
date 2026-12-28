@@ -69,7 +69,7 @@ test('workspace is integrated with current computer apps, personal content and s
   assert.ok(main.includes("id: 'learning', title: 'LEARNING'"));
   assert.ok(main.includes("renderComputerLearning(content, activeComputerLearningTargetId)"));
   assert.ok(main.includes("openComputerApp('learning', 'lesson:' + item.id.slice('learning-lesson:'.length))"));
-  assert.ok(main.includes("flag.startsWith('learning-lesson-complete:')"));
+  assert.ok(main.includes('retainLearningProgressFlags('));
   assert.ok(main.includes("renderComputerEmail(content)"));
   assert.ok(main.includes("openComputerApp('email', item.id.slice('email:'.length))"));
   assert.ok(main.includes("activeComputerMailFolder = targetMail.folder"));
