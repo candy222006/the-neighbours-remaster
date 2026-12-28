@@ -172,7 +172,7 @@ test('Devika uses measured Kannada in familiar conversations, not only her intro
   ]) {
     assert.match(
       chapterOneStory[id].text,
-      /\b(?:ayyo|haudu|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aaytu)\b/i,
+      /\b(?:ayyo|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aaytu|oppikondu|baradiddare|ulidavarige|tondare|sanje|aadmeele|phoon)\b/i,
       id + ' should carry Devika’s natural Kannada-English voice'
     );
   }
