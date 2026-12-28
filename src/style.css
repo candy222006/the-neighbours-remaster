@@ -1746,3 +1746,10 @@
  .menu-character-card,.title-character-frame>img{animation:none!important}
  .title-character-frame .portrait-eyelid{transition:none}
 }
+
+/* Bespoke animated title identity for the boot sequence. */
+.boot-game-logo{position:relative;z-index:3;display:block;width:min( min(78vw,560px), 78vh);height:auto;max-height:54vh;object-fit:contain;margin:-3vh auto 0;filter:drop-shadow(0 12px 34px #07110e88);animation:boot-logo-arrive 1.35s cubic-bezier(.2,.75,.2,1) both}
+.boot-screen .boot-game-logo+p{position:relative;z-index:3;margin-top:-1vh;letter-spacing:.24em}
+@keyframes boot-logo-arrive{0%{opacity:0;transform:translateY(14px) scale(.97);filter:blur(5px) drop-shadow(0 12px 34px #07110e88)}100%{opacity:1;transform:translateY(0) scale(1);filter:blur(0) drop-shadow(0 12px 34px #07110e88)}}
+@media(max-width:700px){.boot-game-logo{width:min(88vw,500px);max-height:46vh;margin:0 auto}.boot-screen .boot-game-logo+p{margin-top:0}}
+@media(prefers-reduced-motion:reduce){.boot-game-logo{animation:none}}
