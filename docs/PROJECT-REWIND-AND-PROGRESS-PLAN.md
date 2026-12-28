@@ -166,7 +166,7 @@ For story content, "complete" additionally means the central route is coherent, 
 
 - [ ] Extend changing stock, hours, regulars, crowd levels and repeat-visit callbacks across the six public destinations. Daily stock is merged for the morning market (PR #150) and bakery (PR #152); recurring tea-stall regulars are in progress on `world/tea-stall-regulars`.
 - [ ] Add meaningful public outdoor spaces and environmental interactions (square, green path/park and lakeside) without adding empty map pins.
-- [ ] Develop ordinary activities and personal routines with proportionate time/cost/consequence.
+- [~] Develop ordinary activities and personal routines with proportionate time/cost/consequence; optional bedroom-only Private Time now records last session, total and rolling seven-/thirty-day frequency, a fictional readiness estimate and gradual familiarity in save-backed state (PR #321). Broader ordinary routines remain planned.
 - [ ] Build a modest, coherent income/work/economy loop only when it fits Candy's established comfortable background and the town's design; do not force poverty or grind.
 - [ ] Deepen sleep/rest and day transitions.
 - [~] Expand phone: family threads, the Calls app/history and editable personal reminders are implemented; broader authored voice/video-call experiences and richer social features remain.
