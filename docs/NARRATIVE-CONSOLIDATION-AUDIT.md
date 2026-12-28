@@ -1,3 +1,11 @@
+## Recheck of deferred companion candidates — 28 December 2026
+
+Re-read C2-V04, C2-N01, C2-N03 and C2-W05 against the current mainline and main-branch schedule. V04's Rohan/Kabir interaction has no verified shared presence window; N01 repeats the Ananya/Devika wording progression; N03 lacks a shared Kiran/Rohan path window and repeats the observation theme; W05 places Rohan and Tara at different locations in the Saturday-evening schedule and restates the different-hours square premise.
+
+No candidate is safe to promote into the required route without inventing a schedule or duplicating the master screenplay. No screenplay changes.
+
+---
+
 ## Shetty and Nayak adult-household progression audit — 28 December 2026
 
 Cross-checked C2-42, C2-44, C2-45, C2-20, C2-21, C2-25 and C2-60.
