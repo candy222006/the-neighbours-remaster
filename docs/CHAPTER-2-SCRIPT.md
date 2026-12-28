@@ -3654,17 +3654,15 @@ Nobody argued. They adjusted, played another round and carried on. Rohan remembe
 
 **ROHAN:** No. They were just there to play. I kept turning normal differences into things I had to fix.
 
-He says the late arrival eventually found a place in the next round. The friend who had to leave said goodbye and went home. The person who wanted to finish the first game stayed for another round. None of those outcomes was a failure. Rohan had been treating the evening as if there were one correct version and he had to keep everyone inside it.
+The late arrival found a place in the next round, the friend who had to leave went home, and the person who wanted to finish the first game stayed. The evening had adjusted without anyone needing Rohan to make every difference disappear.
 
-He looks at the draft again. The message asks people to tell him what they prefer before they arrive, but he realises that some of them will not know until they get there. He deletes that question. If someone has a preference, they can say so. If they do not, the evening can still begin.
+He looks at the draft and deletes the request for everyone to state their preferences in advance. Some people will not know what they want until they arrive.
 
 **ROHAN:** I think I was trying to prevent the awkward bit where people decide what they want at different times.
 
 **CANDY:** That's usually the bit where people start talking to each other.
 
-Rohan laughs. He says he can leave a little room for that instead of trying to solve it in the message.
-
-**ROHAN:** Nobody asked me to do all that. I just thought if I didn't keep things moving, everyone would get bored.
+He laughs and leaves the question out of the message.
 
 He says he wants another evening with the group, but he does not want to send a message that makes people feel they have agreed to a whole schedule. He also does not want the invitation to be so vague that nobody knows what he is asking.
 
@@ -3696,11 +3694,9 @@ Whichever approach he chooses, Rohan reads the message once more. He does not ad
 
 **ROHAN:** I think I was trying to make sure nobody had a bad time before they even arrived.
 
-I say that nobody can promise that.
+I say nobody can promise that. Someone might dislike the game, get a call or leave early; none of those things means the evening failed.
 
-**ROHAN:** Exactly. Someone might not like the game. Someone might get a call. Someone might leave after twenty minutes. It doesn't mean the whole evening failed.
-
-He says he likes being the person who invites people over. He likes seeing different friends in the same room, especially when they would not normally meet. He just does not want to spend the evening watching everyone for signs that they are bored.
+He likes bringing different friends into the same room. He just does not want to spend the whole evening watching them for signs that they are bored.
 
 The controller is still beside him. He picks it up, checks the battery and puts it down again.
 
