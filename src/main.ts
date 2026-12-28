@@ -3821,7 +3821,9 @@ function renderNeighbourHomeExploration(): void {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'neighbour-home-hotspot-button' + (hotspot.id === selectedHomeHotspot ? ' is-selected' : '');
-    button.textContent = hotspot.label;
+    const remembered = Boolean(hotspot.storyFlag && state.flags.includes(hotspot.storyFlag));
+    button.textContent = hotspot.label + (remembered ? ' · REMEMBERED' : '');
+    button.setAttribute('aria-label', hotspot.label + (remembered ? ', remembered from a previous visit' : ''));
     button.setAttribute('aria-pressed', String(hotspot.id === selectedHomeHotspot));
     button.addEventListener('click', () => { selectedHomeHotspot = hotspot.id; renderHomeExploration(); });
     hotspotList.append(button);
