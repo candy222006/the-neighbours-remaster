@@ -1,3 +1,11 @@
+## C2-61 Meera photo-essay progression — 28 December 2026
+
+Integrated a distinct part of archived C2-63 into C2-61: Meera tests the bus-shelter print in two sequence positions, records that the prints were taken on different days, and adopts *Between showers* as a provisional working title. This advances her editorial process without taking authorship away from her or implying publication. C2-63 is now source-only and not a separate Chapter Two visit; its useful selection/title beat is already in C2-61.
+
+No new scene, schedule, choice, NPC, flag or system. Added 150 common tokens; current route figures are arithmetic updates, not a fresh parser run.
+
+---
+
 ## C2-01 three-resident group texture — 28 December 2026
 
 Added a brief, all-three-known-and-present moment before the existing pair dialogue: wind catches Ananya's sketchbook, Meera steadies the page, Devika holds her folder, and the three share a small joke. This shows their easy familiarity without starting the shared-space discussion early or changing its choice/presence rules. Candy shares the laugh but is not asked to decide anything.
