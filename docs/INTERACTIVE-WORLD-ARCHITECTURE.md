@@ -127,7 +127,7 @@ First functional app set:
 2. Neighbourhood feed — authored posts and persistent reactions are implemented; richer comments/time-based updates remain outstanding.
 3. Contacts — discovered people and contact actions are implemented.
 4. Gallery — saved in-game photo memories are implemented.
-5. Calls — the family-call activity and authored Week One/follow-up call scenes exist; a dedicated phone Calls app, call history and broader voice/video-call experiences remain outstanding.
+5. Calls — the dedicated phone Calls app and persisted call history are implemented (PR #292); broader authored voice/video-call experiences remain outstanding.
 6. Calendar — in-game dates, authored events, weather and schedule information are implemented; editable player reminders remain outstanding.
 7. Notifications — the notification centre and routes into relevant apps are implemented.
 
