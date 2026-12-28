@@ -1703,3 +1703,46 @@
  .boot-loading-rule{animation:none;opacity:.7}
  .title-coastal-art,.boot-coastal-art{display:none}
 }
+
+
+/* Familiar faces in the title and boot scenes — existing character art only. */
+.menu-character-stage{position:absolute;z-index:1;right:1.5%;bottom:-1%;display:flex;align-items:flex-end;justify-content:center;gap:clamp(0px,1.3vw,20px);width:min(62%,900px);height:78%;pointer-events:none}
+.menu-character-card{position:relative;display:flex;flex:1 1 0;flex-direction:column;align-items:center;justify-content:flex-end;min-width:0;max-width:310px;height:100%;margin:0;animation:menu-neighbour-arrive .95s cubic-bezier(.2,.7,.2,1) both}
+.menu-character-card:nth-child(2){animation-delay:.14s}
+.menu-character-card:nth-child(3){animation-delay:.28s}
+.title-character-frame{position:relative;display:flex;align-items:flex-end;justify-content:center;width:100%;height:calc(100% - 20px);min-height:0;overflow:visible;isolation:isolate}
+.title-character-frame>img{position:relative;z-index:0;display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 16px 22px #050c0a77);transform-origin:50% 82%;animation:menu-neighbour-breathe 6.2s ease-in-out infinite}
+.menu-character-card:nth-child(2) .title-character-frame>img{animation-delay:-2.1s}
+.menu-character-card:nth-child(3) .title-character-frame>img{animation-delay:-4.2s}
+.title-character-frame .portrait-motion{overflow:visible}
+.title-character-frame .portrait-eyelid{transition:transform 75ms ease-out}
+.title-character-frame.is-blinking .portrait-eyelid{transform:translateX(-50%) scaleY(1)}
+.menu-character-card figcaption{position:relative;z-index:2;margin-top:-2px;padding:5px 11px;color:#f1e6d4;background:#101a16a8;border:1px solid #d9bd9444;font-family:Georgia,serif;font-size:10px;letter-spacing:.13em;text-shadow:0 1px 5px #000}
+.title-character-stage{mask-image:linear-gradient(0deg,#000 0%,#000 78%,transparent 100%)}
+.title-world-note{top:8vh;bottom:auto;z-index:3}
+.boot-character-stage{left:50%;right:auto;bottom:-1%;width:min(760px,100vw);height:47vh;gap:0;transform:translateX(-50%);opacity:.82;z-index:1}
+.boot-character-stage .menu-character-card{max-width:245px}
+.boot-character-stage .title-character-frame{height:100%}
+.boot-character-stage .menu-character-card figcaption{display:none}
+.boot-character-stage .title-character-frame>img{filter:drop-shadow(0 12px 18px #050c0a88)}
+.boot-screen .boot-coastal-art{z-index:0}
+.boot-screen .boot-mark,.boot-screen p,.boot-screen .boot-caption,.boot-loading-rule{z-index:2}
+@keyframes menu-neighbour-arrive{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes menu-neighbour-breathe{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(0,-3px,0) scale(1.006,1.01)}}
+@media(max-width:700px){
+ .title-character-stage{right:-7%;bottom:0;width:92%;height:42%;gap:0;opacity:.43;mask-image:linear-gradient(0deg,#000 0%,#000 65%,transparent 100%)}
+ .title-character-stage .menu-character-card{max-width:none}
+ .title-character-stage .menu-character-card figcaption{display:none}
+ .title-character-frame{height:100%}
+ .title-world-note{display:none}
+ .boot-character-stage{width:110vw;height:39vh;opacity:.72}
+ .boot-character-stage .title-character-frame{height:100%}
+}
+@media(max-width:430px){
+ .title-character-stage{right:-10%;width:100%;height:34%;opacity:.34}
+ .boot-character-stage{height:34vh}
+}
+@media(prefers-reduced-motion:reduce){
+ .menu-character-card,.title-character-frame>img{animation:none!important}
+ .title-character-frame .portrait-eyelid{transition:none}
+}
