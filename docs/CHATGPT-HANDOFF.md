@@ -2,8 +2,7 @@
 
 ## Current authority and scope
 - Repository source of truth: `candy222006/the-neighbours-remaster`.
-- Active PR #283, “Deepen Chapter Two's family and resident arcs”, remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Current PR head: `92fcd6aa4e0eac9a9a01208868f78a0c1c05173e`; PR base: `912dd4f2667a7a6112468115667c1c9915576d23`.
-- Current `main`: `109fae64f8f66c5608d372a6107c6eb883d05ff1`. The story branch is **338 commits ahead and 112 behind** current main. Do not merge or rebase during the story pass; reconcile divergence only after the story is complete.
+- Active PR #283, “Deepen Chapter Two's family and resident arcs”, remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Verify the live PR head/base and current `main` divergence before further work; do not rely on handoff-stamped SHAs. Do not merge or rebase during the story pass; reconcile divergence only after the story is complete.
 - Chapter Two is the only active story chapter. Do not start Chapter Three, systems work or Mira's feature review. Do not coordinate with Mira unless she communicates first.
 - Candy does not want interim builds or playtests; he will play when the game is complete and the APK is being compiled.
 
