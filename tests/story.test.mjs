@@ -62,21 +62,22 @@ test('Each neighbour has a distinct optional Sunday personal follow-up', () => {
   }
 });
 
-test('Monday and neighbour choices unlock specific Sunday callbacks', () => {
-  assert.equal(story['arrival-coffee-chat'].choices.find(choice => choice.next === 'arrival-grandfather-memory').effects[0].flag, 'asked-ajjas-house-memory');
-  assert.equal(story['arrival-kitchen'].choices.find(choice => choice.next === 'arrival-grandmother-memory').effects[0].flag, 'asked-ajjis-house-changes');
+test('Sunday callbacks are limited to earned neighbour, community and family memories', () => {
   const expected = [
-    ['ananya-personal-routine-talk', 'sunday-ananya-routine-callback'],
-    ['ananya-design-values-talk', 'sunday-ananya-design-callback'],
-    ['meera-shared-personal-photo', 'sunday-meera-photo-callback'],
-    ['meera-photo-walk-interest', 'sunday-meera-walk-callback'],
-    ['devika-work-boundaries-talk', 'sunday-devika-boundary-callback'],
+    ['met-ananya', 'sunday-relationship-ananya'],
+    ['met-meera', 'sunday-relationship-meera'],
+    ['met-devika', 'sunday-relationship-devika'],
+    ['attended-saturday-gathering', 'sunday-community-callback'],
     ['asked-ajjas-house-memory', 'sunday-grandfather-memory-callback'],
     ['asked-ajjis-house-changes', 'sunday-grandmother-memory-callback']
   ];
   for (const [flag, target] of expected) {
-    const choice = story['sunday-evening'].choices.find(candidate => candidate.requiresFlag === flag && candidate.next === target);
-    assert.ok(choice, 'missing Sunday callback for ' + flag);
+    const choice = story['sunday-evening'].choices.find(candidate =>
+      candidate.requiresFlag === flag && candidate.next === target
+    );
+    assert.ok(choice, 'missing earned Sunday callback for ' + flag);
+    assert.equal(choice.requiresNotFlag, 'sunday-callback-seen:' + target);
+    assert.ok(choice.effects?.some(effect => effect.flag === choice.requiresNotFlag));
     assert.equal(story[target].next, 'sunday-evening-followup');
   }
 });
@@ -893,20 +894,17 @@ test('Thursday and Friday optional conversations preserve believable neighbour b
   assert.equal(story['friday-ananya-work'].next, 'friday-noticeboard');
 });
 
-test('Friday Ananya work conversation carries a specific Sunday callback', () => {
+test('Friday Ananya work conversation keeps its continuity flag without a separate Sunday menu', () => {
   const conversation = story['friday-garden-ananya'];
   assert.ok(conversation.choices?.some(choice =>
     choice.next === 'friday-ananya-work' &&
     choice.effects?.some(effect => effect.flag === 'ananya-work-talk')
   ), 'the optional work conversation should record its own continuity flag');
   assert.equal(story['friday-ananya-work'].next, 'friday-noticeboard');
-  const callback = story['sunday-evening'].choices.find(choice =>
-    choice.requiresFlag === 'ananya-work-talk' &&
-    choice.next === 'sunday-ananya-work-callback'
-  );
-  assert.ok(callback, 'Sunday should offer the callback only after the Friday conversation');
-  assert.equal(story['sunday-ananya-work-callback'].next, 'sunday-evening-followup');
-  assert.match(story['sunday-ananya-work-callback'].text, /old floor/i);
+  assert.ok(!story['sunday-evening'].choices.some(choice =>
+    choice.requiresFlag === 'ananya-work-talk' || choice.next === 'sunday-ananya-work-callback'
+  ), 'detailed work callbacks are deferred rather than added as another veranda prompt');
+  assert.equal(story['sunday-ananya-work-callback'], undefined);
 });
 
 test('Saturday contains a shared ensemble sequence with distinct neighbour voices', () => {
@@ -1175,62 +1173,42 @@ test('story beats can override shared background mapping with an explicit town l
 });
 
 
-test('early neighbour encounters create optional Saturday callbacks', () => {
+test('Saturday task selector contains only the three actual contribution tasks', () => {
+  const choices = story['saturday-task-choice'].choices;
+  assert.deepEqual(choices.map(choice => choice.next), [
+    'saturday-ananya',
+    'saturday-meera',
+    'saturday-devika'
+  ]);
   const expected = [
-    ['met-ananya', 'saturday-ananya-callback', 'saturday-ananya'],
-    ['asked-meera-about-photography', 'saturday-meera-callback', 'saturday-meera'],
-    ['returned-devika-folder', 'saturday-devika-callback', 'saturday-devika']
+    ['saturday-ananya', 'saturday-contribution-ananya', 'ananya'],
+    ['saturday-meera', 'saturday-contribution-meera', 'meera'],
+    ['saturday-devika', 'saturday-contribution-devika', 'devika']
   ];
-  const source = Object.values(story);
-  for (const [flag, callback, workScene] of expected) {
-    const authored = source.some(beat => (beat.choices ?? []).some(choice =>
-      (choice.effects ?? []).some(effect => effect.flag === flag)
-    ));
-    assert.ok(authored, 'missing early encounter flag: ' + flag);
-    assert.ok(story[callback], 'missing Saturday callback: ' + callback);
-    assert.equal(story[callback].next, workScene);
-    assert.ok(story['saturday-task-choice'].choices.some(choice => choice.requiresFlag === flag && choice.next === callback));
+  for (const [scene, flag, character] of expected) {
+    const choice = choices.find(candidate => candidate.next === scene);
+    assert.ok(choice?.effects?.some(effect => effect.flag === flag), scene + ' must record its contribution');
+    assert.ok(choice.effects.some(effect => effect.character === character && effect.memory), scene + ' must preserve its character memory');
   }
-  for (const beat of ['saturday-meera-callback', 'saturday-devika-callback', 'saturday-ananya-callback']) {
-    assert.ok(story[beat].text.length > 300, beat + ' should add a substantive callback');
-  }
+  assert.ok(story['saturday-arrival'].enterFlags.includes('attended-saturday-gathering'));
+  assert.ok(!(story['saturday-home'].enterFlags ?? []).includes('attended-saturday-gathering'));
+  for (const deferred of [
+    'saturday-meera-callback',
+    'saturday-devika-callback',
+    'saturday-ananya-callback',
+    'saturday-tea-stall-callback'
+  ]) assert.equal(story[deferred], undefined, deferred + ' belongs in the deferred callback reserve');
 });
 
-
-test('early neighbour encounters create optional Saturday callbacks', () => {
-  const expected = [
-    ['met-ananya', 'saturday-ananya-callback', 'saturday-ananya'],
-    ['asked-meera-about-photography', 'saturday-meera-callback', 'saturday-meera'],
-    ['returned-devika-folder', 'saturday-devika-callback', 'saturday-devika']
-  ];
-  const beats = Object.values(story);
-  for (const [flag, callback, workScene] of expected) {
-    assert.ok(beats.some(beat => (beat.choices ?? []).some(choice =>
-      (choice.effects ?? []).some(effect => effect.flag === flag)
-    )), 'missing early encounter flag: ' + flag);
-    assert.ok(story[callback], 'missing Saturday callback: ' + callback);
-    assert.equal(story[callback].next, workScene);
-    assert.ok(story['saturday-task-choice'].choices.some(choice =>
-      choice.requiresFlag === flag && choice.next === callback
-    ));
-  }
-  for (const beat of ['saturday-meera-callback', 'saturday-devika-callback', 'saturday-ananya-callback']) {
-    assert.ok(story[beat].text.length > 300, beat + ' should add a substantive callback');
-  }
-});
-
-
-test('Tuesday tea-stall visit can resurface as a Saturday community callback', () => {
-  const flag = Object.values(story).some(beat => (beat.choices ?? []).some(choice =>
+test('Tuesday tea-stall recognition is folded into the earned Sunday community callback', () => {
+  const visited = Object.values(story).some(beat => (beat.choices ?? []).some(choice =>
     (choice.effects ?? []).some(effect => effect.flag === 'visited-tea-stall')
   ));
-  assert.ok(flag, 'buying tea on Tuesday should record the visit');
-  const callback = story['saturday-task-choice'].choices.find(choice => choice.requiresFlag === 'visited-tea-stall');
-  assert.ok(callback, 'the Saturday task choice should offer the remembered tea-stall encounter');
-  assert.equal(callback.next, 'saturday-tea-stall-callback');
-  assert.equal(story['saturday-tea-stall-callback'].speaker, 'Tea-stall owner');
-  assert.equal(story['saturday-tea-stall-callback'].next, 'saturday-team');
-  assert.ok(story['saturday-tea-stall-callback'].text.length > 400, 'the callback should be a substantive scene');
+  assert.ok(visited, 'the Tuesday tea-stall visit should remain recorded');
+  const callback = story['sunday-evening'].choices.find(choice => choice.next === 'sunday-community-callback');
+  assert.equal(callback?.requiresFlag, 'attended-saturday-gathering');
+  assert.equal(story['sunday-community-callback'].next, 'sunday-evening-followup');
+  assert.match(story['sunday-community-callback'].text, /tea-stall owner recognising me from Tuesday/i);
 });
 
 test('Friday plans are remembered and acknowledged when Saturday morning begins', async () => {
