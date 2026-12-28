@@ -1,4 +1,4 @@
-type PortraitCharacterKey = 'ananya' | 'meera' | 'devika';
+export type PortraitCharacterKey = 'ananya' | 'meera' | 'devika';
 
 export type PortraitMotionProfile = {
   eyeLeft: number;
