@@ -2638,6 +2638,20 @@ Kiran returns to his site plan. The workday has not ended just because he is hom
 
 Kavitha is at the table with a lesson plan open beside her tea. Sandeep is checking a few work messages before the day gets busy. He has put his phone face down between replies, but it lights up again.
 
+Sandeep answers the call and listens without interrupting. The person on the other end is asking about a delivery that has been delayed on a road outside town. Sandeep asks whether the vehicle is stopped somewhere safe and whether the driver can see the water across the lower stretch. He does not tell him to push through it. He asks what the driver can confirm from where he is, then considers the alternative route and the time it would add.
+
+**SANDEEP:** Don't send the vehicle through water you can't judge. Wait until you know the road is clear. I'll move the delivery window.
+
+He makes a short note, confirms that the customer can be told about the delay, and ends the call. It has taken less than a minute, but he does not immediately return to the phone. He looks at the time and says the change will affect the next part of the route as well. He will have to adjust two other deliveries rather than pretend the original plan can still happen exactly as written.
+
+I ask whether that happens often.
+
+**SANDEEP:** Not every day. Often enough that I don't build a plan around everything going right.
+
+He says a route can look efficient on a screen or on paper and still be wrong for the person driving it. A delay is inconvenient, but a rushed decision can make a small problem much worse. He does not describe the work as heroic. Most of it is checking details, calling people back and making sure nobody is left waiting for information that has changed.
+
+He puts the phone face down again. The delivery will arrive later; the person waiting for it will be told; the rest of the day can be adjusted. He has not solved the weather or made the road passable. He has made a decision that can be explained to the people affected by it.
+
 They have heard that residents are discussing the temporary square arrangement. They have not attended the conversation. Kavitha says she has not had a free evening that lined up with the time people chose. Sandeep says his work schedule changes often enough that he cannot promise to be available at the same hour every week.
 
 **SANDEEP:** I can be free one evening and completely tied up the next. It isn't a statement about whether I care.
@@ -2645,6 +2659,18 @@ They have heard that residents are discussing the temporary square arrangement. 
 Kavitha says she can read a notice or answer a question when she is home, but she does not want to be treated as the person who speaks for every household that misses a meeting.
 
 She turns the lesson plan towards herself and checks the next day's page. A note in the margin reminds her to bring a different set of examples for one class. She says she has been adjusting the lesson in small ways because the students do not all understand a new idea at the same speed. She can prepare the material, but she cannot make every person arrive at the same point at the same time.
+
+The page is about how plants respond to their surroundings. Kavitha has drawn two leaves in the margin: one broad and flat, the other narrow with a pointed tip. She says the class had started arguing about whether the shape alone could tell them where a plant would grow. One student had brought up a plant from a shaded corner near their home that did not fit the example in the textbook.
+
+**KAVITHA:** I like when they bring me something that makes the neat explanation less neat.
+
+She has written a question beside the drawing: *What else would you need to observe before deciding?* The lesson is not meant to make the students memorise a list of leaf shapes. She wants them to notice that light, water, soil and the way a plant grows around nearby objects all matter. A single detail can suggest an answer without proving it.
+
+I ask whether she will take the class outside.
+
+**KAVITHA:** If the weather behaves. Otherwise I'll use the photographs they brought. I don't want the lesson to depend on everybody having the same plant near their house.
+
+She checks the examples again and removes one that would take too long to explain. The class has limited time, and she wants room for students to ask questions rather than rush through every point. She does not know which example will interest them most. She has prepared enough to let the discussion move without deciding every answer in advance.
 
 Sandeep's phone lights again. He reads the message, types a short reply and puts it face down. He says his work has been like that all week: a quiet hour can become busy without warning, and a free evening can disappear if something needs his attention. He does not want to say yes to a meeting and then cancel at the last minute.
 
