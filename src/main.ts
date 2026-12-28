@@ -4564,7 +4564,7 @@ function renderComputerAdventure(container: HTMLElement): void {
   };
 
   const renderRun = (levelId: number): void => {
-    let gameState = createTideboundState(levelId);
+    let gameState: TideboundState | null = createTideboundState(levelId);
     const level = TIDEBOUND_LEVELS.find(item => item.id === levelId);
     if (!gameState || !level) { showStageSelect(); return; }
     container.innerHTML = '';
