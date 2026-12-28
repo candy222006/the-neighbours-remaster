@@ -600,3 +600,7 @@ The C2-12 presence audit now applies to the entire scene, not only the lead sele
 ## C2-12 lead-priority clarification — 28 December 2026
 
 Lead selection is explicitly Ananya, then Meera, then Devika among residents Candy has met who are actually present. Paired dialogue requires both residents to be known and present. If none qualify, resident-present narration is omitted and the scene remains Candy-only.
+
+## C2-01 full-scene presence correction — 28 December 2026
+
+The C2-01 met-and-present rule now applies to the opening resident descriptions and group conversation, not only the lead and pair dialogue. When no eligible resident is present, all resident-present narration and dialogue are omitted and Candy's choice stays private.
