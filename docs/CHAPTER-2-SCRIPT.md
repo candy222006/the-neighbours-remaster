@@ -6568,6 +6568,71 @@ There is no publication plan, client delivery or request for approval. The essay
 
 ---
 
+## C2-84 — The book on the shelf
+
+**Provisional window:** Monday 6 July, morning.  
+**Location:** Candy's room at the grandparents' home.  
+**Cast:** Candy; Ajja and Ajji may be heard elsewhere in the house.  
+**Mainline role:** Pay off the book memory from C2-62 with a small personal action. Candy makes room for an ordinary routine without deciding how long he will stay or turning the room into a permanent claim.
+
+The book is still in the drawer.
+
+I find it when I open the drawer looking for the charger. It is lying where I left it after the first week, with the cover facing down and the bookmark tucked near the middle. The drawer has collected a few other things since then: a folded receipt, a spare cable and a pen I thought I had lost.
+
+I take the book out and sit on the edge of the bed. The bookmark has not moved much. I read the first few lines on the page, then turn back a little because I cannot remember exactly where I stopped.
+
+The room is quiet. From somewhere downstairs I hear Ajji moving a vessel across the kitchen counter. A cupboard closes. Ajja says something I cannot make out, and she answers without raising her voice.
+
+I look at the desk. There is enough space on the shelf beside the books already there. I could put this one back in the drawer and take it out whenever I want. It would be easy to leave it where it has been.
+
+Instead, I clear a small space between two other books and set it there.
+
+The cover does not match the others. It sits slightly forward because its spine is thicker, and I have to move the next book a little to make room. The shelf looks less tidy than it did before, but the book is visible.
+
+I pick it up once more and check the bookmark. I have not finished it. There is no reason I need to finish it today.
+
+If I attended C2-62, I remember Ajja's story about how I used to bring the book packed and only open it near the end of a visit. If I missed C2-62, the memory is not assumed; I simply know that I have kept this book in the drawer for most of the stay.
+
+I go downstairs with the book in my hand. Ajji is at the kitchen counter, and Ajja is reading near the veranda door.
+
+**AJJI:** You're carrying that around now?
+
+I say I have put it on the shelf.
+
+**AJJI:** Good. It was taking up space in the drawer.
+
+Ajja looks over the top of his newspaper.
+
+**AJJA:** Have you finished it?
+
+I tell him I have not. I only read a few pages.
+
+**AJJA:** Then it is still doing its job.
+
+Ajji says that if I leave it on the shelf, I will have to remember where I put it. I tell her I think I can manage that. She points towards the row of books in my room and says she will believe it when I find the one I was looking for yesterday.
+
+I ask whether she moved it.
+
+**AJJI:** I didn't move it. I put it somewhere sensible.
+
+Ajja folds the newspaper.
+
+**AJJA:** That's usually how it disappears.
+
+She gives him a look, then returns to the kitchen. The exchange is ordinary, and neither of them treats the book as a sign that I have decided to stay longer. It is simply something I wanted to read, and now it has a place where I can see it.
+
+I take the book back upstairs and leave it on the shelf. The charger is still in the drawer, where I was looking for it in the first place. I pick it up and plug in my phone.
+
+The room has not changed in any large way. The suitcase is still in the corner. The desk is still the same desk. The book is just no longer packed away.
+
+I sit down for a few minutes and read another page. I stop when I reach the end of the section, place the bookmark between the pages and return the book to the shelf.
+
+There is no decision about the next month, no promise to come back on a certain date and no reason to make the small act larger than it is. I have made room for something I want to keep reading. That is enough for this morning.
+
+**Continuity:** This is a personal follow-through to C2-62's family midpoint. If Candy attended C2-62, the childhood book memory may be recalled; if not, omit the memory callback and retain only the present act of moving the book from the drawer to the shelf. The scene does not imply Candy has decided to extend his stay, and creates no new household responsibility or permanent move-in decision.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
