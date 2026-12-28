@@ -573,7 +573,7 @@ function renderPhone(): void {
       if (!groupJoined) { toast('Join the Lane Residents group before sending a message.'); return; }
       const result = createPlayerPhoneMessage(state.flags, draft.value, getObjectiveDayIndex(), currentPhoneReminderPeriod());
       if (!result) {
-        toast('Your message is empty, too long or the saved outbox is full.');
+        toast('Your message is empty or too long.');
         return;
       }
       state.flags = result.flags;
