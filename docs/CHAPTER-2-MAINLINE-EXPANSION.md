@@ -1696,3 +1696,8 @@ C2-20 was tightened by removing repeated demonstrations of the same bus-turn pro
 ## C2-26 final transition trim — 28 December 2026
 
 Removed a back-to-back duplicate saying the evening would not become another group-night plan. The preceding sentence already establishes that boundary. The personal solo-game beat and Candy's gaming reflection remain intact. No runtime contract changed; exact-head verification and route recount are pending.
+
+
+## C2-22 notice-design consolidation — 28 December 2026
+
+The Isha-present route was tightened by removing repeated explanations of the notice's legibility and undecided contact route. The scene retains a concrete sequence: diagnose from the reader's position, identify the route line and blank contact box, revise the page, compare two print sizes and choose the larger version for the trial. Isha's authorship and the Candy-only fallback remain intact. No new public communication process or duty is implied. Exact-head verification and route recount remain pending.
