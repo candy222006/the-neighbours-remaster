@@ -99,3 +99,14 @@ test('save-slot UI only reports success after a save payload is stored', async (
   assert.match(saveToSlot, /if \(!save\(true\)\)/);
   assert.ok(saveToSlot.indexOf('if (!save(true))') < saveToSlot.indexOf("toast('Current story saved to "));
 });
+
+test('startup save recovery tries other slots and older legacy keys after an invalid save', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const loadStart = main.indexOf('function load(): boolean');
+  const loadEnd = main.indexOf('type SaveSlotDetails', loadStart);
+  const load = main.slice(loadStart, loadEnd);
+  assert.match(load, /const orderedSlotIds = \[activeSlotId, \.\.\.slotIds\.filter/);
+  assert.match(load, /if \(candidate && restoreSave\(candidate\)\)/);
+  assert.match(load, /for \(const key of LEGACY_SAVE_KEYS\)/);
+  assert.ok(load.indexOf('for (const id of orderedSlotIds)') < load.indexOf('for (const key of LEGACY_SAVE_KEYS)'));
+});
