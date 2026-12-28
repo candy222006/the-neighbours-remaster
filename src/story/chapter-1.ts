@@ -927,20 +927,20 @@ export const chapterOneStory: Story = {
     ]
   },
   'friday-reading': {
-    speaker: 'Srinivasa',
+    speaker: "Narration",
     background: 'veranda',
     day: 'FRIDAY',
     period: 'MORNING',
     next: 'friday-noticeboard',
-    text: "“oodalu pustaka beka, illa nanna paper oodtiiyaa? eradu svalpa boor agabahudu.” He shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline. Ajja reads the local page first, then the sports section, then returns to the same paragraph as if it has changed while he was away. I find an article about a road closure and ask whether it affects the market route. He says it should not, unless the workers leave the barriers in the wrong place again. When I ask whether he always reads the paper in this order, he says the order depends on how irritating the headlines are. Ajji calls from the kitchen to ask whether either of us wants coffee. Ajja answers yes before I can decide. He folds the paper carefully and says, “See? This is why reading at home is better. Someone eventually brings coffee.”"
+    text: "'oodalu pustaka beka, illa nanna paper oodtiiyaa? eradu svalpa boor agabahudu.' Ajja shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline. He reads the local page first, then the sports section, then returns to the same paragraph as if it has changed while he was away. I find an article about a road closure and ask whether it affects the market route. He says it should not, unless the workers leave the barriers in the wrong place again. When I ask whether he always reads the paper in this order, he says the order depends on how irritating the headlines are. Ajji calls from the kitchen to ask whether either of us wants coffee. Ajja answers yes before I can decide. He folds the paper carefully and says, 'See? This is why reading at home is better. Someone eventually brings coffee.'"
   },
   'friday-garden': {
-    speaker: 'Saraswathi',
+    speaker: "Narration",
     background: 'veranda',
     day: 'FRIDAY',
     period: 'MORNING',
     next: 'friday-garden-ananya',
-    text: 'aa kundige svalpa neeru haaku. jasti beda, beeru koleyutte. She shows me which plants need attention and which ones are fine. The work is simple, and she talks as she goes—about a neighbour’s new plant, the rain, and a shop that has changed owners.'
+    text: "'aa kundige svalpa neeru haaku. jasti beda, beeru koleyutte.' Ajji shows me which plants need attention and which ones are fine. The work is simple, and she talks as we go—about a neighbour’s new plant, the rain, and a shop that has changed owners."
   },
   'friday-path': {
     speaker: 'Narration',
@@ -1004,28 +1004,28 @@ export const chapterOneStory: Story = {
     ]
   },
   'friday-prepare': {
-    speaker: 'Saraswathi',
+    speaker: "Saraswathi",
     background: 'living-room',
     day: 'FRIDAY',
     period: 'EVENING',
     next: 'friday-gloves',
-    text: 'sari. haleya gloves ellive anta nodtini. chaha kudidu baa, amele toristini. She says it casually, already thinking about what needs to be done at home.'
+    text: "sari. haleya gloves ellive anta nodtini. chaha kudidu baa, amele toristini."
   },
   'friday-undecided': {
-    speaker: 'Srinivasa',
+    speaker: "Srinivasa",
     background: 'veranda',
     day: 'FRIDAY',
     period: 'EVENING',
     next: 'friday-end',
-    text: 'paravagilla. belagge nodona. hogalebeku anta enilla. He returns to his newspaper, leaving the decision where it belongs—with me.'
+    text: "paravagilla. belagge nodona. hogalebeku anta enilla."
   },
   'friday-decline': {
-    speaker: 'Saraswathi',
+    speaker: "Saraswathi",
     background: 'living-room',
     day: 'FRIDAY',
     period: 'EVENING',
     next: 'friday-end',
-    text: 'sari kano. manassilla andre beda. nanu mattu Ajja hogi barutteve. She asks whether I want coffee, as if the subject is settled.'
+    text: "sari kano. manassilla andre beda. nanu mattu Ajja hogi barutteve. Coffee beka?"
   },
   'friday-end': {
     speaker: 'Narration',
