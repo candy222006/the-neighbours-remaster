@@ -850,16 +850,16 @@ function renderFamilyPhoneThreads(container: HTMLElement): void {
   }
 }
 
-function appendPlayerPhoneMessages(parent: HTMLElement, recipientId: string): void {
+function appendPlayerPhoneMessages(parent: HTMLElement, recipientId: string, headingText = 'YOUR SENT MESSAGES'): void {
   const messages = getPlayerPhoneMessages(state.flags, recipientId);
   if (!messages.length) return;
   const heading = document.createElement('p');
   heading.className = 'phone-sent-heading';
-  heading.textContent = 'YOUR SENT MESSAGES';
+  heading.textContent = headingText;
   parent.append(heading);
   for (const message of messages) {
     const bubble = document.createElement('article');
-    bubble.className = 'phone-player-private-message';
+    bubble.className = 'phone-player-message-bubble';
     const meta = document.createElement('small');
     meta.textContent = 'YOU · ' + WORLD_DAYS[message.dayIndex % WORLD_DAYS.length] + ' · ' + message.period;
     const body = document.createElement('p');
@@ -869,17 +869,17 @@ function appendPlayerPhoneMessages(parent: HTMLElement, recipientId: string): vo
   }
 }
 
-function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, recipientName: string): void {
+function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, recipientName: string, mode: 'private' | 'comment' = 'private'): void {
   const form = document.createElement('form');
-  form.className = 'phone-private-message-composer';
+  form.className = 'phone-player-message-composer';
   const label = document.createElement('label');
-  label.textContent = 'Write to ' + recipientName;
+  label.textContent = mode === 'comment' ? 'Add a comment' : 'Write to ' + recipientName;
   const draft = document.createElement('textarea');
   draft.id = 'phone-private-message-' + recipientId;
   label.htmlFor = draft.id;
   draft.rows = 2;
   draft.maxLength = PLAYER_PHONE_MESSAGE_MAX_LENGTH;
-  draft.placeholder = 'Write a private message…';
+  draft.placeholder = mode === 'comment' ? 'Write a comment…' : 'Write a private message…';
   const actions = document.createElement('div');
   actions.className = 'phone-message-composer-actions';
   const count = document.createElement('small');
@@ -892,7 +892,7 @@ function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, rec
   const note = document.createElement('p');
   note.id = 'phone-private-message-note-' + recipientId;
   note.className = 'phone-message-composer-note';
-  note.textContent = 'Saved with this game slot. This note does not create an automatic reply or story effect.';
+  note.textContent = mode === 'comment' ? 'Saved with this game slot. Comments do not create automatic replies or relationship changes.' : 'Saved with this game slot. This note does not create an automatic reply or story effect.';
   draft.setAttribute('aria-describedby', note.id);
   const update = (): void => {
     count.textContent = draft.value.length + ' / ' + PLAYER_PHONE_MESSAGE_MAX_LENGTH;
@@ -907,11 +907,13 @@ function appendPlayerPhoneComposer(parent: HTMLElement, recipientId: string, rec
       return;
     }
     state.flags = result.flags;
-    state.history.push('Phone — sent a private message to ' + recipientName + '.');
-    recordJournalEntry('people', 'Message to ' + recipientName, result.message.body);
+    state.history.push(mode === 'comment'
+      ? 'Neighbourhood feed — commented on ' + recipientName + '’s post.'
+      : 'Phone — sent a private message to ' + recipientName + '.');
+    recordJournalEntry('people', mode === 'comment' ? 'Comment on ' + recipientName + '’s post' : 'Message to ' + recipientName, result.message.body);
     save(true);
     renderPhone();
-    toast('Message sent to ' + recipientName + '.');
+    toast(mode === 'comment' ? 'Comment saved on the post.' : 'Message sent to ' + recipientName + '.');
   };
   form.append(label, draft, actions, note);
   parent.append(form);
@@ -1063,6 +1065,8 @@ function renderNeighbourhoodFeed(): void {
       renderPhone();
     });
     card.append(heading, role, body, like);
+    appendPlayerPhoneMessages(card, 'social-post-' + post.id, 'YOUR COMMENTS');
+    appendPlayerPhoneComposer(card, 'social-post-' + post.id, post.author, 'comment');
     container.append(card);
   }
 }
