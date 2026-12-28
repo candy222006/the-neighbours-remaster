@@ -1651,7 +1651,7 @@ export const chapterOneStory: Story = {
     background: "market-street",
     day: "THURSDAY",
     period: "MORNING",
-    text: "'Legal consulting,' she says, shifting the folder beneath her arm. 'Mostly reviewing agreements and helping people understand what they are signing. The work is less dramatic than people imagine.' Her phone vibrates again. 'Today I have a document to finish before lunch, which is why I should stop talking and actually go.' She gives a small, almost apologetic smile. 'It was nice meeting you, Candy. See you around.'",
+    text: "Legal consulting. Mostly reviewing agreements and helping people understand what they are signing. The work is less dramatic than people imagine. Today I have a document to finish before lunch, which is why I should stop talking and actually go. It was nice meeting you, Candy. See you around."
     choices: [
       { label: "Ask what makes an agreement difficult to explain.", next: "thursday-devika-plain-language", effects: [{ character: "devika", changes: { familiarity: 1 }, memory: "Devika explained why clear language matters in legal agreements.", flag: "devika-plain-language-talk" }] },
       { label: "Ask whether people usually listen when she points out a problem.", next: "thursday-devika-client-pressure", effects: [{ character: "devika", changes: { respect: 1 }, memory: "Candy heard Devika describe the responsibility of giving clients advice they may not want to hear.", flag: "devika-client-pressure-talk" }] },
@@ -1660,16 +1660,16 @@ export const chapterOneStory: Story = {
     ]
   },
   "thursday-devika-plain-language": {
-    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
-    text: "She considers the question for a moment. 'Usually, the difficult part isn't the law itself. It's that two people use the same ordinary word and assume it means the same thing.' She taps the folder lightly. 'The trouble starts when both sides read the same line and each thinks it says something different. Then I have to ask who is meant to do what, and by when.' She says she often rewrites a paragraph in plain language before discussing it with a client. 'If I need five technical words to explain it, I go back and read the clause again.' A scooter passes through the wet street, its tyres whispering over the road. Devika steps back from the edge of the awning. 'Anyway, that is enough free legal philosophy for one morning. I really should finish that document.'",
+    speaker: "Narration", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
+    text: "She considers the question for a moment. 'Usually, the difficult part isn't the law itself. It's that two people use the same ordinary word and assume it means the same thing.' She taps the folder lightly. 'The trouble starts when both sides read the same line and each thinks it says something different. Then I have to ask who is meant to do what, and by when.' She says she often rewrites a paragraph in plain language before discussing it with a client. 'If I need five technical words to explain it, I go back and read the clause again.' A scooter passes through the wet street, its tyres whispering over the road. Devika steps back from the edge of the awning. 'Anyway, that is enough free legal philosophy for one morning. I really should finish that document.'"
   },
   "thursday-devika-client-pressure": {
-    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
-    text: "A brief, humourless smile crosses her face. 'Sometimes. People come to me after they have already decided what they want the document to say. They are hoping I will find a sentence that makes the decision safe.' She adjusts the folder against her side. 'If I see a risk, I have to say so. I can explain it clearly, offer another way to write the agreement, and answer every question. I cannot make someone hear it.' She does not sound bitter; more like someone who has learned where her responsibility ends. 'I can tell them what might go wrong and suggest a different wording. Whether they use it is up to them.' Her phone vibrates again. She glances at it, then pockets it without replying. 'That sounded more serious than I intended. The rain does that to conversations.'",
+    speaker: "Narration", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
+    text: "A brief, humourless smile crosses her face. 'Sometimes. People come to me after they have already decided what they want the document to say. They are hoping I will find a sentence that makes the decision safe.' She adjusts the folder against her side. 'If I see a risk, I have to say so. I can explain it clearly, offer another way to write the agreement, and answer every question. I cannot make someone hear it.' She does not sound bitter; more like someone who has learned where her responsibility ends. 'I can tell them what might go wrong and suggest a different wording. Whether they use it is up to them.' Her phone vibrates again. She glances at it, then pockets it without replying. 'That sounded more serious than I intended. The rain does that to conversations.'"
   },
   "thursday-devika-deadline": {
-    speaker: "Devika", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
-    text: "She gives a small nod, and the tension around her eyes eases. 'Thank you. I have a habit of saying I can finish one more thing before lunch, and then lunch becomes a theoretical concept.' She checks that the folder is properly closed this time. 'It was nice meeting you, Candy. Maybe we will have a less hurried conversation another day.' She starts towards the row of parked scooters, already looking over the notes in her head. The meeting ends without a promise or an awkward attempt to keep her there; just a neighbour returning to the day she had planned.",
+    speaker: "Narration", background: "market-street", day: "THURSDAY", period: "MORNING", next: "thursday-devika-close",
+    text: "She gives a small nod, and the tension around her eyes eases. 'Thank you. I have a habit of saying I can finish one more thing before lunch, and then lunch becomes a theoretical concept.' She checks that the folder is properly closed this time. 'It was nice meeting you, Candy. Maybe we will have a less hurried conversation another day.' She starts towards the row of parked scooters, already looking over the notes in her head. The meeting ends without a promise or an awkward attempt to keep her there; just a neighbour returning to the day she had planned."
   },
   "friday-garden-ananya": {
     "speaker": "Ananya",
@@ -1786,11 +1786,11 @@ export const chapterOneStory: Story = {
   },
 
   'thursday-devika-boundaries': {
-    speaker: 'Devika',
+    speaker: "Narration",
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: `She considers the question before answering. “I have to be deliberate about it. If I answer every message the moment it arrives, the work expands to fill the whole day.” She silences the phone and slips it into her bag. “People sometimes assume that because I work independently, I am available all the time. I am not. I try to keep a proper end to the working day, even if I do not always succeed. sanje aadmele phone svalpa duura idtiini.” A vendor calls to her from the next stall. She raises a finger to say she will be there in a moment. “That is one reason I like doing errands on foot. It gives me a little space between one obligation and the next.”`,
+    text: "She considers the question before answering. 'I have to be deliberate about it. If I answer every message the moment it arrives, the work expands to fill the whole day.' She silences the phone and slips it into her bag. 'People sometimes assume that because I work independently, I am available all the time. I am not. I try to keep a proper end to the working day, even if I do not always succeed. sanje aadmele phone svalpa duura idtiini.' A vendor calls to her from the next stall. She raises a finger to say she will be there in a moment. 'That is one reason I like doing errands on foot. It gives me a little space between one obligation and the next.'"
     choices: [
       { label: 'Say that having a clear boundary sounds sensible.', next: 'thursday-devika-personal', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy respected Devika’s effort to keep work and private time separate.', flag: 'devika-boundary-respected' }] },
       { label: 'Let her finish her errand without keeping her.', next: 'thursday-devika-close' }
@@ -1798,11 +1798,11 @@ export const chapterOneStory: Story = {
   },
 
   'thursday-devika-personal': {
-    speaker: 'Devika',
+    speaker: "Narration",
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: `“It is sensible in theory,” she says, with a dry smile. “In practice, there is always one more email that claims to be urgent.” She adjusts the strap of her bag. “I have become better at deciding which things genuinely need an answer today. It took longer than I expected.” For a moment she seems ready to say more, then chooses a simpler truth. “nanage sanje svalpa nemmadi beku. A book, something decent to eat, and no one asking me to interpret a paragraph.” Her phone stays in her bag. “That is enough personal information for a Thursday morning, I think.” The line is delivered lightly, but the boundary is clear. I let it stand.`,
+    text: "'It is sensible in theory,' she says, with a dry smile. 'In practice, there is always one more email that claims to be urgent.' She adjusts the strap of her bag. 'I have become better at deciding which things genuinely need an answer today. It took longer than I expected.' For a moment she seems ready to say more, then chooses a simpler truth. 'nanage sanje svalpa nemmadi beku. A book, something decent to eat, and no one asking me to interpret a paragraph.' Her phone stays in her bag. 'That is enough personal information for a Thursday morning, I think.' The line is delivered lightly, but the boundary is clear. I let it stand."
     next: 'thursday-devika-close'
   },
 
@@ -2096,12 +2096,12 @@ export const chapterOneStory: Story = {
   },
 
   'saturday-team-maintenance-ananya': {
-    speaker: 'Ananya',
+    speaker: "Narration",
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-tea',
-    text: `Ananya checks the sketch beside the rain tree. “The bench can go here, but leave enough room for people to pass. I don't want anyone squeezing around it.” She looks at the plant boxes. “And let's choose things that can survive a missed watering day. Nobody has time to become a full-time gardener.” She asks me whether I think the bench should face the lane or the green edge. I tell her I would rather sit where I can see both. “That is an irritatingly reasonable answer,” she says, smiling. “I will have to draw it again.”`
+    text: "Ananya checks the sketch beside the rain tree. 'The bench can go here, but leave enough room for people to pass. I don't want anyone squeezing around it.' She looks at the plant boxes. 'And let's choose things that can survive a missed watering day. Nobody has time to become a full-time gardener.' She asks me whether I think the bench should face the lane or the green edge. I tell her I would rather sit where I can see both. 'That is an irritatingly reasonable answer,' she says, smiling. 'I will have to draw it again.'"
   },
 
   'saturday-team-maintenance-meera': {
@@ -2114,12 +2114,12 @@ export const chapterOneStory: Story = {
   },
 
   'saturday-team-maintenance-devika': {
-    speaker: 'Devika',
+    speaker: "Narration",
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-tea',
-    text: `Devika nods. “That is the part people avoid saying. They agree to help because everyone is standing here and it feels easy to say yes. Then Monday arrives.” She does not sound cynical. She sounds like someone who has seen a plan fail for a very ordinary reason. “I would rather have three people volunteer for one day each than ten people promise to do everything. oppikondu baradiddare ulidavarige tondare aaguttade.” She writes a small note at the bottom of the rota: if someone cannot make their turn, they should tell the group early. “It is not a punishment. It is just information the others need.” She hands me the sheet to hold while she takes a photograph of it. “There. Now the paper has a record of what we actually agreed.”`
+    text: "Devika nods. 'That is the part people avoid saying. They agree to help because everyone is standing here and it feels easy to say yes. Then Monday arrives.' She does not sound cynical. She sounds like someone who has seen a plan fail for a very ordinary reason. 'I would rather have three people volunteer for one day each than ten people promise to do everything. oppikondu baradiddare ulidavarige tondare aaguttade.' She writes a small note at the bottom of the rota: if someone cannot make their turn, they should tell the group early. 'It is not a punishment. It is just information the others need.' She hands me the sheet to hold while she takes a photograph of it. 'There. Now the paper has a record of what we actually agreed.'"
   },
   'arrival-grandfather-memory': {
     speaker: "Narration",
@@ -2458,20 +2458,20 @@ I put away the things I brought back from the shop and straighten the few items 
     text: `Ajja looks towards the back of the house. “It has been making that sound for a week.” I ask why he has not fixed it. “Because it still opens.” Ajji calls from the kitchen that this is his answer to everything. He says the hinge catches when the weather is damp, but it still moves and does not need attention tonight. He shows me how the latch has to be lifted slightly, then says he will deal with it if it starts sticking. The explanation is practical, not a request for help. We leave it there, and the conversation moves on.`
   },
   'thursday-homecoming': {
-    speaker: 'Saraswathi', background: 'living-room', day: 'THURSDAY', period: 'NIGHT',
-    text: `The market bag is on the counter, and Ajji is checking the coffee powder before putting it away. She asks whether I found everything on the list. I tell her the smaller jaggery packet was out of stock, so I bought the next size, and that the shopkeeper pointed me to the next stall for mustard seeds. She checks the coffee powder and says at least that is the right one; Ajja will complain if the filter coffee tastes different. Ajja looks up from the newspaper. “I only complain when it tastes different.” Ajji says he starts complaining before he has tasted it. He folds the paper as though the matter is settled. The conversation drifts to the rain, the market and whether the coriander will last until the weekend. She puts the coffee tin away and asks whether I want to learn how she checks dosa batter sometime. I say I would like that, and she tells me there is no hurry.`,
+    speaker: "Narration", background: 'living-room', day: 'THURSDAY', period: 'NIGHT',
+    text: "The market bag is on the counter, and Ajji is checking the coffee powder before putting it away. She asks whether I found everything on the list. I tell her the smaller jaggery packet was out of stock, so I bought the next size, and that the shopkeeper pointed me to the next stall for mustard seeds. She checks the coffee powder and says at least that is the right one; Ajja will complain if the filter coffee tastes different. Ajja looks up from the newspaper. 'I only complain when it tastes different.' Ajji says he starts complaining before he has tasted it. He folds the paper as though the matter is settled. The conversation drifts to the rain, the market and whether the coriander will last until the weekend. She puts the coffee tin away and asks whether I want to learn how she checks dosa batter sometime. I say I would like that, and she tells me there is no hurry."
     choices: [
       { label: 'Ask Ajji to show you how she checks the batter.', next: 'thursday-homecoming-kitchen' },
       { label: 'Ask Ajja what he thinks makes a good neighbour.', next: 'thursday-homecoming-neighbour' }
     ]
   },
   'thursday-homecoming-kitchen': {
-    speaker: 'Saraswathi', background: 'living-room', day: 'THURSDAY', period: 'NIGHT', next: 'friday-morning',
-    text: `She explains that the batter should be thick enough to hold its shape but loose enough to spread without a fight. I ask whether she measures anything. “anubhavadinda gottagutte. You learn by doing it.” She tells me that the first time she made it after marriage, she added too much water and tried to fix it by adding more rice flour. The result was heavy enough to qualify as a building material. Ajja, without looking up, says he remembers. “You ate it,” she replies. “I was being supportive.” She laughs and tells me not to use him as a reliable witness. Then she gives me a small container to hold while she finishes the preparation. It is not a lesson with a beginning and an end. It is simply how the kitchen works when someone is willing to stand nearby.`
+    speaker: "Narration", background: 'living-room', day: 'THURSDAY', period: 'NIGHT', next: 'friday-morning',
+    text: "Ajji explains that the batter should be thick enough to hold its shape but loose enough to spread without a fight. I ask whether she measures anything. 'anubhavadinda gottagutte. You learn by doing it.' She tells me that the first time she made it after marriage, she added too much water and tried to fix it by adding more rice flour. The result was heavy enough to qualify as a building material. Ajja, without looking up, says he remembers. 'You ate it,' she replies. 'I was being supportive.' She laughs and tells me not to use him as a reliable witness. Then she gives me a small container to hold while she finishes the preparation. It is not a lesson with a beginning and an end. It is simply how the kitchen works when someone is willing to stand nearby."
   },
   'thursday-homecoming-neighbour': {
-    speaker: 'Srinivasa', background: 'veranda', day: 'THURSDAY', period: 'NIGHT', next: 'friday-morning',
-    text: `Ajja folds the newspaper and thinks about the question. “A good neighbour doesn't have to be available every minute. Sometimes you just need someone to check the house while you're away.” He gives the example of a man who once watched the house during a long trip and refused payment, but accepted a bag of mangoes later. “If they won't take payment, take them some mangoes later. That's enough.” He says that living close to people means learning when to speak, when to offer help and when to leave them alone. I ask whether he has always been good at that. He gives me a look. “No. Your grandmother has corrected me for decades.” From the kitchen, Ajji says she is still working on it. The conversation ends with all three of us laughing, and the newspaper returns to his lap.`
+    speaker: "Narration", background: 'veranda', day: 'THURSDAY', period: 'NIGHT', next: 'friday-morning',
+    text: "Ajja folds the newspaper and thinks about the question. 'A good neighbour doesn't have to be available every minute. Sometimes you just need someone to check the house while you're away.' He gives the example of a man who once watched the house during a long trip and refused payment, but accepted a bag of mangoes later. 'If they won't take payment, take them some mangoes later. That's enough.' He says that living close to people means learning when to speak, when to offer help and when to leave them alone. I ask whether he has always been good at that. He gives me a look. 'No. Your grandmother has corrected me for decades.' From the kitchen, Ajji says she is still working on it. The conversation ends with all three of us laughing, and the newspaper returns to his lap."
   },
   'saturday-evening-home': {
     speaker: 'Narration', background: 'living-room', day: 'SATURDAY', period: 'EVENING',
