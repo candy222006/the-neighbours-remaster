@@ -1,3 +1,9 @@
+## C2-14 screenplay cleanup and exact route recount — 29 December 2026
+
+Removed 695 words of author-only route-count and historical verification notes from the screenplay after the closing continuity note. These records belong in the route inventory, not the player-facing script. The corrected parser was executed against the cleaned exact screenplay and returned **72,110 shortest / 72,161 representative / 72,312 longest**. The route count is unchanged because the removed tail was already inside the C2-14 continuity exclusion. Isolated V8 execution only; Node tests/CI remain unrun.
+
+---
+
 ## C2-70 Kavitha field-notebook character beat — 29 December 2026
 
 Added a 256-word player-facing beat to Kavitha's personal field notebook. She keeps an earlier mistaken plant label visible rather than hiding the correction, explains why a question mark is more honest than an unsupported identification, and describes sketching a plant when taking a specimen would be inappropriate. This deepens her as a curious person outside her teaching and family roles without turning the scene into a lesson or task. Added a regression assertion.
