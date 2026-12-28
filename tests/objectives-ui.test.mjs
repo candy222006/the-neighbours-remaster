@@ -93,3 +93,17 @@ test('Ananya invitation stays consistent from phone reply through My Plans, cale
   assert.match(activityHandler, /applyPersonalActivityCompletionFlags\(state\.flags, event, choice\)/);
   assert.match(activityHandler, /recordJournalEntry\(event\.category/);
 });
+
+
+test('save restoration preserves objective lifecycle flags and My Plans derives status from restored flags', () => {
+  const restoreStart = main.indexOf('function restoreSave(raw: string): boolean');
+  const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
+  const restore = main.slice(restoreStart, restoreEnd);
+  assert.match(main, /retainObjectiveFlags/);
+  assert.match(restore, /retainObjectiveFlags\(rawFlags, retainedFlags\)/);
+  assert.match(restore, /flags: restoredFlags/);
+  assert.match(main, /JSON\.stringify\(state\)/);
+  const plansStart = main.indexOf('function renderPhonePlans(): void');
+  const plansEnd = main.indexOf('function renderPhoneContacts(): void', plansStart);
+  assert.match(main.slice(plansStart, plansEnd), /getObjectiveStatus\(definition, \{ flags: state\.flags, dayIndex: getObjectiveDayIndex\(\) \}\)/);
+});

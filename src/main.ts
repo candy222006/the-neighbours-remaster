@@ -34,7 +34,7 @@ import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
 import { getTownPresence } from './story/routines';
 import { DEFAULT_WORLD_STATE, activitiesAt, advanceWorldTime, allScheduledPeople, currentWorldDay, currentWorldPeriod, isPublicPlaceOpen, normalizeWorldState, peopleAt, performDailyActivity, reconcileWorldCalendar, travelToPlace, WORLD_DAYS } from './world/daily-loop';
 import { applyPersonalActivityCompletionFlags, getPersonalActivityEvent } from './world/personal-activities';
-import { getObjectiveStatus, transitionObjective } from './world/objectives';
+import { getObjectiveStatus, retainObjectiveFlags, transitionObjective } from './world/objectives';
 import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
@@ -2318,7 +2318,7 @@ function restoreSave(raw: string): boolean {
       : [];
     const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-note:'))];
     const restoredFlags = migrateAnanyaChapterFlags(
-      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedFlags, restoredWorld.dayIndex)),
+      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags), restoredWorld.dayIndex)),
       relationshipFor('ananya')
     );
     state = {
