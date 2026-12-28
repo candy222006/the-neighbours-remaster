@@ -25,8 +25,8 @@ export function copyForwardSaveSlots(
 
 /**
  * Persist a save before changing the active-slot marker. A failed save write
- * must never be reported as successful; failure to update the small marker
- * does not invalidate a successfully stored save.
+ * must never be reported as successful. If only the active-slot marker fails,
+ * the save remains in its slot but may need to be selected manually next launch.
  */
 export function writeSaveSlot(
   storage: SaveSlotStorage,
