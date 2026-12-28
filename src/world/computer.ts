@@ -239,3 +239,10 @@ export function replaceComputerUserFiles(flags: string[], files: ComputerUserFil
   if (normalized.length) next.push(COMPUTER_USER_FILES_FLAG + encodeComputerNotes(normalized));
   return next;
 }
+
+
+/** Preserve known project completion flags even when older save flags exceed the general cap. */
+export function retainComputerTaskFlags(flags: readonly string[], retainedFlags: readonly string[]): string[] {
+  const known = new Set(COMPUTER_TASKS.map(task => task.completionFlag));
+  return [...new Set([...retainedFlags, ...flags.filter(flag => known.has(flag))])];
+}
