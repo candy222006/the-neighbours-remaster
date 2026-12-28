@@ -1701,4 +1701,5 @@
 }
 @media(prefers-reduced-motion:reduce){
  .boot-loading-rule{animation:none;opacity:.7}
+ .title-coastal-art,.boot-coastal-art{display:none}
 }
