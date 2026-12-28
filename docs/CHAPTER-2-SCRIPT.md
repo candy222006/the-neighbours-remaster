@@ -5019,3 +5019,15 @@ Verify game **#2962 passed** on campaign/document commit `ebf2bee28fee0b5dbecc5d
 The current parser reports **51,823 shortest / 51,884 representative / 52,011 longest player-facing words** across 40 required mainline entries and seven major choices. The parser excludes 15 first-meeting recovery blocks / 866 author-only words, one household-memory catalogue / 40 author-only words, and the C2-22 presence fallback / 340 author-only words. The run selected the Isha-spoke-at-C2-22 path. Optional C2-41 and C2-63, author notes and continuity instructions are excluded. This is a full-attendance/full-cast selected-path estimate, not a typical route or measured runtime. At 240 WPM, the shortest estimate is about **3 h 36 min**, still **20,177 words below** the approved 72,000-word lower target. The 5–6-hour target remains unmet.
 
 The raw screenplay includes conditional branches, optional entries and author-facing material; its raw word count must not be substituted for the selected-path parser result. The seven major choices, 40-entry route structure, first-meeting recovery gates and knowledge rules remain unchanged. C2-63 has no approved Chapter Two window and remains optional, screenplay-only and unscheduled. Chapter Two is the only active chapter; Chapter Three remains untouched.
+
+
+## Route-count status after C2-14 and character expansions — 28 December 2026
+
+The previous exact parser result of **51,823 shortest / 51,884 representative / 52,011 longest** belongs to screenplay head `e9b188236c4b956740addaaf0622f4608d27cd54` and is now historical. Subsequent screenplay edits are:
+
+- `bc876a44043adaa83b9dd68a76e79417b40f3eb5` — C2-14 closing-reflection consolidation.
+- `8faa98c944b2173285a924b080ae467c563c7bf8` — C2-53 Devika personal-reading exchange.
+- `75875bf27dbcec8378641b4aeb70cebbd4865a83` — C2-26 Rohan independent solo-game exploration.
+- `3eff89c727e1c653e68ce1f9ddc3a95db6dbb519` — C2-48 Tara personal connection to music.
+
+The route parser has not yet been rerun against these screenplay edits. **No updated selected-path count or runtime estimate is claimed.** The 40 required entries, seven major choices, existing schedule/knowledge gates and optional-scene exclusions remain unchanged. The previously measured 20,177-word gap to the 72,000-word floor is a pre-expansion baseline only; the current gap must be recalculated from the exact new screenplay head.
