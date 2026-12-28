@@ -3769,7 +3769,8 @@ function renderNeighbourHomeExploration(): void {
   homeStory.innerHTML = '';
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
-  const homeLocationId = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id)?.locationId;
+  const homeLocation = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id);
+  const homeLocationId = homeLocation?.locationId;
   const residentsHere = homeLocationId ? peopleAt(day, period, homeLocationId, state.flags, state.world.dayIndex) : [];
   const availableResidents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : [];
   const homePresence = $('#neighbour-home-presence');
