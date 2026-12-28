@@ -1,3 +1,13 @@
+## C2-01 shared-character texture — 28 December 2026
+
+Added a short, presence-gated group moment for the route where Ananya, Meera and Devika are all already known to Candy and present. A gust catches Ananya's sketchbook; Meera steadies the page and Devika holds her folder down. Their brief joke gives the three a natural moment of familiarity before the shared-space discussion. It does not pre-empt C2-01's first actual conversation about the square, add a new decision, or assign Candy a role.
+
+- Screenplay commit: `f61abf0d1f6999c15335585361e0b0ffb4834cd3`.
+- Common prose adds **136 tokens** under the committed parser's exact Unicode tokenizer when the all-three-known/present condition is met. Arithmetic route estimate becomes **49,648 / 49,709 / 49,836** shortest/representative/longest, from the previous 49,512 / 49,573 / 49,700 baseline. Shortest remains **22,352 words** below the 72,000-word floor. This is a common-prose arithmetic delta, not a fresh parser run or measured runtime.
+- No new scene, choice, NPC, location, schedule, flag, task or system.
+
+---
+
 ## C2-45 Kavitha's private field notebook — 28 December 2026
 
 Added a short, concrete personal beat after Kavitha adjusts the next day's biology lesson. She keeps a small notebook of pressed leaves and brief observations that predates her teaching career. Sandeep remembers helping her keep one leaf flat on the way home; their exchange gives the marriage a small shared memory without turning the scene romantic or changing its family boundaries. Kavitha explains that the notebook is personal, not a school register or a collection she must complete.
