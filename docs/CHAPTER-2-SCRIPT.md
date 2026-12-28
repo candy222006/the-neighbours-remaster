@@ -4162,6 +4162,20 @@ She takes the two prints from the bus shelter and footbridge and lays them side 
 
 Meera nods, but she does not write the phrase down immediately. She looks at the images for another moment, then adds a small mark beside each one.
 
+She glances at me over the top of the print.
+
+**MEERA:** You didn't say they look alike. You noticed what changes between them.
+
+**CANDY:** I was trying not to sound like I was pretending to understand photography.
+
+**MEERA:** Good instinct. The people who pretend usually start giving me titles for things.
+
+She says it with a grin, then turns the prints back towards herself. I ask whether she wants me to keep looking or whether I have used up my allowance of opinions.
+
+**MEERA:** You can stay. Just don't start charging by the sentence.
+
+The joke passes easily. She is not asking me to edit the sequence or decide what belongs in it. She seems to enjoy having someone beside her who can look without immediately trying to solve the photographs. For a little while, we compare the two images in silence, each noticing something different.
+
 She takes the print of the open shutters and places it after the bus shelter. The road image comes first, then the shelter, then the shop beginning to open again. She adds the photograph of the chairs drying at the end.
 
 **MEERA:** That feels closer. Not because it happened in that order. It gives the eye somewhere to go.
