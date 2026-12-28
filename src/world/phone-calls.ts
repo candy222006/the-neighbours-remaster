@@ -7,6 +7,18 @@ export type PhoneCallJournalEntry = {
   body: string;
 };
 
+const FAMILY_CALL_JOURNAL_TITLES: Record<string, string> = {
+  'personal-call-lakshmi': 'A call with Amma',
+  'personal-call-raghav': 'A call with Appa',
+  'personal-call-nandini': 'A call with Akka',
+  'personal-call-arjun': 'A call with Arjun'
+};
+
+/** Return the canonical Recent Calls title for a completed family-call activity choice. */
+export function getFamilyCallJournalTitle(choiceFlag: string): string | null {
+  return FAMILY_CALL_JOURNAL_TITLES[choiceFlag] ?? null;
+}
+
 /** Calls are already persisted in the journal; expose only completed family-call entries. */
 export function getPhoneCallHistory(entries: PhoneCallJournalEntry[]): PhoneCallJournalEntry[] {
   return entries
