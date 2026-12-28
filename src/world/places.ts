@@ -88,5 +88,13 @@ export function getTownLocationDescription(locationId: LocationId, flags: readon
   const laneCleanup = locationId === 'lane' && flags.includes('ananya-lane-cleanup-complete')
     ? ' After the neighbours’ Saturday clean-up, the shared path looks noticeably tidier: loose branches have been gathered and the edges near the drains are clearer.'
     : '';
-  return location.description + laneCleanup + (rememberedDetails.length ? ' ' + rememberedDetails.join(' ') : '');
+  const laneCleanupChoiceDetails = locationId !== 'lane' ? [] : [
+    flags.includes('ananya-lane-cleanup-path')
+      ? 'You remember helping clear the path yourself, gathering fallen branches and leaves from beside the drains.'
+      : '',
+    flags.includes('ananya-lane-cleanup-supplies')
+      ? 'You remember organising the gloves, bags and drinking water so everyone could keep working without interruption.'
+      : ''
+  ].filter(Boolean);
+  return location.description + laneCleanup + (rememberedDetails.length ? ' ' + rememberedDetails.join(' ') : '') + (laneCleanupChoiceDetails.length ? ' ' + laneCleanupChoiceDetails.join(' ') : '');
 }
