@@ -183,10 +183,11 @@ if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <div class="boot-screen" id="boot-screen" role="status" aria-live="polite">
+  <img class="boot-coastal-art" src="/assets/animated/coastal-loading.svg" alt="" aria-hidden="true">
   <div class="boot-mark">THE <span>NEIGHBOURS</span></div>
-  <div class="boot-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
   <p>SETTING THE SCENE</p>
   <span class="boot-caption">A LITTLE WORLD IS WAKING UP</span>
+  <span class="boot-loading-rule" aria-hidden="true"></span>
 </div>
 <main class="vn-shell">
   <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="calendar-button">CALENDAR</button><button id="journal-button">JOURNAL</button><button id="explore-button" hidden>EXPLORE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
@@ -194,6 +195,7 @@ app.innerHTML = `
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <div class="title-screen" id="title-screen">
+      <img class="title-coastal-art" src="/assets/animated/coastal-title.svg" alt="" aria-hidden="true">
       <div class="title-backdrop-grain" aria-hidden="true"></div>
       <section class="title-menu-panel" aria-label="Main menu">
         <div class="title-brand-kicker"><span class="brand-rule"></span> A NEIGHBOURHOOD STORY <span class="brand-rule"></span></div>
