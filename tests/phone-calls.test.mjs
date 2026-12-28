@@ -47,7 +47,8 @@ test('phone Calls app is connected to existing family call actions and journal h
   }
   assert.match(main, /personal-call-raghav/);
   assert.match(main, /personal-call-arjun/);
-  assert.match(main, /openFamilyCall\(contact\.character\)/);
+  assert.match(main, /openFamilyCall\(contact\.character, 'voice'\)/);
+  assert.match(main, /openFamilyCall\(contact\.character, 'video'\)/);
   assert.match(main, /renderPhoneCalls\(\)/);
   assert.match(main, /recordJournalEntry\('personal', event\.title, choice\.response\)/);
   assert.match(main, /getVideoCallInvitation\(checkIns, contact\.character\)/);
