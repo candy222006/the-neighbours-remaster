@@ -1311,3 +1311,34 @@
 .computer-sheets-cell.has-error{color:#ffb9a5}
 .computer-sheets-help{margin-top:10px;color:#aeb9a8;font:11px/1.55 Georgia,serif}
 @media(max-width:560px){.computer-sheets-card{align-items:flex-start}.computer-sheets-formula-bar{grid-template-columns:auto minmax(0,1fr)}.computer-sheets-formula-bar button{grid-column:1/-1;justify-self:start}}
+
+/* Local offline mailbox. */
+.computer-mail-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #ffffff20}
+.computer-mail-header h3{margin:0 0 4px!important}
+.computer-mail-header p{margin:0;color:#9eaf9d;font-size:8px;font-weight:900;letter-spacing:.1em}
+.computer-mail-header>button,.computer-mail-actions button,.computer-mail-compose button{min-height:36px;padding:8px 11px;border:1px solid #a9c1aa77;background:#a9c1aa10;color:#dbe5d6;font-size:8px;font-weight:900;letter-spacing:.07em}
+.computer-mail-layout{display:grid;grid-template-columns:145px minmax(0,1fr);gap:12px;min-height:290px}
+.computer-mail-folders{display:grid;align-content:start;gap:5px}
+.computer-mail-folder{padding:10px;text-align:left;border:1px solid #ffffff18;background:#ffffff06;color:#c4d0c1;font-size:10px;font-weight:800}
+.computer-mail-folder.is-active{border-color:#a9c1aa88;background:#a9c1aa18;color:#f0e5cc}
+.computer-mail-panel{min-width:0;padding:12px;border:1px solid #ffffff20;background:#0e181566}
+.computer-mail-panel>h4,.computer-mail-detail h4,.computer-mail-compose h4{margin:0 0 12px;color:#e1d5bb;font:20px Georgia,serif}
+.computer-mail-row{display:grid;gap:6px;width:100%;margin:0 0 7px;padding:11px;border:1px solid #ffffff18;background:#ffffff06;color:#d9e2d4;text-align:left}
+.computer-mail-row.is-unread{border-left:3px solid #d7c49b;background:#d7c49b0b}
+.computer-mail-row-top{display:flex;justify-content:space-between;gap:10px}
+.computer-mail-row-top strong{overflow:hidden;color:#e0d5bb;font-size:11px;text-overflow:ellipsis;white-space:nowrap}
+.computer-mail-row-top small{flex:0 0 auto;color:#91a28f;font-size:8px;letter-spacing:.08em}
+.computer-mail-row-subject{overflow:hidden;font-size:11px;font-weight:800;text-overflow:ellipsis;white-space:nowrap}
+.computer-mail-row-preview{overflow:hidden;color:#aebcad;font:11px/1.4 Georgia,serif;text-overflow:ellipsis;white-space:nowrap}
+.computer-mail-empty{padding:24px 10px;color:#aebcad;font:13px/1.6 Georgia,serif;text-align:center}
+.computer-mail-actions{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.computer-mail-detail{padding:12px 0}
+.computer-mail-meta{padding-bottom:12px;border-bottom:1px solid #ffffff18;color:#a9b7a6;font-size:8px;line-height:1.6;letter-spacing:.06em;overflow-wrap:anywhere}
+.computer-mail-body{margin:16px 0 0;color:#e0e2d6;font:14px/1.8 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.computer-mail-compose{display:grid;gap:9px}
+.computer-mail-compose h4{margin-bottom:3px}
+.computer-mail-compose input,.computer-mail-compose textarea{width:100%;min-width:0;padding:11px;border:1px solid #a9c1aa55;background:#17231f;color:#e3e9dc;font:12px Georgia,serif;color-scheme:dark}
+.computer-mail-compose textarea{resize:vertical;min-height:160px;line-height:1.6}
+.computer-mail-compose input:focus,.computer-mail-compose textarea:focus{outline:1px solid #a9c1aa}
+.computer-mail-offline-note{margin:0;padding:9px;border:1px solid #d7c49b44;background:#d7c49b0b;color:#cdbb94;font-size:8px;font-weight:900;line-height:1.5;letter-spacing:.07em}
+.computer-mail-compose .computer-mail-actions{margin-top:3px}
