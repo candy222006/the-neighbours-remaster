@@ -1285,3 +1285,8 @@ The verified #2962 baseline was 51,823 / 51,884 / 52,011 shortest/representative
 - The C2-14 client-room memory is now explicitly marked as an attendance-gated callback: display only when Candy attended C2-46; omit it on missed-scene routes. This aligns the screenplay with the route matrix and prevents the close from implying knowledge Candy did not acquire.
 - No new named NPC, route flag, choice, schedule, location, system, professional obligation or romance milestone is created. The callback uses the existing scene-attendance state; no new state is required.
 - The route-count script's author-marker list was updated so the author-only gate is excluded from player-facing word totals while the callback prose remains countable on the full-attendance route. A fresh parser execution is still required before publishing any updated route count.
+
+
+## C2-29 cast and location reconciliation — 28 December 2026
+
+The C2-29 square observation remains Candy-only. Its return-home coda now includes Ajji in the grandparents' home, so the screenplay cast note and route matrix explicitly distinguish the two portions. The matrix no longer lists the entire C2-29 entry as a Candy-only observation. A regression assertion checks that this distinction remains visible in the screenplay and matrix.
