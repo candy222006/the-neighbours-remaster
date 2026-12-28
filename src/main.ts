@@ -3591,6 +3591,19 @@ function recordAmbientSocialMemoriesForCurrentWindow(persist = true): void {
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
   let changed = false;
+  const previousActivityCount = state.residentActivities.records.length;
+  const previousActivityTail = state.residentActivities.records[previousActivityCount - 1]?.id;
+  const nextResidentActivities = recordResidentActivityWindow(
+    state.residentActivities,
+    day,
+    period,
+    state.flags,
+    state.world.dayIndex
+  );
+  const activityChanged = nextResidentActivities.records.length !== previousActivityCount ||
+    nextResidentActivities.records[nextResidentActivities.records.length - 1]?.id !== previousActivityTail;
+  state.residentActivities = nextResidentActivities;
+  changed = activityChanged || changed;
   const events = resolveAmbientSocialConversationsForWindow(day, period, state.flags, state.world.dayIndex, state.socialMemories);
   for (const event of events) {
     changed = rememberSocialConversation(state.socialMemories, {
@@ -3929,6 +3942,21 @@ function renderDailyLife(): void {
     const activity = document.createElement('p');
     activity.textContent = person.activity;
     card.append(top, activity);
+    if (person.status === 'around') {
+      const previousActivity = getLatestResidentActivity(
+        state.residentActivities,
+        person.id,
+        state.world.dayIndex,
+        currentWorldPeriod(state.world)
+      );
+      if (previousActivity && (previousActivity.activity !== person.activity || previousActivity.locationId !== state.world.locationId)) {
+        const recent = document.createElement('small');
+        recent.className = 'daily-person-recent-activity';
+        const previousPlace = townLocations.find(item => item.id === previousActivity.locationId)?.name ?? previousActivity.locationId;
+        recent.textContent = 'EARLIER TODAY · ' + previousPlace + ' · ' + previousActivity.activity;
+        card.append(recent);
+      }
+    }
     if (characterArc?.character === person.id) {
       const storyTitle = document.createElement('strong');
       storyTitle.className = 'daily-story-title';
