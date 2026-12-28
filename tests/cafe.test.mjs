@@ -80,6 +80,10 @@ test('cafe UI respects daily stock, customer occupancy and closing time', async 
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.match(main, /getCafeStockRemaining\(product, state\.world\.dayIndex, state\.flags\)/);
   assert.match(main, /recordCafePurchase\(product, state\.world\.dayIndex, state\.flags\)/);
+  const paymentIndex = main.indexOf("const purchase = recordExpense(state.economy, product.price, product.name + ' at The Corner Café');");
+  const paymentFailureIndex = main.indexOf('if (!purchase.ok)', paymentIndex);
+  const stockCommitIndex = main.indexOf('state.flags = stockPurchase.flags;', paymentIndex);
+  assert.ok(paymentIndex >= 0 && paymentFailureIndex > paymentIndex && stockCommitIndex > paymentFailureIndex);
   assert.match(main, /order\.disabled = !!pending \|\| !presence\.open \|\| remaining === 0/);
   assert.match(main, /const occupied = presence\.occupiedSeatIds\.includes\(seat\.id\)/);
   assert.match(main, /if \(!presence\.open\) \{ toast\('The café is closed for today\.'/);
