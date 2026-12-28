@@ -1462,6 +1462,7 @@
 /* These late overrides win over modal-specific padding and cutscene base rules. */
 @media screen and (orientation:landscape) and (max-height:560px){
   .modal > *{max-height:100%;overflow:auto}
+  .daily-life-screen{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
   .modal[class]{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
   .cutscene-overlay{padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
 }
