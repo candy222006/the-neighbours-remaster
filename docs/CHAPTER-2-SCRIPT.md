@@ -6384,6 +6384,103 @@ As I leave, he returns to the table and picks up the glass of water. The work ha
 
 ---
 
+## C2-82 — The evening that stays ordinary
+
+**Provisional window:** Sunday 5 July, evening.  
+**Location:** Grandparents' home, veranda.  
+**Cast:** Candy, Ajja and Ajji.  
+**Mainline role:** Give the three-week stay a warm family pause without turning it into a farewell or asking Candy to decide how long he will remain. The grandparents can enjoy his company while keeping their own routines.
+
+Dinner is over, and the veranda is cooler than the kitchen. Ajja has brought his newspaper outside but has not opened it yet. Ajji is checking the small plants near the steps, touching the soil in one pot before deciding whether it needs water.
+
+I sit on the chair nearest the wall. The lane is quiet, with only an occasional scooter passing at the far end.
+
+**AJJA:** Tomorrow is Monday again.
+
+**AJJI:** It was Monday last week too.
+
+**AJJA:** I know. I was only saying.
+
+She gives him the small look she uses when he has said something obvious and expects it to be considered.
+
+I ask whether they have plans for the morning.
+
+Ajja says he might go for his usual walk if the weather stays clear. Ajji says she has a few things to do in the kitchen and may go to the market later in the week. Neither has arranged the day around me.
+
+**AJJI:** You can come if you want. You can also sleep.
+
+I say I might go for a walk with Ajja.
+
+**AJJA:** Good. We can take the longer side.
+
+Ajji looks at him.
+
+**AJJI:** You said you were taking the shorter side.
+
+**AJJA:** I can change my mind.
+
+**AJJI:** You change your mind after you've already walked halfway.
+
+I laugh. Ajja folds the newspaper and places it on his lap.
+
+He asks whether the last few weeks have felt long. I say they have gone quickly, though some days felt slower than others. I have had time to learn the neighbourhood in pieces, and I no longer need to think about every turn before leaving the house.
+
+**AJJA:** That's how a place becomes familiar. You stop checking every corner.
+
+He says it is good that I have found my own rhythm, but I do not need to make every day busy to prove I am enjoying the stay.
+
+**AJJI:** Sometimes you sit with us. Sometimes you go out. Sometimes you stay in your room. That's all right.
+
+I tell her I have enjoyed being here. I also miss home at times, especially when I think of Amma and Nandini doing ordinary things without me.
+
+**AJJI:** Of course you miss them. We would be worried if you didn't.
+
+She says the house is glad to have me, but it does not need me to stay every minute. The kitchen will keep running, Ajja will keep taking his walks and she will keep moving things to places that make sense to her, even if nobody else remembers where they are.
+
+**CANDY:** I think I have learned where some things are.
+
+**AJJI:** Some things.
+
+She smiles. Ajja says I have found the shelf where the glasses are kept, which is more progress than he made when they first moved into the house.
+
+**AJJI:** You still take the wrong one.
+
+**AJJA:** I know where it is. I just forget which one I wanted.
+
+The conversation moves to the lake evening. If I attended C2-67, Ajji remembers that she wanted to leave before the crowd thinned, while Ajja wanted to take the longer path. If I missed it, they talk about the ordinary lake walk instead and do not assume I saw the festival. They do not turn the outing into a family tradition or promise another date.
+
+Ajja asks whether I have been watching anything interesting lately. I mention a science video that led me into another topic, and he asks what I learned. I explain the part I remember, then realise I have forgotten the name of one of the things in it.
+
+**AJJA:** That's all right. You can look it up later.
+
+He does not ask me to remember every detail. He is interested in the question and the way I found it.
+
+Ajji brings out two small cups of water and sets them on the table. She sits down for a moment, then looks towards the plants again.
+
+**AJJI:** I should bring that one inside if the rain comes tonight.
+
+**AJJA:** It can stay there.
+
+**AJJI:** You are not the one who has to clean the mud.
+
+She gets up and moves the pot closer to the wall. Ajja watches her, then moves his newspaper out of the way so she can pass.
+
+Nothing about the evening feels like a closing ceremony. There is no packing, no list of things I must remember or promise about when I will return. The house is simply ready for another ordinary Monday.
+
+I ask Ajja whether he wants to walk in the morning.
+
+**AJJA:** If the weather is good.
+
+**AJJI:** And if he doesn't change his mind halfway through.
+
+He says he will try to keep the plan. Ajji says that is the best anyone can promise.
+
+I stay on the veranda until the air cools further. The newspaper remains folded, the plants are in their places and the kitchen light is still on. Tomorrow will have its own small arrangements.
+
+**Continuity:** This is a family pause, not a farewell or a decision about Candy's length of stay. Ajja and Ajji keep their independent routines and do not ask Candy to take responsibility for the house. The Lake Lights callback is attendance-gated. No visit date, daily obligation or family task is created.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
