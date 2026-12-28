@@ -1112,3 +1112,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Removed 1,165 characters of repeated explanation after the client accepted Meera's original delivery plan. The scene now establishes the scope distinction once, preserves her concern about losing future work, and moves into the separate personal-photography thread without restating the same fee/time boundary.
 - Preserved the original delivery, the client's reply, Meera's ownership of the decision and the distinction between commissioned photography and her personal monsoon essay.
 - No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Screenplay commit: `064cb407c6623b13315dda71213c93ba57d29f98`. Exact-head verification and route recount are pending.
+
+
+## C2-21 evidence-summary trim — 28 December 2026
+
+- Removed 279 characters of repeated description of the paving photograph and the already-stated limit of what it can establish. Also removed a duplicate phone-down transition before Kiran's distinct consultancy example.
+- Preserved the actual report, Kiran's boundary, the consultancy example and the callback to C2-44. No story, route, choice, flag, schedule, cast or runtime contract changed.
+- Screenplay commit: `be728f3714f10808c30553c4fe3c6a87a5fd7ac3`. The immediately preceding exact-head validation passed at `62b74c2`; the new edit awaits its own exact-head check and route recount.
