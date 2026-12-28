@@ -501,7 +501,7 @@ The route counter now pairs each callback with the corresponding selected choice
 
 The chapter-order audit found that the mandatory screenplay scenes C2-20, C2-42, C2-44 and C2-45 could be reached without their optional/earlier first meetings, but their current drafts did not all supply a natural introduction. The screenplay now covers those gaps:
 
-- C2-20 introduces Kabir if C2-07 was missed and introduces Kiran only if C2-44 was missed.
+- C2-20 introduces Kabir if the earlier Saturday-afternoon first-meeting event was missed and introduces Kiran only if C2-44 was missed.
 - C2-42 introduces Deepa if her optional first meeting was missed, using the existing `met-deepa-shetty` memory.
 - C2-44 introduces Kiran if he is not already known, using the existing `met-kiran-shetty` memory.
 - C2-45 introduces only the unfamiliar Nayak parent(s); it does not imply that Rohan introduced them during C2-58.
