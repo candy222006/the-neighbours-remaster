@@ -1,5 +1,14 @@
 
 
+## C2-65 and C2-66 — market life and the first trial follow-through — 28 December 2026
+
+**C2-65 — The market under the awnings** was added to Saturday 20 June morning, using the established Monsoon Welcome Market already present in the calendar. The scene is distinct from C2-50's ordinary Tuesday market visit: seasonal stalls, handmade goods, longer browsing and a glimpse of Isha/Tara's friendship when both are known and present. It does not invent a festival or replace the existing festival activity.
+
+**C2-66 — The first follow-through** was added to Monday 29 June afternoon. It carries forward exactly one C2-28 outcome and shows its first ordinary use: the small bench adjustment, the improved notice position, the deliberately open patch, or the decision to wait. If C2-28 was missed, the scene gives only the current visible state. It does not make the player responsible for monitoring the square or turn the temporary action into a final decision.
+
+C2-14 now has attendance-gated callbacks for C2-65 and C2-66, as well as C2-64. The selected-path parser and CI have not yet been run at the new head; no updated route total is claimed.
+
+
 ## Chapter Two third-week expansion — 28 December 2026
 
 The first structural expansion moves the date-boundary close from Monday 29 June to Monday 6 July, extending the Chapter Two campaign window through Sunday 5 July. The reason is narrative, not arithmetic: the two-week draft ended immediately after the shared-space trial, leaving no room for a meaningful aftermath or for the neighbourhood to feel like a lived-in place beyond the trial itself.
