@@ -2034,3 +2034,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - **Current branch:** `avi/chapter-two-mainline-expansion-1`; the four narrative-document commits in this batch end at `67ea357f74a9afb6e1e12630c76d9036bde19c58`. The handoff update itself will create the next head; refresh exact-head Verify before claiming this batch green.
 - **Next step:** continue the Chapter Two-only scene-by-scene knowledge, schedule and route-continuity audit. Keep the seven major choices unchanged, do not promote optional scenes, and do not publish a current route count until an independent parser and editorial route read are complete. Do not start Chapter Three or review Mira-owned systems/features during this phase.
 - **Verification boundary:** this batch changes screenplay and narrative documentation only. No runtime implementation, playthrough, device test, build or APK claim is made.
+
+
+## Current handoff override — 28 December 2026 (C2-12 follow-through and schedule audit)
+
+- **C2-01 → C2-12 knowledge boundary:** the C2-12 scene now carries forward Candy's C2-01 choice only when an eligible resident was present and actually heard him. A Candy-only or missed C2-01 leaves the later trial and notes as independent resident developments. The screenplay, route/knowledge matrix, consolidation audit and campaign route inventory are aligned.
+- **Optional collision:** the optional C2-07 / `c2-kabir-bridge` Saturday-afternoon Shetty-home callback overlaps the C2-12 mainline square review on Saturday 27 June afternoon. C2-12 keeps the period; C2-07 remains missable and cannot suppress the mainline trial. No alternative slot is asserted without schedule verification.
+- **Scope:** no new choice, route outcome, flag, NPC, location, schedule, system, runtime behavior or Candy responsibility. Chapter Two remains the only active chapter; no Chapter Three work or Mira-system review.
+- **Branch:** `avi/chapter-two-mainline-expansion-1`. The preceding screenplay/matrix/audit/inventory updates were committed through `836a40fb462d057b3a646c1469984d4f00fa15aa`; this handoff update creates the next head. Refresh exact-head Verify before claiming the batch green.
+- **Next step:** continue the Chapter Two route/knowledge audit and keep current route-length figures unclaimed until an independent parser and editorial route read are complete.
