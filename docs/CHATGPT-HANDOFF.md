@@ -1,3 +1,15 @@
+## Tuesday dialogue-presentation pass — 29 December 2026
+
+- Corrected eight Tuesday scenes where a named character's portrait/name was paired with third-person action narration or multiple speakers.
+- Breakfast help, breakfast conversation, shopkeeper follow-up and shopkeeper directions now use Candy-POV narration with speech attributed in context.
+- Ananya's introduction, brief introduction, garden/WhatsApp invitation and goodbye remain character-led, but their text is now only dialogue she could say.
+- Added a regression test for the attribution rule and updated the voice guide plus Chapter One screenplay reference.
+- Source commit: `0e2f9cdbec797f6c30fb8ef8601681a7e358ce37`.
+- Test commit: `97de91c3ebbfcb1ae31597d87795fcfd4d729589`.
+- Voice guide commit: `0ce530e8f50c7a8fafb42de71691056a51944bd3`.
+- Script reference commit: `66f921f224741ff0ba1665e857a1b4b9bdc03475`.
+- Exact-head CI remains pending. No tests/build are claimed as passing.
+
 ## Live branch refresh — 29 December 2026 (after editorial commits)
 
 - Current main: `e404a64e3445d9333920d9a5dfe48250dac080d7`.
