@@ -44,7 +44,7 @@ import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-na
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
-import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote } from './world/computer';
+import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile } from './world/computer';
 import { getFreelanceCompletionFlag, getFreelanceTask } from './world/freelance-work';
 import { BAKERY_PRODUCTS, getBakeryCustomerPresence, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase, type BakeryProduct } from './world/bakery';
 import { PHARMACY_PRODUCTS, getPharmacyStockRemaining, recordPharmacyPurchase } from './world/pharmacy';
@@ -223,6 +223,7 @@ let selectedPhoneCalendarDay = '';
 let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null = null;
 let activeComputerApp: 'desktop' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' = 'desktop';
 let activeComputerNoteId: string | null = null;
+let activeComputerFileId: string | null = null;
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -2313,9 +2314,9 @@ function restoreSave(raw: string): boolean {
 
     const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
-      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') ? 50000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') ? 50000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
-    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-note:'))];
+    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-note:'))];
     const restoredFlags = migrateAnanyaChapterFlags(
       retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedFlags, restoredWorld.dayIndex)),
       relationshipFor('ananya')
@@ -3885,6 +3886,7 @@ function openComputer(): void {
 function renderComputerDesktop(): void {
   activeComputerApp = 'desktop';
   activeComputerNoteId = null;
+  activeComputerFileId = null;
   $('#computer-app-view').hidden = true;
   $('#computer-desktop').hidden = false;
   $('#computer-back-button').hidden = true;
@@ -4210,8 +4212,18 @@ function renderComputerFiles(container: HTMLElement): void {
   const heading = document.createElement('h3');
   heading.textContent = 'Local files';
   const intro = document.createElement('p');
-  intro.textContent = 'Documents stored on this computer. Some files appear after you meet people and collect new experiences.';
+  intro.textContent = 'Documents stored on this computer. Story files appear as you meet people; your own documents stay private and editable.';
   container.append(heading, intro);
+  const userFiles = getComputerUserFiles(state.flags);
+  const create = document.createElement('button');
+  create.type = 'button';
+  create.textContent = 'NEW FILE';
+  create.disabled = userFiles.length >= MAX_COMPUTER_USER_FILES;
+  create.addEventListener('click', () => {
+    activeComputerFileId = 'new';
+    renderComputerApp();
+  });
+  container.append(create);
   for (const file of COMPUTER_FILES.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
     const card = document.createElement('article');
     card.className = 'computer-content-card';
@@ -4228,8 +4240,102 @@ function renderComputerFiles(container: HTMLElement): void {
     card.append(title, kind, detail, open);
     container.append(card);
   }
+  for (const file of userFiles) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const title = document.createElement('strong');
+    title.textContent = file.name;
+    const kind = document.createElement('small');
+    kind.textContent = 'PERSONAL DOCUMENT';
+    const preview = document.createElement('p');
+    preview.textContent = file.content.slice(0, 180) + (file.content.length > 180 ? '…' : '');
+    const edit = document.createElement('button');
+    edit.type = 'button';
+    edit.textContent = 'OPEN / EDIT';
+    edit.addEventListener('click', () => {
+      activeComputerFileId = file.id;
+      renderComputerApp();
+    });
+    card.append(title, kind, preview, edit);
+    container.append(card);
+  }
+  if (activeComputerFileId !== null) renderComputerUserFileEditor(container, userFiles);
 }
 
+function renderComputerUserFileEditor(container: HTMLElement, files: ComputerUserFile[]): void {
+  const isNew = activeComputerFileId === 'new';
+  const existing = isNew ? undefined : files.find(file => file.id === activeComputerFileId);
+  if (!isNew && !existing) {
+    activeComputerFileId = null;
+    renderComputerFiles(container);
+    return;
+  }
+  const editorTitle = document.createElement('h4');
+  editorTitle.textContent = existing ? 'Edit personal document' : 'Create personal document';
+  const name = document.createElement('input');
+  name.type = 'text';
+  name.className = 'computer-file-name';
+  name.maxLength = MAX_COMPUTER_USER_FILE_NAME_LENGTH;
+  name.placeholder = 'File name';
+  name.value = existing?.name ?? '';
+  const editor = document.createElement('textarea');
+  editor.className = 'computer-file-editor';
+  editor.maxLength = MAX_COMPUTER_USER_FILE_CONTENT_LENGTH;
+  editor.rows = 12;
+  editor.placeholder = 'Write your document…';
+  editor.value = existing?.content ?? '';
+  const actions = document.createElement('div');
+  actions.className = 'computer-notes-actions';
+  const saveButton = document.createElement('button');
+  saveButton.type = 'button';
+  saveButton.textContent = 'SAVE FILE';
+  saveButton.addEventListener('click', () => {
+    const fileName = name.value.trim();
+    const content = editor.value.trim();
+    if (!fileName) { toast('Give this file a name first.'); name.focus(); return; }
+    if (!content) { toast('Write something before saving.'); editor.focus(); return; }
+    const now = Date.now();
+    let id = existing?.id ?? 'file-' + now.toString(36);
+    let suffix = 1;
+    while (!existing && files.some(file => file.id === id)) id = 'file-' + now.toString(36) + '-' + suffix++;
+    const updated: ComputerUserFile = { id, name: fileName, content, updatedAt: now };
+    const next = existing
+      ? files.map(file => file.id === existing.id ? updated : file)
+      : [...files, updated];
+    if (!existing && next.length > MAX_COMPUTER_USER_FILES) { toast('This folder is full.'); return; }
+    state.flags = replaceComputerUserFiles(state.flags, next);
+    state.history.push(existing ? 'Computer — Updated a personal file.' : 'Computer — Created a personal file.');
+    recordJournalEntry('personal', existing ? 'Updated a computer file' : 'Created a computer file', 'A private document was saved on the computer.');
+    save(true);
+    activeComputerFileId = null;
+    renderComputerApp();
+    toast('File saved on the computer.');
+  });
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'BACK TO FILES';
+  back.addEventListener('click', () => {
+    activeComputerFileId = null;
+    renderComputerApp();
+  });
+  actions.append(saveButton, back);
+  if (existing) {
+    const deleteButton = document.createElement('button');
+    deleteButton.type = 'button';
+    deleteButton.textContent = 'DELETE FILE';
+    deleteButton.addEventListener('click', () => {
+      state.flags = replaceComputerUserFiles(state.flags, files.filter(file => file.id !== existing.id));
+      state.history.push('Computer — Deleted a personal file.');
+      recordJournalEntry('personal', 'Deleted a computer file', 'A private document was removed from the computer.');
+      save(true);
+      activeComputerFileId = null;
+      renderComputerApp();
+      toast('File deleted.');
+    });
+    actions.append(deleteButton);
+  }
+  container.append(editorTitle, name, editor, actions);
+}
 function renderComputerFile(container: HTMLElement, file: typeof COMPUTER_FILES[number]): void {
   container.innerHTML = '';
   const heading = document.createElement('h3');

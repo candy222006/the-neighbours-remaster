@@ -64,3 +64,27 @@ test('computer notes enforce collection and field limits while rejecting malform
   assert.equal(restored[0].body.length, computer.MAX_COMPUTER_NOTE_BODY_LENGTH);
   assert.deepEqual(computer.getComputerNotes(['computer-notes:v1:not-valid-base64']), []);
 });
+
+
+test('player-created computer files preserve multiple documents, Unicode and long text', () => {
+  const files = [
+    { id: 'file-one', name: 'monsoon-notes.txt', content: 'ಮಳೆ 🌧️ '.repeat(100), updatedAt: 123 },
+    { id: 'file-two', name: 'project-outline.md', content: 'A saved project thought. '.repeat(40), updatedAt: 456 }
+  ];
+  const flags = computer.replaceComputerUserFiles(['unrelated-flag'], files);
+  assert.equal(flags.filter(flag => flag.startsWith('computer-files:v1:')).length, 1);
+  assert.deepEqual(computer.getComputerUserFiles(flags), files);
+  assert.ok(flags.includes('unrelated-flag'));
+});
+
+test('player-created computer files enforce limits and ignore malformed data', () => {
+  const files = Array.from({ length: 10 }, (_, index) => ({
+    id: 'file-' + index, name: ' File ' + index + ' ', content: 'x'.repeat(2000), updatedAt: index
+  }));
+  const flags = computer.replaceComputerUserFiles([], files);
+  const restored = computer.getComputerUserFiles(flags);
+  assert.equal(restored.length, computer.MAX_COMPUTER_USER_FILES);
+  assert.equal(restored[0].name, 'File 0');
+  assert.equal(restored[0].content.length, computer.MAX_COMPUTER_USER_FILE_CONTENT_LENGTH);
+  assert.deepEqual(computer.getComputerUserFiles(['computer-files:v1:not-valid-base64']), []);
+});

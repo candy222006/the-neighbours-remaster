@@ -181,3 +181,61 @@ export function replaceComputerNotes(flags: string[], notes: ComputerNote[]): st
 export function hasLegacyComputerNote(flags: string[]): boolean {
   return flags.some(flag => flag.startsWith(LEGACY_COMPUTER_NOTE_FLAG));
 }
+
+
+export type ComputerUserFile = {
+  id: string;
+  name: string;
+  content: string;
+  updatedAt: number;
+};
+
+export const MAX_COMPUTER_USER_FILES = 8;
+export const MAX_COMPUTER_USER_FILE_NAME_LENGTH = 80;
+export const MAX_COMPUTER_USER_FILE_CONTENT_LENGTH = 1200;
+const COMPUTER_USER_FILES_FLAG = 'computer-files:v1:';
+
+function normalizeComputerUserFiles(value: unknown): ComputerUserFile[] {
+  if (!Array.isArray(value)) return [];
+  const seen = new Set<string>();
+  const files: ComputerUserFile[] = [];
+  for (const item of value) {
+    if (!item || typeof item !== 'object') continue;
+    const file = item as Record<string, unknown>;
+    if (typeof file.id !== 'string' || !file.id.trim()) continue;
+    const id = file.id.trim().slice(0, 80);
+    if (!id || seen.has(id)) continue;
+    if (typeof file.name !== 'string' || typeof file.content !== 'string') continue;
+    const name = file.name.trim().slice(0, MAX_COMPUTER_USER_FILE_NAME_LENGTH);
+    const content = file.content.slice(0, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH);
+    if (!name || !content.trim()) continue;
+    seen.add(id);
+    files.push({
+      id,
+      name,
+      content,
+      updatedAt: typeof file.updatedAt === 'number' && Number.isFinite(file.updatedAt) ? file.updatedAt : 0
+    });
+    if (files.length >= MAX_COMPUTER_USER_FILES) break;
+  }
+  return files;
+}
+
+/** Read player-created documents from the existing save-backed flags collection. */
+export function getComputerUserFiles(flags: string[]): ComputerUserFile[] {
+  const saved = flags.find(flag => flag.startsWith(COMPUTER_USER_FILES_FLAG));
+  if (!saved) return [];
+  try {
+    return normalizeComputerUserFiles(decodeComputerNotes(saved.slice(COMPUTER_USER_FILES_FLAG.length)));
+  } catch {
+    return [];
+  }
+}
+
+/** Replace the player-created document collection without touching authored files or other flags. */
+export function replaceComputerUserFiles(flags: string[], files: ComputerUserFile[]): string[] {
+  const next = flags.filter(flag => !flag.startsWith(COMPUTER_USER_FILES_FLAG));
+  const normalized = normalizeComputerUserFiles(files);
+  if (normalized.length) next.push(COMPUTER_USER_FILES_FLAG + encodeComputerNotes(normalized));
+  return next;
+}
