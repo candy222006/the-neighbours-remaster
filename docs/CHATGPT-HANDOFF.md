@@ -1,3 +1,14 @@
+# Latest execution checkpoint — 28 December 2026 (C2-42 trim verified)
+
+- Refreshed live repository state: PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`. Exact current branch head: `cca2f0af291c89ee334ce4137d47ae3a30cbba36`. Current main observed: `a315fc5e243ecaeea32eea1581203457756fbdf2`. Do not merge or rebase during the Chapter Two story pass.
+- **Verify game #2883 passed on the exact current branch head** `cca2f0af291c89ee334ce4137d47ae3a30cbba36`: story/relationship validation passed, TypeScript checking and Vite production build succeeded. The run also executed the Chapter Two route-counter test.
+- Exact route-counter output from #2883: **54,297 shortest / 54,358 representative / 54,485 longest** player-facing words across 40 required entries and seven major choices. These are full-attendance/full-cast selected-path estimates, not measured runtime. The shortest route is **17,703 words below** the 72,000-word lower target. Do not pad to close the gap; continue the chapter-order narrative, continuity and repetition audit, then expand only where a real character/story gap exists.
+- The route counter excludes optional C2-41/C2-63 and C2-28 morning, author/continuity text and first-meeting recovery alternatives; it jointly selects the existing choice/callback branches. No timed story-only playthrough, manual playtest, Android-device test or APK build is claimed.
+- Latest screenplay change remains C2-42's garden-question repetition trim; the screenplay head is `a84d105656d12e0a57a5c335b5132392afb90a87`. Latest handoff/docs refresh is the branch head above. No gameplay code or Mira-owned systems were changed.
+- Continue **Chapter Two only**, one chapter at a time. Preserve the seven major choices, resident-presence/knowledge gates, current chronology and C2-14 close. Do not start Chapter Three, review Mira's systems, coordinate with Mira unless she communicates first, or begin APK work.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-42 repetition trim)
 
 - Added the C2-46 attended-only client-room callback to C2-14 and updated the route matrix. Then removed a repeated garden question/answer in C2-42; Deepa's plant-care boundary, conditional offer, children's classroom insight and permission boundary remain intact.
