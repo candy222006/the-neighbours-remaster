@@ -93,7 +93,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sun 28 Jun, morning (alternate) | C2-41 | Shetty home; Deepa and Kabir | Optional household alternative to C2-28 morning; not an extra mandatory stop. |
 | Sun 28 Jun, afternoon | C2-28 afternoon segment | Square; Candy | Independent busy-view observation; can run even if the morning was missed. |
 | Sun 28 Jun, evening | C2-32 | Grandparents' veranda; Ajja and Ajji | Ordinary household close; preserve both grandparents' independent routines. |
-| After Sun 28 Jun | C2-14 | First-person date-boundary transition | Close only with knowledge actually recorded; reflect the C2-12 resident-led outcome and Meera's C2-47 print decision only when Candy attended those scenes. |
+| After Sun 28 Jun | C2-14 | First-person date-boundary transition | Close only with knowledge actually recorded; reflect the C2-12 resident-led outcome, Meera's C2-47 print decision and Ananya's C2-46 client-room follow-up only when Candy attended the corresponding scenes. |
 
 **C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
 
