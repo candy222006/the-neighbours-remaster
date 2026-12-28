@@ -1,5 +1,10 @@
 
 
+## C2-81–C2-82 — Sandeep and grandparents' closing beats — 28 December 2026
+
+Added C2-81 to show Sandeep's logistics judgement through a routine weather delay: he adjusts the delivery window and gives an honest update rather than pressuring a driver. Added C2-82 as a quiet Sunday evening with Ajja and Ajji, making the three-week stay feel emotionally complete without turning it into a farewell or forcing Candy to decide how long he will remain. Both callbacks in C2-14 are attendance-gated.
+
+
 ## C2-79 — A table between errands — 28 December 2026
 
 Added a casual Sunday-morning Corner Café encounter where Ananya, Meera and Devika may appear only when already known and naturally present. They speak about their own lives and unfinished plans, not the square or a new shared project. Each leaves independently; no meeting, romance milestone or recurring gathering is created. C2-14's callback is attendance-gated.
