@@ -5672,6 +5672,109 @@ I put the phone down. The evening continues around me. I can be interested in wh
 
 ---
 
+## C2-74 — The people who wait
+
+**Provisional window:** Tuesday 30 June, morning.  
+**Location:** Old Junction tea stall.  
+**Cast:** Candy, Basavaraj and Shankar. The tea-stall owner is present in the background.  
+**Mainline role:** Introduce Shankar as a recurring local and give the town's public spaces a perspective shaped by waiting, not only travelling. This is a conversation about ordinary local life, not another directions lesson or a technical review of the square.
+
+The tea stall is quieter than it was when I first came here. The kettle is still working, but the chairs near the wall are mostly empty. Basavaraj is sitting with a glass of tea, his helmet on the chair beside him. An older man is reading the newspaper at the table near the window.
+
+Basavaraj looks up when I arrive.
+
+**BASAVARAJ:** Come, sit. The morning hasn't become too busy yet.
+
+He nods towards the man with the newspaper.
+
+**BASAVARAJ:** This is Shankar. He used to work on the buses. Now he comes here and checks whether the routes are still behaving.
+
+The man folds the newspaper halfway and looks at me.
+
+**SHANKAR:** Retired, not finished.
+
+He says it with a small smile. I introduce myself. Shankar asks whether I am staying with the Rao family near the green lane. When I say yes, he nods as though the name is enough to place the house.
+
+**SHANKAR:** I know your Ajja. We used to see each other at the junction.
+
+He does not explain how often or when. The connection is familiar but not intimate. He returns to the newspaper and asks whether I have been using the bus much.
+
+I say not yet. I have been walking around the neighbourhood and learning the routes.
+
+**SHANKAR:** Walking is good. You notice where people stop.
+
+Basavaraj gives a quiet laugh.
+
+**BASAVARAJ:** He says that because he spent years watching people wait.
+
+Shankar says a bus route is not only about the road between two places. It is also about where people stand before the bus comes, where they sit if they arrive early and how they know when to move towards the road. A stop can be busy for ten minutes and empty for an hour. The people who use it do not all arrive for the same reason.
+
+**SHANKAR:** Some people are going to work. Some are coming back. Some are waiting for another person. You can look at the same bench and see three different things.
+
+He tells me about a regular passenger who used to arrive early every Thursday with a cloth bag. She never asked when the bus would come; she knew the timetable better than some of the drivers. She sat near the end of the bench so that anyone else could use the space. When the bus arrived, she stood only after the people behind her had moved.
+
+Shankar remembers her because she was consistent, not because anything dramatic happened. He says the people who wait quietly are easy to overlook when everyone is thinking about the bus itself.
+
+Basavaraj says that passengers still do the same thing. Some prefer to stand near the road because they do not want to miss the vehicle. Others sit farther back until they see the bus turn into the junction. He has learned not to assume that a person who is sitting is in no hurry.
+
+**BASAVARAJ:** Sometimes the person who looks relaxed is the one watching the road most carefully.
+
+Shankar nods. He says the same is true in the square. A person sitting beneath the tree may be waiting for someone, not simply resting. Someone crossing the path may be trying to reach a shop before it closes. The space looks different depending on what the person is doing there.
+
+I mention that the residents have been trying a temporary arrangement in the square. I do not explain more than I know.
+
+If Candy attended C2-28 or C2-66, he may say that the bench position or notice was being tested and that the residents had not made a permanent decision. If he missed both, he only says that the square has been used differently lately and that he has noticed people adjusting their routes. Do not claim he knows the residents' chosen next step unless he actually attended the relevant scene.
+
+Shankar listens, then looks through the window towards the junction.
+
+**SHANKAR:** A place can be useful even when nobody is doing anything important there.
+
+Basavaraj says a driver sees the same thing from another angle. If a passenger asks to be dropped near a shop, the reason may be that they are meeting someone or carrying something home. The destination is only part of the journey. A little space to wait can matter as much as the road itself.
+
+I ask whether Shankar misses working on the buses.
+
+He considers the question.
+
+**SHANKAR:** I miss the people. I don't miss standing in the rain when the schedule is already late.
+
+Basavaraj laughs.
+
+**BASAVARAJ:** He misses telling everyone the schedule is late.
+
+Shankar gives him a look.
+
+**SHANKAR:** You are still learning how to be on time.
+
+Basavaraj says he is on time when the passenger is ready. Shankar replies that this is not the same thing. Their disagreement is familiar and light. Neither seems interested in winning it.
+
+I ask Shankar whether he still follows the route changes.
+
+**SHANKAR:** I read the notices. Sometimes I ask the drivers. I don't need to ride every bus to know what changed.
+
+He says he likes seeing how the town grows around the routes. A shop opens, a school changes its timing, a road becomes busier after a new building is finished. The timetable can be updated, but the way people use the place takes longer to notice.
+
+The tea-stall owner places another glass on the counter. Basavaraj asks for a refill, while Shankar folds the newspaper and sets it beside his cup.
+
+**SHANKAR:** You don't have to know every route. Just remember that people may be waiting for something you cannot see.
+
+He says it without making the sentence into a lesson. Then he asks whether I have tried the tea when the stall is quiet. I say I have. He says it is better before the school rush, when the kettle has not been emptied and refilled too many times.
+
+Basavaraj says that is only because Shankar likes having the table to himself.
+
+**SHANKAR:** I like having a place to sit. You can have the road.
+
+Basavaraj smiles and checks the time. He has another trip to make. He lifts his helmet and leaves the tea glass near the counter.
+
+Shankar returns to the newspaper. I finish my tea and step outside. The junction is still moving at its ordinary pace. A person waits near the corner, another crosses towards the market and a scooter turns into the lane.
+
+I had been thinking about the square as a place people pass through or stop in. Shankar has reminded me that waiting is its own kind of use. It does not always look like activity, and it does not always come with a clear reason.
+
+The tea stall remains behind me, with the newspaper folded on the table and the kettle starting another round.
+
+**Continuity:** Shankar is introduced as a retired bus conductor and recurring tea-stall regular; no prior acquaintance is assumed. Basavaraj is familiar only if Candy attended C2-16; otherwise he is introduced naturally by Shankar. The scene creates no new route knowledge, transport task, schedule, flag or responsibility. C2-28/C2-66 details are recalled only when Candy actually attended those scenes.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
