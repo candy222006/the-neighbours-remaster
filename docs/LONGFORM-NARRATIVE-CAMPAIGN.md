@@ -627,3 +627,10 @@ The C2-01 met-and-present rule now applies to the opening resident descriptions 
 The current master screenplay now returns **55,375 shortest / 55,413 representative / 55,498 longest player-facing words** across 40 required screenplay entries under the seven-choice route model. This includes the C2-62 family midpoint and the consolidated C2-48 rehearsal scene. It excludes C2-41/C2-63, first-meeting recovery alternatives, author/continuity notes and everyday-activity outcomes, and counts only C2-28's afternoon segment.
 
 These are full-attendance/full-cast selected-path estimates, not a mandatory or typical playthrough and not measured runtime. At the agreed 240 words per minute they represent about 3 h 51 min of selected screenplay text. The approved 72,000–86,400-word Chapter Two target remains unmet by 16,625 words at the shortest estimate. Continue only where a distinct character or story progression is genuinely missing; do not pad or promote optional scenes.
+
+
+## Chapter Two continuity audit — first meetings and choice payoffs — 28 December 2026
+
+The full chapter-order audit has added missed-first-meeting recovery to C2-20 (Kabir, and Kiran if C2-44 was missed), C2-42 (Deepa), C2-44 (Kiran) and C2-45 (the unfamiliar Nayak parent or parents). The recovery dialogue is conditional and does not become an extra mandatory story beat. Existing resident acquaintance records are reused; no new route flags are introduced.
+
+Three existing major choices now have proportionate later payoffs: C2-43's wording emphasis is carried into Isha's C2-22 notice, C2-28's selected next step is remembered in C2-14, and C2-47's third-print decision is remembered in C2-14. These callbacks render only when Candy attended the relevant scene. C2-48 remains consolidated, with C2-37 as the later rehearsal outcome. The seven-choice ceiling and all character ownership boundaries remain unchanged.
