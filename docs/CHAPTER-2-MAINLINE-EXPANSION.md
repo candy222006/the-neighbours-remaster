@@ -1639,3 +1639,15 @@ Both additions are player-facing mainline prose and are intended to count on the
 ## Updated route-length checkpoint after first expansion beats — 28 December 2026
 
 The last verified parser baseline was 51,823 / 51,884 / 52,011. C2-14, C2-53, C2-26 and C2-48 then received common-prose edits only; no branch selection or route gate changed. Applying the parser's exact Unicode token pattern to those text deltas gives **52,581 shortest / 52,642 representative / 52,769 longest**, a net increase of 758 words. At 240 WPM, the shortest estimate is about 3 h 39 min, still 19,419 words below the 72,000-word lower target. This is an arithmetic update from the verified baseline, not a full exact-head workflow run or measured runtime.
+
+
+## Second expansion audit — Meera and Ananya work scenes — 28 December 2026
+
+A full-scene comparison was completed for C2-59, C2-61, C2-51 and C2-46 before adding more prose.
+
+- **C2-59 — Meera's commissioned work:** already has a concrete client scope change, Meera's written separation of the agreed delivery from the extra request, the client's acceptance, and her distinction between commissioned work and personal photographs. A further explanation of scope, estimates, editing time or the personal essay would repeat material already present. No expansion added.
+- **C2-61 — Meera's personal monsoon essay:** already establishes the project as self-directed, develops the sequence through the road, shelter, shutters and drying chairs, uses the gap as a deliberate pause, and leaves the title and final selection open. Further talk about not needing a client, not forcing a finished project, or keeping the photographs private would repeat the scene's existing beats. No expansion added.
+- **C2-51 — Ananya's client brief:** already moves from the client's vague description to specific use-pattern questions, sample-card uncertainty, the chair route and the decision to observe the room at the family's actual busy hour. A second explanation of diagnosing a room or avoiding unnecessary purchases would repeat the established point. No expansion added.
+- **C2-46 — Ananya's client follow-through and personal exchange:** already shows the client's independent chair adjustment, the remaining lighting question, Ananya's refusal to declare the project finished, and a separate conversation about Candy's own room. Another furniture test or another explanation of client ownership would duplicate the existing progression. No expansion added.
+
+This is a deliberate **defer**, not a claim that the four scenes are complete in every editorial respect. They currently contain enough distinct action and character progression that the next words should not be added there merely to increase the route count. The next candidate must contribute a new relationship beat, personal choice or lived interaction not already represented in these scenes. No branch, route, choice, schedule, flag, cast member or system changed in this audit.
