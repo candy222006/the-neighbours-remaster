@@ -1,5 +1,11 @@
 # Chapter Two — Mainline Expansion (First Draft)
 
+## C2-62 — Family memory as a small progression beat (28 December 2026)
+
+The family midpoint now connects Candy's present act of putting a book in the drawer to an ordinary childhood habit Ajji and Ajja remember: he used to bring a book on visits, leave it packed until the final evening, and tell Ajja the ending on the way home. This adds a specific shared memory rather than another abstract reassurance about belonging. It does not imply that Candy has decided to extend his stay, and it does not change the grandparents' independent routines. No new choice or runtime contract.
+
+---
+
 ## Consolidation status — 27 December 2026
 
 The 16 standalone mainline scenes in this file have been copied into **Section 3A of `docs/CHAPTER-2-SCRIPT.md`**. The master screenplay now also includes C2-42–C2-56 as additional mainline resident continuations, promotes the existing C2-04 family beat, expands the existing C2-01/C2-12 anchors, and gives C2-37 a conditional callback to C2-48. C2-02, C2-03, C2-05, C2-06, C2-07, C2-08, C2-09, C2-10 and C2-11 are source beats folded into their longer mainline counterparts; do not schedule them separately. The master screenplay is the narrative source of truth; edit it rather than this source draft to avoid divergent copies. C2-41 remains an optional alternate morning route and is also included in the master under the optional alternate-route subsection. The architecture table below is retained as a planning record. These scenes are not implemented in runtime.
