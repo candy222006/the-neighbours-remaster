@@ -1,3 +1,18 @@
+## Sunday optional-neighbour and family dialogue pass — 29 December 2026
+
+- Corrected Sunday family outing/home scenes, relationship callbacks, optional visits to Ananya/Meera/Devika, family video-call exchanges, and personal-topic follow-ups so multi-speaker/action beats use narration rather than a misleading single character speaker label.
+- Kept direct replies as named speakers where the full text is genuinely their dialogue.
+- Preserved all optional visit choices, relationship outcomes, memory flags, callback gates and return destinations.
+- Source commits: `bb54bf1c1e13c1456f32bc542a4f38739d208afc`, `c1388dc981a02e1c43180b1cb3c8c03b2c376948`, `f0b9e2c85f382dfbb2d5611ceafb268bd9f28750`.
+- Regression commit: `7d8f704a3905af5221137898ddafd476730eb310`.
+- Script-reference commit: `e7763305ab859dd87ac41c0d53dd7e5e07f60e3f`.
+
+## Follow-up source integrity check — 29 December 2026
+
+- The editorial edits initially removed trailing commas from 31 `text` properties that are followed by other object fields. Restored all 31 commas in source commit `6aa5a1467ba72ccc1ccad4ee7467968f0b05e3f4`.
+- Re-scanned the full 2,499-line Chapter One source: no remaining `text` property is missing a comma before a following scene property.
+- This is a static source-structure check only, not a TypeScript compile or test run. Exact-head CI remains pending.
+
 ## Friday/Saturday and opening-family dialogue pass — 29 December 2026
 
 - Corrected five Friday beats: the reading and garden activities now use narration for Candy's actions; the three Friday decision responses remain direct character dialogue.
