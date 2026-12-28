@@ -2459,6 +2459,19 @@ The small seat has not been permanently assigned to one place. Nobody has been g
 
 Deepa is moving two pots away from the edge of the veranda. One has a new shoot; the other has leaves with small rain marks. A school folder is open on the table, and a steel tumbler sits beside it. She shifts the first pot, checks the soil with one finger and turns it a little so the leaves face the light.
 
+Her phone lights with a message from the school office. A teacher has asked whether one of the children's drawings can be included in a short parent notice about the classroom activity. Deepa opens the folder and checks the permission sheet clipped inside. It allows the drawings to be displayed within the class, but says nothing about sharing them outside it.
+
+**DEEPA:** I'll ask before I say yes. The teacher only wants to show the parents what the children made, but the form still matters.
+
+She replies that the notice can go ahead without the drawing while she checks with the family. It is a small delay, not a problem. The school can explain the activity in words; the child's work does not have to become an illustration simply because it is available.
+
+I ask whether she has to check these things herself.
+
+**DEEPA:** Part of my job is making sure a useful idea doesn't skip the person it belongs to. Teachers have enough to think about in class. I can help with the paperwork, but I can't turn a classroom page into public material because it happens to be on my desk.
+
+She puts the phone aside and returns to the pots. The folder stays open, but the drawings remain inside it.
+
+
 **DEEPA:** The square gets a lot of sun after eleven. People think the tree is enough shade, but the bench is on the wrong side once the light moves.
 
 She is not talking about a design drawing. She has noticed the light changing across the place at different times, and she has seen people pause near the tree rather than use the bench. She says the shade is not a fixed object. The tree gives one kind of shelter in the morning; later, the shadow moves and the ground near the trunk can become crowded.
@@ -2469,7 +2482,7 @@ She is not talking about a design drawing. She has noticed the light changing ac
 
 She points to the two pots. One would tolerate more sun than the other, but neither is suited to being left in a place where people might knock it over. She says a plant can make a corner pleasant, but it can also narrow a route if it is placed without thinking about how people pass.
 
-She takes the school folder back and opens it to a page with a few notes. One is about children having room to make choices. Another is about adults asking questions before deciding what a space is for. She does not show Candy the whole folder; it is her work, and she has not finished it. She has also kept a few drawings the students made after she asked them to sketch a place where they like to wait. One child drew the tree much larger than the bench; another left the open patch blank and wrote that it was where games could change. Deepa says the drawings are not a survey and cannot speak for every child. They have simply reminded her to ask what people use the space for before deciding what should be added.
+She takes the school folder back and opens it to a page with a few notes. One is about children having room to make choices. Another is about adults asking questions before deciding what a space is for. She does not show Candy the whole folder; it is her work, and she has not finished it. She has also kept a few drawings the students made during a classroom exercise. Their teacher had asked them to sketch a place where they like to wait; Deepa saw the pages when they came through the school office. One child drew the tree much larger than the bench; another left the open patch blank and wrote that it was where games could change. Deepa says the drawings are not a survey and cannot speak for every child. They have simply reminded her to ask what people use the space for before deciding what should be added.
 
 **CANDY:** Do you think the square needs a garden?
 
