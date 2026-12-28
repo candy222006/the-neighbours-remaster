@@ -1562,9 +1562,29 @@ Ajja folds the newspaper and leaves the last page for tomorrow. He does not need
 
 I return to my room. The bag is still open on the chair. I take the book out and put it in the drawer. The rest can stay where it is.
 
-It is a small change, but it is mine. Nobody has asked me to unpack everything, join every routine or prove that I am settling in. I can come home, get water, sit with them for a while and go upstairs when I am ready. The house has made room for me without making itself revolve around me.
+The laptop is still in its sleeve. I take it out and set it on the desk, more out of habit than a plan. A science video I saved earlier is paused halfway through an explanation of gravity assists. I rewind a few seconds because I missed the diagram while reading the captions. The presenter explains how a spacecraft can change its path by passing a planet, using the planet's motion rather than carrying all the fuel it would otherwise need.
 
-**Continuity:** This is a mainline family scene after the Shetty-home visit. It does not require Candy to have completed any optional neighbour arc. Ajja and Ajji retain their own routines and do not become dependent on Candy's attendance. The scene creates no household chore, recurring duty, new schedule or relationship-stat gate.
+I watch the diagram again. Then I let the video continue. One section leads into another, and for a while I stop noticing the quiet outside my door. I am not looking anything up for the square or trying to turn the evening into something useful. I just want to understand how the manoeuvre works.
+
+Ajja passes the open doorway on his way to his room. He pauses when he hears the audio.
+
+**AJJA:** Is that one of those explanations that takes an hour to reach the point?
+
+**CANDY:** It has already taken forty minutes to get here.
+
+He looks at the moving diagram for a moment.
+
+**AJJA:** Then it must be important.
+
+I tell him it is about how spacecraft use a planet's movement to change direction. He nods as though that is enough information for tonight.
+
+**AJJA:** All right. Don't let me interrupt the planet.
+
+He continues down the hall. I watch until the next natural break, then save the video and close the laptop. The time is later than I expected. I put the phone face down and leave the next section for another night.
+
+It is a small change, but it is mine. Nobody has asked me to unpack everything, join every routine or prove that I am settling in. I can come home, get water, sit with them for a while, spend an hour following something that interests me and go upstairs when I am ready. The house has made room for me without making itself revolve around me.
+
+**Continuity:** This is a mainline family scene after the Shetty-home visit. It does not require Candy to have completed any optional neighbour arc. The laptop/video beat reflects Candy's established interest in science and his tendency to get absorbed in long explanations; it is not a new activity system, sleep mechanic, household chore, recurring duty, new schedule or relationship-stat gate. Ajja and Ajji retain their own routines and do not become dependent on Candy's attendance.
 
 ## C2-22 — A notice for someone arriving late
 
