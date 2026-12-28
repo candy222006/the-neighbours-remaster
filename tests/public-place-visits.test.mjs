@@ -100,3 +100,15 @@ test('shopkeepers and vendors have contextual return dialogue for repeat visits'
     assert.ok(main.includes(phrase), 'missing natural vendor code-switch: ' + phrase);
   }
 });
+
+
+test('Ravi Stores and the tea stall do not replay first-visit arrival copy on revisits', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.ok(main.includes('const PUBLIC_PLACE_ARRIVAL_DETAILS = {'));
+  assert.ok(main.includes("returning: 'Browse the shelves or ask Ravi uncle for help.'"));
+  assert.ok(main.includes("returning: 'Choose a drink, check the regulars or take a seat.'"));
+  assert.ok(main.includes("PUBLIC_PLACE_ARRIVAL_DETAILS.provision[firstStoreVisit ? 'first' : 'returning']"));
+  assert.ok(main.includes("PUBLIC_PLACE_ARRIVAL_DETAILS.tea[firstTeaStallVisit ? 'first' : 'returning']"));
+  assert.ok(main.includes('PUBLIC_PLACE_ARRIVAL_DETAILS.tea.returning'));
+  assert.ok(main.includes("PUBLIC_PLACE_ARRIVAL_DETAILS.provision[firstStoreMapVisit ? 'first' : 'returning']"));
+});

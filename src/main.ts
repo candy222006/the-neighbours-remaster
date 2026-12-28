@@ -74,6 +74,17 @@ import type { WorldState, VisiblePerson } from './world/daily-loop';
 import { formatWorldDate, formatWorldMonth, getFestivalActivityEvent, getFestivalsForDate, getUpcomingFestivals, getWeatherForDate, getWorldDate, retainFestivalActivityFlags, WORLD_START_DATE } from './world/calendar';
 import type { EconomyState } from './story/types';
 
+const PUBLIC_PLACE_ARRIVAL_DETAILS = {
+  provision: {
+    first: 'The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.',
+    returning: 'Browse the shelves or ask Ravi uncle for help.'
+  },
+  tea: {
+    first: 'A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.',
+    returning: 'Choose a drink, check the regulars or take a seat.'
+  }
+} as const;
+
 const story: Record<string, Beat> = chapterOneStory;
 
 type RelationshipBook = Record<CharacterKey, RelationshipStats>;
@@ -3479,6 +3490,8 @@ function renderDailyLife(): void {
         toast(purchase.trip.resultText);
         return;
       }
+      const firstStoreVisit = !state.flags.includes('visited-provision');
+      const firstTeaStallVisit = !state.flags.includes('visited-tea-stall');
       state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + result.activity.description);
       recordJournalEntry('activity', result.activity.label, result.activity.description);
       recordPublicPlaceActivityVisit(result.activity.id);
@@ -3512,12 +3525,12 @@ function renderDailyLife(): void {
         selectedStoreItem = null;
         $('#store-buy-button').hidden = true;
         renderStoreEconomy();
-        $('#store-detail-text').textContent = 'The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.';
+        $('#store-detail-text').textContent = PUBLIC_PLACE_ARRIVAL_DETAILS.provision[firstStoreVisit ? 'first' : 'returning'];
         $('#store-modal').hidden = false;
       } else if (result.activity.id === 'tea-break') {
         renderTeaStallRegulars();
         renderTeaStallWallet();
-        $('#tea-stall-detail').textContent = 'A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.';
+        $('#tea-stall-detail').textContent = PUBLIC_PLACE_ARRIVAL_DETAILS.tea[firstTeaStallVisit ? 'first' : 'returning'];
         $('#tea-stall-modal').hidden = false;
       } else if (result.activity.id === 'visit-bakery') {
         renderBakery();
@@ -6810,11 +6823,12 @@ $('#visit-location-button').addEventListener('click', () => {
     renderTeaStallRegulars();
     renderTeaStallWallet();
     renderTeaStallSeatAction();
-    $('#tea-stall-detail').textContent = 'A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.';
+    $('#tea-stall-detail').textContent = PUBLIC_PLACE_ARRIVAL_DETAILS.tea.returning;
     return;
   }
   const canVisitStore = state.flags.includes('visited-provision') || state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
   if (!canVisitStore) { toast('You have not met Ravi uncle yet.'); return; }
+  const firstStoreMapVisit = !state.flags.includes('visited-provision');
   if (state.mode === 'free-roam') {
     if (!isPublicPlaceOpen('provision', currentWorldPeriod(state.world))) { toast('Ravi Stores is closed right now.'); return; }
     recordPublicPlaceMapEntry('provision');
@@ -6827,7 +6841,7 @@ $('#visit-location-button').addEventListener('click', () => {
   selectedStoreItem = null;
   $('#store-buy-button').hidden = true;
   renderStoreEconomy();
-  $('#store-detail-text').textContent = 'The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.';
+  $('#store-detail-text').textContent = PUBLIC_PLACE_ARRIVAL_DETAILS.provision[firstStoreMapVisit ? 'first' : 'returning'];
 });
 function renderTeaStallRegulars(): void {
   const day = currentWorldDay(state.world);
