@@ -88,17 +88,6 @@ function apply(scene, marker, pattern, mode, forcedIndex = null) {
   const index = forcedIndex ?? branchIndex([group], mode);
   return { scene: replaceBranch(scene, group, index), index };
 }
-function paired(sceneA, markerA, patternA, sceneB, markerB, patternB, mode) {
-  const a = branchGroup(sceneA, markerA, patternA);
-  const b = branchGroup(sceneB, markerB, patternB);
-  if (a.branches.length !== b.branches.length) throw new Error("Paired branch counts differ: " + markerA + " / " + markerB);
-  const index = branchIndex([a, b], mode);
-  return {
-    a: replaceBranch(sceneA, a, index),
-    b: replaceBranch(sceneB, b, index),
-    index
-  };
-}
 function stripAuthorText(id, scene) {
   const result = [];
   let inContinuity = false;
