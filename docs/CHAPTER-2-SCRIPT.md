@@ -6995,7 +6995,7 @@ If I visited Ananya for the client-room follow-up, I remember that the client tr
 
 I do not need to turn every conversation into a lesson. Some were simply pleasant; others were awkward for a moment and then passed. Some people were busy, while others had time to sit and talk. Nobody has become a different person because I spent three weeks nearby, and I have not become responsible for keeping the town in motion.
 
-A few things remain unsettled, but that does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not. The square may look slightly different next time I pass. The bakery will make another batch. Ajja will decide whether to take the lake path or the other side. Nandini will make her own decisions about what comes next. Meera will choose what to photograph. Devika will return to the work she set aside. Their lives do not wait for a chapter to end.
+A few things remain unsettled, but that does not make these three weeks unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not. The square may look slightly different next time I pass. The bakery will make another batch. Ajja will decide whether to take the lake path or the other side. Nandini will make her own decisions about what comes next. Meera will choose what to photograph. Devika will return to the work she set aside. Their lives do not wait for a chapter to end.
 
 The house is quiet. I can hear movement from the kitchen and the faint sound of the newspaper being folded. The morning has begun without ceremony.
 
@@ -7019,11 +7019,11 @@ I read that twice. It sounds more thoughtful than I expect from him, which proba
 
 **ARJUN:** Don't tell anyone. It will ruin my reputation.
 
-I put the phone down before the conversation turns into another round of teasing. There is no plan to play together or a promise to find something new. It is enough to know he thought to ask. The old game can remain something I used to play; I do not need to make its absence into a problem that must be solved this week.
+I put the phone down before the conversation turns into another round of teasing. There is no plan to play together or a promise to find something new. It is enough to know he thought to ask. The old game can remain something I used to play; I do not need to make its absence into a problem that must be solved during this stay.
 
 **CHAPTER-CLOSE ACKNOWLEDGEMENT — C2-14**
 
-- **Let the week settle before moving on.**  
+- **Let the three weeks settle before moving on.**  
   I let the date change without pretending everything is finished. The square will keep being used, and the people here will keep making small decisions. I can carry the moments that mattered without deciding what they all have to mean.
 
 This is a single closing acknowledgement, not a branching decision or an additional major player choice. It completes Chapter Two without awarding a relationship change or implying that every optional encounter happened.
