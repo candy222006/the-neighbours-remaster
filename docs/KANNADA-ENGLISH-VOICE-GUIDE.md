@@ -5,6 +5,7 @@
 - Prefer simple spoken spellings a Kannada speaker can read immediately: `Howdu`, `heli hogu`, `tumba`, `nanu`, `ninu`, `innu`, `beku`, `illa`, `enilla`, `yavaga`, `hogbeku`, `ee`, `aytu`, `ayta`, `hogona`, `beda`, `sasive` and `kanstide`.
 - Avoid academic-looking doubled vowels and consonants where a simpler phonetic spelling is clearer (`tumba`, not `tunbaa`; `howdu`, not `haudu`; `ee`, not `ii`; `aytu`, not `aaytu`; `beda`, not `beeda`; `hogona`, not `hoogoona`).
 - When an English loanword is spoken inside Kannada, keep its normal English spelling (`traffic`, `room`, `camera`, `photo`, `brand`, `paper`, `notice`, `bakery`, `gloves`, `biscuit`, `sorry`, `Hi`) rather than spelling the English word phonetically.
+- Keep established proper names in their canonical English spelling (`Rao`, `Devika Menon`); do not phoneticise surnames or place names.
 - Keep each character's natural dialect and code-switching. Use familiar spoken forms such as `neevu`, `chennagittu`, `hagidre`, `hogu` and `ideya` where they fit the speaker. This is a readability standard, not a demand to make every speaker use identical wording.
 
 ## Player-facing script requirement (mandatory)
