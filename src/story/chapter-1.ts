@@ -2212,28 +2212,28 @@ export const chapterOneStory: Story = {
     text: `Ajja is listening to the radio while Ajji folds a few dry towels near the doorway. I sit on the other side of the veranda. Nobody asks what I am doing tomorrow. The radio announcer reads out the weather, then moves to a song that Ajji recognises before the first line is finished. She hums along while pretending not to. Ajja taps his fingers against the armrest. I ask whether they always listen to this programme. “Not always,” he says. “Only when the other channels become unbearable.” Ajji says he listens every Friday. He tells her that is an exaggeration. She does not answer; she simply keeps humming. I stay until the programme changes.`
   },
   'sunday-grandfather-memory-callback': {
-    speaker: 'Srinivasa',
+    speaker: "Narration",
     background: 'veranda',
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-evening-followup',
-    text: `Ajja smiles when I remind him of the cupboard that took two people and an argument to move. “Your father tried to help. He held the wrong end.” He tells me the cupboard is still in the same room, though the shelves have been repaired twice. He says the house has kept many small marks from the years: a line on the wall, a hinge that never closes quietly, a patch of floor that sounds different after rain. “You only start noticing those marks after you've spent enough time in the house.”`
+    text: "Ajja smiles when I remind him of the cupboard that took two people and an argument to move. 'Your father tried to help. He held the wrong end.' He tells me the cupboard is still in the same room, though the shelves have been repaired twice. He says the house has kept many small marks from the years: a line on the wall, a hinge that never closes quietly, a patch of floor that sounds different after rain. 'You only start noticing those marks after you've spent enough time in the house.'"
   },
 
   'sunday-grandmother-memory-callback': {
-    speaker: 'Saraswathi',
+    speaker: "Narration",
     background: 'veranda',
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-evening-followup',
-    text: `Ajji tells me the guest room used to have a heavier cupboard, but she moved it because the afternoon light was better near the window. She says the charger is there because she remembers I once borrowed one and left without it. “You think I remember every little thing?” she asks. I say yes. She laughs. “Only the things that matter. The rest I write on a list and then forget where I kept the list.” She looks towards the kitchen, where the blue-lidded tin sits in its proper place. “Some things are easier to remember when they stay where they belong.”`
+    text: "Ajji tells me the guest room used to have a heavier cupboard, but she moved it because the afternoon light was better near the window. She says the charger is there because she remembers I once borrowed one and left without it. 'You think I remember every little thing?' she asks. I say yes. She laughs. 'Only the things that matter. The rest I write on a list and then forget where I kept the list.' She looks towards the kitchen, where the blue-lidded tin sits in its proper place. 'Some things are easier to remember when they stay where they belong.'"
   },
   'sunday-ananya-hobby': {
-    speaker: 'Ananya',
+    speaker: "Narration",
     background: 'ananya-garden',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `“I used to do small embroidery pieces,” Ananya says. “Nothing impressive. Borders, little flowers, the occasional shape that was supposed to be a bird.” She looks towards the house. “I stopped for a while because every time I took it out, somebody wanted to help. Which is sweet. It is also difficult to finish a straight line when a small person is holding the other end of the thread.” She smiles at the memory. “I started again recently. Ten minutes here, ten minutes there. I can do a few stitches while the kettle boils.” A child calls from inside. Ananya answers that she will come in a minute, then stays seated for a few seconds longer. “If I put it away every time someone calls, I'll never get past the first flower.”`,
+    text: "'I used to do small embroidery pieces,' Ananya says. 'Nothing impressive. Borders, little flowers, the occasional shape that was supposed to be a bird.' She looks towards the house. 'I stopped for a while because every time I took it out, somebody wanted to help. Which is sweet. It is also difficult to finish a straight line when a small person is holding the other end of the thread.' She smiles at the memory. 'I started again recently. Ten minutes here, ten minutes there. I can do a few stitches while the kettle boils.' A child calls from inside. Ananya answers that she will come in a minute, then stays seated for a few seconds longer. 'If I put it away every time someone calls, I'll never get past the first flower.'"
     choices: [
       { label: 'Ask how she protects time for a hobby when the house is busy.', next: 'sunday-ananya-routine-detail' },
       { label: 'Ask whether design and embroidery use the same part of her mind.', next: 'sunday-ananya-work-detail' }
@@ -2241,11 +2241,11 @@ export const chapterOneStory: Story = {
   },
 
   'sunday-meera-private-archive': {
-    speaker: 'Meera',
+    speaker: "Narration",
     background: 'meera-studio',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `“I keep some photographs to myself,” Meera says. “Not because they are secret. They just belong to a moment I do not want to explain.” She opens a folder with a few prints that are not part of the neighbourhood series. One shows a bus window reflecting a cloudy sky. Another is a close view of rainwater gathered in the hollow of a stone. “I took these on days when I had no assignment. I was just outside, waiting for something else.” She asks whether I think a photograph needs a story behind it. I say not always. “Good. Sometimes I want to look at something without having to turn it into a sentence.” She puts the prints away carefully, then returns to the picture of the lane.`,
+    text: "'I keep some photographs to myself,' Meera says. 'Not because they are secret. They just belong to a moment I do not want to explain.' She opens a folder with a few prints that are not part of the neighbourhood series. One shows a bus window reflecting a cloudy sky. Another is a close view of rainwater gathered in the hollow of a stone. 'I took these on days when I had no assignment. I was just outside, waiting for something else.' She asks whether I think a photograph needs a story behind it. I say not always. 'Good. Sometimes I want to look at something without having to turn it into a sentence.' She puts the prints away carefully, then returns to the picture of the lane."
     choices: [
       { label: 'Ask what makes a photograph feel private to her.', next: 'sunday-meera-photo-detail' },
       { label: 'Ask whether she plans to print any of these for herself.', next: 'sunday-meera-print-detail' }
@@ -2253,68 +2253,68 @@ export const chapterOneStory: Story = {
   },
 
   'sunday-devika-reading': {
-    speaker: 'Devika',
+    speaker: "Narration",
     background: 'tea-stall',
     day: 'SUNDAY',
     period: 'AFTERNOON',
-    text: `Devika turns the book so I can see the cover, then closes it around her finger to keep the page. “A novel. No contracts, no case notes, no one asking me to explain a clause.” She says she likes reading something that has no practical use at all. “I spend enough of the week looking for what a sentence commits somebody to. With a novel, I can just read and see where it goes. Nobody is waiting for me to explain it.” I ask whether she always reads at the tea stall. “Not always. At home, usually. But here I can stop whenever I want, and the owner does not ask why I have been sitting with one cup for forty minutes.” She takes a sip and opens the book again. The conversation ends because she returns to the page, not because either of us runs out of things to say.`,
+    text: "Devika turns the book so I can see the cover, then closes it around her finger to keep the page. 'A novel. No contracts, no case notes, no one asking me to explain a clause.' She says she likes reading something that has no practical use at all. 'I spend enough of the week looking for what a sentence commits somebody to. With a novel, I can just read and see where it goes. Nobody is waiting for me to explain it.' I ask whether she always reads at the tea stall. 'Not always. At home, usually. But here I can stop whenever I want, and the owner does not ask why I have been sitting with one cup for forty minutes.' She takes a sip and opens the book again. The conversation ends because she returns to the page, not because either of us runs out of things to say."
     choices: [
       { label: 'Ask how she chooses what to read after a difficult week.', next: 'sunday-devika-reading-detail' },
       { label: 'Ask what a genuinely free day looks like for her.', next: 'sunday-devika-free-day' }
     ]
   },
   'sunday-ananya-routine-detail': {
-    speaker: 'Ananya',
+    speaker: "Ananya",
     background: 'ananya-garden',
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening-followup',
-    text: `“If I wait until the kitchen is clean and the school bags are ready, I'll never sit down,” Ananya says. “Sometimes I leave the lunch boxes on the counter, make tea and sit here for ten minutes. They can wait.” She glances towards the house. “Otherwise I'll be doing dishes at nine and wondering where the afternoon went.”`
+    text: "If I wait until the kitchen is clean and the school bags are ready, I'll never sit down. Sometimes I leave the lunch boxes on the counter, make tea and sit here for ten minutes. They can wait. Otherwise I'll be doing dishes at nine and wondering where the afternoon went."
   },
 
   'sunday-ananya-work-detail': {
-    speaker: 'Ananya',
+    speaker: "Narration",
     background: 'ananya-garden',
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening-followup',
-    text: `“With a room, I'm trying to make things work for the people who use it. With this, I can put a stitch wherever I like.” She shows me the back of the cloth, where the threads cross in a less tidy pattern than the front. “The back is a mess. I don't mind; nobody has to see it unless I turn it over.” She folds the cloth and puts it away before the next household question arrives. “I should probably finish the bird before I tell anyone it is a bird.”`
+    text: "'With a room, I'm trying to make things work for the people who use it. With this, I can put a stitch wherever I like.' Ananya shows me the back of the cloth, where the threads cross in a less tidy pattern than the front. 'The back is a mess. I don't mind; nobody has to see it unless I turn it over.' She folds the cloth and puts it away before the next household question arrives. 'I should probably finish the bird before I tell anyone it is a bird.'"
   },
 
   'sunday-meera-photo-detail': {
-    speaker: 'Meera',
+    speaker: "Narration",
     background: 'meera-studio',
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening-followup',
-    text: `“I don't show these around much,” Meera says. “Nobody else has to like them. I remember where I was when I took them, and that's usually enough for me.” She turns one print over and checks the date written on the back. “This one was just after the rain. I remember because the road outside was still wet when I packed up.” She puts it back in the folder, not hiding it, just returning it to its place.`
+    text: "'I don't show these around much,' Meera says. 'Nobody else has to like them. I remember where I was when I took them, and that's usually enough for me.' She turns one print over and checks the date written on the back. 'This one was just after the rain. I remember because the road outside was still wet when I packed up.' She puts it back in the folder, not hiding it, just returning it to its place."
   },
 
   'sunday-meera-print-detail': {
-    speaker: 'Meera',
+    speaker: "Narration",
     background: 'meera-studio',
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening-followup',
-    text: `“I will print some of them,” Meera says. “Not all. If I print everything, the walls will become a storage system.” She has a small box of photographs she wants to give to people who appear in them, but only after asking whether they want a copy. “Some people might not like the way they look in a candid photo. I'd rather ask before I hand it over.” She closes the box and moves it away from the edge of the table. “Maybe I will start with the rain tree. It has been in half my photographs this month and has not complained once.”`
+    text: "'I will print some of them,' Meera says. 'Not all. If I print everything, the walls will become a storage system.' She has a small box of photographs she wants to give to people who appear in them, but only after asking whether they want a copy. 'Some people might not like the way they look in a candid photo. I'd rather ask before I hand it over.' She closes the box and moves it away from the edge of the table. 'Maybe I will start with the rain tree. It has been in half my photographs this month and has not complained once.'"
   },
 
   'sunday-devika-reading-detail': {
-    speaker: 'Devika',
+    speaker: "Narration",
     background: 'tea-stall',
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening-followup',
-    text: `“I choose something that does not remind me of work,” Devika says. “If the first page contains a courtroom, I put it back.” She explains that she likes a book that gives her a different rhythm for a while. “Some weeks I want something quiet. Other weeks I want a story where everyone makes terrible decisions and I am not responsible for advising any of them.” She smiles at the page. “I spend enough of the week answering questions. It's nice to read something where I don't have to know the answer.”`
+    text: "'I choose something that does not remind me of work,' Devika says. 'If the first page contains a courtroom, I put it back.' She explains that she likes a book that gives her a different rhythm for a while. 'Some weeks I want something quiet. Other weeks I want a story where everyone makes terrible decisions and I am not responsible for advising any of them.' She smiles at the page. 'I spend enough of the week answering questions. It's nice to read something where I don't have to know the answer.'"
   },
 
   'sunday-devika-free-day': {
-    speaker: 'Devika',
+    speaker: "Narration",
     background: 'tea-stall',
     day: 'SUNDAY',
     period: 'AFTERNOON',
     next: 'sunday-evening-followup',
-    text: `“I like waking up and not checking the time straight away,” Devika says. “I might go to the market, stay here with the book, or do absolutely nothing. Depends how I feel.” She admits that she sometimes makes a list even for a day off, then deliberately ignores it. “I am not particularly spontaneous. I just like knowing that I could change my mind.” She closes the book around her finger. “That is probably enough about my ideal Sunday. If I describe it in more detail, someone will try to organise it for me.”`
+    text: "'I like waking up and not checking the time straight away,' Devika says. 'I might go to the market, stay here with the book, or do absolutely nothing. Depends how I feel.' She admits that she sometimes makes a list even for a day off, then deliberately ignores it. 'I am not particularly spontaneous. I just like knowing that I could change my mind.' She closes the book around her finger. 'That is probably enough about my ideal Sunday. If I describe it in more detail, someone will try to organise it for me.'"
   },
 
   'friday-nandini-course-talk': {
