@@ -1,3 +1,9 @@
+## Exact-head Chapter Two route verification — 28 December 2026 (C2-45 trim)
+
+Verify game #2863 passed on screenplay head `30a97290f12775ac4fde173c0bc35e4a924b1fad`: story/relationship validation, **717/717 tests**, TypeScript checking and Vite production build succeeded. Exact parser output: **54,900 shortest / 54,961 representative / 55,088 longest** player-facing words across 40 required entries and seven major choices. Full-attendance/full-cast selected-path estimate, not measured runtime. The shortest path is 17,100 words below the 72,000-word lower target. Do not treat this as measured playtime or pad the screenplay to hit a number.
+
+---
+
 ## Exact-head route verification — 28 December 2026 (before C2-45 trim)
 
 Verify game #2861 passed on `48afa569927b5cc494a0f2702b983477b6e85077`: story/relationship validation, **712/712 tests**, TypeScript checking and Vite production build succeeded. Parser output: **55,165 shortest / 55,226 representative / 55,353 longest** player-facing words across 40 required entries and seven major choices. Full-attendance/full-cast selected-path estimate, not measured runtime. This head includes C2-21's repetition trim but predates the C2-45 trim at `30a97290f12775ac4fde173c0bc35e4a924b1fad`. Verify game #2863 is pending/running for that later head; do not treat these figures as current after C2-45.
