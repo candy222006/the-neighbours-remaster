@@ -1,3 +1,11 @@
+## C2-14 Kabir model callback — 28 December 2026
+
+Added an attendance-gated callback for C2-20: Candy remembers Kabir leaving the bus-stop question open, with the model still his to change. If C2-20 was missed, the callback is omitted; it does not claim the optional C2-41 resolution or a final design.
+
+No new flag or scene. Added 62 full-attendance tokens; route figures are arithmetic updates, not a fresh parser run.
+
+---
+
 ## C2-14 closing reflection knowledge safety — 28 December 2026
 
 Removed unconditional references to Ajja's lake walk, Ajji's market decisions and shopkeepers' familiarity, since those specific observations depend on scenes Candy may have missed. Replaced them with a general reflection that does not claim he witnessed those details. The explicit attendance-gated callbacks remain.
