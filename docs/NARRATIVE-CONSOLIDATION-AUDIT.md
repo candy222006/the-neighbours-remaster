@@ -1310,3 +1310,10 @@ The C2-29 square observation remains Candy-only. Its return-home coda now includ
 ## C2-26 transition repetition trim — 28 December 2026
 
 Removed the immediately repeated statement that Candy and Rohan do not turn the evening into another group-night plan. The preceding sentence already carries that beat. The solo-game exploration, Candy's reflection on leaving a habitual mobile game, the invitation boundary and the optional future play remain unchanged. No route, choice, cast, schedule, flag, task or system changed. Exact-head verification and route recount pending.
+
+
+## C2-22 notice-design repetition consolidation — 28 December 2026
+
+- Consolidated the Isha-present design iteration: retained the initial reader-distance diagnosis, Candy's two useful observations, Isha's revision of the route line and unresolved contact wording, the two-size comparison and her reasoned choice of the larger version.
+- Removed repeated explanations of the same visibility/contact-route boundary. Preserved Isha's ownership, Devika's written wording contribution, the Candy-only fallback and the rule that no contact route, review date, rota or repair duty may be invented.
+- No choice, cast, location, schedule, flag, task, system or route gate changed. Exact-head verification and route recount pending.
