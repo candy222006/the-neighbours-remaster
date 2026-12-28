@@ -2773,6 +2773,7 @@ function renderDailyLife(): void {
         state.economy = purchase.economy;
         state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + purchase.trip.resultText);
         recordJournalEntry('activity', purchase.trip.name, purchase.trip.resultText);
+        finalizeWorldTimeAdvance();
         save(true);
         renderDailyLife();
         toast(purchase.trip.resultText);
@@ -2804,6 +2805,7 @@ function renderDailyLife(): void {
       } as const;
       const firstVisitDestination = firstVisitDestinations[result.activity.id as keyof typeof firstVisitDestinations];
       if (firstVisitDestination) state.world = travelToPlace(state.world, firstVisitDestination);
+      finalizeWorldTimeAdvance();
       save(true);
       renderDailyLife();
       if (result.activity.id === 'visit-store') {
@@ -3155,11 +3157,15 @@ function renderNeighbourHomeExploration(): void {
   }
 }
 
-function advanceWorldTimeWithinNeighbourHomeVisit(): void {
-  state.world = advanceWorldTime(state.world);
+function finalizeWorldTimeAdvance(): void {
   activeNeighbourVisit = synchronizeNeighbourHomeVisitDay(activeNeighbourVisit, state.world.dayIndex);
   // Materialise the new window even when the player stays inside a device or shop UI.
   recordAmbientSocialMemoriesForCurrentWindow(false);
+}
+
+function advanceWorldTimeWithinNeighbourHomeVisit(): void {
+  state.world = advanceWorldTime(state.world);
+  finalizeWorldTimeAdvance();
 }
 
 function performNeighbourHomeAction(action: NeighbourHomeAction): void {
