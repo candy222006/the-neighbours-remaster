@@ -4,7 +4,16 @@ import { readFile } from 'node:fs/promises';
 import ts from 'typescript';
 async function transpile(source){return ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;}
 const toUrl=source=>'data:text/javascript;base64,'+Buffer.from(source).toString('base64');
-const load=async path=>import(toUrl(await transpile(await readFile(new URL(path,import.meta.url),'utf8'))));
+const load=async path=>{
+ let javascript=await transpile(await readFile(new URL(path,import.meta.url),'utf8'));
+ if(path.endsWith('daily-loop.ts')){
+  const placesSource=await readFile(new URL('../src/world/places.ts',import.meta.url),'utf8');
+  const placesUrl=toUrl(await transpile(placesSource));
+  javascript=javascript.replaceAll("'./places'",JSON.stringify(placesUrl));
+  javascript=javascript.replaceAll('"./places"',JSON.stringify(placesUrl));
+ }
+ return import(toUrl(javascript));
+};
 
 test('Greenway Mall offers distinct activities on their intended dayparts',async()=>{
  const daily=await load('../src/world/daily-loop.ts'), flags=['visited-mall'];
