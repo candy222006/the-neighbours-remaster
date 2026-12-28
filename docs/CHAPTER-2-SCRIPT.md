@@ -3931,57 +3931,72 @@ He says it more to himself than to me. Then he puts the phone away and asks whet
 
 **Provisional window:** Wednesday 24 June, morning.  
 **Location:** Green path.  
-**Cast:** Meera, scheduled at the green path on Wednesday morning; Candy.  
-**Mainline role:** Show Meera's independent freelance life outside the shared-space photographs. She has a client request that changes the agreed scope. Candy may listen or offer a reaction, but Meera makes the professional decision herself. This scene does not turn the neighbourhood photo record into paid client work.
+**Cast:** Meera; Candy.  
+**Mainline role:** Show Meera's independent freelance work through a concrete scope decision. This is not another general lesson about boundaries: the question is what the client actually commissioned, what the new request would require, and how Meera protects the quality of the original delivery.
 
 Meera is standing near the low wall with her camera bag open beside her. She has taken a few photographs of the leaves where the morning light breaks through, but the camera is resting in her lap. Her phone vibrates.
 
-She reads the message, then reads it again.
+She reads the message, then checks the date on the original assignment in her notebook.
 
 **MEERA:** I thought this job was finished.
 
 I ask what happened.
 
-She shows me the message, keeping the client's name and the actual photographs turned away. The original agreement was for a small set of images. The client now wants several additional frames, with a much earlier delivery, and has asked whether Meera can include them without changing the fee.
+She shows me the message, keeping the client's name and the actual photographs turned away. The original agreement was for a small set of images. The client now wants several additional frames from a different angle, and has asked whether Meera can include them before the same delivery date without changing the fee.
 
-**MEERA:** It's not an unreasonable thing to ask. They can ask. I just haven't agreed to it.
+**MEERA:** They aren't asking for anything strange. They just want more than we originally discussed.
 
-She explains that the extra images are not simply a matter of pressing the shutter a few more times. They would require another visit, different lighting and another round of editing. The original delivery is already prepared. If she accepts the new request as written, she will have to rearrange work she has already promised to someone else.
+She opens the folder on her phone and shows me the selected images from the first visit. The set is coherent: a few wide frames, two details and one photograph that gives the sequence a sense of place. The new request would require her to return at a different time of day. The light would be different, and she would have to edit the new frames so they belonged with the existing set.
 
-**MEERA:** Freelance work gives me freedom over what I take on. It also means I have to notice when a small request has quietly become a different job.
+**MEERA:** If I try to make these look as though they came from the same visit, I'll either have to spend too long correcting them or deliver something that doesn't quite match.
 
-She is not angry. She likes the client and the original assignment. She is deciding how to answer without making the conversation unnecessarily difficult.
+She scrolls to the original message where the client confirmed the scope. The number of images is written plainly. So is the delivery date. Nothing in the agreement includes another visit.
 
-Meera reads the client's message again. The request is for a different set of angles, not minor corrections to the photographs she has already agreed to deliver. She would need to return to the location and plan the light again. It is new work, not a small adjustment.
+**CANDY:** Could you do the extra ones later?
 
-She opens her notebook and writes two short lines: what was included in the original assignment, and what the new request would require. She does not draft a long explanation or ask me to approve the wording.
+**MEERA:** Probably. But not as part of this delivery, and not without checking what else I have promised that week.
 
-**MEERA:** I used to think being easy to work with meant saying yes quickly. It mostly means being clear before either person gets annoyed.
+She puts the phone down and opens her notebook. Instead of drafting a reply immediately, she writes two headings: *agreed* and *new request*. Under the first she lists the selected images and the delivery date. Under the second she notes the extra visit, different light, additional editing and a revised delivery plan.
 
-She decides to keep the original delivery as agreed and explain that she cannot take on the additional images at the requested deadline. If the client still wants them, they can discuss a separate scope, fee and realistic timeline. It is not a dramatic refusal or a judgement of the client; she is protecting the work she has already promised to complete.
+The distinction makes the answer simpler. She can finish the original assignment as promised. If the client wants the additional frames, they can agree on a separate fee and timeline before she books another visit.
 
-Meera writes the reply in her own words, checks that it does not sound apologetic for a request she never accepted, and sends it when she is comfortable. Before closing the message, she checks the original delivery date once more. That part has not changed. The extra request is separate, and she has not allowed it to make the work she already promised feel uncertain.
+**MEERA:** I don't want to say yes and then quietly make the original work worse because I've run out of time.
 
-**MEERA:** I don't want to make a boundary sound like a punishment. I'm still happy to do the work we agreed on.
+She considers whether to offer a date. Her calendar is open, but she does not know yet how long the other assignment will take. She decides not to invent an estimate just to make the reply sound helpful.
 
-She reads the reply once without editing it again. It is polite, clear and short. She does not add a paragraph explaining how busy she is or why the client's request is inconvenient. The facts are enough: the original images will be delivered as agreed; additional images would need a separate scope and a realistic timeline.
+She types:
 
-The client may decide whether a separate arrangement is useful, but that answer is not needed for Meera to keep the original work on schedule. She returns to the photographs she came here to take.
+*I'll deliver the agreed set on the original date. The additional angles would need another visit and a separate edit, so I can quote for those as a second set once we've confirmed the timing.*
 
-I ask whether she ever misses having a fixed job.
+She reads it once, changes *quote* to *send a separate estimate*, then sends it.
 
-**MEERA:** Sometimes. Mostly when an invoice is late or three people decide the same week is urgent. But I like choosing what I look at. I like that a job can take me somewhere I wouldn't have gone otherwise.
+**MEERA:** That's enough for now. They can decide whether they still need the extra images.
 
-She lifts the camera and checks the green path again. A person walks past the far end of the wall, outside the frame. Meera waits until the path is clear, then takes a photograph of the light on the leaves. She is not collecting evidence for the square or trying to turn the morning into a client deliverable. It is a photograph she wanted to make.
+She closes the message and looks at the photographs from the morning. A person walks past the far end of the wall, outside the frame. Meera waits until the path is clear, then takes a photograph of the light on the leaves. She checks the image and gives a small nod.
 
-**MEERA:** This one doesn't need to be useful to anybody.
+**CANDY:** Is that for the client?
+
+**MEERA:** No. This one doesn't need to be useful to anybody.
 
 She shows me the screen. The image is simple: the wall, the leaves and a patch of sunlight that will move before the afternoon. She does not ask whether it is good. She puts the camera away when she is ready.
 
-The client may reply later. The original work remains on schedule, and the extra request has a clear answer. Meera has not solved anyone else's problem; she has decided what work she is willing to accept.
+I ask whether she misses having a fixed job.
 
+**MEERA:** Sometimes. Mostly when an invoice is late or three people decide the same week is urgent. But I like choosing what I look at. I like that a job can take me somewhere I wouldn't have gone otherwise.
 
-**Continuity:** This is Meera's independent freelance-work decision, separate from the neighbourhood photo record. No client identity, fee, deadline or future contract is fixed beyond the terms she is considering. Candy's response is informal conversation, not professional advice or approval. The shared-space photographs remain governed by their separate consent and editorial rules.
+She says she is still learning how to estimate the parts of a job that are difficult to see from the outside. A client may count photographs; she has to count travel, waiting for the right light, selection, editing and the time it takes to make a set feel consistent. The finished images are only the visible part.
+
+Her phone remains quiet. The client may accept the separate estimate or decide the original set is enough. Neither answer changes what Meera has already agreed to deliver.
+
+She closes the camera bag and stands.
+
+**MEERA:** I should get the original set ready. That's the work I actually promised.
+
+We walk a little way along the path before going our separate ways. She does not check the phone again. The morning has returned to being hers.
+
+**Continuity:** This is Meera's independent freelance-work decision, separate from the neighbourhood photo record and C2-61/C2-63's personal monsoon essay. The original delivery remains as agreed. No client identity, fee, new deadline or future contract is fixed. Candy's response is informal conversation, not professional advice or approval. The shared-space photographs remain governed by their separate consent and editorial rules.
+
+---
 
 ## C2-60 — A page that belongs to her
 
