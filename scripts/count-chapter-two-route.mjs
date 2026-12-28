@@ -62,6 +62,7 @@ function branchGroup(scene, marker, itemPattern) {
 }
 function stripBranchLabels(lines) {
   return lines.map((line) => line
+    .replace(/^- \*\*[^*]*:\*\*\s*/, "")
     .replace(/^- \*\*[^*]+\*\*:\s*/, "")
     .replace(/^- If [\x60][^\x60]+[\x60]:\s*/, "")
     .replace(/^- [\x60][^\x60]+[\x60]:\s*/, "")
