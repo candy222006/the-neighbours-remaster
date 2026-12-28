@@ -1927,6 +1927,12 @@ I walk through the space as I normally would. The path is clear. From the entran
 
 I sit for a moment. The shade is comfortable. From the seat, I can see the lane and the entrance. When I stand, the route looks narrower than it did while I was sitting. I try the approach from the other side. It is not difficult, but I notice that I naturally move closer to the tree.
 
+I shift my bag from the side of the bench to my lap before standing again. It is a small movement, but it changes how much room I take up while getting to my feet. If someone had been coming through at that moment, they might have waited half a second or chosen the other side. Neither response would mean the seat was in the wrong place. It would mean two ordinary uses had met at the same point.
+
+I sit again, this time leaving the bag beside my feet rather than across the bench. The route looks a little different. I can still reach it comfortably, and there is more space for someone approaching from the entrance. I do not know whether that is how another person would sit, or whether they would carry something larger. I only know that my own position changed the space around the seat.
+
+For the first time, I understand why an empty drawing cannot settle the question. It can show where the bench stands, but not how a person gets up, where they put a bag or how much room they need without thinking about it. The trial is meant to reveal those small differences through ordinary use, not through somebody trying to perform the correct way to sit.
+
 The drawings Ananya showed me come back to mind. They made the trade-off visible, but they could not tell me how it would feel to sit here and then stand up while someone else was passing. The photographs Meera considered taking could preserve a view, but they could not tell anyone what a person in the frame thought. The notice can explain the trial, but it cannot make every question disappear.
 
 I look at the temporary mark beside the bench. It is only a reference. It does not mean that every movement away from it is a mistake. Someone may need to shift the bench slightly to make room for a bag or to sit in a different patch of shade. The useful question is whether the route remains clear and whether the place still works for the people using it.
