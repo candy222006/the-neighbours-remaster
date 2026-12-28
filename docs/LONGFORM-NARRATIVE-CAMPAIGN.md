@@ -604,3 +604,15 @@ Lead selection is explicitly Ananya, then Meera, then Devika among residents Can
 ## C2-01 full-scene presence correction — 28 December 2026
 
 The C2-01 met-and-present rule now applies to the opening resident descriptions and group conversation, not only the lead and pair dialogue. When no eligible resident is present, all resident-present narration and dialogue are omitted and Candy's choice stays private.
+
+## Secondary adult-content expansion — 28 December 2026
+
+**User-approved roster update:** Deepa Shetty (43) and Kavitha Nayak (45) join the adult-content roster as secondary characters. The primary adult routes remain Meera Iyer (28), Ananya Rao (34) and Devika Menon (34). Deepa and Kavitha are not to receive the same route length, number of scenes, visual-CG volume or intimate-scene frequency as the primary three; their content is deliberately smaller and more selective.
+
+**Relationship premise:** Deepa and Kavitha remain married in the established household canon. Their secondary routes are adult extramarital relationships with Candy, not a retcon that removes Kiran or Sandeep from the families. The story must treat the emotional and practical consequences honestly rather than pretending the marriages do not exist. No intimacy is assumed from flirtation, familiarity, a private conversation or a relationship flag. Every adult encounter requires clear mutual interest and a fresh, explicit player choice.
+
+**Character differentiation:**
+- **Deepa:** Her route must grow from her own identity beyond parenting and household work—her teaching, curiosity, gardening and thoughtful way of seeing people. Do not use Isha or Kabir as sexual framing, leverage or scene setup. Her smaller route should feel warmer and more spontaneous than Meera's, but not careless or impulsive.
+- **Kavitha:** Her route must grow from her teaching, scientific curiosity, dry humour and the contrast between her measured classroom manner and private personality. Do not use Rohan or Tara as sexual framing, leverage or scene setup. Her smaller route should feel composed and deliberate, with her own agency at the centre.
+
+**Scene and production gates:** These routes do not begin in Chapter Two. Chapter Two remains the current writing priority and should preserve the existing non-romantic family/work scenes for both households. Establish any future attraction only after the relevant independent character arcs have earned it; then write a distinct adult transition, an explicit opt-in, a meaningful stop/defer alternative, and an aftermath that acknowledges the relationship's consequences. Keep all participants adult, alert, willing and able to stop. No intoxication, coercion, professional dependence, financial leverage or pressure. Friendship-only and declined-intimacy paths remain coherent and unpunished. Do not add route flags, CG assets or runtime scenes until the later chapter's screenplay and route logic are approved.
