@@ -1508,3 +1508,10 @@
 .freelance-submit-button{min-height:42px;padding:10px 14px;border:1px solid #506c51;background:#506c51;color:#fffdf2;font-size:10px;font-weight:900;letter-spacing:.08em}
 .freelance-submit-button:disabled{border-color:#a4a89b;background:#d7d8ce;color:#6d7066}
 @media(max-width:520px){.freelance-task-steps li{grid-template-columns:1fr}.freelance-step-button{width:100%}}
+
+/* Pantry shelf and ingredient-aware home cooking. */
+.grocery-shelf{border-top:1px solid #a78e6b66;padding-top:14px}
+.grocery-shelf .store-goods button{background:#f4ead8}
+.grocery-shelf .goods-packet{display:flex;align-items:center;justify-content:center;min-height:40px;padding:5px;color:#514737;font-size:9px;font-weight:900;letter-spacing:.1em}
+.grocery-shelf .packet-cream{background:linear-gradient(145deg,#fffdf0,#e5ddc7);border:1px solid #c5b99e}
+.cooking-empty-note{margin:0 0 10px;padding:12px;border-left:3px solid #9a8b69;background:#f5f0e5;color:#625a4b;font-size:12px;line-height:1.5}
