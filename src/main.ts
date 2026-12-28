@@ -6475,7 +6475,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
     choices.append(button);
   }
   if (event.id === 'cook-something' && availableChoices.length === 0) {
-    $('#personal-activity-text').textContent = activityText + '\n\nThere are not enough ingredients in your bag for one of today’s simple meals. Pick up eggs and bread, semolina, or fresh vegetables from Ravi Stores or the market and come back. Nothing is spent and no time passes while you check.';
+    $('#personal-activity-text').textContent = activityText + '\n\nThere are not enough ingredients in your bag for one of today’s simple meals. Pick up eggs and bread, semolina with curry leaves and green chillies, or spinach and tomatoes from Ravi Stores or the market and come back. Nothing is spent and no time passes while you check.';
     const emptyNote = document.createElement('p');
     emptyNote.className = 'cooking-empty-note';
     emptyNote.textContent = 'Your pantry is short of ingredients. You can leave now and return whenever you like.';
