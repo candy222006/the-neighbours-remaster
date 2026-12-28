@@ -2114,3 +2114,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - **Target gap:** the approved Chapter Two target remains 72,000–86,400 player-facing words. The shortest route is 17,829 words below the lower bound. Do not claim the target or a 5–6 hour runtime is achieved. No timed story-only playthrough has been performed.
 - **Next work:** continue Chapter Two only, one chapter at a time, with meaningful expansions to existing resident/family arcs. Preserve seven major choices, presence gates, optional-scene status, current schedules and player-responsibility boundaries. Do not pad, start Chapter Three, review systems, coordinate with Mira unless she communicates first, merge/rebase, or claim APK/runtime validation.
 - **Main-branch drift:** PR #283 remains based on `912dd4f2667a7a6112468115667c1c9915576d23`; main was last observed at `7e091e2d1a2f86d5806bf511d88dd4712828091c` (83 commits ahead of the PR base). Do not merge/rebase during this story pass; reconcile with current main before eventual merge and preserve independent systems work.
+
+
+## Current narrative pass — 28 December 2026 (Tara's collaborative authorship)
+
+- Expanded existing mainline scene C2-37 by deepening Tara's response to the group hearing her arrangement in context. The added beat distinguishes a first version from a finished answer, shows how other players' contributions reveal possibilities she could not hear alone, and gives her a concrete listening intention for the next rehearsal.
+- The addition stays within C2-37's existing Saturday-evening slot. It adds no new named NPCs, locations, schedules, player choices, flags, tasks, systems, or Candy responsibilities. Tara retains ownership of her arrangement and the group's next rehearsal; Isha/Tara remain friendship-only.
+- Latest screenplay commit: `5d0ed4b9e604762afccc475168304a65d68fbcb2`. Verify game #2607 was queued on this exact head at the time of this note; do not claim it passed until completed.
+- The last confirmed route count remains 54,171 / 54,209 / 54,294 from Verify #2602 on the preceding screenplay head. The new C2-37 words are not included in those figures; refresh the parser output from #2607 before publishing an updated count.
+- Chapter Two only. Keep the 72,000–86,400 player-facing-word target unmet until the parser proves otherwise; no timed runtime claim. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase PR #283 during this story pass.
