@@ -41,6 +41,7 @@ import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, synchronizeNeighbourHomeVisitDay, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
 import { describeHomeActionOutcome, getHomeRoom, retainHomeInspectionFlags } from './world/home-rooms';
+import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
@@ -3701,6 +3702,7 @@ function renderHomeExploration(): void {
   $('#home-hotspot-name').textContent = selected.name;
   $('#home-hotspot-detail').textContent = selected.detail;
   for (const action of selected.actions) {
+    if (action.id === 'sleep' && getPeriodsUntilMorning(state.world.periodIndex) === 0) continue;
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = action.label;
@@ -3968,6 +3970,23 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
   if (actionId === 'phone') {
     $('#home-exploration-modal').hidden = true;
     openPhone();
+    return;
+  }
+
+  if (actionId === 'sleep' && room.id === 'bedroom') {
+    const periods = getPeriodsUntilMorning(state.world.periodIndex);
+    if (periods === 0) {
+      toast('You can sleep through to morning in the evening or at night.');
+      return;
+    }
+    const sleepStartDayIndex = state.world.dayIndex;
+    for (let index = 0; index < periods; index += 1) advanceWorldTimeWithinNeighbourHomeVisit();
+    const response = 'You settle in for the night and wake to a new morning on ' + currentWorldDay(state.world) + '.';
+    state.history.push('Candy — Slept until morning.');
+    recordJournalEntry('activity', 'A night’s rest', response, 'sleep:' + sleepStartDayIndex);
+    save(true);
+    renderDailyLife();
+    renderHomeExploration();
     return;
   }
 
