@@ -143,3 +143,33 @@ test('resident schedules remain single-location across five weeks and all author
     }
   }
 });
+
+test('business staff availability follows their current scheduled location and activity', async () => {
+  const autonomy = await loadModuleGraph('src/world/resident-autonomy.ts');
+  const available = autonomy.getScheduledResidentAvailability('MONDAY', 'MORNING', [], 0, 'sahana-pharmacist', 'pharmacy');
+  assert.equal(available.status, 'available');
+  assert.match(available.activity, /Arranging everyday essentials/);
+
+  const busy = autonomy.getScheduledResidentAvailability('MONDAY', 'EVENING', [], 0, 'sahana-pharmacist', 'pharmacy');
+  assert.equal(busy.status, 'busy');
+  assert.match(busy.activity, /preparing to close/);
+
+  const away = autonomy.getScheduledResidentAvailability('TUESDAY', 'AFTERNOON', [], 1, 'ajji', 'pharmacy');
+  assert.equal(away.status, 'away');
+  assert.match(away.activity, /groceries/);
+
+  const unscheduled = autonomy.getScheduledResidentAvailability('MONDAY', 'NIGHT', [], 0, 'kavya-baker', 'bakery');
+  assert.equal(unscheduled.status, 'not-scheduled');
+});
+
+test('pharmacy, bakery and cafe staff-facing actions are guarded by scheduled availability', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /ask\.disabled = staff\.status !== 'available'/);
+  assert.match(main, /question\.disabled = staff\.status !== 'available'/);
+  assert.match(main, /function askSahanaAboutProduct\(productId: string\): void \{\s*const staff = getScheduledResidentAvailability/);
+  assert.match(main, /function answerPharmacyQuestion\(question: string\): void \{\s*const staff = getScheduledResidentAvailability/);
+  assert.match(main, /talk\.disabled = staff\.status !== 'available'/);
+  assert.match(main, /function talkToKavya\(\): void \{\s*const staff = getScheduledResidentAvailability/);
+  assert.match(main, /talk\.disabled = !presence\.open \|\| staff\.status !== 'available'/);
+  assert.match(main, /function talkToNikhil\(\): void \{\s*const staff = getScheduledResidentAvailability/);
+});
