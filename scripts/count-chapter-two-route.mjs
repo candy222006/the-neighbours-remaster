@@ -125,8 +125,9 @@ function stripAuthorText(id, scene) {
     }
     if (line.includes("First-meeting recovery")) {
       inFirstMeetingRecovery = true;
-      const inlineRecovery = line.match(/^\*\*[^*]*First-meeting recovery[^*]*\*\*:\s*(.*)$/);
-      recoveryContentStarted = inlineRecovery ? Boolean(inlineRecovery[1].trim()) : !line.startsWith("**");
+      const closingBold = line.startsWith("**") ? line.indexOf("**", 2) : -1;
+      const inlineRecoveryText = closingBold >= 0 ? line.slice(closingBold + 2).trim() : "";
+      recoveryContentStarted = inlineRecoveryText.length > 0 || !line.startsWith("**");
       continue;
     }
     if (/^#{1,4}\s/.test(line)) continue;
