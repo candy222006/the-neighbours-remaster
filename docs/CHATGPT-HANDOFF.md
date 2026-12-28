@@ -1,3 +1,15 @@
+# Latest execution checkpoint — 28 December 2026 (C2-14 close and three character-led additions)
+
+- Live PR #283 is **open, draft and unmerged**. Exact current branch head: `d449c1ce8d631bf46cf9e624cb79bfff761e606e`; branch `avi/chapter-two-mainline-expansion-1`; base SHA `912dd4f2667a7a6112468115667c1c9915576d23`. PR metadata reports `mergeable: false`. Do not merge or rebase during the Chapter Two story pass.
+- Latest observed main head: `2d2a2bc2700d62041da6393455eeccf5aa521b9d`. The branch was 526 commits ahead and 0 behind main at the latest compare; this does not remove the mergeable=false state or authorise integration.
+- C2-14 closing reflection was tightened without changing its seven existing callback/knowledge paths or the single closing acknowledgement.
+- C2-53 gained Devika's personal-reading exchange after she closes work; C2-26 gained Rohan's independent solo-game exploration; C2-48 gained Tara's personal connection to playing music. C2-48 was compared with C2-37 first; repeated transition-test material was deliberately not added.
+- Screenplay edits: `bc876a44043adaa83b9dd68a76e79417b40f3eb5` (C2-14), `8faa98c944b2173285a924b080ae467c563c7bf8` (C2-53), `75875bf27dbcec8378641b4aeb70cebbd4865a83` (C2-26), `3eff89c727e1c653e68ce1f9ddc3a95db6dbb519` (C2-48), followed by route-status documentation commit `d449c1ce8d631bf46cf9e624cb79bfff761e606e`.
+- Narrative audit, expansion plan, screenplay route-status note and PR description were refreshed. The last verified selected-path result (51,823 / 51,884 / 52,011) is historical; no updated route count or exact-head CI pass is claimed for the new edits. Latest visible Verify game run remains #2962 on older commit `ebf2bee28fee0b5dbecc5db9e26ce1da5d23ede6`.
+- Continue Chapter Two only. No Chapter Three, gameplay systems, Mira review/coordination unless she communicates first, merge/rebase or APK packaging.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-48 Tara expansion)
 
 - PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`; refresh exact head/CI before claims. No merge or rebase during the active Chapter Two pass.
