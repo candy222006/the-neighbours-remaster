@@ -2474,12 +2474,12 @@ I put away the things I brought back from the shop and straighten the few items 
     text: `Ajja folds the newspaper and thinks about the question. “A good neighbour doesn't have to be available every minute. Sometimes you just need someone to check the house while you're away.” He gives the example of a man who once watched the house during a long trip and refused payment, but accepted a bag of mangoes later. “If they won't take payment, take them some mangoes later. That's enough.” He says that living close to people means learning when to speak, when to offer help and when to leave them alone. I ask whether he has always been good at that. He gives me a look. “No. Your grandmother has corrected me for decades.” From the kitchen, Ajji says she is still working on it. The conversation ends with all three of us laughing, and the newspaper returns to his lap.`
   },
   'saturday-evening-home': {
-    speaker: 'Narration',
+    speaker: 'Narration', background: 'living-room', day: 'SATURDAY', period: 'EVENING',
     next: 'saturday-evening-home-reflection',
     text: "I step into a quieter house than the shared corner. Ajji has kept dinner simple, and Ajja washes the last soil from his hands at the back tap. They talk about the plants, tools and rota. I add what I noticed earlier in the week; Ajja and Ajji fill in the morning's details. Ajja says everyone likes planting things on the first day. Remembering to water them next week is the harder part. Ajji asks whether everyone seemed willing to take responsibility. He says nobody promised to do everything, which made the promises more believable. “Adu mukhya. People should say what they can actually do.” Ajja says the best part often comes after the work, when people talk. From what they describe, there was plenty. He asks whether the morning made the neighbourhood feel more familiar. I say it seems to have, though I'm still learning where I fit. “That is normal. You don't have to know everyone in one day.”",
   },
   'saturday-evening-home-reflection': {
-    speaker: 'Narration',
+    speaker: 'Narration', background: 'living-room', day: 'SATURDAY', period: 'EVENING',
     text: "I sit down as Ajji puts another serving bowl on the table and asks if I remember working in the garden with her. I remember a watering can that was too heavy and someone laughing when I spilled half of it. She says that counts. Ajja asks whether the neighbourhood still feels unfamiliar when people speak as though they have known one another for years. I admit it does. “It looks easy when you see them together now,” he says. I haven't seen all the times they had to get used to one another. Then the neighbours' names come up as Ajja and Ajji remember small moments from the morning. I realise I know only a fraction of what each person brought to it. I still don't know them well, but I understand there is more to learn. He says that's enough learning for one Saturday. He asks me to pass the water, and dinner settles into its slower rhythm.",
     choices: [
       { label: 'Ask what the family garden used to look like.', next: 'saturday-evening-garden' },
@@ -2487,11 +2487,11 @@ I put away the things I brought back from the shop and straighten the few items 
     ]
   },
   'saturday-evening-garden': {
-    speaker: 'Narration',
+    speaker: 'Narration', background: 'living-room', day: 'SATURDAY', period: 'EVENING', next: 'sunday-morning',
     text: "I ask what the family garden used to look like. Ajji describes a small patch near the old wall where she grew curry leaves, jasmine and a few vegetables. The children used to treat the watering can as a toy until somebody explained that the plants needed a little water, not a flood. Ajja remembers moving a stone border twice because the first version made it difficult to reach the tap. Their memories disagree about who suggested the change. “You did,” Ajji says. “You said the plants should be easy to water.” Ajja says he only agreed after seeing the first arrangement fail. They both look at me as if I might settle the matter. I refuse to take sides. Ajji says that is probably wise. The old patch is smaller now, but a few plants remain. Ajji says she still checks them when she goes out to hang the washing; they have survived more seasons than she expected.",
   },
   'saturday-evening-neighbours': {
-    speaker: 'Narration',
+    speaker: 'Narration', background: 'living-room', day: 'SATURDAY', period: 'EVENING', next: 'sunday-morning',
     text: "I ask what each of the three neighbours contributed beyond the work itself. Ajja says Ananya kept thinking about how the space would be used after the work was done. Meera noticed what people were doing and asked before taking photographs. Devika made sure the jobs were clear and nobody was quietly assigned more than they had agreed to do. Ajji says those are three useful qualities, though they do not always fit neatly together. She says the neighbourhood needs all three. I ask whether they have known the women for long. They describe small moments rather than giving me a list of biographies: Ananya bringing food to a neighbour after an illness, Meera helping someone recover a lost photograph, Devika reading through a confusing notice before a meeting. None of the stories is dramatic. They are the kinds of things people remember because they made an ordinary day easier.",
   },
 
