@@ -61,8 +61,8 @@ test('due reminders respect the in-game day and period and ignore completed entr
   assert.ok(flags);
   const [morning, , ,] = reminders.getPhoneReminders(flags);
   const completed = reminders.setPhoneReminderCompleted(flags, morning.id, true);
-  assert.deepEqual(reminders.getDuePhoneReminders(completed, 2, 'MORNING').map(item => item.title), ['Anytime task', 'Evening call']);
-  assert.deepEqual(reminders.getDuePhoneReminders(flags, 2, 'EVENING').map(item => item.title), ['Morning walk', 'Anytime task', 'Evening call']);
+  assert.deepEqual(reminders.getDuePhoneReminders(completed, 2, 'MORNING').map(item => item.title), ['Anytime task']);
+  assert.deepEqual(reminders.getDuePhoneReminders(flags, 2, 'EVENING').map(item => item.title), ['Morning walk', 'Evening call', 'Anytime task']);
   assert.deepEqual(reminders.getDuePhoneReminders(flags, 4, 'MORNING').map(item => item.title), ['Tomorrow']);
 });
 
