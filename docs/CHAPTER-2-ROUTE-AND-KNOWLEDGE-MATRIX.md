@@ -1,5 +1,13 @@
 ## C2-71 attendance contract — 29 December 2026
 
+Eligible participants: Ananya, Meera, Devika and Deepa, only if already known and naturally present. Two or more use the full group review; exactly one reports the already-reached temporary decision without implying another resident is present; none means Candy-only observation with no claimed knowledge of the residents' decision. The final exit/reflection follows the same presence state.
+
+Attendance instructions are author-only and excluded from player-facing route count. The full-attendance tokenizer delta is −7 words; arithmetic estimate **72,039 / 72,090 / 72,241**, not a fresh parser run.
+
+---
+
+## C2-71 attendance contract — 29 December 2026
+
 Eligible participants: Ananya, Meera, Devika and Deepa, only if already known and naturally present. Two or more use the full group review; exactly one reports the already-reached temporary decision without implying another resident is present; none means Candy-only observation with no claimed knowledge of the residents' decision. The final exit/reflection must follow the same presence state.
 
 ---
