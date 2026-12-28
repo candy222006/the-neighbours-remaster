@@ -166,7 +166,7 @@ The scene windows were checked against the current resident schedule in `src/wor
 - C2-46: Ananya is at home Tuesday morning. The scene closes with a brief personal exchange about Candy's own room: he has not settled where to keep his laptop, and Ananya encourages him to use the space before deciding how to arrange it. This is not a client consultation or a new room-customisation task; it gives Candy and Ananya a personal point of connection.
 - C2-47: Meera is at the green path Friday morning.
 - C2-48: Tara is at the Nayak home Friday evening.
-- C2-50: Ajji and Ramesh are available at the market Tuesday afternoon. Leela is busy packing the last bundles, so her appearance remains a brief greeting, not an extended conversation.
+- C2-50: Ajji and Ramesh are available at the market Tuesday afternoon. Leela is busy packing the last bundles, so her contribution remains a short working exchange about smaller bundles rather than a prolonged conversation.
 - C2-51: Ananya is at the market Thursday morning.
 - C2-52: Nikhil is serving customers at Corner Café Wednesday afternoon.
 - C2-54: Kavya is at the bakery Sunday afternoon.
