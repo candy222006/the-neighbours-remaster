@@ -1869,3 +1869,18 @@ The earlier conservative spelling pass completed 109 word-level replacements. A 
 ## Choice-cadence consolidation — 29 December 2026
 
 The current runtime now matches the updated high-priority screenplay direction: the Saturday task selector has three genuine tasks, and the Sunday veranda hub has six earned callbacks rather than seventeen separate prompts. The four non-task Saturday follow-ups and twelve detailed Sunday callbacks are preserved in `docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md` for later ordinary interactions or the People journal. The live callback hub retains only the three general neighbour callbacks, one attended-community callback and two grandparents' memory callbacks; all are one-shot and knowledge-gated.
+
+## Latest Chapter One editorial pass — 29 December 2026 (Wednesday route de-duplication)
+
+The Wednesday evening Meera-specific and route-neutral recaps now converge on one shared `wednesday-evening-bakery` beat. The bakery description and invitation are no longer duplicated in both branches. The Meera route identifies her through Candy's description before Srinivasa responds; the route-neutral branch ends without leaving an unanswered question. The route crosswalk and missed-encounter regression test reflect this structure.
+
+An independent source-only calculation using the same visible-choice, positive/negative flag, entry-flag, choice-effect and fallback rules as the route-metrics test currently reports:
+
+- **260 story beats**, all reachable from the prologue.
+- **23,299 words across all visible branches.**
+- **5,956 words on the shortest flag-valid route.**
+- **11,975 words on the longest flag-valid route.**
+- **27,261,005,131,377,819,648,000** complete flag-valid graph routes.
+- No unresolved declared destinations, backward day/period transitions, Kannada Unicode characters or exact repeated long sentences were found by the independent source scan.
+
+These are static source measurements, not a fresh test run, manual playthrough or measured playtime. Latest-head CI remains pending. The full character-specific Romanised Kannada voice pass and representative-route editorial read-through remain open.
