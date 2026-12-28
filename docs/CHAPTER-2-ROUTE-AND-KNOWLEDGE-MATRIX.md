@@ -431,3 +431,7 @@ The C2-01 presence gate now covers individual resident descriptions and the open
 
 C2-12's resident discussion records whether anyone asks to pause the temporary trial; it must not imply that residents have performed a safety assessment or professionally checked the layout. Continued observation is not a safety certification, repair approval or permanent decision. Keep the separate qualified-inspection boundary in Kiran's scenes intact.
 
+## C2-01/C2-12 individual-response presence gate — 28 December 2026
+
+The met-and-present condition applies to every resident-specific line and action, not merely the scene lead, opening description or paired exchanges. In C2-01 it covers the named choice responses and post-choice actions. In C2-12 it covers the mid-scene dialogue, named observations, note-taking and each resident-specific action within all four choice outcomes. If a resident is not known or not present, omit that resident's contribution rather than allowing another resident to inherit it. Generic group discussion is only valid when at least one eligible resident is present; the no-eligible-resident route remains Candy-only. No choice, route flag, outcome meaning or schedule is added.
+
