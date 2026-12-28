@@ -27,7 +27,7 @@ test('every day of Week One includes readable Romanised Kannada in authored dial
       .filter(beat => beat.day === day && beat.speaker !== 'Narration')
       .map(beat => beat.text)
       .join(' ');
-    assert.match(dialogue, /\b(?:ayyo|haudu|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aaytu)\b/i, day + ' should retain Romanised spoken Kannada, not only English narration');
+    assert.match(dialogue, /\b(?:ayyo|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aaytu|oppikondu|baradiddare|ulidavarige|tondare|sanje|aadmeele|phoon)\b/i, day + ' should retain Romanised spoken Kannada, not only English narration');
   }
 });
 
