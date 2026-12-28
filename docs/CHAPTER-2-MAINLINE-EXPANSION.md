@@ -1,3 +1,11 @@
+## C2-70 Kavitha field-notebook character beat — 29 December 2026
+
+Added a 256-word player-facing beat to Kavitha's personal field notebook. She keeps an earlier mistaken plant label visible rather than hiding the correction, explains why a question mark is more honest than an unsupported identification, and describes sketching a plant when taking a specimen would be inappropriate. This deepens her as a curious person outside her teaching and family roles without turning the scene into a lesson or task. Added a regression assertion.
+
+The corrected route counter was executed in isolated V8 against the exact screenplay/parser source: **72,110 shortest / 72,161 representative / 72,312 longest**. Full-attendance/full-cast editorial route estimate; not a timed playthrough. Node tests and CI remain unrun.
+
+---
+
 ## Route counter regex correction — 29 December 2026
 
 Source inspection found double-escaped digit and whitespace tokens in the attendance/missed-scene filtering expressions of `scripts/count-chapter-two-route.mjs`. Corrected the patterns and added a regression test for the exact source escapes.
