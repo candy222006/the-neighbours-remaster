@@ -4619,6 +4619,8 @@ If Candy has met Devika and she is present, she has the slim folder she has been
 
 The lead is selected only from residents who are both already known to Candy and actually present in the square, in this priority order: Ananya, then Meera, then Devika. Other residents may contribute only when their own acquaintance and current-presence conditions are met. Never insert Ananya as a neutral fallback when she has not been met or is not present. If no eligible resident is present, omit all resident-present narration and dialogue; keep this as a Candy-only observation. The major choice becomes an internal reflection on what he thinks matters, and it must not set a resident agreement or imply that he told anyone his view.
 
+When Ananya, Meera and Devika are all known to Candy and present, a gust catches the corner of Ananya's sketchbook. Meera reaches out to stop the page folding over, while Devika presses the folder against the breeze. Ananya says the wind is trying to make the drawing less final. Meera says it may be the only thing allowed to change the page today. Devika replies that if they keep holding it open, they might have to agree on something before the paper escapes. Ananya laughs and says she isn't accepting a deadline from the weather. Meera lets go once the page lies flat; Devika releases the folder. The exchange is brief and familiar, a moment of ease before they return to what each has noticed. Candy shares the laugh, but nobody asks him to decide anything.
+
 Where Ananya and Meera are both known to Candy and both are present, Ananya tilts the sketchbook towards Meera.
 
 **ANANYA:** If I move the bench closer to the tree, the path opens up.
