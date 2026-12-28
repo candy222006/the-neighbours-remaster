@@ -1,3 +1,10 @@
+## Current technical checkpoint — 28 December 2026
+
+- PR #393, **Reflect lane activity memories on later visits**, merged to main as `9888a9ca6b03b219cc109bfe7aa1d093b2e10840`. Exact head `b2ff9d90b42c37e1e5638fe90095400bab402519`; Verify run #52399503627 passed; no review blockers.
+- PR #394 is in progress on `mira/phase6-personal-walk-feedback`. Existing personal walking choice flags from `walk-lane`, `green-walk` and `lake-walk` were not connected to later town-place descriptions. The matching location descriptions now surface those memories, with regression coverage for all six existing choices and cross-location isolation.
+- Phase 6 remains active. The next unresolved roadmap targets are broader time/place/schedule/event consistency and complete later visibility of existing consequences. Do not move to Phase 7 until Phase 6 acceptance is evidenced.
+- PR #393 is technical world-state feedback only; no narrative/dialogue, new activity or save schema was changed. PR #394 follows the same boundary. No manual gameplay or Android-device testing is claimed.
+
 ## Current handoff override — 29 December 2026 (Phase 6 lane-activity continuity in progress)
 
 - **Current main:** PR #392 is merged at `083ef848843a3acf072aa5110eb87de6cd1587bf`; it adds Phase 6 persistent-save recovery coverage. Its exact-head PR verification passed; the subsequent main push verification was still running when this task began.
