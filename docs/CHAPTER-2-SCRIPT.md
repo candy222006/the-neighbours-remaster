@@ -5268,6 +5268,10 @@ If I spoke with Amma and Nandini on the call, I remember that Nandini was compar
 
 If I visited the Shetty home while Kabir was building his model, I remember that he left the bus-stop question open. He could test the turning space, but he had not decided where people should wait. It was his model, and he could change it.
 
+**C2-67 Lake Lights Evening callback — include only if Candy attended C2-67; otherwise omit this paragraph:**
+
+If I went to the lake with Ajja and Ajji, I remember the lamps set back from the water and the small groups sharing the path. The evening was a gathering, not a performance; when we left, the lake was still there in its ordinary darkness.
+
 **C2-65 Monsoon Welcome Market callback — include only if Candy attended C2-65; otherwise omit this paragraph:**
 
 If I walked through the Monsoon Welcome Market, I remember the stalls under the awnings and how the town felt busier without becoming unfamiliar. Isha and Tara were still arguing about notebooks, and the vendors carried on greeting the next people who arrived.
