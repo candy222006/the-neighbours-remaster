@@ -1,3 +1,11 @@
+## C2-79 Ananya paper-bridge knowledge gate — 29 December 2026
+
+Extended the C2-79 continuity fallback: if Candy missed both C2-46 and C2-77, Ananya introduces the children's paper-bridge school project before mentioning its road extension. The familiar "another engineering project" question remains for players who attended either earlier scene. Added a regression assertion for the missed-both path.
+
+Author-only variation; no selected-path word-count change or new child identity/task.
+
+---
+
 ## C2-77 missed-scene context recovery — 29 December 2026
 
 Added an explicit C2-46-missed variation to Ananya's paper-bridge scene. If Candy attended C2-46, the familiar "has the bridge survived?" question remains. If he missed it, Ananya introduces the children's school project and Candy asks what they are testing; the earlier offscreen call is not assumed. Added a regression assertion for the alternate exchange.
