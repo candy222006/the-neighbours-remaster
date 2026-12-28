@@ -29,7 +29,7 @@ The earlier route test did not fully simulate positive requiresFlag eligibility.
 - The Saturday task selector has **three actual tasks**. The Sunday veranda hub has **six earned one-shot callbacks** plus its three independent closing responses.
 - Four non-task Saturday follow-ups and twelve detailed Sunday callbacks are preserved in docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md for later ordinary interactions or the People journal.
 - The route-metrics test now simulates positive and negative story flags, entry flags, choice effects and the renderer's next-beat fallback. **Fresh route-word counts and route counts are pending** because no Actions run is available for the latest PR head. Do not reuse the 28 December metrics as current.
-- The previous 109 conservative Romanised Kannada/English-loanword replacements remain in the runtime; the current source scan finds zero Kannada-script characters.
+- The earlier 109 conservative Romanised Kannada/English-loanword replacements remain, followed by a second normalization pass for simpler spoken forms (`ee`, `aytu`, `ayta`, `hogona`, `beda`, `sasive`, `kanstide`) and standard English loanwords (`gloves`, `biscuit`, `sorry`, `Hi`). The current source scan finds zero Kannada-script characters.
 - PR #371 remains open/draft/unmerged. The latest head has no pull_request or push Actions run; the earlier successful run predates these changes. No Android-device playthrough or measured playtime is claimed.
 
 ## Chapter-length target
