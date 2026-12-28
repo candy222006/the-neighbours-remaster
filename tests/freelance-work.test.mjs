@@ -60,7 +60,7 @@ test('each rotating task has a distinct three-step workflow suited to its brief'
     assert.ok(task.steps.every(step => step.title.trim() && step.detail.trim()));
   }
   assert.match(getFreelanceTask(0).steps[1].detail, /spelling, punctuation/);
-  assert.match(getFreelanceTask(1).steps[0].detail, /heading levels/);
+  assert.match(getFreelanceTask(1).steps[0].detail, /consistent levels/);
   assert.match(getFreelanceTask(2).steps[0].detail, /related details/);
 });
 
