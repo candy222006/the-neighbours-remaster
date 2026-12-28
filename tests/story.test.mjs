@@ -1721,12 +1721,15 @@ test('weekly NPC schedules use known places, non-overlapping time slots and beli
   }
 });
 
-test('Friday Appa call carries both closing points into one natural response', () => {
+test('Friday Appa call carries both closing points into a speaker-attributed response', () => {
   const call = story['friday-call-appa'];
+  const reply = story['friday-call-appa-response'];
   assert.match(call.text, /give his regards to Ajja and Ajji/i);
-  assert.match(call.text, /pass on his regards and try to enjoy the time instead of rushing/i);
-  assert.equal(call.next, 'saturday-morning');
+  assert.equal(call.next, 'friday-call-appa-response');
   assert.equal(call.choices, undefined, 'the two old replies led to the same scene and had no distinct consequence');
+  assert.equal(reply.speaker, 'Candy');
+  assert.match(reply.text, /pass on his regards and try to enjoy the time instead of rushing/i);
+  assert.equal(reply.next, 'saturday-morning');
 });
 
 test('Friday family video calls give Lakshmi and Nandini distinct optional follow-up scenes', () => {
