@@ -1,3 +1,9 @@
+## C2-72 Arjun callback alignment — 29 December 2026
+
+Adjusted Candy's reference to Arjun's Chapter One advice: he now remembers Arjun telling him to enjoy the slower pace while he has it, rather than claiming Arjun gave the same specific advice about replacing an old game. Added a regression assertion. This ties the callback to the actual Week One family conversation.
+
+---
+
 ## C2-84 book-state note and chronology language — 29 December 2026
 
 Aligned C2-84's final continuity note with the two physical retrieval paths: drawer if C2-62 was attended, bag if missed; in either path the book moves to the shelf. Added regression assertions for both paths. Also corrected the final C2-14 reflection from "two weeks nearby" to "three weeks nearby" and removed the last stale two-week phrasing from the chapter opening. The screenplay now consistently describes the 15 June–6 July span as three weeks.
