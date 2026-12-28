@@ -530,6 +530,23 @@ test('Sunday family and closing scenes separate spoken replies from shared narra
   assert.match(chapterOneStory['sunday-home-kitchen'].text, /I ask whether Sunday lunch is always this elaborate/i);
 });
 
+test('Sunday optional neighbour scenes keep Candy POV actions out of character dialogue panels', () => {
+  for (const id of [
+    'sunday-ananya-personal', 'sunday-meera-personal', 'sunday-devika-personal',
+    'sunday-family-call-nandini', 'sunday-family-call-arjun',
+    'sunday-family-call-amma', 'sunday-family-call-appa',
+    'sunday-grandfather-memory-callback', 'sunday-grandmother-memory-callback',
+    'sunday-ananya-hobby', 'sunday-meera-private-archive', 'sunday-devika-reading',
+    'sunday-ananya-work-detail', 'sunday-meera-photo-detail', 'sunday-meera-print-detail',
+    'sunday-devika-reading-detail', 'sunday-devika-free-day'
+  ]) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains action or multiple speakers');
+  }
+  assert.equal(chapterOneStory['sunday-ananya-routine-detail'].speaker, 'Ananya');
+  assert.match(chapterOneStory['sunday-family-call-amma'].text, /I tell her it is strange at first/i);
+  assert.match(chapterOneStory['sunday-meera-personal'].text, /I find Meera sorting/i);
+});
+
 test('tea-stall regulars are named and differentiated by their everyday work', () => {
   const first = chapterOneStory['tuesday-regulars'];
   const followup = chapterOneStory['tuesday-regulars-chat'];
