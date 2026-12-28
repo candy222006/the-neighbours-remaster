@@ -19,9 +19,10 @@ test('phone call history includes only completed family calls in newest-first or
     { id: '3', date: 'WEDNESDAY', period: 'AFTERNOON', category: 'personal', title: 'A call with Akka', body: 'Second call.' },
     { id: '4', date: 'THURSDAY', period: 'MORNING', category: 'personal', title: 'A little time at the town square', body: 'An activity.' },
     { id: '5', date: 'FRIDAY', period: 'EVENING', category: 'personal', title: 'A call with Appa', body: 'Third call.' },
-    { id: '6', date: 'SATURDAY', period: 'NIGHT', category: 'personal', title: 'A call with Arjun', body: 'Fourth call.' }
+    { id: '6', date: 'SATURDAY', period: 'NIGHT', category: 'personal', title: 'A call with Arjun', body: 'Fourth call.' },
+    { id: '7', date: 'SUNDAY', period: 'AFTERNOON', category: 'personal', title: 'A video call with Amma', body: 'An invited video-call scene.' }
   ];
-  assert.deepEqual(getPhoneCallHistory(entries).map(entry => entry.id), ['6', '5', '3', '1']);
+  assert.deepEqual(getPhoneCallHistory(entries).map(entry => entry.id), ['7', '6', '5', '3', '1']);
 });
 
 test('phone call history does not mutate the saved journal order', async () => {
@@ -46,7 +47,14 @@ test('phone Calls app is connected to existing family call actions and journal h
   }
   assert.match(main, /personal-call-raghav/);
   assert.match(main, /personal-call-arjun/);
-  assert.match(main, /openFamilyCall\(contact\.character\)/);
+  assert.match(main, /openFamilyCall\(contact\.character, 'voice'\)/);
+  assert.match(main, /openFamilyCall\(contact\.character, 'video'\)/);
   assert.match(main, /renderPhoneCalls\(\)/);
   assert.match(main, /recordJournalEntry\('personal', event\.title, choice\.response\)/);
+  assert.match(main, /getVideoCallInvitation\(checkIns, contact\.character\)/);
+  assert.match(main, /family-call-presentation/);
+  assert.match(main, /category: 'personal',\s*completeFlag: isVideo/);
+  assert.match(main, /No live camera feed or microphone connection/);
+  assert.match(main, /VIDEO CALL · INVITE NEEDED/);
+  assert.match(main, /if \(event\.completeFlag && !state\.flags\.includes\(event\.completeFlag\)\)/);
 });

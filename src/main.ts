@@ -18,6 +18,7 @@ import { getChapterTwoCloseEvent } from './story/chapter-two-close';
 import { getFamilyCallArcEvent } from './story/arcs/family';
 import { getFamilyCheckIns, type FamilyCheckIn, type FamilyCheckInCharacter } from './story/family-checkins';
 import { getPhoneCallHistory } from './world/phone-calls';
+import { getVideoCallInvitation } from './world/video-calls';
 import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhoneReminders, setPhoneReminderCompleted, updatePhoneReminder, type PhoneReminder, type PhoneReminderPeriod } from './world/phone-reminders';
 import { getDailySocialExchange } from './world/social-dialogue';
 import { canJoinAmbientConversation, resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
@@ -153,7 +154,7 @@ app.innerHTML = `
     <div class="modal home-exploration-modal" id="home-exploration-modal" hidden><section class="home-exploration-card" role="dialog" aria-modal="true" aria-labelledby="home-room-title"><header><div><span class="map-eyebrow" id="home-house-label">GRANDPARENTS’ HOME · ROOM EXPLORATION</span><h2 id="home-room-title">The living room</h2><p id="home-room-subtitle">THE HEART OF THE HOUSE</p></div><button type="button" data-close="home-exploration-modal" aria-label="Leave the house exploration">×</button></header><nav class="home-room-nav" id="home-room-nav" aria-label="Rooms in the house"></nav><div class="home-room-layout" id="home-room-layout"><div class="home-room-art room-living-room" id="home-room-art" role="group" aria-label="Interactive room illustration"><div class="home-room-hotspots" id="home-room-hotspots"></div><div class="home-room-pets" id="home-room-pets" aria-label="Household pets in this room"></div></div><aside class="home-room-info"><span class="map-eyebrow">THIS ROOM</span><p id="home-room-description"></p><div id="neighbour-home-hotspots" class="neighbour-home-hotspot-list" hidden></div><div id="neighbour-home-story" class="neighbour-home-story" hidden></div><div class="home-object-detail"><span class="map-eyebrow">OBJECT / AREA</span><h3 id="home-hotspot-name">Choose something to look at</h3><p id="home-hotspot-detail" aria-live="polite">Select an object in the room to see what catches your attention.</p><div id="home-hotspot-actions" class="home-hotspot-actions"></div></div></aside></div><footer><span>TAKE YOUR TIME · THE HOUSE REMEMBERS</span><button type="button" data-close="home-exploration-modal">BACK TO THE DAY</button></footer></section></div>
     <div class="modal wardrobe-modal" id="wardrobe-modal" hidden><section class="modal-card wardrobe-card" role="dialog" aria-modal="true" aria-labelledby="wardrobe-title"><header><div><span class="map-eyebrow">CANDY’S BEDROOM · PERSONAL WARDROBE</span><h2 id="wardrobe-title">Your wardrobe</h2></div><button type="button" data-close="wardrobe-modal" aria-label="Close wardrobe">×</button></header><p id="wardrobe-current" class="wardrobe-current" aria-live="polite"></p><p class="small-note wardrobe-intro">Choose a complete outfit. Changing clothes is free and does not use part of the day. Previews describe the garments without showing a third-person avatar.</p><div id="wardrobe-outfits" class="wardrobe-outfits"></div><footer><span>YOUR CLOTHES · YOUR CHOICE</span><button type="button" data-close="wardrobe-modal">BACK TO THE ROOM</button></footer></section></div>
     <div class="modal computer-modal" id="computer-modal" hidden><section class="computer-shell" role="dialog" aria-modal="true" aria-labelledby="computer-title"><header><div><span class="map-eyebrow">CANDY’S DESKTOP · OFFLINE WORKSPACE</span><h2 id="computer-title">Personal computer</h2></div><button type="button" data-close="computer-modal" aria-label="Close computer">×</button></header><div class="computer-toolbar"><span id="computer-status">DESKTOP · READY</span><button type="button" id="computer-back-button" hidden>← DESKTOP</button></div><div class="computer-desktop" id="computer-desktop"></div><section class="computer-app-view" id="computer-app-view" hidden><div id="computer-app-content"></div></section><footer><span>LOCAL FILES · NO INTERNET CONNECTION REQUIRED</span><button type="button" data-close="computer-modal">CLOSE COMPUTER</button></footer></section></div>
-    <div class="modal personal-activity-modal" id="personal-activity-modal" hidden><section class="modal-card personal-activity-card" role="dialog" aria-modal="true" aria-labelledby="personal-activity-title"><header><div><span class="map-eyebrow">CANDY · PERSONAL TIME</span><h2 id="personal-activity-title"></h2></div><button type="button" data-close="personal-activity-modal" aria-label="Close personal activity">×</button></header><p id="personal-activity-text"></p><div id="personal-activity-choices" class="personal-activity-choices"></div><footer>YOUR TIME · YOUR CHOICE</footer></section></div>
+    <div class="modal personal-activity-modal" id="personal-activity-modal" hidden><section class="modal-card personal-activity-card" role="dialog" aria-modal="true" aria-labelledby="personal-activity-title"><header><div><span class="map-eyebrow" id="personal-activity-context">CANDY · PERSONAL TIME</span><h2 id="personal-activity-title"></h2></div><button type="button" data-close="personal-activity-modal" aria-label="Close personal activity">×</button></header><section id="family-call-presentation" class="family-call-presentation" hidden aria-live="polite" aria-label="Family call details"><div class="family-call-avatar" id="family-call-avatar" aria-hidden="true"></div><div class="family-call-meta"><span id="family-call-mode"></span><strong id="family-call-contact"></strong><small id="family-call-status"></small></div><p id="family-call-note"></p></section><p id="personal-activity-text"></p><div id="personal-activity-choices" class="personal-activity-choices"></div><footer>YOUR TIME · YOUR CHOICE</footer></section></div>
     <div class="modal character-arc-modal" id="character-arc-modal" hidden><section class="modal-card character-arc-card" role="dialog" aria-modal="true" aria-labelledby="character-arc-title"><header><div><span class="map-eyebrow" id="character-arc-speaker">A NEIGHBOURHOOD STORY</span><h2 id="character-arc-title"></h2></div><button type="button" data-close="character-arc-modal" aria-label="Close story moment">×</button></header><p id="character-arc-text"></p><div id="character-arc-choices" class="character-arc-choices"></div><footer>YOUR CHOICE WILL BE REMEMBERED</footer></section></div>
     <div class="modal inspection-modal" id="interaction-modal" hidden><article class="inspection-card" role="dialog" aria-modal="true" aria-labelledby="inspection-title"><div class="inspection-kicker">A CLOSER LOOK</div><header><h2 id="inspection-title"></h2><button type="button" data-close="interaction-modal" aria-label="Close inspection">×</button></header><p id="inspection-detail"></p><div class="inspection-footer"><span>THE NEIGHBOURS · FIELD NOTES</span><button type="button" class="inspection-done" data-close="interaction-modal">BACK TO SCENE</button></div></article></div>
     <div class="modal town-map-modal" id="town-map-modal" hidden><div class="modal-card town-map-card" role="dialog" aria-modal="true" aria-labelledby="town-map-title"><header><div><span class="map-eyebrow">COASTAL KARNATAKA · FIELD GUIDE</span><h2 id="town-map-title">Around the neighbourhood</h2></div><button data-close="town-map-modal" aria-label="Close map">×</button></header><p class="small-note map-intro">A growing map of familiar corners, neighbourhood homes and places discovered during the story.</p><div class="town-map-layout"><div class="town-map-art" id="town-map-art" aria-label="Illustrated neighbourhood map"><div class="map-water"></div><div class="map-greenbelt"></div><div class="map-road map-road-main"></div><div class="map-road map-road-side"></div><div class="map-road map-road-lane"></div><span class="map-label map-label-north">NORTH</span><span class="map-label map-label-water">LAKE & GREENBELT</span><div id="town-map-pins"></div></div><aside class="map-location-panel"><span class="map-eyebrow">PLACE DETAILS</span><h3 id="map-location-name">Grandparents’ home</h3><span id="map-location-type" class="map-location-type">HOME</span><p id="map-location-description"></p><div class="map-current-note" id="map-current-note">YOU ARE HERE</div><button class="visit-location-button" id="visit-location-button" type="button" hidden>ENTER PLACE <span>→</span></button></aside></div><div class="map-directory-heading"><strong>PLACES IN THE FIRST WEEK</strong><span>Select a pin to learn more</span></div><div class="map-directory" id="map-directory"></div><p class="map-footnote">Choose a place to see its details. Neighbour homes can be visited when a resident is home and free; private rooms still require an invitation.</p></div></div>
@@ -409,32 +410,47 @@ function renderPhone(): void {
   updatePhoneBadge();
 }
 type PhoneFamilyCallCharacter = FamilyCheckInCharacter | 'raghav' | 'arjun';
+type PhoneCallMode = 'voice' | 'video';
 
-function openFamilyCall(character: PhoneFamilyCallCharacter): void {
+function openFamilyCall(character: PhoneFamilyCallCharacter, mode: PhoneCallMode = 'voice'): void {
   const activity = getPersonalActivityEvent('family-call');
   if (!activity) return;
-  const callDetails: Record<PhoneFamilyCallCharacter, { title: string; flag: string }> = {
-    lakshmi: { title: 'A call with Amma', flag: 'personal-call-lakshmi' },
-    raghav: { title: 'A call with Appa', flag: 'personal-call-raghav' },
-    nandini: { title: 'A call with Akka', flag: 'personal-call-nandini' },
-    arjun: { title: 'A call with Arjun', flag: 'personal-call-arjun' }
+  const callDetails: Record<PhoneFamilyCallCharacter, { title: string; flag: string; name: string }> = {
+    lakshmi: { title: 'A call with Amma', flag: 'personal-call-lakshmi', name: 'Amma' },
+    raghav: { title: 'A call with Appa', flag: 'personal-call-raghav', name: 'Appa' },
+    nandini: { title: 'A call with Akka', flag: 'personal-call-nandini', name: 'Akka' },
+    arjun: { title: 'A call with Arjun', flag: 'personal-call-arjun', name: 'Arjun' }
   };
   const details = callDetails[character];
   const baseChoice = activity.choices.find(choice => choice.flag === details.flag);
   if (!baseChoice) return;
-  const latest = character === 'lakshmi' || character === 'nandini'
-    ? getFamilyCheckIns(getObjectiveDayIndex()).filter(message => message.character === character).at(-1)
-    : undefined;
+  const checkIns = character === 'lakshmi' || character === 'nandini'
+    ? getFamilyCheckIns(getObjectiveDayIndex()).filter(message => message.character === character)
+    : [];
+  const latest = checkIns.at(-1);
+  const invitation = mode === 'video' && (character === 'lakshmi' || character === 'nandini')
+    ? getVideoCallInvitation(checkIns, character)
+    : null;
+  if (mode === 'video' && !invitation) {
+    toast('A video call is available only when the latest family check-in invites one.');
+    return;
+  }
+  const selected = mode === 'video' ? invitation : latest;
+  const isVideo = mode === 'video';
   const event: PersonalActivityEvent = {
     ...activity,
-    title: details.title,
-    text: character === 'lakshmi'
-      ? 'You call Amma. She answers after the second ring, and the familiar rhythm settles in almost immediately. She has been going about her day, but she makes time to hear your voice. ' + (latest?.prompt ?? 'She asks how you are settling in.')
-      : character === 'nandini'
-        ? 'You call Nandini. She answers with a half-finished thought, then laughs and starts again. There is no formal reason for the call; you are both simply making room for each other in the day. ' + (latest?.prompt ?? 'She asks what you have been doing.')
-        : activity.text,
-    choices: latest
-      ? latest.replies.map(reply => ({ label: reply.label, response: reply.response, flag: details.flag }))
+    title: isVideo ? 'A video call with ' + details.name : details.title,
+    category: 'personal',
+    completeFlag: isVideo ? 'personal-video-call-' + character : activity.completeFlag,
+    text: isVideo
+      ? 'You open an illustrated video-call scene with ' + details.name + '. ' + (selected?.prompt ?? 'You make time to catch up.')
+      : character === 'lakshmi'
+        ? 'You call Amma. She answers after the second ring, and the familiar rhythm settles in almost immediately. She has been going about her day, but she makes time to hear your voice. ' + (latest?.prompt ?? 'She asks how you are settling in.')
+        : character === 'nandini'
+          ? 'You call Nandini. She answers with a half-finished thought, then laughs and starts again. There is no formal reason for the call; you are both simply making room for each other in the day. ' + (latest?.prompt ?? 'She asks what you have been doing.')
+          : activity.text,
+    choices: selected
+      ? selected.replies.map(reply => ({ label: reply.label, response: reply.response, flag: details.flag }))
       : [baseChoice]
   };
   openPersonalActivity(event);
@@ -444,29 +460,48 @@ function openFamilyCall(character: PhoneFamilyCallCharacter): void {
 function renderPhoneCalls(): void {
   const container = $('#phone-calls-content');
   container.innerHTML = '';
-  const contacts = document.createElement('section');
-  contacts.className = 'phone-call-contacts';
-  for (const contact of [
+  const contacts = [
     { character: 'lakshmi' as const, name: 'Amma · Lakshmi', detail: 'Your mother' },
     { character: 'raghav' as const, name: 'Appa · Raghav', detail: 'Your father' },
     { character: 'nandini' as const, name: 'Akka · Nandini', detail: 'Your older sister' },
     { character: 'arjun' as const, name: 'Arjun Rao', detail: 'Your older brother' }
-  ]) {
+  ];
+  const checkIns = getFamilyCheckIns(getObjectiveDayIndex());
+  for (const contact of contacts) {
     const card = document.createElement('article');
     card.className = 'phone-private-thread phone-call-contact';
     const heading = document.createElement('strong');
     heading.textContent = contact.name;
     const detail = document.createElement('p');
     detail.textContent = contact.detail;
+    const actions = document.createElement('div');
+    actions.className = 'phone-call-actions';
     const call = document.createElement('button');
     call.type = 'button';
     call.className = 'phone-family-call';
-    call.textContent = 'CALL ' + ({ lakshmi: 'AMMA', raghav: 'APPA', nandini: 'AKKA', arjun: 'ARJUN' }[contact.character]);
-    call.addEventListener('click', () => openFamilyCall(contact.character));
-    card.append(heading, detail, call);
-    contacts.append(card);
+    call.textContent = 'VOICE CALL';
+    call.addEventListener('click', () => openFamilyCall(contact.character, 'voice'));
+    actions.append(call);
+    if (contact.character === 'lakshmi' || contact.character === 'nandini') {
+      const invitation = getVideoCallInvitation(checkIns, contact.character);
+      const video = document.createElement('button');
+      video.type = 'button';
+      video.className = 'phone-family-call phone-video-call';
+      video.textContent = invitation ? 'VIDEO CALL' : 'VIDEO CALL · INVITE NEEDED';
+      video.disabled = !invitation;
+      video.title = invitation
+        ? 'The latest family check-in invited a video call.'
+        : 'Available only when the latest family check-in invites a video call.';
+      video.addEventListener('click', () => openFamilyCall(contact.character, 'video'));
+      actions.append(video);
+    }
+    card.append(heading, detail, actions);
+    container.append(card);
   }
-  container.append(contacts);
+  const note = document.createElement('p');
+  note.className = 'phone-privacy-note';
+  note.textContent = 'Calls use the existing family conversation choices. Video-call scenes appear only after an explicit invitation in the latest family check-in. These are illustrated story interactions, not live audio or video connections.';
+  container.append(note);
 
   const heading = document.createElement('h3');
   heading.className = 'phone-calls-heading';
@@ -3995,6 +4030,21 @@ function renderComputerFile(container: HTMLElement, file: typeof COMPUTER_FILES[
 
 function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true): void {
   $('#personal-activity-title').textContent = event.title;
+  const isFamilyCall = event.id === 'family-call';
+  $('#personal-activity-context').textContent = isFamilyCall ? 'PHONE · FAMILY CALL' : 'CANDY · PERSONAL TIME';
+  const callPresentation = $('#family-call-presentation');
+  callPresentation.hidden = !isFamilyCall;
+  if (isFamilyCall) {
+    const isVideoCall = event.title.startsWith('A video call with ');
+    const contactName = event.title.replace(/^A (?:video )?call with /, '');
+    $('#family-call-avatar').textContent = contactName === 'Amma' ? 'A' : contactName === 'Appa' ? 'R' : contactName === 'Akka' ? 'N' : 'AR';
+    $('#family-call-mode').textContent = isVideoCall ? 'ILLUSTRATED VIDEO CALL' : 'VOICE CALL';
+    $('#family-call-contact').textContent = contactName;
+    $('#family-call-status').textContent = isVideoCall ? 'INVITATION-BASED STORY SCENE' : 'FAMILY CONVERSATION';
+    $('#family-call-note').textContent = isVideoCall
+      ? 'A visual story presentation using authored conversation choices. No live camera feed or microphone connection.'
+      : 'A story-led phone conversation using authored choices. No live audio connection.';
+  }
   $('#personal-activity-text').textContent = event.text;
   const choices = $('#personal-activity-choices');
   choices.innerHTML = '';
@@ -4010,6 +4060,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
           state.history.push('Candy — ' + event.title);
           state.history.push('You chose: ' + choice.label);
           state.history.push(choice.response);
+          if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
           recordJournalEntry('personal', event.title, choice.response);
           save(true);
           $('#personal-activity-modal').hidden = true;
