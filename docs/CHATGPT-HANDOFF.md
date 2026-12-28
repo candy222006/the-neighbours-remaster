@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 29 December 2026 (C2-78 Kabir recovery)
+
+- Added first-meeting recovery to C2-78 if Candy missed both C2-20 and optional C2-41. Kabir introduces himself before showing the movable bus-stop card and sets the existing `met-kabir` flag/first-meeting memory. If either earlier scene was attended, omit the introduction.
+- Screenplay commit: `6a8f887604b951cf8073421e3978207b006dba42`; screenplay blob: `d4287a370bb82b71a2d811e87ff3210c2fdf8400`.
+- No new flag, scene, choice or route. The author-only recovery is excluded from selected-path word totals; recovery exclusions rise to **19 blocks / 1,099 words**. Current arithmetic route estimate remains **72,036 / 72,087 / 72,238** after the earlier −283 common-prose edit; no fresh parser run or CI result is claimed.
+- Continue Chapter Two's full continuity/progression audit. No Chapter Three, Mira systems review, merge/rebase or APK work.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (late Chapter Two polish)
 
 - Tightened C2-71 by removing repeated explanatory passages while preserving the resident disagreement, the selected C2-28 outcome, the passerby's notice question and the final limited decision.
