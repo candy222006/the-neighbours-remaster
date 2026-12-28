@@ -49,6 +49,7 @@ import { getHomeKeepsake, getLatestPhonePhoto, isSameHomeKeepsakePhoto, replaceH
 import { getHomeHotspotTimeDetail } from './world/home-room-context';
 import { getOutdoorPlaceBackground, getOutdoorWeatherDetail, getOutdoorWeatherEffect } from './world/outdoor-weather';
 import { getOutdoorActivityEvent } from './world/outdoor-activity-loop';
+import { getTownSquareActivityEvent } from './world/town-square-activity-loop';
 import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation, recordOutdoorObservation } from './world/outdoor-interactions';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
@@ -3554,7 +3555,9 @@ function renderDailyLife(): void {
     button.addEventListener('click', () => {
       const personalEvent = activity.id === 'green-walk'
         ? getOutdoorActivityEvent({ day, period, weather: weather.condition, people: localPeople })
-        : getPersonalActivityEvent(activity.id);
+        : activity.id === 'square-visit'
+          ? getTownSquareActivityEvent({ day, period, weather: weather.condition, peoplePresent: localPeople.filter(person => person.status === 'around' || person.status === 'busy').length })
+          : getPersonalActivityEvent(activity.id);
       if (personalEvent) {
         openPersonalActivity(personalEvent);
         return;
