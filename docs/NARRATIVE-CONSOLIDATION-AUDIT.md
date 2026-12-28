@@ -314,7 +314,7 @@ The mainline candidate `C7-M01` should be reconciled with C7-18, not added as an
 
 ### Chapter One
 
-Chapter One has 264 runtime beats and Monday–Sunday route crosswalks against all current runtime scene keys. The structural graph audit records 23,654 all-branch words, a 5,415-word shortest declared path and a 12,923-word longest declared path. The longest figure is a theoretical upper bound because positive flag eligibility is not simulated. These numbers are not playtime measurements. Chapter One is not an eight-hour route.
+Chapter One currently has 259 runtime beats. A source-derived flag-aware scan using the same traversal rules as the route test finds 23,356 all-branch player-visible words, a 5,956-word shortest route and an 11,965-word longest route. All 259 beats are reachable, with no missing destinations or backward calendar transitions. These are static source counts, not a test run or playtime measurement; exact-head CI remains pending. Chapter One is an introduction week, not an eight-hour route.
 
 ### Chapter Two
 
@@ -765,3 +765,14 @@ The handoff question about a possible follow-through after C2-51 was checked aga
 ## Chapter One choice-count clarification — 28 December 2026
 
 The prologue motivation is **central story choice 1 of the four-choice Chapter One editorial target**, not a fifth choice. The remaining three are Saturday contribution, Saturday support response and Sunday closing reflection. Earlier notes saying the four existing choices remained unchanged were imprecise; they refer to the four-choice target after the prologue was included. The prologue motivation remains a framing lens, not a personality diagnosis or route gate.
+
+
+## Chapter One current runtime and continuity update — 29 December 2026
+
+The Chapter One route audit has been refreshed against the current branch. New games enter the implemented prologue, choose one motivation lens and then reach the existing Monday-afternoon arrival. Existing saves keep their saved scene. The current runtime contains 259 beats; the source-derived flag-aware scan finds all 259 reachable, no missing destinations, and no backward calendar transitions. Current word counts are 23,356 across all player-visible branches, 5,956 on the shortest route and 11,965 on the longest. These counts are not CI results or measured playtime.
+
+The four central Chapter One story choices are now defined as the prologue motivation lens, Saturday resident-led contribution, Saturday group-support response and Sunday closing reflection. The Friday/Saturday gathering decision and Sunday family/solo/home decision remain activity/attendance choices. The broad 25-beat dialogue-menu conversion was reversed because 22 alternatives contained distinct information or player agency; those choices remain interactive. Three low-stakes Saturday neighbour exchanges remain flowing CONTINUE scenes.
+
+Continuity corrections in this pass remove an unimplemented next-day gate-repair promise, remove a next-day dosa-batter commitment that had no corresponding activity, and clarify that Devika's watering rota is a draft pending confirmation of days. The Sunday community callback is earned only by attending Saturday and does not assume the optional Tuesday tea-stall conversation. The prologue motivation callback sketch in the screenplay is future material only; the current runtime records the selected flag and pays it off in the immediate branch.
+
+The Romanised Kannada normalization pass is guarded by spelling tests, the word-boundary regex in the voice test is corrected, and the runtime source scan finds no Kannada Unicode. Exact-head CI remains pending because the latest PR head has no Actions run. This update is a source/editorial audit, not a manual Android playthrough.
