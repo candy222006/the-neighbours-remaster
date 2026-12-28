@@ -1273,25 +1273,14 @@ It occurs to me that a meeting can be useful and still be a poor record of what 
 
 The note does not say Kavitha and Sandeep oppose the trial. It does not say they support every part of it. It gives the residents a more accurate description: they know what is being tried, they can use the space, and they have not agreed to anything beyond that.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I read the notice once more. It explains what is currently being tested, but it does not pretend that everyone has approved it. Someone arriving late can understand the present arrangement without reconstructing every earlier conversation. The blank review-date space remains blank; nobody has filled it in merely to make the page look complete.
 
-- **Treat it as a reminder that absence is not consent.**  
-  I understand that the residents can continue the temporary trial without claiming everyone has approved it. The note does not undo the work already done; it prevents the work from being described too confidently.
+The contact line is limited to what has actually been agreed. There is no new coordinator, group chat or promise that someone will always be available. The note does not ask for another meeting. A different time might help some people and exclude others, and the residents can keep the information visible while people raise concerns through ordinary conversations.
 
-- **Treat it as a request for clearer information.**  
-  I notice that the notice should explain what is currently being tested, not require people to reconstruct the earlier discussion. Someone arriving late should be able to understand the present arrangement without needing a full account of every conversation.
+I think about the difference between being included in a discussion and being expected to attend one. The trial can continue without claiming that absence is consent. It can also continue without making me its messenger. The residents can decide what to do with the information; I do not need to organise a response.
 
-- **Wonder whether the residents should arrange another meeting.**  
-  I consider it, then look at the note again. It does not ask for another meeting. A different time might help some people and exclude others. The residents can keep the information visible and let people raise concerns when they naturally meet.
+The notice remains pinned beside the trial description. It does not create a new process. It simply makes clear that people can have their own schedules and still care about what happens in a shared place. As I leave the square, the page is still there for the next person who wants to understand what is happening.
 
-- **Leave the note where it is and continue on.**  
-  The message has been seen. I do not need to become its messenger or organise a response. The residents can decide what to do with the information.
-
-I read the notice once more. It still has a blank review-date space. Nobody has filled it in merely to make the page look complete. The contact line is also limited to what has actually been agreed; there is no new coordinator, group chat or promise that someone will always be available.
-
-The note remains pinned beside the trial notice. It does not create a new process. It simply makes clear that people can have their own schedules and still care about what happens in a shared place.
-
-As I leave the square, I think about the difference between being included in a conversation and being expected to attend one. The residents may need to speak again, but the next conversation does not have to be the only way to understand what has happened so far.
 
 **Continuity and consequence:** Kavitha and Sandeep's note is a written contribution, not a meeting or a request for Candy to respond. Their absence must not be recorded as agreement or opposition. Do not create a group chat, new contact channel, coordinator, meeting obligation or volunteer duty from this scene.
 
@@ -1326,25 +1315,14 @@ The bench is a little farther along. Its legs are dry, though the ground around 
 
 I think about the drawings Ananya showed me. A dry plan can show the width of a route and the position of a bench. It cannot show exactly how water will travel after a particular shower. The photograph Meera considered taking could record the wet patch, but it could not explain its cause. A single observation can be useful without being a complete answer.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I look at the wet patch once more before leaving. It has begun to shrink at the edges, though water still runs along the shallow groove. I note the location and the time in my head, along with the fact that it rained earlier. I do not know whether the paving is uneven or whether the water is simply following the lowest part of the surface.
 
-- **Record the wet patch as a separate observation.**  
-  I make a note of the location, the time and the fact that it rained earlier. I do not write that the drainage is faulty or that the paving is unsafe. The note describes what I can actually see.
+I take the wider dry approach rather than stepping through the water to prove the route is usable. The square remains open, but the best path through it has changed for this hour. A dry afternoon cannot tell the residents everything about a rainy one; at the same time, one shower is not a complete picture.
 
-- **Treat the wet route as a reason to avoid crossing it for now.**  
-  I take the wider dry approach and leave the wet section alone. The route is still usable, but I do not need to prove that by stepping through the water.
+At the entrance, the bench is still where it was. Someone has left enough room to pass, but I cannot tell whether the same would be true if two people approached from opposite directions while the ground was wet. The water may be gone by evening. That does not make the observation useless; it means the conditions have changed.
 
-- **Remember that the trial should be observed in more than one kind of weather.**  
-  A dry afternoon cannot tell the residents everything about a rainy one. At the same time, one shower is not a complete picture. I keep the weather in mind without turning this afternoon into a final verdict.
+I leave the wet patch separate from the bench discussion. I have seen what it looked like after this shower, not diagnosed a drainage fault or decided that the paving is unsafe. The rain has changed the route for this hour. It has not delivered a verdict on the whole design.
 
-- **Choose not to comment.**  
-  I watch the water move towards the soil and take the road back rather than crossing the damp section. Not every observation needs to become a report.
-
-I look at the wet patch once more before leaving. It has begun to shrink at the edges, though water still runs along the shallow groove. The path will probably look different by evening. That does not mean the observation was useless; it means the conditions have changed.
-
-At the entrance to the square, the bench is still where it was. Someone has left enough room to pass, but I cannot tell whether the same would be true if two people approached from opposite directions while the ground was wet.
-
-The rain has changed the route for this hour. It has not delivered a verdict on the whole design. I leave the question separate from the bench discussion and continue towards home.
 
 **Continuity and consequence:** This is a Candy-only observation. Do not insert Ajja, Meera or another named resident into the scene; their schedules do not establish a conversation here. The selected response may be recalled as Candy's own observation, but it cannot set a drainage fault, safety assessment, repair or bench-move decision. Any later technical follow-up must come from an appropriate source.
 
@@ -1377,27 +1355,16 @@ That uncertainty feels different when I am standing here watching people use the
 
 The square is shared by people whose needs change from one minute to the next. A child may want room to turn. Someone carrying groceries may need a wider passage. A person sitting on the bench may want shade without feeling in the way. Someone passing through may not want to stop at all.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I stay a little longer. The children change their game again. One of them sits on the bench to retie a shoelace, then rejoins the others. A person walks through the square without stopping. Someone carrying a parcel changes hands near the tree, waits for a clear moment and continues. I watch the route near the bench rather than trying to judge the whole square at once.
 
-- **Notice where someone has to turn sideways or change direction.**  
-  I watch the route near the bench rather than the whole square. One person passes easily; another waits until the open patch clears. I keep the observation specific. I do not decide that the bench is always in the wrong place.
+One person passes easily; another waits until the open patch clears. The person with the parcel has to adjust, but does not ask anyone to move. The children use the open patch for a game, then leave it when they move towards the wall. I do not assume every child wants the same thing from the space, or that the open patch needs to become a designated play area.
 
-- **Notice whether a person can pause while carrying something.**  
-  I pay attention to the space beside the bench and the turn near the tree. The person with the parcel had to change hands, but they did not ask anyone to move. I remember the moment without turning it into a complaint on their behalf.
+The bench is used for a few minutes, then left empty. The open patch is briefly crowded, then clear. The square cannot accommodate every use at the same moment. It can still leave room for different people to pause, cross or change direction without making one group's routine invisible.
 
-- **Keep the open patch available rather than assigning it a fixed purpose.**  
-  I watch the children use it, then leave it when they move towards the wall. The space can support a game, a pause or a route without becoming a designated play area. I do not assume every child wants to use it in the same way.
+I think about how easy it would be to call the bench wrong because someone had to turn sideways, or call it right because someone else sat comfortably. Neither account would describe the whole afternoon. The useful question is narrower: where does an ordinary action become awkward, and does the layout make that happen repeatedly?
 
-- **Accept that the square cannot accommodate every use at once.**  
-  I notice the moments when someone waits. The aim cannot be to make every person move through the square at the same time without adjusting. It can be to keep the trade-offs fair and avoid making one group's routine invisible.
+Nothing has been settled by the afternoon, but I have seen more than one version of the place. I do not take a photograph or write a report. I simply carry the afternoon with me as another part of the picture the residents are trying to understand.
 
-I stay a little longer. The children change their game again. One of them sits on the bench to retie a shoelace, then rejoins the others. A person walks through the square without stopping. The parcel carrier is already out of sight.
-
-The bench is used for a few minutes, then left empty. The open patch is briefly crowded, then clear. Nothing has been settled by the afternoon, but I have seen more than one version of the place.
-
-The square does not need one perfect purpose. It needs enough room for people to use it without asking permission for every small thing, and enough honesty to admit when the space makes an ordinary action awkward.
-
-I continue towards the lane. I do not take a photograph or write a report. I simply carry the afternoon with me as another part of the picture the residents are trying to understand.
 
 **Continuity and consequence:** The scene must not ask a child to decide the layout or present one child's behaviour as the opinion of all children. Any spoken question from an unnamed child is incidental and must not become a named relationship, task or persistent character flag. Candy's chosen observation is a perspective callback only; it does not appoint him to monitor the square.
 
@@ -2595,28 +2562,19 @@ Sandeep says he would like to know what is actually being tried. He does not nee
 
 Kavitha agrees, but says the information should not make it sound as though every resident has already approved the layout. A notice can explain the trial without claiming that the trial is a permanent decision.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-
-- **Suggest leaving a short written note for the residents.**  
-  Kavitha says she can write what they need to know without asking for a separate meeting. Sandeep suggests making clear that they are not objecting to the trial, but their absence should not be counted as agreement.
-- **Suggest asking for another meeting at a different time.**  
-  Sandeep says a different time may help some people and exclude others. He would attend if he could, but he does not want the residents to keep moving the discussion around his work schedule.
-- **Suggest waiting until the trial is over.**  
-  Kavitha says she would rather understand the arrangement while it is happening. If she notices a problem, she wants to know whether the bench is temporary and whether the route is meant to stay clear.
-- **Say they can simply use the square and raise a concern if one appears.**  
-  Sandeep agrees that ordinary use is part of the trial. Kavitha says the written information still matters for someone who arrives late and has not heard the earlier discussion.
-
 They decide to write a short note. It will say that they could not attend the discussion, that they understand the layout is temporary, and that their absence should not be treated as approval or opposition. They will not ask for a special meeting, volunteer to collect comments or take responsibility for the noticeboard.
 
 Kavitha drafts the first version. Sandeep reads it and asks her to remove a sentence that sounds as if they are requesting an exception for themselves. They are not asking to be excused from a rota; no rota exists. They simply want the residents to avoid inventing a commitment on their behalf.
 
 **KAVITHA:** We can say what we know and what we haven't agreed to. That should be enough.
 
-Sandeep suggests adding that they will raise a specific concern through the ordinary neighbourly route if one appears. They do not name a coordinator or create a new contact channel.
+Sandeep suggests adding that they will raise a specific concern through the ordinary neighbourly route if one appears. They do not name a coordinator or create a new contact channel. Kavitha asks whether they should request another meeting at a different time. Sandeep says he would attend if he could, but he does not want the residents to keep moving the discussion around his work schedule. A different time may help one household and exclude another.
 
-The note is dated and signed by both. They will pin it beside the trial notice when they pass the square. They are not asking Candy to carry it or explain it.
+**SANDEEP:** The trial can continue while we're busy. I don't want our absence to become a request for everyone to wait.
 
-Kavitha reads the note once more. She says the first version sounded as if they were asking the residents to wait for them. She does not want that. The trial can continue. They simply want the information to remain honest.
+Kavitha says she would rather understand the arrangement while it is happening. If she notices a problem, she wants to know whether the bench is temporary and whether the route is meant to stay clear. She does not need a special promise that somebody will contact her. She can raise a concern herself when one appears.
+
+They compare the note with the trial notice. The trial notice explains the layout. Their note explains their availability. Neither document replaces the other. The note stays short: they could not attend, the layout is temporary, and their absence is not a vote. They have not promised to attend the next discussion, collect comments, maintain the noticeboard or manage the trial.
 
 **KAVITHA:** If I am not there, someone else can still use the square. I don't need them to stop until I arrive.
 
@@ -2624,24 +2582,10 @@ Sandeep says he often comes through when he is carrying something or thinking ab
 
 **SANDEEP:** I don't need to be part of every conversation to understand what is happening. But I don't want my silence used as a vote.
 
-Kavitha says she has seen people misunderstand notices when they are written by the people who already know the background. A sentence that seems obvious to the writer may be confusing to someone who arrives later. She would rather have a short note that says what has not been decided than a polished notice that sounds final.
+Kavitha reads the note once more. The first version sounded as if they were asking the residents to wait for them. She has removed that implication. The trial can continue. They simply want the information to remain honest.
 
-They compare the note with the trial notice. The trial notice explains the layout. Their note explains their availability. Neither document replaces the other.
+They date and sign the note. They will pin it beside the trial notice when they pass the square. They do not ask Candy to carry it or explain it. The conversation ends because they have other things to do, not because they have settled the residents' decision.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-
-- **Leave out any suggestion that they want the trial delayed.**  
-  They agree. The trial can continue while they are busy. Their absence is not a request for the residents to stop.
-- **Leave out a promise to attend the next discussion.**  
-  Sandeep says he cannot promise a date that depends on work. He would rather say he will speak when he is available.
-- **Leave out a request for someone to contact them.**  
-  Kavitha says they can raise a concern themselves. They do not need to create a new contact system just to make the note feel complete.
-
-The note stays short. It says they could not attend, that they understand the layout is temporary, and that their absence should not be counted as approval or opposition. They will raise a specific concern if one appears. They have not volunteered to collect comments, maintain the noticeboard or manage the trial.
-
-**SANDEEP:** If someone asks, we can tell them ourselves. We don't need you to be the messenger.
-
-Kavitha returns to her lesson plan. Sandeep answers one final work message and puts the phone away. The conversation ends because they have other things to do, not because they have settled the residents' decision.
 
 **Continuity and consequence:** This scene establishes the source of the note later seen in C2-25. It does not create a group chat, meeting, coordinator or volunteer duty. Their absence is neither approval nor opposition. Candy is not asked to deliver the note.
 
@@ -2892,33 +2836,22 @@ She smiles, relieved that the question has become smaller.
 
 She says she does not want to take over the arrangement. She can suggest a change, but the group has to hear whether it works together. She also does not want to send so many recordings that the others feel they have to answer immediately.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Tara listens to both recordings again. She says she likes parts of each version, which is why she has kept changing them. The transition needs to be heard beside the other instruments; a phone reply would tell her how one person hears it in isolation, not whether the group can play it together.
 
-- **Suggest sending one short excerpt with a specific question.**  
-  **CANDY:** Ask whether the pause feels too long, not which whole version they prefer.  
-  Tara nods. She trims the recording to the transition and writes one question beneath it. She does not send the full rehearsal or ask for an immediate answer.
-- **Suggest playing both versions at the next rehearsal.**  
-  **TARA:** That might be better. The others can hear the difference when the instruments are together.  
-  She keeps both recordings in the folder and writes a note to try them in the room.
-- **Ask which version she likes more.**  
-  **TARA:** I like parts of both. That's why I keep changing them.  
-  She listens once more and says she may need to hear the section with the next phrase attached before choosing.
-- **Tell her to stop revising and let the group decide.**  
-  **TARA:** I can let them help. I don't want to pretend I have no opinion, though. I made the change for a reason.
+**CANDY:** Maybe bring both versions to rehearsal and ask one specific question. Not which whole version they prefer—whether the pause carries the transition without slowing the next phrase.
 
-Tara decides to bring both versions to rehearsal instead of sending a preview. She says the transition needs to be heard beside the other instruments; a phone reply would tell her how one person hears it in isolation, not whether the group can play it together. She writes one question in the folder: *Which pause carries the transition without slowing the next phrase?*
+Tara nods. She writes that question in the folder. She will let the group hear the excerpts in sequence and decide what works when the instruments are together. She does not send a preview or ask for an immediate answer.
 
-She says she wants the group to have a shared version, not one everyone accepts because she has worked on it for too long. She is learning that a useful contribution is not the same as being the only person who can keep the work moving.
+**TARA:** I want the group to have a shared version, not one everyone accepts because I've worked on it for too long. I want to be able to say, "This part isn't working for me," and still let someone else have a better idea.
 
-**TARA:** I want to be able to say, "This part isn't working for me," and still let someone else have a better idea.
+She says she does not want to pretend she has no opinion. She made the change for a reason, and she likes the idea behind it. But the timing may not work for everybody, and those are different questions. She can arrive at rehearsal with both versions and a question instead of trying to arrive with a finished answer.
 
 She closes the message draft without sending it. There is no group reply to interpret yet. Both recordings stay in the folder, and she leaves the decision open until the next rehearsal, where the full arrangement can answer a question that a phone speaker cannot.
-
-She asks whether I think she should keep working on the transition before rehearsal. I tell her the next rehearsal will probably tell her more than another solo listen. She nods. She has already decided to leave both versions alone until the group can hear them.
 
 **TARA:** I think I keep editing because I want to arrive with an answer. Maybe I can arrive with a question instead.
 
 She puts the phone down. The recording remains unfinished. The group will hear both versions together, and the next rehearsal will show whether the change works in context.
+
 
 **Continuity:** This is a first mainline rehearsal-process scene. Tara independently decides to bring both versions to rehearsal; Candy's conversational response does not create a hidden choice or friendship flag. It does not establish that the group has chosen a final arrangement. C2-37 remains the later post-trial follow-up where Tara reflects on the group's actual response. No other group member is physically present.
 
