@@ -1,3 +1,12 @@
+## C2-14 Nandini course callback and knowledge gate — 28 December 2026
+
+Replaced the unconditional closing statement that Nandini would keep thinking about her course with a neutral line about her making her own decisions. Added a C2-57-attendance-gated callback: if Candy took the family call, he remembers that Nandini was comparing the course with her actual available time and had not enrolled; he does not assume she has since decided. This preserves her autonomy and avoids claiming Candy knows about the course if he missed the call.
+
+- Screenplay commit: `05402268e2ba12a6983f89e06f25e3a1479452bc`.
+- Net common-prose delta: **66 tokens** under the committed parser tokenizer. Arithmetic route estimate: **50,052 / 50,113 / 50,240** shortest/representative/longest. Shortest remains **21,948 words** below the 72,000-word floor. Not a fresh parser execution or measured runtime.
+
+---
+
 ## C2-14 Meera photo-essay closing callback — 28 December 2026
 
 Added a C2-61-attendance-gated closing reflection in C2-14. Candy may remember *Between showers* only if he visited Meera during the personal photo-essay scene; the title remains provisional and Meera's own, with no implied publication or promise to Candy. If C2-61 was missed, the paragraph is omitted.
