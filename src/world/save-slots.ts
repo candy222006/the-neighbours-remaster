@@ -22,3 +22,28 @@ export function copyForwardSaveSlots(
     }
   }
 }
+
+/**
+ * Persist a save before changing the active-slot marker. A failed save write
+ * must never be reported as successful; failure to update the small marker
+ * does not invalidate a successfully stored save.
+ */
+export function writeSaveSlot(
+  storage: SaveSlotStorage,
+  slotKey: string,
+  activeKey: string,
+  activeSlotId: string,
+  serialized: string
+): boolean {
+  try {
+    storage.setItem(slotKey, serialized);
+  } catch {
+    return false;
+  }
+  try {
+    storage.setItem(activeKey, activeSlotId);
+  } catch {
+    // The save itself is safe; startup can still discover it from its slot key.
+  }
+  return true;
+}
