@@ -58,6 +58,7 @@ import { getLakesideActivityEvent } from './world/lakeside-activity-loop';
 import { getLaneActivityEvent } from './world/lane-activity-loop';
 import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation, recordOutdoorObservation } from './world/outdoor-interactions';
 import { getPeriodsUntilMorning } from './world/sleep';
+import { createPlayerProgressionState, normalizePlayerProgressionState, awardPlayerActivityProgress, PLAYER_ATTRIBUTES, PLAYER_SKILLS, type PlayerProgressionState } from './world/player-progression';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
@@ -124,6 +125,7 @@ type SaveData = {
   memories: MemoryBook;
   socialMemories: SocialMemoryState;
   residentActivities: ResidentActivityState;
+  playerProgression: PlayerProgressionState;
   flags: string[];
   activeNeighbourVisit?: string | null;
   neighbourHomeVisitNumbers: NeighbourHomeVisitNumbers;
@@ -175,7 +177,7 @@ const emptyRelationships = (): RelationshipBook => ({ ananya: emptyStats(), meer
 const emptyMemories = (): MemoryBook => ({ ananya: [], meera: [], devika: [], 'isha-shetty': [], 'kabir-shetty': [], 'kiran-shetty': [], 'deepa-shetty': [], 'rohan-nayak': [], 'tara-nayak': [], 'sandeep-nayak': [], 'kavitha-nayak': [], lakshmi: [], raghav: [], nandini: [], arjun: [], ajja: [], ajji: [] });
 const freshState = (): SaveData => ({
   version: 12, mode: 'story', world: { ...DEFAULT_WORLD_STATE }, beatId: 'prologue', history: [], economy: createEconomyState(), wardrobe: createWardrobeState(), readMessages: [], readBeats: [], savedAt: Date.now(), journal: [],
-  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), residentActivities: emptyResidentActivityState(), flags: [], neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(null)
+  relationships: emptyRelationships(), memories: emptyMemories(), socialMemories: emptySocialMemoryState(), residentActivities: emptyResidentActivityState(), playerProgression: createPlayerProgressionState(), flags: [], neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(null)
 });
 
 const app = document.querySelector<HTMLDivElement>('#app');
@@ -183,7 +185,8 @@ if (!app) throw new Error('App root was not found.');
 
 app.innerHTML = `
 <main class="vn-shell">
-  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="calendar-button">CALENDAR</button><button id="journal-button">JOURNAL</button><button id="explore-button" hidden>EXPLORE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
+  <header class="topbar"><div class="wordmark">THE <span>NEIGHBOURS</span></div><nav><span id="active-slot-indicator" class="slot-indicator">SLOT 1</span><button id="map-button">MAP</button><button id="town-life-button">LIFE</button><button id="profile-button">PROFILE</button><button id="calendar-button">CALENDAR</button><button id="journal-button">JOURNAL</button><button id="explore-button" hidden>EXPLORE</button><button id="phone-button">PHONE <span id="phone-unread" hidden></span></button><button id="inventory-button">BAG</button><button id="history-button">LOG</button><button id="people-button">PEOPLE</button><button id="menu-button">MENU</button></nav></header>
+  <section class="player-profile-modal" id="player-profile-modal" hidden role="dialog" aria-modal="true" aria-labelledby="player-profile-title"><div class="player-profile-card"><header><div><span class="map-eyebrow">PERSONAL DEVELOPMENT</span><h2 id="player-profile-title">Candy’s profile</h2><p id="player-profile-summary"></p></div><button id="player-profile-close" type="button" aria-label="Close profile">×</button></header><section class="player-profile-level"><strong id="player-profile-level">LEVEL 1</strong><span id="player-profile-xp">0 XP</span><div class="player-profile-track"><span id="player-profile-xp-fill"></span></div></section><div class="player-profile-columns"><section><h3>ATTRIBUTES</h3><div id="player-profile-attributes"></div></section><section><h3>SKILLS</h3><div id="player-profile-skills"></div></section></div></div></section>
   <section class="stage">
     <div class="scene-art scene-arrival" id="scene-art"><div class="sky"></div><div class="hills"></div><div class="house"></div><div class="mango-tree"></div><div class="ground"></div><div class="atmosphere" aria-hidden="true"></div><div class="foreground" aria-hidden="true"></div><div class="scene-hotspots" id="scene-hotspots" hidden aria-label="Things to inspect in this scene"></div></div>
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
@@ -2839,6 +2842,7 @@ function restoreSave(raw: string): boolean {
       },
       socialMemories: normalizeSocialMemoryState(candidate.socialMemories),
       residentActivities: normalizeResidentActivityState(candidate.residentActivities),
+      playerProgression: normalizePlayerProgressionState(candidate.playerProgression),
       memories: {
         ananya: memoriesFor('ananya'),
         meera: memoriesFor('meera'),
@@ -3679,6 +3683,31 @@ function recordAmbientSocialMemoriesForCurrentWindow(persist = true): void {
   if (changed && persist) save(true);
 }
 
+function renderPlayerProfile(): void {
+  const progress = normalizePlayerProgressionState(state.playerProgression);
+  $('#player-profile-summary').textContent = progress.activitiesCompleted + ' completed activities · progress grows through everyday practice';
+  $('#player-profile-level').textContent = 'LEVEL ' + progress.level;
+  $('#player-profile-xp').textContent = progress.experience + ' XP';
+  $('#player-profile-xp-fill').style.width = (progress.experience % 100) + '%';
+  const attributes = $('#player-profile-attributes'); attributes.innerHTML = '';
+  for (const definition of PLAYER_ATTRIBUTES) {
+    const row = document.createElement('div'); row.className = 'player-profile-stat';
+    const label = document.createElement('span'); label.textContent = definition.label;
+    const value = document.createElement('strong'); value.textContent = String(progress.attributes[definition.id]);
+    const track = document.createElement('span'); track.className = 'player-profile-stat-track';
+    const fill = document.createElement('span'); fill.style.width = progress.attributes[definition.id] + '%';
+    track.append(fill); row.append(label, value, track); attributes.append(row);
+  }
+  const skills = $('#player-profile-skills'); skills.innerHTML = '';
+  for (const definition of PLAYER_SKILLS) {
+    const item = progress.skills[definition.id];
+    const row = document.createElement('div'); row.className = 'player-profile-skill';
+    const name = document.createElement('strong'); name.textContent = definition.label;
+    const detail = document.createElement('span'); detail.textContent = 'LV ' + item.level + ' · ' + item.experience + ' XP';
+    row.append(name, detail); skills.append(row);
+  }
+}
+
 function renderDailyLife(): void {
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
@@ -3876,6 +3905,7 @@ function renderDailyLife(): void {
         const purchase = purchaseBoatTrip(state.economy, boatTrip.id);
         if (!purchase.ok) { toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that boat trip.' : 'That boat trip is unavailable.'); return; }
         state.world = result.state;
+        state.playerProgression = awardPlayerActivityProgress(state.playerProgression, result.activity.id);
         state.economy = purchase.economy;
         state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + purchase.trip.resultText);
         recordJournalEntry('activity', purchase.trip.name, purchase.trip.resultText);
@@ -3891,6 +3921,7 @@ function renderDailyLife(): void {
         if (!purchase.ok) { toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that mall experience.' : 'That experience is unavailable.'); return; }
         recordPublicPlaceActivityVisit(result.activity.id);
         state.world = result.state;
+        state.playerProgression = awardPlayerActivityProgress(state.playerProgression, result.activity.id);
         state.economy = purchase.economy;
         state.history.push(day + ' · ' + period + ' — ' + result.activity.label + '. ' + purchase.experience.resultText);
         recordJournalEntry('activity', purchase.experience.name + ' at Greenway Mall', purchase.experience.resultText);
@@ -3906,6 +3937,7 @@ function renderDailyLife(): void {
       recordJournalEntry('activity', result.activity.label, result.activity.description);
       recordPublicPlaceActivityVisit(result.activity.id);
       state.world = result.state;
+      state.playerProgression = awardPlayerActivityProgress(state.playerProgression, result.activity.id);
       if (result.activity.id === 'visit-store' && !state.flags.includes('visited-provision')) state.flags.push('visited-provision');
       if (result.activity.id === 'tea-break' && !state.flags.includes('visited-tea-stall')) state.flags.push('visited-tea-stall');
       if (result.activity.id === 'visit-bakery' && !state.flags.includes('visited-bakery')) state.flags.push('visited-bakery');
@@ -7030,6 +7062,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
           state.history.push('You chose: ' + choice.label);
           state.history.push(choice.response);
           applyPersonalActivityCompletionFlags(state.flags, event, choice);
+          state.playerProgression = awardPlayerActivityProgress(state.playerProgression, event.id);
           recordJournalEntry(event.category ?? (event.completeFlag ? 'festival' : 'personal'), event.title, choice.response, event.category === 'festival' || (!event.category && event.completeFlag) ? 'festival:' + event.completeFlag : undefined);
         }
         if (state.mode === 'free-roam' && advanceTime) advanceWorldTimeWithinNeighbourHomeVisit();
@@ -7116,6 +7149,7 @@ function spendTimeWithPerson(person: VisiblePerson): void {
     devika: 'Devika gives you a brief update about her day. She is cordial, though she does not let a quick break become an open-ended conversation.'
   };
   state.flags.push(flag);
+  state.playerProgression = awardPlayerActivityProgress(state.playerProgression, 'daily-social');
   const exchange = getDailySocialExchange(person.id, day, period, state.world.dayIndex, state.world.periodIndex, state.flags)
     ?? exchanges[person.id]
     ?? 'You exchange a few friendly words before getting on with the day.';
@@ -7863,6 +7897,9 @@ $('#history-button').addEventListener('click', () => {
   $('#history-modal').hidden = false;
 });
 $('#people-button').addEventListener('click', () => { clearAutoSkipTimer(); renderPeople(); $('#people-modal').hidden = false; });
+$('#profile-button').addEventListener('click', () => { clearAutoSkipTimer(); renderPlayerProfile(); $('#player-profile-modal').hidden = false; });
+$('#player-profile-close').addEventListener('click', () => { $('#player-profile-modal').hidden = true; });
+$('#player-profile-modal').addEventListener('click', event => { if (event.target === $('#player-profile-modal')) $('#player-profile-modal').hidden = true; });
 $('#text-size').addEventListener('change', (event) => {
   textScale = Number((event.target as HTMLSelectElement).value);
   $('#dialogue').style.fontSize = 'calc(1rem * ' + textScale + ')';

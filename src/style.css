@@ -1604,3 +1604,23 @@
 @media(max-width:480px){.market-basket{align-items:flex-start;flex-direction:column}.market-basket-actions{width:100%}.market-basket-actions button{flex:1}}
 
 .daily-person-recent-activity{display:block;margin-top:6px;color:#77806d;font-size:9px;line-height:1.45;letter-spacing:.02em}
+
+.player-profile-modal{position:fixed;z-index:90;inset:0;display:grid;place-items:center;padding:20px;background:rgba(8,15,12,.78);backdrop-filter:blur(8px);overflow:auto}
+.player-profile-modal[hidden]{display:none}
+.player-profile-card{width:min(900px,100%);max-height:min(90vh,820px);overflow:auto;padding:clamp(18px,3vw,30px);border:1px solid #c7b18c55;border-radius:18px;background:#f4efe5;color:#263329;box-shadow:0 24px 80px #0007}
+.player-profile-card>header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.player-profile-card h2{margin:5px 0;font:clamp(25px,4vw,38px) Georgia,serif}
+.player-profile-card p{margin:6px 0 0;color:#687267}
+.player-profile-card header>button{width:38px;height:38px;border:1px solid #a9a18f;border-radius:50%;background:transparent;color:#263329;font-size:24px}
+.player-profile-level{display:grid;grid-template-columns:1fr auto;gap:10px;margin:22px 0;padding:16px;border-radius:12px;background:#e7dfd0}
+.player-profile-track,.player-profile-stat-track{height:7px;overflow:hidden;border-radius:99px;background:#cfc8b9}
+.player-profile-track{grid-column:1/-1}
+.player-profile-track span,.player-profile-stat-track span{display:block;height:100%;border-radius:inherit;background:#64816a}
+.player-profile-columns{display:grid;grid-template-columns:1fr 1.2fr;gap:26px}
+.player-profile-columns h3{margin:0 0 12px;font-size:11px;letter-spacing:.16em}
+.player-profile-stat{display:grid;grid-template-columns:1fr 32px;gap:8px;align-items:center;margin:10px 0;font-size:12px}
+.player-profile-stat strong{text-align:right}
+.player-profile-stat-track{grid-column:1/-1;height:5px}
+.player-profile-skill{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #d9d2c5;font-size:12px}
+.player-profile-skill span{color:#667366;white-space:nowrap}
+@media(max-width:620px){.player-profile-columns{grid-template-columns:1fr;gap:20px}.player-profile-card{max-height:94vh}.player-profile-skill{font-size:11px}}
