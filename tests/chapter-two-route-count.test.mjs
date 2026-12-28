@@ -14,6 +14,7 @@ test("Chapter Two route counter covers the required route and seven major choice
   assert.equal(report.majorChoiceCount, 7);
   assert.deepEqual(report.excludedOptionalSections, ["C2-04", "C2-13", "C2-41", "C2-63", "C2-28 morning"]);
   assert.ok(report.assumptions.some((item) => item.includes("C2-12 household-memory callback catalogue is author-facing and excluded")));
+  assert.ok(report.assumptions.some((item) => item.includes("lower median-length branch")));
   assert.equal(report.results.length, 1);
   console.log("Chapter Two full-attendance route counts:", report.results.map((state) => ({
     ishaSpokeAtC222: state.ishaSpokeAtC222,
