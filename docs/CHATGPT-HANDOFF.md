@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (Chapter Two first expansion batch)
+
+- PR #283 remains open, draft and unmerged; branch `avi/chapter-two-mainline-expansion-1`. Refresh the live head/CI before exact-head claims; do not merge or rebase during the active story pass.
+- Screenplay changes: C2-14 closing-reflection consolidation; C2-53 Devika's personal-reading exchange; C2-26 Rohan's independent solo-game exploration; C2-48 Tara's personal connection to playing music. No new major choice, NPC, location, schedule, flag, system or recurring obligation.
+- C2-48 was compared against C2-37 and only the non-duplicative personal-music beat was added; the later rehearsal outcome remains in C2-37.
+- The verified #2962 baseline was 51,823 / 51,884 / 52,011. The four prose-only edits net +758 words under the parser's exact Unicode token pattern, producing **52,581 / 52,642 / 52,769**. Shortest remains 19,419 words below the 72,000-word floor. This is an arithmetic update; no exact-head CI run or measured runtime is claimed.
+- Screenplay, narrative audit, expansion plan, handoff and PR description have been refreshed. Chapter Two only; no Chapter Three, systems work, Mira coordination unless she communicates first, merge/rebase or APK packaging.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-14 close and three character-led additions)
 
 - Live PR #283 is **open, draft and unmerged**. Exact current branch head: `d449c1ce8d631bf46cf9e624cb79bfff761e606e`; branch `avi/chapter-two-mainline-expansion-1`; base SHA `912dd4f2667a7a6112468115667c1c9915576d23`. PR metadata reports `mergeable: false`. Do not merge or rebase during the Chapter Two story pass.
