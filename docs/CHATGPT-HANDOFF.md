@@ -1,3 +1,13 @@
+## Current handoff override — 28 December 2026 (C2-52 verification refreshed)
+
+- **PR #283** remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Exact head: `d7009e9aa1409d920f8710bd3eaa02964cd80475`.
+- Exact-head GitHub Actions **Verify game #52287677625** completed successfully on that head. Story and relationship validation passed; **677/677 tests passed**; TypeScript type-check and Vite production build succeeded. The build emitted the existing large-chunk warning; it did not fail.
+- The exact-head route parser reports **55,550 shortest / 55,588 representative / 55,673 longest** player-facing words under its full-attendance/full-cast assumptions across 40 required screenplay entries and seven major choices. These are selected-path estimates, not typical-playthrough totals or measured runtime. The shortest estimate is **16,450 words below** the approved 72,000-word lower target. The 72,000–86,400 target remains unmet; no 5–6 hour runtime claim.
+- This verified head includes the C2-52 Nikhil customer-feedback exchange. No new named NPC, location, choice, flag, schedule, task, system, customer roster or Candy responsibility was added.
+- **Next:** continue substantive Chapter Two-only story work, prioritising distinct character/family progression rather than padding. Keep the seven major choices and all existing knowledge/presence gates intact. Do not start Chapter Three, work on systems, initiate Mira coordination, merge or rebase. Re-run exact-head verification and the parser after the next screenplay change.
+
+---
+
 ## Current handoff override — 28 December 2026 (C2-52 Nikhil scene deepening)
 
 - **Latest story commit:** `aec17dc0ac66796d392c770c83b4f387d2e36e40` on `avi/chapter-two-mainline-expansion-1`, PR #283 (open, draft, unmerged).
