@@ -460,6 +460,8 @@ test('Saturday group exchanges use first-person narration when several neighbour
     'saturday-team-rota',
     'saturday-team-tools',
     'saturday-chat',
+    'saturday-chat-meera',
+    'saturday-chat-devika',
     'saturday-team-maintenance-meera'
   ];
   for (const id of scenes) {
