@@ -873,3 +873,8 @@ The route audit confirms that the optional `c2-kabir-bridge` / legacy C2-07 Shet
 ## C2-37 Tara collaborative-authorship expansion — 28 December 2026
 
 Added a distinct beat to Tara's post-trial conversation: she recognises that the group can reveal musical possibilities she cannot hear alone, and that a first version is a clear starting point rather than a finished answer. She keeps responsibility for communicating the idea clearly while listening to how the others play it. This deepens her existing collaboration arc without introducing new named NPCs, a new rehearsal event, a player choice, flag, schedule, system or Candy obligation. Tara and Isha remain friendship-only.
+
+
+## C2-24 child-led play expansion — 28 December 2026
+
+Added a short, child-led moment in which a younger child asks to join an existing game at a slower pace. The children negotiate a walking version while keeping their disagreement about the rules and scoring. The addition gives the after-school scene a distinct social beat beyond observing movement through the square. It does not turn the children into a representative group, ask them to decide the layout, name an NPC, add a persistent relationship/flag, or create a Candy task. Existing schedule and story boundaries remain intact.
