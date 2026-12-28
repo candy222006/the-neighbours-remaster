@@ -133,12 +133,12 @@ export const chapterOneStory: Story = {
     text: "raste chennagide iga. Road is better, but janara driving matra innu sudharisilla."
   },
   'traffic-reply': {
-    speaker: 'Srinivasa',
+    speaker: "Srinivasa",
     day: 'MONDAY',
     period: 'AFTERNOON',
     background: 'living-room',
     next: 'inside',
-    text: 'adu illi yavaglu irutte. nidhanavagi hogbeku ashte. He folds his newspaper and steps aside.'
+    text: "adu illi yavaglu irutte. nidhanavagi hogbeku ashte."
   },
   inside: {
     speaker: 'Narration',
@@ -293,12 +293,12 @@ export const chapterOneStory: Story = {
     text: "Ajja says some people have lived here for years, while others are newer, and that getting to know them takes time. He names a few houses, then stops himself before turning the whole lane into a directory. One family moved closer to their daughter's school; another house is being renovated room by room. 'mundina mane yaaraddu anta tilkondare sakagalla. avaru yavaga horage bartare, yavaga kelasakke hoguttare, adannu nidhanavagi gottagutte.' He looks down the lane. 'Give it a few days. You'll start recognising people without trying.' I ask whether he knows everyone. He looks at me over his glasses. 'nanage gottilla anta helidre nale ellaru beesara maadkoltaare.'"
   },
   neighbours: {
-    speaker: 'Srinivasa',
+    speaker: "Narration",
     day: 'MONDAY',
     period: 'EVENING',
     background: 'veranda',
     next: 'dinner',
-    text: "kelavaru tumba varshagalinda illiddare. innu kelavaru hosadagi bandiddare. nidhanavagi parichaya agutte. He names a few houses, then stops himself before turning the whole lane into a directory. One family moved closer to their daughter's school; another house is being renovated room by room. 'mundina mane yaaraddu anta tilkondare sakagalla. avaru yavaga horage bartare, yavaga kelasakke hoguttare, adannu nidhanavagi gottagutte.' He looks down the lane. “Give it a few days. You'll start recognising people without trying.” I ask whether he knows everyone. He looks at me over his glasses. 'nanage gottilla anta helidre nale ellaru beesara maadkoltaare.'"
+    text: "Ajja says some people have lived here for years, while others are newer, and that getting to know them takes time. He names a few houses, then stops himself before turning the whole lane into a directory. One family moved closer to their daughter's school; another house is being renovated room by room. 'mundina mane yaaraddu anta tilkondare sakagalla. avaru yavaga horage bartare, yavaga kelasakke hoguttare, adannu nidhanavagi gottagutte.' He looks down the lane. 'Give it a few days. You'll start recognising people without trying.' I ask whether he knows everyone. He looks at me over his glasses. 'nanage gottilla anta helidre nale ellaru beesara maadkoltaare.'"
   },
   'quiet-evening': {
     speaker: 'Narration',
