@@ -1,3 +1,16 @@
+# Latest execution checkpoint — 29 December 2026 (Chapter Two chronology and callback audit)
+
+- Checked all 63 screenplay headings against their date windows. The 61 required entries have no same-period collisions. The only overlap is intentional: optional C2-41 replaces C2-28's Sunday-morning green-path segment; C2-28 morning and afternoon are separate segments.
+- Confirmed all 21 new scenes C2-64–C2-84 have attendance-gated callbacks in C2-14. C2-71 additionally requires that Candy heard an eligible resident-led review. Seven major choices and matched C2-28/C2-66/C2-71 outcomes remain unchanged.
+- Closed late first-meeting gaps: C2-21/C2-80 Kiran, C2-81 Sandeep, C2-79 Nikhil, and C2-78 Kabir from the previous pass. No new persistent route flags for Nikhil or Sandeep.
+- Added regression assertions in `tests/chapter-two-route-count.test.mjs`; not run in Node or CI.
+- Screenplay commit: `38bc72d533af22a4f632da1d63937e0528a8912c`; test commit: `ebaf796e957a4892c49876c954c2a2b9de0d6f3c`.
+- The five new author-only recovery blocks are excluded by the parser; the aggregate recovery-exclusion total has not been re-run on this head. Do not quote the previous 18-block/1,037-word figure as current.
+- Current selected-path arithmetic estimate remains **72,036 / 72,087 / 72,238**, applying the −283 common-prose delta to the prior exact 72,319 / 72,370 / 72,521 parser baseline. This is not a fresh parser run, Node/CI result or measured playthrough.
+- Continue Chapter Two only. No Chapter Three, Mira systems review, merge/rebase or APK work.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (late Chapter Two acquaintance recovery)
 
 - Added first-meeting recovery to C2-21 and C2-80 for Kiran, using existing `met-kiran-shetty` and first-meeting memory. C2-21 recovers him if C2-44/C2-20 were missed; C2-80 recovers him if C2-21 was missed as well.
