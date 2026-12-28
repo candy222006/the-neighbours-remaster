@@ -541,8 +541,8 @@ PR #307, [Prevent daily place navigation into closed businesses](https://github.
 - [~] Shared daily periods, travel, authored NPC schedules, weather/calendar and location presence; public-business opening hours are now consistent across daily-place and map navigation (PR #307).
 - [x] Apply the same public-business availability rule to daily-place and map navigation, including tea stall and Ravi Stores (PR #307).
 - [ ] Further unify time, room/place availability, travel, schedules and event scheduling.
-- [ ] Make NPCs perform authored activities independently of the player’s current scene.
-- [ ] Add contextual encounters, recurring routines and revisits with memory.
+- [x] Make NPCs perform authored activities independently of the player’s current scene (PR #365: bounded, save-backed off-screen resident activity ledger).
+- [~] Add contextual encounters, recurring routines and revisits with memory (schedule-grounded encounters, public-place return callbacks, participant-only social memories and off-screen routine context are implemented; broader cross-system feedback remains).
 - [ ] Connect devices, shops, household spaces, journal, economy, activity commitments and story progression.
 - [ ] Ensure consequences are visible later through dialogue, availability, messages, inventory, journal or world state.
 - [ ] Add robust save migration and recovery tests for every new persistent system.
