@@ -6176,7 +6176,7 @@ I say goodbye before they begin the road. Ananya walks me to the door, still lis
 
 I leave with the sound of another paper fold behind me. The house is busy in its own way, and Ananya has not stopped being herself to make room for the project. She has let the children have the table and kept her own afternoon moving around them.
 
-**Continuity:** This is a family-life follow-up to the offscreen paper-bridge call in C2-46. The children remain unnamed and are never framed romantically. Candy is a guest and does not help design, build or supervise the project. No client work, new family schedule or task is created.
+**Continuity:** This is a family-life follow-up to the offscreen paper-bridge call in C2-46. If Candy missed C2-46, replace the two-line bridge callback with: **CANDY:** What are they testing today? **ANANYA:** How many coins the paper bridge can hold before the middle gives way. Do not imply Candy heard the earlier call. If he attended C2-46, retain the existing opening question. The children remain unnamed and are never framed romantically. Candy is a guest and does not help design, build or supervise the project. No client work, new family schedule or task is created.
 
 ---
 
