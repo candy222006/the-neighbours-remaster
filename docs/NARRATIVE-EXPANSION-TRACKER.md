@@ -167,3 +167,8 @@ The route figures count only the executable story graph and the stated text fiel
 This 26 December 2026 measurement (258 beats / 23,302 all-branch words / 5,486 shortest / 10,283 longest) was superseded by the 27 December 2026 audit at the top of this tracker. The 142-beat snapshot and approximate 12,144-word screenplay estimate are also historical. The current route test is the source for future comparisons unless its counting definition changes.
 
 At 150 words per minute, the current longest measured route is about 72 minutes of reading and the shortest about 36 minutes, before pauses or exploration. This is not a measured playtime. A real playthrough still needs to be timed, and Chapter One remains a first-week opening rather than the whole game.
+
+
+## Choice-cadence consolidation — 29 December 2026
+
+The Saturday task selector now contains only the three actual contribution tasks. Four non-task follow-ups were removed from the task menu and preserved in `docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md`. The Sunday veranda hub now exposes six one-shot callbacks at most: three general neighbour callbacks, one callback for attending the Saturday gathering, and the two earned grandparents' house-memory callbacks. Twelve detailed Sunday callbacks and the four Saturday follow-up scenes are deferred for later ordinary interactions or the People journal. The live callbacks are gated by the meeting, attendance or exact conversation flags that justify them.
