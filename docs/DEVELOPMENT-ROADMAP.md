@@ -436,12 +436,12 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Sahana Pharmacy — everyday essentials, pharmacist questions, wallet-checked purchases and inventory updates.
 - [x] Morning market — interactive stalls, scheduled vendors, dialogue and bag purchases.
 - [x] The Corner Café — enterable destination, menu, owner dialogue, wallet-checked ordering, collection, seating and persistent outcomes.
-- [ ] Improve bakery with eat-in/take-away choices, seating, customer presence, stock and repeat-visit callbacks.
-- [ ] Improve pharmacy with stock/availability, more useful everyday product interactions and repeat visits.
-- [ ] Improve café with fuller customer activity, opening/closing variation, stock and repeat-visit callbacks.
+- [x] Improve bakery with eat-in/take-away choices, seating, customer presence, stock and repeat-visit callbacks.
+- [x] Improve pharmacy with stock/availability, useful everyday product interactions and repeat visits.
+- [x] Improve café with fuller customer activity, opening/closing variation, stock and repeat-visit callbacks.
 - [x] Open-area navigation and contextual outdoor activity loops: PR #327 makes the neighbourhood lane, Green Path, town square and lakeside directly reachable from the free-roam map using zero-time travel. Main now includes repeatable, choice-led activity loops for the Green Path, town square, lakeside and neighbourhood lane, contextualized by daypart/weather and scheduled residents where appropriate (PR #350 and #363 plus the existing square/lakeside integrations). One-time environmental observations remain available across the public outdoor locations.
-- [~] Make opening hours, stock, prices, crowd levels and NPC presence respond to day and time. Opening hours, daily stock, crowd levels and staff availability now respond to shared world state across the implemented shops; deterministic daily market price variation remains planned.
-- [ ] Ensure each new destination has a distinct activity loop, staff/regulars and a reason to revisit.
+- [~] Make opening hours, stock, prices, crowd levels and NPC presence respond to day and time. Opening hours, daily stock, crowd levels and staff availability now respond to shared world state across the implemented shops; the market also has deterministic ±₹1 day/period pricing (PR #364), while other catalogues retain stable prices.
+- [x] Ensure each destination has a distinct activity loop, staff/regulars and a reason to revisit; the outdoor locations now have contextual repeatable loops and the shops have stock, order, seating, vendor or return-visit systems as appropriate.
 
 **Acceptance:** each released destination has multiple meaningful actions, persistent outcomes, time-aware availability and a reason to return.
 
