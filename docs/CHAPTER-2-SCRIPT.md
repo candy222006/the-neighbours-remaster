@@ -2515,7 +2515,7 @@ Ananya places a second photograph beside the first. In this one, the table has b
 
 **ANANYA:** Not by itself. The room was asking people to move the same things every time they used it.
 
-She says the client had described the room as crowded, but when she watched them use it, they were not bothered by the number of objects. They were frustrated by the repeated interruption: pull the chair out, move the lamp, let someone pass, put everything back. The room looked tidy in the photograph because the chairs had been pushed in. It did not look like the room after somebody had actually sat down.
+The client had called the room crowded, but Ananya's visit showed that the repeated interruption mattered more than the number of objects: each time someone sat down, the chair and lamp disrupted the route. The tidy photograph had hidden what happened once the room was in use.
 
 Ananya opens her notebook. She has written two possible arrangements. One keeps the table near the window and moves the lamp to the cabinet. The other turns the table slightly and gives the chairs a more direct route into the room. Neither requires buying new furniture.
 
