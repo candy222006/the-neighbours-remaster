@@ -74,7 +74,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Mon 22 Jun, morning | C2-42 | Shetty home; Deepa | Shade, plants and children's use; no maintenance duty. |
 | Mon 22 Jun, afternoon | C2-25 | Noticeboard; Candy | Written update carries Devika's revised wording and the availability note; absence is not consent. |
 | Mon 22 Jun, evening | C2-44 | Shetty home; Kiran | Distinguish observation, report and professional inspection. |
-| Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Follow through on the client's room-use problem with a reversible furniture adjustment; keep this separate from the square. |
+| Tue 23 Jun, morning | C2-46 | Ananya's home; Ananya | Follow through on the client's room-use problem; a brief personal exchange lets Candy reflect on his own unsettled room without turning it into a design task. |
 | Tue 23 Jun, afternoon | C2-23 | Rain-affected route; Candy | Weather observation only; no repair diagnosis or emergency. |
 | Tue 23 Jun, evening | C2-53 | Devika's home; Devika | Protect work quality and personal time. |
 | Wed 24 Jun, morning | C2-59 | Green path; Meera | Meera separates the added visit/edit request from the agreed set; the client confirms the original delivery, while extra images remain unbooked. Separate from the neighbourhood photo record. |
@@ -161,7 +161,7 @@ The scene windows were checked against the current resident schedule in `src/wor
 - C2-43: Devika is at home Thursday evening.
 - C2-44 and C2-21: Kiran is at the Shetty home Monday and Friday evenings respectively.
 - C2-45: Kavitha and Sandeep are both at the Nayak home Sunday morning; Rohan is not assumed present.
-- C2-46: Ananya is at home Tuesday morning.
+- C2-46: Ananya is at home Tuesday morning. The scene closes with a brief personal exchange about Candy's own room: he has not settled where to keep his laptop, and Ananya encourages him to use the space before deciding how to arrange it. This is not a client consultation or a new room-customisation task; it gives Candy and Ananya a personal point of connection.
 - C2-47: Meera is at the green path Friday morning.
 - C2-48: Tara is at the Nayak home Friday evening.
 - C2-50: Ajji and Ramesh are available at the market Tuesday afternoon. Leela is busy packing the last bundles, so her appearance remains a brief greeting, not an extended conversation.
