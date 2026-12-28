@@ -1191,3 +1191,15 @@ Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047
 - C2-52: 794 characters.
 - C2-23 / C2-24: 2,340 characters.
 - **Total: 6,150 characters** removed from six scenes, without changing route structure or adding new gameplay obligations.
+
+
+## C2-26 Rohan scene consolidation — 28 December 2026
+
+- Removed **994 characters** of repeated reflection about not organising another group night and the relationship between gaming routines and obligation.
+- Preserved the four C2-58 conditional callbacks, Rohan's invitation history, the short competitive and co-operative play beats, his choice to let Candy learn without hovering, his independent interest in a slower solo game, Candy's reflection that he misses routine more than the mobile game, and the low-pressure invitation at the door.
+- No new event, choice, relationship milestone, schedule, flag or task. Screenplay commit: `4816d6abf2121f82cec4d2015d71a338ef35da53`. Exact-head verification and route recount pending.
+
+## Consolidated repetition total — current editorial batch
+
+- C2-29: 1,047 characters; C2-25: 1,240; C2-46: 729; C2-52: 794; C2-23/C2-24: 2,340; C2-26: 994.
+- **Total: 7,144 characters** removed across seven scenes.
