@@ -11,12 +11,7 @@ const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer
 
 const story = chapterOneStory;
 const ids = Object.keys(story);
-const playerChoices = (beat) => {
-  const choices = beat.choices ?? [];
-  if (beat.autoChoice === undefined) return choices;
-  const selected = choices[beat.autoChoice];
-  return selected ? [selected] : [];
-};
+const playerChoices = (beat) => beat.choices ?? [];
 const gateFlags = new Set(Object.values(story).flatMap(beat =>
   (beat.choices ?? []).flatMap(choice => [choice.requiresFlag, choice.requiresNotFlag].filter(Boolean))
 ));
@@ -29,7 +24,7 @@ const availablePlayerChoices = (beat, flags) => playerChoices(beat).filter(choic
   (!choice.requiresFlag || flags.has(choice.requiresFlag)) &&
   (!choice.requiresNotFlag || !flags.has(choice.requiresNotFlag))
 );
-const visibleChoiceLabel = (beat, choice) => beat.autoChoice === undefined ? (choice.label ?? '') : 'CONTINUE';
+const visibleChoiceLabel = (_beat, choice) => choice.label ?? '';
 
 test('Week One closing narration trusts concrete details instead of explaining the theme', () => {
   assert.doesNotMatch(story['saturday-end'].text, /that is probably why it felt real/i);
