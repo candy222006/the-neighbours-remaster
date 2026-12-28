@@ -673,6 +673,42 @@ The selected outcome changes what the residents keep for the next part of the tr
 
 The trial is not a grand success montage. One person moves the bench back slightly. A child uses the open space to turn around on a small bicycle. Someone asks where the spare chalk went. The arrangement is useful because it can still change.
 
+The lead resident asks everyone to separate what they saw from what they think should happen next. It is a small distinction, but it changes the tone of the conversation. Nobody is asked to defend a preference as though it were a fact.
+
+One resident says the bench was easier to reach when it stayed closer to the tree. Another says the wider route mattered more when the bench was occupied. A third remembers that the shade had moved by the time they came through later in the day. The observations do not cancel one another. They describe different moments and different ways of using the same space.
+
+Ananya places the two drawings beside each other. She points to the route line, then to the space where someone might stand before sitting down. She says the drawings were never meant to predict every movement. They show the trade-off clearly enough that the residents can decide what they want to test again.
+
+**ANANYA:** If we move the bench, we should check the turn while somebody is sitting there. An empty bench makes every route look wider.
+
+Meera looks at the photographs on her camera. She has not included faces or framed anyone as an example. The pictures show the bench, the path and the changing shade. She says a photograph can help people remember where something was, but it cannot tell them whether a person felt comfortable passing through.
+
+**MEERA:** I can show where the space changed. I can't claim the picture tells us what everyone thought.
+
+Devika turns the temporary notice towards the group. The wording says the layout is still being tested and that residents can raise a concern without accepting a permanent duty. She says she will change the text if the group chooses another arrangement, but she will not write a promise that nobody has agreed to keep.
+
+**DEVIKA:** We can record what we decided to try. We shouldn't write that everyone has agreed to maintain it indefinitely.
+
+A short pause follows. Nobody rushes to fill it. The lead resident looks at the bench and then at the path. The next question is not who will take charge. It is what would make another trial useful.
+
+One resident suggests keeping the bench where it is for a few more days and checking the route when it is occupied. Another asks whether the noticeboard cover can be looked at separately, since the rain issue does not depend on the bench. The group agrees that these are two different questions. Solving one does not have to wait for the other.
+
+I notice how much of the conversation is about keeping the work small. A bench can be moved. A notice can be rewritten. A concern can be raised. Nobody needs to create a committee, collect a fee or promise a weekly shift before the residents know whether the arrangement works.
+
+The lead resident asks whether anyone has a reason the trial should stop immediately. Nobody raises an urgent safety concern. That does not mean every detail is settled; it means the current version can remain in place while the next observation is made.
+
+**MEERA:** We should be careful not to call the quiet hour proof that the path is clear. We need to see it when people are actually passing through.
+
+**ANANYA:** And we should not move the bench every time one person has a different preference. We need to compare the same things more than once.
+
+Devika writes down the two points without adding a deadline that nobody has chosen. The note is brief: check the route with the bench occupied; review the noticeboard cover separately. The residents can return to those questions when they have another ordinary day of use to compare.
+
+I ask whether that means the current arrangement stays.
+
+The lead resident says it stays as a trial, not as a final answer. If someone finds the route difficult, they can say so. If the shade becomes uncomfortable, the bench can move. If the noticeboard cover needs attention, that can be discussed on its own. The group does not need to solve every problem in the same conversation.
+
+The residents look at the square again. It is not suddenly more organised. The bench is still a bench, the tree still gives shade that moves, and the noticeboard still needs a better cover. What has changed is that the people discussing it have a clearer way to tell one another what they noticed without pretending that one person's experience settles the question for everyone.
+
 A resident who has not been part of the earlier conversations reads the notice and asks whether the bench is staying in this position. Devika explains that it is temporary and that the residents are still comparing how the route feels when the bench is occupied. The resident asks whether the marked route means people cannot stop beside the seat.
 
 **DEVIKA:** No. It means the path should remain passable. People can pause beside the bench as long as they are not blocking someone who needs to get through.
@@ -1784,6 +1820,32 @@ Rohan says he likes having people around, but he is learning that being a good h
 **ROHAN:** I used to think if I didn't keep things moving, people would get bored and stop coming. Maybe they just need to be allowed to have their own evening.
 
 He saves the game. There is no promise to meet on a fixed evening. He does not ask Candy to become a regular player or help organise the next group night. The friendship has room for another game, another conversation or a quiet night when neither of them feels like arranging anything.
+
+Rohan looks at the console menu once more before I leave. There is a game lower down the list that he has not opened in a while. He says it takes longer to learn, but he likes its slower pace. He had left it out of the group invitation because he thought it might be too complicated for people who only wanted to drop in.
+
+**ROHAN:** Maybe I can play that when I don't have to explain it to anyone.
+
+He opens the game and lets the title screen sit for a moment. The music is quiet, almost easy to miss under the fan. He says he used to think a good evening was one where everyone had the same amount of fun. Now he is not sure that is possible, or even necessary. One person can enjoy a game while another prefers to watch. Someone can leave early and still have had a good time.
+
+I ask whether he will send the shorter invitation.
+
+**ROHAN:** Yes. I just need to check that the day works. Then I'll send it and stop editing it.
+
+He does not ask me to read the message again. He has already decided what it needs to say. The rest is a matter of letting the people he invites answer for themselves.
+
+He picks up the controller and starts the slower game. I stay for a few minutes while he works through the opening section. He does not narrate every move or explain the story unless I ask. When I do ask, he gives me the short version and returns to playing. The silence between questions is comfortable.
+
+For the first time that evening, Rohan is not checking whether the activity is working for somebody else. He is simply playing something he likes. The console's light changes across the wall as the screen moves from one scene to another.
+
+When I stand to leave, he pauses the game.
+
+**ROHAN:** Thanks for not making me plan another plan.
+
+I tell him it was one round.
+
+**ROHAN:** Exactly. One round was enough.
+
+He smiles and unpauses the game after I reach the doorway. The next evening with his friends is still only an invitation he intends to send. This one has already been good without needing to become anything larger.
 
 As Candy gets ready to leave, Rohan points to the second controller.
 
