@@ -92,3 +92,14 @@ test("late Chapter Two first-meeting recovery handles missed prior encounters", 
   assert.ok(screenplay.includes("If I missed C2-52, he uses the first-meeting introduction above"));
   assert.ok(screenplay.includes("**NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window?"));
 });
+
+
+test("C2-84 book payoff follows the established C2-62 bag state", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const midpoint = screenplay.slice(screenplay.indexOf("## C2-62 —"), screenplay.indexOf("## C2-64 —"));
+  const closing = screenplay.slice(screenplay.indexOf("## C2-84 —"));
+  assert.ok(midpoint.includes("the book is still inside the bag."));
+  assert.ok(closing.includes("The book is still in the bag."));
+  assert.ok(closing.includes("moving the book from the bag to the shelf."));
+  assert.ok(!closing.includes("book from the drawer to the shelf"));
+});
