@@ -437,3 +437,12 @@ test('tea-stall regulars are named and differentiated by their everyday work', (
   assert.match(followup.text, /his passengers still wait in the wrong place/i);
   assert.doesNotMatch(first.text + followup.text, /Regular 1|Regular 2/);
 });
+
+test('tea-stall conversation stays in place until Candy leaves for Ananya’s garden', () => {
+  const first = chapterOneStory['tuesday-regulars'];
+  const followup = chapterOneStory['tuesday-regulars-chat'];
+  assert.match(first.text, /take my first sip/i);
+  assert.doesNotMatch(first.text, /as I leave/i);
+  assert.match(followup.text, /finish the tea, thank the owner and head towards Ananya’s garden/i);
+  assert.equal(followup.next, 'tuesday-ananya');
+});
