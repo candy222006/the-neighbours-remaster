@@ -160,3 +160,35 @@ test('objective prerequisites and completion flags survive with their objective 
   assert.ok(retained.includes('ananya-garden-tea-finished'));
   assert.equal(objectives.getObjectiveStatus(definition, { flags: retained, dayIndex: 7 }), 'completed');
 });
+
+
+test('scheduled objectives appear only on their day while active or completed', () => {
+  const scheduled = {
+    ...invitation,
+    scheduledDayIndex: 8,
+    completeWhen: { anyFlags: ['garden-tea-finished'] }
+  };
+  const activeFlags = ['met-ananya', objectives.objectiveFlag(invitation.id, 'accepted')];
+  assert.deepEqual(
+    objectives.getScheduledObjectivesForDay([scheduled], 8, { flags: activeFlags, dayIndex: 7 }),
+    [scheduled]
+  );
+  assert.deepEqual(
+    objectives.getScheduledObjectivesForDay([scheduled], 7, { flags: activeFlags, dayIndex: 7 }),
+    []
+  );
+  assert.deepEqual(
+    objectives.getScheduledObjectivesForDay([scheduled], 8, { flags: activeFlags, dayIndex: 10 }),
+    []
+  );
+  const completedFlags = [...activeFlags, 'garden-tea-finished'];
+  assert.deepEqual(
+    objectives.getScheduledObjectivesForDay([scheduled], 8, { flags: completedFlags, dayIndex: 10 }),
+    [scheduled]
+  );
+  const declinedFlags = ['met-ananya', objectives.objectiveFlag(invitation.id, 'declined')];
+  assert.deepEqual(
+    objectives.getScheduledObjectivesForDay([scheduled], 8, { flags: declinedFlags, dayIndex: 7 }),
+    []
+  );
+});

@@ -169,3 +169,18 @@ export function validateObjectiveDefinitions(definitions: readonly ObjectiveDefi
 
   return errors;
 }
+
+
+/** Return only active or completed objectives scheduled for the selected calendar day. */
+export function getScheduledObjectivesForDay(
+  definitions: readonly ObjectiveDefinition[],
+  scheduledDayIndex: number,
+  context: ObjectiveContext
+): ObjectiveDefinition[] {
+  return definitions
+    .filter(definition => definition.scheduledDayIndex === scheduledDayIndex)
+    .filter(definition => {
+      const status = getObjectiveStatus(definition, context);
+      return status === 'active' || status === 'completed';
+    });
+}
