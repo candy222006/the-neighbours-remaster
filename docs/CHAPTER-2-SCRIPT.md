@@ -5255,7 +5255,17 @@ If Kiran is known and present, he agrees that the report about the uneven paving
 
 The group does not create a schedule for checking the square. They agree that anyone who notices a specific problem can raise it through the usual neighbourhood conversations. That is not the same as asking one person to watch the place or report back. The temporary arrangement can remain visible without turning into a responsibility that follows someone home.
 
+One of the residents asks whether I will be around the square again during the week. I say probably, though I have no particular reason to come at a fixed time. Ananya says that is how it should be. I can pass through, sit down or take the longer path without turning the visit into an observation round.
+
+**ANANYA:** Use the place like everyone else. If you notice something, you can mention it. You don't have to keep an eye on it for us.
+
+I tell her that sounds easier. Devika says the same applies to everyone: the temporary note is information, not an invitation to supervise the square. The group has made a limited decision, and the people who use the space can get on with their day.
+
 The conversation ends without a vote. The people who have work return to it; the others continue through the square. The next step is small enough that nobody needs to rearrange their week around it.
+
+One resident asks whether the group should come back tomorrow to see how the bench is being used. Ananya says there is no need to arrange a special visit. If someone is already passing through, they will see the square as part of their day. If a specific concern comes up, they can talk about it then. Nobody needs to stand around waiting for something to go wrong.
+
+Meera says she may take another photograph if she happens to be there, but she is not promising a daily record. Devika agrees that the note can remain in place without someone being assigned to check it. The decision is allowed to sit quietly beside the rest of the neighbourhood's routines.
 
 I leave by the green path. Behind me, the bench, notice and open patch remain part of the same ordinary place. One adjustment has been tried, but the square has not become a finished project.
 
@@ -5963,6 +5973,8 @@ I tell her she has chosen the wrong one.
 **AJJI:** I know which one I like.
 
 We eat without needing to discuss the food after every bite. Ajji asks whether I want more, and I say I am fine. She does not insist. The kitchen remains warm, and the morning moves on at its own pace.
+
+Ajji asks whether I liked the chutney better after she changed it. I say yes, though I am not sure I could have explained why before she made the adjustment. She says that is all right; not every preference needs a long explanation. Sometimes it is enough to notice what tastes right and leave it there.
 
 When I finish, I take my plate towards the sink. Ajji tells me to leave it there; she will wash it after she has eaten. I put it down and return to the table.
 
@@ -6716,6 +6728,8 @@ I think about how often I have treated a visit as something that has to be kept 
 I still don't know what the next month will look like. I don't need to decide it because I moved one book.
 
 The distinction is small, but it feels honest. I can be comfortable here without making a decision about the future. The house does not ask me to define what the next month will look like. For now, the book has a place, and I have a morning.
+
+When I pass the shelf again, I notice the book is still slightly forward. I could push it back into line with the others, but I leave it where it is. I know where to find it now, and I know I can take it down without having to unpack anything first.
 
 **Continuity:** This is a personal follow-through to C2-62's family midpoint. If Candy attended C2-62, the childhood book memory may be recalled; if not, omit the memory callback and retain only the present act of moving the book from the drawer to the shelf. The scene does not imply Candy has decided to extend his stay, and creates no new household responsibility or permanent move-in decision.
 
