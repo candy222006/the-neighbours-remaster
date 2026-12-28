@@ -13,6 +13,7 @@ test('title and boot scenes use the three established neighbour portraits', () =
   }
   assert.equal((main.match(/data-menu-character-stage=/g) ?? []).length, 2);
   assert.match(main, /data-menu-character-stage="title"/);
+  assert.doesNotMatch(main, /class="title-coastal-art"/);
   assert.match(main, /data-menu-character-stage="boot"/);
 });
 
