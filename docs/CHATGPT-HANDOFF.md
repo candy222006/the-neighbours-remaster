@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-83 Meera photo-essay pause)
+
+- Added C2-83, **“The folder she closes”** (Thursday 2 July evening). Meera keeps the monsoon photo essay private and unfinished for now; the title remains provisional and hers. Candy is not an editor or client, and this is not a romance milestone.
+- If C2-61 was missed, Meera introduces the essay as new. C2-14 callback requires attendance at C2-83.
+- Moved C2-72 Appa call to Wednesday 1 July evening to avoid a time collision. Screenplay commits: `26d4b2e566074db7dd4bf305735bcb470717c000`, `2f41e667c6131bd2d73dbec83aa2f1904cae7b5e`.
+- Exact-head parser/CI pending; no selected-path total claimed. Continue Chapter Two only.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-81–C2-82)
 
 - Added C2-81, **“The route he won't rush”** (Sandeep's responsible adjustment to a weather-delayed delivery), and C2-82, **“The evening that stays ordinary”** (a quiet Sunday evening with Ajja and Ajji, not a farewell).
