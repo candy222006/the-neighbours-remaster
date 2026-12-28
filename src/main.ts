@@ -3953,7 +3953,7 @@ function renderDailyLife(): void {
         const recent = document.createElement('small');
         recent.className = 'daily-person-recent-activity';
         const previousPlace = townLocations.find(item => item.id === previousActivity.locationId)?.name ?? previousActivity.locationId;
-        recent.textContent = 'EARLIER TODAY · ' + previousPlace + ' · ' + previousActivity.activity;
+        recent.textContent = (previousActivity.dayIndex === state.world.dayIndex ? 'EARLIER TODAY' : 'YESTERDAY') + ' · ' + previousPlace + ' · ' + previousActivity.activity;
         card.append(recent);
       }
     }
