@@ -1655,7 +1655,7 @@ This is a deliberate **defer**, not a claim that the four scenes are complete in
 
 ## C2-46 — Ananya's family life enters the room — 28 December 2026
 
-After the full-scene audit, C2-46 received one distinct domestic beat rather than another client-design explanation. During the existing phone call, one of Ananya's children asks about the school model's paper bridge. Ananya tells them to leave it where it is until she gets home, jokes that yesterday it was a waterfall and today it has become structural engineering, and ends the call. This uses the already established children's science-model thread without naming or adding a character.
+After the full-scene audit, C2-46 received one distinct domestic beat rather than another client-design explanation. During the existing phone call, one of Ananya's children asks about the paper-bridge school project. Ananya tells them to leave it where it is until she gets home, jokes that yesterday it was a waterfall and today it has become structural engineering, and ends the call. This uses the already established children's science-model thread without naming or adding a character.
 
 The beat gives Ananya a glimpse of her family life in the middle of a professional visit and lets her humour appear outside client work. It does not turn Candy into a helper, introduce a romantic milestone, add a choice or flag, or change her household schedule. The scene's client outcome and personal-room exchange remain intact.
 
