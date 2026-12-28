@@ -25,6 +25,7 @@ import { canJoinAmbientConversation, resolveAmbientSocialConversation, resolveAm
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
 import { copyForwardSaveSlots } from './world/save-slots';
 import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
+import { getPublicPlaceCrowdSummary } from './world/public-place-crowds';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, recordIncome, raviStoreItems } from './story/economy';
@@ -3147,7 +3148,8 @@ function renderTownMap(): void {
       ? peopleHere.map(person => person.name.split(' ')[0].toUpperCase() + ' · ' + (person.status === 'with-you' ? 'WITH YOU' : person.status === 'busy' ? 'BUSY' : 'AROUND')).join(' / ')
       : isCurrent ? 'YOU ARE HERE' : 'FIRST-WEEK LOCATION';
     const openNow = state.mode === 'free-roam' ? isPublicPlaceOpen(location.id, currentWorldPeriod(state.world)) : null;
-    status.textContent = statusPresenceLabel + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
+    const crowd = state.mode === 'free-roam' ? getPublicPlaceCrowdSummary(location.id, presence) : null;
+    status.textContent = statusPresenceLabel + (crowd ? ' · ' + crowd.label : '') + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
     item.append(name, type, status);
     item.addEventListener('click', () => { selectedMapLocation = location.id; renderTownMap(); });
     directory.append(item);
@@ -3337,7 +3339,9 @@ function renderDailyLife(): void {
     name.textContent = place.name;
     const type = document.createElement('small');
     const openNow = isPublicPlaceOpen(place.id, period);
-    type.textContent = place.type + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
+    const scheduledPeople = peopleAt(day, period, place.id, state.flags, state.world.dayIndex);
+    const crowd = getPublicPlaceCrowdSummary(place.id, scheduledPeople);
+    type.textContent = place.type + (crowd ? ' · ' + crowd.label : '') + (openNow === null ? '' : ' · ' + (openNow ? 'OPEN NOW' : 'CLOSED NOW'));
     button.append(name, type);
     button.disabled = openNow === false;
     button.addEventListener('click', () => {
