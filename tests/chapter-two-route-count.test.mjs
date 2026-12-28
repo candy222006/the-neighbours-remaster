@@ -27,7 +27,7 @@ test("Chapter Two route counter covers the required route and seven major choice
   for (const state of report.results) {
     for (const key of ["shortest", "representative", "longest"]) {
       assert.equal(state[key].perScene.length, 61);
-      assert.ok(state[key].words > 65000);
+      assert.ok(state[key].words >= 72000);
     }
     const requiredIds = state.shortest.perScene.map((scene) => scene.id);
     assert.ok(requiredIds.includes("C2-01"));
