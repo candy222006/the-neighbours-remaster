@@ -2059,11 +2059,9 @@ He puts the phone face down and returns to the rolled drawing.
 He has experience with building work, but that does not make him the inspector for every shared place in town. If he accepts a task, he wants to know exactly what it includes and who has agreed to it. He does not ask me to check the square or follow up on the report. The concern has been described and passed on; it has not become a repair, a safety certificate or a maintenance rota.
 
 
-Kiran leaves the photograph open for another moment, then turns the phone face down. He tells me about a small consultancy job where a drawing showed enough clearance for a doorway, but the first visit revealed that people carrying equipment had to turn awkwardly around a cabinet. The measurements were not wrong. They simply had not answered the question about how the room would be used.
+He tells me about a small consultancy job where a drawing showed enough clearance for a doorway, but the first visit revealed that people carrying equipment had to turn awkwardly around a cabinet. The measurements were not wrong. They simply had not answered the question about how the room would be used.
 
 **KIRAN:** We changed the layout after seeing the route in person. Nobody had made a mistake. We had only been looking at one part of the problem.
-
-I look at the photograph again. The raised edge is visible, but the reason it is raised is not. The report can describe what someone saw without pretending to settle what needs to happen next.
 
 **CANDY:** So you have to know what the picture can answer before you decide what it means.
 
