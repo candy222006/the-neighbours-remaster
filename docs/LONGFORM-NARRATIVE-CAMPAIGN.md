@@ -661,3 +661,10 @@ C2-42 now distinguishes Deepa's role from that of the classroom teacher. The stu
 ## Chapter Two local voice and friendship texture — 28 December 2026
 
 The screenplay now uses light, situational Kannada-English code-switching across the fourteen-day chapter, following the established voice guide without turning phrases into a quota or catchphrase list. C2-60 also gives Isha and Tara a short, ordinary message exchange about their separate creative work. It reinforces their established friendship while keeping their projects independent and their current-build relationship strictly friendship-only.
+
+
+## Latest Chapter Two selected-path recount — 28 December 2026
+
+Verify game run **#2710** passed on screenplay commit `cf0cb0686b7bf47ad81b339102c049935749d42d`: story/relationship validation, **693/693 tests**, TypeScript check and Vite production build all passed. The route counter reports **56,094 shortest / 56,149 representative / 56,233 longest player-facing words** across 40 required mainline entries and seven major choices. It assumes full attendance and full cast availability at C2-01/C2-12, selects one branch per major choice and the matching callbacks, counts C2-28 afternoon only, and excludes C2-41/C2-63, complete first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes. This is a full-attendance/full-cast screenplay estimate, not a typical route or measured runtime. The shortest path remains **15,906 words below** the 72,000-word minimum.
+
+The raw screenplay file contains **84,081 words** across 42 C2 section headings, including all branches, optional material and author-facing text; it is not a route count. The latest narrative pass corrected C2-46's client-room continuity, grounded Deepa's school-administrator role in C2-42, added situational Kannada-English code-switching across the chapter, and showed Isha and Tara's established friendship in C2-60. The seven major choices, existing route gates and resident ownership remain unchanged. Chapter Two is still the only active chapter; do not start Chapter Three.
