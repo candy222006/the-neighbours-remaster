@@ -1529,3 +1529,8 @@ C2-48 was consolidated to remove repeated rehearsal explanation while preserving
 ## Verified route-count checkpoint after continuity audit — 28 December 2026
 
 The current route counter passed Verify game run **#2681** on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`. Exact selected-path output: **55,461 shortest / 55,516 representative / 55,600 longest** across 40 required mainline entries and seven major choices. This includes the C2-62 midpoint, consolidated C2-48, and attended-only C2-28/C2-43/C2-47 callbacks. It excludes C2-41/C2-63, full first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes. Full attendance/full cast are assumed; the shortest path is 16,539 words below the 72,000-word lower target. This is not measured playtime.
+
+
+## Kabir first-meeting distinction — 28 December 2026
+
+C2-07 / `c2-kabir-bridge` is not Kabir's first meeting; it is a later optional week-three callback. If the earlier Saturday-afternoon first meeting is missed, required C2-20 supplies the introduction. The optional C2-07 callback must not suppress C2-12's Saturday 27 June afternoon review.
