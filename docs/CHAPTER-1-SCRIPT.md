@@ -1956,3 +1956,8 @@ The latest available Verify attempt (#52383926022) reached the automated suite b
 ## Runtime editorial correction — Tuesday dialogue attribution (29 December 2026)
 
 The Tuesday breakfast, shopkeeper follow-up and shopkeeper-directions beats now use first-person narration where the text contains Candy's actions or several speakers. Ananya's Tuesday introduction, brief introduction, garden/WhatsApp invitation and goodbye remain character-led beats but contain only lines she could actually say. This corrects a presentation mismatch: the runtime displays a named speaker's portrait and name above the entire text, so third-person stage directions must not be placed in a character's speaking panel. The runtime is authoritative; tests in `tests/chapter-one-voice.test.mjs` protect this rule for the corrected Tuesday scenes.
+
+
+## Runtime editorial correction — Wednesday dialogue attribution (29 December 2026)
+
+The first Meera encounter and Wednesday evening family conversation have been cleaned up so the character portrait/name is shown only when the named character is actually speaking. Candy's answer is now direct dialogue; Meera's work and brief follow-up beats remain direct dialogue; action-heavy photo discussions and multi-speaker evening exchanges use first-person narration. The invitation, missed-encounter route, chemistry/familiarity/respect choices and all onward destinations are preserved. Regression coverage is in `tests/chapter-one-voice.test.mjs`.
