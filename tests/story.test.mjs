@@ -2322,3 +2322,18 @@ test('Nandini’s Week One course remains an interest rather than a false enroll
   assert.match(plan, /reminder in her calendar to decide before registration closes/i);
   assert.doesNotMatch([call, hesitation, discussion, interest, plan].join(' '), /I just signed up|she has signed up|she has enrolled|she attended the first session/i);
 });
+
+test('Arjun’s Friday call answers either closing response before Saturday', () => {
+  const call = story['friday-call-arjun'];
+  assert.deepEqual(call.choices.map(choice => choice.next), [
+    'friday-call-arjun-settled',
+    'friday-call-arjun-busy'
+  ]);
+  assert.match(story['friday-call-arjun-settled'].text, /Good\. Let the place get familiar at its own speed/i);
+  assert.match(story['friday-call-arjun-busy'].text, /deadlines landed together/i);
+  for (const id of ['friday-call-arjun-settled', 'friday-call-arjun-busy']) {
+    assert.equal(story[id].next, 'saturday-morning');
+    assert.equal(story[id].day, 'FRIDAY');
+    assert.equal(story[id].period, 'NIGHT');
+  }
+});
