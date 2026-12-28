@@ -4311,12 +4311,6 @@ She puts it back in its envelope. The remaining prints are a beginning, not a fi
 
 **MEERA:** Maybe rain isn't the subject. Maybe it's just what makes the changes easier to notice. I don't want to name it before I know what it is.
 
-She puts the contact sheets into a folder, then takes them out again. The order still bothers her. She places the road image beside the open shutters, moves the chairs between them and finally returns the bus shelter to the second position.
-
-**MEERA:** I keep trying to make these look as if they happened in a sequence. They didn't. I found them on different days.
-
-I ask whether the order needs to follow the days they were taken.
-
 **MEERA:** Not necessarily. But if I arrange them as if one thing caused the next, people will read a story I haven't actually seen.
 
 She points to the road image. It was taken after the rain had stopped, but the people who cleared the water and moved the chairs were not the same people in the other photographs. She cannot claim that one action led to another. The pictures can sit together because they share a feeling, not because they document one continuous event.
@@ -4340,10 +4334,6 @@ She does not sound uncertain about taking the photographs. She is uncertain abou
 I ask whether she is worried that the photographs will never turn into anything.
 
 **MEERA:** A little. But not every thing I notice has to become a finished project. If I stop looking because I can't promise an ending, I will miss the part that made me start.
-
-She puts the tea-stall photograph back in its separate envelope. It is still a picture she likes; it simply belongs to another idea. The four prints remain in their loose sequence, with the gap left between the shelter and the shutters.
-
-Nothing has to be sent to anyone; there is no client waiting for a preview and no deadline attached to the work. Tomorrow she may add another photograph or decide one of these does not belong.
 
 Before I leave, she returns to the first print.
 
