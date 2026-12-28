@@ -1,3 +1,11 @@
+# Latest execution checkpoint — 28 December 2026 (Meera title knowledge gate)
+
+- Updated C2-61's cross-chapter continuity note: *Between showers* is a provisional Meera-owned title. A later callback may assume Candy knows it only if he attended C2-61; otherwise it must be introduced as new. No Chapter Three screenplay work was started.
+- Screenplay commit: `33ead96756058bc435f362fb4958c80cb4702380`. No selected-path word-count change; continuity note is excluded.
+- Continue Chapter Two only; no merge/rebase or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-41 recovery)
 
 - Added missed-introduction recovery for Deepa and Kabir in optional C2-41. If C2-42 or C2-20 was missed, the unfamiliar resident introduces themself and uses existing `met-deepa-shetty` / `met-kabir` flags and first-meeting memories. Known residents do not repeat introductions.
