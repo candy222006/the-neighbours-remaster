@@ -2144,25 +2144,27 @@ She says one part of the arrangement keeps pulling her attention. When she plays
 - **If Candy saw C2-48:** Tara says she brought both versions to rehearsal as planned.
 - **If Candy missed C2-48:** Tara gives a brief recap: she had been deciding whether to send a preview or wait until the group could hear the transition together.
 
-The group listened to both versions in context. One player preferred the longer pause because it made the transition clearer; another preferred the shorter because the full arrangement carried the phrase forward. Tara did not turn those comments into a vote. They tried both during the run-through and noticed that the longer pause worked when the previous phrase was soft, while the shorter worked when the full section had more energy. She has not settled the final arrangement, but she has learned that the answer depends on context, not on which isolated recording sounds cleaner.
+The group listened to both versions in context. They did not vote on which recording sounded better. They tried the longer pause first, with the previous phrase ending softly. The next entrance came in late enough that the room seemed to go quiet around it. Then they tried the shorter version. It carried the movement forward, but Tara's entrance arrived almost on top of the sound that was supposed to lead into it.
 
-She admits that she had gone into rehearsal hoping the group would choose the version she had worked on longest. She knew the other arrangement might be better, but she had become attached to the small details she had adjusted on her own. When another player suggested keeping her opening and changing only the transition, she first heard it as a compromise that would make her work less important.
+One player suggested keeping Tara's opening and changing only the transition. Tara says she disliked the suggestion for about thirty seconds. She had spent the most time on the longer version, and part of her wanted the group to recognise that effort by choosing it. But they tried the suggestion anyway. One person let the last note ring a little longer; another waited for it to fade before beginning the next phrase. The transition felt less like a gap that needed filling and more like a moment when everyone had to listen.
 
-Then they played it. The opening still sounded like the part she had built, while the revised transition gave everyone else a clearer place to enter. She says it was irritating how well it worked.
+It was not perfect. When they played the full section with more energy, the shorter entrance still worked better. When they played it softly, the longer space gave the next phrase room to arrive. Tara had been trying to choose one recording as if the piece would sound the same every time. The group had shown her that the transition changed with the way they played the rest of it.
 
-She says there was another part of the rehearsal she had not expected to enjoy. Once they stopped comparing the recordings and played the whole section, she could hear details that had been invisible when she listened alone. One player left a little more space before the next phrase. Another held a note longer than she had in her recording. Neither change was written into her version, but both made the transition feel less like a join between two pieces and more like one shared movement.
+**TARA:** It was irritating how much better the middle sounded when somebody else touched it.
+
+She smiles as she says it. She is pleased with the result, but she is not pretending she found it easy to let the others change something she had worked on. The opening still carries the shape she wanted. The group has made the transition more flexible, and she can hear why that matters when everyone is playing together.
+
+She says there was another part of the rehearsal she had not expected to enjoy. Once they stopped comparing the recordings and played the whole section, she could hear details that had been invisible when she listened alone. One person left a little more space before the next phrase. Another held the final note longer than she had in her recording. Neither change was written into her version, but both helped the transition feel like one shared movement instead of two pieces joined together.
 
 **TARA:** I used to think I had to know exactly what I wanted before I brought something to the group. Otherwise I was wasting their time.
 
-She says she still wants to arrive with an idea that is clear enough for people to try. She does not want the rehearsal to become a room where everyone guesses what she means. But she is beginning to see that a first version is not supposed to contain every answer. It gives the others something specific to respond to. Their suggestions can change the shape without erasing the work that came before.
+She still wants to arrive with an idea clear enough for people to try. She does not want the rehearsal to become a room where everyone guesses what she means. But she is beginning to see that a first version can be specific without being complete. It gives the others something real to respond to; their suggestions can change its shape without erasing the work that came before.
 
 I ask whether it is difficult to hear a part she wrote played differently from the way she imagined it.
 
 **TARA:** Sometimes. Especially when I know exactly where I wanted the sound to land. But then somebody plays it another way and I hear a possibility I didn't make room for.
 
-She turns the folded sheet over and looks at the pencil marks on the back. They are not corrections so much as reminders: listen to the entrance, leave room after the phrase, don't rush the next part. She says she wants to bring those reminders to the next rehearsal, but not as instructions for everyone else. They are things she wants to pay attention to herself.
-
-The group does not need her to arrive with a finished answer. It needs her to explain the idea clearly enough that they can play it together, then listen to what happens. She seems more comfortable with that distinction now. The arrangement is still hers to shape, but it does not have to remain untouched to remain recognisably her work.
+She turns the folded sheet over and looks at the pencil marks on the back. They are not corrections so much as reminders: listen to the entrance, leave room after the phrase, don't rush the next part. She wants to bring those reminders to the next rehearsal, but not as instructions for everyone else. They are things she wants to pay attention to herself.
 
 **TARA:** I wanted the whole thing to be mine because I'd spent time on it. But the group has to play it, not just listen to me explain it.
 
