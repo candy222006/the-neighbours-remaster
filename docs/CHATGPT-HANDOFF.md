@@ -1,3 +1,13 @@
+# Latest execution handoff — 28 December 2026 (Kiran C2-21 editorial pass)
+
+- **PR #283** remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Latest screenplay commit: `c012f62b5b2711d58cbc5ac1551b5c0923746435`.
+- C2-21 was tightened after comparing it with C2-44. The later scene now keeps the specific paving-photo report, Kiran's response boundary and one distinct consultancy example about a measured doorway clearance that did not reflect how people used the room. Repeated explanations about what a photograph can prove and how a neighbour's request can become an assumed repair promise were removed.
+- **Verify game #2859** was queued/running on exact screenplay commit `c012f62b5b2711d58cbc5ac1551b5c0923746435` at this checkpoint. Do not claim it passed until the run completes. Refresh the route parser from that exact-head run before publishing a new count.
+- The last confirmed parser output remains **55,506 / 55,567 / 55,694** from the preceding screenplay head `063415132518285fb932f88fd5ec8378949b6ae8`; it does not include the C2-21 trim. The 72,000–86,400 target remains unmet.
+- Chapter Two only. No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase.
+
+---
+
 # Latest execution handoff — 28 December 2026 (exact-head verification refresh)
 
 - **PR #283** remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Exact current head: `063415132518285fb932f88fd5ec8378949b6ae8`; current `main`: `dce537c9825da631275ce800a52ef2ce2f6fca5b`. Do not merge or rebase during the Chapter Two story pass.
