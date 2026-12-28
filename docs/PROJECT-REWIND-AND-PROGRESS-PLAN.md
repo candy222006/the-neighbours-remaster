@@ -1,3 +1,5 @@
+**Latest verified main update (28 December 2026):** PR #328, [Add schedule-aware everyday conversations at grandparents' home](https://github.com/candy222006/the-neighbours-remaster/pull/328), merged as `06eb73617cd606f8bfc4aaf6acb0689052b2f179`. Exact-head Verify run **#52297360754** passed on `115672f4c3cb468cb913d9fb8b613650d2169c83`, including dependency installation, story/relationship validation, TypeScript checking and production build. The grandparents' home explorer now surfaces existing Ajja/Ajji everyday exchanges only when the resident is scheduled and present; eligible story moments retain priority, and the other available grandparent remains available for an ordinary catch-up. Existing daily-social flags, dialogue, journal/history and shared time advancement are reused. The home explorer refreshes after the interaction. No new story/dialogue, relationship effect, save schema, dependency, artwork, audio or Android packaging was introduced. No manual gameplay or Android-device test is claimed.
+
 # Project Rewind and Progress Plan
 
 **Audit date:** 27 December 2026  
