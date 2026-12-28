@@ -579,6 +579,8 @@ function renderPhone(): void {
       state.flags = result.flags;
       state.history.push('Phone — sent a message to the Lane Residents group.');
       recordJournalEntry('people', 'Message to Lane Residents', result.message.body);
+      draft.value = '';
+      updateDraftState();
       save(true);
       renderPhone();
       toast('Message sent to the Lane Residents group.');
