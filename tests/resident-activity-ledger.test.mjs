@@ -117,7 +117,7 @@ test('recent routine context is shown only when a resident is actually around at
   const end = main.indexOf('const schedule =', start);
   const cards = main.slice(start, end);
   assert.match(cards, /if \(person\.status === 'around'\)/);
-  assert.match(cards, /getLatestResidentActivity\(/);
+  assert.match(cards, /getLatestPublicResidentActivity\(/);
   assert.match(cards, /daily-person-recent-activity/);
   assert.match(cards, /EARLIER TODAY|YESTERDAY/);
   assert.match(main, /recordResidentActivityWindow\(\s*state\.residentActivities,\s*day,\s*period,\s*state\.flags,\s*state\.world\.dayIndex/);
