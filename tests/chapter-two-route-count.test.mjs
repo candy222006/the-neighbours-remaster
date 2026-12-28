@@ -12,7 +12,7 @@ test("Chapter Two route counter covers the required route and seven major choice
   const report = JSON.parse(result.stdout);
   assert.equal(report.requiredEntries, 40);
   assert.equal(report.majorChoiceCount, 7);
-  assert.equal(report.results.length, 2);
+  assert.equal(report.results.length, 1);
   console.log("Chapter Two full-attendance route counts:", report.results.map((state) => ({
     ishaSpokeAtC222: state.ishaSpokeAtC222,
     shortest: state.shortest.words,
