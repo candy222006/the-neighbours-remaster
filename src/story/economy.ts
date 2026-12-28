@@ -1,6 +1,6 @@
 import type { EconomyState, StoreItem } from './types';
 import { performInteraction } from '../world/interactions';
-import { MARKET_PRODUCTS } from '../world/market';
+import { MARKET_PRODUCTS, getMarketProduct, recordMarketPurchase } from '../world/market';
 import { PHARMACY_PRODUCTS } from '../world/pharmacy';
 
 export const raviStoreItems: StoreItem[] = [
@@ -174,6 +174,97 @@ export function recordExpense(
       inventory: interaction.state.inventory,
       transactions: [...state.transactions, transaction].slice(-MAX_TRANSACTIONS)
     }
+  };
+}
+
+export type MarketBasketLine = { itemId: string; quantity: number };
+
+export type MarketBasketPurchaseResult =
+  | { ok: true; state: EconomyState; flags: string[]; total: number; itemCount: number }
+  | { ok: false; reason: 'empty-basket' | 'unknown-item' | 'invalid-quantity' | 'duplicate-item' | 'sold-out' | 'insufficient-funds' | 'invalid-state'; state: EconomyState; flags: string[] };
+
+ /**
+  * Checks every line against daily market stock, then commits wallet, inventory,
+  * stock and one ledger transaction together. Failed checkouts leave both inputs untouched.
+  */
+export function purchaseMarketBasket(
+  state: EconomyState,
+  flags: readonly string[],
+  dayIndex: number,
+  lines: readonly MarketBasketLine[]
+): MarketBasketPurchaseResult {
+  if (!Array.isArray(lines) || lines.length === 0) return { ok: false, reason: 'empty-basket', state, flags: [...flags] };
+  const seen = new Set<string>();
+  let total = 0;
+  let nextFlags = [...flags];
+  const effects: { inventory: { itemId: string; delta: number } }[] = [];
+
+  for (const line of lines) {
+    if (!line || typeof line.itemId !== 'string') return { ok: false, reason: 'unknown-item', state, flags: [...flags] };
+    if (seen.has(line.itemId)) return { ok: false, reason: 'duplicate-item', state, flags: [...flags] };
+    seen.add(line.itemId);
+    if (!Number.isSafeInteger(line.quantity) || line.quantity < 1 || line.quantity > 99) {
+      return { ok: false, reason: 'invalid-quantity', state, flags: [...flags] };
+    }
+    const product = getMarketProduct(line.itemId);
+    if (!product) return { ok: false, reason: 'unknown-item', state, flags: [...flags] };
+    const stock = recordMarketPurchase(product, dayIndex, nextFlags, line.quantity);
+    if (!stock.ok) {
+      return { ok: false, reason: stock.reason === 'sold-out' ? 'sold-out' : 'invalid-quantity', state, flags: [...flags] };
+    }
+    nextFlags = stock.flags;
+    total += product.price * line.quantity;
+    if (!Number.isSafeInteger(total)) return { ok: false, reason: 'invalid-state', state, flags: [...flags] };
+    effects.push({ inventory: { itemId: product.id, delta: line.quantity } });
+  }
+
+  if (!Number.isSafeInteger(total) || total <= 0) return { ok: false, reason: 'invalid-state', state, flags: [...flags] };
+  const itemCount = lines.reduce((sum, line) => sum + line.quantity, 0);
+  const description = 'Morning market basket · ' + itemCount + (itemCount === 1 ? ' item' : ' items');
+  const interaction = performInteraction(
+    {
+      id: 'market-basket-checkout:' + dayIndex + ':' + nextTransactionId(state.transactions, 'purchase-'),
+      kind: 'buy',
+      label: description,
+      moneyCost: total,
+      effects,
+      resultText: description
+    },
+    { flags: [] },
+    {
+      wallet: state.wallet,
+      timeUnits: 0,
+      inventory: state.inventory,
+      flags: [],
+      objectStates: {},
+      completedActions: []
+    }
+  );
+  if (!interaction.ok) {
+    return {
+      ok: false,
+      reason: interaction.reason === 'You do not have enough money.' ? 'insufficient-funds' : 'invalid-state',
+      state,
+      flags: [...flags]
+    };
+  }
+  const transaction = {
+    id: nextTransactionId(state.transactions, 'purchase-'),
+    kind: 'purchase' as const,
+    amount: -total,
+    description,
+    balanceAfter: interaction.state.wallet
+  };
+  return {
+    ok: true,
+    state: {
+      wallet: interaction.state.wallet,
+      inventory: interaction.state.inventory,
+      transactions: [...state.transactions, transaction].slice(-MAX_TRANSACTIONS)
+    },
+    flags: nextFlags,
+    total,
+    itemCount
   };
 }
 
