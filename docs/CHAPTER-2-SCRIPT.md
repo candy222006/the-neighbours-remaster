@@ -134,7 +134,8 @@ The dates below are intended anchors. During implementation, availability window
 | Fri 19 Jun, morning | C2-19 — The drawing from the entrance | Ananya presents two viable layout options and states her recommendation with its trade-off. |
 | Fri 19 Jun, afternoon | C2-55 — The walk that can turn back early | Candy joins Ajja's established lake walk without turning it into a duty. |
 | Fri 19 Jun, evening | C2-48 — The version she hasn't sent | Tara's rehearsal process begins with a focused request for useful feedback. |
-| Sat 20 Jun, morning | C2-65 — The market under the awnings | Established Monsoon Welcome Market; ordinary seasonal town life, with Isha/Tara only if both are known and present. |\n| Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
+| Sat 20 Jun, morning | C2-65 — The market under the awnings | Established Monsoon Welcome Market; ordinary seasonal town life, with Isha/Tara only if both are known and present. |
+| Sat 20 Jun, afternoon | C2-01 — A place people use differently | Existing opening anchor; preserve current route variants and presence rules. |
 | Sat 20 Jun, evening | C2-58 — The invitation he keeps rewriting | Rohan's earlier choice about a future group invitation; sets up C2-26's later unhosted game. |
 
 | Sun 21 Jun, morning | C2-45 — The time they can actually give | Kavitha and Sandeep explain their availability and create the written note later seen at the noticeboard. |
@@ -192,7 +193,7 @@ The scene map is a production sequence, not a rigid checklist. C2-13 remains opt
 
 ## Mainline expansion draft — 27 December 2026
 
-The 16 standalone schedule-aware mainline scene units (C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37) are now consolidated in Section 3A of this master screenplay. Their source/candidate notes remain in [`CHAPTER-2-MAINLINE-EXPANSION.md`](CHAPTER-2-MAINLINE-EXPANSION.md); use the master screenplay as the narrative authority. C2-18 is integrated into C2-22; C2-27, C2-30, C2-31, C2-33, C2-34, C2-35, C2-38 and C2-39 are integration notes folded into other scenes; C2-40 is an integration note for the existing C2-14 close. The intended chapter duration remains **5–6 hours of player-facing main authored story**; the current material is far below that target and does not verify it. C2-28 is drafted as separate morning and afternoon segments with a safe fallback if either is missed; runtime must implement separate triggers. No runtime scenes have been added; existing C2-01, C2-12 and C2-14 remain runtime authority.
+Historical expansion note — 27 December 2026. The original 16 standalone schedule-aware scene units (C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37) were the first expansion batch. Their source/candidate notes remain in [`CHAPTER-2-MAINLINE-EXPANSION.md`](CHAPTER-2-MAINLINE-EXPANSION.md); the current playable-order map above and the 61-entry master screenplay supersede this earlier inventory. C2-18 was integrated into C2-22; C2-27, C2-30, C2-31, C2-33, C2-34, C2-35, C2-38 and C2-39 remain integration notes; C2-40 was an integration note for the original C2-14 close. The current screenplay route is intended to support **5–6 hours of player-facing main authored story**, but its route estimate is not measured runtime and the additional scenes are not automatically runtime triggers. C2-28 remains split into morning and afternoon segments with safe recovery if either is missed. Runtime authority remains the implemented story in `src/story`; this screenplay is the narrative master, not proof that all 61 entries are playable.
 
 ## 3. Script
 
