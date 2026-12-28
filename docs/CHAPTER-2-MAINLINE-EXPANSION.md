@@ -1,3 +1,9 @@
+## Meera first-meeting recovery flag consistency — 28 December 2026
+
+Clarified the C2-47 and C2-28 Meera recovery text to name the existing `met-meera` flag and first-meeting memory explicitly, matching C2-17 and C2-59. No new flag or introduction was created. This is an authoring-clarity correction; the parser excludes the recovery blocks, so selected-route word totals do not change.
+
+---
+
 ## C2-20 Kabir's unresolved bus-stop question — 28 December 2026
 
 Added a short child-led setup after Kabir asks whether his model needs a bus stop. He tests a blank card in two positions, discovers that the bus's turning space and a person's waiting space are separate questions, and leaves the placement undecided. Kiran asks a question but does not solve the model. This gives C2-41's optional Sunday-morning bus-stop scene a clearer progression from the mandatory Wednesday model beat without importing the optional scene into the normal route.
