@@ -156,7 +156,7 @@ The scene windows were checked against the current resident schedule in `src/wor
 - C2-17 and C2-59: Meera is scheduled at the green path on Wednesday mornings. C2-17 is Wednesday 17 June; C2-59 is Wednesday 24 June. They are separate weeks and separate story beats.
 - C2-19: Ananya is at home Friday morning.
 - C2-20: Kabir and Kiran are both scheduled at the Shetty home Wednesday evening.
-- C2-22 and C2-49: Isha is at the Shetty home Thursday afternoon.
+- C2-49: Isha is at the Shetty home Thursday afternoon. C2-22 is at the existing square noticeboard; Isha speaks only if Candy has met her and she is present to check the draft, otherwise the public notice is read alone.
 - C2-26: Rohan is at the Nayak home Thursday evening.
 - C2-37: Tara is at the square Saturday evening after rehearsal.
 - C2-42: Deepa is at the Shetty home Monday morning.
