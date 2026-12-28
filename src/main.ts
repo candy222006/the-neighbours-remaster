@@ -995,7 +995,7 @@ function renderPhoneShared(): void {
   titleInput.placeholder = 'Note title';
   titleInput.setAttribute('aria-label', 'Note title');
   const bodyInput = document.createElement('textarea');
-  bodyInput.maxLength = 2000;
+  bodyInput.maxLength = 1200;
   bodyInput.required = true;
   bodyInput.rows = 4;
   bodyInput.placeholder = 'Write something to pick up on your computer…';
@@ -5319,6 +5319,40 @@ function renderComputerFiles(container: HTMLElement): void {
   if (activeComputerFileId !== null) {
     renderComputerUserFileEditor(container, userFiles);
     return;
+  }
+  if (activeComputerFolder !== 'All files') {
+    const folderActions = document.createElement('div');
+    folderActions.className = 'computer-notes-actions';
+    const renameInput = document.createElement('input');
+    renameInput.type = 'text';
+    renameInput.maxLength = 32;
+    renameInput.value = activeComputerFolder;
+    renameInput.setAttribute('aria-label', 'Rename selected folder');
+    const rename = document.createElement('button');
+    rename.type = 'button';
+    rename.textContent = 'RENAME FOLDER';
+    rename.addEventListener('click', () => {
+      const name = renameInput.value.trim();
+      if (!name) { toast('Folder name cannot be empty.'); return; }
+      if (userFiles.some(file => (file.folder ?? 'Unfiled') === activeComputerFolder) && userFiles.some(file => (file.folder ?? 'Unfiled') === name) && name !== activeComputerFolder) {
+        toast('A folder with that name already exists.'); return;
+      }
+      const updated = userFiles.map(file => (file.folder ?? 'Unfiled') === activeComputerFolder ? { ...file, folder: name } : file);
+      state.flags = replaceComputerUserFiles(state.flags, updated);
+      activeComputerFolder = name;
+      save(true); renderComputerApp(); toast('Folder renamed.');
+    });
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.textContent = 'DELETE FOLDER';
+    remove.addEventListener('click', () => {
+      const updated = userFiles.map(file => (file.folder ?? 'Unfiled') === activeComputerFolder ? { ...file, folder: 'Unfiled' } : file);
+      state.flags = replaceComputerUserFiles(state.flags, updated);
+      activeComputerFolder = 'All files';
+      save(true); renderComputerApp(); toast('Folder deleted. Its files were moved to Unfiled.');
+    });
+    folderActions.append(renameInput, rename, remove);
+    container.append(folderActions);
   }
   const create = document.createElement('button');
   create.type = 'button';
