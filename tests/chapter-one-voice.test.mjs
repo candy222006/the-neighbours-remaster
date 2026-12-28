@@ -20,14 +20,14 @@ test('Devika return scene keeps Candy in first-person narration', () => {
   assert.doesNotMatch(chapterOneStory['thursday-devika-return'].text, /gives you a brief, appreciative nod/);
 });
 
-test('every day of Week One includes natural Kannada in authored dialogue', () => {
+test('every day of Week One includes readable Romanised Kannada in authored dialogue', () => {
   const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
   for (const day of days) {
     const dialogue = Object.values(chapterOneStory)
       .filter(beat => beat.day === day && beat.speaker !== 'Narration')
       .map(beat => beat.text)
       .join(' ');
-    assert.match(dialogue, /[\u0C80-\u0CFF]/, day + ' should retain spoken Kannada, not only English narration');
+    assert.match(dialogue, /\b(?:ayyo|haudu|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aaytu)\b/i, day + ' should retain Romanised spoken Kannada, not only English narration');
   }
 });
 
@@ -172,12 +172,12 @@ test('Devika uses measured Kannada in familiar conversations, not only her intro
   ]) {
     assert.match(
       chapterOneStory[id].text,
-      /[\u0C80-\u0CFF]/,
+      /\b(?:ayyo|haudu|howdu|gottu|sari|maga|banni|baa|illi|illa|nimma|nanna|tumba|kelasa|maatu|beda|andre|yaake|hege|chennagide|dhanyavaada|svalpa|beku|aaytu)\b/i,
       id + ' should carry Devika’s natural Kannada-English voice'
     );
   }
-  assert.match(chapterOneStory['thursday-devika-personal'].text, /ನೆಮ್ಮದಿ/);
-  assert.match(chapterOneStory['sunday-devika-personal'].text, /ಕೆಲಸದ ಮಾತೇ ಬೇಡ/);
+  assert.match(chapterOneStory['thursday-devika-personal'].text, /nemmadi/);
+  assert.match(chapterOneStory['sunday-devika-personal'].text, /kelasada maatee beeda/);
 });
 
 test('Ananya, Meera and Devika retain distinct conversational voices', () => {
@@ -209,13 +209,13 @@ test('Ananya, Meera and Devika retain distinct conversational voices', () => {
 test('Ananya and Devika retain natural Kannada in their quieter Week One exchanges', () => {
   assert.match(
     chapterOneStory['friday-ananya-work'].text,
-    /ಸ್ವಲ್ಪ ಸಮಯ ನನಗಾಗಿಯೂ ಇಟ್ಟುಕೊಳ್ಳಬೇಕು/,
+    /svalpa samaya nanagaagiyuu ittukollabeeku/,
     'Ananya should code-switch naturally while talking about protecting personal time'
   );
   assert.match(
     chapterOneStory['saturday-team-devika'].text,
-    /ನೀರು ಹಾಕೋಕೆ ಬೆಳಕು ಬೇಕಿಲ್ಲ/,
-    'Devika should retain her dry, familiar voice during the practical watering-rota exchange'
+    /niiru haakooke belaku beekilla/,
+    'Devika should retain her dry, familiar voice in Romanised Kannada during the practical watering-rota exchange'
   );
 });
 
