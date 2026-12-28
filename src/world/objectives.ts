@@ -45,10 +45,20 @@ export function objectiveFlag(id: string, state: 'accepted' | 'declined' | 'comp
 const OBJECTIVE_STATE_FLAG_PATTERN = /^objective:[a-z0-9][a-z0-9-]*:(accepted|declined|completed|missed)$/;
 
 /** Keep explicit objective lifecycle state beyond the general save flag-count cap. */
-export function retainObjectiveFlags(flags: string[], retainedFlags: string[]): string[] {
+export function retainObjectiveFlags(
+  flags: string[],
+  retainedFlags: string[],
+  definitions: readonly ObjectiveDefinition[] = []
+): string[] {
+  const objectiveRelatedFlags = new Set(definitions.flatMap(definition => [
+    ...(definition.requiredFlags ?? []),
+    ...(definition.blockedFlags ?? []),
+    ...(definition.completeWhen?.allFlags ?? []),
+    ...(definition.completeWhen?.anyFlags ?? [])
+  ]));
   return [...new Set([
     ...retainedFlags,
-    ...flags.filter(flag => OBJECTIVE_STATE_FLAG_PATTERN.test(flag))
+    ...flags.filter(flag => OBJECTIVE_STATE_FLAG_PATTERN.test(flag) || objectiveRelatedFlags.has(flag))
   ])];
 }
 

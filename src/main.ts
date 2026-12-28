@@ -2318,7 +2318,7 @@ function restoreSave(raw: string): boolean {
       : [];
     const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-note:'))];
     const restoredFlags = migrateAnanyaChapterFlags(
-      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags), restoredWorld.dayIndex)),
+      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags, OBJECTIVES), restoredWorld.dayIndex)),
       relationshipFor('ananya')
     );
     state = {
