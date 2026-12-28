@@ -13,22 +13,22 @@ async function loadModule(path) {
 
 test('player messages are normalized, bounded and stored in save flags', async () => {
   const outbox = await loadModule('../src/world/phone-outbox.ts');
-  const created = outbox.createPlayerPhoneMessage([], '  Hello   everyone.\n\nSee you soon.  ', 8, 'AFTERNOON');
+  const created = outbox.createPlayerPhoneMessage([], 'lane-residents', 'Lane Residents', '  Hello   everyone.\n\nSee you soon.  ', 8, 'AFTERNOON');
   assert.ok(created);
   assert.equal(created.message.id, 'player-message-1');
   assert.equal(created.message.body, 'Hello everyone.\n\nSee you soon.');
   assert.deepEqual(outbox.getPlayerPhoneMessages(created.flags), [created.message]);
-  assert.equal(outbox.createPlayerPhoneMessage([], '   ', 8, 'AFTERNOON'), null);
-  assert.equal(outbox.createPlayerPhoneMessage([], 'x'.repeat(outbox.PLAYER_PHONE_MESSAGE_MAX_LENGTH + 1), 8, 'AFTERNOON'), null);
-  assert.equal(outbox.createPlayerPhoneMessage([], 'Hello', -1, 'AFTERNOON'), null);
-  assert.equal(outbox.createPlayerPhoneMessage([], 'Hello', 8, 'INVALID'), null);
+  assert.equal(outbox.createPlayerPhoneMessage([], 'lane-residents', 'Lane Residents', '   ', 8, 'AFTERNOON'), null);
+  assert.equal(outbox.createPlayerPhoneMessage([], 'lane-residents', 'Lane Residents', 'x'.repeat(outbox.PLAYER_PHONE_MESSAGE_MAX_LENGTH + 1), 8, 'AFTERNOON'), null);
+  assert.equal(outbox.createPlayerPhoneMessage([], 'lane-residents', 'Lane Residents', 'Hello', -1, 'AFTERNOON'), null);
+  assert.equal(outbox.createPlayerPhoneMessage([], 'lane-residents', 'Lane Residents', 'Hello', 8, 'INVALID'), null);
 });
 
 test('player messages keep stable IDs and chronological ordering', async () => {
   const outbox = await loadModule('../src/world/phone-outbox.ts');
-  const first = outbox.createPlayerPhoneMessage([], 'First note', 3, 'EVENING');
-  const second = outbox.createPlayerPhoneMessage(first.flags, 'Second note', 4, 'MORNING');
-  const third = outbox.createPlayerPhoneMessage(second.flags, 'Third note', 3, 'NIGHT');
+  const first = outbox.createPlayerPhoneMessage([], 'lane-residents', 'Lane Residents', 'First note', 3, 'EVENING');
+  const second = outbox.createPlayerPhoneMessage(first.flags, 'lane-residents', 'Lane Residents', 'Second note', 4, 'MORNING');
+  const third = outbox.createPlayerPhoneMessage(second.flags, 'lane-residents', 'Lane Residents', 'Third note', 3, 'NIGHT');
   assert.deepEqual(outbox.getPlayerPhoneMessages(third.flags).map(message => message.id), [
     'player-message-1', 'player-message-3', 'player-message-2'
   ]);
@@ -39,7 +39,7 @@ test('the saved outbox is capped and survives the general save-flag retention ca
   const outbox = await loadModule('../src/world/phone-outbox.ts');
   let flags = [];
   for (let i = 0; i < 101; i += 1) {
-    const next = outbox.createPlayerPhoneMessage(flags, 'Message ' + i, i, 'MORNING');
+    const next = outbox.createPlayerPhoneMessage(flags, 'lane-residents', 'Lane Residents', 'Message ' + i, i, 'MORNING');
     assert.ok(next);
     flags = next.flags;
   }
@@ -58,8 +58,8 @@ test('group chat composer renders sent messages without inventing NPC replies or
   assert.match(main, /id="phone-message-composer"/);
   assert.match(main, /maxlength="300"/);
   assert.match(main, /state\.flags\.includes\('joined-lane-group'\)/);
-  assert.match(main, /createPlayerPhoneMessage\(state\.flags, draft\.value/);
-  assert.match(main, /getPlayerPhoneMessages\(state\.flags\)/);
+  assert.match(main, /createPlayerPhoneMessage\(state\.flags, 'lane-residents', 'Lane Residents', draft\.value/);
+  assert.match(main, /getPlayerPhoneMessages\(state\.flags, 'lane-residents'\)/);
   assert.match(main, /bubble\.className = 'phone-message phone-message-outgoing'/);
   assert.match(main, /recordJournalEntry\('people', 'Message to Lane Residents'/);
   assert.match(main, /draft\.value = ''/);
@@ -74,4 +74,30 @@ test('player messages are retained and length-limited during save restoration', 
   assert.match(main, /flag\.startsWith\('phone-player-message:v1:'\)/);
   assert.match(main, /retainPlayerPhoneMessageFlags\(rawFlags, restoredFlagsWithTeaStallStock\)/);
   assert.match(main, /flags: restoredFlagsWithPlayerMessages/);
+});
+
+
+test('player messages are separated by recipient while legacy group messages remain readable', async () => {
+  const outbox = await loadModule('../src/world/phone-outbox.ts');
+  const group = outbox.createPlayerPhoneMessage([], 'lane-residents', 'Lane Residents', 'Hello group', 2, 'MORNING');
+  const privateNote = outbox.createPlayerPhoneMessage(group.flags, 'ananya', 'Ananya Rao', 'I will message before I come by.', 2, 'AFTERNOON');
+  assert.equal(outbox.getPlayerPhoneMessages(privateNote.flags, 'lane-residents').length, 1);
+  assert.equal(outbox.getPlayerPhoneMessages(privateNote.flags, 'ananya')[0].recipientName, 'Ananya Rao');
+  assert.equal(outbox.getPlayerPhoneMessages(privateNote.flags, 'meera').length, 0);
+  const legacyFlag = 'phone-player-message:v1:' + encodeURIComponent(JSON.stringify({
+    id: 'player-message-50', body: 'Older group note', dayIndex: 1, period: 'EVENING'
+  }));
+  const legacy = outbox.getPlayerPhoneMessages([legacyFlag]);
+  assert.equal(legacy[0].recipientId, 'lane-residents');
+  assert.equal(legacy[0].recipientName, 'Lane Residents');
+});
+
+test('private family and neighbour threads expose local composers without adding story replies', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /appendPlayerPhoneComposer\(card, character, character === 'lakshmi'/);
+  assert.match(main, /appendPlayerPhoneComposer\(card, thread\.id, thread\.name\)/);
+  assert.match(main, /appendPlayerPhoneMessages\(card, character\)/);
+  assert.match(main, /appendPlayerPhoneMessages\(card, thread\.id\)/);
+  assert.match(main, /This note does not create an automatic reply or story effect/);
+  assert.match(main, /createPlayerPhoneMessage\(state\.flags, recipientId, recipientName/);
 });
