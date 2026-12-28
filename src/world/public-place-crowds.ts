@@ -17,7 +17,7 @@ const PUBLIC_BUSINESSES = new Set<string>([
  */
 export function getPublicPlaceCrowdSummary(
   locationId: string,
-  people: readonly { locationId: string; status: string }[]
+  people: readonly { locationId?: string; status: string }[]
 ): PublicPlaceCrowdSummary | null {
   if (!PUBLIC_BUSINESSES.has(locationId)) return null;
   const count = people.filter(person =>
