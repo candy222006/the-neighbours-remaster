@@ -4263,6 +4263,7 @@ function spendTimeWithTeaRegular(person: VisiblePerson): void {
   save(true);
   renderDailyLife();
   renderTeaStallRegulars();
+  renderTeaStallSeatAction();
 }
 
 function renderTeaStallWallet(): void {
