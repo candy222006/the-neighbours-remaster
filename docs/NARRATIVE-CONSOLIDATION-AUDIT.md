@@ -1,3 +1,9 @@
+## Meera first-meeting recovery flag consistency — 28 December 2026
+
+C2-47 and C2-28 now explicitly reference the existing `met-meera` flag and first-meeting memory, consistent with C2-17/C2-59. No new flag or duplicate introduction. No selected-path word-count change because the recovery text is excluded.
+
+---
+
 ## C2-20 Kabir model progression — 28 December 2026
 
 Added a short setup for the unresolved bus-stop question: Kabir tests two possible positions and realises the bus's turning space and the place where people wait are separate questions. Kiran asks rather than decides. This strengthens the mandatory model beat and creates a clear progression into optional C2-41 without making C2-41 mandatory or duplicating its later decision.
