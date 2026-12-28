@@ -1,3 +1,12 @@
+## Current handoff override — 28 December 2026 (navigation audit)
+
+- **PR #347 merged:** [Restore the Premium Boutique map entry](https://github.com/candy222006/the-neighbours-remaster/pull/347), squash merge commit `e92f4b2b540676e5c6ff3eb80f2e5730a9004a28`.
+- **Finding and repair:** The Premium Boutique was registered as an enterable location and had a working map-click handler, but the map renderer never showed the shared entry button after the existing `visited-boutique` discovery flag was set. Added the existing discovery gate, boutique-specific entry label and closed-hours disabled state. Existing modal/travel handling is unchanged.
+- **Exact-head verification:** Verify game run [#2979](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52342412756) passed on PR head `9e3451e1d9948a41a227647d08a08543d09f4fa2`: story/relationship validation, all automated tests, TypeScript checks and production build succeeded.
+- **Additional navigation scan:** All registered enterable town locations now have a map-entry path; all 12 existing computer desktop app IDs have matching render branches. Static element-selector checks found no missing targets; the three apparent unbound buttons are wired dynamically during render. No other concrete unreachable map route found in this pass.
+- **Scope:** Existing navigation repair and regression test only. No new location, story, activity or feature added. No manual gameplay or Android-device test is claimed.
+- **Next:** continue maintenance-only responsive/layout and interaction regression checks.
+
 ## Current handoff override — 28 December 2026 (save/load reliability audit)
 
 - **PR #346 merged:** [Report save-slot persistence failures accurately](https://github.com/candy222006/the-neighbours-remaster/pull/346), squash merge commit `d866b3648ced756447e11bf1509c138d8f4b12b9`.
