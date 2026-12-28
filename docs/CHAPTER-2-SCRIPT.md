@@ -1,20 +1,20 @@
 # Chapter Two — The Shape of Ordinary Days
 
 **Status:** Script draft for production review; partially implemented and not locked canon. The shared-space opening/trial, two optional Shetty-household scenes, Ajji's veranda callback, Meera's photo-essay scene, Devika's plain-language agreement, Kabir's model-town scene and Rohan's second game-night scene now have runtime implementations; C2-13's independent callbacks and the C2-14 date-boundary close are now implemented and merged.  
-**Campaign window:** Monday 15 June–Sunday 28 June 2026.  
+**Campaign window:** Monday 15 June–Monday 6 July 2026 (three weeks).  
 **Perspective:** First-person Candy POV.  
 **Primary thread:** Residents negotiate a practical, sustainable way to care for the shared square and green path.  
 **Design authority:** `GAME-DESIGN.md`, `WORLD-BIBLE.md`, `CHARACTER-BIBLE.md`, the Kannada-English voice guide and the merged long-form campaign proposal.
 
-This chapter is deliberately quieter than an arrival story. It should not manufacture a crisis to justify another two weeks. The change is that Candy now recognises routines, people recognise him, and residents begin making plans in front of him without making him the centre of those plans.
+This chapter is deliberately quieter than an arrival story. It should not manufacture a crisis to justify another three weeks. The change is that Candy now recognises routines, people recognise him, and residents begin making plans in front of him without making him the centre of those plans.
 
-The chapter is a two-week slice, not a promise of two weeks packed with mandatory dialogue. The player should be able to spend days at home, visit one person repeatedly, follow a single thread, or miss several scenes and still reach a coherent ending.
+The chapter is a three-week slice, not a promise of two weeks packed with mandatory dialogue. The player should be able to spend days at home, visit one person repeatedly, follow a single thread, or miss several scenes and still reach a coherent ending.
 
 ---
 
 ## Chapter-level choice map — 28 December 2026
 
-Keep seven player-facing dialogue-choice moments across this two-week chapter, including the two existing shared-space anchors:
+Keep seven player-facing dialogue-choice moments across this three-week chapter, including the two existing shared-space anchors:
 
 - **C2-01 — A place people use differently:** the opening perspective choice. It establishes how Candy contributes to the residents' first conversation without making him responsible for the square.
 - **C2-12 — A week on the ground:** the central reversible trial outcome. It shapes what residents try next while preserving their ownership of the space.
