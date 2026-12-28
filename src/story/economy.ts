@@ -9,7 +9,10 @@ export const raviStoreItems: StoreItem[] = [
   { id: 'mixture', name: 'Spicy mixture', price: 15, category: 'snack' },
   { id: 'soap', name: 'Bathing soap', price: 28, category: 'household' },
   { id: 'tea-powder', name: 'Tea powder', price: 65, category: 'household' },
-  { id: 'notebook', name: 'Ruled notebook', price: 35, category: 'stationery' }
+  { id: 'notebook', name: 'Ruled notebook', price: 35, category: 'stationery' },
+  { id: 'eggs', name: 'Eggs · half-dozen', price: 45, category: 'grocery' },
+  { id: 'bread', name: 'Fresh bread loaf', price: 35, category: 'grocery' },
+  { id: 'rava', name: 'Semolina · 500 g', price: 40, category: 'grocery' }
 ];
 
 export const STARTING_CASH = 500;
