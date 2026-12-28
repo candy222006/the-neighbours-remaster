@@ -46,6 +46,7 @@ import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, isHomePl
 import { getHomeKeepsake, getLatestPhonePhoto, isSameHomeKeepsakePhoto, replaceHomeKeepsake, retainHomeKeepsakeFlags } from './world/home-keepsakes';
 import { getHomeHotspotTimeDetail } from './world/home-room-context';
 import { getOutdoorPlaceBackground, getOutdoorWeatherDetail, getOutdoorWeatherEffect } from './world/outdoor-weather';
+import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation } from './world/outdoor-interactions';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -3360,6 +3361,26 @@ function renderDailyLife(): void {
   const outdoorWeatherDetail = getOutdoorWeatherDetail(place.id, weather.condition);
   description.textContent = place.description + (outdoorWeatherDetail ? ' ' + outdoorWeatherDetail : '');
   currentPlace.append(heading, description);
+  const outdoorObservation = getOutdoorObservation(place.id);
+  if (outdoorObservation) {
+    const observationButton = document.createElement('button');
+    observationButton.type = 'button';
+    observationButton.className = 'home-explore-button';
+    const observationFlag = getOutdoorObservationFlag(place.id);
+    const observed = hasOutdoorObservation(state.flags, place.id);
+    observationButton.disabled = observed;
+    observationButton.textContent = observed ? 'OBSERVATION RECORDED' : 'OBSERVE ' + outdoorObservation.label.toUpperCase();
+    observationButton.addEventListener('click', () => {
+      if (state.world.locationId !== place.id || hasOutdoorObservation(state.flags, place.id)) return;
+      state.flags.push(observationFlag);
+      const note = 'Candy recorded an observation of ' + outdoorObservation.label + ' at ' + place.name + '.';
+      state.history.push(note);
+      recordJournalEntry('personal', 'Outdoor observation · ' + outdoorObservation.label, note, observationFlag);
+      save(true);
+      renderDailyLife();
+    });
+    currentPlace.append(observationButton);
+  }
   if (place.id === 'home') {
     const exploreHome = document.createElement('button');
     exploreHome.type = 'button';
