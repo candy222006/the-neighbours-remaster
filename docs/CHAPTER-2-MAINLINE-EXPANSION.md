@@ -1681,3 +1681,8 @@ The route matrix now also records C2-46's brief offscreen family call about one 
 ## C2-29 cast/location note — 28 December 2026
 
 The square observation remains Candy-only; Ajji appears in the return-home coda at the grandparents' home. The screenplay metadata and route matrix now make that distinction explicit. A test guards the two-part cast/location description.
+
+
+## C2-16 editorial pass — 28 December 2026
+
+Basavaraj's Tuesday-morning scene was consolidated to avoid repeatedly explaining that route choice depends on the passenger's actual needs. Both customer examples remain because they show different constraints; Candy's own directions exercise and the optional receipt sketch remain the scene's personal progression. No route gate or destination dependency was added. Exact-head verification and route recount are pending.
