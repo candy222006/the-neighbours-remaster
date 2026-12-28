@@ -229,3 +229,11 @@ test("Chapter Two metadata and closing reflection match its three-week chronolog
   assert.ok(closing.includes("I spent three weeks nearby"));
   assert.ok(!closing.includes("I spent two weeks nearby"));
 });
+
+
+test("C2-72's Arjun callback matches his Chapter One slower-pace advice", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = screenplay.slice(screenplay.indexOf("## C2-72 —"), screenplay.indexOf("## C2-73 —"));
+  assert.ok(scene.includes("Arjun told me to enjoy the slower pace while I have it"));
+  assert.ok(!scene.includes("Arjun made the same point"));
+});
