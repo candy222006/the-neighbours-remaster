@@ -1228,17 +1228,19 @@ test('Saturday task selector contains only the three actual contribution tasks',
   ]) assert.equal(story[deferred], undefined, deferred + ' belongs in the deferred callback reserve');
 });
 
-test('Tuesday tea-stall recognition is folded into the earned Sunday community callback', () => {
+test('Tuesday tea-stall visit remains recorded without creating another Sunday prompt', () => {
   const visited = Object.values(story).some(beat =>
     beat.enterFlags?.includes('visited-tea-stall') || (beat.choices ?? []).some(choice =>
       (choice.effects ?? []).some(effect => effect.flag === 'visited-tea-stall')
     )
   );
   assert.ok(visited, 'the Tuesday tea-stall visit should remain recorded');
-  const callback = story['sunday-evening'].choices.find(choice => choice.next === 'sunday-community-callback');
-  assert.equal(callback?.requiresFlag, 'attended-saturday-gathering');
-  assert.equal(story['sunday-community-callback'].next, 'sunday-evening-followup');
-  assert.match(story['sunday-community-callback'].text, /tea-stall owner recognising me from Tuesday/i);
+  assert.ok(!story['sunday-evening'].choices.some(choice =>
+    choice.requiresFlag === 'visited-tea-stall' || choice.next === 'saturday-tea-stall-callback'
+  ));
+  assert.doesNotMatch(story['sunday-community-callback'].text, /tea-stall/i);
+  assert.ok(deferredCallbackReserve.includes('`saturday-tea-stall-callback`'),
+    'the detailed tea-stall follow-up remains available for later interactions or the People journal');
 });
 
 test('Friday plans are remembered and acknowledged when Saturday morning begins', async () => {
