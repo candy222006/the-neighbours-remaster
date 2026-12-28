@@ -358,7 +358,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [~] Dedicated family Calls app and persisted call history (PR #292); direct calls and newest-first history now cover Amma, Appa, Akka and Arjun (PR #294 merged 28 December 2026). Broader authored voice/video-call experiences remain outstanding.
 - [x] Editable private reminders and actionable player-created calendar entries (PR #293; save-backed, editable, completable and surfaced as due notifications).
 - [ ] More utility apps and media features only when they have meaningful interactions.
-- [ ] Keep message, event and contact availability consistent with story/world progression.
+- [x] Keep message, event and contact availability consistent with story/world progression for the existing phone flows: Contacts now lists all four immediate family members, routes Amma/Akka to their existing private threads and all four family contacts to their existing call actions; neighbour contacts retain their unlocked private-chat routes. Notification targets for messages, posts and reminders continue to open their exact saved items.
 
 ### Computer
 - [x] In-world desktop opened from Candy’s bedroom.
