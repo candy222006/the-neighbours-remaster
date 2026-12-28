@@ -1,3 +1,11 @@
+## C2-62/C2-84 book-state continuity — 29 December 2026
+
+Resolved the full book-location chain rather than forcing one state across missed-scene paths. C2-62 now explicitly moves the book from the bag into the drawer after the family conversation. In C2-84, the neutral "where I left it" wording supports both states: drawer if C2-62 was attended, bag if it was missed. The book moves onto the shelf in either path. The charger remains on the bedside table. C2-14's callback now refers to moving the book onto the shelf, not specifically from the drawer.
+
+Added a regression test for both attendance states. The player-facing tokenizer delta from this correction is **+10 words**; applying it to the previous 72,036 / 72,087 / 72,238 arithmetic estimate gives **72,046 / 72,097 / 72,248**. This remains an arithmetic update, not a fresh parser run or measured runtime.
+
+---
+
 ## C2-14 date-boundary ordering — 29 December 2026
 
 Clarified that C2-14 occurs later on Monday 6 July, after the final morning scene C2-84. This preserves the date-boundary close while making the C2-84 attendance-gated book callback chronologically possible. Added a regression assertion; no selected-path word-count change.
