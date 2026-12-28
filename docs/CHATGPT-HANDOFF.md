@@ -2088,3 +2088,6 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 
 - Additional C2-24 expansion: 239 words showing the unnamed children adapting their own game around the square's shared use. It does not give a child authority over the residents' decision or add a named NPC, task, flag or schedule.
 - Latest screenplay commit after that addition: `c2acfb695ef2be063bca64cd836db1339f601bec`. Verify #2564 passed on the immediately preceding screenplay commit `42304dfd23da74ebec2bceb35472a49da206527f`; exact-head verification for `c2acfb69...` is pending.
+
+- Additional C2-61 expansion: 499 words deepen Meera's independent photo-essay process. The new beat distinguishes a sequence built around a shared feeling from a false chronological account, and lets Candy offer one modest observation without taking over her editorial choices.
+- No new NPCs, locations, schedules, choices, flags, tasks, systems or Candy responsibilities were added. Latest screenplay commit: `66f03b1e50cd03843cf2f50ae0234e411a642e24`; exact-head Verify has not yet appeared for this commit. The previous exact screenplay head `c2acfb695ef2be063bca64cd836db1339f601bec` had Verify #2570 in progress at the time of this note.
