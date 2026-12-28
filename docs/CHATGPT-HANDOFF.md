@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-20 Kabir model progression)
+
+- Added a child-led setup in C2-20: Kabir tests two possible bus-stop positions and realises the bus turning space and waiting space are separate questions. Kiran asks rather than decides. Optional C2-41 can now follow from this unresolved question without becoming mandatory.
+- Screenplay head: `eb732bb2aac6362de7228edb71185e2b1b5c0f08`; screenplay blob: `acc9e5d3788d404b570e4b1f835be35366eb6c57`.
+- Added **134** common tokens under the committed parser tokenizer. Arithmetic route estimate: **49,932 / 49,993 / 50,120**; shortest is 22,068 below 72,000. Not a fresh parser run or measured runtime.
+- Continue Chapter Two only; no merge/rebase, Chapter Three or Mira systems review. Exact-head parser/CI verification pending.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-61 Meera photo-essay progression)
 
 - Integrated a distinct editorial step from archived C2-63 into C2-61: Meera tests the bus-shelter print's position, records the different capture dates, and writes *Between showers* as a provisional working title. She retains full authorship; no publication or client deliverable is implied.
