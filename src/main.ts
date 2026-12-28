@@ -24,7 +24,7 @@ import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhon
 import { getDailySocialExchange } from './world/social-dialogue';
 import { canJoinAmbientConversation, resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
-import { emptyResidentActivityState, getLatestResidentActivity, normalizeResidentActivityState, recordResidentActivityWindow, type ResidentActivityState } from './world/resident-activity-ledger';
+import { emptyResidentActivityState, getLatestPublicResidentActivity, normalizeResidentActivityState, recordResidentActivityWindow, type ResidentActivityState } from './world/resident-activity-ledger';
 import { copyForwardSaveSlots, writeSaveSlot } from './world/save-slots';
 import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
 import { getPublicPlaceCrowdSummary } from './world/public-place-crowds';
@@ -3941,7 +3941,7 @@ function renderDailyLife(): void {
     activity.textContent = person.activity;
     card.append(top, activity);
     if (person.status === 'around') {
-      const previousActivity = getLatestResidentActivity(
+      const previousActivity = getLatestPublicResidentActivity(
         state.residentActivities,
         person.id,
         state.world.dayIndex,
@@ -7052,8 +7052,20 @@ function spendTimeWithPerson(person: VisiblePerson): void {
   const exchange = getDailySocialExchange(person.id, day, period, state.world.dayIndex, state.world.periodIndex, state.flags)
     ?? exchanges[person.id]
     ?? 'You exchange a few friendly words before getting on with the day.';
+  const earlierRoutine = getLatestPublicResidentActivity(
+    state.residentActivities,
+    person.id,
+    state.world.dayIndex,
+    period
+  );
+  const earlierPlace = earlierRoutine
+    ? townLocations.find(location => location.id === earlierRoutine.locationId)?.name
+    : undefined;
+  const routineNote = earlierRoutine && earlierPlace
+    ? 'Earlier today, you noticed ' + person.name + ' at ' + earlierPlace + ': ' + earlierRoutine.activity
+    : '';
   state.history.push(day + ' · ' + period + ' — ' + person.name + ': ' + exchange);
-  recordJournalEntry('people', 'A little time with ' + person.name, exchange);
+  recordJournalEntry('people', 'A little time with ' + person.name, exchange + (routineNote ? '\n' + routineNote : ''));
   advanceWorldTimeWithinNeighbourHomeVisit();
   save(true);
   if (!$('#home-exploration-modal').hidden) renderHomeExploration();
