@@ -4367,6 +4367,14 @@ Meera looks at the space, then at me.
 
 She leaves the gap. It is not a missing photograph; it lets the viewer move from waiting to the day beginning again without pretending the two happened at the same time.
 
+Meera picks up the bus-shelter print again and tries it after the open shutters. The order makes the shelter feel like a conclusion, as if the day has already started again and everyone has somewhere to go. She returns it to the middle. It is not a transition between the other photographs; it is a place where the pause can remain visible.
+
+She checks the dates on the backs. They were taken on different days, and she writes that in a small index beside the prints. She does not want the sequence to look like one continuous afternoon.
+
+**MEERA:** Maybe the working title is *Between showers*. It doesn't say the town is back to normal. It leaves room for the parts that happen in between.
+
+She writes it lightly in the notebook, then adds **working title only**. The sequence has a direction, but it is still hers to change.
+
 She says this is the difficult part of working without a brief. A client can tell her what the pictures need to communicate, even when the brief changes halfway through. With this project, she has to find the question herself. She likes that freedom, but it also means she cannot tell whether a sequence is finished just because it contains the right number of images.
 
 **MEERA:** Sometimes I miss being told what the work is for. Then I remember that I wanted to make something without having to answer that first.
@@ -4388,7 +4396,7 @@ She closes the folder. Her personal project has a direction, but it remains hers
 ---
 ## C2-63 — The space between the prints
 
-**Status:** Optional screenplay-only personal-arc continuation; not part of the normal-route word target.  
+**Status:** Archived optional source material; not a separate Chapter Two encounter or part of the normal-route word target. The bus-shelter sequencing and provisional *Between showers* working-title beat has been selectively integrated into C2-61. Do not schedule or implement C2-63 as a second visit without a new window and duplication review.  
 **Candidate window:** No approved Chapter Two window. Meera's established home availability is Monday/Wednesday/Friday evenings, and every remaining evening in this chapter is occupied by a required mainline scene: C2-29 (Monday 15 June), C2-61 (Wednesday 17 June), C2-48 (Friday 19 June), C2-44 (Monday 22 June), C2-20 (Wednesday 24 June) or C2-21 (Friday 26 June). Keep C2-63 optional, screenplay-only and unscheduled until a separate future-window audit finds a genuinely free period; do not displace a mainline scene or higher-priority Meera arc.  
 **Cast:** Meera; Candy.  
 **Role:** Give Meera's independent monsoon photo essay a second, concrete step. She moves from collecting images to making an editorial selection, while discovering that the sequence is about the choices people make around a pause—not simply what happens after rain. This is separate from her freelance work and the shared-square record.
