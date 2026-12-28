@@ -30,7 +30,7 @@
 
 **Recovery:** Week Two recovery paths exist for missed first meetings with Ananya, Meera and Devika. The Sunday walk can also introduce each neighbour if an earlier encounter was missed; entering the visit records the meeting and memory. The Sunday callback hub exposes only six earned one-shot callbacks (three neighbour meetings, the attended Saturday gathering and the two grandparents' memory conversations). This is not full campaign accessibility certification; later chapter scenes must still gate their knowledge on what Candy actually learned.
 
-**Shortest-route read-through:** the 89-beat, 5,978-word flag-valid route was read in sequence. It declines the tea stall, misses Meera's first encounter, stays home on Saturday and chooses a quiet Sunday. Four continuity mismatches were found and corrected; a final re-read after those edits remains due.
+**Shortest-route read-through:** the 89-beat, 5,978-word flag-valid route was read in sequence before the latest choice-cadence, speaker-attribution and tea-stall continuity edits. It declines the tea stall, misses Meera's first encounter, stays home on Saturday and chooses a quiet Sunday. Four continuity mismatches were corrected in that first pass. Because the latest edits add five speaker-attributed beats and alter the Tuesday shop-to-tea sequence, the final re-read and fresh route recount remain due.
 
 **Pacing risk:** Even the longest current Chapter One route is far below the full-campaign eight-hour benchmark. Chapter One is an introduction week, not a route-length substitute for the full campaign. Do not pad it with mandatory errands or force optional encounters solely to increase word count.
 
