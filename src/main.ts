@@ -42,7 +42,7 @@ import { OBJECTIVES } from './world/objective-content';
 import { townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, neighbourHomeActionRequiresResident, getMissingNeighbourHomeActionResidents, synchronizeNeighbourHomeVisitDay, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
-import { describeHomeActionOutcome, getHomeRoom, retainHomeInspectionFlags } from './world/home-rooms';
+import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, isHomePlantWateredToday, retainHomeInspectionFlags, retainHomePlantCareFlags } from './world/home-rooms';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -2447,7 +2447,7 @@ function restoreSave(raw: string): boolean {
         retainDailyActivityFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags, OBJECTIVES))
       ))
     );
-    const restoredFlags = retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex);
+    const restoredFlags = retainHomePlantCareFlags(rawFlags, retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex), restoredWorld.dayIndex);
     const restoredFlagsWithRaviStoreStock = retainRaviStoreStockFlags(rawFlags, restoredFlags, restoredWorld.dayIndex);
     const restoredFlagsWithTeaStallStock = retainTeaStallStockFlags(rawFlags, restoredFlagsWithRaviStoreStock, restoredWorld.dayIndex);
     state = {
@@ -3723,8 +3723,9 @@ function renderHomeExploration(): void {
     button.style.top = hotspot.y + '%';
     const inspectionFlag = 'home-inspected:' + room.id + ':' + hotspot.id;
     const inspected = hotspot.id !== 'bedroom-wardrobe' && hotspot.actions.some(action => action.id === 'inspect') && state.flags.includes(inspectionFlag);
-    button.textContent = hotspot.name + (inspected ? ' · REMEMBERED' : '');
-    button.setAttribute('aria-label', hotspot.name + (inspected ? ', remembered from a previous visit' : ''));
+    const wateredToday = isHomePlantWateredToday(state.flags, hotspot.id, state.world.dayIndex);
+    button.textContent = hotspot.name + (inspected ? ' · REMEMBERED' : '') + (wateredToday ? ' · WATERED TODAY' : '');
+    button.setAttribute('aria-label', hotspot.name + (inspected ? ', remembered from a previous visit' : '') + (wateredToday ? ', watered today' : ''));
     button.setAttribute('aria-pressed', String(hotspot.id === selectedHomeHotspot));
     button.addEventListener('click', () => {
       selectedHomeHotspot = hotspot.id;
@@ -3758,17 +3759,20 @@ function renderHomeExploration(): void {
   if (!selected) return;
   const selectedInspectionFlag = 'home-inspected:' + room.id + ':' + selected.id;
   const selectedInspected = selected.id !== 'bedroom-wardrobe' && selected.actions.some(action => action.id === 'inspect') && state.flags.includes(selectedInspectionFlag);
-  $('#home-hotspot-name').textContent = selected.name + (selectedInspected ? ' · REMEMBERED' : '');
-  $('#home-hotspot-detail').textContent = selected.detail;
+  const selectedWateredToday = isHomePlantWateredToday(state.flags, selected.id, state.world.dayIndex);
+  $('#home-hotspot-name').textContent = selected.name + (selectedInspected ? ' · REMEMBERED' : '') + (selectedWateredToday ? ' · WATERED TODAY' : '');
+  $('#home-hotspot-detail').textContent = selected.detail + (selectedWateredToday ? ' You have already watered it today.' : '');
   for (const action of selected.actions) {
     if (action.id === 'sleep' && getPeriodsUntilMorning(state.world.periodIndex) === 0) continue;
     const actionFlag = 'home-action:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + room.id + ':' + selected.id;
-    const alreadyDone = action.id !== 'inspect' && state.flags.includes(actionFlag);
+    const alreadyDone = action.id === 'water'
+      ? isHomePlantWateredToday(state.flags, selected.id, state.world.dayIndex)
+      : action.id !== 'inspect' && state.flags.includes(actionFlag);
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = action.label + (alreadyDone ? ' · DONE THIS PERIOD' : '');
+    button.textContent = action.label + (alreadyDone ? (action.id === 'water' ? ' · WATERED TODAY' : ' · DONE THIS PERIOD') : '');
     button.disabled = alreadyDone;
-    if (alreadyDone) button.title = 'You have already spent a little time here this part of the day.';
+    if (alreadyDone) button.title = action.id === 'water' ? 'This plant has already been watered today.' : 'You have already spent a little time here this part of the day.';
     button.addEventListener('click', () => performHomeAction(action.id, selected, button));
     actions.append(button);
   }
@@ -4084,6 +4088,22 @@ function performHomeAction(actionId: HomeHotspot['actions'][number]['id'], hotsp
 
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
+  if (actionId === 'water') {
+    const waterFlag = getHomePlantWaterFlag(hotspot.id, state.world.dayIndex);
+    if (state.flags.includes(waterFlag)) {
+      toast('You have already watered this plant today.');
+      return;
+    }
+    state.flags.push(waterFlag);
+    const response = describeHomeActionOutcome(actionId, hotspot);
+    state.history.push(day + ' · ' + period + ' — ' + response);
+    recordJournalEntry('activity', hotspot.name, response);
+    advanceWorldTimeWithinNeighbourHomeVisit();
+    save(true);
+    renderDailyLife();
+    renderHomeExploration();
+    return;
+  }
   const actionFlag = 'home-action:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + room.id + ':' + hotspot.id;
   if (state.flags.includes(actionFlag)) {
     toast('You have already spent a little time here this part of the day.');
