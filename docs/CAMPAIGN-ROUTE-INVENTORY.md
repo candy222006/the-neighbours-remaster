@@ -217,3 +217,7 @@ The C2-01 presence rule now gates individual descriptions and group conversation
 
 The latest C2-12 wording distinguishes residents' willingness to continue observing a temporary arrangement from any professional safety assessment. No resident's decision is treated as a safety certification, repair approval or permanent layout decision. This is a narrative clarification only; it adds no route content, choice, flag or time.
 
+## C2-01/C2-12 individual-response presence-gating follow-through — 28 December 2026
+
+The final scene-level presence pass now gates each named resident's response and action throughout C2-01 and C2-12, including major-choice replies, post-choice dialogue and all four C2-12 outcome summaries. The rule is individual: each named resident must be both known to Candy and actually present. One resident's attendance cannot justify another resident's dialogue or work. When nobody eligible is present, both scenes remain Candy-only, and no resident agreement or action is inferred. The seven major choices and their existing meanings are unchanged.
+
