@@ -106,7 +106,7 @@ export const HOME_ROOMS: HomeRoom[] = [
     hotspots: [
       { id: 'tulsi-plant', name: 'The tulsi plant', detail: 'The leaves are glossy after the morning watering. A tiny new shoot has appeared near the base, easy to miss unless you stop and look.', x: 26, y: 49, actions: [{ id: 'inspect', label: 'LOOK AT THE NEW SHOOT' }, { id: 'water', label: 'WATER THE TULSI' }] },
       { id: 'garden-bench', name: 'The garden bench', detail: 'The old bench sits beneath a patch of shade. It is a comfortable place to sit for a little while and listen to the leaves moving overhead.', x: 63, y: 70, actions: [{ id: 'sit', label: 'SIT IN THE SHADE' }] },
-      { id: 'garden-pots', name: 'The row of pots', detail: 'The pots hold a mix of familiar household plants. One has been turned towards the light, and a small watering can rests beside the wall.', x: 78, y: 43, actions: [{ id: 'inspect', label: 'CHECK THE POTS' }] }
+      { id: 'garden-pots', name: 'The row of pots', detail: 'The pots hold a mix of familiar household plants. One has been turned towards the light, and a small watering can rests beside the wall.', x: 78, y: 43, actions: [{ id: 'inspect', label: 'CHECK THE POTS' }, { id: 'water', label: 'WATER THE POTS' }] }
     ]
   }
 ];
@@ -141,7 +141,7 @@ export function retainHomeInspectionFlags(flags: string[], retainedFlags: string
 }
 
 
-const HOME_PLANT_HOTSPOTS = new Set(['tulsi-plant', 'jasmine-pot']);
+const HOME_PLANT_HOTSPOTS = new Set(['tulsi-plant', 'jasmine-pot', 'garden-pots']);
 
 export function getHomePlantWaterFlag(plantId: string, dayIndex: number): string {
   if (!HOME_PLANT_HOTSPOTS.has(plantId) || !Number.isInteger(dayIndex) || dayIndex < 0) {
@@ -158,7 +158,7 @@ export function isHomePlantWateredToday(flags: readonly string[], plantId: strin
 /** Keep the latest 30 in-game days of validated plant-care state through the general save-flag cap. */
 export function retainHomePlantCareFlags(flags: string[], retainedFlags: string[], currentDayIndex: number): string[] {
   const validFlags = flags.filter(flag => {
-    const match = /^home-plant-watered:v1:(\d+):(tulsi-plant|jasmine-pot)$/.exec(flag);
+    const match = /^home-plant-watered:v1:(\d+):(tulsi-plant|jasmine-pot|garden-pots)$/.exec(flag);
     if (!match) return false;
     const dayIndex = Number(match[1]);
     return Number.isSafeInteger(dayIndex) && dayIndex >= Math.max(0, currentDayIndex - 29) && dayIndex <= currentDayIndex;
