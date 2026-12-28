@@ -1,3 +1,16 @@
+## Recheck of remaining companion candidates — 28 December 2026
+
+Re-opened four previously deferred companion scenes against the current master screenplay and the latest main-branch schedule:
+
+- **C2-V04 — Rohan and Kabir's model conversation:** the child-led question about explaining the route is distinct in isolation, but its proposed Nayak-home window has no verified shared Rohan/Kabir presence. C2-20 already gives Kabir a Wednesday-evening model progression with Kiran; C2-41 is the separate Sunday-morning Deepa/Kabir alternative. Do not add Rohan by changing the schedule or move the scene into an unrelated visit.
+- **C2-N01 — Ananya and Devika's wording disagreement:** repeats the existing proposal/legibility exchange already carried by C2-01/C2-12 and Devika's C2-43 → C2-22 wording path. No additional mainline beat.
+- **C2-N03 — Kiran and Rohan on the green path:** the two residents do not share a verified Week Three path window. The scene also restates the square-use/observation boundary already represented by the mainline. Keep it as optional source material, not a scheduled encounter.
+- **C2-W05 — Rohan and Tara at the square:** their authored Saturday-evening locations differ (Rohan at Nayak home, Tara at the square); the other candidate evening does not provide a shared location either. Its different-hours observation repeats the existing trial thread.
+
+**Decision:** none can be promoted without creating an unsupported presence window or duplicating existing progression. The current master screenplay remains the source of truth. No screenplay change.
+
+---
+
 ## Shetty and Nayak adult-household progression audit — 28 December 2026
 
 Reviewed the current full scenes for Kiran, Deepa, Kavitha and Sandeep against their later callbacks and each other's roles.
