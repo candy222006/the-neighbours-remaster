@@ -2586,6 +2586,28 @@ Sandeep says he can understand that. A route plan is useful until the road chang
 
 Kavitha turns the page back towards herself and moves the student's photograph ahead of the textbook diagram. She circles the question in the margin, leaving room for the class to challenge the example rather than treating it as a finished explanation. Sandeep moves his tea away from the papers.
 
+She closes the lesson plan and slides it beneath a thin, soft-cover notebook beside her bag. A few leaves are pressed between its pages. The notes are short: dates, places, a local name now and then, and question marks where she never identified the plant.
+
+**CANDY:** Is that another class resource?
+
+**KAVITHA:** No. This one is mine. I started keeping it before I began teaching. I could recognise a plant and still forget where I had seen it.
+
+Sandeep glances over.
+
+**SANDEEP:** You still have that notebook?
+
+**KAVITHA:** Of course. You thought I had stopped adding to it.
+
+He says he remembers one leaf she brought home years ago, holding it flat between two sheets of paper because she did not want it to curl. Kavitha says he offered to carry it; Sandeep says he was trying to stop it blowing away. She tells him that is a very practical version of the story. He smiles and returns to his tea.
+
+I ask whether she still adds to it.
+
+**KAVITHA:** Sometimes. Not every time I see something interesting. I don't want to turn it into another register I have to maintain.
+
+She opens to a page with a leaf whose name was never written down. She still likes its shape, and the blank label does not bother her. The notebook is not a school record or a collection she needs to complete. It is simply something she has kept because she enjoys looking back at what caught her attention.
+
+She closes it and puts it beside her bag. The lesson plan can be changed for tomorrow; the little notebook belongs to her.
+
 Sandeep's phone lights again. He reads the message, types a short reply and puts it face down. He says his work has been like that all week: a quiet hour can become busy without warning, and a free evening can disappear if something needs his attention. He does not want to say yes to a meeting and then cancel at the last minute.
 
 **SANDEEP:** I'd rather say I can't make it than tell someone I'll come and leave them waiting.
