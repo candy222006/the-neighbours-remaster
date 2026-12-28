@@ -5093,6 +5093,8 @@ If Devika's boundary or agreement work was part of my time here, I remember the 
 
 If Ananya's design work was part of my time here, her sketches have made me look at the square as a place people actually move through and use, not just a shape that looks good on paper.
 
+If I visited Ananya for the client-room follow-up, I remember that the client tried moving the chair before waiting for a finished drawing. The route became easier to use, but the corner still needed a lighting check. Ananya left that next decision with the people who live in the room; the project was not finished just because one adjustment helped.
+
 I do not need to turn every conversation into a lesson. Some of them were simply pleasant. Some were awkward for a moment and then passed. Some people were busy. Others had time to sit and talk. Nobody has become a different person because I spent two weeks nearby, and I have not become responsible for keeping the town in motion.
 
 There are still things nobody has settled. That does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not. The square may look slightly different next time I pass. The bakery will make another batch. Ajja will decide whether to take the lake path or the other side. Nandini will keep thinking about her course. Meera will choose what to photograph. Devika will return to the work she set aside. Their lives do not wait for a chapter to end.
