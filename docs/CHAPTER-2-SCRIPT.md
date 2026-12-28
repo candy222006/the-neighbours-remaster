@@ -5496,6 +5496,103 @@ I walk towards the green path. The place has not become perfect, and it does not
 
 ---
 
+## C2-72 — A call from Appa
+
+**Provisional window:** Thursday 2 July, evening.  
+**Location:** Grandparents' home; Candy's room or the veranda.  
+**Cast:** Candy and Raghav (Appa) by phone. Amma and other family members are not assumed to join.  
+**Mainline role:** Give Candy and his father a direct, warm conversation during the longer stay. Raghav is not a distant authority or a source of pressure; he has his own work and family rhythm, and he can miss Candy without asking him to end the visit.
+
+I am putting my phone on the desk when it rings. Appa's name appears on the screen.
+
+I answer and hear a little background noise before his voice comes through. He sounds as though he has stepped away from something.
+
+**APPA:** Free for a few minutes?
+
+**CANDY:** Depends. Are you calling to ask whether I've taken over the house?
+
+He laughs.
+
+**APPA:** If you had, your Ajji would have called me already.
+
+I tell him the house is fine. The cupboard still sticks if I pull it from the wrong side, and the fan in the back room has developed a sound that makes it seem older than it is. He says that fan has been making some version of the same noise for years.
+
+**APPA:** Your Ajja always says he'll look at it. Then he finds a reason to sit down.
+
+I tell him Ajja has been doing that quite successfully.
+
+Appa asks how the stay is going. He does not ask for a list of places or people. He wants to know whether the longer visit feels different from the short trips I used to make.
+
+I say it does. The house is familiar, but the days are not arranged around a visit anymore. I have started noticing when people are busy, when the neighbourhood becomes quiet and which places change depending on the weather.
+
+**APPA:** That's probably what you miss when you only come for a few days. Everyone tries to make time for you, so you don't see the time they usually have.
+
+I say Amma mentioned something similar. Appa says she is right, though he does not want her to know he agreed too quickly.
+
+**CANDY:** I'll tell her.
+
+**APPA:** Then I'll deny it.
+
+He asks whether I have been spending time with Ajja and Ajji. I say yes, but not every hour. Sometimes Ajja reads outside while Ajji finishes something in the kitchen. Sometimes I sit nearby and do my own thing. Nobody seems to need the whole house to be doing the same activity.
+
+**APPA:** Good. They like having you there. They don't need you to entertain them.
+
+He says his own week has been busy. A client meeting moved, one of the delivery schedules changed, and he spent more time than expected sorting out a problem that had looked simple on paper. He does not explain every detail. I can hear him turning a page or moving something on a desk while he talks.
+
+**CANDY:** Sounds like a normal week.
+
+**APPA:** That's what it was. Not every week needs a story.
+
+He asks whether I have been doing anything for myself. I tell him I have been watching science videos, reading about cameras and trying not to spend the whole day looking at the phone. I have not found a new game that I want to play regularly.
+
+**APPA:** You don't have to replace the old one immediately.
+
+I say Arjun made the same point, though he said it in a more irritating way.
+
+**APPA:** That's his talent. He finds a sensible thing and makes it difficult to accept.
+
+I laugh. Appa says he heard from Arjun that I finally stopped playing the same game after years of returning to it. He does not sound surprised. He says habits can stay long after the reason for keeping them has changed.
+
+**APPA:** If you enjoyed it, that's fine. If you stopped enjoying it, that's also fine. You don't owe a game a retirement ceremony.
+
+I tell him I might give it one.
+
+**APPA:** Please don't. Your brother will make a speech.
+
+The joke passes, and the conversation becomes quieter. Appa asks whether I miss home. I say I do sometimes, especially when something happens and I instinctively want to tell Amma or Nandini. He says that makes sense. Missing home does not mean the stay is wrong, and enjoying the stay does not mean I have forgotten everyone there.
+
+**APPA:** You can be happy where you are and still miss us. Those things can happen together.
+
+He says he and Amma are getting used to the house being quieter in the evenings. Nandini still comes in and out of the room, asking questions while Amma is doing something else. The ordinary parts of home continue. He does not want me to feel I need to call every day to keep them running.
+
+I ask whether he plans to visit.
+
+**APPA:** Maybe later in the year. We'll see how work and Nandini's plans line up. Nothing fixed yet.
+
+He says he would like to come down when there is enough time to sit with Ajja and Ajji, not rush through a weekend and leave before everyone has settled. He does not ask me to arrange anything or tell the grandparents to expect him.
+
+**CANDY:** I'll tell them you said maybe.
+
+**APPA:** Tell them I said we'll see. That's more accurate.
+
+I hear a notification on his side. He checks it, then says he has to return to the work he stepped away from. Before ending the call, he asks whether I need anything from home.
+
+I think for a moment. There is nothing urgent. I say I am fine.
+
+**APPA:** All right. If you remember something later, message me. Don't invent a problem just because I asked.
+
+I tell him I won't.
+
+He says to give Ajja and Ajji his regards, then ends the call.
+
+I put the phone on the desk and look towards the open doorway. The house is quiet, but not empty. There is movement from the kitchen and the faint sound of Ajja shifting his newspaper on the veranda.
+
+The call has not made a plan or settled when I will return. It has made the distance feel ordinary for a while. Appa has work to return to, Amma and Nandini have their own evening, and I have a few more days here.
+
+**Continuity:** This is a one-time mainline call with Raghav, separate from C2-57's conversation with Amma and Nandini. Appa does not join C2-57 or promise a visit date. The call creates no daily-contact obligation, family task or new route flag.
+
+---
+
 ## C2-14 — The next week begins
 
 **Provisional window:** Monday 6 July, date boundary after Sunday 5 July.  
