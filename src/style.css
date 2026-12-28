@@ -1768,3 +1768,8 @@
 @media(max-width:700px){.cutscene-character-stage{inset:0 0 13vh}.cutscene-stage-character{width:clamp(150px,42vw,270px);height:min(56vh,520px)}}
 @media(max-width:430px){.cutscene-stage-character{width:48vw;height:48vh}}
 @media(prefers-reduced-motion:reduce){.cutscene-stage-character{animation:none;opacity:1;will-change:auto}.cutscene-stage-character img{transform:none}}
+
+.cutscene-stage-character .portrait-motion{z-index:2;pointer-events:none}
+.cutscene-stage-character .portrait-eyelid{transition:transform 75ms ease-out}
+.cutscene-stage-character.is-blinking .portrait-eyelid{transform:translateX(-50%) scaleY(1)}
+@media(prefers-reduced-motion:reduce){.cutscene-stage-character .portrait-eyelid{transition:none}}
