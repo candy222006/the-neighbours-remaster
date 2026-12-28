@@ -651,3 +651,8 @@ Kabir's earlier Saturday-afternoon first-meeting event is separate from C2-07. I
 ## Shetty household — C2-60 mother-daughter beat — 28 December 2026
 
 Deepa is scheduled at Shetty home on Saturday morning, alongside Isha. C2-60 now uses that valid overlap for a small mother-daughter moment: Deepa offers a non-designer reading of Isha's independent coursework, then leaves the design decision with Isha. The scene also supplies a first-meeting recovery if C2-42 was missed. This adds household life without turning Deepa into Isha's editor or creating a new route flag.
+
+
+## Deepa's school-administrator grounding — 28 December 2026
+
+C2-42 now distinguishes Deepa's role from that of the classroom teacher. The student drawings originate in a teacher-led exercise and come through the school office; Deepa checks the permission sheet before any use outside the class. The parent notice can proceed without the image while permission is confirmed. The drawings remain a prompt for a better question, not a public consultation or a vote on the square.
