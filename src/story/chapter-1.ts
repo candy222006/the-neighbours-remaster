@@ -1382,7 +1382,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-evening-followup',
-    text: `I mention the tea-stall owner recognising me from Tuesday and asking whether Ajja still reads the paper from cover to cover. Ajja laughs. “He remembers the paper better than I do.” I tell them the shared corner looked different by the time everyone finished on Saturday: the weeds were cleared, the pots were grouped near the wall, and Devika's sign-up sheet had stayed dry. Ajji says she wrote down who offered to water the plants, but wants to confirm the names before adding them to the rota. “I will check with them tomorrow. A list is only useful if people know what they agreed to.” Ajja glances towards the lane. “I'll check the drain by the pots before the next rain. The water always collects there.”`
+    text: `I tell them the shared corner looked different by the time everyone finished on Saturday: the weeds were cleared, the pots were grouped near the wall, and Devika's sign-up sheet had stayed dry. Ajji says she wrote down who offered to water the plants, but wants to confirm the names before adding them to the rota. “I will check with them tomorrow. A list is only useful if people know what they agreed to.” Ajja glances towards the lane. “I'll check the drain by the pots before the next rain. The water always collects there.”`
   },
 
   'sunday-evening': {
