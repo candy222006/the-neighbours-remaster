@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-62 family midpoint)
+
+- Refreshed PR #283 before editing. It remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`; the pre-edit head was `0d2294c8fc9c68b7142c6b40021188fd619d4321`. No PR comments or exact-head workflow runs were present at that head.
+- Added a short, specific childhood memory to C2-62: Ajji remembers Candy bringing books on visits but leaving them packed until the final evening; Ajja remembers Candy telling him the ending on the way home. The memory gives the present act of putting the book in the drawer a personal echo without changing the scene's no-obligation boundary.
+- Updated the master screenplay, narrative consolidation audit and Chapter Two expansion record. No new choice, character, location, schedule, flag, task, system, relationship gate or recurring obligation.
+- Exact-head parser, CI and selected-path recount remain pending. Do not reuse the previous arithmetic estimate as a current verified count. No runtime integration or timed playthrough is claimed.
+- Continue Chapter Two only. No Chapter Three, Mira systems review, merge/rebase or APK work.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (Chapter Two first expansion batch)
 
 - PR #283 remains open, draft and unmerged; branch `avi/chapter-two-mainline-expansion-1`. Refresh the live head/CI before exact-head claims; do not merge or rebase during the active story pass.
