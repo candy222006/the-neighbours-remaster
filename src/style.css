@@ -997,9 +997,7 @@
   .computer-notebook-editor textarea{min-height:110px}
   .computer-mail-compose textarea{min-height:100px}
   .bottom-bar{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
-  .modal{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
   .modal-card{max-height:90vh}
-  .cutscene-overlay{padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
 }
 
 /* Doorway transitions prevent accidental taps while a connected room is changing. */
@@ -1459,3 +1457,10 @@
 .learning-complete-note{padding:10px;border-left:2px solid #a9c1aa;background:#a9c1aa12}
 .learning-finish-button{justify-self:start;margin-top:7px;border:1px solid #c5aa7b;padding:11px 14px;background:#c5aa7b18;color:#f1dfc1;font-size:9px;font-weight:900;letter-spacing:.1em}
 @media(max-width:600px){.learning-quiz fieldset{padding:10px}.learning-lesson-copy{font-size:13px}}
+
+
+/* These late overrides win over modal-specific padding and cutscene base rules. */
+@media screen and (orientation:landscape) and (max-height:560px){
+  .modal[class]{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+  .cutscene-overlay{padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+}
