@@ -1946,3 +1946,8 @@ A fresh source scan finds only three menus with multiple choices sharing a desti
 ## Current Chapter One source-level word count — 29 December 2026
 
 The current source-level count is 23,866 all-branch words across scene text and choice labels. The representative 125-beat attended route read in sequence contains 9,338 player-visible words. These are static source counts, not measured playtime or the shortest/longest flag-aware route metrics; a fresh route recount remains pending.
+
+
+## Route-metric verification correction — 29 December 2026
+
+The latest available Verify attempt (#52383926022) reached the automated suite but the `tests/story.test.mjs` process exhausted Node's 4 GB heap inside the Chapter One flag-aware route-metric test. 741 other tests completed before that test file terminated with SIGABRT. This was a test-analysis memory failure; it was not a failing story assertion. The route-metric memoization now retains only flags that can affect choices reachable from the current scene, so expired one-shot flags no longer distinguish equivalent route states. Fix commit: `c5ff978dbf2d02a0cc3d2764ee034b4c2922da9b`. The documentation/handoff update followed in `4bb6f087037ce99a97bec650e8b67a08b22e15bd`. No Actions run exists for the corrected head yet, so selected-path counts, tests, typecheck and build remain unverified at the current head. Do not reuse the stale route metrics earlier in this document as current figures.
