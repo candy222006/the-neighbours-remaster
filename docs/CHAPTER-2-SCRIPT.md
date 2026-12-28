@@ -6727,7 +6727,9 @@ I go downstairs with the book in my hand. Ajji is at the kitchen counter, and Aj
 
 I say I have put it on the shelf.
 
-**AJJI:** Good. It was taking up space in the drawer.
+If I attended C2-62, **AJJI:** Good. It was taking up space in the drawer.
+
+If I missed C2-62, **AJJI:** Good. Now you'll know where to find it.
 
 Ajja looks over the top of his newspaper.
 
