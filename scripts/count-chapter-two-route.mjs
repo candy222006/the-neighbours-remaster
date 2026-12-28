@@ -103,6 +103,15 @@ function stripAuthorText(id, scene) {
       if (line.trim() === "") inHouseholdMemory = false;
       continue;
     }
+    if (/^\*\*(Continuity|Continuity and consequence|Safe resume and continuity rules):/.test(line)) {
+      inContinuity = true;
+      continue;
+    }
+    if (inContinuity) {
+      if (/^---\s*$/.test(line)) inContinuity = false;
+      continue;
+    }
+    if (/^\*\*(Provisional window|Location|Cast|Mainline role|Status):/.test(line)) continue;
     if (inFirstMeetingRecovery) {
       if (line.trim() === "") {
         if (recoveryContentStarted) {
@@ -114,19 +123,10 @@ function stripAuthorText(id, scene) {
       recoveryContentStarted = true;
       continue;
     }
-    if (/^\*\*(Provisional window|Location|Cast|Mainline role|Status):/.test(line)) continue;
     if (line.includes("First-meeting recovery")) {
       inFirstMeetingRecovery = true;
       const inlineRecovery = line.match(/^\*\*[^*]*First-meeting recovery[^*]*\*\*:\s*(.*)$/);
       recoveryContentStarted = inlineRecovery ? Boolean(inlineRecovery[1].trim()) : !line.startsWith("**");
-      continue;
-    }
-    if (/^\*\*(Continuity|Continuity and consequence|Safe resume and continuity rules):/.test(line)) {
-      inContinuity = true;
-      continue;
-    }
-    if (inContinuity) {
-      if (/^---\s*$/.test(line)) inContinuity = false;
       continue;
     }
     if (/^#{1,4}\s/.test(line)) continue;
