@@ -89,6 +89,7 @@ test('calendar, notification centre and reminder controls are wired to persisted
   assert.match(main, /function currentPhoneReminderPeriod[\s\S]*?story\[state\.beatId\]/, 'reminders must follow the active story period as well as free-roam time');
   assert.match(main, /getDuePhoneReminders\(state\.flags, getObjectiveDayIndex\(\), currentPhoneReminderPeriod\(\)\)/);
   assert.match(main, /const currentDayIndex = getObjectiveDayIndex\(\)/, 'the phone calendar must use the active in-game date');
+  assert.match(main, /\(!existing && dayIndex < getObjectiveDayIndex\(\)\)/, 'editing an overdue reminder must preserve its original date');
   assert.match(main, /flag\.slice\(0, flag\.startsWith\('phone-reminder:v1:'\) \? 512 : 100\)/, 'save restoration must not truncate reminder records');
   assert.match(main, /const retainedFlags = \[\.\.\.rawFlags\.slice\(0, 500\), \.\.\.rawFlags\.filter\(flag => flag\.startsWith\('phone-reminder:v1:'\)\)\]/, 'reminders must survive the general flag-count retention cap');
   const dailyStart = main.indexOf('function renderDailyLife(): void');
