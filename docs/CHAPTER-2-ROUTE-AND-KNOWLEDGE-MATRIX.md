@@ -1,3 +1,9 @@
+## C2-79 Ananya paper-bridge knowledge gate — 29 December 2026
+
+If Candy attended C2-46 or C2-77, retain the existing callback to the children's bridge project. If he missed both, Ananya introduces the school project before mentioning the road extension. No earlier knowledge is assumed; no player task is created.
+
+---
+
 ## C2-77 C2-46 knowledge gate — 29 December 2026
 
 If Candy attended C2-46, retain the existing bridge callback. If he missed it, Ananya introduces the children's paper-bridge school project and Candy asks what they are testing; do not assume he heard the earlier call. This author-only variation does not affect the selected-path count.
