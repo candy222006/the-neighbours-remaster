@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (full first-meeting recovery audit)
+
+- Rechecked first-meeting recovery and later knowledge gates across required scenes and optional C2-41. Meera, Kiran, Isha, Deepa, Rohan, Tara, Kavitha and Sandeep recovery paths are internally consistent. C2-41 now introduces Deepa/Kabir only if their earlier C2-42/C2-20 scenes were missed.
+- C2-47/C2-28 Meera recovery explicitly uses existing `met-meera`; no new flags or introductions.
+- No further unsupported acquaintance or knowledge claim found. No route count change from recovery text.
+- Continue Chapter Two only; no merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (Meera title knowledge gate)
 
 - Updated C2-61's cross-chapter continuity note: *Between showers* is a provisional Meera-owned title. A later callback may assume Candy knows it only if he attended C2-61; otherwise it must be introduced as new. No Chapter Three screenplay work was started.
