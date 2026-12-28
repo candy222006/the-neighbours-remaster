@@ -1,3 +1,11 @@
+# Latest execution checkpoint — 29 December 2026 (Nikhil C2-79 greeting)
+
+- C2-79 now has an explicit first-meeting line for players who missed C2-52: Nikhil introduces himself as the café owner and offers the window table. The familiar "Same table?" greeting remains attendance-gated.
+- Added a regression assertion for the exact line in `tests/chapter-two-route-count.test.mjs`; no Node/CI run claimed.
+- No persistent flag or selected-path count change.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (Chapter Two chronology and callback audit)
 
 - Checked all 63 screenplay headings against their date windows. The 61 required entries have no same-period collisions. The only overlap is intentional: optional C2-41 replaces C2-28's Sunday-morning green-path segment; C2-28 morning and afternoon are separate segments.
