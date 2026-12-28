@@ -465,3 +465,10 @@ Verify game #2614 passed on branch head `c425391b46972dc06173694b22ca9ebc481ee51
 ## C2-54 Kavya craft expansion — 28 December 2026
 
 Kavya's scene now includes a small craft-focused beat about checking the centre and underside of a bake and adjusting to the oven's retained heat. It remains within the existing Sunday-afternoon bakery visit and has no effect on route knowledge, choices, flags or schedules. No new product or business system is introduced. Verify #2619 on screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88` is pending.
+
+
+## Latest route-count verification — 28 December 2026 (Verify #2619)
+
+Verify game #2619 passed on screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88`. The route parser reports **55,159 shortest / 55,197 representative / 55,282 longest** player-facing words under full-attendance/full-cast selected-path assumptions. The C2-54 Kavya craft addition is included. The parser still covers 40 required mainline entries and seven major choices, excludes optional C2-41/C2-63 and the C2-28 morning segment, and includes the known-Isha state at C2-22. These are selected-path estimates, not a typical playthrough or measured runtime.
+
+The shortest path remains **16,841 words below** the 72,000-word lower target. No timed story-only playthrough has been performed; no runtime claim is made. Exact-head Verify #2622 also passed on the later documentation head `337a60b45e1f0398b4366b8ecac45a4064aa8e09`, including story/relationship validation and type-check/build.
