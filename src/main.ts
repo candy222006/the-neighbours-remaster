@@ -46,7 +46,7 @@ import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, isHomePl
 import { getHomeKeepsake, getLatestPhonePhoto, isSameHomeKeepsakePhoto, replaceHomeKeepsake, retainHomeKeepsakeFlags } from './world/home-keepsakes';
 import { getHomeHotspotTimeDetail } from './world/home-room-context';
 import { getOutdoorPlaceBackground, getOutdoorWeatherDetail, getOutdoorWeatherEffect } from './world/outdoor-weather';
-import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation } from './world/outdoor-interactions';
+import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation, recordOutdoorObservation } from './world/outdoor-interactions';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
 import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWardrobeState, WARDROBE_OUTFITS, type WardrobeState } from './world/wardrobe';
@@ -3372,7 +3372,7 @@ function renderDailyLife(): void {
     observationButton.textContent = observed ? 'OBSERVATION RECORDED' : 'OBSERVE ' + outdoorObservation.label.toUpperCase();
     observationButton.addEventListener('click', () => {
       if (state.world.locationId !== place.id || hasOutdoorObservation(state.flags, place.id)) return;
-      state.flags.push(observationFlag);
+      if (!recordOutdoorObservation(state.flags, place.id)) return;
       const note = 'Candy recorded an observation of ' + outdoorObservation.label + ' at ' + place.name + '.';
       state.history.push(note);
       recordJournalEntry('personal', 'Outdoor observation · ' + outdoorObservation.label, note, observationFlag);
