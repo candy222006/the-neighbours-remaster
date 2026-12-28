@@ -1693,7 +1693,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'NIGHT',
-    text: 'The fan turns slowly above the living room. Ajji has left a steel tumbler near the sink; Ajja’s newspaper is folded on the armrest. Outside, a scooter passes the gate and the rain tree moves once in the evening breeze. I can hear the tea stall closing somewhere down the road. Tomorrow the lane will start again without waiting for me. I set my phone down and leave the curtain open.'
+    text: 'The fan turns slowly above the living room. Ajji has left a steel tumbler near the sink; Ajja’s newspaper is folded on the armrest. Outside, a scooter passes the gate and the rain tree moves once in the evening breeze. I can hear the tea stall closing somewhere down the road. Tomorrow the lane will start again, whether I join it or not. There will be more ordinary days here. I set my phone down and leave the curtain open.'
   },
   'tuesday-ananya-garden-chat': {
     speaker: 'Ananya',
