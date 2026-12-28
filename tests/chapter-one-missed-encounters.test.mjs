@@ -587,3 +587,10 @@ test('a completed Week Two first-meeting recovery is not replayed at its origina
     null
   );
 });
+
+test('quiet Saturday garden memory does not promise an unimplemented Sunday tour', () => {
+  const memory = chapterOneStory['saturday-evening-garden'].text;
+  assert.match(memory, /The old patch is smaller now, but a few plants remain/i);
+  assert.match(memory, /checks them when she goes out to hang the washing/i);
+  assert.doesNotMatch(memory, /show me the corner in the morning|tomorrow morning/i);
+});
