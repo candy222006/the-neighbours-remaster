@@ -48,6 +48,8 @@ import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUp
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile, retainComputerTaskFlags } from './world/computer';
 import { getFreelanceCompletionFlag, getFreelanceTask, retainFreelanceCompletionFlags } from './world/freelance-work';
 import { WORKSPACE_APPS, getWorkspacePinnedAppIds, getWorkspaceTaskSearchItems, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceSearchItem } from './world/computer-workspace';
+import { getComputerNotebooks, saveComputerNotebooks, deleteComputerNotebook, MAX_COMPUTER_NOTEBOOKS, MAX_NOTEBOOK_TITLE_LENGTH, MAX_NOTEBOOK_BODY_LENGTH } from './world/computer-notebooks';
+import { getSpreadsheets, saveSpreadsheets, createSpreadsheetId, getCellDisplay, columnLabel, MAX_SPREADSHEETS, MAX_SHEET_TITLE, MAX_CELL_INPUT, SHEET_COLUMNS, SHEET_ROWS, type Spreadsheet } from './world/computer-spreadsheets';
 import { BAKERY_PRODUCTS, getBakeryCustomerPresence, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase, type BakeryProduct } from './world/bakery';
 import { PHARMACY_PRODUCTS, getPharmacyStockRemaining, recordPharmacyPurchase } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -223,10 +225,13 @@ const NEIGHBOUR_HOME_LOCATIONS: { homeId: NeighbourHouseId; locationId: WorldSta
 let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contacts' | 'calendar' | 'notifications' | 'plans' | 'camera' | 'gallery' = 'home';
 let selectedPhoneCalendarDay = '';
 let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null = null;
-let activeComputerApp: 'desktop' | 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour' = 'desktop';
+let activeComputerApp: 'desktop' | 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'notebooks' | 'spreadsheets' | 'harbour' = 'desktop';
 let activeComputerTaskId: string | null = null;
 let activeComputerNoteId: string | null = null;
 let activeComputerFileId: string | null = null;
+let activeComputerNotebookId = '';
+let activeSpreadsheetId = '';
+let selectedSpreadsheetCell = 'A1';
 let activeCutscene: CutscenePlayback | null = null;
 let activeMarketStall = 'produce';
 let marketVendorAnswer = '';
@@ -2330,9 +2335,9 @@ function restoreSave(raw: string): boolean {
 
     const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
-      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') ? 50000 : flag.startsWith('harbour-days-state:') ? 12000 : flag.startsWith('computer-note:') ? 12000 : flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
-    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))];
+    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:') || flag.startsWith('computer-notes:v1:') || flag.startsWith('computer-files:v1:') || flag.startsWith('computer-notebooks:v1:') || flag.startsWith('computer-spreadsheets-state:') || flag.startsWith('computer-note:') || flag.startsWith('harbour-days-state:') || flag.startsWith('computer-workspace-pin:'))];
     const retainedActivityFlags = retainFestivalActivityFlags(
       rawFlags,
       retainPersonalActivityFlags(
@@ -3909,6 +3914,9 @@ function renderComputerDesktop(): void {
   activeComputerApp = 'desktop';
   activeComputerNoteId = null;
   activeComputerFileId = null;
+  activeComputerNotebookId = '';
+  activeSpreadsheetId = '';
+  selectedSpreadsheetCell = 'A1';
   $('#computer-app-view').hidden = true;
   $('#computer-desktop').hidden = false;
   $('#computer-back-button').hidden = true;
@@ -3921,7 +3929,9 @@ function renderComputerDesktop(): void {
     { id: 'freelance', title: 'WORK', detail: 'Small remote paid tasks', icon: '₹' },
     { id: 'browser', title: 'BROWSER', detail: 'Offline reading and references', icon: '◎' },
     { id: 'files', title: 'FILES', detail: 'Documents and local notes', icon: '▣' },
-    { id: 'notes', title: 'NOTES', detail: 'Write and save a personal note', icon: '✎' },
+    { id: 'notes', title: 'NOTES', detail: 'Quick private notes', icon: '✎' },
+    { id: 'notebooks', title: 'NOTEBOOKS', detail: 'Long-form notes and ideas', icon: '▥' },
+    { id: 'spreadsheets', title: 'SPREADSHEETS', detail: 'Tables, plans and calculations', icon: '▦' },
     { id: 'harbour', title: 'HARBOUR DAYS', detail: 'Run a little seaside business', icon: '⚓' }
   ] as const;
   for (const app of apps) {
@@ -3956,8 +3966,12 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour', projectTaskId?: string): void {
-  activeComputerTaskId = appId === 'projects' ? projectTaskId ?? null : null;
+function openComputerApp(appId: 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'notebooks' | 'spreadsheets' | 'harbour', targetId?: string): void {
+  activeComputerTaskId = appId === 'projects' ? targetId ?? null : null;
+  activeComputerNotebookId = appId === 'notebooks' ? targetId ?? '' : '';
+  activeSpreadsheetId = appId === 'spreadsheets' ? targetId ?? '' : '';
+  if (appId !== 'notes') activeComputerNoteId = null;
+  if (appId !== 'files') activeComputerFileId = null;
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -3976,6 +3990,8 @@ function renderComputerApp(): void {
   else if (activeComputerApp === 'browser') renderComputerBrowser(content);
   else if (activeComputerApp === 'files') renderComputerFiles(content);
   else if (activeComputerApp === 'notes') renderComputerNotes(content);
+  else if (activeComputerApp === 'notebooks') renderComputerNotebooks(content);
+  else if (activeComputerApp === 'spreadsheets') renderComputerSpreadsheets(content);
   else if (activeComputerApp === 'harbour') renderComputerHarbour(content);
 }
 
@@ -4018,7 +4034,11 @@ function renderComputerWorkspace(container: HTMLElement): void {
     ...getComputerUserFiles(state.flags)
       .map(item => ({ id: 'personal-file:' + item.id, title: item.name, detail: item.content.slice(0, 180), appId: 'files' as const, keywords: 'personal file document ' + item.content })),
     ...getComputerNotes(state.flags)
-      .map(item => ({ id: 'note:' + item.id, title: item.title, detail: item.body.slice(0, 180), appId: 'notes' as const, keywords: 'personal note writing ' + item.body }))
+      .map(item => ({ id: 'note:' + item.id, title: item.title, detail: item.body.slice(0, 180), appId: 'notes' as const, keywords: 'personal note writing ' + item.body })),
+    ...getComputerNotebooks(state.flags)
+      .map(item => ({ id: 'notebook:' + item.id, title: item.title, detail: item.body.slice(0, 180) || 'Empty private notebook', appId: 'notebooks' as const, keywords: 'long-form notebook writing ' + item.body })),
+    ...getSpreadsheets(state.flags)
+      .map(item => ({ id: 'spreadsheet:' + item.id, title: item.title, detail: Object.keys(item.cells).length + ' filled cells', appId: 'spreadsheets' as const, keywords: 'spreadsheet workbook table calculation ' + Object.values(item.cells).join(' ') }))
   ];
 
   const showResults = (query: string): void => {
@@ -4054,6 +4074,8 @@ function renderComputerWorkspace(container: HTMLElement): void {
       open.textContent = 'OPEN';
       open.addEventListener('click', () => {
         if (item.id.startsWith('project-task:')) openComputerApp('projects', item.id.slice('project-task:'.length));
+        else if (item.id.startsWith('notebook:')) openComputerApp('notebooks', item.id.slice('notebook:'.length));
+        else if (item.id.startsWith('spreadsheet:')) openComputerApp('spreadsheets', item.id.slice('spreadsheet:'.length));
         else openComputerApp(item.appId);
       });
       card.append(copy, open);
@@ -4607,6 +4629,288 @@ function renderComputerArticle(container: HTMLElement, article: typeof COMPUTER_
     renderComputerApp();
   });
   container.append(heading, category, body, finish, back);
+}
+
+function renderComputerNotebooks(container: HTMLElement): void {
+  const notebooks = getComputerNotebooks(state.flags);
+  const heading = document.createElement('h3');
+  heading.textContent = 'Notebooks';
+  const intro = document.createElement('p');
+  intro.textContent = 'Longer private writing, separate from quick Notes. Keep project thinking, plans and reference material together in this save slot.';
+  container.append(heading, intro);
+  const selected = activeComputerNotebookId ? notebooks.find(item => item.id === activeComputerNotebookId) : undefined;
+  if (activeComputerNotebookId && !selected) activeComputerNotebookId = '';
+  if (selected) {
+    const title = document.createElement('input');
+    title.className = 'computer-notes-title';
+    title.maxLength = MAX_NOTEBOOK_TITLE_LENGTH;
+    title.value = selected.title;
+    title.setAttribute('aria-label', 'Notebook title');
+    const body = document.createElement('textarea');
+    body.className = 'computer-notes-editor';
+    body.maxLength = MAX_NOTEBOOK_BODY_LENGTH;
+    body.rows = 14;
+    body.value = selected.body;
+    body.placeholder = 'Write a longer thought, plan or reference…';
+    body.setAttribute('aria-label', 'Notebook content');
+    const actions = document.createElement('div');
+    actions.className = 'computer-notes-actions';
+    const saveButton = document.createElement('button');
+    saveButton.type = 'button';
+    saveButton.textContent = 'SAVE NOTEBOOK';
+    saveButton.addEventListener('click', () => {
+      const result = saveComputerNotebooks(state.flags, notebooks.map(item =>
+        item.id === selected.id ? { ...item, title: title.value, body: body.value, updatedAt: Date.now() } : item
+      ));
+      if (!result.saved) { toast('Check the notebook title and saved-content limit.'); return; }
+      state.flags = result.flags;
+      state.history.push('Computer — Updated notebook: ' + title.value.trim() + '.');
+      recordJournalEntry('personal', 'Updated a computer notebook', 'A private notebook was saved on the computer.');
+      save(true);
+      renderComputerApp();
+      toast('Notebook saved.');
+    });
+    const back = document.createElement('button');
+    back.type = 'button';
+    back.textContent = 'ALL NOTEBOOKS';
+    back.addEventListener('click', () => { activeComputerNotebookId = ''; renderComputerApp(); });
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.textContent = 'DELETE NOTEBOOK';
+    remove.addEventListener('click', () => {
+      if (!window.confirm('Delete this notebook? This cannot be undone.')) return;
+      state.flags = deleteComputerNotebook(state.flags, selected.id);
+      state.history.push('Computer — Deleted a private notebook.');
+      recordJournalEntry('personal', 'Deleted a computer notebook', 'A private notebook was removed from the computer.');
+      activeComputerNotebookId = '';
+      save(true);
+      renderComputerApp();
+      toast('Notebook deleted.');
+    });
+    actions.append(saveButton, back, remove);
+    container.append(title, body, actions);
+    return;
+  }
+  const toolbar = document.createElement('div');
+  toolbar.className = 'computer-notebook-toolbar';
+  const create = document.createElement('button');
+  create.type = 'button';
+  create.textContent = 'NEW NOTEBOOK';
+  create.disabled = notebooks.length >= MAX_COMPUTER_NOTEBOOKS;
+  create.addEventListener('click', () => {
+    const now = Date.now();
+    let id = 'notebook-' + now.toString(36);
+    let suffix = 1;
+    while (notebooks.some(item => item.id === id)) id = 'notebook-' + now.toString(36) + '-' + suffix++;
+    const result = saveComputerNotebooks(state.flags, [...notebooks, { id, title: 'Untitled notebook', body: '', updatedAt: now }]);
+    if (!result.saved) { toast('The notebook collection has reached its storage limit.'); return; }
+    state.flags = result.flags;
+    activeComputerNotebookId = id;
+    state.history.push('Computer — Created a private notebook.');
+    save(true);
+    renderComputerApp();
+    toast('Notebook created.');
+  });
+  const count = document.createElement('small');
+  count.className = 'computer-notes-status';
+  count.textContent = notebooks.length + ' OF ' + MAX_COMPUTER_NOTEBOOKS + ' NOTEBOOKS';
+  toolbar.append(create, count);
+  container.append(toolbar);
+  if (!notebooks.length) {
+    const empty = document.createElement('p');
+    empty.className = 'computer-workspace-empty';
+    empty.textContent = 'No notebooks yet. Create one for longer ideas, plans or reference notes.';
+    container.append(empty);
+    return;
+  }
+  for (const notebook of notebooks) {
+    const card = document.createElement('article');
+    card.className = 'computer-content-card';
+    const name = document.createElement('strong');
+    name.textContent = notebook.title;
+    const preview = document.createElement('p');
+    preview.textContent = notebook.body.slice(0, 180) || 'No writing yet.';
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.textContent = 'OPEN NOTEBOOK';
+    open.addEventListener('click', () => { activeComputerNotebookId = notebook.id; renderComputerApp(); });
+    card.append(name, preview, open);
+    container.append(card);
+  }
+}
+
+function renderComputerSpreadsheets(container: HTMLElement): void {
+  const sheets = getSpreadsheets(state.flags);
+  const heading = document.createElement('h3');
+  heading.textContent = 'Spreadsheets';
+  const intro = document.createElement('p');
+  intro.textContent = 'A private offline workspace for simple tables, plans and calculations. Formulas recalculate from saved cell values.';
+  container.append(heading, intro);
+  const selected = activeSpreadsheetId ? sheets.find(item => item.id === activeSpreadsheetId) : undefined;
+  if (activeSpreadsheetId && !selected) activeSpreadsheetId = '';
+  if (!selected) {
+    const toolbar = document.createElement('div');
+    toolbar.className = 'computer-sheets-toolbar';
+    const titleInput = document.createElement('input');
+    titleInput.maxLength = MAX_SHEET_TITLE;
+    titleInput.placeholder = 'New workbook name';
+    titleInput.setAttribute('aria-label', 'New workbook name');
+    const create = document.createElement('button');
+    create.type = 'button';
+    create.textContent = 'NEW WORKBOOK';
+    create.disabled = sheets.length >= MAX_SPREADSHEETS;
+    create.addEventListener('click', () => {
+      const now = Date.now();
+      const workbook: Spreadsheet = { id: createSpreadsheetId(now), title: (titleInput.value.trim() || 'Untitled spreadsheet').slice(0, MAX_SHEET_TITLE), updatedAt: now, cells: {} };
+      const result = saveSpreadsheets(state.flags, [...sheets, workbook]);
+      if (!result.saved) { toast('Could not create workbook.'); return; }
+      state.flags = result.flags;
+      activeSpreadsheetId = workbook.id;
+      selectedSpreadsheetCell = 'A1';
+      state.history.push('Computer — Created spreadsheet: ' + workbook.title + '.');
+      recordJournalEntry('personal', 'Created a spreadsheet', 'A private workbook was created on the computer.');
+      save(true);
+      renderComputerApp();
+      toast('Workbook created.');
+    });
+    toolbar.append(titleInput, create);
+    container.append(toolbar);
+    const list = document.createElement('div');
+    list.className = 'computer-sheets-list';
+    if (!sheets.length) {
+      const empty = document.createElement('p');
+      empty.className = 'computer-workspace-empty';
+      empty.textContent = 'No workbooks yet. Create one for a budget, plan, list or set of calculations.';
+      list.append(empty);
+    }
+    for (const workbook of sheets) {
+      const card = document.createElement('article');
+      card.className = 'computer-sheets-card';
+      const open = document.createElement('button');
+      open.type = 'button';
+      open.className = 'computer-sheets-open';
+      const name = document.createElement('strong');
+      name.textContent = workbook.title;
+      const meta = document.createElement('small');
+      meta.textContent = Object.keys(workbook.cells).length + ' filled cells';
+      open.append(name, meta);
+      open.addEventListener('click', () => { activeSpreadsheetId = workbook.id; selectedSpreadsheetCell = 'A1'; renderComputerApp(); });
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.className = 'computer-sheets-delete';
+      remove.textContent = 'DELETE';
+      remove.addEventListener('click', () => {
+        if (!window.confirm('Delete “' + workbook.title + '”? This cannot be undone.')) return;
+        const result = saveSpreadsheets(state.flags, sheets.filter(item => item.id !== workbook.id));
+        if (!result.saved) return;
+        state.flags = result.flags;
+        state.history.push('Computer — Deleted spreadsheet: ' + workbook.title + '.');
+        recordJournalEntry('personal', 'Deleted a spreadsheet', 'A private workbook was removed from the computer.');
+        save(true);
+        renderComputerApp();
+      });
+      card.append(open, remove);
+      list.append(card);
+    }
+    container.append(list);
+    return;
+  }
+  const bar = document.createElement('div');
+  bar.className = 'computer-sheets-workbook-bar';
+  const back = document.createElement('button');
+  back.type = 'button';
+  back.textContent = 'ALL WORKBOOKS';
+  back.addEventListener('click', () => { activeSpreadsheetId = ''; renderComputerApp(); });
+  const rename = document.createElement('input');
+  rename.maxLength = MAX_SHEET_TITLE;
+  rename.value = selected.title;
+  rename.setAttribute('aria-label', 'Workbook title');
+  const renameButton = document.createElement('button');
+  renameButton.type = 'button';
+  renameButton.textContent = 'RENAME';
+  renameButton.addEventListener('click', () => {
+    const title = rename.value.trim();
+    if (!title) { toast('Give this workbook a title.'); rename.focus(); return; }
+    const result = saveSpreadsheets(state.flags, sheets.map(item => item.id === selected.id ? { ...item, title, updatedAt: Date.now() } : item));
+    if (!result.saved) { toast('Could not rename workbook.'); return; }
+    state.flags = result.flags;
+    state.history.push('Computer — Renamed spreadsheet: ' + title + '.');
+    save(true);
+    renderComputerApp();
+  });
+  bar.append(back, rename, renameButton);
+  container.append(bar);
+  const formulaBar = document.createElement('div');
+  formulaBar.className = 'computer-sheets-formula-bar';
+  const cellName = document.createElement('strong');
+  cellName.textContent = selectedSpreadsheetCell;
+  const editor = document.createElement('input');
+  editor.maxLength = MAX_CELL_INPUT;
+  editor.value = selected.cells[selectedSpreadsheetCell] ?? '';
+  editor.placeholder = 'Value or formula, e.g. =SUM(A1:A4)';
+  editor.setAttribute('aria-label', 'Selected cell value or formula');
+  const apply = document.createElement('button');
+  apply.type = 'button';
+  apply.textContent = 'SAVE CELL';
+  const applyValue = (): void => {
+    const cells = { ...selected.cells };
+    if (editor.value === '') delete cells[selectedSpreadsheetCell];
+    else cells[selectedSpreadsheetCell] = editor.value;
+    const result = saveSpreadsheets(state.flags, sheets.map(item => item.id === selected.id ? { ...item, cells, updatedAt: Date.now() } : item));
+    if (!result.saved) { toast('Cell could not be saved. Check the workbook storage limit.'); return; }
+    state.flags = result.flags;
+    state.history.push('Computer — Edited spreadsheet: ' + selected.title + '.');
+    save(true);
+    renderComputerApp();
+  };
+  apply.addEventListener('click', applyValue);
+  editor.addEventListener('keydown', event => { if (event.key === 'Enter') { event.preventDefault(); applyValue(); } });
+  formulaBar.append(cellName, editor, apply);
+  container.append(formulaBar);
+  const wrap = document.createElement('div');
+  wrap.className = 'computer-sheets-grid-wrap';
+  const grid = document.createElement('table');
+  grid.className = 'computer-sheets-grid';
+  grid.setAttribute('aria-label', 'Spreadsheet grid');
+  const head = document.createElement('thead');
+  const headRow = document.createElement('tr');
+  const corner = document.createElement('th');
+  headRow.append(corner);
+  for (let col = 0; col < SHEET_COLUMNS; col++) {
+    const th = document.createElement('th');
+    th.textContent = columnLabel(col);
+    headRow.append(th);
+  }
+  head.append(headRow);
+  grid.append(head);
+  const body = document.createElement('tbody');
+  for (let row = 1; row <= SHEET_ROWS; row++) {
+    const tr = document.createElement('tr');
+    const rowHeader = document.createElement('th');
+    rowHeader.textContent = String(row);
+    tr.append(rowHeader);
+    for (let col = 0; col < SHEET_COLUMNS; col++) {
+      const cell = columnLabel(col) + row;
+      const td = document.createElement('td');
+      const button = document.createElement('button');
+      const display = getCellDisplay(selected, cell);
+      button.type = 'button';
+      button.className = 'computer-sheets-cell' + (cell === selectedSpreadsheetCell ? ' is-selected' : '') + (display.startsWith('#') ? ' has-error' : '');
+      button.textContent = display || ' ';
+      button.title = cell + ': ' + (selected.cells[cell] ?? 'empty');
+      button.addEventListener('click', () => { selectedSpreadsheetCell = cell; renderComputerApp(); });
+      td.append(button);
+      tr.append(td);
+    }
+    body.append(tr);
+  }
+  grid.append(body);
+  wrap.append(grid);
+  container.append(wrap);
+  const help = document.createElement('p');
+  help.className = 'computer-sheets-help';
+  help.textContent = 'Select a cell, enter text or a formula, then save it. Supports arithmetic, parentheses, cell references and SUM, AVERAGE, MIN, MAX and COUNT ranges.';
+  container.append(help);
 }
 
 function renderComputerFiles(container: HTMLElement): void {
