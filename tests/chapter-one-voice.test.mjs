@@ -451,3 +451,20 @@ test('tea-stall conversation stays in place until Candy leaves for Ananya’s ga
   assert.match(followup.text, /finish the tea, thank the owner and head towards Ananya’s garden/i);
   assert.equal(followup.next, 'tuesday-ananya');
 });
+
+test('Saturday group exchanges use first-person narration when several neighbours speak', () => {
+  const scenes = [
+    'saturday-team-ananya',
+    'saturday-team-meera',
+    'saturday-team-devika',
+    'saturday-team-rota',
+    'saturday-team-tools',
+    'saturday-chat',
+    'saturday-team-maintenance-meera'
+  ];
+  for (const id of scenes) {
+    const beat = chapterOneStory[id];
+    assert.equal(beat.speaker, 'Narration', id + ' contains more than one speaking character');
+    assert.match(beat.text, /\bI\b/, id + ' should remain in Candy’s first-person perspective');
+  }
+});
