@@ -893,6 +893,14 @@ I think about how a drawing might show a bench, a path and a tree as separate ob
 
 I remain beneath the tree for another minute. The shade moves slowly across the paving. The open edge is useful without another seat being placed there: someone can wait for a call, adjust a bag or lean against the low wall without standing in the walking line.
 
+I take my phone out, then realise I have not been waiting for a message. It is only the habit of checking something whenever I stop moving. The screen is quiet. I put it away and let the minute continue without giving it another purpose.
+
+A few people pass along the path. One looks towards the bench, another crosses near the wall, and someone slows at the entrance to let a cyclist through. None of them seems to be deciding what the square should become. They are using what is already there, making small adjustments and carrying on with their day.
+
+I have been treating the visit as if I should be able to say what I did whenever I get home. I noticed the shade, watched two people pause and changed my own position to see the route differently. None of that needs to become a report. I can remember it without turning it into something I have to explain.
+
+The thought is small, but it lets me stay where I am for a little longer. I do not need to sit on the bench to justify being here, and I do not need to leave just because I have finished looking. The shade is enough for this moment. When I am ready, I can walk home.
+
 I consider whether the bench could move slightly. It might make the tree-side space feel less crowded, but it could also change how much shade reaches the seat. I do not know which trade-off would matter more at another hour. The square is too small to accommodate every use perfectly, but that does not mean every open patch needs a fixed purpose.
 
 A person approaches the bench, looks at it, then chooses the low wall instead. The bench is not the only place to stop, and the low wall is not always the best one. The square offers a few possibilities, each with its own limits.
