@@ -2474,3 +2474,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Current repetition removed across nine scenes: C2-29 (1,047), C2-25 (1,240), C2-46 (729), C2-52 (794), C2-23/C2-24 (2,340), C2-26 (994), C2-36 (1,641), C2-37 (650) = **9,435 characters**.
 - No choices, cast, locations, schedules, flags, route gates, tasks or systems changed. Latest screenplay commit: `5cce8343d96d027f8126507f2e37eafbe029c5c8`. Exact-head CI and route recount pending; previous 52,859 / 52,920 / 53,047 count predates all current screenplay trims.
 - Continue Chapter Two chronologically: next mainline day is Sunday 28 June, C2-28's two independently triggered segments, then C2-32. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
+
+
+## Current execution checkpoint — 28 December 2026 (C2-28 / C2-32)
+
+- C2-28's busy-hour segment tightened by **1,251 characters**. Preserved the two independent triggers, morning recovery rules, noticeboard context, passer-by's shade/route concern, open-patch use, all four choices and the drainage/maintenance boundary.
+- C2-32 tightened by **1,431 net characters**. Preserved the seat/tray interaction, Ajja/Ajji's comfortable disagreement, Candy's welcome without obligation, their different bus-journey memories and travel preferences, and the radio ending. Dialogue remains in separate speaker turns.
+- Repetition removed across eleven scenes/entries now totals **12,117 characters**: C2-29 (1,047), C2-25 (1,240), C2-46 (729), C2-52 (794), C2-23/C2-24 (2,340), C2-26 (994), C2-36 (1,641), C2-37 (650), C2-28 (1,251), C2-32 (1,431).
+- No player choices, cast, locations, schedules, route gates, flags, tasks or systems changed. Latest screenplay commit: `e9b188236c4b956740addaaf0622f4608d27cd54`. Exact-head CI and route recount pending; previous parser count predates this editorial batch.
+- Continue Chapter Two only. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
