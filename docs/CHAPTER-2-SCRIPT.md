@@ -3387,6 +3387,28 @@ She smiles and moves the pot a little farther from the rain. One leaf has a smal
 
 The water finishes heating. We take the tea inside. Devika leaves her phone where it is and sits down without opening the laptop again. The conversation moves to the weather and the plants; the client is not mentioned again.
 
+A paperback lies beside the notebook. Its cover is worn along one edge, and a folded receipt is marking a page near the middle. Devika notices me looking at it and moves the book away from the damp ring left by her glass.
+
+**CANDY:** Were you reading before the message came?
+
+**DEVIKA:** I was trying to. Then I made the mistake of checking my phone.
+
+She opens the book to the marked page, reads a few lines silently and closes it again.
+
+**CANDY:** Not good?
+
+**DEVIKA:** I haven't decided. That's why I'm supposed to keep reading.
+
+She says she prefers something she can put down without having to remember a list of details. After a day spent checking wording, she does not always want another thing that asks her to concentrate in the same way. Sometimes she reads three pages. Sometimes she reads thirty. She does not count either as a failed evening.
+
+**CANDY:** So the book doesn't get a deadline.
+
+**DEVIKA:** It would be a very poor book if it started sending reminders.
+
+The reply is dry enough that I laugh. She opens it again, but does not immediately return to the page. She asks whether I have found a quiet place in the house where I can sit without being interrupted. I say the veranda is usually quiet, though somebody is almost always moving through the kitchen. She says that sounds like a useful kind of quiet: not empty, just familiar.
+
+She reads another few lines while I finish my tea. The silence does not feel like a conversation that has run out. It is simply a few minutes in which neither of us needs to fill the room with something to say.
+
 Before I leave, her phone lights up once. She glances at it. It is only a reminder she set for the next morning.
 
 **DEVIKA:** Aaytu. Tomorrow is soon enough.
