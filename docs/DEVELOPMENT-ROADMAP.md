@@ -1,3 +1,13 @@
+## Phase 4 — phone navigation acceptance and computer notebook (28 December 2026)
+
+PR #299, [Open phone notifications and contacts at their exact item](https://github.com/candy222006/the-neighbours-remaster/pull/299), merged to `main` as `6c4c5c98a9c3370ae7e5d1ea9ec907ccc2e718f1`. Exact-head Verify run #52210493933 passed all 590 automated tests, story/relationship validation, TypeScript checking and production build. Group/private/family/feed/reminder alerts route to their saved target; reminder alerts select the corresponding calendar day; contact cards open the matching private conversation. No manual gameplay or Android-device test is claimed.
+
+PR #300, [Preserve unrelated phone alerts when opening a specific item](https://github.com/candy222006/the-neighbours-remaster/pull/300), merged to `main` as `3d22a248b1b4f44d0ab28678764c011aab9d5bcc`. Exact-head Verify run #52210899821 passed all 591 automated tests, story/relationship validation, TypeScript checking and production build. Opening one notification now marks only its target message, private thread/family check-in or neighbourhood post as read/seen; opening the full app list retains its existing bulk-read behaviour. Older family check-ins expand their archive before focus. Read state remains in existing save-backed collections. No manual gameplay or Android-device test is claimed.
+
+Together, PRs #299 and #300 complete the phone navigation/read-state integration acceptance slice. The automated coverage verifies destination targeting, selected-item read/seen changes and reminder calendar routing; device-level interaction remains untested.
+
+PR #301, [Add multiple persistent personal notes to the in-world computer](https://github.com/candy222006/the-neighbours-remaster/pull/301), merged to `main` as `76d1542eda7e4f5cdf6e353bff0bb96c38982bb8`. Exact-head Verify run #52212099074 passed all 594 automated tests, story/relationship validation, TypeScript checking and production build. The computer Notes app now supports up to eight titled private notes with create/edit/delete and previews. Notes are saved together in a UTF-8-safe payload, preserve Unicode and long text through save restoration, and migrate the former single-note flag. Note contents are not copied into the journal. No save-version bump, new dependency, manual gameplay or Android-device test was added.
+
 ## Phase 4 — complete immediate-family Calls coverage (28 December 2026)
 
 PR #295, [Complete the phone Calls app for immediate family](https://github.com/candy222006/the-neighbours-remaster/pull/295), is merged to `main` as `b19f16acd245e479e187cd98c7caad995f0c8703`. Exact-head Verify run #52206952834 passed story/relationship validation, TypeScript checking and production build. The Calls app now offers Amma, Appa, Akka and Arjun and includes all four in newest-first call history. It reuses existing family-call activity choices and save-backed journal entries; no new narrative/dialogue or save-schema changes were introduced. No manual gameplay or Android-device test is claimed.
@@ -8,7 +18,7 @@ PR #297, [Add a phone home screen and app launcher](https://github.com/candy2220
 
 PR #298, [Add state-derived indicators to phone app launcher](https://github.com/candy222006/the-neighbours-remaster/pull/298), is merged to `main` as `a1354e1d94bfd05cef7c01ccfb4bf8c829a608da`. Exact-head Verify run #52209674207 passed all automated tests, story/relationship validation, TypeScript checking and production build. Messages, Private, Neighbourhood, Calendar and Alerts now show state-derived unread/due counts; the top-level PHONE badge uses the same helper. Counts are recalculated from existing state, with no duplicate persisted counters or save-schema changes. No manual gameplay or Android-device test is claimed. New authored social/call content remains Avi-owned.
 
-Next technical phone slice: strengthen cross-app continuity by tracing the existing message, calendar-event, contact and notification routes end-to-end, then fix the smallest demonstrable broken or inconsistent route with regression coverage. Do not add new authored social/call content or utility apps as part of this slice; those remain subject to Avi's narrative ownership and meaningful-interaction requirements.
+Phone navigation/read-state integration acceptance is complete through PRs #299–#300 above. The next technical computer slice is richer local file management (player-created files with edit/rename/delete and save/load continuity), reusing existing save state and avoiding authored narrative content. New story, dialogue and authored call content remain Avi-owned.
 
 ## Phase 4 — complete immediate-family call coverage merged (28 December 2026)
 
@@ -344,7 +354,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 **Goal:** devices are interactive places within the game, not static menus or narrative placeholders.
 
 ### Phone
-- [~] App navigation shell and core phone views.
+- [x] App navigation shell and core phone views, including contextual notification/contact destinations and item-scoped read/seen state (PRs #299–#300).
 - [x] Neighbourhood group messages with persistent read state.
 - [x] Private neighbour threads with authored reply choices and saved history/journal outcomes.
 - [x] Neighbourhood feed with story-unlocked posts and persistent reactions.
@@ -366,8 +376,8 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Offline browser with authored reference articles and read-state progression.
 - [x] Local files with story-unlocked documents.
 - [x] Games entry point reuses the current gaming activity flow.
-- [x] Editable Notes app with persistent text.
-- [ ] Multiple notes/notebooks, richer file management and a proper personal-project workspace.
+- [x] Private Notes app with up to eight titled notes, create/edit/delete, previews, Unicode-safe save persistence and legacy single-note migration (PR #301).
+- [ ] Richer local file management and a proper personal-project workspace.
 - [ ] Email/messaging and more substantial computer-based activities.
 - [ ] Media player and additional game activities where they support the life-simulation experience.
 - [ ] Share relevant fictional content between computer and phone where it makes narrative sense.
