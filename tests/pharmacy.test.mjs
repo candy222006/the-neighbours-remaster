@@ -44,3 +44,60 @@ test('pharmacy is a registered enterable destination with daily access and a sch
     assert.ok(world.WEEKLY_SCHEDULE.some(person => person.id === 'sahana-pharmacist' && person.periods.includes(period)));
   }
 });
+
+
+test('pharmacy shelf stock is tracked per product and replenishes on the next in-game day', () => {
+  const bandages = pharmacy.getPharmacyProduct('bandage-strips');
+  const wipes = pharmacy.getPharmacyProduct('antiseptic-wipes');
+  const originalFlags = ['pharmacy-question:first-aid'];
+  assert.equal(pharmacy.getPharmacyStockRemaining(bandages, 3, originalFlags), 16);
+
+  const first = pharmacy.recordPharmacyPurchase(bandages, 3, originalFlags);
+  assert.equal(first.ok, true);
+  assert.equal(first.remaining, 15);
+  assert.deepEqual(originalFlags, ['pharmacy-question:first-aid']);
+  assert.equal(pharmacy.getPharmacyStockRemaining(bandages, 3, first.flags), 15);
+  assert.equal(pharmacy.getPharmacyStockRemaining(wipes, 3, first.flags), 10);
+  assert.equal(pharmacy.getPharmacyStockRemaining(bandages, 4, first.flags), 16);
+});
+
+test('pharmacy shelf stock cannot be overdrawn and invalid quantities preserve flags', () => {
+  const thermometer = pharmacy.getPharmacyProduct('digital-thermometer');
+  const originalFlags = ['existing-flag'];
+  const invalid = pharmacy.recordPharmacyPurchase(thermometer, 1, originalFlags, 0);
+  assert.equal(invalid.ok, false);
+  assert.equal(invalid.reason, 'invalid-quantity');
+  assert.deepEqual(invalid.flags, originalFlags);
+
+  let flags = originalFlags;
+  for (let i = 0; i < thermometer.dailyStock; i++) {
+    const purchase = pharmacy.recordPharmacyPurchase(thermometer, 1, flags);
+    assert.equal(purchase.ok, true);
+    flags = purchase.flags;
+  }
+  assert.equal(pharmacy.getPharmacyStockRemaining(thermometer, 1, flags), 0);
+  const soldOut = pharmacy.recordPharmacyPurchase(thermometer, 1, flags);
+  assert.equal(soldOut.ok, false);
+  assert.equal(soldOut.reason, 'sold-out');
+  assert.equal(soldOut.remaining, 0);
+  assert.deepEqual(soldOut.flags, flags);
+});
+
+test('invalid day indices never create or expose pharmacy stock', () => {
+  const product = pharmacy.getPharmacyProduct('sunscreen');
+  const flags = ['existing-flag'];
+  assert.equal(pharmacy.getPharmacyStockRemaining(product, -1, flags), 0);
+  assert.equal(pharmacy.getPharmacyStockRemaining(product, Number.NaN, flags), 0);
+  const result = pharmacy.recordPharmacyPurchase(product, -1, flags);
+  assert.equal(result.ok, false);
+  assert.equal(result.reason, 'invalid-quantity');
+  assert.deepEqual(result.flags, flags);
+});
+
+test('pharmacy UI displays live stock and commits stock only after a successful payment', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /getPharmacyStockRemaining\(product, state\.world\.dayIndex, state\.flags\)/);
+  assert.match(main, /recordPharmacyPurchase\(product, state\.world\.dayIndex, state\.flags\)/);
+  assert.match(main, /state\.flags = stockPurchase\.flags/);
+  assert.match(main, /if \(!purchase\.ok\)[\s\S]*?renderPharmacy\(\);[\s\S]*?return;[\s\S]*?state\.economy = purchase\.state;[\s\S]*?state\.flags = stockPurchase\.flags/);
+});
