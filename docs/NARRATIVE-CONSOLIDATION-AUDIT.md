@@ -1133,3 +1133,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Removed a further 729 characters of repeated room-diagnosis explanation: the same chair/lamp obstruction, the client's initial "crowded" description, and the reversible-layout sketch were already established in C2-51 or restated elsewhere in C2-46.
 - Preserved the new development: the client independently tries the chair adjustment, the route improves, the lamp/corner becomes a separate lighting question, and Ananya leaves the next decision with the people who use the room. The later personal exchange about Candy's own room remains intact.
 - No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Screenplay commit: `8f0d660e7c57bf9935f477a97cb28e8943a1f696`. Exact-head verification and route recount pending.
+
+
+## C2-52 Corner Café repetition trim — 28 December 2026
+
+- Removed 794 characters of repeated summary after Nikhil's sweet-tea exchange and repeated explanation of how he gives quiet customers space. The dialogue and observed behaviour now carry those points without a second narrator explanation.
+- Preserved the customer's choice not to request a remake, Nikhil's clarification of sweetness versus strength, his refusal to promise an unstated preference, the window-table sequence and Candy's first-visit familiarity beat.
+- No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Screenplay commit: `ac448279ce967fa003bd27c6dc518ff6f176e8b6`. Exact-head verification and route recount pending.
