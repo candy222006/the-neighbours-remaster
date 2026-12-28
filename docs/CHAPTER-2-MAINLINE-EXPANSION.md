@@ -1706,3 +1706,8 @@ The Isha-present route was tightened by removing repeated explanations of the no
 ## C2-55 lake-walk consolidation — 28 December 2026
 
 C2-55 was tightened to reduce repeated explanations of Ajja's casual familiarity with other walkers and his independence from scheduled companionship. The scene retains the woman he knows through repeated encounters, their natural conversation, the uneven-path observation boundary, the bird/water pause and Candy's optional companionship. No new obligation, recurring meeting or route gate was added. Exact-head verification and route recount remain pending.
+
+
+## C2-49 / C2-22 design progression — 28 December 2026
+
+C2-49 was tightened to establish Isha's prototype thinking without duplicating C2-22's later real-notice test. It retains the three information blocks, the *Still being decided* hierarchy experiment, her ownership boundary, Candy's unprimed-reader feedback and the doorway test. C2-22 remains the practical application using the residents' actual wording. No design assignment or public-notice authority is created. Exact-head verification and route recount remain pending.
