@@ -2373,3 +2373,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Route parser at that exact head: 53,709 shortest / 53,770 representative / 53,897 longest. These counts are now the baseline before the subsequent C2-21 279-character repetition trim; recount on the latest head before reporting current totals.
 - Latest screenplay edit: `be728f3714f10808c30553c4fe3c6a87a5fd7ac3`, removing repeated photo-evidence summary and duplicate phone-down transition from C2-21. Exact-head verification pending.
 - PR #283 remains open, draft and unmerged. Chapter Two only; no Chapter Three, systems work, Mira coordination, merge or rebase.
+
+
+## Current execution checkpoint — 28 December 2026 (C2-57)
+
+- Latest screenplay commit: `10f79ddf0aeb2ad049841048880db8decce6e172`. C2-57 was consolidated by 598 characters: repeated course-decision and house-responsibility explanations removed while retaining Nandini's independent course evaluation, sample-lesson check, Amma's boundary and the emotional family-call payoff.
+- Exact-head Verify #2920 passed on earlier commit `62b74c2`: 732/732 tests, story/relationship validation, TypeScript and production build. Its route counts were 53,709 / 53,770 / 53,897, superseded by the later C2-21 and C2-57 trims.
+- C2-21 commit `be728f3` and C2-57 commit `10f79dd` await exact-head verification and a fresh route count.
+- PR #283 remains open, draft and unmerged. Chapter Two only; no Chapter Three, systems work, Mira coordination, merge or rebase.
