@@ -80,7 +80,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Wed 24 Jun, morning | C2-59 | Green path; Meera | Meera separates the added visit/edit request from the agreed set; the client confirms the original delivery, while extra images remain unbooked. Separate from the neighbourhood photo record. |
 | Wed 24 Jun, afternoon | C2-24 | Corner / after-school space | Show shared everyday use without forcing a named resident into the scene. |
 | Wed 24 Jun, evening | C2-20 | Shetty home; Kabir, Kiran | Kabir tests his own model; Kiran asks questions but does not take over. |
-| Wed 24 Jun, night | C2-62 | Grandparents' home; Candy, Ajja and Ajji | Quiet family midpoint; belonging without a report, task or attendance obligation. |
+| Wed 24 Jun, night | C2-62 | Grandparents' home; Candy, Ajja and Ajji | Quiet family midpoint; Candy's own science/computer interests appear alongside the grandparents' independent routines, without creating a task or attendance obligation. |
 | Thu 25 Jun, afternoon | C2-22 | Noticeboard / Isha's design work | Test newcomer readability; Devika's wording arrives as a written contribution. |
 | Thu 25 Jun, evening | C2-26 | Nayak home; Rohan | Friendship develops through reciprocal unstructured time, not a hosting duty. |
 | Fri 26 Jun, morning | C2-47 | Green path; Meera | Truthful editorial selection; no unconsented passer-by is used. |
@@ -110,7 +110,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 - **Rohan:** a game-night or equipment conversation does not make him the permanent host or technical support person.
 - **Family:** Lakshmi and Nandini callbacks use only the actual completed call-stage flags. Daily messages are not duplicated by scripted scenes.
 - **Missed encounters:** absence is not rejection. No later line may claim Candy attended, heard or saw an optional scene he missed.
-- **C2-62 family midpoint:** it requires no optional neighbour encounter or prior flag. Ajja and Ajji's welcome is not conditional on Candy helping, attending every routine or providing a daily report.
+- **C2-62 family midpoint:** it requires no optional neighbour encounter or prior flag. Ajja and Ajji's welcome is not conditional on Candy helping, attending every routine or providing a daily report. Its closing laptop/science-video beat reflects Candy's established interests and personal rhythm; it does not create a new activity system or sleep mechanic.
 
 ## 4. Resolver and schedule constraints
 
