@@ -231,8 +231,8 @@ test('grandparents home shows completed time-costed hotspot actions as disabled 
   const renderEnd = main.indexOf('function performNeighbourHomeAction', renderStart);
   const render = main.slice(renderStart, renderEnd);
   assert.match(render, /const actionFlag = 'home-action:' \+ state\.world\.week \+ ':' \+ state\.world\.dayIndex \+ ':' \+ state\.world\.periodIndex \+ ':' \+ room\.id \+ ':' \+ selected\.id/);
-  assert.match(render, /const alreadyDone = action\.id !== 'inspect' && state\.flags\.includes\(actionFlag\)/);
-  assert.match(render, /action\.label \+ \(alreadyDone \? ' · DONE THIS PERIOD' : ''\)/);
+  assert.match(render, /const alreadyDone = action\.id === 'water'[\s\S]*?isHomePlantWateredToday\(state\.flags, selected\.id, state\.world\.dayIndex\)[\s\S]*?: action\.id !== 'inspect' && state\.flags\.includes\(actionFlag\)/);
+  assert.match(render, /action\.label \+ \(alreadyDone \? \(action\.id === 'water' \? ' · WATERED TODAY' : ' · DONE THIS PERIOD'\) : ''\)/);
   assert.match(render, /button\.disabled = alreadyDone/);
   assert.match(render, /You have already spent a little time here this part of the day\./);
 });
