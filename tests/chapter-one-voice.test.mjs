@@ -560,6 +560,20 @@ test('Tuesday and Wednesday follow-up exchanges use narration for mixed dialogue
   assert.match(chapterOneStory['wednesday-meera-path-walk'].text, /We walk only as far as the bend/i);
 });
 
+test('Thursday Devika route and Saturday maintenance exchanges use the correct narration layer', () => {
+  assert.equal(chapterOneStory['thursday-devika-work'].speaker, 'Devika');
+  for (const id of [
+    'thursday-devika-plain-language', 'thursday-devika-client-pressure',
+    'thursday-devika-deadline', 'thursday-devika-boundaries', 'thursday-devika-personal',
+    'thursday-homecoming', 'thursday-homecoming-kitchen', 'thursday-homecoming-neighbour',
+    'saturday-team-maintenance-ananya', 'saturday-team-maintenance-devika'
+  ]) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains action or multiple speakers');
+  }
+  assert.match(chapterOneStory['thursday-devika-plain-language'].text, /two people use the same ordinary word/i);
+  assert.match(chapterOneStory['saturday-team-maintenance-devika'].text, /record of what we actually agreed/i);
+});
+
 test('tea-stall regulars are named and differentiated by their everyday work', () => {
   const first = chapterOneStory['tuesday-regulars'];
   const followup = chapterOneStory['tuesday-regulars-chat'];
