@@ -311,17 +311,18 @@ Current selected-branch route estimates: **39,333 shortest / 39,657 representati
 | Scene / dependency | If attended or state exists | If missed / state absent |
 |---|---|---|
 | C2-01 / C2-12 resident presence | Include only residents whose met/presence conditions are valid; use only their dialogue. | No absent resident speaks or is credited with a view. A Candy-only observation remains possible where authored. |
-| C2-14 shared-space close | Use the completed-C2-12 branch and only callbacks supported by flags. | Use the neutral “did not complete C2-12” reflection; do not imply Candy missed every earlier conversation. |
+| C2-14 shared-space close | Use the completed C2-12 branch and the attended C2-28/C2-47 outcome callbacks only when Candy saw those scenes. | Use no specific C2-28 or C2-47 outcome if either scene was missed; do not imply Candy missed every earlier conversation. |
+| C2-20 Kabir and Kiran | If Kabir was met in the optional C2-07 first meeting, skip his introduction; if not, C2-20 introduces him. Kiran's C2-44 introduction is reused only if still needed. | No earlier Kabir/Kiran conversation is implied; their brief introductions occur before the model discussion. |\n| C2-42 Deepa | If the optional Deepa first meeting was completed, use the already-known greeting; otherwise C2-42 supplies the introduction and sets the existing `met-deepa-shetty` memory. | The mainline scene remains understandable without the optional meeting; no prior conversation is invented. |\n| C2-44 Kiran | If Kiran is not yet known, C2-44 supplies the introduction and sets the existing `met-kiran-shetty` memory. | C2-20 can still introduce Kiran if C2-44 was missed; C2-21 uses its neutral surface/cause explanation. |\n| C2-45 Kavitha and Sandeep | Introduce only whichever Nayak parent Candy has not met; the scene is the first mainline contact with them. | No prior parent conversation is assumed from C2-58, where other household members are not present. |
 | C2-17 / C2-28 Meera introduction | Play the already-known greeting once; C2-28 does not repeat the introduction. | C2-17 supplies the first-meeting recovery; if C2-17 was missed, C2-28 reuses it once. |
 | C2-47 Meera consent | If C2-17 was seen, use its one-line consent-method callback. | Use the concise method recap; if Meera is still unknown, C2-47 supplies the first-meeting recovery. |
 | C2-58 / C2-26 Rohan | C2-58 introduces Rohan if needed; C2-26 uses only the one callback matching the selected invitation outcome. | If C2-58 was missed, C2-26 omits the invitation callback and reuses the Rohan introduction only if still needed. No second group gathering is invented. |
 | C2-48 / C2-37 Tara | C2-48 introduces Tara if needed; C2-37 uses the attended callback. | C2-37 reuses the C2-48 introduction if still needed and gives a short recap of the rehearsal decision. |
 | C2-49 / C2-60 Isha | C2-49 introduces Isha if needed; C2-60 reuses it. C2-22 callback is used only if Isha actually spoke with Candy. | C2-60 supplies the first-meeting recovery; reading a notice while Isha was absent does not create shared knowledge. |
-| C2-21 / C2-44 Kiran | Use the earlier boundary callback. | Use the one-sentence surface/cause distinction; do not claim prior discussion. |
+| C2-21 / C2-44 Kiran | C2-44 introduces Kiran if needed; C2-21 uses the earlier boundary callback. | If C2-44 was missed, C2-21 uses the one-sentence surface/cause distinction and does not claim prior discussion. |
 | C2-28 morning / afternoon | Full content sweep may include both independent visits; afternoon uses the selected C2-28 outcome. | If morning was missed but afternoon is attended, use the neutral noticeboard recap. If afternoon is missed, set no C2-28 outcome or memory. |
 | C2-61 / C3-02 Meera essay | C2-61 seeds the personal monsoon essay; later callbacks may recall it. | If C2-61 is missed, C3-02 introduces Meera's current project without claiming Candy saw the June prints. |
 | C2-19 Ananya | Use the conversation only when Ananya is met and present. | The drawing is a Candy-only observation; do not set a meeting flag or invent dialogue. |
-| C2-22 Isha | Isha's dialogue is available only if she is already introduced and present. | Candy may read the notice alone; this does not set `met-isha` or a shared-conversation memory. |
+| C2-22 Isha / C2-43 Devika | Isha's dialogue is available only if she is already introduced and present. If C2-43 was attended, Devika's selected wording emphasis is carried into the note. | Candy may read the notice alone; this does not set `met-isha` or a shared-conversation memory. If C2-43 was missed, the notice remains self-contained. |
 | Prologue motivation / C2-57 | Use only the single `stay-motivation-*` flag recorded by the new-game prologue, and render its matching one-line family callback. | If the flag is absent on an existing save, omit the callback. Never infer a motivation from later actions. |
 
 C2-26, C2-37, C2-47 and C2-60 callbacks are mutually exclusive blocks. Never render both the attended and missed variants. The ordinary activity variations in C2-50/C2-52/C2-54/C2-56 remain simulation interactions, not extra major dialogue choices.
@@ -494,3 +495,15 @@ Two existing major choices now receive explicit, attended-only callbacks without
 - **C2-47 → C2-14:** Candy's closing reflection recalls Meera's actual response to the third print: keep it private, test and reject a crop, leave permission open only for a natural future encounter, or hold the sequence while preserving the possibility of a smaller honest selection. If Candy missed C2-47, no specific decision is attributed to Meera.
 
 The route counter now pairs each callback with the corresponding selected choice index. The callbacks preserve NPC ownership of the decisions and do not create new flags, scenes, consent status, publication commitments or player responsibilities. The earlier selected-path total above predates these two callback blocks and is superseded by the next exact parser run.
+
+
+## New-household first-meeting recovery audit — 28 December 2026
+
+The chapter-order audit found that the mandatory screenplay scenes C2-20, C2-42, C2-44 and C2-45 could be reached without their optional/earlier first meetings, but their current drafts did not all supply a natural introduction. The screenplay now covers those gaps:
+
+- C2-20 introduces Kabir if C2-07 was missed and introduces Kiran only if C2-44 was missed.
+- C2-42 introduces Deepa if her optional first meeting was missed, using the existing `met-deepa-shetty` memory.
+- C2-44 introduces Kiran if he is not already known, using the existing `met-kiran-shetty` memory.
+- C2-45 introduces only the unfamiliar Nayak parent(s); it does not imply that Rohan introduced them during C2-58.
+
+The route counter now excludes the conditional first-meeting recovery paragraphs from selected-path totals. These are continuity fallbacks, not extra mandatory story beats. No new NPC, location, choice, route flag or system is introduced.
