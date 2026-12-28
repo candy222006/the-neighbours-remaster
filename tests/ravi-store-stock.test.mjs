@@ -77,6 +77,8 @@ test('Ravi Stores UI displays daily stock and rechecks it before committing a wa
   assert.ok(storeRender.includes('renderRaviStoreStockStatus();'));
   assert.match(main, /Stock today: ' \+ remaining/);
   assert.match(main, /recordRaviStorePurchase\(\[\.\.\.state\.flags\], dayIndex, selectedStoreItem, 1\)/);
+  assert.ok(main.lastIndexOf('recordRaviStorePurchase([...state.flags]') < main.lastIndexOf('purchaseStoreItem(state.economy, selectedStoreItem)'));
+  assert.ok(main.lastIndexOf('purchaseStoreItem(state.economy, selectedStoreItem)') < main.lastIndexOf('state.flags = stock.flags'));
   assert.match(main, /state\.flags = stock\.flags/);
   assert.match(main, /retainRaviStoreStockFlags\(rawFlags,/);
 });
