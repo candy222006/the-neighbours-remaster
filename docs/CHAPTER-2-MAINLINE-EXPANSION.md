@@ -1508,3 +1508,10 @@ This document remains source material; `docs/CHAPTER-2-SCRIPT.md` is the current
 ## Current master-script route-count checkpoint — 28 December 2026
 
 The older 40,710 / 41,016 / 41,252 figures in this planning document are superseded by the reproducible parser on the current master screenplay. Exact-head Verify #2614 reported **54,793 shortest / 54,831 representative / 54,916 longest** player-facing words under full-attendance/full-cast selected-path assumptions, including the C2-37 Tara and C2-24 child-led square expansions. These are not typical-playthrough totals or measured runtime. The shortest route remains 17,207 words below the 72,000-word lower target. The later C2-54 Kavya craft expansion is not yet included; Verify #2619 is pending on screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88`.
+
+
+## Current master-script route-count checkpoint — 28 December 2026 (after C2-48 consolidation)
+
+The earlier checkpoint above is superseded by a fresh selected-path recount against the current master screenplay. The current totals are **55,375 shortest / 55,413 representative / 55,498 longest words** across 40 required mainline entries and seven major choices. C2-28 afternoon only is counted; C2-41 and C2-63, first-meeting recoveries, author/continuity notes and everyday-activity outcomes are excluded. The count includes the C2-62 family midpoint and the consolidated C2-48 rehearsal scene.
+
+This assumes full attendance and full cast availability at C2-01/C2-12. It is a selected-path script estimate, not a mandatory/typical route or measured runtime. The 72,000-word minimum remains 16,625 words above the shortest path. No five-to-six-hour duration claim is supported.
