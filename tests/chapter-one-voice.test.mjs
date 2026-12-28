@@ -34,8 +34,8 @@ test('Chapter One keeps parenthetical English translations selective', () => {
 
 
 test('Devika return scene keeps Candy in first-person narration', () => {
-  assert.match(chapterOneStory['thursday-devika-return'].text, /gives me a brief, appreciative nod/);
-  assert.doesNotMatch(chapterOneStory['thursday-devika-return'].text, /gives you a brief, appreciative nod/);
+  assert.match(chapterOneStory['thursday-devika-return'].text, /Thank you\. nijavaagi upakaara aytu/i);
+  assert.doesNotMatch(chapterOneStory['thursday-devika-return'].text, /She takes the folder|gives me a brief, appreciative nod/i);
 });
 
 test('every day of Week One includes readable Romanised Kannada in authored dialogue', () => {
@@ -411,7 +411,7 @@ test('duplicate-destination dialogue prompts become speaker-attributed continuou
   const cases = [
     ['tuesday-shop', 'tuesday-shop-chat', 'tuesday-shop-chat', 'tuesday-shopkeeper-directions', /nanage angadi ashtu nenapilla/i],
     ['wednesday-meera-hello', 'wednesday-meera-response', 'wednesday-meera-response', 'wednesday-meera-work', /I’m staying with Srinivasa and Saraswathi/i],
-    ['thursday-devika-hello', 'thursday-devika-response', 'thursday-devika-response', 'thursday-devika-intro', /I tell her it looked important/i],
+    ['thursday-devika-hello', 'thursday-devika-response', 'thursday-devika-response', 'thursday-devika-intro', /It looked important, and I did not want the rain to get to it/i],
     ['thursday-devika-intro', 'thursday-devika-intro-response', 'thursday-devika-intro-response', 'thursday-devika-chat', /Howdu, avara maneyallee iddiini/i],
     ['friday-call-appa', 'friday-call-appa-response', 'friday-call-appa-response', 'saturday-morning', /pass on his regards and try to enjoy the time instead of rushing/i]
   ];
@@ -478,6 +478,18 @@ test('Wednesday Meera encounters keep character portraits on spoken dialogue onl
   }
   assert.match(chapterOneStory['wednesday-meera-work'].text, /trying to finish a small set of photographs/i);
   assert.match(chapterOneStory['wednesday-evening-quiet-extra'].text, /If you’re free, you can come with me/i);
+});
+
+test('Thursday market and Devika scenes separate spoken dialogue from Candy POV action', () => {
+  for (const id of ['thursday-list', 'thursday-route', 'thursday-shopping', 'thursday-rain-story', 'thursday-devika-story']) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains action or more than one speaker');
+  }
+  for (const id of ['thursday-devika-hello', 'thursday-devika-return', 'thursday-devika-intro', 'thursday-devika-chat', 'thursday-devika-help', 'thursday-quiet']) {
+    assert.notEqual(chapterOneStory[id].speaker, 'Narration', id + ' should retain its actual speaking character');
+  }
+  assert.match(chapterOneStory['thursday-devika-intro'].text, /nanu Devika Menon/i);
+  assert.match(chapterOneStory['thursday-devika-intro-response'].text, /Howdu, avara maneyallee iddiini/i);
+  assert.match(chapterOneStory['thursday-shopping'].text, /I accept the next size/i);
 });
 
 test('tea-stall regulars are named and differentiated by their everyday work', () => {
