@@ -1621,4 +1621,6 @@ This is an editorial sequence, not a word quota per scene. Each candidate must p
 
 ### Immediate next scene
 
-Begin with C2-48's Tara arc only after comparing it line by line with C2-37 and the existing C2-48 rehearsal consolidation. If the new material would repeat the group's transition test or her decision to stop revising alone, skip C2-48 and move to C2-53 instead. No Chapter Three or systems work begins during this phase.
+C2-48 was compared line by line with C2-37. Both already use the longer/shorter transition test and Tara's decision to stop revising alone; adding another private rehearsal explanation would repeat the established progression. Defer C2-48 unless a genuinely new group or personal beat is found.
+
+C2-53 is the first expansion in this phase. A short personal-reading beat has been added after Devika closes her work for the night. It is intentionally modest: the next expansion should add a different kind of interaction, not another explanation of her professional boundaries. Continue with C2-59/C2-61 and C2-51/C2-46 only after checking their current full text for duplication. No Chapter Three or systems work begins during this phase.
