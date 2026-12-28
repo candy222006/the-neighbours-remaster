@@ -1257,6 +1257,10 @@ test('Saturday task selector contains only the three actual contribution tasks',
     assert.ok(choice.effects.some(effect => effect.character === character && effect.memory), scene + ' must preserve its character memory');
   }
   assert.ok(story['saturday-arrival'].enterFlags.includes('attended-saturday-gathering'));
+  for (const flag of ['met-ananya', 'met-meera', 'met-devika']) {
+    assert.ok(story['saturday-arrival'].enterFlags.includes(flag), flag + ' must be recorded at the shared Saturday introduction');
+  }
+  assert.match(story['saturday-arrival'].text, /Ananya notices me.*Meera lifts one hand.*Devika passes me the sign-up sheet/s);
   assert.ok(!(story['saturday-home'].enterFlags ?? []).includes('attended-saturday-gathering'));
   for (const deferred of [
     'saturday-meera-callback',
