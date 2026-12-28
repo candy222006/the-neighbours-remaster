@@ -19,6 +19,8 @@ async function loadModule(path, importOverrides = {}) {
 const { module: places, url: placesUrl } = await loadModule('../src/world/places.ts');
 const { module: daily } = await loadModule('../src/world/daily-loop.ts', { './places': placesUrl });
 const { module: personal } = await loadModule('../src/world/personal-activities.ts');
+const { module: objectiveContent } = await loadModule('../src/world/objective-content.ts');
+const { module: objectiveEngine } = await loadModule('../src/world/objectives.ts');
 
 test('world-state normalization accepts every canonical town location', () => {
   for (const location of places.townLocations) {
@@ -202,4 +204,47 @@ test('travel between canonical locations changes location without consuming time
     week: 2,
     periodIndex: 2
   });
+});
+
+
+test('the plant-exchange invitation connects acceptance, Saturday square schedules, choices and completion', () => {
+  const definition = objectiveContent.OBJECTIVES.find(item => item.id === 'weekend-plant-exchange');
+  assert.ok(definition);
+  const contextFlags = ['met-ananya', 'met-meera', 'met-devika'];
+  assert.equal(objectiveEngine.getObjectiveStatus(definition, { flags: contextFlags, dayIndex: 19 }), 'available');
+  assert.equal(daily.activitiesAt('square', 'AFTERNOON', contextFlags, 'SATURDAY', 19).some(item => item.id === definition.id), false);
+  const accepted = objectiveEngine.transitionObjective(definition, { flags: contextFlags, dayIndex: 19 }, 'accept');
+  assert.equal(accepted.status, 'active');
+  assert.equal(daily.activitiesAt('square', 'AFTERNOON', accepted.flags, 'SATURDAY', 19).some(item => item.id === definition.id), true);
+  const attendees = daily.peopleAt('SATURDAY', 'AFTERNOON', 'square', accepted.flags, 19).map(person => person.id);
+  assert.ok(attendees.includes('ananya'));
+  assert.ok(attendees.includes('meera'));
+  assert.ok(attendees.includes('devika'));
+  const event = personal.getPersonalActivityEvent(definition.id);
+  assert.equal(event.choices.length, 2);
+  const completedFlags = [...accepted.flags];
+  personal.applyPersonalActivityCompletionFlags(completedFlags, event, event.choices[0]);
+  assert.equal(objectiveEngine.getObjectiveStatus(definition, { flags: completedFlags, dayIndex: 19 }), 'completed');
+  assert.equal(daily.activitiesAt('square', 'AFTERNOON', completedFlags, 'SATURDAY', 19).some(item => item.id === definition.id), false);
+  assert.equal(objectiveEngine.getObjectiveStatus(definition, { flags: accepted.flags, dayIndex: 20 }), 'missed');
+});
+
+test('the photo-walk invitation meets Meera at her existing Monday morning green-path schedule', () => {
+  const definition = objectiveContent.OBJECTIVES.find(item => item.id === 'meera-photo-walk');
+  assert.ok(definition);
+  const flags = ['met-meera'];
+  assert.equal(objectiveEngine.getObjectiveStatus(definition, { flags, dayIndex: 21 }), 'available');
+  const accepted = objectiveEngine.transitionObjective(definition, { flags, dayIndex: 21 }, 'accept');
+  assert.equal(accepted.status, 'active');
+  assert.equal(daily.activitiesAt('green-path', 'MORNING', accepted.flags, 'MONDAY', 21).some(item => item.id === definition.id), true);
+  const attendees = daily.peopleAt('MONDAY', 'MORNING', 'green-path', accepted.flags, 21);
+  assert.ok(attendees.some(person => person.id === 'meera'));
+  const event = personal.getPersonalActivityEvent(definition.id);
+  assert.equal(event.choices.length, 2);
+  const completedFlags = [...accepted.flags];
+  personal.applyPersonalActivityCompletionFlags(completedFlags, event, event.choices[1]);
+  assert.equal(objectiveEngine.getObjectiveStatus(definition, { flags: completedFlags, dayIndex: 21 }), 'completed');
+  const declined = objectiveEngine.transitionObjective(definition, { flags, dayIndex: 21 }, 'decline');
+  assert.equal(declined.status, 'declined');
+  assert.equal(daily.activitiesAt('green-path', 'MORNING', declined.flags, 'MONDAY', 21).some(item => item.id === definition.id), false);
 });
