@@ -415,11 +415,11 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-work": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-intro",
-    text: "'I’m trying to finish a small set of photographs before the light changes. Client wants something that feels local, not like a travel brochure.' She checks the camera screen, then looks back at the hedge. 'ellaru hoovanne photo tegiitaare. I’m trying to get the rain marks on the leaves without making the whole thing look staged.' She says it lightly, but her attention has already returned to the frame."
+    text: "I’m trying to finish a small set of photographs before the light changes. The client wants something that feels local, not like a travel brochure. ellaru hoovanne photo tegiitaare. I’m trying to get the rain marks on the leaves without making the whole thing look staged."
   },
   "wednesday-meera-photo-followup": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
-    text: "'See the corner here? It’s not technically perfect. The focus slips a little, but I like that the background is still alive.' She zooms in, then out again. 'kelavomme perfect photo beda. It should feel like you were standing there.' She asks whether I take pictures often. Before I can give a proper answer, a cyclist rings a bell behind us and she steps aside to let him pass.",
+    speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING",
+    text: "Meera points to a corner of the photograph. 'See the corner here? It’s not technically perfect. The focus slips a little, but I like that the background is still alive.' She zooms in, then out again. 'kelavomme perfect photo beda. It should feel like you were standing there.' She asks whether I take pictures often. Before I can give a proper answer, a cyclist rings a bell behind us and she steps aside to let him pass."
     choices: [
       { label: "Ask how she balances a client's brief with her own eye.", next: "wednesday-meera-client-work", effects: [{ character: "meera", changes: { familiarity: 1 }, memory: "Meera explained how she balances a client's brief with her own photographic judgement.", flag: "meera-client-work-talk" }] },
       { label: "Ask what makes an ordinary place worth photographing.", next: "wednesday-meera-photo-eye", effects: [{ character: "meera", changes: { chemistry: 1 }, memory: "Meera shared what draws her to overlooked details in familiar places." }] },
@@ -427,8 +427,8 @@ export const chapterOneStory: Story = {
     ]
   },
   "wednesday-meera-client-work": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
-    text: "She glances at the message preview on her phone. 'The client wants the place to look welcoming, but they keep sending examples where nobody lives there. No wires, no laundry, no people crossing the frame.' She laughs softly. 'namma uru hage illa. A real place has all those things. I can make the picture clean without pretending the town is empty.' She says the client is not difficult, exactly; they are trying to imagine what will make someone book a stay. Her job is to understand that and still make something honest. 'Sometimes the brief gets better after you ask what they actually mean.'",
+    speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING",
+    text: "She glances at the message preview on her phone. 'The client wants the place to look welcoming, but they keep sending examples where nobody lives there. No wires, no laundry, no people crossing the frame.' She laughs softly. 'namma uru hage illa. A real place has all those things. I can make the picture clean without pretending the town is empty.' She says the client is not difficult, exactly; they are trying to imagine what will make someone book a stay. Her job is to understand that and still make something honest. 'Sometimes the brief gets better after you ask what they actually mean.'"
     choices: [
       { label: 'Ask what she photographs when nobody is paying her.', next: 'wednesday-meera-personal-work' },
       { label: 'Ask whether she ever disagrees with a client about the final image.', next: 'wednesday-meera-personal-photo' },
@@ -436,8 +436,8 @@ export const chapterOneStory: Story = {
     ]
   },
   "wednesday-meera-photo-eye": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
-    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'nanu peoplenna pose maadisoodakkinta, avaru tamma kelasa maadtiroodu capture madodu ishta.' “I like photographing people as they are. If I ask them to pose, they stop doing whatever caught my eye.” Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
+    speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING",
+    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'nanu peoplenna pose maadisoodakkinta, avaru tamma kelasa maadtiroodu capture madodu ishta.' 'I like photographing people as they are. If I ask them to pose, they stop doing whatever caught my eye.' She shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'"
     choices: [
       { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo' },
       { label: 'Offer to walk a little farther while she looks for another frame.', next: 'wednesday-meera-path-walk' },
@@ -445,28 +445,28 @@ export const chapterOneStory: Story = {
     ]
   },
   "wednesday-meera-give-space": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-close",
-    text: "I tell her I should let her finish before the light changes again. 'ayyo, thanks. I was trying not to look at the time every ten seconds.' She checks the preview once more and slips the phone into her pocket. 'Freelance work has flexible hours, which is a polite way of saying the deadline follows you everywhere.' She smiles, not asking me to stay. 'Next time, if you see me taking a picture, you can tell me whether it looks like the place you remember.' It is an easy invitation, not an appointment.",
+    speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-close",
+    text: "I tell her I should let her finish before the light changes again. 'ayyo, thanks. I was trying not to look at the time every ten seconds.' She checks the preview once more and slips the phone into her pocket. 'Freelance work has flexible hours, which is a polite way of saying the deadline follows you everywhere. Next time, if you see me taking a picture, you can tell me whether it looks like the place you remember.' It is an easy invitation, not an appointment."
   },
   "wednesday-meera-brief-followup": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-close",
-    text: "'No worries. I won’t keep you standing here.' She adjusts the strap on her shoulder and checks a message. 'I have to send a preview before lunch. Freelance life andre freedom ide, but deadlines kuda ive.' She says it with a grin that suggests she has made peace with the contradiction, at least for this morning."
+    text: "No worries. I won’t keep you standing here. I have to send a preview before lunch. Freelance life andre freedom ide, but deadlines kuda ive."
   },
   "wednesday-meera-close-extra": {
-    speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-afternoon",
+    speaker: "Narration", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-afternoon",
     text: "'ninu illi kelavu dina irtiiyaa? Then we’ll probably run into each other again.' It is not a promise or an invitation, just the practical confidence of someone who knows the paths cross. She lifts the camera in a small goodbye. 'sari, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
   },
   "wednesday-evening-detail": {
-    speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
-    text: "He listens while I describe the walk and the route back towards the main road. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” I mention the photographer near the hedge. He asks whether she introduced herself. I tell him her name is Meera. He gives a small nod, as if the name places the scene for him."
+    speaker: "Narration", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
+    text: "Ajja listens while I describe the walk and the route back towards the main road. 'alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.' I mention the photographer near the hedge. He asks whether she introduced herself. I tell him her name is Meera. He gives a small nod, as if the name places the scene for him."
   },
   "wednesday-evening-places": {
-    speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-evening-bakery",
-    text: "He listens while I describe the route back towards the residential edge and the green strip behind the houses. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” He says the green path gives people a quieter way between the houses and the main road. I tell him the traffic faded as I got closer to the flowering hedge. He nods and lets the conversation drift back towards the practical errands of the week."
+    speaker: "Narration", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-evening-bakery",
+    text: "Ajja listens while I describe the route back towards the residential edge and the green strip behind the houses. 'alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.' He says the green path gives people a quieter way between the houses and the main road. I tell him the traffic faded as I got closer to the flowering hedge. He nods and lets the conversation drift back towards the practical errands of the week."
   },
   "wednesday-evening-quiet-extra": {
     speaker: "Saraswathi", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-quiet",
-    text: "'sari, svalpa nadedaadidare saaku. uru nidhanavagi parichaya agutte.' She asks whether the sun was too strong and whether I remembered to carry water. When I say yes, she looks satisfied. 'nale marukattege hogbeku. If you’re free, you can come with me.' She says it as an option, not an assignment, then turns to ask Ajja whether the coriander seeds have arrived."
+    text: "sari, svalpa nadedaadidare saaku. Uru nidhanavagi parichaya agutte. The sun wasn't too strong, was it? You remembered to carry water? Good. nale marukattege hogbeku. If you’re free, you can come with me. No pressure; I have the list either way."
   },
   'tuesday-later': {
     speaker: 'Saraswathi',
@@ -619,21 +619,21 @@ export const chapterOneStory: Story = {
     next: 'wednesday-meera-response'
   },
   'wednesday-meera-response': {
-    speaker: 'Candy',
+    speaker: "Candy",
     background: 'green-path',
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-work',
-    text: 'I tell her I’m staying with Srinivasa and Saraswathi for a few weeks. “Howdu, kelavu dinagala hinde bande.”'
+    text: "I’m staying with Srinivasa and Saraswathi for a few weeks. Howdu, kelavu dinagala hinde bande."
   },
   'wednesday-meera-wait': {
-    speaker: 'Meera',
+    speaker: "Meera",
     background: 'green-path',
     effect: 'breeze',
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-work',
-    text: 'She lowers the camera and gives me an easy smile. “ondu nimisha? sorry, belaku badalaagtittu.”'
+    text: "ondu nimisha? Sorry, belaku badalaagtittu."
   },
   'wednesday-meera-intro': {
     speaker: 'Meera',
@@ -648,28 +648,28 @@ export const chapterOneStory: Story = {
     ]
   },
   'wednesday-meera-photo': {
-    speaker: 'Meera',
+    speaker: "Narration",
     background: 'green-path',
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-photo-followup',
-    text: 'ee hoovina mele belaku bidda riiti chennagittu. svalpa hottu matra irutte. She shows me the picture. It is mostly light and colour, with the flowers barely in focus.'
+    text: "Meera turns the camera screen towards me. 'ee hoovina mele belaku bidda riiti chennagittu. Svalpa hottu matra irutte.' The picture is mostly light and colour, with the flowers barely in focus."
   },
   'wednesday-meera-brief': {
-    speaker: 'Meera',
+    speaker: "Meera",
     background: 'green-path',
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-brief-followup',
-    text: 'sari, matte sigona. Evening hottige ee dari innu chennagirutte. The light is lovely then. She slips the camera strap over her shoulder.'
+    text: "sari, matte sigona. Evening hottige ee dari innu chennagirutte. The light is lovely then."
   },
   'wednesday-meera-close': {
-    speaker: 'Meera',
+    speaker: "Narration",
     background: 'green-path',
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-close-extra',
-    text: 'ninna hesaru? Candy? sari, nenapittukoltiini. She checks the time on her phone. “nanu hogbeku. photo kalisabeku.” The conversation ends naturally, with no attempt to stretch it.'
+    text: "She asks my name, though she has already heard it. 'Candy? Sari, nenapittukoltiini.' She checks the time on her phone. 'nanu hogbeku. photo kalisabeku.' The conversation ends naturally, without either of us trying to stretch it."
   },
   'wednesday-meera-missed': {
     speaker: 'Narration',
@@ -701,28 +701,28 @@ export const chapterOneStory: Story = {
     ]
   },
   'wednesday-tell-meera': {
-    speaker: 'Srinivasa',
+    speaker: "Narration",
     background: 'veranda',
     day: 'WEDNESDAY',
     period: 'EVENING',
     next: 'wednesday-evening-bakery',
-    text: 'avalaa? Meera olleya hudugi. yavaglu camera hidkondee oodaadtirtaale. He says it as a passing observation, not a biography. He asks whether she was working or taking pictures for herself. I admit I am not sure. “adu olleyadu. modala dinavee ellavannuu tilkollabekilla.” He returns to his newspaper, letting the conversation settle around the walk and the person I noticed.'
+    text: "'avalaa? Meera olleya hudugi. yavaglu camera hidkondee oodaadtirtaale.' Ajja says it as a passing observation, not a biography. He asks whether she was working or taking pictures for herself. I admit I am not sure. 'adu olleyadu. modala dinavee ellavannuu tilkollabekilla.' He returns to his newspaper, letting the conversation settle around the walk and the person I noticed."
   },
   'wednesday-quiet': {
-    speaker: 'Saraswathi',
+    speaker: "Saraswathi",
     background: 'veranda',
     day: 'WEDNESDAY',
     period: 'EVENING',
     next: 'wednesday-end',
-    text: 'chennagide. nidhanavagi uru parichaya agutte. She asks whether I want coffee.'
+    text: "chennagide. nidhanavagi uru parichaya agutte. Coffee beka?"
   },
   "wednesday-evening-bakery": {
-    speaker: "Srinivasa",
+    speaker: "Narration",
     background: "veranda",
     day: "WEDNESDAY",
     period: "EVENING",
     next: "wednesday-end",
-    text: "He asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and says the display changes depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I would like to go there together later in the week. It is not a plan yet, only an idea left on the table."
+    text: "Ajja asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and says the display changes depending on the day. 'Your grandmother knows which things are fresh. Ask her before you buy too much.' He folds the page and asks whether I would like to go there together later in the week. It is not a plan yet, only an idea left on the table."
   },
   'wednesday-end': {
     speaker: 'Narration',
