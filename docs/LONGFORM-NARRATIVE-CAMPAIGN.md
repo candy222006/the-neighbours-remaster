@@ -641,3 +641,8 @@ Three existing major choices now have proportionate later payoffs: C2-43's wordi
 Verify game run **#2681** passed on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`. The current route counter reports **55,461 shortest / 55,516 representative / 55,600 longest player-facing words** across 40 required entries and seven major choices. The count includes C2-62, consolidated C2-48 and the attended-only C2-28/C2-43/C2-47 callbacks. It excludes C2-41/C2-63, complete conditional first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes.
 
 This assumes full attendance and full cast availability at the shared-space anchors. It is a selected-path estimate, not a typical playthrough or measured runtime. At 240 WPM it is about 3 h 51 min; the shortest path remains 16,539 words below the 72,000-word minimum. No five-to-six-hour duration claim is supported.
+
+
+## Kabir continuity note — 28 December 2026
+
+Kabir's earlier Saturday-afternoon first-meeting event is separate from C2-07. If that first meeting is missed, the required C2-20 scene supplies the introduction. C2-07 / `c2-kabir-bridge` is a later optional callback from week three onward, and must not suppress the C2-12 Saturday-afternoon square review.
