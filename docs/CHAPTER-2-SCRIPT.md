@@ -3866,57 +3866,37 @@ She puts the sheet beneath her notebook instead of throwing it away.
 **Cast:** Meera; Candy.  
 **Mainline role:** Seed Meera's independent, self-directed monsoon photo essay beyond the shared-square record. This is a separate personal project, not a continuation of the trial documentation or her freelance client work. Meera must already have been introduced; if Candy misses this visit, Chapter Three's C3-02 introduces the developing sequence without claiming he saw these prints.
 
-The light in Meera's home has begun to change. The window is still bright, but the table lamp is on beside a stack of contact sheets. A few prints are held beneath the edge of a notebook so they do not slide when the fan turns.
-
-Meera is standing over them with a pencil in one hand. She has not arranged the photographs into a finished sequence. Some are in small groups; others are turned face down.
+The table lamp is on beside a stack of contact sheets. A few prints are held beneath the edge of a notebook so they do not slide when the fan turns. Meera stands over them with a pencil in one hand. Some photographs are in small groups; others are turned face down.
 
 **MEERA:** I thought I had sorted these yesterday. Apparently I only moved the confusion around.
 
-She smiles and shifts a print away from the notebook. The photographs are not the shared-square records she showed me on the green path. These are smaller moments from elsewhere in town: the dark line left by rain beneath a shop awning, a bus shelter after the last shower, a row of shutters with one still open, the wet edge of a footbridge and a patch of sunlight reaching the floor of a shop.
+She shifts a print away from the notebook. The photographs show small moments from elsewhere in town: rain-darkened pavement beneath an awning, a bus shelter after a shower, a row of shutters with one still open, the wet edge of a footbridge and sunlight reaching the floor of a shop.
 
 I ask whether she took them for work.
 
-**MEERA:** No. Not this set. Some of them are from days when I had the camera with me for another reason. I kept noticing things after the rain stopped.
+**MEERA:** No. Not this set. Some are from days when I had the camera with me for another reason. I kept noticing things after the rain stopped.
 
-She picks up one print. A narrow strip of water runs along the edge of a road. The sky is already bright, but the pavement is still dark.
+One print shows a narrow strip of water along a road. The sky is already bright, but the pavement is still dark.
 
-**MEERA:** This was taken twenty minutes after the rain. If I had arrived while it was raining, I would probably have photographed the water. By the time I got here, people had already started moving things back.
+**MEERA:** This was taken twenty minutes after the rain. If I'd arrived while it was raining, I'd probably have photographed the water. By the time I got here, people had started moving things back.
 
-A second photograph shows a shopkeeper lifting a folded awning. A third shows two plastic chairs turned upside down to dry. There are no faces in the frames. The photographs are about the small adjustments people make when the weather changes, not about the people themselves.
+Another shows a shopkeeper lifting a folded awning; a third has two plastic chairs turned upside down to dry. There are no faces in the frames. Meera is interested in the small adjustments people make when the weather changes, not in claiming to know what anyone is thinking.
 
 **CANDY:** They look like the town is getting ready to continue.
 
-Meera looks at the prints again.
+She looks at the prints again.
 
 **MEERA:** That's a useful way of putting it. I was thinking of them as the quiet part after the rain. But "quiet" makes it sound as if nothing is happening.
 
-She writes a short note in the margin of her notebook, then draws a line beneath it. She does not write it on the prints.
+She writes a note in the margin of her notebook, not on the photographs. The square images have a practical purpose: they record a temporary arrangement from consistent viewpoints. These are different. They are pictures she wanted to make, without a decision or client waiting at the other end.
 
-**MEERA:** The town doesn't stop when it rains. People wait for a little while, move something, take another route, open the shop again. I keep photographing the moment when the day starts working around the weather.
+**MEERA:** If I mix them too early, I'll start treating the whole town like one project. The square has its own question. These photographs might become something else.
 
-She places the bus-shelter image beside the photograph of the footbridge. The two pictures were taken on different days, but the light falls across them in a similar way. She moves them apart again.
-
-**MEERA:** I don't want to force them together just because the colours match.
-
-I ask whether she wants the photographs to tell a story.
-
-**MEERA:** Eventually, maybe. At the moment I want to know whether they belong to the same question. A sequence can look beautiful and still be saying nothing. Or it can look ordinary until you put the right two images beside each other.
-
-She turns over another print. It shows the edge of a tea stall after closing, with the stools stacked under the counter. She says she took it because the floor was still wet where customers had stood. The image does not show the people who had been there, and she cannot claim what they were thinking. It only shows that the place had been used and was being put back in order.
-
-**MEERA:** I like photographs that leave a little room for the person looking at them. I don't want to explain every corner.
-
-She says she has been keeping a few of these images separate from the square documentation. The square photographs have a clear practical purpose: they record the temporary arrangement from consistent viewpoints. These others are not evidence for a decision. They are simply pictures she wanted to make.
-
-**MEERA:** If I mix them too early, I'll start treating the whole town like one project. It isn't. The square has its own question. These photographs might become something else.
-
-She takes the two prints from the bus shelter and footbridge and lays them side by side again. This time she leaves a little space between them. The first is darker and still. The second has a narrow line of reflected light near the edge.
+She places the bus-shelter image beside the footbridge. The light is similar, but the pictures seem to suggest different kinds of waiting.
 
 **CANDY:** They feel like two different kinds of waiting.
 
-Meera nods, but she does not write the phrase down immediately. She looks at the images for another moment, then adds a small mark beside each one.
-
-She glances at me over the top of the print.
+Meera nods and makes a small mark beside each print.
 
 **MEERA:** You didn't say they look alike. You noticed what changes between them.
 
@@ -3924,53 +3904,35 @@ She glances at me over the top of the print.
 
 **MEERA:** Good instinct. The people who pretend usually start giving me titles for things.
 
-She says it with a grin, then turns the prints back towards herself. I ask whether she wants me to keep looking or whether I have used up my allowance of opinions.
+She grins and turns the prints back towards herself. I ask whether she wants me to keep looking or whether I've used up my allowance of opinions.
 
 **MEERA:** You can stay. Just don't start charging by the sentence.
 
-The joke passes easily. She is not asking me to edit the sequence or decide what belongs in it. She seems to enjoy having someone beside her who can look without immediately trying to solve the photographs. For a little while, we compare the two images in silence, each noticing something different.
+The joke passes easily. She seems to enjoy having someone beside her who can look without immediately trying to solve the photographs. For a while, we compare the two images in silence.
 
-She takes the print of the open shutters and places it after the bus shelter. The road image comes first, then the shelter, then the shop beginning to open again. She adds the photograph of the chairs drying at the end.
-
-**MEERA:** That feels closer. Not because it happened in that order. It gives the eye somewhere to go.
-
-She tries the footbridge between the shelter and the shutters. The sequence changes. It begins to feel like a walk from one place to another, which is not quite what she wants. She removes it and places it beside the notebook instead.
+Meera places the road image first, then the bus shelter, the open shutters and finally the chairs drying. She tries the footbridge between the shelter and the shutters, but it makes the sequence feel like a walk from one place to another. She moves it aside, not rejecting it, just waiting for a better neighbour.
 
 **CANDY:** The shutters make it feel like the day has started again.
 
-**MEERA:** Yes. The chairs make it feel as if someone has finished putting things back. I think I was treating them as the same moment because both happen after the rain. They aren't.
+**MEERA:** Yes. And the chairs make it feel as if someone has finished putting things back. I was treating them as the same moment because both happen after the rain. They aren't.
 
-She writes a small number beside the four prints, then crosses it out. The order is useful, but she does not want a pencilled sequence to become a rule before she has looked at the photographs again. She puts the footbridge in a separate pile, not rejected, just waiting for a better neighbour.
+She looks at the four prints once more. The sequence is not a record of events in chronological order; it gives the eye a movement from the pause after rain to the return of ordinary routines.
 
-**MEERA:** Maybe the essay isn't about rain. Maybe rain is only what makes the changes easier to notice.
+A photograph of a tea stall after closing remains in the separate pile. The stools are stacked beneath the counter, and the floor is still wet where customers had stood.
 
-She looks at the row once more. The first image is almost empty. The last has evidence of people returning to their routines, though nobody appears in the frame. Between them, the town has not transformed. It has simply begun again in small ways.
+**MEERA:** It's a good picture, but it belongs to a different thought. I don't have to use every photograph just because I like it.
 
+She puts it back in its envelope. The remaining prints are a beginning, not a finished essay. She writes a working note on the first sheet: *After the rain, the day carries on.* Beneath it she adds **not a title**.
 
+**MEERA:** Maybe rain isn't the subject. Maybe it's just what makes the changes easier to notice. I don't want to name it before I know what it is.
 
-**MEERA:** Maybe. I want to see whether that still feels true tomorrow.
+She puts the contact sheets into a folder. Nothing has to be sent to anyone; there is no client waiting for a preview and no deadline attached to the work. Tomorrow she may add another photograph or decide one of these does not belong.
 
-She explains that she sometimes leaves a contact sheet on the table overnight. When she returns to it, she no longer remembers every detail of taking the photograph. That makes it easier to see whether the image works on its own. If it only makes sense because she remembers the weather, the person she spoke to or the exact route she walked, it may not belong in a sequence yet.
-
-I ask whether she ever worries that she is collecting too many ordinary things.
-
-**MEERA:** All the time. A camera makes it very easy to convince yourself that everything is important because you noticed it.
-
-She laughs softly and gathers three prints into a smaller pile. She has decided not to include the tea-stall photograph in this first group. It is a good picture, but it belongs to a different thought. She puts it back in the envelope rather than throwing it away.
-
-The remaining prints are not a finished essay. They are a beginning: weather passing, people returning to their routines, places changing without becoming different places.
-
-Meera writes a working note on the first sheet: *After the rain, the day carries on.* She circles the words, then adds **not a title** beside them.
-
-**MEERA:** I don't want to name it before I know what it is.
-
-She puts the contact sheets into a folder and leaves the pencil on top. Tomorrow she may add another photograph or decide that one of these does not belong. Nothing has to be sent to anyone. There is no client waiting for a preview and no deadline attached to the folder.
-
-Before I leave, she returns to the first print and looks at the strip of water along the road.
+Before I leave, she returns to the first print.
 
 **MEERA:** I think I'll go out again when the next shower passes. Not to find the same picture. Just to see what people do differently.
 
-She closes the folder. Her personal work remains unfinished, but it has a direction that belongs to her. The photographs do not explain the town, and they do not need to. They give her something to keep looking at.
+She closes the folder. Her personal project has a direction, but it remains hers to discover. The photographs do not explain the town. They give her a reason to keep looking.
 
 **Continuity:** This scene seeds Meera's independent monsoon photo essay. It is distinct from C2-17/C2-47's shared-square documentation and C2-59's freelance-scope decision. Candy's observation may inform Meera's private working note, but he does not choose the images, title or sequence. If Candy misses this scene, C3-02 must introduce the project from Meera's current state without implying that he saw these June prints.
 
