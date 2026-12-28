@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (C2-76–C2-80)
+
+- Added C2-76 (Sahana Pharmacy first mainline conversation), C2-77 (Ananya's paper-bridge family follow-up), C2-78 (Kabir's movable bus-stop card) and C2-80 (Kiran's paving-report acknowledgement).
+- C2-80 moved to Saturday 4 July afternoon to avoid colliding with C2-78 on Friday afternoon. C2-14 callbacks are attendance-gated.
+- No required purchase, medical advice, new task/system, child-care duty, adult takeover of Kabir's model, or invented inspection/repair result.
+- Screenplay commits: `fd182227a6e76f3a5b77b29dd556cf0ad0fda8b5`, `7938e2760fc4f2222395fc9c429eea73a6e35086`, `a1ee14a632007376a10277241e89a2bebd2cafd9`, `53af1fcf64d34aca56dc727d16d3ab2964de6f46`, `b4ad0f80dedf4466ae07de791d9feaeb172b138c`.
+- Exact-head parser/CI pending; no selected-path count claimed. Continue Chapter Two only.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-72–C2-75 family and local-life scenes)
 
 - Added C2-72 (Candy/Raghav phone call), C2-73 (Nandini's sample-lesson decision), C2-74 (Shankar and Basavaraj at Old Junction) and C2-75 (Candy and Ajji sharing breakfast).
