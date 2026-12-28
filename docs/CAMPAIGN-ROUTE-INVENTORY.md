@@ -234,3 +234,8 @@ The date-boundary reflection now distinguishes a resident-led C2-12 outcome Cand
 ## C2-01 to C2-12 knowledge continuity — 28 December 2026
 
 C2-12 now distinguishes a resident-led C2-01 conversation from a Candy-only observation. Only a point Candy actually shared with an eligible resident may be carried forward into the later discussion. If C2-01 was Candy-only or missed, the temporary trial and residents' notes at C2-12 are independent resident developments, not a response to Candy's private choice. This is a knowledge-continuity correction only; no major choice, outcome, flag, schedule, character or runtime implementation is added. No current selected-path word count or playtime is claimed.
+
+
+## C2-12 schedule protection — 28 December 2026
+
+The optional C2-07 / `c2-kabir-bridge` Shetty-home callback shares a Saturday-afternoon availability window with the C2-12 mainline square review in week three. The mainline C2-12 period takes priority; the optional callback remains missable and must not suppress or displace the trial. Do not move the mainline scene or force a second visit without a separately verified schedule window.
