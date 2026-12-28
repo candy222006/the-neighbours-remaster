@@ -1,3 +1,11 @@
+## C2-84 book-location continuity correction — 29 December 2026
+
+Corrected the final book payoff to match C2-62's established state. At the midpoint the book remains in Candy's bag; C2-84 now finds it there and moves it to the shelf. The charger remains on the bedside table as established in C2-62. The missed-C2-62 fallback now also describes the bag-to-shelf action. No new offscreen move into the drawer is assumed.
+
+Added a regression assertion for the bag-to-shelf continuity. Token count is unchanged; the route estimate remains unchanged. Node/CI execution remains pending.
+
+---
+
 ## C2-79 Nikhil first-meeting dialogue — 29 December 2026
 
 Made the C2-79 missed-C2-52 recovery executable as authored dialogue: Nikhil introduces himself as the café owner and asks whether Candy would like the window table. The familiar "Same table?" greeting remains exclusive to the route where Candy attended C2-52. No persistent route flag is created. Added a regression assertion for the exact introduction line; test execution remains pending.
