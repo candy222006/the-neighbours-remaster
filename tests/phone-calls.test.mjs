@@ -17,19 +17,23 @@ test('phone call history includes only completed family calls in newest-first or
     { id: '1', date: 'MONDAY', period: 'EVENING', category: 'personal', title: 'A call with Amma', body: 'First call.' },
     { id: '2', date: 'TUESDAY', period: 'NIGHT', category: 'people', title: 'Message with Amma', body: 'A message.' },
     { id: '3', date: 'WEDNESDAY', period: 'AFTERNOON', category: 'personal', title: 'A call with Akka', body: 'Second call.' },
-    { id: '4', date: 'THURSDAY', period: 'MORNING', category: 'personal', title: 'A little time at the town square', body: 'An activity.' }
+    { id: '4', date: 'THURSDAY', period: 'MORNING', category: 'personal', title: 'A little time at the town square', body: 'An activity.' },
+    { id: '5', date: 'FRIDAY', period: 'EVENING', category: 'personal', title: 'A call with Appa', body: 'Third call.' },
+    { id: '6', date: 'SATURDAY', period: 'NIGHT', category: 'personal', title: 'A call with Arjun', body: 'Fourth call.' }
   ];
-  assert.deepEqual(getPhoneCallHistory(entries).map(entry => entry.id), ['3', '1']);
+  assert.deepEqual(getPhoneCallHistory(entries).map(entry => entry.id), ['6', '5', '3', '1']);
 });
 
 test('phone call history does not mutate the saved journal order', async () => {
   const { getPhoneCallHistory } = await loadModule('../src/world/phone-calls.ts');
   const entries = [
     { id: '1', date: 'MONDAY', period: 'EVENING', category: 'personal', title: 'A call with Amma', body: 'First call.' },
-    { id: '2', date: 'TUESDAY', period: 'NIGHT', category: 'personal', title: 'A call with Akka', body: 'Second call.' }
+    { id: '2', date: 'TUESDAY', period: 'NIGHT', category: 'personal', title: 'A call with Akka', body: 'Second call.' },
+    { id: '3', date: 'WEDNESDAY', period: 'AFTERNOON', category: 'personal', title: 'A call with Appa', body: 'Third call.' },
+    { id: '4', date: 'THURSDAY', period: 'MORNING', category: 'personal', title: 'A call with Arjun', body: 'Fourth call.' }
   ];
   getPhoneCallHistory(entries);
-  assert.deepEqual(entries.map(entry => entry.id), ['1', '2']);
+  assert.deepEqual(entries.map(entry => entry.id), ['1', '2', '3', '4']);
 });
 
 test('phone Calls app is connected to existing family call actions and journal history', async () => {
@@ -37,8 +41,11 @@ test('phone Calls app is connected to existing family call actions and journal h
   assert.match(main, /id="phone-calls-view"/);
   assert.match(main, /function renderPhoneCalls\(/);
   assert.match(main, /getPhoneCallHistory\(state\.journal\)/);
-  assert.match(main, /character: 'lakshmi'/);
-  assert.match(main, /character: 'nandini'/);
+  for (const character of ['lakshmi', 'raghav', 'nandini', 'arjun']) {
+    assert.match(main, new RegExp("character: '" + character + "'"));
+  }
+  assert.match(main, /personal-call-raghav/);
+  assert.match(main, /personal-call-arjun/);
   assert.match(main, /openFamilyCall\(contact\.character\)/);
   assert.match(main, /renderPhoneCalls\(\)/);
   assert.match(main, /recordJournalEntry\('personal', event\.title, choice\.response\)/);
