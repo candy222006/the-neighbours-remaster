@@ -64,7 +64,7 @@ test('Tidebound collects signal markers and only clears a stage after all marker
 test('Tidebound hazards cost a heart and respawn, while medkits restore health once', async () => {
   const game = await loadModule('../src/world/computer-adventure.ts');
   let state = game.createTideboundState(1);
-  state.player.x = 14.5 * game.TIDEBOUND_TILE_SIZE;
+  state.player.x = 15.5 * game.TIDEBOUND_TILE_SIZE;
   state.player.y = 6.5 * game.TIDEBOUND_TILE_SIZE;
   state = game.stepTideboundState(state, { moveX: 0, moveY: 0 }, 0.01);
   assert.equal(state.player.health, 2);
@@ -104,4 +104,24 @@ test('Tidebound progress rejects locked stages and safely normalizes malformed s
   });
   const invalid = game.setTideboundLastLevel([], 4);
   assert.equal(game.getTideboundProgress(invalid).lastLevel, 1);
+});
+
+test('every Tidebound marker and exit is reachable from its stage start', async () => {
+  const game = await loadModule('../src/world/computer-adventure.ts');
+  for (const level of game.TIDEBOUND_LEVELS) {
+    const start = level.map.flatMap((row, y) => [...row].map((tile, x) => ({ tile, x, y }))).find(cell => cell.tile === 'S');
+    const targets = level.map.flatMap((row, y) => [...row].map((tile, x) => ({ tile, x, y }))).filter(cell => cell.tile === 'M' || cell.tile === 'E');
+    const queue = [[start.x, start.y]];
+    const seen = new Set([start.x + ',' + start.y]);
+    while (queue.length) {
+      const [x, y] = queue.shift();
+      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+        const nx = x + dx, ny = y + dy, key = nx + ',' + ny;
+        if (ny < 0 || ny >= level.map.length || nx < 0 || nx >= level.map[ny].length || level.map[ny][nx] === '#' || seen.has(key)) continue;
+        seen.add(key);
+        queue.push([nx, ny]);
+      }
+    }
+    assert.ok(targets.every(target => seen.has(target.x + ',' + target.y)), level.name + ' has an unreachable marker or exit');
+  }
 });
