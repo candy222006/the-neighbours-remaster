@@ -128,3 +128,18 @@ test('plant care is day-scoped, validated and retained through the general save-
   assert.ok(!retained.includes(old));
   assert.ok(!retained.includes('home-plant-watered:v1:13:unknown-plant'));
 });
+
+
+test('the latest player-made kitchen routine is visible on later visits without changing other rooms', async () => {
+  const base = rooms.getHomeRoomDescription('kitchen', []);
+  const omelette = rooms.getHomeRoomDescription('kitchen', ['personal-cooking-omelette']);
+  const upma = rooms.getHomeRoomDescription('kitchen', ['personal-cooking-upma']);
+  const improvised = rooms.getHomeRoomDescription('kitchen', ['personal-cooking-improvised']);
+  assert.notEqual(omelette, base);
+  assert.match(omelette, /omelette and toast/);
+  assert.match(upma, /upma/);
+  assert.match(improvised, /improvised a meal/);
+  assert.match(rooms.getHomeRoomDescription('kitchen', ['personal-cooking-upma', 'personal-cooking-omelette']), /omelette and toast/);
+  assert.equal(rooms.getHomeRoomDescription('living-room', ['personal-cooking-omelette']), rooms.getHomeRoom('living-room').description);
+  assert.match(await readFile(new URL('../src/main.ts', import.meta.url), 'utf8'), /getHomeRoomDescription\(room\.id, state\.flags\)/);
+});

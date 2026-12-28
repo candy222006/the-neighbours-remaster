@@ -165,3 +165,20 @@ export function retainHomePlantCareFlags(flags: string[], retainedFlags: string[
   });
   return [...new Set([...retainedFlags, ...validFlags])];
 }
+
+
+/** Reflect the latest player-made kitchen routine without adding another save field. */
+export function getHomeRoomDescription(roomId: HomeRoom['id'], flags: readonly string[] = []): string {
+  const room = getHomeRoom(roomId);
+  if (roomId !== 'kitchen') return room.description;
+  const cookingChoices = [
+    { flag: 'personal-cooking-omelette', detail: 'Earlier, you made a simple omelette and toast here; the counter has been wiped down and the kitchen still feels comfortably lived-in.' },
+    { flag: 'personal-cooking-upma', detail: 'Earlier, you prepared a small batch of upma here. A familiar trace of toasted spices still lingers near the counter.' },
+    { flag: 'personal-cooking-improvised', detail: 'Earlier, you improvised a meal with what was already available and left the counter a little tidier.' }
+  ];
+  const latest = cookingChoices
+    .map(choice => ({ ...choice, index: flags.lastIndexOf(choice.flag) }))
+    .filter(choice => choice.index >= 0)
+    .sort((left, right) => right.index - left.index)[0];
+  return latest ? room.description + ' ' + latest.detail : room.description;
+}
