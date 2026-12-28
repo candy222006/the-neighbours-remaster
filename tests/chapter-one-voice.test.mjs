@@ -423,3 +423,17 @@ test('duplicate-destination dialogue prompts become speaker-attributed continuou
     assert.match(reply.text, response, responseId + ' must retain the spoken response in the visible scene');
   }
 });
+
+test('tea-stall regulars are named and differentiated by their everyday work', () => {
+  const first = chapterOneStory['tuesday-regulars'];
+  const followup = chapterOneStory['tuesday-regulars-chat'];
+  assert.equal(first.speaker, 'Narration');
+  assert.equal(followup.speaker, 'Narration');
+  assert.match(first.text, /Shankar, a retired bus conductor/i);
+  assert.match(first.text, /Basavaraj, an auto-rickshaw driver/i);
+  assert.match(followup.text, /Shankar asks/i);
+  assert.match(followup.text, /Basavaraj cuts in/i);
+  assert.match(followup.text, /bus-stop notice board/i);
+  assert.match(followup.text, /his passengers still wait in the wrong place/i);
+  assert.doesNotMatch(first.text + followup.text, /Regular 1|Regular 2/);
+});
