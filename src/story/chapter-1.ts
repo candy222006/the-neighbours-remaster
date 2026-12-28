@@ -102,7 +102,7 @@ export const chapterOneStory: Story = {
     day: 'MONDAY',
     period: 'AFTERNOON',
     background: 'veranda',
-    text: 'ayyo, bandya! baa kanoo, olage baa. You must be tunbaa sustaagirabeku after that journey.',
+    text: 'ayyo, bandya! baa kano, olage baa. You must be tumba sustaagirabeku after that journey.',
     choices: [
       { label: 'Smile and greet her warmly.', next: 'warm-reply' },
       { label: 'Tease her about worrying.', next: 'tease-reply' }
@@ -114,7 +114,7 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     background: 'veranda',
     next: 'grandfather',
-    text: 'nimmanna noodiddu tunbaa khushiyaaytu, ajji. Really missed this place. I give her a quick hug.'
+    text: 'nimmanna noodiddu tumba khushiyaaytu, ajji. Really missed this place. I give her a quick hug.'
   },
   'tease-reply': {
     speaker: 'Candy',
@@ -122,14 +122,14 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     background: 'veranda',
     next: 'grandfather',
-    text: 'ajji, naanu bandee bitte. ishtu tenshan yaake?'
+    text: 'ajji, nanu bandee bitte. ishtu tenshan yaake?'
   },
   grandfather: {
     speaker: 'Srinivasa',
     day: 'MONDAY',
     period: 'AFTERNOON',
     background: 'veranda',
-    text: 'howdaa, mahaaraaya bandiddaane! dodda manushya banda haage ide. How was the journey, maga?',
+    text: 'howda, mahaaraaya bandiddaane! dodda manushya banda hage ide. How was the journey, maga?',
     autoChoice: 0,
     choices: [
       { label: '“Not bad, Ajja. The roads were busy.”', next: 'road-reply' },
@@ -142,7 +142,7 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     background: 'living-room',
     next: 'inside',
-    text: 'raste chennaagide iiga. Road is better, but janara driving maatra innuu sudhaarisilla. He folds his newspaper and steps aside.'
+    text: 'raste chennagide iga. Road is better, but janara driving matra innu sudhaarisilla. He folds his newspaper and steps aside.'
   },
   'traffic-reply': {
     speaker: 'Srinivasa',
@@ -150,7 +150,7 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     background: 'living-room',
     next: 'inside',
-    text: 'adu illi yaavaagaluu irutte. nidhaanavaagi hoogabeku ashtee. He folds his newspaper and steps aside.'
+    text: 'adu illi yavaglu irutte. nidhanavagi hogbeku ashte. He folds his newspaper and steps aside.'
   },
   inside: {
     speaker: 'Narration',
@@ -165,11 +165,11 @@ export const chapterOneStory: Story = {
     day: 'MONDAY',
     period: 'AFTERNOON',
     background: 'living-room',
-    text: 'ninna room meelgade ide. Go freshen up, amele kaaphi kudiyoona.',
+    text: 'ninna room meelgade ide. Go freshen up, amele coffee kudiyoona.',
     autoChoice: 0,
     choices: [
       { label: '“sari ajji, aidu nimisha.”', next: 'settle-room' },
-      { label: '“modalu kaaphi, amele ruum!”', next: 'coffee-first' }
+      { label: '“modalu coffee, amele ruum!”', next: 'coffee-first' }
     ]
   },
   'settle-room': {
@@ -186,7 +186,7 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     background: 'living-room',
     next: 'arrival-unpack',
-    text: 'ayyo, modalu kaaphina? sari, baa. She laughs and reaches for the cups.'
+    text: 'ayyo, modalu coffee? sari, baa. She laughs and reaches for the cups.'
   },
   "arrival-unpack": {
     "speaker": "Narration",
@@ -209,7 +209,7 @@ export const chapterOneStory: Story = {
     "background": "living-room",
     "day": "MONDAY",
     "period": "AFTERNOON",
-    "text": "kaaphi maadtiini. Before that, uutakke eenaadaruu beekaa? You must be hungry by now. I made rice, saaru and beans palya. Nothing fancy, just proper home food. She looks at the bag I have brought downstairs. 'adannellaa amele noodabahudu. First eat.'",
+    "text": "coffee madtini. Before that, uutakke eenaadaruu beka? You must be hungry by now. I made rice, saaru and beans palya. Nothing fancy, just proper home food. She looks at the bag I have brought downstairs. 'adannellaa amele noodabahudu. First eat.'",
     "choices": [
       {
         "label": "Offer to help her in the kitchen.",
@@ -228,7 +228,7 @@ export const chapterOneStory: Story = {
     "day": "MONDAY",
     "period": "AFTERNOON",
     "next": "arrival-coffee-chat",
-    "text": "naanu help maadtiini, ajji. She gives me a look that says she had not expected the offer but is pleased by it. There is no grand task waiting: just carrying the steel bowls to the table, rinsing a few curry leaves and moving a vessel away from the edge of the counter. She tells me not to touch the hot pan, then immediately asks me to pass the spoon beside it. 'alli ide, careful.' I do as I'm told. It feels good to be useful without having to make a whole thing of it."
+    "text": "nanu help madtini, ajji. She gives me a look that says she had not expected the offer but is pleased by it. There is no grand task waiting: just carrying the steel bowls to the table, rinsing a few curry leaves and moving a vessel away from the edge of the counter. She tells me not to touch the hot pan, then immediately asks me to pass the spoon beside it. 'alli ide, careful.' I do as I'm told. It feels good to be useful without having to make a whole thing of it."
   },
   "arrival-rest": {
     "speaker": "Saraswathi",
@@ -236,14 +236,14 @@ export const chapterOneStory: Story = {
     "day": "MONDAY",
     "period": "AFTERNOON",
     "next": "arrival-coffee-chat",
-    "text": "sari, kuutkoo. You have time. She brings a glass of water and places it within reach before returning to the kitchen. I hear the tap run, a vessel scrape against the counter, and her quiet commentary to herself as she checks what is ready. Every so often she asks a question from the kitchen—whether the room is comfortable, whether the fan works, whether I found the extra bedsheet. The questions are practical, but each one carries the same message: she has been thinking about my arrival for days."
+    "text": "sari, kutko. You have time. She brings a glass of water and places it within reach before returning to the kitchen. I hear the tap run, a vessel scrape against the counter, and her quiet commentary to herself as she checks what is ready. Every so often she asks a question from the kitchen—whether the room is comfortable, whether the fan works, whether I found the extra bedsheet. The questions are practical, but each one carries the same message: she has been thinking about my arrival for days."
   },
   "arrival-coffee-chat": {
     "speaker": "Srinivasa",
     "background": "veranda",
     "day": "MONDAY",
     "period": "AFTERNOON",
-    "text": "Coffee aaytaa? Come sit outside for a bit. The sun is still strong, but the veranda stays cool. He moves the newspaper aside and makes room on the bench. 'ninna trip heegittu anta keelide. But you haven't told us what you've been doing lately.' He says it casually, without turning the question into an interview. Ajji calls from inside that the coffee will get cold. 'avalige ellavuu timege beku,' he murmurs, smiling into his cup.",
+    "text": "Coffee aaytaa? Come sit outside for a bit. The sun is still strong, but the veranda stays cool. He moves the newspaper aside and makes room on the bench. 'ninna trip hegittu anta keelide. But you haven't told us what you've been doing lately.' He says it casually, without turning the question into an interview. Ajji calls from inside that the coffee will get cold. 'avalige ellavu timege beku,' he murmurs, smiling into his cup.",
     "choices": [
       {
         "label": "Tell him about the ordinary things you've been doing.",
@@ -266,7 +266,7 @@ export const chapterOneStory: Story = {
     "day": "MONDAY",
     "period": "AFTERNOON",
     "next": "veranda-evening",
-    "text": "I tell him a little about the last few months—not a polished summary, just the small things that come to mind. He listens without interrupting, except to ask one or two questions when a detail catches his attention. 'howdaa? haagaadre dinagalu busy aagiddavalla.' He tells me that the house has been quieter on weekdays lately. Ajji has started keeping a list of small repairs she wants done, while he has become the unofficial person everyone asks about the road, the water supply and whose tree is dropping leaves over whose wall. 'Retirement andre kelasa mugiyitu antalla,' he says. 'kelasa maatra beere tara aagutte.'"
+    "text": "I tell him a little about the last few months—not a polished summary, just the small things that come to mind. He listens without interrupting, except to ask one or two questions when a detail catches his attention. 'howda? hagadre dinagalu busy aagiddavalla.' He tells me that the house has been quieter on weekdays lately. Ajji has started keeping a list of small repairs she wants done, while he has become the unofficial person everyone asks about the road, the water supply and whose tree is dropping leaves over whose wall. 'Retirement andre kelasa mugiyitu antalla,' he says. 'kelasa matra bere tara agutte.'"
   },
   "arrival-town-chat": {
     "speaker": "Srinivasa",
@@ -274,7 +274,7 @@ export const chapterOneStory: Story = {
     "day": "MONDAY",
     "period": "AFTERNOON",
     "next": "veranda-evening",
-    "text": "He points beyond the gate with his newspaper. The old bakery changed owners, the pharmacy has expanded, and the bus stop has a proper shelter now. A small café opened near the square, though he insists the tea stall still makes better tea. 'hosadu bandare ellaruu alli hoogtaare. eradu tingala nantara matte haleya jaagakke baruttaare.' He tells me the main road gets crowded near school closing time and that the lane is quieter if I take the path behind the houses. It is useful information, but he gives it in fragments, remembering one thing only after the previous one has led him somewhere else."
+    "text": "He points beyond the gate with his newspaper. The old bakery changed owners, the pharmacy has expanded, and the bus stop has a proper shelter now. A small café opened near the square, though he insists the tea stall still makes better tea. 'hosadu bandare ellaru alli hoogtaare. eradu tingala nantara matte haleya jagakke bartare.' He tells me the main road gets crowded near school closing time and that the lane is quieter if I take the path behind the houses. It is useful information, but he gives it in fragments, remembering one thing only after the previous one has led him somewhere else."
   },
   "arrival-quiet-chat": {
     "speaker": "Narration",
@@ -290,7 +290,7 @@ export const chapterOneStory: Story = {
     period: 'EVENING',
     background: 'veranda',
     effect: 'breeze',
-    text: 'illi kuutkoo. Evening hottige ii jaaga tunbaa chennaagirutte.',
+    text: 'illi kutko. Evening hottige ii jaga tumba chennagirutte.',
     autoChoice: 0,
     choices: [
       { label: 'Ask what has changed in the neighbourhood.', next: 'town-changes' },
@@ -304,7 +304,7 @@ export const chapterOneStory: Story = {
     period: 'EVENING',
     background: 'veranda',
     next: 'dinner',
-    text: "kelavu manegalu badalaagive, angadigaluu hosadaagive. haleya beekari maatra muchchibittaru. Ajja tells me the new owner kept the old signboard for a few weeks before replacing it. He had complained about it at the tea stall, apparently, because one of the regulars said the sign was older than both of them. 'adanna bittu beere eenaadaruu keelu,' he says, catching my smile. I ask whether the neighbourhood is still mostly the same people. 'Same people, different knees,' he replies. 'manegalu badalaaguttave, janaru nidhaanavaagi badalaaguttaare. But the evening noise is almost the same.'"
+    text: "kelavu manegalu badalaagive, angadigaluu hosadagive. haleya beekari matra muchchibittaru. Ajja tells me the new owner kept the old signboard for a few weeks before replacing it. He had complained about it at the tea stall, apparently, because one of the regulars said the sign was older than both of them. 'adanna bittu bere eenaadaruu kelu,' he says, catching my smile. I ask whether the neighbourhood is still mostly the same people. 'Same people, different knees,' he replies. 'manegalu badalaaguttave, janaru nidhanavagi badalaaguttaare. But the evening noise is almost the same.'"
   },
   neighbours: {
     speaker: 'Srinivasa',
@@ -312,7 +312,7 @@ export const chapterOneStory: Story = {
     period: 'EVENING',
     background: 'veranda',
     next: 'dinner',
-    text: "kelavaru tunbaa varshagalinda illiddaare. innuu kelavaru hosadaagi bandiddaare. nidhaanavaagi parichaya aagutte. He names a few houses, then stops himself before turning the whole lane into a directory. One family moved closer to their daughter's school; another house is being renovated room by room. 'mundina mane yaaraddu anta tilkondare saakaagalla. avaru yaavaaga horage baruttaare, yaavaaga kelasakke hooguttaare, adannuu nidhaanavaagi gottaagutte.' He looks down the lane. “Give it a few days. You'll start recognising people without trying.” I ask whether he knows everyone. He looks at me over his glasses. 'nanage gottilla anta heelidre naale ellaruu beesara maadkoltaare.'"
+    text: "kelavaru tumba varshagalinda illiddaare. innu kelavaru hosadagi bandiddaare. nidhanavagi parichaya agutte. He names a few houses, then stops himself before turning the whole lane into a directory. One family moved closer to their daughter's school; another house is being renovated room by room. 'mundina mane yaaraddu anta tilkondare saakaagalla. avaru yavaga horage bartare, yavaga kelasakke hooguttaare, adannuu nidhanavagi gottagutte.' He looks down the lane. “Give it a few days. You'll start recognising people without trying.” I ask whether he knows everyone. He looks at me over his glasses. 'nanage gottilla anta heelidre nale ellaru beesara maadkoltaare.'"
   },
   'quiet-evening': {
     speaker: 'Narration',
@@ -320,18 +320,18 @@ export const chapterOneStory: Story = {
     period: 'EVENING',
     background: 'veranda',
     next: 'dinner',
-    text: "We sit without saying much. A scooter passes, a gate clicks shut farther down the lane, and the evening settles around the house. Ajja turns a page of the newspaper but does not seem to be reading. From the kitchen, Ajji asks whether we want the fan on. He says no, then changes his mind when the air goes still. I watch a small moth circle the veranda light. There is something reassuring about being allowed to sit without performing interest or inventing conversation. After a while he points out a bird settling in the rain tree. 'naale belagge idakkinta jaasti saddu maadutte,' he says. I believe him."
+    text: "We sit without saying much. A scooter passes, a gate clicks shut farther down the lane, and the evening settles around the house. Ajja turns a page of the newspaper but does not seem to be reading. From the kitchen, Ajji asks whether we want the fan on. He says no, then changes his mind when the air goes still. I watch a small moth circle the veranda light. There is something reassuring about being allowed to sit without performing interest or inventing conversation. After a while he points out a bird settling in the rain tree. 'nale belagge idakkinta jasti saddu maadutte,' he says. I believe him."
   },
   dinner: {
     speaker: 'Saraswathi',
     day: 'MONDAY',
     period: 'NIGHT',
     background: 'living-room',
-    text: 'innuu svalpa tagoo. ishtu kadime tindare heege? You barely touched the sambar!',
+    text: 'innu svalpa tagoo. ishtu kadime tindare heege? You barely touched the sambar!',
     autoChoice: 0,
     choices: [
       { label: '“ajji, saaku! hotte tunbide.”', next: 'dinner-full' },
-      { label: '“svalpa innuu haaki.”', next: 'dinner-more' }
+      { label: '“svalpa innu haaki.”', next: 'dinner-more' }
     ]
   },
   'dinner-full': {
@@ -340,7 +340,7 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     background: 'living-room',
     next: 'day-end',
-    text: "avala jote vaada maadabeeda. konege innuu jaasti haaktaale. I tell him I can hear that. Ajji pretends not to notice us talking about her and asks whether the sambar needs more salt. Ajja says it is perfect; she says he says that about everything. The argument lasts exactly long enough for her to add one more spoon to his plate. 'noodu,' he says quietly. I laugh, and Ajji catches us both. 'eenadu? ibbaruu seeri eenu planning maadtiddiiraa?' Neither of us answers quickly enough."
+    text: "avala jote vaada maadabeeda. konege innu jasti haaktaale. I tell him I can hear that. Ajji pretends not to notice us talking about her and asks whether the sambar needs more salt. Ajja says it is perfect; she says he says that about everything. The argument lasts exactly long enough for her to add one more spoon to his plate. 'noodu,' he says quietly. I laugh, and Ajji catches us both. 'eenadu? ibbaruu seeri enu planning maadtiddiiraa?' Neither of us answers quickly enough."
   },
   'dinner-more': {
     speaker: 'Saraswathi',
@@ -348,7 +348,7 @@ export const chapterOneStory: Story = {
     period: 'NIGHT',
     background: 'living-room',
     next: 'day-end',
-    text: "hiige heelabeku! innondu svalpa. She serves a little more, then sits down at last. The conversation drifts to the rain, the price of vegetables and a small leak near the back step that Ajja says he has already fixed. Ajji disagrees with the word fixed. 'niivu ondu batte kattidre repair aaytaa?' He says it is holding perfectly well. She gives me a look as if asking me to judge. I stay diplomatically quiet. 'sari, niinu hosadaagi bandiddiiya. innuu namma jagalakke judge aagabeeda,' she says, smiling."
+    text: "hiige heelabeku! innondu svalpa. She serves a little more, then sits down at last. The conversation drifts to the rain, the price of vegetables and a small leak near the back step that Ajja says he has already fixed. Ajji disagrees with the word fixed. 'niivu ondu batte kattidre repair aaytaa?' He says it is holding perfectly well. She gives me a look as if asking me to judge. I stay diplomatically quiet. 'sari, ninu hosadagi bandiddiiya. innu namma jagalakke judge aagabeeda,' she says, smiling."
   },
   'day-end': {
     speaker: 'Narration',
@@ -363,7 +363,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'TUESDAY',
     period: 'MORNING',
-    text: 'eddeyaa? baa, tindi tinnu. Breakfast maadkondu angadiyinda eradu vastu tarabeku.',
+    text: 'eddeyaa? baa, tindi tinnu. Breakfast madkondu angadiyinda eradu vastu tarabeku.',
     choices: [
       { label: 'Take the shopping list and help Ajji pack a small parcel.', next: 'tuesday-breakfast-help' },
       { label: 'Stay for a moment and talk over breakfast.', next: 'tuesday-breakfast-chat' },
@@ -372,19 +372,19 @@ export const chapterOneStory: Story = {
   },
   "tuesday-breakfast-help": {
     speaker: "Saraswathi", background: "living-room", day: "TUESDAY", period: "MORNING", next: "tuesday-lane",
-    text: "ayyo, niinu sahaaya maadtiiyaa? sari, ii dabbige svalpa tindi haaku. I’m sending a small parcel to your aunt later, so the kitchen is already in a state. She asks whether I slept comfortably, then remembers the fan made a noise last night and insists she will ask someone to look at it. I tell her it was fine. 'niivu banda meele manege matte svalpa gaddala bandide,' she says, sounding pleased rather than inconvenienced. She wraps the parcel in newspaper and tells me not to forget the shopping list."
+    text: "ayyo, ninu sahaya maadtiiyaa? sari, ii dabbige svalpa tindi haaku. I’m sending a small parcel to your aunt later, so the kitchen is already in a state. She asks whether I slept comfortably, then remembers the fan made a noise last night and insists she will ask someone to look at it. I tell her it was fine. 'niivu banda mele manege matte svalpa gaddala bandide,' she says, sounding pleased rather than inconvenienced. She wraps the parcel in newspaper and tells me not to forget the shopping list."
   },
   "tuesday-breakfast-chat": {
     speaker: "Saraswathi", background: "living-room", day: "TUESDAY", period: "MORNING", next: "tuesday-lane",
-    text: "She places dosa and chutney on the table and sits for a moment instead of immediately returning to the kitchen. 'ivattu horage hoodare angadiyinda kottanbari kuuda tandubidu. But don't buy too much; the bunches are enormous this week.' I ask whether she needs anything else. She thinks, names two things, forgets one, then remembers it just as I stand up. 'ayyo, sakkare! See, this is why I write lists.' She slides the paper towards me with a small smile."
+    text: "She places dosa and chutney on the table and sits for a moment instead of immediately returning to the kitchen. 'ivattu horage hoodare angadiyinda kottanbari kuda tandubidu. But don't buy too much; the bunches are enormous this week.' I ask whether she needs anything else. She thinks, names two things, forgets one, then remembers it just as I stand up. 'ayyo, sakkare! See, this is why I write lists.' She slides the paper towards me with a small smile."
   },
   "tuesday-shop-followup": {
     speaker: "Shopkeeper", background: "shop", day: "TUESDAY", period: "MORNING", next: "tuesday-tea",
-    text: "He gathers the things from the shelf without asking me to repeat the list. “nimma ajji yaavaagaluu idee brand tagootaare. Last time she said the packet was smaller. I told her everything is getting smaller except the price.” He weighs the coriander, shakes off the loose leaves and adds a little extra. I ask whether he has been here long. “nanna tande shurumaadiddu. I was shorter than that counter when I first started helping.” He taps the wooden edge as if it were an old friend. He remembers when the shop sold fewer packaged goods and more things weighed out by hand. The shelves have changed, but the old wooden counter has not. “People come in for one thing and remember three more while they are standing here. That is why I keep a pencil behind the register.” He writes Ajji’s usual items on a small slip, folds it and puts it beside the till. “Next time, bring this. I will still ask what you forgot.”"
+    text: "He gathers the things from the shelf without asking me to repeat the list. “nimma ajji yavaglu idee brand tagootaare. Last time she said the packet was smaller. I told her everything is getting smaller except the price.” He weighs the coriander, shakes off the loose leaves and adds a little extra. I ask whether he has been here long. “nanna tande shurumaadiddu. I was shorter than that counter when I first started helping.” He taps the wooden edge as if it were an old friend. He remembers when the shop sold fewer packaged goods and more things weighed out by hand. The shelves have changed, but the old wooden counter has not. “People come in for one thing and remember three more while they are standing here. That is why I keep a pencil behind the register.” He writes Ajji’s usual items on a small slip, folds it and puts it beside the till. “Next time, bring this. I will still ask what you forgot.”"
   },
   "tuesday-regulars-chat": {
     speaker: "Regular 1", background: "tea-stall", day: "TUESDAY", period: "MORNING", next: "tuesday-ananya",
-    text: "“ninna ajja innuu belagge paper ooduttaaraa?” the older man asks. Before I can answer, his friend cuts in: “Paper oodoodu sari, aadare news keeli blood pressure eerisikollabaaradu.” They disagree about whether the road repair has actually improved traffic. The tea-stall owner sets down another glass and tells them both to move their elbows before somebody’s tea ends up on the newspaper. Their argument pauses for exactly three sips. One of them asks whether I am staying with Srinivasa and Saraswathi. When I say yes, he nods as though a piece of local information has been confirmed. “Then you will hear the same road story every morning. Your grandfather has been telling it since the first pothole.” His friend insists the pothole was smaller then. Neither can agree on the year. They ask whether I have tried the tea without sugar, then immediately tell me not to. “First learn the place,” the owner says. “After that, you can start having opinions.”"
+    text: "“ninna ajja innu belagge paper ooduttaaraa?” the older man asks. Before I can answer, his friend cuts in: “Paper oodoodu sari, aadare news keeli blood pressure eerisikollabaaradu.” They disagree about whether the road repair has actually improved traffic. The tea-stall owner sets down another glass and tells them both to move their elbows before somebody’s tea ends up on the newspaper. Their argument pauses for exactly three sips. One of them asks whether I am staying with Srinivasa and Saraswathi. When I say yes, he nods as though a piece of local information has been confirmed. “Then you will hear the same road story every morning. Your grandfather has been telling it since the first pothole.” His friend insists the pothole was smaller then. Neither can agree on the year. They ask whether I have tried the tea without sugar, then immediately tell me not to. “First learn the place,” the owner says. “After that, you can start having opinions.”"
   },
   "tuesday-ananya-open": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
@@ -408,7 +408,7 @@ export const chapterOneStory: Story = {
   },
   "tuesday-ananya-task": {
     speaker: "Ananya", background: "ananya-garden", day: "TUESDAY", period: "MORNING",
-    text: "She sets the parcel down and checks the soil near a row of pots. 'idakke niiru haakidre saaku anta anistu, but apparently I nearly drowned it.' Her phone lights up on the veranda table. She glances at the message, smiles to herself and turns it face down again. 'I can add you to the lane WhatsApp group if you want. Mostly water-supply notices and parcels delivered to the wrong house. Useful, occasionally noisy.' She leaves the phone in her hand and waits for my answer. 'Anyway, welcome back to the lane. If you need directions, ask Ajja. If you need the actual current version, ask someone under forty.' She laughs, then returns to the plants.",
+    text: "She sets the parcel down and checks the soil near a row of pots. 'idakke neeru haakidre saaku anta anistu, but apparently I nearly drowned it.' Her phone lights up on the veranda table. She glances at the message, smiles to herself and turns it face down again. 'I can add you to the lane WhatsApp group if you want. Mostly water-supply notices and parcels delivered to the wrong house. Useful, occasionally noisy.' She leaves the phone in her hand and waits for my answer. 'Anyway, welcome back to the lane. If you need directions, ask Ajja. If you need the actual current version, ask someone under forty.' She laughs, then returns to the plants.",
     choices: [
       { label: 'Sure, add me.', next: 'tuesday-ananya-group-joined', effects: [{ flag: 'joined-lane-group' }] },
       { label: 'Maybe later. I’ll ask if I need it.', next: 'tuesday-end' }
@@ -432,7 +432,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-work": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-intro",
-    text: "'I’m trying to finish a small set of photographs before the light changes. Client wants something that feels local, not like a travel brochure.' She checks the camera screen, then looks back at the hedge. 'ellaruu huuvannee photo tegiitaare. I’m trying to get the rain marks on the leaves without making the whole thing look staged.' She says it lightly, but her attention has already returned to the frame."
+    text: "'I’m trying to finish a small set of photographs before the light changes. Client wants something that feels local, not like a travel brochure.' She checks the camera screen, then looks back at the hedge. 'ellaru huuvannee photo tegiitaare. I’m trying to get the rain marks on the leaves without making the whole thing look staged.' She says it lightly, but her attention has already returned to the frame."
   },
   "wednesday-meera-photo-followup": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
@@ -445,7 +445,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-client-work": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
-    text: "She glances at the message preview on her phone. 'The client wants the place to look welcoming, but they keep sending examples where nobody lives there. No wires, no laundry, no people crossing the frame.' She laughs softly. 'namma uuru haage illa. A real place has all those things. I can make the picture clean without pretending the town is empty.' She says the client is not difficult, exactly; they are trying to imagine what will make someone book a stay. Her job is to understand that and still make something honest. 'Sometimes the brief gets better after you ask what they actually mean.'",
+    text: "She glances at the message preview on her phone. 'The client wants the place to look welcoming, but they keep sending examples where nobody lives there. No wires, no laundry, no people crossing the frame.' She laughs softly. 'namma uru hage illa. A real place has all those things. I can make the picture clean without pretending the town is empty.' She says the client is not difficult, exactly; they are trying to imagine what will make someone book a stay. Her job is to understand that and still make something honest. 'Sometimes the brief gets better after you ask what they actually mean.'",
     autoChoice: 0,
     choices: [
       { label: 'Ask what she photographs when nobody is paying her.', next: 'wednesday-meera-personal-work' },
@@ -455,7 +455,7 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-photo-eye": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING",
-    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'naanu peoplenna pose maadisoodakkinta, avaru tamma kelasa maadtiroodu capture maadoodu ishta.' “I like photographing people as they are. If I ask them to pose, they stop doing whatever caught my eye.” Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
+    text: "She looks back towards the hedge. 'Usually something people stopped noticing.' A cracked blue pot with a stubborn plant in it. The light on a bus window. Someone's slippers lined up outside a house. 'nanu peoplenna pose maadisoodakkinta, avaru tamma kelasa maadtiroodu capture madodu ishta.' “I like photographing people as they are. If I ask them to pose, they stop doing whatever caught my eye.” Then she shrugs, as if she has said more than she intended. 'Maybe that's why I like this lane. Nothing here is trying to impress anybody.'",
     autoChoice: 0,
     choices: [
       { label: 'Ask her to show you one photograph she took just for herself.', next: 'wednesday-meera-personal-photo' },
@@ -469,23 +469,23 @@ export const chapterOneStory: Story = {
   },
   "wednesday-meera-brief-followup": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-meera-close",
-    text: "'No worries. I won’t keep you standing here.' She adjusts the strap on her shoulder and checks a message. 'I have to send a preview before lunch. Freelance life andre freedom ide, but deadlines kuuda ive.' She says it with a grin that suggests she has made peace with the contradiction, at least for this morning."
+    text: "'No worries. I won’t keep you standing here.' She adjusts the strap on her shoulder and checks a message. 'I have to send a preview before lunch. Freelance life andre freedom ide, but deadlines kuda ive.' She says it with a grin that suggests she has made peace with the contradiction, at least for this morning."
   },
   "wednesday-meera-close-extra": {
     speaker: "Meera", background: "green-path", day: "WEDNESDAY", period: "MORNING", next: "wednesday-afternoon",
-    text: "'niinu illi kelavu dina irtiiyaa? Then we’ll probably run into each other again.' It is not a promise or an invitation, just the practical confidence of someone who knows the paths cross. She lifts the camera in a small goodbye. 'sari, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
+    text: "'ninu illi kelavu dina irtiiyaa? Then we’ll probably run into each other again.' It is not a promise or an invitation, just the practical confidence of someone who knows the paths cross. She lifts the camera in a small goodbye. 'sari, take care. And watch that muddy turn near the stream.' She walks back towards the hedge, already looking for the next patch of light."
   },
   "wednesday-evening-detail": {
     speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-tell-meera",
-    text: "He listens while I describe the walk and the route back towards the main road. “alli belagge jana jaasti iruttaare. Evening hottige makkalu aata aadtaare.” I mention the photographer. “miiraa irabeku. avalu belakannee hinbaalisuttaale,” he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. “adu olleyadu. modala dinavee ellavannuu tilkollabeekilla.” He returns to his newspaper, then asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
+    text: "He listens while I describe the walk and the route back towards the main road. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” I mention the photographer. “miiraa irabeku. avalu belakannee hinbaalisuttaale,” he says. He asks whether she was working or simply taking pictures for herself. I admit I am not sure. “adu olleyadu. modala dinavee ellavannuu tilkollabeekilla.” He returns to his newspaper, then asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
   },
   "wednesday-evening-places": {
     speaker: "Srinivasa", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-end",
-    text: "He listens while I describe the route back towards the residential edge and the green strip behind the houses. “alli belagge jana jaasti iruttaare. Evening hottige makkalu aata aadtaare.” He says the green path gives people a quieter way between the houses and the main road. I tell him the traffic faded as I got closer to the flowering hedge. He asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
+    text: "He listens while I describe the route back towards the residential edge and the green strip behind the houses. “alli belagge jana jasti irtare. Evening hottige makkalu aata adtare.” He says the green path gives people a quieter way between the houses and the main road. I tell him the traffic faded as I got closer to the flowering hedge. He asks whether I found the bakery. I tell him I have not gone in yet. He gives me a brief description of the side street and adds that the bakery changes its display depending on the day. “Your grandmother knows which things are fresh. Ask her before you buy too much.” He folds the page and asks whether I want to go there together later in the week. It is not a plan yet, only an idea left on the table."
   },
   "wednesday-evening-quiet-extra": {
     speaker: "Saraswathi", background: "veranda", day: "WEDNESDAY", period: "EVENING", next: "wednesday-quiet",
-    text: "'sari, svalpa nadedaadidare saaku. uuru nidhaanavaagi parichaya aagutte.' She asks whether the sun was too strong and whether I remembered to carry water. When I say yes, she looks satisfied. 'naale maarukattege hoogabeku. If you’re free, you can come with me.' She says it as an option, not an assignment, then turns to ask Ajja whether the coriander seeds have arrived."
+    text: "'sari, svalpa nadedaadidare saaku. uru nidhanavagi parichaya agutte.' She asks whether the sun was too strong and whether I remembered to carry water. When I say yes, she looks satisfied. 'nale marukattege hogbeku. If you’re free, you can come with me.' She says it as an option, not an assignment, then turns to ask Ajja whether the coriander seeds have arrived."
   },
   'tuesday-later': {
     speaker: 'Saraswathi',
@@ -493,7 +493,7 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     background: 'living-room',
     next: 'tuesday-lane',
-    text: 'sari, aatura eenilla. horage hooguvaaga heelu. A little later, I decide to stretch my legs and take the list anyway.'
+    text: 'sari, aatura enilla. horage hooguvaaga helu. A little later, I decide to stretch my legs and take the list anyway.'
   },
   'tuesday-lane': {
     speaker: 'Narration',
@@ -509,10 +509,10 @@ export const chapterOneStory: Story = {
     day: 'TUESDAY',
     period: 'MORNING',
     background: 'shop',
-    text: 'oohoo, raav avara mommaganaa? chikkavaniddaaga biscuit dabbigalannee noodtidde! Still the same, ah?',
+    text: 'oohoo, raav avara mommaganaa? chikkavaniddaga biscuit dabbigalannee noodtidde! Still the same, ah?',
     choices: [
       { label: '“That still sounds like me.”', next: 'tuesday-shop-chat' },
-      { label: '“nimage innuu nenapideyaa?” (You still remember?)', next: 'tuesday-shop-chat' }
+      { label: '“nimage innu nenapideyaa?” (You still remember?)', next: 'tuesday-shop-chat' }
     ]
   },
   'tuesday-shop-chat': {
@@ -521,7 +521,7 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     background: 'shop',
     next: 'tuesday-shop-followup',
-    text: 'nanage angadi ashtu nenapilla. aadare biskat maatra khandita nenapirutte. The shopkeeper laughs and points down the junction. “chahaa angadi allee ide. ketli saddu keelisutte.”'
+    text: 'nanage angadi ashtu nenapilla. aadare biskat matra khandita nenapirutte. The shopkeeper laughs and points down the junction. “chaha angadi allee ide. ketli saddu keelisutte.”'
   },
   'tuesday-tea': {
     speaker: 'Tea-stall owner',
@@ -529,10 +529,10 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     background: 'tea-stall',
     effect: 'steam',
-    text: 'chahaa beekaa? Sugar kadimeyaa, jaastiyaa?',
+    text: 'chaha beka? Sugar kadimeyaa, jastiyaa?',
     choices: [
-      { label: '“howdu, ondu chahaa. sakkare svalpa kadime.”', next: 'tuesday-regulars', effects: [{ flag: 'visited-tea-stall' }] },
-      { label: '“beeda, dhanyavaada. manege hoogabeku.”', next: 'tuesday-ananya', effects: [{ flag: 'visited-tea-stall' }] }
+      { label: '“howdu, ondu chaha. sakkare svalpa kadime.”', next: 'tuesday-regulars', effects: [{ flag: 'visited-tea-stall' }] },
+      { label: '“beeda, dhanyavada. manege hogbeku.”', next: 'tuesday-ananya', effects: [{ flag: 'visited-tea-stall' }] }
     ]
   },
   'tuesday-regulars': {
@@ -542,7 +542,7 @@ export const chapterOneStory: Story = {
     background: 'tea-stall',
     effect: 'steam',
     next: 'tuesday-regulars-chat',
-    text: 'shriinivaasara maneya huduganaa? ajjanige namma namaskaara heelappa. The two older men return to their Kannada argument about the road. “ninna kaaladalli ellavuu chennaagittante!” “howdu, ninna kaaladalli maatra gundigalee iralilla!” Their laughter follows me as I leave.'
+    text: 'shriinivaasara maneya huduganaa? ajjanige namma namaskaara heelappa. The two older men return to their Kannada argument about the road. “ninna kaladalli ellavu chennaagittante!” “howdu, ninna kaladalli matra gundigalee iralilla!” Their laughter follows me as I leave.'
   },
   'tuesday-ananya': {
     speaker: 'Ananya',
@@ -550,10 +550,10 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     background: 'ananya-garden',
     effect: 'breeze',
-    text: 'haay! niinu Srinivasa uncle avara mommaga alvaa? I’m Ananya. ninna hesaru?',
+    text: 'haay! ninu Srinivasa uncle avara mommaga alva? I’m Ananya. ninna hesaru?',
     choices: [
       { label: '“Yeah. Candy. Still getting used to the place.”', next: 'tuesday-ananya-open', effects: [{ character: 'ananya', changes: { familiarity: 1 }, memory: 'Their first proper introduction in the neighbourhood.', flag: 'met-ananya' }] },
-      { label: '“howdu. nimmannu hinde noodida nenapide.” (Yes. I think I’ve seen you before.)', next: 'tuesday-ananya-brief', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.', flag: 'met-ananya' }] }
+      { label: '“howdu. nimmannu hinde nodida nenapide.” (Yes. I think I’ve seen you before.)', next: 'tuesday-ananya-brief', effects: [{ character: 'ananya', changes: { familiarity: 2 }, memory: 'Candy recognises Ananya from an earlier visit.', flag: 'met-ananya' }] }
     ]
   },
   'tuesday-ananya-bye': {
@@ -562,7 +562,7 @@ export const chapterOneStory: Story = {
     period: 'MORNING',
     background: 'ananya-garden',
     next: 'tuesday-ananya-task',
-    text: 'chennaagide. aaraamaagi hondikollu. Take your time, okay? iiga svalpa kelasa ide, matte sigoona. She shifts the parcel in her arms and gives me a friendly smile. No long introduction, no awkward attempt to keep me there.'
+    text: 'chennagide. aramagi hondikollu. Take your time, okay? iga svalpa kelasa ide, matte sigona. She shifts the parcel in her arms and gives me a friendly smile. No long introduction, no awkward attempt to keep me there.'
   },
   'tuesday-end': {
     speaker: 'Narration',
@@ -591,7 +591,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-path',
-    text: 'hasiru daari hididu hoogu. kereya kade hooguva modalu ondu chikka daari barutte. alli shaantiyaagirutte. (Take the green path. There’s a small lane before the route towards the lake. It’s quiet there.)'
+    text: 'hasiru dari hididu hoogu. kereya kade hooguva modalu ondu chikka dari barutte. alli shaantiyaagirutte. (Take the green path. There’s a small lane before the route towards the lake. It’s quiet there.)'
   },
   'wednesday-path': {
     speaker: 'Narration',
@@ -629,7 +629,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'WEDNESDAY',
     period: 'MORNING',
-    text: 'haay. niinu hosadaagi bandiddiiyaa? ii kade modalu noodida nenapilla. I don’t think we’ve met.',
+    text: 'haay. ninu hosadagi bandiddiiyaa? ii kade modalu nodida nenapilla. I don’t think we’ve met.',
     choices: [
       { label: '“I’m staying with Srinivasa and Saraswathi.”', next: 'wednesday-meera-work' },
       { label: '“howdu, kelavu dinagala hinde bande.” (Yes, I arrived a few days ago.)', next: 'wednesday-meera-work' }
@@ -650,7 +650,7 @@ export const chapterOneStory: Story = {
     background: 'green-path',
     day: 'WEDNESDAY',
     period: 'MORNING',
-    text: 'naanu miiraa. I live just nearby. Photography kelasa maadtiini, mostly freelance.',
+    text: 'nanu miiraa. I live just nearby. Photography kelasa madtini, mostly freelance.',
     choices: [
       { label: 'Ask what she was photographing.', next: 'wednesday-meera-photo', effects: [{ character: 'meera', changes: { familiarity: 1, chemistry: 1 }, memory: 'Meera shares a photograph of flowers caught in a patch of afternoon light.', flag: 'asked-meera-about-photography' }] },
       { label: 'Introduce yourself and keep it brief.', next: 'wednesday-meera-brief', effects: [{ character: 'meera', changes: { familiarity: 1 }, memory: 'A brief introduction before Meera heads back to work.' }] }
@@ -662,7 +662,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-photo-followup',
-    text: 'ii huuvina meele belaku biiloo riiti chennaagittu. svalpa hottu maatra irutte. She shows me the picture. It is mostly light and colour, with the flowers barely in focus.'
+    text: 'ii huuvina mele belaku biiloo riiti chennaagittu. svalpa hottu matra irutte. She shows me the picture. It is mostly light and colour, with the flowers barely in focus.'
   },
   'wednesday-meera-brief': {
     speaker: 'Meera',
@@ -670,7 +670,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-brief-followup',
-    text: 'sari, matte sigoona. Evening hottige ii daari innuu chennaagirutte. The light is lovely then. She slips the camera strap over her shoulder.'
+    text: 'sari, matte sigona. Evening hottige ii dari innu chennagirutte. The light is lovely then. She slips the camera strap over her shoulder.'
   },
   'wednesday-meera-close': {
     speaker: 'Meera',
@@ -678,7 +678,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'MORNING',
     next: 'wednesday-meera-close-extra',
-    text: 'ninna hesaru? Candy? sari, nenapittukoltiini. She checks the time on her phone. “naanu hoogabeku. phootoo kalisabeku.” The conversation ends naturally, with no attempt to stretch it.'
+    text: 'ninna hesaru? Candy? sari, nenapittukoltiini. She checks the time on her phone. “nanu hogbeku. phootoo kalisabeku.” The conversation ends naturally, with no attempt to stretch it.'
   },
   'wednesday-meera-missed': {
     speaker: 'Narration',
@@ -702,7 +702,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'WEDNESDAY',
     period: 'EVENING',
-    text: 'ivattu horage hoogiddeyaa? eenaadaruu hosadaagi noodidiyaa?',
+    text: 'ivattu horage hoogiddeyaa? eenaadaruu hosadagi noodidiyaa?',
     autoChoice: 0,
     choices: [
       { label: 'Tell him about the photographer near the hedge.', next: 'wednesday-evening-detail', requiresFlag: 'met-meera' },
@@ -716,7 +716,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'EVENING',
     next: 'wednesday-end',
-    text: 'avalaa? miiraa olleya hudugi. yaavaagaluu kyaameraa hidkondee oodaadtirtaale. He says it as a passing observation, not a biography.'
+    text: 'avalaa? miiraa olleya hudugi. yavaglu kyaameraa hidkondee oodaadtirtaale. He says it as a passing observation, not a biography.'
   },
   'wednesday-quiet': {
     speaker: 'Saraswathi',
@@ -724,7 +724,7 @@ export const chapterOneStory: Story = {
     day: 'WEDNESDAY',
     period: 'EVENING',
     next: 'wednesday-end',
-    text: 'chennaagide. nidhaanavaagi uuru parichaya aagutte. She asks whether I want coffee.'
+    text: 'chennagide. nidhanavagi uru parichaya agutte. She asks whether I want coffee.'
   },
   'wednesday-end': {
     speaker: 'Narration',
@@ -739,7 +739,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'Candy, maarukattege hoogtiiyaa? Coffee powder mugidide. innuu eradu saamaanu beku. List baredu ittiddiini—coffee powder, bella, saasive, and a small bunch of coriander.',
+    text: 'Candy, marukattege hoogtiiyaa? Coffee powder mugidide. innu eradu saamaanu beku. List baredu ittiddiini—coffee powder, bella, saasive, and a small bunch of coriander.',
     choices: [
       { label: 'Offer to go now.', next: 'thursday-market' },
       { label: 'Ask Ajji to check the list with you.', next: 'thursday-list' },
@@ -760,7 +760,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market',
-    text: 'mukhya rasteyalli hoogu. male bandare haleya bas nildaanada shed kelage nillabahudu. (Take the main road. If it rains, you can wait under the old bus-stop shelter.) He folds his newspaper. “matte daari tappidre yaarannaadaruu keelu. naksheginta jana olleyadu.” (If you get lost, ask someone. People are better than maps.)'
+    text: 'mukhya rasteyalli hoogu. male bandare haleya bas nildaanada shed kelage nillabahudu. (Take the main road. If it rains, you can wait under the old bus-stop shelter.) He folds his newspaper. “matte dari tappidre yaarannaadaruu kelu. naksheginta jana olleyadu.” (If you get lost, ask someone. People are better than maps.)'
   },
   'thursday-market': {
     speaker: 'Narration',
@@ -780,7 +780,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market-chat',
-    text: "“kaaphi pudi yaavadu beku? adee haleya bryaandaa?” (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “bella illi ide. saasive maatra pakkada angadiyalli sigutte.” (Jaggery is here. You’ll get mustard seeds at the next shop.) He asks whether Saraswathi is still buying the smaller jaggery packet. I say I think so. “She will tell me if I get it wrong.” He checks the back shelf, then shakes his head. “The smaller one is finished today. Take this one; it is only a little more.” I accept the next size. He weighs the coriander too, adds it to the bag and wraps the coffee powder and jaggery separately. He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
+    text: "“coffee pudi yaavadu beku? adee haleya bryaandaa?” (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, “bella illi ide. saasive matra pakkada angadiyalli sigutte.” (Jaggery is here. You’ll get mustard seeds at the next shop.) He asks whether Saraswathi is still buying the smaller jaggery packet. I say I think so. “She will tell me if I get it wrong.” He checks the back shelf, then shakes his head. “The smaller one is finished today. Take this one; it is only a little more.” I accept the next size. He weighs the coriander too, adds it to the bag and wraps the coffee powder and jaggery separately. He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
   },
   'thursday-awning': {
     speaker: 'Narration',
@@ -827,7 +827,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'naanu deevikaa menan. illee hattira kelasa ide. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.”',
+    text: 'nanu deevikaa menan. illee hattira kelasa ide. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.”',
     choices: [
       { label: '“Candy. I’m staying with my grandparents for a while.”', next: 'thursday-devika-chat', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika learns Candy is staying with Srinivasa and Saraswathi.' }] },
       { label: '“howdu, avara maneyallee iddiini. (Yes, I’m staying at their house.)”', next: 'thursday-devika-chat', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika learns Candy is staying with Srinivasa and Saraswathi.' }] }
@@ -838,7 +838,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'sari, Candy. matte sigoona. Her phone vibrates. She glances at the screen and exhales. “Work has found me even here. Enjoy the rest of your morning.”',
+    text: 'sari, Candy. matte sigona. Her phone vibrates. She glances at the screen and exhales. “Work has found me even here. Enjoy the rest of your morning.”',
     choices: [
       { label: 'Wish her a good day and let her go.', next: 'thursday-devika-close' },
       { label: 'Ask what kind of work she does nearby.', next: 'thursday-devika-work', effects: [{ character: 'devika', changes: { familiarity: 1 }, memory: 'Devika briefly explains her legal consulting work before returning to a deadline.' }] },
@@ -851,7 +851,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-devika-close',
-    text: 'That’s kind of you, but I’m all right. dhanyavaada. She gives a small smile, already composing a reply as she walks towards the parked scooters.'
+    text: 'That’s kind of you, but I’m all right. dhanyavada. She gives a small smile, already composing a reply as she walks towards the parked scooters.'
   },
   'thursday-devika-close': {
     speaker: 'Narration',
@@ -866,7 +866,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'THURSDAY',
     period: 'AFTERNOON',
-    text: 'ellaa tandeyaa? male jaasti aaytaa?',
+    text: 'ellaa tandeyaa? male jasti aaytaa?',
     autoChoice: 0,
     choices: [
       { label: 'Tell her about the rain and the market traffic.', next: 'thursday-rain-story' },
@@ -880,7 +880,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: "“male bandare svalpa kaayabeku ashtee. batte odde maadkondu baroodu beeda.” She checks the groceries and immediately notices the larger jaggery packet. “idu yaake doddadu?” I explain that the smaller packet was out of stock. She turns it over and checks the weight. “He said that last month too.” She does not sound annoyed; she sounds like someone who has heard the same excuse from the same person for twenty years. She asks whether the rain caused much trouble. I tell her it slowed the market for a few minutes and the delivery van had blocked the road. “That is why I sent you before the afternoon. The market becomes a different place when everyone is trying to get home at once.” She gives me a towel for my damp sleeve, then returns to putting the groceries in their usual places."
+    text: "“male bandare svalpa kaayabeku ashte. batte odde madkondu baroodu beeda.” She checks the groceries and immediately notices the larger jaggery packet. “idu yaake doddadu?” I explain that the smaller packet was out of stock. She turns it over and checks the weight. “He said that last month too.” She does not sound annoyed; she sounds like someone who has heard the same excuse from the same person for twenty years. She asks whether the rain caused much trouble. I tell her it slowed the market for a few minutes and the delivery van had blocked the road. “That is why I sent you before the afternoon. The market becomes a different place when everyone is trying to get home at once.” She gives me a towel for my damp sleeve, then returns to putting the groceries in their usual places."
   },
   'thursday-devika-story': {
     speaker: 'Srinivasa',
@@ -888,7 +888,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: 'deevikaa menan alvaa? kelasadalli tunbaa kattunittu, aadare olleyavaru. He returns to his newspaper before the comment can become a full explanation.'
+    text: 'deevikaa menan alva? kelasadalli tumba kattunittu, aadare olleyavaru. He returns to his newspaper before the comment can become a full explanation.'
   },
   'thursday-quiet': {
     speaker: 'Saraswathi',
@@ -896,7 +896,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'AFTERNOON',
     next: 'thursday-end',
-    text: 'sari, modalu kai toledu baa. kaaphi maadtiini. The familiar rhythm of the house resumes around the kitchen.'
+    text: 'sari, modalu kai toledu baa. coffee madtini. The familiar rhythm of the house resumes around the kitchen.'
   },
   'thursday-end': {
     speaker: 'Narration',
@@ -912,7 +912,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'MORNING',
-    text: 'ivattu yaava plan illavaa? haagidre aaraamaagi iru. But belaggeyee phone hidkondu malagabeeda, svalpa horage hoogu.',
+    text: 'ivattu yaava plan illavaa? haagidre aramagi iru. But belaggeyee phone hidkondu malagabeeda, svalpa horage hoogu.',
     choices: [
       { label: 'Spend some time reading with Ajja.', next: 'friday-reading' },
       { label: 'Help Ajji with the garden.', next: 'friday-garden' },
@@ -925,7 +925,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'MORNING',
     next: 'friday-noticeboard',
-    text: "“oodalu pustaka beekaa, illaa nanna peepar oodtiiyaa? eraduu svalpa boor aagabahudu.” He shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline. Ajja reads the local page first, then the sports section, then returns to the same paragraph as if it has changed while he was away. I find an article about a road closure and ask whether it affects the market route. He says it should not, unless the workers leave the barriers in the wrong place again. When I ask whether he always reads the paper in this order, he says the order depends on how irritating the headlines are. Ajji calls from the kitchen to ask whether either of us wants coffee. Ajja answers yes before I can decide. He folds the paper carefully and says, “See? This is why reading at home is better. Someone eventually brings coffee.”"
+    text: "“oodalu pustaka beka, illaa nanna peepar oodtiiyaa? eraduu svalpa boor aagabahudu.” He shifts the folded paper towards me. We spend a quiet half-hour reading different things, occasionally pointing out a headline. Ajja reads the local page first, then the sports section, then returns to the same paragraph as if it has changed while he was away. I find an article about a road closure and ask whether it affects the market route. He says it should not, unless the workers leave the barriers in the wrong place again. When I ask whether he always reads the paper in this order, he says the order depends on how irritating the headlines are. Ajji calls from the kitchen to ask whether either of us wants coffee. Ajja answers yes before I can decide. He folds the paper carefully and says, “See? This is why reading at home is better. Someone eventually brings coffee.”"
   },
   'friday-garden': {
     speaker: 'Saraswathi',
@@ -933,7 +933,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'MORNING',
     next: 'friday-garden-ananya',
-    text: 'aa kundige svalpa niiru haaku. jaasti beeda, beeru koleyutte. She shows me which plants need attention and which ones are fine. The work is simple, and she talks as she goes—about a neighbour’s new plant, the rain, and a shop that has changed owners.'
+    text: 'aa kundige svalpa neeru haaku. jasti beeda, beeru koleyutte. She shows me which plants need attention and which ones are fine. The work is simple, and she talks as she goes—about a neighbour’s new plant, the rain, and a shop that has changed owners.'
   },
   'friday-path': {
     speaker: 'Narration',
@@ -989,7 +989,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'EVENING',
-    text: 'nootis noodidiyaa? naale hoogoona anta yoochane ideyaa?',
+    text: 'nootis noodidiyaa? nale hoogoona anta yoochane ideyaa?',
     choices: [
       { label: '“I’ll go for a while. Could be nice.”', next: 'friday-prepare', effects: [{ flag: 'saturday-plan-accepted' }] },
       { label: '“Maybe. I’ll decide in the morning.”', next: 'friday-undecided', effects: [{ flag: 'saturday-plan-undecided' }] },
@@ -1002,7 +1002,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'EVENING',
     next: 'friday-gloves',
-    text: 'sari. haleya glauvs ellive anta noodtiini. chahaa kudidu baa, amele tooristiini. She says it casually, already thinking about what needs to be done at home.'
+    text: 'sari. haleya glauvs ellive anta noodtiini. chaha kudidu baa, amele tooristiini. She says it casually, already thinking about what needs to be done at home.'
   },
   'friday-undecided': {
     speaker: 'Srinivasa',
@@ -1010,7 +1010,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'EVENING',
     next: 'friday-end',
-    text: 'paravaagilla. belagge noodoona. hoogaleebeku anta eenilla. He returns to his newspaper, leaving the decision where it belongs—with me.'
+    text: 'paravaagilla. belagge noodoona. hoogaleebeku anta enilla. He returns to his newspaper, leaving the decision where it belongs—with me.'
   },
   'friday-decline': {
     speaker: 'Saraswathi',
@@ -1018,7 +1018,7 @@ export const chapterOneStory: Story = {
     day: 'FRIDAY',
     period: 'EVENING',
     next: 'friday-end',
-    text: 'sari kanoo. manassilla andre beeda. naanu mattu ajja hoogi barutteeve. She asks whether I want coffee, as if the subject is settled.'
+    text: 'sari kano. manassilla andre beeda. nanu mattu ajja hoogi barutteeve. She asks whether I want coffee, as if the subject is settled.'
   },
   'friday-end': {
     speaker: 'Narration',
@@ -1037,7 +1037,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: 'chahaa kudi. horage jana seeruttiddaare. Feel like joining andre iiga hoogabahudu.',
+    text: 'chaha kudi. horage jana seeruttiddaare. Feel like joining andre iga hoogabahudu.',
     choices: [
       { label: 'Join Ajja and Ajji early, as you said you would.', next: 'saturday-arrival-accepted', requiresFlag: 'saturday-plan-accepted' },
       { label: 'Make your decision now and join them.', next: 'saturday-arrival-undecided', requiresFlag: 'saturday-plan-undecided' },
@@ -1052,7 +1052,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-arrival',
-    text: 'You said yesterday that you might come, so I kept the spare gloves near the door. ashtee, no special preparation. He hands me the pair with a small smile. “baa, hoogoona. We can see what needs doing when we get there.” It feels less like being recruited and more like following through on an ordinary plan.'
+    text: 'You said yesterday that you might come, so I kept the spare gloves near the door. ashte, no special preparation. He hands me the pair with a small smile. “baa, hoogoona. We can see what needs doing when we get there.” It feels less like being recruited and more like following through on an ordinary plan.'
   },
   'saturday-arrival-undecided': {
     speaker: 'Saraswathi',
@@ -1060,7 +1060,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-arrival',
-    text: '“ninne decide maadtiini andidde alvaa?” Ajji asks, tying the cloth bag closed. I tell her I feel like going now. “sari, haagidre baa. There is no need to hurry.” She gives me a small pair of gloves and reminds me that we can come home whenever we have had enough. The decision is mine; the morning can take care of itself.'
+    text: '“ninne decide madtini andidde alva?” Ajji asks, tying the cloth bag closed. I tell her I feel like going now. “sari, haagidre baa. There is no need to hurry.” She gives me a small pair of gloves and reminds me that we can come home whenever we have had enough. The decision is mine; the morning can take care of itself.'
   },
   'saturday-arrival-reconsidered': {
     speaker: 'Srinivasa',
@@ -1076,7 +1076,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-arrival',
-    text: 'ii chikka dabbiyalli niiru, innondaralli biskat. glauvs maretbeeda. We pack a few practical things. She adds extra cups, then removes half of them after deciding someone else will bring cups.'
+    text: 'ii chikka dabbiyalli neeru, innondaralli biskat. glauvs maretbeeda. We pack a few practical things. She adds extra cups, then removes half of them after deciding someone else will bring cups.'
   },
   'saturday-home': {
     speaker: 'Narration',
@@ -1097,7 +1097,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-home-later',
-    text: '“illi baa, svalpa sahaaya maadu.” Ajji has set out a small steel box, a bowl of sliced cucumber and a plate of avalakki. She is making something simple for the volunteers to share if the work runs long. “iirulli svalpa. menasinakaayi jaasti beeda. Last time everyone drank water for ten minutes.” She hands me the curry leaves. The kitchen fills with the smell of warm oil, mustard seeds and roasted peanuts.\n\nI ask whether she always makes extra food when people come over. “yaaraadaruu bandare eenaadaruu kodabeku. That is not a special occasion,” she says, as though the question itself is slightly strange. She shows me how to fold the banana leaf lining into the tin so the snack does not turn soggy. My first attempt slips loose. She fixes it without taking over the whole job.\n\n“niinu chikkavaniddaaga adugemane baagilalli nintu eenu maadtiddiivi anta keeltidde,” she says. I cannot remember it clearly, but her certainty makes the picture easy to imagine: a smaller version of me waiting for an answer and probably getting in the way. She closes the lid, checks the latch, and puts the tin beside her bag. “aaytu. iiga naanu hoogi barutteene. You can have the rest of the morning exactly as you planned.”'
+    text: '“illi baa, svalpa sahaya maadu.” Ajji has set out a small steel box, a bowl of sliced cucumber and a plate of avalakki. She is making something simple for the volunteers to share if the work runs long. “iirulli svalpa. menasinakaayi jasti beeda. Last time everyone drank water for ten minutes.” She hands me the curry leaves. The kitchen fills with the smell of warm oil, mustard seeds and roasted peanuts.\n\nI ask whether she always makes extra food when people come over. “yaaraadaruu bandare eenaadaruu kodabeku. That is not a special occasion,” she says, as though the question itself is slightly strange. She shows me how to fold the banana leaf lining into the tin so the snack does not turn soggy. My first attempt slips loose. She fixes it without taking over the whole job.\n\n“ninu chikkavaniddaga adugemane baagilalli nintu enu maadtiddiivi anta keeltidde,” she says. I cannot remember it clearly, but her certainty makes the picture easy to imagine: a smaller version of me waiting for an answer and probably getting in the way. She closes the lid, checks the latch, and puts the tin beside her bag. “aaytu. iga nanu hoogi barutteene. You can have the rest of the morning exactly as you planned.”'
   },
   'saturday-home-tools': {
     speaker: 'Srinivasa',
@@ -1105,7 +1105,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-home-later',
-    text: 'Ajja has gathered a few tools near the veranda steps: a hand trowel, pruning shears and a small spanner. “idannellaa koduva modalu noodabeku. Returned tools are not always the same tools,” he says. One of the shears sticks when he opens it. He asks me to hold the handle steady while he loosens the hinge and adds a drop of oil.\n\nThe repair takes less than a minute. The conversation lasts longer. He tells me the neighbours have borrowed things from one another for years—ladders, spare chairs, a pump during the dry months. “obbarigobbaru sahaaya maadoodu dodda vishaya alla. But you must return what you borrow.” He checks each item and ties the tools together with a length of cord.\n\nI ask whether he is going to supervise the whole activity. “naanunaa? I will stand around and give unnecessary advice,” he says, completely serious. Then his smile gives him away. He puts the bundle beside the gate, ready to carry when he leaves. “You stay. There is no shortage of people to tell me what to do already.”'
+    text: 'Ajja has gathered a few tools near the veranda steps: a hand trowel, pruning shears and a small spanner. “idannellaa koduva modalu noodabeku. Returned tools are not always the same tools,” he says. One of the shears sticks when he opens it. He asks me to hold the handle steady while he loosens the hinge and adds a drop of oil.\n\nThe repair takes less than a minute. The conversation lasts longer. He tells me the neighbours have borrowed things from one another for years—ladders, spare chairs, a pump during the dry months. “obbarigobbaru sahaya madodu dodda vishaya alla. But you must return what you borrow.” He checks each item and ties the tools together with a length of cord.\n\nI ask whether he is going to supervise the whole activity. “nanunaa? I will stand around and give unnecessary advice,” he says, completely serious. Then his smile gives him away. He puts the bundle beside the gate, ready to carry when he leaves. “You stay. There is no shortage of people to tell me what to do already.”'
   },
   'saturday-home-quiet': {
     speaker: 'Narration',
@@ -1121,7 +1121,7 @@ export const chapterOneStory: Story = {
     background: 'veranda',
     day: 'SATURDAY',
     period: 'AFTERNOON',
-    text: 'Ajja and Ajji return with the unhurried look of people who have done a little work and spoken to twice as many people as they expected. Ajja sets a small packet of biscuits on the table. “chahaa ulidittu. ninaguu tandiddeeve.” There is a faint streak of soil near his wrist. Ajji puts her bag down and asks whether the house was too quiet without them.\n\n“chennaagittu. svalpa kelasa aaytu, svalpa janara jote maataadidevu,” Ajja says. The corner has been cleared, the new plants are in, and somebody has already volunteered to water them next week. The account is interrupted twice by small corrections from Ajji, who remembers which neighbour brought the extra gloves and who forgot to take their umbrella home.',
+    text: 'Ajja and Ajji return with the unhurried look of people who have done a little work and spoken to twice as many people as they expected. Ajja sets a small packet of biscuits on the table. “chaha ulidittu. ninaguu tandiddeeve.” There is a faint streak of soil near his wrist. Ajji puts her bag down and asks whether the house was too quiet without them.\n\n“chennaagittu. svalpa kelasa aaytu, svalpa janara jote maataadidevu,” Ajja says. The corner has been cleared, the new plants are in, and somebody has already volunteered to water them next week. The account is interrupted twice by small corrections from Ajji, who remembers which neighbour brought the extra gloves and who forgot to take their umbrella home.',
     autoChoice: 0,
     choices: [
       { label: 'Ask what changed at the shared corner.', next: 'saturday-home-return-work' },
@@ -1135,7 +1135,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'AFTERNOON',
     next: 'saturday-home-end',
-    text: '“modalu alli kasa tunbikondittu. iiga svalpa jaaga kaanuttide.” Ajja describes how the residents moved the stones away from the path before planting anything. One sapling had to be shifted because its roots would have been too close to the drain. “Small things matter. If water cannot escape when it rains, all the nice planting becomes a problem.” He taps the arm of his chair. The corner is not transformed, he says. It is simply easier to walk past without stepping around a pile of leaves.'
+    text: '“modalu alli kasa tunbikondittu. iga svalpa jaga kaanuttide.” Ajja describes how the residents moved the stones away from the path before planting anything. One sapling had to be shifted because its roots would have been too close to the drain. “Small things matter. If water cannot escape when it rains, all the nice planting becomes a problem.” He taps the arm of his chair. The corner is not transformed, he says. It is simply easier to walk past without stepping around a pile of leaves.'
   },
   'saturday-home-return-people': {
     speaker: 'Saraswathi',
@@ -1143,7 +1143,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'AFTERNOON',
     next: 'saturday-home-end',
-    text: '“ellaruu bandiddaru antalla. But enough people came, and the work got shared.” Ajji lists a few ordinary moments: one child kept counting the plants, a neighbour arrived late with a flask, and two people who usually only waved from their gates ended up talking over the same bag of soil. She laughs about a disagreement over where to put a pot. “antuu ellaruu oppikondaru. Nobody needed to win.”'
+    text: '“ellaru bandiddaru antalla. But enough people came, and the work got shared.” Ajji lists a few ordinary moments: one child kept counting the plants, a neighbour arrived late with a flask, and two people who usually only waved from their gates ended up talking over the same bag of soil. She laughs about a disagreement over where to put a pot. “antuu ellaru oppikondaru. Nobody needed to win.”'
   },
   'saturday-home-return-quiet': {
     speaker: 'Narration',
@@ -1194,7 +1194,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: 'ii hesarugalannu sariyaagi antisu. illadiddare yaaraadaruu tulasige badanekaayi anta hesaridtaare. (Stick these labels on properly. Otherwise someone will call a tulsi plant an aubergine.) She checks the list while I sort the small pots. “ninna ajji heelidru niinu sahaaya maadtiiya anta. Thanks for coming.”',
+    text: 'ii hesarugalannu sariyaagi antisu. illadiddare yaaraadaruu tulasige badanekaayi anta hesaridtaare. (Stick these labels on properly. Otherwise someone will call a tulsi plant an aubergine.) She checks the list while I sort the small pots. “ninna ajji heelidru ninu sahaya maadtiiya anta. Thanks for coming.”',
     choices: [
       { label: 'Continue the task with Ananya.', next: 'saturday-team' },
       { label: 'Stay for a more personal conversation.', next: 'saturday-ananya-personal' }
@@ -1205,7 +1205,7 @@ export const chapterOneStory: Story = {
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
-    text: 'svalpa hinde nillu, belaku chennaagide. She takes a photograph of the volunteers at work, then shows me how the same corner looked in an older picture. “It used to be almost hidden by weeds. This will look different by next month.”',
+    text: 'svalpa hinde nillu, belaku chennagide. She takes a photograph of the volunteers at work, then shows me how the same corner looked in an older picture. “It used to be almost hidden by weeds. This will look different by next month.”',
     choices: [
       { label: 'Continue the task with Meera.', next: 'saturday-team' },
       { label: 'Stay for a more personal conversation.', next: 'saturday-meera-personal' }
@@ -1243,7 +1243,7 @@ export const chapterOneStory: Story = {
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-team',
-    text: '“ayyo, Srinivasa avara mommaga!” The tea-stall owner calls from beside the flask table, recognising me from Tuesday. “You stopped by with Saraswathi’s shopping list, remember? I hope you found everything.” One of the regulars leans over to ask whether Ajja still reads the newspaper from cover to cover. I tell them he does. “haagaadre avarige heelu, next time tea namminda,” the owner says. He has brought a flask for the volunteers and is already pouring small paper cups. The little exchange makes the gathering feel less like a room full of strangers and more like the same neighbourhood seen from another corner. “hoogu, kelasa maadu. Tea mugida meele innondu sigutte,” he adds, waving me towards the saplings.'
+    text: '“ayyo, Srinivasa avara mommaga!” The tea-stall owner calls from beside the flask table, recognising me from Tuesday. “You stopped by with Saraswathi’s shopping list, remember? I hope you found everything.” One of the regulars leans over to ask whether Ajja still reads the newspaper from cover to cover. I tell them he does. “hagadre avarige helu, next time tea namminda,” the owner says. He has brought a flask for the volunteers and is already pouring small paper cups. The little exchange makes the gathering feel less like a room full of strangers and more like the same neighbourhood seen from another corner. “hoogu, kelasa maadu. Tea mugida mele innondu sigutte,” he adds, waving me towards the saplings.'
   },
   'saturday-team': {
     speaker: 'Narration',
@@ -1259,7 +1259,7 @@ export const chapterOneStory: Story = {
     effect: 'steam',
     day: 'SATURDAY',
     period: 'AFTERNOON',
-    text: 'aaytu, iiga kelasa saaku. First things first—chahaa kudi.',
+    text: 'aaytu, iga kelasa saaku. First things first—chaha kudi.',
     choices: [
       { label: 'Join the group and listen to the conversation.', next: 'saturday-chat' },
       { label: 'Find a quieter spot with a cup of tea.', next: 'saturday-quiet' }
@@ -1295,7 +1295,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'SUNDAY',
     period: 'MORNING',
-    text: 'ivattu Sunday. belagge eenaadaruu horage hoogoonavaa? kereya kade chennaagirutte, weather kuuda olleyaagide.',
+    text: 'ivattu Sunday. belagge eenaadaruu horage hoogoonavaa? kereya kade chennagirutte, weather kuda olleyaagide.',
     choices: [
       { label: 'Go to the lake with Ajja and Ajji.', next: 'sunday-family' },
       { label: 'Go on your own and take your time.', next: 'sunday-solo' },
@@ -1310,7 +1310,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'MORNING',
     next: 'sunday-family-chat',
-    text: 'baa, nidhaanavaagi nadeyoona. illi belagge jana kadime. He points out a bend where the water widens. Saraswathi has brought a small packet of snacks, naturally.'
+    text: 'baa, nidhanavagi nadeyoona. illi belagge jana kadime. He points out a bend where the water widens. Saraswathi has brought a small packet of snacks, naturally.'
   },
   'sunday-family-chat': {
     locationId: 'lake',
@@ -1319,7 +1319,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'MORNING',
-    text: `Saraswathi catches up beside us and opens the snack packet she has been carrying. “nidhaanavaagi tinnu. We have not even reached the quiet part yet.” Ajja says the quiet part keeps moving because she stops whenever she sees somebody she knows. She points out a couple walking along the far side of the lake and tells me they have been coming here for years. Their routine changed after the road was repaired, but they still arrive on Sunday mornings. I ask whether Ajja and Ajji used to come here when my father and his siblings were young. “Sometimes,” Ajja says. “Not every week. There were mornings when everyone wanted to sleep, and mornings when we came because the house was too noisy.” Ajji says the children complained about the walk until they reached the snack stall. Ajja remembers that they always asked for something different and then wanted a bite of everybody else's food. “That part has not changed,” he says, glancing at the packet in her hand. She tells him to stop making the snacks sound like a family investigation. We continue at an easy pace, with the conversation drifting between old routines and the small things they notice now.`,
+    text: `Saraswathi catches up beside us and opens the snack packet she has been carrying. “nidhanavagi tinnu. We have not even reached the quiet part yet.” Ajja says the quiet part keeps moving because she stops whenever she sees somebody she knows. She points out a couple walking along the far side of the lake and tells me they have been coming here for years. Their routine changed after the road was repaired, but they still arrive on Sunday mornings. I ask whether Ajja and Ajji used to come here when my father and his siblings were young. “Sometimes,” Ajja says. “Not every week. There were mornings when everyone wanted to sleep, and mornings when we came because the house was too noisy.” Ajji says the children complained about the walk until they reached the snack stall. Ajja remembers that they always asked for something different and then wanted a bite of everybody else's food. “That part has not changed,” he says, glancing at the packet in her hand. She tells him to stop making the snacks sound like a family investigation. We continue at an easy pace, with the conversation drifting between old routines and the small things they notice now.`,
     choices: [
       { label: 'Ask Ajja about the changes he has noticed around the lake.', next: 'sunday-family-changes' },
       { label: 'Go with Ajji to see what the tea cart is serving.', next: 'sunday-family-tea' },
@@ -1342,7 +1342,7 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'SUNDAY',
     period: 'MORNING',
-    text: 'sari, aaraamaagi iru. madhyaahna eenaadaruu beekaadare heelu. She returns to the kitchen. The house moves through its Sunday rhythm: a little cleaning, a radio programme, and the sound of someone watering the plants.',
+    text: 'sari, aramagi iru. madhyaahna eenaadaruu bekadare helu. She returns to the kitchen. The house moves through its Sunday rhythm: a little cleaning, a radio programme, and the sound of someone watering the plants.',
     choices: [
       { label: 'Join Ajji in the kitchen and help with lunch.', next: 'sunday-home-kitchen' },
       { label: 'Sit with Ajja and listen to the Sunday radio programme.', next: 'sunday-home-radio' },
@@ -1370,7 +1370,7 @@ export const chapterOneStory: Story = {
       ] },
       { label: 'Leave the phone for another day and continue to the evening.', next: 'sunday-evening' }
     ],
-    text: 'Ajji has already taken the vegetables out, but she leaves the cutting board for me. “sautekaayi sannadaagi kattarisu. Not too thin, otherwise it disappears into the kosambari.” I ask whether Sunday lunch is always this elaborate. “Elaborate? idu saamaanya uuta. You should see what I make when everyone comes.” She says it with a straight face, then smiles when I look at the number of bowls on the counter.\n\nWe work without needing to fill every pause. She tells me which vegetables come from the weekly market and which ones a neighbour sometimes brings from her garden. When I reach for the wrong tin, she corrects me gently. “innuu nenapillavaa? The one with the blue lid.” I find it on the second shelf.\n\nShe asks whether I used to help at home. I admit that I mostly appeared when the food was ready. “adu kuuda ondu talent,” she says. “But now you know where the coriander is.” By the time the rice is done, I know where two more things belong, and she has found a new reason to tease me about the third.'
+    text: 'Ajji has already taken the vegetables out, but she leaves the cutting board for me. “sautekaayi sannadaagi kattarisu. Not too thin, otherwise it disappears into the kosambari.” I ask whether Sunday lunch is always this elaborate. “Elaborate? idu saamaanya uuta. You should see what I make when everyone comes.” She says it with a straight face, then smiles when I look at the number of bowls on the counter.\n\nWe work without needing to fill every pause. She tells me which vegetables come from the weekly market and which ones a neighbour sometimes brings from her garden. When I reach for the wrong tin, she corrects me gently. “innu nenapillavaa? The one with the blue lid.” I find it on the second shelf.\n\nShe asks whether I used to help at home. I admit that I mostly appeared when the food was ready. “adu kuda ondu talent,” she says. “But now you know where the coriander is.” By the time the rice is done, I know where two more things belong, and she has found a new reason to tease me about the third.'
   },
   'sunday-home-radio': {
     speaker: 'Srinivasa',
@@ -1386,7 +1386,7 @@ export const chapterOneStory: Story = {
       ] },
       { label: 'Leave the phone for another day and continue to the evening.', next: 'sunday-evening' }
     ],
-    text: 'Ajja has tuned the small radio to a Sunday programme of old film songs and listener requests. The signal slips for a moment whenever a vehicle passes the lane. “idakke patience beku,” he says, tapping the side once. “The radio, not the songs.” He lowers the volume while the presenter reads a message from someone asking for a song for their parents’ anniversary.\n\nI ask whether he listens every week. “Most weeks. Sometimes the programme is good, sometimes the advertisements are better entertainment.” He tells me he used to keep the radio on while reading the newspaper, but Ajji complained that he never heard her calling him. “iiga volume kadime maadiddiini. Problem solved.” From the kitchen she calls that the volume is still too high. He looks at me as if the evidence has been unfairly presented.\n\nWe listen through one song. He does not explain its history or turn it into a lesson. He simply knows the words, quietly enough that I only notice when the chorus comes around.'
+    text: 'Ajja has tuned the small radio to a Sunday programme of old film songs and listener requests. The signal slips for a moment whenever a vehicle passes the lane. “idakke patience beku,” he says, tapping the side once. “The radio, not the songs.” He lowers the volume while the presenter reads a message from someone asking for a song for their parents’ anniversary.\n\nI ask whether he listens every week. “Most weeks. Sometimes the programme is good, sometimes the advertisements are better entertainment.” He tells me he used to keep the radio on while reading the newspaper, but Ajji complained that he never heard her calling him. “iga volume kadime maadiddiini. Problem solved.” From the kitchen she calls that the volume is still too high. He looks at me as if the evidence has been unfairly presented.\n\nWe listen through one song. He does not explain its history or turn it into a lesson. He simply knows the words, quietly enough that I only notice when the chorus comes around.'
   },
   'sunday-home-rest': {
     speaker: 'Narration',
@@ -1430,7 +1430,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'EVENING',
-    text: 'haagaadare, ii vaara heegittu? uuru svalpa familiar aaytaa? Slowly ellavuu parichaya aagtideyaa?',
+    text: 'haagaadare, ii vaara hegittu? uru svalpa familiar aaytaa? Slowly ellavu parichaya aagtideyaa?',
     choices: sundayEveningChoices
   },
   'sunday-evening-followup': {
@@ -1449,7 +1449,7 @@ export const chapterOneStory: Story = {
 
   'sunday-ananya-work-callback': {
     speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
-    text: 'howdu, adannee heeltiddalu. The family agreed to keep the old floor and change only what needed changing. She was pleased about that. Apparently the grandmother had been worried they would remove it without asking her. Ajja folds the corner of his newspaper. “ondu mane andre goode maatra alla. People have their habits.” He says Ananya understands that part of the work. I remember the way she spoke about the shelves and the washing machine—not as a design problem, but as a family trying to fit their lives into one room.'
+    text: 'howdu, adannee heeltiddalu. The family agreed to keep the old floor and change only what needed changing. She was pleased about that. Apparently the grandmother had been worried they would remove it without asking her. Ajja folds the corner of his newspaper. “ondu mane andre goode matra alla. People have their habits.” He says Ananya understands that part of the work. I remember the way she spoke about the shelves and the washing machine—not as a design problem, but as a family trying to fit their lives into one room.'
   },
   'sunday-relationship-meera': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
@@ -1469,7 +1469,7 @@ export const chapterOneStory: Story = {
   },
   'sunday-tools-meera': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
-    text: 'Meera came by after lunch to return the spare cloth she had used to wrap the camera bag. Apparently the seedling tray was heavier than she expected to carry with the bag tucked under one arm, and she has decided that next time she will bring a proper shoulder strap. Ajji laughs. “avalu photo tegedare ellavuu interesting aagutte. Even carrying an empty tray, it seems.”'
+    text: 'Meera came by after lunch to return the spare cloth she had used to wrap the camera bag. Apparently the seedling tray was heavier than she expected to carry with the bag tucked under one arm, and she has decided that next time she will bring a proper shoulder strap. Ajji laughs. “avalu photo tegedare ellavu interesting agutte. Even carrying an empty tray, it seems.”'
   },
   'sunday-callback-ananya': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
@@ -1481,7 +1481,7 @@ export const chapterOneStory: Story = {
   },
   'sunday-callback-devika': {
     speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
-    text: 'Devika likes things organised, alvaa? Ajja says two houses might still have been assigned the same plants if she had not checked the sign-up sheet. He sounds amused, but there is real appreciation in it.'
+    text: 'Devika likes things organised, alva? Ajja says two houses might still have been assigned the same plants if she had not checked the sign-up sheet. He sounds amused, but there is real appreciation in it.'
   },
   'sunday-close-people': {
     speaker: 'Saraswathi',
@@ -1489,7 +1489,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: 'adu olleyadu. ellarannuu ondee dinadalli tilkollooke aagalla. nidhaanavaagi aagutte. (That’s good. You can’t get to know everyone in one day. It happens gradually.) She smiles and asks whether I want coffee.'
+    text: 'adu olleyadu. ellarannuu ondee dinadalli tilkollooke aagalla. nidhanavagi agutte. (That’s good. You can’t get to know everyone in one day. It happens gradually.) She smiles and asks whether I want coffee.'
   },
   'sunday-close-quiet': {
     speaker: 'Srinivasa',
@@ -1497,7 +1497,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: 'aduu mukhya. yaavaagaluu eenaadaruu maadtirabeku antilla. He folds the newspaper and settles back into his chair.'
+    text: 'aduu mukhya. yavaglu eenaadaruu maadtirabeku antilla. He folds the newspaper and settles back into his chair.'
   },
   'sunday-close-town': {
     speaker: 'Srinivasa',
@@ -1505,7 +1505,7 @@ export const chapterOneStory: Story = {
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: 'howdu, innuu tunbaa ide. mundina vaara noodoona. He points towards the road beyond the gate. “ondu uuru andre angadigala patti maatra alla. svalpa samaya kodu.” (A town is more than a list of shops. Give it a little time.)'
+    text: 'howdu, innu tumba ide. mundina vaara noodoona. He points towards the road beyond the gate. “ondu uru andre angadigala patti matra alla. svalpa samaya kodu.” (A town is more than a list of shops. Give it a little time.)'
   },
   "thursday-market-chat": {
     "speaker": "Shopkeeper",
@@ -1513,7 +1513,7 @@ export const chapterOneStory: Story = {
     "day": "THURSDAY",
     "period": "MORNING",
     "next": "thursday-encounter",
-    "text": "He folds the empty paper bag and glances towards the road. 'male bandare ii raste svalpa gondala aagutte. The drain near the bakery always takes its time.' I ask whether the market is usually this busy. 'ivattu kadime. Friday bandare noodabeku.' He points out the shop where I can find mustard seeds, then refuses the extra coin I offer for the coriander. 'nimma ajji lekka sariyaagi idtaare. You don't need to pay twice.' I follow his directions, buy a small packet of mustard seeds from the next shop and return to the market street."
+    "text": "He folds the empty paper bag and glances towards the road. 'male bandare ii raste svalpa gondala agutte. The drain near the bakery always takes its time.' I ask whether the market is usually this busy. 'ivattu kadime. Friday bandare noodabeku.' He points out the shop where I can find mustard seeds, then refuses the extra coin I offer for the coriander. 'nimma ajji lekka sariyaagi idtaare. You don't need to pay twice.' I follow his directions, buy a small packet of mustard seeds from the next shop and return to the market street."
   },
   "friday-neighbour-note": {
     "speaker": "Narration",
@@ -1537,7 +1537,7 @@ export const chapterOneStory: Story = {
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-team-meera",
-    "text": "'No, not right beside the drain. The roots will sit in water,' Ananya says, moving one pot a little further along the wall. Meera lowers her camera. 'naanu photo tegeda meele niinu matte move maadabahudu. I need one picture before everything gets muddy.' 'You said that ten minutes ago.' 'And the light was good ten minutes ago.' Neither sounds annoyed. Ananya shifts the pot back, then leaves it there while Meera takes the photograph."
+    "text": "'No, not right beside the drain. The roots will sit in water,' Ananya says, moving one pot a little further along the wall. Meera lowers her camera. 'nanu photo tegeda mele ninu matte move maadabahudu. I need one picture before everything gets muddy.' 'You said that ten minutes ago.' 'And the light was good ten minutes ago.' Neither sounds annoyed. Ananya shifts the pot back, then leaves it there while Meera takes the photograph."
   },
   "saturday-team-meera": {
     "speaker": "Meera",
@@ -1625,7 +1625,7 @@ export const chapterOneStory: Story = {
     "day": "SUNDAY",
     "period": "MORNING",
     "next": "sunday-lakeside",
-    "text": `Ajja points across the water rather than answering immediately. A low stone step has been repaired near the reeds, and the path on the opposite bank looks wider than he remembers. 'idu hosadu. modalu male bandare illi niiru nintukolluttittu.' He explains that residents asked the local council to clear the blocked drain after several monsoon seasons. It was not a grand project: a few complaints, a site visit, and a repair that took longer than anyone expected. I ask whether he misses the older, quieter version of the place. 'svalpa. But people use it more now. A place should belong to the people who live around it.' He does not sound entirely convinced by his own answer. Then he points out a familiar tree and tells me it has survived two storms that brought down younger ones nearby.`
+    "text": `Ajja points across the water rather than answering immediately. A low stone step has been repaired near the reeds, and the path on the opposite bank looks wider than he remembers. 'idu hosadu. modalu male bandare illi neeru nintukolluttittu.' He explains that residents asked the local council to clear the blocked drain after several monsoon seasons. It was not a grand project: a few complaints, a site visit, and a repair that took longer than anyone expected. I ask whether he misses the older, quieter version of the place. 'svalpa. But people use it more now. A place should belong to the people who live around it.' He does not sound entirely convinced by his own answer. Then he points out a familiar tree and tells me it has survived two storms that brought down younger ones nearby.`
   },
   "sunday-family-tea": {
     "speaker": "Saraswathi",
@@ -1634,7 +1634,7 @@ export const chapterOneStory: Story = {
     "day": "SUNDAY",
     "period": "MORNING",
     "next": "sunday-lakeside",
-    "text": `The cart has tea, coffee and a tin of small banana fritters. Ajji asks for three teas, then changes one to coffee because Ajja has been complaining about the strength of tea all week. The vendor recognises them and asks whether the house repairs are finally finished. 'ayyo, innuu svalpa kelasa ide,' Ajji says. Their conversation moves through a leaking tap, a cousin visiting next month and the price of coconuts. I stand beside the cart holding the paper cups while Ajja searches for exact change. He eventually gives the vendor a note and waves away the coins. 'Keep it. Next time you can charge me correctly.' Ajji gives him a look that suggests this is not how exact change works. We carry the drinks towards the shade, careful not to spill them.`
+    "text": `The cart has tea, coffee and a tin of small banana fritters. Ajji asks for three teas, then changes one to coffee because Ajja has been complaining about the strength of tea all week. The vendor recognises them and asks whether the house repairs are finally finished. 'ayyo, innu svalpa kelasa ide,' Ajji says. Their conversation moves through a leaking tap, a cousin visiting next month and the price of coconuts. I stand beside the cart holding the paper cups while Ajja searches for exact change. He eventually gives the vendor a note and waves away the coins. 'Keep it. Next time you can charge me correctly.' Ajji gives him a look that suggests this is not how exact change works. We carry the drinks towards the shade, careful not to spill them.`
   },
   "sunday-family-listen": {
     "speaker": "Narration",
@@ -1717,7 +1717,7 @@ export const chapterOneStory: Story = {
     "effect": "breeze",
     "day": "FRIDAY",
     "period": "MORNING",
-    "text": "A gate clicks open next door. Ananya comes through carrying a cloth tote and a folded umbrella, speaking into her phone in a low voice. 'Yes, I saw the drawings. I'll send the revised measurements after lunch.' She ends the call when she notices us. 'Morning. School pickup done, one client call survived. Now I have exactly twelve minutes before somebody remembers they need a chart for Monday.' She glances at the plants Ajji is watering. 'ayyo, ii gida innuu badukideyaa? Good work.' She asks Ajji about the rain, exchanges two quick neighbourhood updates, then turns to leave. Her day is already moving, but she has a moment before going inside.",
+    "text": "A gate clicks open next door. Ananya comes through carrying a cloth tote and a folded umbrella, speaking into her phone in a low voice. 'Yes, I saw the drawings. I'll send the revised measurements after lunch.' She ends the call when she notices us. 'Morning. School pickup done, one client call survived. Now I have exactly twelve minutes before somebody remembers they need a chart for Monday.' She glances at the plants Ajji is watering. 'ayyo, ii gida innu badukideyaa? Good work.' She asks Ajji about the rain, exchanges two quick neighbourhood updates, then turns to leave. Her day is already moving, but she has a moment before going inside.",
     "choices": [
       {
         "label": "Ask what she is working on.",
@@ -1829,7 +1829,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: `She considers the question before answering. “I have to be deliberate about it. If I answer every message the moment it arrives, the work expands to fill the whole day.” She silences the phone and slips it into her bag. “People sometimes assume that because I work independently, I am available all the time. I am not. I try to keep a proper end to the working day, even if I do not always succeed. sanje aadmeele phoon svalpa duura idtiini.” A vendor calls to her from the next stall. She raises a finger to say she will be there in a moment. “That is one reason I like doing errands on foot. It gives me a little space between one obligation and the next.”`,
+    text: `She considers the question before answering. “I have to be deliberate about it. If I answer every message the moment it arrives, the work expands to fill the whole day.” She silences the phone and slips it into her bag. “People sometimes assume that because I work independently, I am available all the time. I am not. I try to keep a proper end to the working day, even if I do not always succeed. sanje aadmele phoon svalpa duura idtiini.” A vendor calls to her from the next stall. She raises a finger to say she will be there in a moment. “That is one reason I like doing errands on foot. It gives me a little space between one obligation and the next.”`,
     choices: [
       { label: 'Say that having a clear boundary sounds sensible.', next: 'thursday-devika-personal', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy respected Devika’s effort to keep work and private time separate.', flag: 'devika-boundary-respected' }] },
       { label: 'Let her finish her errand without keeping her.', next: 'thursday-devika-close' }
@@ -2461,7 +2461,7 @@ export const chapterOneStory: Story = {
 
   'tuesday-homecoming': {
     speaker: 'Saraswathi', background: 'veranda', day: 'TUESDAY', period: 'AFTERNOON',
-    text: `By the time I get back, the sun has shifted behind the house. Ajji is sorting vegetables on a wide steel plate, separating the good leaves from the ones that need trimming. She looks up when the gate clicks. “bandeyaa? angadiyalli ella sikkitaa?” I tell her the shopkeeper remembered her usual brand and complained about the price before I had even asked. She laughs. “avanu haagee. Every time he says the packet has become smaller. Every time he sells it to me anyway.” Ajja calls from the veranda that the shopkeeper has been saying the same thing since before the packets became small. Ajji tells him that at least the shopkeeper notices things. I put the shopping bag on the table and help her arrange the vegetables. She asks what the town felt like on foot. I describe the tea stall and the road that bends behind the junction. She listens without turning it into a quiz. “olleyadu. Slowly learn the place. You don't have to remember every road today.”`,
+    text: `By the time I get back, the sun has shifted behind the house. Ajji is sorting vegetables on a wide steel plate, separating the good leaves from the ones that need trimming. She looks up when the gate clicks. “bandeyaa? angadiyalli ella sikkitaa?” I tell her the shopkeeper remembered her usual brand and complained about the price before I had even asked. She laughs. “avanu hagee. Every time he says the packet has become smaller. Every time he sells it to me anyway.” Ajja calls from the veranda that the shopkeeper has been saying the same thing since before the packets became small. Ajji tells him that at least the shopkeeper notices things. I put the shopping bag on the table and help her arrange the vegetables. She asks what the town felt like on foot. I describe the tea stall and the road that bends behind the junction. She listens without turning it into a quiz. “olleyadu. Slowly learn the place. You don't have to remember every road today.”`,
     choices: [
       { label: 'Help Ajji finish sorting the vegetables.', next: 'tuesday-homecoming-kitchen' },
       { label: 'Sit with Ajja and tell him about the tea stall.', next: 'tuesday-homecoming-veranda' }
@@ -2494,7 +2494,7 @@ export const chapterOneStory: Story = {
     day: 'TUESDAY',
     period: 'EVENING',
     next: 'wednesday-morning',
-    text: `I help Ajji carry the plates in and place the water jug near the end of the table. She checks the arrangement once, then leaves it alone. “saaku, chennaagide. Nobody is coming to inspect it.” Ajja comes in with the newspaper folded under his arm and asks whether the table has passed the test. “nimma paper oodi. Dinner will get cold,” she tells him.
+    text: `I help Ajji carry the plates in and place the water jug near the end of the table. She checks the arrangement once, then leaves it alone. “saaku, chennagide. Nobody is coming to inspect it.” Ajja comes in with the newspaper folded under his arm and asks whether the table has passed the test. “nimma paper oodi. Dinner will get cold,” she tells him.
 
 We eat without trying to turn the day into a report. Ajji asks whether getting around the places I stopped along the lane felt manageable. I say I am beginning to recognise the turns, though I would still get lost if someone gave me directions too quickly. Ajja says that is how he knows I am learning: I have stopped pretending I remember every road. Ajji asks what I would like to see next, then adds that there is no need to decide tonight. The question is left open while they talk about tomorrow's vegetables and a neighbour who has promised to return a container.
 
@@ -2526,7 +2526,7 @@ I put away the things I brought back from the shop and straighten the few items 
   },
   'wednesday-homecoming': {
     speaker: 'Srinivasa', background: 'living-room', day: 'WEDNESDAY', period: 'NIGHT',
-    text: `Dinner is nearly finished when Ajja asks whether I found the green strip behind the houses as quiet as people say. I tell him about the path bending towards the flowering hedge and how the traffic fades behind the trees. Ajji asks whether I enjoyed having somewhere green so close to the houses. I say I did; it was nice to find a place people use without making a big occasion of it. Ajja nods. “adee chennaagide. It's good having somewhere nearby to walk when you need a bit of air.” He asks whether I noticed how people use the path at different times; I say I only saw a little. The conversation moves to the weather, then to whether the back gate needs oiling. Nothing is announced as important, but I find myself listening more carefully than I expected.`,
+    text: `Dinner is nearly finished when Ajja asks whether I found the green strip behind the houses as quiet as people say. I tell him about the path bending towards the flowering hedge and how the traffic fades behind the trees. Ajji asks whether I enjoyed having somewhere green so close to the houses. I say I did; it was nice to find a place people use without making a big occasion of it. Ajja nods. “adee chennagide. It's good having somewhere nearby to walk when you need a bit of air.” He asks whether I noticed how people use the path at different times; I say I only saw a little. The conversation moves to the weather, then to whether the back gate needs oiling. Nothing is announced as important, but I find myself listening more carefully than I expected.`,
     autoChoice: 0,
     choices: [
       { label: 'Ask Ajji about the old path she used to walk.', next: 'wednesday-homecoming-memory' },
@@ -2552,7 +2552,7 @@ I put away the things I brought back from the shop and straighten the few items 
   },
   'thursday-homecoming-kitchen': {
     speaker: 'Saraswathi', background: 'living-room', day: 'THURSDAY', period: 'NIGHT', next: 'friday-morning',
-    text: `She explains that the batter should be thick enough to hold its shape but loose enough to spread without a fight. I ask whether she measures anything. “anubhavadinda gottaagutte. You learn by doing it.” She tells me that the first time she made it after marriage, she added too much water and tried to fix it by adding more rice flour. The result was heavy enough to qualify as a building material. Ajja, without looking up, says he remembers. “You ate it,” she replies. “I was being supportive.” She laughs and tells me not to use him as a reliable witness. Then she gives me a small container to hold while she finishes the preparation. It is not a lesson with a beginning and an end. It is simply how the kitchen works when someone is willing to stand nearby.`
+    text: `She explains that the batter should be thick enough to hold its shape but loose enough to spread without a fight. I ask whether she measures anything. “anubhavadinda gottagutte. You learn by doing it.” She tells me that the first time she made it after marriage, she added too much water and tried to fix it by adding more rice flour. The result was heavy enough to qualify as a building material. Ajja, without looking up, says he remembers. “You ate it,” she replies. “I was being supportive.” She laughs and tells me not to use him as a reliable witness. Then she gives me a small container to hold while she finishes the preparation. It is not a lesson with a beginning and an end. It is simply how the kitchen works when someone is willing to stand nearby.`
   },
   'thursday-homecoming-neighbour': {
     speaker: 'Srinivasa', background: 'veranda', day: 'THURSDAY', period: 'NIGHT', next: 'friday-morning',
