@@ -405,6 +405,7 @@ test('duplicate-destination dialogue prompts are narrated instead of shown as lo
     ['tuesday-shop', 'tuesday-shop-chat', /nanage angadi ashtu nenapilla/i],
     ['wednesday-meera-hello', 'wednesday-meera-work', /I tell her I’m staying with Srinivasa and Saraswathi/i],
     ['thursday-devika-hello', 'thursday-devika-intro', /I tell her it looked important/i],
+    ['thursday-devika-intro', 'thursday-devika-chat', /Howdu, avara maneyallee iddiini/i],
     ['friday-call-appa', 'saturday-morning', /pass on his regards and try to enjoy the time instead of rushing/i]
   ];
   for (const [id, next, response] of cases) {
