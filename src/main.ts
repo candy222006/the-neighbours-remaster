@@ -74,7 +74,7 @@ import { getSpreadsheets, saveSpreadsheets, createSpreadsheetId, getCellDisplay,
 import { createComputerEmailId, deleteComputerEmail, getComputerEmails, MAX_EMAIL_ADDRESS, MAX_EMAIL_BODY, MAX_EMAIL_SUBJECT, moveComputerEmail, saveComputerEmails, updateComputerEmail, type ComputerEmail, type MailFolder } from './world/computer-email';
 import { BAKERY_PRODUCTS, getBakeryCustomerPresence, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase, type BakeryProduct } from './world/bakery';
 import { PHARMACY_PRODUCTS, getPharmacyStockRemaining, recordPharmacyPurchase } from './world/pharmacy';
-import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
+import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining } from './world/market';
 import { CAFE_PRODUCTS, CAFE_SEATS, getCafeCustomerPresence, getCafeProduct, getCafeStockRemaining, recordCafePurchase } from './world/cafe';
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
 import type { PersonalActivityEvent } from './world/personal-activities';
