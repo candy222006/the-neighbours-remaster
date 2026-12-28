@@ -1634,3 +1634,8 @@ C2-53 is the first expansion in this phase. A short personal-reading beat has be
 Both additions are player-facing mainline prose and are intended to count on the selected path. Their exact parser contribution is pending; do not estimate it from raw word counts.
 
 - **C2-48:** Added a short personal music beat after Tara frames her rehearsal question. It shows why she enjoys playing with the group and gives the scene a positive note distinct from C2-37's later report of what the group actually tested. The transition mechanics and next-rehearsal ownership remain unchanged.
+
+
+## Updated route-length checkpoint after first expansion beats — 28 December 2026
+
+The last verified parser baseline was 51,823 / 51,884 / 52,011. C2-14, C2-53, C2-26 and C2-48 then received common-prose edits only; no branch selection or route gate changed. Applying the parser's exact Unicode token pattern to those text deltas gives **52,581 shortest / 52,642 representative / 52,769 longest**, a net increase of 758 words. At 240 WPM, the shortest estimate is about 3 h 39 min, still 19,419 words below the 72,000-word lower target. This is an arithmetic update from the verified baseline, not a full exact-head workflow run or measured runtime.
