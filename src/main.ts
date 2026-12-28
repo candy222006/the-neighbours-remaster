@@ -23,7 +23,7 @@ import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhon
 import { getDailySocialExchange } from './world/social-dialogue';
 import { canJoinAmbientConversation, resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
-import { copyForwardSaveSlots } from './world/save-slots';
+import { copyForwardSaveSlots, writeSaveSlot } from './world/save-slots';
 import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
 import { getPublicPlaceCrowdSummary } from './world/public-place-crowds';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
@@ -2406,19 +2406,30 @@ function startDialogueText(text: string, beatId: string): void {
   typingTimer = window.setTimeout(revealNext, delays[textSpeed]);
 }
 
-function save(quiet = false): void {
+function save(quiet = false): boolean {
   try {
     state.version = 11;
     state.savedAt = Date.now();
     state.activeNeighbourVisit = getNeighbourHomeVisitSnapshot(activeNeighbourVisit);
-    localStorage.setItem(slotStorageKey(activeSlotId), JSON.stringify(state));
-    localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
+    const stored = writeSaveSlot(
+      localStorage,
+      slotStorageKey(activeSlotId),
+      ACTIVE_SLOT_KEY,
+      activeSlotId,
+      JSON.stringify(state)
+    );
+    if (!stored) {
+      if (!quiet) toast('Saving is unavailable in this browser.');
+      return false;
+    }
     $('#active-slot-indicator').textContent = activeSlotId.toUpperCase();
     $('#settings-slot-note').textContent = 'ACTIVE SAVE · ' + activeSlotId.toUpperCase();
     $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
     if (!quiet) toast('Saved to ' + activeSlotId.toUpperCase() + '.');
+    return true;
   } catch {
     if (!quiet) toast('Saving is unavailable in this browser.');
+    return false;
   }
 }
 
@@ -2916,24 +2927,36 @@ function openSaveSlots(mode: SaveSlotMode): void {
 }
 
 function saveToSlot(id: string): void {
+  const previousSlotId = activeSlotId;
   activeSlotId = id;
-  save(true);
+  if (!save(true)) {
+    activeSlotId = previousSlotId;
+    toast('Could not save there. Your previous active slot is unchanged.');
+    return;
+  }
   $('#save-slots-modal').hidden = true;
   toast('Current story saved to ' + id.toUpperCase() + '.');
 }
 
 function loadSlot(id: string): void {
-  const raw = localStorage.getItem(slotStorageKey(id));
+  let raw: string | null;
+  try {
+    raw = localStorage.getItem(slotStorageKey(id));
+  } catch {
+    toast('That save slot could not be read in this browser.');
+    return;
+  }
   if (!raw || !restoreSave(raw)) {
     toast('That save slot could not be loaded.');
     return;
   }
   activeSlotId = id;
-  localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
-  save(true);
+  const refreshed = save(true);
   $('#save-slots-modal').hidden = true;
   begin(true);
-  toast('Loaded ' + id.toUpperCase() + '.');
+  toast(refreshed
+    ? 'Loaded ' + id.toUpperCase() + '.'
+    : 'Loaded ' + id.toUpperCase() + ', but autosaving is unavailable in this browser.');
 }
 
 function startNewGameInSlot(id: string): void {
@@ -2943,10 +2966,12 @@ function startNewGameInSlot(id: string): void {
   selectedHomeHotspot = null;
   $('#home-exploration-modal').hidden = true;
   state = freshState();
-  save(true);
+  const stored = save(true);
   $('#save-slots-modal').hidden = true;
   begin(true);
-  toast('New story started in ' + id.toUpperCase() + '.');
+  toast(stored
+    ? 'New story started in ' + id.toUpperCase() + '.'
+    : 'New story started, but it could not be saved in this browser.');
 }
 
 function relationshipLabel(key: CharacterKey): string {
