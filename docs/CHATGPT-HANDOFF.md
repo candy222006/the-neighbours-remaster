@@ -2566,3 +2566,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - The audit is recorded in `docs/CHAPTER-2-MAINLINE-EXPANSION.md`. No route, choice, cast, schedule, flag, task or system changed.
 - No workflow run is currently associated with documentation head `cba89333c6fc688f7e72a5aa650272b89c31fb26`; the latest verified screenplay-bearing baseline remains #2962, not this head. Do not claim exact-head verification.
 - Continue Chapter Two only. Next work should identify a genuinely new relationship or lived-character beat elsewhere in the existing cast, not add filler to the four reviewed scenes. No Chapter Three, systems work, Mira coordination unless she communicates first, merge/rebase or APK packaging.
+
+
+## Latest screenplay checkpoint — 28 December 2026 (C2-46 Ananya family beat)
+
+- Added a brief offscreen family interaction to C2-46: one of Ananya's children asks about the existing school-model bridge; Ananya responds with a small joke and says she will look when she gets home. This uses the already established children's science-model thread and gives Ananya a domestic moment separate from her client work.
+- No named NPC, choice, flag, schedule, relationship milestone, system or Candy responsibility was added. Existing client follow-through and Candy's personal-room exchange remain.
+- Screenplay commit: `c5724f8a8d74785e01ff26d33332f8f97bd89ce6`. Expansion plan updated. Exact-head parser and CI verification pending; previous 52,581 / 52,642 / 52,769 remains an arithmetic estimate from the older prose-only batch and is not current after this screenplay edit.
+- PR #283 remains open/draft/unmerged. Chapter Two only; no Chapter Three, systems work, Mira coordination, merge/rebase or APK packaging.
