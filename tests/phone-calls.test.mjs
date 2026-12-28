@@ -69,7 +69,7 @@ test('phone home screen launches every existing app and provides a return-home t
   const homeEnd = main.indexOf('function renderPhone(): void', homeStart);
   assert.ok(homeStart >= 0 && homeEnd > homeStart, 'phone home renderer is a distinct function');
   const homeRenderer = main.slice(homeStart, homeEnd);
-  for (const app of ['messages', 'private', 'calls', 'feed', 'contacts', 'calendar', 'notifications', 'plans', 'camera', 'gallery']) {
+  for (const app of ['messages', 'private', 'calls', 'feed', 'contacts', 'calendar', 'notifications', 'plans', 'camera', 'gallery', 'shared']) {
     assert.match(homeRenderer, new RegExp("id: '" + app + "'"));
   }
   assert.match(main, /activePhoneTab = app\.id/);

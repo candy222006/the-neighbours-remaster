@@ -68,8 +68,8 @@ test('computer notes enforce collection and field limits while rejecting malform
 
 test('player-created computer files preserve multiple documents, Unicode and long text', () => {
   const files = [
-    { id: 'file-one', name: 'monsoon-notes.txt', content: 'ಮಳೆ 🌧️ '.repeat(100), updatedAt: 123 },
-    { id: 'file-two', name: 'project-outline.md', content: 'A saved project thought. '.repeat(40), updatedAt: 456 }
+    { id: 'file-one', name: 'monsoon-notes.txt', content: 'ಮಳೆ 🌧️ '.repeat(100), folder: 'References', updatedAt: 123 },
+    { id: 'file-two', name: 'project-outline.md', content: 'A saved project thought. '.repeat(40), folder: 'Projects', updatedAt: 456 }
   ];
   const flags = computer.replaceComputerUserFiles(['unrelated-flag'], files);
   assert.equal(flags.filter(flag => flag.startsWith('computer-files:v1:')).length, 1);
@@ -85,6 +85,7 @@ test('player-created computer files enforce limits and ignore malformed data', (
   const restored = computer.getComputerUserFiles(flags);
   assert.equal(restored.length, computer.MAX_COMPUTER_USER_FILES);
   assert.equal(restored[0].name, 'File 0');
+  assert.equal(restored[0].folder, 'Unfiled');
   assert.equal(restored[0].content.length, computer.MAX_COMPUTER_USER_FILE_CONTENT_LENGTH);
   assert.deepEqual(computer.getComputerUserFiles(['computer-files:v1:not-valid-base64']), []);
 });
@@ -114,4 +115,16 @@ test('computer email state is retained and not truncated by save restoration', a
   assert.ok(main.includes("flag.startsWith('computer-email-state:')"));
   const retainedFlagsLine = main.split('\n').find(line => line.includes('const retainedFlags ='));
   assert.ok(retainedFlagsLine?.includes("flag.startsWith('computer-email-state:')"));
+});
+
+test('personal computer files retain folder names and migrate legacy files to Unfiled', () => {
+  const files = Array.from({ length: computer.MAX_COMPUTER_USER_FILES }, (_, index) => ({
+    id: 'folder-file-' + index, name: 'file-' + index + '.txt', content: 'content',
+    folder: 'Folder ' + index, updatedAt: index
+  }));
+  const flags = computer.replaceComputerUserFiles(['keep'], files);
+  assert.ok(flags.includes('keep'));
+  assert.deepEqual(computer.getComputerUserFiles(flags).map(file => file.folder), files.map(file => file.folder));
+  const legacy = computer.replaceComputerUserFiles([], [{ id: 'legacy', name: 'old.txt', content: 'old content', updatedAt: 1 }]);
+  assert.equal(computer.getComputerUserFiles(legacy)[0].folder, 'Unfiled');
 });
