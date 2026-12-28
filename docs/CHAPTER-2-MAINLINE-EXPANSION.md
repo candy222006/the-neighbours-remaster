@@ -1,3 +1,14 @@
+## C2-61 Meera photo-essay editorial progression — 28 December 2026
+
+Selectively integrated the strongest distinct beat from the archived C2-63 continuation into the existing C2-61 home visit. Meera tests the bus-shelter print in two positions, recognises that it works as a visible pause rather than a conclusion, checks that the photographs were taken on different days, and writes *Between showers* as a provisional working title. The sequence remains her own and is not presented as a chronological record or a finished publication.
+
+C2-63 is now explicitly archived source material, not a separate Chapter Two encounter. Its sequencing/title beat is integrated; do not schedule a second Meera home visit without a new window and duplication review.
+
+- Screenplay commit: `d23aadfc1718558f4d64d372c1468cb571aa2073`.
+- Added **150 tokens** of common player-facing prose under the committed parser tokenizer. Arithmetic route estimate: **49,798 / 49,859 / 49,986** shortest/representative/longest. Shortest remains **22,202 words** below the 72,000-word floor. This is a tokenizer-based arithmetic update, not a fresh parser execution or measured runtime.
+
+---
+
 ## C2-01 shared-character texture — 28 December 2026
 
 Added a short, presence-gated group moment for the route where Ananya, Meera and Devika are all already known to Candy and present. A gust catches Ananya's sketchbook; Meera steadies the page and Devika holds her folder down. Their brief joke gives the three a natural moment of familiarity before the shared-space discussion. It does not pre-empt C2-01's first actual conversation about the square, add a new decision, or assign Candy a role.
