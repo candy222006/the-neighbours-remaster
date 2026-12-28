@@ -4903,11 +4903,15 @@ If Ananya's design work was part of my time here, her sketches have made me look
 
 **C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:**
 
+**C2-57 family-call callback — include only if Candy attended C2-57; otherwise omit this paragraph:**
+
+If I spoke with Amma and Nandini on the call, I remember that Nandini was comparing the course with the time she actually had, not deciding from the description alone. She had not enrolled, and I do not assume that she has now. The decision remains hers.
+
 If I visited Ananya for the client-room follow-up, I remember that the client tried moving the chair before waiting for a finished drawing. The route became easier to use, but the corner still needed a lighting check. Ananya left that next decision with the people who live in the room; the project was not finished just because one adjustment helped.
 
 I do not need to turn every conversation into a lesson. Some were simply pleasant; others were awkward for a moment and then passed. Some people were busy, while others had time to sit and talk. Nobody has become a different person because I spent two weeks nearby, and I have not become responsible for keeping the town in motion.
 
-A few things remain unsettled, but that does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not. The square may look slightly different next time I pass. The bakery will make another batch. Ajja will decide whether to take the lake path or the other side. Nandini will keep thinking about her course. Meera will choose what to photograph. Devika will return to the work she set aside. Their lives do not wait for a chapter to end.
+A few things remain unsettled, but that does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not. The square may look slightly different next time I pass. The bakery will make another batch. Ajja will decide whether to take the lake path or the other side. Nandini will make her own decisions about what comes next. Meera will choose what to photograph. Devika will return to the work she set aside. Their lives do not wait for a chapter to end.
 
 The house is quiet. I can hear movement from the kitchen and the faint sound of the newspaper being folded. The morning has begun without ceremony.
 
