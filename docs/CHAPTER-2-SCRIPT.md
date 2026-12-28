@@ -824,51 +824,27 @@ He smiles at the memory, then looks back at the newspaper.
 
 The longer stay changes that. It does not mean Candy has become a local authority. It means he has time to notice that the same place can belong to different routines, none of which are visible all at once.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Ajja asks what I saw. I tell him about the woman who had to turn sideways when the cyclist stopped near the bend, and the man who moved his bag so she could pass. I say I do not know whether it happens often or what either person thought.
 
-- **Tell him exactly what happened, without adding a conclusion.**  
-  **CANDY:** She had to turn sideways when the cyclist stopped near the bend. I don't know if it happens often.  
-  **AJJA:** That's a useful thing to tell the residents. They can decide whether they need to look again.  
-  Ajja says that if someone asks him about the bench, he will describe his own use of it rather than arguing that the current position works for everyone. The two accounts can sit beside each other without one cancelling the other.
+**AJJA:** That's enough to start. You can describe what happened without deciding whether it proves the bench is wrong.
 
-- **Ask whether he would miss the bench if it moved.**  
-  **CANDY:** You use it after your walk. Would you be disappointed if it changed position?  
-  **AJJA:** A little. I would find another place to sit. I can like it here and still listen to someone who needs more room.  
-  He considers where he might sit instead. The low wall is too exposed in the afternoon, but the lake has another shaded stretch. He has not decided that he wants the bench moved; he is simply separating his preference from a demand.
+I ask whether he would miss the bench if it moved. He says he would, a little. He likes the shade there after his walk, but he could find another place to sit. The low wall is too exposed in the afternoon; there is another shaded stretch near the lake. He has a preference, not a demand.
 
-- **Suggest checking the same spot at a busier hour.**  
-  **CANDY:** It looked fine when I first passed. Maybe the same spot feels different later.  
-  **AJJA:** Then we should not decide from the quiet hour alone.  
-  He says the square is busier after school, but he does not promise to go and inspect it. He has his own routine and does not need to turn it into a duty. If he happens to pass later, he may notice. Someone else may have a better view of that hour.
-- **Tell him both people seemed able to use the space, but not in the same way.**  
-  **CANDY:** The man could sit there. The woman could pass once he moved his bag. I don't know if either of them thought about it.  
-  **AJJA:** That is a fair description. You don't need to turn every difference into a problem. You only need to remember that a place can work differently for two people at the same time.  
-  He says the residents should be careful not to treat one person's comfortable use as proof that everyone has enough room. The same is true in reverse: one awkward moment does not prove that the whole arrangement has failed.
+**CANDY:** Would you want the residents to check the same spot at a busier hour?
 
-I tell him about the man who sat on the bench and moved his bag when someone approached. Ajja nods.
+**AJJA:** Yes. We shouldn't decide from the quiet hour alone. But I won't turn my walk into an inspection. If I happen to pass later, I may notice something. Someone who uses the square at that hour may have a better view than I do.
 
-**AJJA:** That is another part of it. The seat was useful to him. The path was still usable for the woman. They both made a small adjustment.
-
-He asks whether either person seemed annoyed. I say I couldn't tell. They did not speak, and I don't know what either of them thought.
-
-**AJJA:** Good. Then don't add a feeling for them. You can describe what you saw without deciding what they meant.
-
-He says that people often describe a place by the thing they were doing there. Someone who sat comfortably may say the bench works. Someone who had to turn sideways may say it gets in the way. Both accounts can be true. The question is whether the arrangement gives people enough room to do what they came to do, and whether the same arrangement changes at a different hour.
+He says the two accounts can both be true. The man could sit comfortably, and the woman could still have to change direction when the path narrowed. One awkward moment does not prove the whole arrangement has failed; one comfortable moment does not prove it works for everyone.
 
 I ask whether he would move the bench if he were deciding alone.
 
-**AJJA:** If I were deciding alone, I would put it where I like it. That is exactly why I shouldn't decide alone.
+**AJJA:** If I decided alone, I would put it where I like it. That's exactly why I shouldn't decide alone.
 
-He says he has a preference, not a complete picture. The residents will need to hear from people who use the square at different times, and even then they may not agree on every detail. A small trial can show them what to look at; it cannot promise that one position will suit everyone.
+He says that if a resident asks, he will describe his own use of the bench rather than claiming to speak for everyone. The residents can listen to different accounts without making one cancel the other. I tell him I am not sure I have enough experience to offer an opinion yet.
 
-- **Say you would rather not offer an opinion yet.**  
-  **CANDY:** I have only seen a small part of the day.  
-  **AJJA:** That's all right. You can live here without becoming the person who has an answer for every corner.  
-  Ajja says there is no deadline for Candy to have an opinion. Listening to the residents later may give him a clearer picture, or he may decide that the question is theirs to settle.
+**AJJA:** That's all right. You can live here without becoming the person who has an answer for every corner.
 
-Whichever answer I give, Ajja does not turn it into an assignment. He does not ask me to inspect the square again, take measurements or report back. If a resident asks him what he thinks, he will say that he likes the bench where it is in the morning. He will not claim that his routine is the only one that matters.
-
-He folds the newspaper again and asks whether I want to walk with him another day. He usually takes the lake route on Monday, Wednesday, Friday and Sunday afternoons. He says I can join him if I feel like it; he will not wait at the door if I have other plans.
+He asks whether I want to join him on another lake walk. He usually goes Monday, Wednesday, Friday and Sunday afternoons, but he will not wait at the door if I have other plans.
 
 **AJJA:** We can walk without discussing the square, you know.
 
@@ -876,9 +852,10 @@ I say that sounds possible.
 
 **AJJA:** Good. I was beginning to think every conversation this week would be about that bench.
 
-He returns to his paper. I leave him to it and step into the veranda. The lane has grown louder. A delivery scooter pauses outside a gate; somebody calls from one house to another. The square is no longer visible from here, but I can still picture the woman adjusting the bags to get past the cyclist.
+He returns to his paper. I leave him to it and step into the veranda. The lane has grown louder. A delivery scooter pauses outside a gate; somebody calls from one house to another. The square is no longer visible from here, but I can still picture the woman adjusting her bags to get past the cyclist.
 
 The observation remains small. It has not become a complaint, a measurement or a decision. It gives the residents a reason to look again, and gives me a first glimpse of how differently a familiar place can be experienced.
+
 
 **Continuity and consequence:** Preserve the chosen response as a light narrative callback, not a gate on later scenes. Ajja's stated preference for the bench remains true regardless of Candy's choice. No branch should imply that Ajja witnessed the morning incident or that he has agreed to inspect the square. His optional lake walk is an invitation, not a mandatory follow-up.
 
@@ -911,23 +888,14 @@ The person who stopped beneath the tree has already moved on. The square has not
 
 I think about how a drawing might show a bench, a path and a tree as separate objects. It might not show the person who stops for twenty seconds, or the person who waits for someone without wanting to sit. Those moments are not dramatic enough to become a formal activity, but they are still part of how a public place works.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I remain beneath the tree for another minute. The shade moves slowly across the paving. The open edge is useful without another seat being placed there: someone can wait for a call, adjust a bag or lean against the low wall without standing in the walking line.
 
-- **Keep the shaded edge available rather than adding another seat.**  
-  The open area can be useful without being assigned a permanent function. People can pause there without being forced into the walking line. The square does not need another object to justify the space.
+I consider whether the bench could move slightly. It might make the tree-side space feel less crowded, but it could also change how much shade reaches the seat. I do not know which trade-off would matter more at another hour. The square is too small to accommodate every use perfectly, but that does not mean every open patch needs a fixed purpose.
 
-- **Consider moving the bench slightly so the tree-side space feels less crowded.**  
-  It may help one approach, but the other side still needs to be checked. This is an option, not a decision. A small movement could also change where the shade falls on the seat.
+A person approaches the bench, looks at it, then chooses the low wall instead. The bench is not the only place to stop, and the low wall is not always the best one. The square offers a few possibilities, each with its own limits.
 
-- **Make room for a brief pause as well as a place to sit.**  
-  The design should not make every person who stops feel as though they are obstructing someone else. A person waiting for a call to connect or adjusting a bag should be able to step aside without needing a designated waiting area.
+I leave without deciding what should be moved. The residents may later choose to keep the edge clear, adjust the bench or leave the arrangement as it is. A quiet evening has given me another way to look at the space, not a final recommendation.
 
-- **Accept that the square is too small to accommodate every use.**  
-  The aim is not to promise everything, but to understand the trade-offs before the residents settle on an arrangement. A place can be useful without being perfect for every person at every hour.
-
-I remain beneath the tree for another minute. The shade moves slowly across the paving. A person approaches the bench, looks at it, then chooses the low wall instead. The bench is not the only place to stop, and the low wall is not always the best one. The square offers a few possibilities, each with its own limits.
-
-I leave without deciding what should be moved. The open edge can remain useful without being assigned a permanent purpose. The residents may later decide to keep it clear, adjust the bench or leave the arrangement as it is. I do not need to turn one quiet evening into a final recommendation.
 
 **Continuity and consequence:** This is a Candy-only observation. It must not create a new seat, a designated waiting area or a new NPC encounter. The selected perspective may be recalled in later scenes, but it does not determine the residents' final arrangement.
 
@@ -1022,45 +990,39 @@ He smiles slightly.
 
 **BASAVARAJ:** And if you are not sure, ask. Nobody is giving marks for knowing every lane.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+I ask Basavaraj how someone should choose a route when they do not know the area well.
 
-- **Ask how to choose when you do not know the area.**  
-  **CANDY:** If I don't know the roads, what should I tell someone when I ask for directions?  
-  **BASAVARAJ:** Tell them what matters. Are you carrying something? Do you want the easiest turn? Do you need to reach a particular entrance? Asking only for the shortest way leaves out the important part.  
-  He turns the receipt over and writes three small reminders: *destination, what you're carrying, what you want to avoid*. It is not a formal checklist. It is just a way to remember what to mention.
+**CANDY:** If I don't know the roads, what should I tell someone when I ask for directions?
 
-- **Say you usually prefer the route that feels familiar.**  
-  **CANDY:** I think I would take a road I recognise, even if it is a little longer.  
-  **BASAVARAJ:** That's sensible. A known turn can make a journey feel simpler. Just learn one alternative before you need it.  
-  He points out the landmark at the lane entrance and the wider turn near the market. He says knowing an alternative does not mean abandoning the route that feels comfortable.
+**BASAVARAJ:** Tell them what matters. Where are you going? Are you carrying something? Is there a turn you want to avoid? Do you need a particular entrance? Asking only for the shortest way leaves out the important part.
 
-- **Say you would rather take the longer route if it is less crowded.**  
-  **CANDY:** I don't mind spending a few extra minutes if I don't have to squeeze through traffic.  
-  **BASAVARAJ:** That can be a good trade. But a quiet road is not automatically easier at every hour. Walk it once in daylight. Then you know what you are choosing.  
-  He mentions that a road can feel peaceful in the morning and become busy when deliveries arrive. He does not tell me to avoid it; he says to learn its rhythm before relying on it.
+He turns the receipt over and writes three small reminders: *destination, what you're carrying, what you want to avoid*. It is not a formal checklist. It is a way to remember what to mention before somebody points down a road.
 
-- **Admit that you have been following other people rather than choosing your own way.**  
-  **CANDY:** Most of the time I just follow whoever seems to know where they're going.  
-  Basavaraj does not tease me. **BASAVARAJ:** Following someone once can teach you a route. Making the return journey deliberately is how it becomes familiar. There is no shame in asking for directions.  
-  He says that when he was learning the town, he also remembered roads by the places where he had to slow down, not only by street names.
+I tell him I usually prefer a route I recognise, even if it takes a little longer.
 
-He folds the receipt and offers it to me if I want it. I can keep it, leave it on the table or hand it back. He does not insist that I take it. If I keep it, it becomes a small reminder of the two routes; if I leave it, he tucks it into his pocket with the other scraps he uses for quick notes.
+**BASAVARAJ:** That's sensible. A known turn can make a journey feel simpler. Just learn one alternative before you need it.
 
-Before he puts the receipt away, he asks where I would send someone who had just arrived in town and wanted to find the grandparents' house.
+He points out the landmark at the lane entrance and the wider turn near the market. He says a road can feel quiet in the morning and become busy when deliveries arrive. A familiar route is useful, but it helps to know what changes around it.
 
-I start with the tea stall and the turn near the junction. Then I mention the bakery, but I am not sure whether I should send them past it or tell them to turn before it.
+I say I would rather take a longer road if it meant avoiding a crowded turn.
 
-**BASAVARAJ:** You know the route when you are walking it. Explaining it is a different thing.
+**BASAVARAJ:** That can be a good trade. But a quiet road is not automatically easier at every hour. Walk it once in daylight. Then you know what you're choosing.
 
-He asks me to imagine the person is standing on the main road and cannot see the tea stall. I try again. I describe the shopfront, the turning and the gate. I give too many details and lose the direction halfway through.
+He does not tell me which route to prefer. He says that when he was learning the town, he remembered roads by the places where he had to slow down, not only by street names. Following someone once can teach a route; making the return journey deliberately is how it becomes familiar. There is no shame in asking for directions again.
+
+Before he puts the receipt away, he asks where I would send someone who had just arrived in town and wanted to find my grandparents' house. I start with the tea stall and the turn near the junction. Then I mention the bakery, but I am not sure whether I should send them past it or tell them to turn before it.
+
+**BASAVARAJ:** You know the route when you're walking it. Explaining it is a different thing.
+
+He asks me to imagine the person standing on the main road, unable to see the tea stall. I try again. I describe the shopfront, the turning and the gate. I give too many details and lose the direction halfway through.
 
 Basavaraj listens, then asks which landmark the person would notice first.
 
 I say the bakery sign.
 
-**BASAVARAJ:** Good. Start there. One landmark they can see, then the next turn. Don't give them every wall and every gate. They will be looking at the road, not trying to remember your whole speech.
+**BASAVARAJ:** Good. Start there. One landmark they can see, then the next turn. Don't give them every wall and every gate. They'll be looking at the road, not trying to remember your whole speech.
 
-He sketches a simpler line on the back of the receipt. The bakery, the turn, the grandparents' lane. He adds a small mark for the gate.
+He sketches a simpler line on the back of the receipt: the bakery, the turn, the grandparents' lane and a small mark for the gate.
 
 **BASAVARAJ:** If they reach the bakery, they can ask again. You don't have to guide them all the way from here.
 
@@ -1070,15 +1032,16 @@ I look at the drawing. It is almost embarrassingly simple. I had been trying to 
 
 **BASAVARAJ:** That's common. We give directions from inside our own head. The other person is standing somewhere else.
 
-He tears the receipt along the fold and gives me the small sketch if I want it. If I decline, he keeps it beside his other notes. Either way, he does not make the sketch a test of whether I have learned the town.
+He offers me the sketch. I take it, fold it once and put it in my pocket. It is not a test of whether I have learned the town; it is just a useful reminder for the next time someone asks.
 
-The conversation moves away from directions. Basavaraj asks whether I have found a place in town where I like to pause. I mention the tea stall, or say I have not decided yet. He says the tea is good when the kettle has just been filled, but the stall gets noisy once the school traffic passes. He prefers the quieter stretch before the next rush.
+The conversation moves away from directions. Basavaraj asks whether I have found a place in town where I like to pause. I mention the tea stall, though I have not decided whether I prefer the morning or evening crowd. He says the tea is good when the kettle has just been filled, but the stall gets noisy once the school traffic passes. He prefers the quieter stretch before the next rush.
 
 A customer comes to the counter and asks for a tea parcel. Basavaraj turns to help. I finish my drink without feeling that I have to keep the conversation going.
 
 As I leave, the road divides around a parked delivery vehicle. One person waits; another takes the wider side. Neither route is universally right. They make a small adjustment and continue.
 
 The town is beginning to feel less like a map I have to memorise and more like a set of places connected by reasons. I do not know every road yet. I know a little more about how to choose one.
+
 
 **Continuity and consequence:** The chosen response may be recalled if Candy later asks for directions, but it must not unlock or block destinations. Basavaraj's receipt sketch is an optional keepsake, not a required inventory item. Basavaraj is present only in the Tuesday-morning tea-stall window; do not reuse this conversation as proof that he is available at another time.
 
@@ -1131,38 +1094,32 @@ A cyclist passes, followed by two people walking in the opposite direction. Meer
 
 **MEERA:** I can take another one from the same place. If the bench moves, the difference will be visible. If it doesn't, that is useful to know too.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
+Meera asks whether I think she should keep the camera in the same position if she returns after the trial has been running for a while. I say that a fixed viewpoint and a clear date-and-time note would let people compare the physical arrangement without guessing when the photograph was taken.
 
-- **Recommend a fixed viewpoint and a clear date-and-time note.**  
-  **CANDY:** If you take the same view again later, people can compare the layout without guessing when the picture was made.  
-  **MEERA:** That gives the photographs a fair purpose. They can show what changed, not tell people what to think about it.  
-  She writes the camera position, time and weather in her notebook. She keeps the frame wide enough to show the walking route, even if the bench is not the most attractive part of the composition.
+**MEERA:** That gives the photographs a fair purpose. They can show what changed, not tell people what to think about it.
 
-- **Suggest asking before including anyone recognisable.**  
-  **CANDY:** If someone is part of the picture, they should be able to say no without having to explain why.  
-  **MEERA:** Yes. And agreeing to the photograph can't be treated as agreeing with the trial. I'll keep those questions separate.  
-  She marks the second photograph as private for now. If she wants to use a recognisable person later, she will explain where the image may appear and ask directly. A casual smile or a lack of objection will not count as permission.
+I add that anyone recognisable in a frame should be asked before the image is used, and that agreeing to a photograph should not be treated as agreeing with the trial itself.
 
-- **Say the camera can stay away from the residents' discussion.**  
-  **CANDY:** They can decide what they think without needing a photograph of every conversation.  
-  **MEERA:** True. I can document the physical arrangement without recording the discussion. I don't need to turn every moment into a picture.  
-  She decides to take only the empty layout frame today. The residents can speak for themselves; the camera does not need to sit between them.
+**MEERA:** Yes. Those are two different questions. I can ask someone whether they are comfortable being photographed, but I can't turn that into approval of the layout.
 
-- **Ask whether the second photograph is worth keeping if the person cannot be identified.**  
-  Meera studies it again. **MEERA:** Maybe for my private notes. If I share it, I still need to think about whether the person would recognise themselves and whether the image suggests something I cannot know.  
-  She keeps it in her private working folder, without marking it for the final selection. It may help her remember the morning, but it will not be used to make a claim about how people feel.
+She looks at the second photograph again. The person in the frame is not recognisable from a distance, but Meera still does not want to use the image simply because it gives the composition more life. She says that if she wants to include a recognisable person later, she will explain where the image may appear and ask directly. A casual smile or a lack of objection will not count as permission.
 
-Whatever I suggest, Meera takes one empty-layout photograph from the same position. She records the time and camera angle. The second image stays private. She does not write a caption yet; she wants to see what the later photographs actually show before deciding how to describe the sequence.
+**CANDY:** And you don't need to photograph the discussion to show what the layout looks like.
+
+**MEERA:** Exactly. The residents can speak for themselves. The camera doesn't need to sit between them.
+
+She decides to take one empty-layout photograph from the same position. She records the time, camera angle and weather in her notebook, keeping the frame wide enough to show the walking route even if the bench is not the most attractive part of the composition. The second image stays in her private working folder. It may help her remember the morning, but it will not be used to make a claim about how people feel.
 
 I ask whether she is disappointed about leaving the stronger frame unused.
 
 **MEERA:** A little. It has more life in it. But I don't want somebody else's ordinary morning to become decoration just because the composition works.
 
-She checks that the lens cap is back in her pocket, then lowers the camera. The next photograph can wait until the arrangement has had time to change—or until she has a reason to take another one.
+She checks that the lens cap is back in her pocket, then lowers the camera. She does not write a caption yet; she wants to see what the later photographs actually show before deciding how to describe the sequence.
 
 **MEERA:** I can keep a record without turning it into a verdict.
 
 She closes the notebook. The square is still being used by people who have their own reasons for being there. Meera has not asked them to become part of her project, and I have not been asked to decide what the photograph should prove.
+
 
 **Continuity:** Meera's consent decision remains hers. The second image stays private unless a later explicit consent scene changes that status. This scene establishes the photographic method and ethical boundary only; C2-47 owns the later editorial selection and caption decision. No photograph implies resident approval, and no private conversation becomes public knowledge.
 
@@ -1236,29 +1193,15 @@ I ask whether she would be disappointed if the residents chose the option she li
 
 She says that a professional recommendation should be clear enough for people to question. If she hides her preference, the residents may think both options have exactly the same advantages. If she presents her preference as the only sensible choice, they may feel the decision has already been made.
 
-**FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
-
-- **Ask her to state her recommendation clearly.**  
-  **CANDY:** If you think one option works better, you should say so. They can still disagree.  
-  **ANANYA:** I prefer the option that gives the route more room. I'll explain the loss of shade rather than hide it.  
-  She writes *Ananya's recommendation* beside the second drawing, then adds one sentence about the trade-off. The preference is visible, but it is not disguised as a measurement or a decision made by everyone.
-
-- **Ask her to present both options before giving her preference.**  
-  **CANDY:** Maybe they should see what each one changes before hearing which one you like.  
-  **ANANYA:** That's fair. I'll explain the advantages and the compromises first. If they ask what I recommend, I'll answer honestly.  
-  She moves the two sheets apart and writes a short comparison beneath each. The residents can look at the options without having to agree with her before they understand them.
-
-- **Suggest waiting until the trial has been observed.**  
-  **CANDY:** The drawings can show what might happen, but the trial should tell them what actually happens.  
-  **ANANYA:** Yes. I don't want to pretend a drawing can replace an afternoon in the square.  
-  She keeps both sheets provisional. The measurements remain useful, but the next version will be informed by the residents' observations rather than by another round of speculative adjustments.
-
-- **Say neither drawing should be treated as the answer.**  
-  **CANDY:** They are ways to compare the choices, not a final layout.  
-  **ANANYA:** Exactly. A neat drawing can make an unfinished decision look finished.  
-  She writes *proposal only* at the bottom of both pages. The drawings can guide the conversation without becoming a promise.
-
 Ananya asks me to stand near the doorway and look at the two sheets once more. From this angle, the second drawing is easier to understand. She says that is why she wanted the entrance view included. Someone arriving from the green path should not have to guess what the layout looks like from the other side.
+
+**CANDY:** Show them both options before the discussion settles on one. But if you think one works better, say so. They can still disagree.
+
+**ANANYA:** I prefer the option that gives the route more room. I'll explain the loss of shade rather than hide it.
+
+She writes *Ananya's recommendation* beside the second drawing, then adds one sentence about the trade-off. The preference is visible, but it is not disguised as a measurement or a decision made by everyone. She places the two sheets apart and writes a short comparison beneath each, so the residents can understand what changes before they hear her recommendation.
+
+**ANANYA:** A neat drawing can make an unfinished decision look finished. I don't want that. The trial should tell us what actually happens.
 
 She takes a thin sheet of tracing paper and lays it over the drawings. With a pencil, she marks two simple lines: one for a person approaching from the residential entrance, and one for someone coming from the green path. The lines meet near the bench.
 
@@ -1276,17 +1219,11 @@ I ask whether there is a position that avoids the trade-off.
 
 She says the residents do not need to test every possible arrangement. They need to test the two realistic options and notice the difference that matters most: whether someone can pass comfortably while another person is sitting, and whether the shaded seat remains useful at the hours people actually use it.
 
-She writes two questions beside the tracing paper:
-- What happens when someone is sitting and another person passes from the green-path side?
-- Does the shaded position remain useful when the afternoon sun moves?
-
-She adds a third note beneath them: *Do not ask people to repeat a movement for the drawing.* If the residents observe ordinary use, the observation should not interfere with the people using the square.
+She writes two questions beside the tracing paper: what happens when someone is sitting and another person passes from the green-path side; and whether the shaded position remains useful when the afternoon sun moves. Beneath them she adds one more note: *Do not ask people to repeat a movement for the drawing.* If the residents observe ordinary use, the observation should not interfere with the people using the square.
 
 **ANANYA:** I don't want to make someone carry a bag through the same gap five times just so I can feel certain.
 
 The tracing paper makes the uncertainty visible. It does not solve it. Ananya folds it carefully and places it between the two drawings so she can bring the questions with her.
-
-
 
 She gathers the pages and places them in a clear sleeve. She will bring them to the residents when the next review happens, but she will not ask Candy to carry them around or explain them on her behalf.
 
@@ -1301,6 +1238,7 @@ She says it lightly, without making Candy feel he has kept her from something im
 If Ananya is absent because Candy has not yet met her, the two drawings can be presented as alternatives with their stated trade-offs. Candy can compare the entrance and green-path views and identify which details remain uncertain. No personal recommendation is attributed to Ananya, and no meeting flag is set. Her first-meeting recovery remains available through the appropriate Chapter One route.
 
 The drawings stay in their sleeve. They are ready to be tested, not ready to be obeyed.
+
 
 **Continuity and consequence:** The chosen presentation style may be recalled when the residents review the trial. It must not determine which layout they choose. Ananya's professional preference remains distinct from the residents' decision, and Candy is never made the person who delivers or defends her proposal.
 
