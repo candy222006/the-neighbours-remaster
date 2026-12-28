@@ -3805,6 +3805,11 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
       if (event.id === 'family-call') {
         const familyArc = getFamilyCallArcEvent(choice.flag, state.flags, state.world.week);
         if (familyArc) {
+          state.history.push('Candy — ' + event.title);
+          state.history.push('You chose: ' + choice.label);
+          state.history.push(choice.response);
+          recordJournalEntry('personal', event.title, choice.response);
+          save(true);
           $('#personal-activity-modal').hidden = true;
           openCharacterArc(familyArc);
           return;
