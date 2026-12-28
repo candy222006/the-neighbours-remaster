@@ -1,3 +1,11 @@
+## C2-45 second repetition correction — 28 December 2026
+
+A fresh read of the live C2-45 text found that the lesson adjustment was still paraphrased twice: Kavitha had already explained how the student's observation changed the class discussion, then a later exchange restated that same point. Removed the repeated Sandeep observation and reply. Kept the distinct, concrete teaching decision: Kavitha moves the student's photograph ahead of the textbook diagram and leaves the question open for the class to challenge the example. This is a consolidation, not a new lesson beat or a change to the scene's outcome.
+
+No choice, character, schedule, location, flag, route prerequisite or Candy responsibility changed. Exact-head verification and selected-path recount are pending for screenplay commit `7d9c90d31c828d6b8a729d2a50d85a602052fefe`.
+
+---
+
 ## Current Chapter Two verification checkpoint — 28 December 2026
 
 The current screenplay/parser head `d1cfb1e454dc57a50cce4d3661ccc465fe656336` passed Verify game **#2902**: story/relationship validation, **725/725 tests**, TypeScript checking and Vite production build all passed. The selected-path parser reports **54,076 shortest / 54,137 representative / 54,264 longest** player-facing words across 40 required entries and seven major choices, under full-attendance/full-cast assumptions. It excludes 15 first-meeting recovery blocks / 866 author-only words, one household-memory catalogue / 40 author-only words, the Candy-only C2-22 presence fallback, C2-28 morning, C2-41/C2-63 and author/continuity material. The shortest route is 17,924 words below the 72,000-word lower target; this is a script estimate, not a timed playthrough.
