@@ -12,7 +12,7 @@ export function getPhoneCallHistory(entries: PhoneCallJournalEntry[]): PhoneCall
   return entries
     .filter(entry =>
       entry.category === 'personal' &&
-      (['A call with Amma', 'A call with Appa', 'A call with Akka', 'A call with Arjun'].includes(entry.title))
+      (['A call with Amma', 'A call with Appa', 'A call with Akka', 'A call with Arjun', 'A video call with Amma', 'A video call with Akka'].includes(entry.title))
     )
     .slice()
     .reverse();
