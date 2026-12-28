@@ -1,3 +1,14 @@
+# Latest execution checkpoint — 28 December 2026 (C2-53 Devika personal-evening expansion)
+
+- PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`; refresh live head and CI before making status claims. Do not merge or rebase during the active Chapter Two story pass.
+- C2-14 received a light closing-reflection consolidation. The screenplay commit is `bc876a44043adaa83b9dd68a76e79417b40f3eb5`; audit recorded in `docs/NARRATIVE-CONSOLIDATION-AUDIT.md`.
+- Compared C2-48 against C2-37 before expansion. Both already use the same longer/shorter rehearsal-transition test and Tara's decision to stop revising alone, so C2-48 is deferred rather than padded.
+- Expanded C2-53 with a brief, character-specific reading exchange after Devika closes her work for the night. It adds personal texture and dry humour without another legal-boundary explanation. Screenplay commit: `8faa98c944b2173285a924b080ae467c563c7bf8`.
+- The expansion plan and narrative audit were updated. Exact-head route recount and CI verification are pending; the earlier 51,823 / 51,884 / 52,011 count is stale after C2-14/C2-53 edits.
+- Continue Chapter Two only. No Chapter Three, systems work, Mira review/coordination unless she communicates first, merge/rebase or APK packaging.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-14 closing audit)
 
 - Refreshed PR #283: open, draft, unmerged; branch `avi/chapter-two-mainline-expansion-1`; live head before this checkpoint was `c12404a43966962f48c1319b03132ce9ecdc6afb`; base SHA `912dd4f2667a7a6112468115667c1c9915576d23`. Main was observed at `2d2a2bc2700d62041da6393455eeccf5aa521b9d`; the branch is 526 commits ahead and 0 behind main. PR metadata still reports `mergeable: false`. Do not merge or rebase during the active story pass.
