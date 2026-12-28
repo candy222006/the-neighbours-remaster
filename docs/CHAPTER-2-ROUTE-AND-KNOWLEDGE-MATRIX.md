@@ -1,3 +1,9 @@
+## C2-71 attendance contract — 29 December 2026
+
+Eligible participants: Ananya, Meera, Devika and Deepa, only if already known and naturally present. Two or more use the full group review; exactly one reports the already-reached temporary decision without implying another resident is present; none means Candy-only observation with no claimed knowledge of the residents' decision. The final exit/reflection must follow the same presence state.
+
+---
+
 ## C2-62/C2-84 book-state chain — 29 December 2026
 
 C2-62 moves the book from bag to drawer after the family conversation. C2-84 retrieves it from the drawer if C2-62 was attended, or from the bag if missed, then moves it onto the shelf. The charger remains on the bedside table. C2-14's callback is origin-neutral.
