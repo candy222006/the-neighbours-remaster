@@ -147,6 +147,8 @@ Possible progression:
 
 Meera should have scenes with other residents too. Her camera is a reason to notice the town, not a permanent excuse to make every character pose for Candy.
 
+
+C2-47's decision about the third print now receives an attended-only reflection in C2-14. The callback follows the selected consent/editorial outcome and never implies that the passer-by consented or that Meera published the image.
 ### Devika — clarity without control
 
 Devika's shared-space agreement thread should test how she handles competing expectations while preserving her professional boundaries. She is a legal consultant, but she is not the neighbourhood's free lawyer and should not be summoned to solve every disagreement.
@@ -161,6 +163,8 @@ Possible progression:
 
 The player can support clarity, ask a useful question, or decline to weigh in. A choice to disagree with Devika should not automatically make her hostile. She values reasoned disagreement more than unearned agreement.
 
+
+The current Chapter Two route carries Devika's C2-43 wording choice into Isha's C2-22 late-arrival notice. The notice reflects the chosen emphasis without turning Devika into a coordinator or implying that any maintenance arrangement has been agreed.
 ### Isha — a design that has to work for real people
 
 Isha's existing studio project should have a later consequence. A design is not finished when the class group approves it; it must work at its actual size and for the people who need the information.
