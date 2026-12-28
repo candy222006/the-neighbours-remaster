@@ -895,6 +895,15 @@ test('Thursday and Friday optional conversations preserve believable neighbour b
   assert.equal(story['friday-ananya-work'].next, 'friday-noticeboard');
 });
 
+test('Tuesday Ananya introduction answers her name question in both reply options', () => {
+  const introduction = story['tuesday-ananya'];
+  assert.match(introduction.text, /ninna hesaru/i);
+  assert.equal(introduction.choices.length, 2);
+  for (const choice of introduction.choices) {
+    assert.match(choice.label, /\bCandy\b/i, 'Ananya should hear Candy’s name before using it');
+  }
+});
+
 test('Friday Ananya work conversation keeps its continuity flag without a separate Sunday menu', () => {
   const conversation = story['friday-garden-ananya'];
   assert.ok(conversation.choices?.some(choice =>
