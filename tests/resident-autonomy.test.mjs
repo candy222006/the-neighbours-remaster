@@ -109,3 +109,37 @@ test('town map, town presence and daily schedule pass the current day index to s
   assert.doesNotMatch(main, /allScheduledPeople\(currentWorldDay\(state\.world\), currentWorldPeriod\(state\.world\), state\.flags\)/, 'no current-window display may omit the day index');
   assert.doesNotMatch(main, /allScheduledPeople\(day, period, state\.flags\)/, 'daily schedule must not omit the day index');
 });
+
+test('resident schedules remain single-location across five weeks and all authored story gates', async () => {
+  const autonomy = await loadModuleGraph('src/world/resident-autonomy.ts');
+  const days = ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY'];
+  const periods = ['MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
+  const gateSets = [
+    [],
+    ['met-ananya', 'met-meera', 'met-devika'],
+    ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete'],
+    ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete', 'c2-shared-space-2-complete'],
+    ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete', 'objective:ananya-lane-cleanup:accepted'],
+    ['met-ananya', 'met-meera', 'met-devika', 'chapter-two-complete', 'objective:ananya-lane-cleanup:accepted', 'ananya-lane-cleanup-complete']
+  ];
+
+  for (let dayIndex = 0; dayIndex < 35; dayIndex += 1) {
+    const day = days[dayIndex % days.length];
+    for (const flags of gateSets) {
+      for (const period of periods) {
+        const window = autonomy.resolveResidentCoPresence(day, period, flags, dayIndex);
+        assert.deepEqual(
+          window.ambiguousResidentIds,
+          [],
+          day + ' day ' + dayIndex + ' ' + period + ' must not place an available resident in multiple locations'
+        );
+        const groupedIds = window.groups.flatMap(group => group.residentIds);
+        assert.equal(
+          new Set(groupedIds).size,
+          groupedIds.length,
+          day + ' day ' + dayIndex + ' ' + period + ' must not duplicate a resident across groups'
+        );
+      }
+    }
+  }
+});
