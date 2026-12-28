@@ -5829,13 +5829,25 @@ I put the phone down. The evening continues around me. I can be interested in wh
 **Provisional window:** Tuesday 30 June, morning.  
 **Location:** Old Junction tea stall.  
 **Cast:** Candy, Basavaraj and Shankar. The tea-stall owner is present in the background.  
+**First-meeting recovery:** If Candy missed C2-16, Shankar introduces Basavaraj before the conversation: **SHANKAR:** This is Basavaraj. He drives an auto around town. **BASAVARAJ:** I'm Basavaraj. Come, sit. The morning hasn't become too busy yet. Do not imply prior acquaintance; no new persistent flag is required.  
+
 **Mainline role:** Introduce Shankar as a recurring local and give the town's public spaces a perspective shaped by waiting, not only travelling. This is a conversation about ordinary local life, not another directions lesson or a technical review of the square.
 
 The tea stall is quieter than it was when I first came here. The kettle is still working, but the chairs near the wall are mostly empty. Basavaraj is sitting with a glass of tea, his helmet on the chair beside him. An older man is reading the newspaper at the table near the window.
 
 Basavaraj looks up when I arrive.
 
+If Candy attended C2-16, he greets me as someone he has spoken with before.
+
 **BASAVARAJ:** Come, sit. The morning hasn't become too busy yet.
+
+If Candy missed C2-16, Shankar glances up from the newspaper.
+
+**SHANKAR:** This is Basavaraj. He drives an auto around town.
+
+Basavaraj gives a small nod.
+
+**BASAVARAJ:** I'm Basavaraj. Come, sit. The morning hasn't become too busy yet.
 
 He nods towards the man with the newspaper.
 
@@ -5941,7 +5953,7 @@ I had been thinking about the square as a place people pass through or stop in. 
 
 The tea stall remains behind me, with the newspaper folded on the table and the kettle starting another round.
 
-**Continuity:** Shankar is introduced as a retired bus conductor and recurring tea-stall regular; no prior acquaintance is assumed. Basavaraj is familiar only if Candy attended C2-16; otherwise he is introduced naturally by Shankar. The scene creates no new route knowledge, transport task, schedule, flag or responsibility. C2-28/C2-66 details are recalled only when Candy actually attended those scenes.
+**Continuity:** Shankar is introduced as a retired bus conductor and recurring tea-stall regular; no prior acquaintance is assumed. If Candy attended C2-16, Basavaraj is already familiar; if he missed it, Shankar introduces Basavaraj before the conversation. No new persistent flag is required. The scene creates no new route knowledge, transport task, schedule, flag or responsibility. C2-28/C2-66 details are recalled only when Candy actually attended those scenes.
 
 ---
 
