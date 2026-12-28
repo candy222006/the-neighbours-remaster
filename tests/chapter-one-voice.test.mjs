@@ -399,3 +399,18 @@ test('low-stakes neighbour replies stay visible while advancing with one CONTINU
     assert.match(beat.text, response, id + ' must retain the selected player response in visible text');
   }
 });
+
+test('duplicate-destination dialogue prompts are narrated instead of shown as low-stakes menus', () => {
+  const cases = [
+    ['tuesday-shop', 'tuesday-shop-chat', /nanage angadi ashtu nenapilla/i],
+    ['wednesday-meera-hello', 'wednesday-meera-work', /I tell her I’m staying with Srinivasa and Saraswathi/i],
+    ['thursday-devika-hello', 'thursday-devika-intro', /I tell her it looked important/i],
+    ['friday-call-appa', 'saturday-morning', /pass on his regards and try to enjoy the time instead of rushing/i]
+  ];
+  for (const [id, next, response] of cases) {
+    const beat = chapterOneStory[id];
+    assert.equal(beat.next, next, id + ' should continue to its existing destination');
+    assert.equal(beat.choices, undefined, id + ' should not ask the player to choose between replies with identical outcomes');
+    assert.match(beat.text, response, id + ' must retain the spoken response in the visible scene');
+  }
+});
