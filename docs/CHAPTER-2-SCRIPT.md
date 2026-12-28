@@ -1881,9 +1881,7 @@ The person looks at the seat again. They say they sometimes wait there for someo
 
 I read the line again. It says the route should remain clear; it does not say that people cannot sit or pause. I tell them that is how I understand it. The person nods, folds the shopping bag more tightly and continues towards the market lane.
 
-I could try to explain what the residents should do with that comment. I don't know enough to do that. I also don't need to turn the person's question into a report. They have read the notice and can decide whether they want to speak to one of the residents when they happen to meet.
-
-For a moment I wonder whether the note should say more. Then I remember that it is meant to describe a temporary trial, not answer every possible question before anyone has used the space. It can be clear about what is happening and still leave room for people to ask something later.
+I could try to explain what the residents should do with that comment, but I don't know enough to do that. The notice describes a temporary trial, not every answer someone might want; the person's question can remain a question.
 
 I walk through the space as I normally would. The path is clear. From the entrance, the notice is easy to see. From the green-path side, I have to turn slightly to read it. I stop beside the bench, then walk around it with enough distance to avoid brushing the edge.
 
@@ -1893,21 +1891,11 @@ I shift my bag from the side of the bench to my lap before standing again. It is
 
 I sit again, this time leaving the bag beside my feet rather than across the bench. The route looks a little different. I can still reach it comfortably, and there is more space for someone approaching from the entrance. I do not know whether that is how another person would sit, or whether they would carry something larger. I only know that my own position changed the space around the seat.
 
-For the first time, I understand why an empty drawing cannot settle the question. It can show where the bench stands, but not how a person gets up, where they put a bag or how much room they need without thinking about it. The trial is meant to reveal those small differences through ordinary use, not through somebody trying to perform the correct way to sit.
-
-The drawings Ananya showed me come back to mind. They made the trade-off visible, but they could not tell me how it would feel to sit here and then stand up while someone else was passing. The photographs Meera considered taking could preserve a view, but they could not tell anyone what a person in the frame thought. The notice can explain the trial, but it cannot make every question disappear.
+For the first time, I understand why an empty drawing cannot settle this. It can show where the bench stands, but not how a person gets up with a bag or how the route feels to someone passing. Ananya's drawings made the trade-off visible; sitting and standing here lets me test it from inside.
 
 I look at the temporary mark beside the bench. It is only a reference. It does not mean that every movement away from it is a mistake. Someone may need to shift the bench slightly to make room for a bag or to sit in a different patch of shade. The useful question is whether the route remains clear and whether the place still works for the people using it.
 
-The trial is meant to show what happens when people use the space. It is not a performance, and nobody is waiting for me to arrive with a report.
-
-I walk towards the green path and look back once. The square is still a place where someone can sit, wait, cross or pause. Tomorrow may change how the residents understand it, but it does not have to become a special event.
-
-If I happen to pass while the bench is occupied, I may notice whether the route still feels comfortable. If I come through at a different hour, I may notice how the shade has moved. I do not need to count people, photograph the space or turn the day into an inspection. The residents can observe what they need to observe while I go about my own day.
-
-I leave the question open. The trial may reveal something nobody thought to ask in advance. I do not need to decide which result would count as success, and I do not need to promise that I will attend for a certain amount of time. If I am there, I will use the square as I normally would. If I am not, the people who are there can still tell the residents what they experienced.
-
-Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
+I walk towards the green path and look back once. The square remains somewhere to sit, wait, cross or pause. If I pass while the bench is occupied, I may notice whether the route still feels comfortable; another hour may change the shade. Tomorrow is not a launch or vote, just an ordinary day that may reveal something nobody thought to ask. I can leave the question open without deciding what counts as success.
 
 **Continuity and consequence:** This is a Candy-only preparation beat. It must not set attendance, observation or volunteer flags. The selected intention is a light callback, not a task tracker. The Saturday trial proceeds whether Candy attends or not.
 
