@@ -134,8 +134,11 @@ test('the live save writer and restore path include every Phase 6 persistent led
 
   assert.ok(saveStart >= 0 && saveEnd > saveStart);
   assert.ok(restoreStart >= 0 && restoreEnd > restoreStart);
+  // save() serializes the complete typed state object; fields are declared on
+  // the state model and reconstructed explicitly by restoreSave().
+  assert.match(save, /JSON\.stringify\(state\)/);
   for (const field of ['socialMemories', 'residentActivities', 'economy', 'flags', 'journal', 'history']) {
-    assert.match(save, new RegExp('\\b' + field + '\\s*:'));
+    assert.match(main, new RegExp('\\b' + field + '\\??\\s*:'));
     assert.match(restore, new RegExp('\\b' + field + '\\s*:'));
   }
   for (const helper of [
