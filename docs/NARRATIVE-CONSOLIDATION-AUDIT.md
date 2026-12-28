@@ -1,5 +1,10 @@
 
 
+## C2-81–C2-82 closing character beats — 28 December 2026
+
+C2-81 gives Sandeep a distinct professional moment based on responsible schedule adjustment, not another route tutorial. C2-82 provides a quiet family pause with Ajja and Ajji without promising a visit or ending the stay. Neither creates a player task, duty or new system; both C2-14 callbacks are attendance-gated.
+
+
 ## C2-79 Corner Café social encounter — 28 December 2026
 
 Added a low-pressure public-place interaction among the adult neighbours. It gives them a moment outside their professional roles and the shared-space project, while preserving individual schedules and boundaries. Attendance is gated; no new relationship milestone, invitation, recurring gathering or project is created.
