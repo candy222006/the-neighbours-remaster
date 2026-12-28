@@ -279,7 +279,7 @@
 .store-footer button,.visit-location-button{border:1px solid #cda77d;padding:10px 12px;color:#f0d0a8;background:#cda77d12;font-size:8px;font-weight:800;letter-spacing:.12em}
 .visit-location-button{width:100%;margin-top:16px;padding:13px}
 .visit-location-button:disabled{opacity:.55;cursor:not-allowed}
-@media(max-width:560px){.store-room{grid-template-columns:1fr}.household-shelf{grid-column:auto}.store-footer{align-items:flex-start;flex-direction:column}.store-interior{max-height:94%}.store-header p{font-size:12px}}
+@media(max-width:560px){.store-room{grid-template-columns:1fr}.household-shelf,.grocery-shelf{grid-column:auto}.store-counter{grid-column:auto;grid-row:auto}.store-footer{align-items:flex-start;flex-direction:column}.store-interior{max-height:94%}.store-header p{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.store-goods button,.household-goods button{transition:none}}
 
 
@@ -1510,8 +1510,11 @@
 @media(max-width:520px){.freelance-task-steps li{grid-template-columns:1fr}.freelance-step-button{width:100%}}
 
 /* Pantry shelf and ingredient-aware home cooking. */
-.grocery-shelf{border-top:1px solid #a78e6b66;padding-top:14px}
-.grocery-shelf .store-goods button{background:#f4ead8}
+.grocery-shelf{grid-column:1/-1;min-height:105px;border-top:1px solid #a78e6b66;padding-top:14px}
+.store-counter{grid-column:2;grid-row:1}
+.grocery-shelf .store-goods button{border-color:#c8b99c;background:#f4ead8;color:#514737}
+.grocery-shelf .store-goods button strong{color:#514737}
+.grocery-shelf .store-goods button small{color:#6f634f}
 .grocery-shelf .goods-packet{display:flex;align-items:center;justify-content:center;min-height:40px;padding:5px;color:#514737;font-size:9px;font-weight:900;letter-spacing:.1em}
 .grocery-shelf .packet-cream{background:linear-gradient(145deg,#fffdf0,#e5ddc7);border:1px solid #c5b99e}
 .cooking-empty-note{margin:0 0 10px;padding:12px;border-left:3px solid #9a8b69;background:#f5f0e5;color:#625a4b;font-size:12px;line-height:1.5}
