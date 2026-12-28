@@ -753,12 +753,12 @@ export const chapterOneStory: Story = {
     text: "Ajji hands me the list and reads it back: coffee powder, jaggery, mustard seeds and a small bunch of coriander. She circles the smaller jaggery packet. 'idu chikkadu saaku. Don’t bring the large one unless they have run out.'"
   },
   'thursday-route': {
-    speaker: "Srinivasa",
+    speaker: "Narration",
     background: 'veranda',
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market',
-    text: "mukhya rasteyalli hogu. male bandare haleya bas nildaanada shed kelage nillabahudu. If it rains, you can wait under the old bus-stop shelter. Matte dari tappidre yaarannaadaruu kelu. naksheginta jana olleyadu. If you get lost, ask someone. People are better than maps."
+    text: "'mukhya rasteyalli hogu. male bandare haleya bas nildaanada shed kelage nillabahudu.' Ajja tells me to take the main road and wait under the old bus-stop shelter if it rains. 'matte dari tappidre yaarannaadaruu kelu. naksheginta jana olleyadu.' He reminds me to ask someone if I get lost; people are better than maps."
   },
   'thursday-market': {
     speaker: 'Narration',
@@ -778,7 +778,7 @@ export const chapterOneStory: Story = {
     day: 'THURSDAY',
     period: 'MORNING',
     next: 'thursday-market-chat',
-    text: "'coffee pudi yaavadu beku? ade haleya brand?' (Which coffee powder? The same old brand?) I show him the list. He reads it twice, then adds, 'bella illi ide. sasive matra pakkada angadiyalli sigutte.' (Jaggery is here. You’ll get mustard seeds at the next shop.) He asks whether Saraswathi is still buying the smaller jaggery packet. I say I think so. 'She will tell me if I get it wrong.' He checks the back shelf, then shakes his head. 'The smaller one is finished today. Take this one; it is only a little more.' I accept the next size. He weighs the coriander too, adds it to the bag and wraps the coffee powder and jaggery separately. He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
+    text: "'coffee pudi yaavadu beku? ade haleya brand?' I show him the list. He reads it twice, then says in Kannada that the jaggery is here and mustard seeds are available at the next shop. He asks whether Saraswathi is still buying the smaller jaggery packet. I say I think so. 'She will tell me if I get it wrong.' He checks the back shelf, then shakes his head. 'The smaller one is finished today. Take this one; it is only a little more.' I accept the next size. He weighs the coriander too, adds it to the bag and wraps the coffee powder and jaggery separately. He points out the next shop and tells me to take the inside path because the van is blocking the road. I thank him and tuck the bag under my arm."
   },
   'thursday-awning': {
     speaker: 'Narration',
@@ -830,7 +830,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: "nanu Devika Menon. illee hattira kelasa ide. I’m Devika Menon. I work nearby. You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week."
+    text: "nanu Devika Menon. illee hattira kelasa ide. You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week."
     next: 'thursday-devika-intro-response'
   },
   'thursday-devika-intro-response': {
