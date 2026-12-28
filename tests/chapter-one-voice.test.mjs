@@ -250,13 +250,12 @@ test('Srinivasa keeps reflective advice grounded in everyday neighbourhood detai
 
 test('Saraswathi shows care through practical details rather than polished maxims', () => {
   assert.match(chapterOneStory['arrival-grandmother-memory'].text, /I don't want every old thing sitting here just because it belonged to us/);
-  assert.match(chapterOneStory['sunday-ananya-routine-callback'].text, /asks me to keep a pot aside for her/);
-  assert.match(chapterOneStory['sunday-meera-walk-callback'].text, /Let the walk be a walk sometimes/);
+  assert.match(chapterOneStory['sunday-grandmother-memory-callback'].text, /the charger is there because she remembers I once borrowed one/i);
+  assert.match(chapterOneStory['sunday-grandmother-memory-callback'].text, /blue-lidded tin/i);
 
   const revisedScenes = [
     chapterOneStory['arrival-grandmother-memory'].text,
-    chapterOneStory['sunday-ananya-routine-callback'].text,
-    chapterOneStory['sunday-meera-walk-callback'].text
+    chapterOneStory['sunday-grandmother-memory-callback'].text
   ].join(' ');
   assert.doesNotMatch(
     revisedScenes,
