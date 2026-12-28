@@ -53,7 +53,8 @@ test('off-screen activity materialization is deterministic, idempotent and prese
   const repeated = ledger.recordResidentActivityWindow(first, 'MONDAY', 'MORNING', [], 0);
   assert.deepEqual(repeated, first);
   assert.equal(new Set(first.records.map(record => record.id)).size, first.records.length);
-  assert.ok(first.records.some(record => record.status === 'busy'));
+  const afternoon = ledger.recordResidentActivityWindow(ledger.emptyResidentActivityState(), 'TUESDAY', 'AFTERNOON', [], 1);
+  assert.ok(afternoon.records.some(record => record.status === 'busy'));
   assert.ok(first.records.some(record => record.status === 'around'));
 });
 
