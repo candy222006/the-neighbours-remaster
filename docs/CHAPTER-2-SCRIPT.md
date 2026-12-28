@@ -2270,7 +2270,41 @@ I ask whether they were travelling together.
 
 Ajji says they were, but that he has made the journey sound much more interesting than it was. They had gone to visit relatives and spent most of the ride discussing whether they had packed enough food. Ajja says that was an important discussion. Ajji replies that he had packed enough for twice as many people as were travelling.
 
-He hums a few notes when the melody returns. He is not quite in tune. Ajji looks at him, then at me.
+Before the song reaches its second verse, Ajja asks whether I remember the road he mentioned. I say I remember the bus window and the bags in the aisle, but not the place they were travelling to. He thinks for a moment, then admits he may have combined two journeys. One had the rain; another had the crowded bus and the extra food.
+
+**AJJA:** The details move around. The feeling doesn't.
+
+Ajji says that is a convenient way to defend a story when the dates have gone missing. Ajja tells her she remembers the destination differently every time too. She replies that she remembers the destination perfectly; she simply refuses to pretend the bus ride was an adventure.
+
+I ask what they did when they finally arrived. Ajja says they were tired and went straight to the house. Ajji says they first had to find the bag with the food because he had packed it separately and then forgotten where he put it. He says the bag was safe. She says it was safe because she found it.
+
+The two versions do not quite match, but neither seems interested in proving the other wrong. They remember the same journey from different places inside it. Ajja remembers the road and the song. Ajji remembers the bag, the delay and the practical business of getting everyone where they needed to be.
+
+**AJJI:** He remembers the part that sounds good when he tells it. I remember what we had to do.
+
+**AJJA:** Both are part of the journey.
+
+She gives him a look that says she is not conceding the argument, but she does not continue it. The song has moved on. Ajja taps the arm of his chair once, quietly keeping time.
+
+I ask whether they still travel together when they can.
+
+Ajji says they do, though they do not always choose the same kind of day. Ajja likes to leave early and see how far they can go before lunch. She prefers knowing where they will stop and whether they can sit somewhere comfortably. They have learned to make room for both. Sometimes they take the longer route because he wants to see something; sometimes they return early because she has had enough of the heat.
+
+**AJJA:** We don't have to enjoy every minute in the same way.
+
+He says that when they were younger, they sometimes mistook a difference in preference for a disagreement about the whole trip. Now they can say one person wants to continue and the other wants to turn back. Neither has to turn that into a judgement about the other.
+
+Ajji says he still occasionally calls a route "just a little farther" when it is clearly not little. Ajja says she still says she is ready to leave before she has found her sandals. Their smiles make it clear that the argument is familiar and safe.
+
+I look at the seat near the wall. It is in a place that works for both of them tonight, but tomorrow one of them may want it somewhere else. Their evening has not become a negotiation that needs a final answer. They have made a small adjustment and carried on.
+
+Ajja asks whether I have found that staying longer changes the way I remember a place. I say that a short visit leaves me with the things we did. This time I remember what happened between them: the radio being turned down, someone moving a chair, the kitchen light going off, the same conversation continuing after nobody has anything important to say.
+
+**AJJA:** Then you're seeing the parts that don't need arranging.
+
+Ajji says that is probably because I have stopped asking what we are doing next. I tell her I still ask sometimes. She says she knows; she has heard me.
+
+The radio continues softly. Ajja does not need to explain the song, and Ajji does not need to agree with his version of the journey. They sit with the different memories, each keeping the part that matters to them.
 
 **AJJI:** The radio is better.
 
@@ -3547,6 +3581,58 @@ I ask whether the neighbourhood has changed. Ravi says some families have moved,
 
 He glances towards the entrance as another customer passes outside, then returns to the small stack he was arranging. He does not ask me to stay or find another reason to keep talking.
 
+A little later, a man comes in with a list folded into quarters. He asks for two items, then stops when Ravi says one is out of stock. The customer looks at the shelf as though the packet might appear if he checks from another angle.
+
+**CUSTOMER:** I thought you usually kept it.
+
+**RAVI:** I do. The delivery didn't bring it today.
+
+Ravi checks the stock note again. He says the next delivery is expected tomorrow, but he will not promise the exact hour. The customer asks whether he can keep one packet aside. Ravi says he can write the request down, but if the delivery is delayed, he will not have anything to hold. The customer thinks about it and decides to check another shop first.
+
+Ravi makes a small mark beside the item on his list. He does not look annoyed. He says people often ask him to keep things aside because they do not want to make another trip. He understands that, but he has learned not to treat an expected delivery as stock he already has.
+
+**RAVI:** If I say yes before the box arrives, I'm asking them to trust a thing I haven't seen.
+
+He says the store has changed its ordering habits over time. He used to buy more of whatever sold quickly the previous week. That worked until a quiet week left him with too much stock, or a sudden change in demand emptied the shelf before the next delivery. Now he watches the pattern but leaves room for it to be wrong.
+
+I ask whether customers complain when something is missing.
+
+**RAVI:** Some do. Usually they have come all this way for one thing. I would be irritated too.
+
+He does not take the complaint personally. He tells them what he knows, offers a genuine alternative when he has one, and lets them decide. He says a shopkeeper can be familiar without pretending to know what every customer needs.
+
+The customer who asked for the packet returns to the counter and says he will come back tomorrow if the other shop does not have it. Ravi nods and does not mark it as a sale. He has learned that an intention is not the same as a purchase.
+
+I ask whether he remembers what my grandparents usually buy because they have been regular customers for so long.
+
+**RAVI:** I remember the broad things. I don't keep a list of their lives.
+
+He says Ajji knows what she needs and will ask if she wants something kept aside. Ajja sometimes comes in for one item and leaves with another because he noticed it near the counter. Ravi can recognise their habits without assuming he has a right to know their plans.
+
+He tells me that when a familiar customer comes in with someone younger, he sometimes remembers the child before the adult remembers him. That can be a pleasant way to begin a conversation, but he tries not to make the person feel they owe him a memory.
+
+**RAVI:** People change. A child who came for biscuits is not still that child. I can say I remember the family. I can't tell someone who they were.
+
+I look at the jars near the counter. I remember them because they were at my eye level when I was small. Now they are lower than my shoulder. The store has not changed its shelves to preserve my memory; I have simply grown past the height from which I used to see them.
+
+Ravi notices where I am looking.
+
+**RAVI:** You used to stand there and decide for a long time.
+
+**CANDY:** I was choosing carefully.
+
+**RAVI:** You were choosing between two packets that cost almost the same.
+
+He laughs, and I do too. I do not remember the choice, but I can imagine the seriousness of it. Ravi does not insist that I should remember. He has given me a small picture of the old visits without claiming that we were close.
+
+The customer leaves with the other items. Ravi returns to the counter and straightens the stock list. He says the shop has to keep changing with the people who use it, but not so quickly that everyone loses the place they know. He has moved the shelves, changed the counter and learned to order differently. The fan still turns above us.
+
+**RAVI:** Some things stay because they work. Some stay because people like seeing them there. You have to know which is which.
+
+I look around once more. The jars, the narrow aisle and the fan are familiar in a way that does not require me to remember every visit. I can begin again from here, as an adult who knows the shop is part of the neighbourhood, not as a child expected to recognise everything.
+
+Ravi folds the stock list and puts it beneath the counter. He does not ask whether I will come back tomorrow. The store will be open when it is open, and I can return when I have a reason.
+
 I leave without buying anything. Ravi simply says to come by whenever I need something.
 
 **RAVI:** Tell your Ajji I said hello. And tell your Ajja the fan still works.
@@ -3708,7 +3794,51 @@ She laughs. Amma tells us both to stop and says goodnight.
 
 I put the phone down. Ajji asks whether that was Amma. I say yes and pass on her message. Ajji answers that she will call back when she has a quiet minute. She does not stop what she is doing to make a performance of the call.
 
-The house returns to its ordinary evening. The conversation has not changed the plan for the stay. It has made the distance between two homes feel a little less like a separation and a little more like two parts of the same week.
+Before Amma ends the call, she asks whether I have been sleeping in the same room every night or moving between the spare room and the old room. I tell her I have mostly stayed in the room I was given. She asks whether the cupboard door still sticks.
+
+I say it does, but only if I pull it from the wrong side.
+
+**AMMA:** It always did that. Your Ajja said he would fix it, and then we learned which side to pull.
+
+Nandini laughs. She says that is how the house works: every object has one small instruction nobody wrote down. I tell her the fan in the back room has started making a sound, and she says that one is probably a family heirloom by now.
+
+Amma says the house has changed in small ways since we were children. Some things have been repaired, some have been moved, and some remain because they still do their job. She does not ask me to make a list of what needs fixing. She says Ajja and Ajji know the house better than anyone who visits for a week, and they will decide what needs attention.
+
+**AMMA:** You can tell us if something feels different. You don't have to take charge of it.
+
+I say I know. The answer comes more quickly than I expect, and she notices.
+
+**AMMA:** I mean it. You're staying there, not taking over the house.
+
+Nandini says the same rule should apply to the course list. She is allowed to look at it without turning it into a promise, and I am allowed to spend a week somewhere without turning it into a project. Amma says that is not quite the same thing, but she agrees with the principle.
+
+I ask whether they miss having me around at home. The question comes out more plainly than I intended. Amma looks at the screen for a moment before answering.
+
+**AMMA:** Of course we do. The house is quieter in a different way. But missing you doesn't mean we want you to cut the stay short.
+
+Nandini says she misses having someone to send into the kitchen when she does not want to get up. I tell her she has Amma for that. Amma says she is not accepting the transfer.
+
+They laugh, and the moment becomes easier without being dismissed. Amma says she likes knowing I am somewhere familiar, with people who have their own routines and do not need me to entertain them. She wants me to enjoy the time rather than keep checking whether everyone at home is managing without me.
+
+**AMMA:** We'll be here when you come back. You don't have to keep proving you remember us while you're away.
+
+I look down at the phone. The call has not solved anything or made the distance disappear. It has made it possible to say that I miss them without treating the feeling as a reason to end the visit.
+
+Nandini asks whether I have found anything in the house that I had forgotten. I tell her about the cupboard and the fan. She says those are not discoveries; those are the house refusing to update its software.
+
+**CANDY:** Maybe it doesn't want an update.
+
+**NANDINI:** Then it can stop making that noise.
+
+Amma says she will tell Ajja about the fan, but only if he asks. She does not want him opening the cover tonight because someone mentioned a sound over a video call. The conversation has moved back to ordinary things, and that is where it belongs.
+
+Nandini says she will check the sample lesson when she has time. She does not ask me to remind her. Amma says she will call again when they both have a free evening, but she does not set a day. The call can happen naturally, not as another appointment that has to be kept.
+
+I ask what they are having for dinner. Amma turns the camera briefly towards the kitchen. There is a covered bowl on the counter and a plate waiting beside it. She says she has not decided whether to finish what is already there or make something fresh. Nandini says that is not a decision; it is a negotiation with the refrigerator.
+
+I tell them Ajji is doing something in the kitchen too. Amma says to give her a greeting, then corrects herself and says not to interrupt if she is busy. I can tell her later.
+
+The call ends with no new plan. I put the phone down and listen to the house. Ajji is still in the kitchen. Ajja is on the veranda. The distance between the two homes remains, but it no longer feels like something I have to explain away. I can miss one place while being present in another.
 
 
 **Continuity:** This is a one-time mainline family conversation, separate from the optional multi-stage calls. It does not set any optional call-stage flags, promise a family visit date, or assume Appa joined. Amma and Nandini retain their own independent plans. The later Chapter Four visit remains subject to its established schedule and is not guaranteed by this conversation.
