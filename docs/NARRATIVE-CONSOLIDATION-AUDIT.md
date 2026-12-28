@@ -921,3 +921,8 @@ These are payoff and continuity improvements to two of the seven existing major 
 A chapter-order check against the existing household first-meeting events found four screenplay scenes where a player could miss the optional/earlier introduction and then reach the mainline scene without a natural recovery. C2-20 now introduces Kabir if C2-07 was missed and Kiran if C2-44 was missed; C2-42 introduces Deepa using the existing `met-deepa-shetty` memory; C2-44 introduces Kiran using the existing `met-kiran-shetty` memory; C2-45 introduces only the unfamiliar Nayak parent(s). C2-58 does not count as an introduction to Kavitha or Sandeep because they are not present there.
 
 The route counter now skips the complete conditional first-meeting recovery paragraph, rather than removing only its label and accidentally counting the recovery dialogue as if it appeared on a full-attendance route. No new choice, NPC, location, route flag or gameplay system was added.
+
+
+## Kabir first-meeting / C2-07 bridge correction — 28 December 2026
+
+The schedule audit corrected a misleading label in the recovery matrix: C2-07 / `c2-kabir-bridge` is a later optional callback available from week three onward, after Kabir's first meeting. It is not the first meeting. The earlier Saturday-afternoon first-meeting event is separate; if missed, the required C2-20 screenplay scene introduces Kabir. C2-20 must remain reachable as a mainline recovery, while C2-07 remains optional and must not suppress C2-12's Saturday 27 June afternoon review.
