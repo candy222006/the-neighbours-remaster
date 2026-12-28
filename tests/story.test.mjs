@@ -2163,3 +2163,18 @@ test('daily place selector cannot travel into a closed business', async () => {
   assert.match(mapRoutes, /isPublicPlaceOpen\('tea', currentWorldPeriod\(state\.world\)\)/);
   assert.match(mapRoutes, /isPublicPlaceOpen\('provision', currentWorldPeriod\(state\.world\)\)/);
 });
+
+
+test('free-roam wait uses the shared single-period advancement path', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const waitStart = main.indexOf("$('#daily-wait-button').addEventListener('click', () => {");
+  const waitEnd = main.indexOf("$('#daily-return-story')", waitStart);
+  const wait = main.slice(waitStart, waitEnd);
+  assert.equal((wait.match(/advanceWorldTimeWithinNeighbourHomeVisit\(\)/g) ?? []).length, 1);
+  const advanceStart = main.indexOf('function advanceWorldTimeWithinNeighbourHomeVisit(): void');
+  const advanceEnd = main.indexOf('\nfunction performNeighbourHomeAction', advanceStart);
+  const advance = main.slice(advanceStart, advanceEnd);
+  assert.match(advance, /state\.world = advanceWorldTime\(state\.world\)/);
+  assert.match(advance, /finalizeWorldTimeAdvance\(\)/);
+  assert.equal((main.match(/state\.world = advanceWorldTime\(state\.world\)/g) ?? []).length, 1);
+});
