@@ -4,6 +4,7 @@
 - All Kannada must be written in Roman letters. Never display Kannada Unicode script in dialogue, choices, phone messages, journal entries or other player-facing text.
 - Prefer simple spoken spellings a Kannada speaker can read immediately: `Howdu`, `heli hogu`, `tumba`, `nanu`, `ninu`, `innu`, `beku`, `illa`, `enilla`, `yavaga`, `hogbeku`.
 - Avoid academic-looking doubled vowels and consonants where a simpler phonetic spelling is clearer (`tumba`, not `tunbaa`; `howdu`, not `haudu`; `coffee`, not `kaaphi`).
+- When an English loanword is spoken inside Kannada, keep its normal English spelling (`traffic`, `room`, `camera`, `photo`, `brand`, `paper`, `notice`, `bakery`) rather than spelling the English word phonetically.
 - Keep each character's natural dialect and code-switching. This is a readability standard, not a demand to make every speaker use identical wording.
 
 ## Player-facing script requirement (mandatory)
