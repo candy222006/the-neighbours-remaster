@@ -245,3 +245,22 @@ test('market basket rejects empty, duplicate, unknown and invalid quantity lines
   assert.deepEqual(initial, { wallet: 500, inventory: {}, transactions: [] });
   assert.deepEqual(flags, ['keep-this']);
 });
+
+test('market basket charges the period-specific prices shown by the market menu', () => {
+  const morning = economy.purchaseMarketBasket(createEconomyState(200), [], 4, 'MORNING', [
+    { itemId: 'market-bananas', quantity: 2 },
+    { itemId: 'market-curry-leaves', quantity: 3 },
+    { itemId: 'market-coconut', quantity: 1 }
+  ]);
+  const afternoon = economy.purchaseMarketBasket(createEconomyState(200), [], 4, 'AFTERNOON', [
+    { itemId: 'market-bananas', quantity: 2 },
+    { itemId: 'market-curry-leaves', quantity: 3 },
+    { itemId: 'market-coconut', quantity: 1 }
+  ]);
+  assert.equal(morning.ok, true);
+  assert.equal(afternoon.ok, true);
+  assert.equal(morning.total, 114);
+  assert.equal(afternoon.total, 120);
+  assert.equal(morning.state.transactions[0].amount, -114);
+  assert.equal(afternoon.state.transactions[0].amount, -120);
+});
