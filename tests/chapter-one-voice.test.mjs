@@ -425,10 +425,27 @@ test('duplicate-destination dialogue prompts become speaker-attributed continuou
     assert.match(reply.text, response, responseId + ' must retain the spoken response in the visible scene');
   }
   const shopkeeperDirections = chapterOneStory['tuesday-shopkeeper-directions'];
-  assert.equal(shopkeeperDirections.speaker, 'Shopkeeper');
+  assert.equal(shopkeeperDirections.speaker, 'Narration');
   assert.equal(shopkeeperDirections.next, 'tuesday-shop-followup');
-  assert.match(shopkeeperDirections.text, /points down the junction/i);
+  assert.match(shopkeeperDirections.text, /He laughs and points down the junction/i);
   assert.doesNotMatch(chapterOneStory['tuesday-shop-chat'].text, /chaha angadi allee ide/i);
+});
+
+test('Tuesday mixed-action scenes use narration instead of making characters narrate themselves', () => {
+  for (const id of [
+    'tuesday-breakfast-help',
+    'tuesday-breakfast-chat',
+    'tuesday-shop-followup',
+    'tuesday-shopkeeper-directions'
+  ]) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains Candy POV action and multiple speakers');
+  }
+  assert.match(chapterOneStory['tuesday-breakfast-help'].text, /I put a few snacks into the tin/i);
+  assert.match(chapterOneStory['tuesday-shop-followup'].text, /I ask whether he has been here long/i);
+  for (const id of ['tuesday-ananya-open', 'tuesday-ananya-brief', 'tuesday-ananya-task', 'tuesday-ananya-bye']) {
+    assert.equal(chapterOneStory[id].speaker, 'Ananya', id + ' should remain Ananya dialogue');
+    assert.doesNotMatch(chapterOneStory[id].text, /\b(?:she|her)\b/i, id + ' must not narrate Ananya in third person while her portrait speaks');
+  }
 });
 
 test('tea-stall regulars are named and differentiated by their everyday work', () => {
