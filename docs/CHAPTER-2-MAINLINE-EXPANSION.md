@@ -1711,3 +1711,8 @@ C2-55 was tightened to reduce repeated explanations of Ajja's casual familiarity
 ## C2-49 / C2-22 design progression — 28 December 2026
 
 C2-49 was tightened to establish Isha's prototype thinking without duplicating C2-22's later real-notice test. It retains the three information blocks, the *Still being decided* hierarchy experiment, her ownership boundary, Candy's unprimed-reader feedback and the doorway test. C2-22 remains the practical application using the residents' actual wording. No design assignment or public-notice authority is created. Exact-head verification and route recount remain pending.
+
+
+## C2-44 — Kiran's professional boundary consolidation — 28 December 2026
+
+C2-44 was compared with its later payoff in C2-21. The original scene repeatedly explained that an observation is not an inspection, that a photograph cannot establish a cause, and that a neighbour must not become an informal inspector. The revision removes those repeated formulations while keeping the distinct actions and progression: Kiran's site-plan example, the water-direction arrow, the client's repeated request for reassurance, his deletion of an unsupported “probably” answer, the precise reply he sends, and Candy's own boundary about not having observed anything confidently at the square. C2-21 remains the later applied example involving the paving concern. No new route or responsibility was introduced.
