@@ -2596,3 +2596,13 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 
 - Clarified that C2-29's square observation is Candy-only, while Ajji appears only in the return-home coda at the grandparents' home.
 - Updated the screenplay continuity note, route-matrix entry and regression test. No schedule, flag, new character, task or system was added.
+
+
+## Current branch checkpoint — 28 December 2026
+
+- Live PR #283 head: `04c1de4633269cc7274b40205dd3c62dc93537d7`; base `main` at `912dd4f2667a7a6112468115667c1c9915576d23`. PR remains open/draft/unmerged and GitHub reports it as dirty/not mergeable. Do not merge or rebase during this story pass.
+- Current changes since the previous screenplay baseline: C2-46 now has an explicit attendance-gated client-room callback in C2-14; the route parser excludes the author-only gate text; the route matrix and narrative audit distinguish C2-46's client-room progression from C2-19's shared-square drawings. A regression test covers the gate and distinction.
+- C2-29 now includes a short return-home exchange between Candy and Ajji about low-light phone photography. The square observation remains Candy-only; Ajji appears only at the grandparents' home. The route matrix and test cover this cast/location distinction.
+- The earlier arithmetic route estimate is withdrawn. The exact current selected-path count remains unknown until the committed parser is executed and independently checked. No new route count or playtime claim is made.
+- No GitHub Actions run is associated with the current head for either push or pull_request events. The new regression test and route parser have **not** been executed in this session. The last verified run remains #2962 on its older route-bearing commit; it does not verify these later edits.
+- Scope remains Chapter Two only. No Chapter Three, Mira systems review, merge/rebase, APK work or asset review was started.
