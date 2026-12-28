@@ -23,3 +23,9 @@ export function getOutdoorObservationFlag(locationId: string): string {
 export function hasOutdoorObservation(flags: readonly string[], locationId: string): boolean {
   return flags.includes(getOutdoorObservationFlag(locationId));
 }
+
+export function recordOutdoorObservation(flags: string[], locationId: string): boolean {
+  if (!getOutdoorObservation(locationId) || hasOutdoorObservation(flags, locationId)) return false;
+  flags.push(getOutdoorObservationFlag(locationId));
+  return true;
+}
