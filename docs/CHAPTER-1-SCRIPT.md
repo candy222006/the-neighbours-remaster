@@ -1942,3 +1942,7 @@ The multi-speaker narration rewrite retains Devika's original practical follow-u
 ## Remaining same-destination choices — 29 December 2026
 
 A fresh source scan finds only three menus with multiple choices sharing a destination: the Sunday Ananya, Meera and Devika personal follow-ups. These are intentional and remain interactive because their options produce distinct familiarity/trust versus respect outcomes. No other duplicate-destination dialogue menus remain.
+
+## Current Chapter One source-level word count — 29 December 2026
+
+The current source-level count is 23,866 all-branch words across scene text and choice labels. The representative 125-beat attended route read in sequence contains 9,338 player-visible words. These are static source counts, not measured playtime or the shortest/longest flag-aware route metrics; a fresh route recount remains pending.
