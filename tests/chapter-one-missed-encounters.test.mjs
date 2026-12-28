@@ -118,9 +118,10 @@ test('the first proper Meera and Devika introductions record meeting flags acros
   assert.ok(chapterOneStory['wednesday-meera-intro'].enterFlags.includes('met-meera'));
   assert.ok(chapterOneStory['thursday-devika-intro'].enterFlags.includes('met-devika'));
   assert.ok(chapterOneStory['wednesday-meera-intro'].choices.every(choice => choice.next));
-  assert.equal(chapterOneStory['thursday-devika-intro'].next, 'thursday-devika-chat');
+  assert.equal(chapterOneStory['thursday-devika-intro'].next, 'thursday-devika-intro-response');
   assert.equal(chapterOneStory['thursday-devika-intro'].choices, undefined,
-    'Devika’s two equivalent language replies should be carried in the scene, not presented as a menu');
+    'Devika’s two equivalent language replies should be carried in a continuous Candy response beat');
+  assert.equal(chapterOneStory['thursday-devika-intro-response'].next, 'thursday-devika-chat');
 });
 
 test('Devika’s first meeting keeps the same familiarity total after the duplicate reply is consolidated', () => {
