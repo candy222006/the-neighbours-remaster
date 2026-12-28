@@ -1,3 +1,12 @@
+## Current handoff override — 28 December 2026 (save/load reliability audit)
+
+- **PR #346 merged:** [Report save-slot persistence failures accurately](https://github.com/candy222006/the-neighbours-remaster/pull/346), squash merge commit `d866b3648ced756447e11bf1509c138d8f4b12b9`.
+- **Finding and repair:** a failed browser storage write could be swallowed while the save-slot UI still reported success. Save now reports whether the payload was stored; failed save-to-another-slot keeps the previous active slot, new-game/load flows report persistence failures accurately, and blocked save-slot reads no longer crash the slot manager.
+- **Recovery:** startup now tries the selected slot, other current slots, older versioned slot namespaces (including when migration copying is blocked), then legacy save keys. An invalid newer legacy save no longer hides an older valid one.
+- **Exact-head verification:** Verify game run [#2976](https://github.com/candy222006/the-neighbours-remaster/actions/runs/52341775519) passed on PR head `3a12fc85587413145de4aee72e2f1127ebecb057`: story/relationship validation, all automated tests, TypeScript checking and production build succeeded.
+- **Scope:** save/load reliability and regression tests only. No save schema, story, gameplay or progression feature added. No manual gameplay or Android-device test is claimed.
+- **Next:** continue auditing existing interaction/navigation paths and landscape clipping. Keep the maintenance-only freeze active.
+
 ## Current handoff override — 28 December 2026 (maintenance audit pass 2)
 
 - **Feature freeze remains active:** no new features. Continue only maintenance and quality assurance on existing game content and systems.
