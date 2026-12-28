@@ -156,3 +156,50 @@ test('personal activity choice and completion outcomes survive the general save 
   assert.ok(retained.includes(event.choices[0].flag));
   assert.ok(retained.includes(event.completeFlag));
 });
+
+
+test('time advancement crosses a day and week boundary exactly once', () => {
+  const finalWindow = {
+    ...daily.DEFAULT_WORLD_STATE,
+    started: true,
+    dayIndex: 6,
+    week: 1,
+    periodIndex: 3
+  };
+  const nextDay = daily.advanceWorldTime(finalWindow);
+  assert.equal(nextDay.periodIndex, 0);
+  assert.equal(nextDay.dayIndex, 7);
+  assert.equal(nextDay.week, 2);
+  assert.equal(finalWindow.periodIndex, 3);
+  assert.equal(finalWindow.dayIndex, 6);
+  assert.equal(finalWindow.week, 1);
+
+  const withinDay = daily.advanceWorldTime({ ...finalWindow, periodIndex: 2 });
+  assert.equal(withinDay.periodIndex, 3);
+  assert.equal(withinDay.dayIndex, 6);
+  assert.equal(withinDay.week, 1);
+});
+
+test('travel between canonical locations changes location without consuming time', () => {
+  const world = {
+    ...daily.DEFAULT_WORLD_STATE,
+    started: true,
+    locationId: 'lane',
+    dayIndex: 13,
+    week: 2,
+    periodIndex: 2
+  };
+  const travelled = daily.travelToPlace(world, 'tea');
+  assert.equal(travelled.locationId, 'tea');
+  assert.equal(travelled.periodIndex, world.periodIndex);
+  assert.equal(travelled.dayIndex, world.dayIndex);
+  assert.equal(travelled.week, world.week);
+  assert.deepEqual(world, {
+    ...daily.DEFAULT_WORLD_STATE,
+    started: true,
+    locationId: 'lane',
+    dayIndex: 13,
+    week: 2,
+    periodIndex: 2
+  });
+});
