@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 29 December 2026 (route counter regex correction)
+
+- Found over-escaped `\\d` and `\\s` patterns in `scripts/count-chapter-two-route.mjs`. Corrected the digit and whitespace expressions used by attendance/missed-scene filters.
+- Added a regression test that checks the exact regex source escapes.
+- Parser commit: `0544abbcccb03c69c4b68ef383a6f8da0dd5482b`; test commit: `6af43dc22942b6f5d08e9ba91dc3b028c809c6a4`.
+- **Withdraw all current selected-path totals and the five-hour completion claim** until the corrected parser and Node test suite run on the exact current head. No Node/CI execution or timed playthrough is claimed.
+- Next gate: execute `node scripts/count-chapter-two-route.mjs` and `node --test tests/chapter-two-route-count.test.mjs`; audit per-scene counts/exclusions and reconcile C2-14's closing acknowledgement.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (C2-84 Ajji dialogue gate)
 
 - C2-84 now gates Ajji's drawer remark on C2-62 attendance. If C2-62 was missed and the book remained in the bag, she instead says, "Good. Now you'll know where to find it."
