@@ -105,7 +105,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Thu 2 Jul, afternoon | C2-77 | Ananya's home; Candy and Ananya; children offscreen | Paper-bridge family follow-up from C2-46; Candy remains a guest. |
 | Fri 3 Jul, afternoon | C2-78 | Shetty home; Candy and Kabir; Kiran nearby | Kabir's detachable bus-stop card advances his own model without adults deciding for him. |
 | Sat 4 Jul, afternoon | C2-80 | Shetty home; Candy and Kiran | The paving report is acknowledged but not assessed; no repair or professional conclusion is invented. |
-| After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
+| Sun 5 Jul, morning | C2-79 | Corner Café; Candy and known/present Ananya, Meera and Devika | Casual social moment outside the square project; each neighbour retains her own plans. |\n| After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
 
 **C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
 
@@ -608,3 +608,8 @@ C2-14 has attendance-gated callbacks for all four scenes. These are story memori
 - **C2-80 — The reply to the report:** Saturday 4 July afternoon at Shetty home. Kiran receives acknowledgement that the paving concern was passed to the responsible channel. No inspection, cause, repair or timeline is claimed; Kiran does not become the coordinator.
 
 C2-14 has attendance-gated callbacks for each scene. No new task, system, purchase requirement, professional duty or family responsibility is created.
+
+
+## C2-79 — Corner Café social moment — 28 December 2026
+
+Added a Sunday 5 July morning encounter at Corner Café where Ananya, Meera and Devika may each appear only if already known and naturally present. They share a casual conversation about their own unfinished plans, not the shared-square trial. It is not a scheduled meeting, group project, romance milestone or recurring gathering. Meera's envelope remains private. C2-14 recalls the scene only if Candy attended it.
