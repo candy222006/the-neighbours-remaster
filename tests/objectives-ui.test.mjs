@@ -97,8 +97,7 @@ test('Ananya invitation stays consistent from phone reply through My Plans, cale
   const calendarStart = main.indexOf('function getScheduledObjectivesForDate');
   const calendarEnd = main.indexOf('function recordJournalEntry', calendarStart);
   const calendar = main.slice(calendarStart, calendarEnd);
-  assert.match(calendar, /definition\.scheduledDayIndex === dayIndex/);
-  assert.match(calendar, /status === 'active' \|\| status === 'completed'/);
+  assert.match(calendar, /getScheduledObjectivesForDay\(OBJECTIVES, dayIndex/);
 
   const activityStart = main.indexOf('function openPersonalActivity');
   const activityEnd = main.indexOf('function openCharacterArc', activityStart);

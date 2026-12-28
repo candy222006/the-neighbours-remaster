@@ -192,3 +192,15 @@ test('scheduled objectives appear only on their day while active or completed', 
     []
   );
 });
+
+
+test('completion conditions remain completed after the invitation expiry day', () => {
+  const objective = {
+    ...invitation,
+    completeWhen: { anyFlags: ['garden-tea-finished'] }
+  };
+  assert.equal(
+    objectives.getObjectiveStatus(objective, { flags: ['met-ananya', 'garden-tea-finished'], dayIndex: 10 }),
+    'completed'
+  );
+});

@@ -79,13 +79,14 @@ export function getObjectiveStatus(definition: ObjectiveDefinition, context: Obj
 
   if (!hasAll(flags, definition.requiredFlags) || hasAny(flags, definition.blockedFlags)) return 'locked';
   if (definition.availableFromDay !== undefined && dayIndex < definition.availableFromDay) return 'locked';
-  if (definition.expiresAfterDay !== undefined && dayIndex > definition.expiresAfterDay) return 'missed';
 
   const completion = definition.completeWhen;
   if (completion && (
     (completion.allFlags !== undefined && hasAll(flags, completion.allFlags)) ||
     (completion.anyFlags !== undefined && hasAny(flags, completion.anyFlags))
   )) return 'completed';
+
+  if (definition.expiresAfterDay !== undefined && dayIndex > definition.expiresAfterDay) return 'missed';
 
   if (definition.requiresAcceptance && flags.includes(objectiveFlag(definition.id, 'accepted'))) return 'active';
   return 'available';
