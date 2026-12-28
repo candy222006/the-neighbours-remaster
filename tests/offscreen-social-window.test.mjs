@@ -31,3 +31,25 @@ test('every shared time advance records off-screen social activity in the new wo
   }
 });
 
+
+
+test('daily activities finalize their already-advanced world state exactly once before saving', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const helperStart = main.indexOf('function finalizeWorldTimeAdvance(): void');
+  const helperEnd = main.indexOf('\nfunction advanceWorldTimeWithinNeighbourHomeVisit()', helperStart);
+  const helper = main.slice(helperStart, helperEnd);
+  assert.ok(helperStart >= 0 && helperEnd > helperStart);
+  assert.match(helper, /synchronizeNeighbourHomeVisitDay\(activeNeighbourVisit, state\.world\.dayIndex\)/);
+  assert.match(helper, /recordAmbientSocialMemoriesForCurrentWindow\(false\)/);
+
+  const activityStart = main.indexOf("const result = performDailyActivity(state.world, activity.id, state.flags)");
+  const activityEnd = main.indexOf("\n      if (result.activity.id === 'visit-store')", activityStart);
+  const activity = main.slice(activityStart, activityEnd);
+  assert.ok(activityStart >= 0 && activityEnd > activityStart);
+  assert.equal((activity.match(/finalizeWorldTimeAdvance\(\)/g) ?? []).length, 2,
+    'both paid boat trips and ordinary daily activities must finalize their single returned time advance');
+  assert.match(activity, /state\.world = result\.state[\s\S]*?finalizeWorldTimeAdvance\(\)[\s\S]*?save\(true\)/);
+  assert.match(activity, /travelToPlace\(state\.world, firstVisitDestination\)[\s\S]*?finalizeWorldTimeAdvance\(\)[\s\S]*?save\(true\)/);
+  assert.doesNotMatch(activity, /advanceWorldTime\(state\.world\)/,
+    'daily activities must not apply a second clock advance after performDailyActivity');
+});
