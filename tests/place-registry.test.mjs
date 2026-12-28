@@ -141,3 +141,24 @@ test('repeat outdoor visits leave durable, location-specific details in town-map
   assert.match(main, /getTownLocationDescription\(selected\.id, state\.flags\)/);
   assert.match(main, /getTownLocationDescription\(place\.id, state\.flags\)/);
 });
+
+
+test('personal walking choices leave later memories at their matching town locations', async () => {
+  const personal = await loadTypeScript('../src/world/personal-activities.ts');
+  const cases = [
+    { activity: 'walk-lane', location: 'lane' },
+    { activity: 'green-walk', location: 'green-path' },
+    { activity: 'lake-walk', location: 'lake' }
+  ];
+  for (const item of cases) {
+    const event = personal.getPersonalActivityEvent(item.activity);
+    assert.ok(event, 'missing personal activity: ' + item.activity);
+    for (const choice of event.choices) {
+      const description = places.getTownLocationDescription(item.location, [choice.flag]);
+      assert.notEqual(description, places.getTownLocationDescription(item.location), choice.flag + ' should be visible on a later visit');
+    }
+  }
+  assert.equal(places.getTownLocationDescription('lane', ['personal-walk-green-channel']), places.getTownLocation('lane').description);
+  assert.equal(places.getTownLocationDescription('green-path', ['personal-walk-lake-long']), places.getTownLocation('green-path').description);
+  assert.equal(places.getTownLocationDescription('lake', ['personal-walk-lane-present']), places.getTownLocation('lake').description);
+});
