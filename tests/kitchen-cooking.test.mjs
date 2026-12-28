@@ -68,7 +68,10 @@ test('the cooking activity filters unavailable meals, closes cleanly with an emp
  assert.match(main,/prepareCookingChoice\(state\.economy, choice\.flag\)/);
  assert.match(main,/state\.economy = cooked\.economy/);
  assert.match(main,/advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
- assert.match(main,/personal-cooking/);
+ const personal=await readFile(new URL('../src/world/personal-activities.ts',import.meta.url),'utf8');
+ assert.match(personal,/personal-cooking-omelette/);
+ assert.match(personal,/personal-cooking-upma/);
+ assert.match(personal,/personal-cooking-improvised/);
  assert.match(main,/data-store-action="eggs"/);
  assert.match(main,/data-store-action="bread"/);
  assert.match(main,/data-store-action="rava"/);
