@@ -5018,7 +5018,7 @@ The selected response changes Candy's remembered approach to the conversation, b
 
 Ananya asks whether the residents should move the bench before they have watched the busier period. Meera says she would rather see the same view at two different hours before treating the photograph as a comparison. Devika points out that waiting does not mean the concern is being ignored; it means they have not yet agreed which change would answer it. Their disagreement is practical rather than personal. Each is trying to protect a different part of the question.
 
-I stay beside the table while they compare the two lines on the sketch. Nobody asks me to choose between them. The conversation has moved on from whether I have an opinion to what the residents need to observe before they make their own decision.
+I stay beside them while they compare the two lines in the sketchbook. Nobody asks me to choose between them. The conversation has moved on from whether I have an opinion to what the residents need to observe before they make their own decision.
 
 **If no eligible resident was present:** Omit all resident responses and any statement that the residents agreed to a next step. The selected response remains Candy's private perspective. I look at the bench, the tree and the noticeboard once more. I have a better sense of what I would pay attention to, but I have not shared that thought or changed what anyone else plans to do. The square carries on around me, and I leave the question open.
 
