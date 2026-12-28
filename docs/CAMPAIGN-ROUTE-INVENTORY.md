@@ -229,3 +229,8 @@ The final dialogue scan added explicit met-and-present conditions to two remaini
 
 The date-boundary reflection now distinguishes a resident-led C2-12 outcome Candy heard from a private Candy-only observation or a missed trial. It no longer implies that the bench had already moved or that passing had been proven easier after the clear-path choice. The remembered details describe only the temporary next step actually chosen by the residents. No route or choice is added.
 
+
+
+## C2-01 to C2-12 knowledge continuity — 28 December 2026
+
+C2-12 now distinguishes a resident-led C2-01 conversation from a Candy-only observation. Only a point Candy actually shared with an eligible resident may be carried forward into the later discussion. If C2-01 was Candy-only or missed, the temporary trial and residents' notes at C2-12 are independent resident developments, not a response to Candy's private choice. This is a knowledge-continuity correction only; no major choice, outcome, flag, schedule, character or runtime implementation is added. No current selected-path word count or playtime is claimed.
