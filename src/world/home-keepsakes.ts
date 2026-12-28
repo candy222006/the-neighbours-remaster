@@ -79,7 +79,10 @@ export function replaceHomeKeepsake(flags: readonly string[], hotspotId: string,
 export function retainHomeKeepsakeFlags(flags: readonly string[], retainedFlags: readonly string[]): string[] {
   const latestByHotspot = new Map<HomeKeepsake['hotspotId'], string>();
   const displayedPhotoFlags = new Set<string>();
+  let latestPhonePhotoFlag: string | null = null;
   for (const flag of flags) {
+    const photo = parsePhotoFlag(flag);
+    if (photo) latestPhonePhotoFlag = flag;
     const keepsake = parseKeepsakeFlag(flag);
     if (!keepsake) continue;
     latestByHotspot.set(keepsake.hotspotId, flag);
@@ -88,5 +91,7 @@ export function retainHomeKeepsakeFlags(flags: readonly string[], retainedFlags:
       encodeURIComponent(keepsake.title) + ':' + encodeURIComponent(keepsake.caption));
   }
   const nonKeepsakeFlags = retainedFlags.filter(flag => !flag.startsWith('home-keepsake:v1:'));
-  return [...new Set([...nonKeepsakeFlags, ...displayedPhotoFlags, ...latestByHotspot.values()])];
+  const preservedPhotos = [...displayedPhotoFlags].filter(flag => flag !== latestPhonePhotoFlag);
+  if (latestPhonePhotoFlag) preservedPhotos.push(latestPhonePhotoFlag);
+  return [...new Set([...nonKeepsakeFlags, ...preservedPhotos, ...latestByHotspot.values()])];
 }
