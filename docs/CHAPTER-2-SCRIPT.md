@@ -3408,15 +3408,9 @@ Nikhil asks whether the problem is the sweetness or the strength. The customer s
 
 **NIKHIL:** Better to ask than guess. If I make it less sweet without checking, someone else will tell me I've ruined their tea.
 
-The customer laughs. Nikhil returns to the counter without making a show of the exchange. He has not treated the comment as a complaint to defend against or a favour that requires an apology. It is a small piece of information he can use if the customer comes back.
-
-I watch him put the glass jug back beside the cups. The conversation has taken less than a minute. The customer goes back to reading, and Nikhil continues with the work he was doing before.
-
 The woman by the window turns a page. Nikhil glances towards her table, then looks away again. He says some people come in because they want a little conversation; others only want somewhere to sit and read. He tries to stay available without making a quiet customer feel as though they have to keep responding to him.
 
 **NIKHIL:** If they need something, they can ask. If they don't, the table is doing its job.
-
-I look towards the window. The woman has the book open beside her glass, and the sunlight has moved far enough that it no longer falls across the page. She seems comfortable. Nikhil does not keep checking whether she is enjoying herself or whether she needs another drink. He has noticed her without making her the centre of the room.
 
 The woman by the window closes her book. She puts the glass on the tray and thanks Nikhil again for keeping her place. He nods, takes the tray and clears the table after she leaves. The newspaper customer is still reading. Someone else comes in and chooses the window seat without asking whether it is the best one.
 
