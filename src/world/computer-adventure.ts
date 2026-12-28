@@ -199,8 +199,8 @@ export function stepTideboundState(state: TideboundState, input: TideboundInput,
     player.health = Math.min(3, player.health + 1);
     hint = 'First-aid kit collected.';
   }
-  let failed = state.failed;
-  let won = state.won;
+  let failed: boolean = state.failed;
+  let won: boolean = state.won;
   if (tile === 'H' && player.invulnerable <= 0) {
     player.health -= 1;
     const start = findTile(level, 'S');
