@@ -1,3 +1,15 @@
+## Shetty and Nayak adult-household progression audit — 28 December 2026
+
+Cross-checked C2-42, C2-44, C2-45, C2-20, C2-21, C2-25 and C2-60.
+
+Kiran's C2-44 professional boundary is applied to a specific report in C2-21; C2-20's question-led support for Kabir remains a separate parenting moment. Deepa's C2-42 school-permission and conditional plant-care boundaries remain distinct from her non-designer feedback to Isha in C2-60. Kavitha and Sandeep's C2-45 availability discussion is the source of the exact note later shown in C2-25; their absence is not recast as consent or opposition, and Tara's transport preference is not decided for her.
+
+The related school/plant details do not collapse into one repeated lesson: Deepa protects classroom authorship and permission, while Kavitha adjusts her biology teaching in response to a student's observation. The children’s work is not used as a public vote.
+
+No new prose was warranted. No screenplay, schedule, route, choice or flag changed. This is an editorial continuity finding, not runtime verification.
+
+---
+
 ## Mainline chronology and resident-availability audit — 28 December 2026
 
 Compared the 40 required screenplay entries against `src/world/daily-loop.ts` on the current main head `c9f2d021b12c2bac2d4a476654a45d1b0b026df0`. The scheduled named-resident scenes align with their authored day/period/location windows, including the Ananya, Meera, Devika, Shetty and Nayak household beats, Ajja's lake walk, Ajji's market visit, Tara's post-rehearsal square stop and the two Saturday-afternoon shared-square anchors. Café, market and bakery scenes also fall within their existing owner/vendor presence windows.
