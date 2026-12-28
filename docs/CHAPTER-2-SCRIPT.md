@@ -2792,27 +2792,13 @@ Sandeep says he can understand that. A route plan is useful until the road chang
 
 
 
-Kavitha says the lesson will work better if she leaves a little room for the students to disagree about what the pictures show. She does not need every answer to arrive in the same order. She only needs to keep the discussion tied to evidence rather than letting the loudest explanation become the class answer.
+Kavitha turns the page back towards herself and changes the order of two examples. She says she will begin with the student's photograph rather than the textbook diagram. Sandeep looks at the leaves again.
 
-Sandeep asks whether that means she will have to prepare another version of the lesson. She says no; she can change the question and keep the same material. The work is not always about adding more pages. Sometimes the useful change is deciding what to ask first.
+**SANDEEP:** So the lesson has changed because somebody noticed something.
 
-He glances at the stack of notes beside her elbow. There are more examples than she can reasonably use in one class. He asks whether she plans to take all of them.
+**KAVITHA:** A little. That's usually enough.
 
-**KAVITHA:** I always prepare more than I need. If the first example doesn't make sense to them, I don't want to stand there pretending it does.
-
-**SANDEEP:** You could also let them tell you why it doesn't.
-
-She considers that, then crosses out one of the backup examples. She leaves the photograph with the hidden ground in place. It gives her a question she can use without needing to supply the answer herself.
-
-For a moment, neither of them speaks. Sandeep moves his tea away from the edge of the papers. Kavitha notices and shifts the lesson plan back towards the middle of the table.
-
-**KAVITHA:** Thank you. Those pages are already in the wrong order.
-
-**SANDEEP:** I moved one glass. I haven't reorganised your school.
-
-**KAVITHA:** Good. I would have to mark that as an unauthorised intervention.
-
-He laughs, and the moment passes without either of them needing to turn it into a larger conversation. They know how the other works: he wants a route that can be changed when the road gives him new information; she wants a lesson that can make room for a question she did not expect. Neither of them needs the other to do the job for them.
+He smiles and moves his tea away from the papers. She thanks him without looking up, still deciding where the new question belongs.
 
 Sandeep's phone lights again. He reads the message, types a short reply and puts it face down. He says his work has been like that all week: a quiet hour can become busy without warning, and a free evening can disappear if something needs his attention. He does not want to say yes to a meeting and then cancel at the last minute.
 
