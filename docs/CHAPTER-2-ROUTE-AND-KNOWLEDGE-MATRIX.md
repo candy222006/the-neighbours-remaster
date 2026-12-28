@@ -435,3 +435,7 @@ C2-12's resident discussion records whether anyone asks to pause the temporary t
 
 The met-and-present condition applies to every resident-specific line and action, not merely the scene lead, opening description or paired exchanges. In C2-01 it covers the named choice responses and post-choice actions. In C2-12 it covers the mid-scene dialogue, named observations, note-taking and each resident-specific action within all four choice outcomes. If a resident is not known or not present, omit that resident's contribution rather than allowing another resident to inherit it. Generic group discussion is only valid when at least one eligible resident is present; the no-eligible-resident route remains Candy-only. No choice, route flag, outcome meaning or schedule is added.
 
+## C2-12 final named-dialogue correction — 28 December 2026
+
+Two remaining C2-12 lines by Meera and Devika now carry their own explicit met-and-present conditions. A conditional paragraph does not implicitly authorise a following speaker; each named line must independently satisfy the presence rule. This closes the remaining dialogue-level gap without changing route meaning.
+
