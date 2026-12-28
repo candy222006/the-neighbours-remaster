@@ -361,7 +361,7 @@ export const chapterOneStory: Story = {
   },
   "tuesday-breakfast-chat": {
     speaker: "Saraswathi", background: "living-room", day: "TUESDAY", period: "MORNING", next: "tuesday-lane",
-    text: "She places dosa and chutney on the table and sits for a moment instead of immediately returning to the kitchen. 'ivattu horage hoodare angadiyinda kottanbari kuda tandubidu. But don't buy too much; the bunches are enormous this week.' I ask whether she needs anything else. She thinks, names two things, forgets one, then remembers it just as I stand up. 'ayyo, sakkare! See, this is why I write lists.' She slides the paper towards me with a small smile."
+    text: "She places dosa and chutney on the table and sits for a moment instead of immediately returning to the kitchen. 'ivattu horage hodare angadiyinda kottambari kuda tandubidu. But don't buy too much; the bunches are enormous this week.' I ask whether she needs anything else. She thinks, names two things, forgets one, then remembers it just as I stand up. 'ayyo, sakkare! See, this is why I write lists.' She slides the paper towards me with a small smile."
   },
   "tuesday-shop-followup": {
     speaker: "Shopkeeper", background: "shop", day: "TUESDAY", period: "MORNING", next: "tuesday-tea",
