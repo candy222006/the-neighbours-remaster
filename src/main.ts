@@ -1915,7 +1915,7 @@ function renderMarket(): void {
 
   const basketLines = MARKET_PRODUCTS
     .filter(product => (marketBasket[product.id] ?? 0) > 0)
-    .map(product => ({ itemId: product.id, quantity: marketBasket[product.id] }));
+    .map(product => ({ itemId: product.id, quantity: marketBasket[product.id] ?? 0 }));
   const itemCount = basketLines.reduce((sum, line) => sum + line.quantity, 0);
   const total = basketLines.reduce((sum, line) => {
     const product = MARKET_PRODUCTS.find(item => item.id === line.itemId);
