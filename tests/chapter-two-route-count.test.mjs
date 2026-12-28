@@ -13,6 +13,12 @@ test("Chapter Two route counter covers the required route and seven major choice
   assert.equal(report.requiredEntries, 40);
   assert.equal(report.majorChoiceCount, 7);
   assert.equal(report.results.length, 2);
+  console.log("Chapter Two full-attendance route counts:", report.results.map((state) => ({
+    ishaSpokeAtC222: state.ishaSpokeAtC222,
+    shortest: state.shortest.words,
+    representative: state.representative.words,
+    longest: state.longest.words
+  })));
   for (const state of report.results) {
     for (const key of ["shortest", "representative", "longest"]) {
       assert.equal(state[key].perScene.length, 40);
