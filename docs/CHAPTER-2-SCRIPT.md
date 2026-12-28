@@ -5215,7 +5215,7 @@ This is a single closing acknowledgement, not a branching decision or an additio
 
 ## Current Chapter Two route-count status — 28 December 2026
 
-Verify game run **#2747** passed on current PR head `3c13d5e974f66567f7f393e4e3b7c198f228644d`: story/relationship validation passed, **703/703 tests passed**, TypeScript check passed and Vite production build passed. Latest screenplay content commit: `f22b0f4801fcdc076d244d3cfc3dc22f0516e134`. Latest route-counter commit: `afae04ec6628a2a9818f6b5742580b5190558a5e`.
+Verify game run **#2747** passed on PR head `3c13d5e974f66567f7f393e4e3b7c198f228644d` before the subsequent documentation-only updates: story/relationship validation passed, **703/703 tests passed**, TypeScript check passed and Vite production build passed. Latest route-bearing screenplay content commit: `f22b0f4801fcdc076d244d3cfc3dc22f0516e134`. Latest route-counter commit: `afae04ec6628a2a9818f6b5742580b5190558a5e`.
 
 The corrected route counter reports **55,917 shortest / 55,971 representative / 56,078 longest player-facing words** across 40 required mainline entries and seven major choices. This is a full-attendance/full-cast selected-path estimate under the contract above, not a typical route or measured runtime. At 240 WPM, the shortest estimate is about **3 h 53 min** and remains **16,083 words below** the approved 72,000-word lower target. The 5–6-hour target remains unmet.
 
