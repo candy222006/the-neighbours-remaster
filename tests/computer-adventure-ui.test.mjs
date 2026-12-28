@@ -30,6 +30,8 @@ test('Tidebound has keyboard and touch controls, exit/resume and saved stage pro
   assert.match(adventure, /activeComputerApp !== 'arcade'/);
   assert.match(main, /computer-tidebound-progress:v1:'\) \? 1024/);
   assert.match(main, /flag\.startsWith\('computer-tidebound-progress:v1:'\)/);
+  assert.match(main, /let tideboundStop: \(\(\) => void\) \| null = null/);
+  assert.match(main, /activeComputerApp !== 'arcade' && tideboundStop/);
 });
 
 test('Last Stand has a desktop-only return route to the arcade library', async () => {
