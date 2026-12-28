@@ -1906,3 +1906,7 @@ The voice test contained a contradictory assertion: it rejected the guide-approv
 ## Speaker attribution after choice consolidation — 29 December 2026
 
 The Meera greeting, both Devika introduction exchanges and the Friday Appa call now use separate Candy-speaker response beats. NPC dialogue remains attributed to the NPC, and Candy's continuous reply is displayed as Candy rather than being embedded under the other character's speaker label. These four added response beats increase the runtime scene-key count from 262 to 266; each sits on an existing route and has explicit day/period metadata. Regression tests check the speaker, response text and unchanged destination chain.
+
+## Tea-stall regulars voice pass — 29 December 2026
+
+The two recurring tea-stall locals are now identified in Chapter One as **Shankar**, a retired bus conductor, and **Basavaraj**, an auto-rickshaw driver. Their exchanges are presented as Candy's first-person observation, with Shankar's route/notice-board memory and Basavaraj's passenger/traffic perspective kept distinct. The generic `Regular 1` speaker labels have been removed. A voice regression test guards both names and their work-grounded distinction.
