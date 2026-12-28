@@ -123,3 +123,21 @@ test('completed neighbourhood lane clean-up becomes visible in the daily place a
   assert.match(main, /getTownLocationDescription\(selected\.id, state\.flags\)/);
   assert.match(main, /getTownLocationDescription\(place\.id, state\.flags\)/);
 });
+
+
+test('repeat outdoor visits leave durable, location-specific details in town-map and place descriptions', () => {
+  const green = places.getTownLocationDescription('green-path', ['personal-green-path-waterline', 'personal-green-path-footbridge']);
+  assert.match(green, /followed the water channel/);
+  assert.match(green, /footbridge has become a familiar pause/);
+  const square = places.getTownLocationDescription('square', ['personal-square-noticeboard', 'personal-square-bench']);
+  assert.match(square, /community notices/);
+  assert.match(square, /shaded benches/);
+  const lake = places.getTownLocationDescription('lake', ['personal-lakeside-reeds', 'personal-lakeside-reflections', 'personal-lakeside-pause']);
+  assert.match(lake, /followed the reed line/);
+  assert.match(lake, /watch the reflections/);
+  assert.match(lake, /familiar place to sit/);
+  assert.equal(places.getTownLocationDescription('green-path', []), places.getTownLocation('green-path').description);
+  assert.equal(places.getTownLocationDescription('square', ['personal-lakeside-pause']), places.getTownLocation('square').description);
+  assert.match(main, /getTownLocationDescription\(selected\.id, state\.flags\)/);
+  assert.match(main, /getTownLocationDescription\(place\.id, state\.flags\)/);
+});
