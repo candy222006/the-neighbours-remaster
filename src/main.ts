@@ -3531,7 +3531,7 @@ function renderDailyLife(): void {
       } else if (result.activity.id === 'tea-break') {
         renderTeaStallRegulars();
         renderTeaStallWallet();
-        $('#tea-stall-detail').textContent = PUBLIC_PLACE_ARRIVAL_DETAILS.tea.returning;
+        $('#tea-stall-detail').textContent = PUBLIC_PLACE_ARRIVAL_DETAILS.tea[firstTeaStallVisit ? 'first' : 'returning'];
         $('#tea-stall-modal').hidden = false;
       } else if (result.activity.id === 'visit-bakery') {
         renderBakery();
@@ -6824,7 +6824,7 @@ $('#visit-location-button').addEventListener('click', () => {
     renderTeaStallRegulars();
     renderTeaStallWallet();
     renderTeaStallSeatAction();
-    $('#tea-stall-detail').textContent = 'A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.';
+    $('#tea-stall-detail').textContent = PUBLIC_PLACE_ARRIVAL_DETAILS.tea.returning;
     return;
   }
   const canVisitStore = state.flags.includes('visited-provision') || state.beatId === 'tuesday-shop' || state.history.some(line => line.startsWith('Shopkeeper:'));
