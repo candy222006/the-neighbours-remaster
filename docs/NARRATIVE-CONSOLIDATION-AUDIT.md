@@ -1332,3 +1332,10 @@ Removed the immediately repeated statement that Candy and Rohan do not turn the 
 - Consolidated Isha's early prototype progression so C2-49 establishes the design question and one clear test from the doorway, while C2-22 remains the later application to the actual notice.
 - Preserved the three information blocks, the *Still being decided* heading, Isha's explanation of visual hierarchy, her refusal to assume the residents' assignment, Candy's unprimed-reader feedback, and the final reminder to test with someone who has not seen the draft.
 - Removed repeated rounds of asking what should be noticed first and restating the same temporary/contact uncertainty. No new choice, assignment, cast, location, schedule, flag, task or system. Exact-head CI/parser verification pending.
+
+
+## C2-44 professional-boundary consolidation — 28 December 2026
+
+- Re-read the complete Kiran scene against C2-21. Removed 2,931 characters of repeated explanation of the same observation/inspection/repair boundary while preserving the actual progression: the site-plan example, the water-direction mark that does not identify a source, the client's repeated request for cosmetic confirmation, Kiran deleting an unsupported “probably” reply, his carefully scoped response, and Candy's statement that he has no confident square observation to report.
+- Kept Kiran's professional autonomy, the first-meeting recovery, the no-investigation/no-monitoring boundary for Candy, ordinary use of the square, and C2-21 as the later distinct application. No new cast, location, choice, schedule, flag, task, system or responsibility.
+- Screenplay commit: `92860070dc27d39b1168a8ef9e2b02b7bc62cf46`. Exact-head parser and CI verification are pending; previous route counts are not current.
