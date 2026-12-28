@@ -11,7 +11,7 @@ async function loadModuleGraph(relativePath, cache = new Map()) {
       let javascript = ts.transpileModule(sourceText, {
         compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
       }).outputText;
-      const imports = [...javascript.matchAll(/from\\s+(['"])(\\.[^'"]+)\\1/g)];
+      const imports = [...javascript.matchAll(/from\s+(['"])(\.[^'"]+)\1/g)];
       for (const match of imports) {
         const childUrl = new URL(match[2].endsWith('.ts') ? match[2] : match[2] + '.ts', moduleUrl);
         const childDataUrl = await compile(childUrl);
@@ -129,14 +129,14 @@ test('the live save writer and restore path include every Phase 6 persistent led
   const saveEnd = main.indexOf('function restoreSave(raw: string): boolean', saveStart);
   const save = main.slice(saveStart, saveEnd);
   const restoreStart = main.indexOf('function restoreSave(raw: string): boolean');
-  const restoreEnd = main.indexOf('\\nfunction load()', restoreStart);
+  const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
   const restore = main.slice(restoreStart, restoreEnd);
 
   assert.ok(saveStart >= 0 && saveEnd > saveStart);
   assert.ok(restoreStart >= 0 && restoreEnd > restoreStart);
   for (const field of ['socialMemories', 'residentActivities', 'economy', 'flags', 'journal', 'history']) {
-    assert.match(save, new RegExp('\\\\b' + field + '\\\\s*:'));
-    assert.match(restore, new RegExp('\\\\b' + field + '\\\\s*:'));
+    assert.match(save, new RegExp('\\b' + field + '\\s*:'));
+    assert.match(restore, new RegExp('\\b' + field + '\\s*:'));
   }
   for (const helper of [
     'normalizeSocialMemoryState(candidate.socialMemories)',
@@ -149,5 +149,5 @@ test('the live save writer and restore path include every Phase 6 persistent led
   ]) assert.ok(restore.includes(helper), 'restoreSave must apply ' + helper);
 
   assert.match(main, /version: 12/);
-  assert.match(main, /PREVIOUS_SLOT_KEY_PREFIXES = \\[.*v11-.*v10-.*v9-.*v8-/);
+  assert.match(main, /PREVIOUS_SLOT_KEY_PREFIXES = \[.*v11-.*v10-.*v9-.*v8-/);
 });
