@@ -6404,10 +6404,12 @@ I leave the house with the same information he has: the concern was received, an
 
 **Provisional window:** Sunday 5 July, morning.  
 **Location:** Corner Café.  
-**Cast:** Candy; Ananya, Meera and Devika only if each is already known and naturally present. Nikhil is at work behind the counter.  
+**Cast:** Candy; the full neighbour exchange is available only when Ananya, Meera and Devika are each already known and naturally present. Nikhil is at work behind the counter.  
 **Mainline role:** Give the adult neighbours a brief social moment outside the shared-square discussion and their professional lives. This is not a meeting, group project or romance milestone. Each person arrives and leaves on her own schedule.
 
 **First-meeting recovery:** If Candy missed C2-52, Nikhil introduces himself as the owner of Corner Café: **NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window? Do not imply he recognises Candy or knows his usual seat. No persistent route flag is needed; this is the first introduction in this encounter.
+
+**Attendance gate:** Use the full neighbour exchange from Ananya's arrival through the three departures only if all three women are already known and naturally present at the café. If any one is unknown or unavailable, omit the named-neighbour exchange rather than forcing a partial group. Candy's café visit with Nikhil and the closing reflection still occur.
 
 The café is quiet enough that I can hear the cups being set down behind the counter. The morning crowd has thinned, leaving a few people at the window tables and one person reading near the wall.
 
@@ -6499,11 +6501,11 @@ Ananya leaves first. She has remembered something she wants to check at home, bu
 
 They do not arrange another meeting. They do not need to. The morning has been pleasant, and each of them has somewhere else to be.
 
-I remain at the table for a few minutes after they leave. The café returns to its ordinary rhythm. Someone reads by the window. Nikhil clears a cup. A scooter passes outside, its engine briefly louder than the conversation.
+I remain at the table for a few minutes. The café returns to its ordinary rhythm. Someone reads by the window. Nikhil clears a cup. A scooter passes outside, its engine briefly louder than the conversation.
 
-I have spent time with people who are not asking me to help with anything. Their lives have continued around the shared-space trial, and they have not become a group that needs to meet every time they have a free morning.
+The morning has been pleasant. Nothing has been arranged, and nothing needs to be. The people who came through the café have their own errands and unfinished thoughts to take home.
 
-When I leave, the envelope is gone with Meera, the book with Devika and the notebook with Ananya. Each has taken her own unfinished thought home.
+When I leave, I carry no new obligation with me.
 
 **Continuity:** This is a casual social encounter, not a scheduled meeting or group project. Each named neighbour appears only if already known and naturally present; omit unavailable residents. If Candy missed both C2-46 and C2-77, replace the question about another engineering project with: **CANDY:** What have they been building? **ANANYA:** A paper bridge for a school project. They've got it standing with a toy car on top, and now they want to see if it can carry two. Do not call it another project or assume he saw the earlier bridge. If he attended either earlier scene, retain the existing question and follow-up. Meera's envelope remains private. No romance milestone, new invitation, recurring gathering or shared obligation is created.
 
