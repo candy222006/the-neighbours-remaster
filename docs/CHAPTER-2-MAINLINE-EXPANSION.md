@@ -1,3 +1,18 @@
+## Late Chapter Two missed-acquaintance recovery audit — 29 December 2026
+
+Extended the recovery audit to the third-week scenes and found four further gaps:
+
+- **C2-21:** Kiran now introduces himself if Candy missed both C2-44 and C2-20; the existing `met-kiran-shetty` flag and first-meeting memory are set.
+- **C2-80:** Kiran can still be introduced if Candy also missed C2-21; the same existing acquaintance state is used.
+- **C2-81:** Sandeep introduces himself if C2-45 was missed, using the existing resident acquaintance record rather than a new route flag.
+- **C2-79:** Nikhil's familiar "Same table?" greeting is used only if C2-52 was attended. Otherwise he introduces himself as the café owner; no persistent route flag is created.
+
+Together with the earlier C2-78 Kabir recovery, this closes the remaining late-chapter first-meeting gaps found in the pass. Added regression assertions to `tests/chapter-two-route-count.test.mjs`; Node/CI execution remains pending.
+
+The four new author-only recovery blocks add **232 excluded words**. Total exclusions: **23 blocks / 1,331 words**. Selected-path estimate remains **72,036 / 72,087 / 72,238** because these recovery blocks are excluded. No new scene, route flag, choice, schedule or system.
+
+---
+
 ## C2-78 Kabir first-meeting recovery — 29 December 2026
 
 Added a first-meeting recovery to C2-78 for the route where Candy missed both C2-20 and optional C2-41. Kabir now introduces himself naturally before showing the movable bus-stop card and sets the existing `met-kabir` flag/first-meeting memory. If either earlier scene was attended, the introduction is omitted. No new flag or route is created.
