@@ -1344,3 +1344,15 @@
 .computer-mail-compose .computer-mail-actions{margin-top:3px}
 
 @media(max-width:560px){.computer-mail-layout{grid-template-columns:1fr}.computer-mail-folders{grid-template-columns:repeat(3,minmax(0,1fr))}.computer-mail-folder{text-align:center;padding:9px 4px;font-size:9px}.computer-mail-header{align-items:flex-start}.computer-mail-header>button{flex:0 0 auto}.computer-mail-panel{padding:9px}}
+
+
+/* Computer file folders and private phone/computer handoffs. */
+.computer-folder-bar{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 16px}
+.computer-folder-bar button{padding:8px 11px;border:1px solid #ffffff24;background:#ffffff08;color:#b8c4b7;border-radius:999px;font-size:10px}
+.computer-folder-bar button.is-current{border-color:#d5b58a;background:#d5b58a18;color:#f3d8b4}
+.computer-file-name,.computer-file-editor,.computer-folder-bar+input,.phone-shared-compose input,.phone-shared-compose textarea{width:100%;box-sizing:border-box}
+.phone-shared-content h3{margin:0 0 8px;color:#f0d2a9;font:22px Georgia,serif}
+.phone-shared-card,.phone-shared-compose{display:grid;gap:10px;margin:12px 0;padding:13px;border:1px solid #ffffff20;background:#ffffff08}
+.phone-shared-card pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;color:#d5ded3;font:12px/1.6 ui-monospace,monospace}
+.phone-shared-compose input,.phone-shared-compose textarea{padding:10px;border:1px solid #ffffff24;background:#101b17;color:#f2f2e8}
+@media(max-width:560px){.computer-folder-bar button{font-size:9px;padding:7px 9px}.phone-shared-card,.phone-shared-compose{padding:10px}}
