@@ -3616,6 +3616,17 @@ She does not ask for a list of places Candy has visited or people he has met. Sh
 
 I say it is different, though I am still learning which parts of the day belong to which people. Some places are familiar from childhood. The way people use them now is not.
 
+**PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION**
+
+If Candy's opening motivation flag is present, use exactly one of the following short exchanges before Nandini asks whether the neighbourhood has changed. Do not add a player prompt.
+
+- If `stay-motivation-grandparents`: **CANDY:** I wanted the ordinary time with Ajja and Ajji. I think that is what I am getting used to most—not having to wait for a special plan to sit with them. **AMMA:** That's the part I hoped you would have. The rest can happen around it.
+- If `stay-motivation-neighbourhood`: **CANDY:** I wanted to see what the neighbourhood is like now. I have started noticing that knowing a road and knowing the people who use it are two different things. **NANDINI:** That's a better discovery than a list of shops.
+- If `stay-motivation-rhythm`: **CANDY:** I wanted a few ordinary weeks without planning every day around the visit. I am still settling in, but the days are beginning to feel less like an itinerary. **AMMA:** Good. You don't have to make them prove anything.
+
+If the flag is absent on an older save, omit this callback. Never infer a motivation from later behaviour or from a missed scene.
+
+
 Nandini asks whether the neighbourhood has changed or whether Candy is only noticing it because he has more time.
 
 **NANDINI:** Maybe both. You used to come home and say you went to the shop and then came back. Now you're learning which person is at the shop and when.
