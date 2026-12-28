@@ -94,6 +94,7 @@ test('calendar, notification centre and reminder controls are wired to persisted
   assert.match(main, /flag\.startsWith\('phone-reminder:v1:'\) \? 512/, 'reminder records keep their existing extended save limit');
   assert.match(main, /flag\.startsWith\('computer-notes:v1:'\) \|\| flag\.startsWith\('computer-files:v1:'\) \|\| flag\.startsWith\('computer-notebooks:v1:'\) \|\| flag\.startsWith\('computer-spreadsheets-state:'\) \? 50000/, 'personal writing, file and spreadsheet payloads are not truncated by the generic flag-length cap');
   assert.match(main, /flag\.startsWith\('computer-note:'\) \? 12000/, 'legacy notes survive long enough to migrate');
+  assert.match(main, /computer-email-state:.*50000/, 'offline email state has a dedicated extended payload limit');
   assert.match(main, /flag\.startsWith\('harbour-days-state:'\) \? 12000/, 'Harbour Days state survives save restoration without truncation');
   assert.ok(main.includes("flag.startsWith('harbour-days-state:')"), 'Harbour Days state survives the general flag-count retention cap');
   assert.ok(main.includes("flag.startsWith('computer-workspace-pin:')"), 'workspace pins survive the general flag-count retention cap');
