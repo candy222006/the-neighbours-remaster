@@ -1897,8 +1897,12 @@ Regression tests cover the visible responses, unchanged destinations and Devika'
 
 The final source scan found three remaining English loanwords written phonetically inside Kannada dialogue. They now use their normal English spellings: `tension`, `file` and `phone`. The shopkeeper's family-name reference now uses canonical `Rao`, and Devika's surname is consistently `Menon`, matching the character bible. Voice regression tests reject the old phonetic forms and assert the canonical names.
 
-A source-only check at code/test head `e854e08c087eccf04e2e90bef93152ec4366bb85` found 262 Chapter One scene keys, no unresolved `next` destinations, no Kannada Unicode characters and none of the known disallowed spellings. This is a static scan only; it is not an executed test suite or proof that every flag-gated callback is reachable. Exact-head Actions verification remains pending.
+A source-only check after the four speaker-attributed reply beats found 266 Chapter One scene keys, no unresolved `next` destinations, no Kannada Unicode characters and none of the known disallowed spellings. The four new Candy response beats are inserted into existing routes. This is a static scan only; it is not an executed test suite or proof that every flag-gated callback is reachable. Exact-head Actions verification remains pending.
 
 ## Romanised spelling regression correction — 29 December 2026
 
 The voice test contained a contradictory assertion: it rejected the guide-approved spelling `aytu` while also requiring `aytu` to appear in player-facing text. The banned-form list now rejects `aaytu` and permits `aytu`, matching the voice guide. A source scan confirms that no banned form remains in the Chapter One runtime. The test change has not yet been executed in CI.
+
+## Speaker attribution after choice consolidation — 29 December 2026
+
+The Meera greeting, both Devika introduction exchanges and the Friday Appa call now use separate Candy-speaker response beats. NPC dialogue remains attributed to the NPC, and Candy's continuous reply is displayed as Candy rather than being embedded under the other character's speaker label. These four added response beats increase the runtime scene-key count from 262 to 266; each sits on an existing route and has explicit day/period metadata. Regression tests check the speaker, response text and unchanged destination chain.
