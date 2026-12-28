@@ -1003,25 +1003,11 @@ He smiles slightly.
 
 **BASAVARAJ:** And if you are not sure, ask. Nobody is giving marks for knowing every lane.
 
-I ask Basavaraj how someone should choose a route when they do not know the area well.
-
-**CANDY:** If I don't know the roads, what should I tell someone when I ask for directions?
-
-**BASAVARAJ:** Tell them what matters. Where are you going? Are you carrying something? Is there a turn you want to avoid? Do you need a particular entrance? Asking only for the shortest way leaves out the important part.
-
-He turns the receipt over and writes three small reminders: *destination, what you're carrying, what you want to avoid*. It is not a formal checklist. It is a way to remember what to mention before somebody points down a road.
-
 I tell him I usually prefer a route I recognise, even if it takes a little longer.
 
 **BASAVARAJ:** That's sensible. A known turn can make a journey feel simpler. Just learn one alternative before you need it.
 
-He points out the landmark at the lane entrance and the wider turn near the market. He says a road can feel quiet in the morning and become busy when deliveries arrive. A familiar route is useful, but it helps to know what changes around it.
-
-I say I would rather take a longer road if it meant avoiding a crowded turn.
-
-**BASAVARAJ:** That can be a good trade. But a quiet road is not automatically easier at every hour. Walk it once in daylight. Then you know what you're choosing.
-
-He does not tell me which route to prefer. He says that when he was learning the town, he remembered roads by the places where he had to slow down, not only by street names. Following someone once can teach a route; making the return journey deliberately is how it becomes familiar. There is no shame in asking for directions again.
+He points to the landmark at the lane entrance and the wider turn near the market. A road can feel quiet in the morning and become busy when deliveries arrive. If I want to learn an unfamiliar route, he says, I should walk it once in daylight and notice one landmark at the place where I would otherwise hesitate. There is no shame in asking for directions again.
 
 Before he puts the receipt away, he asks where I would send someone who had just arrived in town and wanted to find my grandparents' house. I start with the tea stall and the turn near the junction. Then I mention the bakery, but I am not sure whether I should send them past it or tell them to turn before it.
 
