@@ -4078,7 +4078,8 @@ function renderHomeExploration(): void {
   homeStory.innerHTML = '';
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
-  const residentsHere = peopleAt(day, period, 'home', state.flags, state.world.dayIndex);
+  const residentsHere = peopleAt(day, period, 'home', state.flags, state.world.dayIndex)
+    .filter(resident => resident.homeRoomId === room.id);
   const homePresence = $('#neighbour-home-presence');
   homePresence.replaceChildren();
   const presenceLabel = document.createElement('span');
