@@ -1408,7 +1408,7 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'EVENING',
-    text: 'Ajja lets the conversation settle for a moment. The evening breeze moves through the veranda, and his newspaper rests on his knee. There are still a few things I could ask about, but I do not need to fit the whole week into one conversation.',
+    text: 'Ajja lets the answer settle. The conversation remains open; nobody is in a hurry.',
     choices: sundayEveningChoices
   },
   'sunday-relationship-ananya': {
