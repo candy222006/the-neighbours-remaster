@@ -1,3 +1,13 @@
+## Mainline chronology and resident-availability audit — 28 December 2026
+
+Compared the 40 required screenplay entries against `src/world/daily-loop.ts` on the current main head `c9f2d021b12c2bac2d4a476654a45d1b0b026df0`. The scheduled named-resident scenes align with their authored day/period/location windows, including the Ananya, Meera, Devika, Shetty and Nayak household beats, Ajja's lake walk, Ajji's market visit, Tara's post-rehearsal square stop and the two Saturday-afternoon shared-square anchors. Café, market and bakery scenes also fall within their existing owner/vendor presence windows.
+
+C2-28's morning and afternoon are separate segments; the afternoon can run if the morning is missed. C2-62 is an authored family-at-home night coda while the grandparents wind down; it does not claim they are available for a free-roam visit during their busy night period.
+
+No date/period/location correction was justified. This audit does not establish that screenplay-only entries are integrated into runtime, and it does not change or review the system schedule itself.
+
+---
+
 ## Seven-choice payoff and recovery-chain audit — 28 December 2026
 
 Reviewed the current master screenplay's major choices and downstream callbacks, including the shared-square resident-presence rules, Devika's wording note, Meera's editorial decision, Rohan's invitation memory and Isha's knowledge gate.
