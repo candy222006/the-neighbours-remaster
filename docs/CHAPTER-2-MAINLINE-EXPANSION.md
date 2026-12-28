@@ -1,3 +1,12 @@
+## C2-14 Meera photo-essay closing callback — 28 December 2026
+
+Added a C2-61-attendance-gated closing reflection in C2-14. Candy may remember *Between showers* only if he visited Meera during the personal photo-essay scene; the title remains provisional and Meera's own, with no implied publication or promise to Candy. If C2-61 was missed, the paragraph is omitted.
+
+- Screenplay commit: `bbdd1b7c86e35ffab24f8285a2bae16779e8c8d4`.
+- Added **54 tokens** to the full-attendance path under the committed parser tokenizer. Arithmetic route estimate: **49,986 / 50,047 / 50,174** shortest/representative/longest. Shortest remains **22,014 words** below the 72,000-word floor. Not a fresh parser execution or measured runtime.
+
+---
+
 ## Full first-meeting and missed-scene recovery audit — 28 December 2026
 
 Rechecked the first-meeting/recovery chain across the required scenes and the optional C2-41 route. The chains now remain self-contained: Meera can be introduced at C2-17, recovered at C2-59/C2-47/C2-28, and her home visit C2-61 is skipped until she is known; Kiran can be recovered in C2-20 after missed C2-44; Isha and Deepa have C2-60 recovery; Rohan and Tara have C2-26/C2-37 recovery; Kavitha/Sandeep's C2-45 introduction is not falsely assumed by the public note in C2-25. C2-41 now introduces Deepa/Kabir only if C2-42/C2-20 were missed.
