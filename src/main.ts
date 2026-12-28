@@ -248,9 +248,11 @@ const phoneMessages: PhoneMessage[] = [
   { id: 'meera-photo-update', sender: 'Meera Iyer', day: 'WEDNESDAY', requiresFlag: 'asked-meera-about-photography', body: 'Tiny update: got the rain-on-leaves shot in the end. ಬೆಳಕು finally cooperated.' },
   { id: 'devika-noticeboard', sender: 'Devika Menon', day: 'THURSDAY', requiresFlag: 'returned-devika-folder', body: 'For anyone heading to the square: the noticeboard has the revised water-supply schedule. Please use the latest sheet, not the old photo circulating here.' }
 ];
-const phoneContacts: { id: string; name: string; role: string; flag: string; family?: boolean }[] = [
-  { id: 'lakshmi', name: 'Lakshmi · Amma', role: 'Immediate family · Mother', flag: '', family: true },
-  { id: 'nandini', name: 'Nandini · Akka', role: 'Immediate family · Older sister', flag: '', family: true },
+const phoneContacts: { id: string; name: string; role: string; flag: string; family?: boolean; callCharacter?: 'lakshmi' | 'raghav' | 'nandini' | 'arjun'; privateChat?: boolean }[] = [
+  { id: 'lakshmi', name: 'Lakshmi · Amma', role: 'Immediate family · Mother', flag: '', family: true, callCharacter: 'lakshmi', privateChat: true },
+  { id: 'raghav', name: 'Raghav · Appa', role: 'Immediate family · Father', flag: '', family: true, callCharacter: 'raghav' },
+  { id: 'nandini', name: 'Nandini · Akka', role: 'Immediate family · Older sister', flag: '', family: true, callCharacter: 'nandini', privateChat: true },
+  { id: 'arjun', name: 'Arjun Rao', role: 'Immediate family · Older brother', flag: '', family: true, callCharacter: 'arjun' },
   { id: 'ananya', name: 'Ananya Rao', role: 'Neighbour · Interior designer', flag: 'met-ananya' },
   { id: 'meera', name: 'Meera Iyer', role: 'Neighbour · Photographer', flag: 'met-meera' },
   { id: 'devika', name: 'Devika Menon', role: 'Neighbour · Legal consultant', flag: 'returned-devika-folder' }
@@ -1391,15 +1393,26 @@ function renderPhoneContacts(): void {
       name.textContent = contact.name;
       const role = document.createElement('span');
       role.textContent = contact.role;
-      const open = document.createElement('button');
-      open.type = 'button';
-      open.textContent = 'OPEN PRIVATE CHAT';
-      open.addEventListener('click', () => {
-        activePhoneTab = 'private';
-        selectedPhoneTarget = { tab: 'private', id: contact.family ? 'family-' + contact.id : contact.id };
-        renderPhone();
-      });
-      card.append(name, role, open);
+      card.append(name, role);
+      if (contact.privateChat !== false) {
+        const open = document.createElement('button');
+        open.type = 'button';
+        open.textContent = 'OPEN PRIVATE CHAT';
+        open.addEventListener('click', () => {
+          activePhoneTab = 'private';
+          selectedPhoneTarget = { tab: 'private', id: contact.family ? 'family-' + contact.id : contact.id };
+          renderPhone();
+        });
+        card.append(open);
+      }
+      if (contact.callCharacter) {
+        const call = document.createElement('button');
+        call.type = 'button';
+        call.className = 'phone-family-call';
+        call.textContent = 'CALL ' + (contact.callCharacter === 'lakshmi' ? 'AMMA' : contact.callCharacter === 'raghav' ? 'APPA' : contact.callCharacter === 'nandini' ? 'AKKA' : 'ARJUN');
+        call.addEventListener('click', () => openFamilyCall(contact.callCharacter!));
+        card.append(call);
+      }
       contacts.append(card);
     }
   }
