@@ -765,7 +765,7 @@ test('five save slots can load, copy current progress and require confirmation b
   assert.match(main, /function startNewGameInSlot\(id: string\)/);
   assert.match(main, /CONFIRM OVERWRITE/);
   assert.match(main, /CONFIRM SAVE HERE/);
-  assert.match(main, /localStorage\.setItem\(ACTIVE_SLOT_KEY, activeSlotId\)/);
+  assert.match(main, /writeSaveSlot\(\s*localStorage,\s*slotStorageKey\(activeSlotId\),\s*ACTIVE_SLOT_KEY,\s*activeSlotId,/);
   assert.match(main, /id="save-slots-modal"/);
   assert.match(main, /id="save-slot-list"/);
   assert.match(main, /id="save-slots-button"/);
@@ -774,7 +774,7 @@ test('five save slots can load, copy current progress and require confirmation b
 
 test('autosave writes the active slot after choices, activities and completed dialogue', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /localStorage\.setItem\(slotStorageKey\(activeSlotId\), JSON\.stringify\(state\)\)/);
+  assert.match(main, /writeSaveSlot\([\s\S]*JSON\.stringify\(state\)/);
   assert.match(main, /function finishDialogueText\(\): void/);
   assert.match(main, /save\(true\)/);
   assert.match(main, /state\.savedAt = Date\.now\(\)/);
