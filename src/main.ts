@@ -6455,7 +6455,7 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
               return;
             }
             state.economy = cooked.economy;
-            const ingredients = cooked.recipe.ingredients.map(item => item.itemId + ' × ' + item.quantity).join(', ');
+            const ingredients = cooked.recipe.ingredients.map(item => item.name + ' × ' + item.quantity).join(', ');
             state.history.push('Kitchen — prepared ' + cooked.recipe.name + ' using ' + ingredients + '.');
           }
           state.history.push('Candy — ' + event.title + ': ' + event.text);
