@@ -296,3 +296,12 @@ test("Chapter Two playable-order map matches the full three-week screenplay chro
   assert.ok(!map.includes("\\n| Sat 20 Jun, afternoon"));
   assert.ok(map.indexOf("C2-84 — The book on the shelf") < map.indexOf("C2-14 — The next week begins"));
 });
+
+
+test("C2-57 family call describes the actual length of Candy's stay", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = screenplay.slice(screenplay.indexOf("## C2-57 —"), screenplay.indexOf("## C2-58 —"));
+  assert.ok(scene.includes("**Provisional window:** Tuesday 30 June, evening."));
+  assert.ok(scene.includes("**NANDINI:** You've been there just over two weeks."));
+  assert.ok(!scene.includes("You've been there nearly two weeks."));
+});
