@@ -1,3 +1,19 @@
+# Latest execution checkpoint — 28 December 2026 (C2-22 / C2-37 / C2-32 / C2-50 / C2-15 / C2-16)
+
+- Live PR #283 remains **open, draft and unmerged**. Current story branch head at this handoff update: `af39911cb4f239fb8b00e851a0b5a04340ac0204`. Latest main observed: `7b2cb480edafb9b82431925b237b6232f1d4891d`. PR base SHA remains `912dd4f2667a7a6112468115667c1c9915576d23`; do not merge or rebase while the Chapter Two story pass is active.
+- Verify game **#2902 passed** on exact screenplay/parser head `d1cfb1e454dc57a50cce4d3661ccc465fe656336`: story/relationship validation, **725/725 tests**, TypeScript checking and Vite production build all passed. The subsequent branch commits `4a5599e`, `cfcfbc2` and `af39911` are documentation-only refreshes; verify the latest docs-head workflow before calling the entire current branch green.
+- Exact selected-path count from #2902: **54,076 shortest / 54,137 representative / 54,264 longest** player-facing words across 40 required entries and seven major choices, assuming full attendance/full cast. Parser exclusions: 15 first-meeting recovery blocks / 866 author-only words; one household-memory catalogue / 40 author-only words; Candy-only C2-22 presence fallback; C2-28 morning; optional C2-41/C2-63; author/continuity material. At 240 WPM the shortest estimate is about **3 h 45 min**, still **17,924 words below** the 72,000-word lower target. This is not measured runtime; the approved 5–6-hour target remains unmet.
+- Narrative changes in this pass:
+  - C2-22 now occurs at the existing square noticeboard. Isha's dialogue is conditional on Candy having met her and her being present; otherwise a self-contained Candy-only notice reading is used. The route parser counts the Isha-present full-attendance version and excludes the fallback.
+  - C2-37's recap now matches C2-12's actual trial observation; Tara's rehearsal decision remains within her own music group.
+  - C2-32's veranda seat move now follows Ajji testing the passage with the tray.
+  - C2-50 removes a duplicated market question; the route matrix now describes Leela's short working exchange accurately.
+  - C2-15 fixes a malformed speaker label and trims a repeated bench observation/decision question. C2-16 removes repeated route advice while preserving Basavaraj's established auto-driver role and Candy's directions practice.
+- Updated together: screenplay, route/knowledge matrix, narrative consolidation audit, longform campaign status, PR description and this handoff. No new choice, NPC, principal home, location, schedule, job, chore, gameplay system or romance route was introduced. No Mira-owned files were changed.
+- No manual playthrough, Android-device test, APK build, runtime integration or verified Chapter Two duration is claimed. Continue **Chapter Two only**, one chapter at a time; do not start Chapter Three, review Mira's systems, coordinate with Mira unless she communicates first, or begin APK work.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-42 trim verified)
 
 - Refreshed live repository state: PR #283 remains **open, draft and unmerged** on `avi/chapter-two-mainline-expansion-1`. Exact current branch head: `cca2f0af291c89ee334ce4137d47ae3a30cbba36`. Current main observed: `a315fc5e243ecaeea32eea1581203457756fbdf2`. Do not merge or rebase during the Chapter Two story pass.
