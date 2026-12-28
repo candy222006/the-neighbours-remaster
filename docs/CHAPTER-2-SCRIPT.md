@@ -3700,6 +3700,16 @@ She says freelance work has taught her to count the parts a client may not see: 
 
 Her phone remains quiet. The client may accept the separate estimate or decide the original set is enough. Meera closes the notebook and camera bag.
 
+We reach the bend before her phone vibrates. She checks the screen. The reply is brief: *That makes sense. Please keep the original delivery as planned. We can decide later whether the additional angles are still needed.*
+
+She reads it once more, then locks the screen.
+
+**CANDY:** So that's settled?
+
+**MEERA:** The original work is. The extra work isn't. That's a useful difference.
+
+She does not sound triumphant, only relieved that the two requests are no longer being treated as one promise. She says she will finish the agreed set before deciding whether there is room for another visit. No date is offered, and no additional work has been booked.
+
 **MEERA:** I should get the original set ready. That's the work I actually promised.
 
 We walk a little way along the path before going our separate ways. She leaves the reply where it is and returns her attention to the morning.
