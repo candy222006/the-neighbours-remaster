@@ -2443,39 +2443,55 @@ The small seat has not been permanently assigned to one place. Nobody has been g
 **Provisional window:** Monday 22 June, morning.  
 **Location:** Shetty home, veranda.  
 **Cast:** Deepa; Candy. Kabir is not assumed to be present.  
-**Mainline role:** Give Deepa a distinct main-story perspective on shade, plants and the needs of people who use the square, without turning her into its gardener or organiser.
+**Mainline role:** Give Deepa a distinct main-story perspective on shade, plants and the needs of people who use the square, while showing her school-administration work as a separate part of her life. Do not turn her into the square's gardener or organiser.
 
-Deepa is moving two pots away from the edge of the veranda. One has a new shoot; the other has leaves with small rain marks. A school folder is open on the table, and a steel tumbler sits beside it. She shifts the first pot, checks the soil with one finger and turns it a little so the leaves face the light.
+**First-meeting recovery:** If Candy has not met Deepa, she gives a brief natural introduction before the conversation: **DEEPA:** I'm Deepa, Isha and Kabir's mother. We've seen each other around, but I don't think we've properly met. Set `met-deepa-shetty` and the first-meeting memory. Do not also play the already-known greeting.
+
+Deepa is moving two pots away from the edge of the veranda. One has a new shoot; the other has leaves marked by the last rain. A school folder is open on the table beside her tea. She checks the soil in the smaller pot, turns it a little towards the light, then looks at the folder again.
 
 **DEEPA:** The square gets a lot of sun after eleven. People think the tree is enough shade, but the bench is on the wrong side once the light moves.
 
-She is not talking about a design drawing. She has noticed the light changing across the place at different times, and she has seen people pause near the tree rather than use the bench. She says the shade is not a fixed object. The tree gives one kind of shelter in the morning; later, the shadow moves and the ground near the trunk can become crowded.
+She is not talking about a design drawing. She has noticed the shadow changing across the place at different times, and she has seen people pause near the tree rather than use the bench. The tree gives one kind of shelter in the morning; later, the shadow moves and the ground near the trunk can become crowded.
 
 **CANDY:** Would more plants help?
 
 **DEEPA:** Maybe. But plants need care, and people need room. I don't want to turn the place into a garden that nobody can walk through.
 
-She points to the two pots. One would tolerate more sun than the other, but neither is suited to being left in a place where people might knock it over. She says a plant can make a corner pleasant, but it can also narrow a route if it is placed without thinking about how people pass.
+She points to the two pots. One would tolerate more sun than the other, but neither belongs somewhere people might knock it over. A plant can make a corner pleasant; it can also narrow a route if it is placed without considering how people pass.
 
-She takes the school folder back and opens it to a page with a few notes. One is about children having room to make choices. Another is about adults asking questions before deciding what a space is for. She does not show Candy the whole folder; it is her work, and she has not finished it. She has also kept a few drawings the students made after she asked them to sketch a place where they like to wait. One child drew the tree much larger than the bench; another left the open patch blank and wrote that it was where games could change. Deepa says the drawings are not a survey and cannot speak for every child. They have simply reminded her to ask what people use the space for before deciding what should be added.
+Her phone lights beside the folder. She reads a message from a colleague at school and checks the timetable printed inside. A class needs to move rooms for an activity, but the room requested is already being used by another group. Deepa looks at the available spaces, checks which one has enough desks and replies with a different room and a slightly later start. She asks the teacher to confirm before she changes the printed copy.
+
+**CANDY:** Is that the sort of thing you handle at school?
+
+**DEEPA:** All the time. Not always rooms. Sometimes a time changes, or somebody needs to know which version of the schedule is current.
+
+She says the work is often a series of small adjustments. A room can look free on a timetable but still be needed for something that has already been arranged. If she moves one class without checking the rest, she has only pushed the problem onto somebody else. She does not mind changing a plan; she dislikes making a change that leaves the next person to discover it too late.
+
+The message comes back with a confirmation. Deepa marks the change in her folder and puts the phone down. She does not make a ceremony of it. The next person now has the right room and time, and she can return to what she was doing.
+
+The folder contains a few notes about children having room to make choices. Deepa has also kept drawings from a classroom exercise in which students sketched a place where they liked to wait. One child drew the tree much larger than the bench; another left an open patch blank and wrote that it was where games could change. Deepa says the drawings are not a survey and cannot speak for every child. They reminded her to ask what people use a space for before deciding what should be added.
 
 **CANDY:** Do you think the square needs a garden?
 
 **DEEPA:** I think it needs to stay usable. A plant might help one corner. It won't make the whole place better by itself.
 
-She says she enjoys looking after plants at home because she can see when they need water and move them if the light changes. A shared space is different. If she brings a plant there, someone else may have to notice when it dries out. She does not want a kind offer to become a silent obligation.
+She enjoys looking after plants at home because she can see when they need water and move them if the light changes. A shared space is different. If she brings a plant there, somebody else may have to notice when it dries out. She does not want a kind offer to become a silent obligation.
 
 **DEEPA:** I can give something. I can't promise to be there every day to look after it.
 
-She asks whether I have noticed the shade myself. I say I have seen people stand beneath the tree, but I have not paid attention to how long they stay. Deepa listens without correcting me. She says the point is not to collect one perfect opinion. It is to remember that people use the same place differently.
+She asks whether I have noticed the shade myself. I say I have seen people stand beneath the tree, but I have not paid attention to how long they stay. Deepa listens without correcting me. The point is not to collect one perfect opinion; it is to remember that people use the same place differently.
 
-She says one child drew the bench but left the seat empty. When Deepa asked why, the child said they liked sitting there when a parent was nearby, but not when older children were playing around it. Deepa does not treat that as a rule about who may sit. It is one child's description of how the place feels at one time.
+She turns one of the drawings towards herself. The child who drew the empty patch had been asked why there was so much blank space. The answer was that the space was where a game could change when more people arrived. Another child drew a bench with nobody sitting on it and explained that the empty place beside it was where a friend could join later.
 
-**DEEPA:** If I tell the child what the bench is for, I might miss what they were trying to show me.
+**DEEPA:** I was asking what they wanted added. Some of them were showing me what they wanted left alone.
 
-I ask whether she would take the drawings to the residents. Deepa says only if the school and the children are comfortable with that. They are not public plans. She can talk about what she learned without showing anyone's work. A child's drawing can reveal a question adults have not thought to ask, but it cannot represent every child or decide the whole layout.
+She does not treat the drawings as a vote. They came from a classroom exercise, not a public consultation, and the children were not asked to decide what the square should become. She says they are useful because they remind an adult to ask a better question, not because they provide an answer that can be carried into a residents' discussion without context.
 
-She says the open patch may be useful precisely because it does not have a fixed purpose. The residents should be careful not to fill every empty space with an object just because they want the square to look finished.
+**CANDY:** Would you show the drawings to the other residents?
+
+**DEEPA:** Not the children's work. I can explain the thought without passing their pages around. If I wanted to show a drawing outside the class, I'd need to ask first.
+
+She closes the folder halfway, leaving the page visible to herself. There is a note in the margin: *space to wait is not the same as space to play*. She may use that distinction when she talks about the square, but she will not tell the residents that children have asked for a particular layout. They have not.
 
 I ask whether she has a plant that could tolerate the changing light. She names a hardy option, then explains that the residents should decide where it would go and who can realistically care for it. She may offer a small cutting if the place and responsibility are clear, but she does not promise daily watering or ongoing maintenance.
 
@@ -2483,45 +2499,19 @@ I ask whether she has a plant that could tolerate the changing light. She names 
 
 She says she will come to the trial if her schedule allows, but she does not want to promise that she will stay the whole afternoon. She can use the square when she is there. That is different from being responsible for watching it.
 
-The school folder stays on the table. Deepa has work to finish, and she returns to it. The two pots remain on the veranda, where she can care for them herself.
-
-She turns one page in the folder and checks the drawings again. I ask whether the children were surprised when she asked them to draw somewhere they liked waiting instead of somewhere they liked playing.
-
-**DEEPA:** A few of them asked if waiting counted as an activity. They thought I wanted a playground.
-
-She says the question changed the way they approached the page. Some drew a place where they could see the person they were waiting for. Others drew a corner where they could stand without being in the middle of everyone else's movement. One child drew a bench with no one sitting on it and explained that the empty space beside it was where a friend could join later.
-
-Deepa says she had expected drawings of swings, slides or open ground. Instead, the children had shown her how much of a place is made up of small moments between one activity and another.
-
-**DEEPA:** I was asking what they wanted added. Some of them were showing me what they wanted left alone.
-
-She does not treat the drawings as a vote. They came from a classroom exercise, not a public consultation, and the children were not asked to decide what the square should become. She says the drawings are useful because they remind an adult to ask a better question, not because they provide an answer that can be carried into a residents' discussion without context.
-
-I ask whether she will show the drawings to the other residents.
-
-**DEEPA:** Not the children's work. I can explain the thought without passing their pages around. If I wanted to show a drawing outside the class, I'd need to ask first.
-
-She closes the folder halfway, leaving the page visible to herself. There is a small note in the margin where she has written *space to wait is not the same as space to play*. She says she may use that distinction when she talks about the square, but she will not tell the residents that children have asked for a particular layout. They have not.
-
-The distinction seems important to her. She can care about the square without making herself the voice of every family. She can offer a plant without becoming responsible for watering it. She can share what she has noticed without turning a child's drawing into public evidence.
+The school folder stays on the table. Deepa has work to finish before she leaves, and she returns to the timetable. The two pots remain on the veranda, where she can care for them herself.
 
 **CANDY:** It sounds like you have to be careful even when you're trying to help.
 
 **DEEPA:** Especially then. Good intentions can make you take up more space than you meant to.
 
-She says she likes a place that gives people a few choices without telling them what they must do. At home, she can move a pot when the sun changes or bring it inside when the rain is too heavy. In the square, the same decision affects people she may not see. That is why she would rather leave the open patch open until the residents know what they want it to do.
-
-She puts the folder away from the edge of the table and takes a sip from the tumbler. The school work is not finished, and neither is the question about the square. She does not look troubled by that. Some things need another conversation; others need to remain undecided until the people involved are ready.
+She puts the folder away from the edge of the table and takes a sip from the tumbler. The school schedule is settled for now, but the question about the square is not. She does not look troubled by that. Some things need another conversation; others should remain undecided until the people involved are ready.
 
 I look at the two pots beside the veranda wall. One catches more light than the other. Deepa turns the smaller one slightly, then leaves it where it is. She has noticed what it needs without deciding that every corner must be filled.
 
-The two pots remain on the veranda, where she can care for them herself.
-
-
-**Continuity and consequence:** Deepa's perspective is part of the mainline route. It does not create a gardening rota, assign her maintenance of the square or guarantee that a plant will be donated. Any later reference to a cutting requires a separate explicit offer and acceptance. Kabir's model and the children's use of the square remain distinct from adult layout decisions.
+**Continuity and consequence:** Deepa's perspective is part of the mainline route. If her optional first meeting was missed, this scene supplies the introduction and uses the existing `met-deepa-shetty` flag; it does not create a new meeting flag or duplicate an earlier greeting. Her school-administration beat is personal/professional character context, not a new school location, NPC, schedule or gameplay system. The classroom drawings remain private and are not public evidence. The scene does not create a gardening rota, assign Deepa maintenance of the square or guarantee that a plant will be donated. Any later reference to a cutting requires a separate explicit offer and acceptance. Kabir's model and the children's use of the square remain distinct from adult layout decisions.
 
 ---
-
 ## C2-43 — What an agreement can actually promise
 
 **Provisional window:** Thursday 18 June, evening.  
