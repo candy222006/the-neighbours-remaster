@@ -1,3 +1,13 @@
+## Chapter Two editorial continuity pass — 28 December 2026 (C2-54 / C2-56 / C2-57 / C2-58)
+
+- C2-54 was shortened by removing three repeated explanatory passages. Kavya's practical choice, customer boundary and weather-responsive dough check remain.
+- C2-56's second stockout/customer-request example was removed because it repeated the earlier example. Ravi's family recognition and personal memory exchange remain.
+- C2-57's time reference was corrected from one week to nearly two weeks, matching the June 8 arrival and June 21 call.
+- C2-58's repeated hosting-anxiety explanation was removed after the same point had already been made in the preceding exchange.
+- No choices, route flags, windows, cast or runtime contracts changed. Exact-head CI and the route parser are pending; no new count is recorded here.
+
+---
+
 ## Chapter Two editorial continuity pass — 28 December 2026
 
 Latest screenplay checkpoint: `952d3226200535b600fdf783beca1e71a231c079`, PR #283. Verify game run **#2847** passed: story/relationship validation, **711/711 tests**, TypeScript checking and Vite production build all succeeded. The build's large-chunk warning is non-fatal.
