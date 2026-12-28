@@ -1,3 +1,11 @@
+## C2-62/C2-84 book-state continuity — 29 December 2026
+
+Made the book's physical progression explicit. C2-62 moves it from the bag to the drawer after the family conversation. C2-84 now uses neutral retrieval wording and a conditional continuity note: drawer if C2-62 was attended, bag if missed; both paths move the book to the shelf. The charger stays on the bedside table. C2-14's callback no longer assumes a drawer origin.
+
+Added a regression test for both attendance states. Player-facing tokenizer delta: **+10 words**. Updated arithmetic route estimate: **72,046 / 72,097 / 72,248**; no fresh parser run or runtime measurement.
+
+---
+
 ## C2-14 closing chronology — 29 December 2026
 
 C2-14 now explicitly takes place later on Monday 6 July, after C2-84's morning book scene. This removes ambiguity about whether the closing callback can know the outcome of C2-84. Added a static assertion; no route count change.
