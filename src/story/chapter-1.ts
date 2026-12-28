@@ -111,7 +111,7 @@ export const chapterOneStory: Story = {
     period: 'AFTERNOON',
     background: 'veranda',
     next: 'grandfather',
-    text: 'ajji, nanu bande bitte. ishtu tenshan yaake?'
+    text: 'ajji, nanu bande bitte. ishtu tension yaake?'
   },
   grandfather: {
     speaker: 'Srinivasa',
@@ -789,7 +789,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'ayyo, nanna phail! Thank you. I was wondering where I’d put it. She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.” I tell her it looked important and I did not want the rain to get to it. “Nimmadu anta anisitu,” I add.',
+    text: 'ayyo, nanna file! Thank you. I was wondering where I’d put it. She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.” I tell her it looked important and I did not want the rain to get to it. “Nimmadu anta anisitu,” I add.',
     next: 'thursday-devika-intro'
   },
   'thursday-devika-return': {
@@ -1758,7 +1758,7 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: `She considers the question before answering. “I have to be deliberate about it. If I answer every message the moment it arrives, the work expands to fill the whole day.” She silences the phone and slips it into her bag. “People sometimes assume that because I work independently, I am available all the time. I am not. I try to keep a proper end to the working day, even if I do not always succeed. sanje aadmele phoon svalpa duura idtiini.” A vendor calls to her from the next stall. She raises a finger to say she will be there in a moment. “That is one reason I like doing errands on foot. It gives me a little space between one obligation and the next.”`,
+    text: `She considers the question before answering. “I have to be deliberate about it. If I answer every message the moment it arrives, the work expands to fill the whole day.” She silences the phone and slips it into her bag. “People sometimes assume that because I work independently, I am available all the time. I am not. I try to keep a proper end to the working day, even if I do not always succeed. sanje aadmele phone svalpa duura idtiini.” A vendor calls to her from the next stall. She raises a finger to say she will be there in a moment. “That is one reason I like doing errands on foot. It gives me a little space between one obligation and the next.”`,
     choices: [
       { label: 'Say that having a clear boundary sounds sensible.', next: 'thursday-devika-personal', effects: [{ character: 'devika', changes: { respect: 1 }, memory: 'Candy respected Devika’s effort to keep work and private time separate.', flag: 'devika-boundary-respected' }] },
       { label: 'Let her finish her errand without keeping her.', next: 'thursday-devika-close' }
