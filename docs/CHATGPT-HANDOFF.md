@@ -8,13 +8,13 @@
 
 ## Latest screenplay and verification
 - Latest route-bearing screenplay content commit: `f22b0f4801fcdc076d244d3cfc3dc22f0516e134`.
-- Latest route-counter/parser commit: `afae04ec6628a2a9818f6b5742580b5190558a5e`.
-- Verify game run **#2747** passed on the story/parser state: story/relationship validation passed, **703/703 tests passed**, TypeScript check passed and Vite production build passed. Later commits in the current branch are documentation-only; exact-current-head CI remains pending until its latest run completes.
-- Corrected selected-path output: **55,917 shortest / 55,971 representative / 56,078 longest player-facing words**, across 40 required mainline entries and seven major choices.
+- Latest route-counter/parser commit: `218242223a6b0fec0584be1aba7cabe40f6b2da7`.
+- Verify game run **#2770** passed on PR head `cb858ee2083dc9a4aab7bdcedbdece762091ad8e`: story/relationship validation passed, **703/703 tests passed**, TypeScript check passed and Vite production build passed.
+- Corrected selected-path output: **55,757 shortest / 55,811 representative / 55,918 longest player-facing words**, across 40 required mainline entries and seven major choices.
 - The counter jointly matches C2-01/C2-12, C2-12/C2-14, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 choice/callback paths; C2-60 is independent. It assumes all three eligible residents are known/present at C2-01/C2-12, so Ananya leads both, and includes one C2-57 prologue-motivation callback when its flag exists.
 - It excludes optional C2-04/C2-13/C2-41/C2-63, C2-28 morning, the C2-12 author-facing household-memory catalogue, first-meeting recovery alternatives, author/continuity notes and non-player-facing branch labels. The representative figure is the lower median-length branch per matched choice group, not a typical route.
-- At 240 WPM, the shortest estimate is about **3 h 53 min** and remains **16,083 words below** the approved 72,000-word lower target. The 5–6-hour Chapter Two target is not met. This is a screenplay estimate, not a measured runtime.
-- The raw screenplay file contains **82,478 words across 42 top-level C2 sections**, including all branches, optional material and author-facing text; this is not a route count. Earlier 39-entry/28-variation and 56,094-word estimates are superseded and must not be quoted as current.
+- The parser excludes **14 first-meeting recovery blocks / 795 author-only words** and **one household-memory catalogue / 40 author-only words**. A separate hand-written recount independently matched all three totals. At 240 WPM, the shortest estimate is about **3 h 52 min** and remains **16,243 words below** the approved 72,000-word lower target. The 5–6-hour Chapter Two target is not met. This is a screenplay estimate, not a measured runtime.
+- The raw screenplay file contains **82,478 words across 42 top-level C2 sections**, including all branches, optional material and author-facing text; this is not a route count. The earlier 55,917-word estimate is superseded because it did not exclude complete first-meeting recovery paragraphs; earlier 39-entry/28-variation and 56,094-word estimates are also superseded and must not be quoted as current.
 
 ## Narrative changes in the latest pass
 - C2-46's scene-index label and C2-51 continuity note correctly identify C2-46 as Ananya's client-room follow-up and personal exchange with Candy, not a shared-square drawing or resident-trial scene.
