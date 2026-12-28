@@ -124,3 +124,14 @@ test('phone notifications and contacts navigate to their exact saved item', asyn
     'card.dataset.phoneTarget = reminder.id'
   ]) assert.ok(main.includes(expected), 'phone navigation includes ' + expected);
 });
+
+
+test('opening one phone alert changes only that item read or seen state', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.ok(main.includes("available.filter(message => message.id === selectedPhoneTarget?.id)"), 'group-message alert marks only its selected message read');
+  assert.ok(main.includes("messages.filter(message => message.id === selectedTarget || selectedTarget === 'family-' + message.character)"), 'family alert marks only the selected check-in or selected family conversation read');
+  assert.ok(main.includes("available.filter(thread => thread.id === selectedPhoneTarget?.id)"), 'private alert marks only its selected conversation read');
+  assert.ok(main.includes("available.filter(post => post.id === selectedPhoneTarget?.id)"), 'neighbourhood alert marks only its selected post seen');
+  assert.ok(main.includes("target.closest('details:not([open])')"), 'older family alerts expand their archive before focusing the message');
+  assert.ok(main.includes('if (messagesToMarkRead.length) save(true)'), 'read state is persisted only when a visible message is marked read');
+});

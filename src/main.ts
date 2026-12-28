@@ -465,8 +465,11 @@ function renderPhone(): void {
         messages.append(bubble);
       }
     }
-    state.readMessages = [...new Set([...state.readMessages, ...available.map(message => message.id)])].slice(-100);
-    save(true);
+    const messagesToMarkRead = selectedPhoneTarget?.tab === 'messages'
+      ? available.filter(message => message.id === selectedPhoneTarget?.id)
+      : available;
+    state.readMessages = [...new Set([...state.readMessages, ...messagesToMarkRead.map(message => message.id)])].slice(-100);
+    if (messagesToMarkRead.length) save(true);
   } else if (activePhoneTab === 'private') {
     footer.textContent = 'PRIVATE CONVERSATIONS · YOUR REPLIES ARE REMEMBERED';
     renderPrivatePhoneThreads();
@@ -499,6 +502,8 @@ function renderPhone(): void {
     const target = [...document.querySelectorAll<HTMLElement>('[data-phone-target]')]
       .find(element => element.dataset.phoneTarget === selectedPhoneTarget?.id);
     if (target) {
+      const collapsedArchive = target.closest('details:not([open])');
+      if (collapsedArchive instanceof HTMLDetailsElement) collapsedArchive.open = true;
       target.scrollIntoView({ block: 'center', behavior: 'smooth' });
       target.tabIndex = -1;
       target.focus({ preventScroll: true });
@@ -681,7 +686,11 @@ function appendFamilyCheckIn(parent: HTMLElement, message: FamilyCheckIn): void 
 
 function renderFamilyPhoneThreads(container: HTMLElement): void {
   const messages = getFamilyCheckIns(getObjectiveDayIndex());
-  const unread = messages.filter(message => !state.readMessages.includes(message.id));
+  const selectedTarget = selectedPhoneTarget?.tab === 'private' ? selectedPhoneTarget.id : null;
+  const visibleToRead = selectedTarget === null
+    ? messages
+    : messages.filter(message => message.id === selectedTarget || selectedTarget === 'family-' + message.character);
+  const unread = visibleToRead.filter(message => !state.readMessages.includes(message.id));
   if (unread.length) {
     state.readMessages = [...new Set([...state.readMessages, ...unread.map(message => message.id)])].slice(-100);
     save(true);
@@ -727,7 +736,10 @@ function renderPrivatePhoneThreads(): void {
   renderFamilyPhoneThreads(container);
   const available = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag));
   let markedRead = false;
-  for (const thread of available) {
+  const threadsToMarkRead = selectedPhoneTarget?.tab === 'private'
+    ? available.filter(thread => thread.id === selectedPhoneTarget?.id)
+    : available;
+  for (const thread of threadsToMarkRead) {
     const readFlag = 'phone-thread-read:' + thread.id;
     if (!state.flags.includes(readFlag)) { state.flags.push(readFlag); markedRead = true; }
   }
@@ -816,7 +828,10 @@ function renderNeighbourhoodFeed(): void {
   container.innerHTML = '';
   const available = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag));
   let markedSeen = false;
-  for (const post of available) {
+  const postsToMarkSeen = selectedPhoneTarget?.tab === 'feed'
+    ? available.filter(post => post.id === selectedPhoneTarget?.id)
+    : available;
+  for (const post of postsToMarkSeen) {
     const seenFlag = 'phone-feed-seen:' + post.id;
     if (!state.flags.includes(seenFlag)) { state.flags.push(seenFlag); markedSeen = true; }
   }
