@@ -110,3 +110,13 @@ test('startup save recovery tries other slots and older legacy keys after an inv
   assert.match(load, /for \(const key of LEGACY_SAVE_KEYS\)/);
   assert.ok(load.indexOf('for (const id of orderedSlotIds)') < load.indexOf('for (const key of LEGACY_SAVE_KEYS)'));
 });
+
+test('save-slot summaries catch blocked storage reads and mark the slot unavailable', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const detailsStart = main.indexOf('function getSaveSlotDetails');
+  const detailsEnd = main.indexOf('function getCurrentGameDate', detailsStart);
+  const details = main.slice(detailsStart, detailsEnd);
+  assert.match(details, /try \{[\s\S]*localStorage\.getItem/);
+  assert.match(details, /unreadable: true/);
+  assert.match(main, /details\?\.unreadable \? 'UNAVAILABLE'/);
+});
