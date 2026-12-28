@@ -1,5 +1,10 @@
 
 
+## Chapter Two route target reached — 28 December 2026
+
+The story-only route counter now covers 61 required entries, with C2-66/C2-71 matched to the selected C2-28 outcome. Current selected-path output: **72,319 shortest / 72,370 representative / 72,521 longest**. At 240 WPM the shortest is approximately 5 h 1 min, clearing the 72,000-word lower bound by 319 words. This is not measured runtime; full-attendance/full-cast assumptions apply. The Node test and CI have not been run. The new test expectation requires at least 72,000 words and all twenty-one new entries.
+
+
 ## Route-count parser expanded to 60 required scenes — 28 December 2026
 
 Updated the story-only route counter and its test expectations to include C2-64–C2-83. C2-66 and C2-71 now select the same one of four outcomes as C2-28, rather than counting all mutually exclusive follow-through paragraphs. Attendance-gated callback headings and conditional full-attendance prefixes are handled by the parser.
