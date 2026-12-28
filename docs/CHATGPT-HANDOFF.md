@@ -1,3 +1,10 @@
+## Follow-up — 29 December 2026 (Tuesday spoken-Kannada correction)
+
+- Corrected a clear spelling error in Saraswathi's Tuesday breakfast conversation: `hoodare` → `hodare` and `kottanbari` → `kottambari` in the shopping instruction. The line now reads naturally as a spoken request to bring coriander if Candy goes out.
+- Added a voice regression asserting the corrected phrase and rejecting both old forms.
+- Commits: source `05e9f5f2beaa15b7169a3974dfe82d614e0fddc0`; regression `b89a1632492db9d8a541ee2f80426715d4726b4d`.
+- This is a source/editorial correction only. Exact-head CI remains unavailable for the branch's current head; no test/build success is claimed.
+
 ## Follow-up — 29 December 2026 (route-metric pruning regression)
 
 - Added a focused regression proving that Saturday-plan flags remain relevant at Saturday morning, are discarded from the Sunday callback hub's memo key, and no gate flags remain relevant at the terminal Sunday ending.
