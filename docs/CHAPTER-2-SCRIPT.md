@@ -2120,7 +2120,7 @@ The bench has shifted a little from where it began. Someone has moved it to make
 
 The residents' notes are short. One describes the route near the occupied bench. Another records that the notice was easy to see from the entrance but harder to read from the green-path side. A third says the open patch remained useful after the afternoon became busy.
 
-The notes do not say that everyone agrees. They describe what happened. The residents have learned that the bench can move a little without becoming a new rule, provided the walking route remains clear. The exact position is still adjustable; the point is not to freeze the square in a diagram.
+The notes describe what happened, not a consensus. The bench remains adjustable, provided the walking route stays clear; the diagram is not a permanent rule.
 
 If I did not see the morning view, the noticeboard note gives me the basic comparison: the entrance view was clear, while the green-path approach made the bench look closer to the route. It does not pretend I witnessed it myself.
 
@@ -2132,15 +2132,9 @@ A man standing near the board reads the heading twice. He looks towards the benc
 
 I say that is how I understand it. The note describes what the residents are observing, not a final decision. He nods and says he sometimes sits there after walking back from the market. The shade reaches the bench at a useful time, but he has also had to move his bag when people pass close behind him. He does not ask me to decide which matters more. He reads the note once more and walks towards the shop lane.
 
-A little later, a woman arrives with a folded umbrella tucked beneath one arm. She pauses near the open patch while a child rides a small bicycle in a slow loop. The child turns before reaching the bench, then stops to look at something near the tree. The woman waits without calling across the square. When the child starts again, she moves towards the path.
+A little later, a woman arrives with a folded umbrella while a child rides a small bicycle in a slow loop around the open patch. The child turns before reaching the bench, then pauses near the tree. The woman waits without calling across the square; when the child starts again, she moves towards the path. The patch gives the bicycle room to turn and lets the woman wait without standing in the walking line. A few minutes later, both have moved on.
 
-The open patch has not been given a special purpose. It is simply space that can be used in different ways without needing to be filled. I notice that the bicycle can turn there, while the person with the umbrella can wait without standing in the walking line. Neither use lasts very long. A few minutes later, both have moved on and the patch is empty again.
-
-Two people approach the bench from opposite directions. One slows and shifts towards the tree. The other moves their bag closer to their side. They pass without speaking. It is a small adjustment, not a dramatic obstruction, but I can see why someone might record it. The route works. It also asks people to notice one another for a moment.
-
-I look back at the notes. They record three different things: the tighter turn beside an occupied bench, the notice being easier to read from the entrance, and the open patch remaining useful when the square is busy. They are observations, not votes, and the paper does not claim that every person who uses the square has been consulted. It tells the next visitor what is being tried and what remains undecided.
-
-The bench still offers shade; the open patch has served someone passing through and someone pausing with a child; the route remains usable, though people sometimes adjust to let one another pass. One afternoon cannot tell me whether the bench should move, the notice should change position or the arrangement should simply remain in place longer. It can show why each question is worth keeping separate.
+The shade remains useful, the open patch is usable, and the route still asks people to make small adjustments. One afternoon cannot settle whether the bench should move, the notice should change position or the arrangement should simply remain in place longer. It can show why those questions should stay separate.
 
 **CHOICE — What should the residents try next?**
 
