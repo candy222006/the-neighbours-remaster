@@ -2068,7 +2068,7 @@ test('entering a neighbour home records the visit number using the household-spe
 
 test('neighbour-home talk and door answers require a resident to be around at that moment', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  const residents = main.indexOf('const residents = homeLocation\\n    ? availableNeighbourHomeResidents(homeLocation).filter(resident => resident.homeRoomId === room.id)');
+  const residents = main.indexOf('const residents = homeLocation\n    ? availableNeighbourHomeResidents(homeLocation).filter(resident => resident.homeRoomId === room.id)');
   const action = main.indexOf('applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action, residents.map(resident => resident.id))');
   assert.ok(residents >= 0 && action > residents, 'current resident availability must be passed into the shared action engine before recording the action');
   const visits = await readFile(new URL('../src/world/neighbour-home-visits.ts', import.meta.url), 'utf8');
