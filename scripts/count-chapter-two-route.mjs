@@ -366,8 +366,8 @@ console.log(JSON.stringify({
     "All 40 required screenplay entries attended; C2-28 afternoon only.",
     "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
     "One branch selected at each of seven major choices; C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 callbacks are jointly optimised and matched.",
-    "Mainline household callbacks are included only when their required scene flags exist; the optional C2-04 Ajji cutting callback is excluded.",
-    "C2-57 includes exactly one recorded prologue-motivation callback when that flag exists; if absent, the line is omitted.",
+    "The C2-12 household-memory callback catalogue is author-facing and excluded; C2-04/C2-13 optional material is not counted.",
+    "C2-57 includes exactly one recorded prologue-motivation dialogue callback when that flag exists; if absent, the line is omitted.",
     "Author/continuity notes, first-meeting recovery alternatives, optional C2-04/C2-13/C2-41/C2-63, C2-28 morning and missed-scene paths are excluded."
   ],
   results
