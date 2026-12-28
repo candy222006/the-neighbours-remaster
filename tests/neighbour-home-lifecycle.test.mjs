@@ -186,7 +186,7 @@ test('neighbour-home explorer displays current household schedule presence witho
   const renderEnd = main.indexOf('function finalizeWorldTimeAdvance()', renderStart);
   const render = main.slice(renderStart, renderEnd);
   assert.match(main, /id="neighbour-home-presence"/);
-  assert.match(render, /const residentsHere = homeLocationId \? peopleAt\(day, period, homeLocationId, state\.flags, state\.world\.dayIndex\) : \[\]/);
+  assert.match(render, /peopleAt\(day, period, homeLocationId, state\.flags, state\.world\.dayIndex\)\.filter\(resident => resident\.homeRoomId === room\.id\)/);
   assert.match(render, /const homePresence = \$\('#neighbour-home-presence'\)/);
   assert.match(render, /resident\.status === 'around' \? 'AVAILABLE' : 'BUSY'/);
   assert.match(render, /No household members are scheduled to be here this period\./);
@@ -199,7 +199,7 @@ test('neighbour-home actions that need a resident are visibly unavailable until 
   const renderEnd = main.indexOf('function finalizeWorldTimeAdvance()', renderStart);
   const render = main.slice(renderStart, renderEnd);
   assert.match(main, /neighbourHomeActionRequiresResident, getMissingNeighbourHomeActionResidents/);
-  assert.match(render, /const availableResidents = homeLocation \? availableNeighbourHomeResidents\(homeLocation\) : \[\]/);
+  assert.match(render, /availableNeighbourHomeResidents\(homeLocation\)\.filter\(resident => resident\.homeRoomId === room\.id\)/);
   assert.match(render, /getMissingNeighbourHomeActionResidents\(selected, action, availableResidentIds\)/);
   assert.match(render, /No household member is free right now\./);
   assert.match(render, /A required household member is not available right now\./);
