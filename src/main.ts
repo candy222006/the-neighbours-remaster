@@ -3170,11 +3170,16 @@ function renderTownMap(): void {
   const canVisitClothingStore = state.flags.includes('visited-clothing-store');
   const canVisitBarberShop = state.flags.includes('visited-barber-shop');
   const canVisitBoathouse = state.flags.includes('visited-boathouse');
-  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !(selected.id === 'clothing-store' && canVisitClothingStore) && !(selected.id === 'barber-shop' && canVisitBarberShop) && !(selected.id === 'boathouse' && canVisitBoathouse) && !selectedHome;
+  const canVisitOpenArea = selected.access === 'open-area' && state.mode === 'free-roam';
+  visitButton.hidden = selected.id !== 'provision' && !(selected.id === 'tea' && canVisitTeaStall) && !(selected.id === 'bakery' && canVisitBakery) && !(selected.id === 'pharmacy' && canVisitPharmacy) && !(selected.id === 'market' && canVisitMarket) && !(selected.id === 'cafe' && canVisitCafe) && !(selected.id === 'clothing-store' && canVisitClothingStore) && !(selected.id === 'barber-shop' && canVisitBarberShop) && !(selected.id === 'boathouse' && canVisitBoathouse) && !canVisitOpenArea && !selectedHome;
   if (selectedHome) {
     const available = canVisitNeighbourHome(selectedHome);
     visitButton.disabled = !available;
     visitButton.textContent = available ? 'VISIT ' + getNeighbourHome(selectedHome.homeId)!.displayName.toUpperCase() + '  →' : 'NO ONE IS FREE TO RECEIVE VISITORS';
+  } else if (selected.access === 'open-area') {
+    const alreadyThere = selected.id === current;
+    visitButton.disabled = alreadyThere;
+    visitButton.textContent = alreadyThere ? 'YOU ARE HERE' : 'GO TO ' + selected.name.toUpperCase() + '  →';
   } else if (selected.id === 'tea') {
     visitButton.disabled = !canVisitTeaStall || closedNow;
     visitButton.textContent = closedNow ? 'CLOSED RIGHT NOW · COME BACK LATER' : 'ENTER THE TEA STALL  →';
@@ -6516,6 +6521,19 @@ $('#journal-filter').addEventListener('change', renderJournal);
 $('#map-button').addEventListener('click', () => { clearAutoSkipTimer(); selectedMapLocation = currentLocationId(); renderTownMap(); $('#town-map-modal').hidden = false; });
 $('#town-life-button').addEventListener('click', () => { clearAutoSkipTimer(); renderTownLife(); $('#town-life-modal').hidden = false; });
 $('#visit-location-button').addEventListener('click', () => {
+  const selectedOpenArea = townLocations.find(location => location.id === selectedMapLocation && location.access === 'open-area');
+  if (selectedOpenArea) {
+    if (state.mode !== 'free-roam') return;
+    if (selectedOpenArea.id !== currentLocationId()) {
+      state.world = travelToPlace(state.world, selectedOpenArea.id);
+      save(true);
+      $('#town-map-modal').hidden = true;
+      renderDailyLife();
+    } else {
+      $('#town-map-modal').hidden = true;
+    }
+    return;
+  }
   const selectedNeighbourHome = neighbourHomeAtLocation(selectedMapLocation);
   if (selectedNeighbourHome) { enterNeighbourHome(selectedNeighbourHome); return; }
   if (selectedMapLocation === 'boutique') {
