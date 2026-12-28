@@ -875,7 +875,7 @@ At home, I leave my phone on the desk and open my laptop. I had meant to check o
 
 I do not notice how much time has passed until the room has grown darker and I hear Ajji moving around in the kitchen. I close the laptop with the last tab still open. I have not made anything or finished a task. I was curious, and that was enough for the evening.
 
-**Continuity and consequence:** This is a Candy-only observation. It must not create a new seat, a designated waiting area or a new NPC encounter. The selected perspective may be recalled in later scenes, but it does not determine the residents' final arrangement.
+**Continuity and consequence:** This is a Candy-only observation. It must not create a new seat, a designated waiting area or a new NPC encounter. The brief laptop/video beat reflects Candy's established interest in technology and tendency to follow a question for longer than he planned; it creates no new activity system, task, flag or schedule. The selected perspective may be recalled in later scenes, but it does not determine the residents' final arrangement.
 
 ---
 
