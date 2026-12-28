@@ -22,3 +22,25 @@ test('the first authored invitation connects Ananya’s existing phone message t
   assert.match(objective.timing, /SATURDAY, 20 JUNE/);
   assert.deepEqual(objective.completeWhen.anyFlags, ['ananya-lane-cleanup-complete']);
 });
+
+
+test('the Phase 6 social calendar includes distinct optional plant-exchange and photo-walk invitations', () => {
+  const plant = content.OBJECTIVES.find(item => item.id === 'weekend-plant-exchange');
+  const walk = content.OBJECTIVES.find(item => item.id === 'meera-photo-walk');
+  assert.ok(plant);
+  assert.ok(walk);
+  assert.equal(plant.source, 'phone-private:ananya');
+  assert.equal(plant.requiredFlags[0], 'met-ananya');
+  assert.equal(plant.scheduledDayIndex, 19);
+  assert.equal(plant.expiresAfterDay, 19);
+  assert.equal(plant.locationId, 'square');
+  assert.match(plant.timing, /SATURDAY, 27 JUNE/);
+  assert.deepEqual(plant.completeWhen.anyFlags, ['weekend-plant-exchange-complete']);
+  assert.equal(walk.source, 'phone-private:meera');
+  assert.equal(walk.requiredFlags[0], 'met-meera');
+  assert.equal(walk.scheduledDayIndex, 21);
+  assert.equal(walk.expiresAfterDay, 21);
+  assert.equal(walk.locationId, 'green-path');
+  assert.match(walk.timing, /MONDAY, 29 JUNE/);
+  assert.deepEqual(walk.completeWhen.anyFlags, ['meera-photo-walk-complete']);
+});
