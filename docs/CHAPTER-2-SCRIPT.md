@@ -4402,7 +4402,7 @@ One resident suggests keeping the bench where it is for a few more days and chec
 
 I notice how much of the conversation is about keeping the work small. A bench can be moved. A notice can be rewritten. A concern can be raised. Nobody needs to create a committee, collect a fee or promise a weekly shift before the residents know whether the arrangement works.
 
-If an eligible resident is present, the lead asks whether anyone has a reason the trial should stop immediately. Nobody raises an urgent safety concern. That does not mean every detail is settled; it means the current version can remain in place while the next observation is made.
+If an eligible resident is present, the lead asks whether anyone has a reason to pause the temporary trial before the next observation. Nobody asks to stop it outright. That is not a safety assessment or a claim that the layout has been professionally checked; it only means the residents are willing to continue observing the arrangement while its unresolved details remain open.
 
 **MEERA:** We should be careful not to call the quiet hour proof that the path is clear. We need to see it when people are actually passing through.
 
