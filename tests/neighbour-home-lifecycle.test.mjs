@@ -236,3 +236,31 @@ test('grandparents home shows completed time-costed hotspot actions as disabled 
   assert.match(render, /button\.disabled = alreadyDone/);
   assert.match(render, /You have already spent a little time here this part of the day\./);
 });
+
+
+test('grandparents home watering is visibly remembered for the current in-game day', () => {
+  const renderStart = main.indexOf('function renderHomeExploration(): void');
+  const renderEnd = main.indexOf('function renderNeighbourHomeExploration', renderStart);
+  const render = main.slice(renderStart, renderEnd);
+  assert.match(render, /isHomePlantWateredToday\(state\.flags, hotspot\.id, state\.world\.dayIndex\)/);
+  assert.match(render, /WATERED TODAY/);
+  assert.match(render, /isHomePlantWateredToday\(state\.flags, selected\.id, state\.world\.dayIndex\)/);
+  assert.match(render, /action\.id === 'water'[\s\S]*?This plant has already been watered today/);
+});
+
+test('watering records one day-scoped journalled action and advances the shared home clock once', () => {
+  const actionStart = main.indexOf('function performHomeAction(');
+  const actionEnd = main.indexOf('\nfunction stopBattleArena', actionStart);
+  const action = main.slice(actionStart, actionEnd);
+  assert.match(action, /if \(actionId === 'water'\)[\s\S]*?getHomePlantWaterFlag\(hotspot\.id, state\.world\.dayIndex\)/);
+  assert.match(action, /state\.flags\.push\(waterFlag\)[\s\S]*?recordJournalEntry\('activity', hotspot\.name, response\)[\s\S]*?advanceWorldTimeWithinNeighbourHomeVisit\(\)[\s\S]*?save\(true\)/);
+  assert.match(action, /if \(state\.flags\.includes\(waterFlag\)\)[\s\S]*?return/);
+});
+
+test('save restoration retains validated recent plant-care state beyond the general flag cap', () => {
+  const restoreStart = main.indexOf('function restoreSave(raw: string): boolean');
+  const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
+  const restore = main.slice(restoreStart, restoreEnd);
+  assert.match(restore, /retainHomePlantCareFlags\(rawFlags,[\s\S]*?restoredWorld\.dayIndex\)/);
+  assert.match(restore, /flags: restoredFlagsWithTeaStallStock/);
+});
