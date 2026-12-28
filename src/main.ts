@@ -184,6 +184,11 @@ if (!app) throw new Error('App root was not found.');
 app.innerHTML = `
 <div class="boot-screen" id="boot-screen" role="status" aria-live="polite">
   <img class="boot-coastal-art" src="/assets/animated/coastal-loading.svg" alt="" aria-hidden="true">
+  <div class="menu-character-stage boot-character-stage" data-menu-character-stage="boot" aria-hidden="true">
+    <figure class="menu-character-card" data-menu-character="ananya"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Ananya</figcaption></figure>
+    <figure class="menu-character-card" data-menu-character="meera"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Meera</figcaption></figure>
+    <figure class="menu-character-card" data-menu-character="devika"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Devika</figcaption></figure>
+  </div>
   <div class="boot-mark">THE <span>NEIGHBOURS</span></div>
   <p>SETTING THE SCENE</p>
   <span class="boot-caption">A LITTLE WORLD IS WAKING UP</span>
@@ -196,6 +201,11 @@ app.innerHTML = `
     <div class="chapter-tag" id="chapter-tag">CHAPTER 01 · A PLACE TO STAY</div>
     <div class="title-screen" id="title-screen">
       <img class="title-coastal-art" src="/assets/animated/coastal-title.svg" alt="" aria-hidden="true">
+      <div class="menu-character-stage title-character-stage" data-menu-character-stage="title" aria-hidden="true">
+        <figure class="menu-character-card" data-menu-character="ananya"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Ananya</figcaption></figure>
+        <figure class="menu-character-card" data-menu-character="meera"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Meera</figcaption></figure>
+        <figure class="menu-character-card" data-menu-character="devika"><div class="title-character-frame"><img alt=""><div class="portrait-motion"><span class="portrait-eyelid portrait-eyelid-left"></span><span class="portrait-eyelid portrait-eyelid-right"></span></div></div><figcaption>Devika</figcaption></figure>
+      </div>
       <div class="title-backdrop-grain" aria-hidden="true"></div>
       <section class="title-menu-panel" aria-label="Main menu">
         <div class="title-brand-kicker"><span class="brand-rule"></span> A NEIGHBOURHOOD STORY <span class="brand-rule"></span></div>
@@ -7941,6 +7951,27 @@ document.addEventListener('keydown', (event) => {
     }
   }
 });
+function setupMenuCharacterStages(): void {
+  const characterKeys = ['ananya', 'meera', 'devika'] as const;
+  for (const stage of document.querySelectorAll<HTMLElement>('[data-menu-character-stage]')) {
+    for (const card of stage.querySelectorAll<HTMLElement>('[data-menu-character]')) {
+      const key = card.dataset.menuCharacter;
+      if (!key || !characterKeys.includes(key as typeof characterKeys[number])) continue;
+      const characterKey = key as typeof characterKeys[number];
+      const image = card.querySelector<HTMLImageElement>('img');
+      const frame = card.querySelector<HTMLElement>('.title-character-frame');
+      if (!image || !frame) continue;
+      image.src = portraitAssets[characterKey];
+      image.alt = '';
+      applyPortraitMotion(frame, characterKey);
+      const stopBlink = startNaturalBlink(frame);
+      menuCharacterBlinkStops.push(stopBlink);
+    }
+  }
+}
+const menuCharacterBlinkStops: Array<() => void> = [];
+setupMenuCharacterStages();
+
 loadUserSettings();
 if (load()) $('#continue-button').hidden = false;
 
