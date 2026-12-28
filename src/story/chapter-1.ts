@@ -1914,7 +1914,7 @@ export const chapterOneStory: Story = {
   },
 
   'friday-call-appa-response': {
-    speaker: 'Candy',
+    speaker: 'Narration',
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
