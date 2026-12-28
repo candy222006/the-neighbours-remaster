@@ -299,6 +299,9 @@ test('Wednesday evening summaries do not assume the optional square route was ta
   assert.doesNotMatch(places, /watercourse|small square/i);
   assert.match(meera, /describe the walk and the route back towards the main road/i);
   assert.doesNotMatch(meera, /describe the path and the square/i);
+  assert.match(meera, /I mention the photographer near the hedge/i);
+  assert.match(chapterOneStory['wednesday-tell-meera'].text, /Meera olleya hudugi/i);
+  assert.match(chapterOneStory['wednesday-tell-meera'].text, /asks whether she was working or taking pictures for herself/i);
   assert.doesNotMatch(places, /I have not gone in yet|bakery changes its display/i);
   assert.doesNotMatch(meera, /I have not gone in yet|bakery changes its display/i);
   assert.equal(chapterOneStory['wednesday-evening-places'].next, 'wednesday-evening-bakery');
