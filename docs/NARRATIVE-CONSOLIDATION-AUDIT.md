@@ -1,3 +1,11 @@
+## C2-62 family-midpoint memory beat — 28 December 2026
+
+Added a brief shared childhood memory after Candy puts his book in the drawer. Ajji remembers that he used to bring a book on visits but leave it packed until the last evening; Ajja remembers Candy telling him the ending on the way home. The memory gives the present-day act of unpacking one small, personal echo without turning the grandparents' reassurance into another explanation. It preserves the scene's central boundary: Candy can settle into the house at his own pace without promising to stay or becoming responsible for the household.
+
+No new character, location, choice, flag, schedule, task, system, relationship gate or recurring obligation. The science-video exchange and its established character-interest continuity remain unchanged. Exact-head parser and CI verification are pending.
+
+---
+
 ## C2-45 second repetition correction — 28 December 2026
 
 A fresh read of the live C2-45 text found that the lesson adjustment was still paraphrased twice: Kavitha had already explained how the student's observation changed the class discussion, then a later exchange restated that same point. Removed the repeated Sandeep observation and reply. Kept the distinct, concrete teaching decision: Kavitha moves the student's photograph ahead of the textbook diagram and leaves the question open for the class to challenge the example. This is a consolidation, not a new lesson beat or a change to the scene's outcome.
