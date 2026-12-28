@@ -2632,6 +2632,9 @@ function saveUserSettings(): void {
 function updateDialogueControls(): void {
   const beat = story[state.beatId];
   const availableChoices = getAvailableChoices(beat.choices, state);
+  const displayedChoices = beat.autoChoice === undefined
+    ? availableChoices
+    : availableChoices.slice(beat.autoChoice, beat.autoChoice + 1);
   $('#choices').hidden = isTyping;
   $('#next-button').hidden = isTyping ? false : availableChoices.length > 0 || !beat.next;
   $('#next-button').textContent = isTyping ? 'SKIP TEXT　↧' : 'CONTINUE　⌄';
@@ -6963,17 +6966,17 @@ function openPersonalActivity(event: PersonalActivityEvent, advanceTime = true):
   const availableChoices = event.id === 'cook-something'
     ? event.choices.filter(choice => getAvailableCookingChoiceFlags(state.economy.inventory).includes(choice.flag))
     : event.choices;
-  for (const choice of availableChoices) {
+  for (const choice of displayedChoices) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'choice-button';
-    button.textContent = choice.label;
+    button.textContent = beat.autoChoice === undefined ? choice.label : 'CONTINUE';
     button.addEventListener('click', () => {
       if (event.id === 'family-call') {
         const familyArc = getFamilyCallArcEvent(choice.flag, state.flags, state.world.week);
         if (familyArc) {
           state.history.push('Candy — ' + event.title);
-          state.history.push('You chose: ' + choice.label);
+          if (beat.autoChoice === undefined) state.history.push('You chose: ' + choice.label);
           state.history.push(choice.response);
           if (event.completeFlag && !state.flags.includes(event.completeFlag)) state.flags.push(event.completeFlag);
           recordJournalEntry('personal', event.title, choice.response);
@@ -7307,7 +7310,7 @@ function render(): void {
     button.addEventListener('click', () => {
       state.history.push(beat.speaker + ': ' + beat.text);
       state.history.push('You chose: ' + choice.label);
-      recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, choice.label + ' — ' + beat.text.slice(0, 360), 'story:' + state.beatId);
+      recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, (beat.autoChoice === undefined ? choice.label + ' — ' : '') + beat.text.slice(0, 360), 'story:' + state.beatId);
       applyChoiceEffects(state, choice.effects);
       state.beatId = choice.next;
       save(true);
