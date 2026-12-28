@@ -1246,12 +1246,12 @@ export const chapterOneStory: Story = {
     ]
   },
   'saturday-chat': {
-    speaker: 'Ananya',
+    speaker: 'Narration',
     background: 'town-square',
     day: 'SATURDAY',
     period: 'AFTERNOON',
     next: 'saturday-chat-meera',
-    text: 'mundina tingalu matte maadoona anta maataadtiddaare. Meera says the corner needs more colour. Devika points out that someone will have to water the plants after the first week. “That,” Ananya says, “is how every good idea becomes a committee.” A few people laugh.'
+    text: "I stay with the group as they talk about doing this again next month. Meera says the corner needs more colour. Devika points out that someone will have to water the plants after the first week. “That,” Ananya says, “is how every good idea becomes a committee.” A few people laugh.",
   },
   'saturday-quiet': {
     speaker: 'Narration',
@@ -1493,28 +1493,28 @@ export const chapterOneStory: Story = {
     "text": "She finds a pair of old gardening gloves in the utility cupboard, checks the seams and puts them aside. 'ivu svalpa doddadaagirabahudu. But they'll do.' She adds a small towel and a bottle of water, then remembers the soil near the corner can be sticky after rain. 'Shoes haleyadu haaku. New ones spoil aguttave.' It is a simple list of practical advice, delivered with the seriousness of a field briefing."
   },
   "saturday-team-ananya": {
-    "speaker": "Ananya",
+    speaker: 'Narration',
     "background": "town-square",
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-team-meera",
-    "text": "'No, not right beside the drain. The roots will sit in water,' Ananya says, moving one pot a little further along the wall. Meera lowers her camera. 'nanu photo tegeda mele ninu matte move maadabahudu. I need one picture before everything gets muddy.' 'You said that ten minutes ago.' 'And the light was good ten minutes ago.' Neither sounds annoyed. Ananya shifts the pot back, then leaves it there while Meera takes the photograph."
+    text: "I stand near the pots while Ananya moves one a little further along the wall. “No, not right beside the drain. The roots will sit in water.” Meera lowers her camera. “Nanu photo tegeda mele ninu matte move maadabahudu. I need one picture before everything gets muddy.” Ananya answers, “You said that ten minutes ago.” “And the light was good ten minutes ago,” Meera says. Neither sounds annoyed. Ananya shifts the pot back, then leaves it there while Meera takes the photograph.",
   },
   "saturday-team-meera": {
-    "speaker": "Meera",
+    speaker: 'Narration',
     "background": "town-square",
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-team-devika",
-    "text": "Meera checks the photograph and turns the screen towards Devika. 'Look, you can actually see the old wall behind the weeds.' Devika studies it for a moment. 'That might be useful for the residents' update. Do we have permission to share faces?' Meera nods. 'I’m taking mostly hands, tools and the corner. yaariguu awkward agabaradu.' Devika relaxes and points out a resident who asked not to be photographed. Meera adjusts her angle without making a fuss."
+    text: "I watch Meera check the photograph and turn the screen towards Devika. “Look, you can actually see the old wall behind the weeds.” Devika studies it for a moment. “That might be useful for the residents’ update. Do we have permission to share faces?” Meera nods. “I’m taking mostly hands, tools and the corner. yaariguu awkward agabaradu.” Devika relaxes and points out a resident who asked not to be photographed. Meera adjusts her angle without making a fuss.",
   },
   "saturday-team-devika": {
-    "speaker": "Devika",
+    speaker: 'Narration',
     "background": "town-square",
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-team-choice",
-    "text": "Devika looks at the handwritten list. 'The plants are the easy part. Who is watering them next week?' Ananya raises a muddy glove. 'I can do Monday and Wednesday. Not every day, though.' Meera offers Friday if the light is good. Devika gives her a look. 'Neeru haakoke belaku bekilla.' 'It helps morale,' Meera replies. A nearby resident volunteers for Tuesday. The rota fills in through small negotiations rather than one person taking charge."
+    text: "I look over as Devika studies the handwritten list. “The plants are the easy part. Who is watering them next week?” Ananya raises a muddy glove. “I can do Monday and Wednesday. Not every day, though.” Meera offers Friday if the light is good. Devika gives her a look. “Neeru haakoke belaku bekilla.” “It helps morale,” Meera replies. A nearby resident volunteers for Tuesday. The rota fills in through small negotiations rather than one person taking charge.",
   },
   "saturday-team-choice": {
     "speaker": "Narration",
@@ -1540,12 +1540,12 @@ export const chapterOneStory: Story = {
     ]
   },
   "saturday-team-rota": {
-    "speaker": "Devika",
+    speaker: 'Narration',
     "background": "town-square",
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-tea",
-    "text": "'That’s readable. Thank you.' She checks the names once more and passes the sheet to Ananya. 'I’ll photograph this and send it to the residents’ group as a draft. If anyone needs to swap a day, they can say so before Monday.' Ananya points to the line beside her name. 'Illi Tuesday anta ide. Mangalavaara alla, budhavaara. Tuesday school pickup ide, so Wednesday is better.' Devika changes the day and circles it. The draft is clear enough to share, but nobody treats it as a permanent schedule."
+    text: "I stay beside the table while Devika checks the names once more. “That’s readable. Thank you.” She passes the sheet to Ananya. Ananya points to the line beside her name. “Illi Tuesday anta ide. Mangalavaara alla, budhavaara. Tuesday school pickup ide, so Wednesday is better.” Devika changes the day and circles it. The draft is clear enough to share, but nobody treats it as a permanent schedule.",
   },
   "saturday-team-listen": {
     "speaker": "Narration",
@@ -1556,12 +1556,12 @@ export const chapterOneStory: Story = {
     "text": "I stay near the wall while the conversation moves around me. Ananya and a neighbour debate whether the flowering shrub will block the path. She starts to answer, then lets the neighbour finish before suggesting they shift the pot a little further along the wall. Meera is already thinking about a second photograph next month. Devika checks that the borrowed tools have been counted. Their familiarity shows in the little interruptions: nobody waits for a formal turn to speak, and nobody seems to take offence."
   },
   "saturday-team-tools": {
-    "speaker": "Ananya",
+    speaker: 'Narration',
     "background": "town-square",
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-tea",
-    "text": "'Careful, that handle is loose,' Ananya says as I pick up the spade. Devika reaches for the other end. 'I’ll take this one. The store room is closer from that side.' Meera lifts the empty seedling tray, then takes a spare cloth from her tote and wraps it around her camera bag before tucking the bag under one arm. 'nanage idu kodi. At least I can carry something without getting soil on the camera.' Ananya laughs. 'You already have soil on the camera strap.'"
+    text: "I pick up the spade, and Ananya warns me that the handle is loose. Devika reaches for the other end. “I’ll take this one. The store room is closer from that side.” Meera lifts the empty seedling tray, then takes a spare cloth from her tote and wraps it around her camera bag before tucking the bag under one arm. “Nanage idu kodi. At least I can carry something without getting soil on the camera.” Ananya laughs. “You already have soil on the camera strap.”",
   },
   "saturday-chat-meera": {
     "speaker": "Meera",
@@ -2105,12 +2105,12 @@ export const chapterOneStory: Story = {
   },
 
   'saturday-team-maintenance-meera': {
-    speaker: 'Meera',
+    speaker: 'Narration',
     background: 'town-square',
     day: 'SATURDAY',
     period: 'MORNING',
     next: 'saturday-tea',
-    text: `“I do not want a before-and-after picture where the after looks like a brochure,” Meera says. “If the plants grow unevenly, that is what I want to photograph. If somebody leaves a watering can beside the bench, that belongs in the picture too.” She checks the camera battery and slips it into the side pocket. “The place should still look like people live around it.” She asks whether I would recognise the corner in a photograph six months from now. I say probably, but the tree will give it away before the bench does. “Good,” she says. “Then I will make sure the tree gets a proper portrait.”`
+    text: "I listen as Meera explains that she does not want a before-and-after picture where the after looks like a brochure. “If the plants grow unevenly, that is what I want to photograph. If somebody leaves a watering can beside the bench, that belongs in the picture too.” She checks the camera battery and slips it into the side pocket. “The place should still look like people live around it.” She asks whether I would recognise the corner in a photograph six months from now. I say probably, but the tree will give it away before the bench does. “Good,” she says. “Then I will make sure the tree gets a proper portrait.”",
   },
 
   'saturday-team-maintenance-devika': {
