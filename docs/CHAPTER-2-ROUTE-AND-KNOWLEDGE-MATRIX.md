@@ -63,13 +63,13 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Thu 18 Jun, morning | C2-51 | Morning market; Ananya | Ananya tests samples against a room's actual use. |
 | Thu 18 Jun, afternoon | C2-49 | Isha's design work | Introduce the page/proof before the later notice test. |
 | Thu 18 Jun, evening | C2-43 | Devika's home; Devika | Plain-language agreement limits; no rota or assumed consent. |
-| Fri 19 Jun, morning | C2-19 | Ananya's home; Ananya | Two viable layout options and a clear professional recommendation. |
+| Fri 19 Jun, morning | C2-19 | Ananya's home; Ananya | Two viable layout options and a clear professional recommendation, alongside the household's flexible plans around her husband's changing work travel. |
 | Fri 19 Jun, afternoon | C2-55 | Lake path; Ajja | Candy joins an established walk without creating an obligation. |
 | Fri 19 Jun, evening | C2-48 | Nayak home; Tara | Tara tests how an outside listener hears the transition, keeps her competitive spark, and decides to take one precise question to rehearsal. |
 | Sat 20 Jun, afternoon | C2-01 | Town square; eligible met residents | Existing shared-space opening anchor. |
 | Sat 20 Jun, evening | C2-58 | Nayak home; Rohan | Earlier choice about a future group invitation; C2-26 later shows a more relaxed game with Candy. |
-| Sun 21 Jun, morning | C2-45 | Nayak home; Kavitha and Sandeep | Family availability and a written note; neither speaks for absent residents. |
-| Sun 21 Jun, afternoon | C2-54 | Kavya's Bakery; Kavya | Small-batch decision based on the bakery's actual afternoon rhythm. |
+| Sun 21 Jun, morning | C2-45 | Nayak home; Kavitha and Sandeep | Family availability and a written note; they check whether either can collect Tara after rehearsal without promising before checking work or her preference. |
+| Sun 21 Jun, afternoon | C2-54 | Kavya's Bakery; Kavya | Small-batch craft decision through a monsoon shower; she reads the dough and customer wait without promising an exact time. |
 | Sun 21 Jun, evening | C2-57 | Grandparents' home; Lakshmi and Nandini by phone | Mainline family conversation about the longer stay; distinct from optional multi-stage calls, no visit date promised. |
 | Mon 22 Jun, morning | C2-42 | Shetty home; Deepa | Her school-administrator perspective on student work and permission, alongside shade and children's use; no maintenance duty. |
 | Mon 22 Jun, afternoon | C2-25 | Noticeboard; Candy | Written update carries Devika's revised wording and the availability note; absence is not consent. |
