@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 29 December 2026 (C2-71 single-resident report refinement)
+
+- Refined the one-resident C2-71 path: the present neighbour reports the already-reached C2-28 outcome; the disagreement, passerby exchange and both lines from the resident who preferred the original bench position are omitted.
+- Neutralised the opening observation sentence so it works for one or multiple residents.
+- Added regression assertions for the report-only treatment and omitted second-resident lines.
+- Latest screenplay commit: `1ce929db834565026903b9cb87c033086eddf729`; latest test commit: `1e3c4551a83a5b904e817c4a7d048a2e827cbf11`.
+- Player-facing tokenizer delta from the preceding edit: **+1 word**. Updated arithmetic selected-path estimate: **72,040 / 72,091 / 72,242**. This is an arithmetic update from the exact 61-entry baseline and prior common-prose deltas, not a fresh parser run, Node/CI result or measured playthrough.
+
+---
+
 # Latest execution checkpoint — 29 December 2026 (C2-71 resident-presence gate)
 
 - C2-71 defines eligible participants as Ananya, Meera, Devika and Deepa, only when already known and naturally present.
