@@ -850,3 +850,7 @@ A final wording check found that the phrase "Nobody raises an urgent safety conc
 
 A second full-scene read found resident-specific dialogue and actions that remained outside the earlier opening/lead presence gates. C2-01 now applies the met-and-present rule to each named response in its major-choice outcomes and to each resident's post-choice action. C2-12 now applies the same rule to its mid-scene named observations, dialogue, note-taking and every character-specific action in all four choice outcomes. The shared outcome summaries also condition each resident's contribution individually. A resident who is absent or not yet known cannot speak, act, or be credited with work in that scene. Generic resident-led narration remains available only when at least one eligible resident is present; the no-eligible-resident path remains entirely Candy-only. Seven major choices and all existing outcome meanings are unchanged.
 
+## C2-12 final named-dialogue follow-through — 28 December 2026
+
+The final dialogue scan found two resident lines immediately following individually gated observations but lacking their own explicit gate. Both are now conditioned on the speaker being known to Candy and actually present. Every named C2-01/C2-12 line and action in the current screenplay is covered by the resident-by-resident rule; pair exchanges require both participants. No story outcome or choice changed.
+
