@@ -1284,13 +1284,13 @@ export const chapterOneStory: Story = {
   },
   'sunday-family': {
     locationId: 'lake',
-    speaker: 'Srinivasa',
+    speaker: "Srinivasa",
     background: 'green-path',
     effect: 'breeze',
     day: 'SUNDAY',
     period: 'MORNING',
     next: 'sunday-family-chat',
-    text: 'baa, nidhanavagi nadeyoona. illi belagge jana kadime. He points out a bend where the water widens. Saraswathi has brought a small packet of snacks, naturally.'
+    text: "baa, nidhanavagi nadeyoona. illi belagge jana kadime."
   },
   'sunday-family-chat': {
     locationId: 'lake',
@@ -1318,11 +1318,11 @@ export const chapterOneStory: Story = {
     text: 'I take the quieter route towards the lake. The town gradually falls behind the trees. A couple of walkers pass, and a fisherman is checking a net near the far bank. I find a place to sit without getting in anyone’s way.'
   },
   'sunday-home': {
-    speaker: 'Saraswathi',
+    speaker: "Saraswathi",
     background: 'living-room',
     day: 'SUNDAY',
     period: 'MORNING',
-    text: 'sari, aramagi iru. madhyahna enadaru bekadare helu. She returns to the kitchen. The house moves through its Sunday rhythm: a little cleaning, a radio programme, and the sound of someone watering the plants.',
+    text: "sari, aramagi iru. madhyahna enadaru bekadare helu."
     choices: [
       { label: 'Join Ajji in the kitchen and help with lunch.', next: 'sunday-home-kitchen' },
       { label: 'Sit with Ajja and listen to the Sunday radio programme.', next: 'sunday-home-radio' },
@@ -1337,7 +1337,7 @@ export const chapterOneStory: Story = {
     ]
   },
   'sunday-home-kitchen': {
-    speaker: 'Saraswathi',
+    speaker: "Narration",
     background: 'living-room',
     day: 'SUNDAY',
     period: 'AFTERNOON',
@@ -1350,10 +1350,10 @@ export const chapterOneStory: Story = {
       ] },
       { label: 'Leave the phone for another day and continue to the evening.', next: 'sunday-evening' }
     ],
-    text: 'Ajji has already taken the vegetables out, but she leaves the cutting board for me. “sautekayi sannadaagi kattarisu. Not too thin, otherwise it disappears into the kosambari.” I ask whether Sunday lunch is always this elaborate. “Elaborate? idu samanya uuta. You should see what I make when everyone comes.” She says it with a straight face, then smiles when I look at the number of bowls on the counter.\n\nWe work without needing to fill every pause. She tells me which vegetables come from the weekly market and which ones a neighbour sometimes brings from her garden. When I reach for the wrong tin, she corrects me gently. “innu nenapillavaa? The one with the blue lid.” I find it on the second shelf.\n\nShe asks whether I used to help at home. I admit that I mostly appeared when the food was ready. “adu kuda ondu talent,” she says. “But now you know where the coriander is.” By the time the rice is done, I know where two more things belong, and she has found a new reason to tease me about the third.'
+    text: "Ajji has already taken the vegetables out, but she leaves the cutting board for me. 'sautekayi sannadaagi kattarisu. Not too thin, otherwise it disappears into the kosambari.' I ask whether Sunday lunch is always this elaborate. 'Elaborate? idu samanya uuta. You should see what I make when everyone comes.' She says it with a straight face, then smiles when I look at the number of bowls on the counter. We work without needing to fill every pause. She tells me which vegetables come from the weekly market and which ones a neighbour sometimes brings from her garden. When I reach for the wrong tin, she corrects me gently. 'innu nenapillavaa? The one with the blue lid.' I find it on the second shelf. She asks whether I used to help at home. I admit that I mostly appeared when the food was ready. 'adu kuda ondu talent. But now you know where the coriander is.' By the time the rice is done, I know where two more things belong, and she has found a new reason to tease me about the third."
   },
   'sunday-home-radio': {
-    speaker: 'Srinivasa',
+    speaker: "Narration",
     background: 'veranda',
     day: 'SUNDAY',
     period: 'AFTERNOON',
@@ -1366,7 +1366,7 @@ export const chapterOneStory: Story = {
       ] },
       { label: 'Leave the phone for another day and continue to the evening.', next: 'sunday-evening' }
     ],
-    text: 'Ajja has tuned the small radio to a Sunday programme of old film songs and listener requests. The signal slips for a moment whenever a vehicle passes the lane. “idakke patience beku,” he says, tapping the side once. “The radio, not the songs.” He lowers the volume while the presenter reads a message from someone asking for a song for their parents’ anniversary.\n\nI ask whether he listens every week. “Most weeks. Sometimes the programme is good, sometimes the advertisements are better entertainment.” He tells me he used to keep the radio on while reading the newspaper, but Ajji complained that he never heard her calling him. “iga volume kadime maadiddiini. Problem solved.” From the kitchen she calls that the volume is still too high. He looks at me as if the evidence has been unfairly presented.\n\nWe listen through one song. He does not explain its history or turn it into a lesson. He simply knows the words, quietly enough that I only notice when the chorus comes around.'
+    text: "Ajja has tuned the small radio to a Sunday programme of old film songs and listener requests. The signal slips for a moment whenever a vehicle passes the lane. 'idakke patience beku,' he says, tapping the side once. 'The radio, not the songs.' He lowers the volume while the presenter reads a message from someone asking for a song for their parents’ anniversary. I ask whether he listens every week. 'Most weeks. Sometimes the programme is good, sometimes the advertisements are better entertainment.' He tells me he used to keep the radio on while reading the newspaper, but Ajji complained that he never heard her calling him. 'iga volume kadime maadiddiini. Problem solved.' From the kitchen she calls that the volume is still too high. He looks at me as if the evidence has been unfairly presented. We listen through one song. He does not explain its history or turn it into a lesson. He simply knows the words, quietly enough that I only notice when the chorus comes around."
   },
   'sunday-home-rest': {
     speaker: 'Narration',
@@ -1432,41 +1432,41 @@ export const chapterOneStory: Story = {
     choices: sundayEveningChoices
   },
   'sunday-relationship-ananya': {
-    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
-    text: 'ananyanaa? She has been doing interior work for a few families around town, and somehow still finds time to keep an eye on that garden. She likes things to feel lived-in, not just look finished. He pauses, then adds that she has a good way of getting people to help without making them feel ordered around.'
+    speaker: "Narration", background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
+    text: "I ask Ajja about Ananya. 'ananyanaa? She has been doing interior work for a few families around town, and somehow still finds time to keep an eye on that garden. She likes things to feel lived-in, not just look finished.' He pauses, then adds that she has a good way of getting people to help without making them feel ordered around."
   },
 
   'sunday-relationship-meera': {
-    speaker: 'Saraswathi', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
-    text: 'Meera has been here for a few years now. modalu svalpa quiet agiddalu, I think, but once she knows someone she can talk for ten minutes without noticing the time. She takes photographs of ordinary things most people walk past. Ajji says the town looks different when Meera shows her the pictures.'
+    speaker: "Narration", background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
+    text: "I ask Ajji about Meera. She says Meera has been here for a few years now. 'modalu svalpa quiet agiddalu,' she thinks, but once Meera knows someone she can talk for ten minutes without noticing the time. She takes photographs of ordinary things most people walk past. Ajji says the town looks different when Meera shows her the pictures."
   },
   'sunday-relationship-devika': {
-    speaker: 'Srinivasa', background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
-    text: 'Devika started helping with the residents’ paperwork after the association had trouble keeping its records straight. She is careful about what she takes on, and that is probably wise. He says she does not talk much about herself, but she is dependable when she agrees to help.'
+    speaker: "Narration", background: 'veranda', day: 'SUNDAY', period: 'EVENING', next: 'sunday-evening-followup',
+    text: "I ask Ajja about Devika. He says she started helping with the residents’ paperwork after the association had trouble keeping its records straight. She is careful about what she takes on, and that is probably wise. He adds that she does not talk much about herself, but she is dependable when she agrees to help."
   },
   'sunday-close-people': {
-    speaker: 'Saraswathi',
+    speaker: "Narration",
     background: 'veranda',
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: 'adu olleyadu. ellarannuu onde dinadalli tilkollooke agalla. nidhanavagi agutte. (That’s good. You can’t get to know everyone in one day. It happens gradually.) She smiles and asks whether I want coffee.'
+    text: "'adu olleyadu. ellarannuu onde dinadalli tilkollooke agalla. nidhanavagi agutte.' Ajji smiles and asks whether I want coffee. (That’s good. You can’t get to know everyone in one day. It happens gradually.)"
   },
   'sunday-close-quiet': {
-    speaker: 'Srinivasa',
+    speaker: "Srinivasa",
     background: 'veranda',
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: 'aduu mukhya. yavaglu enadaru maadtirabeku antilla. He folds the newspaper and settles back into his chair.'
+    text: "aduu mukhya. yavaglu enadaru maadtirabeku antilla."
   },
   'sunday-close-town': {
-    speaker: 'Srinivasa',
+    speaker: "Srinivasa",
     background: 'veranda',
     day: 'SUNDAY',
     period: 'EVENING',
     next: 'sunday-end',
-    text: 'howdu, innu tumba ide. mundina vaara nodona. He points towards the road beyond the gate. “ondu uru andre angadigala patti matra alla. svalpa samaya kodu.” (A town is more than a list of shops. Give it a little time.)'
+    text: "howdu, innu tumba ide. mundina vaara nodona. ondu uru andre angadigala patti matra alla. A town is more than a list of shops. Svalpa samaya kodu."
   },
   "thursday-market-chat": {
     "speaker": "Shopkeeper",
