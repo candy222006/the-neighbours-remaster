@@ -137,8 +137,7 @@ function stripAuthorText(id, scene) {
       line.startsWith("If C2-01 was Candy-only") ||
       line.startsWith("If no eligible resident is present, show the four choice labels") ||
       line.startsWith("If no eligible resident is present, omit") ||
-      line.startsWith("When the relevant household-memory flag") ||
-      line.startsWith("The selected response does not become a binding decision")
+      line.startsWith("When the relevant household-memory flag")
     )) continue;
     if ((id === "01" || id === "12") && line.startsWith("**If no eligible resident was present:**")) continue;
     if (id === "14" && (
@@ -203,14 +202,14 @@ function countRoute(mode) {
   scenes["01"] = apply(
     scenes["01"],
     "Lead-resident dialogue — use only the first eligible resident in the established priority order:",
-    /^- \\*\\*/,
+    /^- \*\*/,
     mode,
     0
   ).scene;
   scenes["12"] = apply(
     scenes["12"],
     "Lead-resident dialogue — use only the first eligible resident in the established priority order:",
-    /^- \\*\\*/,
+    /^- \*\*/,
     mode,
     0
   ).scene;
@@ -219,7 +218,7 @@ function countRoute(mode) {
   scenes["12"] = apply(
     scenes["12"],
     "C2-01 choice callback — include only the matching resident-led outcome:",
-    /^- \\*\\*/,
+    /^- \*\*/,
     mode,
     c201Index
   ).scene;
