@@ -35,6 +35,12 @@ test('phone reminders validate title, date, period and active reminder limit', (
     assert.ok(flags);
   }
   assert.equal(reminders.createPhoneReminder(flags, 'One too many', 21, 'ANYTIME'), null);
+  let saved = [];
+  for (let index = 0; index < 100; index++) {
+    saved = reminders.createPhoneReminder(saved, 'Saved ' + index, index, 'ANYTIME');
+    assert.ok(saved);
+  }
+  assert.equal(reminders.createPhoneReminder(saved, 'Saved overflow', 101, 'ANYTIME'), null);
 });
 
 test('phone reminders can be edited, completed, reopened and deleted without disturbing other flags', () => {
@@ -79,6 +85,7 @@ test('calendar, notification centre and reminder controls are wired to persisted
   assert.match(main, /function renderPhoneNotifications[\s\S]*?getDuePhoneReminders/);
   assert.match(main, /Reminder · /);
   assert.match(main, /flag\.slice\(0, flag\.startsWith\('phone-reminder:v1:'\) \? 512 : 100\)/, 'save restoration must not truncate reminder records');
+  assert.match(main, /const retainedFlags = \[\.\.\.rawFlags\.slice\(0, 500\), \.\.\.rawFlags\.filter\(flag => flag\.startsWith\('phone-reminder:v1:'\)\)\]/, 'reminders must survive the general flag-count retention cap');
   const dailyStart = main.indexOf('function renderDailyLife(): void');
   const dailyEnd = main.indexOf('\nfunction ', dailyStart + 10);
   assert.match(main.slice(dailyStart, dailyEnd), /updatePhoneBadge\(\)/, 'due reminder badges refresh after world-time changes');
