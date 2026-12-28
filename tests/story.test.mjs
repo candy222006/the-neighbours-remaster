@@ -1409,6 +1409,7 @@ test('tea stall becomes enterable after the first visit and its orders affect th
   assert.match(main, /if \(action === 'seat' && state\.mode === 'free-roam'\)/);
   assert.match(main, /advanceWorldTimeWithinNeighbourHomeVisit\(\)/);
   assert.match(main, /renderTeaStallRegulars\(\);\s*renderTeaStallSeatAction\(\)/);
+  assert.match(main, /renderDailyLife\(\);\s*renderTeaStallRegulars\(\);\s*renderTeaStallSeatAction\(\);/);
   assert.match(main, /button\.disabled = state\.mode === 'free-roam' && usedToday/);
   const css = await readFile(new URL('../src/style.css', import.meta.url), 'utf8');
   assert.match(css, /.tea-stall-scene/);
