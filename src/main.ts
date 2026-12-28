@@ -4780,6 +4780,7 @@ function renderComputerNotes(container: HTMLElement): void {
   container.append(titleInput, editor, status, actions);
 }
 function renderComputerBrowser(container: HTMLElement): void {
+  container.innerHTML = '';
   const heading = document.createElement('h3');
   heading.textContent = 'Harbour Web';
   const intro = document.createElement('p');
