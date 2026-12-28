@@ -2115,6 +2115,14 @@ She says one part of the arrangement keeps pulling her attention. When she plays
 
 The group listened to both versions in context. One player preferred the longer pause because it made the transition clearer; another preferred the shorter because the full arrangement carried the phrase forward. Tara did not turn those comments into a vote. They tried both during the run-through and noticed that the longer pause worked when the previous phrase was soft, while the shorter worked when the full section had more energy. She has not settled the final arrangement, but she has learned that the answer depends on context, not on which isolated recording sounds cleaner.
 
+She admits that she had gone into rehearsal hoping the group would choose the version she had worked on longest. She knew the other arrangement might be better, but she had become attached to the small details she had adjusted on her own. When another player suggested keeping her opening and changing only the transition, she first heard it as a compromise that would make her work less important.
+
+Then they played it. The opening still sounded like the part she had built, while the revised transition gave everyone else a clearer place to enter. She says it was irritating how well it worked.
+
+**TARA:** I wanted the whole thing to be mine because I'd spent time on it. But the group has to play it, not just listen to me explain it.
+
+I tell her that keeping the part that works and changing the part that doesn't is still a decision she helped make. She nods. She does not have to defend every note to prove she contributed something.
+
 **TARA:** I can keep adjusting it forever if I don't stop myself. But I don't have to decide alone, either.
 
 She is not asking me to judge the music. She is trying to decide when another revision is useful and when she is simply repeating the same question.
