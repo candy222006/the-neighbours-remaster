@@ -591,3 +591,8 @@ C2-46 now gives Ananya and Candy a brief personal exchange about Candy's own roo
 ## Chapter Two rainy-route character refinement — 28 December 2026
 
 C2-23 now gives Candy a more natural, self-directed encounter after rain. He answers a passer-by honestly about the visible route, notices how the weather changes the square's use, and decides not to turn the moment into a photograph or report. This adds atmosphere and a small personal choice without inventing a named resident, technical diagnosis, safety assessment, repair or new system.
+
+
+## Chapter Two C2-12 attendance continuity correction — 28 December 2026
+
+The C2-12 presence audit now applies to the entire scene, not only the lead selection. Opening observations and pair dialogue require each named resident to be both known to Candy and actually present. Earlier household contributions may appear only as memory callbacks and do not imply current attendance. When no eligible lead is present, the full scene remains Candy-only, with no resident discussion or changed outcome.
