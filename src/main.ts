@@ -872,7 +872,7 @@ function createPhoneReminderEditor(existing?: PhoneReminder): HTMLFormElement {
       ? updatePhoneReminder(state.flags, existing.id, { title: title.value, dayIndex, period: period.value as PhoneReminderPeriod })
       : createPhoneReminder(state.flags, title.value, dayIndex, period.value as PhoneReminderPeriod);
     if (!nextFlags) {
-      toast('Check the reminder details. You can keep up to 20 active reminders.');
+      toast('Check the details. You can keep up to 20 active and 100 saved reminders.');
       return;
     }
     state.flags = nextFlags;
@@ -2125,8 +2125,9 @@ function restoreSave(raw: string): boolean {
     const rawFlags = Array.isArray(candidate.flags)
       ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
+    const retainedFlags = [...rawFlags.slice(0, 500), ...rawFlags.filter(flag => flag.startsWith('phone-reminder:v1:'))];
     const restoredFlags = migrateAnanyaChapterFlags(
-      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, rawFlags.slice(0, 500), restoredWorld.dayIndex)),
+      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedFlags, restoredWorld.dayIndex)),
       relationshipFor('ananya')
     );
     state = {
