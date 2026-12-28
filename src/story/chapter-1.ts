@@ -1474,7 +1474,7 @@ export const chapterOneStory: Story = {
     "day": "THURSDAY",
     "period": "MORNING",
     "next": "thursday-encounter",
-    "text": "He folds the empty paper bag and glances towards the road. 'male bandare ee raste svalpa gondala agutte. The drain near the bakery always takes its time.' I ask whether the market is usually this busy. 'ivattu kadime. Friday bandare nodabeku.' He points out the shop where I can find mustard seeds, then refuses the extra coin I offer for the coriander. 'nimma ajji lekka sariyagi idtaare. You don't need to pay twice.' I follow his directions, buy a small packet of mustard seeds from the next shop and return to the market street."
+    "text": "He folds the empty paper bag and glances towards the road. 'male bandare ee raste svalpa gondala agutte. The drain near the bakery always takes its time.' I ask whether the market is usually this busy. 'ivattu kadime. Friday bandare nodabeku.' He refuses the extra coin I offer for the coriander. 'nimma ajji lekka sariyagi idtaare. You don't need to pay twice.' I follow the directions he gave me, buy a small packet of mustard seeds from the next shop and return to the market street."
   },
   "friday-neighbour-note": {
     "speaker": "Narration",
