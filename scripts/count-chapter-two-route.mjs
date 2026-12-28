@@ -127,11 +127,15 @@ function stripAuthorText(id, scene) {
   }
   return result;
 }
-function countRoute(mode, ishaSpokeAtC222) {
+function countRoute(mode) {
   const scenes = Object.fromEntries(REQUIRED.map((id) => [id, section(id)]));
   const afternoon = scenes["28"].findIndex((line) => line.includes("### Afternoon segment"));
   if (afternoon < 0) throw new Error("C2-28 afternoon segment not found.");
   scenes["28"] = scenes["28"].slice(afternoon);
+
+  // C2-49 has already introduced Isha on this all-scenes-attended route.
+  const c222Isha = scenes["22"].findIndex((line) => line.startsWith("If Isha is already known, she says"));
+  if (c222Isha >= 0) scenes["22"][c222Isha] = "She says she has been trying to make the notice readable from the entrance without turning it into a warning.";
 
   const c28 = paired(
     scenes["28"], "CHOICE — What should the residents try next?", /^- \*\*/,
@@ -178,7 +182,7 @@ function countRoute(mode, ishaSpokeAtC222) {
     "C2-22 knowledge callback — use exactly one path",
     /^- \*\*/,
     mode,
-    ishaSpokeAtC222 ? 0 : 1
+    0
   ).scene;
 
   scenes["57"] = apply(
@@ -231,14 +235,12 @@ function countRoute(mode, ishaSpokeAtC222) {
   return { words: total, perScene, selected: { c228: c28.index, c212: c12.index, c258: c58.index } };
 }
 const results = [];
-for (const ishaSpokeAtC222 of [false, true]) {
-  results.push({
-    ishaSpokeAtC222,
-    shortest: countRoute("shortest", ishaSpokeAtC222),
-    representative: countRoute("representative", ishaSpokeAtC222),
-    longest: countRoute("longest", ishaSpokeAtC222)
-  });
-}
+results.push({
+  ishaSpokeAtC222: true,
+  shortest: countRoute("shortest"),
+  representative: countRoute("representative"),
+  longest: countRoute("longest")
+});
 console.log(JSON.stringify({
   file,
   requiredEntries: REQUIRED.length,
@@ -247,7 +249,7 @@ console.log(JSON.stringify({
     "All 40 required screenplay entries attended; C2-28 afternoon only.",
     "All three eligible residents are known/present at C2-01 and C2-12.",
     "One branch selected at each of seven major choices; C2-28/C2-12 outcomes and C2-58/C2-26 callback are paired.",
-    "Earlier mainline callbacks use their attended-scene path; C2-22/Isha presence is reported both ways.",
+    "Earlier mainline callbacks use their attended-scene path; C2-49 introduces Isha before C2-22, so her C2-22 callback is the attended path.",
     "Author/continuity notes, first-meeting recovery alternatives, optional C2-41/C2-63, and missed-scene paths are excluded."
   ],
   results
