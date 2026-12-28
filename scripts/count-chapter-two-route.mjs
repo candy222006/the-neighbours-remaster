@@ -183,6 +183,7 @@ function countRoute(mode) {
 
   let c201Index = 0;
   let c243Index = 0;
+  let c260Index = 0;
   let c247Index = 0;
   for (const [id, marker, pattern] of [
     ["01", "MAJOR PLAYER CHOICE — C2-01", /^\d+\. \*\*/],
@@ -195,6 +196,7 @@ function countRoute(mode) {
     if (id === "01") c201Index = selected.index;
     if (id === "43") c243Index = selected.index;
     if (id === "47") c247Index = selected.index;
+    if (id === "60") c260Index = selected.index;
   }
 
   // The full-cast estimate assumes all three residents are known and present,
@@ -321,7 +323,7 @@ function countRoute(mode) {
     total += words;
     perScene.push({ id: "C2-" + id, words });
   }
-  return { words: total, perScene, selected: { c201: c201Index, c212: c12.index, c228: c28.index, c243: c243Index, c247: c247Index, c258: c58.index, leadResident: "Ananya" } };
+  return { words: total, perScene, selected: { c201: c201Index, c212: c12.index, c228: c28.index, c243: c243Index, c247: c247Index, c258: c58.index, c260: c260Index, leadResident: "Ananya" } };
 }
 const results = [];
 results.push({
