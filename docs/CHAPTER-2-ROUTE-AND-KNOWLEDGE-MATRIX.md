@@ -1,3 +1,18 @@
+
+
+## Exact selected-route recount — 28 December 2026
+
+The route counter now includes all **60 required Chapter Two screenplay entries** and matches C2-66/C2-71's four follow-through outcomes to the same C2-28 choice selected earlier. It strips first-meeting recovery blocks, author-only fallback instructions and conditional markers, and counts the full-attendance version of named resident appearances.
+
+- **Shortest:** 68,385 words
+- **Representative:** 68,436 words
+- **Longest:** 68,587 words
+- At 240 WPM: approximately **4 h 45 min** on the shortest route.
+- The shortest route remains **3,615 words below** the approved 72,000-word lower target (5 hours at 240 WPM). The 5–6-hour Chapter Two target is therefore not yet met.
+- Exclusions: 18 first-meeting recovery blocks / 1,037 author-only words; one C2-12 household-memory catalogue / 40 words; the C2-22 Candy-only presence fallback / 340 words; optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. Seven major choices remain.
+- This is a selected-path word-count estimate under full-attendance/full-cast assumptions, not measured runtime or proof that the new screenplay entries are integrated into the current Android build. No CI or Node test run is claimed.
+
+The screenplay now closes on Monday 6 July. Runtime date-boundary integration remains with Mira for the later systems-integration phase; Avi has not modified Mira-owned runtime files.
 # Chapter Two — Route and Knowledge Matrix
 
 **Status:** Editorial route specification; screenplay-only additions are not runtime content.  
