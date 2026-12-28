@@ -1,8 +1,12 @@
+## Phase 4 — editable private calendar reminders merged (28 December 2026)
+
+PR #293, [Add editable personal reminders to the phone calendar](https://github.com/candy222006/the-neighbours-remaster/pull/293), is merged to `main` as `b1c38c4d734777fcc5e20870d593f8e81463bfe7`. Exact-head Verify run #52206182064 passed all 582 tests, story/relationship validation, TypeScript checking and production build. The phone calendar now supports private player-created reminders with an in-game date and optional period, edit/delete/complete/reopen actions, selected-day display, due notifications and badge counts. Reminder records reuse save-backed flags, are explicitly preserved through save restoration and do not change the save schema. The system allows up to 20 active and 100 retained reminders, scheduled from today through 90 in-game days. It follows the active story date/period or free-roam clock and does not alter NPC schedules, story, relationships, economy or time. No manual gameplay or Android-device test is claimed.
+
 ## Phase 4 — dedicated family Calls app merged (28 December 2026)
 
 PR #292, [Add a dedicated family Calls app and call history](https://github.com/candy222006/the-neighbours-remaster/pull/292), is merged to `main` as `ee7bc6aaa43bf2c994a6725a0bbc00ce52c02104`. Exact-head Verify run #52204726928 passed story/relationship validation, TypeScript checks and production build. The phone now has a dedicated Calls tab with direct calls to Amma and Akka and newest-first history derived from existing persisted journal entries; no duplicate call-history save state or schema change was introduced. Existing family call flows are reused; broader authored voice/video-call experiences remain outstanding. No manual gameplay or Android-device test is claimed.
 
-The family-specific message threads were confirmed already implemented in the Private Messages view: daily Amma/Akka check-ins, saved reply choices, read state and an earlier-message archive. The Phase 4 checklist has been reconciled. Next: implement editable private reminders and actionable player-created calendar entries, then assess the remaining broader voice/video-call experiences.
+The family-specific message threads were confirmed already implemented in the Private Messages view: daily Amma/Akka check-ins, saved reply choices, read state and an earlier-message archive. The Phase 4 checklist has been reconciled. PR #293 completes editable private reminders and actionable player-created calendar entries. Next: complete the remaining broader authored voice/video-call experiences and richer call presentation, reusing the existing family call flow and leaving new narrative/dialogue to Avi.
 
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
@@ -335,7 +339,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Gallery that restores saved in-game photo moments across sessions.
 - [x] Family message threads and persistent private conversation history (daily Amma/Akka check-ins, saved reply choices, read state and earlier-message archive are integrated in the Private Messages view).
 - [~] Dedicated family Calls app and persisted call history (PR #292 merged 28 December 2026); broader authored voice/video-call experiences remain outstanding.
-- [ ] Editable reminders and actionable player-created calendar entries.
+- [x] Editable private reminders and actionable player-created calendar entries (PR #293; save-backed, editable, completable and surfaced as due notifications).
 - [ ] More utility apps and media features only when they have meaningful interactions.
 - [ ] Keep message, event and contact availability consistent with story/world progression.
 
