@@ -102,7 +102,16 @@ function stripAuthorText(id, scene) {
   const result = [];
   let inContinuity = false;
   let inFirstMeetingRecovery = false;
+  let inHouseholdMemory = false;
   for (const line of scene) {
+    if (id === "12" && line.startsWith("When the relevant household-memory flag")) {
+      inHouseholdMemory = true;
+      continue;
+    }
+    if (inHouseholdMemory) {
+      if (line.trim() === "") inHouseholdMemory = false;
+      continue;
+    }
     if (inFirstMeetingRecovery) {
       if (line.trim() === "") inFirstMeetingRecovery = false;
       continue;
@@ -146,15 +155,15 @@ function stripAuthorText(id, scene) {
     if (id === "12" && (
       line.startsWith("If C2-01 was Candy-only") ||
       line.startsWith("If no eligible resident is present, show the four choice labels") ||
-      line.startsWith("If no eligible resident is present, omit") ||
-      line.startsWith("When the relevant household-memory flag")
+      line.startsWith("If no eligible resident is present, omit")
     )) continue;
     if ((id === "01" || id === "12") && line.startsWith("**If no eligible resident was present:**")) continue;
     if (id === "14" && (
       line.startsWith("If I attended the first conversation but missed the later trial") ||
       line.startsWith("This is a single closing acknowledgement")
     )) continue;
-    result.push(line);
+    const playerLine = stripBranchLabels([line])[0] ?? "";
+    if (playerLine) result.push(playerLine);
   }
   return result;
 }
