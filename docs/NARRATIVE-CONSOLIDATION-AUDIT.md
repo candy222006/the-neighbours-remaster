@@ -888,3 +888,10 @@ The exact-head Verify #2614 passed on `c425391b46972dc06173694b22ca9ebc481ee516`
 ## C2-54 Kavya craft expansion — 28 December 2026
 
 C2-54 now distinguishes Kavya's judgement as a baker from the already-established batch-size and customer-promise decisions. She checks the centre and underside of a bake, notices how the oven's retained heat changes the finish, and recalls keeping a tray for household use rather than selling a result she did not consider right. The point is craft judgement, not perfection or a new menu item. No new product, customer identity, business system, schedule, player task or Candy responsibility is introduced. Exact-head verification is pending on screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88` (Verify #2619).
+
+
+## C2-54 craft expansion and route verification — 28 December 2026
+
+C2-54 adds a distinct craft beat to Kavya's existing bakery scene: she checks the centre and underside of a bake, notices the oven's retained heat, and recalls keeping a tray for household use when the texture was not right. This complements, rather than repeats, her existing decisions about batch size, timing and customer promises. No product, named customer, business system, schedule, player task or Candy responsibility is added.
+
+Verify #2619 passed on exact screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88`. Its route parser reports **55,159 shortest / 55,197 representative / 55,282 longest** player-facing words under full-attendance/full-cast selected-path assumptions. The shortest route remains 16,841 words below the 72,000-word minimum. Verify #2622 passed on the later documentation head `337a60b45e1f0398b4366b8ecac45a4064aa8e09`; story/relationship validation and type-check/build both passed. This is not runtime evidence.
