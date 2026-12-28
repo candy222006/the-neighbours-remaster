@@ -365,6 +365,7 @@ test('Romanised Kannada uses the agreed simple spellings and readable English lo
   assert.match(chapterOneStory.grandfather.choices[1].label, /traffic/i);
   assert.match(chapterOneStory.room.text, /room melgade ide/i);
   assert.match(chapterOneStory['wednesday-meera-intro'].text, /nanu Meera/i);
+  assert.match(chapterOneStory['traffic-reply'].text, /nidhanavagi hogbeku/i);
   assert.doesNotMatch(source, /\\b(?:traaphik|ruum|phootoo|kyaameraa|bryaandaa|peepar|nootis|beekari|mahaaraaya|bandiddaane|sudhaarisilla)\\b/i);
 });
 
