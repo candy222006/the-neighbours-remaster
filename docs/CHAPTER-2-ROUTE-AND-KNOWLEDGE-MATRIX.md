@@ -1,3 +1,11 @@
+## C2-84 book-location and chapter-duration correction — 29 December 2026
+
+C2-84's final continuity note now states the two valid retrieval states: drawer if C2-62 was attended, bag if missed; both paths place the book on the shelf. Regression assertions cover the states. The chapter opening and C2-14 close now consistently identify a three-week span.
+
+The current exact-head route count remains pending execution; previous totals are historical only.
+
+---
+
 ## Chapter Two chronology and verification gate — 29 December 2026
 
 The screenplay chronology is Monday 15 June–Monday 6 July 2026 (three weeks). The header now reflects this; an automated assertion guards against reverting to a two-week description.
