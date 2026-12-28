@@ -3791,9 +3791,11 @@ I ask whether he comes here every day.
 
 He says he comes several afternoons a week, usually Monday, Wednesday and Friday, with Sunday when the week allows. If he slept badly or the weather is unpleasant, he stays home. If he has something else to do, he changes the day. He does not want the walk to become another appointment that he has to keep.
 
-**AJJA:** A routine is useful because it makes the day easier. It becomes annoying when you start serving the routine instead of the other way around.
+Ajja says that when he first retired, he kept leaving the house at the same hour he used to. The walk was quieter then, and he would come home before the shops had properly opened. After a while he shifted it later. He liked seeing the lake in the afternoon, and there was no reason to keep following a workday clock once work had stopped.
 
-He slows near a bench. A woman is sitting there with a small bag on her lap. Ajja does not take the seat beside her immediately. He waits until she looks up, then asks whether the other end is free.
+**AJJA:** Took me a while to stop checking the time as if somebody was waiting for me.
+
+He says it with a small shrug, as though the habit had been more amusing than difficult. Then he slows near a bench. A woman is sitting there with a small bag on her lap. Ajja does not take the seat beside her immediately. He waits until she looks up, then asks whether the other end is free.
 
 She says it is. He sits down, leaving a comfortable space between them. I remain standing for a moment, then sit on the low wall nearby.
 
@@ -3809,19 +3811,17 @@ Ajja lets the conversation settle without trying to keep it going. The woman che
 
 When she has gone, I ask Ajja whether they know each other well.
 
-**AJJA:** We've spoken here for years. I know when she usually comes and which side of the path she likes. I wouldn't call it a close friendship.
+**AJJA:** We've spoken here for years. Sometimes she comes earlier, sometimes later. I know her face and the kind of weather she complains about. That's about it.
 
-He says there are two or three people he sometimes meets at the lake. If they arrive at the same time, they might walk together or sit for a while. If one of them changes the hour, the others do not wait around. Nobody has promised to keep the same schedule for the group.
-
-**AJJA:** It is enough to know someone is familiar. Not every familiar face has to become a plan.
+He smiles at his own description. There are a few people he recognises along the path. Some stop for a conversation; others only nod. He does not seem disappointed when a familiar person is absent. Today, he had not expected to meet anyone in particular.
 
 I ask whether he would miss the conversations if they stopped meeting.
 
-**AJJA:** Of course. But I would still come here. The walk is mine whether somebody joins me or not.
+**AJJA:** Yes, probably. I would wonder where they had gone. But I wouldn't go looking for them.
 
-He says the same is true in the other direction. The woman may have her own reasons for coming, and he does not need to know them all. They can share a bench or a few minutes of conversation without becoming responsible for one another's routine.
+He says the woman has her own work and family, and he has his own day. They happen to use the same path. If they meet, they talk; if they do not, there is still the water and the walk.
 
-He adjusts the handkerchief in his pocket and looks back towards the water. He is not waiting for anyone else to arrive. The path has its own small movement: a person turns back, a cyclist slows, someone pauses to tie a shoe and then continues. Ajja watches for a moment, then stands when he is ready.
+He adjusts the handkerchief in his pocket and looks back towards the lake. He is not waiting for anyone else to arrive. The path has its own small movement: a person turns back, a cyclist slows, someone pauses to tie a shoe and then continues. Ajja watches for a moment, then stands when he is ready.
 
 We reach the point where the path curves back towards the road. Ajja asks whether I want to continue to the far end or turn back. We walk a little farther, then stop near the railing. A bird moves across the water and disappears behind the reeds. Ajja does not try to identify it. He says he used to know more of the local birds, but he has forgotten a few names.
 
