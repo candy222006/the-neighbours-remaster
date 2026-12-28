@@ -1515,3 +1515,12 @@ The older 40,710 / 41,016 / 41,252 figures in this planning document are superse
 The earlier checkpoint above is superseded by a fresh selected-path recount against the current master screenplay. The current totals are **55,375 shortest / 55,413 representative / 55,498 longest words** across 40 required mainline entries and seven major choices. C2-28 afternoon only is counted; C2-41 and C2-63, first-meeting recoveries, author/continuity notes and everyday-activity outcomes are excluded. The count includes the C2-62 family midpoint and the consolidated C2-48 rehearsal scene.
 
 This assumes full attendance and full cast availability at C2-01/C2-12. It is a selected-path script estimate, not a mandatory/typical route or measured runtime. The 72,000-word minimum remains 16,625 words above the shortest path. No five-to-six-hour duration claim is supported.
+
+
+## Chapter Two continuity and choice-payoff pass — 28 December 2026
+
+The full screenplay audit added conditional first-meeting recovery to C2-20 (Kabir, plus Kiran if C2-44 was missed), C2-42 (Deepa), C2-44 (Kiran) and C2-45 (the unfamiliar Nayak parent or parents). Existing acquaintance records are reused; no new route flag or romance route is created. The route parser excludes the full conditional recovery paragraphs from its selected-path estimate.
+
+Choice payoff was strengthened without adding prompts: C2-43's selected wording emphasis carries into C2-22; C2-28's selected Sunday-review outcome carries into C2-14; C2-47's selected third-print outcome carries into C2-14. Each callback is selected by the matching choice index and is omitted if the originating scene was missed. The seven major choices remain the Chapter Two limit.
+
+C2-48 was consolidated to remove repeated rehearsal explanation while preserving Tara's independent decision and C2-37 payoff. C2-42 received no further story expansion; only its missed-first-meeting recovery was added. No new NPC, location, schedule, task, system or Candy responsibility was introduced.
