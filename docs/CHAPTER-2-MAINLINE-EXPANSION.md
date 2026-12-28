@@ -1,5 +1,18 @@
 
 
+## 61-entry route recount — 28 December 2026
+
+The Chapter Two counter now includes **61 required entries**, including C2-64–C2-84. C2-66 and C2-71 select the same C2-28 outcome branch as the original Sunday review, so the four follow-through alternatives are not double-counted. Full-attendance callbacks are counted; recovery blocks, author-only fallbacks and conditional markers are excluded.
+
+Exact route-counter output against the current screenplay snapshot:
+- Shortest **72,319** words
+- Representative **72,370** words
+- Longest **72,521** words
+
+At 240 WPM, the shortest route is approximately **5 h 1 min**. The approved 72,000-word / 5-hour lower bound is met by 319 words; the route is still below the 6-hour upper end. This is a full-attendance/full-cast selected-path estimate, not a measured playthrough. No GitHub CI or Node test run is claimed. The route-count test now guards the 72,000-word floor and asserts all twenty-one added scenes are included.
+
+
+
 ## Exact 60-entry route recount — 28 December 2026
 
 The Chapter Two route counter was expanded from 40 to **60 required entries**. It now includes all twenty new third-week scenes, strips the new attendance-gated callback headings and full-attendance condition prefixes, and matches the C2-66/C2-71 follow-through outcomes to the same C2-28 choice selected earlier.
