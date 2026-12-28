@@ -837,7 +837,7 @@ test('text speed and skip-already-read settings persist independently of save sl
   assert.match(main, /state\.readBeats\.push\(state\.beatId\)/);
 });
 
-test('chapter one maintains a growing minimum narrative length', () => {
+test('Chapter One maintains substantial player-visible narrative length', () => {
   const countWords = (value) => (value.match(/[\p{L}\p{N}’'-]+/gu) ?? []).length;
   const memo = new Map();
   const active = new Set();
