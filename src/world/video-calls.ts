@@ -14,6 +14,6 @@ export function getVideoCallInvitation(
     .sort((a, b) => a.dayIndex - b.dayIndex)
     .at(-1);
   if (!latest) return null;
-  const invitation = /\b(?:call me|call you|going to call|video call|if you have (?:a little )?time later, call)\b/i;
+  const invitation = /\b(?:call me|you do not have to wait\b.{0,80}\bto call|if you have\b.{0,80}\bcall me|video call)\b/i;
   return invitation.test(latest.prompt) ? latest : null;
 }
