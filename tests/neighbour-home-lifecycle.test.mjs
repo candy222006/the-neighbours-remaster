@@ -43,7 +43,8 @@ test('save restoration retains valid home state and current-day action limits be
   assert.match(main, /retainNeighbourHomeCriticalFlags/);
   assert.match(main, /retainHomeInspectionFlags\(rawFlags, retainNeighbourHomeCriticalFlags/);
   assert.match(restore, /const rawFlags = Array\.isArray\(candidate\.flags\)/);
-  assert.match(restore, /retainNeighbourHomeCriticalFlags\(rawFlags, rawFlags\.slice\(0, 500\), restoredWorld\.dayIndex\)/);
+  assert.match(restore, /const retainedFlags = \[\.\.\.rawFlags\.slice\(0, 500\), \.\.\.rawFlags\.filter\(flag => flag\.startsWith\('phone-reminder:v1:'\)\)\]/);
+  assert.match(restore, /retainNeighbourHomeCriticalFlags\(rawFlags, retainedFlags, restoredWorld\.dayIndex\)/);
   assert.match(restore, /invited: state\.flags\.includes\('home-invited:'/);
 });
 
