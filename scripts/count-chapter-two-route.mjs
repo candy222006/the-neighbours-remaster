@@ -88,7 +88,7 @@ function apply(scene, marker, pattern, mode, forcedIndex = null) {
   const index = forcedIndex ?? branchIndex([group], mode);
   return { scene: replaceBranch(scene, group, index), index };
 }
-function stripAuthorText(id, scene) {
+function stripAuthorText(id, scene, exclusions) {
   const result = [];
   let inContinuity = false;
   let inFirstMeetingRecovery = false;
@@ -96,11 +96,14 @@ function stripAuthorText(id, scene) {
   let inHouseholdMemory = false;
   for (const line of scene) {
     if (id === "12" && line.startsWith("When the relevant household-memory flag")) {
+      exclusions.householdMemoryCatalogues += 1;
+      exclusions.householdMemoryWords += wordCount(line);
       inHouseholdMemory = true;
       continue;
     }
     if (inHouseholdMemory) {
       if (line.trim() === "") inHouseholdMemory = false;
+      else exclusions.householdMemoryWords += wordCount(line);
       continue;
     }
     if (/^\*\*(Continuity|Continuity and consequence|Safe resume and continuity rules):/.test(line)) {
@@ -121,9 +124,12 @@ function stripAuthorText(id, scene) {
         continue;
       }
       recoveryContentStarted = true;
+      exclusions.firstMeetingRecoveryWords += wordCount(line);
       continue;
     }
     if (/first-meeting recovery/i.test(line)) {
+      exclusions.firstMeetingRecoveryBlocks += 1;
+      exclusions.firstMeetingRecoveryWords += wordCount(line);
       inFirstMeetingRecovery = true;
       const closingBold = line.startsWith("**") ? line.indexOf("**", 2) : -1;
       const inlineRecoveryText = closingBold >= 0 ? line.slice(closingBold + 2).trim() : "";
@@ -345,8 +351,14 @@ function countRoute(mode) {
   ];
   let total = 0;
   const perScene = [];
+  const exclusions = {
+    firstMeetingRecoveryBlocks: 0,
+    firstMeetingRecoveryWords: 0,
+    householdMemoryCatalogues: 0,
+    householdMemoryWords: 0
+  };
   for (const id of REQUIRED) {
-    const cleaned = stripAuthorText(id, scenes[id]).filter((line) =>
+    const cleaned = stripAuthorText(id, scenes[id], exclusions).filter((line) =>
       !authorMarkers.some((marker) => line.includes(marker)) &&
       !line.startsWith("If Candy's opening motivation flag is present")
     );
@@ -357,6 +369,7 @@ function countRoute(mode) {
   return {
     words: total,
     perScene,
+    exclusions,
     selected: {
       c201: c201Index,
       c212: c212Index,
