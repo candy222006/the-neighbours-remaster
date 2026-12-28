@@ -4977,7 +4977,7 @@ function renderFreelanceWork(container: HTMLElement): void {
   detail.textContent = task.description;
   const payment = document.createElement('p');
   payment.className = 'freelance-payment';
-  payment.textContent = 'Payment on submission · ₹' + task.payout.toLocaleString('en-IN)';
+  payment.textContent = 'Payment on submission · ₹' + task.payout.toLocaleString('en-IN')';
 
   const done = state.flags.includes(completedFlag);
   const progress = getFreelanceTaskProgress(task, state.world.dayIndex, state.flags);
