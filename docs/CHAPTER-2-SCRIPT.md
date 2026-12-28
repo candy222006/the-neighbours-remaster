@@ -4521,3 +4521,12 @@ This is a single closing acknowledgement, not a branching decision or an additio
 ## Chapter Two route-count status — 28 December 2026
 
 The previous 50,931 / 51,008 / 51,024 differential estimate is **withdrawn**. The latest editorial cleanup removed repeated passages from the Meera and Rohan scenes, so the earlier additive calculation is no longer reliable. No replacement route-length number is claimed here. The next count must be produced by an independent parser against the current unified screenplay, selecting one branch at each of the seven major choices, excluding optional/alternate entries and author/continuity notes, and counting only the intended C2-28 afternoon segment. The Chapter Two draft remains in progress; its approved target is 72,000–86,400 player-facing words. Do not use raw document size or optional scenes to claim the target has been met.
+
+
+## Chapter Two protagonist, sibling and presence-gating batch — 28 December 2026
+
+C2-46 now connects Ananya's client-room work to a brief personal exchange about Candy's own room: he has not settled where his laptop belongs and chooses to use the room before deciding how to arrange it. C2-26 gives Candy and Rohan a reciprocal conversation about gaming habits after Candy stopped a long-running mobile game; they do not promise a new shared routine. C2-14 now includes a short teasing text exchange with Arjun, bringing Candy's older brother into the chapter without a visit or extra time advance.
+
+C2-01 and C2-12 now select a lead only from residents Candy has already met who are actually present. The former neutral-Ananya fallback is removed. If no eligible resident is present, the scene is Candy-only, the major choice is private, and no resident dialogue or outcome is invented. C2-14 distinguishes that private observation from a resident-led decision. The seven major player choices remain unchanged. No new NPC, location, system, task, schedule, relationship gate or player responsibility is introduced.
+
+The current branch head and exact-head verification state are recorded in PR #283. No current selected-path word count or playtime is claimed; historical route estimates remain superseded pending a fresh independent parser and editorial route read.
