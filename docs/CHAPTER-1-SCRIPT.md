@@ -1872,14 +1872,14 @@ The current runtime now matches the updated high-priority screenplay direction: 
 
 ## Latest Chapter One editorial pass — 29 December 2026 (Wednesday route de-duplication)
 
-The Wednesday evening Meera-specific and route-neutral recaps now converge on one shared `wednesday-evening-bakery` beat. The bakery description and invitation are no longer duplicated in both branches. The Meera route identifies her through Candy's description before Srinivasa responds; the route-neutral branch ends without leaving an unanswered question. The route crosswalk and missed-encounter regression test reflect this structure. The quiet Saturday garden-memory route also no longer promises an unimplemented Sunday morning tour; the scene ends on a concrete detail about Ajji checking the surviving plants.
+The Wednesday evening Meera-specific and route-neutral recaps now converge on one shared `wednesday-evening-bakery` beat. The bakery description and invitation are no longer duplicated in both branches. The Meera route identifies her through Candy's description before Srinivasa responds; the route-neutral branch ends without leaving an unanswered question. The route crosswalk and missed-encounter regression test reflect this structure. Friday's Nandini course conversation now keeps her at the consideration stage rather than claiming she has enrolled; this preserves the later C2-57 continuity where she is still exploring the idea. The quiet Saturday garden-memory route also no longer promises an unimplemented Sunday morning tour; the scene ends on a concrete detail about Ajji checking the surviving plants.
 
 An independent source-only calculation using the same visible-choice, positive/negative flag, entry-flag, choice-effect and fallback rules as the route-metrics test currently reports:
 
 - **260 story beats**, all reachable from the prologue.
-- **23,356 words across all visible branches.**
-- **5,965 words on the shortest flag-valid route.**
-- **11,998 words on the longest flag-valid route.**
+- **23,402 words across all visible branches.**
+- **5,968 words on the shortest flag-valid route.**
+- **12,027 words on the longest flag-valid route.**
 - **27,261,005,131,377,819,648,000** complete flag-valid graph routes.
 - No unresolved declared destinations, backward day/period transitions, Kannada Unicode characters or exact repeated long sentences were found by the independent source scan.
 
