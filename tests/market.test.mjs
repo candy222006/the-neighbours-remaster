@@ -99,3 +99,20 @@ test('each market stall maps to its scheduled vendor', () => {
   assert.equal(market.MARKET_STALLS.find(stall => stall.id === 'produce').residentId, 'ramesh-market-vendor');
   assert.equal(market.MARKET_STALLS.find(stall => stall.id === 'spices').residentId, 'leela-market-vendor');
 });
+
+
+test('market prices vary deterministically by in-game day and market period within a small range', () => {
+  const bananas = market.getMarketProduct('market-bananas');
+  assert.equal(market.getMarketDailyPrice(bananas, 4, 'MORNING'), 30);
+  assert.equal(market.getMarketDailyPrice(bananas, 4, 'AFTERNOON'), 31);
+  assert.equal(market.getMarketDailyPrice(bananas, 5, 'MORNING'), 31);
+  assert.equal(market.getMarketDailyPrice(bananas, 6, 'MORNING'), 29);
+  for (let day = 0; day < 30; day++) {
+    for (const period of ['MORNING', 'AFTERNOON']) {
+      const price = market.getMarketDailyPrice(bananas, day, period);
+      assert.ok(Math.abs(price - bananas.price) <= 1);
+      assert.equal(price, market.getMarketDailyPrice(bananas, day, period));
+    }
+  }
+  assert.equal(market.getMarketDailyPrice(bananas, -1, 'MORNING'), bananas.price);
+});
