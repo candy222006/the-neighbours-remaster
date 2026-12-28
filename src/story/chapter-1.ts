@@ -1564,20 +1564,20 @@ export const chapterOneStory: Story = {
     text: "I pick up the spade, and Ananya warns me that the handle is loose. Devika reaches for the other end. “I’ll take this one. The store room is closer from that side.” Meera lifts the empty seedling tray, then takes a spare cloth from her tote and wraps it around her camera bag before tucking the bag under one arm. “Nanage idu kodi. At least I can carry something without getting soil on the camera.” Ananya laughs. “You already have soil on the camera strap.”",
   },
   "saturday-chat-meera": {
-    "speaker": "Meera",
+    speaker: 'Narration',
     "background": "town-square",
     "day": "SATURDAY",
     "period": "AFTERNOON",
     "next": "saturday-chat-devika",
-    "text": "Meera leans her camera against the bench and accepts a steel tumbler of tea. 'Next month I want a picture from exactly the same spot. Same angle, same time if possible.' Ananya says the plants may have other plans. 'avugalige schedule kodabeku ansutte,' Meera replies. Devika asks whether the photograph can be shared in the residents' group. Meera says yes, once she has checked that nobody is caught in an unflattering expression."
+    text: "I watch Meera lean her camera against the bench and accept a steel tumbler of tea. “Next month I want a picture from exactly the same spot. Same angle, same time if possible.” Ananya says the plants may have other plans. “Avugalige schedule kodabeku ansutte,” Meera replies. Devika asks whether the photograph can be shared in the residents’ group. Meera says yes, once she has checked that nobody is caught in an unflattering expression.",
   },
   "saturday-chat-devika": {
-    "speaker": "Devika",
+    speaker: 'Narration',
     "background": "town-square",
     "day": "SATURDAY",
     "period": "AFTERNOON",
     "next": "saturday-end",
-    "text": "Devika sets her cup down beside the sign-up sheet. 'I’ll send the rota tonight. If anyone wants to swap days, tell me before Monday.' Ananya groans theatrically. 'ivattu Saturday. Please don't say Monday yet.' Meera laughs into her tea. Devika's expression barely changes, but the corner of her mouth lifts. 'That is precisely why I’m saying it now.' The conversation drifts to ordinary plans for the rest of the weekend."
+    text: "I watch Devika set her cup down beside the sign-up sheet. “I’ll send the rota tonight. If anyone wants to swap days, tell me before Monday.” Ananya groans theatrically. “Ivattu Saturday. Please don’t say Monday yet.” Meera laughs into her tea. Devika’s expression barely changes, but the corner of her mouth lifts. “That is precisely why I’m saying it now.” The conversation drifts to ordinary plans for the rest of the weekend.",
   },
   "sunday-family-changes": {
     speaker: 'Narration',
