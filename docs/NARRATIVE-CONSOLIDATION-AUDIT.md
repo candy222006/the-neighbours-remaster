@@ -1243,3 +1243,10 @@ Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047
 - Replaced the final repeated calendar/date transition with a quieter house-and-morning beat before Arjun's message. The sibling exchange and its personal payoff remain unchanged.
 - Preserved all C2-12 and C2-28 outcome callbacks, the C2-47 consent-choice callback, the C2-46 Ananya client-room callback, all attendance/knowledge conditions, the single closing acknowledgement and the no-relationship-award boundary.
 - No new choice, cast, location, schedule, flag, task, system or Candy responsibility. Screenplay commit: `bc876a44043adaa83b9dd68a76e79417b40f3eb5`. Exact-head verification and route recount are pending; the previous 51,823 / 51,884 / 52,011 count is not current after this edit.
+
+
+## C2-53 Devika personal-evening expansion — 28 December 2026
+
+- Added a short, character-led exchange around Devika's paperback and her preference for reading without turning leisure into another deadline. The beat follows her decision to stop reviewing the client's draft and gives her evening a distinct personal texture beyond the existing balcony-plant exchange.
+- Preserved Devika's dry humour, her independent decision to acknowledge the client and review the document the next morning, and Candy's role as a guest. The client remains unnamed; no new work obligation, backstory, choice, flag, relationship milestone or schedule was introduced.
+- Screenplay commit: `8faa98c944b2173285a924b080ae467c563c7bf8`. Exact-head verification and route recount are pending.
