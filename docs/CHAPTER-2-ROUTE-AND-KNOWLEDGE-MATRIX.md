@@ -445,3 +445,8 @@ Two remaining C2-12 lines by Meera and Devika now carry their own explicit met-a
 
 C2-14 may recall the C2-12 outcome only when Candy actually attended the resident-led trial with an eligible resident present. The clear-path outcome means residents chose to examine the route with the bench occupied; it does not prove the layout was already changed or safer. The shaded-seat and compare-both outcomes remain temporary review directions. A Candy-only private choice changes no resident action. If C2-12 was missed, Candy cannot know which next step the residents chose.
 
+
+
+## C2-37 Tara collaborative-authorship expansion — 28 December 2026
+
+C2-37 now gives Tara a further personal reflection on hearing her arrangement played by the group. Other players' timing and phrasing reveal possibilities that were not present in her solo recording; she keeps ownership of the arrangement while treating the first version as something the group can respond to, not a finished answer. The scene remains in its existing Saturday-evening slot and creates no new choice, schedule, group-member identity, flag or player responsibility. The route matrix's seven-choice structure and callback contract are unchanged.
