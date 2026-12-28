@@ -5829,7 +5829,7 @@ I put the phone down. The evening continues around me. I can be interested in wh
 **Provisional window:** Tuesday 30 June, morning.  
 **Location:** Old Junction tea stall.  
 **Cast:** Candy, Basavaraj and Shankar. The tea-stall owner is present in the background.  
-**First-meeting recovery:** If Candy missed C2-16, Shankar introduces Basavaraj before the conversation: **SHANKAR:** This is Basavaraj. He drives an auto around town. **BASAVARAJ:** I'm Basavaraj. Come, sit. The morning hasn't become too busy yet. Do not imply prior acquaintance; no new persistent flag is required.  
+**First-meeting recovery:** If Candy missed C2-16, Shankar introduces Basavaraj before the conversation: **SHANKAR:** This is Basavaraj. He drives an auto around town. **BASAVARAJ:** I'm Basavaraj. We haven't properly met. Do not imply prior acquaintance; no new persistent flag is required. After the introduction, Basavaraj uses the ordinary greeting below.  
 
 **Mainline role:** Introduce Shankar as a recurring local and give the town's public spaces a perspective shaped by waiting, not only travelling. This is a conversation about ordinary local life, not another directions lesson or a technical review of the square.
 
@@ -5837,17 +5837,7 @@ The tea stall is quieter than it was when I first came here. The kettle is still
 
 Basavaraj looks up when I arrive.
 
-If Candy attended C2-16, he greets me as someone he has spoken with before.
-
 **BASAVARAJ:** Come, sit. The morning hasn't become too busy yet.
-
-If Candy missed C2-16, Shankar glances up from the newspaper.
-
-**SHANKAR:** This is Basavaraj. He drives an auto around town.
-
-Basavaraj gives a small nod.
-
-**BASAVARAJ:** I'm Basavaraj. Come, sit. The morning hasn't become too busy yet.
 
 He nods towards the man with the newspaper.
 
