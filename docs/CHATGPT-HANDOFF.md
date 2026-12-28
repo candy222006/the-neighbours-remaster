@@ -1,3 +1,14 @@
+# Latest execution checkpoint — 28 December 2026 (C2-42 / C2-57 repetition pass)
+
+- **PR #283** remains open, draft and unmerged. Branch: `avi/chapter-two-mainline-expansion-1`. Latest screenplay commit: `f84a8690c0383555e8d54e5ef88db3995c140930`; latest branch head at this checkpoint is the audit-doc follow-up commit (refresh PR metadata before relying on the exact SHA).
+- Rechecked the current Chapter Two screenplay and found a duplicated early explanation in C2-42: the initial child-drawing example and consent explanation repeated the later, fuller classroom discussion. Removed the early duplicate while preserving the detailed discussion and Deepa's permission boundary. Also removed one repeated plant-maintenance boundary sentence.
+- C2-57 repeated the cupboard/fan exchange after it had already happened earlier in the same call. Removed the second exchange and its repeated call-stage housekeeping; the first exchange and later emotional conversation about missing family remain.
+- Rechecked C2-46 against the screenplay, route matrix and consolidation audit. It correctly represents Ananya's client-room follow-through from C2-51 plus a brief personal conversation about Candy's own room; it is not a shared-square scene. No route-matrix relabelling was needed.
+- No choices, scene windows, cast, locations, flags, schedules, systems or Candy responsibilities changed. **Fresh route count and exact-head CI are pending**; do not quote an updated count or claim this edit is verified until the latest branch head has a completed successful run.
+- Continue Chapter Two only. Do not start Chapter Three, review Mira's systems, coordinate with Mira unless she communicates first, merge or rebase, or start APK work.
+
+---
+
 # Latest execution handoff — 28 December 2026 (C2-45 exact-head verification)
 
 - **PR #283** remains open, draft and unmerged. Current branch head at this checkpoint: `554cc2ebfd28356cb15eea92da225d222c4582a1`; latest screenplay head: `30a97290f12775ac4fde173c0bc35e4a924b1fad`.
