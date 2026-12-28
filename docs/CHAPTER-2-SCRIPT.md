@@ -5209,9 +5209,27 @@ If Devika is known to Candy and present, she is reading the temporary note. She 
 
 The next few minutes are ordinary. Someone approaches the bench and pauses before sitting. A second person passes behind them. The first shifts their bag closer to their feet, leaving room without being asked. The route works in that moment. It does not prove that it will work at every hour, for every person or in every kind of weather.
 
+A woman comes from the lane with a cloth bag resting against her hip. She pauses near the bench, looks at the open space behind it and adjusts the bag before sitting. She does not look towards the people who have been discussing the layout. After a minute she stands, checks that the bag is closed and continues towards the market lane. The bench has served its purpose for that moment; nobody needs to ask her to explain whether it worked.
+
+A little later, someone approaches the noticeboard from the green path. They stop long enough to read the temporary note, then continue without entering the square. The notice has given them information without requiring a conversation. It is a small use, but it is different from the person who sits or the child who crosses the open patch.
+
 I look towards the noticeboard again. It is easier to understand what is being tried than it was at the beginning of the month. It still cannot answer every question. The residents have not agreed who would pay for a permanent change, whether the bench should stay in one position through the next season or what should happen if a different concern appears. Those questions are not being hidden; they are simply not part of today's small follow-through.
 
+The difference matters to the people talking about it. A temporary arrangement can be useful without becoming a promise that the residents will keep it forever. A notice can explain what is being tried without making the people who wrote it responsible for every future problem. The square has ordinary users who were not part of the discussion, and their needs may change from one day to the next.
+
+I ask whether the residents already know what they want to do after the next few days. Ananya says they know what they want to keep trying, not what the final layout should be. Devika says that is a more accurate answer than putting a date beside a decision they have not made. Meera adds that the next photograph, if she takes one, will still be only one afternoon.
+
 If an eligible resident is present, I ask whether this is what they expected to see after the review. The answer is measured. The first step is in place, but the residents want to see it in ordinary use before deciding whether it deserves another adjustment. They do not ask me to monitor the square or report back.
+
+Ananya says that one afternoon is not enough to understand every hour of the day. The morning may be different, and the shade will move again when the weather changes. She does not want people to start standing near the bench with notebooks just to prove that the trial is being observed.
+
+**ANANYA:** If someone notices a problem, they'll say so. We don't need to turn the square into an experiment every time somebody walks through it.
+
+Meera agrees that a photograph can preserve one arrangement, but it cannot explain whether a person felt comfortable using it. She says she would rather keep a few honest records than create a sequence that looks more conclusive than it is.
+
+**MEERA:** I can show where the bench was. I can't show what every person needed from it.
+
+Devika says the note should describe the limited change and leave the rest open. If the residents decide to adjust something later, they can write that then. Candy is not asked to collect observations, and nobody assigns him a return visit.
 
 **ANANYA, if present:** We can give it a few days. If it doesn't work, we change it again.
 
@@ -5280,6 +5298,12 @@ Her phone lights up again. The classmate has sent a second message, asking wheth
 
 She does not answer immediately. She wants to decide whether the ambiguity is useful or merely confusing. The question is hers to settle; the classmate's response is information, not a vote.
 
+She types a reply, deletes it, then tries again. The first version explains what the marks are meant to represent. The second asks the classmate what they noticed before reading the explanation. She sends the second one. It is a better test of the page, and it does not require her to defend the design before she has decided what she wants it to say.
+
+**ISHA:** I don't mind if they read it differently. I just want to know whether the page gives them something to look at.
+
+She says that in college, feedback can sometimes feel like a list of corrections. She is trying to separate a useful question from a suggestion that would simply make the page look more conventional. The classmate has not told her what to submit. Isha is still deciding what she wants the composition to do.
+
 **CANDY:** Are you going to explain it?
 
 **ISHA:** Not yet. If I explain it now, I won't know whether the page can hold the idea on its own.
@@ -5336,6 +5360,12 @@ She laughs at herself, then opens the folded sheet. The original marks are still
 She says she had spent too much time listening for the exact pause she wanted. In rehearsal, the group could hear the same passage from different places. One person noticed the entrance, another felt the rhythm, and someone else could tell when the phrase stopped sounding connected. Their suggestions were not all equally useful, but together they showed her what she had missed.
 
 She is still pleased that the opening idea came from her. She is also pleased that the group improved it. The two feelings sit beside each other without needing one to cancel the other.
+
+She explains that the hardest part was not hearing the suggestion. It was playing the new cue without waiting for someone to tell her that it was right. The first time, she watched the others too closely and missed her own entrance. The second time, she listened to the phrase instead of checking their faces. The change made more sense when she trusted the group to hold their part.
+
+**TARA:** I still want the opening to sound like mine. I just don't need every bar after it to prove that I wrote it.
+
+She says she may suggest another small change at the next rehearsal if the transition feels wrong in the full arrangement. But she is not preparing a new recording tonight. She can let the group play it once more before deciding whether anything needs to change.
 
 **TARA:** I wanted them to use my version. I didn't realise I mostly wanted them to hear what I was trying to do.
 
@@ -5465,6 +5495,10 @@ If at least one eligible resident is present, I arrive while a few residents are
 
 **If at least one eligible resident is present:** The residents begin with what has actually changed, not with what they hoped would happen. Someone used the bench while another person passed behind them. The route remained open, though a person carrying a large bag moved closer to the tree. The notice was easier to find from one approach than the other. The open patch was used differently at different times, and nobody needed to assign it a single purpose.
 
+They compare the different hours without trying to turn every observation into a rule. The bench is useful when someone wants to sit, but its shade changes as the afternoon moves on. The open patch gives children room to pause or play, but it is also part of the way people cross the square. The notice is easier to read from one approach, though it cannot explain the condition of the paving or answer questions about a future repair.
+
+A person arrives from the lane, reads the note and walks towards the shop. Another person sits beneath the tree without looking at the notice at all. The residents let both moments pass. They are not asking people to demonstrate how the space works; they are trying to understand what happens when nobody is thinking about the trial.
+
 **C2-28 outcome — use exactly one path:**
 
 - **If the bench was moved slightly:** The small shift gave more room near the turn, but the seat lost some shade at this hour. The residents can see the trade-off now. They agree to keep the position for the moment, with the understanding that it can be adjusted if the shade becomes a real problem for people using the seat.
@@ -5482,11 +5516,21 @@ The noticeboard cover remains a separate practical question. The rain has shown 
 
 A brief disagreement follows about how long the temporary arrangement should remain in place. One resident would prefer to stop discussing it and leave the bench alone. Another thinks the first week after a change is not enough to understand how it behaves in different weather. They listen to each other without pretending the difference has disappeared.
 
+The resident who wants to stop adjusting it says that people need to be able to use the square without wondering whether the bench will move again tomorrow. The other says that a little more time does not mean the residents have to keep changing things; it only means they should not call the first result permanent.
+
+Ananya listens before answering. She says she does not want the group to become so cautious that nothing can ever be settled, but she also does not want to confuse tiredness with evidence. Devika says the wording can make the distinction clear: the current arrangement is being kept for ordinary use, but it is not a permanent rule. Meera says her photographs can help them remember what the space looked like on different days, but she will not present them as votes or proof that everyone agreed.
+
+If Deepa is known and present, she adds that the open patch has been useful precisely because nobody has given it a fixed purpose. Children can use it, but they are not expected to occupy it every afternoon. If Kiran is known and present, he reminds them that the paving report is separate and should not be treated as resolved just because the bench trial is ending. Neither point changes the selected layout; they help keep the boundaries clear.
+
 **ANANYA, if present:** I don't want us to keep adjusting it every time one person notices something new. But I also don't want to call it finished because we are tired of looking at it.
 
 **DEVIKA, if present:** Then the note can say we're keeping the current arrangement for now. It doesn't need to promise another meeting or a permanent rule.
 
 **MEERA, if present:** I can keep the photographs as a record of these dates. If something changes later, we can compare it. I won't use them to say everyone agreed.
+
+Ananya looks once more at the current arrangement, then closes her notebook. She says she is comfortable keeping the limited adjustment for now, provided the note does not imply that every concern has been settled. Devika agrees to keep the wording short and factual. The resident who preferred the original position says they can live with the temporary version while it remains easy to change.
+
+The agreement is not enthusiastic or unanimous in every detail. It is a practical decision that leaves room for people to disagree without reopening the whole discussion every time they meet.
 
 If at least one eligible resident is present, the residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
 
@@ -6214,6 +6258,12 @@ I ask whether the person who sent the report has been told.
 
 He says the sender can ask the responsible people for an update if they need one. Kiran does not want to become the middle person between the sender and a process he does not control.
 
+He says there is a difference between being available to explain a drawing and accepting responsibility for work that has not been scoped. If the responsible people ask him to assess the paving, they can discuss the location, measurements and terms then. Until that happens, he will not guess at the cause or tell anyone that a repair is certain.
+
+**KIRAN:** It is better to leave one question unanswered than to give somebody an answer that sounds official and isn't.
+
+He does not sound annoyed. He is satisfied that the report has reached the right channel, and he is comfortable leaving the next step where it belongs.
+
 **CANDY:** So it isn't your job to keep everyone updated.
 
 **KIRAN:** Not unless I agree to that job. Being helpful doesn't mean becoming the contact point for everything.
@@ -6382,6 +6432,10 @@ I ask whether he ever finds it difficult to leave work alone.
 
 He says he has learned to give people enough information and then let them do their work. He will step in if they need a decision, but he does not want to make every small change depend on him.
 
+He gives an example from a previous busy period when two deliveries were delayed for different reasons. The team had enough information to move one window and keep the other, and he let them make that adjustment without calling him for every detail. He says that is the point of having people he trusts: they should be able to handle the ordinary decisions while he takes responsibility for the ones that genuinely need him.
+
+He closes the notebook and leaves the schedule on the screen for the next person to update. The work has not been abandoned; it has been handed back to the people who are doing it.
+
 The phone stays quiet. Sandeep looks at the time and says he has a few minutes before he needs to leave. He asks whether I have seen Rohan or Tara today. I say not yet.
 
 **SANDEEP:** They're both around. They have their own plans, though. Don't expect the whole house to be free at the same time.
@@ -6450,6 +6504,10 @@ I tell her I have enjoyed being here. I also miss home at times, especially when
 **AJJI:** Of course you miss them. We would be worried if you didn't.
 
 She says the house is glad to have me, but it does not need me to stay every minute. The kitchen will keep running, Ajja will keep taking his walks and she will keep moving things to places that make sense to her, even if nobody else remembers where they are.
+
+Ajja says the house is quieter when I am not there, but it is not empty. He still reads, walks and forgets where he has put his glasses. Ajji still has her own list of things to do, though she says she has been enjoying having another person around who will taste something without asking for the recipe first.
+
+I tell them that I have enjoyed being part of the ordinary days, not only the outings and the festivals. Ajja says that is probably the better way to remember a place. Ajji says it is also easier to remember where the good food is if you come often enough, then tells him not to turn that into a reason to make plans for me.
 
 **CANDY:** I think I have learned where some things are.
 
@@ -6630,6 +6688,10 @@ The room has not changed in any large way. The suitcase is still in the corner. 
 I sit down for a few minutes and read another page. I stop when I reach the end of the section, place the bookmark between the pages and return the book to the shelf.
 
 There is no decision about the next month, no promise to come back on a certain date and no reason to make the small act larger than it is. I have made room for something I want to keep reading. That is enough for this morning.
+
+I leave the book on the shelf when I go downstairs. I do not carry it around as proof that the room has become mine, and I do not put it back in the drawer to remind myself that I am only visiting. It is a book I brought with me, and I can read it whenever I want.
+
+The distinction is small, but it feels honest. I can be comfortable here without making a decision about the future. The house does not ask me to define what the next month will look like. For now, the book has a place, and I have a morning.
 
 **Continuity:** This is a personal follow-through to C2-62's family midpoint. If Candy attended C2-62, the childhood book memory may be recalled; if not, omit the memory callback and retain only the present act of moving the book from the drawer to the shelf. The scene does not imply Candy has decided to extend his stay, and creates no new household responsibility or permanent move-in decision.
 
