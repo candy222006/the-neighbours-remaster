@@ -2062,7 +2062,7 @@ test('entering a neighbour home records the visit number using the household-spe
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.ok(main.includes('getNextNeighbourHomeVisitNumber(state.flags, home.homeId, state.neighbourHomeVisitNumbers[home.homeId])'));
   assert.ok(main.includes('state.neighbourHomeVisitNumbers[home.homeId] = result.state.visitNumber'));
-  assert.ok(main.includes('neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithRaviStoreStock)'));
+  assert.ok(main.includes('neighbourHomeVisitNumbers: normalizeNeighbourHomeVisitNumbers(candidate.neighbourHomeVisitNumbers, restoredFlagsWithTeaStallStock)'));
   assert.doesNotMatch(main, /visitPrefix/);
 });
 
