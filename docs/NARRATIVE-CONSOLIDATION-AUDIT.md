@@ -878,3 +878,8 @@ Added a distinct beat to Tara's post-trial conversation: she recognises that the
 ## C2-24 child-led play expansion — 28 December 2026
 
 Added a short, child-led moment in which a younger child asks to join an existing game at a slower pace. The children negotiate a walking version while keeping their disagreement about the rules and scoring. The addition gives the after-school scene a distinct social beat beyond observing movement through the square. It does not turn the children into a representative group, ask them to decide the layout, name an NPC, add a persistent relationship/flag, or create a Candy task. Existing schedule and story boundaries remain intact.
+
+
+## Route-count checkpoint — 28 December 2026
+
+The exact-head Verify #2614 passed on `c425391b46972dc06173694b22ca9ebc481ee516`. Parser totals are 54,793 shortest / 54,831 representative / 54,916 longest player-facing words under full-attendance/full-cast selected-path assumptions. This is a route estimate, not runtime evidence. The lower target remains 72,000 words, leaving 17,207 words on the shortest path. Further additions should deepen distinct existing character/family arcs rather than repeat established beats or introduce new obligations.
