@@ -1280,3 +1280,6 @@
 .computer-workspace-tool-actions button:first-child{background:#536a59;color:#fff6e7}
 .computer-workspace-recent{display:grid;gap:6px;margin:0;padding-left:19px;color:#c1c8ba;font:11px/1.5 Georgia,serif}
 @media(max-width:620px){.computer-workspace-tools{grid-template-columns:1fr}.computer-workspace-result{align-items:flex-start}.computer-workspace-result button{min-height:36px}}
+
+
+.computer-content-card.is-workspace-target{border-color:#a9c1aa99;background:#a9c1aa12;box-shadow:inset 3px 0 #a9c1aa}
