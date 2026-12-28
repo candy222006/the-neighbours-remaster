@@ -17,6 +17,19 @@ const playerChoices = (beat) => {
   const selected = choices[beat.autoChoice];
   return selected ? [selected] : [];
 };
+const gateFlags = new Set(Object.values(story).flatMap(beat =>
+  (beat.choices ?? []).flatMap(choice => [choice.requiresFlag, choice.requiresNotFlag].filter(Boolean))
+));
+const addGateFlags = (flags, additions = []) => {
+  const next = new Set(flags);
+  for (const flag of additions) if (flag && gateFlags.has(flag)) next.add(flag);
+  return next;
+};
+const availablePlayerChoices = (beat, flags) => playerChoices(beat).filter(choice =>
+  (!choice.requiresFlag || flags.has(choice.requiresFlag)) &&
+  (!choice.requiresNotFlag || !flags.has(choice.requiresNotFlag))
+);
+const visibleChoiceLabel = (beat, choice) => beat.autoChoice === undefined ? (choice.label ?? '') : 'CONTINUE';
 
 test('Week One closing narration trusts concrete details instead of explaining the theme', () => {
   assert.doesNotMatch(story['saturday-end'].text, /that is probably why it felt real/i);
@@ -564,41 +577,62 @@ test('Devika’s first work conversation explores professional judgement and res
   assert.match(story['thursday-devika-deadline'].text, /without a promise/i);
 });
 
-test('every authored beat can be reached from the opening', () => {
-  const visited = new Set();
-  const pending = ['prologue'];
+test('every authored beat can be reached from the opening through a visible, flag-valid route', () => {
+  const visitedStates = new Set();
+  const reachableBeats = new Set();
+  const pending = [{ id: 'prologue', flags: [] }];
   while (pending.length) {
-    const id = pending.pop();
-    if (visited.has(id)) continue;
-    visited.add(id);
-    const beat = story[id];
-    if (beat.next) pending.push(beat.next);
-    for (const choice of playerChoices(beat)) pending.push(choice.next);
+    const current = pending.pop();
+    const beat = story[current.id];
+    const flags = addGateFlags(current.flags, beat.enterFlags ?? []);
+    const key = current.id + '|' + [...flags].sort().join(',');
+    if (visitedStates.has(key)) continue;
+    visitedStates.add(key);
+    reachableBeats.add(current.id);
+    if (beat.next) pending.push({ id: beat.next, flags: [...flags] });
+    for (const choice of availablePlayerChoices(beat, flags)) {
+      const nextFlags = addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag));
+      pending.push({ id: choice.next, flags: [...nextFlags] });
+    }
   }
-  assert.deepEqual([...ids].filter(id => !visited.has(id)), [], 'unreachable story beats were found');
+  assert.deepEqual([...ids].filter(id => !reachableBeats.has(id)), [], 'unreachable story beats were found');
 });
 
-test('all story routes terminate; the only return path is the one-shot Sunday callback hub', () => {
+test('every story flag gate has an authored setter', () => {
+  const setters = new Set(Object.values(story).flatMap(beat => [
+    ...(beat.enterFlags ?? []),
+    ...(beat.choices ?? []).flatMap(choice => (choice.effects ?? []).map(effect => effect.flag).filter(Boolean))
+  ]));
+  for (const flag of gateFlags) assert.ok(setters.has(flag), 'story gate has no authored setter: ' + flag);
+});
+
+test('all player-visible, flag-valid story routes terminate without a repeated state', () => {
   const active = new Set();
   const completed = new Set();
-  function visit(id) {
-    if (completed.has(id)) return;
-    assert.ok(!active.has(id), 'unexpected story loop detected at ' + id);
-    active.add(id);
+  function visit(id, incomingFlags = new Set()) {
     const beat = story[id];
-    const choices = playerChoices(beat).filter(choice =>
-      !['sunday-evening', 'sunday-evening-followup'].includes(id) || !choice.requiresNotFlag
-    );
-    const destinations = [...(beat.next ? [beat.next] : []), ...choices.map(choice => choice.next)];
+    const flags = addGateFlags(incomingFlags, beat.enterFlags ?? []);
+    const key = id + '|' + [...flags].sort().join(',');
+    if (completed.has(key)) return;
+    assert.ok(!active.has(key), 'unexpected story loop detected at ' + id);
+    active.add(key);
+    const choices = availablePlayerChoices(beat, flags);
+    const destinations = [
+      ...(beat.next ? [{ id: beat.next, flags }] : []),
+      ...choices.map(choice => ({
+        id: choice.next,
+        flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
+      }))
+    ];
     if (destinations.length === 0) assert.equal(id, 'sunday-end', 'unexpected terminal beat: ' + id);
-    for (const destination of destinations) visit(destination);
-    active.delete(id);
-    completed.add(id);
+    for (const destination of destinations) visit(destination.id, destination.flags);
+    active.delete(key);
+    completed.add(key);
   }
   visit('prologue');
-  assert.ok(completed.has('sunday-end'));
+  assert.ok([...completed].some(key => key.startsWith('sunday-end|')));
   for (const id of ['sunday-evening', 'sunday-evening-followup', 'sunday-close-people', 'sunday-close-quiet', 'sunday-close-town']) {
-    assert.ok(completed.has(id), id + ' should remain reachable on a closing route');
+    assert.ok([...completed].some(key => key.startsWith(id + '|')), id + ' should remain reachable on a closing route');
   }
 });
 
@@ -805,33 +839,36 @@ test('text speed and skip-already-read settings persist independently of save sl
 
 test('chapter one maintains a growing minimum narrative length', () => {
   const countWords = (value) => (value.match(/[\p{L}\p{N}’'-]+/gu) ?? []).length;
-  const callbackFlags = new Set(Object.values(story).flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresNotFlag).filter(Boolean)));
   const memo = new Map();
-  function longestRoute(id, consumed = new Set()) {
-    const key = id + '|' + [...consumed].sort().join(',');
-    if (memo.has(key)) return memo.get(key);
+  const active = new Set();
+  function longestRoute(id, incomingFlags = new Set()) {
     const beat = story[id];
-    const own = countWords(beat.text) + playerChoices(beat).reduce((sum, choice) => sum + countWords(choice.label), 0);
-    const choices = playerChoices(beat).filter(choice => !choice.requiresNotFlag || !consumed.has(choice.requiresNotFlag));
+    const flags = addGateFlags(incomingFlags, beat.enterFlags ?? []);
+    const key = id + '|' + [...flags].sort().join(',');
+    if (memo.has(key)) return memo.get(key);
+    assert.ok(!active.has(key), 'unbounded story cycle detected at ' + id);
+    active.add(key);
+    const own = countWords(beat.text) + playerChoices(beat).reduce((sum, choice) => sum + countWords(visibleChoiceLabel(beat, choice)), 0);
+    const choices = availablePlayerChoices(beat, flags);
     const routes = [
-      ...(beat.next ? [{ destination: beat.next, flags: [] }] : []),
+      ...(beat.next ? [{ destination: beat.next, flags }] : []),
       ...choices.map(choice => ({
         destination: choice.next,
-        flags: (choice.effects ?? []).map(effect => effect.flag).filter(flag => callbackFlags.has(flag))
+        flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
       }))
     ];
-    const result = own + (routes.length ? Math.max(...routes.map(route => {
-      const nextFlags = new Set(consumed);
-      route.flags.forEach(flag => nextFlags.add(flag));
-      return longestRoute(route.destination, nextFlags);
-    })) : 0);
+    const result = own + (routes.length ? Math.max(...routes.map(route => longestRoute(route.destination, route.flags))) : 0);
+    active.delete(key);
     memo.set(key, result);
     return result;
   }
-  const totalWords = Object.values(story).reduce((sum, beat) => sum + countWords(beat.text), 0);
-  console.log('Week One conservative floor (scene-text Unicode tokens; path includes all choice labels):', totalWords, '| path floor:', longestRoute('prologue'));
+  const totalWords = Object.values(story).reduce((sum, beat) => {
+    return sum + countWords(beat.text) + playerChoices(beat).reduce((choiceSum, choice) =>
+      choiceSum + countWords(visibleChoiceLabel(beat, choice)), 0);
+  }, 0);
+  console.log('Week One conservative floor (visible scene text and choices):', totalWords, '| path floor:', longestRoute('prologue'));
   assert.ok(totalWords >= 19000, 'Week One needs enough authored scene text to support the 2–3 hour target');
-  assert.ok(longestRoute('prologue') >= 9500, 'the longest authored route should remain above the measured Chapter One content floor without counting explanatory translations as story text');
+  assert.ok(longestRoute('prologue') >= 9500, 'the longest player-visible route should remain above the measured Chapter One content floor');
 });
 
 
@@ -1934,26 +1971,26 @@ test('Chapter One exposes reproducible player-visible narrative length and route
   const wordCount = (value) => value.trim().split(/\s+/).filter(Boolean).length;
   const totalWords = Object.values(story).reduce((total, beat) => {
     return total + wordCount(beat.text ?? '') + playerChoices(beat).reduce((sum, choice) => {
-      return sum + wordCount(choice.label ?? '') + wordCount(choice.response ?? '');
+      return sum + wordCount(visibleChoiceLabel(beat, choice)) + wordCount(choice.response ?? '');
     }, 0);
   }, 0);
-  const callbackFlags = new Set(Object.values(story).flatMap(beat => (beat.choices ?? []).map(choice => choice.requiresNotFlag).filter(Boolean)));
   const memo = new Map();
   const active = new Set();
-  function measure(id, consumed = new Set()) {
-    const key = id + '|' + [...consumed].sort().join(',');
+  function measure(id, incomingFlags = new Set()) {
+    const beat = story[id];
+    const flags = addGateFlags(incomingFlags, beat.enterFlags ?? []);
+    const key = id + '|' + [...flags].sort().join(',');
     if (memo.has(key)) return memo.get(key);
     assert.ok(!active.has(key), 'unbounded story cycle detected at ' + id);
     active.add(key);
-    const beat = story[id];
     const ownWords = wordCount(beat.text ?? '');
-    const choices = playerChoices(beat).filter(choice => !choice.requiresNotFlag || !consumed.has(choice.requiresNotFlag));
+    const choices = availablePlayerChoices(beat, flags);
     const routes = [
-      ...(beat.next ? [{ destination: beat.next, words: 0, flags: [] }] : []),
+      ...(beat.next ? [{ destination: beat.next, words: 0, flags }] : []),
       ...choices.map(choice => ({
         destination: choice.next,
-        words: wordCount(choice.label ?? '') + wordCount(choice.response ?? ''),
-        flags: (choice.effects ?? []).map(effect => effect.flag).filter(flag => callbackFlags.has(flag))
+        words: wordCount(visibleChoiceLabel(beat, choice)) + wordCount(choice.response ?? ''),
+        flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
       }))
     ];
     if (routes.length === 0) {
@@ -1963,9 +2000,7 @@ test('Chapter One exposes reproducible player-visible narrative length and route
       return terminal;
     }
     const children = routes.map(route => {
-      const nextFlags = new Set(consumed);
-      route.flags.forEach(flag => nextFlags.add(flag));
-      const child = measure(route.destination, nextFlags);
+      const child = measure(route.destination, route.flags);
       return {
         shortest: ownWords + route.words + child.shortest,
         longest: ownWords + route.words + child.longest,
@@ -1983,18 +2018,17 @@ test('Chapter One exposes reproducible player-visible narrative length and route
   }
 
   const routes = measure('prologue');
-  // Structural graph audit: one-shot negative gates are respected, but positive requiresFlag eligibility is not simulated.
   const metrics = {
     beats: ids.length,
-    allBranchWords: totalWords,
-    shortestDeclaredPathWords: routes.shortest,
-    longestDeclaredPathWords: routes.longest,
-    displayedGraphPathsIgnoringPositiveFlagGates: String(routes.count)
+    allPlayerVisibleBranchWords: totalWords,
+    shortestFlagValidPathWords: routes.shortest,
+    longestFlagValidPathWords: routes.longest,
+    playerVisibleFlagValidRouteCount: String(routes.count)
   };
   console.log('CHAPTER_ONE_PLAYER_VISIBLE_GRAPH_METRICS ' + JSON.stringify(metrics));
-  assert.ok(metrics.allBranchWords > 15000, 'Chapter One should retain substantial authored branch content');
-  assert.ok(metrics.longestDeclaredPathWords > 10000, 'the longest complete route should remain substantial');
-  assert.ok(metrics.shortestDeclaredPathWords > 3000, 'declining optional scenes should still leave a satisfying chapter');
+  assert.ok(metrics.allPlayerVisibleBranchWords > 15000, 'Chapter One should retain substantial authored branch content');
+  assert.ok(metrics.longestFlagValidPathWords > 10000, 'the longest complete route should remain substantial');
+  assert.ok(metrics.shortestFlagValidPathWords > 3000, 'declining optional scenes should still leave a satisfying chapter');
   assert.ok(routes.count > 1n, 'the chapter should preserve meaningful route variation');
 });
 
