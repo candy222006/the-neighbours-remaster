@@ -50,6 +50,7 @@ import { getHomeHotspotTimeDetail } from './world/home-room-context';
 import { getOutdoorPlaceBackground, getOutdoorWeatherDetail, getOutdoorWeatherEffect } from './world/outdoor-weather';
 import { getOutdoorActivityEvent } from './world/outdoor-activity-loop';
 import { getTownSquareActivityEvent } from './world/town-square-activity-loop';
+import { getLakesideActivityEvent } from './world/lakeside-activity-loop';
 import { getOutdoorObservation, getOutdoorObservationFlag, hasOutdoorObservation, recordOutdoorObservation } from './world/outdoor-interactions';
 import { getPeriodsUntilMorning } from './world/sleep';
 import { getRoomNavigationOptions, resolveRoomNavigation } from './world/room-navigation';
@@ -3557,7 +3558,9 @@ function renderDailyLife(): void {
         ? getOutdoorActivityEvent({ day, period, weather: weather.condition, people: localPeople })
         : activity.id === 'square-visit'
           ? getTownSquareActivityEvent({ day, period, weather: weather.condition, peoplePresent: localPeople.filter(person => person.status === 'around' || person.status === 'busy').length })
-          : getPersonalActivityEvent(activity.id);
+          : activity.id === 'lake-walk'
+            ? getLakesideActivityEvent({ day, period, weather: weather.condition, people: localPeople })
+            : getPersonalActivityEvent(activity.id);
       if (personalEvent) {
         openPersonalActivity(personalEvent);
         return;
