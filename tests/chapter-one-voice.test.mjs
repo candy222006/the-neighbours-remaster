@@ -13,7 +13,7 @@ test('Romanised Kannada uses simple spoken spellings and normal English loanword
   const playerText = Object.values(chapterOneStory)
     .flatMap(beat => [beat.text ?? '', ...(beat.choices ?? []).map(choice => choice.label ?? '')])
     .join(' ');
-  assert.doesNotMatch(playerText, /\b(?:aaytaa|aaytu|ii|haay|saari|saasive|beeda|glauvs|biskat|hoogoona|hoogoonavaa|hooguva|hoogi|kaanuttide|hagadare|badalaayitaa|bandiddiiyaa|badukideyaa|aagtideyaa|maadtiiyaa|parishiilisabahudaa|biiloo|nijavaagiyuu|iirulli|tunbikondittu|tunbide|phail|phoon|tenshan)\b/i);
+  assert.doesNotMatch(playerText, /\b(?:aaytaa|aaytu|haudu|tunbaa|beeku|naanu|neenu|thumba|aayta|hoogona|ii|haay|saari|saasive|beeda|glauvs|biskat|hoogoona|hoogoonavaa|hooguva|hoogi|kaanuttide|hagadare|badalaayitaa|bandiddiiyaa|badukideyaa|aagtideyaa|maadtiiyaa|parishiilisabahudaa|biiloo|nijavaagiyuu|iirulli|tunbikondittu|tunbide|phail|phoon|tenshan)\b/i);
   assert.match(playerText, /\bRao\b/);
   assert.match(playerText, /\bDevika Menon\b/i);
   assert.match(playerText, /\bfile\b/i);
