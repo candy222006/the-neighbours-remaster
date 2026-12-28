@@ -2415,3 +2415,11 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Updated `docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md` to match the corrected C2-63 Monday 22 June evening candidate. The note records Meera's verified home window, the Friday 26 June conflict with C2-21, and the rule to omit C2-63 if the higher-priority Meera arc or legacy C2-05 occupies the slot.
 - This remains screenplay-only planning. No runtime event, schedule, flag, route gate or mainline count changed. Route-matrix commit: `3cb9d1bb20b9f6f3413ecb60f9598e3071b4ed3f`.
 - Latest PR head will be rechecked after this documentation refresh; exact-head verification and parser recount remain pending for the combined screenplay edits.
+
+
+## Current execution checkpoint — 28 December 2026 (chronological audit: C2-29)
+
+- Continued the full Chapter Two audit in chronological order, beginning with the 15 June opening-day material. C2-29 had repeated the same tree-side pause/low-wall point several times; removed 1,047 characters while keeping the brief encounter, Candy's change of viewpoint, the drawing-versus-lived-use observation, his habitual phone-checking pause and the unresolved bench trade-off.
+- Earlier in this batch: C2-46 removed 729 repeated room-diagnosis characters; C2-52 removed 794 repeated café narration; C2-63's optional candidate was moved to Monday 22 June evening with Meera's established home window and higher-priority-event guardrail recorded in the route matrix.
+- No new choices, characters, locations, schedules, flags, tasks or systems. Latest screenplay commit: `387b1dfee7cde075fab347c3aee7a7bea4de7eb2`. Exact-head verification and current route count pending; prior 53,273 / 53,334 / 53,461 count predates C2-29 trim.
+- Continue Chapter Two chronologically; do not start Chapter Three or review Mira's systems. No merge, rebase or APK work.
