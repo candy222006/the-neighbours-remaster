@@ -1884,3 +1884,11 @@ An independent source-only calculation using the same visible-choice, positive/n
 - No unresolved declared destinations, backward day/period transitions, Kannada Unicode characters or exact repeated long sentences were found by the independent source scan.
 
 These are static source measurements, not a fresh test run, manual playthrough or measured playtime. Latest-head CI remains pending. The full character-specific Romanised Kannada voice pass and representative-route editorial read-through remain open.
+
+## Duplicate-destination dialogue consolidation — 29 December 2026
+
+Five low-stakes dialogue menus have been consolidated because every option in each menu led to the same next scene and offered no distinct outcome. The Tuesday shopkeeper exchange, Wednesday Meera greeting, Thursday Devika folder-return response, Thursday Devika introduction reply and Friday Appa call now carry the response in the visible scene text and continue directly. The original conversational information remains present.
+
+The Devika introduction's former two options both awarded the same additional familiarity point and led to the same scene. That point has been moved into each preceding folder-return route: both routes now award two familiarity points in total, while preserving their distinct trust-versus-respect difference. No meaningful activity choice, route, flag or relationship outcome was removed.
+
+Regression tests cover the visible responses, unchanged destinations and Devika's preserved relationship totals. The previous static route metrics above predate this pass and must be recalculated from the current source before being quoted as current. Exact-head CI is still pending; this is an editorial/source change, not a verified test result.
