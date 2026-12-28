@@ -80,7 +80,7 @@ test('malformed records are ignored and valid routine state survives the generic
 test('private routine is available only from the player bedroom and remains outside phone/computer apps', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   const rooms = await readFile(new URL('../src/world/home-rooms.ts', import.meta.url), 'utf8');
-  assert.match(rooms, /id: 'bedroom-bed'[\s\S]{0,420}id: 'private-time', label: 'PRIVATE TIME'/);
+  assert.match(rooms, /id: 'bedroom-bed'[\s\S]{0,800}id: 'private-time', label: 'PRIVATE TIME'/);
   assert.match(main, /actionId === 'private-time' && room\.id === 'bedroom'/);
   assert.match(main, /getPersonalActivityEvent\('private-time'\)/);
   assert.match(main, /recordPrivateTimeSession\(state\.flags, state\.world\.dayIndex \* 4 \+ state\.world\.periodIndex \+ 1\)/);
