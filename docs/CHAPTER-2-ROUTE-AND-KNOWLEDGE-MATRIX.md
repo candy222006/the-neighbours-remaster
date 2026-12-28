@@ -136,14 +136,13 @@ The approved Chapter Two target is 72,000–86,400 player-facing words on a norm
 
 ## 6. Next editorial pass
 
-1. Finish the scene-by-scene route classification. The crosswalk above records confirmed runtime counterparts; remaining scenes still need an explicit mandatory/optional/alternate classification and a first-match resolver collision check.
-2. Resolve the C2-04 classification in all script references; it remains optional.
-3. Check that each date/period has only one mandatory location commitment and that travel assumptions do not create impossible same-period visits.
-4. Audit the 39 screenplay-designated main-story units for distinct progression and remove repeated explanations before adding new scenes.
-5. Identify which new scenes need first-meeting recovery or a short recap, and which can begin independently.
-6. Calculate the shortest coherent player-facing route after mutually exclusive branches are removed.
-7. Expand only the genuine central route toward 72,000–86,400 words. Do not add errands, shopping, idle time, or optional discoveries to reach the target.
-8. Defer line-level dialogue polish until the complete campaign stories are stitched together.
+1. Continue the full Chapter Two audit in chronological order across all 40 required screenplay entries. Check resident knowledge, first meetings, schedule availability, location transitions, callbacks and whether each scene advances a distinct character or shared-space thread.
+2. Finish any remaining runtime-counterpart and resolver-collision classifications without changing Mira-owned systems. C2-07 is a later optional Kabir callback, not a first meeting, and must never suppress C2-12.
+3. Review the central route for missing progression rather than merely adding dialogue. Prioritise the consequences of the temporary square trial, resident-to-resident relationships and independent household life where the current chapter genuinely lacks a beat.
+4. Keep the seven existing major choices. Their selected outcomes must have proportionate consequences or later callbacks; do not add more choice prompts to increase word count.
+5. Expand only genuine gaps toward the approved **72,000–86,400 player-facing-word** target. The latest verified shortest path is **55,461 words**, leaving **16,539 words** to the lower bound. Do not use errands, shopping, idle time, optional scenes or repeated explanations to close the gap.
+6. Recount the selected path after each substantive story batch using the current parser and preserve the full-attendance/full-cast assumptions. Do not claim actual playtime without a timed story-only playthrough.
+7. Defer broad line-level polish until the complete campaign stories are stitched, except where a clear continuity error or duplicated passage would mislead the player.
 
 
 ## 7. Schedule verification — 27 December 2026
