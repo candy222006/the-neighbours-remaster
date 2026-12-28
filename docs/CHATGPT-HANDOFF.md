@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-14 Meera callback)
+
+- Added a C2-61-attendance-gated closing callback in C2-14 for Meera's provisional title *Between showers*. It remains her work; no publication or promise is implied. If C2-61 was missed, the callback is omitted.
+- Screenplay head: `bbdd1b7c86e35ffab24f8285a2bae16779e8c8d4`; screenplay blob: `e3a583c3264c027dfb9d7c4899c1744e990a24a6`.
+- Added **54** tokens to the full-attendance path under the committed parser tokenizer. Arithmetic route estimate: **49,986 / 50,047 / 50,174**; shortest is 22,014 below 72,000. Not a fresh parser run or measured runtime.
+- Continue Chapter Two only; no merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (full first-meeting recovery audit)
 
 - Rechecked first-meeting recovery and later knowledge gates across required scenes and optional C2-41. Meera, Kiran, Isha, Deepa, Rohan, Tara, Kavitha and Sandeep recovery paths are internally consistent. C2-41 now introduces Deepa/Kabir only if their earlier C2-42/C2-20 scenes were missed.
