@@ -5568,8 +5568,6 @@ Ananya agrees. She does not want the wording to become a list of hypothetical pr
 
 The resident who preferred the original position says they can live with the temporary version while it remains easy to change.
 
-The resident who preferred the original position says they can live with the temporary version while it remains easy to change.
-
 The agreement is not enthusiastic or unanimous in every detail. It is a practical decision that leaves room for people to disagree without reopening the whole discussion every time they meet.
 
 If at least one eligible resident is present, the residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
@@ -6729,27 +6727,19 @@ The room has not changed in any large way. The suitcase is still in the corner. 
 
 I sit down for a few minutes and read another page. I stop when I reach the end of the section, place the bookmark between the pages and return the book to the shelf.
 
-The next page is not urgent. I can read it later, or I can leave the book alone for a few days and come back when I feel like it. I have spent a long time treating unfinished things as if they were evidence that I have failed to do something. This book does not need that kind of attention. It can wait without becoming a problem.
+The next page is not urgent. I can read it later, or leave the book alone for a few days and come back when I feel like it. I have spent a long time treating unfinished things as if they were evidence that I have failed to do something. This book does not need that kind of attention. It can wait without becoming a problem.
 
-I look at the shelf once more. The book is not hidden, but it is not being displayed for anyone either. It is simply where I can reach it. I think about how the room has remained mostly the same during the visit: the desk, the fan, the suitcase and the drawer that catches if I pull it too quickly. The book is the only thing I have moved because I wanted to, not because somebody asked me to make space.
+I look at the shelf once more. The book is not hidden, but it is not being displayed for anyone either. It is simply where I can reach it. The room has stayed mostly the same during the visit: the desk, the fan, the suitcase and the drawer that catches if I pull it too quickly. The book is the one thing I have moved because I wanted to, not because somebody asked me to make space.
 
 Downstairs, Ajja turns a page of his newspaper. Ajji is speaking to someone near the kitchen, her voice carrying through the hallway and then fading. The house has not stopped for my small decision. I like that. I can be part of the day without needing the day to revolve around me.
 
-I leave the room with the book on the shelf and the charger in my hand. I have not finished the story, but I know where I will find it when I want to continue.
-
-There is no decision about the next month, no promise to come back on a certain date and no reason to make the small act larger than it is. I have made room for something I want to keep reading. That is enough for this morning.
-
-I leave the book on the shelf when I go downstairs. I do not carry it around as proof that the room has become mine, and I do not put it back in the drawer to remind myself that I am only visiting. It is a book I brought with me, and I can read it whenever I want.
+I leave the room with the book on the shelf and the charger in my hand. I have not finished the story, but I know where I will find it when I want to continue. The suitcase is still in the corner. I have not decided what the next month will look like, and moving one book does not decide it for me.
 
 Later, when I pass the room again, I see the cover from the doorway. I do not stop to check whether it is still in the right place. It is where I left it. The small change has already become ordinary, which is probably why it feels different from unpacking everything at once.
 
 I think about how often I have treated a visit as something that has to be kept ready for departure. The suitcase stays easy to close, the drawer stays mostly empty and anything I might want later remains packed. There is nothing wrong with that when a visit is short. But this one has lasted long enough for me to find a few things I want within reach.
 
-I still don't know what the next month will look like. I don't need to decide it because I moved one book.
-
 The distinction is small, but it feels honest. I can be comfortable here without making a decision about the future. The house does not ask me to define what the next month will look like. For now, the book has a place, and I have a morning.
-
-When I pass the shelf again, I notice the book is still slightly forward. I could push it back into line with the others, but I leave it where it is. I know where to find it now, and I know I can take it down without having to unpack anything first.
 
 **Continuity:** This is a personal follow-through to C2-62's family midpoint. If Candy attended C2-62, the childhood book memory may be recalled; if not, omit the memory callback and retain only the present act of moving the book from the drawer to the shelf. The scene does not imply Candy has decided to extend his stay, and creates no new household responsibility or permanent move-in decision.
 
