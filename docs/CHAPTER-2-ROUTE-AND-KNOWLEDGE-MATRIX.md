@@ -86,7 +86,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Fri 26 Jun, morning | C2-47 | Green path; Meera | Truthful editorial selection; no unconsented passer-by is used. |
 | Fri 26 Jun, afternoon | C2-36 | Shared-space area; Candy | Approach the trial as an ordinary user, not an organiser. |
 | Fri 26 Jun, evening | C2-21 | Shetty home; Kiran | Distinguish an observation from a professional inspection or promise. |
-| Sat 27 Jun, morning | C2-60 | Shetty home; Isha and Deepa | Isha returns to her own visual-communication coursework; Deepa offers a non-designer, motherly first impression without taking ownership of the design. |
+| Sat 27 Jun, morning | C2-60 | Shetty home; Isha and Deepa | Isha returns to her own visual-communication coursework; Deepa offers a non-designer first impression, and a brief message from Tara shows their existing friendship without creating a shared project. |
 | Sat 27 Jun, afternoon | C2-12 | Town square; eligible met residents | Existing trial anchor; retain four distinct participation outcomes. |
 | Sat 27 Jun, evening | C2-37 | Nayak home; Tara | A modest post-rehearsal reflection; Tara chooses when to stop revising. |
 | Sun 28 Jun, morning | C2-28 morning segment | Green path; Meera where available | Optional quiet-view route. It may be missed without blocking the afternoon segment. |
