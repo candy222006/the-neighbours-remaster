@@ -1,3 +1,11 @@
+# Latest execution checkpoint — 28 December 2026 (Meera recovery flag consistency)
+
+- Clarified C2-47 and C2-28 to name the existing `met-meera` flag and first-meeting memory explicitly, matching C2-17 and C2-59. No new flag or repeated introduction.
+- Screenplay commit: `56fc1c1254e4bf52deb6b0c61718a6f0780d4469`. Recovery text is excluded by the route parser; no selected-path count change.
+- Continue Chapter Two only. No merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-20 Kabir model progression)
 
 - Added a child-led setup in C2-20: Kabir tests two possible bus-stop positions and realises the bus turning space and waiting space are separate questions. Kiran asks rather than decides. Optional C2-41 can now follow from this unresolved question without becoming mandatory.
