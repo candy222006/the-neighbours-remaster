@@ -2,12 +2,12 @@
 
 ## Latest continuation checkpoint — 28 December 2026
 
-- Live PR #283 was re-fetched before editing. It was open, draft and unmerged on branch `avi/chapter-two-mainline-expansion-1`; verified pre-edit head `4ad00c067c668c9699dc49c59d48bd3095706274`.
-- Verify game run **#2823** completed successfully for that exact PR head: story/relationship validation passed; **708/708 tests passed**; TypeScript check and Vite production build passed. The build's large-chunk warning is non-fatal.
-- Screenplay-only voice refinement committed as **`8f80f50de6f4372d7e1263dd999f280658383d20`**: C2-55, Ajja's lake-walk scene. Replaced repeated polished generalisations about routine and familiarity with one specific retirement detail (he initially kept the old workday walking hour, then shifted it) and a more ordinary exchange about familiar walkers. No new character, choice, location, schedule, flag, task, system or Candy obligation.
-- The 56,951 / 57,012 / 57,139 selected-path count is the last documented parser result before this 39-word C2-55 edit. Do not treat it as an exact count for `8f80f50`; rerun the route parser and exact-head verification before publishing a refreshed number.
-- **Next:** continue the chronological Chapter Two voice/continuity pass, then refresh the selected-path count and verification. Chapter Two only; do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, merge or rebase.
-
+- Live PR #283 was re-fetched. It remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`; current head after the latest screenplay edit: `817a95a8f585751b0bc4b2cad96f3db80e2b5611`.
+- Verify game run **#2828** completed successfully on the preceding screenplay commit `8f80f50de6f4372d7e1263dd999f280658383d20`: story/relationship validation passed; **710/710 tests passed**; TypeScript check and Vite production build passed. The build's large-chunk warning is non-fatal.
+- That exact screenplay checkpoint's route parser reported **56,990 shortest / 57,051 representative / 57,178 longest** player-facing words across 40 required entries and seven major choices. At 240 WPM, shortest is about 3 h 58 min, still **15,010 words below** the 72,000-word lower target. These are full-attendance/full-cast selected-path estimates, not measured runtime.
+- Latest screenplay change `817a95a8f585751b0bc4b2cad96f3db80e2b5611` fixes a continuity error in C2-57: the family video call was being ended, followed by another exchange that still said “Before Amma ends the call.” Removed the premature goodbye/phone-down block so the room-and-cupboard exchange now happens during the same call and the scene has one ending. No story beat, choice, flag, cast member, location, schedule, system or Candy responsibility was added or removed beyond deleting that duplicated ending.
+- CI and route count for `817a95a8f585751b0bc4b2cad96f3db80e2b5611` are pending; do not treat #2828 or its route count as verification of this latest edit.
+- **Next:** continue the chronological Chapter Two voice/continuity pass and refresh exact-head CI/parser. Chapter Two only; do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, merge or rebase.
 
 ## Current authority and scope
 - Repository source of truth: `candy222006/the-neighbours-remaster`.
