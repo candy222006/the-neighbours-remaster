@@ -92,7 +92,8 @@ test('the player can take multiple unlocked Sunday callbacks before choosing the
 
 test('negative story-flag requirements hide only the callback already consumed', () => {
   const choices = story['sunday-evening-followup'].choices;
-  const state = blankState(['sunday-callback-seen:sunday-relationship-ananya']);
+  const earnedFlags = choices.map(choice => choice.requiresFlag).filter(Boolean);
+  const state = blankState([...earnedFlags, 'sunday-callback-seen:sunday-relationship-ananya']);
   const available = progression.getAvailableChoices(choices, state);
   assert.ok(!available.some(choice => choice.next === 'sunday-relationship-ananya'));
   assert.ok(available.some(choice => choice.next === 'sunday-relationship-meera'));
