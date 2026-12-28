@@ -5513,7 +5513,7 @@ She carries the notebook inside. The conversation has not become a biology lesso
 
 The square has had another week to settle around the temporary arrangement. The chalk marks are lighter now. The notice has been replaced once, and the bench has shifted only when someone needed a little more room. Nothing looks newly built or permanently fixed.
 
-If at least one eligible resident is present, I arrive while a few residents are already talking near the noticeboard. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. Each has brought something useful, but none has arrived with a finished answer.
+If two or more eligible residents are present, I arrive while a few residents are already talking near the noticeboard. If exactly one eligible resident is present, that person is near the noticeboard alone, looking at the current temporary arrangement. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. Each has brought something useful, but none has arrived with a finished answer.
 
 **Author-only fallback:** If C2-28 was missed, the residents explain the current arrangement from what they can see and use. If C2-66 was missed, omit the callback to the first follow-through. Do not claim Candy attended either earlier scene.
 
@@ -5523,7 +5523,7 @@ If at least one eligible resident is present, I arrive while a few residents are
 
 **DEVIKA, if present:** And the note should stay as careful as the decision. We can say what we're keeping for now without calling it permanent.
 
-**If at least one eligible resident is present:** The residents begin with what has actually changed, not with what they hoped would happen. Someone used the bench while another person passed behind them. The route remained open, though a person carrying a large bag moved closer to the tree. The notice was easier to find from one approach than the other. The open patch was used differently at different times, and nobody needed to assign it a single purpose.
+**If two or more eligible residents are present:** The residents begin with what has actually changed, not with what they hoped would happen. Someone used the bench while another person passed behind them. The route remained open, though a person carrying a large bag moved closer to the tree. The notice was easier to find from one approach than the other. The open patch was used differently at different times, and nobody needed to assign it a single purpose.
 
 They compare the different hours without trying to turn every observation into a rule. The bench is useful when someone wants to sit, but its shade changes as the afternoon moves on. The open patch gives children room to pause or play, but it is also part of the way people cross the square. The notice is easier to read from one approach, though it cannot explain the condition of the paving or answer questions about a future repair.
 
@@ -5572,19 +5572,19 @@ The resident who preferred the original position says they can live with the tem
 
 
 
-If at least one eligible resident is present, the residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
+If two or more eligible residents are present, the residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
 
-Nobody asks Candy to approve the wording. The lead thanks him for listening and turns back to the others.
+Nobody asks Candy to approve the wording. The resident who has been speaking thanks me and returns to the conversation if others are present.
 
 **Author-only fallback:** If no eligible resident is present, omit the group discussion, all resident dialogue, the C2-28 outcome review and the paragraph describing the residents' decision. Keep only Candy's observation of the visible arrangement; he does not know what the residents decided.
 
 I look around the square. The bench is still a place to sit. The path is still a way through. The open patch is still open. The notice tells people what is being tried without pretending the residents have solved every future problem.
 
-The discussion ends because people have other things to do. One person leaves towards the market lane. Another waits a moment beneath the tree before heading home. The residents do not stay behind to watch the square. They have made a modest decision and can return to their own lives.
+The exchange ends because people have other things to do. If others are present, they leave separately; one heads towards the market lane while another pauses beneath the tree before going home. If I have spoken with one resident, they leave on their own. Nobody stays behind to watch the square. The decision is modest, and the people who made it can return to their own lives.
 
 I walk towards the green path. The place has not become perfect, and it does not need to. It has become easier to describe what the residents are keeping and what they are leaving open.
 
-**Continuity and consequence:** Use exactly one C2-28 outcome. C2-71 is the resident-led conclusion to the temporary trial, not a new major player choice. If C2-28 was missed, explain the current decision without claiming Candy attended the earlier review. Only known and present residents may speak. The arrangement remains provisional; no permanent construction, professional inspection, maintenance duty, payment agreement or recurring meeting is created.
+**Continuity and consequence:** Use exactly one C2-28 outcome. C2-71 is the resident-led conclusion to the temporary trial, not a new major player choice. If C2-28 was missed, explain the current decision without claiming Candy attended the earlier review. Only known and present residents may speak. If two or more eligible residents are present, use the full discussion and disagreement above. If exactly one eligible resident is present, replace the group-decision passage with a short report from that resident: **[present resident]:** We've agreed to keep the current arrangement for now. It's still temporary, and we'll revisit it only if ordinary use gives us a specific reason. Omit the disagreement, the passerby's group exchange and every line/action that implies a second resident is present. This reports a decision already reached through ordinary resident conversations; it is not a new choice made with Candy. If no eligible resident is present, use the Candy-only fallback and do not imply that Candy knows the residents' decision. The arrangement remains provisional; no permanent construction, professional inspection, maintenance duty, payment agreement or recurring meeting is created.
 
 ---
 
