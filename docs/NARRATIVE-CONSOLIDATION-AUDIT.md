@@ -1,3 +1,13 @@
+## C2-45 editorial pass — 28 December 2026
+
+C2-45 was reviewed for repetition. The second extended explanation of Kavitha's classroom approach repeated the earlier exchange about observing the student's plant example, changing the lesson question and allowing students to disagree. It was shortened to a brief exchange: Kavitha changes the order of two examples; Sandeep notices that the lesson has shifted because a student noticed something; she replies that a small adjustment can be enough. This preserves their warm domestic chemistry and distinct professional perspectives without repeating the teaching explanation.
+
+The scene's other functions remain intact: Sandeep's safe delivery decision and realistic work constraints; the unresolved Tara pickup arrangement; Kavitha's classroom work; their independent availability boundaries; and the note later seen in C2-25. No route, choice, flag, cast member, schedule, location or Candy responsibility changed.
+
+Verify game #2863 is running on exact screenplay head `30a97290f12775ac4fde173c0bc35e4a924b1fad`. The last confirmed parser count (55,165 / 55,226 / 55,353) predates this trim.
+
+---
+
 ## C2-21 repetition and character-specificity pass — 28 December 2026
 
 C2-21 was reviewed against Kiran's earlier C2-44 introduction. The later scene retains its specific paving-photo report, the distinction between visible evidence and an unverified cause, and Kiran's refusal to accept an undefined repair obligation. Repeated explanations that had restated C2-44's professional-boundary lesson were removed. A shorter, distinct consultancy example now shows how a measured drawing can still fail to answer how a room is used in practice. This keeps Kiran's expertise concrete without adding a new named client, location, job system, task or Candy responsibility.
