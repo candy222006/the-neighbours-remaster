@@ -55,6 +55,11 @@ export function getTownLocationDescription(locationId: LocationId, flags: readon
   const location = getTownLocation(locationId);
   if (!location) return '';
   const details: Partial<Record<LocationId, { flag: string; detail: string }[]>> = {
+    lane: [
+      { flag: 'personal-lane-doorstep-gardens', detail: 'You have noticed the little gardens and pots along the verandas before; the lane’s small green corners are becoming familiar.' },
+      { flag: 'personal-lane-rain-tree-shade', detail: 'You have paused beneath the rain tree and learned how its broad canopy breaks the light across the paving.' },
+      { flag: 'personal-lane-everyday-rhythm', detail: 'The shaded bend feels familiar now: a gate opening, footsteps passing and the quiet rhythm of neighbours going about their day.' }
+    ],
     'green-path': [
       { flag: 'personal-green-path-waterline', detail: 'You have followed the water channel around its bend before; the stones and little caught leaves are familiar now.' },
       { flag: 'personal-green-path-canopy', detail: 'You have spent time beneath the larger trees, and know the small gaps where the sky shows through the canopy.' },

@@ -1,3 +1,14 @@
+## Current handoff override — 29 December 2026 (Phase 6 lane-activity continuity in progress)
+
+- **Current main:** PR #392 is merged at `083ef848843a3acf072aa5110eb87de6cd1587bf`; it adds Phase 6 persistent-save recovery coverage. Its exact-head PR verification passed; the subsequent main push verification was still running when this task began.
+- **Confirmed Phase 6 gap:** the three repeatable neighbourhood-lane activity choices already persist through `retainPersonalActivityFlags`, but `getTownLocationDescription('lane', flags)` did not read their flags. The Green Path, town-square and lakeside loops already have later-place feedback, and lane clean-up already has its own separate feedback. This task adds the missing lane-choice → later lane-description connection without changing the activity catalogue, authored clean-up or save format.
+- **Implementation:** PR for `mira/phase6-lane-activity-feedback` adds three distinct remembered details for doorstep gardens, rain-tree shade and the everyday rhythm at the bend, plus regression coverage for individual and combined imprints and isolation from other locations.
+- **Phase 6 status:** this is a concrete cross-system gap found during the requested source-and-test-backed acceptance pass. Do not mark Phase 6 complete until the exact-head Verify run passes and the remaining established activity families have no other confirmed missing technical feedback. No speculative XP, objectives, authored dialogue or NPC reactions.
+- **Limitations:** no manual gameplay or Android-device acceptance is claimed. Android remains the final milestone; Avi retains authored narrative and character assets.
+- **Next:** verify and merge this technical PR when green and unblocked, then finish the bounded Phase 6 acceptance reconciliation before the Phase 7 story-system integration handoff.
+
+---
+
 ## Current handoff override — 29 December 2026 (Phase 6 implementation accepted; Phase 7 technical handoff)
 
 - **Merged handoff PR #381:** [Update Phase 6 technical handoff](https://github.com/candy222006/the-neighbours-remaster/pull/381), squash merge `f9fb0cbb109b96311e2e32d6b292a346669f605d`. Exact-head Verify run #3141 passed story/relationship validation, the complete automated test suite, TypeScript checking and production build on `8c82501bf57022ee17e0c0c17bb848373170395e`.
