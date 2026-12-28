@@ -5488,6 +5488,26 @@ She turns one page back and points to a note about the same plant seen in two di
 
 **KAVITHA:** I can write down what I saw. I don't have to pretend I know why it happened.
 
+I notice one entry where the first label has been crossed out but is still readable. The new note beside it is shorter, with a question mark at the end.
+
+**CANDY:** You changed the name?
+
+**KAVITHA:** I changed my mind about the name. I wrote the first one because the leaf smelled familiar. Then I looked at how the leaves joined the stem. It didn't fit.
+
+She says she used to erase the first label and write the correction neatly. Later she realised that removed the useful part: what she had noticed first and what made her check again.
+
+**KAVITHA:** Now I leave the mistake where I can see it. It reminds me what I need to verify next time.
+
+I ask whether she minds having an unfinished page.
+
+**KAVITHA:** Only when I want the notebook to look tidy. A tidy page can still be wrong.
+
+She smiles and turns to another entry. This one has no pressed leaf, only a small drawing and a note about where it grew. She explains that she does not take a specimen every time. If there is only one plant, or if she wants to remember how it sits among the others, she sketches it and leaves it where it is. The drawing is not enough to identify it later, but it keeps the shape of the place in her memory.
+
+**KAVITHA:** Sometimes the best thing to collect is a note.
+
+The remark sounds like something she has learned by doing it, not something she prepared for a class.
+
 The sentence is practical rather than grand. She returns the leaf to its paper sleeve and closes the notebook.
 
 A breeze moves through the veranda. The edge of the tissue lifts, and Kavitha places the notebook on top of it until the air settles.
