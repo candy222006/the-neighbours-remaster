@@ -1,3 +1,11 @@
+## Late Chapter Two first-meeting recovery corrections — 29 December 2026
+
+The late-scene recovery chain now covers Kiran at C2-21 and C2-80, Sandeep at C2-81, Nikhil at C2-79 and Kabir at C2-78. Kiran uses existing `met-kiran-shetty`; Kabir uses existing `met-kabir`; Sandeep's first meeting is recorded in the existing resident acquaintance record; Nikhil's introduction is local to C2-79 and creates no persistent route flag. Known residents do not receive duplicate introductions.
+
+The author-only recovery blocks are excluded from the route count. Total first-meeting exclusions: **23 blocks / 1,331 words**. The selected-path arithmetic estimate remains **72,036 / 72,087 / 72,238**; no fresh parser or CI run is claimed.
+
+---
+
 ## C2-78 acquaintance recovery — 29 December 2026
 
 If Candy missed both C2-20 and optional C2-41, C2-78 now introduces Kabir before the movable bus-stop card scene and sets the existing `met-kabir` flag/first-meeting memory. If either earlier scene was attended, no repeat introduction occurs. The recovery block is author-only and excluded from selected-path word counts.
