@@ -180,9 +180,12 @@ function countRoute(mode) {
   if (afternoon < 0) throw new Error("C2-28 afternoon segment not found.");
   scenes["28"] = scenes["28"].slice(afternoon);
 
-  // C2-49 has already introduced Isha on this all-scenes-attended route.
-  const c222Isha = scenes["22"].findIndex((line) => line.startsWith("If Isha is already known, she says"));
-  if (c222Isha >= 0) scenes["22"][c222Isha] = "She says she has been trying to make the notice readable from the entrance without turning it into a warning.";
+  // The full-attendance route uses Isha's present version. The self-contained
+  // Candy-only fallback remains available when she is unknown or absent.
+  const c222Fallback = scenes["22"].findIndex((line) => line.startsWith("**CANDY-ONLY FALLBACK"));
+  if (c222Fallback < 0) throw new Error("C2-22 Candy-only fallback not found.");
+  const c222FallbackWords = wordCount(scenes["22"].slice(c222Fallback).join("\n"));
+  scenes["22"] = scenes["22"].slice(0, c222Fallback);
 
   // C2-01's choice and its later C2-12 carry-forward are one matched decision.
   const c01Choice = branchGroup(scenes["01"], "MAJOR PLAYER CHOICE — C2-01", /^\d+\. \*\*/);
@@ -355,7 +358,9 @@ function countRoute(mode) {
     firstMeetingRecoveryBlocks: 0,
     firstMeetingRecoveryWords: 0,
     householdMemoryCatalogues: 0,
-    householdMemoryWords: 0
+    householdMemoryWords: 0,
+    c222PresenceFallbackBlocks: 1,
+    c222PresenceFallbackWords: c222FallbackWords
   };
   for (const id of REQUIRED) {
     const cleaned = stripAuthorText(id, scenes[id], exclusions).filter((line) =>
@@ -400,7 +405,7 @@ console.log(JSON.stringify({
     "All three eligible residents are known/present at C2-01 and C2-12, so Ananya is the lead in both scenes under the priority rule.",
     "One branch selected at each of seven major choices; C2-01/C2-12, C2-28/C2-14, C2-43/C2-22, C2-47/C2-14 and C2-58/C2-26 callbacks are jointly optimised and matched.",
     "Representative uses the lower median-length branch within each matched choice group; it is not a typical-playthrough estimate.",
-    "The C2-12 household-memory callback catalogue is author-facing and excluded; C2-04/C2-13 optional material is not counted.",
+    "The C2-12 household-memory callback catalogue and the C2-22 Candy-only presence fallback are excluded from the full-attendance route; C2-04/C2-13 optional material is not counted.",
     "C2-57 includes exactly one recorded prologue-motivation dialogue callback when that flag exists; if absent, the line is omitted.",
     "Author/continuity notes, first-meeting recovery alternatives, optional C2-04/C2-13/C2-41/C2-63, C2-28 morning and missed-scene paths are excluded."
   ],
