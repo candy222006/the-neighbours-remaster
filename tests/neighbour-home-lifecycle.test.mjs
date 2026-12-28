@@ -179,3 +179,16 @@ test('neighbour-home hotspot memories remain visibly recognised across visits an
   const restore = main.slice(restoreStart, restoreEnd);
   assert.match(restore, /retainNeighbourHomeCriticalFlags\(rawFlags, retainedActivityFlags, restoredWorld\.dayIndex\)/);
 });
+
+
+test('neighbour-home explorer displays current household schedule presence without exposing authored activity text', () => {
+  const renderStart = main.indexOf('function renderNeighbourHomeExploration(): void');
+  const renderEnd = main.indexOf('function finalizeWorldTimeAdvance()', renderStart);
+  const render = main.slice(renderStart, renderEnd);
+  assert.match(main, /id="neighbour-home-presence"/);
+  assert.match(render, /const residentsHere = homeLocationId \? peopleAt\(day, period, homeLocationId, state\.flags, state\.world\.dayIndex\) : \[\]/);
+  assert.match(render, /const homePresence = \$\('#neighbour-home-presence'\)/);
+  assert.match(render, /resident\.status === 'around' \? 'AVAILABLE' : 'BUSY'/);
+  assert.match(render, /No household members are scheduled to be here this period\./);
+  assert.doesNotMatch(render, /resident\.activity/);
+});
