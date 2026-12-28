@@ -1,3 +1,11 @@
+## C2-01 three-resident group texture — 28 December 2026
+
+Added a brief, all-three-known-and-present moment before the existing pair dialogue: wind catches Ananya's sketchbook, Meera steadies the page, Devika holds her folder, and the three share a small joke. This shows their easy familiarity without starting the shared-space discussion early or changing its choice/presence rules. Candy shares the laugh but is not asked to decide anything.
+
+No new choice, route, cast member, location, schedule or flag. Added 136 tokens to the full-attendance path under the committed tokenizer; current route figures are arithmetic updates, not a fresh parser execution.
+
+---
+
 ## C2-45 Kavitha personal facet — 28 December 2026
 
 Added a brief moment in which Kavitha opens a private notebook of pressed leaves and short observations she began keeping before she became a teacher. Sandeep remembers helping her keep one leaf flat on a walk home. The exchange shows a personal interest and a small shared memory without turning the scene into another lesson or making the notebook a school resource. It remains distinct from Deepa's plant-care and school-permission material.
