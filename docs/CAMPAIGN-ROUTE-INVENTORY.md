@@ -4,7 +4,7 @@ PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-
 
 The previous exact parser output was **72,319 shortest / 72,370 representative / 72,521 longest**. Late-scene common-prose edits reduced the committed tokenizer count by **283 words**, giving the current arithmetic estimate **72,036 / 72,087 / 72,238**. At 240 WPM, the shortest estimate is approximately **5 h 0 min**. This is a full-attendance/full-cast selected-path estimate, not measured playtime or a fresh parser execution.
 
-The route counter excludes 19 first-meeting recovery blocks / 1,099 author-only words, one C2-12 household-memory catalogue / 40 words, the C2-22 Candy-only presence fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. The route-count assertion bodies were previously checked in an in-memory harness; the Node test runner and GitHub CI have not been run on this latest head. No timed playthrough is claimed.
+The route counter excludes 23 first-meeting recovery blocks / 1,331 author-only words, one C2-12 household-memory catalogue / 40 words, the C2-22 Candy-only presence fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. The route-count assertion bodies were previously checked in an in-memory harness; the Node test runner and GitHub CI have not been run on this latest head. No timed playthrough is claimed.
 
 The screenplay date boundary is Monday 6 July. Runtime date-boundary integration remains Mira-owned for the later systems-integration phase; no Mira-owned runtime files were changed. The rest of the campaign still needs comparable selected-path measurement before claiming the whole-game eight-hour target.
 
@@ -14,13 +14,14 @@ The screenplay date boundary is Monday 6 July. Runtime date-boundary integration
 Verify game #2863 passed on screenplay head `30a97290f12775ac4fde173c0bc35e4a924b1fad`: story/relationship validation, **717/717 tests**, TypeScript checking and Vite production build succeeded. Exact parser output: **54,900 shortest / 54,961 representative / 55,088 longest** player-facing words across 40 required entries and seven major choices. Full-attendance/full-cast selected-path estimate, not measured runtime. The shortest path is 17,100 words below the 72,000-word lower target. Do not treat this as measured playtime or pad the screenplay to hit a number.
 
 
-The C2-78 missed-introduction recovery uses the existing `met-kabir` memory and is excluded from the selected route; no route word-count change.
+The C2-78, C2-21, C2-80 and C2-81 recoveries plus the C2-79 Nikhil introduction are excluded from the selected route; no route word-count change.
 
 ## Historical exact-head route verification — 28 December 2026 (before C2-45 trim; superseded)
 
 Verify game #2861 passed on `48afa569927b5cc494a0f2702b983477b6e85077`: story/relationship validation, **712/712 tests**, TypeScript checking and Vite production build succeeded. Parser output: **55,165 shortest / 55,226 representative / 55,353 longest** player-facing words across 40 required entries and seven major choices. Full-attendance/full-cast selected-path estimate, not measured runtime. This head includes C2-21's repetition trim but predates the C2-45 trim at `30a97290f12775ac4fde173c0bc35e4a924b1fad`. Verify game #2863 is pending/running for that later head; do not treat these figures as current after C2-45.
 
----
+
+Late first-meeting recovery now covers Kabir, Kiran, Sandeep and Nikhil without creating new persistent route flags. The route-count test has regression assertions for these paths; execution remains pending.
 
 ## Historical exact-head Chapter Two verification refresh — 28 December 2026 (superseded)
 
