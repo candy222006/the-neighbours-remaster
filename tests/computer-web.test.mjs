@@ -49,7 +49,7 @@ test('only known local-web read markers survive the general save-flag retention 
 
 test('computer browser UI connects search, site navigation, reading history and time cost', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /searchComputerWeb\(query\)/);
+  assert.match(main, /function renderComputerBrowser[\s\S]*?container\.innerHTML = ''[\s\S]*?searchComputerWeb\(query\)/);
   assert.match(main, /renderComputerWebsite\(container, site\.id\)/);
   assert.match(main, /renderComputerWebPage\(container, pageId\)/);
   assert.match(main, /computer-web-read:' \+ page\.id/);
