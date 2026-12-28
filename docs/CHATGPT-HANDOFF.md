@@ -2423,3 +2423,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Earlier in this batch: C2-46 removed 729 repeated room-diagnosis characters; C2-52 removed 794 repeated café narration; C2-63's optional candidate was moved to Monday 22 June evening with Meera's established home window and higher-priority-event guardrail recorded in the route matrix.
 - No new choices, characters, locations, schedules, flags, tasks or systems. Latest screenplay commit: `387b1dfee7cde075fab347c3aee7a7bea4de7eb2`. Exact-head verification and current route count pending; prior 53,273 / 53,334 / 53,461 count predates C2-29 trim.
 - Continue Chapter Two chronologically; do not start Chapter Three or review Mira's systems. No merge, rebase or APK work.
+
+
+## Current execution checkpoint — 28 December 2026 (chronological audit: C2-25)
+
+- Continued the Chapter Two chronological audit into the 22 June noticeboard sequence. C2-25 repeated the same absence-is-not-consent explanation across several paragraphs; consolidated 1,240 characters into one clear reflection before the passer-by exchange.
+- Preserved Kavitha/Sandeep's written note as neither approval nor opposition, the still-blank review date, unsettled contact route, no coordinator/group chat, ordinary neighbour-to-neighbour follow-up, and Candy's boundary against becoming the messenger.
+- Latest screenplay commit: `47808a7d1569e791ea1b930387e690ed910d776e`. Exact-head CI and route recount pending. Prior route counts are stale after C2-29 and C2-25 edits.
+- Recent edits in this chronological batch: C2-29 (-1,047 chars), C2-25 (-1,240 chars), C2-46 (-729 chars), C2-52 (-794 chars), plus C2-63 optional-window correction. No choices, cast, locations, schedule, flags, tasks or systems added.
+- Continue Chapter Two chronologically. No Chapter Three, systems review, Mira coordination, merge, rebase or APK work.
