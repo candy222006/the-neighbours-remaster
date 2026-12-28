@@ -1,3 +1,12 @@
+## C2-14 closing reflection knowledge-safety correction — 28 December 2026
+
+Removed unconditional named observations about Ajja's lake walk, Ajji's market choices and shopkeepers' familiarity from the closing reflection. Those details depended on specific scenes and could overstate what Candy knew if he missed them. Replaced them with a general reflection about residents' independent routines and work continuing beyond a conversation. Explicit choice and attendance-gated callbacks elsewhere in C2-14 remain intact.
+
+- Screenplay commit: `f7baf6bce1928d39a91e48652e4afbaf7ebd9b66`.
+- Net change: **−19 tokens** under the committed tokenizer. Arithmetic route estimate: **50,033 / 50,094 / 50,221** shortest/representative/longest. Shortest remains **21,967 words** below the 72,000-word floor. Not a fresh parser execution or measured runtime.
+
+---
+
 ## C2-14 Nandini course callback and knowledge gate — 28 December 2026
 
 Replaced the unconditional closing statement that Nandini would keep thinking about her course with a neutral line about her making her own decisions. Added a C2-57-attendance-gated callback: if Candy took the family call, he remembers that Nandini was comparing the course with her actual available time and had not enrolled; he does not assume she has since decided. This preserves her autonomy and avoids claiming Candy knows about the course if he missed the call.
