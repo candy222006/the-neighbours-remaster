@@ -1342,3 +1342,5 @@
 .computer-mail-compose input:focus,.computer-mail-compose textarea:focus{outline:1px solid #a9c1aa}
 .computer-mail-offline-note{margin:0;padding:9px;border:1px solid #d7c49b44;background:#d7c49b0b;color:#cdbb94;font-size:8px;font-weight:900;line-height:1.5;letter-spacing:.07em}
 .computer-mail-compose .computer-mail-actions{margin-top:3px}
+
+@media(max-width:560px){.computer-mail-layout{grid-template-columns:1fr}.computer-mail-folders{grid-template-columns:repeat(3,minmax(0,1fr))}.computer-mail-folder{text-align:center;padding:9px 4px;font-size:9px}.computer-mail-header{align-items:flex-start}.computer-mail-header>button{flex:0 0 auto}.computer-mail-panel{padding:9px}}
