@@ -2583,7 +2583,41 @@ Her phone rings. She checks the name and says she needs to take the call. Before
 
 She answers the call and turns slightly towards the window. I leave her to it. The photographs remain on the table, showing a room that is not finished or transformed. It is simply becoming easier for the people who use it.
 
-**Continuity:** This is a follow-up to Ananya's client discussion in C2-51, not a second shared-square design scene. The client remains unnamed. The client has tried one reversible furniture adjustment; no purchase, final design approval or additional contract is implied. Ananya retains ownership of her professional recommendation, and Candy is not made her assistant or client.
+When the call ends, Ananya checks the time and puts the phone beside the photographs. She does not reopen the client's message. For a moment, neither of us says anything. The light has shifted across the table, and the corner of the top photograph is beginning to curl.
+
+**ANANYA:** You went quiet. Have I made you think about your own room?
+
+I tell her that I have, a little. The room at Ajja and Ajji's house is comfortable, but I have not decided where everything should stay. My laptop moves between the desk and the bed depending on what I feel like doing. Some days I use it for hours. Other days I barely open it.
+
+**ANANYA:** Then you already know something useful. You don't use the room the same way every day.
+
+I say I keep thinking I should arrange it properly, as if there is one correct version I have not found yet.
+
+She glances towards the photographs, then back at me.
+
+**ANANYA:** That's how a room becomes a project instead of a place to live. You can move the desk three times on paper and still not know whether you like sitting there until you've spent an ordinary evening in it.
+
+**CANDY:** You're telling me not to plan a room. That's a strange thing for a designer to say.
+
+**ANANYA:** I'm telling you not to design it for an imaginary version of yourself.
+
+She says it lightly, without turning the conversation into a consultation. If I want to change something later, I can. For now, I can notice whether the window glare bothers me, whether I reach for the laptop from the desk or the bed, and whether I prefer having the door in view. None of those observations needs to become a list or a deadline.
+
+I tell her the desk is probably fine. I just keep moving things because I haven't decided where they belong.
+
+**ANANYA:** Then let them be undecided for a while.
+
+She smiles and gathers the photographs into their folder. The advice is not a plan, and she has not offered to redesign my room. It is simply permission to use a space before trying to settle every detail of it.
+
+I look once more at the client's room in the top photograph. The chair is no longer blocking the route, but the lamp still needs another look. Ananya has left that question open for the person who lives there.
+
+**CANDY:** I think I'll leave my desk where it is for now.
+
+**ANANYA:** Good. You can change your mind after you've actually lived with it.
+
+She returns the folder to the table and reaches for her water. The call has not changed the client's next step, and our conversation has not created a job for either of us. I leave with the small thought that my own room does not need to be finished before it can feel like mine.
+
+**Continuity:** This is a follow-up to Ananya's client discussion in C2-51, not a second shared-square design scene. The client remains unnamed. The client has tried one reversible furniture adjustment; no purchase, final design approval or additional contract is implied. Ananya retains ownership of her professional recommendation, and Candy is not made her assistant or client. The brief personal exchange about Candy's room is not a design consultation, room-customisation system or new task; it does not require a later follow-up or flag.
 
 
 ## C2-47 — The photograph that stays in the folder
