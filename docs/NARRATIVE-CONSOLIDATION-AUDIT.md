@@ -841,3 +841,8 @@ The scene now states its lead priority explicitly (Ananya, then Meera, then Devi
 ## C2-01 full-scene presence correction — 28 December 2026
 
 The C2-01 audit found that its lead rule was correct but some opening descriptions still implied that known residents were physically present. The scene now gates each individual description and all group dialogue on actual presence as well as acquaintance. A no-eligible-resident route omits resident-present narration and remains Candy-only.
+
+## C2-12 trial-language boundary — 28 December 2026
+
+A final wording check found that the phrase "Nobody raises an urgent safety concern" could be read as an informal safety clearance, despite the chapter's repeated distinction between ordinary observation and qualified inspection. C2-12 now records only that no resident asks to stop the temporary trial outright. It explicitly does not claim a safety assessment or professional check. The residents' willingness to continue observing is not treated as certification, repair approval or a permanent decision. No choice, flag, schedule or character outcome changes.
+
