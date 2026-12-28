@@ -170,11 +170,9 @@ The scene map is a production sequence, not a rigid checklist. C2-13 remains opt
 
 ---
 
-
 ## Mainline expansion draft — 27 December 2026
 
 The 16 standalone schedule-aware mainline scene units (C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36 and C2-37) are now consolidated in Section 3A of this master screenplay. Their source/candidate notes remain in [`CHAPTER-2-MAINLINE-EXPANSION.md`](CHAPTER-2-MAINLINE-EXPANSION.md); use the master screenplay as the narrative authority. C2-18 is integrated into C2-22; C2-27, C2-30, C2-31, C2-33, C2-34, C2-35, C2-38 and C2-39 are integration notes folded into other scenes; C2-40 is an integration note for the existing C2-14 close. The intended chapter duration remains **5–6 hours of player-facing main authored story**; the current material is far below that target and does not verify it. C2-28 is drafted as separate morning and afternoon segments with a safe fallback if either is missed; runtime must implement separate triggers. No runtime scenes have been added; existing C2-01, C2-12 and C2-14 remain runtime authority.
-
 
 ## 3. Script
 
@@ -286,13 +284,9 @@ The person says they will see how it feels when the bench is moved. They do not 
 
 **Continuity:** This scene establishes the player's participation style, not a final bench position. The trial remains reversible. No resident is assigned maintenance, photography or coordination duties by Candy's choice.
 
-
-
 ### C2-02 — What the shade is for
 
 **Status:** Integrated into mainline C2-42. Do not schedule this short source scene separately.
-
-
 
 **Setting:** A morning at the Shetty home.  
 **Present:** Deepa.  
@@ -326,8 +320,6 @@ She returns to the school folder. The conversation ends because she has work to 
 ### C2-03 — A repair is not a rota
 
 **Status:** Integrated into mainline C2-44. Do not schedule this short source scene separately.
-
-
 
 **Setting:** A weekday evening at the Shetty home.  
 **Present:** Kiran.  
@@ -400,12 +392,9 @@ She returns the remaining cuttings to their usual place. The square's layout rem
 
 **Continuity and consequence:** If Candy accepts the cutting, it is a personal household detail, not a daily-care task or a public-square plant flag. Ajji's possible offer to the square requires a separate explicit resident decision. Do not treat her as the square's gardener or coordinator.
 
-
 ### C2-05 — The frame without the faces
 
 **Status:** Integrated into mainline C2-17. Do not schedule this short source scene separately.
-
-
 
 **Setting:** Meera's home, evening.  
 **Present:** Meera.  
@@ -436,8 +425,6 @@ She clips the prints back together and checks the light. She has another locatio
 
 **Status:** Integrated into mainline C2-43. Do not schedule this short source scene separately.
 
-
-
 **Setting:** Devika's home or another valid scheduled meeting place; early evening.  
 **Present:** Devika.  
 **Purpose:** Continue the shared-space discussion without repeating her existing Chapter One legal arc.
@@ -466,8 +453,6 @@ She scrolls down.
 ### C2-07 — A bridge with a different idea
 
 **Status:** Integrated into mainline C2-20. Do not schedule this short source scene separately.
-
-
 
 **Setting:** Shetty home, weekend afternoon.  
 **Present:** Kabir.  
@@ -500,8 +485,6 @@ The model is still unfinished when the scene ends. That is fine. Kabir has not b
 
 **Status:** Integrated into mainline C2-26. Do not schedule this short source scene separately.
 
-
-
 **Setting:** Nayak home, evening.  
 **Present:** Rohan.  
 **Purpose:** Let Rohan's friendship develop through reciprocity, not instant closeness.
@@ -530,8 +513,6 @@ He gets a message from a college friend and starts replying. The conversation ha
 ### C2-09 — The message after rehearsal
 
 **Status:** Integrated into mainline C2-37. Do not schedule this short source scene separately.
-
-
 
 **Setting:** Nayak home, a scheduled period when Tara is available.  
 **Present:** Tara.  
@@ -562,8 +543,6 @@ Tara sends the message while the conversation is still fresh. She does not wait 
 
 **Status:** Integrated into mainline C2-22. Do not schedule this short source scene separately.
 
-
-
 **Setting:** Shetty home, a scheduled period when Isha is available.  
 **Present:** Isha.  
 **Purpose:** Carry the visual-communication arc from phone preview to real use.
@@ -592,8 +571,6 @@ She saves a new version with a different filename. The earlier draft remains in 
 ### C2-11 — Someone wants an exception
 
 **Status:** Integrated into mainline C2-43. Do not schedule this short source scene separately.
-
-
 
 **Setting:** Thursday evening at Devika's home, subject to the live resident schedule.  
 **Present:** Devika.  
@@ -674,8 +651,6 @@ The selected outcome changes what the residents keep for the next part of the tr
 
 The trial is not a grand success montage. One person moves the bench back slightly. A child uses the open space to turn around on a small bicycle. Someone asks where the spare chalk went. The arrangement is useful because it can still change.
 
-
-
 A resident who has not been part of the earlier conversations reads the notice and asks whether the bench is staying in this position. Devika explains that it is temporary and that the residents are still comparing how the route feels when the bench is occupied. The resident asks whether the marked route means people cannot stop beside the seat.
 
 **DEVIKA:** No. It means the path should remain passable. People can pause beside the bench as long as they are not blocking someone who needs to get through.
@@ -692,8 +667,6 @@ Ananya agrees. The trial has to be understandable to someone who arrives halfway
 
 The resident thanks them and leaves. The conversation returns to the trial, but the point has changed slightly. The layout is not only being tested by the people who planned it. It is being used by people who may never speak at a meeting.
 
-
-
 As the afternoon thins out, people leave when they need to. The scene does not hold everyone for a formal closing or imply that attendance is a measure of support. If Ananya and Devika are both present, Ananya folds the sketchbook and says, "I thought more people would stay until the end." Devika answers, "They had other things to do." If Meera is also present, she puts the camera away and adds, "People came when they could. Some stayed for a few minutes; others left before the discussion finished. That's useful information too." If only one or two residents are available, retain only the dialogue supported by those present; never force the full trio into the scene.
 
 Ananya admits she had imagined a clearer ending. Devika points out that the arrangement was meant to be tested, not performed. Meera says a place can be used by people who never meet each other. The residents do not treat the people who left early as uninterested, and they do not treat the people who stayed as having more authority. The trial has produced observations, not a vote.
@@ -703,8 +676,6 @@ If Candy asks whether they should repeat the trial, Ananya says perhaps in a sma
 They agree that the next step does not need to be another gathering. The residents can let the arrangement settle and respond if something practical changes. Nobody is appointed to manage it. The square returns to its ordinary rhythm, with each person continuing their separate plans.
 
 **Continuity:** The four trial outcomes remain distinct. The trial does not create a permanent bench position, maintenance rota, committee, recurring event or volunteer duty. Attendance is not treated as consent. The scene can run with one eligible resident or no named resident; the latter becomes a Candy-only use of the square with no invented dialogue.
-
-
 
 ### C2-13 — What people did while you were elsewhere
 
@@ -861,7 +832,6 @@ He returns to his paper. I leave him to it and step into the veranda. The lane h
 
 The observation remains small. It has not become a complaint, a measurement or a decision. It gives the residents a reason to look again, and gives me a first glimpse of how differently a familiar place can be experienced.
 
-
 **Continuity and consequence:** Preserve the chosen response as a light narrative callback, not a gate on later scenes. Ajja's stated preference for the bench remains true regardless of Candy's choice. No branch should imply that Ajja witnessed the morning incident or that he has agreed to inspect the square. His optional lake walk is an invitation, not a mandatory follow-up.
 
 ---
@@ -900,7 +870,6 @@ The thought is small, but it lets me stay where I am for a little longer. I do n
 I consider whether the bench could move slightly. It might make the tree-side space feel less crowded, but it could also change how much shade reaches the seat. I do not know which trade-off would matter more at another hour. The square is too small to accommodate every use perfectly, but that does not mean every open patch needs a fixed purpose.
 
 I leave without deciding what should be moved. The residents may later choose to keep the edge clear, adjust the bench or leave the arrangement as it is. A quiet evening has given me another way to look at the space, not a final recommendation.
-
 
 **Continuity and consequence:** This is a Candy-only observation. It must not create a new seat, a designated waiting area or a new NPC encounter. The selected perspective may be recalled in later scenes, but it does not determine the residents' final arrangement.
 
@@ -1032,7 +1001,6 @@ A customer comes to the counter and asks for a tea parcel. Basavaraj turns to he
 As I leave, the road divides around a parked delivery vehicle. One person waits; another takes the wider side. Neither route is universally right. They make a small adjustment and continue.
 
 The town is beginning to feel less like a map I have to memorise and more like a set of places connected by reasons. I do not know every road yet. I know a little more about how to choose one.
-
 
 **Continuity and consequence:** The chosen response may be recalled if Candy later asks for directions, but it must not unlock or block destinations. Basavaraj's receipt sketch is an optional keepsake, not a required inventory item. Basavaraj is present only in the Tuesday-morning tea-stall window; do not reuse this conversation as proof that he is available at another time.
 
@@ -1257,7 +1225,6 @@ If Ananya is absent because Candy has not yet met her, the two drawings can be p
 
 The drawings stay in their sleeve. They are ready to be tested, not ready to be obeyed.
 
-
 **Continuity and consequence:** The chosen presentation style may be recalled when the residents review the trial. It must not determine which layout they choose. Ananya's professional preference remains distinct from the residents' decision, and Candy is never made the person who delivers or defends her proposal.
 
 ---
@@ -1315,7 +1282,6 @@ I remain by the board for another moment. The page cannot answer every question,
 
 As I leave the square, the page is still there for the next person who wants to understand what is happening.
 
-
 **Continuity and consequence:** Kavitha and Sandeep's note is a written contribution, not a meeting or a request for Candy to respond. Their absence must not be recorded as agreement or opposition. Do not create a group chat, new contact channel, coordinator, meeting obligation or volunteer duty from this scene.
 
 ---
@@ -1351,18 +1317,13 @@ A bus passes on the road beyond the lane. Its tyres send a brief hiss across the
 
 I think about the drawings Ananya showed me. A dry plan can show the width of a route and the position of a bench. It cannot show exactly how water will travel after a particular shower. Meera's photographs could record the wet patch, but a frame would only hold one moment. Neither would tell me where the water came from.
 
-
-
 At the entrance, I pause and look back. The wet patch has begun to shrink at the edges, though a narrow line of water still follows the shallow groove. By evening it may be gone. Tomorrow's rain, if there is any, may leave it somewhere else.
 
-For a moment I consider taking a photograph. My phone is already in my hand, but I put it away. A picture would preserve the dark paving and the little stream; it would not preserve the reason the passer-by waited or what the surface felt like beneath their shoes. I don't need to turn every thing I notice into evidence.
+My phone is already in my hand. I put it away; a picture would preserve the wet paving, not the passer-by's reason for waiting or the feel of the surface beneath their shoes.
 
 Nothing has been settled by this afternoon. The square continues around me: someone crosses near the wall, another pauses beneath the tree, and a child calls from somewhere beyond the green strip. I have learned only that rain changes a route temporarily, and noticing that difference does not tell me its cause.
 
-
-
 **Continuity and consequence:** This is a Candy-only observation. Do not insert Ajja, Meera or another named resident into the scene; their schedules do not establish a conversation here. Candy may remember the temporary route difference, but the scene cannot set a drainage fault, safety assessment, repair or bench-move decision. Any later technical follow-up must come from an appropriate source.
-
 
 ## C2-24 — The corner after school
 
@@ -1391,8 +1352,6 @@ The children have begun a new game. One uses the low wall as a starting line and
 
 The first child says the route is too long if they go behind the bench. The second says it is not a race if somebody has to stop whenever a person passes. They try a different arrangement: the tree stays the finish, but the route bends around the open patch. The child who wanted the shorter route tests it once, then changes the starting point so the others have enough room to turn.
 
-
-
 A smaller child comes back from the lane and watches for a moment without joining. One of the others notices and asks whether they want to play. The child nods, then points to the route around the bench and says they do not want to run. The first child says the game is a race. Another says they can do one round slowly and one quickly, but the child who suggested the change complains that it will take too long.
 
 They argue for a few seconds about whether walking counts. The smaller child starts to move away, and the others realise they have not actually explained the game. One of them demonstrates the route at a walking pace, stopping where the path meets the open patch. The new child follows, then changes the finish point so nobody has to cross the place where people are passing.
@@ -1401,22 +1360,13 @@ The first child still wants a race. They decide that the next round can be fast 
 
 The game has changed because another child wanted to join, but it has not become a lesson about inclusion. They are still trying to make the rules work for themselves. The game belongs to them, yet it has to fit around people passing through; they are not thinking about the temporary trial or the residents' drawings.
 
-
-
 That uncertainty feels different when I am standing here watching people use the space. On paper, the choices are a pair of drawings. Here, each choice is also somebody's pause, somebody's route home, a game that stops and starts, a person carrying something awkwardly.
 
 The square is shared by people whose needs change from one minute to the next. A child may want room to turn. Someone carrying groceries may need a wider passage. A person sitting on the bench may want shade without feeling in the way. Someone passing through may not want to stop at all.
 
-I stay a little longer. One child sits on the bench to retie a shoelace before rejoining the others. A person carrying a parcel waits for a clear moment near the tree; another crosses without stopping. The game shifts towards the wall and leaves the walking route open.
-
-
+I stay a little longer. The smaller child takes another turn at walking pace. The others still disagree about scoring, but leave the route open as they argue.
 
 The bench and open patch are used, then left clear. No single moment settles the layout: someone turning sideways does not make the bench wrong, just as a comfortable seat does not prove it right. I leave without taking a photograph or writing a report, carrying the afternoon as another part of the picture.
-
-
-
-
-
 
 **Continuity and consequence:** The scene must not ask a child to decide the layout or present one child's behaviour as the opinion of all children. Any spoken question from an unnamed child is incidental and must not become a named relationship, task or persistent character flag. Candy's chosen observation is a perspective callback only; it does not appoint him to monitor the square.
 
@@ -1536,7 +1486,6 @@ Kabir nods and puts the spare building beside the model rather than attaching it
 Kiran checks the time and returns to his work. Before he leaves, he tells Kabir the route is clear enough for someone else to understand what he is testing. He does not call it finished or offer to redraw it.
 
 When Kiran has gone, Kabir holds the bus above the road and checks the turn from a slightly different angle. The model remains his. Kiran has not become its co-owner, and Candy has not been asked to settle the design. Kabir has found a visible next version without being pushed to call it final.
-
 
 **Continuity and consequence:** Preserve the selected response as a light callback to Kabir's model-building, not as a score or adult approval. Kabir's choices remain his. Kiran can offer questions during this scheduled Wednesday-evening visit, but do not make him the model's designer or use this scene to claim that a cardboard layout validates a real-world path.
 
@@ -1972,7 +1921,6 @@ I leave the question open. The trial may reveal something nobody thought to ask 
 
 Tomorrow is not a launch, a performance or a vote. It is an ordinary day on which the residents will pay attention to a place they already use.
 
-
 **Continuity and consequence:** This is a Candy-only preparation beat. It must not set attendance, observation or volunteer flags. The selected intention is a light callback, not a task tracker. The Saturday trial proceeds whether Candy attends or not.
 
 ---
@@ -2038,7 +1986,6 @@ He puts the phone face down and returns to the rolled drawing.
 
 He has experience with building work, but that does not make him the inspector for every shared place in town. If he accepts a task, he wants to know exactly what it includes and who has agreed to it. He does not ask me to check the square or follow up on the report. The concern has been described and passed on; it has not become a repair, a safety certificate or a maintenance rota.
 
-
 He tells me about a small consultancy job where a drawing showed enough clearance for a doorway, but the first visit revealed that people carrying equipment had to turn awkwardly around a cabinet. The measurements were not wrong. They simply had not answered the question about how the room would be used.
 
 **KIRAN:** We changed the layout after seeing the route in person. Nobody had made a mistake. We had only been looking at one part of the problem.
@@ -2046,8 +1993,6 @@ He tells me about a small consultancy job where a drawing showed enough clearanc
 **CANDY:** So you have to know what the picture can answer before you decide what it means.
 
 **KIRAN:** Yes. And sometimes the honest answer is that it gives us the next question, not the conclusion.
-
-
 
 I ask whether he ever misses the days when he could simply fix something without explaining the limits first.
 
@@ -2149,7 +2094,6 @@ She says her group can keep the current version for one more full rehearsal and 
 Tara takes her phone from her bag, checks that the rehearsal note is still saved, then puts it away without replaying the recording. The group has already heard both versions together and kept the one they can work with for now. She will bring that version to the next rehearsal, listen for the transition in context and make another change only if the group finds a specific problem. She does not need another round of private edits before they have played it together again.
 
 The residents' observation is still one observation. Tara's rehearsal decision is one current version, not a permanent answer. Both can be useful without becoming a verdict.
-
 
 **Continuity and consequence:** Tara's rehearsal decision belongs to her and her group. The scene must not make her responsible for the square or imply that her music-group members attended the trial. The selected response can be recalled in a later rehearsal conversation, but no permanent rehearsal version or neighbourhood decision is locked by Candy's advice.
 
@@ -2434,7 +2378,6 @@ I ask whether she has to check these things herself.
 
 She puts the phone aside and returns to the pots. The folder stays open, but the drawings remain inside it.
 
-
 **DEEPA:** The square gets a lot of sun after eleven. People think the tree is enough shade, but the bench is on the wrong side once the light moves.
 
 She is not talking about a design drawing. She has noticed the light changing across the place at different times, and she has seen people pause near the tree rather than use the bench. She says the shade is not a fixed object. The tree gives one kind of shelter in the morning; later, the shadow moves and the ground near the trunk can become crowded.
@@ -2444,7 +2387,6 @@ She is not talking about a design drawing. She has noticed the light changing ac
 **DEEPA:** Maybe. But plants need care, and people need room. I don't want to turn the place into a garden that nobody can walk through.
 
 She points to the two pots. One would tolerate more sun than the other, but neither is suited to being left in a place where people might knock it over. She says a plant can make a corner pleasant, but it can also narrow a route if it is placed without thinking about how people pass.
-
 
 She says she enjoys looking after plants at home because she can see when they need water and move them if the light changes. A shared space is different. If she brings a plant there, someone else may have to notice when it dries out. She does not want a kind offer to become a silent obligation.
 
@@ -2489,7 +2431,6 @@ She says she likes a place that gives people a few choices without telling them 
 She puts the folder away from the edge of the table and takes a sip from the tumbler. The school work is not finished, and neither is the question about the square. She does not look troubled by that. Some things need another conversation; others need to remain undecided until the people involved are ready.
 
 I look at the two pots beside the veranda wall. One catches more light than the other. Deepa turns the smaller one slightly, then leaves it where it is. She has noticed what it needs without deciding that every corner must be filled.
-
 
 **Continuity and consequence:** Deepa's perspective is part of the mainline route. It does not create a gardening rota, assign her maintenance of the square or guarantee that a plant will be donated. Any later reference to a cutting requires a separate explicit offer and acceptance. Kabir's model and the children's use of the square remain distinct from adult layout decisions.
 
@@ -2754,8 +2695,6 @@ She turns the page towards him and asks what he would need to know before decidi
 
 Sandeep says he can understand that. A route plan is useful until the road changes; then the person looking at the road has to tell him what the plan missed. Kavitha says the comparison is not perfect, but she lets him have it. He smiles and returns to his tea.
 
-
-
 Kavitha turns the page back towards herself and moves the student's photograph ahead of the textbook diagram. She circles the question in the margin, leaving room for the class to challenge the example rather than treating it as a finished explanation. Sandeep moves his tea away from the papers.
 
 Sandeep's phone lights again. He reads the message, types a short reply and puts it face down. He says his work has been like that all week: a quiet hour can become busy without warning, and a free evening can disappear if something needs his attention. He does not want to say yes to a meeting and then cancel at the last minute.
@@ -2769,7 +2708,6 @@ They agree that a short note is enough. It will say that they could not attend, 
 Kavitha writes the note while Sandeep checks the wording. He removes a sentence that sounds as if they are requesting an exception from a rota. No rota exists, and they are not asking to be excused from one. They add that the trial can continue while they are busy, and that they would like the notice to explain the temporary bench position and the route that should remain clear.
 
 They compare their note with the trial notice. One explains what is being tested; the other explains their availability. Neither document claims that every household has agreed. They do not ask Candy to carry it or explain it. The conversation ends because they have other things to do, not because they have settled the residents' decision.
-
 
 **Continuity and consequence:** This scene establishes the source of the note later seen in C2-25. It does not create a group chat, meeting, coordinator or volunteer duty. Their absence is neither approval nor opposition. Candy is not asked to deliver the note.
 
@@ -2877,7 +2815,6 @@ I look once more at the client's room in the top photograph. The chair is no lon
 She returns the folder to the table and reaches for her water. The call has not changed the client's next step, and our conversation has not created a job for either of us. I leave with the small thought that my own room does not need to be finished before it can feel like mine.
 
 **Continuity:** This is a follow-up to Ananya's client discussion in C2-51, not a second shared-square design scene. The client remains unnamed. The client has tried one reversible furniture adjustment; no purchase, final design approval or additional contract is implied. Ananya retains ownership of her professional recommendation, and Candy is not made her assistant or client. The brief personal exchange about Candy's room is not a design consultation, room-customisation system or new task; it does not require a later follow-up or flag.
-
 
 ## C2-47 — The photograph that stays in the folder
 
@@ -3249,7 +3186,6 @@ She takes the folded list from her purse and checks it. One item is still missin
 **AJJI:** We can manage without it today.
 
 The list goes back into the purse. The visit has not changed her routine or made me responsible for it. I have simply seen how much of her ordinary knowledge lives in small decisions she makes without announcing them. I also know two names now that I used to pass without noticing: Ramesh, who remembers the produce by the batch, and Leela, who knows how much Ajji will actually use.
-
 
 **Continuity and consequence:** Ajji's market familiarity is shown through existing recurring vendors Ramesh and Leela, without inventing a new business or permanent shopping schedule. Candy's purchase choice may be recalled in a later meal scene only if that item is actually used. Do not create a chore, household-duty flag or new recurring market event from this encounter. The scene is a shared outing, not a test of whether Candy remembers childhood details.
 
@@ -3634,7 +3570,6 @@ I take the packet of biscuits and move towards the door. Behind me, Kavya sets t
 
 ---
 
-
 ## C2-55 — The walk that can turn back early
 
 **Provisional window:** Friday 19 June, afternoon.  
@@ -3825,7 +3760,6 @@ I say I will. Outside, the lane looks the same as it did when I entered, but I k
 
 ---
 
-
 ### Optional alternate morning route — not an additional mandatory stop
 
 ## C2-57 — A call that isn't a report
@@ -3864,7 +3798,6 @@ If Candy's opening motivation flag is present, use exactly one of the following 
 - If `stay-motivation-rhythm`: **CANDY:** I wanted a few ordinary weeks without planning every day around the visit. I am still settling in, but the days are beginning to feel less like an itinerary. **AMMA:** Good. You don't have to make them prove anything.
 
 If the flag is absent on an older save, omit this callback. Never infer a motivation from later behaviour or from a missed scene.
-
 
 Nandini asks whether the neighbourhood has changed or whether Candy is only noticing it because he has more time.
 
@@ -3997,7 +3930,6 @@ I ask what they are having for dinner. Amma turns the camera briefly towards the
 I tell them Ajji is doing something in the kitchen too. Amma says to give her a greeting, then corrects herself and says not to interrupt if she is busy. I can tell her later.
 
 The call ends with no new plan. I put the phone down and listen to the house. Ajji is still in the kitchen. Ajja is on the veranda. The distance between the two homes remains, but it no longer feels like something I have to explain away. I can miss one place while being present in another.
-
 
 **Continuity:** This is a one-time mainline family conversation, separate from the optional multi-stage calls. It does not set any optional call-stage flags, promise a family visit date, or assume Appa joined. Amma and Nandini retain their own independent plans. The later Chapter Four visit remains subject to its established schedule and is not guaranteed by this conversation.
 
@@ -4419,7 +4351,6 @@ She puts the sheet beneath her notebook instead of throwing it away.
 
 **Continuity:** This is Isha's independent college work, not a continuation of the neighbourhood notice. If C2-22 was seen, it may inform her thinking about first impressions, but the assignments remain distinct. Isha owns the design and final submission. No new deadline or academic outcome is fixed.
 
-
 ## C2-61 — The town between showers
 
 **Provisional window:** Wednesday 17 June, evening.  
@@ -4728,13 +4659,6 @@ Chapter Two is not ready to call playable until:
 - Actual playtime is measured in a real playthrough before any duration claim is made.
 
 **Production note:** This is a substantial script draft. It is not an assertion that Chapter Two has been implemented or that the dates are final. The next task is to reconcile every proposed availability window against the live schedules, resolve collisions, then implement a small playable slice with tests before expanding the rest.
-
-
-
-
-
-
-
 
 ## Chapter Two route-count contract — 28 December 2026
 
@@ -5069,7 +4993,6 @@ I put the phone down before the conversation turns into another round of teasing
 This is a single closing acknowledgement, not a branching decision or an additional major player choice. It completes Chapter Two without awarding a relationship change or implying that every optional encounter happened.
 
 **Continuity:** C2-14 is a date-boundary transition that occurs once the world moves beyond Sunday 28 June 2026. It does not consume another daily period. The shared-space reflection must follow the flags actually recorded. Personal callbacks for Meera, Devika and Ananya appear only when the relevant acquaintance and arc flags are present. Do not claim Candy attended an optional scene or witnessed an outcome that was not recorded.
-
 
 ## Current Chapter Two route-count status — 28 December 2026
 
