@@ -68,6 +68,8 @@ test('workspace is integrated with current computer apps, personal content and s
   assert.ok(main.includes("id: 'email', title: 'EMAIL'"));
   assert.ok(main.includes("renderComputerEmail(content)"));
   assert.ok(main.includes("openComputerApp('email', item.id.slice('email:'.length))"));
+  assert.ok(main.includes("activeComputerMailFolder = targetMail.folder"));
+  assert.ok(main.includes("email => ({ ...email, unread: false })"));
   assert.ok(main.includes("getComputerEmails(state.flags)"));
   assert.ok(main.includes("flag.startsWith('computer-email-state:')"));
   assert.ok(main.includes("'workspace' | 'projects' | 'freelance'"));
