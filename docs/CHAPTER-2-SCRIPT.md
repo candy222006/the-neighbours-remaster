@@ -5235,7 +5235,25 @@ Devika says the note should describe the limited change and leave the rest open.
 
 **MEERA, if present:** And if I take a picture, it will be a record of this afternoon, not proof that the arrangement works for everyone.
 
+One resident says they still prefer the earlier bench position because it caught the shade at a better time. They do not say the new position is unusable; they simply miss the old patch of shade. Another resident says the small shift has made the turn easier when two people approach from opposite sides. Both observations can be true without cancelling each other.
+
+Ananya asks whether the bench needs to move again today. Nobody thinks it does. The current position is usable, and another adjustment would only make it harder to understand what this first change has shown. They agree to leave it where it is for the next few ordinary days rather than keep moving it in response to each passing observation.
+
+Devika reads the note once more. She removes a phrase that sounds like the residents have approved a final layout and replaces it with a shorter description of the temporary arrangement. The wording does not promise that the bench will remain there permanently or that every concern has been addressed.
+
+**DEVIKA:** If someone reads this tomorrow, they should know what is happening today. They shouldn't think we've made a rule for the whole season.
+
+Meera says she will keep her photographs private unless she decides there is a reason to show them. She does not want people to feel watched while using the square. Ananya agrees that the trial should remain part of ordinary life, not become an event that people have to perform for.
+
+The resident who preferred the earlier shade looks at the bench again, then nods. They have not changed their preference, but they can accept leaving the current position in place for now. Nobody asks Candy to choose between them.
+
 **DEVIKA, if present:** That's enough for now. We don't need to write a conclusion before we've had time to use it.
+
+A resident asks whether the notice should say how long the arrangement will remain. Devika says a date would sound more certain than the group is. Ananya suggests leaving the wording open and changing it only when there is a real reason. Meera says that if the group records another view later, it should be clear that it belongs to a different day and not be blended into this one.
+
+If Kiran is known and present, he agrees that the report about the uneven paving should stay separate. The people responsible for the surface can decide whether an inspection is needed; the residents' layout discussion cannot answer that question. If Deepa is known and present, she says the open patch should remain available for different uses rather than being described as a children's area or a waiting area. The point is not to assign it a new purpose, but to leave room for people to use it differently.
+
+The group does not create a schedule for checking the square. They agree that anyone who notices a specific problem can raise it through the usual neighbourhood conversations. That is not the same as asking one person to watch the place or report back. The temporary arrangement can remain visible without turning into a responsibility that follows someone home.
 
 The conversation ends without a vote. The people who have work return to it; the others continue through the square. The next step is small enough that nobody needs to rearrange their week around it.
 
@@ -6690,6 +6708,12 @@ I sit down for a few minutes and read another page. I stop when I reach the end 
 There is no decision about the next month, no promise to come back on a certain date and no reason to make the small act larger than it is. I have made room for something I want to keep reading. That is enough for this morning.
 
 I leave the book on the shelf when I go downstairs. I do not carry it around as proof that the room has become mine, and I do not put it back in the drawer to remind myself that I am only visiting. It is a book I brought with me, and I can read it whenever I want.
+
+Later, when I pass the room again, I see the cover from the doorway. I do not stop to check whether it is still in the right place. It is where I left it. The small change has already become ordinary, which is probably why it feels different from unpacking everything at once.
+
+I think about how often I have treated a visit as something that has to be kept ready for departure. The suitcase stays easy to close, the drawer stays mostly empty and anything I might want later remains packed. There is nothing wrong with that when a visit is short. But this one has lasted long enough for me to find a few things I want within reach.
+
+I still don't know what the next month will look like. I don't need to decide it because I moved one book.
 
 The distinction is small, but it feels honest. I can be comfortable here without making a decision about the future. The house does not ask me to define what the next month will look like. For now, the book has a place, and I have a morning.
 
