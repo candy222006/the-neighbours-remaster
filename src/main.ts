@@ -23,7 +23,7 @@ import { createPhoneReminder, deletePhoneReminder, getDuePhoneReminders, getPhon
 import { getDailySocialExchange } from './world/social-dialogue';
 import { canJoinAmbientConversation, resolveAmbientSocialConversation, resolveAmbientSocialConversationsForWindow } from './world/ambient-social';
 import { emptySocialMemoryState, normalizeSocialMemoryState, rememberSocialConversation, type SocialMemoryState } from './world/social-memory';
-import { copyForwardSaveSlots } from './world/save-slots';
+import { copyForwardSaveSlots, writeSaveSlot } from './world/save-slots';
 import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlaceReturnCallback, recordPublicPlaceVisit, type PublicPlaceId } from './world/public-place-visits';
 import { getPublicPlaceCrowdSummary } from './world/public-place-crowds';
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
@@ -2406,19 +2406,30 @@ function startDialogueText(text: string, beatId: string): void {
   typingTimer = window.setTimeout(revealNext, delays[textSpeed]);
 }
 
-function save(quiet = false): void {
+function save(quiet = false): boolean {
   try {
     state.version = 11;
     state.savedAt = Date.now();
     state.activeNeighbourVisit = getNeighbourHomeVisitSnapshot(activeNeighbourVisit);
-    localStorage.setItem(slotStorageKey(activeSlotId), JSON.stringify(state));
-    localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
+    const stored = writeSaveSlot(
+      localStorage,
+      slotStorageKey(activeSlotId),
+      ACTIVE_SLOT_KEY,
+      activeSlotId,
+      JSON.stringify(state)
+    );
+    if (!stored) {
+      if (!quiet) toast('Saving is unavailable in this browser.');
+      return false;
+    }
     $('#active-slot-indicator').textContent = activeSlotId.toUpperCase();
     $('#settings-slot-note').textContent = 'ACTIVE SAVE · ' + activeSlotId.toUpperCase();
     $('#progress').textContent = 'AUTOSAVE ON · ' + activeSlotId.toUpperCase();
     if (!quiet) toast('Saved to ' + activeSlotId.toUpperCase() + '.');
+    return true;
   } catch {
     if (!quiet) toast('Saving is unavailable in this browser.');
+    return false;
   }
 }
 
@@ -2556,39 +2567,59 @@ function load(): boolean {
   try {
     const storedActive = localStorage.getItem(ACTIVE_SLOT_KEY);
     if (isValidSlotId(storedActive)) activeSlotId = storedActive;
-    copyForwardSaveSlots(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES);
-    const legacy = LEGACY_SAVE_KEYS.map(key => localStorage.getItem(key)).find((value): value is string => !!value);
-    if (legacy && !localStorage.getItem(slotStorageKey('slot-1'))) {
-      localStorage.setItem(slotStorageKey('slot-1'), legacy);
+    try {
+      copyForwardSaveSlots(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES);
+    } catch {
+      // Loading can still use an older namespace directly if migration writes are blocked.
     }
-    let raw = localStorage.getItem(slotStorageKey(activeSlotId));
 
-    if (!raw) {
-      for (const id of slotIds) {
-        const candidate = localStorage.getItem(slotStorageKey(id));
-        if (candidate) {
+    const orderedSlotIds = [activeSlotId, ...slotIds.filter(id => id !== activeSlotId)];
+    for (const id of orderedSlotIds) {
+      const candidate = localStorage.getItem(slotStorageKey(id));
+      if (candidate && restoreSave(candidate)) {
+        activeSlotId = id;
+        save(true);
+        return true;
+      }
+    }
+
+    // If copying an older slot namespace failed (for example, storage is full),
+    // restore its contents directly instead of making migration a load prerequisite.
+    for (const prefix of PREVIOUS_SLOT_KEY_PREFIXES) {
+      for (const id of orderedSlotIds) {
+        const candidate = localStorage.getItem(prefix + id);
+        if (candidate && restoreSave(candidate)) {
           activeSlotId = id;
-          raw = candidate;
-          break;
+          save(true);
+          return true;
         }
       }
     }
-    if (!raw || !restoreSave(raw)) return false;
-    localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
-    save(true);
-    return true;
+
+    // A malformed newer legacy key must not hide an older valid legacy save.
+    for (const key of LEGACY_SAVE_KEYS) {
+      const candidate = localStorage.getItem(key);
+      if (candidate && restoreSave(candidate)) {
+        activeSlotId = 'slot-1';
+        save(true);
+        return true;
+      }
+    }
+    return false;
   } catch {
     return false;
   }
 }
 
-type SaveSlotDetails = { summary: string; updated: string };
+type SaveSlotDetails = { summary: string; updated: string; unreadable?: boolean };
 function getSaveSlotDetails(id: string): SaveSlotDetails | null {
-  const raw = localStorage.getItem(slotStorageKey(id));
-  if (!raw) return null;
   try {
+    const raw = localStorage.getItem(slotStorageKey(id));
+    if (!raw) return null;
     const candidate = JSON.parse(raw) as Record<string, unknown>;
-    if (typeof candidate.beatId !== 'string' || !story[candidate.beatId]) return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE' };
+    if (typeof candidate.beatId !== 'string' || !story[candidate.beatId]) {
+      return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE', unreadable: true };
+    }
     let summary: string;
     if (candidate.mode === 'free-roam') {
       const world = reconcileWorldCalendar(normalizeWorldState(candidate.world));
@@ -2602,7 +2633,7 @@ function getSaveSlotDetails(id: string): SaveSlotDetails | null {
       : 'LEGACY SAVE';
     return { summary, updated };
   } catch {
-    return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE' };
+    return { summary: 'Save data could not be read.', updated: 'UNKNOWN DATE', unreadable: true };
   }
 }
 
@@ -2842,7 +2873,7 @@ function renderSaveSlots(): void {
     const name = document.createElement('strong');
     name.textContent = id.toUpperCase();
     const status = document.createElement('small');
-    status.textContent = current ? 'ACTIVE' : details ? 'SAVED' : 'EMPTY';
+    status.textContent = current ? 'ACTIVE' : details?.unreadable ? 'UNAVAILABLE' : details ? 'SAVED' : 'EMPTY';
     heading.append(name, status);
     const summary = document.createElement('p');
     summary.textContent = details ? details.summary : 'No story saved in this slot.';
@@ -2916,24 +2947,36 @@ function openSaveSlots(mode: SaveSlotMode): void {
 }
 
 function saveToSlot(id: string): void {
+  const previousSlotId = activeSlotId;
   activeSlotId = id;
-  save(true);
+  if (!save(true)) {
+    activeSlotId = previousSlotId;
+    toast('Could not save there. Your previous active slot is unchanged.');
+    return;
+  }
   $('#save-slots-modal').hidden = true;
   toast('Current story saved to ' + id.toUpperCase() + '.');
 }
 
 function loadSlot(id: string): void {
-  const raw = localStorage.getItem(slotStorageKey(id));
+  let raw: string | null;
+  try {
+    raw = localStorage.getItem(slotStorageKey(id));
+  } catch {
+    toast('That save slot could not be read in this browser.');
+    return;
+  }
   if (!raw || !restoreSave(raw)) {
     toast('That save slot could not be loaded.');
     return;
   }
   activeSlotId = id;
-  localStorage.setItem(ACTIVE_SLOT_KEY, activeSlotId);
-  save(true);
+  const refreshed = save(true);
   $('#save-slots-modal').hidden = true;
   begin(true);
-  toast('Loaded ' + id.toUpperCase() + '.');
+  toast(refreshed
+    ? 'Loaded ' + id.toUpperCase() + '.'
+    : 'Loaded ' + id.toUpperCase() + ', but autosaving is unavailable in this browser.');
 }
 
 function startNewGameInSlot(id: string): void {
@@ -2943,10 +2986,12 @@ function startNewGameInSlot(id: string): void {
   selectedHomeHotspot = null;
   $('#home-exploration-modal').hidden = true;
   state = freshState();
-  save(true);
+  const stored = save(true);
   $('#save-slots-modal').hidden = true;
   begin(true);
-  toast('New story started in ' + id.toUpperCase() + '.');
+  toast(stored
+    ? 'New story started in ' + id.toUpperCase() + '.'
+    : 'New story started, but it could not be saved in this browser.');
 }
 
 function relationshipLabel(key: CharacterKey): string {

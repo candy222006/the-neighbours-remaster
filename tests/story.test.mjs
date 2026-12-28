@@ -681,7 +681,7 @@ test('save system migrates previous versions and older slots to version eleven',
   assert.match(source, /PREVIOUS_SLOT_KEY_PREFIXES/);
   assert.match(source, /copyForwardSaveSlots\(localStorage, slotIds, SLOT_KEY_PREFIX, PREVIOUS_SLOT_KEY_PREFIXES\)/);
   assert.match(source, /const SLOT_COUNT = 5/);
-  assert.match(source, /legacy && !localStorage\.getItem\(slotStorageKey\('slot-1'\)\)/);
+  assert.match(source, /for \(const key of LEGACY_SAVE_KEYS\)/);
   assert.match(source, /version: 11/);
   assert.match(source, /readMessages: Array\.isArray\(candidate\.readMessages\)/);
   assert.match(source, /readBeats: Array\.isArray\(candidate\.readBeats\)/);
@@ -765,7 +765,7 @@ test('five save slots can load, copy current progress and require confirmation b
   assert.match(main, /function startNewGameInSlot\(id: string\)/);
   assert.match(main, /CONFIRM OVERWRITE/);
   assert.match(main, /CONFIRM SAVE HERE/);
-  assert.match(main, /localStorage\.setItem\(ACTIVE_SLOT_KEY, activeSlotId\)/);
+  assert.match(main, /writeSaveSlot\(\s*localStorage,\s*slotStorageKey\(activeSlotId\),\s*ACTIVE_SLOT_KEY,\s*activeSlotId,/);
   assert.match(main, /id="save-slots-modal"/);
   assert.match(main, /id="save-slot-list"/);
   assert.match(main, /id="save-slots-button"/);
@@ -774,7 +774,7 @@ test('five save slots can load, copy current progress and require confirmation b
 
 test('autosave writes the active slot after choices, activities and completed dialogue', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
-  assert.match(main, /localStorage\.setItem\(slotStorageKey\(activeSlotId\), JSON\.stringify\(state\)\)/);
+  assert.match(main, /writeSaveSlot\([\s\S]*JSON\.stringify\(state\)/);
   assert.match(main, /function finishDialogueText\(\): void/);
   assert.match(main, /save\(true\)/);
   assert.match(main, /state\.savedAt = Date\.now\(\)/);
