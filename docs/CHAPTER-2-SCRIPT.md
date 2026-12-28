@@ -3652,10 +3652,6 @@ I ask whether she could have promised to keep the buns aside.
 
 **KAVYA:** I could say the words. Then I'd have to remember who asked, how many, when they're coming and whether the batch is ready. If I promise too much, I spend the afternoon managing promises instead of baking.
 
-She says she used to treat every request as a reason to make a little more. A person asked for an extra packet, so she added it. Someone said they might return, so she kept a tray near the counter. By closing time, she sometimes had food that was still perfectly good but no longer at the quality she wanted to sell. The waste was not always large, but it accumulated: ingredients, time, packaging and the attention she had spent keeping track of what she had told people.
-
-**KAVYA:** I thought being helpful meant saying yes quickly. Now I think it means telling people what I can actually do.
-
 She checks the dough. It has begun to rise, but it needs more time. She does not press it down or rush the next step because a customer may return. The batch has its own timing, and the oven has other work to do before it can take the buns.
 
 I ask whether she ever gets the quantity exactly right.
@@ -3675,8 +3671,6 @@ She sets the bun on a small plate and turns it once, checking the underside as w
 **KAVYA:** Not every piece. I check enough to know whether the oven is behaving the way I expected.
 
 She says the written recipe gives her a starting point, but the room temperature, the dough and the oven do not behave exactly the same every day. If she follows the timer without looking, she can get a tray that is technically finished but not the texture she wanted. She has learned to notice the smell before the colour gets too dark, and to check the centre rather than trusting the surface.
-
-She remembers a morning when she took a tray out because the tops looked right. The outside had browned evenly, but the middle was still heavier than she wanted. She could have sold them, and most customers probably would not have complained. She kept them for the household instead and adjusted the next batch. It was frustrating to lose the time, but she would rather know why the result was wrong than repeat it because the tray looked good from the front.
 
 **KAVYA:** A recipe helps me repeat something. It doesn't do the looking for me.
 
@@ -3715,8 +3709,6 @@ The customer nods and returns to the shelter. Kavya does not keep looking at the
 I ask whether the rain usually brings more people into the bakery.
 
 **KAVYA:** Sometimes. Some people come in because they were already nearby. Others wait until it passes. One shower isn't a forecast.
-
-She says the same thing happens with the buns. A customer asking for them is useful information, but it does not tell her how many people will return. The rain might bring someone in for tea and send another person home without stopping. She can notice the pattern after the day has passed; she cannot bake for a crowd she has only imagined.
 
 A few minutes later, the customer under the awning checks the road and decides to leave before the rain becomes heavier again. She waves through the glass. Kavya raises a hand in reply, then returns to the oven. The batch is still rising. Nobody has been disappointed by a promise she never made.
 
