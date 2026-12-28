@@ -1346,3 +1346,10 @@ Removed the immediately repeated statement that Candy and Rohan do not turn the 
 - Removed 3,995 characters of repeated explanation around the same drawing-versus-lived-use distinction and the trial's purpose. Preserved the domestic table/children context and shifting family travel plan; both approach views and their distinct first impressions; Ananya's explicit recommendation and shade trade-off; her client-room analogy; the tracing-paper test; the two practical questions; and the instruction not to stage or repeat people's movements.
 - Kept Ananya's authorship of her recommendation, the residents' decision authority, the absent/unknown Ananya fallback and the boundary that Candy does not carry or defend her proposal. No new choice, cast, location, schedule, flag, task, system or responsibility.
 - Screenplay commit: `ced1d97adad0f1e6c4b8e1f4d898d508cb6a5766`. Exact-head parser and CI verification pending.
+
+
+## C2-61 photo-essay sequencing consolidation — 28 December 2026
+
+- Removed 866 characters of repeated sequence reshuffling and repeated reassurance that the personal project has no client/deadline/public obligation. Preserved the actual creative progression: the town-after-rain subject, Meera's distinction between square documentation and personal work, the bus-shelter/footbridge contrast, the loose sequence, the rejected tea-stall image, the non-chronological/no-causation boundary, Candy's observation that a gap can be intentional, and Meera's unresolved but self-directed next step.
+- Meera retains full authorship of the images, title and sequence. Candy's comment remains an observation, not a design decision. No new choice, cast, location, schedule, flag, task, system or obligation.
+- Screenplay commit: `258847b7aa41824fc615eb9a18be257b7a598854`. Exact-head parser and CI verification pending.
