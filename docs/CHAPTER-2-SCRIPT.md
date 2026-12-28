@@ -2951,6 +2951,26 @@ She taps the rhythm once, marking the end of the phrase and the place where the 
 
 Tara considers that, then writes a short question in the folder: *Can you hear the next entrance clearly?* Beneath it she adds: *Try both in the full arrangement before choosing.*
 
+She puts the phone down and taps the rhythm against the table, this time without playing either recording. The phrase before the transition comes easily. She hums it once, then repeats it with a small change in emphasis.
+
+**TARA:** This part is fine. I like this part.
+
+**CANDY:** You sound more certain about it.
+
+**TARA:** Because I know what I want it to do. I want it to feel like the whole group is moving together, not like everyone is waiting for me to tell them when to start.
+
+She says she joined the group because she liked the feeling of several people finding the same rhythm. She enjoys getting a difficult passage right, and she still likes the little satisfaction of being the person who notices a mistake first. But if she spends all her time correcting the transition, she misses the part she joined for.
+
+**TARA:** I like getting it right. I also like playing it. Sometimes I forget those are meant to happen in the same room.
+
+She tries the phrase again, softer this time. It is not a performance and she does not ask me to judge it. She seems pleased simply to hear the part without stopping halfway through to inspect the pause.
+
+**CANDY:** That sounded like you were enjoying it again.
+
+**TARA:** Don't make a big thing of it. I might become unbearable.
+
+She grins and puts the phone away. The next rehearsal can answer the question about the transition. For now, she has remembered that the music is more than the problem she has been trying to fix.
+
 **TARA:** That's better than asking which one they like. At least then we're listening for the same thing.
 
 She says she wants to be able to bring an idea she cares about and still let someone else have a better one. If the group finds a stronger transition, she wants that to be because they have heard what it does, not because she has spent the most time defending it.
