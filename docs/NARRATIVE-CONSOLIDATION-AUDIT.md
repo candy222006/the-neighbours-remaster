@@ -1,3 +1,20 @@
+## Chapter Two editorial continuity pass — 28 December 2026
+
+Latest screenplay checkpoint: `952d3226200535b600fdf783beca1e71a231c079`, PR #283. Verify game run **#2847** passed: story/relationship validation, **711/711 tests**, TypeScript checking and Vite production build all succeeded. The build's large-chunk warning is non-fatal.
+
+The exact parser reports **56,187 shortest / 56,248 representative / 56,375 longest** player-facing words across 40 required entries and seven major choices. It excludes 15 first-meeting recovery blocks / 866 author-only words and one household-memory catalogue / 40 author-only words. At 240 WPM the shortest estimate is about 3 h 54 min, **15,813 words below** the 72,000-word lower target. This is a selected-path screenplay estimate under full-attendance/full-cast assumptions, not measured runtime or proof of full runtime integration. Raw screenplay inventory: **83,391 words across 42 top-level sections**, including all branches and author-facing material.
+
+### Edits in this pass
+- C2-23: removed a duplicated second ending from the rainy-path observation; the scene remains Candy-only.
+- C2-42: removed the earlier, repeated explanation of the student drawings while retaining the later, more detailed discussion of what the drawings can and cannot establish.
+- C2-37: made the rehearsal payoff more concrete. Tara's group tests the longer and shorter transitions in context and discovers that each works under different musical conditions. The group keeps a flexible working version; Tara and her group retain authorship.
+- C2-15 and C2-32: refined Ajja's dialogue to sound more ordinary and specific, in line with the character voice guide.
+- Previous verified corrections remain: C2-45's repeated lesson-photo explanation was trimmed; C2-57's premature duplicated call ending was removed.
+
+No major choice, scene window, cast member, location, flag, schedule, system or Candy responsibility changed. Chapter Two remains the only active story chapter; no Chapter Three or systems work was started. No runtime integration, Android build, APK, device test or timed playthrough is claimed.
+
+---
+
 ## Chapter Three consolidation and schedule reconciliation — 27 December 2026
 
 Chapter Three's master screenplay now contains approximately **17,628 words** by mechanical count. The 13 designated main-story scene sections contain approximately **11,000 words** by the same count. These are all-branch screenplay counts including choice text and stage directions, not a player-facing shortest-route count or playtime result.
