@@ -6,7 +6,7 @@ PR #296, [Add invitation-gated family video-call scenes and call presentation](h
 
 PR #297, [Add a phone home screen and app launcher](https://github.com/candy222006/the-neighbours-remaster/pull/297), is merged to `main` as `90ff33bf86ce01ad82b3915b8aaa1ff55489cb83`. Exact-head Verify run #52208405087 passed all 588 automated tests, story/relationship validation, TypeScript checking and production build. The phone now opens to a responsive home screen with a launcher for all ten existing apps, a persistent HOME tab and day/period display sourced from the shared world clock. Opening from the top bar or bedroom hotspot starts at HOME; app tiles and tabs route to existing views without introducing duplicate state. No manual gameplay or Android-device test is claimed.
 
-Next technical phone slice: add state-derived per-app unread/reminder indicators to the launcher, reusing the existing message, post, family-check-in and reminder counts without introducing duplicate persisted state. New authored social/call content remains Avi-owned.
+PR #298, [Add state-derived indicators to phone app launcher](https://github.com/candy222006/the-neighbours-remaster/pull/298), implements the next technical phone slice on `mira/phase4-phone-app-indicators`: per-app counts for unread group messages, private/family messages, unseen neighbourhood posts, due calendar reminders and the combined Alerts inbox. The existing top-level phone badge now shares the same derived count helper; no duplicate state or save-schema changes are introduced. Exact-head CI is pending; no manual gameplay or Android-device test is claimed. New authored social/call content remains Avi-owned.
 
 ## Phase 4 — complete immediate-family call coverage merged (28 December 2026)
 

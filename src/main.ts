@@ -297,13 +297,23 @@ function currentPhoneReminderPeriod(): Exclude<PhoneReminderPeriod, 'ANYTIME'> {
   return currentWorldPeriod(state.world);
 }
 
+function getPhoneAppIndicatorCounts(): { messages: number; private: number; feed: number; calendar: number; notifications: number } {
+  const messages = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
+  const privateThreads = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
+  const posts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
+  const familyCheckIns = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => !state.readMessages.includes(message.id)).length;
+  const reminders = getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod()).length;
+  return {
+    messages,
+    private: privateThreads + familyCheckIns,
+    feed: posts,
+    calendar: reminders,
+    notifications: messages + privateThreads + familyCheckIns + posts + reminders
+  };
+}
+
 function updatePhoneBadge(): void {
-  const unreadGroup = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
-  const unreadPrivate = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
-  const unseenPosts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
-  const unreadFamily = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => !state.readMessages.includes(message.id)).length;
-  const dueReminders = getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod()).length;
-  const unread = unreadGroup + unreadPrivate + unseenPosts + unreadFamily + dueReminders;
+  const unread = getPhoneAppIndicatorCounts().notifications;
   const badge = $('#phone-unread');
   badge.hidden = unread === 0;
   badge.textContent = unread > 9 ? '9+' : String(unread);
@@ -362,17 +372,18 @@ function renderPhoneHome(): void {
   heading.append(title, clock);
   container.append(heading);
 
+  const indicators = getPhoneAppIndicatorCounts();
   const apps = [
-    { id: 'messages', title: 'Messages', detail: 'Neighbourhood group chat', icon: '✉' },
-    { id: 'private', title: 'Private', detail: 'Family and neighbour threads', icon: '▣' },
-    { id: 'calls', title: 'Calls', detail: 'Family voice and story calls', icon: '☎' },
-    { id: 'feed', title: 'Neighbourhood', detail: 'Local posts and reactions', icon: '⌂' },
-    { id: 'contacts', title: 'Contacts', detail: 'People you have met', icon: '◉' },
-    { id: 'calendar', title: 'Calendar', detail: 'Town dates and reminders', icon: '▦' },
-    { id: 'notifications', title: 'Alerts', detail: 'Messages and story updates', icon: '!' },
-    { id: 'plans', title: 'My Plans', detail: 'Invitations and commitments', icon: '✓' },
-    { id: 'camera', title: 'Camera', detail: 'Save a moment from today', icon: '◎' },
-    { id: 'gallery', title: 'Gallery', detail: 'Your saved photo memories', icon: '▧' }
+    { id: 'messages', title: 'Messages', detail: 'Neighbourhood group chat', icon: '✉', count: indicators.messages },
+    { id: 'private', title: 'Private', detail: 'Family and neighbour threads', icon: '▣', count: indicators.private },
+    { id: 'calls', title: 'Calls', detail: 'Family voice and story calls', icon: '☎', count: 0 },
+    { id: 'feed', title: 'Neighbourhood', detail: 'Local posts and reactions', icon: '⌂', count: indicators.feed },
+    { id: 'contacts', title: 'Contacts', detail: 'People you have met', icon: '◉', count: 0 },
+    { id: 'calendar', title: 'Calendar', detail: 'Town dates and reminders', icon: '▦', count: indicators.calendar },
+    { id: 'notifications', title: 'Alerts', detail: 'Messages and story updates', icon: '!', count: indicators.notifications },
+    { id: 'plans', title: 'My Plans', detail: 'Invitations and commitments', icon: '✓', count: 0 },
+    { id: 'camera', title: 'Camera', detail: 'Save a moment from today', icon: '◎', count: 0 },
+    { id: 'gallery', title: 'Gallery', detail: 'Your saved photo memories', icon: '▧', count: 0 }
   ] as const;
   const grid = document.createElement('div');
   grid.className = 'phone-home-app-grid';
@@ -380,7 +391,8 @@ function renderPhoneHome(): void {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'phone-home-app';
-    button.setAttribute('aria-label', app.title + ': ' + app.detail);
+    const badgeLabel = app.count > 0 ? ', ' + app.count + ' items' : '';
+    button.setAttribute('aria-label', app.title + ': ' + app.detail + badgeLabel);
     const icon = document.createElement('span');
     icon.className = 'phone-home-app-icon';
     icon.setAttribute('aria-hidden', 'true');
@@ -390,6 +402,13 @@ function renderPhoneHome(): void {
     const appDetail = document.createElement('small');
     appDetail.textContent = app.detail;
     button.append(icon, appName, appDetail);
+    if (app.count > 0) {
+      const badge = document.createElement('span');
+      badge.className = 'phone-home-app-badge';
+      badge.textContent = app.count > 9 ? '9+' : String(app.count);
+      badge.setAttribute('aria-hidden', 'true');
+      button.append(badge);
+    }
     button.addEventListener('click', () => {
       activePhoneTab = app.id;
       renderPhone();

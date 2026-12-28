@@ -1197,3 +1197,8 @@
 .phone-home-app small{align-self:start;color:#aeb8aa;font-size:9px;line-height:1.35}
 @media(max-width:620px){.phone-home-app-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.phone-home-heading{align-items:flex-start}}
 @media(max-width:380px){.phone-home-app-grid{grid-template-columns:1fr}.phone-home-app{min-height:62px}.phone-home-heading{flex-direction:column}.phone-home-clock{justify-items:start}}
+
+
+/* Unread and due-item indicators on the phone launcher. */
+.phone-home-app{position:relative;padding-right:38px}
+.phone-home-app-badge{position:absolute;top:8px;right:8px;display:grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border:1px solid #f4d5b4;border-radius:999px;background:#a94e43;color:#fff7eb;font:700 10px/1 Arial,sans-serif;box-shadow:0 2px 8px #0005}
