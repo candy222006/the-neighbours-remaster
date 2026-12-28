@@ -941,3 +941,10 @@ C2-60 now includes Deepa, who is scheduled at Shetty home on Saturday morning. S
 ## Deepa's school-administrator role — C2-42 — 28 December 2026
 
 C2-42 now grounds Deepa's school work in her established role as a school administrator rather than implying that she is the classroom teacher. The student drawings come from a teacher-led classroom exercise and reach Deepa through the school office. She checks the permission sheet before allowing any work to be used outside the class, and the parent notice can proceed without the image while permission is confirmed. Deepa's square perspective remains her own observation; the children's drawings are neither a public survey nor a vote. No new named NPC, school location, event or task is created.
+
+
+## Chapter Two local voice and Isha–Tara friendship pass — 28 December 2026
+
+A light Kannada-English code-switching pass adds short, situational phrases across the fourteen-day chapter, with speakers varying naturally rather than using a fixed catchphrase. The phrases remain inside existing dialogue and do not change meaning, choices or relationship state.
+
+C2-60 now includes a brief text exchange between Isha and Tara about their separate creative work: Isha is testing the visual pause in her college page, while Tara is trying not to fill every pause in her music arrangement. It shows their established friendship without making them collaborators on a new project, adding a schedule, creating a task or introducing romance. Isha retains ownership of her coursework.
