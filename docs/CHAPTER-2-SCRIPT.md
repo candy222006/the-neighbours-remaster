@@ -2480,17 +2480,9 @@ She says she enjoys looking after plants at home because she can see when they n
 
 She asks whether I have noticed the shade myself. I say I have seen people stand beneath the tree, but I have not paid attention to how long they stay. Deepa listens without correcting me. She says the point is not to collect one perfect opinion. It is to remember that people use the same place differently.
 
-She says one child drew the bench but left the seat empty. When Deepa asked why, the child said they liked sitting there when a parent was nearby, but not when older children were playing around it. Deepa does not treat that as a rule about who may sit. It is one child's description of how the place feels at one time.
-
-**DEEPA:** If I tell the child what the bench is for, I might miss what they were trying to show me.
-
-I ask whether she would take the drawings to the residents. Deepa says only if the school and the children are comfortable with that. They are not public plans. She can talk about what she learned without showing anyone's work. A child's drawing can reveal a question adults have not thought to ask, but it cannot represent every child or decide the whole layout.
-
 She says the open patch may be useful precisely because it does not have a fixed purpose. The residents should be careful not to fill every empty space with an object just because they want the square to look finished.
 
 I ask whether she has a plant that could tolerate the changing light. She names a hardy option, then explains that the residents should decide where it would go and who can realistically care for it. She may offer a small cutting if the place and responsibility are clear, but she does not promise daily watering or ongoing maintenance.
-
-**DEEPA:** I can contribute something without becoming the person who has to keep it alive.
 
 She says she will come to the trial if her schedule allows, but she does not want to promise that she will stay the whole afternoon. She can use the square when she is there. That is different from being responsible for watching it.
 
@@ -4057,16 +4049,6 @@ They laugh, and the moment becomes easier without being dismissed. Amma says she
 **AMMA:** We'll be here when you come back. You don't have to keep proving you remember us while you're away.
 
 I look down at the phone. The call has not solved anything or made the distance disappear. It has made it possible to say that I miss them without treating the feeling as a reason to end the visit.
-
-Nandini asks whether I have found anything in the house that I had forgotten. I tell her about the cupboard and the fan. She says those are not discoveries; those are the house refusing to update its software.
-
-**CANDY:** Maybe it doesn't want an update.
-
-**NANDINI:** Then it can stop making that noise.
-
-Amma says she will tell Ajja about the fan, but only if he asks. She does not want him opening the cover tonight because someone mentioned a sound over a video call. The conversation has moved back to ordinary things, and that is where it belongs.
-
-Nandini says she will check the sample lesson when she has time. She does not ask me to remind her. Amma says she will call again when they both have a free evening, but she does not set a day. The call can happen naturally, not as another appointment that has to be kept.
 
 I ask what they are having for dinner. Amma turns the camera briefly towards the kitchen. There is a covered bowl on the counter and a plate waiting beside it. She says she has not decided whether to finish what is already there or make something fresh. Nandini says that is not a decision; it is a negotiation with the refrigerator.
 
