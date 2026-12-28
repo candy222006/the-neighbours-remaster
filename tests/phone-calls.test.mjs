@@ -77,3 +77,31 @@ test('phone home screen launches every existing app and provides a return-home t
   assert.match(main, /activePhoneTab = 'home'/);
   assert.match(main, /\$\('#phone-button'\)\.addEventListener\('click', openPhone\)/);
 });
+
+
+test('phone launcher indicators reuse the existing unread and due-reminder sources', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const helperStart = main.indexOf('function getPhoneAppIndicatorCounts():');
+  const helperEnd = main.indexOf('function updatePhoneBadge():', helperStart);
+  assert.ok(helperStart >= 0 && helperEnd > helperStart, 'phone indicator counts have one shared source');
+  const helper = main.slice(helperStart, helperEnd);
+  for (const source of [
+    'unlockedPhoneMessages()',
+    'phoneThreads.filter',
+    'neighbourhoodPosts.filter',
+    'getFamilyCheckIns(getObjectiveDayIndex())',
+    'getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod())'
+  ]) assert.ok(helper.includes(source), 'indicator source includes ' + source);
+  assert.match(helper, /private: privateThreads \+ familyCheckIns/);
+  assert.match(helper, /notifications: messages \+ privateThreads \+ familyCheckIns \+ posts \+ reminders/);
+  const homeStart = main.indexOf('function renderPhoneHome(): void');
+  const homeEnd = main.indexOf('function renderPhone(): void', homeStart);
+  const home = main.slice(homeStart, homeEnd);
+  assert.match(home, /const indicators = getPhoneAppIndicatorCounts\(\)/);
+  for (const [app, key] of [['messages','messages'],['private','private'],['feed','feed'],['calendar','calendar'],['notifications','notifications']]) {
+    assert.match(home, new RegExp("id: '" + app + "'[^\\n]*count: indicators\\." + key));
+  }
+  assert.match(home, /phone-home-app-badge/);
+  assert.match(home, /app\.count > 9 \? '9\+'/);
+  assert.match(home, /app\.count \+ ' new'/);
+});
