@@ -1503,3 +1503,8 @@ The scene ends with Kabir deciding what he wants to build next, not with an adul
 ## Current master-script selected-path reference — 28 December 2026
 
 This document remains source material; `docs/CHAPTER-2-SCRIPT.md` is the current master screenplay. The latest parser of the master script returns 40,710 shortest / 41,016 representative / 41,252 longest words across all 39 designated mainline units, selecting one non-menu dialogue variation from each of 28 variation blocks, one option at each of seven major choices and one attended callback per state. It excludes optional scenes, first-meeting recoveries, author notes and everyday-activity outcomes. The count is a full scheduled-mainline selected path, not measured playtime or a guarantee of a normal route. Do not treat the older 45,849 full-section inventory in this draft as a player-facing route count.
+
+
+## Current master-script route-count checkpoint — 28 December 2026
+
+The older 40,710 / 41,016 / 41,252 figures in this planning document are superseded by the reproducible parser on the current master screenplay. Exact-head Verify #2614 reported **54,793 shortest / 54,831 representative / 54,916 longest** player-facing words under full-attendance/full-cast selected-path assumptions, including the C2-37 Tara and C2-24 child-led square expansions. These are not typical-playthrough totals or measured runtime. The shortest route remains 17,207 words below the 72,000-word lower target. The later C2-54 Kavya craft expansion is not yet included; Verify #2619 is pending on screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88`.
