@@ -1583,3 +1583,10 @@ The subsequent C2-63 no-slot correction is on screenplay commit `1f8bad82388f56c
 - C2-36 tightened by 1,641 characters, retaining Candy's lived sit/stand/bag test and his boundary against becoming the trial's reporter.
 - C2-37 tightened by 650 characters, retaining Tara's specific rehearsal experiment, both C2-48 callback paths, and her ownership of the next rehearsal.
 - Nine-scene repetition consolidation total: **9,435 characters**. Latest screenplay commit: `5cce8343d96d027f8126507f2e37eafbe029c5c8`; exact-head verification and route recount pending.
+
+
+## Latest route-bearing verification — 28 December 2026
+
+- Verify game **#2962 passed** on commit `ebf2bee28fee0b5dbecc5db9e26ce1da5d23ede6`, including screenplay head `e9b188236c4b956740addaaf0622f4608d27cd54`: **736/736 tests**, story/relationship validation, TypeScript and Vite build passed.
+- Route parser: **51,823 / 51,884 / 52,011** shortest/representative/longest across 40 required entries and seven major choices. Excludes 15 first-meeting recovery blocks / 866 words, one household-memory catalogue / 40 words, C2-22 presence fallback / 340 words, optional C2-41/C2-63 and author/continuity material. Selected-path estimate, not measured playtime. Shortest remains 20,177 words below the 72,000-word lower target.
+- Eleven-scene repetition consolidation: **12,117 characters**. Chapter Three remains untouched.
