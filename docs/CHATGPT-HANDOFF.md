@@ -1,3 +1,11 @@
+## Current handoff override — 28 December 2026 (Phase 4 private messaging)
+
+- **PR #357 merged:** [Add player-authored messages to the phone group chat](https://github.com/candy222006/the-neighbours-remaster/pull/357), squash merge `f0c5a002b93842b9d6ffff9d13a6333215ab2739`. Exact-head Verify #3022 passed.
+- **PR #358 merged:** [Add player-authored messages to private phone threads](https://github.com/candy222006/the-neighbours-remaster/pull/358), squash merge `d2af8a6dda6fd7a0a3115566cf502a5e970cf32a`. Exact-head Verify #3025 passed on `4815c792bf4685ee307949a1158fe66881b3bf79`: story/relationship validation, automated tests, TypeScript and production build passed. No unresolved review threads.
+- **Integrated:** player-authored group and private messages are stored in the active save slot, appear in the matching conversation as “You” messages with in-game day/period, and are recorded in history/journal. The latest 100 messages across recipients are retained. Legacy group messages remain readable. No automatic NPC replies, relationship effects, unread notifications or time costs are generated.
+- **Next:** fix a concrete dead-end in the Contacts app. The contact directory currently shows “OPEN PRIVATE CHAT” for Raghav and Arjun even though no private-thread renderer exists for them. Explicitly mark only the supported private-chat contacts (Lakshmi, Nandini, Ananya, Meera and Devika) as chat-enabled and render the button only for those. Keep voice-call controls for all four family members. Do not invent new threads or authored dialogue.
+- **Next after contacts:** continue the Phase 4 audit across notification routing, family call history, calendar/reminders, invitations/My Plans, camera/gallery and workspace links in roadmap order. Remove only real dead ends or incomplete flows; preserve Avi-owned dialogue and story decisions.
+
 ## Current handoff override — 28 December 2026 (Phase 4 player-authored messages)
 
 - **PR #357 merged:** [Add player-authored messages to the phone group chat](https://github.com/candy222006/the-neighbours-remaster/pull/357), squash merge `f0c5a002b93842b9d6ffff9d13a6333215ab2739`. Exact-head Verify #3022 passed on head `f097586541de9f3864e178759c484ff319f831dc`: story/relationship validation, automated tests, TypeScript and production build passed. No unresolved review threads.
