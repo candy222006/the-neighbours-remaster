@@ -35,8 +35,8 @@ const linkedDaily = dailySource.replace("from './places'", "from '" + placesUrl 
 const daily = await import(toUrl(await transpile(linkedDaily)));
 
 test('barber menu offers a haircut, beard trim and wash at modest fixed prices', () => {
-  assert.deepEqual(barber.BARBER_SERVICES.map(item => [item.id, item.price]), [
-    ['haircut', 120], ['beard-trim', 80], ['hair-wash', 60]
+  assert.deepEqual(barber.BARBER_SERVICES.map(item => [item.id, item.price, item.timeCost]), [
+    ['haircut', 120, 1], ['beard-trim', 80, 1], ['hair-wash', 60, 1]
   ]);
 });
 
@@ -95,4 +95,20 @@ test('map re-entry, save compatibility and compact landscape layout are wired', 
   assert.match(main, /const restoredFlags = retainHomeKeepsakeFlags\(rawFlags, retainHomePlantCareFlags\(rawFlags, retainFreelanceCompletionFlags\(/);
   assert.match(css, /@media\(max-height:520px\) and \(min-width:701px\)/);
   assert.match(css, /@media\(max-width:700px\)/);
+});
+
+test('successful barber services consume one period only after payment and close at night', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const start = main.indexOf('function renderBarberShop(): void');
+  const end = main.indexOf('function renderBoutique(): void', start);
+  const renderer = main.slice(start, end);
+  const purchase = renderer.indexOf('const purchase = purchaseBarberService');
+  const success = renderer.indexOf('state.economy = purchase.economy', purchase);
+  const time = renderer.indexOf('advanceWorldTimeWithinNeighbourHomeVisit()', success);
+  const history = renderer.indexOf('state.history.push(serviceDay', time);
+  assert.ok(purchase >= 0 && success > purchase && time > success && history > time);
+  assert.match(renderer, /for \(let period = 0; period < purchase\.service\.timeCost; period \+= 1\)/);
+  assert.match(renderer, /if \(!isPublicPlaceOpen\('barber-shop', currentWorldPeriod\(state\.world\)\)\)/);
+  assert.match(renderer, /\$\('#barber-shop-modal'\)\.hidden = true/);
+  assert.match(renderer, /if \(!purchase\.ok\)[\s\S]*?return;/);
 });
