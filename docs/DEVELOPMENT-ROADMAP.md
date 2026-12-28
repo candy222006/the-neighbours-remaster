@@ -439,8 +439,8 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [ ] Improve bakery with eat-in/take-away choices, seating, customer presence, stock and repeat-visit callbacks.
 - [ ] Improve pharmacy with stock/availability, more useful everyday product interactions and repeat visits.
 - [ ] Improve café with fuller customer activity, opening/closing variation, stock and repeat-visit callbacks.
-- [~] Open-area navigation: PR #327 makes the existing neighbourhood lane, green path, town square and lakeside directly reachable from the free-roam map using zero-time travel; the destination's existing activities and scheduled residents load on arrival. Meaningful environmental interactions and distinct outdoor activity loops remain planned.
-- [ ] Make opening hours, stock, prices, crowd levels and NPC presence respond to day and time.
+- [x] Open-area navigation and contextual outdoor activity loops: PR #327 makes the neighbourhood lane, Green Path, town square and lakeside directly reachable from the free-roam map using zero-time travel. Main now includes repeatable, choice-led activity loops for the Green Path, town square, lakeside and neighbourhood lane, contextualized by daypart/weather and scheduled residents where appropriate (PR #350 and #363 plus the existing square/lakeside integrations). One-time environmental observations remain available across the public outdoor locations.
+- [~] Make opening hours, stock, prices, crowd levels and NPC presence respond to day and time. Opening hours, daily stock, crowd levels and staff availability now respond to shared world state across the implemented shops; deterministic daily market price variation remains planned.
 - [ ] Ensure each new destination has a distinct activity loop, staff/regulars and a reason to revisit.
 
 **Acceptance:** each released destination has multiple meaningful actions, persistent outcomes, time-aware availability and a reason to return.
