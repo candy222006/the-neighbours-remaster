@@ -4631,7 +4631,9 @@ A woman compares two bunches of greens, asks which will keep longer, then choose
 
 I walk between the stalls without trying to cover the whole market. The smell of hot oil reaches me from the food section. A vendor is turning small snacks in a pan while another person packs them into paper sleeves. The sound of conversation rises and falls beneath the awnings. Kannada carries from one stall to another, mixed with English when someone asks about a product or gives directions to a friend.
 
-Near the produce tables, a familiar voice calls out a greeting. If I met Ramesh during C2-50 and he is present, he is sorting the morning's vegetables into smaller bundles. He does not ask me to help; he is already talking to a customer about how much they can use before the next market day. If I missed C2-50, I do not assume I know him or insert a familiar exchange.
+Near the produce tables, a familiar voice calls out a greeting. If I met Ramesh during C2-50 and he is present, he is sorting the morning's vegetables into smaller bundles. He does not ask me to help; he is already talking to a customer about how much they can use before the next market day.
+
+If Candy missed C2-50, omit the familiar greeting and keep the stall as part of the surrounding market.
 
 A little farther along, the handmade stall has a row of notebooks with different paper colours. If I have already met Isha and Tara and both are naturally present, they are standing beside it. Tara picks up a notebook with a bright cover, while Isha checks how the pages are stitched.
 
@@ -4651,7 +4653,9 @@ Isha turns the notebook over and checks the binding. Tara opens it to the middle
 
 **TARA:** You looked at the binding. That's practically an emotional commitment.
 
-Isha laughs and puts the notebook back. They move to the next stall, still disagreeing about whether a notebook should be chosen for its paper or its cover. Their conversation continues without needing Candy to join it. If either girl is not known or not present, omit the exchange and keep the stall as part of the surrounding market.
+Isha laughs and puts the notebook back. They move to the next stall, still disagreeing about whether a notebook should be chosen for its paper or its cover. Their conversation continues without needing Candy to join it.
+
+If either girl is not known or not present, omit the exchange.
 
 I stop near a table of small clay cups. The vendor has arranged them by size, with the smallest ones close to the front. A customer asks whether they are all made locally. The vendor explains that some came from a nearby workshop and others from a family that makes them in smaller batches. The customer chooses one, turns it over to inspect the base and places it back carefully.
 
@@ -5065,7 +5069,9 @@ The shadow has a long front and a square roof. It moves across the wall, stops, 
 
 **KABIR:** It's looking for the stop.
 
-If Candy attended C2-20, the model-town question is familiar. Kabir says he has moved the waiting figure away from the turning space, but he is not sure whether the stop should be beside the road or closer to the building. If Candy missed C2-20, Kabir only says he is still deciding where the people in his model should wait. Do not imply Candy has seen the earlier model.
+If Candy attended C2-20, Kabir refers to the earlier model question and says he has moved the waiting figure away from the turning space, but he is not sure whether the stop should be beside the road or closer to the building.
+
+If Candy missed C2-20, omit the earlier callback; Kabir only says he is still deciding where the people in his model should wait. Do not imply Candy has seen the earlier model.
 
 Kiran looks at the shadow and then at the cardboard town visible through the open doorway.
 
@@ -5183,7 +5189,7 @@ It takes me a moment to notice what has changed. The noticeboard is still near t
 - **If the residents chose to preserve the open patch:** The open patch remains free of furniture or new markings. A small note on the board says the space is being left available for passing, pausing and play. Nobody has assigned it a single purpose.
 - **If the residents chose to wait for more observations:** The arrangement is unchanged. The temporary notice remains in place, and there is no new instruction. Waiting has not been converted into a failure or an obligation to watch the square every day.
 
-If Candy missed C2-28, show only the current visible arrangement and a neutral notice that the temporary trial is continuing. Do not name the choice or describe the residents' discussion as something Candy witnessed.
+**Author-only fallback:** If Candy missed C2-28, show only the current visible arrangement and a neutral notice that the temporary trial is continuing. Do not name the choice or describe the residents' discussion as something Candy witnessed.
 
 I walk through the square once, then return by the other side. The space is not empty. A person crosses with a shopping bag. Someone sits beneath the tree, looking towards the road. A child slows near the open patch, then continues after an adult calls from the path. Nobody is repeating a movement for the sake of a test.
 
@@ -5199,7 +5205,7 @@ If Devika is known to Candy and present, she is reading the temporary note. She 
 
 **DEVIKA:** The note should say what changed. It shouldn't make the change sound more settled than it is.
 
-Only residents who are both known and actually present may speak. If none of the three is eligible, the scene remains Candy-only; no resident conversation or decision is invented.
+**Author-only fallback:** Only residents who are both known and actually present may speak. If none of the three is eligible, the scene remains Candy-only; no resident conversation or decision is invented.
 
 The next few minutes are ordinary. Someone approaches the bench and pauses before sitting. A second person passes behind them. The first shifts their bag closer to their feet, leaving room without being asked. The route works in that moment. It does not prove that it will work at every hour, for every person or in every kind of weather.
 
@@ -5449,7 +5455,7 @@ The square has had another week to settle around the temporary arrangement. The 
 
 If at least one eligible resident is present, I arrive while a few residents are already talking near the noticeboard. If Ananya is known and present, she has the two layout sketches folded in her notebook. If Meera is known and present, she has a small set of photographs from different days, all framed around the space rather than the people using it. If Devika is known and present, she has the latest wording of the temporary note. Each has brought something useful, but none has arrived with a finished answer.
 
-If C2-28 was missed, the residents explain the current arrangement from what they can see and use. They do not assume Candy attended the Sunday review or knows which alternative was selected. If C2-66 was missed, no one claims Candy saw the first follow-through.
+**Author-only fallback:** If C2-28 was missed, the residents explain the current arrangement from what they can see and use. If C2-66 was missed, omit the callback to the first follow-through. Do not claim Candy attended either earlier scene.
 
 **ANANYA, if present:** We've had enough ordinary days to see what this position does. Not enough to say it works for every situation, but enough to know what we should keep watching.
 
@@ -5466,11 +5472,11 @@ If C2-28 was missed, the residents explain the current arrangement from what the
 - **If the open patch was preserved:** The open area stayed free of furniture and permanent markings. People passed through, paused and played there at different times. The residents agree to leave it unassigned rather than filling it simply to make the layout look complete.
 - **If the residents waited for more observations:** The arrangement remained unchanged during the extra week. The residents have enough information to keep the current temporary layout for now, but they do not claim that waiting has answered every question. They agree to leave it in place and revisit it only if ordinary use reveals a specific reason.
 
-If C2-28 was missed, the residents describe the limited step they chose in their own words. Candy hears the current decision now; he does not remember the earlier discussion or claim to have influenced it.
+**Author-only fallback:** If C2-28 was missed, the residents describe the limited step they chose in their own words. Candy hears the current decision now; he does not remember the earlier discussion or claim to have influenced it.
 
-Kiran's paving report remains separate from the layout review. If his earlier scene is part of the residents' knowledge, they remember that the visible uneven edge was reported without a cause being invented. No inspection or repair is declared complete. The residents agree that a surface concern should go through the appropriate responsible channel rather than being folded into a discussion about where the bench belongs.
+Kiran's paving report remains separate from the layout review. The residents remember that the visible uneven edge was reported without a cause being invented. No inspection or repair is declared complete. The residents agree that a surface concern should go through the appropriate responsible channel rather than being folded into a discussion about where the bench belongs.
 
-Deepa's point about shade and children's use remains part of the conversation only if she is known and present. She says the open patch has been useful because it has not been given a fixed purpose. If Kabir's model is remembered, it is still his own small experiment and not evidence about the real square.
+If Deepa is known and present, she says the open patch has been useful because it has not been given a fixed purpose.
 
 The noticeboard cover remains a separate practical question. The rain has shown why it would be useful, but nobody has volunteered to build, buy or maintain one. Devika does not add a name to the note. Ananya does not turn the drawing into a work order. Meera does not treat a photograph as a record of consent.
 
@@ -5484,7 +5490,9 @@ A brief disagreement follows about how long the temporary arrangement should rem
 
 If at least one eligible resident is present, the residents settle on a simple description: the current temporary arrangement will remain in place for ordinary use. The one limited adjustment from the C2-28 review is retained where applicable. No new committee, maintenance rota, payment agreement or permanent layout is created. If a specific concern appears, residents can raise it through their usual conversations and the appropriate responsible person can decide what to do.
 
-If an eligible resident is present, nobody asks Candy to approve the wording. The lead thanks him for listening and turns back to the others. If no eligible resident is present, omit the group discussion, all resident dialogue, the C2-28 outcome review and the paragraph describing the residents' decision. Keep only Candy's observation of the visible arrangement; he does not know what the residents decided.
+Nobody asks Candy to approve the wording. The lead thanks him for listening and turns back to the others.
+
+**Author-only fallback:** If no eligible resident is present, omit the group discussion, all resident dialogue, the C2-28 outcome review and the paragraph describing the residents' decision. Keep only Candy's observation of the visible arrangement; he does not know what the residents decided.
 
 I look around the square. The bench is still a place to sit. The path is still a way through. The open patch is still open. The notice tells people what is being tried without pretending the residents have solved every future problem.
 
@@ -5723,7 +5731,9 @@ Shankar nods. He says the same is true in the square. A person sitting beneath t
 
 I mention that the residents have been trying a temporary arrangement in the square. I do not explain more than I know.
 
-If Candy attended C2-28 or C2-66, he may say that the bench position or notice was being tested and that the residents had not made a permanent decision. If he missed both, he only says that the square has been used differently lately and that he has noticed people adjusting their routes. Do not claim he knows the residents' chosen next step unless he actually attended the relevant scene.
+If Candy attended C2-28 or C2-66, he may say that the bench position or notice was being tested and that the residents had not made a permanent decision.
+
+If Candy missed both C2-28 and C2-66, omit the specific callback and keep the conversation to the square being used differently lately. Do not claim he knows the residents' chosen next step.
 
 Shankar listens, then looks through the window towards the junction.
 
@@ -6117,7 +6127,9 @@ Kiran nods.
 
 Kabir turns the card over and draws a small arrow on the back. He says the sign can face whichever direction the bus comes from. The waiting place does not have to be exactly beside the sign.
 
-If Candy attended C2-20 or C2-41, Kabir may refer to the earlier question about keeping the bus turn open. If both were missed, he explains that he has been trying to fit a bus stop into the model without blocking the road. Do not imply Candy saw an earlier version.
+If Candy attended C2-20, Kabir may refer to the earlier question about keeping the bus turn open.
+
+If Candy missed C2-20, omit the callback and let Kabir explain that he has been trying to fit a bus stop into the model without blocking the road. Do not imply Candy saw an earlier version.
 
 I ask whether he is going to glue the stop down.
 
@@ -6162,7 +6174,9 @@ Kiran is at the table with his phone beside a folded drawing. He has finished a 
 
 **KIRAN:** I heard back about that paving report.
 
-If I attended C2-21, I know which photograph he means. If I missed it, he explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.
+If I attended C2-21, I know which photograph he means.
+
+If I missed C2-21, Kiran explains that someone had sent a picture of an uneven paving stone near the square and asked whether it needed fixing. He says the report was passed to the people responsible for the shared space, with the location and visible condition described but no cause guessed.
 
 **CANDY:** Did they say what happened?
 
@@ -6447,7 +6461,9 @@ She smiles. Ajja says I have found the shelf where the glasses are kept, which i
 
 **AJJA:** I know where it is. I just forget which one I wanted.
 
-The conversation moves to the lake evening. If I attended C2-67, Ajji remembers that she wanted to leave before the crowd thinned, while Ajja wanted to take the longer path. If I missed it, they talk about the ordinary lake walk instead and do not assume I saw the festival. They do not turn the outing into a family tradition or promise another date.
+The conversation moves to the lake evening. If I attended C2-67, Ajji remembers that she wanted to leave before the crowd thinned, while Ajja wanted to take the longer path.
+
+If I missed C2-67, omit the festival callback and let them talk about the ordinary lake walk instead. Do not assume I saw the festival. They do not turn the outing into a family tradition or promise another date.
 
 Ajja asks whether I have been watching anything interesting lately. I mention a science video that led me into another topic, and he asks what I learned. I explain the part I remember, then realise I have forgotten the name of one of the things in it.
 
@@ -6504,7 +6520,9 @@ She moves one print to the side and places another in its position. The images a
 
 She says the working title, *Between showers*, still feels right on some days and too neat on others. It suggests a gap between two events, but the photographs are not all about waiting for the next shower. Some are about what remains after the rain has moved away.
 
-If Candy attended C2-61, Meera refers to the earlier print arrangement and the provisional title. If he missed it, she explains that she has been collecting photographs from the monsoon and has been trying to find a sequence that feels honest. Do not assume Candy has seen the earlier prints or knows the title.
+If Candy attended C2-61, Meera refers to the earlier print arrangement and the provisional title.
+
+If Candy missed C2-61, Meera explains that she has been collecting photographs from the monsoon and has been trying to find a sequence that feels honest. Do not assume Candy has seen the earlier prints or knows the title.
 
 I look at the photographs without touching them. The one beneath the tree seems empty at first, but there is a small reflection in the wet ground. Meera notices where I am looking.
 
