@@ -1,3 +1,11 @@
+## C2-77 paper-bridge knowledge gate — 29 December 2026
+
+C2-77 previously opened with Candy asking whether the paper bridge had survived, which assumed he heard the offscreen C2-46 call. Added a missed-scene alternative: Ananya explains the children's school project and Candy asks what they are testing. The attended path retains the existing callback. The children remain unnamed and Candy remains a guest, not a helper or supervisor.
+
+Added a regression assertion. No selected-path word-count change.
+
+---
+
 ## C2-84 book-location continuity correction — 29 December 2026
 
 Found a physical-state mismatch: C2-62 explicitly leaves the book in Candy's bag and the charger on the bedside table, while C2-84 had it in the drawer and the charger in the drawer. Corrected C2-84 to move the book from bag to shelf and retain the charger at the bedside table. The missed-C2-62 fallback now uses the same bag state, with no implied offscreen unpacking.
