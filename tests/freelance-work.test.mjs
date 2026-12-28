@@ -8,7 +8,7 @@ const javascript = ts.transpileModule(source, {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
 }).outputText;
 const freelance = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
-const { getFreelanceTask, getFreelanceCompletionFlag } = freelance;
+const { getFreelanceTask, getFreelanceCompletionFlag, retainFreelanceCompletionFlags } = freelance;
 
 test('freelance task rotation is deterministic for an in-game day', () => {
   assert.equal(getFreelanceTask(0)?.id, 'proofread-notice');
@@ -39,4 +39,15 @@ test('freelance task payouts are positive safe integer amounts', async () => {
     assert.ok(task.title.trim().length > 0);
     assert.ok(task.description.trim().length > 0);
   }
+});
+
+
+test('active-day freelance completion survives save restoration beyond the general flag cap without retaining old days', () => {
+  const completion = getFreelanceCompletionFlag(730);
+  const oldCompletion = getFreelanceCompletionFlag(729);
+  const flags = [...Array.from({ length: 520 }, (_, index) => 'older-flag-' + index), oldCompletion, completion];
+  const restored = retainFreelanceCompletionFlags(flags, flags.slice(0, 500), 730);
+  assert.ok(restored.includes(completion));
+  assert.ok(!restored.includes(oldCompletion));
+  assert.equal(new Set(restored).size, restored.length);
 });

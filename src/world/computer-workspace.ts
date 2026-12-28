@@ -49,3 +49,15 @@ export function searchWorkspaceItems(query: string, items: readonly WorkspaceSea
     .slice(0, 12)
     .map(result => result.item);
 }
+
+
+/** Build searchable entries for the existing Projects task list and today's paid Work task. */
+export function getWorkspaceTaskSearchItems(projectTasks: readonly { id: string; title: string; description: string; completionFlag: string; requiresFlag?: string }[], flags: readonly string[], freelanceTask: { id: string; title: string; description: string; payout: number } | null, freelanceCompletionFlag: string | null): WorkspaceSearchItem[] {
+  const projects = projectTasks.filter(task => !task.requiresFlag || flags.includes(task.requiresFlag)).map(task => {
+    const completed = flags.includes(task.completionFlag);
+    return { id: 'project-task:' + task.id, title: task.title, detail: task.description + (completed ? ' · Completed' : ' · Not completed'), appId: 'projects' as const, keywords: 'project task ' + (completed ? 'completed finished' : 'open unfinished') };
+  });
+  if (!freelanceTask) return projects;
+  const completed = !!freelanceCompletionFlag && flags.includes(freelanceCompletionFlag);
+  return [...projects, { id: 'work-task:' + freelanceTask.id, title: freelanceTask.title, detail: freelanceTask.description + ' · Payment ₹' + freelanceTask.payout + (completed ? ' · Completed today' : ' · Available today'), appId: 'freelance' as const, keywords: 'work freelance remote paid job ' + (completed ? 'completed finished' : 'open available') }];
+}

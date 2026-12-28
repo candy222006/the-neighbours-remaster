@@ -45,9 +45,9 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUpgrade, setHarbourPrice, openHarbourDay, getHarbourForecast, HARBOUR_UPGRADES } from './world/harbour-days';
-import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile } from './world/computer';
-import { getFreelanceCompletionFlag, getFreelanceTask } from './world/freelance-work';
-import { WORKSPACE_APPS, getWorkspacePinnedAppIds, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceSearchItem } from './world/computer-workspace';
+import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile, retainComputerTaskFlags } from './world/computer';
+import { getFreelanceCompletionFlag, getFreelanceTask, retainFreelanceCompletionFlags } from './world/freelance-work';
+import { WORKSPACE_APPS, getWorkspacePinnedAppIds, getWorkspaceTaskSearchItems, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceSearchItem } from './world/computer-workspace';
 import { BAKERY_PRODUCTS, getBakeryCustomerPresence, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase, type BakeryProduct } from './world/bakery';
 import { PHARMACY_PRODUCTS, getPharmacyStockRemaining, recordPharmacyPurchase } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
@@ -224,6 +224,7 @@ let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contac
 let selectedPhoneCalendarDay = '';
 let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null = null;
 let activeComputerApp: 'desktop' | 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour' = 'desktop';
+let activeComputerTaskId: string | null = null;
 let activeComputerNoteId: string | null = null;
 let activeComputerFileId: string | null = null;
 let activeCutscene: CutscenePlayback | null = null;
@@ -2339,10 +2340,7 @@ function restoreSave(raw: string): boolean {
         retainDailyActivityFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags, OBJECTIVES))
       )
     );
-    const restoredFlags = migrateAnanyaChapterFlags(
-      retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)),
-      relationshipFor('ananya')
-    );
+    const restoredFlags = retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex);
     state = {
       version: 11,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -3907,6 +3905,7 @@ function openComputer(): void {
 }
 
 function renderComputerDesktop(): void {
+  activeComputerTaskId = null;
   activeComputerApp = 'desktop';
   activeComputerNoteId = null;
   activeComputerFileId = null;
@@ -3957,7 +3956,8 @@ function renderComputerDesktop(): void {
   desktop.append(games);
 }
 
-function openComputerApp(appId: 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour'): void {
+function openComputerApp(appId: 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'harbour', projectTaskId?: string): void {
+  activeComputerTaskId = appId === 'projects' ? projectTaskId ?? null : null;
   activeComputerApp = appId;
   $('#computer-desktop').hidden = true;
   $('#computer-app-view').hidden = false;
@@ -4008,9 +4008,7 @@ function renderComputerWorkspace(container: HTMLElement): void {
   container.append(searchPanel);
 
   const searchItems: WorkspaceSearchItem[] = [
-    ...COMPUTER_TASKS
-      .filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))
-      .map(item => ({ id: 'task:' + item.id, title: item.title, detail: item.description, appId: 'projects' as const, keywords: 'project task' })),
+    ...getWorkspaceTaskSearchItems(COMPUTER_TASKS, state.flags, getFreelanceTask(state.world.dayIndex), getFreelanceCompletionFlag(state.world.dayIndex)),
     ...COMPUTER_ARTICLES
       .filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))
       .map(item => ({ id: 'article:' + item.id, title: item.title, detail: item.category + ' · ' + item.teaser, appId: 'browser' as const, keywords: 'article reading browser ' + item.body })),
@@ -4054,7 +4052,10 @@ function renderComputerWorkspace(container: HTMLElement): void {
       const open = document.createElement('button');
       open.type = 'button';
       open.textContent = 'OPEN';
-      open.addEventListener('click', () => openComputerApp(item.appId));
+      open.addEventListener('click', () => {
+        if (item.id.startsWith('project-task:')) openComputerApp('projects', item.id.slice('project-task:'.length));
+        else openComputerApp(item.appId);
+      });
       card.append(copy, open);
       results.append(card);
     }
@@ -4350,9 +4351,13 @@ function renderComputerProjects(container: HTMLElement): void {
   const intro = document.createElement('p');
   intro.textContent = 'Small things you can return to when you have a little time. Finished tasks stay finished.';
   container.append(heading, intro);
-  for (const task of COMPUTER_TASKS.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))) {
+  const availableTasks = COMPUTER_TASKS.filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag));
+  const orderedTasks = activeComputerTaskId ? [...availableTasks].sort((a, b) => Number(b.id === activeComputerTaskId) - Number(a.id === activeComputerTaskId)) : availableTasks;
+  for (const task of orderedTasks) {
+    const isWorkspaceTarget = task.id === activeComputerTaskId;
     const card = document.createElement('article');
-    card.className = 'computer-content-card';
+    card.className = 'computer-content-card' + (isWorkspaceTarget ? ' is-workspace-target' : '');
+    if (isWorkspaceTarget) card.setAttribute('aria-current', 'true');
     const title = document.createElement('strong');
     title.textContent = task.title;
     const detail = document.createElement('p');
@@ -4371,7 +4376,11 @@ function renderComputerProjects(container: HTMLElement): void {
       save(true);
       renderComputerApp();
     });
-    card.append(title, detail, action);
+    if (isWorkspaceTarget) {
+      const source = document.createElement('small');
+      source.textContent = 'OPENED FROM WORKSPACE SEARCH';
+      card.append(title, detail, source, action);
+    } else card.append(title, detail, action);
     container.append(card);
   }
 }

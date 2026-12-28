@@ -97,3 +97,11 @@ test('Harbour Days state payload is retained and not truncated by save restorati
   assert.ok(retainedFlagsLine?.includes("flag.startsWith('harbour-days-state:')"));
   assert.ok(retainedFlagsLine?.includes("flag.startsWith('computer-workspace-pin:')"));
 });
+
+
+test('project task completion flags survive save restoration beyond the general flag cap', () => {
+  const flags = [...Array.from({ length: 520 }, (_, index) => 'older-flag-' + index), computer.COMPUTER_TASKS[0].completionFlag];
+  const restored = computer.retainComputerTaskFlags(flags, flags.slice(0, 500));
+  assert.ok(restored.includes(computer.COMPUTER_TASKS[0].completionFlag));
+  assert.equal(new Set(restored).size, restored.length);
+});

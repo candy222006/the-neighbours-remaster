@@ -35,3 +35,10 @@ export function getFreelanceCompletionFlag(dayIndex: number): string | null {
   if (!Number.isSafeInteger(dayIndex) || dayIndex < 0) return null;
   return 'freelance-work-completed:' + dayIndex;
 }
+
+
+/** Preserve only the active day's paid-work completion guard beyond the general save-flag cap. */
+export function retainFreelanceCompletionFlags(flags: readonly string[], retainedFlags: readonly string[], currentDayIndex: number): string[] {
+  const current = getFreelanceCompletionFlag(currentDayIndex);
+  return [...new Set([...retainedFlags, ...(current && flags.includes(current) ? [current] : [])])];
+}
