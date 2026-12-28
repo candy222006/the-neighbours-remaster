@@ -3565,36 +3565,6 @@ I leave without buying anything. Ravi simply says to come by whenever I need som
 I say I will. Outside, the lane looks the same as it did when I entered, but I know one more person who belongs to its ordinary rhythm.
 
 
-He asks whether I remember the old shopkeeper who used to give me a small packet of biscuits when I came with Ajji. I say I remember the biscuits more clearly than the person. Ravi laughs and says that is a fair division of memory.
-
-**RAVI:** Your grandmother used to tell me not to give you too many. Then she would buy another packet for the house.
-
-He does not present it as a secret or a special favour. It was an ordinary negotiation between a grandparent and a shopkeeper who saw the family often. He remembers that Ajja usually checked the list before asking for anything. If he had forgotten one item, he would come back later rather than make Ajji carry everything at once.
-
-I ask whether he still sees them regularly.
-
-**RAVI:** Not every day. Sometimes your grandfather comes in the morning. Sometimes I see your grandmother when she is walking back from the market. People have their own routines. You notice them when they cross yours.
-
-He says the store has changed in small ways. Some shelves have moved, and the counter is not the same one I might remember. The people who come in have changed too. Children who once came with their parents now stop on their own. A few old customers have moved away. Others still buy the same things, although the brands on the shelves are different.
-
-Ravi points towards the narrow aisle near the back. He says it used to be easier to see the whole shop from the counter, but the newer shelves have made the space more useful. He had to learn where people pause and where they need room to turn. A store is not only a collection of products; it is the path people take to reach them.
-
-I tell him I remember the store feeling smaller.
-
-**RAVI:** You were smaller.
-
-He says it with a smile. He does not claim that the shop has stayed exactly as it was. I remember a child's view of the shelves, the counter and the jars. He remembers a family coming in and leaving with what they needed. Both memories can be true without being the same.
-
-A customer asks for something from the top shelf. Ravi reaches for it, checks the label and hands it over. He returns to the conversation without making the customer wait for an explanation of the past.
-
-**RAVI:** Your grandparents don't need me to tell them where everything is. They know the shop better than I do in some ways. But it's nice when you come in. Makes the place feel connected to the same lane, even though the years have gone by.
-
-He asks whether I am settling in. I say I am getting used to being here for ordinary days rather than a short visit. Ravi nods and says that is how a place becomes familiar: not through one big outing, but by knowing which shop is open when you need something and who is usually behind the counter.
-
-He does not ask me to bring a message to Ajja or promise that he will visit the house. If he sees them, he will ask how they are. If they come to the store, he will serve them. That is enough.
-
-I buy a small packet of biscuits. Ravi puts it in a paper bag and tells me not to let it get crushed on the way home. The purchase is ordinary. It does not repay an old kindness or create a new obligation. I leave with the packet and a clearer memory of the person behind the counter.
-
 **Continuity:** Ravi is the established Ravi Stores owner already referenced by the provision-store activity. Do not invent a new shop, new business system or a close childhood friendship. Ravi's recognition comes from his long familiarity with the grandparents, not from Candy remembering every visit. No errand or household shopping duty is created.
 
 ---
