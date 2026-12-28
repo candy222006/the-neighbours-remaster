@@ -392,6 +392,10 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 
 PR #304, [Preserve objective lifecycle state through save restoration](https://github.com/candy222006/the-neighbours-remaster/pull/304), merged to `main` as `53696fcccaa7e5734bf33be1d18e17eafc18eb01`. Exact-head Verify run #52213515493 passed all 600 automated tests, story/relationship validation, TypeScript checking and production build. Explicit accepted/declined/completed/missed objective flags, plus the associated prerequisite, blocker and completion flags declared by objective definitions, now survive save restoration beyond the general 500-flag cap. My Plans continues to derive status from restored flags. No save-version bump or new objective content was added. No manual gameplay or Android-device test is claimed.
 
+## Phase 5 — daily, personal and festival outcome retention (28 December 2026)
+
+PR #305, [Preserve daily, personal and festival activity outcomes in saves](https://github.com/candy222006/the-neighbours-remaster/pull/305), merged to `main` as `ea33ebf45f4617fc85ce36cd33c962e6a7bc052c`. Exact-head Verify run #52214271842 passed all 603 automated tests, story/relationship validation, TypeScript checking and production build. Save restoration now retains flags referenced by daily activity and resident-schedule availability definitions, known personal activity choice/completion outcomes, and festival choice/year-specific completion outcomes beyond the general 500-flag cap. This builds on PR #304's objective lifecycle/prerequisite/completion retention. No save-version bump, new activity content, manual gameplay or Android-device test was added.
+
 ## Phase 5 — Activity, invitation and objective tracking
 
 **Goal:** unify the existing daily, personal and festival activity systems into a natural way to remember commitments and longer-running goals, without turning the game into a generic RPG checklist.
@@ -407,7 +411,7 @@ PR #304, [Preserve objective lifecycle state through save restoration](https://g
 - [x] The accepted lane clean-up is limited to its authored in-game date; Ananya’s presence moves to the lane only for that accepted event and returns to her ordinary schedule if declined.
 
 ### Work still required
-- [ ] Audit remaining activity entry points and outcome flags before expanding the objective catalogue; reuse existing definitions wherever possible.
+- [x] Audit daily activity/schedule gates, personal activity choices/completion flags and festival choices/year-specific completion flags; preserve their existing definitions through save restoration beyond the general flag cap (PR #305).
 - [~] The current model has one authored neighbourhood invitation. Expand carefully to story objectives, personal plans and optional discoveries only when each has a natural diegetic source and distinct purpose.
 - [x] Distinguish a commitment/invitation from an activity that is merely available. Do not turn every free-roam action into a tracked task.
 - [x] Connect the first invitation to its private phone message and a restrained player-facing My Plans view.
@@ -428,7 +432,7 @@ PR #304, [Preserve objective lifecycle state through save restoration](https://g
 
 **Acceptance:** a player can receive an optional invitation, understand when and where it matters, accept/decline or miss it, complete the associated interaction and later see a believable consequence. Existing daily/personal/festival activities continue to work and no parallel duplicate state is introduced.
 
-**Next technical slice:** audit the remaining daily, personal and festival activity entry points and outcome flags before adding objectives. Reuse existing definitions where possible; keep optional activities distinct from commitments and reserve new authored invitation/callback content for Avi.
+**Next technical slice:** verify the first invitation's expiry and calendar edge cases (day rollover, selected-day details, declined/undecided states, repeated activity attempts and save/load continuity) before broadening the objective model. Keep optional activities distinct from commitments; new authored invitation examples and later callbacks remain Avi-owned.
 
 ## Phase 6 — Living-world simulation and continuity
 
