@@ -413,3 +413,8 @@ The mainline call keeps its family-specific progression while removing a repeate
 ## C2-23 rainy-route scene refinement — 28 December 2026
 
 C2-23 now gives the Candy-only post-rain observation a more lived-in progression: a passer-by asks about the shallow water, Candy offers only the visible drier route, and he notices the changing atmosphere without turning the moment into a diagnosis or report. The repeated disclaimers have been reduced, and Candy chooses not to photograph the scene simply to turn every observation into evidence. The outcome remains a temporary personal observation; no resident dialogue, safety claim, drainage fault, repair or bench decision is created.
+
+
+## C2-12 resident-presence correction — 28 December 2026
+
+C2-12 now gates its opening resident observations, all three paired exchanges and every resident-led discussion beat on the relevant characters being both previously known to Candy and actually present. Household-memory callbacks remain references to prior conversations, not proof of physical attendance. If no eligible resident is present, the scene stays Candy-only from its opening through its close; the private choice cannot change a resident action or imply that Candy heard a decision. The seven-choice map and existing outcomes are unchanged.
