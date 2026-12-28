@@ -2439,6 +2439,22 @@ I read the sentence again. The distinction makes sense, but the line on the grou
 
 **DEVIKA:** Then I will keep that as a condition for the draft. The sentence cannot do the work of the layout.
 
+Devika turns the tablet so I can see the small sketch beside the sentence. She asks me to imagine arriving at the square halfway through the afternoon, when two people are already sitting near the bench and someone else is carrying a bag along the path. The words may be clear to the people who attended the discussion, but a person who has not heard it could still wonder whether stopping is allowed.
+
+**CANDY:** They might think the whole patch is meant to stay empty.
+
+**DEVIKA:** Exactly. Then we have protected the route by making the place less useful. That would be a bad interpretation of a good intention.
+
+She draws a second line beside the first, leaving a small space near the bench. It is not a new layout proposal. It is a way to show that movement and waiting can exist beside one another. She asks whether the wording should list examples: waiting for someone, putting a bag down, sitting for a few minutes. I say a list might make people wonder what has been left out.
+
+Devika nods. She has the same concern. A long list can sound complete even when it is only illustrative. She changes the sentence back to its simpler form and adds a note for the residents reviewing the layout: the temporary route must be visible enough that people can understand where to pass without being told that every other part of the square is unavailable.
+
+A message appears on her tablet. She reads it, then turns the screen away before answering. The question is whether a person can leave a bicycle beside the wall while using the bench. Devika says she will not answer from the wording alone. The residents need to see whether the bicycle would narrow the route in the actual space. She writes the question in the margin, not as a new rule but as something to test.
+
+**DEVIKA:** If I answer too quickly, the sentence will sound more certain than the layout is. I would rather leave one question open than give somebody a confident answer that turns out to be wrong.
+
+She sets the tablet down for a moment. The draft has become clearer, but it has not become a decision. She seems more comfortable with that distinction now that it is written plainly.
+
 She does not publish the wording. The residents need to decide whether they want a marked route and how it will be maintained. Devika can explain the difference between a clear path and a no-stopping rule, but she cannot make the residents agree.
 
 The note remains beside the draft. It gives the group a more precise question to discuss, and it prevents a broad phrase from becoming an unintended prohibition.
@@ -2780,6 +2796,20 @@ Before she puts the folder away, she opens a blank caption field and types a fir
 I suggest naming the date and saying that the photographs show the temporary layout before the review. That makes the timing clearer without claiming the trial has been completed.
 
 Meera changes the sentence to include the date and the two sides from which she photographed the layout. She avoids words like *successful*, *improved* or *welcomed*. Those words would describe people's reactions, not the physical scene in the frame.
+
+She reads the caption once as if she has never seen the photographs. Then she places the first print beneath it. The sentence sounds more definite when it sits directly under the image, as though the photograph is evidence for every word. She changes *the temporary layout* to *one view of the temporary layout*. The extra words are less elegant, but they stop the caption from pretending that two photographs can describe the whole square.
+
+**CANDY:** Does that make it sound too cautious?
+
+**MEERA:** Maybe. But cautious isn't the same as vague. I can be precise about what I photographed and leave the rest open.
+
+She considers adding a sentence about resident opinion, then deletes it. She has not conducted a survey, and the people who happen to appear in the background cannot stand in for everyone who uses the place. She could ask residents what they think, but that would be a separate conversation with a different purpose. The photographs do not give her permission to speak for them.
+
+She turns the page around and checks the caption without the image. It still makes sense, but it loses the detail that tells the reader when the photographs were taken. She moves the date to the beginning and leaves the description short. The caption now identifies the temporary arrangement, the date and the viewpoints. It does not claim that the arrangement worked.
+
+**MEERA:** I want someone to be able to look at this later and know what they are seeing. Not what I hoped they would see.
+
+She saves the caption as a working note. It may change when the sequence is complete, but she does not need to decide that today. The two prints remain useful because they show different parts of the layout. The third remains private because the person in it never agreed to become part of the essay.
 
 **Isha design-thinking callback — use exactly one path:**
 - **If Candy saw C2-49:** Meera mentions that she sent Isha a picture of the draft caption the previous evening. She wanted to know whether the wording was easy to find beneath the image, not whether Isha approved the photograph. Isha replied that the photograph catches the eye first, while the caption gives the reader somewhere to go next. She suggested leaving a little space between the image and the text so the two do not compete. Meera says she had been thinking about the caption as a sentence and Isha had been thinking about it as part of a page. Neither view was wrong; they were answering different questions. Isha did not ask to redesign the photo essay, and Meera did not ask her to choose the images. Their exchange ended with Meera moving the caption slightly lower and Isha saying she would like to see the printed version when it is ready.
@@ -3452,6 +3482,20 @@ They exchange a few ordinary remarks. She asks whether his grandson is visiting.
 
 Ajja does not fill in the silence. He lets me answer.
 
+When she has gone, I ask Ajja whether they know each other well. He says they have spoken here for years, but he would not call it a close friendship. They know when the other person usually comes, which side of the path they prefer and whether they have been away for a few days. Sometimes they walk together for part of the route. Sometimes they only exchange a greeting.
+
+**AJJA:** It is enough to know someone is familiar. Not every familiar face has to become a plan.
+
+He says there are two or three people he sometimes meets at the lake. If they arrive at the same time, they might walk together or sit for a while. If one of them changes the hour, the others do not wait around. Nobody has promised to keep the same schedule for the group.
+
+I ask whether he would miss the conversations if they stopped meeting.
+
+**AJJA:** Of course. But I would still come here. The walk is mine whether somebody joins me or not.
+
+He says the same is true in the other direction. The woman may have her own reasons for coming, and he does not need to know them all. They can share a bench or a few minutes of conversation without becoming responsible for one another's routine.
+
+He adjusts the handkerchief in his pocket and looks back towards the water. He is not waiting for anyone else to arrive. The path has its own small movement: a person turns back, a cyclist slows, someone pauses to tie a shoe and then continues. Ajja watches for a moment, then stands when he is ready.
+
 **FLOWING DIALOGUE VARIATIONS — NOT A PLAYER PROMPT**
 
 - **Say you remember the lake from earlier visits.**  
@@ -3881,6 +3925,26 @@ He shows me the draft. It has a proposed start time, three game options, a backu
 
 He laughs at himself, but he is not entirely joking. The last group evening was enjoyable. People arrived, played, talked and went home. The difficulty was that Rohan spent most of it checking the time and trying to keep the plan moving. When two people wanted different games, he treated it as a problem he had to solve immediately.
 
+He tells me about one moment in particular. A friend arrived after the first round had started and stood near the doorway, trying to work out whether to join. Rohan stopped the game to explain the rules, then realised another friend had to leave in ten minutes. He switched to something shorter. A third person had only just settled into the first game and asked whether they could finish it before changing.
+
+Nobody argued. They adjusted, played another round and carried on. Rohan remembers the evening as a good one, but he also remembers watching the room more than the screen. He kept checking whether the person who had arrived late was included, whether the person leaving had enjoyed enough of the game and whether the change had annoyed the friend who wanted to finish the first round.
+
+**ROHAN:** I was trying to make every person feel like the evening had been planned for them.
+
+**CANDY:** Did anyone ask you to do that?
+
+**ROHAN:** No. They were just there to play. I kept turning normal differences into things I had to fix.
+
+He says the late arrival eventually found a place in the next round. The friend who had to leave said goodbye and went home. The person who wanted to finish the first game stayed for another round. None of those outcomes was a failure. Rohan had been treating the evening as if there were one correct version and he had to keep everyone inside it.
+
+He looks at the draft again. The message asks people to tell him what they prefer before they arrive, but he realises that some of them will not know until they get there. He deletes that question. If someone has a preference, they can say so. If they do not, the evening can still begin.
+
+**ROHAN:** I think I was trying to prevent the awkward bit where people decide what they want at different times.
+
+**CANDY:** That's usually the bit where people start talking to each other.
+
+Rohan laughs. He says he can leave a little room for that instead of trying to solve it in the message.
+
 **ROHAN:** Nobody asked me to do all that. I just thought if I didn't keep things moving, everyone would get bored.
 
 He says he wants another evening with the group, but he does not want to send a message that makes people feel they have agreed to a whole schedule. He also does not want the invitation to be so vague that nobody knows what he is asking.
@@ -4041,6 +4105,22 @@ I ask what the exercise is supposed to make someone notice.
 **ISHA:** That's the question. The brief says the idea should be clear, but it doesn't say the page has to explain everything.
 
 She is not asking for a mark or a professional judgement. She wants to see whether someone who has not spent the morning staring at the layout can tell what the page is doing.
+
+Her phone lights up with a message from a classmate who saw a small preview earlier in the week. The classmate says the page looked interesting but they were not sure whether the heading or the open shape was meant to lead. Isha reads it twice. She does not look pleased, but she does not dismiss it either.
+
+**ISHA:** That's useful. It tells me what happened, not what I have to change.
+
+She explains that the classmate saw the preview on a phone, where the page was much smaller than the printed version. The feedback may be pointing to a hierarchy problem, or it may simply be a limitation of the preview. She wants to test the actual page before deciding.
+
+I ask whether she is going to send another version back immediately.
+
+**ISHA:** Not yet. If I change it every time someone says something, I'll end up with a page made out of everybody else's first reaction.
+
+She puts the phone face down and returns to the prints. The classmate's question joins the two tests already written in the margin: view it from the doorway and reduce it to a thumbnail. She adds a third note: ask one person who has not seen the brief what they think the page is trying to say. She does not need that person to choose a version. She only needs to hear what they understood before she explains it.
+
+**ISHA:** I want feedback I can use. I don't need somebody to take the decision away from me.
+
+She says she will ask a classmate after she has made the next adjustment, not because the assignment requires a group vote but because a second pair of eyes can reveal something she has stopped noticing. The design remains hers. The test is there to help her see it more clearly.
 
 **CHOICE — How do you look at the three versions?**
 
