@@ -100,7 +100,7 @@ test('save restoration preserves objective lifecycle flags and My Plans derives 
   const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
   const restore = main.slice(restoreStart, restoreEnd);
   assert.match(main, /retainObjectiveFlags/);
-  assert.match(restore, /retainObjectiveFlags\(rawFlags, retainedFlags\)/);
+  assert.match(restore, /retainObjectiveFlags\(rawFlags, retainedFlags, OBJECTIVES\)/);
   assert.match(restore, /flags: restoredFlags/);
   assert.match(main, /JSON\.stringify\(state\)/);
   const plansStart = main.indexOf('function renderPhonePlans(): void');
