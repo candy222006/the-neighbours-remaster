@@ -1,3 +1,9 @@
+## Route-count tooling integrity — 29 December 2026
+
+Found over-escaped digit/whitespace patterns in the selected-path counter's attendance/missed-scene filters. Corrected the regex source and added a regression assertion. Until the corrected parser and Node suite run on the exact head, prior current totals are not treated as verified and the five-hour minimum is not claimed.
+
+---
+
 ## C2-84 Ajji dialogue branch-state correction — 29 December 2026
 
 Found one remaining physical-state mismatch after the book bag/drawer correction: Ajji's line about the book taking up drawer space played even when C2-62 was missed and the book remained in the bag. Added an attended-C2-62 version and a bag-neutral missed-scene version. Regression assertion added; full-attendance player-facing route count unchanged.
