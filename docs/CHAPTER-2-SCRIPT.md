@@ -2061,27 +2061,17 @@ He puts the phone face down and returns to the rolled drawing.
 He has experience with building work, but that does not make him the inspector for every shared place in town. If he accepts a task, he wants to know exactly what it includes and who has agreed to it. He does not ask me to check the square or follow up on the report. The concern has been described and passed on; it has not become a repair, a safety certificate or a maintenance rota.
 
 
-Kiran leaves the photograph open for another moment, then turns the phone face down. I ask whether people usually understand the difference between asking him to look at something and asking him to take responsibility for it.
+Kiran leaves the photograph open for another moment, then turns the phone face down. He tells me about a small consultancy job where a drawing showed enough clearance for a doorway, but the first visit revealed that people carrying equipment had to turn awkwardly around a cabinet. The measurements were not wrong. They simply had not answered the question about how the room would be used.
 
-**KIRAN:** They understand it when we say it clearly. The trouble is that the words sound similar when somebody is worried. "Can you have a look?" can mean "Can you tell me what you see?" It can also mean "Can you take this off my hands and make it disappear?"
+**KIRAN:** We changed the layout after seeing the route in person. Nobody had made a mistake. We had only been looking at one part of the problem.
 
-He says he has learned to ask what the person actually needs before answering. Sometimes they only want to know whether the picture shows something obvious. Sometimes they want a qualified person to assess it. Sometimes they are hoping he will take over because they know he works in the field. Those are three different requests, even when they arrive in the same message.
+I look at the photograph again. The raised edge is visible, but the reason it is raised is not. The report can describe what someone saw without pretending to settle what needs to happen next.
 
-**CANDY:** Does saying no make people think you don't want to help?
+**CANDY:** So you have to know what the picture can answer before you decide what it means.
 
-**KIRAN:** Sometimes. Especially if they know you. They think familiarity should make the answer easier. But if I agree to something because I don't want to disappoint a neighbour, I can end up disappointing them in a much bigger way.
+**KIRAN:** Yes. And sometimes the honest answer is that it gives us the next question, not the conclusion.
 
-He tells me about a drawing he once reviewed for a project. The lines looked straightforward on the page, but the people who would use the space had a different route in mind. The drawing was not useless; it had simply answered a narrower question than the one people were asking. He had to go back, clarify the intended use and make sure the next decision belonged to the person responsible for it. He does not give a project name or describe it as a dramatic mistake. It was ordinary professional work: find the gap between what a document says and what somebody expects it to mean.
 
-**KIRAN:** A drawing can be correct and still not answer the question someone has brought to you.
-
-I look at the photograph again. The raised edge is visible. The reason it is raised is not. The difference seems obvious now, but I can see how easy it would be to fill the missing part with a guess.
-
-Kiran says the same thing happens when people ask him to approve a change before he has seen the full context. If he says something is fine, they may repeat the sentence without the conditions around it. If he says something needs checking, they may hear that as a warning about the whole place. He has to choose words that are accurate enough to survive being repeated.
-
-**KIRAN:** I don't mind explaining what I know. I mind when an explanation gets turned into a certificate I never gave.
-
-He checks the message once more. There is no new reply. The report can wait for the appropriate person to decide what assessment is needed. Kiran is not going to keep opening the photograph as if looking at it for another minute will reveal what is beneath the stone.
 
 I ask whether he ever misses the days when he could simply fix something without explaining the limits first.
 
