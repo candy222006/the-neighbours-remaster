@@ -194,3 +194,8 @@ This is a full scheduled-mainline selected-path estimate, not a guaranteed or ty
 ## Latest Chapter Two narrative batch — 28 December 2026
 
 The current branch adds personal continuity in C2-46 (Ananya and Candy discuss his own room without creating a design task), C2-26 (Candy and Rohan compare gaming habits without a new shared routine), and C2-14 (a sibling text exchange with Arjun). It also removes the neutral-Ananya fallback from C2-01/C2-12: named residents must be both previously met and actually present, and Candy-only choices cannot create resident outcomes. The seven major choices remain unchanged. The selected-path count remains unclaimed until a fresh independent parser is run against this exact screenplay and the result is editorially checked.
+
+
+## C2-23 narrative refinement — 28 December 2026
+
+C2-23 has been revised for a more natural Candy-only post-rain encounter. Repeated diagnostic caveats are reduced; the passer-by's practical question, Candy's limited answer, the changing weather and his decision not to photograph the moment now carry the scene. No new route flag or player-facing choice is added. No current route-length figure is claimed; a fresh independent parser remains required after the editorial batch.
