@@ -151,16 +151,16 @@ function stripAuthorText(id, scene, exclusions) {
       continue;
     }
     if (line.startsWith("**Author-only fallback:**")) continue;
-    if (/^(If (?:Candy|I) missed|If C2-\\d{2} was missed|If (?:he|I) missed|If both were missed|If either girl is not known|If no eligible resident is present)/i.test(line)) continue;
+    if (/^(If (?:Candy|I) missed|If C2-\d{2} was missed|If (?:he|I) missed|If both were missed|If either girl is not known|If no eligible resident is present)/i.test(line)) continue;
     const fullAttendancePrefixes = [
-      /^If Candy has met .*?,\\s*/,
-      /^If I have already met .*?,\\s*/,
-      /^If I met .*?,\\s*/,
-      /^If Candy attended C2-\\d{2}(?: or C2-\\d{2})?,\\s*/,
-      /^If I attended C2-\\d{2},\\s*/,
-      /^If (?:Ananya|Meera|Devika|Deepa|Kiran) is known(?: to Candy)? and (?:naturally )?present,\\s*/,
-      /^If at least one eligible resident is present,\\s*/,
-      /^If an eligible resident is present,\\s*/
+      /^If Candy has met .*?,\s*/,
+      /^If I have already met .*?,\s*/,
+      /^If I met .*?,\s*/,
+      /^If Candy attended C2-\d{2}(?: or C2-\d{2})?,\s*/,
+      /^If I attended C2-\d{2},\s*/,
+      /^If (?:Ananya|Meera|Devika|Deepa|Kiran) is known(?: to Candy)? and (?:naturally )?present,\s*/,
+      /^If at least one eligible resident is present,\s*/,
+      /^If an eligible resident is present,\s*/
     ];
     const attendancePrefix = fullAttendancePrefixes.find((pattern) => pattern.test(line));
     if (attendancePrefix) {
