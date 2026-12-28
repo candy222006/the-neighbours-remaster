@@ -2943,117 +2943,61 @@ The list goes back into the purse. The visit has not changed her routine or made
 **Cast:** Ananya; Candy. Market vendors remain incidental.  
 **Mainline role:** Continue Ananya's independent interior-design work. Show how she translates a client's vague feeling into practical questions, without turning Candy into her client or asking him to solve the design.
 
-I notice Ananya near the edge of the market, standing just beyond the shade of a fabric awning. She has a cloth shopping bag in one hand and a flat envelope in the other. A few small sample cards are spread across the top of the envelope.
+I notice Ananya near the edge of the market, standing just beyond the shade of a fabric awning. A cloth shopping bag hangs from one hand; in the other she holds a flat envelope with two sample cards resting on top.
 
-She is holding one card against the light, then placing it beside another.
+She holds one card against the daylight, then moves it beneath the awning.
 
 **ANANYA:** This is a ridiculous place to compare these.
 
-She says it is also the best light she has had all morning. The samples look different indoors, especially when the room has warm bulbs or a wall that reflects colour back onto them. She wants to see what they look like in ordinary daylight before she takes them to the client.
+She says it is also the best light she has had all morning. The warmer sample looks pale in the sun and richer in the shade. The cooler one appears crisp against the white envelope, but makes the wooden cabinet in her phone photograph look darker.
 
 I ask what she is choosing.
 
-She explains that the client wants a room to feel quieter. The room is used by several people at different times. One person reads there, another takes calls, and the family sometimes sits together in the evening. The client first asked for a new colour scheme, but Ananya realised that the room's noise was not only visual. The furniture was arranged so that people crossed through the middle whenever someone needed to reach the window.
+The client wants a room to feel quieter. Several people use it at different times: one reads there, another takes calls, and the family sits together in the evening. They first asked for a new colour scheme, but Ananya realised that the room's noise was not only visual. People cross through the middle whenever someone needs to reach the window.
 
 **ANANYA:** They asked me to make it calmer. I could give them a softer colour and still leave the room annoying to use.
 
-She shows me two sample cards. One is warmer and more familiar. The other is cooler and looks cleaner on the white envelope, but she is not sure how it will sit beside the existing wooden furniture.
-
-She holds both cards in the direct light, then moves them back beneath the awning. The warmer sample looks almost pale in the sun and richer in the shade. The cooler one seems crisp against the white envelope, but it makes the wood in the photograph look darker.
+She says the samples matter, but they cannot settle the brief by themselves. The client likes the warmer one in a photograph. Ananya wants to understand what they like about it before deciding whether that warmth belongs on the walls, in the lighting or somewhere else.
 
 **ANANYA:** A sample card is a question. It isn't the answer.
 
-She says the client will need to see the cards in the room at more than one time of day. A colour that feels calm in the morning may look flat under the evening lights. She does not want to remove an option because it looks wrong in the market, or choose one because it looks beautiful for a few seconds in the sun.
+She has asked to see the room when it feels most crowded. She wants to observe where people sit, when they move, and whether anyone has to shift furniture before using the space. The client had suggested replacing a table because it looked too large. On an earlier visit, Ananya noticed that the chairs were pushed close to the wall; pulling them out sent them into the walking route. Moving the chairs might solve more than buying a smaller table.
 
-She slides the two cards into separate sleeves so they do not rub against each other. The decision can wait until she has seen them against the actual walls and furniture.
+**ANANYA:** I don't want to sell someone a new table when moving the old one might be enough.
 
-**CANDY:** Which one do you like?
-
-**ANANYA:** I like one of them. The client has to live with it.
-
-She says she could choose the sample that photographs better, but the room is not being designed for a photograph. She wants to understand what the client means by "quiet". It could mean fewer colours, less glare, a place where a person can read without being interrupted, or simply a room where the furniture does not feel as if it is waiting to be moved.
-
-She has asked the client to show her the room at the time it feels most crowded. That will tell her more than a list of preferred colours. She wants to watch how people move through it before suggesting a new layout, and she has not promised that a different table or a new finish will solve the problem. The sample cards are only one part of a brief that still needs to become specific.
-
-A vendor calls to ask whether she wants another bag. Ananya folds the samples back into the envelope and buys a small amount of vegetables for home. She thanks him and steps aside so another customer can reach the stall.
+A vendor calls to ask whether she wants another bag. Ananya folds the samples into their sleeves and buys a small amount of vegetables. She thanks him and steps aside for the next customer.
 
 **CANDY:** Do clients usually know what they want?
 
 **ANANYA:** They know what they want to feel. They don't always know which part of the room is causing the opposite.
 
-She says this is not a criticism. Most people are not expected to know how to describe circulation, glare or the difference between a room looking open and feeling open. They know when something bothers them. Her job is to ask questions until the problem becomes specific enough to work on.
+She says that is not a criticism. People can describe what bothers them without knowing the language of circulation, glare or furniture placement. Her job is to ask questions until the problem becomes specific enough to work on.
 
-She gives an example from the current project. The client had asked for a smaller table because the existing one looked too large. When Ananya watched the room being used, she noticed that the table itself was not the main problem. The chairs were pushed too close to the wall, and people had to pull them out into the walking route. A smaller table might help, but rearranging the chairs could solve more of the daily frustration without buying anything.
+She takes out a small note for the next visit. It has three questions: which seat gets used most, when the room feels busiest, and whether the current arrangement makes anyone move something before sitting down. She has not written a shopping list or chosen a finish. She wants to see the room at both the morning and evening hours before recommending anything.
 
-**ANANYA:** I don't want to sell someone a new table when moving the old one might be enough.
+**CANDY:** Which sample do you like?
 
-She looks at the sample cards again. The colour still matters, but it is no longer the first decision.
+**ANANYA:** I like one of them. The client has to live with it.
 
-Ananya places the two sample cards beside a photograph of the wooden cabinet on her phone. One makes the wood look warmer; the other makes it appear darker. She says the client should see both beside the actual furniture before choosing. A room used for reading in the morning and conversation in the evening may need more than one kind of comfort, so she has written herself a reminder to look at the room at both times rather than relying only on the client's description.
+She smiles and slips the note behind the cards. A preference is useful information, she says, even when it does not settle the decision. If the warmer sample feels welcoming, she wants to understand why; if the cooler one feels too formal beside the existing furniture, that matters too.
 
 **CANDY:** Would you choose the one that makes the room look larger?
 
-**ANANYA:** Only if the room actually feels crowded. A colour can't create physical space. I need to compare the sample with the furniture and the way people move through it.
-
-She places the cards back in the envelope, keeping the two options separate. She has not chosen one for the client. The next visit will give her more information about the room's actual use. She says she has learned not to rush to show a solution just because she can draw one. A quick sketch can make a client feel that the problem has been understood before it has.
-
-**ANANYA:** I'd rather ask one more question than spend a week making a beautiful version of the wrong thing.
-
-I ask whether she ever gets impatient when a client cannot explain what is wrong.
-
-**ANANYA:** Sometimes I get impatient with the process. Not with the person. They are telling me something in the words they have. I have to work out what question will help.
+**ANANYA:** Only if the room actually feels crowded. A colour can't create physical space. I need to understand how people move through it.
 
 She checks the time and looks at the shopping bag.
 
 **ANANYA:** I have to get these home before I forget what I bought. Then I have a client call. A glamorous life.
 
-She says it with a smile, not as a complaint. She is carrying her own work and household routine at once, and neither needs to become Candy's responsibility. She folds the envelope closed and heads towards the lane.
+She says it with a smile, not as a complaint. Her work and household routine are travelling together this morning, and neither needs to become Candy's responsibility.
 
 Before leaving, she asks whether I have started noticing how people arrange the rooms and spaces they use. I say I am beginning to notice that the same place can feel different depending on what someone is trying to do.
 
 **ANANYA:** That's a good place to start. Just don't assume you know the answer because you've noticed one thing.
 
-She leaves with the samples and groceries. The client will decide what belongs in the room. Ananya's work is to make sure the choice responds to how the room is actually lived in.
-
-
-The two samples stay in her hand while we move a little farther along the awning. The light changes again. A passing cloud softens the brighter card, and the warmer one looks less yellow than it did a minute ago.
-
-**ANANYA:** That's why I don't send a photograph of a sample and call it a decision. The camera changes it, the screen changes it, and the room changes it again.
-
-She turns the cards over. On the back of each one she has written a small note about the conditions in which she wants to compare it. One says morning light; the other says evening lamp. Neither note names a winner.
-
-I ask whether the client has already chosen a favourite.
-
-**ANANYA:** They like the warmer one in the picture. But they haven't seen it beside the cabinet, and they haven't tried the room after sunset. I don't want to make their first preference sound foolish. I want to find out what they liked about it.
-
-She says a preference is useful information, even when it does not settle the decision. If the client likes the warmth, she can preserve that feeling in another way. If the cooler card makes the room feel too formal, that matters too. Her job is not to defend a sample; it is to understand what the people using the room are asking for.
-
-She opens the envelope and takes out a small note she has written for the next visit. There are three questions, not a presentation: which seat is used most often, when the room feels busiest, and whether the current arrangement makes anyone move something before they can sit down. She has not written a list of products to sell. She wants to watch the room before recommending a purchase.
-
-**ANANYA:** People often describe the thing they want changed. Sometimes the thing causing the trouble is somewhere else.
-
-She gives the example of a chair that keeps being moved away from a window. The client had thought the chair was too large. When Ananya watched the room, she realised the curtain caught on its back whenever someone opened the window. The chair was comfortable; the small daily irritation was the curtain. Moving the chair a little solved more than replacing it would have.
-
-I ask whether she enjoys that part of the work more than choosing colours.
-
-**ANANYA:** I like both. Colour is not decoration after the practical work is done. It changes how a room feels. But if I choose it before I understand the room, I'm just making a nice picture.
-
-She slides the cards into the envelope and closes it carefully so their edges do not bend. The shopping bag is heavier now; she changes hands without interrupting the conversation. I notice a packet of coriander leaves near the top.
-
-**CANDY:** You managed to turn a market stop into a work visit.
-
-**ANANYA:** I was already here. The samples came with me. That's the whole secret.
-
-She laughs, then checks that the envelope is still flat. Her next client visit will be more useful because she has resisted choosing too early. The decision belongs to the people who live in that room, and she wants them to recognise their own routine in the result rather than feel that a designer has imposed a perfect-looking answer.
-
-Before she leaves, she folds the note once and slips it behind the samples. She says she will ask the questions, listen to the answers and then decide whether the layout, the colour or both need to change. She is not promising that the next visit will settle everything.
-
-**ANANYA:** A good meeting doesn't always end with a choice. Sometimes it ends with a better question.
-
-She heads towards the lane with the groceries and the envelope held separately. I stay beneath the awning for a moment, watching the two sample colours change as the cloud moves. They are still the same cards. The light around them is what has changed.
+She heads towards the lane with the groceries and the envelope held separately. The client will decide what belongs in the room. Ananya's work is to make sure the choice responds to how the room is actually lived in.
 
 **Continuity:** This is a separate professional-life scene from C2-19's square-layout drawings and C2-46's resident trial comparison. It does not create a new client NPC, a new business, a design contract for Candy or a friendship/romance shortcut. Ananya's client work remains hers.
-
 ---
 
 ## C2-52 — The window table changes hands
