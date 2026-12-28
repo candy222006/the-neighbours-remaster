@@ -1,3 +1,13 @@
+## Late Chapter Two closing-scene polish — 29 December 2026
+
+C2-71 had two rounds of explanation repeating the same Ananya/Meera/Devika positions and the same Deepa/Kiran boundaries. Removed the duplicated authorial passages while preserving the resident disagreement, the selected C2-28 outcome, the passerby's notice question and the limited resident decision. C2-84's post-action reflection repeated the same point about the book not deciding Candy's length of stay; condensed two paragraphs while retaining the emotional payoff and family exchange.
+
+Added natural Kannada-English code-switching in C2-72, C2-73, C2-75 and C2-81 (`Sari`, `Ayyo`, `Swalpa wait`) to better align the third-week dialogue with the voice guide.
+
+Net common-prose change: **−283 words** under the committed parser tokenizer. Updated arithmetic estimate: **72,036 shortest / 72,087 representative / 72,238 longest**. This applies the tokenizer delta to the previous exact parser baseline; it is not a fresh parser run or measured runtime. CI/Node execution remains pending.
+
+---
+
 
 
 ## Chapter Two route target reached — 28 December 2026
