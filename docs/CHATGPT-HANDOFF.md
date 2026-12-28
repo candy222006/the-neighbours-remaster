@@ -1,3 +1,12 @@
+## Current execution update — 29 December 2026 (Chapter One route-metric test memory fix)
+
+- Refreshed live state: PR #371 remains open, draft and unmerged; current head is `c5ff978dbf2d02a0cc3d2764ee034b4c2922da9b`. The PR base is still `a584c2dc838232c5f9abbde888c76179acd0f5a6`; current main has advanced, so the PR is diverged/non-mergeable. Do not rebase or merge during the editorial pass.
+- The latest available Chapter One workflow attempt (#52383926022) failed because `tests/story.test.mjs` exhausted Node's 4 GB heap while evaluating the flag-aware route-metric test. The other 741 tests completed successfully; the failing test file was terminated by SIGABRT before its tests could finish. This was a test-audit scalability failure, not evidence of a narrative assertion failure.
+- Fixed the route-metric memoization in `tests/story.test.mjs`: memo keys now retain only flags that can affect choices reachable from the current beat. The helper traverses the forward story graph (with cycle protection) and caches the relevant gate-flag set per beat. This prevents historical one-shot flags from creating equivalent duplicate states.
+- Commit: `c5ff978dbf2d02a0cc3d2764ee034b4c2922da9b` — “Bound Chapter One route metrics to relevant future flags”.
+- No workflow run exists for this exact commit on either `pull_request` or `push`; the correction is committed but not yet CI-verified. Do not report the test or build as passing.
+- Next: obtain exact-head verification when a workflow can be triggered; continue the full Chapter One editorial/continuity/accessibility audit in parallel. Preserve all meaningful route and choice outcomes. Chapter Two remains second in sequence and must not be reopened until Chapter One passes its gates.
+
 ## Authoritative Version 1 scope and current story execution — 29 December 2026
 
 **Version 1 contains exactly two authored story chapters: Chapter One and Chapter Two. Chapters Three through Seven are future-expansion material and are not part of Version 1. Do not continue Chapter Three after Chapter Two.**
