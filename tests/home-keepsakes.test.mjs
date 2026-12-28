@@ -59,5 +59,6 @@ test('home exploration renders, saves and restores the selected keepsake', () =>
   assert.match(main, /replaceHomeKeepsake\(state\.flags, hotspot\.id, photo\)/);
   assert.match(main, /getHomeKeepsake\(state\.flags, selected\.id\)/);
   assert.match(main, /retainHomeKeepsakeFlags\(rawFlags,/);
+  assert.match(main, /flag\.startsWith\('home-keepsake:v1:'\) \|\| flag\.startsWith\('phone-photo:'\) \? 2000/);
   assert.match(main, /home-keepsake-card/);
 });
