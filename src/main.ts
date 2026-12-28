@@ -288,12 +288,20 @@ const neighbourhoodPosts: NeighbourhoodPost[] = [
 function unlockedPhoneMessages(): PhoneMessage[] {
   return phoneMessages.filter(message => state.flags.includes(message.requiresFlag));
 }
+function currentPhoneReminderPeriod(): Exclude<PhoneReminderPeriod, 'ANYTIME'> {
+  if (state.mode === 'story') {
+    const period = story[state.beatId]?.period?.toUpperCase();
+    if (period === 'MORNING' || period === 'AFTERNOON' || period === 'EVENING' || period === 'NIGHT') return period;
+  }
+  return currentWorldPeriod(state.world);
+}
+
 function updatePhoneBadge(): void {
   const unreadGroup = unlockedPhoneMessages().filter(message => !state.readMessages.includes(message.id)).length;
   const unreadPrivate = phoneThreads.filter(thread => state.flags.includes(thread.requiresFlag) && !state.flags.includes('phone-thread-read:' + thread.id)).length;
   const unseenPosts = neighbourhoodPosts.filter(post => state.flags.includes(post.requiresFlag) && !state.flags.includes('phone-feed-seen:' + post.id)).length;
   const unreadFamily = getFamilyCheckIns(getObjectiveDayIndex()).filter(message => !state.readMessages.includes(message.id)).length;
-  const dueReminders = getDuePhoneReminders(state.flags, state.world.dayIndex, currentWorldPeriod(state.world)).length;
+  const dueReminders = getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod()).length;
   const unread = unreadGroup + unreadPrivate + unseenPosts + unreadFamily + dueReminders;
   const badge = $('#phone-unread');
   badge.hidden = unread === 0;
@@ -825,9 +833,9 @@ function createPhoneReminderEditor(existing?: PhoneReminder): HTMLFormElement {
   const date = document.createElement('input');
   date.type = 'date';
   date.required = true;
-  date.min = phoneReminderDateInputValue(getWorldDate(state.world));
-  date.max = phoneReminderDateInputValue(phoneReminderDate(state.world.dayIndex + 90));
-  date.value = phoneReminderDateInputValue(phoneReminderDate(existing?.dayIndex ?? state.world.dayIndex));
+  date.min = phoneReminderDateInputValue(getCurrentGameDate());
+  date.max = phoneReminderDateInputValue(phoneReminderDate(getObjectiveDayIndex() + 90));
+  date.value = phoneReminderDateInputValue(phoneReminderDate(existing?.dayIndex ?? getObjectiveDayIndex()));
   dateLabel.append(date);
   const periodLabel = document.createElement('label');
   periodLabel.textContent = 'TIME';
@@ -864,7 +872,7 @@ function createPhoneReminderEditor(existing?: PhoneReminder): HTMLFormElement {
   form.addEventListener('submit', event => {
     event.preventDefault();
     const dayIndex = phoneReminderDayIndex(date.value);
-    if (dayIndex === null || dayIndex < state.world.dayIndex || dayIndex > state.world.dayIndex + 90) {
+    if (dayIndex === null || dayIndex < getObjectiveDayIndex() || dayIndex > getObjectiveDayIndex() + 90) {
       toast('Choose a date from today through the next 90 in-game days.');
       return;
     }
@@ -943,10 +951,11 @@ function renderPhoneReminderList(container: HTMLElement): void {
 function renderPhoneCalendar(): void {
   const container = $('#phone-calendar-content');
   container.innerHTML = '';
-  const currentDay = currentWorldDay(state.world);
+  const currentDayIndex = getObjectiveDayIndex();
+  const currentDay = WORLD_DAYS[currentDayIndex % WORLD_DAYS.length];
   if (!WORLD_DAYS.includes(selectedPhoneCalendarDay as typeof WORLD_DAYS[number])) selectedPhoneCalendarDay = currentDay;
   const heading = document.createElement('h3');
-  heading.textContent = 'Town calendar · Week ' + state.world.week;
+  heading.textContent = 'Town calendar · Week ' + (Math.floor(currentDayIndex / WORLD_DAYS.length) + 1);
   const intro = document.createElement('p');
   intro.textContent = 'A look at the people and places that shape the day. Choose another day to see its usual rhythm.';
   container.append(heading, intro);
@@ -969,7 +978,7 @@ function renderPhoneCalendar(): void {
   const selectedHeading = document.createElement('h4');
   selectedHeading.textContent = selectedPhoneCalendarDay + (selectedPhoneCalendarDay === currentDay ? ' · TODAY' : '');
   container.append(selectedHeading);
-  const selectedDayIndex = Math.floor(state.world.dayIndex / WORLD_DAYS.length) * WORLD_DAYS.length + WORLD_DAYS.indexOf(selectedPhoneCalendarDay as typeof WORLD_DAYS[number]);
+  const selectedDayIndex = Math.floor(currentDayIndex / WORLD_DAYS.length) * WORLD_DAYS.length + WORLD_DAYS.indexOf(selectedPhoneCalendarDay as typeof WORLD_DAYS[number]);
   const selectedReminders = getPhoneReminders(state.flags).filter(reminder => reminder.dayIndex === selectedDayIndex && !reminder.completed);
   if (selectedReminders.length) {
     const reminderSection = document.createElement('section');
@@ -1045,7 +1054,7 @@ function renderPhoneNotifications(): void {
       notifications.push({ title: 'New neighbourhood post · ' + post.author, detail: post.body, tab: 'feed' });
     }
   }
-  for (const reminder of getDuePhoneReminders(state.flags, state.world.dayIndex, currentWorldPeriod(state.world))) {
+  for (const reminder of getDuePhoneReminders(state.flags, getObjectiveDayIndex(), currentPhoneReminderPeriod())) {
     notifications.push({ title: 'Reminder · ' + reminder.title, detail: formatWorldDate(phoneReminderDate(reminder.dayIndex)) + ' · ' + reminder.period, tab: 'calendar' });
   }
   const heading = document.createElement('h3');
