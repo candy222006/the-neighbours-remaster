@@ -280,7 +280,6 @@ function countRoute(mode) {
     ...branchGroup(
       scenes["28"],
       "Conditional outcome — use only the paragraph matching",
-    "C2-28 outcome — use exactly one path:",
       /^- \*\*/
     ),
     stripLabels: true
