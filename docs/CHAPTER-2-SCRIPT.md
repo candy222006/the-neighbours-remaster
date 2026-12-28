@@ -4399,7 +4399,7 @@ Before I leave, she returns to the first print.
 
 She closes the folder. Her personal project has a direction, but it remains hers to discover. The photographs do not explain the town. They give her a reason to keep looking.
 
-**Continuity:** This scene seeds Meera's independent monsoon photo essay. It is distinct from C2-17/C2-47's shared-square documentation and C2-59's freelance-scope decision. Candy's observation may inform Meera's private working note, but he does not choose the images, title or sequence. If Candy misses this scene, C3-02 must introduce the project from Meera's current state without implying that he saw these June prints.
+**Continuity:** This scene seeds Meera's independent monsoon photo essay. It is distinct from C2-17/C2-47's shared-square documentation and C2-59's freelance-scope decision. Candy's observation may inform Meera's private working note, but he does not choose the images, title or sequence. If Candy misses this scene, C3-02 must introduce the project from Meera's current state without implying that he saw these June prints or knows the provisional title *Between showers*. If he attended C2-61, Meera may recall that working title, but it remains provisional and hers.
 
 ---
 ## C2-63 — The space between the prints
