@@ -3205,6 +3205,7 @@ function saveToSlot(id: string): void {
     toast('Could not save there. Your previous active slot is unchanged.');
     return;
   }
+  marketBasket = {};
   $('#save-slots-modal').hidden = true;
   toast('Current story saved to ' + id.toUpperCase() + '.');
 }
@@ -3222,6 +3223,7 @@ function loadSlot(id: string): void {
     return;
   }
   activeSlotId = id;
+  marketBasket = {};
   const refreshed = save(true);
   $('#save-slots-modal').hidden = true;
   begin(true);
@@ -3235,6 +3237,7 @@ function startNewGameInSlot(id: string): void {
   activeNeighbourVisit = endNeighbourHomeVisit(activeNeighbourVisit);
   neighbourHomeActionFeedback = null;
   selectedHomeHotspot = null;
+  marketBasket = {};
   $('#home-exploration-modal').hidden = true;
   state = freshState();
   const stored = save(true);
