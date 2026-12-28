@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 
 test("Chapter Two route counter covers the required route and seven major choices", () => {
@@ -50,4 +51,16 @@ test("Chapter Two route counter covers the required route and seven major choice
     assert.ok(state.longest.words >= state.representative.words);
     assert.ok(state.representative.words >= state.shortest.words);
   }
+});
+
+
+test("C2-46 client-room callback is attendance-gated and kept distinct from the shared-square scene", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const parser = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
+  const matrix = readFileSync("docs/CHAPTER-2-ROUTE-AND-KNOWLEDGE-MATRIX.md", "utf8");
+  assert.ok(screenplay.includes("**C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:**"));
+  assert.ok(screenplay.includes("If I visited Ananya for the client-room follow-up"));
+  assert.ok(parser.includes("**C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:**"));
+  assert.match(matrix, /C2-46.*paper-bridge school project/);
+  assert.match(matrix, /C2-46.*client-room/);
 });
