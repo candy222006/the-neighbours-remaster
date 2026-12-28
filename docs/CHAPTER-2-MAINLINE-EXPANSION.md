@@ -1,3 +1,11 @@
+## Full first-meeting and missed-scene recovery audit — 28 December 2026
+
+Rechecked the first-meeting/recovery chain across the required scenes and the optional C2-41 route. The chains now remain self-contained: Meera can be introduced at C2-17, recovered at C2-59/C2-47/C2-28, and her home visit C2-61 is skipped until she is known; Kiran can be recovered in C2-20 after missed C2-44; Isha and Deepa have C2-60 recovery; Rohan and Tara have C2-26/C2-37 recovery; Kavitha/Sandeep's C2-45 introduction is not falsely assumed by the public note in C2-25. C2-41 now introduces Deepa/Kabir only if C2-42/C2-20 were missed.
+
+C2-47/C2-28 Meera recovery text explicitly uses the existing `met-meera` flag. No new flags or introductions were added. The audit found no further unsupported acquaintance or knowledge claims.
+
+---
+
 ## C2-61 provisional-title knowledge gate — 28 December 2026
 
 Updated C2-61's cross-chapter continuity note after integrating *Between showers* as Meera's provisional working title. If Candy attended C2-61, a later reference may recall that title, while preserving its provisional status and Meera's authorship. If he missed C2-61, a later scene must not assume he saw the prints or knows the title. No Chapter Three screenplay work was started.
