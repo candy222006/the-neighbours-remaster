@@ -33,3 +33,13 @@ test('market basket quantity controls respect stock and wallet totals without re
   assert.match(css, /\.market-quantity-controls/);
   assert.match(css, /\.market-basket-actions/);
 });
+
+test('unsaved market basket never leaks into a different save slot', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  for (const name of ['function saveToSlot', 'function loadSlot', 'function startNewGameInSlot']) {
+    const start = main.indexOf(name);
+    const end = main.indexOf('\n}', start) + 2;
+    assert.ok(start >= 0 && end > start, name + ' should exist');
+    assert.match(main.slice(start, end), /marketBasket = \{\}/);
+  }
+});
