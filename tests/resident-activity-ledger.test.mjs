@@ -120,7 +120,7 @@ test('recent routine context is shown only when a resident is actually around at
   assert.match(cards, /getLatestResidentActivity\(/);
   assert.match(cards, /daily-person-recent-activity/);
   assert.match(cards, /EARLIER TODAY|YESTERDAY/);
-  assert.match(main, /recordResidentActivityWindow\(\s*state\.residentActivities/);
+  assert.match(main, /recordResidentActivityWindow\(\s*state\.residentActivities,\s*day,\s*period,\s*state\.flags,\s*state\.world\.dayIndex/);
 });
 
 test('conflicting multi-location resident entries are excluded while unambiguous routines are recorded', async () => {
