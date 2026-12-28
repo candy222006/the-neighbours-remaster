@@ -4844,7 +4844,7 @@ function renderComputerLearningLesson(container: HTMLElement, lessonId: string):
         state.flags.push('learning-course-complete:' + course.id);
         state.history.push('Computer — Learning: completed the ' + course.title + ' course.');
       }
-      state.world = advanceWorldTime(state.world);
+      advanceWorldTimeWithinNeighbourHomeVisit();
       save(true);
       $('#computer-status').textContent = 'LEARNING · ' + currentWorldDay(state.world) + ' · ' + currentWorldPeriod(state.world);
       renderComputerLearningCourse(container, course.id);
