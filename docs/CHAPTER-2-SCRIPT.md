@@ -1294,42 +1294,44 @@ The notice remains pinned beside the trial description. It does not create a new
 **Provisional window:** Tuesday 23 June, afternoon, after the day's rain.  
 **Location:** Green path and the approach to the square.  
 **Cast:** Candy alone; no named resident is required.  
-**Mainline role:** Let weather reveal a practical difference while keeping a wet-surface observation separate from a technical diagnosis or the bench decision.
+**Mainline role:** Let weather reveal a practical difference while giving Candy a small, self-directed experience of the neighbourhood. Keep observation separate from technical diagnosis or a permanent bench decision.
 
 The rain has stopped, but the path is still dark with water. Drops fall from the leaves at uneven intervals. Near the bend, a shallow stream crosses the edge of the paving and disappears into the soil beside the green strip.
 
-I stop before reaching it. The wet patch is not especially wide, but it changes the route. The dry strip on the other side is narrow, and a person coming from the opposite direction would have to choose where to pass.
+I slow down before reaching it. The wet patch is not especially wide, but it changes the route. The dry strip on the other side is narrow, and someone coming from the opposite direction would have to choose where to pass.
 
-A cyclist slows near the bend, looks at the water and takes the wider turn. A little later, someone walking with a folded umbrella waits beneath the tree until a scooter has passed on the road. Nobody seems surprised. They make small adjustments and continue.
+A cyclist approaches, eases off the pedals and takes the wider turn. A little later, someone with a folded umbrella waits beneath the tree until a scooter has passed on the road. The movements are small and unremarkable. Still, the path feels different from the one I crossed yesterday.
 
-The person with the umbrella glances towards me, then at the shallow stream crossing the paving.
+The person with the umbrella glances towards me, then at the shallow stream.
 
 **PASSER-BY:** Is it deep there?
 
-I say I cannot tell from where I am standing. I have not crossed it, and I do not know how slippery the surface is. The wider strip beyond the bend looks drier, but I cannot promise what it feels like underfoot.
+I look at the water and the darker paving around it.
 
-They look along the path, then choose the wider approach. There is no complaint, only a small nod before they continue. I have not given them a safety assessment. I have only been honest about what I can see.
+**CANDY:** I can't tell from here. The strip beyond the bend looks drier, though.
 
-The water keeps moving along the edge of the paving. A few drops fall from the leaves and join it. The person is already past the bend by the time I look up again.
+They follow my glance, consider it, then take the wider approach. There is no complaint or dramatic pause, just a nod before they continue. I watch until they reach the other side.
 
-I stay on the dry side. There is no reason to test the wet surface by walking through it. From here I can see where the water gathers, but not where it comes from. It may have run down from the path, spilled from somewhere nearby or collected because the soil is already saturated. I cannot tell.
+The air smells of wet soil and leaves. Somewhere behind the houses, a pressure pump starts and stops. Water keeps moving along the edge of the paving, but the little stream is already thinner than it was when I first arrived. A few drops fall from the tree and break the surface.
 
-The bench is a little farther along. Its legs are dry, though the ground around the tree is damp. The rain has changed how much of the square is comfortable to use, but it has not told me whether the bench should move.
+I stay on the dry side. The bench is a little farther along, its legs dry while the ground around the tree remains damp. The rain has changed how comfortable the square is to use, but it has not told me whether the bench should move. That is a different question, and I don't need to answer it just because I am standing here.
 
-I think about the drawings Ananya showed me. A dry plan can show the width of a route and the position of a bench. It cannot show exactly how water will travel after a particular shower. The photograph Meera considered taking could record the wet patch, but it could not explain its cause. A single observation can be useful without being a complete answer.
+A bus passes on the road beyond the lane. Its tyres send a brief hiss across the wet surface. For a moment, the smell of rain becomes sharper, then fades again. I notice that I have stopped looking at the square as one arrangement. The route, the tree and the bench each feel different depending on where I am standing and what the weather has left behind.
 
-I look at the wet patch once more before leaving. It has begun to shrink at the edges, though water still runs along the shallow groove. I note the location and the time in my head, along with the fact that it rained earlier. I do not know whether the paving is uneven or whether the water is simply following the lowest part of the surface.
+I think about the drawings Ananya showed me. A dry plan can show the width of a route and the position of a bench. It cannot show exactly how water will travel after a particular shower. Meera's photographs could record the wet patch, but a frame would only hold one moment. Neither would tell me where the water came from.
 
-I take the wider dry approach rather than stepping through the water to prove the route is usable. The square remains open, but the best path through it has changed for this hour. A dry afternoon cannot tell the residents everything about a rainy one; at the same time, one shower is not a complete picture.
+The person with the umbrella is gone. I don't know whether they chose the wider path because it was safer, more comfortable or simply easier. I only saw the choice they made. That feels like enough to remember.
 
-At the entrance, the bench is still where it was. Someone has left enough room to pass, but I cannot tell whether the same would be true if two people approached from opposite directions while the ground was wet. The water may be gone by evening. That does not make the observation useless; it means the conditions have changed.
+I take the wider dry approach rather than stepping through the water. At the entrance, I pause and look back. The wet patch has begun to shrink at the edges, though a narrow line of water still follows the shallow groove. By evening it may be gone. Tomorrow's rain, if there is any, may leave it somewhere else.
 
-I leave the wet patch separate from the bench discussion. I have seen what it looked like after this shower, not diagnosed a drainage fault or decided that the paving is unsafe. The rain has changed the route for this hour. It has not delivered a verdict on the whole design.
+For a moment I consider taking a photograph. My phone is already in my hand, but I put it away. A picture would preserve the dark paving and the little stream; it would not preserve the reason the passer-by waited or what the surface felt like beneath their shoes. I don't need to turn every thing I notice into evidence.
 
+I continue towards the lane. The square is still being used: someone crosses near the wall, another person pauses beneath the tree, and a child calls from somewhere beyond the green strip. Nothing has been settled by this afternoon. I have simply learned that the same place can ask for a different route after a shower, and that noticing the difference does not mean I know its cause.
 
-**Continuity and consequence:** This is a Candy-only observation. Do not insert Ajja, Meera or another named resident into the scene; their schedules do not establish a conversation here. The selected response may be recalled as Candy's own observation, but it cannot set a drainage fault, safety assessment, repair or bench-move decision. Any later technical follow-up must come from an appropriate source.
+The rain has changed the path for an hour. I can leave it at that.
 
----
+**Continuity and consequence:** This is a Candy-only observation. Do not insert Ajja, Meera or another named resident into the scene; their schedules do not establish a conversation here. Candy may remember the temporary route difference, but the scene cannot set a drainage fault, safety assessment, repair or bench-move decision. Any later technical follow-up must come from an appropriate source.
+
 
 ## C2-24 — The corner after school
 
