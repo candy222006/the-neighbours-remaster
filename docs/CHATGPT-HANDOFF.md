@@ -2465,3 +2465,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - No new event, choice, relationship milestone, schedule, flag, task, route gate or system. Latest screenplay commit: `4816d6abf2121f82cec4d2015d71a338ef35da53`. Exact-head CI and route recount pending; latest verified count 52,859 / 52,920 / 53,047 predates the current screenplay trims.
 - Current Chapter Two screenplay headings: C2-15, C2-29, C2-16, C2-17, C2-19, C2-25, C2-23, C2-24, C2-20, C2-62, C2-22, C2-26, C2-36, C2-21, C2-37, C2-28, C2-32, C2-42, C2-43, C2-44, C2-45, C2-46, C2-47, C2-48, C2-49, C2-50, C2-51, C2-52, C2-53, C2-54, C2-55, C2-56, C2-57, C2-41, C2-58, C2-59, C2-60, C2-61, C2-63, C2-01, C2-12, C2-14.
 - Continue Chapter Two only. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
+
+
+## Current execution checkpoint — 28 December 2026 (C2-36 / C2-37)
+
+- C2-36 tightened by **1,641 characters**: removed repeated explanation of the passer-by's comment, drawing limitations and trial/report boundary while preserving the lived sit/stand/bag test and Candy's non-responsibility boundary.
+- C2-37 tightened by **650 characters**: removed repeated narration around Tara's music-group collaboration while preserving both C2-48 callback paths, the specific transition experiment, the emotional difficulty of accepting a group edit and Tara's ownership of the next rehearsal.
+- Current repetition removed across nine scenes: C2-29 (1,047), C2-25 (1,240), C2-46 (729), C2-52 (794), C2-23/C2-24 (2,340), C2-26 (994), C2-36 (1,641), C2-37 (650) = **9,435 characters**.
+- No choices, cast, locations, schedules, flags, route gates, tasks or systems changed. Latest screenplay commit: `5cce8343d96d027f8126507f2e37eafbe029c5c8`. Exact-head CI and route recount pending; previous 52,859 / 52,920 / 53,047 count predates all current screenplay trims.
+- Continue Chapter Two chronologically: next mainline day is Sunday 28 June, C2-28's two independently triggered segments, then C2-32. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
