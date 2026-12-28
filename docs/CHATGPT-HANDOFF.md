@@ -1,3 +1,13 @@
+# Latest execution checkpoint — 28 December 2026 (Chapter Two third-week expansion begins)
+
+- Extended Chapter Two's campaign window from 15–28 June to 15 June–5 July 2026. C2-14 now closes on Monday 6 July after the third week, rather than immediately after the two-week shared-space trial.
+- Added C2-64, **“The lane without lights”** (Monday 29 June evening): a brief neighbourhood power cut creates a small, ordinary shared moment across verandas. Candy, Ajja and Ajji are guaranteed; neighbours appear only when known and naturally present. No emergency, recurring event, new system, task, flag or relationship change.
+- Screenplay commit: `14346715bee555550cdd6d445a4cec7a79043322`; callback/date-boundary commit: `d90e96804fa89f6deafef60808df3baa739b6a55`. C2-14's power-cut memory is attendance-gated.
+- Added 1,584 scene tokens plus a short conditional callback. No exact-head parser or CI result yet; do not publish a new selected-path total.
+- Continue Chapter Two only. Build the remaining third-week scenes around real aftermath from C2-28, new character decisions and independent neighbourhood life; avoid filler and duplicate companion material. Do not merge/rebase or review Mira's systems.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-14 Kabir callback)
 
 - Added a C2-20-attendance-gated closing callback: Candy remembers Kabir leaving the bus-stop question open, with the model still his to change. If C2-20 was missed, omit the callback; do not claim a final design or optional C2-41 outcome.
