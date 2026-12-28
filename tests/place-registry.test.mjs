@@ -22,6 +22,7 @@ async function loadTypeScript(path) {
 
 const places = await loadTypeScript('../src/world/places.ts');
 const world = await loadTypeScript('../src/world/daily-loop.ts');
+const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
 
 test('town registry has unique stable IDs and identifies the six principal homes and enterable destinations', () => {
   const ids = places.townLocations.map(place => place.id);
