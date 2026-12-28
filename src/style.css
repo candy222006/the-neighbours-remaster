@@ -1532,3 +1532,10 @@
 .phone-message-composer-actions button{min-height:36px;padding:8px 14px;border:1px solid #526b50;background:#526b50;color:#fffdf2;font-size:9px;font-weight:900;letter-spacing:.08em}
 .phone-message-composer-actions button:disabled{border-color:#b6b8ac;background:#d8d9d1;color:#73766c}
 .phone-message-composer-note{margin:0;color:#737767;font-size:10px;line-height:1.45}
+
+.phone-player-private-message{max-width:90%;margin:8px 0 8px auto;padding:10px 12px;border:1px solid #a6b99a;background:#e7efe2;color:#465744}
+.phone-player-private-message small{display:block;margin-bottom:5px;color:#6d7e64;font-size:9px;font-weight:900;letter-spacing:.08em}
+.phone-player-private-message p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.5}
+.phone-private-message-composer{display:grid;gap:7px;margin:12px 0;padding:11px;border:1px solid #9da98e66;background:#f3f0e6}
+.phone-private-message-composer>label{color:#4f614b;font-size:10px;font-weight:900;letter-spacing:.06em}
+.phone-private-message-composer textarea{width:100%;min-height:58px;resize:vertical;padding:8px;border:1px solid #b6b9a8;background:#fffdf7;color:#384336;font:12px/1.45 Georgia,serif}
