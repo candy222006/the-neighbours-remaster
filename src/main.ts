@@ -45,7 +45,7 @@ import { createWardrobeState, equipOwnedOutfit, getWardrobeOutfit, normalizeWard
 import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior';
 import type { PetId } from './world/pets/types';
 import { createHarbourState, normaliseHarbourState, restockHarbour, buyHarbourUpgrade, setHarbourPrice, openHarbourDay, getHarbourForecast, HARBOUR_UPGRADES } from './world/harbour-days';
-import { createBattleState, stepBattle, reloadBattleWeapon, battleAliveCount, type BattleState, type BattleInput } from './world/last-stand';
+import { createBattleState, stepBattle, reloadBattleWeapon, battleAliveCount, getBattleRadar, type BattleState, type BattleInput } from './world/last-stand';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS, getComputerNotes, hasLegacyComputerNote, replaceComputerNotes, MAX_COMPUTER_NOTES, MAX_COMPUTER_NOTE_BODY_LENGTH, MAX_COMPUTER_NOTE_TITLE_LENGTH, type ComputerNote, getComputerUserFiles, replaceComputerUserFiles, MAX_COMPUTER_USER_FILES, MAX_COMPUTER_USER_FILE_NAME_LENGTH, MAX_COMPUTER_USER_FILE_CONTENT_LENGTH, type ComputerUserFile, retainComputerTaskFlags } from './world/computer';
 import { getFreelanceCompletionFlag, getFreelanceTask, retainFreelanceCompletionFlags } from './world/freelance-work';
 import { WORKSPACE_APPS, getWorkspacePinnedAppIds, getWorkspaceTaskSearchItems, searchWorkspaceItems, toggleWorkspacePin, type WorkspaceSearchItem } from './world/computer-workspace';
