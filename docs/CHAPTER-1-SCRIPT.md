@@ -1930,3 +1930,7 @@ The Saturday evening family conversations and Sunday lakeside family exchanges n
 ## Saturday evening metadata safeguard — 29 December 2026
 
 The Saturday evening family scenes retain their original living-room background, Saturday/EVENING clock metadata and Sunday handoffs after the multi-speaker narration rewrite. A regression test now checks all four scenes, the home-to-reflection transition, both optional reflection destinations and their Sunday return.
+
+## Thursday market continuity — 29 December 2026
+
+The mustard-seed shop directions are now given once: the first shopkeeper beat points Candy to the next shop, and the follow-up conversation refers back to those directions rather than pointing it out again. A regression test protects the sequence and the return to the Devika encounter.
