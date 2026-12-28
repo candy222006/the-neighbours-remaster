@@ -190,7 +190,7 @@ export function getHomeRoomDescription(roomId: HomeRoom['id'], flags: readonly s
     .map(choice => ({ ...choice, index: flags.lastIndexOf(choice.flag) }))
     .filter(choice => choice.index >= 0)
     .sort((left, right) => right.index - left.index)[0];
-  const plantDetails: Partial<Record<HomeRoom['id'], { plantId: string; detail: string }[]> = {
+  const plantDetails: Partial<Record<HomeRoom['id'], { plantId: string; detail: string }[]>> = {
     veranda: [
       { plantId: 'jasmine-pot', detail: 'The jasmine pot has been watered during a recent visit, and the soil looks cared for.' }
     ],
