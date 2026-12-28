@@ -2123,3 +2123,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Latest screenplay commit: `5d0ed4b9e604762afccc475168304a65d68fbcb2`. Verify game #2607 was queued on this exact head at the time of this note; do not claim it passed until completed.
 - The last confirmed route count remains 54,171 / 54,209 / 54,294 from Verify #2602 on the preceding screenplay head. The new C2-37 words are not included in those figures; refresh the parser output from #2607 before publishing an updated count.
 - Chapter Two only. Keep the 72,000–86,400 player-facing-word target unmet until the parser proves otherwise; no timed runtime claim. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase PR #283 during this story pass.
+
+
+## Current narrative pass — 28 December 2026 (Tara and after-school square use)
+
+- Expanded C2-37 with a deeper beat about Tara hearing her arrangement in context and recognising the difference between a clear first version and a finished answer. Other players' timing and phrasing reveal possibilities she could not hear alone; Tara keeps ownership and carries a specific listening intention into the next existing rehearsal.
+- Expanded C2-24 with a brief child-led interaction: another child asks to join at a slower pace, and the children adapt their game while still disagreeing about the rules. This is an incidental observation, not a new named NPC, child relationship, scene, flag or persistent opinion about the square.
+- Both additions remain inside existing mainline scene slots. No new choices, locations, schedules, tasks, systems or Candy responsibilities. The seven major choices and all attendance/knowledge gates remain unchanged.
+- Latest screenplay commit: `6a2ebd9a708f8e1a6788aef96fd6ffd7fb800716`. Exact-head Verify is pending; do not reuse a prior pass as verification of this commit. The last confirmed route count is 54,171 / 54,209 / 54,294 from #2602, before these additions; refresh the count from the exact-head run.
+- Chapter Two only. The 72,000–86,400 player-facing-word target remains unmet until the parser confirms otherwise. No timed runtime claim. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase PR #283 during this pass.
