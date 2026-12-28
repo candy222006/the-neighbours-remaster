@@ -173,7 +173,7 @@ test('family arcs are connected to the family-call choice and People journal wit
   }
   assert.match(main, /Immediate family/);
   assert.match(types, /'lakshmi'.*'raghav'.*'nandini'.*'arjun'/);
-  assert.match(main, /version: 11/);
+  assert.match(main, /version: 12/);
 });
 
 
