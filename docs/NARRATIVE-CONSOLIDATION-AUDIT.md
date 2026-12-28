@@ -1,3 +1,11 @@
+## C2-71 one-resident report refinement — 29 December 2026
+
+Clarified that the one-resident path reports the already-reached C2-28 outcome rather than recreating a group discussion with an absent second resident. The disagreement, passerby exchange and both original-position resident lines are omitted. The observation sentence is neutral across attendance states.
+
+Regression assertions now guard those omissions. Player-facing tokenizer delta from the preceding edit: **+1 word**; current arithmetic estimate **72,040 / 72,091 / 72,242**. No fresh parser/Node/CI run or measured playthrough.
+
+---
+
 ## C2-71 attendance-state audit — 29 December 2026
 
 The final trial review previously treated "at least one eligible resident" as permission to stage a multi-resident discussion, disagreement and departure. That was inconsistent when only one eligible neighbour was available. C2-71 now defines the eligible set (Ananya, Meera, Devika, Deepa) and distinguishes:
