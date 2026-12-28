@@ -48,7 +48,7 @@ import { OBJECTIVES } from './world/objective-content';
 import { getTownLocationDescription, townLocations } from './world/places';
 import { getNeighbourHome, getNeighbourRoom, type NeighbourHouseId, type NeighbourHomeAction } from './world/neighbour-homes';
 import { beginNeighbourHomeVisit, neighbourHomeActionConsumesTime, neighbourHomeActionRequiresResident, getMissingNeighbourHomeActionResidents, synchronizeNeighbourHomeVisitDay, endNeighbourHomeVisit, moveWithinNeighbourHome, performNeighbourHomeAction as applyNeighbourHomeVisitAction, getNeighbourHomeVisitSnapshot, restoreNeighbourHomeVisitSnapshot, getNextNeighbourHomeVisitNumber, normalizeNeighbourHomeVisitNumbers, retainNeighbourHomeCriticalFlags, type NeighbourHomeVisit, type NeighbourHomeVisitNumbers } from './world/neighbour-home-visits';
-import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, isHomePlantWateredToday, retainHomeInspectionFlags, retainHomePlantCareFlags } from './world/home-rooms';
+import { describeHomeActionOutcome, getHomePlantWaterFlag, getHomeRoom, getHomeRoomDescription, isHomePlantWateredToday, retainHomeInspectionFlags, retainHomePlantCareFlags } from './world/home-rooms';
 import { getHomeKeepsake, getLatestPhonePhoto, isSameHomeKeepsakePhoto, replaceHomeKeepsake, retainHomeKeepsakeFlags } from './world/home-keepsakes';
 import { getHomeHotspotTimeDetail } from './world/home-room-context';
 import { getOutdoorPlaceBackground, getOutdoorWeatherDetail, getOutdoorWeatherEffect } from './world/outdoor-weather';
@@ -4094,7 +4094,7 @@ function renderHomeExploration(): void {
   $('#home-room-layout').classList.remove('is-neighbour-home');
   $('#home-room-title').textContent = room.title;
   $('#home-room-subtitle').textContent = room.subtitle;
-  $('#home-room-description').textContent = room.description;
+  $('#home-room-description').textContent = getHomeRoomDescription(room.id, state.flags);
   const homeStory = $('#neighbour-home-story');
   homeStory.innerHTML = '';
   const day = currentWorldDay(state.world);
