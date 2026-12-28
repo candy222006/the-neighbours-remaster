@@ -3762,9 +3762,13 @@ function renderHomeExploration(): void {
   $('#home-hotspot-detail').textContent = selected.detail;
   for (const action of selected.actions) {
     if (action.id === 'sleep' && getPeriodsUntilMorning(state.world.periodIndex) === 0) continue;
+    const actionFlag = 'home-action:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + room.id + ':' + selected.id;
+    const alreadyDone = action.id !== 'inspect' && state.flags.includes(actionFlag);
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = action.label;
+    button.textContent = action.label + (alreadyDone ? ' · DONE THIS PERIOD' : '');
+    button.disabled = alreadyDone;
+    if (alreadyDone) button.title = 'You have already spent a little time here this part of the day.';
     button.addEventListener('click', () => performHomeAction(action.id, selected, button));
     actions.append(button);
   }
