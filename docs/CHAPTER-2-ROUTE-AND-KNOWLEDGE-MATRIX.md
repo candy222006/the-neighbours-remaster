@@ -97,6 +97,10 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Fri 3 Jul, evening | C2-69 | Nayak home; Tara and Candy | Tara reports the group's shared transition solution; her creative arc resolves without a final performance claim. |
 | Sat 4 Jul, morning | C2-70 | Nayak home, veranda; Kavitha and Candy | Kavitha's personal field notebook reveals her interest in biology outside teaching and family logistics. |
 | Sun 5 Jul, afternoon | C2-71 | Town square; eligible known residents and Candy | Residents review the temporary arrangement after another week and retain a limited provisional state; no new player choice or duty. |
+| Tue 30 Jun, morning | C2-74 | Old Junction tea stall; Candy, Basavaraj and Shankar | Shankar's retired-conductor perspective on waiting and public spaces; no route tutorial. |
+| Thu 2 Jul, morning | C2-75 | Grandparents' kitchen; Candy and Ajji | Quiet shared breakfast, not a chore or cooking tutorial. |
+| Thu 2 Jul, evening | C2-72 | Grandparents' home; Candy and Raghav by phone | One-time father-son call, warm and independent of C2-57. |
+| Sat 4 Jul, evening | C2-73 | Candy's room/veranda; Candy and Nandini by phone | Nandini tests the course sample and chooses to compare another course before deciding. |
 | After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
 
 **C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
@@ -580,3 +584,13 @@ Both festival scenes use existing calendar events and do not invent a new festiv
 - **C2-71 — What the trial leaves behind:** Sunday 5 July afternoon at the square. Residents review the C2-28 outcome after another week. Only known, present residents speak; if none are eligible, Candy sees the visible state but does not learn the residents' decision. The current arrangement remains provisional, with no new major choice, committee or maintenance duty.
 
 C2-14 now closes Monday 6 July. Its callbacks for C2-68/C2-69/C2-70 require actual attendance; the C2-71 callback additionally requires Candy to have heard an eligible resident-led review.
+
+
+## Family and supporting-local scenes — 28 December 2026
+
+- **C2-72 — A call from Appa:** Thursday 2 July evening, Candy and Raghav by phone. A separate father-son conversation; Appa misses Candy but does not ask him to shorten the visit or promise a date. No daily-contact duty.
+- **C2-73 — The sample lesson:** Saturday 4 July evening, Candy and Nandini by phone. Nandini has tried the course sample but has not enrolled; she will compare one more course and decide based on her actual schedule. If C2-57 was missed, she gives the context naturally.
+- **C2-74 — The people who wait:** Tuesday 30 June morning at Old Junction tea stall. Shankar is introduced as the retired bus conductor; Basavaraj is familiar only if C2-16 was attended. Their conversation is about waiting and public space, not a directions tutorial.
+- **C2-75 — The spoon in the kitchen:** Thursday 2 July morning with Ajji. A one-off shared breakfast; Candy is company, not a helper or caretaker. No chore or cooking system.
+
+C2-14 has attendance-gated callbacks for all four scenes. These are story memories only; they do not create daily calls, tasks, route flags or household duties.
