@@ -106,13 +106,15 @@ test('plant care is day-scoped, validated and retained through the general save-
   assert.equal(rooms.isHomePlantWateredToday([jasmineFlag], 'tulsi-plant', 12), false);
   assert.throws(() => rooms.getHomePlantWaterFlag('unknown-plant', 12));
   const old = rooms.getHomePlantWaterFlag('tulsi-plant', 1);
+  const recentJasmineFlag = rooms.getHomePlantWaterFlag('jasmine-pot', 39);
+  const recentTulsiFlag = rooms.getHomePlantWaterFlag('tulsi-plant', 40);
   const retained = rooms.retainHomePlantCareFlags(
-    [...Array.from({ length: 500 }, (_, index) => 'older-flag:' + index), jasmineFlag, tulsiFlag, old, 'home-plant-watered:v1:13:unknown-plant'],
+    [...Array.from({ length: 500 }, (_, index) => 'older-flag:' + index), recentJasmineFlag, recentTulsiFlag, old, 'home-plant-watered:v1:41:unknown-plant'],
     ['older-flag:0'],
-    12
+    40
   );
-  assert.ok(retained.includes(jasmineFlag));
-  assert.ok(retained.includes(tulsiFlag));
+  assert.ok(retained.includes(recentJasmineFlag));
+  assert.ok(retained.includes(recentTulsiFlag));
   assert.ok(!retained.includes(old));
   assert.ok(!retained.includes('home-plant-watered:v1:13:unknown-plant'));
 });
