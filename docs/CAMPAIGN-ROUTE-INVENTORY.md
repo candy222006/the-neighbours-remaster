@@ -1,16 +1,28 @@
-## Exact-head Chapter Two route verification — 28 December 2026 (C2-45 trim)
+## Current Chapter Two status override — 28 December 2026 (61 required entries)
+
+PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. The screenplay now contains **61 required Chapter Two entries**, including the twenty-one additions C2-64–C2-84, plus optional C2-41/C2-63; C2-28 morning remains an optional alternate. The route counter selects one branch at each of seven major choices and matches C2-66/C2-71 to the same C2-28 outcome.
+
+Exact selected-path output against the current screenplay snapshot: **72,319 shortest / 72,370 representative / 72,521 longest**. At 240 WPM, the shortest is approximately **5 h 1 min**, clearing the approved 72,000-word floor by **319 words**. This is a full-attendance/full-cast selected-path estimate, not measured playtime.
+
+The route counter excludes 18 first-meeting recovery blocks / 1,037 author-only words, one C2-12 household-memory catalogue / 40 words, the C2-22 Candy-only presence fallback / 340 words, optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. Both route-count test assertion groups passed in an in-memory harness using the exact parser/test contents; the Node test runner and GitHub CI have not been run. No timed playthrough is claimed.
+
+The screenplay date boundary is Monday 6 July. Runtime date-boundary integration remains Mira-owned for the later systems-integration phase; no Mira-owned runtime files were changed. The rest of the campaign still needs comparable selected-path measurement before claiming the whole-game eight-hour target.
+
+---
+
+## Historical exact-head Chapter Two route verification — 28 December 2026 (C2-45 trim; superseded)
 
 Verify game #2863 passed on screenplay head `30a97290f12775ac4fde173c0bc35e4a924b1fad`: story/relationship validation, **717/717 tests**, TypeScript checking and Vite production build succeeded. Exact parser output: **54,900 shortest / 54,961 representative / 55,088 longest** player-facing words across 40 required entries and seven major choices. Full-attendance/full-cast selected-path estimate, not measured runtime. The shortest path is 17,100 words below the 72,000-word lower target. Do not treat this as measured playtime or pad the screenplay to hit a number.
 
 ---
 
-## Exact-head route verification — 28 December 2026 (before C2-45 trim)
+## Historical exact-head route verification — 28 December 2026 (before C2-45 trim; superseded)
 
 Verify game #2861 passed on `48afa569927b5cc494a0f2702b983477b6e85077`: story/relationship validation, **712/712 tests**, TypeScript checking and Vite production build succeeded. Parser output: **55,165 shortest / 55,226 representative / 55,353 longest** player-facing words across 40 required entries and seven major choices. Full-attendance/full-cast selected-path estimate, not measured runtime. This head includes C2-21's repetition trim but predates the C2-45 trim at `30a97290f12775ac4fde173c0bc35e4a924b1fad`. Verify game #2863 is pending/running for that later head; do not treat these figures as current after C2-45.
 
 ---
 
-## Exact-head Chapter Two verification refresh — 28 December 2026
+## Historical exact-head Chapter Two verification refresh — 28 December 2026 (superseded)
 
 PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`, at head `063415132518285fb932f88fd5ec8378949b6ae8`. Verify game **#2855** passed on that exact head: story/relationship validation, **712/712 tests**, TypeScript checking and Vite production build succeeded. The build emits a non-fatal large-chunk warning. This does not establish manual playability, Android-device compatibility, APK readiness or measured runtime.
 
@@ -27,7 +39,7 @@ The latest C2-54/C2-56/C2-57/C2-58 editorial trims are included in this count. C
 **Owner:** Avi — creative direction and narrative.  
 **Purpose:** Establish the honest size of the current mainline, separate aggregate draft volume from what one player can read, and identify the next expansion work without padding.
 
-## Current Chapter Two status — 28 December 2026
+## Historical Chapter Two status — 28 December 2026 (40-entry baseline, superseded)
 
 This status block supersedes the historical Chapter Two estimates retained later in this document. PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. The latest screenplay content corrects C2-46's Ananya client-room continuity, grounds Deepa's school-administrator role in C2-42, adds situational Kannada-English code-switching across the chapter and gives Isha and Tara a brief friendship check-in in C2-60. C2-62's Candy/Ajja science exchange and the consolidated C2-48 Tara rehearsal scene remain in the current content. The seven major choices and all existing presence/knowledge gates remain unchanged. No new NPC, location, choice, flag, schedule, task, system or Candy responsibility was added.
 
@@ -46,7 +58,7 @@ Verify game run **#2793** passed on story-content PR head `9a60de1262f648c23d466
 | Chapter | Current source evidence | What it measures | Route status |
 |---|---|---|---|
 | One — A Place to Stay | 264 beats; 23,654 all-branch words; 5,415 shortest declared path; 12,923 longest declared path | Executable Chapter One transition graph. Positive `requiresFlag` eligibility is not fully simulated by the structural graph metric. | Best current route metric, but still not proof every selectable player route has been simulated. |
-| Two — The Shape of Ordinary Days | 40 required screenplay mainline entries; 56,865 / 56,926 / 57,053 shortest / representative / longest selected-path estimates. | Full-attendance/full-cast selected path with seven major choices and jointly matched callbacks; excludes optional scenes, recovery paragraphs and author-facing material. | The 72,000–86,400-word target remains unmet by 15,135 words at the shortest path; not measured playtime. |
+| Two — The Shape of Ordinary Days | 61 required screenplay entries; 72,319 / 72,370 / 72,521 shortest / representative / longest selected-path estimates. | Full-attendance/full-cast selected path with seven major choices and jointly matched callbacks; excludes optional scenes, recovery paragraphs and author-facing material. | The 5-hour lower bound is met by 319 words at the shortest path; not measured playtime. |
 | Three — Beyond the Residential Lane | 16 designated main-story anchors; approximately 12,495 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Four — What We Make Room For | 13 designated main-story anchors; approximately 5,605 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Five — The Work Between Us | 8 designated main-story anchors; approximately 3,710 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
@@ -59,9 +71,9 @@ No current whole-campaign route total is published here. The older mixed-basis d
 
 ## 3. Chapter Two is the largest immediate content gap
 
-Chapter Two remains the active narrative priority. Its 40 required mainline units contain multiple exclusive branches, conditional callbacks, recovery text and author-facing notes. The verified selected-path estimate is 56,865 / 56,926 / 57,053 words under full-attendance/full-cast assumptions; the shortest remains 15,135 words below the 72,000-word minimum.
+Chapter Two remains the active narrative priority. Its 61 required mainline entries contain exclusive branches, conditional callbacks, recovery text and author-facing notes. The current selected-path estimate is 72,319 / 72,370 / 72,521 words under full-attendance/full-cast assumptions; the shortest clears the 72,000-word minimum by 319 words. This is not measured runtime.
 
-The approved target remains **72,000–86,400 player-facing words**. The current selected-path estimate is still not a typical route or measured runtime. Keep using the same seven-choice route model and full-attendance/full-cast assumptions for subsequent comparisons; do not turn the remaining gap into a quota for padding.
+The approved target remains **72,000–86,400 player-facing words**. The current shortest route is approximately 5 h 1 min at 240 WPM, within the approved 5–6-hour window. It is a selected-path estimate, not a typical route or measured runtime. Keep using the same seven-choice route model and full-attendance/full-cast assumptions for subsequent comparisons.
 
 Do not solve this by promoting optional scenes, inserting daily chores, repeating the shared-square debate, or making Candy attend every resident's private activity.
 
@@ -95,7 +107,7 @@ For every chapter:
 
 ## 6. Immediate next work
 
-**Classification completed:** the current master screenplay has 42 C2 section headings: 40 required mainline entries and two optional screenplay sections (C2-41 and C2-63). C2-28's morning segment is an optional alternate within a required scene. Older legacy runtime events remain implementation reconciliation material and must not be double-counted beside their consolidated screenplay versions.
+**Classification completed:** the current master screenplay has 63 top-level C2 section headings: 61 required mainline entries and two optional screenplay sections (C2-41 and C2-63). C2-28's morning segment is an optional alternate within a required scene. Older legacy runtime events remain implementation reconciliation material and must not be double-counted beside their consolidated screenplay versions.
 
 **Next narrative target:** complete a fresh parser-based Chapter Two route calculation including C2-61. Distinguish mandatory scenes, conditional mainline anchors, miss/recovery paths, mutually exclusive choice text, stage directions and author notes. Then expand the shortest coherent route where a distinct character or campaign progression is genuinely missing.
 
