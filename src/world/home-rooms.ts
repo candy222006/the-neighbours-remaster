@@ -200,7 +200,7 @@ export function getHomeRoomDescription(roomId: HomeRoom['id'], flags: readonly s
     ]
   };
   const recentlyWatered = (plantDetails[roomId] ?? []).filter(plant => flags.some(flag => {
-    const match = /^home-plant-watered:v1:(\\d+):([a-z-]+)$/.exec(flag);
+    const match = /^home-plant-watered:v1:(\d+):([a-z-]+)$/.exec(flag);
     return Boolean(match && match[2] === plant.plantId);
   })).map(plant => plant.detail);
   const details = [latest?.detail, ...recentlyWatered].filter((detail): detail is string => Boolean(detail));
