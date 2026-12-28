@@ -150,7 +150,7 @@ test('phone contacts include every immediate family member and reuse existing ca
   const rendererStart = main.indexOf('function renderPhoneContacts(): void');
   const rendererEnd = main.indexOf('type PendingCafeOrder', rendererStart);
   const renderer = main.slice(rendererStart, rendererEnd);
-  assert.match(renderer, /if \(contact\.privateChat !== false\)/);
+  assert.match(renderer, /if \(contact\.privateChat === true\)/);
   assert.match(renderer, /if \(contact\.callCharacter\)/);
   assert.match(renderer, /openFamilyCall\(contact\.callCharacter!\)/);
   assert.match(renderer, /CALL ' \+ \(contact\.callCharacter/);
