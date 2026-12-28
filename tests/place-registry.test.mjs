@@ -77,3 +77,36 @@ test('all five neighbour homes have schedule-backed residents and survive world-
     assert.equal(restored.locationId, locationId, 'home location did not survive save normalisation: ' + locationId);
   }
 });
+
+
+test('free-roam map exposes every registered open area as a zero-time destination', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  const openAreas = places.townLocations.filter(place => place.access === 'open-area');
+  assert.deepEqual(openAreas.map(place => place.id).sort(), ['green-path', 'lake', 'lane', 'square']);
+
+  for (const place of openAreas) {
+    const before = {
+      ...world.DEFAULT_WORLD_STATE,
+      started: true,
+      dayIndex: 13,
+      week: 2,
+      periodIndex: 2,
+      locationId: 'home'
+    };
+    const travelled = world.travelToPlace(before, place.id);
+    assert.equal(travelled.locationId, place.id);
+    assert.equal(travelled.dayIndex, before.dayIndex);
+    assert.equal(travelled.week, before.week);
+    assert.equal(travelled.periodIndex, before.periodIndex);
+  }
+
+  assert.match(main, /const canVisitOpenArea = selected\.access === 'open-area' && state\.mode === 'free-roam'/);
+  assert.match(main, /selected\.access === 'open-area'[\s\S]{0,220}visitButton\.textContent = alreadyThere \? 'YOU ARE HERE'/);
+  const handlerStart = main.indexOf("\$('#visit-location-button').addEventListener('click'");
+  const handlerEnd = main.indexOf("\nfunction renderTeaStallRegulars()", handlerStart);
+  const handler = main.slice(handlerStart, handlerEnd);
+  assert.ok(handlerStart >= 0 && handlerEnd > handlerStart);
+  assert.match(handler, /selectedOpenArea\.id !== currentLocationId\(\)/);
+  assert.match(handler, /state\.world = travelToPlace\(state\.world, selectedOpenArea\.id\)/);
+  assert.match(handler, /save\(true\);[\s\S]*?renderDailyLife\(\)/);
+});
