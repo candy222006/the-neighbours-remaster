@@ -2758,6 +2758,16 @@ Sandeep answers the call and listens without interrupting. The person on the oth
 
 He makes a short note, confirms that the customer can be told about the delay, and ends the call. It has taken less than a minute, but he does not immediately return to the phone. He looks at the time and says the change will affect the next part of the route as well. He will have to adjust two other deliveries rather than pretend the original plan can still happen exactly as written.
 
+Kavitha checks a message on her own phone. Tara has asked whether one of them can collect her after the next rehearsal. Kavitha looks at Sandeep, but he does not answer before checking the time and the route he has just changed.
+
+**SANDEEP:** I might be able to. Let me see what the revised deliveries look like before I tell her yes.
+
+**KAVITHA:** I can go if you can't. She only asked so she knows what to plan.
+
+They do not turn it into a disagreement. Kavitha says she will reply that they will confirm later, and Sandeep nods. He adds that Tara should be asked whether she wants a lift or would rather come back with a friend; they should not decide the arrangement before hearing what she needs. Kavitha sends a short reply and puts the phone down.
+
+I notice how quickly the conversation moves from one person's work to the other's family plan without either of them assuming that the other will automatically take over. They are not making a permanent arrangement. They are checking what is possible, then leaving room for Tara to answer.
+
 I ask whether that happens often.
 
 **SANDEEP:** Not every day. Often enough that I don't build a plan around everything going right.
