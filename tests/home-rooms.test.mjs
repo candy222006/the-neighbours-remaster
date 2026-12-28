@@ -130,7 +130,7 @@ test('plant care is day-scoped, validated and retained through the general save-
 });
 
 
-test('the latest player-made kitchen routine is visible on later visits without changing other rooms', () => {
+test('the latest player-made kitchen routine is visible on later visits without changing other rooms', async () => {
   const base = rooms.getHomeRoomDescription('kitchen', []);
   const omelette = rooms.getHomeRoomDescription('kitchen', ['personal-cooking-omelette']);
   const upma = rooms.getHomeRoomDescription('kitchen', ['personal-cooking-upma']);
