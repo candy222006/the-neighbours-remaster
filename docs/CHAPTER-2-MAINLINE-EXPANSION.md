@@ -1,3 +1,15 @@
+## Late Chapter Two closing-scene polish — 29 December 2026
+
+Tightened C2-71 and C2-84 after reviewing the late chapter's emotional and shared-space payoffs.
+
+- **C2-71:** Removed duplicate explanatory passages that repeated the same positions already expressed by Ananya, Meera and Devika in direct dialogue, and repeated Deepa/Kiran's earlier boundaries. Preserved the selected C2-28 outcome, the resident disagreement, the passerby's practical notice question, and the residents' limited decision to retain the temporary arrangement.
+- **C2-84:** Condensed repeated reflections after Candy moves the book to the shelf. Preserved the physical action, the Ajja/Ajji exchange, the C2-62 attendance-gated childhood memory and the distinction between making room for a book and deciding how long to stay.
+- Restored natural Kannada-English code-switching in C2-72, C2-73, C2-75 and C2-81 (`Sari`, `Ayyo`, `Swalpa wait`). These are character-appropriate conversational phrases, not a quota-driven insert.
+
+Screenplay commit: `ec7ed1ca937edb6763ebf03baf316f073bfae011`. Net common-prose change under the committed parser's Unicode tokenizer: **−283 words**. The previous exact parser baseline was 72,319 / 72,370 / 72,521; applying the verified common-prose delta gives an arithmetic estimate of **72,036 / 72,087 / 72,238**. This is not a fresh parser execution. The shortest estimate remains 36 words above the 72,000 floor; no measured playtime or new CI result is claimed.
+
+---
+
 
 
 ## 61-entry route recount — 28 December 2026
