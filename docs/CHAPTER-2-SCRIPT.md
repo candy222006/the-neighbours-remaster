@@ -2017,8 +2017,6 @@ She tells me the group had a similar moment during rehearsal. They tried a trans
 
 **TARA:** You only find that out when people actually use it.
 
-She is not offering to advise the residents. She is recognising the difference between an idea on paper and something shared by several people.
-
 I ask whether the rehearsal went badly.
 
 **TARA:** No. It went fine. That's why it was annoying. It was almost right, which means you can spend ages changing tiny things that nobody else notices.
@@ -2037,7 +2035,7 @@ It was not perfect. When they played the full section with more energy, the shor
 
 **TARA:** It was irritating how much better the middle sounded when somebody else touched it.
 
-She smiles as she says it. She is pleased with the result, but she is not pretending she found it easy to let the others change something she had worked on. The opening still carries the shape she wanted. The group has made the transition more flexible, and she can hear why that matters when everyone is playing together.
+She smiles. She is pleased with the result, though letting the group change her work was not easy. The opening still carries the shape she wanted; the revised transition gives everyone room to listen.
 
 She says there was another part of the rehearsal she had not expected to enjoy. Once they stopped comparing the recordings and played the whole section, she could hear details that had been invisible when she listened alone. One person left a little more space before the next phrase. Another held the final note longer than she had in her recording. Neither change was written into her version, but both helped the transition feel like one shared movement instead of two pieces joined together.
 
@@ -2057,8 +2055,6 @@ I tell her that keeping the part that works and changing the part that doesn't i
 
 **TARA:** I can keep adjusting it forever if I don't stop myself. But I don't have to decide alone, either.
 
-She is not asking me to judge the music. She is trying to decide when another revision is useful and when she is simply repeating the same question.
-
 Tara says the first run was useful, even though it was not perfect. One moment stood out: when the bench was occupied, the walking route narrowed enough that someone had to adjust their path. She does not call the whole trial a success or failure. One moment can show where the next observation should happen without proving that the entire arrangement is wrong.
 
 **CANDY:** Would you move the bench back straight away?
@@ -2067,7 +2063,7 @@ Tara says the first run was useful, even though it was not perfect. One moment s
 
 She says her group can keep the current version for one more full rehearsal and listen for the same problem in context. If it happens again, they can compare the two attempts. If it does not, they will still have learned something about the arrangement.
 
-Tara takes her phone from her bag, checks that the rehearsal note is still saved, then puts it away without replaying the recording. The group has already heard both versions together and kept the one they can work with for now. She will bring that version to the next rehearsal, listen for the transition in context and make another change only if the group finds a specific problem. She does not need another round of private edits before they have played it together again.
+Tara checks that the rehearsal note is saved, then puts her phone away without replaying the recording. The group has already chosen a version to work with; she will listen at the next rehearsal before deciding whether anything needs changing.
 
 The residents' observation is still one observation. Tara's rehearsal decision is one current version, not a permanent answer. Both can be useful without becoming a verdict.
 
