@@ -2840,7 +2840,7 @@ Ananya opens her notebook. She has written two possible arrangements. One keeps 
 
 **ANANYA:** I want to show them the version that uses what they already own before I suggest replacing anything.
 
-She explains that clients sometimes arrive with a solution already attached to the problem. They ask for a smaller table, a brighter wall or another shelf. Those requests tell her what they have been thinking about, but they do not always identify what makes the room difficult to use. She has to take the request seriously without treating it as an instruction to buy something.
+The requests tell her what clients have been thinking, but not always what makes the room difficult to use. She has to take the concern seriously without treating the proposed purchase as the answer.
 
 I ask whether the client might feel disappointed if she tells them they do not need a new table.
 
@@ -2850,7 +2850,7 @@ She smiles and turns the notebook around. There is a small sketch of the room wi
 
 **ANANYA:** I can explain why it works. I can't decide whether they'll like living with it until they try.
 
-She says she will ask the client to use the arrangement for a few days before ordering anything. If it works, they can keep it. If the table still feels too large, they can discuss alternatives with a clearer idea of what the room needs. She does not want to make the client feel that the first request was foolish. The request was a way of describing discomfort; her job is to find a practical response.
+She will ask the client to use the arrangement for a few days before ordering anything. If it works, they can keep it; if the table still feels too large, they can discuss alternatives with a clearer idea of what the room needs.
 
 A message arrives. Ananya reads it and laughs quietly. The client has sent a photograph of the room with one chair already moved. They have tried the arrangement themselves after she left.
 
