@@ -105,7 +105,9 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Thu 2 Jul, afternoon | C2-77 | Ananya's home; Candy and Ananya; children offscreen | Paper-bridge family follow-up from C2-46; Candy remains a guest. |
 | Fri 3 Jul, afternoon | C2-78 | Shetty home; Candy and Kabir; Kiran nearby | Kabir's detachable bus-stop card advances his own model without adults deciding for him. |
 | Sat 4 Jul, afternoon | C2-80 | Shetty home; Candy and Kiran | The paving report is acknowledged but not assessed; no repair or professional conclusion is invented. |
-| Sun 5 Jul, morning | C2-79 | Corner Café; Candy and known/present Ananya, Meera and Devika | Casual social moment outside the square project; each neighbour retains her own plans. |\n| After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
+| Sun 5 Jul, morning | C2-79 | Corner Café; Candy and known/present Ananya, Meera and Devika | Casual social moment outside the square project; each neighbour retains her own plans. |\n| Fri 3 Jul, morning | C2-81 | Nayak home; Sandeep and Candy | Sandeep adjusts a delayed delivery schedule responsibly; no unsafe pressure or player task. |
+| Sun 5 Jul, evening | C2-82 | Grandparents' veranda; Candy, Ajja and Ajji | Quiet family pause before the date boundary; no farewell or stay-length decision. |
+| After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
 
 **C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
 
@@ -613,3 +615,11 @@ C2-14 has attendance-gated callbacks for each scene. No new task, system, purcha
 ## C2-79 — Corner Café social moment — 28 December 2026
 
 Added a Sunday 5 July morning encounter at Corner Café where Ananya, Meera and Devika may each appear only if already known and naturally present. They share a casual conversation about their own unfinished plans, not the shared-square trial. It is not a scheduled meeting, group project, romance milestone or recurring gathering. Meera's envelope remains private. C2-14 recalls the scene only if Candy attended it.
+
+
+## C2-81–C2-82 — final professional and family beats — 28 December 2026
+
+- **C2-81 — The route he won't rush:** Friday 3 July morning at the Nayak home. Sandeep adjusts a delayed delivery window rather than pressuring a driver to make up time. He gives the customer an honest update and leaves the route with his team. No accident, unsafe sequence, customer identity or player task.
+- **C2-82 — The evening that stays ordinary:** Sunday 5 July evening at the grandparents' veranda. Candy, Ajja and Ajji share a quiet family moment before the date boundary. It is not a farewell and does not determine how long Candy stays. Their independent routines continue.
+
+C2-14 has attendance-gated callbacks for both scenes. These close small character threads without adding obligations or promises.
