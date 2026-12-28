@@ -356,3 +356,14 @@ test("route counter excludes all continuity heading variants", () => {
   const counter = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
   assert.ok(counter.includes("Continuity[^:]*"));
 });
+
+
+test("C2-77 requires an established acquaintance before Ananya's home visit", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const start = screenplay.indexOf("## C2-77 —");
+  const end = screenplay.indexOf("\n## C2-78 —", start + 5);
+  const scene = screenplay.slice(start, end);
+  assert.ok(scene.includes("requires the existing `met-ananya` flag"));
+  assert.ok(scene.includes("omit C2-77 and its C2-14 callback"));
+  assert.ok(scene.includes("If Candy missed C2-46 but has met Ananya"));
+});
