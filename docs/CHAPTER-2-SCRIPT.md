@@ -3881,6 +3881,8 @@ The call ends with no new plan. I put the phone down and listen to the house. Aj
 **Cast:** Deepa and Kabir, both scheduled at home during the morning.  
 **Route role:** Optional household route for players who spend the morning with the Shetty family instead of visiting Meera on the green path. This is a follow-up to Kabir's road work, not a second version of the same road-width problem. It advances his own model by one decision while remaining understandable if C2-20 was missed.
 
+**First-meeting recovery:** If Candy has not met Deepa, she introduces herself before joining the conversation: **DEEPA:** I'm Deepa, Isha and Kabir's mother. If Candy has not met Kabir, he introduces himself when he shows the model: **KABIR:** I'm Kabir. This is my town. Set the existing `met-deepa-shetty` and `met-kabir` flags and first-meeting memories only for the unfamiliar residents; do not replay either introduction if that resident is already known. If C2-20 or C2-42 was missed, this scene must still identify the people present without claiming Candy attended the earlier encounter.
+
 Kabir has put the cardboard town back together. The road now turns past the tree without swallowing the open patch. The small paper bus can reach both buildings. A new piece of card sits beside the road, still blank.
 
 Deepa is sorting a few things on the veranda table. She glances at the model when Kabir moves the bus from one building to the other.
