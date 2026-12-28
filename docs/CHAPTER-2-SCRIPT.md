@@ -1824,9 +1824,7 @@ The second attempt works. I hold the switch until he signals, then cross after h
 
 He gets more water. The game sits paused while I look through the menu. There are several titles I have never tried, but neither of us turns the moment into a plan for the next visit.
 
-Rohan says he used to think a good evening meant everyone having the same amount of fun. He is less convinced now. People can enjoy different things, leave at different times, or simply sit out a round. He can like having them over without being responsible for everybody's mood.
-
-He saves the game. There is no promise of a fixed weekly evening, and he does not ask me to help organise another group night.
+He saves the game. Neither of us turns the evening into a plan for another group night.
 
 Before I leave, he notices a slower game lower down the menu. He has kept it out of the group list because it takes longer to learn and is not ideal for people dropping in.
 
@@ -1842,17 +1840,9 @@ I think about that. I miss knowing exactly what I was doing when I opened it. I 
 
 **CANDY:** Maybe I miss the routine more than the game.
 
-Rohan nods. He says he has a few games he keeps installed because he likes the idea of returning to them, even when he rarely does. Sometimes he scrolls through the library longer than he plays anything.
+Rohan nods. He has games he keeps installed because he likes the idea of returning to them, though sometimes he spends longer browsing than playing. He asks whether I prefer mobile or a controller; I say it depends, though I am more used to playing on a phone. He hands me the controller so I can move through the menu at my own pace.
 
-**ROHAN:** I think I do that when I want to play but don't want to commit to a whole evening.
-
-I tell him that sounds familiar. He asks whether I prefer mobile games or a controller. I say it depends on the game, though I am more used to playing on a phone. He hands me the controller again, not to start another round, just to show me the menu and let me move through it at my own pace.
-
-We look at a few titles without choosing one. Rohan points out which ones are easy to pick up and which ones expect you to remember a lot before you can enjoy them. I tell him I usually decide whether a game is worth learning by whether I want to return to it after the first session.
-
-**ROHAN:** That's probably a better test than how many hours you've already put in.
-
-He says it without turning my answer into a rule. The game stays open on the screen while we talk about how quickly something familiar can become an obligation. Neither of us decides that we need to find a replacement for the game I stopped playing. The conversation is enough for now.
+We look through a few titles. I tell him I judge a game by whether I want to return after the first session, not by how many hours I have already spent on it. He says that is probably a better test. Neither of us tries to find a replacement for the game I stopped playing; the conversation is enough for now.
 
 When I stand, he pauses the game.
 
@@ -1865,8 +1855,6 @@ When I stand, he pauses the game.
 He unpauses after I reach the doorway. The second controller is still charged.
 
 **ROHAN:** It's here if you feel like another round some other time.
-
-It is an invitation, not an appointment. I can answer another day.
 
 **Continuity and consequence:** Accepting the game creates a small shared-activity memory, but this scene's narrative progression does not depend on Candy becoming a regular player. The matching C2-58 callback is conditional and one-shot; if C2-58 was missed, no invitation outcome is invented. Do not turn this into a scheduled weekly event, make Rohan a permanent host or require Candy to manage the group. Tara and Isha are not present in this Thursday-evening encounter; their rehearsal/catch-up material remains in its separate schedule-valid scenes.
 
