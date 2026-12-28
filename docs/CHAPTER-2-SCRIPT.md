@@ -5457,7 +5457,7 @@ If C2-28 was missed, the residents explain the current arrangement from what the
 
 **DEVIKA, if present:** And the note should stay as careful as the decision. We can say what we're keeping for now without calling it permanent.
 
-The residents begin with what has actually changed, not with what they hoped would happen. Someone used the bench while another person passed behind them. The route remained open, though a person carrying a large bag moved closer to the tree. The notice was easier to find from one approach than the other. The open patch was used differently at different times, and nobody needed to assign it a single purpose.
+**If at least one eligible resident is present:** The residents begin with what has actually changed, not with what they hoped would happen. Someone used the bench while another person passed behind them. The route remained open, though a person carrying a large bag moved closer to the tree. The notice was easier to find from one approach than the other. The open patch was used differently at different times, and nobody needed to assign it a single purpose.
 
 **C2-28 outcome — use exactly one path:**
 
@@ -5554,6 +5554,22 @@ If I walked through the Monsoon Welcome Market, I remember the stalls under the 
 **C2-66 first follow-through callback — include only if Candy attended C2-66; otherwise omit this paragraph:**
 
 If I returned to the square after the Sunday review, I remember that the residents had begun only the small next step they chose. It was still a trial. The first ordinary afternoon gave them something to observe, not a final answer.
+
+**C2-68 Isha coursework callback — include only if Candy attended C2-68; otherwise omit this paragraph:**
+
+If I spoke with Isha after she tested her rain composition, I remember that she chose the version she wanted to keep working on. She had sent it for a first impression, but the design and its meaning remained hers.
+
+**C2-69 Tara rehearsal callback — include only if Candy attended C2-69; otherwise omit this paragraph:**
+
+If Tara told me about the group's next rehearsal, I remember that they kept a shared version of the transition. She had accepted a useful change without pretending she had never preferred her own idea.
+
+**C2-70 Kavitha notebook callback — include only if Candy attended C2-70; otherwise omit this paragraph:**
+
+If I saw Kavitha's field notebook, I remember the pressed leaves and the questions she had left open beside them. It was something she kept for herself, not another school task.
+
+**C2-71 final trial review callback — include only if Candy attended C2-71 and heard an eligible resident-led review; otherwise omit this paragraph:**
+
+If I heard the residents' final review, I remember that they kept the current temporary arrangement for ordinary use, with the limited C2-28 adjustment retained where applicable. It was not a permanent decision or a new duty.
 
 **C2-64 power-cut callback — include only if Candy attended C2-64; otherwise omit this paragraph:**
 
