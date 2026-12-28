@@ -1060,3 +1060,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Added a conditional closing callback for players who attended Ananya's C2-46 client-room follow-up. Candy remembers the client's own reversible chair adjustment, the improved route and the unresolved lighting question without implying the room or commission is finished.
 - The callback appears only when the corresponding scene-attendance state is recorded. It does not imply Candy attended C2-46 on a missed route, and it preserves the client's ownership of the room and Ananya's professional boundary.
 - Updated the route matrix's C2-14 close note. No new choice, flag, schedule, NPC, location, task or system was introduced; runtime integration remains subject to the existing scene-attendance callback model.
+
+
+## C2-42 plant/garden repetition trim — 28 December 2026
+
+- Removed a repeated question-and-answer about whether the square needs a garden. Deepa had already explained that more plants could narrow the route and create care obligations; the later passage now moves directly into her distinct point about caring for plants at home versus offering one to a shared space.
+- Preserved her conditional offer, the children's waiting/play distinction, and the school permission boundary. No new plant donation, maintenance promise or resident responsibility is implied.
+- No choice, cast, location, schedule, flag, task or system changed. Exact-head verification and route recount are pending.
