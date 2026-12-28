@@ -351,6 +351,7 @@ function countRoute(mode) {
     "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
     "C2-48 callback — use exactly one path",
     "C2-58 callback — display exactly one line",
+    "C2-46 client-room callback — include only if Candy attended C2-46; otherwise omit the following paragraph:",
     "PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION"
   ];
   let total = 0;
