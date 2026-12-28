@@ -1,3 +1,11 @@
+## Full first-meeting and missed-scene recovery audit — 28 December 2026
+
+Rechecked first-meeting recovery and later knowledge gates across the required scenes and optional C2-41. Meera's C2-17/C2-59/C2-47/C2-28 recovery chain and C2-61 home-visit gate are consistent; Kiran's C2-44 → C2-20 recovery is consistent; Isha/Deepa have C2-60 recovery; Rohan/Tara have C2-26/C2-37 recovery; Kavitha/Sandeep's C2-45 introduction is not falsely assumed by C2-25's public note. C2-41 now recovers Deepa/Kabir if C2-42/C2-20 were missed. No other unsupported introduction or knowledge claim was found.
+
+No new flags or routes.
+
+---
+
 ## C2-61 title knowledge gate — 28 December 2026
 
 The provisional *Between showers* title is now explicitly attendance-gated for any later callback: only a Candy who attended C2-61 may be assumed to know it. If he missed the visit, Meera must introduce it as new rather than imply he saw the prints. No Chapter Three scene was edited.
