@@ -460,3 +460,8 @@ C2-24 now includes a small interaction in which another child wants to join the 
 ## Route-count verification checkpoint — 28 December 2026
 
 Verify game #2614 passed on branch head `c425391b46972dc06173694b22ca9ebc481ee516`. The parser reports 54,793 / 54,831 / 54,916 words (shortest / representative / longest) under full-attendance/full-cast selected-path assumptions. This confirms the seven-choice and 40-required-entry route count, not a measured playtime or typical playthrough. Optional C2-41/C2-63 and the C2-28 morning segment remain excluded. No route gates or outcomes were changed by this count.
+
+
+## C2-54 Kavya craft expansion — 28 December 2026
+
+Kavya's scene now includes a small craft-focused beat about checking the centre and underside of a bake and adjusting to the oven's retained heat. It remains within the existing Sunday-afternoon bakery visit and has no effect on route knowledge, choices, flags or schedules. No new product or business system is introduced. Verify #2619 on screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88` is pending.
