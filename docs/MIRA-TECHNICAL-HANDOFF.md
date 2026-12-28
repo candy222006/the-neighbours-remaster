@@ -1,0 +1,46 @@
+# Mira — Current Technical Handoff
+
+**Updated:** 29 December 2026  
+**Repository:** `candy222006/the-neighbours-remaster`
+
+## JOB COMPLETE
+
+- **Outcome:** The grandparents' kitchen now reflects the cooking ingredients present in the active save inventory. When cooking consumes ingredients, they disappear from the room description automatically. Existing cooking-memory, plant-care and computer/gaming feedback remains intact. No new save field or flag was introduced.
+- **Evidence:** PR [#383](https://github.com/candy222006/the-neighbours-remaster/pull/383), branch `mira/phase6-kitchen-inventory-feedback`, verified head `33e099969c495cd84cfa3efecab37685b739c6b2`, squash merge `082d5fc86d802e05962e8b16c5ac3690dde1843e`.
+- **Verification actually performed:** Verify game run #3147 passed on the exact head: story/relationship validation, complete automated test suite, TypeScript checking and production build. No unresolved review threads or submitted reviews. No manual gameplay or Android-device test is claimed.
+- **Remaining work / blocker:** Phase 7 story-system integration and campaign completion are Avi-owned. Avi's active narrative PRs #283 and #371 remain open/draft and are not currently mergeable. No workflow run is attached to their current exact heads; no review threads or submitted reviews were found. Do not modify their authored story content or merge them.
+
+## Current-main feature reconciliation
+
+The following old branches were closed because their feature is already present on current main with implementation and regression coverage. Do not port or recreate them:
+
+- **#229 — offline local web browser:** `src/world/computer-web.ts`, browser/site/page UI in `src/main.ts`, and `tests/computer-web.test.mjs`.
+- **#238 — phone reminders/calendar:** `src/world/phone-reminders.ts`, calendar integration and phone UI, with `tests/phone-reminders.test.mjs`.
+- **#244 — computer workspace hub:** `src/world/computer-workspace.ts`, `renderComputerWorkspace`, and `tests/computer-workspace.test.mjs`.
+- **#237 and #245 — Harbour Days and forecast/history:** `src/world/harbour-days.ts`, computer UI, and `tests/harbour-days.test.mjs` cover save-backed management, upgrades, pricing, forecasts, deterministic daily reports, bounded recent history and legacy normalisation.
+- **#377 — kitchen inventory feedback:** superseded by merged #383.
+
+Also closed without merging: #378 (generic RPG XP/attributes, redundant with existing progression) and #379 (extra invitations/objective content, outside the assigned next deliverable).
+
+## Phase 7 technical readiness
+
+The technical integration checklist is merged in `docs/PHASE7-TECHNICAL-INTEGRATION-CHECKLIST.md` through PR #382 (merge `6d08ee6133b3c00b3e3ec9307c66461df9a1c282`). It maps existing choice/flag, authored-scene presence, free-roam schedule, objective lifecycle, neighbour-home visit, social-memory and persistence contracts, plus regression anchors.
+
+Current Avi-owned work:
+
+- **PR #283 — Chapter Two mainline expansion:** exact head `8c767e5fd7d2d67099fa140e4a0e3287230e26d3`; currently changes Chapter Two screenplay/continuity documents, route-count script and tests.
+- **PR #371 — Chapter One dialogue flow/Romanised Kannada:** exact head `09427d95b4499a64d661e8562cacc720847c7d65`; includes `src/story/chapter-1.ts`, story regression tests and narrative documentation.
+
+Mira may inspect technical contracts and prepare integration support, but must not edit story files, dialogue, beat IDs, arcs, authored campaign decisions or character assets. Wait for Avi's integration window/requirements. Do not treat authored screenplay text as runtime-integrated content.
+
+## NEXT STEP FOR MIRA
+
+- **Action:** Once Avi marks the relevant narrative branch ready for integration or supplies a specific technical integration request, reconcile its exact head against the current story resolver and runtime contracts. Keep all edits outside Avi-owned narrative files; add only necessary technical integration and regression tests.
+- **Roadmap phase:** Phase 7 — story-system integration and campaign completion.
+- **Target PRs/files:** #283 and #371; `src/story/progression.ts`, `src/story/routines.ts`, `src/story/types.ts`, `src/world/objectives.ts`, resident schedule/presence and home-visit interfaces, plus relevant story tests.
+- **Dependency / owner:** Avi owns authored narrative and integration timing; Candy has authorised Mira to merge Mira-owned technical PRs only after exact-head verification and no blockers.
+- **Completion condition:** Avi-approved story content is integrated through existing runtime contracts; attendance/knowledge/optional recovery, schedule/location, invitation lifecycle, shared-memory and save compatibility regressions are covered; exact-head story validation, full tests, TypeScript and production build pass.
+
+## Boundaries
+
+No artwork/character assets while the upload hold remains active; audio remains paused; no puzzle, board-game or card-game additions. No Android packaging or device acceptance before Phase 10. The feature freeze is lifted. Do not repeat completed audits or recreate features already present on main.
