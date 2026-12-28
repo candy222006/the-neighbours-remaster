@@ -2696,15 +2696,7 @@ I look at the two empty-space photographs again. The bench image explains the ro
 
 Meera agrees. She keeps both in the working selection for now and will decide the final sequence when she sees how they sit together on the page.
 
-She writes a note beside the two prints: *These images document the temporary layout at one time. They do not show attendance, consent or resident approval.* The sentence is not intended for a public caption. It is a reminder to herself when she edits the series later.
-
-**MEERA:** I don't want to make a picture carry a conclusion that belongs to the people who use the place.
-
 She puts the unconsented image in the private sleeve and the two empty-space images in the working folder. The folder is still open to future work, but the editorial boundary is clear. She can decide to publish a small selection later without needing to use the most visually striking frame.
-
-
-
-She pauses with her hand on the private sleeve. I tell her she can like the photograph and still decide not to publish it. She says that is what she wants to remember when she edits the next set.
 
 **Continuity:** The third print remains private unless a later explicit consent scene changes that status. No blanket consent, public opinion or resident approval flag is created. The two empty-space photographs may be used as records of the temporary layout, not as proof of how people felt.
 
