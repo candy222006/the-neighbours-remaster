@@ -2399,3 +2399,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - The preceding screenplay commit `8f0d660e7c57bf9935f477a97cb28e8943a1f696` trimmed 729 repeated characters from C2-46 while preserving the client's independent chair test, improved route, unresolved lighting issue and Candy's personal room conversation.
 - No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. Exact-head verification and current route count are pending for the latest screenplay commit. The earlier #2928 count is stale after these edits.
 - Continue Chapter Two only; preserve the seven major choices and all resident-presence/knowledge gates. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
+
+
+## Current execution checkpoint — 28 December 2026 (C2-63 optional window)
+
+- C2-63 remains an optional screenplay-only Meera photo-essay continuation, excluded from the 40-entry route count. Its candidate window is now Monday 22 June evening at Meera's home, within the verified Monday/Wednesday/Friday home schedule and clear of required mainline scenes that period.
+- The scene is conditional on Meera's higher-priority existing arc and legacy C2-05 not occupying the slot; otherwise it is skipped rather than displacing established content. Friday 26 June evening remains unsuitable because C2-21 occupies that single player period.
+- This is a screenplay scheduling clarification only; no runtime event, schedule, flag, cast, choice or route count changed. Latest screenplay commit: `5ebe5a595d9f2f1df88caf78c6be624868c1c627`. Exact-head verification and route recount pending.
+- Recent editorial passes: C2-46 removed 729 repeated characters; C2-52 removed 794 repeated summary characters. Both preserve the new character/action beats and boundaries. Current route count remains pending.
+- Continue Chapter Two only. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
