@@ -1,12 +1,11 @@
 import type { PersonalActivityEvent } from './personal-activities';
 import type { WorldDay, WorldPeriod } from './daily-loop';
-import type { PublicPlaceCrowdSummary } from './public-place-crowds';
 
 export type TownSquareActivityContext = {
   day: WorldDay;
   period: WorldPeriod;
   weather: string;
-  crowd: PublicPlaceCrowdSummary | null;
+  peoplePresent: number;
 };
 
 function weatherDetail(weather: string): string {
@@ -17,9 +16,9 @@ function weatherDetail(weather: string): string {
 
 /** A repeatable, low-pressure square visit contextualized by the shared world. */
 export function getTownSquareActivityEvent(context: TownSquareActivityContext): PersonalActivityEvent {
-  const crowdDetail = context.crowd?.level === 'BUSY'
+  const crowdDetail = context.peoplePresent >= 4
     ? 'Several scheduled neighbours are here, and the square has a lively, overlapping rhythm.'
-    : context.crowd?.level === 'STEADY'
+    : context.peoplePresent >= 2
       ? 'A small cluster of scheduled neighbours gives the square a gentle sense of activity.'
       : 'The square is quiet, with plenty of room to take things at your own pace.';
   const periodDetail: Record<WorldPeriod, string> = {
