@@ -155,7 +155,7 @@ The dates below are intended anchors. During implementation, availability window
 | Fri 26 Jun, morning | C2-47 — The photograph that stays in the folder | Meera chooses a truthful editorial selection without using an unconsented passer-by. |
 | Fri 26 Jun, afternoon | C2-36 — The day before the trial | Candy approaches the trial as an ordinary user, not an organiser or assigned observer. |
 | Fri 26 Jun, evening | C2-21 — The work that cannot be promised | Kiran separates an observation, a report and a professional inspection. |
-| Fri 26 Jun, evening (after the existing Meera-home window is confirmed) | C2-63 — The space between the prints | Meera makes a first editorial selection for her independent monsoon photo essay; the project remains hers. |
+
 | Sat 27 Jun, morning | C2-60 — A page that belongs to her | Isha returns to her own visual-communication coursework; distinct from the neighbourhood notice. |
 | Sat 27 Jun, afternoon | C2-12 — A week on the ground | Existing trial anchor; retain all four participation outcomes. |
 | Sat 27 Jun, evening | C2-37 — The hour after the first try | Tara and Candy discuss one modest observation after rehearsal and Tara's decision to stop revising alone. |
@@ -4223,10 +4223,10 @@ She closes the folder. Her personal work remains unfinished, but it has a direct
 
 ## C2-63 — The space between the prints
 
-**Provisional window:** Friday 26 June, evening.  
-**Location:** Meera's home.  
+**Status:** Optional screenplay-only personal-arc continuation; not part of the normal-route word target.  
+**Candidate window:** Meera's home, an evening when she is scheduled and no higher-priority event is displaced. Friday 26 June evening is currently occupied by C2-21 and is not an approved simultaneous slot.  
 **Cast:** Meera; Candy.  
-**Mainline role:** Give Meera's independent monsoon photo essay a second, concrete step. She moves from collecting images to making an editorial selection, while discovering that the sequence is about the choices people make around a pause—not simply what happens after rain. This is separate from her freelance work and the shared-square record.
+**Role:** Give Meera's independent monsoon photo essay a second, concrete step. She moves from collecting images to making an editorial selection, while discovering that the sequence is about the choices people make around a pause—not simply what happens after rain. This is separate from her freelance work and the shared-square record.
 
 Meera has cleared most of the table. The contact sheets are no longer spread across every available space. Five prints sit in a loose line near the window; another four are stacked beside a notebook. The folder from the previous visit is open, but the pencil marks have changed. A few numbers have been erased. One photograph has a small strip of paper tucked beneath it.
 
