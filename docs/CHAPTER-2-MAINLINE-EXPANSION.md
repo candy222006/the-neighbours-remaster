@@ -1624,3 +1624,11 @@ This is an editorial sequence, not a word quota per scene. Each candidate must p
 C2-48 was compared line by line with C2-37. Both already use the longer/shorter transition test and Tara's decision to stop revising alone; adding another private rehearsal explanation would repeat the established progression. Defer C2-48 unless a genuinely new group or personal beat is found.
 
 C2-53 is the first expansion in this phase. A short personal-reading beat has been added after Devika closes her work for the night. It is intentionally modest: the next expansion should add a different kind of interaction, not another explanation of her professional boundaries. Continue with C2-59/C2-61 and C2-51/C2-46 only after checking their current full text for duplication. No Chapter Three or systems work begins during this phase.
+
+
+### Completed expansion beats in this phase
+
+- **C2-53:** Added Devika's paperback/reading exchange after she closes the client work. It gives her a private evening detail and dry humour without repeating the legal-boundary material.
+- **C2-26:** Added Rohan's brief exploration of a slower solo game he already owns. The beat shows his independent taste and comfort with optional discovery, distinct from the shared group-game rounds and hosting thread.
+
+Both additions are player-facing mainline prose and are intended to count on the selected path. Their exact parser contribution is pending; do not estimate it from raw word counts.
