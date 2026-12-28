@@ -99,3 +99,35 @@ test('daily activity resolution returns one immutable time step and rejects unav
   assert.equal(rejected, null);
   assert.deepEqual(world, before, 'a rejected activity must not advance or mutate the world clock');
 });
+
+
+test('world calendar reconciliation preserves the later saved week or day index without mutating input', () => {
+  const olderDayWithLaterWeek = {
+    ...daily.DEFAULT_WORLD_STATE,
+    started: true,
+    dayIndex: 3,
+    week: 4
+  };
+  const reconciledWeek = daily.reconcileWorldCalendar(olderDayWithLaterWeek);
+  assert.equal(reconciledWeek.dayIndex, 21);
+  assert.equal(reconciledWeek.week, 4);
+  assert.deepEqual(olderDayWithLaterWeek, {
+    ...daily.DEFAULT_WORLD_STATE,
+    started: true,
+    dayIndex: 3,
+    week: 4
+  });
+
+  const laterDayWithOlderWeek = {
+    ...daily.DEFAULT_WORLD_STATE,
+    started: true,
+    dayIndex: 29,
+    week: 2
+  };
+  const reconciledDay = daily.reconcileWorldCalendar(laterDayWithOlderWeek);
+  assert.equal(reconciledDay.dayIndex, 29);
+  assert.equal(reconciledDay.week, 5);
+
+  const unstarted = { ...olderDayWithLaterWeek, started: false };
+  assert.deepEqual(daily.reconcileWorldCalendar(unstarted), unstarted);
+});
