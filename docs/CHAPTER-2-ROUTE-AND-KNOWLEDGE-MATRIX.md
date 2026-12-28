@@ -1,3 +1,9 @@
+## C2-78 acquaintance recovery — 29 December 2026
+
+If Candy missed both C2-20 and optional C2-41, C2-78 now introduces Kabir before the movable bus-stop card scene and sets the existing `met-kabir` flag/first-meeting memory. If either earlier scene was attended, no repeat introduction occurs. The recovery block is author-only and excluded from selected-path word counts.
+
+---
+
 ## Current selected-route estimate after late-scene polish — 29 December 2026
 
 The 61-entry route structure and seven major choices are unchanged. C2-71 and C2-84 received common-prose edits only; no branch group, callback selection, route gate or required entry changed. The previous exact parser baseline was 72,319 / 72,370 / 72,521. Applying the committed parser tokenizer to the net **−283-word** prose delta gives an arithmetic estimate of **72,036 shortest / 72,087 representative / 72,238 longest**.
