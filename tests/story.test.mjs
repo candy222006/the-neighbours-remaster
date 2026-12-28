@@ -514,6 +514,17 @@ test('every story beat has the required content', () => {
   }
 });
 
+test('Monday guest-room preview does not move the bag twice', () => {
+  assert.match(story['settle-room'].text, /quick look at the guest room before bringing my bag up/i);
+  assert.doesNotMatch(story['settle-room'].text, /leave my bag in the guest room/i);
+  assert.match(story['arrival-unpack'].text, /carry my bag upstairs and leave it beside the wardrobe/i);
+});
+
+test('Ajji’s first greeting reply uses clear Romanised Kannada', () => {
+  assert.match(story['warm-reply'].text, /nimmannu nodi tumba khushi aytu/i);
+  assert.doesNotMatch(story['warm-reply'].text, /nimmanna nodiddu/i);
+});
+
 test('all next and choice destinations exist', () => {
   for (const [id, beat] of Object.entries(story)) {
     if (beat.next) assert.ok(story[beat.next], id + ' points to missing next beat ' + beat.next);
