@@ -57,9 +57,9 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Tue 16 Jun, morning | C2-16 | Old Junction tea stall; Basavaraj | Practical route knowledge shaped by the traveller's needs. |
 | Tue 16 Jun, afternoon | C2-50 | Morning market; Ajji, Ramesh, Leela | Family familiarity and Ajji's independent market routine. |
 | Tue 16 Jun, evening | C2-56 | Ravi Stores; Ravi | Ravi recognises Candy through the grandparents' long-standing connection. |
-| Wed 17 Jun, morning | C2-17 | Green path; Meera | First-meeting recovery or established photography conversation; consent and context. |
+| Wed 17 Jun, morning | C2-17 | Green path; Meera | First-meeting recovery or established photography conversation; consent and context. Meera casually invites Candy to view her separate personal photo essay at home later that evening. |
 | Wed 17 Jun, afternoon | C2-52 | Corner Café; Nikhil | First unhurried café visit; the café has its own rhythm. |
-| Wed 17 Jun, evening | C2-61 | Meera's home; Meera | Independent monsoon photo-essay seed, only if Meera has already been introduced; skip the home visit if she is still unknown. |
+| Wed 17 Jun, evening | C2-61 | Meera's home; Meera | Independent monsoon photo-essay seed, following C2-17's casual invitation; only if Meera has already been introduced. Skip the home visit if she is still unknown. |
 | Thu 18 Jun, morning | C2-51 | Morning market; Ananya | Ananya tests samples against a room's actual use. |
 | Thu 18 Jun, afternoon | C2-49 | Isha's design work | Introduce the page/proof before the later notice test. |
 | Thu 18 Jun, evening | C2-43 | Devika's home; Devika | Plain-language agreement limits; no rota or assumed consent. |
@@ -230,7 +230,7 @@ C2-60 follows C2-22 but is not another notice-design scene. Isha returns to her 
 
 ## C2-61 — Meera's independent monsoon photo essay
 
-C2-61 occurs Wednesday 17 June evening at Meera's home, within her established Monday/Wednesday/Friday home availability, and is available only after Candy has met her. If C2-17 was missed and Meera remains unknown, skip the home visit; C2-59 is the next public first-meeting recovery. If C2-59 is also missed, C2-47 retains another recovery, with the optional C2-28 morning as a later fallback. If Candy has met Meera but misses C2-61, C3-02 introduces the developing project without claiming he saw the June contact sheets. If seen, C3-02 may recall the working note and Candy's observation. C2-61 is distinct from the shared-square photo record and C2-59 freelance negotiation. During runtime integration, reconcile this mainline screenplay anchor with the older optional C2-05 Meera event in the same evening-home availability; do not schedule duplicate Meera scenes in one period.
+C2-61 occurs Wednesday 17 June evening at Meera's home, within her established Monday/Wednesday/Friday home availability. C2-17 now gives Candy a casual invitation to view the separate personal photo essay later that evening. The home visit is available only after Candy has met Meera; if C2-17 was missed and she remains unknown, skip the visit and use C2-59 as the next public first-meeting recovery. If C2-59 is also missed, C2-47 retains another recovery, with the optional C2-28 morning as a later fallback. If Candy has met Meera but misses C2-61, C3-02 introduces the developing project without claiming he saw the June contact sheets. If seen, C3-02 may recall the working note and Candy's observation. C2-61 is distinct from the shared-square photo record and C2-59 freelance negotiation. During runtime integration, reconcile this mainline screenplay anchor with the older optional C2-05 Meera event in the same evening-home availability; do not schedule duplicate Meera scenes in one period.
 
 
 ## Ananya client-room continuity bridge — C2-51 to C3-03 — 28 December 2026
