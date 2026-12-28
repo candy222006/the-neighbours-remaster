@@ -6345,7 +6345,7 @@ I leave the house with the same information he has: the concern was received, an
 **Cast:** Candy; Ananya, Meera and Devika only if each is already known and naturally present. Nikhil is at work behind the counter.  
 **Mainline role:** Give the adult neighbours a brief social moment outside the shared-square discussion and their professional lives. This is not a meeting, group project or romance milestone. Each person arrives and leaves on her own schedule.
 
-**First-meeting recovery:** If Candy missed C2-52, Nikhil introduces himself as the owner of Corner Café before the table exchange. Do not imply he recognises Candy or knows his usual seat. No persistent route flag is needed; this is the first introduction in this encounter.
+**First-meeting recovery:** If Candy missed C2-52, Nikhil introduces himself as the owner of Corner Café: **NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window? Do not imply he recognises Candy or knows his usual seat. No persistent route flag is needed; this is the first introduction in this encounter.
 
 The café is quiet enough that I can hear the cups being set down behind the counter. The morning crowd has thinned, leaving a few people at the window tables and one person reading near the wall.
 
@@ -6353,7 +6353,7 @@ If I attended C2-52, Nikhil recognises me and gives a small nod as he places a g
 
 **NIKHIL:** Same table?
 
-If I missed C2-52, he uses the first-meeting introduction above and asks whether I would like the window table. Do not imply he recognises me.
+If I missed C2-52, use the first-meeting introduction above; do not imply he recognises me.
 
 I choose a seat. He leaves me to settle in and returns to the counter.
 
