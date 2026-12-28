@@ -4616,6 +4616,59 @@ The first-meeting/callback contracts remain: C2-17 introduces Meera if earlier i
 
 These three scenes already exist as mainline runtime anchors. The screenplay versions expand their authored emotional and conversational beats without adding new mechanics, choices or attendance requirements. Lead dialogue is conditional on established acquaintance flags; it must never imply Candy has met a character whose flag is absent.
 
+## C2-65 — The market under the awnings
+
+**Provisional window:** Saturday 20 June, morning.  
+**Location:** Morning market.  
+**Cast:** Candy; market vendors and visitors already established in the world. Isha and Tara may appear together only if both are already known to Candy and naturally present.  
+**Mainline role:** Use the established Monsoon Welcome Market festival to show the town gathering for an ordinary seasonal event. This is not a new festival or a market-system tutorial. It gives the neighbourhood a wider social life beyond the six homes and the shared-square discussion.
+
+The market is busier than it was when I came with Ajji earlier in the week. The awnings have been pulled farther over the stalls, and a few strings of small paper decorations hang between the poles. The rain has not started, but the air carries the damp smell that arrives before it.
+
+Someone has set out baskets of seasonal fruit near the entrance. A stall farther along has small packets of roasted snacks, and another has handmade cloth bags, simple wooden toys and notebooks with stitched covers. Nothing looks especially expensive or carefully arranged for photographs. The stalls are practical, colourful and a little crowded in the way a market becomes when people have time to browse.
+
+A woman compares two bunches of greens, asks which will keep longer, then chooses the smaller one. A man carrying a folded umbrella stops to greet someone he knows. Two children try to decide whether a wooden spinning top is worth waiting for. The vendor lets them test it on a flat board, and the top wobbles once before settling into a slow turn.
+
+I walk between the stalls without trying to cover the whole market. The smell of hot oil reaches me from the food section. A vendor is turning small snacks in a pan while another person packs them into paper sleeves. The sound of conversation rises and falls beneath the awnings. Kannada carries from one stall to another, mixed with English when someone asks about a product or gives directions to a friend.
+
+Near the produce tables, a familiar voice calls out a greeting. If I met Ramesh during C2-50 and he is present, he is sorting the morning's vegetables into smaller bundles. He does not ask me to help; he is already talking to a customer about how much they can use before the next market day. If I missed C2-50, I do not assume I know him or insert a familiar exchange.
+
+A little farther along, the handmade stall has a row of notebooks with different paper colours. If I have already met Isha and Tara and both are naturally present, they are standing beside it. Tara picks up a notebook with a bright cover, while Isha checks how the pages are stitched.
+
+**TARA:** This one looks like it wants to be used for something important.
+
+**ISHA:** It's a notebook. It doesn't know your plans.
+
+**TARA:** That's why I'm giving it a chance.
+
+Isha turns the notebook over and checks the binding. Tara opens it to the middle, flips a few pages, then hands it back.
+
+**ISHA:** The paper is better than I expected.
+
+**TARA:** So you're buying it?
+
+**ISHA:** I didn't say that.
+
+**TARA:** You looked at the binding. That's practically an emotional commitment.
+
+Isha laughs and puts the notebook back. They move to the next stall, still disagreeing about whether a notebook should be chosen for its paper or its cover. Their conversation continues without needing Candy to join it. If either girl is not known or not present, omit the exchange and keep the stall as part of the surrounding market.
+
+I stop near a table of small clay cups. The vendor has arranged them by size, with the smallest ones close to the front. A customer asks whether they are all made locally. The vendor explains that some came from a nearby workshop and others from a family that makes them in smaller batches. The customer chooses one, turns it over to inspect the base and places it back carefully.
+
+There is no stage or announcement drawing everyone into one place. The festival is made from small things: people staying longer than they intended, stalls offering something seasonal, familiar faces meeting between errands. A few neighbours have come with family members. Others are here alone. Some buy things; some only look.
+
+A light breeze moves through the awnings. One of the paper decorations lifts and taps against the pole. The stallholder reaches up to secure it with another piece of string. Nobody stops the market to watch. The conversation at the next table continues, and a child asks whether the snack is too spicy before deciding to try a small piece.
+
+I take a sample when it is offered. It is warm, crisp at the edge and softer in the middle. The spice arrives after the first bite rather than all at once. I drink a little water and keep walking.
+
+At the end of the row, I can see the road leading back towards the neighbourhood. The market has not changed the town into somewhere unfamiliar. It has made a familiar place busier for a few hours, with more voices under the awnings and more reasons for people to stop.
+
+I leave before the crowd thickens. Behind me, the vendors continue arranging their tables and greeting the next people who arrive. The market will stay open later than usual today, but I do not need to spend the whole day here to have been part of it.
+
+**Continuity and consequence:** This is the established Monsoon Welcome Market on Saturday 20 June, not a newly invented event. It is separate from C2-50's ordinary Tuesday market outing. Isha and Tara's exchange is friendship-only and requires both to be known and present. Ramesh is familiar only if Candy attended C2-50. No purchase, festival-completion flag, task or new activity system is created by this screenplay scene; the existing festival activity remains separate.
+
+---
+
 ## C2-01 — The first conversation about the square
 
 **Provisional window:** Saturday 20 June, afternoon.  
@@ -5006,6 +5059,62 @@ The power cut has not changed anyone's plans. Nobody has become closer because t
 When I go inside, the lamp is still on the table. Ajji tells me to switch it off before I forget. I do.
 
 **Continuity and consequence:** This is a one-off atmospheric scene, not a recurring power-outage event or new simulation system. Residents appear only when already known to Candy and naturally present. The C2-20 callback is conditional on actual attendance; the scene must not grant that memory otherwise. No repair, emergency, new relationship flag, household duty, group event or player task is created.
+
+---
+
+## C2-66 — The first follow-through
+
+**Provisional window:** Monday 29 June, afternoon.  
+**Location:** Town square.  
+**Cast:** Candy; residents who are already known and actually present. No resident is forced into the scene to explain the outcome.  
+**Mainline role:** Show the first ordinary consequence of the limited next step selected during C2-28. The residents begin that step without treating it as a final layout decision. If Candy missed C2-28, the scene supplies only the current visible state and does not claim he heard the earlier discussion.
+
+The square looks different in one small way.
+
+It takes me a moment to notice what has changed. The noticeboard is still near the entrance, the tree still throws shade across the open patch, and the bench is still the same bench. But one of the temporary details has been carried forward from yesterday's review.
+
+**C2-28 outcome — use exactly one path:**
+
+- **If the residents chose to move the bench slightly:** The bench has been shifted by a small amount, enough to open the turn near the entrance. The chalk mark remains faintly visible beside its earlier position. The seat now catches less shade at this hour, and the residents have not decided whether the trade-off is worth keeping.
+- **If the residents chose to improve the notice:** The bench has not moved. A second copy of the temporary notice is positioned where someone approaching from the green path can read it without stepping into the walking line. The wording still describes a trial and does not claim a permanent decision.
+- **If the residents chose to preserve the open patch:** The open patch remains free of furniture or new markings. A small note on the board says the space is being left available for passing, pausing and play. Nobody has assigned it a single purpose.
+- **If the residents chose to wait for more observations:** The arrangement is unchanged. The temporary notice remains in place, and there is no new instruction. Waiting has not been converted into a failure or an obligation to watch the square every day.
+
+If Candy missed C2-28, show only the current visible arrangement and a neutral notice that the temporary trial is continuing. Do not name the choice or describe the residents' discussion as something Candy witnessed.
+
+I walk through the square once, then return by the other side. The space is not empty. A person crosses with a shopping bag. Someone sits beneath the tree, looking towards the road. A child slows near the open patch, then continues after an adult calls from the path. Nobody is repeating a movement for the sake of a test.
+
+If Ananya is known to Candy and present, she is looking at the turn from the entrance rather than standing beside the bench. She watches a person pass while someone else is seated, then makes a small mark in her notebook.
+
+**ANANYA:** It matters more when someone is actually using the seat. Otherwise we're measuring an empty shape.
+
+If Meera is known to Candy and present, she is standing a little farther away, comparing the square with the view from the green path. Her camera remains in its bag.
+
+**MEERA:** I could photograph the change, but I would still need to say what the picture doesn't show.
+
+If Devika is known to Candy and present, she is reading the temporary note. She checks that the wording describes the action as a trial and does not suggest that a permanent arrangement has been approved.
+
+**DEVIKA:** The note should say what changed. It shouldn't make the change sound more settled than it is.
+
+Only residents who are both known and actually present may speak. If none of the three is eligible, the scene remains Candy-only; no resident conversation or decision is invented.
+
+The next few minutes are ordinary. Someone approaches the bench and pauses before sitting. A second person passes behind them. The first shifts their bag closer to their feet, leaving room without being asked. The route works in that moment. It does not prove that it will work at every hour, for every person or in every kind of weather.
+
+I look towards the noticeboard again. It is easier to understand what is being tried than it was at the beginning of the month. It still cannot answer every question. The residents have not agreed who would pay for a permanent change, whether the bench should stay in one position through the next season or what should happen if a different concern appears. Those questions are not being hidden; they are simply not part of today's small follow-through.
+
+If an eligible resident is present, I ask whether this is what they expected to see after the review. The answer is measured. The first step is in place, but the residents want to see it in ordinary use before deciding whether it deserves another adjustment. They do not ask me to monitor the square or report back.
+
+**ANANYA, if present:** We can give it a few days. If it doesn't work, we change it again.
+
+**MEERA, if present:** And if I take a picture, it will be a record of this afternoon, not proof that the arrangement works for everyone.
+
+**DEVIKA, if present:** That's enough for now. We don't need to write a conclusion before we've had time to use it.
+
+The conversation ends without a vote. The people who have work return to it; the others continue through the square. The next step is small enough that nobody needs to rearrange their week around it.
+
+I leave by the green path. Behind me, the bench, notice and open patch remain part of the same ordinary place. One adjustment has been tried, but the square has not become a finished project.
+
+**Continuity and consequence:** This is the first follow-through to C2-28, not a second major choice or a new trial. Use only the matching C2-28 outcome. If C2-28 was missed, show the current temporary state without claiming Candy knows the residents' chosen next step. No permanent layout, repair, inspection, maintenance rota, new flag or player responsibility is created.
 
 ---
 
