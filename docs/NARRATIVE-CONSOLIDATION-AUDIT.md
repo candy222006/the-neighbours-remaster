@@ -969,3 +969,7 @@ The raw screenplay file contains **82,478 words across 42 top-level C2 sections*
 ## Meera first-meeting recovery chain — 28 December 2026
 
 C2-17 remains the first public recovery for Meera. If Candy misses it and remains unfamiliar with her, C2-61's Wednesday-evening home visit is skipped rather than implying an unearned invitation or prior relationship. C2-59 now supplies the next public-path recovery on Wednesday 24 June, using the existing `met-meera` flag and first-meeting memory. If C2-59 is also missed, C2-47 retains the next recovery, followed by the optional C2-28 morning as a later fallback. If Candy has already met Meera, C2-61 remains available on its established home schedule. No new NPC, route flag, location or scene is introduced.
+
+## Meera's C2-17 invitation to the personal photo essay — 28 December 2026
+
+C2-17 now ends with a casual invitation for Candy to stop by Meera's home later that evening and see the separate personal monsoon photo essay she is sorting. This establishes a natural reason for the C2-61 home visit without merging the essay with the shared-square record or freelance client work. The invitation is open, not an appointment or a player obligation. If Candy has not met Meera, C2-61 remains skipped; C2-59 is the next public recovery. No new flag or scene is added.
