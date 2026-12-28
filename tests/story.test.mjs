@@ -948,9 +948,25 @@ test('Friday Ananya work conversation keeps its continuity flag without a separa
 
 test('Saturday contains a shared ensemble sequence with distinct neighbour voices', () => {
   assert.equal(story['saturday-team'].next, 'saturday-team-ananya');
-  assert.equal(story['saturday-team-ananya'].speaker, 'Ananya');
-  assert.equal(story['saturday-team-meera'].speaker, 'Meera');
-  assert.equal(story['saturday-team-devika'].speaker, 'Devika');
+  for (const id of [
+    'saturday-team-ananya',
+    'saturday-team-meera',
+    'saturday-team-devika',
+    'saturday-team-rota',
+    'saturday-team-tools',
+    'saturday-chat',
+    'saturday-chat-meera',
+    'saturday-chat-devika'
+  ]) {
+    assert.equal(story[id].speaker, 'Narration', id + ' contains multiple neighbours speaking');
+    assert.match(story[id].text, /\\bI\\b/, id + ' should retain Candy’s first-person viewpoint');
+  }
+  assert.match(story['saturday-team-ananya'].text, /roots will sit in water/i);
+  assert.match(story['saturday-team-ananya'].text, /light was good ten minutes ago/i);
+  assert.match(story['saturday-team-meera'].text, /permission to share faces/i);
+  assert.match(story['saturday-team-devika'].text, /Neeru haakoke belaku bekilla/i);
+  assert.match(story['saturday-chat-meera'].text, /Avugalige schedule kodabeku ansutte/i);
+  assert.match(story['saturday-chat-devika'].text, /Please don’t say Monday yet/i);
   assert.equal(story['saturday-team-choice'].choices.length, 4);
   for (const choice of story['saturday-team-choice'].choices.slice(0, 3)) {
     assert.equal(story[choice.next].next, 'saturday-tea', choice.label + ' should rejoin the gathering');
