@@ -1257,3 +1257,10 @@ Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047
 - Added a short shared viewing/play beat around the slower solo game Rohan had already kept separate from group-night options. The new interaction shows what he enjoys about optional exploration and a game he can return to at his own pace, rather than repeating the earlier hosting-anxiety discussion.
 - Preserved the existing C2-58 invitation callbacks, shared competitive/co-operative rounds, Rohan's low-pressure invitation and Candy's later reflection about routine. No game title, new NPC, group event, schedule, choice, flag or recurring play obligation was added.
 - Screenplay commit: `75875bf27dbcec8378641b4aeb70cebbd4865a83`. Exact-head verification and route recount are pending.
+
+
+## C2-48 Tara's personal connection to music — 28 December 2026
+
+- Added a distinct personal beat after Tara writes the one question she wants the group to test. She briefly returns to the musical phrase itself and explains that she joined because she enjoys playing with others, not only correcting an arrangement.
+- This adds a positive side to her competitive perfectionism without repeating C2-37's later account of the group's actual transition test. Tara still owns the next rehearsal; no final arrangement, group attendance, new choice, flag or schedule is established.
+- Screenplay commit: `3eff89c727e1c653e68ce1f9ddc3a95db6dbb519`. Exact-head verification and route recount are pending.
