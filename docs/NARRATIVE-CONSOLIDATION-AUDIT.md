@@ -1,3 +1,10 @@
+
+
+## C2-64 — The lane without lights and third-week boundary — 28 December 2026
+
+Added a one-off evening power-cut scene on Monday 29 June. It uses Candy, Ajja and Ajji as the guaranteed cast, with neighbours appearing only when already known and naturally present. The outage is brief and ordinary: households use rechargeable lamps, exchange a few remarks across verandas and return to their evenings when power returns. Kabir's shadow bus provides an attendance-gated continuity touchpoint to C2-20. The scene does not create an emergency, repair task, recurring event, relationship flag or group obligation.
+
+Moved C2-14's date boundary to Monday 6 July after Sunday 5 July, extending Chapter Two's campaign window to three weeks. C2-14 now includes a C2-64 callback only when Candy attended the scene. This is a structural expansion to make room for aftermath and lived neighbourhood texture, not a claim that the 5–6-hour duration target is met. Exact selected-path recount and CI are pending.
 ## C2-14 Kabir model callback — 28 December 2026
 
 Added an attendance-gated callback for C2-20: Candy remembers Kabir leaving the bus-stop question open, with the model still his to change. If C2-20 was missed, the callback is omitted; it does not claim the optional C2-41 resolution or a final design.
