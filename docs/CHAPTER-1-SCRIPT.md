@@ -1829,7 +1829,7 @@ The earlier status note above is superseded by the completed GitHub Actions run.
 - TypeScript checking.
 - Vite production build.
 
-The exact-head result confirms that the Romanised Kannada assertions, missed-encounter expectations, continue-only beat safeguards and existing regression suite pass together on that code commit. It does **not** close the broader editorial release gates: full chronology/knowledge audit, route accessibility, choice-cadence review, prose repetition and runtime-to-screenplay reconciliation remain in progress. No manual playthrough or measured playtime is claimed. PR #371 remains open, draft and unmerged while the complete Chapter One audit continues.
+The exact-head result confirms that the Romanised Kannada assertions, missed-encounter expectations, visible-response safeguards and existing regression suite pass together on that code commit. It does **not** close the broader editorial release gates: full chronology/knowledge audit, route accessibility, choice-cadence review, prose repetition and runtime-to-screenplay reconciliation remain in progress. No manual playthrough or measured playtime is claimed. PR #371 remains open, draft and unmerged while the complete Chapter One audit continues.
 
 
 ## Choice-collapse correction — 29 December 2026
@@ -1849,3 +1849,10 @@ A conservative spelling pass now uses the agreed familiar forms consistently acr
 ## Visible-response correction — 29 December 2026
 
 The three remaining low-stakes response beats no longer use a hidden automatic-choice field. Each is authored as a first-person narrated exchange containing the chosen Candy response, then advances through the standard CONTINUE button. This preserves the dialogue instead of silently dropping the response label. The renderer and Beat type no longer contain the temporary `autoChoice` mechanism.
+
+
+## Current implementation checkpoint — 29 December 2026
+
+The temporary `autoChoice` implementation has been removed completely. The three low-stakes Saturday neighbour exchanges are now authored as first-person narrated scenes containing Candy's chosen response, then advance via the existing CONTINUE button. The player no longer loses the response line behind a generic button. Route graph tests now use only player-visible options, simulate positive and negative story flags, apply entry flags, and follow the renderer's next-beat fallback only when no eligible choice is available.
+
+Latest code/test head: `064c8e54ee59917a1bcaa670d8a7022459bd294b`. The earlier Verify run #52381852989 passed on `5f13ac40fdde3e756390554cfd1d9b40d900c211`; no fresh Actions run has been observed for the later visible-response and flag-aware route changes. Latest-head verification remains pending.
