@@ -3427,6 +3427,18 @@ She explains that the client has asked whether a change to one line is acceptabl
 
 **DEVIKA:** It might take a minute to type. It might take twenty minutes to understand what the minute is attached to.
 
+She turns the printed page towards me, though she keeps one finger over the client's details. The sentence in question is short. One version says that a request *may be considered*; the suggested edit says it *will be accommodated*. The difference is only a couple of words, but the second version sounds like a promise.
+
+**DEVIKA:** If I say the change is fine without reading the paragraph around it, I might be approving something the rest of the document cannot support.
+
+She points to the sentence above it. That one describes the conditions under which the request can be made. The next paragraph explains who has to review it. The client's edit would skip over both and make the outcome sound automatic. Devika is not saying the request should be refused. She is saying the wording needs to match the process the document actually describes.
+
+I ask whether she can simply replace the sentence with something clearer.
+
+**DEVIKA:** Probably. But I need to know whether the client wants to change the process or only the wording. Those are different jobs, and I shouldn't quietly do the first while they're asking me to do the second.
+
+She makes a small mark beside the paragraph and leaves the proposed sentence untouched. The question is now clear enough to review tomorrow, but not something she can answer responsibly from a message preview.
+
 She says the request is reasonable. The client is trying to finish their own work and remembered the question late. But she has already said she will review the whole draft tomorrow. If she answers this line now without reading the surrounding section, she may give an answer that sounds more certain than it is.
 
 **CANDY:** Then don't answer it tonight.
