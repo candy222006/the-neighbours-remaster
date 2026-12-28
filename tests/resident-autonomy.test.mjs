@@ -160,6 +160,11 @@ test('business staff availability follows their current scheduled location and a
 
   const unscheduled = autonomy.getScheduledResidentAvailability('MONDAY', 'NIGHT', [], 0, 'kavya-baker', 'bakery');
   assert.equal(unscheduled.status, 'not-scheduled');
+
+  const ramesh = autonomy.getScheduledResidentAvailability('TUESDAY', 'AFTERNOON', [], 1, 'ramesh-market-vendor', 'market');
+  assert.equal(ramesh.status, 'available');
+  const leela = autonomy.getScheduledResidentAvailability('TUESDAY', 'AFTERNOON', [], 1, 'leela-market-vendor', 'market');
+  assert.equal(leela.status, 'busy');
 });
 
 test('pharmacy, bakery and cafe staff-facing actions are guarded by scheduled availability', async () => {
@@ -172,4 +177,6 @@ test('pharmacy, bakery and cafe staff-facing actions are guarded by scheduled av
   assert.match(main, /function talkToKavya\(\): void \{\s*const staff = getScheduledResidentAvailability/);
   assert.match(main, /talk\.disabled = !presence\.open \|\| staff\.status !== 'available'/);
   assert.match(main, /function talkToNikhil\(\): void \{\s*const staff = getScheduledResidentAvailability/);
+  assert.match(main, /askVendor\.disabled = vendorAvailability\.status !== 'available'/);
+  assert.match(main, /function askMarketVendor\(\): void \{\s*const stall = getMarketStall\(activeMarketStall\);\s*if \(!stall\) return;\s*const availability = getScheduledResidentAvailability/);
 });
