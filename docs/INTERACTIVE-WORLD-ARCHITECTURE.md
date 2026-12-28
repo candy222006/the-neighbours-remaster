@@ -29,7 +29,7 @@ A location is not considered interactive merely because it has a background, a m
 | Pharmacy | Enterable pharmacy, scheduled pharmacist, everyday essentials, general product questions and bag purchases; wallet and inventory changes are atomic through the shared interaction engine | Needs stock/availability and richer repeat-visit interactions |
 | Morning market | Two scheduled vendors, produce/spice stalls, fresh-today dialogue and bag purchases; wallet and inventory changes are atomic through the shared interaction engine | Needs bargaining, variable stock, crowd simulation and freshness changes over time |
 | Home | Grandparents’ four-room explorer; canonical six-house directory; five authored neighbour-home interiors; tested visit/access lifecycle; neighbour homes connected to map/daily-life UI and schedule-backed visit entry | Character-specific youth story moments are now available inside the home explorer; deeper persistence, final art and connected-doorway navigation remain outstanding |
-| Phone | App shell with group and private neighbour/family messages, saved replies/read state, neighbourhood feed and reactions, contacts, notifications, calendar with editable personal reminders, gallery and a dedicated family Calls app/history for Amma, Appa, Akka and Arjun | Needs a fuller home screen, broader authored voice/video-call experiences and richer social features |
+| Phone | App shell with group and private neighbour/family messages, saved replies/read state, neighbourhood feed and reactions, contacts, notifications, calendar with editable personal reminders, gallery and a dedicated family Calls app/history for Amma, Appa, Akka and Arjun | Needs a fuller home screen, a more expressive reusable in-call presentation, broader Avi-authored voice/video-call experiences and richer social features |
 | Computer | In-world desktop with projects, offline browser, local files and games entry point | Needs editable notes, email, media, richer apps and cross-device continuity |
 | Interaction engine | Pure atomic contextual-action engine with requirements, costs, effects and repeat policies | Existing location screens are not all migrated; generic hotspot/place model remains outstanding |
 | Animation/cutscenes | Deterministic timeline engine and playback controller; first skippable arrival cinematic is integrated | Needs character movement, expression choreography, social cutscenes, ambient layers and audio |
@@ -127,7 +127,7 @@ First functional app set:
 2. Neighbourhood feed — authored posts and persistent reactions are implemented; richer comments/time-based updates remain outstanding.
 3. Contacts — discovered people and contact actions are implemented.
 4. Gallery — saved in-game photo memories are implemented.
-5. Calls — the dedicated phone Calls app offers direct calls to Amma, Appa, Akka and Arjun with persisted newest-first history (PRs #292 and #294); broader authored voice/video-call experiences remain outstanding.
+5. Calls — the dedicated phone Calls app offers direct calls to Amma, Appa, Akka and Arjun with persisted newest-first history (PRs #292, #294 and #295); broader authored voice/video-call experiences remain outstanding.
 6. Calendar — in-game dates, authored events, weather, schedule information and editable player reminders are implemented.
 7. Notifications — the notification centre and routes into relevant apps are implemented.
 
