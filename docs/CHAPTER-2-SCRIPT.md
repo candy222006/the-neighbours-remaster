@@ -2403,7 +2403,7 @@ Ajji says they were, but that he has made the journey sound much more interestin
 
 Before the song reaches its second verse, Ajja asks whether I remember the road he mentioned. I say I remember the bus window and the bags in the aisle, but not the place they were travelling to. He thinks for a moment, then admits he may have combined two journeys. One had the rain; another had the crowded bus and the extra food.
 
-**AJJA:** The details move around. The feeling doesn't.
+**AJJA:** I remember the rain. Maybe I've put it on the wrong trip.
 
 **AJJI:** Ayyo, that is a convenient way to defend a story when the dates have gone missing. Ajja tells her she remembers the destination differently every time too. She replies that she remembers the destination perfectly; she simply refuses to pretend the bus ride was an adventure.
 
@@ -2413,7 +2413,7 @@ The two versions do not quite match, but neither seems interested in proving the
 
 **AJJI:** He remembers the part that sounds good when he tells it. I remember what we had to do.
 
-**AJJA:** Both are part of the journey.
+**AJJA:** We were both on the bus. We just paid attention to different things.
 
 She gives him a look that says she is not conceding the argument, but she does not continue it. The song has moved on. Ajja taps the arm of his chair once, quietly keeping time.
 
@@ -2431,7 +2431,7 @@ I look at the seat near the wall. It is in a place that works for both of them t
 
 Ajja asks whether I have found that staying longer changes the way I remember a place. I say that a short visit leaves me with the things we did. This time I remember what happened between them: the radio being turned down, someone moving a chair, the kitchen light going off, the same conversation continuing after nobody has anything important to say.
 
-**AJJA:** Then you're seeing the parts that don't need arranging.
+**AJJA:** You stay longer, you see what we do when we're not showing you around.
 
 Ajji says that is probably because I have stopped asking what we are doing next. I tell her I still ask sometimes. She says she knows; she has heard me.
 
