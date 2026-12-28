@@ -53,7 +53,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Date / period | Scene | Location / cast | Route and story purpose |
 |---|---|---|---|
 | Mon 15 Jun, morning | C2-15 | Ajja; home / square observation | Establish that one observation is not the whole story. |
-| Mon 15 Jun, evening | C2-29 | Square edge / Candy | A brief independent observation; do not repeat Ananya's design conversation. |
+| Mon 15 Jun, evening | C2-29 | Square edge, then grandparents' home; Candy and Ajji in the return-home coda | The square observation remains independent; the home coda gives Candy and Ajji a brief exchange about his technology curiosity. |
 | Tue 16 Jun, morning | C2-16 | Old Junction tea stall; Basavaraj | Practical route knowledge shaped by the traveller's needs. |
 | Tue 16 Jun, afternoon | C2-50 | Morning market; Ajji, Ramesh, Leela | Family familiarity and Ajji's independent market routine. |
 | Tue 16 Jun, evening | C2-56 | Ravi Stores; Ravi | Ravi recognises Candy through the grandparents' long-standing connection. |
@@ -176,7 +176,7 @@ The scene windows were checked against the current resident schedule in `src/wor
 - C2-28 morning: Meera is at the green path Sunday morning. C2-41 alternate: Deepa and Kabir are at the Shetty home Sunday morning. C2-32: Ajja and Ajji are at home Sunday evening.
 - C2-04: Ajji is at home during the selected Tuesday, Wednesday or Friday evening optional window.
 
-C2-57 is a phone conversation with Lakshmi and Nandini; neither needs to be physically present in the neighbourhood. C2-59 is a Meera scene on the green path Wednesday morning. C2-60 is Isha and scheduled Deepa at the Shetty home Saturday morning. C2-58 is at the Nayak home on Saturday evening, when Rohan is scheduled to be there. It does not set any of the optional multi-stage family-call flags. The Candy-only observation scenes C2-23, C2-24, C2-25, C2-29 and C2-36 do not require a named resident to be present.
+C2-57 is a phone conversation with Lakshmi and Nandini; neither needs to be physically present in the neighbourhood. C2-59 is a Meera scene on the green path Wednesday morning. C2-60 is Isha and scheduled Deepa at the Shetty home Saturday morning. C2-58 is at the Nayak home on Saturday evening, when Rohan is scheduled to be there. It does not set any of the optional multi-stage family-call flags. The Candy-only observation scenes C2-23, C2-24, C2-25 and C2-36 do not require a named resident to be present. C2-29's square observation is Candy-only, but its return-home coda includes Ajji.
 
 **Resolver caution:** schedule presence is not the same as event availability. `getCharacterArcEvent` returns the first matching event in a fixed priority chain, so the eventual integration must test every mainline scene against higher-priority personal arcs. In particular, combined-cast screenplay scenes must not assume that two independent character events can both win the same resolver slot. Move or combine events deliberately rather than suppressing an unfinished character arc.
 
