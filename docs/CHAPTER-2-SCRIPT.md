@@ -805,9 +805,7 @@ He says that he usually sees the square before it fills. He goes out when the ai
 
 He taps the folded newspaper against his knee.
 
-**AJJA:** People are very good at remembering the moment that proves what they already like.
-
-I ask whether he does that too.
+**AJJA:** I ask whether he notices his own preference when he watches people use the bench.
 
 **AJJA:** Of course. I like that bench. If I see somebody sitting comfortably on it, I remember that. If somebody has to move around it, I might decide they were in a hurry. That is why I should be careful when I talk about it.
 
@@ -851,7 +849,7 @@ I ask whether he would move the bench if he were deciding alone.
 
 He says that if a resident asks, he will describe his own use of the bench rather than claiming to speak for everyone. The residents can listen to different accounts without making one cancel the other. I tell him I am not sure I have enough experience to offer an opinion yet.
 
-**AJJA:** That's all right. You can live here without becoming the person who has an answer for every corner.
+**AJJA:** That's all right. You don't have to have an opinion about every corner just because you're staying here.
 
 He asks whether I want to join him on another lake walk. He usually goes Monday, Wednesday, Friday and Sunday afternoons, but he will not wait at the door if I have other plans.
 
