@@ -589,10 +589,14 @@ test('every authored beat can be reached from the opening through a visible, fla
     if (visitedStates.has(key)) continue;
     visitedStates.add(key);
     reachableBeats.add(current.id);
-    if (beat.next) pending.push({ id: beat.next, flags: [...flags] });
-    for (const choice of availablePlayerChoices(beat, flags)) {
-      const nextFlags = addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag));
-      pending.push({ id: choice.next, flags: [...nextFlags] });
+    const choices = availablePlayerChoices(beat, flags);
+    if (choices.length) {
+      for (const choice of choices) {
+        const nextFlags = addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag));
+        pending.push({ id: choice.next, flags: [...nextFlags] });
+      }
+    } else if (beat.next) {
+      pending.push({ id: beat.next, flags: [...flags] });
     }
   }
   assert.deepEqual([...ids].filter(id => !reachableBeats.has(id)), [], 'unreachable story beats were found');
@@ -617,13 +621,12 @@ test('all player-visible, flag-valid story routes terminate without a repeated s
     assert.ok(!active.has(key), 'unexpected story loop detected at ' + id);
     active.add(key);
     const choices = availablePlayerChoices(beat, flags);
-    const destinations = [
-      ...(beat.next ? [{ id: beat.next, flags }] : []),
-      ...choices.map(choice => ({
-        id: choice.next,
-        flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
-      }))
-    ];
+    const destinations = choices.length
+      ? choices.map(choice => ({
+          id: choice.next,
+          flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
+        }))
+      : beat.next ? [{ id: beat.next, flags }] : [];
     if (destinations.length === 0) assert.equal(id, 'sunday-end', 'unexpected terminal beat: ' + id);
     for (const destination of destinations) visit(destination.id, destination.flags);
     active.delete(key);
@@ -850,13 +853,12 @@ test('chapter one maintains a growing minimum narrative length', () => {
     active.add(key);
     const own = countWords(beat.text) + playerChoices(beat).reduce((sum, choice) => sum + countWords(visibleChoiceLabel(beat, choice)), 0);
     const choices = availablePlayerChoices(beat, flags);
-    const routes = [
-      ...(beat.next ? [{ destination: beat.next, flags }] : []),
-      ...choices.map(choice => ({
-        destination: choice.next,
-        flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
-      }))
-    ];
+    const routes = choices.length
+      ? choices.map(choice => ({
+          destination: choice.next,
+          flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
+        }))
+      : beat.next ? [{ destination: beat.next, flags }] : [];
     const result = own + (routes.length ? Math.max(...routes.map(route => longestRoute(route.destination, route.flags))) : 0);
     active.delete(key);
     memo.set(key, result);
@@ -1985,14 +1987,13 @@ test('Chapter One exposes reproducible player-visible narrative length and route
     active.add(key);
     const ownWords = wordCount(beat.text ?? '');
     const choices = availablePlayerChoices(beat, flags);
-    const routes = [
-      ...(beat.next ? [{ destination: beat.next, words: 0, flags }] : []),
-      ...choices.map(choice => ({
-        destination: choice.next,
-        words: wordCount(visibleChoiceLabel(beat, choice)) + wordCount(choice.response ?? ''),
-        flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
-      }))
-    ];
+    const routes = choices.length
+      ? choices.map(choice => ({
+          destination: choice.next,
+          words: wordCount(visibleChoiceLabel(beat, choice)) + wordCount(choice.response ?? ''),
+          flags: addGateFlags(flags, (choice.effects ?? []).map(effect => effect.flag))
+        }))
+      : beat.next ? [{ destination: beat.next, words: 0, flags }] : [];
     if (routes.length === 0) {
       const terminal = { shortest: ownWords, longest: ownWords, count: 1n };
       memo.set(key, terminal);
