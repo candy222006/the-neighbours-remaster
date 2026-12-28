@@ -168,7 +168,11 @@ export function retainHomePlantCareFlags(flags: string[], retainedFlags: string[
 
 
 /** Reflect the latest player-made kitchen routine without adding another save field. */
-export function getHomeRoomDescription(roomId: HomeRoom['id'], flags: readonly string[] = []): string {
+export function getHomeRoomDescription(
+  roomId: HomeRoom['id'],
+  flags: readonly string[] = [],
+  inventory: Readonly<Record<string, number>> = {}
+): string {
   const room = getHomeRoom(roomId);
   const roomRoutines = roomId === 'kitchen'
     ? [
@@ -203,6 +207,23 @@ export function getHomeRoomDescription(roomId: HomeRoom['id'], flags: readonly s
     const match = /^home-plant-watered:v1:(\d+):([a-z-]+)$/.exec(flag);
     return Boolean(match && match[2] === plant.plantId);
   })).map(plant => plant.detail);
-  const details = [latest?.detail, ...recentlyWatered].filter((detail): detail is string => Boolean(detail));
+  const pantryItems: ReadonlyArray<{ itemId: string; name: string }> = [
+    { itemId: 'eggs', name: 'eggs' },
+    { itemId: 'bread', name: 'bread' },
+    { itemId: 'rava', name: 'semolina' },
+    { itemId: 'market-spinach', name: 'spinach' },
+    { itemId: 'market-tomatoes', name: 'tomatoes' },
+    { itemId: 'market-curry-leaves', name: 'curry leaves' },
+    { itemId: 'market-green-chillies', name: 'green chillies' }
+  ];
+  const pantryDetail = roomId === 'kitchen'
+    ? pantryItems
+        .filter(item => Number.isSafeInteger(inventory[item.itemId]) && (inventory[item.itemId] ?? 0) > 0)
+        .map(item => item.name)
+    : [];
+  const inventoryFeedback = pantryDetail.length
+    ? 'The groceries you have brought home are on hand: ' + pantryDetail.join(', ') + '.'
+    : '';
+  const details = [latest?.detail, ...recentlyWatered, inventoryFeedback].filter((detail): detail is string => Boolean(detail));
   return details.length ? room.description + ' ' + details.join(' ') : room.description;
 }
