@@ -4423,7 +4423,39 @@ She puts it back in its envelope. The remaining prints are a beginning, not a fi
 
 **MEERA:** Maybe rain isn't the subject. Maybe it's just what makes the changes easier to notice. I don't want to name it before I know what it is.
 
-She puts the contact sheets into a folder. Nothing has to be sent to anyone; there is no client waiting for a preview and no deadline attached to the work. Tomorrow she may add another photograph or decide one of these does not belong.
+She puts the contact sheets into a folder, then takes them out again. The order still bothers her. She places the road image beside the open shutters, moves the chairs between them and finally returns the bus shelter to the second position.
+
+**MEERA:** I keep trying to make these look as if they happened in a sequence. They didn't. I found them on different days.
+
+I ask whether the order needs to follow the days they were taken.
+
+**MEERA:** Not necessarily. But if I arrange them as if one thing caused the next, people will read a story I haven't actually seen.
+
+She points to the road image. It was taken after the rain had stopped, but the people who cleared the water and moved the chairs were not the same people in the other photographs. She cannot claim that one action led to another. The pictures can sit together because they share a feeling, not because they document one continuous event.
+
+I look at the gap between the bus shelter and the open shutters. There is enough space for another print, but the empty place makes the sequence feel less crowded.
+
+**CANDY:** Maybe it doesn't need something there. The gap makes the next picture feel like a different moment.
+
+Meera looks at the space, then at me.
+
+**MEERA:** That's annoyingly useful.
+
+She leaves the gap. The sequence now has a pause between the shelter and the shutters. It is not a missing photograph. It lets the viewer move from waiting to the day beginning again without pretending the two happened at the same time.
+
+She says this is the difficult part of working without a brief. A client can tell her what the pictures need to communicate, even when the brief changes halfway through. With this project, she has to find the question herself. She likes that freedom, but it also means she cannot tell whether a sequence is finished just because it contains the right number of images.
+
+**MEERA:** Sometimes I miss being told what the work is for. Then I remember that I wanted to make something without having to answer that first.
+
+She does not sound uncertain about taking the photographs. She is uncertain about what they will become, and she seems willing to leave that question open for a while. The work can remain private until she understands what she wants to say. It does not have to become a portfolio piece, a client sample or a public explanation of the town.
+
+I ask whether she is worried that the photographs will never turn into anything.
+
+**MEERA:** A little. But not every thing I notice has to become a finished project. If I stop looking because I can't promise an ending, I will miss the part that made me start.
+
+She puts the tea-stall photograph back in its separate envelope. It is still a picture she likes; it simply belongs to another idea. The four prints remain in their loose sequence, with the gap left between the shelter and the shutters.
+
+Nothing has to be sent to anyone; there is no client waiting for a preview and no deadline attached to the work. Tomorrow she may add another photograph or decide one of these does not belong.
 
 Before I leave, she returns to the first print.
 
