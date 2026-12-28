@@ -7,7 +7,8 @@ export const WORKSPACE_APPS = [
   { id: 'notebooks', title: 'Notebooks', detail: 'Long-form notes and ideas' },
   { id: 'spreadsheets', title: 'Spreadsheets', detail: 'Tables, plans and calculations' },
   { id: 'email', title: 'Email', detail: 'Private offline mailbox and drafts' },
-  { id: 'harbour', title: 'Harbour Days', detail: 'Run a little seaside business' }
+  { id: 'harbour', title: 'Harbour Days', detail: 'Run a little seaside business' },
+  { id: 'arcade', title: 'Arcade', detail: 'Last Stand · offline survival arena' }
 ] as const;
 
 export type WorkspaceAppId = typeof WORKSPACE_APPS[number]['id'];
