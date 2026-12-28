@@ -2610,33 +2610,19 @@ Do not include both lines. The second path is a concise recovery of the photogra
 - **Leave the whole sequence unpublished until she is sure.**  
   Meera says that is possible, but she does not want uncertainty about one image to stop her from using the two that are already clear and appropriate. She can publish a smaller, honest selection later.
 
-She places the third print in a separate sleeve. The first two remain in the working folder. She writes a note beside them: *Temporary layout, photographed from the entrance and tree side; not a record of resident opinion.*
+She places the third print in a separate sleeve. The first two remain in the working folder. Beside them she writes: *Temporary layout, photographed from the entrance and tree side; not a record of resident opinion.*
 
-She says the note may seem overly careful, but she wants to remember what the images can and cannot show. A photograph can preserve a physical arrangement. It cannot prove that the arrangement was comfortable for every person, that the residents agreed or that the trial has succeeded.
-
-**MEERA:** I don't want a picture to say more than the people in it have agreed to say.
-
-She closes the folder. She has not finished the essay or chosen a title. The trial may give her another image, but she does not need to photograph every part of it. The people using the square are not props in a project.
-
-Before she puts the folder away, she opens a blank caption field and types a first line: *A temporary arrangement at the square, photographed before the trial review.*
-
-I suggest naming the date and saying that the photographs show the temporary layout before the review. That makes the timing clearer without claiming the trial has been completed.
-
-Meera changes the sentence to include the date and the two sides from which she photographed the layout. She avoids words like *successful*, *improved* or *welcomed*. Those words would describe people's reactions, not the physical scene in the frame.
-
-She reads the caption once as if she has never seen the photographs. Then she places the first print beneath it. The sentence sounds more definite when it sits directly under the image, as though the photograph is evidence for every word. She changes *the temporary layout* to *one view of the temporary layout*. The extra words are less elegant, but they stop the caption from pretending that two photographs can describe the whole square.
+The first caption reads: *A temporary arrangement at the square, photographed before the trial review.* Meera adds the date and identifies the two viewpoints. When she places the sentence beneath the bench photograph, she notices how easily a caption can sound like a complete account of a place. She changes the opening to *One view of the temporary layout* and keeps the description factual. The bench image shows the route; the tree image records the shaded sitting area. Neither image establishes whether the arrangement worked or how residents felt about it.
 
 **CANDY:** Does that make it sound too cautious?
 
 **MEERA:** Maybe. But cautious isn't the same as vague. I can be precise about what I photographed and leave the rest open.
 
-She considers adding a sentence about resident opinion, then deletes it. She has not conducted a survey, and the people who happen to appear in the background cannot stand in for everyone who uses the place. She could ask residents what they think, but that would be a separate conversation with a different purpose. The photographs do not give her permission to speak for them.
+She reads the caption once more, removes a phrase that implied a response from residents, and saves it as a working note. If she later wants to include people's opinions, that will require a separate conversation with them; the photographs cannot supply those opinions for her.
 
-She turns the page around and checks the caption without the image. It still makes sense, but it loses the detail that tells the reader when the photographs were taken. She moves the date to the beginning and leaves the description short. The caption now identifies the temporary arrangement, the date and the viewpoints. It does not claim that the arrangement worked.
+**MEERA:** I want someone to be able to look at this later and know what they're seeing. Not what I hoped they would see.
 
-**MEERA:** I want someone to be able to look at this later and know what they are seeing. Not what I hoped they would see.
-
-She saves the caption as a working note. It may change when the sequence is complete, but she does not need to decide that today. The two prints remain useful because they show different parts of the layout. The third remains private because the person in it never agreed to become part of the essay.
+The caption is not final, but it is accurate enough to keep beside the two prints while she works on the sequence. She does not need to settle the title or publication order today.
 
 **Isha design-thinking callback — use exactly one path:**
 - **If Candy saw C2-49:** Meera mentions that she sent Isha a picture of the draft caption the previous evening. She wanted to know whether the wording was easy to find beneath the image, not whether Isha approved the photograph. Isha replied that the photograph catches the eye first, while the caption gives the reader somewhere to go next. She suggested leaving a little space between the image and the text so the two do not compete. Meera says she had been thinking about the caption as a sentence and Isha had been thinking about it as part of a page. Neither view was wrong; they were answering different questions. Isha did not ask to redesign the photo essay, and Meera did not ask her to choose the images. Their exchange ended with Meera moving the caption slightly lower and Isha saying she would like to see the printed version when it is ready.
