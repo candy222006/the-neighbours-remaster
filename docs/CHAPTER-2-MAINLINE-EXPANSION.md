@@ -1,3 +1,9 @@
+## C2-61 provisional-title knowledge gate — 28 December 2026
+
+Updated C2-61's cross-chapter continuity note after integrating *Between showers* as Meera's provisional working title. If Candy attended C2-61, a later reference may recall that title, while preserving its provisional status and Meera's authorship. If he missed C2-61, a later scene must not assume he saw the prints or knows the title. No Chapter Three screenplay work was started.
+
+---
+
 ## C2-41 optional Shetty-route first-meeting recovery — 28 December 2026
 
 Added explicit first-meeting recovery for Deepa and Kabir to the optional Sunday-morning Shetty-home route. If C2-42 or C2-20 was missed, the unfamiliar resident introduces themself and the existing `met-deepa-shetty` / `met-kabir` flag plus first-meeting memory is set only for that person. Known residents do not repeat their introduction. This keeps the optional route self-contained without implying Candy attended either earlier scene.
