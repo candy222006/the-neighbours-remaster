@@ -207,3 +207,12 @@ test("route counter excludes author-only attendance gate notes", () => {
   const counter = readFileSync("scripts/count-chapter-two-route.mjs", "utf8");
   assert.ok(counter.includes('line.startsWith("**Attendance gate:**")'));
 });
+
+
+test("C2-64 power-cut atmosphere remains ordinary and grounded", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = screenplay.slice(screenplay.indexOf("## C2-64 —"), screenplay.indexOf("## C2-65 —"));
+  assert.ok(scene.includes("A bicycle rolls slowly along the lane."));
+  assert.ok(scene.includes("That chair is more comfortable."));
+  assert.ok(scene.includes("not a recurring power-outage event or new simulation system"));
+});
