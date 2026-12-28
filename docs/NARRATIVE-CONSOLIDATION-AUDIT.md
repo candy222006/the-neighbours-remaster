@@ -1,3 +1,14 @@
+## C2-71 attendance-state audit — 29 December 2026
+
+The final trial review previously treated "at least one eligible resident" as permission to stage a multi-resident discussion, disagreement and departure. That was inconsistent when only one eligible neighbour was available. C2-71 now defines the eligible set (Ananya, Meera, Devika, Deepa) and distinguishes:
+- two or more present: retain the full group review and disagreement;
+- exactly one present: that resident reports the already-reached temporary decision; omit the disagreement, passerby-group exchange and all actions implying another resident is present;
+- none present: Candy-only observation, with no claim about the residents' decision.
+
+The final reflection and exit beat now respect the same presence state. Attendance instructions sit in the author-only continuity note, not in counted player-facing prose. Added a regression assertion. Full-attendance player-facing delta: **−7 words**; arithmetic route estimate becomes **72,039 / 72,090 / 72,241**. No fresh parser, Node/CI or playthrough is claimed.
+
+---
+
 ## C2-71 resident-presence continuity — 29 December 2026
 
 The final trial review previously treated "at least one eligible resident" as permission to stage a multi-resident discussion, disagreement and departure. That was inconsistent when only one eligible neighbour was available. C2-71 now defines the eligible set (Ananya, Meera, Devika, Deepa) and distinguishes:
