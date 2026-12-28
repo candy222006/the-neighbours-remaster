@@ -7258,10 +7258,7 @@ function render(): void {
   startDialogueText(beat.text, state.beatId);
   const character = $('#character');
   const availableChoices = getAvailableChoices(beat.choices, state);
-  const automaticChoice = beat.autoChoice === undefined ? undefined : beat.choices?.[beat.autoChoice];
-  const displayedChoices = beat.autoChoice === undefined
-    ? availableChoices
-    : automaticChoice && availableChoices.includes(automaticChoice) ? [automaticChoice] : [];
+  const displayedChoices = availableChoices;
   // Candy is always represented through first-person narration, never as an on-screen avatar.
   character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
   if (character.hidden) {
@@ -7307,11 +7304,11 @@ function render(): void {
   for (const choice of displayedChoices) {
     const button = document.createElement('button');
     button.className = 'choice-button';
-    button.textContent = beat.autoChoice === undefined ? choice.label : 'CONTINUE';
+    button.textContent = choice.label;
     button.addEventListener('click', () => {
       state.history.push(beat.speaker + ': ' + beat.text);
-      if (beat.autoChoice === undefined) state.history.push('You chose: ' + choice.label);
-      recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, (beat.autoChoice === undefined ? choice.label + ' — ' : '') + beat.text.slice(0, 360), 'story:' + state.beatId);
+      state.history.push('You chose: ' + choice.label);
+      recordJournalEntry('story', beat.speaker === 'Narration' ? 'A story moment' : 'A conversation with ' + beat.speaker, choice.label + ' — ' + beat.text.slice(0, 360), 'story:' + state.beatId);
       applyChoiceEffects(state, choice.effects);
       state.beatId = choice.next;
       save(true);
