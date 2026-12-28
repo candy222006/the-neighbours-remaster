@@ -28,6 +28,7 @@ import { getPublicPlaceVisitCount, hasPublicPlaceReturnCallback, markPublicPlace
 import { migrateAnanyaChapterFlags } from './story/arcs/ananya';
 import type { CharacterArcEvent } from './story/arcs/types';
 import { createEconomyState, normalizeEconomyState, purchaseStoreItem, recordExpense, recordIncome, raviStoreItems } from './story/economy';
+import { getRaviStoreStockRemaining, recordRaviStorePurchase, retainRaviStoreStockFlags } from './world/ravi-store-stock';
 import { MITRA_GARMENTS_CATALOGUE, PREMIUM_BOUTIQUE_CATALOGUE, purchaseClothingOutfit, purchaseBoutiqueOutfit } from './world/clothing-store';
 import { BARBER_SERVICES, purchaseBarberService } from './world/barber-shop';
 import { BOAT_TRIPS, purchaseBoatTrip } from './world/boating';
@@ -2217,6 +2218,19 @@ function renderStoreEconomy(): void {
   }).join(' · ') : 'Empty';
 }
 
+function renderRaviStoreStockStatus(): void {
+  if (!selectedStoreItem) return;
+  const item = raviStoreItems.find(candidate => candidate.id === selectedStoreItem);
+  if (!item) return;
+  const remaining = getRaviStoreStockRemaining(state.flags, state.world.dayIndex, item.id);
+  const detail = $('#store-detail-text').textContent ?? '';
+  const baseDetail = detail.replace(/\\n\\nStock today: \\d+ remaining\\. Restocks each morning\\.$/, '');
+  $('#store-detail-text').textContent = baseDetail + '\\n\\nStock today: ' + remaining + ' remaining. Restocks each morning.';
+  const buyButton = $<HTMLButtonElement>('#store-buy-button');
+  buyButton.textContent = remaining > 0 ? 'BUY FOR ₹' + item.price : 'SOLD OUT TODAY';
+  buyButton.disabled = state.economy.wallet < item.price || remaining <= 0;
+}
+
 function renderInventory(): void {
   $('#inventory-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
   const items = $('#inventory-items');
@@ -2431,7 +2445,7 @@ function restoreSave(raw: string): boolean {
         retainDailyActivityFlags(rawFlags, retainObjectiveFlags(rawFlags, retainedFlags, OBJECTIVES))
       ))
     );
-    const restoredFlags = retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex);
+    const restoredFlags = retainRaviStoreStockFlags(rawFlags, retainFreelanceCompletionFlags(rawFlags, retainComputerTaskFlags(rawFlags, migrateAnanyaChapterFlags(retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, retainedActivityFlags, restoredWorld.dayIndex)), relationshipFor('ananya'))), restoredWorld.dayIndex), restoredWorld.dayIndex);
     state = {
       version: 11,
       mode: candidate.mode === 'free-roam' ? 'free-roam' : 'story',
@@ -6793,7 +6807,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(butt
   buyButton.hidden = !catalogueItem;
   if (catalogueItem) {
     buyButton.textContent = 'BUY FOR ₹' + catalogueItem.price;
-    buyButton.disabled = state.economy.wallet < catalogueItem.price;
+    buyButton.disabled = state.economy.wallet < catalogueItem.price || getRaviStoreStockRemaining(state.flags, state.world.dayIndex, catalogueItem.id) <= 0;
   }
   const visitCount = getPublicPlaceVisitCount('provision', state.flags);
   const returnLine = action === 'talk-ravi' ? takePublicPlaceReturnCallback('provision', 'provision-ravi', [
@@ -6820,22 +6834,30 @@ document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(butt
   }
   if (changed) save(true);
   $('#store-detail-text').textContent = detail;
+  renderRaviStoreStockStatus();
   document.querySelectorAll<HTMLButtonElement>('[data-store-action]').forEach(control => control.classList.toggle('is-inspected', control === button));
 }));
 $('#store-buy-button').addEventListener('click', () => {
   if (!selectedStoreItem) return;
+  const dayIndex = state.world.dayIndex;
+  const stock = recordRaviStorePurchase([...state.flags], dayIndex, selectedStoreItem, 1);
+  if (!stock.ok) {
+    toast(stock.reason === 'sold-out' ? 'That item is sold out for today.' : 'That stock request is invalid.');
+    renderRaviStoreStockStatus();
+    return;
+  }
   const result = purchaseStoreItem(state.economy, selectedStoreItem);
   if (!result.ok) {
     toast(result.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item cannot be purchased.');
     return;
   }
   state.economy = result.state;
+  state.flags = stock.flags;
   const item = raviStoreItems.find(candidate => candidate.id === selectedStoreItem)!;
   state.history.push('Ravi Stores — Bought ' + item.name + ' for ₹' + item.price + '. Wallet: ₹' + state.economy.wallet + '.');
   recordJournalEntry('activity', 'Bought ' + item.name, 'Paid ₹' + item.price + '. Wallet remaining: ₹' + state.economy.wallet + '.');
   save(true);
   renderStoreEconomy();
-  $<HTMLButtonElement>('#store-buy-button').disabled = state.economy.wallet < item.price;
   toast(item.name + ' added to your bag.');
 });
 $('#market-ask-vendor').addEventListener('click', askMarketVendor);
