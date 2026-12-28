@@ -1,3 +1,9 @@
+## C2-14 closing chronology — 29 December 2026
+
+C2-14 now explicitly takes place later on Monday 6 July, after C2-84's morning book scene. This removes ambiguity about whether the closing callback can know the outcome of C2-84. Added a static assertion; no route count change.
+
+---
+
 ## C2-79 Ananya bridge callback gate — 29 December 2026
 
 C2-79's café conversation also assumed Candy knew about the children's bridge project. Added a fallback for players who missed both C2-46 and C2-77: Ananya introduces the paper-bridge school project before discussing the road extension. If either earlier scene was attended, the existing callback remains. The children remain unnamed and the conversation does not make Candy a helper.
