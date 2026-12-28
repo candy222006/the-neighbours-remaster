@@ -134,3 +134,14 @@ test('scheduled phone calendar commitments can open their canonical destination 
   assert.match(main, /renderTownMap\(\);[\s\S]*?\$\('#phone-modal'\)\.hidden = true;[\s\S]*?\$\('#town-map-modal'\)\.hidden = false;/);
   assert.match(main, /locationButton\.textContent = 'VIEW LOCATION ON MAP'/);
 });
+
+
+test('My Plans offers the same map destination handoff as the calendar for located commitments', () => {
+  const plansStart = main.indexOf('function renderPhonePlans()');
+  const plansEnd = main.indexOf('function renderPhoneContacts()', plansStart);
+  const plans = main.slice(plansStart, plansEnd);
+  assert.match(plans, /if \(item\.definition\.locationId\)/);
+  assert.match(plans, /viewLocation\.textContent = 'VIEW LOCATION ON MAP'/);
+  assert.match(plans, /openObjectiveLocationOnMap\(item\.definition\.locationId!\)/);
+  assert.match(main, /function openObjectiveLocationOnMap\(locationId: typeof selectedMapLocation\)/);
+});
