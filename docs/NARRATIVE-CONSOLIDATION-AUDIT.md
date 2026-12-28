@@ -783,3 +783,9 @@ The shortest flag-valid route (89 beats, 5,978 words) has received its first ful
 ## Chapter One route-metric test reliability — 29 December 2026
 
 The latest available Chapter One Verify attempt (#52383926022) failed when `tests/story.test.mjs` exhausted Node's 4 GB heap during the flag-aware route-metric calculation. The test process terminated with SIGABRT after 741 other tests had completed. The failure was in the audit's state-space/memoization approach, not a story assertion. Memoization now keys each beat only by flags that can affect choices reachable from that beat (`c5ff978dbf2d02a0cc3d2764ee034b4c2922da9b`). Exact-head verification is still pending; no new route metrics or test/build pass are claimed.
+
+
+## Chapter One speaker/narration attribution pass — 29 December 2026
+
+The live VN renderer displays a named speaker's portrait and name above the full beat text. A beat containing Candy's actions, several speakers, or third-person stage directions therefore must not be attributed to a single character as though that character were speaking the whole paragraph. The current editorial pass has corrected this mismatch across the prologue and grandparents' opening scenes, Tuesday and Wednesday introductions/follow-ups, Thursday market and Devika scenes, Friday/Saturday family and gathering beats, and Sunday family/neighbour callbacks. Named speakers are retained for direct dialogue-only beats; mixed exchanges use first-person narration with spoken lines attributed in context. Route destinations, meaningful choices, relationship effects, callback flags and missed-encounter recovery were preserved. Regression coverage was added in `tests/chapter-one-voice.test.mjs`. Exact-head CI remains pending; no compile or test pass is claimed.
+
