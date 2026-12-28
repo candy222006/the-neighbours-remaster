@@ -159,3 +159,23 @@ test('household interaction journal entries use stable action keys and deduplica
   assert.ok(failure >= 0 && journalCall > failure && action.slice(failure, journalCall).includes('return;'), 'rejected actions must return before journal insertion');
   assert.match(action.slice(journalCall), /recordJournalEntry\(action === 'talk' \|\| action === 'knock' \? 'people' : 'activity',[\s\S]{0,260}actionFlag\)/);
 });
+
+
+test('neighbour-home hotspot memories remain visibly recognised across visits and save restoration', () => {
+  const renderStart = main.indexOf('function renderNeighbourHomeExploration(): void');
+  const renderEnd = main.indexOf('\nfunction finalizeWorldTimeAdvance()', renderStart);
+  const render = main.slice(renderStart, renderEnd);
+  assert.match(render, /const remembered = Boolean\(hotspot\.storyFlag && state\.flags\.includes\(hotspot\.storyFlag\)\)/);
+  assert.match(render, /hotspot\.label \+ \(remembered \? ' · REMEMBERED' : ''\)/);
+  assert.match(render, /remembered from a previous visit/);
+
+  const actionStart = main.indexOf('function performNeighbourHomeAction(action: NeighbourHomeAction): void');
+  const actionEnd = main.indexOf('\nfunction renderWardrobe()', actionStart);
+  const action = main.slice(actionStart, actionEnd);
+  assert.match(action, /if \(result\.storyFlag && !state\.flags\.includes\(result\.storyFlag\)\) state\.flags\.push\(result\.storyFlag\)/);
+
+  const restoreStart = main.indexOf('function restoreSave(raw: string): boolean');
+  const restoreEnd = main.indexOf('\nfunction load()', restoreStart);
+  const restore = main.slice(restoreStart, restoreEnd);
+  assert.match(restore, /retainNeighbourHomeCriticalFlags\(rawFlags, retainedActivityFlags, restoredWorld\.dayIndex\)/);
+});
