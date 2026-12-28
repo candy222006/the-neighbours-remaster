@@ -2381,3 +2381,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Exact-head Verify #2920 passed on earlier commit `62b74c2`: 732/732 tests, story/relationship validation, TypeScript and production build. Its route counts were 53,709 / 53,770 / 53,897, superseded by the later C2-21 and C2-57 trims.
 - C2-21 commit `be728f3` and C2-57 commit `10f79dd` await exact-head verification and a fresh route count.
 - PR #283 remains open, draft and unmerged. Chapter Two only; no Chapter Three, systems work, Mira coordination, merge or rebase.
+
+
+## Current execution checkpoint — 28 December 2026 (C2-46 second repetition trim)
+
+- **PR #283** remains open, draft and unmerged. Latest screenplay commit: `8f0d660e7c57bf9935f477a97cb28e8943a1f696`.
+- C2-46 received a second focused repetition pass. Removed 729 characters repeating the client-room diagnosis already established in C2-51 or restated inside C2-46. Kept the actual follow-through: client independently tests the chair adjustment, the route improves, the lamp/corner lighting issue remains open, and Ananya leaves the next decision with the room's users. Candy's personal room conversation remains.
+- No choice, cast, location, scene window, flag, schedule, system or Candy responsibility changed. The seven major choices and all route/presence gates remain untouched.
+- The preceding exact branch head `1da0ff743ee683634f601fb421d127178100b45c` passed Verify game #2928: story/relationship validation, **732/732 tests**, TypeScript and Vite production build. Its parser count was 53,546 / 53,607 / 53,734. These are superseded by the new C2-46 trim; do not reuse them as the current count.
+- Exact-head CI and refreshed route parser output for `8f0d660e...` are pending. No Chapter Three, systems work, Mira coordination, merge, rebase or APK work.
