@@ -1201,9 +1201,11 @@ test('Saturday task selector contains only the three actual contribution tasks',
 });
 
 test('Tuesday tea-stall recognition is folded into the earned Sunday community callback', () => {
-  const visited = Object.values(story).some(beat => (beat.choices ?? []).some(choice =>
-    (choice.effects ?? []).some(effect => effect.flag === 'visited-tea-stall')
-  ));
+  const visited = Object.values(story).some(beat =>
+    beat.enterFlags?.includes('visited-tea-stall') || (beat.choices ?? []).some(choice =>
+      (choice.effects ?? []).some(effect => effect.flag === 'visited-tea-stall')
+    )
+  );
   assert.ok(visited, 'the Tuesday tea-stall visit should remain recorded');
   const callback = story['sunday-evening'].choices.find(choice => choice.next === 'sunday-community-callback');
   assert.equal(callback?.requiresFlag, 'attended-saturday-gathering');
