@@ -90,4 +90,5 @@ test("late Chapter Two first-meeting recovery handles missed prior encounters", 
   assert.ok(screenplay.includes("Set the existing `met-kabir` flag and first-meeting memory."));
   assert.ok(screenplay.includes("If I attended C2-52, Nikhil recognises me"));
   assert.ok(screenplay.includes("If I missed C2-52, he uses the first-meeting introduction above"));
+  assert.ok(screenplay.includes("**NIKHIL:** I'm Nikhil. I run the café. Would you like the table by the window?"));
 });
