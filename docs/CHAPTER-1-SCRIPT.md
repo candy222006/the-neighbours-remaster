@@ -1918,3 +1918,7 @@ The first tea-stall scene no longer says Candy leaves before the follow-up conve
 ## Tuesday shop-to-tea route verification — 29 December 2026
 
 A route regression now checks the full Tuesday chain: Ravi Stores → Candy's reply → Shopkeeper directions → shop follow-up → tea-stall choice → Shankar/Basavaraj exchange when tea is ordered → Ananya's garden. Declining tea still joins Ananya directly. The test also checks the speaker-specific response beats and both route destinations.
+
+## Saturday group speaker-attribution pass — 29 December 2026
+
+The Saturday work-site conversations that contain several neighbours speaking now use Candy's first-person narration instead of displaying one neighbour as the speaker for the entire exchange. This covers the Ananya/Meera planting discussion, Meera/Devika photo review, watering-list conversation, rota correction, tool carry, tea-time group chat and Meera's maintenance follow-up. A regression test checks the narration speaker and first-person point of view for all seven beats.
