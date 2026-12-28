@@ -840,8 +840,8 @@ The observation remains small. It has not become a complaint, a measurement or a
 
 **Provisional window:** Monday 15 June, evening.  
 **Location:** Town square, from the tree side.  
-**Cast:** Candy; no named resident is required.  
-**Mainline role:** Notice that people sometimes pause without using the bench. Keep this distinct from the route-width and time-of-day comparisons.
+**Cast:** Candy at the square; Ajji during the brief return-home exchange.  
+**Mainline role:** Notice that people sometimes pause without using the bench, then give Candy a small, ordinary home interaction that brings his technology curiosity into family life. Keep the square observation distinct from the route-width and time-of-day comparisons.
 
 The sun is lower now. The shade has moved away from most of the bench and fallen across a strip of paving near the tree. The air is cooler, though the stone still holds some of the day's warmth.
 
@@ -874,6 +874,28 @@ I leave without deciding what should be moved. The residents may later choose to
 At home, I leave my phone on the desk and open my laptop. I had meant to check one thing, then a video about how phone cameras handle low light catches my attention. The explanation moves from sensor size to exposure and image processing. I pause once to look up a term, then find another video that goes further into it.
 
 I do not notice how much time has passed until the room has grown darker and I hear Ajji moving around in the kitchen. I close the laptop with the last tab still open. I have not made anything or finished a task. I was curious, and that was enough for the evening.
+
+Ajji appears at the doorway with a steel tumbler in her hand. She looks at the laptop, then at me.
+
+**AJJI:** Innu nodta idiya? You've been there a while.
+
+I tell her I started with a question about why phone photographs look grainy at night. One explanation led to another, and I ended up reading about sensors and how the camera processes the image.
+
+**AJJI:** So the phone is trying to make the dark look bright?
+
+**CANDY:** A little. It has to gather enough light. If there's very little, it brightens the picture, but that can make it look rough. And if something moves while it's taking the picture, it can blur.
+
+She considers that for a moment.
+
+**AJJI:** Then the camera is also waiting for the right moment.
+
+**CANDY:** More or less. Just much faster than we do.
+
+She gives a small nod, not as if she has learned a new subject, but as if the answer is enough for now. Then she looks towards the kitchen.
+
+**AJJI:** Sari, ba. Oota ready. You can explain the rest another day.
+
+I follow her out, leaving the laptop closed and the video unfinished. She has not asked me to fix anything or show her how to use the camera. We have only exchanged a few sentences before dinner, and the evening continues around us.
 
 **Continuity and consequence:** This is a Candy-only observation. It must not create a new seat, a designated waiting area or a new NPC encounter. The brief laptop/video beat reflects Candy's established interest in technology and tendency to follow a question for longer than he planned; it creates no new activity system, task, flag or schedule. The selected perspective may be recalled in later scenes, but it does not determine the residents' final arrangement.
 
