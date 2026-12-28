@@ -440,6 +440,7 @@ function openFamilyCall(character: PhoneFamilyCallCharacter, mode: PhoneCallMode
   const event: PersonalActivityEvent = {
     ...activity,
     title: isVideo ? 'A video call with ' + details.name : details.title,
+    category: 'personal',
     completeFlag: isVideo ? 'personal-video-call-' + character : activity.completeFlag,
     text: isVideo
       ? 'You open an illustrated video-call scene with ' + details.name + '. ' + (selected?.prompt ?? 'You make time to catch up.')
