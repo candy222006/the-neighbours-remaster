@@ -44,7 +44,7 @@ import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
 import { getFreelanceCompletionFlag, getFreelanceTask } from './world/freelance-work';
 import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
-import { PHARMACY_PRODUCTS } from './world/pharmacy';
+import { PHARMACY_PRODUCTS, getPharmacyStockRemaining, recordPharmacyPurchase } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
 import { CAFE_PRODUCTS, CAFE_SEATS, getCafeProduct } from './world/cafe';
 import type { HomeHotspot, HomeRoom } from './world/home-rooms';
@@ -1396,11 +1396,21 @@ function renderPharmacy(): void {
     name.textContent = product.name;
     const detail = document.createElement('p');
     detail.textContent = product.description;
+    const remaining = getPharmacyStockRemaining(product, state.world.dayIndex, state.flags);
+    const stock = document.createElement('p');
+    stock.className = 'pharmacy-stock' + (remaining === 0 ? ' is-sold-out' : '');
+    stock.textContent = remaining === 0 ? 'Out of stock today' : remaining + ' available today';
     const buy = document.createElement('button');
     buy.type = 'button';
     buy.textContent = 'ADD TO BAG · ₹' + product.price;
-    buy.disabled = state.economy.wallet < product.price;
+    buy.disabled = state.economy.wallet < product.price || remaining === 0;
     buy.addEventListener('click', () => {
+      const stockPurchase = recordPharmacyPurchase(product, state.world.dayIndex, state.flags);
+      if (!stockPurchase.ok) {
+        toast(stockPurchase.reason === 'sold-out' ? 'Sahana has sold out of that item today.' : 'That item is unavailable.');
+        renderPharmacy();
+        return;
+      }
       const purchase = recordExpense(state.economy, product.price, product.name + ' at Sahana Pharmacy', { itemId: product.id });
       if (!purchase.ok) {
         toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
@@ -1408,13 +1418,14 @@ function renderPharmacy(): void {
         return;
       }
       state.economy = purchase.state;
+      state.flags = stockPurchase.flags;
       state.history.push('Sahana Pharmacy — Bought ' + product.name + ' for ₹' + product.price + '.');
       recordJournalEntry('activity', 'Pharmacy · ' + product.name, 'Added ' + product.name + ' to your bag for ₹' + product.price + '.');
       save(true);
       renderPharmacy();
       toast(product.name + ' added to your bag.');
     });
-    card.append(category, name, detail, buy);
+    card.append(category, name, detail, stock, buy);
     menu.append(card);
   }
 }
