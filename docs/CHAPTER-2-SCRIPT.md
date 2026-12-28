@@ -1991,6 +1991,48 @@ I look once more at the square. The bench is not exactly where it started. The r
 Tara's recording is saved. The residents' observation is still one observation. Both can be useful without becoming a verdict.
 
 
+Tara takes the folded music sheet from her bag and smooths one corner against her knee. There are pencil marks above two bars and a small question mark beside the transition. She has not written a final instruction because she wants to hear what happens when the group plays it together again.
+
+**CANDY:** Do you usually keep changing things after rehearsal?
+
+**TARA:** I used to. I'd get home and remember one part that sounded wrong, then I'd try to fix it before anyone else had even heard the recording.
+
+She says the habit came from wanting to be prepared. If she arrived with a polished version, she thought the group would spend less time correcting her. But the more she practised alone, the more attached she became to the version in her head. When someone suggested a different timing, she heard it as a problem with the work rather than information about how the group was playing.
+
+**TARA:** I wasn't trying to control it. I just didn't want to waste everybody's time.
+
+She looks down at the pencil marks. The group has its own strengths and limits. One member can hold a steady rhythm through a complicated transition; another hears changes in the melody before anyone else. Tara has learned that the arrangement improves when those differences are allowed to matter. It also means she cannot prepare every answer in advance.
+
+I ask whether she told them that she had been changing the transition alone.
+
+**TARA:** Not exactly. I said I had two versions. That's easier than saying I was overthinking one part for three days.
+
+She smiles at herself. At rehearsal, the others did not make a big deal of it. They listened, tried the alternatives and explained what each one did to the full piece. Nobody told her that her first idea was bad. They helped her hear where it worked and where it crowded the next part.
+
+She folds the sheet along its old crease, then opens it again.
+
+**TARA:** I think I need to bring them a question next time, not five finished answers.
+
+The question is simple: should the transition give the next player more room, or should it carry the phrase forward? She wants the group to try both in the same run-through. If they hear a clear difference, they can decide together. If the difference disappears once everyone is playing, she can stop spending time on it.
+
+I ask whether she worries that asking for feedback will make the piece less hers.
+
+**TARA:** No. It would be less mine if I stopped listening and only wanted them to play what I imagined. I'm still responsible for my part. They're responsible for theirs. The arrangement is what we make when those parts meet.
+
+She puts the sheet away. The answer is not a new rehearsal schedule or a promise that the group will agree. It is a better way to use the next rehearsal: test one question in context, listen to what each person notices, then decide whether anything actually needs to change.
+
+A bicycle passes at the far edge of the square. Tara waits for it to clear before standing, then adjusts the bag strap on her shoulder.
+
+**TARA:** I should go. If I'm late, Amma will assume rehearsal ran over again.
+
+She says it lightly. She has not asked me to walk her home, and I do not turn the moment into a promise to meet at the next rehearsal. She is going back to her own evening with a question she can take to the group.
+
+Before leaving, she glances at the bench and the faint chalk line.
+
+**TARA:** It's strange. The first version can be useful even when you change it. You don't have to pretend it was perfect to be glad you tried it.
+
+She heads towards the lane. The sheet of music is folded inside her bag, not discarded. The group will hear the transition again when they are together. Until then, Tara has given herself permission to stop rehearsing the same uncertainty alone.
+
 **Continuity and consequence:** Tara's rehearsal decision belongs to her and her group. The scene must not make her responsible for the square or imply that her music-group members attended the trial. The selected response can be recalled in a later rehearsal conversation, but no permanent rehearsal version or neighbourhood decision is locked by Candy's advice.
 
 ---
@@ -3097,6 +3139,42 @@ Before leaving, she asks whether I have started noticing how people arrange the 
 She leaves with the samples and groceries. The client will decide what belongs in the room. Ananya's work is to make sure the choice responds to how the room is actually lived in.
 
 
+The two samples stay in her hand while we move a little farther along the awning. The light changes again. A passing cloud softens the brighter card, and the warmer one looks less yellow than it did a minute ago.
+
+**ANANYA:** That's why I don't send a photograph of a sample and call it a decision. The camera changes it, the screen changes it, and the room changes it again.
+
+She turns the cards over. On the back of each one she has written a small note about the conditions in which she wants to compare it. One says morning light; the other says evening lamp. Neither note names a winner.
+
+I ask whether the client has already chosen a favourite.
+
+**ANANYA:** They like the warmer one in the picture. But they haven't seen it beside the cabinet, and they haven't tried the room after sunset. I don't want to make their first preference sound foolish. I want to find out what they liked about it.
+
+She says a preference is useful information, even when it does not settle the decision. If the client likes the warmth, she can preserve that feeling in another way. If the cooler card makes the room feel too formal, that matters too. Her job is not to defend a sample; it is to understand what the people using the room are asking for.
+
+She opens the envelope and takes out a small note she has written for the next visit. There are three questions, not a presentation: which seat is used most often, when the room feels busiest, and whether the current arrangement makes anyone move something before they can sit down. She has not written a list of products to sell. She wants to watch the room before recommending a purchase.
+
+**ANANYA:** People often describe the thing they want changed. Sometimes the thing causing the trouble is somewhere else.
+
+She gives the example of a chair that keeps being moved away from a window. The client had thought the chair was too large. When Ananya watched the room, she realised the curtain caught on its back whenever someone opened the window. The chair was comfortable; the small daily irritation was the curtain. Moving the chair a little solved more than replacing it would have.
+
+I ask whether she enjoys that part of the work more than choosing colours.
+
+**ANANYA:** I like both. Colour is not decoration after the practical work is done. It changes how a room feels. But if I choose it before I understand the room, I'm just making a nice picture.
+
+She slides the cards into the envelope and closes it carefully so their edges do not bend. The shopping bag is heavier now; she changes hands without interrupting the conversation. I notice a packet of coriander leaves near the top.
+
+**CANDY:** You managed to turn a market stop into a work visit.
+
+**ANANYA:** I was already here. The samples came with me. That's the whole secret.
+
+She laughs, then checks that the envelope is still flat. Her next client visit will be more useful because she has resisted choosing too early. The decision belongs to the people who live in that room, and she wants them to recognise their own routine in the result rather than feel that a designer has imposed a perfect-looking answer.
+
+Before she leaves, she folds the note once and slips it behind the samples. She says she will ask the questions, listen to the answers and then decide whether the layout, the colour or both need to change. She is not promising that the next visit will settle everything.
+
+**ANANYA:** A good meeting doesn't always end with a choice. Sometimes it ends with a better question.
+
+She heads towards the lane with the groceries and the envelope held separately. I stay beneath the awning for a moment, watching the two sample colours change as the cloud moves. They are still the same cards. The light around them is what has changed.
+
 **Continuity:** This is a separate professional-life scene from C2-19's square-layout drawings and C2-46's resident trial comparison. It does not create a new client NPC, a new business, a design contract for Candy or a friendship/romance shortcut. Ananya's client work remains hers.
 
 ---
@@ -3881,6 +3959,50 @@ She shows me the screen. The image is simple: the wall, the leaves and a patch o
 
 The client may reply later. The original work remains on schedule, and the extra request has a clear answer. Meera has not solved anyone else's problem; she has decided what work she is willing to accept.
 
+
+Meera puts the phone beside the notebook, screen down. She does not keep checking for a reply. The message has been sent; the original delivery is still the work in front of her.
+
+I ask whether she ever worries that a client will stop calling after she says no to an extra request.
+
+**MEERA:** Of course. Anyone who says they never worry is probably pretending. But if I say yes to something I can't do properly, they may not call again for a different reason.
+
+She explains that the difficult part is not always the amount of work. Sometimes it is the uncertainty around it. A client may think an extra image is a small adjustment because they have not seen the time spent returning to a location, waiting for the light, checking the frame and making a selection. Meera does not expect every client to understand the process in detail. She does expect the agreement to describe what they are asking her to deliver.
+
+She opens the notebook again and looks at the original list. The first assignment is already marked with small ticks. She has checked the image sequence, the colour balance and the file names. There is one frame she is still considering, not because the client asked for another version but because she wants to be certain the set reads well together.
+
+**MEERA:** That's the part I don't want to rush. I can make more pictures. Choosing the right ones is the actual work.
+
+She shows me a contact sheet with the images reduced to small rectangles. The photographs are not large enough to inspect every detail, but the sequence is visible. One image feels too similar to the one before it. Another is stronger on its own but interrupts the rhythm of the set.
+
+She moves the second image beside the fourth, then returns it to its original place. The order changes the way the assignment feels. A photograph can be technically good and still be wrong for the sequence.
+
+**MEERA:** If I send everything, I'm asking the client to do the editing I was hired to do.
+
+She says she used to keep extra frames in the delivery because she was afraid of leaving something out. It made the client choose between photographs that had not been selected for the same purpose. Now she would rather deliver a smaller set with a clear reason for each image. If a client wants alternatives, she can discuss them, but she does not want quantity to stand in for judgement.
+
+I ask whether the personal photographs she makes here follow the same rules.
+
+**MEERA:** Some of them do. Some don't need a rule beyond whether I want to remember the light.
+
+She turns the contact sheet back towards herself and closes the notebook. The image she took earlier of the leaves is still on the camera. She checks it once more, then leaves it where it is. It does not need to join the client set or become part of the shared-space record. It can remain a photograph she made because she noticed something.
+
+Her phone vibrates again. She glances at the screen but does not open the message. The original delivery is not due this minute. She has enough time to finish the selection carefully, and she does not want the new request to pull her attention away from work already agreed.
+
+**MEERA:** I'll read it when I get home. I don't have to answer every message at the moment it arrives.
+
+She packs the camera, closes the notebook and checks that the memory card is in its case. The extra request remains unresolved as a separate possibility. Meera has not rejected the client or accepted the new work; she has made the boundary clear and left room for a proper discussion if both sides want one.
+
+I ask if that feels easier now.
+
+**MEERA:** It feels clearer. Easier might come later.
+
+She stands and looks once along the path. The leaves have moved in the breeze, and the patch of light she photographed has shifted away from the wall. She does not take another picture. There will be other mornings, and not every one has to become a deliverable.
+
+For a moment she looks at the camera bag, then at the notebook tucked into its side pocket.
+
+**MEERA:** I like this work because I get to notice things. I don't want to turn every minute I notice something into something somebody can buy.
+
+She says it without making a speech of it. The paid assignment matters; so does the part of her practice that remains hers. She starts walking towards home at an ordinary pace. The client can answer when ready. The photographs she has already promised will still be delivered, and the next decision will be made when there is enough information to make it properly.
 
 **Continuity:** This is Meera's independent freelance-work decision, separate from the neighbourhood photo record. No client identity, fee, deadline or future contract is fixed beyond the terms she is considering. Candy's response is informal conversation, not professional advice or approval. The shared-space photographs remain governed by their separate consent and editorial rules.
 
