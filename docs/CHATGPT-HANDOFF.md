@@ -1,3 +1,10 @@
+## Current handoff override — 28 December 2026 (Phase 4 player-authored messages)
+
+- **PR #357 merged:** [Add player-authored messages to the phone group chat](https://github.com/candy222006/the-neighbours-remaster/pull/357), squash merge `f0c5a002b93842b9d6ffff9d13a6333215ab2739`. Exact-head Verify #3022 passed on head `f097586541de9f3864e178759c484ff319f831dc`: story/relationship validation, automated tests, TypeScript and production build passed. No unresolved review threads.
+- **Integrated:** the existing Lane Residents group chat now has a save-backed player composer after group membership is established. Sent messages appear as outgoing “You” bubbles with in-game day/period, and are recorded in history/journal. The latest 100 messages are retained per save slot. Sent messages do not create NPC replies, relationship effects, unread notifications or time costs; incoming read/unread handling remains unchanged.
+- **Next:** continue Phase 4 private-thread integration. Existing family/neighbour private threads currently expose fixed authored reply choices but no free-form player-authored message. Add a save-backed composer to the existing private threads, display the player's sent note inside the matching thread, and preserve the current authored reply/relationship flow unchanged. Do not fabricate NPC replies or story effects; those remain Avi-owned. Reuse the player-message persistence module, extend it with recipient IDs/names, and keep messages offline/local to the active save slot.
+- **Next after private threads:** audit notification routing, contact availability, family call history, calendar/reminders, invitations/My Plans, camera/gallery and workspace links in roadmap order. Remove only real dead ends or incomplete flows; preserve Avi-owned dialogue and story decisions.
+
 ## Current handoff override — 28 December 2026 (Phase 3 complete; Phase 4 phone integration begins)
 
 - **PR #355 merged:** [Make home cooking use purchased pantry ingredients](https://github.com/candy222006/the-neighbours-remaster/pull/355), squash merge `4cfda9b129dcaedc41f480dd88c6a624e32be951`. Exact-head Verify #3011 passed.
