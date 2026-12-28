@@ -231,7 +231,7 @@ let activePhoneTab: 'home' | 'messages' | 'private' | 'calls' | 'feed' | 'contac
 let activeComputerFolder = 'All files';
 let selectedPhoneCalendarDay = '';
 let selectedPhoneTarget: { tab: 'messages' | 'private' | 'feed' | 'calendar'; id: string } | null = null;
-let activeComputerApp: 'desktop' | 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'notebooks' | 'spreadsheets' | 'email' | 'harbour' | 'arcade' = 'desktop';
+let activeComputerApp: 'desktop' | 'workspace' | 'projects' | 'freelance' | 'browser' | 'files' | 'notes' | 'notebooks' | 'spreadsheets' | 'email' | 'harbour' | 'arcade' | 'learning' = 'desktop';
 let battleState: BattleState = createBattleState();
 let battleStop: (() => void) | null = null;
 let battleCompletionRecorded = false;
