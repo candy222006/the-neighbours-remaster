@@ -985,6 +985,17 @@
   #dialogue{min-height:0;font-size:clamp(12px,2.15vh,15px);line-height:1.42}
   #next-button{margin-top:6px;padding-top:3px}
   .choice-button{margin-top:5px;padding:9px 34px 9px 12px;font-size:clamp(12px,2vh,14px)}
+  .home-room-art{min-height:min(45vh,220px)}
+  .town-map-art{min-height:min(42vh,210px)}
+  .phone-messages{min-height:0;max-height:38vh}
+  .phone-camera-preview{min-height:min(34vh,160px)}
+  .computer-desktop{min-height:0;gap:7px;padding:10px}
+  .computer-desktop-icon{min-height:64px;padding:8px 5px}
+  .computer-desktop-icon>strong{width:38px;height:38px;font-size:22px}
+  .computer-app-view{min-height:0;max-height:54vh;padding:12px}
+  .computer-mail-layout{min-height:0}
+  .computer-notebook-editor textarea{min-height:110px}
+  .computer-mail-compose textarea{min-height:100px}
   .bottom-bar{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
   .modal{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
   .modal-card{max-height:90vh}
