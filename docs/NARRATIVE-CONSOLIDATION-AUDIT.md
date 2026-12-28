@@ -1,5 +1,12 @@
 
 
+## C2-67 Lake Lights Evening and C2-57 reschedule — 28 December 2026
+
+Added a screenplay scene for the existing Lake Lights Evening on Sunday 21 June. It is a quiet lakeside outing with Ajja and Ajji; neighbour appearances are acquaintance/presence-gated. Lamps remain away from the water and the path stays clear. The event is already canon in the calendar and is distinct from C2-55's ordinary lake walk. No new festival or system.
+
+Moved C2-57's family call to Tuesday 30 June evening to make room for the established event. The call's content is unchanged; no family visit is promised and Nandini's course decision remains hers. C2-14's C2-67 callback is attendance-gated.
+
+
 ## C2-65 market scene and C2-66 trial follow-through — 28 December 2026
 
 Added C2-65 at the established Monsoon Welcome Market on Saturday 20 June morning. It gives the market a festival atmosphere distinct from C2-50's ordinary market outing. Isha and Tara's friendship is visible only when both are known and present; no romance is implied. The scene does not replace the existing festival activity or add a system.
