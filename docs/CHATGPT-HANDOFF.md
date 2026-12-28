@@ -1,5 +1,11 @@
 ## Current technical checkpoint — 28 December 2026
 
+- PR #395, **Reflect personal walking memories in later place descriptions**, merged to main as `2f3b187c4901d703058852eefa7a06729f4c31cd`. Exact head `c307be5f6fe4155ba2c04085fea1f4fd11e12115`; Verify run #52400370745 passed.
+- PR #396 is in progress on `mira/phase6-cleanup-choice-feedback`. It connects the two already-persistent Ananya Saturday clean-up choice flags to distinct later lane-description feedback: path clearing versus supply organisation. Tests check each outcome independently and confirm no cross-location leak.
+- Phase 6 remains active; do not move to Phase 7 until remaining consistency and consequence criteria are evidenced. No authored narrative/dialogue, new activities, save schema, art or audio are changed. No manual gameplay or Android-device test is claimed.
+
+## Current technical checkpoint — 28 December 2026
+
 - PR #393, **Reflect lane activity memories on later visits**, merged to main as `9888a9ca6b03b219cc109bfe7aa1d093b2e10840`. Exact head `b2ff9d90b42c37e1e5638fe90095400bab402519`; Verify run #52399503627 passed; no review blockers.
 - PR #395 is in progress on `mira/phase6-personal-walk-feedback`. Existing personal walking choice flags from `walk-lane`, `green-walk` and `lake-walk` were not connected to later town-place descriptions. The matching location descriptions now surface those memories, with regression coverage for all six existing choices and cross-location isolation.
 - Phase 6 remains active. The next unresolved roadmap targets are broader time/place/schedule/event consistency and complete later visibility of existing consequences. Do not move to Phase 7 until Phase 6 acceptance is evidenced.

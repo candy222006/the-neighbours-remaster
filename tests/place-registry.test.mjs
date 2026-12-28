@@ -119,7 +119,14 @@ test('completed neighbourhood lane clean-up becomes visible in the daily place a
   assert.notEqual(after, before);
   assert.match(after, /Saturday clean-up/);
   assert.match(after, /loose branches have been gathered/);
+  const pathChoice = places.getTownLocationDescription('lane', ['ananya-lane-cleanup-path']);
+  const suppliesChoice = places.getTownLocationDescription('lane', ['ananya-lane-cleanup-supplies']);
+  assert.match(pathChoice, /helping clear the path yourself/);
+  assert.match(suppliesChoice, /organising the gloves, bags and drinking water/);
+  assert.doesNotMatch(pathChoice, /organising the gloves/);
+  assert.doesNotMatch(suppliesChoice, /gathering fallen branches/);
   assert.equal(places.getTownLocationDescription('square', ['ananya-lane-cleanup-complete']), places.getTownLocation('square').description);
+  assert.equal(places.getTownLocationDescription('square', ['ananya-lane-cleanup-path']), places.getTownLocation('square').description);
   assert.match(main, /getTownLocationDescription\(selected\.id, state\.flags\)/);
   assert.match(main, /getTownLocationDescription\(place\.id, state\.flags\)/);
 });
