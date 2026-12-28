@@ -97,8 +97,8 @@ The current length test is an early floor, not the final acceptance target. Befo
 - Added named persistent flags for the six distinct Saturday contributions.
 - Sunday evening now offers a specific callback only when the player made the matching contribution. These are optional conversational choices, not automatic recaps.
 - Added six distinct Saturday contribution outcomes across the community task and its follow-up. The watering rota, listening and equipment routes each have a distinct relationship effect and a matching Sunday conversation.
-- Each contribution has one corresponding Sunday callback; duplicate alternatives for the same flag were removed so the evening conversation stays clear and does not offer two versions of the same follow-up.
-- Sunday callbacks are shown only when the player made the corresponding contribution; the ordinary Sunday responses remain available to every player.
+- Individual Saturday contribution flags and memories remain recorded for later ordinary interactions or the People journal. The Sunday veranda surfaces one general community callback only when the player attended the gathering; it does not add a separate prompt for each task or support role.
+- The other live Sunday callbacks are gated by the actual neighbour meeting or exact grandparents' memory conversation. The three closing responses remain available regardless of callback eligibility.
 - Existing saves remain compatible because the new flags are additive; older saves simply see the Sunday choices available to them.
 - Added regression coverage for the contribution effects, saved flags, relationship gates and exact flag-to-scene destinations.
 
