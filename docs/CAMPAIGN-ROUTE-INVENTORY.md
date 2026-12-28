@@ -9,7 +9,7 @@
 
 This status block supersedes the historical Chapter Two estimates retained later in this document. PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. The latest screenplay content includes C2-62's Candy/Ajja science exchange and the consolidated C2-48 Tara rehearsal scene, which removes repeated explanation while preserving her independent decision and the later C2-37 callback. The seven major choices and all existing presence/knowledge gates remain unchanged. No new NPC, location, choice, flag, schedule, task, system or Candy responsibility was added.
 
-A fresh selected-path recount of the current master screenplay gives **55,375 shortest / 55,413 representative / 55,498 longest words** across 40 required mainline entries. It assumes full attendance and full cast availability at C2-01/C2-12, selects one branch at each of seven major choices and one valid callback per conditional state, counts C2-28 afternoon only, and excludes C2-41/C2-63, first-meeting recoveries, author/continuity notes and everyday-activity outcomes. These are selected-path text estimates, not a typical playthrough or measured runtime. The shortest path remains **16,625 words below** the 72,000-word minimum. Chapter Two remains the only active chapter; do not start Chapter Three before its story gates are met.
+The current route counter passed Verify game run **#2681** on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`, reporting **55,461 shortest / 55,516 representative / 55,600 longest words** across 40 required mainline entries. It assumes full attendance and full cast availability at C2-01/C2-12, selects one branch at each of seven major choices and the matching C2-28/C2-43/C2-47 callbacks, counts C2-28 afternoon only, and excludes C2-41/C2-63, complete first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes. These are selected-path text estimates, not a typical playthrough or measured runtime. The shortest path remains **16,539 words below** the 72,000-word minimum. Chapter Two remains the only active chapter; do not start Chapter Three before its story gates are met.
 
 ## 1. Targets that govern the work
 
@@ -24,7 +24,7 @@ A fresh selected-path recount of the current master screenplay gives **55,375 sh
 | Chapter | Current source evidence | What it measures | Route status |
 |---|---|---|---|
 | One — A Place to Stay | 264 beats; 23,654 all-branch words; 5,415 shortest declared path; 12,923 longest declared path | Executable Chapter One transition graph. Positive `requiresFlag` eligibility is not fully simulated by the structural graph metric. | Best current route metric, but still not proof every selectable player route has been simulated. |
-| Two — The Shape of Ordinary Days | 40 required screenplay mainline entries; 55,375 / 55,413 / 55,498 shortest / representative / longest selected-path estimates. | Full-attendance/full-cast selected path with seven major choices and valid callbacks; excludes optional scenes and author-facing material. | The 72,000–86,400-word player-facing target remains unmet; not measured playtime or a typical route. |
+| Two — The Shape of Ordinary Days | 40 required screenplay mainline entries; 55,461 / 55,516 / 55,600 shortest / representative / longest selected-path estimates. | Full-attendance/full-cast selected path with seven major choices and matched callbacks; excludes optional scenes, recovery paragraphs and author-facing material. | The 72,000–86,400-word player-facing target remains unmet by 16,539 words at the shortest path; not measured playtime. |
 | Three — Beyond the Residential Lane | 16 designated main-story anchors; approximately 12,495 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Four — What We Make Room For | 13 designated main-story anchors; approximately 5,605 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
 | Five — The Work Between Us | 8 designated main-story anchors; approximately 3,710 scene-body words. | All-branch screenplay body across designated anchors. | Not a shortest route; no runtime keys/resolver. |
@@ -37,7 +37,7 @@ No current whole-campaign route total is published here. The older mixed-basis d
 
 ## 3. Chapter Two is the largest immediate content gap
 
-Chapter Two remains the active narrative priority. Its 40 required mainline units contain multiple exclusive branches, conditional callbacks, recovery text and author-facing notes. The current selected-path estimate is 55,375 / 55,413 / 55,498 words under full-attendance/full-cast assumptions; the shortest remains 16,625 words below the 72,000-word minimum.
+Chapter Two remains the active narrative priority. Its 40 required mainline units contain multiple exclusive branches, conditional callbacks, recovery text and author-facing notes. The verified selected-path estimate is 55,461 / 55,516 / 55,600 words under full-attendance/full-cast assumptions; the shortest remains 16,539 words below the 72,000-word minimum.
 
 The approved target remains **72,000–86,400 player-facing words**. The gap cannot be stated reliably until the current screenplay is parsed again using one consistent definition of player-visible text and the seven-choice route model. Do not turn the target into a quota for padding.
 
@@ -244,3 +244,8 @@ The optional C2-07 / `c2-kabir-bridge` Shetty-home callback shares a Saturday-af
 ## C2-48 route and story-quality update — 28 December 2026
 
 The latest editorial pass consolidated C2-48 after finding that the rehearsal problem and Tara's decision were explained twice. The scene now uses one listener test, one clear rehearsal question and a distinct moment of Tara's competitive humour. C2-37 remains the later payoff showing what the group actually heard and tried. No additional choice, scene, schedule or system was introduced. The route recount above includes this consolidation.
+
+
+## Current route-count verification — 28 December 2026
+
+Verify game run #2681 passed the route-counter test, all 690 tests, TypeScript and the production build on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`. The current selected-path totals are **55,461 / 55,516 / 55,600** shortest / representative / longest. This does not establish a timed runtime or typical playthrough.
