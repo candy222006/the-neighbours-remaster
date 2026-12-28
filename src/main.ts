@@ -4013,14 +4013,14 @@ function renderComputerWorkspace(container: HTMLElement): void {
       .map(item => ({ id: 'task:' + item.id, title: item.title, detail: item.description, appId: 'projects' as const, keywords: 'project task' })),
     ...COMPUTER_ARTICLES
       .filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))
-      .map(item => ({ id: 'article:' + item.id, title: item.title, detail: item.category + ' · ' + item.teaser, appId: 'browser' as const, keywords: 'article reading browser' })),
+      .map(item => ({ id: 'article:' + item.id, title: item.title, detail: item.category + ' · ' + item.teaser, appId: 'browser' as const, keywords: 'article reading browser ' + item.body })),
     ...COMPUTER_FILES
       .filter(item => !item.requiresFlag || state.flags.includes(item.requiresFlag))
-      .map(item => ({ id: 'authored-file:' + item.id, title: item.name, detail: item.kind + ' · ' + item.description, appId: 'files' as const, keywords: 'file document reference' })),
+      .map(item => ({ id: 'authored-file:' + item.id, title: item.name, detail: item.kind + ' · ' + item.description, appId: 'files' as const, keywords: 'file document reference ' + item.content })),
     ...getComputerUserFiles(state.flags)
-      .map(item => ({ id: 'personal-file:' + item.id, title: item.name, detail: item.content.slice(0, 180), appId: 'files' as const, keywords: 'personal file document' })),
+      .map(item => ({ id: 'personal-file:' + item.id, title: item.name, detail: item.content.slice(0, 180), appId: 'files' as const, keywords: 'personal file document ' + item.content })),
     ...getComputerNotes(state.flags)
-      .map(item => ({ id: 'note:' + item.id, title: item.title, detail: item.body.slice(0, 180), appId: 'notes' as const, keywords: 'personal note writing' }))
+      .map(item => ({ id: 'note:' + item.id, title: item.title, detail: item.body.slice(0, 180), appId: 'notes' as const, keywords: 'personal note writing ' + item.body }))
   ];
 
   const showResults = (query: string): void => {
