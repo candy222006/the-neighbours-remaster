@@ -11,6 +11,7 @@ export type PhoneReminder = {
 const PREFIX = 'phone-reminder:v1:';
 const PERIODS: PhoneReminderPeriod[] = ['ANYTIME', 'MORNING', 'AFTERNOON', 'EVENING', 'NIGHT'];
 const MAX_ACTIVE_REMINDERS = 20;
+const MAX_TOTAL_REMINDERS = 100;
 const MAX_TITLE_LENGTH = 60;
 
 function decodeFlag(flag: string): PhoneReminder | null {
@@ -63,6 +64,7 @@ export function createPhoneReminder(
     !normalizedTitle || normalizedTitle.length > MAX_TITLE_LENGTH ||
     !Number.isInteger(dayIndex) || dayIndex < 0 ||
     !PERIODS.includes(period) ||
+    reminders.length >= MAX_TOTAL_REMINDERS ||
     reminders.filter(reminder => !reminder.completed).length >= MAX_ACTIVE_REMINDERS
   ) return null;
   const nextId = reminders.reduce((maximum, reminder) => {
