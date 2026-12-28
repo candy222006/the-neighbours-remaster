@@ -821,7 +821,13 @@ I say I remember him pointing out the lake.
 
 **AJJA:** The lake was easy. You liked watching the birds. The square was mostly a place we passed on the way there.
 
-He smiles at the memory, then looks back at the newspaper.
+He smiles at the memory, then looks back at the newspaper. He says I used to slow down whenever a bird crossed the water, even if we had already started walking again. He would wait without asking me to hurry, then point out where it had gone when it disappeared behind the reeds. I cannot remember the exact walks. I remember the lake, but not the pauses between one place and the next.
+
+**CANDY:** You remember more of it than I do.
+
+**AJJA:** I remember what I saw. You don't have to remember it the same way.
+
+He says it plainly, as if this is an ordinary difference between two people who shared a small part of a day. I had thought of those visits as short trips that happened before I was old enough to know the neighbourhood. For him, they were still complete days, with their own small moments. Neither version has to replace the other.
 
 **AJJA:** You were here for a few days at a time. I showed you what I knew. You didn't have to learn how people used the place when you weren't here.
 
