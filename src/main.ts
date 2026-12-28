@@ -2448,7 +2448,7 @@ function renderTownMap(): void {
   const current = currentLocationId();
   const beat = story[state.beatId];
   const presence = state.mode === 'free-roam'
-    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags).map(person => ({
+    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags, state.world.dayIndex).map(person => ({
         name: person.name, locationId: person.locationId, status: person.status
       }))
     : getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
@@ -2548,7 +2548,7 @@ function renderTownLife(): void {
   const container = $('#town-life-presence');
   container.innerHTML = '';
   const presence = state.mode === 'free-roam'
-    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags).map(person => ({
+    ? allScheduledPeople(currentWorldDay(state.world), currentWorldPeriod(state.world), state.flags, state.world.dayIndex).map(person => ({
         ...person, location: townLocations.find(place => place.id === person.locationId)?.name ?? person.locationId
       }))
     : getTownPresence(beat.day ?? '', beat.period ?? '', state.beatId, beat.speaker, state.flags);
@@ -2587,7 +2587,7 @@ function renderTownLife(): void {
     container.append(card);
   }
 }
-function recordAmbientSocialMemoriesForCurrentWindow(): void {
+function recordAmbientSocialMemoriesForCurrentWindow(persist = true): void {
   if (state.mode !== 'free-roam') return;
   const day = currentWorldDay(state.world);
   const period = currentWorldPeriod(state.world);
@@ -2606,7 +2606,7 @@ function recordAmbientSocialMemoriesForCurrentWindow(): void {
       knownBy: [...event.participantIds]
     }) || changed;
   }
-  if (changed) save(true);
+  if (changed && persist) save(true);
 }
 
 function renderDailyLife(): void {
@@ -2893,7 +2893,7 @@ function renderDailyLife(): void {
 
   const schedule = $('#daily-schedule');
   schedule.innerHTML = '';
-  const townPeople = allScheduledPeople(day, period, state.flags);
+  const townPeople = allScheduledPeople(day, period, state.flags, state.world.dayIndex);
   if (!townPeople.length) {
     const empty = document.createElement('p');
     empty.className = 'daily-empty';
@@ -3158,6 +3158,8 @@ function renderNeighbourHomeExploration(): void {
 function advanceWorldTimeWithinNeighbourHomeVisit(): void {
   state.world = advanceWorldTime(state.world);
   activeNeighbourVisit = synchronizeNeighbourHomeVisitDay(activeNeighbourVisit, state.world.dayIndex);
+  // Materialise the new window even when the player stays inside a device or shop UI.
+  recordAmbientSocialMemoriesForCurrentWindow(false);
 }
 
 function performNeighbourHomeAction(action: NeighbourHomeAction): void {
