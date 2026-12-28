@@ -249,3 +249,10 @@ test("C2-74 introduces Basavaraj when Candy missed the first tea-stall scene", (
   assert.ok(scene.includes("**BASAVARAJ:** Come, sit. The morning hasn't become too busy yet."));
   assert.ok(!scene.includes("met-basavaraj"));
 });
+
+
+test("C2-76 introduces the scheduled pharmacist by name", () => {
+  const screenplay = readFileSync("docs/CHAPTER-2-SCRIPT.md", "utf8");
+  const scene = screenplay.slice(screenplay.indexOf("## C2-76 —"), screenplay.indexOf("## C2-77 —"));
+  assert.ok(scene.includes("**SAHANA:** Good morning. I'm Sahana. Looking for something?"));
+});
