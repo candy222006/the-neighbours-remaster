@@ -118,7 +118,21 @@ test('the first proper Meera and Devika introductions record meeting flags regar
   assert.ok(chapterOneStory['wednesday-meera-intro'].enterFlags.includes('met-meera'));
   assert.ok(chapterOneStory['thursday-devika-intro'].enterFlags.includes('met-devika'));
   assert.ok(chapterOneStory['wednesday-meera-intro'].choices.every(choice => choice.next));
-  assert.ok(chapterOneStory['thursday-devika-intro'].choices.every(choice => choice.next));
+  assert.equal(chapterOneStory['thursday-devika-intro'].next, 'thursday-devika-chat');
+  assert.equal(chapterOneStory['thursday-devika-intro'].choices, undefined,
+    'Devika’s two equivalent language replies should be carried in the scene, not presented as a menu');
+});
+
+test('Devika’s first meeting keeps the same familiarity total after the duplicate reply is consolidated', () => {
+  const routes = chapterOneStory['thursday-encounter'].choices;
+  assert.equal(routes.length, 2);
+  const callOut = routes[0].effects.find(effect => effect.character === 'devika');
+  const quiet = routes[1].effects.find(effect => effect.character === 'devika');
+  assert.equal(callOut.changes.familiarity, 2);
+  assert.equal(callOut.changes.trust, 1);
+  assert.equal(quiet.changes.familiarity, 2);
+  assert.equal(quiet.changes.respect, 1);
+  assert.match(chapterOneStory['thursday-devika-intro'].text, /Howdu, avara maneyallee iddiini/i);
 });
 
 
