@@ -46,3 +46,14 @@ test('workspace search normalises accents, ranks title matches and caps results'
   assert.equal(results.length, 12);
   assert.equal(results[0].id, '9');
 });
+
+
+test('workspace is integrated with current computer apps, personal content and save restoration', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.match(main, /id: 'workspace', title: 'WORKSPACE'/);
+  assert.match(main, /'workspace' \| 'projects' \| 'freelance'/);
+  assert.match(main, /getComputerUserFiles\(state\.flags\)/);
+  assert.match(main, /getComputerNotes\(state\.flags\)/);
+  assert.match(main, /flag\.startsWith\('computer-workspace-pin:'\)/);
+  assert.match(main, /renderComputerWorkspace\(content\)/);
+});
