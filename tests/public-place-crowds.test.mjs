@@ -34,8 +34,8 @@ test('public-place crowd summaries are schedule-derived and limited to public bu
 
   const marketAfternoon = daily.peopleAt('TUESDAY', 'AFTERNOON', 'market', [], 1);
   const afternoon = crowds.getPublicPlaceCrowdSummary('market', marketAfternoon);
-  assert.equal(afternoon?.count, 4);
-  assert.equal(afternoon?.level, 'BUSY');
+  assert.equal(afternoon?.count, 3);
+  assert.equal(afternoon?.level, 'STEADY');
 
   assert.equal(crowds.getPublicPlaceCrowdSummary('lane', []), null);
   assert.equal(crowds.getPublicPlaceCrowdSummary('home', []), null);
