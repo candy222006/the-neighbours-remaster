@@ -214,7 +214,7 @@ test('Ananya and Devika retain natural Kannada in their quieter Week One exchang
   );
   assert.match(
     chapterOneStory['saturday-team-devika'].text,
-    /sanje aadmeele phoon svalpa duura idtini/i,
+    /Neeru haakoke belaku bekilla/i,
     'Devika should retain her dry, familiar voice in Romanised Kannada during the practical watering-rota exchange'
   );
 });
