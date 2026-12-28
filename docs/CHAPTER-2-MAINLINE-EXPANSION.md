@@ -1,3 +1,18 @@
+
+
+## Chapter Two third-week expansion — 28 December 2026
+
+The first structural expansion moves the date-boundary close from Monday 29 June to Monday 6 July, extending the Chapter Two campaign window through Sunday 5 July. The reason is narrative, not arithmetic: the two-week draft ended immediately after the shared-space trial, leaving no room for a meaningful aftermath or for the neighbourhood to feel like a lived-in place beyond the trial itself.
+
+### C2-64 — The lane without lights
+
+Added a one-off Monday 29 June evening scene around a brief neighbourhood power cut. Candy, Ajja and Ajji remain the guaranteed cast; neighbours appear only if already known and naturally present outside their homes. Small independent details (Kabir's shadow bus, families using rechargeable lamps, a book being put aside, Meera choosing not to photograph the moment) create an ensemble glimpse without turning the outage into an emergency or a new recurring event. The scene has no major choice, task, flag, relationship change, repair duty or simulation feature.
+
+- Screenplay commit: `14346715bee555550cdd6d445a4cec7a79043322`; callback/date-boundary commit: `d90e96804fa89f6deafef60808df3baa739b6a55`.
+- Added **1,584** scene tokens, plus an attendance-gated closing callback. This is new prose, not a verified selected-path count. Exact-head parser and CI remain pending.
+- C2-14 now closes after Sunday 5 July; its callback for the power-cut scene appears only if Candy attended C2-64.
+
+The remaining third-week material must earn its place through consequences of the C2-28 next-step choice, new character decisions or distinct everyday-life interactions. Do not fill every calendar period, create a festival that is not scheduled in canon, or turn the square into a permanent committee project. The 72,000-word selected-path floor remains unmet; no updated route total is claimed until the exact parser is executed and audited.
 ## C2-14 Kabir model closing callback — 28 December 2026
 
 Added a C2-20-attendance-gated closing callback. If Candy saw Kabir's Wednesday model scene, he remembers that Kabir left the bus-stop question open: the bus's turning space and the place where people wait are separate questions, and the model remains Kabir's to change. If C2-20 was missed, the callback is omitted. This pays off the new C2-20 setup without claiming Kabir reached a final design.
