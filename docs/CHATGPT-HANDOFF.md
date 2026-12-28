@@ -1,3 +1,10 @@
+## Live branch refresh — 29 December 2026 (after editorial commits)
+
+- Current main: `e404a64e3445d9333920d9a5dfe48250dac080d7`.
+- Current Chapter One branch/PR #371 head: `2e1b1573b4311776ab113800b4120c7904578521`.
+- Compared with current main, the Chapter One branch is **312 commits ahead and 39 behind**; mergeability remains false. Keep the PR draft/unmerged and do not rebase during the active editorial pass. Plan a controlled integration only after the Chapter One story gates pass, preserving current main's unrelated gameplay work.
+- No `pull_request` or `push` Actions run exists for the current head. The route-metric memory correction and Kannada correction are committed but not exact-head verified.
+
 ## Follow-up — 29 December 2026 (Tuesday spoken-Kannada correction)
 
 - Corrected a clear spelling error in Saraswathi's Tuesday breakfast conversation: `hoodare` → `hodare` and `kottanbari` → `kottambari` in the shopping instruction. The line now reads naturally as a spoken request to bring coriander if Candy goes out.
