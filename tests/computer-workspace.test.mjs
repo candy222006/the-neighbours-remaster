@@ -72,6 +72,8 @@ test('workspace is integrated with current computer apps, personal content and s
   assert.ok(main.includes("getSpreadsheets(state.flags)"));
   assert.ok(main.includes("renderComputerNotebooks(content)"));
   assert.ok(main.includes("renderComputerSpreadsheets(content)"));
+  assert.ok(main.includes("openComputerApp('notebooks', item.id.slice('notebook:'.length))"));
+  assert.ok(main.includes("openComputerApp('spreadsheets', item.id.slice('spreadsheet:'.length))"));
   assert.ok(main.includes("flag.startsWith('computer-workspace-pin:')"));
   assert.ok(main.includes("renderComputerWorkspace(content)"));
   assert.ok(main.includes("openComputerApp('projects', item.id.slice('project-task:'.length))"));
