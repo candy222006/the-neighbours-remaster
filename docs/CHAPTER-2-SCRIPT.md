@@ -3871,28 +3871,6 @@ I ask whether the neighbourhood has changed. Ravi says some families have moved,
 
 He glances towards the entrance as another customer passes outside, then returns to the small stack he was arranging. He does not ask me to stay or find another reason to keep talking.
 
-A little later, a man comes in with a list folded into quarters. He asks for two items, then stops when Ravi says one is out of stock. The customer looks at the shelf as though the packet might appear if he checks from another angle.
-
-**CUSTOMER:** I thought you usually kept it.
-
-**RAVI:** I do. The delivery didn't bring it today.
-
-Ravi checks the stock note again. He says the next delivery is expected tomorrow, but he will not promise the exact hour. The customer asks whether he can keep one packet aside. Ravi says he can write the request down, but if the delivery is delayed, he will not have anything to hold. The customer thinks about it and decides to check another shop first.
-
-Ravi makes a small mark beside the item on his list. He does not look annoyed. He says people often ask him to keep things aside because they do not want to make another trip. He understands that, but he has learned not to treat an expected delivery as stock he already has.
-
-**RAVI:** If I say yes before the box arrives, I'm asking them to trust a thing I haven't seen.
-
-He says the store has changed its ordering habits over time. He used to buy more of whatever sold quickly the previous week. That worked until a quiet week left him with too much stock, or a sudden change in demand emptied the shelf before the next delivery. Now he watches the pattern but leaves room for it to be wrong.
-
-I ask whether customers complain when something is missing.
-
-**RAVI:** Some do. Usually they have come all this way for one thing. I would be irritated too.
-
-He does not take the complaint personally. He tells them what he knows, offers a genuine alternative when he has one, and lets them decide. He says a shopkeeper can be familiar without pretending to know what every customer needs.
-
-The customer who asked for the packet returns to the counter and says he will come back tomorrow if the other shop does not have it. Ravi nods and does not mark it as a sale. He has learned that an intention is not the same as a purchase.
-
 I ask whether he remembers what my grandparents usually buy because they have been regular customers for so long.
 
 **RAVI:** I remember the broad things. I don't keep a list of their lives.
@@ -4306,8 +4284,6 @@ Rohan thinks about that. He says he has done the opposite: he tries to make the 
 **ROHAN:** Maybe the message only needs to say what I'm doing. People can decide whether they want to be part of it.
 
 I say that sounds easier to answer than a list of things everyone is expected to enjoy. He nods, then looks at the draft again. Even if someone comes for one round and leaves, that does not mean the invitation failed. It means they had time for one round.
-
-He says he sometimes assumes that a person who leaves early was not enjoying themselves. Then he remembers that people have other things to do, and the evening can still have been worth having. He is trying to stop treating every small change as a review of whether he hosted well.
 
 I tell him I would rather know that I can come by without having to stay until the end. Rohan says that is the kind of thing he can make clear without turning the message into a set of rules. The invitation can be open without asking anyone to account for how long they stay.
 
