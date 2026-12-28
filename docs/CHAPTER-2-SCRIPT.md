@@ -4536,7 +4536,7 @@ A child retrieves the paper cup from the wall. The cyclist moves on. The newspap
 
 ## C2-12 — The trial, seen in ordinary use
 
-**Provisional window:** Sunday 28 June, afternoon.  
+**Provisional window:** Saturday 27 June, afternoon.  
 **Location:** Shared square.  
 **Cast:** Candy; the established lead resident; other residents only where their acquaintance flags permit.  
 **Mainline role:** Review the temporary arrangement after ordinary use. The player makes one meaningful recommendation, but the residents retain the final decision and the ability to revise the layout.
