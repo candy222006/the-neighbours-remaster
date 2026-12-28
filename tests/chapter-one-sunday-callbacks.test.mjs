@@ -52,6 +52,13 @@ test('Sunday callback choices are one-shot and return to the follow-up hub', () 
   ]);
 });
 
+test('repeated Sunday callback hub uses a concise transition rather than replaying long atmosphere', () => {
+  const followup = story['sunday-evening-followup'];
+  const words = followup.text.trim().split(/\s+/).filter(Boolean).length;
+  assert.ok(words <= 16, 'the follow-up text repeats after each callback and should stay concise');
+  assert.match(followup.text, /conversation remains open/i);
+});
+
 test('the player can take multiple unlocked Sunday callbacks before choosing the chapter close', () => {
   const choices = story['sunday-evening'].choices;
   const requiredFlags = choices.map(choice => choice.requiresFlag).filter(Boolean);
