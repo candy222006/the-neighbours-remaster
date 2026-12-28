@@ -180,11 +180,14 @@ function countRoute(mode) {
 
   // C2-01's choice and its later C2-12 carry-forward are one matched decision.
   const c01Choice = branchGroup(scenes["01"], "MAJOR PLAYER CHOICE — C2-01", /^\d+\. \*\*/);
-  const c01Carry = branchGroup(
-    scenes["12"],
-    "C2-01 choice callback — include only the matching resident-led outcome:",
-    /^- \*\*/
-  );
+  const c01Carry = {
+    ...branchGroup(
+      scenes["12"],
+      "C2-01 choice callback — include only the matching resident-led outcome:",
+      /^- \*\*/
+    ),
+    stripLabels: true
+  };
   const c201Index = branchIndex([c01Choice, c01Carry], mode);
   scenes["12"] = replaceBranch(scenes["12"], c01Carry, c201Index);
   scenes["01"] = replaceBranch(scenes["01"], c01Choice, c201Index);
@@ -200,11 +203,14 @@ function countRoute(mode) {
 
   // C2-12's choice, local outcome and C2-14 reflection are a single four-way path.
   const c12Choice = branchGroup(scenes["12"], "MAJOR PLAYER CHOICE — C2-12", /^\d+\. \*\*/);
-  const c12Outcome = branchGroup(
-    scenes["12"],
-    "The selected response does not become a binding decision",
-    /^- \*\*/
-  );
+  const c12Outcome = {
+    ...branchGroup(
+      scenes["12"],
+      "The selected response does not become a binding decision",
+      /^- \*\*/
+    ),
+    stripLabels: true
+  };
   const closeIndex = scenes["14"].findIndex((line) => line.startsWith("I think about the square."));
   if (closeIndex < 0) throw new Error("C2-14 C2-12 reflection not found.");
   const closeLine = scenes["14"][closeIndex];
@@ -241,16 +247,22 @@ function countRoute(mode) {
 
   // C2-28's choice, local outcome and C2-14 callback are one matched path.
   const c28Choice = branchGroup(scenes["28"], "CHOICE — What should the residents try next?", /^- \*\*/);
-  const c28Outcome = branchGroup(
-    scenes["28"],
-    "Conditional outcome — use only the paragraph matching",
-    /^- \*\*/
-  );
-  const c28Close = branchGroup(
-    scenes["14"],
-    "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
-    /^- \*\*/
-  );
+  const c28Outcome = {
+    ...branchGroup(
+      scenes["28"],
+      "Conditional outcome — use only the paragraph matching",
+      /^- \*\*/
+    ),
+    stripLabels: true
+  };
+  const c28Close = {
+    ...branchGroup(
+      scenes["14"],
+      "C2-28 outcome callback — use exactly one path if Candy attended the Sunday review; otherwise omit this block:",
+      /^- \*\*/
+    ),
+    stripLabels: true
+  };
   const c228Index = branchIndex([c28Choice, c28Outcome, c28Close], mode);
   scenes["28"] = replaceBranch(scenes["28"], c28Outcome, c228Index);
   scenes["28"] = replaceBranch(scenes["28"], c28Choice, c228Index);
@@ -258,29 +270,38 @@ function countRoute(mode) {
 
   // C2-43's wording choice is paired with its later C2-22 notice callback.
   const c43Choice = branchGroup(scenes["43"], "CHOICE — What should the draft make clear first?", /^- \*\*/);
-  const c43Callback = branchGroup(
-    scenes["22"],
-    "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
-    /^- \*\*/
-  );
+  const c43Callback = {
+    ...branchGroup(
+      scenes["22"],
+      "C2-43 wording callback — use exactly one path if Candy attended C2-43; otherwise omit this block:",
+      /^- \*\*/
+    ),
+    stripLabels: true
+  };
   const c243Index = branchIndex([c43Choice, c43Callback], mode);
   scenes["43"] = replaceBranch(scenes["43"], c43Choice, c243Index);
   scenes["22"] = replaceBranch(scenes["22"], c43Callback, c243Index);
 
   // C2-47's consent choice is paired with the later C2-14 memory.
   const c47Choice = branchGroup(scenes["47"], "CHOICE — What should she do with the third print?", /^- \*\*/);
-  const c47Callback = branchGroup(
-    scenes["14"],
-    "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
-    /^- \*\*/
-  );
+  const c47Callback = {
+    ...branchGroup(
+      scenes["14"],
+      "C2-47 outcome callback — use exactly one path if Candy attended C2-47; otherwise omit this block:",
+      /^- \*\*/
+    ),
+    stripLabels: true
+  };
   const c247Index = branchIndex([c47Choice, c47Callback], mode);
   scenes["47"] = replaceBranch(scenes["47"], c47Choice, c247Index);
   scenes["14"] = replaceBranch(scenes["14"], c47Callback, c247Index);
 
   // C2-58's invitation choice and C2-26's later callback are one matched path.
   const c58Choice = branchGroup(scenes["58"], "CHOICE — What do you suggest he changes?", /^- \*\*/);
-  const c58Callback = branchGroup(scenes["26"], "C2-58 callback — display exactly one line", /^- /);
+  const c58Callback = {
+    ...branchGroup(scenes["26"], "C2-58 callback — display exactly one line", /^- /),
+    stripLabels: true
+  };
   const c258Index = branchIndex([c58Choice, c58Callback], mode);
   scenes["58"] = replaceBranch(scenes["58"], c58Choice, c258Index);
   scenes["26"] = replaceBranch(scenes["26"], c58Callback, c258Index);
@@ -300,13 +321,12 @@ function countRoute(mode) {
   ]) scenes[id] = apply(scenes[id], marker, /^- \*\*/, mode, 0).scene;
 
   // C2-57 carries exactly one recorded new-game motivation callback when present.
-  const c57 = apply(
-    scenes["57"],
-    "PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION",
-    /^- /,
-    mode
-  );
-  scenes["57"] = c57.scene;
+  const c57Group = {
+    ...branchGroup(scenes["57"], "PROLOGUE CONTINUITY — USE ONLY THE RECORDED MOTIVATION", /^- /),
+    stripLabels: true
+  };
+  const c57Index = branchIndex([c57Group], mode);
+  scenes["57"] = replaceBranch(scenes["57"], c57Group, c57Index);
 
   const authorMarkers = [
     "Conditional outcome — use only the paragraph matching",
