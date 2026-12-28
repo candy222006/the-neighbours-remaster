@@ -4555,6 +4555,10 @@ She considers that, then writes the phrase in the margin. She says it is closer 
 
 She says it lightly, without complaint. The neighbourhood notice was useful work, and she is glad she could help. This assignment belongs to her in a different way. It does not need to solve a problem for the whole street or make everyone agree on what they are seeing.
 
+Her phone lights beside the laptop. A message from Tara asks whether the rain page has survived. Isha replies that it is still being negotiated; she is trying not to fill every gap. Tara answers that she is trying to stop filling every pause in the music, so perhaps they are both learning to leave things alone.
+
+Isha reads the message again and smiles. She does not change the page for Tara, and Tara has not asked her to design anything. It is a small check-in between friends who happen to be wrestling with different kinds of creative work. Isha puts the phone face down and returns to the print.
+
 Before I leave, she turns the scrap sheet around so the roofline is upside down. The marks beneath it now look like a row of small commas.
 
 **ISHA:** That's interesting. I might keep that version. Or I might hate it tomorrow.
