@@ -5805,6 +5805,22 @@ He tells me about a regular passenger who used to arrive early every Thursday wi
 
 Shankar remembers her because she was consistent, not because anything dramatic happened. He says the people who wait quietly are easy to overlook when everyone is thinking about the bus itself.
 
+He remembers another passenger who always stood at the far end of the stop. The man preferred to see the bus turn into the junction before moving closer. A newer conductor once called out to him from the doorway, thinking he had not noticed the bus. The passenger looked embarrassed and stayed where he was until the bus had stopped properly.
+
+**SHANKAR:** After that, I stopped calling out unless someone asked. People have their own way of waiting.
+
+Basavaraj says he has learned a similar thing in the auto. Some passengers want him to pull close to the shop entrance; others prefer a little distance so they can step out without blocking the footpath. He used to think the best service was to anticipate what they wanted. Now he asks when the answer is not obvious.
+
+**BASAVARAJ:** If I guess, I can be wrong very confidently.
+
+Shankar laughs and says that is a modern improvement. He tells Basavaraj that a conductor also learns when not to make a passenger feel watched. The job involves noticing people, but noticing is not the same as deciding what they need.
+
+I ask whether that is what he misses about the buses.
+
+**SHANKAR:** The small things. You learn a person's routine, but you still let them have their own morning.
+
+He says the timetable helped everyone get somewhere, but the people made each trip different. He does not miss the noise or the delays. He misses the ordinary conversations that happened because people shared a little space while waiting.
+
 Basavaraj says that passengers still do the same thing. Some prefer to stand near the road because they do not want to miss the vehicle. Others sit farther back until they see the bus turn into the junction. He has learned not to assume that a person who is sitting is in no hurry.
 
 **BASAVARAJ:** Sometimes the person who looks relaxed is the one watching the road most carefully.
