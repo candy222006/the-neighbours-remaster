@@ -1,3 +1,14 @@
+## Thursday dialogue-presentation pass — 29 December 2026
+
+- Corrected 13 Thursday beats across the market errands and first Devika encounter.
+- Action-heavy multi-speaker scenes now use Candy-POV narration; Devika's actual spoken greetings, introduction, thanks and brief follow-up remain character-led dialogue.
+- Removed unnecessary parenthetical translations from the shopping exchange and made route instructions understandable through context.
+- Preserved both folder-return approaches and their separate familiarity/trust versus familiarity/respect outcomes.
+- Source commits: `7514529bf5b87494f33cabe9033907cdb520d8ff`, `18b1b95275a590ceba5a87438e765920f3983bd2`.
+- Regression commits: `61cb7e546960df5e609c56b81616b8ce15f0112e`, `458cdc757d26f2b126e53c44a88a610ec6500e62`.
+- Script-reference commit: `cc0692e83de0be44e3b33f19c511fb1e63899cf6`.
+- Exact-head CI remains pending. No test/build success is claimed.
+
 ## Wednesday dialogue-presentation pass — 29 December 2026
 
 - Corrected 18 Wednesday beats around Meera's first encounter and the evening family conversation.
