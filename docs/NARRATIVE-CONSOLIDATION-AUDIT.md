@@ -1154,3 +1154,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Removed 1,047 characters that repeated the same point about the tree-side shade, people pausing without using the bench, and the low wall as an alternative stopping place.
 - Preserved the distinct encounter at the tree, Candy shifting his own viewpoint to test the route, the drawing-versus-lived-use observation, his habitual phone-checking pause, and the uncertainty about whether the bench should move.
 - This is the chronological follow-through after C2-15, not an expansion: it adds no new character, event, choice, location, schedule, flag or task. Screenplay commit: `387b1dfee7cde075fab347c3aee7a7bea4de7eb2`. Exact-head verification and route recount pending.
+
+
+## C2-25 absence/consent repetition consolidation — 28 December 2026
+
+- Consolidated 1,240 characters of repeated explanation around Kavitha and Sandeep's absence from the discussion. Their note itself already says it is neither approval nor opposition; the scene now states the implication once and moves on to the passer-by's practical questions.
+- Preserved the blank review-date status, unsettled contact route, absence of a coordinator, ordinary neighbour-to-neighbour follow-up, and Candy's boundary against becoming the trial's messenger.
+- No choice, cast, location, schedule, flag, route or system changed. Screenplay commit: `47808a7d1569e791ea1b930387e690ed910d776e`. Exact-head verification and route recount pending.
