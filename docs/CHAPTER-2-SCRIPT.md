@@ -3410,6 +3410,12 @@ I ask whether he ever gets tired of the requests.
 
 He says he would rather hear that the fan is too strong or the tea is too sweet. Those are things he can understand. He cannot do much with a person who sits quietly, says everything is fine and then leaves annoyed.
 
+The woman by the window turns a page. Nikhil glances towards her table, then looks away again. He says some people come in because they want a little conversation; others only want somewhere to sit and read. He tries to stay available without making a quiet customer feel as though they have to keep responding to him.
+
+**NIKHIL:** If they need something, they can ask. If they don't, the table is doing its job.
+
+I look towards the window. The woman has the book open beside her glass, and the sunlight has moved far enough that it no longer falls across the page. She seems comfortable. Nikhil does not keep checking whether she is enjoying herself or whether she needs another drink. He has noticed her without making her the centre of the room.
+
 The woman by the window closes her book. She puts the glass on the tray and thanks Nikhil again for keeping her place. He nods, takes the tray and clears the table after she leaves. The newspaper customer is still reading. Someone else comes in and chooses the window seat without asking whether it is the best one.
 
 I finish my drink. Nikhil asks whether I want another or whether I am heading out. There is no pressure in the question; he is checking whether to leave the table as it is or clear it.
