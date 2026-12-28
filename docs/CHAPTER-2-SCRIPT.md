@@ -1351,15 +1351,15 @@ A bus passes on the road beyond the lane. Its tyres send a brief hiss across the
 
 I think about the drawings Ananya showed me. A dry plan can show the width of a route and the position of a bench. It cannot show exactly how water will travel after a particular shower. Meera's photographs could record the wet patch, but a frame would only hold one moment. Neither would tell me where the water came from.
 
-The person with the umbrella is gone. I don't know whether they chose the wider path because it was safer, more comfortable or simply easier. I only saw the choice they made. That feels like enough to remember.
 
-I take the wider dry approach rather than stepping through the water. At the entrance, I pause and look back. The wet patch has begun to shrink at the edges, though a narrow line of water still follows the shallow groove. By evening it may be gone. Tomorrow's rain, if there is any, may leave it somewhere else.
+
+At the entrance, I pause and look back. The wet patch has begun to shrink at the edges, though a narrow line of water still follows the shallow groove. By evening it may be gone. Tomorrow's rain, if there is any, may leave it somewhere else.
 
 For a moment I consider taking a photograph. My phone is already in my hand, but I put it away. A picture would preserve the dark paving and the little stream; it would not preserve the reason the passer-by waited or what the surface felt like beneath their shoes. I don't need to turn every thing I notice into evidence.
 
-I continue towards the lane. The square is still being used: someone crosses near the wall, another person pauses beneath the tree, and a child calls from somewhere beyond the green strip. Nothing has been settled by this afternoon. I have simply learned that the same place can ask for a different route after a shower, and that noticing the difference does not mean I know its cause.
+Nothing has been settled by this afternoon. The square continues around me: someone crosses near the wall, another pauses beneath the tree, and a child calls from somewhere beyond the green strip. I have learned only that rain changes a route temporarily, and noticing that difference does not tell me its cause.
 
-The rain has changed the path for an hour. I can leave it at that.
+
 
 **Continuity and consequence:** This is a Candy-only observation. Do not insert Ajja, Meera or another named resident into the scene; their schedules do not establish a conversation here. Candy may remember the temporary route difference, but the scene cannot set a drainage fault, safety assessment, repair or bench-move decision. Any later technical follow-up must come from an appropriate source.
 
@@ -1391,7 +1391,7 @@ The children have begun a new game. One uses the low wall as a starting line and
 
 The first child says the route is too long if they go behind the bench. The second says it is not a race if somebody has to stop whenever a person passes. They try a different arrangement: the tree stays the finish, but the route bends around the open patch. The child who wanted the shorter route tests it once, then changes the starting point so the others have enough room to turn.
 
-Nobody announces that they have solved the square. They have adjusted their game to the people already using it. A moment later, one child decides the game needs a new rule and the others immediately disagree. Their voices rise, then settle when somebody suggests that the next round can use the other side of the wall.
+
 
 A smaller child comes back from the lane and watches for a moment without joining. One of the others notices and asks whether they want to play. The child nods, then points to the route around the bench and says they do not want to run. The first child says the game is a race. Another says they can do one round slowly and one quickly, but the child who suggested the change complains that it will take too long.
 
@@ -1399,23 +1399,23 @@ They argue for a few seconds about whether walking counts. The smaller child sta
 
 The first child still wants a race. They decide that the next round can be fast for anyone who wants to run, while the walking version stays available. It is not a perfectly fair rule; two children disagree about whether the same points should count. They begin anyway, then stop halfway through to argue about the score. A moment later, one of them laughs and starts again.
 
-The game has changed because another child wanted to join, but it has not become a lesson about inclusion. They are still trying to make the rules work for themselves. The new child gets a turn without everyone having to pretend they all want the same pace.
+The game has changed because another child wanted to join, but it has not become a lesson about inclusion. They are still trying to make the rules work for themselves. The game belongs to them, yet it has to fit around people passing through; they are not thinking about the temporary trial or the residents' drawings.
 
-I watch them change the rules without asking an adult to decide which version is correct. The game belongs to them, but it still has to fit around everyone else. They are not thinking about the temporary trial or the residents' drawings. They are simply trying to play without getting in one another's way.
+
 
 That uncertainty feels different when I am standing here watching people use the space. On paper, the choices are a pair of drawings. Here, each choice is also somebody's pause, somebody's route home, a game that stops and starts, a person carrying something awkwardly.
 
 The square is shared by people whose needs change from one minute to the next. A child may want room to turn. Someone carrying groceries may need a wider passage. A person sitting on the bench may want shade without feeling in the way. Someone passing through may not want to stop at all.
 
-I stay a little longer. The children change their game again. One of them sits on the bench to retie a shoelace, then rejoins the others. A person walks through the square without stopping. Someone carrying a parcel changes hands near the tree, waits for a clear moment and continues. I watch the route near the bench rather than trying to judge the whole square at once.
+I stay a little longer. One child sits on the bench to retie a shoelace before rejoining the others. A person carrying a parcel waits for a clear moment near the tree; another crosses without stopping. The game shifts towards the wall and leaves the walking route open.
 
-One person passes easily; another waits until the open patch clears. The person with the parcel has to adjust, but does not ask anyone to move. The children use the open patch for a game, then leave it when they move towards the wall. I do not assume every child wants the same thing from the space, or that the open patch needs to become a designated play area.
 
-The bench is used for a few minutes, then left empty. The open patch is briefly crowded, then clear. The square cannot accommodate every use at the same moment. It can still leave room for different people to pause, cross or change direction without making one group's routine invisible.
 
-I think about how easy it would be to call the bench wrong because someone had to turn sideways, or call it right because someone else sat comfortably. Neither account would describe the whole afternoon. The useful question is narrower: where does an ordinary action become awkward, and does the layout make that happen repeatedly?
+The bench and open patch are used, then left clear. No single moment settles the layout: someone turning sideways does not make the bench wrong, just as a comfortable seat does not prove it right. I leave without taking a photograph or writing a report, carrying the afternoon as another part of the picture.
 
-Nothing has been settled by the afternoon, but I have seen more than one version of the place. I do not take a photograph or write a report. I simply carry the afternoon with me as another part of the picture the residents are trying to understand.
+
+
+
 
 
 **Continuity and consequence:** The scene must not ask a child to decide the layout or present one child's behaviour as the opinion of all children. Any spoken question from an unnamed child is incidental and must not become a named relationship, task or persistent character flag. Candy's chosen observation is a perspective callback only; it does not appoint him to monitor the square.
