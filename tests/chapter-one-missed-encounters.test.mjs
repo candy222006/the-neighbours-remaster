@@ -334,7 +334,8 @@ test('Sunday community callback is gated by Saturday attendance and preserves th
   assert.equal(callbackChoice?.requiresFlag, 'attended-saturday-gathering');
   assert.ok(chapterOneStory['saturday-arrival'].enterFlags.includes('attended-saturday-gathering'));
   assert.equal(chapterOneStory['sunday-community-callback'].next, 'sunday-evening-followup');
-  assert.match(chapterOneStory['sunday-community-callback'].text, /tea-stall owner recognising me from Tuesday/i);
+  assert.match(chapterOneStory['sunday-community-callback'].text, /shared corner looked different by the time everyone finished on Saturday/i);
+  assert.doesNotMatch(chapterOneStory['sunday-community-callback'].text, /tea-stall|Tuesday/);
 });
 
 
