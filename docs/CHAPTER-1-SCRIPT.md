@@ -1839,3 +1839,8 @@ The initial 25-beat collapse was too broad: several no-effect choices still led 
 Only three beats remain continue-only: `saturday-ananya-personal`, `saturday-meera-personal` and `saturday-devika-personal`. In each, the authored responses lead to the same next beat and have no effects or access conditions. The renderer now selects the indexed authored response before availability filtering. Regression coverage checks the exact three-beat allowlist, convergence, absence of effects/gates, and player-visible reachability/route metrics.
 
 This correction supersedes the earlier 25-beat scope. The graph tests now follow the choice the player actually sees rather than counting hidden alternatives as playable routes.
+
+
+## Romanised Kannada readability pass — 29 December 2026
+
+A conservative spelling pass now uses the agreed familiar forms consistently across the runtime: `howdu`, `nod-` forms, `hog-` forms, `hel-` forms and simpler everyday spellings where the longer transliteration was unnecessarily academic. English loanwords inside Kannada sentences retain normal English spelling (for example, `traffic`, `room`, `camera`, `photo`, `brand`, `paper`, `notice` and `bakery`). Proper names use their established English spellings. The voice test guards representative examples and rejects the most distracting phonetic English spellings. This is a readability standard, not a claim of formal linguistic transliteration.
