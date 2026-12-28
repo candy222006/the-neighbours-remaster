@@ -7258,7 +7258,10 @@ function render(): void {
   startDialogueText(beat.text, state.beatId);
   const character = $('#character');
   const availableChoices = getAvailableChoices(beat.choices, state);
-  const displayedChoices = beat.autoChoice === undefined ? availableChoices : availableChoices.slice(beat.autoChoice, beat.autoChoice + 1);
+  const automaticChoice = beat.autoChoice === undefined ? undefined : beat.choices?.[beat.autoChoice];
+  const displayedChoices = beat.autoChoice === undefined
+    ? availableChoices
+    : automaticChoice && availableChoices.includes(automaticChoice) ? [automaticChoice] : [];
   // Candy is always represented through first-person narration, never as an on-screen avatar.
   character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
   if (character.hidden) {
