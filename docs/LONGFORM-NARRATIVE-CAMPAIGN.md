@@ -646,3 +646,8 @@ This assumes full attendance and full cast availability at the shared-space anch
 ## Kabir continuity note — 28 December 2026
 
 Kabir's earlier Saturday-afternoon first-meeting event is separate from C2-07. If that first meeting is missed, the required C2-20 scene supplies the introduction. C2-07 / `c2-kabir-bridge` is a later optional callback from week three onward, and must not suppress the C2-12 Saturday-afternoon square review.
+
+
+## Shetty household — C2-60 mother-daughter beat — 28 December 2026
+
+Deepa is scheduled at Shetty home on Saturday morning, alongside Isha. C2-60 now uses that valid overlap for a small mother-daughter moment: Deepa offers a non-designer reading of Isha's independent coursework, then leaves the design decision with Isha. The scene also supplies a first-meeting recovery if C2-42 was missed. This adds household life without turning Deepa into Isha's editor or creating a new route flag.
