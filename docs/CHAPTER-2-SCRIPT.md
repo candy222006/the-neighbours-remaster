@@ -1855,39 +1855,35 @@ Kiran nods.
 
 **KIRAN:** Good. That's a useful report. We don't need to add a reason we haven't checked.
 
-He says the person who noticed it has already done the useful part by identifying the location and sending a picture. They do not need to step on it repeatedly, lift it or test it. The next step belongs to whoever is responsible for the area and can arrange the right assessment.
+The person who noticed it has already done the useful part: identified the location and sent a picture. There is no need to step on the stone repeatedly, lift it or test it.
 
 A message appears beneath the photograph. The sender asks whether Kiran can come and fix it when he has time.
 
-Kiran reads it once. He does not look annoyed, but he takes a moment before replying.
+Kiran takes a moment before replying.
 
 **KIRAN:** This is where a friendly answer can become a promise.
 
-He says he can help make the report clear. He cannot agree to a repair from a photograph, and he does not want the sender to tell other residents that the paving has been inspected.
-
-Kiran reads the photograph again before sending anything. He writes the location, the visible condition and the time it was noticed. He leaves the cause blank. The paving stone is uneven near the edge of the square; the image shows its position, but it does not tell him why it has shifted or whether the surface beneath it needs repair.
+He says he can help make the report clear, but he cannot accept a repair from a photograph or let the sender tell others that the paving has been inspected. He writes down the location, the visible uneven edge and when it was noticed. He leaves the cause blank.
 
 **CANDY:** Should the report ask someone to inspect it?
 
-**KIRAN:** It can ask for an assessment. It shouldn't say that I have accepted the work.
+**KIRAN:** It can ask for an assessment. It shouldn't say that I've accepted the work.
 
-He adds a short request for the person responsible for the area to decide what inspection is appropriate. If a temporary warning is needed, that person can arrange it for the exact spot. Kiran does not put up a barrier or claim that the whole path is unsafe. He does not mark the paving as repaired or inspected.
+He adds a request for whoever is responsible for the square to decide what assessment is appropriate. If a temporary warning is needed, they can arrange one for that exact spot. Kiran does not put up a barrier or label the whole path unsafe.
 
-The reply is short. The sender can clarify what the photograph shows, but has not agreed to inspect or repair the paving. The next step belongs to whoever is responsible for the square.
+The sender replies that they understand the distinction. No repair or inspection has been agreed.
 
-I ask whether he is worried that the sender will take the reply personally.
+I ask whether Kiran is worried the sender will take it personally.
 
-**KIRAN:** They may be disappointed. That's different from being wronged. I would rather explain the limit now than let them rely on a promise I didn't make.
+**KIRAN:** They may be disappointed. That's different from being wronged. I'd rather explain the limit now than let them rely on a promise I didn't make.
 
-He puts the phone face down and returns to the rolled drawing. His workday has followed him home, but he is beginning to put it away.
+He puts the phone face down and returns to the rolled drawing.
 
 **CANDY:** Does it get tiring, having to explain that?
 
-**KIRAN:** Sometimes. But I don't want to become the person everyone waits for before they can report something. They can notice it, tell the right person and carry on with their day.
+**KIRAN:** Sometimes. But I don't want to become the person everyone waits for before they can report something. They can tell the right person and carry on with their day.
 
-He says the same rule applies to himself. He can explain what he sees because he has experience with building work, but that does not make him the inspector for every shared place in town. If he takes responsibility for a task, he wants to know what it includes and who has agreed to it. A vague promise can make other people wait for something that was never arranged.
-
-He does not ask me to check the square again or keep track of the report. The concern has a clear description and a next step, but it has not become a repair, a safety certificate or a maintenance rota.
+He has experience with building work, but that does not make him the inspector for every shared place in town. If he accepts a task, he wants to know exactly what it includes and who has agreed to it. He does not ask me to check the square or follow up on the report. The concern has been described and passed on; it has not become a repair, a safety certificate or a maintenance rota.
 
 
 **Continuity and consequence:** This is the later, specific application of C2-44's general boundary. If C2-44 was missed, Kiran supplies only the short context needed to understand this report. No inspection, repair, safety certification or volunteer duty is created. Devika's wording note, if present, remains a written contribution; she is not physically in the scene.
