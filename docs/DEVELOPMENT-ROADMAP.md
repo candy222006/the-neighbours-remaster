@@ -1,3 +1,7 @@
+## Phase 4 — complete immediate-family call coverage merged (28 December 2026)
+
+PR #294, [Extend the Calls app to the whole immediate family](https://github.com/candy222006/the-neighbours-remaster/pull/294), is merged to `main` as `f78a9220ca2a9fe8d243a28c2fd122cb3adb45de`. Exact-head Verify run #52206617645 passed all 582 tests, story/relationship validation, TypeScript checking and production build. The Calls app now offers direct calls to Amma, Appa, Akka and Arjun and includes completed calls with all four in newest-first history. It reuses the existing family-call activity and authored responses; Amma/Akka retain their existing check-in replies and family-arc follow-ups. No new story scenes/dialogue, save-schema changes or device tests were added. Broader authored voice/video-call experiences remain the next Calls-system gap.
+
 ## Phase 4 — editable private calendar reminders merged (28 December 2026)
 
 PR #293, [Add editable personal reminders to the phone calendar](https://github.com/candy222006/the-neighbours-remaster/pull/293), is merged to `main` as `b1c38c4d734777fcc5e20870d593f8e81463bfe7`. Exact-head Verify run #52206182064 passed all 582 tests, story/relationship validation, TypeScript checking and production build. The phone calendar now supports private player-created reminders with an in-game date and optional period, edit/delete/complete/reopen actions, selected-day display, due notifications and badge counts. Reminder records reuse save-backed flags, are explicitly preserved through save restoration and do not change the save schema. The system allows up to 20 active and 100 retained reminders, scheduled from today through 90 in-game days. It follows the active story date/period or free-roam clock and does not alter NPC schedules, story, relationships, economy or time. No manual gameplay or Android-device test is claimed.
@@ -338,7 +342,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Camera view that captures the current authored scene context as an in-game photo-memory record.
 - [x] Gallery that restores saved in-game photo moments across sessions.
 - [x] Family message threads and persistent private conversation history (daily Amma/Akka check-ins, saved reply choices, read state and earlier-message archive are integrated in the Private Messages view).
-- [~] Dedicated family Calls app and persisted call history (PR #292 merged 28 December 2026); broader authored voice/video-call experiences remain outstanding.
+- [~] Dedicated family Calls app and persisted call history (PR #292); direct calls and newest-first history now cover Amma, Appa, Akka and Arjun (PR #294 merged 28 December 2026). Broader authored voice/video-call experiences remain outstanding.
 - [x] Editable private reminders and actionable player-created calendar entries (PR #293; save-backed, editable, completable and surfaced as due notifications).
 - [ ] More utility apps and media features only when they have meaningful interactions.
 - [ ] Keep message, event and contact availability consistent with story/world progression.
