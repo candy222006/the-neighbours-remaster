@@ -613,7 +613,7 @@ Created `docs/CAMPAIGN-ROUTE-INVENTORY.md` to keep the chapter metrics and their
 - Clarified C2-51's ending: Ananya will observe the room during its busier period before recommending a layout; the sample cards are only one part of an incomplete brief.
 - C3-03 now explicitly continues the same client-room project. The client's initial request for a quieter room becomes a more specific flexible-room brief after Ananya observes actual use and hears from another household member.
 - If Candy saw C2-51, the sample-card conversation is a shared memory; if missed, C3-03 introduces the brief without inventing prior discussion. C3-11 and C3-17 continue the project through the client decision and handoff.
-- This is deliberately separate from Ananya's shared-square layout work in C2-19/C2-46. No new client identity, location, system or choice is created.
+- This is deliberately separate from Ananya's shared-square layout work in C2-19 and the client-room progression in C2-46/C2-51. No new client identity, location, system or choice is created.
 
 
 ## Chapter Two count correction — 28 December 2026
