@@ -2123,7 +2123,7 @@ function restoreSave(raw: string): boolean {
 
     const restoredWorld = reconcileWorldCalendar(normalizeWorldState(candidate.world));
     const rawFlags = Array.isArray(candidate.flags)
-      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, 100)))]
+      ? [...new Set(candidate.flags.filter((flag): flag is string => typeof flag === 'string').map(flag => flag.slice(0, flag.startsWith('phone-reminder:v1:') ? 512 : 100)))]
       : [];
     const restoredFlags = migrateAnanyaChapterFlags(
       retainHomeInspectionFlags(rawFlags, retainNeighbourHomeCriticalFlags(rawFlags, rawFlags.slice(0, 500), restoredWorld.dayIndex)),
