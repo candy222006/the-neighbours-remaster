@@ -1,3 +1,12 @@
+# Latest execution checkpoint — 28 December 2026 (C2-14 closing knowledge safety)
+
+- Removed unconditional specific observations about Ajja's lake walk, Ajji's market decisions and shopkeepers' familiarity from C2-14; these could claim knowledge from scenes Candy missed. Replaced them with a general reflection. Explicit attendance-gated callbacks remain.
+- Screenplay head: `f7baf6bce1928d39a91e48652e4afbaf7ebd9b66`; screenplay blob: `dfdc07710dae58bc7b8c43924973a3fe0272743a`.
+- Net **−19 tokens** under the committed parser tokenizer. Arithmetic route estimate: **50,033 / 50,094 / 50,221**; shortest is 21,967 below 72,000. Not a fresh parser run or measured runtime.
+- Continue Chapter Two only; no merge/rebase, Chapter Three or Mira systems review.
+
+---
+
 # Latest execution checkpoint — 28 December 2026 (C2-14 Nandini callback)
 
 - Changed the unconditional Nandini course reference to a neutral statement about her own decisions. Added a C2-57-attendance-gated callback: she was comparing the course with her available time and had not enrolled; no later decision is assumed.
