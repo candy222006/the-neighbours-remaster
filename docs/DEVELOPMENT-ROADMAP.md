@@ -1,3 +1,9 @@
+## Phase 4 — dedicated family Calls app merged (28 December 2026)
+
+PR #292, [Add a dedicated family Calls app and call history](https://github.com/candy222006/the-neighbours-remaster/pull/292), is merged to `main` as `ee7bc6aaa43bf2c994a6725a0bbc00ce52c02104`. Exact-head Verify run #52204726928 passed story/relationship validation, TypeScript checks and production build. The phone now has a dedicated Calls tab with direct calls to Amma and Akka and newest-first history derived from existing persisted journal entries; no duplicate call-history save state or schema change was introduced. Existing family call flows are reused; broader authored voice/video-call experiences remain outstanding. No manual gameplay or Android-device test is claimed.
+
+Next: implement the remaining family-specific message threads and richer private conversation history, reusing existing family check-in sources and message persistence rather than duplicating story content. Then continue to editable reminders and actionable player-created calendar entries.
+
 ## Wardrobe and everyday clothing shop — 27 December 2026
 
 PR #183, “Add a persistent first-person wardrobe,” merged to `main` as `8be25cc826476ee719b52c18300f5ad47ec014dc`. The bedroom wardrobe hotspot opens a first-person panel backed by a dedicated save domain. Three complete starter outfits are owned at the start; three additional complete sets can be unlocked through Mitra Garments. Equipping owned clothes is free and does not advance time or change relationships/story. Save schema v11 migrates v10/v9/v8 slots safely and preserves existing v11 slots.
@@ -328,7 +334,7 @@ Merged PR #101 (`672f4c811c88f580d72bff6b0453dfe3e5114b49`) adds contextual Kann
 - [x] Camera view that captures the current authored scene context as an in-game photo-memory record.
 - [x] Gallery that restores saved in-game photo moments across sessions.
 - [ ] Family message threads and richer private conversation history.
-- [ ] Calls and authored voice/video-call experiences with call history.
+- [~] Dedicated family Calls app and persisted call history (PR #292 merged 28 December 2026); broader authored voice/video-call experiences remain outstanding.
 - [ ] Editable reminders and actionable player-created calendar entries.
 - [ ] More utility apps and media features only when they have meaningful interactions.
 - [ ] Keep message, event and contact availability consistent with story/world progression.
