@@ -2256,3 +2256,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - **Current static checks:** 274 story beats; all declared next/choice destinations resolve; all story beats carry speaker, text, background, day and period; no Kannada Unicode or automatic-choice metadata remains.
 - **CI status:** Verify game run #52381852989 passed on earlier code/test head `5f13ac40fdde3e756390554cfd1d9b40d900c211`. No new Actions run has been observed for `6dc6b1d9b16663cfb3dfef4baeef51dc62940a78`; do not claim these follow-on edits are tested or built.
 - **Next:** continue the full Chapter One editorial/continuity audit. Do not begin Chapter Two until Chapter One's chronology, knowledge gates, missed-encounter recovery, route accessibility, choice cadence, Romanised voice and runtime-to-screenplay reconciliation all pass. Then complete Chapter Two before returning to gameplay integration.
+
+
+## Chapter One callback consolidation override — 29 December 2026
+
+- The Saturday task selector now contains exactly three actual tasks: Ananya's sapling work, Meera's photography task and Devika's sign-up-table task. Four non-task follow-up options have been removed from this selector.
+- The Sunday veranda hub now contains six optional one-shot callbacks at most: the three general neighbour callbacks (each gated by its `met-*` flag), one community callback (gated by `attended-saturday-gathering`), and the two grandparents' memory callbacks (gated by their exact earlier conversation flags). Every callback returns to `sunday-evening-followup`; the three close choices remain independent.
+- Twelve detailed Sunday callbacks and the four Saturday follow-up scenes have been preserved verbatim in `docs/CHAPTER-1-DEFERRED-CALLBACK-RESERVE.md` for later ordinary interactions, Chapter Two continuity or the People journal. Do not restore them as a 17-option veranda menu or as extra Saturday tasks.
+- The `attended-saturday-gathering` flag is added only on entry to `saturday-arrival`; the stay-home route does not receive it.
+- Updated tests cover the six-callback one-shot hub, three-task selector, earned community callback, exact flag-aware route reachability and retained family-memory callbacks.
