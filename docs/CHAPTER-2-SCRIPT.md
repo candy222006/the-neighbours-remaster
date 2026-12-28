@@ -3333,9 +3333,9 @@ She puts the phone aside and returns to her tea. The work is still there, but th
 **Cast:** Kavya, the baker; Candy. Other customers remain unnamed and incidental.  
 **Mainline role:** Introduce Kavya's everyday business rhythm through a small decision about timing and waste. Candy is a customer, not an assistant manager.
 
-The bakery is warm near the ovens and cooler by the front window. A tray of small buns sits behind the glass. There are only a few left, but Kavya has not taken the tray away.
+The bakery is warm near the ovens and cooler by the front window. A tray of small buns sits behind the glass. There are only a few left, and Kavya has placed a small card beside them rather than taking the tray away.
 
-She is writing something on a small pad when I step inside.
+She is writing in a pad when I step inside.
 
 **KAVYA:** If you're looking at the buns, there are still a few. If you're looking at the empty space beside them, that's tomorrow's problem.
 
@@ -3343,50 +3343,48 @@ She says it with a quick smile. I ask whether she is making another batch.
 
 **KAVYA:** I haven't decided. The morning was busy. The afternoon is quieter, but not finished.
 
-She points to the tray. The buns have sold steadily, but not all at once. A few people bought one on their way past. Someone bought a packet to take home. Another customer asked whether there would be more later.
+A customer near the door asks whether there will be more buns later. Kavya says she might make a smaller batch, but she cannot promise until she has checked how much time the dough needs and what else is left to prepare. The customer says she may come back if there are any, then leaves without asking Kavya to hold one.
 
-Kavya says she could make another batch, but the dough needs time and she does not want to prepare more than she can sell while it is fresh. She could also leave the tray as it is and begin tomorrow with a clean count.
+Kavya watches the door close, then looks at the tray again.
 
-**CANDY:** You could just make a lot. People will buy them.
+**KAVYA:** That's one person who might come back. It's useful to know, but it isn't the same as knowing how many people will want them.
 
-**KAVYA:** Maybe. Or I'll be eating buns for two days and pretending that's a business plan.
-
-She turns the pad around. It has a few short notes: what sold in the morning, what is left, and which items customers asked about. It is not a complicated ledger. She keeps it because memory becomes unreliable when several things happen at once.
+She turns the pad around. It has a few short notes: what she baked in the morning, what sold, what remains and which items people asked about. It is not a complicated ledger. She keeps it because the tray in front of her can look almost empty while the notes remind her how quickly the morning moved.
 
 She says the morning crowd is different from the afternoon crowd. Some people want something they can eat while walking. Others come after lunch and buy a small packet to take home. The same item can sell quickly one day and sit untouched the next.
 
 **KAVYA:** I used to think a popular item would always be popular at the same hour. It doesn't work like that.
 
-A customer comes in and asks whether the coconut biscuits are fresh. Kavya says they were made that morning. The customer buys a small packet and leaves. Kavya makes a note, then looks at the bun tray again.
+**CANDY:** You could just make a lot. People will buy them.
 
-She asks what I would choose if I were buying something for the walk home.
+**KAVYA:** Maybe. Or I'll be eating buns for two days and pretending that's a business plan.
 
-Kavya looks at the notes on her pad and points to the coconut biscuits. They came out later than the buns, so they are the freshest item on the counter. I ask whether there will be more tomorrow. She says probably, but she will decide after checking what is left at closing. She packs a small packet without insisting that I buy a full batch of anything.
+She checks the time needed for another batch against the remaining work. The dough needs time, and she does not want to prepare more than she can sell while it is fresh. A full second tray would be a guess made too early. A smaller one would leave room for the customer who asked without turning that single question into a guarantee.
 
-She has decided to make a smaller second batch, not the full morning quantity. The people who asked for more may return, and the afternoon has enough time left for a short bake. A smaller batch gives her room to meet that demand without preparing more than she can sell fresh.
+A customer comes in and asks whether the coconut biscuits are fresh. Kavya says they were made that morning. The customer buys a small packet and leaves. Kavya makes a note, then looks at me.
+
+**KAVYA:** Are you taking something home, or just checking what survived the morning?
+
+I say I should take something for the house. She points to the coconut biscuits. They came out later than the buns, so they are the freshest item on the counter. I ask whether there will be more tomorrow. She says probably, but she will decide after checking what is left at closing. She packs a small packet without insisting that I buy more.
+
+By then, she has settled on a smaller second batch of buns. The people who asked may return, and there is still enough afternoon for a short bake. She writes the quantity on the pad.
 
 **KAVYA:** A smaller batch gives me room to be wrong without throwing away half the work.
 
-She says the decision is not only about money. She dislikes wasting ingredients and time. If she makes too little, a customer may miss out. If she makes too much, the food is no longer at its best the next day. There is no perfect number, so she pays attention and adjusts.
+She says the decision is not only about money. She dislikes wasting ingredients and time. If she makes too little, someone may miss out; if she makes too much, the food is no longer at its best the next day. There is no perfect number, so she adjusts the next batch to what she has actually seen.
 
 I ask whether she enjoys the busy mornings more than the quiet afternoons.
 
 **KAVYA:** They're different. In the morning, I move quickly. In the afternoon, I can finish one thing properly before the next person comes in.
 
-She likes knowing the regular customers, but she does not expect every person who enters to become a regular. Some people come once. Some return after months. Some buy the same thing every time and some ask what is new.
+She turns the small card beside the tray so it faces the entrance again. The remaining buns are still available, but nobody has been promised another batch. She moves the tray away from the front display so she can clear the counter and prepare the dough.
 
-She looks through the front window at the lane.
-
-**KAVYA:** The bakery is part of the neighbourhood, but it doesn't have to be everybody's favourite place. It just has to be a good place to stop when someone wants it.
-
-She writes the smaller quantity on the pad and puts the tray away from the front display so she can clear the counter. The decision is hers; my purchase has not determined it.
-
-Before I leave, she asks whether the biscuits are for me or for the house. I say they are for the house, and she wraps them so they do not get crushed. The next customer arrives before I reach the door. Kavya turns to them with the same practical attention she gave me. The bakery continues without needing me to stay.
-
+Before I leave, she asks whether the biscuits are for me or for the house. I say they are for the house, and she wraps them so they do not get crushed. The next customer arrives before I reach the door. Kavya turns to them with the same quick attention she gave me. The bakery continues, and the next batch is her decision to make.
 
 **Continuity:** This scene uses Kavya's established all-days morning/afternoon bakery schedule. It does not create a stock-management system, a player job, a recurring purchase obligation or a new named customer. Kavya's decision to make a smaller batch belongs to her; Candy's purchase choice is a light local-familiarity callback only.
 
 ---
+
 
 ## C2-55 — The walk that can turn back early
 
