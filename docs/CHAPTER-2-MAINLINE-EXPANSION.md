@@ -1576,3 +1576,10 @@ The subsequent C2-63 no-slot correction is on screenplay commit `1f8bad82388f56c
 
 - C2-26 tightened by 994 characters, consolidating repeated hosting/routine reflections while preserving Rohan's route callbacks, the shared game beats, Candy's mobile-game reflection and the low-pressure invitation.
 - Seven-scene repetition consolidation total: **7,144 characters**. Latest screenplay commit: `4816d6abf2121f82cec4d2015d71a338ef35da53`; exact-head verification and route recount pending.
+
+
+## Chronological editorial checkpoint — C2-36 / C2-37 — 28 December 2026
+
+- C2-36 tightened by 1,641 characters, retaining Candy's lived sit/stand/bag test and his boundary against becoming the trial's reporter.
+- C2-37 tightened by 650 characters, retaining Tara's specific rehearsal experiment, both C2-48 callback paths, and her ownership of the next rehearsal.
+- Nine-scene repetition consolidation total: **9,435 characters**. Latest screenplay commit: `5cce8343d96d027f8126507f2e37eafbe029c5c8`; exact-head verification and route recount pending.
