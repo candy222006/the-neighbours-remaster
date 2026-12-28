@@ -76,3 +76,40 @@ test('the lane clean-up activity has two meaningful approaches and a shared comp
   assert.equal(event.choices.length, 2);
   assert.notEqual(event.choices[0].flag, event.choices[1].flag);
 });
+
+
+test('world-state normalization keeps the displayed week consistent with the monotonic day index', () => {
+  for (const [dayIndex, expectedWeek] of [[0, 1], [6, 1], [7, 2], [13, 2], [14, 3], [20, 3]]) {
+    const normalized = daily.normalizeWorldState({
+      ...daily.DEFAULT_WORLD_STATE,
+      dayIndex,
+      week: 99
+    });
+    assert.equal(normalized.dayIndex, dayIndex);
+    assert.equal(normalized.week, expectedWeek, 'day index ' + dayIndex + ' must resolve to week ' + expectedWeek);
+  }
+
+  const invalidDay = daily.normalizeWorldState({ ...daily.DEFAULT_WORLD_STATE, dayIndex: -1, week: 8 });
+  assert.equal(invalidDay.dayIndex, 0);
+  assert.equal(invalidDay.week, 1);
+});
+
+test('unavailable daily activities do not advance or mutate the world clock', () => {
+  const original = { ...daily.DEFAULT_WORLD_STATE, started: true };
+  const rejected = daily.performDailyActivity(original, 'gaming-time', []);
+  assert.equal(rejected, null);
+  assert.deepEqual(original, { ...daily.DEFAULT_WORLD_STATE, started: true });
+
+  const accepted = daily.performDailyActivity(original, 'veranda-morning', []);
+  assert.ok(accepted);
+  assert.equal(accepted.state.periodIndex, 1);
+  assert.equal(accepted.state.dayIndex, 0);
+  assert.deepEqual(original, { ...daily.DEFAULT_WORLD_STATE, started: true });
+});
+
+test('advancing across Sunday night rolls the calendar week without mutating the prior state', () => {
+  const sundayNight = { ...daily.DEFAULT_WORLD_STATE, dayIndex: 6, week: 1, periodIndex: 3 };
+  const mondayMorning = daily.advanceWorldTime(sundayNight);
+  assert.deepEqual(mondayMorning, { ...sundayNight, dayIndex: 7, week: 2, periodIndex: 0 });
+  assert.deepEqual(sundayNight, { ...daily.DEFAULT_WORLD_STATE, dayIndex: 6, week: 1, periodIndex: 3 });
+});
