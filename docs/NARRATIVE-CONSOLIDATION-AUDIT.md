@@ -1119,3 +1119,10 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - Removed 279 characters of repeated description of the paving photograph and the already-stated limit of what it can establish. Also removed a duplicate phone-down transition before Kiran's distinct consultancy example.
 - Preserved the actual report, Kiran's boundary, the consultancy example and the callback to C2-44. No story, route, choice, flag, schedule, cast or runtime contract changed.
 - Screenplay commit: `be728f3714f10808c30553c4fe3c6a87a5fd7ac3`. The immediately preceding exact-head validation passed at `62b74c2`; the new edit awaits its own exact-head check and route recount.
+
+
+## C2-57 family-call consolidation — 28 December 2026
+
+- Removed 598 characters of repeated explanation around Nandini's course decision and the family-home responsibility boundary. Her independent decision process, sample-lesson check, and Amma's explicit reassurance that Candy is not expected to take charge of the grandparents' house remain.
+- Preserved the family call's emotional progression, the small household memories, Nandini's independent plans, and Candy's ability to say he misses home without ending his stay.
+- No choice, cast, location, schedule, flag, route or runtime contract changed. Screenplay commit: `10f79ddf0aeb2ad049841048880db8decce6e172`. Exact-head validation pending.
