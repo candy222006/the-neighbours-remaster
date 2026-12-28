@@ -27,6 +27,32 @@ const availablePlayerChoices = (beat, flags) => playerChoices(beat).filter(choic
 );
 const visibleChoiceLabel = (_beat, choice) => choice.label ?? '';
 
+// Only flags that can affect a choice reachable from the current beat belong
+// in that beat's memo key. Keeping historical one-shot flags after their last
+// use creates equivalent states and makes the route-count audit explode.
+const relevantGateFlagsByBeat = new Map();
+function getRelevantGateFlags(startId) {
+  if (relevantGateFlagsByBeat.has(startId)) return relevantGateFlagsByBeat.get(startId);
+  const relevant = new Set();
+  const visited = new Set();
+  const pending = [startId];
+  while (pending.length) {
+    const id = pending.pop();
+    if (visited.has(id)) continue;
+    visited.add(id);
+    const beat = story[id];
+    if (!beat) continue;
+    for (const choice of playerChoices(beat)) {
+      if (choice.requiresFlag) relevant.add(choice.requiresFlag);
+      if (choice.requiresNotFlag) relevant.add(choice.requiresNotFlag);
+      pending.push(choice.next);
+    }
+    if (beat.next) pending.push(beat.next);
+  }
+  relevantGateFlagsByBeat.set(startId, relevant);
+  return relevant;
+}
+
 test('Week One closing narration trusts concrete details instead of explaining the theme', () => {
   assert.doesNotMatch(story['saturday-end'].text, /that is probably why it felt real/i);
   assert.doesNotMatch(story['sunday-end'].text, /it feels like a beginning|this is the beginning/i);
@@ -627,7 +653,8 @@ test('all player-visible, flag-valid story routes terminate without a repeated s
   function visit(id, incomingFlags = new Set()) {
     const beat = story[id];
     const flags = addGateFlags(incomingFlags, beat.enterFlags ?? []);
-    const key = id + '|' + [...flags].sort().join(',');
+    const relevantFlags = getRelevantGateFlags(id);
+    const key = id + '|' + [...flags].filter(flag => relevantFlags.has(flag)).sort().join(',');
     if (completed.has(key)) return;
     assert.ok(!active.has(key), 'unexpected story loop detected at ' + id);
     active.add(key);
