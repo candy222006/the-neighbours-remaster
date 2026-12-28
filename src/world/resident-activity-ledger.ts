@@ -112,25 +112,26 @@ export function recordResidentActivityEntries(
 ): ResidentActivityState {
   const normalized = normalizeResidentActivityState(state);
   if (!Number.isSafeInteger(dayIndex) || dayIndex < 0) return normalized;
-  const eligible = scheduled.filter(person => person.status === 'around' || person.status === 'busy');
   const byResident = new Map<string, ResidentActivitySource[]>();
-  for (const person of eligible) {
+  for (const person of scheduled) {
     const entries = byResident.get(person.id) ?? [];
     entries.push(person);
     byResident.set(person.id, entries);
   }
-  const records = [...normalized.records];
-  const seen = new Set(records.map(record => record.id));
+  let records = [...normalized.records];
   for (const [residentId, entries] of byResident) {
+    const id = 'resident-activity:' + dayIndex + ':' + period.toLowerCase() + ':' + residentId;
+    const existingIndex = records.findIndex(record => record.id === id);
     const signatures = new Set(entries.map(person => [
       person.locationId, person.status, person.activity, person.name, person.role
     ].join('|')));
-    if (signatures.size !== 1) continue;
+    if (signatures.size !== 1 || entries[0].status === 'away') {
+      if (existingIndex >= 0) records = records.filter(record => record.id !== id);
+      continue;
+    }
     const person = entries[0];
-    const id = 'resident-activity:' + dayIndex + ':' + period.toLowerCase() + ':' + residentId;
-    if (seen.has(id)) continue;
-    seen.add(id);
-    records.push({
+    if (person.status !== 'around' && person.status !== 'busy') continue;
+    const record: ResidentActivityRecord = {
       id,
       residentId,
       residentName: person.name,
@@ -140,7 +141,9 @@ export function recordResidentActivityEntries(
       locationId: person.locationId,
       activity: person.activity,
       status: person.status
-    });
+    };
+    if (existingIndex >= 0) records[existingIndex] = record;
+    else records.push(record);
   }
   records.sort((left, right) =>
     left.dayIndex - right.dayIndex ||
