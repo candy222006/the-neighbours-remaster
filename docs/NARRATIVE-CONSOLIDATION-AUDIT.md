@@ -1,3 +1,13 @@
+## Chapter-order schedule and callback audit — 29 December 2026
+
+Reviewed all 63 screenplay headings against their provisional windows. The 61 required entries have no same-period collisions. The only shared slot is intentional: optional C2-41 is an alternative to C2-28's Sunday-morning green-path segment; C2-28 morning and afternoon are separate visits.
+
+All twenty-one new third-week scenes C2-64–C2-84 have attendance-gated callbacks in C2-14; C2-71 additionally requires that Candy heard an eligible resident-led review. The seven major choices and matched C2-28/C2-66/C2-71 outcomes remain intact.
+
+Four additional first-meeting recoveries were added at C2-21, C2-79, C2-80 and C2-81, alongside C2-78's earlier recovery. These author-only blocks are excluded by the parser. The aggregate exclusion total has not been re-run on this head.
+
+---
+
 ## Late Chapter Two missed-acquaintance recovery audit — 29 December 2026
 
 Found and corrected four late-chapter first-meeting gaps. C2-21 introduces Kiran if both C2-44 and C2-20 were missed; C2-80 can recover Kiran if C2-21 was also missed; C2-81 introduces Sandeep if C2-45 was missed; and C2-79 no longer assumes Nikhil recognises Candy when C2-52 was missed. Existing acquaintance state is reused where it exists; no new persistent route flags are created for Sandeep or Nikhil.
