@@ -492,6 +492,40 @@ test('Thursday market and Devika scenes separate spoken dialogue from Candy POV 
   assert.match(chapterOneStory['thursday-shopping'].text, /I accept the next size/i);
 });
 
+test('Prologue, Tuesday and Friday family exchanges use narration for mixed dialogue and action', () => {
+  const mixedScenes = [
+    'prologue-motivation-neighbourhood',
+    'prologue-motivation-rhythm',
+    'warm-reply',
+    'tuesday-later',
+    'friday-call-nandini',
+    'friday-nandini-course',
+    'friday-nandini-banter',
+    'friday-call-arjun',
+    'friday-call-arjun-settled',
+    'friday-call-arjun-busy',
+    'friday-call-amma',
+    'friday-amma-her-day',
+    'friday-amma-room',
+    'friday-call-appa',
+    'friday-nandini-course-talk',
+    'friday-nandini-course-interest',
+    'friday-nandini-course-plan',
+    'friday-nandini-room-tour',
+    'friday-amma-walk',
+    'friday-amma-room-detail'
+  ];
+  for (const id of mixedScenes) {
+    assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains Candy POV action or more than one speaker');
+  }
+  assert.match(chapterOneStory['warm-reply'].text, /I give her a quick hug/i);
+  assert.match(chapterOneStory['tuesday-later'].text, /I decide to stretch my legs/i);
+  assert.match(chapterOneStory['friday-call-nandini'].text, /I tap the video-call icon/i);
+  assert.match(chapterOneStory['friday-nandini-course'].text, /I tell her she could try one session/i);
+  assert.match(chapterOneStory['friday-call-amma'].text, /I start a video call/i);
+  assert.match(chapterOneStory['friday-call-appa'].text, /I tell him Ajja seems to have a list already/i);
+});
+
 test('Friday and Saturday mixed exchanges use narration while direct replies retain their speakers', () => {
   for (const id of ['friday-reading', 'friday-garden', 'friday-call-appa-response', 'saturday-arrival-undecided', 'saturday-arrival-reconsidered', 'saturday-supplies', 'saturday-home-kitchen', 'saturday-home-tools', 'saturday-home-later', 'saturday-home-return-work', 'saturday-home-return-people', 'saturday-ananya', 'saturday-meera', 'saturday-devika']) {
     assert.equal(chapterOneStory[id].speaker, 'Narration', id + ' contains Candy POV action or multiple speakers');
