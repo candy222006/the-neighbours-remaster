@@ -518,9 +518,7 @@ PR #307, [Prevent daily place navigation into closed businesses](https://github.
 - [ ] Connect devices, shops, household spaces, journal, economy, activity commitments and story progression.
 - [ ] Ensure consequences are visible later through dialogue, availability, messages, inventory, journal or world state.
 - [ ] Add robust save migration and recovery tests for every new persistent system.
-- [ ] Audit time advancement so an activity, travel, wait or event changes the day consistently and never double-advances it.
-
-**Next technical slice:** audit every time-costed activity, travel, wait and event path for exactly one period advance, with zero-time navigation explicitly distinguished from time-consuming actions. Reuse the shared time finalizer and add regression coverage only where a concrete inconsistency appears.
+- [x] Audit time advancement so an activity, travel, wait or event changes the day consistently and never double-advances it. The 28 December 2026 source audit found one raw clock-advance assignment, inside `advanceWorldTimeWithinNeighbourHomeVisit()`, which immediately runs `finalizeWorldTimeAdvance()` to synchronize active home visits and materialize off-screen social memories. Daily activities return one already-advanced state and finalize it once; paid boat trips do not assign that state unless payment succeeds. Other time-costed actions (home interactions, sleep, social visits, computer work/learning/reading, personal activities, character arcs, café/bakery orders and seating, and waiting) use the shared helper. Travel remains deliberately zero-time through `travelToPlace()`, with regression coverage confirming day/week/period preservation. Existing tests cover daily activity single-step/rejection, day/week rollover, travel, home visits, sleep and off-screen social recording. No concrete inconsistency was found, so no gameplay code change or duplicate test was added.
 
 **Acceptance:** the same day and world state are respected across map, rooms, scenes, devices, shops, schedules, story and save/load.
 
