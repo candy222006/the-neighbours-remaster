@@ -23,6 +23,9 @@
 - Candy arrives at the grandparents' home and learns the immediate household rhythm.
 - The first meetings with Ananya, Meera and Devika establish who they are and what Candy knows about them. Wednesday's Meera-specific and route-neutral evening recaps now converge on one shared bakery conversation without duplicating the bakery description or assuming the optional square route; the shared day-end summary also avoids mentioning the square when that route was skipped. The Tuesday Ananya introduction, Friday Appa call and Sunday chapter close have been checked against the player's actual route responses and extended-stay continuity.
 - Later callbacks must not assume a conversation that the player missed.
+- The Saturday stay-home route receives the gathering details from Ajja and Ajji rather than claiming Candy attended. Its garden-memory scene does not promise an unimplemented Sunday tour; the Sunday walk can be skipped without blocking the chapter close.
+- Nandini's Friday course conversation remains interest-only: she has not enrolled or attended the first session. This preserves C2-57, where she is still considering what to develop and has not enrolled.
+- The Sunday-night close ends the first week, not Candy's extended stay.
 
 **Recovery:** Week Two recovery paths exist for missed first meetings with Ananya, Meera and Devika. The Sunday walk can also introduce each neighbour if an earlier encounter was missed; entering the visit records the meeting and memory. The Sunday callback hub exposes only six earned one-shot callbacks (three neighbour meetings, the attended Saturday gathering and the two grandparents' memory conversations). This is not full campaign accessibility certification; later chapter scenes must still gate their knowledge on what Candy actually learned.
 
