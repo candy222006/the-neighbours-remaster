@@ -37,7 +37,8 @@ test('phone Calls app is connected to existing family call actions and journal h
   assert.match(main, /id="phone-calls-view"/);
   assert.match(main, /function renderPhoneCalls\(/);
   assert.match(main, /getPhoneCallHistory\(state\.journal\)/);
-  assert.match(main, /openFamilyCall\('lakshmi'\)/);
-  assert.match(main, /openFamilyCall\('nandini'\)/);
+  assert.match(main, /character: 'lakshmi'/);
+  assert.match(main, /character: 'nandini'/);
+  assert.match(main, /openFamilyCall\(contact\.character\)/);
   assert.match(main, /renderPhoneCalls\(\)/);
 });
