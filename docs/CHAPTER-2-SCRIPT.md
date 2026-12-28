@@ -4552,7 +4552,7 @@ She closes the folder. Her personal project has a direction, but it remains hers
 ## C2-63 — The space between the prints
 
 **Status:** Optional screenplay-only personal-arc continuation; not part of the normal-route word target.  
-**Candidate window:** Meera's home, an evening when she is scheduled and no higher-priority event is displaced. Friday 26 June evening is currently occupied by C2-21 and is not an approved simultaneous slot.  
+**Candidate window:** Monday 22 June, evening, at Meera's home. This is within her established Monday/Wednesday/Friday home availability and does not compete with a required mainline scene in that period. Use it only if her higher-priority existing arc and the legacy C2-05 counterpart do not occupy the slot; otherwise skip this optional continuation rather than displace either. Friday 26 June evening remains unsuitable because C2-21 occupies the period.  
 **Cast:** Meera; Candy.  
 **Role:** Give Meera's independent monsoon photo essay a second, concrete step. She moves from collecting images to making an editorial selection, while discovering that the sequence is about the choices people make around a pause—not simply what happens after rain. This is separate from her freelance work and the shared-square record.
 
