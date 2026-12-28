@@ -910,95 +910,79 @@ I follow her out, leaving the laptop closed and the video unfinished. She has no
 
 The tea stall is already busy when I arrive. The kettle makes a low, steady sound behind the counter. A newspaper is folded beside a steel tumbler, and somebody has left a helmet on the empty chair near the wall.
 
-Basavaraj's auto is parked where it will not block the entrance. He is standing beside it with a glass of tea, checking the road between sips. He has the look of someone who is taking a break without quite stopping work.
+Basavaraj's auto is parked where it will not block the entrance. He stands beside it with a glass of tea, looking towards the junction between sips. He has the look of someone taking a break without quite stopping work.
 
-A customer approaches with a cloth bag and asks whether it is quicker to reach the morning market by the main road or by the narrower lane behind the shops. Basavaraj does not answer immediately.
+A customer with a cloth bag asks whether the main road or the narrower lane behind the shops is quicker for reaching the morning market.
 
 **BASAVARAJ:** What time do you need to reach?
 
-The customer says there is no fixed time, but they would rather not get caught in the school traffic.
-
-**BASAVARAJ:** Are you walking, or do you need an auto?
-
-The customer says they are going by auto and will be carrying vegetables back.
+The customer has no fixed time, but would rather avoid the school traffic. They are going by auto and will be carrying vegetables on the way back.
 
 Basavaraj points towards the main road.
 
-**BASAVARAJ:** Then take this way. The lane can save a few minutes when it is clear, but the turn behind the shops gets crowded. Coming back with bags, you may prefer the wider road.
+**BASAVARAJ:** Take this way. The lane can save a few minutes when it is clear, but the turn behind the shops gets crowded. With bags, the wider road will be easier.
 
 The customer asks whether the main road is not slower.
 
-**BASAVARAJ:** Sometimes. But slower is not always difficult. You can get down closer to the entrance, and you won't have to manage the bags through that narrow turn.
+**BASAVARAJ:** Sometimes. But you can get down closer to the entrance. You won't have to manage the bags through that narrow turn.
 
-The customer thanks him and leaves with a clear answer. Basavaraj has not declared one route universally better. He has asked what the person needs and adjusted the recommendation.
+The customer thanks him and leaves. Basavaraj has not declared one road better. He has asked what the person needs to do after reaching the destination.
 
-A second customer arrives a few minutes later. She has a small parcel tucked under one arm and asks whether the lane behind the shops is the quickest way to Sahana Pharmacy. She says she is walking and does not mind taking a little longer, but she would rather not squeeze through the busiest part of the market.
+A woman with a small parcel tucked beneath one arm arrives a few minutes later. She asks for the quickest walking route to Sahana Pharmacy. She has time, she says, but would rather avoid squeezing through the busiest part of the market.
 
-Basavaraj asks whether she needs to reach the pharmacy before it closes or whether she has time.
+Basavaraj asks whether she minds taking the wider road. She says she does not. He points out the turn towards the pharmacy and mentions that the lane would be fine at a quieter hour, but the pavement on the main road gives her more room to carry the parcel.
 
-**CUSTOMER:** I have time. I just don't want to get there with the parcel crushed.
+She repeats the directions once. Basavaraj corrects one turn, then lets her go.
 
-He points towards the main road, then explains where she can turn back towards the pharmacy. It is not the shortest route on the map, but the pavement is wider and she can keep the parcel tucked safely against her side. If she wanted the shortest walk, the lane would be fine at a quieter hour. Today, she prefers the wider way.
+I notice that he has not given the same answer twice. The first customer wanted a convenient return with bags. The second wanted a less crowded walk. Both asked about familiar places; their needs changed the route.
 
-She repeats the directions once to make sure she has understood. Basavaraj corrects one turn, then lets her go.
+Basavaraj wipes the rim of his glass with his thumb.
 
-I notice that he has not given the same answer twice. The market customer wanted a convenient return with bags. The woman with the parcel wanted a less crowded approach. Both asked about routes to familiar places. Their needs changed the answer.
+**BASAVARAJ:** People ask for the shortest road because that's the easiest question. Sometimes it isn't what they mean.
 
-Basavaraj wipes a little tea from the rim of his glass.
+He says he has learned to ask one or two things before giving directions. If someone is carrying something, walking with a child, unfamiliar with the area or trying to reach a particular entrance, the answer can change. He does not need their whole story. He only needs enough to avoid giving an answer that sounds simple and becomes inconvenient.
 
-**BASAVARAJ:** People ask for the shortest road because that's the easiest question to ask. Sometimes it isn't the question they mean.
-
-He says he has learned to ask one or two things before giving directions. If the person is carrying something, walking with a child, unfamiliar with the area or trying to reach a particular entrance, the route can change. He does not need to ask a stranger for their whole story. He only needs enough information to avoid giving an answer that sounds simple and becomes inconvenient.
-
-I order tea and mention that I am still learning the neighbourhood. I can recognise the turn towards the grandparents' lane, the tea stall and the green path, but I do not always know which route makes sense for a particular errand.
+I order tea and mention that I am still learning the neighbourhood. I recognise the turn towards my grandparents' lane, the tea stall and the green path, but I do not always know which route makes sense for a particular errand.
 
 **BASAVARAJ:** Sari, that's normal. Knowing the name of a road and knowing how to use it are different things.
 
-He takes a folded receipt from his pocket and uses the blank back to sketch two lines. He does not draw a full map. There is the main road, the narrow lane, the market entrance and the turn where the shops begin.
+He takes a folded receipt from his pocket and uses the blank back to sketch two lines. It is not a full map: just the main road, the narrow lane, the market entrance and the turn where the shops begin.
 
-**BASAVARAJ:** This is enough to understand the choice. The main road is wider. The lane is shorter. But the lane is not useful for every trip.
-
-He adds a small mark beside the market entrance.
-
-**BASAVARAJ:** If you are walking with nothing in your hands, the lane may be comfortable. If you have two bags, you may want the wider approach. If it is raining, you may prefer the road where you know the surface. If you are in a hurry, traffic can change the answer again.
-
-I look at the rough drawing. It is more useful than the map app on my phone because it shows the part of the journey he is talking about. It also leaves out most of the town.
+**BASAVARAJ:** The main road is wider. The lane is shorter. That's enough to start with. If you're carrying two bags, you may want the wider approach. If it's raining, you may prefer the road where you know the surface. And traffic can change the answer again.
 
 I ask whether he always takes the same route when he drives.
 
 **BASAVARAJ:** No. I have regular routes, but I don't repeat them blindly. A school trip, a market trip and someone carrying a parcel are three different journeys.
 
-He says the school run is often predictable until one small thing changes: a parent is late, a vehicle is parked badly, or a child has forgotten something and needs to go back. The market trips are different because people may want to stop near one shop and then walk to another. A route that saves time for the first stop can make the second one awkward.
+He says a school run can change because a parent is late or a vehicle is parked badly. Market trips change when someone wants to stop near one shop and then walk to another. The route that saves time for the first stop can make the second one awkward.
 
-**BASAVARAJ:** If I ask only, "Where are you going?" I know the destination. If I ask, "What do you need to do when you get there?" I know a little more.
-
-He is not presenting this as a rule for everyone. He is explaining how he thinks about his work. The customer who left a moment ago needed room for the return journey, not the fastest arrival.
+**BASAVARAJ:** If I ask only, "Where are you going?" I know the destination. If I ask what you need to do when you get there, I know a little more.
 
 A scooter passes the stall and turns towards the lane. Basavaraj watches it go.
 
 **BASAVARAJ:** That person may be going to the market too. They may be carrying nothing. Same destination, different trip.
 
-I mention that I have sometimes followed somebody else through the neighbourhood rather than choosing my own way. When I am alone, I hesitate at turns because I am not sure whether the road comes out where I expect.
+I mention that I sometimes follow somebody else through the neighbourhood rather than choosing my own way. When I am alone, I hesitate at turns because I am not sure whether the road comes out where I expect.
 
 He asks whether I remember the route back after following someone.
 
 I say usually, but not always.
 
-**BASAVARAJ:** Then next time, look at one landmark on the way. Not ten. One. A shop sign, a turn, a compound wall. If you remember every detail, you will forget the route before you reach home.
+**BASAVARAJ:** Next time, look at one landmark. Not ten. A shop sign, a turn, a compound wall. If you remember every detail, you'll forget the route before you get home.
 
 He smiles slightly.
 
-**BASAVARAJ:** And if you are not sure, ask. Nobody is giving marks for knowing every lane.
+**BASAVARAJ:** And if you're not sure, ask. Nobody is giving marks for knowing every lane.
 
 I tell him I usually prefer a route I recognise, even if it takes a little longer.
 
-**BASAVARAJ:** That's sensible. A known turn can make a journey feel simpler. Just learn one alternative before you need it.
+**BASAVARAJ:** That's sensible. Just learn one alternative before you need it.
 
-He points to the landmark at the lane entrance and the wider turn near the market. A road can feel quiet in the morning and become busy when deliveries arrive. If I want to learn an unfamiliar route, he says, I should walk it once in daylight and notice one landmark at the place where I would otherwise hesitate. There is no shame in asking for directions again.
+He points to the landmark at the lane entrance and the wider turn near the market. A road can feel quiet in the morning and become busy when deliveries arrive. If I want to learn an unfamiliar route, he says, I should walk it once in daylight and notice the one place where I would otherwise hesitate.
 
-Before he puts the receipt away, he asks where I would send someone who had just arrived in town and wanted to find my grandparents' house. I start with the tea stall and the turn near the junction. Then I mention the bakery, but I am not sure whether I should send them past it or tell them to turn before it.
+Before putting the receipt away, he asks where I would send someone who had just arrived in town and wanted to find my grandparents' house. I start with the tea stall and the turn near the junction. Then I mention the bakery, but I am unsure whether to send them past it or tell them to turn before it.
 
-**BASAVARAJ:** You know the route when you're walking it. Explaining it is a different thing.
+**BASAVARAJ:** You know the route when you're walking it. Explaining it is different.
 
 He asks me to imagine the person standing on the main road, unable to see the tea stall. I try again. I describe the shopfront, the turning and the gate. I give too many details and lose the direction halfway through.
 
@@ -1008,7 +992,7 @@ I say the bakery sign.
 
 **BASAVARAJ:** Good. Start there. One landmark they can see, then the next turn. Don't give them every wall and every gate. They'll be looking at the road, not trying to remember your whole speech.
 
-He sketches a simpler line on the back of the receipt: the bakery, the turn, the grandparents' lane and a small mark for the gate.
+He sketches a simpler line on the receipt: the bakery, the turn, my grandparents' lane and a small mark for the gate.
 
 **BASAVARAJ:** If they reach the bakery, they can ask again. You don't have to guide them all the way from here.
 
@@ -1018,7 +1002,7 @@ I look at the drawing. It is almost embarrassingly simple. I had been trying to 
 
 **BASAVARAJ:** That's common. We give directions from inside our own head. The other person is standing somewhere else.
 
-He offers me the sketch. I take it, fold it once and put it in my pocket. It is not a test of whether I have learned the town; it is just a useful reminder for the next time someone asks.
+He offers me the sketch. I take it, fold it once and put it in my pocket. It is not a test of whether I have learned the town; it is a useful reminder for the next time someone asks.
 
 The conversation moves away from directions. Basavaraj asks whether I have found a place in town where I like to pause. I mention the tea stall, though I have not decided whether I prefer the morning or evening crowd. He says the tea is good when the kettle has just been filled, but the stall gets noisy once the school traffic passes. He prefers the quieter stretch before the next rush.
 
@@ -1030,7 +1014,6 @@ The town is beginning to feel less like a map I have to memorise and more like a
 
 **Continuity and consequence:** The chosen response may be recalled if Candy later asks for directions, but it must not unlock or block destinations. Basavaraj's receipt sketch is an optional keepsake, not a required inventory item. Basavaraj is present only in the Tuesday-morning tea-stall window; do not reuse this conversation as proof that he is available at another time.
 
----
 
 ## C2-17 — A photograph can wait
 
