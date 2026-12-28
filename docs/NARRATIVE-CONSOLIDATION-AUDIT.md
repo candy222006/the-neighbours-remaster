@@ -926,3 +926,8 @@ The route counter now skips the complete conditional first-meeting recovery para
 ## Kabir first-meeting / C2-07 bridge correction — 28 December 2026
 
 The schedule audit corrected a misleading label in the recovery matrix: C2-07 / `c2-kabir-bridge` is a later optional callback available from week three onward, after Kabir's first meeting. It is not the first meeting. The earlier Saturday-afternoon first-meeting event is separate; if missed, the required C2-20 screenplay scene introduces Kabir. C2-20 must remain reachable as a mainline recovery, while C2-07 remains optional and must not suppress C2-12's Saturday 27 June afternoon review.
+
+
+## Verified Chapter Two route count — 28 December 2026
+
+Verify game run **#2681** passed on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`. The route counter reports **55,461 shortest / 55,516 representative / 55,600 longest** player-facing words across 40 required entries and seven major choices. The count includes C2-62, the consolidated C2-48 scene and the attended-only C2-28/C2-43/C2-47 callbacks; it excludes C2-41/C2-63, complete first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes. Full attendance/full cast are assumed. This is not a typical route or measured runtime. The shortest path remains 16,539 words below the 72,000-word minimum.
