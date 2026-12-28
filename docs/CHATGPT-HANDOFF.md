@@ -2614,3 +2614,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - No destination gating, new choice, NPC, location, schedule, flag, task or system was introduced. Basavaraj remains available only in the existing Tuesday-morning window.
 - Screenplay commit: `96bd6500d1ecff950b2fd2632c2a7a781e6f6686`. Exact-head CI and parser recount are pending; do not use the older route count as current.
 - Continue Chapter Two only. No Chapter Three, Mira-owned systems review, merge, rebase or APK work.
+
+
+## Latest screenplay checkpoint — 28 December 2026 (C2-20)
+
+- Consolidated C2-20, Kabir's model-town scene, removing repeated iterations and explanations around the bus turn, open patch and model-versus-real-road distinction.
+- Preserved the key progression: Kabir tests the road, adds a paper pedestrian, finds room for both uses, distinguishes deliberate blank space from unfinished work, and leaves a possible new building loose. Kiran asks questions without taking ownership.
+- First-meeting recovery and the Wednesday-evening Shetty-home window are unchanged. No new choice, cast, location, schedule, flag, task, system or route gate.
+- Screenplay commit: `c11b8cf808545701e26257431eff68db23a05776`. Exact-head CI/parser verification pending; previous route estimates remain withdrawn.
+- Continue Chapter Two only. No Chapter Three, Mira-owned systems review, merge, rebase or APK work.
