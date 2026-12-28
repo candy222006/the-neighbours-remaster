@@ -30,5 +30,6 @@ test('character staging has responsive idle motion and reduced-motion fallback',
   assert.match(styles, /@keyframes menu-neighbour-breathe/);
   assert.match(styles, /@media\(max-width:700px\)/);
   assert.match(styles, /@media\(max-width:430px\)/);
+  assert.match(styles, /@media\(max-width:700px\)[\s\S]*?\.title-character-stage\{display:none\}/);
   assert.match(styles, /@media\(prefers-reduced-motion:reduce\)[\s\S]*?\.menu-character-card,\.title-character-frame>img\{animation:none!important\}/);
 });
