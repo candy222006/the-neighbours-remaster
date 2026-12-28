@@ -905,3 +905,12 @@ A full read of C2-48 found that the rehearsal problem, the group's different lis
 ## Chapter Two route recount after C2-48 consolidation — 28 December 2026
 
 A fresh application of the current selected-path counter to the consolidated master screenplay gives **55,375 shortest / 55,413 representative / 55,498 longest words** across 40 required entries and seven major choices. It includes C2-62 and the revised C2-48, counts C2-28 afternoon only, and excludes C2-41/C2-63, first-meeting recovery alternatives, author/continuity notes and everyday-activity outcomes. The full-attendance/full-cast assumptions remain; these are selected-path text estimates, not a typical route or measured runtime. The shortest estimate remains 16,625 words below the 72,000-word lower target.
+
+
+## Chapter Two choice-payoff callbacks — 28 December 2026
+
+C2-43 now has an attended-only callback in C2-22. Isha's notice reflects the exact wording emphasis Candy and Devika selected: exception visibility, separating the temporary trial from future maintenance, concise but complete wording, or a task-based idea kept strictly for a possible later discussion. If C2-43 was missed, the notice remains self-contained.
+
+C2-47 now has an attended-only callback in C2-14. Candy's closing reflection follows Meera's actual response to the third print: private retention, a tested but rejected crop, a natural-opportunity-only permission question, or waiting on the sequence while retaining the possibility of a smaller selection. If C2-47 was missed, no specific decision is attributed to Meera.
+
+These are payoff and continuity improvements to two of the seven existing major choices. They add no new choice, flag, NPC, location, schedule, consent status, publication commitment or Candy responsibility. The route counter and its test now select each callback using the matching C2-43/C2-47 branch index; the selected-path count must be refreshed against the exact current screenplay.
