@@ -58,12 +58,16 @@ export function getTownLocationDescription(locationId: LocationId, flags: readon
     lane: [
       { flag: 'personal-lane-doorstep-gardens', detail: 'You have noticed the little gardens and pots along the verandas before; the lane’s small green corners are becoming familiar.' },
       { flag: 'personal-lane-rain-tree-shade', detail: 'You have paused beneath the rain tree and learned how its broad canopy breaks the light across the paving.' },
-      { flag: 'personal-lane-everyday-rhythm', detail: 'The shaded bend feels familiar now: a gate opening, footsteps passing and the quiet rhythm of neighbours going about their day.' }
+      { flag: 'personal-lane-everyday-rhythm', detail: 'The shaded bend feels familiar now: a gate opening, footsteps passing and the quiet rhythm of neighbours going about their day.' },
+      { flag: 'personal-walk-lane-long-loop', detail: 'You have taken the longer loop past the older houses before; the freshly painted gates, repaired bicycle and shaded verandas are familiar landmarks now.' },
+      { flag: 'personal-walk-lane-present', detail: 'You have walked this stretch with your phone tucked away, noticing the delivery scooter, voices across gates and the warm patch of road where a dog likes to rest.' }
     ],
     'green-path': [
       { flag: 'personal-green-path-waterline', detail: 'You have followed the water channel around its bend before; the stones and little caught leaves are familiar now.' },
       { flag: 'personal-green-path-canopy', detail: 'You have spent time beneath the larger trees, and know the small gaps where the sky shows through the canopy.' },
-      { flag: 'personal-green-path-footbridge', detail: 'The footbridge has become a familiar pause on your walks, an easy place to stop before turning back.' }
+      { flag: 'personal-green-path-footbridge', detail: 'The footbridge has become a familiar pause on your walks, an easy place to stop before turning back.' },
+      { flag: 'personal-walk-green-channel', detail: 'You have followed the water channel beyond the trees before and remember where the path opens up again.' },
+      { flag: 'personal-walk-green-pause', detail: 'You have stopped here to watch the light shift through the leaves and across the water, taking a quiet pause without needing a destination.' }
     ],
     square: [
       { flag: 'personal-square-noticeboard', detail: 'You have read the community notices here before, so the noticeboard feels like a familiar source of small neighbourhood updates.' },
@@ -73,7 +77,9 @@ export function getTownLocationDescription(locationId: LocationId, flags: readon
     lake: [
       { flag: 'personal-lakeside-reeds', detail: 'You have followed the reed line along the bank before and know where the birds sometimes move between the stems.' },
       { flag: 'personal-lakeside-reflections', detail: 'You have stopped to watch the reflections here, noticing how the trees change shape with every small ripple.' },
-      { flag: 'personal-lakeside-pause', detail: 'The bank has become a familiar place to sit for a quiet pause before heading back.' }
+      { flag: 'personal-lakeside-pause', detail: 'The bank has become a familiar place to sit for a quiet pause before heading back.' },
+      { flag: 'personal-walk-lake-long', detail: 'You have walked farther along the bank before, past the usual turning point where the breeze picks up near the reeds.' },
+      { flag: 'personal-walk-lake-pause', detail: 'You have sat beside this stretch of water before, watching the small movements on its surface before returning to the path.' }
     ]
   };
   const rememberedDetails = (details[locationId] ?? [])
