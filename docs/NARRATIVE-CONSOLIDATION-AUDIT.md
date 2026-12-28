@@ -1037,3 +1037,12 @@ Verify game run **#2808** passed on route-bearing screenplay commit `b40ef022132
 - C2-57 repeated the cupboard/fan exchange after already having completed it earlier in the same call. Removed the second version and its repeated call-stage housekeeping; the first exchange and the later emotional conversation about missing family remain.
 - C2-46 was checked against the current scene, route matrix and consolidation audit: it is Ananya's client-room follow-through from C2-51, followed by a brief personal exchange about Candy's own room. It is not a shared-square scene and creates no design task or flag. No relabelling was needed in the current matrix/audit references.
 - No choice, scene window, cast member, location, flag, schedule, system or Candy responsibility changed. Route recount and exact-head verification are pending.
+
+
+## C2-54 bakery-craft repetition pass — 28 December 2026
+
+- Removed a second general explanation of Kavya's sales notes and uncertain demand; the earlier customer interaction and smaller-batch decision already establish that point.
+- Combined two descriptions of the same bun inspection into one action beat while retaining Kavya's own quality check and the line about the next batch needing slightly less time.
+- Removed a repeated explanation of how the timer cannot determine dough readiness; retained the rain-specific observation, the one-change-at-a-time principle and the customer's choice to wait or leave.
+- Removed a second summary of the smaller-batch decision before the rain interruption. The scene still contains its four distinct beats: demand uncertainty, a customer boundary, baking judgement and a monsoon adjustment.
+- No choice, scene window, cast, location, flag, schedule, system or Candy responsibility changed. Recount and exact-head verification remain pending.
