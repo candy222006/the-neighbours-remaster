@@ -1778,6 +1778,26 @@ Before I leave, he notices a slower game lower down the menu. He has kept it out
 
 He opens it. The title music is quiet beneath the fan. I stay for a few minutes, asking one question about the opening scene. He gives me the short version and returns to playing. The silence between questions is comfortable.
 
+After a while, he asks whether I play much myself. I tell him I used to spend years on one mobile game. I stopped recently, partly because it had become something I opened out of habit even on days when I wasn't enjoying it.
+
+**ROHAN:** Do you miss it?
+
+I think about that. I miss knowing exactly what I was doing when I opened it. I don't miss feeling that I had to keep playing just because I had played for so long.
+
+**CANDY:** Maybe I miss the routine more than the game.
+
+Rohan nods. He says he has a few games he keeps installed because he likes the idea of returning to them, even when he rarely does. Sometimes he scrolls through the library longer than he plays anything.
+
+**ROHAN:** I think I do that when I want to play but don't want to commit to a whole evening.
+
+I tell him that sounds familiar. He asks whether I prefer mobile games or a controller. I say it depends on the game, though I am more used to playing on a phone. He hands me the controller again, not to start another round, just to show me the menu and let me move through it at my own pace.
+
+We look at a few titles without choosing one. Rohan points out which ones are easy to pick up and which ones expect you to remember a lot before you can enjoy them. I tell him I usually decide whether a game is worth learning by whether I want to return to it after the first session.
+
+**ROHAN:** That's probably a better test than how many hours you've already put in.
+
+He says it without turning my answer into a rule. The game stays open on the screen while we talk about how quickly something familiar can become an obligation. Neither of us decides that we need to find a replacement for the game I stopped playing. The conversation is enough for now.
+
 When I stand, he pauses the game.
 
 **ROHAN:** Thanks for not making me plan another plan.
