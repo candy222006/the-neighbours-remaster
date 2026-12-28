@@ -2254,3 +2254,18 @@ The new regression test has been added but the Node test runner, story/relations
 ## C2-57 date-relative dialogue correction — 29 December 2026
 
 After reconciling the playable-order map, a second stale detail became visible: Nandini's line still said Candy had been there "nearly two weeks", although C2-57 is Tuesday 30 June and the chapter begins Monday 15 June. Changed it to "just over two weeks" and added a regression assertion. Exact-source route parser rerun against screenplay blob 56dbd3837809f14bca5ebc06e003455518d99f6e and parser blob 4d1823751fe5b95c40c0681098b1a6af5009aa7e: **72,234 shortest / 72,285 representative / 72,436 longest**. The one-word increase is the only player-facing route-count delta from the previous exact-source run. Isolated V8 execution only; Node tests, story validation, typecheck, build, CI and timed playthrough remain unrun.
+
+
+## Third-week schedule and priority reconciliation — 29 December 2026
+
+A follow-up audit against the live Chapter Two character-event windows found several third-week screenplay scenes assigned to occupied or unavailable periods. The screenplay now respects the established schedules and priorities:
+- C2-69 is Tuesday 30 June night at Nayak home, after Tara's Tuesday-evening café window and outside her Monday/Wednesday/Thursday-afternoon Chapter Two message windows. C2-57 remains Tuesday evening, so the two do not collide.
+- C2-83 is Wednesday 1 July evening at Meera's home, within her Monday/Wednesday/Friday-evening home window. It is gated on the existing `met-meera` and `c2-meera-photo-essay-complete` flags; if the first-meeting/photo-essay event is pending, that event takes priority and C2-83 plus its closing callback are omitted.
+- C2-68 remains Saturday 4 July afternoon, after Isha's existing Saturday-morning print-test window; its first-meeting recovery is retained.
+- C2-75 moves to Monday 29 June morning, clear of Ajja's Thursday-morning home event. C2-82 moves to Sunday 5 July night, after Ajji's existing Sunday-evening home event.
+- C2-80 moves to Monday 29 June evening, within Kiran's Monday/Wednesday/Friday home window, and is available only after the existing `c2-kiran-repair-complete` event. If that higher-priority event remains pending, it runs first and C2-80 plus its closing callback are omitted.
+- C2-64 moves to Wednesday 1 July night; C2-72 moves to Thursday 2 July evening; C2-77 remains Thursday afternoon; C2-81 and C2-78 remain Friday morning/afternoon; C2-70/C2-68/C2-73 occupy Saturday morning/afternoon/evening; C2-79/C2-71/C2-82 occupy Sunday morning/afternoon/night.
+
+The route-counter author-note filter now excludes every `**Continuity...:**` heading, including the newly used `Continuity and availability` label. Before this fix, those author-only gates were incorrectly counted as player-facing prose. Exact-source parser rerun in isolated V8 against screenplay blob `b40eca548e07b8f1ae62fc39240796b841e682a6` and parser blob `7015a35831fe7a62a896585996c822946033cf78`: **72,234 shortest / 72,285 representative / 72,436 longest** across 61 required entries and seven major choices. The 21 third-week windows match their scene headers; all 21 have attendance-gated C2-14 callbacks. This remains a full-attendance selected-path estimate, not measured playtime or proof of runtime integration.
+
+Regression tests now cover the corrected chronology, date-relative family dialogue, third-week availability gates and continuity-heading exclusions. They have been added but not run with Node. No GitHub Actions runs exist for the current head; story validation, typecheck, build and timed playthrough remain unverified. Chapter Two only; no runtime/system edits, Chapter Three, Mira systems review, merge/rebase or APK work.
