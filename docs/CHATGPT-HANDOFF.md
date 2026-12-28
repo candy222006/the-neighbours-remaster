@@ -1,3 +1,23 @@
+## Current handoff override — 29 December 2026 (Phase 6 implementation accepted; Phase 7 technical handoff)
+
+- **Merged handoff PR #381:** [Update Phase 6 technical handoff](https://github.com/candy222006/the-neighbours-remaster/pull/381), squash merge `f9fb0cbb109b96311e2e32d6b292a346669f605d`. Exact-head Verify run #3141 passed story/relationship validation, the complete automated test suite, TypeScript checking and production build on `8c82501bf57022ee17e0c0c17bb848373170395e`.
+- **Phase 6 acceptance:** implementation scope is complete on current main. Source/test coverage includes:
+  - Daily activity availability, location/day/period gates, one-period advancement, rejected-action safety and calendar reconciliation (`tests/objectives-daily-activity.test.mjs`, `tests/objectives.test.mjs`).
+  - Wallet, stock, inventory and cooking outcomes (`tests/economy-interactions.test.mjs`, `tests/kitchen-cooking.test.mjs`, plus shop-specific suites).
+  - Sleep/day rollover and optional private-routine recovery/familiarity (`tests/sleep.test.mjs`, `tests/private-time.test.mjs`).
+  - Household pet routines and optional interactions (`tests/pets.test.mjs`).
+  - Game/course-specific progression rather than a redundant universal XP layer (`tests/learning.test.mjs`, `tests/harbour-days.test.mjs`, `tests/last-stand.test.mjs`, `tests/computer-adventure.test.mjs`).
+  - Hobbies, outdoor activities, social presence, shopping and place loops (`tests/lane-activity-loop.test.mjs`, `tests/outdoor-activity-loop.test.mjs`, `tests/lakeside-activity-loop.test.mjs`, `tests/town-square-activity-loop.test.mjs`, ambient-social, wardrobe and business suites).
+  - Save-slot migration and retained activity state (`tests/save-slots.test.mjs`, activity-specific normalization/retention tests).
+  - Later technical feedback for player-caused outcomes: lane clean-up (#372), cooking (#373), computer/gaming (#374), outdoor activity imprints (#375), plant care (#376), and family-call Recent Calls continuity (#380).
+- **Limitations:** the automated suite and production build passed; no manual playthrough or Android-device acceptance is claimed. Candy's first full playthrough remains reserved for the completed Android build.
+- **Scope corrections:** #378 (generic RPG XP/attributes) and #379 (extra invitation/objective content) were closed unmerged. Do not revive them. Phase 6 did not need another progression layer or speculative activity objectives.
+- **Next step for Mira — Phase 7 technical readiness:** prepare the technical integration contract for Avi's campaign work using existing interfaces only. Relevant boundaries are: story choice/flag resolution (`getAvailableChoices`, `applyChoiceEffects`); authored scene presence (`getTownPresence`); free-roam day/period/location and resident schedules (`WorldState`, `peopleAt`, `allScheduledPeople`); optional invitation lifecycle (`getObjectiveStatus`, `transitionObjective`, `getScheduledObjectivesForDay`); neighbour-home access/visit lifecycle; shared social-memory rules; and journal/save retention. Map required inputs, outputs and regression cases, but do not edit story files, dialogue, beat IDs, character arcs, character assets or campaign decisions. Wait for Avi's authored requirements/integration window before implementing story-specific changes.
+- **Completion condition for the readiness task:** a concise interface-and-regression checklist is recorded for Avi; no authored narrative is changed; integration work begins only against Avi-approved story requirements.
+- **Boundaries:** no character art/assets, audio, puzzle/board/card games or Android packaging before their roadmap phase. Continue planned work without broad audit loops.
+
+---
+
 ## Current handoff override — 29 December 2026 (Phase 6 family-call history continuity merged)
 
 - **Merged PR #380:** [Show daily family calls in Recent Calls](https://github.com/candy222006/the-neighbours-remaster/pull/380), squash merge `d4a17b4e516bb80f83df32fe0354f401a985ea90`. Exact-head Verify run #3139 passed on `bc83ff5cbf9ba2f7de405b677086192c4d03bbd7`: story/relationship validation, automated tests, TypeScript checking and production build succeeded; no unresolved review threads.
