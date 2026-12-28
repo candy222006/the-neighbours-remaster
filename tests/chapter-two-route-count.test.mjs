@@ -32,7 +32,7 @@ test("Chapter Two route counter covers the required route and seven major choice
       assert.ok(!requiredIds.includes(optionalId), optionalId + " must remain outside the required route");
     }
     for (const route of ["shortest", "representative", "longest"]) {
-      for (const [key, count] of [["c201", 3], ["c212", 4], ["c228", 4], ["c243", 4], ["c247", 4], ["c258", 4], ["c260", 4], ["c257Prologue", 4]]) {
+      for (const [key, count] of [["c201", 3], ["c212", 4], ["c228", 4], ["c243", 4], ["c247", 4], ["c258", 4], ["c260", 4], ["c257Prologue", 3]]) {
         assert.ok(Number.isInteger(state[route].selected[key]), key + " must have a selected branch index");
         assert.ok(state[route].selected[key] >= 0 && state[route].selected[key] < count, key + " branch index is out of range");
       }
