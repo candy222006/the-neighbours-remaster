@@ -2151,3 +2151,13 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - Latest screenplay commit: `dc3ba7732e9d9946c4c355a708eff513c6243d88`. Verify game #2619 is queued/running on that exact head; no pass is claimed yet. Verify #2618 is still running on the preceding documentation head.
 - Last confirmed route count remains 54,793 / 54,831 / 54,916 from #2614, before the Kavya addition. Refresh parser output from #2619 before publishing a new count.
 - Continue Chapter Two only. Preserve seven major choices, current scene windows and character boundaries. Do not start Chapter Three, review systems, coordinate with Mira unless she communicates first, or merge/rebase PR #283 during this story pass.
+
+
+## Latest verified handoff — 28 December 2026 (Verify #2619–#2622)
+
+- **PR #283:** open, draft and unmerged. Latest checked branch head before this handoff update: `337a60b45e1f0398b4366b8ecac45a4064aa8e09`.
+- **Exact-head CI:** Verify game #2619 passed on screenplay commit `dc3ba7732e9d9946c4c355a708eff513c6243d88`; #2620 passed on handoff-only commit `745c54533b326490e709c0c2fda691b3ed06637c`; #2621 passed on route-matrix commit `61950167c01ccf62da3e6ec5816629cf4fb82a5c`; and #2622 passed on the latest checked head `337a60b45e1f0398b4366b8ecac45a4064aa8e09`. Each run completed both **Validate story and relationships** and **Type-check and build** successfully.
+- **Route parser output from #2619:** **55,159 shortest / 55,197 representative / 55,282 longest** player-facing words, under full-attendance/full-cast selected-path assumptions. This includes the C2-54 Kavya craft expansion. It is not a typical-playthrough total or measured runtime.
+- **Target gap:** shortest route remains **16,841 words** below the 72,000-word minimum. The approved 72,000–86,400-word Chapter Two target remains unmet. No timed story-only playthrough exists, so no 5–6 hour runtime claim is made.
+- **Recent narrative work:** C2-37 Tara collaborative authorship, C2-24 child-led square play and C2-54 Kavya's baking craft. These remain inside existing scenes; no new NPCs, locations, schedules, player choices, flags, tasks, systems or Candy responsibilities.
+- **Next:** continue Chapter Two only, one chapter at a time. Preserve seven major choices, resident-presence/knowledge gates, optional-scene status, schedules and responsibility boundaries. Do not pad, start Chapter Three, review systems, coordinate with Mira unless she communicates first, merge/rebase, or claim APK/runtime validation.
