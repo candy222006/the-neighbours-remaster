@@ -631,7 +631,7 @@
 .home-object-detail h3{margin:7px 0;color:#f0d2a9;font:21px Georgia,serif}
 .home-object-detail p{margin:0;color:#d0cabc;font:13px/1.65 Georgia,serif}
 .home-hotspot-actions{display:grid;gap:8px;margin-top:15px}
-.home-hotspot-actions button{padding:11px;border:1px solid #d5b58a88;background:#d5b58a12;color:#f1d7b5;font-size:9px;font-weight:800;letter-spacing:.1em;text-align:left}
+.home-hotspot-actions button{padding:11px;border:1px solid #d5b58a88;background:#d5b58a12;color:#f1d7b5;font-size:9px;font-weight:800;letter-spacing:.1em;text-align:left}.home-hotspot-actions button:disabled{opacity:.42;cursor:not-allowed}
 .home-exploration-card>footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding-top:13px;border-top:1px solid #ffffff20;color:#9eaa9d;font-size:8px;font-weight:800;letter-spacing:.12em}
 .home-exploration-card>footer button{padding:9px 12px;border:1px solid #ffffff2b;background:transparent;color:#d8cbb8;font-size:8px;font-weight:800;letter-spacing:.1em}
 @media(max-width:760px){.home-room-layout{grid-template-columns:1fr}.home-room-art{min-height:300px}.home-room-info{padding:13px}.home-exploration-card{max-height:95%}.home-exploration-card>footer{align-items:flex-start;flex-direction:column}}
