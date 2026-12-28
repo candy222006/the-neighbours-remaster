@@ -1,3 +1,11 @@
+## Route counter regex correction — 29 December 2026
+
+Source inspection found double-escaped digit and whitespace tokens in the attendance/missed-scene filtering expressions of `scripts/count-chapter-two-route.mjs`. Corrected the patterns and added a regression test for the exact source escapes.
+
+All current route totals and the five-hour completion claim are withdrawn until the corrected counter and test suite execute on the exact head. No route count or runtime is currently verified.
+
+---
+
 ## C2-84 Ajji dialogue attendance gate — 29 December 2026
 
 The book's physical location already varied correctly in C2-84: drawer if C2-62 was attended, bag if missed. Ajji's next line still referred unconditionally to the drawer. It now uses the drawer remark only on the attended-C2-62 path; if C2-62 was missed, she uses a location-neutral line. Added a regression assertion. The full-attendance dialogue is unchanged after the parser strips the attendance prefix, so no selected-path word-count delta.
