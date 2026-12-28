@@ -177,7 +177,7 @@ Rohan's game-night idea can lead to a second gathering with a different group dy
 
 ### Tara — ambition and collaboration
 
-Tara's music-group thread should show the aftermath of rehearsal, not only the performance. She has to communicate a change, accept that another member has a useful idea, and decide what kind of contribution she wants to make. Candy can be supportive or honestly unconvinced; she should not need his approval to continue.
+Tara's music-group thread should show the aftermath of rehearsal, not only the performance. She has to communicate a change, accept that another member has a useful idea, and decide what kind of contribution she wants to make. In C2-48 she tests two versions with Candy as an outside listener, catches herself treating feedback as a competition, and takes one precise question to the group rather than asking them to approve a finished answer. C2-37 shows what the group actually hears and tries. Candy can be supportive or honestly unconvinced; she should not need his approval to continue.
 
 ### Ajja and Ajji — lives that are not only family service
 
