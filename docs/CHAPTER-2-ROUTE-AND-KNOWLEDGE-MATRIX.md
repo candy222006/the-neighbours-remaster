@@ -2,6 +2,20 @@
 
 ## Exact selected-route recount — 28 December 2026
 
+The route counter now covers **61 required Chapter Two screenplay entries**, including the twenty-one new scenes C2-64–C2-84. It selects one branch at each of the seven major choices and matches C2-66/C2-71 follow-through outcomes to the same C2-28 choice selected earlier. Full-attendance callback paragraphs are included; author-only recovery/fallback text and conditional markers are excluded.
+
+- **Shortest:** 72,319 words — approximately **5 h 1 min** at 240 WPM.
+- **Representative:** 72,370 words — approximately **5 h 2 min**.
+- **Longest:** 72,521 words — approximately **5 h 2 min**.
+- The shortest route clears the approved 72,000-word lower bound by **319 words**. The 5-hour minimum is met; the route remains below the 6-hour upper end.
+- Exclusions: 18 first-meeting recovery blocks / 1,037 author-only words; one C2-12 household-memory catalogue / 40 words; the C2-22 Candy-only presence fallback / 340 words; optional C2-04/C2-13/C2-41/C2-63 and C2-28 morning. Seven major choices remain.
+- This is a selected-path word-count estimate under full-attendance/full-cast assumptions, not measured runtime or proof that all screenplay entries are integrated into the current Android build. The exact committed counter logic was evaluated against the exact screenplay snapshot; GitHub CI and the Node test suite have not been run.
+
+The screenplay's date boundary is Monday 6 July. Runtime date-boundary integration remains with Mira for the later systems-integration phase; Avi has not modified Mira-owned runtime files.
+
+
+## Exact selected-route recount — 28 December 2026
+
 The route counter now includes all **60 required Chapter Two screenplay entries** and matches C2-66/C2-71's four follow-through outcomes to the same C2-28 choice selected earlier. It strips first-meeting recovery blocks, author-only fallback instructions and conditional markers, and counts the full-attendance version of named resident appearances.
 
 - **Shortest:** 68,385 words
@@ -122,7 +136,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Sat 4 Jul, afternoon | C2-80 | Shetty home; Candy and Kiran | The paving report is acknowledged but not assessed; no repair or professional conclusion is invented. |
 | Sun 5 Jul, morning | C2-79 | Corner Café; Candy and known/present Ananya, Meera and Devika | Casual social moment outside the square project; each neighbour retains her own plans. |\n| Fri 3 Jul, morning | C2-81 | Nayak home; Sandeep and Candy | Sandeep adjusts a delayed delivery schedule responsibly; no unsafe pressure or player task. |
 | Sun 5 Jul, evening | C2-82 | Grandparents' veranda; Candy, Ajja and Ajji | Quiet family pause before the date boundary; no farewell or stay-length decision. |
-| Thu 2 Jul, evening | C2-83 | Meera's home; Candy and Meera | Meera chooses to keep her personal photo essay private and unfinished for now; no publication or romance milestone. |\n| After Sun 5 Jul | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge, including the C2-64 outage memory only if Candy attended it. |
+| Thu 2 Jul, evening | C2-83 | Meera's home; Candy and Meera | Meera chooses to keep her personal photo essay private and unfinished for now; no publication or romance milestone. |\n| Mon 6 Jul, morning | C2-84 | Candy's room; Candy, Ajja and Ajji nearby | Candy moves the book from drawer to shelf; a small personal follow-through, not a stay-length decision. |\n| Mon 6 Jul, evening | C2-14 | First-person date-boundary transition | Close the three-week slice using only recorded knowledge and attendance-gated memories. |
 
 **C2-04 optional window:** prefer Wednesday 17 June evening at the grandparents' home. Tuesday 16 June evening is already assigned to C2-56 and Friday 19 June evening to C2-48; those windows should not be displaced. Keep the plant-sharing scene optional; do not count it as a mandatory main-story scene.
 
