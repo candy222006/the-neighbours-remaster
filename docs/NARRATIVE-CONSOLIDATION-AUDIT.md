@@ -1227,3 +1227,10 @@ Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047
 
 - C2-29: 1,047; C2-25: 1,240; C2-46: 729; C2-52: 794; C2-23/C2-24: 2,340; C2-26: 994; C2-36: 1,641; C2-37: 650; C2-28: 1,251; C2-32: 1,431.
 - **Total: 12,117 characters** removed across eleven scenes/scene entries.
+
+
+## Latest route-bearing verification — 28 December 2026
+
+- Verify game **#2962 passed** on commit `ebf2bee28fee0b5dbecc5db9e26ce1da5d23ede6`, which includes screenplay head `e9b188236c4b956740addaaf0622f4608d27cd54`: story/relationship validation, **736/736 tests**, TypeScript and Vite production build passed.
+- Route parser: **51,823 shortest / 51,884 representative / 52,011 longest** across 40 required entries and seven major choices. Exclusions: 15 first-meeting recovery blocks / 866 words; one household-memory catalogue / 40 words; C2-22 presence fallback / 340 words; optional C2-41/C2-63 and author/continuity text. Full-attendance/full-cast selected-path estimate, not measured playtime. At 240 WPM the shortest is about 3 h 36 min, still 20,177 words below the 72,000-word lower target.
+- Repetition consolidated across eleven scenes/entries: **12,117 characters**. The route structure and seven major choices are unchanged.
