@@ -1,3 +1,15 @@
+## C2-32 / C2-50 / C2-60 expansion audit — 28 December 2026
+
+Reviewed the complete current screenplay sections and their adjacent callbacks. No new prose was justified:
+
+- C2-32's household seat adjustment, Ajja/Ajji's differing travel memories and radio exchange are distinct from C2-62's Candy-specific childhood book memory.
+- C2-50 gives Ajji an independent market outing through concrete purchasing decisions and established vendor relationships; further exchanges would repeat the same point.
+- C2-60 completes Isha's personal design beat without conflating it with C2-49's prototype or C2-22's public notice. Deepa and Candy provide feedback without taking authorship; the Tara message remains a friendship callback.
+
+No screenplay or runtime changes. Chapter Two's selected-path length target remains unmet; the audit deliberately avoids padding. Exact-head parser and CI verification remain pending.
+
+---
+
 ## C2-62 family-midpoint memory beat — 28 December 2026
 
 Added a brief shared childhood memory after Candy puts his book in the drawer. Ajji remembers that he used to bring a book on visits but leave it packed until the last evening; Ajja remembers Candy telling him the ending on the way home. The memory gives the present-day act of unpacking one small, personal echo without turning the grandparents' reassurance into another explanation. It preserves the scene's central boundary: Candy can settle into the house at his own pace without promising to stay or becoming responsible for the household.
