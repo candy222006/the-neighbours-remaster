@@ -1,6 +1,3 @@
-import type { LocationId } from '../story/types';
-import type { VisiblePerson } from './daily-loop';
-
 export type PublicPlaceCrowdLevel = 'QUIET' | 'STEADY' | 'BUSY';
 export type PublicPlaceCrowdSummary = {
   level: PublicPlaceCrowdLevel;
@@ -8,7 +5,7 @@ export type PublicPlaceCrowdSummary = {
   label: string;
 };
 
-const PUBLIC_BUSINESSES = new Set<LocationId>([
+const PUBLIC_BUSINESSES = new Set<string>([
   'provision', 'tea', 'bakery', 'pharmacy', 'market', 'cafe',
   'clothing-store', 'boutique', 'barber-shop', 'boathouse'
 ]);
@@ -20,9 +17,9 @@ const PUBLIC_BUSINESSES = new Set<LocationId>([
  */
 export function getPublicPlaceCrowdSummary(
   locationId: string,
-  people: readonly Pick<VisiblePerson, 'locationId' | 'status'>[]
+  people: readonly { locationId: string; status: string }[]
 ): PublicPlaceCrowdSummary | null {
-  if (!PUBLIC_BUSINESSES.has(locationId as LocationId)) return null;
+  if (!PUBLIC_BUSINESSES.has(locationId)) return null;
   const count = people.filter(person =>
     person.locationId === locationId && (person.status === 'around' || person.status === 'busy')
   ).length;
