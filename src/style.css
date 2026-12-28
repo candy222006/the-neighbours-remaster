@@ -1539,3 +1539,49 @@
 .phone-player-message-composer{display:grid;gap:7px;margin:12px 0;padding:11px;border:1px solid #9da98e66;background:#f3f0e6}
 .phone-player-message-composer>label{color:#4f614b;font-size:10px;font-weight:900;letter-spacing:.06em}
 .phone-player-message-composer textarea{width:100%;min-height:58px;resize:vertical;padding:8px;border:1px solid #b6b9a8;background:#fffdf7;color:#384336;font:12px/1.45 Georgia,serif}
+
+/* Tidebound Trail: offline top-down coastal adventure inside the computer arcade. */
+.computer-arcade-library,.tidebound-library{display:grid;gap:16px;padding:clamp(12px,2vw,22px);color:#263a36}
+.computer-arcade-heading small,.tidebound-heading small,.tidebound-game-top small{color:#73806b;font-size:9px;font-weight:900;letter-spacing:.14em}
+.computer-arcade-heading h3,.tidebound-heading h3,.tidebound-game-top h3{margin:5px 0;font-family:Georgia,serif;font-size:clamp(22px,3vw,32px)}
+.computer-arcade-heading p,.tidebound-heading p{max-width:620px;color:#667266;font-size:12px;line-height:1.5}
+.computer-arcade-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.computer-arcade-card{display:grid;align-content:start;gap:9px;padding:18px;border:1px solid #9da98e;background:#f0eddf}
+.computer-arcade-tag{color:#73806b;font-size:9px;font-weight:900;letter-spacing:.12em}
+.computer-arcade-card h4{margin:0;color:#2e4037;font-family:Georgia,serif;font-size:21px}
+.computer-arcade-card p{margin:0;color:#687366;font-size:12px;line-height:1.5}
+.computer-arcade-progress{font-size:10px!important;font-weight:800;letter-spacing:.04em}
+.computer-arcade-card button,.tidebound-resume,.tidebound-stage-card button,.tidebound-back{min-height:38px;padding:9px 14px;border:1px solid #526b50;background:#526b50;color:#fffdf2;font-size:10px;font-weight:900;letter-spacing:.08em}
+.tidebound-stage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tidebound-stage-card{display:grid;gap:8px;padding:13px;border:1px solid #a8ad98;background:#f1eddf}
+.tidebound-stage-card h4{margin:0;color:#34463a;font-family:Georgia,serif;font-size:15px}
+.tidebound-stage-card p{margin:0;color:#6b7568;font-size:11px;line-height:1.4}
+.tidebound-stage-card small{color:#78816f;font-size:9px;font-weight:900;letter-spacing:.06em}
+.tidebound-stage-card button:disabled{border-color:#b8b9ae;background:#d7d8d0;color:#7c8075}
+.tidebound-progress-line{margin:0;color:#657363;font-size:10px;font-weight:800;letter-spacing:.04em}
+.tidebound-game-shell{display:grid;gap:10px;padding:12px;color:#283b36}
+.tidebound-game-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tidebound-game-top h3{font-size:21px}
+.tidebound-game-actions{display:flex;gap:7px}
+.tidebound-game-actions button{min-height:34px;padding:7px 10px;border:1px solid #7f8e7b;background:#f2eedf;color:#405341;font-size:9px;font-weight:900;letter-spacing:.07em}
+.tidebound-game-hud{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;padding:9px 12px;background:#243c3c;color:#f0e6c8;font-size:10px;font-weight:900;letter-spacing:.06em}
+.tidebound-canvas-wrap{position:relative;width:100%;max-width:800px;margin:0 auto;background:#183b49;overflow:hidden;border:2px solid #697d6c}
+.tidebound-canvas-wrap canvas{display:block;width:100%;height:auto;aspect-ratio:5/3;touch-action:none}
+.tidebound-hint{min-height:18px;margin:0;color:#687667;font-size:11px;text-align:center}
+.tidebound-touch-controls{display:flex;justify-content:center;align-items:center;gap:26px}
+.tidebound-dpad{display:grid;grid-template-columns:repeat(3,42px);grid-template-rows:repeat(2,38px);gap:4px}
+.tidebound-dpad button,.tidebound-dash{border:1px solid #7b8c76;background:#e8e2cf;color:#405343;font-weight:900;touch-action:none;user-select:none}
+.tidebound-dpad button[data-direction="up"]{grid-column:2;grid-row:1}
+.tidebound-dpad button[data-direction="left"]{grid-column:1;grid-row:2}
+.tidebound-dpad button[data-direction="down"]{grid-column:2;grid-row:2}
+.tidebound-dpad button[data-direction="right"]{grid-column:3;grid-row:2}
+.tidebound-dash{min-width:76px;min-height:54px;background:#526b50;color:#fffdf2}
+.tidebound-help{margin:0;color:#78816f;font-size:9px;font-weight:800;letter-spacing:.06em;text-align:center}
+.tidebound-overlay{position:absolute;inset:0;display:grid;place-items:center;background:#10252bd9;padding:18px}
+.tidebound-overlay[hidden]{display:none}
+.tidebound-overlay>div{display:grid;gap:10px;max-width:340px;padding:20px;border:1px solid #d3c18c;background:#f1eddf;text-align:center}
+.tidebound-overlay strong{color:#34463a;font-family:Georgia,serif;font-size:23px}
+.tidebound-overlay p{margin:0;color:#667266;font-size:12px;line-height:1.5}
+.tidebound-overlay button{min-height:38px;border:1px solid #526b50;background:#526b50;color:#fffdf2;font-size:10px;font-weight:900;letter-spacing:.08em}
+.last-stand-new[data-arcade-back]{background:#344d46}
+@media(max-width:620px){.computer-arcade-grid,.tidebound-stage-grid{grid-template-columns:1fr}.tidebound-game-hud{font-size:9px}.tidebound-game-shell{padding:6px}.tidebound-touch-controls{gap:18px}}
