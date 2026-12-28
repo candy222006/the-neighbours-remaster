@@ -1,7 +1,7 @@
 import type { EconomyState } from '../story/types';
 import { performInteraction } from './interactions';
 
-export type CookingIngredient = { itemId: string; quantity: number };
+export type CookingIngredient = { itemId: string; name: string; quantity: number };
 export type CookingRecipe = {
   id: string;
   choiceFlag: string;
@@ -14,19 +14,19 @@ export const COOKING_RECIPES: readonly CookingRecipe[] = [
     id: 'omelette-toast',
     choiceFlag: 'personal-cooking-omelette',
     name: 'Omelette and toast',
-    ingredients: [{ itemId: 'eggs', quantity: 1 }, { itemId: 'bread', quantity: 1 }]
+    ingredients: [{ itemId: 'eggs', name: 'eggs', quantity: 1 }, { itemId: 'bread', name: 'bread', quantity: 1 }]
   },
   {
     id: 'vegetable-upma',
     choiceFlag: 'personal-cooking-upma',
     name: 'Vegetable upma',
-    ingredients: [{ itemId: 'rava', quantity: 1 }, { itemId: 'market-curry-leaves', quantity: 1 }, { itemId: 'market-green-chillies', quantity: 1 }]
+    ingredients: [{ itemId: 'rava', name: 'semolina', quantity: 1 }, { itemId: 'market-curry-leaves', name: 'curry leaves', quantity: 1 }, { itemId: 'market-green-chillies', name: 'green chillies', quantity: 1 }]
   },
   {
     id: 'improvised-vegetable-plate',
     choiceFlag: 'personal-cooking-improvised',
     name: 'Improvised vegetable plate',
-    ingredients: [{ itemId: 'market-spinach', quantity: 1 }, { itemId: 'market-tomatoes', quantity: 1 }]
+    ingredients: [{ itemId: 'market-spinach', name: 'spinach', quantity: 1 }, { itemId: 'market-tomatoes', name: 'tomatoes', quantity: 1 }]
   }
 ];
 
