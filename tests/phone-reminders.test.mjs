@@ -92,7 +92,7 @@ test('calendar, notification centre and reminder controls are wired to persisted
   assert.match(main, /\(!existing && dayIndex < getObjectiveDayIndex\(\)\)/, 'editing an overdue reminder must preserve its original date');
   assert.match(main, /flag\.slice\(0, (flag\.startsWith\('computer-notes:v1:'\) \|\| flag\.startsWith\('computer-files:v1:'\)) \? 50000 : flag\.startsWith\('computer-note:'\) \? 12000 : flag\.startsWith\('phone-reminder:v1:'\) \? 512 : 100\)/, 'save restoration must preserve the extended payload limits');
   assert.match(main, /flag\.startsWith\('phone-reminder:v1:'\) \? 512/, 'reminder records keep their existing extended save limit');
-  assert.match(main, /flag\.startsWith\('computer-notes:v1:'\) \? 50000/, 'the notebook payload is not truncated by the generic flag-length cap');
+  assert.match(main, /flag\.startsWith\('computer-notes:v1:'\) \|\| flag\.startsWith\('computer-files:v1:'\)\) \? 50000/, 'notebook and player-file payloads are not truncated by the generic flag-length cap');
   assert.match(main, /flag\.startsWith\('computer-note:'\) \? 12000/, 'legacy notes survive long enough to migrate');
   assert.match(main, /const retainedFlags = \[\.\.\.rawFlags\.slice\(0, 500\), \.\.\.rawFlags\.filter\(flag => flag\.startsWith\('phone-reminder:v1:'\) \|\| flag\.startsWith\('computer-notes:v1:'\) \|\| flag\.startsWith\('computer-files:v1:'\) \|\| flag\.startsWith\('computer-note:'\)\)\]/, 'reminders and computer notes survive the general flag-count retention cap');
   const dailyStart = main.indexOf('function renderDailyLife(): void');

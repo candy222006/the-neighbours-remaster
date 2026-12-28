@@ -4215,6 +4215,10 @@ function renderComputerFiles(container: HTMLElement): void {
   intro.textContent = 'Documents stored on this computer. Story files appear as you meet people; your own documents stay private and editable.';
   container.append(heading, intro);
   const userFiles = getComputerUserFiles(state.flags);
+  if (activeComputerFileId !== null) {
+    renderComputerUserFileEditor(container, userFiles);
+    return;
+  }
   const create = document.createElement('button');
   create.type = 'button';
   create.textContent = 'NEW FILE';
@@ -4259,7 +4263,6 @@ function renderComputerFiles(container: HTMLElement): void {
     card.append(title, kind, preview, edit);
     container.append(card);
   }
-  if (activeComputerFileId !== null) renderComputerUserFileEditor(container, userFiles);
 }
 
 function renderComputerUserFileEditor(container: HTMLElement, files: ComputerUserFile[]): void {
