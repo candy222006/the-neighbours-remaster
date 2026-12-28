@@ -1525,7 +1525,7 @@ export const chapterOneStory: Story = {
     "day": "SATURDAY",
     "period": "MORNING",
     "next": "saturday-tea",
-    "text": "'That’s readable. Thank you.' She checks the names once more and passes the sheet to Ananya. 'I’ll photograph this and send it to the residents’ group as a draft. If anyone needs to swap a day, they can say so before Monday.' Ananya adds one small correction. 'mangalavaara alla, budhavaara. Tuesday I have school pickup.' Devika changes the day and circles it. The draft is clear enough to share, but nobody treats it as a permanent schedule."
+    "text": "'That’s readable. Thank you.' She checks the names once more and passes the sheet to Ananya. 'I’ll photograph this and send it to the residents’ group as a draft. If anyone needs to swap a day, they can say so before Monday.' Ananya points to the line beside her name. 'Illi Tuesday anta ide. Mangalavaara alla, budhavaara. Tuesday school pickup ide, so Wednesday is better.' Devika changes the day and circles it. The draft is clear enough to share, but nobody treats it as a permanent schedule."
   },
   "saturday-team-listen": {
     "speaker": "Narration",
