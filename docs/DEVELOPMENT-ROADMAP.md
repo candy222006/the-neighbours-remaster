@@ -1,3 +1,9 @@
+## Phase 4 — complete immediate-family Calls coverage (28 December 2026)
+
+PR #295, [Complete the phone Calls app for immediate family](https://github.com/candy222006/the-neighbours-remaster/pull/295), is merged to `main` as `b19f16acd245e479e187cd98c7caad995f0c8703`. Exact-head Verify run #52206952834 passed story/relationship validation, TypeScript checking and production build. The Calls app now offers Amma, Appa, Akka and Arjun and includes all four in newest-first call history. It reuses existing family-call activity choices and save-backed journal entries; no new narrative/dialogue or save-schema changes were introduced. No manual gameplay or Android-device test is claimed.
+
+Next technical slice: improve the reusable in-call presentation around the existing family-call flow without inventing dialogue or simulating real device audio/video. Any new authored call scenes or dialogue remain Avi-owned.
+
 ## Phase 4 — complete immediate-family call coverage merged (28 December 2026)
 
 PR #294, [Extend the Calls app to the whole immediate family](https://github.com/candy222006/the-neighbours-remaster/pull/294), is merged to `main` as `f78a9220ca2a9fe8d243a28c2fd122cb3adb45de`. Exact-head Verify run #52206617645 passed all 582 tests, story/relationship validation, TypeScript checking and production build. The Calls app now offers direct calls to Amma, Appa, Akka and Arjun and includes completed calls with all four in newest-first history. It reuses the existing family-call activity and authored responses; Amma/Akka retain their existing check-in replies and family-arc follow-ups. No new story scenes/dialogue, save-schema changes or device tests were added. Broader authored voice/video-call experiences remain the next Calls-system gap.
