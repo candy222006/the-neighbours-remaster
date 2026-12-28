@@ -39,6 +39,8 @@ test('phone reminders validate title, date, period and active reminder limit', (
   for (let index = 0; index < 100; index++) {
     saved = reminders.createPhoneReminder(saved, 'Saved ' + index, index, 'ANYTIME');
     assert.ok(saved);
+    const latest = reminders.getPhoneReminders(saved).at(-1);
+    saved = reminders.setPhoneReminderCompleted(saved, latest.id, true);
   }
   assert.equal(reminders.createPhoneReminder(saved, 'Saved overflow', 101, 'ANYTIME'), null);
 });
