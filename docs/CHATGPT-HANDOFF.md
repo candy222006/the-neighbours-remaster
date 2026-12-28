@@ -2025,3 +2025,12 @@ The 72,000-word Chapter Two minimum remains **33,906 words above the shortest es
 - GitHub Actions Verify run #52180714573 is running on this exact head. At the latest check, story/relationship validation was in progress; type-check/build had not started.
 - The original stacked PR #267 was closed as superseded, with a link to #268. Its source branch remains available.
 - **Next step:** wait for exact-head Verify; inspect any failure and fix it on this candidate. Merge only if the exact head passes and the PR is clean/mergeable. No playthrough/device/APK claim.
+
+
+## Current handoff override — 28 December 2026 (C2-01/C2-12 knowledge continuity)
+
+- **Verification before this batch:** PR #283's exact head `53940add75509f205b05d01dc9a0df26c8a2ca85` passed Verify game run #52278741972 (run #2537). The PR remains open, draft and unmerged.
+- **Completed:** the C2-12 callback now carries forward Candy's C2-01 choice only when an eligible resident was present and actually heard him. If C2-01 was Candy-only or missed, the later trial and residents' notes are independent resident developments; Candy cannot treat them as a response to his private choice. The screenplay, route/knowledge matrix, narrative consolidation audit and campaign route inventory are aligned. No choice, route outcome, flag, NPC, schedule, runtime behavior or player responsibility was added or changed.
+- **Current branch:** `avi/chapter-two-mainline-expansion-1`; the four narrative-document commits in this batch end at `67ea357f74a9afb6e1e12630c76d9036bde19c58`. The handoff update itself will create the next head; refresh exact-head Verify before claiming this batch green.
+- **Next step:** continue the Chapter Two-only scene-by-scene knowledge, schedule and route-continuity audit. Keep the seven major choices unchanged, do not promote optional scenes, and do not publish a current route count until an independent parser and editorial route read are complete. Do not start Chapter Three or review Mira-owned systems/features during this phase.
+- **Verification boundary:** this batch changes screenplay and narrative documentation only. No runtime implementation, playthrough, device test, build or APK claim is made.
