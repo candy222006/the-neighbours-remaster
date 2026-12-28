@@ -37,13 +37,8 @@ export function getFreelanceCompletionFlag(dayIndex: number): string | null {
 }
 
 
-/** Preserve valid day-scoped freelance completion records beyond the general save-flag cap. */
-export function retainFreelanceCompletionFlags(flags: readonly string[], retainedFlags: readonly string[]): string[] {
-  const prefix = 'freelance-work-completed:';
-  const completed = flags.filter(flag => {
-    if (!flag.startsWith(prefix)) return false;
-    const day = flag.slice(prefix.length);
-    return /^(0|[1-9]\d*)$/.test(day) && Number.isSafeInteger(Number(day));
-  });
-  return [...new Set([...retainedFlags, ...completed])];
+/** Preserve only the active day's paid-work completion guard beyond the general save-flag cap. */
+export function retainFreelanceCompletionFlags(flags: readonly string[], retainedFlags: readonly string[], currentDayIndex: number): string[] {
+  const current = getFreelanceCompletionFlag(currentDayIndex);
+  return [...new Set([...retainedFlags, ...(current && flags.includes(current) ? [current] : [])])];
 }
