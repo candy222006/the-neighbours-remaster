@@ -1,3 +1,11 @@
+## C2-84 book-state note and chronology language — 29 December 2026
+
+Aligned C2-84's final continuity note with the two physical retrieval paths: drawer if C2-62 was attended, bag if missed; in either path the book moves to the shelf. Added regression assertions for both paths. Also corrected the final C2-14 reflection from "two weeks nearby" to "three weeks nearby" and removed the last stale two-week phrasing from the chapter opening. The screenplay now consistently describes the 15 June–6 July span as three weeks.
+
+The route totals from the earlier parser/screenplay hashes remain historical only; current exact-head execution is still pending. Node tests/CI remain unrun.
+
+---
+
 # Current Chapter Two verification status — 29 December 2026
 
 PR #283 remains open, draft and unmerged on `avi/chapter-two-mainline-expansion-1`. Chapter Two has **61 required screenplay entries**. Its actual authored chronology runs from Monday 15 June through Monday 6 July 2026: **three weeks**, not the two-week duration still present in older handoff prose. The master screenplay header now reflects the full window, and a regression assertion guards it.
