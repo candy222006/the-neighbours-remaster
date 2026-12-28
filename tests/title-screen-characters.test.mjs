@@ -7,16 +7,17 @@ const motion = await readFile(new URL('../src/animation/portrait-motion.ts', imp
 
 test('approved neighbour portraits remain available to story presentation but are not tiled across the title screen', () => {
   for (const key of ['ananya', 'meera', 'devika']) {
-    assert.match(main, new RegExp(`${key}: new URL\\('../art-bible/characters/${key}\\.png'`));
+    assert.ok(main.includes(`${key}: new URL('../art-bible/characters/${key}.png'`));
   }
-  assert.doesNotMatch(main, /data-menu-character-stage="title"|title-character-stage/);
-  assert.match(main, /data-menu-character-stage="boot"/);
+  assert.ok(!main.includes('data-menu-character-stage="title"'));
+  assert.ok(!main.includes('title-character-stage'));
+  assert.ok(main.includes('data-menu-character-stage="boot"'));
 });
 
 test('portrait expression and blink helpers remain available to character scenes', () => {
-  assert.match(main, /applyPortraitMotion\\(frame, characterKey\\)/);
-  assert.match(main, /startNaturalBlink\\(frame\\)/);
+  assert.ok(main.includes('applyPortraitMotion(frame, characterKey)'));
+  assert.ok(main.includes('startNaturalBlink(frame)'));
   for (const key of ['ananya', 'meera', 'devika']) {
-    assert.match(motion, new RegExp(`^  ${key}: \\\\{`, 'm'));
+    assert.ok(motion.includes(`${key}: {`));
   }
 });
