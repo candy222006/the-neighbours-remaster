@@ -1928,6 +1928,42 @@ He puts the phone face down and returns to the rolled drawing.
 He has experience with building work, but that does not make him the inspector for every shared place in town. If he accepts a task, he wants to know exactly what it includes and who has agreed to it. He does not ask me to check the square or follow up on the report. The concern has been described and passed on; it has not become a repair, a safety certificate or a maintenance rota.
 
 
+Kiran leaves the photograph open for another moment, then turns the phone face down. I ask whether people usually understand the difference between asking him to look at something and asking him to take responsibility for it.
+
+**KIRAN:** They understand it when we say it clearly. The trouble is that the words sound similar when somebody is worried. "Can you have a look?" can mean "Can you tell me what you see?" It can also mean "Can you take this off my hands and make it disappear?"
+
+He says he has learned to ask what the person actually needs before answering. Sometimes they only want to know whether the picture shows something obvious. Sometimes they want a qualified person to assess it. Sometimes they are hoping he will take over because they know he works in the field. Those are three different requests, even when they arrive in the same message.
+
+**CANDY:** Does saying no make people think you don't want to help?
+
+**KIRAN:** Sometimes. Especially if they know you. They think familiarity should make the answer easier. But if I agree to something because I don't want to disappoint a neighbour, I can end up disappointing them in a much bigger way.
+
+He tells me about a drawing he once reviewed for a project. The lines looked straightforward on the page, but the people who would use the space had a different route in mind. The drawing was not useless; it had simply answered a narrower question than the one people were asking. He had to go back, clarify the intended use and make sure the next decision belonged to the person responsible for it. He does not give a project name or describe it as a dramatic mistake. It was ordinary professional work: find the gap between what a document says and what somebody expects it to mean.
+
+**KIRAN:** A drawing can be correct and still not answer the question someone has brought to you.
+
+I look at the photograph again. The raised edge is visible. The reason it is raised is not. The difference seems obvious now, but I can see how easy it would be to fill the missing part with a guess.
+
+Kiran says the same thing happens when people ask him to approve a change before he has seen the full context. If he says something is fine, they may repeat the sentence without the conditions around it. If he says something needs checking, they may hear that as a warning about the whole place. He has to choose words that are accurate enough to survive being repeated.
+
+**KIRAN:** I don't mind explaining what I know. I mind when an explanation gets turned into a certificate I never gave.
+
+He checks the message once more. There is no new reply. The report can wait for the appropriate person to decide what assessment is needed. Kiran is not going to keep opening the photograph as if looking at it for another minute will reveal what is beneath the stone.
+
+I ask whether he ever misses the days when he could simply fix something without explaining the limits first.
+
+He smiles.
+
+**KIRAN:** I still fix things when they're mine to fix. At home, if a hinge is loose, I don't need a committee. But a shared place is different. The person who notices a problem, the person who assesses it and the person who pays for a repair may not be the same person.
+
+He gathers the rolled drawing and puts it beside his work bag. The evening is moving on, and he has no reason to turn one photograph into an entire work session. He has described what is visible, refused to invent a cause and left the next decision with the people who have authority to make it.
+
+**CANDY:** So the useful answer is sometimes just the accurate one.
+
+**KIRAN:** That's usually where the useful answer starts.
+
+The phone stays face down. The report has not vanished, but it has stopped being an undefined favour waiting for Kiran to accept it. He returns to his drawing, and I leave him to finish the work that is actually his.
+
 **Continuity and consequence:** This is the later, specific application of C2-44's general boundary. If C2-44 was missed, Kiran supplies only the short context needed to understand this report. No inspection, repair, safety certification or volunteer duty is created. Devika's wording note, if present, remains a written contribution; she is not physically in the scene.
 
 ## C2-37 — The hour after the first try
@@ -2785,6 +2821,54 @@ She puts the phone down. The recording remains unfinished, but the next step is 
 
 
 
+Tara opens the recordings again, but this time she does not press play immediately. She tells me that the group has already tried the transition in two different ways. In one rehearsal, the pause felt too long because the next part was waiting for a cue that never quite arrived. In another, everyone entered so quickly that the previous phrase seemed to disappear before it had finished.
+
+**TARA:** Nobody was being difficult. We were listening for different things.
+
+One person wanted the transition to feel settled before the next phrase began. Another was worried that waiting too long would make the whole piece lose its direction. Tara had tried to solve both concerns by changing the length of the pause herself. Each new version made one part feel better and another part feel less certain.
+
+She says the difficulty was not that the group disagreed. It was that she had brought them a finished-sounding recording and then asked them to comment on a detail that depended on everyone else's timing. They were trying to be helpful, but their suggestions kept arriving as separate preferences.
+
+**CANDY:** So they were answering what they liked, not what the transition needed.
+
+**TARA:** Exactly. And I was collecting opinions instead of finding out what we were actually trying to hear.
+
+She explains that she has started separating a musical problem from the solution she happens to be testing. The problem is that the entrance sometimes feels disconnected from the phrase before it. A longer pause is one possible response, but it is not automatically the right one. The group might need a clearer cue, a different balance between parts or simply another attempt with everyone listening for the same thing.
+
+She taps the desk lightly, marking the end of the phrase and the place where the next part begins. Then she stops. The rhythm is not a performance; it is a way of locating the question.
+
+**TARA:** If I send them a recording and say, "Which one is better?", they'll choose the one they like. If I ask, "Can you hear the next entrance clearly?", we can test something together.
+
+I ask whether she is worried that the group will still disagree.
+
+**TARA:** They probably will. That's fine. I don't want everybody to agree just because I made the recording.
+
+She says she has sometimes treated a disagreement as evidence that she has failed to prepare enough. If someone suggests a change, she goes home and makes another version, hoping the next rehearsal will be easier. But that can turn collaboration into a private race to arrive with an answer before anyone else has had a chance to contribute.
+
+She looks at the two recordings again. One is not a failed version and the other is not a finished one. They are two ways of making the same question audible.
+
+**TARA:** I can bring the problem to the group without bringing them a solution they have to approve.
+
+The thought seems to settle her. She writes a second line beneath the question in her folder: *Try it together before choosing a version.* She does not add a list of instructions or decide who should lead the rehearsal. She only wants the group to hear the transition with the same point of attention.
+
+I ask whether she will be disappointed if the group chooses the shorter pause.
+
+**TARA:** Maybe for five minutes. I like the longer one. But liking it isn't the same as it working.
+
+She smiles at the honesty of that answer. She says she wants to be able to bring an idea she cares about and still let it change. If the group finds a better way, the work will be better. If they keep the longer pause, she wants that to be because they have heard what it does, not because she has spent the most time defending it.
+
+She closes the folder and puts the phone beside it. The recordings remain exactly as they were. Nothing has been sent, and the group has not chosen a version. The next rehearsal will be the first time they can test the transition with the people who have to make it together.
+
+For a moment, she listens to the quiet room as though it might contain the missing entrance. Then she laughs at herself.
+
+**TARA:** I'm doing it again. Trying to rehearse everyone else's part in my head.
+
+**CANDY:** At least you caught yourself.
+
+**TARA:** That's progress, apparently.
+
+She puts the phone away. The unfinished versions no longer look like evidence that she has failed to decide. They are simply material she can bring to the people whose timing matters.
+
 **Continuity:** This is a first mainline rehearsal-process scene. Tara independently decides to bring both versions to rehearsal; Candy's conversational response does not create a hidden choice or friendship flag. It does not establish that the group has chosen a final arrangement. C2-37 remains the later post-trial follow-up where Tara reflects on the group's actual response. No other group member is physically present.
 
 ---
@@ -3211,6 +3295,42 @@ I ask whether she enjoys the busy mornings more than the quiet afternoons.
 She turns the small card beside the tray so it faces the entrance again. The remaining buns are still available, but nobody has been promised another batch. She moves the tray away from the front display so she can clear the counter and prepare the dough.
 
 Before I leave, she asks whether the biscuits are for me or for the house. I say they are for the house, and she wraps them so they do not get crushed. The next customer arrives before I reach the door. Kavya turns to them with the same quick attention she gave me. The bakery continues, and the next batch is her decision to make.
+
+A little later, the customer who asked about the buns returns. She looks at the tray and notices that the remaining pieces have been moved away from the front.
+
+**CUSTOMER:** I thought you might have made another batch.
+
+**KAVYA:** I have started one. It won't be ready immediately.
+
+The customer glances at the small card, then asks whether Kavya can keep two aside when they are done. Kavya looks towards the oven and checks the time written in her pad.
+
+**KAVYA:** I can tell you when they're ready if you're still here. I can't promise to hold them until evening.
+
+The customer considers this, then says she may come back after finishing an errand. Kavya nods. She has not refused the request; she has explained what she can realistically offer. When the customer leaves again, Kavya writes a small mark beside the batch note. It is a reminder of interest, not a guaranteed sale.
+
+I ask whether she could have promised to keep the buns aside.
+
+**KAVYA:** I could say the words. Then I'd have to remember who asked, how many, when they're coming and whether the batch is ready. If I promise too much, I spend the afternoon managing promises instead of baking.
+
+She says she used to treat every request as a reason to make a little more. A person asked for an extra packet, so she added it. Someone said they might return, so she kept a tray near the counter. By closing time, she sometimes had food that was still perfectly good but no longer at the quality she wanted to sell. The waste was not always large, but it accumulated: ingredients, time, packaging and the attention she had spent keeping track of what she had told people.
+
+**KAVYA:** I thought being helpful meant saying yes quickly. Now I think it means telling people what I can actually do.
+
+She checks the dough. It has begun to rise, but it needs more time. She does not press it down or rush the next step because a customer may return. The batch has its own timing, and the oven has other work to do before it can take the buns.
+
+I ask whether she ever gets the quantity exactly right.
+
+**KAVYA:** No. If I get it right every day, I'll start believing I can predict people. That's when I'll make a ridiculous amount.
+
+She says the notes help her notice patterns, but she treats them as a record of what happened, not a promise about tomorrow. A busy morning can be followed by a quiet afternoon. A customer who asks for something may change their mind. Someone who never asks may come in looking for exactly that item. The best she can do is make a sensible batch and adjust when she has more information.
+
+The first tray has cooled enough to move. Kavya checks one bun, breaks it open and looks at the centre. She is satisfied with the texture. She does not offer me a sample as though I am a judge; she is checking the bake for herself.
+
+**KAVYA:** This one is right. The next batch might need a little less time because the oven is holding heat.
+
+She makes a note and turns back to the counter. The smaller batch is underway, but she has not built the rest of the afternoon around one customer's request. If the customer returns, there may be buns. If not, the quantity is still reasonable for the people who usually come by.
+
+I take the packet of biscuits and move towards the door. Behind me, Kavya sets the next tray in place and checks the timer. The bakery's rhythm is made of decisions that look small from the counter: what to bake, when to stop, what to promise and what to leave open. She is not trying to make every customer happy in advance. She is trying to make good food without pretending she can know exactly what the day will bring.
 
 **Continuity:** This scene uses Kavya's established all-days morning/afternoon bakery schedule. It does not create a stock-management system, a player job, a recurring purchase obligation or a new named customer. Kavya's decision to make a smaller batch belongs to her; Candy's purchase choice is a light local-familiarity callback only.
 
