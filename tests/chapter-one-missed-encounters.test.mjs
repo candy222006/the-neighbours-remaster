@@ -114,7 +114,7 @@ test('Sunday neighbour visits can be reached after either the family or solo lak
 });
 
 
-test('the first proper Meera and Devika introductions record meeting flags regardless of the chosen reply', () => {
+test('the first proper Meera and Devika introductions record meeting flags across their available routes', () => {
   assert.ok(chapterOneStory['wednesday-meera-intro'].enterFlags.includes('met-meera'));
   assert.ok(chapterOneStory['thursday-devika-intro'].enterFlags.includes('met-devika'));
   assert.ok(chapterOneStory['wednesday-meera-intro'].choices.every(choice => choice.next));
