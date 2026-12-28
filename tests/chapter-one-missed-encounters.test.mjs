@@ -312,6 +312,12 @@ test('Wednesday evening summaries do not assume the optional square route was ta
 });
 
 
+test('Wednesday shared end-of-day summary does not assume the optional square route', () => {
+  const summary = chapterOneStory['wednesday-end'].text;
+  assert.match(summary, /green strip, the junction and the turns between the houses/i);
+  assert.doesNotMatch(summary, /small square|watercourse/i);
+});
+
 test('Tuesday tea-stall visit is recorded whether Candy orders tea or declines it', () => {
   const choices = chapterOneStory['tuesday-tea'].choices;
   assert.equal(choices.length, 2);
