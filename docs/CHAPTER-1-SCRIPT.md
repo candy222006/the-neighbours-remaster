@@ -1961,3 +1961,8 @@ The Tuesday breakfast, shopkeeper follow-up and shopkeeper-directions beats now 
 ## Runtime editorial correction — Wednesday dialogue attribution (29 December 2026)
 
 The first Meera encounter and Wednesday evening family conversation have been cleaned up so the character portrait/name is shown only when the named character is actually speaking. Candy's answer is now direct dialogue; Meera's work and brief follow-up beats remain direct dialogue; action-heavy photo discussions and multi-speaker evening exchanges use first-person narration. The invitation, missed-encounter route, chemistry/familiarity/respect choices and all onward destinations are preserved. Regression coverage is in `tests/chapter-one-voice.test.mjs`.
+
+
+## Runtime editorial correction — Thursday dialogue attribution (29 December 2026)
+
+The Thursday shopping and first Devika encounter have been revised so named-character panels contain spoken lines only. Ajji's list, Ajja's directions, the shopkeeper exchange, and the return-home conversation now use first-person narration where Candy's actions or multiple speakers are present. Devika's greetings, thanks, introduction and brief follow-up remain her direct dialogue. The two distinct folder-return approaches and their familiarity/trust versus familiarity/respect outcomes are unchanged.
