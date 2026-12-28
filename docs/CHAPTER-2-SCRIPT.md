@@ -1832,6 +1832,24 @@ Before I leave, he notices a slower game lower down the menu. He has kept it out
 
 He opens it. The title music is quiet beneath the fan. I stay for a few minutes, asking one question about the opening scene. He gives me the short version and returns to playing. The silence between questions is comfortable.
 
+A character on the screen reaches a fork in a narrow path. Rohan pauses, then takes the longer route, away from the marker that points towards the next objective. The path leads past an abandoned station and a row of houses with their lights still on.
+
+**CANDY:** Is there anything there?
+
+**ROHAN:** Not much. That's why I like it.
+
+He moves slowly through the area, looking at the details instead of following the marker. A radio plays somewhere behind one of the houses. The sound fades when he moves farther down the road.
+
+**ROHAN:** The game doesn't tell you to come here. You can finish it without seeing this part. I like finding places that are there just because somebody made them.
+
+He says he does not always have the patience for a long game, but this one lets him stop whenever he wants. He can play for twenty minutes, leave it alone for a few days and return without feeling that he has fallen behind. The story will still be there.
+
+**CANDY:** So you don't need to finish it every time you open it.
+
+**ROHAN:** Exactly. Sometimes I just want to see what's around the next corner.
+
+He lets the character stand beside the station for a moment, then returns to the path. There is no achievement notification and no reward for taking the longer route. Rohan seems perfectly happy with that.
+
 After a while, he asks whether I play much myself. I tell him I used to spend years on one mobile game. I stopped recently, partly because it had become something I opened out of habit even on days when I wasn't enjoying it.
 
 **ROHAN:** Do you miss it?
