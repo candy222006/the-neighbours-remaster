@@ -512,3 +512,12 @@ The route counter now excludes the conditional first-meeting recovery paragraphs
 ## Kabir first-meeting versus optional bridge clarification — 28 December 2026
 
 C2-07 / `c2-kabir-bridge` is a **later optional callback available from week three onward**, after Kabir's first meeting. It is not his first-meeting event. The earlier Saturday-afternoon first meeting is a separate event; if Candy misses it, the required C2-20 screenplay scene supplies the first introduction. C2-20 must remain reachable as the mainline recovery even when that earlier first-meeting event was missed. C2-07 remains optional and must never suppress or replace C2-12's Saturday 27 June afternoon square review.
+
+
+## Verified selected-path recount after continuity and callback pass — 28 December 2026
+
+The current route counter passed in Verify game run **#2681** on screenplay/parser commit `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`. The output is **55,461 shortest / 55,516 representative / 55,600 longest player-facing words** across 40 required screenplay entries and seven major choices.
+
+This count includes the C2-62 family midpoint, the consolidated C2-48 rehearsal scene, and the attended-only C2-28, C2-43 and C2-47 choice callbacks. It selects one branch at each of the seven major choices, pairs the C2-28 and C2-12 outcomes, carries the C2-58 invitation outcome into C2-26, and counts C2-28 afternoon only. It excludes optional C2-41/C2-63, the complete conditional first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes.
+
+The route estimate assumes full attendance and full cast availability at the shared-space anchors. It is a selected-path text estimate, not a typical route or measured runtime. At 240 words per minute it is approximately **3 h 51 min**. The shortest path remains **16,539 words below** the approved 72,000-word lower target. The 5–6-hour Chapter Two target remains unmet; no playtime claim is made.
