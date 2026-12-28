@@ -76,3 +76,26 @@ test('the lane clean-up activity has two meaningful approaches and a shared comp
   assert.equal(event.choices.length, 2);
   assert.notEqual(event.choices[0].flag, event.choices[1].flag);
 });
+
+
+test('daily activity resolution returns one immutable time step and rejects unavailable actions', () => {
+  const world = { ...daily.DEFAULT_WORLD_STATE, started: true };
+  const before = { ...world };
+  const available = daily.activitiesAt(
+    world.locationId,
+    daily.currentWorldPeriod(world),
+    [],
+    daily.currentWorldDay(world),
+    world.dayIndex
+  );
+  assert.ok(available.length > 0, 'default home morning should offer at least one activity');
+  const accepted = daily.performDailyActivity(world, available[0].id, []);
+  assert.ok(accepted);
+  assert.deepEqual(accepted.state, daily.advanceWorldTime(world),
+    'a successful daily activity must advance exactly one period');
+  assert.deepEqual(world, before, 'successful activity resolution must not mutate the prior world state');
+
+  const rejected = daily.performDailyActivity(world, 'not-available-in-this-window', []);
+  assert.equal(rejected, null);
+  assert.deepEqual(world, before, 'a rejected activity must not advance or mutate the world clock');
+});
