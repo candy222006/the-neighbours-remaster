@@ -1,5 +1,10 @@
 
 
+## C2-79 — A table between errands — 28 December 2026
+
+Added a casual Sunday-morning Corner Café encounter where Ananya, Meera and Devika may appear only when already known and naturally present. They speak about their own lives and unfinished plans, not the square or a new shared project. Each leaves independently; no meeting, romance milestone or recurring gathering is created. C2-14's callback is attendance-gated.
+
+
 ## C2-76–C2-80 — supporting destination, family and report follow-through — 28 December 2026
 
 Added four more distinct beats:
