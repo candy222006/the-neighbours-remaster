@@ -116,14 +116,16 @@ function normalizeComputerNotes(value: unknown): ComputerNote[] {
   for (const item of value) {
     if (!item || typeof item !== 'object') continue;
     const note = item as Record<string, unknown>;
-    if (typeof note.id !== 'string' || !note.id.trim() || seen.has(note.id)) continue;
+    if (typeof note.id !== 'string' || !note.id.trim()) continue;
+    const id = note.id.trim().slice(0, 80);
+    if (!id || seen.has(id)) continue;
     if (typeof note.title !== 'string' || typeof note.body !== 'string') continue;
     const title = note.title.trim().slice(0, MAX_COMPUTER_NOTE_TITLE_LENGTH);
     const body = note.body.slice(0, MAX_COMPUTER_NOTE_BODY_LENGTH);
     if (!title || !body.trim()) continue;
-    seen.add(note.id);
+    seen.add(id);
     notes.push({
-      id: note.id.slice(0, 80),
+      id,
       title,
       body,
       updatedAt: typeof note.updatedAt === 'number' && Number.isFinite(note.updatedAt) ? note.updatedAt : 0
