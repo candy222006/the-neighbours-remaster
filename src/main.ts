@@ -7258,7 +7258,6 @@ function render(): void {
   startDialogueText(beat.text, state.beatId);
   const character = $('#character');
   const availableChoices = getAvailableChoices(beat.choices, state);
-  const displayedChoices = availableChoices;
   // Candy is always represented through first-person narration, never as an on-screen avatar.
   character.hidden = beat.speaker === 'Narration' || beat.speaker === 'Candy';
   if (character.hidden) {
@@ -7301,7 +7300,7 @@ function render(): void {
   choices.hidden = isTyping;
   updateDialogueControls();
   $('#explore-button').hidden = state.mode !== 'free-roam';
-  for (const choice of displayedChoices) {
+  for (const choice of availableChoices) {
     const button = document.createElement('button');
     button.className = 'choice-button';
     button.textContent = choice.label;
