@@ -44,7 +44,7 @@ Additional thematic parallels have different windows and must not be mistaken fo
 
 ### Screenplay-only mainline candidates
 
-C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36–C2-37 and C2-42–C2-60 are the current additional mainline screenplay draft. They are **not implemented as one continuous, numbered mainline sequence**. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
+C2-15–C2-17, C2-19–C2-26, C2-28–C2-29, C2-32, C2-36–C2-37 and C2-42–C2-62 are the current additional mainline screenplay draft. They are **not implemented as one continuous, numbered mainline sequence**. Some topics already have optional runtime arc counterparts under different event IDs and availability windows; see the crosswalk below. A related runtime event does not mean the screenplay scene has been integrated verbatim or become mandatory. Their date windows are intended production anchors, not proof that a player can currently encounter the numbered scene.
 
 C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-path morning segment. It now advances Kabir's model from the road-turn decision in C2-20 to a separate bus-stop/access decision; if C2-20 was missed, it gives only a brief recovery. It is not an additional mandatory stop.
 
@@ -80,6 +80,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 | Wed 24 Jun, morning | C2-59 | Green path; Meera | Meera decides whether to renegotiate or decline a changed freelance scope, separate from the neighbourhood photo record. |
 | Wed 24 Jun, afternoon | C2-24 | Corner / after-school space | Show shared everyday use without forcing a named resident into the scene. |
 | Wed 24 Jun, evening | C2-20 | Shetty home; Kabir, Kiran | Kabir tests his own model; Kiran asks questions but does not take over. |
+| Wed 24 Jun, night | C2-62 | Grandparents' home; Candy, Ajja and Ajji | Quiet family midpoint; belonging without a report, task or attendance obligation. |
 | Thu 25 Jun, afternoon | C2-22 | Noticeboard / Isha's design work | Test newcomer readability; Devika's wording arrives as a written contribution. |
 | Thu 25 Jun, evening | C2-26 | Nayak home; Rohan | Friendship develops through reciprocal unstructured time, not a hosting duty. |
 | Fri 26 Jun, morning | C2-47 | Green path; Meera | Truthful editorial selection; no unconsented passer-by is used. |
@@ -109,6 +110,7 @@ C2-41 is an optional Sunday-morning Shetty-home alternative to C2-28's green-pat
 - **Rohan:** a game-night or equipment conversation does not make him the permanent host or technical support person.
 - **Family:** Lakshmi and Nandini callbacks use only the actual completed call-stage flags. Daily messages are not duplicated by scripted scenes.
 - **Missed encounters:** absence is not rejection. No later line may claim Candy attended, heard or saw an optional scene he missed.
+- **C2-62 family midpoint:** it requires no optional neighbour encounter or prior flag. Ajja and Ajji's welcome is not conditional on Candy helping, attending every routine or providing a daily report.
 
 ## 4. Resolver and schedule constraints
 
@@ -368,3 +370,10 @@ The current parser now selects one response from each of 28 non-menu flowing-dia
 This is the full scheduled-mainline selected-path estimate, not a mandatory/typical route or measured playtime. It assumes all 39 scenes are attended and full cast availability at C2-01/C2-12. It supersedes the 40,045 alternative count (which excluded every flowing variation and included optional C2-28 morning) and the older 39,333/39,657/40,012 baseline. The 5–6-hour normal-playthrough target remains unmet by at least **31,290–45,148 words**; missed scenes make the true requirement larger.
 
 C2-53 and C2-42 were reviewed against their existing character arcs. Both already have a distinct decision and consequence; further expansion would pad rather than deepen them. Keep their current versions.
+
+
+## C2-62 and resident-scene expansion batch — 28 December 2026
+
+The mainline screenplay now contains **40 designated units**. C2-62 is a required, self-contained family midpoint on Wednesday 24 June night, after C2-20; it adds no player choice and requires no optional scene. Five existing mainline scenes (C2-43, C2-47, C2-55, C2-58 and C2-60) also gained 1,635 words of unbranched character-led material.
+
+The full-section inventory increases by 3,417 words to **53,988** across the 40 units. The previous selected-path parser result of 40,710 / 41,016 / 41,252 predates this batch. Counting the 1,635 unbranched additions plus C2-62's 1,648 player-route words gives a provisional additive estimate of **43,993 shortest / 44,299 representative / 44,535 longest**. This is not a fresh parser run; the next route audit must confirm the selected-path extraction rules and the updated 40-unit sequence. The 72,000-word minimum remains unmet by approximately 28,007 words on the additive shortest estimate. Do not close the remaining gap with optional encounters, chores or repeated shared-square explanations.
