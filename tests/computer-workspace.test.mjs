@@ -10,7 +10,7 @@ const javascript = ts.transpileModule(source, {
 const workspace = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
 
 test('workspace catalogue exposes the existing computer tools without placeholder apps', () => {
-  assert.deepEqual(workspace.WORKSPACE_APPS.map(app => app.id), ['projects', 'freelance', 'browser', 'files', 'notes', 'notebooks', 'spreadsheets', 'harbour']);
+  assert.deepEqual(workspace.WORKSPACE_APPS.map(app => app.id), ['projects', 'freelance', 'browser', 'files', 'notes', 'notebooks', 'spreadsheets', 'email', 'harbour']);
   assert.equal(new Set(workspace.WORKSPACE_APPS.map(app => app.id)).size, workspace.WORKSPACE_APPS.length);
 });
 
@@ -65,11 +65,19 @@ test('workspace search normalises accents, ranks title matches and caps results'
 test('workspace is integrated with current computer apps, personal content and save restoration', async () => {
   const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
   assert.ok(main.includes("id: 'workspace', title: 'WORKSPACE'"));
+  assert.ok(main.includes("id: 'email', title: 'EMAIL'"));
+  assert.ok(main.includes("renderComputerEmail(content)"));
+  assert.ok(main.includes("openComputerApp('email', item.id.slice('email:'.length))"));
+  assert.ok(main.includes("activeComputerMailFolder = targetMail.folder"));
+  assert.ok(main.includes("email => ({ ...email, unread: false })"));
+  assert.ok(main.includes("getComputerEmails(state.flags)"));
+  assert.ok(main.includes("flag.startsWith('computer-email-state:')"));
   assert.ok(main.includes("'workspace' | 'projects' | 'freelance'"));
   assert.ok(main.includes("getComputerUserFiles(state.flags)"));
   assert.ok(main.includes("getComputerNotes(state.flags)"));
   assert.ok(main.includes("getComputerNotebooks(state.flags)"));
   assert.ok(main.includes("getSpreadsheets(state.flags)"));
+  assert.ok(main.includes("appId: 'email' as const"));
   assert.ok(main.includes("renderComputerNotebooks(content)"));
   assert.ok(main.includes("renderComputerSpreadsheets(content)"));
   assert.ok(main.includes("openComputerApp('notebooks', item.id.slice('notebook:'.length))"));

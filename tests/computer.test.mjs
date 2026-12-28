@@ -107,3 +107,11 @@ test('project task completion flags survive save restoration beyond the general 
   assert.ok(restored.includes(computer.COMPUTER_TASKS[0].completionFlag));
   assert.equal(new Set(restored).size, restored.length);
 });
+
+
+test('computer email state is retained and not truncated by save restoration', async () => {
+  const main = await readFile(new URL('../src/main.ts', import.meta.url), 'utf8');
+  assert.ok(main.includes("flag.startsWith('computer-email-state:')"));
+  const retainedFlagsLine = main.split('\n').find(line => line.includes('const retainedFlags ='));
+  assert.ok(retainedFlagsLine?.includes("flag.startsWith('computer-email-state:')"));
+});
