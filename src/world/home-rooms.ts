@@ -1,4 +1,4 @@
-export type HomeActionId = 'inspect' | 'computer' | 'phone' | 'rest' | 'cook' | 'listen' | 'sit' | 'water' | 'private-time' | 'sleep';
+export type HomeActionId = 'inspect' | 'computer' | 'phone' | 'rest' | 'cook' | 'listen' | 'sit' | 'water' | 'display-photo' | 'private-time' | 'sleep';
 
 export type HomeRoomAction = {
   id: HomeActionId;
@@ -31,7 +31,7 @@ export const HOME_ROOMS: HomeRoom[] = [
     subtitle: 'THE HEART OF THE HOUSE',
     description: 'The room is comfortable in the way familiar rooms tend to be. The old wooden cabinet still stands beside the window, and the ceiling fan turns with its usual soft rhythm.',
     hotspots: [
-      { id: 'family-photograph', name: 'Family photograph', detail: 'A framed photograph from years ago. The edges have faded a little, but everyone in it is looking in a different direction and Ajji is laughing at something outside the frame.', x: 24, y: 36, actions: [{ id: 'inspect', label: 'LOOK CLOSER' }] },
+      { id: 'family-photograph', name: 'Family photograph', detail: 'A framed photograph from years ago. The edges have faded a little, but everyone in it is looking in a different direction and Ajji is laughing at something outside the frame.', x: 24, y: 36, actions: [{ id: 'inspect', label: 'LOOK CLOSER' }, { id: 'display-photo', label: 'DISPLAY LATEST PHOTO' }] },
       { id: 'old-radio', name: 'The old radio', detail: 'The radio sits on the cabinet, its tuning dial worn smooth. Ajja usually keeps it low enough that the sound becomes part of the room rather than something anyone has to listen to.', x: 73, y: 43, actions: [{ id: 'listen', label: 'TURN ON THE RADIO' }] },
       { id: 'window-seat', name: 'The window', detail: 'From here you can see a little of the lane through the rain tree branches. A scooter passes, then the street settles again.', x: 50, y: 20, actions: [{ id: 'inspect', label: 'LOOK OUTSIDE' }] }
     ]
