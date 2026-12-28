@@ -32,7 +32,7 @@ test('short landscape layouts keep controls clear of horizontal display cutouts'
   assert.ok(styles.includes('max(3vw,env(safe-area-inset-right))'));
   assert.ok(styles.includes('max(3vw,env(safe-area-inset-left))'));
   assert.ok(styles.includes('.bottom-bar{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}'));
-  assert.ok(styles.includes('.modal{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}'));
+  assert.ok(styles.includes('.modal[class]{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}'));
   assert.ok(styles.includes('.cutscene-overlay{padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}'));
 });
 
