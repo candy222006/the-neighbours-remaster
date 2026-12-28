@@ -1,3 +1,32 @@
+# Latest execution handoff — 28 December 2026
+
+## Current authority and scope
+- Repository source of truth: `candy222006/the-neighbours-remaster`.
+- Active PR: #283, “Deepen Chapter Two's family and resident arcs”. Current branch: `avi/chapter-two-mainline-expansion-1`. Current PR head: `068c51e4e3644698fb827941f52845561deed225`.
+- Chapter Two is the only active story chapter. Do not start Chapter Three, systems work or Mira's feature review. Do not merge/rebase this branch during the story pass. Do not coordinate with Mira unless she communicates first.
+- Candy does not want interim builds or playtests; he will play when the game is complete and the APK is being compiled.
+
+## Latest screenplay and verification
+- Latest screenplay content commit: `fe7b802207c3c6197b4e41ec2962a95eea249078`.
+- Latest route-counter/parser commit: `2f4a831ea95f8ed1fd7352cd915cd1b4f8c7523e`.
+- Verify game run #2681 passed on the screenplay/parser state: story and relationship validation passed, **690/690 tests passed**, TypeScript check passed and Vite production build passed.
+- Current selected-path parser output: **55,461 shortest / 55,516 representative / 55,600 longest player-facing words**, across 40 required mainline entries and seven major choices. The count assumes full attendance and full cast availability at C2-01/C2-12, selects the matching outcomes/callbacks, counts C2-28 afternoon only, and excludes C2-41/C2-63, complete first-meeting recovery paragraphs, author/continuity notes and everyday-activity outcomes.
+- At the approved 240 WPM, the selected-path estimate is about **3 h 51 min**. The shortest path remains **16,539 words below** the 72,000-word lower target. This is not a typical playthrough or measured runtime. Do not claim the 5–6-hour target is met.
+
+## Narrative changes in this pass
+- C2-48 was consolidated to remove repeated explanation. Tara now tests the two recordings with Candy as an outside listener, recognises her competitive reflex, and decides to bring both versions to rehearsal with one precise question. C2-37 remains the later report of the group's actual response.
+- C2-43's selected wording emphasis now carries into C2-22's late-arrival notice.
+- C2-28's selected Sunday-review outcome and C2-47's selected third-print/consent outcome now receive attended-only callbacks in C2-14.
+- C2-20, C2-42, C2-44 and C2-45 now provide conditional first-meeting recovery for Kabir/Kiran, Deepa, Kiran, and the unfamiliar Nayak parent(s). Existing acquaintance records are reused; no new route flags were introduced for the Nayak parents.
+- C2-07 / `c2-kabir-bridge` is a later optional callback available from week three onward, not Kabir's first meeting. If the earlier Saturday-afternoon first meeting was missed, C2-20 supplies the mainline introduction. C2-07 must remain optional and must not suppress C2-12's Saturday 27 June afternoon review.
+- C2-42 received no further content expansion; only the missed-first-meeting recovery was added. Its existing shade/plant decision is already distinct.
+- C2-62 remains the family midpoint science exchange between Candy and Ajja. No new NPC, location, choice, flag, schedule, task, system or Candy responsibility was added in the above narrative work.
+
+## Next action
+Continue the full Chapter Two screenplay audit in chronological order, checking knowledge prerequisites, first meetings, schedules, callbacks and distinct character progression. Expand only genuine gaps; do not pad repeated themes. Keep the seven major choices and preserve resident ownership of decisions. Chapter Three remains untouched until Chapter Two's story gates are met.
+
+---
+
 ## Current handoff override — 28 December 2026 (C2-62 family midpoint deepening)
 
 - **Latest screenplay commit:** `0e699b8f00580a126b83a89927c64cbc18a4df99` on `avi/chapter-two-mainline-expansion-1`, PR #283.
