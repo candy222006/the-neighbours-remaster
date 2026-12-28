@@ -1,3 +1,16 @@
+## Shetty and Nayak adult-household progression audit — 28 December 2026
+
+Reviewed the current full scenes for Kiran, Deepa, Kavitha and Sandeep against their later callbacks and each other's roles.
+
+- **Kiran — C2-44 / C2-20 / C2-21:** C2-44 establishes his professional evidence boundary through a separate site-plan/client example. C2-20 uses him in a different capacity: a parent asking questions while Kabir owns the model. C2-21 then applies the earlier boundary to one specific paving report, with a short recovery if C2-44 was missed. Kiran is not made the neighbourhood inspector or repair provider.
+- **Deepa — C2-42 / C2-60:** C2-42 grounds her school-administrator role in permission and careful handling of classroom work, while her plant offer remains conditional and creates no care duty. C2-60 later gives Isha a separate mother-daughter exchange: Deepa reports what she sees as a non-designer and leaves authorship and the final decision with Isha.
+- **Kavitha and Sandeep — C2-45 / C2-25:** C2-45 shows their independent work constraints and the way they check Tara's transport preference before promising a lift. Their written note is the same note later seen at C2-25; it records absence and availability, not approval, opposition or an exception from a rota.
+- The school/plant material in C2-42 and Kavitha's biology lesson in C2-45 have distinct functions: Deepa's school-office permission boundary versus Kavitha's classroom observation and teaching adjustment. Neither scene claims the children's drawings are a vote on the square.
+
+**Decision:** these scenes already contain distinct adult roles, household relationships and consequences. No extra dialogue was added. No scene, schedule, choice, flag or relationship gate changed.
+
+---
+
 ## Mainline chronology and resident-availability audit — 28 December 2026
 
 Compared all 40 required screenplay entries and their date/period/location/cast notes against the current `main` schedule source, `src/world/daily-loop.ts` at main head `c9f2d021b12c2bac2d4a476654a45d1b0b026df0` (file blob `3c2251f3ca820b4c228ce4b013359fd44861afed`).
