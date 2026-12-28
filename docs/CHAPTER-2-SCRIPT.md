@@ -4390,11 +4390,11 @@ If Ananya is both known to Candy and present: **ANANYA:** If we move the bench, 
 
 If Meera is both known to Candy and present, she looks at the photographs on her camera. She has not included faces or framed anyone as an example. The pictures show the bench, the path and the changing shade. She says a photograph can help people remember where something was, but it cannot tell them whether a person felt comfortable passing through.
 
-**MEERA:** I can show where the space changed. I can't claim the picture tells us what everyone thought.
+If Meera is both known to Candy and present: **MEERA:** I can show where the space changed. I can't claim the picture tells us what everyone thought.
 
 If Devika is both known to Candy and present, she turns the temporary notice towards the group. The wording says the layout is still being tested and that residents can raise a concern without accepting a permanent duty. She says she will change the text if the group chooses another arrangement, but she will not write a promise that nobody has agreed to keep.
 
-**DEVIKA:** We can record what we decided to try. We shouldn't write that everyone has agreed to maintain it indefinitely.
+If Devika is both known to Candy and present: **DEVIKA:** We can record what we decided to try. We shouldn't write that everyone has agreed to maintain it indefinitely.
 
 If an eligible resident is present, a short pause follows. Nobody rushes to fill it. The lead looks at the bench and then at the path. The next question is not who will take charge. It is what would make another trial useful.
 
