@@ -1676,3 +1676,8 @@ Screenplay commit: `d586f45d9fe455ea6e0788818d88575a8818100a`. The addition is +
 A full continuity check found that the C2-14 closing prose already phrased the client-room memory conditionally, but the screenplay did not explicitly label it as an attendance-gated callback. Added an author-facing gate immediately above the callback paragraph and updated the route-count script to exclude the gate text while retaining the callback in the full-attendance route. This preserves the existing C2-46 → C2-14 memory only for players who attended the client-room follow-up.
 
 The route matrix now also records C2-46's brief offscreen family call about one child's school model, in addition to the client-room follow-through and Candy's personal-room exchange. The client-room arc remains distinct from the shared-square design work in C2-19. No new character, choice, flag, schedule, task, system or romance milestone was added.
+
+
+## C2-29 cast/location note — 28 December 2026
+
+The square observation remains Candy-only; Ajji appears in the return-home coda at the grandparents' home. The screenplay metadata and route matrix now make that distinction explicit. A test guards the two-part cast/location description.
