@@ -1203,3 +1203,15 @@ Total repetition removed in this batch: **3,810 characters** across C2-29 (1,047
 
 - C2-29: 1,047 characters; C2-25: 1,240; C2-46: 729; C2-52: 794; C2-23/C2-24: 2,340; C2-26: 994.
 - **Total: 7,144 characters** removed across seven scenes.
+
+
+## C2-36 / C2-37 Friday-to-Saturday continuity pass — 28 December 2026
+
+- C2-36: removed **1,641 characters** of repeated explanations around a passer-by's comment, the limitations of an empty drawing, and the trial not being a performance/report. Preserved the passer-by's shade/route concern, Candy's own sit/stand/bag test, the distinction between a reference mark and a fixed bench position, and the low-pressure intention to notice the next day's use without accepting responsibility.
+- C2-37: removed **650 characters** of repeated framing around Tara not advising the residents, the emotional difficulty of accepting a group edit, and the decision to wait for the next rehearsal before privately revising again. Preserved her specific musical transition experiment, both C2-48 callback paths, the collaborative arrangement, her ownership of the next rehearsal and the boundary between her music group and the neighbourhood trial.
+- No choices, cast, locations, schedules, flags, route gates, tasks or systems changed. Screenplay commits: `329a1d8b121b995de9fb265f60cda4823dce41ec` and `5cce8343d96d027f8126507f2e37eafbe029c5c8`. Exact-head verification and route recount pending.
+
+## Consolidated repetition total — current editorial batch
+
+- C2-29: 1,047; C2-25: 1,240; C2-46: 729; C2-52: 794; C2-23/C2-24: 2,340; C2-26: 994; C2-36: 1,641; C2-37: 650.
+- **Total: 9,435 characters** removed across nine scenes.
