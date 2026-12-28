@@ -11,6 +11,12 @@ const { chapterOneStory } = await import('data:text/javascript;base64,' + Buffer
 
 const story = chapterOneStory;
 const ids = Object.keys(story);
+const playerChoices = (beat) => {
+  const choices = beat.choices ?? [];
+  if (beat.autoChoice === undefined) return choices;
+  const selected = choices[beat.autoChoice];
+  return selected ? [selected] : [];
+};
 
 test('Week One closing narration trusts concrete details instead of explaining the theme', () => {
   assert.doesNotMatch(story['saturday-end'].text, /that is probably why it felt real/i);
@@ -567,7 +573,7 @@ test('every authored beat can be reached from the opening', () => {
     visited.add(id);
     const beat = story[id];
     if (beat.next) pending.push(beat.next);
-    for (const choice of beat.choices ?? []) pending.push(choice.next);
+    for (const choice of playerChoices(beat)) pending.push(choice.next);
   }
   assert.deepEqual([...ids].filter(id => !visited.has(id)), [], 'unreachable story beats were found');
 });
@@ -580,9 +586,9 @@ test('all story routes terminate; the only return path is the one-shot Sunday ca
     assert.ok(!active.has(id), 'unexpected story loop detected at ' + id);
     active.add(id);
     const beat = story[id];
-    const choices = ['sunday-evening', 'sunday-evening-followup'].includes(id)
-      ? (beat.choices ?? []).filter(choice => !choice.requiresNotFlag)
-      : (beat.choices ?? []);
+    const choices = playerChoices(beat).filter(choice =>
+      !['sunday-evening', 'sunday-evening-followup'].includes(id) || !choice.requiresNotFlag
+    );
     const destinations = [...(beat.next ? [beat.next] : []), ...choices.map(choice => choice.next)];
     if (destinations.length === 0) assert.equal(id, 'sunday-end', 'unexpected terminal beat: ' + id);
     for (const destination of destinations) visit(destination);
@@ -805,8 +811,8 @@ test('chapter one maintains a growing minimum narrative length', () => {
     const key = id + '|' + [...consumed].sort().join(',');
     if (memo.has(key)) return memo.get(key);
     const beat = story[id];
-    const own = countWords(beat.text) + (beat.choices ?? []).reduce((sum, choice) => sum + countWords(choice.label), 0);
-    const choices = (beat.choices ?? []).filter(choice => !choice.requiresNotFlag || !consumed.has(choice.requiresNotFlag));
+    const own = countWords(beat.text) + playerChoices(beat).reduce((sum, choice) => sum + countWords(choice.label), 0);
+    const choices = playerChoices(beat).filter(choice => !choice.requiresNotFlag || !consumed.has(choice.requiresNotFlag));
     const routes = [
       ...(beat.next ? [{ destination: beat.next, flags: [] }] : []),
       ...choices.map(choice => ({
@@ -1924,10 +1930,10 @@ test('neighbour-home explorer expands its content panel instead of leaving the g
 
 
 
-test('Chapter One exposes reproducible narrative length and route metrics', () => {
+test('Chapter One exposes reproducible player-visible narrative length and route metrics', () => {
   const wordCount = (value) => value.trim().split(/\s+/).filter(Boolean).length;
   const totalWords = Object.values(story).reduce((total, beat) => {
-    return total + wordCount(beat.text ?? '') + (beat.choices ?? []).reduce((sum, choice) => {
+    return total + wordCount(beat.text ?? '') + playerChoices(beat).reduce((sum, choice) => {
       return sum + wordCount(choice.label ?? '') + wordCount(choice.response ?? '');
     }, 0);
   }, 0);
@@ -1941,7 +1947,7 @@ test('Chapter One exposes reproducible narrative length and route metrics', () =
     active.add(key);
     const beat = story[id];
     const ownWords = wordCount(beat.text ?? '');
-    const choices = (beat.choices ?? []).filter(choice => !choice.requiresNotFlag || !consumed.has(choice.requiresNotFlag));
+    const choices = playerChoices(beat).filter(choice => !choice.requiresNotFlag || !consumed.has(choice.requiresNotFlag));
     const routes = [
       ...(beat.next ? [{ destination: beat.next, words: 0, flags: [] }] : []),
       ...choices.map(choice => ({
@@ -1983,9 +1989,9 @@ test('Chapter One exposes reproducible narrative length and route metrics', () =
     allBranchWords: totalWords,
     shortestDeclaredPathWords: routes.shortest,
     longestDeclaredPathWords: routes.longest,
-    declaredGraphPathsIgnoringPositiveFlagGates: String(routes.count)
+    displayedGraphPathsIgnoringPositiveFlagGates: String(routes.count)
   };
-  console.log('CHAPTER_ONE_DECLARED_GRAPH_METRICS ' + JSON.stringify(metrics));
+  console.log('CHAPTER_ONE_PLAYER_VISIBLE_GRAPH_METRICS ' + JSON.stringify(metrics));
   assert.ok(metrics.allBranchWords > 15000, 'Chapter One should retain substantial authored branch content');
   assert.ok(metrics.longestDeclaredPathWords > 10000, 'the longest complete route should remain substantial');
   assert.ok(metrics.shortestDeclaredPathWords > 3000, 'declining optional scenes should still leave a satisfying chapter');
