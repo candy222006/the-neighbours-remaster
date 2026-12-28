@@ -1805,3 +1805,16 @@ These are current source-derived authoring metrics, not measured playtime. They 
 The in-world phone already provides distinct daily check-ins from Amma and Nandini from Day One through the first six weeks. Those messages have character-specific prompts and optional replies, with family chats, contacts, notifications and direct calls available from the start. Chapter One's Monday closing narration now acknowledges the two incoming family check-ins without reproducing their content in the screenplay. The Friday individual calls and Sunday group video call remain optional; the daily phone system carries the ordinary contact on days when Candy does not call.
 
 The executable story source is `src/story/chapter-1.ts`. The daily message system and its six-week coverage are implemented in `src/story/family-checkins.ts` and tested in `tests/family-checkins.test.mjs`. The Monday narrative acknowledgement is covered in `tests/story.test.mjs`.
+
+
+## Runtime editorial correction — 29 December 2026
+
+The current Chapter One runtime remains `src/story/chapter-1.ts`; this screenplay is a planning reference, not a verbatim runtime export. The runtime correction branch `avi/chapter-one-dialogue-flow-roman-kannada` makes the following player-facing changes:
+
+- Kannada is written only in Roman letters. No Kannada Unicode characters remain in the Chapter One runtime source.
+- Spellings favour immediate readability (for example, `Howdu`, `tumba`, `nanu`, `ninu`, `hogbeku`) rather than academic-looking doubled vowels.
+- Twenty-five routine conversational beats now present one **CONTINUE** action instead of a menu. These defaults are restricted to dialogue-only branches without relationship, memory or flag effects.
+- Meaningful choices and actual activity decisions remain interactive. The four central story-choice target remains the editorial authority; routine topic prompts are not to be counted as central choices.
+- Regression tests were updated for Romanised Kannada, missed-scene dialogue and the continue-only beats. The last recorded CI run before these corrections failed four tests; the corrections have not yet received a new exact-head CI run. Do not claim verification until a fresh run passes.
+
+This pass does not claim to have completed the full Chapter One continuity, pacing, choice-accessibility or runtime reconciliation audit. Those remain open release gates.
