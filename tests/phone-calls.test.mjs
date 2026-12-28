@@ -103,5 +103,5 @@ test('phone launcher indicators reuse the existing unread and due-reminder sourc
   }
   assert.match(home, /phone-home-app-badge/);
   assert.match(home, /app\.count > 9 \? '9\+'/);
-  assert.match(home, /app\.count \+ ' new'/);
+  assert.match(home, /app\.count \+ ' items'/);
 });
