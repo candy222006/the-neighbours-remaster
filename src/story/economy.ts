@@ -1,6 +1,6 @@
 import type { EconomyState, StoreItem } from './types';
 import { performInteraction } from '../world/interactions';
-import { MARKET_PRODUCTS, getMarketProduct, recordMarketPurchase } from '../world/market';
+import { MARKET_PRODUCTS, getMarketDailyPrice, getMarketProduct, recordMarketPurchase, type MarketPricePeriod } from '../world/market';
 import { PHARMACY_PRODUCTS } from '../world/pharmacy';
 
 export const raviStoreItems: StoreItem[] = [
@@ -191,6 +191,7 @@ export function purchaseMarketBasket(
   state: EconomyState,
   flags: readonly string[],
   dayIndex: number,
+  period: MarketPricePeriod,
   lines: readonly MarketBasketLine[]
 ): MarketBasketPurchaseResult {
   if (!Array.isArray(lines) || lines.length === 0) return { ok: false, reason: 'empty-basket', state, flags: [...flags] };
@@ -213,7 +214,7 @@ export function purchaseMarketBasket(
       return { ok: false, reason: stock.reason === 'sold-out' ? 'sold-out' : 'invalid-quantity', state, flags: [...flags] };
     }
     nextFlags = stock.flags;
-    total += product.price * line.quantity;
+    total += getMarketDailyPrice(product, dayIndex, period) * line.quantity;
     if (!Number.isSafeInteger(total)) return { ok: false, reason: 'invalid-state', state, flags: [...flags] };
     effects.push({ inventory: { itemId: product.id, delta: line.quantity } });
   }
