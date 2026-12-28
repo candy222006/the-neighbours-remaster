@@ -4887,7 +4887,7 @@ If an eligible resident was present, I step away while the conversation continue
 
 Monday, 29 June.
 
-The date has moved on, but the neighbourhood has not turned into something else overnight. The last two weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day. Some conversations lasted only a few minutes. Some stayed with me after I had gone home. A few things remain unsettled, and the town has not stopped because of that.
+The date has moved on. The last two weeks were made of small things: doors opening, plans changing, people disagreeing and then carrying on with their day. Some conversations lasted only a few minutes; others stayed with me after I had gone home. A few things remain unsettled, but the town has not stopped because of that.
 
 I think about the square. If I completed C2-12 with at least one eligible resident present and heard the resident-led discussion, I remember the next step that followed my choice. If I kept the clear path as the first priority, I remember that the residents chose to examine the route with the bench occupied; I do not assume the layout was already changed or proven easier. If I prioritised the shaded sitting place, I remember that the residents kept the shaded seat as part of the temporary trial while leaving the route open for further observation. If I asked to compare both layouts on different days, I remember that the residents kept the alternatives open and chose ordinary use over treating one afternoon as a final answer. If I stayed out of the decision, I remember that the residents kept the arrangement temporary and made their next step without relying on my preference. If I completed C2-12 as a Candy-only observation because no eligible resident was present, I remember only my own private preference and the temporary arrangement I saw; I do not claim the residents heard me or changed their next step. If I missed C2-12, I do not claim to know which next step the residents chose.
 
@@ -4915,11 +4915,11 @@ If Ananya's design work was part of my time here, her sketches have made me look
 
 If I visited Ananya for the client-room follow-up, I remember that the client tried moving the chair before waiting for a finished drawing. The route became easier to use, but the corner still needed a lighting check. Ananya left that next decision with the people who live in the room; the project was not finished just because one adjustment helped.
 
-I do not need to turn every conversation into a lesson. Some of them were simply pleasant. Some were awkward for a moment and then passed. Some people were busy. Others had time to sit and talk. Nobody has become a different person because I spent two weeks nearby, and I have not become responsible for keeping the town in motion.
+I do not need to turn every conversation into a lesson. Some were simply pleasant; others were awkward for a moment and then passed. Some people were busy, while others had time to sit and talk. Nobody has become a different person because I spent two weeks nearby, and I have not become responsible for keeping the town in motion.
 
-There are still things nobody has settled. That does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not. The square may look slightly different next time I pass. The bakery will make another batch. Ajja will decide whether to take the lake path or the other side. Nandini will keep thinking about her course. Meera will choose what to photograph. Devika will return to the work she set aside. Their lives do not wait for a chapter to end.
+A few things remain unsettled, but that does not make the week unfinished. The people here will keep making their own decisions tomorrow, whether I am there to see them or not. The square may look slightly different next time I pass. The bakery will make another batch. Ajja will decide whether to take the lake path or the other side. Nandini will keep thinking about her course. Meera will choose what to photograph. Devika will return to the work she set aside. Their lives do not wait for a chapter to end.
 
-The house is quiet. I can hear movement from the kitchen and the faint sound of the newspaper being folded. There is no ceremony to mark the date. The calendar has moved forward, and the ordinary day has begun.
+The house is quiet. I can hear movement from the kitchen and the faint sound of the newspaper being folded. The morning has begun without ceremony.
 
 My phone lights up on the desk. Arjun has sent a message.
 
