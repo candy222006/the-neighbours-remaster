@@ -556,14 +556,21 @@ function renderPhone(): void {
     const draft = $('#phone-message-draft') as HTMLTextAreaElement;
     const count = $('#phone-message-count');
     const send = $('#phone-message-send') as HTMLButtonElement;
+    const groupJoined = state.flags.includes('joined-lane-group');
+    const note = $('#phone-message-composer-note');
+    note.textContent = groupJoined
+      ? 'Your message is saved with this game slot. Neighbours reply only when a story message arrives; sending a note does not create an automatic reply.'
+      : 'Join the Lane Residents group through the story before sending a message here.';
+    draft.disabled = !groupJoined;
     const updateDraftState = (): void => {
       count.textContent = draft.value.length + ' / ' + PLAYER_PHONE_MESSAGE_MAX_LENGTH;
-      send.disabled = !draft.value.trim() || draft.value.length > PLAYER_PHONE_MESSAGE_MAX_LENGTH;
+      send.disabled = !groupJoined || !draft.value.trim() || draft.value.length > PLAYER_PHONE_MESSAGE_MAX_LENGTH;
     };
     draft.oninput = updateDraftState;
     updateDraftState();
     composer.onsubmit = event => {
       event.preventDefault();
+      if (!groupJoined) { toast('Join the Lane Residents group before sending a message.'); return; }
       const result = createPlayerPhoneMessage(state.flags, draft.value, getObjectiveDayIndex(), currentPhoneReminderPeriod());
       if (!result) {
         toast('Your message is empty, too long or the saved outbox is full.');
