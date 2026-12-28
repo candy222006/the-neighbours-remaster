@@ -596,3 +596,7 @@ C2-23 now gives Candy a more natural, self-directed encounter after rain. He ans
 ## Chapter Two C2-12 attendance continuity correction — 28 December 2026
 
 The C2-12 presence audit now applies to the entire scene, not only the lead selection. Opening observations and pair dialogue require each named resident to be both known to Candy and actually present. Earlier household contributions may appear only as memory callbacks and do not imply current attendance. When no eligible lead is present, the full scene remains Candy-only, with no resident discussion or changed outcome.
+
+## C2-12 lead-priority clarification — 28 December 2026
+
+Lead selection is explicitly Ananya, then Meera, then Devika among residents Candy has met who are actually present. Paired dialogue requires both residents to be known and present. If none qualify, resident-present narration is omitted and the scene remains Candy-only.
