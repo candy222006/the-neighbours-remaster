@@ -1,3 +1,10 @@
+## Follow-up — 29 December 2026 (route-metric pruning regression)
+
+- Added a focused regression proving that Saturday-plan flags remain relevant at Saturday morning, are discarded from the Sunday callback hub's memo key, and no gate flags remain relevant at the terminal Sunday ending.
+- Test commit: `dcef0639ffcdf827fbf4146e034f7fe5ceadb0f6`.
+- The same branch also contains the Chapter One script, route-accessibility matrix and narrative-audit notes documenting the OOM failure and correction.
+- Latest branch head after these updates: `dcef0639ffcdf827fbf4146e034f7fe5ceadb0f6`. Exact-head CI remains pending; no local test run is claimed.
+
 ## Current execution update — 29 December 2026 (Chapter One route-metric test memory fix)
 
 - Refreshed live state: PR #371 remains open, draft and unmerged; current head is `c5ff978dbf2d02a0cc3d2764ee034b4c2922da9b`. The PR base is still `a584c2dc838232c5f9abbde888c76179acd0f5a6`; current main has advanced, so the PR is diverged/non-mergeable. Do not rebase or merge during the editorial pass.
