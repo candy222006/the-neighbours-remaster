@@ -1281,7 +1281,7 @@ The verified #2962 baseline was 51,823 / 51,884 / 52,011 shortest/representative
 
 ## C2-46 continuity and callback-gate audit — 28 December 2026
 
-- Rechecked the complete C2-46 scene against its timeline entry, character-arc note and C2-14 close. C2-46 is Ananya's client-room follow-through from C2-51, not a shared-square design scene. The same scene includes a brief offscreen call about one child's school model and then the personal exchange about Candy's own room.
+- Rechecked the complete C2-46 scene against its timeline entry, character-arc note and C2-14 close. C2-46 is Ananya's client-room follow-through from C2-51, not a shared-square design scene. The same scene includes a brief offscreen call about one child's paper-bridge school project and then the personal exchange about Candy's own room.
 - The C2-14 client-room memory is now explicitly marked as an attendance-gated callback: display only when Candy attended C2-46; omit it on missed-scene routes. This aligns the screenplay with the route matrix and prevents the close from implying knowledge Candy did not acquire.
 - No new named NPC, route flag, choice, schedule, location, system, professional obligation or romance milestone is created. The callback uses the existing scene-attendance state; no new state is required.
 - The route-count script's author-marker list was updated so the author-only gate is excluded from player-facing word totals while the callback prose remains countable on the full-attendance route. A fresh parser execution is still required before publishing any updated route count.
