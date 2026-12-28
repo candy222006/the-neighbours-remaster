@@ -2404,10 +2404,6 @@ I study the arrow on the plan.
 
 Kiran nods. The surface is uneven too, but neither observation proves the cause. He says the first useful question is often not "what is broken?" but "what exactly did someone see, and when?"
 
-He tells Candy about a site visit where a client had sent a close photograph of a damp patch. The photograph made it look as if the problem was directly below the mark. When Kiran visited, the water had travelled from a different part of the building. The visible patch was real, but the assumed cause was wrong.
-
-**KIRAN:** If I had told them what I thought from the photograph, they might have paid to repair the wrong place.
-
 The next question belongs to the person qualified to inspect the issue. A neighbour can report a concern without becoming an investigator.
 
 Candy asks whether people find that answer frustrating.
