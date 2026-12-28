@@ -4024,44 +4024,6 @@ Before Candy leaves, Rohan checks the draft one last time. He has either sent a 
 
 He says it more to himself than to me. Then he puts the phone away and asks whether Candy wants to come by again sometime. The question is open; there is no date attached.
 
-He reads the draft aloud. It sounds less like an invitation and more like a list of conditions. He stops halfway through, looks at the phone and deletes the last two lines.
-
-**ROHAN:** I keep thinking if I don't plan enough, people will arrive and have nothing to do. Then I plan so much that it sounds like they have to follow a programme.
-
-I ask whether the previous game night went badly.
-
-**ROHAN:** No. That's why I'm doing this again. It was fun. But I kept checking whether everyone was enjoying the same game, whether the food was enough, whether somebody wanted to change teams. I was playing and hosting and checking the clock at the same time.
-
-He says that after everyone left, he remembered the parts he had not enjoyed: pausing a game to explain a rule again, trying to choose something that would suit everybody, and worrying that a quiet person might be bored. He had treated each pause as something he needed to fix. Later, one of his friends told him the evening had been relaxed. Rohan had not noticed because he was busy monitoring it.
-
-**ROHAN:** I think I was the only person who thought it needed managing.
-
-He puts the phone down and leans back against the sofa. He says he wants to invite the same loose group again, but he does not want to promise a particular game or a perfect evening. People can arrive, choose something, change their minds and leave when they need to. If nobody wants to play the same thing, they can sit and talk. That should not count as a failed plan.
-
-I ask whether he is worried that people will think he has not organised anything.
-
-**ROHAN:** Maybe. But if I have to entertain everybody, I don't get to enjoy having them over.
-
-He picks up the controller and turns it over in his hands. The console is still off. He says the message only needs to tell people when he is thinking of having the evening and that they can bring a game if they want. The rest can be decided once they are there.
-
-He types a shorter version. It gives a day and a broad start time, says there will be something to play, and leaves the rest open. He does not list a backup plan or ask everyone to confirm what they intend to do. He reads it once, then once more.
-
-**ROHAN:** That's better. It sounds like I actually want them to come, not like I'm assigning them a slot.
-
-He does not send it while I am watching. He says he will check the day with the people he wants to invite, then send the message when he knows it works. The invitation is not a test of whether anyone likes him. It is a way to make room for an evening that might be enjoyable.
-
-I ask what happens if only two people can come.
-
-**ROHAN:** Then two people come. We can still play something. If nobody can, I'll do something else. It doesn't mean I need to keep moving the date until everybody is free.
-
-He looks at the screen again. There is a temptation to add one more sentence about bringing snacks, but he leaves it out. People can ask if they need to know anything. He does not need to anticipate every possible question before sending a simple invitation.
-
-The controller is still beside him. He switches the console on and opens a game, but does not start a match immediately. He says he might practise for a little while, though he is not trying to become better before the next evening. He just wants to play.
-
-**ROHAN:** I forgot that I can use the console when nobody's coming over.
-
-He laughs at the thought, then chooses a game. The draft remains saved on his phone. The next step is his: check the date, send the invitation, and let the people who receive it decide whether they can come. He does not need Candy to approve the wording or take responsibility for making the evening work.
-
 **Continuity:** This is the earlier invitation decision. C2-26 is the later follow-up, where Rohan plays with Candy without turning the visit into a hosted event. If C2-58 was seen, C2-26 may reflect the chosen invitation approach; if it was missed, C2-26 stands alone. No weekly game-night schedule, attendance obligation or group-management duty is created. The four invitation outcomes are mutually exclusive narrative memories: `r2-invite-one-game`, `r2-invite-delegate`, `r2-invite-open-time` or `r2-invite-unsent`.
 
 ## C2-59 — The work she hasn't agreed to
@@ -4117,50 +4079,6 @@ She shows me the screen. The image is simple: the wall, the leaves and a patch o
 
 The client may reply later. The original work remains on schedule, and the extra request has a clear answer. Meera has not solved anyone else's problem; she has decided what work she is willing to accept.
 
-
-Meera puts the phone beside the notebook, screen down. She does not keep checking for a reply. The message has been sent; the original delivery is still the work in front of her.
-
-I ask whether she ever worries that a client will stop calling after she says no to an extra request.
-
-**MEERA:** Of course. Anyone who says they never worry is probably pretending. But if I say yes to something I can't do properly, they may not call again for a different reason.
-
-She explains that the difficult part is not always the amount of work. Sometimes it is the uncertainty around it. A client may think an extra image is a small adjustment because they have not seen the time spent returning to a location, waiting for the light, checking the frame and making a selection. Meera does not expect every client to understand the process in detail. She does expect the agreement to describe what they are asking her to deliver.
-
-She opens the notebook again and looks at the original list. The first assignment is already marked with small ticks. She has checked the image sequence, the colour balance and the file names. There is one frame she is still considering, not because the client asked for another version but because she wants to be certain the set reads well together.
-
-**MEERA:** That's the part I don't want to rush. I can make more pictures. Choosing the right ones is the actual work.
-
-She shows me a contact sheet with the images reduced to small rectangles. The photographs are not large enough to inspect every detail, but the sequence is visible. One image feels too similar to the one before it. Another is stronger on its own but interrupts the rhythm of the set.
-
-She moves the second image beside the fourth, then returns it to its original place. The order changes the way the assignment feels. A photograph can be technically good and still be wrong for the sequence.
-
-**MEERA:** If I send everything, I'm asking the client to do the editing I was hired to do.
-
-She says she used to keep extra frames in the delivery because she was afraid of leaving something out. It made the client choose between photographs that had not been selected for the same purpose. Now she would rather deliver a smaller set with a clear reason for each image. If a client wants alternatives, she can discuss them, but she does not want quantity to stand in for judgement.
-
-I ask whether the personal photographs she makes here follow the same rules.
-
-**MEERA:** Some of them do. Some don't need a rule beyond whether I want to remember the light.
-
-She turns the contact sheet back towards herself and closes the notebook. The image she took earlier of the leaves is still on the camera. She checks it once more, then leaves it where it is. It does not need to join the client set or become part of the shared-space record. It can remain a photograph she made because she noticed something.
-
-Her phone vibrates again. She glances at the screen but does not open the message. The original delivery is not due this minute. She has enough time to finish the selection carefully, and she does not want the new request to pull her attention away from work already agreed.
-
-**MEERA:** I'll read it when I get home. I don't have to answer every message at the moment it arrives.
-
-She packs the camera, closes the notebook and checks that the memory card is in its case. The extra request remains unresolved as a separate possibility. Meera has not rejected the client or accepted the new work; she has made the boundary clear and left room for a proper discussion if both sides want one.
-
-I ask if that feels easier now.
-
-**MEERA:** It feels clearer. Easier might come later.
-
-She stands and looks once along the path. The leaves have moved in the breeze, and the patch of light she photographed has shifted away from the wall. She does not take another picture. There will be other mornings, and not every one has to become a deliverable.
-
-For a moment she looks at the camera bag, then at the notebook tucked into its side pocket.
-
-**MEERA:** I like this work because I get to notice things. I don't want to turn every minute I notice something into something somebody can buy.
-
-She says it without making a speech of it. The paid assignment matters; so does the part of her practice that remains hers. She starts walking towards home at an ordinary pace. The client can answer when ready. The photographs she has already promised will still be delivered, and the next decision will be made when there is enough information to make it properly.
 
 **Continuity:** This is Meera's independent freelance-work decision, separate from the neighbourhood photo record. No client identity, fee, deadline or future contract is fixed beyond the terms she is considering. Candy's response is informal conversation, not professional advice or approval. The shared-space photographs remain governed by their separate consent and editorial rules.
 
