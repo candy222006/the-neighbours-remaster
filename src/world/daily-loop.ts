@@ -33,6 +33,8 @@ export type ScheduledPerson = {
   activity: string;
   locationId: LocationId;
   status: 'around' | 'busy';
+  /** Exact room used when this resident's scheduled location is the grandparents' home. */
+  homeRoomId?: 'living-room' | 'kitchen' | 'veranda' | 'bedroom' | 'entrance' | 'dining-room' | 'garden';
   requiresFlag?: string;
   blockedByFlag?: string;
   availableOnDayIndex?: number;
@@ -115,16 +117,16 @@ export const WEEKLY_SCHEDULE: ScheduledPerson[] = [
   { id: 'kavya-baker', name: 'Kavya', role: 'Baker', activity: 'Arranging the fresh morning trays and checking the ovens', locationId: 'bakery', status: 'around', days: allDays, periods: ['MORNING'] },
   { id: 'kavya-baker', name: 'Kavya', role: 'Baker', activity: 'Serving customers and preparing the next small batch', locationId: 'bakery', status: 'around', days: allDays, periods: ['AFTERNOON'] },
   { id: 'kavya-baker', name: 'Kavya', role: 'Baker', activity: 'Wiping down the counter and packing the last orders', locationId: 'bakery', status: 'busy', days: allDays, periods: ['EVENING'] },
-  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Reading the paper and keeping an eye on the lane', locationId: 'home', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Reading the paper and keeping an eye on the lane', locationId: 'home', status: 'around', homeRoomId: 'living-room', days: allDays, periods: ['MORNING'] },
   { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Taking his usual walk by the lake', locationId: 'lake', status: 'around', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['AFTERNOON'] },
-  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Listening to the radio on the veranda', locationId: 'home', status: 'around', days: allDays, periods: ['EVENING'] },
-  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Settling in for the night', locationId: 'home', status: 'busy', days: allDays, periods: ['NIGHT'] },
-  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Reading or tending to a small repair at home', locationId: 'home', status: 'busy', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['AFTERNOON'] },
-  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Preparing breakfast and sorting out the day', locationId: 'home', status: 'around', days: allDays, periods: ['MORNING'] },
+  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Listening to the radio on the veranda', locationId: 'home', status: 'around', homeRoomId: 'veranda', days: allDays, periods: ['EVENING'] },
+  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Settling in for the night', locationId: 'home', status: 'busy', homeRoomId: 'bedroom', days: allDays, periods: ['NIGHT'] },
+  { id: 'ajja', name: 'Srinivasa (Ajja)', role: 'Retired', activity: 'Reading or tending to a small repair at home', locationId: 'home', status: 'busy', homeRoomId: 'living-room', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['AFTERNOON'] },
+  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Preparing breakfast and sorting out the day', locationId: 'home', status: 'around', homeRoomId: 'kitchen', days: allDays, periods: ['MORNING'] },
   { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Picking up groceries and household supplies', locationId: 'market', status: 'around', days: ['TUESDAY', 'THURSDAY', 'SATURDAY'], periods: ['AFTERNOON'] },
-  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Watering the plants before dinner', locationId: 'home', status: 'around', days: allDays, periods: ['EVENING'] },
-  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Finishing the last small chores before bed', locationId: 'home', status: 'busy', days: allDays, periods: ['NIGHT'] },
-  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Sorting household things at home', locationId: 'home', status: 'busy', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['AFTERNOON'] },
+  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Watering the plants before dinner', locationId: 'home', status: 'around', homeRoomId: 'garden', days: allDays, periods: ['EVENING'] },
+  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Finishing the last small chores before bed', locationId: 'home', status: 'busy', homeRoomId: 'kitchen', days: allDays, periods: ['NIGHT'] },
+  { id: 'ajji', name: 'Saraswathi (Ajji)', role: 'Homemaker', activity: 'Sorting household things at home', locationId: 'home', status: 'busy', homeRoomId: 'dining-room', days: ['MONDAY', 'WEDNESDAY', 'FRIDAY', 'SUNDAY'], periods: ['AFTERNOON'] },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Taking a short break between client calls', locationId: 'ananya', status: 'around', days: ['TUESDAY', 'FRIDAY'], periods: ['MORNING'], requiresFlag: 'met-ananya' },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Picking up household groceries and a few samples for the square', locationId: 'market', status: 'around', days: ['THURSDAY'], periods: ['MORNING'], requiresFlag: 'met-ananya' },
   { id: 'ananya', name: 'Ananya Rao', role: 'Interior designer', activity: 'Collecting samples and supplies for a client project', locationId: 'market', status: 'busy', days: weekdays, periods: ['AFTERNOON'], requiresFlag: 'met-ananya' },
