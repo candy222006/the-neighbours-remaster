@@ -1,3 +1,9 @@
+## C2-14 screenplay cleanup — 29 December 2026
+
+Removed the author-only route-count/history tail from the player-facing screenplay. Historical verification is maintained in the route inventory. Corrected isolated exact-source parser result remains **72,110 shortest / 72,161 representative / 72,312 longest**. Node suite/CI not yet executed; no timed playthrough claimed.
+
+---
+
 ## C2-70 Kavitha notebook progression — 29 December 2026
 
 Kavitha's field notebook now includes a visible correction and an example of choosing to sketch a plant rather than remove a scarce specimen. This develops her personal curiosity and honest treatment of uncertainty outside the classroom. Added a regression assertion; +256 player-facing words.
