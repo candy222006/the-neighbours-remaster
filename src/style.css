@@ -724,6 +724,14 @@
 .bakery-product>.bakery-stock.is-sold-out{color:#8d4a3c}
 .bakery-product>button{padding:9px 8px;border:1px solid #725339;background:#6a4c32;color:#fff0d5;font-size:8px;font-weight:900;letter-spacing:.1em}
 .bakery-product>button:disabled{opacity:.45}
+.bakery-customer-panel{padding:12px;border:1px solid #d5b58a44;background:#d5b58a0d}
+.bakery-customer-panel>p{margin:8px 0 5px;color:#e2d4c1;font:12px/1.55 Georgia,serif}
+.bakery-customer-panel>small{color:#c9b89f;font-size:10px;line-height:1.5}
+.bakery-order-options{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.bakery-order-options>button{min-height:36px;padding:8px 5px;border:1px solid #725339;background:#6a4c32;color:#fff0d5;font-size:7px;font-weight:900;letter-spacing:.07em}
+.bakery-order-options>button:disabled{opacity:.42}
+@media(max-width:420px){.bakery-order-options{grid-template-columns:1fr}}
+
 .bakery-counter{display:flex;flex-direction:column;gap:13px;padding:14px;border:1px solid #ffffff20;background:#ffffff08}
 .bakery-owner{display:flex;align-items:center;gap:11px}
 .bakery-owner-avatar{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#b88b5c;color:#fff1db;font:23px Georgia,serif}

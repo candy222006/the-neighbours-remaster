@@ -52,3 +52,33 @@ export function recordBakeryPurchase(product: BakeryProduct, dayIndex: number, f
   nextFlags.push(prefix + (purchased + quantity));
   return { ok: true, flags: nextFlags, remaining: remaining - quantity };
 }
+
+export type BakeryPeriod = 'MORNING' | 'AFTERNOON' | 'EVENING' | 'NIGHT';
+export type BakeryCustomerPresence = {
+  description: string;
+  seatingAvailable: boolean;
+};
+
+/** Deterministic ambient bakery customers; no named NPC, relationship or story state is created. */
+export function getBakeryCustomerPresence(period: BakeryPeriod, dayIndex: number): BakeryCustomerPresence {
+  if (!Number.isSafeInteger(dayIndex) || dayIndex < 0) {
+    return { description: 'Kavya is tidying the counter between orders.', seatingAvailable: false };
+  }
+  const alternate = dayIndex % 2 === 1;
+  if (period === 'MORNING') {
+    return alternate
+      ? { description: 'A neighbour in office clothes picks up a paper bag while a student studies the chalk menu.', seatingAvailable: true }
+      : { description: 'A college student waits near the counter as a neighbour chooses the morning buns.', seatingAvailable: false };
+  }
+  if (period === 'AFTERNOON') {
+    return alternate
+      ? { description: 'A parent and child share a vegetable puff near the window.', seatingAvailable: true }
+      : { description: 'Two neighbours linger over coffee while the afternoon tray cools.', seatingAvailable: true };
+  }
+  if (period === 'EVENING') {
+    return alternate
+      ? { description: 'A couple of regulars collect their evening snacks before heading home.', seatingAvailable: true }
+      : { description: 'The little tables are busy with customers stopping in after work.', seatingAvailable: false };
+  }
+  return { description: 'The chairs are being tucked away and Kavya is finishing the day’s clean-up.', seatingAvailable: false };
+}

@@ -1771,6 +1771,12 @@ test('bakery is enterable from daily life and town map with a persistent order a
   assert.match(main, /function talkToKavya\(/);
   assert.match(main, /bakery-order-pending:/);
   assert.match(main, /bakery-order-collected:/);
+  assert.ok(main.includes("for (const mode of ['eat-in', 'takeaway'] as const)"));
+  assert.ok(main.includes("match[3] === 'eat-in' ? 'eat-in' : 'takeaway'"));
+  assert.ok(main.includes("state.flags.push('bakery-order-pending:' + orderKey + ':' + product.id + ':' + mode)"));
+  assert.ok(main.includes("pending.mode === 'eat-in'"));
+  assert.ok(main.includes("getBakeryCustomerPresence(currentWorldPeriod(state.world), state.world.dayIndex)"));
+  assert.ok(main.includes('bakery-customer-presence'));
   assert.match(main, /recordExpense\(state\.economy, product\.price/);
   assert.match(main, /result\.activity\.id === 'visit-bakery'/);
   assert.match(main, /selectedMapLocation === 'bakery'/);
@@ -2095,4 +2101,24 @@ test('every free-roam time advance keeps an active neighbour-home visit aligned 
   for (const index of callLines) {
     assert.ok(lines.slice(index + 1, index + 9).some(line => line.trim() === 'save(true);'), 'time advance at line ' + (index + 1) + ' must persist the updated world and visit snapshot');
   }
+});
+
+
+test('bakery customer presence and window seating vary deterministically with the in-game period', async () => {
+  const source = await readFile(new URL('../src/world/bakery.ts', import.meta.url), 'utf8');
+  const javascript = ts.transpileModule(source, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 }
+  }).outputText;
+  const bakery = await import('data:text/javascript;base64,' + Buffer.from(javascript).toString('base64'));
+  const morningA = bakery.getBakeryCustomerPresence('MORNING', 0);
+  const morningB = bakery.getBakeryCustomerPresence('MORNING', 1);
+  const afternoon = bakery.getBakeryCustomerPresence('AFTERNOON', 0);
+  const evening = bakery.getBakeryCustomerPresence('EVENING', 0);
+  const night = bakery.getBakeryCustomerPresence('NIGHT', 0);
+  assert.match(morningA.description, /student|neighbour/);
+  assert.notEqual(morningA.seatingAvailable, morningB.seatingAvailable);
+  assert.equal(afternoon.seatingAvailable, true);
+  assert.equal(evening.seatingAvailable, false);
+  assert.equal(night.seatingAvailable, false);
+  assert.equal(bakery.getBakeryCustomerPresence('MORNING', -1).seatingAvailable, false);
 });

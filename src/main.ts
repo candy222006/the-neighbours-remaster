@@ -43,7 +43,7 @@ import { resolvePetsInRoom, resolvePetInteraction } from './world/pets/behavior'
 import type { PetId } from './world/pets/types';
 import { COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS } from './world/computer';
 import { getFreelanceCompletionFlag, getFreelanceTask } from './world/freelance-work';
-import { BAKERY_PRODUCTS, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase } from './world/bakery';
+import { BAKERY_PRODUCTS, getBakeryCustomerPresence, getBakeryProduct, getBakeryStockRemaining, recordBakeryPurchase, type BakeryProduct } from './world/bakery';
 import { PHARMACY_PRODUCTS, getPharmacyStockRemaining, recordPharmacyPurchase } from './world/pharmacy';
 import { MARKET_PRODUCTS, MARKET_STALLS, getMarketStall, getMarketStockRemaining, recordMarketPurchase } from './world/market';
 import { CAFE_PRODUCTS, CAFE_SEATS, getCafeProduct } from './world/cafe';
@@ -157,7 +157,7 @@ app.innerHTML = `
     <div class="modal town-map-modal" id="town-map-modal" hidden><div class="modal-card town-map-card" role="dialog" aria-modal="true" aria-labelledby="town-map-title"><header><div><span class="map-eyebrow">COASTAL KARNATAKA · FIELD GUIDE</span><h2 id="town-map-title">Around the neighbourhood</h2></div><button data-close="town-map-modal" aria-label="Close map">×</button></header><p class="small-note map-intro">A growing map of familiar corners, neighbourhood homes and places discovered during the story.</p><div class="town-map-layout"><div class="town-map-art" id="town-map-art" aria-label="Illustrated neighbourhood map"><div class="map-water"></div><div class="map-greenbelt"></div><div class="map-road map-road-main"></div><div class="map-road map-road-side"></div><div class="map-road map-road-lane"></div><span class="map-label map-label-north">NORTH</span><span class="map-label map-label-water">LAKE & GREENBELT</span><div id="town-map-pins"></div></div><aside class="map-location-panel"><span class="map-eyebrow">PLACE DETAILS</span><h3 id="map-location-name">Grandparents’ home</h3><span id="map-location-type" class="map-location-type">HOME</span><p id="map-location-description"></p><div class="map-current-note" id="map-current-note">YOU ARE HERE</div><button class="visit-location-button" id="visit-location-button" type="button" hidden>ENTER PLACE <span>→</span></button></aside></div><div class="map-directory-heading"><strong>PLACES IN THE FIRST WEEK</strong><span>Select a pin to learn more</span></div><div class="map-directory" id="map-directory"></div><p class="map-footnote">Choose a place to see its details. Neighbour homes can be visited when a resident is home and free; private rooms still require an invitation.</p></div></div>
     <div class="modal store-modal" id="store-modal" hidden><section class="store-interior" role="dialog" aria-modal="true" aria-labelledby="store-title"><header class="store-header"><div><span class="map-eyebrow">RAVI STORES · EST. 1998</span><h2 id="store-title">A little bit of everything</h2><p>Ceiling fan hums overhead. Somewhere behind the counter, a radio plays an old Kannada song.</p></div><button type="button" data-close="store-modal" aria-label="Leave Ravi Stores">×</button></header><div class="store-room"><div class="store-shelf"><span class="store-sign">BISCUITS · SNACKS</span><div class="store-goods"><button data-store-action="parle-g" type="button"><span class="goods-packet packet-yellow">PARLE-G</span><strong>Parle-G</strong><small>₹10 · biscuit</small></button><button data-store-action="good-day" type="button"><span class="goods-packet packet-brown">GOOD DAY</span><strong>Good Day</strong><small>₹20 · cookies</small></button><button data-store-action="mixture" type="button"><span class="goods-packet packet-red">MIXTURE</span><strong>Spicy mixture</strong><small>₹15 · savoury</small></button></div></div><div class="store-counter"><div class="counter-note">A small bell rests beside the weighing scale.</div><div class="counter-owner"><div class="owner-avatar">R</div><div><strong>Ravi uncle</strong><span>Shopkeeper · always in the middle of three things</span></div></div><button class="store-talk" data-store-action="talk-ravi" type="button">SAY HELLO <span>→</span></button></div><div class="store-shelf household-shelf"><span class="store-sign">HOUSEHOLD ESSENTIALS</span><div class="household-goods"><button data-store-action="soap" type="button">Soap <small>₹28</small></button><button data-store-action="tea-powder" type="button">Tea powder <small>₹65</small></button><button data-store-action="notebook" type="button">Ruled notebook <small>₹35</small></button></div></div></div><div class="store-finances"><div><span>YOUR WALLET</span><strong id="store-wallet">₹500</strong></div><div><span>YOUR BAG</span><strong id="store-inventory">Empty</strong></div></div><div class="store-detail" aria-live="polite"><span class="map-eyebrow">A CLOSER LOOK</span><p id="store-detail-text">The shelves are packed close together, but everything seems to have its place. Choose something to inspect, or say hello to Ravi uncle.</p><button id="store-buy-button" class="store-buy-button" type="button" hidden>BUY ITEM</button></div><footer class="store-footer"><span>OPEN MOST DAYS · MORNING TO EVENING</span><button type="button" data-close="store-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal tea-stall-modal" id="tea-stall-modal" hidden><section class="tea-stall-interior" role="dialog" aria-modal="true" aria-labelledby="tea-stall-title"><header class="tea-stall-header"><div><span class="map-eyebrow">THE OLD JUNCTION · EST. 1987</span><h2 id="tea-stall-title">A cup before the road</h2><p>The kettle hisses behind the counter. Rain taps the blue tarpaulin roof while two regulars argue over the morning paper.</p></div><button type="button" data-close="tea-stall-modal" aria-label="Leave the tea stall">×</button></header><div class="tea-stall-scene"><div class="tea-stall-counter"><span class="tea-stall-sign">HOT TEA · COFFEE · TIFFIN</span><div class="tea-kettle" aria-hidden="true">♨</div><div><strong>The tea-stall owner</strong><p>“ಬನ್ನಿ, ಕೂತ್ಕೊಳ್ಳಿ. Tea ಬೇಕಾ? Fresh batch just now.”</p></div></div><div class="tea-stall-regulars"><span class="tea-stall-sign">THE REGULAR TABLE · PEOPLE COME AND GO</span><div id="tea-stall-regulars-live" aria-live="polite"><p>The familiar faces change with the hour. Someone usually has a newspaper open beside the tea glasses.</p></div></div><div class="tea-stall-menu"><span class="tea-stall-sign">TODAY’S CHALK MENU</span><button type="button" data-tea-order="tea" data-price="15"><strong>Ginger tea</strong><span>₹15</span></button><button type="button" data-tea-order="coffee" data-price="20"><strong>Filter coffee</strong><span>₹20</span></button><button type="button" data-tea-order="bajji" data-price="25"><strong>Onion bajji</strong><span>₹25</span></button></div><div class="tea-stall-seat"><span class="tea-stall-sign">A MOMENT TO YOURSELF</span><p id="tea-stall-detail" aria-live="polite">A steel tumbler lands on the counter with a soft ring. The owner gives you time to decide.</p><button type="button" data-tea-talk="owner">ASK WHAT’S FRESH</button><button type="button" data-tea-talk="seat">TAKE THE WINDOW SEAT</button></div></div><div class="tea-stall-wallet"><span>YOUR WALLET</span><strong id="tea-stall-wallet">₹500</strong><span id="tea-stall-wallet-note">Orders are recorded as purchases, not added to your bag.</span></div><footer class="store-footer"><span>A SMALL PLACE WITH A LONG MEMORY</span><button type="button" data-close="tea-stall-modal">BACK TO TOWN MAP</button></footer></section></div>
-    <div class="modal bakery-modal" id="bakery-modal" hidden><section class="bakery-interior" role="dialog" aria-modal="true" aria-labelledby="bakery-title"><header class="bakery-header"><div><span class="map-eyebrow">KAVYA’S BAKERY · FRESH EVERY MORNING</span><h2 id="bakery-title">Something warm from the oven</h2><p>The glass counter catches the light. A tray is cooling near the back, and the room smells faintly of butter and toasted coconut.</p></div><button type="button" data-close="bakery-modal" aria-label="Leave the bakery">×</button></header><div class="bakery-scene"><div class="bakery-display"><span class="bakery-sign">TODAY’S COUNTER</span><div id="bakery-menu" class="bakery-menu"></div></div><aside class="bakery-counter"><div class="bakery-owner"><div class="bakery-owner-avatar">K</div><div><strong>Kavya</strong><span>Baker · remembers what regulars usually order</span></div></div><button type="button" id="bakery-talk-button">ASK KAVYA WHAT’S FRESH</button><div class="bakery-detail" aria-live="polite"><span class="map-eyebrow">YOUR ORDER</span><p id="bakery-detail-text">Have a look through the counter. Kavya has just brought out a fresh tray.</p><button type="button" id="bakery-collect-button" hidden>COLLECT YOUR ORDER</button></div></aside></div><div class="bakery-wallet"><span>YOUR WALLET</span><strong id="bakery-wallet">₹500</strong></div><footer class="store-footer"><span>SMALL BATCHES · MADE FRESH · TAKE YOUR TIME</span><button type="button" data-close="bakery-modal">BACK TO TOWN MAP</button></footer></section></div>
+    <div class="modal bakery-modal" id="bakery-modal" hidden><section class="bakery-interior" role="dialog" aria-modal="true" aria-labelledby="bakery-title"><header class="bakery-header"><div><span class="map-eyebrow">KAVYA’S BAKERY · FRESH EVERY MORNING</span><h2 id="bakery-title">Something warm from the oven</h2><p>The glass counter catches the light. A tray is cooling near the back, and the room smells faintly of butter and toasted coconut.</p></div><button type="button" data-close="bakery-modal" aria-label="Leave the bakery">×</button></header><div class="bakery-scene"><div class="bakery-display"><span class="bakery-sign">TODAY’S COUNTER</span><div id="bakery-menu" class="bakery-menu"></div></div><aside class="bakery-counter"><div class="bakery-owner"><div class="bakery-owner-avatar">K</div><div><strong>Kavya</strong><span>Baker · remembers what regulars usually order</span></div></div><div class="bakery-customer-panel"><span class="map-eyebrow">AROUND THE WINDOW TABLE</span><p id="bakery-customer-presence">A few neighbours are stopping by for something warm.</p><small id="bakery-seating-note">A table is available for eating in.</small></div><button type="button" id="bakery-talk-button">ASK KAVYA WHAT’S FRESH</button><div class="bakery-detail" aria-live="polite"><span class="map-eyebrow">YOUR ORDER</span><p id="bakery-detail-text">Have a look through the counter. Kavya has just brought out a fresh tray.</p><button type="button" id="bakery-collect-button" hidden>COLLECT YOUR ORDER</button></div></aside></div><div class="bakery-wallet"><span>YOUR WALLET</span><strong id="bakery-wallet">₹500</strong></div><footer class="store-footer"><span>SMALL BATCHES · MADE FRESH · TAKE YOUR TIME</span><button type="button" data-close="bakery-modal">BACK TO TOWN MAP</button></footer></section></div>
     <div class="modal clothing-store-modal" id="clothing-store-modal" hidden><section class="clothing-store-interior" role="dialog" aria-modal="true" aria-labelledby="clothing-store-title"><header class="clothing-store-header"><div><span class="map-eyebrow">MITRA GARMENTS · EVERYDAY CLOTHING</span><h2 id="clothing-store-title">Something comfortable for the week</h2><p>Folded cotton shirts sit beside neatly arranged trousers. The shop is modest, bright and practical, with complete outfit combinations marked at straightforward prices.</p></div><button type="button" data-close="clothing-store-modal" aria-label="Leave Mitra Garments">×</button></header><div class="clothing-store-welcome"><div class="clothing-store-owner" aria-hidden="true">M</div><div><strong>The shopkeeper looks up from the counter.</strong><p>“Take your time. These are complete sets, so you can see exactly what comes with each one.”</p></div></div><div class="clothing-store-rack"><span class="map-eyebrow">READY-TO-WEAR SETS</span><div id="clothing-store-menu" class="clothing-store-menu"></div></div><div class="clothing-store-wallet"><span>YOUR WALLET</span><strong id="clothing-store-wallet">₹500</strong><span>Purchased outfits are saved directly to your wardrobe at home.</span></div><footer class="store-footer"><span>EVERYDAY FABRICS · CLEAR PRICES · NO PRESSURE</span><button type="button" data-close="clothing-store-modal">BACK TO TOWN</button></footer></section></div>
     <div class="modal boutique-modal" id="boutique-modal" hidden><section class="boutique-interior" role="dialog" aria-modal="true" aria-labelledby="boutique-title"><header class="boutique-header"><div><span class="map-eyebrow">THE PREMIUM BOUTIQUE · CURATED CLOTHING</span><h2 id="boutique-title">A quieter kind of quality</h2><p>A small, carefully edited collection. Considered fabrics, clean tailoring and thoughtful finishing — without loud labels or unnecessary fuss.</p></div><button type="button" data-close="boutique-modal" aria-label="Leave the boutique">×</button></header><div class="boutique-welcome"><span class="boutique-mark" aria-hidden="true">✦</span><p>Take your time. Each set is complete, and the fabric and fit notes are listed before you decide.</p></div><div class="boutique-rack"><span class="map-eyebrow">THE CURRENT EDIT · THREE COMPLETE SETS</span><div id="boutique-menu" class="boutique-menu"></div></div><div class="boutique-wallet"><span>YOUR WALLET</span><strong id="boutique-wallet">₹500</strong><small>Outfits are saved to your wardrobe. Purchases never change stats or relationships.</small></div><footer class="boutique-footer"><span>CURATED · UNHURRIED · OPEN MORNING TO EVENING</span><button type="button" data-close="boutique-modal">BACK TO TOWN</button></footer></section></div>
     <div class="modal barber-shop-modal" id="barber-shop-modal" hidden><section class="barber-shop-interior" role="dialog" aria-modal="true" aria-labelledby="barber-shop-title"><header class="barber-shop-header"><div><span class="map-eyebrow">THE CORNER BARBER · GROOMING SERVICES</span><h2 id="barber-shop-title">A little time for yourself</h2><p>A clean mirror catches the daylight. The barber sets a comb beside the chair and invites you to look through the simple service menu.</p></div><button type="button" data-close="barber-shop-modal" aria-label="Leave the barber shop">×</button></header><div class="barber-shop-welcome"><div class="barber-shop-mark" aria-hidden="true">✂</div><div><strong>“No rush. Tell me what you’d like today.”</strong><p>Choose a service below. Each service is charged at the displayed price and recorded in your spending history.</p></div></div><div class="barber-shop-services"><span class="map-eyebrow">GROOMING MENU</span><div id="barber-shop-menu" class="barber-shop-menu"></div></div><p id="barber-shop-feedback" class="barber-shop-feedback" aria-live="polite">The barber is ready when you are.</p><div class="barber-shop-wallet"><span>YOUR WALLET</span><strong id="barber-shop-wallet">₹500</strong></div><footer class="barber-shop-footer"><span>FIRST-PERSON BUILD · NO HAIRSTYLE PREVIEW YET</span><button type="button" data-close="barber-shop-modal">BACK TO TOWN</button></footer></section></div>
@@ -1466,15 +1466,21 @@ function answerPharmacyQuestion(question: string): void {
   save(true);
 }
 
-type PendingBakeryOrder = { flag: string; orderKey: string; productId: string };
+type BakeryOrderMode = 'eat-in' | 'takeaway';
+type PendingBakeryOrder = { flag: string; orderKey: string; productId: string; mode: BakeryOrderMode };
 function getPendingBakeryOrder(): PendingBakeryOrder | null {
   const flag = state.flags.find(value => value.startsWith('bakery-order-pending:'));
   if (!flag) return null;
-  const match = flag.match(/^bakery-order-pending:([^:]+):(.+)$/);
-  return match ? { flag, orderKey: match[1], productId: match[2] } : null;
+  const match = flag.match(/^bakery-order-pending:([^:]+):([^:]+)(?::(eat-in|takeaway))?$/);
+  return match ? { flag, orderKey: match[1], productId: match[2], mode: match[3] === 'eat-in' ? 'eat-in' : 'takeaway' } : null;
 }
 function renderBakery(): void {
   $('#bakery-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const presence = getBakeryCustomerPresence(currentWorldPeriod(state.world), state.world.dayIndex);
+  $('#bakery-customer-presence').textContent = presence.description;
+  $('#bakery-seating-note').textContent = presence.seatingAvailable
+    ? 'A window table is free if you would like to eat here.'
+    : 'The window tables are occupied right now; takeaway is available.';
   const menu = $('#bakery-menu');
   menu.innerHTML = '';
   const pending = getPendingBakeryOrder();
@@ -1491,47 +1497,65 @@ function renderBakery(): void {
     const stock = document.createElement('p');
     stock.className = 'bakery-stock' + (remaining === 0 ? ' is-sold-out' : '');
     stock.textContent = remaining === null ? 'Prepared fresh to order' : remaining === 0 ? 'Sold out for today' : remaining + ' in today’s batch';
-    const order = document.createElement('button');
-    order.type = 'button';
-    order.textContent = 'ORDER · ₹' + product.price;
-    order.disabled = !!pending || state.economy.wallet < product.price || remaining === 0;
-    order.addEventListener('click', () => {
-      if (getPendingBakeryOrder()) { toast('Collect your current order first.'); return; }
-      const stockPurchase = recordBakeryPurchase(product, state.world.dayIndex, state.flags);
-      if (!stockPurchase.ok) {
-        toast(stockPurchase.reason === 'sold-out' ? 'Kavya has sold out of that batch today.' : 'That item is unavailable.');
-        renderBakery();
-        return;
-      }
-      const purchase = recordExpense(state.economy, product.price, product.name + ' at Kavya’s Bakery');
-      if (!purchase.ok) {
-        toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
-        renderBakery();
-        return;
-      }
-      state.economy = purchase.state;
-      state.flags = stockPurchase.flags;
-      const orderKey = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex + '-' + state.history.length;
-      state.flags.push('bakery-order-pending:' + orderKey + ':' + product.id);
-      state.history.push('Kavya’s Bakery — Ordered ' + product.name + ' for ₹' + product.price + '.');
-      recordJournalEntry('activity', 'Bakery order · ' + product.name, 'You paid ₹' + product.price + ' and waited while Kavya prepared your order.');
-      advanceWorldTimeWithinNeighbourHomeVisit();
-      save(true);
-      renderDailyLife();
-      renderBakery();
-      $('#bakery-detail-text').textContent = 'Kavya has your ' + product.name.toLowerCase() + ' in the oven. It is ready to collect from the counter.';
-      $('#bakery-collect-button').hidden = false;
-    });
-    card.append(category, name, detail, stock, order);
+    const orderOptions = document.createElement('div');
+    orderOptions.className = 'bakery-order-options';
+    for (const mode of ['eat-in', 'takeaway'] as const) {
+      const order = document.createElement('button');
+      order.type = 'button';
+      order.textContent = (mode === 'eat-in' ? 'EAT HERE' : 'TAKE AWAY') + ' · ₹' + product.price;
+      order.disabled = !!pending || state.economy.wallet < product.price || remaining === 0 || (mode === 'eat-in' && !presence.seatingAvailable);
+      order.addEventListener('click', () => placeBakeryOrder(product, mode));
+      orderOptions.append(order);
+    }
+    card.append(category, name, detail, stock, orderOptions);
     menu.append(card);
   }
   $('#bakery-collect-button').hidden = !pending;
   if (pending) {
     const product = getBakeryProduct(pending.productId);
+    $('#bakery-collect-button').textContent = pending.mode === 'eat-in' ? 'ENJOY AT A TABLE' : 'COLLECT TAKEAWAY';
     $('#bakery-detail-text').textContent = product
-      ? 'Your ' + product.name.toLowerCase() + ' is ready. Kavya has packed it beside the counter.'
+      ? pending.mode === 'eat-in'
+        ? 'Your ' + product.name.toLowerCase() + ' is ready. Kavya has set it aside for you at the window table.'
+        : 'Your ' + product.name.toLowerCase() + ' is ready. Kavya has packed it beside the counter.'
       : 'Your order is ready at the counter.';
   }
+}
+function placeBakeryOrder(product: BakeryProduct, mode: BakeryOrderMode): void {
+  if (getPendingBakeryOrder()) { toast('Finish your current order first.'); return; }
+  const presence = getBakeryCustomerPresence(currentWorldPeriod(state.world), state.world.dayIndex);
+  if (mode === 'eat-in' && !presence.seatingAvailable) {
+    toast('The window tables are full right now. Takeaway is still available.');
+    renderBakery();
+    return;
+  }
+  const stockPurchase = recordBakeryPurchase(product, state.world.dayIndex, state.flags);
+  if (!stockPurchase.ok) {
+    toast(stockPurchase.reason === 'sold-out' ? 'Kavya has sold out of that batch today.' : 'That item is unavailable.');
+    renderBakery();
+    return;
+  }
+  const purchase = recordExpense(state.economy, product.price, product.name + ' at Kavya’s Bakery');
+  if (!purchase.ok) {
+    toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
+    renderBakery();
+    return;
+  }
+  state.economy = purchase.state;
+  state.flags = stockPurchase.flags;
+  const orderKey = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex + '-' + state.history.length;
+  state.flags.push('bakery-order-pending:' + orderKey + ':' + product.id + ':' + mode);
+  const service = mode === 'eat-in' ? 'to enjoy at a window table' : 'to take away';
+  state.history.push('Kavya’s Bakery — Ordered ' + product.name + ' ' + service + ' for ₹' + product.price + '.');
+  recordJournalEntry('activity', 'Bakery order · ' + product.name, 'You paid ₹' + product.price + ' and waited while Kavya prepared your ' + (mode === 'eat-in' ? 'table order' : 'takeaway') + '.');
+  advanceWorldTimeWithinNeighbourHomeVisit();
+  save(true);
+  renderDailyLife();
+  renderBakery();
+  $('#bakery-detail-text').textContent = mode === 'eat-in'
+    ? 'Kavya has your ' + product.name.toLowerCase() + ' ready. She sets it down at the window table.'
+    : 'Kavya has packed your ' + product.name.toLowerCase() + '. It is ready to collect from the counter.';
+  $('#bakery-collect-button').hidden = false;
 }
 function finishBakeryOrder(): void {
   const pending = getPendingBakeryOrder();
@@ -1540,11 +1564,18 @@ function finishBakeryOrder(): void {
   state.flags = state.flags.filter(flag => flag !== pending.flag);
   state.flags.push('bakery-order-collected:' + pending.orderKey + ':' + pending.productId);
   const name = product?.name ?? 'your order';
-  state.history.push('Kavya’s Bakery — Collected ' + name + '.');
-  recordJournalEntry('activity', 'Collected bakery order', name + ' was packed and ready at the counter.');
+  if (pending.mode === 'eat-in') {
+    state.history.push('Kavya’s Bakery — Enjoyed ' + name + ' at the window table.');
+    recordJournalEntry('activity', 'A snack at Kavya’s Bakery', 'You enjoyed ' + name.toLowerCase() + ' at the window table while the neighbourhood carried on outside.');
+  } else {
+    state.history.push('Kavya’s Bakery — Collected ' + name + ' to take away.');
+    recordJournalEntry('activity', 'Collected bakery order', name + ' was packed and ready to take with you.');
+  }
   save(true);
   renderBakery();
-  $('#bakery-detail-text').textContent = 'Your ' + name.toLowerCase() + ' is packed and ready to take with you. Kavya gives you a small smile as she turns back to the next tray.';
+  $('#bakery-detail-text').textContent = pending.mode === 'eat-in'
+    ? 'You settle at the window table and enjoy your ' + name.toLowerCase() + '. Outside, the lane carries on at its own easy pace.'
+    : 'Your ' + name.toLowerCase() + ' is packed and ready to take with you. Kavya gives you a small smile as she turns back to the next tray.';
   $('#bakery-collect-button').hidden = true;
 }
 function talkToKavya(): void {
