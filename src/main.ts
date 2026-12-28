@@ -988,6 +988,13 @@ function getPendingCafeOrder(): PendingCafeOrder | null {
 }
 function renderCafe(): void {
   $('#cafe-wallet').textContent = '₹' + state.economy.wallet.toLocaleString('en-IN');
+  const period = currentWorldPeriod(state.world);
+  const presence = getCafeCustomerPresence(period, state.world.dayIndex);
+  $('#cafe-customer-label').textContent = presence.label;
+  $('#cafe-customer-description').textContent = presence.description;
+  $('#cafe-header-description').textContent = presence.open
+    ? 'The front windows are open. ' + presence.description
+    : 'The lights are low and the shutters are down. Nikhil has closed up for the day.';
   const menu = $('#cafe-menu');
   menu.innerHTML = '';
   const pending = getPendingCafeOrder();
@@ -1000,12 +1007,22 @@ function renderCafe(): void {
     name.textContent = product.name;
     const detail = document.createElement('p');
     detail.textContent = product.description;
+    const stock = document.createElement('small');
+    const remaining = getCafeStockRemaining(product, state.world.dayIndex, state.flags);
+    stock.className = 'cafe-stock' + (remaining === 0 ? ' is-sold-out' : '');
+    stock.textContent = remaining === 0 ? 'SOLD OUT TODAY' : remaining + ' available today';
     const order = document.createElement('button');
     order.type = 'button';
     order.textContent = 'ORDER · ₹' + product.price;
-    order.disabled = !!pending || state.economy.wallet < product.price;
+    order.disabled = !!pending || !presence.open || remaining === 0 || state.economy.wallet < product.price;
     order.addEventListener('click', () => {
       if (getPendingCafeOrder()) { toast('Collect your current order first.'); return; }
+      const stockPurchase = recordCafePurchase(product, state.world.dayIndex, state.flags);
+      if (!stockPurchase.ok) {
+        toast(stockPurchase.reason === 'sold-out' ? 'That item has sold out for today.' : 'That order quantity is not available.');
+        renderCafe();
+        return;
+      }
       const purchase = recordExpense(state.economy, product.price, product.name + ' at The Corner Café');
       if (!purchase.ok) {
         toast(purchase.reason === 'insufficient-funds' ? 'Not enough cash for that.' : 'That item is unavailable.');
@@ -1013,6 +1030,7 @@ function renderCafe(): void {
         return;
       }
       state.economy = purchase.state;
+      state.flags = stockPurchase.flags;
       const orderKey = state.world.week + '-' + state.world.dayIndex + '-' + state.world.periodIndex + '-' + state.history.length;
       state.flags.push('cafe-order-pending:' + orderKey + ':' + product.id);
       state.history.push('The Corner Café — Ordered ' + product.name + ' for ₹' + product.price + '.');
@@ -1024,9 +1042,10 @@ function renderCafe(): void {
       $('#cafe-detail-text').textContent = 'Nikhil has your ' + product.name.toLowerCase() + ' being prepared. You can collect it at the counter.';
       $('#cafe-collect-button').hidden = false;
     });
-    card.append(category, name, detail, order);
+    card.append(category, name, detail, stock, order);
     menu.append(card);
   }
+  $('#cafe-talk-button').disabled = !presence.open;
   $('#cafe-collect-button').hidden = !pending;
   if (pending) {
     const product = getCafeProduct(pending.productId);
@@ -1039,9 +1058,10 @@ function renderCafe(): void {
   for (const seat of CAFE_SEATS) {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = seat.name;
-    button.className = selectedCafeSeat === seat.id ? 'is-selected' : '';
-    button.disabled = !!pending;
+    const occupied = presence.occupiedSeatIds.includes(seat.id);
+    button.textContent = seat.name + (occupied ? ' · OCCUPIED' : '');
+    button.className = selectedCafeSeat === seat.id && !occupied ? 'is-selected' : '';
+    button.disabled = !!pending || !presence.open || occupied;
     button.addEventListener('click', () => chooseCafeSeat(seat.id));
     seats.append(button);
   }
@@ -1062,6 +1082,9 @@ function finishCafeOrder(): void {
 }
 function chooseCafeSeat(seatId: string): void {
   if (getPendingCafeOrder()) { toast('Collect your order before choosing a table.'); return; }
+  const presence = getCafeCustomerPresence(currentWorldPeriod(state.world), state.world.dayIndex);
+  if (!presence.open) { toast('The café is closed for today.'); return; }
+  if (presence.occupiedSeatIds.includes(seatId)) { toast('That seat is occupied right now.'); renderCafe(); return; }
   const seat = CAFE_SEATS.find(item => item.id === seatId);
   if (!seat) return;
   const flag = 'cafe-seat:' + state.world.week + ':' + state.world.dayIndex + ':' + state.world.periodIndex + ':' + seat.id;
@@ -1080,6 +1103,8 @@ function chooseCafeSeat(seatId: string): void {
   $('#cafe-detail-text').textContent = seat.description;
 }
 function talkToNikhil(): void {
+  const presence = getCafeCustomerPresence(currentWorldPeriod(state.world), state.world.dayIndex);
+  if (!presence.open) { toast('Nikhil has closed the café for today.'); return; }
   const visitCount = getPublicPlaceVisitCount('cafe', state.flags);
   if (visitCount >= 2) {
     const returnLine = takePublicPlaceReturnCallback('cafe', 'cafe-nikhil', [
