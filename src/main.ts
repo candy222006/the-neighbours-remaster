@@ -4269,8 +4269,12 @@ function renderNeighbourHomeExploration(): void {
   const period = currentWorldPeriod(state.world);
   const homeLocation = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id);
   const homeLocationId = homeLocation?.locationId;
-  const residentsHere = homeLocationId ? peopleAt(day, period, homeLocationId, state.flags, state.world.dayIndex) : [];
-  const availableResidents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : [];
+  const residentsHere = homeLocationId
+    ? peopleAt(day, period, homeLocationId, state.flags, state.world.dayIndex).filter(resident => resident.homeRoomId === room.id)
+    : [];
+  const availableResidents = homeLocation
+    ? availableNeighbourHomeResidents(homeLocation).filter(resident => resident.homeRoomId === room.id)
+    : [];
   const homePresence = $('#neighbour-home-presence');
   homePresence.replaceChildren();
   const presenceLabel = document.createElement('span');
@@ -4390,7 +4394,9 @@ function performNeighbourHomeAction(action: NeighbourHomeAction): void {
   const hotspot = room?.hotspots.find(item => item.id === selectedHomeHotspot);
   if (!home || !room || !hotspot) return;
   const homeLocation = NEIGHBOUR_HOME_LOCATIONS.find(item => item.homeId === home.id);
-  const residents = homeLocation ? availableNeighbourHomeResidents(homeLocation) : [];
+  const residents = homeLocation
+    ? availableNeighbourHomeResidents(homeLocation).filter(resident => resident.homeRoomId === room.id)
+    : [];
   const actionFlag = ['neighbour-home-action', state.world.dayIndex, home.id, room.id, hotspot.id, action].join(':');
   if (state.flags.includes(actionFlag)) { toast('You have already done that today.'); return; }
   const result = applyNeighbourHomeVisitAction(activeNeighbourVisit, room.id, hotspot.id, action, residents.map(resident => resident.id));
