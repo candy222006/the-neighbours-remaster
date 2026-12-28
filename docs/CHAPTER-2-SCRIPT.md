@@ -805,7 +805,7 @@ He says that he usually sees the square before it fills. He goes out when the ai
 
 He taps the folded newspaper against his knee.
 
-**AJJA:** I ask whether he notices his own preference when he watches people use the bench.
+I ask whether he notices his own preference when he watches people use the bench.
 
 **AJJA:** Of course. I like that bench. If I see somebody sitting comfortably on it, I remember that. If somebody has to move around it, I might decide they were in a hurry. That is why I should be careful when I talk about it.
 
@@ -831,9 +831,7 @@ He says it plainly, as if this is an ordinary difference between two people who 
 
 The longer stay changes that. It does not mean Candy has become a local authority. It means he has time to notice that the same place can belong to different routines, none of which are visible all at once.
 
-Ajja asks what I saw. I tell him about the woman who had to turn sideways when the cyclist stopped near the bend, and the man who moved his bag so she could pass. I say I do not know whether it happens often or what either person thought.
-
-**AJJA:** Sari. That's enough to start. You can describe what happened without deciding whether it proves the bench is wrong.
+I tell him I still do not know whether the awkward moment happens often or whether the cyclist simply stopped in an inconvenient place. He nods. The uncertainty is part of what I need to remember, not a reason to invent an answer.
 
 I ask whether he would miss the bench if it moved. He says he would, a little. He likes the shade there after his walk, but he could find another place to sit. The low wall is too exposed in the afternoon; there is another shaded stretch near the lake. He has a preference, not a demand.
 
@@ -843,9 +841,9 @@ I ask whether he would miss the bench if it moved. He says he would, a little. H
 
 He says the two accounts can both be true. The man could sit comfortably, and the woman could still have to change direction when the path narrowed. One awkward moment does not prove the whole arrangement has failed; one comfortable moment does not prove it works for everyone.
 
-I ask whether he would move the bench if he were deciding alone.
+I ask what he would tell someone who wanted him to choose a position.
 
-**AJJA:** If I decided alone, I would put it where I like it. That's exactly why I shouldn't decide alone.
+**AJJA:** I'd tell them where I use it, not where it should go. If I decided alone, I would put it where I like it. That's exactly why I shouldn't decide alone.
 
 He says that if a resident asks, he will describe his own use of the bench rather than claiming to speak for everyone. The residents can listen to different accounts without making one cancel the other. I tell him I am not sure I have enough experience to offer an opinion yet.
 
