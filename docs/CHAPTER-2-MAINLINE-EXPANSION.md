@@ -1,3 +1,13 @@
+## C2-20 Kabir's unresolved bus-stop question — 28 December 2026
+
+Added a short child-led setup after Kabir asks whether his model needs a bus stop. He tests a blank card in two positions, discovers that the bus's turning space and a person's waiting space are separate questions, and leaves the placement undecided. Kiran asks a question but does not solve the model. This gives C2-41's optional Sunday-morning bus-stop scene a clearer progression from the mandatory Wednesday model beat without importing the optional scene into the normal route.
+
+- Screenplay commit: `eb732bb2aac6362de7228edb71185e2b1b5c0f08`.
+- Added **134 common tokens** under the committed parser tokenizer. Arithmetic route estimate: **49,932 / 49,993 / 50,120** shortest/representative/longest. Shortest remains **22,068 words** below the 72,000-word floor. Not a fresh parser execution or measured runtime.
+- No new choice, cast, location, schedule, flag, task or system.
+
+---
+
 ## C2-61 Meera photo-essay editorial progression — 28 December 2026
 
 Selectively integrated the strongest distinct beat from the archived C2-63 continuation into the existing C2-61 home visit. Meera tests the bus-shelter print in two positions, recognises that it works as a visible pause rather than a conclusion, checks that the photographs were taken on different days, and writes *Between showers* as a provisional working title. The sequence remains her own and is not presented as a chronological record or a finished publication.
