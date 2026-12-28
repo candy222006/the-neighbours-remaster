@@ -1758,7 +1758,7 @@ test('bedroom computer opens a working desktop with projects, offline browser an
   assert.match(main, /actionId === 'computer'[\s\S]*?openComputer\(\)/);
   assert.match(main, /computer-browser-read:/);
   assert.match(main, /computer-file-viewed:/);
-  assert.match(main, /import \{ COMPUTER_ARTICLES, COMPUTER_FILES, COMPUTER_TASKS \} from '\.\/world\/computer'/);
+  assert.match(main, /import \{[^}]*COMPUTER_ARTICLES[^}]*COMPUTER_FILES[^}]*COMPUTER_TASKS[^}]*\} from '\.\/world\/computer'/);
 });
 
 
