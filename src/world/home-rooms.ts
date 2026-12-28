@@ -1,4 +1,4 @@
-export type HomeActionId = 'inspect' | 'computer' | 'phone' | 'rest' | 'cook' | 'listen' | 'sit' | 'private-time' | 'sleep';
+export type HomeActionId = 'inspect' | 'computer' | 'phone' | 'rest' | 'cook' | 'listen' | 'sit' | 'water' | 'private-time' | 'sleep';
 
 export type HomeRoomAction = {
   id: HomeActionId;
@@ -56,7 +56,7 @@ export const HOME_ROOMS: HomeRoom[] = [
     description: 'The shaded veranda catches the breeze before it reaches the rest of the house. Plant pots line the edge, and the lane is never entirely quiet.',
     hotspots: [
       { id: 'veranda-chair', name: 'The wooden chair', detail: 'The chair has a shallow dip where someone has sat for years. It is a good place to spend a few minutes without needing to do anything.', x: 28, y: 67, actions: [{ id: 'sit', label: 'SIT FOR A WHILE' }] },
-      { id: 'jasmine-pot', name: 'The jasmine plant', detail: 'A few fresh buds have appeared near the end of one branch. The soil is dark from the last watering, and a fallen leaf rests against the pot.', x: 73, y: 55, actions: [{ id: 'inspect', label: 'CHECK THE PLANT' }] },
+      { id: 'jasmine-pot', name: 'The jasmine plant', detail: 'A few fresh buds have appeared near the end of one branch. The soil is dark from the last watering, and a fallen leaf rests against the pot.', x: 73, y: 55, actions: [{ id: 'inspect', label: 'CHECK THE PLANT' }, { id: 'water', label: 'WATER THE JASMINE' }] },
       { id: 'lane-view', name: 'The lane', detail: 'A neighbour closes a gate. Somewhere further down the road, a pressure cooker whistles. The day carries on at its own pace.', x: 50, y: 22, actions: [{ id: 'inspect', label: 'WATCH THE LANE' }] }
     ]
   },
@@ -104,7 +104,7 @@ export const HOME_ROOMS: HomeRoom[] = [
     subtitle: 'A QUIET PATCH OF GREEN',
     description: 'The small garden is more useful than grand. A tulsi plant grows near the steps, a few hardy pots line the wall, and the shade changes as the afternoon moves along.',
     hotspots: [
-      { id: 'tulsi-plant', name: 'The tulsi plant', detail: 'The leaves are glossy after the morning watering. A tiny new shoot has appeared near the base, easy to miss unless you stop and look.', x: 26, y: 49, actions: [{ id: 'inspect', label: 'LOOK AT THE NEW SHOOT' }] },
+      { id: 'tulsi-plant', name: 'The tulsi plant', detail: 'The leaves are glossy after the morning watering. A tiny new shoot has appeared near the base, easy to miss unless you stop and look.', x: 26, y: 49, actions: [{ id: 'inspect', label: 'LOOK AT THE NEW SHOOT' }, { id: 'water', label: 'WATER THE TULSI' }] },
       { id: 'garden-bench', name: 'The garden bench', detail: 'The old bench sits beneath a patch of shade. It is a comfortable place to sit for a little while and listen to the leaves moving overhead.', x: 63, y: 70, actions: [{ id: 'sit', label: 'SIT IN THE SHADE' }] },
       { id: 'garden-pots', name: 'The row of pots', detail: 'The pots hold a mix of familiar household plants. One has been turned towards the light, and a small watering can rests beside the wall.', x: 78, y: 43, actions: [{ id: 'inspect', label: 'CHECK THE POTS' }] }
     ]
@@ -119,6 +119,7 @@ export function getHomeRoom(roomId: HomeRoom['id']): HomeRoom {
 export function describeHomeActionOutcome(actionId: HomeActionId, hotspot: Pick<HomeHotspot, 'name'>): string {
   if (actionId === 'rest') return 'You lie down for a while and let the house carry on around you.';
   if (actionId === 'listen') return 'The radio settles on a familiar station. A song plays between two short pieces of local news.';
+  if (actionId === 'water') return 'You water ' + hotspot.name.toLowerCase() + ' carefully, giving the soil time to soak it in. You can see that you have tended to it today whenever you return.';
   if (actionId === 'sit') {
     return 'You settle in at ' + hotspot.name.toLowerCase() + ' for a few minutes and let the day move at its own pace.';
   }
@@ -137,4 +138,30 @@ export function retainHomeInspectionFlags(flags: string[], retainedFlags: string
     ...retainedFlags,
     ...flags.filter(flag => validInspectionFlags.has(flag))
   ])];
+}
+
+
+const HOME_PLANT_HOTSPOTS = new Set(['tulsi-plant', 'jasmine-pot']);
+
+export function getHomePlantWaterFlag(plantId: string, dayIndex: number): string {
+  if (!HOME_PLANT_HOTSPOTS.has(plantId) || !Number.isInteger(dayIndex) || dayIndex < 0) {
+    throw new Error('Unknown home plant or invalid day index.');
+  }
+  return 'home-plant-watered:v1:' + dayIndex + ':' + plantId;
+}
+
+export function isHomePlantWateredToday(flags: readonly string[], plantId: string, dayIndex: number): boolean {
+  if (!HOME_PLANT_HOTSPOTS.has(plantId) || !Number.isInteger(dayIndex) || dayIndex < 0) return false;
+  return flags.includes(getHomePlantWaterFlag(plantId, dayIndex));
+}
+
+/** Keep the latest 30 in-game days of validated plant-care state through the general save-flag cap. */
+export function retainHomePlantCareFlags(flags: string[], retainedFlags: string[], currentDayIndex: number): string[] {
+  const validFlags = flags.filter(flag => {
+    const match = /^home-plant-watered:v1:(\d+):(tulsi-plant|jasmine-pot)$/.exec(flag);
+    if (!match) return false;
+    const dayIndex = Number(match[1]);
+    return Number.isSafeInteger(dayIndex) && dayIndex >= Math.max(0, currentDayIndex - 29) && dayIndex <= currentDayIndex;
+  });
+  return [...new Set([...retainedFlags, ...validFlags])];
 }
