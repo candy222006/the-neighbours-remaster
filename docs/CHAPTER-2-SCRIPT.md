@@ -3972,11 +3972,9 @@ Nandini taps the list. She says the subject interests her, but she does not want
 
 Amma laughs. She says that is a better question than asking whether Nandini can somehow make time appear. Nandini agrees. She has not enrolled yet, and she is not asking anyone to decide for her. She wants to compare the time commitment with the rest of her week before making a promise to herself.
 
-She turns the page back towards herself and adds one more question beneath the others: whether she can look at a sample lesson before signing up. The list is not a plan she has to finish tonight. It is a way to make the decision less vague.
+She adds one final question: whether she can look at a sample lesson before signing up. She has saved the course information and will check the sample and time commitment when she has a quiet hour.
 
 **AMMA:** That's sensible. You can be interested and still take a little time to decide.
-
-Nandini says she knows. She has saved the course information somewhere she can find it again. She will check the sample and the time commitment when she has a quiet hour, then decide whether it fits.
 
 Amma says she went for her own evening walk earlier in the week and ended up talking with a neighbour longer than she expected. She had planned to return home quickly, but the conversation was pleasant and she let the evening run on. She says it felt good not to turn the walk into another task to complete.
 
@@ -4005,8 +4003,6 @@ I say it does, but only if I pull it from the wrong side.
 **AMMA:** It always did that. Your Ajja said he would fix it, and then we learned which side to pull.
 
 Nandini laughs. She says that is how the house works: every object has one small instruction nobody wrote down. I tell her the fan in the back room has started making a sound, and she says that one is probably a family heirloom by now.
-
-Amma says the house has changed in small ways since we were children. Some things have been repaired, some have been moved, and some remain because they still do their job. She does not ask me to make a list of what needs fixing. She says Ajja and Ajji know the house better than anyone who visits for a week, and they will decide what needs attention.
 
 **AMMA:** You can tell us if something feels different. You don't have to take charge of it.
 
