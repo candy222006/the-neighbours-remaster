@@ -607,8 +607,16 @@ export const chapterOneStory: Story = {
     effect: 'breeze',
     day: 'WEDNESDAY',
     period: 'MORNING',
-    text: 'Hi. ninu hosadagi bandidiya? ee kade modalu nodida nenapilla. I don’t think we’ve met. I tell her I’m staying with Srinivasa and Saraswathi for a few weeks. “Howdu, kelavu dinagala hinde bande.”',
-    next: 'wednesday-meera-work'
+    text: 'Hi. ninu hosadagi bandidiya? ee kade modalu nodida nenapilla. I don’t think we’ve met.',
+    next: 'wednesday-meera-response'
+  },
+  'wednesday-meera-response': {
+    speaker: 'Candy',
+    background: 'green-path',
+    day: 'WEDNESDAY',
+    period: 'MORNING',
+    next: 'wednesday-meera-work',
+    text: 'I tell her I’m staying with Srinivasa and Saraswathi for a few weeks. “Howdu, kelavu dinagala hinde bande.”'
   },
   'wednesday-meera-wait': {
     speaker: 'Meera',
@@ -789,8 +797,16 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'ayyo, nanna file! Thank you. I was wondering where I’d put it. She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.” I tell her it looked important and I did not want the rain to get to it. “Nimmadu anta anisitu,” I add.',
-    next: 'thursday-devika-intro'
+    text: 'ayyo, nanna file! Thank you. I was wondering where I’d put it. She checks the papers quickly, then looks up. “At least the rain has not managed to reorganise my entire morning.”',
+    next: 'thursday-devika-response'
+  },
+  'thursday-devika-response': {
+    speaker: 'Candy',
+    background: 'market-street',
+    day: 'THURSDAY',
+    period: 'MORNING',
+    next: 'thursday-devika-intro',
+    text: 'I tell her it looked important and I did not want the rain to get to it. “Nimmadu anta anisitu,” I add.'
   },
   'thursday-devika-return': {
     speaker: 'Devika',
@@ -806,8 +822,16 @@ export const chapterOneStory: Story = {
     background: 'market-street',
     day: 'THURSDAY',
     period: 'MORNING',
-    text: 'nanu Devika Menon. illee hattira kelasa ide. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.” I tell her I’m staying with my grandparents for a while. “Howdu, avara maneyallee iddiini.”',
-    next: 'thursday-devika-chat'
+    text: 'nanu Devika Menon. illee hattira kelasa ide. (I’m Devika Menon. I work nearby.) She tucks the folder safely into her bag. “You’re Srinivasa uncle’s grandson, aren’t you? I’ve seen you around this week.”',
+    next: 'thursday-devika-intro-response'
+  },
+  'thursday-devika-intro-response': {
+    speaker: 'Candy',
+    background: 'market-street',
+    day: 'THURSDAY',
+    period: 'MORNING',
+    next: 'thursday-devika-chat',
+    text: 'I tell her I’m staying with my grandparents for a while. “Howdu, avara maneyallee iddiini.”'
   },
   'thursday-devika-chat': {
     speaker: 'Devika',
@@ -1877,8 +1901,17 @@ export const chapterOneStory: Story = {
     background: 'living-room',
     day: 'FRIDAY',
     period: 'NIGHT',
-    text: `Appa answers from somewhere quiet. He asks whether I have settled in and whether the house needs anything repaired. I tell him Ajja seems to have a list already. “That is not surprising,” he says. He asks about the road, the journey and whether I have been able to rest. The conversation is not especially long. He has work in the morning, and I can hear him checking something on his desk. Before we hang up, he says to give his regards to Ajja and Ajji. Then, after a brief pause, he adds, “And enjoy being there. Don't turn the whole week into a list of things to finish.” I tell him I will pass on his regards and try to enjoy the time instead of rushing. He sounds pleased with that.`,
-    next: 'saturday-morning'
+    text: `Appa answers from somewhere quiet. He asks whether I have settled in and whether the house needs anything repaired. I tell him Ajja seems to have a list already. “That is not surprising,” he says. He asks about the road, the journey and whether I have been able to rest. The conversation is not especially long. He has work in the morning, and I can hear him checking something on his desk. Before we hang up, he says to give his regards to Ajja and Ajji. Then, after a brief pause, he adds, “And enjoy being there. Don't turn the whole week into a list of things to finish.”`,
+    next: 'friday-call-appa-response'
+  },
+
+  'friday-call-appa-response': {
+    speaker: 'Candy',
+    background: 'living-room',
+    day: 'FRIDAY',
+    period: 'NIGHT',
+    next: 'saturday-morning',
+    text: 'I tell him I will pass on his regards and try to enjoy the time instead of rushing. He sounds pleased with that.'
   },
 
   'saturday-ananya-personal': {
