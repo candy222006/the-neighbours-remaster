@@ -1813,7 +1813,7 @@ The current Chapter One runtime remains `src/story/chapter-1.ts`; this screenpla
 
 - Kannada is written only in Roman letters. No Kannada Unicode characters remain in the Chapter One runtime source.
 - Spellings favour immediate readability (for example, `Howdu`, `tumba`, `nanu`, `ninu`, `hogbeku`) rather than academic-looking doubled vowels.
-- Twenty-five routine conversational beats now present one **CONTINUE** action instead of a menu. These defaults are restricted to dialogue-only branches without relationship, memory or flag effects.
+- Three routine neighbour-response beats now present one **CONTINUE** action instead of a menu. They are the only beats whose alternatives all converge on the same next scene and carry no relationship, memory, flag or conditional effects.
 - Meaningful choices and actual activity decisions remain interactive. The four central story-choice target remains the editorial authority; routine topic prompts are not to be counted as central choices.
 - Regression tests were updated for Romanised Kannada, missed-scene dialogue and the continue-only beats. The last recorded CI run before these corrections failed four tests; the corrections have not yet received a new exact-head CI run. Do not claim verification until a fresh run passes.
 
@@ -1830,3 +1830,12 @@ The earlier status note above is superseded by the completed GitHub Actions run.
 - Vite production build.
 
 The exact-head result confirms that the Romanised Kannada assertions, missed-encounter expectations, continue-only beat safeguards and existing regression suite pass together on that code commit. It does **not** close the broader editorial release gates: full chronology/knowledge audit, route accessibility, choice-cadence review, prose repetition and runtime-to-screenplay reconciliation remain in progress. No manual playthrough or measured playtime is claimed. PR #371 remains open, draft and unmerged while the complete Chapter One audit continues.
+
+
+## Choice-collapse correction — 29 December 2026
+
+The initial 25-beat collapse was too broad: several no-effect choices still led to distinct dialogue, information or activity branches. Those alternatives are meaningful even when they do not change relationship stats. They have been restored as interactive choices.
+
+Only three beats remain continue-only: `saturday-ananya-personal`, `saturday-meera-personal` and `saturday-devika-personal`. In each, the authored responses lead to the same next beat and have no effects or access conditions. The renderer now selects the indexed authored response before availability filtering. Regression coverage checks the exact three-beat allowlist, convergence, absence of effects/gates, and player-visible reachability/route metrics.
+
+This correction supersedes the earlier 25-beat scope. The graph tests now follow the choice the player actually sees rather than counting hidden alternatives as playable routes.
